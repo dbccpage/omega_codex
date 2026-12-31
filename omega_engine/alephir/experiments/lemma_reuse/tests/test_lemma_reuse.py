@@ -168,3 +168,12 @@ def test_support_imports_never_import_the_target_module() -> None:
     g = {"Init.A": [], "Init.T": ["Init.A"], "Init.B": ["Init.T"], "Init.C": ["Init.A"],
          "Init.Grind": ["Init.B", "Init.C"], "Init.Omega": ["Init.A"]}
     assert lr.support_imports(g, "Init.T") == ["Init.A", "Init.C", "Init.Omega"]
+
+
+def test_verdict_rule() -> None:
+    base = {"M100-R100 proved": (0.1, 0.05, 0.15), "M100-N cost": (-1.0, -2.0, -0.5),
+            "M100-R100 cost": (-1.0, -2.0, -0.5), "M100-M25 proved": (0.1, 0.02, 0.2)}
+    assert lr.verdict(base) == "Supported"
+    assert lr.verdict({**base, "M100-M25 proved": (0.0, -0.1, 0.1)}) == "Reuse without growth"
+    assert lr.verdict({**base, "M100-R100 proved": (0.02, 0.0, 0.04)}) == "Not supported"
+    assert lr.verdict({**base, "M100-R100 proved": (0.03, 0.01, 0.05)}) == "Unclear"

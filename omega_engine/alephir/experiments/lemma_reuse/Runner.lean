@@ -49,10 +49,11 @@ structure StepOut where
   cpuMs : Nat
   why : String
   axioms : Array Name := #[]
+  script : String := ""
   deriving Inhabited
 
 def StepOut.json (s : StepOut) : Json :=
-  Json.mkObj [("step", s.label), ("ok", s.ok), ("cpu_ms", s.cpuMs),
+  Json.mkObj [("step", s.label), ("ok", s.ok), ("cpu_ms", s.cpuMs), ("script", if s.ok then s.script else ""),
     ("why", if s.why.length > 300 then (s.why.take 300).toString else s.why),
     ("axioms", toJson (s.axioms.map toString))]
 
@@ -92,7 +93,7 @@ def runScript (env : Environment) (lps : List Name) (ty : Expr) (label script : 
       pure r
     catch e => pure (false, toString e, #[])
   let c1 ← cpuMs
-  return { label, ok, cpuMs := c1 - c0, why, axioms := ax }
+  return { label, ok, cpuMs := c1 - c0, why, axioms := ax, script }
 
 def nameStr (n : Name) : String := n.toString (escape := true)
 
@@ -128,26 +129,40 @@ structure Cond where
   name : String
   candidates : Array Name
 
-/-- Run the conditions for one goal. Steps 1 to 3 do not depend on lemmas, so they run
+/-- One step of the recipe. `tactic` names the base tactic the step depends on ("" = none). -/
+structure Tmpl where
+  label : String
+  tactic : String
+  script : String
+
+/-- The recipe comes from the job file, so tuning on development targets never edits this code.
+`base` steps use no lemma; `perLemma` scripts hold `{l}`; `joined` scripts hold `{ls}`. -/
+structure Recipe where
+  base : Array Tmpl
+  perLemma : Array Tmpl
+  joined : Array Tmpl
+
+/-- Run the conditions for one goal. Base steps do not depend on lemmas, so they run
 once and their result and CPU time are charged identically to every condition. -/
-def runGoal (env : Environment) (lps : List Name) (ty : Expr) (conds : Array Cond)
+def runGoal (env : Environment) (lps : List Name) (ty : Expr) (conds : Array Cond) (rc : Recipe)
     (hb budget maxLemmas : Nat) (offTactics : Array String) (base : Json) : IO Unit := do
-  -- steps 1 to 3
   let mut baseSteps : Array StepOut := #[]
   let mut off := offTactics
-  for (lab, tac) in #[("1", "simp"), ("2", "omega"), ("3", "grind")] do
-    if off.contains tac then continue
-    let s ← runScript env lps ty lab s!"intros; {tac}" hb
+  let mut baseCpu := 0
+  for t in rc.base do
+    if t.tactic != "" && off.contains t.tactic then continue
+    let s ← runScript env lps ty t.label t.script hb
     baseSteps := baseSteps.push s
-    if unknownConst s then off := off.push tac
-    if s.ok then break
+    baseCpu := baseCpu + s.cpuMs
+    -- a base tactic that meets a missing constant is off for this target in every condition (section 7)
+    if unknownConst s && t.tactic != "" then off := off.push t.tactic
+    if s.ok || baseCpu > budget then break
   let baseOk := baseSteps.any (·.ok)
-  let baseCpu := baseSteps.foldl (· + ·.cpuMs) 0
   for cond in conds do
     let mut steps := baseSteps
     let mut charged := baseCpu
     let mut proved := baseOk && charged ≤ budget
-    let mut timedOut := !baseOk && charged > budget
+    let mut timedOut := !proved && charged > budget
     let mut dropsMissing : Array String := #[]
     let mut dropsLeak : Array String := #[]
     let mut leakMs := 0
@@ -155,7 +170,6 @@ def runGoal (env : Environment) (lps : List Name) (ty : Expr) (conds : Array Con
     let mut simpOk : Array Name := #[]
     let mut grindOk : Array Name := #[]
     let mut usabilityMs := 0
-    -- a base tactic that meets a missing constant is off for this target in every condition (section 7)
     let mut setupHit := false
     if !baseOk && cond.name != "N" then
       -- leak rule: drop lemmas that close the goal by `exact` alone; not charged
@@ -177,19 +191,22 @@ def runGoal (env : Environment) (lps : List Name) (ty : Expr) (conds : Array Con
           usabilityMs := usabilityMs + s.cpuMs; charged := charged + s.cpuMs
           if s.ok then grindOk := grindOk.push l
         if charged > budget then timedOut := true
-      -- step 4: apply each lemma
-      for l in lemmas do
-        if proved || timedOut then break
-        let s ← runScript env lps ty "4" s!"intros; apply {nameStr l} <;> assumption" hb
-        steps := steps.push s; charged := charged + s.cpuMs
-        if unknownConst s then setupHit := true
-        if charged > budget then timedOut := true
-        else if s.ok then proved := true
-      -- steps 5 and 6
-      let joined (xs : Array Name) := ", ".intercalate (xs.toList.map nameStr)
-      for (lab, tac, xs) in #[("5", "simp", simpOk), ("6", "grind", grindOk)] do
-        if proved || timedOut || xs.isEmpty || off.contains tac then continue
-        let s ← runScript env lps ty lab s!"intros; {tac} [{joined xs}]" hb
+      -- one lemma at a time
+      for t in rc.perLemma do
+        if t.tactic != "" && off.contains t.tactic then continue
+        for l in lemmas do
+          if proved || timedOut then break
+          let s ← runScript env lps ty t.label (t.script.replace "{l}" (nameStr l)) hb
+          steps := steps.push s; charged := charged + s.cpuMs
+          if unknownConst s then setupHit := true
+          if charged > budget then timedOut := true
+          else if s.ok then proved := true
+      -- all usable lemmas together
+      for t in rc.joined do
+        let xs := if t.tactic == "grind" then grindOk else simpOk
+        if proved || timedOut || xs.isEmpty || off.contains t.tactic then continue
+        let ls := ", ".intercalate (xs.toList.map nameStr)
+        let s ← runScript env lps ty t.label (t.script.replace "{ls}" ls) hb
         steps := steps.push s; charged := charged + s.cpuMs
         if unknownConst s then setupHit := true
         if charged > budget then timedOut := true
@@ -221,6 +238,12 @@ def condsOf (j : Json) : Array Cond :=
     { name := getStr c "name", candidates := (getArr c "candidates").map fun x =>
         (x.getStr?.toOption.getD "").toName }
 
+def recipeOf (j : Json) : Recipe :=
+  let r := (j.getObjVal? "recipe").toOption.getD Json.null
+  let part (k : String) := (getArr r k).map fun t =>
+    { label := getStr t "label", tactic := getStr t "tactic", script := getStr t "script" : Tmpl }
+  { base := part "base", perLemma := part "per_lemma", joined := part "joined" }
+
 /-- Which base tactics work at all with these imports (section 7, missing support). -/
 def supportProbe (env : Environment) (hb : Nat) : IO (Array String × Json) := do
   let some ty := (do
@@ -244,6 +267,8 @@ unsafe def runJob (path : String) : IO Unit := do
   let hb := getNat job "step_heartbeats" 20000
   let budget := getNat job "budget_ms" 10000
   let maxLemmas := getNat job "max_lemmas" 8
+  let rc := recipeOf job
+  if rc.base.isEmpty then throw <| IO.userError "job has no recipe"
   let skip := (getArr job "skip").filterMap (·.getStr?.toOption)
   let support := (getArr job "support_imports").filterMap (·.getStr?.toOption) |>.map String.toName
   let (env, consts, _) ← loadModule mod support
@@ -267,7 +292,7 @@ unsafe def runJob (path : String) : IO Unit := do
         emit <| base.mergeObj (Json.mkObj [("event", "attempt"), ("outcome", "setup-failure"),
           ("why", "target name visible in its own environment")])
         continue
-      runGoal env tv.levelParams tv.type (condsOf t) hb budget maxLemmas offMod base
+      runGoal env tv.levelParams tv.type (condsOf t) rc hb budget maxLemmas offMod base
   -- controls: statements given as source text, elaborated in this environment
   for c in getArr job "controls" do
     let src := getStr c "statement"
@@ -295,7 +320,7 @@ unsafe def runJob (path : String) : IO Unit := do
         let s ← runScript env [] ty "script" sc hb
         emit <| base.mergeObj (Json.mkObj [("event", "control-script"), ("script", sc),
           ("result", s.json)])
-      runGoal env [] ty (condsOf c) hb budget maxLemmas offMod base
+      runGoal env [] ty (condsOf c) rc hb budget maxLemmas offMod base
 
 end LemmaReuse
 

@@ -335,6 +335,36 @@ def conditions_for(target: str, corpus: dict[str, Any], l2a: dict[str, int], mem
 SUPPORT_MODULES = ["Init.Grind", "Init.Omega"]
 
 
+def _t(label: str, tactic: str, script: str) -> dict[str, str]:
+    return {"label": label, "tactic": tactic, "script": script}
+
+
+_BASE_V1 = [_t("1", "simp", "intros; simp"), _t("2", "omega", "intros; omega"), _t("3", "grind", "intros; grind")]
+_APPLY = _t("4", "", "intros; apply {l} <;> assumption")
+_J5 = _t("5", "simp", "intros; simp [{ls}]")
+_J6 = _t("6", "grind", "intros; grind [{ls}]")
+# closers tried on the goals a lemma leaves behind
+_CLOSE = "(first | assumption | rfl | omega | (simp_all; done) | grind)"
+
+# v1 is the step list of section 7 of the plan. Later entries are development-only tuning candidates.
+# Every new closer or goal-splitting move used with lemmas also has a lemma-free base step, so
+# condition N keeps the same tactics.
+RECIPES: dict[str, dict[str, list[dict[str, str]]]] = {
+    "v1": {"base": _BASE_V1, "per_lemma": [_APPLY], "joined": [_J5, _J6]},
+    "v2": {
+        "base": _BASE_V1 + [_t("1b", "simp", "intros; simp_all"),
+                            _t("1c", "simp", "intros; (first | constructor | ext) <;> simp_all <;> omega")],
+        "per_lemma": [_APPLY,
+                      _t("4a", "", "intros; apply {l} <;> " + _CLOSE),
+                      _t("4r", "", "intros; rw [{l}] <;> " + _CLOSE),
+                      _t("4l", "", "intros; rw [← {l}] <;> " + _CLOSE),
+                      _t("4h", "", "intros; have := @{l}; simp_all <;> omega")],
+        "joined": [_J5, _t("5a", "simp", "intros; simp_all [{ls}]"),
+                   _t("5c", "simp", "intros; (first | constructor | ext) <;> simp_all [{ls}] <;> omega"), _J6],
+    },
+}
+
+
 def support_imports(imports: dict[str, list[str]], module: str,
                     memo: dict[str, set[str]] | None = None) -> list[str]:
     """Section 7: a tactic's support module may be added only if it does not import the target's module.
@@ -396,7 +426,8 @@ def cmd_controls(a: argparse.Namespace) -> None:
     report = {}
     for m in a.modules.split(","):
         job = {"module": m, "split": "controls", "step_heartbeats": a.heartbeats, "budget_ms": 10000,
-               "max_lemmas": 8, "support_imports": support_imports(corpus["imports"], m), "targets": [],
+               "max_lemmas": a.max_lemmas, "recipe": RECIPES[a.recipe],
+               "support_imports": support_imports(corpus["imports"], m), "targets": [],
                "controls": entries}
         jp = Path(a.out) / f"controls.{m}.json"
         jp.parent.mkdir(parents=True, exist_ok=True)
@@ -437,6 +468,7 @@ def cmd_jobs(a: argparse.Namespace) -> None:
             m = th[n]["module"]
             j = jobs.setdefault(f"{split}.{m}", {"module": m, "split": split, "step_heartbeats": a.heartbeats,
                                                   "budget_ms": a.budget_ms, "max_lemmas": a.max_lemmas,
+                                                  "recipe": RECIPES[a.recipe], "recipe_name": a.recipe,
                                                   "support_imports": support_imports(corpus["imports"], m),
                                                   "targets": []})
             j["targets"].append({"target": n, "family": family_of(m), "split": split,
@@ -493,7 +525,7 @@ def _run_one(job_path: Path, out_path: Path, wall_limit: float) -> None:
                 if x.get("event") == "attempt" and not x.get("control"):
                     seen_conds.add(x.get("condition"))
                     last = time.monotonic()
-                    if seen_conds >= set(CONDITIONS) or "condition" not in x:
+                    if seen_conds >= {c["name"] for c in targets[x["target"]]["conditions"]} or "condition" not in x:
                         done.add(x["target"])
                     x["retrieval_cpu_s"] = next((c["retrieval_cpu_s"] for c in targets[x["target"]]["conditions"]
                                                  if c["name"] == x.get("condition")), 0.0)
@@ -502,7 +534,7 @@ def _run_one(job_path: Path, out_path: Path, wall_limit: float) -> None:
                 f.flush()
             p.wait()
             if killed and current in targets:
-                for c in CONDITIONS:
+                for c in [k["name"] for k in targets[current]["conditions"]]:
                     if c not in seen_conds:
                         f.write(json.dumps({"event": "attempt", "target": current, "module": job["module"],
                                             "family": family_of(job["module"]), "split": job["split"],
@@ -521,6 +553,8 @@ def _run_one(job_path: Path, out_path: Path, wall_limit: float) -> None:
 
 def cmd_run(a: argparse.Namespace) -> None:
     jobs = sorted(Path(a.jobs).glob(f"{a.split}.*.json"))
+    if a.split == "test":
+        check_frozen(jobs, HERE / "frozen.json")
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     from concurrent.futures import ThreadPoolExecutor
@@ -583,6 +617,128 @@ def bootstrap(pt: dict[str, dict[str, tuple[int, float]]], module_of: dict[str, 
     return (point, stats[int(0.025 * n)], stats[int(0.975 * n) - 1])
 
 
+def jobs_digest(job: dict[str, Any]) -> str:
+    """SHA-256 of a job without the measured retrieval times."""
+    j = json.loads(json.dumps(job))
+    for t in j["targets"]:
+        for c in t["conditions"]:
+            c.pop("retrieval_cpu_s", None)
+    return hashlib.sha256(json.dumps(j, sort_keys=True).encode()).hexdigest()
+
+
+def file_digest(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+VERDICT_RULE = (
+    "beat = the 95% module-bootstrap interval of the difference is wholly above zero (below zero for cost). "
+    "Supported: M100-R100 proved >= 0.05 and beats; M100 cost beats N and R100; M100 beats M25 on proved. "
+    "Reuse without growth: the first two, not the third. Not supported: M100 does not beat R100 on proved. "
+    "Unclear: anything else."
+)
+
+
+def verdict(comps: dict[str, tuple[float, float, float]]) -> str:
+    d, lo, _ = comps["M100-R100 proved"]
+    first = d >= 0.05 and lo > 0
+    cost = comps["M100-N cost"][2] < 0 and comps["M100-R100 cost"][2] < 0
+    if lo <= 0:
+        return "Not supported"
+    if first and cost:
+        return "Supported" if comps["M100-M25 proved"][1] > 0 else "Reuse without growth"
+    return "Unclear"
+
+
+def cmd_freeze(a: argparse.Namespace) -> None:
+    corpus = json.loads(Path(a.corpus).read_text())
+    sel = json.loads(Path(a.selection).read_text())
+    jobs = {p.stem: json.loads(p.read_text()) for p in sorted(Path(a.jobs).glob("test.*.json"))}
+    if not jobs:
+        raise SystemExit("no test jobs")
+    any_job = next(iter(jobs.values()))
+    mem = {m: {f"{k}": memory_modules(corpus["imports"], m, f, a.mem_salt) for k, f in FRACTIONS.items()}
+           for m in sorted({j["module"] for j in jobs.values()})}
+    frozen = {
+        "lean": "4.35.0", "commit": a.commit, "created_by": "lemma_reuse.py freeze",
+        "targets": {t["target"]: t["statement_hash"] for j in jobs.values() for t in j["targets"]},
+        "salts": {"split": sel["split_salt"], "pick": sel["pick_salt"], "memory": a.mem_salt, "random_seed": a.seed},
+        "recipe_name": any_job["recipe_name"], "recipe": any_job["recipe"],
+        "limits": {"step_heartbeats": any_job["step_heartbeats"], "budget_ms": any_job["budget_ms"],
+                   "max_lemmas": any_job["max_lemmas"], "candidates": CANDIDATES, "wall_s": 60},
+        "support_modules": SUPPORT_MODULES, "conditions": CONDITIONS, "verdict_rule": VERDICT_RULE,
+        "code_sha256": {n: file_digest(HERE / n) for n in ("Runner.lean", "lemma_reuse.py", "controls.json")},
+        "job_sha256": {k: jobs_digest(j) for k, j in jobs.items()},
+        "memory_modules_sha256": hashlib.sha256(json.dumps(mem, sort_keys=True).encode()).hexdigest(),
+        "memory_modules": mem,
+    }
+    Path(a.out).write_text(json.dumps(frozen, indent=1))
+    print(json.dumps({"targets": len(frozen["targets"]), "jobs": len(jobs)}))
+
+
+def check_frozen(jobs: list[Path], frozen_path: Path) -> None:
+    """G5: a test run needs a committed frozen.json that matches the code and the jobs."""
+    fz = json.loads(frozen_path.read_text())
+    for n, d in fz["code_sha256"].items():
+        if file_digest(HERE / n) != d:
+            raise SystemExit(f"G5: {n} differs from frozen.json")
+    got = {p.stem: jobs_digest(json.loads(p.read_text())) for p in jobs}
+    if got != fz["job_sha256"]:
+        raise SystemExit("G5: jobs differ from frozen.json")
+    r = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", str(frozen_path)], cwd=HERE, check=False)
+    t = subprocess.run(["git", "ls-files", "--error-unmatch", str(frozen_path)], cwd=HERE, check=False,
+                       capture_output=True)
+    if r.returncode or t.returncode:
+        raise SystemExit("G5: frozen.json is not committed")
+
+
+def cmd_verify(a: argparse.Namespace) -> None:
+    """Second check: each distinct (target, winning script) again, alone, in a fresh process."""
+    jobs: dict[str, dict[str, Any]] = {}
+    for p in Path(a.jobs).glob(f"{a.split}.*.json"):
+        j = json.loads(p.read_text())
+        jobs[j["module"]] = j
+    wins: set[tuple[str, str, str]] = set()
+    for x in load_attempts(Path(p) for p in a.attempts):
+        if x["outcome"] == "proved":
+            s = next(s for s in x["steps"] if s["ok"])
+            wins.add((x["module"], x["target"], s["script"]))
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+
+    def one(item: tuple[int, tuple[str, str, str]]) -> dict[str, Any]:
+        i, (m, t, script) = item
+        j = dict(jobs[m])
+        j["recipe"] = {"base": [_t("v", "", script)], "per_lemma": [], "joined": []}
+        j["targets"] = [{"target": t, "conditions": [{"name": "N", "candidates": []}]}]
+        jp = out / f"v{i}.json"
+        jp.write_text(json.dumps(j))
+        r = subprocess.run(["lean", "--run", str(HERE / "Runner.lean"), "run", str(jp)], capture_output=True,
+                           text=True, env=lean_env(), check=False, timeout=600)
+        rows = [json.loads(l) for l in r.stdout.splitlines() if l.startswith("{")]
+        ok = any(x.get("event") == "attempt" and x.get("outcome") == "proved" for x in rows)
+        return {"target": t, "script": script, "confirmed": ok}
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(a.workers) as ex:
+        res = list(ex.map(one, enumerate(sorted(wins))))
+    (out / "second_check.json").write_text(json.dumps(res, indent=1))
+    print(json.dumps({"checked": len(res), "confirmed": sum(r["confirmed"] for r in res),
+                      "not_confirmed": [r["target"] for r in res if not r["confirmed"]]}))
+
+
+def single_lemma_targets(rows: list[dict[str, Any]]) -> set[str]:
+    """Targets some condition solved with one lemma (a per-lemma step, label 4*)."""
+    return {x["target"] for x in rows if x["outcome"] == "proved" and str(x.get("step", "")).startswith("4")}
+
+
+def rates(pt: dict[str, dict[str, tuple[int, float]]]) -> dict[str, list[float]]:
+    out = {}
+    for c in CONDITIONS:
+        v = [x[c] for x in pt.values() if c in x]
+        out[c] = [sum(p for p, _ in v) / max(1, len(v)), sum(k for _, k in v) / max(1, len(v))]
+    return out
+
+
 def cmd_analyze(a: argparse.Namespace) -> None:
     rows = load_attempts(Path(p) for p in a.attempts)
     pt = per_target(rows)
@@ -597,7 +753,19 @@ def cmd_analyze(a: argparse.Namespace) -> None:
                           ("O", "R100", 0), ("M100", "N", 0)]:
         comps[f"{aa}-{bb} {'proved' if idx == 0 else 'cost'}"] = bootstrap(pt, module_of, aa, bb, idx, a.boot)
     setup = sum(1 for x in rows if x["outcome"] == "setup-failure") / max(1, len(rows))
-    res = {"targets": len(pt), "attempts": len(rows), "proved_rate": rate, "mean_cost_s": cost,
+    fam = {x["target"]: family_of(x["module"]) for x in rows}
+    by_family = {}
+    for f in sorted(set(fam.values())):
+        sub = {t: v for t, v in pt.items() if fam[t] == f}
+        by_family[f] = {"targets": len(sub), "proved": {c: round(r[0], 3) for c, r in rates(sub).items()}}
+    single = single_lemma_targets(rows)
+    rest = {t: v for t, v in pt.items() if t not in single}
+    lost = sorted(t for t, v in pt.items() if v.get("M100", (0,))[0] == 0 and (v.get("N", (0,))[0] or v.get("R100", (0,))[0]))
+    res = {"targets": len(pt), "attempts": len(rows), "verdict": verdict(comps), "by_family": by_family,
+           "single_lemma_targets": len(single),
+           "without_single_lemma": {"targets": len(rest), "proved": {c: r[0] for c, r in rates(rest).items()},
+                                    "M100-R100 proved": bootstrap(rest, module_of, "M100", "R100", 0, a.boot)},
+           "lost_by_M100": lost, "proved_rate": rate, "mean_cost_s": cost,
            "comparisons": comps, "setup_failure_share": setup,
            "outcomes": {f"{k[0]}:{k[1]}": v for k, v in sorted(outcomes.items(), key=str)}}
     print(json.dumps(res, indent=1))
@@ -623,13 +791,23 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--splits", default="dev"); p.add_argument("--mem-salt", default="lemma-reuse-memory-v1")
     p.add_argument("--seed", default="lemma-reuse-random-v1"); p.add_argument("--heartbeats", type=int, default=20000)
     p.add_argument("--budget-ms", type=int, default=10000); p.add_argument("--max-lemmas", type=int, default=8)
+    p.add_argument("--recipe", default="v1", choices=sorted(RECIPES))
     p.set_defaults(f=cmd_jobs)
     p = sp.add_parser("controls"); p.add_argument("--corpus", required=True); p.add_argument("--out", required=True)
     p.add_argument("--modules", default="Init.Data.Nat.Lemmas,Init.Data.List.Perm,Std.Data.HashMap.Lemmas")
-    p.add_argument("--heartbeats", type=int, default=20000); p.set_defaults(f=cmd_controls)
+    p.add_argument("--heartbeats", type=int, default=20000); p.add_argument("--recipe", default="v1", choices=sorted(RECIPES))
+    p.add_argument("--max-lemmas", type=int, default=8); p.set_defaults(f=cmd_controls)
     p = sp.add_parser("run"); p.add_argument("--jobs", required=True); p.add_argument("--out", required=True)
     p.add_argument("--split", default="dev"); p.add_argument("--workers", type=int, default=3)
     p.add_argument("--wall", type=float, default=60.0); p.set_defaults(f=cmd_run)
+    p = sp.add_parser("freeze")
+    for k in ("corpus", "selection", "jobs", "commit", "out"):
+        p.add_argument(f"--{k}", required=True)
+    p.add_argument("--mem-salt", default="lemma-reuse-memory-v1"); p.add_argument("--seed", default="lemma-reuse-random-v1")
+    p.set_defaults(f=cmd_freeze)
+    p = sp.add_parser("verify"); p.add_argument("attempts", nargs="+")
+    p.add_argument("--jobs", required=True); p.add_argument("--out", required=True); p.add_argument("--split", default="test")
+    p.add_argument("--workers", type=int, default=3); p.set_defaults(f=cmd_verify)
     p = sp.add_parser("analyze"); p.add_argument("attempts", nargs="+"); p.add_argument("--boot", type=int, default=10000)
     p.set_defaults(f=cmd_analyze)
     a = ap.parse_args(argv)
