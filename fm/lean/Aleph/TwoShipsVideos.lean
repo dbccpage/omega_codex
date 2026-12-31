@@ -25,7 +25,9 @@ Results, all exact over `Int`, kernel axioms at most `propext`/`Quot.sound`:
   accelerometer.
 * `turner_first_two_leg`: the same ordering for every two-leg reunion with an
   outbound `k > 1` and a return `k < 1` (continuous model; reading it from integer
-  film frames needs the sampling condition checked in Rust).
+  film frames needs the switch to fall on a whole frame).
+* `interval_changes_only_at_switch`: the film decoder. When the switch falls on a whole
+  frame, the arrival interval changes there and nowhere else.
 * `tick_cochain_not_exact`: on the triangle `O → turn → R → O` the elapsed-tick
   cochain has period `-(k-1)^2 j`, so it has no potential (`CyclePeriod`). The
   mismatch is a holonomy in the cochain sense.
@@ -184,6 +186,71 @@ theorem turner_first_two_leg {a b c d t1 t2 : Int} (hb : 0 < b) (hab : b < a) (h
 theorem switch_fractions_equal_without_motion (j : Int) :
     halfTrip 1 j * homeTicks 1 j = aWatchesOut 1 j * travTicks 1 j := by
   unfold halfTrip homeTicks aWatchesOut travTicks; poly_omega
+
+/-! ### Reading the switch from the frames alone -/
+
+/-- Arrival time of frame `n` when the frames up to `m` arrive `a` apart and the later
+ones `b` apart. This is the sampling condition: the switch falls on a whole frame. -/
+def filmFrame (a b m n : Int) : Int := if n ≤ m then a * n else a * m + b * (n - m)
+
+/-- The interval between arrivals changes at frame `m` and at no other frame. So the
+frames alone give the switch, whenever the film runs past it. -/
+theorem interval_changes_only_at_switch (a b m n : Int) :
+    filmFrame a b m (n + 1) - filmFrame a b m n ≠ filmFrame a b m n - filmFrame a b m (n - 1) ↔
+      a ≠ b ∧ n = m := by
+  have h1 : a * (n + 1) = a * n + a := by rw [Int.mul_add, Int.mul_one]
+  have h2 : a * (n - 1) = a * n - a := by rw [Int.mul_sub, Int.mul_one]
+  have h3 : b * (n + 1 - m) = b * (n - m) + b := by
+    rw [show n + 1 - m = (n - m) + 1 by omega, Int.mul_add, Int.mul_one]
+  have h4 : b * (n - 1 - m) = b * (n - m) - b := by
+    rw [show n - 1 - m = (n - m) - 1 by omega, Int.mul_sub, Int.mul_one]
+  rcases Int.lt_trichotomy n m with h | h | h
+  · have c1 : n + 1 ≤ m := by omega
+    have c2 : n ≤ m := by omega
+    have c3 : n - 1 ≤ m := by omega
+    simp only [filmFrame, ite_eq_left c1, ite_eq_left c2, ite_eq_left c3, h1, h2]
+    constructor
+    · intro k; exact absurd (by omega) k
+    · intro ⟨_, k⟩; omega
+  · subst h
+    have c1 : ¬ n + 1 ≤ n := by omega
+    have c2 : n ≤ n := by omega
+    have c3 : n - 1 ≤ n := by omega
+    simp only [filmFrame, ite_eq_right c1, ite_eq_left c2, ite_eq_left c3, h2, h3, Int.sub_self, Int.mul_zero]
+    constructor
+    · intro k; exact ⟨by omega, trivial⟩
+    · intro ⟨k, _⟩; omega
+  · have c1 : ¬ n + 1 ≤ m := by omega
+    have c2 : ¬ n ≤ m := by omega
+    simp only [filmFrame, ite_eq_right c1, ite_eq_right c2, h3, h4]
+    by_cases c3 : n - 1 ≤ m
+    · have e : n - m = 1 := by omega
+      have e' : n - 1 = m := by omega
+      simp only [e, e', Int.mul_one]
+      constructor
+      · intro k; exact absurd (by omega) k
+      · intro ⟨_, k⟩; omega
+    · simp only [ite_eq_right c3]
+      constructor
+      · intro k; exact absurd (by omega) k
+      · intro ⟨_, k⟩; omega
+
+/-- On the symmetric trip, arrival times scaled by `k`: home's film changes at the
+traveller's frame `k j`, seen at home tick `k² j`; the traveller's film changes at home's
+frame `j`, seen at own tick `k j`. Both films end at the reunion readings, so the film
+fractions are the trajectory fractions of `turner_sees_switch_first`. -/
+theorem films_give_trajectory_switch (k j : Int) :
+    filmFrame (k * k) 1 (k * j) (k * j) = k * aWatchesOut k j ∧
+    filmFrame k 1 j j = halfTrip k j := by
+  constructor
+  · simp only [filmFrame, ite_eq_left (Int.le_refl _), aWatchesOut]
+    simp only [Int.mul_comm, Int.mul_left_comm]
+  · simp only [filmFrame, ite_eq_left (Int.le_refl _), halfTrip]
+/-- A film that stops at or before the switch shows one interval only. -/
+theorem short_film_shows_no_switch (a b m n : Int) (h : n + 1 ≤ m) :
+    filmFrame a b m (n + 1) - filmFrame a b m n = a := by
+  have c : n ≤ m := by omega
+  simp only [filmFrame, ite_eq_left h, ite_eq_left c, Int.mul_add, Int.mul_one]; omega
 
 /-! ## The mismatch is a holonomy of the tick record, not a curvature -/
 

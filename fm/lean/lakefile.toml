@@ -1090,6 +1090,14 @@ name = "TwoShipsClocksSource"
 roots = ["Aleph.TwoShipsClocks"]
 
 [[lean_lib]]
+name = "TwoShipsReggeSource"
+roots = ["Aleph.TwoShipsRegge"]
+
+[[lean_lib]]
+name = "TwoShipsClaimsSource"
+roots = ["Aleph.TwoShipsClaims"]
+
+[[lean_lib]]
 name = "IndependentComparison"
 roots = ["Aleph.«0.8.6.2.0.IndependentComparison»"]
 

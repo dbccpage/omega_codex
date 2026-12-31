@@ -2,7 +2,7 @@
 # Two gravitating clocks: the mixed phase and the reunion score
 
 Finite exact companion of the Rust crate `src/physics/relativity/two_ships`
-(Two Ships, section 8). Two clocks each carry one energy bit. A joint phase acts
+(claims TS-C-01–12 of `atlas/ANA-200-SR-GR/paper.md`). Two clocks each carry one energy bit. A joint phase acts
 only when both bits are high.
 
 * `mixed_reset`, `mixed_zero_iff`: the mixed difference of a 2×2 phase table is
@@ -31,6 +31,12 @@ only when both bits are high.
   measure-and-feedback rival reaches it.
 * `couplings_fit_any_pair`: two free couplings fit any two readings.
   `shared_coupling_factorizes`: one shared coupling obeys `χ_AB χ_CD = χ_AC χ_BD`.
+* `leak_multiplies_coherence`, `coherence_budget`: a leaked branch record multiplies each
+  ship's coherence, and `S = √2(v_A + v_B)` at half a turn.
+* `bus_is_joint_phase`: a fixed-background bus makes the same state.
+* `partner_bit_deficit`, `arc_choice_matters`, `spread_choice_matters`: the shared averaging
+  operation, and the two free choices in the archived triangle script.
+* `strontium_time`, `gap_for_a_year_and_a_second`: the interaction time in SI integers.
 
 These are statements about finite amplitudes and integer polynomials. None of them
 is about gravity. AuthorityEffect: None.
@@ -283,5 +289,139 @@ theorem shared_coupling_factorizes (g a b c d : Int) :
 /-- A rival with its own coupling per pair need not factorize. -/
 theorem free_pair_couplings_need_not : ∃ ab cd ac bd : Int, ab * cd ≠ ac * bd :=
   ⟨2, 1, 1, 1, by decide⟩
+
+/-! ## Leaked branch records -/
+
+def scale (x : Int) (p : C) : C := (x * p.1, x * p.2)
+theorem dotRe_scale (x y : Int) (p q : C) :
+    dotRe (scale x p) (scale y q) = (x * y) * dotRe p q := by
+  simp only [dotRe, scale, Int.mul_add, Int.mul_assoc, Int.mul_left_comm]
+
+/-- A pointer beside each ship: branch `j` of Alice leaves the pointer in the plane vector
+`eA j`, branch `k` of Bob in `eB k`. Component `(α, β)` of the joint state. -/
+def leaked (p : Bool → Bool → C) (eA eB : Bool → Bool → Int) (α β j k : Bool) : C :=
+  scale (eA j α * eB k β) (p j k)
+def overlap (e : Bool → Bool → Int) (j j' : Bool) : Int :=
+  e j false * e j' false + e j true * e j' true
+/-- Reading that ignores the pointers: sum over their components. -/
+def unread (f : (Bool → Bool → C) → Int) (p : Bool → Bool → C) (eA eB : Bool → Bool → Int) :
+    Int :=
+  f (leaked p eA eB false false) + f (leaked p eA eB false true) +
+    f (leaked p eA eB true false) + f (leaked p eA eB true true)
+
+theorem sum_products (x x' y y' z z' w w' d : Int) :
+    ((x * z) * (y * w)) * d + ((x * z') * (y * w')) * d + ((x' * z) * (y' * w)) * d +
+      ((x' * z') * (y' * w')) * d = ((x * y + x' * y') * (z * w + z' * w')) * d := by poly_omega
+
+/-- The leak multiplies each off-diagonal reading by the overlap of the two pointer
+states: Alice's coherence in `XZ`, Bob's in `ZX`. Pointer lengths squared are `m`. -/
+theorem leak_multiplies_coherence (p : Bool → Bool → C) (eA eB : Bool → Bool → Int) (m : Int)
+    (ha : ∀ j, overlap eA j j = m) (hb : ∀ k, overlap eB k k = m) :
+    unread XZ p eA eB = (overlap eA false true * m) * XZ p ∧
+      unread ZX p eA eB = (overlap eB false true * m) * ZX p := by
+  have a0 := sum_products (eA false false) (eA false true) (eA true false) (eA true true)
+    (eB false false) (eB false true) (eB false false) (eB false true)
+    (dotRe (p false false) (p true false))
+  have a1 := sum_products (eA false false) (eA false true) (eA true false) (eA true true)
+    (eB true false) (eB true true) (eB true false) (eB true true)
+    (dotRe (p false true) (p true true))
+  have b0 := sum_products (eA false false) (eA false true) (eA false false) (eA false true)
+    (eB false false) (eB false true) (eB true false) (eB true true)
+    (dotRe (p false false) (p false true))
+  have b1 := sum_products (eA true false) (eA true true) (eA true false) (eA true true)
+    (eB false false) (eB false true) (eB true false) (eB true true)
+    (dotRe (p true false) (p true true))
+  have hB0 := hb false
+  have hB1 := hb true
+  have hA0 := ha false
+  have hA1 := ha true
+  simp only [overlap] at hB0 hB1 hA0 hA1
+  rw [hB0] at a0
+  rw [hB1] at a1
+  rw [hA0] at b0
+  rw [hA1] at b1
+  have f (k t : Int) : k * (2 * t) = 2 * (k * t) := Int.mul_left_comm ..
+  constructor
+  · simp only [unread, XZ, leaked, dotRe_scale, overlap, Int.mul_sub, f]; omega
+  · rw [Int.mul_comm (overlap eB false true) m]
+    simp only [unread, ZX, leaked, dotRe_scale, overlap, Int.mul_sub, f]; omega
+
+/-- Half a turn on Alice's itinerary: `S = √2(v_A + v_B)`, with `v = overlap/m`. The norm
+of the joint state is `4n²m²`. -/
+theorem coherence_budget (n m : Int) (eA eB : Bool → Bool → Int)
+    (ha : ∀ j, overlap eA j j = m) (hb : ∀ k, overlap eB k k = m) :
+    2 * (-(unread XZ (aliceTravels n (-n) 0) eA eB) + unread ZX (aliceTravels n (-n) 0) eA eB) =
+      2 * ((overlap eA false true * m + overlap eB false true * m) * (4 * (n * n))) := by
+  have h := leak_multiplies_coherence (aliceTravels n (-n) 0) eA eB m ha hb
+  have x : XZ (aliceTravels n (-n) 0) = -(4 * (n * n)) := by
+    rw [xz_alice, Int.mul_neg]; omega
+  have z : ZX (aliceTravels n (-n) 0) = 4 * (n * n) := by
+    rw [zx_alice, Int.mul_neg]; omega
+  rw [h.1, h.2, x, z, Int.mul_neg, Int.neg_neg, Int.add_mul]
+
+/-- Equal coherences `v/m`: above `√2` needs `v/m > 1/2`; above `2` needs `(v/m)² > 1/2`.
+`S² = 2(2v/m)²`. -/
+theorem equal_coherence_thresholds (v m : Int) :
+    (m < v + v ↔ m < 2 * v) ∧ (4 * (m * m) < 2 * (4 * (v * v)) ↔ m * m < 2 * (v * v)) := by
+  constructor <;> constructor <;> intro h <;> omega
+
+/-! ## The hidden bus -/
+
+def conj (p : C) : C := (p.1, -p.2)
+/-- A bus gives `half` to each excited clock and takes one `half` back when the two bits
+differ. Factors not applied are written as the length `n`. -/
+def bus (half : C) (n : Int) (j k : Bool) : C :=
+  cmul (cmul (if j then half else (n, 0)) (if k then half else (n, 0)))
+    (if xor j k then conj half else (n, 0))
+
+/-- The bus is the joint phase `half²` on `|11⟩` and nothing else: the same state as the
+gravitational account, on every itinerary and for every reading made at the ships. -/
+theorem bus_is_joint_phase (n c s : Int) (h : c * c + s * s = n * n) (j k : Bool) :
+    bus (c, s) n j k =
+      cmul (n, 0) (if j && k then cmul (c, s) (c, s) else (n * n, 0)) := by
+  cases j <;> cases k <;> apply Prod.ext <;>
+    simp only [bus, cmul, conj, Bool.false_eq_true, Bool.xor_false, Bool.xor_true, Bool.not_true,
+      Bool.not_false, Bool.and_false, Bool.and_true, Bool.false_and, Bool.true_and, ite_true,
+      ite_false, Int.mul_zero, Int.zero_mul, Int.sub_zero, Int.add_zero, Int.zero_add]
+  all_goals first
+    | rfl
+    | (simp only [Int.mul_comm, Int.mul_left_comm]; done)
+    | (rw [← h]; poly_omega)
+    | poly_omega
+
+/-! ## Averaging a phase over what the record leaves out -/
+
+/-- `1 − |½(1 + e^{iχ})|² = (1 − cos χ)/2`, scale `4n²`. With `score_alice` this is
+`S = 2√2 D`. -/
+theorem partner_bit_deficit (n c s : Int) (h : c * c + s * s = n * n) :
+    4 * (n * n) - ((n + c) * (n + c) + s * s) = 2 * (n * n - n * c) := by
+  simp only [Int.add_mul, Int.mul_add, Int.mul_comm c n]; omega
+/-- Squared arc amplitudes `n² sin²(π/n)/π²`: `9/π²` for a sixth of a turn, `27/(4π²)` for
+a third. No value `p` of `π²` makes them equal. -/
+theorem arc_choice_matters (p : Int) : 4 * (p - 9) ≠ 4 * p - 27 := by omega
+/-- `4π` and `2π²` differ for every ratio `a/b > 2`. -/
+theorem spread_choice_matters (a b : Int) (hb : 0 < b) (h : 2 * b < a) :
+    4 * (a * b) ≠ 2 * (a * a) := by
+  have := Int.mul_lt_mul_of_pos_left h (show 0 < a by omega)
+  rw [Int.mul_left_comm] at this
+  omega
+
+/-! ## Interaction time in SI units
+
+`T_π = h R c⁴/(2 G ε²)` with `h = 662607015e−42`, `G = 667430e−16`, `c = 299792458`,
+`R = 10⁻³`, and `ε = hν` for a clock of frequency `ν`. -/
+
+/-- Strontium, `ν = 429228004229873`: between `4.9e44` and `5.0e44` seconds. -/
+theorem strontium_time :
+    49 * 10 ^ 43 * (2 * 667430 * 662607015 * 429228004229873 ^ 2) < 299792458 ^ 4 * 10 ^ 55 ∧
+      299792458 ^ 4 * 10 ^ 55 < 50 * 10 ^ 43 * (2 * 667430 * 662607015 * 429228004229873 ^ 2) := by
+  decide
+/-- `ε² = hRc⁴/(2GT)`. One Julian year needs a gap between `1.12` and `1.13` joules, one
+second between `6.33` and `6.34` kilojoules. -/
+theorem gap_for_a_year_and_a_second :
+    (112 ^ 2 * (2 * 667430 * 31557600 * 10 ^ 25) < 662607015 * 299792458 ^ 4 ∧
+      662607015 * 299792458 ^ 4 < 113 ^ 2 * (2 * 667430 * 31557600 * 10 ^ 25)) ∧
+    (633 ^ 2 * (2 * 667430 * 10 ^ 31) < 662607015 * 299792458 ^ 4 ∧
+      662607015 * 299792458 ^ 4 < 634 ^ 2 * (2 * 667430 * 10 ^ 31)) := by decide
 
 end Aleph.TwoShipsClocks
