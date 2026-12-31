@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §4.2  
 **Claim ID:** CODA-06
 
+**What is proved here:** CODA-06 and the three example rows have Lean proofs. Statements about the Python checker are descriptions of code, not theorems. Section 3 gives analogies.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -36,7 +38,7 @@ FOC outcomes can be independently verified by supplying a matching **dual witnes
 1. **CODA-06 (Matching Dual Bound):**
    - **Theorem:** Suppose $r = x + d_0 f$, a covector $y$ satisfies $y \cdot d_0 = 0$ and $|y_i| \le w_i$, and $y(x) = \|r\|_{1,w}$. Then $f$ is an optimal repair and that common value equals $\Phi_1([x])$.
    - **Proof:** For every $g$, annihilation gives $y(x + d_0 g) = y(x)$, while coordinate bounds give $y(x + d_0 g) \le \|x + d_0 g\|_{1,w}$. The supplied repair attains this lower bound.
-   - **Status:** Lean theorem [`matching_dual_bound`](../lean4/LevelClaimsMathlib.lean#L154), over the reals with finitely many coordinates. Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorem [`matching_dual_bound`](../lean4/LevelClaimsMathlib.lean#L154), over the reals with finitely many coordinates. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 2. **Worked Examples (Exact Rational):**
    The packet is $C^1 = \mathbb{R}^3$, $d_0(t) = (t,0,0)$, $d_1(a,b,c) = c$, $a_2 = 0$, all weights 1. For input $(a,b,c)$ the repair is $f=-a$, the residual $(0,b,c)$, the dual witness $y = (0, \operatorname{sgn} b, \operatorname{sgn} c)$, and $\Phi_1 = |b|+|c|$, $\Gamma_2 = |c|$.

@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §4.1  
 **Claim ID:** CODA-05
 
+**What is proved here:** CODA-05 has a Lean proof over the reals. The grade names and their readings are declared labels. Section 3 is an analogy, not a proof.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -52,7 +54,7 @@ FOC is an algebraic extension in CODA: it adds finite-dimensional real vector sp
    The fourth sign pattern, $\Phi_1 = 0$ with $\Gamma_2 > 0$, cannot occur: $\Phi_1 = 0$ and positive weights give $x = -d_0 f$ for some $f$, so $d_1 x = -d_1 d_0 f = 0$.
 
    - **Terms:** finitely many coordinates, strictly positive weights, linear repair subspaces (which are closed), $d_1 d_0 = 0$.
-   - **Status:** Lean theorem [`trichotomy`](../lean4/LevelClaimsMathlib.lean#L126); attainment [`qval_attained`](../lean4/LevelClaimsMathlib.lean#L75); zero exactly on the repair subspace [`qval_eq_zero_iff`](../lean4/LevelClaimsMathlib.lean#L85); dependence on the class only [`values_class_invariant`](../lean4/LevelClaimsMathlib.lean#L145). Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorem [`trichotomy`](../lean4/LevelClaimsMathlib.lean#L126); attainment [`qval_attained`](../lean4/LevelClaimsMathlib.lean#L75); zero exactly on the repair subspace [`qval_eq_zero_iff`](../lean4/LevelClaimsMathlib.lean#L85); dependence on the class only [`values_class_invariant`](../lean4/LevelClaimsMathlib.lean#L145). The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
    - **Not proved:** that a minimum for rational data is attained at a rational point, and any algorithm that computes the minima. The companion code implements one explicit packet.
 
 ---

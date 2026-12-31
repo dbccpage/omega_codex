@@ -3,24 +3,31 @@
 All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0.
 
 - `lake build` here builds [AnomalonV000.lean](AnomalonV000.lean), [OnlineMemory.lean](OnlineMemory.lean),
-  [AuditRepairs.lean](AuditRepairs.lean) and [Recovery.lean](Recovery.lean) with the modules they import. No Mathlib.
-- `lake exe cache get && lake build` in [mathlib](mathlib) builds the 22 files that import Mathlib v4.35.0,
-  and [CoreFinsetBridge.lean](CoreFinsetBridge.lean), which derives a Mathlib file's main theorems from the core ones.
+  [AuditRepairs.lean](AuditRepairs.lean), [LevelClaims.lean](LevelClaims.lean) and [Recovery.lean](Recovery.lean)
+  with the modules they import. No Mathlib.
+- `lake exe cache get && lake build` in [mathlib](mathlib) builds the files that need Mathlib v4.35.0: 22 developments,
+  [LevelClaimsMathlib.lean](LevelClaimsMathlib.lean), the six `Core*Bridge.lean` files below with the core modules they
+  use, and four files of [Aleph](../../../fm/lean/Aleph/SciencesTFQMPaper) that ANM-130 rests on.
 
 [AuditRepairs.lean](AuditRepairs.lean) holds the statements that replaced weaker, wrong or empty ones
-in the [2026-12-30 audit](../docs/audit_001.md). [Recovery.lean](Recovery.lean) holds the claims recovered
+in the [2026-12-30 audit](../docs/audit_001.md). The two `LevelClaims` files prove the mathematical claims of the
+[level notes](../levels). [Recovery.lean](Recovery.lean) holds the claims recovered
 from the discussions. Their records and replay script were later removed; see
 [recovered_mathematics](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/RECOVERY_REPORT.md).
 
 ## Owners of repeated results
 
-| Core file, the owner | Mathlib file with the same results | Relation |
-|---|---|---|
-| Acquisition | MonotoneAcquisition | Main theorems derived in CoreFinsetBridge |
-| Acquisition | OptimalCounterexampleAcquisition | Same statements over `Finset`, relation read by hand |
-| GeneralGlobalization | AcyclicGlobalization | Same statements, relation read by hand |
-| GeneralRepairAndGames | AdversarialRepair, ProtectedRepairCuts | Same statements, relation read by hand |
-| ObstructionRealization | ObstructionHypergraphRealization | Same statements over `Finset`, relation read by hand |
+In each pair the main theorems of the Mathlib file are derived from the core file. What is not derived is
+listed at the top of each bridge.
+
+| Core file, the owner | Mathlib file with the same results | Bridge | Terms |
+|---|---|---|---|
+| Acquisition | MonotoneAcquisition | [CoreFinsetBridge](CoreFinsetBridge.lean) | Finite types |
+| Acquisition | OptimalCounterexampleAcquisition | [CoreCegarBridge](CoreCegarBridge.lean) | Finite types |
+| ObstructionRealization | ObstructionHypergraphRealization | [CoreRealizationBridge](CoreRealizationBridge.lean) | Finite types |
+| GeneralGlobalization | AcyclicGlobalization | [CoreGlobalizationBridge](CoreGlobalizationBridge.lean) | Types in the lowest universe |
+| GeneralRepairAndGames | ProtectedRepairCuts | [CoreRepairCutsBridge](CoreRepairCutsBridge.lean) | Types in the lowest universe |
+| GeneralRepairAndGames | AdversarialRepair | [CoreGamesBridge](CoreGamesBridge.lean) | Types in the lowest universe |
 
 ## Not built
 

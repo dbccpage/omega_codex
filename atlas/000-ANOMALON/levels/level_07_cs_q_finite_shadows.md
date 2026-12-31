@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §6  
 **Claim IDs:** CODA-09, CODA-10
 
+**What is proved here:** CODA-09 and CODA-10 and the worked numbers have Lean proofs. The roles CS, Q and CS_Q are declared definitions. Section 3 gives analogies.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -40,7 +42,7 @@ Three related components address the boundary between finite observations and co
 1. **CODA-09 (The Sampling Collision):**
    - **Theorem:** On a nondegenerate compact real interval, a finite set of point samples does not determine the integral of every continuous function.
    - **Proof:** For sample nodes $x_1, \ldots, x_k$, set $h(x) = \prod_i (x - x_i)^2$ (with $h = 1$ if there are none). This polynomial vanishes at every node, is nonnegative, and is nonzero somewhere in the interval, so it has positive integral. Thus $f$ and $f + h$ have identical samples but different integrals.
-   - **Status:** Lean theorems [`sampling_collision`](../lean4/LevelClaimsMathlib.lean#L224) and [`no_integral_from_samples`](../lean4/LevelClaimsMathlib.lean#L239). Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorems [`sampling_collision`](../lean4/LevelClaimsMathlib.lean#L224) and [`no_integral_from_samples`](../lean4/LevelClaimsMathlib.lean#L239). The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
    - **Worked Example:** $f(x)=x$ on $[0, 10]$, samples at $\{0, 5, 10\}$, $h = [(x/10)(x/10 - 1/2)(x/10 - 1)]^2$, $\int_0^{10} h = 1/84$. Integrals: $50$ and $4201/84$. Lean: [`bump_samples`](../lean4/LevelClaimsMathlib.lean#L298), [`bump_integral`](../lean4/LevelClaimsMathlib.lean#L300), [`perturbed_integral`](../lean4/LevelClaimsMathlib.lean#L310).
 
 2. **CODA-10 (Affine Quadrature):**

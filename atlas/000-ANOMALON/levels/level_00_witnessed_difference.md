@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §2.1 (Witnessed Difference)  
 **Claim ID:** CODA-01
 
+**What is proved here:** CODA-01 has a Lean proof. The remarks on symmetry and quotients (section 2, items 2 and 4) are prose, and section 3 gives reading links, not proofs.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -43,7 +45,7 @@ CODA begins with a **witnessed irreflexive relation**: a carrier, a relation tha
 3. **CODA-01 (Inhabited Distinction):**
    - **Theorem:** The supplied elements satisfy $a \neq b$.
    - **Proof:** Substituting $a = b$ into $D(a,b)$ gives $D(a,a)$, contradicting irreflexivity. The witness $a$ also shows that the carrier is not empty.
-   - **Status:** Lean theorem [`witnessed_distinct`](../lean4/LevelClaims.lean#L27); detector form [`detector_pair_distinct`](../lean4/LevelClaims.lean#L33). No axioms. Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorem [`witnessed_distinct`](../lean4/LevelClaims.lean#L27); detector form [`detector_pair_distinct`](../lean4/LevelClaims.lean#L33). No axioms. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 4. **Detector Alternate Path:**
    - A detector $\delta : X \times X \to V$ with $\delta(x,x) = 0_V$ and $\delta(a,b) \neq 0_V$ defines a derived irreflexive relation $D_\delta(x,y) :\Leftrightarrow \delta(x,y) \neq 0_V$.

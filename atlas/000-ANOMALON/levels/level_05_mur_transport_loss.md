@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §5.1  
 **Claim ID:** CODA-07
 
+**What is proved here:** Only CODA-07 has a Lean proof. The loss ledger is a declared record format, the quantitative transport paragraph is prose, and section 3 gives analogies.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -41,7 +43,7 @@ MUR (Meta-Unifying Re-Presentation) concerns transport of representations betwee
    - **Terms:** $q' : X' \to Y$, $\bar{q}' : P' \to Y$, and the square above.
    - **Theorem:** If $q' = \bar{q}' \circ p'$, then $q' \circ F = \bar{q}' \circ f \circ p$.
    - **Proof:** Substitute the square identity into $q'(F(x)) = \bar{q}'(p'(F(x)))$.
-   - **Status:** Lean theorem [`transport_factor`](../lean4/LevelClaims.lean#L108). No axioms. Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorem [`transport_factor`](../lean4/LevelClaims.lean#L108). No axioms. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 3. **Loss Ledger** (a declared record format; nothing is proved about it):
    - **Erased** (distinction lost by transport)

@@ -2,6 +2,21 @@
 
 **AuthorityEffect:** None.
 
+## 1.9 (2026-12-31)
+
+**Proved.** ANM-126 to ANM-129: the pairs of files that audit 001 matched by reading are now joined by proofs.
+ANM-130: reaching a final word is undecidable for one fixed rule set over its finite alphabet.
+[LevelClaims.lean](lean4/LevelClaims.lean) and [LevelClaimsMathlib.lean](lean4/LevelClaimsMathlib.lean) prove the
+mathematical claims of the [level notes](levels).
+
+**Corrected.** The ten level notes, never audited before. Errors and their replacements are listed in
+[audit 002](docs/audit_002.md). The header of `Acquisition.lean` claimed a termination proof for `execCegarHS`;
+the proof is for `acquire`.
+
+**Repaired.** Aleph's default build target. The six fragments say at their top that they do not compile.
+
+**Not changed.** Targets 029 to 043 and ANM-112, 115 and 116 stay open.
+
 ## 1.8 (2026-12-30)
 
 **Audited.** Every ledger sentence was compared with the elaborated type of each declaration it cites.

@@ -120,6 +120,10 @@ theorem triangle_each_edge_satisfiable :
     (∃ a b : Bool, (a ^^ b) = false) ∧ (∃ b c : Bool, (b ^^ c) = false) ∧
       (∃ c a : Bool, (c ^^ a) = true) := by decide
 
+/-- An edge equation between two distinct vertices has a solution for either right-hand side. -/
+theorem edge_satisfiable (r : Bool) : ∃ a b : Bool, (a ^^ b) = r :=
+  ⟨false, r, Bool.false_xor r⟩
+
 def bools : List Bool := [false, true]
 
 /-- One edge equation has two solutions on its own two variables. -/
@@ -207,6 +211,7 @@ end AnomalonV000.LevelClaims
 #print axioms AnomalonV000.LevelClaims.transport_factor
 #print axioms AnomalonV000.LevelClaims.triangle_no_global_section
 #print axioms AnomalonV000.LevelClaims.triangle_each_edge_satisfiable
+#print axioms AnomalonV000.LevelClaims.edge_satisfiable
 #print axioms AnomalonV000.LevelClaims.solutions_on_the_edge
 #print axioms AnomalonV000.LevelClaims.solutions_on_three_vertices
 #print axioms AnomalonV000.LevelClaims.cycle_solvable_iff

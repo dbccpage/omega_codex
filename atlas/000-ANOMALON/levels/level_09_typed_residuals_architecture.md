@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §8, §10, §11  
 **Claim IDs:** CODA-13, CODA-17, CODA-18
 
+**What is proved here:** Nothing on this page has a Lean proof. CODA-13 is editorial, CODA-17 and CODA-18 are open, and the refutation of the point-span candidate is prose in the ANA-100 paper.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -40,7 +42,7 @@ CODA groups its material into eight named components under one authority archite
 | **MUR** | Representations, declared maps | Commuting comparisons, loss records | Transport need not be invertible. |
 | **OR** | Diagram, compatibility data | Global section or gluing obstruction | Local solvability alone is insufficient. |
 | **CS** | Observation family, refinement laws | Query-relative finite information | A family name supplies no limit theorem. |
-| **Q** | Analytic or completion data | Continuum model, scoped queries | No quantum/ontology theorem from the name. |
+| **Q** | Analytic or completion data | Continuum model, scoped queries | No quantum theorem from the name. |
 | **CS_Q** | Profile map, query | Factor on realized image or collision | Image factor is not a total inverse. |
 | **A** | Closure discipline, observer, remainder | Residual classification, next obligation | Remainder supplies neither origin nor authority. |
 

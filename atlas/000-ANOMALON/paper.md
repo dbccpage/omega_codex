@@ -1,7 +1,7 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.8 (2026-12-30), corrected against the Lean statements.
-**Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md)
+**AuthorityEffect:** None. **Version:** 1.9 (2026-12-31), open audit findings repaired.
+**Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
 
@@ -164,9 +164,9 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 123 |
+| Claims | 128 |
 | Backed by Lean core code | 103 |
-| Backed by Lean with Mathlib v4.35.0 | 16 |
+| Backed by Lean with Mathlib v4.35.0 | 21 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
 
@@ -174,12 +174,13 @@ Lean 4.35.0 builds all cited files from source. No declaration in either package
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
 sentence with the types it cites and corrected 23 of them or their terms. Six files in
 [lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
+Six files with Mathlib repeat results of core files. For each pair the main theorems now follow from the core
+([ANM-125](paper_claim_ledger.md#anm-125) to [ANM-129](paper_claim_ledger.md#anm-129)); three of the pairs only for types in the lowest universe.
 
 ## Open work
 
 - [Fifteen further problems](docs/campaign_029_043.md) that the audit found unanswered, written as independent prompts.
-- Recover or retire the six fragments listed in [lean4](lean4/README.md#not-built).
-- Bridge theorems for the four pairs of files that repeat each other (see the [audit](docs/audit_001.md#duplicates)).
+- Recover or retire the six fragments, each marked at its top as not compiled, listed in [lean4](lean4/README.md#not-built).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
 - Discovery of rules from samples (C15-099 and C15-105 in [Phase 2](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE2.md)).
 - Carrying a correction without a supplied law ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
@@ -209,7 +210,7 @@ The initial formalization performed four operations on the Anomalon Foundations 
 1. **What it supports.** The current package adds arbitrary-carrier fixed points, finite sure-winning belief policies, conditional finite FDP bounds, and a bounded-width solver that builds its own bag tables from a supplied decomposition. It also includes the Fugu 001–006 integration and checks the Semi-Thue simulation used in the CM28 reduction.
 2. **Where the terms matter.** Gluing assumes running intersection and edge coverage. Sure winning requires every feasible observation branch to progress. The FDP mean bounds require the stated support and gate conditions, and the finite e-value bound assumes the stated weighted mean bound.
 3. **Countermodels and source.** The [claim ledger](paper_claim_ledger.md) records the witnesses and exact axiom dependencies. The Fugu receipt (`fugu_integration_001_receipt.md`, not in the repository) records the integrated derivations.
-4. **Open measurements and proofs.** CM28 still needs an effective universal machine construction for an unconditional undecidability result in this formalization. CM27 has hash-verified historical token and lexical records, and semantic acceptance measurements remain open. The companion Rust parity crate remains deferred.
+4. **Open measurements and proofs.** CM28 still needs an effective universal machine construction for an unconditional undecidability result in the core package. With Mathlib, Aleph has one for a fixed rule set ([ANM-130](paper_claim_ledger.md#anm-130)). CM27 has hash-verified historical token and lexical records, and semantic acceptance measurements remain open. The companion Rust parity crate remains deferred.
 
 
 ### 2. Independent Audit of Pass-1 and Aleph Deduplication

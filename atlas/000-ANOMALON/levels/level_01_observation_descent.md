@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §2.2–2.3  
 **Claim IDs:** CODA-02, CODA-03
 
+**What is proved here:** CODA-02 and CODA-03 have Lean proofs. Section 3 is a reading link, not a proof.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -39,7 +41,7 @@ Once a witnessed distinction exists (Level 00), CODA adds an **observation** $p 
 2. **CODA-02 (Descent on the Image):**
    - **Theorem:** A unique image factor $\bar{q} : I \to Y$ exists if and only if $p(x) = p(y) \implies q(x) = q(y)$ for all $x, y$.
    - **Proof:** A factor sends equal observations to equal answers. The converse sets $\bar{q}(z) = q(x)$ for a chosen $x$ with $p(x) = z$; fiber constancy makes this independent of the choice, and every $z \in I$ has such an $x$, which gives uniqueness.
-   - **Status:** Lean theorem [`image_factor_iff`](../lean4/LevelClaims.lean#L43). It uses `Classical.choice` (to pick representatives) and `Quot.sound`. Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorem [`image_factor_iff`](../lean4/LevelClaims.lean#L43). It uses `Classical.choice` (to pick representatives) and `Quot.sound`. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 3. **CODA-03 (Collision Persistence):**
    - A **collision witness** is a pair $(x, y)$ with $p(x) = p(y)$ but $q(x) \neq q(y)$.

@@ -98,8 +98,8 @@ defaultFacets = ["extraDep"]
 name = "SpineNumberedReplays"
 roots = [
   "Aleph.«1.1.0.0.28.FiniteHermitianization»",
-  "Aleph.Sciences.Relativity.HappyMincut",
-  "Aleph.Sciences.Relativity.PatchInterval",
+  "Aleph.Sciences.HappyMincut",
+  "Aleph.Sciences.PatchInterval",
   "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»",
   "Aleph.«1.2.0.0.40.RegimeAndColon»",
 ]

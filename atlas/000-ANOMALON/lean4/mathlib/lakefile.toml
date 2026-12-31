@@ -1,6 +1,6 @@
 name = "AnomalonMathlib"
 version = "0.1.0"
-defaultTargets = ["AnomalonMathlib"]
+defaultTargets = ["AnomalonMathlib", "AlephRewriting"]
 
 [[require]]
 name = "mathlib"
@@ -49,3 +49,9 @@ roots = [
   "TreewidthGluing",
   "WitnessRelativeClosure",
 ]
+
+# Aleph's rewriting files need Mathlib, and fm/lean does not require it. ANM-130 rests on them.
+[[lean_lib]]
+name = "AlephRewriting"
+srcDir = "../../../../fm/lean/Aleph/SciencesTFQMPaper"
+roots = ["GenesisComputation", "GenesisCompTM", "GenesisCompUniv", "StartWordComputable"]

@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §5.2  
 **Claim ID:** CODA-08
 
+**What is proved here:** CODA-08, the solution counts and the cycle criterion have Lean proofs. The list of consequences is prose, and section 3 gives analogies.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -39,10 +41,10 @@ OR (Omniversal Re-Presentation) is illustrated here by one finite system in whic
    - **Theorem:** Each edge equation has solutions, but the three equations have no common solution.
    - **Proof:** $s_0 = s_1 = s_2$ from the first two, contradicting the third. Equivalently, summing in $\mathbb{F}_2$ gives $0 = 1$.
    - **Counts:** each edge equation has 2 solutions on its own two vertices, 4 among the 8 assignments to all three vertices; the three equations have 0 common solutions.
-   - **Status:** Lean theorems [`triangle_each_edge_satisfiable`](../lean4/LevelClaims.lean#L119), [`triangle_no_global_section`](../lean4/LevelClaims.lean#L116), [`solutions_on_the_edge`](../lean4/LevelClaims.lean#L126), [`solutions_on_three_vertices`](../lean4/LevelClaims.lean#L132). No axioms. Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorems [`triangle_each_edge_satisfiable`](../lean4/LevelClaims.lean#L119), [`triangle_no_global_section`](../lean4/LevelClaims.lean#L116), [`edge_satisfiable`](../lean4/LevelClaims.lean#L124), [`solutions_on_the_edge`](../lean4/LevelClaims.lean#L130), [`solutions_on_three_vertices`](../lean4/LevelClaims.lean#L136). No axioms. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 2. **Cycles of any length:** for equations $s_i + s_{i+1} = b_i$ ($i < n$) around a cycle with $s_n = s_0$, a solution exists exactly when $\sum_i b_i = 0$ in $\mathbb{F}_2$.
-   - **Status:** Lean theorem [`cycle_solvable_iff`](../lean4/LevelClaims.lean#L154) (`propext`).
+   - **Status:** Lean theorem [`cycle_solvable_iff`](../lean4/LevelClaims.lean#L158) (`propext`).
 
 3. **Consequences:**
    - Averaging the three edge verdicts does not change the system, which stays contradictory.

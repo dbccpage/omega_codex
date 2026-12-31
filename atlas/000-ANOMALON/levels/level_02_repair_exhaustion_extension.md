@@ -19,6 +19,8 @@ source_paths:
 **CODA Reference:** §3  
 **Claim ID:** CODA-04
 
+**What is proved here:** CODA-04 has Lean proofs. The split into repair, extension and refusal is a declared policy. The remark that failed repairs do not yield an extension is prose. Section 3 gives reading links, not proofs.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
@@ -41,7 +43,7 @@ When observation descent fails (a collision exists), CODA introduces a **repair 
    - A working member of $A$ refutes exhaustion of $A$: [`working_member_refutes`](../lean4/LevelClaims.lean#L89).
    - If $B \subseteq A$, exhaustion of $A$ implies exhaustion of $B$: [`exhausted_submenu`](../lean4/LevelClaims.lean#L92). The converse is false in general: [`submenu_converse_fails`](../lean4/LevelClaims.lean#L95).
    - If $a, b \in A$ and $c(a) = c(b)$, and $c(a)$ is least over $A$, then $c(b)$ is least over $A$: [`tied_minimum`](../lean4/LevelClaims.lean#L101).
-   - **Status:** Lean theorems, no axioms. Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Status:** Lean theorems, no axioms. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 3. **The Tripartite Action Split** (declared policy, not a theorem):
    - **Repair:** Uses already declared operations (same level, same carrier).
