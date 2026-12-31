@@ -1,0 +1,1147 @@
+{
+  "schema": "lean_processing_register_v1",
+  "root": "fm/lean",
+  "authority_effect": "None",
+  "states": [
+    {
+      "state": "UNPROCESSED",
+      "meaning": "In the inventory, but its source could not be read or parsed (see import_refusal)."
+    },
+    {
+      "state": "SOURCE_INDEXED",
+      "meaning": "Bytes hashed and header imports parsed at source level. No Lean build."
+    },
+    {
+      "state": "BUILD_PENDING",
+      "meaning": "Selected for a batch; waiting for an incremental Lean build."
+    },
+    {
+      "state": "BUILD_FAILED",
+      "meaning": "The Lean build of this file failed; a repair obligation is owed."
+    },
+    {
+      "state": "KERNEL_CHECKED",
+      "meaning": "Built by Lean; declarations accepted by the kernel."
+    },
+    {
+      "state": "EXTRACTED",
+      "meaning": "AlephIR export of the declarations completed (AlephIR status exported)."
+    },
+    {
+      "state": "NORMALIZED",
+      "meaning": "AlephIR normal forms built for the extracted declarations."
+    },
+    {
+      "state": "RELATIONSHIP_CANDIDATE",
+      "meaning": "A duplicate or equivalence candidate was found; not yet verified."
+    },
+    {
+      "state": "RELATIONSHIP_VERIFIED",
+      "meaning": "A relationship was checked by Lean."
+    },
+    {
+      "state": "REPAIR_PENDING",
+      "meaning": "A defect was found in our own mathematics; repair owed in this batch."
+    },
+    {
+      "state": "REPAIRED",
+      "meaning": "The defect was repaired and dependents rebuilt."
+    },
+    {
+      "state": "ACQUIRED",
+      "meaning": "Verified reusable material admitted into the acquisition records."
+    },
+    {
+      "state": "RETIREMENT_CANDIDATE",
+      "meaning": "Proposed for retirement with dependency evidence; owner review owed."
+    },
+    {
+      "state": "RETIREMENT_VERIFIED",
+      "meaning": "Retirement checked: dependents rewired and rebuilt."
+    },
+    {
+      "state": "RETIRED",
+      "meaning": "Removed by the owner after verified retirement."
+    },
+    {
+      "state": "BLOCKED",
+      "meaning": "Cannot advance; the entry names the missing dependency or resource."
+    }
+  ],
+  "alephir_status_map": {
+    "pending": "BUILD_PENDING",
+    "failed": "BUILD_FAILED",
+    "exported": "EXTRACTED",
+    "blocked": "BLOCKED"
+  },
+  "default_state": {
+    "state": "SOURCE_INDEXED",
+    "applies_to": "every record in _lean_tree shards without an entry below"
+  },
+  "rules": [
+    "An entry binds a state to (path, sha256). When the bytes change or the file goes, the entry moves to stale and the file falls back to the default state.",
+    "Source indexing never implies KERNEL_CHECKED; only a Lean build or AlephIR export moves a file past BUILD_PENDING.",
+    "AlephIR production statuses map through alephir_status_map; this register does not replace them.",
+    "No state here deletes a file. RETIRED is set only after the owner removes a file."
+  ],
+  "batches": [
+    {
+      "id": "ALG-001",
+      "manifest": "fm/lean/_lean_batches/ALG-001.json",
+      "files": 71
+    }
+  ],
+  "entries": [
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Algebraic.lean",
+      "sha256": "e7b958aad9bab60516536650d9ffdfb0d36fe7ca3949b2835c1b5456b67cbfa7",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Blocks.lean",
+      "sha256": "53aaa8f985cc8b34dcd7ddc323458f8d86fc35cebb99197c9af47f2c3e556c8b",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Bounds.lean",
+      "sha256": "e52e51b61a438584e2bb12561bef7cda60b895628135607527969325880f3d4f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Core.lean",
+      "sha256": "30049d364554da7080e317c5e1e4021213729dff4a433359e7b5c003467f4667",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/DExp.lean",
+      "sha256": "9b009f0157969e0fee0dcfbfb5d844a8e1b145f6c3f967d82344ff9957ba84d2",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Defs.lean",
+      "sha256": "dd0be3c376166b16015b8d54e9f37674801305b7102e4f1f64cecefb6eb05c26",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/FirstTerms.lean",
+      "sha256": "bbbda2fb258eb05b802a60c0ed94bf1acff30d9c6fa9d178730365d9e8f483b1",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Log.lean",
+      "sha256": "5ee89b6a241df3061d75cea6330be2d0f2fb851fc1d6a065f634224ea2467b0e",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Proof/Defs.lean",
+      "sha256": "4898fa9894e77333142c99f921ef8cc6fff7e39af76013892e232ca50dea6359",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/RightBracket.lean",
+      "sha256": "ec2431f73b04cc6a8020129ba8fb52be3e217d5ff6aa130770d4526a310193dc",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Series.lean",
+      "sha256": "e392663fd611544352f7fbb165282b77268fc5bf8bee93259f617f421bf258d4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Transfer.lean",
+      "sha256": "79defb8f0207fe534ce7998be4442b64a8d49c97f24dfd98c26ba258f9c783d0",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/ClassicalGroups/LittlewoodRichardson/Proof/Rows.lean",
+      "sha256": "0d53493cd0050ee6ce6172e3995360a0450fafa4c16901f579a475ae575befa6",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/DerivationExistence.lean",
+      "sha256": "833befb356ddfb8ea6725df0dfb7ee47b04fc80fafd526f4517fca9538f228d3",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/DerivationExtension.lean",
+      "sha256": "f11a09374cba5b8c71f25bac3e8e1d060fc85598df6e511ae98a2918e94cff83",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Kronecker/Defs.lean",
+      "sha256": "0f2f282b06e58badff5b2906d5c7d0425cd971ff1411958f94359859a4b4e4d6",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Kronecker/Family/Defs.lean",
+      "sha256": "83317ba91852e3ca76eeb9d92dd0ee8cb534584b34be33f37f9325be20161006",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Kronecker/Theorems.lean",
+      "sha256": "0acfa065936b9e7b538c2c6b18289c2078dbc56d4b5acc93537ee0bd761abbb7",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Matrix/Compound/Basic.lean",
+      "sha256": "1910ddbc41566821420d90d0f70ed8791eae70b1006690edf4c17e9fda9ce321",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Matrix/Compound/Defs.lean",
+      "sha256": "d768197f288b393771bd5974fa976365f1685a689cdae19e6269f3b65d3a2021",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/ProdZpow.lean",
+      "sha256": "77dfefebce7dee192ea815f83029c1d9b2898908d8d1c201e8a43be3d0c88cdd",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/RealProducts.lean",
+      "sha256": "b453923c36cf5ab31a43b5f2dfc1b06ec6ebb89cd757948da920b9e3c36a2fcb",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/SquareZeroUnits/Defs.lean",
+      "sha256": "f31f6627de0f4a332720a452514a5d1e1fe5c94c59699ce5f81ede1cdb6ec9a2",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/StarAlgebras/Matrices.lean",
+      "sha256": "6d1b680488d84508e0804469b628a8a56891a59e0432bb3aff5ce6efd4a9b1c4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Analysis/NormPowMul.lean",
+      "sha256": "5764f6c05ae53f62caf09983fcfdd2139f912cda9fec69694a2c00133075e045",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Analysis/SumBounds.lean",
+      "sha256": "2cce360d1eeb6ac0d553a8dc4d70da2b2e08625a986c6c4739161865b64a3710",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Calculus/ExpConjugation.lean",
+      "sha256": "cefc52fb9801b97c5b2b9d8fa5094bb77600bbdd156dbcca57331cf547620adf",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Combinatorics/Relabelling.lean",
+      "sha256": "7480f0957f5f1ca2aadedd413972acde8f6eb9d4b021edc2479e8e34e09e901f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Affine/Domain.lean",
+      "sha256": "b166435da972cf49d5d92d725303e51f176f744405dc46b7b683a26c78716d96",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Affine/Nullstellensatz.lean",
+      "sha256": "d2578e9ece02d39a965139096ebf6d8268ba87aee2f85cd716450a0200cb4e2f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Etale/TranscendenceDegree.lean",
+      "sha256": "7f1e59f7a1cefc9720c53e5823a0eb77d8153fa481e5ff9b45d15f63450e4912",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Generators.lean",
+      "sha256": "20c224180479fe612cb14904e2c51ab5d2a12e24deae76de4136bb57431d0834",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/IntegralExtension/Conjugate.lean",
+      "sha256": "48c6e2b4ee78dbd292992c143c234bfab3b3329e821925d94c416af53b1fc94f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/HomOn.lean",
+      "sha256": "fe0d6c4e69273549211efb52010abe0e282a1cc44eded7b2715bc7dc9f7b2fe9",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/Specialization.lean",
+      "sha256": "758638d9a091d7767213c672f491fb0af813e0cc729167a6935cedd450245dd4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Submodule/Powers.lean",
+      "sha256": "6808b9d2f4ada6b25c968d67ab9b13d561afbe2e77e55f17f85c4ad80a0d3a03",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/WeightedNorm.lean",
+      "sha256": "2e411e0cad736d57de6a4f5a30b1b79cfac431929f13830575792a9e79b8ef30",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility/Declarations.lean",
+      "sha256": "9597ac03fb21bebcb359f84e66f05b6f7372de5fc30c1062a0c9e6c1c00f0318",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility/ShortNames.lean",
+      "sha256": "e85510b459c005407302d4705196e38c12a2d508d944090123f5563fa6e96369",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility/Statements.lean",
+      "sha256": "f0ad363f705fda9a0a634829a5594203263fc0796b178d6bdda2988b8ecec5c4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/Aliases.lean",
+      "sha256": "2015e8457436b9367a4e6d754256c24244a6cdeaf8f0b2d1da5190efd695345c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean",
+      "sha256": "a56b27716424b9df56f1efd8f69b4cfdf2e2540e0c0a52b9cf3fefc68037a787",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/LemmasPart02.lean",
+      "sha256": "5dde0876f6d9e54cc6dc1200ebade7f36767cfb14e0fc3f059e1afc8bf4210e3",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/LemmasPart03.lean",
+      "sha256": "e53b549cc1d5db94c286a82649e7852092a967bf5d3a69f7895a6da8194742c1",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/ScopedAutomation.lean",
+      "sha256": "91e366cc8a72699858ff2bc7c1d78858bb4aa2198dd8df9c7ec19594c47ea67a",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/Zeta.lean",
+      "sha256": "10ef910c61482b11b0a916c7098264806c439fc204907336d9aeeca35840f689",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Derivation/Basic.lean",
+      "sha256": "42e5e3524def78b17ab540bb7e7e0f8e2aa06278d7dd4885c0ba4c5669746ba2",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Derivation/Taylor.lean",
+      "sha256": "8bc3bc383d9068523e27b21618a2b09f2049e11cda221dfdb14f5682812910e4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Derivation/Unramified.lean",
+      "sha256": "cc2eb69ebc115e4d5428f626a66c4edc0c1b72cdc8e25be64ed072d283f5f4b0",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Ball.lean",
+      "sha256": "6770d9e142a83560006e545127ee1fa102826bf7b34351b9f9cf8feff2b61e71",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/DegreeHeightBounds.lean",
+      "sha256": "90e55f2af2cc180848b4297a40973ea71bd289ee4328a7246ac5650194b93ca2",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Ideal/Cramer.lean",
+      "sha256": "29a5e5372993910441bac03c5ada383c69dd7332f71303b9870aecb110e501b5",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Polynomial/Ball.lean",
+      "sha256": "e0116ed6e397e88eda4f361d4955edb521e59b676772febe1031136280c32070",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Polynomial/Combination.lean",
+      "sha256": "06fd7f19cd04dd8e2acba1494ae2bbaa4ae2a28e78c2d84ff1a3ba549be723bc",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Root/Basic.lean",
+      "sha256": "038fd7b9fb38e3da8540e78c2a801b03572ab7e1b3a057c9327f070145acc4c6",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Root/ChangeOfBasis.lean",
+      "sha256": "465b2a4d571a2b053b0ad831e45aea11545c44e5085e52d3b084c5023c9430ab",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Root/Derivative.lean",
+      "sha256": "1b198e1b85aea3fd3d81abab165dbb03253b56b2a5e3244d5620f8b1971ecee3",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/SameSmallRelations.lean",
+      "sha256": "5558caa0f9bdad5e45f7c5f1f59c42b7175af036b37a57cbb0ca0ebc6684706a",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Size.lean",
+      "sha256": "7c8a0f668dc0746e12f230973acbcde2c678b2d0bd2002dcd58104b1c72c18bd",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Specialization/TranscendenceBasis.lean",
+      "sha256": "57909850e184a032bef31399837f15e84f4284d312d33f18df200ef27b0ae410",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Variety/Noether.lean",
+      "sha256": "c6f30726053caec2bc07f19ca6cb330d2aa12ce2a01ea1568d366b7a2fc8d499",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Variety/Perron.lean",
+      "sha256": "7e439a358d5339350b4618f0fb10759ce4f496c916242b51ac321182b029b51c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Adjoin.lean",
+      "sha256": "09b56188fc3bce801c1cb8389dc4f36dbdce4b900d3dc57e5ae6bbc03ba87f04",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Automorphism/Complex.lean",
+      "sha256": "60fae74c233181ebceb2655fba9851e2cea72a6f443a4f5c492f308f15989df6",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Automorphism/Galois.lean",
+      "sha256": "699e7b83a43d94b16ce476b7186a6f085b4190702edb09c8ffddb24ca1fc9b5f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Automorphism/Steinitz.lean",
+      "sha256": "1382f7f681b4aad38d426042b6b25f17dd597dfa5b83364324473afa9fa365ae",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Embedding.lean",
+      "sha256": "ba3d50d5ad1b484a64eedcfb21dc116f364aa78c7b298a75e9c17efc7672cd3a",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/LinearDisjointness/RegularExtension.lean",
+      "sha256": "58dfd88da0568a6b87ddb61debd52b574715650e37a9ebf18ceea6feb463a79c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Point/Specialization.lean",
+      "sha256": "361a0315732d121c63217032e9ca6eb1020cb27d5bb9d6ad7a63a559cde9cee6",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/AlgebraicIndependent.lean",
+      "sha256": "9a6b052d684b66dd0a0ddfaf21bb916e5d55553c6f9649d993646dbcf22db0e5",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/Basis.lean",
+      "sha256": "1cdf3d617136ce95e3b2aa6e673779c115ebf50ff6c372685aa18254040bacbb",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/Derivation.lean",
+      "sha256": "de5aada0e68cfcb33ae18e32c0414d665d2a1603e1c3c1abb5605e5d6f32c15e",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/Dimension.lean",
+      "sha256": "a6a7ee6d2361d7b55387990f10a5b851563021a8b198d6b8828f02b687354e6f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/GeometryOfNumbers/SmallKernel.lean",
+      "sha256": "295ad4714f5eb97e68b3e03ea18a5e6d8c2283209ba280387a5d805704b90ef8",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Growth/Ackermann.lean",
+      "sha256": "b341e2b2c0198dd920706f9c000546074f55bb5bf0fa70d2c7076376849beec0",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Growth/Scale.lean",
+      "sha256": "18638984d31be6704ff02fdfc4a0de5c65b630709302d012fbb8f56224d46619",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Height/Absolute.lean",
+      "sha256": "00e73ed62546bcb773ee141a344ea9b2c70e96598ec823664cd4e99d2e4aa115",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Height/Combination.lean",
+      "sha256": "6a139aa08947a044dd2c1eb7dc05dc04ff1c9e29c8375bda8b19080b02532bc9",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Height/Linear.lean",
+      "sha256": "c7ab3411c793480fa380f3285c670b4477cbd7bea62b6e9791fd6d59710297c1",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/Basic.lean",
+      "sha256": "279c5cd9a526372b3b1cd5a052b19ee93e1e39d7b2db981f31c6e3f0c9943f9e",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/MatrixSpan.lean",
+      "sha256": "f4c5886b6a66809d1cf584ec89c6551a2735ede88fd0218b3261be838655e85c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/RationalRelation.lean",
+      "sha256": "a5c11548e04596dbf5dcdfe4551e4b684dfd02276da26bb6a8a96b5f646be546",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/RealSpan.lean",
+      "sha256": "c203efe6a9f14176e21da304b68e6e29c144406651dd4e3f6d4e46303fcff3b5",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/Diagonal.lean",
+      "sha256": "4b319f9f770afa59226712671e07bcf3c7fbce75dece8eed70a793ad50d24cff",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/TensorPower.lean",
+      "sha256": "13e9ae2c050da462cdae311244170de1844495aad21bf0a946190a3b07e26e63",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/CayleyTransform/Defs.lean",
+      "sha256": "1de522e20835e4f5d868af73a503bcdc809de58a709a7aa6db363de0fb937b05",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Congruence/AlmostIsometry.lean",
+      "sha256": "1280d85eb4060e16a176e6a3bb01f43e7d30e42af287063a1c0f62408c781446",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Congruence/Minkowski.lean",
+      "sha256": "4b2c50935a42df11b6fad9bb6adbb2c23ec3b076bf6bc29037ca417546cea6f4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Basic.lean",
+      "sha256": "40e06b2e15bf2592a2fe283b2c8a8ba70236113b88986c419ab98cf4c67d4528",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Denominator/FractionField.lean",
+      "sha256": "dcece50eeaa780b29a3969749241b49af2f34bc85d10067bfbe385755dbf939b",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Projector.lean",
+      "sha256": "5e898718fb596727e1dc094c24d8a1a0b600c973576167d3ab8d32749414450b",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean",
+      "sha256": "c592f9493bc6b25c10807e545a0423b9f0a13813eb6c6a460304de8c22cb2c66",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Cramer.lean",
+      "sha256": "d83c8c998d291e76bbb0270a6e41f1d472751a8c452c8c98c98c9c8e62799752",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalDeterminantBasis.lean",
+      "sha256": "758ae2c2feea69b83363762be0b5cd2a291d821b01389c583310c9ba1d015725",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalMinors.lean",
+      "sha256": "9ff1184e3583588824bdf1629b54d6e666992b5115c45e556b5c319f6cb35008",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Pivoting.lean",
+      "sha256": "a6529eb0deaeafc212143baf34cd1fcf920334149c1def2c6503eb001d1188b2",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Integral/IntegerMatrix.lean",
+      "sha256": "22ca5f582e2530cee14ad1146c5e220e698502a3eeeef2c6c731c55d3b19e366",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Integral/Projection.lean",
+      "sha256": "754a115e697405445a10a22d6aea31bb5bfca05bbf438b2d63c8f4de088e5782",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/MatrixOnTuples.lean",
+      "sha256": "747548ea8b8b3a2af328a8e778f379c58b901d7907939ef06896100d58fc89a0",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean",
+      "sha256": "61f614c4c34c9ec96c57c7839a823231bbab7521c2abe2f41597096ae3c9f96f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/Basic.lean",
+      "sha256": "ec8b32f6849850849dcd1e30b096bce2755b64b85904efc5264ad9a235eb9d64",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/MatrixExponential.lean",
+      "sha256": "357392c76a9574101d4b7462e3ad29a5f8d034c407ad365e4bd1333c24c62f4f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/Series.lean",
+      "sha256": "3dc64d993aaed3e2bce1323bc17bb1f871b2ea28c4b7a4d6881e75cca2efa3df",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/OrderedProduct.lean",
+      "sha256": "1844cdd439e1da226d08dba3e27a131c2f5185590db2f7d01c6827d92eb3d9e2",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Adjoint.lean",
+      "sha256": "1c9715e9f3b702c1a70d4014f6c039df92ca82119f4d9043e5f77d23a3bd07e4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Basic.lean",
+      "sha256": "8e48577f047e14a2cda610685faa84277bdbc36c00695f9d0867feca31b4c37b",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Determinant.lean",
+      "sha256": "d8c73d61d1dfe59567e99283c261b5b6d76a67d0551ab18b77973759991cea1f",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/IntegralVectors.lean",
+      "sha256": "4efaf506dd94d659ef8a19a1cb87dfcaf42582421e415ddfc94eed48f5cd34cb",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/WeaklyReduced.lean",
+      "sha256": "2d303eb13ba643100b32d67ff58aab4d7254cba6855ab0ea8645dc8bcdaaeb66",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean",
+      "sha256": "2c2e2140f1c9fa8d592de84732fb65f666267e76d20e458d072cc0236384dd4e",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Rank/Factorisation.lean",
+      "sha256": "88a8b854a25306b5b8c78149ac4ddc49c7422ce87158ccf23872f187fc8962c4",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Rank/Sylvester.lean",
+      "sha256": "f7505462d7c187d7ee8f2c3c4de1ebe76c07ab1ce4810e53719535d98d103931",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/EntryBound.lean",
+      "sha256": "9891c30dccf087a1c2378f9a60fee93b53ce8311d74861951532b37f64bb1a60",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Matrix.lean",
+      "sha256": "a5501da1fd7d1bf5ccb54e5df433124ce4c6239cd360a6d2c92110060fe81042",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Product.lean",
+      "sha256": "41b3c691cf84948f13f18a352e0e630d6e943fcbd59a0082ce9b751615dc957a",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Relations.lean",
+      "sha256": "5a57235d0c8224c2d96c648fab24a66f42a207672a2ddf26bf51e996ea58b20e",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Span.lean",
+      "sha256": "711d591a0cc87fc230fc23cf3f645bb80fc11c2bc4dada355df06d318fb45dcf",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Diagonalizable.lean",
+      "sha256": "1871027e7eb1004d6c01ccfa77f25f7a972b98b6d09c5bfd50dfa2e8664aeadb",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Eigenvalue.lean",
+      "sha256": "e45a97e3d645528bde898fd2927b352db74b3f55214db232bd26c88e512fdc6a",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/MinimalDegree.lean",
+      "sha256": "4620920e8fb60f9a8e219e583c0ef346825d633950573c37db25a4ed08f658ac",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Real.lean",
+      "sha256": "2ecd0bbc29abb5885f5d66348b00f9618fa3120d381c48e35dc2796a6daed774",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Semisimple.lean",
+      "sha256": "bcdbef36c266572f760866fb7fe70140087bd1aa1e7d78a9e395a48fa0c831e7",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Avoidance.lean",
+      "sha256": "b2fc4488c983ddc6fed523736bd7803b66b8c6c853a26b87bee8a1cf25af3b04",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Chain.lean",
+      "sha256": "0f5e90f6f03202870105e6dd368854b9bd3cf0d15961f6f853b906924a27dc8c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Subspace/EchelonBasis.lean",
+      "sha256": "061c27973f70b38441db99015227da89fcd661ad1d40657f0ba2e8861977e962",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/UnitaryFactors/Gram.lean",
+      "sha256": "a04d4e5c0ccf46a61f943426602a045032656a5f59d43a6f8b4e1f8e69cc4889",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/MatrixLemmas.lean",
+      "sha256": "35a4109c5ebbcdbd4ca85f50676c5524e5dfbf534bebf240495bf9b8bbfdb68b",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/House/MeanLogNorm.lean",
+      "sha256": "f264938153d31ec1fdbe654ddaa27eb65622052a8c1482ee03c0b49acc2433ca",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/Order.lean",
+      "sha256": "aa04d41e276674ae7646757698a0d9bd6ebb194c03903a23a4744b65a397d7f7",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/Place/Average.lean",
+      "sha256": "816e7a17599e035b03c1e46a724e104d5b5e3fe82bf31a234735b7e3d9b8941a",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/Place/Basic.lean",
+      "sha256": "945d740832a0c3c207cfbba013d8fcabd5523a8e66238bb3a57adbef0999f0c8",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Divisibility/Relations.lean",
+      "sha256": "a69e6dc7d6ea9940c2b804e7bc2272d7b11da9cf30cee96d307ff8623732f2ee",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Divisibility/Resultant.lean",
+      "sha256": "c14330d8776e495c106437fdad28adc3aec16e941ef1803b2e56c17c0c15b93a",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Homogeneous/Basic.lean",
+      "sha256": "a5893c964d8036b43528f5a346635faf43303085c86fe3fb852f33953645bce3",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Homogeneous/Direction.lean",
+      "sha256": "189df995a7df410db3070313f5fb23a9467fdf29a5b4fea943134caf24efee89",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Homogeneous/Homogenize.lean",
+      "sha256": "bb886b7cfebfba631b80f68556d3809da8e6efefe5b260f5c2ab07899652c92c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Multivariate/Descent.lean",
+      "sha256": "69b37b71bab6cc561aac3f9e1ee7723b80d12b3c7f3436d6d52086bbc98a5fab",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Multivariate/TotalDegree.lean",
+      "sha256": "6938d7ad4a2bd37d713a0ca9b24421a064b8ada5e466eddad12c7583def3dd1e",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/SumInjOnLemmas.lean",
+      "sha256": "b4e2b264193dcf752a9c2e5d3d08440b3337da4ab9edde42601d909ecd3fe001",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Basic.lean",
+      "sha256": "a9357f73d14bab2ccfbcacae1b8a1a004c72b11591cfda0fb7235aee8a1797e0",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Congruence.lean",
+      "sha256": "52ce6fd3f82019bc8e4a7cf28b8ac0697eeac0a15b64dfee97e4a96477fb757c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Discrete/Basic.lean",
+      "sha256": "d40bab89f4be7cfd691cc58ab7f4d58a1a2c6b69bdf08e23cb4142e1ffedf513",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Discrete/Dedekind.lean",
+      "sha256": "4403871dbbe5f2b0f6c2ae27fac4648123891ed0a8de48936295b9bcabde5a04",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Extension/Basic.lean",
+      "sha256": "13171ef351d645da57ca89e5b936e6c4c4466410cf1bd060c1f06ea76eb6f86c",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/IntegralClosure/Basic.lean",
+      "sha256": "419badbdbbd869a2f75f5acde189abeafb633000e8eea134382f37d86c248af3",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Place/Chevalley.lean",
+      "sha256": "d522da2ab588992bc4826f705978e9f152de80d6307b519a0dd3ce6856e4f9be",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Place/Composite.lean",
+      "sha256": "8a88a8b832094965855d5563b87598a639c2f27f2b5e707ffab6a9b582da541d",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Place/Specialization.lean",
+      "sha256": "bedf2417218e8e79e52470c2e4fe14d778494038e446b64aaa98c2a0013763dd",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Polynomial/Basic.lean",
+      "sha256": "8f94522a3f5be0b92aa8958b7bcd8cbbf475fa40cc5ef581a7c99eb903ce0d43",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    },
+    {
+      "path": "Math/Gln/ForMathlib/WittJet/Weight.lean",
+      "sha256": "059700b8aae8b8d2a128b7da65728c1c91096e9bbf669cbb64364eec5848bd5b",
+      "state": "BUILD_PENDING",
+      "batch": "ALG-001",
+      "evidence": "selected for digestion batch"
+    }
+  ],
+  "stale": []
+}
