@@ -514,9 +514,47 @@ fn fractional_weights_claims_and_duals_are_exact() {
             .unwrap();
     assert_eq!(defect(&p, &rs(&["0", "1/2", "1/4"])).unwrap(), r("163/420"));
     let best = rs(&["0", "1/7", "2/7"]);
-    assert_eq!(check_dual(&p, &best, &rs(&["1/5", "1/5", "1/5"])).unwrap(), r("3/35"));
-    let short = check_dual(&p, &best, &rs(&["1/6", "1/6", "1/6"])).unwrap_err();
-    assert_eq!((short.code, short.detail.as_str()), (RefusalCode::DualityGap, "<z, r> = 1/14 but defect = 3/35"));
-    let leak = check_dual(&p, &best, &rs(&["1/5", "1/6", "1/5"])).unwrap_err();
-    assert_eq!((leak.code, leak.detail.as_str()), (RefusalCode::DualNotCirculation, "divergence 1/30 at vertex b"));
+    let mut g = Game::new(p);
+    g.submit(&honest(&g, Move::Cut { section: best })).unwrap();
+    let mut dual = |v: [&str; 3]| {
+        let p = blind(&g, Move::VerifyDual { dual: rs(&v) });
+        let r = g.submit(&p).unwrap_err();
+        (r.code, r.detail)
+    };
+    assert_eq!(dual(["1/6", "1/6", "1/6"]), (RefusalCode::DualityGap, "<z, r> = 1/14 but defect = 3/35".into()));
+    assert_eq!(dual(["1/5", "1/6", "1/5"]), (RefusalCode::DualNotCirculation, "divergence 1/30 at vertex b".into()));
+    g.submit(&honest(&g, Move::VerifyDual { dual: rs(&["1/5", "1/5", "1/5"]) })).unwrap();
+    assert_eq!(g.certified_minimum(), Some(&r("3/35")));
+}
+
+/// An event keeps the whole section, so short moves over long values could turn a
+/// small request into an answer hundreds of times its size.
+#[test]
+fn the_values_a_game_records_are_bounded() {
+    let n = 64;
+    let p = ProblemSpec {
+        schema: PROBLEM_SCHEMA.into(),
+        problem_id: "p".into(),
+        vertices: (0..n).map(|i| format!("v{i}")).collect(),
+        edges: vec![],
+        claims: vec![],
+    };
+    let p: Problem = p.try_into().unwrap();
+    let long = |i: usize| r(&format!("1{}{}/1{}", "0".repeat(4100), 10 * i + 1001, "0".repeat(4095)));
+    let mut g = Game::new(p.clone());
+    let mut log = vec![honest(&g, Move::Cut { section: (0..n).map(long).collect() })];
+    g.submit(&log[0]).unwrap();
+    // Two events of this size, with the longest dual there can be, are allowed.
+    assert!(g.recorded_bits() * 2 + 256 * 28_000 < application::MAX_RECORDED_BITS);
+    while g.recorded_bits() + g.recorded_bits() / log.len() as u64 <= application::MAX_RECORDED_BITS {
+        log.push(honest(&g, Move::VerifyZero {}));
+        g.submit(log.last().unwrap()).unwrap();
+    }
+    assert!((20..80).contains(&log.len()), "{}", log.len());
+    let whole = application::replay(p.clone(), &log).unwrap();
+    assert!(serde_json::to_vec(&whole).unwrap().len() < 32 << 20);
+    let more = application::preview(p.clone(), &log, Move::VerifyZero {}, "t", "").unwrap_err();
+    assert!(more.contains("bits"), "{more}");
+    log.push(honest(&g, Move::VerifyZero {}));
+    assert_eq!(application::replay(p, &log).unwrap_err(), more);
 }

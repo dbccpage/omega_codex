@@ -78,6 +78,28 @@ fn leapfrogging_claims_finish_quickly() {
     assert!(done.steps < 200, "{} steps", done.steps);
 }
 
+/// Raising `b` meets the claims at 1 and at 5, and 5 is the weighted median: one step.
+#[test]
+fn a_step_goes_to_the_weighted_median() {
+    let (done, out) = finish(&problem(2, &[(0, 1, "1", "1"), (1, 0, "2", "-5")]), &[]);
+    assert_eq!((done.steps, out.state.defect.to_string().as_str()), (1, "4"));
+}
+
+/// A game with no room left says so, and offers nothing that would not fit.
+#[test]
+fn no_proposal_is_offered_without_room_for_it() {
+    let p = problem(3, &[(0, 1, "1", "1"), (1, 2, "1", "1"), (2, 0, "2", "1")]);
+    let mut junk = application::complete(p.clone(), &[], MAX_SEARCH_STEPS).unwrap().proposals[0].clone();
+    junk.problem_digest.clear();
+    let log = |n| vec![junk.clone(); n];
+    let last = application::MAX_LOG - 1;
+    assert!(finish(&p, &log(last - 1)).0.proposals.len() == 2);
+    assert!(application::complete(p.clone(), &log(last), MAX_SEARCH_STEPS).unwrap_err().contains("500 proposals"));
+    let one = junk.action.clone();
+    assert!(application::preview(p.clone(), &log(last), one.clone(), "x", "").unwrap().proposal.is_some());
+    assert!(application::preview(p, &log(last + 1), one, "x", "").unwrap_err().contains("500 proposals"));
+}
+
 /// Running out of steps is reported as that, on a problem that does have a certificate.
 #[test]
 fn exhaustion_is_not_impossibility() {

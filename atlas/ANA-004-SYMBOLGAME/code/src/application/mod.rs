@@ -9,6 +9,9 @@ use schemars::JsonSchema;
 use serde::Serialize;
 
 pub const MAX_LOG: usize = 500;
+/// Bits of vertex values and duals in the events of one game, about 20 million
+/// decimal digits. A finishing cut and dual need at most a sixth of it.
+pub const MAX_RECORDED_BITS: u64 = 1 << 26;
 pub const PROMPT_TEMPLATE_ID: &str = "sg.prompt.move/v1";
 
 #[derive(Clone, Debug, Serialize, JsonSchema)]
@@ -42,19 +45,26 @@ pub struct Replay {
     pub authority_effect: &'static str,
 }
 
-fn run(problem: Problem, log: &[Proposal]) -> Result<(Game, Vec<Verdict>), String> {
-    if log.len() > MAX_LOG {
+/// Submit one proposal, unless the game has no room for it.
+fn play(game: &mut Game, index: usize, p: &Proposal) -> Result<Verdict, String> {
+    if index >= MAX_LOG {
         return Err(format!("log exceeds {MAX_LOG} proposals"));
     }
+    let verdict = match game.submit(p) {
+        Ok(e) => Verdict { index, accepted: true, refusal: None, event_id: Some(e.event_id.clone()) },
+        Err(r) => Verdict { index, accepted: false, refusal: Some(r), event_id: None },
+    };
+    if game.recorded_bits() > MAX_RECORDED_BITS {
+        return Err(format!("the values recorded by proposal {} exceed {MAX_RECORDED_BITS} bits", index + 1));
+    }
+    Ok(verdict)
+}
+
+fn run(problem: Problem, log: &[Proposal]) -> Result<(Game, Vec<Verdict>), String> {
     let mut game = Game::new(problem);
-    let verdicts = log
-        .iter()
-        .enumerate()
-        .map(|(index, p)| match game.submit(p) {
-            Ok(e) => Verdict { index, accepted: true, refusal: None, event_id: Some(e.event_id.clone()) },
-            Err(r) => Verdict { index, accepted: false, refusal: Some(r), event_id: None },
-        })
-        .collect();
+    // The length is known at once, so an overlong log costs nothing.
+    let room = log.get(MAX_LOG).map_or(Ok(()), |_| Err(format!("log exceeds {MAX_LOG} proposals")));
+    let verdicts = room.and_then(|()| log.iter().enumerate().map(|(i, p)| play(&mut game, i, p)).collect())?;
     Ok((game, verdicts))
 }
 
@@ -107,9 +117,12 @@ pub fn preview(
     proposer_id: &str,
     rationale: &str,
 ) -> Result<Preview, String> {
-    let (game, _) = run(problem, log)?;
+    let (mut game, _) = run(problem, log)?;
     Ok(match propose(&game, action, proposer_id, rationale) {
-        Ok(proposal) => Preview { proposal: Some(proposal), refusal: None },
+        Ok(proposal) => {
+            play(&mut game, log.len(), &proposal)?;
+            Preview { proposal: Some(proposal), refusal: None }
+        }
         Err(r) => Preview { proposal: None, refusal: Some(r) },
     })
 }
@@ -149,8 +162,10 @@ pub fn complete(problem: Problem, log: &[Proposal], max_steps: usize) -> Result<
     let outcome = if found.dual.is_some() { SearchOutcome::Found } else { SearchOutcome::SearchExhausted };
     let mut proposals = Vec::new();
     for action in cut.into_iter().chain(found.dual.map(|dual| Move::VerifyDual { dual })) {
-        let checked = propose(&game, action, FINDER_ID, "").and_then(|p| game.submit(&p).map(|_| p));
-        proposals.push(checked.map_err(|r| format!("the host refused a search result: {:?} {}", r.code, r.detail))?);
+        let refused = |r: Refusal| format!("the host refused a search result: {:?} {}", r.code, r.detail);
+        let proposal = propose(&game, action, FINDER_ID, "").map_err(refused)?;
+        play(&mut game, log.len() + proposals.len(), &proposal)?.refusal.map_or(Ok(()), |r| Err(refused(r)))?;
+        proposals.push(proposal);
     }
     Ok(Completion { outcome, proposals, steps: found.steps, max_steps })
 }

@@ -87,3 +87,23 @@ fn expansions_are_counted_over_fitting_positions_only() {
     assert!(reachable(&rules, &format!("b{}", "a".repeat(13))).unwrap().closed);
     assert!(!reachable(&rules, &format!("b{}", "a".repeat(14))).unwrap().closed);
 }
+
+/// The verdicts of the older `rewriting/peak.rs` need no code of their own here: two
+/// replays check a claimed peak, and two reachable sets decide whether it joins.
+#[test]
+fn a_critical_peak_is_decided_by_replay_and_reachability() {
+    let peak = |rules: &[Rule], source: &str, left: Step, right: Step| {
+        let end = |s: Step| reachable(rules, replay(rules, source, &[s]).unwrap().last().unwrap()).unwrap();
+        let (l, r) = (end(left), end(right));
+        match (l.terms.is_disjoint(&r.terms), l.closed && r.closed) {
+            (false, _) => "joined",
+            (true, true) => "not joinable",
+            (true, false) => "open",
+        }
+    };
+    let joins = [rule("x", "ab", "c"), rule("y", "bd", "e"), rule("z", "cd", "f"), rule("w", "ae", "f")];
+    assert_eq!(peak(&joins, "abd", step("x", 0), step("y", 1)), "joined");
+    assert_eq!(peak(&joins[..3], "abd", step("x", 0), step("y", 1)), "not joinable");
+    let grows = [rule("x", "ab", "c"), rule("y", "bd", "e"), rule("g", "c", "cc")];
+    assert_eq!(peak(&grows, "abd", step("x", 0), step("y", 1)), "open");
+}

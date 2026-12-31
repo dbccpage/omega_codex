@@ -18,6 +18,10 @@ sha2 = "0.10"
 [dev-dependencies]
 proptest = "1"
 
+# The arithmetic is in the dependencies; unoptimised, the tests at the input limits take minutes.
+[profile.dev.package."*"]
+opt-level = 3
+
 [workspace]
 
 [[test]]

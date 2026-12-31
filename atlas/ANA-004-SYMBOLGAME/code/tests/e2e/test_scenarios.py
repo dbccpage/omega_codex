@@ -126,6 +126,49 @@ def test_boundary_errors_survive_the_api(api, monkeypatch):
         engine.call("capabilities")
 
 
+TRIANGLE = (CODE / "examples/triangle_obstructed.json").read_text()
+
+
+@pytest.mark.parametrize("body", [
+    TRIANGLE.replace('"claims"', '"claims": ["1", "1", "9"], "claims"', 1),
+    TRIANGLE.replace('"weight"', '"weight": "5", "weight"', 1),
+    "[" * 200_000, '{"a":' * 100_000, "NaN", '"\\ud800"', b"\xff\xfe", "\ufeff" + TRIANGLE, "9" * 10_000, "{",
+], ids=["duplicate field", "nested duplicate", "deep list", "deep object", "NaN", "surrogate", "not UTF-8", "BOM",
+        "long number", "cut short"])
+def test_json_with_no_single_reading_is_refused(body):
+    api = TestClient(create_app(), raise_server_exceptions=False)
+    headers = {"content-type": "application/json"}
+    for path in ("/api/sessions", "/api/validate", "/api/sessions/load", "/api/rewrite"):
+        assert api.post(path, content=body, headers=headers).status_code == 400, path
+    assert api.post("/api/sessions", content=TRIANGLE, headers=headers).status_code == 200
+
+
+def test_a_forged_outcome_is_refused_or_recomputed(api):
+    """Nothing a client can send sets a status, a minimum or an event."""
+    url, _ = start(api, "triangle_obstructed")
+    propose(api, url, {"op": "cut", "section": ["0", "1", "2"]})
+    end = propose(api, url, {"op": "verify_dual", "dual": ["1", "1", "1"]})
+    assert end["state"]["status"] == "OBSTRUCTED_AT_MINIMUM"
+    record = api.get(url + "/export").json()
+    cut, dual_check = record["log"]
+    for extra in ({"status": "SOLVED"}, {"certified_minimum": "0"}, {"evidence": {"kind": "solved"}}):
+        assert api.post(url + "/proposals", json={**cut, **extra}).status_code == 422
+    for extra in ({"state": {"status": "SOLVED"}}, {"events": []}, {"verdicts": []}):
+        assert api.post("/api/sessions/load", json={**record, **extra}).status_code == 422
+    # The last proposal of a finished game, sent to a new one.
+    fresh, _ = start(api, "triangle_obstructed")
+    late = api.post(fresh + "/proposals", json=dual_check).json()
+    assert late["verdict"]["refusal"]["code"] == "PARENT_STATE_MISMATCH"
+    assert (late["state"]["status"], late["state"]["certified_minimum"]) == ("OPEN", None)
+    for dual, code in ((["0", "0", "0"], "DUALITY_GAP"), (["2", "2", "2"], "DUAL_EXCEEDS_WEIGHT"),
+                       (["1", "1", "0"], "DUAL_NOT_CIRCULATION")):
+        forged = {**dual_check, "parent_state_digest": late["state"]["state_digest"],
+                  "move": {"op": "verify_dual", "dual": dual}}
+        out = api.post(fresh + "/proposals", json=forged).json()
+        assert out["verdict"]["refusal"]["code"] == code
+        assert (out["state"]["status"], out["state"]["certified_minimum"]) == ("OPEN", None)
+
+
 def test_the_newest_build_is_used(tmp_path, monkeypatch):
     """A stale release binary used to win over a fresh debug one."""
     import os

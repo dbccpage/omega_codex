@@ -51,11 +51,14 @@ pub fn common_denominator_fits(values: &[Rat], max_bits: u64) -> bool {
     })
 }
 
+/// `gcd(n, d)` for positive `d`. The remainder first: one division is far cheaper
+/// than a binary gcd of numbers of very different lengths.
+fn gcd(n: &BigInt, d: &BigInt) -> BigInt {
+    (n % d).gcd(d)
+}
+
 fn extend(common: &mut BigInt, den: &BigInt) {
-    // The remainder is much cheaper than a gcd, and usually zero.
-    if !common.is_multiple_of(den) {
-        *common = common.lcm(den);
-    }
+    *common *= den / gcd(common, den);
 }
 
 /// Integers `n` and one `d > 0` with `values[i] = n[i] / d`. Sums over integers
@@ -65,6 +68,19 @@ pub fn scaled<'a>(values: impl Iterator<Item = &'a BigRational> + Clone) -> (Vec
     values.clone().for_each(|v| extend(&mut common, v.denom()));
     let ints = values.map(|v| v.numer() * (&common / v.denom())).collect();
     (ints, common)
+}
+
+/// `n / (d1 * d2 * ...)` in lowest terms, for positive factors. Removing the
+/// common part of one factor at a time costs far less than one gcd with their
+/// product, and leaves nothing in common with an earlier factor.
+pub fn reduced(mut n: BigInt, factors: &[&BigInt]) -> Rat {
+    let mut den = BigInt::from(1);
+    for &d in factors {
+        let common = gcd(&n, d);
+        n /= &common;
+        den *= d / common;
+    }
+    Rat(BigRational::new_raw(n, den))
 }
 
 impl std::fmt::Display for Rat {

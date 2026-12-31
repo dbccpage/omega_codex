@@ -8,6 +8,8 @@ from pathlib import Path
 from typing import Any
 
 CODE_DIR = Path(__file__).resolve().parents[2]
+# The slowest request found within the engine's limits took 18 seconds.
+TIMEOUT_SECONDS = 120
 
 
 class EngineError(Exception):
@@ -31,7 +33,7 @@ def binary() -> Path:
 
 def call_raw(payload: bytes) -> dict[str, Any]:
     try:
-        done = subprocess.run([str(binary())], input=payload, capture_output=True, timeout=30, check=True)
+        done = subprocess.run([str(binary())], input=payload, capture_output=True, timeout=TIMEOUT_SECONDS, check=True)
         return json.loads(done.stdout)
     except (OSError, subprocess.SubprocessError, ValueError) as error:
         raise EngineUnavailable(f"engine failed: {type(error).__name__}") from error

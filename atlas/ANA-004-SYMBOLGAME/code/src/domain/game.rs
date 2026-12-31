@@ -5,10 +5,9 @@
 //! Recovered from `symbol_game_runtime/symbol_game_host.rs`. Deliberate changes
 //! are listed in `code/contract_migration.json` under `symbol_game_host.rs`.
 
-use super::exact::{common_denominator_fits, scaled, Rat};
+use super::exact::{common_denominator_fits, reduced, scaled, Rat};
 use super::problem::{name_ok, Problem, MAX_COMMON_DENOMINATOR_BITS};
 use num_bigint::BigInt;
-use num_rational::BigRational;
 use num_traits::{Signed, Zero};
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
@@ -166,6 +165,7 @@ pub enum Status {
 
 struct Next {
     section: Vec<Rat>,
+    cost: Rat,
     evidence: Evidence,
 }
 
@@ -181,19 +181,15 @@ pub struct Game {
     /// The problem's minimum defect, once a check has established it. It survives
     /// retraction.
     certified_minimum: Option<Rat>,
+    recorded_bits: u64,
 }
 
-/// Residuals as integers over one denominator.
+/// Residuals as integers over `dx * dc`, for the claims' own denominator `dc`. Returns `dx`.
 fn residuals_scaled(p: &Problem, section: &[Rat]) -> (Vec<BigInt>, BigInt) {
     let (x, dx) = scaled(section.iter().map(|v| &v.0));
     let (c, dc) = &p.claims_scaled;
     let r = p.ends().iter().zip(c).map(|(&(u, v), claim)| claim * &dx - (&x[v] - &x[u]) * dc).collect();
-    (r, dx * dc)
-}
-
-fn residuals(p: &Problem, section: &[Rat]) -> Vec<Rat> {
-    let (r, d) = residuals_scaled(p, section);
-    r.into_iter().map(|n| Rat(BigRational::new(n, d.clone()))).collect()
+    (r, dx)
 }
 
 /// Weighted L1 norm of the residual.
@@ -201,26 +197,27 @@ pub fn defect(p: &Problem, section: &[Rat]) -> Result<Rat, Refusal> {
     if section.len() != p.vertices().len() {
         return refusal(RefusalCode::DimensionMismatch, "section needs one value per vertex");
     }
-    let (r, dr) = residuals_scaled(p, section);
+    let (r, dx) = residuals_scaled(p, section);
     let (w, dw) = &p.weights_scaled;
     let total: BigInt = w.iter().zip(&r).map(|(w, r)| w * r.abs()).sum();
-    Ok(Rat(BigRational::new(total, dr * dw)))
+    Ok(reduced(total, &[&dx, &p.claims_scaled.1, dw]))
 }
 
-/// Check the three weak-duality hypotheses and zero gap at `section`.
-pub fn check_dual(p: &Problem, section: &[Rat], dual: &[Rat]) -> Result<Rat, Refusal> {
-    let cost = defect(p, section)?;
+/// Check that `dual` balances at every vertex, stays within the weights, and pairs
+/// with the residual at `section` to give `cost`, the defect there. Then `cost` is
+/// the minimum (`Graph.host_check_optimal`, Lean).
+fn check_dual(p: &Problem, section: &[Rat], cost: &Rat, dual: &[Rat]) -> Result<(), Refusal> {
     if dual.len() != p.edges().len() {
         return refusal(RefusalCode::DimensionMismatch, "dual needs one value per edge");
     }
     let (z, dz) = scaled(dual.iter().map(|v| &v.0));
-    let mut divergence = vec![BigInt::from(0); p.vertices().len()];
+    let mut divergence = vec![BigInt::zero(); p.vertices().len()];
     for (&(u, v), z) in p.ends().iter().zip(&z) {
         divergence[v] += z;
         divergence[u] -= z;
     }
     if let Some(i) = divergence.iter().position(|d| !d.is_zero()) {
-        let shown = Rat(BigRational::new(divergence[i].clone(), dz));
+        let shown = reduced(divergence[i].clone(), &[&dz]);
         return refusal(RefusalCode::DualNotCirculation, format!("divergence {shown} at vertex {}", p.vertices()[i]));
     }
     for (i, (z, edge)) in dual.iter().zip(p.edges()).enumerate() {
@@ -231,13 +228,20 @@ pub fn check_dual(p: &Problem, section: &[Rat], dual: &[Rat]) -> Result<Rat, Ref
             );
         }
     }
-    let (r, dr) = residuals_scaled(p, section);
+    let (r, dx) = residuals_scaled(p, section);
     let sum: BigInt = z.iter().zip(&r).map(|(z, r)| z * r).sum();
-    let pairing = Rat(BigRational::new(sum, dz * dr));
-    if pairing != cost {
+    let pairing = reduced(sum, &[&dz, &dx, &p.claims_scaled.1]);
+    if pairing != *cost {
         return refusal(RefusalCode::DualityGap, format!("<z, r> = {pairing} but defect = {cost}"));
     }
-    Ok(cost)
+    Ok(())
+}
+
+/// Every game starts from all-zero vertex values.
+fn start(p: &Problem) -> (Vec<Rat>, Rat) {
+    let section = vec![Rat::zero(); p.vertices().len()];
+    let cost = defect(p, &section).expect("one value per vertex");
+    (section, cost)
 }
 
 fn state_digest(problem: &str, parent: &str, step: usize, section: &[Rat], defect: &Rat) -> String {
@@ -256,12 +260,20 @@ fn rationale_ok(text: &str) -> bool {
 impl Game {
     pub fn new(problem: Problem) -> Self {
         let pd = problem_digest(&problem);
-        let section = vec![Rat::zero(); problem.vertices().len()];
-        let cost = defect(&problem, &section).expect("section built from the vertex list");
+        let (section, cost) = start(&problem);
         let digest = state_digest(&pd, "", 0, &section, &cost);
         // Defect zero is the minimum whether or not a move has checked it.
         let certified_minimum = (cost == Rat::zero()).then(Rat::zero);
-        Game { problem, problem_digest: pd, section, cost, state_digest: digest, events: Vec::new(), certified_minimum }
+        Game {
+            problem,
+            problem_digest: pd,
+            section,
+            cost,
+            state_digest: digest,
+            events: Vec::new(),
+            certified_minimum,
+            recorded_bits: 0,
+        }
     }
 
     pub fn problem(&self) -> &Problem {
@@ -285,8 +297,14 @@ impl Game {
     pub fn defect(&self) -> Rat {
         self.cost.clone()
     }
+    /// Bits in all the vertex values and duals the events hold. An event keeps a
+    /// whole section even when its move is a few bytes, so a caller must bound this.
+    pub fn recorded_bits(&self) -> u64 {
+        self.recorded_bits
+    }
     pub fn residuals(&self) -> Vec<Rat> {
-        residuals(&self.problem, &self.section)
+        let (r, dx) = residuals_scaled(&self.problem, &self.section);
+        r.into_iter().map(|n| reduced(n, &[&dx, &self.problem.claims_scaled.1])).collect()
     }
 
     pub fn status(&self) -> Status {
@@ -303,7 +321,7 @@ impl Game {
 
     /// Run the move's own check without touching the state.
     fn check(&self, action: &Move) -> Result<Next, Refusal> {
-        let keep = |evidence| Ok(Next { section: self.section.clone(), evidence });
+        let keep = |evidence| Ok(Next { section: self.section.clone(), cost: self.defect(), evidence });
         if let Move::Cut { section: values } | Move::VerifyDual { dual: values } = action {
             if !common_denominator_fits(values, MAX_COMMON_DENOMINATOR_BITS) {
                 return refusal(RefusalCode::FormatViolation, "values need too large a common denominator");
@@ -320,7 +338,11 @@ impl Game {
                 if after > before {
                     return refusal(RefusalCode::DefectIncrease, format!("defect {before} -> {after}"));
                 }
-                Ok(Next { section: section.clone(), evidence: Evidence::Descent { before, after } })
+                Ok(Next {
+                    section: section.clone(),
+                    cost: after.clone(),
+                    evidence: Evidence::Descent { before, after },
+                })
             }
             Move::VerifyZero {} => {
                 let current = self.defect();
@@ -330,32 +352,30 @@ impl Game {
                 keep(Evidence::Solved {})
             }
             Move::VerifyDual { dual } => {
-                let lower_bound = check_dual(&self.problem, &self.section, dual)?;
-                keep(Evidence::Minimal { dual: dual.clone(), lower_bound })
+                check_dual(&self.problem, &self.section, &self.cost, dual)?;
+                keep(Evidence::Minimal { dual: dual.clone(), lower_bound: self.defect() })
             }
             Move::Retract { target_event_id } => {
                 let Some(i) = self.events.iter().position(|e| &e.event_id == target_event_id) else {
                     return refusal(RefusalCode::EventNotFound, format!("no event {target_event_id:?}"));
                 };
-                let section = match i.checked_sub(1) {
-                    Some(prior) => self.events[prior].section.clone(),
-                    None => vec![Rat::zero(); self.problem.vertices().len()],
+                let (section, cost) = match i.checked_sub(1) {
+                    Some(prior) => (self.events[prior].section.clone(), self.events[prior].defect.clone()),
+                    None => start(&self.problem),
                 };
-                Ok(Next { section, evidence: Evidence::Restored { target_event_id: target_event_id.clone() } })
+                Ok(Next { section, cost, evidence: Evidence::Restored { target_event_id: target_event_id.clone() } })
             }
         }
     }
 
-    fn next_digest(&self, next: &Next) -> Result<(String, Rat), Refusal> {
-        let cost = defect(&self.problem, &next.section)?;
-        let digest =
-            state_digest(&self.problem_digest, &self.state_digest, self.events.len() + 1, &next.section, &cost);
-        Ok((digest, cost))
+    fn next_digest(&self, next: &Next) -> String {
+        state_digest(&self.problem_digest, &self.state_digest, self.events.len() + 1, &next.section, &next.cost)
     }
 
     /// The digest and defect a move would produce, if it passes its check.
     pub fn preview(&self, action: &Move) -> Result<(String, Rat), Refusal> {
-        self.next_digest(&self.check(action)?)
+        let next = self.check(action)?;
+        Ok((self.next_digest(&next), next.cost))
     }
 
     /// The checks on the proposer's own text, shared by preview and submission.
@@ -381,10 +401,11 @@ impl Game {
         }
         Self::check_carrier(&proposal.proposer_id, &proposal.rationale)?;
         let next = self.check(&proposal.action)?;
-        let (post, cost) = self.next_digest(&next)?;
+        let post = self.next_digest(&next);
         if let Some(claimed) = &proposal.claimed_defect {
-            if *claimed != cost.to_string() {
-                return refusal(RefusalCode::ClaimedDefectMismatch, format!("host computed {cost}, claimed {claimed}"));
+            if *claimed != next.cost.to_string() {
+                let detail = format!("host computed {}, claimed {claimed}", next.cost);
+                return refusal(RefusalCode::ClaimedDefectMismatch, detail);
             }
         }
         if proposal.claimed_post_state_digest != post {
@@ -401,15 +422,18 @@ impl Game {
             parent_state_digest: self.state_digest.clone(),
             post_state_digest: post,
             section: next.section,
-            defect: cost,
+            defect: next.cost,
             evidence: next.evidence,
             event_digest: String::new(),
         };
         let body = serde_json::to_vec(&event).expect("event fields are strings and lists");
         event.event_digest = framed_sha256("sg.event/v1", &body);
 
+        let bits = |values: &[Rat]| values.iter().map(|v| v.0.numer().bits() + v.0.denom().bits()).sum::<u64>();
+        self.recorded_bits += bits(&event.section);
         // Both sources give the exact minimum of the problem, so they never disagree.
-        if let Evidence::Minimal { lower_bound, .. } = &event.evidence {
+        if let Evidence::Minimal { dual, lower_bound } = &event.evidence {
+            self.recorded_bits += bits(dual);
             self.certified_minimum = Some(lower_bound.clone());
         }
         if event.defect == Rat::zero() {
