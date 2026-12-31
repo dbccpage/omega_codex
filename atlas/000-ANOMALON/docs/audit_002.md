@@ -5,7 +5,10 @@ the level notes and one failing test are repaired. Four other items and the open
 **Follows:** [audit 001](audit_001.md)
 
 Three model subagents (Claude Sonnet 5.6) did the repairs. A separate reviewer (Claude Opus 5.6) then read the new Lean
-files, every ledger row, the level notes and the paper against the Lean types. It found further errors, listed below. Both are the same family of model, so this is not an independent human review.
+files, every ledger row, the level notes and the paper against the Lean types. It worked in rounds, each by a fresh
+reader, until this version. The rounds found 32, 33, 13, 10, 7, 16 and 24 sentences to correct and no wrong proof. Most left out a
+condition that the Lean statement has. The last full round still found some, so more of this kind may remain; the ledger
+now says that the Lean statement decides. The corrections are listed below. Both are the same family of model, so this is not an independent human review.
 No tool here compares an English sentence with a theorem.
 
 ## Outcome of each open item
@@ -88,7 +91,13 @@ Each note says near its top what is proved.
 | ANM-125 | Every definition is carried | The definitions the two theorems use |
 | ANM-022 | Costs through a boundary need the best plan at each value | At most the sum of the best costs at any value; one example where greed pays double |
 | ANM-024 | An invariant of each step holds along every history | When it holds at the start |
-| ANM-023 | Growing knowledge becomes complete | A bound on the number of strict gains |
+| ANM-023 | Growing knowledge becomes complete | A bound on the number of strict gains, when nothing is lost |
+| ANM-002, 043 | The least fixed point is reached | From the empty set; as the union of the stages |
+| ANM-046 | Any constraint problem | Constraints on pairs over one finite domain |
+| ANM-070 | The losing region is the largest obstruction | The safe states outside the winning region are |
+| ANM-072, 073, 082, 083 | Finite states | With natural-number costs, or one next state for each input |
+| ANM-102 | The spent budget bounds false acceptances | The starting budget plus what true acceptances earn does |
+| ANM-104 | Two illustrations | Three, and one that checks only costs |
 | ANM-052 | Pairwise faithful parts | Parts that are each faithful |
 | ANM-060 | Greedy removal reaches a minimal subset | A minimal subset exists |
 | ANM-091 | The converse fails | It fails when only monotone transformations are considered |
@@ -132,7 +141,7 @@ Lean 4.35.0, Mathlib v4.35.0, Linux x86-64.
 | `lake build` | `atlas/000-ANOMALON/lean4/mathlib` | exit 0, 9089 jobs |
 | `lake build` | `fm/lean` | exit 0, 145 jobs |
 | `StatementCensus.lean` on the eight new modules | both packages | exit 0, no flags |
-| `lean4_anti_pattern_auditor.py --path lean4 --package lean4` | `atlas/000-ANOMALON` | 7 findings, all `AP_LN_005`: the seven files from main that belong to no build target |
+| `lean4_anti_pattern_auditor.py --path lean4 --package lean4` | `atlas/000-ANOMALON` | 0 findings. The seven files from main that belong to no build target are listed under "Not built" in the README, which the check accepts |
 | `pytest` on `test_concrete_defect_repairs.py`, `test_lean_comment_scanner.py`, `test_lean_statement_shapes.py` | repository root | 42 passed |
 
 The new files use no `sorry`, no `native_decide` and no axiom outside `propext`, `Classical.choice` and `Quot.sound`.

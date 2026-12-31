@@ -41,8 +41,8 @@ RelationalTransferCalculus.lean.
 
 Seven files were added on 2026-12-31 and belong to no build target: AlternationDepthOfGoals.lean, AnytimeFalseDiscoveryControl.lean,
 ConsistencyOrderOfAHypergraph.lean, InvariantLanguageCompleteness.lean, LearningLawsFromRefutations.lean, MissingEquation.lean and
-TwoSidedRepairCertificates.lean. Six of them do not compile as they stand; for AlternationDepthOfGoals.lean this was not settled.
-LearningLawsFromRefutations.lean holds only `#print axioms` lines. No claim here cites them.
+TwoSidedRepairCertificates.lean. None of them compiles as it stands.
+LearningLawsFromRefutations.lean holds only `#print axioms` lines and one `end`. No claim here cites them.
 [PR 1932](https://github.com/dbccpage/omega_codex/pull/1932) repairs and records six of them.
 
 Three files are scripts, run with `lake env lean` after a build: AxiomAudit.lean prints axioms,

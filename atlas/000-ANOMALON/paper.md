@@ -53,7 +53,7 @@ every bit on the all-zero input ([ANM-032](paper_claim_ledger.md#anm-032)).
 ## 4. New operations
 
 A target can be generated exactly when no invariant excludes it
-([ANM-016](paper_claim_ledger.md#anm-016)). So an addition helps only if it breaks each such invariant,
+([ANM-016](paper_claim_ledger.md#anm-016)). So an addition is enough only if it breaks each such invariant,
 and a least addition need not exist ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)). An abstraction tells whether a
 target can be generated, for every choice of seeds, exactly when each state that looks like a target can itself
 generate one ([ANM-079](paper_claim_ledger.md#anm-079)). Protection does not
@@ -102,7 +102,7 @@ result, and none stands in for the next.
 
 **When repair changes its own measure.** Each stage can make finite progress and the whole still go round
 forever, even if a menu change touches nothing but the menu ([ANM-131](paper_claim_ledger.md#anm-131)). What has to be compared is not one
-step with the next but every configuration with every later one: if finitely many measures suffice so that one
+step with the next but every configuration with every later one: if finitely many measures with values in ℕ suffice so that one
 of them has fallen between any two, every run ends ([ANM-129](paper_claim_ledger.md#anm-129)). When the measures have heights k₁ to kₙ, a run has at
 most (k₁ + 1)···(kₙ + 1) configurations, and this is attained ([ANM-130](paper_claim_ledger.md#anm-130)). For finitely many menus, when the steps at each fixed menu end, it is enough to look at
 returns: one measure per menu, compared only when the run comes back to that menu. The first result is known
