@@ -12,6 +12,7 @@
 //! refuses the whole run. Bytes are measured with TARGET 004's compressors
 //! (zlib level 9, zstd level 19), and the decoder's source is charged.
 
+use crate::domain::expr::canonical_json;
 use crate::domain::egraph::{cluster_statements, rules_from_record, EGraphReport, RuleRefusal};
 use crate::domain::schema_codec::{self, Archive, Entry, EntryBody, DECODER_SOURCE};
 use crate::domain::schema_mine::{
@@ -104,6 +105,10 @@ pub struct SplitLedger {
     pub lean_source: Option<Bytes>,
     pub lean_source_files: usize,
     pub reconstructed_exactly: usize,
+    /// Held-out statements equal (level count and canonical tree) to a
+    /// training statement: not held-out evidence, left out of `statements`
+    /// and the archives (review 1872 F8). Always 0 for the training split.
+    pub cross_split_twins: usize,
 }
 
 #[derive(Clone, Debug, Serialize)]
@@ -367,8 +372,27 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
     let (held_recs, held_files) = read_records(&opts.heldout)?;
     let mut seen = BTreeSet::new();
     let mut dropped = 0;
-    let train = to_stmts(&train_recs, &mut seen, &mut dropped)?;
-    let held = to_stmts(&held_recs, &mut seen, &mut dropped)?;
+    let train_all = to_stmts(&train_recs, &mut seen, &mut dropped)?;
+    let held_all = to_stmts(&held_recs, &mut seen, &mut dropped)?;
+    // Review 1872 F8: ill-scoped statements (a loose bound variable, a bad
+    // universe index) are counted but never archived or counted as
+    // reconstructed; a held-out statement equal to a training one is a
+    // cross-split twin, not held-out evidence.
+    let skey = |s: &Stmt| format!("{}|{}", s.level_count, canonical_json(&s.tree).unwrap_or_else(|_| s.tree.to_string()));
+    let train_invalid = train_all.iter().filter(|s| !s.valid).count();
+    let held_invalid = held_all.iter().filter(|s| !s.valid).count();
+    let train: Vec<Stmt> = train_all.into_iter().filter(|s| s.valid).collect();
+    let train_keys: BTreeSet<String> = train.iter().map(skey).collect();
+    let mut twins = 0usize;
+    let held: Vec<Stmt> = held_all
+        .into_iter()
+        .filter(|s| s.valid)
+        .filter(|s| {
+            let twin = train_keys.contains(&skey(s));
+            twins += usize::from(twin);
+            !twin
+        })
+        .collect();
 
     // ---- candidates (train only)
     let mut groups: BTreeMap<String, Vec<usize>> = BTreeMap::new();
@@ -500,12 +524,12 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
         schema_source_bytes: SCHEMA_MINE_SOURCE.len() as u64,
         schema_source_zstd19: zstd19_len(SCHEMA_MINE_SOURCE.as_bytes())?,
     };
-    let ledger = |sts: &[Stmt], ch: &[Option<(usize, Vec<Value>)>], matched: usize, base: &[u8], arch: &[u8], src: &[PathBuf], exact_n: usize| -> Result<SplitLedger, EngineError> {
+    let ledger = |sts: &[Stmt], ch: &[Option<(usize, Vec<Value>)>], matched: usize, base: &[u8], arch: &[u8], src: &[PathBuf], exact_n: usize, invalid: usize, twins: usize| -> Result<SplitLedger, EngineError> {
         let used = ch.iter().filter(|c| c.is_some()).count();
         let heavy_used = ch.iter().filter(|c| c.as_ref().is_some_and(|c| heavy[c.0])).count();
         Ok(SplitLedger {
             statements: sts.len(),
-            invalid_statements: sts.iter().filter(|s| !s.valid).count(),
+            invalid_statements: invalid,
             matched,
             encoded_by_schema: used,
             encoded_by_heavy_schema: heavy_used,
@@ -515,10 +539,11 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
             lean_source: lean_bytes(src)?,
             lean_source_files: src.len(),
             reconstructed_exactly: exact_n,
+            cross_split_twins: twins,
         })
     };
-    let train_l = ledger(&train, &choice, train_matched, &train_base, &train_arch, &opts.train_sources, exact[1])?;
-    let held_l = ledger(&held, &held_choice, held_matched, &held_base, &held_arch, &opts.heldout_sources, exact[3])?;
+    let train_l = ledger(&train, &choice, train_matched, &train_base, &train_arch, &opts.train_sources, exact[1], train_invalid, 0)?;
+    let held_l = ledger(&held, &held_choice, held_matched, &held_base, &held_arch, &opts.heldout_sources, exact[3], held_invalid, twins)?;
 
     let cand = held_l.schema_archive.zstd19 + decoder.schema_source_zstd19;
     let verdict = Verdict {
@@ -583,7 +608,8 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
             ("heldout.schemas.asd", &held_arch),
         ] {
             let p = dir.join(n);
-            std::fs::write(&p, b).map_err(|e| io(e, &p))?;
+            let tmp = dir.join(format!("{n}.tmp.{}", std::process::id()));
+            std::fs::write(&tmp, b).and_then(|_| std::fs::rename(&tmp, &p)).map_err(|e| io(e, &p))?;
             written.push(p.display().to_string());
         }
     }

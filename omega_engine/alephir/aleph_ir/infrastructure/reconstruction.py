@@ -295,7 +295,7 @@ def _records(db, environment, package):
             AND c.environment_sha256=? AND c.package=m.package
             AND c.source_sha256=input.source_sha256 AND c.artifact_sha256=input.artifact
             AND c.policy_sha256=input.policy_sha256 AND c.status='INGESTED'
-        WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind='theorem'
+        WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind='theorem'
         AND m.package=? AND m.import_closure_digest=('build/v1:' || ? || ':' || input.artifact)
         ORDER BY d.id
     """, (environment, package, environment))

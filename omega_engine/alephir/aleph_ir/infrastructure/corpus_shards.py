@@ -241,7 +241,7 @@ def _export_member_count(db, environment, package, module, source, artifact, pol
     return db.execute("""
         SELECT count(*) FROM declaration d JOIN module_build m ON m.id=d.module_build_id
         JOIN corpus_declaration_export e ON e.decl_id=d.id
-        WHERE d.stale=0 AND d.superseded_by IS NULL AND d.module=? AND m.package=?
+        WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.module=? AND m.package=?
         AND m.source_sha256=? AND m.import_closure_digest=? AND e.policy_sha256=?
     """, (module, package, source, f"build/v1:{environment}:{artifact}", policy)).fetchone()[0]
 

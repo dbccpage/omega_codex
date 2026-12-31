@@ -207,6 +207,7 @@ def query_declarations(conn, *, type_key_=None, skeleton_key_=None, module=None,
     if skeleton_key_: where.append("skeleton_key=?"); args.append(skeleton_key_)
     if module: where.append("module=?"); args.append(module)
     if not include_stale: where.append("stale=0 AND superseded_by IS NULL")
+    where.append("pending_generation IS NULL")
     cols = ["id", "module", "name", "kind", "owner", "exact_key", "type_key",
             "skeleton_key", "head_constant", "module_build_id",
             "evidence_version", "stale"]

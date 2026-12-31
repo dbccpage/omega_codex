@@ -5,7 +5,7 @@ AuthorityEffect: None.
 Builds the adversarial Lake package `src/alephir/tests/fixtures/phase08/project`
 (in a temporary copy), then runs one command: sync, native export in
 environment mode with proofs, census, duplicate clusters, Lean replay of the
-top clusters through `verify_replay`, the trim certificate and the dossier.
+top clusters through `verify_replay`, the scoped trim candidates (clean rebuild) and the dossier.
 Checks the four TARGET 008 counterexamples: (a) hidden transitive
 `native_decide`, (b) a `@[simp]` duplicate used by `simp` in another file (and one made
 `@[simp]` only by a later file),
@@ -85,7 +85,8 @@ class TestPhase08AuditLive(unittest.TestCase):
         self.assertEqual(self.summary["outcome"], "accepted")
         self.assertTrue(self.d["corpus_whole"], self.d["corpus_whole_detail"])
         self.assertEqual(self.d["replay"]["status"], "ran")
-        self.assertEqual(self.d["trim"]["status"], "certified")
+        self.assertEqual(self.d["trim"]["status"], "rebuild-verified-scoped", self.d["trim"])
+        self.assertEqual(self.d["trim"]["rebuild"]["exit"], 0)
 
     def test_a_every_taint_found_with_witness(self) -> None:
         flagged = {e["name"]: e for e in self.d["axiom_census"]["flagged"]}

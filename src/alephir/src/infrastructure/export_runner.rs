@@ -215,12 +215,19 @@ pub(crate) fn own_process_group(cmd: &mut Command) {
 #[cfg(not(unix))]
 pub(crate) fn own_process_group(_cmd: &mut Command) {}
 
+/// The `--` is required: without it procps-ng 4.0.4 reads `-1501` as an option
+/// and signals pid -1, which is every process this user may signal.
+#[cfg(unix)]
+fn kill_group_args(pid: u32) -> [String; 3] {
+    ["-KILL".into(), "--".into(), format!("-{pid}")]
+}
+
 /// Kill the child and, on Unix, every process in its group.
 pub(crate) fn kill_tree(child: &mut std::process::Child) {
     #[cfg(unix)]
     {
         let _ = Command::new("kill")
-            .args(["-KILL", &format!("-{}", child.id())])
+            .args(kill_group_args(child.id()))
             .stdout(Stdio::null())
             .stderr(Stdio::null())
             .status();
@@ -490,6 +497,11 @@ pub struct FinalEnvFacts {
     /// Records (private and auxiliary ones included) whose complete direct
     /// dependency list names it, other than itself.
     pub referenced_by: Vec<String>,
+    /// `decl_range` of the name's record (review 1872 F5), `Value::Null`
+    /// when the exporter gave none.
+    pub range: serde_json::Value,
+    /// `module` of the name's record.
+    pub module: String,
 }
 
 /// One export of every module in ONE environment (`aleph-export-ir --pairs
@@ -580,8 +592,107 @@ pub fn query_final_env(
             if e.attributes.is_null() {
                 return Err(format!("final-environment export: {name} has no attributes object"));
             }
+            e.range = rec.get("decl_range").cloned().unwrap_or(serde_json::Value::Null);
+            e.module = rec.get("module").and_then(serde_json::Value::as_str).unwrap_or("").to_owned();
         }
     }
     let _ = fs::remove_file(&out_path);
     Ok((found, records))
+}
+
+/// Records and receipts of one environment-mode exporter run (review 1872
+/// F1: the replay build binding re-exports the modules the verifier imports).
+#[derive(Clone, Debug, Default)]
+pub struct ExportedSet {
+    pub records: Vec<serde_json::Value>,
+    pub receipts: Vec<serde_json::Value>,
+}
+
+/// Run `aleph-export-ir --pairs <flags> M1 F1 M2 F2 ...` with `LEAN_PATH` and
+/// read every record (stdout) and every receipt (stderr JSON lines). Any
+/// failure (spawn, timeout, non-zero exit, malformed line, a receipt whose
+/// `process_outcome` is not `emitted`) is an `Err`.
+pub fn export_records(
+    exporter: &Path,
+    lean_path: &str,
+    flags: &[&str],
+    pairs: &[(String, PathBuf)],
+    scratch: &Path,
+    tag: &str,
+    timeout: Duration,
+) -> Result<ExportedSet, String> {
+    use std::io::BufRead;
+    fs::create_dir_all(scratch).map_err(|e| format!("{}: {e}", scratch.display()))?;
+    let out_path = scratch.join(format!("{tag}.jsonl"));
+    let err_path = scratch.join(format!("{tag}.stderr"));
+    let out = fs::File::create(&out_path).map_err(|e| format!("{}: {e}", out_path.display()))?;
+    let err = fs::File::create(&err_path).map_err(|e| format!("{}: {e}", err_path.display()))?;
+    let mut cmd = Command::new(exporter);
+    cmd.arg("--pairs");
+    for f in flags {
+        cmd.arg(f);
+    }
+    for (m, f) in pairs {
+        cmd.arg(m).arg(f);
+    }
+    cmd.env("LEAN_PATH", lean_path);
+    cmd.stdin(Stdio::null()).stdout(out).stderr(err);
+    own_process_group(&mut cmd);
+    crate::infrastructure::memory_cap::wait_for_child_headroom(timeout);
+    let mut child = cmd.spawn().map_err(|e| format!("exporter spawn failed: {e}"))?;
+    let deadline = Instant::now() + timeout;
+    let status = match wait_capped(&mut child, deadline, Duration::from_millis(50)).map_err(|e| e.to_string())? {
+        Ok(Some(st)) => st,
+        Ok(None) => return Err(format!("{tag} export timed out after {} s", timeout.as_secs())),
+        Err(rss) => return Err(crate::infrastructure::memory_cap::child_kill_detail(&format!("{tag} exporter"), rss)),
+    };
+    let err_text = fs::File::open(&err_path)
+        .map(|f| String::from_utf8_lossy(&read_stderr_bounded(f)).into_owned())
+        .unwrap_or_default();
+    if !status.success() {
+        let tail: String = err_text.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
+        return Err(format!("{tag} export exited with {status}: {tail}"));
+    }
+    let mut set = ExportedSet::default();
+    let f = fs::File::open(&out_path).map_err(|e| e.to_string())?;
+    for (i, line) in std::io::BufReader::new(f).lines().enumerate() {
+        let line = line.map_err(|e| e.to_string())?;
+        if line.trim().is_empty() {
+            continue;
+        }
+        let rec = parse_json_bounded(&line, MAX_JSON_DEPTH)
+            .map_err(|e| format!("{tag} export line {}: {}", i + 1, e.detail))?;
+        set.records.push(rec);
+        crate::infrastructure::memory_cap::guard("replay binding").map_err(|e| e.detail)?;
+    }
+    for line in err_text.lines() {
+        let t = line.trim();
+        if !t.starts_with('{') {
+            continue;
+        }
+        let Ok(r) = parse_json_bounded(t, MAX_JSON_DEPTH) else { continue };
+        if r.get("schema").and_then(serde_json::Value::as_str) == Some(EXPORT_RECEIPT_SCHEMA_V2) {
+            let outcome = r.get("process_outcome").and_then(serde_json::Value::as_str).unwrap_or("absent");
+            if outcome != "emitted" {
+                let req = r.get("requested_artifact").and_then(serde_json::Value::as_str).unwrap_or("?");
+                return Err(format!("{tag} export of {req}: process_outcome {outcome}"));
+            }
+            set.receipts.push(r);
+        }
+    }
+    if set.receipts.len() != pairs.len() {
+        return Err(format!("{tag} export: {} receipts for {} modules", set.receipts.len(), pairs.len()));
+    }
+    let _ = fs::remove_file(&out_path);
+    Ok(set)
+}
+
+#[cfg(all(test, unix))]
+mod kill_tests {
+    /// Checked on the arguments: running the wrong form would kill the tests'
+    /// own session.
+    #[test]
+    fn group_kill_ends_option_parsing_before_the_negative_pid() {
+        assert_eq!(super::kill_group_args(1501), ["-KILL", "--", "-1501"]);
+    }
 }

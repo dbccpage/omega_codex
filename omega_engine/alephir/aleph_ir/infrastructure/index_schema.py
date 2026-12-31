@@ -19,7 +19,10 @@ from ..domain.schemas import evidence_completeness
 # evidence, and module_build attempt_seq.  Refusal, not migration, is
 # the explicit story, consistent with v1 -> v2.
 # v4 also binds the axiom audit into checked-edge identity.
-SCHEMA_VERSION = 4
+# v5 (review 1872 F3, shared with the Rust store): ingest_generation and
+# declaration.pending_generation. A row with a pending generation belongs
+# to an unpublished (interrupted or running) ingest and no reader sees it.
+SCHEMA_VERSION = 5
 
 
 SCHEMA = """
@@ -45,6 +48,10 @@ CREATE TABLE IF NOT EXISTS expr_node(
   id INTEGER PRIMARY KEY, node_key TEXT NOT NULL UNIQUE,
   tag TEXT, scalars_json TEXT, child_ids_json TEXT,
   child_keys_json TEXT, child_pos_json TEXT);
+CREATE TABLE IF NOT EXISTS ingest_generation(
+  id INTEGER PRIMARY KEY,
+  status TEXT NOT NULL CHECK(status IN ('open','published')),
+  snapshot_digest TEXT);
 CREATE TABLE IF NOT EXISTS declaration(
   id INTEGER PRIMARY KEY, module TEXT NOT NULL, name TEXT NOT NULL,
   kind TEXT, owner TEXT NOT NULL DEFAULT '',
@@ -54,7 +61,10 @@ CREATE TABLE IF NOT EXISTS declaration(
   body_root INTEGER REFERENCES expr_node(id),
   record_json TEXT, module_build_id INTEGER REFERENCES module_build(id),
   evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
-  stale INTEGER NOT NULL DEFAULT 0);
+  stale INTEGER NOT NULL DEFAULT 0,
+  pending_generation INTEGER REFERENCES ingest_generation(id));
+CREATE INDEX IF NOT EXISTS decl_pending ON declaration(pending_generation)
+  WHERE pending_generation IS NOT NULL;
 -- Identity qualified by build; COALESCE keeps NULL build (no build) in the
 -- identity instead of SQLite's NULLs-are-distinct escape.  Partial over
 -- active rows: a stale row does not block an active replacement.

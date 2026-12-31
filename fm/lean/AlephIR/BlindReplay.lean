@@ -1,5 +1,6 @@
 import Lean
 import AlephIR.FaithfulExpr
+import AlephIR.Sha256
 
 /-!
 # `aleph-blind-replay`: rebuild Lean declarations from AlephIR and check them blind
@@ -448,6 +449,82 @@ partial def firstDiff : Expr → Expr → String
   | a, b => s!"{a.ctorName}:{(toString a).take 80} vs {b.ctorName}:{(toString b).take 80}"
 
 
+/-! ## Import-closure artifact manifest (review 1872 F2)
+
+The oracle records, for every module its environment loads except the
+target module, either `toolchain` (its `.olean` resolves under the
+toolchain's `lib/lean`, bound by the compiler githash) or the SHA-256 of
+each of its `.olean`, `.olean.server`, `.olean.private` files.  Replay
+recomputes the manifest of its own environment and refuses before any kernel
+work when a module it loads is outside the oracle's closure
+(`import-outside-oracle-closure`), when a shard digest differs
+(`upstream-artifact-mismatch`), or when the githash differs
+(`toolchain-mismatch`).  Without this, a changed upstream definition replays
+under the same `oracle: matched` verdict. -/
+
+def toolchainLib : IO System.FilePath := do
+  IO.FS.realPath ((← findSysroot) / "lib" / "lean")
+
+def underDir (dir path : System.FilePath) : Bool :=
+  let d := dir.toString
+  let p := path.toString
+  p == d || p.startsWith (d ++ toString System.FilePath.pathSeparator)
+
+/-- Manifest of every loaded module except `skip`, as JSON. -/
+def artifactManifest (env : Environment) (skip : Name) : IO Json := do
+  let lib ← toolchainLib
+  let mut tool : Array String := #[]
+  let mut arts : Array Json := #[]
+  for m in env.header.moduleNames do
+    if m == skip then continue
+    let f ← findOLean m
+    let real ← IO.FS.realPath f
+    if underDir lib real then
+      tool := tool.push m.toString
+    else
+      for (role, path) in [("olean", real.toString), ("olean.server", real.toString ++ ".server"),
+          ("olean.private", real.toString ++ ".private")] do
+        if ← System.FilePath.pathExists path then
+          let b ← IO.FS.readBinFile path
+          arts := arts.push (Json.mkObj [("module", toJson m.toString), ("role", toJson role),
+            ("sha256", toJson (ExportIR.Sha256.hex b))])
+  return Json.mkObj [
+    ("schema", toJson "aleph_ir.artifact-manifest/v1"),
+    ("lean_githash", toJson Lean.githash),
+    ("toolchain_modules", toJson (tool.qsort (· < ·))),
+    ("artifacts", .arr arts)]
+
+/-- Check the replay environment's manifest against the oracle's.  `none`
+when it agrees, else `(code, detail)`. -/
+def checkManifest (oracle replay : Json) : Option (String × String) := Id.run do
+  let gh := fun (j : Json) => (j.getObjValAs? String "lean_githash").toOption
+  if gh oracle != gh replay then
+    return some ("toolchain-mismatch", s!"oracle {gh oracle}, replay {gh replay}")
+  let tools := fun (j : Json) => ((j.getObjValAs? (Array String) "toolchain_modules").toOption).getD #[]
+  let ot := tools oracle
+  for m in tools replay do
+    unless ot.contains m do
+      return some ("import-outside-oracle-closure", s!"toolchain module {m}")
+  let field := fun (a : Json) (k : String) => (a.getObjValAs? String k).toOption
+  let arts : Json → List (String × String × String) := fun j => match j.getObjValD "artifacts" with
+    | .arr xs => xs.toList.filterMap fun (a : Json) =>
+        match field a "module", field a "role", field a "sha256" with
+        | some m, some r, some h => some (m, r, h)
+        | _, _, _ => none
+    | _ => []
+  let oa := arts oracle
+  for (m, r, h) in arts replay do
+    unless oa.any (fun (m', _, _) => m' == m) do
+      return some ("import-outside-oracle-closure", s!"{m}")
+    match oa.find? (fun (m', r', _) => m' == m && r' == r) with
+    | none => return some ("upstream-artifact-mismatch", s!"{m} {r}: not in the oracle manifest")
+    | some (_, _, h') =>
+      unless h == h' do return some ("upstream-artifact-mismatch", s!"{m} {r}: {h} vs oracle {h'}")
+  return none
+
+def manifestDigest (j : Json) : String :=
+  ExportIR.Sha256.hex j.compress.toUTF8
+
 def oracleMain (module : Name) (olean : String) (records : String) (out : String) : IO UInt32 := do
   let sysroot ← findSysroot
   let some root := (System.FilePath.mk olean).parent.bind (fun p => Id.run do
@@ -516,10 +593,12 @@ def oracleMain (module : Name) (olean : String) (records : String) (out : String
   let imports := match env.getModuleIdx? module with
     | some idx => (env.header.moduleData[idx.toNat]!).imports.map (fun (i : Import) => i.module.toString)
     | none => #[]
+  let manifest ← artifactManifest env module
   let oracle := Json.mkObj [
-    ("schema", "aleph_ir.blind-replay-oracle/v1"),
+    ("schema", "aleph_ir.blind-replay-oracle/v2"),
     ("module", toJson module.toString),
     ("module_imports", toJson imports),
+    ("artifact_manifest", manifest),
     ("constants", Json.mkObj entries.toList)]
   IO.FS.writeFile out (oracle.compress ++ "\n")
   let summary := Json.mkObj [
@@ -779,6 +858,8 @@ once; every target then starts from that same imported environment (an
 structure Cache where
   recs : Option (Array Rec × Array String) := none
   env : Option Environment := none
+  /-- manifest of the imported environment (computed once per process) -/
+  manifest : Option Json := none
 
 def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
   let (recs, errs) ← match (← cache.get).recs with
@@ -838,6 +919,29 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
   let loaded := env.header.moduleNames
   if loaded.contains targetModule then
     return ← refuse o "target-module-loaded" targetModule.toString
+  -- review 1872 F2: the replay environment must be the oracle's import closure
+  let replayManifest ← match (← cache.get).manifest with
+    | some m => pure m
+    | none => do
+      let m ← artifactManifest env targetModule
+      cache.modify ({ · with manifest := some m })
+      pure m
+  let manifestSha := manifestDigest replayManifest
+  let mut oracleJson : Option Json := none
+  if let some op := o.oracle then
+    let oj ← match Json.parse (← IO.FS.readFile op) with
+      | .ok j => pure j
+      | .error e => return ← refuse o "oracle-unreadable" e
+    unless (oj.getObjValAs? String "schema").toOption == some "aleph_ir.blind-replay-oracle/v2" do
+      return ← refuse o "oracle-without-artifact-manifest" "oracle schema is not aleph_ir.blind-replay-oracle/v2"
+    unless (oj.getObjValAs? String "module").toOption == some targetModule.toString do
+      return ← refuse o "oracle-module-mismatch"
+        s!"oracle for {(oj.getObjValAs? String "module").toOption.getD "?"}, target module {targetModule}"
+    let some om := (oj.getObjVal? "artifact_manifest").toOption
+      | return ← refuse o "oracle-without-artifact-manifest" "no artifact_manifest"
+    if let some (code, detail) := checkManifest om replayManifest then
+      return ← refuse o code detail [("artifact_manifest_sha256", toJson manifestSha)]
+    oracleJson := some oj
   if env.contains targetName then
     return ← refuse o "target-already-present" targetName.toString
   -- decode the statement: from the record, or from an archive entry
@@ -968,10 +1072,7 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
   -- oracle
   let mut oracleStatus := "not-checked"
   let mut oracleMismatch : Array String := #[]
-  if let some op := o.oracle then
-    let oj ← match Json.parse (← IO.FS.readFile op) with
-      | .ok j => pure j
-      | .error e => return ← refuse o "oracle-unreadable" e
+  if let some oj := oracleJson then
     let consts := (oj.getObjVal? "constants").toOption.getD (Json.mkObj [])
     let check (n : Name) (withValue : Bool) : Except String Unit := do
       let some ci := env.find? n | throw s!"{n}: not added"
@@ -1087,6 +1188,8 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
     ("axioms", toJson (axs.map Name.toString)),
     ("oracle", toJson oracleStatus),
     ("oracle_mismatches", toJson oracleMismatch),
+    ("artifact_manifest", toJson (if oracleJson.isSome then "matched" else "not-checked")),
+    ("artifact_manifest_sha256", toJson manifestSha),
     ("absorbed_fragment", toJson (toAbsorbed FName.dotted FName.ofDotted tyF).isSome),
     ("statement_source", toJson (if fromArchive then "archive-entry" else "record")),
     ("statement_correspondence", toJson (if fromArchive then "modulo binder and universe names" else "exact"))] ++

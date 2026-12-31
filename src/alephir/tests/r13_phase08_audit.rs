@@ -105,7 +105,12 @@ fn every_injected_taint_is_found_and_false_duplicate_is_not_clustered() {
 }
 
 #[test]
-fn trim_gate_holds_even_when_the_verifier_promotes_everything() {
+fn verifier_promoting_everything_promotes_nothing_without_a_build_binding() {
+    // Review 1872 F1: a caller-supplied export with no --exporter cannot be
+    // bound to the build the verifier would replay, so nothing reaches the
+    // verifier and nothing is promoted, however permissive the verifier.
+    // The attribute and dependency gate with a real binding is covered by
+    // omega_engine/alephir/tests/test_phase08_audit_live.py.
     if !has_python() {
         eprintln!("skipped: python3 not found");
         return;
@@ -117,28 +122,13 @@ fn trim_gate_holds_even_when_the_verifier_promotes_everything() {
         "--whole-project", "--single-environment", "--verify-top", "50", "--verifier-root", root.to_str().unwrap(),
     ]);
     let d = dossier(&out);
-    assert_eq!(d["replay"]["status"], "ran");
-    assert_eq!(d["trim"]["status"], "certified");
-    let removable = d["trim"]["removable_duplicates"].as_array().unwrap();
-    assert!(!removable.is_empty());
-    let attrs_of = |n: &str| {
-        d["trim"]["removable_duplicates"].as_array().unwrap().iter().find(|c| c["name"] == n).cloned()
-    };
-    for c in removable {
-        assert_eq!(c["reverse_dependents_in_corpus"], 0, "{c}");
-        assert!(c["elaboration_attributes"].as_array().unwrap().is_empty(), "{c}");
-        assert_eq!(c["attribute_status"], "queried");
-        assert!(c["kept_duplicate"].is_string());
-    }
-    // @[simp], @[instance], @[coe] declarations and generated companions are
-    // never removable; s0 has a reverse dependent (s1).
-    for kept in ["double_eq", "triple_eq", "instInhabitedWrap", "Wrap.toNat", "Wrap.recOn", "Wrap.casesOn", "s0", "Wrap.ctorIdx"] {
-        assert!(attrs_of(kept).is_none(), "{kept} must not be removable");
-    }
+    assert_eq!(d["replay"]["status"], "refused:replay-binding-unavailable");
+    assert_eq!(d["replay"]["binding"]["status"], "unavailable");
+    assert_eq!(d["replay"]["promoted"], 0);
+    assert_eq!(d["trim"]["status"], "scoped-candidates");
+    assert!(d["trim"]["removable_duplicates"].as_array().unwrap().is_empty());
+    assert_eq!(d["trim"]["rebuild"]["status"], "not-run");
     assert!(d["trim"]["closure_violations"].as_array().unwrap().is_empty());
-    // the dossier records the candidates file and the rows by SHA-256
-    let receipt: Value = serde_json::from_slice(&std::fs::read(out.join("receipt.json")).unwrap()).unwrap();
-    assert!(receipt["files"]["replay/rows.json"].is_string());
     let _ = std::fs::remove_dir_all(&out);
     let _ = std::fs::remove_dir_all(&root);
 }
@@ -193,9 +183,8 @@ fn verifier_failures_and_bad_rows_promote_nothing() {
         assert_eq!(d["replay"]["promoted"], 0, "{tag}");
         assert!(d["trim"]["removable_duplicates"].as_array().unwrap().is_empty(), "{tag}");
         assert!(d["clusters"].as_array().unwrap().iter().all(|c| c["status"] == "syntactic-lead"), "{tag}");
-        if matches!(tag, "crash" | "norows" | "notalist") {
-            assert!(d["replay"]["status"].as_str().unwrap().starts_with("unavailable"), "{tag}: {}", d["replay"]["status"]);
-        }
+        // Review 1872 F1: without --exporter nothing reaches the verifier.
+        assert_eq!(d["replay"]["status"], "refused:replay-binding-unavailable", "{tag}");
         let _ = std::fs::remove_dir_all(&out);
         let _ = std::fs::remove_dir_all(&root);
     }
