@@ -75,9 +75,22 @@ fn rust_gives_the_answers_of_the_lean_model() {
     }
     // The file must keep reaching every refusal the model has, and every status.
     for kind in [
-        "accepted", "rational", "INVALID_PROBLEM", "OPEN", "SOLVED", "OBSTRUCTED", "OBSTRUCTED_AT_MINIMUM",
-        "DIMENSION_MISMATCH", "STATIONARY_CUT", "DEFECT_INCREASE", "NONZERO_OBSTRUCTION", "DUAL_NOT_CIRCULATION",
-        "DUAL_EXCEEDS_WEIGHT", "DUALITY_GAP", "EVENT_NOT_FOUND", "UNLICENSED_PROBLEM_MUTATION",
+        "accepted",
+        "rational",
+        "INVALID_PROBLEM",
+        "OPEN",
+        "SOLVED",
+        "OBSTRUCTED",
+        "OBSTRUCTED_AT_MINIMUM",
+        "DIMENSION_MISMATCH",
+        "STATIONARY_CUT",
+        "DEFECT_INCREASE",
+        "NONZERO_OBSTRUCTION",
+        "DUAL_NOT_CIRCULATION",
+        "DUAL_EXCEEDS_WEIGHT",
+        "DUALITY_GAP",
+        "EVENT_NOT_FOUND",
+        "UNLICENSED_PROBLEM_MUTATION",
     ] {
         assert!(seen.get(kind).is_some_and(|n| *n >= 5), "{kind}: {seen:?}");
     }

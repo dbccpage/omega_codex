@@ -28,6 +28,7 @@ def play(name: str, moves: list[dict]) -> None:
     again, live = c.load(record), c.view(sid)
     same = all(again[key] == live[key] for key in ("state", "events", "log_digest"))
     print(f"replay of the exported record gives the same state, events and log digest: {same}")
+    print("log digest", live["log_digest"])
 
 
 def search(name: str) -> None:
@@ -40,6 +41,7 @@ def search(name: str) -> None:
         word = "accepted" if done["verdict"]["accepted"] else "refused"
         s = done["state"]
         print(f"{proposal['move']['op']:<12} {word:<34} defect={s['defect']:<3} status={s['status']}")
+    print("log digest", c.view(sid)["log_digest"])
 
 
 if __name__ == "__main__":

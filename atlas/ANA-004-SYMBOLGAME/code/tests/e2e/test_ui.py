@@ -1,3 +1,4 @@
+import os
 import shutil
 import socket
 import subprocess
@@ -11,6 +12,8 @@ CODE = Path(__file__).resolve().parents[2]
 
 
 def has_playwright():
+    if os.environ.get("CI"):
+        return True  # in CI a missing browser is a failure, not a skipped test
     return shutil.which("node") and subprocess.run(
         ["node", "-e", "require('playwright')"], capture_output=True).returncode == 0
 
