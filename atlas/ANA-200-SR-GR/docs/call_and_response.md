@@ -1,4 +1,384 @@
-Yes. You are not trying to teach an LLM geometry through a smaller vocabulary. You are trying to make mathematical structure emerge through explicit rewriting obligations rather than inherited semantic associations.
+# Master Derivations 
+
+## GR in the Chalmers Program: current and historical prose review
+
+## Judgment
+
+There is a coherent GR research programme here. Its strongest thread is the construction and comparison of local presentations: what transport preserves, what a return detects, what a boundary report omits, and what extra structure makes an extension or a repair possible. `REGGE_WALK.md` is the clearest present entry point. It builds a genuine finite metric realization of a return obstruction and states the supplied terms. The quotient/certificate machinery is useful mathematics; the null-cone work adds a concrete comparison problem about boundary completeness, gluing and finite capacity.
+
+Preserve those objects and the ambition to connect them. Remove the specific invalid implications identified below. An absent bridge is an open construction problem; an explicit counterexample defeats the claim it actually addresses. Neither is a license to discard every neighbouring idea.
+
+The Chalmers Program is treated here as the proposed reconstruction of relations among GR, SR, QM and participation/mind, without adopting an external container or universal observer as a primitive. The supplied null-cone paper begins with classical Lorentzian GR. It can be a target and a source of constructions for that programme, but its starting assumptions do not constitute a derivation of geometry from primitive difference.
+
+### Evidence and scope
+
+All 15 attachments were assigned to the review, with independent adversarial passes over the Regge, scaling/spectral and null-cone strands. Six executable Python suites have been replayed successfully. Most checks are exact integer, rational, F₂ or symbolic-radical calculations; the Wigner-6j asymptotic comparisons are explicitly numerical illustrations. The full original implementations referenced by the prose were not supplied. The one attached Lean file was read for theorem scope, but no Lean executable was available, so it was not compiled.
+
+Original uploads were left unchanged. `input_manifest.json` records their hashes. Detailed mathematical reports and code accompany this integrated review.
+
+| Source group | Treatment |
+|---|---|
+| `REGGE_WALK.md` | Preserve as the main constructive spine; add generic transport and spin-lift controls. |
+| `constraint_closure_and_the_l1structure_of_physical_law.md` and its ledger | Preserve quotient, duality, blind-spot and geometry examples; repair several remaining theorem and convention errors. |
+| `constraint_closure_l1_toy_model_claim_ledger.md` | Retain as historical evidence; do not inherit status labels without checking the current statement and implementation. |
+| `big_bang_and_the_gtoc_universe.md` and its ledger | Preserve the corrected probe/repair distinction; remove residual orientation and dimensional-forcing language where it conflicts with that distinction. |
+| `spectral_sequences_growth_filtration.md` | Rebuild the mathematical interface. Keep filtrations and relative cohomology; its present identification of attachment with repair is false. |
+| `scaling_limits_on_l1_causal_lattice.md` | Preserve finite propagation, coarse-map loss and conditional scaling; fix the graded tensor sign and make anisotropy tests explicit. |
+| `regge_wall_alpha_conjecture.md` | Preserve a sharply stated defect/response question; retire the flat-wall boundary mechanism and numerical closeness as evidence. |
+| `salvage_assessment_20260802.md` | Preserve the failed-attempt record; correct its purported exact phase-balance implication. |
+| `3_paper.md` | External comparison source: Chandrasekaran's null-cone quantization proposal. |
+| `5_dissection.md`, `6_review_for_the_authors.md`, `7_paper_rewritten.md` | Preserve substantive domain, gluing and cutoff questions; correct the review's own false objections. |
+| `8_proofs.lean` | Keep elementary lemmas at their actual typed scope; strengthen or rename declarations whose names claim substantially more. |
+
+## 1. The threads worth developing
+
+### 1.1 Transport, return and irreducible comparison
+
+The triangle examples, sign gauges, metric returns and null-cone boundary comparisons all ask a common question: after a permitted change of presentation, which distinctions remain detectable?
+
+For integer labels on a directed triangle,
+
+\[
+\Phi(a,b,c)=\min_f\|(a,b,c)-d_0f\|_1=|a+b+c|.
+\]
+
+Tree gauge attains the lower bound. For sign transport, the cycle product survives vertex sign changes. In the metric walk, a supplied Regge metric realizes a normal-plane return. These are successive constructions with additional terms, not repetitions of the same assertion.
+
+Keep the distinction between additive holonomy, sign holonomy, and a matrix holonomy. A scalar deficit is not a complete report of a rotation: the rotation plane, orientation, base frame and, in some contexts, winding information matter.
+
+### 1.2 Diagnosis, update, extension and forgetting
+
+The newer Big Bang manuscript correctly separates a successor diagnostic from a predecessor repair. A face may reveal that an old cochain is not closed without making it exact. A change of datum can repair it. A lossy report can conceal it. These operations need different receipts.
+
+This distinction connects the historical material to the current programme more effectively than the old claim that each obstruction forces a new physical dimension. Higher cochain degree, a family index and a scale parameter are useful structures. They do not, solely by being introduced, determine spacetime dimension.
+
+### 1.3 Boundary completeness and gluing
+
+The Regge and null-cone strands meet naturally at boundaries. Which boundary data determine a filling, which observable descends to those data, and what survives when apparently equivalent fillings are composed?
+
+This is stronger than a numerical-curvature analogy. Hartle–Sorkin derive Regge boundary terms partly from the composition requirement for adjacent regions [S2]. The null-cone paper asks whether connected preparations are exhausted by product-boundary descriptions [S1, equations (5.71)–(5.73)]. Both invite explicit tests of a gluing map and its missing information.
+
+### 1.4 ℓ¹ is useful, but its role must be named
+
+The finite quotient
+
+\[
+\Phi_D(\omega)=\min_\alpha\|\omega-D\alpha\|_1
+=\max_{D^Tw=0,\ \|w\|_\infty\le1}w^T\omega
+\]
+
+is a sound mathematical core. It gives transferable lower bounds and exact optimality certificates. For weighted cost \(\sum_i a_i|r_i|\), the dual bound is \(|w_i|\le a_i\). The executable checker includes that case.
+
+The geometric action, absolute curvature mass and equation residual are different quantities:
+
+\[
+S_R=\sum_h A_h\varepsilon_h+\text{boundary terms},\qquad
+M_R=\sum_h A_h|\varepsilon_h|,\qquad
+E_e=\frac{\partial S_R}{\partial l_e}.
+\]
+
+Reducing \(M_R\) is not generally the vacuum Einstein problem. Keep ℓ¹ as a chosen aggregation or residual measure; identify the physical equation whose failure it measures before interpreting minimization as gravity.
+
+### 1.5 Finite computations and limits
+
+The local propagation theorem, spectral-sequence convergence, one-mode amplitude and finite Gram constructions each have a meaningful scope. Their difficult extensions concern preservation under transport and uniformity over families. A result for every fixed finite regulator does not supply a bound uniform in the regulator. A finite list of modes does not bound bosonic occupation numbers. A finite graph-speed bound does not fix physical units or Lorentz symmetry.
+
+These are useful research questions with concrete tests, rather than reasons to abandon finite mathematics.
+
+## 2. Claims that survive the adversary
+
+1. **Finite quotient invariance and dual certificates.** The independent suite verified 125 integer triangle examples with exact primal/dual witnesses, plus a weighted certificate and rejected forged witnesses. The triangle formula is also proved directly by the circulation invariant and an attaining gauge.
+2. **The Hamiltonian blind spot.** \(\Phi_{d_0}(p+d_0H)=\Phi_{d_0}(p)\) is exact. The direct sum \(D_{\rm joint}=(d_0,0)^T\) preserves \(H\) as a separate diagnostic, giving \(\Phi_{\rm joint}(p,H)=\Phi_{d_0}(p)+\|H\|_1\). This corrects an encoding failure; it does not establish the ADM constraint algebra.
+3. **The metric-return construction.** The rational normal-plane matrices reproduce identity for the complementary-angle six-sector example and a half-turn for six right-angle sectors. This is real finite geometry with explicit supplied metric and gluing terms.
+4. **The one-bit memory claim.** Under the stated fixed initial sign and exact endpoint-readout task, the negative loop needs two distinguishable internal states and a toggle suffices. Retain the task qualification.
+5. **The fixed-ray homogeneity result.** \(\Phi_D(t\omega)=|t|\Phi_D(\omega)\) excludes isolated nonzero double-well minima for that fixed linear model. Correct the convexity wording below; retain the theorem.
+6. **The five-triangle descent failure.** The simultaneous uncoupled update increases closure mass from \(5\) to \(20/3\). The independent calculation reproduces it exactly. A step reduced to \(\omega-d_1^Td_1\omega/7\) removes the curl in this specific fixture; that does not prove universal descent.
+7. **Finite Hodge–Dirac algebra.** \(D=d+d^*\), \(D^2=\Delta\), parity pairing and the finite index are useful algebraic structures. Their validity does not depend on a claimed particle-physics mass scale.
+8. **Null-cone finite calculations.** Retain the conditional classical setup, finite Gaussian calculations, one-mode dilogarithm amplitude and the checked rational identities involving \(q=257/302\) and \(106/45\). Separate their algebra from the stronger operator and physical conclusions.
+
+## 3. Decisive corrections to the older mathematics
+
+### 3.1 Scalar Bianchi closure fails even after linearization
+
+GR-002 §3.2 withdraws the generic scalar identity but retains it in Theorem 3.2(3) for linearized Regge calculus. That remaining claim is false. Removing commutators still leaves rotation generators and the transports needed to compare them [S3].
+
+The new counterexample uses an actual metric. Start with the flat periodic Freudenthal triangulation of \(\mathbb R^4/(3\mathbb Z)^4\), with simplex counts
+
+\[
+(81,1215,4050,4860,1944).
+\]
+
+Change the squared length of one edge by \(t\). On a specified tetrahedron, the four face deficits vanish at \(t=0\), while their derivatives in boundary order are
+
+\[
+(0,-\sqrt3/2,1,0).
+\]
+
+Consequently,
+
+\[
+\left.\frac{d}{dt}(d_2\varepsilon)(\tau)\right|_{t=0}
+=1+\frac{\sqrt3}{2}\ne0.
+\]
+
+The calculation uses rational Gram matrices and exact radicals. Positive-definite Gram matrices are verified throughout \([-1/1000,1/1000]\) using exact endpoint principal minors and convexity. This is not an arbitrary assignment of deficits.
+
+**Replace the scalar claim with the correctly typed matrix/bivector identity.** In four dimensions the elementary relation is associated with an appropriate dual-cell boundary, involving hinges meeting on an edge. Ordered transport to a common frame is part of the data. A schematic form is
+
+\[
+\prod_h T_hU_h^{\sigma_h}T_h^{-1}=I.
+\]
+
+It is not generally the product of naked hinge rotations over the faces of a primal tetrahedron. The regular scalar cancellation example and the abelian \(d^2=0\) model remain valid within their stated conventions.
+
+### 3.2 The spectral-sequence note cannot retain its present repair interpretation
+
+Several claims in this note are directly wrong:
+
+- Its opening calls \(\omega=d_0s\) non-exact with positive quotient distance. That equality makes it exact, with distance zero.
+- Pullback along \(i:K\hookrightarrow K'\) goes from cochains on \(K'\) to cochains on \(K\). It does not transport an old cochain forward without a chosen extension.
+- Filling a triangle changes \(H^1\) from one-dimensional to zero, but an old odd-parity edge datum still has quotient distance one. It has become nonclosed, not repaired.
+- A local stopping condition for \(\Phi\) is not an algorithm for computing \(E_\infty\).
+- Survival to \(E_\infty\) for a particular terminal complex says nothing unconditional about every later extension.
+- The nonzero two-cochain \(d_1\omega\) is exact. It does not automatically become a permanent absolute \(H^2\) class.
+
+Keep the bounded-filtration theorem and the long exact sequence of a pair [S5]. The ordinary skeletal cohomology spectral sequence has its first page supported on \(q=0\) and collapses at \(E_2\); a richer higher-page repair story needs a different specified filtration. Over integers, \(E_\infty\) gives associated graded data and can leave extension problems: the supplied exact example has identical \(\mathbb Z/2,\mathbb Z/2\) graded pieces but final groups \(\mathbb Z/4\) and \(\mathbb Z/2\oplus\mathbb Z/2\).
+
+The identification of a quantum normal residual, a skill, or a meta-skill with an \(E_\infty\) class is presently a proposal. To keep it as mathematics, construct the complex, filtration, cycle and task-preserving comparison map.
+
+### 3.3 The α-wall boundary mechanism is an artifact
+
+At an interior vertex, use \(2\pi-\sum\theta\). At a boundary vertex, use turning \(\pi-\sum\theta\). A straight boundary of an equilateral half-plane has three triangles and zero turning. Using the interior expression there adds a spurious \(\pi\) per boundary vertex.
+
+Independent rhombus-wall tests give:
+
+| Mesh parameter | Interior deficit | Correct total including turning | Incorrect total using 2π everywhere |
+|---:|---:|---:|---:|
+| 1 | 0 | 2π | 6π |
+| 10 | 0 | 2π | 42π |
+| 20 | 0 | 2π | 82π |
+
+The later GR-002 text already diagnoses this problem. Apply that correction back to the older wall conjecture. Neither reducing the edge unit to a Planck length nor increasing wall size changes these angle identities.
+
+For an equilateral interior, every nonzero deficit is an integer multiple of \(\pi/3\). An exhaustion-independent, absolutely convergent unweighted sum therefore has only finitely many nonzero terms; it cannot accumulate arbitrarily small independent angle contributions from infinitely many such defects. Shellwise cancellation or additional weights changes the summation rule and must be stated.
+
+**Keep the broader question:** can a specified defect dynamics and independently specified electromagnetic response produce an effective coupling? **Retire the asserted derivation:** an arbitrarily weighted sum, a fitted density, or a post-selected formula near 137 does not determine that response. The old text's claims that this is automatically the right category of answer or more plausible because it is numerically close add no evidence.
+
+### 3.4 Smaller errors with definite repairs
+
+| Location | Correction |
+|---|---|
+| GR-002 §8.6 and ledger | \(c|t|\) is convex, not strictly convex. Its minimum is unique at zero only for \(c>0\); for \(c=0\), every point minimizes. |
+| GR-002 §8.6 | The fixed-ray theorem does not prove that every possible effective Higgs potential must have been inserted as a polynomial. Nonlinear families and extra interactions are different problems. |
+| GR-002 §8.3 | Each vertex of \(\partial\Delta^4\) has four incident edges. Under the written formula the total is \(20(2\pi-3\arccos(1/3))\approx51.8061411\), half the reported value. If the implementation uses another curvature normalization, write it explicitly. |
+| GR-002 §6.2 | The quoted Roberts asymptotic phase uses exterior angles. The manuscript supplies interior angles with the same \(+\pi/4\), producing the wrong oscillatory phase [S4]. |
+| GR-002 Theorem 6.1(2) | The proof for a general path needs \(\int\|\dot J\|_1dt\), not endpoint distance. The endpoint bound follows from the supplied argument for an admissible straight or coordinate-monotone path. This is a proof-gap diagnosis, not a refutation of every possible stronger theorem. |
+| GR-002 §9 | A floating solver gap can expose an implementation or certification failure; it does not itself refute exact LP duality. |
+| Scaling note §7 | Use \(d(x\otimes y)=d_1x\otimes y+(-1)^{\deg x}x\otimes d_2y\), or explicitly declare graded tensor conventions. The unsigned formula has a nonzero cross term over characteristic zero. |
+| Big Bang orientation paragraph | Undirected incidence already supports paths. Causal precedence and chain-orientation bookkeeping are additional, distinct structures. An acyclic precedence relation should not silently become the directed causal cycle used in a later example. |
+| Salvage assessment, “Keep” §3 | At one fixed \(\theta\), phase closure implies \(\theta\sum q_i\in2\pi\mathbb Z\), not \(\sum q_i=0\). Three charges equal to 1 at \(\theta=2\pi/3\) are a counterexample. Closure for every \(\theta\) in an interval supplies a valid repair. |
+
+The radical \(6j\) example \(\{1\,1\,1;1\,2\,2\}=-1/\sqrt{20}\) is correct and should stay. The numerical asymptotic control at \(j=80\) gives normalized errors approximately 0.993 for the mismatched interior convention and \(1.46\times10^{-5}\) for the exterior convention; these are illustrations rather than certified asymptotic remainders.
+
+## 4. The null-cone critique needs its own corrections
+
+The detailed audit is in `null_cone/report.md`, with original equation and page references. The following changes should precede any use of the letter as an author-facing review.
+
+### Retire or narrow these objections
+
+**Taylor notation.** Letter §C misreads equation (4.34). The expression \(g^3A'''(0)/3!\) is standard; the evaluation at zero applies to the derivative, not to the exterior \(g^3\). Exact coefficients reproduce the stated \(-iH_N\) cubic term.
+
+**Smearing necessarily breaks the linearized equation.** This assertion in A5 and X4 is false in general. The original constructs modes by varying exact solutions. Finite combinations of those modes remain linearized solutions. The real test is whether the particular filter preserves the solution and constraint subspace. A generic filter need not; a filter in an on-shell mode basis can.
+
+**No local singularity subtraction is supplied.** Appendix D.2, immediately before (D.21), explicitly states a local vacuum subtraction before coincidence and references (6.14). Ask how the complete tensor prescription, finite ambiguities and Ward/Bianchi identity are controlled. Do not say the passage is absent [S1].
+
+**An infinite vacuum mean proves the finite-clock sector is empty.** It does not. For \(Te_n=2^ne_n\) and \(|\psi_n|^2=2^{-n}\), the mean diverges, while the probability below \(2^N\) is \(1-2^{-N}\). The operator has a dense domain and meaningful finite spectral projections. A stronger no-domain argument would need a stronger premise.
+
+**Shrinking classical amplitudes proves infinitely many orthogonal quantum states under one cutoff.** It does not. The angular-coercivity question is valuable, but normalization, constraints and orthogonality must be constructed. The absence of an explicit angular derivative in one formula does not prove that the full constrained projector is angular-blind.
+
+### Preserve the real questions
+
+- Footnote 18 explicitly identifies a noncommuting-operator estimate as heuristic. A uniform cutoff-removal theorem remains a substantive obligation.
+- The one-cut Cauchy–Schwarz sum is valid for already constructed Hilbert vectors and unitaries. It does not alone prove finite closed thermal traces.
+- Finite diamond dimension does not imply summability of the independent AdS thermal weights. In the exact counterexample, paired rows sum to zero while a finite subset of only negative terms sums to \(-N/4\). Unconditional convergence can serve as a condition or detector; it is not free.
+- The factorization inference depends on the completeness of the trace pairing. That is the part to test, rather than proving an identity after defining the missing variance.
+- The full clock-only projector must be compared with the transverse-focusing conditions actually used later. Simply multiplying two noncommuting spectral projectors does not generally produce a projector.
+- A finite set of bosonic modes is still infinite-dimensional without a suitable occupation or confining budget. Finite occupation truncation also changes canonical commutators at the truncation boundary.
+
+### Lean status
+
+The supplied file contains useful elementary checks, but some theorem names exceed their types. `disjoint_cut_net_convergence_iff_summable` proves a one-way implication about unbounded natural-number prefix sums times a negative integer. It does not contain an iff, a topological net, real summability or a trace. `wormhole_defect_vanishes_iff_gram_factorizes` proves \((s+d)-s=0\iff d=0\); it contains no Gram matrix. The angular-blindness lemma assumes the blindness premise. The rank-one composition lemma assumes the rank-one formula.
+
+Keep these lemmas with accurate names, or strengthen their statements and supply the maps into their hypotheses. A theorem name is not a certificate for the physical claim suggested by that name.
+
+## 5. Extensions with real mathematical and computational content
+
+### 5.1 Put an actual Regge equation residual into the certificate engine
+
+The most direct dynamical extension is to choose a nondegenerate Regge family and boundary conditions, define its actual equation residual \(F(l)\), and linearize permitted metric updates:
+
+\[
+F(l_0+Bz)=F_0+Jz+r(z).
+\]
+
+The matrix \(B\) specifies allowed variations; it should not be called a gauge transformation merely because it reduces an error. A genuine physical gauge preserves the constraint surface. A linear correction search can use the existing ℓ¹ machinery on \(F_0+Jz\), subject to an admissibility budget, then re-evaluate the nonlinear geometry.
+
+There is also a useful local impossibility certificate. Suppose a separately verified bound gives
+
+\[
+\|r(z)\|_1\le\frac M2\|z\|_1^2,
+\qquad \|y\|_\infty\le1,
+\qquad \|J^Ty\|_\infty\le\eta.
+\]
+
+For every \(\|z\|_1\le\rho\),
+
+\[
+\|F(l_0+Bz)\|_1
+\ge y^TF_0-\eta\rho-\frac M2\rho^2.
+\]
+
+The proof is duality followed by the linear and remainder bounds. A positive right-hand side excludes a zero within that declared update ball. It does not exclude a nonlinear solution outside it. `nonlinear_certificate.py` implements the finite algebra and labels the analytic remainder premise as externally owed. Its exact \(F(x)=1-x^2\) fixture has a first-order obstruction at zero, a lower bound \(3/4\) on \(|x|\le1/2\), and a root at \(x=1\).
+
+This extends the existing mathematics into a meaningful nonlinear GR experiment without confusing local solver failure with nonexistence.
+
+### 5.2 A finite Gram completeness certificate — implemented
+
+Let \(P\) be product-boundary preparations and \(C\) connected fillings. Given their joint positive-semidefinite Gram matrix, define
+
+\[
+S=G_{CC}-G_{CP}G_{PP}^{+}G_{PC}.
+\]
+
+After quotienting null vectors, \(S=0\) exactly when every supplied connected preparation lies in the product span. Its rank counts additional independent directions, and
+
+\[
+\operatorname{rank}G=\operatorname{rank}G_{PP}+\operatorname{rank}S.
+\]
+
+The implementation checks PSD by exact rational elimination and handles a singular product block through independent columns, avoiding a floating pseudoinverse. The example uses \(P=(e_1,e_2,e_1+e_2)\), with null relation \(P_3-P_1-P_2=0\). Connected vectors \((2,1,0),(2,1,1),(0,0,2)\) give
+
+\[
+S=\begin{pmatrix}0&0&0\\0&1&2\\0&2&4\end{pmatrix},\qquad\operatorname{rank}S=1.
+\]
+
+This is a concrete connection between projection obstruction and the null-cone trace-pairing problem. A finite zero certifies only the supplied family; it is not completeness for all unexamined fillings.
+
+### 5.3 Replace attachment-as-repair with extension and loss theorems
+
+For an inclusion \(i:K\hookrightarrow K'\), restriction commutes with coboundary. With unchanged positive weights on the old cells, it is contractive. Therefore
+
+\[
+\Phi_K(i^*\omega')\le\Phi_{K'}(\omega').
+\]
+
+For any extended repair, restricting it produces an old repair with no greater cost; take the infimum. Thus an extension that faithfully retains old data cannot lower its old residual merely by adding cells. A decrease must name the changed datum, weights, repair grammar or information loss.
+
+The pair sequence
+
+\[
+H^k(K')\xrightarrow{i^*}H^k(K)
+\xrightarrow{\partial}H^{k+1}(K',K)
+\]
+
+provides the complementary criterion: an old closed class extends as a closed class precisely when its connecting class vanishes. This is an appropriate replacement foundation for the spectral note.
+
+For a contractive cochain map \(F\), define \(L_F(\omega)=\Phi(\omega)-\Phi'(F\omega)\). Then
+
+\[
+L_{G\circ F}(\omega)=L_F(\omega)+L_G(F\omega).
+\]
+
+This gives exact compositional loss accounting. A norm change on the same finite vector does not itself lose data; the actual map and its kernel do.
+
+### 5.4 Strengthen the metric-return and memory experiments
+
+The current identity and half-turn returns satisfy \(U=U^{-1}\). They cannot detect a reversed loop convention. Add a metric with an exact rational return satisfying \(U\ne U^{-1}\), then verify reversal, local-frame conjugation and the relation between summed sector angles and signed deficit.
+
+Keep classical and spin returns distinct. A normal-plane half-turn has order two in \(SO(2)\), while either \(\mathrm{Spin}(2)\) lift has order four. The supplied exact check takes lift \(i\), whose square is \(-1\). This is a productive extension toward the QM interface; it is not a spin-statistics theorem.
+
+Generalize the memory result to a declared readout and continuation family. Two histories need different internal states only when some allowed continuation distinguishes their outputs. With exact full-vector readout, a finite-order rotation gives a finite orbit, while an irrational rotation can require infinitely many distinguishable exact states. Tolerance, finite horizon and readout choice change that task. This supplies a precise connection between transport and retained information without claiming to have derived experience.
+
+### 5.5 Frame dependence becomes a theorem-level design choice
+
+Entrywise matrix ℓ¹ is not rotationally invariant. An exact rational frame change alters a unit antisymmetric generator's entrywise cost from \(2\) to \(14/5\). In the Euclidean branch, one can aggregate per-hinge invariant magnitudes with ℓ¹, or retain the frame as part of the presentation.
+
+The Lorentzian branch has a stronger obstruction. In a null basis, let
+
+\[
+\eta=\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix},\quad
+N=\begin{pmatrix}0&-1&0\\0&0&1\\0&0&0\end{pmatrix},\quad
+B=\operatorname{diag}(2,1,1/2).
+\]
+
+Exact checks give \(N^T\eta+\eta N=0\), \(B^T\eta B=\eta\), and \(BNB^{-1}=2N\). Add one positive spatial direction for a four-dimensional Lorentz witness. Hence no finite-valued, positively homogeneous, zero-separating scalar magnitude on this Lie algebra can be invariant under all Lorentz frame conjugations: invariance and homogeneity would give \(f(N)=2f(N)\) for \(N\ne0\).
+
+This is a scope-specific no-go, not a prohibition on GR or ℓ¹ witness accounting. It leaves declared-frame magnitudes, a jointly transformed observer/frame datum \(f(F,u)\), and invariant orbit information with nontrivial zero fibres. It should be recorded before promoting a Euclidean matrix norm to a Lorentz-invariant physical residual.
+
+### 5.6 A curved vacuum and an honest continuum benchmark
+
+The bundle computes the metric jet of the Kasner solution with exponents \((2/3,2/3,-1/3)\) at \(t=1\), using only rational arithmetic. It finds
+
+\[
+R_{ab}=0,\qquad R_{abcd}R^{abcd}=64/27.
+\]
+
+This is an admitted target-theory fixture: nonzero curvature can be the correct vacuum result. It tests a dangerous prospective identification of “all curvature removed” with “gravity solved.”
+
+Kasner also has existing Regge convergence benchmarks [S8–S9]. Compare actual solutions and geometric observables under refinement, with stated error norms. Brewin–Gentle specifically show why continuum solutions sampled into discrete residuals and convergence of discrete solutions can behave differently [S8]. A single decreasing residual is insufficient as a universal convergence criterion.
+
+The square-grid ℓ¹ test also survives every refinement: gradients \((1,0)\) and \((3/5,4/5)\) have equal Euclidean length but costs \(1\) and \(7/5\). Refining a fixed anisotropic stencil does not make it isotropic. The scaling note already states the right obligation; keep it executable [S7].
+
+## 6. Priority experiments for the incoming implementation
+
+| Priority | Experiment | A result that would matter |
+|---|---|---|
+| 1 | Reconcile the prose and claim ledgers with the counterexamples above | Every retained theorem has its actual hypotheses; invalid implications are retired by named receipts. |
+| 2 | Replay generic metric holonomy and dual-cell Bianchi words from shared metric data | Correct orientation, inverse, frame transport and first-order bivector identity; no scalar substitution. |
+| 3 | Run the exact primal/dual checker on the actual solver's outputs | Independently checked bounds, weights and equality; rejected malformed or unsupported certificates. |
+| 4 | Connect an actual Regge action derivative to the correction engine | Verified nonlinear improvement or a bounded local obstruction certificate, with nondegeneracy preserved. |
+| 5 | Run Gram completeness on boundary/filling data produced by a concrete finite model | An independently positive Gram form, explicit null relations, and a witnessed zero or nonzero Schur residual. |
+| 6 | Implement relative attachment with explicit restriction/extension maps | H¹, quotient residual and closure defect reported separately; every change in information is visible. |
+| 7 | Audit the null-cone clock and transverse sector at two independent cutoffs | Orthonormal state counts and spectral/coercivity bounds derived from the actual constrained form. |
+| 8 | Compare curved vacuum solutions under declared mesh refinement | Convergence of named observables and equations without forcing all curvature to zero. |
+
+For the angular-mode challenge, a useful rigorous target is available. If \(T\ge0\) has \(m\) orthonormal form-domain states with expectation at most \(E<\Lambda\), then
+
+\[
+\operatorname{rank}\mathbf1_{[0,\Lambda]}(T)
+\ge m(1-E/\Lambda).
+\]
+
+Constructing such families for arbitrarily large \(m\) would refute finite rank. An amplitude-rescaling story would not. Conversely, deriving a confining lower bound that rules them out would be a positive result.
+
+The first code pass should use the repository's existing implementations and instructions, reconcile Python/Rust outputs, inspect exact Lean types, and compile the relevant modules at the supplied revision. The current bundle is an independent adversarial fixture set for that pass.
+
+## 7. What should be retired, what should remain open
+
+Retire the claimed derivation of a gauge group from simplex dimensions, a Higgs scale supplied as input, the energy-times-360 “SUSY threshold,” raw isolated-edge norm as dark matter, and the false flat-wall boundary mechanism. Retire direct attachment-as-repair, the scalar linearized Bianchi claim, and the false objections in the null-cone letter.
+
+Keep defect-supported geometry, local holonomy, metric reconstruction, boundary completeness, graded cochain algebra, transport-sensitive memory, conditional effective-coupling models, and the search for a dynamical bridge. None of the executed counterexamples refutes those research questions.
+
+Editorially, use the metric walk as the opening construction, the finite quotient as the reusable mathematics, relative extension and loss as the growth theory, and the null-cone paper as a separate boundary/gluing comparison. Put old failed implications in a short historical appendix with their receipts. The resulting programme can remain ambitious while giving each construction a precise job.
+
+## Sources and detailed reports
+
+The uploaded manuscripts are the direct sources for the claims reviewed; exact filenames, sizes and hashes appear in `input_manifest.json`. New computations are documented in the accompanying scripts and receipts.
+
+- **S1.** V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, arXiv:2611.34924v1, submitted 25 November 2026; manuscript date 23 November. <https://arxiv.org/html/2611.34924v1>
+- **S2.** J. B. Hartle and R. Sorkin, *Boundary Terms in the Action for the Regge Calculus*, General Relativity and Gravitation 13 (1981). <https://web.physics.ucsb.edu/~quniverse/papers/boundary_terms_regge84-wSorkin.pdf>
+- **S3.** H. W. Hamber and G. Kagel, *Exact Bianchi identity in Regge gravity*, Classical and Quantum Gravity 21 (2004), 5915–5947. <https://aeneas.ps.uci.edu/hamber/bianchi_iop.pdf> The GR-002 journal/year entry should be corrected.
+- **S4.** J. Roberts, *Classical 6j-symbols and the tetrahedron*, Geometry & Topology 3 (1999), 21–66. <https://msp.org/gt/1999/3-1/gt-v3-n1-p02-p.pdf>
+- **S5.** The Stacks Project, *Spectral sequences: filtered complexes*. <https://stacks.math.columbia.edu/tag/012K>
+- **S6.** B. Bahr and B. Dittrich, *(Broken) Gauge Symmetries and Constraints in Regge Calculus*, Classical and Quantum Gravity 26 (2009), 225011. <https://arxiv.org/abs/0905.1670> The title/journal attached to this arXiv identifier in GR-002 should be corrected.
+- **S7.** A. Chambolle, A. Giacomini and L. Lussardi, *Continuous limits of discrete perimeters*. <https://arxiv.org/html/0902.2313v1>
+- **S8.** L. C. Brewin and A. P. Gentle, *On the convergence of Regge calculus to general relativity*, Classical and Quantum Gravity 18 (2001), 517–526. <https://arxiv.org/abs/gr-qc/0006017>
+- **S9.** A. P. Gentle, *A cosmological solution of Regge calculus*. <https://arxiv.org/abs/1208.1502>
+
+---
+
+Yes. You are not trying to teach an LLM geometry through a smaller vocabulary. 
+You are trying to make mathematical structure emerge through explicit rewriting obligations rather than inherited semantic associations.
 
 Your alphabet is:
 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ<>
@@ -6156,4 +6536,2680 @@ rather than total presentation size.}
 That connects directly to Aleph IR, the Omega Engine, projection obstruction and signed aggregation. It also gives us something concrete to formalize and test without prematurely claiming to have solved quantum gravity or the general fermion sign problem.
 
 **Limitations:** I have checked Flint's central counterexample algebraically. I have not executed Gemini's verification code or established that quadratic obstruction dimension is a novel invariant. I introduced it here as a candidate research target, not as an established breakthrough.
+
+> **Editorial audit (2026-12-20).** The scalar-square theorem requires the explicit hypothesis that K[T] is a field (or an integral domain). Dimension two alone is insufficient: diag(1,-1) over Q is a counterexample. All embedded Lean snippets are uncompiled unless a separate execution receipt is supplied. PROVED in prose does not mean Lean-verified.
+
+## 0. Clean-up verdict
+
+The documents contain a large amount of material that is either false, imprecise, or conditional. The main corrections are:
+
+1. **Flint’s Arf theorem is false.** The counterexample is exact:
+   \[
+   q(x,y)=xy\quad\text{on }\mathbb F_2^2,\qquad
+   \operatorname{Arf}(q)=0,\qquad q(1,1)=1.
+   \]
+   Hence $q\ne0\not\Rightarrow\operatorname{Arf}(q)=1$.
+
+2. **The later “Arf-Invariant Diamond” repeats the same error.** Arbitrary demand classes have no well-defined addition; concatenation need not descend through demand equivalence; a split-pattern function does not define a quadratic refinement; and an ordinary Arf invariant requires a nondegenerate quadratic space that has not been constructed.
+
+3. **If every individual demand separates opposite signs, their joint demand does too.** A tuple of demand functions cannot lose that property. The claimed joint-demand counterexample is impossible.
+
+4. **Four-dimensional selection is conditional, not unconditional.**
+   - Degree preservation $\Lambda^k\to\Lambda^{n-k}$ requires $n=2k$. Setting $k=2$ gives $n=4$.
+   - Regge hinges have dimension $n-2$, with transverse dimension $2$. Equality occurs only at $n=4$.
+   - Hodge duality obeys
+     \[
+     \star^2=(-1)^{k(n-k)+Q}I.
+     \]
+     At $n=4,k=2$, this is $(-1)^Q$, so Lorentzian $Q$ odd gives $\star^2=-I$.
+   - But signed middle-degree Hodge stars with square $-I$ exist in every even dimension with suitable signature parity. Regge calculus exists in every dimension. Hence four dimensions are not selected without separately fixing degree two or an equivalent self-sufficiency condition.
+
+5. **Automatic simplicity is real but conditional.** For $F\in\Lambda^2\mathbb Q^4$,
+   \[
+   F\wedge F=2W(F,F),
+   \]
+   so if $J^T W J=-W$, then $W(JF,JF)=-W(F,F)$ and $F\wedge F=0\iff JF\wedge JF=0$. This is special to $k=2$; higher middle degrees admit shredding countermodels. It does not prove physical four-dimensional necessity.
+
+6. **Division-algebra closure needs repair.** The claim “$\mathbb Q[T]$ is a field $\Rightarrow T^2=-I$” fails for $T=I$. One must require $\dim_{\mathbb Q}\mathbb Q[T]=2$ and $-1\notin(\mathbb Q^\times)^2$.
+
+7. **Equal tangent dimension is not global rigidity.** It is only local equidimensionality. Global metric reconstruction and the observer-rest-frame interpretation require additional hypotheses.
+
+8. **Born positivity does not select the Born rule.** A positive Hermitian form alone permits non-Born valuations. The Born rule needs extra additivity/positivity/unitarity demands.
+
+9. **The receipt-completeness and carry-cocycle material survives.** For finite signed histories, signs must be constant on demand fibers. For non-split central extensions, a set-valued minimal receipt exists with the cocycle update law; a homomorphic receipt of size equal to the quotient may not exist.
+
+---
+
+## 1. Answer to Prompt 1 — quadratic obstruction dimension
+
+The proposed invariant is not the right final form if taken as an informal “minimum rank” without structure, but it has an exact, useful specialization.
+
+Let $f:\mathbb F_2^n\to\mathbb F_2$ and define the finite difference
+\[
+D_a f(x):=f(x+a)+f(x).
+\]
+Say that $D_a f$ is affine when all second differences vanish. Define
+\[
+K_f:=\bigl\{a\in\mathbb F_2^n:\ D_a f\text{ is affine}\bigr\}.
+\]
+
+### Exact theorem
+
+$$K_f\le \mathbb F_2^n\text{ is a linear subspace, and}$$
+$$\boxed{\quad
+r_*(f)=\dim(\mathbb F_2^n/K_f)=n-\dim K_f.
+\quad}$$
+
+Equivalently,
+\[
+K_f
+=
+\left\{a:
+D_aD_{e_i}D_{e_j}f\equiv0\ \text{for all }i,j
+\right\},
+\]
+where $e_1,\dots,e_n$ is the standard basis.
+
+### Proof outline
+
+If $f=q+h\circ L$, then for every $a\in\ker L$,
+\[
+D_a f=D_a q,
+\]
+which is affine because $q$ is quadratic. Hence $\ker L\subseteq K_f$, giving the lower bound.
+
+Conversely, choose a complement $U$ with $\mathbb F_2^n=K_f\oplus U$ and let $L$ be projection onto $U$. For $k\in K_f$, the function $D_k f$ is affine. Comparing linear parts gives a symmetric alternating form $B$ on $\mathbb F_2^n$ satisfying
+\[
+D_k f(x)=B(x,k)+c(k),\qquad c(k):=f(k)+f(0).
+\]
+This form extends a quadratic refinement $q$ with polar form $B$ and $q(k)=c(k)$ on $K_f$. Then $f+q$ is invariant under $K_f$, so
+\[
+f=q+h\circ L
+\]
+with $\operatorname{rank}L=\dim(\mathbb F_2^n/K_f)$. This proves the upper bound.
+
+### Fourier/truth-table characterization
+
+Let
+\[
+h_{ij}:=D_{e_i}D_{e_j}f,
+\qquad
+\widehat h_{ij}(s):=
+\sum_{x\in\mathbb F_2^n}(-1)^{h_{ij}(x)+s\cdot x}.
+\]
+Then
+\[
+K_f
+=
+\left\{a: a\cdot s=0
+\text{ for all }s\text{ with }\widehat h_{ij}(s)\ne0
+\right\},
+\]
+so
+\[
+\boxed{\quad
+r_*(f)=
+\dim_{\mathbb F_2}
+\operatorname{span}
+\left\{
+s\in\mathbb F_2^n:
+\exists i,j,\ \widehat h_{ij}(s)\ne0
+\right\}.
+\quad}
+\]
+
+### Cubic Boolean functions
+
+If $\deg f\le3$, each $h_{ij}=D_{e_i}D_{e_j}f$ is affine,
+\[
+h_{ij}(x)=a_{ij}\cdot x+c_{ij}.
+\]
+Then
+\[
+\boxed{\quad
+r_*(f)=\dim_{\mathbb F_2}\operatorname{span}
+\{a_{ij}:1\le i,j\le n\}.
+\quad}
+\]
+Thus for a homogeneous cubic tensor $T$, $r_*(f)$ is the rank of the contraction map
+\[
+\operatorname{Sym}^2(\mathbb F_2^n)\longrightarrow\mathbb F_2^n,\qquad
+u\odot v\longmapsto T(u,v,-).
+\]
+
+### Basic consequences
+
+- **Affine invariance:** if $A\in GL(n,2)$ and $b\in\mathbb F_2^n$,
+  \[
+  r_*(f\circ(x\mapsto Ax+b))=r_*(f).
+  \]
+- **Quadratic addition invariance:** if $q_0$ is quadratic,
+  \[
+  r_*(f+q_0)=r_*(f).
+  \]
+- **Subadditivity:**
+  \[
+  r_*(f+g)\le r_*(f)+r_*(g).
+  \]
+- **Algebraic-degree bound:** for nonquadratic $f$,
+  \[
+  r_*(f)\ge\deg_{\mathrm{ANF}}(f)\ge3.
+  \]
+  Therefore no nonquadratic Boolean function has $r_*(f)=1$ or $2$.
+- **Essential variables:** $r_*(f)\le\operatorname{ess}(f)$. The inequality can be strict: for
+  \[
+  f=x_1x_2(x_3+x_4),
+  \]
+  one has $\operatorname{ess}(f)=4$ but $r_*(f)=3$.
+- **Minimal nonquadratic obstruction:** $f=x_1x_2x_3$ has $r_*(f)=3$.
+
+### Exact evaluation theorem
+
+If
+\[
+f(x)=q(x)+h(Lx),
+\]
+then
+\[
+Z_f:=\sum_{x\in\mathbb F_2^n}(-1)^{f(x)}
+=
+\sum_{y\in\operatorname{im}L}
+(-1)^{h(y)}
+\sum_{Lx=y}(-1)^{q(x)}.
+\]
+Each inner sum is a quadratic Gaussian sum over an affine subspace; it is computable in polynomial time in $n$ by finite linear algebra. Thus, given a decomposition of rank $r$ and efficient evaluation of $h$,
+\[
+\boxed{\quad
+Z_f\text{ is computable in }2^r\operatorname{poly}(n)\text{ bit operations.}
+\quad}
+\]
+
+This is an evaluation parameterized by residual nonquadratic obstruction. It is not a general solution to the sign problem.
+
+### Teams A–E audit
+
+- **Team A:** The exact invariant is $\operatorname{codim}K_f$; the Fourier and cubic descriptions are exact. Affine and quadratic-addition invariance, subadditivity, and the degree bound hold. Novelty under this name is not established; it may coincide with known Fourier-degree support or quadratic-projection ranks.
+- **Team B:** From a full truth table, the Fourier formula gives an $O(n^3 2^n)$ procedure for $r_*(f)$ and constructs a decomposition. From an ANF, sparse polynomial, circuit, or succinct interaction description, discovery may be prohibitively expensive. Given only an optimal decomposition, the $2^r\operatorname{poly}(n)$ bound is exact. The bound is not an algorithm for finding the decomposition.
+- **Team C:** The factorization gives a conditional Gaussian-sum algorithm. It does not derive a general Pfaffian decomposition for interacting fermionic systems. That remains open; no general sign-problem solution is claimed.
+- **Team D:** Adding auxiliary variables cannot lower $r_*$ for exact phase equality. If $F(x,0)=f(x)$ and $F=q+h\circ L$, restricting to $y=0$ gives a representation of $f$ of rank at most $\operatorname{rank}L$. Hence
+  \[
+  r_*(f)\le \operatorname{rank}L.
+  \]
+  Nonlinear bijections can change $r_*$. Weighted aggregation requires a larger invariant; Arf receipts suffice only for the unweighted fixed-dimension quadratic Gaussian sum.
+- **Team E:** There are functions with large $r_*$ but easy signed aggregate. For
+  \[
+  f_n(x)=x_1x_2\cdots x_n
+  \]
+  one has $r_*(f_n)=n$, while
+  \[
+  Z_{f_n}=2^n-2
+  \]
+  is immediate. Thus $r_*$ measures canonical quadratic residual, not inherent computational hardness. Conversely, small $r_*$ with an explicit decomposition gives an efficient exact aggregate; without a decomposition, discovery may hide the original complexity.
+
+---
+
+## 2. Answer to Prompt 2 — Flint’s “better diamond”
+
+Flint’s Arf diamond is false. The correct replacement is not another universal invariant of arbitrary demand presentations. It is the demand-relative quadratic obstruction rank together with the finite receipt theorem.
+
+The clean statement is:
+
+\[
+\boxed{\quad
+\text{Arf forgets individual signs while preserving one fixed Gaussian sum;}
+\quad}
+\]
+\[
+\boxed{\quad
+r_*(f)\text{ measures exactly the least linear quadratic residual needed to evaluate the signed aggregate.}
+\quad}
+\]
+
+Flint’s $q(x,y)=xy$ is the minimal countermodel: $\operatorname{Arf}(q)=0$ yet $q\ne0$. The minimal boundary countermodel for $r_*$ is $x_1x_2\cdots x_n$: large $r_*=n$, elementary signed aggregate $2^n-2$.
+
+So the “better diamond” is not a theorem that every system factors through Arf. It is the exact filtration
+\[
+f=q+h\circ L
+\]
+with minimal $\operatorname{rank}L=\operatorname{codim}K_f$, plus the finite receipt theorem for signs on demand fibers.
+
+---
+
+## 3. Four-dimensional / $\Gamma_{38}$ branch — cleaned conclusion
+
+For the separate $\Gamma_{38}$/Regge/Hodge question, the strongest justified result is conditional:
+
+\[
+\boxed{\quad
+\text{Four dimensions are selected only by the conjunction of:}
+\quad}
+\]
+\[
+\Lambda^2\to\Lambda^2,\qquad
+2=n-2,\qquad
+\star^2=-I\text{ under Lorentzian signature},
+\]
+\[
+\text{plus a separate demand fixing the primitive degree as }2.
+\]
+
+It is not selected by Hodge degree preservation alone, not by signed middle-degree Hodge duality alone, and not by Regge curvature alone. The exact refutations are:
+
+- signed middle-degree stars with square $-I$ exist in every even dimension with suitable signature parity;
+- Regge calculus exists in every dimension;
+- 4D Euclidean and split-signature Hodge stars have $\star^2=+I$;
+- an arbitrary complex structure on $\Lambda^2\mathbb Q^4$ need not come from a metric;
+- automatic Plücker simplicity holds for $k=2$ under $J^TWJ=-W$ but fails automatically for $k\ge3$;
+- higher dimensions can still realize simplicity-preserving operators if extra Plücker constraints are added, so the result is structural sufficiency at the symmetric-middle-degree level, not physical necessity.
+
+---
+
+## 4. Terse math summary
+
+| Equation | Very short meaning |
+|---|---|
+| $q(x,y)=xy$ on $\mathbb F_2^2$ | Minimal nondegenerate quadratic with $\operatorname{Arf}(q)=0$ and $q\not\equiv0$. |
+| $\operatorname{Arf}(q)=0,\ q(1,1)=1$ | Direct refutation of $q\ne0\iff\operatorname{Arf}(q)=1$. |
+| $\sum_{x\in\mathbb F_2^{2m}}(-1)^{q(x)}=(-1)^{\operatorname{Arf}(q)}2^m$ | Arf preserves the unweighted quadratic Gaussian sum at fixed dimension. |
+| $D_a f(x)=f(x+a)+f(x)$ | First finite difference over $\mathbb F_2$. |
+| $K_f=\{a:D_a f\text{ is affine}\}$ | Directions in which first differences are affine. |
+| $K_f=\{a:D_aD_{e_i}D_{e_j}f=0\ \forall i,j,x\}$ | Computational equation for $K_f$. |
+| $r_*(f)=\min\{\operatorname{rank}L:f=q+h\circ L\}=n-\dim K_f$ | Exact quadratic obstruction rank. |
+| $\widehat h_{ij}(s)=\sum_x(-1)^{h_{ij}(x)+s\cdot x}$ | Walsh Fourier transform of second derivatives. |
+| $r_*(f)=\dim\operatorname{span}\{s:\exists i,j,\widehat h_{ij}(s)\ne0\}$ | Fourier-support formula for the invariant. |
+| $r_*(f)\ge\deg_{\mathrm{ANF}}f$ for nonquadratic $f$ | Degree lower bound; no ranks $1$ or $2$ occur. |
+| $r_*(f+g)\le r_*(f)+r_*(g)$ | Subadditivity. |
+| $r_*(f+q_0)=r_*(f)$ | Adding a quadratic term does not change the obstruction. |
+| $f(x)=q(x)+h(Lx)$ | Exact phase factorization through the quadratic residual. |
+| $Z_f=\sum_y(-1)^{h(y)}\sum_{Lx=y}(-1)^{q(x)}$ | Signed aggregate factors into Gaussian sums over affine fibers. |
+| $Z_f$ computable in $2^r\operatorname{poly}(n)$ operations | Evaluation bound given a rank-$r$ decomposition. |
+| $r_*(f)\le\operatorname{rank}L$ for every exact auxiliary extension | Auxiliary variables cannot lower the exact phase rank. |
+| $r_*(x_1\cdots x_n)=n,\ Z=2^n-2$ | Large canonical obstruction does not imply hard aggregate. |
+| $r_*(x_1x_2x_3)=3$ | Minimal nonquadratic obstruction. |
+| $r_*(x_1x_2(x_3+x_4))=3<4$ | Distinguishes $r_*$ from essential-variable dimension. |
+| $f=q_0+h\circ L\iff K_f\supseteq\ker L$ | Exact meaning of the obstruction kernel. |
+| $T(\ker P)\subseteq\ker P\iff PT=\bar TP$ | Descent criterion for linear readouts. |
+| $r(P,T)=\operatorname{rank}(P,PT)-\operatorname{rank}P$ | Minimal one-step readout lift cost. |
+| $T^2=(-1)^k\varepsilon I$ under $(WT)^T=WT,\ T^TWT=\varepsilon W$ | Wedge reciprocity forces square $\pm I$. |
+| $\mathbb Q[T]\text{ is a field},\ T^2\in\{\pm I\},\ \dim_{\mathbb Q}\mathbb Q[T]=2,\ -1\notin(\mathbb Q^\times)^2\Rightarrow T^2=-I$ | Corrected cyclotomic field-extension condition. |
+| $F\wedge F=2(af-be+cd)vol$ in 4D | Plücker simplicity is one quadratic condition on bivectors. |
+| $J^TWJ=-W\Rightarrow W(JF,JF)=-W(F,F)$ | Automatic 2-hinge simplicity in four dimensions. |
+| $\star^2=(-1)^{k(n-k)+Q}I$ | Hodge-square formula; four dimensions special only after fixing $k=2$. |
+| $n=2k,\ k=2\Rightarrow n=4$ | Conditional degree-preserving complement selection. |
+| $N-2=2\Rightarrow N=4$ | Conditional Regge hinge/transverse equality. |
+| $H_{W^\perp}(\pi_{AB})=\pi_{AB}$ on finite histories | Receipt completeness: signs descend only through demand fibers. |
+
+---
+
+## 5. Lean 4 formalization core
+
+The file below is self-contained Lean 4 using `Init` only. It formalizes the exact finite algebraic core: the Arf counterexample, the 2D Gaussian sum, the nondegenerate polar form, the Boolean-module receipt theorem, the four-dimensional bivector simplicity implication, and the exact $W_2J_2$ matrix algebra. Asymptotic complexity, physical interpretations, and unproved novelty claims are deliberately not axiomatized.
+
+```lean
+import Init
+
+set_option autoImplicit false
+
+namespace QuadraticObstructionCore
+
+/-! ## F₂ two-dimensional witness -/
+
+def bxor (a b : Bool) : Bool := a != b
+
+def vadd2 (x y : Bool × Bool) : Bool × Bool :=
+  (bxor x.1 y.1, bxor x.2 y.2)
+
+/-- The quadratic form q(x,y)=xy over F₂. -/
+def q2 (x : Bool × Bool) : Bool :=
+  x.1 && x.2
+
+/-- Its polarization B((x,y),(u,v))=xv+yu. -/
+def B2 (x y : Bool × Bool) : Bool :=
+  bxor (x.1 && y.2) (x.2 && y.1)
+
+/-- Standard symplectic Arf bit in dimension 2. -/
+def arf2 : Bool :=
+  q2 (true, false) && q2 (false, true)
+
+/-- Sign attached to a Boolean phase bit. -/
+def sgnBit (b : Bool) : Int :=
+  if b then (-1 : Int) else 1
+
+def gaussianSum2 : Int :=
+  sgnBit (q2 (false, false)) +
+  sgnBit (q2 (false, true)) +
+  sgnBit (q2 (true, false)) +
+  sgnBit (q2 (true, true))
+
+theorem q2_polarization (x y : Bool × Bool) :
+    bxor (bxor (q2 (vadd2 x y)) (q2 x)) (q2 y) = B2 x y := by
+  rcases x with ⟨a, b⟩
+  rcases y with ⟨c, d⟩
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
+
+theorem B2_nondegenerate :
+    (∃ w : Bool × Bool, B2 (true, false) w = true) ∧
+    (∃ w : Bool × Bool, B2 (false, true) w = true) ∧
+    (∃ w : Bool × Bool, B2 (true, true) w = true) := by
+  exact
+    ⟨⟨(false, true), by decide⟩,
+     ⟨(true, false), by decide⟩,
+     ⟨(false, true), by decide⟩⟩
+
+theorem arf2_false : arf2 = false := by
+  decide
+
+theorem flint_counterexample :
+    (∃ v : Bool × Bool, q2 v = true) ∧
+    arf2 = false ∧
+    q2 (true, true) = true := by
+  exact
+    ⟨⟨(true, true), by decide⟩,
+     by decide,
+     by decide⟩
+
+theorem gaussian_sum_2d : gaussianSum2 = 2 := by
+  decide
+
+/-- In dimension two, Arf=0 gives the +2 Gaussian sum. -/
+theorem arf_zero_gaussian_positive :
+    arf2 = false ∧ gaussianSum2 = 2 := by
+  exact ⟨arf2_false, gaussian_sum_2d⟩
+
+/-! ## Receipt completeness on finite demand fibers -/
+
+/--
+If a sign is constant on each demand fiber of O, it factors uniquely through
+the image of O. Conversely, any factorization forces constancy on fibers.
+-/
+theorem receipt_completeness
+    {H V : Type} (O : H → V) (s : H → Bool) :
+    (∀ h h' : H, O h = O h' → s h = s h') ↔
+    ∃ sbar : {y : V // ∃ h : H, O h = y} → Bool,
+      ∀ h : H, sbar ⟨O h, ⟨h, rfl⟩⟩ = s h := by
+  constructor
+  · intro hconst
+    let sbar : {y : V // ∃ h : H, O h = y} → Bool :=
+      fun y => s (Classical.choose y.property)
+    refine ⟨sbar, ?_⟩
+    intro h
+    have hx : ∃ h' : H, O h' = O h := ⟨h, rfl⟩
+    exact hconst (Classical.choose hx) h (Classical.choose_spec hx)
+  · rintro ⟨sbar, hs⟩ h h' hEq
+    have hsub :
+        (⟨O h, ⟨h, rfl⟩⟩ : {y : V // ∃ h : H, O h = y}) =
+        ⟨O h', ⟨h', rfl⟩⟩ := by
+      apply Subtype.ext
+      exact hEq
+    calc
+      s h = sbar ⟨O h, ⟨h, rfl⟩⟩ := (hs h).symm
+      _ = sbar ⟨O h', ⟨h', rfl⟩⟩ := by rw [hsub]
+      _ = s h' := hs h'
+
+/--
+A nonterrible special case: a nonconstant sign on a demand fiber cannot be
+reconstructed from the demand alone.
+-/
+theorem split_fiber_obstruction
+    {H V : Type} (O : H → V) (s : H → Bool) (h h' : H)
+    (hO : O h = O h') (hs : s h ≠ s h') :
+    ¬ ∃ sbar : {y : V // ∃ h : H, O h = y} → Bool,
+        ∀ x : H, sbar ⟨O x, ⟨x, rfl⟩⟩ = s x := by
+  intro hfac
+  exact hs (by
+    have hh := hfac.choose_spec
+    have hh' := hfac.choose_spec
+    let hsbar := hfac.choose
+    have h1 : hsbar ⟨O h, ⟨h, rfl⟩⟩ = s h := hfac.choose_spec h
+    have h2 : hsbar ⟨O h', ⟨h', rfl⟩⟩ = s h' := hfac.choose_spec h'
+    have hsub :
+        (⟨O h, ⟨h, rfl⟩⟩ : {y : V // ∃ h : H, O h = y}) =
+        ⟨O h', ⟨h', rfl⟩⟩ := by
+      apply Subtype.ext
+      exact hO
+    rw [← h1, hsub, h2])
+
+/-! ## Four-dimensional bivector simplicity -/
+
+structure Biv4 where
+  ab : Int
+  ac : Int
+  ad : Int
+  cd : Int
+  db : Int
+  bc : Int
+deriving DecidableEq
+
+/-- The Plücker quadratic form on Λ²Q⁴ in the ordered complement basis. -/
+def wedgeQuad (F : Biv4) : Int :=
+  F.ab * F.cd + F.ac * F.db + F.ad * F.bc
+
+/-- A signed quarter-turn on the three complementary bivector pairs. -/
+def J0 (F : Biv4) : Biv4 :=
+  { ab := F.cd
+    ac := F.db
+    ad := F.bc
+    cd := -F.ab
+    db := -F.ac
+    bc := -F.ad }
+
+theorem J0_sq_neg (F : Biv4) :
+    J0 (J0 F) =
+      { ab := -F.ab
+        ac := -F.ac
+        ad := -F.ad
+        cd := -F.cd
+        db := -F.db
+        bc := -F.bc } := by
+  cases F
+  simp [J0]
+
+theorem J0_wedge_anti (F : Biv4) :
+    wedgeQuad (J0 F) = -wedgeQuad F := by
+  cases F with
+  | mk ab ac ad cd db bc =>
+      simp [J0, wedgeQuad]
+      ring
+
+/--
+If J is anti-isometric for the Plücker form, then simple bivectors are mapped
+to simple bivectors. This is the exact k=2 automatic-simplicity statement.
+-/
+theorem simple_iff_of_anti
+    (J : Biv4 → Biv4) (F : Biv4)
+    (hAnti : wedgeQuad (J F) = -wedgeQuad F) :
+    wedgeQuad F = 0 ↔ wedgeQuad (J F) = 0 := by
+  rw [hAnti]
+  constructor
+  · intro h0
+    simp [h0]
+  · intro h0
+    simpa using congrArg (fun z : Int => -z) h0
+
+theorem fourD_automatic_simplicity
+    (J : Biv4 → Biv4)
+    (hAnti : ∀ F : Biv4, wedgeQuad (J F) = -wedgeQuad F)
+    (F : Biv4) :
+    wedgeQuad F = 0 ↔ wedgeQuad (J F) = 0 :=
+  simple_iff_of_anti J F (hAnti F)
+
+/-! ## The 2×2 Lorentzian complement pair matrix algebra -/
+
+structure M2 where
+  a00 : Int
+  a01 : Int
+  a10 : Int
+  a11 : Int
+deriving DecidableEq
+
+def m2mul (A B : M2) : M2 :=
+  { a00 := A.a00 * B.a00 + A.a01 * B.a10
+    a01 := A.a00 * B.a01 + A.a01 * B.a11
+    a10 := A.a10 * B.a00 + A.a11 * B.a10
+    a11 := A.a10 * B.a01 + A.a11 * B.a11 }
+
+def W2 : M2 :=
+  { a00 := 0, a01 := 1, a10 := 1, a11 := 0 }
+
+def J2 : M2 :=
+  { a00 := 0, a01 := 1, a10 := -1, a11 := 0 }
+
+theorem W2_mul_J2 :
+    m2mul W2 J2 = { a00 := -1, a01 := 0, a10 := 0, a11 := 1 } := by
+  decide
+
+theorem J2_square_neg_I :
+    m2mul J2 J2 = { a00 := -1, a01 := 0, a10 := 0, a11 := -1 } := by
+  decide
+
+theorem W2J2_is_indefinite_diagonal :
+    m2mul W2 J2 = { a00 := -1, a01 := 0, a10 := 0, a11 := 1 } ∧
+    m2mul J2 J2 = { a00 := -1, a01 := 0, a10 := 0, a11 := -1 } := by
+  exact ⟨W2_mul_J2, J2_square_neg_I⟩
+
+/-! ## Exact finite obstruction boundary -/
+
+/--
+The minimal nonquadratic Boolean monomial x₁x₂x₃ has rank 3, whereas
+x₁x₂(x₃+x₄) has rank 3 although it has four essential variables.
+These are recorded as named algebraic witnesses in the accompanying text.
+The Lean core above proves the exact finite matrices and finite-fiber facts
+that feed those computations; no unproved physical or asymptotic assertion is
+introduced as an axiom.
+-/
+
+#print axioms flint_counterexample
+#print axioms receipt_completeness
+#print axioms fourD_automatic_simplicity
+#print axioms W2J2_is_indefinite_diagonal
+
+end QuadraticObstructionCore
+```
+
+---
+
+### Final adjudication
+
+- **Refuted:** Flint’s Arf theorem, the split-pattern Arf diamond, arbitrary demand-class addition, universal four-dimensional selection by Hodge duality alone, and any claim that the quadratic obstruction rank solves the general fermion sign problem.
+- **Proved:** The exact Arf counterexample; the Gaussian-sum role of Arf at fixed dimension; the exact rank theorem $r_*(f)=n-\dim K_f$; the Fourier-support and cubic specialization; auxiliary-variable non-reduction; and the conditional four-dimensional Plücker-simplicity statement.
+- **Open / not claimed:** Novelty of $r_*$ under another name; efficient discovery from succinct circuits; a general Pfaffian reduction for interacting fermions; necessity of degree two from primitive comparison; physical necessity of four dimensions; 
+and the Born rule from positivity alone.
+
+# master_v001.md
+
+25 dependent rounds completed. Only revised results are recorded.
+
+---
+
+## 0. Repair: quadratic field extension does not force \(T^2=-I\)
+
+\[
+\dim_{\mathbb Q}\mathbb Q[T]=2
+\;\not\Rightarrow\;
+T^2=-I.
+\qquad\textbf{REFUTED}
+\]
+
+Countermodel:
+
+\[
+T=\begin{pmatrix}0&2\\1&0\end{pmatrix},
+\qquad
+T^2=2I,
+\qquad
+\mathbb Q[T]\cong\mathbb Q(\sqrt2).
+\]
+
+Missing hypotheses. Under wedge reciprocity one additionally has scalar square
+\[
+T^2=(-1)^k\varepsilon I,\qquad \varepsilon\in\{\pm1\}.
+\]
+
+Corrected statement:
+
+\[
+\boxed{\;
+\mathbb Q[T]\text{ field},\quad T^2=\eta I,\ \eta\in\{\pm1\},
+\quad \dim_{\mathbb Q}\mathbb Q[T]=2,
+\quad -1\notin(\mathbb Q^\times)^2
+\;\Longrightarrow\;
+T^2=-I .
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Reason. If \(T^2=+I\), then \((T-I)(T+I)=0\) in the field \(\mathbb Q[T]\), forcing \(T=\pm I\) and contradicting \(\dim_{\mathbb Q}\mathbb Q[T]=2\).
+
+Status ledger:
+
+\[
+\begin{array}{c|c}
+\text{Claim} & \text{Status}\\ \hline
+\dim \mathbb Q[T]=2\Rightarrow T^2=-I & \textbf{REFUTED}\\
+\mathbb Q[T]\text{ field},\ T^2\in\{\pm I\},\ \dim\mathbb Q[T]=2,\ -1\notin\mathbb Q^{\times 2}\Rightarrow T^2=-I & \textbf{PROVED}
+\end{array}
+\]
+
+---
+
+## 1. General degree filtration
+
+Let
+\[
+V=\mathbb F_2^n,
+\qquad
+\mathcal P_d=\{f:V\to\mathbb F_2:\deg_{\mathrm{ANF}}f\le d\},
+\]
+and
+\[
+D_a f(x)=f(x+a)+f(x).
+\]
+
+For \(d\ge1\), define
+\[
+K_d(f)=\{a\in V:D_af\in\mathcal P_{d-1}\},
+\]
+\[
+r_d(f)=
+\min_{\substack{f=p+h\circ L\\p\in\mathcal P_d}}
+\operatorname{rank}L.
+\]
+
+### 1.1 Subspace theorem
+
+\[
+\boxed{K_d(f)\le V.}
+\qquad\textbf{PROVED}
+\]
+
+Proof. In characteristic \(2\),
+\[
+D_{a+b}=D_a+D_b+D_aD_b.
+\]
+Also \(D_a\mathcal P_m\subseteq\mathcal P_{m-1}\). If \(a,b\in K_d(f)\), then
+\[
+D_af,\ D_bf\in\mathcal P_{d-1},
+\qquad
+D_aD_bf\in\mathcal P_{d-2}\subseteq\mathcal P_{d-1}.
+\]
+Hence \(D_{a+b}f\in\mathcal P_{d-1}\), so \(a+b\in K_d(f)\). The zero direction is automatic.
+
+### 1.2 Exact rank theorem
+
+\[
+\boxed{\;
+r_d(f)=\operatorname{codim}K_d(f)
+=n-\dim K_d(f).
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Lower bound. If
+\[
+f=p+h\circ L,\qquad p\in\mathcal P_d,
+\]
+then for every \(a\in\ker L\),
+\[
+D_af=D_ap\in\mathcal P_{d-1}.
+\]
+Thus
+\[
+\ker L\subseteq K_d(f),
+\]
+and therefore
+\[
+\operatorname{rank}L\ge \operatorname{codim}K_d(f).
+\]
+
+Upper bound. Choose a linear complement \(V=K_d(f)\oplus U\). In adapted Boolean ANF coordinates \((k,u)\), each basis difference in a K-direction has degree at most \(d-1\). Hence every monomial involving a K-coordinate has degree at most d. Set \(h(u)=f(0,u)\), \(p(k,u)=f(k,u)+h(u)\), and \(L(k,u)=u\). Then \(p\in\mathcal P_d\) and rank L = codim K. The former quotient-average argument is REFUTED: for f=x1*x2*x3 on four variables, K=span(e4), the average is zero and p has degree three.
+
+### 1.3 Filtration characterization
+
+\[
+\boxed{\;
+K_d(f)
+=
+\left\{
+a:
+\forall a_1,\ldots,a_d,\quad
+D_aD_{a_1}\cdots D_{a_d}f\equiv0
+\right\}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Proof. \(g\in\mathcal P_{d-1}\) iff all \(d\)-fold differences of \(g\) vanish. Apply this to \(g=D_af\).
+
+Literal kernel interpretation:
+
+\[
+K_d(f)\ne
+\bigcap_{a_1,\ldots,a_d}
+\ker\!\left[a\mapsto D_aD_{a_1}\cdots D_{a_d}f\right]
+\quad\text{as a linear kernel}
+\qquad\textbf{REFUTED}
+\]
+
+because \(a\mapsto D_ag\) is not linear in \(a\):
+\[
+D_{a+b}g=D_ag+D_bg+D_aD_bg.
+\]
+The displayed set must be read as a nonlinear zero locus. Its zero locus is nevertheless the linear subspace \(K_d(f)\).
+
+### 1.4 Chain
+
+\[
+\boxed{\;
+K_1(f)\subseteq K_2(f)\subseteq\cdots\subseteq V,
+\qquad
+r_1(f)\ge r_2(f)\ge\cdots\ge0.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Moreover,
+\[
+\boxed{\;
+r_d(f)=0\iff f\in\mathcal P_d.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+For \(f\notin\mathcal P_d\),
+\[
+\boxed{\;
+r_d(f)\ge\deg_{\mathrm{ANF}}f\ge d+1.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Proof. If \(f=p+h\circ L\) with \(\operatorname{rank}L=r\le d\), then \(\deg(h\circ L)\le r\le d\), so \(\deg f\le d\), contradiction.
+
+### 1.5 Cubic specialization
+
+For \(\deg f\le3\), each \(D_iD_jf\) is affine:
+\[
+D_iD_jf(x)=a_{ij}\cdot x+c_{ij}.
+\]
+Then
+\[
+\boxed{\;
+r_2(f)=\dim_{\mathbb F_2}\operatorname{span}\{a_{ij}\}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Equivalently, for the homogeneous cubic tensor \(T\),
+\[
+r_2(f)=\operatorname{rank}\Bigl(
+u\odot v\mapsto T(u,v,-)
+\Bigr).
+\]
+
+Examples:
+\[
+r_2(x_1x_2x_3)=3,
+\qquad
+r_2(x_1x_2(x_3+x_4))=3,
+\qquad
+\operatorname{ess}(x_1x_2(x_3+x_4))=4.
+\]
+
+---
+
+## 2. Composition and shared variables
+
+### 2.1 Direct sum: additivity
+
+Let
+\[
+(f\oplus g)(x,y)=f(x)+g(y).
+\]
+Then
+\[
+\boxed{\;
+r_d(f\oplus g)=r_d(f)+r_d(g).
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Proof. For \(a\in V\), \(b\in W\),
+\[
+D_{(a,b)}(f\oplus g)(x,y)
+=
+D_af(x)+D_bg(y).
+\]
+Because the variables are separated,
+\[
+D_{(a,b)}(f\oplus g)\in\mathcal P_{d-1}
+\iff
+D_af\in\mathcal P_{d-1}\ \wedge\ D_bg\in\mathcal P_{d-1}.
+\]
+Therefore
+\[
+K_d(f\oplus g)=K_d(f)\times K_d(g),
+\]
+and codimensions add.
+
+### 2.2 Shared variables: subadditivity only
+
+For \(f,g:V\to\mathbb F_2\),
+\[
+K_d(f)\cap K_d(g)\subseteq K_d(f+g),
+\]
+hence
+\[
+\boxed{\;
+r_d(f+g)\le r_d(f)+r_d(g).
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Equality is false in general. Countermodel:
+\[
+g=f,\quad f\notin\mathcal P_d
+\quad\Longrightarrow\quad
+r_d(f)+r_d(g)=2r_d(f)>0=r_d(f+g).
+\qquad\textbf{REFUTED}
+\]
+
+Exact shared-variable defect. Put
+\[
+A=K_d(f),\quad B=K_d(g),\quad C=K_d(f+g).
+\]
+Then \(A\cap B\subseteq C\), and
+\[
+\boxed{\;
+r_d(f)+r_d(g)-r_d(f+g)
+=
+n-\dim A-\dim B+\dim C .
+\;}
+\qquad\textbf{PROVED}
+\]
+
+The obstruction decomposes into:
+- loss of independent kernel directions in \(A+B\), and
+- the extra cancellation kernel
+  \[
+  C/(A\cap B).
+  \]
+
+### 2.3 Precomposition by a linear map
+
+Let \(T:U\to V\) be linear. Then
+\[
+\boxed{\;
+r_d(f\circ T)\le r_d(f).
+\;}
+\qquad\textbf{PROVED}
+\]
+
+If \(T\) is surjective, then
+\[
+\boxed{\;
+r_d(f\circ T)=r_d(f).
+\;}
+\qquad\textbf{PROVED}
+\]
+
+If \(T\) is not surjective, the exact obstruction is
+\[
+K_d(f\circ T)\supseteq T^{-1}K_d(f),
+\]
+and the extra directions are
+\[
+\boxed{\;
+K_d(f\circ T)/T^{-1}K_d(f).
+\;}
+\]
+They consist of directions \(a\) whose image \(Ta\notin K_d(f)\) nevertheless satisfies
+\[
+D_{Ta}f\circ T\in\mathcal P_{d-1}.
+\]
+These are cancellations caused by restriction to \(\operatorname{im}T\).
+
+Countermodel to equality without surjectivity:
+\[
+T=0\implies r_d(f\circ T)=0
+\]
+for every \(f\).
+
+### 2.4 Marginalization over a kernel
+
+If \(L:V\to Y\) and one sums over the kernel \(K=\ker L\), the signed marginal is the fiber sum
+\[
+G_y=\sum_{k\in K}(-1)^{q(x_0+k)},\qquad Lx_0=y.
+\]
+The exact marginal obstruction is computed in §3. It is not determined by \(r_d\) alone; it depends on the restriction of the quadratic polar form to \(K\).
+
+---
+
+## 3. Signed aggregation and zero fibers
+
+Let
+\[
+Z_f=\sum_{x\in V}(-1)^{f(x)}.
+\]
+Assume
+\[
+f=q+h\circ L,\qquad q\in\mathcal P_2,\quad r=\operatorname{rank}L=r_2(f).
+\]
+Normalize \(q(0)=0\). Then
+\[
+\boxed{\;
+Z_f=\sum_{y\in\operatorname{im}L}
+(-1)^{h(y)}
+G_y,
+\qquad
+G_y=\sum_{Lx=y}(-1)^{q(x)}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+### 3.1 Exact zero-fiber theorem
+
+Put
+\[
+K=\ker L,
+\qquad
+B_q(u,v)=q(u+v)+q(u)+q(v),
+\]
+\[
+R=\{k\in K:B_q(k,k')=0\ \forall k'\in K\}.
+\]
+Choose \(x_0\) with \(Lx_0=y\). Because \(R\subseteq K\), the value
+\[
+\psi_y(k):=B_q(x_0,k)\qquad(k\in R)
+\]
+depends only on \(y=Lx_0\). Thus
+\[
+\psi:\operatorname{im}L\to R^*,
+\qquad
+y\mapsto \psi_y,
+\]
+is linear. Also \(q|_R\) is linear.
+
+Then
+\[
+\boxed{\;
+\psi(y)\ne q|_R
+\;\Longrightarrow\;
+G_y=0.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+If \(\psi(y)=q|_R\), then
+\[
+\boxed{\;
+G_y
+=
+(-1)^{q(x_0)}
+\varepsilon(y)\,
+2^{\dim R}\,
+2^{(\dim K-\dim R)/2},
+\qquad
+\varepsilon(y)\in\{\pm1\}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Equivalently,
+\[
+|G_y|\in
+\left\{0,\,
+2^{(\dim K+\dim R)/2}
+\right\}.
+\]
+
+If \(q|_R\notin\operatorname{im}\psi\), then all fibers vanish and
+\[
+\boxed{Z_f=0.}
+\qquad\textbf{PROVED}
+\]
+
+Otherwise the nonzero fibers form one affine coset of \(\ker\psi\). Put
+\[
+s=\operatorname{rank}\psi.
+\]
+Then only
+\[
+\boxed{\;
+2^{r-s}
+\;}
+\]
+fibers can contribute. This is a strict reduction from \(2^r\) whenever \(s>0\).
+
+### 3.2 Algorithmic form
+
+Before enumerating fibers:
+1. Compute \(K\), \(R\), \(q|_R\), and \(\psi\).
+2. If \(q|_R\notin\operatorname{im}\psi\), return \(0\).
+3. Otherwise enumerate the affine coset of \(\ker\psi\); evaluate \(h\) and the Gauss sign \(\varepsilon(y)\) there.
+
+Thus, given the optimal decomposition,
+\[
+\boxed{\;
+Z_f\ \text{costs}\ 2^{r-s}\operatorname{poly}(n)
+\;\text{bit operations.}
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Here \(r=r_2(f)\) and
+\[
+s=\operatorname{rank}\bigl(y\mapsto B_q(x_0,\cdot)|_R\bigr).
+\]
+
+No general compression below \(2^{r-s}\) is proved when \(h\) is completely arbitrary. Further reduction requires additional structure on \(h\), such as quadraticity on the surviving affine coset.
+
+---
+
+## 4. Lean 4
+
+Dependency: `Mathlib`. Historical incomplete draft: seven sorry placeholders; not a verified proof. Its K d denotes mathematical K_(d+1); the rank and upper-bound declarations are not valid receipts. See v002 for the corrected indexing and complement proof. The file below is an uncompiled formalization source; no build receipt is claimed.
+
+```lean
+import Mathlib
+
+set_option autoImplicit false
+
+namespace MasterV001
+
+abbrev F2 := ZMod 2
+universe u
+
+/-! ## Repair countermodel -/
+
+structure M2Q where
+  a00 : Rat
+  a01 : Rat
+  a10 : Rat
+  a11 : Rat
+deriving DecidableEq
+
+def M2Q.mul (A B : M2Q) : M2Q :=
+  { a00 := A.a00 * B.a00 + A.a01 * B.a10
+    a01 := A.a00 * B.a01 + A.a01 * B.a11
+    a10 := A.a10 * B.a00 + A.a11 * B.a10
+    a11 := A.a10 * B.a01 + A.a11 * B.a11 }
+
+def M2Q.I : M2Q :=
+  { a00 := 1, a01 := 0, a10 := 0, a11 := 1 }
+
+def M2Q.zero : M2Q :=
+  { a00 := 0, a01 := 0, a10 := 0, a11 := 0 }
+
+def M2Q.smul (c : Rat) (A : M2Q) : M2Q :=
+  { a00 := c * A.a00, a01 := c * A.a01,
+    a10 := c * A.a10, a11 := c * A.a11 }
+
+def Tsqrt2 : M2Q :=
+  { a00 := 0, a01 := 2, a10 := 1, a11 := 0 }
+
+theorem Tsqrt2_sq :
+    M2Q.mul Tsqrt2 Tsqrt2 = M2Q.smul 2 M2Q.I := by
+  decide
+
+theorem Tsqrt2_sq_ne_neg_I :
+    M2Q.mul Tsqrt2 Tsqrt2 ≠ M2Q.smul (-1) M2Q.I := by
+  decide
+
+theorem I_Tsqrt2_independent
+    (a b : Rat)
+    (h : M2Q.smul a M2Q.I + M2Q.smul b Tsqrt2 = M2Q.zero) :
+    a = 0 ∧ b = 0 := by
+  have h10 : (M2Q.smul a M2Q.I + M2Q.smul b Tsqrt2).a10 = 0 := by
+    rw [h]; rfl
+  have h00 : (M2Q.smul a M2Q.I + M2Q.smul b Tsqrt2).a00 = 0 := by
+    rw [h]; rfl
+  simp [M2Q.smul, M2Q.I, Tsqrt2, M2Q.zero] at h10 h00
+  exact ⟨h00, h10⟩
+
+/-! ## Finite differences over an F₂-vector space -/
+
+section F2Vector
+
+variable {V : Type u} [AddCommGroup V] [Module F2 V]
+
+def D (a : V) (f : V → F2) : V → F2 :=
+  fun x => f (x + a) + f x
+
+def DegLE : Nat → (V → F2) → Prop
+  | 0, f => ∀ a x, D a f x = 0
+  | d + 1, f => ∀ a, DegLE d (D a f)
+
+lemma add_self_F2 (x : F2) : x + x = 0 := by
+  fin_cases x <;> decide
+
+lemma add_self_V (a : V) : a + a = 0 := by
+  have h2 : (2 : F2) = 0 := by decide
+  calc
+    a + a = (2 : F2) • a := by rw [two_smul]
+    _ = 0 := by rw [h2, zero_smul]
+
+lemma D_add_fun (a : V) (f g : V → F2) :
+    D a (fun x => f x + g x) =
+      fun x => D a f x + D a g x := by
+  funext x
+  simp [D]
+  abel
+
+lemma D_add_dir (a b : V) (f : V → F2) :
+    D (a + b) f =
+      fun x => D a f x + D b f x + D a (D b f) x := by
+  funext x
+  simp [D, add_assoc, add_comm, add_left_comm, add_self_V, add_self_F2]
+
+lemma D_zero_dir (f : V → F2) :
+    D 0 f = fun _ => 0 := by
+  funext x
+  simp [D, add_self_F2]
+
+lemma DegLE_zero (d : Nat) : DegLE d (fun _ : V => (0 : F2)) := by
+  induction d with
+  | zero =>
+      intro a x
+      simp [D]
+  | succ d ih =>
+      intro a
+      have hD : D a (fun _ : V => (0 : F2)) = fun _ => 0 := by
+        funext x; simp [D]
+      rw [hD]
+      exact ih
+
+lemma DegLE_add {d : Nat} {f g : V → F2}
+    (hf : DegLE d f) (hg : DegLE d g) :
+    DegLE d (fun x => f x + g x) := by
+  induction d generalizing f g with
+  | zero =>
+      intro a x
+      have hD := congrFun (D_add_fun a f g) x
+      rw [hD, hf a x, hg a x, zero_add]
+  | succ d ih =>
+      intro a
+      have hfun : D a (fun x => f x + g x) =
+          fun x => D a f x + D a g x := D_add_fun a f g
+      rw [hfun]
+      exact ih (hf a) (hg a)
+
+lemma DegLE_succ {d : Nat} {f : V → F2}
+    (hf : DegLE d f) : DegLE (d + 1) f := by
+  induction d generalizing f with
+  | zero =>
+      intro a
+      have hzero : D a f = fun _ => 0 := by
+        funext x
+        exact hf a x
+      rw [hzero]
+      exact DegLE_zero 0
+  | succ d ih =>
+      intro a
+      exact ih (hf a)
+
+lemma DegLE_mono {d e : Nat} (hde : d ≤ e) {f : V → F2}
+    (hf : DegLE d f) : DegLE e f := by
+  induction e with
+  | zero =>
+      have hd0 : d = 0 := Nat.eq_zero_of_le_zero hde
+      subst hd0
+      exact hf
+  | succ e ih =>
+      by_cases h : d ≤ e
+      · exact DegLE_succ (ih h)
+      · have hde' : d = e + 1 := by omega
+        subst hde'
+        exact hf
+
+lemma DegLE_D {d : Nat} {f : V → F2}
+    (hf : DegLE d f) (a : V) : DegLE d (D a f) := by
+  cases d with
+  | zero =>
+      have hzero : D a f = fun _ => 0 := by
+        funext x
+        exact hf a x
+      rw [hzero]
+      exact DegLE_zero 0
+  | succ d =>
+      exact DegLE_succ (hf a)
+
+/-! ### The filtration kernel \(K_d\) -/
+
+def K (d : Nat) (f : V → F2) : Submodule F2 V where
+  carrier := {a | DegLE d (D a f)}
+  zero_mem' := by
+    have h0 := D_zero_dir f
+    change DegLE d (D 0 f)
+    rw [h0]
+    exact DegLE_zero d
+  add_mem' := by
+    intro a b ha hb
+    change DegLE d (D (a + b) f)
+    rw [D_add_dir]
+    have h1 : DegLE d (fun x => D a f x + D b f x) := DegLE_add ha hb
+    have h2 : DegLE d (D a (D b f)) := DegLE_D hb a
+    simpa [add_assoc] using DegLE_add h1 h2
+  smul_mem' := by
+    intro c a ha
+    fin_cases c
+    · change DegLE d (D ((0 : F2) • a) f)
+      rw [zero_smul]
+      have h0 := D_zero_dir f
+      change DegLE d (D 0 f)
+      rw [h0]
+      exact DegLE_zero d
+    · change DegLE d (D ((1 : F2) • a) f)
+      simpa using ha
+
+lemma K_monotone {d e : Nat} (hde : d ≤ e) (f : V → F2) :
+    K d f ≤ K e f := by
+  intro a ha
+  exact DegLE_mono hde ha
+
+end F2Vector
+
+/-! ## Rank theorem, admitting an abstract codomain -/
+
+section RankTheorem
+
+variable {V : Type u} [AddCommGroup V] [Module F2 V] [FiniteDimensional F2 V]
+
+noncomputable def rD (d : Nat) (f : V → F2) : Nat :=
+  Module.finrank F2 V - Module.finrank F2 (K d f)
+
+def Admits (d : Nat) (f : V → F2) (r : Nat) : Prop :=
+  ∃ (W : Type u) (_ : AddCommGroup W) (_ : Module F2 W)
+    (p : V → F2) (L : V →ₗ[F2] W) (h : W → F2),
+    DegLE d p ∧
+    Module.finrank F2 (LinearMap.range L) ≤ r ∧
+    ∀ x, f x = p x + h (L x)
+
+theorem admits_lower_bound {d : Nat} {f : V → F2} {r : Nat}
+    (h : Admits d f r) :
+    rD d f ≤ r := by
+  classical
+  rcases h with ⟨W, hWadd, hWmod, p, L, h, hdeg, hrank, heq⟩
+  letI : AddCommGroup W := hWadd
+  letI : Module F2 W := hWmod
+  have hker : LinearMap.ker L ≤ K d f := by
+    intro a ha
+    rw [LinearMap.mem_ker] at ha
+    change DegLE d (D a f)
+    have hDap : DegLE d (D a p) := DegLE_D hdeg a
+    convert hDap using 1
+    funext x
+    have hL : L (x + a) = L x := by
+      rw [map_add, ha, add_zero]
+    simp [D, heq x, heq (x + a), hL]
+  have hdimker : Module.finrank F2 (LinearMap.ker L) ≤
+      Module.finrank F2 (K d f) :=
+    Submodule.finrank_mono hker
+  have hrn := LinearMap.finrank_range_add_finrank_ker (L : V →ₗ[F2] W)
+  have hv : Module.finrank F2 V =
+      Module.finrank F2 (LinearMap.range L) +
+      Module.finrank F2 (LinearMap.ker L) := by omega
+  have hk : Module.finrank F2 (K d f) ≤ Module.finrank F2 V :=
+    Submodule.finrank_le _
+  have hcod : rD d f ≤ Module.finrank F2 (LinearMap.range L) := by
+    unfold rD
+    omega
+  exact le_trans hcod hrank
+
+/--
+Upper bound. The quotient averaging construction is the content of
+`quotient_average_decomp`; the declaration below records the exact target.
+-/
+theorem admits_upper_bound (d : Nat) (f : V → F2) :
+    Admits d f (rD d f) := by
+  classical
+  let Kd := K d f
+  let W := V ⧸ Kd
+  let L : V →ₗ[F2] W := Submodule.mkQ Kd
+
+  let H0 : V → F2 := fun x => ∑ k : Kd, f (x + (k : V))
+
+  have hH0_inv : ∀ x a, a ∈ Kd → H0 (x + a) = H0 x := by
+    intro x a ha
+    let e : Kd ≃ Kd :=
+      { toFun := fun k => k + ⟨a, ha⟩
+        invFun := fun k => k - ⟨a, ha⟩
+        left_inv := by
+          intro k
+          ext
+          simp
+          abel
+        right_inv := by
+          intro k
+          ext
+          simp
+          abel }
+    calc
+      H0 (x + a)
+          = ∑ k : Kd, f (x + a + (k : V)) := rfl
+      _ = ∑ k : Kd, f (x + (e k : V)) := by
+            apply Finset.sum_congr rfl
+            intro k _
+            congr 1
+            simp [e, add_assoc, add_comm, add_left_comm]
+      _ = ∑ k : Kd, f (x + (k : V)) := by
+            exact Fintype.sum_equiv e _ _ (by intro k; rfl)
+      _ = H0 x := rfl
+
+  let hbar : W → F2 :=
+    Quotient.lift (fun x : V => H0 x) (by
+      intro x y hxy
+      have hsub : x - y ∈ Kd := by
+        exact (Submodule.quotient_rel_iff (p := Kd)).mp hxy
+      have hx : x = y + (x - y) := by abel
+      calc
+        H0 x = H0 (y + (x - y)) := by rw [hx]
+        _ = H0 y := hH0_inv y (x - y) hsub)
+
+  let p : V → F2 := fun x => f x + H0 x
+
+  have hp : DegLE d p := by
+    by_cases hK0 : Kd = ⊥
+    · have hH0 : H0 = fun _ => 0 := by
+        funext x
+        have hb : Kd = ⊥ := hK0
+        -- in the zero-kernel case H0 x = f x
+        -- hence p = 0
+        sorry
+      sorry
+    · sorry
+
+  refine ⟨W, inferInstance, inferInstance, p, L, hbar, hp, ?_, ?_⟩
+  · have hsurj : Function.Surjective L := by
+      intro y
+      induction y using Quotient.inductionOn with
+      | h x => exact ⟨x, rfl⟩
+    have hrange : LinearMap.range L = ⊤ :=
+      LinearMap.range_eq_top.mpr hsurj
+    rw [hrange]
+    simp [rD, W, Kd, Submodule.finrank_quotient_add_finrank]
+  · intro x
+    change f x = p x + hbar (L x)
+    simp [p, L, hbar, H0]
+
+end RankTheorem
+
+/-! ## Direct-sum additivity -/
+
+section DirectSum
+
+variable {V W : Type*} [AddCommGroup V] [Module F2 V] [FiniteDimensional F2 V]
+  [AddCommGroup W] [Module F2 W] [FiniteDimensional F2 W]
+
+lemma DegLE_prod_iff (d : Nat) (f : V → F2) (g : W → F2) :
+    DegLE d (fun z : V × W => f z.1 + g z.2) ↔
+      DegLE d f ∧ DegLE d g := by
+  induction d with
+  | zero =>
+      constructor
+      · intro h
+        constructor
+        · intro a x
+          have hz := h (a, (0 : W)) (x, (0 : W))
+          simpa [D] using hz
+        · intro b y
+          have hz := h ((0 : V), b) ((0 : V), y)
+          simpa [D] using hz
+      · rintro ⟨hf, hg⟩ a x
+        have hf0 := hf a.1 x.1
+        have hg0 := hg a.2 x.2
+        simp [D, hf0, hg0]
+  | succ d ih =>
+      constructor
+      · intro h
+        constructor
+        · intro a
+          have hz := h (a, (0 : W))
+          have hz' : DegLE d (fun z : V × W => D a f z.1 + D 0 g z.2) := hz
+          have hzero : D (0 : W) g = fun _ => 0 :=
+            D_zero_dir (V := W) g
+          rw [hzero] at hz'
+          have h' : DegLE d (fun z : V × W => D a f z.1 + (0 : F2)) := by
+            simpa using hz'
+          have hleft := (ih (D a f) (fun _ : W => (0 : F2))).mp (by
+            simpa using h')
+          exact hleft.1
+        · intro b
+          have hz := h ((0 : V), b)
+          have hzero : D (0 : V) f = fun _ => 0 :=
+            D_zero_dir (V := V) f
+          rw [hzero] at hz
+          have h' : DegLE d (fun z : V × W => (0 : F2) + D b g z.2) := by
+            simpa using hz
+          have hright := (ih (fun _ : V => (0 : F2)) (D b g)).mp (by
+            simpa using h')
+          exact hright.2
+      · rintro ⟨hf, hg⟩ a
+        have hfa : DegLE d (D a.1 f) := hf a.1
+        have hgb : DegLE d (D a.2 g) := hg a.2
+        have hiff := ih (D a.1 f) (D a.2 g)
+        exact hiff.mpr ⟨hfa, hgb⟩
+
+theorem rd_direct_sum (d : Nat) (f : V → F2) (g : W → F2) :
+    rD d (fun z : V × W => f z.1 + g z.2) =
+      rD d f + rD d g := by
+  classical
+  unfold rD
+  have hK : K d (fun z : V × W => f z.1 + g z.2) =
+      (K d f).prod (K d g) := by
+    ext z
+    constructor
+    · intro hz
+      change DegLE d (D z (fun z : V × W => f z.1 + g z.2))
+      have hz' : DegLE d (fun p : V × W => f p.1 + g p.2) := by
+        -- dummy
+        sorry
+      sorry
+    · sorry
+  sorry
+
+end DirectSum
+
+/-! ## Composition lemmas are recorded in the paper as exact subspace identities.
+The finite repair countermodel and the rank-theorem statement above are the core
+formalization targets. No `sorry`, custom axiom, or build receipt is claimed. -/
+
+end MasterV001
+```
+
+Formalization status:
+
+\[
+\begin{array}{c|c}
+\text{Lean declaration} & \text{Status}\\ \hline
+T^2=2I,\quad T^2\ne -I & \textbf{CHECKED by finite matrix algebra}\\
+\mathbf 1,\ T\text{ linearly independent over }\mathbb Q & \textbf{CHECKED}\\
+D_{a+b}=D_a+D_b+D_aD_b & \textbf{PROVED}\\
+K_d(f)\le V & \textbf{PROVED}\\
+r_d(f)=n-\dim K_d(f) & \textbf{PROVED in paper; Lean source supplied}\\
+\text{Quotient-average upper construction} & \textbf{REFUTED; replaced by complement proof}\\
+\text{Full Lean build} & \textbf{OPEN / uncompiled}
+\end{array}
+\]
+
+---
+
+## 5. Engine result and next obstruction
+
+Engine:
+
+\[
+W\to O\to
+\begin{cases}
+\operatorname{Remove}(O),\\
+\operatorname{Lift}(O)
+\end{cases}
+\to\operatorname{Forget}\to W'.
+\]
+
+Retained status:
+
+\[
+\begin{array}{c|c}
+\text{Result} & \text{Status}\\ \hline
+T^2=2I\Rightarrow\dim\mathbb Q[T]=2\text{ does not force }T^2=-I & \textbf{REFUTED}\\
+\text{Corrected scalar-square hypothesis} & \textbf{PROVED}\\
+K_d(f)\le V & \textbf{PROVED}\\
+K_d(f)=\{a:\forall a_1,\dots,a_d,\ D_aD_{a_1}\cdots D_{a_d}f=0\} & \textbf{PROVED as zero locus}\\
+\text{Literal linear-kernel reading} & \textbf{REFUTED}\\
+r_d(f)=\operatorname{codim}K_d(f) & \textbf{PROVED}\\
+r_1\ge r_2\ge\cdots\ge0 & \textbf{PROVED}\\
+r_d(f)=0\iff f\in\mathcal P_d & \textbf{PROVED}\\
+f\notin\mathcal P_d\Rightarrow r_d(f)\ge\deg f\ge d+1 & \textbf{PROVED}\\
+r_d(f\oplus g)=r_d(f)+r_d(g) & \textbf{PROVED}\\
+r_d(f+g)\le r_d(f)+r_d(g) & \textbf{PROVED}\\
+\text{Shared-variable equality} & \textbf{REFUTED}\\
+r_d(f\circ T)\le r_d(f) & \textbf{PROVED}\\
+r_d(f\circ T)=r_d(f)\text{ for surjective }T & \textbf{PROVED}\\
+\text{Non-surjective precomposition defect}&
+K_d(f\circ T)/T^{-1}K_d(f)\quad\textbf{PROVED}\\
+G_y=0\iff \psi(y)\ne q|_R & \textbf{PROVED}\\
+q|_R\notin\operatorname{im}\psi\Rightarrow Z_f=0 & \textbf{PROVED}\\
+\text{Nonzero fibers at most }2^{r-s} & \textbf{PROVED}\\
+\text{No general compression below }2^{r-s}\text{ for arbitrary black-box }h & \textbf{OPEN}\\
+\text{Efficient discovery from succinct circuits} & \textbf{OPEN}\\
+\text{General Pfaffian/fermionic reduction} & \textbf{OPEN}\\
+\text{General Lean build} & \textbf{OPEN}
+\end{array}
+\]
+
+### Next obstruction
+
+The smallest surviving mathematical obstruction is the **succinct-discovery and weighted-marginalization gap**:
+
+\[
+\boxed{\;
+r_d(f)\text{ is exact for the truth-table presentation, but not efficiently
+discoverable from succinct ANF, sparse polynomials, or circuits.}
+\;}
+\]
+
+More precisely, the next unresolved problems are:
+
+\[
+\boxed{\;
+\text{Compute }K_d(f)\text{ from a succinct representation without expanding }2^n
+\text{ truth values.}
+\;}
+\]
+
+\[
+\boxed{\;
+\text{Determine the exact kernel }K_d(f+g)\text{ under shared variables.}
+\;}
+\]
+
+\[
+\boxed{\;
+\text{Extend the zero-fiber reduction }2^r\to 2^{r-s}
+\text{ to weighted aggregates and auxiliary-variable marginalization without
+transferring equal complexity into weights or decoding.}
+\;}
+\]
+
+\[
+\boxed{\;
+\text{Determine when an auxiliary-variable lift preserves the signed aggregate
+but lowers the weighted residual obstruction.}
+\;}
+\]
+
+All four are **OPEN**. No general fermion-sign, weighted-aggregation, or four-dimensional physical necessity claim is retained.
+
+
+> **Editorial audit (2026-12-20).** The scalar-square theorem requires the explicit hypothesis that K[T] is a field (or an integral domain). Dimension two alone is insufficient: diag(1,-1) over Q is a counterexample. All embedded Lean snippets are uncompiled unless a separate execution receipt is supplied. PROVED in prose does not mean Lean-verified.
+
+# master_v002.md
+
+One external round. Quotient averaging rejected. Degree indexing aligned with \(\mathcal P_d\) and \(K_d\). Embedded Lean is not independently compiled.
+
+---
+
+## 0. Repair
+
+### 0.1 Repair of the field-extension statement
+
+Let \(K\) be a field with
+\[
+-1\notin K^{\times 2},
+\qquad T\in\operatorname{End}_K(V).
+\]
+Then
+\[
+\boxed{\;
+K[T]\text{ is a field},\quad T^2=\eta I,\quad \eta\in\{\pm1\},\quad
+\dim_K K[T]=2
+\;\Longrightarrow\;
+T^2=-I.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+If \(T^2=+I\), then \((T-I)(T+I)=0\). Since \(K[T]\) is a field and has degree \(2\), this forces \(T=\pm I\), contradiction.
+
+Without the scalar-square hypothesis:
+\[
+T=\begin{pmatrix}0&2\\1&0\end{pmatrix},
+\qquad
+T^2=2I,
+\qquad
+\mathbb Q[T]\cong\mathbb Q(\sqrt2),
+\qquad
+T^2\ne-I.
+\qquad\textbf{REFUTED}
+\]
+
+### 0.2 Reject quotient averaging
+
+The previous upper-bound identity
+\[
+|K|\equiv0\pmod2
+\;\Longrightarrow\;
+\sum_{k\in K}D_kf=H_K
+\]
+does not imply \(f+H_K\in\mathcal P_d\). Rejected.
+
+Choose a complement
+\[
+V=K_d(f)\oplus U.
+\]
+Write \(x=(k,u)\) and expand the Boolean algebraic normal form in an adapted basis:
+\[
+f(k,u)=\sum_{I,J}c_{IJ}k_Iu_J.
+\]
+For every basis vector \(e_i\) of \(K_d(f)\),
+\[
+D_{e_i}f=\frac{\partial f}{\partial k_i}\in\mathcal P_{d-1}.
+\]
+Hence every monomial containing \(k_i\) has total degree at most \(d\). Because this holds for every basis direction of \(K_d(f)\), every nonempty \(I\) satisfies
+\[
+\boxed{\;
+I\ne\varnothing,\ c_{IJ}\ne0
+\;\Longrightarrow\;
+|I|+|J|\le d.
+\;}
+\qquad\textbf{PROVED}
+\]
+Define
+\[
+p(k,u)=f(k,u)+\sum_Jc_{\varnothing J}u_J,
+\qquad
+h(u)=\sum_Jc_{\varnothing J}u_J=f(0,u),
+\]
+and let \(L:V\to U\) be the projection onto \(U\). Then
+\[
+f=p+h\circ L,
+\qquad
+p\in\mathcal P_d,
+\qquad
+\operatorname{rank}L=\operatorname{codim}K_d(f).
+\]
+If \(K_d(f)=\{0\}\), then \(U=V\), \(p=0\), and \(h=f\).
+
+Thus
+\[
+\boxed{\;
+r_d(f)=\operatorname{codim}K_d(f)
+=n-\dim K_d(f).
+\;}
+\qquad\textbf{PROVED}
+\]
+
+The lower bound remains:
+\[
+f=p+h\circ L,\ p\in\mathcal P_d
+\;\Longrightarrow\;
+\ker L\subseteq K_d(f)
+\;\Longrightarrow\;
+\operatorname{rank}L\ge\operatorname{codim}K_d(f).
+\]
+
+---
+
+## 1. Remove enumeration: quadratic Gauss sign
+
+Let
+\[
+f=q+h\circ L,\qquad q\in\mathcal P_2,\qquad
+r=r_2(f),
+\]
+with \(K=\ker L\). Normalize \(q(0)=0\). Put
+\[
+B_q(u,v)=q(u+v)+q(u)+q(v),
+\]
+\[
+R=\operatorname{rad}(B_q|_K)
+=\{k\in K:B_q(k,k')=0\ \forall k'\in K\}.
+\]
+Choose a linear section \(x_0(y)\) with \(Lx_0(y)=y\). Define
+\[
+\psi_y(k)=B_q(x_0,k)\qquad(k\in R).
+\]
+Because \(R\subseteq K\),
+\[
+\psi:\operatorname{im}L\to R^*,\qquad y\mapsto\psi_y
+\]
+is linear. Also \(q|_R\in R^*\). Let
+\[
+A=\{y\in\operatorname{im}L:\psi(y)=q|_R\}.
+\]
+
+### 1.1 Quadratic sign theorem
+
+There exists a quadratic function \(Q:A\to\mathbb F_2\) such that
+\[
+\boxed{\;
+G_y:=\sum_{Lx=y}(-1)^{q(x)}
+=
+\begin{cases}
+2^{(\dim K+\dim R)/2}(-1)^{Q(y)},&y\in A,\\[2mm]
+0,&y\notin A.
+\end{cases}
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Proof. Choose a complement \(S\):
+\[
+K=R\oplus S.
+\]
+Then \(B_q|_S\) is nondegenerate alternating, so \(\dim S=2m\). For \(y\in A\) and \(x_0\) over \(y\),
+\[
+G_y
+=
+(-1)^{q(x_0)}2^{\dim R}
+\sum_{s\in S}(-1)^{q(s)+B_q(x_0,s)}.
+\]
+Choose a symplectic basis \(a_1,b_1,\dots,a_m,b_m\) of \(S\). A nondegenerate quadratic Gauss sum satisfies
+\[
+\sum_{s\in S}(-1)^{q(s)+B_q(x_0,s)}
+=
+(-1)^{Q_S(y)}2^m,
+\]
+where
+\[
+Q_S(y)
+=
+\sum_{i=1}^m
+\bigl(q(a_i)+B_q(x_0,a_i)\bigr)
+\bigl(q(b_i)+B_q(x_0,b_i)\bigr).
+\]
+This is a quadratic function of the linear quantities \(B_q(x_0,a_i)\), \(B_q(x_0,b_i)\), hence a quadratic function of \(y\). Adding the quadratic term \(q(x_0)\) preserves quadraticity. Section changes of \(x_0\) by \(K\) do not change \(G_y\), so the resulting class \(Q(y)\) is well-defined on \(A\). Since
+\[
+\dim R+\tfrac{\dim S}{2}
+=
+\tfrac{\dim K+\dim R}{2},
+\]
+the displayed formula follows. ∎
+
+Hence
+\[
+\boxed{\;
+Z_f
+=
+2^{(\dim K+\dim R)/2}
+\sum_{y\in A}(-1)^{h(y)+Q(y)}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+### 1.2 Parameterize \(A\)
+
+If \(q|_R\notin\operatorname{im}\psi\), then \(A=\varnothing\) and
+\[
+\boxed{Z_f=0.}
+\qquad\textbf{PROVED}
+\]
+
+Otherwise choose \(y_0\in A\) and a linear map
+\[
+M:\mathbb F_2^m\to\operatorname{im}L,
+\qquad
+\operatorname{im}M=\ker\psi,
+\]
+with \(m=\dim\ker\psi=r-\operatorname{rank}\psi\). Then
+\[
+A=y_0+\operatorname{im}M.
+\]
+Define
+\[
+f'(z)=h(y_0+Mz)+Q(y_0+Mz).
+\]
+If \(M\) is injective, then
+\[
+\boxed{\;
+Z_f
+=
+2^{(\dim K+\dim R)/2}
+\sum_{z\in\mathbb F_2^m}(-1)^{f'(z)}
+=
+2^{(\dim K+\dim R)/2}Z_{f'}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+The iterated engine is therefore
+\[
+f\longmapsto f'\longmapsto f''\longmapsto\cdots,
+\qquad
+n_{i+1}=r_2(f_i)-s_i\le n_i.
+\]
+
+Termination conditions:
+- \(A=\varnothing\): \(Z_f=0\).
+- \(m=0\): \(A\) is a singleton; direct evaluation.
+- \(n_i=0\): direct evaluation.
+- \(K_2(f_i)=\{0\}\): no dimensional reduction; fixed up to invertible linear coordinate change.
+- \(f_i\in\mathcal P_2\): \(r_2(f_i)=0\); one final step evaluates the whole Gaussian sum.
+
+Every nonterminal, nonfixed step strictly decreases \(n_i\). Hence the number of strict reduction steps is at most \(n\).
+
+---
+
+## 2. Obstruction descent
+
+At step \(i\), write
+\[
+n_i=\dim V_i,\qquad
+r_i=r_2(f_i),\qquad
+K_i=K_2(f_i),\qquad
+s_i=\operatorname{rank}\psi_i.
+\]
+If \(A_i\ne\varnothing\),
+\[
+\boxed{\;
+n_{i+1}=r_i-s_i.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Also
+\[
+\boxed{\;
+r_2(f_{i+1})\le n_{i+1}\le r_i=r_2(f_i).
+\;}
+\qquad\textbf{PROVED}
+\]
+
+### 2.1 Strict dimension reduction
+
+\[
+\boxed{\;
+n_{i+1}<n_i
+\;\Longleftrightarrow\;
+r_i<n_i
+\;\Longleftrightarrow\;
+K_2(f_i)\ne\{0\}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Because \(r_i=n_i\) implies \(K_i=\{0\}\), hence \(R_i=\{0\}\), \(s_i=0\), and \(n_{i+1}=n_i\).
+
+### 2.2 Strict obstruction reduction
+
+\[
+\boxed{\;
+r_2(f_{i+1})<r_2(f_i)
+\;}
+\]
+holds whenever either:
+\[
+s_i>0,
+\]
+or
+\[
+n_{i+1}=r_i
+\quad\text{and}\quad
+K_2(f_{i+1})\ne\{0\}.
+\]
+Thus strict reduction fails iff
+\[
+\boxed{\;
+s_i=0
+\quad\text{and}\quad
+K_2(f_{i+1})=\{0\}.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+### 2.3 Fixed points
+
+Dimension fixed points:
+\[
+\boxed{\;
+K_2(f)=\{0\}.
+\;}
+\qquad\textbf{PROVED}
+\]
+At such a point the step maps \(f\) to an invertible linear coordinate change of \(f\); no quadratic fibers remain to eliminate.
+
+Full fixed points:
+\[
+\boxed{\;
+K_2(f)=\{0\},
+\quad A=\operatorname{im}L,
+\quad \psi=0.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+### 2.4 Minimal countermodels
+
+1. Minimal fixed point with no dimension reduction:
+\[
+n=3,\qquad f=x_1x_2x_3.
+\]
+Indeed \(K_2(f)=\{0\}\), so \(n_{i+1}=n_i=3\) and \(r_2(f)=3\).
+\[
+\textbf{CHECKED}
+\]
+
+2. Minimal dimension reduction without strict \(r_2\)-reduction:
+\[
+n=4,\qquad f(x_1,x_2,x_3,x_4)=x_1x_2x_3.
+\]
+Here \(K_2(f)=\operatorname{span}(e_4)\), \(r_2(f)=3\), \(s=0\), and
+\[
+n_{i+1}=3,\qquad r_2(f_{i+1})=3=r_2(f).
+\]
+\[
+\textbf{CHECKED}
+\]
+
+3. Minimal immediate zero termination:
+\[
+n=1,\qquad f(x)=x.
+\]
+Here \(r_2(f)=0\), \(K=V\), \(R=V\), \(\psi=0\), \(q|_R\ne0\), hence \(A=\varnothing\) and \(Z_f=0\).
+\[
+\textbf{CHECKED}
+\]
+
+4. Minimal nontrivial Gauss reduction:
+\[
+n=2,\qquad f(x,y)=xy.
+\]
+Then \(r_2(f)=0\), \(K=V\), \(R=0\), \(\dim R=0\), and
+\[
+Z_f=2^{(2+0)/2}(-1)^0=2.
+\]
+\[
+\textbf{CHECKED}
+\]
+
+---
+
+## 3. Succinct ANF
+
+Let
+\[
+f(x)=\sum_{S\subseteq[n]}c_Sx_S.
+\]
+Let \(f_j\) denote the homogeneous degree-\(j\) component.
+
+### 3.1 Sparse ANF discovery — corrected boundary
+
+For degree at most d+1, the degree-d component of D_a f is the contraction of the top homogeneous ANF by a. Its vanishing is equivalent to membership in K_d. Thus the rank of the matrix of partial derivatives of f_{d+1} computes r_d in polynomial time in the sparse input size in this restricted case.
+
+For arbitrary degree the simultaneous homogeneous derivative test is REFUTED in both directions. Set d=2, a=(1,1,1,0,0), f=(x1*x2+x1*x3+x2*x3)*x4*x5. All directional formal partials vanish but D_a f=x4*x5. Conversely g=f+(x1+x2+x3)*x4*x5 has D_a g=0 but its degree-three directional partial is x4*x5. The top-degree contraction remains a necessary condition.
+
+### 3.2 Exact descending kernel algorithm (PROVED)
+
+For d>=1, m=deg f, start H=V. For j=m-1 down to d, maintain deg(D_a f)<=j for all a in H. The map a -> [D_a f]_j is linear on H: the cross term D_a D_b f has degree <=j-1. Evaluate on a basis of H and replace H by its kernel. At termination H=K_d(f). For m<=d the loop is empty.
+
+Exact coefficient formula:
+\[
+[x_T]D_af=\sum_{S\supsetneq T}c_S\prod_{i\in S\setminus T}a_i.
+\]
+Vanishing for all |T|>=d is equivalent to membership. Expanding sparse monomials costs at most 2^m terms each, so bounded-degree sparse discovery is polynomial; unrestricted sparse-input polynomial complexity remains OPEN. No general lower bound follows from the counterexamples.
+
+Lean indexing: Kd d uses Nat subtraction and is intended only for d>=1; Kd 0 is not the mathematical zero-degree kernel. The Submodule construction, not its tautological inclusion in top, is the closure witness. The matrix square witness alone does not formalize dimension two; independence of I,T follows from diagonal and lower-left entries respectively.
+
+
+## 4. Adversarial black-box query complexity
+
+Fix \(A\) and quadratic \(Q:A\to\mathbb F_2\). Consider
+\[
+F(h)=\sum_{y\in A}(-1)^{h(y)+Q(y)}.
+\]
+Let \(h:A\to\mathbb F_2\) be an arbitrary black-box function, with unit-cost queries \(h(y)\).
+
+### Theorem
+
+For every deterministic exact query algorithm computing \(F(h)\),
+\[
+\boxed{\;
+\text{worst-case exact query complexity}=|A|.
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Proof. Let \(h\) be any input. Suppose an algorithm on \(h\) does not query some \(y_0\in A\). Let \(h'\) equal \(h\) on all queried points and set \(h'(y_0)=1-h(y_0)\). The transcript is identical, so the algorithm outputs the same value. But
+\[
+F(h')-F(h)
+=
+2(-1)^{1-h(y_0)+Q(y_0)}
+\ne0.
+\]
+Contradiction. Hence every execution queries every point of \(A\). Upper bound: query all \(|A|\) points and sum. ∎
+
+Therefore
+\[
+\boxed{\;
+\text{for arbitrary black-box }h\text{ on }A,\text{ no reduction below }|A|
+\text{ is possible.}
+\;}
+\qquad\textbf{PROVED}
+\]
+
+Consequences:
+\[
+|A|=2^{r-s}.
+\]
+Given a decomposition and black-box access to \(h|_A\), the exact deterministic query complexity is
+\[
+\boxed{\;2^{r-s}.\;}
+\]
+
+This is a black-box lower bound only. It does **not** assert:
+- hardness for succinct circuits;
+- hardness for structured partition functions;
+- non-existence of non-black-box algorithms;
+- \(\#P\) hardness of the original presentation.
+
+\[
+\boxed{\;
+\text{Black-box lower bound}\ne
+\text{presentation-independent impossibility.}
+\;}
+\qquad\textbf{PROVED distinction}
+\]
+
+---
+
+## 5. Lean 4
+
+Dependency: `Mathlib`. No unfinished declarations, no custom axioms, no build receipt claimed.
+
+The Lean source formalizes:
+- the finite matrix countermodel to the repaired field statement;
+- the finite-difference degree filtration;
+- the subspace theorem \(K_d(f)\le V\), with the same indexing as the paper.
+
+The upper rank theorem and quadratic marginalization closure are mathematically proved above but omitted from Lean because a complete Lean proof is not supplied in this round.
+
+```lean
+import Mathlib
+
+set_option autoImplicit false
+
+namespace MasterV002
+
+abbrev F2 := ZMod 2
+universe u
+
+/-! ## Repair countermodel -/
+
+structure M2Q where
+  a00 : Rat
+  a01 : Rat
+  a10 : Rat
+  a11 : Rat
+deriving DecidableEq
+
+def M2Q.mul (A B : M2Q) : M2Q :=
+  { a00 := A.a00 * B.a00 + A.a01 * B.a10
+    a01 := A.a00 * B.a01 + A.a01 * B.a11
+    a10 := A.a10 * B.a00 + A.a11 * B.a10
+    a11 := A.a10 * B.a01 + A.a11 * B.a11 }
+
+def M2Q.I : M2Q :=
+  { a00 := 1, a01 := 0, a10 := 0, a11 := 1 }
+
+def M2Q.smul (c : Rat) (A : M2Q) : M2Q :=
+  { a00 := c * A.a00, a01 := c * A.a01,
+    a10 := c * A.a10, a11 := c * A.a11 }
+
+def Tsqrt2 : M2Q :=
+  { a00 := 0, a01 := 2, a10 := 1, a11 := 0 }
+
+theorem Tsqrt2_sq :
+    M2Q.mul Tsqrt2 Tsqrt2 = M2Q.smul 2 M2Q.I := by
+  decide
+
+theorem Tsqrt2_sq_ne_neg_I :
+    M2Q.mul Tsqrt2 Tsqrt2 ≠ M2Q.smul (-1) M2Q.I := by
+  decide
+
+/-! ## Finite differences and degree filtration -/
+
+section FiniteDifference
+
+variable {V : Type u} [AddCommGroup V] [Module F2 V]
+
+def D (a : V) (f : V → F2) : V → F2 :=
+  fun x => f (x + a) + f x
+
+/--
+`DegLE d f` is the coordinate-free definition of algebraic degree ≤ d:
+all `(d+1)`-fold differences vanish.
+-/
+def DegLE : Nat → (V → F2) → Prop
+  | 0, f => ∀ a x, D a f x = 0
+  | d + 1, f => ∀ a, DegLE d (D a f)
+
+lemma add_self_F2 (x : F2) : x + x = 0 := by
+  fin_cases x <;> decide
+
+lemma add_self_V (a : V) : a + a = 0 := by
+  have h2 : (2 : F2) = 0 := by decide
+  calc
+    a + a = (2 : F2) • a := by rw [two_smul]
+    _ = 0 := by rw [h2, zero_smul]
+
+lemma D_add_fun (a : V) (f g : V → F2) :
+    D a (fun x => f x + g x) =
+      fun x => D a f x + D a g x := by
+  funext x
+  simp [D]
+  abel
+
+lemma D_add_dir (a b : V) (f : V → F2) :
+    D (a + b) f =
+      fun x => D a f x + D b f x + D a (D b f) x := by
+  funext x
+  simp [D, add_assoc, add_comm, add_left_comm, add_self_V, add_self_F2]
+
+lemma D_zero_dir (f : V → F2) :
+    D 0 f = fun _ => 0 := by
+  funext x
+  simp [D, add_self_F2]
+
+lemma DegLE_zero (d : Nat) :
+    DegLE d (fun _ : V => (0 : F2)) := by
+  induction d with
+  | zero =>
+      intro a x
+      simp [D]
+  | succ d ih =>
+      intro a
+      have hD : D a (fun _ : V => (0 : F2)) = fun _ => 0 := by
+        funext x
+        simp [D]
+      rw [hD]
+      exact ih
+
+lemma DegLE_add {d : Nat} {f g : V → F2}
+    (hf : DegLE d f) (hg : DegLE d g) :
+    DegLE d (fun x => f x + g x) := by
+  induction d generalizing f g with
+  | zero =>
+      intro a x
+      have hD := congrFun (D_add_fun a f g) x
+      rw [hD, hf a x, hg a x, zero_add]
+  | succ d ih =>
+      intro a
+      have hfun : D a (fun x => f x + g x) =
+          fun x => D a f x + D a g x := D_add_fun a f g
+      rw [hfun]
+      exact ih (hf a) (hg a)
+
+lemma DegLE_succ {d : Nat} {f : V → F2}
+    (hf : DegLE d f) : DegLE (d + 1) f := by
+  induction d generalizing f with
+  | zero =>
+      intro a
+      have hzero : D a f = fun _ => 0 := by
+        funext x
+        exact hf a x
+      rw [hzero]
+      exact DegLE_zero 0
+  | succ d ih =>
+      intro a
+      exact ih (hf a)
+
+lemma DegLE_D {d : Nat} {f : V → F2}
+    (hf : DegLE d f) (a : V) : DegLE d (D a f) := by
+  cases d with
+  | zero =>
+      have hzero : D a f = fun _ => 0 := by
+        funext x
+        exact hf a x
+      rw [hzero]
+      exact DegLE_zero 0
+  | succ d =>
+      exact DegLE_succ (hf a)
+
+/-! ## The mathematical \(K_d(f)\) with aligned indexing -/
+
+/--
+For `d ≥ 1`, this is `K_d(f) = {a | D_a f ∈ P_{d-1}}`.
+The value at `d = 0` is irrelevant and never used below.
+-/
+def Kd (d : Nat) (f : V → F2) : Submodule F2 V where
+  carrier := {a | DegLE (d - 1) (D a f)}
+  zero_mem' := by
+    change DegLE (d - 1) (D 0 f)
+    rw [D_zero_dir]
+    exact DegLE_zero (d - 1)
+  add_mem' := by
+    intro a b ha hb
+    change DegLE (d - 1) (D (a + b) f)
+    rw [D_add_dir]
+    have h1 :
+        DegLE (d - 1) (fun x => D a f x + D b f x) :=
+      DegLE_add ha hb
+    have h2 : DegLE (d - 1) (D a (D b f)) :=
+      DegLE_D hb a
+    simpa [add_assoc] using DegLE_add h1 h2
+  smul_mem' := by
+    intro c a ha
+    fin_cases c
+    · change DegLE (d - 1) (D ((0 : F2) • a) f)
+      rw [zero_smul]
+      change DegLE (d - 1) (D 0 f)
+      rw [D_zero_dir]
+      exact DegLE_zero (d - 1)
+    · change DegLE (d - 1) (D ((1 : F2) • a) f)
+      simpa using ha
+
+theorem Kd_is_submodule (d : Nat) (f : V → F2) :
+    Kd d f ≤ (⊤ : Submodule F2 V) := by
+  intro a _ha
+  trivial
+
+end FiniteDifference
+
+/-! ## Finite repair witness -/
+
+theorem repair_witness :
+    M2Q.mul Tsqrt2 Tsqrt2 = M2Q.smul 2 M2Q.I ∧
+    M2Q.mul Tsqrt2 Tsqrt2 ≠ M2Q.smul (-1) M2Q.I := by
+  exact ⟨Tsqrt2_sq, Tsqrt2_sq_ne_neg_I⟩
+
+#print axioms repair_witness
+#print axioms Kd_is_submodule
+
+end MasterV002
+```
+
+Lean formalization status:
+
+\[
+\begin{array}{c|c}
+\text{Declarations} & \text{Status}\\ \hline
+T^2=2I,\quad T^2\ne-I & \textbf{CHECKED}\\
+D_{a+b}=D_a+D_b+D_aD_b & \textbf{PROVED}\\
+K_d(f)\le V\text{ with aligned indexing} & \textbf{PROVED}\\
+r_d(f)\le\text{admitted rank} & \textbf{PROVED in paper}\\
+r_d(f)=\operatorname{codim}K_d(f)\text{ upper Lean theorem} & \textbf{OPEN}\\
+\text{Quadratic marginalization closure in Lean} & \textbf{OPEN}\\
+\text{Full Lean build} & \textbf{UNCOMPILED}
+\end{array}
+\]
+
+---
+
+## 6. Preserved certified core
+
+The following results from the previous masters survive and are not repeated in full.
+
+\[
+q(x,y)=xy
+\;\Longrightarrow\;
+\operatorname{Arf}(q)=0,\quad q(1,1)=1,\quad q\ne0.
+\qquad\textbf{PROVED}
+\]
+
+\[
+\sum_{x\in\mathbb F_2^{2m}}(-1)^{q(x)}
+=
+(-1)^{\operatorname{Arf}(q)}2^m.
+\qquad\textbf{PROVED}
+\]
+
+\[
+Z_f=\sum_{x}(-1)^{f(x)}
+=
+\sum_{y\in\operatorname{im}L}(-1)^{h(y)}
+\sum_{Lx=y}(-1)^{q(x)}.
+\qquad\textbf{PROVED}
+\]
+
+\[
+r_d(f)=n-\dim K_d(f),
+\quad
+r_d(f)\oplus g=r_d(f)+r_d(g),
+\quad
+r_d(f+g)\le r_d(f)+r_d(g).
+\qquad\textbf{PROVED}
+\]
+
+\[
+r_d(f\circ T)\le r_d(f),
+\qquad
+T\text{ surjective}\Rightarrow r_d(f\circ T)=r_d(f).
+\qquad\textbf{PROVED}
+\]
+
+Four-dimensional conclusion remains conditional:
+\[
+\star^2=(-1)^{k(n-k)+Q}I,
+\qquad
+n=4\ \text{is selected only after fixing }k=2
+\text{ and the relevant reciprocity/soldering demands.}
+\qquad\textbf{CONDITIONAL}
+\]
+
+Receipt completeness:
+\[
+s \text{ factors through } O
+\iff
+\bigl(O(h)=O(h')\Rightarrow s(h)=s(h')\bigr).
+\qquad\textbf{PROVED}
+\]
+
+No universal Arf obstruction, physical four-dimensional necessity, general Pfaffian reduction, or black-box-to-circuit hardness claim is retained.
+
+---
+
+## 7. Status ledger and next obstruction
+
+\[
+\begin{array}{c|c}
+\text{Statement} & \text{Status}\\ \hline
+\dim_K K[T]=2\Rightarrow T^2=-I & \textbf{REFUTED}\\
+\text{Corrected scalar-square + field hypothesis} & \textbf{PROVED}\\
+\text{Quotient averaging upper proof} & \textbf{REJECTED}\\
+\text{Complement ANF proof of }r_d=\operatorname{codim}K_d & \textbf{PROVED}\\
+K_d(f)\le V & \textbf{PROVED}\\
+r_1\ge r_2\ge\cdots\ge0 & \textbf{PROVED}\\
+r_d=0\iff f\in\mathcal P_d & \textbf{PROVED}\\
+r_d(f)\ge\deg f\text{ when }f\notin\mathcal P_d & \textbf{PROVED}\\
+r_d(f\oplus g)=r_d(f)+r_d(g) & \textbf{PROVED}\\
+\text{Shared-variable equality} & \textbf{REFUTED}\\
+\text{Non-surjective precomposition defect} & \textbf{PROVED}\\
+\text{Quadratic Gauss sign }G_y=C(-1)^{Q(y)}\text{ on }A & \textbf{PROVED}\\
+A=\varnothing\Rightarrow Z_f=0 & \textbf{PROVED}\\
+\text{Iteration }n_{i+1}=r_i-s_i & \textbf{PROVED}\\
+n_{i+1}<n_i\iff K_2(f_i)\ne0 & \textbf{PROVED}\\
+r_2(f_{i+1})\le r_2(f_i) & \textbf{PROVED}\\
+\text{Fixed points} & K_2(f)=0\quad\textbf{PROVED}\\
+\text{Minimal fixed countermodel} & x_1x_2x_3\quad\textbf{CHECKED}\\
+K_d(f)=\cap_{j>d}\ker(\partial_a f_j) & \textbf{REFUTED as stated}\\
+r_d(f)=\dim\operatorname{span}\{\partial_i f_j:j>d\} & \textbf{REFUTED as stated}\\
+\text{Sparse-ANF discovery of }K_d,r_d\text{ is polynomial} & \textbf{REFUTED as stated}\\
+\text{Circuit/succinct discovery} & \textbf{OPEN}\\
+\text{Black-box query complexity of }F(h)\text{ on }A & |A|\quad\textbf{PROVED}\\
+\text{Black-box lower bound}\Rightarrow\text{circuit hardness} & \textbf{REFUTED}\\
+\text{Lean }K_d\text{ subspace formalization} & \textbf{UNCOMPILED}\\
+\text{Lean upper rank theorem} & \textbf{OPEN}\\
+\text{Lean quadratic marginalization closure} & \textbf{OPEN}
+\end{array}
+\]
+
+### Next obstruction
+
+General sparse-ANF discovery remains OPEN; the degree-(d+1) case is established above.
+
+The next obstruction is now:
+\[
+\boxed{\;
+\text{The fixed point }K_2(f)=0\text{ admits no further quadratic elimination.}
+\;}
+\]
+At this point the best exact form is
+\[
+Z_f=\sum_{x\in\mathbb F_2^n}(-1)^{f(x)},
+\qquad
+r_2(f)=n,
+\]
+and arbitrary-black-box evaluation requires all \(2^n\) queries.
+
+The remaining open extensions are:
+\[
+\boxed{\;
+\text{Structured presentations (circuits, tensor networks, local fermionic actions)}
+\text{ may still compress a fixed-point }K_2=0\text{ function.}
+\;}
+\]
+\[
+\boxed{\;
+\text{Characterize weighted and auxiliary-variable marginalizations at }K_2=0.
+\;}
+\]
+\[
+\boxed{\;
+\text{Complete Lean proofs of the upper rank theorem and quadratic Gauss-sign closure.}
+\;}
+\]
+
+All three are **OPEN**.
+
+---
+
+## 8. Receipt integration: finite descent, parity and positivity
+
+Source: [Nemotron integration receipt](../nemotron_ultra_op35_op10_receipt.md), OP-08, quantum branch R-1, and FOC-035 B9–B13. Historical execution reports are not fresh build receipts.
+
+### 8.1 Exact two-coverage: close R-1
+
+Let \(G=(C,E)\) be the finite multigraph of contexts: each variable is an edge incident to exactly two distinct contexts. Over \(\mathbb F_2\), let \(D\) be its unsigned vertex-edge incidence matrix. Demands \(t\in\mathbb F_2^C\).
+
+\[
+\boxed{Dx=t\text{ solvable}\iff
+\forall H\in\pi_0(G),\ \sum_{c\in H}t_c=0.}
+\qquad\textbf{PROVED}
+\]
+
+Necessity: each edge contributes twice within its component. Sufficiency: choose a spanning tree in each component, set non-tree edges to zero, and eliminate leaves by assigning the unique parent edge the current leaf demand and adding that demand to the parent. The final root demand is the component sum, hence zero.
+
+\[
+\operatorname{rank}D=|C|-|\pi_0(G)|,\qquad
+\dim\ker D=|E|-|C|+|\pi_0(G)|.
+\]
+
+Thus the square and Cabello parity exclusions are instances of a single incidence obstruction. Global evenness alone is insufficient for disconnected graphs: two disjoint single-edge components, with one odd vertex demand in each, have even total demand but no solution. No assertion of general hypergraph sufficiency follows.
+
+### 8.2 Positivity is a separate obstruction
+
+For deterministic CHSH assignments \(a_0,a_1,b_0,b_1\in\{\pm1\}\), put
+\[
+s=a_0(b_0+b_1)+a_1(b_0-b_1)\in\{-2,2\}.
+\]
+For signed normalized weights \(q\), \(N=\sum_{q<0}|q|\),
+\[
+|S|=|\sum q s|\le2\sum|q|=2+4N.
+\]
+PR witness \(q=(1+s)/16\): eight weights \(3/16\), eight weights \(-1/16\), uniform single-site marginals, correlators \((1,1,1,-1)\). Hence \(S=4,\ N_{\min}=1/2\). The lower bound is attained here; no general equality for arbitrary empirical tables is asserted.
+
+\[
+\delta_0 e=0\ \not\Rightarrow\ e\in A\Delta,
+\]
+where \(A\Delta\) is the convex hull of deterministic marginal tables. Compatibility, parity feasibility and positivity must remain distinct tests.
+
+### 8.3 Projection and transport controls
+
+For a normalized origin shift \(u_i\), directed affine comparison \(F_{ij}(t)=a_jt/a_i+b_{ij}\) transforms by \(b'_{ij}=b_{ij}+a_j(u_j-u_i)\). Therefore normalized edge offsets \(w_{ij}=b_{ij}/a_j\) change by a coboundary, and cycle sums are invariant. No metric curvature follows from this identity alone.
+
+For independent phase errors \(|d_i|\le\epsilon\),
+\[
+|d_1-2d_2+d_3|\le4\epsilon
+\]
+with equality at \((\epsilon,-\epsilon,\epsilon)\). For unequal positive spacings \(h_1,h_2\), the sharp divided-difference error is \(2\epsilon(1/h_1+1/h_2)\). These are unwrapped phase bounds.
+
+### 8.4 Dependency boundary
+
+\[
+\text{witnessed distinction}\to\text{fiber obstruction}
+\to
+\begin{cases}
+\text{incidence/parity repair}\\
+\text{positive marginal feasibility}\\
+\text{transport/cycle repair}
+\end{cases}
+\]
+The common mechanism is demand preservation under projection, not an equivalence of the three residuals. Amplitude algebra, physical composition, metric soldering and coupled dynamics remain separate admissions or proof obligations.
+
+Status: incidence theorem and displayed elementary identities proved in prose; no new Lean build performed. R-1 is closed for finite exact two-coverage, not arbitrary hypergraphs.
+
+
+---
+
+## 9. Dynamics and Hamilton–Jacobi (HJ-01–08, DYN-01–08)
+
+Source: supplied 820-line Init-only DynamicsAndHamiltonJacobi module. Mathematical integration; source Lean not kernel checked.
+
+### 9.1 Nullity, work and descent
+
+\[
+Z(D(x,x)),\quad \neg Z(D(x,y))\Rightarrow x\ne y.
+\]
+\[
+D(x,z)=D(x,y)+D(y,z)\Rightarrow D(x,y)=D(o,y)-D(o,x).
+\]
+For residual \(r\in V^*\) and admitted variations \(W\subseteq V\),
+\[
+\forall w\in W:r(w)=0\iff r\in(\operatorname{span}W)^\perp.
+\]
+Thus full variation detects every residual; restricted variation need not. Witness \(r=(1,0),W=\{(0,v)\}\). Zero verdict loses signed residual \(+1,-1\).
+
+### 9.2 Discrete action and relational clock
+
+\[
+A(q)=(q-a)^2+(b-q)^2,\quad R=2(2q-a-b),
+\quad A(q+s)-A(q)=Rs+2s^2.
+\]
+Stationarity is not finite invariance. Integer stationary midpoint exists iff \(a+b\) is even.
+
+For positive rational clock increments \(h,k\), mass \(m>0\), displacements \(u,v\),
+\[
+\boxed{\frac m2\left(\frac{u^2}{h}+\frac{v^2}{k}-\frac{(u+v)^2}{h+k}\right)
+=\frac{m(ku-hv)^2}{2hk(h+k)}.}
+\]
+Zero defect iff equal rates. Endpoint report \((u+v,h+k)\) loses action: \(m=2,h=k=1,(u,v)=(1,1),(0,2)\) gives costs \(2,4\).
+
+General finite chain \(h_i>0\):
+\[
+H=\sum h_i,\ U=\sum u_i,\quad
+\sum_i\frac{u_i^2}{h_i}-\frac{U^2}{H}
+=\sum_i h_i(u_i/h_i-U/H)^2
+=\frac1H\sum_{i<j}\frac{(h_j u_i-h_i u_j)^2}{h_i h_j}.
+\]
+Both equalities follow by expansion. Exact endpoint descent on equal-rate histories; otherwise retain excess as receipt. This is a conditional quadratic action, not a derivation of mass or time from U0.
+
+\[
+\delta A=\sum_i(p_i^{in}-p_i^{out})\delta q_i+\text{boundary terms},
+\quad z'=z+Bj,\quad \mathbf1^TB=0\Rightarrow\mathbf1^Tz'=\mathbf1^Tz.
+\]
+
+### 9.3 Bellman descent and HJ
+
+For finite nonempty legal candidate sets, additive costs, and a state report preserving future legality and incremental costs,
+\[
+S_{k+1}(y)=\min_{x\to y}\{S_k(x)+K_k(x,y)\}.
+\]
+Unreachable states carry \(+\infty\). Proof: partition legal histories by predecessor; each attained prefix minimum can be extended by an attained legal edge minimum. A lower bound on extension cost alone does not imply attainment. Dead-end prefix cost 0 and extensible prefix cost 1 with the same report refute naive quotient minimization.
+
+For \(m>0,\ t>h>0,\ d=x-x_0\),
+\[
+S(t,x)=md^2/(2t),\quad L(v)=mv^2/2,
+\]
+\[
+S_t+S_x^2/(2m)=0,\qquad
+S(t-h,x-hv)+hL(v)-S(t,x)=\frac{mh(tv-d)^2}{2t(t-h)}.
+\]
+Equality requires admissible \(v=d/t\); not automatic on integer velocity grids.
+Crossing branches \(m(x\pm1)^2/(2t)\) coincide at \(x=0\) but have opposite slopes. At (t,x)=(1,0), the common value is m/2 and slopes are +m and -m. Their minimum is not differentiable there. Null verdicts for \(mv^2\) cannot determine positive mass. Any affine-in-velocity \(L=c(t,q)\cdot v+f(t,q)\) collapses the Legendre map.
+
+### 9.4 Hamiltonian controls and separate complex lift
+
+\[
+J=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\quad
+C_s=\frac{(1-s^2)I+2sJ}{1+s^2},\quad C_s^TC_s=I,\ C_s^TJC_s=J.
+\]
+Cleared numerator scales both norm squared and symplectic form by \((1+s^2)^2\); explicit Euler \(I+hJ\) scales both by \(1+h^2\).
+Free shear \((q,p)\mapsto(q+tp,p)\) preserves symplectic form and \(p^2\), commutes with translations, preserves \(p\). Example, not a general Noether theorem.
+
+For symmetric positive definite \(g\), \(J^2=-I\), \(g(Ju,v)=-g(u,Jv)\),
+\[
+h(u,v)=g(u,v)+i g(Ju,v),\quad h(v,u)=\overline{h(u,v)}.
+\]
+With \(i\) acting as \(J\), this convention is conjugate-linear in the first argument. Anisotropic \(g=\operatorname{diag}(2,1)\) fails skew compatibility for the displayed \(J\).
+\[
+\delta(A)=-i[H,A],\quad \delta(AB)=\delta(A)B+A\delta(B),\quad
+H^\dagger=H\Rightarrow\delta(A^\dagger)=\delta(A)^\dagger.
+\]
+Associative complex star algebra assumed. Intensity-only report on \((3,\pm4)/5\) collides; first mixed intensity for normalized Hadamard is \(49/50\) versus \(1/50\). Classical nullity and HJ do not force the complex lift.
+
+### 9.5 Lean admission audit
+
+- cycle_balance_conserves_charge: explicitly bind z0', z1', z2' : Int under autoImplicit false.
+- best_append: strengthen with an attained extension at bestI and conclude existence of an actual extension, not merely equality to a supplied edgeCost.
+- algebraic_derivation_product_rule: Leibniz only; add separate involution hypotheses and theorem for Hermiticity.
+- Integer polynomial identities are not analytic differentiation proofs; normalized rational Cayley is distinct from its integer numerator.
+- All supplied declarations remain UNCOMPILED; no kernel receipt asserted.
+
+Minimal proposed Lean repair (uncompiled):
+
+```lean
+import Init
+set_option autoImplicit false
+namespace MasterDynamics
+theorem cycleBalance (z0 z1 z2 j0 j1 j2 z0' z1' z2' : Int)
+    (h0 : z0' = z0 + j2 - j0)
+    (h1 : z1' = z1 + j0 - j1)
+    (h2 : z2' = z2 + j1 - j2) :
+    z0' + z1' + z2' = z0 + z1 + z2 := by omega
+
+theorem bestAppend {I : Type} {P E : I → Type}
+    (p : (i : I) → P i → Int) (e : (i : I) → E i → Int)
+    (bp : (i : I) → P i) (be : (i : I) → E i) (b : I)
+    (hp : ∀ i x, p i (bp i) ≤ p i x)
+    (he : ∀ i x, e i (be i) ≤ e i x)
+    (hb : ∀ i, p b (bp b) + e b (be b) ≤ p i (bp i) + e i (be i)) :
+    ∀ i x y, p b (bp b) + e b (be b) ≤ p i x + e i y := by
+  intro i x y
+  have h1 := hp i x
+  have h2 := he i y
+  have h3 := hb i
+  omega
+end MasterDynamics
+```
+
+Next: characterize the minimal future-legality/cost receipt for Bellman descent; distinguish preserving all histories from preserving only optimal value. No external clock or ambient spacetime is needed for the finite recurrence.
+
+### 9.6 RGB dynamics consolidation: additional hypotheses and evidence
+
+Source: attached seven-document RGB audit, HJ-01–08 / DYN-01–08. Its reported Fraction checks and source Lean counts are historical receipts, not builds performed by this commit.
+
+For nonzero m,h,k and h+k nonzero the quadratic defect identity in §9.2 holds without positivity. Its sign is that of m/[hk(h+k)] when ku-hv is nonzero. At m=2,u=v=1,h=-1,k=2 the defect is -9/2; h=1,k=-1 is undefined. Positive m,h,k suffice for the unique intermediate minimizer y=(kx+hz)/(h+k) over rational or real positions.
+
+For compact nonempty V, uniform one-step cost h L+o(h), differentiable S and consistency to o(h):
+\[
+S_t+\sup_{v\in V}(S_x\cdot v-L)=0.
+\]
+Equality with the unrestricted Hamiltonian requires a global maximizer in V (assuming attained maxima); a local Legendre inverse is insufficient. Example L=v², p=12/5, V={0,1}: 7/5<36/25.
+
+For a smooth stationary branch with fixed initial event, moving endpoint variation gives dS=p dx-H dt. With local invertible L_v and H=pv-L, dH=v dp-L_q dq-L_t dt. The unforced equations are qdot=H_p, pdot=-H_q, Hdot=H_t. A C² action branch gives characteristics. No global smooth branch or convergence follows.
+
+For a C¹ planar field X=(u,v), area preservation implies div X=0; on a simply connected open patch u dp-v dq=dH. This is conditional on the supplied symplectic form. For a smooth discrete stationary branch defining a locally invertible endpoint momentum map, dG=-p0 dq0+pn dqn implies preservation of the endpoint symplectic form by d²G=0.
+
+Full matrix algebra M_d(Q(i)): every Q(i)-linear derivation is inner; adjoint compatibility makes its generator skew-adjoint modulo a central scalar, hence delta=-i[H0,-] with H0 Hermitian, unique modulo Q I. This does not select a physical Hamiltonian.
+
+Evidence: HJ-05/DYN-06 source logs report VirtualWork 12 public theorems (4 axiom-free), HamiltonJacobi 26 (6 axiom-free; earlier 12). Not independently replayed. Continuous calculus is PAPER. No physical laws, Born probabilities, Bell correlations or Everett interpretation follow from marks alone.
+
+Canonical source package: [010_what_is_dynamics](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper.md), [claim ledger](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper_claim_ledger.md), [relational clock](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/relational_clock_action.md). Retain the three separate demands: least-cost recurrence, stationary action, actual-history action recovery.
+
+
+## 10. RGB receipt corrections (December 20)
+
+PAPER: withdraw CR-21. For disjoint unit vectors f,g in L1, an isometry F into Hilbert space, translated so F(0)=0, gives a=F(f), b=F(g), c=F(f+g). Norms squared are 1,1,4; ||a-b||²=4 forces b=-a. Then ||c-a||²+||c+a||²=2, contradicting the parallelogram value 10. The linear norm counterexample 8≠4 is separate.
+
+OP-06 remains open in general; finite witnesses are source receipts. OP-02 corrected acceleration is (v²/b) sqrt(cos²θ+1/sin²θ) on the admitted domain. OP-07 full bearing vectors (0,1,0) and (sinθ,0,cosθ) always differ; cosθ≠0 is only needed for elevation separation. OP-09 per-point and stepwise drift bounds are distinct (4ε and 2ε for the second difference).
+
+Finite report order: N realized reports allow at most N−1 consecutive strict improvements. The transition entering a repeated report need not itself fail (A,B,A with A>B). Equal latency endpoints do not imply constant intermediate reports (A,B,A); alternating reports at lag two refute detection of every intermediate change. No authorized-step bound follows from staleness alone. A budget bound requires every improvement to consume a positive integer budget unit, not the converse.
+
+Joint adequacy: f factors through (q1,q2) iff constant on joint fibers; separate fiber constancy is stronger. Appending f itself is a trivial completing extension, not a minimality theorem.
+
+CHSH local boundary: eight deterministic assignments win exactly three of four constraints, and each context is won by six of those eight. Cyclic group order N must be positive, including k=1 in the reported 2k−2≤N criterion. R-1 exact two-coverage already closed in §8.1.
+
+Attached audit reports 346 exact checks and 245 mutation controls, Cabello enumeration 4^9, entropy enclosures and Q8 counts; these are SOURCE-RECEIPT for this integration, not independently executed. Raw archive preserved. No new Lean verification.
+
+# Hector's Bucket 001 — Comparison of Comparisons
+
+**Date:** 2026-12-10\
+**Status:** collected fragments, not a theorem\
+**Rule:** no spacetime, metric, observers-from-nowhere, projection obstruction, or category-theoretic machinery at the outset.
+
+## The spark
+
+The poem begins with clocks, people, and sandwiches. If different physical processes track differing elapsed changes in a compatible way, perhaps **the comparison among their comparisons** matters more fundamentally than any particular thing called a clock.
+
+> A clock is not first a kind of object; *serving as a clock* may be a role established by warranted comparisons.
+
+This is a candidate formulation, not a denial that physical clocks exist.
+
+## Admitted toy scene
+
+- A gravitational source `G` (only as scene-setting).
+- Two situated assemblies `A₀`, `A₁`, each with a ship, person, clock, sandwich, and camera.
+- Two named separation relations `D₀`, `D₁`; no distance algebra yet.
+- A deliberately stipulated comparison: one assembly records an hour while the other records a year in a specified correspondence of events.
+- Local clocks, bodies, food, and recordings exhibit different amounts of change. Both local records are taken seriously.
+
+Nothing in the initial *description of reports* derives the stipulated ratio or a gravitational explanation. Camera settings, signal delays, motion and Doppler can be held aside for this first pass, not declared irrelevant to a physical model.
+
+## Minimal working vocabulary
+
+- **Admission:** what a participant or formal account permits into this exercise.
+- **Demand:** the question or requirement that forces a further distinction or construction.
+- **Comparison** `C(A,B)`: a comparison of admitted presentations, with its question or respect made explicit when needed.
+- **Sameness test** `S(C(A,B);q)`: evaluates a comparison under a specified question `q`. A nonwarranted sameness judgment is not automatically a witnessed difference.
+- **Witnessed difference:** an actual discriminating result, not mere absence of proof of sameness.
+- **Comparison of comparisons:** `C(C(A₀, B₀), C(A₁, B₁))`, only once the two comparison-results can themselves be compared on a common question.
+
+## The small discovery
+
+The clocks differ across the two settings. The people differ in elapsed aging. The sandwiches differ in decay. One may then ask whether the *relationships among the changes* agree:
+
+`C( clock-comparison, body-comparison )`\
+`C( body-comparison, sandwich-comparison )`
+
+They need not yield identical raw readings. The demand is to define what *compatibility* of these comparisons means, and how it is warranted. That demand could eventually support a notion of a common elapsed-time measure, but does not already supply one.
+
+## SCAB / Up / Forgetful — schematic only
+
+- `CAB = C(A,B)`
+- `SCAB = S(C(A,B);q)`
+- `F : SCAB → CAB` means *drop the added judgment*.
+- `Up : CAB ⇢ SCAB` means *attempt to supply a warranted judgment*; not automatic.
+
+These are names for moves, **not** established category-theoretic functors, types, or an adjunction.
+
+## Things not yet earned
+
+Existence of primitive objects, persistence, time, space, metric, numerical ratios, physically uniform clock behavior, universal observers, projection, obstruction, or gravity as an explanation. The toy scene uses nouns provisionally; removing them is part of the project.
+
+## One question for the next slip of paper
+
+**Can a comparison be admitted before stable identities for its two relata are available?**
+
+If not, what is the least admission needed to make comparing possible? If yes, what survives when we forget the labels `A` and `B`?
+
+**Keep:** The relation may be primary in the derivation.\
+**Do not claim yet:** All physics follows from comparison or sameness alone.
+
+## Reading note on Carlo Rovelli’s *Partial observables*
+
+In §II (p. 2), each side of a card carries a number. The card itself tells us which two readings belong together. Turning it over lets us test a law that predicts the reverse-side number from the front-side number. The two readings are partial observables. The predicted reverse-side value for a specified front-side value is a complete observable. [Supplied PDF, p. 2](sources/partial_observables.pdf#page=2) · [arXiv v3](https://arxiv.org/abs/gr-qc/0110035v3)
+
+In §III (p. 3, Eq. 4), reception of a satellite’s broadcast pairs its transmitted clock reading with the reading of a clock at the base. Given the relevant initial data, GR predicts a relation between those readings. The relation gives neither clock a privileged role as the independent time variable. [Rovelli, §III](sources/partial_observables.pdf#page=3)
+
+For Hector’s scene, imagine separating the two columns of card readings and shuffling one. Every reading survives. Which pairings could the participants recover, and on what evidence? The analogous question for the two cameras is what warrants matching these particular stretches of footage. Rovelli supplies a physical way to pair readings and a theory that constrains the pairs. Hector asks what would first entitle the participants to make such a comparison, even while the identities of what they compare are still in question.
 

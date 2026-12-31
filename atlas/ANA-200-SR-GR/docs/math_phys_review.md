@@ -1,6 +1,5 @@
 # Multi-Lens Technical, Physics, and Architecture Review: `experiments/general_relativity/`
 
-**AuthorityEffect:** `None` (Read-only analytical audit inside `panep_math_phys_review.md`; code/Lean verification recorded from executed M3/M4 checks)  
 **Date:** `2026-11-27`  
 **Branch / Base:** `feat/gr-math-phys-review` off `5add6bb4b` + M3 remediations & M4 polish  
 **Audited Scope (5 Directories + Rust Parity Reference):**
