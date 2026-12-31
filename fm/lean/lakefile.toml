@@ -5,7 +5,7 @@ defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisCoreFoundations", 
 [[lean_lib]]
 name = "CosmosCheckpoint"
 roots = []
-needs = ["CosmosCheckpointNumbered", "CosmosCheckpointQuantum", "CosmosCheckpointAlgebra"]
+needs = ["CosmosCheckpointNumbered", "CosmosCheckpointQuantum", "CosmosCheckpointQuantumChannel", "CosmosCheckpointAlgebra"]
 defaultFacets = ["extraDep"]
 
 [[lean_lib]]
@@ -98,8 +98,8 @@ defaultFacets = ["extraDep"]
 name = "SpineNumberedReplays"
 roots = [
   "Aleph.«1.1.0.0.28.FiniteHermitianization»",
-  "Aleph.Sciences.Relativity.HappyMincut",
-  "Aleph.Sciences.Relativity.PatchInterval",
+  "Aleph.Sciences.HappyMincut",
+  "Aleph.Sciences.PatchInterval",
   "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»",
   "Aleph.«1.2.0.0.40.RegimeAndColon»",
 ]
@@ -141,7 +141,6 @@ roots = [
   "Aleph.«1.2.0.0.13.ObservationIdentity»",
   "Aleph.Sciences.Quantum.QuantumReadouts",
   "Aleph.«1.2.0.0.41.ReportDescent»",
-  "AdmissionReplay",
   "AffineBoundaryTolls",
   "AffineClippedIntervals",
   "AffineIntervalImages",
@@ -770,12 +769,13 @@ roots = ["Aleph.«1.1.0.0.204.BehavioralQuotient»", "Aleph.«1.1.0.0.198.Finite
 [[lean_lib]]
 name = "AnomalonCosmosStudies"
 srcDir = "Derivations/Studies"
-roots = ["InterpreterVerdict", "AdmissionReplay", "InternalMetatheory", "AdmissionAcyclicity"]
+roots = ["InterpreterVerdict", "InternalMetatheory", "AdmissionAcyclicity"]
 
 [[lean_lib]]
 name = "AnomalonCosmosReasoning"
 srcDir = "Derivations"
 roots = [
+  "AdmissionReplay",
   "GradeTwo.NativeModelBridge",
   "GradeTwo.AgentTwo",
   "GradeTwo.JsonReplay",
@@ -1221,8 +1221,13 @@ root = "Aleph.Core.AlephCheckMain"
 # Source roots for the relocated checkpoint and spine replay modules.
 [[lean_lib]]
 name = "CosmosCheckpointQuantum"
-srcDir = "Sciences/Physics/Quantum"
-roots = ["RationalQubitCarrier", "WeightedFlipChannel"]
+srcDir = "Aleph"
+roots = ["RationalQubitCarrier"]
+
+[[lean_lib]]
+name = "CosmosCheckpointQuantumChannel"
+srcDir = "Aleph/Sciences2"
+roots = ["WeightedFlipChannel"]
 
 [[lean_lib]]
 name = "CosmosCheckpointAlgebra"

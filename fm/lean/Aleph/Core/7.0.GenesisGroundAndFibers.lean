@@ -706,7 +706,7 @@ theorem cost1_insufficient_R2L (δ : List Item) (hlen : mu1 δ ≤ 1) :
         subst hz
         exact no_insts_no_separation rfl hsep
       | newForm a =>
-        simp only [applyItem, Item.toEvent, stepE] at happ
+        simp only [applyItem] at happ
         by_cases ha : 1 ≤ a
         · rw [ite_of_true ha] at happ
           have hz := Option.some.inj happ
@@ -715,10 +715,10 @@ theorem cost1_insufficient_R2L (δ : List Item) (hlen : mu1 δ ≤ 1) :
         · rw [ite_of_false ha] at happ
           cases happ
       | newInst f args =>
-        simp only [applyItem, Item.toEvent, stepE, R2L] at happ
+        simp only [applyItem, R2L] at happ
         cases happ
       | newRuleAll f =>
-        simp only [applyItem, Item.toEvent, stepE, R2L] at happ
+        simp only [applyItem, R2L] at happ
         cases happ
 
 theorem validResponse_R2L (δ : List Item) (s : Regime)
@@ -756,21 +756,21 @@ theorem mu2_unary_unique_R2L (a b : Item) (hval : validResponse R2L 0 1 [a, b])
   | some r1 =>
     rw [ha] at happ
     cases a with
-    | newInst _ _ => simp only [applyItem, Item.toEvent, stepE, R2L] at ha; cases ha
-    | newRuleAll _ => simp only [applyItem, Item.toEvent, stepE, R2L] at ha; cases ha
+    | newInst _ _ => simp only [applyItem, R2L] at ha; cases ha
+    | newRuleAll _ => simp only [applyItem, R2L] at ha; cases ha
     | newDatum =>
       have hr1 : { R2L with data := R2L.data + 1 } = r1 := Option.some.inj ha
       subst hr1
       dsimp only [Option.bind] at happ
       cases b with
-      | newInst _ _ => simp only [applyItem, Item.toEvent, stepE, R2L] at happ; cases happ
-      | newRuleAll _ => simp only [applyItem, Item.toEvent, stepE, R2L] at happ; cases happ
+      | newInst _ _ => simp only [applyItem, R2L] at happ; cases happ
+      | newRuleAll _ => simp only [applyItem, R2L] at happ; cases happ
       | newDatum =>
         have hz := Option.some.inj happ
         subst hz
         exact absurd (no_insts_no_separation rfl hsep) id
       | newForm c =>
-        simp only [applyItem, Item.toEvent, stepE] at happ
+        simp only [applyItem] at happ
         by_cases hc : 1 ≤ c
         · rw [ite_of_true hc] at happ
           have hz := Option.some.inj happ
@@ -779,7 +779,7 @@ theorem mu2_unary_unique_R2L (a b : Item) (hval : validResponse R2L 0 1 [a, b])
         · rw [ite_of_false hc] at happ
           cases happ
     | newForm c =>
-      simp only [applyItem, Item.toEvent, stepE] at ha
+      simp only [applyItem] at ha
       by_cases hc1 : 1 ≤ c
       · rw [ite_of_true hc1] at ha
         have hr1 : { R2L with forms := R2L.forms ++ [c] } = r1 := Option.some.inj ha
@@ -791,7 +791,7 @@ theorem mu2_unary_unique_R2L (a b : Item) (hval : validResponse R2L 0 1 [a, b])
           subst hz
           exact absurd (no_insts_no_separation rfl hsep) id
         | newForm c' =>
-          simp only [applyItem, Item.toEvent, stepE] at happ
+          simp only [applyItem] at happ
           by_cases hc' : 1 ≤ c'
           · rw [ite_of_true hc'] at happ
             have hz := Option.some.inj happ
@@ -800,7 +800,7 @@ theorem mu2_unary_unique_R2L (a b : Item) (hval : validResponse R2L 0 1 [a, b])
           · rw [ite_of_false hc'] at happ
             cases happ
         | newRuleAll f =>
-          simp only [applyItem, Item.toEvent, stepE] at happ
+          simp only [applyItem] at happ
           by_cases hf : f < ({ R2L with forms := R2L.forms ++ [c] } : Regime).forms.length
           · rw [ite_of_true hf] at happ
             have hz := Option.some.inj happ
@@ -813,7 +813,7 @@ theorem mu2_unary_unique_R2L (a b : Item) (hval : validResponse R2L 0 1 [a, b])
             simpa [aritySum] using har
           have hc : c = 1 := Nat.le_antisymm hcsum hc1
           subst hc
-          dsimp only [applyItem, Item.toEvent, stepE, R2L, List.nil_append] at happ
+          dsimp only [applyItem, R2L, List.nil_append] at happ
           by_cases hcond : f < [1].length ∧ args.length = [1].getD f 0 ∧ (∀ x ∈ args, x < 2)
           · rw [ite_of_true hcond] at happ
             have hf0 : f = 0 := Nat.lt_one_iff.mp hcond.1

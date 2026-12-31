@@ -1,7 +1,7 @@
 # Audit 001 of Anomalon
 
 **AuthorityEffect:** None. **Date:** 2026-12-30. **Verdict:** pass with explicit limitations.
-**Evidence:** [claim table](audit_001_correspondence.jsonl) · **Follow-up:** [fifteen prompts](campaign_029_043.md)
+**Evidence:** [claim table](audit_001_correspondence.jsonl) · **Follow-up:** [fifteen prompts](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/campaign_029_043.md) · [repairs of the open findings, 2026-12-31](audit_002.md)
 
 Every sentence of the [claim ledger](../paper_claim_ledger.md) was compared with the elaborated type of each
 declaration it cites. This page lists what was wrong, what was repaired and what is still open.
@@ -38,6 +38,9 @@ covered: no ledger claim cites them.
 | Open or draft | 3 | 3 |
 | Not listed though proved | 5 | 0 |
 | Files that do not compile | 29 | 6, listed, uncited |
+
+A second reading on 2026-12-31 found more sentences that this table counts as agreeing. They are listed in
+[audit 002](audit_002.md).
 
 The 9 claims missing from the "before" column rested on files that did not compile, so agreement could not be judged.
 The two partial cases are ANM-041, which mixes Lean with Python, and ANM-104, where two of six checks are illustrations.
@@ -206,7 +209,7 @@ MINOR, witness cited for a general claim. Class before: `PARTIAL`.
 
 - **Evidence.** The cited theorem removes one two-element cycle.
 - **Consequence.** General claim, single example.
-- **Repair.** `unfounded_not_supported` covers any set whose rules all lean on the set.
+- **Repair.** `unfounded_not_supported` covers any set without grounds whose rules all lean on the set.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** None known.
 
@@ -244,11 +247,11 @@ MINOR, bound off by one. Class before: `LEAN_WEAKER`.
 
 MINOR, "smallest" for "minimal". Class before: `OVERCLAIMED`.
 
-- **Evidence.** The two minimal contexts in the witness differ in size, so they are not both smallest.
+- **Evidence.** The two minimal signature sets in the witness differ in size, so they are not both smallest.
 - **Consequence.** Minimal under inclusion was reported as least in size.
 - **Repair.** Sentence corrected.
 - **Verification.** Read against the elaborated type.
-- **Limitation.** Whether smallest contexts are unique is not addressed.
+- **Limitation.** Whether smallest signature sets or contexts are unique is not addressed.
 
 ### <a id="aud-018"></a>AUD-018 · ANM-045
 
@@ -419,8 +422,8 @@ How the parts relate, by strength of the relation.
 | Relation | Parts |
 |---|---|
 | One result, proved so | Obstruction duality on bit vectors and on `Finset` (ANM-125) |
-| One is a special case of the other | Upward closed goals inside convex goals inside all finite goals (ANM-005, 008, 056). Two-valued tags inside colourings (ANM-050, 122). |
-| Joined by a proved translation | Cost-bounded and plain reachability by lifting (ANM-012). Halting and rewriting (ANM-047). |
+| One is a special case of the other | Upward closed goals inside convex goals inside all finite goals (ANM-005, 008, 056). Tags for conflicting pairs inside tags for conflict hypergraphs (ANM-050, 122). |
+| Joined by a proved translation | Cost-bounded and plain reachability by lifting (ANM-013). Halting and rewriting (ANM-047). |
 | Same statement, relation read by hand | The four pairs under Duplicates |
 | Analogy only | Operads and antibodies with obstructions. The Symbol Game with report sufficiency. |
 | Independent | Energy certificates (ANM-057), correlation tables (ANM-099, 124), false discovery (ANM-045) |
@@ -515,6 +518,8 @@ maintenance requests and was not run.
 | G. Repository | See the pull request | |
 
 ## Open
+
+State of 2026-12-30. For what has changed since, see [audit 002](audit_002.md).
 
 | Type | Item |
 |---|---|

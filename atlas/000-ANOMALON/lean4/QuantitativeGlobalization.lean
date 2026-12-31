@@ -1,3 +1,7 @@
+/-
+FRAGMENT. This file does not compile: the definitions it depends on are lost.
+Nothing cites it, and no statement in it counts as proved.
+-/
  BagTree V I} (hrip : ValidRIP t) (hsc : ScopesInBags (fun i => (fam i).scope) t)
     (hod : OwnedDisjoint t) :
     let fam₁ := fun i => pullbackConstraint f (fam i)

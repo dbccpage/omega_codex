@@ -32,7 +32,8 @@ What is NOT proved: that the map from an input to its start word is itself compu
 (`startWord_computable`, listed OPEN; it needs a `Primcodable` structure on the mark type).  The
 two undecidability statements above are about the explicit family of start words.  The reduction
 of the halting problem to a single decision problem over encoded rewriting instances is
-`reach_problem_not_computable`, which is CONDITIONAL on that lemma.  The size of `S0` is not
+`reach_problem_not_computable`, which is CONDITIONAL on that lemma.  `StartWordComputable.lean`
+proves such a reduction without it, from another start word that is written out.  The size of `S0` is not
 computed: it depends on the code `univCode`, chosen by `Classical.choose`.
 -/
 

@@ -16,7 +16,7 @@ monolithic `import Mathlib`) into a smaller, stronger, executable core-Lean modu
 1. All 10 universal finite monotone acquisition theorems (`F305`), including
    empty-family and empty-edge blocker degeneracies and nonmonotone countermodel.
 2. Executable `execObstructions`, `execMinCostHittingSet`, and `execCegarHS` with
-   formal soundness, termination, and optimality proofs (`F306`).
+   soundness and optimality proofs (`F306`); termination is proved for `acquire`.
 3. Bipolar / order-convex characterization (`F367`, `F376`).
 4. Signed obstruction calculus for arbitrary nonmonotone predicates (`F356`).
 5. Monotone optimization envelope (`F369`) + zero-weight countermodel.
