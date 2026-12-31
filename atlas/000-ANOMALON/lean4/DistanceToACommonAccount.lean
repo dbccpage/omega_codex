@@ -182,14 +182,14 @@ theorem event_le_tv {p q : X → X → ℚ} (h : ∑ a, ∑ b, p a b = ∑ a, �
   simp only [Finset.sum_sub_distrib, ← Finset.mul_sum] at h2 h3 ⊢
   linarith
 
-/-- A family of demands on pairs that no assignment meets in full. Its total probability under a
-table bounds the distance from below. This holds for any finite set of values. -/
-theorem unmeetable_lower_bound {G : SimpleGraph V} {P : Table V X} (hP : IsTable G P)
+/-- A family of demands on pairs of which no assignment meets more than `m`. The total probability
+of the demands under a table bounds the distance from below, for any finite set of values. -/
+theorem demand_lower_bound {G : SimpleGraph V} {P : Table V X} (hP : IsTable G P)
     {ι : Type} [Fintype ι] (e : ι → V × V) (he : ∀ k, G.Adj (e k).1 (e k).2)
     (R : ι → X → X → Prop) [∀ k a b, Decidable (R k a b)]
-    (hR : ∀ x : V → X, ∃ k, ¬ R k (x (e k).1) (x (e k).2))
+    {m : ℕ} (hR : ∀ x : V → X, (univ.filter fun k => R k (x (e k).1) (x (e k).2)).card ≤ m)
     {μ : (V → X) → ℚ} (hμ : IsAccount μ) :
-    (∑ k, ∑ a, ∑ b, if R k a b then P (e k).1 (e k).2 a b else 0) - (Fintype.card ι - 1)
+    (∑ k, ∑ a, ∑ b, if R k a b then P (e k).1 (e k).2 a b else 0) - m
       ≤ Fintype.card ι * tableDist G P (tableOf μ) := by
   have h1 : ∀ k, (∑ a, ∑ b, if R k a b then P (e k).1 (e k).2 a b else 0)
       - (∑ a, ∑ b, if R k a b then tableOf μ (e k).1 (e k).2 a b else 0)
@@ -220,24 +220,70 @@ theorem unmeetable_lower_bound {G : SimpleGraph V} {P : Table V X} (hP : IsTable
             · refine Finset.sum_eq_zero fun b _ => ?_
               simp [ha.symm]
   have h3 : ∑ k, (∑ x, if R k (x (e k).1) (x (e k).2) then μ x else 0)
-      ≤ (Fintype.card ι - 1 : ℚ) := by
+      ≤ (m : ℚ) := by
     rw [Finset.sum_comm]
-    calc _ ≤ ∑ x, (Fintype.card ι - 1 : ℚ) * μ x := by
+    calc _ ≤ ∑ x, (m : ℚ) * μ x := by
           refine Finset.sum_le_sum fun x _ => ?_
-          obtain ⟨k, hk⟩ := hR x
           rw [← Finset.sum_filter, Finset.sum_const, nsmul_eq_mul]
-          refine mul_le_mul_of_nonneg_right ?_ (hμ.nonneg x)
-          have : (univ.filter fun k => R k (x (e k).1) (x (e k).2)).card < Fintype.card ι := by
-            rw [← Finset.card_univ]
-            exact Finset.card_lt_card ⟨Finset.filter_subset _ _, fun h => by
-              simpa [hk] using h (mem_univ k)⟩
-          have h4 : ((univ.filter fun k => R k (x (e k).1) (x (e k).2)).card : ℚ) + 1
-              ≤ Fintype.card ι := by exact_mod_cast this
-          linarith
+          exact mul_le_mul_of_nonneg_right (by exact_mod_cast hR x) (hμ.nonneg x)
       _ = _ := by rw [← Finset.mul_sum, hμ.total, mul_one]
   have h4 := Finset.sum_le_sum fun k (_ : k ∈ (univ : Finset ι)) => h1 k
   simp only [Finset.sum_sub_distrib, Finset.sum_const, Finset.card_univ, nsmul_eq_mul, h2] at h4
   linarith
+
+/-- The case of demands that no assignment meets in full. -/
+theorem unmeetable_lower_bound {G : SimpleGraph V} {P : Table V X} (hP : IsTable G P)
+    {ι : Type} [Fintype ι] (e : ι → V × V) (he : ∀ k, G.Adj (e k).1 (e k).2)
+    (R : ι → X → X → Prop) [∀ k a b, Decidable (R k a b)]
+    (hR : ∀ x : V → X, ∃ k, ¬ R k (x (e k).1) (x (e k).2))
+    {μ : (V → X) → ℚ} (hμ : IsAccount μ) :
+    (∑ k, ∑ a, ∑ b, if R k a b then P (e k).1 (e k).2 a b else 0) - (Fintype.card ι - 1)
+      ≤ Fintype.card ι * tableDist G P (tableOf μ) := by
+  obtain ⟨x₀⟩ : Nonempty (V → X) := by
+    by_contra h
+    rw [not_nonempty_iff] at h
+    have := hμ.total; simp at this
+  obtain ⟨k₀, _⟩ := hR x₀
+  have hc : 1 ≤ Fintype.card ι := Fintype.card_pos_iff.2 ⟨k₀⟩
+  have h := demand_lower_bound hP e he R (m := Fintype.card ι - 1) (fun x => by
+    obtain ⟨k, hk⟩ := hR x
+    have : (univ.filter fun k => R k (x (e k).1) (x (e k).2)).card < Fintype.card ι := by
+      rw [← Finset.card_univ]
+      exact Finset.card_lt_card ⟨Finset.filter_subset _ _, fun h => by
+        simpa [hk] using h (mem_univ k)⟩
+    omega) hμ
+  rwa [Nat.cast_sub hc, Nat.cast_one] at h
+
+/-- What an account says about the variables `c i`, for any choice `c` of variables. -/
+def restrict {W : Type} [Fintype W] [DecidableEq W] (c : W → V) (μ : (V → X) → ℚ) : (W → X) → ℚ :=
+  fun y => ∑ x, if (fun i => x (c i)) = y then μ x else 0
+
+theorem isAccount_restrict {W : Type} [Fintype W] [DecidableEq W] (c : W → V)
+    {μ : (V → X) → ℚ} (hμ : IsAccount μ) : IsAccount (restrict c μ) := by
+  refine ⟨fun y => Finset.sum_nonneg fun x _ => by split_ifs <;> [exact hμ.nonneg x; exact le_rfl], ?_⟩
+  unfold restrict
+  rw [Finset.sum_comm, ← hμ.total]
+  exact Finset.sum_congr rfl fun x _ => by simp
+
+theorem tableOf_restrict {W : Type} [Fintype W] [DecidableEq W] (c : W → V)
+    (μ : (V → X) → ℚ) (i j : W) : tableOf (restrict c μ) i j = tableOf μ (c i) (c j) := by
+  funext a b
+  unfold tableOf restrict
+  calc _ = ∑ y : W → X, ∑ x, (if (fun i => x (c i)) = y then
+            (if x (c i) = a ∧ x (c j) = b then μ x else 0) else 0) := by
+          refine Finset.sum_congr rfl fun y _ => ?_
+          split_ifs with h
+          · refine Finset.sum_congr rfl fun x _ => ?_
+            split_ifs with h1 h2 h2
+            · rfl
+            · exact absurd ⟨(congrFun h1 i).trans h.1, (congrFun h1 j).trans h.2⟩ h2
+            · rfl
+          · refine (Finset.sum_eq_zero fun x _ => ?_).symm
+            split_ifs with h1 h2
+            · exact absurd ⟨(congrFun h1 i).symm.trans h2.1, (congrFun h1 j).symm.trans h2.2⟩ h
+            · rfl
+            · rfl
+    _ = _ := by rw [Finset.sum_comm]; exact Finset.sum_congr rfl fun x _ => by simp
 
 end General
 
@@ -1954,6 +2000,1433 @@ theorem exists_complete [Fintype V] [DecidableEq V] (hM : ∀ i, 0 ≤ M i ∧ M
 
 end Lengths
 
+open Finset
+
+
+/-! ## 9. Closed walks and cycles of a graph -/
+
+section Walks
+
+theorem WalkLen.toFun {V : Type} {ℓ : V × Bool → V × Bool → ℚ} {u v : V × Bool} {c : ℚ}
+    (h : WalkLen ℓ u v c) : ∃ (m : ℕ) (x : ℕ → V × Bool), x 0 = u ∧ x m = v ∧
+      c = ∑ i ∈ range m, ℓ (x i) (x (i + 1)) := by
+  induction h with
+  | nil u => exact ⟨0, fun _ => u, rfl, rfl, by simp⟩
+  | cons a b w c _ ih =>
+    obtain ⟨m, x, h0, h1, h2⟩ := ih
+    refine ⟨m + 1, fun i => if i = 0 then a else x (i - 1), by simp, by simp [h1], ?_⟩
+    rw [Finset.sum_range_succ']
+    simp [h0, h2, add_comm]
+
+variable {V : Type} [Fintype V] [DecidableEq V]
+
+/-- The table that a cycle of `G` sees. -/
+def pull {W : Type} {X : Type} (c : W → V) (P : Table V X) : Table W X := fun i j => P (c i) (c j)
+
+/-- The cycle conditions of all cycles of `G`, relaxed by `d` on each edge. -/
+def CyclesWithin (G : SimpleGraph V) (P : Table V Bool) (d : ℚ) : Prop :=
+  ∀ (n : ℕ) [NeZero n], 3 ≤ n → ∀ (c : SimpleGraph.Copy (SimpleGraph.cycleGraph n) G)
+    (s : Fin n → Bool), OddSigns s → excess (pull c P) s ≤ d
+
+theorem isTable_pull {W : Type} {H : SimpleGraph W} {G : SimpleGraph V} {P : Table V Bool}
+    (hP : IsTable G P) (c : H →g G) : IsTable H (pull c P) :=
+  ⟨fun i j h => hP.nonneg _ _ (c.map_adj h), fun i j h => hP.total _ _ (c.map_adj h),
+    fun i j h => hP.symm _ _ (c.map_adj h)⟩
+
+theorem consistent_pull {W : Type} {H : SimpleGraph W} {G : SimpleGraph V} {P : Table V Bool}
+    (hC : Consistent G P) (c : H →g G) : Consistent H (pull c P) :=
+  fun _ _ _ h h' => hC _ _ _ (c.map_adj h) (c.map_adj h')
+
+open Classical in
+/-- Lengths from a table: the violation plus `d` on edges, one on pairs without an edge. -/
+noncomputable def edgeLength (G : SimpleGraph V) (P : Table V Bool) (d : ℚ) :
+    V × Bool → V × Bool → ℚ := fun u v =>
+  if u.1 = v.1 then (if u.2 = v.2 then 0 else 1)
+  else if G.Adj u.1 v.1 then miss (P u.1 v.1) (u.2 == v.2) + d else 1
+
+variable {G : SimpleGraph V} {P : Table V Bool} {d : ℚ}
+
+theorem edgeLength_nonneg (hP : IsTable G P) (hd : 0 ≤ d) (u v : V × Bool) :
+    0 ≤ edgeLength G P d u v := by
+  unfold edgeLength
+  split_ifs with h1 h2 h3
+  · exact le_rfl
+  · exact zero_le_one
+  · exact add_nonneg (miss_nonneg (hP.nonneg _ _ h3) _) hd
+  · exact zero_le_one
+
+/-- A closed walk that ends at the opposite value has length at least one. The proof cuts the walk
+at a repeated variable until it is a cycle of the graph. -/
+theorem edgeLength_odd (hP : IsTable G P) (hd : 0 ≤ d) (hcyc : CyclesWithin G P d) :
+    ∀ (m : ℕ) (x : ℕ → V × Bool), x m = flip (x 0) →
+      1 ≤ ∑ i ∈ range m, edgeLength G P d (x i) (x (i + 1)) := by
+  intro m
+  induction m using Nat.strong_induction_on with
+  | _ m ih =>
+  intro x hx
+  have h0 := edgeLength_nonneg (G := G) (P := P) hP hd
+  by_cases hrep : ∃ i j, i < j ∧ j ≤ m ∧ ¬(i = 0 ∧ j = m) ∧ (x i).1 = (x j).1
+  · obtain ⟨i, j, hij, hjm, hne, hv⟩ := hrep
+    by_cases hs : (x i).2 = (x j).2
+    · -- the walk returns to the same signed variable: drop the detour
+      have he : x i = x j := Prod.ext hv hs
+      let y : ℕ → V × Bool := fun t => if t ≤ i then x t else x (t + (j - i))
+      have hy : y (m - (j - i)) = flip (y 0) := by
+        simp only [y, Nat.zero_le, ite_true]
+        rw [← hx]
+        split_ifs with h
+        · have h1 : m - (j - i) = i := by omega
+          have h2 : j = m := by omega
+          rw [h1, he, h2]
+        · congr 1; omega
+      refine (ih _ (by omega) y hy).trans ?_
+      have hm : m = i + ((j - i) + (m - j)) := by omega
+      have hm' : m - (j - i) = i + (m - j) := by omega
+      rw [hm', Finset.sum_range_add]
+      conv_rhs => rw [hm, Finset.sum_range_add, Finset.sum_range_add]
+      have e1 : ∑ t ∈ range i, edgeLength G P d (y t) (y (t + 1))
+          = ∑ t ∈ range i, edgeLength G P d (x t) (x (t + 1)) := by
+        refine Finset.sum_congr rfl fun t ht => ?_
+        have := Finset.mem_range.1 ht
+        simp only [y, show t ≤ i by omega, show t + 1 ≤ i by omega, ite_true]
+      have e2 : ∑ t ∈ range (m - j), edgeLength G P d (y (i + t)) (y (i + t + 1))
+          = ∑ t ∈ range (m - j), edgeLength G P d (x (i + (j - i + t))) (x (i + (j - i + t) + 1)) := by
+        refine Finset.sum_congr rfl fun t _ => ?_
+        have e3 : y (i + t + 1) = x (i + (j - i + t) + 1) := by
+          simp only [y, show ¬ (i + t + 1 ≤ i) by omega, ite_false]; congr 1; omega
+        have e4 : y (i + t) = x (i + (j - i + t)) := by
+          by_cases ht : t = 0
+          · subst ht; simp only [y, add_zero, le_refl, ite_true, he]; congr 1; omega
+          · simp only [y, show ¬ (i + t ≤ i) by omega, ite_false]; congr 1; omega
+        rw [e3, e4]
+      rw [e1, e2]
+      have : 0 ≤ ∑ t ∈ range (j - i), edgeLength G P d (x (i + t)) (x (i + t + 1)) :=
+        Finset.sum_nonneg fun t _ => h0 _ _
+      linarith
+    · -- the walk meets the opposite value: keep only the part in between
+      have he : x j = flip (x i) := by
+        refine Prod.ext hv.symm ?_
+        simp only [flip_snd]
+        revert hs; cases (x i).2 <;> cases (x j).2 <;> decide
+      have h1 := ih (j - i) (by omega) (fun t => x (i + t)) (by
+        simp only [add_zero]; rw [← he]; congr 1; omega)
+      refine h1.trans ?_
+      have hm : m = i + ((j - i) + (m - j)) := by omega
+      conv_rhs => rw [hm, Finset.sum_range_add, Finset.sum_range_add]
+      have h2 : 0 ≤ ∑ t ∈ range i, edgeLength G P d (x t) (x (t + 1)) :=
+        Finset.sum_nonneg fun t _ => h0 _ _
+      have h3 : 0 ≤ ∑ t ∈ range (m - j),
+          edgeLength G P d (x (i + (j - i + t))) (x (i + (j - i + t) + 1)) :=
+        Finset.sum_nonneg fun t _ => h0 _ _
+      simp only [← add_assoc] at h3 ⊢
+      linarith
+  · have hinj : ∀ i j, i < j → j ≤ m → ¬(i = 0 ∧ j = m) → (x i).1 ≠ (x j).1 :=
+      fun i j h1 h2 h3 h4 => hrep ⟨i, j, h1, h2, h3, h4⟩
+    have hx1 : (x m).1 = (x 0).1 := by rw [hx]; rfl
+    by_cases hadj : ∀ i < m, m ≠ 1 → G.Adj (x i).1 (x (i + 1)).1
+    · rcases Nat.lt_or_ge m 3 with hm | hm
+      · interval_cases m
+        · exact absurd hx.symm (flip_ne _)
+        · simp only [Finset.sum_range_one, zero_add, hx]
+          simp [edgeLength, flip]
+        · have ha := hadj 0 (by norm_num) (by norm_num)
+          have hb := hadj 1 (by norm_num) (by norm_num)
+          simp only [zero_add, Nat.reduceAdd, hx1] at ha hb
+          rw [Finset.sum_range_succ, Finset.sum_range_one]
+          simp only [zero_add, Nat.reduceAdd, hx]
+          unfold edgeLength
+          simp only [flip_fst, flip_snd, ha.ne, ha.ne', ha, hb, ite_true, ite_false]
+          have h1 : miss (P (x 1).1 (x 0).1) ((x 1).2 == !(x 0).2)
+              = miss (P (x 0).1 (x 1).1) (!((x 0).2 == (x 1).2)) := by
+            have hs := hP.symm _ _ ha
+            unfold miss
+            cases (x 0).2 <;> cases (x 1).2 <;> simp [hs] <;> ring
+          have h2 := miss_add (hP.total _ _ ha)
+          rw [h1]
+          cases ((x 0).2 == (x 1).2) <;> simp only [Bool.not_true, Bool.not_false] <;> linarith
+      · haveI : NeZero m := ⟨by omega⟩
+        let c : Fin m → V := fun i => (x i.val).1
+        have hci : Function.Injective c := by
+          intro i j h
+          by_contra hne
+          have hne' : i.val ≠ j.val := fun h => hne (Fin.ext h)
+          have hi := i.2; have hj := j.2
+          rcases Nat.lt_or_gt_of_ne hne' with h1 | h1
+          · exact hinj _ _ h1 hj.le (by omega) h
+          · exact hinj _ _ h1 hi.le (by omega) h.symm
+        have hstep : ∀ i : Fin m, c (i + 1) = (x (i.val + 1)).1 := by
+          intro i
+          rcases next_val hm i with ⟨_, h2⟩ | ⟨h1, h2⟩
+          · simp only [c, h2]
+          · simp only [c, h2]; rw [h1, hx1]
+        have hca : ∀ i : Fin m, G.Adj (c i) (c (i + 1)) := by
+          intro i; rw [hstep]; exact hadj i.val i.2 (by omega)
+        let f : SimpleGraph.cycleGraph m →g G := ⟨c, by
+          intro i j h
+          rcases eq_next_of_adj hm h with h | h
+          · subst h; exact hca i
+          · subst h; exact (hca j).symm⟩
+        let C : SimpleGraph.Copy (SimpleGraph.cycleGraph m) G := ⟨f, hci⟩
+        let s : Fin m → Bool := fun i => (x i.val).2 == (x (i.val + 1)).2
+        have hs : OddSigns s := by
+          unfold OddSigns
+          simp only [s, spin_beq]
+          rw [Fin.prod_univ_eq_prod_range fun i => spin (x i).2 * spin (x (i + 1)).2]
+          have : ∀ k, ∏ i ∈ range k, spin (x i).2 * spin (x (i + 1)).2
+              = spin (x 0).2 * spin (x k).2 := by
+            intro k
+            induction k with
+            | zero => simp [spin_mul_self]
+            | succ k ih =>
+              rw [Finset.prod_range_succ, ih]
+              have := spin_mul_self (x k).2
+              linear_combination spin (x 0).2 * spin (x (k + 1)).2 * this
+          rw [this, hx, flip_snd, spin_not, mul_neg, spin_mul_self]
+        have h1 : excess (pull (⇑f) P) s ≤ d := hcyc m hm C s hs
+        rw [excess_eq hm (isTable_pull hP f), div_le_iff₀ (Nat.cast_pos.2 (by omega))] at h1
+        have h2 : ∑ i ∈ range m, edgeLength G P d (x i) (x (i + 1))
+            = ∑ i : Fin m, (miss (pull C P i (i + 1)) (s i) + d) := by
+          rw [← Fin.sum_univ_eq_sum_range fun i => edgeLength G P d (x i) (x (i + 1))]
+          refine Finset.sum_congr rfl fun i _ => ?_
+          have ha := hadj i.val i.2 (by omega)
+          unfold edgeLength
+          rw [ite_eq_right ha.ne, ite_eq_left ha]
+          have : pull C P i (i + 1) = P (x i.val).1 (x (i.val + 1)).1 := by
+            change P (c i) (c (i + 1)) = _; rw [hstep]
+          rw [this]
+        rw [h2, Finset.sum_add_distrib]
+        simp only [sum_const, card_univ, Fintype.card_fin, nsmul_eq_mul]
+        have h3 : ∑ i : Fin m, miss (pull C P i (i + 1)) (s i)
+          = ∑ i : Fin m, miss (pull (⇑f) P i (i + 1)) (s i) := rfl
+        rw [h3]
+        linarith
+    · push Not at hadj
+      obtain ⟨i, hi, hm1, hna⟩ := hadj
+      have h1 : edgeLength G P d (x i) (x (i + 1)) = 1 := by
+        unfold edgeLength
+        rw [ite_eq_right (hinj i (i + 1) (by omega) (by omega) (by omega)), ite_eq_right hna]
+      rw [← h1]
+      exact Finset.single_le_sum (f := fun i => edgeLength G P d (x i) (x (i + 1)))
+        (fun _ _ => h0 _ _) (Finset.mem_range.2 hi)
+
+open Classical in
+/-- The probability that a variable has the value `true`; `1/2` for a variable on no edge. -/
+noncomputable def varShare (G : SimpleGraph V) (P : Table V Bool) (i : V) : ℚ :=
+  if h : ∃ j, G.Adj i j then ∑ b, P i h.choose true b else 1 / 2
+
+theorem varShare_eq (hC : Consistent G P) {i j : V} (h : G.Adj i j) :
+    ∑ b, P i j true b = varShare G P i := by
+  have h' : ∃ j, G.Adj i j := ⟨j, h⟩
+  unfold varShare
+  rw [dite_eq_left h']
+  exact hC _ _ _ h h'.choose_spec true
+
+theorem varShare_mem (hP : IsTable G P) (i : V) : 0 ≤ varShare G P i ∧ varShare G P i ≤ 1 := by
+  unfold varShare
+  split_ifs with h
+  · have h0 := hP.nonneg _ _ h.choose_spec
+    have h1 := hP.total _ _ h.choose_spec
+    simp only [Fintype.sum_bool] at h1 ⊢
+    have a := h0 true true; have b := h0 true false; have c := h0 false true
+    have e := h0 false false
+    constructor <;> linarith
+  · norm_num
+
+theorem edge_eq_pairTable (hP : IsTable G P) (hC : Consistent G P) {i j : V} (h : G.Adj i j) :
+    P i j = pairTable (varShare G P i) (varShare G P j) (miss (P i j) true) := by
+  have h1 := eq_pairTable (hP.total _ _ h)
+  rw [varShare_eq hC h] at h1
+  rw [show ∑ a, P i j a true = varShare G P j by
+    rw [← varShare_eq hC h.symm]; exact Finset.sum_congr rfl fun a _ => (hP.symm _ _ h _ _).symm] at h1
+  exact h1
+
+theorem lengths_edgeLength (hP : IsTable G P) (hC : Consistent G P) (hd : 0 ≤ d)
+    (hcyc : CyclesWithin G P d) : Lengths (varShare G P) (edgeLength G P d) := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · rintro ⟨i, a⟩ ⟨j, b⟩
+    unfold edgeLength
+    by_cases h : i = j
+    · subst h; simp [eq_comm]
+    · by_cases ha : G.Adj i j
+      · simp only [h, Ne.symm h, ha, ha.symm, ite_true, ite_false]
+        have hs := hP.symm _ _ ha
+        unfold miss
+        cases a <;> cases b <;> simp [hs] <;> ring
+      · have ha' : ¬ G.Adj j i := fun h' => ha h'.symm
+        simp [h, Ne.symm h, ha, ha']
+  · rintro ⟨i, a⟩ ⟨j, b⟩
+    simp only [edgeLength, flip]
+    cases a <;> cases b <;> simp <;> congr!
+  · rintro ⟨i, a⟩ ⟨j, b⟩
+    obtain ⟨i0, i1⟩ := varShare_mem hP i
+    obtain ⟨j0, j1⟩ := varShare_mem hP j
+    unfold edgeLength
+    by_cases h : i = j
+    · subst h
+      cases a <;> cases b <;> simp [signedShare, abs_le] <;> constructor <;> linarith
+    · by_cases ha : G.Adj i j
+      · simp only [h, ha, ite_true, ite_false]
+        have e1 := varShare_eq hC ha
+        have e2 := varShare_eq hC ha.symm
+        have hs := hP.symm _ _ ha
+        have h0 := hP.nonneg _ _ ha
+        have ht := hP.total _ _ ha
+        simp only [Fintype.sum_bool, hs] at e1 e2 ht
+        have h1 := h0 true true; have h2 := h0 true false; have h3 := h0 false true
+        have h4 := h0 false false
+        cases a <;> cases b <;> simp [signedShare, miss, abs_le] <;> constructor <;> linarith
+      · simp only [h, ha, ite_false]
+        cases a <;> cases b <;> simp [signedShare, abs_le] <;> constructor <;> linarith
+  · intro u c hc
+    obtain ⟨m, x, h0, h1, rfl⟩ := hc.toFun
+    exact edgeLength_odd hP hd hcyc m x (by rw [h0, h1])
+
+theorem tv_pairTable (a b p q : ℚ) : tv (pairTable a b p) (pairTable a b q) = |p - q| := by
+  have h1 : |(a + b - p) / 2 - (a + b - q) / 2| = |p - q| / 2 := by
+    rw [show (a + b - p) / 2 - (a + b - q) / 2 = -((p - q) / 2) by ring, abs_neg, abs_div]; norm_num
+  have h2 : |(p + a - b) / 2 - (q + a - b) / 2| = |p - q| / 2 := by
+    rw [show (p + a - b) / 2 - (q + a - b) / 2 = (p - q) / 2 by ring, abs_div]; norm_num
+  have h3 : |(p - a + b) / 2 - (q - a + b) / 2| = |p - q| / 2 := by
+    rw [show (p - a + b) / 2 - (q - a + b) / 2 = (p - q) / 2 by ring, abs_div]; norm_num
+  have h4 : |1 - (a + b + p) / 2 - (1 - (a + b + q) / 2)| = |p - q| / 2 := by
+    rw [show 1 - (a + b + p) / 2 - (1 - (a + b + q) / 2) = -((p - q) / 2) by ring, abs_neg, abs_div]
+    norm_num
+  simp only [tv, Fintype.sum_bool, pairTable, h1, h2, h3, h4]
+  ring
+
+/-- **Repair, for every graph.** If all cycles are within `d`, there are differences for all pairs
+of variables that fit on every triple, keep every single distribution, and differ from the table by
+at most `d` on each edge. No condition on the graph is needed here. -/
+theorem exists_repair (hP : IsTable G P) (hC : Consistent G P) (hd : 0 ≤ d)
+    (hcyc : CyclesWithin G P d) :
+    ∃ p, Complete (varShare G P) p ∧ ∀ i j, G.Adj i j →
+      tv (P i j) (pairTable (varShare G P i) (varShare G P j) (p i j)) ≤ d := by
+  obtain ⟨p, h1, h2⟩ := exists_complete (varShare_mem hP) (lengths_edgeLength hP hC hd hcyc)
+  refine ⟨p, h1, fun i j h => ?_⟩
+  obtain ⟨h3, h4⟩ := h2 i j
+  simp only [edgeLength, h.ne, h, ite_true, ite_false] at h3 h4
+  have h5 := miss_add (hP.total _ _ h)
+  conv_lhs => rw [edge_eq_pairTable hP hC h]
+  rw [tv_pairTable, abs_le]
+  simp only [beq_self_eq_true, show (true == false) = false from rfl] at h3 h4
+  constructor <;> linarith
+
+end Walks
+
+open Finset
+
+
+/-! ## 10. Graphs without four connected, pairwise touching parts -/
+
+section Minor
+
+variable {V : Type}
+
+/-- The complete graph on `k` vertices is a minor of `G`: there are `k` disjoint connected sets of
+vertices with an edge between any two of them. -/
+def HasCliqueMinor (G : SimpleGraph V) (k : ℕ) : Prop :=
+  ∃ B : Fin k → Set V, (∀ i, (G.induce (B i)).Connected) ∧
+    (∀ i j, i ≠ j → Disjoint (B i) (B j)) ∧
+    ∀ i j, i ≠ j → ∃ x ∈ B i, ∃ y ∈ B j, G.Adj x y
+
+theorem connected_single (G : SimpleGraph V) (v : V) : (G.induce ({v} : Set V)).Connected := by
+  haveI : Nonempty ({v} : Set V) := ⟨⟨v, rfl⟩⟩
+  refine ⟨?_⟩
+  rintro ⟨x, hx⟩ ⟨y, hy⟩
+  rw [Set.mem_singleton_iff] at hx hy
+  subst hx; subst hy
+  exact SimpleGraph.Reachable.refl _
+
+theorem connected_drop_leaf {G : SimpleGraph V} {C : Set V} (hC : (G.induce C).Connected) {y q : V}
+    (hy : ∀ x ∈ C, G.Adj y x → x = q) (hq : q ∈ C) (hqy : q ≠ y) :
+    (G.induce (C \ {y})).Connected := by
+  have h1 : ((G.induce C).induce {v : C | v.1 ≠ y}).Preconnected := by
+    refine hC.preconnected.induce_of_degree_eq_one ?_
+    rintro ⟨v, hv⟩ hvy
+    simp only [ne_eq, Set.mem_setOf_eq, not_not] at hvy
+    subst hvy
+    rintro ⟨a, ha⟩ h1 ⟨b, hb⟩ h2
+    simp only [SimpleGraph.mem_neighborSet, SimpleGraph.comap_adj, Function.Embedding.subtype_apply]
+      at h1 h2
+    exact Subtype.ext ((hy a ha h1).trans (hy b hb h2).symm)
+  let f : (G.induce C).induce {v : C | v.1 ≠ y} →g G.induce (C \ {y}) :=
+    ⟨fun v => ⟨v.1.1, v.1.2, v.2⟩, fun h => h⟩
+  have h2 : (G.induce (C \ {y})).Preconnected :=
+    h1.map f fun ⟨v, hv, hvy⟩ => ⟨⟨⟨v, hv⟩, hvy⟩, rfl⟩
+  haveI : Nonempty ↥(C \ {y}) := ⟨⟨q, hq, hqy⟩⟩
+  exact ⟨h2⟩
+
+theorem minor_of_four {G : SimpleGraph V} {S₀ S₁ S₂ S₃ : Set V}
+    (c0 : (G.induce S₀).Connected) (c1 : (G.induce S₁).Connected) (c2 : (G.induce S₂).Connected)
+    (c3 : (G.induce S₃).Connected) (d01 : Disjoint S₀ S₁) (d02 : Disjoint S₀ S₂)
+    (d03 : Disjoint S₀ S₃) (d12 : Disjoint S₁ S₂) (d13 : Disjoint S₁ S₃) (d23 : Disjoint S₂ S₃)
+    (a01 : ∃ x ∈ S₀, ∃ y ∈ S₁, G.Adj x y) (a02 : ∃ x ∈ S₀, ∃ y ∈ S₂, G.Adj x y)
+    (a03 : ∃ x ∈ S₀, ∃ y ∈ S₃, G.Adj x y) (a12 : ∃ x ∈ S₁, ∃ y ∈ S₂, G.Adj x y)
+    (a13 : ∃ x ∈ S₁, ∃ y ∈ S₃, G.Adj x y) (a23 : ∃ x ∈ S₂, ∃ y ∈ S₃, G.Adj x y) :
+    HasCliqueMinor G 4 := by
+  have sw : ∀ {S T : Set V}, (∃ x ∈ S, ∃ y ∈ T, G.Adj x y) → ∃ x ∈ T, ∃ y ∈ S, G.Adj x y :=
+    fun ⟨x, hx, y, hy, h⟩ => ⟨y, hy, x, hx, h.symm⟩
+  refine ⟨![S₀, S₁, S₂, S₃], ?_, ?_, ?_⟩
+  · intro i; fin_cases i <;> assumption
+  · intro i j hij
+    fin_cases i <;> fin_cases j <;> first
+      | exact absurd rfl hij
+      | assumption
+      | (apply Disjoint.symm; assumption)
+  · intro i j hij
+    fin_cases i <;> fin_cases j <;> first
+      | exact absurd rfl hij
+      | assumption
+      | (apply sw; assumption)
+
+variable [Fintype V] [DecidableEq V]
+
+open Classical in
+/-- A connected set spans at least one edge fewer than it has vertices. -/
+theorem connected_degree_sum {G : SimpleGraph V} {C : Finset V}
+    (hC : (G.induce (C : Set V)).Connected) :
+    2 * C.card ≤ ∑ y ∈ C, (C.filter (G.Adj y)).card + 2 := by
+  have h1 := hC.card_vert_le_card_edgeSet_add_one
+  have h2 := (G.induce (C : Set V)).sum_degrees_eq_twice_card_edges
+  have h3 : ∑ v, (G.induce (C : Set V)).degree v = ∑ y ∈ C, (C.filter (G.Adj y)).card := by
+    rw [← Finset.sum_coe_sort C]
+    refine Finset.sum_congr rfl fun v _ => ?_
+    rw [← SimpleGraph.card_neighborFinset_eq_degree]
+    refine Finset.card_bij (fun x _ => x.1) ?_ (fun _ _ _ _ h => Subtype.ext h) ?_
+    · intro x hx
+      rw [SimpleGraph.mem_neighborFinset] at hx
+      exact Finset.mem_filter.2 ⟨x.2, hx⟩
+    · intro x hx
+      obtain ⟨hx, ha⟩ := Finset.mem_filter.1 hx
+      exact ⟨⟨x, hx⟩, by rw [SimpleGraph.mem_neighborFinset]; exact ha, rfl⟩
+  have h4 : Nat.card (G.induce (C : Set V)).edgeSet = (G.induce (C : Set V)).edgeFinset.card := by
+    rw [Nat.card_eq_fintype_card, SimpleGraph.edgeFinset_card]
+  have h5 : Nat.card (C : Set V) = C.card := by simp
+  omega
+
+open Classical in
+/-- Four parts from a part `R` and a set `A` in which every vertex has three neighbours, `R`
+counted once. The proof moves vertices from `A` into `R` for as long as this stays true. -/
+theorem minor_of_rooted_core (G : SimpleGraph V) : ∀ (k : ℕ) (A R : Finset V), A.card = k →
+    A.Nonempty → Disjoint A R → (G.induce (R : Set V)).Connected →
+    (∀ v ∈ A, 3 ≤ (A.filter (G.Adj v)).card + if ∃ r ∈ R, G.Adj v r then 1 else 0) →
+    HasCliqueMinor G 4 := by
+  intro k
+  induction k using Nat.strong_induction_on with
+  | _ k ih =>
+  intro A R hk hA hdis hR hdeg
+  have notR : ∀ {v}, v ∈ A → v ∉ R := fun hv hr => Finset.disjoint_left.1 hdis hv hr
+  -- moving a set into `R`
+  have absorb : ∀ X : Finset V, X ⊆ A → X.Nonempty → (A \ X).Nonempty →
+      (G.induce ((R ∪ X : Finset V) : Set V)).Connected →
+      (∀ v ∈ A \ X, 3 ≤ ((A \ X).filter (G.Adj v)).card
+        + if ∃ r ∈ R ∪ X, G.Adj v r then 1 else 0) → HasCliqueMinor G 4 := by
+    intro X hX hXn hne hcon h
+    refine ih (A \ X).card ?_ (A \ X) (R ∪ X) rfl hne ?_ hcon h
+    · rw [← hk]; exact Finset.card_lt_card (Finset.sdiff_ssubset hX hXn)
+    · rw [Finset.disjoint_union_right]
+      exact ⟨hdis.mono_left Finset.sdiff_subset, Finset.sdiff_disjoint⟩
+  by_cases hH : ∃ x ∈ A, ∃ r ∈ R, G.Adj x r
+  swap
+  · -- nothing touches `R`: start again from a vertex of `A`
+    obtain ⟨v, hv⟩ := hA
+    have h0 : ∀ w ∈ A, 3 ≤ (A.filter (G.Adj w)).card := by
+      intro w hw
+      have := hdeg w hw
+      rwa [ite_eq_right fun h => hH ⟨w, hw, h⟩, add_zero] at this
+    refine ih (A.erase v).card ?_ (A.erase v) {v} rfl ?_ ?_ ?_ ?_
+    · rw [← hk]; exact Finset.card_erase_lt_of_mem hv
+    · obtain ⟨w, hw⟩ := Finset.card_pos.1 (by have := h0 v hv; omega : 0 < (A.filter (G.Adj v)).card)
+      obtain ⟨hw, ha⟩ := Finset.mem_filter.1 hw
+      exact ⟨w, Finset.mem_erase.2 ⟨ha.ne', hw⟩⟩
+    · simp
+    · rw [Finset.coe_singleton]; exact connected_single G v
+    · intro w hw
+      obtain ⟨hwv, hw⟩ := Finset.mem_erase.1 hw
+      have h1 := h0 w hw
+      rw [Finset.filter_erase]
+      by_cases ha : G.Adj w v
+      · rw [Finset.card_erase_of_mem (Finset.mem_filter.2 ⟨hv, ha⟩), ite_eq_left ⟨v, by simp, ha⟩]
+        omega
+      · rw [Finset.erase_eq_of_notMem fun h => ha (Finset.mem_filter.1 h).2]; omega
+  obtain ⟨x, hx, r₀, hr₀, hxr⟩ := hH
+  by_contra hno
+  -- a set that cannot be moved leaves a vertex with too few neighbours
+  have stuck : ∀ X : Finset V, X ⊆ A → X.Nonempty → (A \ X).Nonempty →
+      (G.induce ((R ∪ X : Finset V) : Set V)).Connected → ∃ w ∈ A \ X,
+        (∃ c ∈ X, G.Adj w c) ∧ ((A \ X).filter (G.Adj w)).card ≤ 1 := by
+    intro X hX hXn hne hcon
+    by_contra hc
+    refine hno (absorb X hX hXn hne hcon fun v hv => ?_)
+    have hvA := (Finset.mem_sdiff.1 hv).1
+    by_cases ht : ∃ c ∈ X, G.Adj v c
+    · obtain ⟨c, hcX, hac⟩ := ht
+      rw [ite_eq_left ⟨c, Finset.mem_union_right _ hcX, hac⟩]
+      have : ¬ ((A \ X).filter (G.Adj v)).card ≤ 1 := fun h => hc ⟨v, hv, ⟨c, hcX, hac⟩, h⟩
+      omega
+    · have h1 : (A \ X).filter (G.Adj v) = A.filter (G.Adj v) := by
+        ext u
+        simp only [Finset.mem_filter, Finset.mem_sdiff]
+        exact ⟨fun h => ⟨h.1.1, h.2⟩, fun h => ⟨⟨h.1, fun hu => ht ⟨u, hu, h.2⟩⟩, h.2⟩⟩
+      have h2 : (∃ r ∈ R ∪ X, G.Adj v r) ↔ ∃ r ∈ R, G.Adj v r := by
+        constructor
+        · rintro ⟨r, hr, ha⟩
+          rcases Finset.mem_union.1 hr with hr | hr
+          · exact ⟨r, hr, ha⟩
+          · exact absurd ⟨r, hr, ha⟩ ht
+        · rintro ⟨r, hr, ha⟩; exact ⟨r, Finset.mem_union_left _ hr, ha⟩
+      rw [h1]; simp only [h2]; exact hdeg v hvA
+  -- thin vertices touch `R` and have two neighbours in `A`
+  let thin : V → Prop := fun z => (∃ r ∈ R, G.Adj z r) ∧ (A.filter (G.Adj z)).card = 2
+  have joinR : ∀ C : Finset V, (G.induce (C : Set V)).Connected → (∃ c ∈ C, ∃ r ∈ R, G.Adj c r) →
+      (G.induce ((R ∪ C : Finset V) : Set V)).Connected := by
+    rintro C hC ⟨c, hc, r, hr, ha⟩
+    rw [Finset.coe_union]
+    exact SimpleGraph.connected_induce_union hR.preconnected hC.preconnected hr hc ha.symm
+  obtain ⟨z, hzA, hz⟩ : ∃ z ∈ A, thin z := by
+    have hxd := hdeg x hx
+    have hne : (A \ {x}).Nonempty := by
+      obtain ⟨w, hw⟩ := Finset.card_pos.1 (by split_ifs at hxd <;> omega :
+        0 < (A.filter (G.Adj x)).card)
+      obtain ⟨hw, ha⟩ := Finset.mem_filter.1 hw
+      exact ⟨w, by simp [hw, ha.ne']⟩
+    have hcx : (G.induce (({x} : Finset V) : Set V)).Connected := by
+      rw [Finset.coe_singleton]; exact connected_single G x
+    obtain ⟨w, hw, ⟨c, hc, hwc⟩, hle⟩ := stuck {x} (by simpa using hx) (by simp) hne
+      (joinR {x} hcx ⟨x, by simp, r₀, hr₀, hxr⟩)
+    rw [Finset.mem_singleton] at hc
+    subst hc
+    have hwA := (Finset.mem_sdiff.1 hw).1
+    refine ⟨w, hwA, ?_⟩
+    have hd := hdeg w hwA
+    have h1 : (A \ {c}).filter (G.Adj w) = (A.filter (G.Adj w)).erase c := by
+      ext u; simp only [Finset.mem_filter, Finset.mem_sdiff, Finset.mem_singleton, Finset.mem_erase]
+      tauto
+    rw [h1, Finset.card_erase_of_mem (Finset.mem_filter.2 ⟨hx, hwc⟩)] at hle
+    by_cases ht : ∃ r ∈ R, G.Adj w r
+    · rw [ite_eq_left ht] at hd; exact ⟨ht, by omega⟩
+    · rw [ite_eq_right ht] at hd; omega
+  -- a largest connected set of thin vertices that is not all of `A`
+  let F : Finset (Finset V) := A.powerset.filter fun C =>
+    C.Nonempty ∧ C ≠ A ∧ (∀ c ∈ C, thin c) ∧ (G.induce (C : Set V)).Connected
+  have hzF : {z} ∈ F := by
+    refine Finset.mem_filter.2 ⟨by simpa using hzA, by simp, ?_, by simpa using hz, ?_⟩
+    · intro h
+      have h1 : (A.filter (G.Adj z)).card ≤ 1 := by
+        rw [← h]; exact (Finset.card_filter_le _ _).trans (by simp)
+      have := hz.2; omega
+    · rw [Finset.coe_singleton]; exact connected_single G z
+  obtain ⟨C, hCF, hmax⟩ := Finset.exists_max_image F Finset.card ⟨_, hzF⟩
+  obtain ⟨hCA, ⟨c₀, hc₀⟩, hCne, hCthin, hCcon⟩ := Finset.mem_filter.1 hCF
+  rw [Finset.mem_powerset] at hCA
+  have hACne : (A \ C).Nonempty :=
+    Finset.sdiff_nonempty.2 fun h => hCne (Finset.Subset.antisymm hCA h)
+  obtain ⟨r₁, hr₁, hcr₁⟩ := (hCthin c₀ hc₀).1
+  obtain ⟨w, hw, ⟨c₁, hc₁, hwc₁⟩, hle⟩ := stuck C hCA ⟨c₀, hc₀⟩ hACne
+    (joinR C hCcon ⟨c₀, hc₀, r₁, hr₁, hcr₁⟩)
+  obtain ⟨hwA, hwC⟩ := Finset.mem_sdiff.1 hw
+  have hsplit : ∀ v, (A.filter (G.Adj v)).card
+      = (C.filter (G.Adj v)).card + ((A \ C).filter (G.Adj v)).card := by
+    intro v
+    rw [← Finset.card_union_of_disjoint, ← Finset.filter_union, Finset.union_sdiff_of_subset hCA]
+    exact Finset.disjoint_filter_filter Finset.disjoint_sdiff
+  -- `w` has two neighbours in `C`
+  have htwo : 1 < (C.filter (G.Adj w)).card := by
+    have h1 := hsplit w
+    by_cases hwt : thin w
+    · have h2 : insert w C = A := by
+        by_contra hne
+        have hins : insert w C ∈ F := by
+          refine Finset.mem_filter.2 ⟨?_, by simp, hne, ?_, ?_⟩
+          · rw [Finset.mem_powerset]; exact Finset.insert_subset hwA hCA
+          · intro c hc
+            rcases Finset.mem_insert.1 hc with rfl | hc
+            · exact hwt
+            · exact hCthin c hc
+          · rw [Finset.coe_insert, Set.insert_eq]
+            exact SimpleGraph.connected_induce_union (connected_single G w).preconnected
+              hCcon.preconnected rfl hc₁ hwc₁
+        have := hmax _ hins
+        rw [Finset.card_insert_of_notMem hwC] at this
+        omega
+      have h3 : (A \ C).filter (G.Adj w) = ∅ := by
+        refine Finset.filter_eq_empty_iff.2 fun u hu ha => ?_
+        rw [← h2] at hu
+        simp only [Finset.mem_sdiff, Finset.mem_insert] at hu
+        rcases hu with ⟨rfl | hu, hu'⟩
+        · exact G.loopless.irrefl _ ha
+        · exact hu' hu
+      rw [h3, Finset.card_empty, hwt.2] at h1
+      omega
+    · have h2 := hdeg w hwA
+      have h3 : 3 ≤ (A.filter (G.Adj w)).card := by
+        by_cases ht : ∃ r ∈ R, G.Adj w r
+        · rw [ite_eq_left ht] at h2
+          have : (A.filter (G.Adj w)).card ≠ 2 := fun h => hwt ⟨ht, h⟩
+          omega
+        · rw [ite_eq_right ht] at h2; omega
+      omega
+  obtain ⟨y₁, hy₁, y₂, hy₂, hy12⟩ := Finset.one_lt_card.1 htwo
+  obtain ⟨hy₁, hwy₁⟩ := Finset.mem_filter.1 hy₁
+  obtain ⟨hy₂, hwy₂⟩ := Finset.mem_filter.1 hy₂
+  -- only `y₁` and `y₂` have a neighbour outside `C`, and it is `w`
+  have hout : ∑ y ∈ C, ((A \ C).filter (G.Adj y)).card ≤ 2 := by
+    have h1 := connected_degree_sum hCcon
+    have h2 : ∑ y ∈ C, (A.filter (G.Adj y)).card = 2 * C.card := by
+      rw [Finset.sum_congr rfl fun c hc => (hCthin c hc).2]; simp [mul_comm]
+    rw [Finset.sum_congr rfl fun y _ => hsplit y, Finset.sum_add_distrib] at h2
+    omega
+  have hmemw : ∀ y, G.Adj w y → w ∈ (A \ C).filter (G.Adj y) := fun y h =>
+    Finset.mem_filter.2 ⟨hw, h.symm⟩
+  have hy₂' : y₂ ∈ C.erase y₁ := Finset.mem_erase.2 ⟨hy12.symm, hy₂⟩
+  rw [← Finset.add_sum_erase C _ hy₁, ← Finset.add_sum_erase _ _ hy₂'] at hout
+  have p1 : 1 ≤ ((A \ C).filter (G.Adj y₁)).card := Finset.card_pos.2 ⟨w, hmemw y₁ hwy₁⟩
+  have p2 : 1 ≤ ((A \ C).filter (G.Adj y₂)).card := Finset.card_pos.2 ⟨w, hmemw y₂ hwy₂⟩
+  have p3 : ∑ y ∈ (C.erase y₁).erase y₂, ((A \ C).filter (G.Adj y)).card = 0 := by omega
+  have only : ∀ y ∈ C, ∀ v ∈ A \ C, G.Adj y v → v = w ∧ (y = y₁ ∨ y = y₂) := by
+    intro y hy v hv ha
+    have hmem : v ∈ (A \ C).filter (G.Adj y) := Finset.mem_filter.2 ⟨hv, ha⟩
+    by_cases e1 : y = y₁
+    · subst e1
+      exact ⟨Finset.card_le_one.1 (by omega) _ hmem _ (hmemw _ hwy₁), Or.inl rfl⟩
+    · by_cases e2 : y = y₂
+      · subst e2
+        exact ⟨Finset.card_le_one.1 (by omega) _ hmem _ (hmemw _ hwy₂), Or.inr rfl⟩
+      · have h0 := (Finset.sum_eq_zero_iff.1 p3) y
+          (Finset.mem_erase.2 ⟨e2, Finset.mem_erase.2 ⟨e1, hy⟩⟩)
+        rw [Finset.card_eq_zero] at h0
+        rw [h0] at hmem; exact absurd hmem (Finset.notMem_empty _)
+  -- cut `C` at its end `y₁`
+  have hdeg1 : (C.filter (G.Adj y₁)).card = 1 := by
+    have h1 := hsplit y₁
+    rw [(hCthin y₁ hy₁).2] at h1
+    omega
+  obtain ⟨q, hq⟩ := Finset.card_eq_one.1 hdeg1
+  have hq' : q ∈ C.filter (G.Adj y₁) := by rw [hq]; simp
+  obtain ⟨hqC, hyq⟩ := Finset.mem_filter.1 hq'
+  have hrest : (G.induce ((C : Set V) \ {y₁})).Connected := by
+    refine connected_drop_leaf hCcon (q := q) ?_ hqC hyq.ne'
+    intro x hx ha
+    have : x ∈ C.filter (G.Adj y₁) := Finset.mem_filter.2 ⟨hx, ha⟩
+    rwa [hq, Finset.mem_singleton] at this
+  -- `S` contains `R`, is connected and touches `w`
+  have finish : ∀ S : Set V, (R : Set V) ⊆ S → (G.induce S).Connected → w ∉ S →
+      (∀ c ∈ C, c ∉ S) → (∃ s ∈ S, G.Adj s w) → HasCliqueMinor G 4 := by
+    intro S hRS hS hwS hCS hsw
+    obtain ⟨a, ha, haR⟩ := (hCthin y₁ hy₁).1
+    obtain ⟨b, hb, hbR⟩ := (hCthin y₂ hy₂).1
+    refine minor_of_four hS (connected_single G w) (connected_single G y₁) hrest ?_ ?_ ?_ ?_ ?_ ?_
+      ?_ ?_ ?_ ?_ ?_ ?_
+    · exact Set.disjoint_singleton_right.2 hwS
+    · exact Set.disjoint_singleton_right.2 (hCS _ hy₁)
+    · exact Set.disjoint_left.2 fun u hu hu' => hCS u hu'.1 hu
+    · rw [Set.disjoint_singleton_right, Set.mem_singleton_iff]
+      intro h; exact hwC (h ▸ hy₁)
+    · rw [Set.disjoint_singleton_left]; exact fun h => hwC h.1
+    · rw [Set.disjoint_singleton_left]; exact fun h => h.2 rfl
+    · obtain ⟨s, hs, h⟩ := hsw; exact ⟨s, hs, w, rfl, h⟩
+    · exact ⟨a, hRS ha, y₁, rfl, haR.symm⟩
+    · exact ⟨b, hRS hb, y₂, ⟨hy₂, hy12.symm⟩, hbR.symm⟩
+    · exact ⟨w, rfl, y₁, rfl, hwy₁⟩
+    · exact ⟨w, rfl, y₂, ⟨hy₂, hy12.symm⟩, hwy₂⟩
+    · exact ⟨y₁, rfl, q, ⟨hqC, hyq.ne'⟩, hyq⟩
+  by_cases hwR : ∃ r ∈ R, G.Adj w r
+  · obtain ⟨r, hr, ha⟩ := hwR
+    exact hno (finish R subset_rfl hR (fun h => notR hwA h) (fun c hc h => notR (hCA hc) h)
+      ⟨r, hr, ha.symm⟩)
+  · -- `w` has one more neighbour `t`
+    have h1 := hdeg w hwA
+    rw [ite_eq_right hwR, add_zero, hsplit w] at h1
+    have h2 : (C.filter (G.Adj w)).card ≤ 2 := by
+      have : C.filter (G.Adj w) ⊆ {y₁, y₂} := by
+        intro y hy
+        obtain ⟨hy, ha⟩ := Finset.mem_filter.1 hy
+        simpa using (only y hy w hw ha.symm).2
+      exact (Finset.card_le_card this).trans Finset.card_le_two
+    obtain ⟨t, ht⟩ := Finset.card_eq_one.1 (by omega : ((A \ C).filter (G.Adj w)).card = 1)
+    have ht' : t ∈ (A \ C).filter (G.Adj w) := by rw [ht]; simp
+    obtain ⟨htAC, hwt⟩ := Finset.mem_filter.1 ht'
+    obtain ⟨htA, htC⟩ := Finset.mem_sdiff.1 htAC
+    by_cases htR : ∃ r ∈ R, G.Adj t r
+    · obtain ⟨r, hr, ha⟩ := htR
+      refine hno (finish ({t} ∪ R) Set.subset_union_right
+        (SimpleGraph.connected_induce_union (connected_single G t).preconnected hR.preconnected
+          rfl hr ha) ?_ ?_ ⟨t, Or.inl rfl, hwt.symm⟩)
+      · rintro (h | h)
+        · exact hwt.ne h
+        · exact notR hwA h
+      · rintro c hc (h | h)
+        · rw [Set.mem_singleton_iff] at h; subst h; exact htC hc
+        · exact notR (hCA hc) h
+    · -- move `C` and `w` into `R`
+      have hX : insert w C ⊆ A := Finset.insert_subset hwA hCA
+      have hcon : (G.induce ((insert w C : Finset V) : Set V)).Connected := by
+        rw [Finset.coe_insert, Set.insert_eq]
+        exact SimpleGraph.connected_induce_union (connected_single G w).preconnected
+          hCcon.preconnected rfl hy₁ hwy₁
+      obtain ⟨v, hv, ⟨c, hc, hvc⟩, hle'⟩ := stuck (insert w C) hX (by simp)
+        ⟨t, by simp [htA, htC, hwt.ne']⟩
+        (joinR _ hcon ⟨c₀, Finset.mem_insert_of_mem hc₀, r₁, hr₁, hcr₁⟩)
+      obtain ⟨hvA, hvX⟩ := Finset.mem_sdiff.1 hv
+      rw [Finset.mem_insert, not_or] at hvX
+      have hvAC : v ∈ A \ C := Finset.mem_sdiff.2 ⟨hvA, hvX.2⟩
+      have hvw : G.Adj v w := by
+        rcases Finset.mem_insert.1 hc with rfl | hc
+        · exact hvc
+        · exact absurd (only c hc v hvAC hvc.symm).1 hvX.1
+      have hvt : v = t := by
+        have : v ∈ (A \ C).filter (G.Adj w) := Finset.mem_filter.2 ⟨hvAC, hvw.symm⟩
+        rwa [ht, Finset.mem_singleton] at this
+      subst hvt
+      have h3 := hdeg v hvA
+      rw [ite_eq_right htR, add_zero] at h3
+      have h4 : (A.filter (G.Adj v)).erase w ⊆ (A \ insert w C).filter (G.Adj v) := by
+        intro u hu
+        obtain ⟨huw, hu⟩ := Finset.mem_erase.1 hu
+        obtain ⟨huA, ha⟩ := Finset.mem_filter.1 hu
+        refine Finset.mem_filter.2 ⟨Finset.mem_sdiff.2 ⟨huA, fun h => ?_⟩, ha⟩
+        rcases Finset.mem_insert.1 h with h | h
+        · exact huw h
+        · exact hvX.1 (only u h v hvAC ha.symm).1
+      have h5 := Finset.card_le_card h4
+      rw [Finset.card_erase_of_mem (Finset.mem_filter.2 ⟨hwA, hvw⟩)] at h5
+      omega
+
+open Classical in
+/-- If every vertex of a nonempty set has three neighbours in it, there are four parts. -/
+theorem minor_of_core (G : SimpleGraph V) {A : Finset V} (hA : A.Nonempty)
+    (h : ∀ v ∈ A, 3 ≤ (A.filter (G.Adj v)).card) : HasCliqueMinor G 4 := by
+  obtain ⟨v, hv⟩ := hA
+  refine minor_of_rooted_core G _ (A.erase v) {v} rfl ?_ (by simp) ?_ ?_
+  · obtain ⟨w, hw⟩ := Finset.card_pos.1 (by have := h v hv; omega : 0 < (A.filter (G.Adj v)).card)
+    obtain ⟨hw, ha⟩ := Finset.mem_filter.1 hw
+    exact ⟨w, Finset.mem_erase.2 ⟨ha.ne', hw⟩⟩
+  · rw [Finset.coe_singleton]; exact connected_single G v
+  · intro w hw
+    obtain ⟨_, hw⟩ := Finset.mem_erase.1 hw
+    have h1 := h w hw
+    rw [Finset.filter_erase]
+    by_cases ha : G.Adj w v
+    · rw [Finset.card_erase_of_mem (Finset.mem_filter.2 ⟨hv, ha⟩), ite_eq_left ⟨v, by simp, ha⟩]
+      omega
+    · rw [Finset.erase_eq_of_notMem fun h => ha (Finset.mem_filter.1 h).2]; omega
+
+/-- Bypassing a vertex `v` by an edge between two of its neighbours makes no new minor. -/
+theorem minor_of_bypass {G H : SimpleGraph V} {v a b : V} (ha : G.Adj v a) (hb : G.Adj v b)
+    (hH : ∀ x y, H.Adj x y → x ≠ v ∧ y ≠ v ∧ (G.Adj x y ∨ (x = a ∧ y = b) ∨ (x = b ∧ y = a)))
+    {k : ℕ} (hk : 2 ≤ k) (h : HasCliqueMinor H k) : HasCliqueMinor G k := by
+  classical
+  obtain ⟨B, h1, h2, h3⟩ := h
+  have hv : ∀ i, v ∉ B i := by
+    intro i hi
+    obtain ⟨j, hj⟩ : ∃ j, i ≠ j := by
+      by_cases h0 : i = ⟨0, by omega⟩
+      · exact ⟨⟨1, by omega⟩, by rw [h0]; intro h; have := congrArg Fin.val h; simp at this⟩
+      · exact ⟨_, h0⟩
+    obtain ⟨x, hx, y, _, hxy⟩ := h3 i j hj
+    obtain ⟨p⟩ := (h1 i).preconnected ⟨v, hi⟩ ⟨x, hx⟩
+    cases p with
+    | nil => exact (hH _ _ hxy).1 rfl
+    | cons h _ => exact (hH _ _ h).1 rfl
+  let D : Fin k → Set V := fun i => if a ∈ B i then insert v (B i) else B i
+  have hBD : ∀ i, B i ⊆ D i := by
+    intro i; simp only [D]; split_ifs
+    · exact Set.subset_insert _ _
+    · exact subset_rfl
+  have hDv : ∀ i x, x ∈ D i → x ∈ B i ∨ (x = v ∧ a ∈ B i) := by
+    intro i x hx
+    simp only [D] at hx
+    split_ifs at hx with h
+    · rcases hx with rfl | hx
+      · exact Or.inr ⟨rfl, h⟩
+      · exact Or.inl hx
+    · exact Or.inl hx
+  refine ⟨D, ?_, ?_, ?_⟩
+  · intro i
+    -- every step inside `B i` is a walk inside `D i`
+    have step : ∀ x y : B i, (H.induce (B i)).Reachable x y →
+        (G.induce (D i)).Reachable ⟨x, hBD i x.2⟩ ⟨y, hBD i y.2⟩ := by
+      rintro x y ⟨p⟩
+      induction p with
+      | nil => exact .refl _
+      | @cons x z y hxz _ ih =>
+        refine .trans ?_ ih
+        obtain ⟨_, _, h | ⟨hx, hz⟩ | ⟨hx, hz⟩⟩ := hH _ _ hxz
+        · exact SimpleGraph.Adj.reachable h
+        · have hvD : v ∈ D i := by
+            have : a ∈ B i := hx ▸ x.2
+            simp only [D, this, ite_true]; exact Set.mem_insert _ _
+          have e1 : (G.induce (D i)).Adj ⟨x, hBD i x.2⟩ ⟨v, hvD⟩ := by
+            have hx' : (x : V) = _ := hx; change G.Adj (x : V) v; rw [hx']; exact ha.symm
+          have e2 : (G.induce (D i)).Adj ⟨v, hvD⟩ ⟨z, hBD i z.2⟩ := by
+            have hz' : (z : V) = _ := hz; change G.Adj v (z : V); rw [hz']; exact hb
+          exact e1.reachable.trans e2.reachable
+        · have hvD : v ∈ D i := by
+            have : a ∈ B i := hz ▸ z.2
+            simp only [D, this, ite_true]; exact Set.mem_insert _ _
+          have e1 : (G.induce (D i)).Adj ⟨x, hBD i x.2⟩ ⟨v, hvD⟩ := by
+            have hx' : (x : V) = _ := hx; change G.Adj (x : V) v; rw [hx']; exact hb.symm
+          have e2 : (G.induce (D i)).Adj ⟨v, hvD⟩ ⟨z, hBD i z.2⟩ := by
+            have hz' : (z : V) = _ := hz; change G.Adj v (z : V); rw [hz']; exact ha
+          exact e1.reachable.trans e2.reachable
+    obtain ⟨⟨x₀, hx₀⟩⟩ := (h1 i).nonempty
+    haveI : Nonempty (D i) := ⟨⟨x₀, hBD i hx₀⟩⟩
+    have toBase : ∀ x : D i, (G.induce (D i)).Reachable x ⟨x₀, hBD i hx₀⟩ := by
+      rintro ⟨x, hx⟩
+      rcases hDv i x hx with h | ⟨rfl, h⟩
+      · exact step ⟨x, h⟩ ⟨x₀, hx₀⟩ ((h1 i).preconnected _ _)
+      · have e : (G.induce (D i)).Adj ⟨x, hx⟩ ⟨a, hBD i h⟩ := ha
+        exact e.reachable.trans (step ⟨a, h⟩ ⟨x₀, hx₀⟩ ((h1 i).preconnected _ _))
+    exact ⟨fun x y => (toBase x).trans (toBase y).symm⟩
+  · intro i j hij
+    refine Set.disjoint_left.2 fun x hx hy => ?_
+    have hd := Set.disjoint_left.1 (h2 i j hij)
+    rcases hDv i x hx with h4 | ⟨h4, h5⟩ <;> rcases hDv j _ hy with h6 | ⟨h6, h7⟩
+    · exact hd h4 h6
+    · exact hv i (h6 ▸ h4)
+    · exact hv j (h4 ▸ h6)
+    · exact hd h5 h7
+  · intro i j hij
+    obtain ⟨x, hx, y, hy, hxy⟩ := h3 i j hij
+    obtain ⟨_, _, h | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩⟩ := hH _ _ hxy
+    · exact ⟨x, hBD i hx, y, hBD j hy, h⟩
+    · exact ⟨v, by simp only [D, hx, ite_true]; exact Set.mem_insert _ _, y, hBD j hy, hb⟩
+    · exact ⟨x, hBD i hx, v, by simp only [D, hy, ite_true]; exact Set.mem_insert _ _, hb.symm⟩
+
+theorem minor_mono {G H : SimpleGraph V} (hH : H ≤ G) {k : ℕ} (h : HasCliqueMinor H k) :
+    HasCliqueMinor G k := by
+  obtain ⟨B, h1, h2, h3⟩ := h
+  refine ⟨B, fun i => (h1 i).mono fun x y h => hH h, h2, fun i j hij => ?_⟩
+  obtain ⟨x, hx, y, hy, h⟩ := h3 i j hij
+  exact ⟨x, hx, y, hy, hH h⟩
+
+end Minor
+
+/-! ## 11. An account from differences that fit -/
+
+section Eliminate
+
+variable {V : Type} [Fintype V] [DecidableEq V]
+
+theorem pairTable_swap (a b p : ℚ) (x y : Bool) : pairTable a b p x y = pairTable b a p y x := by
+  cases x <;> cases y <;> simp only [pairTable] <;> ring
+
+open Classical in
+/-- Take away a vertex with at most two neighbours, join these two, build the account for the rest,
+and draw the vertex again from its triple. -/
+theorem account_of_complete {M : V → ℚ} {p : V → V → ℚ} (hM : ∀ i, 0 ≤ M i ∧ M i ≤ 1)
+    (hp : Complete M p) : ∀ (k : ℕ) (S : Finset V) (H : SimpleGraph V), S.card = k →
+    (∀ i j, H.Adj i j → i ∈ S) → ¬ HasCliqueMinor H 4 → ∃ μ, IsAccount μ ∧
+      (∀ i ∈ S, tableOf μ i i = pairTable (M i) (M i) 0) ∧
+      ∀ i j, H.Adj i j → tableOf μ i j = pairTable (M i) (M j) (p i j) := by
+  intro k
+  induction k with
+  | zero =>
+    intro S H hS hadj _
+    rw [Finset.card_eq_zero] at hS
+    subst hS
+    refine ⟨fun x => if x = fun _ => true then 1 else 0,
+      ⟨fun x => by split_ifs <;> norm_num, by simp⟩, fun i hi => absurd hi (Finset.notMem_empty i),
+      fun i j h => absurd (hadj i j h) (Finset.notMem_empty i)⟩
+  | succ k ih =>
+    intro S H hS hadj hminor
+    have hSn : S.Nonempty := Finset.card_pos.1 (by omega)
+    obtain ⟨v, hv, hdeg⟩ : ∃ v ∈ S, (S.filter (H.Adj v)).card ≤ 2 := by
+      by_contra hc
+      push Not at hc
+      exact hminor (minor_of_core H hSn hc)
+    have hcard : (S.erase v).card = k := by rw [Finset.card_erase_of_mem hv]; omega
+    have hnb : ∀ u, H.Adj v u → u ∈ S.filter (H.Adj v) := fun u h =>
+      Finset.mem_filter.2 ⟨hadj _ _ h.symm, h⟩
+    by_cases h0 : S.filter (H.Adj v) = ∅
+    · -- no neighbour
+      have hno : ∀ u, ¬ H.Adj v u := fun u h => by
+        have := hnb u h; rw [h0] at this; exact Finset.notMem_empty _ this
+      obtain ⟨μ, h1, h2, h3⟩ := ih (S.erase v) H hcard (fun i j h => Finset.mem_erase.2
+        ⟨by rintro rfl; exact hno _ h, hadj i j h⟩) hminor
+      obtain ⟨g1, g2, g3⟩ := attachAlone_spec h1 v (hM v).1 (hM v).2
+      refine ⟨_, g1, fun i hi => ?_, fun i j h => ?_⟩
+      · by_cases hiv : i = v
+        · subst hiv; exact g3
+        · rw [g2 i i hiv hiv]; exact h2 i (Finset.mem_erase.2 ⟨hiv, hi⟩)
+      · rw [g2 i j (by rintro rfl; exact hno _ h) (by rintro rfl; exact hno _ h.symm)]
+        exact h3 i j h
+    · obtain ⟨a, b, hab⟩ : ∃ a b, S.filter (H.Adj v) = {a, b} := by
+        have h1 : (S.filter (H.Adj v)).card = 1 ∨ (S.filter (H.Adj v)).card = 2 := by
+          have := Finset.card_pos.2 (Finset.nonempty_iff_ne_empty.2 h0); omega
+        rcases h1 with h1 | h1
+        · obtain ⟨a, ha⟩ := Finset.card_eq_one.1 h1; exact ⟨a, a, by rw [ha]; simp⟩
+        · obtain ⟨a, b, _, h⟩ := Finset.card_eq_two.1 h1; exact ⟨a, b, h⟩
+      have ha' : a ∈ S.filter (H.Adj v) := by rw [hab]; simp
+      have hb' : b ∈ S.filter (H.Adj v) := by rw [hab]; simp
+      obtain ⟨haS, hva⟩ := Finset.mem_filter.1 ha'
+      obtain ⟨hbS, hvb⟩ := Finset.mem_filter.1 hb'
+      have hnb' : ∀ u, H.Adj v u → u = a ∨ u = b := fun u h => by
+        have := hnb u h; rw [hab] at this; simpa using this
+      let H' : SimpleGraph V :=
+        { Adj := fun x y => x ≠ v ∧ y ≠ v ∧ x ≠ y ∧
+            (H.Adj x y ∨ (x = a ∧ y = b) ∨ (x = b ∧ y = a))
+          symm := ⟨by
+            rintro x y ⟨h1, h2, h3, h4⟩
+            refine ⟨h2, h1, h3.symm, ?_⟩
+            rcases h4 with h | h | h
+            · exact Or.inl h.symm
+            · exact Or.inr (Or.inr ⟨h.2, h.1⟩)
+            · exact Or.inr (Or.inl ⟨h.2, h.1⟩)⟩
+          loopless := ⟨fun x h => h.2.2.1 rfl⟩ }
+      obtain ⟨μ, h1, h2, h3⟩ := ih (S.erase v) H' hcard
+        (by
+          rintro i j ⟨hi, _, _, h | h | h⟩
+          · exact Finset.mem_erase.2 ⟨hi, hadj _ _ h⟩
+          · exact Finset.mem_erase.2 ⟨hi, h.1 ▸ haS⟩
+          · exact Finset.mem_erase.2 ⟨hi, h.1 ▸ hbS⟩)
+        (fun h => hminor (minor_of_bypass (H := H') hva hvb (fun x y h => ⟨h.1, h.2.1, h.2.2.2⟩)
+          (by norm_num) h))
+      have hTab : tableOf μ a b = pairTable (M a) (M b) (p a b) := by
+        by_cases e : a = b
+        · subst e; rw [hp.self]; exact h2 a (Finset.mem_erase.2 ⟨hva.ne', haS⟩)
+        · exact h3 a b ⟨hva.ne', hvb.ne', e, Or.inr (Or.inl ⟨rfl, rfl⟩)⟩
+      obtain ⟨g1, g2, g3, g4⟩ := attach_spec h1 hva.ne' hvb.ne' (hp.fits a b v) hTab
+      have toV : ∀ u, H.Adj v u → tableOf (attach μ a b v (M a) (M b) (M v) (p a b) (p a v) (p b v))
+          u v = pairTable (M u) (M v) (p u v) := by
+        intro u hu
+        rcases hnb' u hu with rfl | rfl
+        · exact g3
+        · exact g4
+      refine ⟨_, g1, fun i hi => ?_, fun i j h => ?_⟩
+      · by_cases hiv : i = v
+        · subst hiv; exact tableOf_self_of_pair g1 g3
+        · rw [g2 i i hiv hiv]; exact h2 i (Finset.mem_erase.2 ⟨hiv, hi⟩)
+      · by_cases hj : j = v
+        · subst hj; exact toV i h.symm
+        · by_cases hi : i = v
+          · subst hi
+            funext x y
+            rw [← tableOf_symm, toV j h, pairTable_swap, hp.symm]
+          · rw [g2 i j hi hj]; exact h3 i j ⟨hi, hj, h.ne, Or.inl h⟩
+
+variable {G : SimpleGraph V} {P : Table V Bool} {d : ℚ}
+
+/-- Without a `K₄` minor, a table whose cycles are all within `d` is within `d` of an account. -/
+theorem exists_account_within (hG : ¬ HasCliqueMinor G 4) (hP : IsTable G P) (hC : Consistent G P)
+    (hd : 0 ≤ d) (hcyc : CyclesWithin G P d) :
+    ∃ μ, IsAccount μ ∧ tableDist G P (tableOf μ) ≤ d := by
+  obtain ⟨p, h1, h2⟩ := exists_repair hP hC hd hcyc
+  obtain ⟨μ, g1, _, g3⟩ := account_of_complete (varShare_mem hP) h1 _ univ G rfl
+    (fun i _ _ => mem_univ i) hG
+  exact ⟨μ, g1, tableDist_le_iff.2 ⟨hd, fun i j h => by rw [g3 i j h]; exact h2 i j h⟩⟩
+
+end Eliminate
+
+open Finset
+
+
+/-! ## 12. The distance on a graph without a `K₄` minor -/
+
+section Graphs
+
+variable {V : Type} [Fintype V] [DecidableEq V] {G : SimpleGraph V} {P : Table V Bool} {d : ℚ}
+
+/-- `r` is the distance of the table on some cycle of `G`. -/
+def IsCycleDistance (G : SimpleGraph V) (P : Table V Bool) (r : ℚ) : Prop :=
+  ∃ (n : ℕ) (c : SimpleGraph.Copy (SimpleGraph.cycleGraph n) G), 3 ≤ n ∧
+    IsDistance (SimpleGraph.cycleGraph n) (pull c P) r
+
+/-- An account on all variables is an account on every cycle, and no edge gets worse. -/
+theorem tableDist_restrict_le {W : Type} [Fintype W] [DecidableEq W] {H : SimpleGraph W}
+    (c : H →g G) (P : Table V Bool) (μ : (V → Bool) → ℚ) :
+    tableDist H (pull c P) (tableOf (restrict c μ)) ≤ tableDist G P (tableOf μ) :=
+  tableDist_le_iff.2 ⟨tableDist_nonneg _ _ _, fun i j h => by
+    rw [tableOf_restrict]; exact tv_le_tableDist P (tableOf μ) (c.map_adj h)⟩
+
+theorem cycleDistance_le_account {r : ℚ} (h : IsCycleDistance G P r) {μ : (V → Bool) → ℚ}
+    (hμ : IsAccount μ) : r ≤ tableDist G P (tableOf μ) := by
+  obtain ⟨n, c, _, hr⟩ := h
+  exact (hr.le (isAccount_restrict c hμ)).trans (tableDist_restrict_le c.toHom P μ)
+
+theorem cyclesWithin_iff (hP : IsTable G P) (hC : Consistent G P) (hd : 0 ≤ d) :
+    CyclesWithin G P d ↔ ∀ r, IsCycleDistance G P r → r ≤ d := by
+  constructor
+  · rintro h r ⟨n, c, hn, hr⟩
+    haveI : NeZero n := ⟨by omega⟩
+    rw [hr.unique (cycle_distance hn (isTable_pull hP c.toHom) (consistent_pull hC c.toHom))]
+    exact max_le hd (h n hn c _ (oddSigns_bestSigns _))
+  · intro h n _ hn c s hs
+    have h1 := cycle_distance hn (isTable_pull hP c.toHom) (consistent_pull hC c.toHom)
+    exact ((excess_le_bestSigns _ hs).trans (le_max_right _ _)).trans (h _ ⟨n, c, hn, h1⟩)
+
+/-- Finitely many cycles, so there is a largest cycle distance. -/
+theorem exists_greatest_cycleDistance (hP : IsTable G P) (hC : Consistent G P) :
+    ∃ d, IsGreatest ({0} ∪ {r | IsCycleDistance G P r}) d := by
+  classical
+  let F : (Σ n : Fin (Fintype.card V + 1), (Fin n.val → V)) → ℚ := fun q =>
+    if h : NeZero q.1.val then @cycleDistance q.1.val h (pull q.2 P) else 0
+  have hfin : ({0} ∪ {r | IsCycleDistance G P r} : Set ℚ).Finite := by
+    refine (Set.finite_singleton 0).union ((Set.finite_range F).subset ?_)
+    rintro r ⟨n, c, hn, hr⟩
+    haveI hz : NeZero n := ⟨by omega⟩
+    have hle : n ≤ Fintype.card V := by
+      simpa using Fintype.card_le_of_injective c.toHom c.injective'
+    refine ⟨⟨⟨n, by omega⟩, c⟩, ?_⟩
+    simp only [F]
+    rw [dite_eq_left hz]
+    exact (hr.unique (cycle_distance hn (isTable_pull hP c.toHom) (consistent_pull hC c.toHom))).symm
+  obtain ⟨d, hd, hmax⟩ := Set.exists_max_image _ id hfin ⟨0, Or.inl rfl⟩
+  exact ⟨d, hd, fun r hr => hmax r hr⟩
+
+/-- **On a graph without a `K₄` minor the distance is the largest cycle distance** (zero when there
+is no cycle). -/
+theorem distance_eq_greatest_cycle (hG : ¬ HasCliqueMinor G 4) (hP : IsTable G P)
+    (hC : Consistent G P) (d : ℚ) :
+    IsDistance G P d ↔ IsGreatest ({0} ∪ {r | IsCycleDistance G P r}) d := by
+  obtain ⟨e, he⟩ := exists_greatest_cycleDistance hP hC
+  have he0 : 0 ≤ e := he.2 (Or.inl rfl)
+  have h1 : IsDistance G P e := by
+    obtain ⟨μ, hμ, hle⟩ := exists_account_within hG hP hC he0
+      ((cyclesWithin_iff hP hC he0).2 fun r hr => he.2 (Or.inr hr))
+    refine isDistance_of hμ hle fun ν hν => ?_
+    rcases he.1 with h | h
+    · rw [Set.mem_singleton_iff.1 h]; exact tableDist_nonneg _ _ _
+    · exact cycleDistance_le_account h hν
+  constructor
+  · intro h; rw [h.unique h1]; exact he
+  · intro h; rw [h.unique he]; exact h1
+
+/-! ### Every `K₄` minor carries a counterexample -/
+
+/-- The table given by one probability for all variables and differences for all pairs. -/
+def tableFrom (m : ℚ) (p : V → V → ℚ) : Table V Bool := fun i j => pairTable m m (p i j)
+
+theorem miss_pairTable (a b p : ℚ) (e : Bool) :
+    miss (pairTable a b p) e = if e then p else 1 - p := by
+  cases e <;> simp [miss, pairTable] <;> ring
+
+variable {m : ℚ} {p : V → V → ℚ}
+
+theorem isTable_tableFrom (G : SimpleGraph V) (hp : Complete (fun _ : V => m) p) :
+    IsTable G (tableFrom m p) := by
+  refine ⟨fun i j _ a b => ?_, fun i j _ => ?_, fun i j _ a b => ?_⟩
+  · have h := hp.fits i j j
+    have h1 := h.p1; have h2 := h.p2
+    have h2' : |m + m - 1| ≤ 1 - p i j := by linarith
+    rw [abs_le] at h1 h2'
+    cases a <;> cases b <;> simp only [tableFrom, pairTable] <;> linarith
+  · simp only [tableFrom, pairTable, Fintype.sum_bool]; ring
+  · rw [tableFrom, tableFrom, pairTable_swap, hp.symm]
+
+theorem tableFrom_margin (m : ℚ) (p : V → V → ℚ) (i j : V) (a : Bool) :
+    ∑ b, tableFrom m p i j a b = if a then m else 1 - m := by
+  cases a <;> simp [tableFrom, pairTable] <;> ring
+
+theorem consistent_tableFrom (G : SimpleGraph V) (m : ℚ) (p : V → V → ℚ) :
+    Consistent G (tableFrom m p) := fun i j k _ _ a => by
+  rw [tableFrom_margin, tableFrom_margin]
+
+/-- Differences that fit on every triple satisfy every cycle condition. -/
+theorem cyclesWithin_tableFrom (G : SimpleGraph V) (hp : Complete (fun _ : V => m) p) :
+    CyclesWithin G (tableFrom m p) 0 := by
+  intro n _ hn c s hs
+  have h0 := excess_eq hn (isTable_pull (isTable_tableFrom G hp) c.toHom) s
+  change excess (pull c.toHom (tableFrom m p)) s ≤ 0
+  rw [h0]
+  refine div_nonpos_of_nonpos_of_nonneg ?_ (Nat.cast_nonneg _)
+  have key : ∀ k, (if turn s k then p (c 0) (c (Fin.ofNat n k)) else 1 - p (c 0) (c (Fin.ofNat n k)))
+      ≤ ∑ i ∈ range k, step (pull c (tableFrom m p)) i (s (Fin.ofNat n i)) := by
+    intro k
+    induction k with
+    | zero =>
+      have : Fin.ofNat n 0 = 0 := by apply Fin.ext; simp
+      simp [turn, this, hp.self]
+    | succ k ih =>
+      rw [Finset.sum_range_succ]
+      have h := hp.fits (c 0) (c (Fin.ofNat n k)) (c (Fin.ofNat n (k + 1)))
+      have h1 := h.tp; have h2 := h.tq; have h3 := h.tr; have h4 := h.tt
+      have h5 : step (pull c (tableFrom m p)) k (s (Fin.ofNat n k))
+          = if s (Fin.ofNat n k) then p (c (Fin.ofNat n k)) (c (Fin.ofNat n (k + 1)))
+            else 1 - p (c (Fin.ofNat n k)) (c (Fin.ofNat n (k + 1))) := by
+        rw [ofNat_succ]; exact miss_pairTable _ _ _ _
+      rw [h5, turn]
+      revert ih
+      cases turn s k <;> cases s (Fin.ofNat n k) <;> simp [-Fin.ofNat_eq_cast] <;> intro ih <;> linarith
+  have h := key n
+  have h0 : Fin.ofNat n n = 0 := by apply Fin.ext; simp
+  rw [turn_odd hs, h0, hp.self] at h
+  have h1 : ∑ i ∈ range n, step (pull c (tableFrom m p)) i (s (Fin.ofNat n i))
+      = ∑ i : Fin n, miss (pull c (tableFrom m p) i (i + 1)) (s i) := by
+    rw [← Fin.sum_univ_eq_sum_range fun i => step (pull c (tableFrom m p)) i (s (Fin.ofNat n i))]
+    exact Finset.sum_congr rfl fun i _ => by unfold step; rw [ofNat_val']
+  rw [h1] at h
+  simp only [Bool.false_eq_true, ite_false, sub_zero] at h
+  change 1 - ∑ i : Fin n, miss (pull c (tableFrom m p) i (i + 1)) (s i) ≤ 0
+  linarith
+
+theorem Complete.comp {W : Type} (hp : Complete (fun _ : V => m) p) (z : W → V) :
+    Complete (fun _ : W => m) fun i j => p (z i) (z j) :=
+  ⟨fun _ => hp.self _, fun _ _ => hp.symm _ _, fun _ _ _ => hp.fits _ _ _⟩
+
+/-- A table on the complete graph on `k` vertices moves to every graph with that minor: it keeps
+the differences that fit, and an account for it would give one on the complete graph. -/
+theorem carry_minor {k : ℕ} (hk : 2 ≤ k) {q : Fin k → Fin k → ℚ}
+    (hq : Complete (fun _ : Fin k => m) q) (hG : HasCliqueMinor G k) :
+    ∃ p : V → V → ℚ, Complete (fun _ : V => m) p ∧ (IsDistance G (tableFrom m p) 0 →
+      IsDistance (⊤ : SimpleGraph (Fin k)) (tableFrom m q) 0) := by
+  classical
+  obtain ⟨B, h1, h2, h3⟩ := hG
+  haveI : NeZero k := ⟨by omega⟩
+  let z : V → Fin k := fun v => if h : ∃ i, v ∈ B i then h.choose else 0
+  have hz : ∀ i v, v ∈ B i → z v = i := by
+    intro i v hv
+    have h : ∃ i, v ∈ B i := ⟨i, hv⟩
+    simp only [z]
+    rw [dite_eq_left h]
+    by_contra hne
+    exact Set.disjoint_left.1 (h2 _ _ hne) h.choose_spec hv
+  refine ⟨fun v w => q (z v) (z w), hq.comp z, fun h => ?_⟩
+  obtain ⟨μ, hμ, hP⟩ := isDistance_zero_iff.1 h
+  have hr : ∀ i, ∃ r, r ∈ B i := fun i => (h1 i).nonempty.elim fun v => ⟨v.1, v.2⟩
+  choose r hr using hr
+  -- on the support, each part is constant
+  have hconst : ∀ x, μ x ≠ 0 → ∀ i v, v ∈ B i → x v = x (r i) := by
+    intro x hx i
+    have step : ∀ a b : B i, (G.induce (B i)).Reachable a b → x a.1 = x b.1 := by
+      rintro a b ⟨w⟩
+      induction w with
+      | nil => rfl
+      | @cons a b _ hab _ ih =>
+        rw [← ih]
+        have hab' : G.Adj a.1 b.1 := hab
+        have h4 := le_tableOf hμ.nonneg x a.1 b.1
+        rw [← hP _ _ hab'] at h4
+        have h5 : 0 < μ x := lt_of_le_of_ne (hμ.nonneg x) (Ne.symm hx)
+        simp only [tableFrom, hz i _ a.2, hz i _ b.2, hq.self] at h4
+        by_contra hne
+        have h6 : pairTable m m 0 (x a.1) (x b.1) = 0 := by
+          revert hne
+          cases x a.1 <;> cases x b.1 <;> simp [pairTable]
+        rw [h6] at h4; linarith
+    intro v hv
+    exact step ⟨v, hv⟩ ⟨r i, hr i⟩ ((h1 i).preconnected _ _)
+  refine isDistance_zero_iff.2 ⟨restrict r μ, isAccount_restrict r hμ, fun i j hij => ?_⟩
+  rw [tableOf_restrict]
+  obtain ⟨u, hu, w, hw, huw⟩ := h3 i j ((SimpleGraph.top_adj i j).1 hij)
+  have h4 := hP u w huw
+  simp only [tableFrom, hz i u hu, hz j w hw] at h4 ⊢
+  rw [h4]
+  funext a b
+  unfold tableOf
+  refine Finset.sum_congr rfl fun x _ => ?_
+  by_cases hx : μ x = 0
+  · simp [hx]
+  · rw [hconst x hx i u hu, hconst x hx j w hw]
+
+/-- Two thirds for every pair of different variables. -/
+def twoThirds (k : ℕ) : Fin k → Fin k → ℚ := fun i j => if i = j then 0 else 2 / 3
+
+theorem complete_twoThirds (k : ℕ) {m : ℚ} (h1 : 1 / 3 ≤ m) (h2 : m ≤ 2 / 3) :
+    Complete (fun _ : Fin k => m) (twoThirds k) := by
+  have h3 : |m + m - 1| ≤ 1 / 3 := by rw [abs_le]; constructor <;> linarith
+  refine ⟨fun i => by simp [twoThirds], fun i j => by simp [twoThirds, eq_comm], fun i j k => ?_⟩
+  unfold twoThirds
+  constructor <;> (try simp only [sub_self, abs_zero]) <;> split_ifs <;> first
+    | linarith
+    | (subst_vars; simp_all)
+
+/-- Four variables, each `false` with probability `1/3`, no two of them `false` together. -/
+def fourTable : Table (Fin 4) Bool := tableFrom (2 / 3) (twoThirds 4)
+
+/-- Five balanced variables, any two different with probability `2/3`. -/
+def fiveTable : Table (Fin 5) Bool := tableFrom (1 / 2) (twoThirds 5)
+
+/-- The nearest account of `fourTable`: one or two variables are `false`. -/
+def fourAccount : (Fin 4 → Bool) → ℚ := fun x =>
+  let f := (univ.filter fun i => x i = false).card
+  if f = 1 then 1 / 8 else if f = 2 then 1 / 12 else 0
+
+/-- The nearest account of `fiveTable`: a two-three split. -/
+def fiveAccount : (Fin 5 → Bool) → ℚ := fun x =>
+  let f := (univ.filter fun i => x i = false).card
+  if f = 2 ∨ f = 3 then 1 / 20 else 0
+
+theorem fourAccount_spec : IsAccount fourAccount ∧
+    ∀ i j : Fin 4, i ≠ j → tableOf fourAccount i j = pairTable (5 / 8) (5 / 8) (7 / 12) := by
+  refine ⟨⟨fun x => ?_, by decide +kernel⟩, by decide +kernel⟩
+  unfold fourAccount; dsimp only; split_ifs <;> norm_num
+
+theorem fiveAccount_spec : IsAccount fiveAccount ∧
+    ∀ i j : Fin 5, i ≠ j → tableOf fiveAccount i j = pairTable (1 / 2) (1 / 2) (3 / 5) := by
+  refine ⟨⟨fun x => ?_, by decide +kernel⟩, by decide +kernel⟩
+  unfold fiveAccount; dsimp only; split_ifs <;> norm_num
+
+/-- The pairs of `k` variables, each once. -/
+abbrev Pairs (k : ℕ) := {e : Fin k × Fin k // e.1 < e.2}
+
+/-- **Four variables with every cycle at zero, at distance exactly `1/12`.** -/
+theorem four_distance : IsDistance (⊤ : SimpleGraph (Fin 4)) fourTable (1 / 12) := by
+  have hT : IsTable (⊤ : SimpleGraph (Fin 4)) fourTable :=
+    isTable_tableFrom _ (complete_twoThirds 4 (by norm_num) (by norm_num))
+  refine isDistance_of fourAccount_spec.1 (tableDist_le_iff.2 ⟨by norm_num, fun i j h => ?_⟩)
+    fun ν hν => ?_
+  · have hij : i ≠ j := (SimpleGraph.top_adj i j).1 h
+    rw [fourAccount_spec.2 i j hij]
+    simp only [fourTable, tableFrom, twoThirds, ite_eq_right hij, tv, Fintype.sum_bool, pairTable]
+    norm_num [abs_of_nonneg, abs_of_neg]
+  · have h := demand_lower_bound hT (ι := Pairs 4 × Bool) (fun k => k.1.1)
+      (fun k => (SimpleGraph.top_adj _ _).2 (ne_of_lt k.1.2))
+      (fun k a b => if k.2 then a ≠ b else (a || b) = true) (m := 9) (by decide +kernel) hν
+    have h1 : (∑ k : Pairs 4 × Bool, ∑ a, ∑ b, if (if k.2 then a ≠ b else (a || b) = true)
+        then fourTable k.1.1.1 k.1.1.2 a b else 0) = 10 := by decide +kernel
+    have h2 : Fintype.card (Pairs 4 × Bool) = 12 := by decide +kernel
+    rw [h1, h2] at h
+    push_cast at h
+    linarith
+
+/-- **Five balanced variables with every cycle at zero, at distance exactly `1/15`.** -/
+theorem five_distance : IsDistance (⊤ : SimpleGraph (Fin 5)) fiveTable (1 / 15) := by
+  have hT : IsTable (⊤ : SimpleGraph (Fin 5)) fiveTable :=
+    isTable_tableFrom _ (complete_twoThirds 5 (by norm_num) (by norm_num))
+  refine isDistance_of fiveAccount_spec.1 (tableDist_le_iff.2 ⟨by norm_num, fun i j h => ?_⟩)
+    fun ν hν => ?_
+  · have hij : i ≠ j := (SimpleGraph.top_adj i j).1 h
+    rw [fiveAccount_spec.2 i j hij]
+    simp only [fiveTable, tableFrom, twoThirds, ite_eq_right hij, tv, Fintype.sum_bool, pairTable]
+    norm_num [abs_of_nonneg, abs_of_neg]
+  · have h := demand_lower_bound hT (ι := Pairs 5) (fun k => k.1)
+      (fun k => (SimpleGraph.top_adj _ _).2 (ne_of_lt k.2))
+      (fun _ a b => a ≠ b) (m := 6) (by decide +kernel) hν
+    have h1 : (∑ k : Pairs 5, ∑ a, ∑ b, if a ≠ b
+        then fiveTable k.1.1 k.1.2 a b else 0) = 20 / 3 := by decide +kernel
+    have h2 : Fintype.card (Pairs 5) = 10 := by decide +kernel
+    rw [h1, h2] at h
+    push_cast at h
+    linarith
+
+/-! ### The reverse direction and the smallest examples -/
+
+theorem four_fits : Complete (fun _ : Fin 4 => (2 / 3 : ℚ)) (twoThirds 4) :=
+  complete_twoThirds 4 (by norm_num) (by norm_num)
+
+theorem five_fits : Complete (fun _ : Fin 5 => (1 / 2 : ℚ)) (twoThirds 5) :=
+  complete_twoThirds 5 (by norm_num) (by norm_num)
+
+theorem cycleDistance_tableFrom (G : SimpleGraph V) (hp : Complete (fun _ : V => m) p) {r : ℚ}
+    (h : IsCycleDistance G (tableFrom m p) r) : r = 0 := by
+  have h1 := (cyclesWithin_iff (isTable_tableFrom G hp) (consistent_tableFrom G m p) le_rfl).1
+    (cyclesWithin_tableFrom G hp) r h
+  obtain ⟨n, c, _, hr⟩ := h
+  exact le_antisymm h1 hr.nonneg
+
+/-- **Every graph with a `K₄` minor has a consistent table with all cycles at zero and no
+account.** -/
+theorem counterexample_of_minor (hG : HasCliqueMinor G 4) :
+    ∃ P : Table V Bool, IsTable G P ∧ Consistent G P ∧ (∀ r, IsCycleDistance G P r → r = 0) ∧
+      ¬ IsDistance G P 0 := by
+  obtain ⟨p, h1, h2⟩ := carry_minor (by norm_num) four_fits hG
+  refine ⟨tableFrom (2 / 3) p, isTable_tableFrom G h1, consistent_tableFrom G _ p,
+    fun r => cycleDistance_tableFrom G h1, fun h => ?_⟩
+  have := (h2 h).unique four_distance
+  norm_num at this
+
+/-- **The graphs on which the cycles decide the distance are those without a `K₄` minor.** -/
+theorem cycles_give_distance_iff (G : SimpleGraph V) :
+    (∀ P : Table V Bool, IsTable G P → Consistent G P → ∀ d,
+      (IsDistance G P d ↔ IsGreatest ({0} ∪ {r | IsCycleDistance G P r}) d))
+      ↔ ¬ HasCliqueMinor G 4 := by
+  refine ⟨fun h hG => ?_, fun hG P hP hC d => distance_eq_greatest_cycle hG hP hC d⟩
+  obtain ⟨P, hP, hC, h1, h2⟩ := counterexample_of_minor hG
+  exact h2 ((h P hP hC 0).2 ⟨Or.inl rfl, fun r hr => hr.elim (fun h => h.le) fun h => (h1 r h).le⟩)
+
+/-- The same graphs are those on which zero on every cycle gives zero. -/
+theorem zero_on_cycles_iff (G : SimpleGraph V) :
+    (∀ P : Table V Bool, IsTable G P → Consistent G P → (∀ r, IsCycleDistance G P r → r = 0) →
+      IsDistance G P 0) ↔ ¬ HasCliqueMinor G 4 := by
+  refine ⟨fun h hG => ?_, fun hG P hP hC h => ?_⟩
+  · obtain ⟨P, hP, hC, h1, h2⟩ := counterexample_of_minor hG
+    exact h2 (h P hP hC h1)
+  · exact (distance_eq_greatest_cycle hG hP hC 0).2
+      ⟨Or.inl rfl, fun r hr => hr.elim (fun h => h.le) fun h' => (h r h').le⟩
+
+theorem le_card_of_minor {k : ℕ} (h : HasCliqueMinor G k) : k ≤ Fintype.card V := by
+  obtain ⟨B, h1, h2, _⟩ := h
+  have hr : ∀ i, ∃ r, r ∈ B i := fun i => (h1 i).nonempty.elim fun v => ⟨v.1, v.2⟩
+  choose r hr using hr
+  have : Function.Injective r := fun i j hij => by
+    by_contra hne
+    exact Set.disjoint_left.1 (h2 i j hne) (hr i) (hij ▸ hr j)
+  simpa using Fintype.card_le_of_injective r this
+
+/-- Four vertices are the fewest. -/
+theorem zero_on_cycles_of_card_le_three (hV : Fintype.card V ≤ 3) (hP : IsTable G P)
+    (hC : Consistent G P) (h : ∀ r, IsCycleDistance G P r → r = 0) : IsDistance G P 0 :=
+  (zero_on_cycles_iff G).2 (fun h4 => by have := le_card_of_minor h4; omega) P hP hC h
+
+/-! ### Balanced tables -/
+
+/-- Read every variable against one variable `o`, then give `o` a fair value. -/
+def against (o : V) (ν : ({v // v ≠ o} → Bool) → ℚ) : (V → Bool) → ℚ :=
+  fun x => ν (fun i => x i.1 == x o) / 2
+
+/-- An assignment is a value at `o` and a comparison of each other variable with it. -/
+def splitAt (o : V) : (V → Bool) ≃ Bool × ({v // v ≠ o} → Bool) where
+  toFun x := (x o, fun i => x i.1 == x o)
+  invFun y := fun v => if h : v = o then y.1 else (y.2 ⟨v, h⟩ == y.1)
+  left_inv x := by
+    funext v
+    by_cases h : v = o
+    · simp [h]
+    · simp only [h, dite_false]; cases x v <;> cases x o <;> rfl
+  right_inv y := by
+    obtain ⟨s, y⟩ := y
+    ext i
+    · simp
+    · simp only [i.2, dite_false, dite_true]
+      cases y i <;> cases s <;> simp
+
+theorem sum_against (o : V) (ν : ({v // v ≠ o} → Bool) → ℚ) (f : (V → Bool) → Prop)
+    [DecidablePred f] : ∑ x, (if f x then against o ν x else 0)
+      = ∑ s, ∑ y, if f ((splitAt o).symm (s, y)) then ν y / 2 else 0 := by
+  rw [← Fintype.sum_prod_type', ← (splitAt o).symm.sum_comp]
+  refine Finset.sum_congr rfl fun q _ => ?_
+  have : against o ν ((splitAt o).symm q) = ν q.2 / 2 := by
+    unfold against
+    rw [show (fun i : {v // v ≠ o} => (splitAt o).symm q i.1 == (splitAt o).symm q o) = q.2 from
+      congrArg Prod.snd ((splitAt o).apply_symm_apply q)]
+  rw [this]
+
+theorem isAccount_against (o : V) {ν : ({v // v ≠ o} → Bool) → ℚ} (hν : IsAccount ν) :
+    IsAccount (against o ν) := by
+  refine ⟨fun x => div_nonneg (hν.nonneg _) (by norm_num), ?_⟩
+  have h := sum_against o ν (fun _ => True)
+  simp only [ite_true, Fintype.sum_bool, ← Finset.sum_div, hν.total] at h
+  rw [h]; norm_num
+
+/-- **Balanced tables: enough that one vertex can be removed to leave no `K₄` minor.** -/
+theorem balanced_account_within (o : V)
+    (hG : ¬ HasCliqueMinor (G.comap (Subtype.val : {v // v ≠ o} → V)) 4)
+    (hP : IsTable G P) (hB : Balanced G P) (hd : 0 ≤ d) (hcyc : CyclesWithin G P d) :
+    ∃ μ, IsAccount μ ∧ tableDist G P (tableOf μ) ≤ d := by
+  obtain ⟨p, h1, h2⟩ := exists_repair hP hB.consistent hd hcyc
+  have hv : ∀ i, varShare G P i = 1 / 2 := fun i => by
+    unfold varShare
+    split_ifs with h
+    · exact hB _ _ h.choose_spec true
+    · rfl
+  simp only [hv] at h2
+  have h1' : Complete (fun _ : V => (1 / 2 : ℚ)) p := by
+    have : varShare G P = fun _ => 1 / 2 := funext hv
+    rwa [this] at h1
+  have hM : ∀ i : {v // v ≠ o}, 0 ≤ 1 - p o i.1 ∧ 1 - p o i.1 ≤ 1 := fun i => by
+    have h := h1'.fits o i.1 i.1
+    have g1 := h.p1; have g2 := h.p2
+    norm_num at g1 g2
+    constructor <;> linarith
+  have hp' : Complete (fun i : {v // v ≠ o} => 1 - p o i.1) fun i j => p i.1 j.1 := by
+    refine ⟨fun i => h1'.self _, fun i j => h1'.symm _ _, fun i j k => ?_⟩
+    have a := h1'.fits o i.1 j.1
+    have b := h1'.fits o i.1 k.1
+    have c := h1'.fits o j.1 k.1
+    have e := h1'.fits i.1 j.1 k.1
+    have a1 := a.tp; have a2 := a.tq; have a3 := a.tr; have a4 := a.tt
+    have b1 := b.tp; have b2 := b.tq; have b3 := b.tr; have b4 := b.tt
+    have c1 := c.tp; have c2 := c.tq; have c3 := c.tr; have c4 := c.tt
+    refine ⟨?_, ?_, ?_, ?_, ?_, ?_, e.tp, e.tq, e.tr, e.tt⟩
+    · rw [abs_le]; constructor <;> linarith
+    · rw [le_sub_comm, abs_le]; constructor <;> linarith
+    · rw [abs_le]; constructor <;> linarith
+    · rw [le_sub_comm, abs_le]; constructor <;> linarith
+    · rw [abs_le]; constructor <;> linarith
+    · rw [le_sub_comm, abs_le]; constructor <;> linarith
+  obtain ⟨ν, g1, g2, g3⟩ := account_of_complete hM hp' _ univ _ rfl (fun i _ _ => mem_univ i) hG
+  refine ⟨against o ν, isAccount_against o g1, tableDist_le_iff.2 ⟨hd, fun i j h => ?_⟩⟩
+  have hat : ∀ s y, (splitAt o).symm (s, y) o = s := fun s y => by simp [splitAt]
+  have hoff : ∀ s y (v : {v // v ≠ o}), (splitAt o).symm (s, y) v.1 = (y v == s) :=
+    fun s y v => by simp [splitAt, v.2]
+  have hstar : ∀ v : {v // v ≠ o}, ∀ a b,
+      tableOf (against o ν) o v.1 a b = pairTable (1 / 2) (1 / 2) (p o v.1) a b := by
+    intro v a b
+    have h3 := sum_against o ν (fun x => x o = a ∧ x v.1 = b)
+    have h4 : ∀ s, (∑ y, if (splitAt o).symm (s, y) o = a ∧ (splitAt o).symm (s, y) v.1 = b
+        then ν y / 2 else 0) = if s = a then tableOf ν v v (a == b) (a == b) / 2 else 0 := by
+      intro s
+      split_ifs with hs
+      · unfold tableOf
+        rw [Finset.sum_div]
+        refine Finset.sum_congr rfl fun y _ => ?_
+        rw [hat, hoff, hs]
+        cases y v <;> cases a <;> cases b <;> simp
+      · exact Finset.sum_eq_zero fun y _ => by rw [hat]; simp [hs]
+    unfold tableOf
+    rw [h3, Finset.sum_congr rfl fun s _ => h4 s, Finset.sum_ite_eq' univ a, ite_eq_left (mem_univ a),
+      g2 v (mem_univ _)]
+    cases a <;> cases b <;> simp [pairTable] <;> ring
+  have key : ∀ a b, tableOf (against o ν) i j a b = pairTable (1 / 2) (1 / 2) (p i j) a b := by
+    intro a b
+    by_cases hi : i = o
+    · have hj : j ≠ o := fun hj => h.ne (hi.trans hj.symm)
+      rw [hi]; exact hstar ⟨j, hj⟩ a b
+    by_cases hj : j = o
+    · rw [hj, tableOf_symm, hstar ⟨i, hi⟩ b a, pairTable_swap, h1'.symm]
+    have h3 := sum_against o ν (fun x => x i = a ∧ x j = b)
+    have h4 : ∀ s, (∑ y, if (splitAt o).symm (s, y) i = a ∧ (splitAt o).symm (s, y) j = b
+        then ν y / 2 else 0) = tableOf ν ⟨i, hi⟩ ⟨j, hj⟩ (a == s) (b == s) / 2 := by
+      intro s
+      unfold tableOf
+      rw [Finset.sum_div]
+      refine Finset.sum_congr rfl fun y _ => ?_
+      rw [hoff s y ⟨i, hi⟩, hoff s y ⟨j, hj⟩]
+      cases y ⟨i, hi⟩ <;> cases y ⟨j, hj⟩ <;> cases a <;> cases b <;> cases s <;> simp
+    unfold tableOf
+    rw [h3, Finset.sum_congr rfl fun s _ => h4 s, g3 ⟨i, hi⟩ ⟨j, hj⟩ h, Fintype.sum_bool]
+    cases a <;> cases b <;> simp [pairTable] <;> ring
+  have : tableOf (against o ν) i j = pairTable (1 / 2) (1 / 2) (p i j) := by
+    funext a b; exact key a b
+  rw [this]; exact h2 i j h
+
+/-- For a balanced table the distance is still the largest cycle distance under that weaker
+condition on the graph. -/
+theorem balanced_distance (o : V)
+    (hG : ¬ HasCliqueMinor (G.comap (Subtype.val : {v // v ≠ o} → V)) 4)
+    (hP : IsTable G P) (hB : Balanced G P) (d : ℚ) :
+    IsDistance G P d ↔ IsGreatest ({0} ∪ {r | IsCycleDistance G P r}) d := by
+  obtain ⟨e, he⟩ := exists_greatest_cycleDistance hP hB.consistent
+  have he0 : 0 ≤ e := he.2 (Or.inl rfl)
+  have h1 : IsDistance G P e := by
+    obtain ⟨μ, hμ, hle⟩ := balanced_account_within o hG hP hB he0
+      ((cyclesWithin_iff hP hB.consistent he0).2 fun r hr => he.2 (Or.inr hr))
+    refine isDistance_of hμ hle fun ν hν => ?_
+    rcases he.1 with h | h
+    · rw [Set.mem_singleton_iff.1 h]; exact tableDist_nonneg _ _ _
+    · exact cycleDistance_le_account h hν
+  exact ⟨fun h => by rw [h.unique h1]; exact he, fun h => by rw [h.unique he]; exact h1⟩
+
+/-- On at most four vertices every balanced table obeys its cycles, so five are the fewest. -/
+theorem balanced_of_card_le_four (hV : Fintype.card V ≤ 4) (hP : IsTable G P)
+    (hB : Balanced G P) (d : ℚ) :
+    IsDistance G P d ↔ IsGreatest ({0} ∪ {r | IsCycleDistance G P r}) d := by
+  by_cases hE : Nonempty V
+  · obtain ⟨o⟩ := hE
+    refine balanced_distance o (fun h4 => ?_) hP hB d
+    have h1 := le_card_of_minor h4
+    have h2 : Fintype.card {v // v ≠ o} = Fintype.card V - 1 := by simp
+    omega
+  · rw [not_nonempty_iff] at hE
+    refine distance_eq_greatest_cycle (fun h4 => ?_) hP hB.consistent d
+    have h1 := le_card_of_minor h4
+    simp at h1
+
+/-- **The two smallest counterexamples in one statement.** Every cycle is at distance zero. -/
+theorem smallest_counterexamples :
+    (IsTable (⊤ : SimpleGraph (Fin 4)) fourTable ∧ Consistent ⊤ fourTable ∧
+      (∀ r, IsCycleDistance ⊤ fourTable r → r = 0) ∧ IsDistance ⊤ fourTable (1 / 12)) ∧
+    (IsTable (⊤ : SimpleGraph (Fin 5)) fiveTable ∧ Balanced ⊤ fiveTable ∧
+      (∀ r, IsCycleDistance ⊤ fiveTable r → r = 0) ∧ IsDistance ⊤ fiveTable (1 / 15)) := by
+  refine ⟨⟨isTable_tableFrom _ four_fits, consistent_tableFrom _ _ _,
+    fun r => cycleDistance_tableFrom _ four_fits, four_distance⟩,
+    ⟨isTable_tableFrom _ five_fits, fun i j _ a => ?_,
+    fun r => cycleDistance_tableFrom _ five_fits, five_distance⟩⟩
+  rw [fiveTable, tableFrom_margin]; cases a <;> norm_num
+
+end Graphs
+
 end CommonAccount
 
 #print axioms CommonAccount.unmeetable_lower_bound
@@ -1964,3 +3437,13 @@ end CommonAccount
 #print axioms CommonAccount.cycle_distance_zero_iff
 #print axioms CommonAccount.solveCycle_correct
 #print axioms CommonAccount.exists_complete
+#print axioms CommonAccount.exists_repair
+#print axioms CommonAccount.minor_of_core
+#print axioms CommonAccount.account_of_complete
+#print axioms CommonAccount.distance_eq_greatest_cycle
+#print axioms CommonAccount.cycles_give_distance_iff
+#print axioms CommonAccount.zero_on_cycles_iff
+#print axioms CommonAccount.counterexample_of_minor
+#print axioms CommonAccount.balanced_distance
+#print axioms CommonAccount.balanced_of_card_le_four
+#print axioms CommonAccount.smallest_counterexamples
