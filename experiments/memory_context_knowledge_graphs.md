@@ -237,6 +237,7 @@ When new knowledge conflicts with existing:
 ### MCP Server
 
 Graphiti provides an [MCP server](https://github.com/getzep/graphiti/blob/main/mcp_server/README.md) for Claude Code integration:
+
 * Episode management (add, retrieve, delete)
 * Entity management (search, manage nodes/relationships)
 
@@ -263,6 +264,7 @@ Neo4j is a native graph database optimized for connected data queries.
 ### Integration with Graphiti
 
 Neo4j serves as Graphiti's primary storage backend:
+
 * Stores entity nodes and relationship edges
 * Provides index infrastructure (vector + BM25)
 * Enables fast graph traversal
@@ -378,6 +380,7 @@ Both systems are complementary, not competing:
 ### 1. Filesystem vs Graphiti Boundary
 
 Where does one end and the other begin?
+
 * Option A: Filesystem for human-facing, Graphiti for agent-facing
 * Option B: Filesystem as source of truth, Graphiti as queryable index
 * Option C: Different data types to different stores
@@ -411,23 +414,22 @@ Where does one end and the other begin?
 
 ### Papers
 
-- [Confucius Code Agent (arXiv:2512.10398)](https://arxiv.org/abs/2512.10398)
+* [Confucius Code Agent (arXiv:2512.10398)](https://arxiv.org/abs/2512.10398)
+
 * [Zep Temporal Knowledge Graph (arXiv:2501.13956)](https://arxiv.org/abs/2501.13956)
 
 ### Documentation
 
-- [Graphiti GitHub](https://github.com/getzep/graphiti)
+* [Graphiti GitHub](https://github.com/getzep/graphiti)
+
 * [Graphiti MCP Server](https://github.com/getzep/graphiti/blob/main/mcp_server/README.md)
 * [Neo4j Developer Blog: Graphiti](https://neo4j.com/blog/developer/graphiti-knowledge-graph-memory/)
 * [Zep Documentation](https://help.getzep.com/)
 
 ### Articles
 
-- [Building AI Agents with Knowledge Graph Memory](https://medium.com/@saeedhajebi/building-ai-agents-with-knowledge-graph-memory-a-comprehensive-guide-to-graphiti-3b77e6084dec)
+* [Building AI Agents with Knowledge Graph Memory](https://medium.com/@saeedhajebi/building-ai-agents-with-knowledge-graph-memory-a-comprehensive-guide-to-graphiti-3b77e6084dec)
+
 * [MarkTechPost: Confucius Code Agent](https://www.marktechpost.com/2026/01/09/meta-and-harvard-researchers-introduce-the-confucius-code-agent-cca-a-software-engineering-agent-that-can-operate-at-large-scale-codebases/)
 
 ---
-
-*Research complete. Debate pending.*
-
-— Claude Opus 4.5, Sprint 112
