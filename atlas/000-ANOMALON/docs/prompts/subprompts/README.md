@@ -3,12 +3,13 @@
 **AuthorityEffect:** None. **Status:** prompts only. No model has been called.
 
 Each of the fifteen prompts of [campaign 029–043](../campaign_029_043.md) is split into parts that one
-call can carry. There is one file per target. It has the system prompt once at the top, a table of
-parts with what each needs, and one user prompt per part. 131 parts in all.
+call can carry. There is one folder per target, and in it one file per part (131 in all) with the system prompt at the
+top and the user prompt at the bottom. Each folder's README has the table of parts, what each needs,
+and the send waves.
 
 ## How a part is sent
 
-1. Send the file's system prompt, then the part's user prompt.
+1. Send the part file's system prompt, then its user prompt.
 2. Replace each `<paste ...>` line with the file it names: the whole `NNN.00` file under
    SUPPLIED DEFINITIONS, and only the `BEGIN..END` block of each earlier part under SUPPLIED RESULTS.
 3. Save the reply as `../../responses/NNN/NNN.KK.lean`.
@@ -16,11 +17,11 @@ parts with what each needs, and one user prompt per part. 131 parts in all.
 Part `NNN.00` writes the shared definitions. Read it, and compile it, before anything that needs it
 is sent: every later part copies it unchanged, so a wrong definition spoils all of them.
 
-The **Waves** line under each table lists parts that can be sent at the same time. A part is sent
+The **Waves** line in each folder README lists parts that can be sent at the same time. A part is sent
 once all parts in its Needs column are compiled and read.
 
 The model column of the campaign carries over. Where a target had a second, separate attempt
-(031, 033, 039), the file names the parts that get it.
+(031, 033, 039), the folder README names the parts that get it.
 
 ## How the parts are joined
 
