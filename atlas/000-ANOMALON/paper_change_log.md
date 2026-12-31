@@ -2,6 +2,24 @@
 
 **AuthorityEffect:** None.
 
+## 1.11 (2026-12-31)
+
+**Proved.** [lean4/CircularContracts.lean](lean4/CircularContracts.lean): ANM-134 to ANM-141, the answer to
+target 035. Section 6 gains one paragraph. Built with `lake build AnomalonV000` (Lean 4.35.0, no Mathlib);
+axioms at most `propext`, `Classical.choice` and `Quot.sound`, and none for `circular_rule`.
+
+**Found in the prompt.** The premise "the promises of the others lie inside the assumption", read as sets of
+traces, does not support the rule from three components on, even for nonempty safety promises
+(`premise_rule_breaks_three`). So part 035.02 is false as worded for more than two components. The rule is
+proved with the premise on prefixes, and the class is determined exactly for both readings. The prompt says that
+targets 2 to 4 were not found in this form. Close relatives of 3 and 4 are in Namjoshi and Trefler (2010).
+
+**Repaired.** The merge of [PR 1927](https://github.com/dbccpage/omega_codex/pull/1927) had dropped the import of
+`SettledDemands`, and `lake build AnomalonV000` failed. It had also dropped ANM-126 to ANM-128, their paragraph
+and entry 1.9. All are back as they were in [PR 1926](https://github.com/dbccpage/omega_codex/pull/1926).
+
+**Not claimed.** Novelty for any of ANM-134 to ANM-141. Maier (2003) was found and not read.
+
 ## 1.10 (2026-12-31)
 
 **Proved.** [lean4/TerminationUnderRevision.lean](lean4/TerminationUnderRevision.lean): ANM-129 to ANM-133, the

@@ -25,6 +25,7 @@ import SeparatorBoundary
 import ReusablePreconditions
 import SettledDemands
 import TerminationUnderRevision
+import CircularContracts
 
 /-!
 # Anomalon v000: Hermetic Lean 4.35.0 Formalization (v0.2.0)
