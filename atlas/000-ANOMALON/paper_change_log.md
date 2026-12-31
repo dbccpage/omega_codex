@@ -2,6 +2,33 @@
 
 **AuthorityEffect:** None.
 
+## 1.12 (2026-12-31)
+
+**Proved.** Six files from [PR 1928](https://github.com/dbccpage/omega_codex/pull/1928) answer targets 029, 030, 031,
+033, 037 and 040: [InvariantLanguageCompleteness](lean4/InvariantLanguageCompleteness.lean) (ANM-142, 143),
+[AlternationDepthOfGoals](lean4/AlternationDepthOfGoals.lean) (ANM-144, 145),
+[TwoSidedRepairCertificates](lean4/TwoSidedRepairCertificates.lean) (ANM-146, 147),
+[ConsistencyOrderOfAHypergraph](lean4/ConsistencyOrderOfAHypergraph.lean) (ANM-148, 149),
+[AnytimeFalseDiscoveryControl](lean4/AnytimeFalseDiscoveryControl.lean) (ANM-150, 151) and
+[MissingEquation](lean4/MissingEquation.lean) (ANM-152, 153). Sections 2, 3, 6, 7 and 8 gain a sentence or paragraph each,
+and the paragraph on target 031 no longer calls the whole question open.
+
+**Repaired.** None of the six built as committed. Fixes, none of which changes a statement:
+a Markdown fence around InvariantLanguageCompleteness; binders and `#print` lost in pasting AlternationDepthOfGoals
+(`fun_`, `h_ _`, `depthCode_le_iff_ _`, `# print`) and one induction hypothesis applied to the wrong arguments there; and
+Mathlib v4.35.0 drift in all six (`Quotient.exact` and `.sound` by eta, `simp` and `omega` steps, the `Encodable.decode`
+argument, `0 : Fin (arity map)`, `..` arguments, `change` steps that need `balance initial = 0`). All six are now roots of the
+[Mathlib package](lean4/mathlib/lakefile.toml) and build with `lake build`. `#print axioms` on every cited declaration gives at most
+`propext`, `Classical.choice` and `Quot.sound`.
+
+**Not recorded.** [LearningLawsFromRefutations](lean4/LearningLawsFromRefutations.lean) (target 039) holds only its
+39 `#print axioms` lines; it is listed with the fragments until the full file is added.
+
+**Not claimed.** Novelty for the binary case of ANM-147 (2-SAT), the ear case of ANM-148 (acyclic hypergraphs) and
+the decision procedure of ANM-152 (congruence closure). For the rest the literature was not searched.
+
+**Links.** Links to documents removed in PR 1928 point to their last revision.
+
 ## 1.11 (2026-12-31)
 
 **Proved.** [lean4/CircularContracts.lean](lean4/CircularContracts.lean): ANM-134 to ANM-141, the answer to
@@ -61,7 +88,7 @@ obstruction theorems from the core. `optAdvStrategy_forces_value` completes ANM-
 package in [lean4/mathlib](lean4/mathlib). Six fragments cannot be recovered.
 
 **Added.** ANM-121 to ANM-125. A table in section 7 of what each step from a failure to a repair rests on.
-[Fifteen prompts](docs/campaign_029_043.md), targets 029 to 043.
+[Fifteen prompts](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md), targets 029 to 043.
 
 **Corrected in review.** Section 7 called an implication open that this project refutes: hitting every
 obstruction of an unprotected goal does not give a protected repair. The new theorem
@@ -107,7 +134,7 @@ records remain [in Git history](https://github.com/dbccpage/omega_codex/tree/7a6
 
 ## 1.5 (2026-12-30)
 
-**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](docs/change_register.md).
+**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](https://github.com/dbccpage/omega_codex/blob/d00f6a4d38/atlas/000-ANOMALON/docs/change_register.md).
 
 **Links.** The recovery records and essay folder were moved or removed outside
 this log. Links now point at `docs/` or at Git history.
@@ -134,7 +161,7 @@ lean4's. Declaration names are unchanged. `lake build`, `check_phase2.py` and
 ## 1.2 (2026-12-30)
 
 **Moved.** All v000 Lean is now flat in [lean4](lean4/README.md), and the two
-v000 documents are in [docs](docs/README.md). `anomalon_v000/` is gone.
+v000 documents are in [docs](https://github.com/dbccpage/omega_codex/blob/24f26bfd9f/atlas/000-ANOMALON/docs/README.md). `anomalon_v000/` is gone.
 Module imports lost the `AnomalonV000.` prefix; declaration names are unchanged.
 `lake build` passes (23 jobs) and the axiom audit shows no `sorryAx`. The 18
 Mathlib files and `OnlineMemory.lean` still do not compile.
