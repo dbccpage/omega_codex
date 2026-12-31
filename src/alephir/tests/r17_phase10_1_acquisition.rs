@@ -257,3 +257,144 @@ fn final_env_key_misses_on_every_input_change() {
     keys.dedup();
     assert_eq!(keys.len(), 7);
 }
+
+fn edit_audit(ad: &Path, f: impl FnOnce(&mut Value)) {
+    let mut a: Value = serde_json::from_slice(&std::fs::read(ad.join("audit.json")).unwrap()).unwrap();
+    f(&mut a);
+    std::fs::write(ad.join("audit.json"), a.to_string()).unwrap();
+}
+
+/// Rewrite the shard with extra records and re-pin it in the audit.
+fn add_records(d: &Path, ad: &Path, extra: &[Value]) {
+    let shard = d.join("shard.jsonl");
+    let mut text = std::fs::read_to_string(&shard).unwrap();
+    for r in extra {
+        text.push_str(&(r.to_string() + "\n"));
+    }
+    std::fs::write(&shard, text).unwrap();
+    let s = sha(&shard);
+    edit_audit(ad, |a| a["inputs"][0]["sha256"] = json!(s));
+}
+
+/// Review of #1901 (P1, P3): two edges from one representative to two
+/// theorems with the same content get different ids, and a repeated member
+/// yields one edge, not two.
+#[test]
+fn relationship_ids_name_both_endpoints_and_members_are_deduplicated() {
+    let d = tmp("ids");
+    let ad = fixture(&d);
+    // F.t has exactly B.t's content (same module, type, body)
+    add_records(&d, &ad, &[rec("F.t", "M2", "theorem", "P", "pB")]);
+    let v = |l: &str, r: &str, i: u64| json!({"left": l, "right": r, "promoted": true, "class": "kernel-definitional", "axioms": [], "row_index": i});
+    edit_audit(&ad, |a| {
+        a["clusters"][0]["members"] = json!(["A.t", "B.t", "F.t", "C.alias", "F.t"]);
+        a["clusters"][0]["verdicts"] = json!([v("A.t", "B.t", 0), v("A.t", "C.alias", 1), v("A.t", "F.t", 2)]);
+    });
+    let out = d.join("acq");
+    let MathematicalOutcome::Accepted(_) = acquire(&ad, &out) else { panic!("refused") };
+    let rs = rels(&out);
+    let edges: Vec<&str> = rs.iter().filter(|r| r["left"]["name"] == "A.t").map(|r| r["right"]["name"].as_str().unwrap()).collect();
+    assert_eq!(edges, vec!["B.t", "F.t", "C.alias"], "one edge per distinct member");
+    let ids: std::collections::BTreeSet<&str> = rs.iter().map(|r| r["relationship_id"].as_str().unwrap()).collect();
+    assert_eq!(ids.len(), rs.len(), "relationship ids are unique");
+    let fams: Vec<Value> = serde_json::from_slice(&std::fs::read(out.join("families.json")).unwrap()).unwrap();
+    assert_eq!(fams[0]["members"], json!(["A.t", "B.t", "C.alias", "F.t"]), "no member twice");
+}
+
+/// Review of #1901 (P2): a partly bound audit keeps the pairs it bound and
+/// promoted; only the pair whose closure failed stays pending.
+#[test]
+fn partly_bound_audits_keep_their_promoted_pairs() {
+    let d = tmp("partly");
+    let ad = fixture(&d);
+    edit_audit(&ad, |a| {
+        a["replay"]["binding"]["status"] = json!("partly-bound");
+        a["replay"]["binding"]["closures"] = json!([{"name": "C.alias", "mismatches": ["C.alias: shard differs"]}]);
+        a["clusters"][0]["verdicts"][1]["promoted"] = json!(false);
+        a["clusters"][0]["verdicts"][1]["class"] = json!("not-replayed");
+    });
+    let out = d.join("acq");
+    let MathematicalOutcome::Accepted(_) = acquire(&ad, &out) else { panic!("refused") };
+    let rs = rels(&out);
+    let of = |n: &str| rs.iter().find(|r| r["right"]["name"] == n).unwrap().clone();
+    assert_eq!(of("B.t")["admission_state"], "VERIFIED_RELATIONSHIP");
+    assert_eq!(of("B.t")["dependency_closure"]["bound"], true);
+    assert_eq!(of("C.alias")["admission_state"], "VERIFICATION_PENDING");
+    assert_eq!(of("C.alias")["dependency_closure"]["bound"], false);
+}
+
+/// Review of #1901 (P2): a tree-encoded record has no expression reference,
+/// so acquisition refuses it instead of reading two missing references as
+/// one statement.
+#[test]
+fn tree_encoded_members_are_refused() {
+    let d = tmp("tree");
+    let ad = fixture(&d);
+    let mut t = rec("G.t", "M2", "theorem", "P", "pG");
+    let o = t.as_object_mut().unwrap();
+    for k in ["expr_encoding", "expr_nodes", "type_root", "body_root"] {
+        o.remove(k);
+    }
+    o.insert("type_tree".into(), json!(["c", name("P"), []]));
+    o.insert("body_tree".into(), json!(["c", name("pG"), []]));
+    add_records(&d, &ad, &[t]);
+    edit_audit(&ad, |a| a["clusters"][0]["members"] = json!(["A.t", "B.t", "C.alias", "G.t"]));
+    assert!(matches!(acquire(&ad, &d.join("o")), MathematicalOutcome::Refused(r) if r.code == "expr-encoding-unsupported"));
+}
+
+/// Review of #1901 (P2): a ranking row shows both tiers, so revoking a
+/// lower-tier relationship revokes the row.
+#[test]
+fn revoking_a_lower_tier_relationship_revokes_the_ranking_row() {
+    let d = tmp("rank");
+    let ad = fixture(&d);
+    // C.alias not replayed: lower tier of A.t's ranking row
+    edit_audit(&ad, |a| a["clusters"][0]["verdicts"] = json!([a["clusters"][0]["verdicts"][0].clone()]));
+    let acq = d.join("acq");
+    let MathematicalOutcome::Accepted(_) = acquire(&ad, &acq) else { panic!("refused") };
+    let rank = |dir: &Path| -> Value {
+        let t = std::fs::read_to_string(dir.join("ranking.jsonl")).unwrap();
+        t.lines().map(|l| serde_json::from_str::<Value>(l).unwrap()).find(|r| r["query"] == "A.t").unwrap()
+    };
+    let MathematicalOutcome::Accepted(_) = dataset(&acq, &d.join("ds1"), None) else { panic!() };
+    let r1 = rank(&d.join("ds1"));
+    assert_eq!(r1["tiers"], json!([1, 1]));
+    assert_eq!(r1["admission_state"], "TRAINING_ELIGIBLE");
+    let id = rels(&acq).iter().find(|r| r["right"]["name"] == "C.alias").unwrap()["relationship_id"].as_str().unwrap().to_owned();
+    std::fs::write(d.join("rev.txt"), format!("{id}\n")).unwrap();
+    let MathematicalOutcome::Accepted(_) = dataset(&acq, &d.join("ds2"), Some(d.join("rev.txt"))) else { panic!() };
+    assert_eq!(rank(&d.join("ds2"))["admission_state"], "REVOKED");
+}
+
+/// Review of #1901 (P1): a cached final-environment pass is reused only while
+/// every shard its exporter loaded, or found absent, is unchanged.
+#[test]
+fn final_env_inputs_cover_private_companions_and_transitive_imports() {
+    use aleph_ir::infrastructure::export_runner::{loaded_inputs_of, loaded_inputs_unchanged};
+    let d = tmp("feinputs");
+    let up = d.join("Up.olean"); // a transitive import, not listed in --pairs
+    std::fs::write(&up, b"u1").unwrap();
+    let private = d.join("A.olean.private");
+    let art = |p: &Path, exists: bool| json!({"module": "M", "role": "r", "path": p.display().to_string(), "exists": exists,
+        "loaded": exists, "sha256": if exists { json!(sha(p)) } else { Value::Null },
+        "hash_status": if exists { "hashed" } else { "absent" }});
+    let receipt = json!({"schema": "aleph_ir.export_receipt/v2", "kind": "export_receipt",
+                         "provenance": {"artifacts": [art(&up, true), art(&private, false)]}});
+    let err = d.join("final_env.stderr");
+    std::fs::write(&err, format!("warning: noise\n{receipt}\n")).unwrap();
+    let inputs = d.join("k.inputs.json");
+    std::fs::write(&inputs, loaded_inputs_of(&err).expect("complete list")).unwrap();
+    assert!(loaded_inputs_unchanged(&inputs), "nothing changed");
+    std::fs::write(&private, b"p").unwrap();
+    assert!(!loaded_inputs_unchanged(&inputs), "a new .olean.private companion misses");
+    std::fs::remove_file(&private).unwrap();
+    std::fs::write(&up, b"u2").unwrap();
+    assert!(!loaded_inputs_unchanged(&inputs), "a changed transitive import misses");
+    std::fs::write(&up, b"u1").unwrap();
+    assert!(loaded_inputs_unchanged(&inputs));
+    // a shard listed but not hashed: the pass is not cached at all
+    let unhashed = json!({"kind": "export_receipt", "provenance": {"artifacts": [
+        {"path": up.display().to_string(), "exists": true, "hash_status": "loaded-not-hashed", "sha256": null}]}});
+    std::fs::write(&err, format!("{unhashed}\n")).unwrap();
+    assert!(loaded_inputs_of(&err).is_none());
+}

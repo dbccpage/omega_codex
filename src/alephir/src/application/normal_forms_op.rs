@@ -62,6 +62,7 @@ fn shared_stop(e: &shared_expr::SharedError, at: &str) -> EngineError {
     let code = match e {
         shared_expr::SharedError::Budget { .. } => "tree-expansion-budget",
         shared_expr::SharedError::Malformed(_) => "malformed-record",
+        shared_expr::SharedError::Deadline => "time-budget",
     };
     EngineError::new(code, format!("{at}: {}: {}", r.code, r.detail))
 }

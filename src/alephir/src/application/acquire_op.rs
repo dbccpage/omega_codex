@@ -142,7 +142,10 @@ pub fn run_acquire(a: &AcquireArgs) -> EngineResult<Value> {
     }
     let replay = audit.get("replay").cloned().unwrap_or(Value::Null);
     let binding = replay.get("binding").cloned().unwrap_or(Value::Null);
-    let bound_all = binding.get("status").and_then(Value::as_str) == Some("bound");
+    // Per pair: the audit binds a pair when the environment is clean
+    // (status "bound" or "partly-bound") and neither closure has a mismatch;
+    // a partly bound run still promotes the pairs it bound.
+    let env_bound = matches!(binding.get("status").and_then(Value::as_str), Some("bound" | "partly-bound"));
     let closure_bad: BTreeSet<String> = binding
         .get("closures")
         .and_then(Value::as_array)
@@ -209,6 +212,21 @@ pub fn run_acquire(a: &AcquireArgs) -> EngineResult<Value> {
         )));
     }
 
+    // Content addresses come from the shared node table. A tree record has no
+    // statement or proof reference, and two missing references must never
+    // read as one statement: refuse that encoding instead of labelling it.
+    let unaddressed: Vec<&String> = facts.iter().filter(|(_, f)| !f["statement_ref"].is_string()).map(|(n, _)| n).collect();
+    if !unaddressed.is_empty() {
+        return Ok(MathematicalOutcome::Refused(RefusalReason::new(
+            "expr-encoding-unsupported",
+            format!(
+                "{} cluster members have no expression reference (tree-encoded export), first {}: export with --shared-exprs",
+                unaddressed.len(),
+                unaddressed[0]
+            ),
+        )));
+    }
+
     // 2. one relationship per representative -> member edge
     let license_sha = match &a.license_file {
         Some(p) => Some(sha(p)?),
@@ -257,11 +275,15 @@ pub fn run_acquire(a: &AcquireArgs) -> EngineResult<Value> {
             .filter_map(|v| Some(((v.get("left")?.as_str()?.to_owned(), v.get("right")?.as_str()?.to_owned()), v)))
             .collect();
         let mut verified_members = vec![rep.to_owned()];
+        let mut emitted: BTreeSet<&str> = BTreeSet::new();
         for &m in members.iter().filter(|&&m| m != rep) {
+            if !emitted.insert(m) {
+                continue;
+            }
             let pair = (rep.to_owned(), m.to_owned());
             let v = verdicts.get(&pair).copied();
             let (lf, rf) = (&facts[rep], &facts[m]);
-            let bound = bound_all && !closure_bad.contains(rep) && !closure_bad.contains(m);
+            let bound = env_bound && !closure_bad.contains(rep) && !closure_bad.contains(m);
             let (vclass, promoted) = match v {
                 Some(v) => (v.get("class").and_then(Value::as_str).unwrap_or("unresolved"), v.get("promoted").and_then(Value::as_bool).unwrap_or(false)),
                 None => ("not-replayed", false),
@@ -273,6 +295,7 @@ pub fn run_acquire(a: &AcquireArgs) -> EngineResult<Value> {
             if alias {
                 rel = relation::COMPATIBILITY_ALIAS;
             } else if rel == relation::DEFINITIONALLY_EQUIVALENT_TYPE
+                && lf["statement_ref"].is_string()
                 && lf["statement_ref"] == rf["statement_ref"]
                 && lf["level_params"] == rf["level_params"]
             {
@@ -295,7 +318,10 @@ pub fn run_acquire(a: &AcquireArgs) -> EngineResult<Value> {
                 independent_agree += 1;
             }
             let id = sha256_hex(
-                format!("{RELATIONSHIP_SCHEMA}\u{0}{}\u{0}{}\u{0}{rel}\u{0}{}", lf["decl_identity"], rf["decl_identity"], env["binding_manifest_sha256"])
+                format!(
+                    "{RELATIONSHIP_SCHEMA}\u{0}{}\u{0}{}\u{0}{}\u{0}{}\u{0}{}\u{0}{}\u{0}{rel}\u{0}{}",
+                    lf["name"], lf["module"], lf["decl_identity"], rf["name"], rf["module"], rf["decl_identity"], env["binding_manifest_sha256"]
+                )
                     .as_bytes(),
             );
             let rec = json!({

@@ -153,6 +153,24 @@ original report named a missing olean), ResponsePrices and ReportCollisionCompat
 BoundaryWeights (import `Derivation.*` modules that do not exist), ReadingFClasses
 (transitively through ResponsePrices).
 
+## Review of PR 1901 (Jeremy, 2026-12-31): seven findings, all fixed
+
+| # | Finding | Fix | Regression witness |
+|---|---|---|---|
+| P1 | relationship id omitted the endpoint names | id hashes both names and modules as well as both declaration identities. On T100 the old ids collided 3 times in 1,333; now 1,333 distinct | `relationship_ids_name_both_endpoints_and_members_are_deduplicated` |
+| P1 | final-environment cache key saw only the listed `.olean` files | the pass runs with `--hash-all-loaded`; every shard listed (all three roles, present or absent, transitive imports and toolchain: 2,331 on T100) is stored with its SHA-256, and a hit re-hashes them all. A shard listed but not hashed means no caching. T100 K=0 audit: miss 82 s, hit 23 s, and creating one `.olean.private` turns a hit into a miss | `final_env_inputs_cover_private_companions_and_transitive_imports` |
+| P2 | acquire required run-wide `bound` | per-pair: environment `bound` or `partly-bound` and neither closure mismatched (the audit's own rule) | `partly_bound_audits_keep_their_promoted_pairs` |
+| P2 | two null statement references read as one exact statement | acquire refuses tree-encoded members (`expr-encoding-unsupported`); exact statement needs a real reference; an empty type key no longer joins leakage groups | `tree_encoded_members_are_refused` |
+| P2 | ranking revocation checked only the verified tier | a revoked id in either tier revokes the row | `revoking_a_lower_tier_relationship_revokes_the_ranking_row` |
+| P2 | shared exact-key hashing ignored the ingest deadline | the traversal asks the deadline every 4,096 expanded nodes; ingest stops with `max_time_ms` | `exact_key_stops_at_the_deadline` |
+| P3 | repeated non-representative member gave two edges | one edge per distinct member, first occurrence order | same test as the first row |
+
+The four acquire/dataset witnesses fail on the reviewed head 889bb4d4 and pass after
+the fix. T100 rerun after the fix: acquire gives identical counts (1,333 edges, 57
+verified, 50 families), now with unique ids; dataset gives identical task counts
+(A 57, G 50, H 6 TRAINING_ELIGIBLE) and splits. Rust: lib 149 passed, 16 integration
+targets 112 passed, each target run alone (`cargo test -j 2 --lib`, `--test <name>`).
+
 ## Mathematical acquisition (T100)
 
 `aleph-ir acquire` over the T06 audit: 1,333 representative edges (all-pairs would be

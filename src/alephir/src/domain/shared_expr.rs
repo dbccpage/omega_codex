@@ -35,6 +35,8 @@ pub const TREE_VIEW_ENCODING: &str = "shared-dag/v1:tree-view";
 pub enum SharedError {
     Malformed(String),
     Budget { what: &'static str, limit: u64 },
+    /// The caller's time budget ran out during a traversal.
+    Deadline,
 }
 
 impl SharedError {
@@ -45,6 +47,7 @@ impl SharedError {
                 "tree-expansion-budget",
                 format!("{what} over {limit}: expanding this shared expression needs more than the budget allows"),
             ),
+            SharedError::Deadline => RefusalReason::new("time-budget", "the time budget ran out while expanding a shared expression"),
         }
     }
     pub fn engine(&self) -> EngineError {
@@ -153,6 +156,18 @@ impl<'a> SharedView<'a> {
     /// `serde_json::to_string` writes the tree `Value`. Explicit stack; memory
     /// is linear in the table and the tree depth, never in the tree size.
     pub fn expand_to<W: Write>(&self, root: usize, w: &mut W, max_tree_nodes: Option<u64>) -> Result<u64, SharedError> {
+        self.expand_to_until(root, w, max_tree_nodes, &|| false)
+    }
+
+    /// `expand_to` that asks `expired` every 4,096 nodes and stops with
+    /// `SharedError::Deadline` once it answers true.
+    pub fn expand_to_until<W: Write>(
+        &self,
+        root: usize,
+        w: &mut W,
+        max_tree_nodes: Option<u64>,
+        expired: &dyn Fn() -> bool,
+    ) -> Result<u64, SharedError> {
         enum Step {
             Node(usize),
             Text(&'static str),
@@ -165,6 +180,9 @@ impl<'a> SharedView<'a> {
                 Step::Text(t) => w.write_all(t.as_bytes()).map_err(io)?,
                 Step::Node(i) => {
                     written += 1;
+                    if written & 0xFFF == 0 && expired() {
+                        return Err(SharedError::Deadline);
+                    }
                     if let Some(lim) = max_tree_nodes {
                         if written > lim {
                             return Err(SharedError::Budget { what: "expanded tree nodes", limit: lim });
@@ -292,14 +310,20 @@ impl<'a> SharedView<'a> {
     /// the table: the same key a tree record of the same declaration gets,
     /// without building the body tree.
     pub fn exact_key(&self, universe_count: i64) -> Result<String, SharedError> {
+        self.exact_key_until(universe_count, &|| false)
+    }
+
+    /// `exact_key` that stops with `SharedError::Deadline` once `expired`
+    /// answers true (asked every 4,096 expanded nodes).
+    pub fn exact_key_until(&self, universe_count: i64, expired: &dyn Fn() -> bool) -> Result<String, SharedError> {
         let io = |e: std::io::Error| bad(format!("write failed: {e}"));
         let mut h = Sha256Writer(Sha256::new(), 0);
         h.write_all(format!("[{universe_count},").as_bytes()).map_err(io)?;
-        self.expand_to(self.type_root, &mut h, None)?;
+        self.expand_to_until(self.type_root, &mut h, None, expired)?;
         h.write_all(b",").map_err(io)?;
         match self.body_root {
             Some(b) => {
-                self.expand_to(b, &mut h, None)?;
+                self.expand_to_until(b, &mut h, None, expired)?;
             }
             None => h.write_all(b"null").map_err(io)?,
         }
@@ -485,6 +509,27 @@ mod tests {
             5,
             Some(6),
         )
+    }
+
+    /// Review of #1901 (P2): the streamed exact key stops at the caller's
+    /// deadline. 20 nested self-applications are 21 table nodes and over two
+    /// million tree nodes; an expired clock stops after at most 4,096.
+    #[test]
+    fn exact_key_stops_at_the_deadline() {
+        let mut nodes = vec![json!(["c", [null, "f"], []])];
+        for i in 0..20 {
+            nodes.push(json!(["@", i, i]));
+        }
+        let r = rec(Value::Array(nodes), 20, None);
+        let v = SharedView::of(&r).unwrap();
+        let calls = std::cell::Cell::new(0u32);
+        let expired = || {
+            calls.set(calls.get() + 1);
+            true
+        };
+        assert!(matches!(v.exact_key_until(0, &expired), Err(SharedError::Deadline)));
+        assert_eq!(calls.get(), 1, "stopped at the first check");
+        assert_eq!(v.exact_key_until(0, &|| false).unwrap(), v.exact_key(0).unwrap());
     }
 
     #[test]

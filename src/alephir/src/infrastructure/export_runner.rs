@@ -526,16 +526,18 @@ pub fn query_final_env(
 ) -> Result<(std::collections::BTreeMap<String, FinalEnvFacts>, usize, bool), String> {
     // Phase 10.1F: reuse the last pass when nothing it reads has changed.
     // The key covers the exporter binary, LEAN_PATH, the flags and every
-    // (module, olean SHA-256) pair, so adding, modifying, renaming or removing
-    // a module, an upstream change and a changed environment artifact all
-    // miss. Not minimal: one changed module reruns the whole pass, because an
+    // (module, olean SHA-256) pair; a hit also re-hashes every shard the
+    // exporter loaded (or found absent) last time, so a changed
+    // `.olean.private`, a new companion shard or a changed transitive import
+    // or toolchain shard misses too. Not minimal: one changed module reruns the whole pass, because an
     // attribute set in any module can change any record of this environment.
     let key = final_env_key(exporter, lean_path, pairs)?;
     let cache_dir = scratch.join("final_env_cache");
     let cached = cache_dir.join(format!("{key}.jsonl"));
     let cached_sum = cache_dir.join(format!("{key}.sha256"));
+    let cached_inputs = cache_dir.join(format!("{key}.inputs.json"));
     if let (Ok(sum), true) = (fs::read_to_string(&cached_sum), cached.exists()) {
-        if file_sha256_hex(&cached).ok().as_deref() == Some(sum.trim()) {
+        if file_sha256_hex(&cached).ok().as_deref() == Some(sum.trim()) && loaded_inputs_unchanged(&cached_inputs) {
             let (found, records) = parse_final_env(&cached, names)?;
             return Ok((found, records, true));
         }
@@ -547,7 +549,11 @@ pub fn query_final_env(
     let mut cmd = Command::new(exporter);
     // deps_direct carries a proof's dependencies without its body (phase
     // 10.1F): no `--include-proofs`; shared tables keep definition bodies small.
-    cmd.arg("--pairs").arg("--include-internal").arg("--shared-exprs");
+    // `--hash-all-loaded`: every receipt lists every shard the environment
+    // loaded or could have loaded (`.olean`, `.olean.server`,
+    // `.olean.private`, present or absent, transitive imports and the
+    // toolchain included) with its SHA-256; a later cache hit re-checks them.
+    cmd.arg("--pairs").arg("--include-internal").arg("--shared-exprs").arg("--hash-all-loaded");
     for (m, f) in pairs {
         cmd.arg(m).arg(f);
     }
@@ -572,21 +578,85 @@ pub fn query_final_env(
         return Err(format!("final-environment export exited with {status}: {tail}"));
     }
     let (found, records) = parse_final_env(&out_path, names)?;
-    // keep the output for the next run under its key (best effort)
-    if fs::create_dir_all(&cache_dir).is_ok() {
+    // keep the output for the next run under its key (best effort), but only
+    // with a complete list of the artifacts the exporter loaded
+    let inputs = loaded_inputs_of(&err_path);
+    if let (Some(inputs), true) = (inputs, fs::create_dir_all(&cache_dir).is_ok()) {
         if let Ok(sum) = file_sha256_hex(&out_path) {
             if let Ok(entries) = fs::read_dir(&cache_dir) {
                 for e in entries.flatten() {
                     let _ = fs::remove_file(e.path());
                 }
             }
-            if fs::rename(&out_path, &cached).is_ok() {
+            if fs::write(&cached_inputs, inputs).is_ok() && fs::rename(&out_path, &cached).is_ok() {
                 let _ = fs::write(&cached_sum, sum);
             }
         }
     }
     let _ = fs::remove_file(&out_path);
     Ok((found, records, false))
+}
+
+/// One loaded (or loadable) shard as the exporter's provenance lists it.
+#[derive(Clone, Debug, PartialEq, Eq, PartialOrd, Ord, serde::Serialize, serde::Deserialize)]
+pub struct LoadedInput {
+    pub path: String,
+    /// `None`: the shard did not exist when the exporter ran.
+    pub sha256: Option<String>,
+}
+
+/// Every shard the final-environment exporter's receipts list (stderr),
+/// as canonical JSON. `None` when a receipt is malformed, a listed shard was
+/// not hashed, or nothing is listed: the output is then not cached.
+pub fn loaded_inputs_of(stderr_path: &Path) -> Option<String> {
+    use std::io::BufRead;
+    let f = fs::File::open(stderr_path).ok()?;
+    let mut all: std::collections::BTreeMap<String, Option<String>> = std::collections::BTreeMap::new();
+    let mut receipts = 0usize;
+    for line in std::io::BufReader::new(f).lines() {
+        let line = line.ok()?;
+        let t = line.trim();
+        if !t.starts_with('{') || !t.contains("\"export_receipt\"") {
+            continue;
+        }
+        let v = parse_json_bounded(t, MAX_JSON_DEPTH).ok()?;
+        if v.get("kind").and_then(serde_json::Value::as_str) != Some("export_receipt") {
+            continue;
+        }
+        receipts += 1;
+        let arts = v.pointer("/provenance/artifacts")?.as_array()?;
+        for a in arts {
+            let path = a.get("path")?.as_str()?.to_owned();
+            let exists = a.get("exists")?.as_bool()?;
+            let sha = match (exists, a.get("hash_status").and_then(serde_json::Value::as_str)) {
+                (false, _) => None,
+                (true, Some("hashed")) => Some(a.get("sha256")?.as_str()?.to_owned()),
+                _ => return None,
+            };
+            if let Some(prev) = all.insert(path, sha.clone()) {
+                if prev != sha {
+                    return None;
+                }
+            }
+        }
+    }
+    if receipts == 0 || all.is_empty() {
+        return None;
+    }
+    let list: Vec<LoadedInput> = all.into_iter().map(|(path, sha256)| LoadedInput { path, sha256 }).collect();
+    serde_json::to_string(&list).ok()
+}
+
+/// Whether every shard recorded for a cached pass is as it was: same
+/// SHA-256, or still absent. Anything unreadable is a change.
+pub fn loaded_inputs_unchanged(inputs_path: &Path) -> bool {
+    let Ok(text) = fs::read_to_string(inputs_path) else { return false };
+    let Ok(list) = serde_json::from_str::<Vec<LoadedInput>>(&text) else { return false };
+    !list.is_empty()
+        && list.iter().all(|i| match &i.sha256 {
+            None => !Path::new(&i.path).exists(),
+            Some(want) => file_sha256_hex(Path::new(&i.path)).ok().as_deref() == Some(want.as_str()),
+        })
 }
 
 /// SHA-256 of a file, streamed.
@@ -602,7 +672,7 @@ fn file_sha256_hex(p: &Path) -> Result<String, String> {
 pub fn final_env_key(exporter: &Path, lean_path: &str, pairs: &[(String, PathBuf)]) -> Result<String, String> {
     use sha2::{Digest, Sha256};
     let mut h = Sha256::new();
-    h.update(b"final-env-key/v1\0--pairs --include-internal --shared-exprs\0");
+    h.update(b"final-env-key/v2\0--pairs --include-internal --shared-exprs --hash-all-loaded\0");
     h.update(file_sha256_hex(exporter)?.as_bytes());
     h.update(b"\0");
     h.update(lean_path.as_bytes());

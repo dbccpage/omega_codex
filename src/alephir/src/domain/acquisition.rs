@@ -134,7 +134,8 @@ pub fn leakage_groups(items: &[LeakKeys<'_>]) -> BTreeMap<String, String> {
     let mut first: BTreeMap<String, &str> = BTreeMap::new();
     for it in items {
         g.add(it.name);
-        let mut keys = vec![format!("t:{}", it.type_sha256)];
+        // an absent statement reference is no key: it must not join records
+        let mut keys = if it.type_sha256.is_empty() { Vec::new() } else { vec![format!("t:{}", it.type_sha256)] };
         if let Some(f) = it.family {
             keys.push(format!("f:{f}"));
         }

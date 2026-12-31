@@ -321,7 +321,12 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
         }
         let ev: Vec<&Value> = ver.iter().chain(unv.iter()).map(|r| &r["relationship_id"]).collect();
         let used: Vec<&Value> = ver.iter().map(|r| **r).collect();
-        let (st, failed, _) = admit_rec(&used, &[rep], true);
+        let (mut st, mut failed, _) = admit_rec(&used, &[rep], true);
+        // the row shows both tiers, so a revocation in either tier revokes it
+        if unv.iter().any(|r| r["relationship_id"].as_str().is_some_and(|id| revoked.contains(id))) {
+            st = state::REVOKED.to_owned();
+            failed = vec!["revoked".to_owned()];
+        }
         ranking.push(json!({"view": "ranking", "record_id": crate::domain::accounting::sha256_hex(format!("R\u{0}{rep}").as_bytes()),
             "split": split(rep), "admission_state": st, "failed_checks": failed, "query": rep,
             "ranked": ver.iter().map(|r| &r["right"]["name"]).chain(unv.iter().map(|r| &r["right"]["name"])).collect::<Vec<_>>(),

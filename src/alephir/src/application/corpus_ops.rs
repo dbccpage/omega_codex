@@ -493,7 +493,17 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         };
 
         let ek = match &shared {
-            Some(v) => v.exact_key(universe_count).map_err(|e| e.engine())?,
+            Some(v) => {
+                let limit = cfg.budget.max_time_ms;
+                let expired = || limit.is_some_and(|l| started.elapsed().as_millis() as u64 >= l);
+                match v.exact_key_until(universe_count, &expired) {
+                    Ok(k) => k,
+                    Err(crate::domain::shared_expr::SharedError::Deadline) => {
+                        budget_stop!("max_time_ms", limit.unwrap_or(0), total_expr_visits, input_bytes_read);
+                    }
+                    Err(e) => return Err(e.engine()),
+                }
+            }
             None => exact_key(universe_count, type_tree, body_tree)?,
         };
         let tk = type_key(universe_count, type_tree)?;
