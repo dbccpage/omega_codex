@@ -4,11 +4,12 @@ title: "CODA Level 00: Witnessed Difference & Primitive Distinction"
 kind: mathematical-reference
 level: 0
 status: active
-maturity: production
+maturity: research
 claim_status: verified
 authority_effect: "None"
 source_paths:
-  - atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper.md
+  - atlas/ANA-100-CODA/paper.md
+  - atlas/ANA-100-CODA/paper_claim_ledger.md
 ---
 
 # CODA Level 00: Witnessed Difference & Primitive Distinction
@@ -18,13 +19,17 @@ source_paths:
 **CODA Reference:** §2.1 (Witnessed Difference)  
 **Claim ID:** CODA-01
 
+**What is proved here:** CODA-01 has a Lean proof. The remarks on symmetry and quotients (section 2, items 2 and 4) are prose, and section 3 gives reading links, not proofs.
+
 ---
 
 ## 1. Schematic & Conceptual Architecture
 
 ![Level 00: Witnessed Difference & Primitive Distinction](../../ANA-100-CODA/images/coda_00_witnessed_difference.svg)
 
-CODA begins with the weakest possible starting point: a **witnessed irreflexive relation**. Before any notion of measurement, algebra, repair, cost, or authority, the system admits a single exhibited distinction between two elements of a carrier.
+The diagram is a schematic. It is not evidence for any claim on this page.
+
+CODA begins with a **witnessed irreflexive relation**: a carrier, a relation that no element bears to itself, and one exhibited related pair. No measurement, algebra, repair, cost or authority is part of this signature.
 
 ---
 
@@ -39,8 +44,8 @@ CODA begins with the weakest possible starting point: a **witnessed irreflexive 
 
 3. **CODA-01 (Inhabited Distinction):**
    - **Theorem:** The supplied elements satisfy $a \neq b$.
-   - **Proof:** Substituting $a = b$ into $D(a,b)$ gives $D(a,a)$, contradicting irreflexivity. The witness also rules out an empty carrier.
-   - **Evidential Grade:** Lean 4 mechanized (`Foundations.lean`).
+   - **Proof:** Substituting $a = b$ into $D(a,b)$ gives $D(a,a)$, contradicting irreflexivity. The witness $a$ also shows that the carrier is not empty.
+   - **Status:** Lean theorem [`witnessed_distinct`](../lean4/LevelClaims.lean#L27); detector form [`detector_pair_distinct`](../lean4/LevelClaims.lean#L33). No axioms. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 4. **Detector Alternate Path:**
    - A detector $\delta : X \times X \to V$ with $\delta(x,x) = 0_V$ and $\delta(a,b) \neq 0_V$ defines a derived irreflexive relation $D_\delta(x,y) :\Leftrightarrow \delta(x,y) \neq 0_V$.
@@ -50,17 +55,19 @@ CODA begins with the weakest possible starting point: a **witnessed irreflexive 
 
 ## 3. Connection to Genesis & S(n)
 
-- Genesis Level 00 (Presentation Void) corresponds to the state before any distinction is admitted — $V_0 = \emptyset$.
-- Genesis Level 02 (Primitive Difference & Separation) corresponds directly to CODA-01: the irreflexivity law $\neg D(x,x)$.
-- $S(0)$ initializes at the void carrier with survivor count $s_0 = 0$.
+These are reading links. No map between CODA and either system is proved here.
+
+- [Genesis Level 00](../../ANA-000-ALEPH/levels/gen/00_presentation_void.md) is titled "Opaque supply": supplying a token leaves the regime unchanged. That page states no identity with an S(n) stage.
+- [Genesis Level 02](../../ANA-000-ALEPH/levels/gen/02_primitive_difference_separation.md) reports the same elementary argument, $a \neq b$ from a witness and irreflexivity, with its own sources.
+- The [S(n) level table](../../../omega_engine_operads/skills/governance-pfp/references/sn_mssn_level_decomposition_and_epochs.md) lists $V_0 = \emptyset$ for its Level 00. CODA-01 starts from a carrier that already has two elements.
 
 ---
 
 ## 4. What This Level Supports
 
 - An exhibited pair $(a, b)$ with $a \neq b$ in the carrier.
-- The carrier is non-empty (at least 2 elements).
-- No structure beyond irreflexive relation and witness.
+- The carrier therefore has at least two distinct elements.
+- Nothing about the relation beyond irreflexivity and the one witness.
 
 ## 5. What This Level Does Not Support
 
@@ -70,7 +77,7 @@ CODA begins with the weakest possible starting point: a **witnessed irreflexive 
 
 ## 6. Narrowest Defensible Claim
 
-An irreflexive witnessed relation on a carrier entails $a \neq b$ and a non-empty carrier.
+If a relation on a carrier is irreflexive and $D(a,b)$ is supplied, then $a \neq b$.
 
 ## 7. Next Test Needed
 

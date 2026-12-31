@@ -2,6 +2,27 @@
 
 **AuthorityEffect:** None.
 
+## 1.13 (2026-12-31)
+
+**Proved.** ANM-154 to ANM-157: the pairs of files that audit 001 matched by reading are now joined by proofs.
+ANM-158: reaching a final word is undecidable for one fixed rule set, on words over a finite set of marks closed under it.
+[LevelClaims.lean](lean4/LevelClaims.lean) and [LevelClaimsMathlib.lean](lean4/LevelClaimsMathlib.lean) prove
+CODA-01 to 11 and the induction under CODA-24, as stated in the [level notes](levels).
+
+**Corrected.** The ten level notes, never audited before. Errors and their replacements are listed in
+[audit 002](docs/audit_002.md). The header of `Acquisition.lean` claimed a termination proof for `execCegarHS`;
+the proof is for `acquire`. A second reading of every ledger row found sentences that audit 001 had passed
+and that said more than, or something other than, their theorems. They are listed in audit 002.
+
+**Repaired.** Aleph's default build target. The six fragments say at their top that they do not compile.
+The core package on main did not build, because an import of `SettledDemands` was lost in a merge; it is back.
+
+**Not changed.** ANM-112, 115 and 116 stay open. This version answers no target.
+
+**Merged with 1.11 and 1.12.** Both changed the same files on main first. The import of `SettledDemands`
+that this version restored was restored there too, and ANM-126 to ANM-153 keep their numbers. Section N follows
+section M in the ledger. The new rows of 1.11 and 1.12 were not part of the second reading.
+
 ## 1.12 (2026-12-31)
 
 **Proved.** Six files from [PR 1928](https://github.com/dbccpage/omega_codex/pull/1928) answer targets 029, 030, 031,

@@ -1,6 +1,6 @@
 name = "AnomalonMathlib"
 version = "0.1.0"
-defaultTargets = ["AnomalonMathlib"]
+defaultTargets = ["AnomalonMathlib", "AlephRewriting"]
 
 [[require]]
 name = "mathlib"
@@ -22,17 +22,28 @@ roots = [
   "ConstructiveRepairSynthesis",
   "ContextualResiduaQuotientl",
   "Core",
+  "CoreCegarBridge",
   "CoreFinsetBridge",
+  "CoreGamesBridge",
+  "CoreGlobalizationBridge",
+  "CoreRealizationBridge",
+  "CoreRepairCutsBridge",
+  "DirectedAdversarialRepair",
   "DirectedQuantitativeDuality",
   "FiniteGenerativeExtension",
+  "GeneralGlobalization",
+  "GeneralRepairAndGames",
+  "InfiniteFixedPoints",
   "InfiniteGlobalization",
   "InvariantLanguageCompleteness",
+  "LevelClaimsMathlib",
   "LocalRepairComposition",
   "MinimumAlignmentInformation",
   "MissingEquation",
   "MonotoneAcquisition",
   "NonmonotoneAcquisition",
   "ObstructionHypergraphRealization",
+  "ObstructionRealization",
   "OptimalCounterexampleAcquisition",
   "PredictiveRepresentationDiscovery",
   "ProtectedRepairCuts",
@@ -40,6 +51,13 @@ roots = [
   "QuotientObstruction",
   "RobustObstructionTheory",
   "SharpCHSHSeparation",
+  "TreewidthGluing",
   "TwoSidedRepairCertificates",
   "WitnessRelativeClosure",
 ]
+
+# Aleph's rewriting files need Mathlib, and fm/lean does not require it. ANM-158 rests on them.
+[[lean_lib]]
+name = "AlephRewriting"
+srcDir = "../../../../fm/lean/Aleph/SciencesTFQMPaper"
+roots = ["GenesisComputation", "GenesisCompTM", "GenesisCompUniv", "StartWordComputable"]

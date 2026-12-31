@@ -126,13 +126,13 @@ def test_defect_2_sealed_records_immutability():
 
     # 3. LearningCandidate changes list detachment
     fc = FileChange(
-        path="omega_engine/moscow/operads/rules/test.py",
+        path="omega_engine_operads/rules/test.py",
         content="new content",
     )
     changes_list = [fc]
     cand = LearningCandidate(
         kind="RULE",
-        artifact_id="omega_engine/moscow/operads/rules/test.py",
+        artifact_id="omega_engine_operads/rules/test.py",
         lesson="test lesson",
         rationale="test rationale",
         changes=changes_list,
@@ -145,7 +145,7 @@ def test_defect_2_sealed_records_immutability():
 
     # Mutating caller list does not alter cand.candidate_id or cand.changes
     fc2 = FileChange(
-        path="omega_engine/moscow/operads/rules/test2.py",
+        path="omega_engine_operads/rules/test2.py",
         content="new content 2",
     )
     changes_list.append(fc2)

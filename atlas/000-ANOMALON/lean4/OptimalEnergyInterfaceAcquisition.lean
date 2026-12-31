@@ -1,3 +1,7 @@
+/-
+FRAGMENT. This file does not compile: the definitions it depends on are lost.
+Nothing cites it, and no statement in it counts as proved.
+-/
           intro i hi
           exact List.mem_toFinset.mpr (List.mem_dedup.mpr (List.mem_toFinset.mp (hSM' hi)))
         have hcert_mem : sp.1 ∈ Ω := by
