@@ -3,8 +3,7 @@ name = "tfqm_tensor_quantum_modules"
 version = "0.1.0"
 edition = "2021"
 publish = false
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 path = "lib.rs"
 test = false

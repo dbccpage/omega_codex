@@ -1,6 +1,6 @@
 # NOTICE — ANA-054 operads Rust layer (staged)
 
-License: **PolyForm-Noncommercial-1.0.0** (see `Cargo.toml` `license` field).
+License: **Apache-2.0** (see `Cargo.toml` `license` field).
 All code in this crate was carried from sources in `dbccpage/omega_codex` at
 commit `9b3d51bf65e3898bcbc21edf6162d2fdccd7a4d6` that are governed by that
 license (the `omega_moscow_operads` crate declares it in its own `Cargo.toml`;

@@ -7,8 +7,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Layer 6: admissibility evaluation and ActionLicense minting for the engine execution waist"
 authors = ["Engine contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 # Unit tests and binaries compile cleanly against workspace crates.
 [lib]
 path = "lib.rs"

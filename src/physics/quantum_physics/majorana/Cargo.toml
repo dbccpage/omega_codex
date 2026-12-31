@@ -6,7 +6,7 @@ name = "engine_majorana"
 version = "0.1.0"
 edition = "2021"
 description = "Majorana GF(2) parity schedule diagnostics + lattice play complexes (AuthorityEffect None; not GTLA terminalizer)"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 authors = ["Engine contributors"]
 
 [dependencies]

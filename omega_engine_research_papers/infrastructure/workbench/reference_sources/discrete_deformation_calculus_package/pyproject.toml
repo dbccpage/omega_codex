@@ -8,7 +8,7 @@ version = "1.0.3"
 description = "Discrete Deformation Calculus: a finite trace calculus for obstruction handling"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "PolyForm-Noncommercial-1.0.0" }
+license = { text = "Apache-2.0" }
 authors = [{ name = "Jeremy H. Carroll" }]
 keywords = [
     "discrete-deformation-calculus",

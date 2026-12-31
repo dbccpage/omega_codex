@@ -5,7 +5,7 @@ name = "omega_engine_v0_runtime"
 version = "0.1.0"
 edition = "2021"
 publish = false
-license = "MIT OR Apache-2.0"
+license = "Apache-2.0"
 description = "Thin live adapter, .env secret boundary, multi-provider OpenRouter/NVIDIA/Google client, and CLI for zero-dependency Omega Engine v0"
 
 [dependencies]

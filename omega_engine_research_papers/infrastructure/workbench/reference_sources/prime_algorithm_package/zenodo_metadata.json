@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "language": "eng",
   "access_right": "open",
-  "license": "cc-by-4.0",
+  "license": "apache-2.0",
   "creators": [
     {
       "name": "Carroll, Jeremy H."
@@ -29,5 +29,5 @@
     "Lean 4",
     "reproducible research"
   ],
-  "notes": "DOI: PENDING (first deposit of this paper key). Paper, figures and documentation: CC BY 4.0. Python, Lean 4 and release tooling: PolyForm Noncommercial 1.0.0 (see LICENSE-CODE). Run verify_deposit.py to check the pinned file set, the test suite and the claim maps; add --lean to rebuild the Lean package and its axiom census, and --full for notebooks, PDF and archive."
+  "notes": "DOI: PENDING (first deposit of this paper key). Paper, figures and documentation: CC BY 4.0. Python, Lean 4 and release tooling: Apache License 2.0 (see LICENSE-CODE). Run verify_deposit.py to check the pinned file set, the test suite and the claim maps; add --lean to rebuild the Lean package and its axiom census, and --full for notebooks, PDF and archive."
 }

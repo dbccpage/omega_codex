@@ -6,8 +6,7 @@ name = "engine_number_theory"
 version = "0.1.0"
 edition = "2021"
 description = "Foundational exact number theory: rationals, polynomials, quadratic and cyclotomic fields, real-embedding signs, finite fields, GF(2) linear algebra, character sums (AuthorityEffect None)"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 path = "lib.rs"
 doctest = false

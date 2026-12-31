@@ -7,8 +7,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Traces, witnesses, and replay ledger for the omega_engine workspace"
 authors = ["Engine contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 # Unit tests compile and run cleanly inside the workspace.
 [lib]
 path = "lib.rs"

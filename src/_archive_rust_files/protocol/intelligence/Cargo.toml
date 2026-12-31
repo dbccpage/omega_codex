@@ -1,7 +1,7 @@
 [package]
 name = "omega_intelligence"
 version = "0.1.0"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 edition = "2021"
 description = "Native custody, transfer, certification, and retention policy for intelligence artifacts"
 

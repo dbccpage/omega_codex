@@ -7,7 +7,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Law/contract traits and generated bindings for the omega_engine workspace"
 authors = ["Engine contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 # Build-time contract gate: validates the v1 corpus firewall/identity before compiling.
 build = "build.rs"
 

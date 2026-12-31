@@ -7,7 +7,7 @@ date-released: "2026-09-26"
 authors:
   - family-names: "Carroll"
     given-names: "Jeremy H."
-license: "PolyForm-Noncommercial-1.0.0"
+license: "Apache-2.0"
 repository-code: "https://github.com/dbccpage/the_symbol_game"
 keywords:
   - algorithm prime triad
