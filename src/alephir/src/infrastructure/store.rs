@@ -26,6 +26,15 @@ use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::path::Path;
 
 /// SQLite `user_version` of the corpus store (moved from `domain::ir_keys`).
+
+/// The type tree of a stored record of either encoding (phase 10.1B). A
+/// shared type too large to expand reads as absent, the same as a record
+/// without a type: these readers skip such rows, as before.
+fn stored_type_tree(rec: &Value) -> Option<Value> {
+    let obj = rec.as_object()?;
+    crate::domain::shared_expr::type_tree_of(obj, crate::domain::shared_expr::DEFAULT_TREE_NODES).ok().flatten()
+}
+
 pub const SCHEMA_VERSION: i32 = 5;
 
 /// One active declaration row with its parsed export record.
@@ -1035,7 +1044,8 @@ impl CorpusStore {
                 if needs_sig || expected.as_ref().is_some_and(|deps| deps != &actual) {
                     declarations_scanned += 1;
                 }
-                if let Some(type_tree) = row.get("type_tree").filter(|_| needs_sig) {
+                let type_tree = if needs_sig { stored_type_tree(&row) } else { None };
+                if let Some(type_tree) = type_tree.as_ref() {
                     let sig = compute_sig(type_tree)?;
                     ins_sig.reset()?;
                     ins_sig.bind_i64(1, decl_id)?;
@@ -1120,7 +1130,7 @@ impl CorpusStore {
         let decls = rows.into_iter().filter_map(
             |(decl_id, kind, universe_count, skeleton_key, rec_json)| {
                 let rec = parse_json_bounded(&rec_json, MAX_JSON_DEPTH).ok()?;
-                let type_tree = rec.get("type_tree").cloned()?;
+                let type_tree = stored_type_tree(&rec)?;
                 Some(ConditionInput {
                     decl_id,
                     kind,
@@ -2259,7 +2269,7 @@ impl ConditionRepository for SqlConditionRepository<'_> {
         let Ok(rec) = parse_json_bounded(&st.col_text(1), MAX_JSON_DEPTH) else {
             return Ok(None);
         };
-        Ok(rec.get("type_tree").cloned().map(|type_tree| NormalMatch {
+        Ok(stored_type_tree(&rec).map(|type_tree| NormalMatch {
             decl_id: other_id,
             type_tree,
             universe_count: other_uc,

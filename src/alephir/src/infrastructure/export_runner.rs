@@ -150,6 +150,7 @@ pub struct ExportSettings {
     pub exporter: PathBuf,
     pub lean_path: String,
     pub include_proofs: bool,
+    pub shared_exprs: bool,
     pub max_decls: Option<usize>,
     pub timeout: Duration,
 }
@@ -284,6 +285,9 @@ fn run_inner(
     cmd.arg("--pairs");
     if cfg.include_proofs {
         cmd.arg("--include-proofs");
+    }
+    if cfg.shared_exprs {
+        cmd.arg("--shared-exprs");
     }
     if let Some(m) = cfg.max_decls {
         cmd.args(["--max", &m.to_string()]);
@@ -526,7 +530,9 @@ pub fn query_final_env(
     let out = fs::File::create(&out_path).map_err(|e| format!("{}: {e}", out_path.display()))?;
     let err = fs::File::create(&err_path).map_err(|e| format!("{}: {e}", err_path.display()))?;
     let mut cmd = Command::new(exporter);
-    cmd.arg("--pairs").arg("--include-internal").arg("--include-proofs");
+    // deps_direct carries a proof's dependencies without its body (phase
+    // 10.1F): no `--include-proofs`; shared tables keep definition bodies small.
+    cmd.arg("--pairs").arg("--include-internal").arg("--shared-exprs");
     for (m, f) in pairs {
         cmd.arg(m).arg(f);
     }

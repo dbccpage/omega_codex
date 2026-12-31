@@ -1666,6 +1666,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
     let mut exporter: Option<PathBuf> = None;
     let mut jobs: usize = std::thread::available_parallelism().map_or(1, |n| n.get());
     let mut include_proofs = false;
+    let mut shared_exprs = false;
     let mut max_decls: Option<usize> = None;
     let mut timeout_s: u64 = 600;
     let mut path_prefix: Option<String> = None;
@@ -1684,6 +1685,11 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
             }
             "--include-proofs" => {
                 include_proofs = true;
+                i += 1;
+                continue;
+            }
+            "--shared-exprs" => {
+                shared_exprs = true;
                 i += 1;
                 continue;
             }
@@ -1728,7 +1734,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
     else {
         return emit_error(
             "usage",
-            "usage: aleph-ir export-pool --sync-db <sync.sqlite> --olean-root <dir> --out <dir> --exporter <aleph-export-ir> [--jobs N] [--include-proofs] [--max N] [--timeout-s S] [--prefix PATH] [--limit N] [--retry-failed] [--toolchain-libdir DIR] [--verify-artifacts]",
+            "usage: aleph-ir export-pool --sync-db <sync.sqlite> --olean-root <dir> --out <dir> --exporter <aleph-export-ir> [--jobs N] [--include-proofs] [--shared-exprs] [--max N] [--timeout-s S] [--prefix PATH] [--limit N] [--retry-failed] [--toolchain-libdir DIR] [--verify-artifacts]",
         );
     };
     emit_result(run_export_pool(&ExportPoolConfig {
@@ -1739,6 +1745,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
         toolchain_libdir,
         jobs,
         include_proofs,
+        shared_exprs,
         max_decls,
         timeout_s,
         path_prefix,
@@ -2104,6 +2111,26 @@ fn main() -> ExitCode {
     code
 }
 
+fn run_shared_correspondence(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir shared-correspondence --shared <shared.jsonl> --tree <tree.jsonl> [--parse-limit BYTES]";
+    let (mut shared, mut tree, mut limit) = (None, None, 32usize << 20);
+    let mut i = 0;
+    while i < args.len() {
+        match (args[i].as_str(), args.get(i + 1)) {
+            ("--shared", Some(v)) => shared = Some(std::path::PathBuf::from(v)),
+            ("--tree", Some(v)) => tree = Some(std::path::PathBuf::from(v)),
+            ("--parse-limit", v) => match parse_usize_flag("--parse-limit", v) {
+                Ok(n) => limit = n,
+                Err(code) => return code,
+            },
+            _ => return emit_error("usage", usage),
+        }
+        i += 2;
+    }
+    let (Some(shared), Some(tree)) = (shared, tree) else { return emit_error("usage", usage) };
+    emit_result(aleph_ir::application::shared_check_op::run_correspondence(&shared, &tree, limit))
+}
+
 fn dispatch(args: &[String]) -> ExitCode {
     match args.first().map(String::as_str) {
         Some("dag-stats") => run_dag_stats(&args[1..]),
@@ -2127,9 +2154,10 @@ fn dispatch(args: &[String]) -> ExitCode {
         Some("audit") => run_audit_cmd(&args[1..]),
         Some("mine-schemas") => run_mine_schemas(&args[1..]),
         Some("archive-statements") => run_archive_statements(&args[1..]),
+        Some("shared-correspondence") => run_shared_correspondence(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas|archive-statements|shared-correspondence> [args...]",
         ),
     }
 }

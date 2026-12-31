@@ -79,6 +79,8 @@ pub struct ExportPoolConfig {
     pub toolchain_libdir: Option<PathBuf>,
     pub jobs: usize,
     pub include_proofs: bool,
+    /// `--shared-exprs` (phase 10.1B): records carry a shared node table.
+    pub shared_exprs: bool,
     pub max_decls: Option<usize>,
     pub timeout_s: u64,
     pub path_prefix: Option<String>,
@@ -695,11 +697,14 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
     let artifact_root = fs::canonicalize(&cfg.olean_root)
         .map_err(|e| EngineError::new("io-error", format!("{}: {e}", cfg.olean_root.display())))?;
     let toolchain = resolve_toolchain(cfg)?;
+    // The shared encoding is part of the settings only when asked for, so an
+    // existing tree pool keeps its settings string (and its reuse).
     let settings = format!(
-        "include_proofs={};max={}",
+        "include_proofs={};max={}{}",
         cfg.include_proofs,
         cfg.max_decls
-            .map_or("default".to_owned(), |m| m.to_string())
+            .map_or("default".to_owned(), |m| m.to_string()),
+        if cfg.shared_exprs { ";expr_encoding=shared-dag/v1" } else { "" }
     );
     let timeout_s = cfg.timeout_s.max(1);
     let mut report = ExportPoolReport {
@@ -998,6 +1003,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         exporter: cfg.exporter.clone(),
         lean_path: artifact_root.to_string_lossy().into_owned(),
         include_proofs: cfg.include_proofs,
+        shared_exprs: cfg.shared_exprs,
         max_decls: cfg.max_decls,
         timeout: Duration::from_secs(timeout_s),
     };

@@ -119,6 +119,7 @@ pub struct ClusterOut {
     pub members: Vec<String>,
     pub distinct_type_keys: usize,
     pub distinct_modules: usize,
+    pub class: String,
     /// `replay-verified` (every other member promoted), `partly-verified`,
     /// or `syntactic-lead` (nothing promoted or not replayed).
     pub status: String,
@@ -491,6 +492,9 @@ fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
         toolchain_libdir: p.toolchain_libdir.clone(),
         jobs: p.jobs,
         include_proofs: true,
+        // Phase 10.1B: proofs travel as shared tables (the T100 proof of
+        // 245 MB as a tree is 90 KB here); audit reads statements only.
+        shared_exprs: true,
         max_decls: None,
         timeout_s: p.timeout_s,
         path_prefix: p.prefix.clone(),
@@ -709,7 +713,11 @@ fn bind_replay(
     }
     let lp: Vec<String> = lean_path.iter().map(|p| p.display().to_string()).collect();
     let lp = lp.join(":");
-    let flags = ["--include-proofs", "--include-internal", "--hash-all-loaded"];
+    // Phase 10.1C: the binding compares decl identities, which never include a
+    // theorem's proof, so it exports statements and non-theorem values only,
+    // as shared tables. (Before: every loaded module with every proof as a
+    // tree, 861 MB on T100, all held in memory.)
+    let flags = ["--include-internal", "--shared-exprs", "--hash-all-loaded"];
     let timeout = Duration::from_secs(v.timeout_s);
     let first = match export_records(exporter, &lp, &flags, &pairs, scratch, "binding_candidates", timeout) {
         Ok(s) => s,
@@ -1269,6 +1277,7 @@ fn cluster_view(c: &DupCluster, verdicts: &[ReplayVerdict]) -> ClusterOut {
         "syntactic-lead"
     };
     ClusterOut {
+        class: c.class.clone(),
         key: c.key.clone(),
         representative: c.representative.clone(),
         members: c.members.clone(),

@@ -16,6 +16,7 @@ use crate::domain::ir_keys::type_key;
 use crate::domain::normalize::{
     l2a_normalize, l2b_key, ClassEvidence, L2A_VERSION, L2B_CONFIDENCE, L2B_VERSION,
 };
+use crate::domain::shared_expr;
 use crate::infrastructure::jsonl::{parse_json_bounded, read_bounded_line, LineRead, MAX_JSON_DEPTH};
 use crate::infrastructure::store::{CorpusStore, RefusalOrError};
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome};
@@ -47,11 +48,22 @@ enum Stop {
 
 impl From<EngineError> for Stop {
     fn from(e: EngineError) -> Self {
-        if e.code == crate::infrastructure::memory_cap::REFUSAL_CODE {
+        if e.code == crate::infrastructure::memory_cap::REFUSAL_CODE || e.code == "tree-expansion-budget" {
             return Stop::Refused(crate::outcome::RefusalReason::new(e.code, e.detail));
         }
         Stop::Err(e)
     }
+}
+
+/// A shared record too large to view as trees is a refusal of the run (typed,
+/// never a silent skip); a malformed table is a malformed record.
+fn shared_stop(e: &shared_expr::SharedError, at: &str) -> EngineError {
+    let r = e.refusal();
+    let code = match e {
+        shared_expr::SharedError::Budget { .. } => "tree-expansion-budget",
+        shared_expr::SharedError::Malformed(_) => "malformed-record",
+    };
+    EngineError::new(code, format!("{at}: {}: {}", r.code, r.detail))
 }
 
 type Pass<'a> = &'a mut dyn FnMut(SourceRecord) -> Result<(), EngineError>;
@@ -86,7 +98,8 @@ fn visit(source: &CorpusSource, passes: &mut [Pass<'_>]) -> Result<(), Stop> {
                         name: r.name,
                         kind: r.kind,
                         universe_count,
-                        record: r.record,
+                        record: shared_expr::as_tree_record(r.record, shared_expr::DEFAULT_TREE_NODES)
+                            .map_err(|e| shared_stop(&e, &format!("declaration {}", r.decl_id)))?,
                     })
                 })?;
             }
@@ -141,6 +154,9 @@ fn visit(source: &CorpusSource, passes: &mut [Pass<'_>]) -> Result<(), Stop> {
                             format!("{}:{line_no}: {}", file.display(), e.detail),
                         )
                     })?;
+                    // shared-dag/v1 (phase 10.1B): statement trees, proofs stay shared.
+                    let record = shared_expr::as_tree_record(record, shared_expr::DEFAULT_TREE_NODES)
+                        .map_err(|e| shared_stop(&e, &format!("{}:{line_no}", file.display())))?;
                     let name = record.get("name").and_then(Value::as_str).ok_or_else(|| {
                         EngineError::new("malformed-record", format!("{}:{line_no}: no name", file.display()))
                     })?;

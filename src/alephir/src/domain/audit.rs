@@ -120,6 +120,10 @@ pub struct AuditDecl {
     /// Build identity of the record ([`decl_identity`]); `None` when the
     /// record lacks a part it needs.
     pub identity: Option<String>,
+    /// The type is a bare universe (`Sort u`, `Type`, `Prop`): a cluster of
+    /// such declarations is structurally legitimate but says nothing about
+    /// their mathematics (phase 10.1C).
+    pub type_is_sort: bool,
 }
 
 impl AuditDecl {
@@ -153,6 +157,12 @@ impl AuditDecl {
             deps,
             attrs: AttrFacts::from_record(record),
             identity: decl_identity(record),
+            type_is_sort: record
+                .get("type_tree")
+                .and_then(Value::as_array)
+                .and_then(|a| a.first())
+                .and_then(Value::as_str)
+                == Some("sort"),
         }
     }
 }
@@ -239,6 +249,78 @@ pub struct DupCluster {
     /// Kept member: standard-only axioms first, then elaboration
     /// attributes, then most reverse dependents, then name.
     pub representative: String,
+    /// What equal statement keys mean for this cluster (phase 10.1C), see
+    /// [`ClusterClass`]; clusters are ranked by it before size.
+    #[serde(default)]
+    pub class: String,
+}
+
+/// Cluster classes in ranking order (phase 10.1C). Only theorem clusters say
+/// "the same proposition is stated twice"; equal types of definitions do not
+/// say the definitions behave alike (their values were not compared).
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub enum ClusterClass {
+    /// Every member a user-named theorem, in two or more modules.
+    CrossModuleTheorem,
+    /// Every member a user-named theorem, all in one module.
+    SameModuleTheorem,
+    /// Some member is a definition (or opaque): equal types only.
+    DefinitionType,
+    /// Some member is an auxiliary or generated name.
+    GeneratedAuxiliary,
+    /// The common type is a bare universe.
+    TrivialType,
+}
+
+impl ClusterClass {
+    pub fn as_str(self) -> &'static str {
+        match self {
+            ClusterClass::CrossModuleTheorem => "cross-module-theorem",
+            ClusterClass::SameModuleTheorem => "same-module-theorem",
+            ClusterClass::DefinitionType => "definition-type-only",
+            ClusterClass::GeneratedAuxiliary => "generated-auxiliary",
+            ClusterClass::TrivialType => "trivial-type",
+        }
+    }
+    pub fn rank_of(s: &str) -> u8 {
+        match s {
+            "cross-module-theorem" => 0,
+            "same-module-theorem" => 1,
+            "definition-type-only" => 2,
+            "generated-auxiliary" => 3,
+            _ => 4,
+        }
+    }
+}
+
+/// A name component that marks an auxiliary or compiler-made declaration
+/// (`_proof_1`, `match_2`, `eq_1`, `proof_3`, `_private`, numeric).
+pub fn is_auxiliary_name(name: &str) -> bool {
+    name.split('.').any(|c| {
+        c.starts_with('_')
+            || c.starts_with("match_")
+            || c.starts_with("proof_")
+            || c.starts_with("eq_")
+            || c.parse::<u64>().is_ok()
+    })
+}
+
+pub fn classify_cluster(members: &[&AuditDecl]) -> ClusterClass {
+    if members.iter().any(|d| d.type_is_sort) {
+        return ClusterClass::TrivialType;
+    }
+    if members.iter().any(|d| is_auxiliary_name(&d.name)) {
+        return ClusterClass::GeneratedAuxiliary;
+    }
+    if members.iter().any(|d| d.kind != "theorem") {
+        return ClusterClass::DefinitionType;
+    }
+    let mods: BTreeSet<&str> = members.iter().map(|d| d.module.as_str()).collect();
+    if mods.len() >= 2 {
+        ClusterClass::CrossModuleTheorem
+    } else {
+        ClusterClass::SameModuleTheorem
+    }
 }
 
 /// Facts used to choose a representative.
@@ -265,6 +347,7 @@ pub fn dup_clusters(decls: &[AuditDecl], rev: &RevIndex, facts: &RepFacts<'_>) -
             let tkeys: BTreeSet<&str> = m.iter().filter_map(|d| d.type_key.as_deref()).collect();
             let mods: BTreeSet<&str> = m.iter().map(|d| d.module.as_str()).collect();
             DupCluster {
+                class: classify_cluster(&m).as_str().to_owned(),
                 key: k.to_owned(),
                 representative: m[0].name.clone(),
                 distinct_type_keys: tkeys.len(),
@@ -273,7 +356,14 @@ pub fn dup_clusters(decls: &[AuditDecl], rev: &RevIndex, facts: &RepFacts<'_>) -
             }
         })
         .collect();
-    out.sort_by(|a, b| b.members.len().cmp(&a.members.len()).then_with(|| a.key.cmp(&b.key)));
+    // Phase 10.1C: rank by class first (cross-module theorems lead), then
+    // size, then key. Lower classes stay in the list for other analyses.
+    out.sort_by(|a, b| {
+        ClusterClass::rank_of(&a.class)
+            .cmp(&ClusterClass::rank_of(&b.class))
+            .then_with(|| b.members.len().cmp(&a.members.len()))
+            .then_with(|| a.key.cmp(&b.key))
+    });
     out
 }
 
@@ -772,6 +862,7 @@ mod tests {
                 not_queried: vec!["user attributes".into()],
             },
             identity: Some(format!("id-{name}")),
+            type_is_sort: false,
         }
     }
 
@@ -991,6 +1082,14 @@ mod tests {
 /// definitional equality and is left out. `None` when the record lacks a
 /// part the identity needs (a definition without an extracted value).
 pub fn decl_identity(record: &Value) -> Option<String> {
+    // shared-dag/v1 (phase 10.1B): stream the same bytes from the table.
+    if let Some(obj) = record.as_object().filter(|o| o.contains_key("expr_nodes")) {
+        use crate::domain::shared_expr::{write_decl_identity, Sha256Writer};
+        let mut w = Sha256Writer(sha2::Sha256::new(), 0);
+        write_decl_identity(obj, &mut w).ok()??;
+        use sha2::Digest;
+        return Some(w.0.finalize().iter().map(|b| format!("{b:02x}")).collect());
+    }
     let kind = record.get("kind").and_then(Value::as_str)?;
     let levels = record.get("level_params").and_then(Value::as_array).map(Vec::len)?;
     let ty = record.get("type_tree")?;

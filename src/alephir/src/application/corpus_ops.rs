@@ -278,12 +278,28 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             .get("universe_count")
             .and_then(Value::as_i64)
             .unwrap_or(level_params.len() as i64);
-        let type_tree = obj.get("type_tree").ok_or_else(|| {
-            EngineError::new(
-                "malformed-record",
-                format!("line {line_idx}: missing 'type_tree'"),
-            )
-        })?;
+        // shared-dag/v1 (phase 10.1B): intern the node table directly, never
+        // expanding it to a tree.
+        let shared = if crate::domain::shared_expr::is_shared(obj) {
+            match crate::domain::shared_expr::SharedView::of(obj) {
+                Ok(v) => Some(v),
+                Err(e) => {
+                    return Err(EngineError::new("malformed-record", format!("line {line_idx}: {}", e.refusal().detail)))
+                }
+            }
+        } else {
+            None
+        };
+        let null_tree = Value::Null;
+        let type_tree = match &shared {
+            Some(_) => &null_tree,
+            None => obj.get("type_tree").ok_or_else(|| {
+                EngineError::new(
+                    "malformed-record",
+                    format!("line {line_idx}: missing 'type_tree'"),
+                )
+            })?,
+        };
         let body_tree = obj.get("body_tree").filter(|v| !v.is_null());
 
         if tx.is_none() {
@@ -305,8 +321,25 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             ..cfg.budget
         };
 
-        let tid = match decl_interner.intern_with_budget(type_tree, &decl_budget, Some(&started), 0)
-        {
+        let shared_ids = match &shared {
+            None => None,
+            Some(v) => match v.intern_into(&mut decl_interner, &decl_budget) {
+                Ok(ids) => Some(ids),
+                Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+                Err(InternStop::BudgetHit(bk, lim)) => {
+                    budget_stop!(
+                        bk,
+                        lim,
+                        total_expr_visits + decl_interner.total_visits(),
+                        input_bytes_read
+                    );
+                }
+                Err(InternStop::Error(e)) => return Err(e),
+            },
+        };
+        let tid = match shared_ids.map(|(t, _)| Ok(t)).unwrap_or_else(|| {
+            decl_interner.intern_with_budget(type_tree, &decl_budget, Some(&started), 0)
+        }) {
             Ok(id) => id,
             Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
             Err(InternStop::BudgetHit(bk, lim)) => {
@@ -319,7 +352,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             }
             Err(InternStop::Error(e)) => return Err(e),
         };
-        let bid = if let Some(bt) = body_tree {
+        let bid = if let Some((_, b)) = shared_ids {
+            b
+        } else if let Some(bt) = body_tree {
             match decl_interner.intern_with_budget(bt, &decl_budget, Some(&started), 0) {
                 Ok(id) => Some(id),
                 Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),

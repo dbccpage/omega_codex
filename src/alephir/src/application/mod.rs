@@ -12,4 +12,5 @@ pub mod generalize_op;
 pub mod inventory_ops;
 pub mod normal_forms_op;
 pub mod schema_mine_op;
+pub mod shared_check_op;
 pub mod sync_op;
