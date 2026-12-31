@@ -83,7 +83,7 @@ ADDITIONAL RULES FOR THIS CAMPAIGN:
 
 ## USER PROMPT
 
-**Output:** `043_distance_to_a_common_account.lean`  
+**Output:** `DistanceToACommonAccount.lean`  
 **Programme:** Quantitative globalization  
 **Priority:** Medium, difficult  
 **Reasoning:** Fugu Max V2 Max
