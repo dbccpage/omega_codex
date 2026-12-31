@@ -18,12 +18,12 @@ import GeneralRepairAndGames
 import GeneralGlobalization
 import ObstructionRealization
 import CrossDerivationSynthesis
+import AnomalonV000
 
 /-!
 # AnomalonV000 Axiom Audit (v0.2.0)
 
-Reports `#print axioms` for every principal theorem, executable correctness theorem,
-and finite countermodel across all eighteen modules of `AnomalonV000`.
+Reports `#print axioms` for the selected theorems and countermodels below.
 Expected: every declaration depends only on a subset of `{propext, Classical.choice, Quot.sound}`
 (or no axioms at all). Zero `sorryAx`, zero custom axioms.
 -/
@@ -439,3 +439,51 @@ Expected: every declaration depends only on a subset of `{propext, Classical.cho
 #print axioms AnomalonV000.CrossDerivationSynthesis.protectedPath_comp_id_left
 #print axioms AnomalonV000.CrossDerivationSynthesis.non_rip_projection_composition_not_associative
 #print axioms AnomalonV000.CrossDerivationSynthesis.six_way_origin_separation
+
+-- Settled demands and the bridge to certified learning (ANM-126 through ANM-128)
+#print axioms SettledDemands.Ranked.rk_mono_or
+#print axioms SettledDemands.forced_iff_settled
+#print axioms SettledDemands.all_settled_iff
+#print axioms SettledDemands.consistent_iff_holds
+#print axioms SettledDemands.step_verdict
+#print axioms SettledDemands.step_free_iff
+#print axioms SettledDemands.step_holds
+#print axioms SettledDemands.step_potential
+#print axioms SettledDemands.run_verdicts
+#print axioms SettledDemands.run_potential
+#print axioms SettledDemands.Ranked.rk_le
+#print axioms SettledDemands.calls_le
+#print axioms SettledDemands.every_step_open
+#print axioms SettledDemands.ask_lo
+#print axioms SettledDemands.every_weighting_iff
+#print axioms SettledDemands.settled_mono
+#print axioms SettledDemands.countP_lt
+#print axioms SettledDemands.least_member
+#print axioms SettledDemands.patRk_strict
+#print axioms SettledDemands.patLe_antisymm
+#print axioms SettledDemands.ker_le_iff
+#print axioms SettledDemands.start_holds
+#print axioms SettledDemands.rk_discrete
+#print axioms SettledDemands.rk_total
+#print axioms SettledDemands.partition_calls_le
+#print axioms SettledDemands.partition_passive_tight
+#print axioms SettledDemands.two_valued_top
+#print axioms SettledDemands.verdict_only_open
+#print axioms SettledDemands.proper_distinct
+#print axioms SettledDemands.glue_rel
+#print axioms SettledDemands.glue_apart_iff
+#print axioms SettledDemands.pair_verdicts_open
+#print axioms SettledDemands.run_nil
+#print axioms SettledDemands.step_settled
+#print axioms SettledDemands.step_found
+#print axioms SettledDemands.knowing_more_can_cost_more
+#print axioms SettledDemands.jointly_enough
+#print axioms SettledDemands.representatives_spec
+#print axioms SettledDemands.patRk_add_classes
+#print axioms SettledDemands.must_ask
+#print axioms SettledDemands.verdict_only_lower_bound
+#print axioms SettledDemands.apart_not_principal
+#print axioms SettledDemands.ask_lo_confirmed_le_one
+#print axioms SettledDemands.history_calls_le
+#print axioms SettledDemands.known_add_gap
+#print axioms SettledDemands.interval_learning_bound

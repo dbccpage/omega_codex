@@ -4,12 +4,14 @@
 
 ## 1.9 (2026-12-31)
 
-**Proved.** [lean4/SettledDemands.lean](lean4/SettledDemands.lean): ANM-126 to ANM-128, what a paid
-discovery buys for later demands, with the limits found when three readers attacked it. Section 7 gains one
-paragraph. Built with `lake build SettledDemands` (Lean 4.35.0, no Mathlib); axioms at most `propext`,
-`Classical.choice` and `Quot.sound`.
+**PROVED.** [SettledDemands](lean4/SettledDemands.lean) and the
+[bridge to ANM-023](lean4/AnomalonV000.lean) support ANM-126 through ANM-128. Section 7 covers
+the two endpoints, transcript lower bound and changes of report. Section 3 separates the adaptive
+example from the OR lower bound. The [review](docs/ANSWER.md) gives the active pair cost by hand,
+the limits of transfer and the AlephIR replay decision. Apeiron gains the suffix example.
 
-**Not claimed.** Novelty. The bound is the closure learner of exact learning on the order of kernels.
+**CHECKED.** Lean 4.35.0 core builds and the [axiom audit](lean4/AxiomAudit.lean) passed.
+The additions use at most `propext`, `Classical.choice` and `Quot.sound`.
 
 ## 1.8 (2026-12-30)
 

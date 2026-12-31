@@ -4,8 +4,8 @@
 AuthorityEffect: None.
 Terms: `Init` only. The report under study is known only through its kernel `k`, an
 element of a supplied order with meets and joins (for partitions: "x and y get the
-same report"). A demand is known through its own kernel `a`, and it factors through
-the report exactly when `k ≤ a`. One paid call settles one demand. When the demand
+same report"). A demand is known through its own kernel `a`, and it decodes on
+realized reports exactly when `k ≤ a`. One paid call settles one demand. When the demand
 is obstructed the call also returns a witness `w`: something the report merges and
 the demand keeps apart.
 
@@ -17,8 +17,9 @@ that comparison is made in the paper, not here.
 What the count needs, and where it stops (section 6): every demand has one right answer
 per case; the report does not change during the stream; every witness is honest and
 "same report" is an equivalence relation. What falls with each paid call is a ceiling on
-the calls still to come, not the price of a given stream (`knowing_more_can_cost_more`).
-A demand that only asks two cases to be kept apart is not of the form `k ≤ a`, and
+the calls still to come. The price of a given stream can rise (`knowing_more_can_cost_more`).
+Section 8 allows a change of report between blocks and accounts for the lost budget.
+With a third case, keeping one pair apart is not of the form `k ≤ a`, and
 verdicts on such demands do not add up (`pair_verdicts_open`).
 -/
 
@@ -28,7 +29,8 @@ namespace SettledDemands
 
 universe u v
 
-/-- An order with meets, joins and a strictly monotone height. -/
+/-- A preorder with meets, joins and a strictly increasing rank on strict steps.
+The call bounds also require antisymmetry. -/
 structure Ranked (L : Type u) where
   le : L → L → Prop
   refl : ∀ a, le a a
@@ -368,7 +370,7 @@ def Redundant {n : Nat} (S : Pattern n) (i : Fin n) : Prop := ∃ j, j < i ∧ S
 
 open Classical in
 /-- The number of cases that are not the least of their class: the number of cases
-minus the number of classes (that equality is not proved here). -/
+minus the number of classes (see `patRk_add_classes`). -/
 noncomputable def patRk {n : Nat} (S : Pattern n) : Nat :=
   (List.finRange n).countP fun i => decide (Redundant S i)
 
@@ -514,8 +516,8 @@ theorem partition_passive_tight (n i : Nat) (hi : i < n) :
       h ⟨i, by omega⟩ ⟨i + 1, by omega⟩ (show min i i = min (i + 1) i by omega)
     omega
 
-/-- Two-valued demands that answer `false` at case `0` and are not constant. There are
-`2 ^ n - 1` of them on `n + 1` cases (counted by hand, not in Lean). -/
+/-- Two-valued demands that answer `false` at case `0` and are not constant. The proof of
+`verdict_only_lower_bound` constructs `2 ^ n - 1` distinct such kernels. -/
 def Proper {n : Nat} (q : Fin (n + 1) → Bool) : Prop := q 0 = false ∧ ∃ i, q i = true
 
 /-- Any demand answered by a two-valued one is constant or asks the same thing. -/
@@ -533,13 +535,13 @@ theorem two_valued_top {n : Nat} {W : Type u} (q : Fin n → Bool) (p : Fin n �
     exact (both x).trans (both y).symm
   · exact .inr fun i j hp => Classical.byContradiction fun hq => hno ⟨i, j, hq, hp⟩
 
-/-- **What a forgotten witness costs.** Let the report be constant, and let a learner
-keep every verdict and no witness. For each proper `q`, the report `q` itself agrees
+/-- **What verdict-only feedback costs.** Let the report be constant, and let a learner
+receive verdicts alone. For each proper `q`, the report `q` itself agrees
 with the verdict "obstructed" on every non-constant demand, of any answer type, that asks
 something else, and would answer `q`. So only a call on a demand with the kernel of `q`
 settles `q`. By `proper_distinct` the proper demands have different kernels, so settling
 all of them takes one call for each, for any learner, including one that chooses its own
-questions and draws every logical consequence. No learner and no count are stated here.
+questions and draws every logical consequence. See `verdict_only_lower_bound` for the transcript bound.
 With witnesses `n` calls are enough (`partition_calls_le`). -/
 theorem verdict_only_open {n : Nat} (q : Fin (n + 1) → Bool) (hq : Proper q) :
     ¬ patLe (ker fun _ : Fin (n + 1) => ()) (ker q) ∧ patLe (ker q) (ker q) ∧
@@ -580,7 +582,7 @@ in section 2 is not read as more than it is. -/
   ker fun x => if x = j then i else x
 
 /-- A demand that only asks for `x` and `y` to be kept apart, and leaves every other case
-free, is not of the form `k ≤ a`. -/
+free. With a third case this is not of the form `k ≤ a` (`apart_not_principal`). -/
 def Apart {n : Nat} (k : Pattern n) (x y : Fin n) : Prop := ¬ k.r x y
 
 theorem glue_rel {n : Nat} (i j : Fin n) : (glue i j).r i j := by
@@ -611,11 +613,12 @@ theorem glue_apart_iff {n : Nat} {i j x y : Fin n} (hij : i ≠ j) (hxy : x ≠ 
       · exact hx h1
     · intro _; exact hxy
 
-/-- **Pair verdicts do not add up.** Let the report keep all cases apart, and let the
+/-- **Independent pair verdicts on the discrete report.** Let the report keep all cases apart, and let the
 learner hold only verdicts of the form "`x` and `y` are kept apart". For each pair `i ≠ j`
 the report `glue i j` agrees with every verdict about another pair and gives the other
-answer about this one. So all `n (n - 1) / 2` pairs must be asked. One total test that
-takes `n` different values gives the same verdicts in one call. -/
+answer about this one. Counting unordered pairs by hand gives n(n − 1)/2 necessary
+pair queries for certainty. A positive verdict on the discrete total demand
+would instead certify all pairs at once. -/
 theorem pair_verdicts_open {n : Nat} {i j : Fin n} (hij : i ≠ j) :
     Apart (ker (id : Fin n → Fin n)) i j ∧ ¬ Apart (glue i j) i j ∧
       ∀ x y, x ≠ y → ¬ ((x = i ∧ y = j) ∨ (x = j ∧ y = i)) →
@@ -633,8 +636,8 @@ theorem step_found {k : L} {I : Interval L} {q : Request L} (h : R.le I.lo q.dem
     step R k I q = ⟨False, 1, 0, ⟨R.join I.lo q.witness, I.hi⟩⟩ := by
   unfold step; rw [ite_eq_right h', ite_eq_right (fun n => n h), ite_eq_right hk]
 
-/-- The stream of `knowing_more_can_cost_more`: is case 1 or 3 singled out, is case 3,
-is case 2; each with one honest witness. -/
+/-- The three membership tests in `knowing_more_can_cost_more` use the sets
+{1, 3}, {3} and {2}, each with one honest witness. -/
 def stream : List (Request (Pattern 4)) :=
   [⟨ker fun x => decide (x = 1 ∨ x = 3), glue 2 3⟩,
    ⟨ker fun x => decide (x = 3), glue 0 3⟩,
@@ -705,5 +708,180 @@ theorem jointly_enough :
     let q : Fin 4 → Bool := fun x => a x != b x
     (¬ ∀ x y, a x = a y → q x = q y) ∧ (¬ ∀ x y, b x = b y → q x = q y) ∧
       ∀ x y, (a x, b x) = (a y, b y) → q x = q y := by decide
+
+/-! ## 7. Counts for actual transcripts -/
+
+open Classical in
+/-- Keep the least case in each class. -/
+noncomputable def representatives {n : Nat} (S : Pattern n) : List (Fin n) :=
+  (List.finRange n).filter fun i => decide (¬ Redundant S i)
+
+open Classical in
+theorem representatives_spec {n : Nat} (S : Pattern n) :
+    (representatives S).Nodup ∧
+    ∀ i, ∃ m ∈ representatives S, S.r i m ∧ ∀ j ∈ representatives S, S.r i j → j = m := by
+  refine ⟨List.filter_sublist.nodup (List.nodup_finRange n), fun i => ?_⟩
+  obtain ⟨m, hm, hmin⟩ := least_member S i
+  refine ⟨m, List.mem_filter.mpr ⟨List.mem_finRange _, decide_eq_true hmin⟩, hm, ?_⟩
+  intro j hj hij
+  have hmin' : ¬ Redundant S j := of_decide_eq_true (List.mem_filter.mp hj).2
+  have h := S.iseqv.trans (S.iseqv.symm hm) hij
+  apply Fin.ext
+  apply Classical.byContradiction
+  intro hne
+  rcases Nat.lt_or_gt_of_ne hne with lt | gt
+  · exact hmin ⟨j, lt, h⟩
+  · exact hmin' ⟨m, gt, S.iseqv.symm h⟩
+
+open Classical in
+theorem patRk_add_classes {n : Nat} (S : Pattern n) :
+    patRk S + (representatives S).length = n := by
+  have h := List.length_eq_countP_add_countP (l := List.finRange n)
+    (fun i => decide (Redundant S i))
+  simpa [patRk, representatives, List.countP_eq_length_filter] using h.symm
+
+/-- A transcript lists the kernels queried, including repeats. The candidate k
+gives exactly the same verdicts on that list as the constant report. -/
+def SameVerdicts {n : Nat} (asked : List (Pattern n)) (k : Pattern n) : Prop :=
+  ∀ a ∈ asked, patLe k a ↔ patLe (ker fun _ : Fin n => ()) a
+
+theorem must_ask {n : Nat} (asked : List (Pattern (n + 1)))
+    (q : Fin (n + 1) → Bool)
+    (forced : ∀ k, SameVerdicts asked k → ¬ patLe k (ker q)) :
+    ker q ∈ asked := by
+  apply Classical.byContradiction
+  intro absent
+  apply forced (ker q) _ (fun _ _ h => h)
+  intro a ha
+  refine ⟨fun h => ?_, fun h i j _ => h i j rfl⟩
+  rcases two_valued_top q (Quotient.mk a) (fun i j e => Quotient.sound (h i j e)) with top | back
+  · exact fun i j _ => Quotient.exact (top i j)
+  · have eq : ker q = a := patLe_antisymm h (fun i j e => back i j (Quotient.sound e))
+    exact False.elim (absent (eq.symm ▸ ha))
+
+/-- Nonzero n-bit words, with the colour at case zero fixed to false. -/
+private def cut {n : Nat} (x : Fin (2 ^ n - 1)) : Fin (n + 1) → Bool :=
+  Fin.cases false fun i => (x.val + 1).testBit i.val
+
+private theorem high_zero {n : Nat} (x : Fin (2 ^ n - 1)) {i : Nat} (hi : n ≤ i) :
+    (x.val + 1).testBit i = false :=
+  Nat.testBit_lt_two_pow (Nat.lt_of_lt_of_le (by omega : x.val + 1 < 2 ^ n)
+    (Nat.pow_le_pow_right (by decide) hi))
+
+private theorem cut_proper {n : Nat} (x : Fin (2 ^ n - 1)) : Proper (cut x) := by
+  refine ⟨rfl, Classical.byContradiction fun h => ?_⟩
+  have e : x.val + 1 = 0 := by
+    apply Nat.eq_of_testBit_eq
+    intro i
+    rw [Nat.zero_testBit]
+    by_cases hi : n ≤ i
+    · exact high_zero x hi
+    · have a : (x.val + 1).testBit i ≠ true :=
+        fun ht => h ⟨(⟨i, by omega⟩ : Fin n).succ, ht⟩
+      exact Bool.eq_false_iff.mpr a
+  omega
+
+/-- Any verdict-only transcript forcing rejection of all proper cuts on a
+constant report contains at least 2^n - 1 calls, even with arbitrary partition
+queries. This counts a completed transcript regardless of how it was chosen. -/
+theorem verdict_only_lower_bound {n : Nat} (asked : List (Pattern (n + 1)))
+    (forced : ∀ q, Proper q → ∀ k, SameVerdicts asked k → ¬ patLe k (ker q)) :
+    2 ^ n - 1 ≤ asked.length := by
+  let f : Fin (2 ^ n - 1) → Pattern (n + 1) := fun x => ker (cut x)
+  have inj : ∀ x y, f x = f y → x = y := by
+    intro x y h
+    have e := proper_distinct (cut_proper x) (cut_proper y)
+      (show patLe (f x) (f y) from h ▸ (patterns _).refl _)
+    have he : x.val + 1 = y.val + 1 := by
+      apply Nat.eq_of_testBit_eq
+      intro i
+      by_cases hi : n ≤ i
+      · rw [high_zero x hi, high_zero y hi]
+      · exact congrFun e (⟨i, by omega⟩ : Fin n).succ
+    exact Fin.ext (by omega)
+  have nd : ((List.finRange _).map f).Nodup :=
+    List.Pairwise.map f (fun x y h e => h (inj x y e)) (List.nodup_finRange _)
+  have sub : (List.finRange _).map f ⊆ asked := by
+    intro a ha
+    obtain ⟨x, _, rfl⟩ := List.mem_map.mp ha
+    exact must_ask asked _ (forced _ (cut_proper x))
+  simpa using nd.length_le_of_subset sub
+
+/-- Two different ways to merge a third case each keep x and y apart.
+Any common upper bound also merges x and y by transitivity. -/
+theorem apart_not_principal {n : Nat} {x y z : Fin n} (xy : x ≠ y) (xz : x ≠ z) (yz : y ≠ z) :
+    ¬ ∃ a, ∀ k : Pattern n, Apart k x y ↔ patLe k a := by
+  rintro ⟨a, ha⟩
+  have l := (ha (glue x z)).mp ((glue_apart_iff xz xy).mpr (by simp [yz, xz]))
+  have r := (ha (glue z y)).mp ((glue_apart_iff yz.symm xy).mpr (by simp [xz, xy]))
+  exact (ha a).mpr (fun _ _ h => h) (a.iseqv.trans (l _ _ (glue_rel _ _)) (r _ _ (glue_rel _ _)))
+
+/-- At every step the requested kernel is the current lower endpoint. -/
+def AsksLo (k : L) : Interval L → List (Request L) → Prop
+  | _, [] => True
+  | I, q :: qs => q.demand = I.lo ∧ AsksLo k (step R k I q).kept qs
+
+theorem ask_lo_confirmed_le_one (k : L) (qs : List (Request L)) (I : Interval L)
+    (h : AsksLo R k I qs) : (run R k I qs).2.2.1 ≤ 1 := by
+  have done : ∀ (J : Interval L) (rest : List (Request L)), R.le J.hi J.lo →
+      (run R k J rest).2.2.1 = 0 := by
+    intro J rest
+    induction rest generalizing J with
+    | nil => simp [run]
+    | cons q qs ih =>
+      intro hj
+      have hs := (step_free_iff R k J q).mpr ((all_settled_iff R J).mpr hj _)
+      have same : (step R k J q).kept = J := by
+        unfold step at *
+        split <;> try rfl
+        split <;> try rfl
+        split <;> simp_all
+      simp only [run, same, ih J hj]
+      omega
+  induction qs generalizing I with
+  | nil => simp [run]
+  | cons q qs ih =>
+    obtain ⟨a, w⟩ := q
+    obtain ⟨rfl, hrest⟩ := h
+    simp only [run]
+    have later := ih _ hrest
+    simp only [step, R.refl, not_true, ite_false] at later ⊢
+    by_cases h : R.le I.hi I.lo
+    · simpa [h] using later
+    by_cases yes : R.le k I.lo
+    · simp [h, yes, done ⟨I.lo, R.meet I.hi I.lo⟩ qs (R.meet_right I.hi I.lo)]
+    · simpa [h, yes] using later
+
+/-! ## 8. Changing reports on the same ranked order -/
+
+/-- Remaining call budget. -/
+def gap (I : Interval L) := R.rk I.hi - R.rk I.lo
+
+/-- Each block uses a fixed report. Between blocks a repair may replace the
+interval, charging any increase in its gap. The next block must justify its
+starting interval again. Indices record the initial and final intervals,
+the number of oracle calls and the total increase charged at repairs. -/
+inductive History : Interval L → Interval L → Nat → Nat → Prop where
+  | start (I) : History I I 0 0
+  | block {I J calls charge} (prev : History I J calls charge)
+      (k : L) (qs : List (Request L)) (valid : Holds R k J) (honest : ∀ q ∈ qs, q.Honest R k) :
+      History I (run R k J qs).2.2.2
+        (calls + (run R k J qs).2.1 + (run R k J qs).2.2.1) charge
+  | repair {I J calls charge} (prev : History I J calls charge) (next : Interval L) :
+      History I next calls (charge + (gap R next - gap R J))
+
+/-- Variation bound. Revalidating an interval costs no extra *budget* if it
+does not widen the rank gap. Work to perform the repair is priced separately. -/
+theorem history_calls_le (anti : ∀ {a b}, R.le a b → R.le b a → a = b)
+    {I J : Interval L} {calls charge : Nat} (h : History R I J calls charge) :
+    calls + gap R J ≤ gap R I + charge := by
+  induction h with
+  | start => simp
+  | repair => omega
+  | block prev k qs valid honest ih =>
+    obtain ⟨⟨lower, upper⟩, found, confirmed⟩ := run_potential R k qs _ valid honest
+    have ordered := R.rk_le (R.trans lower upper) anti
+    unfold gap at *
+    omega
 
 end SettledDemands
