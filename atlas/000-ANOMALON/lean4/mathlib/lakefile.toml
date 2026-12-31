@@ -24,6 +24,7 @@ roots = [
   "Core",
   "CoreFinsetBridge",
   "DirectedQuantitativeDuality",
+  "DistanceToACommonAccount",
   "FiniteGenerativeExtension",
   "InfiniteGlobalization",
   "InvariantLanguageCompleteness",
