@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.14 (2026-12-31), target 039 answered: when failures alone find the weakest sound law.
+**AuthorityEffect:** None. **Version:** 1.15 (2026-12-31), ANM-134 to ANM-153 read again and the next derivations listed.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
@@ -165,7 +165,7 @@ reaches the target only through the forbidden state, and no other set does bette
 The implication holds when each obstruction is stated for the protected goal, which also survives additions.
 Whether one set can hit the first and avoid the second has a checked certificate either way: a tree of case splits
 proves that no such set exists, or that each costs at least k, exactly when that is so ([ANM-146](paper_claim_ledger.md#anm-146)). Single repairs
-combine when every banned set of two or more elements has an element outside all obstructions. When all sets have at most
+combine when every banned set is a single element or has an element outside all obstructions. When all sets have at most
 two elements, there is an exact criterion: a cycle through an element and its negation ([ANM-147](paper_claim_ledger.md#anm-147)). For larger sets no
 condition that avoids search is known here.
 
@@ -238,7 +238,7 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
-sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more. Six files in
+sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more, and a [third](docs/whats_under_aleph.md#j-review-of-the-files-added-on-30-and-31-december) covered ANM-134 to ANM-153. Six files in
 [lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
 Six files with Mathlib repeat results of core files. For each pair the theorems named in the bridge now follow from the core
 ([ANM-125](paper_claim_ledger.md#anm-125) and [ANM-154](paper_claim_ledger.md#anm-154) to [ANM-157](paper_claim_ledger.md#anm-157)); three of the pairs only for types in the lowest universe.
@@ -247,6 +247,7 @@ Six files with Mathlib repeat results of core files. For each pair the theorems 
 
 - [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133). Target 035 is answered by [ANM-134](paper_claim_ledger.md#anm-134) to [ANM-141](paper_claim_ledger.md#anm-141). Targets 029, 030, 031, 033, 037 and 040 are answered by [ANM-142](paper_claim_ledger.md#anm-142) to [ANM-153](paper_claim_ledger.md#anm-153). Target 039 is answered by [ANM-159](paper_claim_ledger.md#anm-159) to [ANM-166](paper_claim_ledger.md#anm-166). Prompts 034, 036, 038, 041 and 042 remain in [docs/prompts](docs/prompts).
 - Recover or retire the six fragments, each marked at its top as not compiled, listed in [lean4](lean4/README.md#not-built).
+- [Fifteen next derivations](docs/whats_under_aleph.md#k-the-next-fifteen-derivations) for AlephIR, Woland and the parts around them.
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
 - Discovery of rules from samples (C15-099 and C15-105 in [Phase 2](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE2.md)).
 - Carrying a correction without a supplied law ([ANM-112](paper_claim_ledger.md#anm-112) ‡).

@@ -2,6 +2,15 @@
 
 **AuthorityEffect:** None.
 
+## 1.15 (2026-12-31)
+
+**Corrected.** ANM-134 to ANM-153 were compared with their Lean statements. No theorem is wrong. Two sentences were false as
+worded (ANM-143 and ANM-147, the second also in the paper), and others left out a condition or said more than was proved.
+ANM-162 now says that every target needs a weakest sound law. The list is in
+[the review](docs/whats_under_aleph.md#j-review-of-the-files-added-on-30-and-31-december).
+
+**Added.** [Fifteen next derivations](docs/whats_under_aleph.md#k-the-next-fifteen-derivations), none of them proved.
+
 ## 1.14 (2026-12-31)
 
 **Proved.** ANM-159 to ANM-166 answer target 039, from the full
