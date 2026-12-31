@@ -1,6 +1,7 @@
 # What lies under Aleph, and what one acquisition buys the next
 
 AuthorityEffect: None. Review of PR #1926, starting at `d6034c92`, 2026-12-31.
+Sections J and K were added later the same day: a review of the newest Lean files and [the next fifteen derivations](#k-the-next-fifteen-derivations).
 
 ## A. Minimal defensible vocabulary
 
@@ -35,7 +36,7 @@ smallest useful instances here. Each row is an interpretation unless marked othe
 **INTERPRETATION.** State a claim from a specified position and say how it can be carried to a
 second position. Use local quantification. Carrying a result across presentations requires a map or a fresh argument.
 This discipline needs no completed domain of everything. A universe of objects with a global clock,
-or a single case with a complete table, also permits it. It cannot decide which ontology is true.
+or a single case with a complete table, also permits it. It cannot decide which account of what exists is true.
 
 **ASSUMED.** Separate the metalanguage (Lean types, equality, logic), a presentation (ports,
 gluing, tests), what follows there (a collision or a factorization), and an interpretation of that
@@ -340,3 +341,124 @@ should compare identical verdicts and evidence requirements before comparing ela
    normal forms, storage and maintenance compare with an indexed incremental baseline?
 3. **UNRESOLVED.** Which real repairs supply cheap transport proofs for prior bounds, especially
    when the case set or query language changes?
+
+## J. Review of the files added on 30 and 31 December
+
+Twenty-one Lean files were added to `lean4` in the 24 hours before 19:41 UTC on 31 December 2026. Thirteen had
+been read before, in sections A to I, in the [first audit](audit_001.md), or in the [second](audit_002.md).
+The other eight are read here. Each ledger sentence was compared with the statement Lean checks, and
+doubtful ones were tried on small cases. One agent did this reading, with no second reader.
+
+**CHECKED.** No theorem in the eight files is wrong. Two ledger sentences were false as worded, and others said more
+than the theorem or left out a condition. All are corrected in the [ledger](../paper_claim_ledger.md).
+
+| File | Claims | What the reading found |
+|---|---|---|
+| [CircularContracts](../lean4/CircularContracts.lean) | ANM-134 to 141 | ANM-134, 135 and 137 hold as written. ANM-138 needs a value for every variable. ANM-139 to 141 left out conditions: safety promises, nonempty promises, a nonempty alphabet. A rate in ANM-140 is reached only if its bounds are. |
+| [InvariantLanguageCompleteness](../lean4/InvariantLanguageCompleteness.lean) | ANM-142, 143 | ANM-143 was false for arbitrary clopen bases. It holds for languages closed under complement and intersection. “Certify nothing” was too strong: only incompleteness is proved. The search in ANM-142 needs a finite carrier. |
+| [AlternationDepthOfGoals](../lean4/AlternationDepthOfGoals.lean) | ANM-144, 145 | The bound on negation in ANM-144 is “at most one”. The cost in ANM-145 is a natural number. |
+| [TwoSidedRepairCertificates](../lean4/TwoSidedRepairCertificates.lean) | ANM-146, 147 | ANM-147 was false when there is nothing to meet and the empty set is banned: its condition holds and no repair exists. ANM-146 needs a monotone cost in the natural numbers. |
+| [ConsistencyOrderOfAHypergraph](../lean4/ConsistencyOrderOfAHypergraph.lean) | ANM-148, 149 | ANM-148 needs nonempty relations and covers sets of at most k. ANM-149 holds as written. |
+| [AnytimeFalseDiscoveryControl](../lean4/AnytimeFalseDiscoveryControl.lean) | ANM-150, 151 | Weights and e-values must be nonnegative, and the exact criterion is about the false share only. |
+| [MissingEquation](../lean4/MissingEquation.lean) | ANM-152, 153 | ANM-152 is about one finite carrier and holds up to equivalence. ANM-153 holds as written. |
+| [LearningLawsFromRefutations](../lean4/LearningLawsFromRefutations.lean) | ANM-159 to 166 | Recorded the same day in [PR 1935](https://github.com/dbccpage/omega_codex/pull/1935). ANM-162 left out that every target needs a weakest sound law. It does not settle ANM-112. |
+
+**What this changes above.** Section E counts what failures and confirmations buy when the demand is a partition.
+There is now an exact condition for learning from failures alone ([ANM-161](../paper_claim_ledger.md#anm-161)): for all
+targets, the list of laws must be closed under unions and have no infinite strictly descending sequence. The learner settles but is
+never told so, and an engine that must stop needs a confirmation or a budget. Circular contracts allow components
+that rely on each other to be checked for safety. They say nothing about whether the loop ever answers
+([ANM-136](../paper_claim_ledger.md#anm-136)).
+
+## K. The next fifteen derivations
+
+The order puts AlephIR first, then Woland with the operating system and Moscow, then the rest. Government and CogOps are left
+out for now. Everything in this section is **UNRESOLVED** unless a line says otherwise. The repository was searched
+by file and declaration name only, and the outside literature by a few searches, so a result may exist that is not named here.
+
+### Before any derivation
+
+**CHECKED.** Woland is held up by missing modules. No theorem will fix that. Collecting `omega_engine_woland/tests` finds
+158 tests, and 204 test files fail to load:
+
+| Missing | Files | What was found |
+|---|---|---|
+| `omega_engine_governance` | 165 | Woland and its tests import 32 of its modules. 13 have a namesake in `omega_engine_government/_contracts`. 19 do not. |
+| `omega_engine_operating_system` | 30 | Removed in commit `11bdf6d127` on 19 December. Its parent commit still has it. |
+| `omega_engine_epistemic_immune_system` | 4 | Renamed `omega_engine_eis`. 53 of 54 imports match. |
+| `omega_engine_prompt_civilization` | 2 | Renamed `omega_engine_pciv`. All 45 imports match. |
+| `PacketEnvelopeV2` in `omega_engine_pfp.domain` | 1 | The name is absent. |
+| `fastapi`, `blake3` | 2 | Not installed on the machine used here. |
+
+The importers should be rewired to the present names, without forwarding modules. A loaded test is not yet a passing one.
+
+**CHECKED.** AlephIR passed its phase 10.1 gates. It has so far removed no duplicate: 50 families and 55 aliases wait for a certificate
+that removal is safe. Its lemma-reuse experiment ended unclear. This is why items 1 and 6 are high on the list.
+
+### AlephIR
+
+1. **Safe removal of duplicates.** Replace each removed declaration by a kept one with the same statement. Prove that the
+   result still checks exactly when the redirected dependency graph has no cycle, and find the smallest library that
+   can be kept. *By hand:* keeping the earliest member of each family in build order never makes a cycle.
+   *Trap:* A is proved from B, and B is replaced by A. Now A rests on itself.
+   *Unlocks* the 50 waiting families.
+2. **Which receipts survive an edit.** Give the least set of declarations to check again after a change, and prove that a smaller
+   set is unsound for some checker. *Trap:* a proof can change with no effect on its users, while a changed definition body
+   can break them although its type is the same. *Nearest:* early cutoff in build systems. *Unlocks* cheap re-ingestion.
+3. **Universe levels in full.** Prove the soundness of the level step in `normalize.rs`, which covers `imax` only in part, then settle
+   renaming of parameters beyond six without trying every order. *Nearest:* Géran,
+   [A Canonical Form for Universe Levels in Impredicative Type Theory](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CSL.2026.39)
+   (CSL 2026), found by title and not read. Start from it, since the first half may already be done on paper.
+   *Trap:* imax u v and max u v differ at u = 1, v = 0.
+4. **Merges under binders.** State when an equality found in one context may be used in another, and make every merge in
+   `egraph.rs` replay to a kernel proof, dependent arguments included. *Trap:* under a variable of an empty type
+   all terms are equal, and that equality must not escape. *Nearest:*
+   [Bridging Syntax and Semantics of Lean Expressions in E-Graphs](https://arxiv.org/abs/2405.10188), also not read.
+5. **What to ingest next.** Each declaration costs itself and all its imports. Find when the best step leads to the best library
+   within a budget, and otherwise a checkable upper bound on what was missed. *Trap:* two facts are each worthless alone and
+   valuable together, so greedy choice sees nothing. *Nearest:* target 041, which has prerequisites and no budget. With
+   additive values, a fixed price per unit of cost turns the choice into a minimum cut, which gives such a bound.
+6. **When a larger library helps.** For a stated search and a fixed budget, give the exact condition on a new lemma: the search depth it
+   saves against the extra choices it adds everywhere. *Trap:* one more lemma turns a solved goal into a timeout.
+   *Unlocks* a prediction the next lemma-reuse run can refute.
+7. **How often a test set may be reused.** Bound the chance of a false pass by the feedback already given. *By hand:* if the
+   final model depends on the test set only through k bits and each fixed model passes falsely with chance at most α,
+   the chance is at most 2ᵏα. Find when this is sharp, and join it to [ANM-150](../paper_claim_ledger.md#anm-150). *Trap:* reporting accuracy to many digits
+   gives away the answers. *Nearest:* [The Ladder](https://arxiv.org/abs/1502.04585). PCIV needs the same bound.
+
+### Woland, the operating system and Moscow
+
+8. **Resuming after a crash.** Prove that a resumed run ends like an uninterrupted one exactly when each step is recorded together with
+   its effect or gives the same state when repeated from every state a crash can leave. *Trap:* appending a line, then crashing before
+   the record, writes it twice. *Unlocks* resuming a run without starting over.
+9. **Loops that must answer.** Add a rule for eventual promises to [ANM-134](../paper_claim_ledger.md#anm-134): each component's
+   answer may wait only on answers of lower rank. Find when such a rank exists. *Trap:* two components each wait for the other,
+   and every safety promise holds. *Unlocks* a proof that the repair loop does not hang.
+10. **Retrying when the state is hidden.** Decide when retries succeed with probability one, and how much memory they need.
+    This is target 038, already being worked on, beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
+    and the two cases look the same.
+11. **The earliest safe verdict.** Seats report in any order. Deciding early is safe exactly when every completion gives the same
+    verdict. Prove it, then find the fewest reports that can force one and the cost of late corrections. *Trap:* “the first two that agree”
+    gives different verdicts when two seats say A and two say B. *Nearest:* `forced_iff_settled` in
+    [SettledDemands](../lean4/SettledDemands.lean). *Unlocks* fewer paid calls per run.
+
+### Operads, the immune system and Anomalon
+
+12. **What single-slot contracts lose.** Count how many contracts with one condition per input a composite needs, given the numbers for its parts.
+    This is target 036. *Trap:* equality of two n-bit inputs needs 2ⁿ. *Unlocks* a size bound for packet formats.
+13. **Inserting one workflow into another.** Define an operad with typed slots in Lean, prove the laws of insertion, and show that trees give the
+    free one. These are gaps G1, G3 and G4 of [ANA-005](../../ANA-005-OPERADS/paper.md). *Trap:* after the first insertion the
+    later slots are renumbered, and the law is false if this is forgotten.
+14. **Quorums of dependent detectors.** *By hand:* if n detectors each raise a false alarm with chance at most p, then k of them do so together with
+    chance at most min(1, np/k), and some dependence reaches this. Prove it, then find what a measured bound on overlap improves, with
+    misses counted as well. *Trap:* two detectors that always fire together give p, not p². *Nearest:*
+    [ANM-030](../paper_claim_ledger.md#anm-030) and [ANM-045](../paper_claim_ledger.md#anm-045). *Unlocks* an honest false-alarm rate for the immune system.
+15. **Carrying a learned law to a new problem.** Give the exact condition on a map between problems for a law learned from failures on one to
+    be sound and still weakest on the other. This continues target 039 toward [ANM-112](../paper_claim_ledger.md#anm-112), the project's main question.
+    *Trap:* a map can keep every success and still hide a failure ([ANM-036](../paper_claim_ledger.md#anm-036)).
+
+### Where to start
+
+Repair Woland's imports first, since items 8 to 11 cannot be tried on it until it loads. For derivations, start with 1 and 2 for AlephIR and 8 for
+Woland. All three are finite and small. Items 6, 10 and 15 are the hardest. Targets 034, 042 and 043 can wait, since nothing
+above depends on them.
