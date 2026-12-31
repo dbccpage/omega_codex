@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-## 1.9 (2026-12-31)
+## 1.13 (2026-12-31)
 
 **Proved.** ANM-154 to ANM-157: the pairs of files that audit 001 matched by reading are now joined by proofs.
 ANM-158: reaching a final word is undecidable for one fixed rule set, on words over a finite set of marks closed under it.
@@ -15,8 +15,26 @@ the proof is for `acquire`. A second reading of every ledger row found sentences
 and that said more than, or something other than, their theorems. They are listed in audit 002.
 
 **Repaired.** Aleph's default build target. The six fragments say at their top that they do not compile.
+The core package on main did not build, because an import of `SettledDemands` was lost in a merge; it is back.
 
-**Not changed.** Targets 029 to 043 and ANM-112, 115 and 116 stay open.
+**Not changed.** ANM-112, 115 and 116 stay open. This version answers no target.
+Versions 1.11 and 1.12 and ANM-134 to ANM-153 are used by [PR 1931](https://github.com/dbccpage/omega_codex/pull/1931) and
+[PR 1932](https://github.com/dbccpage/omega_codex/pull/1932).
+
+## 1.10 (2026-12-31)
+
+**Proved.** [lean4/TerminationUnderRevision.lean](lean4/TerminationUnderRevision.lean): ANM-129 to ANM-133, the
+answer to target 032. Section 7 gains one paragraph and its "Keep going" row changes. Built with
+`lake build AnomalonV000` (Lean 4.35.0, no Mathlib); axioms at most `propext`, `Classical.choice` and
+`Quot.sound`, and none for `ends_iff_finite_cover`.
+
+**Found in the prompt.** Part 032.05 asks that menu steps, projected to menus, end. Then every run ends and
+there is no condition to find (`ends_of_projected_menus`). The countermodel of 032.01 needs the weaker reading of the
+main prompt, that menu steps end when nothing else happens. The theorem uses neither.
+
+**Not claimed.** Novelty for ANM-129. For ANM-130 to ANM-133 the literature was not searched in depth.
+
+Version 1.9 and ANM-126 to ANM-128 belong to [PR 1926](https://github.com/dbccpage/omega_codex/pull/1926).
 
 ## 1.8 (2026-12-30)
 
@@ -35,7 +53,7 @@ obstruction theorems from the core. `optAdvStrategy_forces_value` completes ANM-
 package in [lean4/mathlib](lean4/mathlib). Six fragments cannot be recovered.
 
 **Added.** ANM-121 to ANM-125. A table in section 7 of what each step from a failure to a repair rests on.
-[Fifteen prompts](docs/prompts/campaign_029_043.md), targets 029 to 043.
+[Fifteen prompts](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/campaign_029_043.md), targets 029 to 043.
 
 **Corrected in review.** Section 7 called an implication open that this project refutes: hitting every
 obstruction of an unprotected goal does not give a protected repair. The new theorem
@@ -108,7 +126,7 @@ lean4's. Declaration names are unchanged. `lake build`, `check_phase2.py` and
 ## 1.2 (2026-12-30)
 
 **Moved.** All v000 Lean is now flat in [lean4](lean4/README.md), and the two
-v000 documents are in [docs](docs/README.md). `anomalon_v000/` is gone.
+v000 documents are in [docs](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/README.md). `anomalon_v000/` is gone.
 Module imports lost the `AnomalonV000.` prefix; declaration names are unchanged.
 `lake build` passes (23 jobs) and the axiom audit shows no `sorryAx`. The 18
 Mathlib files and `OnlineMemory.lean` still do not compile.

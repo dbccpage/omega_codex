@@ -1,6 +1,0 @@
-{
-  "files": {
-    "BlackHoles/FibreSizeInvariance.lean": {"blob": "d4fdec2947b51fb98d8297a712fe203c1fe35b28", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "BlackHoles/ReportFibre.lean": {"blob": "46e7fe593110eb23135bdc004a1a939a3ba0730b", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
-  }
-}

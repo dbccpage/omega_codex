@@ -12560,34 +12560,34 @@ Functional Programming
 Category
 • Objects and arrows (types and functions) 
 • composition of arrows (function composition) 
-• associativity of composition 
+• associativity of composition
  (f ∘ g) ∘ h = f ∘ (g ∘ h) 
-• identity arrow (identity function) 
+• identity arrow (identity function)
 id ∘ f = f ∘ id = f
 
 Void
 • An empty set 
 • Universal property: Initial object 
 • A unique arrow to any object (including self) 
-• Introduction: No possibility of construction: 
+• Introduction: No possibility of construction:
  sealed trait Void 
-• Elimination:  
+• Elimination: 
 absurd[A]: Void => A
 
 Unit
 • Singleton set, Unit with element () 
 • Universal property: Terminal object 
 • A unique arrow from any type 
-• Introduction:  
+• Introduction: 
 unit[A]: A => Unit 
-• Elimination:  
+• Elimination: 
 Unit => A
 
 Product
 • Set of pairs (cartesian product) 
 • Universal construction 
-• f: C => A 
-g: C => B 
+• f: C => A
+g: C => B
 def h(c: C) = (f(c), g(c))
 A
 B
@@ -12600,10 +12600,10 @@ g
 h
 
 Product Types
-• Introduction: (A, B) is Tuple2[A, B] 
+• Introduction: (A, B) is Tuple2[A, B]
 mkPair[A, B]: A => B => (A, B) 
-• Elimination:  
-_1: (A, B) => A 
+• Elimination: 
+_1: (A, B) => A
 _2: (A, B) => B 
 • Pairs, tuples, records
 A
@@ -12618,13 +12618,13 @@ h
 
 Sum (Coproduct)
 • Disjoint union 
-• Universal construction 
-• f: A => C 
-g: B => C 
+• Universal construction
+• f: A => C
+g: B => C
 def h(e: Either[A, B]): C = e 
-match { 
-  case Left(a) => f a 
-  case Right(b) => g b 
+match {
+  case Left(a) => f a
+  case Right(b) => g b
 }
 A
 B
@@ -12637,12 +12637,12 @@ g
 h
 
 Sum Types
-• Introduction 
-Left.apply:  A => Either[A, B] 
+• Introduction
+Left.apply:  A => Either[A, B]
 Right.apply: B => Either[A, B] 
-• Elimination 
-h e = case e of 
-        Left  a -> f a 
+• Elimination
+h e = case e of
+        Left  a -> f a
         Right b -> g b 
 • Tagged unions
 A
@@ -12658,14 +12658,14 @@ h
 Monoidal Category
 • Objects and arrows (types and functions) 
 • Product of objects (pair type) 
-• Associative (up to isomorphism)  
+• Associative (up to isomorphism) 
 (A, (B, C)) ≅ ((A, B), C) 
-• Unit: 
+• Unit:
 (Unit, A) ≅ A ≅ (A, Unit) 
 • Coproduct (sum) of object 
-• Associative 
+• Associative
 Either[A, Either[B, C]] ≅ Either[Either[A, B], C] 
-• Unit:  
+• Unit: 
 Either[Void, A] ≅ A ≅ Either[A, Void]
 
 Algebra of Types
@@ -12691,9 +12691,9 @@ Recursive type
 
 Functor
 • Mapping between categories preserving structure 
-• objects to objects  
+• objects to objects 
 (types to types, parametrized types) 
-• arrows to arrows  
+• arrows to arrows 
 (functions to functions, fmap)
 A
 B
@@ -12725,7 +12725,7 @@ Gc B = C => B
 Exponential: AB ≅ B=>A
 
 Function Types
-• A set of functions from C to B,  
+• A set of functions from C to B, 
 C=>B 
 • Universal construction
 C=>B  ×  C
@@ -12736,11 +12736,11 @@ A  ×  C
 A => (C => B)
 
 Function Types
-• Introduction 
-x : a 
-e(x) : b 
+• Introduction
+x : a
+e(x) : b
 \x. e(x) : a=>b 
-• Elimination 
+• Elimination
 eval : (c => b, c) => b
 c=>b  ×  c
 b
@@ -12753,7 +12753,7 @@ A
 F[A]
 G[A]
 • Two functors F and G 
-• For every object A, an arrow  
+• For every object A, an arrow 
 F[A] => G[A] 
 • Polymorphic function
 def safeHead[A](l: List[A]) = l match { 
@@ -61594,7 +61594,7 @@ m
 a
 Payload
 b
-Placeholder 
+Placeholder
 for children
 
 cat :: Bifunctor f => MAlgebra f -> Fold a b -> Fix (f a) -> b 

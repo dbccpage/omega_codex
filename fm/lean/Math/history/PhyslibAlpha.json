@@ -1,7 +1,0 @@
-{
-  "files": {
-    "PhyslibAlpha/Mathematics/Probability/Kernel/Factorization.lean": {"blob": "797f8b66b0d834e0a63702261dfc92b620f13b48", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "PhyslibAlpha/ProbabilisticTheory/Measurement/Instrument.lean": {"blob": "c8434251acad383f770c5db084d499f44d30187b", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "PhyslibAlpha/ProbabilisticTheory/Measurement/Postprocessing.lean": {"blob": "5152ef4b7049a4336f6267461f7526f68b773d87", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
-  }
-}

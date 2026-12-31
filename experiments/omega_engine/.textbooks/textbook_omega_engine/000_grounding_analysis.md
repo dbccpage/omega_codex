@@ -9,10 +9,10 @@
 ## Layer A: Grounded in Papers 000-007a
 
 | Section | Claim | Grounding | Citation |
-|---------|-------|-----------|----------|
+| --------- | ------- | ----------- | ---------- |
 | 3.2 (Hodge) | ℓ¹-native decomposition δ = d₀f*+ r* | PROVED | Paper 003 Theorem 10.3 |
-| 3.2 (Hodge) | Dual witness φ*with ⟨φ*, r*⟩ = \\|r*\\|₁ | PROVED | Paper 003 Theorem 10.3 |
-| 3.2 (Hodge) | Φ = \\|r*\\|₁ is cohomological norm | PROVED | Paper 003 Theorem 7.2 |
+| 3.2 (Hodge) | Dual witness φ*with ⟨φ*, r*⟩ = \\ | r*\\ | ₁ | PROVED | Paper 003 Theorem 10.3 |
+| 3.2 (Hodge) | Φ = \\ | r*\\ | ₁ is cohomological norm | PROVED | Paper 003 Theorem 7.2 |
 | 3.4 (Born) | Born weights w = exp(-I/2) from phase averaging | PROVED | Paper 007a Theorems 1.1-1.2 |
 | 3.4 (Born) | Normalization ∑ w_i = 1 | PROVED | Paper 007a Theorem 1.2 |
 | 3.4 (Born) | Phase invariance (Haar measure unique) | PROVED | Paper 007a Theorem 1.3 |
@@ -25,7 +25,7 @@
 ## Layer B: New Constructions (Not in Papers 000-007a)
 
 | Section | Claim | Status | Grounding Needed |
-|---------|-------|--------|------------------|
+| --------- | ------- | -------- | ------------------ |
 | 2.1 | Perception functor P: Text → Presheaf(G) | Construction | Category theory (standard), not physics |
 | 2.2 | Free-forgetful adjunction P ⊣ F | Construction | Standard categorical machinery |
 | 2.1 | QUIP (Quantization-Unaware Inference Penalty) | New metric | Needs independent validation |
@@ -47,18 +47,21 @@
 ## Recommendations for 013A Revision
 
 ### Strong (Keep as Layer A with citations)
+
 - **Hodge decomposition:** Cite Paper 003 Theorems 7.2, 10.3 (ℓ¹-native, dual witness)
 - **Born weights:** Cite Paper 007a Theorems 1.1-1.2 (phase averaging → Born rule)
 - **AGI monotonic descent:** Cite Paper 005 Theorems 2.10, 5.4 (monotonicity, dichotomy)
 - **Cohomology class structure:** Cite Paper 005 Lemma 3.1 + Paper 003 Theorem 7.2
 
 ### Moderate (Mark Layer B, cite external sources)
+
 - **CDCL:** Mark [Layer B], cite Marques-Silva & Sakallah 1999 (SAT solver)
 - **Purity tracking:** Mark [Layer B], cite Nielsen & Chuang (quantum info)
 - **String diagrams:** Mark [Layer A - standard], cite Mac Lane 1963
 - **E-graphs:** Mark [Layer A - standard], cite Willsey 2021
 
 ### Weak (Mark Layer B or Layer C, needs validation)
+
 - **Perception functor:** Mark [Layer B - construction]
 - **QUIP:** Mark [Layer B - new metric, requires validation]
 - **SBE density matrix:** Mark [Layer B - construction]
@@ -88,6 +91,7 @@
 6. ✅ Add all Papers 000-007a to references
 
 **013A is now properly grounded.** Every claim is either:
+
 - [Layer A] Cited to Papers 000-007a with exact theorem numbers
 - [Layer B] Marked as construction with external references (SAT, QI, CT)
 - [Layer C] Marked as conjectural (if any)

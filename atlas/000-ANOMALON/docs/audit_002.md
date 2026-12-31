@@ -22,7 +22,7 @@ No tool here compares an English sentence with a theorem.
 | `capability_catalog_compiler --check` | Open. It needs a file from an old commit that a shallow copy does not have. Not tried in a full copy | |
 | AUD-012, replayed true positives | Open. Dropping repeats is a design choice for the owner of the gate | |
 | AUD-021, two illustrations | Unchanged. They are described as illustrations | |
-| Targets 029 to 043, ANM-112, 115, 116, GAP-08 | Open. New mathematics or outside evidence, not repairs | [prompts](prompts/campaign_029_043.md) |
+| Targets 029 to 043, ANM-112, 115, 116, GAP-08 | Not part of this work: new mathematics or outside evidence, not repairs. Target 032 was answered separately by [ANM-129](../paper_claim_ledger.md#anm-129) to [ANM-133](../paper_claim_ledger.md#anm-133), and [PR 1932](https://github.com/dbccpage/omega_codex/pull/1932) records answers to more of them | [prompts](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/campaign_029_043.md) |
 
 ## Limits of the bridges
 
@@ -114,7 +114,10 @@ Each note says near its top what is proved.
   `coda_07` (parentheses missing in $(L_N + R_N)/2$).
 - Aleph has many files outside its default target that do not build, among them `Aleph.Sciences`. The target `AnomalonCosmosStudies`
   points at a folder that does not exist.
-- `docs/coverage_ledger.md` and `docs/change_register.md` were removed from main on 2026-12-31. Links here now point at their last version in Git history.
+- Several files in `docs` (among them the coverage ledger, change register, verification receipts and the campaign prompts) were removed from
+  main on 2026-12-31. Links here now point at their last version in Git history.
+- [PR 1926](https://github.com/dbccpage/omega_codex/pull/1926) was merged, but a later merge dropped its ledger rows ANM-126 to ANM-128 and an import that
+  the core package needs. The import is restored here. [PR 1931](https://github.com/dbccpage/omega_codex/pull/1931) restores the rows.
 
 ## Checks
 
@@ -122,7 +125,7 @@ Lean 4.35.0, Mathlib v4.35.0, Linux x86-64.
 
 | Command | Folder | Result |
 |---|---|---|
-| `lake build` | `atlas/000-ANOMALON/lean4` | exit 0, 61 jobs |
+| `lake build` | `atlas/000-ANOMALON/lean4` | exit 0, 63 jobs |
 | `lake build` | `atlas/000-ANOMALON/lean4/mathlib` | exit 0, 9089 jobs |
 | `lake build` | `fm/lean` | exit 0, 145 jobs |
 | `StatementCensus.lean` on the eight new modules | both packages | exit 0, no flags |

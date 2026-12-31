@@ -1,0 +1,477 @@
+[
+ {
+  "target": "Array.isEqvAux.congr_simp",
+  "script": "intros; simp_all",
+  "confirmed": true
+ },
+ {
+  "target": "Array.appendList_cons",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Array.mem_push_of_mem",
+  "script": "intros; simp_all [Array.forIn'_eq_forIn', Array.mem_def, List.forIn'_toArray, Array.forIn'.loop.congr_simp, Array.mem_toArray, List.mem_toArray, Array.getElem_mem, List.push_append_toArray]",
+  "confirmed": true
+ },
+ {
+  "target": "Array.prod_append_nat",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Array.map_zipWith",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Array.zipWith_comm_of_comm",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "BitVec.eq_iff_eq_of_inv",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "BitVec.sub_add_comm",
+  "script": "intros; grind [BitVec.sub_sub, BitVec.add_sub_cancel, BitVec.sub_add_cancel, BitVec.eq_sub_iff_add_eq, BitVec.sub_eq_iff_eq_add, BitVec.add_neg_eq_sub, BitVec.sub_eq_add_neg, BitVec.sub_neg]",
+  "confirmed": true
+ },
+ {
+  "target": "BitVec.getElem_and",
+  "script": "intros; apply Nat.testBit_and <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "BitVec.none_eq_getElem?_iff",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "List.toByteArray_nil",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int.dvd_eq_true_of_mod_eq_zero",
+  "script": "intros; rw [Int.dvd_iff_emod_eq_zero] <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "Int.Nonneg.pow",
+  "script": "intros; apply Int.pow_nonneg <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Std.Iter.filterWithPostcondition_eq_toIter_filterMapWithPostcondition_toIterM",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.IterM.toList_filterMapM_eq_toList_filterMapWithPostcondition",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.Iterators.Types.Flatten.IsPlausibleStep.innerDone_flatMap",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.Iter.allM_pure",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.IterM.findSomeM?_pure",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "List.flatten_singleton",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "List.get_eq_getElem",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "List.max?_cons'",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "List.allM_nil",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "List.foldrM_wfParam",
+  "script": "intros; rw [List.unattach_attach] <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "List.zipIdx_eq_cons_iff",
+  "script": "intros; grind [List.range'_eq_cons_iff, List.range'_succ, List.zipIdx_eq_zip_range', List.zip_eq_cons_iff]",
+  "confirmed": true
+ },
+ {
+  "target": "List.drop_append_length",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Array.flatMap_empty",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "List.foldrM_toArray",
+  "script": "intros; apply Array.foldrM_eq_reverse_foldlM_toList <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.add_one_sub_one",
+  "script": "intros; apply Nat.succ_sub_succ_eq_sub <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.ctor_eq_zero",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.mul_zero",
+  "script": "intros; apply Function.comp_apply <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.mul_zero",
+  "script": "intros; apply Nat.ctorIdx_zero <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.add_left_max_self",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.div_div_div_eq_div",
+  "script": "intros; simp_all [Nat.div_div_eq_div_mul, Nat.divExact_eq_div, Nat.mul_div_assoc, Nat.div_mul_cancel, Nat.mul_div_cancel', Nat.div_le_self, Nat.div_one, Nat.mul_div_mul_left]",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.div_div_div_eq_div",
+  "script": "intros; simp_all [Nat.gcd_div, Nat.div_div_eq_div_mul, Nat.divExact_eq_div, Nat.mul_div_assoc, Nat.div_mul_cancel, Nat.mul_div_cancel', Nat.div_le_self, Nat.gcd_div_gcd_div_gcd_of_pos_left]",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.mod_two_not_eq_one",
+  "script": "intros; omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.self_add_pred",
+  "script": "intros; have := @BitVec.ofFin.sizeOf_spec; simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.self_add_pred",
+  "script": "intros; have := @Int.min_add_right; simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.self_add_pred",
+  "script": "intros; have := @Int.sub_lt_sub_of_lt_of_le; simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.self_add_pred",
+  "script": "intros; have := @Nat.add_one_mul; simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.self_add_pred",
+  "script": "intros; have := @Nat.div_eq_of_lt_le; simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.self_add_pred",
+  "script": "intros; have := @Nat.dvd_of_mul_dvd_mul_left; simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.sub_add_sub_cancel",
+  "script": "intros; omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.succ_mul_succ_eq",
+  "script": "intros; apply Nat.succ_mul <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.zero_pow",
+  "script": "intros; simp_all",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.le_min_of_le_of_le",
+  "script": "intros; omega",
+  "confirmed": true
+ },
+ {
+  "target": "Nat.max_zero",
+  "script": "intros; omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int16.ofBitVec_not",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int16.toBitVec_abs",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int32.toBitVec_shiftLeft",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int64.toBitVec_shiftLeft",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "UInt32.toInt32_and",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int16.mul_zero",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int16.ofBitVec_srem",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int32.toInt_ofBitVec",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int32.toNat_toInt",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int64.ofBitVec_lt_iff_slt",
+  "script": "intros; apply Iff.rfl <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Int64.ofBitVec_ofInt",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int64.toInt_sub",
+  "script": "intros; apply BitVec.toInt_sub <;> assumption",
+  "confirmed": true
+ },
+ {
+  "target": "Int64.toUInt64_add",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int8.ofIntLE_int64ToInt",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Int8.toInt_ofInt_of_le",
+  "script": "intros; apply BitVec.toInt_ofInt_eq_self <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "UInt32.toBitVec_toInt32",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "UInt8.toInt8_ofNatLT",
+  "script": "intros; rw [UInt8.ofNatLT_eq_ofNat] <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "Subarray.mkSlice_ric_eq_mkSlice_rcc",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "String.Slice.Pos.prev.congr_simp",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "String.Slice.Pos.lt_sliceTo_iff",
+  "script": "intros; rw [String.Slice.Pos.sliceTo.congr_simp] <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "String.Slice.Pos.slice_le_slice_iff",
+  "script": "intros; rw [\u2190 String.Slice.Pos.ofSlice_le_ofSlice_iff] <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "String.find?_eq_find?_toSlice",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "String.Slice.dropSuffix?_prop_eq_dropSuffix?_decide",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "String.Slice.Pos.revSkip?_eq_map_skipSuffix?",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Sum.LiftRel.mono_left",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Sum.getLeft?_eq_some_iff",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Std.ExtDHashMap.contains_empty",
+  "script": "intros; apply Std.DHashMap.contains_of_isEmpty <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "Std.ExtDTreeMap.Const.get!.congr_simp",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Std.ExtHashMap.getElem?_empty",
+  "script": "intros; apply Std.DHashMap.Const.get?_eq_none <;> (first | assumption | rfl | omega | (simp_all; done) | grind)",
+  "confirmed": true
+ },
+ {
+  "target": "Std.ExtHashMap.getElem_insertManyIfNewUnit_list",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Std.ExtHashMap.getKey!.congr_simp",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Std.ExtHashSet.insertMany.congr_simp",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Std.ExtTreeMap.containsThenInsert.congr_simp",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Std.HashMap.insert_eq_insert",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.HashMap.Raw.getD_insertManyIfNewUnit_list",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Std.HashSet.singleton_eq_insert",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.HashSet.Raw.Equiv.refl",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.HashSet.Raw.forM_eq_forM",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.HashSet.Raw.insert_eq_insert",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.Internal.List.forM_eq_forM_toProd",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Std.Internal.List.isEmpty_filter_not_contains_left",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Std.IterM.Equiv.congr_simp",
+  "script": "intros; grind",
+  "confirmed": true
+ },
+ {
+  "target": "Std.Slice.forIn_iter",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.TreeMap.getElem_unitOfList",
+  "script": "intros; simp",
+  "confirmed": true
+ },
+ {
+  "target": "Std.TreeMap.getKey!_emptyc",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.TreeMap.ofList_eq_insertMany_empty",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.TreeMap.Raw.insertManyIfNewUnit_list_singleton",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.TreeMap.Raw.isEmpty_emptyc",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ },
+ {
+  "target": "Std.TreeSet.get!_emptyc",
+  "script": "intros; (first | constructor | ext) <;> simp_all <;> omega",
+  "confirmed": true
+ }
+]

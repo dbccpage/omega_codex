@@ -1,7 +1,0 @@
-{
-  "files": {
-    "HyperbolicObstruction/ParallelLines.lean": {"blob": "a4d2aa6e853cf290d911f02c6005447487b7f992", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "HyperbolicObstruction/ParallelShift.lean": {"blob": "abc6f809e04fbb861d03a18ffcd4c1187a3a4107", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "HyperbolicObstruction/ParallelSpace.lean": {"blob": "df7919faec1611294cb6566c02e17c9697a3696b", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
-  }
-}

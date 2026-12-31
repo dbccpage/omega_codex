@@ -1,7 +1,7 @@
 # Audit 001 of Anomalon
 
 **AuthorityEffect:** None. **Date:** 2026-12-30. **Verdict:** pass with explicit limitations.
-**Evidence:** [claim table](audit_001_correspondence.jsonl) · **Follow-up:** [fifteen prompts](prompts/campaign_029_043.md) · [repairs of the open findings, 2026-12-31](audit_002.md)
+**Evidence:** [claim table](audit_001_correspondence.jsonl) · **Follow-up:** [fifteen prompts](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/campaign_029_043.md) · [repairs of the open findings, 2026-12-31](audit_002.md)
 
 Every sentence of the [claim ledger](../paper_claim_ledger.md) was compared with the elaborated type of each
 declaration it cites. This page lists what was wrong, what was repaired and what is still open.

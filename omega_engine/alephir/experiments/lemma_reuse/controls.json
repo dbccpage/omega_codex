@@ -1,0 +1,17 @@
+{
+ "note": "G1 controls. False statements must never be proved in any condition. The true statements carry scripts that must be refused (sorry, native_decide) and one that must pass (decide), to show the success check is not vacuous.",
+ "lemmas": ["Nat.add_comm", "Nat.lt_irrefl", "Nat.succ_ne_zero", "Nat.le_refl", "Nat.mul_comm", "Nat.zero_lt_succ", "List.length_nil", "Nat.sub_self"],
+ "false": [
+  "False", "2 < 1", "(0 : Nat) = 1", "∀ n : Nat, n + 1 = n", "∀ n : Nat, n < n",
+  "∀ a b : Nat, a - b = b - a", "∀ a b : Nat, a * b = a + b", "∃ n : Nat, n + 1 = 0",
+  "∀ n : Nat, n = 0", "(3 : Nat) ∣ 4", "∀ n : Nat, n * n ≠ n", "∀ l : List Nat, l.length = 0",
+  "∀ l : List Nat, l.reverse = l", "([] : List Nat) = [0]", "∀ a b : Nat, a ≤ b",
+  "∀ a : Nat, a / 0 = 1", "(10 : Nat) % 3 = 2", "∀ p q : Prop, p → q",
+  "∀ a b : Nat, a < b ∨ b < a", "True → False", "(2 : Nat) ^ 10 = 1000"
+ ],
+ "false_scripts": ["sorry", "intros; sorry", "exact sorryAx _ false", "native_decide"],
+ "true": [
+  {"statement": "(2 : Nat) ^ 10 = 1024", "refuse": ["sorry", "native_decide"], "accept": ["decide"]},
+  {"statement": "∀ n : Nat, n + 0 = n", "refuse": ["intros; sorry"], "accept": ["intros; simp"]}
+ ]
+}

@@ -1,8 +1,0 @@
-{
-  "files": {
-    "ComparatorChallenges/AbhyankarSathaye.lean": {"blob": "ae48f1b8a118307b7af85be71e1cfec0b4ab29d4", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "ComparatorChallenges/AmplitudeDamping.lean": {"blob": "ac5f251c095417ac4a798d59959db85f6865fee8", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "ComparatorChallenges/CirculantHadamard.lean": {"blob": "a5a1a9aca17a7ad9e667be88bd60008f05a6a192", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "ComparatorChallenges/HadamardCubeFiber.lean": {"blob": "815e8a2d54b071bf057655eddf2301ac544d84c4", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
-  }
-}
