@@ -34,6 +34,7 @@ EXPLAINED = {
         "a stored list of duplicate files under omega_engine_government/_law, a folder that no longer exists",
     HERE + "code/contract_migration.json": "this ledger",
     HERE + "code/tests/integration/test_migration.py": "the test of this ledger",
+    HERE + "REPORT_PROGRAMME.md": "the record, which names the module that behaved differently",
 }
 
 
