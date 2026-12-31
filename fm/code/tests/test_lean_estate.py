@@ -143,6 +143,7 @@ class BatchTests(Tree):
         result = select_batch(compose(self.root), "T-1", ["External/repo-main/Algebra"])
         self.assertIsInstance(result, Ok)
         manifest = result.value
+        self.assertEqual(manifest["provenance"]["collection"], "External/repo-main")
         self.assertEqual([d["path"] for d in manifest["dependency_closure"]], ["External/repo-main/Base.lean"])
         self.assertEqual(manifest["statement_candidates"][0]["elsewhere"][0]["path"], "Aleph/Same.lean")
         register = json.loads((self.root / "_lean_processing.json").read_text())
@@ -158,6 +159,34 @@ class BatchTests(Tree):
         result = select_batch(compose(self.root), "T", ["Aleph/Many"])
         self.assertIsInstance(result, Refusal)
         self.assertEqual(result.code, "not_imported")
+
+    def test_invalid_batch_id_is_refused_and_scratch_is_closed(self):
+        deps = compose(self.root)
+        result = select_batch(deps, "CON", ["External/repo-main"])
+        self.assertEqual(result.code, "batch_id")
+        self.assertFalse(Path(deps.scratch.path).exists())
+
+    def test_batch_rejects_mixed_external_collections(self):
+        for repo in ("repo-main", "other-main"):
+            for i in range(25):
+                write(self.root, f"External/{repo}/Algebra/F{i}.lean", f"def f{i} := {i}\n")
+        build(self.root)
+        result = select_batch(compose(self.root), "T", ["External"])
+        self.assertEqual(result.code, "mixed_collections")
+
+    def test_batch_refuses_changed_dependency_before_writing(self):
+        for i in range(50):
+            write(self.root, f"External/repo-main/Algebra/F{i}.lean", f"import Base\ndef f{i} := {i}\n")
+        dependency = "External/repo-main/Base.lean"
+        write(self.root, dependency, "def base := 0\n")
+        build(self.root)
+        register = self.root / "_lean_processing.json"
+        previous = register.read_bytes()
+        write(self.root, dependency, "def base := 1\n")
+        result = select_batch(compose(self.root), "T", ["External/repo-main/Algebra"])
+        self.assertEqual(result.code, "stale_inventory")
+        self.assertFalse((self.root / "_lean_batches").exists())
+        self.assertEqual(register.read_bytes(), previous)
 
 
 class DomainTests(unittest.TestCase):
