@@ -1,0 +1,35 @@
+{
+  "events": [
+    {
+      "tag": "enqueue"
+    },
+    {
+      "tag": "preflight"
+    },
+    {
+      "budget": {
+        "costMicro": 10,
+        "steps": 1,
+        "wallSeconds": 1
+      },
+      "executor": 7,
+      "tag": "start"
+    },
+    {
+      "budget": {
+        "costMicro": 20,
+        "steps": 2,
+        "wallSeconds": 3
+      },
+      "disposition": "succeeded",
+      "tag": "finishExecution"
+    },
+    {
+      "attempt": 1,
+      "disposition": "accepted",
+      "tag": "verify",
+      "verifier": 9
+    }
+  ],
+  "head": "4ec95f9b4f1cbddcd02c334d9be3c80768562d5a4f654d6d84db17ed9d2dcc69"
+}
