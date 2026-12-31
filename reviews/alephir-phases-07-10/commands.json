@@ -1,0 +1,121 @@
+{
+  "environment": {
+    "tree": "/workspace/alephir-pinned",
+    "lean_version": "4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "rust_toolchain": "1.97.0 (2d8144b78)",
+    "python": "3.13.5 (full and final fixture tests); 3.12.14 (some first witnesses and PostgreSQL lab)",
+    "postgresql": "16.2 + bundled vector extension",
+    "sqlite_lab": "3.46.1",
+    "cpu_quota": "2 CPUs",
+    "trust": "Local repository and authored fixtures. bwrap and unshare refused writes to the user-namespace UID map. No external Lean projects, macros or initializers were executed."
+  },
+  "checks": [
+    {
+      "command": "git ls-remote https://github.com/dbccpage/omega_codex.git refs/heads/main",
+      "result": "ebffb2e0442ab293da4ffdec5bf6c3fd5c589546"
+    },
+    {
+      "command": "git worktree add --detach --no-checkout /workspace/alephir-pinned ebffb2e0442ab293da4ffdec5bf6c3fd5c589546",
+      "result": "Verified detached HEAD after the sparse checkout"
+    },
+    {
+      "command": "lake -Kjobs=2 build aleph-export-ir aleph-blind-replay",
+      "cwd": "fm/lean",
+      "log": "logs/lean-tools.log",
+      "exit": 0
+    },
+    {
+      "command": "lake -Kjobs=2 build AlephIR aleph-demand-check NormalFormsAlephIR AlephCore 'Aleph.\u00ab0.0.0.0.1.Mark\u00bb' <11 frozen split modules>",
+      "cwd": "fm/lean",
+      "log": "logs/lean-aggregate.log",
+      "exit": 1,
+      "result": "Core target failed. All eleven split modules built."
+    },
+    {
+      "command": "lake -Kjobs=2 build AlephIR aleph-demand-check NormalFormsAlephIR",
+      "cwd": "fm/lean",
+      "log": "logs/lean-targets.log",
+      "exit": 0
+    },
+    {
+      "command": "lean repro/faithful_projection.lean",
+      "environment": "LEAN_PATH points to the pinned fm/lean build",
+      "log": "logs/faithful-projection.log",
+      "exit": 0
+    },
+    {
+      "command": "cargo +1.97.0 fetch --locked --manifest-path src/alephir/Cargo.toml",
+      "log": "logs/cargo-fetch.log",
+      "exit": 0
+    },
+    {
+      "command": "cargo +1.97.0 test --offline --locked -j 2 --manifest-path src/alephir/Cargo.toml",
+      "environment": "CARGO_PROFILE_DEV_DEBUG=0 CARGO_PROFILE_TEST_DEBUG=0 CARGO_INCREMENTAL=0",
+      "log": "logs/rust-suite.log",
+      "exit": 101
+    },
+    {
+      "command": "Run the compiled r7_phase04_accounting, r8_phase05_import_header and r9_phase05_sync test binaries with --test-threads=2",
+      "log": "logs/rust-remaining.log",
+      "result": "23 passed"
+    },
+    {
+      "command": "Run r6_phase03_storage with --exact c_ingest_time_budget_mid_batch_counts_only_durable_rows --test-threads=1",
+      "log": "logs/rust-timing-rerun.log",
+      "exit": 101
+    },
+    {
+      "command": "cargo +1.97.0 build --offline --locked --release -j 2 --manifest-path src/alephir/Cargo.toml --bin aleph-ir",
+      "log": "logs/rust-release.log",
+      "exit": 0
+    },
+    {
+      "command": "python -m pytest -q -ra -p no:cacheprovider tests",
+      "cwd": "omega_engine/alephir",
+      "environment": "Python 3.13, Lean 4.35, debug ALEPH_IR_BIN and pinned ALEPH_EXPORT_IR_BIN",
+      "log": "logs/python-suite.log"
+    },
+    {
+      "command": "python -m pytest -q -ra -p no:cacheprovider tests/test_phase08_audit_live.py tests/test_phase07_level_kernel_agreement.py",
+      "cwd": "omega_engine/alephir",
+      "environment": "Optimized Rust binary and pinned exporter",
+      "log": "logs/python-phase07-08.log",
+      "exit": 0,
+      "result": "9 passed"
+    },
+    {
+      "command": "python -m pytest -q -ra -p no:cacheprovider tests/test_phase10_blind_replay.py -k 'only_read or flipped_binder or dependency_proof'",
+      "cwd": "omega_engine/alephir",
+      "log": "logs/python-mark-focus.log",
+      "exit": 0,
+      "result": "6 passed, 17 deselected"
+    },
+    {
+      "command": "bash omega_engine/alephir/experiments/schema_mining/run_phase09.sh /workspace/alephir-release-audit/runtime/phase09",
+      "log": "logs/phase09-rerun.log"
+    },
+    {
+      "command": "python -I omega_engine/alephir/experiments/blind_replay/run_phase10.py /workspace/alephir-release-audit/runtime/phase10",
+      "log": "logs/phase10-rerun.log"
+    },
+    {
+      "command": "python repro/check_sqlite.py --tree /workspace/alephir-pinned --work runtime",
+      "log": "logs/sqlite-plans.json",
+      "exit": 0
+    },
+    {
+      "command": "python repro/check_postgres.py --tree /workspace/alephir-pinned --pg-bin <pgserver pginstall/bin> --work runtime",
+      "log": "logs/postgres-drill.json",
+      "result": "Verified local logical restore and synchronous promotion; codex_derivations schema blocked on btree_gist."
+    }
+  ],
+  "snapshot_at_utc": "2026-12-30T17:12:29.707395+00:00",
+  "handoff_status": {
+    "phase09_aleph": "reproduced",
+    "phase09_init": "running at evidence cutoff",
+    "phase10_module_count_at_cutoff": 3,
+    "phase10": "partial reproduction, full sweep still running at cutoff",
+    "whole_python_suite": "see test log at cutoff",
+    "tracked_git_diff": "clean"
+  }
+}
