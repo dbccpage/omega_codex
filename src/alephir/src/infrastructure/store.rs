@@ -16,7 +16,7 @@ use crate::domain::expr::{canonical_json, node_content_key, ExprInterner, Struct
 use crate::domain::families::{self, FamilyKey, FamilyMetric, FamilyRepository};
 use crate::domain::ir_keys::{
     build_scope_parts, record_dep_pairs, BackfillReport, DeclarationSummary, DepHub, DepNodeInfo,
-    DependencyPairs, FamilyAnalysisReport, FamilyCluster, QueryFilter, CORPUS_CONTRACT_VERSION,
+    DependencyPairs, FamilyAnalysisReport, FamilyCluster, QueryFilter,
 };
 use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use crate::infrastructure::sqlite_ffi::{SqliteDb, Stmt, TxGuard};
@@ -640,11 +640,12 @@ impl CorpusStore {
         compiler_identity: &str,
         exporter_identity: &str,
         proof_body_policy: &str,
+        contract: &str,
         seen: usize,
         inserted: usize,
     ) -> Result<(), EngineError> {
         let tx = self.db.begin_immediate()?;
-        self.record_snapshot(snapshot_digest, compiler_identity, exporter_identity, proof_body_policy, seen, inserted)?;
+        self.record_snapshot(snapshot_digest, compiler_identity, exporter_identity, proof_body_policy, contract, seen, inserted)?;
         let mut up = self.db.prepare("UPDATE declaration SET pending_generation=NULL WHERE pending_generation=?")?;
         up.bind_i64(1, generation)?;
         let _ = up.step()?;
@@ -674,6 +675,7 @@ impl CorpusStore {
         compiler_identity: &str,
         exporter_identity: &str,
         proof_body_policy: &str,
+        contract: &str,
         seen: usize,
         inserted: usize,
     ) -> Result<(), EngineError> {
@@ -684,7 +686,7 @@ impl CorpusStore {
         snap.bind_text(2, compiler_identity)?;
         snap.bind_text(3, exporter_identity)?;
         snap.bind_text(4, crate::domain::expr::REPRESENTATION_VERSION)?;
-        snap.bind_text(5, CORPUS_CONTRACT_VERSION)?;
+        snap.bind_text(5, contract)?;
         snap.bind_text(6, proof_body_policy)?;
         snap.bind_i64(7, seen as i64)?;
         snap.bind_i64(8, inserted as i64)?;

@@ -140,6 +140,8 @@ pub struct IngestReport {
     pub schema_version: i32,
     pub representation_version: String,
     pub corpus_contract_version: String,
+    /// Whether the caller named the toolchain (`--compiler`); export records do not.
+    pub compiler_identity_status: String,
     pub snapshot_digest: String,
     pub compiler_identity: String,
     pub exporter_identity: String,

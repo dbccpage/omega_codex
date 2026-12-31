@@ -1771,8 +1771,18 @@ fn parse_corpus_source(
                 i += 2;
             }
             "--jsonl" => {
-                jsonl.push(PathBuf::from(parse_str_flag("--jsonl", args.get(i + 1))?));
+                // `--jsonl a b c` (the usage text's `<file>...`, phase 10.1F)
+                // and repeated `--jsonl a --jsonl b` both work.
+                let first = parse_str_flag("--jsonl", args.get(i + 1))?;
+                if first.starts_with("--") {
+                    return Err(emit_error("usage", format!("--jsonl needs a file, got {first}")));
+                }
+                jsonl.push(PathBuf::from(first));
                 i += 2;
+                while i < args.len() && !args[i].starts_with("--") {
+                    jsonl.push(PathBuf::from(&args[i]));
+                    i += 1;
+                }
             }
             other => match extra(other, args.get(i + 1)) {
                 Some(Ok(())) => i += 2,

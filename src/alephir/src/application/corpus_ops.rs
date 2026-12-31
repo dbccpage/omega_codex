@@ -91,6 +91,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut hasher = Sha256::new();
     let mut input_bytes_read: usize = 0;
     let mut seen: usize = 0;
+    let mut contracts: std::collections::BTreeSet<&'static str> = std::collections::BTreeSet::new();
     let mut inserted: usize = 0;
     let mut duplicates: usize = 0;
     let mut deps_inserted: usize = 0;
@@ -280,6 +281,11 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             .unwrap_or(level_params.len() as i64);
         // shared-dag/v1 (phase 10.1B): intern the node table directly, never
         // expanding it to a tree.
+        contracts.insert(match (schema_version, crate::domain::shared_expr::is_shared(obj)) {
+            (1, _) => CORPUS_CONTRACT_VERSION,
+            (_, false) => "export-ir-v2",
+            (_, true) => "export-ir-v2+shared-dag/v1",
+        });
         let shared = if crate::domain::shared_expr::is_shared(obj) {
             match crate::domain::shared_expr::SharedView::of(obj) {
                 Ok(v) => Some(v),
@@ -607,6 +613,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     }
 
     let snapshot_digest = format!("sha256:{}", sha256_hex(&hasher.finalize()));
+    // Phase 10.1F: the contract recorded is the one of the records read, not
+    // a constant (v2 exports were labelled export-ir-v1).
+    let contract = contracts.iter().cloned().collect::<Vec<_>>().join(",");
     drop(stmts);
     store.publish_generation(
         generation,
@@ -615,6 +624,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         &cfg.compiler_identity,
         &cfg.exporter_identity,
         &cfg.proof_body_policy,
+        &contract,
         seen,
         inserted,
     )?;
@@ -623,9 +633,10 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         db_path: cfg.db_path.to_string_lossy().into_owned(),
         schema_version: SCHEMA_VERSION,
         representation_version: REPRESENTATION_VERSION.to_owned(),
-        corpus_contract_version: CORPUS_CONTRACT_VERSION.to_owned(),
+        corpus_contract_version: contract,
         snapshot_digest,
         compiler_identity: cfg.compiler_identity.clone(),
+        compiler_identity_status: if cfg.compiler_identity.trim().is_empty() { "not-given: pass --compiler; nothing in the records names the toolchain" } else { "given by --compiler" }.to_owned(),
         exporter_identity: cfg.exporter_identity.clone(),
         declarations_seen: seen,
         declarations_inserted: inserted,
@@ -1071,7 +1082,14 @@ mod tests {
         real_ax["deps_value_status"] = json!("not-applicable");
         let corpus = format!("{stub}\n{real_ax}\n");
         let out = ingest_jsonl(Cursor::new(corpus), &cfg(&db_path)).expect("no engine error");
-        assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{out:?}");
+        // phase 10.1F: v2 records are recorded as export-ir-v2, not export-ir-v1
+        match &out {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.corpus_contract_version, "export-ir-v2");
+                assert_eq!(r.compiler_identity_status, "given by --compiler");
+            }
+            other => panic!("{other:?}"),
+        }
         let kind_hits = |kind: &str| match query_declarations(
             &db_path,
             &QueryFilter {

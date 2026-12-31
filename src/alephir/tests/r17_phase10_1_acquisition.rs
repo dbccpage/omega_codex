@@ -163,3 +163,31 @@ fn dataset_admits_verified_tasks_keeps_families_together_and_is_reproducible() {
     std::fs::write(acq.join("families.json"), "[]").unwrap();
     assert!(matches!(dataset(&acq, &d.join("ds4"), None), MathematicalOutcome::Refused(r) if r.code == "acquisition-changed"));
 }
+
+/// Phase 10.1F: `normal-forms --jsonl a b` reads both files, exactly as
+/// `--jsonl a --jsonl b`; `--jsonl` followed by a flag is refused.
+#[test]
+fn normal_forms_takes_several_files_after_one_jsonl_flag() {
+    let d = tmp("nf");
+    let a = d.join("a.jsonl");
+    let b = d.join("b.jsonl");
+    std::fs::write(&a, rec("A.t", "M1", "theorem", "P", "pA").to_string() + "\n").unwrap();
+    std::fs::write(&b, rec("B.t", "M2", "theorem", "P", "pB").to_string() + "\n").unwrap();
+    let bin = PathBuf::from(env!("CARGO_BIN_EXE_aleph-ir"));
+    let run = |args: &[&str]| {
+        let o = std::process::Command::new(&bin).arg("normal-forms").args(args).output().unwrap();
+        (o.status.code(), serde_json::from_slice::<Value>(&o.stdout).unwrap_or(Value::Null))
+    };
+    let (a_s, b_s) = (a.to_str().unwrap(), b.to_str().unwrap());
+    let (c1, one) = run(&["--jsonl", a_s, b_s]);
+    let (c2, two) = run(&["--jsonl", a_s, "--jsonl", b_s]);
+    assert_eq!(c1, Some(0), "{one}");
+    assert_eq!(c1, c2);
+    let strip = |v: &Value| { let mut v = v.clone(); v["payload"].as_object_mut().map(|m| m.remove("elapsed_us")); v };
+    assert_eq!(strip(&one), strip(&two));
+    assert_eq!(one["payload"]["declarations"], 2, "{one}");
+    let (c3, _) = run(&["--jsonl", "--limit", "5"]);
+    assert_ne!(c3, Some(0));
+    let (c4, _) = run(&["--jsonl", a_s, b_s, "--bogus", "1"]);
+    assert_ne!(c4, Some(0));
+}
