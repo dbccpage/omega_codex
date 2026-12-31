@@ -2,6 +2,20 @@
 
 **AuthorityEffect:** None.
 
+## 1.14 (2026-12-31)
+
+**Proved.** [LearningLawsFromRefutations](lean4/LearningLawsFromRefutations.lean): ANM-159 to ANM-163, the answer to target 039.
+The full file replaced a stub in [PR 1934](https://github.com/dbccpage/omega_codex/pull/1934) and built as committed
+(Lean 4.35.0, no Mathlib). It is now a root of the core package.
+
+**Corrected.** ANM-134 to ANM-153 were compared with their Lean statements. No theorem is wrong. Two sentences were false as
+worded (ANM-143 and ANM-147, the second also in the paper), and others left out a condition or said more than was proved. The list is in
+[the review](docs/whats_under_aleph.md#j-review-of-the-files-added-on-30-and-31-december).
+
+**Links.** `docs/ANSWER.md` is now `docs/whats_under_aleph.md`.
+
+**Not changed.** ANM-112, 115 and 116 stay open.
+
 ## 1.13 (2026-12-31)
 
 **Proved.** ANM-154 to ANM-157: the pairs of files that audit 001 matched by reading are now joined by proofs.
@@ -86,7 +100,7 @@ main prompt, that menu steps end when nothing else happens. The theorem uses nei
 **PROVED.** [SettledDemands](lean4/SettledDemands.lean) and the
 [bridge to ANM-023](lean4/AnomalonV000.lean) support ANM-126 through ANM-128. Section 7 covers
 the two endpoints, transcript lower bound and changes of report. Section 3 separates the adaptive
-example from the OR lower bound. The [review](docs/ANSWER.md) gives the active pair cost by hand,
+example from the OR lower bound. The [review](docs/whats_under_aleph.md) gives the active pair cost by hand,
 the limits of transfer and the AlephIR replay decision. Apeiron gains the suffix example.
 
 **CHECKED.** Lean 4.35.0 core builds and the [axiom audit](lean4/AxiomAudit.lean) passed.
