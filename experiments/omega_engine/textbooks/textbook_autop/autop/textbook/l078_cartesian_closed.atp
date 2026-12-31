@@ -1,0 +1,47 @@
+// L078: Cartesian Closed Categories
+// Domain: Category Theory / Logic — Monoid algebra, Heyting algebras, exponential objects
+// Dependency: L060 (Category Theory), L033 (Logic)
+//
+// Mapping:
+//   category CCC                -> category with products, terminal object, exponentials
+//   operator exponential        -> B^A: internal hom, right adjoint to × A
+//   morphism curry              -> f: A × B -> C ↦ curry(f): A -> C^B
+//   operator monoid_algebra     -> free monoid on generators with concatenation
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Cartesian Closed Category
+// ////////////////////////////////////////////////////////////////////////////
+category CCC where
+  object Terminal
+  object Product
+  object Exponential
+  proof terminal : exists 1, forall A, unique_morphism_A_to_1
+  proof products : forall A B, exists A_times_B_with_projections
+  proof exponentials : forall A B, exists B_pow_A_with_eval
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Exponential Object — Internal Hom
+// ////////////////////////////////////////////////////////////////////////////
+operator exponential : CCC -> CCC where
+  exponential(A, B) = B_pow_A
+  proof adjunction : forall A, minus_times_A_left_adjoint_to_pow_A
+  proof eval : forall B_pow_A A, eval_B_pow_A_times_A_to_B
+  proof lambda_calculus : forall CCC, internal_language_is_simply_typed_lambda_calc
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Currying — Exponential Transpose
+// ////////////////////////////////////////////////////////////////////////////
+morphism curry : CCC -> CCC where
+  curry(f) = f_curried
+  proof bijection : forall f A_times_B_to_C, curry_uncurry_eq_id
+  proof natural : forall f g, curry_f_compose_g_eq_curry_composition
+  proof heyting : forall Omega, Sub_X_ccc_gives_Heyting_algebra
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Monoid Algebra — Free Construction
+// ////////////////////////////////////////////////////////////////////////////
+operator monoid_algebra : CCC -> CCC where
+  monoid_algebra(S) = free_monoid_S
+  proof associativity : forall a b c, concat_a_concat_b_c_eq_concat_concat_a_b_c
+  proof unit : exists epsilon, concat_epsilon_a_eq_a_eq_concat_a_epsilon
+  proof universal : forall f_S_to_M monoid_M, unique_extension_to_monoid_hom

@@ -1,0 +1,37 @@
+{
+  "original_file": "solve_0e61b781.prompt",
+  "composted_at": "2026-03-07T04:12:06.247487+00:00",
+  "run_id": "0e61b781-3a8d-4514-b7a0-b07af82805ee",
+  "fingerprint": "88937dd810cdaadf",
+  "failure_categories": [
+    "incomplete_proof",
+    "missing_component(hubbard_stratonovich)",
+    "missing_component(constrained_path)",
+    "missing_component(unit_test)"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.2,
+    "quality": 0.1,
+    "reason": "The submission fails to provide the proof it sets out to construct. The central algorithm, Constrained-Path Auxiliary-Field Quantum Monte Carlo, is entirely absent from the provided code under the 'BEST PROOF' heading. The proof correctly defines the Hamiltonian for the 2-site Hubbard model but stops there, omitting the Hubbard-Stratonovich transformation, the imaginary time propagation of walkers, the constrained-path condition (`<psi_T | phi> > 0`), the population control, and the energy measurement. This is not a logical gap; it is a complete omission of the proof's core logic. The submission's own internal critique correctly identifies this as a 'logical void'. A preamble to a proof is not the proof itself.",
+    "failure_modes": [
+      "incomplete_proof",
+      "missing_component(hubbard_stratonovich)",
+      "missing_component(constrained_path)",
+      "missing_component(unit_test)"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7233746898888129,
+    "coherence": 0.8719236564540432,
+    "decidability": 0.2766253101111871,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

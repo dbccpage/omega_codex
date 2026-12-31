@@ -1,0 +1,42 @@
+// L077: Comonad (Bayesian Mechanics)
+// Domain: Category Theory / Bayesian Mechanics — Markov blankets, active inference, comonadic structure
+// Dependency: L076 (Monad), L060 (Category Theory)
+//
+// Mapping:
+//   operator comonad             -> (W, ε, δ): extract + duplicate + extend
+//   morphism extract             -> ε: W(A) -> A, perception / observation
+//   morphism duplicate           -> δ: W(A) -> W(W(A)), context nesting
+//   morphism extend              -> cobind: (W(A) -> B) -> (W(A) -> W(B)), active inference
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Comonad — Dual of Monad
+// ////////////////////////////////////////////////////////////////////////////
+operator comonad : HilbertSpace -> HilbertSpace where
+  comonad(W) = extract_duplicate_extend
+  proof counit_law : forall W_a, extract_duplicate_eq_id
+  proof coassociativity : forall W_a, duplicate_duplicate_eq_W_duplicate_duplicate
+  proof extract_extend : forall f, extract_extend_f_eq_f
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Extract — Observation / Perception
+// ////////////////////////////////////////////////////////////////////////////
+morphism extract : HilbertSpace -> HilbertSpace where
+  extract(W_a) = a
+  proof markov_blanket : forall agent, extract_reads_sensory_states_at_blanket
+  proof natural : forall f W_a, f_extract_eq_extract_W_f
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Duplicate — Context Nesting
+// ////////////////////////////////////////////////////////////////////////////
+morphism duplicate : HilbertSpace -> HilbertSpace where
+  duplicate(W_a) = W_W_a
+  proof coassociative : forall W_a, duplicate_duplicate_eq_map_duplicate_duplicate
+  proof hierarchical : forall blanket, nested_blankets_form_markov_tower
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Extend — Active Inference
+// ////////////////////////////////////////////////////////////////////////////
+morphism extend : HilbertSpace -> HilbertSpace where
+  extend(f, W_a) = W_b
+  proof free_energy : forall agent, extend_minimizes_variational_free_energy
+  proof composition : forall f g, extend_f_compose_extend_g_eq_extend_f_compose_extend_g

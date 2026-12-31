@@ -1,0 +1,33 @@
+{
+  "original_file": "solve_e87ccc8c.prompt",
+  "composted_at": "2026-03-07T05:44:06.429392+00:00",
+  "run_id": "e87ccc8c-ce62-40f6-a444-ed865db0187e",
+  "fingerprint": "4c3254b6001d126a",
+  "failure_categories": [
+    "H^1 semantic detachment",
+    "H^2 formal bound violation"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.1,
+    "reason": "The submission is a catastrophic failure as a proof. It fails on every single requirement of the problem statement due to fundamental misunderstandings of both the fermion sign problem and the mechanics of cluster algorithms.\n\n1.  **Semantic Detachment from the Core Problem (H^1):** The proof's most egregious flaw is its redefinition of the fermion sign. Instead of addressing the non-local, topological sign arising from worldline permutations (`sign(Permutation(C))`), it substitutes a trivial, local property: the parity of the total number of occupied sites. This 'synthetic sign' has no connection to fermion statistics. The proof does not solve the fermion sign problem; it solves a different, trivial problem of its own invention, and then fails even at that.\n\n2.  **Violation of Weight Invariance (H^2):** The central principle of any cluster algorithm is that the cluster flip must leave the Boltzmann weight `W(C) = exp(-S[C])` invariant. The proposed flip operation\u2014inverting all sites covered by a cluster's plaquettes\u2014blatantly violates this. A plaquette on the boundary of a cluster, sharing sites with the cluster but not belonging to it, will have its action contribution changed by the flip. This invalidates the entire cancellation scheme, as `W(C') \u2260 W(C)`. The proof asserts invariance without proof, and the assertion is false.\n\n3.  **Internal Inconsistency:** The proof is incorrect even on its own flawed terms. It claims that flipping a 'meron' (a cluster with an odd number of plaquettes) will flip its synthetic sign. An analysis of the operation shows that the change in the total number of occupied sites is always an even number, meaning the parity (and thus the synthetic sign) is *invariant*, not inverted. The cancellation `sign(C)W(C) + sign(C')W(C') = 0` would fail even if the weights were invariant.\n\n4.  **Unsupported Conclusion:** The final claim\u2014that the zero-meron sector is positive-definite\u2014rests on the unproven and false assertion that any configuration with a negative sign must contain a meron. A simple counterexample (a configuration with a single occupied site) has a negative synthetic sign but contains no interacting plaquettes, and therefore no merons. The argument is both circular and demonstrably false.\n\nIn summary, this submission presents a veneer of formal structure (Rust code, lemmas) over a complete void of correct mathematical reasoning. It fails to define the problem correctly, fails to construct a valid algorithm, and fails to prove its own incorrect claims.",
+    "failure_modes": [
+      "H^1 semantic detachment",
+      "H^2 formal bound violation"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7087683531983674,
+    "coherence": 0.8924821503569929,
+    "decidability": 0.2912316468016326,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

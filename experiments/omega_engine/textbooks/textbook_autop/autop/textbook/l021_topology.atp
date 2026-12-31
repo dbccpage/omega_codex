@@ -1,0 +1,47 @@
+// L021: Topology (Point-Set)
+// Domain: Topology — Open sets, continuity, compactness, nowhere dense, dense sets
+// Dependency: L020 (Category Basics / Sets)
+//
+// Mapping:
+//   category TopologicalSpaces  -> spaces with open set axioms
+//   operator interior_closure   -> int(A), cl(A) operators
+//   morphism continuous_map     -> preimage of open is open
+//   manifold MetricSpace        -> topology induced by distance function
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Topological Spaces — Open Set Axioms
+// ////////////////////////////////////////////////////////////////////////////
+category TopologicalSpaces where
+  object HausdorffSpace
+  object CompactSpace
+  object ConnectedSpace
+  proof open_axioms : forall tau, empty_and_X_open_and_closed_under_union_intersection
+  proof basis_generates : forall basis_B, tau_B_is_topology
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Interior and Closure — Kuratowski Operators
+// ////////////////////////////////////////////////////////////////////////////
+operator interior_closure : TopologicalSpaces -> TopologicalSpaces where
+  interior_closure(A) = int_A_and_cl_A
+  proof interior_is_open : forall A, int_A_is_largest_open_subset_of_A
+  proof closure_is_closed : forall A, cl_A_is_smallest_closed_superset_of_A
+  proof nowhere_dense : forall A, A_nowhere_dense_iff_int_cl_A_eq_empty
+  proof dense : forall A, A_dense_iff_cl_A_eq_X
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Continuous Map — Topological Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism continuous_map : TopologicalSpaces -> TopologicalSpaces where
+  continuous_map(f) = preimage_open_is_open
+  proof composition : forall f g continuous, g_compose_f_continuous
+  proof homeomorphism : forall f bijective_continuous_open, topological_equivalence
+  proof rationals_closure : forall Q_in_R, cl_Q_eq_R_so_Q_is_dense
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Metric Space — Distance-Induced Topology
+// ////////////////////////////////////////////////////////////////////////////
+manifold MetricSpace : Dim(100) where
+  section open_ball : MetricSpace
+  section cauchy_sequence : MetricSpace
+  proof metrizable : forall second_countable_regular, admits_compatible_metric
+  proof baire_category : forall complete_metric, countable_intersection_of_dense_open_is_dense

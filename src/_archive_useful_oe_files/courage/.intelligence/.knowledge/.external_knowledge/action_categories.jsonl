@@ -1,0 +1,5 @@
+{"category_id": 1, "category_name": "Obligatory", "arabic_term": "فرض/واجب", "description": "Required; rewarded if done, punished if omitted", "legal_consequence": null, "examples": ["Five daily prayers", "Fasting Ramadan", "Zakat"]}
+{"category_id": 2, "category_name": "Recommended", "arabic_term": "مستحب/سنة", "description": "Rewarded if done, no punishment if omitted", "legal_consequence": null, "examples": ["Extra prayers", "Fasting Mondays", "Charity beyond zakat"]}
+{"category_id": 3, "category_name": "Permissible", "arabic_term": "مباح", "description": "Neither rewarded nor punished", "legal_consequence": null, "examples": ["Eating halal food", "Sleeping", "Walking"]}
+{"category_id": 4, "category_name": "Disliked", "arabic_term": "مكروه", "description": "Not punished but better to avoid", "legal_consequence": null, "examples": ["Wasting water", "Excessive talking in mosque"]}
+{"category_id": 5, "category_name": "Forbidden", "arabic_term": "حرام", "description": "Punished if done, rewarded if avoided", "legal_consequence": null, "examples": ["Murder", "Theft", "Usury", "Alcohol"]}

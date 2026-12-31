@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_2323be48.prompt",
+  "composted_at": "2026-03-07T01:02:26.867629+00:00",
+  "run_id": "2323be48-f3e3-47f3-a996-1ce96a60e643",
+  "fingerprint": "7dbb91e1125409c0",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**SYSTEM RESPONSE**\n\nAs the MASTER \u2014 Final Judge, I will evaluate the proof and render a verdict.\n\n**VERDICT:** COMPOSTED\n\n**EPISTEMIC VALUE:** 0.5\n\n**QUALITY:** 4/10\n\n**REASON:** The proof lacks mat",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7161827516830892,
+    "coherence": 0.8652482269503546,
+    "decidability": 0.2838172483169108,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

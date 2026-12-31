@@ -1,0 +1,24 @@
+{
+  "original_file": "frontier_physics_yang_mills_b44b184b.py",
+  "composted_at": "2026-02-18T23:10:19.511787+00:00",
+  "verdict": {
+    "file_name": "frontier_physics_yang_mills_b44b184b.py",
+    "file_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\hardened_lambdas\\frontier_physics_yang_mills_b44b184b.py",
+    "survives": false,
+    "sbe_score": 0.0,
+    "code_comment_ratio": 5.74,
+    "duplication_ratio": 0.0,
+    "morphism_count": 0,
+    "import_count": 0,
+    "code_lines": 304,
+    "total_lines": 505,
+    "domain": "physics",
+    "digest": "54c42f0c7de8ce65",
+    "reasons": [
+      "SBE 0.00 < 0.85",
+      "Morphisms 0 < 1",
+      "Imports 0 < 1"
+    ],
+    "categorical_flags": []
+  }
+}

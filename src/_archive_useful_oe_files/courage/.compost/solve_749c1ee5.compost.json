@@ -1,0 +1,15 @@
+{
+  "original_file": "solve_749c1ee5.prompt",
+  "composted_at": "2026-03-05T23:58:19.115160+00:00",
+  "run_id": "749c1ee5-c021-40a1-bb12-b7b712eeb8ec",
+  "fingerprint": "768db26759a97d09",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated"
+  },
+  "perception": {},
+  "sbe": {}
+}

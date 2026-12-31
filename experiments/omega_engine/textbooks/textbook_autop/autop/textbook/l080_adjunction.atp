@@ -1,0 +1,46 @@
+// L080: Adjunction
+// Domain: Category Theory — Left/right adjoints, unit/counit, monad induction
+// Dependency: L060 (Category Theory), L076 (Monad)
+//
+// Mapping:
+//   adjunction FreeForget       -> Free ⊣ Forget: algebraic adjunction
+//   morphism unit               -> η: Id_C -> G∘F, unit natural transformation
+//   morphism counit             -> ε: F∘G -> Id_D, counit natural transformation
+//   operator monad_from_adj     -> T = G∘F, μ = GεF: adjunction induces monad
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Adjunction — Free ⊣ Forget
+// ////////////////////////////////////////////////////////////////////////////
+adjunction FreeForget where
+  left Free : Sets -> Algebras
+  right Forget : Algebras -> Sets
+  unit : forall X, eta_X_embeds_X_into_Free_X
+  counit : forall A, epsilon_A_evaluates_Free_Forget_A_in_A
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Unit — Universal Arrow
+// ////////////////////////////////////////////////////////////////////////////
+morphism unit_nat : HilbertSpace -> HilbertSpace where
+  unit_nat(X) = eta_X
+  proof universal : forall f X_to_G_D, exists_unique_f_sharp_F_X_to_D
+  proof triangle_1 : forall F, epsilon_F_compose_F_eta_eq_id_F
+  proof natural : forall h, G_F_h_compose_eta_eq_eta_compose_h
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Counit — Evaluation
+// ////////////////////////////////////////////////////////////////////////////
+morphism counit_nat : HilbertSpace -> HilbertSpace where
+  counit_nat(D) = epsilon_D
+  proof universal : forall g F_C_to_D, exists_unique_g_flat_C_to_G_D
+  proof triangle_2 : forall G, G_epsilon_compose_eta_G_eq_id_G
+  proof natural : forall k, k_compose_epsilon_eq_epsilon_compose_F_G_k
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Monad Induction — T = GF
+// ////////////////////////////////////////////////////////////////////////////
+operator monad_from_adj : HilbertSpace -> HilbertSpace where
+  monad_from_adj(F, G) = T_eq_GF
+  proof unit_is_eta : forall adj, monad_unit_eq_adjunction_unit
+  proof multiplication : forall adj, mu_eq_G_epsilon_F
+  proof associativity : forall T, mu_compose_T_mu_eq_mu_compose_mu_T
+  proof unit_law : forall T, mu_compose_T_eta_eq_id_eq_mu_compose_eta_T

@@ -1,0 +1,21 @@
+{
+  "category": "over_engineering",
+  "type": "suppress",
+  "compact": "over_engineering",
+  "verbose": "avoid over_engineering \u2014 5\u00d7 occurrences detected",
+  "source": "auto_mutation_synthesis",
+  "frequency": 5,
+  "severity": 2,
+  "mutation_rule": {
+    "description": "Constrain to minimal sufficient implementation",
+    "trigger_threshold": 5,
+    "injection_location": "prepend",
+    "injection_text": "### MINIMALITY CONSTRAINT\nImplement the MINIMAL code that satisfies the spec. Do not add features not requested.\nDo not create abstraction layers beyond what the interfaces require.\nSimpler is better. Each added line must justify its existence.",
+    "poison_phrases": [
+      "future extensibility",
+      "could also",
+      "additionally"
+    ]
+  },
+  "created": "2026-03-26T20:21:16.091886+00:00"
+}

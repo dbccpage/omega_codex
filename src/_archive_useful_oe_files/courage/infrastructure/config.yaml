@@ -1,0 +1,489 @@
+# ============================================================================
+# OMEGA ENGINE — MASTER CONFIGURATION
+# ============================================================================
+#
+# ONE FILE. ALL KNOBS. NO HUNTING.
+#
+# This is the single source of truth for every tunable parameter in the
+# Anomalon Kernel pipeline. If a number affects behavior, it lives here.
+#
+# Location: anomalon_kernel/omega_engine.yaml
+# Loaded by: omega_core::config
+# ============================================================================
+# --------------------------------------------------
+# MODELS LOCALLY AVAILABLE
+# ----------------------------------------------------------------------------
+#**Models On My Machine**
+# ollama list
+# ----------------------------------------------------------------------------
+#   codegemma:2b
+#   llama3.2:latest
+#   qwen2.5:0.5b 
+#   gemma3:1b  
+#   gemma3:4b  
+# ----------------------------------------------------------------------------
+# ----------------------------------------------------------------------------
+# GEMINI MODELS AVAILABLE (verified 2026-03-05)
+# ----------------------------------------------------------------------------
+#   gemini-3.1-pro-preview          ← current default (characters)
+#   gemini-3.1-pro-preview-customtools
+#   gemini-3.1-flash-lite-preview
+#   gemini-3.1-flash-image-preview
+#   gemini-3-pro-preview
+#   gemini-3-flash-preview
+#   gemini-3-pro-image-preview
+#   gemini-2.5-flash                  ← stable, proven
+#   gemini-2.5-flash                ← fast + cheap
+#   gemini-2.5-flash-lite
+#   gemini-2.0-flash
+#   gemini-2.0-flash-lite
+#   gemini-embedding-001            ← embeddings only
+# ----------------------------------------------------------------------------
+# CHARACTERS — Who does what, with which LLM
+# ----------------------------------------------------------------------------
+characters:
+  begemot:
+    # The generator. High-entropy exploration. Three cheap shots.
+    # gemini-2.5-pro via API
+    llm: "gemini-2.5-pro"
+    temperature: 0.9
+    max_tokens: 8192
+    count: 3                    # Number of parallel generations
+    role: "generator"
+
+  koroviev:
+    # The satirist. Attacks weak logic. "Valid enough" arbiter.
+    llm: "gemini-2.5-pro"
+    temperature: 0.7
+    max_tokens: 8192
+    role: "adversary"
+
+  woland:
+    # The validator. Structural/semantic integrity.
+    llm: "gemini-2.5-pro"
+    temperature: 0.3
+    max_tokens: 8192
+    role: "validator"
+
+  cartographer:
+    # Maps solutions to invariant archetypes (lambda-library).
+    llm: "gemini-2.5-flash"
+    temperature: 0.2
+    max_tokens: 8192
+    role: "mapper"
+
+  stabilizer:
+    # The stronger model for consolidation (called only when needed).
+    llm: "gemini-2.5-flash"
+    temperature: 0.4
+    max_tokens: 8192
+    role: "consolidator"
+
+  master:
+    # Final acceptance gate. Harsh. Binary.
+    llm: "gemini-2.5-pro"
+    temperature: 0.1
+    max_tokens: 8192
+    role: "judge"
+
+# ----------------------------------------------------------------------------
+# OUTPUT MODE — Lean 4 formal verification vs Rust hardened lambda
+# ----------------------------------------------------------------------------
+output_mode:
+  # "lean" = formal Lean 4 proof output (requires Lean 4 + Mathlib)
+  # "rust" = Rust code output with inline tests (self-contained, reviewable)
+  mode: "rust"
+
+  # Where to land promoted Rust lambdas
+  hardened_lambdas_dir: "omega_core/hardened_lambdas"
+
+  # Rust output settings
+  rust:
+    include_tests: true          # Begemot must include #[cfg(test)] mod tests
+    include_docs: true           # Require /// doc comments on all pub items
+    max_unsafe_blocks: 0         # Zero tolerance for unsafe code
+    banned_crates: ["std::fs", "std::net", "std::process", "reqwest", "tokio::fs"]
+
+  # Lean output settings (preserved for future use)
+  lean:
+    mathlib_required: true
+    sorry_allowed: false
+
+# ----------------------------------------------------------------------------
+# PIPELINE — Round protocol and orchestration
+# ----------------------------------------------------------------------------
+pipeline:
+  # Maximum rounds before forced termination
+  max_rounds: 5
+
+  # Which rounds are adversarial (red team)
+  adversarial_rounds: [2, 3]
+
+  # Which rounds require deliverables (papers, tests, summary)
+  deliverable_rounds: [4, 5]
+
+  # Convergence: stop early if nothing new emerges after N rounds
+  early_stop_after_sterile_rounds: 2
+
+  # How many begemot generations per round
+  begemot_generations_per_round: 3
+
+  # Whether to run cartography after each round (expensive)
+  cartography_every_round: false
+
+  # Run cartography only on these rounds
+  cartography_rounds: [1, 4]
+
+  # Collegial healing loop — iterative refinement via Koroviev/Woland feedback.
+  # Round 0 = scatter (3 Begemots). Rounds 1-N = heal (1 Begemot + critique).
+  # Set max_rounds: 0 to disable (serial death march mode).
+  healing:
+    max_rounds: 3                  # Max healing iterations after Round 0
+    purity_improvement_min: 0.01   # Stop if SBE purity improves less than this
+    purity_drop_revert: true       # Revert to previous round if purity drops
+    api_pause_seconds: 30          # Pause between healing rounds (Gemini rate limit)
+
+# ----------------------------------------------------------------------------
+# SBE — Symmetry Breaking Engine thresholds
+# ----------------------------------------------------------------------------
+sbe:
+  # Hilbert space embedding dimension
+  # Upgraded to 364 to track non-local holographic semantics
+  hilbert_dim: 364
+
+  # Coherence threshold: below this = structural incoherence
+  coherence_threshold: 0.5
+
+  # Entropy threshold: above this = too noisy / too symmetric
+  entropy_threshold: 3.0
+
+  # Distance threshold for similarity detection
+  distance_threshold: 2.0
+
+  # Model used for embeddings (when real embeddings are available)
+  embedding_model: "all-MiniLM-L6-v2"
+
+# ----------------------------------------------------------------------------
+# PROMPT GEOMETRY — Perception layer thresholds
+# ----------------------------------------------------------------------------
+prompt_geometry:
+  # Entropy above this = "coal" (rejected before pipeline entry)
+  entropy_rejection_threshold: 0.8
+
+  # Efficiency floor = 1.0 - entropy (clamped to this minimum)
+  min_efficiency_floor: 0.1
+
+  # Threat level thresholds
+  threat_levels:
+    crystal_max_entropy: 0.3     # Below this = Crystal (pristine)
+    low_max_entropy: 0.5         # Below this = Low threat
+    noise_max_entropy: 0.8       # Below this = Noise
+    # Above noise = Hostile (auto-rejected)
+
+# ----------------------------------------------------------------------------
+# MASTER — Acceptance gate thresholds
+# ----------------------------------------------------------------------------
+master:
+  # Minimum SBE score for acceptance
+  sbe_threshold: 0.6
+
+  # Maximum severe trap alerts allowed (0 = zero tolerance)
+  max_severe_alerts: 0
+
+  # Consecutive rejections before morphism death
+  death_threshold: 3
+
+  # Minimum epistemic value for registry promotion
+  min_epistemic_value_for_promotion: 0.5
+
+  # Minimum quality for registry promotion
+  min_quality_for_promotion: 0.5
+
+# ----------------------------------------------------------------------------
+# FITNESS — Survival metric weights
+# ----------------------------------------------------------------------------
+fitness:
+  # Composite score weights (epistemic priority ordering)
+  weights:
+    epistemic_value: 5.0         # Truth — highest weight
+    quality: 4.0                 # Testability / master approval
+    sbe_yield: 3.0               # Structural coherence
+    genealogical_influence: 3.0  # Children's success
+    morphism_productivity: 2.0   # Composition success
+    pagerank_centrality: 2.0     # Social status in prompt society
+    domain_novelty: 1.0          # Distance from cached solutions
+
+  # Anti-metric weights (subtracted)
+  anti_weights:
+    trap_trigger_rate: 4.0
+    conceptual_loop_count: 2.0   # Per occurrence, capped at 5
+    textbook_regression_rate: 1.5
+
+  # Death conditions
+  death:
+    min_epistemic_value: 0.05    # Below this = dead
+    max_conceptual_loops: 3      # At or above = dead
+    # trap_trigger_rate > quality = dead (ratio-based, no threshold)
+
+  # EMA smoothing factor for fitness updates
+  ema_alpha: 0.3
+
+# ----------------------------------------------------------------------------
+# CONVERGENCE — Fixed-point detection for morphism freezing
+# ----------------------------------------------------------------------------
+convergence:
+  # Number of consecutive stable observations required
+  stability_window: 3
+
+  # Edit distance below this = "stable" (near-identical rewrites)
+  edit_distance_threshold: 0.05
+
+  # SBE variance below this = "stable" (consistent quality)
+  sbe_variance_threshold: 0.01
+
+# ----------------------------------------------------------------------------
+# TRAP DETECTORS — Severity weights
+# ----------------------------------------------------------------------------
+trap_detectors:
+  conceptual_attractor_loop: 1.0      # Fatal — orbiting wastes hours
+  circular_formalism: 0.95            # Near-fatal — disguised tautology
+  elegant_nonsense: 0.9               # Very dangerous — seductive
+  renormalized_restatement: 0.8       # Common, highly deceptive
+  textbook_regression: 0.7            # Expected, manageable
+  dimensional_abstraction_drift: 0.6  # Often precedes attractor loop
+  misapplied_symmetry: 0.5            # Catchable with invariant checks
+  hidden_boundary_condition: 0.4      # Subtle but detectable
+
+  # Alert severity at or above this = "severe" (blocks acceptance)
+  severe_threshold: 0.8
+
+# ----------------------------------------------------------------------------
+# GENEALOGY — PageRank and society parameters
+# ----------------------------------------------------------------------------
+genealogy:
+  # PageRank damping factor
+  pagerank_damping: 0.85
+
+  # PageRank iterations
+  pagerank_iterations: 20
+
+  # Maximum lineage depth to track
+  max_lineage_depth: 50
+
+# ----------------------------------------------------------------------------
+# EPISTEMIC SIEVE — Manifold confidence thresholds
+# ----------------------------------------------------------------------------
+epistemic_sieve:
+  # Manifold confidence for in-domain problems
+  in_manifold_confidence: 0.8
+
+  # Manifold confidence for unknown/out-of-domain problems
+  out_of_manifold_confidence: 0.2
+
+  # Minimum invariant structures to avoid termination
+  min_invariants_for_continuation: 1
+
+  # Disallowed output patterns (hard rejection)
+  disallowed_patterns:
+    - "breakthrough"
+    - "revolutionary"
+    - "fundamental discovery"
+    - "unifying framework"
+    - "elegant solution to the deepest"
+
+# ----------------------------------------------------------------------------
+# STORAGE — File paths (design_rules_document_v000)
+# ----------------------------------------------------------------------------
+storage:
+  knowledge_dir: ".intelligence/.knowledge"
+  # §§9,11: hardened lambdas + registry
+  # NOTE: The canonical lambda library is application/engines/hardened_lambdas/ (668+ files).
+  # Previously pointed to .intelligence/.knowledge/.hardened_lambdas/ which was a dead-end.
+  hardened_lambdas_dir: "application/engines/hardened_lambdas"
+  lambda_registry_file: ".intelligence/.knowledge/.hardened_lambdas/lambda_registry.jsonl"
+  # §13: prompt cache
+  prompt_cache_dir: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache"
+  prompt_fitness_file: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache/prompt_fitness.jsonl"
+  master_journal_file: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache/master_journal.jsonl"
+  hardened_prompt_cache_file: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache/hardened_prompt_cache.jsonl"
+  # §10: promoted prompts
+  promoted_dir: ".intelligence/.promoted_prompts"
+  # §12: universal basis
+  universal_basis_dir: ".intelligence/.knowledge/.universal_basis"
+  prompt_genealogy_file: ".intelligence/.knowledge/prompt_genealogy.jsonl"
+  # §§6-8: transcripts
+  forge_transcripts_dir: ".vault/.forge_transcripts"
+  # Unified execution trace (Bezdomny compost input)
+  trace_file: ".intelligence/.knowledge/unified_oe_trace.jsonl"
+  # Antibodies generated by Bezdomny
+  antibodies_dir: ".intelligence/.antibodies"
+  # Promoted prompts library
+  promoted_prompts_library_file: ".intelligence/.knowledge/.promoted_prompts/promoted_prompts_library.jsonl"
+
+# ----------------------------------------------------------------------------
+# COST — Budget controls
+# ----------------------------------------------------------------------------
+cost:
+  # Maximum API cost per problem (USD)
+  max_cost_per_problem: 0.50
+
+  # Maximum total tokens per pipeline run
+  max_tokens_per_run: 50000
+
+  # Prefer cheap models for exploration, expensive for stabilization
+  escalation_policy: "lazy"       # "lazy" | "eager" | "never"
+
+# ----------------------------------------------------------------------------
+# MODELS — Embedding and inference configuration
+# ----------------------------------------------------------------------------
+models:
+  embedding_provider: "ollama"     # "vertex" | "ollama" | "local"
+  embedding_model: "nomic-embed-text"
+  vector_dimension: 768            # nomic-embed-text outputs 768-dim vectors
+  ollama_base_url: "http://10.142.0.4:11434"
+  batch_size: 100
+
+  # Embedding service (engine/runtime/embedding.rs)
+  embedding_service:
+    default_dimensions: 1536               # matches OpenAI text-embedding-3-small
+    default_model: "text-embedding-3-small"
+
+# ----------------------------------------------------------------------------
+# RULES — Code quality thresholds (rules_registry.md Rule 039)
+# ----------------------------------------------------------------------------
+rules:
+  max_loc: 50
+  max_complexity: 10
+  max_nesting: 3
+  max_args: 5
+  required_docstring: true
+  required_type_hints: true
+
+# ----------------------------------------------------------------------------
+# TIER ROUTING — CosmicTier to LLM backend mapping
+# ----------------------------------------------------------------------------
+tier_routing:
+  preferred_models:
+    hella: "gemini-2.5-flash"
+    behemoth: "gemini-2.5-flash"
+    koroviev: "gemini-2.5-flash"
+    azazello: "gemini-2.5-flash"
+    woland: "gemini-2.5-flash"
+    margarita: "gemini-2.5-flash"
+    yeshua: "gemini-2.5-flash"
+    the_pit: "gemini-2.5-flash"
+
+  # Cost per call (USD)
+  cost_per_call:
+    the_pit: 0.002
+    hella: 0.0
+    behemoth: 0.0
+    koroviev: 0.001
+    azazello: 0.001
+    woland: 0.002
+    margarita: 0.001
+    yeshua: 0.002
+    god: 0.0
+    anomalon: 0.0
+
+  # KAN extension probe (local-first routing)
+  kan_local_model: "qwen2.5:0.5b"
+  kan_magic_gap_threshold: 0.4
+
+# ----------------------------------------------------------------------------
+# LEARNING — Pattern graduation thresholds
+# ----------------------------------------------------------------------------
+learning:
+  enabled: true
+  auto_graduate: false
+  graduation:
+    min_occurrences: 5
+    min_success_rate: 0.95
+    min_cost_savings: 0.10
+    max_complexity_score: 3
+    cooldown_hours: 24
+  metrics:
+    track_cost_savings: true
+    track_token_reduction: true
+    track_latency_improvement: true
+    retention_days: 90
+
+# ----------------------------------------------------------------------------
+# INTERN — Margarita Sandbox Validation & Auditing Rules
+# ----------------------------------------------------------------------------
+intern:
+  non_termination_keywords:
+    - "loop {"
+    - "while true"
+  allowed_mutations:
+    - "&mut UrosGeometry"
+    - "&mut self"
+  unsafe_keywords:
+    - "unsafe {"
+  blocked_io_keywords:
+    - "std::fs"
+    - "File::open"
+  tautology_motifs:
+    - "->Tautology->"
+  rule_proposals:
+    tautological_lemma: "Break down math proof requests into sub-lemmas that each prove a non-trivial statement, not restatements of axioms."
+    underspecified_mathematical_structure: "Lean formalizations must include all mathematical properties implied by structure names (e.g., Poset needs partial order, Banach needs CompleteSpace)."
+    missing_constructive_definition: "All structure fields used in proofs must have constructive definitions, not just type signatures."
+    incomplete_proof: "Proofs must be complete — no sorry, no gaps, no unfinished cases."
+    sorry_used: "The use of `sorry` is forbidden in submitted proofs."
+    type_mismatch: "All type annotations must match the expected types in the proof context."
+    missing_completeness_property: "Banach space formalizations must include CompleteSpace instances."
+
+# ----------------------------------------------------------------------------
+# BEZDOMNY — Antibody Map (Compost Miner)
+# ----------------------------------------------------------------------------
+bezdomny:
+  antibody_map:
+    typeclass_synthesis_failure: "RULE: named instances only (haveI/letI), never anonymous typeclass binders in ∃"
+    elaboration_error: "RULE: all implicits must be inferrable; use @ for explicit application"
+    incomplete_proof: "RULE: complete proof required, never use sorry"
+    mathematical_inaccuracy: "RULE: use HasFDerivWithinAt at boundaries, right-derivative at t=0 for semigroups"
+    missing_import: "RULE: include all Mathlib imports; manifolds need Mathlib.Geometry.Manifold.SmoothManifoldWithCorners"
+    universe_mismatch: "RULE: explicit universe u v declarations, consistent across all structures"
+    missing_proof: "RULE: every theorem and lemma must have a proof body"
+    dummy_definitions: "RULE: no axiomatized shims — use real Mathlib types or build from primitives"
+    fragmented_submission: "RULE: output one complete Lean 4 file, no meta-commentary or self-reflection"
+    typeclass_resolution_error: "RULE: register instances with @[instance] or use letI/haveI in proof context"
+    trivial_counterexample: "RULE: ι must be Injective (Function.Injective ι), never allow zero map"
+    sorry_used: "RULE: never use sorry — provide complete proof terms"
+    missing_assumption: "RULE: include all required smoothness hypotheses (ContDiff ℝ n for args)"
+    type_error: "RULE: use def for data, lemma/theorem for propositions only"
+    NO_CODE: "RULE: output must be valid Lean 4 code, no prose or commentary"
+    FORMAT_VIOLATION: "RULE: single complete Lean 4 file with imports at top"
+
+  # Motif mining: minimum score to trigger Abadonna synthesis
+  motif_score_threshold: 5.0
+
+  # Starting lambda ID for newly forged diagrams
+  next_lambda_id_start: 421
+
+# ----------------------------------------------------------------------------
+# DECOHERENCE DETECTOR — Cognitive collapse thresholds
+# ----------------------------------------------------------------------------
+decoherence:
+  # Entropy change per round (bits) above which an unjustified collapse fires
+  entropy_change_threshold: 0.5
+
+  # Purity jump per round above which an unjustified collapse fires
+  purity_jump_threshold: 0.3
+
+  # Coherence jump per round above which a hypothesis collapse fires
+  coherence_jump_threshold: 0.35
+
+# ----------------------------------------------------------------------------
+# UNS — Universal Narrative Service
+# ----------------------------------------------------------------------------
+uns:
+  output_dir: ".intelligence/.narratives"
+
+# ----------------------------------------------------------------------------
+# ABADONNA — Crystallization Storage
+# ----------------------------------------------------------------------------
+abadonna:
+  crystallizations_file: ".intelligence/.knowledge/pontius_pilate_crystallizations.jsonl"
+

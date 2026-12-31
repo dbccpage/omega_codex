@@ -1,0 +1,6 @@
+{"concept_id": 1, "concept_name": "Sitting Meditation", "japanese_term": "Zazen", "chinese_term": null, "definition": "Seated meditation practice", "related_practice": null, "h_weight": 0.6, "f_weight": 0.3, "s_weight": 0.8}
+{"concept_id": 2, "concept_name": "Koan", "japanese_term": "Koan", "chinese_term": null, "definition": "Paradoxical question for breakthrough", "related_practice": null, "h_weight": 0.8, "f_weight": 0.4, "s_weight": 0.6}
+{"concept_id": 3, "concept_name": "Enlightenment Experience", "japanese_term": "Satori/Kensho", "chinese_term": null, "definition": "Sudden insight into Buddha-nature", "related_practice": null, "h_weight": 0.8, "f_weight": 0.2, "s_weight": 0.8}
+{"concept_id": 4, "concept_name": "Beginner's Mind", "japanese_term": "Shoshin", "chinese_term": null, "definition": "Openness, lack of preconceptions", "related_practice": null, "h_weight": 0.6, "f_weight": 0.3, "s_weight": 0.7}
+{"concept_id": 5, "concept_name": "No-Mind", "japanese_term": "Mushin", "chinese_term": null, "definition": "Mind without attachment", "related_practice": null, "h_weight": 0.5, "f_weight": 0.3, "s_weight": 0.8}
+{"concept_id": 6, "concept_name": "Just Sitting", "japanese_term": "Shikantaza", "chinese_term": null, "definition": "Objectless meditation", "related_practice": null, "h_weight": 0.5, "f_weight": 0.3, "s_weight": 0.9}

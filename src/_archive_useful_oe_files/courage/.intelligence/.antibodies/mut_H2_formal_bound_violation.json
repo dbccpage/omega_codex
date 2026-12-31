@@ -1,0 +1,17 @@
+{
+  "category": "H^2 formal bound violation",
+  "type": "suppress",
+  "compact": "H2_formal_bound_violation",
+  "verbose": "avoid H^2 formal bound violation \u2014 9\u00d7 occurrences detected",
+  "source": "auto_mutation_synthesis",
+  "frequency": 9,
+  "severity": 7,
+  "mutation_rule": {
+    "description": "Auto-generated structural fix for H^2 formal bound violation",
+    "trigger_threshold": 5,
+    "injection_location": "before_output_spec",
+    "injection_text": "### KNOWN FAILURE: H^2 FORMAL BOUND VIOLATION\nPrevious runs failed with `H^2 formal bound violation` (9\u00d7). Actively avoid this pattern.\nScore every paragraph of your output: could this trigger `H^2 formal bound violation`?",
+    "poison_phrases": []
+  },
+  "created": "2026-03-18T08:11:21.885022+00:00"
+}

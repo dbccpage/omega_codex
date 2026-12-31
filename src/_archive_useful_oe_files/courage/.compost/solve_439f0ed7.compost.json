@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_439f0ed7.prompt",
+  "composted_at": "2026-03-07T01:15:09.108855+00:00",
+  "run_id": "439f0ed7-0f36-4e7c-839b-b3ea4fa28e69",
+  "fingerprint": "2f486e4a6d50d8c3",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**SYSTEM**\n\n**MORPHISM**\n\nThe critique is a PROMOTED. The proof is well-structured, and the code is easy to follow. The minor quibbles mentioned are not significant enough to affect the overall rating",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.6685839903226962,
+    "coherence": 0.8878205128205128,
+    "decidability": 0.3314160096773038,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

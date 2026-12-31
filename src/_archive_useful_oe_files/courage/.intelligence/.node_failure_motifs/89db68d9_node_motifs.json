@@ -1,0 +1,34 @@
+{
+  "run_id": "89db68d9-099a-4ec5-875b-f96e3eefb0d8",
+  "timestamp": "2026-03-08T13:14:19.196090+00:00",
+  "fingerprint": "ea21769ecaee32c6",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! Lambda 006: Vector Component Resolution\n\n/// Resolves a 2D vector's magnitud",
+      "failure_modes": [
+        "contract_violation",
+        "inadequate_testing"
+      ],
+      "begemot_origin": "//! Lambda 006"
+    },
+    "2": {
+      "label": "use std::f64::consts::PI;\n\n/// Resolves a 2D vector's magnitude and angle into i",
+      "failure_modes": [
+        "contract_violation",
+        "inadequate_testing"
+      ],
+      "begemot_origin": "use std"
+    },
+    "3": {
+      "label": "/// Resolves a 2D vector's magnitude and angle into its Cartesian x and y compon",
+      "failure_modes": [
+        "contract_violation",
+        "inadequate_testing"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 6
+}
