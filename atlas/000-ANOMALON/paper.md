@@ -98,6 +98,16 @@ result, and none stands in for the next.
 | Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
 | Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)) | Any bound once repair changes the menu, the states or the demand |
 
+**What a paid discovery buys later.** Keep the join of the witnesses found and the meet of the demands
+confirmed. Those two settle every later verdict they can, and the calls still to come are bounded by the gap
+between them: at most n − 1 on n cases, over any stream of later demands ([ANM-126](paper_claim_ledger.md#anm-126)).
+The witness does the work. Keep only verdicts and a constant report needs 2ⁿ⁻¹ − 1 calls; ask for the join
+itself and at most one call confirms ([ANM-127](paper_claim_ledger.md#anm-127)). This is the closure learner
+of exact learning, not a new method. It lowers a ceiling, not the price of a given stream: a learner that knows
+more can pay more on the same demands, demands that only keep two cases apart do not add up, and two reports
+can each fail and succeed together ([ANM-128](paper_claim_ledger.md#anm-128)). Against a learner that can
+evaluate the report on every case it saves nothing.
+
 **Hitting the obstructions of an unprotected goal does not give a protected repair.** This implication is
 refuted. In a system with three states, a capability set hits every obstruction of the unprotected goal and
 reaches the target only through the forbidden state, and no other set does better ([ANM-066](paper_claim_ledger.md#anm-066)).
@@ -164,8 +174,8 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 123 |
-| Backed by Lean core code | 103 |
+| Claims | 126 |
+| Backed by Lean core code | 106 |
 | Backed by Lean with Mathlib v4.35.0 | 16 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |

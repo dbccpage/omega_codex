@@ -23,6 +23,7 @@ import AnomalonHypothesis
 import AnomalonTrees
 import SeparatorBoundary
 import ReusablePreconditions
+import SettledDemands
 
 /-!
 # Anomalon v000: Hermetic Lean 4.35.0 Formalization (v0.2.0)

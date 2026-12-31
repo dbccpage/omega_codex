@@ -2,6 +2,15 @@
 
 **AuthorityEffect:** None.
 
+## 1.9 (2026-12-31)
+
+**Proved.** [lean4/SettledDemands.lean](lean4/SettledDemands.lean): ANM-126 to ANM-128, what a paid
+discovery buys for later demands, with the limits found when three readers attacked it. Section 7 gains one
+paragraph. Built with `lake build SettledDemands` (Lean 4.35.0, no Mathlib); axioms at most `propext`,
+`Classical.choice` and `Quot.sound`.
+
+**Not claimed.** Novelty. The bound is the closure learner of exact learning on the order of kernels.
+
 ## 1.8 (2026-12-30)
 
 **Audited.** Every ledger sentence was compared with the elaborated type of each declaration it cites.
