@@ -9,7 +9,7 @@ declaration it cites. This page lists what was wrong, what was repaired and what
 ## Scope and revisions
 
 | Item | Revision |
-|---|---|
+| --- | --- |
 | Base of this work | `b84017a30d` |
 | Anomalon as named in the request | `b6224bb001` |
 | Apeiron | `8bd6702ebc` |
@@ -25,7 +25,7 @@ covered: no ledger claim cites them.
 ## Before and after
 
 | | Before | After |
-|---|---:|---:|
+| --- | ---: | ---: |
 | Claims in the ledger | 118 | 123 |
 | Claims with a compiled Lean proof behind them, by the ledger's own status | 103 | 120 |
 | Claims resting on files that do not compile | 12 | 0 |
@@ -49,41 +49,41 @@ The two partial cases are ANM-041, which mixes Lean with Python, and ANM-104, wh
 ## Findings
 
 | Finding | Severity | Claim or file | Kind |
-|---|---|---|---|
-| [AUD-001](#aud-001) | MAJOR | ANM-001 | sentence true, cited theorem weaker |
-| [AUD-002](#aud-002) | MINOR | ANM-002 | sentence true, cited theorem weaker |
-| [AUD-003](#aud-003) | MAJOR | ANM-009 | cited theorem says something else |
-| [AUD-004](#aud-004) | MAJOR | ANM-064 | missing hypothesis |
-| [AUD-005](#aud-005) | MAJOR | ANM-066 | false in part |
-| [AUD-006](#aud-006) | MAJOR | ANM-074 | empty law |
-| [AUD-007](#aud-007) | BLOCKER | ANM-047 | hypotheses cannot hold |
-| [AUD-008](#aud-008) | MAJOR | ANM-044 | hidden hypothesis too strong |
-| [AUD-009](#aud-009) | MAJOR | ANM-079 | sufficient condition stated as necessary |
-| [AUD-010](#aud-010) | MAJOR | ANM-103 | cited theorem says something else |
-| [AUD-011](#aud-011) | MAJOR | ANM-105 | false as worded |
-| [AUD-012](#aud-012) | MAJOR | ANM-102 | false in part |
-| [AUD-013](#aud-013) | MINOR | ANM-026 | witness cited for a general claim |
-| [AUD-014](#aud-014) | MINOR | ANM-086 | half of the sentence uncited |
-| [AUD-015](#aud-015) | MINOR | ANM-101 | half of the sentence uncited |
-| [AUD-016](#aud-016) | MINOR | ANM-082 | bound off by one |
-| [AUD-017](#aud-017) | MINOR | ANM-034 | "smallest" for "minimal" |
-| [AUD-018](#aud-018) | MINOR | ANM-045 | term missing from the sentence |
-| [AUD-019](#aud-019) | MINOR | ANM-062 | underclaimed |
-| [AUD-020](#aud-020) | MAJOR | ANM-072 | one side missing |
-| [AUD-021](#aud-021) | MINOR | ANM-104 | illustrations counted as results |
-| [AUD-022](#aud-022) | MAJOR | ANM-041 | false negative in a checker |
-| [AUD-023](#aud-023) | BLOCKER | lean4/ | files outside the build |
-| [AUD-024](#aud-024) | MAJOR | SharpCHSHSeparation | false statement in an uncompiled file |
-| [AUD-025](#aud-025) | MINOR | ANM-121 to ANM-124 | results missing from the ledger |
-| [AUD-026](#aud-026) | MAJOR | ANM-005, ANM-006 | one result, two developments |
-| [AUD-027](#aud-027) | MINOR | lean4_anti_pattern_auditor.py | checker with its own weaker parser |
-| [AUD-028](#aud-028) | MINOR | ANM-007, ANM-087 | citations missing |
-| [AUD-029](#aud-029) | MINOR | anti_skill_catalog.v1.json | stale generated file |
-| [AUD-030](#aud-030) | MAJOR | fm/lean/Aleph | outside this scope |
-| [AUD-031](#aud-031) | MINOR | ANM-047 | result exists elsewhere, not linked |
-| [AUD-032](#aud-032) | MINOR | ANM-110 | wording disagrees with the paper |
+| --- | --- | --- | --- |
+| [AUD-001] 001 | MAJOR | ANM-001 | sentence true, cited theorem weaker |
+| [AUD-002] 002 | MINOR | ANM-002 | sentence true, cited theorem weaker |
+| [AUD-003] 003 | MAJOR | ANM-009 | cited theorem says something else |
+| [AUD-004] 004 | MAJOR | ANM-064 | missing hypothesis |
+| [AUD-005] 005 | MAJOR | ANM-066 | false in part |
+| [AUD-006] 006 | MAJOR | ANM-074 | empty law |
+| [AUD-007] 007 | BLOCKER | ANM-047 | hypotheses cannot hold |
+| [AUD-008] 008 | MAJOR | ANM-044 | hidden hypothesis too strong |
+| [AUD-009] 009 | MAJOR | ANM-079 | sufficient condition stated as necessary |
+| [AUD-010] 010 | MAJOR | ANM-103 | cited theorem says something else |
+| [AUD-011] 011 | MAJOR | ANM-105 | false as worded |
+| [AUD-012] 012 | MAJOR | ANM-102 | false in part |
+| [AUD-013] 013 | MINOR | ANM-026 | witness cited for a general claim |
+| [AUD-014] 014 | MINOR | ANM-086 | half of the sentence uncited |
+| [AUD-015] 015 | MINOR | ANM-101 | half of the sentence uncited |
+| [AUD-016] 016 | MINOR | ANM-082 | bound off by one |
+| [AUD-017] 017 | MINOR | ANM-034 | "smallest" for "minimal" |
+| [AUD-018] 018 | MINOR | ANM-045 | term missing from the sentence |
+| [AUD-019] 019 | MINOR | ANM-062 | underclaimed |
+| [AUD-020] 020 | MAJOR | ANM-072 | one side missing |
+| [AUD-021] 021 | MINOR | ANM-104 | illustrations counted as results |
+| [AUD-022] 022 | MAJOR | ANM-041 | false negative in a checker |
+| [AUD-023] 023 | BLOCKER | lean4/ | files outside the build |
+| [AUD-024] 024 | MAJOR | SharpCHSHSeparation | false statement in an uncompiled file |
+| [AUD-025] 025 | MINOR | ANM-121 to ANM-124 | results missing from the ledger |
+| [AUD-026] 026 | MAJOR | ANM-005, ANM-006 | one result, two developments |
+| [AUD-027] 027 | MINOR | lean4_anti_pattern_auditor.py | checker with its own weaker parser |
+| [AUD-028] 028 | MINOR | ANM-007, ANM-087 | citations missing |
+| [AUD-029] 029 | MINOR | anti_skill_catalog.v1.json | stale generated file |
+| [AUD-030] 030 | MAJOR | fm/lean/Aleph | outside this scope |
+| [AUD-031] 031 | MINOR | ANM-047 | result exists elsewhere, not linked |
+| [AUD-032] 032 | MINOR | ANM-110 | wording disagrees with the paper |
 
-### <a id="aud-001"></a>AUD-001 · ANM-001
+### Id: "aud-001" AUD-001 · ANM-001
 
 MAJOR, sentence true, cited theorem weaker. Class before: `LEAN_WEAKER`.
 
@@ -93,7 +93,7 @@ MAJOR, sentence true, cited theorem weaker. Class before: `LEAN_WEAKER`.
 - **Verification.** Axioms: none.
 - **Limitation.** None known.
 
-### <a id="aud-002"></a>AUD-002 · ANM-002
+### Id: "aud-002" AUD-002 · ANM-002
 
 MINOR, sentence true, cited theorem weaker. Class before: `LEAN_WEAKER`.
 
@@ -103,7 +103,7 @@ MINOR, sentence true, cited theorem weaker. Class before: `LEAN_WEAKER`.
 - **Verification.** propext, Quot.sound.
 - **Limitation.** Finite sets. The infinite case is ANM-043.
 
-### <a id="aud-003"></a>AUD-003 · ANM-009
+### Id: "aud-003" AUD-003 · ANM-009
 
 MAJOR, cited theorem says something else. Class before: `DIFFERENT_PROPOSITION`.
 
@@ -113,7 +113,7 @@ MAJOR, cited theorem says something else. Class before: `DIFFERENT_PROPOSITION`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** None known.
 
-### <a id="aud-004"></a>AUD-004 · ANM-064
+### Id: "aud-004" AUD-004 · ANM-064
 
 MAJOR, missing hypothesis. Class before: `PARTIAL`.
 
@@ -123,7 +123,7 @@ MAJOR, missing hypothesis. Class before: `PARTIAL`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** None known.
 
-### <a id="aud-005"></a>AUD-005 · ANM-066
+### Id: "aud-005" AUD-005 · ANM-066
 
 MAJOR, false in part. Class before: `REFUTED`.
 
@@ -133,7 +133,7 @@ MAJOR, false in part. Class before: `REFUTED`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** The exact class of goals with the effect is target 030.
 
-### <a id="aud-006"></a>AUD-006 · ANM-074
+### Id: "aud-006" AUD-006 · ANM-074
 
 MAJOR, empty law. Class before: `VACUOUS`.
 
@@ -143,7 +143,7 @@ MAJOR, empty law. Class before: `VACUOUS`.
 - **Verification.** Compiles. Now caught by AP_LN_006.
 - **Limitation.** None known.
 
-### <a id="aud-007"></a>AUD-007 · ANM-047
+### Id: "aud-007" AUD-007 · ANM-047
 
 BLOCKER, hypotheses cannot hold. Class before: `VACUOUS`.
 
@@ -153,7 +153,7 @@ BLOCKER, hypotheses cannot hold. Class before: `VACUOUS`.
 - **Verification.** Compiles. Now caught by AP_LN_008.
 - **Limitation.** That halting is outside the computable functions is a term here. Aleph has the result for one fixed rule set, see AUD-031.
 
-### <a id="aud-008"></a>AUD-008 · ANM-044
+### Id: "aud-008" AUD-008 · ANM-044
 
 MAJOR, hidden hypothesis too strong. Class before: `PARTIAL`.
 
@@ -163,7 +163,7 @@ MAJOR, hidden hypothesis too strong. Class before: `PARTIAL`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** Finite games. No probabilities.
 
-### <a id="aud-009"></a>AUD-009 · ANM-079
+### Id: "aud-009" AUD-009 · ANM-079
 
 MAJOR, sufficient condition stated as necessary. Class before: `REFUTED`.
 
@@ -173,7 +173,7 @@ MAJOR, sufficient condition stated as necessary. Class before: `REFUTED`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** Quantified over all seed sets at once. One fixed seed set needs less.
 
-### <a id="aud-010"></a>AUD-010 · ANM-103
+### Id: "aud-010" AUD-010 · ANM-103
 
 MAJOR, cited theorem says something else. Class before: `DIFFERENT_PROPOSITION`.
 
@@ -183,7 +183,7 @@ MAJOR, cited theorem says something else. Class before: `DIFFERENT_PROPOSITION`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** Soundness of the certificate check is a term.
 
-### <a id="aud-011"></a>AUD-011 · ANM-105
+### Id: "aud-011" AUD-011 · ANM-105
 
 MAJOR, false as worded. Class before: `REFUTED`.
 
@@ -193,7 +193,7 @@ MAJOR, false as worded. Class before: `REFUTED`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** None known.
 
-### <a id="aud-012"></a>AUD-012 · ANM-102
+### Id: "aud-012" AUD-012 · ANM-102
 
 MAJOR, false in part. Class before: `REFUTED`.
 
@@ -203,7 +203,7 @@ MAJOR, false in part. Class before: `REFUTED`.
 - **Verification.** Kernel computation with `decide`.
 - **Limitation.** The gate itself is unchanged: whether to drop repeats is a design choice for its owner.
 
-### <a id="aud-013"></a>AUD-013 · ANM-026
+### Id: "aud-013" AUD-013 · ANM-026
 
 MINOR, witness cited for a general claim. Class before: `PARTIAL`.
 
@@ -213,7 +213,7 @@ MINOR, witness cited for a general claim. Class before: `PARTIAL`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** None known.
 
-### <a id="aud-014"></a>AUD-014 · ANM-086
+### Id: "aud-014" AUD-014 · ANM-086
 
 MINOR, half of the sentence uncited. Class before: `PARTIAL`.
 
@@ -223,7 +223,7 @@ MINOR, half of the sentence uncited. Class before: `PARTIAL`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** Average length is not covered.
 
-### <a id="aud-015"></a>AUD-015 · ANM-101
+### Id: "aud-015" AUD-015 · ANM-101
 
 MINOR, half of the sentence uncited. Class before: `PARTIAL`.
 
@@ -233,7 +233,7 @@ MINOR, half of the sentence uncited. Class before: `PARTIAL`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** None known.
 
-### <a id="aud-016"></a>AUD-016 · ANM-082
+### Id: "aud-016" AUD-016 · ANM-082
 
 MINOR, bound off by one. Class before: `LEAN_WEAKER`.
 
@@ -243,7 +243,7 @@ MINOR, bound off by one. Class before: `LEAN_WEAKER`.
 - **Verification.** Compiles with Mathlib v4.35.0.
 - **Limitation.** None known.
 
-### <a id="aud-017"></a>AUD-017 · ANM-034
+### Id: "aud-017" AUD-017 · ANM-034
 
 MINOR, "smallest" for "minimal". Class before: `OVERCLAIMED`.
 
@@ -253,7 +253,7 @@ MINOR, "smallest" for "minimal". Class before: `OVERCLAIMED`.
 - **Verification.** Read against the elaborated type.
 - **Limitation.** Whether smallest signature sets or contexts are unique is not addressed.
 
-### <a id="aud-018"></a>AUD-018 · ANM-045
+### Id: "aud-018" AUD-018 · ANM-045
 
 MINOR, term missing from the sentence. Class before: `PARTIAL`.
 
@@ -263,7 +263,7 @@ MINOR, term missing from the sentence. Class before: `PARTIAL`.
 - **Verification.** Read against the elaborated type.
 - **Limitation.** No unconditional bound. The first-support example rules out the same one.
 
-### <a id="aud-019"></a>AUD-019 · ANM-062
+### Id: "aud-019" AUD-019 · ANM-062
 
 MINOR, underclaimed. Class before: `LEAN_STRONGER`.
 
@@ -273,7 +273,7 @@ MINOR, underclaimed. Class before: `LEAN_STRONGER`.
 - **Verification.** Read against the elaborated type.
 - **Limitation.** None known.
 
-### <a id="aud-020"></a>AUD-020 · ANM-072
+### Id: "aud-020" AUD-020 · ANM-072
 
 MAJOR, one side missing. Class before: `PARTIAL`.
 
@@ -283,7 +283,7 @@ MAJOR, one side missing. Class before: `PARTIAL`.
 - **Verification.** propext, Classical.choice, Quot.sound.
 - **Limitation.** Finite games.
 
-### <a id="aud-021"></a>AUD-021 · ANM-104
+### Id: "aud-021" AUD-021 · ANM-104
 
 MINOR, illustrations counted as results. Class before: `PARTIAL`.
 
@@ -293,7 +293,7 @@ MINOR, illustrations counted as results. Class before: `PARTIAL`.
 - **Verification.** Read against the elaborated type.
 - **Limitation.** The two illustrations are not strengthened.
 
-### <a id="aud-022"></a>AUD-022 · ANM-041
+### Id: "aud-022" AUD-022 · ANM-041
 
 MAJOR, false negative in a checker. Class before: `PARTIAL`.
 
@@ -303,7 +303,7 @@ MAJOR, false negative in a checker. Class before: `PARTIAL`.
 - **Verification.** 14 scanner tests pass.
 - **Limitation.** The scanner reads text. `#print axioms` remains the stronger check.
 
-### <a id="aud-023"></a>AUD-023 · lean4/
+### Id: "aud-023" AUD-023 · lean4/
 
 BLOCKER, files outside the build.
 
@@ -313,7 +313,7 @@ BLOCKER, files outside the build.
 - **Verification.** `lake build`: 60 jobs and 9072 jobs, exit 0.
 - **Limitation.** Six are fragments whose definitions are in no revision. Nothing cites them.
 
-### <a id="aud-024"></a>AUD-024 · SharpCHSHSeparation
+### Id: "aud-024" AUD-024 · SharpCHSHSeparation
 
 MAJOR, false statement in an uncompiled file. Class before: `REFUTED`.
 
@@ -323,7 +323,7 @@ MAJOR, false statement in an uncompiled file. Class before: `REFUTED`.
 - **Verification.** Compiles with Mathlib v4.35.0.
 - **Limitation.** None known.
 
-### <a id="aud-025"></a>AUD-025 · ANM-121 to ANM-124
+### Id: "aud-025" AUD-025 · ANM-121 to ANM-124
 
 MINOR, results missing from the ledger. Class before: `UNDERCLAIMED`.
 
@@ -333,7 +333,7 @@ MINOR, results missing from the ledger. Class before: `UNDERCLAIMED`.
 - **Verification.** Types read, files compile.
 - **Limitation.** None known.
 
-### <a id="aud-026"></a>AUD-026 · ANM-005, ANM-006
+### Id: "aud-026" AUD-026 · ANM-005, ANM-006
 
 MAJOR, one result, two developments. Class before: `DUPLICATE`.
 
@@ -343,7 +343,7 @@ MAJOR, one result, two developments. Class before: `DUPLICATE`.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** Four further pairs are matched by reading only. See Duplicates.
 
-### <a id="aud-027"></a>AUD-027 · lean4_anti_pattern_auditor.py
+### Id: "aud-027" AUD-027 · lean4_anti_pattern_auditor.py
 
 MINOR, checker with its own weaker parser.
 
@@ -353,7 +353,7 @@ MINOR, checker with its own weaker parser.
 - **Verification.** `test_sorry_after_nested_comment_is_reported`.
 - **Limitation.** None known.
 
-### <a id="aud-028"></a>AUD-028 · ANM-007, ANM-087
+### Id: "aud-028" AUD-028 · ANM-007, ANM-087
 
 MINOR, citations missing. Class before: `PARTIAL`.
 
@@ -363,7 +363,7 @@ MINOR, citations missing. Class before: `PARTIAL`.
 - **Verification.** All 474 cited names resolve in the compiled environment.
 - **Limitation.** None known.
 
-### <a id="aud-029"></a>AUD-029 · anti_skill_catalog.v1.json
+### Id: "aud-029" AUD-029 · anti_skill_catalog.v1.json
 
 MINOR, stale generated file.
 
@@ -373,7 +373,7 @@ MINOR, stale generated file.
 - **Verification.** 7 of 7 catalogue tests pass.
 - **Limitation.** `capability_catalog_compiler --check` stops on a missing historical file, before and after this work.
 
-### <a id="aud-030"></a>AUD-030 · fm/lean/Aleph
+### Id: "aud-030" AUD-030 · fm/lean/Aleph
 
 MAJOR, outside this scope.
 
@@ -383,7 +383,7 @@ MAJOR, outside this scope.
 - **Verification.** 50 other Aleph jobs built.
 - **Limitation.** Open.
 
-### <a id="aud-031"></a>AUD-031 · ANM-047
+### Id: "aud-031" AUD-031 · ANM-047
 
 MINOR, result exists elsewhere, not linked.
 
@@ -393,7 +393,7 @@ MINOR, result exists elsewhere, not linked.
 - **Verification.** Three source files compiled here with Mathlib v4.35.0, exit 0, standard axioms.
 - **Limitation.** The version for arbitrary start words still has the term `Computable startWord`, which that file marks open.
 
-### <a id="aud-032"></a>AUD-032 · ANM-110
+### Id: "aud-032" AUD-032 · ANM-110
 
 MINOR, wording disagrees with the paper. Class before: `PARTIAL`.
 
@@ -420,13 +420,13 @@ The number of theorems is not a measure of progress. 51 of them were added by th
 How the parts relate, by strength of the relation.
 
 | Relation | Parts |
-|---|---|
-| One result, proved so | Obstruction duality on bit vectors and on `Finset` (ANM-125) |
+| --- | --- |
+| One result, proved so | Obstruction duality on bit vectors and on `Finset` (ANM-125 |
 | One is a special case of the other | Upward closed goals inside convex goals inside all finite goals (ANM-005, 008, 056). Tags for conflicting pairs inside tags for conflict hypergraphs (ANM-050, 122). |
 | Joined by a proved translation | Cost-bounded and plain reachability by lifting (ANM-013). Halting and rewriting (ANM-047). |
 | Same statement, relation read by hand | The four pairs under Duplicates |
 | Analogy only | Operads and antibodies with obstructions. The Symbol Game with report sufficiency. |
-| Independent | Energy certificates (ANM-057), correlation tables (ANM-099, 124), false discovery (ANM-045) |
+| Independent | Energy certificates (ANM-057), correlation tables (ANM-099, 124), false discovery (ANM-045 |
 
 No two definitions were found to contradict each other. Section 7 of the [paper](../paper.md) lists what each step from a
 failure to a repair rests on. Hitting every obstruction of an unprotected goal does not give a repair that keeps protected
@@ -434,25 +434,25 @@ states: `hitting_unprotected_obstructions_gives_no_protected_repair` refutes it.
 both are possible.
 
 | Question of the request | What the corpus has | What is missing |
-|---|---|---|
-| Is each failure certified? | Yes when any subset may be a witness (ANM-011, 014, 057) | A fixed witness language: 029 |
-| Transport of obstructions | Quotients can erase them (ANM-063, 094). Lifts need reflection (ANM-018) | - |
-| Does no obstruction give a repair? | For upward closed goals (ANM-005) | Protection: 031. Greedy steps: 041 |
-| Can acquisition create obstructions? | For reachability none is new, but another can become minimal (AUD-005) | How often, for others: 030 |
-| Repair that changes its own rules | Fixed finite facts only (ANM-023) | 032 |
-| Beyond pairs | Acyclic covers (ANM-037, 093). Infinite families (ANM-121) | 033, 034 |
-| Verified parts, verified whole | In an order (ANM-022, 067) | Loops: 035 |
-| Change of representation | One proved isomorphism (ANM-125), orbits (ANM-101) | A general rule. None is claimed |
+| --- | --- | --- |
+| Is each failure certified? | Yes when any subset may be a witness (ANM-011, 014, 057 | A fixed witness language: 029 |
+| Transport of obstructions | Quotients can erase them (ANM-063, 094). Lifts need reflection (ANM-018 | - |
+| Does no obstruction give a repair? | For upward closed goals (ANM-005 | Protection: 031. Greedy steps: 041 |
+| Can acquisition create obstructions? | For reachability none is new, but another can become minimal (AUD-005 | How often, for others: 030 |
+| Repair that changes its own rules | Fixed finite facts only (ANM-023 | 032 |
+| Beyond pairs | Acyclic covers (ANM-037, 093). Infinite families (ANM-121 | 033, 034 |
+| Verified parts, verified whole | In an order (ANM-022, 067 | Loops: 035 |
+| Change of representation | One proved isomorphism (ANM-125), orbits (ANM-101 | A general rule. None is claimed |
 | Algorithms | Executable with correctness: 007, 013, 044, 046, 117. No complexity results | - |
-| Learning | Weakest law from given verdicts (ANM-117) | From failures alone: 039 |
+| Learning | Weakest law from given verdicts (ANM-117 | From failures alone: 039 |
 
 ## Duplicates
 
 | Relation | Pair |
-|---|---|
+| --- | --- |
 | Proved | `Acquisition` and `MonotoneAcquisition`: main theorems of the second follow from the first |
 | Equal types, replayed by Lean | `hits_of_validFamily` and `necessary_family_hits`; `mul_leftId_at_one` and `mulLeftIdAtOne`; two generated pairs |
-| Same definition | `SignedClause` and `FinKnowledge`; `BitSet` and `Quadratization.Cube`; `LeftId` and `ZeroLeft` (twice) |
+| Same definition | `SignedClause` and `FinKnowledge`; `BitSet` and `Quadratization.Cube`; `LeftId` and `ZeroLeft` (twice |
 | Same as a theorem in Aleph | `Recovered.Diagonal.fixed_point`; `Core.list_filter_nodup` |
 | Not resolved | `GeneralGlobalization` with `AcyclicGlobalization`; `GeneralRepairAndGames` with `AdversarialRepair` and `ProtectedRepairCuts`; `ObstructionRealization` with `ObstructionHypergraphRealization`; `Acquisition` with `OptimalCounterexampleAcquisition` |
 
@@ -469,7 +469,7 @@ and core copies avoid an import, and the others have no bridge theorem yet.
 ## AlephIR
 
 | Question | Answer |
-|---|---|
+| --- | --- |
 | Does it work? | 57 Python test modules. Six first failed because the compiled programs were missing; they pass after `cargo build --release` and `lake build aleph-export-ir aleph-demand-check aleph-blind-replay`. All Rust tests pass. |
 | What it contributed | A second axiom census that agrees with Lean's. Four duplicate theorems and four duplicate definitions. Two equalities with Aleph theorems. |
 | Verified by Lean | The four theorem pairs, by replay. `galois_iff`, `lfpFin_least` and `closeOp_closed_iff`, rebuilt from the export and matched. |
@@ -489,7 +489,7 @@ python3 -m unittest tests.test_phase10_blind_replay                             
 ## Skills and rules
 
 | Change | Caused by |
-|---|---|
+| --- | --- |
 | `AP_LN_005`: Lean file outside every build target, with a detector | AUD-023, AUD-024 |
 | `AP_LN_006`: law stated between two proofs | AUD-006 |
 | `AP_LN_007`: name ends in `_iff`, statement does not | AUD-001 |
@@ -508,7 +508,7 @@ maintenance requests and was not run.
 ## Gates
 
 | Gate | Result | Basis |
-|---|---|---|
+| --- | --- | --- |
 | A. Fidelity | Pass | 123 claims with a type, a class and an action in the table |
 | B. Formal correctness | Pass, with six uncompiled fragments listed | Builds and census above |
 | C. Consolidation | Pass, with four pairs unresolved | One bridge proved, nothing merged on similarity |
@@ -522,9 +522,9 @@ maintenance requests and was not run.
 State of 2026-12-30. For what has changed since, see [audit 002](audit_002.md).
 
 | Type | Item |
-|---|---|
+| --- | --- |
 | Missing mathematics | Targets 029 to 043. ANM-112, ANM-115, ANM-116 |
-| Missing formalization | Four bridge theorems. Computability of the start word in Aleph (AUD-031) |
+| Missing formalization | Four bridge theorems. Computability of the start word in Aleph (AUD-031 |
 | Missing implementation | None that a claim relies on |
 | Missing verification | Six fragments whose definitions are lost. The ten notes in `levels` |
 | Missing external evidence | GAP-08: acceptance rates of real models |
