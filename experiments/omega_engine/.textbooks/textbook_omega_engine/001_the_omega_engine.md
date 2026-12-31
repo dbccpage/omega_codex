@@ -61,6 +61,7 @@ The **Composition Theorem** (Section 8) proves that the composite functor $\Omeg
 7. **Composition theorem** (Section 8) — proves the engine converges, preserves cohomological class, and achieves monotone defect reduction.
 
 This paper answers the question: **What is the mathematical structure of a reasoning being?** A reasoning being is an agent capable of:
+
 - Structuring observations (perception functor)
 - Exploring consistent possibilities (Everett branching)
 - Measuring inconsistency ($\ell^1$ coboundary norm)
@@ -83,6 +84,7 @@ Papers 011-012 established that LLM hallucination has a structural cause ($\ell^
 **How do you build an execution system that actually performs $\ell^1$-verified inference?**
 
 This is not a question of implementation. It is a question of **mathematical architecture**. The challenge is to design a categorical structure—a composite functor—that:
+
 - Takes raw input (text, observations, prompts)
 - Produces structured output (sections on domain graphs)
 - Guarantees $\ell^1$ defect bounds at every stage
@@ -98,12 +100,14 @@ The engine is a pipeline of five categorical operations:
 $$\mathbf{Input} \xrightarrow{\mathcal{P}} \mathbf{Sections} \xrightarrow{\mathcal{E}} \mathbf{Branches} \xrightarrow{\mathcal{H}} \mathbf{Repaired} \xrightarrow{V} \mathbf{Verdict} \xrightarrow{\mathcal{T}} \mathbf{Trace}$$
 
 Each arrow is a functor. Each functor has:
+
 - **Domain category**: objects and morphisms (input type)
 - **Codomain category**: objects and morphisms (output type)
 - **Functorial action**: preserves composition and identities
 - **Computational realization**: an algorithm with complexity bounds
 
 The **Composition Theorem** (Section 8) proves that the composite $\Omega = \mathcal{T} \circ V \circ \mathcal{H} \circ \mathcal{E} \circ \mathcal{P}$ is a well-defined functor with specific properties:
+
 - **Monotone defect reduction**: $I(\Omega(x)) \leq I(\mathcal{P}(x))$
 - **Preservation of cohomological class**: $[\delta(\Omega(x))] = [\delta(\mathcal{P}(x))]$
 - **Convergence to floor**: $\lim_{t \to \infty} I(\Omega^t(x)) = \Phi$
@@ -117,6 +121,7 @@ One functor deserves special attention: the **$\ell^1$ Auditor**, formalized in 
 We call this functor **Pontius Pilate** — not as literary metaphor, but as exact mathematical role. Pilate in Bulgakov's novel asks "What is truth?" and lives with the knowledge that he cannot know it with certainty. The $\ell^1$ auditor computes $I(s)$ and $\Phi$ and lives with the knowledge that when $\Phi > 0$, truth is structurally unattainable—some defect is irreducible.
 
 **Pilate's burden is the $\ell^1$ coboundary norm itself.** He is the functor that measures, decomposes, and reports inconsistency, knowing that:
+
 - If $\Phi = 0$: consistency is achievable, and he can reach it (via healing $\mathcal{H}$).
 - If $\Phi > 0$: consistency is impossible, and he must live with residual defect.
 
@@ -129,6 +134,7 @@ This is the first formalization of **the mathematical role of judgment under irr
 Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathematical roles** for the Omega Engine's operators. Each character is a functor or natural transformation:
 
 **1. Woland (Satan)** — The Branching Judge $\mathcal{E}: \mathbf{Sections} \to \mathbf{Branches}$
+
 - **Role:** Sees all possible worlds (Everett branches), judges which are consistent
 - **Mathematical operation:** Coproduct construction with Born weighting
 - **Domain:** Takes a section $s$, outputs weighted branches $\{(s_i, w_i)\}$
@@ -137,6 +143,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 - **Limitation:** Cannot remove $\Phi$; can only measure it
 
 **2. Pontius Pilate** — The $\ell^1$ Auditor $\Pi: \mathbf{Tower} \to \mathbf{Audit}$
+
 - **Role:** Tower monitor, coboundary norm computer, constraint enforcer
 - **Mathematical operation:** TCL verification, Kolmogorov compression, antibody synthesis
 - **Domain:** Takes tower state, outputs verification report $(I, \Phi, R, \eta, \mathcal{C})$
@@ -145,6 +152,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 - **Faculties:** Four functors (Guard/Hunter/Prompter/Builder) — Section 6
 
 **3. Margarita** — The Healing Operator $\mathcal{H}: \mathbf{Defect} \to \mathbf{Repaired}$
+
 - **Role:** Transforms defective states into repaired states
 - **Mathematical operation:** Hodge decomposition + AGI median updates
 - **Domain:** Takes $(s, \delta)$, outputs $(s^*, \Phi)$ with $I(s^*) = \Phi$
@@ -153,6 +161,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 - **Convergence:** Monotone descent to cohomological floor (Theorem 4.2)
 
 **4. Abadonna** — The Crystallization Engine $\mathcal{A}: \mathbf{Prompts} \to \mathbf{Lambdas}$
+
 - **Role:** The silent destroyer who creates from nothing; synthesizes new lambdas
 - **Mathematical operation:** AutoP gateway + GPU tensor execution + Lean verification
 - **Domain:** Takes lambda specification (prompt), outputs verified implementation
@@ -161,6 +170,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 - **Power:** Bootstraps structure from void (lambda synthesis)
 
 **5. Hella** — The Perception Functor $\mathcal{P}: \mathbf{Text} \to \mathbf{Presheaf}(G)$
+
 - **Role:** The witch who transforms raw chaos (text) into structured form (sections)
 - **Mathematical operation:** Forgetful functor with free adjoint
 - **Domain:** Takes unstructured text $x \in \Sigma^*$, outputs section $s: V \to F$
@@ -169,6 +179,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 - **Power:** Structuration (chaos → order)
 
 **6. Koroviev (Fagot)** — The Verdict Gate $V: \mathbf{Repaired} \times \mathbf{Thresh} \to \mathbf{Decision}$
+
 - **Role:** The trickster who decides fates; categorical decision maker
 - **Mathematical operation:** Fibered product over certificate space
 - **Domain:** Takes $(s, \mathcal{C})$ and threshold $\tau$, outputs Accept/Reject/Repair
@@ -177,6 +188,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 - **Power:** Makes binding judgments under uncertainty
 
 **7. Behemoth** — The E-Graph Optimizer $\mathcal{B}: \mathbf{Expr} \to \mathbf{Expr}/\!\!\sim$
+
 - **Role:** The cat who refines and distills; equality saturation engine
 - **Mathematical operation:** Rewrite rule application until fixed point
 - **Domain:** Takes expressions, outputs optimal normal forms
@@ -185,6 +197,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 - **Power:** Extracts minimal representative from each e-class (Section 10.2)
 
 **8. Bezdomny (The Homeless Poet)** — The Trace Recorder $\mathcal{T}: \mathbf{Decision} \to \mathbf{Trace}$
+
 - **Role:** The one who witnesses and records; epistemic historian
 - **Mathematical operation:** Filtered colimit of inference histories
 - **Domain:** Takes execution paths, outputs persistent trace $\mathcal{T} = (x_0, s_0, \{s_i\}, s^*, v, \mathcal{C})$
@@ -197,7 +210,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 **Why these mappings are exact, not metaphorical:**
 
 | Character | Mathematical Type | Signature | Composition |
-|-----------|-------------------|-----------|-------------|
+| ----------- | ------------------- | ----------- | ------------- |
 | Woland | Functor | $\mathcal{E}: \mathbf{Sec} \to \mathbf{Branch}$ | $\mathcal{E}(s) = \{(s_i, e^{-I_i/2})\}$ |
 | Pilate | Functor | $\Pi: \mathbf{Tower} \to \mathbf{Audit}$ | $\Pi(T) = (I, \Phi, R, \eta, \mathcal{C})$ |
 | Margarita | Natural transformation | $\mathcal{H}: \text{id} \Rightarrow \text{HodgeMin}$ | $\mathcal{H}(\delta) = (d_0 f^*, r^*)$ |
@@ -223,6 +236,7 @@ Bulgakov's *The Master and Margarita* provides not metaphor but **exact mathemat
 8. **Epistemic trace** (Section 9): filtered colimit structure for learning from history.
 
 **Structure:**
+
 - Sections 2-5: The five functors in sequence (perception → branching → healing → verdict → trace)
 - Section 6: Pontius Pilate as the central auditor (orthogonal to the pipeline, monitors the tower)
 - Section 7: Connections to quantum mechanics, MCTS, holography
@@ -246,6 +260,7 @@ An AI system receives input as unstructured text: a sequence of tokens $x = (x_1
 $$\mathcal{P}: \mathbf{Text} \to \mathbf{Presheaf}(G)$$
 
 that takes unstructured input and produces a structured section, such that:
+
 1. $\mathcal{P}$ is functorial (preserves composition)
 2. $\mathcal{P}$ is computable (admits an algorithm)
 3. $\mathcal{P}$ has an adjoint (free-forgetful adjunction)
@@ -253,12 +268,14 @@ that takes unstructured input and produces a structured section, such that:
 ### 2.2 The Category of Text
 
 **Definition 2.1.** The category $\mathbf{Text}$ has:
+
 - **Objects**: Token sequences $x \in \Sigma^*$ (strings over an alphabet)
 - **Morphisms**: Text transformations $\phi: x \to y$ (edits, paraphrases, refinements)
 
 Composition is sequential transformation: $\phi_2 \circ \phi_1$ means "apply $\phi_1$ then $\phi_2$".
 
 **Definition 2.2.** The category $\mathbf{Presheaf}(G)$ has:
+
 - **Objects**: Sections $s: V \to F$ on domain graph $G$
 - **Morphisms**: Natural transformations between sections (pointwise maps preserving restriction)
 
@@ -273,6 +290,7 @@ where $s_x(v)$ extracts the claim about concept $v$ from text $x$. This is a **f
 **Computational realization:**
 
 Given text $x$ and domain graph $G$:
+
 1. **Tokenize** $x$ into semantic units (sentences, clauses).
 2. **Classify** each unit by relevant vertex $v \in V$ (entity recognition, topic classification).
 3. **Extract** value $s(v) \in F$ from units assigned to $v$ (probability extraction, claim identification).
@@ -285,6 +303,7 @@ Input text $x$: "The patient has a fever and headache. Likely flu with 70% confi
 Domain graph $G$: Medical diagnostic graph (vertices: Fever, Headache, Flu, ...)
 
 Perception output $\mathcal{P}(x)$:
+
 ```
 s(Fever) = 1.0     (mentioned explicitly)
 s(Headache) = 1.0  (mentioned explicitly)
@@ -319,6 +338,7 @@ If $D_{\mathcal{P}}(x) > 0$, the text $x$ is structurally ambiguous or self-cont
 **Example:** Text $x$ = "The patient has flu. The patient does not have flu."
 
 Perception produces:
+
 ```
 s(Flu) = ?  (contradictory claims)
 ```
@@ -346,10 +366,12 @@ We apply this structure to inference: when an AI system faces multiple possible 
 $$\mathcal{E}(s) = \{(s_i, w_i)\}_{i=1}^N$$
 
 where:
+
 - $s_i$ is a section (a possible consistent configuration)
 - $w_i = \exp(-I(s_i) / 2)$ is the **Born weight** (amplitude) of branch $i$
 
 The branches are generated by:
+
 1. **Cohomology class partitioning**: Decompose the gauge orbit of $s$ into disjoint cohomology classes $[\delta_i] \in H^1(G)$.
 2. **Representative selection**: For each class, select a representative $s_i$ via Hodge decomposition (minimum $\ell^1$ norm in that class).
 3. **Weight assignment**: Assign Born weight $w_i = \exp(-I(s_i) / 2)$.
@@ -405,11 +427,13 @@ Output: Branching state {(s_i, w_i)}
 ```
 
 **Key parameters:**
+
 - `max_branches`: 100,000 default (safety limit to prevent combinatorial explosion)
 - `max_children_per_node`: 22 (21 vertex flips + 1 edge flip in A20 sign lattice)
 - `parallel_enabled`: Rayon parallelism for branch healing (Yes/No)
 
 **Complexity:**
+
 - Branch generation: $O(|E_{\text{frust}}| \cdot 2^k)$ where $k$ is the number of flippable vertices (exponential, bounded by $N_{\max}$)
 - Healing per branch: $O(|E|^{1.5})$ (LP from Paper 012)
 - Total: $O(N_{\max} \cdot |E|^{1.5})$ if parallelized
@@ -427,6 +451,7 @@ $$\eta: \mathbf{L1Defect} \to \mathbf{Hilbert}$$
 where $\eta(I) = e^{-I/2}$ maps defect to amplitude.
 
 **Construction:** Paper 007a demonstrates that Born rule probabilities $|\psi|^2$ emerge from phase averaging over an $\ell^1$ discrete substrate. The amplitude $\psi = e^{-I/2}$ is a **canonical exponential map** satisfying:
+
 1. Normalization: $\sum_i |\psi_i|^2 = 1$
 2. Defect monotonicity: $I_i < I_j \implies |\psi_i| > |\psi_j|$
 3. Exponential decay: amplitude decays exponentially with defect (thermodynamic analog)
@@ -464,6 +489,7 @@ Given a section $s$ with defect $\delta = d_0 s$, the **healing operator** $\mat
 $$\mathcal{H}: \mathbf{Defect} \to \mathbf{Repaired}$$
 
 where:
+
 - **Input category** $\mathbf{Defect}$: objects are pairs $(s, \delta)$ with $\delta = d_0 s$
 - **Output category** $\mathbf{Repaired}$: objects are pairs $(s^*, \Phi)$ with $I(s^*) = \Phi$
 
@@ -480,6 +506,7 @@ where $s^*$ is the output of the primal-dual AGI algorithm (Paper 012, Algorithm
 $$\eta: \text{id}_{\mathbf{Sections}} \Rightarrow \text{HodgeMin}$$
 
 where:
+
 - $\text{id}_{\mathbf{Sections}}$ is the identity functor (no change)
 - $\text{HodgeMin}$ is the functor that maps each section to its $\ell^1$-minimal representative in the same cohomology class
 
@@ -513,6 +540,7 @@ This is the LP from Paper 012, Section 3.2. Output: gauge $f^*$ and irreducible 
 **Stage 2: Autopoietic Gauge Iterator (AGI)**
 
 Apply the median-based repair:
+
 ```
 For each vertex v with defect:
   1. Collect neighbor projections: N = {r_e(s(u)) : u ~ v}
@@ -530,6 +558,7 @@ Repeat until I(s) ≤ Φ + ε
 [Layer A — from L302 implementation]
 
 The LP in Stage 1 produces not only the primal solution $f^*$ but also the **dual witness** $\phi^* \in C^1(G)$ satisfying:
+
 - **Dual feasibility:** $B^T \phi^* = 0$ (harmonic condition), $|\phi^*| \leq 1$ (bound)
 - **Complementary slackness:** $\langle \phi^*, \delta_{\text{irr}} \rangle = \|\delta_{\text{irr}}\|_1$ (saturation)
 - **Strong duality:** $\Phi = \langle \phi^*, \delta \rangle$
@@ -551,6 +580,7 @@ meaning $\phi^*$ aligns perfectly with the harmonic defect $\delta_{\text{irr}}$
 [Layer B — construction]
 
 After healing, we have a repaired section $s^*$ with certificate $\mathcal{C} = (I, \Phi, R, \eta, \mathcal{C}_{\text{meta}})$. The **verdict gate** decides:
+
 - **Accept:** Output $s^*$ to the user (defect is acceptable).
 - **Reject:** Refuse to answer (defect exceeds threshold).
 - **Repair:** Return to healing with tighter constraints.
@@ -560,10 +590,12 @@ This is a **categorical decision gate**—not a heuristic, but a fibered product
 ### 5.2 The Verdict Functor
 
 **Definition 5.1 (Verdict Category).** The category $\mathbf{Verdict}$ has:
+
 - **Objects:** Pairs $(s, \mathcal{C})$ (section + certificate)
 - **Morphisms:** Verdict-preserving maps (sections with equivalent certificates)
 
 **Definition 5.2 (Threshold Space).** The **threshold space** $\mathbf{Thresh}$ has:
+
 - **Objects:** Threshold configurations $\tau = (I_{\max}, \Phi_{\max}, \eta_{\min})$
 - **Morphisms:** Refinements (tighter thresholds)
 
@@ -604,11 +636,13 @@ Verdicts compose over disjoint domains (product structure).
 The verdict gate has two sub-functors:
 
 **The Master** $M: (s, \mathcal{C}) \mapsto \{\text{Accept}, \text{Reject}\}$
+
 - Binary decision based on hard thresholds
 - No repair capability
 - Used for final gate before output to user
 
 **The Curator** $C: (s, \mathcal{C}) \mapsto \{\text{Accept}, \text{Punt}, \text{Repair}\}$
+
 - Ternary decision with repair option
 - Used during iterative refinement
 - Can escalate uncertain cases to higher-level judgment
@@ -628,7 +662,7 @@ $$F(s) = (f_1, f_2, \ldots, f_{12}) \in [0,1]^{12}$$
 where each component measures a distinct quality dimension:
 
 | Dimension | Symbol | Mathematical Definition | Domain |
-|-----------|--------|-------------------------|--------|
+| ----------- | -------- | ------------------------- | -------- |
 | **1. Truth** | $f_T$ | $1 - I(s)/I_{\max}$ (inverse normalized defect) | $[0,1]$ |
 | **2. Testability** | $f_{\text{test}}$ | Fraction of claims with falsifiable predicates | $[0,1]$ |
 | **3. Invariant Consistency** | $f_{\text{inv}}$ | $1 - \|\text{violations}\|_1 / \|\text{invariants}\|$ | $[0,1]$ |
@@ -693,6 +727,7 @@ We formalize each faculty mathematically.
 $$L_c(X): \text{count}(\text{components}(X)) \leq c$$
 
 **RCC-8 primitives** (Region Connection Calculus):
+
 - **DC**(X, Y): X and Y are disconnected
 - **EC**(X, Y): X and Y are externally connected (share boundary)
 - **PO**(X, Y): Partial overlap
@@ -710,6 +745,7 @@ where $\rho_{U,U}$ is the restriction map (sheaf gluing).
 **Satisfiability:** TCL satisfiability is **NEXPTIME-complete** (Renz & Nebel 1999). The Guard verifies TCL constraints pre-compilation to ensure the domain graph is well-formed.
 
 **Example:** Before compiling an AutoP specification, the Guard checks:
+
 - $L_1(\text{domain graph})$: graph is connected (one component)
 - No NTPP cycles: $\neg \exists X_1, \ldots, X_k: \text{NTPP}(X_1, X_2) \land \cdots \land \text{NTPP}(X_k, X_1)$
 
@@ -728,6 +764,7 @@ $$\sigma = (\text{Functor}, \text{Adjoint}, \text{Monoidal}, \text{Limit}, \text
 Each component is a boolean indicating presence/absence of that categorical structure.
 
 **Examples of hunted patterns:**
+
 - **Galois connection:** Pair of monotone maps $f: P \to Q$, $g: Q \to P$ with $f(x) \leq y \iff x \leq g(y)$
 - **Lens:** $(get, set)$ pair with laws: $get(set(s, a)) = a$, $set(set(s, a), b) = set(s, b)$
 - **Monoid:** $(M, \cdot, e)$ with associativity and identity
@@ -735,6 +772,7 @@ Each component is a boolean indicating presence/absence of that categorical stru
 - **Adjunctions:** $F \dashv G$ with unit $\eta: \text{id} \Rightarrow GF$, counit $\varepsilon: FG \Rightarrow \text{id}$
 
 **Hunter algorithm:**
+
 ```
 1. Parse lambda registry for categorical patterns
 2. Build dependency graph: lambda L_i requires lambdas {L_j}
@@ -754,6 +792,7 @@ Each component is a boolean indicating presence/absence of that categorical stru
 When the Hunter identifies a missing lambda, the **Prompter** generates a formal specification for synthesis:
 
 **Prompt template:**
+
 ```
 Domain: [categorical pattern signature]
 Input: [objects and morphisms]
@@ -763,6 +802,7 @@ Constraints: [Heyting logic + d² = 0]
 ```
 
 This prompt is fed to the **Abadonna Crystallization Engine** (AutoP gateway + GPU tensor models), which generates:
+
 1. AutoP specification (`.atp` file)
 2. Lean 4 proof (`.lean` file)
 3. Rust implementation (`.rs` file)
@@ -830,12 +870,14 @@ Each trap is encoded as:
 $$\text{Trap} = (\text{Prefix}, \text{Pattern}, \text{Severity}, \text{Frequency})$$
 
 **Prefixes:**
+
 - **R:** Rule violation (logical, algebraic, dimensional)
 - **T:** Topological violation ($H^1$, $H^2$, boundary conditions)
 - **N:** Naming/entity violation (referent errors)
 - **G:** Geometric/graph violation (cycles, connectivity)
 
 **Severity levels:**
+
 - **Low (1):** Minor issues, non-blocking
 - **Medium (2):** Notable errors, should be fixed
 - **High (3):** Significant inconsistency, blocks acceptance
@@ -846,7 +888,7 @@ $$\text{Trap} = (\text{Prefix}, \text{Pattern}, \text{Severity}, \text{Frequency
 #### 6.7.2 Rule Violations (R:*)
 
 | Code | Mathematical Structure | Detection | Severity |
-|------|------------------------|-----------|----------|
+| ------ | ------------------------ | ----------- | ---------- |
 | **R:NumericError:s2:f{n}** | Violation of field axioms (associativity, commutativity, inverse) | Arithmetic check: $a + b \neq b + a$ or $(a \cdot b) \cdot c \neq a \cdot (b \cdot c)$ | 2 |
 | **R:UnitMismatch:s3:f{n}** | Dimensional inhomogeneity: $[L] + [T] \neq [L/T]$ | Dimensional analysis: check all terms in equation have same dimensions | 3 |
 | **R:FormulaMisuse:s3:f{n}** | Invalid morphism composition: $g \circ f$ where $\text{cod}(f) \neq \text{dom}(g)$ | Type checking in categorical expression | 3 |
@@ -858,17 +900,17 @@ $$\text{Trap} = (\text{Prefix}, \text{Pattern}, \text{Severity}, \text{Frequency
 #### 6.7.3 Topological Violations (T:*)
 
 | Code | Mathematical Structure | Detection | Severity |
-|------|------------------------|-----------|----------|
+| ------ | ------------------------ | ----------- | ---------- |
 | **T:H1SemanticDetachment:s3:f{n}** | Section value assigned to vertex not connected to grounded component | $H^1$ computation: check if $v$ is in connected component containing source vertices | 3 |
 | **T:H2FormalBoundViolation:s5:f{n}** | Boundary operator fails: $d^2 \neq 0$ or $\partial^2 \neq 0$ | Compute $d \circ d$ on 2-cochains; check if result is zero | 5 |
 | **T:CycleInconsistency:s3:f{n}** | Cycle in $G$ has nonzero circulation: $\sum_{e \in \text{cycle}} \delta_e \neq 0$ | Cycle basis extraction + defect summation around each cycle | 3 |
-| **T:Disconnected:s2:f{n}** | Domain graph has multiple components, claims don't bridge | Connected component analysis: $|V| > 1$ component | 2 |
+| **T:Disconnected:s2:f{n}** | Domain graph has multiple components, claims don't bridge | Connected component analysis: $ | V | > 1$ component | 2 |
 | **T:BoundaryViolation:s3:f{n}** | Claim extends beyond domain graph boundary | Check if section defined on vertices outside $V$ | 3 |
 
 #### 6.7.4 Naming/Entity Violations (N:*)
 
 | Code | Mathematical Structure | Detection | Severity |
-|------|------------------------|-----------|----------|
+| ------ | ------------------------ | ----------- | ---------- |
 | **N:HallucinatedEntity:s5:f{n}** | Referent does not exist in domain graph | Check if mentioned entity $e$ has $e \in V$; if not, hallucinated | 5 |
 | **N:SourceConfusion:s3:f{n}** | Attribution morphism broken: claim from $A$ attributed to $B$ | Trace morphism chain; check if $A \to B$ exists | 3 |
 | **N:TemporalDisplacement:s3:f{n}** | Fact true at $t_1$ but claimed at $t_2$ where false | Temporal validity check: does $s_t(v) = s_{t'}(v)$ for all relevant $t, t'$? | 3 |
@@ -877,7 +919,7 @@ $$\text{Trap} = (\text{Prefix}, \text{Pattern}, \text{Severity}, \text{Frequency
 #### 6.7.5 Geometric/Graph Violations (G:*)
 
 | Code | Mathematical Structure | Detection | Severity |
-|------|------------------------|-----------|----------|
+| ------ | ------------------------ | ----------- | ---------- |
 | **G:CircularReasoning:s3:f{n}** | Proof cycle with no external grounding: $A \to B \to C \to A$ | Strongly connected components in proof graph; check if SCC has external support | 3 |
 | **G:BrokenTransitivity:s3:f{n}** | $A \to B \to C$ but $A \not\to C$ | Check if $(u,v), (v,w) \in E$ but $(u,w) \notin E$ when transitivity required | 3 |
 | **G:AsymmetricRelation:s2:f{n}** | Symmetric relation claimed asymmetric: $A \sim B$ but $B \not\sim A$ | For symmetric relations, check if $(u,v) \in E \implies (v,u) \in E$ | 2 |
@@ -899,6 +941,7 @@ $$\text{BS} = \frac{1}{N} \sum_{i=1}^N (p_i - o_i)^2$$
 $$\text{BS} = \text{Reliability} - \text{Resolution} + \text{Uncertainty}$$
 
 where:
+
 - **Reliability** = $\frac{1}{N} \sum_k n_k (\bar{o}_k - \bar{p}_k)^2$ (calibration error)
   - $\bar{p}_k$ = mean forecast in bin $k$
   - $\bar{o}_k$ = mean outcome in bin $k$
@@ -911,12 +954,14 @@ where:
 - **Uncertainty** = $\bar{o}(1 - \bar{o})$ (irreducible noise from base rate)
 
 **Trap encoding:**
+
 ```
 R:PoorCalibration:s{sev}:f{n} if Reliability > threshold
 R:LowResolution:s{sev}:f{n} if Resolution < threshold
 ```
 
 **Connection to $\ell^1$ framework:**
+
 - Reliability ↔ Repairable defect $R$ (calibration errors are fixable)
 - Uncertainty ↔ Irreducible defect $\Phi$ (base rate noise is structural)
 
@@ -925,10 +970,12 @@ R:LowResolution:s{sev}:f{n} if Resolution < threshold
 [Layer A — from L034_3]
 
 **Construction:** For an AI system's responses to $N$ queries, build a **self-consistency graph** $G_{\text{sc}} = (V, E, w)$:
+
 - **Vertices:** Responses $r_1, \ldots, r_N$
 - **Edges:** Pairs $(r_i, r_j)$ with agreement weight $w_{ij} \in [0,1]$ (semantic similarity)
 
 **Inconsistency detection:**
+
 1. **Disagreement subgraph:** $G_{\text{disagree}} = \{(i,j) : w_{ij} < \theta\}$ (low agreement)
 2. **Chromatic number:** $\chi(G_{\text{disagree}})$ = minimum contradictory clusters
 3. **$H^1$ computation:** Cycles in $G_{\text{disagree}}$ carry cohomological defect
@@ -936,6 +983,7 @@ R:LowResolution:s{sev}:f{n} if Resolution < threshold
 If $H^1(G_{\text{disagree}}) \neq 0$, there exist circular contradictions: $r_i$ disagrees with $r_j$, $r_j$ disagrees with $r_k$, $r_k$ disagrees with $r_i$ (transitivity violation).
 
 **Trap:**
+
 ```
 G:CircularContradiction:s3:f{n} if H¹(G_disagree) ≠ 0
 ```
@@ -968,6 +1016,7 @@ TacticTimeout, UnknownIdentifier, TypeMismatch, UniverseInconsistency, ...
 **Each trap is a mathematical predicate.** For example:
 
 **R:UnitMismatch detection:**
+
 ```lean
 def has_unit_mismatch (expr : Expr) : Bool :=
   match expr with
@@ -977,6 +1026,7 @@ def has_unit_mismatch (expr : Expr) : Bool :=
 ```
 
 **T:H1SemanticDetachment detection:**
+
 ```
 def has_H1_detachment (s : Section, G : Graph) : Bool :=
   ∃ v ∈ V, s(v) ≠ ⊥ ∧ v ∉ reach(sources(G))
@@ -999,6 +1049,7 @@ If Total Trap Score > threshold, verdict = REJECT.
 [Layer C — speculative unification, but each component is Layer A established mathematics]
 
 We now reveal a deep connection between three seemingly unrelated mathematical structures:
+
 - **MCTS (Monte Carlo Tree Search):** Reinforcement learning via exploration/exploitation
 - **Everett branching:** Many-Worlds quantum mechanics
 - **AdS/CFT holography:** Bulk-boundary duality in string theory
@@ -1008,6 +1059,7 @@ We now reveal a deep connection between three seemingly unrelated mathematical s
 ### 7.2 MCTS as Navigation of the Everett DAG
 
 **MCTS in PromptForge (from omega_engine):**
+
 - **Nodes:** Sections $s$ (configurations)
 - **Edges:** Mutations (local changes to section values)
 - **Reward:** Epistemic value from morphism execution
@@ -1022,6 +1074,7 @@ For each branch $i$ in the MCTS tree, compute the **Upper Confidence Bound**:
 $$\text{UCB}_i = \underbrace{\bar{r}_i}_{\text{Exploitation}} + \underbrace{C \sqrt{\frac{\ln N}{n_i}}}_{\text{Exploration}} + \underbrace{\beta \cdot \frac{\text{FSP}_i}{n_i}}_{\text{FSP Bonus}}$$
 
 where:
+
 - $\bar{r}_i = \frac{1}{n_i} \sum_{t: i \text{ visited at } t} r_t(i)$ = mean reward of branch $i$ over $n_i$ visits
 - $N = \sum_j n_j$ = total visits across all branches
 - $C = \sqrt{2}$ (standard UCB1 exploration constant, provably optimal for regret minimization)
@@ -1049,6 +1102,7 @@ where $R_T = T \mu^* - \sum_{t=1}^T r_t$ is the cumulative regret ($\mu^*$ = opt
 $$\text{FSP}_i = \frac{\text{sign\_detections}_i}{\text{sign\_flips\_available}_i}$$
 
 where:
+
 - $\text{sign\_detections}_i$ = number of edges $e$ with $\delta_e(s_i) < 0$ (negative defect, indicates sign frustration)
 - $\text{sign\_flips\_available}_i$ = number of vertices $v$ where flipping $s_i(v) \mapsto -s_i(v)$ is allowed
 
@@ -1111,12 +1165,14 @@ Output: Optimal section s* with minimum defect
 ```
 
 **Key properties:**
+
 - **UCB1 guarantees:** Logarithmic regret (Theorem 7.1)
 - **Everett exploration:** Every cohomology class is explored (completeness)
 - **FSP bias:** Prioritizes branches with $H^1$ obstructions (novel configurations)
 - **Born weighting:** High-amplitude branches (low defect) are favored as priors
 
 **Everett branching in L164:**
+
 - **Nodes:** Sections $s_i$ (branches)
 - **Edges:** $H^1$ surgical flips
 - **Weight:** Born amplitude $w_i = \exp(-I(s_i)/2)$
@@ -1125,6 +1181,7 @@ Output: Optimal section s* with minimum defect
 **The connection:** MCTS **is** Everett branching with UCB1 guiding the exploration. Each MCTS future is an Everett branch. The Born weight is the **prior** for UCB1.
 
 **Unified algorithm:**
+
 ```
 1. Start with section s (MCTS root = Everett initial state)
 2. Compute Everett branches: E(s) = {(s_i, w_i)}
@@ -1143,11 +1200,13 @@ Output: Optimal section s* with minimum defect
 [Layer C — speculative but grounded in Layer A holography]
 
 The AdS/CFT correspondence (Maldacena 1997) states:
+
 - **Bulk theory:** Quantum gravity in $(d+1)$-dimensional Anti-de Sitter space
 - **Boundary theory:** Conformal field theory in $d$ dimensions
 - **Duality:** Physical equivalence—every bulk state has a unique boundary dual
 
 **From L069 (AdS/CFT lambda):**
+
 - Radial coordinate $r$ in AdS bulk ↔ RG scale (energy)
 - Deeper bulk (smaller $r$) = lower energy scale = coarse-grained physics
 - Boundary operators: dimension $\Delta = d/2 + \sqrt{d^2/4 + m^2 R^2}$ (mass-dimension map)
@@ -1156,7 +1215,7 @@ The AdS/CFT correspondence (Maldacena 1997) states:
 **Connection to MCTS-Everett:**
 
 | AdS/CFT | MCTS-Everett |
-|---------|--------------|
+| --------- | -------------- |
 | Bulk spacetime | Branching DAG (tree interior) |
 | Boundary CFT | Observed outputs (tree leaves) |
 | Radial coordinate $r$ | Depth in tree (iteration count) |
@@ -1184,6 +1243,7 @@ This is the **discrete holographic c-theorem for reasoning**: defect decreases m
 [Layer A — from L166 MERA implementation]
 
 The **Multiscale Entanglement Renormalization Ansatz (MERA)** is a tensor network that:
+
 - Iteratively coarse-grains quantum states via isometries $W: H \otimes H \to H$
 - Removes short-range entanglement via unitaries $U$
 - Produces a hierarchical tree of Hilbert spaces
@@ -1194,6 +1254,7 @@ $$|\psi\rangle = W_1 U_1 W_2 U_2 \cdots W_k U_k |0\rangle$$
 **Connection to AdS:** Swingle (2009) showed MERA layers correspond to radial slices in AdS. Each layer is a coarse-graining = RG flow step = moving deeper into the bulk.
 
 **In the Omega Engine:** The Everett DAG with healing at each layer **is** a MERA structure:
+
 - **Isometry $W$:** Everett branching (coproduct) followed by Born-weight selection (keeps high-amplitude branches)
 - **Unitary $U$:** Hodge healing (removes exact defect, preserves cohomology class)
 - **Hierarchy:** Each iteration coarse-grains the configuration space
@@ -1201,6 +1262,7 @@ $$|\psi\rangle = W_1 U_1 W_2 U_2 \cdots W_k U_k |0\rangle$$
 **Proposition 7.2 (Structural Correspondence).** [Layer B — construction] The Everett branching operator $\mathcal{E}$ composed with Hodge healing $\mathcal{H}$ exhibits structural parallels with MERA layers and discrete AdS geometry, formalized via explicit functors in Section 7.5.
 
 **Observed correspondences:**
+
 1. Everett branching = coproduct ↔ MERA tensor product (layer growth)
 2. Born weights $\exp(-I/2)$ ↔ Schmidt coefficients (entanglement structure)
 3. Hodge healing (exact removal) ↔ MERA disentangler (short-range entanglement removal)
@@ -1242,6 +1304,7 @@ We now construct the functors that formalize the correspondence between defect g
 $$F_1(s, G) = \{(s_i, w_i)\}$$
 
 where:
+
 - $\{s_i\}$ = representatives from cohomology classes (Everett operator from Section 3)
 - $w_i = \frac{\exp(-I(s_i)/2)}{\sum_j \exp(-I(s_j)/2)}$ (normalized Born weights)
 
@@ -1252,6 +1315,7 @@ where:
 $$F_2(\{(s_i, w_i)\}) = \{n_i\}$$
 
 where each node $n_i$ has:
+
 - Section: $s_i$
 - Prior: $w_i$ (Born weight → UCB prior)
 - Visits: 0 (initial)
@@ -1285,6 +1349,7 @@ where $s_n$ is the section stored at node $n$, and we compute $I(s_n)$ via the d
 **Proof:**
 
 **(1) Defect preservation:**
+
 - $F_1(s)$ creates branches $\{s_i\}$ with weights $w_i \propto \exp(-I(s_i)/2)$
 - $F_2$ maps these to MCTS nodes with priors $w_i$
 - $F_3$ extracts sections from nodes
@@ -1292,10 +1357,12 @@ where $s_n$ is the section stored at node $n$, and we compute $I(s_n)$ via the d
 - UCB selection introduces bias $\varepsilon_{\text{selection}} = O(\sqrt{\ln N / n})$ from exploration term
 
 **(2) Monotonicity:**
+
 - Healing $\mathcal{H}$ reduces defect: $I(\mathcal{H}(s_i)) \leq I(s_i)$ for all $i$ (Paper 012, Theorem 3.2)
 - The minimum over all branches is at most the original defect: $\min_i I(\mathcal{H}(s_i)) \leq I(s)$
 
 **(3) Convergence alignment:**
+
 - As MCTS simulations $T \to \infty$, UCB1 converges to the action with highest mean reward (Auer et al. 2002)
 - Reward is inversely related to defect (lowest defect = highest fitness)
 - Thus MCTS converges to the branch with $\min_i I(\mathcal{H}(s_i))$
@@ -1319,6 +1386,7 @@ The Omega Engine is the composite:
 $$\Omega = \mathcal{T} \circ V \circ \mathcal{H} \circ \mathcal{E} \circ \mathcal{P}$$
 
 where:
+
 - $\mathcal{P}: \mathbf{Text} \to \mathbf{Sections}$ (perception)
 - $\mathcal{E}: \mathbf{Sections} \to \mathbf{Branches}$ (Everett)
 - $\mathcal{H}: \mathbf{Branches} \to \mathbf{Repaired}$ (healing)
@@ -1336,6 +1404,7 @@ $$I(\Omega(x)) \leq I(\mathcal{P}(x))$$
 with equality iff the perception already produces a healed section.
 
 **Proof:**
+
 - $I(\mathcal{P}(x))$ is the initial defect.
 - Everett branching does not change defect (it creates branches with varying defect, but preserves the original).
 - Healing strictly reduces defect: $I(\mathcal{H}(s_i)) \leq I(s_i)$ for all branches (Theorem 4.2).
@@ -1393,6 +1462,7 @@ Every execution of $\Omega$ produces not only an output but a **trace**—the fu
 $$\mathcal{T} = (x_0, s_0, \{s_i\}_{\text{branches}}, s^*, v, \mathcal{C}, \text{metadata})$$
 
 where:
+
 - $x_0$ = input text
 - $s_0 = \mathcal{P}(x_0)$ = perceived section
 - $\{s_i\}$ = Everett branches with weights
@@ -1410,6 +1480,7 @@ where:
 The trace enables **structural learning**: identifying recurring patterns in defect → repair sequences.
 
 **Definition 9.2 (Motif).** A motif is a subgraph pattern $M = (V_m, E_m, \sigma)$ where:
+
 - $V_m \subseteq V$ (vertex subset)
 - $E_m \subseteq E$ (edge subset induced by $V_m$)
 - $\sigma: V_m \to \mathbb{R}$ (defect signature on vertices)
@@ -1417,6 +1488,7 @@ The trace enables **structural learning**: identifying recurring patterns in def
 **Motif frequency:** Number of traces where $M$ appears with average defect $\bar{I}(M) > \theta_{\text{motif}}$.
 
 **Extraction algorithm (gSpan-based):**
+
 ```
 Input: Traces {T_1, ..., T_k}, defect threshold θ_motif, frequency threshold f_min
 Output: Ranked motifs {(M_j, freq_j, defect_j)}
@@ -1463,6 +1535,7 @@ $$\text{Ab}(M) = \neg \exists \phi: M \to G, \quad \text{(motif embedding)} \lan
 **Interpretation:** Reject any section $s$ that contains an embedding of motif $M$ with defect signature matching $\sigma$.
 
 **Antibody activation:**
+
 ```
 For each new section s:
   For each antibody Ab(M) in immune registry:
@@ -1494,11 +1567,13 @@ For each new section s:
 $$\text{Compost} = (s_{\text{reject}}, \delta_{\text{reject}}, \text{reason})$$
 
 where:
+
 - $s_{\text{reject}}$ is a section rejected by the verdict gate
 - $\delta_{\text{reject}} = d_0 s_{\text{reject}}$ is its defect field
 - $\text{reason}$ is the trap or threshold that caused rejection
 
 **Compost extraction algorithm:**
+
 ```
 For each rejected section s_rej:
   1. Record defect field δ_rej
@@ -1514,6 +1589,7 @@ Given compost records $\{(s_{\text{reject}, i}, s_{\text{accept}, i})\}$:
 $$\mathcal{L}_{\text{DPO}} = -\mathbb{E}_{(s_r, s_a) \sim \text{Compost}} \left[ \log \sigma \left( \beta \log \frac{\pi_\theta(s_a)}{\pi_{\text{ref}}(s_a)} - \beta \log \frac{\pi_\theta(s_r)}{\pi_{\text{ref}}(s_r)} \right) \right]$$
 
 where:
+
 - $s_a$ = accepted section (low defect)
 - $s_r$ = rejected section (high defect, from compost)
 - $\pi_\theta$ = policy being trained
@@ -1533,6 +1609,7 @@ For quantum states $\rho$ (density matrices), the **von Neumann entropy** is:
 $$S(\rho) = -\text{Tr}(\rho \log \rho)$$
 
 **Properties:**
+
 - $S(\rho) = 0$ iff $\rho$ is pure (rank-1 projection)
 - $S(\rho) = \log d$ iff $\rho = I/d$ (maximally mixed)
 - $S(\rho_A) \leq S(\rho_{AB})$ (subadditivity)
@@ -1592,6 +1669,7 @@ $$K(P_{t+1}) \leq K(P_t)$$
 Each renormalization pass compresses the language toward the minimal description length compatible with the domain constraints.
 
 **Frequency:** 2-3 renormalization passes per engine execution (as you noted). Each pass applies:
+
 1. Healing $\mathcal{H}$ (defect reduction)
 2. KL measurement (distribution shift)
 3. Kolmogorov check (complexity reduction)
@@ -1604,6 +1682,7 @@ Each renormalization pass compresses the language toward the minimal description
 When Abadonna synthesizes a new lambda, Pilate does not accept it blindly. A **confrontation** occurs:
 
 **Abadonna's output:**
+
 1. AutoP specification (`.atp` file) — categorical definition
 2. Lean 4 proof (`.lean` file) — formal verification that spec satisfies $d^2 = 0$ and TCL constraints
 3. Rust implementation (`.rs` file) — compiled code for tower integration
@@ -1668,6 +1747,7 @@ $$\llbracket \lambda \rrbracket_{\text{Lean}} \cong \llbracket \lambda \rrbracke
 If this isomorphism fails to hold (tested via property-based testing on random inputs), Pilate rejects the lambda.
 
 **Rejection examples:**
+
 - Lean proof assumes commutativity, Rust code doesn't (algebraic mismatch)
 - Lean proof uses constructive logic, Rust uses classical (logical mismatch)
 - Lean proof has unbounded recursion, Rust has stack overflow (termination mismatch)
@@ -1700,11 +1780,13 @@ This is the **fixed-point theorem for self-improving reasoning systems** (Paper 
 The Omega Engine represents computations as **string diagrams**—the graphical calculus for symmetric monoidal categories (SMCs).
 
 **Definition 10.1 (String Diagram).** A string diagram is a directed multigraph $(W, N, E)$ where:
+
 - **Wires** $W$: Objects in the SMC (types, resources)
 - **Nodes** $N$: Morphisms in the SMC (operations)
 - **Edges** $E$: Connections between wires and node ports
 
 **Composition rules:**
+
 - **Parallel composition** (⊗): Place diagrams side-by-side
   - $(f \otimes g): A \otimes B \to C \otimes D$ for $f: A \to C$, $g: B \to D$
 - **Sequential composition** (∘): Connect output wires of $f$ to input wires of $g$
@@ -1719,6 +1801,7 @@ The Omega Engine represents computations as **string diagrams**—the graphical 
 [Layer A — from string_diagram.rs Z₂ parity]
 
 For systems involving fermions (anticommuting variables), wires carry a **Z₂ parity**:
+
 - **Even (0):** Bosonic wires
 - **Odd (1):** Fermionic wires
 
@@ -1739,6 +1822,7 @@ The sign arises from the Koszul rule: $|a| = |b| = 1$ (both odd), so $(-1)^{1 \c
 [Layer A — from string_diagram.rs ghost number grading]
 
 For BRST quantization, wires carry a **ghost number** $\text{gh} \in \mathbb{Z}$:
+
 - Physical states: gh = 0
 - Ghosts: gh = 1
 - Antighosts: gh = -1
@@ -1773,12 +1857,14 @@ where $V$ = nodes, $E$ = edges, $F$ = faces (regions enclosed by wires).
 The **e-graph** (equality graph) is a data structure for representing equivalence classes of expressions under rewriting.
 
 **Definition 10.3 (E-Graph).** An e-graph consists of:
+
 - **E-classes** $[e_i]$: Equivalence classes of expressions
 - **E-nodes** $n = (\text{op}, c_1, \ldots, c_k)$: Operations with children (e-class ids)
 - **Union-find structure** for merging classes
 - **Memo table**: Canonical e-node → e-class (deduplication)
 
 **Rewriting:** Given rewrite rule $l \to r$:
+
 1. **Match:** Find all occurrences of pattern $l$ in the e-graph
 2. **Apply:** Add $r$ to the e-class containing $l$
 3. **Rebuild:** Restore e-graph invariants (memo table, union-find)
@@ -1823,6 +1909,7 @@ Since all members of $[e]$ are equivalent (by rewrite rules), selecting the mini
 [Layer B — novel connection]
 
 The e-graph equality saturation is analogous to the Hodge decomposition:
+
 - **E-graph rewrites** remove redundancy (exact forms $d_0 f$)
 - **Normal form extraction** selects the $\ell^1$-minimal representative (harmonic form $r^*$)
 - **Termination** corresponds to reaching the cohomological floor ($I \to \Phi$)
@@ -1830,7 +1917,7 @@ The e-graph equality saturation is analogous to the Hodge decomposition:
 **Formal parallel:**
 
 | E-Graph | Hodge Decomposition |
-|---------|---------------------|
+| --------- | --------------------- |
 | Expression $t$ | Section $s$ |
 | Rewrite rule $l \to r$ | Gauge transformation $s \mapsto s - d_0 f$ |
 | E-class $[e]$ | Cohomology class $[\delta]$ |
@@ -1851,6 +1938,7 @@ The e-graph equality saturation is analogous to the Hodge decomposition:
 The **Born Sheaf** is a mathematical construction that derives classical spacetime from quantum decoherence via sheaf cohomology on causal topology.
 
 **Setup:** Let $\mathcal{M}$ be an Alexandrov space (causal poset with topological structure). Define a sheaf $\mathcal{F}_{\text{quantum}}$ over $\mathcal{M}$ where:
+
 - **Sections** $s \in \Gamma(\mathcal{M}, \mathcal{F})$ represent quantum states
 - **Restrictions** enforce causal relationships (light-cone constraints)
 
@@ -1918,11 +2006,13 @@ This is the precise mathematical formalization of Pilate's question in Bulgakov:
 [Layer C — speculative but grounded in proved theorems]
 
 The Omega Engine provides a mathematical model of **bounded reasoning**:
+
 - **Bounded by $\Phi$:** No system can achieve $I < \Phi$ (cohomological floor is absolute).
 - **Bounded by Kolmogorov:** Pilate's Builder rejects complexity-increasing additions.
 - **Bounded by convergence:** The Composition Theorem guarantees $I \to \Phi$ (no runaway divergence).
 
 This suggests a **safety argument for $\ell^1$-based AGI**: a self-improving system (Paper 016, Godel Loop) that iteratively extracts motifs and synthesizes antibodies will converge to a fixed point where:
+
 - All repairable defects have been constrained
 - Only $\Phi$ (irreducible cohomological complexity) remains
 - No further improvement is structurally possible
@@ -1934,12 +2024,14 @@ The system improves, but the improvement is **bounded by cohomology**. This is t
 ## 12. Conclusion
 
 The Omega Engine is a composite functor $\Omega = \mathcal{T} \circ V \circ \mathcal{H} \circ \mathcal{E} \circ \mathcal{P}$ with proved properties:
+
 - **Monotone defect reduction** (Theorem 8.1): $I(\Omega(x)) \leq I(\mathcal{P}(x))$
 - **Cohomology preservation** (Theorem 8.2): $[\delta(\Omega(x))] = [\delta(\mathcal{P}(x))]$
 - **Convergence to irreducible floor** (Theorem 8.3): $\lim_{t \to \infty} I(\Omega^t(x)) = \Phi$
 - **Polynomial-time computability** (Sections 2-5, 10): Every functor admits efficient algorithms
 
 **Mathematical components formalized:**
+
 - **Perception functor** (Section 2): Forgetful functor $\mathbf{Text} \to \mathbf{Presheaf}(G)$ with free adjoint
 - **Everett branching** (Section 3): Coproduct in inference traces with Born weights $w = \exp(-I/2)$
 - **Hodge healing** (Section 4): Natural transformation to $\ell^1$-minimal representatives
