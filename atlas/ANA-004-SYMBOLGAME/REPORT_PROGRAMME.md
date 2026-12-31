@@ -1,135 +1,160 @@
-# Symbol Game consolidation programme: record
+# Symbol Game programme: record
 
-**AuthorityEffect:** None. **Base:** `origin/main` b84017a30d. **Date:** 2026-12-30.
-**Verdict: PASS WITH LIMITATIONS** for the standalone game. The consolidation of the
-older implementations is **partial**.
+**AuthorityEffect:** None. **Date:** 2026-12-31. **Pull request:** #1888.
+**Verdict: READY_FOR_MERGE_WITH_EXPLICIT_LIMITATIONS.** The standalone game is complete and
+checked. The limitations are in sections 5 and 10.
 
-## Phase receipts
+## 1. Commits
 
-### 1. Inventory (PARTIAL)
-`code/tools/inventory.py` records every file: 746 here and 15,302 in the five
-external trees (`code/audit/`), and 288 Rust files (`code/rust_audit.json`).
-Path, hash and category are complete. Meaning was adjudicated for the files marked
-with a disposition; 262 Rust files are `UNRESOLVED`, and the external trees were
-surveyed by directory and module header, not read line by line.
-Pinned references vs main: PFP differs in 16 files, Woland in 2 renames, ANA-003 in none.
-Baseline: none of the three deposited crates loads (no workspace version, and
-sibling crates absent).
+| | |
+| --- | --- |
+| Base of the programme | `b84017a30dc06f391e22760d94424195836d0e05` |
+| `main` merged into this branch at | `73ffd2ae20a3692d09c51ae9ee86dc25179638ab` |
+| Head that the results below were run on | `0a9586d869b698001ad22d1a0eb26231ab13f86f` |
 
-### 2. Contracts and plan (PASS for the decision, PARTIAL for coverage)
-- The 181 Python contract modules declared one identical class (all fields
-  optional or defaulted, unknown keys allowed), so they admitted the same open set
-  and differed only in an embedded copy of the sibling YAML. Verified per file,
-  then deleted (`code/contract_migration.json`).
-- One twin default mattered: a YAML without `contract_id` got one invented.
-  `docs/pcc_obstruction.contract.yaml` is that case; the replacement leaves it absent.
-- YAML stays. It holds unique prose and templates whose Rust owners are absent.
-- Authority: Rust types. `sg` emits JSON Schema; Pydantic mirrors it and a test
-  compares fields, required sets and move variants. Alternatives not chosen:
-  hand-kept JSON Schema (a third copy) and PyO3 (build cost; a subprocess is enough).
-- Normal forms: none claimed. A rational has one accepted spelling; anything else
-  is refused, not rewritten.
+The commit that adds this record follows that head and changes only this file.
 
-Target and order: recover the host, strict JSON and rewriting step into one crate;
-API and page over its protocol; delete derived twins; next, port critical peaks and
-packets; then retire each legacy crate file by file once nothing is unique to it.
-Blocker: the sibling crates (kernel, wdp, operad, prompt_civ, policy and others).
+## 2. Changes in the completion pass
 
-### 3. Implementation (PASS)
-Built as described in `code/README.md`.
+- **Certificate finder.** `code/src/domain/finder.rs`, recovered from
+  `atlas/ANA-090-LGGR/code/rust/lggr/graph_repair.rs` and changed as its header says. The
+  command is `complete`. Problem domain and assumptions: `code/README.md`.
+  Not used: `src/solvers` network simplex (128-bit integers overflow on allowed input, and
+  its crate is absent); the other candidates only check certificates.
+- **Runnable Lean model.** `lean/HostFixtures.lean` answers 275 shared cases; Rust must agree.
+- **Contracts.** Every retired module was run again from history (section 8).
+- **Lean ledger.** `lean/AxiomLedger.lean` writes `code/axiom_ledger.json` and fails if a
+  supported theorem rests on anything but Lean's three standard axioms.
+- **Old Lean files.** Theorems of `Protocol.lean` and `Supplement.lean` that rest on `sorry` went from
+  240 (167 and 73) to 100 (66 and 34), by adding proofs. Those 100 and five open definitions
+  are kept and named in the ledger; none of them was refuted. The declared axiom `ModeEntered` had no
+  dependents. It is now the definition its companion file already used, and the theorem
+  drafted about it is proved. Nothing supported imports either file.
+- **CI.** Two jobs in `.github/workflows/symbol-game-pr.yml` run `code/tools/check.sh`.
+- **Size.** The pull request adds 7,991 lines; it added 41,257. By kind: source 2,124; tests
+  1,648; Lean 1,082; generated records, fixtures and lock files 1,727; tools and CI 888;
+  prose 509. The file inventories (33,000 lines) are no longer stored. `code/tools/inventory.py`
+  rebuilds them, checked byte for byte except for rows about files this branch changed. What was
+  found by reading stays in `code/tools/rust_findings.json`.
 
-### 4. Adversarial audit (PASS for Rust, PARTIAL for Python)
-Defects found and repaired, each with a regression test:
-1. A deserialized problem skipped validation and could panic (legacy).
-2. `claimed_defect` was ignored (legacy).
-3. Event and state digests concatenated unframed strings (legacy).
-4. The host's own preview became unsubmittable when the exact defect exceeded 96
-   characters (introduced in this port).
-A second, adversarial pass treated every claim as wrong and found these, now repaired
-with a regression test each:
-5. A problem inside the limits took 17 s to open (coprime denominators). Input is now
-   bounded in total, moves by common denominator, and sums use one denominator: 0.03 s.
-6. A solvable path could not be solved: its answer needed more than the 96 characters
-   allowed. Moves now have a limit that an optimal answer always meets.
-7. Preview offered proposals that submission refused (bad proposer id or rationale).
-8. Proposer ids accepted control and direction-changing characters.
-9. A reworded rationale or a dropped refusal left every digest unchanged; the page then
-   reported a match. The replay now has a digest of the whole log.
-10. The move prompt omitted event ids, so no reader of it could choose a retract.
-11. A game that starts at defect zero was SOLVED with no recorded minimum.
-12. The API could run a stale release binary in place of a newer debug one.
-Mutation (`cargo mutants` 27.1.0, after the repairs): 249 mutants, 210 caught, 35
-unviable, 1 timeout (a loop that never ends), 3 missed. Two of the missed ones showed
-that no Rust test used fractional weights; one was added and catches both. The third
-changes only the text of a parser type-error message.
-Python was not mutation tested. No new repository skill or rule was added; the
-regression tests are the captured knowledge.
+### Older components, and what the game needed from them
 
-### 5. Correspondence (PARTIAL)
-Every Lean file here now builds on Lean v4.35.0.
-
-| Lean file | Result | Theorem constants resting on `sorryAx` |
+| Component | Found in | Decision |
 | --- | --- | --- |
-| DiscreteCochain… | compiles; some regressions use `native_decide` | 0 |
-| Rewriting | compiles, 33 theorems | 0 |
-| SymbolGame | compiles | 0 of 2722 (two depend on `native_decide` axioms) |
-| OmegaEngine | compiles | 0 of 2929 |
-| FutureFaithfulness, Replay | compile against 8 `fm/lean/Aleph` modules | none in the audited theorems |
-| Protocol | compiles with `sorry`, and declares one axiom (`ModeEntered`) | 167 |
-| Supplement | compiles with `sorry` | 73 |
-| HostFixtures (new) | runs | none (no theorems) |
+| Certificate construction | `ANA-090-LGGR/.../graph_repair.rs` | ported |
+| Critical peaks | `symbol_game_runtime/rewriting/peak.rs` | not ported: two replays and two reachable sets give the same verdicts (`a_critical_peak_is_decided_by_replay_and_reachability`). Its pinning of presentations is unique and stays there |
+| Proposal and host-result packets | `symbol_game_runtime/packets.rs` | already present as `Proposal`, `Verdict`, `Event`. Its frontier and budgets belong to Woland |
+| Prompt representation | `prompt_artifact.rs`, `prompt_turn.rs`, `immune_fence.rs` | already present as `sg.prompt.move/v1`. Prompt lineage and fences belong to Woland |
+| Replay and refusals | `symbol_game_host.rs`, `refusal.rs` | already ported, repaired |
 
-New proofs: every problem has an optimal section with a certificate
-(`Graph.certificate_exists`), the vertex-balance bridge, and a model of the five moves in
-which a recorded minimum is always the true one (`Host.run_sound`). No claim in the paper
-rests on Protocol or Supplement.
+`symbol_host_runtime` is a renamed fork of `symbol_game_runtime` (checked line by line for the
+host file only).
 
-Counts include generated theorem constants. Claims: `paper_claim_ledger.md`,
-`code/correspondence.json`. The paper had no mathematical claims before this pass.
-AlephIR was not run, so it contributed nothing.
+## 3. Mathematical claims established
 
-### 6. Woland plan (PASS)
-`../ANA-003-WOLAND/retinue_plan.md`.
+Proved in Lean about the Lean definitions (`paper_claim_ledger.md`, SG-01 to SG-04, SG-06, SG-08):
+the certificate check is sound; every problem has a certificate, reached in at most two moves;
+no sequence of moves makes a recorded minimum or a status false; a refused move changes
+nothing that follows; the runnable model is the model of these theorems.
 
-## Recovered sources and owners
+## 4. Claims refuted
 
-| Source | Behaviour | Owner now | State |
-| --- | --- | --- | --- |
-| `symbol_game_runtime/symbol_game_host.rs` | exact defect game with certificates | `code/src/domain` | ported, repaired, tested |
-| `…/strict_json.rs` | bounded duplicate-refusing JSON | `code/src/infrastructure` | copied, tested |
-| `…/rewriting/reduction.rs` | step and bounded closure | `code/src/domain/rewrite.rs` | copied, tested |
-| `…/rewriting/peak.rs` | pinned critical-peak verdicts | Symbol Game | not ported |
-| `…/packets.rs` | untrusted candidate vs host record | Symbol Game | pattern only |
-| `…/prompt_artifact.rs`, `immune_fence.rs` | prompt compilation, antibody fence | Woland | not ported |
-| PFP `domain/bounded_contexts/symbol_game` | stages, modes, eight prompt representations, routing | Symbol Game (representations), Woland (routing) | not ported |
-| PFP `infrastructure/yaml` | contracts, gates, wires | unresolved | not ported |
-| Woland `domain/packets.py`, `typed_operad.py`, providers | proposals, challenges, model calls | Woland | stays |
-| `omega_engine_eis` | antibody and antiskill specs | shared library | stays |
-| `omega_engine_pciv` | prompt lineage and verified projections | Omega Engine | stays |
-| `omega_engine_operads` | skill catalog, receipts, typed planning | Omega Engine | stays |
+- The recovered search is fast on small problems. Five vertices took it over 100,000 steps.
+- A search that stops shows that no certificate exists. Every problem has one.
+- The 181 modules shared one class. Their default identities differed (section 8).
+- Input within the limits keeps the engine responsive. See defects 13 and 14.
+- The API refuses what the engine refuses. See defect 15.
+- `Protocol.lean` needs a project axiom.
 
-Duplicate finding: `symbol_host_runtime` is a renamed fork of
-`symbol_game_runtime` (checked line by line for the host file only).
+### Defects found, each repaired with a regression test
 
-## Gates
+1 to 12, from the first two passes: a deserialized problem skipped validation; `claimed_defect` was
+ignored; digests joined unframed strings; a long exact defect could not be submitted; coprime
+denominators took 17 s to open; a solvable path had no expressible answer; preview offered
+proposals that were refused; proposer ids took control characters; a reworded log left every
+digest unchanged; the prompt omitted event ids; a game starting at zero had no minimum; the API
+could run a stale binary.
 
-| Gate | Status | Evidence |
-| --- | --- | --- |
-| G1 inventory | PARTIAL | every file listed; most not adjudicated |
-| G2 contracts | PARTIAL | engine contracts typed; 227 YAML not unified |
-| G3 migration | PASS | 181 deletions, ledger, test |
-| G4 Rust | PASS | `cargo build`, `cargo test` |
-| G5 Python | PASS | `pytest` |
-| G6 API | PASS | e2e scenarios on the real engine |
-| G7 UI | PASS | browser test |
-| G8 tests | PASS | unit, integration, e2e run |
-| G9 adversarial | PARTIAL | twelve defects repaired; Rust mutation only, Python not mutated |
-| G10 Lean | PARTIAL | table above |
-| G11 fidelity | PARTIAL | new claims adjudicated; legacy Lean claims not mapped to the paper |
-| G12 correspondence | PARTIAL | fixture-tested; the Lean `Host` model is not proved to match the Rust |
-| G13 knowledge | PARTIAL | regression tests only |
-| G14 Woland | PASS | plan |
-| G15 repository | see the pull request | |
+13. A 0.7 MB session gave a 266 MB answer, because each event keeps a whole section. A game
+    now has a limit on the values it records.
+14. A full session of values with coprime denominators took 42 s, over the API's timeout. It takes
+    10 s (greatest common divisors are taken in parts), and the timeout is 120 s. The speed has no
+    test, since a timing test would fail on a slow machine.
+15. The API took the last of two duplicate JSON fields, and answered 500 to `NaN` and to unpaired
+    surrogates. It now refuses all of them with 400.
+16. `preview` and `complete` offered proposals to a game with no room for them.
 
-Operads and a learned antibody are not in the engine. Scenario D shows a rewrite
-rule, not an operad; scenario E is one fixed stationary-cut refusal.
+## 5. Outstanding assumptions
+
+- No theorem connects the Rust code to the Lean model.
+- The search always finishes: argued on paper in `finder.rs`. No step bound is known. The most seen
+  is 50,053 of 100,000 allowed, so an allowed problem might still end in `SEARCH_EXHAUSTED`.
+- An optimal answer always fits the literal limits: classical, not mechanized.
+- num-bigint, num-rational, SHA-256, the Rust compiler and the Lean kernel are trusted.
+
+## 6. Commands
+
+From `code/`, with the versions in `code/README.md`:
+
+```sh
+tools/check.sh rust python demo contracts
+tools/check.sh lean                      # after: cd ../lean && lake exe cache get
+SG_SEED=20261231 tools/check.sh fixtures
+cargo mutants -f src/domain/finder.rs -f src/domain/game.rs -f src/domain/exact.rs -f src/application/mod.rs -f src/infrastructure/mod.rs
+```
+
+## 7. Results
+
+rustc 1.100.1, clippy of the same release, Python 3.12.3, Lean 4.35.0, Mathlib v4.35.0, cargo-mutants 27.1.0.
+
+| Check | Result |
+| --- | --- |
+| Format, lint with warnings as errors | pass |
+| `cargo test --locked` | 49 passed, 0 failed |
+| `pytest`, browser test included | 53 passed, 0 failed |
+| Demonstration | equal to `tests/fixtures/demo.txt`, digests included |
+| Lean | supported files compile with no `sorry`; 21 of 21 supported theorems rest on standard axioms only |
+| Shared cases | 275 of 275 agree; 400 new problems and games agree (seed 20261231); 1,500 games agreed earlier (seed 77) |
+| Mutation of the Rust | 255 planted faults in the finder, host, arithmetic, use cases and protocol. 41 do not compile; 4 survive. Three of those change only speed or memory. The fourth moves the limit on recorded values by one bit |
+
+Each gate was also seen to fail on a planted fault: a changed answer in the shared cases, a changed
+demonstration, a `sorry` in a supported file, a project axiom under a supported theorem, and an
+import of a retired module. The Python code was not mutation tested.
+
+Red checks on the pull request that are not about this work: `Fast gate`, `Web product checks` and
+`Development CI` fail on every pull request, because files they need are missing from `main`.
+
+## 8. Contract retirement
+
+`code/contract_migration.json` has a row for each of the 181 modules: git blob, SHA-256, kept YAML and
+its SHA-256, whether the data is equal, and any difference in behaviour. The receipt is
+`tools/check.sh contracts`, which runs every module again from history.
+
+- Data: equal in 181 of 181.
+- Interface: six names. `validate_contract()` never ran; its import is not in the repository.
+- Behaviour: equal in 180. `docs/pcc_obstruction_contract.py` supplied the placeholder
+  `urn:omega:unnamed` for a document with no `contract_id`. Decision: it stays absent. The
+  document names itself by `packet_id`.
+- Consumers: none. Searched: imports, dynamic loading, file discovery and the 181 names, in every
+  tracked file. Code outside this repository was not searched.
+
+## 9. Lean and Rust
+
+`code/correspondence.json` classifies every link by topic and says what is unproved. In short: the
+model is `LEAN_VERIFIED`; every link from Rust to it is `DIFFERENTIALLY_CHECKED` and no more; digests,
+the proposal envelope and resource limits are outside the model and `COMPUTATIONALLY_CHECKED`.
+
+## 10. Remaining blockers
+
+None for the standalone game. For the wider consolidation:
+
+- 262 of the 288 older Rust files are inventoried but not adjudicated, and none of the three deposited
+  crates builds here, because sibling crates are absent.
+- 227 YAML contracts are kept as they are. Their Rust owners are absent.
+- `FutureFaithfulness.lean` and `Replay.lean` need modules of `fm/lean/Aleph` and are not in the Lean build.
+- `.github/workflows/symbol-game-docs.yml` calls a script that is not on `main`. It was left alone.
+
+## 11. Next task
+
+Phase W4 of `../ANA-003-WOLAND/retinue_plan.md`: one Woland seat that proposes to `sg` with a scripted
+reply, and plays a game to a terminal state with no network and no rule of its own.
