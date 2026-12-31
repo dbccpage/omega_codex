@@ -1,0 +1,3 @@
+{"schema":"sg.problem/v1","problem_id":"triangle_obstructed","vertices":["a","b","c"],
+ "edges":[{"u":"a","v":"b","weight":"1"},{"u":"b","v":"c","weight":"1"},{"u":"c","v":"a","weight":"1"}],
+ "claims":["1","1","1"]}

@@ -1,0 +1,2201 @@
+{
+  "schema": "lean_digestion_batch_v1",
+  "batch_id": "ALG-001",
+  "authority_effect": "None",
+  "purpose": "first digestion experiment on imported algebra; external mathematics, acquire only",
+  "prefixes": [
+    "Math/Gln/ForMathlib/Algebra",
+    "Math/Gln/ForMathlib/LinearAlgebra"
+  ],
+  "provenance": {
+    "collection": "Math/Gln",
+    "upstream_url": "https://github.com/constantterm/gln",
+    "license": "Apache-2.0",
+    "upstream_revisions": [
+      "9924a353b78b2920c20fdf585ae0e302d6206451"
+    ],
+    "evidence": [
+      "fm/lean/_licenses/constantterm/README.md",
+      "per-file upstream_commit in fm/lean/Math/history/Gln/*.json"
+    ]
+  },
+  "counts": {
+    "batch_files": 71,
+    "dependency_files": 79,
+    "external_modules": 59,
+    "ambiguous_modules": 0,
+    "declarations_by_source_scan": {
+      "abbrev": 7,
+      "def": 41,
+      "instance": 2,
+      "structure": 5,
+      "theorem": 594
+    },
+    "exact_duplicate_files": 0,
+    "statement_text_candidates": 0,
+    "same_name_candidates": 30,
+    "corpus_files_scanned": 351602
+  },
+  "checks": {
+    "exact_duplicate_files": "DONE (SHA-256)",
+    "potentially_equivalent_declarations": "SOURCE_TEXT_CANDIDATES_ONLY; AlephIR export and normal forms need a Lean build",
+    "relationship_verification": "OWED (Lean)",
+    "lean_build": "OWED (Math package, Lean 4.34.1 with Mathlib)"
+  },
+  "files": [
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Algebraic.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Algebraic",
+      "sha256": "e7b958aad9bab60516536650d9ffdfb0d36fe7ca3949b2835c1b5456b67cbfa7",
+      "bytes": 8291,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Blocks.lean",
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/RightBracket.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Blocks.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Blocks",
+      "sha256": "53aaa8f985cc8b34dcd7ddc323458f8d86fc35cebb99197c9af47f2c3e556c8b",
+      "bytes": 11082,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Proof/Defs.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Bounds.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Bounds",
+      "sha256": "e52e51b61a438584e2bb12561bef7cda60b895628135607527969325880f3d4f",
+      "bytes": 11260,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Transfer.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Core.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Core",
+      "sha256": "30049d364554da7080e317c5e1e4021213729dff4a433359e7b5c003467f4667",
+      "bytes": 9511,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Algebraic.lean",
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/DExp.lean",
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/FirstTerms.lean",
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Log.lean",
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Series.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/DExp.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.DExp",
+      "sha256": "9b009f0157969e0fee0dcfbfb5d844a8e1b145f6c3f967d82344ff9957ba84d2",
+      "bytes": 13632,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Proof/Defs.lean",
+        "Math/Gln/ForMathlib/Calculus/ExpConjugation.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Defs.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Defs",
+      "sha256": "dd0be3c376166b16015b8d54e9f37674801305b7102e4f1f64cecefb6eb05c26",
+      "bytes": 1502,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/FirstTerms.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.FirstTerms",
+      "sha256": "bbbda2fb258eb05b802a60c0ed94bf1acff30d9c6fa9d178730365d9e8f483b1",
+      "bytes": 5061,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Algebraic.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Log.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Log",
+      "sha256": "5ee89b6a241df3061d75cea6330be2d0f2fb851fc1d6a065f634224ea2467b0e",
+      "bytes": 13134,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Series.lean",
+        "Math/Gln/ForMathlib/Analysis/NormPowMul.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Proof/Defs.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Proof.Defs",
+      "sha256": "4898fa9894e77333142c99f921ef8cc6fff7e39af76013892e232ca50dea6359",
+      "bytes": 1398,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Defs.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/RightBracket.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.RightBracket",
+      "sha256": "ec2431f73b04cc6a8020129ba8fb52be3e217d5ff6aa130770d4526a310193dc",
+      "bytes": 740,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Defs.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Series.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Series",
+      "sha256": "e392663fd611544352f7fbb165282b77268fc5bf8bee93259f617f421bf258d4",
+      "bytes": 13987,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Blocks.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Transfer.lean",
+      "module": "Gln.ForMathlib.Algebra.CampbellHausdorff.Transfer",
+      "sha256": "79defb8f0207fe534ce7998be4442b64a8d49c97f24dfd98c26ba258f9c783d0",
+      "bytes": 5100,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Core.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/ClassicalGroups/LittlewoodRichardson/Proof/Rows.lean",
+      "module": "Gln.ForMathlib.Algebra.ClassicalGroups.LittlewoodRichardson.Proof.Rows",
+      "sha256": "0d53493cd0050ee6ce6172e3995360a0450fafa4c16901f579a475ae575befa6",
+      "bytes": 799,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/DerivationExistence.lean",
+      "module": "Gln.ForMathlib.Algebra.DerivationExistence",
+      "sha256": "833befb356ddfb8ea6725df0dfb7ee47b04fc80fafd526f4517fca9538f228d3",
+      "bytes": 2291,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/DerivationExtension.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/DerivationExtension.lean",
+      "module": "Gln.ForMathlib.Algebra.DerivationExtension",
+      "sha256": "f11a09374cba5b8c71f25bac3e8e1d060fc85598df6e511ae98a2918e94cff83",
+      "bytes": 1477,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Kronecker/Defs.lean",
+      "module": "Gln.ForMathlib.Algebra.Kronecker.Defs",
+      "sha256": "0f2f282b06e58badff5b2906d5c7d0425cd971ff1411958f94359859a4b4e4d6",
+      "bytes": 83,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/Kronecker/Family/Defs.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Kronecker/Family/Defs.lean",
+      "module": "Gln.ForMathlib.Algebra.Kronecker.Family.Defs",
+      "sha256": "83317ba91852e3ca76eeb9d92dd0ee8cb534584b34be33f37f9325be20161006",
+      "bytes": 416,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Kronecker/Theorems.lean",
+      "module": "Gln.ForMathlib.Algebra.Kronecker.Theorems",
+      "sha256": "0acfa065936b9e7b538c2c6b18289c2078dbc56d4b5acc93537ee0bd761abbb7",
+      "bytes": 1413,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/Kronecker/Defs.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Matrix/Compound/Basic.lean",
+      "module": "Gln.ForMathlib.Algebra.Matrix.Compound.Basic",
+      "sha256": "1910ddbc41566821420d90d0f70ed8791eae70b1006690edf4c17e9fda9ce321",
+      "bytes": 3028,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Algebra/Matrix/Compound/Defs.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/Matrix/Compound/Defs.lean",
+      "module": "Gln.ForMathlib.Algebra.Matrix.Compound.Defs",
+      "sha256": "d768197f288b393771bd5974fa976365f1685a689cdae19e6269f3b65d3a2021",
+      "bytes": 469,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/ProdZpow.lean",
+      "module": "Gln.ForMathlib.Algebra.ProdZpow",
+      "sha256": "77dfefebce7dee192ea815f83029c1d9b2898908d8d1c201e8a43be3d0c88cdd",
+      "bytes": 500,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/RealProducts.lean",
+      "module": "Gln.ForMathlib.Algebra.RealProducts",
+      "sha256": "b453923c36cf5ab31a43b5f2dfc1b06ec6ebb89cd757948da920b9e3c36a2fcb",
+      "bytes": 307,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/SquareZeroUnits/Defs.lean",
+      "module": "Gln.ForMathlib.Algebra.SquareZeroUnits.Defs",
+      "sha256": "f31f6627de0f4a332720a452514a5d1e1fe5c94c59699ce5f81ede1cdb6ec9a2",
+      "bytes": 1296,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Algebra/StarAlgebras/Matrices.lean",
+      "module": "Gln.ForMathlib.Algebra.StarAlgebras.Matrices",
+      "sha256": "6d1b680488d84508e0804469b628a8a56891a59e0432bb3aff5ce6efd4a9b1c4",
+      "bytes": 6795,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Combinatorics/Relabelling.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/UnitaryFactors/Gram.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/Basic.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.BaseChange.Basic",
+      "sha256": "279c5cd9a526372b3b1cd5a052b19ee93e1e39d7b2db981f31c6e3f0c9943f9e",
+      "bytes": 10239,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Subspace/EchelonBasis.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/MatrixSpan.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.BaseChange.MatrixSpan",
+      "sha256": "f4c5886b6a66809d1cf584ec89c6551a2735ede88fd0218b3261be838655e85c",
+      "bytes": 3036,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/RealSpan.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/RationalRelation.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.BaseChange.RationalRelation",
+      "sha256": "a5c11548e04596dbf5dcdfe4551e4b684dfd02276da26bb6a8a96b5f646be546",
+      "bytes": 4955,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/LemmasPart03.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/RealSpan.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.BaseChange.RealSpan",
+      "sha256": "c203efe6a9f14176e21da304b68e6e29c144406651dd4e3f6d4e46303fcff3b5",
+      "bytes": 7045,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/Basic.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/Diagonal.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.BlockMatrix.Diagonal",
+      "sha256": "4b319f9f770afa59226712671e07bcf3c7fbce75dece8eed70a793ad50d24cff",
+      "bytes": 1927,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/TensorPower.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.BlockMatrix.TensorPower",
+      "sha256": "13e9ae2c050da462cdae311244170de1844495aad21bf0a946190a3b07e26e63",
+      "bytes": 2100,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalMinors.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/CayleyTransform/Defs.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.CayleyTransform.Defs",
+      "sha256": "1de522e20835e4f5d868af73a503bcdc809de58a709a7aa6db363de0fb937b05",
+      "bytes": 270,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Congruence/AlmostIsometry.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Congruence.AlmostIsometry",
+      "sha256": "1280d85eb4060e16a176e6a3bb01f43e7d30e42af287063a1c0f62408c781446",
+      "bytes": 1258,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/IntegralVectors.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Real.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Congruence/Minkowski.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Congruence.Minkowski",
+      "sha256": "4b2c50935a42df11b6fad9bb6adbb2c23ec3b076bf6bc29037ca417546cea6f4",
+      "bytes": 3833,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Basic.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Denominator.Basic",
+      "sha256": "40e06b2e15bf2592a2fe283b2c8a8ba70236113b88986c419ab98cf4c67d4528",
+      "bytes": 2575,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Denominator/FractionField.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Denominator.FractionField",
+      "sha256": "dcece50eeaa780b29a3969749241b49af2f34bc85d10067bfbe385755dbf939b",
+      "bytes": 1192,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Projector.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Denominator.Projector",
+      "sha256": "5e898718fb596727e1dc094c24d8a1a0b600c973576167d3ab8d32749414450b",
+      "bytes": 20033,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/LemmasPart02.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/MatrixSpan.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Congruence/AlmostIsometry.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Congruence/Minkowski.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/WeaklyReduced.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Factorisation.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Determinant.Bounds",
+      "sha256": "c592f9493bc6b25c10807e545a0423b9f0a13813eb6c6a460304de8c22cb2c66",
+      "bytes": 5850,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 8
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Cramer.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Determinant.Cramer",
+      "sha256": "d83c8c998d291e76bbb0270a6e41f1d472751a8c452c8c98c98c9c8e62799752",
+      "bytes": 3478,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalDeterminantBasis.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Factorisation.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalDeterminantBasis.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Determinant.MaximalDeterminantBasis",
+      "sha256": "758ae2c2feea69b83363762be0b5cd2a291d821b01389c583310c9ba1d015725",
+      "bytes": 11298,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Pivoting.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalMinors.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Determinant.MaximalMinors",
+      "sha256": "9ff1184e3583588824bdf1629b54d6e666992b5115c45e556b5c319f6cb35008",
+      "bytes": 3115,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Growth/Scale.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Cramer.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Pivoting.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Determinant.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/EntryBound.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Pivoting.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Determinant.Pivoting",
+      "sha256": "a6529eb0deaeafc212143baf34cd1fcf920334149c1def2c6503eb001d1188b2",
+      "bytes": 3037,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Integral/IntegerMatrix.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Integral.IntegerMatrix",
+      "sha256": "22ca5f582e2530cee14ad1146c5e220e698502a3eeeef2c6c731c55d3b19e366",
+      "bytes": 3128,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean",
+        "Math/Gln/ForMathlib/Compatibility02/LemmasPart02.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Integral/Projection.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Integral.Projection",
+      "sha256": "754a115e697405445a10a22d6aea31bb5bfca05bbf438b2d63c8f4de088e5782",
+      "bytes": 2269,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Integral/IntegerMatrix.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/MatrixOnTuples.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.MatrixOnTuples",
+      "sha256": "747548ea8b8b3a2af328a8e778f379c58b901d7907939ef06896100d58fc89a0",
+      "bytes": 4222,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.MatrixPolynomial",
+      "sha256": "61f614c4c34c9ec96c57c7839a823231bbab7521c2abe2f41597096ae3c9f96f",
+      "bytes": 6254,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 5
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/Basic.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Nilpotent.Basic",
+      "sha256": "ec8b32f6849850849dcd1e30b096bce2755b64b85904efc5264ad9a235eb9d64",
+      "bytes": 2316,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Automorphism/Complex.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Eigenvalue.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/MatrixExponential.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Nilpotent.MatrixExponential",
+      "sha256": "357392c76a9574101d4b7462e3ad29a5f8d034c407ad365e4bd1333c24c62f4f",
+      "bytes": 5362,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/Series.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Nilpotent.Series",
+      "sha256": "3dc64d993aaed3e2bce1323bc17bb1f871b2ea28c4b7a4d6881e75cca2efa3df",
+      "bytes": 2424,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/MatrixExponential.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/OrderedProduct.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.OrderedProduct",
+      "sha256": "1844cdd439e1da226d08dba3e27a131c2f5185590db2f7d01c6827d92eb3d9e2",
+      "bytes": 1534,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/LemmasPart03.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Adjoint.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.PositiveForm.Adjoint",
+      "sha256": "1c9715e9f3b702c1a70d4014f6c039df92ca82119f4d9043e5f77d23a3bd07e4",
+      "bytes": 2198,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/Specialization/TranscendenceBasis.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Projector.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Span.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/MinimalDegree.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Basic.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.PositiveForm.Basic",
+      "sha256": "8e48577f047e14a2cda610685faa84277bdbc36c00695f9d0867feca31b4c37b",
+      "bytes": 10053,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Determinant.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.PositiveForm.Determinant",
+      "sha256": "d8c73d61d1dfe59567e99283c261b5b6d76a67d0551ab18b77973759991cea1f",
+      "bytes": 5735,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Analysis/SumBounds.lean",
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/Diagonal.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Eigenvalue.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/IntegralVectors.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.PositiveForm.IntegralVectors",
+      "sha256": "4efaf506dd94d659ef8a19a1cb87dfcaf42582421e415ddfc94eed48f5cd34cb",
+      "bytes": 3468,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/LemmasPart02.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Congruence/Minkowski.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Integral/IntegerMatrix.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Determinant.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/WeaklyReduced.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.PositiveForm.WeaklyReduced",
+      "sha256": "2d303eb13ba643100b32d67ff58aab4d7254cba6855ab0ea8645dc8bcdaaeb66",
+      "bytes": 13904,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/DegreeHeightBounds.lean",
+        "Math/Gln/ForMathlib/GeometryOfNumbers/SmallKernel.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/IntegralVectors.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Product.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Rank.Basic",
+      "sha256": "2c2e2140f1c9fa8d592de84732fb65f666267e76d20e458d072cc0236384dd4e",
+      "bytes": 7817,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 10
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Rank/Factorisation.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Rank.Factorisation",
+      "sha256": "88a8b854a25306b5b8c78149ac4ddc49c7422ce87158ccf23872f187fc8962c4",
+      "bytes": 3894,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Eigenvalue.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Avoidance.lean",
+        "Math/Gln/ForMathlib/Polynomial/Multivariate/TotalDegree.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Rank/Sylvester.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Rank.Sylvester",
+      "sha256": "f7505462d7c187d7ee8f2c3c4de1ebe76c07ab1ce4810e53719535d98d103931",
+      "bytes": 6911,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/EntryBound.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.SmallEntries.EntryBound",
+      "sha256": "9891c30dccf087a1c2378f9a60fee93b53ce8311d74861951532b37f64bb1a60",
+      "bytes": 2458,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Growth/Scale.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/MatrixExponential.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Matrix.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.SmallEntries.Matrix",
+      "sha256": "a5501da1fd7d1bf5ccb54e5df433124ce4c6239cd360a6d2c92110060fe81042",
+      "bytes": 5232,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/DegreeHeightBounds.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalMinors.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Integral/IntegerMatrix.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/EntryBound.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Product.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.SmallEntries.Product",
+      "sha256": "41b3c691cf84948f13f18a352e0e630d6e943fcbd59a0082ce9b751615dc957a",
+      "bytes": 807,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Matrix.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Relations.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.SmallEntries.Relations",
+      "sha256": "5a57235d0c8224c2d96c648fab24a66f42a207672a2ddf26bf51e996ea58b20e",
+      "bytes": 5921,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Span.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.SmallEntries.Span",
+      "sha256": "711d591a0cc87fc230fc23cf3f645bb80fc11c2bc4dada355df06d318fb45dcf",
+      "bytes": 14490,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Height/Linear.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/RealSpan.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Integral/Projection.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Matrix.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Diagonalizable.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Spectrum.Diagonalizable",
+      "sha256": "1871027e7eb1004d6c01ccfa77f25f7a972b98b6d09c5bfd50dfa2e8664aeadb",
+      "bytes": 13099,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalDeterminantBasis.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Eigenvalue.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Spectrum.Eigenvalue",
+      "sha256": "e45a97e3d645528bde898fd2927b352db74b3f55214db232bd26c88e512fdc6a",
+      "bytes": 1603,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/MinimalDegree.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Spectrum.MinimalDegree",
+      "sha256": "4620920e8fb60f9a8e219e583c0ef346825d633950573c37db25a4ed08f658ac",
+      "bytes": 8988,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Submodule/Powers.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/MatrixSpan.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/TensorPower.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Diagonalizable.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Semisimple.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Avoidance.lean",
+        "Math/Gln/ForMathlib/Polynomial/Homogeneous/Direction.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Real.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Spectrum.Real",
+      "sha256": "2ecd0bbc29abb5885f5d66348b00f9618fa3120d381c48e35dc2796a6daed774",
+      "bytes": 3312,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/MatrixExponential.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/IntegralVectors.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Diagonalizable.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Semisimple.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Semisimple.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Spectrum.Semisimple",
+      "sha256": "bcdbef36c266572f760866fb7fe70140087bd1aa1e7d78a9e395a48fa0c831e7",
+      "bytes": 1299,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Nilpotent/Series.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Avoidance.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Subspace.Avoidance",
+      "sha256": "b2fc4488c983ddc6fed523736bd7803b66b8c6c853a26b87bee8a1cf25af3b04",
+      "bytes": 5019,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 7
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Chain.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Subspace.Chain",
+      "sha256": "0f5e90f6f03202870105e6dd368854b9bd3cf0d15961f6f853b906924a27dc8c",
+      "bytes": 1071,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/Subspace/EchelonBasis.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.Subspace.EchelonBasis",
+      "sha256": "061c27973f70b38441db99015227da89fcd661ad1d40657f0ba2e8861977e962",
+      "bytes": 6151,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalDeterminantBasis.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/LinearAlgebra/UnitaryFactors/Gram.lean",
+      "module": "Gln.ForMathlib.LinearAlgebra.UnitaryFactors.Gram",
+      "sha256": "a04d4e5c0ccf46a61f943426602a045032656a5f59d43a6f8b4e1f8e69cc4889",
+      "bytes": 2596,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    }
+  ],
+  "dependency_closure": [
+    {
+      "path": "Math/Gln/ForMathlib/Analysis/NormPowMul.lean",
+      "module": "Gln.ForMathlib.Analysis.NormPowMul",
+      "sha256": "5764f6c05ae53f62caf09983fcfdd2139f912cda9fec69694a2c00133075e045",
+      "bytes": 477,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Analysis/SumBounds.lean",
+      "module": "Gln.ForMathlib.Analysis.SumBounds",
+      "sha256": "2cce360d1eeb6ac0d553a8dc4d70da2b2e08625a986c6c4739161865b64a3710",
+      "bytes": 4105,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 5
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Calculus/ExpConjugation.lean",
+      "module": "Gln.ForMathlib.Calculus.ExpConjugation",
+      "sha256": "cefc52fb9801b97c5b2b9d8fa5094bb77600bbdd156dbcca57331cf547620adf",
+      "bytes": 2288,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Combinatorics/Relabelling.lean",
+      "module": "Gln.ForMathlib.Combinatorics.Relabelling",
+      "sha256": "7480f0957f5f1ca2aadedd413972acde8f6eb9d4b021edc2479e8e34e09e901f",
+      "bytes": 543,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Affine/Domain.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.Affine.Domain",
+      "sha256": "b166435da972cf49d5d92d725303e51f176f744405dc46b7b683a26c78716d96",
+      "bytes": 4753,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Point/Specialization.lean",
+        "Math/Gln/ForMathlib/Polynomial/Divisibility/Relations.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Affine/Nullstellensatz.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.Affine.Nullstellensatz",
+      "sha256": "d2578e9ece02d39a965139096ebf6d8268ba87aee2f85cd716450a0200cb4e2f",
+      "bytes": 2658,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Etale/TranscendenceDegree.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.Etale.TranscendenceDegree",
+      "sha256": "7f1e59f7a1cefc9720c53e5823a0eb77d8153fa481e5ff9b45d15f63450e4912",
+      "bytes": 1697,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 5
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Generators.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.Generators",
+      "sha256": "20c224180479fe612cb14904e2c51ab5d2a12e24deae76de4136bb57431d0834",
+      "bytes": 4050,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Derivation/Basic.lean"
+      ],
+      "direct_importers": 5
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/IntegralExtension/Conjugate.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.IntegralExtension.Conjugate",
+      "sha256": "48c6e2b4ee78dbd292992c143c234bfab3b3329e821925d94c416af53b1fc94f",
+      "bytes": 7119,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/HomOn.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.Localization.HomOn",
+      "sha256": "fe0d6c4e69273549211efb52010abe0e282a1cc44eded7b2715bc7dc9f7b2fe9",
+      "bytes": 6992,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/Specialization.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.Localization.Specialization",
+      "sha256": "758638d9a091d7767213c672f491fb0af813e0cc729167a6935cedd450245dd4",
+      "bytes": 3900,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Polynomial/Multivariate/Descent.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/Submodule/Powers.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.Submodule.Powers",
+      "sha256": "6808b9d2f4ada6b25c968d67ab9b13d561afbe2e77e55f17f85c4ad80a0d3a03",
+      "bytes": 2823,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Generators.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Chain.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/CommutativeAlgebra/WeightedNorm.lean",
+      "module": "Gln.ForMathlib.CommutativeAlgebra.WeightedNorm",
+      "sha256": "2e411e0cad736d57de6a4f5a30b1b79cfac431929f13830575792a9e79b8ef30",
+      "bytes": 2224,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility/Declarations.lean",
+      "module": "Gln.ForMathlib.Compatibility.Declarations",
+      "sha256": "9597ac03fb21bebcb359f84e66f05b6f7372de5fc30c1062a0c9e6c1c00f0318",
+      "bytes": 166134,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 53
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility/ShortNames.lean",
+      "module": "Gln.ForMathlib.Compatibility.ShortNames",
+      "sha256": "e85510b459c005407302d4705196e38c12a2d508d944090123f5563fa6e96369",
+      "bytes": 275387,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility/Statements.lean"
+      ],
+      "direct_importers": 125
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility/Statements.lean",
+      "module": "Gln.ForMathlib.Compatibility.Statements",
+      "sha256": "f0ad363f705fda9a0a634829a5594203263fc0796b178d6bdda2988b8ecec5c4",
+      "bytes": 57805,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility/Declarations.lean"
+      ],
+      "direct_importers": 89
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/Aliases.lean",
+      "module": "Gln.ForMathlib.Compatibility02.Aliases",
+      "sha256": "2015e8457436b9367a4e6d754256c24244a6cdeaf8f0b2d1da5190efd695345c",
+      "bytes": 2957,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean",
+      "module": "Gln.ForMathlib.Compatibility02.Lemmas",
+      "sha256": "a56b27716424b9df56f1efd8f69b4cfdf2e2540e0c0a52b9cf3fefc68037a787",
+      "bytes": 10337,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility/ShortNames.lean",
+        "Math/Gln/ForMathlib/Compatibility02/ScopedAutomation.lean",
+        "Math/Gln/ForMathlib/MatrixLemmas.lean",
+        "Math/Gln/ForMathlib/SumInjOnLemmas.lean"
+      ],
+      "direct_importers": 84
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/LemmasPart02.lean",
+      "module": "Gln.ForMathlib.Compatibility02.LemmasPart02",
+      "sha256": "5dde0876f6d9e54cc6dc1200ebade7f36767cfb14e0fc3f059e1afc8bf4210e3",
+      "bytes": 963,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/LemmasPart03.lean",
+      "module": "Gln.ForMathlib.Compatibility02.LemmasPart03",
+      "sha256": "e53b549cc1d5db94c286a82649e7852092a967bf5d3a69f7895a6da8194742c1",
+      "bytes": 5640,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Zeta.lean"
+      ],
+      "direct_importers": 159
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/ScopedAutomation.lean",
+      "module": "Gln.ForMathlib.Compatibility02.ScopedAutomation",
+      "sha256": "91e366cc8a72699858ff2bc7c1d78858bb4aa2198dd8df9c7ec19594c47ea67a",
+      "bytes": 4055,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Aliases.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Compatibility02/Zeta.lean",
+      "module": "Gln.ForMathlib.Compatibility02.Zeta",
+      "sha256": "10ef910c61482b11b0a916c7098264806c439fc204907336d9aeeca35840f689",
+      "bytes": 8820,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 11
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Derivation/Basic.lean",
+      "module": "Gln.ForMathlib.Derivation.Basic",
+      "sha256": "42e5e3524def78b17ab540bb7e7e0f8e2aa06278d7dd4885c0ba4c5669746ba2",
+      "bytes": 10227,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 9
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Derivation/Taylor.lean",
+      "module": "Gln.ForMathlib.Derivation.Taylor",
+      "sha256": "8bc3bc383d9068523e27b21618a2b09f2049e11cda221dfdb14f5682812910e4",
+      "bytes": 8714,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Derivation/Basic.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Derivation/Unramified.lean",
+      "module": "Gln.ForMathlib.Derivation.Unramified",
+      "sha256": "cc2eb69ebc115e4d5428f626a66c4edc0c1b72cdc8e25be64ed072d283f5f4b0",
+      "bytes": 7673,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Derivation/Basic.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Ball.lean",
+      "module": "Gln.ForMathlib.Elimination.Ball",
+      "sha256": "6770d9e142a83560006e545127ee1fa102826bf7b34351b9f9cf8feff2b61e71",
+      "bytes": 17599,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/Specialization.lean",
+        "Math/Gln/ForMathlib/Elimination/Polynomial/Combination.lean",
+        "Math/Gln/ForMathlib/Growth/Scale.lean",
+        "Math/Gln/ForMathlib/Polynomial/Multivariate/TotalDegree.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/DegreeHeightBounds.lean",
+      "module": "Gln.ForMathlib.Elimination.DegreeHeightBounds",
+      "sha256": "90e55f2af2cc180848b4297a40973ea71bd289ee4328a7246ac5650194b93ca2",
+      "bytes": 14070,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/Root/ChangeOfBasis.lean",
+        "Math/Gln/ForMathlib/Growth/Ackermann.lean"
+      ],
+      "direct_importers": 10
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Ideal/Cramer.lean",
+      "module": "Gln.ForMathlib.Elimination.Ideal.Cramer",
+      "sha256": "29a5e5372993910441bac03c5ada383c69dd7332f71303b9870aecb110e501b5",
+      "bytes": 9085,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/Size.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Cramer.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Relations.lean",
+        "Math/Gln/ForMathlib/Polynomial/Homogeneous/Direction.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Polynomial/Ball.lean",
+      "module": "Gln.ForMathlib.Elimination.Polynomial.Ball",
+      "sha256": "e0116ed6e397e88eda4f361d4955edb521e59b676772febe1031136280c32070",
+      "bytes": 9370,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/Ball.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Polynomial/Combination.lean",
+      "module": "Gln.ForMathlib.Elimination.Polynomial.Combination",
+      "sha256": "06fd7f19cd04dd8e2acba1494ae2bbaa4ae2a28e78c2d84ff1a3ba549be723bc",
+      "bytes": 9332,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/WeightedNorm.lean",
+        "Math/Gln/ForMathlib/Compatibility/ShortNames.lean",
+        "Math/Gln/ForMathlib/Polynomial/Multivariate/TotalDegree.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Root/Basic.lean",
+      "module": "Gln.ForMathlib.Elimination.Root.Basic",
+      "sha256": "038fd7b9fb38e3da8540e78c2a801b03572ab7e1b3a057c9327f070145acc4c6",
+      "bytes": 21921,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/SameSmallRelations.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Root/ChangeOfBasis.lean",
+      "module": "Gln.ForMathlib.Elimination.Root.ChangeOfBasis",
+      "sha256": "465b2a4d571a2b053b0ad831e45aea11545c44e5085e52d3b084c5023c9430ab",
+      "bytes": 4770,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/Root/Derivative.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Root/Derivative.lean",
+      "module": "Gln.ForMathlib.Elimination.Root.Derivative",
+      "sha256": "1b198e1b85aea3fd3d81abab165dbb03253b56b2a5e3244d5620f8b1971ecee3",
+      "bytes": 6394,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Derivation/Taylor.lean",
+        "Math/Gln/ForMathlib/Elimination/Root/Basic.lean",
+        "Math/Gln/ForMathlib/NumberField/Place/Average.lean",
+        "Math/Gln/ForMathlib/Polynomial/Divisibility/Relations.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/SameSmallRelations.lean",
+      "module": "Gln.ForMathlib.Elimination.SameSmallRelations",
+      "sha256": "5558caa0f9bdad5e45f7c5f1f59c42b7175af036b37a57cbb0ca0ebc6684706a",
+      "bytes": 8281,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Generators.lean",
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Submodule/Powers.lean",
+        "Math/Gln/ForMathlib/Elimination/Variety/Noether.lean",
+        "Math/Gln/ForMathlib/Elimination/Variety/Perron.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/Basic.lean",
+        "Math/Gln/ForMathlib/WittJet/Weight.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Size.lean",
+      "module": "Gln.ForMathlib.Elimination.Size",
+      "sha256": "7c8a0f668dc0746e12f230973acbcde2c678b2d0bd2002dcd58104b1c72c18bd",
+      "bytes": 18831,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/Polynomial/Ball.lean",
+        "Math/Gln/ForMathlib/Field/Adjoin.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Specialization/TranscendenceBasis.lean",
+      "module": "Gln.ForMathlib.Elimination.Specialization.TranscendenceBasis",
+      "sha256": "57909850e184a032bef31399837f15e84f4284d312d33f18df200ef27b0ae410",
+      "bytes": 2703,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/DegreeHeightBounds.lean",
+        "Math/Gln/ForMathlib/Elimination/Root/Basic.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Avoidance.lean",
+        "Math/Gln/ForMathlib/Valuation/Place/Chevalley.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Variety/Noether.lean",
+      "module": "Gln.ForMathlib.Elimination.Variety.Noether",
+      "sha256": "c6f30726053caec2bc07f19ca6cb330d2aa12ce2a01ea1568d366b7a2fc8d499",
+      "bytes": 10280,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Transcendence/AlgebraicIndependent.lean",
+        "Math/Gln/ForMathlib/Polynomial/Divisibility/Relations.lean",
+        "Math/Gln/ForMathlib/Polynomial/Homogeneous/Direction.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Elimination/Variety/Perron.lean",
+      "module": "Gln.ForMathlib.Elimination.Variety.Perron",
+      "sha256": "7e439a358d5339350b4618f0fb10759ce4f496c916242b51ac321182b029b51c",
+      "bytes": 12825,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Affine/Domain.lean",
+        "Math/Gln/ForMathlib/Elimination/Ideal/Cramer.lean",
+        "Math/Gln/ForMathlib/Elimination/Variety/Noether.lean",
+        "Math/Gln/ForMathlib/Field/Point/Specialization.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Adjoin.lean",
+      "module": "Gln.ForMathlib.Field.Adjoin",
+      "sha256": "09b56188fc3bce801c1cb8389dc4f36dbdce4b900d3dc57e5ae6bbc03ba87f04",
+      "bytes": 14471,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Automorphism/Galois.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Automorphism/Complex.lean",
+      "module": "Gln.ForMathlib.Field.Automorphism.Complex",
+      "sha256": "60fae74c233181ebceb2655fba9851e2cea72a6f443a4f5c492f308f15989df6",
+      "bytes": 5831,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Embedding.lean",
+        "Math/Gln/ForMathlib/Field/Transcendence/AlgebraicIndependent.lean"
+      ],
+      "direct_importers": 8
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Automorphism/Galois.lean",
+      "module": "Gln.ForMathlib.Field.Automorphism.Galois",
+      "sha256": "699e7b83a43d94b16ce476b7186a6f085b4190702edb09c8ffddb24ca1fc9b5f",
+      "bytes": 6625,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/IntegralExtension/Conjugate.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Automorphism/Steinitz.lean",
+      "module": "Gln.ForMathlib.Field.Automorphism.Steinitz",
+      "sha256": "1382f7f681b4aad38d426042b6b25f17dd597dfa5b83364324473afa9fa365ae",
+      "bytes": 5264,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Adjoin.lean",
+        "Math/Gln/ForMathlib/Field/Automorphism/Galois.lean",
+        "Math/Gln/ForMathlib/Field/Transcendence/AlgebraicIndependent.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Embedding.lean",
+      "module": "Gln.ForMathlib.Field.Embedding",
+      "sha256": "ba3d50d5ad1b484a64eedcfb21dc116f364aa78c7b298a75e9c17efc7672cd3a",
+      "bytes": 4250,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Automorphism/Steinitz.lean",
+        "Math/Gln/ForMathlib/Field/Transcendence/Basis.lean"
+      ],
+      "direct_importers": 7
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/LinearDisjointness/RegularExtension.lean",
+      "module": "Gln.ForMathlib.Field.LinearDisjointness.RegularExtension",
+      "sha256": "58dfd88da0568a6b87ddb61debd52b574715650e37a9ebf18ceea6feb463a79c",
+      "bytes": 1870,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Point/Specialization.lean",
+      "module": "Gln.ForMathlib.Field.Point.Specialization",
+      "sha256": "361a0315732d121c63217032e9ca6eb1020cb27d5bb9d6ad7a63a559cde9cee6",
+      "bytes": 8536,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/Specialization.lean",
+        "Math/Gln/ForMathlib/Field/Embedding.lean",
+        "Math/Gln/ForMathlib/Field/Transcendence/Dimension.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/AlgebraicIndependent.lean",
+      "module": "Gln.ForMathlib.Field.Transcendence.AlgebraicIndependent",
+      "sha256": "9a6b052d684b66dd0a0ddfaf21bb916e5d55553c6f9649d993646dbcf22db0e5",
+      "bytes": 7437,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/Basis.lean",
+      "module": "Gln.ForMathlib.Field.Transcendence.Basis",
+      "sha256": "1cdf3d617136ce95e3b2aa6e673779c115ebf50ff6c372685aa18254040bacbb",
+      "bytes": 7815,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Field/Adjoin.lean",
+        "Math/Gln/ForMathlib/Field/LinearDisjointness/RegularExtension.lean"
+      ],
+      "direct_importers": 7
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/Derivation.lean",
+      "module": "Gln.ForMathlib.Field.Transcendence.Derivation",
+      "sha256": "de5aada0e68cfcb33ae18e32c0414d665d2a1603e1c3c1abb5605e5d6f32c15e",
+      "bytes": 12929,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Derivation/Unramified.lean",
+        "Math/Gln/ForMathlib/Field/Point/Specialization.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/BaseChange/Basic.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Field/Transcendence/Dimension.lean",
+      "module": "Gln.ForMathlib.Field.Transcendence.Dimension",
+      "sha256": "a6a7ee6d2361d7b55387990f10a5b851563021a8b198d6b8828f02b687354e6f",
+      "bytes": 10638,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Etale/TranscendenceDegree.lean",
+        "Math/Gln/ForMathlib/Field/Transcendence/AlgebraicIndependent.lean",
+        "Math/Gln/ForMathlib/Field/Transcendence/Basis.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/GeometryOfNumbers/SmallKernel.lean",
+      "module": "Gln.ForMathlib.GeometryOfNumbers.SmallKernel",
+      "sha256": "295ad4714f5eb97e68b3e03ea18a5e6d8c2283209ba280387a5d805704b90ef8",
+      "bytes": 9722,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Elimination/DegreeHeightBounds.lean",
+        "Math/Gln/ForMathlib/Field/Transcendence/Derivation.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/Span.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Subspace/Avoidance.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Growth/Ackermann.lean",
+      "module": "Gln.ForMathlib.Growth.Ackermann",
+      "sha256": "b341e2b2c0198dd920706f9c000546074f55bb5bf0fa70d2c7076376849beec0",
+      "bytes": 8198,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Growth/Scale.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Growth/Scale.lean",
+      "module": "Gln.ForMathlib.Growth.Scale",
+      "sha256": "18638984d31be6704ff02fdfc4a0de5c65b630709302d012fbb8f56224d46619",
+      "bytes": 15512,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 7
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Height/Absolute.lean",
+      "module": "Gln.ForMathlib.Height.Absolute",
+      "sha256": "00e73ed62546bcb773ee141a344ea9b2c70e96598ec823664cd4e99d2e4aa115",
+      "bytes": 24749,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/NumberField/Place/Average.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Height/Combination.lean",
+      "module": "Gln.ForMathlib.Height.Combination",
+      "sha256": "6a139aa08947a044dd2c1eb7dc05dc04ff1c9e29c8375bda8b19080b02532bc9",
+      "bytes": 9377,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Height/Absolute.lean"
+      ],
+      "direct_importers": 5
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Height/Linear.lean",
+      "module": "Gln.ForMathlib.Height.Linear",
+      "sha256": "c7ab3411c793480fa380f3285c670b4477cbd7bea62b6e9791fd6d59710297c1",
+      "bytes": 5222,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Height/Combination.lean",
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Cramer.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/MatrixLemmas.lean",
+      "module": "Gln.ForMathlib.MatrixLemmas",
+      "sha256": "35a4109c5ebbcdbd4ca85f50676c5524e5dfbf534bebf240495bf9b8bbfdb68b",
+      "bytes": 786,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/House/MeanLogNorm.lean",
+      "module": "Gln.ForMathlib.NumberField.House.MeanLogNorm",
+      "sha256": "f264938153d31ec1fdbe654ddaa27eb65622052a8c1482ee03c0b49acc2433ca",
+      "bytes": 3175,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/Order.lean",
+      "module": "Gln.ForMathlib.NumberField.Order",
+      "sha256": "aa04d41e276674ae7646757698a0d9bd6ebb194c03903a23a4744b65a397d7f7",
+      "bytes": 22681,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/NumberField/House/MeanLogNorm.lean",
+        "Math/Gln/ForMathlib/Valuation/Discrete/Dedekind.lean"
+      ],
+      "direct_importers": 9
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/Place/Average.lean",
+      "module": "Gln.ForMathlib.NumberField.Place.Average",
+      "sha256": "816e7a17599e035b03c1e46a724e104d5b5e3fe82bf31a234735b7e3d9b8941a",
+      "bytes": 13386,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/NumberField/Place/Basic.lean"
+      ],
+      "direct_importers": 5
+    },
+    {
+      "path": "Math/Gln/ForMathlib/NumberField/Place/Basic.lean",
+      "module": "Gln.ForMathlib.NumberField.Place.Basic",
+      "sha256": "945d740832a0c3c207cfbba013d8fcabd5523a8e66238bb3a57adbef0999f0c8",
+      "bytes": 15089,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean",
+        "Math/Gln/ForMathlib/NumberField/Order.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Divisibility/Relations.lean",
+      "module": "Gln.ForMathlib.Polynomial.Divisibility.Relations",
+      "sha256": "a69e6dc7d6ea9940c2b804e7bc2272d7b11da9cf30cee96d307ff8623732f2ee",
+      "bytes": 6263,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Polynomial/Divisibility/Resultant.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Divisibility/Resultant.lean",
+      "module": "Gln.ForMathlib.Polynomial.Divisibility.Resultant",
+      "sha256": "c14330d8776e495c106437fdad28adc3aec16e941ef1803b2e56c17c0c15b93a",
+      "bytes": 4825,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Homogeneous/Basic.lean",
+      "module": "Gln.ForMathlib.Polynomial.Homogeneous.Basic",
+      "sha256": "a5893c964d8036b43528f5a346635faf43303085c86fe3fb852f33953645bce3",
+      "bytes": 6788,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Homogeneous/Direction.lean",
+      "module": "Gln.ForMathlib.Polynomial.Homogeneous.Direction",
+      "sha256": "189df995a7df410db3070313f5fb23a9467fdf29a5b4fea943134caf24efee89",
+      "bytes": 8043,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Polynomial/Homogeneous/Basic.lean",
+        "Math/Gln/ForMathlib/Polynomial/Homogeneous/Homogenize.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Homogeneous/Homogenize.lean",
+      "module": "Gln.ForMathlib.Polynomial.Homogeneous.Homogenize",
+      "sha256": "bb886b7cfebfba631b80f68556d3809da8e6efefe5b260f5c2ab07899652c92c",
+      "bytes": 6796,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility/ShortNames.lean",
+        "Math/Gln/ForMathlib/Field/Adjoin.lean",
+        "Math/Gln/ForMathlib/Polynomial/Homogeneous/Basic.lean",
+        "Math/Gln/ForMathlib/Polynomial/Multivariate/TotalDegree.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Multivariate/Descent.lean",
+      "module": "Gln.ForMathlib.Polynomial.Multivariate.Descent",
+      "sha256": "69b37b71bab6cc561aac3f9e1ee7723b80d12b3c7f3436d6d52086bbc98a5fab",
+      "bytes": 3125,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Polynomial/Multivariate/TotalDegree.lean",
+      "module": "Gln.ForMathlib.Polynomial.Multivariate.TotalDegree",
+      "sha256": "6938d7ad4a2bd37d713a0ca9b24421a064b8ada5e466eddad12c7583def3dd1e",
+      "bytes": 3241,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean"
+      ],
+      "direct_importers": 6
+    },
+    {
+      "path": "Math/Gln/ForMathlib/SumInjOnLemmas.lean",
+      "module": "Gln.ForMathlib.SumInjOnLemmas",
+      "sha256": "b4e2b264193dcf752a9c2e5d3d08440b3337da4ab9edde42601d909ecd3fe001",
+      "bytes": 1056,
+      "collection": "Math/Gln",
+      "imports_internal": [],
+      "direct_importers": 1
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Basic.lean",
+      "module": "Gln.ForMathlib.Valuation.Basic",
+      "sha256": "a9357f73d14bab2ccfbcacae1b8a1a004c72b11591cfda0fb7235aee8a1797e0",
+      "bytes": 4225,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Valuation/Polynomial/Basic.lean"
+      ],
+      "direct_importers": 12
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Congruence.lean",
+      "module": "Gln.ForMathlib.Valuation.Congruence",
+      "sha256": "52ce6fd3f82019bc8e4a7cf28b8ac0697eeac0a15b64dfee97e4a96477fb757c",
+      "bytes": 8750,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 7
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Discrete/Basic.lean",
+      "module": "Gln.ForMathlib.Valuation.Discrete.Basic",
+      "sha256": "d40bab89f4be7cfd691cc58ab7f4d58a1a2c6b69bdf08e23cb4142e1ffedf513",
+      "bytes": 3485,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Discrete/Dedekind.lean",
+      "module": "Gln.ForMathlib.Valuation.Discrete.Dedekind",
+      "sha256": "4403871dbbe5f2b0f6c2ae27fac4648123891ed0a8de48936295b9bcabde5a04",
+      "bytes": 7781,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Valuation/Discrete/Basic.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Extension/Basic.lean",
+      "module": "Gln.ForMathlib.Valuation.Extension.Basic",
+      "sha256": "13171ef351d645da57ca89e5b936e6c4c4466410cf1bd060c1f06ea76eb6f86c",
+      "bytes": 4960,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Valuation/IntegralClosure/Basic.lean"
+      ],
+      "direct_importers": 11
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/IntegralClosure/Basic.lean",
+      "module": "Gln.ForMathlib.Valuation.IntegralClosure.Basic",
+      "sha256": "419badbdbbd869a2f75f5acde189abeafb633000e8eea134382f37d86c248af3",
+      "bytes": 5170,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Valuation/Basic.lean"
+      ],
+      "direct_importers": 9
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Place/Chevalley.lean",
+      "module": "Gln.ForMathlib.Valuation.Place.Chevalley",
+      "sha256": "d522da2ab588992bc4826f705978e9f152de80d6307b519a0dd3ce6856e4f9be",
+      "bytes": 4121,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Affine/Nullstellensatz.lean",
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/Specialization.lean",
+        "Math/Gln/ForMathlib/Field/Embedding.lean",
+        "Math/Gln/ForMathlib/Valuation/IntegralClosure/Basic.lean",
+        "Math/Gln/ForMathlib/Valuation/Place/Composite.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Place/Composite.lean",
+      "module": "Gln.ForMathlib.Valuation.Place.Composite",
+      "sha256": "8a88a8b832094965855d5563b87598a639c2f27f2b5e707ffab6a9b582da541d",
+      "bytes": 3567,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Valuation/Extension/Basic.lean",
+        "Math/Gln/ForMathlib/Valuation/Place/Specialization.lean"
+      ],
+      "direct_importers": 3
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Place/Specialization.lean",
+      "module": "Gln.ForMathlib.Valuation.Place.Specialization",
+      "sha256": "bedf2417218e8e79e52470c2e4fe14d778494038e446b64aaa98c2a0013763dd",
+      "bytes": 4742,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/HomOn.lean",
+        "Math/Gln/ForMathlib/CommutativeAlgebra/Localization/Specialization.lean",
+        "Math/Gln/ForMathlib/Valuation/Polynomial/Basic.lean"
+      ],
+      "direct_importers": 2
+    },
+    {
+      "path": "Math/Gln/ForMathlib/Valuation/Polynomial/Basic.lean",
+      "module": "Gln.ForMathlib.Valuation.Polynomial.Basic",
+      "sha256": "8f94522a3f5be0b92aa8958b7bcd8cbbf475fa40cc5ef581a7c99eb903ce0d43",
+      "bytes": 3705,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Valuation/Congruence.lean"
+      ],
+      "direct_importers": 4
+    },
+    {
+      "path": "Math/Gln/ForMathlib/WittJet/Weight.lean",
+      "module": "Gln.ForMathlib.WittJet.Weight",
+      "sha256": "059700b8aae8b8d2a128b7da65728c1c91096e9bbf669cbb64364eec5848bd5b",
+      "bytes": 8181,
+      "collection": "Math/Gln",
+      "imports_internal": [
+        "Math/Gln/ForMathlib/Compatibility02/Lemmas.lean"
+      ],
+      "direct_importers": 2
+    }
+  ],
+  "external_modules": [
+    "Mathlib",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+    "Mathlib.Algebra.BigOperators.NatAntidiagonal",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.Algebra.GroupWithZero.Basic",
+    "Mathlib.Algebra.Lie.Basic",
+    "Mathlib.Algebra.Lie.OfAssociative",
+    "Mathlib.Algebra.Module.Rat",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Star.BigOperators",
+    "Mathlib.Analysis.Analytic.IsolatedZeros",
+    "Mathlib.Analysis.Analytic.Uniqueness",
+    "Mathlib.Analysis.Calculus.Deriv.Mul",
+    "Mathlib.Analysis.Calculus.Deriv.Pow",
+    "Mathlib.Analysis.Calculus.MeanValue",
+    "Mathlib.Analysis.Calculus.SmoothSeries",
+    "Mathlib.Analysis.Complex.ExponentialBounds",
+    "Mathlib.Analysis.Matrix.Normed",
+    "Mathlib.Analysis.Normed.Module.Connected",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension",
+    "Mathlib.Analysis.Normed.Operator.Mul",
+    "Mathlib.Analysis.Normed.Ring.Basic",
+    "Mathlib.Analysis.Normed.Ring.InfiniteSum",
+    "Mathlib.Analysis.RCLike.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Analysis.SpecificLimits.Normed",
+    "Mathlib.Combinatorics.Young.YoungDiagram",
+    "Mathlib.Data.Fintype.EquivFin",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.List.OfFn",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Nat.Cast.Order.Field",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Data.Rat.Cast.CharZero",
+    "Mathlib.Data.Rat.Cast.Lemmas",
+    "Mathlib.LinearAlgebra.ExteriorPower.Basis",
+    "Mathlib.LinearAlgebra.FreeAlgebra",
+    "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+    "Mathlib.LinearAlgebra.Matrix.Defs",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Hermitian",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.Order.Hom.PowersetCard",
+    "Mathlib.RingTheory.Etale.Kaehler",
+    "Mathlib.RingTheory.Localization.FractionRing",
+    "Mathlib.RingTheory.PowerSeries.Basic",
+    "Mathlib.RingTheory.PowerSeries.Order",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Module",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Topology.Algebra.InfiniteSum.Defs"
+  ],
+  "ambiguous_modules": [],
+  "exact_duplicates": [],
+  "statement_candidates": [],
+  "name_candidates": [
+    {
+      "name": "abs_dotProduct_le",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/WeaklyReduced.lean"
+      ],
+      "elsewhere_count": 3,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Crypto/Computational/RLWE/KeySwitch.lean",
+        "Math/Gln/GaussianModel/AllRanks/Growth/LatticeMahlerCriterion.lean",
+        "Math/Optimization/LinearProgramming/Lattice/Radix.lean"
+      ]
+    },
+    {
+      "name": "aeval_intertwine",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean"
+      ],
+      "elsewhere_count": 2,
+      "elsewhere": [
+        "Math/Gln/Motives/AbelianVarieties/Shtukas/Abelian/TateModules/WeightSplitting.lean",
+        "Math/Gln/Reciprocity/RegularWeight/HomologicalAlgebra/WeightedShifting/ConnectingMap.lean"
+      ]
+    },
+    {
+      "name": "basisFreeMonoid_apply",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Transfer.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Foundations/LinearAlgebra/FreeAlgebra.lean"
+      ]
+    },
+    {
+      "name": "blockDiagonal_mulVec_apply",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/Diagonal.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Foundations/LinearAlgebra/Matrix/BlockDiagonal.lean"
+      ]
+    },
+    {
+      "name": "coeff_pow_eq_zero",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Blocks.lean"
+      ],
+      "elsewhere_count": 3,
+      "elsewhere": [
+        "External/BosonicLean-main/BosonicLean/Fock/NumberRaisingExp.lean",
+        "Math/Gln/AbcConjecture/NumberFields/Effective/Homogenization/RelationSubstitution.lean"
+      ]
+    },
+    {
+      "name": "det_gram_ne_zero",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Denominator/Projector.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/Gln/Motives/AbelianVarieties/ClassicalResults/Heights/CanonicalLifts/GramDeterminantLemmas.lean"
+      ]
+    },
+    {
+      "name": "det_mem_of_forall_mem",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/Bounds.lean"
+      ],
+      "elsewhere_count": 3,
+      "elsewhere": [
+        "Math/Gln/AbcConjecture/NumberFields/Preliminaries/Projective/Smooth.lean",
+        "Math/Gln/AbcConjecture/NumberFields/ThetaHeights/ThetaRing/Moments.lean",
+        "Math/Gln/AbcConjecture/NumberFields/Vojta/Bertini/JacobianIntegrality.lean"
+      ]
+    },
+    {
+      "name": "dotProduct_transpose_mul_mul_mulVec",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Basic.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Foundations/Analysis/ODE/LinearLyapunov.lean"
+      ]
+    },
+    {
+      "name": "exists_aeval_X_pow_mul_eq_zero",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Eigenvalue.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/physlib-master/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Casimir.lean"
+      ]
+    },
+    {
+      "name": "exists_unitary_mul_of_gram_eq",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/UnitaryFactors/Gram.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/InformationTheory/SecretKey/Model.lean"
+      ]
+    },
+    {
+      "name": "fderiv_exp_eq_integral",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/DExp.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/GroupTheory/PolycyclicRecognition/Geometry/ExponentialDuhamelDerivative.lean"
+      ]
+    },
+    {
+      "name": "hasSum_coeff_pow",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Series.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/NumberTheory/PiExponent/Analysis/LogTailAnalytic.lean"
+      ]
+    },
+    {
+      "name": "hasSum_exp_apply",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/DExp.lean"
+      ],
+      "elsewhere_count": 3,
+      "elsewhere": [
+        "External/BosonicLean-main/BosonicLean/Fock/SecondQuantization.lean",
+        "External/LocalityLean-main/LocalityLean/Bosonic/Banded.lean",
+        "External/LocalityLean-main/LocalityLean/Core/SiteMatrix.lean"
+      ]
+    },
+    {
+      "name": "intCast_comp_mulVec",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Integral/IntegerMatrix.lean"
+      ],
+      "elsewhere_count": 2,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Crypto/Protocols/SigmaProtocol/Lyubashevsky.lean",
+        "Math/Gln/AnabelianGeometry/TeichmullerForms/Siegel/Transformation.lean"
+      ]
+    },
+    {
+      "name": "isSemisimple_map",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/MatrixPolynomial.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/Gln/Motives/AbelianVarieties/ChevalleyTensorProducts.lean"
+      ]
+    },
+    {
+      "name": "le_rank_iff_exists_submatrix_det_ne_zero",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Basic.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Computability/Circuit/Arithmetic/NaturalProof.lean"
+      ]
+    },
+    {
+      "name": "linfty_opNorm_one_le",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/SmallEntries/EntryBound.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/BosonicLean-main/BosonicLean/Analysis/Kronecker.lean"
+      ]
+    },
+    {
+      "name": "map_intCast_mul_eq_one",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Integral/IntegerMatrix.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/Gln/AbcConjecture/NumberFields/ThetaHeights/SiegelReduction/Unimodular.lean"
+      ]
+    },
+    {
+      "name": "maximalMinor_map",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Determinant/MaximalMinors.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/AlgebraicGeometry/HilbertScheme/Presentations/Plucker/Determinants.lean"
+      ]
+    },
+    {
+      "name": "mulVec_dotProduct_mulVec",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Spectrum/Real.lean"
+      ],
+      "elsewhere_count": 2,
+      "elsewhere": [
+        "External/BosonicLean-main/BosonicLean/Weyl/PureGaussian.lean",
+        "Math/Gln/AbcConjecture/NumberFields/ThetaHeights/ThetaImage/LevelTheta/SymplecticTransport.lean"
+      ]
+    },
+    {
+      "name": "norm_coeff_le_one",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Core.lean"
+      ],
+      "elsewhere_count": 2,
+      "elsewhere": [
+        "Math/Gln/AnabelianGeometry/PadicSection/HodgeTateForms/KummerToArtinSchreier.lean",
+        "Math/Gln/Results/Clauses/AbelianVarieties/Endomorphisms/Integrality.lean"
+      ]
+    },
+    {
+      "name": "norm_le_of_mem_cell",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/WeaklyReduced.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/Gln/GaussianModel/RankTwo/Lattices/Adele.lean"
+      ]
+    },
+    {
+      "name": "orderedProduct_one",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/OrderedProduct.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/MathematicalPhysics/Heisenberg/ExchangeDeterminants.lean"
+      ]
+    },
+    {
+      "name": "rank_fromBlocks_zero_zero",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/Rank/Sylvester.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Foundations/LinearAlgebra/Matrix/Rank.lean"
+      ]
+    },
+    {
+      "name": "roots_prod_X_sub_C'",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/StarAlgebras/Matrices.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/Gln/ArtinConjecture/AllFieldsProofs/PotentialDiagonalizability/UnbrokenNewtonPolygon/ExteriorPowerEigenvalues.lean"
+      ]
+    },
+    {
+      "name": "sum_antidiagonal_assoc",
+      "batch": [
+        "Math/Gln/ForMathlib/Algebra/CampbellHausdorff/Algebraic.lean"
+      ],
+      "elsewhere_count": 2,
+      "elsewhere": [
+        "External/physlib-master/PhyslibAlpha/Mathematics/MultisetAntidiagonal.lean",
+        "Math/Gln/PadicHodgeTheory/DeRham/SenTheory/BinomialProjectors.lean"
+      ]
+    },
+    {
+      "name": "tensorPower_zero",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/TensorPower.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/AlgebraicGeometry/SheafCohomology/Sheaves.lean"
+      ]
+    },
+    {
+      "name": "trace_fromBlocks",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/Diagonal.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "Math/Analysis/Crouzeix/BoundaryForms.lean"
+      ]
+    },
+    {
+      "name": "trace_mul_nonneg",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/PositiveForm/Adjoint.lean"
+      ],
+      "elsewhere_count": 23,
+      "elsewhere": [
+        "Aleph/SciencesTFQMPaper/BornHermitianPsdDecomposition.lean",
+        "Aleph/SciencesTFQMPaper/BornPsdDecomposition.lean",
+        "External/cslib-frontier-main/CslibFrontier/Foundations/LinearAlgebra/Matrix/PosSemidefTrace.lean",
+        "Math/Analysis/Crouzeix/BoundaryForms.lean",
+        "Math/Analysis/FactorGeneration/SpectralTruncation.lean",
+        "Math/Analysis/Matrix/TensorMoment.lean",
+        "Math/Analysis/MatrixSigning/Matrices/HermitianMat.lean",
+        "Math/Analysis/MatrixSigning/Potential/Column.lean",
+        "Math/Analysis/NumericalRange/HilbertSchmidt.lean",
+        "Math/Analysis/PDE/Energy/Algebra.lean",
+        "Math/Analysis/Steinitz/MatrixEnergy.lean",
+        "Math/Analysis/TracialSplitting/TraceEstimates.lean",
+        "Math/Combinatorics/MatchingPSD/DeterminantNormalization.lean",
+        "Math/Geometry/LogVolume/BrunnMinkowski.lean",
+        "Math/Geometry/PrescribedPotential/AnalyticSupport.lean",
+        "Math/Gln/ArtinConjecture/GaloisFields/LinearAlgebra/HermitianForms/DeterminantTrace.lean",
+        "Math/GroupTheory/Kervaire/TraceCalculus.lean",
+        "Math/InformationTheory/SecretKey/MatrixBasics.lean",
+        "Math/LinearAlgebra/BornHermitianPsdDecomposition.lean",
+        "Math/Tfqm/BornPsdDecomposition.lean"
+      ]
+    },
+    {
+      "name": "trace_submatrix_equiv",
+      "batch": [
+        "Math/Gln/ForMathlib/LinearAlgebra/BlockMatrix/Diagonal.lean"
+      ],
+      "elsewhere_count": 1,
+      "elsewhere": [
+        "External/cslib-frontier-main/CslibFrontier/Crypto/Protocols/UC/Quantum/Machine.lean"
+      ]
+    }
+  ],
+  "overlap_by_collection": {
+    "Aleph": 2,
+    "External/BosonicLean-main": 5,
+    "External/LocalityLean-main": 2,
+    "External/cslib-frontier-main": 9,
+    "External/physlib-master": 2,
+    "Math": 27,
+    "Math/Gln": 18
+  },
+  "retirement_candidates": []
+}

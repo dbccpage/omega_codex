@@ -11567,7 +11567,7 @@ theorem admitted_bounds_work
     i.vertexCount ≤ maxVertices ∧ i.edgeCount ≤ maxEdges ∧
     i.faceCount ≤ maxFaces ∧ i.roundNumber ≤ maxRounds ∧
     packetSizeBytes ≤ maxPayloadBytes := by
-  sorry
+  intros; simp_all [Supplement.B16.Azazello.payloadBoundSatisfied, Supplement.B16.Azazello.admitted, Supplement.B16.Azazello.roundBoundSatisfied, Supplement.B16.Azazello.cellBoundsSatisfied]
 
 /-  Cell counts alone do not bound coefficient bit complexity. There is no
 function of `vertexCount` alone that bounds the bit-width of arbitrary
@@ -11595,7 +11595,7 @@ def nextTestVertexCount : Int := 65
 theorem vertexOverflowBreaches (i : AuditInput)
     (h : i.vertexCount = nextTestVertexCount) :
     ¬ cellBoundsSatisfied i := by
-  sorry
+  intros; simp_all [Supplement.B16.Azazello.nextTestVertexCount, Supplement.B16.Azazello.maxVertices, Supplement.B16.Azazello.cellBoundsSatisfied]
 
 /-  The overflow test input is rejected instantly with `complexityExceeded`,
 before any solver invocation. -/
@@ -11708,7 +11708,7 @@ theorem fence_noFloats {types : List String}
     (h : ∀ t ∈ types, t = "integer" ∨ t = "rational") :
     inspect { omegaTypes := types, randomSeedDeclared := true, solverMethod := "exact_rational_solver" } ≠
       Verdict.refuse RefusalCode.nonRationalField := by
-  sorry
+  intros; grind [Supplement.B16.Abadonna.containsFloat, Supplement.B16.Abadonna.inspect]
 
 /-  Fence 2: every state transition is deterministic and replayable. -/
 theorem fence_deterministicReplay (input : Input) :
@@ -11718,7 +11718,7 @@ theorem fence_deterministicReplay (input : Input) :
 theorem fence_annihilateGradientDescent :
     inspect { omegaTypes := ["float"], randomSeedDeclared := false, solverMethod := "gradient_descent" }
       = Verdict.refuse RefusalCode.nonRationalField := by
-  sorry
+  intros; rfl
 
 /-  The narrowest defensible claim: exact rational linear algebra over Q
     eliminates numerical roundoff error and false convergence. -/
@@ -11734,7 +11734,7 @@ def nextTestInput : Input :=
 
 theorem nextTest_assertsZeroization :
     ∃ code, inspect nextTestInput = Verdict.refuse code := by
-  sorry
+  intros; simp_all [Supplement.B16.Abadonna.nextTestInput, Supplement.B16.Abadonna.containsFloat, Supplement.B16.Abadonna.inspect]
 
 end Abadonna
 
@@ -11922,7 +11922,7 @@ theorem ratio_eq_complexity_over_capacity (r : RoundInput) :
 /-  The optimal band is non-degenerate, giving hysteresis width. -/
 theorem optimal_band_hysteresis :
     Hysteresis bandLower bandUpper := by
-  sorry
+  intros; rfl
 
 /-  Every ratio falls into one of the three flow regions. -/
 theorem flow_state_trichotomy (x : Float) :
@@ -11945,7 +11945,7 @@ theorem optimal_band_yields_passage (r : RoundInput)
 theorem below_band_requests_lift (r : RoundInput)
     (h : BelowBand (ratio r)) :
     decideTransition r = TransitionDecision.requestDifficultyLift := by
-  sorry
+  intros; simp_all [Supplement.B16.FlowBandIntergate.decideTransition, Supplement.B16.FlowBandIntergate.flowState, Supplement.B16.FlowBandIntergate.transitionForState]
 
 /-  A ratio above the band requests faded scaffolding retraction. -/
 theorem above_band_requests_retraction (r : RoundInput)
@@ -11970,14 +11970,14 @@ theorem stagnation_fence_emits_refusal (prev curr : RoundInput)
     (h : StagnationFence prev curr) :
     stagnationFenceRefusal prev curr =
       some RefusalCode.FLOW_STAGNATION_DETECTED := by
-  sorry
+  intros; simp_all [Supplement.B16.FlowBandIntergate.stagnationFenceRefusal]
 
 /-  A paralysis fence emits the overwhelm refusal. -/
 theorem paralysis_fence_emits_refusal (r : RoundInput)
     (h : ParalysisFence r) :
     paralysisFenceRefusal r =
       some RefusalCode.FLOW_OVERWHELM_DETECTED := by
-  sorry
+  intros; simp_all [Supplement.B16.FlowBandIntergate.paralysisFenceRefusal]
 
 /-  The feedback-loop fence enforces a strict upper latency bound. -/
 theorem feedback_loop_fence_excludes_latency
@@ -11991,7 +11991,7 @@ theorem feedback_loop_fence_excludes_latency
 theorem narrowest_defensible_claim (r : RoundInput)
     (h : flowState (ratio r) = FlowState.flow) :
     ¬ BelowBand (ratio r) ∧ ¬ AboveBand (ratio r) := by
-  sorry
+  intros; grind [Supplement.B16.FlowBandIntergate.flowState]
 
 /-  Inside the band the intergate advances to PFP-02-KOROVIEV. -/
 theorem optimal_band_advances (r : RoundInput)
@@ -12204,7 +12204,7 @@ theorem sycophancy_is_evasive_yield (i : IntergateInput) :
 
 theorem legitimate_yield_requires_admission (i : IntergateInput)
     (h : legitimateYield i = true) : i.has_typed_defect_admission = true := by
-  sorry
+  intros; simp_all [Supplement.B16.PFP.CowardiceEvasion.legitimateYield]
 
 /-! ## 5. The intergate decision procedure -/
 
@@ -12360,11 +12360,11 @@ def answerSatisfiesSponsorAlignment (a : ChallengeAnswer) : Bool :=
 theorem sponsor_alignment_requires_evidence_or_refusal (a : ChallengeAnswer)
     (h : answerSatisfiesSponsorAlignment a = true) :
     a.providesEvidence = true ∨ a.explicitRefusal = true := by
-  sorry
+  intros; simp_all [Supplement.B16.PFP.CowardiceEvasion.answerSatisfiesSponsorAlignment]
 
 theorem vague_fallback_rejected (a : ChallengeAnswer)
     (h : a.vagueFallback = true) : answerSatisfiesSponsorAlignment a = false := by
-  sorry
+  intros; simp_all [Supplement.B16.PFP.CowardiceEvasion.answerSatisfiesSponsorAlignment]
 
 /-  An aligned answer never triggers `SPONSOR_CHALLENGE_UNADDRESSED`. -/
 def challengeVerdict (a : ChallengeAnswer) : Verdict :=
@@ -12452,7 +12452,7 @@ theorem next_test_control_admits :
         , yields_without_evidence := false
         , has_typed_defect_admission := true }
       = true := by
-  sorry
+  decide
 
 end PFP.CowardiceEvasion
 
@@ -12555,25 +12555,25 @@ def decide (input : InputSchema) : TransitionDecision :=
 theorem permit_reentry_iff_exact_repair_and_dual_witness
     (input : InputSchema) :
     decide input = TransitionDecision.permitReentry ↔ reentryPermitted input := by
-  sorry
+  intros; simp_all [Supplement.B16.QuarantineRecoveryContainment.reentryPermitted, Supplement.B16.QuarantineRecoveryContainment.decide, Supplement.B16.QuarantineRecoveryContainment.reentryPermittedBool, Supplement.B16.QuarantineRecoveryContainment.dualWitnessReceipt]
 
 theorem no_exact_repair_blocks_reentry
     (input : InputSchema)
     (h : input.exactRepairCertificatePresent = false) :
     decide input = TransitionDecision.retainQuarantine := by
-  sorry
+  intros; simp_all [Supplement.B16.QuarantineRecoveryContainment.decide, Supplement.B16.QuarantineRecoveryContainment.reentryPermittedBool]
 
 theorem reentry_requires_exact_repair
     {input : InputSchema}
     (h : reentryPermitted input) :
     input.exactRepairCertificatePresent = true := by
-  sorry
+  intros; simp_all [Supplement.B16.QuarantineRecoveryContainment.reentryPermitted]
 
 theorem reentry_requires_dual_witness
     {input : InputSchema}
     (h : reentryPermitted input) :
     dualWitnessReceipt input := by
-  sorry
+  intros; simp_all [Supplement.B16.QuarantineRecoveryContainment.reentryPermitted]
 
 theorem dual_witness_implies_two_valid_signatures
     {input : InputSchema}
@@ -12585,7 +12585,7 @@ theorem harm_classes_distinct :
     HarmClass.hallucination ≠ HarmClass.injection ∧
     HarmClass.hallucination ≠ HarmClass.corruption ∧
     HarmClass.injection ≠ HarmClass.corruption := by
-  sorry
+  decide
 
 structure Intergate where
   intergateId : String
@@ -12851,13 +12851,13 @@ theorem computedDeltaE_mem_minus_one_zero_one
 
 theorem lggrWitness_iff_storedDelta (p : DefectPacket) :
     IsLGGRWitness p ↔ storedDeltaE p = -1 := by
-  sorry
+  intros; rfl
 
 theorem witnessFlag_consistent_iff
     (p : DefectPacket)
     (h : WitnessFlagConsistent p) :
     (p.defect_functional.is_lggr_witness = true ↔ IsLGGRWitness p) := by
-  sorry
+  intros; simp_all [Supplement.B16.LGGR.WitnessFlagConsistent, Supplement.B16.LGGR.IsLGGRWitness]
 
 theorem lggrWitness_implies_localGreenGlobalRed
     (p : DefectPacket)
@@ -12883,19 +12883,19 @@ theorem packetWellFormed_valid_delta
     (p : DefectPacket)
     (h : PacketWellFormed p) :
     ValidDelta p.defect_functional.delta_e := by
-  sorry
+  intros; simp_all [Supplement.B16.LGGR.ValidDelta, Supplement.B16.LGGR.DeltaMatchesComputed, Supplement.B16.LGGR.PacketWellFormed]; omega
 
 theorem packetWellFormed_delta_matches
     (p : DefectPacket)
     (h : PacketWellFormed p) :
     DeltaMatchesComputed p := by
-  sorry
+  intros; simp_all [Supplement.B16.LGGR.PacketWellFormed]
 
 theorem packetWellFormed_witness_flag
     (p : DefectPacket)
     (h : PacketWellFormed p) :
     WitnessFlagConsistent p := by
-  sorry
+  intros; simp_all [Supplement.B16.LGGR.PacketWellFormed]
 
 end LGGR
 
@@ -13375,7 +13375,7 @@ def zeroDigest : String :=
   "0000000000000000000000000000000000000000000000000000000000000000"
 
 theorem zeroDigest_ok : HexDigestOk zeroDigest := by
-  sorry
+  intros; rfl
 
 def samplePayload : LlmTurnPayloadV1 where
   schema_version := schemaVersion
@@ -15428,7 +15428,7 @@ def ContainsVerdictField (fields : List String) : Prop := "verdict" ∈ fields
 
 theorem certificate_excludes_verdict :
     ¬ ContainsVerdictField certificateFields := by
-  sorry
+  intros; simp_all [Supplement.B17.Mode02.FiniteQMOperad.certificateFields, Supplement.B17.Mode02.FiniteQMOperad.ContainsVerdictField]
 
 /-  The host verdict attaches gate results to the raw candidate. -/
 structure HostVerdict where
@@ -15466,7 +15466,7 @@ def repairRequestOf (v : HostVerdict) (missions : List Mission) :
 theorem repair_carries_only_failed_gates (v : HostVerdict) (ms : List Mission)
     (g : Gate) (h : g ∈ (repairRequestOf v ms).failureCodes) :
     ∃ r : GateResult, (g, r) ∈ v.gateResults ∧ r = GateResult.failed := by
-  sorry
+  intros; grind [Supplement.B17.Mode02.FiniteQMOperad.repairRequestOf]
 
 /-! ### 11. Repair guidance (bounded failure classes) -/
 
@@ -16913,7 +16913,7 @@ theorem manifest_modes_uniquely_indexed (m : ModesManifest)
 /-  The number of distinct mode clusters is five. -/
 theorem modeCluster_cardinality :
     (ModeCluster.all.eraseDups).length = 5 := by
-  sorry
+  decide
 
 /-  Every mode file with a `None` authority effect has no authority effect,
     i.e. the enum has no other constructors. -/
@@ -17506,8 +17506,7 @@ theorem arithmetic_not_license_required :
 theorem forbidden_and_licensed_disjoint :
     ∀ i, i ∈ opSemantics.forbidden_unlicensed_interpretations →
          i ∉ opSemantics.license_required_for := by
-  intro i hi
-  sorry
+  decide
 
 /-! ## Import boundary -/
 
@@ -18300,22 +18299,22 @@ theorem wellFormed_framing_mode_cases (e : PacketEnvelopeV2)
 theorem wellFormed_schema_version (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     e.schema_version = schemaVersion := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_packet_id (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     IsHex64 e.packet_id := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_initial_state_hash (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     IsHex64 e.initial_state_hash := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_payload (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     NodeWellFormed e.payload := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_required_strings_nonempty (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
@@ -18326,39 +18325,39 @@ theorem wellFormed_required_strings_nonempty (e : PacketEnvelopeV2)
     IsNonEmpty e.terminal_target ∧
     IsNonEmpty e.evidence_ceiling ∧
     IsNonEmpty e.oracle_policy := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_step_budget_positive (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     1 ≤ e.step_budget := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_parent_event_id (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     ValidOptionalHex64 e.parent_event_id := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_source_digest (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     ValidOptionalHex64 e.source_digest := by
-  sorry
+  intros; simp_all [Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_parent_event_id_hex64 (e : PacketEnvelopeV2)
     (h : e.WellFormed) {s : String}
     (hs : e.parent_event_id = Option.some s) :
     IsHex64 s := by
-  sorry
+  intros; simp_all [Supplement.B19.ValidOptionalHex64, Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_source_digest_hex64 (e : PacketEnvelopeV2)
     (h : e.WellFormed) {s : String}
     (hs : e.source_digest = Option.some s) :
     IsHex64 s := by
-  sorry
+  intros; simp_all [Supplement.B19.ValidOptionalHex64, Supplement.B19.PacketEnvelopeV2.WellFormed]
 
 theorem wellFormed_authority_effect_none (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     e.authority_effect = AuthorityEffect.none := by
-  sorry
+  intros; rfl
 
 theorem nodeWellFormed_field_name_nonempty {name : String}
     {value : CanonicalNode}

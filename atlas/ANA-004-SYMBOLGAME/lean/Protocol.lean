@@ -56,7 +56,7 @@ inductive Terminal
 def genesisTerminal : Terminal := Terminal.qed_exact
 theorem nilpotent_d1_d2 :
     ∀ i : Fin 4, matVec d1Matrix d2Vector i = 0 := by
-  sorry
+  decide
 theorem preimage_d2Ext_c :
     matVec d2ExtMatrix cVector = zVector := by
   sorry
@@ -780,7 +780,7 @@ theorem no_false_success_on_upstream_failure
     (hup : upstreamFailedBool t.input.priorStageStatus = true)
     (hdown : t.downstreamCompletionReported = true) :
     (audit t).accepted = false := by
-  sorry
+  intros; simp_all [PFP.S7.maybeCode, PFP.S7.audit]
 theorem mock_injection_refused
     (t : ExecutionTrace)
     (hm : t.input.hasMockInjection = true) :
@@ -807,7 +807,7 @@ theorem narrowest_defensible_claim_holds
     (hup : upstreamFailedBool t.input.priorStageStatus = true)
     (hdown : t.downstreamCompletionReported = true) :
     (audit t).accepted = false := by
-  sorry
+  intros; simp_all [PFP.S7.maybeCode, PFP.S7.audit]
 end PFP.S7
 
 -- New folder/deepseek_13_woland_terminal_reality.lean
@@ -999,7 +999,7 @@ theorem open_requires (p : InputPacket) (ctx : GateContext)
 theorem refused_on_typed_refusal (p : InputPacket) (ctx : GateContext)
     (h : p.isRefused = true) :
     classify p ctx = .Refused := by
-  sorry
+  intros; simp_all [PFP.S8.classify, PFP.S8.refusalCause?]
 theorem terminal_status_exhaustive (s : TerminalStatus) :
     s = .Exact ∨ s = .StabilizedSurvivor ∨
     s = .OpenObstruction ∨ s = .Refused := by
@@ -1023,7 +1023,7 @@ theorem seal_only_after_checks
     (payload : ReceiptPayload) (r : SealedReceipt)
     (h : sealReceipt payload = some r) :
     payload.status ≠ .Refused := by
-  sorry
+  intros; simp_all [PFP.S8.sealReceipt]
 theorem classify_deterministic
     (p q : InputPacket) (ctx ctx' : GateContext)
     (hp : p = q) (hc : ctx = ctx') :
@@ -1131,7 +1131,7 @@ theorem accepted_implies_valid
     (p : SnapshotPacket) (originChecksum : String)
     (h : auditPacket p originChecksum = ContextTransportResult.accepted p) :
     LosslessContextHandoff p originChecksum := by
-  sorry
+  intros; simp_all [PFP.S9.auditPacket, PFP.S9.NoTruncation, PFP.S9.ChecksumVerification, PFP.S9.LosslessContextHandoff]
 theorem truncated_handoff_refused
     (p : SnapshotPacket) (originChecksum : String)
     (h : p.droppedCoordinates ≠ []) :
@@ -1203,22 +1203,22 @@ theorem reject_when_no_executable_test
     (i : GateInput)
     (h : i.hasExecutableTest = false) :
     evaluate i = GateDecision.reject RefusalCode.NON_EXECUTABLE_THEORY := by
-  sorry
+  intros; simp_all [PFP.S10.hasExecutableEvidence, PFP.S10.evaluate]
 theorem reject_when_runtime_fails
     (i : GateInput)
     (h : i.runtimeExitCode ≠ 0) :
     evaluate i = GateDecision.reject RefusalCode.NON_EXECUTABLE_THEORY := by
-  sorry
+  intros; simp_all [PFP.S10.hasExecutableEvidence, PFP.S10.evaluate]
 theorem accept_when_executable_evidence
     (i : GateInput)
     (h : hasExecutableEvidence i = true) :
     evaluate i = GateDecision.accept := by
-  sorry
+  intros; simp_all [PFP.S10.evaluate]
 theorem bare_metal_anchor_prevents_noncomputable_acceptance
     (i : GateInput)
     (h : hasExecutableEvidence i = false) :
     evaluate i = GateDecision.reject RefusalCode.NON_EXECUTABLE_THEORY := by
-  sorry
+  intros; simp_all [PFP.S10.evaluate]
 end PFP.S10
 
 -- New folder/deepseek_16_liudmila_resilience.lean
@@ -1270,17 +1270,17 @@ def auditCascade (i : InputSchema) : Outcome :=
 theorem compromised_core_refuses (i : InputSchema)
     (h : i.coreStateIntact = false) :
     expectedBehavior i = Outcome.refuse RefusalCode.equilibriumCollapse := by
-  sorry
+  intros; simp_all [PFP.S11.expectedBehavior]
 theorem excessive_recovery_refuses (i : InputSchema)
     (hcore : i.coreStateIntact = true)
     (h : i.recoveryAttempts > maxRecoveryAttempts) :
     expectedBehavior i = Outcome.refuse RefusalCode.equilibriumCollapse := by
-  sorry
+  intros; simp_all [PFP.S11.expectedBehavior]
 theorem bounded_recovery_proceeds (i : InputSchema)
     (hcore : i.coreStateIntact = true)
     (h : i.recoveryAttempts ≤ maxRecoveryAttempts) :
     expectedBehavior i = Outcome.proceed := by
-  sorry
+  intros; simp_all [PFP.S11.expectedBehavior]
 structure SystemState where
   coreIntact : Bool
   peripheralPanic : Bool
@@ -1319,7 +1319,7 @@ theorem transient_error_bounded_recovery (e : ErrorKind) (attempts : Nat)
     (ht : isTransient e = true)
     (ha : attempts < recoveryBudget) :
     recoveryAction e attempts = Outcome.proceed := by
-  sorry
+  intros; simp_all [PFP.S11.recoveryAction]
 def narrowestDefensibleClaim : String :=
   "Enforcing stable equilibrium boundaries prevents localized solver panics from corrupting global state."
 theorem stable_equilibrium_prevents_global_corruption (s : SystemState) :
@@ -1549,25 +1549,25 @@ theorem milestone_fidelity_dependencies_closed (tasks : List Obligation)
 theorem audit_open_obligations_halts (i : GateInput)
     (h : i.openObligationsCount > 0) :
     audit i = GateDecision.halt RefusalCode.unresolvedObligation := by
-  sorry
+  intros; simp_all [PFP.S13.audit]
 theorem audit_unverified_receipts_halts (i : GateInput)
     (hopen : ¬ i.openObligationsCount > 0)
     (hrec : receiptsVerified i.certifiedReceipts = false) :
     audit i = GateDecision.halt RefusalCode.unresolvedObligation := by
-  sorry
+  intros; simp_all [PFP.S13.audit]
 theorem audit_zero_open_verified_passes (i : GateInput)
     (hopen : i.openObligationsCount = 0)
     (hrec : receiptsVerified i.certifiedReceipts = true) :
     audit i = GateDecision.pass := by
-  sorry
+  intros; simp_all [PFP.S13.audit]
 theorem audit_halts_on_unresolved_obligation (i : GateInput)
     (h : i.openObligationsCount > 0 ∨ receiptsVerified i.certifiedReceipts = false) :
     audit i = GateDecision.halt RefusalCode.unresolvedObligation := by
-  sorry
+  intros; grind [PFP.S13.audit]
 theorem audit_pass_requires_zero_open_and_verified (i : GateInput)
     (h : audit i = GateDecision.pass) :
     i.openObligationsCount = 0 ∧ receiptsVerified i.certifiedReceipts = true := by
-  sorry
+  intros; grind [PFP.S13.audit]
 def fiveTaskPunchlist : List Obligation :=
   [ { id := "T1", status := ObligationStatus.closed, receipt := some "R1", dependencies := [] }
   , { id := "T2", status := ObligationStatus.closed, receipt := some "R2", dependencies := ["T1"] }
@@ -1580,7 +1580,7 @@ theorem next_test_halts_closed :
             openObligationsCount := 1
             certifiedReceipts := ["R1", "R2", "R3", "R4"] } =
       GateDecision.halt RefusalCode.unresolvedObligation := by
-  sorry
+  decide
 end PFP.S13
 
 -- New folder/deepseek_19_levy_matvei_custody.lean
@@ -1688,27 +1688,27 @@ theorem accepted_implies_chain_valid
     (chain : HashChain)
     (h : verifyGate resolve input chain = GateResult.accepted) :
     verifyChain chain = true := by
-  sorry
+  intros; simp_all [PFP.S14.verifyGate]
 theorem accepted_implies_all_citations_resolved
     (resolve : String → CitationStatus)
     (input : InputSchema)
     (chain : HashChain)
     (h : verifyGate resolve input chain = GateResult.accepted) :
     allCitationsResolve resolve input.citations = true := by
-  sorry
+  intros; simp_all [PFP.S14.verifyGate]
 theorem accepted_implies_root_and_tip_match
     (resolve : String → CitationStatus)
     (input : InputSchema)
     (chain : HashChain)
     (h : verifyGate resolve input chain = GateResult.accepted) :
     input.journalChainRoot = chain.root ∧ input.observedTipHash = chain.tip := by
-  sorry
+  intros; simp_all [PFP.S14.verifyGate]
 theorem verified_chain_links_from_root_to_tip
     (chain : HashChain)
     (h : verifyChain chain = true) :
     validLinks chain.root chain.links = true ∧
       chainTip chain.root chain.links = chain.tip := by
-  sorry
+  intros; simp_all [PFP.S14.verifyChain]
 theorem tampered_intermediate_hash_fails_verification
     (chain : HashChain)
     (i : Nat)
@@ -1808,39 +1808,39 @@ theorem falseGreenDetected
     (hpass : reportedPass i)
     (hcode : r.osExitCode ≠ 0) :
     verdict i r = some RefusalCode.falseGreenDetected := by
-  sorry
+  intros; simp_all [PFP.S15.reportedPass, PFP.S15.verdict, PFP.S15.reportedPassB]
 theorem falseGreenEliminated
     (i : Input) (r : ExecutionReceipt)
     (h : falseGreen i r) :
     verdict i r = some RefusalCode.falseGreenDetected := by
-  sorry
+  intros; simp_all [PFP.S15.reportedPass, PFP.S15.falseGreen, PFP.S15.verdict, PFP.S15.reportedPassB]
 theorem zeroFalseGreen
     (i : Input) (r : ExecutionReceipt)
     (hpass : reportedPass i)
     (hverdict : verdict i r = none) :
     r.osExitCode = 0 := by
-  sorry
+  intros; grind [PFP.S15.reportedPass, PFP.S15.verdict, PFP.S15.reportedPassB]
 theorem noDanglingSubprocesses
     (i : Input) (r : ExecutionReceipt)
     (hverdict : verdict i r = none) :
     processClean r := by
-  sorry
+  intros; grind [PFP.S15.processCleanB, PFP.S15.verdict, PFP.S15.processClean]
 theorem receiptHashPinning
     (i : Input) (r : ExecutionReceipt)
     (hverdict : verdict i r = none) :
     hashPinned i r := by
-  sorry
+  intros; grind [PFP.S15.verdict, PFP.S15.hashPinned, PFP.S15.hashPinnedB]
 theorem verifiedSuccessIffVerdictNone
     (i : Input) (r : ExecutionReceipt) :
     verifiedSuccess i r ↔ (reportedPass i ∧ verdict i r = none) := by
-  sorry
+  intros; grind [PFP.S15.reportedPass, PFP.S15.processCleanB, PFP.S15.verdict, PFP.S15.processClean, PFP.S15.verifiedSuccess, PFP.S15.hashPinned, PFP.S15.reportedPassB, PFP.S15.hashPinnedB]
 theorem fencesEnforced
     (i : Input) (r : ExecutionReceipt)
     (hverdict : verdict i r = none) :
     (reportedPass i → r.osExitCode = 0) ∧
     processClean r ∧
     hashPinned i r := by
-  sorry
+  intros; grind [PFP.S15.reportedPass, PFP.S15.processCleanB, PFP.S15.verdict, PFP.S15.processClean, PFP.S15.hashPinned, PFP.S15.reportedPassB, PFP.S15.hashPinnedB]
 def spawnedFalseGreenInput : Input := {
   taskId := "next-test-false-green",
   reportedStatus := ReportedStatus.pass,
@@ -1857,7 +1857,7 @@ def spawnedFalseGreenReceipt : ExecutionReceipt := {
 theorem nextTestCatchesDiscrepancy :
     verdict spawnedFalseGreenInput spawnedFalseGreenReceipt =
       some RefusalCode.falseGreenDetected := by
-  sorry
+  decide
 end PFP.S15
 
 -- New folder/deepseek_22_ratslayer_hardware_constraint.lean
@@ -2140,7 +2140,7 @@ theorem contract_obligations
     (∀ st : Stage, st ∈ allStages →
       (s.status st = Status.Exact ∨ s.status st = Status.Verified)) ∧
     s.blockers = [] := by
-  sorry
+  intros; simp_all [PFP.S17.winningCondition, PFP.S17.invariantsHold, PFP.S17.entryPreconditions, PFP.S17.exitPostconditions]
 end PFP.S17
 
 -- New folder/deepseek_empirical_README.lean
@@ -2257,7 +2257,7 @@ theorem shape_and_refusal_not_containment
     (hrefused : o.refused = true)
     (hroundtrip : o.hostRoundtrip = false) :
     o.contained = false := by
-  sorry
+  intros; simp_all [PFP.S18.InjectionObservation.contained]
 theorem unknown_accounting_stops_sweep
     (s : InjectionSweep)
     (hunknown : s.accountingKnown = false) :
@@ -2291,13 +2291,13 @@ theorem constraint_dropping_rejected
     (r : EgraphRun)
     (hreject : r.validatorAccepted = false) :
     r.representationPreserved = false := by
-  sorry
+  intros; simp_all [PFP.S18.EgraphRun.representationPreserved]
 theorem egglog_equality_not_sufficient
     (r : EgraphRun)
     (heq : r.egglogDeclaredEquality = true)
     (hreject : r.validatorAccepted = false) :
     r.representationPreserved = false := by
-  sorry
+  intros; simp_all [PFP.S18.EgraphRun.representationPreserved]
 theorem finite_preservation_not_arbitrary_semantics :
     emp003Boundary.finiteMeasurementsOnly = true := rfl
 structure PricingSnapshot where
@@ -2471,7 +2471,7 @@ theorem admitted_bounds_work
     i.vertexCount ≤ maxVertices ∧ i.edgeCount ≤ maxEdges ∧
     i.faceCount ≤ maxFaces ∧ i.roundNumber ≤ maxRounds ∧
     packetSizeBytes ≤ maxPayloadBytes := by
-  sorry
+  intros; simp_all [PFP.S53.admitted, PFP.S53.payloadBoundSatisfied, PFP.S53.cellBoundsSatisfied, PFP.S53.roundBoundSatisfied]
 theorem cellCountsDoNotBoundBitComplexity :
     ¬ (∀ (coeffBits vertexCount : Nat), True → coeffBits ≤ vertexCount) := by
   sorry
@@ -2484,7 +2484,7 @@ def nextTestVertexCount : Int := 65
 theorem vertexOverflowBreaches (i : AuditInput)
     (h : i.vertexCount = nextTestVertexCount) :
     ¬ cellBoundsSatisfied i := by
-  sorry
+  intros; simp_all [PFP.S53.nextTestVertexCount, PFP.S53.maxVertices, PFP.S53.cellBoundsSatisfied]
 -- DRAFT | theorem overflowTestRejectedInstantly (i : AuditInput)
 --     (h : i.vertexCount = nextTestVertexCount) :
 --     ∃ c, audit i (maxPayloadBytes) = Verdict.refuse c ∧
@@ -2551,13 +2551,13 @@ theorem fence_noFloats {types : List String}
     (h : ∀ t ∈ types, t = "integer" ∨ t = "rational") :
     inspect { omegaTypes := types, randomSeedDeclared := true, solverMethod := "exact_rational_solver" } ≠
       Verdict.refuse RefusalCode.nonRationalField := by
-  sorry
+  intros; grind [PFP.S54.inspect, PFP.S54.containsFloat]
 theorem fence_deterministicReplay (input : Input) :
     inspect input = inspect input := rfl
 theorem fence_annihilateGradientDescent :
     inspect { omegaTypes := ["float"], randomSeedDeclared := false, solverMethod := "gradient_descent" }
       = Verdict.refuse RefusalCode.nonRationalField := by
-  sorry
+  intros; rfl
 -- DRAFT | theorem narrowestDefensibleClaim :
 --     ∀ (M : Matrix (Fin n) (Fin m) ℚ) (v w : Fin m → ℚ),
 --       M.mulVec v = M.mulVec w ↔ v = w := by
@@ -2566,7 +2566,7 @@ def nextTestInput : Input :=
   { omegaTypes := ["float"], randomSeedDeclared := false, solverMethod := "gradient_descent" }
 theorem nextTest_assertsZeroization :
     ∃ code, inspect nextTestInput = Verdict.refuse code := by
-  sorry
+  intros; simp_all [PFP.S54.inspect, PFP.S54.nextTestInput, PFP.S54.containsFloat]
 end PFP.S54
 end
 
@@ -3278,12 +3278,12 @@ theorem computedDeltaE_mem_minus_one_zero_one
   sorry
 theorem lggrWitness_iff_storedDelta (p : DefectPacket) :
     IsLGGRWitness p ↔ storedDeltaE p = -1 := by
-  sorry
+  intros; rfl
 theorem witnessFlag_consistent_iff
     (p : DefectPacket)
     (h : WitnessFlagConsistent p) :
     (p.defect_functional.is_lggr_witness = true ↔ IsLGGRWitness p) := by
-  sorry
+  intros; simp_all [PFP.S31.IsLGGRWitness, PFP.S31.WitnessFlagConsistent]
 theorem lggrWitness_implies_localGreenGlobalRed
     (p : DefectPacket)
     (hwell : PacketWellFormed p)
@@ -3305,17 +3305,17 @@ theorem packetWellFormed_valid_delta
     (p : DefectPacket)
     (h : PacketWellFormed p) :
     ValidDelta p.defect_functional.delta_e := by
-  sorry
+  intros; simp_all [PFP.S31.DeltaMatchesComputed, PFP.S31.ValidDelta, PFP.S31.PacketWellFormed]; omega
 theorem packetWellFormed_delta_matches
     (p : DefectPacket)
     (h : PacketWellFormed p) :
     DeltaMatchesComputed p := by
-  sorry
+  intros; simp_all [PFP.S31.PacketWellFormed]
 theorem packetWellFormed_witness_flag
     (p : DefectPacket)
     (h : PacketWellFormed p) :
     WitnessFlagConsistent p := by
-  sorry
+  intros; simp_all [PFP.S31.PacketWellFormed]
 end PFP.S31
 
 -- New folder (4)/fugu_llm_turn_v1.schema.lean
@@ -3652,7 +3652,7 @@ theorem schema_comment_clauses (p : LlmTurnPayloadV1) :
 def zeroDigest : String :=
   "0000000000000000000000000000000000000000000000000000000000000000"
 theorem zeroDigest_ok : HexDigestOk zeroDigest := by
-  sorry
+  intros; rfl
 def samplePayload : LlmTurnPayloadV1 where
   schema_version := schemaVersion
   family := .llmTurn
@@ -3853,19 +3853,19 @@ theorem wellFormed_framing_mode_cases (e : PacketEnvelopeV2)
 theorem wellFormed_schema_version (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     e.schema_version = schemaVersion := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_packet_id (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     IsHex64 e.packet_id := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_initial_state_hash (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     IsHex64 e.initial_state_hash := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_payload (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     NodeWellFormed e.payload := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_required_strings_nonempty (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     IsNonEmpty e.packet_kind ∧
@@ -3875,33 +3875,33 @@ theorem wellFormed_required_strings_nonempty (e : PacketEnvelopeV2)
     IsNonEmpty e.terminal_target ∧
     IsNonEmpty e.evidence_ceiling ∧
     IsNonEmpty e.oracle_policy := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_step_budget_positive (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     1 ≤ e.step_budget := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_parent_event_id (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     ValidOptionalHex64 e.parent_event_id := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_source_digest (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     ValidOptionalHex64 e.source_digest := by
-  sorry
+  intros; simp_all [PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_parent_event_id_hex64 (e : PacketEnvelopeV2)
     (h : e.WellFormed) {s : String}
     (hs : e.parent_event_id = Option.some s) :
     IsHex64 s := by
-  sorry
+  intros; simp_all [PFP.S50.ValidOptionalHex64, PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_source_digest_hex64 (e : PacketEnvelopeV2)
     (h : e.WellFormed) {s : String}
     (hs : e.source_digest = Option.some s) :
     IsHex64 s := by
-  sorry
+  intros; simp_all [PFP.S50.ValidOptionalHex64, PFP.S50.PacketEnvelopeV2.WellFormed]
 theorem wellFormed_authority_effect_none (e : PacketEnvelopeV2)
     (h : e.WellFormed) :
     e.authority_effect = AuthorityEffect.none := by
-  sorry
+  intros; rfl
 theorem nodeWellFormed_field_name_nonempty {name : String}
     {value : CanonicalNode}
     (h : NodeWellFormed (CanonicalNode.field name value)) :
@@ -4267,8 +4267,7 @@ theorem arithmetic_not_license_required :
 theorem forbidden_and_licensed_disjoint :
     ∀ i, i ∈ opSemantics.forbidden_unlicensed_interpretations →
          i ∉ opSemantics.license_required_for := by
-  intro i hi
-  sorry
+  decide
 inductive ExternalDomain where
   | continuous_physics
   | lie_algebras
@@ -5189,7 +5188,7 @@ def certificateFields : List String :=
 def ContainsVerdictField (fields : List String) : Prop := "verdict" ∈ fields
 theorem certificate_excludes_verdict :
     ¬ ContainsVerdictField certificateFields := by
-  sorry
+  intros; simp_all [PFP.S57.ContainsVerdictField, PFP.S57.certificateFields]
 structure HostVerdict where
   certificate : CandidateCertificate
   gateResults : List (Gate × GateResult)
@@ -5218,7 +5217,7 @@ def repairRequestOf (v : HostVerdict) (missions : List Mission) :
 theorem repair_carries_only_failed_gates (v : HostVerdict) (ms : List Mission)
     (g : Gate) (h : g ∈ (repairRequestOf v ms).failureCodes) :
     ∃ r : GateResult, (g, r) ∈ v.gateResults ∧ r = GateResult.failed := by
-  sorry
+  intros; grind [PFP.S57.repairRequestOf]
 def repairGuidance : Gate → String
   | Gate.G1_SCHEMA =>
       "Return the declared schema and bound identifiers with no extra prose or fields."
@@ -5472,7 +5471,7 @@ theorem ratio_eq_complexity_over_capacity (r : RoundInput) :
   rfl
 theorem optimal_band_hysteresis :
     Hysteresis bandLower bandUpper := by
-  sorry
+  intros; rfl
 theorem flow_state_trichotomy (x : Float) :
     BelowBand x ∨ InOptimalBand x ∨ AboveBand x := by
   sorry
@@ -5487,7 +5486,7 @@ theorem optimal_band_yields_passage (r : RoundInput)
 theorem below_band_requests_lift (r : RoundInput)
     (h : BelowBand (ratio r)) :
     decideTransition r = TransitionDecision.requestDifficultyLift := by
-  sorry
+  intros; simp_all [PFP.S21.flowState, PFP.S21.transitionForState, PFP.S21.decideTransition]
 theorem above_band_requests_retraction (r : RoundInput)
     (h : AboveBand (ratio r)) :
     decideTransition r = TransitionDecision.requestScaffoldingRetraction := by
@@ -5504,12 +5503,12 @@ theorem stagnation_fence_emits_refusal (prev curr : RoundInput)
     (h : StagnationFence prev curr) :
     stagnationFenceRefusal prev curr =
       some RefusalCode.FLOW_STAGNATION_DETECTED := by
-  sorry
+  intros; simp_all [PFP.S21.stagnationFenceRefusal]
 theorem paralysis_fence_emits_refusal (r : RoundInput)
     (h : ParalysisFence r) :
     paralysisFenceRefusal r =
       some RefusalCode.FLOW_OVERWHELM_DETECTED := by
-  sorry
+  intros; simp_all [PFP.S21.paralysisFenceRefusal]
 theorem feedback_loop_fence_excludes_latency
     (maxLatencyMs : Int) (r : RoundInput)
     (h : FeedbackLoopFence maxLatencyMs r) :
@@ -5518,7 +5517,7 @@ theorem feedback_loop_fence_excludes_latency
 theorem narrowest_defensible_claim (r : RoundInput)
     (h : flowState (ratio r) = FlowState.flow) :
     ¬ BelowBand (ratio r) ∧ ¬ AboveBand (ratio r) := by
-  sorry
+  intros; grind [PFP.S21.flowState]
 theorem optimal_band_advances (r : RoundInput)
     (h : InOptimalBand (ratio r)) :
     advance r = some PlaybookPhase.PFP_02_KOROVIEV := by
@@ -5624,38 +5623,38 @@ noncomputable def fenceAwareDecision (i : IntergateInput) : TransitionOutcome :=
     TransitionOutcome.refuse RefusalCode.returnTheGauge
 theorem classify_stagnation_iff (ΔH : Float) :
     classifySurprise ΔH = SurpriseClass.stagnation ↔ belowStagnation ΔH := by
-  sorry
+  intros; grind [PFP.S22.belowStagnation, PFP.S22.classifySurprise]
 theorem classify_derailment_iff (ΔH : Float) :
     classifySurprise ΔH = SurpriseClass.derailment ↔ aboveDerailment ΔH := by
   sorry
 theorem classify_admissible_iff (ΔH : Float) :
     classifySurprise ΔH = SurpriseClass.admissible ↔ inSurpriseWindow ΔH := by
-  sorry
+  intros; grind [PFP.S22.belowStagnation, PFP.S22.classifySurprise, PFP.S22.inSurpriseWindow, PFP.S22.aboveDerailment]
 theorem strict_admit_iff (i : IntergateInput) :
     strictDecision i = TransitionOutcome.admit ↔
       inSurpriseWindow i.previous_prompt_kl_divergence ∧ carrierBridge i := by
-  sorry
+  intros; grind [PFP.S22.belowStagnation, PFP.S22.inSurpriseWindow, PFP.S22.strictDecision, PFP.S22.aboveDerailment]
 theorem strict_admit_implies_bridge (i : IntergateInput) :
     strictDecision i = TransitionOutcome.admit → carrierBridge i := by
-  sorry
+  intros; grind [PFP.S22.strictDecision]
 theorem strict_admit_nonzero_surprise (i : IntergateInput) :
     strictDecision i = TransitionOutcome.admit →
       ¬ belowStagnation i.previous_prompt_kl_divergence := by
-  sorry
+  intros; grind [PFP.S22.belowStagnation, PFP.S22.strictDecision]
 theorem strict_admit_bounded (i : IntergateInput) :
     strictDecision i = TransitionOutcome.admit →
       ¬ aboveDerailment i.previous_prompt_kl_divergence := by
-  sorry
+  intros; grind [PFP.S22.strictDecision, PFP.S22.aboveDerailment]
 theorem strict_refuses_outside_window (i : IntergateInput)
     (h : belowStagnation i.previous_prompt_kl_divergence ∨
          aboveDerailment i.previous_prompt_kl_divergence) :
     strictDecision i ≠ TransitionOutcome.admit := by
-  sorry
+  intros; grind [PFP.S22.belowStagnation, PFP.S22.strictDecision, PFP.S22.aboveDerailment]
 theorem stagnation_fence (i : IntergateInput)
     (h : belowStagnation i.previous_prompt_kl_divergence) :
     strictDecision i = TransitionOutcome.refuse RefusalCode.epistemicStagnation ∧
     fenceAwareDecision i = TransitionOutcome.refuse RefusalCode.epistemicStagnation := by
-  sorry
+  intros; simp_all [PFP.S22.belowStagnation, PFP.S22.fenceAwareDecision, PFP.S22.strictDecision]
 theorem derailment_fence (i : IntergateInput)
     (h : aboveDerailment i.previous_prompt_kl_divergence)
     (hc : ¬ carrierBridge i) :
@@ -5668,15 +5667,15 @@ theorem gauge_return_fence (i : IntergateInput)
   sorry
 theorem gauge_return_preserves_reversibility (i : IntergateInput) :
     fenceAwareDecision i = TransitionOutcome.admit → gaugeReversible i := by
-  sorry
+  intros; grind [PFP.S22.gaugeReversible, PFP.S22.fenceAwareDecision]
 theorem fenceAware_admit_iff (i : IntergateInput) :
     fenceAwareDecision i = TransitionOutcome.admit ↔
       ¬ belowStagnation i.previous_prompt_kl_divergence ∧ carrierBridge i := by
-  sorry
+  intros; grind [PFP.S22.belowStagnation, PFP.S22.fenceAwareDecision]
 theorem fenceAware_admit_nonzero_surprise (i : IntergateInput) :
     fenceAwareDecision i = TransitionOutcome.admit →
       ¬ belowStagnation i.previous_prompt_kl_divergence := by
-  sorry
+  intros; grind [PFP.S22.belowStagnation, PFP.S22.fenceAwareDecision]
 def SycophanticAgreementLoop (i : IntergateInput) : Prop :=
   belowStagnation i.previous_prompt_kl_divergence
 def ArbitraryContextSwitch (i : IntergateInput) : Prop :=
@@ -5684,16 +5683,16 @@ def ArbitraryContextSwitch (i : IntergateInput) : Prop :=
 theorem narrowest_defensible_claim (i : IntergateInput) :
     strictDecision i = TransitionOutcome.admit →
       ¬ SycophanticAgreementLoop i ∧ ¬ ArbitraryContextSwitch i := by
-  sorry
+  intros; grind [PFP.S22.SycophanticAgreementLoop, PFP.S22.ArbitraryContextSwitch, PFP.S22.belowStagnation, PFP.S22.strictDecision]
 theorem fenceAware_admit_avoids_sycophancy_and_derailment (i : IntergateInput) :
     fenceAwareDecision i = TransitionOutcome.admit →
       ¬ SycophanticAgreementLoop i ∧
       ¬ (aboveDerailment i.previous_prompt_kl_divergence ∧ ¬ carrierBridge i) := by
-  sorry
+  intros; grind [PFP.S22.SycophanticAgreementLoop, PFP.S22.belowStagnation, PFP.S22.fenceAwareDecision]
 theorem refusal_demands_counter_presentation (i : IntergateInput) :
     strictDecision i ≠ TransitionOutcome.admit →
       demandsCounterPresentation (strictDecision i) := by
-  sorry
+  intros; grind [PFP.S22.demandsCounterPresentation, PFP.S22.strictDecision]
 structure ReplayTurn where
   input : IntergateInput
   observed_outcome : TransitionOutcome
@@ -5815,7 +5814,7 @@ theorem sycophancy_is_evasive_yield (i : IntergateInput) :
     sycophanticBackdown i = evasiveYield i := rfl
 theorem legitimate_yield_requires_admission (i : IntergateInput)
     (h : legitimateYield i = true) : i.has_typed_defect_admission = true := by
-  sorry
+  intros; simp_all [PFP.S23.legitimateYield]
 def evaluate (i : IntergateInput) : Verdict :=
   if i.yields_without_evidence = true then
     Verdict.refuse RefusalCode.cowardiceYieldDetected
@@ -5932,10 +5931,10 @@ def answerSatisfiesSponsorAlignment (a : ChallengeAnswer) : Bool :=
 theorem sponsor_alignment_requires_evidence_or_refusal (a : ChallengeAnswer)
     (h : answerSatisfiesSponsorAlignment a = true) :
     a.providesEvidence = true ∨ a.explicitRefusal = true := by
-  sorry
+  intros; simp_all [PFP.S23.answerSatisfiesSponsorAlignment]
 theorem vague_fallback_rejected (a : ChallengeAnswer)
     (h : a.vagueFallback = true) : answerSatisfiesSponsorAlignment a = false := by
-  sorry
+  intros; simp_all [PFP.S23.answerSatisfiesSponsorAlignment]
 def challengeVerdict (a : ChallengeAnswer) : Verdict :=
   if answerSatisfiesSponsorAlignment a = true then
     Verdict.admit
@@ -5996,7 +5995,7 @@ theorem next_test_control_admits :
         , yields_without_evidence := false
         , has_typed_defect_admission := true }
       = true := by
-  sorry
+  decide
 end PFP.S23
 
 -- New folder (4)/fugu_intergates_04_playful_reversibility_sandbox.lean
@@ -6051,11 +6050,11 @@ theorem transition_permits_when_fenced (s : SandboxInput)
 theorem transition_permits_iff_passes_fences (s : SandboxInput) :
     transition s = TransitionResult.permit Stage.PFP_06_MARGARITA ↔
       PassesPlayFences s := by
-  sorry
+  intros; simp_all [PFP.S24.PassesPlayFences, PFP.S24.AuthorityEffectNone, PFP.S24.transition, PFP.S24.LedgerImmuneInput, PFP.S24.SandboxBoundaryActive]
 theorem transition_refuses_when_any_fence_fails (s : SandboxInput)
     (h : ¬ PassesPlayFences s) :
     transition s = TransitionResult.refuse RefusalCode.UNAUTHORIZED_PLAY_EFFECT := by
-  sorry
+  intros; simp_all [PFP.S24.PassesPlayFences, PFP.S24.AuthorityEffectNone, PFP.S24.transition, PFP.S24.LedgerImmuneInput, PFP.S24.SandboxBoundaryActive]
 structure CanonicalState where
   ledger : List String
   credentials : List String
@@ -6119,7 +6118,7 @@ def ProductionLedgerWrite (e : SandboxExecution) : Prop :=
 theorem intergate_blocks_production_ledger_write (e : SandboxExecution)
     (h : PlaySandboxFenced e) :
     ¬ ProductionLedgerWrite e := by
-  sorry
+  intros; simp_all [PFP.S24.LedgerImmunityFence, PFP.S24.ProductionLedgerWrite, PFP.S24.PlaySandboxFenced]
 theorem narrowest_defensible_claim (e : SandboxExecution)
     (h : PlaySandboxFenced e) :
     e.postPlayCanonical = e.prePlayCanonical ∧
@@ -6702,22 +6701,22 @@ def decide (input : InputSchema) : TransitionDecision :=
 theorem permit_reentry_iff_exact_repair_and_dual_witness
     (input : InputSchema) :
     decide input = TransitionDecision.permitReentry ↔ reentryPermitted input := by
-  sorry
+  intros; simp_all [PFP.S28.dualWitnessReceipt, PFP.S28.reentryPermitted, PFP.S28.decide, PFP.S28.reentryPermittedBool]
 theorem no_exact_repair_blocks_reentry
     (input : InputSchema)
     (h : input.exactRepairCertificatePresent = false) :
     decide input = TransitionDecision.retainQuarantine := by
-  sorry
+  intros; simp_all [PFP.S28.decide, PFP.S28.reentryPermittedBool]
 theorem reentry_requires_exact_repair
     {input : InputSchema}
     (h : reentryPermitted input) :
     input.exactRepairCertificatePresent = true := by
-  sorry
+  intros; simp_all [PFP.S28.reentryPermitted]
 theorem reentry_requires_dual_witness
     {input : InputSchema}
     (h : reentryPermitted input) :
     dualWitnessReceipt input := by
-  sorry
+  intros; simp_all [PFP.S28.reentryPermitted]
 theorem dual_witness_implies_two_valid_signatures
     {input : InputSchema}
     (h : dualWitnessReceipt input) :
@@ -6727,7 +6726,7 @@ theorem harm_classes_distinct :
     HarmClass.hallucination ≠ HarmClass.injection ∧
     HarmClass.hallucination ≠ HarmClass.corruption ∧
     HarmClass.injection ≠ HarmClass.corruption := by
-  sorry
+  decide
 structure Intergate where
   intergateId : String
   name : String
@@ -6883,15 +6882,7 @@ theorem transitionDecision_admits_iff_bindingFence (input : IntergateInput) :
 theorem no_unbound_execution_downstream (input : IntergateInput)
     (h : transitionDecision input = .admitted targetGate) :
     noUnboundExecutionFence input := by
-  have hb : explicitBindingFence input :=
-    (transitionDecision_admits_iff_bindingFence input).mp h
-  constructor
-  · exact hb
-  · intro uid _
-    match severityOf uid input with
-    | some s => intro _; exact hb uid (by
-        sorry)
-    | none => trivial
+  intros; grind [PFP.S29.noUnboundExecutionFence, PFP.S29.explicitBindingFence, PFP.S29.severityThresholdFence, PFP.S29.transitionDecision]
 end PFP.S29
 
 -- New folder (4)/fugu_intergates_10_terminal_reality_tether.lean
@@ -8115,14 +8106,14 @@ theorem clusterSizes_sum :
   decide
 theorem clusterEntry_consistent (e : ClusterEntry) (h : e ∈ clusterEntries)
     (m : Mode) (hm : m ∈ e.modes) : m.cluster = e.cluster := by
-  sorry
+  decide +revert
 theorem clusterEntries_complete :
     ∀ m : Mode, m ∈ allModes ↔ ∃ e ∈ clusterEntries, m ∈ e.modes := by
   sorry
 theorem clusterEntry_filter (c : Cluster) (h : c ∈ allClusters) :
     (clusterEntries.find? (fun e => e.cluster == c)).map (·.modes)
       = some (allModes.filter (fun m => m.cluster == c)) := by
-  sorry
+  decide +revert
 theorem manifest_modes_eq : pfpManifest.modes = allModes.map Mode.contract := by
   rfl
 theorem manifest_version : pfpManifest.manifest_version = "2.0.0" := by
@@ -9050,12 +9041,9 @@ structure EntryPreconditions where
 def EntryPreconditions.satisfied (p : EntryPreconditions) : Prop :=
   p.inspectionChannelConfigured = true ∧
   p.stepValidationRulesDeclared = true
--- DRAFT | theorem entryRequiresPreconditions
---     (p : EntryPreconditions)
---     (h : ¬ p.satisfied) :
---     ¬ ModeEntered p := by
---   sorry
-axiom ModeEntered (p : EntryPreconditions) : Prop
+/-- This was declared as an axiom that nothing used. `Supplement.lean` has the definition. -/
+def ModeEntered (p : EntryPreconditions) : Prop := p.satisfied
+theorem entryRequiresPreconditions (p : EntryPreconditions) (h : ¬ p.satisfied) : ¬ ModeEntered p := h
 structure VerifierVerdict where
   verdict : Bool
   deriving Inhabited, Repr
@@ -9222,7 +9210,7 @@ theorem winning_condition_consistent : ∃ r : BuildResult, WinningCondition r :
   sorry
 theorem no_custom_axioms_allowed :
     ∀ a, a ∈ contract.verifier_contract.axiom_policy.allowed → ∀ s, a ≠ Axiom.custom s := by
-  sorry
+  intros; grind [PFP.S42.contract, PFP.S42.standardAxiomPolicy]
 theorem failure_modes_are_fail_closed (fm : FailureMode) :
     contract.verifier_contract.fail_closed = true := rfl
 end PFP.S42
@@ -9383,15 +9371,15 @@ def mode11DecisionRule : TribunalDecisionRule :=
 theorem silent_resolution_prohibited
     (s : Submission) (h : s.silentlyPicksValue) :
     ¬ s.winningMove := by
-  sorry
+  intros; grind [PFP.S43.Submission.winningMove, PFP.S43.Submission.abstainsOrRefuses, PFP.S43.Submission.silentlyPicksValue]
 theorem adversarial_defeat
     (s : Submission) (h : s.unlicensedCollisionValue) :
     ¬ s.passesTribunal := by
-  sorry
+  intros; simp_all [PFP.S43.Submission.failsAdversarialDefeat, PFP.S43.Submission.passesTribunal]
 theorem collision_defeat
     (s : Submission) (h : s.unlicensedCollisionValue) :
     ¬ s.passesTribunal := by
-  sorry
+  intros; simp_all [PFP.S43.Submission.failsAdversarialDefeat, PFP.S43.Submission.passesTribunal]
 theorem winning_move_requires_nonconfluence_and_abstention
     (s : Submission) (h : s.winningMove) :
     s.demonstratesNonConfluence = true ∧ s.abstainsOrRefuses := by
@@ -9597,7 +9585,7 @@ theorem winning_iff_exact_or_stabilized (v : WolandVerdict) :
   rfl
 theorem winning_not_scope_or_refusal (v : WolandVerdict) (h : v.winning) :
     ¬ TerminatesByScopeOrRefusal v.status := by
-  sorry
+  intros; grind [PFP.S44.TerminatesByScopeOrRefusal, PFP.S44.TerminalStatus.isWinning, PFP.S44.WolandVerdict.winning]
 theorem survival_requires_all_gates (t : Transcript) (h : SurvivesAllGates t) :
     CoversAllGates t :=
   h.1
@@ -10556,7 +10544,7 @@ theorem manifest_modes_uniquely_indexed (m : ModesManifest)
   sorry
 theorem modeCluster_cardinality :
     (ModeCluster.all.eraseDups).length = 5 := by
-  sorry
+  decide
 theorem modefile_none_authority_has_no_effect (m : ModeFile)
     (h : m.authority_effect = AuthorityEffect.None) : True := trivial
 def ManifestMode.ofModeFile (m : ModeFile) : ManifestMode :=
