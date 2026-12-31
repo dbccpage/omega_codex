@@ -2,6 +2,22 @@
 
 **AuthorityEffect:** None.
 
+## 1.16 (2026-12-31)
+
+**Proved.** ANM-167 to ANM-171 answer target 043, from
+[DistanceToACommonAccount.lean](lean4/DistanceToACommonAccount.lean), a new root of the Mathlib package. The distance on
+cycles is exact for every consistent two-valued table, balanced or not. The cycles decide the distance on a graph exactly
+when it has no K₄ minor. The smallest counterexamples have four variables, and five when balanced. `#print axioms` on
+32 principal theorems gives at most `propext`, `Classical.choice` and `Quot.sound`. The formulas were first compared with a
+linear-program solver on random tables; that comparison is not part of the proof.
+
+**Not proved.** Balanced tables on all graphs without a K₅ minor, and a closed formula for cycles whose variables take
+three or more values. For the latter there are bounds and one exact family.
+
+**Not claimed.** Novelty. Cyclic systems and cut polytopes are well studied; the sources named in the rows were found in a search and not read in full.
+
+**Numbering.** 1.15 is the review in [PR 1936](https://github.com/dbccpage/omega_codex/pull/1936).
+
 ## 1.14 (2026-12-31)
 
 **Proved.** ANM-159 to ANM-166 answer target 039, from the full
