@@ -2,6 +2,17 @@
 
 **AuthorityEffect:** None.
 
+## 1.9 (2026-12-31)
+
+**PROVED.** [SettledDemands](lean4/SettledDemands.lean) and the
+[bridge to ANM-023](lean4/AnomalonV000.lean) support ANM-126 through ANM-128. Section 7 covers
+the two endpoints, transcript lower bound and changes of report. Section 3 separates the adaptive
+example from the OR lower bound. The [review](docs/ANSWER.md) gives the active pair cost by hand,
+the limits of transfer and the AlephIR replay decision. Apeiron gains the suffix example.
+
+**CHECKED.** Lean 4.35.0 core builds and the [axiom audit](lean4/AxiomAudit.lean) passed.
+The additions use at most `propext`, `Classical.choice` and `Quot.sound`.
+
 ## 1.8 (2026-12-30)
 
 **Audited.** Every ledger sentence was compared with the elaborated type of each declaration it cites.

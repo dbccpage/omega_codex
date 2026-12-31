@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.8 (2026-12-30), corrected against the Lean statements.
+**AuthorityEffect:** None. **Version:** 1.9 (2026-12-31).
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md)
 
 ## The question
@@ -47,7 +47,8 @@ Protected reachability has certificates and a cut law for added capabilities
 a least fixed point with a matching trap ([ANM-014](paper_claim_ledger.md#anm-014), [ANM-070](paper_claim_ledger.md#anm-070), [ANM-072](paper_claim_ledger.md#anm-072)). The terms must
 require every action to have an outcome ([ANM-071](paper_claim_ledger.md#anm-071)). A player who cannot see the
 state needs a plan over possible states ([ANM-015](paper_claim_ledger.md#anm-015), [ANM-044](paper_claim_ledger.md#anm-044)). Asking adaptively can
-save exponentially many tests ([ANM-076](paper_claim_ledger.md#anm-076), [ANM-032](paper_claim_ledger.md#anm-032)).
+save exponentially many tests on one family ([ANM-076](paper_claim_ledger.md#anm-076)). Exact OR still needs
+every bit on the all-zero input ([ANM-032](paper_claim_ledger.md#anm-032)).
 
 ## 4. New operations
 
@@ -83,27 +84,38 @@ Monotone learning over finitely many facts stops ([ANM-023](paper_claim_ledger.m
 one case does not license the next ([ANM-025](paper_claim_ledger.md#anm-025)), and withdrawing a premise must
 remove circular support ([ANM-026](paper_claim_ledger.md#anm-026)). Detectors, gates and votes need stated
 joint behaviour ([ANM-030](paper_claim_ledger.md#anm-030), [ANM-045](paper_claim_ledger.md#anm-045), [ANM-102](paper_claim_ledger.md#anm-102), [ANM-103](paper_claim_ledger.md#anm-103), [ANM-104](paper_claim_ledger.md#anm-104)). Averages and finite samples
-do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)). No rule that only counts votes is right in every case; a sound
-certificate settles it ([ANM-103](paper_claim_ledger.md#anm-103)).
+do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)). Votes alone cannot recover an independent truth bit. A sound
+refutation remains valid despite contrary votes ([ANM-103](paper_claim_ledger.md#anm-103)).
 
 **What "remove the obstruction, otherwise acquire structure" rests on.** Each step has its own
 result, and none stands in for the next.
 
 | Step | What is proved | What it does not give |
 |---|---|---|
-| Detect a failure | Two cases with one report and no common answer ([ANM-049](paper_claim_ledger.md#anm-049)) | Which capability is missing |
+| Detect a failure | A realized report whose cases have no common answer ([ANM-049](paper_claim_ledger.md#anm-049)) | Which capability is missing |
 | Certify it | A minimal obstruction, a trap or a balance certificate ([ANM-005](paper_claim_ledger.md#anm-005), [ANM-014](paper_claim_ledger.md#anm-014), [ANM-057](paper_claim_ledger.md#anm-057)) | A certificate in a language fixed in advance |
 | Remove it | Hitting every minimal obstruction is enough for a goal that survives additions ([ANM-005](paper_claim_ledger.md#anm-005)) | Protected states kept, or an order in which steps run ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-067](paper_claim_ledger.md#anm-067)) |
 | Acquire | A target becomes reachable exactly when every excluding invariant is broken ([ANM-016](paper_claim_ledger.md#anm-016)) | A least addition ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)) |
 | Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
-| Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)) | Any bound once repair changes the menu, the states or the demand |
+| Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)) | A bound for arbitrary changes of cases or of the query interface |
+
+**What a paid discovery buys later.** Fix an unknown report on n ≥ 1 cases. Each question asks whether a
+total demand can be decoded on its realized reports. Keep the join of honest failure witnesses and the meet
+of confirmed demand kernels. Their rank gap bounds the remaining calls, at most n − 1 from scratch.
+If a repair changes the report on the same cases, justify the new bounds and charge any increase in the
+gap ([ANM-126](paper_claim_ledger.md#anm-126)). With verdicts alone, certifying every proper Boolean cut
+as obstructed on a constant report takes 2^(n−1) − 1 calls. With witnesses, repeatedly asking for the lower
+endpoint needs at most one confirmation ([ANM-127](paper_claim_ledger.md#anm-127)). The call ceiling can
+fall while a particular stream costs more. Pairwise questions have a different bound
+([ANM-128](paper_claim_ledger.md#anm-128)). The [review](docs/ANSWER.md) compares the costs of asking,
+testing the stored bounds and evaluating the report directly.
 
 **Hitting the obstructions of an unprotected goal does not give a protected repair.** This implication is
 refuted. In a system with three states, a capability set hits every obstruction of the unprotected goal and
 reaches the target only through the forbidden state, and no other set does better ([ANM-066](paper_claim_ledger.md#anm-066)).
 The implication holds when each obstruction is stated for the protected goal, which also survives additions.
 What stays open is a condition on obstructions and forbidden sets under which one set can hit the first and
-avoid the second ([target 031](docs/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
+avoid the second ([target 031](docs/prompts/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
 
 ## 8. Carrying a correction
 
@@ -164,8 +176,8 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 123 |
-| Backed by Lean core code | 103 |
+| Claims | 126 |
+| Backed by Lean core code | 106 |
 | Backed by Lean with Mathlib v4.35.0 | 16 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
@@ -177,7 +189,7 @@ sentence with the types it cites and corrected 23 of them or their terms. Six fi
 
 ## Open work
 
-- [Fifteen further problems](docs/campaign_029_043.md) that the audit found unanswered, written as independent prompts.
+- [Fifteen further problems](docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts.
 - Recover or retire the six fragments listed in [lean4](lean4/README.md#not-built).
 - Bridge theorems for the four pairs of files that repeat each other (see the [audit](docs/audit_001.md#duplicates)).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.

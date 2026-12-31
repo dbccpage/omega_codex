@@ -180,6 +180,29 @@ theorem product_iff :
     intro w
     exact (right x x' ex y w).trans (left x' y y' ey w)
 
+/-- The letters a and b are false and true respectively. -/
+def endsAB (xs : List Bool) := xs.reverse.take 2 == [true, false]
+
+/-- The empty word and b agree after every continuation. Prefixing a separates them,
+so the left stability required by `product_iff` fails. -/
+theorem suffixAB :
+    BehavioralEq append endsAB [] [true] ∧
+    ¬ BehavioralEq append endsAB [false] [false, true] := by
+  constructor
+  · intro w
+    rw [append_run, append_run]
+    simp only [endsAB, List.reverse_append, List.nil_append]
+    cases w.reverse with
+    | nil => rfl
+    | cons x xs =>
+      cases xs with
+      | nil => cases x <;> rfl
+      | cons => rfl
+  · intro h
+    have e := h []
+    rw [append_run, append_run] at e
+    cases e
+
 end Words
 
 namespace Pulse
@@ -420,6 +443,7 @@ end Apeiron
 #print axioms Apeiron.Agree.bilingual_vacuous
 #print axioms Apeiron.Words.append_run
 #print axioms Apeiron.Words.product_iff
+#print axioms Apeiron.Words.suffixAB
 #print axioms Apeiron.Pulse.three
 #print axioms Apeiron.Pulse.forced
 #print axioms Apeiron.Pulse.attained
