@@ -4,11 +4,12 @@ title: "CODA Level 03: Finite Obstruction Calculus (FOC)"
 kind: mathematical-reference
 level: 3
 status: active
-maturity: production
+maturity: research
 claim_status: verified
 authority_effect: "None"
 source_paths:
-  - atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper.md
+  - atlas/ANA-100-CODA/paper.md
+  - atlas/ANA-100-CODA/paper_claim_ledger.md
 ---
 
 # CODA Level 03: Finite Obstruction Calculus (FOC)
@@ -24,13 +25,15 @@ source_paths:
 
 ![Level 03: Finite Obstruction Calculus (FOC)](../../ANA-100-CODA/images/coda_03_foc_cochain_trichotomy.svg)
 
-FOC is the first algebraic extension in CODA: it adds finite-dimensional vector spaces and linear maps forming a cochain complex, enabling quantitative measurement of repair residuals.
+The diagram is a schematic. It is not evidence for any claim on this page.
+
+FOC is an algebraic extension in CODA: it adds finite-dimensional real vector spaces and linear maps forming a cochain complex, so that what remains after a repair has a size.
 
 ---
 
 ## 2. Mathematical Presentation
 
-1. **Cochain Complex:**
+1. **Cochain Complex** (real, finitely many coordinates):
    $$C^0 \xrightarrow{d_0} C^1 \xrightarrow{d_1} C^2, \quad U^2 \xrightarrow{a_2} C^2, \quad d_1 d_0 = 0$$
    With strictly positive weights $w_i$ defining $\|v\|_{1,w} = \sum_i w_i |v_i|$.
 
@@ -40,30 +43,33 @@ FOC is the first algebraic extension in CODA: it adds finite-dimensional vector 
 3. **CODA-05 (Trichotomy Theorem):**
    Exactly one of three grades holds:
 
-   | Grade | Condition | Meaning |
+   | Grade | Condition | Meaning within this packet |
    |---|---|---|
    | `ExactRepair` | $\Phi_1 = 0$ | A declared stage-one repair removes the vector. |
-   | `CoherentResidual` | $\Phi_1 > 0, \Gamma_2 = 0$ | First class remains; next defect is stage-two repairable. |
+   | `CoherentResidual` | $\Phi_1 > 0, \Gamma_2 = 0$ | The first class remains; the next defect is stage-two repairable. |
    | `NonclosedDefect` | $\Phi_1 > 0, \Gamma_2 > 0$ | Both quotients detect a remaining class. |
 
-   - **Proof requires:** Finite dimension, strictly positive weights, closed affine repair sets.
-   - **Evidential Grade:** Prose proof; companion code implements explicit packet.
+   The fourth sign pattern, $\Phi_1 = 0$ with $\Gamma_2 > 0$, cannot occur: $\Phi_1 = 0$ and positive weights give $x = -d_0 f$ for some $f$, so $d_1 x = -d_1 d_0 f = 0$.
+
+   - **Terms:** finitely many coordinates, strictly positive weights, linear repair subspaces (which are closed), $d_1 d_0 = 0$.
+   - **Status:** Lean theorem [`trichotomy`](../lean4/LevelClaimsMathlib.lean#L126); attainment [`qval_attained`](../lean4/LevelClaimsMathlib.lean#L75); zero exactly on the repair subspace [`qval_eq_zero_iff`](../lean4/LevelClaimsMathlib.lean#L85); dependence on the class only [`values_class_invariant`](../lean4/LevelClaimsMathlib.lean#L145). Lean files linked on this page are checked with Lean 4.35.0, one file at a time.
+   - **Not proved:** that a minimum for rational data is attained at a rational point, and any algorithm that computes the minima. The companion code implements one explicit packet.
 
 ---
 
 ## 3. Connection to Genesis & S(n)
 
-- MSS-N Level 2 (Directed Graphs & Cochains): the same cochain complex $C^0 \xrightarrow{d_0} C^1 \xrightarrow{d_1} C^2$ with boundary condition $d_1 \circ d_0 = 0$.
-- MSS-N Level 18 (Discrete Hodge Decomposition): orthogonal decomposition $C^1 = \operatorname{im}(d_0) \oplus \mathcal{H}^1 \oplus \operatorname{im}(d_1^*)$ over $\mathbb{Q}$.
-- The Symbol Game's $\Phi_1$ and $\Gamma_2$ metrics originate from this FOC formulation.
+An analogy only; nothing here is derived from CODA-05.
+
+- The [S(n) level table](../../../omega_engine_operads/skills/governance-pfp/references/sn_mssn_level_decomposition_and_epochs.md) lists a "Discrete Hodge Decomposition" at its Level 18, over $\mathbb{Q}$. That is an inner-product ($\ell^2$) statement, not the $\ell^1$ quotient values above.
 
 ---
 
 ## 4. What This Level Supports
 
-- Quantitative three-way diagnostic over finite-dimensional rational vector spaces.
-- Attained minima on closed affine repair sets.
-- Disjoint, exhaustive classification of repair outcomes.
+- A three-way diagnostic over finite-dimensional real vector spaces.
+- Attained minima over the affine repair sets $x + \operatorname{im} d_0$ and $d_1 x + \operatorname{im} a_2$.
+- Grades that exclude one another and cover every case.
 
 ## 5. What This Level Does Not Support
 
@@ -73,7 +79,7 @@ FOC is the first algebraic extension in CODA: it adds finite-dimensional vector 
 
 ## 6. Narrowest Defensible Claim
 
-Under finite dimension, positive weights, and closed affine repairs, the three FOC grades are disjoint and exhaustive, with minima attained.
+For finitely many real coordinates, strictly positive weights, linear repair subspaces and $d_1 d_0 = 0$, the three FOC grades are disjoint and exhaustive, with minima attained.
 
 ## 7. Next Test Needed
 

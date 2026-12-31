@@ -1,3 +1,7 @@
+/-
+FRAGMENT. This file does not compile: the definitions it depends on are lost.
+Nothing cites it, and no statement in it counts as proved.
+-/
 Rel) (hX : LeftTotal T.caseRel) (hY : RightTotal T.ansRel)
     (h : CaseSerial S₂) : CaseSerial S₁ :=
   case_preserve_serial (T := T.converse)

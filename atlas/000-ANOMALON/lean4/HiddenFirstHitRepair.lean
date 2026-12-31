@@ -1,3 +1,7 @@
+/-
+FRAGMENT. This file does not compile: the definitions it depends on are lost.
+Nothing cites it, and no statement in it counts as proved.
+-/
     · refine Or.inl ?_
       ext s; fin_cases s <;> simp [unhitInitBelief, trapObsSys]
   · let blindSys := refineObsSys trapObsSys (fun _ => ())
