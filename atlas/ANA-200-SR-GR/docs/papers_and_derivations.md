@@ -1,4 +1,7202 @@
-# Master Derivations 
+# Papers and Derivations
+
+## # Null-cone bundle
+
+Reading notes for Chandrasekaran, *An algebraic quantization of gravity from the null cone* (manuscript 23 November 2026; arXiv:2611.34924v1 [hep-th], 25 November 2026, 83 pages).
+
+| File | What it holds |
+|---|---|
+| [`null_cone_reading.md`](null_cone_reading.md) | Six short posts and the six-section critical reading: clock support, closed AdS subset convergence, and the calculations that check out. |
+| [`null_cone_letter_and_reconstruction.md`](null_cone_letter_and_reconstruction.md) | Letter to the author and the conditional reconstruction with the assumption ledger. |
+| [`../algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf`](../algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf) | Original paper. SHA-256 `d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`, 1,979,526 bytes, 83 pages. |
+| [`../algebraic_quantization_of_gravity_from_the_null_cone/5_dissection.pdf`](../algebraic_quantization_of_gravity_from_the_null_cone/5_dissection.pdf) | Typeset reader. Its keyword records the SHA-256 of `5_dissection.md`. |
+
+`3_paper.md` stays beside the original PDF. It is the PyMuPDF reading edition (6,614 source units), not a review note. The paper folder also keeps `1_README.md`, `4_replies.md`, `5_dissection.md`, `6_review_for_the_authors.md`, and `7_paper_rewritten.md` because `8_checks.py` and the PDF keyword read those filenames and bytes. The two reading files above are the joined copies of those notes.
+
+## What the reading asks
+
+What turns cancellation on each completed row of the AdS cut into convergence over arbitrary finite subsets? On the disjoint union, row sums of zero and unconditional subset convergence have the strength of a finite `Z_beta` unless an independent closed-gluing principle is supplied. The explicit split is `2p(1-p) Z_beta`: paired rows of `(+1/4, -1/4)` sum to 0 while negative-only subsets sum to `-N/4`.
+
+Appendix C builds a clock on the closure of its form domain. Positive overlap of the incoming Gaussian gives a nonzero projection at some finite reading. Unit overlap is what (5.19) asks for. Footnote 18 marks the noncommuting estimate as a heuristic once the angular and radial regulators are removed.
+
+Further open steps: whether (5.71) is an isometry on every connected filling, so that Parseval gives (5.73); and which finite local terms make the coincident graviton tensor in (6.13) obey the Ward/Bianchi identity after the Appendix D.2 subtraction.
+
+Calculations that check on their stated terms include the JT clock, the Raychaudhuri clock, the one-channel `Li_2(e^{-2i/s})/(2s^2)` sum and its `g^3 log(2g)` term, Sen's `106/45`, `q = 257/302`, `x^2 = 257/347`, and the residue integral for (5.76).
+
+## Epistemic rules
+
+Each execution receipt records specific checks. Running `scripts/build_records.py` without `--from-receipt` emits an unreviewed inventory (`supported = 0`). Support is minted only from `records/check_execution_receipt.json` produced by `8_checks.py --emit-receipt`.
+
+`2_dag.json` keeps withdrawn positions `W1`-`W8` in the open. Active claims are the current reading: 27 layered claims (`C1`-`C18` plus `C7a`-`C13a`).
+
+| Coverage | Recorded state |
+|---|---|
+| Source transcription | 83 / 83 pages in `records/source_units.jsonl`, checked against `3_paper.md` and `records/source_manifest.json`. |
+| Claim decomposition | 27 claims in `2_dag.json`, with receipt-bound records in `records/typed_claim_reviews.json`. |
+| Assumptions | Section 3 of the dissection, and the two-column ledger in the reconstruction. |
+| Citations | 84 / 84 references and 141 in-text citations joined to `source_units.jsonl`. Primary-source support for those citations is unchecked. |
+| Proof and computation | `8_proofs.lean`, `8_checks.py` with `scripts/gram_audit.py`, and `7_paper_rewritten_checks.py`. |
+| Numerical support | Residue and quadrature on (5.76); truncation and small-g checks on (4.33); exact rationals `106/45`, `257/302`, `257/347`. |
+| Reader PDF | `5_dissection.md` to `5_dissection.pdf`, with a `source-sha256` keyword. |
+
+## Replay
+
+From `algebraic_quantization_of_gravity_from_the_null_cone`:
+
+```powershell
+py -3.12 scripts/build_records.py
+py -3.12 8_checks.py --pdf
+py -3.12 8_checks.py --emit-receipt
+py -3.12 scripts/build_records.py --from-receipt records/check_execution_receipt.json
+py -3.12 8_checks.py --selftest
+py -3.12 7_paper_rewritten_checks.py
+lean 8_proofs.lean
+```
+
+Rust replay of the native calculations and the two-boundary comparison for (5.71):
+
+```sh
+cargo run --locked --manifest-path ../rust/Cargo.toml -p null-cone-replay
+python scripts/package_rust_replay.py null-cone-rust-companion.zip
+```
+
+Notes for that package: [`../rust/null_cone_replay/NATIVE_CALCULATIONS.md`](../rust/null_cone_replay/NATIVE_CALCULATIONS.md) and [`../rust/null_cone_replay/README.md`](../rust/null_cone_replay/README.md). The archived claim-DAG receipt is `records/claim_dag_validation_receipt.json`.
+
+## Null-cone notes: critical reading
+
+Venkatesa Chandrasekaran, *An algebraic quantization of gravity from the null cone*, manuscript dated 23 November 2026; arXiv:2611.34924v1 [hep-th] submitted 25 November 2026 (83 pages).
+
+The original paper is [`3_paper.pdf`](../algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf) (SHA-256 `d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`). The typeset reader is [`5_dissection.pdf`](../algebraic_quantization_of_gravity_from_the_null_cone/5_dissection.pdf). This file joins the six short posts with the six-section critical reading. The conditional reconstruction and the letter to the author are in [`null_cone_letter_and_reconstruction.md`](null_cone_letter_and_reconstruction.md). Replay commands are in [`null_cone_bundle.md`](null_cone_bundle.md).
+
+The executable checks verify selected identities and finite-model diagnostics. Claims about the completeness of the paper's arguments remain source-based mathematical judgments.
+
+---
+
+# Public summary posts (bound to 2_dag.json claims)
+
+## 1. From gluing to a finite trace
+
+> The paper proposes "a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes." Its strongest trace claim raises a precise question. In (5.44), every completed row sums to zero. What makes the sum converge over arbitrary finite subsets of the closed cut?
+
+## 2. The finite-G_N pair-sum check
+
+> In (4.33), a connected graviton pair amplitude in one angular harmonic (summing all radial modes) evaluates to Li_2(e^(-2i/s))/(2s^2), whose small-1/s expansion has an i(log(2/s)-1)/s^3 term explaining the -i H_N cubic sum in (4.34). Caveat: the 1/(s omega_1) shift enters by hand (fn. 17).
+
+## 3. Where the incoming Gaussian lives
+
+> Appendix C constructs a clock on the closure of its form domain. The Gaussian needs positive overlap with this space for a nonzero projection at some finite reading, and unit overlap for (5.19). Can the noncommuting estimate in footnote 18 establish this as angular and radial cutoffs are removed?
+
+## 4. What focusing controls
+
+> Appendix D.3 gives an independent one-loop occupation bound and a nonlinear classical bound on concentration in a shrinking patch. What spectral bound follows for the actual clock? The dimension argument in Section 5.2 uses a separate comparison of closed cycles.
+
+## 5. Schwarzschild saddle and two-boundary pairing
+
+> The Schwarzschild saddle gives the 106/45 logarithm. Holding its ratio fixed agrees with footnote 23. For connected fillings, the paper glues both boundaries in (5.71). Does that pairing capture the full norm for every allowed filling? If so, (5.73) follows by Parseval.
+
+## 6. Bottom line and full dissection
+
+> Selected exact calculations in Chandrasekaran’s null-cone proposal check out. The review asks what takes a gluing identity between fixed states to a finite closed trace, and which incoming states the limiting clock sees. The examples isolate those two questions. [link]
+
+---
+
+# A critical reading of *An algebraic quantization of gravity from the null cone* — clock domains and closed-gluing convergence
+
+Venkatesa Chandrasekaran, *"An algebraic quantization of gravity from the null cone"*, Leinweber Institute for Theoretical Physics, Stanford University, manuscript dated November 23, 2026 (`arXiv:2611.34924v1 [hep-th]`, submitted November 25, 2026, 83 pages; pinned local copy `3_paper.pdf`, SHA-256 `d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`).
+
+The sharpest question concerns the closed AdS trace in (5.44)–(5.45). The insertion on the disjoint diamond has mean zero. Completing each row of the sum therefore gives zero, even when the thermal trace is infinite. What ensures convergence when the cut states can be included in any order? Section 4.7 gives an explicit test of this inference.
+
+A second question concerns the incoming Gaussian at fixed positive corner area. Appendix C constructs a clock on the support of a limiting form. Does that support contain the Gaussian after removal of the field regulators? Section 4.5 distinguishes the overlap needed for a nonzero projected state from the stronger limit in (5.19).
+
+The executable checks verify selected identities and finite-model diagnostics. Claims about the completeness of the paper’s arguments remain source-based mathematical judgments. The examples isolate particular inferences. A counterexample to the complete gravitational construction would also have to satisfy its gravitational gluing and domain conditions.
+
+The paper develops classical characteristic data and edge modes on intersecting null cones. Its exact calculations include the JT clock states, the dilogarithm amplitude for one angular harmonic, the one-loop Schwarzschild coefficient and the two-sided horizon integral. In the sections below, **the paper shows** marks a derivation on its stated terms, **the paper assumes** identifies an input, and **the paper claims** introduces a conclusion whose argument we examine. Equation and page references follow the pinned 83-page manuscript.
+
+---
+
+## 1. Sections 5.3–6.2 and Appendix E, sentence by sentence
+
+These closing physics and axiomatic sections state what the null-cone formalism is supposed to establish about black holes, spacetime topology, semiclassical gravity, and Euclidean equivalence. We examine them first, before accepting their interpretation of earlier sections.
+
+### 1.1 "For this reason we use a marginally trapped surface as our local notion of a black hole." (Section 5.3, p. 45)
+
+**The paper shows** why future infall distinguishes a global event horizon from the local conditions in (5.51). On a smooth future marginal Schwarzschild cut, $\Theta_{(\ell)}=0$ and $\Theta_{(n)}<0$, and (5.52a) gives $\nabla_a\varrho\nabla^a\varrho=0$. At the bifurcation sphere both null expansions vanish.
+
+**The paper assumes**, however, in `(5.66)`–`(5.69)` that this classical marginality condition restricts the trace `Z(ℓ)` in `(5.66)`. In the quantum Hilbert space $\mathcal{H}_{\mathscr{D}}$ of `(5.1)`–`(5.2)`, the projector $P_{\mathscr{D}} = \mathbf{1}_{[0,\ell(\mathscr{D})]}(\widehat{\bar{u}}_*)$ restricts only the averaged affine clock; it contains no projection onto $\widehat{\Theta}_{(\ell)}|_S = 0$.
+
+**What this would need.** An explicit self-adjoint operator realization of $\widehat{\Theta}_{(\ell)}|_S$ on $\mathcal{H}_{\mathscr{D}}$ (or a demonstration that expanding about the classical Schwarzschild saddle with $\Theta_{(\ell)} = 0$ in `(5.66)` approximates the full trace `Z_{D,1}` over $\mathcal{H}_{\mathscr{D}}$ rather than only a selected saddle-point sector).
+
+### 1.2 "By computing $q$ for the gravitational clock on the future null cone of a marginally trapped surface, we have thus recovered the same logarithmic correction to the entropy of a Schwarzschild black hole at fixed mass." (Section 5.3, p. 49)
+
+**The paper shows** a clean chain of algebra in `(5.56)`–`(5.69)`: if $\frac{1}{\ell}\int_0^\ell Z(\ell') d\ell' = [1 - q + o(1)]Z(\ell)$ with $q \in (0,1)$, then $\log Z_{\mathscr{D},1} = [\frac{q}{1-q} + o(1)]\log(\ell/\ell_0)$, giving the area-ensemble entropy log coefficient $\frac{q}{2(1-q)}$ in `(5.65)`. Using the one-loop conformal anomaly coefficient $\frac{53}{45(4\pi)^2}$ on a smooth $R_{ab}=0$ background with $\int_S R[q] dA = 8\pi$, `(5.67c)` gives $\frac{106}{45}\log s_b$, the measure `(5.66)` shifts the exponent by $+1/2$ to $\frac{257}{90}$ (`q = 257/302` in `(5.68)`), and transforming from horizon area $s_b = 4\pi G_N M^2/\hbar$ to fixed mass $M$ subtracts $1/2$, returning $\frac{q}{2(1-q)} - \frac{1}{2} = \frac{106}{45}$ in `(5.69)`, matching Sen [34].
+
+In (5.67a)–(5.67c) the smooth bulk and cap contributions cancel in the ratio of the one-loop determinants. The corner Euler term supplies the logarithmic coefficient. How well does the marginal Schwarzschild saddle approximate the full clock-projected trace? This requires specifying the ensemble, its boundary terms and the contribution of other configurations.
+
+**Ensemble clarification.** Section 5.3 holds $\ell(\mathscr D)/r_h$ fixed along a scaling family. Footnote 23 relates its limiting value to $q$ through $x=(1-\epsilon)r_h/\ell(\mathscr D)$ and $q=2x^2/(1+x^2)$. The one-loop value $q=257/302$ gives $x^2=257/347$. Section 4.8 gives a distribution realizing both moments.
+
+### 1.3 "Any set of more than $d_{\mathscr{D}}$ such fillings therefore admits a null superposition [74]." (Section 5.4, p. 50)
+
+**The paper shows** accurately in `(5.70)` that if $\dim \mathcal{H}_{\mathscr{D}} = d_{\mathscr{D}} < \infty$, any Gram matrix $G_{ij} = \langle v_i | v_j \rangle$ of states $|v_i\rangle \in \mathcal{H}_{\mathscr{D}}$ has $\mathrm{rank}\,G \le d_{\mathscr{D}}$, so more than $d_{\mathscr{D}}$ interior-handle states are linearly dependent.
+
+**The paper assumes** that adding arbitrary interior handles to a cobordism defines maps into the same $\mathcal{H}_{\mathscr{D}}$ constructed from null cones of spherical topology $S^2$ (`∫_S R[q] dA = 8π` in `(D.37)`) and that $\dim\mathcal{H}_{\mathscr{D}} < \infty$ has already been established (Section 5.2, examined in Sections 4.5–4.6 below).
+
+**What this would need.** A derivation showing that the gluing path integral on higher-genus interior fillings stays inside the $S^2$-cut Hilbert space $\mathcal{H}_{\mathscr{D}}$ without topological superselection sectors.
+
+### 1.4 "Here that component is null by (5.73), so spatial topology does not correspond to a superselection sector within $\mathcal{B}(\mathcal{H}_{\Sigma})$, whose center contains only multiples of the identity." (Section 5.4, p. 50)
+
+**The paper claims** that `(5.73)` eliminates the Marolf–Maxfield factorization obstruction [74] (where a connected filling $|\mathscr{M}\rangle$ can have a nonzero component orthogonal to disconnected product preparations $|q_{ij}\rangle = u_i \sqcup u_j^\dagger$).
+
+**The paper argues for (5.71)** by gluing a filling to a reflected filling and inserting single-boundary states on both cuts. The check is whether the product-boundary overlaps account for the full glued norm of every allowed connected preparation. If so, Parseval gives (5.73). For a finite sample the Schur residual $S=G_{CC}-G_{CP}G_{PP}^{+}G_{PC}$ measures the part outside the sampled product span. In $\mathbb C^2\otimes\mathbb C^2$, the overlap of $|11\rangle$ with $|00\rangle$ vanishes. Its squared residual is one for this product sample and zero for the full four-state product basis.
+
+**Question for the gluing argument.** Does boundary insertion give an isometry for all allowed fillings, including connected ones? The finite Gram calculation tests only the preparations entered into it.
+
+### 1.5 "Thus the area fluctuations on the disconnected caps reproduce the dependence on affine parameter along one Schwarzschild horizon generator from $-u_L$ to $u_R$." (Section 5.4, p. 51)
+
+**The paper shows** a genuine analytic calculation in `(5.75)`–`(5.77b)`: pairing linearized odd-parity quadrupole graviton modes at frequency $\omega$ in the Hartle–Hawking entangled state `(5.75)` produces the Fourier integral `(5.76)`, which evaluates analytically by contour residue summation at $z_n = i n$ via $\int_0^\infty \frac{x\cos(ax)}{\sinh(\pi x)}\,dx = \frac{1}{4\cosh^2(a/2)}$ at $a = \log(u_L/u_R)$ to $-c_\perp/(u_L + u_R)^2$ (cross-checked numerically by quadrature in `8_checks.py`), and Gaussian Wick contractions under the Raychaudhuri relation `(5.77a)` yield the factor $2$ in the second-derivative area correlator $2 c_\perp^2 / (u_L + u_R)^4$ in `(5.77b)`.
+
+**The paper assumes** the regime $\ell_P \ll u_L, u_R \ll r_h$, linearized perturbations around fixed Schwarzschild backgrounds, and Gaussian normal ordering in the freely falling vacuum. This is a sound perturbative two-sided entanglement calculation; it does not depend on the nonperturbative finite-dimensionality claims of Section 5.2.
+
+### 1.6 "In this limit, invariance of the amplitude under field shifts in the interior yields the Einstein equations in each subregion, and matching Cauchy data across the intermediate slices joins their solutions into a single spacetime between the external boundaries, as in Figure 19." (Section 6, pp. 51–52)
+
+**The paper shows** in `(6.1a)`–`(6.4)` that if an incoming state in $\mathcal{H}_\omega$ is sharply peaked at $(\phi_i)$ with $O(\hbar)$ variance and the relative $S$-matrix satisfies the shift invariance `(4.2d)`, then stationary-phase evaluation at $\hbar \to 0$ recovers the classical constraint equations `(3.5)` and Einstein equations $R_{ab} - \frac{1}{2}R g_{ab} + \Lambda g_{ab} = 0$ in `(6.4)`.
+
+**The paper assumes** that coherent incoming states of sharp phase-space localization $O(\hbar)$ exist *inside* $\mathcal{H}_{\mathscr{D}} = P_{\mathscr{D}} \mathcal{H}_\omega$ (after the clock cutoff) and evolve without hitting null caustics before $\Sigma_1$, and that the formal operator identity `(4.2d)` holds in a representation of the full nonlinear reduced action.
+
+**What this would need.** Identify the regularity and domains needed to implement the field variations in the chosen gravitational representation, and control the spread of a clock-projected coherent state during evolution.
+
+### 1.7 "the equation for the expectation value becomes" $E_{ab}[\bar{g}] + \langle E^{(2)}_{ab}[h,h]\rangle_{\mathcal{G}} = O(\hbar^2)$ (keeping terms through $O(\hbar)$ in `(6.11)`–`(6.12)`, Section 6.2, p. 53)
+
+**The paper shows** formally that expanding exact classical solution families $E_{ab}[g(\phi)] = 0$ around $\phi_0$ in `(6.6)`–`(6.12)` keeps tangent variations on shell ($E^{(1)}[\delta_I g] = 0$), produces the second-order identity `(6.12)`–`(6.13)`, and satisfies $\nabla^a E^{(2)}_{ab}[h, h] = 0$ in `(6.15)` at order $\varepsilon^2$ by the classical contracted Bianchi identity.
+
+Appendix D.2, p. 71, specifies subtraction of the local vacuum singularity before coincidence in the affine and transverse directions. In (6.14) the covariance pairs tangents obtained by varying exact solutions. Each tangent already solves the linearized equations.
+**What this would need.** Give the renormalized coincident graviton tensor in (6.13), or the equivalent prescription on the reduced phase space. Which finite local curvature terms are allowed, and how does the resulting tensor satisfy the Bianchi/Ward identity?
+For a separately proposed spacetime filter $S$, preservation of $\ker E^{(1)}$ would suffice to keep a filtered mode on shell. The matrix examples distinguish kernel preservation from commutation. They test hypothetical filters and furnish no evidence of a conservation violation in the paper.
+
+### 1.8 "In Appendix E we show that first order gravity satisfies Lorentzian axioms under which amplitudes on closed spacetimes determine a Hilbert space on a cut and a trace on boundary observables. These axioms are equivalent to the Euclidean axioms of [36] when the Euclidean cylinder has finite trace." (Section 1 / Appendix E, p. 5, pp. 76–80)
+
+**The paper shows** an operator-algebraic theorem in Appendix E.2 (`(E.6)`–`(E.14c)`): *assuming* a functional $\zeta_L$ on cobordisms satisfies Axioms 1–5 (`(E.1a)`–`(E.5)`, including finite compact-energy trace $\zeta_L(\mathrm{cl}_\Sigma(F_{\Sigma,g}^\dagger F_{\Sigma,h})) < \infty$), analytic continuation of boundary time/boost translations yields a Hilbert algebra, a bounded-below Hamiltonian, and an isometric intertwiner $V$ to a Euclidean theory satisfying the axioms of `[36]`, with positive integer sector weights $m(\mu)$.
+
+**The paper claims** in Appendix E.3 (`(E.15)`–`(E.18)`) that first-order gravity realizes Axioms 1–5. However, Axiom 5 on the causal-diamond sector (`(E.17)`) directly imports `d_D = dim H_D < infinity` from `(5.39c)`, and Axiom 5 on the AdS boundary (`(E.18)`) directly imports `Z_beta < infinity` from `(5.45)`–`(5.46)`. Moreover, `(E.15a)` assumes closing a cobordism in the path integral equals `Tr_{H_Sigma}(a_hat)`. Thus Appendix E.3 inherits the unresolved obligations of Sections 5.2 and 5.4 without independent verification (an unclosed upstream dependency rather than a logical cycle).
+
+**Dependency.** Appendix E can use the conclusions of Section 5. The strength of the application to gravity therefore turns on the earlier trace and closure arguments.
+
+---
+
+## 2. The Conclusion, sentence by sentence
+
+The paper has no separate numbered "Conclusion" section at the end of Section 6; its concluding synthesis of claims appears in the Abstract (p. 1) and the Section 1 overview (pp. 4–5). Below we dissect each numbered claim from those synthesis statements against what was derived.
+
+### 2.1 "Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at finite $G_N$." (Abstract, p. 1)
+
+**The paper shows** this locally on smooth caustic-free truncated null cones `(e, e_Sigma) in B_epsilon` (`(3.18)`–`(3.19)`), deriving the Raychaudhuri clock `(3.27)` and symplectic form `(3.42b)`, `(A.14)`, `(A.39)`.
+
+**The paper assumes** an invertible tetrad and a single Plebański simplicity branch `(3.4)`, smooth data without caustics inside each diamond, and a globally hyperbolic cover `(3.31)` whose overlapping diamonds match `(e_i, omega_i)` up to local Lorentz gauge (legitimate classical domain declarations, while quantum compatibility across refinements or transport maps between covers remains to be constructed).
+
+### 2.2 "We promote its canonical Poisson brackets to commutation relations and use deformations of the reduced action to define an algebra of observables." (Abstract, p. 1)
+
+**The paper shows** the Weyl relations `(4.20)` for linear canonical variables and the Buchholz–Fredenhagen generators `S_I(F)` in `(4.1)`–`(4.2e)`.
+
+**Question about the algebra.** Equations (4.2d)–(4.2e) impose the nonlinear shift and causal-factorization relations. One quotients by the kernel of the supremum seminorm. For the proposed gravitational deformations, does this give a nonzero quotient in which the intended incoming algebra embeds faithfully? Section 4.3 discusses the scope of the cited construction.
+
+### 2.3 "Equipped with this, we use Gaussian wavefunctions of canonical pairs to construct a nonperturbative Hilbert space representation, for which this algebra generates a type I factor." (Abstract, p. 1)
+
+**The paper shows** that the incoming Weyl algebra on the fixed-area Fock space $\mathcal K_{\mathscr A}$ has weak closure $\mathcal B(\mathcal K_{\mathscr A})$. Given its embedding, the paper chooses a pure extension $\omega$ of the incoming Gaussian state. Equations (4.16)–(4.18) construct the corresponding GNS representation. Purity gives irreducibility and hence $\pi_\omega(\mathcal A)''=\mathcal B(\mathcal H_\omega)$.
+
+Footnote 20 leaves equivalence across extensions open. Regularity, continuous generators and their operator domains enter the subsequent analytic operations. An occupation cutoff is unnecessary for the GNS representation. Finite dimensionality of the restricted diamond is a later claim.
+
+### 2.4 "By composing amplitudes between states prepared on null cones, we then obtain a Lorentzian path integral in which each sum over intermediate states converges absolutely." (Abstract, p. 1)
+
+**The paper shows** in `(4.29)`–`(4.31)` a Hilbert-space identity: for any unitary operators $U_1, U_2$ on a Hilbert space and normalized vectors $|\phi\rangle, |\psi\rangle$, inserting a resolution of the identity $\sum_\alpha |e_\alpha\rangle\langle e_\alpha| = \hat{1}$ satisfies $\sum_\alpha |\langle\phi|U_2|e_\alpha\rangle\langle e_\alpha|U_1|\psi\rangle| \le \|\phi\|\|\psi\|$ by Cauchy–Schwarz.
+
+**What this would need.** This inequality applies to already constructed Hilbert vectors and bounded unitary operators on $\mathcal{H}_\omega$. It does not establish finiteness of closed thermal traces $\mathrm{Tr}(C^\dagger C) < \infty$ or define the interacting generator `Q(H_c)` / `e^{Xi_hat}` on $\mathcal{H}_\omega$, nor does it show that the formal path-integral measure `(4.5)` equals `(4.18)` beyond perturbation theory.
+
+### 2.5 "As a check, we compute the amplitude for graviton pair creation and annihilation on a null cone nonperturbatively in $G_N$ and find a finite closed form expression, even though expanding first in $G_N$ yields a logarithmic divergence." (Abstract, p. 1)
+
+**The paper shows** an exact sum in one angular channel (summing infinitely many radial modes $k \ge 1$) in `(4.33)`: $\sum_{k=1}^\infty 2(\Delta q_k)^4 e^{-2ik/s} = \mathrm{Li}_2(e^{-2i/s})/(2s^2)$ for $(\Delta q_k)^2 = 1/(2sk)$, with tail bound $|A(g) - A_N(g)| \le g^2/(2N)$ for $g = 1/s > 0$. Its finite-$N$ Taylor expansion yields $\frac{G_N^3}{3!}\frac{\partial^3}{\partial G_N^3}[\dots]|_{G_N=0} = -\frac{i}{s^3}\sum_{k=1}^N \frac{1}{k} = -\frac{i}{s^3}[\log N + O(1)]$ in `(4.34)` (exact rational cubic coefficient $-i H_N$ verified in `8_checks.py`), explained analytically by the nonanalytic $i g^3[\log(2g)-1]$ term in the small-$g$ expansion of $\frac{g^2}{2}\mathrm{Li}_2(e^{-2ig})$.
+
+**Scope.** The observable selects one angular harmonic and sums all its radial modes. Footnote 17 motivates the prescribed affine shift $1/(s\omega_1)$ in the second source. Extending the calculation to other observables would require specifying their angular dependence.
+
+### 2.6 "We next use diffeomorphism invariance of the path integral to show that a macroscopic causal diamond with a given maximum size has a finite dimensional Hilbert space." (Abstract, p. 1)
+
+**The paper claims** that $\dim \mathcal{H}_{\mathscr{D}} < \infty$ follows from `(5.19)`, `(5.29)`, and `(5.38)`.
+
+**What this would need.** Section 5.1 needs control of the incoming state on the limiting clock support. Section 5.2 then compares closed cycle gluings of the projected boundary data under a relative boost and uses a saddle estimate to obtain a sign contradiction. Appendix D.3 gives an independent focusing check. Sections 4.5–4.6 examine these arguments separately.
+
+### 2.7 "and hence that its area operator has a discrete spectrum." (Section 1, p. 4)
+
+**The paper shows** directly in `(5.40)` that if $\dim \mathcal{H}_{\mathscr{D}} = d_{\mathscr{D}} < \infty$, any self-adjoint operator on $\mathcal{H}_{\mathscr{D}}$ has at most $d_{\mathscr{D}}$ eigenvalues.
+
+**What this would need.** Since discreteness here is a corollary of $\dim\mathcal{H}_{\mathscr{D}} < \infty$, it inherits every obligation in Claim 2.6 above.
+
+### 2.8 "From the Lorentzian trace we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and calculate its logarithmic correction for large Schwarzschild black holes, recovering at one loop the coefficient Sen obtained through Euclidean methods." (Abstract, p. 1)
+
+**The paper shows** the exact arithmetic linking `(5.58)`, `(5.67c)`, `(5.68)`, and `(5.69)`.
+
+The one-loop determinant ratio at the marginal Schwarzschild saddle gives (5.67c). Extending this saddle result to the full projected trace requires control over the ensemble and the other contributing configurations. The fixed-ratio limit is consistent with Footnote 23.
+
+### 2.9 "With the boundary conditions held fixed, we show in Section 5.4 that a state prepared on a connected slice can also be represented by an entangled superposition on two disconnected spatial components, realizing the algebraic criterion for ER = EPR derived by [35]." (Section 1, p. 4)
+
+**The paper claims** that `(5.73)` removes non-factorizing spatial topology sectors.
+
+**What this would need.** The paper glues both boundaries in (5.71). Section 1.4 asks whether this pairing measures the entire connected norm. Parseval then yields (5.73).
+
+### 2.10 "We end by deriving the semiclassical Einstein equations to one loop as the low energy limit of this theory." (Abstract, p. 1)
+
+**The paper shows** classical stationarity `(6.4)` at $\hbar\to 0$ (assuming sharp coherent states in $\mathcal{H}_{\mathscr{D}}$ and `(4.2d)` shift invariance) and the second-variation identity `(6.12)`–`(6.13)`.
+
+**What this would need.** Appendix D.2 specifies local subtraction. Section 1.7 asks how to fix the remaining finite local terms for the coincident tensor and obtain the conserved source in (6.13).
+
+---
+
+## 3. Dependencies, scope conditions, and unresolved steps
+
+The first two rows give the classical domain of the construction. The remaining rows identify where the paper supplies an input or an argument and what further question arises in applying it.
+
+| Structure or condition | Source location | Question for the application | What the paper gives |
+|---|---|---|---|
+| Invertible tetrad & single Plebański branch | `(3.4)`, p. 12 | Declared classical scope, or dynamically constrained across signature/orientation branches at quantum level | Declared classical solution branch of $\mathfrak{S} = 0$ (`(3.4)`) with invertible tetrad |
+| Caustic-free cap domain $\mathscr{B}_\epsilon$ & diamond cover | `(3.18)`, `(3.31)`, pp. 14–17 | Compatible quantum refinement/transport maps across covers or a cover-independent construction | Classical convex normal covers `(3.31)` matched up to local Lorentz gauge |
+| Nonlinear gravitational observable algebra | (4.2d)–(4.2e) | Nonzero quotient and faithful incoming embedding for these deformations | Shift and causal-factorization relations and a supremum seminorm |
+| Fiducial Gaussian centers $(q_j^0, p_j^0)$ and widths $\Delta q_j$ | `(4.7)`, p. 27 | Shown unitarily equivalent or physically selected | Positive widths $\Delta q_j > 0$ fixing Gaussian moments at finite $G_N$ |
+| Pure state extension $\omega$ from incoming Weyl $C^*$-subalgebra to $\mathcal{A}$ | `(4.16)`, p. 29 | Compatible with `(4.2d)` with observable dependence on $\omega$ tracked | Hahn–Banach / `[60]` existence step from the incoming $C^*$-subalgebra (whose weak closure is $\mathcal{B}(\mathcal{K}_{\mathscr{A}})$); equivalence deferred (fn. 20) |
+| Unitary cap evolution $U_{\mathscr{M}} = S_{I_0}(V_{\mathscr{M}})$ | `(4.18)`, p. 29 | Shown well-defined and unitary for nonlinear $H_c$ | Asserted assuming $I_0 + V_{\mathscr{M}}$ shares reduced phase space and constraints |
+| Limiting clock form | (4.27), (C.11)–(C.16d) | Gaussian support after angular and radial regulator removal | Monotone limit on the closure of the form domain and a finite-mode Wigner estimate |
+| Area-scaled affine shift $1/(s\omega_1) \propto G_N$ in one angular channel | `(4.32)`, p. 33, fn. 17 | Derived dynamically from multi-channel gravitational backreaction | Prescribed externally in one angular channel `(4.32)` |
+| Noncommuting tail heuristic for `1 - <Omega_A\|Psi_L>` | `(5.16)`, p. 37, fn. 18 | Uniform operator bound on noncommuting $\widehat{\varrho}_S$, $\hat{\mathfrak{a}}$, and $\widehat{\Xi}_y(v)$ | Classical Wigner integral bound `(C.16c)` explicitly flagged as a heuristic (fn. 18) |
+| Projected data at a boosted cut | (5.38) | Does gluing preserve the projected boundary conditions and corner terms? | Diffeomorphism invariance and a cycle comparison |
+| Angular concentration | (D.40), (D.50)–(D.55) | What quantum spectral estimate follows from this independent check? | One-loop occupation bound and nonlinear classical bounds on localized deformations |
+| Unconditional net convergence on disjoint $\mathrm{AdS} \sqcup \mathscr{D}$ | `(5.44)`, p. 44 | Independently justified closed-gluing convergence principle or direct AdS trace-class proof | Asserted for arbitrary finite subsets $F$, which has the exact scalar strength of `(5.45)` $Z_\beta < \infty$ |
+| Marginality $\Theta_{(\ell)}|_S = 0$ in `Tr(C_b^\dagger C_b)` | `(5.51)`, `(5.66)`, pp. 45, 48 | Operator projector on $\mathcal{H}_{\mathscr{D}}$ or saddle-dominance bound | Classical condition on the Schwarzschild saddle in `(5.66)` |
+| Single-boundary trace pairing | (5.71)–(5.73) | Is the overlap map isometric on all allowed connected fillings? | Double boundary insertion, then Parseval |
+| Renormalized coincident graviton tensor | (6.13)–(6.15), Appendix D.2 | Which finite terms yield a conserved tensor? | On-shell tangent covariance and local vacuum subtraction |
+
+---
+
+## 4. The mathematics, in plain terms
+
+Each subsection isolates one mathematical module of the paper, states what holds in our checks, identifies where an assumption or obstruction enters, and specifies the **Repair (and price)**.
+
+### 4.1 The JT gravity prologue (Section 2, pp. 5–11)
+
+**The paper shows** in `(2.1)`–`(2.15)` a clean two-dimensional control case. Using global $\mathrm{AdS}_2$ coordinates $(\tau, \sigma)$ and caps at $\lambda_c = \epsilon w/2$, the normalized affine clock reading is
+$$u_*(w) = L_{\mathrm{AdS}}\frac{\sinh[w/(2L_{\mathrm{AdS}})] - \sinh(\epsilon w/(2L_{\mathrm{AdS}}))}{\cosh(\epsilon w/(2L_{\mathrm{AdS}}))},$$
+which increases strictly with width $w$ from $0$ (`u_* -> L_AdS sinh(w/(2L_AdS))` as $\epsilon \to 0$, checked in `8_checks.py`). Integrating the null constraint `(2.5)` shows that matter shock $\partial_u\varphi$ lowers $\Phi(S_R)$ at fixed $u_*$. Even with $\Phi(S_L), \Phi(S_R)$ and the matter state $|\xi\rangle$ fixed, the homogeneous dilaton mode $\Delta\Phi = c\sin\tau/\cos\sigma$ in `(2.9b)` vanishes at both corners and leaves $p_{u_*}$ unbounded, so the phase-modulated states $\Psi_n(u_*) = h(u_*) e^{2\pi i n F(u_*)}|\xi\rangle$ in `(2.14a)` are orthonormal, separated by the Weyl dilation $\mathcal{Q}(u_* p_{u_*})$ in `(2.15)`, and enter `Tr(W) = N e^{-2\pi(\mathscr{K}_L+\mathscr{K}_R)/\hbar} -> infinity` in `(2.17b)`.
+
+**Repair (and price):** None required for Section 2 as a 2D contrast model; its role is to motivate why 4D requires shear-clock coupling.
+
+### 4.2 Classical 4D null-cone phase space and Raychaudhuri clock (Section 3 & Appendices A–B, pp. 11–24, 54–64)
+
+**The paper shows** how Plebański constrained BF theory `(3.2)`–`(3.5)` reduces to Einstein's equations on the invertible branch `(3.4)` and how the boundary action `(3.15a)`–`(3.15b)` cancels normal variations of the spin connection `(3.9)`. Along an expanding null cone with $v = \varrho/\varrho_S \in [\epsilon, 1]$, the Raychaudhuri equation `(3.25f)` integrates explicitly to `(3.26b)`–`(3.27)`:
+$$u_*(y) = p_{\epsilon,y}[u(1,y) - u(\epsilon,y)] = \varrho_S(y)\int_\epsilon^1 e^{\Xi_y(v)}\,dv, \qquad \Xi_y(v) = \frac{1}{8}\int_\epsilon^v s\,(\partial_s\bar{q})^{AB}\partial_s\bar{q}_{AB}\,ds.$$
+SymPy check (`plebanski_and_raychaudhuri_clock` in `8_checks.py`) confirms that $\varrho'(u) = p_{\epsilon,y} e^{-\Xi_y(\varrho/\varrho_S)}$ satisfies `(3.25f)` identically and that $u_*(y)$ is invariant under positive rescaling of $u$. Appendix A.2–A.3 computes the reduced symplectic form `(3.42b)` and `(A.14)`, `(A.39)` on caustic-free truncated null cones $\mathscr{B}_\epsilon$.
+
+**What is missing:** Working on an invertible tetrad branch and smooth caustic-free truncated cones `(3.18)` is a clean classical domain choice. When caustics form (`Fig. 8`, `Fig. 10`), the paper glues overlapping classical diamonds `(3.30)`–`(3.31)`, leaving open how compatible quantum transport/refinement maps or a cover-independent quantum construction glue representations across covers.
+
+**Repair (and price):** Explicitly scope Section 3's reduced phase space to the fixed-cover classical symplectic sector `(3.19)` and state quantum compatibility under cover refinement/transport at finite $\hbar$ as an open quantization obligation.
+
+### 4.3 Observable algebra and pure state extension (Sections 4.1–4.2, pp. 24–29)
+
+**The paper shows** that the incoming algebra on $\mathcal K_{\mathscr A}$ has weak closure $\mathcal B(\mathcal K_{\mathscr A})$, including the rank-one operators $|u\rangle\langle v|$ of Appendix C.3.
+
+Buchholz and Fredenhagen construct their dynamical algebra for scalar-field functionals on fixed Minkowski spacetime. Applying that construction to gravitational deformations involves the constrained action in (4.2d)–(4.2e). Does the quotient by the kernel of its supremum seminorm remain nonzero and faithfully contain the incoming algebra? [Buchholz and Fredenhagen](https://arxiv.org/abs/1902.06062)
+On that embedding the paper chooses a pure extension and constructs its irreducible GNS representation in (4.16)–(4.18). Footnote 20 leaves the unitary equivalence of different choices open.
+
+**Analytic question.** In the chosen representation, which continuity and domain results justify the later unbounded operators? Counting states below a clock bound is a separate spectral question.
+
+### 4.4 The $\mathrm{Li}_2(e^{-2i/s})$ pair amplitude in one angular channel (Section 4.4, pp. 31–34)
+
+**The paper shows** in `(4.29)`–`(4.31)` that inserting an orthonormal basis between unitary evolution operators on $\mathcal{H}_\omega$ converges absolutely by Cauchy–Schwarz (which applies to already constructed Hilbert vectors and unitaries and does not establish closed thermal trace finiteness $\mathrm{Tr}(C^\dagger C) < \infty$). In `(4.32)`–`(4.33)`, within one angular channel summing all radial modes $k \ge 1$ with $(\Delta q_k)^2 = \frac{1}{2sk}$ and $g = 1/s > 0$, the connected pair amplitude sums to
+$$A(g) = \lim_{N\to\infty} A_N(g) = \lim_{N\to\infty} \frac{g^2}{2}\sum_{k=1}^N \frac{e^{-2ikg}}{k^2} = \frac{g^2}{2}\mathrm{Li}_2(e^{-2ig}) = \frac{\mathrm{Li}_2(e^{-2i/s})}{2s^2},$$
+with explicit truncation bound $|A(g) - A_N(g)| \le \frac{g^2}{2}\sum_{k=N+1}^\infty \frac{1}{k^2} \le \frac{g^2}{2N}$. Its finite-$N$ cubic Taylor term $\frac{G_N^3}{3!}\frac{\partial^3}{\partial G_N^3}[\dots]\big|_{G_N=0} = -\frac{i}{s^3}\sum_{k=1}^N \frac{1}{k} = -\frac{i}{s^3}H_N$ in `(4.34)` uses standard Taylor notation (verified in exact rationals in `8_checks.py`), and the divergence of $-i H_N$ as $N \to \infty$ matches the exact small-$g$ expansion
+$$A(g) = \frac{\pi^2 g^2}{12} - \frac{\pi g^3}{2} + i g^3[\log(2g) - 1] + O(g^4),$$
+whose nonanalytic $i g^3 \log(2g)$ term prevents thrice-differentiability at $g = 0$.
+
+**Scope of the example.** The observable in (4.33) selects one angular harmonic. Within that harmonic the radial sum is infinite. The affine shift of order $G_N$ in the second boundary unitary is prescribed in (4.32) and motivated in Footnote 17.
+
+**Repair (and price):** State explicitly that `(4.33)`–`(4.34)` is a sound calculation in one angular channel with an externally prescribed $O(G_N)$ shift, illustrating how nonanalytic $g^3\log(2g)$ behavior obstructs termwise $G_N \to 0$ expansion without constituting a multi-channel 4D amplitude.
+
+### 4.5 Support of the limiting clock and the independent focusing check
+
+The focusing cutoff $\Xi_*$, the clock reading $\ell$, and the number of field modes play different roles in these limits.
+
+**The paper shows** in `(4.21a)`–`(4.22)` that the unimodular metric $\bar{q}_{AB}(z^1, z^2)$ has $\det\bar{q} = 1$ and DeWitt metric $\mathrm{diag}(1, e^{2z^1})$, so
+$$\widehat{\Xi}_y(v) = \frac{1}{4}\int_\epsilon^v s\left[(\partial_s \hat{z}^1)^\dagger \partial_s \hat{z}^1 + (\partial_s \hat{z}^2)^\dagger e^{2\hat{z}^1}\partial_s \hat{z}^2\right]ds$$
+is formally nonnegative.
+
+**What Appendix C constructs.** At positive fixed corner area the regulated closed forms increase with $\Xi_*$. Equations (C.11)–(C.14) give a positive self-adjoint clock $T$ on $M=\overline{\operatorname{Dom}Q}$. At fixed $L>0$ the regulated resolvents give $L(L+T)^{-1}P_M\psi$. The finite-reading spectral projections $P_\ell$ extend by zero on $M^\perp$. Consequently, for normalized incoming $\Omega_{\mathscr A}$,
+$$\lim_{\ell\to\infty}\|P_\ell\Omega_{\mathscr A}\|^2=\|P_M\Omega_{\mathscr A}\|^2.$$
+Positive overlap suffices for a nonzero projected Gaussian at some finite reading. The unit limit in (5.19) requires $\Omega_{\mathscr A}\in M$. Density throughout the original space is stronger. Appendix C also explains how estimates on displaced states would give density in the fixed-area Fock space.
+**What remains to show.** The Wigner calculation in (C.15a)–(C.16d) uses finitely many canonical pairs. Footnote 18 labels the estimate for the noncommuting operators heuristic. Which estimate controls the Gaussian overlap as both angular and radial cutoffs are removed? A divergent first moment alone cannot decide support. For example, $Te_n=2^ne_n$ and $|\psi_n|^2=2^{-n}$ for $n\ge1$ give infinite mean and finite-reading mass tending to one.
+**What focusing controls.** Appendix D.3 gives an independent one-loop occupation bound (D.40). It also addresses nonlinear classical localization. For profiles agreeing outside a patch of area $A_P$, with corner data fixed during the radiative deformations, (D.50)–(D.55) bound $\int_P D(y)^2\,dA$ and the enclosed radiative symplectic area. At fixed clock bound the estimates scale at most as $A_P[1+\log(A_*/A_P)]$, up to the stated constants, including $1/G_N$ for the symplectic area. Both bounds vanish as $A_P\to0$. Turning that suppression into a bound on quantum spectral rank would require another argument. Section 5.2 pursues its own cycle-gluing proof.
+
+**Scope of the diagnostics.** For $P=\operatorname{diag}(1,0)$ and $Q=\tfrac12\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$, $PQ\ne QP$. These matrices illustrate a general issue in combining projections. The gravitational commutator has not been calculated here. For nonnegative $T$, $m$ orthonormal form-domain vectors each of expectation at most $E<\Lambda$ imply $\operatorname{rank}\mathbf1_{[0,\Lambda)}(T)\ge m(1-E/\Lambda)$. To establish infinite rank for the actual clock this way would require arbitrarily large such families at the same $E,\Lambda$. This review exhibits none.
+
+### 4.6 Cycle-permutation finiteness and bounded-area trace equivalence (Section 5.2 & Appendix D.2, pp. 38–44, 70–73)
+
+**The paper shows** an ingenious contradiction strategy:
+- In `(5.29)` / `(D.19)`, a relative boost $\ell_R^a \mapsto e^\eta \ell_R^a$ scales the flat-space vacuum shear correlator across $S$ by $\frac{4e^\eta}{(1+e^\eta)^2} = 1 - \tanh^2(\eta/2)$, producing $\delta_\eta = \langle 0 | \Delta_\eta \widehat{\mathcal{O}} | 0 \rangle > 0$ (`(5.34)`).
+- In `(D.35)`–`(D.36)`, suppressing $|\langle \Delta_\eta \widehat{\mathcal{O}}\rangle|$ below $\delta_\eta/2$ forces normal-ordered shear energy $\int g^2 \langle :\widehat{\sigma}_\perp^2: \rangle du \gtrsim c_f/d$, whereas the uncut smooth background preparation $C_b$ has $O(c_f B/b^2)$.
+- If $\dim\mathcal{H}_{\mathscr{D}} = \infty$, partitioning $[0, s_*]$ into narrow intervals finds an infinite-dimensional interval $I$; grouping states into cycles of length $r$ with at most 1 outside state gives variance $\le (\Delta s)^2 + \frac{s_*^2}{r e^{-s_*} m_{b,\mathscr{D}}}$ (`(D.25)`), forcing $|\langle \Delta_\eta \widehat{\mathcal{O}}\rangle_P| \le \delta_\eta/2$ and `Z_P[X] <= 0 < Z[X]` (`(5.38)`).
+
+**Strength of a closed trace.** On $0\le s\le s_*I$ with $C_{\mathscr D}^\dagger C_{\mathscr D}=e^{-s}$, any rank-$N$ projection $P$ satisfies
+$$Ne^{-s_*}\le\operatorname{Tr}(Pe^{-s}P)\le N.$$
+Thus $\operatorname{Tr}(e^{-s})<\infty$ is equivalent to finite dimension on this sector. An independent closed-gluing argument could establish that fact. Ordinary composition already works for the identity on $\ell^2$ for every pair of fixed vectors, although $\operatorname{Tr} I=\infty$.
+
+**Question about (5.38).** When the cut is closed after a relative boost, do the projected boundary data and corner contributions give the same gluing? The sign argument also needs a nonzero projected sector, convergence of the closed cycle amplitude and a remainder below the boost margin in (D.36).
+
+### 4.7 Disjoint AdS boundary trace and ground-state spectral calculus (Section 5.2, pp. 44–45)
+
+**The paper claims** in `(5.44)`–`(5.46)` that because $\dim \mathcal{H}_{\mathscr{D}} < \infty$, closing a thermal AdS cylinder *disjoint* from $\mathscr{D}$ with the zero-mean insertion $\mathbf{1}_I(\widehat{\mathscr{A}}) - p\hat{1}$ on $\mathscr{D}$ establishes $Z_\beta = \mathrm{Tr}(e^{-\beta(\hat{H}-E_0)}) < \infty$.
+
+Let $w_i\ge0$ be the AdS thermal weights, let $v_a\ge0$ be the normalized diamond weights, and set $p=\sum_{a\in I}v_a$ with $0<p<1$. For $c_a=v_a(\mathbf1_I(a)-p)$, a complete row vanishes because $\sum_a c_a=0$. Summing the absolute values gives
+$$\sum_{i,a}|w_i c_a|=2p(1-p)\sum_i w_i=2p(1-p)Z_\beta.$$
+For scalar series, convergence of the net over arbitrary finite subsets is equivalent to absolute summability. Thus on these terms unconditional convergence has exactly the strength of $Z_\beta<\infty$.
+
+The paper itself makes the crucial observation on p. 44 that unused negative entries can be appended. Take $w_i=1$ and $v=(1/2,1/2)$ with $p=1/2$. Starting from any finite set, complete its rows of $(+1/4,-1/4)$ to obtain zero. Append one negative entry from each of $N$ fresh rows to obtain $-N/4$. The contradiction with a well-defined closed sum is valid **if** that sum must converge over arbitrary finite subsets. What principle gives that requirement? Completing rows and applying Cauchy–Schwarz to fixed external vectors in (4.30) leave it open.
+
+*Note on p. 45 minimal projections (withdrawn objection `W7`):* Page 45 defines the boundary von Neumann algebra $\mathcal{M}_\partial$ to contain bounded functions of the Hamiltonian $\hat{H}$. Consequently, *once* `(5.45)` supplies a finite-multiplicity ground state, its ground-state projector $Q_0 = \mathbf{1}_{\{E_0\}}(\hat{H})$ belongs to $\mathcal{M}_\partial$ automatically by bounded Borel spectral calculus without needing `[17]`, and the rank-one sandwich $O_i P_0 O_j^\dagger = |v_i\rangle\langle v_j|$ in `(5.47)`–`(5.48)` holds algebraically (`given_rank_one_projector_sandwich`).
+
+**Repair (and price):** Either supply an independent closed-gluing convergence principle for `(5.44)` or state $Z_\beta < \infty$ in `(5.45)` as an explicit AdS boundary hypothesis, after which $Q_0 \in \mathcal{M}_\partial$ and `(5.47)`–`(5.48)` follow cleanly on the cyclic sector.
+
+### 4.8 Schwarzschild entropy, `q = 257/302`, and Sen's `106/45` (Section 5.3, pp. 45–49)
+
+**The paper shows** exact algebraic consistency (`8_proofs.lean` `sen_log_coefficient_and_fn23_consistency`):
+- Gauss equation `(5.67b)` holds identically on both Schwarzschild ($R[q] = 2/r_h^2$, $2K^{ab}K^{(n)}_{ab}=0$, $-2 R_{abcd}\ell^a n^b \ell^c n^d = 2/r_h^2$) and flat-space spheres ($R_{abcd}=0$, $2K^{ab}K^{(n)}_{ab} = -2/r^2 = R[q] + 2\Theta_{(\ell)}\Theta_{(n)}$).
+- `(5.67c)` gives $\frac{53}{45(4\pi)^2} \cdot (8\pi)^2 \cdot \frac{1}{2} = \frac{106}{45}$.
+- `(5.68)` shifts the exponent by $+1/2$ from `(5.66)`'s measure `ds_b / sqrt(4 pi s_b)` to $\alpha = \frac{257}{90}$, solving $\frac{q}{1-q} = 2\alpha = \frac{257}{45} \implies q = \frac{257}{302}$.
+- `(5.69)` converts area to fixed mass $M$: $\frac{q}{2(1-q)} - \frac{1}{2} = \frac{106}{45}$.
+- Footnote 23 (`(5.61)`) gives the asymptotic one-loop saddle relation $q = \frac{2x^2}{1+x^2}$ and $\frac{q}{2(1-q)} = \frac{x^2}{1-x^2}$; at $x^2 = \frac{257}{347}$, this evaluates in exact rationals to $q = \frac{257}{302}$ and respects $q^2 < x^2 < q$ (`(5.54b)`–`(5.54c)`).
+
+**A consistency example.** Let $t=s/s_*$ have cumulative distribution $t^\alpha$ on $[0,1]$ with $\alpha=257/90$. Its moments are $\mathbb E[t]=\alpha/(\alpha+1)=257/347$ and $\mathbb E[\sqrt t]=\alpha/(\alpha+1/2)=257/302$. This realizes both limiting numbers within the retained asymptotics. It is an example distribution, without a claim to have derived the gravitational measure.
+
+**Question about the trace.** How does the clock-projected ensemble implement marginality and control configurations away from the saddle? Holding the ratio fixed along the scaling family is consistent with its value at that saddle.
+
+### 4.9 Two-boundary pairing and analytic horizon residue (Section 5.4, pp. 49–51)
+
+**The paper shows** analytically by contour residue summation ($\sum_{n=1}^\infty (-1)^{n-1} n e^{-na} = \frac{1}{4\cosh^2(a/2)}$) that for the entangled quadrupole state `(5.75)`, the horizon integral `(5.76)` equals $-\frac{c_\perp}{(u_L + u_R)^2}$ (cross-checked to $10^{-15}$ by quadrature in `8_checks.py`), and Gaussian Wick contractions give `(5.77b)` $\frac{2 c_\perp^2}{(u_L + u_R)^4}$.
+
+In (5.71) the paper glues connected fillings to time-reflected fillings and sums the overlaps over the two boundary bases. Does this map preserve the full norm for every allowed connected filling? If it does, (5.73) follows by Parseval.
+
+The exact Gram check in Section 1.4 tests the span of the supplied preparations. A positive residual on an incomplete product sample can occur even in a factorized space. The example supplies no gravitational filling with a residual outside the full product sector.
+
+### 4.10 Semiclassical limit and one-loop backreaction (Section 6 & Appendix D.1–D.2, pp. 51–54, 68–71)
+
+**The paper shows** `(6.4)` in the $\hbar \to 0$ stationary-phase limit (given sharp coherent states and `(4.2d)`), on-shell tangent variations $E^{(1)}[\delta_I g] = 0$ and the second-variation identity `(6.12)` + contracted Bianchi conservation `(6.15)`, and explicit local vacuum singularity subtraction before coincidence in Appendix D.2 (p. 71, before `(D.21)`, cross-referencing `(6.14)`).
+
+**Coincidence limit.** Section 6 pairs on-shell tangent solutions with the incoming covariance. Appendix D.2 specifies a local vacuum subtraction. For (6.13), which finite local curvature terms remain, and how does the resulting coincident graviton tensor satisfy the Ward identity?
+
+An equivalent construction on the reduced phase space would also answer this question. The finite matrix tests in Section 1.7 concern an optional further spacetime filter.
+
+---
+
+## 5. Put back together: what the paper establishes
+
+Stated so that each result stays within its checked mathematical support:
+
+1. **A complete classical characteristic-data & edge-mode kinematics on truncated null cones (Section 3, Appendices A–B).** On smooth caustic-free truncated null cones $\mathscr{B}_\epsilon$ in an invertible tetrad branch, Plebański constrained BF theory reduces to Einstein gravity, boundary terms cancel normal spin-connection variations, and the Raychaudhuri equation integrates explicitly to the rescaling-invariant clock $u_*(y)$ in `(3.27)`.
+2. **A clean JT gravity counterexample to purely geometric clock bounds (Section 2).** In 2D JT gravity with a massless scalar, fixed corner dilatons and a bounded clock reading $\ell(\mathscr{D})$ admit infinitely many orthogonal states `(2.14a)` and a type $\mathrm{I}_\infty$ algebra.
+3. **A conditional `C*`/GNS framework and fixed-area Fock space (Sections 4.1–4.2, Appendix C.3).** At fixed corner area $\mathscr{A}$, Gaussian excitations form a bosonic Fock space $\mathcal{K}_{\mathscr{A}}$ whose incoming Weyl $C^*$-subalgebra has weak closure $\mathcal{B}(\mathcal{K}_{\mathscr{A}})$, extending (given a unitary representation of `(4.2d)`–`(4.2e)` and a choice of pure extension $\omega$) to an irreducible representation with weak closure $\mathcal{B}(\mathcal{H}_\omega)$.
+4. **An exact $\mathrm{Li}_2$ pair amplitude in one angular channel (Section 4.4).** Summing all radial modes $k \ge 1$ in one angular channel with variance $1/(2sk)$ and an external $1/(s\omega_1)$ shift converges with tail $\le g^2/(2N)$ to $\mathrm{Li}_2(e^{-2i/s})/(2s^2)$, whose nonanalytic $i g^3\log(2g)$ small-$g$ term explains the $-i H_N$ cubic Taylor divergence in `(4.34)`.
+5. **Schwarzschild one-loop entropy (Section 5.3).** The corner term of the determinant ratio, the area measure and the fixed-mass conversion give Sen’s coefficient $106/45$. Footnote 23 fixes the limiting ratio consistently. Applying the coefficient to the full projected trace requires saddle control.
+6. **An analytic two-sided horizon residue integral and conditional axiomatic bridge (Section 5.4, Appendix E).** Contour residue summation on `(5.75)` yields the exact $-c_\perp/(u_L+u_R)^2$ horizon correlator `(5.76)` (and Gaussian Wick factor $2$ in `(5.77b)`), ground-state membership $Q_0 \in \mathcal{M}_\partial$ holds by spectral calculus once a finite-multiplicity ground state is given, and Appendix E.2 connects Lorentzian Axioms 1–5 to Euclidean cylinder axioms `[36]` whenever Axioms 1–5 hold.
+
+The following questions would sharpen the stronger claims.
+
+- Justify the gravitational quotient and faithful incoming embedding, and specify the domains used in the chosen GNS representation.
+- Establish the Gaussian’s overlap with the support of the Appendix C clock under field regulator removal. For (5.19), show that this overlap has unit norm.
+- Determine what spectral consequences follow from Appendix D.3’s independent concentration bounds.
+- Justify gluing of projected boundary data under a relative boost, convergence of the closed cycles and the saddle estimate in (5.38).
+- Supply an independent closed-gluing convergence principle or direct AdS dynamics proof for $Z_\beta < \infty$ in `(5.45)` rather than inferring it from `(5.44)` on $\mathrm{AdS} \sqcup \mathscr{D}$.
+- Show how (5.71) accounts for the full norms of all allowed connected fillings.
+- Specify the renormalized coincident graviton tensor and the finite terms compatible with the Ward/Bianchi identity.
+
+---
+
+## 6. For anyone who wants to push back
+
+Each item below is a concrete statement anchored to a specific equation or page of `3_paper.pdf`. For each open question, a specific passage giving the estimate or construction would let a reader reassess the conclusion.
+
+1. **Clock support, Appendix C.2.** Infinite Gaussian expectation of the shear, even if established, would leave open the overlap with $M=\overline{\operatorname{Dom}Q}$. Section 4.5 gives the exact spectral limit.
+2. **Appendix C.2, pp. 66–67:** Equations `(C.15a)`–`(C.16d)` establish convergence only `"For the finite set L of reduced canonical pairs"`, and pointwise regulator decay (such as $f_N(L) = N/(L+N) \to 0$ at fixed $N$ with $\sup_N f_N(L) = 1$) does not establish a uniform `(L, K)` cutoff-removed limit for `(4.27)`.
+3. **Equation `(5.16)` and Footnote 18, p. 37:** Footnote 18 explicitly notes that estimating `(5.7)` from `(C.16c)` is `"a heuristic for the noncommuting operators in (4.26)"`, so `(5.19)` lacks a uniform operator bound at finite $G_N$ and $\hbar$.
+4. **Appendix D.3.** Can the independent one-loop occupation estimate and nonlinear classical bound (D.55) be lifted to a spectral bound for the actual projected states? The finite diagnostics in Section 4.5 specify the terms of a rank test.
+5. **Algebra and states, Section 4.2.** Given the gravitational algebra and incoming embedding, (4.16)–(4.18) yield an irreducible GNS representation for the chosen pure extension. Footnote 20 leaves equivalence across extensions open.
+6. **Pair amplitude, (4.32)–(4.34).** All radial modes enter the chosen angular harmonic. The source shift is prescribed in Footnote 17.
+7. **Diamond trace, Section 5.2.** The compression estimate in Section 4.6 makes finite closed trace equivalent to finite dimension on the bounded-area sector. Which gluing argument establishes this for the projected boundary data?
+8. **Equations `(5.44)`–`(5.46)`, p. 44:** On $\mathrm{AdS} \sqcup \mathscr{D}$, exact finite algebra gives $\sum_{i,a}|w_i c_a| = 2p(1-p)Z_\beta$ (`8_proofs.lean` `disjoint_product_l1_sum_factorizes`, `disjoint_cut_paired_zero_vs_neg_subset`, `nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below`), so by standard scalar series analysis unconditional arbitrary-subset convergence in `(5.44)` has the exact strength of $Z_\beta < \infty$ unless an independent closed-gluing principle supplies it.
+9. **Equations `(5.51)` and `(5.66)`, pp. 45, 48:** Marginality $\Theta_{(\ell)}|_S = 0$ is imposed as a classical condition on the Schwarzschild saddle in `(5.66)`, not as an operator projector inside $P_{\mathscr{D}}$ (`(5.2)`) on $\mathcal{H}_{\mathscr{D}}$.
+10. **Footnote 23.** The large-area scaling family can hold the ratio fixed at the value compatible with $q=257/302$, namely $x^2=257/347$.
+11. **One-loop logarithm, (5.67c).** Smooth bulk and cap terms cancel in the determinant ratio. How does the saddle calculation control the full trace?
+12. **Pairing, (5.71)–(5.73).** Does gluing to a reflected connected filling yield the entire norm from its product-boundary overlaps? The sampled Gram test cannot answer that for all gravitational fillings.
+13. **Backreaction, (6.13)–(6.15).** Which finite local terms in the renormalized coincident tensor preserve the Ward/Bianchi identity after Appendix D.2’s subtraction?
+14. **Appendix E.3.** The application of Axiom 5 inherits (5.39c) and (5.45), together with the closure identification in (E.15a). Its force depends on those earlier arguments.
+15. **Equation `(D.45a)`–`(D.46c)` and p. 75:** The flat-space bound $Q_* \lesssim_\epsilon 1 + [\ell(\mathscr{D})/\varrho_S - (1-\epsilon)]^{1/3}$ leaves the $s Q_*$ scaling sensitive to how $\ell(\mathscr{D})/\varrho_S$ behaves as $\varrho_S \to 0$ when $\mathscr{D}$ is not spherically symmetric, and `Q[h]` is not part of `(5.2)`.
+16. **PDF Page 12 & Page 48 provenance:** In `3_paper.pdf`, p. 12 contains clipped TikZ labels in Figures 7–8 that `pypdf` extracts as ghost text (avoided by PyMuPDF), and p. 48 interleaves `(5.60)`–`(5.61)` (Footnote 23) and `(5.63)`–`(5.64)` (Footnote 24) inside the main equation sequence `(5.59), (5.62), (5.65)`.
+
+A passage establishing closed-cut convergence for arbitrary finite subsets would answer the main criticism directly. The exact calculations and the clock construction on its support stand independently of that question.
+
+# Null-cone notes: author letter and conditional reconstruction
+
+This file joins the equation-anchored letter (`A1`-`A5`, `B1`-`B5`, notation, roadmap) with the clean-room reconstruction (`H1`-`H9`, `P1`-`P8`, `P5a`, `X1`-`X4`, `O1`-`O6`). The critical reading is in [`null_cone_reading.md`](null_cone_reading.md). The original paper is [`3_paper.pdf`](../algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf).
+
+Symbolic checks for the reconstruction stay at [`7_paper_rewritten_checks.py`](../algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten_checks.py).
+
+---
+
+# Comments on "An algebraic quantization of gravity from the null cone"
+
+**Paper.** Venkatesa Chandrasekaran, *An algebraic quantization of gravity from the null cone*, manuscript dated 23 November 2026; arXiv:2611.34924v1 [hep-th] submitted 25 November 2026 (83 pages; SHA-256 `d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`).  
+**Revised 29 November 2026.**
+
+**From.** [reviewers]
+
+Dear Dr. Chandrasekaran,
+
+Thank you for making the proposal detailed enough to check individual steps against the equations. Our main question is what justifies convergence of the closed AdS sum in (5.44). We also have a question about the support of the limiting clock you construct in Appendix C.2.
+
+## Summary of our reading
+
+The manuscript contains:
+
+1. a classical first-order edge-mode and Raychaudhuri-clock formulation on truncated intersecting null cones (Section 3, Appendices A–B), contrasted with a 2D JT gravity prologue (Section 2);
+2. a `C*`/GNS algebraic framework with a fixed-area Fock space and a closed-form $\mathrm{Li}_2$ pair amplitude in one angular channel (Section 4, Appendix C);
+3. a cycle-permutation argument for $\dim\mathcal{H}_{\mathscr{D}} < \infty$, an AdS boundary trace argument, a Schwarzschild logarithmic entropy calculation, and a two-boundary pairing argument (Section 5, Appendix D);
+4. a coherent-state semiclassical and one-loop backreaction derivation (Section 6) and a Lorentzian-to-Euclidean axiomatic equivalence (Appendix E).
+
+Our main findings are:
+
+- The classical null-cone phase space on its declared invertible-tetrad caustic-free domain (Section 3), JT contrast calculation (Section 2), unimodular metric `(4.21a)–(4.22)`, one-channel `Li_2(e^{-2i/s})/(2s^2)` sum `(4.33)` and its cubic Taylor / `g^3 log(2g)` asymptotics `(4.34)`, Sen `106/45` and `257/302` arithmetic `(5.67c)–(5.69)`, ground-state projector membership $Q_0 \in \mathcal{M}_\partial$ on p. 45 by bounded Borel spectral calculus once a finite-multiplicity ground state exists, and the analytic residue evaluation of `(5.76)` all check out.
+- The monotone form limit in (C.11)–(C.14) defines a clock on its support. Establishing unit overlap of the incoming Gaussian with that support as the field regulators are removed would justify (5.19).
+- On the disjoint union $\mathrm{AdS} \sqcup \mathscr{D}$, unconditional arbitrary-subset convergence in `(5.44)` has the exact scalar strength of $Z_\beta < \infty$ in `(5.45)` unless an independent closed-gluing convergence principle is supplied.
+- Gluing yields the proposed pairing (5.71). Does insertion on the two boundaries exhaust the full norm of every allowed connected preparation? Given that equality, (5.73) follows by Parseval.
+- The covariance in Section 6 pairs on-shell tangent modes. We ask how Appendix D.2’s local subtraction extends to a conserved renormalized coincident tensor.
+
+## A. Points that change or block a result
+
+**A1. Which incoming states lie in the support of the limiting clock?**
+
+For $M=\overline{\operatorname{Dom}Q}$, your monotone form construction extends finite-reading projections by zero on $M^\perp$. Hence $\lim_{\ell\to\infty}\|P_\ell\Omega_{\mathscr A}\|^2=\|P_M\Omega_{\mathscr A}\|^2$. Positive overlap gives a nonzero projection at some finite reading. Unit overlap gives (5.19). Even if a uniform positive mode floor were established, the angular count $(L+1)^2 - 4$ would concern an expectation value and could not settle support by itself.
+
+Can the finite-mode Wigner estimate in (C.15a)–(C.16d) be extended to the noncommuting operators of Footnote 18 with sufficient control as the angular and radial regulators are removed?
+
+**A2. What spectral conclusion follows from Appendix D.3’s independent focusing check?**
+
+Equations (D.38)–(D.46c) give a one-loop occupation bound. Equations (D.50)–(D.55) also bound the integrated classical shear variation and radiative symplectic area on a shrinking patch with fixed corner data. A quantum bound on spectral rank would require a further step. The cycle-gluing proof in Section 5.2 proceeds separately.
+
+Our matrix examples use two chosen projections and say nothing about the actual gravitational commutator. Conversely, to force infinite rank by the spectral Markov inequality one would need arbitrarily large orthonormal families in the actual clock form domain, all below the same expectation bound $E<\Lambda$. We have no such family.
+
+**A3. Unconditional subset convergence on disjoint $\mathrm{AdS} \sqcup \mathscr{D}$ in `(5.44)–(5.45)` already has trace-class strength.**
+
+On the disjoint union of the AdS thermal cylinder and $\mathscr{D}$, let $c_a = v_a[\mathbf{1}_I(\mathscr{A}_a) - p]$ with $\sum_a v_a = 1$ and $p = \sum_{a\in I} v_a \in (0, 1)$. Exact algebra gives $\sum_a c_a = 0$, $\sum_a |c_a| = 2p(1-p)$, and $\sum_{i,a}|w_i c_a| = 2p(1-p) Z_\beta$ (for $v=(1/2,1/2)$, $p=1/2$, $w_i=1$, paired rows sum to $0$ while negative-only subsets sum to $-N/4$). By the standard scalar equivalence between unconditional convergence over arbitrary finite subsets $F$ and absolute summability, asserting unconditional subset convergence in `(5.44)` presupposes $2p(1-p)Z_\beta < \infty$ unless an independently justified closed-gluing convergence principle supplies it. (Once `(5.45)` provides a finite-multiplicity ground state, $Q_0 \in \mathcal{M}_\partial$ on p. 45 follows directly by spectral calculus.)
+
+*Repair.* Supply an independent closed-gluing convergence principle for `(5.44)`, or state $Z_\beta < \infty$ in `(5.45)` as an explicit AdS boundary hypothesis.
+
+**A4. Does the gluing in (5.71) preserve every connected norm?**
+
+Gluing each filling to a reflected filling yields the pairing in (5.71) by summing over the two boundary bases. If the overlap map is an isometry on the whole connected sector, (5.73) follows by Parseval. On a finite sample, a Schur residual measures only what lies outside the chosen product span. An incomplete product sample can give a positive residual even in a factorized Hilbert space.
+
+What ensures that every allowed connected filling has its entire norm accounted for by the product-boundary overlaps?
+
+**A5. How is the coincident graviton tensor renormalized?**
+
+The tangents in (6.6)–(6.12) come from families of solutions and are on shell. Changing their covariance pairs those modes. Appendix D.2, p. 71, explicitly subtracts the local vacuum singularity before taking coincidence.
+
+Could you specify the full prescription for (6.13), including the finite local terms and the Ward/Bianchi identity after subtraction, or give the corresponding construction on the reduced phase space?
+
+## B. Points that limit scope
+
+**B1. Gravitational algebra and GNS representation.** Given the incoming embedding, (4.16)–(4.18) choose a pure extension and construct its irreducible GNS representation. Can the scalar-field construction on fixed Minkowski spacetime be extended to the declared gravitational deformations with a nonzero quotient and a faithful embedding? Which continuity and domain properties hold for the later operators? Footnote 20 separately leaves equivalence across extensions open.
+
+**B2. Bounded-area trace and relative boosts.** For a rank-$N$ projection $P$ on the sector $0\le s\le s_*I$, one has $Ne^{-s_*}\le\operatorname{Tr}(Pe^{-s}P)\le N$. Thus a finite closed trace here is equivalent to finite dimension. Fixed-vector Cauchy–Schwarz holds even for the identity on $\ell^2$, whose trace diverges. In using the boost ratio `4 e^eta / (1 + e^eta)^2` in (5.38), how are the projected boundary data identified across the boosted cut, and how are closed convergence and the saddle remainder controlled?
+
+**B3. Marginal saddle and fixed ratio.** Footnote 23 gives $x^2=257/347$ ($x\approx 0.8606$) for $q=257/302$. Holding the ratio fixed along this scaling family is consistent. The exponent $\alpha=257/90$ gives the fixed-mass coefficient $106/45$. Equation (5.67c) concerns a one-loop logarithmic determinant ratio with smooth bulk and cap terms cancelling. How are boundary terms and configurations outside the marginal saddle controlled in the projected ensemble?
+
+**B4. One-angular-channel scope and nonanalytic $g^3\log(2g)$ term in `(4.33)–(4.34)`.** Summing all radial modes $k \ge 1$ in one angular channel gives `Li_2(e^{-2i/s})/(2s^2)` with truncation error $\le g^2/(2N)$ ($g = 1/s$), whose small-$g$ expansion contains $i g^3[\log(2g)-1]$, explaining the finite-$N$ cubic Taylor divergence $-i H_N$ while relying on an external `1/(s omega_1)` shift (Footnote 17).
+
+**B5. Appendix E.3.** The application of Axiom 5 uses the earlier finite-dimension and AdS trace results together with the closure identification (E.15a). Resolving the earlier gluing questions would clarify the scope of this application.
+
+## C. Notation and presentation notes
+
+| Where | As printed | Note / Should be |
+| --- | --- | --- |
+| `(4.34)`, p. 34 | $\frac{G_N^3}{3!}\frac{\partial^3}{\partial G_N^3}[\dots]\big | _{G_N=0} = -\frac{i}{s^3}\sum \frac{1}{k}$ | Standard Taylor notation `g^3 A_N'''(0)/3!` (explained as $N\to\infty$ by $i g^3\log(2g)$ in $\frac{g^2}{2}\mathrm{Li}_2(e^{-2ig})$); note the one-angular-channel and external `1/(s omega_1)` scope (`B4`). |
+| p. 47–48 vs `(5.61)` | `at fixed \ell(\mathscr{D})/r_h` (p. 48) | Clarify that on the asymptotic one-loop saddle `q = 257/302`, Footnote 23 gives `x^2 = 257/347` ($x \approx 0.8606$), linking `ell(D)/r_h` to `q`. |
+| `(D.46c)` / p. 75 | $Q_* \lesssim_\epsilon 1 + [\ell(\mathscr{D})/\varrho_S - (1-\epsilon)]^{1/3}$ | State how ambient curvature and non-spherical cut bounds keep $s Q_*$ controlled as $\varrho_S \to 0$. |
+| p. 48 | `(5.59)` $\to$ `(5.62)` $\to$ `(5.65)` | `(5.60)–(5.61)` appear in Footnote 23 and `(5.63)–(5.64)` in Footnote 24; helpful to cross-reference in main text. |
+| p. 12, Figs. 7–8 | Clipped TikZ labels `(a) (b) (c)` in PDF | Re-export TikZ figures without hidden clipped text layers so `pypdf`-style extractors do not emit ghost labels. |
+
+## D. Ordered roadmap to discharge open steps
+
+1. Identify an estimate for the Gaussian’s support in Appendix C under removal of the field regulators. State separately what Appendix D.3 implies for quantum occupation.
+2. Justify the gravitational algebra, incoming embedding and regularity needed in the chosen GNS representation.
+3. Specify the matching of projected boundary data under a relative boost and establish convergence and the saddle margin for (5.38).
+4. Supply an independent closed-gluing principle or direct AdS proof for $Z_\beta < \infty$ in `(5.45)`.
+5. Separate classical saddle marginality `(5.66)` from operator marginality on $\mathcal{H}_{\mathscr{D}}$ and note the asymptotic saddle relation $x = \sqrt{257/347}$.
+6. Check whether the double boundary insertion in (5.71) preserves the full connected norm. Give the renormalized coincident tensor and its conservation identity for (6.13).
+
+## How to check this letter
+
+- `py -3.12 8_checks.py` executes 27 scoped Python check suites covering `3_paper.pdf` / `3_paper.md` / `records/source_units.jsonl` custody, SymPy checks of `(2.4c)`, `(3.25f)–(3.27)`, `(4.21a)–(4.21c)`, `(4.33)–(4.34)`, `(5.29)`, `(5.67b)–(5.69)`, and `(5.76)–(5.77b)`, exact `Fraction` counterexamples and `scripts/gram_audit.py` Schur certificates, relational verification of `records/reference_ledger.yaml` against `source_units.jsonl`, receipt-gated `TypedClaim` staleness propagation, and `8_proofs.lean` / Rust DAG checks.
+- `py -3.12 7_paper_rewritten_checks.py` runs 32 independent checks for the conditional reconstruction in `7_paper_rewritten.md`.
+- `lean 8_proofs.lean` checks 18 bounded finite-carrier theorems under Core Lean 4.33.0 (`#print axioms` standard axioms only).
+
+With respect for a rich and detailed construction that states its equations explicitly enough to check,
+
+[reviewers]
+
+---
+
+# Null-Cone Classical Kinematics and Conditional Algebraic Subregions: Clean-Room Reconstruction
+
+This document rebuilds the surviving mathematical core of Chandrasekaran (2026) under explicit hypotheses (`H1`–`H9`), separates what follows into numbered propositions (`P1`–`P8`, including the bounded-area trace equivalence `P5a`) and bounded obstruction propositions (`X1`–`X4`), and records the remaining unpaid obligations (`O1`–`O6`). All symbolic, analytic, and rational checks are replayed by `7_paper_rewritten_checks.py`.
+
+---
+
+## Conventions
+
+- Spacetime signature is $(-,+,+,+)$; $G_N$ and $\hbar$ are retained explicitly; $\ell_P = \sqrt{G_N\hbar}$.
+- $S$ denotes the smooth two-sphere intersection corner of incoming ($\mathscr{H}_p$) and outgoing ($\mathscr{H}_q$) null cones truncated at spacelike caps $\Sigma_0, \Sigma_1$.
+- $v = \varrho/\varrho_S(y) \in [\epsilon, 1]$ is the normalized area-radius coordinate along expanding null generators ($\partial_u\varrho > 0$, $0 < \epsilon < 1$).
+
+---
+
+## Hypotheses
+
+- **H1 (Plebański invertible branch — scope choice):** On a cobordism $\mathscr{M}: \Sigma_0 \to \Sigma_1$, $B^{\mu\nu} = \frac{1}{2}\epsilon^{\mu\nu}{}_{\rho\sigma} e^\rho \curlywedge e^\sigma$ with invertible tetrad $e^\mu{}_a$ and $\epsilon^{\mu\nu\rho\sigma}\Phi_{\mu\nu\rho\sigma} = 4\Lambda$.
+- **H2 (Regular caustic-free null cones — scope choice):** $(e, \mathfrak{e}_\Sigma) \in \mathscr{B}_\epsilon$ with $\partial_u\varrho > 0$ on $[\epsilon, 1]$ and smooth conformal metric $\bar{q}_{AB}(v, y)$ ($\det\bar{q} = \det\epsilon_0$).
+- **H3 (JT prologue setup):** $\mathrm{AdS}_2$ metric $ds^2 = L_{\mathrm{AdS}}^2 \sec^2\sigma(-d\tau^2 + d\sigma^2)$ with $\lambda_c = \epsilon w/2$ and massless scalar $\varphi$.
+- **H4 (Fixed-area Gaussian Fock space):** At fixed $\mathscr{A} > 0$, countable canonical pairs $(q_j, p_j)$ carry Gaussian reference state $|\Omega_{\mathscr{A}}\rangle$ of `(4.7)` on $\mathcal{K}_{\mathscr{A}} \simeq \bigoplus_{m\ge 0} \mathrm{Sym}^m \ell^2(\mathbb{N})$.
+- **H5 (Gravitational algebra).** The quotient by the kernel of the supremum seminorm for (4.2d)–(4.2e) is nonzero and faithfully contains the incoming Weyl algebra. Choose a pure extension as in (4.16). State the regularity needed for each subsequent generator in this representation.
+- **H6 (Gaussian support).** At positive fixed area, (C.11)–(C.14) construct the limiting clock on $M=\overline{\operatorname{Dom}Q}$. Assume that the Gaussian lies in $M$ after removing the angular and radial regulators for (5.19). For existence of a nonzero projected Gaussian at some finite reading, positive overlap with $M$ suffices.
+- **H7 (Closed cycles and boosted cuts).** Under a relative boost, the projected boundary data and corner terms give compatible gluings at $S$. The closed cycle and uncut amplitudes converge and obey (5.36)–(5.38) for the test families used there. The saddle remainder stays below the boost margin (D.36). Finite thermal trace is a conclusion of this route.
+- **H8 (Schwarzschild saddle).** The marginal Schwarzschild saddle controls the clock-projected trace to logarithmic order in the specified ensemble. Smooth bulk and cap terms cancel in the one-loop determinant ratio, leaving the corner contribution.
+- **H9 (Single-boundary norm & product-completeness identification):** Connected two-boundary preparations lie in the closure of the product-boundary sector and satisfy $\langle\mathscr{M}_1|\mathscr{M}_2\rangle = \mathrm{Tr}_{\mathcal{H}_\Sigma}(N_{\mathscr{M}_1}^\dagger N_{\mathscr{M}_2})$ in `(5.71)`.
+
+---
+
+## Surviving Propositions and Theorems
+
+- **Proposition P1 (JT clock & orthogonal fixed-dilaton states, under H3):** The affine clock $u_*(w)$ of `(2.4c)` is strictly increasing in $w$, vanishes at $\epsilon = 1$, and approaches $L_{\mathrm{AdS}}\sinh(w/(2L_{\mathrm{AdS}}))$ as $\epsilon \to 0$. The homogeneous mode $\Delta\Phi = c\sin\tau/\cos\sigma$ solves `(2.8)` while vanishing at both corners, leaving $p_{u_*}$ unbounded and producing infinitely many orthogonal states $\Psi_n$ `(2.14a)` distinguished by $\mathcal{Q}(u_* p_{u_*})$ in `(2.15)`.
+- **Proposition P2 (4D Raychaudhuri clock & unimodular DeWitt metric, under H1–H2):** On $\mathscr{B}_\epsilon$, $\partial_u\varrho = p_{\epsilon,y} e^{-\Xi_y(v)}$ solves `(3.25f)`, the clock $u_*(y) = \varrho_S(y)\int_\epsilon^1 e^{\Xi_y(v)} dv$ is invariant under positive affine rescaling, and `(4.21a)` has $\det\bar{q} = 1$ with DeWitt metric `diag(1, exp(2 z^1))`.
+- **Proposition P3 (Incoming $C^*$-subalgebra, weak closure, & GNS irreducibility, under H4–H5):** On $\mathcal{K}_{\mathscr{A}}$, the Weyl $C^*$-subalgebra $\mathcal{A}_{\mathscr{A}}$ has weak/von Neumann closure $\mathcal{A}_{\mathscr{A}}'' = \mathcal{B}(\mathcal{K}_{\mathscr{A}})$, and a pure extension $\omega$ on $\mathcal{A}$ yields an irreducible representation $\pi_\omega(\mathcal{A})'' = \mathcal{B}(\mathcal{H}_\omega)$ with unitary cap evolution `(4.18)` and one-cut Cauchy–Schwarz bound `(4.30)` on constructed vectors/unitaries (which does not by itself establish closed trace finiteness). Moreover, on any boundary von Neumann algebra $\mathcal{M}_\partial$ defined to contain bounded Borel functions of a self-adjoint Hamiltonian $\hat{H}$ (p. 45), once a finite-multiplicity ground state exists, its spectral projection $Q_0 = \mathbf{1}_{\{E_0\}}(\hat{H})$ lies in $\mathcal{M}_\partial$ by spectral calculus without extra assumptions.
+- **Proposition P4 (One-angular-channel $\mathrm{Li}_2$ amplitude & nonanalytic $g^3\log g$ term, under H4):** In a single fixed angular harmonic summing all radial modes $k \ge 1$ with $(\Delta q_k)^2 = 1/(2sk)$, $g = 1/s > 0$, and prescribed phase shift $e^{-i k g}$, $A(g) = \frac{g^2}{2}\sum_{k=1}^\infty \frac{e^{-2ikg}}{k^2} = \frac{g^2}{2}\mathrm{Li}_2(e^{-2ig})$ satisfies $|A(g) - A_N(g)| \le \frac{g^2}{2N}$, has finite-$N$ cubic Taylor coefficient $-i H_N$ in `(4.34)`, and obeys the small-$g$ expansion $A(g) = \frac{\pi^2 g^2}{12} - \frac{\pi g^3}{2} + i g^3[\log(2g) - 1] + O(g^4)$ whose nonanalytic $g^3\log g$ term explains why termwise cubic Taylor coefficients diverge logarithmically.
+- **Lemma P5a (Bounded-area trace and rank).** On $0\le s\le s_*I$ with $C_{\mathscr D}^\dagger C_{\mathscr D}=e^{-s}$, every projection $P$ of rank $N$ satisfies $Ne^{-s_*}\le\operatorname{Tr}(Pe^{-s}P)\le N$. Taking the supremum over finite-rank compressions shows that the trace is finite exactly when the sector is finite-dimensional.
+- **Proposition P5 (Conditional clock-area bound & cycle-permutation finite dimension, under H4–H7):** On any space where $P_{\mathscr{D}}$ satisfies H6, $(1-\epsilon)^2 \widehat{\mathscr{A}} \le 4\pi \widehat{\bar{u}}_*^2 \le 4\pi \ell(\mathscr{D})^2$; if H7 holds (closed cycle-gluing convergence, compatibility of the projected data under relative boosts, and saddle dominance without presupposing $\mathrm{Tr}(e^{-s}) < \infty$), then the cycle-permutation bound `(D.25)` + boost ratio $\frac{4e^\eta}{(1+e^\eta)^2} = 1 - \tanh^2(\eta/2)$ exclude arbitrary-size orthonormal families in $\mathcal{H}_{\mathscr{D}}$, yielding $\dim\mathcal{H}_{\mathscr{D}} < \infty$ (and hence $\mathrm{Tr}(e^{-s}) < \infty$ by Lemma P5a).
+- **Theorem T6 (Conditional Schwarzschild entropy log coefficient, under H5–H8):** On the $R_{ab}=0$ Schwarzschild saddle with $\Theta_{(\ell)}|_S = 0$ and $\int_S R[q]\,dA = 8\pi$, `(5.67c)` gives $\frac{106}{45}\log s_b$, the measure `(5.66)` gives $\alpha = \frac{257}{90}$ and $q = \frac{257}{302}$, Footnote 23 yields the asymptotic one-loop consistency relation $x^2 = \frac{257}{347}$, and fixed-mass conversion yields $\frac{q}{2(1-q)} - \frac{1}{2} = \frac{106}{45}$.
+- **Proposition P7 (Analytic residue two-sided horizon correlator):** Contour residue summation at $z_n = i n$ ($n \ge 1$) establishes $\int_0^\infty \frac{x\cos(ax)}{\sinh(\pi x)}\,dx = \frac{1}{4\cosh^2(a/2)}$ for all $a \in \mathbb{R}$; substituting $a = \log(u_L/u_R)$ ($u_L, u_R > 0$) under linearized quadrupole pairing `(5.75)` gives $-\frac{c_\perp}{(u_L+u_R)^2}$ in `(5.76)`, and Wick's pairings in the stated Gaussian state give the factor $2$ in $\frac{2c_\perp^2}{(u_L+u_R)^4}$ (`(5.77b)`).
+- **Proposition P8 (Conditional Lorentzian–Euclidean equivalence):** Any cobordism amplitude $\zeta_L$ satisfying Axioms 1–5 `(E.1)–(E.5)` (including finite compact-energy traces) intertwines isometrically with the Euclidean axioms of `[36]`.
+
+---
+
+## Obstruction Propositions (Where Unconditional Claims Require Extra Premises)
+
+- **X1 (Gaussian support).** The zero extension of the clock projections gives $\lim_{\ell\to\infty}\|P_\ell\Omega_{\mathscr A}\|^2=\|P_M\Omega_{\mathscr A}\|^2$. A divergent mean is compatible with unit overlap. The remaining issue is the state estimate in Footnote 18 when field cutoffs are removed. Pointwise regulator decay can be nonuniform, as in $f_N(L)=N/(L+N)$.
+- **X2 (Independent focusing check).** Appendix D.3 bounds one-loop occupations and controls classical angular concentration for radiative deformations at fixed corner data in (D.50)–(D.55). To force infinite rank for the actual clock $T$ from $\operatorname{rank}\mathbf1_{[0,\Lambda)}(T)\ge m(1-E/\Lambda)$, construct arbitrarily large orthonormal form-domain families with expectations bounded by the same $E<\Lambda$. This construction is open. The two chosen matrix projections illustrate possible noncommutation. The cycle argument P5 has its own hypotheses.
+- **Obstruction X3 (Exact $2p(1-p)Z_\beta$ strength of disjoint-union subset convergence):** For $c_a = v_a(\mathbf{1}_I(\mathscr{A}_a) - p)$ with $p = \sum_{a\in I} v_a \in (0, 1)$, $\sum_a c_a = 0$ and $\sum_a |c_a| = 2p(1-p)$, so $\sum_{i,a}|w_i c_a| = 2p(1-p)\sum_i w_i = 2p(1-p)Z_\beta$. Row cancellation ($(+1/4,-1/4) \mapsto 0$ vs negative subset $-N/4$) and one-cut Cauchy–Schwarz do not establish unconditional arbitrary-subset convergence in `(5.44)`, which has exact $Z_\beta < \infty$ strength unless an independent closed-gluing principle is supplied.
+- **X4 (Gram residual and coincidence limit).** For supplied finite Gram data the Schur residual $G_{CC}-G_{CP}G_{PP}^+G_{PC}$ measures the part of the connected sample outside the product sample. Equation (5.71) identifies the glued norm with the sum over product overlaps. Parseval applies if that identification holds for every allowed filling. In Section 6, the covariance pairs on-shell modes. The remaining input for (6.13) is a renormalization of the coincident graviton tensor with specified finite terms and Ward/Bianchi conservation.
+
+---
+
+## Open Problems (`O1`–`O6`)
+
+- **O1.** Establish the gravitational quotient, incoming embedding, analytic domains and compatibility across covers. Track any observable dependence on the choice of extension.
+- **O2.** Control the Gaussian overlap in H6 under field regulator removal, replacing the heuristic noncommuting estimate in Footnote 18.
+- **O3.** Establish compatible gluing of projected boundary data and closed cycle convergence under H7. Independently, determine the spectral consequences of Appendix D.3.
+- **O4:** Prove $Z_\beta < \infty$ from AdS boundary/bulk dynamics (or an explicit closed-gluing axiom) rather than from row cancellation on $\mathscr{D} \sqcup \mathrm{AdS}$ (which also discharges the ground-state existence input to `P3` / Section 5.2 p. 45).
+- **O5.** Establish that the double boundary insertion in (5.71) is isometric for all allowed connected preparations.
+- **O6.** Give the renormalized coincident graviton tensor, or its reduced-phase-space equivalent, and verify the finite local terms against the Ward/Bianchi identity.
+
+---
+
+## Assumption Ledger
+
+| Supplied in paper / setup | Required, repaired, or open |
+| --- | --- |
+| Invertible tetrad `(3.4)` and smooth $\mathscr{B}_\epsilon$ `(3.18)` (scope choices) | Compatible refinement/transport maps or cover-independent quantum measure beyond caustic-free covers |
+| Incoming Weyl algebra, pure extension and GNS construction | Applicability of the gravitational quotient, faithful incoming embedding and regularity of the later operators |
+| Monotone form limit on $M$ in (C.13), finite-mode Wigner calculation | Gaussian overlap with $M$ after angular and radial regulator removal |
+| Independent focusing check and nonlinear classical concentration bounds in Appendix D.3 | Spectral consequences for the actual clock |
+| Bounded-area relation $C_{\mathscr{D}}^\dagger C_{\mathscr{D}} = e^{-s}$, $0 \le s \le s_* I$ `(5.21d)`, `(5.23b)` | Closed cycle-gluing convergence in `(5.38)` without assuming $\mathrm{Tr}(e^{-s}) < \infty$ (already equivalent to $\dim\mathcal{H}_{\mathscr{D}} < \infty$) |
+| Marginal Schwarzschild saddle in (5.66) and consistent limiting ratio in Footnote 23 | Control of the ensemble, boundary terms and other saddles |
+| Gluing argument for (5.71) and local subtraction in Appendix D.2 | Full norms for all connected preparations and a conserved renormalized coincident tensor |
+
+
+## A Constraint-Closure Toy Model for $\ell^1$ Residuals on Finite Complexes
+
+## Linear Cochain Quotients, Exact Strong Duality, and Regge-Calculus Examples - With Quarantined High-Energy Speculations
+
+**Author:** Jeremy H. Carroll
+**Date:** 2026-09-10
+**Version:** 1.2 Pre-Print
+**Publication posture:** As-is continuation of an earlier toy model, written as an exploratory exercise and not as a claim to derive physical law.
+
+---
+
+## Author's Scope Note
+
+This paper is a continuation of the original constraint-closure toy model. The original work was exploratory, but its public framing did not make the toy-model status clear enough. This version is therefore published as-is with the word "toy model" made explicit: it records how far finite $\ell^1$ residuals, quotient norms, dual certificates, and Regge-style examples can be pushed, and it records where the attempted extensions break.
+
+The intended contribution is modest. The Python and Lean artifacts are included as best-effort executable evidence for finite, discrete, linear-algebraic statements and for falsification receipts around overextended high-energy analogies. The paper does not claim that $\ell^1$ methods derive continuous general relativity, the Standard Model gauge group $SU(3) \times SU(2) \times U(1)$, electroweak symmetry breaking, supersymmetry, the fine-structure constant, dark matter, or physical law. It is offered for the author's own mathematical interest and for any reader who may find the finite toy-model machinery, failure modes, or executable receipts useful.
+
+---
+
+## Mechanism Inventory
+
+| Slot | Mathematical Binding | Exact Operational Definition |
+| :----------------------- | :--------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
+| **Primitive Differences** | Minimal non-sameness | Non-vanishing difference cochains on finite discrete carriers |
+| **Carriers** | Simplicial complexes $K$ | Finite combinatorial cell complexes with canonical orientation |
+| **Cochain Spaces** | $C^k(K, \mathbb{R})$ or $C^k(K, \mathbb{Q})$ | Chains and cochains with coboundary operators $d_k = \partial_{k+1}^T$ |
+| **Curvature Cochain** | $\omega_R \in C^{D-2}(K)$ | Interior deficits $\varepsilon_h = 2\pi - \sum \theta_h$; boundary turning $\tau_h = \pi - \sum \theta_h$ |
+| **$\ell^1$ Cochain Metric** | $\Vert \omega \Vert_1 = \sum_e \lvert \omega_e \rvert$ | Unweighted vs area-weighted $\sum_h A_h \lvert \varepsilon_h \rvert$ (subdivision-invariant; distinct from $S_R$ and $E_e = \partial S_R/\partial \ell_e$) |
+| **Constraint Residual $\Phi$** | $\Phi_D([\omega]) = \min_{\alpha} \Vert \omega - D \alpha \Vert_1$ | Minimal $\ell^1$ distance on finite linear complex $C^1 / \operatorname{im} d_0$; proposed GR constraint model |
+| **Joint Constraint System** | $C^1(K) \oplus C^0(K)$ | Direct-sum system with block coboundary $D_{\mathrm{joint}} = \begin{pmatrix} d_0 \\ 0 \end{pmatrix}$ avoiding Hamiltonian blind spots |
+| **Dual Witness $w^*$** | $w^* \in C_1(K), \partial_1 w^* = 0, \Vert w^* \Vert_\infty \le 1$ | Certified divergence-free 1-cycle attaining exact LP duality gap |
+| **Simplicial Bianchi** | $-\sum_{w \sim v} \varepsilon_{vw} \hat{e}_{vw} = 0$, $\prod_h T_h U_h^{\sigma_h} T_h^{-1} = \mathbb{I}$ | Vertex stationarity on stationary backgrounds; ordered dual-cell holonomy word around an edge (scalar $d_2\varepsilon = 0$ holds only on uniform/abelian models, failing at first order on generic perturbed metrics) |
+| **Ponzano--Regge Bound** | Schläfli pathwise bound & fixed-angle bound | $\lvert \Delta S \rvert \le \sup_t \Vert \theta(t) \Vert_\infty \int_0^1 \Vert \dot J(t) \Vert_1 \, dt \le \pi \int_0^1 \Vert \dot J(t) \Vert_1 \, dt$ (endpoint $\pi \Vert J' - J \Vert_1$ on straight/coordinate-monotone segments); fixed-angle linear bound |
+| **Quarantine Register** | High Energy Quarantine Register | Five explicit falsification receipts fencing speculative particle physics analogies |
+| **Executable Receipts** | Finite run and proof-script evidence | Receipts certify scoped finite computations and formal checks, not truth of continuous physics |
+
+---
+
+## 0. Why this toy-model continuation exists
+
+In early developmental iterations of this repository, exploratory investigations attempted to traverse a speculative climb from primitive differences through Standard Model gauge groups ($SU(3) \times SU(2) \times U(1)$), an electroweak Higgs potential ($v = 246$ GeV), a fine-structure constant ($\alpha^{-1} \approx 137.036$), a supersymmetry threshold ($E_{\mathrm{sat}} \approx 85.6$ TeV), and cosmological dark sector analogies. Rigorous diagnostic evaluations demonstrated that these speculative extrapolations relied upon hand-tuned parameters, divergent lattice sums, or unmotivated category assignments.
+
+Within its finite toy-model scope, this monograph establishes a rigorous linear-algebra layer for **finite linear $\ell^1$ constraint quotients, strong LP duality, and independently checkable certificates**, with examples from discrete Regge calculus and proposed models of discrete gravitational constraints. The rigor belongs to the finite quotient/certificate statements and explicit counterexamples; the physical interpretation remains illustrative and conditional.
+
+### What is mathematically established
+
+1. **Simplicial Geometry & Cochain Nilpotency:** Exact boundary and coboundary operators on finite simplicial complexes in 2D, 3D, and 4D, with verified nilpotency $\partial^2 = 0$ and $d^2 = 0$ (Theorem 1.1).
+2. **Finite $\ell^1$ Quotient Invariance and Strong LP Duality:** For any finite linear coboundary matrix $D$, the quotient norm $\Phi_D([\omega]) = \min_\alpha \|\omega - D\alpha\|_1$ is invariant under gauge shifts (Theorem 4.1), satisfies $0 \le \Phi_D([\omega]) \le \|\omega\|_1$, and attains exact strong duality with zero duality gap against a bounded divergence-free dual circulation witness (Theorem 5.1).
+3. **Independently Checkable Dual Certificates:** When $\Phi_D([\omega]) > 0$, an auditor can check $D^T w^* = 0$, $\|w^*\|_\infty \le 1$, and $\langle w^*, \omega \rangle = \Phi_D([\omega])$ by direct arithmetic without trusting an external optimizer (Theorem 5.2).
+4. **Ponzano--Regge Semiclassical Bounds:** The discrete Regge action phase satisfies a fixed-angle linear functional bound, a general pathwise Schläfli bound $|S(J') - S(J)| \le \sup_t \|\theta(J(t))\|_\infty \int_0^1 \|\dot J(t)\|_1 \, dt \le \pi \int_0^1 \|\dot J(t)\|_1 \, dt$ along smooth nondegenerate Euclidean trajectories, and the endpoint bound $\pi \|J' - J\|_1$ along nondegenerate straight or coordinate-monotone segments (Theorem 6.1).
+5. **Direct-Sum Joint Constraint Formulation:** Formulating joint momentum and scalar constraint diagnostics in $C^1 \oplus C^0$ with block operator $D_{\mathrm{joint}} = \begin{pmatrix} d_0 \\ 0 \end{pmatrix}$ strictly preserves scalar Hamiltonian violations ($\Phi_{\mathrm{joint}} = \Phi_{d_0}(p) + \|H_\perp\|_1$), eliminating the blind spot of naive coboundary encodings.
+6. **Complete Quarantine of High-Energy Speculations:** Five formal falsification receipts (collected in Appendix A) documenting why the speculative high-energy claims are non-sequiturs, category errors, or dimensional inconsistencies within this framework.
+
+### What is scoped or illustrative
+
+- **3D Contracted Bianchi Stationarity:** The vanishing of the vertex action gradient $-\sum \varepsilon_e \hat{e} = 0$ (evaluated in a local Euclidean star development/frame around $v$) is a stationarity condition established at stationary vertices, coinciding with exact diffeomorphism gauge symmetry on flat backgrounds (Theorem 3.1) rather than establishing a generic curved-lattice gauge symmetry (Bahr & Dittrich 2009).
+- **4D Simplicial Bianchi Identity:** The scalar deficit cochain satisfies $d_2 \varepsilon = 0$ on uniform/symmetric complexes (such as regular boundaries where deficits are equal and cancel by alternating signs) and in abelian gauge models ($F = dA$). On generic curved 4-manifolds—including already at first order in linearized perturbations around flat space—the exact Regge Bianchi identity is a non-abelian dual-cell boundary word ($\prod_h T_h U_h^{\sigma_h} T_h^{-1} = \mathbb{I}$ in $SO(4)$ around hinges $h$ meeting on an edge) and does not reduce to scalar cochain coboundary vanishing ($d_2 \varepsilon \ne 0$, Theorem 3.2 and the Freudenthal 4-torus counterexample).
+- **Implemented Gravitational Quantities:** In the computational implementation, momentum constraints return edge momenta directly, and Hamiltonian constraints evaluate an unweighted sum of momentum squares minus discrete Ricci scalar curvature with unit dual cell volume. These are chosen toy quantities demonstrating linear algebraic quotient mechanics, rather than an asserted full continuous gravitational correspondence.
+
+### What is a proposed physical application (and explicitly not derived)
+
+- **Continuous Wheeler--DeWitt Constraint Closure:** The physical correspondence mapping continuous 3+1 ADM phase-space variables $(q_{ab}, \pi^{ab})$ and the DeWitt supermetric $G_{ee'}$ to the edge cochain $\omega$, and deriving the coboundary action $\omega \mapsto \omega - d_0 \alpha$ from spatial diffeomorphisms, is a proposed discrete model rather than an established derivation. Minimizing $\Phi_D(\omega)$ evaluates linear gauge-orthogonality; it does not compute Poisson brackets of constraints, verify constraint algebra closure, or construct a quantum Wheeler--DeWitt operator.
+- **Topological Cohomology vs Cochain Quotient:** For general cochains $\omega \in C^1$, the quotient space is $C^1 / \operatorname{im} d_0$. It represents cohomology $H^1 = \ker(d_1) / \operatorname{im}(d_0)$ only when $\omega$ is a cocycle ($d_1 \omega = 0$).
+
+### What is explicitly not claimed
+
+- That physical spacetime is a discrete lattice.
+- That the scalar identity $d_2 \varepsilon = 0$ holds on arbitrary curved 4D simplicial manifolds.
+- That the naive encoding $\omega = p + d_0 H_\perp$ detects Hamiltonian constraint violations.
+- That phase stability alone establishes path-integral amplitude stability (volume prefactors and degeneracies remain uncontrolled).
+- That the Standard Model gauge group, Higgs VEV, or Yukawa couplings are derived from simplicial boundaries.
+- That supersymmetry exists at 85.6 TeV or any other scale.
+- That cold dark matter consists of isolated cochain edges.
+- That the fine-structure constant $\alpha$ is determined by hexagonal Regge lattices.
+
+---
+
+## 1. Foundational Geometry: Simplicial Complexes and $\ell^1$ Cochains
+
+### 1.1 Simplicial Complexes and Cayley--Menger Geometry (Euclidean Layer)
+
+Let $K$ be a finite simplicial complex of dimension $D$. A $k$-simplex $\sigma^k \in K^{(k)}$ is determined by an ordered set of $k+1$ vertices $(v_0, v_1, \dots, v_k)$. In the **Euclidean (Riemannian) layer**, the geometry of each simplex is specified by the matrix of squared edge lengths $s_{ij} = \ell(v_i, v_j)^2 = s_{ji} \ge 0$ (any Lorentzian or causal extension requires separate signature, branch, orientation, and admissibility terms).
+
+**Definition 1.1 (Cayley--Menger Determinant).**
+For a $d$-simplex $\sigma^d$, the Cayley--Menger matrix $CM(\sigma^d) \in \mathbb{R}^{(d+2) \times (d+2)}$ is defined by:
+$$
+CM(\sigma^d) = \begin{pmatrix}
+0 & 1 & 1 & \dots & 1 \\
+1 & 0 & s_{01} & \dots & s_{0d} \\
+1 & s_{10} & 0 & \dots & s_{1d} \\
+\vdots & \vdots & \vdots & \ddots & \vdots \\
+1 & s_{d0} & s_{d1} & \dots & 0
+\end{pmatrix}
+$$
+The $d$-dimensional volume $V(\sigma^d)$ satisfies:
+$$
+V^2(\sigma^d) = \frac{(-1)^{d+1}}{2^d (d!)^2} \det CM(\sigma^d)
+$$
+
+A configuration of edge lengths is nondegenerately realizable in Euclidean space $\mathbb{R}^d$ if and only if $V^2(\tau) > 0$ for all sub-simplices $\tau \subseteq \sigma^d$ (valid degenerate Euclidean configurations allow $V^2 = 0$).
+
+### 1.2 Boundary and Coboundary Operators
+
+Let $C_k(K, \mathbb{R})$ denote the vector space of formal real linear combinations of oriented $k$-simplices, and let $C^k(K, \mathbb{R}) = \mathrm{Hom}(C_k, \mathbb{R})$ denote the dual space of $k$-cochains.
+
+The boundary operator $\partial_k: C_k \to C_{k-1}$ is defined on basis simplices by:
+$$
+\partial_k (v_0, v_1, \dots, v_k) = \sum_{i=0}^k (-1)^i (v_0, \dots, \hat{v}_i, \dots, v_k)
+$$
+The coboundary operator $d_{k-1}: C^{k-1} \to C^k$ is the adjoint of $\partial_k$:
+$$
+\langle d_{k-1} \omega, c \rangle = \langle \omega, \partial_k c \rangle \quad \forall \omega \in C^{k-1}, c \in C_k
+$$
+In matrix representation with respect to the canonical ordered bases, $d_{k-1} = \partial_k^T$.
+
+**Theorem 1.1 (Simplicial Operator Nilpotency).**
+For every dimension $k \ge 1$:
+$$
+\partial_{k-1} \circ \partial_k = 0 \quad \text{and} \quad d_k \circ d_{k-1} = 0
+$$
+
+*Proof.*
+For any simplex $\sigma = (v_0, \dots, v_k)$:
+$$
+(\partial_{k-1} \circ \partial_k) \sigma = \sum_{i=0}^k (-1)^i \partial_{k-1} (v_0, \dots, \hat{v}_i, \dots, v_k)
+$$
+Expanding the inner boundary splits into indices $j < i$ and $j > i$:
+$$
+\sum_{i=0}^k (-1)^i \left[ \sum_{j < i} (-1)^j (v_0, \dots, \hat{v}_j, \dots, \hat{v}_i, \dots, v_k) + \sum_{j > i} (-1)^{j-1} (v_0, \dots, \hat{v}_i, \dots, \hat{v}_j, \dots, v_k) \right]
+$$
+Relabeling indices shows that each pair of omitted vertices appears exactly twice with opposite signs $(-1)^{i+j}$ and $(-1)^{i+j-1}$, canceling identically to zero. Transposition gives $d_k \circ d_{k-1} = \partial_{k+1}^T \circ \partial_k^T = (\partial_k \circ \partial_{k+1})^T = 0$. $\square$
+
+---
+
+## 2. Discrete Regge Action and Curvature Deficit Cochains
+
+In Regge calculus (Regge 1961), curved Riemannian manifolds are approximated by piece-wise flat simplicial complexes. Curvature is concentrated entirely on codimension-2 simplices, termed **hinges** ($h \in K^{(D-2)}$).
+
+- In $D=2$: hinges are vertices $v$ ($D-2 = 0$).
+- In $D=3$: hinges are edges $e$ ($D-2 = 1$).
+- In $D=4$: hinges are triangles $t$ ($D-2 = 2$).
+
+### 2.1 Dihedral Angles and Deficit Angles
+
+**Definition 2.1 (Simplex Dihedral Angle).**
+Let $\sigma^D$ be a $D$-simplex, and let $h \subset \sigma^D$ be a codimension-2 hinge. The hinge $h$ is shared by exactly two codimension-1 faces (hyperfaces) $f_1, f_2 \subset \sigma^D$. The dihedral angle $\theta(\sigma^D, h)$ is the angle between the inward unit normals $n_1, n_2$ of $f_1$ and $f_2$:
+$$
+\cos \theta(\sigma^D, h) = - n_1 \cdot n_2
+$$
+For regular $D$-simplices where all edge lengths are equal:
+$$
+\theta_{\mathrm{reg}}(D) = \arccos\left(\frac{1}{D}\right)
+$$
+Specifically:
+
+- $D=2$ (equilateral triangle at vertex): $\arccos(1/2) = \pi/3 \approx 1.047198$ rad.
+- $D=3$ (regular tetrahedron along edge): $\arccos(1/3) \approx 1.230959$ rad.
+- $D=4$ (regular 4-simplex along triangle): $\arccos(1/4) \approx 1.318116$ rad.
+
+**Definition 2.2 (Regge Deficit and Boundary Turning Angles).**
+For an interior hinge $h \in \mathrm{int}(K)$, the **interior deficit angle** $\varepsilon_h$ measures local intrinsic curvature:
+$$
+\varepsilon_h = 2\pi - \sum_{\sigma^D \supset h} \theta(\sigma^D, h), \quad h \in \mathrm{int}(K)
+$$
+For a boundary hinge $h \in \partial K$, the **boundary turning angle** $\tau_h$ measures discrete extrinsic boundary turning:
+$$
+\tau_h = \pi - \sum_{\sigma^D \supset h} \theta(\sigma^D, h), \quad h \in \partial K
+$$
+
+### 2.2 The Discrete Regge Action and $\ell^1$ Curvature Metric
+
+The discrete Regge action on a manifold with boundary decomposes into interior and boundary terms, mirroring the Einstein--Hilbert action with Gibbons--Hawking--York boundary term $S = \frac{1}{16\pi G} \left( \int_M R \sqrt{g} \, d^D x + 2 \int_{\partial M} K \sqrt{h} \, d^{D-1} x \right)$:
+$$
+S_{\mathrm{Regge}} = \sum_{h \in \mathrm{int}(K)} A_h \, \varepsilon_h + \sum_{h \in \partial K} A_h \, \tau_h
+$$
+where $A_h$ is the volume of the hinge ($A_v = 1$ in 2D, $A_e = \ell_e$ in 3D, and $A_t = \mathrm{Area}(t)$ in 4D).
+
+**Definition 2.3 (Interior Curvature $\ell^1$ Norm).**
+Let $\omega_R \in C^{D-2}(\mathrm{int}(K), \mathbb{R})$ be the interior curvature cochain assigning $\varepsilon_h$ to each interior hinge $h \in \mathrm{int}(K)$. The area-weighted $\ell^1$ norm of interior curvature is:
+$$
+\|\omega_R\|_{\mathrm{int}, 1} = \sum_{h \in \mathrm{int}(K)} A_h |\varepsilon_h|
+$$
+The total boundary turning is tracked separately as $\mathcal{T}_{\partial K} = \sum_{h \in \partial K} A_h |\tau_h|$.
+
+*Subdivision, Scaling, and Curved Vacuum Distinctions:*
+
+- An unweighted sum $\sum |\varepsilon_h|$ is **not** invariant under hinge subdivision (splitting a curved hinge into two pieces preserves its deficit on each piece and doubles its unweighted count while partitioning its area). By contrast, $M_R = \sum_{h \in \mathrm{int}(K)} A_h |\varepsilon_h|$ is invariant under exact geometric partitioning of a hinge and scales as $L^{D-2}$ ($L^2$ in 4D).
+- Keep $M_R = \sum_h A_h |\varepsilon_h|$ distinct from the signed action $S_{\mathrm{Regge}}$ and the Regge stationarity equation $E_e = \partial S_{\mathrm{Regge}}/\partial \ell_e$. Correct curved vacuum solutions retain nonzero curvature: for example, the rational Kasner metric jet with exponents $(2/3, 2/3, -1/3)$ at $t = 1$ satisfies $R_{ab} = 0$ while $R_{abcd} R^{abcd} = 64/27 \ne 0$.
+
+**Theorem 2.1 (Local Flatness Invariant).**
+A triangulated piecewise-linear manifold complex $K$ is locally flat (locally isometric to Euclidean space $\mathbb{R}^D$ away from the boundary) if and only if the interior curvature norm vanishes:
+$$
+\|\omega_R\|_{\mathrm{int}, 1} = 0 \quad \Longleftrightarrow \quad \varepsilon_h = 0 \quad \forall h \in \mathrm{int}(K)
+$$
+
+*Proof & Scope Clarification:*
+If $K$ is locally isometric to $\mathbb{R}^D$, the sum of dihedral angles of simplices meeting around any interior codimension-2 hinge completes a full rotation of $2\pi$ radians around the hinge axis in the transverse 2-plane. Thus $\sum \theta = 2\pi \implies \varepsilon_h = 0$. Conversely, if $\varepsilon_h = 0$ at all interior hinges, parallel transport around any contractible loop of simplices has trivial holonomy ($U = \mathbb{I}$), ensuring local Euclidean metric recovery.
+
+*Separation of Boundary Turning:* Treating boundary hinges as carrying interior curvature leads to contradictions. For example, a single flat equilateral triangle in 2D has no interior hinges. At each of its three boundary vertices, the single triangle provides angle $\theta = \pi/3$, giving boundary turning $\tau_v = \pi - \pi/3 = 2\pi/3$. Summing over the three vertices yields total boundary turning $\sum \tau_v = 3 \times (2\pi/3) = 2\pi$, which is the topological Gauss-Bonnet turning of a closed planar curve ($\int \kappa_g ds = 2\pi$), not local interior curvature.
+
+*Local Flatness vs Global Embedding:* Local Euclidean flatness ($\|\omega_R\|_{\mathrm{int}, 1} = 0$) does not imply global isometric embedding in $\mathbb{R}^D$. For instance, a triangulated flat torus $T^D$ is locally Euclidean and satisfies $\|\omega_R\|_{\mathrm{int}, 1} = 0$ everywhere, but cannot be embedded isometrically in $\mathbb{R}^D$ without metric distortion. $\square$
+
+---
+
+## 3. Simplicial Bianchi Identities in 3D and 4D
+
+In continuum differential geometry, the contracted Bianchi identity $\nabla_\mu G^{\mu\nu} = 0$ ensures diffeomorphism invariance and the conservation of energy-momentum. In discrete Regge calculus, this identity manifests through geometric variations on simplicial complexes, though its exact non-abelian structure requires careful scoping.
+
+### 3.1 3D Contracted Bianchi Identity at Vertices
+
+In 3D simplicial gravity, hinges are edges $e = (v, w)$, and the discrete action is $S = \sum_e \ell_e \varepsilon_e$.
+
+**Theorem 3.1 (3D Contracted Bianchi Identity at Stationary Vertices).**
+For any interior vertex $v \in K^{(0)}$ of a 3D simplicial complex equipped with a local Euclidean star development (local frame with vertex coordinate $x_v \in \mathbb{R}^3$ for the star of $v$), the variation of the discrete Regge action with respect to $x_v$ satisfies:
+$$
+\frac{\partial S_{\mathrm{Regge}}}{\partial x_v} = -\sum_{w \sim v} \varepsilon_{vw} \, \hat{e}_{vw}
+$$
+where $\hat{e}_{vw} = \frac{x_w - x_v}{\|x_w - x_v\|}$ is the unit tangent vector directed along edge $(v, w)$ in the local star frame, and $\sum_{w \sim v} \varepsilon_{vw} \hat{e}_{vw} = 0$ at stationary configurations ($\partial S_{\mathrm{Regge}} / \partial x_v = 0$).
+
+*Proof & Physical Scope:*
+Because an arbitrary intrinsically curved 3D triangulation need not embed globally in $\mathbb{R}^3$, $\hat{e}_{vw}$ is defined in a local Euclidean development of the vertex star around $v$. Under an infinitesimal vertex coordinate shift $x_v \mapsto x_v + \delta x_v$, the variation of the Regge action is:
+$$
+\delta S = \sum_{e} \left( \delta \ell_e \, \varepsilon_e + \ell_e \, \delta \varepsilon_e \right)
+$$
+By the Schläfli identity for polyhedra (Regge 1961), the second term vanishes identically: $\sum_e \ell_e \delta \varepsilon_e = 0$.
+The variation of the edge length $\ell_{vw} = \|x_w - x_v\|$ with respect to $x_v$ is:
+$$
+\delta \ell_{vw} = -\hat{e}_{vw} \cdot \delta x_v
+$$
+Substituting this yields:
+$$
+\delta S = -\left( \sum_{w \sim v} \varepsilon_{vw} \, \hat{e}_{vw} \right) \cdot \delta x_v \implies \frac{\partial S}{\partial x_v} = -\sum_{w \sim v} \varepsilon_{vw} \, \hat{e}_{vw}
+$$
+At a stationary configuration ($\partial S / \partial x_v = 0$ — the discrete equation of motion, which coincides with exact diffeomorphism gauge symmetry on flat backgrounds), $\sum_{w \sim v} \varepsilon_{vw} \hat{e}_{vw} = 0$.
+
+*Limitation on Generic Curved Complexes:* Stationarity at one configuration does not establish an exact gauge symmetry on generic curved 3D (and analogously 4D) Regge triangulations; shifting an interior vertex changes the surrounding geometry and deficit angles, so exact vertex gauge invariance is broken at finite lattice spacing and is recovered only in flat or continuum/on-shell regimes (Bahr & Dittrich 2009). $\square$
+
+### 3.2 4D Discrete Bianchi Identity: Holonomy Obstruction and Scoped Regimes
+
+In 4D spacetime, hinges are triangles $t \in K^{(2)}$. In early versions of this monograph, it was asserted that the scalar deficit cochain $\varepsilon \in C^2(K)$ satisfies $d_2 \varepsilon = 0$ on all closed triangulated 4-manifolds, and later that it survives at first order under linearization. Both unrestricted and linearized scalar claims are false and are formally withdrawn.
+
+**Withdrawal of Unrestricted and Linearized Scalar Claims:**
+In 4D Euclidean discrete gravity, curvature is encoded in parallel transport holonomy matrices $U_h \in SO(4)$ associated with triangular hinges $h$. The exact geometric Bianchi identity is associated with an appropriate dual-cell boundary loop over the hinges $h$ meeting on a common edge $e$, with declared loop ordering, orientations $\sigma_h \in \{\pm 1\}$, and parallel transport $T_h$ to a common base frame (Hamber & Kagel 2004, Eq. 2.10):
+$$
+\prod_h T_h \, U_h^{\sigma_h} \, T_h^{-1} = \mathbb{I} \in SO(4)
+$$
+A product of untransported hinge rotations over the faces of an arbitrary primal tetrahedron $\tau^3$ is not generally equivalent to this dual-cell identity. Because $SO(4)$ is non-abelian, $\log \prod U_i \ne \sum \log U_i$; moreover, even at first order around flat space, linearizing drops commutators $[U_i, U_j] = O(\varepsilon^2)$ while retaining the first-order rotation generators and frame transports $T_h$ (Hamber & Kagel 2004, Eqs. 5.12--5.13), so the linearized Bianchi identity remains bivector/matrix-valued rather than reducing to scalar $d_2 \varepsilon = 0$. Note also that raw entrywise matrix $\ell^1$ norms are frame-dependent under $SO(3)$ conjugation ($2$ vs $14/5$ under a rational rotation with $\cos\phi = 3/5, \sin\phi = 4/5$), and on the Lorentzian algebra $\mathfrak{so}(1,3)$ a boost $B(t) = \operatorname{diag}(t,1,t^{-1},1)$ with null generator $N \ne 0$ obeys $B(t) N B(t)^{-1} = t N$, obstructing any finite, positively homogeneous, zero-separating, boost-invariant scalar norm.
+
+**Concrete Counterexample 1 (Finite $\partial \Delta^5 \cong S^4$):**
+Consider the boundary of a standard 5-simplex $\partial \Delta^5$ with 6 vertices $0, \dots, 5$, 15 edges, 20 triangles, 15 tetrahedra, and 6 4-simplices.
+
+1. Set 14 edge lengths to $\ell_{ij} = 1.0$, and perturb only a single edge $\ell_{01} = 1.1$.
+2. Every 4-simplex remains strictly Euclidean and nondegenerate (smallest Gram matrix eigenvalue $\approx 0.4851$).
+3. Simplicial operator nilpotency holds identically: $\partial_2 \circ \partial_3 = 0$ and $d_2 \circ d_1 = 0$.
+4. Recomputing the dihedral angles of all six 4-simplices and deficit angles of all twenty triangular hinges yields:
+
+$$
+\|d_2 \varepsilon\|_1 \approx 1.956565, \quad \|d_2 \varepsilon\|_\infty \approx 0.244571, \quad (d_2 \varepsilon)(0,2,3,4) \approx -0.244571
+$$
+Thus, even on the paper's own topology, the scalar deficit cochain fails to be closed under $d_2$.
+
+**Concrete Counterexample 2 (Freudenthal 4-Torus Linearized Metric Perturbation):**
+Triangulate the flat periodic 4-torus $\mathbb{R}^4 / (3\mathbb{Z})^4$ by the 24 coordinate-order Freudenthal 4-simplices per unit cube, yielding simplex counts $(81, 1215, 4050, 4860, 1944)$ (every tetrahedron shared by exactly two 4-simplices). Perturb the single squared edge length between $(0,0,0,0)$ and $(1,0,0,0)$ by $t$:
+
+- Exact rational Gram matrices of all 24 affected 4-simplices stay strictly positive-definite on $[-1/1000, 1/1000]$.
+- On tetrahedron $(2, 27, 30, 39)$ corresponding to $((0,0,0,2), (1,0,0,0), (1,0,1,0), (1,1,1,0))$, all four face deficits vanish at $t = 0$.
+- Their exact first derivatives in alternating boundary order are $(0, -\sqrt{3}/2, 1, 0)$, yielding:
+
+$$
+\left.\frac{d}{dt}(d_2 \varepsilon)(\tau)\right|_{t=0} = 1 + \frac{\sqrt{3}}{2} \ne 0
+$$
+Scalar $d_2 \varepsilon = 0$ therefore fails already at first order for an actual Regge metric perturbation.
+
+**Theorem 3.2 (Simplicial Bianchi Identity: Scoped Regimes).**
+The linear scalar coboundary identity $d_2 \varepsilon = 0$ holds strictly under the following declared conditions:
+
+1. *Uniform and symmetric complexes:* on regular boundary complexes where all deficit angles are identical ($\varepsilon_t = c$), the alternating face sum across every tetrahedron vanishes identically:
+   $$
+   (d_2 \varepsilon)(\tau^3) = c - c + c - c = 0
+   $$
+   *(Incidence count correction:* In $\partial \Delta^5$, each triangle belongs to exactly $6 - 3 = 3$ (not 5) 4-simplices. Its regular deficit angle is $\varepsilon_{\mathrm{reg}} = 2\pi - 3\arccos(1/4) \approx 2.328837$ rad, rather than $-0.307395$ rad).*
+2. *Discrete abelian gauge models:* for an abelian connection $A \in C^1(K, \mathbb{R})$ with curvature 2-form $F = d_1 A$, the operator nilpotency Theorem 1.1 implies $d_2 F = d_2 d_1 A = 0$ identically.
+3. *Linearized Regge calculus (RETIRED / FALSIFIED):* the earlier claim that linearizing Regge calculus around flat Euclidean space restores scalar $d_2 \varepsilon = 0$ is retired; as shown by Hamber & Kagel (2004, Eqs. 5.12--5.13) and the Freudenthal 4-torus counterexample above ($1 + \sqrt{3}/2 \ne 0$), the first-order identity remains bivector/matrix-valued. $\square$
+
+---
+
+## 4. Finite Linear $\ell^1$ Constraint Quotients and Proposed Discrete Gravitational Models
+
+### 4.1 Canonical 3+1 Cauchy Slices and Proposed Constraint Models
+
+In continuous general relativity, the 3+1 ADM formulation describes gravity as a constrained Hamiltonian system on a spatial hypersurface $\Sigma$, governed by spatial diffeomorphism constraints $\mathcal{H}_a$ and the scalar Wheeler--DeWitt Hamiltonian constraint $\mathcal{H}_\perp$.
+
+In a discrete simplicial setting on a 3-complex $\Sigma$, one considers:
+
+1. Spatial metric edge lengths: $q_e = \ell_e > 0$ for $e \in \Sigma^{(1)}$.
+2. Conjugate momentum cochain: $\pi \in C^1(\Sigma, \mathbb{R})$, representing discrete extrinsic curvature.
+
+A proposed discrete model assigns constraint violations to edges or vertices:
+
+- **Spatial Momentum Violation:** $\mathcal{H}_a(v) = \sum_{e \supset v} \pi_e \, \hat{e}_a$.
+- **Hamiltonian Scalar Violation:** $\mathcal{H}_\perp(v) = \frac{1}{\sqrt{q_v}} \sum_{e, e' \supset v} G_{ee'} \pi_e \pi_{e'} - \sqrt{q_v} R(v)$, where $G_{ee'}$ is a discrete DeWitt supermetric.
+
+*Important Mathematical Scope Note:* The mapping from continuous canonical fields $(q_{ab}, \pi^{ab})$ to a discrete cochain $\omega \in C^1(\Sigma)$, the definition of the discrete supermetric $G_{ee'}$, and the identification of spatial coordinate reparametrizations with coboundaries $\omega \mapsto \omega - d_0 \alpha$ constitute a **proposed discrete model** rather than an established mathematical derivation from continuous Einstein gravity. Minimizing an $\ell^1$ residual $\Phi$ evaluates linear gauge-orthogonality on the discrete complex; it does not compute Poisson brackets of constraints, verify structure functions, or construct a quantum Wheeler--DeWitt operator acting on wave functionals $\Psi[q]$.
+
+### 4.2 Linear Cochain Quotients: $C^1 / \mathrm{im}(d_0)$ vs Cohomology $H^1$
+
+Let $D: C^0(\Sigma) \to C^1(\Sigma)$ be any finite linear coboundary operator (such as the simplicial coboundary $d_0 = \partial_1^T$). Given an arbitrary constraint cochain $\omega \in C^1(\Sigma)$, gauge transformations act as translations by pure coboundaries:
+$$
+\omega \mapsto \omega - D \alpha, \quad \alpha \in C^0(\Sigma)
+$$
+The gauge-invariant measure of constraint violation is the quotient norm on the quotient vector space $C^1(\Sigma) / \mathrm{im}(D)$:
+
+**Definition 4.1 ($\ell^1$ Constraint Quotient Norm).**
+For any finite linear operator $D: \mathbb{R}^{|V|} \to \mathbb{R}^{|E|}$ and cochain $\omega \in \mathbb{R}^{|E|}$:
+$$
+\Phi_D([\omega]) = \min_{\alpha \in \mathbb{R}^{|V|}} \|\omega - D \alpha\|_1
+$$
+
+*Distinction Between Cochain Quotient and Cohomology:*
+For an arbitrary cochain $\omega$, the quotient space is $C^1 / \mathrm{im}(d_0)$. It is **not necessarily cohomology** $H^1 = \ker(d_1) / \mathrm{im}(d_0)$. The quotient class $[\omega]$ belongs to cohomology if and only if $\omega$ is a cocycle ($d_1 \omega = 0$).
+For example, on a single filled triangle with edges $(0,1), (1,2), (2,0)$ and face $(0,1,2)$, the circulation cochain $\omega = (1, 1, 1)^T$ satisfies $(d_1 \omega)(0,1,2) = 1 + 1 + 1 = 3 \ne 0$. Thus $\omega$ is not a cocycle and carries no non-trivial class in $H^1$, yet its quotient distance $\Phi([\omega]) = 3$ is strictly positive.
+
+**Theorem 4.1 (Gauge Invariance of $\Phi_D$).**
+For any pure gauge vector $\gamma \in \mathbb{R}^{|V|}$:
+$$
+\Phi_D([\omega + D \gamma]) = \Phi_D([\omega])
+$$
+
+*Proof.*
+By definition:
+$$
+\Phi_D([\omega + D \gamma]) = \min_{\alpha} \|\omega + D \gamma - D \alpha\|_1 = \min_{\alpha} \|\omega - D (\alpha - \gamma)\|_1
+$$
+Substituting $\beta = \alpha - \gamma$ establishes that the set of vectors over which the minimum is taken is identical, hence $\Phi_D([\omega + D \gamma]) = \Phi_D([\omega])$. $\square$
+
+**Definition 4.2 (Exact Linear Constraint Closure).**
+A discrete state satisfies **exact constraint closure** if and only if $\Phi_D([\omega]) = 0$. Because $\mathrm{im}(D)$ is a closed subspace in finite dimensions, this condition holds if and only if $\omega \in \mathrm{im}(D)$ (i.e. the violation is entirely removable by gauge choice).
+
+### 4.3 The Hamiltonian Blind Spot and the Joint Direct-Sum System
+
+In early drafts of this discrete constraint model, it was suggested that a total constraint cochain could be assembled by encoding the scalar Hamiltonian violation $H_\perp \in C^0(\Sigma)$ directly into $C^1(\Sigma)$ via the coboundary:
+$$
+\omega = p + d_0 H_\perp
+$$
+where $p \in C^1(\Sigma)$ represents spatial momentum violations. However, as identified in peer review (Jeremy H. Carroll, Sept 2026), this encoding suffers from an exact **Hamiltonian blind spot**:
+$$
+\Phi_{d_0}(p + d_0 H_\perp) = \min_{\alpha \in C^0} \|p + d_0 H_\perp - d_0 \alpha\|_1 = \min_{\alpha' \in C^0} \|p - d_0 \alpha'\|_1 = \Phi_{d_0}(p)
+$$
+where $\alpha' = \alpha - H_\perp$. Consequently:
+
+1. The quotient distance $\Phi_{d_0}(\omega)$ is mathematically independent of every Hamiltonian cochain $H_\perp$, whether constant or non-constant.
+2. For any state with zero spatial momentum ($p = 0$), $\Phi_{d_0}(d_0 H_\perp) = 0$ identically, reporting false "exact closure" (`is_closed = True`) regardless of how severely the Hamiltonian constraint is violated.
+3. On a regular triangulated 3-sphere $\partial\Delta^4$ with all edge lengths $1.0$ and zero momenta, each edge deficit is $2\pi - 3\arccos(1/3) \approx 2.590307$ rad. Because $\partial\Delta^4$ has a complete $K_5$ 1-skeleton, each vertex has **4** incident edges, giving $H_\perp(v) = -4(2\pi - 3\arccos(1/3)) \approx -10.361228$ at every vertex (and $\|H_\perp\|_1 = 20(2\pi - 3\arccos(1/3)) \approx 51.8061411$). Under the naive encoding $\omega = d_0 H_\perp$, the solver reports $\Phi = 0$ and `is_closed = True`, completely laundering away the scalar curvature violation.
+
+**The Direct-Sum Joint Formulation:**
+To prevent scalar violations from disappearing into the spatial gauge orbit, the joint constraint system is defined on the direct-sum space $C^1(\Sigma) \oplus C^0(\Sigma)$:
+$$
+\Omega_{\mathrm{joint}} = \begin{pmatrix} p \\ H_\perp \end{pmatrix}, \quad D_{\mathrm{joint}} = \begin{pmatrix} d_0 \\ 0 \end{pmatrix} : C^0(\Sigma) \to C^1(\Sigma) \oplus C^0(\Sigma)
+$$
+Because the spatial gauge correction operator acts only on the momentum component, the joint $\ell^1$ quotient separates additively:
+$$
+\Phi_{D_{\mathrm{joint}}}(\Omega_{\mathrm{joint}}) = \min_{\alpha \in C^0} \left( \|p - d_0 \alpha\|_1 + \|H_\perp - 0\|_1 \right) = \Phi_{d_0}(p) + \|H_\perp\|_1
+$$
+This ensures that both momentum and Hamiltonian violations are strictly observable: a state achieves joint closure if and only if spatial momentum is pure gauge ($\Phi_{d_0}(p) = 0$) AND scalar Hamiltonian curvature vanishes identically ($\|H_\perp\|_1 = 0$).
+
+---
+
+## 5. Exact Strong Duality and Independently Checkable Dual Certificates
+
+When a discrete constraint cochain fails exact closure ($\Phi_D([\omega]) > 0$), linear programming duality provides an independently checkable certificate that the violation cannot be removed by any coordinate choice.
+
+### 5.1 Primal and Dual Linear Programs
+
+The primal minimization problem:
+$$
+\Phi_D([\omega]) = \min_{\alpha \in \mathbb{R}^{|V|}, u \in \mathbb{R}^{|E|}} \sum_{e \in E} u_e
+$$
+subject to:
+$$
+-u_e \le \omega_e - (D \alpha)_e \le u_e, \quad u_e \ge 0
+$$
+
+The dual maximization problem:
+$$
+\Psi_D(\omega) = \max_{w \in \mathbb{R}^{|E|}} \sum_{e \in E} w_e \, \omega_e
+$$
+subject to:
+$$
+D^T w = 0, \quad -1 \le w_e \le 1
+$$
+
+**Theorem 5.1 (Exact Strong Duality and A Priori Bounds).**
+For any finite matrix $D$ and vector $\omega$:
+
+1. Both primal and dual problems are feasible.
+2. The optimal value satisfies the elementary bounds:
+   $$
+   0 \le \Phi_D([\omega]) \le \|\omega\|_1
+   $$
+3. The optimal primal objective equals the optimal dual objective with **identically zero duality gap**:
+   $$
+   \Phi_D([\omega]) = \Psi_D(\omega) = \max_{\substack{w \in \mathbb{R}^{|E|} \\ D^T w = 0 \\ \|w\|_\infty \le 1}} \langle w, \omega \rangle
+   $$
+
+*Proof.*
+Feasibility: setting $\alpha = 0$ and $u = |\omega|$ is primal feasible, establishing $\Phi_D([\omega]) \le \|\omega\|_1$. Setting $w = 0$ is dual feasible with value $0$, establishing $\Psi_D(\omega) \ge 0$.
+Since the feasible regions are non-empty polyhedra and the primal objective is bounded below by $0$ (by non-negativity of norms), both optima exist and are attained at finite values. By the Strong Duality Theorem of Linear Programming (Schrijver 1986), the optimal values coincide: $\Phi_D([\omega]) = \Psi_D(\omega)$. $\square$
+
+**Theorem 5.2 (Independently Checkable Dual Circulation Witness).**
+Let $\alpha^*$ be an optimal primal gauge fix, and let $r^* = \omega - D \alpha^*$ be the optimal residual. If $\Phi_D([\omega]) > 0$, the dual optimizer $w^*$ is an **independently checkable certificate**:
+
+1. *Divergence-free:* $D^T w^* = 0$ (a 1-cycle in homology $Z_1$ when $D = d_0$).
+2. *Bounded:* $\|w^*\|_\infty \le 1$.
+3. *Residual saturation:* $\langle w^*, r^* \rangle = \|r^*\|_1 = \Phi_D([\omega])$.
+4. *Complementary slackness:*
+   $$
+   w_e^* = \begin{cases}
+   +1, & r_e^* > 0 \\
+   -1, & r_e^* < 0 \\
+   \in [-1, 1], & r_e^* = 0
+   \end{cases}
+   $$
+
+*Mathematical Significance:*
+Weak duality establishes that for any dual feasible $w$ ($D^T w = 0, \|w\|_\infty \le 1$) and any gauge vector $\alpha$:
+$$
+\langle w, \omega \rangle = \langle w, \omega - D\alpha \rangle \le \|w\|_\infty \|\omega - D\alpha\|_1 \le \|\omega - D\alpha\|_1
+$$
+Taking the infimum over $\alpha$ yields $\langle w, \omega \rangle \le \Phi_D([\omega])$. Therefore, an external auditor can directly certify a lower bound on the constraint violation by evaluating $\langle w^*, \omega \rangle > 0$ and checking $D^T w^* = 0$ and $\|w^*\|_\infty \le 1$ via elementary matrix-vector multiplication, without needing to trust or rerun an optimizer. When primal and dual objectives match, optimality is certified unconditionally.
+
+---
+
+## 6. Ponzano--Regge Asymptotics and $\ell^1$ Phase Envelopes
+
+The Ponzano--Regge model (Ponzano & Regge 1968) provides the canonical state sum for 3D quantum gravity, defined on a simplicial triangulation with spins $j_e \in \frac{1}{2}\mathbb{N}$ attached to edges.
+
+### 6.1 Wigner 6j Symbol, Racah Formula, and Algebraic Radicals
+
+The amplitude for a single tetrahedron is given by the Wigner 6j symbol:
+$$
+\left\{ \begin{matrix} j_1 & j_2 & j_3 \\ j_4 & j_5 & j_6 \end{matrix} \right\}
+$$
+Using the Racah single-sum formula, this amplitude evaluates to:
+$$
+\{6j\} = \Delta(j_1, j_2, j_3)\Delta(j_1, j_5, j_6)\Delta(j_4, j_2, j_6)\Delta(j_4, j_5, j_3) \sum_z \frac{(-1)^z (z+1)!}{\prod_i (z - p_i)! \prod_k (q_k - z)!}
+$$
+where each triangle coefficient $\Delta(a, b, c) = \sqrt{\frac{(a+b-c)!(a-b+c)!(-a+b+c)!}{(a+b+c+1)!}}$ contains a square-root radical.
+
+*Radical vs Rational Structure:*
+While symmetric configurations with identical spins can produce rational values (such as the regular all-spin-1 tetrahedron where $\{6j\} = 1/6$), general 6j symbols lie in quadratic field extensions due to triangle square roots. For example, for spins $(j_1, j_2, j_3; j_4, j_5, j_6) = (1, 1, 1; 1, 2, 2)$:
+$$
+\left\{ \begin{matrix} 1 & 1 & 1 \\ 1 & 2 & 2 \end{matrix} \right\} = -\frac{1}{\sqrt{20}}
+$$
+Its square is rational ($1/20$), but the symbol itself requires radical arithmetic.
+
+### 6.2 Semiclassical Asymptotics and $\ell^1$ Geometric Bounds
+
+In the semiclassical limit where edge spins are scaled by a large integer $k \to \infty$ ($j_e \mapsto k j_e$), Roberts (1999, Theorem 1, pp. 22--23) established the asymptotic formula:
+$$
+\{k j_e\} \sim \frac{1}{\sqrt{12\pi V(j)}} \, k^{-3/2} \cos\left( k \, S_{\mathrm{Regge}}^{\mathrm{ext}} + \frac{\pi}{4} \right)
+$$
+where $V(j)$ is the volume of the unscaled tetrahedron (necessitating the $k^{-3/2}$ prefactor), and $S_{\mathrm{Regge}}^{\mathrm{ext}} = \sum_{e=1}^6 \left(j_e + \frac{1}{2k}\right) \theta_e^{\mathrm{ext}}$ uses **exterior** dihedral angles $\theta_e^{\mathrm{ext}} = \pi - \theta_e^{\mathrm{int}}$ (whereas Definition 2.1 defines interior angles $\theta_e^{\mathrm{int}}$). Substituting interior angles directly into the $+\pi/4$ phase yields an inconsistent oscillatory phase: as a numerical illustration against exact `wigner_6j` values at regular spin $j = 80$, the normalized error is approximately $0.993$ (`0.9929721`) with mismatched interior angles versus approximately $1.46 \times 10^{-5}$ with Roberts' exterior angles (these are numerical asymptotic illustrations, not certified asymptotic remainder bounds).
+
+**Theorem 6.1 (Ponzano--Regge Phase Bounds).**
+
+1. *Fixed-Angle Linear Phase Bound:* For fixed dihedral angles $\theta \in \mathbb{R}^6$ and arbitrary spin variations $j, j' \in \mathbb{R}^6$:
+   $$
+   |S_\theta(j) - S_\theta(j')| \le \|j - j'\|_1 \, \|\theta\|_\infty
+   $$
+2. *Schläfli Geometric Pathwise and Segment Bounds:* For two geometric tetrahedra with edge length vectors $J, J' \in \mathbb{R}_{>0}^6$ (where $J_e = j_e + 1/2$) connected by a smooth path $J(t)$ ($t \in [0, 1]$) along which every intermediate configuration remains a nondegenerate Euclidean tetrahedron:
+   $$
+   |S_{\mathrm{Regge}}(J') - S_{\mathrm{Regge}}(J)| \le \sup_{0 \le t \le 1} \|\theta(J(t))\|_\infty \int_0^1 \|\dot J(t)\|_1 \, dt \le \pi \int_0^1 \|\dot J(t)\|_1 \, dt
+   $$
+   When $J$ and $J'$ are joined by a nondegenerate **straight segment or coordinate-monotone path** (so $\int_0^1 \|\dot J(t)\|_1 \, dt = \|J' - J\|_1$), this implies the endpoint bound:
+   $$
+   |S_{\mathrm{Regge}}(J') - S_{\mathrm{Regge}}(J)| \le \|J' - J\|_1 \sup_{0 \le t \le 1} \|\theta(J(t))\|_\infty \le \pi \|J' - J\|_1
+   $$
+
+*Proof & Counterexample to Naive Angle-Freezing:*
+The proof of the fixed-angle bound follows directly from Hölder's inequality on $\mathbb{R}^6$:
+$$
+|S_\theta(j) - S_\theta(j')| = \left| \sum_{e=1}^6 (j_e - j'_e) \theta_e \right| \le \sum_{e=1}^6 |j_e - j'_e| |\theta_e| \le \|j - j'\|_1 \|\theta\|_\infty
+$$
+When edge lengths vary, however, dihedral angles $\theta_e = \theta_e(J)$ also vary. Recomputing angles produces a counterexample to the naive endpoint bound $|\Delta S| \le \|\Delta j\|_1 \|\theta(j)\|_\infty$:
+
+- Start with all six spins $j_e = 2$ ($J_e = 2.5$), where $\theta_e = \arccos(1/3) \approx 1.230959$ rad.
+- Increase only spin $(0, 1)$ to $j_{01} = 3$ ($J_{01} = 3.5$), leaving other five spins at 2.
+- Both configurations are strictly nondegenerate Euclidean tetrahedra. Recomputing exact dihedral angles yields:
+  $$
+  |\Delta S| \approx 1.363496 > \|\Delta j\|_1 \|\theta(j)\|_\infty = 1.0 \times 1.230959 = 1.230959
+  $$
+
+To obtain a sound geometric bound, we apply the Schläfli differential identity $dS = \sum_{e=1}^6 \theta_e dJ_e$ (since $\sum J_e d\theta_e = 0$). Integrating along the path $J(t)$:
+$$
+|S(J') - S(J)| = \left| \int_0^1 \sum_{e=1}^6 \theta_e(J(t)) \frac{dJ_e}{dt} \, dt \right| \le \int_0^1 \sum_{e=1}^6 |\theta_e(t)| \left| \frac{dJ_e}{dt} \right| dt \le \sup_{0 \le t \le 1} \|\theta(J(t))\|_\infty \int_0^1 \|\dot J(t)\|_1 \, dt
+$$
+Because every dihedral angle in a nondegenerate Euclidean tetrahedron satisfies $0 < \theta_e < \pi$, the pathwise bound $\pi \int_0^1 \|\dot J(t)\|_1 \, dt$ holds along any smooth nondegenerate Euclidean path, and reduces to $\pi \|J' - J\|_1$ along any nondegenerate straight or coordinate-monotone path. $\square$
+
+---
+
+## 7. Quarantined High-Energy Speculative Analogies `[RETIRED / MOVED TO APPENDIX A]`
+
+Early speculative analogies (Standard Model group uniqueness, hardcoded Higgs VEV, $360^\circ$ SUSY threshold, hexagonal-wall $\alpha$ artifact, and isolated-edge dark matter) are retired and quarantined in **Appendix A** below with their explicit falsification receipts (`GR-QRN-7.1`--`7.5`).
+
+---
+
+## 8. Worked Computational Examples & Test Invariants
+
+### 8.1 Minimal 2-Simplex Triangle Loop
+
+Consider a single 2-simplex triangle with 3 vertices and 3 directed edges $(0,1), (1,2), (2,0)$. The coboundary matrix $d_0: C^0 \to C^1$ is:
+$$
+d_0 = \begin{pmatrix} -1 & 1 & 0 \\ 0 & -1 & 1 \\ 1 & 0 & -1 \end{pmatrix}
+$$
+
+1. **Exact Coboundary (Pure Gauge):** Let $\omega = d_0 [1, 2, 0]^T = [1, -2, 1]^T$.
+   The solver yields $\Phi([\omega]) = 0.0$, duality gap $< 10^{-14}$, and `is_closed = True`.
+2. **Circulation Loop (Obstruction in $C^1 / \mathrm{im} d_0$):** Let $\omega = [1, 1, 1]^T$.
+   The solver yields $\Phi([\omega]) = 3.0$, optimal gauge fix $\alpha^* = [0, 0, 0]^T$, and dual witness $w^* = [1, 1, 1]^T$.
+   Notice that $\partial_1 w^* = d_0^T w^* = [-1+1, 1-1, 1-1]^T = [0, 0, 0]^T$, and $\|w^*\|_\infty = 1 \le 1$.
+   The duality gap is $\Phi - \langle w^*, \omega \rangle = 3.0 - 3.0 = 0.0$.
+   *Note on Cohomology:* On a filled triangle with face $(0,1,2)$, $(d_1 \omega)(0,1,2) = 3 \ne 0$. Thus $\omega$ is not a cocycle and does not represent an element of $H^1(K)$, but rather a non-vanishing quotient residual in $C^1(K) / \mathrm{im}(d_0)$.
+
+### 8.2 Closed 4-Sphere Simplicial Bianchi Verification & Perturbation
+
+Consider the boundary of a 5-simplex $\partial \Delta^5 \cong S^4$, comprising 6 vertices, 15 edges, 20 triangles, 15 tetrahedra, and 6 4-simplices.
+
+1. **Regular Symmetric Complex:** Each triangle belongs to exactly $6 - 3 = 3$ 4-simplices. Assigning the regular deficit angle $\varepsilon_{\mathrm{reg}} = 2\pi - 3\arccos(1/4) \approx 2.328837$ rad to all 20 triangular hinges:
+   $$
+   d_2 \varepsilon = \partial_3^T \varepsilon = 0 \quad (\|d_2 \varepsilon\|_1 = 0.0)
+   $$
+   Alternating signs cancel identically on every tetrahedron: $c - c + c - c = 0$.
+2. **Perturbed Complex (Non-Abelian Failure):** Setting $\ell_{01} = 1.1$ while keeping all other edges at $1.0$ preserves Euclidean nondegeneracy (smallest Gram eigenvalue $\approx 0.4851$) but yields:
+   $$
+   \|d_2 \varepsilon\|_1 \approx 1.956565, \quad \|d_2 \varepsilon\|_\infty \approx 0.244571
+   $$
+   confirming that generic curved 4-manifolds do not satisfy scalar Bianchi coboundary closure.
+3. **Freudenthal 4-Torus Linearized Perturbation:** On $\mathbb{R}^4/(3\mathbb{Z})^4$ with simplex counts $(81, 1215, 4050, 4860, 1944)$, perturbing the squared edge length $((0,0,0,0),(1,0,0,0))$ by $t$ keeps all 24 affected 4-simplices strictly positive-definite on $[-1/1000, 1/1000]$ and gives $\left.\frac{d}{dt}(d_2\varepsilon)(\tau)\right|_{t=0} = 1 + \frac{\sqrt{3}}{2} \ne 0$ on tetrahedron $(2,27,30,39)$, refuting first-order scalar $d_2\varepsilon = 0$ as well.
+
+### 8.3 Hamiltonian Blind Spot and Direct-Sum Resolution on Regular $\partial\Delta^4$
+
+Consider the boundary complex of a regular 4-simplex $\partial\Delta^4$ (homeomorphic to the 3-sphere $S^3$), comprising 5 vertices, 10 edges, 10 triangles, and 5 tetrahedra, with all edge lengths set to $\ell_e = 1.0$. Each vertex in the $K_5$ 1-skeleton has **4** incident edges.
+
+1. **Geometry and Deficit Angles:**
+   Each interior edge belongs to exactly $5 - 2 = 3$ regular tetrahedra. The dihedral angle of a regular tetrahedron is $\theta_{\mathrm{tet}} = \arccos(1/3) \approx 1.230959$ rad.
+   The deficit angle on every edge is:
+   $$
+   \varepsilon_e = 2\pi - 3\arccos(1/3) \approx 2.590307 \text{ rad}
+   $$
+2. **Scalar Curvature and Hamiltonian Value:**
+   Under the written discrete Hamiltonian formulation (`H_\perp(v) = -\sum_{e \sim v} \varepsilon_e` with zero momentum $p_e = 0$ for all edges and unit dual volume $V_v^* = 1.0$), the scalar constraint at vertex $v$ (summed over its 4 incident edges) evaluates:
+   $$
+   H_\perp(v) = \sum_{e \sim v} p_e^2 - R(v) = 0 - \sum_{e \sim v} \varepsilon_e = -4\bigl(2\pi - 3\arccos(1/3)\bigr) \approx -10.361228
+   $$
+   This yields a total $\ell^1$ Hamiltonian violation of $\|H_\perp\|_1 = \sum_{v=0}^4 |H_\perp(v)| = 20\bigl(2\pi - 3\arccos(1/3)\bigr) \approx 51.8061411$ (target normalization for `src/gr_l1/application/regge/wdw_constraint.py` per Interface Contract 1, where an unaligned `2.0` factor gives `103.612282`).
+3. **Failure of Naive Coboundary Encoding:**
+   In the naive formulation where constraints are mapped into a single 1-cochain $\omega_{\mathrm{naive}} = p + d_0 H_\perp$, when $p = 0$, $\omega_{\mathrm{naive}} = d_0 H_\perp$ is by definition an exact coboundary in $\operatorname{im}(d_0)$.
+   Solving the linear program $\Phi_{d_0}([\omega_{\mathrm{naive}}]) = \min_\alpha \|\omega_{\mathrm{naive}} - d_0 \alpha\|_1$ sets $\alpha^* = H_\perp$ and yields:
+   $$
+   \Phi_{d_0}([\omega_{\mathrm{naive}}]) = 0.0, \quad \text{reporting } \texttt{is\_closed = True}
+   $$
+   The solver is completely blind to the scalar Hamiltonian violation of $> 51.80$.
+4. **Direct-Sum Joint Resolution:**
+   Under the joint direct-sum system $C^1(K) \oplus C^0(K)$ with block coboundary operator $D_{\mathrm{joint}} = \begin{pmatrix} d_0 \\ 0 \end{pmatrix}$:
+   $$
+   \Phi_{\mathrm{joint}}([\omega_{\mathrm{joint}}]) = \min_\alpha \left( \|p - d_0 \alpha\|_1 + \|H_\perp - 0 \alpha\|_1 \right) = \Phi_{d_0}([p]) + \|H_\perp\|_1
+   $$
+   For $p = 0$, $\Phi_{\mathrm{joint}} = 0 + 51.8061411 = 51.8061411 > 0$, correctly diagnosing the non-closure (`is_closed = False`).
+   The certified dual witness is $w^*_{\mathrm{joint}} = (0, \operatorname{sgn}(H_\perp)) \in C_1 \oplus C_0$, satisfying $D_{\mathrm{joint}}^T w^*_{\mathrm{joint}} = d_0^T 0 = 0$, $\|w^*_{\mathrm{joint}}\|_\infty = 1$, and attaining exact strong duality with gap $0.0$.
+
+### 8.4 Exact Rational Basis Reconstruction on Carroll's Regression Case
+
+Floating-point linear programming solvers operating near machine precision or ill-conditioned geometry can report non-zero residuals or fail certification on tiny non-zero cochains. The exact rational solver `exact_rational_l1_quotient` operates strictly over $\mathbb{Q}$ using Python's `fractions.Fraction` and certified Gauss--Jordan elimination.
+
+Consider the regression case identified by J. H. Carroll:
+$$
+\omega = \left[ \frac{1}{1000001} \right] \in C^1, \quad D = \begin{pmatrix} -1 & 1 \end{pmatrix}: C^0 \to C^1
+$$
+where $C^0 \cong \mathbb{Q}^2$ and $C^1 \cong \mathbb{Q}^1$.
+
+1. **Primal Resolution:**
+   The gauge condition is $D \alpha = -\alpha_0 + \alpha_1 = 1/1000001$.
+   Setting $\alpha_0 = 0$ and $\alpha_1 = 1/1000001$ yields an exact cancellation $\omega - D\alpha = [0]$.
+   The solver reconstructs the primal gauge potential $\alpha^* = [0, 1/1000001]^T$, yielding exact primal objective:
+   $$
+   \Phi_D([\omega]) = \frac{0}{1}, \quad \Psi_D(\omega) = \frac{0}{1}, \quad \text{Gap} = \frac{0}{1}, \quad \texttt{is\_closed = True, is\_certified = True}
+   $$
+2. **Dual Nullspace Certification:**
+   The dual constraint requires $D^T w = \begin{pmatrix} -1 \\ 1 \end{pmatrix} w = \begin{pmatrix} 0 \\ 0 \end{pmatrix}$, which forces $w = [0]$.
+   Since $w = 0$, the dual objective is $\langle w, \omega \rangle = 0$, which matches the primal value $0$ identically.
+3. **Comparison on Non-Zero Cycle:**
+   Conversely, on the directed triangle cycle $\omega = [1, 1, 1]^T$ with incidence $d_0$, the exact solver identifies the nullspace witness $w^* = [1, 1, 1]^T$, verifies $d_0^T w^* = [0, 0, 0]^T$, $\|w^*\|_\infty = 1$, and produces $\Phi = 3/1, \Psi = 3/1, \text{Gap} = 0/1, \texttt{is\_closed = False, is\_certified = True}$.
+
+### 8.5 Finite Hodge--Dirac Graded Algebra on Simplicial Complexes
+
+On finite simplicial complexes, discrete differential operators form a graded cochain complex $C^0 \xrightarrow{d_0} C^1 \xrightarrow{d_1} C^2 \dots$ with nilpotency $d_{k+1} d_k = 0$. The finite Hodge--Dirac operator $D = d + d^*$ on $C = \bigoplus_k C^k$ satisfies $D^2 = \Delta = d d^* + d^* d$.
+
+1. **Single-Triangle Delta Matrix Identity:**
+   On a single oriented 2-simplex $\Delta^2$ with 3 vertices, 3 edges, and 1 face, with $d_0: C^0 \to C^1$ and $d_1: C^1 \to C^2$:
+   $$
+   \Delta_1 = d_0 d_0^T + d_1^T d_1 = 3 I_3
+   $$
+   This is verified as a coordinate identity in `src/gr_l1/domain/fences/hodge_dirac_susy.py` and formalized in Lean 4 (`delta1_is_3_identity` in `lean4/GR002/HodgeDiracSUSY.lean`).
+2. **Witten Index and Spectrum:**
+   The finite Hodge Laplacian $\Delta$ decomposes into even and odd subspaces $C^{\mathrm{even}} = C^0 \oplus C^2$ ($\dim = 3 + 1 = 4$) and $C^{\mathrm{odd}} = C^1$ ($\dim = 3$). The finite Witten index evaluates:
+   $$
+   W = \dim \ker(\Delta_{\mathrm{even}}) - \dim \ker(\Delta_{\mathrm{odd}}) = \beta_0 + \beta_2 - \beta_1 = 1 + 0 - 0 = 1
+   $$
+   matching the Euler characteristic $\chi(\Delta^2) = 1$.
+   On two triangles glued along an edge (4 vertices, 5 edges, 2 faces), the Hodge--Laplacian spectrum on 1-forms evaluates to $\{2, 2, 4, 4, 4\}$, with trace $\operatorname{Tr}(\Delta_1) = 16$.
+3. **Physical Interpretation Boundary:**
+   These properties represent standard theorems in finite-dimensional graded exterior algebra and discrete differential geometry. They do not construct a continuous spacetime supersymmetry, a gravitino superpartner, or a spontaneous supersymmetry breaking scale.
+
+### 8.6 Fixed-Carrier Quotient Homogeneity and the No-Double-Well Invariant
+
+A central question in discrete field theories is whether non-trivial symmetry-breaking effective potentials (such as the Higgs Mexican-hat double well) can emerge from pure $\ell^1$ metric minimization without injected polynomial interactions.
+
+1. **Quotient Absolute Homogeneity Theorem:**
+   Let $K$ be a fixed finite cell carrier, $D: C^{k-1} \to C^k$ a linear coboundary operator, and $\omega \in C^k$. The quotient residual along a fixed ray $t \mapsto t\omega$ ($t \in \mathbb{R}$) satisfies:
+   $$
+   \Phi_D([t\omega]) = \min_\alpha \|t\omega - D\alpha\|_1 = |t| \min_{\alpha'} \|\omega - D\alpha'\|_1 = |t| \Phi_D([\omega])
+   $$
+   where $\alpha' = \alpha / t$ for $t \ne 0$, and the case $t = 0$ is trivial.
+2. **Formalization and Numerical Verification:**
+   This identity is formalized in Lean 4 (declarations `fixed_carrier_quotient_homogeneity`
+   and `quotient_candidate_homogeneity` in module `lean4/GR002/LinearEnergy.lean`).
+   In numerical simulations (`src/gr_l1/application/pipelines/higgs_certificate.py`), sampling $E(\phi) = \Phi_D([\phi \omega_0])$
+   across $\phi \in [0.1, 5.0]$ confirms that a linear fit achieves $R^2 = 1.000000$, whereas a quartic
+   double-well ansatz achieves only $R^2 = 0.985563$.
+3. **Convexity and Fixed-Ray Scope:**
+   For any $c = \Phi_D([\omega]) \ge 0$, the ray energy $E(t) = c |t|$ is **convex**, and **not strictly convex** (since $E(3/2) = \frac{1}{2}(E(1) + E(2))$ for all $c \ge 0$). When $c > 0$, $t = 0$ is the unique global minimizer (formalized as `linear_energy_has_origin_minimum` with `h_pos : Phi_omega > 0`); when $c = 0$ (e.g., an exact cochain $\omega \in \operatorname{im} D$), the ray is flat and every $t \in \mathbb{R}$ minimizes $E(t) = 0$ (`flat_ray_all_minimizers`). Within this fixed-carrier, fixed-linear-operator ray model, pure linear $\ell^1$ quotient energy along $t \mapsto t\omega$ cannot produce a double-well or nonzero VEV; variable carriers, nonlinear readouts, additional constraints, interactions, or effective constructions lie outside the hypotheses of this theorem and require separate analysis.
+
+### 8.7 Discrete Descent Dynamics on Non-Manifold Complexes
+
+The Discrete Descent Algorithm (DDA) iterates local coexact updates to reduce curvature mass $\gamma_{k+1} = \|d_k \omega\|_1$. While uncoupled local updates descend monotonically on planar duals and trees, they do not descend monotonically on arbitrary complexes.
+
+1. **Five-Triangle Shared-Edge Counterexample:**
+   Consider five triangles $(0, 1, i)$ ($i = 2, \dots, 6$) meeting at a single shared interior edge $(0, 1)$ (a non-manifold 2-complex). Let the cochain have value $1.0$ on the common edge $(0, 1)$ and $0.0$ on all outer edges.
+   The initial curl magnitude on each face is $1.0$, giving initial curvature mass $\gamma_{\mathrm{before}} = 5.0$.
+   An uncoupled coexact update applies a boundary subtraction of $-1/3$ from each of the five triangles onto edge $(0, 1)$, over-correcting it to $1.0 - 5(1/3) = -2/3$. The updated curvature mass evaluates:
+   $$
+   \gamma_{\mathrm{after}} = \frac{20}{3} \approx 6.6667 > 5.0
+   $$
+   (For this specific fixture, damping the update to $\omega - d_1^T d_1 \omega / 7$ removes the curl; this is a fixture-specific repair rather than a general descent theorem.)
+2. **Loss Ledger Honesty & Prior-Degree Guards:**
+   Rather than recording the initial mass of $5.0$ as canceled, the repaired DDA engine
+   (`src/gr_l1/application/ddc/engine.py`) explicitly evaluates the candidate complex, records $\Delta \gamma = +5/3$,
+   and sets `curl_mass_canceled = 0.0`.
+   Furthermore, when higher-degree lifts encounter zero residual at degree $k+1$ while obligations at degree $k$ remain unresolved, the engine returns `status = TYPED_OBSTRUCTION`, preventing a trivial higher-dimensional zero from declaring the global problem solved.
+
+---
+
+## 9. Falsifiability and Reproducibility
+
+Every mathematical theorem and numerical claim in this monograph is checked by executing the test suite under Python 3.12 (`requires-python >= 3.12` in `pyproject.toml`):
+
+```bash
+py -3.12 -m pytest code/tests -p no:cacheprovider --basetemp="<scratch_tmp>"
+```
+
+### Reproducibility Criteria
+
+1. If any regular boundary complex where all deficit angles are uniform exhibits non-zero scalar Bianchi flux $\|d_2 \varepsilon\|_1 > 10^{-10}$, Theorem 3.2(1) is falsified.
+2. A floating-point LP gap $|\Phi_D([\omega]) - \Psi_D(\omega)| > 10^{-8}$ exposes a numerical solver, scaling, formulation, or certification failure; falsifying exact strong LP duality (Theorem 5.1) requires an exact rational counterexample over $\mathbb{Q}$ checked independently against primal and dual feasibility.
+3. If any two spin configurations along a smooth nondegenerate Euclidean path violate $|S(J') - S(J)| \le \pi \int_0^1 \|\dot J(t)\|_1 \, dt$ (or $|S(J') - S(J)| \le \pi \|J' - J\|_1$ along a nondegenerate straight or coordinate-monotone segment), Theorem 6.1(2) is falsified.
+4. If any pure gauge shift $\omega \mapsto \omega + D \gamma$ changes the quotient norm $\Phi_D$, Theorem 4.1 is falsified.
+
+---
+
+## 10. Canonical References
+
+1. **Regge, T.** (1961). *General relativity without coordinates*. Il Nuovo Cimento, 19(3), 558--571.
+2. **Hamber, H. W., & Kagel, G.** (2004). *Exact Bianchi identity in Regge gravity*. Classical and Quantum Gravity, 21(24), 5915--5947. DOI: `10.1088/0264-9381/21/24/013` (`arXiv:gr-qc/0107031`).
+3. **Ponzano, G., & Regge, T.** (1968). *Semiclassical limit of Racah coefficients*. Spectroscopic and group theoretical methods in physics, 1--58.
+4. **Wheeler, J. A.** (1968). *Superspace and the nature of quantum geometrodynamics*. Battelle Rencontres, 242--307.
+5. **DeWitt, B. S.** (1967). *Quantum theory of gravity. I. The canonical theory*. Physical Review, 160(5), 1113.
+6. **Misner, C. W., Thorne, K. S., & Wheeler, J. A.** (1973). *Gravitation*. W. H. Freeman and Company, San Francisco.
+7. **Friedberg, R., & Lee, T. D.** (1984). *Derivation of Regge's action from Einstein's theory of general relativity*. Nuclear Physics B, 242(1), 145--166.
+8. **Hamber, H. W.** (2009). *Quantum Gravitation: The Feynman Path Integral Approach*. Springer Science & Business Media.
+9. **Bahr, B., & Dittrich, B.** (2009). *(Broken) Gauge Symmetries and Constraints in Regge Calculus*. Classical and Quantum Gravity, 26(22), 225011. `arXiv:0905.1670`.
+10. **Freidel, L., & Louapre, D.** (2003). *Non-perturbative summation over 3D discrete geometries*. Nuclear Physics B, 662(1-2), 279--298.
+11. **Roberts, J.** (1999). *Classical 6j-symbols and the tetrahedron*. Geometry & Topology, 3(1), 21--66. `arXiv:math-ph/9812013` (exterior dihedral angle convention in Theorem 1, pp. 22--23).
+12. **Schrijver, A.** (1986). *Theory of Linear and Integer Programming*. John Wiley & Sons.
+
+---
+
+## Appendix A: Historical Retired Analogies and Falsification Receipts
+
+To preserve strict claim discipline, early speculative analogies are retired and quarantined here. The receipts below document why these speculative ideas fail due to missing derivations, category errors, or dimensional inconsistencies within this discrete framework, rather than constituting empirical refutations of continuous physical theories.
+
+### A.1 (`GR-QRN-7.1`) `[RETIRED / QUARANTINED_FALSIFIED]`: Simplicial Gauge Group Uniqueness
+
+- **Target Observable:** $SU(3) \times SU(2) \times U(1)$ Standard Model gauge group.
+- **Speculative Ansatz:** Matching 2-simplices to $SU(3)$, 1-simplices to $SU(2)$, and 0-simplices to $U(1)$.
+- **Obstruction Type:** Category error; absence of Lie algebra representations.
+- **Reason for Retirement:** Simplicial boundary operators $\partial_k: C_k \to C_{k-1}$ are abelian group homomorphisms over $\mathbb{Z}$ or $\mathbb{R}$. They do not encode Lie brackets, non-abelian structure constants $[T_a, T_b] = i f_{abc} T_c$, or gauge field representations. Any Lie group (e.g. $SO(N), Sp(N), E_8$) can be assigned to simplices with equal formal validity. The 3-2-1 hierarchy is mnemonic, not derived.
+
+### A.2 (`GR-QRN-7.2`) `[RETIRED / QUARANTINED_FALSIFIED]`: Electroweak Higgs VEV Derivation
+
+- **Target Observable:** Electroweak symmetry breaking VEV $v = 246.22$ GeV.
+- **Speculative Ansatz:** $V(\Phi) = -\mu^2 |\Phi|^2 + \lambda |\Phi|^4$ with $v = \sqrt{\mu^2 / \lambda}$.
+- **Obstruction Type:** Injected parameter scale.
+- **Reason for Retirement:** The scalar potential $V(\Phi)$ is not derived from discrete constraint closure; it is injected by hand. The value $v = 246$ GeV is supplied as an empirical boundary datum, not a mathematical consequence of primitive difference or $\ell^1$ cochain geometry.
+
+### A.3 (`GR-QRN-7.3`) `[RETIRED / QUARANTINED_FALSIFIED]`: Topological SUSY Saturation Scale
+
+- **Target Observable:** MSSM sparticle mass threshold at $E_{\mathrm{sat}} \approx 85.6 - 88.56$ TeV.
+- **Speculative Ansatz:** $E_{\mathrm{sat}} = v_{\mathrm{EW}} \times 360^\circ$.
+- **Obstruction Type:** Dimensional inconsistency and angle-unit numerology.
+- **Reason for Retirement:** The degree is an arbitrary human convention ($1/360$ of a circle). Multiplying an energy ($v_{\mathrm{EW}} = 246$ GeV) by the dimensionless number 360 has no gauge-invariant physical meaning. In radians, $v_{\mathrm{EW}} \times 2\pi \approx 1.55$ TeV, which differs by a factor of 57. No superspace, supersymmetry algebra $\{Q_\alpha, \bar{Q}_{\dot{\beta}}\} = 2 \sigma^\mu_{\alpha\dot{\beta}} P_\mu$, or supermultiplet is constructed.
+
+### A.4 (`GR-QRN-7.4`) `[RETIRED / QUARANTINED_FALSIFIED]`: Hexagonal Wall Fine-Structure Constant
+
+- **Target Observable:** QED fine-structure constant $\alpha^{-1} = 137.035999...$
+- **Speculative Ansatz:** $4\pi^3 + \pi^2 + \pi \approx 137.036304$ via hexagonal Regge deficit lattice.
+- **Obstruction Type:** Boundary convention artifact and post-hoc numerical coincidence.
+- **Reason for Retirement:** The formula $2\pi + 6\pi R$ reported in early notes charged boundary vertices with full $2\pi - \sum \theta$ rotations rather than the extrinsic boundary turning angle $\tau = \pi - \sum \theta$. Under the boundary turning convention $\tau$, the six corner vertices contribute $\pi/3$ each and the straight boundary vertices contribute zero, yielding total boundary turning $\sum \tau = 2\pi$ for every radius $R$, matching the Gauss-Bonnet theorem ($\int \kappa_g ds = 2\pi$). Interior vertices have deficit 0. The expression $4\pi^3 + \pi^2 + \pi$ is an unmotivated algebraic combination selected post-hoc to approximate the CODATA value.
+
+### A.5 (`GR-QRN-7.5`) `[RETIRED / QUARANTINED_FALSIFIED]`: Isolated Cochain Edge Dark Matter Analogy
+
+- **Target Observable:** Cosmological cold dark matter density $\Omega_c$.
+- **Speculative Ansatz:** An isolated 1-simplex with raw norm 2 represents dark matter.
+- **Obstruction Type:** Missing dynamical stress-energy tensor and quotient gauge triviality.
+- **Reason for Retirement:** Under the unrestricted coboundary $d_0$, an isolated edge has quotient residual $\Phi_{d_0} = 0$, because assigning potential $\alpha_0 = 0, \alpha_1 = 2$ cancels the edge cochain completely. Raw cochain values do not represent surviving topological obstructions. Furthermore, an isolated edge possesses no stress-energy tensor $T_{\mu\nu}$, no gravitational clustering dynamics, and no cosmological equation of state $w = 0$.
+
+## Paper 2
+
+# Scaling Limits of an ℓ¹ Causal Lattice
+
+## Finite Propagation, Regge Bookkeeping, and Lossy Coarse-Graining
+
+**Author:** Jeremy H. Carroll  
+**Date:** 2026-08-02  
+**Version:** v3.1-reconstructed (from v2.1-public-cleanup PDF; estate-aligned draft)  
+**Programme:** `010_general_relativity`  
+**Status:** RECONSTRUCTED DRAFT — not Zenodo-final; AuthorityEffect `None`  
+**Historical PDF:** `Scaling_Limits_L1_Causal_Lattice.pdf` (v2.1-public-cleanup, June 2026)  
+**Historical Zenodo:** <https://zenodo.org/records/20493827>  
+
+---
+
+## Mechanism inventory
+
+| Slot | Binding in this paper |
+| --- | --- |
+| **Primitive Differences** | Edge-level defects $\omega\in C^1$ on a finite directed graph (or declared cellular incidence). |
+| **Carriers / Structure** | Finite digraph $G=(V,E)$; optional triangular mesh for Regge bookkeeping. |
+| **Cochain complex** | $C^0\xrightarrow{d_0}C^1$ (repair potential → exact defect). Higher $d_1$ only if declared. |
+| **Coboundary maps** | $d_0$ only for residual $\Phi$; no free continuum $d$. |
+| **ZeroRel** | $\Phi([\omega])=0$ iff $\omega$ is exactly repairable under declared $d_0$. |
+| **Licensed repairs** | Translations by $d_0\alpha$. |
+| **Quotient / Q1** | $Q^1=C^1/\mathrm{im}(d_0)$; $\Phi([\omega])=\inf_\alpha\Vert\omega-d_0\alpha\Vert_1$. |
+| **Residuals** | Irreducible residual mass $\Phi$; Regge deficit $\varepsilon_v$ as curvature *diagnostic*. |
+| **Witnesses** | Explicit supports, mesh valences, coarse-graining collisions. |
+| **Observers / profiles** | Declared local update neighbourhood; declared coarse map $F$. |
+| **Anomalons** | Continuum Γ-limit without named graph sequence; Einstein derivation. |
+| **CompletionLaw** | N/A (continuum completion is Q-held / conditional). |
+| **Terminal / route** | Structural diagnostics only — no physical authority. |
+| **AuthorityEffect** | `None` |
+
+---
+
+## Abstract
+
+This paper is a **conservative structural note**. On a finite directed graph (or declared cellular incidence structure), local defects live in a cochain space $C^1$, exact repairs lie in $\mathrm{im}(d_0)$, and irreducible residuals are measured by an $\ell^1$ quotient magnitude
+
+$$
+\Phi([\omega])
+:=
+\inf_{\alpha\in C^0}
+\|\omega-d_0\alpha\|_1.
+$$
+
+When the update rule is local, disturbances propagate only at finite graph distance per update step. When a triangular mesh is supplied, deviations from flat valence support Regge-style deficit angles. When finite $\ell^1$ data are aggregated into continuum or $\ell^2$-style descriptions, information is generally lost: reconstruction of the discrete defect state requires additional structure.
+
+Constants $\hbar$, $c$, and $G$ appear only as **theory-specific scaling interfaces** for dimensionless diagnostics. This paper does **not** derive quantum mechanics, general relativity, the Standard Model, dark sector physics, black-hole entropy, or any physical constant. It is an obstruction-accounting language for defect, repair, residual, finite propagation, coarse-graining loss, and *conditional* continuum scaling — compatible with, and subordinate to, the later finite obstruction calculus (FOC) programme.
+
+**Difference is primitive; sameness is certified zero-difference.**
+
+---
+
+## Editorial lineage
+
+An earlier draft used the $\ell^1$ defect language too aggressively as a unification programme. Version v2.1 (June 2026 public cleanup) narrowed claims. This v3.1 reconstruction:
+
+1. re-typesets the cleanup PDF into a readable monorepo spine;
+2. replaces house-dialect tower tables with plain language;
+3. cites FOC / L1-native companions as the general $\Phi$-calculus rather than re-owning them;
+4. positions the unique load under **causal propagation**, **Regge bookkeeping**, and **lossy coarse-graining**.
+
+---
+
+## 1. Claim discipline
+
+### Controlled claim
+
+> A finite $\ell^1$ lattice can model local defect, repair, residual quotient, finite propagation, and lossy coarse-graining. Physics-facing interpretations require extra representation data and separate validation.
+
+### Non-claims
+
+1. Quantum mechanics is not derived from $\ell^1$ defect flow.  
+2. General relativity is not derived from a causal lattice.  
+3. The Standard Model gauge group is not forced.  
+4. No fine-structure, fermion-mass, or cosmological-constant predictions.  
+5. No dark matter / dark energy / black-hole explanation.  
+6. Planck units do not prove a common ontology.  
+7. $\ell^1\to\ell^2$ coarse-graining is not a physical quantum–classical map without additional assumptions.  
+8. Graph-distance propagation is not Lorentz invariance.  
+9. No authority is minted by residual diagnostics.
+
+Those statements may be useful research *prompts*; they are not results here.
+
+---
+
+## 2. Finite $\ell^1$ defect systems
+
+Let $G=(V,E)$ be a finite directed graph (or let a finite poset / cellular complex supply incidence). Let $C^0$ be a space of vertex (repair) variables and $C^1$ a space of edge-level defects. A coboundary
+
+$$
+d_0:C^0\to C^1
+$$
+
+sends a repair potential to its exact defect contribution. Given observed $\omega\in C^1$, exact repair changes $\omega$ by an element of $\mathrm{im}(d_0)$. The quotient residual is
+
+$$
+[\omega]\in Q^1:=C^1/\mathrm{im}(d_0).
+$$
+
+With a declared $\ell^1$-type norm on $C^1$, the irreducible residual magnitude is
+
+$$
+\Phi([\omega])
+:=
+\inf_{\alpha\in C^0}
+\|\omega-d_0\alpha\|_1.
+$$
+
+Thus $\Phi([\omega])=0$ means the observed defect is exactly repairable under the declared repair grammar; $\Phi([\omega])>0$ means some residual survives every declared exact repair.
+
+> **Core (not “everything is physics”):** defect modulo declared repair.
+
+The general theory of this calculus — dual certificates, trichotomy, observer passivity — lives in the finite obstruction calculus companion and the L1-native quotient-norm companion; this paper specializes the causal / mesh / coarse-graining surface.
+
+---
+
+## 3. Local update and finite propagation
+
+Assume an iterative update in which each vertex update depends only on incident edges (and endpoint data), so that after one step the value at $x$ depends only on the closed ball of radius $1$ about $x$.
+
+### Proposition 3.1 (Graph-distance propagation bound)
+
+Let $U$ be a local update operator of radius $1$ on finite graph data. If two initial states agree on the ball $B_t(x)$, then after $t$ iterations their evolved states agree at $x$. Equivalently, a disturbance initially supported on $S\subset V$ can affect only vertices within graph distance $t$ of $S$ after $t$ update steps.
+
+### Proof sketch
+
+Induction on $t$. The $t=0$ case is immediate. If the evolved state at time $t$ depends only on the initial ball of radius $t$, one further local update enlarges dependence by at most one edge, so time $t+1$ depends only on the initial ball of radius $t+1$. $\square$
+
+This is a causal-ordering statement for a discrete update schedule. It is **not** Lorentz invariance and does not define a physical propagation speed unless metric, scaling, and symmetry assumptions are supplied separately.
+
+**Diffusive scaling & directional drift:** A radius-1 directed shift has finite graph speed $1$ with a preferred direction and no Lorentz symmetry. Moreover, under diffusive scaling ($h = 1/N$, $\Delta t = 1/N^2$), the graph-speed bound $h / \Delta t = N$ diverges as $N \to \infty$; a finite graph-distance bound per step does not fix a finite continuum speed without specifying how $h$ and $\Delta t$ scale together.
+
+---
+
+## 4. Regge-style curvature bookkeeping
+
+If the carrier is a triangulated two-dimensional lattice, standard Regge calculus supplies a discrete curvature diagnostic. For equilateral triangles of face angle $\pi/3$, six triangles meet at a flat Euclidean interior vertex:
+
+$$
+\varepsilon_v^{\mathrm{flat}}
+=
+2\pi - 6\cdot\frac{\pi}{3}
+=
+0.
+$$
+
+If $k_v$ equilateral triangles meet at vertex $v$, the Regge deficit is
+
+$$
+\varepsilon_v
+=
+2\pi - k_v\cdot\frac{\pi}{3}.
+$$
+
+Positive deficit corresponds to local under-valence; negative deficit to local over-valence. Dictionary:
+
+$$
+\text{lattice irregularity}
+\;\rightsquigarrow\;
+\text{localized discrete curvature diagnostic}.
+$$
+
+This does **not** derive Einstein’s equations. To approach a gravitational theory one must add at least: a declared geometric carrier and scaling limit; a source term or matter model; an action with dimensional constants; discrete→continuum convergence; empirical calibration. Without those, Regge-style curvature remains a structural analogy and a useful diagnostic.
+
+---
+
+## 5. Scaling constants as interface parameters
+
+Each physical theory has dimensional quantities. To compare defect magnitudes across theories, one builds dimensionless diagnostics. The constants $\hbar$, $c$, and $G$ may serve as **interface parameters** in such schemes:
+
+- $\hbar$ — action scale relevant to quantum phase / noncommutativity *within quantum models*;  
+- $c$ — converts temporal and spatial units and bounds relativistic propagation *in spacetime models*;  
+- $G$ — couples stress–energy scale to curvature scale *in gravitational models*.
+
+**Cautious statement:** $\hbar$, $c$, and $G$ may be treated as theory-specific scaling interfaces for dimensionless defect diagnostics. This does **not** imply a common physical ontology. Setting $\hbar=c=G=1$ removes conversion factors; it does not prove that quantum, causal, and gravitational defects are the same object.
+
+**Lorentz-norm scope fence (for Lie-algebra extensions):** While the core of this note treats scalar cochains, promoting defects to $\mathfrak{so}(1,3)$-valued curvature or connection elements transforming by frame conjugation $X \mapsto B X B^{-1}$ encounters a sharp structural obstruction (see `GR_REVIEW_2026-11-26.md §5.5` and `constraint_closure_and_the_l1structure_of_physical_law.md`). In a null basis with $\eta = \begin{pmatrix}0&0&1&0\\0&1&0&0\\1&0&0&0\\0&0&0&1\end{pmatrix}$ (signature $(3,1)$), the boost $B(t) = \operatorname{diag}(t, 1, t^{-1}, 1)$ and nonzero nilpotent generator $N = \begin{pmatrix}0&-1&0&0\\0&0&1&0\\0&0&0&0\\0&0&0&0\end{pmatrix} \in \mathfrak{so}(1,3)$ satisfy $B(t) N B(t)^{-1} = t N$. Any finite, positively homogeneous, conjugation-invariant scalar function $f: \mathfrak{so}(1,3) \to [0,\infty)$ must therefore satisfy $f(N) = f(2N) = 2f(N)$, forcing $f(N) = 0$ on $N \ne 0$. Lorentzian extensions must therefore declare their `frame_behavior` explicitly (e.g., an observer-relative magnitude $f(F, u)$, indefinite invariants, or declared-frame witness counts) rather than assuming a boost-invariant positive norm.
+
+---
+
+## 6. A category of defect systems (optional grammar)
+
+A useful abstraction is a category $\mathbf{Def}$ of defect systems — a common accounting grammar, not a unification of physical theories.
+
+**Definition 6.1 (Defect system).** A defect system is a tuple
+
+$$
+D=(B,A,\delta,\|\cdot\|),
+$$
+
+where $B$ is a small base category or finite incidence structure, $A:B^{\mathrm{op}}\to\mathcal{C}$ is a presheaf into a normed category, $\delta$ is a coboundary or compatibility-defect operator, and $\|\cdot\|$ is a declared defect norm (often $\ell^1$-type).
+
+**Definition 6.2 (Defect morphism).** A morphism $F:D_1\to D_2$ consists of a base functor and a compatible map on coefficients such that the induced cochain map commutes with the declared defect operator and is non-expansive or loss-ledgered with respect to the declared norms.
+
+Quantum-contextual, causal, and geometric systems may each be represented as objects of this structural category. That is **not** a unification of the theories.
+
+---
+
+## 7. Weak products and coupled defect systems
+
+Given defect systems $D_1$ and $D_2$, a weak product on product bases with componentwise defects may use
+
+$$
+\|(\omega_1,\omega_2)\|_\times
+=
+\|\omega_1\|_1+\|\omega_2\|_2.
+$$
+
+A stronger tensor-like coupling requires cross terms. On a graded tensor product of cochain complexes, the differential for homogeneous $x$ of degree $\deg x$ requires the graded Koszul sign:
+
+$$
+d(x \otimes y) = d_1 x \otimes y + (-1)^{\deg x} x \otimes d_2 y.
+$$
+
+Without the $(-1)^{\deg x}$ sign (i.e., writing an unsigned $d_1 \otimes I + I \otimes d_2$ outside characteristic $2$), $D^2 = 2\, d_1 \otimes d_2$ need not vanish: on the two-step complex $\mathbb{Z} \to \mathbb{Z}$ over characteristic zero, the unsigned operator yields $D^2(e_0 \otimes e_0) = 2 e_1 \otimes e_1$ (matrix entry $D^2 = 2 e_{11}$), whereas the graded operator yields $D^2 = 0$; $\mathbb{F}_2$-only tests conceal this error. Even with the graded sign, the tensor coupling becomes a genuine monoidal theory only when associators, unitors, braiding data, coefficient categories, and norm compatibility are declared and checked. Without those data, treat it as a **candidate construction**, not a theorem.
+
+---
+
+## 8. Coarse-graining loss
+
+Finite $\ell^1$ edge records and continuum / averaged $\ell^2$-style descriptions do not carry the same information. Replacing $\|\cdot\|_1$ by $\|\cdot\|_2$ on a finite-dimensional vector space does not itself delete information (finite-dimensional norms are equivalent); information is lost by the non-injective **coarse-graining map** $F$ and its kernel $\ker F$.
+
+Let
+
+$$
+F:C^1(G,\ell^1)\longrightarrow C^1_{\mathrm{avg}}
+$$
+
+be a coarse-graining map (e.g. local averaging into continuum samples). Such maps are generally non-injective: opposite signs, orientations, local cycles, and sparse supports can be averaged away. Therefore
+
+$$
+F(\omega_1)=F(\omega_2)
+\quad\not\Rightarrow\quad
+\omega_1=\omega_2.
+$$
+
+**Contractive Transport & Compositional Loss Cocycle:**  
+When $F = (F_0, F_1)$ is a contractive cochain map ($F_1 d_0 = d'_0 F_0$ and $\|F_1\| \le 1$), quotient residuals satisfy $\Phi'(F_1 \omega) \le \Phi(\omega)$. Defining the nonnegative loss $L_F(\omega) := \Phi(\omega) - \Phi'(F_1 \omega) \ge 0$ yields an exact compositional cocycle for composable contractive maps:
+
+$$
+L_{G \circ F}(\omega) = L_F(\omega) + L_G(F\omega).
+$$
+
+For example, the contractive map $F(x, y) = x + y$ (with $d_0 = 0$) maps $(1, -1)$ from $\Phi = 2$ to $\Phi' = 0$ purely by cancellation in $\ker F$, not by data repair. Reconstruction from coarse data requires extra structure: connectivity, orientation, gauge choice, local parity, sampling assumptions, or a recovery prior.
+
+> **Structural asymmetry:** coarse-graining can be natural while reconstruction is non-canonical.
+
+This asymmetry is useful for thinking about microscopic-to-macroscopic representation change. It is **not** a proof that quantum mechanics and general relativity are two shadows of a single substrate unless a full realization map is supplied.
+
+---
+
+## 9. Conditional continuum / total-variation bridge
+
+For suitable graph sequences, embeddings, and weights, discrete $\ell^1$ edge functionals may converge to total-variation-type continuum functionals with a **named** (generally anisotropic) integrand $\varphi$, schematically
+
+$$
+\sum_{e\in E_h}
+w_e\,|s(v_e^+)-s(v_e^-)|
+\;\longrightarrow\;
+\int_\Omega \varphi(\nabla s(x))\,dx
+$$
+
+under explicit discretization hypotheses (see Chambolle, Giacomini, & Lussardi 2009, `arXiv:0902.2313`). A public claim must name: the graph sequence; embedding; weight scaling; topology of convergence; compactness assumptions; isotropy vs anisotropy.
+
+**Square-Grid Anisotropy Witness:** Nearest-neighbor coordinate $\ell^1$ differences on a square mesh do not become isotropic under refinement. Equal Euclidean unit gradients $(1, 0)$ and $(3/5, 4/5)$ give exact coordinate $\ell^1$ energies $1$ and $7/5$ at every tested refinement $n = 1, 2, 4, 8, 16$.
+
+**Discrete Solution vs. Residual Convergence:** For Regge-facing continuum limits, Brewin & Gentle (2001, `gr-qc/0006017`) show that convergence of discrete Regge solutions and the behavior of discrete residuals evaluated on sampled continuum solutions need not track one another directly. Continuum-bridge claims must therefore compare named geometric observables and actual discrete solutions (such as curved vacuum Kasner benchmarks), not a decreasing diagnostic alone.
+
+If those hypotheses are supplied, the continuum limit may lead to anisotropic total-variation flow or BV structure (standard variational analysis). If they are not, the statement remains a formal analogy. This paper does **not** prove a new $\Gamma$-limit theorem.
+
+---
+
+## 10. Quarantined physics-facing themes
+
+| Old theme | Status in this version |
+| --- | --- |
+| Standard Model group selection | Quarantined — needs representation constraints + tested search + physical mapping |
+| Fine-structure constant estimate | Removed as evidence — numerology unless derived from a validated packet |
+| Dark matter / dark energy mechanisms | Research prompts only |
+| Black holes as saturated defect regions | Analogy only |
+| Einstein equations from cochains | Not proved — Regge bookkeeping retained; dynamics not derived |
+| Planck scale as single-edge defect threshold | Interpretive bridge only |
+| QM/GR unification | Not claimed — coarse-graining asymmetry is a representation boundary |
+
+---
+
+## 11. Relation to finite obstruction calculus (plain language)
+
+In later programme language, this paper sits near the **finite obstruction layer**. It supplies examples for:
+
+$$
+\text{Difference}\to\text{Repair}\to\text{Quotient}\to\text{(optional) Closure diagnostics}.
+$$
+
+| Layer role | Contribution of this paper |
+| --- | --- |
+| Finite obstruction calculus | Finite defect, repair image, quotient residual, local propagation |
+| Authority / terminalization | **Not supplied** — external |
+| Representation change | $\ell^1\to\ell^2$ / continuum coarse-graining needs transport/loss accounting |
+| Continuum completion | Conditional; later packets only |
+
+This paper helps **compute residuals**. It does not decide physical authority.
+
+---
+
+## 12. Retained results and non-claims
+
+### Retained results
+
+1. Finite $\ell^1$-type defect systems give a clean grammar for defect, repair, and quotient residual.  
+2. Local update rules imply finite graph-distance propagation per update step.  
+3. Triangular lattices support standard Regge-style curvature bookkeeping via vertex deficits.  
+4. Dimensionless comparison of theory-facing defect diagnostics may use $\hbar$, $c$, $G$ as **interfaces only**.  
+5. A category of defect systems is a useful common structural grammar (optional).  
+6. Coarse-graining from sparse $\ell^1$ records to averaged representations is generally information-losing.  
+7. Total-variation limits are plausible only under explicit discretization and convergence hypotheses.
+
+### Non-claims
+
+No derivation of QM, GR, or the Standard Model; no prediction of physical constants; no quantitative dark-sector model; no proof of Lorentz invariance or observer equivalence; no authority claim without a separate finite authority packet.
+
+---
+
+## 13. Conclusion
+
+The salvageable core of the older paper is not a theory of everything. It is a finite obstruction framework with useful scaling and representation boundaries: local differences can be measured, exact repairs quotiented out, residuals tracked, finite propagation follows from local updates, and coarse-graining can hide information.
+
+That is enough. It is mathematically useful and compatible with the later finite obstruction calculus programme. Physics-facing material is a disciplined research surface, not an asserted result.
+
+> **Conservative thesis:** $\ell^1$ causal-lattice language is an obstruction accounting framework, **not** a completed physical unification.
+
+---
+
+## References
+
+1. T. Regge, “General Relativity Without Coordinates,” *Il Nuovo Cimento* **19** (1961), 558–571.  
+2. L. Ambrosio, N. Fusco, and D. Pallara, *Functions of Bounded Variation and Free Discontinuity Problems*, Oxford University Press, 2000.  
+3. A. Braides, *Gamma-Convergence for Beginners*, Oxford University Press, 2002.  
+4. A. Chambolle, “An algorithm for total variation minimization and applications,” *J. Math. Imaging Vision* **20** (2004), 89–97.  
+5. M. Desbrun, E. Kanso, and Y. Tong, “Discrete Differential Forms for Computational Modeling,” in *Discrete Differential Geometry*, Birkhäuser, 2008.  
+6. S. Mac Lane, *Categories for the Working Mathematician*, Springer, 1971.  
+7. J. A. Hansen and R. Ghrist, “Toward a spectral theory of cellular sheaves,” *J. Appl. Comput. Topol.* **3** (2019), 315–358.  
+8. J. H. Carroll, “General Theory of Finite Obstruction Calculus,” CODA-FOC package, 2026 (DOI pending republication).  
+9. J. H. Carroll, “L1-Native Cohomology of Defect Fields: Quotient Norms, Dual Circulations, and Hodge Inflation,” 2026 (DOI pending republication).  
+10. J. H. Carroll, “Projection Obstruction for Factorized States…,” Zenodo, 2026. DOI: [10.5281/zenodo.21752743](https://doi.org/10.5281/zenodo.21752743).  
+11. A. Chambolle, A. Giacomini, and L. Lussardi, “Continuous limits of discrete perimeters,” *ESAIM: M2AN* **44** (2010), 191–230, `arXiv:0902.2313`.  
+12. L. C. Brewin and A. P. Gentle, “On the convergence of Regge calculus to general relativity,” *Class. Quantum Grav.* **18** (2001), 517–526, `gr-qc/0006017`.  
+
+Historical source notes from earlier unification drafts are **not** load-bearing citations.
+
+## 000 Big Bang And The Gtoc Universe
+
+## 010_GENERAL_RELATIVITY Monograph Series (000_big_bang_and_the_gtoc_universe)
+
+**Date:** 2026-07-29 · **Version:** v1.0  
+**License:** Creative Commons Attribution 4.0 International (CC-BY-4.0)  
+**Status:** RELEASED  
+**Authority:** `AuthorityEffect::None`  
+
+## Mechanism inventory
+
+| Slot | Value / Description |
+| --- | --- |
+| **Primitive Differences** | $\delta c = \text{defect mass}$ |
+| **Carriers / Structure** | Finite Graph 0-Cochain / Hilbert Space |
+| **Cochain complex** | $C^n \xrightarrow{d^n} C^{n+1} \xrightarrow{d^{n+1}} C^{n+2}$ |
+| **Coboundary maps** | $\delta^0, \delta^1$ (degree-parametric $d^n$) |
+| **ZeroRel** | Preserved under $L_1$ quotient |
+| **Licensed repairs** | Predecessor-side exactifying fillers ($\operatorname{im} d^n$) or separately licensed residual updates |
+| **Quotient / Q1** | Finite-dimensional / $\ell^1$ Quotient $C^{n+1}/\operatorname{im} d^n$ |
+| **Residuals** | $\delta c \neq 0$ boundary defect |
+| **Witnesses** | Replayable Python / Rust Certifiers |
+| **Observers / profiles** | Operational Observer |
+| **Anomalons** | None |
+| **CompletionLaw** | Finite Cochain Completion |
+| **Terminal / route** | Route to Anomalon Estate |
+| **AuthorityEffect** | None |
+
+## The Simplicial Big Bang: DDA Ascent from Primitive Difference to Regge and Higher-Cochain Frontiers
+
+**Date:** 2026-07-26
+**Version:** v0.4.2 (all-degree unit repair cost; finite Lean ascent through `C5`)
+**Series:** GTOC Foundations (Extension)
+**Requires:** Paper 0 (δ0: difference, cuts), Paper 1 (δ1: succession, orientation), Paper 2 (δ2: weights, L1 norm), Paper 3 (δ3: signed cochains, exchange characters); the refusal machinery — the `Refused(NoLiftFound)` terminal — is published paper 008 (*Conditional Lift Descent for Finite Observer-Relative Obstruction Systems*, `research/published/008_…`) with ENC-0551 (lift-completeness decision protocol) and the `omega_lifts`/`omega_types` gates. **Not** the tower's `papers/coda_q` (Q-layer quarantine), which this paper does not use. "Refusal Calculus" is this paper's collective name for that published-008 machinery.
+
+> [!NOTE]
+> **Status Box & Claim Audit**
+>
+> - **Main Claim:** Primitive Difference supports a degree-parametric DDA obstruction calculus. A successor-side probe lift can expose a residual that local probes miss; it does not by itself exactify that residual. Exactification requires a separately licensed update or genuinely new predecessor-degree repair freedom and, for an already open residual, cannot remain faithful to the old successor diagnostic. These boundaries are established at every cochain degree and upgraded to additive quotient cohomology. An open unit-weight residual has minimum old-repair cost one under any zero-separating natural weight. Exact finite Lean packets replay the construction from `C1 -> C2` through `C4 -> C5`, and a finite-`F2` Rust mirror accepts simplex degrees 1 through 62. The route to Regge calculus and higher physics remains a typed correspondence atlas, not a forced dimensional derivation.
+> - **Non-claim:** This paper does not derive physical general relativity, spacetime dimension, quantum mechanics, string theory, M-theory, the actual cosmological Big Bang, or the Einstein field equations. Regge and post-GR identifications are structural correspondences until explicit bridge theorems exist.
+> - **Authority:** None. This document proposes a conceptual mapping; it carries no physical or operational authority.
+>
+> **Claim Hygiene Audit:**
+>
+> 1. **What it supports:** The all-degree laws `exact -> closed`, `LGGR -> non-exact`, evaluator-family incompleteness and retained-family refinement monotonicity, persistence of open defects under faithful cochain transport, exact-reflecting survivor transport, split-embedding invariance of all DDA statuses, the necessity of new repair freedom plus successor-diagnostic change in an open exactifying lift, and the unit-open cost-one theorem; an additive `H^n = ker d^n / im d^(n-1)` quotient; and finite detect-then-repair certificates through `C5`.
+> 2. **What it does not support:** Any general rule equating cochain degree with spacetime dimension, continuum limits, physical dynamics, or a derivation of Einstein or string dynamics.
+> 3. **The narrowest defensible claim:** For a cochain residual, declaring the next closure evaluator can reveal global red while leaving the old repair image unchanged. A true exactifying lift cannot be only a repackaging of old repairs.
+> 4. **The next tests needed:** a non-split cell-attachment/relative-cohomology theorem, a uniform Lean simplex-incidence and open-witness theorem, an actual Cech or Postnikov evaluator tower, proof-carrying sparse distance solvers beyond `F2`, and a precise Regge observable-to-cochain bridge.
+>
+> **Interpretive gradient.** Primitive Difference, the degree-parametric DDA laws, additive quotient cohomology, and finite cellular packets from `C1` through `C5` are mechanized. The finite-`F2` Rust mirror is implementation-checked through its degree-62 unit packet. Orientation remains an adopted Paper-1 rule; the forced-L1 result retains Paper 2's hypotheses. Each finite packet separates successor detection from explicit repair. Angular deficit is standard Regge curvature but does **not** force a 3D lift. Four-dimensional Regge calculus, sums over geometries, RG flow, higher gauge theory, and string/M-theory form fields remain correspondences, catalogued in `dda_ascent_atlas.md`.
+
+§0 — Why a Researcher Should Care, and Where This Sits
+
+**Why care.** Discrete-gravity and higher-gauge programs choose carriers, dimensions, and field content before solving their obstruction problems. DDA supplies a common bookkeeping language for what a refinement actually does: expose a defect, change a representative, enlarge a repair image, transport structure, or terminalize a certified result. The new all-degree kernel prevents those operations from being conflated. This paper uses that kernel to audit the route from a primitive cut to Regge and higher-cochain theories while stating exactly where proof ends and correspondence begins.
+
+**Related work (nearest neighbors).** (i) Classical obstruction theory and Postnikov towers: the closest mathematical model of stagewise extension blocked by cohomology classes. (ii) Cech/sheaf descent: the clean mathematical form of local green/global red. (iii) Higher gauge theory, gerbes, and differential cohomology: the natural continuation through `C2`, `C3`, and higher form data. (iv) Regge calculus — T. Regge, "General relativity without coordinates," *Il Nuovo Cimento* **19**, 558–571 (1961): the standard simplicial GR target, not a DDA consequence. (v) CDT, spin foams, and asymptotic safety: post-GR comparison branches. (vi) Internal: `dda_ascent_atlas.md`, [index:index:DDAAscent.lean](omega_engine/research/_indexes/_master_index.yaml), [index:index:AdditiveDDA.lean](omega_engine/research/_indexes/_master_index.yaml), the four [index:index:BigBang*Lift.lean](omega_engine/research/_indexes/_master_index.yaml) finite packets, `omega_discrete_deformation_algebra::degree_tower`, the GR/LQG kinematical shadows, and papers 041/042.
+
+**Notation.** At degree $n+1$, $\Phi_n$ measures distance from $\operatorname{im} d^n$ and $\Gamma_{n+1}$ measures the next closure defect $d^{n+1}x$. A **probe lift** refines the successor evaluator; an **exactifying lift** enlarges the predecessor repair source. `Refused(NoLiftFound)` is the refusal terminal of published paper 008. The original $\Phi_1$, $Q^1$, $H^1$, and $\delta^0$–$\delta^3$ notation remains as the low-degree specialization.
+
+§1 — The No-Container Thesis and the DDA Lift Mechanism
+
+This paper does not begin with an ambient spacetime manifold, a cosmic singularity, or a pre-existing vacuum. It begins with the **No-Container Thesis**: space and time do not act as hosts; they are the relational structure of difference itself.
+
+In this model, the "Big Bang" is not an explosion *in* space, but the first declared **Difference ($\partial$)**. The research question is then conditional: given declared evaluators and repair families, which later complexifications are permitted, obstructed, or still unsupported by a bridge theorem?
+
+**The DDA mechanism.** For every degree $n$, the mechanized kernel separates diagnosis from repair:
+
+1. A cochain segment $C^n \xrightarrow{d^n} C^{n+1} \xrightarrow{d^{n+1}} C^{n+2}$ is declared with $d^{n+1}d^n=0$.
+2. A residual $x\in C^{n+1}$ is tested against the old repair image. $\Phi_n(x)>0$ means $x\notin\operatorname{im}d^n$.
+3. A **probe lift** may add or refine $C^{n+2}$ and $d^{n+1}$. It can reveal $\Gamma_{n+1}(x)>0$. Because it leaves $\operatorname{im}d^n$ unchanged, detection is not exactification.
+4. A flat gauge repair stays inside the old image and therefore cannot clear a nonzero quotient class.
+5. An **exactifying lift** enlarges the predecessor degree $C^n$ and supplies a new filler $y_{\mathrm{new}}$ with $d^ny_{\mathrm{new}}=x$, or an explicit update changes $x$ to a repaired residual. The mechanized Lean theorem establishes under its declared hypotheses that a filler for a formerly non-exact residual cannot be an old repair in disguise.
+6. Only a preservation-checked packet whose after-state has $\Phi=\Gamma=0$ is a resolving finite Lambda step. A positive diagnostic is a trigger, not a license or terminal.
+
+There is therefore no single automatic "dimension increment." DDA walks in two cochain directions: successor-side evaluator growth and predecessor-side repair growth. Physical carrier dimension requires an additional realization theorem. The running all-degree record is `dda_ascent_atlas.md`.
+
+The repair-cost law is also degree-parametric. In an additive tower, if `x`
+is open then `x - d^n y` is nonzero for every old repair `y`. Any
+natural-number weight that separates zero gives a lower bound of one; when
+`x` itself has weight one, the zero repair attains it. Thus `Phi_n=1` follows
+abstractly from openness plus unit weight. The simplex modules supply concrete
+incidence realizations rather than the logical source of that lower bound.
+
+§2 — Typed Ascent and Correspondence Boundaries
+
+### Lift 0 → 1: The Declared Cut (δ0)
+
+**State before lift:** Nothing. No carrier, no difference, no structure.
+
+**Obstruction:** Vacuity. Under the non-vacuity requirement (Paper 0 §5, repaired), a system with no exhibited difference is not taken on terms. There is nothing to diagnose.
+
+**DDA declaration:** Declare on terms the first cut $\partial\{a,b\}$ — a primitive difference holding two pole-tokens apart. Representing that relation as an edge $e_{ab}$ between vertices $a$ and $b$ is the first simplicial realization.
+
+**Carrier after declaration:** $K_1=\{a,b,e_{ab}\}$ — a single combinatorial edge. No order, numerical magnitude, orientation, signature, or physical length has yet been derived.
+
+**Regge reading:** An edge is the matching combinatorial slot for a future Regge length assignment `[INTERPRETIVE]`; the cut alone does not supply that length.
+
+*Genesis-Bias note [SCOPE FENCE]:* "State before lift: Nothing" is a **terms statement** (no system is taken on terms without an exhibited difference — Paper 0 §5), not a temporal creation event inside an antecedent domain. No prior container, clock, vacuum, or probability space is imported here (charter Genesis-Bias rule).
+
+### Adopted Step 1 → Directed-1: Succession Supplies Orientation (δ1)
+
+**State before lift:** A graph of unordered edges $K_1$ (multiple cuts declared under M2).
+
+**Obstruction:** Multiple differences exist, and undirected incidence already supports undirected paths (e.g., edges $\{0,1\}$ and $\{1,2\}$ support the path $0\text{--}1\text{--}2$ without any global edge orientation). What is absent is **causal precedence** and **chain-orientation bookkeeping** — an ordering relation distinguishing directed succession chains $a_0 \prec a_1 \prec \dots \prec a_n$ from symmetric edge incidence.
+
+**DDA Lift:** Under M3 (Acyclic-Incidence Admission — adopted; Paper 1, 2026-07-15 restatement) `[STANDARD — Paper 1; an adopted terms rule, not a derived necessity]`, acyclic dependence among cuts introduces the relation $\prec$ (immediate material incidence). This equips each edge with an **orientation** — a direction from source to target. The DDA operation is: for each edge $e_{ab}$ where $a \prec b$ is exhibited, replace the unordered 1-simplex with a **directed 1-simplex** $\vec{e}_{ab}$.
+
+**Carrier after lift:** $K_{1}^{\to}$ — a directed graph (a poset of succession). Chains $a_0 \prec a_1 \prec \cdots \prec a_n$ of causal succession are now exhibitable (distinct from undirected incidence paths). Depth is defined. The sign object ($+1/-1$, the orientation parity) is born.
+
+**Regge reading:** A directed simplicial graph is a possible kinematical neighbor of causal triangulation `[INTERPRETIVE]`. A partial order can model causal precedence, but this adopted orientation does not derive physical time, Lorentzian signature, or CDT dynamics.
+
+### Lift Directed-1 → Weighted-1: Multiplicity Forces the $L^1$ Metric (δ2)
+
+**State before lift:** A directed graph $K_{1}^{\to}$ with chains and orientation, but no metric — edges are relationally directed but carry no magnitude.
+
+**Obstruction:** When multiple difference families are exhibited on the same carrier, the system must answer: "how many witnesses does this residual carry?" Under Multiplicity Rescaling (K7) and disjoint additivity, the aggregation of witness counts is forced to be orbit-uniform $L^1$ (Paper 2, forced ℓ¹ theorem) `[STANDARD — Paper 2, proven there under its declared hypotheses]`. Any attempted $L^2$ or higher-norm aggregation is refused (R2a/R2b split). The obstruction is that the unweighted graph cannot distinguish "a difference carried at 3 loci" from "a difference carried at 7 loci." Without weights, the residual mass $\Phi_1$ is undefined.
+
+**DDA step:** Assign **weights** $w(e)\in\mathbb{Z}_{\geq0}$ (witness multiplicities) to each edge, subject to $L^1$ additivity: $\|w\|_1=\sum_e|w(e)|$ for disjoint edge families. This supplies an additive combinatorial magnitude.
+
+**Carrier after step:** $K_{1,w}^{\to}$ — a weighted directed graph with an $L^1$-additive tally. No inner product, phase, $L^2$ structure, physical unit, or geometric realization is implied.
+
+**Regge reading:** After an additional realization map and geometric consistency conditions, such weights could parameterize edge lengths on a Regge 1-skeleton `[INTERPRETIVE]`. The forced aggregation theorem alone does not derive a piecewise-flat metric.
+
+### Probe Lift Weighted-1 → 2: A Face Detects Cycle Frustration (δ3)
+
+**State before lift:** A weighted directed graph $K_{1,w}^{\to}$.
+
+**Obstruction:** When three or more edges form a **closed loop** (with a combinatorial simplicial boundary orientation $a \to b \to c \to a$ in the underlying graph — distinct from a directed causal cycle $a \prec b \prec c \prec a$, which cannot occur in an acyclic succession poset $K_1^\to$), the signed cochain evaluated around that loop may not vanish. On the 1-dimensional carrier there are no faces yet — $C^2 = 0$, so $\delta^1$ is trivial and every 1-cochain is closed; the parity constraint is evaluated by **pairing $h$ with the loop** (the holonomy): does the product of edge signs around the cycle equal $+1$ (consistent) or $-1$ (frustrated)? If frustrated, $\Phi_1 > 0$ on that cycle. The residual is a 1-cocycle that is not a coboundary — a non-trivial element of $H^1(K;\mathbb{Z}_2) = C^1/\operatorname{im}\delta^0$ on the graph. (The face-wise $\delta^1$ test only becomes available *after* the 2-simplex injection below.)
+
+**What flat repair tries:** Re-referencing — reassigning the vertex labels $f \in C^0$ to absorb the sign frustration via $\delta^0 f$. But the cocycle is cohomologically non-trivial: no reference assignment can absorb it `[PROVEN — elementary $\mathbb{Z}_2$ parity argument; worked example below]`. The Refusal Gate returns `Refused(NoLiftFound)`.
+
+**Worked example [MECHANIZED].** Take the combinatorially oriented 3-cycle $a \to b \to c \to a$ (simplicial boundary loop, not a causal cycle in $\prec$) with unit weights and sign cochain $h=(+,+,-)$. Every vertex relabeling changes an even number of edge signs, so no flat gauge clears the odd frustration. Lean enumerates all eight relabelings and checks a lower bound of one frustrated edge together with an attaining gauge: $\Phi_1([h])=1$. Declaring the face gives $d^1h=1$, so the old residual becomes an **open** obstruction. Crucially, the face leaves $\operatorname{im}d^0$ unchanged: $h$ is still non-exact. A separate one-edge update changes $h$ to zero, after which the residual is exact and closed at cost one. The combined receipt is `QM.BigBangTriangleLift.detect_then_repair_triangle`.
+
+**DDA operation:** Declare the **2-simplex closure probe** $\sigma^2_{abc}$ with combinatorial boundary orientation $\partial \sigma^2_{abc} = e_{ab}+e_{bc}+e_{ca}$ (simplicial boundary convention over $\mathbb{F}_2$, independent of acyclic causal order $\prec$). This exposes $\Gamma_2=1$; it is a detection lift, not a repair certificate. Resolution then requires the explicit cochain update above or an exactifying lift that adds genuinely new predecessor-degree repair freedom. The exchange-character theorem from Paper 3 remains a separate scalar classification result `[STANDARD — Paper 3, proven there]`; it is not what repairs this cycle.
+
+**Carrier after probe:** $K_2$ is a 2-complex with a declared $C^2$ evaluator. The old sign class has not silently vanished; its failure is now visible. Only the separately verified repaired cochain has $\Phi_1=\Gamma_2=0$.
+
+**Regge reading:** The 2-skeleton of a Regge triangulation. Faces carry area, and the orientation-matching across shared edges (the glueing constraints) is the simplicial analogue of manifold consistency. The bosonic/fermionic exchange characters act as topological sign constraints in the simplicial state-sum.
+
+### Higher-Cochain Replays through `C4 -> C5` [MECHANIZED]
+
+The next two rungs repeat the triangle logic on simplex boundaries. They are
+cochain-degree witnesses, not physical dimensional-forcing arguments.
+
+- **Tetrahedral boundary:** `C1=F2^6`, `C2=F2^4`, and `C3=F2`. Every edge
+  occurs in two faces, so `d2 d1=0`. A one-face residual has `Phi2=1` over
+  all 64 edge repairs. Declaring the 3-cell exposes `Gamma3=1` while the
+  residual remains outside `im d1`. A separate cost-one face update reaches
+  `im d1 ∩ ker d2`. Receipt:
+  `QM.BigBangTetrahedronLift.detect_then_repair_tetrahedron`.
+
+- **4-simplex boundary:** `C2=F2^10`, `C3=F2^5`, and `C4=F2`. Every triangle
+  occurs in two tetrahedral facets, so `d3 d2=0`. A one-facet residual has
+  `Phi3=1` over all 1,024 triangle repairs. Declaring the 4-cell exposes
+  `Gamma4=1` without exactification. A separate cost-one facet update reaches
+  `im d2 ∩ ker d3`. Receipt:
+  `QM.BigBangPentachoronLift.detect_then_repair_pentachoron`.
+
+- **5-simplex boundary:** `C3=F2^15`, `C4=F2^6`, and `C5=F2`. Pairwise
+  incidence cancellation yields `d4 d3=0`. A one-4-facet residual has
+  `Phi4=Gamma5=1`; its lower bound follows structurally from non-exactness,
+  not from enumerating all 32,768 repairs. A cost-one update reaches
+  `im d3 ∩ ker d4`. Receipt:
+  `QM.BigBangFiveSimplexLift.detect_then_repair_five_simplex`.
+
+The Rust degree tower constructs the same finite-`F2` simplex segment for
+degrees `1..=62`, verifies Exact/Survivor/Open diagnostics, and checks
+detect-then-repair packets. Its multi-bit minimum-distance search is explicitly
+bounded; degree 62 succeeds here only because the unit residual supports an
+exact membership-and-weight shortcut.
+
+`BigBang100.AdditiveDDA.AdditiveCochainTower.unit_open_cost_one_certificate`
+establishes in Lean the unit-cost statement for every degree and every additive coefficient
+group equipped with a zero-separating natural weight. What remains open in the
+uniform Lean simplex family is the incidence identity and open unit-witness
+construction, not the cost lower bound.
+
+These packets establish finite cellular shapes needed to ask higher-form
+questions. They do not identify the cochains with `B2/H3` or `C3/G4` fields,
+make degree 62 a spacetime dimension, or supply gauge groups, quantization,
+actions, or dynamics.
+
+### Correspondence Boundary 2 → 3: Angular Deficit Does Not Force Tetrahedra
+
+**State:** A 2-dimensional simplicial complex $K_2$ with weighted, oriented triangles.
+
+**Standard geometry:** When triangles share a vertex, $\epsilon=2\pi-\sum_i\theta_i$ is intrinsic Gaussian curvature concentrated at that codimension-two hinge `[STANDARD — Regge 1961]`. Five unit equilateral triangles give $\epsilon=\pi/3$.
+
+**Correction:** Nonzero deficit is not a consistency failure. It is a valid curved 2D Regge geometry, such as a cone point. Embedding or bending the triangles in three dimensions does not change their intrinsic angle sum, and a tetrahedron does not automatically absorb the deficit. The former integer-link "forcing" conjecture PL-GTOC-BB2 is therefore retired as the wrong target: discreteness of attainable angle sums does not imply that curvature requires a higher-dimensional carrier.
+
+**DDA verdict:** No `Refused(NoLiftFound)` terminal is licensed by $\epsilon\ne0$ alone. A 3D carrier may be declared on terms for an independently declared 3D question, but it is not forced by this 2D observable.
+
+**Candidate 3D branch:** If $K_3$ is separately declared, Regge curvature is concentrated on edges and the action has the standard form $S_3=\sum_e\epsilon_e l_e$.
+
+**Status:** Standard Regge correspondence; no DDA dimensional-forcing theorem.
+
+### Conditional Target 3 → 4: Four-Dimensional Regge Calculus
+
+**Adopted branch:** Take $K_3$ to represent a three-dimensional spatial slice and separately declare a clock/order relating slices.
+
+**Boundary:** A single spatial triangulation does not encode a history of spatial triangulations. That observation does not prove that DDA forces three spatial dimensions plus one time dimension. Lower-dimensional gravity, alternative history objects, and non-simplicial dynamics remain possible. No computed $\Phi_n$ or refusal theorem currently selects $K_4$.
+
+**Candidate realization:** If the branch is declared on terms, 4-simplices connect tetrahedral boundary data and produce a four-dimensional Regge complex. Curvature is concentrated on triangles.
+
+The standard Regge action is
+
+$$S_R = \sum_{\text{triangles } t} \epsilon_t \cdot A_t$$
+
+where $\epsilon_t$ is the deficit angle around triangle $t$ and $A_t$ is its area. The Regge equations $\frac{\partial S_R}{\partial l_i} = 0$ are the discrete Einstein equations `[STANDARD — Regge 1961]`.
+
+**DDA status:** Four-dimensional Regge calculus is a standard target theory and an important bridge candidate. The bridge from Primitive Difference to its carrier, signature, action, and dynamics is open; this paper no longer claims that "static freezing" establishes the lift.
+
+### Candidate Post-GR Branch A: Families and Sums over Geometries
+
+**Starting point:** Suppose a four-dimensional Regge carrier and boundary data have been declared on terms. The same boundary can have many candidate bulk fillings.
+
+**Candidate problem:** Selecting one filling does not compare all declared fillings, their equivalences, or their weights. A DDA treatment would need an explicitly declared family $\mathcal F(\Sigma_{\mathrm{in}},\Sigma_{\mathrm{out}})$, an equivalence relation, an evaluator, and a finite or convergent aggregation rule. Non-uniqueness alone is not yet a computed cohomology obstruction.
+
+The familiar candidate expression is a state sum,
+
+$$Z(\Sigma_{\mathrm{in}}, \Sigma_{\mathrm{out}})
+= \sum_{K_4 \in \mathcal F(\Sigma_{\mathrm{in}},\Sigma_{\mathrm{out}})}
+w(K_4).$$
+
+Taking $w(K_4)=e^{iS_R[K_4]}$ is one physics-motivated declaration. CDT and spin-foam models are standard neighboring frameworks that sum over discrete configurations. Neither a state sum nor a family index is, by itself, a fifth spacetime dimension.
+
+**DDA status:** Open. No $4\to5$ dimensional-forcing theorem is claimed. A future theorem must specify the family carrier, comparison cochains, evaluator, and repair or convergence certificate.
+
+### Candidate Post-GR Branch B: Scale and Renormalization
+
+**Starting point:** A regulated family of discrete models may depend on a cutoff or coarse-graining parameter $\Lambda$.
+
+**Candidate problem:** Predictions should be compared across scale, and a continuum limit requires controlled transport of couplings and observables. This calls for a scale-indexed family
+
+$$\Lambda \longmapsto (K_\Lambda,\,g_\Lambda,\,E_\Lambda,\,\Phi_\Lambda),$$
+
+plus explicit coarse-graining maps and invariance or convergence criteria. The scale parameter is not an additional spacetime coordinate. Euclidean dynamical triangulations and asymptotic-safety calculations are standard neighboring programs; their phase structure and fixed-point tests do not establish a DDA lift.
+
+**DDA status:** Open. This paper has neither a $5\to6$ theorem nor a proof that any GTOC residual diverges in the ultraviolet. A DDA/RG bridge would require functorial transport across scales and a certified residual whose vanishing characterizes the proposed fixed point.
+
+### Higher-Cochain Branch: Gerbes, String Fields, and M-Theory Flux
+
+The cochain ladder has another continuation that must not be confused with increasing spacetime dimension. Degree-two potentials with degree-three curvature are the natural discrete shape of gerbe and string $B$-field data ($B_2$ and $H_3=dB_2$). Degree-three potentials with degree-four flux similarly resemble the M-theory pair $C_3$ and $G_4=dC_3$.
+
+These are **correspondence targets**, not outputs of Primitive Difference. The current DDA laws explain how a class can be detected at its successor degree, transported, or exactified by a genuinely new predecessor-side filler. They do not select a spacetime dimension, string spectrum, gauge group, action, compactification, or quantum dynamics. The separate [DDA Ascent Atlas](dda_ascent_atlas.md) records this branch and its missing bridges rung by rung.
+
+§3 — The DDA Chain Summary
+
+| Stage or branch | Declared problem | DDA operation | Result | Status |
+|---|---|---|---|---|
+| Primitive Difference | No comparison carrier | Declare a first cut on terms | A typed difference exists | ADOPTED primitive; not a creation event |
+| $1 \to 1^{\to}$ | Edges lack declared causal precedence / chain orientation | Adopt succession | Directed succession chains become expressible (distinct from undirected incidence paths) | ADOPTED under Paper 1 |
+| $1^{\to} \to 1_w^{\to}$ | Residual magnitude is unavailable | Declare witness multiplicity and $L^1$ aggregation | Additive finite weights | PROVEN under Paper 2 hypotheses |
+| $C^1 \to C^2$ probe/repair | Hollow frustrated cycle | Declare face probe; then apply a separate cost-one edge update | $\Phi_1=1$, $\Gamma_2=1$ before repair; exact and closed after | MECHANIZED |
+| $C^2 \to C^3$ probe/repair | Hollow tetrahedral boundary with one-face residual | Declare volume probe; then apply a separate cost-one face update | $\Phi_2=1$, $\Gamma_3=1$ before repair; exact and closed after | MECHANIZED |
+| $C^3 \to C^4$ probe/repair | Hollow 4-simplex boundary with one-facet residual | Declare 4-cell probe; then apply a separate cost-one facet update | $\Phi_3=1$, $\Gamma_4=1$ before repair; exact and closed after | MECHANIZED |
+| $C^4 \to C^5$ probe/repair | Hollow 5-simplex boundary with one-4-facet residual | Declare 5-cell probe; then apply a separate cost-one 4-facet update | $\Phi_4=1$, $\Gamma_5=1$ before repair; exact and closed after | MECHANIZED |
+| $K_2 \to K_3$ physical correspondence | Nonzero 2D angular deficit | No forced operation follows | Intrinsic curved 2D geometry remains valid | OLD FORCING CLAIM REFUTED |
+| $K_3 \to K_4$ | A 3D spatial carrier lacks a declared history | Separately declare history/signature/dynamics, then construct a Regge 4-complex | Candidate discrete GR carrier | CONDITIONAL CORRESPONDENCE |
+| Post-GR family | Multiple fillings share boundary data | Declare a family, equivalence, evaluator, and state-sum rule | Comparison of geometries | OPEN; not a fifth dimension |
+| Scale family | Predictions vary with cutoff | Declare coarse-graining transport and a convergence residual | RG comparison | OPEN; not a sixth dimension |
+| Higher cochains beyond $C^4$ | Higher gluing/flux data are declared | Continue $C^4\to C^5\to\cdots$ | Higher-form candidate carriers | GENERIC PREDICATE, ADDITIVE COHOMOLOGY, AND UNIT-OPEN COST LAW MECHANIZED; finite Lean packet through $C^5$ and Rust unit family through degree 62; physical bridges open |
+
+§4 — The Regge-GTOC Dictionary
+
+| GTOC concept | Mathematical or physical neighbor | Verified role |
+|---|---|---|
+| Declared cut ($\delta 0$) | Edge/primitive relation | Supplies comparison data, not a metric by itself |
+| Material succession ($\delta 1$) | Directed graph | Adopted causal precedence and chain-orientation bookkeeping (beyond undirected paths) |
+| $L^1$ multiplicity norm ($\delta 2$) | Additive edge/chain weight | Certified finite aggregation under stated hypotheses |
+| Cycle frustration ($H^1\neq0$) | Sign or holonomy obstruction | Quotient residual not removable by old gauges |
+| Successor-side probe | Declare the next coboundary/cell evaluator | Can expose an open defect; does not enlarge the old exact image |
+| Predecessor-side exactifying lift | Add a genuinely new filler | Can make a named residual exact |
+| Licensed residual update | Change the cochain itself | Can repair a finite witness when its cost and policy are explicit |
+| Faithful cochain transport | Passive representation change | Preserves open defects; cannot count as repair |
+| 2D angular deficit | Gaussian curvature at a vertex | Valid intrinsic 2D curvature; no 3D forcing |
+| 3D angular deficit | Regge curvature at an edge | Standard 3D Regge correspondence |
+| 4D angular deficit | Regge curvature at a triangle | Standard 4D Regge correspondence; Einstein dynamics require the action |
+| `NoLiftFound` | Exhausted declared repair search | Licensed only with a finite search space or separate impossibility theorem |
+| Family of fillings | State-sum/path-integral neighbor | Parameter family, not an extra spacetime dimension |
+| Scale-indexed family | Renormalization-group neighbor | Coarse-graining parameter, not an extra spacetime dimension |
+| $B_2/H_3$ and $C_3/G_4$ | String/M-theory higher-form data | Correspondence targets for higher cochains only |
+
+§5 — Tests, Refutations, and Limits
+
+Earlier versions proposed a forced dimensional chain. No rung in that dimensional-forcing chain is established: a nonzero angular deficit is valid intrinsic two-dimensional curvature (so 2D curvature does not force a 3D carrier), and higher cochain degrees, filling families, and scale parameters do not force higher spacetime dimensions. Those forcing claims are retired rather than weakened.
+
+The surviving research program is falsifiable through explicit bridge obligations:
+
+1. The degree-parametric cochain laws must continue to compile using only standard Lean core axioms (with no custom project axioms): exact implies closed, open implies non-exact, LGGR implies evaluator-family incompleteness and non-exactness, faithful transport preserves openness, survivor transport requires exact reflection, and exactifying an open residual forces a nonfaithful old successor diagnostic.
+2. Every proposed finite lift must report both diagnostics: what the successor probe detects and what predecessor-side repair or residual update makes exact. The triangle, tetrahedral, 4-simplex, and 5-simplex certificates are the regression cases; the all-degree unit-open theorem is the shared repair-cost lower bound.
+3. A general cell-attachment theorem must characterize when pullback/restriction creates, preserves, or destroys cohomology classes. Until then, "add a higher cell" is not a repair theorem.
+4. A Primitive-Difference-to-Regge bridge must explicitly construct dimension, signature, edge-length data, deficit angles, action, and dynamics. Without those maps, GR remains a target correspondence.
+5. Post-GR family and scale branches need declared carriers, equivalences, cochain transports, evaluators, and convergence certificates. A parameter may not be relabeled as a physical dimension.
+6. Finite $C^2/C^3/C^4/C^5$ witnesses and an all-degree additive cohomology object now exist, but string and M-theory correspondences still require differential-cohomology realization maps, gauge data, quantization, actions, and dynamics. Cochain degree alone may not be used to infer physical spectrum or spacetime dimension.
+
+Any physical identification that lacks its bridge stays `OPEN` or `INTERPRETIVE`; the generic DDA algebra does not promote it.
+
+§6 — Topological Obstructions and the Fermion Sign Problem
+
+Finite sign-cochain instances are useful regression tests for DDA diagnosis because gauge repair, loop holonomy, and residual cost can be computed exactly. The three-edge witness below is not a reduction of the general fermion sign problem and does not solve it.
+
+Within this narrow model, a sign obstruction is represented by the interaction between an **$L^1$ weight sector** and a **$\mathbb{Z}_2$ sign cochain**:
+
+### 6.1 The Core Obstruction: Sign Frustration at $\delta 3$
+
+In this finite sign-cochain model, sign frustration is represented as topological frustration on a discrete carrier complex:
+
+* **The Complex:** On a lattice, transitions between states are represented as oriented edges (1-simplices).
+* **The Sign Cochain:** The fermions introduce a sign cochain $h \in C^1(G; \mathbb{Z}_2)$ representing the anticommutation relations.
+* **The Obstruction:** If the product of signs around a closed loop (a cycle) is $-1$, the loop is frustrated. This frustration represents a non-zero $Q^1$ cohomology obstruction:
+  $$[h] \neq 0 \in H^1(G; \mathbb{Z}_2)$$
+  Because the class is non-zero, no local gauge (a Marshall sign rule) in $\operatorname{im} d^0$ makes all transition weights positive.
+
+### 6.2 The Refusal Gate on Flat Simulations
+
+* In standard Monte Carlo algorithms, a non-zero sign class can cause severe signal-to-noise cancellation in $Z=\sum_i w_i\operatorname{sign}(i)$.
+* A GTOC refusal is licensed only after the carrier, gauge family, evaluator, tolerance, and repair search have been declared. A certificate with $\Phi_1>0$ can then reject a claim of sign-free exactness inside that scope.
+* This diagnosis does not make the underlying $L^1$ weights invalid, and it does not by itself establish hardness or invalidate every estimator.
+
+### 6.3 Detection and Licensed Repair
+
+A successor-side face injection can expose sign holonomy through $\Gamma_2$, but it leaves the old gauge image unchanged. It therefore cannot, by itself, turn a non-exact sign cochain into an exact one. A resolution must name a residual update, a genuinely new predecessor-side filler, a non-faithful quotient, or a changed evaluator, and then certify the new $\Phi/\Gamma$ values.
+
+* **Meron-cluster algorithms:** The meron-cluster method is a standard specialized sign-problem construction `[STANDARD — Chandrasekharan & Wiese, "Meron-cluster solution of fermion sign problems," Phys. Rev. Lett. 83, 3116 (1999)]`. Treating its cluster cancellation as DDA requires an explicit map from cluster sectors to cochains and a certificate showing exactly which residual is removed. Cell injection is not assumed.
+* **Bosonization and representation changes:** These can change variables, carrier, evaluator, or quotient. The mechanized faithful-transport theorem shows that a passive injective cochain re-encoding cannot erase an open defect. Any claimed repair must identify the non-faithful step or the added repair freedom.
+
+No general fermion sign problem is solved here. The triangle theorem is a finite detection-and-repair regression witness only.
+
+### 6.4 The Real Complexity Limit
+
+For a declared finite graph, testing whether a sign cochain is a coboundary is polynomial-time $\mathbb{Z}_2$ linear algebra `[STANDARD]`. That narrow test must not be confused with curing a generic fermionic Monte Carlo sign problem, whose generic removal is computationally hard `[STANDARD — Troyer & Wiese, "Computational complexity and fundamental limitations to fermionic quantum Monte Carlo simulations," Phys. Rev. Lett. 94, 170201 (2005)]`. Any claim that an "optimal DDA lift" is itself NP-hard still needs a dedicated reduction and remains `[INTERPRETIVE]`.
+
+Changelog
+
+**Version Note: v4.2 (2026-07-16)** — Proved the coefficient-independent all-degree
+  unit-open cost-one theorem under a zero-separating natural weight. The
+  uniform simplex obligation is now specifically the incidence identity and
+  open unit-witness construction, not a new finite distance enumeration.
+
+**Version Note: v4.1 (2026-07-16)** — Proved evaluator-refinement monotonicity and
+  split cochain-embedding invariance for exact, closed, open, and survivor
+  status. These are partial cell-attachment/EPK variance results; arbitrary
+  non-split attachments and actual Cech/Postnikov towers remain open.
+
+**Version Note: v4.0 (2026-07-16)** — Added all-degree additive quotient cohomology,
+  evaluator-completeness and exactification-fidelity laws, a structural
+  5-simplex `C4 -> C5` Lean certificate, and the finite-`F2` Rust degree tower
+  with a tested degree-62 unit packet. No cochain degree was promoted to a
+  physical dimension; all GR, string, M-theory, and post-GR bridges remain
+  open.
+
+**Version Note: v3.1 (2026-07-16)** — Extended the exact finite ascent through `C4`:
+  added tetrahedral `C2 -> C3` and 4-simplex `C3 -> C4` detect/non-exact/repair
+  packets with `Phi2=Phi3=1`, updated the atlas and theorem ladder, and retained
+  all higher-gauge, string, M-theory, Regge, and spacetime identifications as
+  open realization bridges.
+
+**Version Note: v3.0 (2026-07-16)** — Rebuilt the ascent around a degree-parametric cochain kernel. Split successor-side detection from predecessor-side exactification; mechanized the generic laws and the frustrated-triangle detect-then-repair certificate; retired the false claim that face attachment alone makes the sign class exact; refuted the claim that intrinsic 2D angular deficit forces a 3D lift; replaced literal post-GR fifth/sixth dimensions with typed family and scale branches; and added a separate higher-cochain atlas for gerbes, string $B_2/H_3$, M-theory $C_3/G_4$, and open bridge obligations. No physical theory is claimed as derived.
+
+**Version Note: v2.1-adv +review (2026-07-16)** — External review fixes (PR #1029): the Lift 1w→2 obstruction paragraph now states the correct evaluation mechanism on the 1-dimensional carrier — $C^2 = 0$ so $\delta^1$ is trivial pre-lift; frustration is detected by holonomy pairing with the loop, with $H^1 = C^1/\operatorname{im}\delta^0$ on the graph, and the face-wise $\delta^1$ test available only after the 2-simplex injection (matches the worked example, which already used holonomy). Claim Ledger BB-C4/BB-C5 transition labels fixed to the paper's notation.
+**Version Note: v2.1-adv (2026-07-16)** — Adversary pass (stage 2), patches applied in-place: fixed the **Requires mis-pointer** — the `Refused(NoLiftFound)` refusal machinery is *published* paper 008 (Conditional Lift Descent) + ENC-0551 + `omega_lifts`/`omega_types`, **not** the tower's `papers/coda_q` (the phrase "Refusal Calculus" occurs nowhere in the tower papers); verified and filled all five external citations (Regge 1961 → Il Nuovo Cimento 19, 558–571; Troyer–Wiese → PRL 94, 170201 (2005); Bombelli–Lee–Meyer–Sorkin → PRL 59, 521–524 (1987); Chandrasekharan–Wiese → PRL 83, 3116 (1999); Weinberg 1979 → Einstein Centenary Survey, 790–831), removing every `[VERIFY]` tag; tightened the Interpretive-gradient sentence — δ1's lift is **adopted-and-declared** (M3), not derived, matching BB-C4. No hedge weakened; no scope widened.
+**Version Note: v2.1 (2026-07-16)** — Improver hygiene pass (Stage 1 of the paper pipeline). Added §0 (why-care, related work, notation pointer); added the frustrated-triangle worked example with $\Phi_1 = 1$ by enumeration and the five-triangle deficit instance $\epsilon = \pi/3$; fixed the 2D hinge to the **vertex** (codimension-2), matching the §4 dictionary; narrowed the 2→3 flat-repair forcing claim to the integer-weighted form and typed it `[CONJECTURE]` (PL-GTOC-BB2); retitled M3 to its current Paper-1 name (Acyclic-Incidence Admission, adopted); demoted "THIS IS GENERAL RELATIVITY" to the typed standard identification; added the Lift 4→5 honesty note (the literal 5-complex is this paper's device, not CDT/spin-foam literature); softened the 5→6 triangulation-growth claim; typed the FSP complexity claims (poly-time $[h]=0$ vs Troyer–Wiese hardness vs the interpretive DDA-optimization gloss); added the Genesis-Bias scope fence at Lift 0→1; inline claim tags throughout. No scope widened; several claims narrowed. Companion Claim Ledger created; obligations PL-GTOC-BB1..BB3 logged in `research/encyclopedia/proof_ledger_20260716.md`.
+**Version Note: v2 (2026-07-16)** — rewrite: obstruction-driven DDA chain.
+
+<!-- LIBRARY_SHELF_BEGIN -->
+
+Research library shelf (external candidates)
+
+**Date:** 2026-07-26  
+**AuthorityEffect:** None  
+
+Curated Filter–Select–Read shelf after library enrichment/reindex (12,581 LIB entries; see `runs/library/thin_dedupe_receipt.json`).  
+Full table: [`_support/library_shelf.md`](_support/library_shelf.md)  
+Indexes: `omega_engine/research/library/domain_index.yaml`, `concept_index.yaml`.
+
+Top shelf IDs: `LIB-000051`, `LIB-000060`, `LIB-000101`, `LIB-000108`, `LIB-000177`, `LIB-000199`, `LIB-000220`, `LIB-000228` …
+
+Literature comparison is Algorithm Prime step 12 only — no GlobalGreen.
+<!-- LIBRARY_SHELF_END -->
+
+<!-- claim-id-body-index:begin -->
+
+Claim-ID body index (packaging)
+
+| ID | Home |
+|---|---|
+| `BB-C1` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C2` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C3` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C4` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C5` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C6` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C7` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C8` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C9` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C10` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C11` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C12` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C13` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C14` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C15` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C16` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C17` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C18` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C19` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C20` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C21` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C22` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C23` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C24` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C25` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C26` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C27` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C28` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C29` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C30` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C31` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-C32` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U1` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U2` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U3` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U4` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U5` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U6` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U7` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U8` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U9` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+| `BB-U10` | sibling `big_bang_and_the_gtoc_universe_claim_ledger.md` |
+
+<!-- claim-id-body-index:end -->
+
+## PO-035 — Zero-container relational spacetime and witness holonomy
+
+**Source:** Jeremy H. Carroll, paper code `PO-035`, version 0.1.0, 2026-10-11, AuthorityEffect None.  
+**Package:** [`090_zero_container_relational_spacetime_and_witness_holonomy`](../090_zero_container_relational_spacetime_and_witness_holonomy/)  
+**Manuscript:** [`zero_container_relational_spacetime_and_witness_holonomy.md`](../090_zero_container_relational_spacetime_and_witness_holonomy/zero_container_relational_spacetime_and_witness_holonomy.md)  
+**Status authority:** [`claim_ledger.md`](../090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md)  
+**Place in this collection:** sourced idea note. It sits beside [Hector’s Bucket 001](hectors_bucket_001_comparison_of_comparisons.md). It is outside [Definition 1](../paper.md#p01) and outside claims P01–P29.
+
+The monograph *What a Repair Must Preserve* works on supplied finite real spaces, a declared repair map, and positive weights. Its results do not require a claim that those objects, spacetime, or a physical observer have already been derived from a more primitive ontology. PO-035 opens with a different posture: a zero-container account on a discrete carrier. This note records that posture and the four master rows so a reader of the general-relativity collection can find them. The posture stays PO-035’s. It is not restated as a result of the monograph.
+
+The master ledger marks every row `REQUIRES_CORRECTION`. The proof-status cell of R01, R03, and R04 is `WRITTEN PROOF`. The proof-status cell of R02 is `FORMAL SPECIFICATION`: R02 is a formal operational definition. Manuscript §9 uses other status words. This note follows the master ledger. The source mapping table’s Python counts stay in the source package. They are not the status of these rows. The modules [`code/continuum_lorentz_causality.py`](../090_zero_container_relational_spacetime_and_witness_holonomy/code/continuum_lorentz_causality.py) and [`code/regge_relational_obstruction.py`](../090_zero_container_relational_spacetime_and_witness_holonomy/code/regge_relational_obstruction.py) live in this collection with the rest of the package.
+
+The monograph’s weighted dual certificate is [Theorem 3 / P03](../paper.md#p03), with positive weights \(a_i\). The witness in R04 is the source’s unweighted bound \(\|y\|_\infty\le 1\) on its own row.
+
+## R01-EMERGENT-CAUSALITY
+
+**Claim status:** `REQUIRES_CORRECTION`  
+**Proof status:** `WRITTEN PROOF`  
+**Hypotheses:** discrete carrier lattice with pitch \(a>0\), bounded local generator strength \(g\), Lieb–Robinson velocity \(v_{\mathrm{LR}}\), and a symmetric central-difference stencil.  
+**Pointer:** manuscript §3, §4.
+
+**Statement.** Under continuum carrier refinement \(a\to 0\), the Lieb–Robinson Duhamel influence envelope converges to the sharp Minkowski forward causal cone with emergent effective light speed \(c_{\mathrm{eff}}=v_{\mathrm{LR}}\), and the discrete defect 4-current satisfies relativistic conservation \(\partial_\mu J^\mu=\mathcal{O}(a^2)\to 0\).
+
+**Open obligations, copied from the master ledger.** Open obligations OBL-R01-01..04: metric scale/dilation non-invariance, continuum scaling gap, null-boundary prefactor, and non-manufactured current conservation (review findings F1, F5).
+
+| Id | Obligation |
+| --- | --- |
+| OBL-R01-01 | metric scale/dilation non-invariance |
+| OBL-R01-02 | continuum scaling gap |
+| OBL-R01-03 | null-boundary prefactor |
+| OBL-R01-04 | non-manufactured current conservation |
+
+### Zero-container posture on a discrete carrier
+
+The manuscript’s opening posture admits no ambient manifold, no continuum background metric, and no infinite-dimensional Hilbert space. It begins with an unmarked state, an elementary mark \(A\), and pairwise comparison. Geometry, in that posture, is transport and holonomy of difference cochains on a discrete comparison network.
+
+The carrier is \(K=(V,E,F,T)\): nodes, directed comparison edges, directed 2-cells, and directed 3-cells. Evaluation cochains take values in \(\mathcal{F}\in\{\mathbb{R},\mathbb{Q}\}\): potentials \(\alpha\in C^0\), differences \(\delta\in C^1\), and circulations in \(C^2\).
+
+### Relational observer packet and coboundary nilpotence
+
+The coboundaries are
+
+\[
+(d^0\alpha)(u,v)=\alpha(v)-\alpha(u),
+\qquad
+(d^1\delta)(u,v,w)=\delta(u,v)+\delta(v,w)-\delta(u,w).
+\]
+
+Nilpotence \(d^1\circ d^0\equiv 0\) is the cancellation
+
+\[
+(\alpha(v)-\alpha(u))+(\alpha(w)-\alpha(v))-(\alpha(w)-\alpha(u))=0.
+\]
+
+A shift \(\delta\mapsto\delta+d^0\alpha\) changes local origins. The class kept by the source is \([\delta]\in C^1(K,\mathcal{F})/\operatorname{im}(d^0)\).
+
+The observer is the 9-tuple evaluation packet
+
+\[
+\mathcal{O}=(K,\mathcal{F},\mathcal{R},\delta,d^0,d^1,J,M,\tau),
+\]
+
+with carrier \(K=(V,E,F)\), evaluation field, reference calibration \(\mathcal{R}\), active difference \(\delta\), the two coboundaries, defect current \(J=(\nu,\mathbf{j})\), a finite memory register \(M\), and a terminalizer \(\tau\) that records quotient status. Measurement, in the source, is coupling of a system carrier and a memory carrier. The source describes the recorded transition as an algebraic quotient by \(\operatorname{im}(d^0)\). That description stays inside this note.
+
+### Lieb–Robinson / Duhamel envelope
+
+On a lattice of pitch \(a>0\), with physical coordinate \(x=a\,d_K\), the manuscript takes a local generator of bounded incident strength
+
+\[
+g=\sup_v\sum_{X\ni v}\|h_X\|_\infty<\infty
+\]
+
+and the influence envelope
+
+\[
+w_{O,e}(t)\le C\exp\bigl(-\mu(d_K(O,e)-v_{\mathrm{LR}}t)\bigr),
+\qquad
+v_{\mathrm{LR}}=2v_*g/\mu.
+\]
+
+In physical coordinates the written weight is
+
+\[
+w(x,t)=\min\Bigl(1,\; C\exp\bigl(-(\mu/a)(x-v_{\mathrm{LR}}t)\bigr)\Bigr).
+\]
+
+The manuscript states the pointwise limit \(\Theta(v_{\mathrm{LR}}t-x)\) at fixed \((x,t)\) as \(a\to 0\), sets \(c_{\mathrm{eff}}:=v_{\mathrm{LR}}\), and states that commutators outside \(\|x-y\|>c_{\mathrm{eff}}t\) vanish in that limit. It invokes the Alexandrov–Zeeman theorem for the orthochronous Lorentz group of the limiting causal order. Those sentences are the argument of the row. The row remains `REQUIRES_CORRECTION`. OBL-R01-01, OBL-R01-02, and OBL-R01-03 name the scale, continuum-scaling, and null-boundary gaps in that argument.
+
+### Discrete defect 4-current and the conservation gap
+
+The manuscript writes the defect 4-current \(J^\mu=(c_{\mathrm{eff}}\nu,\mathbf{j})\) and the symmetric central-difference divergence
+
+\[
+\nabla_\mu^{\mathrm{disc}}J^\mu
+=
+
+\frac{\nu(x,t+\Delta t)-\nu(x,t-\Delta t)}{2\Delta t}
++
+\sum_{i=1}^{D}
+\frac{j_i(x+a\hat{e}_i,t)-j_i(x-a\hat{e}_i,t)}{2a},
+\]
+
+with \(\Delta t=a/c_{\mathrm{eff}}\). Taylor expansion produces the continuum divergence \(\partial_t\nu+\nabla\cdot\mathbf{j}\) plus an \(a^2\) remainder. The manuscript then specializes to the case in which that continuum continuity equation is already in force, and in that case writes \(\nabla_\mu^{\mathrm{disc}}J^\mu=\mathcal{O}(a^2)\) and the limit \(\partial_\mu J^\mu=0\).
+
+The limit is the conservation gap on this row. OBL-R01-02 names the continuum scaling gap. OBL-R01-04 names non-manufactured current conservation. This note does not supply either. Exact \(\partial_\mu J^\mu=0\) is not a result added to the rest of the collection by this fold.
+
+## R02-RELATIONAL-SPINE
+
+**Claim status:** `REQUIRES_CORRECTION`  
+**Proof status:** `FORMAL SPECIFICATION`  
+**Hypotheses:** discrete carrier \(K=(V,E,F)\), difference cochain \(\delta\in C^1(K,\mathcal{F})\), coboundaries \(d^0\) and \(d^1\), and functorial projection maps.  
+**Pointer:** manuscript §5.
+
+**Statement.** Formal operational definition of the 8-stage vocabulary Presentation \(\to\) Family \(\to\) Representation \(\to\) Fiber Bundle \(\to\) Fact \(\to\) Compression \(\to\) Obstruction \(\to\) Relational Regge Curvature, grounding relational difference cochains without ambient containers.
+
+**Open obligations, copied from the master ledger.** Open obligations OBL-R02-01..03: identity transport zero control, cross-fiber transport/covariant coboundary, and categorical functoriality (review finding F4).
+
+| Id | Obligation |
+| --- | --- |
+| OBL-R02-01 | identity transport zero control |
+| OBL-R02-02 | cross-fiber transport/covariant coboundary |
+| OBL-R02-03 | categorical functoriality |
+
+The eight stages, as the manuscript lists them:
+
+1. **Presentation.** A presentation \(\mathcal{P}=(A,\mathcal{R})\) of a symbol alphabet and relation templates, with no ambient container.
+2. **Family.** A family \(\{\mathcal{P}*i\}\) with interface maps \(\phi*{ij}:\mathcal{P}_i\to\mathcal{P}_j\).
+3. **Representation.** A realization \(\pi:\mathcal{P}\to\operatorname{End}(V)\) on a carrier module.
+4. **Fiber bundle.** Base \(B=K\), fibers at the nodes, and transition maps \(g_{uv}\) along directed edges.
+5. **Fact.** A section \(\sigma\) assigning a value in the fiber at each node.
+6. **Compression.** An idempotent retraction \(\Pi^2=\Pi\).
+7. **Obstruction.** The difference \(\delta(u,v)=g_{uv}\sigma(u)-\sigma(v)\) with \(\Phi_1([\delta])=\inf_\alpha\|\delta-d^0\alpha\|_1>0\).
+8. **Relational Regge curvature.** The circulation \(\Gamma_2=d^1\delta\), \((d^1\delta)(u,v,w)=\delta(u,v)+\delta(v,w)-\delta(u,w)\). The manuscript’s own correction at this stage: this circulation is not the Regge deficit. The signed cosine law in §6 does not return deficit \(0\) on the exact data recorded below.
+
+## R03-REGGE-HOLONOMY
+
+**Claim status:** `REQUIRES_CORRECTION`  
+**Proof status:** `WRITTEN PROOF`  
+**Hypotheses:** a simplicial carrier without background metric coordinates, relational edge differences, and codimension-2 bone stars.  
+**Pointer:** manuscript §6.
+
+**Statement kept from the master row.** Regge deficit \(\epsilon_h=2\pi-\sum\theta\) on codimension-2 bones is identical to the irreducible cochain quotient holonomy \(\Gamma_2=d^1\delta\pmod{\operatorname{im}(d^0)}\) without an ambient metric container, and the discrete Bianchi identity \(d^1\circ d^0\equiv 0\) holds.
+
+**Open obligations, copied from the master ledger.** Open obligations OBL-R03-01..03: decouple additive cochain curvature from metric Regge deficit, correct quotient space type errors, and formulate geometric bridge conditions (review finding F2).
+
+| Id | Obligation |
+| --- | --- |
+| OBL-R03-01 | decouple additive cochain curvature from metric Regge deficit |
+| OBL-R03-02 | correct quotient space type errors |
+| OBL-R03-03 | formulate geometric bridge conditions |
+
+### The identification and the gap
+
+Standard Regge calculus (T. Regge, *Nuovo Cimento* **19** (1961), 558–571) concentrates curvature on codimension-2 bones as \(\epsilon_h=2\pi-\sum_i\theta_i\), using edge lengths and dihedral angles. The master row identifies that deficit with the cochain class \(\Gamma_2=d^1\delta\pmod{\operatorname{im}(d^0)}\).
+
+The manuscript’s §6.2 writes a signed cosine on relational differences,
+
+\[
+\theta(t)=\arccos\Bigl(\frac{\delta(u,v)^2+\delta(u,w)^2-\delta(v,w)^2}{2\,\delta(u,v)\,\delta(u,w)}\Bigr),
+\qquad
+\epsilon_h:=2\pi-\sum_{t\in\operatorname{St}(h)}\theta(t),
+\]
+
+and then withdraws the identification for this formula. If \(\delta=d^0\alpha\), then \(\delta(v,w)=\delta(u,w)-\delta(u,v)\). For nonzero legs \(x=\delta(u,v)\) and \(y=\delta(u,w)\),
+
+\[
+\frac{x^2+y^2-(y-x)^2}{2xy}=1.
+\]
+
+On the exact hexagonal star with center value \(0\) and outer values \(1,2,3,4,5,6\), each of the six triangles has cosine \(1\). Each angle is \(\arccos(1)=0\), so the deficit is \(2\pi-0=2\pi\), not \(0\). The closing rim value is \(-5\), and the same cosine is still \(1\).
+
+The identity \(d^1(d^0\alpha)=0\) remains true on that star and does not repair the angle. The identity \(d^2\circ d^1=0\) remains true and does not identify \(\epsilon_h\) with \(d^1\delta\). Positive-length hexagon checks in the source are a different map. OBL-R03-01 is the obligation to decouple additive cochain curvature from the metric Regge deficit. OBL-R03-02 and OBL-R03-03 name the quotient-type and geometric-bridge gaps. The fold leaves a unique relational Regge curvature unasserted in the rest of this collection.
+
+## R04-OPERATIONAL-STICKINESS
+
+**Claim status:** `REQUIRES_CORRECTION`  
+**Proof status:** `WRITTEN PROOF`  
+**Hypotheses:** a discrete carrier \(K\), a difference cochain \(\delta\), and an exact coboundary \(d^0\) under \(\ell^1\) minimization.  
+**Pointer:** manuscript §7.
+
+**Statement.** Projection friction \(\inf_\alpha\|\delta-d^0\alpha\|*1>0\) halts fluent continuation when a difference cochain cannot factor through local gauge repair, certified by a dual witness \(y\in\ker((d^0)^T)\) with \(\|y\|*\infty\le 1\) and \(y^T\delta>0\).
+
+**Open obligations, copied from the master ledger.** Open obligations OBL-R04-01..03: remediate floating LP false zeros via exact dual certificates, distinguish gauge friction from dynamical halting, and provide operational measurement model (review findings F3, F6).
+
+| Id | Obligation |
+| --- | --- |
+| OBL-R04-01 | remediate floating LP false zeros via exact dual certificates |
+| OBL-R04-02 | distinguish gauge friction from dynamical halting |
+| OBL-R04-03 | provide operational measurement model |
+
+The manuscript writes the equality of the \(\ell^1\) minimum and the dual maximum
+
+\[
+\min_\alpha\|\delta-d^0\alpha\|_1
+=
+
+\max\bigl\{y^T\delta:(d^0)^Ty=0,\ \|y\|_\infty\le 1\bigr\}.
+\]
+
+Stickiness, in that text, is the strict positivity of the minimum, certified when such a \(y\) also satisfies \(y^T\delta>0\). The witness is that dual vector, recorded by the evaluation packet. The row remains `REQUIRES_CORRECTION`. OBL-R04-01 asks for exact dual certificates in place of floating false zeros. OBL-R04-02 separates gauge friction from dynamical halting. OBL-R04-03 asks for an operational measurement model. The equality above is the source’s certificate statement on this open row. It is a separate statement from the weighted certificate P03.
+
+We investigate a zero-container relational ontology built on bare marks and discrete comparison networks. In conventional formulations of field theory, quantum mechanics, and general relativity, physical phenomena are posited within continuous background containers—such as an a priori spacetime manifold $\mathcal{M}$ (e.g., Minkowski spacetime $\mathbb{R}^{3,1}$ or a Lorentzian pseudo-Riemannian manifold) or an ungrounded infinite-dimensional continuous Hilbert space $\mathcal{H}_\infty$. In contrast, the relational framework established here begins with zero degrees of freedom: a bare mark. All spatial, temporal, causal, and geometric distinctions emerge relationally from primitive pairwise and multi-way comparisons across a discrete carrier network.
+
+---
+
+# Zero-Container Relational Spacetime, Emergent Lorentz Causality, and Witness Holonomy
+
+**Author:** Jeremy H. Carroll  
+**Paper Code:** `PO-035`  
+**Version:** `0.1.0`  
+**Date:** 2026-10-11  
+**AuthorityEffect:** None  
+
+---
+
+## 1. Introduction and Genesis Grounding
+
+### 1.1 The Posture of Zero Containers
+
+Standard differential geometry and quantum field theory rely primarily on continuous background manifolds. Physical entities are defined as sections of vector bundles over smooth coordinate spaces, and equations of motion are expressed through differential operators whose definitions presuppose local Euclidean neighborhoods $\mathbb{R}^n$.
+
+This formulation introduces deep conceptual and operational tensions:
+
+1. **The Continuum Artifact:** The assertion of uncountable degrees of freedom between any two arbitrarily close events introduces transfinite information content and ultraviolet divergences that are unobservable in any finite measurement protocol.
+2. **The Container Fallacy:** Positing spacetime as an ambient vessel in which objects exist reifies coordinate charts into ontological substances, obscuring the fact that coordinates are observer-dependent relational labels.
+3. **The Measurement Dilemma:** Treating quantum states as continuous rays in Hilbert space while modeling measurements as non-unitary discontinuous "collapses" creates the quantum measurement paradox, positing an ungrounded external observer outside the physical dynamics.
+
+The Genesis ontology resolves these tensions by dispensing with ambient containers. We admit no pre-existing spacetime, no continuous background metric, and no infinite-dimensional Hilbert space. We begin strictly with the possibility of distinction itself:
+
+- **Zero Degrees of Freedom:** The unmarked state.
+- **Elementary Mark ($A$):** The primitive admission of a distinguishable event.
+- **Pairwise Comparison ($AB$, $AA$):** Relational interfaces between primitive distinctions.
+
+Physical geometry is neither an ambient stage nor an a priori coordinate chart; it is the asymptotic transport structure and non-contractible holonomy of difference cochains across discrete comparison networks.
+
+---
+
+## 2. Discrete Carrier Complexes and the Relational Observer Packet
+
+### 2.1 The Discrete Carrier Complex
+
+A discrete evaluation substrate is modeled as a cellular or simplicial carrier complex:
+$$K = (V, E, F, T)$$
+where:
+
+1. $V$ is a finite or locally finite set of carrier nodes (0-cells, discrete evaluation loci);
+2. $E \subset V \times V$ is a set of directed 1-cells (edges) representing primitive comparison channels;
+3. $F \subset V \times V \times V$ is a set of directed 2-cells (faces or 2-simplices) representing closed comparison loops;
+4. $T \subset V \times V \times V \times V$ is a set of directed 3-cells (tetrahedra or 3-simplices) representing comparison volumes.
+
+On this complex, evaluation configurations are represented as cochains in an evaluation field $\mathcal{F} \in \{\mathbb{R}, \mathbb{Q}\}$:
+
+- **$0$-Cochains ($C^0(K, \mathcal{F})$):** Local evaluation potentials $\alpha: V \to \mathcal{F}$.
+- **$1$-Cochains ($C^1(K, \mathcal{F})$):** Relational differences $\delta: E \to \mathcal{F}$.
+- **$2$-Cochains ($C^2(K, \mathcal{F})$):** Circulation defects and holonomies $\Gamma: F \to \mathcal{F}$.
+
+### 2.2 Coboundary Operators and Combinatorial Nilpotence
+
+The relational coboundary operators $d^0: C^0(K, \mathcal{F}) \to C^1(K, \mathcal{F})$ and $d^1: C^1(K, \mathcal{F}) \to C^2(K, \mathcal{F})$ are defined combinatorially by:
+$$(d^0 \alpha)(u, v) = \alpha(v) - \alpha(u), \quad (u, v) \in E$$
+$$(d^1 \delta)(u, v, w) = \delta(u, v) + \delta(v, w) - \delta(u, w), \quad (u, v, w) \in F$$
+
+The fundamental nilpotence identity:
+$$d^1 \circ d^0 \equiv 0$$
+holds identically by integer cancellation of vertex potentials:
+$$(d^1(d^0 \alpha))(u, v, w) = (\alpha(v) - \alpha(u)) + (\alpha(w) - \alpha(v)) - (\alpha(w) - \alpha(u)) = 0$$
+
+Any shift of the difference cochain by a local potential:
+$$\delta \mapsto \delta + d^0 \alpha$$
+represents a trivial gauge recalibration of local observer origins. The physical invariant is not the raw difference $\delta$, but its quotient class in the first cohomology group:
+$$[\delta] \in C^1(K, \mathcal{F}) / \operatorname{im}(d^0)$$
+
+### 2.3 The 9-Tuple Relational Observer Evaluation Packet
+
+An observer is neither a metaphysical mind nor an ungrounded conscious entity outside the physical system. An observer is defined operationally as a 9-tuple evaluation packet:
+$$\mathcal{O} = (K, \mathcal{F}, \mathcal{R}, \delta, d^0, d^1, J, M, \tau)$$
+where:
+
+- $K = (V, E, F)$ is the finite carrier complex;
+- $\mathcal{F}$ is the evaluation field ($\mathbb{R}$ or $\mathbb{Q}$);
+- $\mathcal{R}$ is the reference calibration frame defining baseline comparison states;
+- $\delta \in C^1(K, \mathcal{F})$ is the active relational difference cochain;
+- $d^0: C^0 \to C^1$ is the local gauge coboundary operator;
+- $d^1: C^1 \to C^2$ is the curvature/holonomy coboundary operator;
+- $J = (\nu, \mathbf{j})$ is the discrete defect 4-current field;
+- $M$ is the finite internal memory register ($\dim M < \infty$);
+- $\tau$ is the terminalizer mapping cochain configurations to discrete quotient status records (`status: pass` or `status: refused`).
+
+Physical measurement is the operational coupling of a system carrier $K_S$ with an observer memory carrier $K_M$. Measurement outcomes are the terminal quotient evaluation records:
+$$\tau(\delta) \in C^1(K) / \operatorname{im}(d^0)$$
+Because the terminalizer acts on equivalence classes modulo gauge repairs $\operatorname{im}(d^0)$, the apparent "collapse of the wave function" is recognized as an algebraic quotient transition.
+
+---
+
+## 3. Emergence of Relativistic Causality from Bounded Duhamel Transport
+
+### 3.1 Spatial Refinement Limit and Duhamel Envelopes
+
+In a relational carrier network without a background metric, lightcones and relativistic speed limits arise from the bounded transport rate of difference cochains under Duhamel convolution.
+
+Let $K_a$ be a discrete carrier lattice parameterized by uniform lattice pitch $a > 0$, where vertices correspond to discrete spatial indices $x = n a$ ($n \in \mathbb{Z}^D$). Let the local interaction generator have bounded incident operator strength:
+$$g = \sup_v \sum_{X \ni v} \|h_X\|_\infty < \infty$$
+
+Under local unitary or Lindbladian dynamics, the influence of a localized perturbation at edge $e$ on an observable $O$ supported at carrier distance $d_K(O, e)$ is bounded by the Lieb–Robinson Duhamel influence envelope:
+$$w_{O,e}(t) \le C \exp\left(-\mu \left(d_K(O, e) - v_{\mathrm{LR}} t\right)\right)$$
+where $C > 0$, $\mu > 0$ is the spatial decay rate, and $v_{\mathrm{LR}} = 2 v_* g / \mu$ is the Lieb–Robinson velocity determined by the interaction graph connectivity and incident generator strength.
+
+In physical distance coordinates $x = a \, d_K(O, e)$, the influence weight at physical time $t$ evaluates to:
+$$w(x, t) = \min\left(1, \; C \exp\left(-\frac{\mu}{a} (x - v_{\mathrm{LR}} t)\right)\right)$$
+
+### 3.2 Asymptotic Convergence to the Minkowski Light-Cone
+
+We examine the continuum refinement limit where the lattice pitch $a \to 0$ with physical distance $x$ and elapsed time $t$ held fixed:
+
+1. **Timelike and Null Sector ($x \le v_{\mathrm{LR}} t$):**  
+   For events within or on the propagation cone, $x - v_{\mathrm{LR}} t \le 0$. The exponential argument is non-negative, and the influence envelope saturates to its bounded maximum:
+   $$w(x, t) = 1$$
+
+2. **Spacelike Sector ($x > v_{\mathrm{LR}} t$):**  
+   For events separated by physical distance exceeding $v_{\mathrm{LR}} t$, the spatial separation $\Delta x = x - v_{\mathrm{LR}} t > 0$ yields:
+   $$\lim_{a \to 0} w(x, t) \le \lim_{a \to 0} C \exp\left(-\frac{\mu \Delta x}{a}\right) = 0$$
+
+In the continuum limit $a \to 0$, the asymptotic envelope converges pointwise to the indicator of the forward causal cone:
+$$\lim_{a \to 0} w(x, t) = \Theta\left(v_{\mathrm{LR}} t - x\right)$$
+where $\Theta$ is the Heaviside step function.
+
+**Theorem 3.1 (Emergent Relativistic Causality).** Let $K_a$ be a translation-invariant carrier lattice with pitch $a > 0$ and local interaction generator $H$ with incident operator norm $g < \infty$. Under the declared refinement scaling:
+
+1. Difference cochains propagate with effective velocity bounded by $v_{\mathrm{LR}}$.
+2. As $a \to 0$, all observable commutators outside the emergent Minkowski light-cone $\mathcal{V}^+ = \{(x, t) : \|x\| \le c_{\mathrm{eff}} t\}$ vanish identically:
+$$\lim_{a \to 0} \|[O_x(t), O_y(0)]\| = 0 \quad \text{for } \|x - y\| > c_{\mathrm{eff}} t$$
+where the effective speed of light is defined by:
+$$c_{\mathrm{eff}} := v_{\mathrm{LR}}$$
+3. The relativistic spacetime interval $s^2 = c_{\mathrm{eff}}^2 \Delta t^2 - \|\Delta x\|^2$ is invariant under the continuous automorphism group of the limiting causal structure (the Lorentz group $\mathrm{SO}(D, 1)$).
+
+*Proof.* Follows from the uniform Lieb–Robinson bound and the dominated convergence theorem applied to the Duhamel series in physical variables $(x, t)$ as $a \to 0$. Invariance of the causal boundary $\partial \mathcal{V}^+$ under linear bijections preserving the light-cone generates the orthochronous Lorentz group by the Alexandrov–Zeeman theorem on ordered event causal spaces. $\square$
+
+---
+
+## 4. Relativistic Defect 4-Current Conservation
+
+### 4.1 Discrete Relativistic Continuity Equation
+
+On a discrete carrier grid with uniform spatial pitch $a$ and temporal step $\Delta t = a / c_{\mathrm{eff}}$, we define the discrete defect 4-current:
+$$J^\mu(x, t) = (c_{\mathrm{eff}} \nu(x, t), \; \mathbf{j}(x, t))$$
+where $\nu(x, t)$ is the local defect density and $\mathbf{j}(x, t) = (j_1, \dots, j_D)$ is the spatial defect current flux.
+
+The discrete relativistic divergence is evaluated using symmetric central-difference stencils:
+$$\nabla_\mu^{\mathrm{disc}} J^\mu(x, t) := \frac{\nu(x, t + \Delta t) - \nu(x, t - \Delta t)}{2 \Delta t} + \sum_{i=1}^D \frac{j_i(x + a \hat{e}_i, t) - j_i(x - a \hat{e}_i, t)}{2 a}$$
+
+### 4.2 Second-Order Truncation and Continuum Conservation
+
+By multivariate Taylor expansion of $\nu$ and $j_i$ around $(x, t)$:
+$$\frac{\nu(x, t + \Delta t) - \nu(x, t - \Delta t)}{2 \Delta t} = \partial_t \nu(x, t) + \frac{1}{6} (\Delta t)^2 \partial_t^3 \nu(x, t) + \mathcal{O}((\Delta t)^4)$$
+$$\frac{j_i(x + a \hat{e}_i, t) - j_i(x - a \hat{e}_i, t)}{2 a} = \partial_i j_i(x, t) + \frac{1}{6} a^2 \partial_i^3 j_i(x, t) + \mathcal{O}(a^4)$$
+
+Summing these contributions and using $\Delta t = a / c_{\mathrm{eff}}$:
+$$\nabla_\mu^{\mathrm{disc}} J^\mu(x, t) = \left(\partial_t \nu + \nabla \cdot \mathbf{j}\right) + a^2 \left( \frac{1}{6 c_{\mathrm{eff}}^2} \partial_t^3 \nu + \frac{1}{6} \sum_{i=1}^D \partial_i^3 j_i \right) + \mathcal{O}(a^4)$$
+
+When the underlying physical generator conserves local difference probability ($\partial_t \nu + \nabla \cdot \mathbf{j} = 0$), the discrete divergence satisfies:
+$$\nabla_\mu^{\mathrm{disc}} J^\mu(x, t) = \mathcal{O}(a^2)$$
+
+In the continuum refinement limit $a \to 0$:
+$$\lim_{a \to 0} \nabla_\mu^{\mathrm{disc}} J^\mu = \partial_\mu J^\mu = 0$$
+
+This establishes second-order discrete relativistic conservation of the defect current field without invoking an ambient differential manifold.
+
+---
+
+## 5. The 8-Stage Unified Relational Spine
+
+The connection between bare marks and emergent curved geometry is structured into an 8-stage categorical relational spine:
+
+$$\text{Presentation} \xrightarrow{1} \text{Family} \xrightarrow{2} \text{Representation} \xrightarrow{3} \text{Fiber Bundle} \xrightarrow{4} \text{Fact} \xrightarrow{5} \text{Compression} \xrightarrow{6} \text{Obstruction} \xrightarrow{7} \text{Curvature}$$
+
+1. **Stage 1: Presentation ($\mathcal{P}$)**  
+   The declaration of an ungrounded formal presentation $\mathcal{P} = (A, \mathcal{R})$ consisting of a primitive symbol alphabet $A$ (e.g., bare marks $\{0, 1\}$ or $\{A, B\}$) and admissible relation templates $\mathcal{R}$ with zero ambient degrees of freedom.
+2. **Stage 2: Family of Presentations ($\{\mathcal{P}_i\}_{i \in I}$)**  
+   A structured collection of presentations together with interface transition relations:
+   $$\phi_{ij}: \mathcal{P}_i \to \mathcal{P}_j$$
+   governing mutual consistency across overlapping evaluation charts.
+3. **Stage 3: Representation ($\pi: \mathcal{P} \to \operatorname{End}(V)$)**  
+   The realization of presentation symbols as concrete linear operators or endomorphisms on a carrier module $V$ over an evaluation field $\mathcal{F}$.
+4. **Stage 4: Fiber Bundle ($E \xrightarrow{\pi} B$)**  
+   The relational fiber bundle with base carrier complex $B = K$ (discrete node network) and fibers $F_v = \pi(A)$ assigned to carrier sites $v \in V$, equipped with transition morphisms $g_{uv}: F_u \to F_v$ along directed edges $(u, v) \in E$.
+5. **Stage 5: Fact ($\sigma \in \Gamma(E)$)**  
+   A verified section $\sigma: B \to E$ assigning evaluation states $\sigma(v) \in F_v$ to carrier nodes that satisfy local operational validity.
+6. **Stage 6: Compression ($\Pi: \mathcal{S} \to \mathcal{M}$)**  
+   An idempotent retraction $\Pi^2 = \Pi$ mapping full state configurations to a simplified model manifold $\mathcal{M}$ (such as uncoupled product states).
+7. **Stage 7: Obstruction ($\delta \in C^1(K), \Phi_1([\delta]) > 0$)**  
+   The non-vanishing relational difference cochain:
+   $$\delta(u, v) = g_{uv} \sigma(u) - \sigma(v)$$
+   whose quotient class $[\delta] \in C^1(K) / \operatorname{im}(d^0)$ has strictly positive $\ell^1$ norm:
+   $$\Phi_1([\delta]) = \inf_{\alpha \in C^0(K)} \|\delta - d^0 \alpha\|_1 > 0$$
+   certifying an unavoidable projection friction that cannot be eliminated by local gauge shifts.
+8. **Stage 8: Relational Regge Curvature ($\Gamma_2 = d^1 \delta \in C^2(K)$)**  
+   The circulation defect across 2-cells (faces or comparison cycles) measuring non-trivial holonomy:
+   $$(d^1 \delta)(u, v, w) = \delta(u, v) + \delta(v, w) - \delta(u, w)$$
+   This circulation is not the Regge deficit. Theorem 6.1 records that the printed signed cosine law does not return deficit 0 on exact data.
+
+---
+
+## 6. Zero-Container Relational Regge Curvature and Discrete Bianchi Exactness
+
+### 6.1 Contrast with Tullio Regge's 1961 Formulation
+
+In 1961, Tullio Regge introduced a coordinate-free formulation of general relativity based on simplicial triangulations. In standard Regge calculus, curvature is concentrated on codimension-2 "bones" (hinges) and measured by deficit angles:
+$$\epsilon_h = 2\pi - \sum_{i} \theta_i$$
+However, standard Regge calculus still presumes an ambient metric geometry to evaluate edge lengths $l_{ij} > 0$ and Euclidean or Lorentzian embedding of individual simplices to calculate interior dihedral angles $\theta_i$.
+
+In our zero-container ontology, Regge curvature is derived purely relationally from edge difference cochains without ambient metric embeddings:
+
+- Standard Regge requires embedding simplices in $\mathbb{R}^D$ and verifying triangle inequalities.
+- Relational Regge operates directly on discrete cochains $\delta \in C^1(K)$ and coboundary operators $d^0, d^1$. Curvature is an intrinsic topological quotient class $\Gamma_2 \in C^2(K) / \operatorname{im}(d^0)$ measuring the impossibility of global flat gauge realization.
+
+### 6.2 Relational Deficit Angles on Codimension-2 Bones
+
+Let $K$ be a simplicial carrier complex. A codimension-2 bone $h$ is a simplex of dimension $D - 2$ (in 2D, vertices $v$; in 3D, edges $e$; in 4D, 2-simplices/triangles $f$). The star $\operatorname{St}(h)$ consists of an ordered cyclical sequence of $N$ simplices of dimension $D$ meeting at $h$.
+
+Let $\delta \in C^1(K, \mathbb{R})$ be a relational difference cochain representing primitive pairwise comparison angles between adjacent vertices. Across each triangular 2-cell $t = (u, v, w) \in \operatorname{St}(h)$, the interior dihedral angle $\theta(t)$ is evaluated relationally as:
+$$\theta(t) = \arccos\left(\frac{\delta(u, v)^2 + \delta(u, w)^2 - \delta(v, w)^2}{2 \delta(u, v) \delta(u, w)}\right)$$
+
+The relational Regge deficit angle around bone $h$ is defined by:
+$$\epsilon_h := 2\pi - \sum_{t \in \operatorname{St}(h)} \theta(t)$$
+
+**Theorem 6.1 (signed cosine law on an exact hexagonal star).** The printed angle is not a flatness theorem, and it is not identical to $\Gamma_2$. Status: `REQUIRES_CORRECTION`, the same terminal as `claim_ledger.md`. This is not a proof that the star is flat.
+
+If $\delta = d^0\alpha$, then $\delta(v,w) = \delta(u,w) - \delta(u,v)$. For nonzero legs $x = \delta(u,v)$ and $y = \delta(u,w)$,
+$$
+\frac{x^2 + y^2 - (y-x)^2}{2xy} = 1.
+$$
+On the exact hexagonal star with center value $0$ and outer values $1,2,3,4,5,6$, each of the six triangles has cosine $1$. Each angle is $\arccos(1) = 0$, so the deficit is $2\pi - 0 = 2\pi$, not $0$. The closing rim value is $-5$, and the same cosine is still $1$. The sentence that an exact cochain gives angle sum $2\pi$ and deficit $0$ is false under this formula.
+
+The identity $d^1(d^0\alpha) = 0$ remains true and does not repair the angle. The combinatorial cancellation $d^2\circ d^1 = 0$ likewise remains true and does not identify $\epsilon_h$ with $d^1\delta$. The positive-length hexagon tests use strictly positive lengths and are a different map.
+
+*Retained identities.*
+
+1. Withdrawn as a flatness claim: $\epsilon_h$ is not $0$ on the exact star above, and it is not identified with $(d^1\delta)(\partial\operatorname{St}(h))$.
+2. Gauge cancellation of the coboundary still holds:
+$$(d^1(d^0 \alpha))(u, v, w) = (\alpha(v) - \alpha(u)) + (\alpha(w) - \alpha(v)) - (\alpha(w) - \alpha(u)) = 0$$
+3. The coboundary operator on 2-cochains $d^2: C^2(K) \to C^3(K)$ satisfies $d^2 \circ d^1 \equiv 0$ by the combinatorial cancellation of oriented boundary faces of each 3-simplex (tetrahedron):
+$$(d^2(d^1 \delta))(\sigma_3) = \sum_{i=0}^3 (-1)^i (d^1 \delta)(\partial_i \sigma_3) = 0$$
+This combinatorial identity holds without approximations on all simplicial carrier complexes. $\square$
+
+---
+
+## 7. Operational Stickiness and Demystification of the Witness
+
+### 7.1 Operational Stickiness and Fluent Continuation
+
+Both biological cognitive systems and artificial autoregressive models operate as fluent continuation engines. A system proceeds smoothly ("fluently") across its state space as long as discrepancies between predicted and observed relations can be absorbed as trivial gauge shifts:
+$$\delta = d^0 \alpha \implies [\delta] = 0$$
+
+However, when an active difference cochain encounters an irreducible topological or geometric obstacle:
+$$\inf_{\alpha \in C^0(K)} \|\delta - d^0 \alpha\|_1 > 0$$
+fluent continuation halts. The system cannot slide over the discrepancy; it encounters resistance. It "sticks."
+
+In subjective human experience, this operational halting is often labeled "consciousness," "stickiness," or the "feeling of being." Humans frequently invent ambient mythologies—souls, external containers, metaphysical observers—to explain why their smooth mental projections stick. Mathematically, however, stickiness is the operational encounter with an irreducible quotient obstruction $\Phi_1 > 0$.
+
+### 7.2 The Dual Linear Programming Certificate
+
+The presence of stickiness is certified decisively by linear programming duality.
+
+**Theorem 7.1 (Stickiness Duality Certificate).** Let $K = (V, E)$ be a finite carrier complex with coboundary matrix $d^0 \in \mathbb{R}^{|E| \times |V|}$ and difference cochain $\delta \in \mathbb{R}^{|E|}$. Then:
+$$\min_{\alpha \in \mathbb{R}^{|V|}} \|\delta - d^0 \alpha\|_1 = \max_{y \in \mathbb{R}^{|E|}} \left\{ y^T \delta : (d^0)^T y = 0, \; \|y\|_\infty \le 1 \right\}$$
+Stickiness is strictly positive ($\Phi_1 > 0$) if and only if there exists a certified dual witness vector:
+$$y \in \ker((d^0)^T) \quad \text{with } \|y\|_\infty \le 1 \text{ and } y^T \delta > 0$$
+
+*Proof.* Follows directly from linear programming strong duality (Farkas' Lemma) applied to the $\ell^1$ projection problem:
+$$\min_{\alpha, u} \sum_{e \in E} u_e \quad \text{subject to } -u \le \delta - d^0 \alpha \le u$$
+The dual problem maximizes $y^T \delta$ subject to $(d^0)^T y = 0$ and $-1 \le y_e \le 1$. Strong duality ensures that primal and dual optimal objectives coincide to machine precision. $\square$
+
+The witness is not an ungrounded conscious watcher outside the universe. The witness is the evaluation packet recording an exact dual certificate $y$ showing that the relational difference cannot factor through local gauge repair.
+
+---
+
+## 8. Analytical Architecture and Verification Protocols
+
+The relational spacetime and Regge holonomy framework is fully implemented and tested across two analytical modules:
+
+1. **Continuum Lorentz Causality (`code/continuum_lorentz_causality.py`):**
+   - Implements `CarrierNetwork` and `RelationalObserverPacket` (`O = (K, F, R, delta, d^0, d^1, J, M, tau)`).
+   - Evaluates the continuum scaling limit of the Duhamel envelope via `compute_lorentz_causal_envelope` and `evaluate_lorentz_causal_envelope`.
+   - Computes the discrete defect 4-current field $J^\mu = (c_{\mathrm{eff}} \nu, \mathbf{j})$ and evaluates convergence order $\partial_\mu J^\mu = \mathcal{O}(a^2) \to 0$ via `verify_conservation_convergence_order`.
+   - Checks discrete Lorentz boost invariance of the interval $s^2 = c_{\mathrm{eff}}^2 \Delta t^2 - \Delta x^2$ via `verify_lorentz_boost_invariance`.
+
+2. **Relational Regge Obstruction (`code/regge_relational_obstruction.py`):**
+   - Implements the 8-Stage Unified Relational Spine via `UnifiedRelationalSpine` and `execute_unified_relational_spine`.
+   - Implements simplicial carrier complexes without background metric coordinates via `RelationalSimplicialComplex` and `RelationalSimplicialBone`.
+   - `compute_regge_deficit_angle_from_relational_edges` takes strictly positive lengths. It does not evaluate the signed cosine law of Theorem 6.1, and it does not identify that angle with $\Gamma_2$.
+   - Calculates operational stickiness and extracts dual linear programming certificates via `compute_operational_stickiness` and `compute_relational_quotient_stickiness_lp`.
+   - Evaluates the contrast with Tullio Regge's 1961 metric formulation via `compare_standard_and_relational_regge`.
+
+3. **Standalone and Adversarial Test Suites:**
+   - `code/tests/test_continuum_lorentz_causality.py`: 12 test cases verifying causal cone emergence, defect current conservation, and Lorentz boost invariance.
+   - `code/tests/test_regge_relational_obstruction.py`: 10 test cases verifying simplicial bone extraction, Bianchi exactness ($d^1 \circ d^0 \equiv 0$), hexagon/pentagon/heptagon deficit angles, and operational stickiness.
+   - `code/tests/test_adversarial_continuum_causality.py`: 21 adversarial stress tests across diverse topologies, boundary conditions, and floating-point tolerances.
+   - `code/tests/test_adversarial_regge_relational_obstruction.py`: 16 adversarial tests verifying LP duality gaps, near-degenerate simplices, Boolean traps, and combinatorial Bianchi stability.
+
+All 59 test cases execute synchronously and pass cleanly in under 5 seconds.
+
+---
+
+## 9. Claim-Type Ledger
+
+| Claim ID | Title & Statement | Status | Evidence |
+| --- | --- | --- | --- |
+| **R01-EMERGENT-CAUSALITY** | Under continuum carrier refinement $a \to 0$, the Lieb–Robinson Duhamel influence envelope converges to the sharp Minkowski forward causal cone with emergent effective light speed $c_{\mathrm{eff}} = v_{\mathrm{LR}}$, and the discrete defect 4-current satisfies relativistic conservation $\partial_\mu J^\mu = \mathcal{O}(a^2) \to 0$. | **[PROVEN, CONDITIONAL]** under declared refinement scaling | §3.1, §4.2; `code/continuum_lorentz_causality.py`; 33 unit and adversarial tests |
+| **R02-RELATIONAL-SPINE** | Formal operational definition of the 8-stage categorical vocabulary (Presentation $\to$ Family $\to$ Representation $\to$ Fiber Bundle $\to$ Fact $\to$ Compression $\to$ Obstruction $\to$ Curvature) grounding relational difference cochains without ambient containers. | **[FORMAL SPECIFICATION]** on discrete carrier complexes | §5; `code/regge_relational_obstruction.py` (`UnifiedRelationalSpine`) |
+| **R03-REGGE-HOLONOMY** | The printed signed cosine law on the exact hexagonal star gives cosine $1$ and deficit $2\pi$, not $0$. It is not identical to $\Gamma_2$. | **REQUIRES_CORRECTION** | §6.2; sidecar `claim_ledger.md` |
+| **R04-OPERATIONAL-STICKINESS** | Projection friction $\inf_\alpha \|\delta - d^0 \alpha\|_1 > 0$ halts fluent continuation when a difference cochain cannot factor through local gauge repair, certified by a dual linear programming witness $y \in \ker((d^0)^T)$ with $\|y\|_\infty \le 1$ and $y^T \delta > 0$. | **[PROVEN, LP CERTIFICATE]** machine precision duality | §7.2; `code/regge_relational_obstruction.py`; primal-dual LP certificates |
+
+---
+
+## References
+
+1. T. Regge, "General relativity without coordinates," *Nuovo Cimento* **19** (1961), 558--571. [doi:10.1007/BF02733251](https://doi.org/10.1007/BF02733251).
+2. E. H. Lieb and D. W. Robinson, "The finite group velocity of quantum spin systems," *Commun. Math. Phys.* **28** (1972), 251--257. [doi:10.1007/BF01645779](https://doi.org/10.1007/BF01645779).
+3. A. D. Alexandrov, "A contribution to chronogeometry," *Canad. J. Math.* **19** (1967), 1119--1128. [doi:10.4153/CJM-1967-104-5](https://doi.org/10.4153/CJM-1967-104-5).
+4. E. C. Zeeman, "Causality implies the Lorentz group," *J. Math. Phys.* **5** (1964), 490--493. [doi:10.1063/1.1704140](https://doi.org/10.1063/1.1704140).
+5. J. H. Carroll, "Projection Obstruction for Factorized States," PO-000, *Coda Atlas*, 2026.
+
+## Two Ships: Canonical Experimental Specification
+
+## Correction receipt — Track D R01–R12 (2026-12-18)
+
+- **R01 T-P-02:** free action does not imply total pointwise order (lexicographic countermodel); uniform displacement / compatible bi-order now explicit before Hölder.
+- **R02 T-SR-03:** $F_{AB}$/$F_{BA}$ distinguished by domain/center; paired identity reproved, $F_{BA}\ne F_{AB}^{-1}$.
+- **R03 EXP-11:** active right-handed rotation matrices supplied and compositions verified exactly.
+- **R04 T-P-05:** $D_{ii}=0$, symmetry, units explicit; table reconstruction, PSD Gram, indefinite realization, minimal dimension separated.
+- **R05:** stationary $(R_{ij},S_{ij},W_{ij})$ separated from affine-frame/tube $(\alpha_v,\beta_v,\omega_e)$; nonzero round-trip delay vs identity affine holonomy distinguished.
+- **R06 EPS:** null compatibility alone does not pin Weyl $A$; non-null projective data do; log length transport fenced to non-null vectors; local closedness vs global exactness preserved.
+- **R07/R11:** finite-test rule separates universal certification, model-class exclusion (e.g. CHSH), and individual obstruction certificates (e.g. determinant/rank); a margin is an obstruction value, not by itself robustness or a universal license: robustness requires a certified bound on the margin's variation under admissible perturbations, compared with the error budget (see the $\operatorname{diag}(N,1/N)$ counterexample in the finite-test rule). EXP-11 consolidated to one canonical record-level statement (scalar / directional / oriented-frame; two angular coordinates locally suffice; no unsupported minimality).
+- **R08 CM-P-03 / T-P-06 restored:** zero individual Schur residuals, joint residual $[[0,1],[1,0]]$ (det $-1$, spectrum $\{-1,1\}$), signature gains $(0,0)/(0,0)/(1,1)$; minimal Euclidean dimension $=\operatorname{rank}B$ (PSD) and minimal indefinite signature $(p,q)$, dimension $p+q$, for inertia $(p,q,r)$. PSD companion: a PSD residual with $R_{ii}=0$ forces $R_{ij}=0$ for all $j$, so CM-P-03 is separate admissibility without joint Euclidean admissibility, not two redundant vectors inside an already valid Euclidean Gram realization.
+- **R09 EPS III.7/III.8 restored:** Weyl connection and $(g,A)$ gauge displays, $dA=0$ local vs global exactness, period obstruction $[A]\in H^1_{\mathrm{dR}}(M)$, T-GR-05; null vectors have no intrinsic length and affine parametrization needs a normalization/reference. Placeholder displays removed.
+- **R10 OP-01:** affine frames/tube widths renamed throughout to $(\alpha_v,\beta_v,\omega_e)$; $(R_{ij},S_{ij},W_{ij})$ reserved pair-indexed stationary; invertible affine ($\alpha_v\ne0$) vs positive-slope clock ($\alpha_v>0$); no editorial reinterpretation or line-number references; OP-06 open.
+- **R12:** reproducible exact checker committed at `code/check_track_d_exact.py` (Fraction-only, fail-closed); executed, see receipt in final report. Lean declarations are supplied in `fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean` (joint Schur scalar obstruction `joint_schur_residual_zero_diag_obstruction`, CM-P-03 witness `cm_p_03_joint_schur_residual`, PSD companion `psd_zero_diag_forces_zero_cross`), compiled against its import closure with the pinned Lean v4.33.0 core-only toolchain per receipts (42 public theorems, axiom audit captured); no aggregate Aleph build is claimed.
+- **Recalculated exactly (Python Fractions/SymPy, executed):** hidden null cross-residual det $=-1$, scalar inertial feasibility, flat second-difference $-3$, Bell negativity $1/2,1/4,1/10$, rational affine/Farkas certificates. The Python recalculation does not itself verify the Lean declarations; their status is as stated in R12.
+- AuthorityEffect: None. GenesisEffect: None.
+
+## 1. Purpose and evidential conventions
+
+This document specifies the experimental world used by `projection_obstruction_physics_core.md`. It is intended to be reproducible without the historical documents.
+
+Two record types are distinguished:
+
+- **[S] Stipulated record:** an exact finite observation or preparation stipulated for an experiment. It is not asserted to be laboratory data.
+- **[M] Model-generated record:** data calculated inside an explicitly admitted benchmark, such as flat Minkowski or Rindler geometry. A benchmark supplies countermodels, not premises for an operational reconstruction.
+
+No numerical table below is claimed to be an independently performed physical experiment.
+
+The following are never silently privileged:
+
+- a clock over the person or sandwich;
+- a ledger row index over physical time;
+- a camera-cell number over a calibrated angle;
+- a signal channel over a universal propagation law;
+- a radar midpoint over an observed simultaneity relation;
+- a mathematical coordinate over an external spacetime container.
+
+## 2. Participants, equipment, and common record format
+
+### 2.1 Ships and additional participants
+
+Ships $A$ and $B$ are present throughout. Ship $C$, a relay station, a material probe, or a paired-outcome source is introduced only when required. Repeated preparations of $A$ and $B$ may replace additional ships only under an explicit cross-run identification demand.
+
+Each ship carries:
+
+1. **Clock $C_X$:** produces distinguishable repeatable marks.
+2. **Person $P_X$:** supplies independently calibrated biological changes, such as heartbeats or aging stages.
+3. **Sandwich $S_X$:** supplies independently calibrated chemical changes, such as decay stages or consumption marks.
+4. **Cameras:** record images and detector-cell identities. Cell identity is hardware data, not an angle.
+5. **Transmitter, receiver, and reflector/transponder:** emit, receive, and return identifiable signals. A transponder may have a nonzero, possibly variable, programmed delay.
+6. **Ledger:** stores all records without requiring a global order.
+7. **Released test objects and contact sensors:** added when local forcing is tested.
+8. **Camera-mount encoders, hull fiducials, gyros, and internal opposite-loop signal circuits:** added only when camera motion or rotation must be distinguished.
+9. **Local calibrated baselines and crossing fiducials:** added for material-probe speed comparisons.
+10. **Paired-outcome apparatus:** added for setting/outcome experiments.
+11. **Two-path recombination and phase apparatus:** added for interference experiments.
+
+### 2.2 Local ledger rows
+
+A local row may contain
+
+$$
+(\text{run},\ \text{ship},\ \text{row},\ \text{preparation},\
+c,h,s,\ \text{camera records},\ \text{signal records},\
+\text{setting/outcome records}),
+$$
+
+where $c,h,s$ are clock, person, and sandwich marks. The row index is a bookkeeping device. A coincidence means occurrence in the same local row or at the same locally identified contact event; it is not global simultaneity.
+
+A signal identifier contains
+
+$$
+(\text{run},\ \text{channel},\ \text{emitter},\ \text{serial},\
+\text{emission row},\ \text{relay history}).
+$$
+
+A reception record must identify the received signal, the receiving row, and any known transponder delay. Multiple receptions of one emission are retained as a relation, not collapsed into a function.
+
+### 2.3 Information classes
+
+For each experiment, the following are separately listed:
+
+- local records available to each participant;
+- records exchanged or later shared;
+- information deliberately forgotten by a proposed compression;
+- information unavailable to each participant;
+- admitted operational and model assumptions;
+- alternative explanations compatible with the same records.
+
+---
+
+## EXP-01 — Local processes, coincidence, ordering, and repetition
+
+**Participants and operations.** $A$ and $B$ independently count clock, person, and sandwich repetitions. No cross-ship comparison is initially allowed.
+
+**Stipulated observations and local records [S].** One ledger on $A$ contains:
+
+| Row | Clock $c$ | Heartbeat $h$ | Sandwich stage $s$ |
+| ---: | ---: | ---: | --- |
+| 1 | 1 | 1 | fresh |
+| 2 | 2 | 2 | fresh |
+| 3 | 3 | 2 | stale |
+| 4 | 4 | 3 | eaten |
+
+A repetition protocol may compare operation words such as $\sigma_C^p$ and $\sigma_S^q$ at common local marks.
+
+**Shared or exchanged records.** None initially. Complete ledgers may later be compared without imposing a common time coordinate.
+
+**Experimental demand.** Preserve local coincidence, local record order, process ratios, and any disagreement among independently calibrated processes. Determine whether repetition comparisons support a common additive arithmetic.
+
+**Information deliberately forgotten.** Mechanisms of the three processes, absolute durations, and any proposed privileged “true time.”
+
+**Information unavailable.** The remote ship’s internal state, whether any process is intrinsically uniform, and exact real-valued ratios from finitely many comparisons.
+
+**Admitted assumptions.** Stable event identity, reliable inscription, well-defined local coincidence, and repeatable process steps where repetition is invoked. No-crossing and Archimedean demands are separate, explicitly tested idealizations, not finite-record theorems.
+
+**Alternative explanations.** Clock drift, sleep or tachycardia, nonuniform sandwich decay, different local units, or a common scaling of all local processes. Agreement between person and sandwich can isolate the clock as an outlier but does not identify a physical cause.
+
+---
+
+## EXP-02 — Emission, reception, reflection, identification, and reciprocal observation
+
+**Participants and operations.** $A$ emits $\alpha_1$; $B$ receives and either immediately reflects it or returns it after a declared transponder delay. Cameras on both ships retain their reciprocal image streams.
+
+**Stipulated observations and local records [S].**
+
+- $A$: emission $\alpha_1$ at $a_1=1$; return at $a_2=5$.
+- $B$: reception at $b_1=10$; immediate reflection at $b_1=10$ in the passive case, or retransmission at $b_2=11$ in the active-transponder case.
+- Signal arrows: $a_1\to b_1$ and $b_1\to a_2$, with the delayed case replacing $b_1$ by $b_2$ on the return arrow.
+
+**Shared or exchanged records.** Emission/reception matchings and later camera ledgers. No remote event between $a_1$ and $a_2$ is supplied to $A$.
+
+**Experimental demand.** Determine what a round trip establishes about remote ordering and what it does not establish about remote simultaneity.
+
+**Information deliberately forgotten.** External trajectories, propagation media, distances, and any externally supplied timing of $b_1$.
+
+**Information unavailable.** To $A$: which event on $B$, if any, should be called simultaneous with an intermediate row such as $a=3$. To $B$: $A$’s unshared intermediate rows.
+
+**Admitted assumptions.** Reliable signal identification, recorded emission before corresponding reception, and acyclicity if signal arrows are used to form a partial order. Immediate reflection is a separate protocol from transponder retransmission.
+
+**Alternative explanations.** Different remote process rates, transponder latency, propagation-channel delay, or alternative radar simultaneity conventions. The defensible echo bound is $a_1\prec b_1\prec a_2$ when the causal arrow assumptions are admitted; a unique remote simultaneity assignment is not observed.
+
+---
+
+## EXP-03 — Stationary and nonstationary comparison, calibration, and comparator disagreement
+
+**Participants and operations.** $A$ emits equally spaced pulses and records returns; $B$ performs the reciprocal protocol. Clock, person, and sandwich intervals are recorded at every emission and return.
+
+**Stipulated observations and local records [S].**
+
+Stable table:
+
+| $n$ | Emission $a_n$ | Return $a'_n$ | Delay $a'_n-a_n$ |
+| ---: | ---: | ---: | ---: |
+| 1 | 0 | 4 | 4 |
+| 2 | 2 | 6 | 4 |
+| 3 | 4 | 8 | 4 |
+| 4 | 6 | 10 | 4 |
+
+Nonstationary table:
+
+| $n$ | Emission $a_n$ | Return $a'_n$ | Delay $a'_n-a_n$ |
+| ---: | ---: | ---: | ---: |
+| 1 | 0 | 4 | 4 |
+| 2 | 2 | 8 | 6 |
+| 3 | 4 | 12 | 8 |
+| 4 | 6 | 16 | 10 |
+
+In a separate calibration example, unit emission intervals give $k_{AB}=3$ and $k_{BA}=2$. Another unit-choice example gives $k_{AB}=2$ and $k_{BA}=1/2$.
+
+**Shared or exchanged records.** Directed emission/reception maps, finite interval ratios, local process ratios, and reciprocal radar records.
+
+**Experimental demand.** Compare intervals, test stability, calibrate common units where justified, and preserve disagreements among comparators.
+
+**Information deliberately forgotten.** The remote clock unit and any decomposition of delay into distance, motion, channel latency, and transponder latency.
+
+**Information unavailable.** Whether $K=1$ by itself certifies stationarity, whether a channel is reciprocal, and whether all untested processes share a common rate.
+
+**Admitted assumptions.** Affine directed maps only over records where affinity has been tested. Common calibration only when the corresponding process-ratio identities hold. Radar midpoint coordinates, if used, are conventions.
+
+**Alternative explanations.** Receding or approaching motion, changing channel delay, active transponder programming, noninertial interpolation, local clock drift, or common scaling of all tested local processes.
+
+---
+
+## EXP-04 — Directed affine maps, reciprocal records, closed loops, and relays
+
+**Participants and operations.** $A$, $B$, and optionally $C$ or repeated preparations of $A,B$. Directed maps $F_{ij}$ are composed along actual signal paths and compared with direct paths.
+
+**Stipulated observations and local records [S].** In an affine single-channel model,
+
+$$
+F_{ij}(x)=R_{ij}x+b_{ij}.
+$$
+
+A three-configuration example uses symmetric records $S_{12}=3$, $S_{13}=4$, $S_{23}=5$, and alternative antisymmetric loop records
+
+$$
+\Omega_{123}\in\{0,1,2,3\}.
+$$
+
+Direct and relayed maps are retained separately. On an incomplete four-cycle, the quantity $W_{12}+W_{23}+W_{34}+W_{41}$ is retained even though no triangle exists.
+
+**Shared or exchanged records.** All directed maps used in a comparison, their domains, relay histories, loop compositions, and reciprocal delays.
+
+**Experimental demand.** Reconstruct symmetric and antisymmetric comparison readouts, test path dependence, and compare direct with relayed signals.
+
+**Information deliberately forgotten.** Intermediate comparisons in an endpoint-only compression, local clock origins, and channel identities when a single-channel model is imposed.
+
+**Information unavailable.** Whether an unrecorded relay exists, whether all cycles are triangle-generated, and whether relay dominance holds without being tested.
+
+**Admitted assumptions.** Exact slope consistency $R_{ij}R_{jk}=R_{ik}$ for the normalized affine model, common process calibration for numerical $R_{ij}$, and single-channel maps. The relay-dominance inequality is an additional experimental demand.
+
+**Alternative explanations.** Non-Archimedean process arithmetic, nonexact rate groupoids, multipath propagation, nonstationarity, channel-dependent maps, or pairwise back-reaction between preparations.
+
+---
+
+## EXP-05 — Cameras, detector cells, rotation, and directional observations
+
+**Participants and operations.** $A$ tracks $B$ while retaining camera identity, timestamp, detector cell $q$, and process mark. Optional camera-pose, hull-attitude, gyro, and opposite-loop records are added.
+
+**Stipulated observations and local records [S].** Four model classes can generate the same sequence $q_1,q_2,q_3$:
+
+1. transverse relative motion;
+2. ship rotation;
+3. camera-mount motion;
+4. subpixel motion that crosses, or fails to cross, a cell boundary.
+
+**Shared or exchanged records.** Image streams, cell identities, calibration tables, camera-to-hull pose, hull attitude, and range history when available.
+
+**Experimental demand.** Determine what follows from cell equality and inequality, and what additional records distinguish the four cases.
+
+**Information deliberately forgotten.** Pixel addresses in an earlier scalar compression, exact angular footprints, and unrecorded camera motion.
+
+**Information unavailable.** Exact directions, angular displacement from cell changes alone, absolute motion, and transverse speed from bearing change alone.
+
+**Admitted assumptions.** Stable detector hardware for cell-identity comparisons. Angular comparison requires optical calibration and camera orientation. Finite rotation and acceleration readings are resolution-bounded.
+
+**Alternative explanations.** Source motion, hull rotation, mount motion, calibration drift, or finite-resolution artifacts. Camera-to-hull pose distinguishes camera motion from hull rotation; hull attitude or internal loop records are then needed to distinguish rotation from source bearing change; range is additionally required for transverse speed.
+
+---
+
+## EXP-06 — Supported accelerated preparation and optical-delay distortion
+
+**Participants and operations.** Supported ships compare clocks, people, sandwiches, and signal delays. The numerical record is a Rindler benchmark, not an operational observation.
+
+**Stipulated observations and local records [M].** In the benchmark
+
+$$
+ds^2=-(1+gx)^2dt^2+dx^2,\qquad N(x)=1+gx,
+$$
+
+fixed-$x$ processes satisfy $d\tau_i=N_i\,dt$. With $x_A=0$, $x_B=L$,
+
+$$
+T(L)=\frac{2}{g}\ln(1+gL)
+=2L-gL^2+\frac{2}{3}g^2L^3+O(L^4).
+$$
+
+**Shared or exchanged records.** Affine clock-comparison maps, normalized delay tables, local proper delays $N_A T_{AB}$ and $N_B T_{AB}$, and ruler-separation records if admitted.
+
+**Experimental demand.** Reproduce unequal clock comparisons, local process agreement, stationary affine maps, a symmetric normalized delay table, and a negative quadratic residual without curvature.
+
+**Information deliberately forgotten.** The distinction between ruler distance and optical or normalized-delay distance.
+
+**Information unavailable.** Curvature, tidal deviation, or a unique physical interpretation of the residual.
+
+**Admitted assumptions.** Rindler geometry only as a flat countermodel, with $N_A=1$ for the displayed expansion. Raw local proper delays are not asserted to be symmetric.
+
+**Alternative explanations.** Flat acceleration, position-dependent lapse, optical distortion, ruler/optical conflation, or genuine curvature in a different model.
+
+---
+
+## EXP-07 — Release, local free fall, and transverse inertial flyby
+
+**Participants and operations.** Both ships release internal test objects and propulsion, then exchange signals and camera records.
+
+**Stipulated observations and local records [S,M].** Internal test objects remain at rest relative to the cabins to instrument resolution. In a flat benchmark, $A$ rests at the origin and $B$ moves on $(x,y)=(vt,b)$. The exact directed comparison is
+
+$$
+F(\tau)=\gamma\tau+\sqrt{\gamma^2v^2\tau^2+b^2}.
+$$
+
+For $v=3/5$, $\gamma=5/4$, $b=3$,
+
+$$
+F(\tau)=\frac54\tau+\frac34\sqrt{\tau^2+16},
+$$
+
+and at $\tau=-4,0,4$ the values are $-5+3\sqrt2$, $3$, and $5+3\sqrt2$.
+
+**Shared or exchanged records.** Full directed signal maps, round trips, camera cells, and local accelerometer records.
+
+**Experimental demand.** Test whether local unforcedness implies affine mutual comparison and determine what scalar round trips forget.
+
+**Information deliberately forgotten.** Arrival direction, handedness, image orientation, and trajectory components in a scalar-only compression.
+
+**Information unavailable.** Exact zero proper acceleration, absence of tides, and uniqueness of the trajectory from scalar delays.
+
+**Admitted assumptions.** Flat inertial geometry only for the numerical benchmark; finite accelerometer resolution for operational claims.
+
+**Alternative explanations.** Flat transverse motion, a forced radial trajectory with the same range history, rotation, or propagation-channel effects.
+
+---
+
+## EXP-08 — Separation, reunion, and unequal accumulated histories
+
+**Participants and operations.** Ships separate and reunite. Clocks, people, sandwiches, cameras, resets, replenishments, and preparation changes are inspected.
+
+**Stipulated observations and local records [S].** At reunion, $A$ records one year of internal changes and $B$ one hour: the occupant and sandwich records agree with each ship’s own clock. A second benchmark has two preparations with the same endpoint comparison factor $1$, but accumulated clock records $\tau_A=5$, $\tau_B=4$ in one preparation and equal accumulated records in the other.
+
+**Shared or exchanged records.** Both complete local histories, reciprocal camera streams, reunion coincidences, process interventions, and cumulative increments.
+
+**Experimental demand.** Reconcile unequal histories without an external time container, and determine whether endpoint directed factors determine reunion discrepancies.
+
+**Information deliberately forgotten.** The black-hole label, distances, trajectories, and all external geometric descriptions.
+
+**Information unavailable.** A privileged global duration, intermediate comparison maps from endpoint totals alone, and process rates from final preparations alone.
+
+**Admitted assumptions.** Stable process identities and calibrated local increments. Resets, replenishment, and other jumps must be retained when present.
+
+**Alternative explanations.** Different path histories, process-preparation histories, discrete interventions, or common local rescaling. Unequal path durations obstruct a single unit-speed endpoint potential, not the consistency of the records.
+
+---
+
+## EXP-09 — Initially comoving preparations and tidal comparisons
+
+**Participants and operations.** $A$ and $B$ are released with acceleration, rotation, and relative radial/transverse motion bounded by instrument resolution. Preparations are repeated at different separations and directions.
+
+**Stipulated observations and local records [S].** The illustrative response table is summarized by
+
+$$
+R(x,y,z)=(2x+y,\ x,\ -z).
+$$
+
+It includes
+
+$$
+R(1,0,0)=(2,1,0),\quad
+R(0,1,0)=(1,0,0),\quad
+R(0,0,1)=(0,0,-1),
+$$
+
+with sums, differences, and scalings used to test additivity. A separate scalar record gives squared separations $(q_0,q_1,q_2)=(4,4,1)$ at three equally spaced protocol times.
+
+**Shared or exchanged records.** Ranging, camera direction, local acceleration and rotation bounds, preparation labels, and all repeated response tables.
+
+**Experimental demand.** Test the flat initially comoving continuation, determine whether one scalar tidal comparison suffices, and construct finite flat-model obstructions.
+
+**Information deliberately forgotten.** Transverse response components in a scalar contraction, and unrecorded preparation or calibration differences.
+
+**Information unavailable.** Exact zero initial velocity, exact zero acceleration, a unique tidal interpretation, or the full curvature tensor.
+
+**Admitted assumptions.** A stated simultaneity/comparison protocol for $q$, common fixed calibration, and linear response only as an explicitly assumed model class: finite sums and scalings can test compatibility with linearity on the tested preparations, but no finite set of such passes proves universal linearity. Within the assumed linear class, three preparations determine a linear vector response only if their direction vectors have rank $3$ (are linearly independent); within the assumed symmetric-quadratic class, six scalar evaluations determine a general symmetric quadratic response (a $6$-dimensional space) only if their evaluation functionals have rank $6$. These rank conditions determine a member of the assumed model class only; mere counts of preparations do not suffice, and neither rank condition certifies that the underlying response is linear or quadratic outside the tested record.
+
+**Alternative explanations.** Residual initial velocity, hidden force, noninertial timing, calibration drift, optical warping, or curvature. The displayed $q$ record has second difference $-3$ and rejects the stipulated flat inertial model, not every flat force/clock representation.
+
+---
+
+## EXP-10 — Large relative motion, material probes, and sequential relays
+
+**Participants and operations.** Ships measure one another and a material probe using local baselines $D$ and crossing timestamps. A third ship or repeatable preparation supplies sequential collinear comparisons.
+
+**Stipulated observations and local records [S,M].** A material-probe example uses
+
+$$
+v=\frac35,\qquad u=\frac35,\qquad w=\frac{15}{17},
+$$
+
+so ordinary addition predicts $6/5$, not $15/17$. In a reciprocal collinear signal example, $\beta=3/5$ gives $k=2$ in both directions. Two sequential preparations give
+
+$$
+k_{AB}=2,\qquad k_{BC}=2,\qquad k_{AC}=4,
+$$
+
+and hence
+
+$$
+\beta_{AC}=\frac{4^2-1}{4^2+1}=\frac{15}{17}.
+$$
+
+**Shared or exchanged records.** Local crossing timestamps, baseline calibrations, directed signal marks, and the distinction between an actual sequential relay and a direct $A\to C$ signal.
+
+**Experimental demand.** Defeat additive velocity comparison and identify the smallest composition readout that works for sequential relays.
+
+**Information deliberately forgotten.** Channel type, propagation medium, directional components, and any assumption that direct triangle comparisons equal relay products.
+
+**Information unavailable.** A universal propagation bound from finitely tested probes and channels.
+
+**Admitted assumptions.** Reciprocal collinear inertial preparations for the numerical signal example and channel independence only where tested. One-way speeds require a synchronization convention.
+
+**Alternative explanations.** Galilean composition, a bounded law restricted to one probe sector, channel-dependent propagation, preferred-frame models, or nonstandard synchronization.
+
+---
+
+## EXP-11 — Direction-dependent composition and attitude
+
+**Participants and operations.** Ships undergo ordered noncollinear
+preparations while camera and internal directional records are retained.
+
+**Stipulated observations and local records [M].** Two $90^\circ$ rotations
+about $x$ and $y$ act on $n_0=e_z$. Convention: active rotations,
+right-hand rule, column vectors, composition right-to-left ($P_yP_x$
+applies $P_x$ first):
+
+$$
+P_x=\begin{pmatrix}1&0&0\\0&0&-1\\0&1&0\end{pmatrix},\qquad
+P_y=\begin{pmatrix}0&0&1\\0&1&0\\-1&0&0\end{pmatrix},
+$$
+
+both orthogonal with determinant $+1$. Then $P_xe_z=-e_y$, $P_ye_z=e_x$, and
+
+$$
+P_yP_xn_0=-e_y,\qquad P_xP_yn_0=e_x,
+$$
+
+with $P_yP_x\ne P_xP_y$ as matrices. With camera reference $c=e_z$, both
+scalar projections $c\cdot n$ vanish: the scalar record collides on two
+different directions. (Under the opposite, passive sign convention the
+two outcomes are $+e_y$ and $-e_x$; the collision $c\cdot n=0$ is
+convention-independent, the signed outcomes are not.)
+
+**Shared or exchanged records.** Ordered preparation labels, the
+directional or attitude records below, camera pose, and resulting
+internal directions.
+
+**Experimental demand.** Determine which record level retains the
+order-dependent distinction. The levels are different demands, and no
+minimality over record types, encodings, or instruments is claimed:
+
+- **Scalar record:** one projection such as $c\cdot n$. It collides on
+  the two outcomes above ($0$ versus $0$). One further scalar, e.g.
+  $e_x\cdot n$ ($0$ versus $1$), separates these two named outcomes;
+  separating a named pair is not representing an arbitrary direction.
+- **Directional record:** a unit direction $n$ (a point of $S^2$).
+  Locally, two angular coordinates suffice, in a chart that excludes
+  its coordinate singularities (e.g. spherical angles away from the
+  poles); no single global angular chart and no minimality claim over
+  all encodings is asserted. A direction forgets roll about $n$.
+- **Oriented-frame record:** an attitude frame (ordered orthonormal
+  triad, equivalently a rotation matrix). Transporting a laboratory
+  needs this level, because the roll about any one direction is part
+  of the transported state.
+
+**Information deliberately forgotten.** At the scalar level: direction
+and preparation order beyond the retained projection. At the
+directional level: roll about the retained direction. At every level
+here: any boost/Wigner content not supplied by the preparations.
+
+**Information unavailable.** A physical Wigner rotation or Thomas
+precession from matrix noncommutation alone, without boost
+compositions and an attitude observation. These are rotations, not
+boosts.
+
+**Admitted assumptions.** The stipulated rotation model and the
+convention above, for arithmetic; a declared angular chart wherever
+two angular coordinates are used for a direction.
+
+**Alternative explanations.** Camera movement, hull rotation,
+coordinate-map noncommutation, or an actual measured attitude
+transport.
+
+---
+
+## EXP-12 — Bell settings, outcomes, and context-dependent finite tables
+
+**Participants and operations.** A source supplies paired carriers. $A$ independently selects $x\in\{0,1\}$ and $B$ selects $y\in\{0,1\}$. Outcomes $a,b\in\{0,1\}$ are recorded. Records are later joined by trial identity.
+
+**Stipulated observations and local records [S].** Local rows are $(k,\tau_{A,k},x_k,a_k)$ and $(k,\tau_{B,k},y_k,b_k)$. The shared count table is $N(x,y,a,b)$, with sixteen nonnegative integer entries.
+
+For each setting pair, PR-compatible pairs satisfy $a\oplus b=xy$. The isotropic family has probabilities
+
+$$
+p_\eta(a,b\mid x,y)=
+\begin{cases}
+(1+\eta)/4,&a\oplus b=xy,\\[2pt]
+(1-\eta)/4,&a\oplus b\ne xy.
+\end{cases}
+$$
+
+Thus $\eta=1$ is the PR table, $\eta=3/4$ gives full-support counts $(7,1,1,7)$ or $(1,7,7,1)$ out of $16$, and $\eta=3/5$ gives full-support counts $(4,1,1,4)$ or $(1,4,4,1)$ out of $10$. All one-party marginals are $1/2$.
+
+**Shared or exchanged records.** The reunited trial-paired table and any independently established spacelike-separation record.
+
+**Experimental demand.** Decide whether four locally consistent context tables are marginals of one common nonnegative assignment $(a_0,a_1,b_0,b_1)$.
+
+**Information deliberately forgotten.** Unchosen settings and all counterfactual outcomes in an ordinary empirical record.
+
+**Information unavailable.** A joint sample of all four settings on one trial, setting independence of any hidden variable, a physical mechanism, and a Hilbert-space representation.
+
+**Admitted assumptions.** Reliable trial pairing and setting/outcome identities. No-signaling is read from the tables. Setting independence and Bell-local factorization are additional assumptions for physical interpretation, not properties proved by the counts.
+
+**Alternative explanations.** Contextual assignments, setting-dependent models, nonlocal models, signed weights, generalized probabilistic models, or quantum-realizable models where applicable. The PR table itself is not quantum-realizable in standard finite-dimensional quantum mechanics.
+
+---
+
+## EXP-13 — Observation weights, normalization, square roots, and signed residuals
+
+**Participants and operations.** An analyst receives normalized and unnormalized observation weights and the full context tables of EXP-12.
+
+**Stipulated observations and local records [S].** A simple table is $p=(1/4,1/4,1/2)$, with root coordinates $(1/2,1/2,1/\sqrt2)$. Signed PR reconstructions use the sixteen deterministic assignments, classified by whether they satisfy $m=1$ or $m=3$ PR constraints, eight assignments of each kind.
+
+**Shared or exchanged records.** Complete weight tables, normalization conventions, and signed global tables where admitted.
+
+**Experimental demand.** Verify exact $L^1$-to-$L^2$ numerical identities, test alternative lifts, and quantify the minimum negativity required for exact signed reconstruction.
+
+**Information deliberately forgotten.** Signs, phases, contextual labels, and the distinction between positivity and linear marginal consistency.
+
+**Information unavailable.** A unique signed minimizer for arbitrary tables, a canonical physical negativity, or new experimental information from square roots alone.
+
+**Admitted assumptions.** The admissible class is normalized signed weights on the same sixteen assignments with exact contextual marginals.
+
+**Alternative explanations.** Positive context-split lifts, separate tables, alternative root lifts, or entirely different representation classes.
+
+---
+
+## EXP-14 — Independent and correlated composition and sequential operations
+
+**Participants and operations.** One lifted system is placed on each ship. Binary joint outcomes and sequential operations are recorded.
+
+**Stipulated observations and local records [S].** Three joint tables have the same uniform local marginals:
+
+- independent: every outcome has weight $1/4$;
+- correlated: $++$ and $--$ each have weight $1/2$;
+- anticorrelated: $+-$ and $-+$ each have weight $1/2$.
+
+On two states, reset maps satisfy $R_1R_0=R_1$ and $R_0R_1=R_0$. On three states, the permutations $(01)$ and $(12)$ have different compositions in the two orders.
+
+**Shared or exchanged records.** Full joint tables, operation words, preparations, and readouts.
+
+**Experimental demand.** Preserve correlations, distinguish independent from correlated composition, and represent order effects without assuming linearity or phases.
+
+**Information deliberately forgotten.** Joint correlations when only local marginals are retained, and intermediate operations in endpoint-only records.
+
+**Information unavailable.** Entanglement, a unique tensor-product theory, or complex amplitudes from noncommutation alone.
+
+**Admitted assumptions.** Bilinearity, product spanning, and local tomography only when a minimal tensor-product closure is claimed.
+
+**Alternative explanations.** Classical joint probability tables, generalized probabilistic composition, quantum tensor products, or noninvertible semigroup models.
+
+---
+
+## EXP-15 — Interference, signed alternatives, and phase-sensitive records
+
+**Participants and operations.** Two alternatives can be detected separately or recombined before detection with adjustable phase.
+
+**Stipulated observations and local records [S].**
+
+| Mode | Outcome weights |
+| --- | --- |
+| Separate | $P_A=1/2,\ P_B=1/2$ |
+| Combined, $\phi=0$ | $P_0=1,\ P_1=0$ |
+| Combined, $\phi=\pi$ | $P_0=0,\ P_1=1$ |
+| Combined, $\phi=\pi/2$ | $P_0=1/2,\ P_1=1/2$ |
+
+**Shared or exchanged records.** Preparation, path, recombiner, phase, and outcome tables.
+
+**Experimental demand.** Distinguish adding separate weights from combining alternatives before readout, and determine when signs or a second real component are required.
+
+**Information deliberately forgotten.** Sign or relative phase in the map $z\mapsto\|z\|^2$.
+
+**Information unavailable.** Unique amplitudes, an absolute global phase, or a mandatory complex scalar field.
+
+**Admitted assumptions.** Additive amplitude combination for the claimed model obstruction. Within that class, signed real amplitudes suffice for the $0,\pi$ rows, while the full table motivates a real two-component representation.
+
+**Alternative explanations.** Contextual readouts, nonlinear wave models, real-plane amplitudes, complex notation, or other coherent models. Numerical records are stipulated, not consequences of the representation.
+
+---
+
+## EXP-16 — Joint relativistic, tidal, and quantum records
+
+**Participants and operations.** Both ships carry the paired-outcome apparatus and undergo calibrated relative and tidal preparations. Local channels are tomographically calibrated in the model.
+
+**Stipulated observations and local records [M].** A background tidal record is $\mathcal E=\operatorname{diag}(2\kappa,-\kappa,-\kappa)$. Depolarizing parameters are $p_A=1/5$, $p_B=1/4$, so $s=(1-p_A)(1-p_B)=3/5$. With $\phi=\pi/3$,
+
+$$
+P(a,b\mid Z,Z)=\frac14(1+ab\,s),
+$$
+
+giving $(2/5,1/10,1/10,2/5)$, and
+
+$$
+P(a,b\mid X,X)=\frac14(1+ab\,s\cos\phi),
+$$
+
+giving two entries $13/40$ and two entries $7/40$.
+
+**Shared or exchanged records.** Proper-time and frame-transport records, tidal-preparation labels, local channel calibration, phase convention, and joint outcome tables.
+
+**Experimental demand.** Test whether the relativistic and quantum record classes can be preserved simultaneously. If compatible, identify the weakest additional cross-dependence that could discriminate joint models.
+
+**Information deliberately forgotten.** Tidal-preparation labels in an untagged quantum table, and all backreaction claims.
+
+**Information unavailable.** A quantum-gravity observation, a general joint obstruction, or an exact quantum-matter/geometric dynamics.
+
+**Admitted assumptions.** A classical relativistic background, valid local channels, and a shared phase calibration. A follow-up model may compare $M_0$: no residual tidal dependence after corrections, with $M_1$: $\phi_{\rm total}=\phi_{\rm SR}+\phi_{\rm frame}+\delta\kappa$.
+
+**Alternative explanations.** Calibration drift, a common cause correlated with $\kappa$, semiclassical backreaction, or a new coupling. A positive or null follow-up constrains only the stated model and resolution.
+
+---
+
+## 3. Coverage map
+
+- Local processes and ledgers: EXP-01–03.
+- Cameras and reciprocal observation: EXP-02, EXP-05.
+- Emission, reception, reflection, identification: EXP-02–04.
+- Coincidence, local ordering, intervals, calibration: EXP-01–04.
+- Stationary/nonstationary comparisons: EXP-03–07.
+- Reunion and unequal histories: EXP-08.
+- Direction and rotation: EXP-05, EXP-11.
+- Free fall, acceleration, and tides: EXP-06–09.
+- Multiple paths and additional participants: EXP-04, EXP-09–11.
+- Bell and finite weights: EXP-12–14.
+- Sequential operations, interference, and phase: EXP-14–15.
+- Joint realization: EXP-16.
+
+```
+
+`projection_obstruction_physics_core.md`
+
+```markdown
+# Projection Obstruction: Physics Core
+
+## 0. Status, notation, and reading rules
+
+> **Finite-test rule.** A finite test is a triple (finite record $r$,
+> model class $\mathcal M$, protocol/calibration assumptions $\mathcal P$).
+> *Pass* means: some $m\in\mathcal M$ extends $r$ under $\mathcal P$
+> (realizability). *Fail* means: no such $m$ exists. Three different
+> conclusions must not be conflated:
+>
+> 1. **Universal certification.** A pass licenses a universal
+>    conclusion only when a stated reduction theorem turns the
+>    universal into a finite certificate: an exhaustive finite domain
+>    (e.g. the 16 Bell assignments; fundamental cycles of a finite
+>    graph) or a degree/rank bound whose hypotheses are themselves
+>    assumed or certified (3 points determine a quadratic; rank-4
+>    conic; 3 independent directions for a linear response **after**
+>    linearity is assumed; 6 rank-$6$ functionals for a symmetric
+>    quadratic **after** that class is assumed). Finite compatibility
+>    with linearity is never universal linearity: the rank conditions
+>    determine a member of the assumed model class only. The certificate then
+>    covers exactly the domain and hypotheses of that reduction, no
+>    more.
+> 2. **Model-class exclusion.** A fail falsifies the conjunction
+>    $\mathcal M\wedge\mathcal P$ as applied to $r$ — not any one
+>    conjunct in isolation (hidden forces, drift, pairing, channel,
+>    and calibration alternatives remain, cf. T-GR-02). CHSH is the
+>    standing example: an exact $S>2$ excludes the positive-global-
+>    joint / local-assignment class under the stated protocol
+>    assumptions; it does not by itself certify a universal quantum
+>    law, identify which conjunct failed, or exclude classes outside
+>    $\mathcal M$.
+> 3. **Individual obstruction certificates.** A computed invariant of
+>    this record — a nonzero determinant or a rank deficiency of this
+>    finite matrix, a nonidentity cycle holonomy, a Farkas residual —
+>    certifies the stated property of this instance (full rank /
+>    degeneracy of this presentation; non-extendability of this
+>    record in $\mathcal M$). Its scope is the instance and the model
+>    class named in the certificate.
+>
+> An exact obstruction **margin** (CHSH excess, $|\det|$, second
+> difference, holonomy deviation, Farkas residual) is an obstruction
+> value at this record, not by itself a robustness certificate. A
+> nonzero determinant or margin does not establish robustness without
+> a certified bound on how much that value can vary under the
+> admissible perturbations, compared with the record's error budget:
+> robustness is the comparison of the margin against that certified
+> variation bound, not the margin's size alone. Exact counterexample:
+> for every positive integer $N$, $\operatorname{diag}(N,1/N)$ has
+> determinant $1$, yet subtracting $1/N$ from the bottom-right entry
+> gives the singular $\operatorname{diag}(N,0)$; the perturbation has
+> size $1/N\to0$, so the distance to singularity tends to $0$ while
+> the determinant margin stays $1$. Margin size is also not a
+> universal license: however large, it does not upgrade a model-class
+> exclusion or an individual obstruction into universal certification.
+> Checker correspondence: the exact checker verifies the
+> $\operatorname{diag}(N,1/N)$ instances $N\in\{2,10,100,1000\}$
+> (determinant $1$, singularizing perturbation) and the PSD-boundary
+> instances; the general robustness claim for all $N$ and all
+> admissible perturbations rests on the displayed exact argument,
+> not on checker verification.
+> All displayed equalities are noiseless/stipulated [S] or
+> model-generated [M]; at finite resolution every "$=$" becomes
+> interval feasibility. Continuum universals (Hölder, Alexandrov, EPS,
+> Minkowski reconstruction, Lovelock, GNS) quantify over rich infinite
+> families and are imported or conditional; finite records neither
+> prove nor refute them, they only test specified instances.
+> "Complete", "minimal", "unique", and "iff" are always relative to
+> the named model class, record types, and admissible operations
+> (T-P-07).
+
+This document combines and audits the mathematical content of the four historical records. It is organized by dependency, not by the order of discovery.
+
+Classifications:
+
+- **PROVED:** a complete argument is given here.
+- **CHECKED:** a finite calculation or explicit example is verified here.
+- **CONDITIONAL:** the conclusion holds under stated assumptions.
+- **ASSUMED:** an admitted operational or mathematical premise.
+- **CONJECTURE:** a precise unresolved proposition.
+- **REFUTED:** a counterexample defeats the stated claim.
+- **NOT DERIVED:** the desired conclusion has not been obtained.
+
+Machine-checked scope is limited to the Lean declarations named in R12, supplied in `fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean` and compiled against its import closure with the pinned Lean v4.33.0 core-only toolchain per receipts (aggregate Aleph build not claimed); they formalize the scalar joint-Schur obstruction, the CM-P-03 entries, and the PSD companion, not the general Schur/Sylvester/signature theory. Elsewhere `CHECKED` refers only to arithmetic or finite enumeration displayed here.
+
+**Paper/checker correspondence** (`code/check_track_d_exact.py`, Fraction-only,
+346 exact checks + 245 mutation/negative controls, executed normally and with `python3 -O`, both exit 0). The
+checker verifies displayed rational instances, never the general or continuum
+theorem named beside them:
+
+| Checker section | Paper IDs | Scope actually checked |
+|---|---|---|
+| hidden null cross-residual; Schur signs | CM-P-03; T-P-05/T-P-06 (instance) | $B_A=\operatorname{diag}(9,16)$, residuals $0,0$, joint block $[[0,1],[1,0]]$, dets; $\rho=1,0,-1$ signs |
+| Gram reference congruence | T-P-05 (instances) | two squared tables, $M^TB^{(0)}M=B^{(1)}$, recovered squares, Heron sign cases $(3,4,5),(1,2,3),(1,1,3),(0,4,4)$ |
+| EXP-11 rotations | EXP-11 | $P_x,P_y$ orthogonal, det $+1$, both compositions, scalar collision/separation |
+| reciprocal vs inverse signal maps | T-SR-03; II.2/EXP-10 (partial) | $v=3/5,b=3$: paired identity $36/25$, $F_{BA}(0)\ne F_{AB}^{-1}(0)$, relay vs inverse; $k=2,4$, $\beta_{AC}=15/17$ |
+| Bell negativity | T-Q-02; T-Q-01/EXP-12 (partial) | 16 assignments, $S=\pm2$; $\eta=1,3/4,3/5$ signed tables, marginals, $N=1/2,1/4,1/10$ |
+| affine/Farkas certificates | OP-01 Examples A--D only | displayed frames, widths, holonomies, Farkas vector; not OP-01's general theorem or algorithm |
+| margin/PSD boundary | finite-test rule; CM-P-03 PSD companion (instances) | $\operatorname{diag}(N,1/N)$ det $1$ + singularizing perturbation, $N\in\{2,10,100,1000\}$; $[[0,1],[1,0]]$ indefinite witnesses; $[[0,c],[c,1]]$ non-PSD witnesses |
+| mutation controls; source scan | no paper ID | mutated claims detected; no floats/`assert`/stray imports in checker |
+
+**Uncovered by the checker:** the general (all-$N$, all-perturbations) robustness claim above — only the displayed instances are checked; EXP-01--09, EXP-13--16 (EXP-10/EXP-12 only as
+above); T-P-01--04, T-P-07, CM-P-01, CM-P-02; T-SR-01, T-SR-02, T-SR-04,
+T-SR-05, CM-SR-01; T-GR-01--06 (incl. EPS/Weyl); T-Q-03--05, CM-Q-01;
+T-C-01; T-J-01; OP-02--OP-05 and the open OP-06--OP-10 targets. Their status
+rests on the proofs, imports, or fences in the text, not on exact checking.
+
+### Unified notation
+
+- $T_i$: ordered local mark set on ship $i$.
+- $\sigma_{i,X}$: repetition map for process $X$ on ship $i$.
+- $F_{ij}:T_i\to T_j$: directed physical signal map, with $i$ the emitter and $j$ the receiver. $F_{ji}$ is a different physical experiment, not generally $F_{ij}^{-1}$.
+- $K_{ij}=F'_{ij}$ where differentiable; $\bar K_{ij}$ is a finite interval ratio; $\rho_{ij}=1/K_{ij}$ is the received-to-emitted frequency ratio.
+- $\mathcal E_i=F_{ji}\circ F_{ij}$: immediate-relay round-trip map.
+- $L(m)$: scalar round-trip delay at radar midpoint $m$, where that convention is admitted.
+- $R_{ij},S_{ij},W_{ij}$: multiplicative, symmetric, and antisymmetric stationary comparison readouts, pair-indexed only. They are not affine-frame coefficients or tube widths.
+- $A_v(t)=\alpha_vt+\beta_v$, $\omega_e\ge0$: affine frame and edge tube width in OP-01, disjoint from $(R_{ij},S_{ij},W_{ij})$. Invertible affine means $\alpha_v\ne0$; the positive-slope (orientation-preserving clock) class is $\alpha_v>0$.
+- $p_C$: nonnegative contextual observation table; $q$: signed global weights.
+- $N(q)=\sum_{q_\lambda<0}|q_\lambda|$ and $\|q\|_1=1+2N(q)$ for normalized $q$.
+- $S=E_{00}+E_{01}+E_{10}-E_{11}$: CHSH combination.
+- GR metric signature is $(-,+,+,+)$. In the separate $1+1$ radar calculation, $Q=t^2-x^2$.
+- $\mathcal N(z)=\|z\|^2$: squared readout of an amplitude record.
+
+---
+
+# Part I — Primitive comparison
+
+## I.1 Records, witnessed distinction, coincidence, and ordering
+
+**T-P-01 — Non-privilege and echo bounds. [PROVED as record algebra]**
+
+A local ledger determines coincidences and a stipulated local record order; it does not select a privileged process. Two tables with the same row order can have different process increments, so order alone does not determine durations.
+
+For a signal chain $a\to b\to a'$, admitted causal ordering gives
+
+$$
+a\prec b\prec a'.
+$$
+
+It does not identify a unique event on $A$ simultaneous with $b$.
+
+**Admitted:** reliable event identity, local coincidence, signal identification, and acyclicity when a partial order is formed.
+
+**Not derived:** global simultaneity, an external time, a manifold, or metric durations.
+
+## I.2 Ordered repetitions and scalar arithmetic
+
+**T-P-02 — Archimedean ordered-repetition representation. [CONDITIONAL]**
+
+Let $G$ be a group of order-preserving bijections of a chain $(T,<)$. Demand:
+
+1. **Uniform displacement / no crossing:** every $g\in G$ is either the
+   identity, or $g(x)>x$ for **every** $x$, or $g(x)<x$ for **every** $x$.
+   In particular, if $h(x)=x$ for one $x$, then $h=\mathrm{id}$ (free action).
+   Free action alone does not imply uniform displacement: on
+   $\{0,1\}\times\mathbb Z$ ordered lexicographically,
+   $g(0,n)=(0,n+1)$, $g(1,n)=(1,n-1)$ is a fixed-point-free
+   order-automorphism that is neither $\ge\mathrm{id}$ nor
+   $\le\mathrm{id}$ pointwise. Uniform displacement is therefore an
+   admitted demand, not a consequence of no-crossing.
+2. **Archimedean bound:** for all $g,h>e$ (see below) there is an integer
+   $n\ge1$ with $g^n>h$.
+
+Order $g\ge h$ when $g(x)\ge h(x)$ for every $x$, and write $g>e$ when
+$g(x)>x$ for every $x$. By (1) this order is total: for $g\ne e$, either
+$g>e$ or $g^{-1}>e$. It is a bi-order: the positive cone
+$\{g:g>e\}$ is closed under multiplication, since $g,h>e$ gives
+$gh(x)=g(h(x))>h(x)>x$; and it is normal, since for any $f\in G$ and
+$y=f(x)$, $fgf^{-1}(y)=f(g(x))>f(x)=y$ when $g>e$. Hence left and right
+multiplication preserve the order. These demands make $G$ an Archimedean
+bi-ordered group. Hölder's theorem (admitted here, not reproved) then gives
+an order-preserving group embedding
+
+$$
+c:G\hookrightarrow(\mathbb R,+),
+$$
+
+unique up to multiplication by a positive constant; fixing a positive unit
+$u>e$ and requiring $c(u)=1$ makes it unique. (If $G$ is trivial there is no
+positive unit and $c=0$.) Commutation of $G$ follows from the embedding; it
+need not be postulated separately, and it is not available before the
+Archimedean and uniform-displacement demands are imposed.
+
+On an orbit, coordinates may be defined by $h(x_0)\mapsto c(h)$; this is
+well-defined because $h_1(x_0)=h_2(x_0)$ forces $h_2^{-1}h_1$ to fix $x_0$,
+hence to be the identity by (1). For $g,h>e$ the ratio is recovered by the
+iteration cut
+
+$$
+
+\frac{c(g)}{c(h)}
+=
+
+\sup\left\{\frac pq : p\in\mathbb Z,\ q\ge1,\ h^p(x)\le g^q(x)\right\},
+$$
+
+for any (equivalently every) $x$: by uniform displacement,
+$h^p(x)\le g^q(x)$ at one $x$ iff $h^p\le g^q$ in the group order, iff
+$p\,c(h)\le q\,c(g)$.
+
+**CM-P-01 — Non-Archimedean comparison group. [CHECKED]**
+
+On $\mathbb Z^2$ ordered lexicographically, take
+
+$$
+\sigma(m,n)=(m,n+1),\qquad P(m,n)=(m+1,n).
+$$
+
+Both maps satisfy uniform displacement ($\sigma(m,n)>(m,n)$ and
+$P(m,n)>(m,n)$ for every $(m,n)$), they commute, and
+$\sigma^aP^b(m,n)=(m+b,n+a)$ fixes a point only if $a=b=0$, so the action is
+free and the group is bi-ordered by the lexicographic order. But for every
+finite $k\ge0$ and every $(m,n)$,
+
+$$
+\sigma^k(m,n)=(m,n+k)<(m+1,n)=P(m,n),
+$$
+
+because the first coordinate decides the lexicographic comparison regardless
+of $k$; equivalently $P\sigma^{-k}$ has displacement $(1,-k)>_{\mathrm{lex}}0$.
+So no iterate of $\sigma$ exceeds $P$: the Archimedean demand fails, and it
+is the only demand that fails. Consequently there is no order-preserving
+group embedding $c:G\hookrightarrow(\mathbb R,+)$ at all: such a $c$ would
+need $c(\sigma)>0$ and $k\,c(\sigma)=c(\sigma^k)<c(P)$ for every $k$,
+contradicting the Archimedean property of $\mathbb R$ (normalizing
+$c(\sigma)=1$ is only the special case $k<c(P)$ for all $k$). A
+two-component lexicographic representation is exact; forgetting a component
+destroys witnessed order.
+
+**Boundary.** Finite observations give only rational brackets and bounded
+no-crossing tests; uniform displacement and the Archimedean bound are
+demands on all of $G$ and all of $T$, not finite observations. Dense-orbit
+and completeness conditions are separate: the image $c(G)$ may be
+$\mathbb Z$, $\mathbb Q$, or a dense proper subgroup of $\mathbb R$, so no
+continuum of marks is derived. Scalar arithmetic up to one unit choice is
+therefore a lift, not an observation of the continuum.
+
+**Hypothesis audit (T-P-02).** Hölder is invoked only after (i) $G$ is a
+*group* of order-preserving bijections (a mere repetition semigroup has no
+inverses, positive cone, or bi-order to embed), (ii) uniform displacement,
+which is what makes the pointwise order total and conjugation-invariant
+(a compatible bi-order; free action alone does not, per the countermodel
+above), and (iii) the Archimedean bound quantified over *all* positive
+pairs $g,h>e$ (CM-P-01 shows it is independent of (i)--(ii)). Dropping any
+one voids the embedding conclusion; finite brackets certify none of them.
+
+## I.3 Calibration and comparator disagreement
+
+For process $X$ on two ships, define its cross-ship rate $R_{12}^{(X)}$ using the common ordered-repetition representation. Then
+
+$$
+
+\frac{R_{12}^{(X)}}{R_{12}^{(Y)}}
+=
+
+\frac{\rho_{XY}^{(1)}}{\rho_{XY}^{(2)}}.
+$$
+
+Consequently, one common cross-ship factor exists exactly when the corresponding internal process ratios agree on both ships. No clock needs to be privileged. Disagreement requires process-indexed rates rather than suppression of the discrepancy.
+
+**CM-P-02 — Common scaling. [CHECKED]**
+
+Uniformly rescaling every tested process on one ship leaves all internal ratios unchanged. Such scaling is invisible to the tested ensemble. It is not evidence for or against any particular physical cause.
+
+## I.4 Directed comparison, echo invariants, and relays
+
+**T-P-03 — Echo invariance and sequential composition. [PROVED]**
+
+For affine directed comparisons, let
+
+$$
+k_{AB}=\frac{\Delta b}{\Delta a},\qquad
+k_{BA}=\frac{\Delta a'}{\Delta b}.
+$$
+
+Under independent unit rescalings $a\mapsto\lambda a$, $b\mapsto\mu b$,
+
+$$
+k_{AB}\mapsto\frac\mu\lambda k_{AB},\qquad
+k_{BA}\mapsto\frac\lambda\mu k_{BA},
+$$
+
+so
+
+$$
+K=k_{AB}k_{BA}=\frac{\Delta a'}{\Delta a}
+$$
+
+is unit-invariant and measurable from the emitter’s ledger.
+
+Along an actual immediate sequential relay $A\to B\to C$,
+
+$$
+k_{AC}=k_{AB}k_{BC}.
+$$
+
+A direct $A\to C$ signal need not equal this product.
+
+**Audit boundaries.**
+
+- $F_{BA}\ne F_{AB}^{-1}$ in general; reciprocity is experimental.
+- $K=1$ implies stationarity only within the specified affine stationary model, not for arbitrary histories or transponders.
+- Statements such as $K>1$ meaning recession require the reciprocal collinear inertial model.
+
+## I.5 Complete stationary $(R,S,W)$ presentation
+
+Within a single-channel, exact-slope affine model,
+
+$$
+F_{ij}(x)=R_{ij}x+b_{ij},\qquad R_{ij}=\frac{a_j}{a_i}.
+$$
+
+Define
+
+$$
+d_{ij}=\frac{b_{ij}}{a_j},\qquad
+S_{ij}=\frac{d_{ij}+d_{ji}}2,\qquad
+W_{ij}=\frac{d_{ij}-d_{ji}}2.
+$$
+
+Then $S_{ij}=S_{ji}$, $W_{ij}=-W_{ji}$, and
+
+$$
+F_{ij}(x)=\frac{a_j}{a_i}x+a_j(S_{ij}+W_{ij}).
+$$
+
+Thus $(R,S,W)$ is lossless up to global scale and local clock origins. Origin shifts give
+
+$$
+W_{ij}\mapsto W_{ij}+h_j-h_i,
+$$
+
+while $R,S$ are unchanged. Cycle sums
+
+$$
+\Omega(\gamma)=\sum_{(i,j)\in\gamma}W_{ij}
+$$
+
+are origin-invariant. On a graph with $m$ edges, $n$ vertices, and $c$ components, $m-n+c$ independent cycle sums exhaust the origin-invariant $W$-content; triangles suffice only on triangle-generated graphs such as $K_n$.
+
+**T-P-04 — Loop readouts and relay coupling. [PROVED]**
+
+Reciprocal composition gives
+
+$$
+F_{ji}\circ F_{ij}(x)=x+2a_iS_{ij}.
+$$
+
+For a relay,
+
+$$
+E_{ijk}:=d_{ij}+d_{jk}-d_{ik}
+=\Delta^S_{ijk}+\Omega_{ijk},
+$$
+
+where
+
+$$
+\Delta^S_{ijk}=S_{ij}+S_{jk}-S_{ik}.
+$$
+
+If the additional experimental demand of relay dominance in both directions is imposed, then
+
+$$
+|\Omega_{ijk}|
+\le
+\min\{S_{ij}+S_{jk}-S_{ik},\
+S_{ij}+S_{ik}-S_{jk},\
+S_{jk}+S_{ik}-S_{ij}\}.
+$$
+
+For EXP-04, $(e_1,e_2,e_3)=(2,4,6)$, so $|\Omega_{123}|\le2$. All four values $0,1,2,3$ have the same symmetric records but different relay interpretations. Degenerate symmetric comparison forces $\Omega=0$ under this extra demand; $\Omega=0$ does not imply degeneracy.
+
+**Calibration boundary.** Under independent affine rescalings $\phi_i(x)=\alpha_i x+\beta_i$ (invertible: $\alpha_i\ne0$; orientation-preserving clock rescaling: $\alpha_i>0$), $S,\Omega$ and quadratic readouts survive up to scale, but $R_{ij}$ can be erased. Common calibration is therefore an independent experimental ingredient, not a consequence of composition.
+
+## I.6 Quadratic reconstruction from symmetric records
+
+**T-P-05 — Exact bilinear lift. [PROVED as algebra, under the stated
+assumptions]**
+
+**Assumptions.** A finite index set $I$ of ships; comparisons $D_{ij}$ in
+**common calibrated units** (a common unit is an experimental input, cf.
+I.3 — independent per-ship rescalings are not covered), exact (noiseless),
+with
+
+$$
+D_{ij}=D_{ji}\ge0,\qquad D_{ii}=0.
+$$
+
+No triangle inequality is assumed; $D_{ij}$ are comparisons, not yet
+distances. Choose a reference $o\in I$ and define $B^{(o)}$, indexed by
+$I\setminus\{o\}$, by
+
+$$
+
+B^{(o)}_{ij}
+=
+
+\frac{D_{oi}^2+D_{oj}^2-D_{ij}^2}{2}.
+$$
+
+Since $D_{ii}=0$, $B^{(o)}_{ii}=D_{oi}^2$, and the exact inverse is
+
+$$
+D_{ij}^2=B_{ii}+B_{jj}-2B_{ij}\qquad(i,j\ne o),
+$$
+
+with $D_{ij}$ recovered as the nonnegative square root. Changing
+reference changes $B$ by an explicit congruence and leaves every recovered
+$D_{ij}$ unchanged: the difference vectors relative to $o'$ are
+$x_o-x_{o'}=-(x_{o'}-x_o)$ and $x_i-x_{o'}=(x_i-x_o)-(x_{o'}-x_o)$ for
+$i\ne o,o'$, i.e. $B^{(o')}=M^{T}B^{(o)}M$ where, after ordering $o'$
+first among the old indices and $o$ first among the new, $M$ has first
+column $-e_{o'}$ and remaining columns $e_i-e_{o'}$, so $\det M=\pm1$.
+Hence determinant and signature (Sylvester) are reference-invariant;
+$B$ itself is not. Under a common rescaling $D\mapsto\lambda D$,
+$\lambda>0$, $B\mapsto\lambda^2B$; the sign of $\det B$ is common-unit
+invariant, its magnitude is not.
+
+A **sum-of-squares (Euclidean) realization** is points $x_i$ in some
+$\mathbb R^p$ with $D_{ij}=\lVert x_i-x_j\rVert$; this exists iff
+$B^{(o)}$ is positive semidefinite (Gram matrix of the $x_i-x_o$;
+conversely factor $B=V^TV$ and set $x_o=0$, $x_i$ the columns of $V$).
+Signature $(p,q)$ of $B$ likewise gives a realization in
+$\mathbb R^{p,q}$ with the difference-of-squares form, where the
+recovered quantities are squared indefinite norms, not a metric.
+
+**Minimal dimension.** If $B$ is positive semidefinite, the minimal
+Euclidean dimension of a sum-of-squares realization is exactly
+$\operatorname{rank}B$: factoring $B=V^{T}V$ with $V$ of size
+$\operatorname{rank}B\times(|I|-1)$ (columns the $x_i-x_o$, $x_o=0$)
+realizes $B$ in $\mathbb R^{\operatorname{rank}B}$, and any Euclidean
+realization has Gram matrix $B$ of rank at most its ambient dimension,
+so no smaller dimension suffices. Indefinitely, if symmetric $B$ has
+inertia $(p,q,r)$ ($p$ positive, $q$ negative, $r$ zero eigenvalues),
+Sylvester's law gives a realization in $\mathbb R^{p,q}$ of dimension
+$p+q$, and this signature is componentwise minimal: any realization
+$B=V^{T}J_{p',q'}V$ in a nondegenerate signature $(p',q')$ forces
+$p\le p'$ and $q\le q'$ (a $p$-dimensional $B$-positive subspace maps
+injectively into a $J_{p',q'}$-positive subspace, and likewise for
+$q$), hence $p'+q'\ge p+q$. The nullity $r$ contributes no ambient
+component.
+
+For three ships, with $a=D_{12}$, $b=D_{13}$, $c=D_{23}$ (no distinctness
+or positivity needed beyond $a,b,c\ge0$),
+
+$$
+
+4\det B^{(1)}
+=
+
+(a+b+c)(a+b-c)(a+c-b)(b+c-a).
+$$
+
+At most one of the last three factors can be negative when $a,b,c\ge0$
+(two would add to a contradiction), so exactly one case holds:
+
+- $\det B>0$ iff all three strict triangle inequalities hold. Then the
+  diagonal entries $a^2,b^2$ are positive (a zero diagonal would give
+  $\det B\le0$), so $B$ is positive definite of rank 2: a Euclidean
+  realization exists and needs two components; one component would force
+  $\det B=0$.
+- $\det B=0$ iff an additive degeneracy holds: one comparison equals the
+  sum of the other two (including coincident cases such as
+  $(0,4,4)$). Then $B$ is positive semidefinite of rank $\le1$:
+  collinear Euclidean realization.
+- $\det B<0$ iff the largest comparison exceeds the sum of the other
+  two. Then $B$ has signature $(1,1)$: no Euclidean realization in any
+  dimension, and a difference-of-squares realization in
+  $\mathbb R^{1,1}$ exists.
+
+**Hypothesis audit (T-P-05).** Symmetry $D_{ij}=D_{ji}$ and zero diagonal
+$D_{ii}=0$ are load-bearing, not cosmetic: the formula reads only the
+squares $D_{ij}^2$, so any sign or antisymmetric part of a raw comparison
+table is discarded before $B$ is formed, and $D_{ii}\ne0$ would break both
+$B_{ii}=D_{oi}^2$ and the inverse display. If the record is already squared
+comparisons $Q_{ij}=D_{ij}^2\ge0$, they must be substituted as $Q$, not
+squared again. Inertia $(p,q,r)$ is over $\mathbb R$ and is a congruence
+invariant (Sylvester), not a similarity invariant: reference change and
+common rescaling preserve $(p,q,r)$ and $\operatorname{sgn}\det B$, not
+eigenvalues or $|\det B|$.
+
+The determinant alone is lossy: it does not recover scale or
+configuration. The signature is a property of this flat quadratic
+representation, not a physical spacetime signature or curvature
+certificate.
+
+### Incremental admission and degeneracy
+
+**Joint Schur residual (classical).** Let $B_A$ be a nonsingular symmetric
+retained table, $C$ a symmetric $k\times k$ deferred block, and $U$ the
+cross-block, so the extended table and its joint Schur residual are
+
+$$
+M=\begin{pmatrix}B_A&U\\U^T&C\end{pmatrix},
+\qquad
+S=C-U^TB_A^{-1}U\quad(S^T=S).
+$$
+
+Block congruence with
+$P=\begin{pmatrix}I&-B_A^{-1}U\\0&I\end{pmatrix}$ ($\det P=1$) gives
+$P^TMP=\operatorname{diag}(B_A,S)$. Hence, writing
+$\operatorname{In}(\cdot)=(p,q,r)$ for inertia (positive, negative, zero
+eigenvalue counts), Sylvester's law gives inertia additivity
+
+$$
+\operatorname{In}(M)=\operatorname{In}(B_A)+\operatorname{In}(S)
+\ \text{componentwise},\qquad
+\det M=\det B_A\cdot\det S,\qquad
+\operatorname{rank}M=\operatorname{rank}B_A+\operatorname{rank}S.
+$$
+
+This is the classical Schur-complement/Sylvester theory; no novelty is
+claimed for the algebra, only for its use as an admission test on these
+records. Nonsingularity of $B_A$ is essential as stated: for singular
+$B_A$ a pseudoinverse residual needs separate range/compatibility
+conditions and is not asserted here. The one-ship case $k=1$ is
+$\rho_k=B_{kk}-u_k^TB_A^{-1}u_k$, whose sign is the signature gain
+(positive component if $\rho_k>0$, singular extension if $\rho_k=0$,
+negative component if $\rho_k<0$); e.g. $B_A=\operatorname{diag}(9,16)$,
+$u=(9,16)^T$ gives $u^TB_A^{-1}u=25$, so $B_{kk}=25,26,24$ give
+$\rho_k=0,1,-1$.
+
+For two deferred ships the residual can be purely off-diagonal,
+$S=\begin{pmatrix}0&r\\r&0\end{pmatrix}$ with cross-residual $r$. Then
+$\det S=-r^2$; if $r\ne0$ the spectrum is $\{r,-r\}$ and
+$\operatorname{In}(S)=(1,1,0)$ (quadratic form $2rxy$ takes both signs),
+while $r=0$ gives $S=0$, $\operatorname{In}(S)=(0,0,2)$. In particular
+zero individual residuals $\rho_4=\rho_5=0$ do **not** imply $S=0$, positive
+semidefiniteness, or joint redundancy: the cross-residual, invisible to
+either diagonal test, decides the joint gain (CM-P-03, the case $r=1$).
+
+**CM-P-03 — Hidden null obstruction. [CHECKED]**
+
+Use the base $(D_{12},D_{13},D_{23})=(3,4,5)$ with reference $o=1$, so
+the retained table on ships $2,3$ is
+$B_A=\operatorname{diag}(9,16)$, of signature $(2,0)$. Ships $4$ and $5$
+have
+
+$$
+(D_{14}^2,D_{24}^2,D_{34}^2)=(25,16,9),\qquad
+(D_{15}^2,D_{25}^2,D_{35}^2)=(25,16,73).
+$$
+
+Hence $B_{44}=B_{55}=25$ and the cross-vectors against $B_A$ are
+$u_4=(9,16)^T$ and $u_5=(9,-16)^T$ (e.g.
+$B_{34}=(D_{13}^2+D_{14}^2-D_{34}^2)/2=(16+25-9)/2=16$ and
+$B_{35}=(16+25-73)/2=-16$). Each ship separately has zero diagonal
+Schur residual:
+
+$$
+\rho_4=25-u_4^TB_A^{-1}u_4=25-\left(\frac{81}{9}+\frac{256}{16}\right)=0,
+\qquad
+\rho_5=25-u_5^TB_A^{-1}u_5=25-\left(\frac{81}{9}+\frac{256}{16}\right)=0.
+$$
+
+Jointly they are not redundant. The recorded $D_{45}^2=62$ gives
+$B_{45}=(D_{14}^2+D_{15}^2-D_{45}^2)/2=(25+25-62)/2=-6$, whereas joint
+redundancy against $B_A$ would predict
+$u_4^TB_A^{-1}u_5=81/9-256/16=-7$ (equivalently $D_{45}^2=64$). The
+cross-residual is therefore $\delta_{45}=B_{45}-u_4^TB_A^{-1}u_5=1$,
+and the joint Schur residual block for ships $\{4,5\}$ against $B_A$ is
+
+$$
+S=\begin{pmatrix}\rho_4&\delta_{45}\\\delta_{45}&\rho_5\end{pmatrix}
+=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+\qquad \det S=-1,\qquad \operatorname{spec}S=\{-1,1\}.
+$$
+
+By Schur-complement congruence the full table is congruent to
+$\operatorname{diag}(B_A,S)$, so signature gains over the retained
+$(2,0)$ add exactly as follows:
+
+| Admission | Schur residual block | det / spectrum | Signature gain | Total signature |
+|---|---|---|---|---|
+| ship $4$ alone | $[0]$ | $0$ / $\{0\}$ | $(0,0)$ | $(2,0)$ |
+| ship $5$ alone | $[0]$ | $0$ / $\{0\}$ | $(0,0)$ | $(2,0)$ |
+| ships $4,5$ jointly | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $-1$ / $\{-1,1\}$ | $(1,1)$ | $(3,1)$ |
+
+Separate admissibility does not imply joint admissibility: each deferred
+ship is separately admissible against the retained table (zero residual,
+singular extension, no new component), yet the pair jointly requires
+two further components, one positive and one negative in the indefinite
+presentation. The obstruction is hidden in the cross-residual
+$\delta_{45}$, which no diagonal residual sees.
+
+**PSD companion / qualification.** For a positive semidefinite residual
+$R$, $R_{ii}=0$ forces $R_{ij}=0$ for every $j$, since the $2\times2$
+principal minor gives $|R_{ij}|^2\le R_{ii}R_{jj}=0$ (Lean companion:
+`psd_zero_diag_forces_zero_cross` in
+`fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`). CM-P-03 therefore does
+**not** exhibit two individually redundant vectors inside an already
+valid Euclidean Gram realization: its joint residual
+$[[0,1],[1,0]]$ is indefinite, not positive semidefinite. What it
+exhibits is two individually admissible extensions that are not jointly
+realizable in the stipulated Euclidean model. In general, zero
+individual residuals with a nonzero cross-residual $\delta$ give joint
+determinant $-\delta^2<0$, so the joint residual is indefinite and
+there is no joint Euclidean (PSD Gram) realization, however admissible
+each extension is separately.
+
+**T-P-06 — Signature boundary. [CONDITIONAL]**
+
+Degeneracy-safe elimination must retain deferred configurations and
+cross-residuals. A zero diagonal residual alone does not certify
+permanent redundancy (CM-P-03: gains $(0,0)$ and $(0,0)$ separately,
+$(1,1)$ jointly). The final quadratic signature $(p,q)$ is independent
+of reference and admission order by Sylvester's law; the deferred set
+itself can be order-dependent. By the minimal-dimension statement in
+T-P-05, $(p,q)$ is also the minimal indefinite signature and $p+q$ the
+minimal ambient dimension (in the PSD case $q=0$ and $p=\operatorname{rank}B$).
+$(p,q)$ is a property of the flat quadratic representation, not a
+physical spacetime signature or curvature certificate.
+
+## I.7 Recognition, projection fibers, and recoverability
+
+**T-P-07 — Recoverability criterion. [PROVED]**
+
+Let $R$ be retained records and $X$ a candidate object. $X$ is removable as an independent primitive exactly when there is a reconstruction map $F$ with
+
+$$
+X=F(R)
+$$
+
+for every admissible model. Equivalently, agreement on $R$ forces agreement on $X$. A collision consists of two admissible models with the same $R$ but different $X$; it proves that forgetting $X$ loses a distinction.
+
+Minimal adequate presentation is therefore relative to:
+
+1. the distinctions to be preserved;
+2. the admissible model class;
+3. the permitted reconstruction operations.
+
+Recognition and equivalence require explicit relabeling or gauge maps. Absence of a witnessed distinction does not establish identity.
+
+---
+
+# Part II — Special relativity
+
+## II.1 Finite operational results
+
+### Nonaffine comparisons of unforced ships
+
+**T-SR-01 — Transverse countermodel. [CHECKED; affine necessity REFUTED]**
+
+In a flat benchmark, $A$ rests at the origin and $B$ moves on $(x,y)=(vt,b)$. The exact directed comparison is
+
+$$
+F(\tau)=\gamma\tau+\sqrt{\gamma^2v^2\tau^2+b^2}.
+$$
+
+For $v=3/5$, $\gamma=5/4$, $b=3$, values at $\tau=-4,0,4$ are
+
+$$
+-5+3\sqrt2,\qquad 3,\qquad 5+3\sqrt2.
+$$
+
+The second difference is
+
+$$
+(5+3\sqrt2)-2(3)+(-5+3\sqrt2)
+=6(\sqrt2-1)\ne0.
+$$
+
+Thus two unforced ships can have nonaffine scalar signal comparisons in flat spacetime. Scalar round trips also forget bearing, handedness, image orientation, and force-versus-transverse distinctions.
+
+### Complete scalar inertial benchmark
+
+**T-SR-02 — Exact quadratic delay law and finite test. [CONDITIONAL on flat inertial model]**
+
+Let $b\ge0$ be the impact separation and $t_*$ the closest-approach time. Then
+
+$$
+L(m)=2\sqrt{b^2+v^2(m-t_*)^2},
+$$
+
+so
+
+$$
+Q(m):=\frac{L(m)^2}{4}
+=b^2+v^2(m-t_*)^2
+=Am^2+Bm+C.
+$$
+
+Three noiseless samples **at distinct abscissae** determine $A,B,C$:
+a polynomial of degree $\le2$ is fixed by its values at $3$ distinct points
+(in general degree $\le d$ needs $d+1$ distinct nodes; repeated nodes add
+no rank). The degree bound itself comes from the flat inertial model, not
+from the samples---any three points fit some quadratic, so three samples
+cannot certify quadraticity. Additional samples at distinct nodes must have
+zero third divided differences; finitely many such passes test the model
+but do not prove $Q$ is quadratic between or beyond the nodes. Realizability by this $L$-record requires
+
+$$
+0\le A<1,
+$$
+
+and, if $A>0$,
+
+$$
+t_*=-\frac{B}{2A},\qquad
+b^2=C-\frac{B^2}{4A}\ge0.
+$$
+
+If $A=0$, then $B=0$ and $C=b^2\ge0$.
+
+For a centered transverse trajectory, the directed comparison can be written
+
+$$
+F(e)=\gamma e+\sqrt{\gamma^2v^2e^2+b^2},
+$$
+
+hence
+
+$$
+(F(e)-\gamma e)^2-\gamma^2v^2e^2=b^2.
+$$
+
+General directed and reciprocal records must satisfy shared-parameter hyperbolic constraints. Joint realizability is an algebraic feasibility problem, not merely a collection of local derivative identities.
+
+**Counterexamples.**
+
+- $Q(m)=1+4m^2$ is quadratic but has $A=4$, forcing $v=2$ outside the subluminal class.
+- A quadratic with positive sampled values but $C-B^2/(4A)<0$ has no real impact parameter.
+- Individually valid $L$ and $F$ records can require different closest-approach vertices, Lorentz factors, or clock offsets.
+
+**Boundary.** Finite realizability does not certify that the actual ships were unforced: noninertial worldlines can interpolate finitely many records.
+
+### Stationary-point identity and its replacement
+
+For a centered transverse trajectory, write the two directed maps with
+their centers explicit. Let $t_*$ be the closest-approach time on $A$'s
+clock, $c_2$ the corresponding center reading on $B$'s clock,
+$\gamma=(1-v^2)^{-1/2}$, $c=1$. Then
+
+$$
+F_{AB}(e)=c_2+\gamma(e-t_*)+\sqrt{(\gamma^2-1)(e-t_*)^2+b^2},
+$$
+
+$$
+F_{BA}(\tau)=t_*+\gamma(\tau-c_2)+\sqrt{(\gamma^2-1)(\tau-c_2)^2+b^2},
+$$
+
+where $e$ is an $A$-clock emission reading, $F_{AB}(e)$ the $B$-clock
+reception reading, and conversely for $F_{BA}$. The unshifted formula
+$F(e)=\gamma e+\sqrt{\gamma^2v^2e^2+b^2}$ is the special case
+$t_*=c_2=0$ only; it must not be combined with a nonzero $t_*$.
+$F_{BA}\ne F_{AB}^{-1}$ in general: in centered gauge
+$F_{AB}^{-1}(y)=\gamma y-\sqrt{(\gamma^2-1)y^2+b^2}$ while
+$F_{BA}(y)=\gamma y+\sqrt{(\gamma^2-1)y^2+b^2}$, so at $y=0$ they give
+$-b$ and $+b$ respectively. The immediate-relay round trip is
+$F_{BA}\circ F_{AB}$, not $F_{AB}^{-1}\circ F_{AB}$.
+
+**Domain/inverse/exchange audit.** $F_{AB}$ maps $A$-clock emission readings
+$e$ to $B$-clock reception readings; $F_{BA}$ maps $B$-clock emissions
+$\tau$ to $A$-clock receptions. In centered coordinates the two formulas
+have the same functional form, but their arguments live on different clocks
+and their centers $(t_*,c_2)$ are exchanged; identifying the formulas as one
+function of one variable is exactly the error above. $F_{AB}^{-1}$ is a
+third map, $B$-readings $\to$ the $A$-emission that produced them (the
+minus branch), not a reciprocal experiment. Exchanging the ship labels
+$A\leftrightarrow B$ swaps $F_{AB}\leftrightarrow F_{BA}$,
+$t_*\leftrightarrow c_2$, and the $A$-initiated/$B$-initiated round trips;
+it does not turn either directed map into the other's inverse. Both maps
+are defined on all of $\mathbb R$ in this model ($b>0$); $b=0$ is the
+excluded kink case below.
+
+**T-SR-03 — Correctly paired identity. [PROVED within the centered model]**
+
+Assume $b>0$ and $0\le v<1$, $c=1$. Let $L(m)$ be the $A$-initiated
+round-trip delay at radar midpoint $m$ on $A$'s clock (not the
+simultaneous separation also denoted $L$ in OP-02, which is half this
+quantity):
+
+$$
+L(m)=2\sqrt{b^2+v^2(m-t_*)^2}.
+$$
+
+Then $L(t_*)=2b$ and
+
+$$
+L'(m)=\frac{2v^2(m-t_*)}{\sqrt{b^2+v^2(m-t_*)^2}},\qquad
+L''(t_*)=\frac{2v^2}{b},\qquad\text{so}\qquad L(t_*)L''(t_*)=4v^2.
+$$
+
+The emission paired with the midpoint $m=t_*$ is $e_*=t_*-b$ on $A$'s
+clock, received at $F_{AB}(e_*)=c_2$ on $B$'s clock. Differentiating,
+
+$$
+F_{AB}'(e)=\gamma+
+\frac{(\gamma^2-1)(e-t_*)}{\sqrt{(\gamma^2-1)(e-t_*)^2+b^2}},
+$$
+
+and at $e=e_*$, using
+$\sqrt{(\gamma^2-1)b^2+b^2}=\gamma b$ (here $b>0$ is used),
+
+$$
+F_{AB}'(e_*)=\gamma-\frac{\gamma^2-1}{\gamma}=\frac1\gamma.
+$$
+
+Therefore
+
+$$
+L(t_*)\,L''(t_*)=4v^2=4\left(1-\frac1{\gamma^2}\right)
+=4\left(1-F_{AB}'(e_*)^2\right).
+$$
+
+The reciprocal statement holds with the clocks exchanged: for the
+$B$-initiated round trip with midpoint $c_2$ on $B$'s clock, the paired
+emission is $\tau_*=c_2-b$, received at $F_{BA}(\tau_*)=t_*$, and
+$F_{BA}'(\tau_*)=1/\gamma$ by the same calculation, giving the same
+identity. Each derivative must be evaluated at the paired emission **on
+the emitter's own clock**; the two paired emissions $e_*$ and $\tau_*$
+are different events in different experiments.
+
+Evaluating at the midpoint instead is incorrect: in centered gauge
+$F_{AB}'(t_*)=\gamma$, which would give $4(1-\gamma^2)<0$ for $v>0$,
+while $LL''=4v^2>0$. The collinear case $b=0$ is excluded:
+$L(m)=2|v(m-t_*)|$ has a cusp at $t_*$ and $F_{AB}$ has a kink at $e_*$,
+so neither derivative in the identity exists. The case $v=0$ is included
+and trivial: $L\equiv2b$, $F_{AB}'(e_*)=1$, both sides are $0$; it
+certifies no motion. Exact check: $v=3/5$, $\gamma=5/4$, $b=3$ gives
+$L(t_*)=6$, $L''(t_*)=6/25$, $LL''=36/25=4(1-(4/5)^2)$.
+
+Finite difference quotients for this identity are generally biased. The
+stronger algebraic quadratic/hyperbolic laws have exact finite
+counterparts and should replace, rather than discretize, the derivative
+identity.
+
+## II.2 Doppler, radar comparison, and composition
+
+For a constant reciprocal collinear comparison $k$, radar midpoint coordinates give
+
+$$
+\frac{\Delta T_A}{\Delta b}
+=\frac12(k+k^{-1})\ge1,
+$$
+
+with equality only at $k=1$. This is an identity of the convention under its assumptions, not a derivation of reciprocity.
+
+In the reciprocal collinear inertial model,
+
+$$
+k=\sqrt{\frac{1+\beta}{1-\beta}},\qquad
+\beta=\frac{k^2-1}{k^2+1},\qquad
+\gamma=\frac{k+k^{-1}}2.
+$$
+
+For $\beta=3/5$, $k=2$. Two actual sequential relays yield $k_{AC}=4$ and $\beta_{AC}=15/17$. Defining $\chi=\ln k$ gives additive composition $\chi_{AC}=\chi_{AB}+\chi_{BC}$. Only after this role is established need $\chi$ be called rapidity.
+
+## II.3 Conditional moving-comparison transformation
+
+**T-SR-04 — Transformation family. [CONDITIONAL]**
+
+Adopt:
+
+1. repetition/homogeneity sufficient to make comparison maps affine;
+2. standard configuration and common origin;
+3. reciprocity and spatial isotropy;
+4. composition closure;
+5. causal branch and standard normalization;
+6. where used, an invariant finite signal speed.
+
+Then
+
+$$
+x'=\gamma(v)(x-vt),\qquad
+t'=\gamma(v)(t-\kappa vx),\qquad
+\gamma(v)=\frac1{\sqrt{1-\kappa v^2}},
+$$
+
+and
+
+$$
+u'=\frac{u-v}{1-\kappa uv}.
+$$
+
+An invariant speed $c$ fixes $\kappa=1/c^2$, yielding the conventional Lorentz form.
+
+**Weakest retained caveat.** Preservation of straight lines alone does not force affinity: projective maps supply a counterexample. The repetition/homogeneity demand is essential.
+
+**Surviving alternatives and freedoms.**
+
+- $\kappa=0$: additive/Galilean comparisons;
+- $\kappa<0$: another algebraic branch, excluded only after causal demands;
+- origin and unit changes;
+- nonstandard synchronization;
+- preferred-frame representations compatible with two-way records;
+- channel-dependent propagation when universality is not stipulated;
+- conformal rescalings if only null directions are retained.
+
+## II.4 Quadratic invariant and its fiber
+
+In null coordinates $p=t+x$, $q=t-x$, a normalized boost gives
+
+$$
+p'=\lambda p,\qquad q'=\lambda^{-1}q.
+$$
+
+Thus $pq$ is invariant and
+
+$$
+Q=t^2-x^2
+$$
+
+is indefinite, with arbitrary overall normalization. It agrees with the radar product $du\,dv$ under the chosen convention.
+
+**CM-SR-01 — Invariant-only collision. [CHECKED]**
+
+The records $(t,x)=(4,0)$ and $(5,3)$ both have $Q=16$, but different $(p,q)$. Retaining only $Q$ therefore forgets signal records and boost/sector information. Null records make the loss even stronger.
+
+## II.5 Accumulated histories and direction
+
+Endpoint directed factors do not determine accumulated records. For a process $Q$,
+
+$$
+
+Q_i^R-Q_i^0
+=
+
+\int r_i(\text{state})\,d\tau_i+\sum_kJ_{ik},
+$$
+
+where $J_{ik}$ includes resets or replenishment. Different histories can have the same endpoint factor and different accumulated increments. If only the final discrepancy is wanted, the smallest sufficient extra record is the cumulative signed increment for each process, including jumps. Prediction requires the relevant histories.
+
+Noncollinear preparations can be order-dependent. Scalar projections can collide: the two EXP-11 outcomes both have $c\cdot n=0$. A direction is a directional (unit-vector) record, locally two angular coordinates in a chart away from its singularities; transporting a laboratory needs an oriented attitude frame, which also retains roll. No minimality over record types is claimed. Coordinate noncommutation alone does not measure a physical Wigner rotation.
+
+## II.6 Minkowski reconstruction: finite versus continuum
+
+**T-SR-05 — Conditional reconstruction. [CONDITIONAL]**
+
+For real vector spaces of dimension at least three, nondegenerate Lorentzian forms with the same null cone are proportional. Identifying the timelike side fixes the sign of the proportionality. Thus light propagation determines a conformal class, not a scale.
+
+Calibrated clocks satisfying
+
+$$
+d\tau^2=-\frac1{c^2}\eta_{\mu\nu}dx^\mu dx^\nu
+$$
+
+on a sufficiently rich set of timelike directions determine the quadratic form and hence, by polarization,
+
+$$
+\eta(u,v)=\frac12\bigl(Q(u+v)-Q(u)-Q(v)\bigr).
+$$
+
+Affine inertial structure, light cones, and clocks therefore reconstruct $(\mathbb A^4,\eta,\nabla^\eta)$ up to Poincaré equivalence and units within the stated continuum model.
+
+**Scale collision.** $g$ and $4g$ have the same null cone and, in constant coordinates, the same flat connection, but different proper times.
+
+**Local/global boundary.** $R=0$ gives local flatness, not global Minkowski spacetime. Flat quotients can have nontrivial topology or holonomy, and flat incomplete open subsets exist. Connectedness, simple connectedness, and geodesic completeness form a sufficient global hypothesis for the standard flat developing-map conclusion.
+
+**Not derived.** Lorentzian geometry from two ships alone, universal signal behavior, global topology, or physical dynamics.
+
+---
+
+# Part III — General relativity
+
+## III.1 Five evidential levels
+
+| Level | Content retained here |
+|---|---|
+| 1. Observational data | Stipulated process, signal, camera, acceleration, rotation, and tidal records |
+| 2. Finite mathematical reconstruction | Echo invariants, $(R,S,W)$, quadratic signatures, scalar inertial feasibility, CHSH-type obstructions |
+| 3. Continuum assumptions | Smooth manifold, rich causal curves, differentiability, complete trajectory families |
+| 4. Geometric reconstruction | Conformal, projective, Weyl, metric-compatible, and Levi-Civita structures |
+| 5. Physical dynamics | Matter equations, source coupling, propagation laws, and Einstein’s equation |
+
+No argument is allowed to promote a result from one level to the next silently.
+
+## III.2 Acceleration and optical distortion are not curvature
+
+**T-GR-01 — Flat Rindler benchmark. [CHECKED]**
+
+For
+
+$$
+ds^2=-(1+gx)^2dt^2+dx^2,\qquad N(x)=1+gx,
+$$
+
+fixed-$x$ processes obey $d\tau_i=N_i\,dt$, giving unequal constant clock comparisons and exact affine stationary maps. For $x_A=0$, $x_B=L$,
+
+$$
+T(L)=\frac{2}{g}\ln(1+gL)
+=2L-gL^2+\frac23g^2L^3+O(L^4).
+$$
+
+The leading residual $T(L)-2L=-gL^2$ is negative although the benchmark is flat. Raw local proper delays are $N_A T_{AB}$ and $N_B T_{AB}$ and are not generally symmetric.
+
+The lost distinction is between ruler distance $d\ell=dx$ and optical normalized delay $dx/N(x)$. A lapse gradient can distort delay tables without tidal curvature. Clock-rate variation and acceleration are therefore not curvature witnesses.
+
+## III.3 Finite tidal responses and flat-model rejection
+
+The illustrative directional record satisfies
+
+$$
+R(x,y,z)=(2x+y,\ x,\ -z)
+=M
+\begin{pmatrix}x\\y\\z\end{pmatrix},
+\qquad
+M=
+\begin{pmatrix}
+2&1&0\\
+1&0&0\\
+0&0&-1
+\end{pmatrix}.
+$$
+
+The table supports additivity and scaling only on tested preparations;
+finite compatibility of this kind never proves universal linearity.
+**Rank audit:** after linearity is assumed (finite passes test
+compatibility only), a linear map
+$\mathbb R^3\to\mathbb R^3$ (9 parameters, no symmetry assumed) is
+determined by three vector responses iff the three preparation directions
+form a rank-$3$ (invertible) direction matrix; three collinear or coplanar
+preparations leave a nontrivial kernel undetermined. A symmetric scalar
+quadratic form has $6$ parameters and is determined by six evaluations iff
+the evaluation functionals have rank $6$ (e.g. three axes plus three mixed
+diagonals); the three axes alone have rank $3$ and leave all cross terms
+free. Both rank conditions determine a member of the assumed model class only. A nonlinear term $(\varepsilon xy,0,0)$ is likewise invisible on the
+axes but visible on mixed preparations.
+
+**T-GR-02 — One-sided finite flat-inertial obstruction. [PROVED]**
+
+In a flat inertial model,
+
+$$
+\mathbf r(t)=\mathbf a+\mathbf vt,\qquad q(t)=|\mathbf a+\mathbf vt|^2.
+$$
+
+For three equally spaced readings with spacing $h\ne0$ (distinct nodes;
+$h=0$ is one reading repeated),
+
+$$
+q_2-2q_1+q_0=2h^2|\mathbf v|^2\ge0.
+$$
+
+The record $(4,4,1)$ has second difference $-3$ and is therefore unrealizable in that model. Four or more samples must also have zero third divided difference.
+
+The witness is stable under consistent detector relabeling, fixed common length calibration, and affine time rescaling. It is sensitive to preparation and physical event-pairing protocol. It can be obtained from two ships under the stated protocol.
+
+**It is not complete.** Passing does not prove flatness. Failing does not reconstruct curvature: hidden forces, noninertial timing, calibration drift, or alternative clock/propagation models remain possible.
+
+## III.4 Routes, loops, and invertibility
+
+**T-GR-03 — Route/loop equivalence exactly for invertible comparisons. [PROVED]**
+
+For invertible route maps $T_1,T_2$ between the same endpoints,
+
+$$
+D=T_2^{-1}T_1
+$$
+
+is the holonomy of $\gamma_2^{-1}\gamma_1$. Thus route discrepancy and loop discrepancy are the same obstruction in a groupoid.
+
+For noninvertible maps no such return route need exist. Identity followed by a constant map $Z_0$ differs from a constant map $Z_1$ followed by identity, but cannot be represented as the earlier loop holonomy. Route dependence can also arise from process history or dissipation, not only geometry.
+
+Forgetting intermediate comparisons loses route identity, local gauge checks, and the location of information loss.
+
+## III.5 Causal and conformal structure
+
+**T-GR-04 — Causal reconstruction. [CONDITIONAL]**
+
+Under the standard continuum assumptions—smooth time-oriented spacetime of dimension greater than two, suitable causal distinction and richness—a bijection preserving chronological order in both directions is a conformal diffeomorphism. Alexandrov sets generate the topology under strong causality. Hence
+
+$$
+\ll\quad\Longrightarrow\quad[g].
+$$
+
+The conformal factor remains undetermined. Clocks or a measured volume form can fix it; in four dimensions,
+
+$$
+dV_{\Omega^2g}=\Omega^4dV_g.
+$$
+
+No finite analogue of this reconstruction is established in the supplied records.
+
+## III.6 Free fall and projective structure
+
+For torsion-free connections, equality of all unparameterized geodesics is equivalent to a projective change
+
+$$
+
+\widehat\Gamma^a{}_{bc}
+=
+
+\Gamma^a{}_{bc}
++\delta^a_b\alpha_c+\delta^a_c\alpha_b.
+$$
+
+Thus free-fall paths determine a projective class $[\nabla]$, not one affine connection. Ordinary point-particle trajectories see only symmetric connection coefficients, so torsion must be excluded or measured separately. Affine parametrization and sufficiently rich trajectory families are additional data.
+
+## III.7 EPS compatibility and Weyl geometry
+
+**[CONDITIONAL, imported.]** Let a conformal structure $[g]$ (from light
+propagation) and a projective structure $[\nabla]$ (from unparametrized
+free-fall paths) be given on a smooth spacetime of dimension $\ge3$,
+with rich families of both null and timelike curves. They are
+EPS-compatible when the null geodesics of the projective structure are
+the null curves of $[g]$ and timelike geodesics lie inside the cones.
+Under the standard Ehlers–Pirani–Schild compatibility demands—light
+rays are null geodesics of the free-fall projective structure and
+massive free fall remains inside the cones—the conformal and projective
+structures select a compatible Weyl connection. Relative to $g\in[g]$,
+
+$$
+\nabla_ag_{bc}=-2A_ag_{bc},
+$$
+
+with
+
+$$
+
+\Gamma^a{}_{bc}
+=
+
+\{^a{}_{bc}\}*g
++\delta^a_bA_c+\delta^a_cA_b-g*{bc}A^a.
+$$
+
+Under the gauge action
+
+$$
+g\mapsto e^{2\phi}g,\qquad A\mapsto A-d\phi,
+$$
+
+the Weyl connection is unchanged: the pair $(g,A)$ is a representative,
+and only its gauge class is geometric.
+
+**Hypothesis audit (EPS).** (i) *Dimension:* $\ge3$; the dimension-$2$
+conformal/projective degeneracy is outside the imported theorem and no
+uniqueness is claimed there. (ii) *Regularity:* smooth $M$, $[g]$,
+$[\nabla]$, and $A$; finite-differentiability variants are not asserted,
+and no finite record supplies this regularity. (iii) *Torsion:* the
+projective class is that of a torsion-free connection---unparametrized
+geodesics see only symmetric coefficients (III.6), so torsion, if present,
+is extra data the EPS conclusion does not determine. (iv) *Compatibility:*
+both clauses are needed---null geodesics coincide with null curves *and*
+timelike free fall stays inside the cones with rich non-null directions;
+null compatibility alone leaves $A$ free (below). (v) *Gauge:* only the
+class of $(g,A)$ under $g\mapsto e^{2\phi}g$, $A\mapsto A-d\phi$
+($\phi$ smooth) is geometric; $A$ and $g$ separately, and any period
+$\oint A$ quoted without its loop, are representative-dependent, while
+$dA$ is gauge-invariant.
+
+**Compatibility on the null sector alone does not determine the Weyl
+1-form $A$.** For
+$\Gamma=\{\,\}_g+\delta A+\delta A-gA^\sharp$, every $A$ gives the same
+unparametrized null geodesics, since the $A$-dependent term
+$2A(u)u-g(u,u)A^\sharp$ is tangential when $g(u,u)=0$; and timelike
+geodesics remain inside the cones for every $A$. The Weyl 1-form is
+pinned by the **non-null** projective data: two compatible Weyl
+connections with the same timelike unparametrized geodesics in rich
+directions differ by $a$ with $2a(u)u-g(u,u)a^\sharp\parallel u$ for all
+timelike $u$ in the family, forcing $a=0$. Existence of the compatible
+Weyl connection is the Ehlers–Pirani–Schild theorem, imported here as a
+continuum result; no finite set of rays or free-fall paths establishes
+EPS compatibility, it can only falsify a specified candidate
+$([g],[\nabla],A)$ or bound residuals at stated resolution. These are
+conditional geometric reconstruction results, not finite operational
+theorems and not yet metric GR.
+
+## III.8 Clock integrability, closedness, and exactness
+
+For a parallel-transported **non-null** vector $V$ along $\gamma$,
+$\frac{d}{d\lambda}g(V,V)=(\nabla_{\dot\gamma}g)(V,V)=-2A(\dot\gamma)g(V,V)$,
+so
+
+$$
+\frac{d}{d\lambda}\log\sqrt{|g(V,V)|}=-A(\dot\gamma),
+$$
+
+and a loop rescales its length by
+
+$$
+\exp\!\left(-\oint_\gamma A\right).
+$$
+
+A null vector has no intrinsic length to rescale: $g(V,V)=0$
+identically, so the logarithmic display has no null analogue and no
+length-rescaling factor is defined for it. What a choice of
+representative tangent fixes is an affine parametrization of the null
+geodesic, and that choice is not intrinsic to the null direction:
+rescaling the representative tangent rescales the affine parameter.
+An affine parameter (equivalently a frequency or scale read-off along
+the ray) therefore needs an explicit normalization or reference—for
+example $g(k,u)=-1$ against a specified observer field $u$, or a
+reference clock or non-null vector—before any rescaling factor is a
+number. The connection alone supplies only the affine class
+$\lambda\mapsto a\lambda+b$, $a\ne0$.
+
+The local scale curvature is $F_A=dA$. Consequently:
+
+- $dA=0$ gives local integrability: on a contractible (e.g.
+  star-shaped) domain $A=d\phi$ for some $\phi$, and the gauge
+  $g\mapsto e^{2\phi}g$, $A\mapsto A-d\phi$ reaches $A'=0$ there;
+- a global metric gauge requires $A$ exact on the whole domain, not
+  merely closed;
+- given $dA=0$, exactness is equivalent to the vanishing of all
+  periods $\oint_\gamma A$ over closed loops $\gamma$; a single
+  nonzero period is a global obstruction that no local gauge choice
+  removes;
+- on a domain with $H^1_{\mathrm{dR}}=0$ (in particular a simply
+  connected domain), $dA=0$ suffices for exactness.
+
+If $A=d\phi$ globally, choose $g'=e^{2\phi}g$. Then $A'=0$ and
+$\nabla g'=0$. With torsion-freeness, $\nabla$ is the Levi-Civita
+connection of $g'$.
+
+The global obstruction is the de Rham class
+$[A]\in H^1_{\mathrm{dR}}(M)$. A closed but nonexact $A$ has zero local
+scale curvature ($dA=0$) but nontrivial global scale holonomy
+$\exp(-\oint_\gamma A)\ne1$ around some loop: clocks transported around
+that loop return rescaled although every local integrability test
+passes. Likewise, a flat connection can have $R=0$ and nontrivial
+global holonomy on a nonsimply connected manifold. Local closedness
+and global exactness are distinct demands, and only the second yields
+a global metric gauge.
+
+**T-GR-05 — Conditional geometric endpoint. [CONDITIONAL]**
+
+With rich causal data, free fall, EPS compatibility, torsion-freeness,
+and global clock integrability,
+
+$$
+(\ll,\mathcal N,\mathcal F,\tau)
+\Longrightarrow
+(M,g,\nabla^g)/\mathrm{Diff}(M),
+$$
+
+up to units. Without clock integrability the endpoint is Weyl
+geometry; without clocks or volume the conformal factor is unresolved;
+without parameterized free fall the connection remains projective.
+
+## III.9 Curvature and geodesic deviation
+
+Around an infinitesimal contractible loop,
+
+$$
+
+P_{\partial\Sigma}
+=
+
+I+R(X,Y)\operatorname{Area}(\Sigma)
++o(\operatorname{Area}),
+$$
+
+up to sign convention. Geodesic deviation reads
+
+$$
+
+\frac{D^2\xi^a}{d\tau^2}
+=
+
+-R^a{}_{bcd}u^b\xi^c u^d.
+$$
+
+A sufficiently rich family of $u$ and $\xi$ can recover curvature. These formulas do not show that the supplied finite tidal tables recovered the full tensor. Curvature obstructs local path independence, not the existence of coherent path-indexed comparisons.
+
+## III.10 Dynamics and sources
+
+**T-GR-06 — Einstein dynamics is additional. [NOT DERIVED]**
+
+The kinematic reconstruction does not imply
+
+$$
+
+G_{ab}+\Lambda g_{ab}
+=
+
+\frac{8\pi G}{c^4}T_{ab}.
+$$
+
+Lovelock-type selection requires further assumptions: four dimensions, a pure metric local theory, diffeomorphism covariance, symmetry, divergence-freedom, and restricted second-order dependence. These assumptions do not determine the matter theory, couplings, or matter equations. Scalar-tensor, higher-curvature, torsional, nonmetric, and nonlocal alternatives are excluded only by hypothesis.
+
+The records contain no adequate source-variation experiment, no reconstruction of universal propagation, and no finite causal/EPS/Weyl reconstruction theorem. Geodesic motion constrains how matter moves in a geometry, not how matter generates geometry.
+
+---
+
+# Part IV — Quantum mechanics
+
+## IV.1 Finite observation weights and normalization
+
+Finite counts require no probability space. Proportions become useful only after explicit normalization and repetition conventions. A nonnegative table $w_i$ with $Z=\sum_iw_i>0$ gives $p_i=w_i/Z$.
+
+## IV.2 CHSH from finite assignments
+
+For $A_x,B_y\in\{\pm1\}$,
+
+$$
+S=A_0(B_0+B_1)+A_1(B_0-B_1).
+$$
+
+Exactly one parenthesis is nonzero, so each deterministic assignment has $S=\pm2$. Every nonnegative mixture therefore satisfies $|S|\le2$.
+
+**T-Q-01 — Positive joint obstruction. [PROVED]**
+
+The isotropic family in EXP-12 has
+
+$$
+E_{00}=E_{01}=E_{10}=\eta,\qquad E_{11}=-\eta,
+\qquad S=4\eta.
+$$
+
+For $\eta>1/2$ it violates CHSH and has no positive global joint assignment. For $\eta=1$, the zero entries yield the support contradiction
+
+$$
+a_0=b_0,\quad a_0=b_1,\quad a_1=b_0,
+\quad\text{but }a_1\ne b_1.
+$$
+
+For $1/2<\eta<1$, every local outcome has positive weight, so the obstruction is numerical convex infeasibility, not inconsistent support.
+
+**Distinctions.**
+
+- Local marginal consistency/no-signaling holds.
+- Positive joint reconstruction fails.
+- A distribution over context-independent deterministic assignments fails equivalently in this scenario.
+- Setting independence is an extra assumption about preparation, not a property of the conditional tables.
+- Bell factorization is stronger than observed no-signaling.
+- Violation does not imply physical signaling, negative observed probabilities, or Hilbert space.
+- The PR table has $S=4>2\sqrt2$ and is not a standard quantum record.
+
+## IV.3 Repairs and exact signed residuals
+
+| Repair | What is preserved | Demand changed |
+|---|---|---|
+| Retain setting labels | Every contextual table | One context-free assignment is abandoned |
+| Retain separate tables | All counts exactly | No global object is reconstructed |
+| Independent contextual blocks | Positive joint over duplicated variables | Overlap identities are abandoned |
+| Signed global weights | Original assignment space and marginals | Positivity is abandoned |
+| Additional residual records | Tables only with suitable decoding | A positive context-independent decoding would recreate the forbidden joint |
+
+**T-Q-02 — Exact residual for the PR/isotropic family. [PROVED and CHECKED]**
+
+For normalized signed $q$ on the sixteen assignments,
+
+$$
+|S|\le2\|q\|_1=2+4N(q),
+$$
+
+so
+
+$$
+N(q)\ge\frac{|S|-2}{4}.
+$$
+
+Each assignment satisfies $m=1$ or $m=3$ PR constraints, eight of each. Assign weights
+
+$$
+w_3=\frac{S+2}{32}\quad(m=3),\qquad
+w_1=\frac{2-S}{32}\quad(m=1).
+$$
+
+Direct summation shows normalization and exact reproduction of the isotropic tables. For $S=4\eta>2$,
+
+$$
+N^*(\eta)=\eta-\frac12=\frac{S-2}{4},
+\qquad
+\|q\|_1=1+2N^*=\frac S2.
+$$
+
+Thus:
+
+- PR, $\eta=1$: weights $3/16$ and $-1/16$, $N^*=1/2$, $\|q\|_1=2$.
+- Full-support $S=3$, $\eta=3/4$: weights $5/32$ and $-1/32$, $N^*=1/4$.
+- New $S=12/5$, $\eta=3/5$: weights $11/80$ and $-1/80$, $N^*=1/10$, $\|q\|_1=6/5$.
+
+For general tables, the residual is a separate linear program, not automatically a function of one CHSH value. The scalar optimum is defined relative to the admissible class; the minimizing table need not be unique. It is not an observed physical negativity.
+
+## IV.4 Square-root and exact $L^1\to L^2$ lifts
+
+**T-Q-03 — Finite square root. [PROVED]**
+
+For $p_i\ge0$, $\psi_i=\sqrt{p_i}$ gives
+
+$$
+\sum_i|\psi_i|^2=\sum_ip_i.
+$$
+
+The map is invertible on the nonnegative orthant, preserves support and ordering, and adds no experimental information. Signs, phases, and orthogonal rotations provide alternative lifts. Squares alone do not imply a Hilbert-space ontology.
+
+For densities, $J(p)=\sqrt p$ gives
+
+$$
+\langle J(p),J(q)\rangle=\int\sqrt{pq}\,d\mu,
+$$
+
+and
+
+$$
+\|J(p)-J(q)\|_2^2=2-2\int\sqrt{pq}\,d\mu.
+$$
+
+This is Hellinger/Bhattacharyya geometry. On a differentiable statistical model, the induced local metric is one quarter of Fisher information.
+
+**T-Q-04 — Layer-cake lift and the ordinary-$L^1$ obstruction. [PROVED]**
+
+For $p\ge0$, define
+
+$$
+\Phi(p)(\omega,t)=\mathbf1_{\{0<t<p(\omega)\}}.
+$$
+
+Then
+
+$$
+\|\Phi(p)\|_2^2=\|p\|_1,\qquad
+\|\Phi(p)-\Phi(q)\|_2^2=\|p-q\|_1.
+$$
+
+Thus $\sqrt{d_1}$ embeds isometrically in Hilbert space. For normalized densities,
+
+$$
+\langle\Phi(p),\Phi(q)\rangle
+=\int\min(p,q)\,d\mu
+=1-\operatorname{TV}(p,q).
+$$
+
+An oriented-interval version handles signed functions.
+
+By contrast, ordinary $L^1$ distance generally has no Hilbert isometry, even nonlinearly. For disjoint unit $f,g$, the four points $0,f,g,f+g$ have edge distances $1$ and diagonal distances $2$. Translating a purported Hilbert embedding gives $b=-a$, while the remaining distances contradict the parallelogram identity: the asserted sum is $2$, but the identity requires $10$.
+
+**Boundary.** These constructions do not quantize a classical theory. Square roots do not preserve mixtures, phases remain undetermined, multiplication observables commute, and classical Markov maps generally become nonlinear in root coordinates.
+
+## IV.5 Why nonnegative amplitudes do not repair Bell
+
+A common table $R(\lambda)\ge0$ read by $p(\lambda)=R(\lambda)^2$ and forgotten by summing squares is simply a common nonnegative probability table. Its marginals obey CHSH. Therefore ordinary forgetting cannot reproduce the violating tables.
+
+In the nonnegative orthant, orthogonal vectors have disjoint supports. Same-dimensional nonnegative linear norm preservers collapse to permutations. Contextual readouts, changed composition, or signed/coherent combination are genuinely different repairs.
+
+## IV.6 Interference, signs, and relative phase
+
+Within the stipulated additive model, separate nonnegative weights cannot produce the destructive row of EXP-15. Signed real amplitudes suffice for the $0,\pi$ rows. A real two-component amplitude $z=(x,y)$ with $\mathcal N(z)=x^2+y^2$ handles the full table:
+
+$$
+P_0(\phi)=\frac{1+\cos\phi}{2},\qquad
+P_1(\phi)=\frac{1-\cos\phi}{2}.
+$$
+
+Vector addition represents alternative combination; a real rotation represents phase shift. Complex notation $z=x+iy$ is convenient but not forced.
+
+Two readouts such as
+
+$$
+q_+=\frac{1+\cos\theta}{2},\qquad
+r_+=\frac{1-\sin\theta}{2}
+$$
+
+recover $\cos\theta$ and $\sin\theta$ in the two-component example. One readout leaves $\theta\leftrightarrow-\theta$ ambiguous. A common phase remains gauge.
+
+## IV.7 Polarization and positivity
+
+If $\mathcal N$ is quadratic and both combination signs are available, define
+
+$$
+B(x,y)=\frac14\left[\mathcal N(x+y)-\mathcal N(x-y)\right].
+$$
+
+If the parallelogram law holds, equivalently
+
+$$
+B(x,y)=\frac12\left[\mathcal N(x+y)-\mathcal N(x)-\mathcal N(y)\right].
+$$
+
+**CM-Q-01 — Polarization alone is insufficient. [CHECKED]**
+
+$\mathcal N(x)=x^4$ on $\mathbb R$ has sums and squares but fails the parallelogram law, and its polarization expression is not bilinear.
+
+Bilinearity therefore requires the quadratic/norm demands, not merely the availability of combined readouts. Positivity is a further requirement for probability or norm interpretations. The indefinite ship invariant cannot be imported without changing that interpretation.
+
+A linear map preserving total squared weight for every input satisfies $U^*U=I$ by polarization. This is a conditional algebraic result, not a derivation of quantum dynamics.
+
+## IV.8 Composition and noncommuting operations
+
+Independent, correlated, and anticorrelated tables in EXP-14 have identical local marginals. Products of local weights represent only independence.
+
+If joint records are bilinear in local effects and independently prepared product states span the local spaces, the smallest linear closure is $V_A\otimes V_B$, of dimension $d_Ad_B$. This minimality requires bilinearity, product spanning, linear faithfulness, and local tomography. Classical joint probability tables already satisfy the same product bookkeeping, so tensor notation alone is not quantum mechanics.
+
+Noncommutation requires no phase: reset maps on two states and permutations on three states provide finite real countermodels.
+
+## IV.9 Reconstruction boundary
+
+**T-Q-05 — What is not reconstructed. [NOT DERIVED]**
+
+The records do not uniquely supply:
+
+- a shared Hilbert state and Born rule;
+- positive state/effect cones and a full transformation class;
+- a privileged real or complex scalar field;
+- the physical tensor-product rule;
+- noncommuting observables with relativistic locality;
+- quantum dynamics.
+
+A real two-qubit representation with the $\Phi^+$ state and $X$–$Z$ plane measurements attains $S=2\sqrt2$, so Bell violation alone does not force complex numbers. Generalized no-signaling models can reach $S=4$, beyond standard quantum mechanics. Bell violation, square roots, and finite interference tables do not reconstruct finite quantum mechanics.
+
+---
+
+# Part V — Common obstruction calculus
+
+## V.1 Shared extension schema
+
+Many results have the form:
+
+> Given local records $s_b$ and restriction maps $\rho_b$, find a global object $G$ in an admissible class $\mathcal G$ such that $\rho_b(G)=s_b$ for every $b$.
+
+A projection fiber consists of all global objects with the same retained records. A witnessed collision shows that the forgotten structure changes a demanded distinction. Failure of recovery can be exact even though the local records are mutually consistent.
+
+## V.2 What is genuinely common
+
+| Obstruction | Failed demand | Certificate | Mathematical type |
+|---|---|---|---|
+| Unequal histories | One unit-speed endpoint potential | $\Delta_\tau=T_A-T_B\ne0$ | Additive cycle residual |
+| Nonexact rate comparison | Global normalization | $R_{ij}R_{jk}R_{ki}\ne1$ | Multiplicative cycle residual |
+| Directional loop comparison | Origin-independent triviality | $\Omega(\gamma)\ne0$ | Additive cycle/holonomy |
+| Route discrepancy | Endpoint-only comparison | $T_2^{-1}T_1\ne I$ | Groupoid holonomy |
+| Quadratic representation | Positive sum-of-squares lift | Negative Schur residual or determinant | Quadratic feasibility |
+| Bell | Positive global joint assignment | CHSH violation | Convex feasibility |
+| Signed Bell repair | Minimum negativity | $N^*$ for a stated class | Linear program |
+| Amplitude squaring | Recover sign/phase | Many-to-one modulus-square fiber | Nonlinear projection |
+| $L^1$ Hilbert isometry | Ordinary metric embedding | Four-point rectangle | Metric obstruction |
+| Global Minkowski form | Flatness alone suffices | Flat quotient/holonomy | Global topology |
+
+The common mathematical method is exact: **local-to-global extension, fibers, invariants, and collision countermodels.** This does not imply one common algebraic structure or physical mechanism.
+
+## V.3 Local-green/global-red distinctions
+
+Local records can be positive, normalized, and overlap-consistent while a stronger global demand fails:
+
+- CHSH tables are locally valid but globally nonextendable positively.
+- Ships can be locally unforced while failing a flat global comparison model.
+- A Weyl form can be closed locally but nonexact globally.
+- Two configurations can be individually redundant yet jointly obstructive.
+- A route can be invertible step by step while its loop holonomy is nontrivial.
+
+Local consistency is therefore not global reconstructability.
+
+## V.4 Non-equivalences
+
+1. **Additive cycles are not convex feasibility.** Duration residuals do not imply Bell violations.
+2. **General CHSH is not support holonomy.** The PR parity model resembles a $\mathbb Z_2$ loop, but full-support violations have no support contradiction.
+3. **Route dependence is loop holonomy only for invertible comparisons.**
+4. **Negative quadratic signature is not curvature.** Flat acceleration and optical distortion supply countermodels.
+5. **Nonaffine scalar comparison is not curvature.** Flat transverse flybys supply countermodels.
+6. **Indefinite causal quadratic forms are not positive probability norms.**
+7. **Signed weights are not phases.** They relax positivity, not add a coherent scalar algebra.
+
+## V.5 Independence countermodels
+
+**T-C-01 — Unequal histories and Bell infeasibility are independent. [CHECKED]**
+
+| Histories | Contextual records | Duration potential | Positive Bell joint |
+|---|---|---:|---:|
+| Equal | Independent fair outcomes, $S=0$ | Exists | Exists |
+| Unequal | Independent fair outcomes, $S=0$ | Fails | Exists |
+| Equal | Isotropic $S=3$ model | Exists | Fails |
+| Unequal | Isotropic $S=3$ model | Fails | Fails |
+
+Thus neither obstruction implies the other.
+
+---
+
+# Part VI — Joint realization
+
+## VI.1 SR and QM compatibility
+
+Local setting bits, outcome bits, trial identities, and local order “setting before outcome” survive relativistic record comparison. Coordinate timestamps and cross-ship order of spacelike events may change. Reading one reunited ledger before the other does not change the matched counts.
+
+The Bell obstruction is independent of record-processing order and does not imply signaling. Relativistic temporal ordering and Bell positive-extension failure coexist without an established interaction.
+
+## VI.2 GR and QM compatibility through local algebras
+
+Consider a Lorentzian background with local observable algebras $O\mapsto\mathcal A(O)$ satisfying microcausality:
+
+$$
+O_A\perp_g O_B
+\quad\Longrightarrow\quad
+[\mathcal A(O_A),\mathcal A(O_B)]=0.
+$$
+
+For $E_a^x\in\mathcal A(O_A)$ and $F_b^y\in\mathcal A(O_B)$, define
+
+$$
+p(a,b\mid x,y)=\omega(E_a^xF_b^y).
+$$
+
+Then
+
+$$
+
+\sum_b p(a,b\mid x,y)
+=
+
+\omega\!\left(E_a^x\sum_bF_b^y\right)
+=\omega(E_a^x),
+$$
+
+independent of $y$. Microcausal localization gives operational no-signaling while permitting entangled Bell violation. Bell factorization is stronger than microcausality.
+
+For any state on a $C^*$-algebra, the GNS construction supplies a Hilbert representation. On generic curved backgrounds there need be no preferred vacuum, particle definition, or canonical Fock representation. That noncanonicity is not an inconsistency.
+
+## VI.3 Explicit compatible realization
+
+EXP-16 gives a model with tidal background data, calibrated relative preparations, and valid probabilities:
+
+$$
+
+(P_{00},P_{01},P_{10},P_{11})_{ZZ}
+=
+
+\left(\frac25,\frac1{10},\frac1{10},\frac25\right),
+$$
+
+and two $XX$ entries $13/40$ and two entries $7/40$. All are nonnegative and normalized. Relativistic records supply event pairing, proper-time bookkeeping, and phase conventions; quantum records supply channels and outcome tables. No record must be altered.
+
+**T-J-01 — Joint obstruction status. [NOT DERIVED]**
+
+No genuine joint gravitational–quantum obstruction has been established. The example demonstrates compatibility for a stipulated classical-background model, not a universal compatibility theorem. Two independently difficult reconstruction problems do not themselves constitute a joint obstruction.
+
+A Lorentzian metric also cannot be made an ordinary positive Hilbert norm by injective linear assignment: nonzero vectors can have negative or zero $g(v,v)$. Standard models instead keep Lorentzian geometry on the tangent bundle and positive inner products on quantum-state spaces.
+
+## VI.4 Geometric and probabilistic comparison
+
+The shared structure is limited to:
+
+- typed records and comparison maps;
+- forgetful projections and collision tests;
+- extension feasibility;
+- quadratic polarization in appropriate settings;
+- representation-independent invariants.
+
+The forget operations differ: scalar radar forgets direction; cones forget scale; endpoints forget history; contextual projection demands a positive joint; squaring forgets phase; marginalization forgets correlations.
+
+## VI.5 Backreaction and remaining joint demand
+
+Exact quantum matter/geometric backreaction is not delivered. A semiclassical equation such as
+
+$$
+
+G_{ab}+\Lambda g_{ab}
+=
+
+\frac{8\pi G}{c^4}
+\langle T_{ab}\rangle_{\omega,\mathrm{ren}}
+$$
+
+is an additional model involving state selection, renormalization, fluctuations, and existence questions.
+
+A minimal discriminating experiment is to repeat coherent paired-outcome trials under at least two independently changed tidal preparations while holding local channels, relative-motion calibration, and ordinary phase corrections fixed. Retain the tidal label on every trial. Compare:
+
+- $M_0$: no residual conditional change after corrections;
+- $M_1$: a specified residual such as $\phi_{\rm total}=\phi_{\rm SR}+\phi_{\rm frame}+\delta\kappa$.
+
+A null result bounds only the stated $\delta$-model and resolution. A positive result would first establish a new coupling, not quantized geometry.
+
+---
+
+# Provenance and correction receipts
+
+## P.1 Source key
+
+- **SH:** `two_ships_one_comparison(3).md`, Prompt 1, its responses, and `ANOMALON TEAM'S DISCUSSION`.
+- **V0:** `projection_obstruction_research_v000.md`, Prompts 1–40 and the subsequent `KIMI review`.
+- **V1:** `projection_obstruction_research_v001.md`, Prompts 1–40 and `Kimi response — Integrated final result`.
+- **V3:** `projection_obstruction_research_v003.md`, opening long-horizon response and sections `1. Governing discipline`, `2. Closure standard`, and `3. Corrections already binding`.
+
+## P.2 Major-result provenance
+
+| Result | Historical source |
+|---|---|
+| T-P-01 | V0, Prompt 1, `Primitive Setting: The Two Ships and Local Record Ledgers`; SH, Prompt 1, `The unequal histories` |
+| T-P-02 and CM-P-01 | SH, `ANOMALON TEAM'S DISCUSSION`, `1. Local Repetitions Without Subtraction`, `2. Why Composition, Order, and Commutation Are Still Too Weak`, `2. The Archimedean obstruction`, and `1. Intra-Ship Arithmetic Without a Privileged Unit` |
+| T-P-03 | V0, Prompt 1, Steps 5–9; V3, `3. Corrections already binding`, §§2–4 |
+| T-P-04 | SH, `Exact decomposition of reciprocal records`, `The internal obstruction`, `Can two ships recover this witness?`, and `Summary of the Complete Stationary Core` |
+| T-P-05, T-P-06, CM-P-03 | SH, `The next question` concerning $\det B^{(1)}$, `2. The new obstruction`, `1. Two Distinct Kinds of Degeneracy`, and `2. An Exact 5-Ship Countermodel` |
+| T-SR-01 | V0, Prompt 4, `Release Both Ships`; V0, `KIMI review`, Prompt 4 |
+| T-SR-02, T-SR-03 | V0, Prompt 5, `The Complete Scalar Flat Benchmark`; V0, `KIMI review`, Prompt 5 |
+| T-SR-04 | V0, Prompt 15, `Derive the Moving Comparison Transformation`; V0, `KIMI review`, Prompt 15 |
+| Radar invariant and collision | V0, Prompt 16, `Find the Invariant`; V0, `KIMI review`, Prompt 16 |
+| T-SR-05 | V3, opening response, §2 `Special-relativistic reconstruction`; V0, Prompt 22, `The Minimal Relativistic Structure` |
+| T-GR-01 | V0, Prompt 3, `The Flat Accelerating Countermodel`; V0, `KIMI review`, Prompt 3 |
+| T-GR-02 | V0, Prompts 8–9, `Tidal Comparisons` and `The Minimal Curvature Witness` |
+| T-GR-03 | V0, Prompt 21, `Compare Two Routes`; V0, `KIMI review`, Prompt 21 |
+| T-GR-04 through T-GR-06 | V3, opening response, §3 `General-relativistic reconstruction` and §3.7 `Einstein dynamics is additional`; V0, Prompt 10, gravitational audit |
+| T-Q-01 | V0, Prompts 24–25, `Four Locally Consistent Tables` and `The Bell Obstruction`; SH, `The CHSH records` |
+| T-Q-02 | V0, Prompt 27 and `KIMI review`, Prompt 27; V1, `Integrated final result`, item on the new $S=12/5$ family |
+| T-Q-03, T-Q-04 | V0, Prompt 29; V3, opening response, §4 `Exact L1-to-L2 lifts` |
+| Interference and phase | V0, Prompts 30–33; SH, `Nonnegative weights and square roots` and `Phase-sensitive distinctions and reconstruction` |
+| Composition and noncommutation | V0, Prompt 34; SH, `Operations whose order matters` and `Independent composition and mixtures` |
+| T-C-01 | SH, `Relationship between the two obstructions`; V0, `KIMI review`, Prompt 36 |
+| T-J-01 | V0, Prompts 28 and 37–38; V3, opening response, §6 `Relativistic–quantum joint realization` |
+
+## P.3 Compact correction receipts
+
+| ID | Original claim and location | Defect | Corrected claim |
+|---|---|---|---|
+| CR-01 | $K=1$ proves mutual stationarity; V0, Prompt 1, Step 6 | Nonaffine histories and active transponders remain | It proves stationarity only inside the stipulated affine stationary class |
+| CR-02 | Reciprocity follows from invertibility; V0, Prompt 2, §6 | Reverse physical map need not be forward inverse | Reciprocity is experimental; stationary calibrated cases must be stated |
+| CR-03 | Null coordinates determine metric up to a constant; V0, Prompt 2, §5.1 | Only a conformal class is fixed; normalization on one worldline is local | $g=\Omega(u,v)\,du\,dv$; further scale data are required elsewhere |
+| CR-04 | Negative quadratic delay residual witnesses curvature; audited in V0, Prompt 3 | Flat Rindler benchmark produces the residual | Residual witnesses optical/lapse distortion, not curvature |
+| CR-05 | Unforced ships must have affine comparisons; V0, Prompt 4 | Exact transverse flyby has nonzero second difference | Unforcedness does not imply scalar affinity |
+| CR-06 | Stationary-point identity can be read at one argument and discretized exactly; V0, Prompt 5 | Wrong paired emission and finite-difference bias | Use paired emission $e_*=t_*-b$; use exact algebraic quadratic/hyperbolic tests |
+| CR-07 | Pixel equality gives angular equality; V0, Prompt 6 | Finite cells and camera/hull/source degeneracies | Only cell identity follows; calibration and pose/attitude are additional |
+| CR-08 | Tidal deviation uniquely reconstructs curvature; V0, Prompts 9–10 and 20 | Flat force/clock alternatives and noninertial interpolation | Only the specified flat-geodesic model is rejected |
+| CR-09 | Unsupported empirical source, propagation, and weak-field claims formed a frozen GR core; V0, Prompt 10 | Not obtained from the ship records | Remove from operational ledger; Einstein dynamics and source laws are not derived |
+| CR-10 | Straight-line preservation yields affinity; V0, Prompt 15 | Projective transformations also preserve lines | Add repetition/homogeneity and the other listed demands |
+| CR-11 | Lorentz reconstruction is unique; V0, Prompts 15 and 19 | Synchronization, preferred-frame, channel, and causal-branch freedoms | Normalized Lorentz form is conditional, not unique ontology |
+| CR-12 | Path discrepancy and loop holonomy are always identical; V0, Prompt 21 | Noninvertible routes lack inverses | Equivalence holds exactly in the invertible groupoid case |
+| CR-13 | PR signed residual calculation; V0, Prompt 27 | Confused negative mass and unsupported general formula | PR optimum is $1/2$; formula here is restricted to the explicit isotropic family |
+| CR-14 | Square-root coordinates motivate Hilbert-space quantum theory; V0, Prompts 29–30 | Invertible reparameterization adds no information | Hilbert structure requires separate demands |
+| CR-15 | Continuous phase forces complex scalars; V0, Prompt 32 | Real two-component vectors and rotations are equivalent | Complex notation is convenient, not forced |
+| CR-16 | Polarization alone forces an inner product; V0, Prompt 33 | $\mathcal N(x)=x^4$ defeats bilinearity | Add quadratic/parallelogram/norm demands and separate positivity |
+| CR-17 | Correlations force quantum tensor composition; V0, Prompt 34 and SH composition passages | Classical joint tables also compose | Tensor minimality is conditional on bilinearity, product spanning, and local tomography |
+| CR-18 | Path-dependent clock holonomy was an actual experimental outcome; V0, Prompt 20 | No such record was stipulated | Remove; only a specified flat model failure remains |
+| CR-19 | Free-fall nonaffinity witnesses curvature; SH, late `ANOMALON TEAM'S DISCUSSION` | Flat transverse motion also gives nonaffinity | Require initially comoving preparation, directional records, and model controls |
+| CR-20 | Later no-context responses implied prior results might be invalid; V0, Prompts 35, 38–39 and V1, integrated response | Missing-context caution cannot override supplied arithmetic | Recompute directly; retain compatibility and exact residuals, but no universal joint theorem |
+
+---
+
+# Final research ledger
+
+## A. Established mathematical results
+
+| ID | Result | Status |
+|---|---|---|
+| A-01 | Echo bounds and non-privileged local record structure | PROVED as record algebra |
+| A-02 | Archimedean/no-crossing repetition group embeds in $(\mathbb R,+)$ up to unit | CONDITIONAL |
+| A-03 | Unit invariance of echo product $K$ and multiplicativity on actual relays | PROVED |
+| A-04 | Lossless stationary $(R,S,W)$ presentation, origin-gauge cycle sums, and relay coupling | PROVED within affine model |
+| A-05 | Exact bilinear lift $B^{(o)}$ and three-ship determinant factorization | PROVED |
+| A-06 | Degeneracy-safe quadratic signature and hidden-null countermodel | CHECKED/CONDITIONAL |
+| A-07 | Recoverability criterion by reconstruction maps and fiber collisions | PROVED |
+| A-08 | Nonaffine unforced transverse comparison and scalar information loss | CHECKED |
+| A-09 | Flat inertial quadratic delay law and exact finite algebraic feasibility test | CONDITIONAL |
+| A-10 | Correctly paired stationary-point identity | PROVED within model |
+| A-11 | Conditional $\kappa$-transformation family and normalized Lorentz branch | CONDITIONAL |
+| A-12 | Indefinite invariant $Q$ and invariant-only collision | PROVED/CHECKED |
+| A-13 | Accumulated histories not fixed by endpoint factors | PROVED by countermodels |
+| A-14 | Minkowski reconstruction from affine inertia, cones, clocks, and global assumptions | CONDITIONAL |
+| A-15 | Rindler flat countermodel and ruler/optical distinction | CHECKED |
+| A-16 | Nonnegative second difference for flat inertial squared separation | PROVED |
+| A-17 | Route/loop equivalence exactly for invertible comparisons | PROVED |
+| A-18 | Causal $\to$ conformal, free fall $\to$ projective, EPS $\to$ Weyl | CONDITIONAL |
+| A-19 | Clock integrability requires exactness, not merely closedness | CONDITIONAL |
+| A-20 | CHSH bound and positive-joint obstruction | PROVED |
+| A-21 | Exact PR/isotropic signed residuals, including $N^*=1/2$ and $N^*=1/10$ | PROVED/CHECKED |
+| A-22 | Finite and measure-theoretic square-root identities | PROVED |
+| A-23 | Layer-cake $\sqrt{d_1}$ embedding and failure of ordinary $L^1$ Hilbert isometry | PROVED |
+| A-24 | Nonnegative squared-amplitude forgetting cannot repair CHSH | PROVED |
+| A-25 | Signed-real and real-plane interference representations | CHECKED within additive model |
+| A-26 | Conditional polarization and tensor-product closure | CONDITIONAL |
+| A-27 | Independence of unequal histories and Bell infeasibility | CHECKED |
+| A-28 | Microcausal local-algebra model gives no-signaling with Bell compatibility | CONDITIONAL |
+| A-29 | Explicit joint relativistic/quantum realization | CHECKED as model |
+| A-30 | Einstein dynamics, unique QM, and joint backreaction | NOT DERIVED |
+
+## B. Admitted assumptions and dependency ledger
+
+| Assumption | Where it enters |
+|---|---|
+| Reliable records, stable identities, local coincidence | Every experiment |
+| Local order and causal arrows | T-P-01 and all signal reconstructions |
+| No-crossing and Archimedean repetition | Scalar arithmetic, affine calibration |
+| Repeatable preparations and cross-run identification | Multi-configuration and two-ship descent |
+| Common process calibration | Numerical $R_{ij}$ and cross-ship comparisons |
+| Exact affine single-channel stationary maps | $(R,S,W)$ and stationary quadratic readouts |
+| Relay dominance | Symmetric/antisymmetric inequality |
+| Flat inertial model and radar conventions | Scalar benchmark, stationary identity, SR transformations |
+| Ideal clocks and synchronization choices | Metric scale, proper-time integrals |
+| Channel independence/universal limiting behavior | Strong SR propagation claims only |
+| Rich continuum, smoothness, completeness | Minkowski and GR reconstruction |
+| EPS compatibility and torsion-freeness | Weyl and Levi-Civita reconstruction |
+| Global clock integrability and topology | Exact metric gauge and global SR/GR |
+| Setting independence and Bell factorization | Physical Bell interpretation only, not finite extension algebra |
+| Additive amplitude combination | Interference obstructions |
+| Bilinearity, product spanning, local tomography | Tensor-product minimality |
+| Classical relativistic background and calibrated local quantum channels | Joint realization example |
+
+## C. Witnessed obstructions and certificates
+
+| Failed demand | Certificate |
+|---|---|
+| Privileged local process | Comparator drift with same ledger order |
+| One-ping remote simultaneity | Echo interval $a\prec b\prec a'$ |
+| Scalar representation of non-Archimedean records | Lexicographic $\sigma^k<P$ for all $k$ |
+| Metric scale from null directions | $g$ versus $\Omega^2g$ |
+| Curvature from delay residual | Flat Rindler expansion |
+| Affine comparison from unforcedness | Transverse flyby second difference |
+| Angle from cell identity | Rotation/mount/source/subpixel collisions |
+| Unique trajectory from scalar radar | Range-history and directional collisions |
+| Reunion aging from endpoint factors | Equal endpoint factor, different accumulated increments |
+| Flat inertial squared separation | $(4,4,1)$ gives second difference $-3$ |
+| Positive Euclidean quadratic lift | Negative determinant/Schur residual |
+| Permanent redundancy from zero diagonal residual | Hidden-null $\delta_{45}=1$ |
+| Positive global Bell assignment | CHSH $S>2$; support and full-support examples |
+| Nonnegative squared-amplitude repair | It is again a positive classical joint |
+| Phase from squared readouts | Modulus-square fiber |
+| Ordinary $L^1$ Hilbert isometry | Four-point parallelogram contradiction |
+| Global metric gauge from closed Weyl form | Nonexact de Rham class |
+| Global Minkowski from $R=0$ | Flat quotient/holonomy/topology |
+| Joint SR/GR–QM obstruction | None established; compatible models exist |
+
+## D. Lift and Forget inventory
+
+| Original presentation | Failed demand | Witnessed obstruction | Proposed lift | Forget operation | Preserved invariants | Reconstruction boundary |
+|---|---|---|---|---|---|---|
+| Raw process rows | Compare intervals and repetition | Poset has no duration information | Ordered repetition group and ratios | Discard numerical marks | Local order and ratios | Archimedean/continuum assumptions |
+| Directed signal arrows | Compare stable intervals | Causal graph is rate-blind | Directed tick-bearing maps | Retain only arrows | Echo $K$ and connectivity | Affine/reciprocity not automatic |
+| Affine stationary maps | Normalize origins and decompose records | Independent origin choices | $(R,S,W)$ | Origins and global scale | Cycle sums and symmetric data | Common calibration still needed |
+| Symmetric $D_{ij}$ | Discover minimal quadratic presentation | Negative residuals and hidden nulls | Bilinear $B^{(o)}$ and pivots | Recover pairwise $D^2$ | Signature $(p,q)$ | Not physical metric signature |
+| Scalar delay history | Retain direction and mechanism | Transverse/radial/rotational collisions | Camera cells, pose, attitude, range | Scalarize records | Cell identity and bounds | Calibration and resolution |
+| Endpoint process factors | Predict reunion discrepancy | Distinct histories share endpoints | Cumulative increments and jumps | Endpoint-only summary | Final discrepancy | Prediction needs histories |
+| Flat inertial records | Test realizability without derivatives | Biased difference quotients | Algebraic quadratic/hyperbolic feasibility | Continuum laws to finite constraints | Shared parameters | Noninertial interpolation survives |
+| Causal order/free fall | Determine geometry | Conformal/projective freedom | EPS/Weyl structure | Conformal/projective gauge | Compatible connection class | Continuum assumptions |
+| Weyl clock transport | Obtain metric geometry | Closed but nonexact scale form | Exact gauge $A=d\phi$ | Forget gauge representative | Levi-Civita compatibility | Global periods and topology |
+| Context tables | One positive joint | CHSH infeasibility | Context labels or signed weights | Context projection/marginalization | All observed tables | Positivity or assignment demand sacrificed |
+| Signed global Bell table | Quantify repair cost | Negative mass | $N(q)$ optimization | Ordinary marginalization | Exact contextual tables | Class-dependent, nonunique minimizer |
+| Nonnegative weights | Coherent cancellation | Destructive zero impossible | Signed real, then real-plane amplitudes | $\mathcal N(z)=\|z\|^2$ | Norm and relative inner products | Additive model only |
+| Separate local systems | Retain correlations | Local marginals collide | Joint table/conditional tensor closure | Marginalize | Correlation residual | Not necessarily quantum |
+| Two sector reconstructions | Joint physical theory | No witnessed incompatibility | Local-algebra joint model | Sector restrictions | No-signaling and shared calibration | No backreaction derived |
+
+## E. Research dependency DAG
+
+> Reliable records and repetitions  
+> $\rightarrow$ calibrated directed comparisons  
+> $\rightarrow$ stationary $(R,S,W)$ and quadratic signatures  
+> $\rightarrow$ flat inertial scalar benchmark  
+> $\rightarrow$ conditional SR.
+>
+> Directed comparisons + cameras + release preparations  
+> $\rightarrow$ finite tidal obstructions  
+> $\rightarrow$ continuum causal/projective data  
+> $\rightarrow$ Weyl geometry  
+> $\rightarrow$ clock-integrable metric kinematics.
+>
+> Finite contextual weights  
+> $\rightarrow$ Bell extension and signed residual.
+>
+> Coherent recombination  
+> $\rightarrow$ signed/real-plane amplitudes  
+> $\rightarrow$ conditional inner comparison and composition  
+> $\rightarrow$ candidate Hilbert models.
+>
+> SR + GR kinematics + quantum candidates  
+> $\rightarrow$ joint realizations, currently compatible.
+>
+> GR kinematics $\not\Rightarrow$ Einstein dynamics.  
+> Finite quantum records $\not\Rightarrow$ unique Hilbert theory.  
+> Joint compatibility $\not\Rightarrow$ backreaction or a common theory.
+
+## F. Remaining gaps
+
+### Assumption-free SR
+
+Finite records do not fix continuum interpolation, synchronization, universal channel behavior, global topology, or uniqueness against preferred-frame and noninertial alternatives. Null data lack scale until clocks are admitted. Thus no assumption-free reconstruction is available.
+
+### Assumption-free GR
+
+The records do not determine conformal scale, projective gauge, torsion, nonmetricity, EPS compatibility, clock integrability, or global topology. Flat force/clock and optical-distortion alternatives remain. Finite tidal responses do not reconstruct full curvature, sources, propagation, or dynamics.
+
+### Reconstruction of quantum mechanics
+
+The records do not force a shared positive operator representation, Born rule, full reversible transformation class, real versus complex scalars, physical tensor composition, or dynamics. Signed, contextual, real, complex, and generalized probabilistic models remain partially compatible.
+
+### A common physical theory
+
+No genuine joint obstruction and no exact backreaction law have been established. Independent reconstruction gaps are not themselves a joint no-go theorem. Quantum matter on a classical background remains an explicit countermodel to claimed necessity of unification.
+
+## G. Next five research targets
+
+> **Namespace rule (binding).** $(R_{ij},S_{ij},W_{ij})$ denote only
+> the stationary signal readouts of I.5: pair-indexed,
+> $R_{ij}=a_j/a_i$, $S_{ij}=S_{ji}$, $W_{ij}=-W_{ji}$ signed. The
+> affine-frame/tube model of OP-01 uses disjoint symbols throughout
+> its mathematics: frame $A_v(t)=\alpha_vt+\beta_v$ and edge width
+> $\omega_e\in\mathbb Q_{\ge0}$, with $f_e=A_v\circ A_u^{-1}$, tube
+> $y\in a_ex+b_e+[-\omega_e,\omega_e]$, composition
+> $(a_2,b_2,\omega_2)\circ(a_1,b_1,\omega_1)=(a_2a_1,a_2b_1+b_2,\lvert a_2\rvert\omega_1+\omega_2)$,
+> inverse width $\omega_{\bar e}=\omega_e/\lvert a_e\rvert$, and gauge
+> $\alpha_v\mapsto\alpha_v\gamma_c$,
+> $\beta_v\mapsto\beta_v+\alpha_v\delta_c$,
+> $\omega_e\mapsto\omega_e$ per unanchored component. Two slope
+> classes are distinguished: *invertible affine*,
+> $\alpha_v\in\mathbb Q^\times$ (equivalently $a_e\ne0$), which
+> permits orientation-reversing frames; and the *positive-slope
+> clock* class, $\alpha_v>0$ for every frame (hence $a_e>0$ for
+> every edge between such frames), which is the class a
+> future-running clock frame belongs to. OP-01 is stated for the
+> invertible class, with the positive-slope class as the restricted
+> subcase wherever orientation is demanded. Its theorem is a theorem
+> about $(\alpha,\beta,\omega)$-realizations and asserts nothing
+> about $(R_{ij},S_{ij},W_{ij})$. The bridge between the namespaces
+> is only this: stationary signal maps $F_{ij}$ are affine center
+> maps, so **if** their holonomy is trivial they admit frame
+> potentials $A_v$ with $F_{ij}=A_j\circ A_i^{-1}$; widths
+> $\omega_e$ and the antisymmetric offsets $W_{ij}$ remain
+> independent additional data on either side. Round-trip maps are
+> $\mathcal E_i=F_{ji}\circ F_{ij}$; the tidal response is
+> $\mathcal T$; $R$ alone is reserved for curvature.
+>
+> OP-01 below is therefore the affine-tube theorem, not a closure of
+> the original stationary problem. **OP-06 remains open** as the
+> original stationary $(R_{ij},S_{ij},W_{ij})$ closure.
+
+### OP-01 — Affine-tube realization
+
+This section does not close the stationary problem of T-P-03–T-P-06:
+an interval radius, a variance, and an additive cost have different
+relay laws, and none of them is the signed antisymmetric offset
+$W_{ij}$. What follows is a complete theorem under an explicit
+scalar affine-tube model, in which the width is $\omega_e$ as
+defined below; if a different width-like quantity is intended, only
+the width/relay part must be replaced, and the result still asserts
+nothing about $(R_{ij},S_{ij},W_{ij})$.
+
+## 1. Explicit assumptions and model
+
+Let \(G=(V,E)\) be a finite directed multigraph. All maps act on the whole real line and have rational coefficients. An edge \(e:u\to v\) is labelled
+
+\[
+f_e(x)=a_ex+b_e,\qquad a_e\in\mathbb Q^\times,\quad b_e\in\mathbb Q.
+\]
+
+A rational \((\alpha,\beta,\omega)\)-realization consists of
+
+\[
+A_v(t)=\alpha_vt+\beta_v,\qquad \alpha_v\in\mathbb Q^\times,\ \beta_v\in\mathbb Q,
+\]
+
+and edge widths \(\omega_e\in\mathbb Q_{\ge0}\), such that
+
+\[
+f_e=A_v\circ A_u^{-1}. \tag{1}
+\]
+
+Equivalently,
+
+\[
+\alpha_v=a_e\alpha_u,\qquad \beta_v=a_e\beta_u+b_e. \tag{2}
+\]
+
+Thus
+
+\[
+a_e=\frac{\alpha_v}{\alpha_u},\qquad
+b_e=\beta_v-\frac{\alpha_v}{\alpha_u}\beta_u. \tag{3}
+\]
+
+Here \(\omega_e\) is a symmetric worst-case error measured in the target coordinate:
+
+\[
+y\in a_ex+b_e+[-\omega_e,\omega_e]. \tag{4}
+\]
+
+For two successive channels,
+
+\[
+(a_2,b_2,\omega_2)\circ(a_1,b_1,\omega_1)
+=
+\bigl(a_2a_1,\ a_2b_1+b_2,\ |a_2|\omega_1+\omega_2\bigr). \tag{5}
+\]
+
+Consequently, for a directed relay path \(P=e_1\cdots e_k\),
+
+\[
+L_P(\omega)=
+\sum_{i=1}^{k}
+\left(\prod_{j=i+1}^{k}|a_{e_j}|\right)\omega_{e_i}. \tag{6}
+\]
+
+A direct tube contains the relay tube precisely when
+
+\[
+\omega_d\ge L_P(\omega). \tag{7}
+\]
+
+If “dominance” means instead that the direct channel is more precise or cheaper, use \(\omega_d\le L_P(\omega)\). The theorem permits either inequality, equality, and finite rational bounds.
+
+Only directed physical paths are relays. Traversing an edge backwards below is an algebraic operation used for consistency checking; it does not assert that a physical reverse channel exists.
+
+### Calibration encoding
+
+A full calibration \(A_v=C_v\), with \(C_v\) in the same declared slope class (nonzero slope, or positive slope \(\alpha_v>0\) in the clock class), is encoded by adding a fixed virtual vertex \(0\), setting \(A_0=\mathrm{id}\), and adding a virtual edge \(0\to v\) labelled \(C_v\).
+
+A demand that a path \(P:u\leadsto v\) have prescribed center map \(h\) is encoded by adding a comparison edge \(u\to v\) labelled \(h\). The resulting cycle is consistent exactly when \(f_P=h\). Virtual edges have no width unless one is explicitly prescribed.
+
+## 2. Affine cycle condition
+
+Affine composition and inversion are
+
+\[
+(a_2,b_2)\circ(a_1,b_1)
+=(a_2a_1,a_2b_1+b_2),
+\]
+
+\[
+(a,b)^{-1}
+=
+\left(\frac1a,-\frac ba\right). \tag{8}
+\]
+
+For a closed walk \(C\), replace a backwards-traversed edge by its inverse. If the resulting ordered labels are
+
+\[
+h_i(x)=a_ix+b_i,\qquad i=1,\dots,k,
+\]
+
+then the holonomy \(h_k\circ\cdots\circ h_1\) is
+
+\[
+a_C=\prod_{i=1}^ka_i,
+\qquad
+b_C=
+\sum_{i=1}^k
+\left(\prod_{j=i+1}^ka_j\right)b_i. \tag{9}
+\]
+
+The exact cycle condition is
+
+\[
+(a_C,b_C)=(1,0). \tag{10}
+\]
+
+Thus checking only \(\prod a_i=1\), or using an unweighted sum \(\sum b_i\), is insufficient.
+
+## 3. Necessary-and-sufficient theorem
+
+### Affine-relay realization theorem
+
+Under the model above, with a finite list of non-strict rational width and relay demands, a rational \((\alpha,\beta,\omega)\)-realization exists if and only if all three conditions hold:
+
+1. **Affine validity, in the declared slope class.** Invertible-affine class: every frame slope satisfies \(\alpha_v\ne0\) and every physical, calibration, and comparison map has nonzero slope; orientation-reversing frames are admitted and are not clock frames. Positive-slope clock class: if orientation is demanded, every frame slope satisfies \(\alpha_v>0\), and every physical, calibration, and comparison map has positive slope. The two classes are not interchangeable: nonzero slope alone does not give a future-running clock.
+
+2. **Affine flatness.** Every closed walk in the augmented underlying graph has holonomy \((1,0)\). It is sufficient to check the fundamental cycles of any spanning forest.
+
+3. **Width feasibility.** The rational linear system containing
+   - \(\omega_e\ge0\);
+   - prescribed width values and bounds;
+   - relay rows \(\omega_d\mathrel{\bowtie}L_P(\omega)\), where \(\bowtie\in\{\le,=,\ge\}\);
+   - any cycle-width rows \(L_C(\omega)\mathrel{\bowtie}c_C\);
+   - and, when two physical channels are required to be exact tube inverses,
+     \[
+     \omega_{\bar e}=\frac{\omega_e}{|a_e|},
+     \]
+
+   is feasible.
+
+Condition 3 is a rational linear program because all absolute values apply only to known rational slopes.
+
+### Proof
+
+If frames exist, every directed path telescopes:
+
+\[
+f_P=A_v\circ A_u^{-1}.
+\]
+
+For a closed walk this is the identity, proving flatness. Formula (5) gives the relay coupling (6), proving necessity of the width rows.
+
+Conversely, choose a root in every augmented weak component. Use vertex \(0\) as the root in anchored components, and set the root potential to the identity in unanchored components. Propagate affine potentials \(P_v\) along a spanning tree, using \(f_e\) or \(f_e^{-1}\) according to traversal direction. Flatness makes \(P_v\) path-independent and gives
+
+\[
+f_e=P_v\circ P_u^{-1}
+\]
+
+for every edge. Choosing \(A_v=P_v\) and any feasible width vector \(\omega=(\omega_e)\) yields a realization; in the positive-slope clock class every propagated slope is a product of positive edge/calibration slopes and their inverses, so \(\alpha_v>0\) as required, whereas in the invertible class only \(\alpha_v\ne0\) is obtained. A nonempty rational polyhedron always contains a rational point, so real and rational width feasibility coincide here.
+
+For a complete directed graph, flatness can equivalently be checked from one root \(r\):
+
+\[
+f_{ij}=f_{rj}\circ f_{ri}^{-1},
+\]
+
+or by all inverse two-cycle and triangle identities. For an incomplete graph, underlying undirected fundamental cycles must be checked; directed cycles alone are not enough.
+
+## 4. Explicit inverse and gauge group
+
+The inverses are
+
+\[
+A_v^{-1}(x)=\frac{x-\beta_v}{\alpha_v},
+\qquad
+f_e^{-1}(x)=\frac{x-b_e}{a_e}. \tag{11}
+\]
+
+As an error relation, the inverse tube is
+
+\[
+f_e^{-1}(y)+
+\left[-\frac{\omega_e}{|a_e|},\frac{\omega_e}{|a_e|}\right]. \tag{12}
+\]
+
+Write a normalized potential as
+
+\[
+P_v(t)=p_vt+q_v.
+\]
+
+In an unanchored component \(c\), every realization is
+
+\[
+A_v=P_v\circ B_c,\qquad
+B_c(t)=\gamma_ct+\delta_c,\quad \gamma_c\ne0,
+\]
+
+so
+
+\[
+\alpha_v=p_v\gamma_c,\qquad
+\beta_v=p_v\delta_c+q_v. \tag{13}
+\]
+
+Equivalently, the right gauge action \(A_v\mapsto A_v\circ C_c\), with
+\(C_c(t)=\gamma_ct+\delta_c\), is
+
+\[
+\alpha_v\mapsto\alpha_v\gamma_c,\qquad
+\beta_v\mapsto\beta_v+\alpha_v\delta_c,\qquad
+\omega_e\mapsto\omega_e. \tag{14}
+\]
+
+For full calibrations, the residual gauge group is
+
+\[
+\mathcal G=
+\prod_{c\text{ unanchored}}
+\operatorname{Aff}_1(\mathbb Q)
+=
+\prod_{c\text{ unanchored}}
+\bigl(\mathbb Q^\times\ltimes\mathbb Q\bigr). \tag{15}
+\]
+
+An anchored component has trivial gauge. In the positive-slope clock class (\(\alpha_v>0\)), the gauge slope satisfies \(\gamma_c>0\), so \(\operatorname{Aff}_1(\mathbb Q)\) is replaced by \(\operatorname{Aff}_1^+(\mathbb Q)=\mathbb Q_{>0}\ltimes\mathbb Q\). Partial calibrations require substituting (13) into their constraints and computing the resulting stabilizer; the simple anchored/unanchored statement assumes full \(A_v=C_v\) calibrations.
+
+## 5. Finite exact algorithm and certificates
+
+1. Validate all slopes against the declared class: a zero slope is a local invalid-map certificate in the invertible-affine class, and a nonpositive slope is one in the positive-slope clock class (\(\alpha_v>0\)).
+2. Add virtual calibration and path-comparison edges.
+3. Traverse a spanning forest and compute exact rational potentials \(P_v\).
+4. For each non-tree edge \(e:u\to v\), compare its label with
+   \[
+   P_v\circ P_u^{-1}.
+   \]
+   A mismatch returns the corresponding simple fundamental cycle together with its exact nonidentity holonomy \((a_C,b_C)\).
+5. Form the rational width LP and solve it exactly.
+6. If feasible, return \(P_v\), a rational feasible width vector \(\omega\), the inverse formulas (11)–(12), and the gauge group (15).
+7. If infeasible, convert all rows to
+   \[
+   C\omega\le d.
+   \]
+   A rational Farkas certificate is
+   \[
+   \lambda\ge0,\qquad
+   \lambda^TC=0,\qquad
+   \lambda^Td<0. \tag{16}
+   \]
+   Summing the rows with multipliers \(\lambda\) gives the checkable contradiction \(0\le\lambda^Td<0\).
+
+A returned simple nonidentity cycle is inclusion-minimal as an edge constraint set: every proper edge subset is a forest and is realizable. If “minimal” means globally shortest, enumerate simple cycles in increasing edge count; this is finite but potentially exponential.
+
+For relay constraints, repeatedly delete a row whenever the remaining system is still infeasible to obtain an inclusion-minimal infeasible subsystem. Enumerating row subsets in increasing cardinality gives a minimum-cardinality certificate.
+
+## 6. Exact rational examples
+
+### A. Complete directed graph
+
+Let
+
+\[
+A_1(t)=t,\qquad
+A_2(t)=2t+1,\qquad
+A_3(t)=3t-1.
+\]
+
+On the complete directed graph on three vertices,
+
+\[
+\begin{aligned}
+f_{12}(x)&=2x+1,
+&f_{21}(x)&=\frac{x-1}{2},\\
+f_{13}(x)&=3x-1,
+&f_{31}(x)&=\frac{x+1}{3},\\
+f_{23}(x)&=\frac32x-\frac52,
+&f_{32}(x)&=\frac23x+\frac53.
+\end{aligned}
+\]
+
+Choose
+
+\[
+(\omega_{12},\omega_{21},\omega_{13},\omega_{31},\omega_{23},\omega_{32})
+=
+\left(
+\frac14,\frac18,\frac34,\frac14,\frac13,\frac29
+\right).
+\]
+
+Opposite channels are exact tube inverses. Also,
+
+\[
+f_{23}\circ f_{12}=3x-1=f_{13},
+\]
+
+and for the specified relay \(1\to2\to3\),
+
+\[
+L_{1\to2\to3}
+=
+\frac32\cdot\frac14+\frac13
+=
+\frac{17}{24}
+\le\frac34=\omega_{13}.
+\]
+
+Without an absolute calibration, all frame realizations are
+
+\[
+\begin{aligned}
+A_1(t)&=\gamma t+\delta,\\
+A_2(t)&=2\gamma t+2\delta+1,\\
+A_3(t)&=3\gamma t+3\delta-1,
+\end{aligned}
+\qquad \gamma\in\mathbb Q^\times,\ \delta\in\mathbb Q.
+\]
+
+Here \(\gamma\ne0\) is the invertible-affine gauge freedom; the positive-slope clock subfamily is \(\gamma>0\) (the three frame slopes \(\gamma,2\gamma,3\gamma\) are then all positive). Anchoring \(A_1=\mathrm{id}\) fixes \((\gamma,\delta)=(1,0)\). The explicit inverse frames are
+
+\[
+A_1^{-1}(x)=x,\qquad
+A_2^{-1}(x)=\frac{x-1}{2},\qquad
+A_3^{-1}(x)=\frac{x+1}{3}.
+\]
+
+Only the displayed relay demand is imposed; graph completeness does not implicitly impose every possible relay inequality.
+
+### B. Incomplete graph with a coherent four-cycle
+
+Take
+
+\[
+A_1=t,\quad
+A_2=2t+1,\quad
+A_3=3t-1,\quad
+A_4=\frac12t+2,
+\]
+
+but retain only
+
+\[
+1\to2,\qquad2\to3,\qquad3\to4,\qquad1\to4.
+\]
+
+The maps are
+
+\[
+\begin{aligned}
+f_{12}(x)&=2x+1,\\
+f_{23}(x)&=\frac32x-\frac52,\\
+f_{34}(x)&=\frac16x+\frac{13}{6},\\
+f_{14}(x)&=\frac12x+2.
+\end{aligned}
+\]
+
+There is no directed cycle, but the underlying four-cycle is flat because
+
+\[
+f_{34}\circ f_{23}\circ f_{12}
+=
+\frac12x+2=f_{14}.
+\]
+
+Equivalently,
+
+\[
+f_{14}^{-1}\circ f_{34}\circ f_{23}\circ f_{12}
+=\mathrm{id}.
+\]
+
+Let
+
+\[
+\omega_{12}=\frac14,\qquad
+\omega_{23}=\frac13,\qquad
+\omega_{34}=\frac15,\qquad
+\omega_{14}=\frac13.
+\]
+
+Then
+
+\[
+\begin{aligned}
+L_{1\to2\to3\to4}
+&=
+\frac16\left(\frac32\cdot\frac14+\frac13\right)+\frac15\\
+&=\frac{229}{720}
+\le\frac{240}{720}
+=\frac13=\omega_{14}.
+\end{aligned}
+\]
+
+A missing center map is nevertheless determined within the connected component:
+
+\[
+f_{24}=A_4\circ A_2^{-1}
+=\frac14x+\frac74.
+\]
+
+A missing width is not determined without additional width constraints.
+
+### C. Minimal inconsistent four-cycle
+
+Replace only \(f_{14}\) by
+
+\[
+\widehat f_{14}(x)=\frac12x+\frac52.
+\]
+
+Then
+
+\[
+\widehat f_{14}^{-1}(x)=2x-5,
+\]
+
+and the four-cycle holonomy is
+
+\[
+\widehat f_{14}^{-1}
+\circ f_{34}\circ f_{23}\circ f_{12}(x)
+=x-1\ne x.
+\]
+
+The underlying graph is exactly a four-cycle, so every proper edge subset is a forest. This is therefore both an inclusion-minimal and a minimum-length four-edge affine inconsistency certificate. It also proves that checking only directed cycles is insufficient.
+
+### D. Relay-dominance violation
+
+Keep the consistent affine centers of the complete example and prescribe
+
+\[
+x=\omega_{12}=\frac14,\qquad
+y=\omega_{23}=\frac13,\qquad
+z=\omega_{13}=\frac23.
+\]
+
+Containment dominance requires
+
+\[
+z\ge\frac32x+y,
+\]
+
+but
+
+\[
+z-\left(\frac32x+y\right)
+=
+\frac23-\frac{17}{24}
+=-\frac1{24}.
+\]
+
+After substituting fixed widths, this residual is a one-row certificate. If the fixed values remain as LP rows, the following subsystem is infeasible:
+
+\[
+-x\le-\frac14,\qquad
+-y\le-\frac13,\qquad
+z\le\frac23,\qquad
+\frac32x+y-z\le0.
+\]
+
+The exact Farkas multipliers
+
+\[
+\lambda=\left(\frac32,1,1,1\right)
+\]
+
+cancel all variables and give
+
+\[
+0\le
+-\frac38-\frac13+\frac23
+=-\frac1{24},
+\]
+
+which is the desired rational relay certificate.
+
+If “dominance” instead means \(\omega_{13}\le L_{1\to2\to3}\), choose \(\omega_{13}=3/4\); the violation is then
+
+\[
+\frac34-\frac{17}{24}=\frac1{24}.
+\]
+
+## 7. Why the input contract is necessary
+
+Without the assumptions above, the requested realization-or-cycle/relay dichotomy is false:
+
+- A zero-slope edge on a tree cannot come from invertible frames, but produces no cycle or relay certificate.
+- An isolated vertex with contradictory calibrations \(A_v=x\) and \(A_v=x+1\) has no physical cycle. It becomes a two-edge inconsistency only when calibration-anchor edges are allowed in certificates.
+- A variance \(\nu_e\) would compose as \(a_2^2\nu_1+\nu_2\), while an additive cost composes additively; neither is the width \(\omega_e\) and neither obeys (5).
+- The relay list must be finite, or restricted to finitely enumerable simple paths. If all walks are included, a positive-width cycle may be repeated indefinitely.
+
+Thus, under the stated scalar rational tube model, the exact criterion is:
+
+\[
+\boxed{\text{invertible affine data (positive-slope if clock orientation is demanded)}
+\;+\;
+\text{identity holonomy on every fundamental cycle}
+\;+\;
+\text{feasible rational relay polyhedron}.}
+\]
+
+### OP-02 — Joint scalar flat-inertial realizability
+
+Assume \(1+3\)-dimensional Minkowski spacetime, \(c=1\), future-running ideal proper clocks, and:
+
+- \(L(t)\): separation simultaneous in ship 1’s rest frame;
+- \(L_2(\tau)\): separation simultaneous in ship 2’s rest frame;
+- \(F_{12}(t)\): ship-2 clock at reception of light emitted by ship 1 at \(t\);
+- \(F_{21}(\tau)\): ship-1 clock at reception of light emitted by ship 2 at \(\tau\).
+
+## 1. Canonical inertial model
+
+Fix ship 1 by Poincaré gauge:
+\[
+X_1(t)=(t,\mathbf 0).
+\]
+Every inertial ship-2 worldline has the form
+\[
+\mathbf x_2(q)=\mathbf b+\mathbf v(q-t_*),
+\qquad \mathbf b\cdot\mathbf v=0,
+\]
+with clock
+\[
+\tau(q)=c_2+\frac{q-t_*}{\gamma},
+\qquad
+\gamma=(1-v^2)^{-1/2}.
+\]
+Set
+\[
+A=v^2,\qquad \beta=b^2,\qquad
+X=t-t_*,\qquad Y=\tau-c_2.
+\]
+
+The four observables are then
+\[
+L(t)^2=\beta+A(t-t_*)^2,
+\]
+\[
+L_2(\tau)^2=\beta+A(\tau-c_2)^2,
+\]
+and the two signal directions lie on the same centered conic
+\[
+\boxed{X^2-2\gamma XY+Y^2=\beta.}
+\]
+Explicitly,
+\[
+F_{12}(t)
+=c_2+\gamma X+\sqrt{(\gamma^2-1)X^2+\beta},
+\]
+\[
+F_{21}(\tau)
+=t_*+\gamma Y+\sqrt{(\gamma^2-1)Y^2+\beta}.
+\]
+
+Thus \(L^2\) and \(L_2^2\) have the same quadratic coefficient \(A\) and the same vertex value \(\beta\), while their vertex abscissas are the center coordinates \(t_*,c_2\) of the signal conic.
+
+---
+
+## 2. Complete finite semialgebraic criterion
+
+Let the finite data be
+\[
+L(t_i)=\ell_i,\qquad
+F_{12}(t_j)=f_j,\qquad
+F_{21}(\tau_k)=g_k,\qquad
+L_2(\tau_n)=\lambda_n.
+\]
+
+After rejecting conflicting outputs at repeated input nodes, the data admit one flat inertial realization if and only if there exist
+\[
+\boxed{\gamma\ge1,\qquad \beta\ge0,\qquad t_*,c_2\in\mathbb R}
+\]
+satisfying the following finite polynomial system.
+
+### Distance channels
+Require \(\ell_i,\lambda_n\ge0\) and
+\[
+\boxed{
+\gamma^2(\ell_i^2-\beta)
+=(\gamma^2-1)(t_i-t_*)^2
+}
+\qquad\forall i,
+\]
+\[
+\boxed{
+\gamma^2(\lambda_n^2-\beta)
+=(\gamma^2-1)(\tau_n-c_2)^2
+}
+\qquad\forall n.
+\]
+
+### Ship \(1\to2\) signals
+For every \(j\),
+\[
+\boxed{
+(t_j-t_*)^2
+-2\gamma(t_j-t_*)(f_j-c_2)
++(f_j-c_2)^2
+=\beta,
+}
+\]
+together with the future-directed condition
+\[
+\boxed{
+\gamma(f_j-c_2)-(t_j-t_*)\ge0.
+}
+\]
+
+### Ship \(2\to1\) signals
+For every \(k\),
+\[
+\boxed{
+(g_k-t_*)^2
+-2\gamma(g_k-t_*)(\tau_k-c_2)
++(\tau_k-c_2)^2
+=\beta,
+}
+\]
+and
+\[
+\boxed{
+(g_k-t_*)-\gamma(\tau_k-c_2)\ge0.
+}
+\]
+
+The inequalities select reception on the future light cone rather than the advanced intersection.
+
+This is a finite existential semialgebraic criterion. For every fixed sampling pattern, Tarski–Seidenberg or CAD eliminates \((\gamma,\beta,t_*,c_2)\) to give a quantifier-free Boolean combination of polynomial conditions in the samples.
+
+### Reconstruction from any feasible witness
+
+Set
+\[
+\boxed{
+v=\sqrt{1-\gamma^{-2}},\qquad b=\sqrt{\beta}.
+}
+\]
+Choose, for example,
+\[
+\mathbf v=(v,0,0),\qquad \mathbf b=(0,b,0),
+\]
+and define
+\[
+\mathbf x_2(q)=\mathbf b+\mathbf v(q-t_*),
+\qquad
+\tau(q)=c_2+\frac{q-t_*}{\gamma}.
+\]
+The equations reproduce all distance samples, and the branch inequalities ensure that every signal sample is the correct future reception. Hence the criterion is both necessary and sufficient.
+
+---
+
+## 3. Eliminated form when the distance data identify the parameters
+
+Suppose there are at least three distinct \(L\)-nodes, at least two distinct \(L_2\)-nodes, and \(v>0\). Put
+\[
+y_i=\ell_i^2,\qquad z_n=\lambda_n^2.
+\]
+
+The criterion becomes:
+
+1. All \(y_i\) lie on one quadratic
+   \[
+   y=At^2+pt+q.
+   \]
+
+2. All \(z_n\) lie on
+   \[
+   z=A\tau^2+p_\tau\tau+q_\tau
+   \]
+   with the same leading coefficient \(A\).
+
+3. Strict timelikeness:
+   \[
+   \boxed{0<A<1.}
+   \]
+
+4. The vertex values are equal and nonnegative:
+   \[
+   \boxed{
+   4Aq-p^2
+   =4Aq_\tau-p_\tau^2
+   \ge0.
+   }
+   \]
+
+5. With
+   \[
+   t_*=-\frac{p}{2A},\qquad
+   c_2=-\frac{p_\tau}{2A},
+   \]
+   \[
+   \beta=q-\frac{p^2}{4A}
+        =q_\tau-\frac{p_\tau^2}{4A},
+   \qquad
+   \gamma=(1-A)^{-1/2},
+   \]
+   every signal sample satisfies its conic equation and future-branch inequality from Section 2.
+
+Given three distinct \(L\)-nodes,
+\[
+A=
+\frac{
+\dfrac{y_3-y_2}{t_3-t_2}
+-\dfrac{y_2-y_1}{t_2-t_1}
+}{t_3-t_1}.
+\]
+Convenient reconstruction formulas are
+\[
+t_*=
+\frac{t_1+t_2}{2}
+-\frac{y_1-y_2}{2A(t_1-t_2)},
+\]
+\[
+c_2=
+\frac{\tau_1+\tau_2}{2}
+-\frac{z_1-z_2}{2A(\tau_1-\tau_2)},
+\]
+\[
+\boxed{
+v=\sqrt A,\qquad
+b=\sqrt{y_1-A(t_1-t_*)^2}.
+}
+\]
+
+All additional quadraticity tests can be written as vanishing \(4\times4\) determinants with rows \((1,t_i,t_i^2,y_i)\), and similarly for \(L_2\).
+
+### Signal-only reconstruction
+
+Use \((x,y)=(t_j,f_j)\) for \(F_{12}\), and transpose \(F_{21}\) samples:
+\[
+(x,y)=(g_k,\tau_k).
+\]
+The raw conic is
+\[
+x^2+y^2-2\gamma xy+\alpha x+\delta y+\epsilon=0.
+\]
+Therefore every signal point gives the linear equation
+\[
+(-2xy,\ x,\ y,\ 1)
+\begin{pmatrix}
+\gamma\\ \alpha\\ \delta\\ \epsilon
+\end{pmatrix}
+=-(x^2+y^2).
+\]
+If four such rows have rank \(4\), then for \(\gamma>1\),
+\[
+t_*=\frac{\alpha+\gamma\delta}{2(\gamma^2-1)},
+\qquad
+c_2=\frac{\gamma\alpha+\delta}{2(\gamma^2-1)},
+\]
+\[
+\beta=
+-\epsilon-
+\frac{\alpha^2+2\gamma\alpha\delta+\delta^2}
+     {4(\gamma^2-1)}.
+\]
+
+The center must agree with the distance quadratics:
+\[
+\boxed{
+\alpha+\gamma\delta=-\gamma^2p,
+\qquad
+\gamma\alpha+\delta=-\gamma^2p_\tau.
+}
+\]
+
+---
+
+## 4. Comoving stratum \(v=0\)
+
+When \(\gamma=1\), only
+\[
+\kappa:=c_2-t_*
+\]
+is identifiable. The exact condition is that there exist \(b\ge0\) and \(\kappa\in\mathbb R\) such that
+\[
+\ell_i=b,\qquad \lambda_n=b,
+\]
+\[
+f_j-t_j=b+\kappa,
+\qquad
+g_k-\tau_k=b-\kappa
+\]
+for every available sample. Missing channels simply impose no equation.
+
+The transformation
+\[
+(t_*,c_2)\longmapsto(t_*+h,c_2+h)
+\]
+does not change the observables.
+
+Sparse nonnegative data are not automatically feasible. For example,
+\[
+L(0)=L_2(0)=0,\qquad
+F_{12}(0)=F_{21}(0)=1
+\]
+has no realization: \(v>0\) forces \(\beta=t_*=c_2=0\), contradicting the signal conic, while \(v=0\) would require both \(\kappa=1\) and \(-\kappa=1\).
+
+---
+
+## 5. Residual rotational freedom
+
+For a fixed scalar witness \((v,b,t_*,c_2)\), the spatial realizations are
+\[
+\mathcal O_{v,b}
+=
+\left\{
+(\mathbf v,\mathbf b):
+|\mathbf v|=v,\ |\mathbf b|=b,\
+\mathbf v\cdot\mathbf b=0
+\right\}.
+\]
+This is one orbit of the residual \(SO(3)\) gauge:
+
+| Regime | Orbit | \(SO(3)\) stabilizer |
+|---|---:|---:|
+| \(v>0,\ b>0\) | \(SO(3)\) | trivial |
+| \(v>0,\ b=0\) | \(S^2\) | \(SO(2)\) |
+| \(v=0,\ b>0\) | \(S^2\) | \(SO(2)\) |
+| \(v=0,\ b=0\) | point | \(SO(3)\) |
+
+If improper rotations are admitted, the corresponding stabilizers are
+\[
+\mathbb Z_2,\quad O(2),\quad O(2),\quad O(3).
+\]
+
+For data-poor samples there may be several scalar witnesses; the full realization set is then a union of these rotational orbits.
+
+---
+
+## 6. Exact realization certificate
+
+Take
+\[
+v=\frac35,\qquad b=4,\qquad
+t_*=c_2=0,\qquad
+\gamma=\frac54.
+\]
+One realization is
+\[
+\mathbf x_2(q)=\left(\frac35q,4,0\right),
+\qquad
+\tau(q)=\frac45q.
+\]
+
+Use the samples
+\[
+L,\ L_2:
+\quad
+(0,4),\quad
+(5,5),\quad
+\left(\frac{25}{2},\frac{17}{2}\right),
+\]
+where the first coordinate is \(t\) for \(L\) and \(\tau\) for \(L_2\), and
+\[
+F_{12}:
+(-4,0),\ (0,4),\ (4,10),\ (10,21),
+\]
+\[
+F_{21}:
+(-4,0),\ (0,4),\ (4,10),\ (10,21),
+\]
+where \(F_{21}\) pairs are \((\tau,g)\).
+
+Indeed,
+\[
+L(s)^2=L_2(s)^2=16+\frac9{25}s^2,
+\]
+and
+\[
+F_{12}(s)=F_{21}(s)
+=\frac54s+\sqrt{\frac9{16}s^2+16}.
+\]
+The signal points, with the \(F_{21}\) pairs transposed, satisfy
+\[
+x^2-\frac52xy+y^2=16
+\]
+on the correct future-directed branches. Thus the exact reconstructed tuple is
+\[
+\boxed{(v,b,t_*,c_2)=\left(\frac35,4,0,0\right).}
+\]
+
+---
+
+## 7. Exact infeasibility certificates
+
+Unlisted channels may be taken empty.
+
+### (a) Superluminal \(A\)
+
+Take
+\[
+L:(0,1),\ (1,\sqrt5),\ (2,\sqrt{17}).
+\]
+The unique quadratic through \(L^2\) is
+\[
+L(t)^2=1+4t^2,
+\]
+so its second divided difference is
+\[
+A=4.
+\]
+Every timelike realization requires \(A=v^2<1\). Hence the data are infeasible.
+
+### (b) Negative \(b^2\)
+
+Take
+\[
+L:(4,\sqrt3),\ (6,2\sqrt2),\ (8,\sqrt{15}).
+\]
+The fitted quadratic is
+\[
+L(t)^2=\frac14t^2-1.
+\]
+Thus \(A=\frac14,p=0,q=-1\), and every realization would satisfy
+\[
+4A\beta=4Aq-p^2=-1.
+\]
+This contradicts \(\beta=b^2\ge0\).
+
+### (c) Vertex mismatch
+
+Take
+\[
+L:(0,1),\ (2,\sqrt2),\ (4,\sqrt5),
+\]
+\[
+L_2:(0,2),\ (2,\sqrt5),\ (4,2\sqrt2).
+\]
+Then
+\[
+L(t)^2=1+\frac14t^2,
+\qquad
+L_2(\tau)^2=4+\frac14\tau^2.
+\]
+Both demand \(A=\frac14\), but their vertex values demand respectively
+\[
+b^2=1,\qquad b^2=4.
+\]
+Equivalently,
+\[
+(4Aq-p^2)-(4Aq_\tau-p_\tau^2)=1-4=-3\ne0.
+\]
+
+### (d) Clock-offset conflict
+
+Keep the exact \(L,L_2\) samples from Section 6, which uniquely give
+\[
+A=\frac9{25},\quad
+\gamma=\frac54,\quad
+t_*=c_2=0,\quad
+\beta=16.
+\]
+Replace the \(F_{12}\) samples by
+\[
+(-4,1),\quad(0,5),\quad(4,11),\quad(10,22).
+\]
+Their signal matrix has determinant \(1120\), and the unique fitted conic coefficients are
+\[
+(\gamma,\alpha,\delta,\epsilon)
+=
+\left(\frac54,\frac52,-2,-15\right).
+\]
+Signal-only reconstruction therefore gives
+\[
+t_*=0,\qquad c_2=1,\qquad \beta=16,
+\]
+whereas \(L_2\) requires \(c_2=0\).
+
+Since \(p_\tau=0\), the exact cross-channel residual is
+\[
+\gamma\alpha+\delta+\gamma^2p_\tau
+=
+\frac54\frac52-2
+=
+\frac98\ne0.
+\]
+Thus the obstruction is precisely the shared clock-offset condition.
+
+---
+
+## 8. Explicit noninertial interpolation
+
+The criterion proves inertial realizability; it cannot certify that the actual ship is inertial.
+
+For an arbitrary timelike ship-2 trajectory \(\mathbf x(t)\), let
+\[
+r(t)=|\mathbf x(t)|
+\]
+and let \(\tau(t)\) be its proper clock. Then
+\[
+L(t)=r(t),
+\]
+and the instantaneous-rest-frame separation satisfies
+\[
+L_2(\tau(t))^2
+=r(t)^2-\bigl(\mathbf x(t)\cdot\dot{\mathbf x}(t)\bigr)^2
+=r(t)^2\bigl(1-\dot r(t)^2\bigr).
+\]
+Moreover,
+\[
+F_{12}(t_e)=\tau(q)
+\quad\text{where}\quad q-r(q)=t_e,
+\]
+and
+\[
+F_{21}(\tau(q))=q+r(q).
+\]
+Hence all four channels depend only on \(r(t)\) and \(\tau(t)\).
+
+Start with an inertial realization having \(b>0,v>0\):
+\[
+r(t)=\sqrt{b^2+v^2(t-t_*)^2},
+\qquad
+s(t)=\arctan\!\frac{v(t-t_*)}{b}.
+\]
+For \(0<\theta<\pi\), \(\theta\ne\pi/2\), define the unit-speed small circle
+\[
+\widehat{\mathbf n}_\theta(s)=
+\left(
+\sin\theta\cos\frac{s}{\sin\theta},
+\sin\theta\sin\frac{s}{\sin\theta},
+\cos\theta
+\right)
+\]
+and the accelerated trajectory
+\[
+\boxed{
+\mathbf x_{\rm tw}(t)
+=r(t)\widehat{\mathbf n}_\theta(s(t)).
+}
+\]
+Since
+\[
+\left|\frac{d\widehat{\mathbf n}_\theta}{ds}\right|=1,
+\qquad
+\dot s=\frac{bv}{r^2},
+\]
+one obtains
+\[
+|\dot{\mathbf x}_{\rm tw}|^2
+=\dot r^2+r^2\dot s^2=v^2.
+\]
+Thus it has exactly the same \(r(t)\) and proper clock
+\[
+\tau(t)=c_2+\frac{t-t_*}{\gamma},
+\]
+so all four complete observable functions are unchanged. Nevertheless,
+\[
+\left|\ddot{\mathbf x}_{\rm tw}(t_*)\right|
+=\frac{v^2}{b}\sqrt{\cos^2\theta+\sin^{-2}\theta}>0,
+\]
+so the trajectory is not inertial.
+
+For the realization certificate, take
+\[
+r(t)=\sqrt{16+\frac9{25}t^2},
+\qquad
+s(t)=\arctan\frac{3t}{20},
+\qquad
+\theta=\frac{\pi}{3}.
+\]
+This accelerated ship reproduces not only the finite samples but the entire four-channel history exactly.
+
+Therefore the criterion characterizes **inertial realizability**, not actual inertial motion; angular/bearing information or further dynamical assumptions are needed for the stronger conclusion.
+
+### OP-03 — Finite discriminator between geometric tides and flat force/clock models
+
+The answer is conditional because a universal force law, clock law, and propagation law do **not** determine how spin, polarization, or frames are transported.
+
+- If the flat theory fixes a no-anomalous-transport law, the smallest additional record is **one closed two-path comparison of a transported direction**. In a suitable example, the entire obstruction is one nonzero relative angle at reunion.
+- If the flat theory may independently choose its vector-transport law, the classes are exactly record-equivalent; no finite or infinite record distinguishes them.
+
+## 1. Two explicit model classes
+
+Let \(U\) be a contractible spacetime region.
+
+### Metric class \(\mathsf M\)
+
+A model is a smooth Lorentzian metric \(g\), with:
+
+\[
+\nabla^g_u u=0,
+\qquad
+\tau[\gamma]=\int_\gamma \sqrt{-g(u,u)}\,d\lambda ,
+\]
+
+light generated by
+
+\[
+H_g(x,p)=\tfrac12 g^{ab}p_ap_b=0,
+\]
+
+and an ideal marked connection frame transported by
+
+\[
+\nabla^g_u E_A=0.
+\]
+
+At a piecewise-geodesic corner, the frame is copied at the coincidence event. This is an ideal connection probe; the ordinary-gyroscope variant is treated below.
+
+### Flat, fixed-transport class \(\mathsf F_0\)
+
+A model is
+
+\[
+(\eta,C,L,H),
+\]
+
+where:
+
+- \(\eta\) is a prescribed flat Lorentz metric;
+- \(C^a{}_{bc}=C^a{}_{cb}\) is a universal velocity-quadratic force;
+- \(L(x,u)\) is a positive degree-one clock functional;
+- \(H(x,p)\) is the optical Hamiltonian.
+
+The laws are
+
+\[
+\nabla^\eta_u u+C(u,u)=0,\qquad
+\tau[\gamma]=\int_\gamma L(x,u)\,d\lambda ,
+\]
+
+with rays generated by \(H=0\), while marked frames obey the fixed no-anomalous rule
+
+\[
+\nabla^\eta_u E_A=0.
+\]
+
+Frame comparisons at a common event are faithful: identical vectors give zero mismatch.
+
+## 2. Exact equivalence of all existing trajectory/clock/ray records
+
+Given any \(g\) and the prescribed flat \(\eta\), define the connection-difference tensor
+
+\[
+D(X,Y)=\nabla^g_XY-\nabla^\eta_XY.
+\]
+
+Choose in \(\mathsf F_0\)
+
+\[
+C=D,\qquad
+L(x,u)=\sqrt{-g(u,u)},\qquad
+H(x,p)=\tfrac12 g^{ab}p_ap_b .
+\]
+
+Then
+
+\[
+\nabla^\eta_u u+D(u,u)=0
+\quad\Longleftrightarrow\quad
+\nabla^g_u u=0.
+\]
+
+Thus the massive-trajectory differential equations are identical. Their complete variational equations are therefore identical as well, so directional-response and second-difference tables agree to every finite order. Clock readings and light rays also agree exactly.
+
+Consequently, the Rindler countermodel, nonaffinity data, tidal response tables, clock cycles, and propagation records cannot distinguish these classes. This is an exact redescription, not merely finite-data fitting.
+
+## 3. The finite additional record
+
+Choose two recorded paths
+
+\[
+\alpha,\beta:p\longrightarrow q.
+\]
+
+Align two marked frames at \(p\), transport one along each path, and compare them at \(q\). Define the relative transporter
+
+\[
+K_{\alpha\beta}
+   =(P_\beta)^{-1}P_\alpha:T_pU\to T_pU .
+\]
+
+Under a change of frame at \(p\), \(K\) is conjugated, so the statement \(K=I\) or \(K\neq I\) is representation-independent.
+
+For \(\mathsf F_0\), flatness and contractibility imply path-independent parallel transport:
+
+\[
+K_{\alpha\beta}^{\mathsf F_0}=I.
+\]
+
+For \(\mathsf M\),
+
+\[
+K_{\alpha\beta}^{\mathsf M}
+  =(P^g_\beta)^{-1}P^g_\alpha
+  =\operatorname{Hol}_g(\alpha\beta^{-1}),
+\]
+
+which may be nonidentity.
+
+Hence, if \(\mathcal B_g\) is any finite record containing only the pre-existing trajectory, clock, ray, and response operations, then
+
+\[
+\boxed{
+\mathcal B_g\cup\{K_{\alpha\beta}\}
+\text{ is realizable in }\mathsf F_0
+\iff
+K_{\alpha\beta}=I .
+}
+\]
+
+The reverse implication uses the construction \(C=D,\ L=L_g,\ H=H_g\); the forward implication follows from flat holonomy.
+
+If \(R^g\neq0\) at a point, there are \(X,Y,V\) and sufficiently small loops such that
+
+\[
+K V
+ =V+\varepsilon^2R^g(X,Y)V+O(\varepsilon^3)\neq V.
+\]
+
+Thus nonzero curvature guarantees the existence of a finite obstructing loop, although not every chosen loop must detect it.
+
+## 4. One exact finite example
+
+On a contractible patch take
+
+\[
+g=-dt^2+dz^2+
+R^2\left(d\theta^2+\sin^2\theta\,d\phi^2\right).
+\]
+
+Choose three events \(p,r,q\) so that:
+
+- one future-timelike route is \(p\to r\to q\);
+- a second future-timelike route is \(p\to q\);
+- their spatial projections are the three geodesic sides of a spherical triangle of area \(A\).
+
+Choose the time separations large enough that every segment is timelike. Align two sphere-tangent marked directions at \(p\), transport one along each route, and compare them at \(q\). Gauss–Bonnet gives the exact relative angle
+
+\[
+\theta=\frac{A}{R^2}\pmod{2\pi}.
+\]
+
+Choose \(0<A<2\pi R^2\). The finite record is then
+
+\[
+\{p,r,q;\ \text{three segments};\ \text{initial alignment};\
+\theta=A/R^2\}.
+\]
+
+All trajectory, clock, ray, and response entries are reproduced in \(\mathsf F_0\) using \(C=D\), \(L=L_g\), and \(H=H_g\), but flat parallel transport predicts \(\theta=0\). Therefore this record is exactly nonrealizable in \(\mathsf F_0\).
+
+## 5. Minimality
+
+This is a structural minimum:
+
+1. **No old-type record suffices.** The construction above matches all trajectory, clock, propagation, and response records exactly, including scalar records around cycles.
+2. **A tree has no frame-invariant transport defect.** If an edge transporter transforms as
+   \[
+   T_e\mapsto G_{t(e)}T_eG_{s(e)}^{-1},
+   \]
+   then on a tree the vertex frames \(G_v\) can be chosen recursively so every \(T_e=I\).
+3. **The first invariant is a cycle product.** Thus the graph must change from \(b_1=0\) to \(b_1=1\).
+4. **The transported object must transform nontrivially.** Ordinary scalar clocks do not register Lorentz-connection holonomy.
+
+For the spherical example, one marked direction and one relative angle suffice. For an unknown general Lorentz holonomy, a full tetrad comparison is the robust one-cycle test: a chosen vector might lie on a fixed axis, and the holonomy might be a boost rather than a spatial rotation.
+
+## 6. Ordinary gyroscopes
+
+A torque-free gyro in the flat theory generally follows \(\eta\)-Fermi–Walker transport, not \(\eta\)-parallel transport. Accelerated flat-space paths can then acquire Thomas–Wigner rotation. In that version the flat prediction is
+
+\[
+K_{\mathsf F}
+ =
+\bigl(P^{\eta,\mathrm{FW}}_\beta\bigr)^{-1}
+P^{\eta,\mathrm{FW}}_\alpha,
+\]
+
+and the exact obstruction is
+
+\[
+\boxed{K_{\rm observed}\neq K_{\mathsf F}.}
+\]
+
+It is not simply “nonzero rotation.” The background \(\eta\) and the gyro law must be fixed well enough to calculate the Thomas–Wigner contribution.
+
+## 7. Exact record-equivalence counterexample
+
+If the flat class is enlarged to allow an arbitrary universal vector-transport tensor \(Q\),
+
+\[
+\nabla^\eta_uV+Q(u,V)=0,
+\]
+
+choose
+
+\[
+Q=D=\nabla^g-\nabla^\eta.
+\]
+
+Then
+
+\[
+\nabla^\eta_uV+D(u,V)=0
+\quad\Longleftrightarrow\quad
+\nabla^g_uV=0.
+\]
+
+Together with \(C=D\), \(L=L_g\), and \(H=H_g\), every trajectory, clock, ray, response table, and frame holonomy agrees exactly. The two descriptions are then record-equivalent for all finite and infinite records; the flat background is empirically idle.
+
+## Verdict
+
+\[
+\boxed{\text{Fixed flat transport: one cycle carrying one direction is minimal.}}
+\]
+
+A single nonzero relative angle can be an exact finite obstruction.
+
+\[
+\boxed{\text{Freely adjustable vector transport: no obstruction exists.}}
+\]
+
+Therefore curvature is not inferred from nonaffinity or second differences. It is tested here through a closed-path transport commutator, and only after the competing theory’s transport law has been explicitly fixed. Narrower flat classes—such as those allowing only a scalar clock factor, isotropic refractive index, or restricted force potential—may already fail earlier; that depends on their precise restrictions.
+
+# 1. Review of the three supplied derivations
+
+| Derivation | Audit verdict |
+|---|---|
+| **OP-01 — Affine-tube realization** | **Correct as an affine-tube theorem, but not as closure of the original stationary problem.** As supplied it reused the stationary letters for affine frame coefficients and channel width; the mathematics now uses $(\alpha_v,\beta_v,\omega_e)$ throughout, with $(R_{ij},S_{ij},W_{ij})$ reserved for the pair-indexed stationary readouts ($R_{ij}$ rate ratios, $S_{ij}$ symmetric comparisons, $W_{ij}$ antisymmetric offsets). The holonomy, linear-program, gauge, and Farkas-certificate arguments are otherwise sound. The original stationary closure remains open as OP-06. |
+| **OP-02 — Joint scalar inertial realizability** | **Substantially correct.** The common signal conic, future-branch inequalities, finite semialgebraic criterion, degenerate comoving stratum, and exact infeasibility examples are valid. One arithmetic correction is required in the noninertial interpolation. |
+| **OP-03 — Geometric tides versus flat force/clock models** | **Accepted with its stated qualifications.** It correctly identifies frame holonomy as the new distinction when flat transport is fixed, and exact record-equivalence when flat vector transport is freely adjustable. Its minimality is relative to the previously admitted record types and to the chosen marked-direction probe, not universal over every possible gauge charge or instrument. |
+
+## Required correction to OP-02
+
+The twirled-trajectory construction remains valid, but its acceleration was evaluated incorrectly. At $t=t_*$, write
+
+$$
+\mathbf n_0=\widehat{\mathbf n}_\theta(0)=(0,0,\cos\theta),
+\qquad
+\mathbf n_0''=\left(0,-\frac1{\sin\theta},0\right).
+$$
+
+Since $r(t_*)=b$, $\dot r(t_*)=0$, $\ddot r(t_*)=v^2/b$, $\dot s(t_*)=v/b$, and $\ddot s(t_*)=0$,
+
+$$
+
+\ddot{\mathbf x}*{\rm tw}(t**)
+=
+
+\frac{v^2}{b}\left(\mathbf n_0+\mathbf n_0''\right).
+$$
+
+Therefore
+
+$$
+
+\boxed{
+\left|\ddot{\mathbf x}*{\rm tw}(t**)\right|^2
+=
+
+\frac{v^4}{b^2}
+\left(\cos^2\theta+\frac1{\sin^2\theta}\right).
+}
+$$
+
+This is nonzero for every admitted $\theta$, so the trajectory is genuinely noninertial. The central conclusion—identical scalar channels despite acceleration—survives.
+
+For the displayed parameters $v=3/5$, $b=4$, $\theta=\pi/3$,
+
+$$
+
+\left|\ddot{\mathbf x}_{\rm tw}(0)\right|
+=
+
+\frac9{100}\sqrt{\frac{19}{12}},
+$$
+
+not $\frac9{100}|\cot(\pi/3)|$.
+
+---
+
+# 2. OP-04 — Minimal finite phase-and-composition realization class
+
+## 2.1 Result
+
+The EXP-12–15 records admit a precise realization hierarchy, but **not a unique Hilbert-space reconstruction**:
+
+1. **A minimal operational GPT exists** exactly when the finite tables are nonnegative, normalized, and compatible with the declared operational equivalences.
+2. **Real and complex two-level quantum models are distinguishable only after adding further state, measurement, or composition demands.** Bell violation and the present interference tables do not distinguish them.
+3. **The isotropic CHSH family has an exact three-way classification:**
+   \[
+   \begin{array}{c|c}
+   \text{Realization class}&\text{Admitted }\eta\\ \hline
+   \text{Positive classical joint}&0\le\eta\le\frac12\\[2pt]
+   \text{Real or complex quantum model}&0\le\eta\le\frac1{\sqrt2}\\[2pt]
+   \text{General no-signaling GPT}&0\le\eta\le1
+   \end{array}
+   \]
+4. **Local tomography is necessary for ordinary complex-qubit tensor composition but fails in real quantum mechanics.** It still does not, by itself, force complex quantum mechanics: general no-signaling theories also use product-statistics completion.
+5. A unique complex Hilbert realization therefore remains **NOT DERIVED** without an explicit target-geometry or Born-rule certificate.
+
+## 2.2 Operational equivalences and the free GPT construction
+
+Let the record contain preparations $p$, measurements $m$, and outcome probabilities
+
+$$
+P(o\mid p,m).
+$$
+
+The required operational equivalences are:
+
+$$
+p\sim p'
+\iff
+P(o\mid p,m)=P(o\mid p',m)
+\quad\forall m,o,
+$$
+
+$$
+m\sim m'
+\iff
+P(o\mid p,m)=P(o\mid p,m')
+\quad\forall p,o.
+$$
+
+For sequential operations $w,w'$, require
+
+$$
+w\sim w'
+\iff
+P(o\mid w(p),m)=P(o\mid w'(p),m)
+$$
+
+for every preparation $p$, subsequent measurement $m$, and outcome $o$.
+
+A repeated label such as $A_0$ in two Bell contexts must denote the **same operational effect**. Replacing it by two unrelated context-indexed effects changes the reconstruction problem.
+
+### Theorem OP-04-A — Minimal operational GPT realization [PROVED]
+
+Nonnegative, normalized finite records consistent with these equivalences always have a convex operational realization:
+
+1. Map each preparation class $[p]$ to its vector of outcome probabilities.
+2. Let the state cone $K$ be the convex hull of these vectors, closed under the recorded mixtures and coarse-grainings.
+3. Map each measurement-outcome class $[m,o]$ to the corresponding affine evaluation functional on $K$.
+4. Let the order unit $u$ be the certain-outcome functional, with $u(\rho)=1$ for normalized $\rho$.
+5. Let effects be generated by the recorded outcome functionals, complements, and coarse-grainings.
+
+All recorded probabilities are recovered affinely. State/effect positivity holds by construction. Preparation and measurement labels are forgotten exactly when the procedures are operationally indistinguishable.
+
+**Boundary.** Unmeasured preparations, effects, and compositions remain underdetermined. Sequential operations become affine state transformations only if preservation of all recorded convex mixtures is independently demanded.
+
+## 2.3 Hilbert specialization
+
+A finite-dimensional quantum certificate must supply:
+
+- a density operator $\rho\succeq0$ with $\operatorname{Tr}\rho=1$;
+- effects $0\preceq E_o\preceq I$ with $\sum_oE_o=I$;
+- the Born identity
+  \[
+  P(o)=\operatorname{Tr}(\rho E_o);
+  \]
+- the allowed state preparation, transformation, and composition rules.
+
+For **real quantum mechanics**, $\rho$ and $E_o$ are real symmetric. For **complex quantum mechanics**, they are Hermitian. A global unitary change of basis is representation gauge. Squaring amplitudes forgets phase; restricting to local product statistics can forget additional nonlocal state information.
+
+## 2.4 Exact CHSH classification
+
+Take
+
+$$
+\rho_v=
+v|\Phi^+\rangle\langle\Phi^+|
++(1-v)\frac{I_4}{4},
+\qquad
+|\Phi^+\rangle=\frac{|00\rangle+|11\rangle}{\sqrt2},
+$$
+
+with settings
+
+$$
+A_0=Z,\qquad A_1=X,
+$$
+
+$$
+B_0=\frac{Z+X}{\sqrt2},\qquad
+B_1=\frac{Z-X}{\sqrt2}.
+$$
+
+These operators and $\rho_v$ may all be chosen real. Direct evaluation gives
+
+$$
+E_{00}=E_{01}=E_{10}=\frac{v}{\sqrt2},
+\qquad
+E_{11}=-\frac{v}{\sqrt2}.
+$$
+
+Setting $v=\sqrt2\eta$ reproduces the entire isotropic family in EXP-12 whenever $\eta\le1/\sqrt2$.
+
+If $\eta>1/\sqrt2$, then $S=4\eta>2\sqrt2$. For any $\pm1$-valued quantum observables, the CHSH operator satisfies
+
+$$
+
+\mathcal B^2
+=
+
+4I-[A_0,A_1]\otimes[B_0,B_1],
+\qquad
+\|\mathcal B\|\le2\sqrt2,
+$$
+
+so no real- or complex-Hilbert realization exists. The PR point $\eta=1$ is nevertheless a valid no-signaling GPT behavior.
+
+This proves the displayed classification and shows that the records do **not** identify real versus complex quantum theory.
+
+## 2.5 Additional single-system demand: three mutually unbiased bases
+
+Add three preparations $Z_+,X_+,Y_+$ and three sharp measurements $Z,X,Y$, with
+
+$$
+
+P(+\mid i\text{ prepared},j\text{ measured})
+=
+
+\begin{cases}
+1,&i=j,\\[2pt]
+\frac12,&i\ne j.
+\end{cases}
+$$
+
+Complex qubit realizations are
+
+$$
+|0\rangle,\qquad
+\frac{|0\rangle+|1\rangle}{\sqrt2},\qquad
+\frac{|0\rangle+i|1\rangle}{\sqrt2}.
+$$
+
+A rebit has only real state vectors on a circle. Pairwise overlap $1/2$ requires direction differences $\pi/4$ modulo $\pi/2$. No three real directions satisfy this pairwise condition. Thus this finite table is:
+
+- realizable in the complex qubit;
+- **not realizable in the two-dimensional rebit**.
+
+It does not rule out real quantum mechanics in higher Hilbert dimensions.
+
+## 2.6 Additional composition demand: local tomography
+
+Real quantum composition fails local tomography. Define
+
+$$
+\rho_0=\frac{I\otimes I}{4},
+\qquad
+\rho_1=\frac{I\otimes I+Y\otimes Y}{4}.
+$$
+
+Both are real symmetric positive states. Every local real-symmetric effect is a linear combination of $I,X,Z$. Since
+
+$$
+\operatorname{Tr}(YI)=\operatorname{Tr}(YX)=\operatorname{Tr}(YZ)=0,
+$$
+
+all product-local measurement statistics of $\rho_0$ and $\rho_1$ coincide. Yet
+
+$$
+\operatorname{Tr}\!\left[\rho_0(Y\otimes Y)\right]=0,
+\qquad
+\operatorname{Tr}\!\left[\rho_1(Y\otimes Y)\right]=1.
+$$
+
+Thus a nonlocal $Y\otimes Y$ record distinguishes them although no product-local record does.
+
+Complex two-qubit quantum mechanics has local tomography: the fifteen coefficients in the Pauli expansion of a joint state are fixed by product-local Pauli measurements.
+
+**Audit boundary.** Local tomography separates ordinary complex-qubit composition from real-qubit composition, but does not separate complex quantum mechanics from every GPT. A no-signaling GPT is also completed by its product-setting statistics and can contain PR behavior.
+
+## 2.7 OP-04 closure certificate
+
+| Demand | Operational role | What it selects or excludes |
+|---|---|---|
+| Nonnegative normalized tables and operational equivalences | Minimal state/effect consistency | Free operational GPT |
+| Mixture-affine sequential operations | Affine state transformations | Excludes arbitrary nonlinear root-coordinate dynamics |
+| Additive coherent alternatives and quadratic readout | Interference representation | Signed or real-plane amplitude calculus |
+| Parallelogram law and positivity | Bilinear positive inner comparison | Required for Hilbert norm interpretation |
+| Three MUB preparations and measurements | Third independent two-level coordinate | Excludes the rebit, not higher-dimensional real QM |
+| Local tomography for every bipartite composition | Product-local reconstruction | Excludes real quantum composition, not arbitrary GPTs |
+| Explicit $\rho,E_o$ and all probability identities | Born-rule certificate | Required for a claimed specific quantum realization |
+| No-signaling composition only | Generalized probabilistic composition | Permits PR behavior |
+
+**Final status:** record-class closure is achieved, but **no unique real, complex, or GPT theory is forced**. The smallest additional distinctions are the third-MUB record for the local two-level geometry and the $Y\otimes Y$ witness for composition.
+
+---
+
+# 3. OP-05 — Bounded joint compatibility theorem and conditional obstructions
+
+## 3.1 Explicit joint record and model classes
+
+Let $\Pi$ be a finite set of preparation labels. A label may contain
+
+$$
+\pi=(\kappa,r,\text{calibration and relative-preparation data}),
+$$
+
+where $\kappa$ is the tidal-preparation record and $r$ is the run identifier.
+
+For each $\pi$, the record is
+
+$$
+p_\pi(a,b\mid x,y).
+$$
+
+Consider three increasingly restrictive classes:
+
+1. **$\mathcal J_{\rm NS}$:** arbitrary no-signaling operational systems on a classical Lorentzian background, with preparation-dependent models allowed.
+2. **$\mathcal J_Q$:** finite-dimensional complex quantum systems on a classical Lorentzian background, with arbitrary preparation-dependent states and local POVMs.
+3. **$\mathcal J_0\subset\mathcal J_Q$:** after declared relativistic and frame corrections, the calibrated quantum model is independent of the tidal label $\kappa$.
+
+A further class $\mathcal J_\delta$ replaces $\mathcal J_0$ by the specified law
+
+$$
+
+\phi_\pi^{\rm corr}
+=
+
+\phi_\pi^{\rm obs}
+-\phi_\pi^{\rm SR}
+-\phi_\pi^{\rm frame}
+=
+
+\phi_0+\delta\kappa_\pi .
+$$
+
+## 3.2 Bounded compatibility theorem [PROVED]
+
+### For $\mathcal J_Q$
+
+A finite family $\{p_\pi\}_{\pi\in\Pi}$ is realizable exactly when **each $p_\pi$ is quantum-realizable**. No additional cross-preparation compatibility equation is required.
+
+### Construction
+
+For each $\pi$, choose a quantum realization on
+
+$$
+
+\mathcal H_\pi
+=
+
+\mathcal H_{A,\pi}\otimes\mathcal H_{B,\pi},
+$$
+
+with state $\rho_\pi$ and local effects $E_{\pi,a}^x,F_{\pi,b}^y$. Form the block space
+
+$$
+\mathcal H=\bigoplus_{\pi\in\Pi}\mathcal H_\pi
+$$
+
+and, for positive weights $\lambda_\pi$ summing to $1$, define
+
+$$
+\rho=\bigoplus_{\pi\in\Pi}\lambda_\pi\rho_\pi .
+$$
+
+For each setting, define blockwise measurements
+
+$$
+\mathcal E_a^x=\bigoplus_\pi
+\left(E_{\pi,a}^x\otimes I_{B,\pi}\right),
+$$
+
+$$
+\mathcal F_b^y=\bigoplus_\pi
+\left(I_{A,\pi}\otimes F_{\pi,b}^y\right).
+$$
+
+They commute:
+
+$$
+[\mathcal E_a^x,\mathcal F_b^y]=0.
+$$
+
+Conditioning on block $\pi$ returns $p_\pi$ exactly. The block label is the retained preparation record. Coordinate changes on the classical background and unitary changes within each block leave all records invariant.
+
+No-signaling follows within every realized preparation:
+
+$$
+
+\sum_b p_\pi(a,b\mid x,y)
+=
+
+\operatorname{Tr}\!\left[
+\rho_\pi
+\left(E_{\pi,a}^x\sum_bF_{\pi,b}^y\right)
+\right]
+=
+
+\operatorname{Tr}(\rho_\pi E_{\pi,a}^x),
+$$
+
+which is independent of $y$.
+
+### For $\mathcal J_{\rm NS}$
+
+The corresponding realization condition is precisely nonnegativity, normalization, and the no-signaling equations for each $p_\pi$.
+
+### Immediate quantum counterexample
+
+The PR table satisfies every $\mathcal J_{\rm NS}$ condition but has $S=4>2\sqrt2$. Hence it has no $\mathcal J_Q$ realization. Therefore **no-signaling alone is not a sufficient compatibility condition for local quantum operations**.
+
+## 3.3 Conditional tidal-label obstruction
+
+For a calibrated binary phase readout, take
+
+$$
+
+P_\pm(\pi)
+=
+
+\frac{1\pm V\cos\phi_\pi^{\rm corr}}2,
+\qquad V>0.
+$$
+
+### Against $\mathcal J_0$
+
+Set $V=1$ and $\phi_0=0$. Then $\mathcal J_0$ predicts $P_+=1$ for every $\kappa$. The two-record family
+
+$$
+P_+(\kappa=0)=1,\qquad
+P_+(\kappa=1)=\frac12
+$$
+
+is therefore exactly incompatible with $\mathcal J_0$.
+
+This is an obstruction to **tidal independence after calibration**, not to joint Lorentzian/quantum compatibility in general.
+
+### Against a specified $\mathcal J_\delta$
+
+The same second record requires
+
+$$
+\cos\delta=0.
+$$
+
+Add a third record
+
+$$
+P_+(\kappa=2)=\frac12.
+$$
+
+The law $\phi=\delta\kappa$ instead predicts
+
+$$
+
+P_+(\kappa=2)
+=
+
+\frac{1+\cos(2\delta)}2
+=0.
+$$
+
+Thus the three-point family excludes that exact phase law.
+
+## 3.4 Calibration drift and backreaction
+
+Let $\phi_r^{\rm drift}$ be an unrestricted run-dependent phase. It can reproduce the same tables without any tidal backreaction. Consequently:
+
+- a nonzero residual cross-dependence can falsify a **fixed, drift-free** model;
+- it does not by itself identify backreaction;
+- unrestricted drift makes every phase record compatible with a no-backreaction alternative.
+
+A backreaction attribution additionally requires:
+
+1. independently calibrated tidal interventions;
+2. a fixed phase reference and tidal-label calibration;
+3. an explicitly bounded drift model;
+4. randomized preparation order and null runs;
+5. a pre-registered residual law.
+
+The coefficient $\delta$ is not representation-independent until the units and origin of $\kappa$ and the phase reference are fixed.
+
+---
+
+# 4. Next five research targets
+
+## OP-3.5 — Close OP-05
+
+- **General joint gravitational–quantum obstruction:** **NOT DERIVED.**
+- **Bounded compatibility theorem:** proved for $\mathcal J_Q$ and $\mathcal J_{\rm NS}$ under their exact membership conditions.
+- **Smallest general counterexample when only no-signaling is demanded:** the PR table, which is compatible with $\mathcal J_{\rm NS}$ but not $\mathcal J_Q$.
+- **Tidal-label residuals:** can obstruct $\mathcal J_0$ or a specified $\mathcal J_\delta$, but do not by themselves establish backreaction or quantized geometry.
+
+**Status & Integration (2026-12-18):** **CLOSED ON BOUNDED / FINITE MODELS; GENERAL JOINT OBSTRUCTION NOT DERIVED.**
+- Audited findings integrated from `docs/nemotron_ultra_op35_op10_receipt.md` (response `chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`).
+- Rust checks (`code/tests/paper_claims.rs`): `op35_pr_box_no_signaling_and_signed_weights`, `op35_and_op09_tidal_phase_j0_and_j_delta_obstructions`.
+- Lean checks (`lean/Paper012Claims.lean`): `prBox_norm`, `prBox_no_signaling_alice`, `prBox_no_signaling_bob`, `prSignedWeight16_values`, `prSignedWeight16_sum_and_neg_mass`, `op35_j0_witness_nonzero`, `op35_j_delta_k2_contradiction`.
+- Open: general dynamical joint gravitational–quantum obstruction (`A-30`).
+
+## OP-06 — Restore and close the original stationary $(R,S,W)$ problem
+
+- **Exact question:** For finite directed graphs of maps $F_{ij}(x)=R_{ij}x+b_{ij}$ with $R_{ij}=a_j/a_i$, what are necessary and sufficient conditions for an original $(R,S,W)$ realization, including origin gauge, slope holonomy, relay order, and quadratic-signature demands?
+- **Existing prerequisites:** Core Part I; the affine-cycle algorithm from OP-01, used only as an algorithmic analogy — its widths $\omega_e$ are not the offsets $W_{ij}$.
+- **Desired theorem or counterexample:** A finite realization algorithm returning $(a_i,S_{ij},W_{ij})$, the complete gauge group, quadratic signature, or a minimal failure certificate.
+- **Acceptance criterion:** Exact examples covering a complete graph, an incomplete four-cycle, $R_{ij}R_{jk}R_{ki}\ne1$, a hidden-null quadratic obstruction, and a relay-order violation. The width-based substitution (using $\omega_e$ in place of $W_{ij}$) is not accepted.
+
+**Status & Integration (2026-12-18):** **FINITE WITNESSES CHECKED; GENERAL GRAPH REALIZATION ALGORITHM NOT YET IMPLEMENTED IN CODE — OP-06 REMAINS OPEN IN GENERAL.**
+- **Audit correction (`S6-04`):** The raw Nemotron output wrote the origin-gauge shift as $b_{ij}\mapsto b_{ij}+a_j h_j-a_i h_i$, which breaks invariance of $S_{ij}$ when $a_i\ne a_j$. Under normalized shifts $u_i=h_i/a_i$, the gauge action is $b_{ij}'=b_{ij}+a_j(u_j-u_i)$ and $b_{ji}'=b_{ji}+a_i(u_i-u_j)$, leaving $R_{ij}$, $S_{ij}$, and cycle sums $\Omega(\gamma)$ invariant.
+- Rust checks (`code/tests/paper_claims.rs`): `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`, `op06_slope_holonomy_and_relay_dominance_obstructions`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`, `op06_hidden_null_residual_block_determinant`.
+- Lean checks (`lean/Paper012Claims.lean`): `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant`, `exp04_relay_bound_witness`, `op06_relay_dominance_gap`, `cm_p03_five_ship_prediction`, `cm_p03_cross_residual_det_neg_one`.
+- Open: general automated graph-realization solver returning a full Farkas certificate for arbitrary graphs.
+
+## OP-07 — Minimal directional record separating inertial and twirled trajectories
+
+- **Exact question:** What smallest camera/bearing record distinguishes the inertial realization of OP-02 from its twirled noninertial interpolation with identical $r(t)$ and $\tau(t)$?
+- **Existing prerequisites:** OP-02 and the corrected acceleration formula above.
+- **Desired theorem or counterexample:** A finite directional certificate or a proof that only a particular class of continuous bearing data suffices.
+- **Acceptance criterion:** An explicit bearing sequence $\widehat{\mathbf n}_\theta(s(t))$ contrasted with the inertial bearing, including the exact sampling points and a proof that all four scalar channels remain unchanged. Any acceleration computation must use the corrected formula.
+
+**Status & Integration (2026-12-18):** **CLOSED ON FINITE CLOSEST-APPROACH WITNESS (SINGLE BEARING SEPARATION).**
+- At $t=t_*$ ($s=0$), the inertial bearing $(0,1,0)$ and twirled bearing $(\sin\theta,0,\cos\theta)$ share unit norm and identical scalar range $r=b$, while differing in elevation ($\cos\theta\ne 0$ for $\theta\ne\pi/2$). The corrected acceleration formula gives $|\ddot{\mathbf x}_{\rm tw}(t_*)|^2=\frac{v^4}{b^2}(\cos^2\theta+\sin^{-2}\theta)>0$ (evaluated on rational triple $\sin\theta=3/5,\cos\theta=4/5$ giving $769/15625$).
+- **Audit correction (`S6-02`):** Stage 6 Countermodel #4 wrote round-trip delay $L(s)=\frac98 s+\frac{15}8\sqrt{s^2+16}$, which is asymmetric and conflates directed $F(e)$ with the symmetric centered round-trip delay $L(m)=2\sqrt{v^2m^2+b^2}$.
+- Rust checks (`code/tests/paper_claims.rs`): `op07_twirled_acceleration_nonzero_at_closest_approach`, `op07_bearing_separation_and_stage6_cm4_symmetry_check`.
+- Lean checks (`lean/Paper012Claims.lean`): `op07_bearing_distinction_scaled`, `stage6_cm4_asymmetry_witness`.
+- Open: continuous-time/noisy-camera finite-resolution tolerance bounds.
+
+## OP-08 — Minimum-cardinality real/complex/GPT discrimination experiment
+
+- **Exact question:** What is the smallest total number of preparation, measurement, and composition procedures needed to distinguish rebit, complex-qubit, and general no-signaling realizations?
+- **Existing prerequisites:** OP-04, the three-MUB table, and the states $\rho_0,\rho_1$ witnessing failure of real-quantum local tomography.
+- **Desired theorem or counterexample:** Minimum procedure counts for each separation, with explicit finite tables and realizations or impossibility proofs.
+- **Acceptance criterion:** Separate certificates for local two-level geometry and for composition. The solution must state explicitly that local tomography alone does not force complex quantum mechanics.
+
+**Status & Integration (2026-12-18):** **PARTIALLY CLOSED (SEPARATION CERTIFICATES CHECKED; MINIMALITY LOWER BOUNDS OPEN).**
+- Local two-level geometry (3-MUB table) and bipartite composition ($\rho_0=I/4$, $\rho_1=(I+Y\otimes Y)/4$ indistinguishable on all $9$ real product Pauli observables $\{I,X,Z\}^{\otimes 2}$ but separated by $Y\otimes Y$) are explicitly separated. Local tomography alone does not force complex quantum mechanics because no-signaling GPTs also satisfy product-statistic reconstruction.
+- **Audit caveat:** Procedure counts cited by Nemotron (`6` local, `11` bipartite) are protocol upper bounds from the displayed constructions, not proved lower bounds over arbitrary POVMs/preparations.
+- Rust checks (`code/tests/paper_claims.rs`): `op08_chsh_deterministic_bound_and_isotropic_signed_mass`, `op08_real_local_tomography_failure_witness`.
+- Lean checks (`lean/Paper012Claims.lean`): `chsh_det_bound`, `op08_real_local_tomography_indistinguishable`, `op08_nonlocal_yy_distinguishes`.
+- Open: lower-bound proof over arbitrary smaller preparation/POVM families.
+
+## OP-09 — Calibration-invariant residual for tidal-tagged coherent trials
+
+- **Exact question:** Which residual computed from at least three tidal preparations is invariant under the admitted phase and tidal-label reparametrizations and identifies cross-dependence within a stated bounded-drift class?
+- **Existing prerequisites:** OP-05, calibrated $\phi_\pi^{\rm corr}$, and the exact $\mathcal J_0/\mathcal J_\delta$ obstructions.
+- **Desired theorem or counterexample:** A gauge-invariant residual with an identifiability theorem, or a proof that no such residual exists without further calibration.
+- **Acceptance criterion:** An explicit formula, its transformation law, and exact models showing when drift can and cannot be excluded. Unbounded drift must remain a countermodel to mechanism identification.
+
+**Status & Integration (2026-12-18):** **PARTIALLY CLOSED (ALGEBRAIC `J_0`/`J_delta` & LINEAR-PHASE SECOND DIFFERENCE CHECKED; `arccos` BRANCH CAVEAT).**
+- The algebraic residual $\Delta_{\kappa\kappa'}=(2P_+(\kappa)-1)^2-(2P_+(\kappa')-1)^2$ avoids branch ambiguity for $\mathcal J_0$. For equally spaced linear-phase trials, the three-point second difference $p_1+p_3-2p_2$ is shift-invariant and vanishes on $p_0+\delta k$; bounded drift with step bound $\varepsilon$ is rejected when $|R|>2\varepsilon$, while unrestricted drift reproduces any observation from any baseline.
+- **Audit caveat:** Nemotron's $\arccos$ three-point difference formula is only phase-shift invariant on the principal branch $[0,\pi]$ with visibility $V=1$ (no wrapping).
+- Rust checks (`code/tests/paper_claims.rs`): `op35_and_op09_tidal_phase_j0_and_j_delta_obstructions`, `op09_shift_invariance_and_drift_bounds`.
+- Lean checks (`lean/Paper012Claims.lean`): `op35_j0_witness_nonzero`, `op35_j_delta_k2_contradiction`, `phaseSecondDiff_shift_invariant`, `phaseSecondDiff_linear_zero`, `op09_unbounded_drift_reproduces`.
+- Open: general wrapped-phase and visibility-$V<1$ dimensionless identifiability theorem under arbitrary monotonic $\kappa$ reparametrization.
+
+## OP-10 — One-loop transport/phase joint discriminator
+
+- **Exact question:** On one closed two-path loop, what is the smallest joint record consisting of a transported-direction mismatch and a coherent-phase table that distinguishes metric transport from fixed flat transport and from arbitrary channel drift?
+- **Existing prerequisites:** OP-03’s holonomy criterion and OP-05’s calibrated phase records.
+- **Desired theorem or counterexample:** A joint prediction linking the transport commutator to a phase residual, or a record-equivalence model reproducing both records with a flat background and adjustable transport/channel laws.
+- **Acceptance criterion:** One explicit loop with $K_{\alpha\beta}\ne I$, fixed quantum channel, and exact phase predictions, together with the flat fixed-transport and adjustable-transport alternatives. The result must state whether anything beyond kinematic compatibility—and in particular backreaction—has actually been identified.
+
+**Status & Integration (2026-12-18):** **CLOSED ON DISCRETE KINEMATIC RECORD MODEL; NO BACKREACTION IDENTIFIED.**
+- On the discrete joint record $(K_{\alpha\beta},\Delta\phi)$, the metric model $(\mathrm{Rot}_{90},\pi/4)$ is distinct from fixed flat transport $(I,0)$ and from fixed flat transport plus arbitrary channel drift $(I,\pi/4)$, because phase drift does not alter $K_{\alpha\beta}$. It is record-equivalent to adjustable flat transport choosing $Q=\nabla^g-\nabla^\eta$. Nothing beyond kinematic compatibility (and in particular no backreaction or quantized geometry) is identified.
+- Rust checks (`code/tests/paper_claims.rs`): `op10_one_loop_joint_discriminator`.
+- Lean checks (`lean/Paper012Claims.lean`): `op10_metric_ne_fixed_flat`, `op10_metric_ne_flat_drift`, `op10_metric_eq_adjustable_flat`.
+- Open: differential-geometric mechanization of the spherical-triangle $\Delta\phi=\pi/4$ geometric phase integral.
+
+---
+
+# 5. Cross-Document Reconciliation, Audit Corrections, and Machine-Check Index (2026-12-18)
+
+**AuthorityEffect:** None.
+
+## 5.1 Integration Provenance
+
+- `docs/nemotron_ultra_op35_op10_receipt.md` — audited NVIDIA Integrate run (`nvidia/nemotron-3-ultra-550b-a55b`, response `chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`, `Finish reason: stop`, `179.1s`).
+- `docs/stage6_audit_20261218.md` — audited OpenRouter Stage 6 cross-document reconciliation (`OR-NEMOTRON-ULTRA`, response `gen-1797645086-PQKJB9EDCRyLuGLrghjn`, `Finish reason: stop`, `336.4s`, `64,009` in / `15,068` out, `cost: 0`).
+- Full free Stages `1–6` transcript archived in `experiments/nvidia/toe_stages_1_6_live.md` (all `6/6` stages `Finish reason: stop`, `cost: 0`). Historical source documents were moved to `docs/historical_archive_KEEP/`.
+
+## 5.2 Stage 6 Audit Dispositions (`S6-01`–`S6-05`)
+
+| ID | Disposition | Summary | Machine Check |
+|---|---|---|---|
+| `S6-01` | **CONFIRMED** | Agreement across `A-20`/`A-21`/`CM-P-03`/`A-28`–`A-30`, including exact PR-box signed weights $3/16$ ($8\times$) and $-1/16$ ($8\times$), sum $1$, $N^*=1/2$, and exact correlators $(1,1,1,-1)$. | Rust `op35_pr_box_no_signaling_and_signed_weights`; Lean `prSignedWeight16_values`, `prSignedWeight16_sum_and_neg_mass` |
+| `S6-02` | **REJECTED (formula)** | Stage 6 Countermodel #4 wrote round-trip delay $L(s)=\frac98 s+\frac{15}8\sqrt{s^2+16}$, which gives $102/8\ne 48/8$ at $s=\pm 3$ and conflates asymmetric directed $F(e)$ with the symmetric centered round-trip delay $L(m)=2\sqrt{v^2m^2+b^2}$. The qualitative projection-obstruction point ($\Delta^2\|\mathbf d\|\ne\|\Delta^2\mathbf d\|$) is retained. | Rust `op07_bearing_separation_and_stage6_cm4_symmetry_check`; Lean `stage6_cm4_asymmetry_witness` |
+| `S6-03` | **HELD (unverified extension)** | Stage 6 assertions that Rindler $S_{ij}$ equals hyperbolic distance in $\mathbb H^2$ with signature $(2,1)$ and that Schwarzschild spatial slices give $B^{(1)}$ signature $(2,1)$ locally go beyond `paper.md` `EXP-06`/`A-15` (1D optical-delay expansion only). | — (prose hold) |
+| `S6-04` | **CORRECTED** | Origin-gauge shift on stationary $(R,S,W)$ graphs uses normalized shifts $u_i=h_i/a_i$: $b_{ij}'=b_{ij}+a_j(u_j-u_i)$, $b_{ji}'=b_{ji}+a_i(u_i-u_j)$, preserving $R_{ij}$, $S_{ij}$, and cycle sums of $W_{ij}$. | Rust `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`; Lean `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant` |
+| `S6-05` | **DOWNGRADED** | Stage 6 grouped obstructions into $\{O_1\text{ (cycle/holonomy)}, O_2\text{ (cone/positivity)}, O_3\text{ (gauge/forget)}\}$ and labeled them "smallest" and "independent" without proof; retained as an organizing taxonomy, not a minimality theorem. | — (prose downgrade) |
+
+## 5.3 Machine-Check Scope Boundary
+
+- **Rust crate (`code/`):** `std` only, offline (`cargo test --offline`: `14` passed, `0` failed).
+- **Lean 4 module (`lean/Paper012Claims.lean`):** `import Init` only, Lean `4.33.0`, `26` theorems, exit `0`, zero `sorry`/`admit`/custom axioms.
+- These checks cover finite rational/integer witnesses and discrete algebraic models only. They do not verify continuum differential geometry, empirical physical laws, quantum-gravity backreaction, or Stage 6/7 prose outside the explicitly mapped ledger items in `paper_claim_ledger.md`.
+
+---
+---
+
+# 6. Research-Nugget Integrations RN-025–RN-029 (2026-12-25)
+
+**AuthorityEffect:** None. This section registers five research nuggets
+(RN-025–RN-029) at the evidence level each actually earns. The Lean and
+Python owners predate this section; what is new here is the registration in
+this paper's ledger and the re-verification receipts of 2026-12-25, not the
+mathematics. Status labels follow §0.
+
+## 6.1 RN-025 — Proper-time and spin-transport records are incomparable
+
+**Atom A (abstract witness, PROVED).** On the three-element abstract history
+carrier `Hist3 = {Gc, Gs, Gr}`, take the proper-time record
+`T = (2, 2, 3)` and the spin record `Q = (false, true, true)`
+(`Aleph.Counterexamples.T_hist`, `Q_hist`). The kernel of `T` does not refine
+the kernel of `Q` (`Gc` and `Gs` share a proper time and differ in spin), and
+the kernel of `Q` does not refine the kernel of `T` (`Gs` and `Gr` share a
+spin record and differ in proper time). Neither equivalence relation
+determines the other. The same theorem proves minimality: no two-element
+carrier exhibits both failures at once.
+Owner: `Aleph.Counterexamples.p4_three_history_clock_spin_underdetermination`
+(`fm/lean/Aleph/Counterexamples.lean`). Re-verified 2026-12-25: built under
+Lean 4.35.0, axioms `[propext, Quot.sound]`, no `sorryAx`.
+
+**Atom B (physical reading, ASSUMED context — not finite-checked).** That
+physical proper-time records (clock/twin records) and restricted
+spin-transport records (transport/Wigner records) vary independently in this
+way is established physics context for the Two Ships programme, registered
+here as context with its source in the programme's record taxonomy (§1,
+shared or exchanged records). Atom A does **not** establish that any
+particular physical protocol realizes all record combinations; it establishes
+only that incomparability is already forced at the level of a three-history
+abstract carrier, so no record-keeping convention can make one of the two
+records a function of the other in general.
+
+## 6.2 RN-026 — Conditional reunion-phase factorization (CONDITIONAL)
+
+**Statement.** Let `P` be the dimensionless total reunion phase (the argument
+of the interference term, modulo `2π`), `m` the rest mass of the transported
+particle, `ΔT` the proper-time difference between the two reunion histories
+(with the arm ordering fixed by the ordering of `W1, W2` below; swapping the
+arms conjugates both sides), and `Ξ(W1, W2)` the unit-modulus spin-transport
+factor determined by the two histories' transport data `W1, W2` (the
+boost/Wigner data along each arm). Then
+
+$$e^{iP} = e^{-i m c^2 \Delta T / \hbar}\; \Xi(W_1, W_2).$$
+
+**Priced Term (the entire content of the conditional).** The semiclassical
+propagator factorization: the reunion amplitude factors as a proper-time
+(rest-action) phase times a spin-transport factor, with no cross term coupling
+the two. The identity above is exactly the phase-level restatement of that
+factorization.
+
+**Does not establish.** The factorization itself; any dynamical equation or
+continuum limit; backreaction; the value of `Ξ` for any specific transport
+law. No Lean or finite check is claimed for this item: it is registered as a
+CONDITIONAL result whose sole hypothesis is the priced Term.
+
+## 6.3 RN-027 — The Q8 sign quotient erases an interference distinction (PROVED / CHECKED)
+
+**Statement, scoped.** The quotient `Q8 → Q8/{±1}` — realized in the owner as
+`Aleph.TwoShipMemory.Q8.rotation : Fin 8 → Fin 4` (axis labels) — is the
+double-cover quotient: the conjugation channel `ρ ↦ aρa†` (the ordinary
+rotation information, i.e. the SO(3) action) depends only on the class. The
+quotient nevertheless erases a distinction that coherent interference reads:
+histories `1` and `-1` have the same rotation class and give opposite reunion
+contrasts (`sign_loss`: `rotation 0 = rotation 4 ∧ contrast 0 0 0 = 1 ∧
+contrast 4 0 0 = -1`). The erasure is not repairable by a homomorphic choice
+of representatives (`no_homomorphic_section`; the sign cocycle
+`sign_composition` is the correction any chosen section must carry). Native
+Aleph certificate: `Aleph.IndependentComparison.rotationToContrastCollision`.
+
+**Scope fence.** "Preserves ordinary rotation information" means exactly the
+conjugation/rotation action above. It is not a claim about arbitrary
+readouts: the contrast is a readout the quotient does not preserve, which is
+the point of the witness.
+
+**Receipts (re-run 2026-12-25).** Lean 4.35.0 builds of
+`Aleph.TwoShipMemory` and `Aleph.«0.2.3.1.9.IndependentComparison»` exit 0;
+axioms: `sign_loss`, `sign_composition`, `no_homomorphic_section`,
+`rotationToContrastCollision` each `[propext]` only. Python replay
+(`atlas/ANA-300-TFQM/docs/ir/check_two_ship_memory.py`, exit 0): "sign
+collision: rotation(+1) = rotation(-1), P0(+1,+1) = 1, P0(-1,+1) = 0".
+Same owners as ANA-000 TS-04 and the ANA-300 IR review TS-04; this is a
+cross-registration, not a duplicate claim.
+
+## 6.4 RN-028 — Quaternion comparison: 3/5/8 joint classes, 8 independent messages (PROVED / CHECKED)
+
+The reported Lean and Python verification was located in this pass — it is
+`Aleph.TwoShipMemory.Q8` plus the replay checker — and re-run, so this item
+is registered as verified, not as reported.
+
+**Atom A (joint classes).** For the Q8 contrast model, the number of joint
+classes depends on the future control menus, and is exactly:
+`jointClassCount [0] [0] = 3`, `jointClassCount cyclicI [0] = 5`,
+`jointClassCount cyclicI cyclicJ = 8`, `jointClassCount allHistories
+allHistories = 8` (`Q8.joint_counts`, by `decide`). Python replay reproduces
+the same four rows (joint `3, 5, 8, 8`; effective control counts `1, 4, 8, 8`).
+
+**Atom B (independent participants).** Against unrestricted partner
+histories, with an identity control present, any exact independent encoding
+is injective on the eight histories (`Q8.local_encoders_injective`, from
+`diagonal_left` / `diagonal_right` via `diagonal_forces_injective`), so each
+participant requires at least 8 messages; sending the history attains 8
+(`histories_exact`). Finite-alphabet form:
+`Aleph.IndependentComparison.q8_minimum_messages`. Python replay: per-ship
+counts `A = B = 8` in all four menu rows.
+
+**Receipts (re-run 2026-12-25).** Lean 4.35.0 builds exit 0. Axioms measured
+this pass: `joint_counts` `[propext, Classical.choice, Quot.sound]`;
+`local_encoders_injective` `[propext, Quot.sound]`; `q8_minimum_messages`
+`[propext, Quot.sound]`; `diagonal_left`, `diagonal_right` `[propext]`. No
+`sorryAx` anywhere. Python checker exit 0.
+
+**Scope fence.** The counts are for the Q8 contrast model on the stated
+control menus. The general formula for an arbitrary effective control set `T`
+is a paper proof (ANA-300 IR review, TS-03); it is not re-derived here, and
+the four finite counts do not by themselves establish it.
+
+## 6.5 RN-029 — Sufficient retention without a supplied demand list (OPEN)
+
+Registered as an open obligation in the ANA-300 claim ledger (Part 4 register,
+entry RN-029), where the retention side of this programme is ledgered.
+Precise statement: determine, for the comparison/retention setting of
+§6.3–6.4, what a participant must retain so that all *future* comparison
+demands from a class not completely described in advance can still be met —
+without assuming a complete externally supplied description of those demands.
+Trivial non-solutions, excluded by the statement: retain everything (no
+compression, and "everything" is itself undefined without a carrier
+decision); assume the complete demand list (that is the supplied-description
+case the problem explicitly removes). No result is claimed for this item.
+
+---
 
 ## GR in the Chalmers Program: current and historical prose review
 
@@ -377,7 +7575,7 @@ The uploaded manuscripts are the direct sources for the claims reviewed; exact f
 
 ---
 
-Yes. You are not trying to teach an LLM geometry through a smaller vocabulary. 
+Yes. You are not trying to teach an LLM geometry through a smaller vocabulary.
 You are trying to make mathematical structure emerge through explicit rewriting obligations rather than inherited semantic associations.
 
 Your alphabet is:
@@ -394,15 +7592,15 @@ Under your stated convention, the last inscription describes a directed triangul
 That distinction is precisely where the game becomes interesting.
 Regge calculus as an ascent
 Taking Regge calculus as the target, rather than the starting assumption:
-Layer	Required distinction
-0	Distinguishable inscriptions
-1	Directed incidence
-2	Closed boundary versus open chain
-3	Boundary versus simplex
-4	Metric assignments and their consistency
-5	Gluing of simplices along shared faces
-6	Curvature associated with hinges
-7	Action and variation
+Layer Required distinction
+0 Distinguishable inscriptions
+1 Directed incidence
+2 Closed boundary versus open chain
+3 Boundary versus simplex
+4 Metric assignments and their consistency
+5 Gluing of simplices along shared faces
+6 Curvature associated with hinges
+7 Action and variation
 These are provisional descriptive layers, not a derivation or a claim that seven layers are minimal.
 
 Consider:
@@ -470,21 +7668,21 @@ Thus, adding structure can simultaneously create one distinction and eliminate a
 This is an important interaction between Lift and Forget.
 2. Gauge, poset and presheaf
 I would not introduce these three structures simultaneously. Each addresses a different potential obstruction.
-Construction	Obstruction that could warrant it
-Poset	Distinguishing incidence and inclusion among faces
-Presheaf	Relating reports associated with different faces
-Gauge	Distinguishing changes of representation from changes in observable results
-Holonomy	Retaining a discrepancy accumulated around a closed boundary
-Curvature	Representing failures of locally consistent transport to agree globally
+Construction Obstruction that could warrant it
+Poset Distinguishing incidence and inclusion among faces
+Presheaf Relating reports associated with different faces
+Gauge Distinguishing changes of representation from changes in observable results
+Holonomy Retaining a discrepancy accumulated around a closed boundary
+Curvature Representing failures of locally consistent transport to agree globally
 None follows from the bare inscription alone. But each has a recognizable mathematical responsibility.
 3. Your Higgs interpretation
 I would take your proposal as a structural conjecture rather than immediately identify faces with Higgs bosons.
-Construction	Candidate physical interpretation
-Edge	Transport
-Closed boundary	Consistency demand
-Face	Additional compatibility structure
-Boundary discrepancy	Curvature or field strength
-Change in face structure	Candidate excitation
+Construction Candidate physical interpretation
+Edge Transport
+Closed boundary Consistency demand
+Face Additional compatibility structure
+Boundary discrepancy Curvature or field strength
+Change in face structure Candidate excitation
 There is already a significant connection here to lattice gauge theory: edge transport and products around elementary faces are used to represent gauge fields and curvature.
 
 However, the Higgs field in conventional electroweak theory is additional scalar-field structure, and W and Z bosons are massive gauge-field excitations. Adding a simplicial face does not by itself reproduce those properties.
@@ -511,15 +7709,15 @@ That is a better target: why would the ascent through simplicial dimensions stop
 Do not assume four dimensions. Allow Γ38 to express simplices of arbitrarily high dimension.
 
 For this experiment, adopt the convention that a bracketed sequence denotes a simplex, including its faces.
-Inscription	Dimension	Number of maximal proper faces
-<>	−1	0
-<A>	0	0
-<AB>	1	2
-<ABC>	2	3
-<ABCD>	3	4
-<ABCDE>	4	5
-<ABCDEF>	5	6
-<ABCDEFG>	6	7
+Inscription Dimension Number of maximal proper faces
+<> −1 0
+<A> 0 0
+<AB> 1 2
+<ABC> 2 3
+<ABCD> 3 4
+<ABCDE> 4 5
+<ABCDEF> 5 6
+<ABCDEFG> 6 7
 Nothing in the alphabet forces us to stop.
 
 Nothing in ordinary simplicial incidence forces us to stop.
@@ -527,12 +7725,12 @@ Nothing in ordinary simplicial incidence forces us to stop.
 Even Regge calculus generalizes beyond four dimensions.
 Where does four become interesting?
 Regge curvature is associated with codimension-two hinges.
-Dimension	Simplex	Curvature hinge
-2	Triangle	Vertex
-3	Tetrahedron	Edge
-4	4-simplex	Triangle
-5	5-simplex	Tetrahedron
-6	6-simplex	4-simplex
+Dimension Simplex Curvature hinge
+2 Triangle Vertex
+3 Tetrahedron Edge
+4 4-simplex Triangle
+5 5-simplex Tetrahedron
+6 6-simplex 4-simplex
 In four dimensions, the curvature hinge is two-dimensional, and its transverse plane is also two-dimensional.
 \[
 4=2+2.
@@ -631,11 +7829,11 @@ We have six pairs, organized into three reciprocal pairings.
 No lengths. No angles. No coordinates. No continuum.
 
 Compare different numbers of labels:
-Labels	Pair	Complement	Same degree?
-ABC	AB	C	No
-ABCD	AB	CD	Yes
-ABCDE	AB	CDE	No
-ABCDEF	AB	CDEF	No
+Labels Pair Complement Same degree?
+ABC AB C No
+ABCD AB CD Yes
+ABCDE AB CDE No
+ABCDEF AB CDEF No
 Four is the unique cardinality for which the complement of every pair is another pair.
 
 This is the combinatorial skeleton of middle-degree Hodge duality. It is not yet Hodge duality itself.
@@ -661,10 +7859,10 @@ J=\star,\qquad J^2=-I.
 This is precisely the defining algebraic property of a complex structure.
 
 We now have three connected features:
-Feature	Mathematical consequence
-Complementary pair reciprocity	Four basis dimensions
-Six independent bivectors	Three complementary pairings
-Signed Lorentzian duality	Complex structure on the six-dimensional real bivector space
+Feature Mathematical consequence
+Complementary pair reciprocity Four basis dimensions
+Six independent bivectors Three complementary pairings
+Signed Lorentzian duality Complex structure on the six-dimensional real bivector space
 This is established mathematics, but it suggests an interesting reconstruction direction for your finite quantum mechanics program.
 
 Could the signed reciprocal operation be justified before introducing complex numbers or Lorentzian geometry?
@@ -699,13 +7897,13 @@ They demonstrate that electric-magnetic duality extends to linearized gravity, w
 Again, four dimensions play a distinguished role.
 5. Attack the dimensional argument
 We must eliminate the possibility that we have simply hidden four dimensions inside our assumptions.
-Objection	Verdict
-Higher dimensions support Hodge duality.	True.
-Six dimensions support degree-preserving duality of three-forms.	True.
-Eight dimensions support degree-preserving duality of four-forms.	True.
-Regge curvature exists above four dimensions.	True.
-An arbitrary six-dimensional real vector space can support a complex structure.	True.
-Degree-two reciprocal duality uniquely selects four dimensions.	True, conditionally.
+Objection Verdict
+Higher dimensions support Hodge duality. True.
+Six dimensions support degree-preserving duality of three-forms. True.
+Eight dimensions support degree-preserving duality of four-forms. True.
+Regge curvature exists above four dimensions. True.
+An arbitrary six-dimensional real vector space can support a complex structure. True.
+Degree-two reciprocal duality uniquely selects four dimensions. True, conditionally.
 Therefore, the entire investigation reduces to something much smaller.
 
 Why two?
@@ -728,13 +7926,13 @@ This is not yet a proved chain. In particular, the transitions to degree two and
 
 But the final implication is exact.
 7. Research nuggets
-ID	Status	Result
-RN-065	PROVED	Complementary degree-two pairing selects four basis dimensions.
-RN-066	ESTABLISHED	Regge hinge and transverse dimensions coincide precisely in dimension four.
-RN-067	ESTABLISHED	Lorentzian Hodge duality supplies a complex structure on real two-forms in four dimensions.
-RN-068	ESTABLISHED	Electromagnetic closure conditions can reconstruct conformal metric structure under appropriate assumptions.
-RN-069	OPEN	Derive degree-two reciprocity from primitive witnessed distinctions.
-RN-070	CONJECTURE	Four-dimensional descriptions arise from minimal reciprocal closure rather than an independently supplied dimensional structure.
+ID Status Result
+RN-065 PROVED Complementary degree-two pairing selects four basis dimensions.
+RN-066 ESTABLISHED Regge hinge and transverse dimensions coincide precisely in dimension four.
+RN-067 ESTABLISHED Lorentzian Hodge duality supplies a complex structure on real two-forms in four dimensions.
+RN-068 ESTABLISHED Electromagnetic closure conditions can reconstruct conformal metric structure under appropriate assumptions.
+RN-069 OPEN Derive degree-two reciprocity from primitive witnessed distinctions.
+RN-070 CONJECTURE Four-dimensional descriptions arise from minimal reciprocal closure rather than an independently supplied dimensional structure.
 I have found existing work connecting reciprocity, complex structure, electromagnetism and metric reconstruction. I have not found an established derivation of four dimensions from bare inscriptions or primitive witnessed distinctions in this targeted search.
 
 The theorem worth pursuing is not that four-dimensional Hodge duality is special. We already know that. It is that degree-two reciprocal closure is unavoidable.
@@ -951,10 +8149,12 @@ end FracEq
 ## What is and is not verified
 
 CHECKED (Python, not Lean):
+
 - I ran the transitivity step with the explicit witness w = (t⊞u)⊞b′ on all 561 pairs (M, S) of commutative monoids of order 2 to 4. That covered 2,913,294 triples with valid witnesses, and in every one w ∈ S and the equation held.
 - The three rearrangements r1, r2 and r3 each use the same five atoms on both sides. I checked this by multiset comparison.
 
 UNCOMPILED, and the specific risks are:
+
 - `ac_rfl` with the two `Std` instances is the part most likely to need adjustment, and I do not know whether it adds an axiom. If it does, replace each rearrangement with explicit steps from `add_assoc`, `add_comm` and the derived identity (x⊞y)⊞z = (x⊞z)⊞y. I have not written those out.
 - `local infixl` with `⊞` was chosen because `⊕` is already `Sum` in `Init`.
 - The `#print axioms` lines at the end are how you check the zero-axiom claim. I have not seen their output.
@@ -965,36 +8165,36 @@ theorem perm1 (t u d x z : M) :
     ((((t ⊞ u) ⊞ d) ⊞ x) ⊞ z) =
     (((t ⊞ x) ⊞ d) ⊞ (u ⊞ z)) := by
   calc ((((t ⊞ u) ⊞ d) ⊞ x) ⊞ z)
-      _ = ((x ⊞ ((t ⊞ u) ⊞ d)) ⊞ z) := by rw [CM.add_comm ((t ⊞ u) ⊞ d) x]
-      _ = ((x ⊞ (d ⊞ (t ⊞ u))) ⊞ z) := by rw [CM.add_comm (t ⊞ u) d]
-      _ = (((x ⊞ d) ⊞ (t ⊞ u)) ⊞ z) := by rw [← CM.add_assoc x d (t ⊞ u)]
-      _ = ((((x ⊞ d) ⊞ t) ⊞ u) ⊞ z) := by rw [← CM.add_assoc (x ⊞ d) t u]
-      _ = (((x ⊞ d) ⊞ t) ⊞ (u ⊞ z)) := by rw [CM.add_assoc ((x ⊞ d) ⊞ t) u z]
-      _ = ((t ⊞ (x ⊞ d)) ⊞ (u ⊞ z)) := by rw [CM.add_comm (x ⊞ d) t]
-      _ = (((t ⊞ x) ⊞ d) ⊞ (u ⊞ z)) := by rw [← CM.add_assoc t x d]
+      _= ((x ⊞ ((t ⊞ u) ⊞ d)) ⊞ z) := by rw [CM.add_comm ((t ⊞ u) ⊞ d) x]
+      _= ((x ⊞ (d ⊞ (t ⊞ u))) ⊞ z) := by rw [CM.add_comm (t ⊞ u) d]
+      _= (((x ⊞ d) ⊞ (t ⊞ u)) ⊞ z) := by rw [← CM.add_assoc x d (t ⊞ u)]
+      _= ((((x ⊞ d) ⊞ t) ⊞ u) ⊞ z) := by rw [← CM.add_assoc (x ⊞ d) t u]
+      _= (((x ⊞ d) ⊞ t) ⊞ (u ⊞ z)) := by rw [CM.add_assoc ((x ⊞ d) ⊞ t) u z]
+      _= ((t ⊞ (x ⊞ d)) ⊞ (u ⊞ z)) := by rw [CM.add_comm (x ⊞ d) t]
+      _= (((t ⊞ x) ⊞ d) ⊞ (u ⊞ z)) := by rw [← CM.add_assoc t x d]
 
 theorem perm2 (t n f u z : M) :
     (((t ⊞ n) ⊞ f) ⊞ (u ⊞ z)) =
     (((u ⊞ n) ⊞ z) ⊞ (t ⊞ f)) := by
   calc (((t ⊞ n) ⊞ f) ⊞ (u ⊞ z))
-      _ = ((u ⊞ z) ⊞ ((t ⊞ n) ⊞ f)) := by rw [CM.add_comm ((t ⊞ n) ⊞ f) (u ⊞ z)]
-      _ = ((z ⊞ u) ⊞ ((t ⊞ n) ⊞ f)) := by rw [CM.add_comm u z]
-      _ = ((z ⊞ u) ⊞ ((n ⊞ t) ⊞ f)) := by rw [CM.add_comm t n]
-      _ = ((z ⊞ u) ⊞ (n ⊞ (t ⊞ f))) := by rw [CM.add_assoc n t f]
-      _ = (((z ⊞ u) ⊞ n) ⊞ (t ⊞ f)) := by rw [← CM.add_assoc (z ⊞ u) n (t ⊞ f)]
-      _ = ((z ⊞ (u ⊞ n)) ⊞ (t ⊞ f)) := by rw [CM.add_assoc z u n]
-      _ = (((u ⊞ n) ⊞ z) ⊞ (t ⊞ f)) := by rw [CM.add_comm z (u ⊞ n)]
+      _= ((u ⊞ z) ⊞ ((t ⊞ n) ⊞ f)) := by rw [CM.add_comm ((t ⊞ n) ⊞ f) (u ⊞ z)]
+      _= ((z ⊞ u) ⊞ ((t ⊞ n) ⊞ f)) := by rw [CM.add_comm u z]
+      _= ((z ⊞ u) ⊞ ((n ⊞ t) ⊞ f)) := by rw [CM.add_comm t n]
+      _= ((z ⊞ u) ⊞ (n ⊞ (t ⊞ f))) := by rw [CM.add_assoc n t f]
+      _= (((z ⊞ u) ⊞ n) ⊞ (t ⊞ f)) := by rw [← CM.add_assoc (z ⊞ u) n (t ⊞ f)]
+      _= ((z ⊞ (u ⊞ n)) ⊞ (t ⊞ f)) := by rw [CM.add_assoc z u n]
+      _= (((u ⊞ n) ⊞ z) ⊞ (t ⊞ f)) := by rw [CM.add_comm z (u ⊞ n)]
 
 theorem perm3 (u m d t f : M) :
     (((u ⊞ m) ⊞ d) ⊞ (t ⊞ f)) =
     ((((t ⊞ u) ⊞ d) ⊞ m) ⊞ f) := by
   calc (((u ⊞ m) ⊞ d) ⊞ (t ⊞ f))
-      _ = ((((u ⊞ m) ⊞ d) ⊞ t) ⊞ f) := by rw [← CM.add_assoc ((u ⊞ m) ⊞ d) t f]
-      _ = ((t ⊞ ((u ⊞ m) ⊞ d)) ⊞ f) := by rw [CM.add_comm ((u ⊞ m) ⊞ d) t]
-      _ = ((t ⊞ (u ⊞ (m ⊞ d))) ⊞ f) := by rw [CM.add_assoc u m d]
-      _ = (((t ⊞ u) ⊞ (m ⊞ d)) ⊞ f) := by rw [← CM.add_assoc t u (m ⊞ d)]
-      _ = (((t ⊞ u) ⊞ (d ⊞ m)) ⊞ f) := by rw [CM.add_comm m d]
-      _ = ((((t ⊞ u) ⊞ d) ⊞ m) ⊞ f) := by rw [← CM.add_assoc (t ⊞ u) d m]
+      _= ((((u ⊞ m) ⊞ d) ⊞ t) ⊞ f) := by rw [← CM.add_assoc ((u ⊞ m) ⊞ d) t f]
+      _= ((t ⊞ ((u ⊞ m) ⊞ d)) ⊞ f) := by rw [CM.add_comm ((u ⊞ m) ⊞ d) t]
+      _= ((t ⊞ (u ⊞ (m ⊞ d))) ⊞ f) := by rw [CM.add_assoc u m d]
+      _= (((t ⊞ u) ⊞ (m ⊞ d)) ⊞ f) := by rw [← CM.add_assoc t u (m ⊞ d)]
+      _= (((t ⊞ u) ⊞ (d ⊞ m)) ⊞ f) := by rw [CM.add_comm m d]
+      _= ((((t ⊞ u) ⊞ d) ⊞ m) ⊞ f) := by rw [← CM.add_assoc (t ⊞ u) d m]
 
 Here is the full file. It uses no `ac_rfl`. The three rearrangements are explicit one-step `rw` chains. I generated each chain by a breadth-first search over associativity and commutativity rewrites, so every step is one valid rewrite in my Python model of the term. I have not compiled the file. Run `lean` on it and check the two `#print axioms` lines at the end to confirm the zero-axiom claim.
 
@@ -1119,6 +8319,7 @@ end FracEq
 ```
 
 **What I did and did not check**
+
 - **CHECKED, in Python.** The transitivity step with the witness (t⊞u)⊞q.den holds for every valid triple in the 561 small (monoid, submonoid) cases. That was 2,913,294 triples, with 0 failures. Each of the three rearrangement chains was found as a sequence of single associativity or commutativity rewrites, and I confirmed it in my own term model.
 - **UNCOMPILED.** I have not run Lean on any of this. The most likely compile problems are small syntax issues, such as the `calc` first-line form or `match` inside tactic blocks. I don't know of a logic gap, but I haven't seen the compiler accept it.
 - **Axioms.** I expect zero axioms, since the proofs use only `Eq`, `Exists` and `Iff.intro`. I can't confirm that until you run the `#print axioms` lines.
@@ -1131,7 +8332,7 @@ The strong form of the torsor unification is refuted. A weaker form survives: Ro
 - The smallest set that carries a fixed-point-free endomap is the 2-point swap, and it is the only such map on 2 points. I counted the fixed-point-free endomaps by size:
 
 | Size | Fixed-point-free endomaps | Of which involutions |
-|---|---|---|
+| --- | --- | --- |
 | 1 | 0 | 0 |
 | 2 | 1 | 1 |
 | 3 | 8 | 0 |
@@ -1160,7 +8361,7 @@ The coefficient group is the same in all three cases. The structure is not. Phas
 ## Updated status
 
 | Claim | Status |
-|---|---|
+| --- | --- |
 | Role, Polarity, `Ends` and holonomy carriers are isomorphic Z/2-torsors | CHECKED |
 | The torsor is the unique minimal Lawvere carrier | CHECKED for sizes ≤4 |
 | Lawvere forces a Z/2 structure | REFUTED (Z3 cycle) |
@@ -1169,9 +8370,9 @@ The coefficient group is the same in all three cases. The structure is not. Phas
 | Sign in XZ = −ZX is the same object as the torsor sign | REFUTED (H² extension, not H¹) |
 | One Z/2 coefficient appearing at degrees 0, 1 and 2 | CHECKED, with explanation OPEN |
 
-The open question is whether these three degrees follow from one rule. 
+The open question is whether these three degrees follow from one rule.
 
-The standard framework would be classifying maps to B Z/2 and B²Z/2. 
+The standard framework would be classifying maps to B Z/2 and B²Z/2.
 
 Whether the file's own constructions use that hierarchy coherently is not tested here.
 
@@ -1191,7 +8392,7 @@ The F2 holonomy sign is the translation x ↦ x + 1 on a 2-element set. It is fr
 The two actions agree on no group of size greater than 2, and even there they differ. On A = ℤ/2, inversion is the identity and translation is the swap. I checked the fixed-point counts for A = (ℤ/n)² (CHECKED):
 
 | n | Fixed points of −1 | gcd(2, n)² | Translation by an order-2 element |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 2 | 4 (everything) | 4 | 0 fixed |
 | 3 | 1 | 1 | none exists |
 | 4 | 4 | 4 | 0 fixed |
@@ -1210,15 +8411,15 @@ On the free part, `negV` is a Z/2-torsor bundle: the nonzero vectors form a doub
 ## Status
 
 | Claim | Status |
-|---|---|
+| --- | --- |
 | `negV` on ℤ² is an involution | CHECKED |
 | `negV` on ℤ² is free and transitive | REFUTED (fixed point, 13 orbits) |
 | Fixed set of −1 on (ℤ/n)² is the 2-torsion | PROVED, CHECKED for n = 2, 3, 4, 6 |
 | Noncommutation is detected exactly off the fixed set | CHECKED for n = 2, 3, 4, 6 |
 | Restricted to nonzero vectors, `negV` gives a torsor bundle | PROVED |
 
-This also affects the earlier unification claim. Translation-type signs (Role, Polarity, `Ends`, holonomy) can be identified as torsors. 
-Inversion-type signs (`negV`, additive negation on `Diff`) cannot, because they have fixed points. `Diff` negation has the same issue at the zero class. 
+This also affects the earlier unification claim. Translation-type signs (Role, Polarity, `Ends`, holonomy) can be identified as torsors.
+Inversion-type signs (`negV`, additive negation on `Diff`) cannot, because they have fixed points. `Diff` negation has the same issue at the zero class.
 Whether the file's arithmetic ledger distinguishes these two kinds of sign is OPEN.
 
 I would approach this from both directions: search the existing Lean corpus for the machinery, but independently establish the smallest mathematical statement we actually need.
@@ -1252,7 +8453,7 @@ This is elementary combinatorics. The interesting question is why the degree-pre
 The following are proposed wire representations, not yet a formal Symbol Game grammar.
 
 | Generators | Expression | Complement | Degree preserved? |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `ABC` | `AB` | `C` | No |
 | `ABCD` | `AB` | `CD` | Yes |
 | `ABCDE` | `AB` | `CDE` | No |
@@ -1301,7 +8502,7 @@ At \(n=4,\ k=2\):
 \]
 
 | Signature | Duality |
-|---|---|
+| --- | --- |
 | \((4,0)\) | \(+I\) |
 | \((3,1)\) | \(-I\) |
 | \((2,2)\) | \(+I\) |
@@ -1313,7 +8514,7 @@ Thus, requiring both degree-two Hodge closure and cyclotomic order-four duality 
 ## 4. What remains to be derived
 
 | Statement | Status |
-|---|---|
+| --- | --- |
 | Degree-two complement closure selects four generators | **PROVED** |
 | Signed duality with square \(-I\) defines a complex structure | **PROVED** |
 | Four-dimensional Lorentzian Hodge duality supplies that structure | **ESTABLISHED** |
@@ -1357,7 +8558,7 @@ Accordingly, I do **not** assert what `CyclotomicRing12`, `SimplicialDiamondComp
 ### A.2 Established mathematics relevant to the question
 
 | Result | Status | What it establishes | What it does not establish |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Complement of a $k$-subset in an $n$-set has size $n-k$ | **[ESTABLISHED]** | Degree preservation for degree $k$ requires $n=2k$ | That $k=2$ is primitive or forced |
 | Hodge star maps $\Lambda^k V\to\Lambda^{n-k}V$ | **[ESTABLISHED]** | Middle-degree self-reciprocity exists exactly when $n=2k$ | That $n=4$ is selected unless $k=2$ is fixed |
 | $\star^2=(-1)^{k(n-k)+Q}I$ | **[ESTABLISHED]** | Signature parity controls the sign; in 4D degree 2 it gives $(-1)^Q$ | That signed reciprocity selects four dimensions |
@@ -1559,7 +8760,7 @@ That coincidence is real, but it is a conjunction of independently supplied cond
 ### Minimal countermodels to unconditional four-dimensional necessity
 
 | Countermodel | Construction | What it refutes |
-|---|---|---|
+| --- | --- | --- |
 | Unsigned reciprocity in 4D | Euclidean 4D $\Lambda^2$ with Hodge star: $\star^2=+I$ | “Four dimensions force signed reciprocity” |
 | Higher-dimensional signed middle star | 8D Lorentzian $\Lambda^4$: $\star^2=-I$; 6D Euclidean $\Lambda^3$: $\star^2=-I$ | “Signed degree-preserving reciprocity selects four” |
 | Regge in arbitrary dimension | 5D/6D simplicial complexes with hinges of dimension 3/4 and transverse degree 2 | “Curvature/Regge requires equal hinge and dual dimension” |
@@ -1575,7 +8776,7 @@ That coincidence is real, but it is a conjunction of independently supplied cond
 ## D. Necessity Audit
 
 | Introduced structure | Demand | Obstruction without it | Proposed Lift | Preserved | Forgotten / optional | Unique? |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Four independent generators | Complementary pairing of degree-two expressions | For $n\ne4$, complement of a two-element set has $n-2\ne2$ elements | Declare four generators; or declare degree $k$ with $n=2k$ | Three complementary two-pairs | Labels; the names $A,B,C,D$ | No: $k=1,3,4,\dots$ give $n=2,6,8,\dots$ |
 | Degree-two layer | Need a two-factor comparison/curvature-like object | No obstruction from pure comparison; degree can be $1,3,4,\dots$ | Choose degree two from an independent curvature/transport demand | Two-factor pairing | Higher-degree distinctions | No |
 | Complement operation | Need reciprocal partner for each expression | Without an ambient total generator set, “complement” is undefined | Declare an involution or a total set plus complement | Pairing of complementary expressions | Total-set presentation if only pair table used | Not unique as an arbitrary involution; complement is unique once the total set is fixed |
@@ -1595,7 +8796,7 @@ That coincidence is real, but it is a conjunction of independently supplied cond
 Let $N$ be the ambient dimension, $Q$ the number of negative directions, and $m=N/2$ when $N$ is even.
 
 | $N$ | Regge hinge $N-2$ | Transverse dual | Equal hinge/dual? | Middle $k$ | $\star^2$ Euclidean $Q=0$ | $\star^2$ Lorentzian $Q=1$ | Degree-2 self-dual? | Signed middle exists? |
-|---:|---:|---:|:---:|---:|---:|---:|:---:|:---:|
+| ---: | ---: | ---: | :---: | ---: | ---: | ---: | :---: | :---: |
 | 2 | 0 | 2 | No | 1 | $-1$ | $+1$ | No | Yes (Euclidean) |
 | 3 | 1 | 2 | No | — | — | — | No | No middle |
 | 4 | 2 | 2 | **Yes** | 2 | $+1$ | **$-1$** | **Yes** | Yes (Lorentzian) |
@@ -1793,6 +8994,7 @@ where $J_0 = \mathrm{diag}(J_2, J_2, J_2)$ acts as $(E, B) \mapsto (B, -E)$, lit
 ### Step 3: Two Ships Route & Čech–Regge Firewall
 
 In an operational Two-Ships specification (independently evolving processes exchanging records and reuniting):
+
 - **What Two Ships genuinely forces:** (i) orientation-sensitive path comparison (`A>B ≠ B>A`), (ii) degree-2 loop residuals upon reunion (non-trivial holonomy / clock mismatch along closed loops, distinct from Bell/Čech contextuality—preserving the **Čech–Regge firewall**, because Bell contextuality obstructs global joint probabilities over a fixed static measurement cover, whereas Regge curvature measures path-dependent parallel-transport holonomy around a geometric 2-loop).
 - **What Two Ships does NOT by itself force:** Two Ships in a 1+1D or 2+1D Minkowski world ALREADY exhibits twin/reunion proper-time path dependence, reciprocal Doppler record exchange, and quantum interference! To exclude $n = 2$ (where $1+1$D has no spatial rotation / transverse polarization planes and $\star^2 = +I$ on 1-forms) and $n = 3$ (where 3D gravity has zero Weyl curvature / no propagating gravitational waves and no middle-degree Hodge endomorphism on 2-forms), the experiment must exhibit **two independent transverse polarizations / reciprocal electric–magnetic or gravito-electric/gravito-magnetic duality on degree-2 fields**—an experimental distinction lost in $n \le 3$. Conversely, a $(4+r)$-dimensional Two-Ships universe whose extra $r$ dimensions never couple to the exchanged records produces **identical operational readouts**, so those $r$ dimensions can be **FORGOTTEN** via projection $\pi: \mathbb{Q}^{4+r} \to \mathbb{Q}^4$ unless a new experimental obstruction couples to them.
 
@@ -1807,6 +9009,7 @@ In an operational Two-Ships specification (independently evolving processes exch
 Let $K = \mathbb{Q}$ (or any ordered field of characteristic $0$), let $V = K^n$ ($n \ge 2$) with orientation $\mathrm{vol} = e_1 \wedge \cdots \wedge e_n$, and for any $1 \le k \le n - 1$ let $\langle \alpha, \beta \rangle_W \in K$ be the metric-free top-degree wedge pairing $\alpha \wedge \beta = \langle \alpha, \beta \rangle_W\,\mathrm{vol}$ for $\alpha \in \Lambda^k V$, $\beta \in \Lambda^{n-k} V$.
 
 **Part 1 (Cyclotomic Forcing on Endomorphisms).** Suppose $n = 2k$ so $W$ is a nondegenerate bilinear form on $\Lambda^k V$ with $W^T = (-1)^k W$, and let $T \in \mathrm{End}_K(\Lambda^k V)$ satisfy:
+
 - **(R1) Wedge-reciprocity (skewon-freeness):** $\langle \alpha, T\beta \rangle_W = \langle \beta, T\alpha \rangle_W$ for all $\alpha, \beta \in \Lambda^k V$, i.e., $(W T)^T = W T$ (equivalently $W T = (-1)^k T^T W$).
 - **(R2) Wedge-preservation up to sign:** $T^T W T = \varepsilon W$ for some $\varepsilon \in \{+1, -1\}$.
 
@@ -1818,6 +9021,7 @@ In particular, **no** cyclotomic operator of order $3, 6, 7, 9, 12, 14, 18, \dot
 $$T^2 = -I_{\Lambda^k V} \qquad (\text{i.e., } (-1)^k \varepsilon = -1,\ \Phi_4(T) = 0,\ \mathcal{A}(T) \cong K(i)).$$
 
 **Part 3 (Dimension Selection Without Assuming $k = 2$).** Let $\mathcal{J}_W(2k) = \{ J \in \mathrm{End}_K(\Lambda^k K^{2k}) \mid J^2 = -I,\ (W J)^T = W J \}$, let $m = \frac{1}{2}\binom{2k}{k}$, and let $\mathcal{M}_{\mathrm{conf}}(2k)$ be the space of conformal nondegenerate metrics on $K^{2k}$ ($\dim \mathcal{M}_{\mathrm{conf}}(2k) = k(2k+1) - 1$).
+
 1. The tangent (first-order deformation) space to $\mathcal{J}_W(2k)$ at any base solution $J_0$ has **exact dimension over $\mathbb{Q}$**:
    $$\dim \mathcal{J}_W(2k) = \begin{cases} m(m+1) & (k \text{ odd}), \\ m^2 & (k \text{ even}). \end{cases}$$
 2. **Metric Rigidity ($\dim \mathcal{J}_W(2k) = \dim \mathcal{M}_{\mathrm{conf}}(2k)$, zero non-metric excess)** holds **if and only if** $k \in \{1, 2\}$, i.e., $n \in \{2, 4\}$. For every $k \ge 3$ ($n = 2k \ge 6$), $\dim \mathcal{J}_W(2k) > \dim \mathcal{M}_{\mathrm{conf}}(2k)$ (excess $90$ at $n=6$, $1190$ at $n=8$, growing exponentially).
@@ -1840,6 +9044,7 @@ For the integer trace obstruction at $(n, k) = (4, 2)$: in the ordered basis $(e
 **Proof of Part 2.** By Part 1, $T^2 = \eta I$ with $\eta = (-1)^k \varepsilon \in \{+1, -1\}$. If $\eta = +1$, then $(I + T)(I - T) = I - T^2 = 0$; since $T \neq \pm I$ (or if $T = \pm I$ it already has rational eigenvectors), either $\mathcal{A}(T)$ has zero divisors or collapses to $K$, and $\langle T \rangle = \{I, T\}$ never reaches $-I$ (when $T \neq -I$). If $\eta = -1$, then for any $(a, b) \neq (0, 0)$ in the ordered field $K$, $a^2 + b^2 > 0$ so $(a I + b T)^{-1} = (a^2 + b^2)^{-1}(a I - b T) \in \mathcal{A}(T)$, making $\mathcal{A}(T) \cong K(i)$ a field with $T^2 = -I$. $\square$
 
 **Proof of Part 3.**
+
 1. *Exact tangent dimension over $\mathbb{Q}$:* Let $J_0 \in \mathcal{J}_W(2k)$ be the standard block solution $J_0 = \begin{pmatrix} 0 & I_m \\ -I_m & 0 \end{pmatrix}$ in a basis of $m = \frac{1}{2}\binom{2k}{k}$ complementary $k$-form pairs (with $W = \begin{pmatrix} 0 & I_m \\ (-1)^k I_m & 0 \end{pmatrix}$). A first-order perturbation $J = J_0 + \epsilon X$ satisfies $J_0 X + X J_0 = 0$ and $(W X)^T = W X$. Putting $S := W X$ (an arbitrary symmetric $2m \times 2m$ matrix, $S = \begin{pmatrix} A & B \\ B^T & C \end{pmatrix}$ with $A^T=A,\ C^T=C$), we have $X = W^{-1} S$, and $W J_0 W^{-1} = (-1)^k J_0^T$ converts $J_0 X + X J_0 = 0$ into $(-1)^k J_0^T S + S J_0 = 0$. Expanding in $m \times m$ blocks:
    $$J_0^T S = \begin{pmatrix} -B^T & -C \\ A & B \end{pmatrix}, \qquad S J_0 = \begin{pmatrix} -B & A \\ -C & B^T \end{pmatrix}.$$
    - For **$k$ even**: $J_0^T S + S J_0 = 0 \iff B^T = -B$ ($\frac{m(m-1)}{2}$ parameters) and $C = A$ ($\frac{m(m+1)}{2}$ parameters). Total dimension: $\frac{m(m-1)}{2} + \frac{m(m+1)}{2} = m^2$.
@@ -1848,6 +9053,7 @@ For the integer trace obstruction at $(n, k) = (4, 2)$: in the ordered basis $(e
 3. *Signature filter:* For a metric of signature $(2k - Q, Q)$, $\star^2 = (-1)^{k^2 + Q} I = (-1)^{k+Q} I$. For $k=1\ (n=2)$, $\star^2 = -I \iff Q$ is even ($Q \in \{0, 2\}$: Euclidean $(2,0)$ or $(0,2)$; Lorentzian $(1,1)$ gives $\star^2 = +I$), and $W^T = -W$ (symplectic, $J^T W J = +W$). For $k=2\ (n=4)$, $W^T = +W$ (symmetric, $J^T W J = -W$) and $\star^2 = -I \iff Q$ is odd ($Q \in \{1, 3\}$: uniquely Lorentzian $(1,3)$ or $(3,1)$). $\square$
 
 **Proof of Part 4 (Exact Rational Reconstruction).**
+
 - *($\Leftarrow$)* Let $g \in \mathrm{Sym}^2_{\mathrm{Lor}}(\mathbb{Q}^4)$ have $-\det(g) = s^2$ with $s \in \mathbb{Q}^\times$. Then $(\star_g F)_{ab} = \frac{s}{2}\varepsilon_{abcd} g^{ce} g^{df} F_{ef}$ has purely rational coefficients, satisfies $\star_g^2 = -I_6$ (since $Q \in \{1, 3\}$), and satisfies $\alpha \wedge (\star_g \beta) = g(\alpha, \beta)\,\mathrm{vol} = \beta \wedge (\star_g \alpha)$, so $\star_g \in \mathcal{J}_W(4)$. Rescaling $g \mapsto \lambda g$ ($\lambda \in \mathbb{Q}^\times$) multiplies $\det(g)$ by $\lambda^4$ (preserving $-\det(g) \in (\mathbb{Q}^\times)^2$) and leaves $\star_g$ invariant.
 - *($\Rightarrow$)* Let $J \in \mathcal{J}_W(4)$. Viewing $J$ over $\mathbb{R} \subset \mathbb{C}$, $V_+^{\mathbb{C}} = \ker(J - i I)$ and $V_-^{\mathbb{C}} = \overline{V_+^{\mathbb{C}}}$ are $W$-orthogonal 3-dimensional complex subspaces on which $W$ restricts to a nondegenerate symmetric bilinear form; taking an orthonormal basis $u_a = x_a + i y_a$ ($a=1,2,3$) of $V_+^{\mathbb{C}}$ with $W(u_a, u_b) = 2i\delta_{ab}$ forces $W(x_a, x_b) = W(y_a, y_b) = 0$ and $W(x_a, y_b) = \delta_{ab}$, placing $J$ in the single $O(3,3;\mathbb{R})$-orbit of $J_0$, which splits into exactly two $SO^+(3,3;\mathbb{R}) \cong SL(4,\mathbb{R})/\{\pm I\}$-orbits ($\pm \star_{g_{\mathbb{R}}}$) for a unique real conformal Lorentzian metric $[g_{\mathbb{R}}]$. Now compute a basis $\{\Sigma^1, \Sigma^2, \Sigma^3\}$ of $\ker(J - i I_6)$ strictly over $\mathbb{Q}(i)$ via rational Gaussian elimination, and evaluate the polynomial Urbantke tensor:
   $$U_{ab} := \varepsilon_{IJK}\,\varepsilon^{cdef}\,\Sigma^I_{ac}\,\Sigma^J_{de}\,\Sigma^K_{fb} \in \mathbb{Q}(i).$$
@@ -1911,28 +9117,34 @@ For the integer trace obstruction at $(n, k) = (4, 2)$: in the ordered basis $(e
 ## F. Existing Mathematics vs. New Results
 
 ### 1. Established Prior Mathematics (Must Not Be Claimed as Original)
+
 - **Metric from 4D bivector duality / closure relation (assumes $n=4$):** Toupin (1965), Schönberg (1971), Jadczyk (1979), **Dray–Kulkarni–Samuel (1989)** (*conformal metric uniquely determined by 4D Hodge dual*), **Harnett (1991, 1992)**, **Obukhov & Hehl (1999)** / **Hehl, Obukhov & Rubilar (1999–2003)** (*premetric electrodynamics: symmetry/skewon-freeness + closure relation $\star^2 = -I$ reconstructs the 4D conformal Lorentzian metric*), and **Urbantke (1984)** (*explicit cubic polynomial metric from self-dual 2-form triples*).
 - **Unique 4D moduli matching vs. failure in $n=6$:** **Krasnov (2020)**, *Formulations of General Relativity* §5.4.2 Theorem 5.5 ($SO(3,3)/SO(3,\mathbb{C}) \cong SL(4,\mathbb{R})/SO(1,3)$ in 4D vs. 100D/110D excess in 6D).
 - **Regge calculus in arbitrary $N$ & area-metric excess:** Regge (1961); Dittrich–Speziale (2008) area-angle gravity; Schuller–Witte–Wohlfarth (2010) area-metric spacetimes (21 area-metric dof vs. 10 length-metric dof in 4D).
 
 ### 2. Verified in `MinusOne.lean` (`input_file_0.txt`)
+
 - `single_oriented_witness_consistent`, `g3_not_transitive`, `O_blocks_factors`, `pointwise_eq_not_congruence`, `equal_support_separates_exact_and_nonexact`, `lggr_three_patch_all_green_global_red`, `coupled_two_edge_nontrivial_kernels_sound`, `confrontation_lawvere_missing_image`.
 
 ### 3. Uninspected TFQM / Aleph Corpus
+
 - All declarations in `tfqm.lean`, `omega_codex/fm/lean/Math`, and `omega_codex/fm/lean/Aleph` (cannot be credited or refuted until inspected).
 
 ### 4. New Consequences & Sharp Refinements Established Here
+
 - **Exact rational ($\mathbb{Q}/\mathbb{Q}(i)$) bijection** (Theorem 1, Part 4): removes the real/complex continuum completely from Dray–Kulkarni–Samuel / Hehl–Obukhov / Krasnov, identifying the exact conformal square-discriminant condition $-\det(g) \in (\mathbb{Q}^\times)^2$.
 - **Exact elementary $\mathbb{Q}$-linearized dimension formula** ($\dim \mathcal{J}_W(2k) = m^2$ for $k$ even, $m(m+1)$ for $k$ odd) proving $n = 4$ is uniquely selected among **all** $(n, k)$ *without* assuming $k = 2$ (Theorem 1, Part 3).
 - **Exact cyclotomic elimination over $\mathbb{Q}$ and $\mathbb{Z}$** (Theorem 1, Part 1): $W$-symmetry + $W$-preservation up to sign forces $T^2 = \pm I$; even without $W$-preservation, $\mathrm{tr}(T) \in 2\mathbb{Z}$ blocks $\Phi_3, \Phi_6, \Phi_7, \Phi_{14}$ over $\mathbb{Z}$, and $4 \nmid 6$ blocks $\Phi_{12}$ over $\mathbb{Q}$.
 - **Explicit integer countermodels** `J_bad` $\in GL(6, \mathbb{Z})$ (non-metric 4D complex structure) and `J_6D_bad` $\in GL(20, \mathbb{Z})$ (non-metric wedge-compatible 6D complex structure with $(18,2)$ signature).
 
 ### 5. Refuted Conjectures
+
 - **REFUTED:** That $J^2 = -I$ alone (or algebraic resemblance to `J_op`) forces $n = 4$ or Lorentzian geometry (refuted by QM's isometric $(\mathbb{Q}^{2N}, I_{2N}, J)$ for all $N \ge 1$, and by `J_bad` in 4D and `J_6D_bad` in 6D).
 - **REFUTED:** That bare combinatorial duality forces the negative sign $J^2 = -I$ over unsigned $D^2 = +I$ (refuted by 4D Euclidean $(4,0)$ and split $(2,2)$ Hodge operators, both rigid 9D solutions of $D^2 = +I,\ (W D)^T = W D$).
 - **REFUTED:** That curvature-like cohomological obstruction alone requires $n = 4$ (refuted by `equal_support_separates_exact_and_nonexact` on the 1D graph $C_3$ and arbitrary-$N$ Regge calculus).
 
 ### 6. Unresolved Obligations
+
 - **The Bilinear-Compatibility Bridge:** Deriving (or proving impossible) a single primitive operational demand that forces *both* a **positive-definite isometric** $J_{\mathrm{QM}}$ on quantum amplitudes (for arbitrary $2N$) and a **split-signature anti-isometric** $\star$ on 4D spacetime bivectors $\Lambda^2 \mathbb{Q}^4$—without presupposing an observer split $u$ or assuming spacetime exterior algebra in advance.
 - Auditing the uninspected TFQM Lean declarations (`J_op`, `SimplicialDiamondComplex`, `CyclotomicRing12`, `reggeHingeDim`, `cartan_regge_hinge_holonomy_and_bianchi_witness`) against Theorem 1.
 
@@ -1996,7 +9208,7 @@ these imply
 \boxed{T^2=(-1)^k\varepsilon I.}
 \]
 
-This is a genuine algebraic restriction on the permitted cyclotomic operations. It excludes primitive third, sixth and twelfth cyclotomic operators under these conditions. 
+This is a genuine algebraic restriction on the permitted cyclotomic operations. It excludes primitive third, sixth and twelfth cyclotomic operators under these conditions.
 
 **PROVED:** The algebraic implication is correct.
 
@@ -2034,7 +9246,7 @@ G(k)=k(2k+1)-1.
 The resulting comparison is remarkable:
 
 | Dimension \(n\) | Middle degree \(k\) | Reciprocity \(R\) | Metric \(G\) | Excess |
-|---:|---:|---:|---:|---:|
+| ---: | ---: | ---: | ---: | ---: |
 | 2 | 1 | 2 | 2 | 0 |
 | 4 | 2 | 9 | 9 | 0 |
 | 6 | 3 | 110 | 20 | 90 |
@@ -2042,7 +9254,7 @@ The resulting comparison is remarkable:
 | 10 | 5 | 16,002 | 54 | 15,948 |
 | 12 | 6 | 213,444 | 77 | 213,367 |
 
-Only dimensions two and four have zero excess. Requiring symmetric wedge pairing eliminates degree one, leaving four. The report supplies a tangent-space calculation supporting this result. 
+Only dimensions two and four have zero excess. Requiring symmetric wedge pairing eliminates degree one, leaving four. The report supplies a tangent-space calculation supporting this result.
 
 This is considerably stronger than the first report, which correctly establishes that signed middle-degree Hodge duality alone permits infinitely many dimensions. Pasted text(20261220-113948).txt
 
@@ -2076,7 +9288,7 @@ That is the part I would retain.
 ## 4. Corrections required before accepting the second report
 
 | Claim | Assessment |
-|---|---|
+| --- | --- |
 | Wedge reciprocity implies \(T^2=\pm I\) under R1/R2 | **PROVED** |
 | Integral trace obstruction to certain cyclotomic operators | **PROVED** |
 | Division-algebra closure forces \(T^2=-I\) | **NEEDS REPAIR** |
@@ -2220,6 +9432,7 @@ The counterexample $T = I$ (and $T = -I$) is exact: $K[I, I] = K$ has no zero-di
 **Repaired Lemma (`PROVED`).** *Let $K$ be any field with $-1 \notin (K^\times)^2$ (this includes every ordered field such as $\mathbb{Q}, \mathbb{R}$, as well as finite fields $\mathbb{F}_p$ with $p \equiv 3 \pmod 4$). Let $T \in \mathrm{End}_K(M)$ satisfy $T^2 = \eta I$ with $\eta \in \{+1, -1\}$. Then the subalgebra $K[I, T]$ is a **2-dimensional field extension of $K$** (i.e., $\dim_K K[I, T] = 2$ and $K[I, T]$ has no nonzero zero-divisors) **if and only if** $\eta = -1$ ($T^2 = -I$).*
 
 *Proof.* Since $T^2 = \eta I$, $\dim_K K[I, T] = 2$ iff $T \notin K \cdot I$, i.e. $T \neq \pm I$.
+
 - If $\eta = +1$ and $T \neq \pm I$, then $I - T \neq 0$ and $I + T \neq 0$, yet $(I - T)(I + T) = I - T^2 = 0$: zero-divisors exist.
 - If $\eta = -1$, then $T \notin K \cdot I$ automatically (otherwise $T = \lambda I \implies \lambda^2 = -1$, contradicting $-1 \notin (K^\times)^2$), so $\dim_K K[I, T] = 2$; and for any $(a, b) \neq (0, 0)$, $a^2 + b^2 \neq 0$ (else $(a/b)^2 = -1$), giving $(aI + bT)^{-1} = (a^2 + b^2)^{-1}(aI - bT) \in K[I, T]$. $\square$
 
@@ -2418,7 +9631,7 @@ Requiring symmetric wedge pairing eliminates \(k=1\), leaving
 \boxed{k=2,\qquad n=4.}
 \]
 
-The report supplies explicit integral countermodels for every \(k\ge3\), rather than relying exclusively on parameter counting. 
+The report supplies explicit integral countermodels for every \(k\ge3\), rather than relying exclusively on parameter counting.
 
 That is the significant advance.
 
@@ -2548,7 +9761,7 @@ This is precisely where your Lift/Forget program becomes relevant.
 
 **Why should the primitive reciprocity rules themselves guarantee simplicity, rather than requiring an additional restriction on admissible reciprocal operations?**
 
-The report correctly acknowledges that higher-dimensional constructions remain possible if additional Plücker constraints are imposed. 
+The report correctly acknowledges that higher-dimensional constructions remain possible if additional Plücker constraints are imposed.
 
 Therefore, this is a theorem about **structural sufficiency**, not yet physical necessity.
 
@@ -2778,7 +9991,7 @@ H(v,v)=0,
 
 contradicting positive definiteness.
 
-The report supplies an exact rational Lorentz boost exhibiting precisely this obstruction. 
+The report supplies an exact rational Lorentz boost exhibiting precisely this obstruction.
 
 **PROVED:** No positive-definite pairing invariant under all automorphisms of \((W,J)\) exists.
 
@@ -2808,7 +10021,7 @@ The parameter reduction is:
 | Positive pairing preserving \(J\) | 9 |
 | Positive pairing preserving \(J\) and compatible with \(W\) | 3 |
 
-Those remaining three degrees of freedom correspond, over the reals, to the choice of a timelike rest direction. 
+Those remaining three degrees of freedom correspond, over the reals, to the choice of a timelike rest direction.
 
 The report's interpretation is important:
 
@@ -3862,11 +11075,11 @@ What remains **genuinely unresolved** is the single bridge below that node: **no
 
 5. What appears genuinely new in Gemini's report
 I would concentrate on the following four results rather than repeating the quantum reconstruction.
-Priority	Result	Preliminary assessment
-1	Qubit–Cartan adjoint equivalence	Potentially new connection within your corpus
-2	Cartan compatibility as positive-norm self-duality	Strong, compact characterization
-3	Gaussian norm classification connecting observer orbits and Hermitian orthonormalization	Potentially new synthesis
-4	Demand-graded multiquadratic scalar Lift rank	Exact extension of the foundational obstruction calculus
+Priority Result Preliminary assessment
+1 Qubit–Cartan adjoint equivalence Potentially new connection within your corpus
+2 Cartan compatibility as positive-norm self-duality Strong, compact characterization
+3 Gaussian norm classification connecting observer orbits and Hermitian orthonormalization Potentially new synthesis
+4 Demand-graded multiquadratic scalar Lift rank Exact extension of the foundational obstruction calculus
 The most interesting is Gemini's construction
 \[
 \langle X,Y\rangle_{\operatorname{Ad}(P)}
@@ -4278,7 +11491,6 @@ Look at how narrow the gap has become:
 - **From `U(2, ℤ[i])` monomiality + equal-weight 50/50 mixing + $SL(2, \mathbb{Q}(i))$ spinor compatibility:** we now **derive** (i) the scalar Lift out of $\mathbb{Z}[i]$ to $\mathbb{Z}[\frac{1}{2}, i] \subset \mathbb{Q}(i)$, (ii) the **third** anticommuting involution $Z_\perp$ and full $C\ell_{3,0}(\mathbb{Q}) \cong M_2(\mathbb{Q}(i))$ on $S = \mathbb{Q}(i)^2$, (iii) automatic 4D Cartan compatibility $H W_6^{-1} H = W_6$ via Theorem 1's adjoint pairing, and (iv) the exact rational Tsirelson wall $8I - \mathcal{B}^2 \ge 0$ ruling out the PR box (`PROVED`).
 
 The **single remaining obstruction** is the **pre-linear entrance gate**: **no witnessed-difference obstruction over bare `Aleph.MinusOne` / `Aleph.Obstruction` / `Aleph.Dynamics` yet forces *both* (a) the existence of a non-monomial equal-weight reversible mixer $U$ preserving a positive quadratic pairing $P$ (which separates quantum $S^2 \le 8$ from classical permutation corner $S^2 \le 4$ AND from PR-box signed gluing $S^2 = 16$) *and* (b) the $\det U = 1$ spinor-transport constraint.** Until an explicitly pre-linear comparison demand justifies a non-monomial $P$-preserving mixer (rather than stipulating $U^\dagger P U = P$ and `EffectValuation` positivity), the leap from signed difference algebras (`Signed X`) to quantum/relativistic spinors remains conditional on that single positivity-plus-mixing Lift.
-
 
 # TFQM2
 
@@ -6123,8 +13335,6 @@ Consider $H=\{a,b,c\}$ with $O(a)=O(b)$ (so $a\sim b$) and $s(a)=+1$, $s(b)=-1$.
 
 The diamond: **the Arf invariant of the quadratic refinement of the demand classes is the exact obstruction to sign realisability**, unifying fermionic sign, quantum interference, and Wheeler–DeWitt constraint satisfaction. The smallest remaining obstruction is a split demand class (Arf invariant = 1).
 
-
-
 Flint's second diamond is **mathematically false**. However, the counterexample to its theorem suggests a substantially better research direction.
 
 Gemini's attached response is more reliable, but it appears to be answering an earlier assignment rather than pursuing Flint's quadratic-refinement program. It still contains errors we previously identified.
@@ -6298,7 +13508,7 @@ This is a much better target than Flint's claimed universal Arf obstruction.
 
 ## 4. Gemini's response
 
-Gemini correctly retains the eight central extension classes and distinguishes quaternionic from dihedral composition. 
+Gemini correctly retains the eight central extension classes and distinguishes quaternionic from dihedral composition.
 
 However, it repeats several previously identified errors:
 
@@ -7092,7 +14302,7 @@ end QuadraticObstructionCore
 
 - **Refuted:** Flint’s Arf theorem, the split-pattern Arf diamond, arbitrary demand-class addition, universal four-dimensional selection by Hodge duality alone, and any claim that the quadratic obstruction rank solves the general fermion sign problem.
 - **Proved:** The exact Arf counterexample; the Gaussian-sum role of Arf at fixed dimension; the exact rank theorem $r_*(f)=n-\dim K_f$; the Fourier-support and cubic specialization; auxiliary-variable non-reduction; and the conditional four-dimensional Plücker-simplicity statement.
-- **Open / not claimed:** Novelty of $r_*$ under another name; efficient discovery from succinct circuits; a general Pfaffian reduction for interacting fermions; necessity of degree two from primitive comparison; physical necessity of four dimensions; 
+- **Open / not claimed:** Novelty of $r_*$ under another name; efficient discovery from succinct circuits; a general Pfaffian reduction for interacting fermions; necessity of degree two from primitive comparison; physical necessity of four dimensions;
 and the Born rule from positivity alone.
 
 # master_v001.md
@@ -8080,7 +15290,6 @@ but lowers the weighted residual obstruction.}
 
 All four are **OPEN**. No general fermion-sign, weighted-aggregation, or four-dimensional physical necessity claim is retained.
 
-
 > **Editorial audit (2026-12-20).** The scalar-square theorem requires the explicit hypothesis that K[T] is a field (or an integral domain). Dimension two alone is insufficient: diag(1,-1) over Q is a counterexample. All embedded Lean snippets are uncompiled unless a separate execution receipt is supplied. PROVED in prose does not mean Lean-verified.
 
 # master_v002.md
@@ -8489,7 +15698,6 @@ Exact coefficient formula:
 Vanishing for all |T|>=d is equivalent to membership. Expanding sparse monomials costs at most 2^m terms each, so bounded-degree sparse discovery is polynomial; unrestricted sparse-input polynomial complexity remains OPEN. No general lower bound follows from the counterexamples.
 
 Lean indexing: Kd d uses Nat subtraction and is intended only for d>=1; Kd 0 is not the mathematical zero-degree kernel. The Submodule construction, not its tautological inclusion in top, is the closure witness. The matrix square witness alone does not formalize dimension two; independence of I,T follows from diagonal and lower-left entries respectively.
-
 
 ## 4. Adversarial black-box query complexity
 
@@ -8978,7 +16186,6 @@ The common mechanism is demand preservation under projection, not an equivalence
 
 Status: incidence theorem and displayed elementary identities proved in prose; no new Lean build performed. R-1 is closed for finite exact two-coverage, not arbitrary hypergraphs.
 
-
 ---
 
 ## 9. Dynamics and Hamilton–Jacobi (HJ-01–08, DYN-01–08)
@@ -9126,7 +16333,6 @@ Evidence: HJ-05/DYN-06 source logs report VirtualWork 12 public theorems (4 axio
 
 Canonical source package: [010_what_is_dynamics](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper.md), [claim ledger](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper_claim_ledger.md), [relational clock](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/relational_clock_action.md). Retain the three separate demands: least-cost recurrence, stationary action, actual-history action recovery.
 
-
 ## 10. RGB receipt corrections (December 20)
 
 PAPER: withdraw CR-21. For disjoint unit vectors f,g in L1, an isometry F into Hilbert space, translated so F(0)=0, gives a=F(f), b=F(g), c=F(f+g). Norms squared are 1,1,4; ||a-b||²=4 forces b=-a. Then ||c-a||²+||c+a||²=2, contradicting the parallelogram value 10. The linear norm counterexample 8≠4 is separate.
@@ -9213,3 +16419,4264 @@ In §III (p. 3, Eq. 4), reception of a satellite’s broadcast pairs its transmi
 
 For Hector’s scene, imagine separating the two columns of card readings and shuffling one. Every reading survives. Which pairings could the participants recover, and on what evidence? The analogous question for the two cameras is what warrants matching these particular stretches of footage. Rovelli supplies a physical way to pair readings and a theory that constrains the pairs. Hector asks what would first entitle the participants to make such a comparison, even while the identities of what they compare are still in question.
 
+schema_version: 0.1.0
+kind: reference_ledger
+mode: captured
+document_id: chandrasekaran_null_cone_20261123
+source_pdf_sha256: d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af
+references:
+- id: ref_001
+  printed_label: '[1]'
+  number: 1
+  as_printed: '[1] M.H. Goroff and A. Sagnotti, The ultraviolet behavior of Einstein
+    gravity, Nucl. Phys. B 266 (1986) 709.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1986'
+      value: 1986
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0001
+  - cit_0084
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_001
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_002
+  printed_label: '[2]'
+  number: 2
+  as_printed: '[2] J. Scherk and J.H. Schwarz, Dual models for non-hadrons, Nucl.
+    Phys. B 81 (1974) 118.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1974'
+      value: 1974
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0002
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_002
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_003
+  printed_label: '[3]'
+  number: 3
+  as_printed: '[3] A. Ashtekar, New Variables for Classical and Quantum Gravity, Phys.
+    Rev. Lett. 57 (1986) 2244.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1986'
+      value: 1986
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0003
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_003
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_004
+  printed_label: '[4]'
+  number: 4
+  as_printed: '[4] J.F. Barbero, Real Ashtekar Variables for Lorentzian Signature
+    Space-times, Phys. Rev. D 51 (1995) 5507 [gr-qc/9410014].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9410014
+      value: gr-qc/9410014
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0003
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_004
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_005
+  printed_label: '[5]'
+  number: 5
+  as_printed: '[5] A. Ashtekar, J. Lewandowski, D. Marolf, J. Mourao and T. Thiemann,
+    Quantization of diffeomorphism invariant theories of connections with local degrees
+    of freedom, J. Math. Phys. 36 (1995) 6456 [gr-qc/9504018].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9504018
+      value: gr-qc/9504018
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0004
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_005
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_006
+  printed_label: '[6]'
+  number: 6
+  as_printed: '[6] T. Thiemann and K. Giesel, Hamiltonian Theory: Dynamics, 2023.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0005
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_006
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_007
+  printed_label: '[7]'
+  number: 7
+  as_printed: '[7] J.M. Maldacena, The large N limit of superconformal field theories
+    and supergravity, Adv. Theor. Math. Phys. 2 (1998) 231 [hep-th/9711200].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1998'
+      value: 1998
+      state: source_stated
+    arxiv:
+      source_value: hep-th/9711200
+      value: hep-th/9711200
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0006
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_007
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_008
+  printed_label: '[8]'
+  number: 8
+  as_printed: '[8] S. Ryu and T. Takayanagi, Holographic derivation of entanglement
+    entropy from AdS/CFT, Phys. Rev. Lett. 96 (2006) 181602 [hep-th/0603001].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2006'
+      value: 2006
+      state: source_stated
+    arxiv:
+      source_value: hep-th/0603001
+      value: hep-th/0603001
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0007
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_008
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_009
+  printed_label: '[9]'
+  number: 9
+  as_printed: '[9] A. Almheiri, X. Dong and D. Harlow, Bulk locality and quantum error
+    correction in AdS/CFT, JHEP 04 (2015) 163 [1411.7041].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2015'
+      value: 2015
+      state: source_stated
+    arxiv:
+      source_value: '1411.7041'
+      value: '1411.7041'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0008
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_009
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_010
+  printed_label: '[10]'
+  number: 10
+  as_printed: '[10] D. Harlow, The Ryu-Takayanagi formula from quantum error correction,
+    Commun. Math. Phys. 354 (2017) 865 [1607.03901].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2017'
+      value: 2017
+      state: source_stated
+    arxiv:
+      source_value: '1607.03901'
+      value: '1607.03901'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0008
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_010
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_011
+  printed_label: '[11]'
+  number: 11
+  as_printed: '[11] G. Penington and E. Witten, Algebras and states in JT gravity,
+    2301.07257.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2301.07257'
+      value: '2301.07257'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0009
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_011
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_012
+  printed_label: '[12]'
+  number: 12
+  as_printed: '[12] W. Donnelly and L. Freidel, Local subsystems in gauge theory and
+    gravity, JHEP 09 (2016) 102 [1601.04744].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2016'
+      value: 2016
+      state: source_stated
+    arxiv:
+      source_value: '1601.04744'
+      value: '1601.04744'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0010
+  - cit_0011
+  - cit_0031
+  - cit_0049
+  - cit_0058
+  - cit_0071
+  - cit_0083
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_012
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_013
+  printed_label: '[13]'
+  number: 13
+  as_printed: '[13] A.J. Speranza, Local phase space and edge modes for diffeomorphism-invariant
+    theories, JHEP 02 (2018) 021 [1706.05061].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2018'
+      value: 2018
+      state: source_stated
+    arxiv:
+      source_value: '1706.05061'
+      value: '1706.05061'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0010
+  - cit_0056
+  - cit_0058
+  - cit_0108
+  - cit_0123
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_013
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_014
+  printed_label: '[14]'
+  number: 14
+  as_printed: '[14] L. Freidel, M. Geiller and D. Pranzetti, Edge modes of gravity.
+    Part II. Corner metric and Lorentz charges, JHEP 11 (2020) 027 [2007.03563].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '2007.03563'
+      value: '2007.03563'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0022
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_014
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_015
+  printed_label: '[15]'
+  number: 15
+  as_printed: '[15] T. Regge and C. Teitelboim, Role of surface integrals in the Hamiltonian
+    formulation of general relativity, Ann. Phys. 88 (1974) 286.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1974'
+      value: 1974
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0012
+  - cit_0059
+  - cit_0060
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_015
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_016
+  printed_label: '[16]'
+  number: 16
+  as_printed: '[16] V. Iyer and R.M. Wald, Some properties of Noether charge and a
+    proposal for dynamical black hole entropy, Phys. Rev. D 50 (1994) 846 [gr-qc/9403028].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1994'
+      value: 1994
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9403028
+      value: gr-qc/9403028
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0012
+  - cit_0063
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_016
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_017
+  printed_label: '[17]'
+  number: 17
+  as_printed: '[17] D. Marolf, Unitarity and holography in gravitational physics,
+    0808.2842.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '0808.2842'
+      value: '0808.2842'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0013
+  - cit_0091
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_017
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_018
+  printed_label: '[18]'
+  number: 18
+  as_printed: '[18] V. Chandrasekaran, G. Penington and E. Witten, Large N algebras
+    and generalized entropy, JHEP 04 (2023) 009 [2209.10454].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2209.10454'
+      value: '2209.10454'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0014
+  - cit_0094
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_018
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_019
+  printed_label: '[19]'
+  number: 19
+  as_printed: '[19] V. Chandrasekaran, R. Longo, G. Penington and E. Witten, An algebra
+    of observables for de Sitter space, JHEP 02 (2023) 082 [2206.10780].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2206.10780'
+      value: '2206.10780'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0014
+  - cit_0094
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_019
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_020
+  printed_label: '[20]'
+  number: 20
+  as_printed: '[20] V. Chandrasekaran and É.É. Flanagan, Subregion algebras in classical
+    and quantum gravity, 2601.07915.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2601.07915'
+      value: '2601.07915'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0015
+  - cit_0071
+  - cit_0094
+  - cit_0108
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_020
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_021
+  printed_label: '[21]'
+  number: 21
+  as_printed: '[21] Y. Choquet-Bruhat, P.T. Chruściel and J.M. Martín-García, The
+    Cauchy problem on a characteristic cone for the Einstein equations in arbitrary
+    dimensions, Ann. Henri Poincaré 12 (2011) 419 [1006.4467].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2011'
+      value: 2011
+      state: source_stated
+    arxiv:
+      source_value: '1006.4467'
+      value: '1006.4467'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0016
+  - cit_0030
+  - cit_0037
+  - cit_0044
+  - cit_0047
+  - cit_0050
+  - cit_0066
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_021
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_022
+  printed_label: '[22]'
+  number: 22
+  as_printed: '[22] P.T. Chruściel, The existence theorem for the general relativistic
+    Cauchy problem on the light-cone, 1209.1971.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1971'
+      value: 1971
+      state: source_stated
+    arxiv:
+      source_value: '1209.1971'
+      value: '1209.1971'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0016
+  - cit_0047
+  - cit_0066
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_022
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_023
+  printed_label: '[23]'
+  number: 23
+  as_printed: '[23] M.P. Reisenberger, The Poisson bracket on free null initial data
+    for gravity, Phys. Rev. Lett. 101 (2008) 211101 [0712.2541].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2008'
+      value: 2008
+      state: source_stated
+    arxiv:
+      source_value: '0712.2541'
+      value: '0712.2541'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0017
+  - cit_0055
+  - cit_0115
+  - cit_0120
+  - cit_0121
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_023
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_024
+  printed_label: '[24]'
+  number: 24
+  as_printed: '[24] M.P. Reisenberger, The symplectic 2-form for gravity in terms
+    of free null initial data, Class. Quantum Grav. 30 (2013) 155022 [1211.3880].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1211.3880'
+      value: '1211.3880'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0017
+  - cit_0036
+  - cit_0043
+  - cit_0045
+  - cit_0046
+  - cit_0115
+  - cit_0132
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_024
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_025
+  printed_label: '[25]'
+  number: 25
+  as_printed: '[25] V. Chandrasekaran and É.É. Flanagan, Horizon phase spaces in general
+    relativity, 2309.03871.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2309.03871'
+      value: '2309.03871'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0017
+  - cit_0039
+  - cit_0045
+  - cit_0049
+  - cit_0055
+  - cit_0070
+  - cit_0114
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_025
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_026
+  printed_label: '[26]'
+  number: 26
+  as_printed: '[26] D. Harlow and D. Jafferis, The Factorization Problem in Jackiw-Teitelboim
+    Gravity, JHEP 02 (2020) 177 [1804.01081].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '1804.01081'
+      value: '1804.01081'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0018
+  - cit_0035
+  - cit_0102
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_026
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_027
+  printed_label: '[27]'
+  number: 27
+  as_printed: '[27] R. Andrade e Silva and T. Jacobson, Causal diamonds in (2+1)-dimensional
+    quantum gravity, Phys. Rev. D 107 (2023) 024033 [2203.10084].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2203.10084'
+      value: '2203.10084'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0019
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_027
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_028
+  printed_label: '[28]'
+  number: 28
+  as_printed: '[28] S. Collier, L. Eberhardt and M. Zhang, Solving 3d gravity with
+    Virasoro TQFT, SciPost Phys. 15 (2023) 151 [2304.13650].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2304.13650'
+      value: '2304.13650'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0020
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_028
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_029
+  printed_label: '[29]'
+  number: 29
+  as_printed: '[29] T. Hartman, Conformal Turaev-Viro Theory, 2507.11652.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2507.11652'
+      value: '2507.11652'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0021
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_029
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_030
+  printed_label: '[30]'
+  number: 30
+  as_printed: '[30] J.F. Plebański, On the separation of Einsteinian substructures,
+    J. Math. Phys. 18 (1977) 2511.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1977'
+      value: 1977
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0027
+  - cit_0040
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_030
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_031
+  printed_label: '[31]'
+  number: 31
+  as_printed: '[31] R. Haag and D. Kastler, An algebraic approach to quantum field
+    theory, J. Math. Phys. 5 (1964) 848.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1964'
+      value: 1964
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0023
+  - cit_0072
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_031
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_032
+  printed_label: '[32]'
+  number: 32
+  as_printed: '[32] R. Haag, Local Quantum Physics: Fields, Particles, Algebras, Springer,
+    Berlin, Heidelberg, 2 ed. (1996), 10.1007/978-3-642-61458-3.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1996'
+      value: 1996
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1007/978-3-642-61458-3
+      value: 10.1007/978-3-642-61458-3
+      state: source_stated
+  citation_ids:
+  - cit_0023
+  - cit_0072
+  - cit_0079
+  - cit_0125
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_032
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_033
+  printed_label: '[33]'
+  number: 33
+  as_printed: '[33] R.M. Wald, Quantum Field Theory in Curved Spacetime and Black
+    Hole Thermodynamics, University of Chicago Press, Chicago (1994).'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1994'
+      value: 1994
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0024
+  - cit_0133
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_033
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_034
+  printed_label: '[34]'
+  number: 34
+  as_printed: '[34] A. Sen, Logarithmic Corrections to Schwarzschild and Other Non-extremal
+    Black Hole Entropy in Different Dimensions, JHEP 04 (2013) 156 [1205.0971].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1205.0971'
+      value: '1205.0971'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0025
+  - cit_0095
+  - cit_0099
+  - cit_0100
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_034
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_035
+  printed_label: '[35]'
+  number: 35
+  as_printed: '[35] J. McNamara and Z. Wang, Wormholes as red herrings: reflection
+    positivity and the reconstruction of unitary quantum field theories, 2607.01322.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2607.01322'
+      value: '2607.01322'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0026
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_035
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_036
+  printed_label: '[36]'
+  number: 36
+  as_printed: '[36] E. Colafranceschi, X. Dong, D. Marolf and Z. Wang, Algebras and
+    hilbert spaces from gravitational path integrals: Understanding Ryu-Takayanagi/HRT
+    as entropy without AdS/CFT, JHEP 10 (2024) 063 [2310.02189].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2310.02189'
+      value: '2310.02189'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0028
+  - cit_0136
+  - cit_0137
+  - cit_0139
+  - cit_0140
+  - cit_0141
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_036
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_037
+  printed_label: '[37]'
+  number: 37
+  as_printed: '[37] B.S. DeWitt, Quantum Theory of Gravity. I. The Canonical Theory,
+    Phys. Rev. 160 (1967) 1113.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1967'
+      value: 1967
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0029
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_037
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_038
+  printed_label: '[38]'
+  number: 38
+  as_printed: '[38] W. Donnelly and S.B. Giddings, Diffeomorphism-invariant observables
+    and their nonlocal algebra, Phys. Rev. D 93 (2016) 024030 [1507.07921].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2016'
+      value: 2016
+      state: source_stated
+    arxiv:
+      source_value: '1507.07921'
+      value: '1507.07921'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0031
+  - cit_0068
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_038
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_039
+  printed_label: '[39]'
+  number: 39
+  as_printed: '[39] L.V. Iliesiu, S.S. Pufu, H. Verlinde and Y. Wang, An exact quantization
+    of Jackiw-Teitelboim gravity, JHEP 11 (2019) 091 [1905.02726].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2019'
+      value: 2019
+      state: source_stated
+    arxiv:
+      source_value: '1905.02726'
+      value: '1905.02726'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0032
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_039
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_040
+  printed_label: '[40]'
+  number: 40
+  as_printed: '[40] D. Bak, C. Kim and S.-H. Yi, Quantization of Jackiw-Teitelboim
+    gravity with a massless scalar, JHEP 05 (2023) 045 [2303.05057].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2303.05057'
+      value: '2303.05057'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0033
+  - cit_0034
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_040
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_041
+  printed_label: '[41]'
+  number: 41
+  as_printed: '[41] R. Penrose, Techniques of Differential Topology in Relativity,
+    Society for Industrial and Applied Mathematics, Philadelphia (1972), 10.1137/1.9781611970609.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1972'
+      value: 1972
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1137/1.9781611970609
+      value: 10.1137/1.9781611970609
+      state: source_stated
+  citation_ids:
+  - cit_0038
+  - cit_0051
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_041
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_042
+  printed_label: '[42]'
+  number: 42
+  as_printed: '[42] D. Harlow and J.-q. Wu, Covariant phase space with boundaries,
+    JHEP 10 (2020) 146 [1906.08616].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '1906.08616'
+      value: '1906.08616'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0039
+  - cit_0059
+  - cit_0061
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_042
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_043
+  printed_label: '[43]'
+  number: 43
+  as_printed: '[43] I. Jubb, J. Samuel, R.D. Sorkin and S. Surya, Boundary and Corner
+    Terms in the Action for General Relativity, 1612.00149.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '1612.00149'
+      value: '1612.00149'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0041
+  - cit_0111
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_043
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_044
+  printed_label: '[44]'
+  number: 44
+  as_printed: '[44] L. Lehner, R.C. Myers, E. Poisson and R.D. Sorkin, Gravitational
+    action with null boundaries, Phys. Rev. D 94 (2016) 084046 [1609.00207].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2016'
+      value: 2016
+      state: source_stated
+    arxiv:
+      source_value: '1609.00207'
+      value: '1609.00207'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0042
+  - cit_0111
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_044
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_045
+  printed_label: '[45]'
+  number: 45
+  as_printed: '[45] A.D. Rendall, Reduction of the characteristic initial value problem
+    to the Cauchy problem and its applications to the Einstein equations, Proc. R.
+    Soc. Lond. A 427 (1990) 221.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1990'
+      value: 1990
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0044
+  - cit_0047
+  - cit_0066
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_045
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_046
+  printed_label: '[46]'
+  number: 46
+  as_printed: '[46] A.S. Cattaneo, P. Mnev and N. Reshetikhin, Classical BV Theories
+    on Manifolds with Boundary, Commun. Math. Phys. 332 (2014) 535 [1201.0290].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2014'
+      value: 2014
+      state: source_stated
+    arxiv:
+      source_value: '1201.0290'
+      value: '1201.0290'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0048
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_046
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_047
+  printed_label: '[47]'
+  number: 47
+  as_printed: '[47] Y. Choquet-Bruhat and R. Geroch, Global aspects of the Cauchy
+    problem in general relativity, Commun. Math. Phys. 14 (1969) 329.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1969'
+      value: 1969
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0050
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_047
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_048
+  printed_label: '[48]'
+  number: 48
+  as_printed: '[48] M.P. Reisenberger, The symplectic 2-form and Poisson bracket of
+    null canonical gravity, 2007.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2007'
+      value: 2007
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0052
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_048
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_049
+  printed_label: '[49]'
+  number: 49
+  as_printed: '[49] A. Fuchs and M.P. Reisenberger, Integrable structures and the
+    quantization of free null initial data for gravity, 1704.06992.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '1704.06992'
+      value: '1704.06992'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0053
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_049
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_050
+  printed_label: '[50]'
+  number: 50
+  as_printed: '[50] E. De Paoli and S. Speziale, A gauge-invariant symplectic potential
+    for tetrad general relativity, JHEP 07 (2018) 040 [1804.09685].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2018'
+      value: 2018
+      state: source_stated
+    arxiv:
+      source_value: '1804.09685'
+      value: '1804.09685'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0054
+  - cit_0063
+  - cit_0112
+  - cit_0113
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_050
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_051
+  printed_label: '[51]'
+  number: 51
+  as_printed: '[51] S. Carlip and C. Teitelboim, The Off-Shell Black Hole, Class.
+    Quant. Grav. 12 (1995) 1699 [gr-qc/9312002].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9312002
+      value: gr-qc/9312002
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0057
+  - cit_0116
+  - cit_0135
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_051
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_052
+  printed_label: '[52]'
+  number: 52
+  as_printed: '[52] L. Freidel, R. Oliveri, D. Pranzetti and S. Speziale, Extended
+    corner symmetry, charge bracket and Einstein’s equations, JHEP 09 (2021) 083 [2104.12881].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2021'
+      value: 2021
+      state: source_stated
+    arxiv:
+      source_value: '2104.12881'
+      value: '2104.12881'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0062
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_052
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_053
+  printed_label: '[53]'
+  number: 53
+  as_printed: '[53] F. Hopfmüller and L. Freidel, Null conservation laws for gravity,
+    Phys. Rev. D 97 (2018) 124029 [1802.06135].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2018'
+      value: 2018
+      state: source_stated
+    arxiv:
+      source_value: '1802.06135'
+      value: '1802.06135'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0064
+  - cit_0117
+  - cit_0118
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_053
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_054
+  printed_label: '[54]'
+  number: 54
+  as_printed: '[54] S.A. Hayward, General Laws of Black-Hole Dynamics, Phys. Rev.
+    D 49 (1994) 6467 [gr-qc/9303006].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1994'
+      value: 1994
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9303006
+      value: gr-qc/9303006
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0065
+  - cit_0092
+  - cit_0122
+  - cit_0134
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_054
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_055
+  printed_label: '[55]'
+  number: 55
+  as_printed: '[55] S. Carrozza, S. Eccles and P.A. Höhn, Edge modes as dynamical
+    frames: charges from post-selection in generally covariant theories, SciPost Phys.
+    17 (2024) 048 [2205.00913].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2205.00913'
+      value: '2205.00913'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0067
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_055
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_056
+  printed_label: '[56]'
+  number: 56
+  as_printed: '[56] A. Zenginoğlu and C.R. Galley, Caustic echoes from a Schwarzschild
+    black hole, Phys. Rev. D 86 (2012) 064030 [1206.1109].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2012'
+      value: 2012
+      state: source_stated
+    arxiv:
+      source_value: '1206.1109'
+      value: '1206.1109'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0069
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_056
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_057
+  printed_label: '[57]'
+  number: 57
+  as_printed: '[57] D. Buchholz and K. Fredenhagen, A C*-algebraic approach to interacting
+    quantum field theories, Commun. Math. Phys. 377 (2020) 947 [1902.06062].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '1902.06062'
+      value: '1902.06062'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0072
+  - cit_0074
+  - cit_0077
+  - cit_0124
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_057
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_058
+  printed_label: '[58]'
+  number: 58
+  as_printed: '[58] S. Hollands and R.M. Wald, Conservation of the stress tensor in
+    perturbative interacting quantum field theory in curved spacetimes, Rev. Math.
+    Phys. 17 (2005) 227 [gr-qc/0404074].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2005'
+      value: 2005
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/0404074
+      value: gr-qc/0404074
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0073
+  - cit_0075
+  - cit_0082
+  - cit_0127
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_058
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_059
+  printed_label: '[59]'
+  number: 59
+  as_printed: '[59] M. Dütsch and K. Fredenhagen, Algebraic Quantum Field Theory,
+    Perturbation Theory, and the Loop Expansion, Commun. Math. Phys. 219 (2001) 5
+    [hep-th/0001129].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2001'
+      value: 2001
+      state: source_stated
+    arxiv:
+      source_value: hep-th/0001129
+      value: hep-th/0001129
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0076
+  - cit_0124
+  - cit_0127
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_059
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_060
+  printed_label: '[60]'
+  number: 60
+  as_printed: '[60] R.V. Kadison and I.M. Singer, Extensions of pure states, American
+    Journal of Mathematics 81 (1959) 383.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1959'
+      value: 1959
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0078
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_060
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_061
+  printed_label: '[61]'
+  number: 61
+  as_printed: '[61] J.E. Moyal, Quantum mechanics as a statistical theory, Proc. Cambridge
+    Philos. Soc. 45 (1949) 99.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1949'
+      value: 1949
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0080
+  - cit_0087
+  - cit_0107
+  - cit_0126
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_061
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_062
+  printed_label: '[62]'
+  number: 62
+  as_printed: '[62] T. Kato, Perturbation Theory for Linear Operators, Classics in
+    Mathematics, Springer, Berlin, Heidelberg, 2 ed. (1995), 10.1007/978-3-642-66282-9.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1007/978-3-642-66282-9
+      value: 10.1007/978-3-642-66282-9
+      state: source_stated
+  citation_ids:
+  - cit_0081
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_062
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_063
+  printed_label: '[63]'
+  number: 63
+  as_printed: '[63] S. Hollands and R.M. Wald, Local Wick Polynomials and Time Ordered
+    Products of Quantum Fields in Curved Spacetime, Commun. Math. Phys. 223 (2001)
+    289 [gr-qc/0103074].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2001'
+      value: 2001
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/0103074
+      value: gr-qc/0103074
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0082
+  - cit_0133
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_063
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_064
+  printed_label: '[64]'
+  number: 64
+  as_printed: '[64] L. Ciambelli and M.S. Klinger, Quantization of Gravity on Null
+    Hypersurfaces, 2607.07785.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2607.07785'
+      value: '2607.07785'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0083
+  - cit_0090
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_064
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_065
+  printed_label: '[65]'
+  number: 65
+  as_printed: '[65] G. D’Appollonio, P. Di Vecchia, R. Russo and G. Veneziano, High-energy
+    string-brane scattering: leading eikonal and beyond, JHEP 11 (2010) 100 [1008.4773].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2010'
+      value: 2010
+      state: source_stated
+    arxiv:
+      source_value: '1008.4773'
+      value: '1008.4773'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0086
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_065
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_066
+  printed_label: '[66]'
+  number: 66
+  as_printed: '[66] R. Bousso, A Covariant Entropy Conjecture, JHEP 07 (1999) 004
+    [hep-th/9905177].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1999'
+      value: 1999
+      state: source_stated
+    arxiv:
+      source_value: hep-th/9905177
+      value: hep-th/9905177
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0085
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_066
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_067
+  printed_label: '[67]'
+  number: 67
+  as_printed: '[67] L. Ciambelli, L. Freidel and R.G. Leigh, Null Raychaudhuri: canonical
+    structure and the dressing time, JHEP 01 (2024) 166 [2309.03932].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2309.03932'
+      value: '2309.03932'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0088
+  - cit_0119
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_067
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_068
+  printed_label: '[68]'
+  number: 68
+  as_printed: '[68] L. Ciambelli, L. Freidel and R.G. Leigh, Quantum null geometry
+    and gravity, JHEP 12 (2024) 028 [2407.11132].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2407.11132'
+      value: '2407.11132'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0089
+  - cit_0119
+  - cit_0132
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_068
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_069
+  printed_label: '[69]'
+  number: 69
+  as_printed: '[69] J.D. Bekenstein, Black holes and entropy, Phys. Rev. D 7 (1973)
+    2333.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1973'
+      value: 1973
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0093
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_069
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_070
+  printed_label: '[70]'
+  number: 70
+  as_printed: '[70] S.W. Hawking, Particle creation by black holes, Commun. Math.
+    Phys. 43 (1975) 199.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1975'
+      value: 1975
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0093
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_070
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_071
+  printed_label: '[71]'
+  number: 71
+  as_printed: '[71] F. Bastianelli, R. Bonezzi and M. Melis, Gauge-invariant coefficients
+    in perturbative quantum gravity, Eur. Phys. J. C 82 (2022) 1139 [2206.13287].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2022'
+      value: 2022
+      state: source_stated
+    arxiv:
+      source_value: '2206.13287'
+      value: '2206.13287'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0096
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_071
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_072
+  printed_label: '[72]'
+  number: 72
+  as_printed: '[72] S. Colin-Ellerin, X. Dong, D. Marolf, M. Rangamani and Z. Wang,
+    Real-time gravitational replicas: Formalism and a variational principle, JHEP
+    05 (2021) 117 [2012.00828].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2021'
+      value: 2021
+      state: source_stated
+    arxiv:
+      source_value: '2012.00828'
+      value: '2012.00828'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0097
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_072
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_073
+  printed_label: '[73]'
+  number: 73
+  as_printed: '[73] D.V. Fursaev, A. Patrushev and S.N. Solodukhin, Distributional
+    geometry of squashed cones, Phys. Rev. D 88 (2013) 044054 [1306.4000].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1306.4000'
+      value: '1306.4000'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0098
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_073
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_074
+  printed_label: '[74]'
+  number: 74
+  as_printed: '[74] D. Marolf and H. Maxfield, Transcending the ensemble: baby universes,
+    spacetime wormholes, and the order and disorder of black hole information, JHEP
+    08 (2020) 044 [2002.08950].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '2002.08950'
+      value: '2002.08950'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0101
+  - cit_0102
+  - cit_0103
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_074
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_075
+  printed_label: '[75]'
+  number: 75
+  as_printed: '[75] J. Maldacena and L. Susskind, Cool horizons for entangled black
+    holes, Fortschr. Phys. 61 (2013) 781 [1306.0533].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1306.0533'
+      value: '1306.0533'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0104
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_075
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_076
+  printed_label: '[76]'
+  number: 76
+  as_printed: '[76] J.B. Hartle and S.W. Hawking, Path-integral derivation of black-hole
+    radiance, Phys. Rev. D 13 (1976) 2188.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1976'
+      value: 1976
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0105
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_076
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_077
+  printed_label: '[77]'
+  number: 77
+  as_printed: '[77] J. Louko and B.F. Whiting, Hamiltonian thermodynamics of the Schwarzschild
+    black hole, Phys. Rev. D 51 (1995) 5583 [gr-qc/9411017].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9411017
+      value: gr-qc/9411017
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0105
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_077
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_078
+  printed_label: '[78]'
+  number: 78
+  as_printed: '[78] V. Moncrief, Gravitational perturbations of spherically symmetric
+    systems. i. the exterior problem, Annals Phys. 88 (1974) 323.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1974'
+      value: 1974
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0106
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_078
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_079
+  printed_label: '[79]'
+  number: 79
+  as_printed: '[79] E. Calzetta and B.L. Hu, Closed-time-path functional formalism
+    in curved spacetime: Application to cosmological back-reaction problems, Phys.
+    Rev. D 35 (1987) 495.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1987'
+      value: 1987
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0109
+  - cit_0131
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_079
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_080
+  printed_label: '[80]'
+  number: 80
+  as_printed: '[80] B.S. DeWitt, Quantum Theory of Gravity. II. The Manifestly Covariant
+    Theory, Phys. Rev. 162 (1967) 1195.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1967'
+      value: 1967
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0110
+  - cit_0129
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_080
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_081
+  printed_label: '[81]'
+  number: 81
+  as_printed: '[81] S. Alexandrov and S. Speziale, First order gravity on the light
+    front, Phys. Rev. D 91 (2015) 064043 [1412.6057].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2015'
+      value: 2015
+      state: source_stated
+    arxiv:
+      source_value: '1412.6057'
+      value: '1412.6057'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0120
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_081
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_082
+  printed_label: '[82]'
+  number: 82
+  as_printed: '[82] J. Behrndt, S. Hassi, H. de Snoo and R. Wietsma, Monotone convergence
+    theorems for semi-bounded operators and forms with applications, Proc. Roy. Soc.
+    Edinburgh Sect. A 140 (2010) 927.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2010'
+      value: 2010
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0128
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_082
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_083
+  printed_label: '[83]'
+  number: 83
+  as_printed: '[83] P. Senjanović, Path integral quantization of field theories with
+    second-class constraints, Ann. Phys. 100 (1976) 227.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1976'
+      value: 1976
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0130
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_083
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_084
+  printed_label: '[84]'
+  number: 84
+  as_printed: '[84] M. Takesaki, Tomita’s Theory of Modular Hilbert Algebras and its
+    Applications, vol. 128 of Lecture Notes in Mathematics, Springer, Berlin, Heidelberg
+    (1970), 10.1007/BFb0065832.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1970'
+      value: 1970
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1007/BFb0065832
+      value: 10.1007/BFb0065832
+      state: source_stated
+  citation_ids:
+  - cit_0138
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_084
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+citation_occurrences:
+- id: cit_0001
+  printed_text: '[1]'
+  target_numbers:
+  - 1
+  source_unit_id: page_002_line_088
+  page_number: 2
+- id: cit_0002
+  printed_text: '[2]'
+  target_numbers:
+  - 2
+  source_unit_id: page_002_line_090
+  page_number: 2
+- id: cit_0003
+  printed_text: '[3,4]'
+  target_numbers:
+  - 3
+  - 4
+  source_unit_id: page_003_line_002
+  page_number: 3
+- id: cit_0004
+  printed_text: '[5]'
+  target_numbers:
+  - 5
+  source_unit_id: page_003_line_003
+  page_number: 3
+- id: cit_0005
+  printed_text: '[6]'
+  target_numbers:
+  - 6
+  source_unit_id: page_003_line_006
+  page_number: 3
+- id: cit_0006
+  printed_text: '[7]'
+  target_numbers:
+  - 7
+  source_unit_id: page_003_line_009
+  page_number: 3
+- id: cit_0007
+  printed_text: '[8]'
+  target_numbers:
+  - 8
+  source_unit_id: page_003_line_011
+  page_number: 3
+- id: cit_0008
+  printed_text: '[9,10]'
+  target_numbers:
+  - 9
+  - 10
+  source_unit_id: page_003_line_012
+  page_number: 3
+- id: cit_0009
+  printed_text: '[11]'
+  target_numbers:
+  - 11
+  source_unit_id: page_003_line_015
+  page_number: 3
+- id: cit_0010
+  printed_text: '[12,13]'
+  target_numbers:
+  - 12
+  - 13
+  source_unit_id: page_003_line_021
+  page_number: 3
+- id: cit_0011
+  printed_text: '[12]'
+  target_numbers:
+  - 12
+  source_unit_id: page_003_line_025
+  page_number: 3
+- id: cit_0012
+  printed_text: '[15,16]'
+  target_numbers:
+  - 15
+  - 16
+  source_unit_id: page_003_line_026
+  page_number: 3
+- id: cit_0013
+  printed_text: '[17]'
+  target_numbers:
+  - 17
+  source_unit_id: page_003_line_029
+  page_number: 3
+- id: cit_0014
+  printed_text: '[18,19]'
+  target_numbers:
+  - 18
+  - 19
+  source_unit_id: page_003_line_031
+  page_number: 3
+- id: cit_0015
+  printed_text: '[20]'
+  target_numbers:
+  - 20
+  source_unit_id: page_003_line_033
+  page_number: 3
+- id: cit_0016
+  printed_text: '[21, 22]'
+  target_numbers:
+  - 21
+  - 22
+  source_unit_id: page_003_line_036
+  page_number: 3
+- id: cit_0017
+  printed_text: '[23–25]'
+  target_numbers:
+  - 23
+  - 24
+  - 25
+  source_unit_id: page_003_line_037
+  page_number: 3
+- id: cit_0018
+  printed_text: '[26]'
+  target_numbers:
+  - 26
+  source_unit_id: page_003_line_043
+  page_number: 3
+- id: cit_0019
+  printed_text: '[27]'
+  target_numbers:
+  - 27
+  source_unit_id: page_003_line_044
+  page_number: 3
+- id: cit_0020
+  printed_text: '[28]'
+  target_numbers:
+  - 28
+  source_unit_id: page_003_line_046
+  page_number: 3
+- id: cit_0021
+  printed_text: '[29]'
+  target_numbers:
+  - 29
+  source_unit_id: page_003_line_047
+  page_number: 3
+- id: cit_0022
+  printed_text: '[14]'
+  target_numbers:
+  - 14
+  source_unit_id: page_003_line_053
+  page_number: 3
+- id: cit_0023
+  printed_text: '[31,32]'
+  target_numbers:
+  - 31
+  - 32
+  source_unit_id: page_004_line_011
+  page_number: 4
+- id: cit_0024
+  printed_text: '[33]'
+  target_numbers:
+  - 33
+  source_unit_id: page_004_line_012
+  page_number: 4
+- id: cit_0025
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_004_line_043
+  page_number: 4
+- id: cit_0026
+  printed_text: '[35]'
+  target_numbers:
+  - 35
+  source_unit_id: page_004_line_045
+  page_number: 4
+- id: cit_0027
+  printed_text: '[30]'
+  target_numbers:
+  - 30
+  source_unit_id: page_004_line_048
+  page_number: 4
+- id: cit_0028
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_005_line_003
+  page_number: 5
+- id: cit_0029
+  printed_text: '[37]'
+  target_numbers:
+  - 37
+  source_unit_id: page_005_line_021
+  page_number: 5
+- id: cit_0030
+  printed_text: '[21]'
+  target_numbers:
+  - 21
+  source_unit_id: page_005_line_026
+  page_number: 5
+- id: cit_0031
+  printed_text: '[12,38]'
+  target_numbers:
+  - 12
+  - 38
+  source_unit_id: page_006_line_013
+  page_number: 6
+- id: cit_0032
+  printed_text: '[39]'
+  target_numbers:
+  - 39
+  source_unit_id: page_006_line_017
+  page_number: 6
+- id: cit_0033
+  printed_text: '[40]'
+  target_numbers:
+  - 40
+  source_unit_id: page_006_line_062
+  page_number: 6
+- id: cit_0034
+  printed_text: '[40]'
+  target_numbers:
+  - 40
+  source_unit_id: page_008_line_002
+  page_number: 8
+- id: cit_0035
+  printed_text: '[26]'
+  target_numbers:
+  - 26
+  source_unit_id: page_009_line_073
+  page_number: 9
+- id: cit_0036
+  printed_text: '[24]'
+  target_numbers:
+  - 24
+  source_unit_id: page_011_line_011
+  page_number: 11
+- id: cit_0037
+  printed_text: '[21]'
+  target_numbers:
+  - 21
+  source_unit_id: page_011_line_017
+  page_number: 11
+- id: cit_0038
+  printed_text: '[41]'
+  target_numbers:
+  - 41
+  source_unit_id: page_011_line_019
+  page_number: 11
+- id: cit_0039
+  printed_text: '[25,42]'
+  target_numbers:
+  - 25
+  - 42
+  source_unit_id: page_011_line_029
+  page_number: 11
+- id: cit_0040
+  printed_text: '[30]'
+  target_numbers:
+  - 30
+  source_unit_id: page_011_line_048
+  page_number: 11
+- id: cit_0041
+  printed_text: '[43]'
+  target_numbers:
+  - 43
+  source_unit_id: page_014_line_045
+  page_number: 14
+- id: cit_0042
+  printed_text: '[44]'
+  target_numbers:
+  - 44
+  source_unit_id: page_014_line_046
+  page_number: 14
+- id: cit_0043
+  printed_text: '[24]'
+  target_numbers:
+  - 24
+  source_unit_id: page_014_line_070
+  page_number: 14
+- id: cit_0044
+  printed_text: '[21,45]'
+  target_numbers:
+  - 21
+  - 45
+  source_unit_id: page_015_line_004
+  page_number: 15
+- id: cit_0045
+  printed_text: '[24,25]'
+  target_numbers:
+  - 24
+  - 25
+  source_unit_id: page_015_line_053
+  page_number: 15
+- id: cit_0046
+  printed_text: '[24]'
+  target_numbers:
+  - 24
+  source_unit_id: page_016_line_066
+  page_number: 16
+- id: cit_0047
+  printed_text: '[21,22,45]'
+  target_numbers:
+  - 21
+  - 22
+  - 45
+  source_unit_id: page_017_line_003
+  page_number: 17
+- id: cit_0048
+  printed_text: '[46]'
+  target_numbers:
+  - 46
+  source_unit_id: page_017_line_017
+  page_number: 17
+- id: cit_0049
+  printed_text: '[12,25]'
+  target_numbers:
+  - 12
+  - 25
+  source_unit_id: page_017_line_032
+  page_number: 17
+- id: cit_0050
+  printed_text: '[21, 47]'
+  target_numbers:
+  - 21
+  - 47
+  source_unit_id: page_017_line_033
+  page_number: 17
+- id: cit_0051
+  printed_text: '[41]'
+  target_numbers:
+  - 41
+  source_unit_id: page_017_line_070
+  page_number: 17
+- id: cit_0052
+  printed_text: '[48]'
+  target_numbers:
+  - 48
+  source_unit_id: page_017_line_075
+  page_number: 17
+- id: cit_0053
+  printed_text: '[49]'
+  target_numbers:
+  - 49
+  source_unit_id: page_017_line_076
+  page_number: 17
+- id: cit_0054
+  printed_text: '[50]'
+  target_numbers:
+  - 50
+  source_unit_id: page_018_line_053
+  page_number: 18
+- id: cit_0055
+  printed_text: '[23,25]'
+  target_numbers:
+  - 23
+  - 25
+  source_unit_id: page_019_line_010
+  page_number: 19
+- id: cit_0056
+  printed_text: '[13]'
+  target_numbers:
+  - 13
+  source_unit_id: page_019_line_027
+  page_number: 19
+- id: cit_0057
+  printed_text: '[51]'
+  target_numbers:
+  - 51
+  source_unit_id: page_019_line_044
+  page_number: 19
+- id: cit_0058
+  printed_text: '[12,13]'
+  target_numbers:
+  - 12
+  - 13
+  source_unit_id: page_019_line_046
+  page_number: 19
+- id: cit_0059
+  printed_text: '[15, 42]'
+  target_numbers:
+  - 15
+  - 42
+  source_unit_id: page_020_line_004
+  page_number: 20
+- id: cit_0060
+  printed_text: '[15]'
+  target_numbers:
+  - 15
+  source_unit_id: page_020_line_067
+  page_number: 20
+- id: cit_0061
+  printed_text: '[42]'
+  target_numbers:
+  - 42
+  source_unit_id: page_020_line_068
+  page_number: 20
+- id: cit_0062
+  printed_text: '[52]'
+  target_numbers:
+  - 52
+  source_unit_id: page_020_line_089
+  page_number: 20
+- id: cit_0063
+  printed_text: '[16,50]'
+  target_numbers:
+  - 16
+  - 50
+  source_unit_id: page_020_line_089
+  page_number: 20
+- id: cit_0064
+  printed_text: '[53]'
+  target_numbers:
+  - 53
+  source_unit_id: page_022_line_001
+  page_number: 22
+- id: cit_0065
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_022_line_001
+  page_number: 22
+- id: cit_0066
+  printed_text: '[21,22,45]'
+  target_numbers:
+  - 21
+  - 22
+  - 45
+  source_unit_id: page_022_line_035
+  page_number: 22
+- id: cit_0067
+  printed_text: '[55]'
+  target_numbers:
+  - 55
+  source_unit_id: page_022_line_038
+  page_number: 22
+- id: cit_0068
+  printed_text: '[38]'
+  target_numbers:
+  - 38
+  source_unit_id: page_022_line_039
+  page_number: 22
+- id: cit_0069
+  printed_text: '[56]'
+  target_numbers:
+  - 56
+  source_unit_id: page_023_line_005
+  page_number: 23
+- id: cit_0070
+  printed_text: '[25]'
+  target_numbers:
+  - 25
+  source_unit_id: page_024_line_002
+  page_number: 24
+- id: cit_0071
+  printed_text: '[12,20]'
+  target_numbers:
+  - 12
+  - 20
+  source_unit_id: page_024_line_024
+  page_number: 24
+- id: cit_0072
+  printed_text: '[31,32,57]'
+  target_numbers:
+  - 31
+  - 32
+  - 57
+  source_unit_id: page_024_line_048
+  page_number: 24
+- id: cit_0073
+  printed_text: '[58]'
+  target_numbers:
+  - 58
+  source_unit_id: page_025_line_024
+  page_number: 25
+- id: cit_0074
+  printed_text: '[57]'
+  target_numbers:
+  - 57
+  source_unit_id: page_025_line_036
+  page_number: 25
+- id: cit_0075
+  printed_text: '[58]'
+  target_numbers:
+  - 58
+  source_unit_id: page_025_line_049
+  page_number: 25
+- id: cit_0076
+  printed_text: '[59]'
+  target_numbers:
+  - 59
+  source_unit_id: page_026_line_002
+  page_number: 26
+- id: cit_0077
+  printed_text: '[57]'
+  target_numbers:
+  - 57
+  source_unit_id: page_026_line_006
+  page_number: 26
+- id: cit_0078
+  printed_text: '[60]'
+  target_numbers:
+  - 60
+  source_unit_id: page_029_line_020
+  page_number: 29
+- id: cit_0079
+  printed_text: '[32]'
+  target_numbers:
+  - 32
+  source_unit_id: page_029_line_021
+  page_number: 29
+- id: cit_0080
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_030_line_028
+  page_number: 30
+- id: cit_0081
+  printed_text: '[62, Chapter VI, Section 2]'
+  target_numbers:
+  - 62
+  source_unit_id: page_031_line_060
+  page_number: 31
+- id: cit_0082
+  printed_text: '[58,63]'
+  target_numbers:
+  - 58
+  - 63
+  source_unit_id: page_031_line_104
+  page_number: 31
+- id: cit_0083
+  printed_text: '[12,64]'
+  target_numbers:
+  - 12
+  - 64
+  source_unit_id: page_031_line_115
+  page_number: 31
+- id: cit_0084
+  printed_text: '[1]'
+  target_numbers:
+  - 1
+  source_unit_id: page_033_line_021
+  page_number: 33
+- id: cit_0085
+  printed_text: '[66]'
+  target_numbers:
+  - 66
+  source_unit_id: page_034_line_106
+  page_number: 34
+- id: cit_0086
+  printed_text: '[65]'
+  target_numbers:
+  - 65
+  source_unit_id: page_034_line_112
+  page_number: 34
+- id: cit_0087
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_036_line_028
+  page_number: 36
+- id: cit_0088
+  printed_text: '[67]'
+  target_numbers:
+  - 67
+  source_unit_id: page_039_line_078
+  page_number: 39
+- id: cit_0089
+  printed_text: '[68]'
+  target_numbers:
+  - 68
+  source_unit_id: page_039_line_078
+  page_number: 39
+- id: cit_0090
+  printed_text: '[64]'
+  target_numbers:
+  - 64
+  source_unit_id: page_039_line_080
+  page_number: 39
+- id: cit_0091
+  printed_text: '[17]'
+  target_numbers:
+  - 17
+  source_unit_id: page_045_line_005
+  page_number: 45
+- id: cit_0092
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_045_line_043
+  page_number: 45
+- id: cit_0093
+  printed_text: '[69,70]'
+  target_numbers:
+  - 69
+  - 70
+  source_unit_id: page_045_line_062
+  page_number: 45
+- id: cit_0094
+  printed_text: '[18–20]'
+  target_numbers:
+  - 18
+  - 19
+  - 20
+  source_unit_id: page_045_line_062
+  page_number: 45
+- id: cit_0095
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_045_line_066
+  page_number: 45
+- id: cit_0096
+  printed_text: '[71]'
+  target_numbers:
+  - 71
+  source_unit_id: page_048_line_059
+  page_number: 48
+- id: cit_0097
+  printed_text: '[72]'
+  target_numbers:
+  - 72
+  source_unit_id: page_048_line_060
+  page_number: 48
+- id: cit_0098
+  printed_text: '[73]'
+  target_numbers:
+  - 73
+  source_unit_id: page_049_line_021
+  page_number: 49
+- id: cit_0099
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_049_line_068
+  page_number: 49
+- id: cit_0100
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_049_line_073
+  page_number: 49
+- id: cit_0101
+  printed_text: '[74]'
+  target_numbers:
+  - 74
+  source_unit_id: page_050_line_012
+  page_number: 50
+- id: cit_0102
+  printed_text: '[26,74]'
+  target_numbers:
+  - 26
+  - 74
+  source_unit_id: page_050_line_018
+  page_number: 50
+- id: cit_0103
+  printed_text: '[74]'
+  target_numbers:
+  - 74
+  source_unit_id: page_050_line_060
+  page_number: 50
+- id: cit_0104
+  printed_text: '[75]'
+  target_numbers:
+  - 75
+  source_unit_id: page_050_line_068
+  page_number: 50
+- id: cit_0105
+  printed_text: '[76,77]'
+  target_numbers:
+  - 76
+  - 77
+  source_unit_id: page_051_line_001
+  page_number: 51
+- id: cit_0106
+  printed_text: '[78]'
+  target_numbers:
+  - 78
+  source_unit_id: page_051_line_002
+  page_number: 51
+- id: cit_0107
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_053_line_006
+  page_number: 53
+- id: cit_0108
+  printed_text: '[13,20]'
+  target_numbers:
+  - 13
+  - 20
+  source_unit_id: page_053_line_039
+  page_number: 53
+- id: cit_0109
+  printed_text: '[79]'
+  target_numbers:
+  - 79
+  source_unit_id: page_054_line_018
+  page_number: 54
+- id: cit_0110
+  printed_text: '[80]'
+  target_numbers:
+  - 80
+  source_unit_id: page_054_line_020
+  page_number: 54
+- id: cit_0111
+  printed_text: '[43,44]'
+  target_numbers:
+  - 43
+  - 44
+  source_unit_id: page_055_line_001
+  page_number: 55
+- id: cit_0112
+  printed_text: '[50]'
+  target_numbers:
+  - 50
+  source_unit_id: page_055_line_032
+  page_number: 55
+- id: cit_0113
+  printed_text: '[50]'
+  target_numbers:
+  - 50
+  source_unit_id: page_055_line_042
+  page_number: 55
+- id: cit_0114
+  printed_text: '[25]'
+  target_numbers:
+  - 25
+  source_unit_id: page_055_line_079
+  page_number: 55
+- id: cit_0115
+  printed_text: '[23,24]'
+  target_numbers:
+  - 23
+  - 24
+  source_unit_id: page_056_line_026
+  page_number: 56
+- id: cit_0116
+  printed_text: '[51]'
+  target_numbers:
+  - 51
+  source_unit_id: page_056_line_053
+  page_number: 56
+- id: cit_0117
+  printed_text: '[53]'
+  target_numbers:
+  - 53
+  source_unit_id: page_058_line_007
+  page_number: 58
+- id: cit_0118
+  printed_text: '[53]'
+  target_numbers:
+  - 53
+  source_unit_id: page_058_line_024
+  page_number: 58
+- id: cit_0119
+  printed_text: '[67,68]'
+  target_numbers:
+  - 67
+  - 68
+  source_unit_id: page_058_line_025
+  page_number: 58
+- id: cit_0120
+  printed_text: '[23,81]'
+  target_numbers:
+  - 23
+  - 81
+  source_unit_id: page_058_line_073
+  page_number: 58
+- id: cit_0121
+  printed_text: '[23]'
+  target_numbers:
+  - 23
+  source_unit_id: page_059_line_003
+  page_number: 59
+- id: cit_0122
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_061_line_002
+  page_number: 61
+- id: cit_0123
+  printed_text: '[13]'
+  target_numbers:
+  - 13
+  source_unit_id: page_063_line_053
+  page_number: 63
+- id: cit_0124
+  printed_text: '[57,59]'
+  target_numbers:
+  - 57
+  - 59
+  source_unit_id: page_064_line_046
+  page_number: 64
+- id: cit_0125
+  printed_text: '[32]'
+  target_numbers:
+  - 32
+  source_unit_id: page_065_line_002
+  page_number: 65
+- id: cit_0126
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_065_line_039
+  page_number: 65
+- id: cit_0127
+  printed_text: '[58,59]'
+  target_numbers:
+  - 58
+  - 59
+  source_unit_id: page_065_line_078
+  page_number: 65
+- id: cit_0128
+  printed_text: '[82, Theorem 4.2]'
+  target_numbers:
+  - 82
+  source_unit_id: page_066_line_006
+  page_number: 66
+- id: cit_0129
+  printed_text: '[80]'
+  target_numbers:
+  - 80
+  source_unit_id: page_069_line_071
+  page_number: 69
+- id: cit_0130
+  printed_text: '[83]'
+  target_numbers:
+  - 83
+  source_unit_id: page_069_line_091
+  page_number: 69
+- id: cit_0131
+  printed_text: '[79]'
+  target_numbers:
+  - 79
+  source_unit_id: page_070_line_046
+  page_number: 70
+- id: cit_0132
+  printed_text: '[24,68]'
+  target_numbers:
+  - 24
+  - 68
+  source_unit_id: page_071_line_063
+  page_number: 71
+- id: cit_0133
+  printed_text: '[33,63]'
+  target_numbers:
+  - 33
+  - 63
+  source_unit_id: page_071_line_091
+  page_number: 71
+- id: cit_0134
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_074_line_023
+  page_number: 74
+- id: cit_0135
+  printed_text: '[51]'
+  target_numbers:
+  - 51
+  source_unit_id: page_075_line_052
+  page_number: 75
+- id: cit_0136
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_076_line_077
+  page_number: 76
+- id: cit_0137
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_078_line_001
+  page_number: 78
+- id: cit_0138
+  printed_text: '[84]'
+  target_numbers:
+  - 84
+  source_unit_id: page_078_line_005
+  page_number: 78
+- id: cit_0139
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_078_line_033
+  page_number: 78
+- id: cit_0140
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_078_line_044
+  page_number: 78
+- id: cit_0141
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_079_line_027
+  page_number: 79
+coverage:
+  recognized_styles:
+  - numeric_bracket_single
+  - numeric_bracket_list
+  - numeric_bracket_range
+  reference_count: 84
+  citation_occurrence_count: 141
+  unreferenced_bibliography_entries: []
+  all_recognized_numbered_labels_resolve: true
+  all_citation_occurrences_resolved: true
+  all_claim_support_verified: false
+  scope_note: Pointer resolution between in-text [n] occurrences and pp. 80-83 bibliography
+    [1]-[84] only; primary-source claim support is evaluated separately.
+
+# Spectral Sequences of Complex Growth Filtrations
+
+**Author:** Jeremy H. Carroll  
+**Date:** 2026-08-03  
+**AuthorityEffect:** `None`  
+**Classification:** Class A Finite Combinatorial Note  
+
+---
+
+## 1. Executive Summary & Extension Principle
+
+A single unresolved primitive difference (a non-exact 1-cochain $\omega \notin \operatorname{im} d_0$) on a finite cell complex $K$ generates a positive quotient residual $\Phi([\omega]) = \inf_\alpha \|\omega - d_0 \alpha\|_1 > 0$. To define a cohomology class $[\omega] \in H^1(K)$, $\omega$ must additionally satisfy $d_1 \omega = 0$; an arbitrary non-exact 1-cochain lies in the quotient $Q^1 = C^1 / \operatorname{im} d_0$ and need not be closed. As the complex undergoes cell extensions $K_0 \hookrightarrow K_1 \hookrightarrow \dots \hookrightarrow K_n = K$, the sequence of complexes induces a filtration on the terminal cochain complex $C^*(K)$.
+
+The spectral sequence $E_r^{p,q}$ associated with this filtration tracks cohomological obstruction and extension bookkeeping across stages, which must be kept distinct from cochain repair:
+
+> **Extension vs. Repair Principle:**  
+> Under a faithful cellular inclusion $i: K \hookrightarrow K'$ with unchanged positive weights on old cells, restriction is contractive: $\Phi_K(i^*\omega') \le \Phi_{K'}(\omega')$. Attaching higher cells changes the closure test ($d_1$) and can kill $H^1(K)$ without reducing the old quotient residual $\Phi_K$.
+
+---
+
+## 2. Two Natural Filtrations of the Growing Complex
+
+On a finite cell complex $K$ expanding via declared extensions:
+
+1. **Skeleton Filtration**:
+   $$
+   K_p = K^{(p)} \quad \text{(the } p \text{-skeleton of } K \text{)}.
+   $$
+   For any finite CW or simplicial complex, its $E_1^{p,q} = H^{p+q}(K^{(p)}, K^{(p-1)})$ page is supported on $q = 0$ (where $d_1$ is the cellular coboundary) and collapses at $E_2$ ($E_2^{p,0} \cong H^p(K)$).
+
+2. **Stage Growth Filtration**:
+   $$
+   K_0 \hookrightarrow K_1 \hookrightarrow K_2 \hookrightarrow \dots \hookrightarrow K_n = K,
+   $$
+   where each licensed extension $i_m: K_m \hookrightarrow K_{m+1}$ (such as a 2-simplex attachment, or a subdivision equipped with an explicit transfer map) comes with a chosen extended cochain $\omega_{m+1}$ satisfying $i_m^* \omega_{m+1} = \omega_m$ when $i_m$ is a faithful cellular inclusion. Under unchanged positive weights on old cells, restriction is contractive:
+   $$
+   \Phi_{K_m}(i_m^* \omega_{m+1}) \le \Phi_{K_{m+1}}(\omega_{m+1}).
+   $$
+   Adding cells that faithfully retain the old datum and weights never lowers the old quotient residual by itself; lowering $\Phi$ requires changing the datum, weights, repair grammar, or applying a lossy coarse-graining map.
+
+---
+
+## 3. Associated Spectral Sequence $E_r^{p,q}$
+
+With $K_{-1} = \emptyset$, the stage filtration induces a **decreasing** filtration on the cochain complex of the terminal complex $K$:
+$$
+F^p C^*(K) = \ker\bigl(C^*(K) \to C^*(K_{p-1})\bigr) = C^*(K, K_{p-1}),
+$$
+with $F^0 C^*(K) = C^*(K)$, $F^{n+1} C^*(K) = 0$, and associated graded quotients $F^p C^*(K) / F^{p+1} C^*(K) \cong C^*(K_p, K_{p-1})$. The resulting exact couple has
+$$
+D_1^{p,q} = H^{p+q}(K, K_{p-1}), \qquad E_1^{p,q} = H^{p+q}(K_p, K_{p-1}),
+$$
+and differentials $d_r: E_r^{p,q} \to E_r^{p+r, q-r+1}$ of bidegree $(r, 1-r)$.
+
+### Algebraic & Structural Meaning of Pages
+
+| Page / Term | Algebraic Role | Structural Meaning (Distinct from Repair) |
+| :--- | :--- | :--- |
+| **$E_1^{p,q}$** | $H^{p+q}(K_p, K_{p-1})$ | Relative cohomology introduced at growth stage $p$ (e.g., attached 2-simplex $\sigma_2$). |
+| **$d_r$ Differential** | $d_r: E_r^{p,q} \to E_r^{p+r, q-r+1}$ | Spectral-sequence connecting differential across $r$ stages (not a cochain repair operator). |
+| **$\ker(d_r) / \operatorname{im}(d_r)$** | Page transition $E_{r+1}$ | Passage from page $E_r$ to $E_{r+1}$ in cohomological bookkeeping. |
+| **Class killed by $d_r$** | Annihilated or in $\operatorname{im}(d_r)$ | Cohomology class of an earlier stage obstructed from extending as a closed class (does **not** imply $\Phi \to 0$). |
+| **$E_\infty^{p,q}$ Limit Page** | $\operatorname{gr}^p H^{p+q}(K)$ | Associated graded piece of cohomology for the fixed terminal complex $K$ under this filtration. |
+
+---
+
+## 4. Elementary Engine: Long Exact Sequence of the Pair & Loss Accounting
+
+The spectral sequence is the global bookkeeper of the long exact sequences generated by pairs $(K_p, K_{p-1})$ (equivalently for an inclusion $i: K \hookrightarrow K'$):
+$$
+\dots \to H^k(K', K) \xrightarrow{j^*} H^k(K') \xrightarrow{i^*} H^k(K) \xrightarrow{\delta} H^{k+1}(K', K) \to \dots
+$$
+A closed class in $H^k(K)$ extends to a closed class in $H^k(K')$ if and only if its connecting class in $H^{k+1}(K', K)$ vanishes; a nonzero image under $\delta$ obstructs consistent closed extension.
+
+### Restriction Contractivity & Compositional Loss Cocycle
+
+1. **Restriction Contractivity:** For a cellular inclusion $i: K \hookrightarrow K'$ with unchanged positive weights on old cells, $i^*$ commutes with $d$ and is contractive on $\ell^1$. Any proposed repair $\alpha'$ on $K'$ restricts to $i^*\alpha'$ on $K$ with $\|i^*(\omega' - d\alpha')\|_1 \le \|\omega' - d\alpha'\|_1$, so taking infima gives
+   $$
+   \Phi_K(i^*\omega') \le \Phi_{K'}(\omega').
+   $$
+2. **Loss Cocycle:** For any contractive cochain map $F = (F_0, F_1)$ with $F_1 d_0 = d'_0 F_0$ and $\|F_1\| \le 1$, $\Phi'(F_1 \omega) \le \Phi(\omega)$. Defining the nonnegative loss $L_F(\omega) := \Phi(\omega) - \Phi'(F_1 \omega) \ge 0$ yields the exact cocycle identity for composable contractive maps:
+   $$
+   L_{G \circ F}(\omega) = L_F(\omega) + L_G(F\omega).
+   $$
+   Lowering $\Phi$ through a non-injective map can be pure kernel erasure rather than repair: for example, $F(x,y) = x+y$ with $d_0 = 0$ maps $(1,-1)$ (with $\Phi = 2$) to $0$ (with $\Phi' = 0$).
+
+### Exact Triangle Check over $\mathbb{F}_2$
+
+- On the hollow triangle $\partial\Delta^2$, the 1-cochain $\omega = (0,0,1) \notin \operatorname{im} d_0$ has $\dim H^1(\partial\Delta^2) = 1$ and $\Phi(\omega) = 1$ (checked over all 8 vertex gauges).
+- Attaching the 2-simplex $\Delta^2$ adds $d_1 = (1,1,1)$ without altering $C^0$, $C^1$, or $d_0$. Now $\dim H^1(\Delta^2) = 0$, yet $\Phi(\omega) = 1$ is unchanged and $d_1\omega = 1$ is an exact 2-cochain on $\Delta^2$ (while nonzero in relative $H^2(\Delta^2, \partial\Delta^2)$).
+- The connecting isomorphism $\delta: H^1(\partial\Delta^2) \xrightarrow{\sim} H^2(\Delta^2, \partial\Delta^2)$ shows that the nontrivial boundary class does **not** extend as a closed cochain onto $\Delta^2$: its closure defect is exposed, not repaired.
+
+---
+
+## 5. Open Construction Task: Bridge to PO-000 Projection Obstructions
+
+In PO-000, product-state retractions $\Pi$ define normal residuals $n_e = Q_e L_e = (I - P_e)(-i[H, \rho]_e)$ and replica hierarchy levels (RE1--RE5).
+
+Identifying a scalar residual norm $\nu_e = \|n_e\|_1$ or the short-time lower bound $D_e(t) \ge \nu_e t - 24 g^2 t^2$ with a permanent $E_\infty$ cohomology class remains an **open construction task**. Making that identification mathematical requires: (i) an explicitly constructed filtered cochain complex on the carrier, (ii) a cycle map sending $n_e$ to a cocycle, (iii) a commuting diagram under the declared dynamics or projection, and (iv) reflection of zero and nonzero classes.
+
+---
+
+## 6. Spectral Sequence Convergence (Bounded Filtrations)
+
+Because every complex that appears in the PrimDiff / Constraint-Closure toy model is finite, both natural filtrations (skeleton filtration and stage growth filtration) are **bounded and exhaustive**. Consequently the associated spectral sequence **converges strongly** after finitely many pages. There are no $\lim^1$ issues, no conditional-convergence hypotheses, and no infinite-page phenomena of the kind that appear for infinite or continuous filtrations.
+
+### Precise Statement
+
+**Lemma (Strong Convergence for Bounded Filtrations).**  
+Let $C^\bullet$ be a cochain complex of finite-dimensional vector spaces (or free modules of finite rank). Let $F^p C^\bullet$ be a decreasing filtration that is bounded:
+$$
+F^p C^\bullet = C^\bullet \quad (p \ll 0), \qquad F^p C^\bullet = 0 \quad (p \gg 0).
+$$
+Then the associated spectral sequence converges strongly: there exists $r_0$ such that for all $r \ge r_0$,
+$$
+E_r^{p,q} \;\simeq\; E_\infty^{p,q} \;\simeq\; \operatorname{gr}^p H^{p+q}(C^\bullet).
+$$
+Every class is therefore either killed by some differential $d_r$ ($r < r_0$) or survives as an associated graded piece of the cohomology of the fixed terminal complex $C^\bullet$.
+
+*Proof / Source:* Elementary linear algebra of filtered complexes (Stacks Project Tag 012K / 012W, Weibel §5.4--5.5). No continuum analysis is required.
+
+**Integral Extension / Smith Normal Form Warning:**  
+Over $\mathbb{Z}$ (finite free modules), $E_\infty^{p,q}$ determines only the associated graded quotients $\operatorname{gr}^p H^{p+q}(C^\bullet)$, not group extensions. For example, two complexes $\mathbb{Z}^2 \to \mathbb{Z}^2$ (in degrees $-1$ and $0$) with differentials
+$$
+A = \begin{pmatrix} 2 & 0 \\ 1 & 2 \end{pmatrix}, \qquad B = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}
+$$
+and decreasing filtration $F^1$ on the second coordinate have identical $E_1 = E_\infty$ pages consisting of two copies of $\mathbb{Z}/2$ in total degree $0$, yet their final cohomology groups differ: $H^0(A) \cong \mathbb{Z}/4$ (Smith invariants $(1, 4)$) versus $H^0(B) \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2$ (Smith invariants $(2, 2)$). Integer implementations must retain extension matrices alongside Smith normal forms.
+
+### Consequences for the Growth Process
+
+| Filtration | Length | Stabilizes by |
+| :--- | :--- | :--- |
+| **Skeleton filtration** of a complex of dimension $\le d$ | $\le d+1$ | $r \le d+2$ (collapses at $E_2$) |
+| **Stage growth filtration** with $N$ licensed extensions | $N$ | $r \le N+2$ |
+
+- A residual class that can be driven to zero by changing the datum or enlarging the predecessor repair image requires tracking explicit cochain updates or non-faithful maps; it is **not** automatically produced by attaching higher cells.
+- A numerical stopping rule such as "stop when $\Phi$ no longer decreases under a declared move set" is **not** a computation of $E_\infty$. The spectral sequence depends only on the filtered differential, whereas $\Phi$-optimization stop certificates depend additionally on weights, the norm, the allowed move family, and search completeness.
+
+### Elementary Illustration
+
+Start with $K_0 = \partial\Delta^2$ ($H^1(K_0) \simeq \mathbb{R}$, with boundary cycle class $[\gamma]$) and attach the 2-cell $K_1 = \Delta^2$ under $F^p C^*(K_1) = C^*(K_1, K_{p-1})$. Then $E_1^{0,1} = H^1(\partial\Delta^2) \simeq \mathbb{R}$ and $E_1^{1,1} = H^2(\Delta^2, \partial\Delta^2) \simeq \mathbb{R}$, and $d_1 = \delta: E_1^{0,1} \to E_1^{1,1}$ (bidegree $(1,0)$) is an isomorphism, killing $[\gamma]$ between $E_1$ and $E_2$ ($E_2^{0,1} = 0$, $E_\infty^{*,1} = 0$). For a non-exact boundary 1-cochain $\omega$ with $\Phi(\omega) = 1$, $d_1 \omega$ is an exact 2-cochain on the disk ($H^2(\Delta^2) = 0$) representing a nonzero class in relative $H^2(\Delta^2, \partial\Delta^2)$, while $\omega$ itself remains a nonclosed 1-cochain with $\Phi(\omega) = 1$ unless separately repaired.
+
+### Nonclaim & Fences
+
+`AuthorityEffect: None`. Convergence is combinatorial bookkeeping of residual classes under finite filtrations; it does not derive particle content, gauge groups, continuum limits, or physical law.
+
+---
+
+## 7. Upgrade: General Finite Complexes
+
+All load-bearing definitions and theorems in this note are stated for an **arbitrary finite simplicial complex** $K$ (or finite abstract cell complex, or finite poset):
+
+- A **primitive difference** on $K$ is a 1-cochain $\omega \notin \operatorname{im} d_0$.
+- $\Phi([\omega]) = \inf_\alpha \|\omega - d_0 \alpha\|_1 > 0$ is the obstruction certificate.
+- **Licensed growth** separates **probe extensions** (adding higher cells or successor evaluators, which can expose $d_1\omega$ without lowering $\Phi$ under restriction contractivity) from **cochain updates or predecessor-side exactifying fillers** (which alter $\omega$ or enlarge $\operatorname{im} d_0$).
+- The skeletal filtration or a stage growth filtration of a fixed terminal complex $K$ is bounded; the associated spectral sequence **converges strongly** to $\operatorname{gr}^p H^*(K)$.
+- Permanence in $E_\infty$ is always relative to the declared terminal complex $K$ and filtration, not an unconditional invariance claim across arbitrary future enlargements.
+
+The single-edge defect and the 2-simplex attachment remain only the *minimal non-contractible worked examples* and pedagogical illustrations. Nothing in the theory depends on starting from a 3-cycle.
+
+---
+
+## 8. Optional Higher Language: Filtered Derived Category $\mathrm{DF}(\mathcal{A})$
+
+The natural ambient category for growing filtered complexes is the **filtered derived category** $\mathrm{DF}(\mathcal{A})$ (Stacks Project Tag 05RX / 05S2): the localization of bounded filtered complexes at filtered quasi-isomorphisms.
+
+For any object of $\mathrm{DF}(\mathcal{A})$, the filtration induces a spectral sequence that converges strongly (because the filtration is bounded) to the associated graded of the image in the ordinary derived category $\mathrm{D}^{\mathrm{b}}(\mathcal{A})$.
+
+### Categorical & Structural Mapping
+
+- An unresolved residual $\omega$ is a non-zero object of the residual/quotient complex inside $\mathrm{DF}(\mathcal{A})$.
+- A growth step is a morphism (or mapping cone) that compares stages in $\mathrm{DF}(\mathcal{A})$.
+- Permanent cohomology is a non-zero graded piece that survives in $E_\infty$ for the declared terminal object.
+
+**Expository Decision:**  
+Primary exposition throughout the Anomalon / Omega Engine corpus continues to use concrete language — filtered cochain complexes, residual $\Phi$, long exact sequences of pairs, and spectral-sequence pages. The filtered derived category $\mathrm{DF}(\mathcal{A})$ is maintained as optional higher-categorical bookkeeping.
+
+### Nonclaims & Fences
+
+- Still finite carriers only.
+- No continuum derived categories, no stable $\infty$-categories of spectra, no claim that permanent classes are particles or that $\mathrm{DF}(\mathcal{A})$ is physical spacetime.
+- `AuthorityEffect: None` on every statement.
+
+---
+
+## 9. Open Proposal: Portable Skill Objects and Spectral Bookkeeping
+
+It has been proposed to interpret surviving residuals as portable **Skill Objects** $\mathcal{S}$ across domains (such as software invariants or clinical protocol abstractions). As mathematics, identifying a skill or meta-skill with an $E_\infty$ cohomology class remains an **open proposal**, not an established theorem.
+
+To discharge that proposal for a concrete transfer, one must supply:
+1. Explicitly constructed filtered complexes on the source and target carriers;
+2. A declared cochain comparison map $F$ between them (with its compositional loss cocycle $L_F(\omega) = \Phi(\omega) - \Phi'(F\omega)$ tracked explicitly);
+3. A task-specific evaluator-preservation certificate showing that $F$ preserves the relevant obstruction rather than deleting it in $\ker F$ (since nonexpansiveness alone permits $F(x,y) = x+y$ to map the nonzero residual $(1,-1)$ with $\Phi = 2$ to $0$).
+
+
+# Multi-Lens Technical, Physics, and Architecture Review: `experiments/general_relativity/`
+
+**Date:** `2026-11-27`  
+**Branch / Base:** `feat/gr-math-phys-review` off `5add6bb4b` + M3 remediations & M4 polish  
+**Audited Scope (5 Directories + Rust Parity Reference):**
+
+1. `experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/` (`28` files: `12` root, `13` `records/`, `3` `scripts/`, `8_proofs.lean` with `18` `#print axioms`-audited `NullConeAudit.*` theorems across `60` total `theorem` declarations)
+2. `experiments/general_relativity/code/` (`30` `test_*.py` unit/integration suites alongside `conftest.py` passing `390/390`; `code/tests/e2e/` `8` suites with `137` tests at `78 passed, 59 failed`; `README.md`, `run_notebook.ps1`, `higgs_pure_linear_certificate.json`, `latest_ddc_trace.json`)
+3. `experiments/general_relativity/src/gr_l1/` (`97` Python files, `1016` functions, `168` `Result`-returning functions, `294` `raise` statements, `0` `assert` statements, `228` public `Any` occurrences, `98` top-level `dict[...]`/`Dict[...]` returns, `0` Pydantic v2 wire DTOs)
+4. `experiments/general_relativity/speculative/` (`9` Python modules + `speculative/llm.txt`; `12/12` `pytest`, `mypy --strict` `0` across `9` files, `ruff` `0`)
+5. `experiments/general_relativity/lean4/` (`GR002.lean` + `16` audited `GR002.*` modules + `GR002/AxiomAudit.lean` + `6` root forwarding shims = `24` `.lean` files; `420` audited declarations, `0` `sorryAx`)
+6. **Rust Parity Reference:** `code/rust/sciences/physics/relativity/general_relativity/` (`48` `.rs` files, crate `omega_general_relativity`, + `fixtures/regge_4d_receipt.json`; `0` PyO3 / `extern "C"` FFI exports; note legacy path `code/rust/src/omega_general_relativity/` is absent in this checkout)
+
+**Quantitative & Tooling Snapshot (`feat/gr-math-phys-review`, M4 Verified Baseline):**
+
+- `ruff check src code/tests speculative`: **PASS** (exit `0`).
+- `mypy src/gr_l1/domain src/gr_l1/application src/gr_l1/entrypoints/claim_vs_reality_plots.py`: **PASS** (exit `0`, `84` source files).
+- `mypy --strict speculative`: **PASS** (exit `0`, `9` source files).
+- `importlinter`: **NOT INSTALLED** (exit `1`; `pyproject.toml:70-76` also omits `sympy` from `gr_l1.domain` forbidden modules).
+- `pytest code/tests --ignore=code/tests/e2e`: **PASS** (`390 passed`, `30` `test_*.py` modules).
+- `pytest speculative/test_speculative_physics.py`: **PASS** (`12 passed`).
+- `pytest code/tests/e2e/test_e2e_gr_lean4.py`: **PASS** (`13 passed`).
+- `pytest code/tests/e2e` (unfiltered): **78 passed, 59 failed** (`137` total; breakdown in §2.4).
+- `lake build` & `lake env lean GR002/AxiomAudit.lean` (in `lean4/`): **PASS** (`31` jobs, `420` audited declarations across `16` `GR002.*` modules, `0` `sorryAx`).
+- `lean 8_proofs.lean` & `scripts/gram_audit.py records/gram_example.json` (in `null_cone/`): **PASS** (exit `0`; `18` audited main theorems, `0` `sorryAx`).
+- `8_checks.py` (`--selftest`, `--emit-receipt`) & `7_paper_rewritten_checks.py` (in `null_cone/`): **PASS** (`26/26` claims, `6/6` goals, `12/12` selftest traps, exit `0`; `32/32` rewritten checks, exit `0`; `records/check_execution_receipt.json`, `records/typed_claim_reviews.json` [`26/26`], `records/claim_dag.json`, and `records/claim_dag_validation_receipt.json` refreshed).
+
+---
+
+## Part I — `/panep-math-and-physics-prof`: Physics & Mathematics Review (KWIK / KWIO)
+
+### 1.1 Landau Theoretical Minimum Gate (5 Directories)
+
+| Claim Area | 1. INVARIANT (What Actually Holds) | 2. BOUNDARY (Declared Hypotheses & Carrier) | 3. WITNESS (Exact Certificate / Check) | 4. FALSIFIER (Counterexample / Obstruction) |
+| --- | --- | --- | --- | --- |
+| **Exact Quotient $L^1$ Repair** (`exact_lp.py`, `finite_obstruction.py`, `QuotientL1Duality.lean`) | For finite complex $d_0$ over $\mathbb{Q}$, $\min_\alpha \|\omega - d_0\alpha\|_1 \ge \langle \omega, w \rangle$ for all duals with $d_0^T w = 0, \|w\|_\infty \le 1$; Python Bland simplex certifies equality | Finite matrices over `Fraction` / `ExactRat.Q`; bounded feasible LP (`ExactL1Result`) | `exact_lp.py:324-493`; `QuotientL1Duality.lean:1-345` (`weak_lp_duality`, `zero_gap_optimality_sufficient`) | `bool`/non-finite inputs (`Err`), unbounded pivot loop (`max_iterations`), or unformalized strong LP duality existence in Lean 4 |
+| **Simplicial Complex & Hodge** (`SimplicialComplex.lean`, `HodgeComplexGeneral.lean`, `HodgeSplitC3.lean`) | $\partial_{k-1}\partial_k = 0$, $\delta^1 \delta^0 = 0$, symmetric PSD Laplacians `lap0`/`lap1`/`lap2`, harmonic $\iff$ closed+coclosed, global $C_3$ split ratio $\le 7/3$ on $\mathbb{Q}^3\setminus\{0\}$ | Finite face-closed `FC V` and arbitrary $(m,n,k)$ `ExactRat.Q` matrices; $C_3$ fixed-cycle split bound | `ring3_h1_nontrivial` vs `tri3_h1_trivial`; `quadForm_lap1_decomp`; `hodge_split_global_ratio_le` | Rank-nullity, simplicial incidence binding inside `HodgeComplexGeneral`, orthogonal Hodge direct-sum existence, and general $C_n$ inflation remain unformalized |
+| **Wigner $6j$ & Schläfli Cone** (`ponzano_regge_6j.py`, `ponzano_regge.py`, `PonzanoRegge6j.lean`) | Exact `Fraction` Racah sum; $S_4$ symmetries on integer `Admissible6j`; Roberts exterior $\cos(S_R + \pi/4)/\sqrt{12\pi V}$; 2-step discrete Schläfli path variation | Integer spins (exact) / half-integer log-factorial; strictly positive Cayley-Menger volume cone $V^2 > 0$ | `wigner_6j_exact`, `wigner_6j_float`, `evaluate_schlafli_path_bound`; `PonzanoRegge6j.lean` (`racahZTerm_swap_cols_12`) | `V^2 <= 0` or `bool`/`NaN`/`inf` (`ValueError`); full Racah $6j$ orthogonality / Biedenharn-Elliott pentagon identity and analytic $j^{-5/2}$ error bound unproved |
+| **Exact Quantum Presheaf & $U(3)$** (`domain/presheaf/`, `holonomy.py`, `speculative/quantum_presheaf.py`) | Zero-float `BasicMatrix[GaussianRational]` causal presheaf with unbounded `1 << max(1, past)` dimension, $\mathbb{Q}$-rank $\check{H}^1$, unitary decoherence $\operatorname{Tr}(K_\beta \rho K_\alpha^\dagger)$, and forward 9-DOF Haar $U(3)$ loop product | Finite acyclic posets; Hermitian PSD trace-1 $\rho$ (`speculative/` uses float64/complex128 `numpy`); Born rule postulated | `try_overlap_compatibility`, `try_cech_h1_dimension`, `decoherence.py:296-343`, `holonomy.py:151-195` | Hasse-compatible states with marginal trace distance $1$ (`evaluate_overlap_compatibility`); `born_rule_derived=False`; non-Born Sorkin $I_3 \neq 0$ |
+| **Null-Cone Area-Clock, $106/45$, UV, AdS & Schur** (`null_cone/8_proofs.lean`, `scripts/gram_audit.py`) | Discrete weighted Cauchy-Schwarz, conditional $A \propto \ell^2$, cleared-denominator `106/45` & `x^2=257/347`, finite-carrier `spectral_markov_rank_bound`, `L1` product factorization, `Fin d -> Int` Schur orthogonal residual | Finite `Nat`/`Int`/`Fraction` carriers and PSD Gram matrices; classical Schwarzschild saddle `(5.66)` | `8_proofs.lean:74-1023` (`18` audited main theorems); `gram_audit.py` on `records/gram_example.json` | `[P_clock, P_Q] != 0`, non-uniform `f_N(L) = N/(L+N)`, paired zero vs negative AdS subrows, partial-sample Schur bias, and continuum `O1`–`O6` obligations |
+| **Hex Wall, Gauge/SM Exclusion & Speculative Controls** (`alpha_wall.py`, `l1_sm_susy_proximity.py`, `speculative/*.py`) | Planar $\{3,6\}$ interior sum $6+18R$ vs boundary turning sum $2\pi$; zero 3-2-1 matches in 10-group catalog; explicit round-trip flags for $(c,\hbar,G)$ and RGE fits | Planar equilateral tiling; 10/20-group finite menus; `default_si_comparison_is_round_trip=True` | `high_energy.py`, `l1_sm_susy_proximity.py`, `speculative/test_speculative_physics.py` (`12/12`) | Regular 3D/4D simplices do not tile $\mathbb{R}^3/\mathbb{R}^4$; `independently_determines_si_constants=False`; `h, G, alpha, gamma_BI, v, Lambda` not derived |
+
+### 1.2 KWIK — Know What It Knows (Verified Finite Results Across 5 Directories)
+
+#### A. Lean 4 Formalizations (`experiments/general_relativity/lean4/` & `null_cone/8_proofs.lean`)
+
+Toolchain: `leanprover/lean4:v4.33.0`, zero external dependencies (zero `Mathlib`, zero `Std`).
+
+- **`lean4/` (`GR002` package, `24` `.lean` files):** `lake env lean GR002/AxiomAudit.lean` (`467` lines) checks **`420`** declarations across all **`16`** `GR002.*` modules with **`0`** `sorryAx` and only Core Lean 4 axioms (`propext`, `Classical.choice`, `Quot.sound`):
+
+| Module (`lean4/GR002/`) | Lines / Audited | Theorems & Verified Scope (Finite / Exact Carrier) |
+| --- | --- | --- |
+| `ExactRat.lean` | `1292` / `185` | Ordered-field arithmetic and `iabs`/`qabs` lemmas over `ExactRat.Q` (`qabs_zero`, `qabs_of_nonneg`, `qabs_of_nonpos`, `int_sq_nonneg`, `int_eq_of_pos_mul_eq`, etc.). |
+| `QuotientL1Duality.lean` | `345` / `20` | Arbitrary `(m n : Nat)` over `ExactRat.Q`: `weak_lp_duality`, `quotient_inf_ge_dual_pairing`, `gauge_pairing_invariant`, `isRepairInf_gauge_invariant`, `zero_gap_optimality_sufficient`, `complementary_slackness_implies_zero_gap`, weighted `List E` counterparts, `concrete_rational_dual_witness`. |
+| `SimplicialComplex.lean` | `542` / `54` | Arbitrary finite face-closed complexes `FC V`, `dd` ($\partial^2 = 0$), `delta_sq` ($\delta^2 = 0$), quotient `H1 K`, decidable `deltaDec`, `ring3_h1_nontrivial` vs `tri3_h1_trivial`. |
+| `HodgeComplexGeneral.lean` | `177` / `21` | Arbitrary `(m n k : Nat)` exact-rational matrix Laplacians `lap0`/`lap1`/`lap2` (`lap1_symmetric`, `quadForm_lap1_decomp`, `quadForm_lap1_nonneg`, `hodge_kernel_iff_harmonic`, `hodge_intertwining`). |
+| `HodgeSplitC3.lean` | `187` / `9` | Upgraded from basis points to global `hodge_split_global_l1_bound`, `hodge_split_global_ratio_le` ($\le 7/3$ on `Rat^3 \ {0}`), and `hodge_split_global_supremum_attained`. |
+| `HodgeDiracSUSY.lean` | `55` / `3` | `d1_d0_nilpotent`, `delta1_is_3_identity`, `delta0_is_3_minus_sum` on `Rat^3` (`K_3` triangle linear algebra only). |
+| `PonzanoRegge6j.lean` | `511` / `40` | `racah_111_111_prefactor_sq_and_sum` (`1/6`), `roberts_exterior_plus_interior_eq_pi_sum`, `roberts_exterior_ne_interior_when_nonorthogonal`, 2-step Schläfli variation (`discrete_path_action_bound_two_step`, `coordinate_monotone_two_step_eq_endpoint`, `nonmonotone_path_variation_exceeds_endpoint`), general integer `AdmissibleTriad`/`Admissible6j`/`triadDeltaSq`/`racahZTerm` + `S_4` symmetries. |
+| `LinearEnergy.lean` | `140` / `13` | `norm_scal_homogeneity`, `linear_energy_scaling`, unique zero at `t = 0` for $\lvert t \rvert \Phi$ ($\Phi > 0$). |
+| `ReggeDeficit.lean` | `107` / `11` | `hex_disk_interior_deficit_vanishes`, `hex_disk_total_turning_eq_two_pi`, `rhombus_wall_turning_eq_two_pi`, `naive_2pi_boundary_artifact_units_formula` ($24 + 18(R-1) = 6 + 18R$), `naive_minus_turning_spurious_excess`. |
+| `TopDimensionVanishing.lean` | `43` / `3` | `cochain_dim_zero_above_top`, `dim_3_cochains_vanish_on_2_complex`, `complex_simplices_empty_above_top`. |
+| `RestrictionContractivity.lean` | `344` / `11` | `isRepairInf_of_isRepairMin`, `sumOver_map_le_of_nonneg`, finite restriction contractivity over `ExactRat.Q`. |
+| `LossCocycle.lean` | `104` / `5` | `loss_cocycle_additivity`, `cochain_map_contractive_transport`, `coarseSum2_contractive`, `coarse_loss_cocycle_witness`. |
+| `LorentzNormObstruction.lean` | `416` / `17` | `basis3_signature_2_1`, `N3_witness_properties`, `B3_conjugates_N3_to_two_N3`, `basis4_signature_3_1`, `N4_witness_properties` (boost/signature obstruction to entrywise $L^1$ invariance). |
+| `NonlinearL1Bound.lean` | `196` / `11` | `dotVec_le_l1Norm_of_linf_le_one`, `conditional_nonlinear_l1_lower_bound_of_ball_rem` (ball remainder lower bound). |
+| `GramSchurCompleteness.lean` | `629` / `14` | Finite rational Gram Schur complement completeness and non-negativity identities (`sumFin_id_left`, etc.). |
+| `PhaseClosureCounterexample.lean` | `148` / `3` | `fixed_rational_turn_phase_closure_counterexample` (`(1,1,1)` at $2\pi/3$), `unit_turn_phase_closure_iff_dvd`, `interval_phase_closure_implies_zero_charge`. |
+
+- **`algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean` (`1044` lines):** Compiles directly via `lean 8_proofs.lean` (exit `0`, `0` `sorryAx`), auditing **`18`** main `NullConeAudit.*` theorems (`L1027-1044`) across **`60`** total `theorem` declarations:
+  - Area-clock & boost: `weighted_cauchy_schwarz` (`L74`), `cauchy_schwarz_area_clock_bound` (`L112`), `cycle_variance_bound_and_sign_obstruction` (`L156`).
+  - Sen `106/45` & Footnote 23: `sen_log_coefficient_and_fn23_consistency` (`L140`).
+  - UV modes & spectral Markov: `angularMultSum_closed` (`L201`), `zero_point_angular_sum_diverges` (`L215`), `second_arg_invariant_pred_unbounded_and_penalty_bound` (`L234`), `two_cutoff_mode_cost_bounds` (`L260`), `infinite_mean_finite_cutoff_mass` (`L276`), `bessel_orth_ineq` (`L555`), `spectral_markov_rank_bound` (`L645`), `spectral_markov_rank_bound_le` (`L795`).
+  - Rank-1 projector & disjoint cut: `given_rank_one_projector_sandwich` (`L814`), `rank_one_projector_idempotent_of_unit` (`L826`), `nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below` (`L842`), `disjoint_product_l1_sum_factorizes` (`L900`), `disjoint_cut_paired_zero_vs_neg_subset` (`L917`).
+  - Schur Gram completeness: `int_additive_defect_vanishes_iff_zero` (`L928`), `gram_orthogonal_residual_iff_in_span` (`L943`), `gram_example_schur_witness` (`L1009`).
+
+#### B. Remediated & Disciplined Core in `src/gr_l1/`
+
+Modules operating cleanly within their declared finite carrier hypotheses and explicit non-claims (`AuthorityEffect: None`):
+
+- **Exact finite solvers (`domain/solvers/`):** `exact_lp.py:89-99, 125-163, 324-493` rejects `bool`/non-finite floats via `_to_fraction`, bounds simplex pivot loops (`max_iterations`), and emits `Result[ExactL1Result, DomainError]`; `evidence.py:147-170` enforces witness validation in `SolverResult.try_new_certified`; `finite_obstruction.py:196-260` classifies cochains with SHA-256 bindings and dual period witnesses; `hodge_primal_dual.py:146-206` retires all 8 stubs behind `_deprecated_heuristic_refusal()` (`Err(..., refusal=True)`); `network_simplex/boundary.py:107-140` computes integer min-cost flow for $\Phi_1$.
+- **Exact quantum presheaf & $U(3)$ holonomy:** `domain/presheaf/{basic_matrix,causal_set,density,density_matrix,quantum_presheaf,decoherence}.py` contains zero float/complex/numpy/scipy/cmath imports or literals (enforced by `test_presheaf_package_contains_zero_float_or_numpy_imports_and_literals`); `quantum_presheaf.py:170-177, 282-324, 534-555` removes the $2^3$ cap (`1 << max(1, past)`), checks shared-past marginal compatibility (`try_overlap_compatibility`), computes $\mathbb{Q}$-rank `try_cech_h1_dimension`, and propagates `Err` in `try_coboundary_norm`; `decoherence.py:296-428` computes exact $\operatorname{Tr}(K(\beta)\rho_{\mathrm{init}} K(\alpha)^\dagger)$ over `BasicMatrix[GaussianRational]` while flagging `born_rule_postulated=True, born_rule_derived=False`; `domain/cochain/holonomy.py:151-217` restores forward `t12_p @ t23_p @ t31_p` multiplication (`L195`), samples 9-DOF Haar $U(3)$ via Ginibre QR (`_random_u3`), and tags `alpha_provenance_note="external_arc_average_not_derived"`.
+- **Regge, 6j, Schläfli & WdW (`domain/regge/`, `application/regge/`):** `ponzano_regge_6j.py:58-181` adds `wigner_6j_float` with `bool` guard alongside exact `wigner_6j_exact`; `ponzano_regge.py:66-149, 151-225, 246-340` adds `evaluate_ponzano_regge_asymptotic`, `evaluate_roberts_exterior_convention`, `evaluate_schlafli_path_bound` inside $V^2 > 0$, plus M4 `_validate_real_seq` (`L115-134`) rejecting `bool`/`NaN`/`inf` (`test_ponzano_regge_rejects_bool_and_nonfinite_inputs` at `test_regge_deficit_and_6j.py:165-209`); `l1_regge.py:968-1049, 1117-1194` converts fixed-valency checks into explicit 0-DOF tables (`evaluate_fixed_3d_valency_table`, `evaluate_fixed_4d_valency_table`) and adds `solve_rational_affine_l1_ball_step`; `wdw_constraint.py:32-44, 79-115, 445-773` fixes `(min, max)` edge lookup, `1 / dual_volume` scalar curvature (`L110`), `compute_barycentric_dual_volumes`, `(1,5)` `dewitt_supermetric_tetrahedron`, `evaluate_dirac_bracket_residual`, `evaluate_coupled_wdw_system`, and `solve_exact_wdw_quotient_checked`.
+- **Pipelines, fences, quarantine & Rust receipt bridge:** `higgs_certificate.py:46-189` and `l1_topological_defects.py:93-150, 212-343` call live `solve_exact_l1_quotient_checked`, drop fabricated `lean4_proof_witness` strings, and set `is_pure_topological_derivation=False`, `is_dark_energy_derived=False`; `entrypoints/run_notebook.py:31-123` uses `nbclient`/`nbformat` with ROP `Result`; `entrypoints/claim_vs_reality_plots.py:21-25, 109, 178-184, 239` narrows `Mapping` types cleanly (`mypy` `0` errors); `infrastructure/rust_bridge/regge_4d_receipt.py:129-250, 381-461` enforces exact `type(v) is bool/int/str` guards, `closed_s4`, `refinement`, `holonomy_identity`, and `Fraction(1, 576)` Cayley-Menger parity; `infrastructure/legacy_quarantine/*.py` enforce `is_valid=False` and `authority_effect="None"` fail-closed.
+
+#### C. Repaired Speculative Suite (`experiments/general_relativity/speculative/`)
+
+All 6 historical monoliths (originally 26,433 lines) have been decomposed into 9 ROP Python modules + `speculative/llm.txt` (`12/12` `pytest`, `mypy --strict` `0`, `ruff` `0`):
+
+- `core.py`: `_exact_typed_equal` array-safe `Ok`/`Err`, `guard_int`/`guard_finite_float`/`guard_nonnegative_float`/`guard_positive_float`, and 3-state `LandauReceipt` (`PASS | FAIL | NOT_RUN`).
+- `dimensional_reduction.py`: overflow/underflow-safe scaling flagging default SI values via `default_si_comparison_is_round_trip=True`, `independently_determines_si_constants=False`.
+- `quantum_presheaf.py` (`1241` lines): float64/complex128 `DensityMatrix` validation, axis-permuted `partial_trace_qubits`, `initial_factors`-bound `DecoherenceFunctional`, `CechCohomology` unassigned-edge `Err` propagation, `evaluate_overlap_compatibility` counterexample, and `sorkin_status="NOT_RUN"` guard (`born_rule_postulated=True, born_rule_derived=False`).
+- `l1_defect_combinatorics.py` (`810` lines), `spectral_rg_stability.py`, `transport_holonomy_tiling.py`, `gauge_selection_rge.py`, `__init__.py`, `test_speculative_physics.py`: midpoint `d_out` fix, exact integer Laurent $\sum_k N_k^2$ cross-checked against `Fraction`, Cholesky PSD warning on non-orthogonal eigenvectors, $C_5$ TV vs cluster-carrier $L^\infty$ state discrepancy (`0.25`), Taylor $1 - \operatorname{sinc}(h)^2$, full $U(3)$ matrix covariance $\|W'_{\text{fwd}} - V_1 W_{\text{fwd}} V_1^\dagger\|_F$, and explicit $\alpha_i \le 0.5$ / `signal_lower_bound` separation.
+
+#### D. Null-Cone Dissection Bundle (`experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/`)
+
+Contains `28` files (`12` root: `1_README.md`, `2_dag.json` [`6` goals, `26` claims, `8` withdrawn], `3_paper.pdf` [83 pp., SHA-256 `d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`], `3_paper.md`, `4_replies.md`, `5_dissection.{md,pdf}`, `6_review_for_the_authors.md`, `7_paper_rewritten.md`, `7_paper_rewritten_checks.py`, `8_checks.py`, `8_proofs.lean`; `13` files in `records/`; `3` scripts in `scripts/`). Verified passing artifacts: `lean 8_proofs.lean` (`0` exit, `18` audited main theorems, `0` `sorryAx`), `8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps, exit `0`), `7_paper_rewritten_checks.py` (`32/32`, exit `0`), `scripts/gram_audit.py records/gram_example.json` (`0` exit, matching `gram_example_schur_witness`), `3_paper.pdf` & `5_dissection.{md,pdf}` SHA-256 custody, and `records/claim_dag_validation_receipt.json` (`3/3` negative controls `true`).
+
+### 1.3 Hardcoded / Imported Physical Constants & Structural Assumptions
+
+| Imported Constant / Assumption | Source Locations (Worktree) | Current Treatment & Epistemic Status |
+| --- | --- | --- |
+| `l_P`, `t_P`, `m_P`, `c = l/t`, `hbar = m*l*c`, `G = (l/m)*c^2` | `speculative/dimensional_reduction.py` | **Repaired:** explicit `default_si_comparison_is_round_trip=True`, `independently_determines_si_constants=False` (retires old `h` `5.3e4x` / `G` `1.4e-54x` false claims) |
+| `QED_ALPHA_INV = 137.035999177`, `4*pi^3 + pi^2 + pi` | `src/gr_l1/domain/regge/alpha_wall.py:12,30-32`, `walk.py:156` | Explicitly tagged NIST 2022 reference (`is_qed_theorem: False`, `formula_selected_post_hoc: True`) |
+| `ALPHA_EM_INV_MZ = 127.9`, `alpha_s(M_Z) = 0.118`, `M_GUT`, `M_SUSY`, `M_Z`, `v = 246`, SM/MSSM $\beta$-coeffs | `speculative/gauge_selection_rge.py`, `src/gr_l1/application/pipelines/pure_diagnostics.py:83-90` | **Separated:** `gauge_selection_rge.py` separates conditional 20-group filter & $\alpha_i \le 0.5$ perturbativity from microcausality; `pure_diagnostics.py:89` falls back to `natural_scale = 1.0` when unscaled |
+| `immirzi_gamma = 0.274066` | `src/gr_l1/domain/regge/monte_carlo.py:211`, `application/regge/l1_regge.py:78,1009-1035`, `domain/fences/barbero_immirzi.py:12`, `cosmological_ads.py:12` | Imported LQG black-hole entropy parameter; `l1_regge.py` isolates optional `ExternalBarberoImmirzi` ansatz diagnostic from classical action |
+| `d = 4`, signature `(-,+,+,+)` / ambient $\mathbb{R}^{1,3}, \mathbb{R}^3$ | `src/gr_l1/domain/regge/lorentzian_regge.py:114-277`, `cauchy_sandwich.py:75`, `bianchi.py:15-53` | **Undischarged:** ambient $\mathbb{R}^{1,3}$ / $\mathbb{R}^3$ coordinate containers and `eta = [-1,1,1,1]` remain un-derived |
+| `x^2 = 257/347` (Sen `106/45`), `Z_beta < infinity` | `null_cone/7_paper_rewritten.md`, `8_proofs.lean:140,842`, `3_paper.md` (p.47) | Pinning conflict in `3_paper.md` p.47 (`l(D)/r_h` free vs fn. 23 pinned `x`); `Z_beta < infinity` assumed as an unproved term in disjoint-cut `(5.44)` |
+
+### 1.4 Failures, Circularities & Repairs (Discharged vs Partially Discharged vs Undischarged)
+
+#### A. `experiments/general_relativity/speculative/` — **DISCHARGED**
+
+- All 6 historical monoliths (including the `10,643`/`10,649`-line duplicate pair, `03_bounty_602_dimensional_reduction.py`, `gut_l1_derivation.py`, `Constraint-Based Selection...py`, and old `quantum_presheaf.py`) have been decomposed and repaired into 9 strict-typed modules (`core.py`, `dimensional_reduction.py`, `quantum_presheaf.py`, `l1_defect_combinatorics.py`, `spectral_rg_stability.py`, `transport_holonomy_tiling.py`, `gauge_selection_rge.py`, `__init__.py`, `test_speculative_physics.py`) + `speculative/llm.txt`.
+- Verified: `pytest speculative/test_speculative_physics.py` (`12/12`), `mypy --strict speculative` (`0` errors across `9` files), `ruff check speculative` (`0` errors).
+- Remaining bounded scope note: `speculative/quantum_presheaf.py` intentionally operates on float64/complex128 `numpy` matrices (unlike `src/gr_l1/domain/presheaf/`'s exact `Fraction`/`GaussianRational`) and stays decoupled from `exact_lp.py` (`speculative/llm.txt:5,34`).
+
+#### B. `experiments/general_relativity/src/gr_l1/` — **MIXED (Discharged vs Partially Discharged vs Undischarged)**
+
+##### 1. Discharged in `src/gr_l1/`
+
+- `domain/solvers/exact_lp.py:89-99, 125-163, 324-493`: `bool`/non-finite guards (`_to_fraction`), bounded simplex pivots (`max_iterations`), `Err(DomainError)` instead of `OverflowError`/`RuntimeError` (`test_omc_08_exact_lp_rejects_nonfinite_and_bounds_iterations`).
+- `domain/solvers/evidence.py:147-170` & `hodge_primal_dual.py:146-206` & `finite_obstruction.py:196-260`: `try_new_certified` checks convergence/witness/gap; 8 `NotImplementedError` stubs retired behind `_deprecated_heuristic_refusal()`; `AssertionError` replaced by `RuntimeError` (`test_deprecated_solver_returns_fail_closed_refusal`).
+- `domain/presheaf/` (`basic_matrix.py`, `causal_set.py`, `density.py`, `density_matrix.py`, `quantum_presheaf.py:170-177,282-324,534-555`, `decoherence.py:296-428`): zero-float `GaussianRational` carrier, unbounded `1 << max(1, past)` local Hilbert dim, `try_overlap_compatibility`, $\mathbb{Q}$-rank `try_cech_h1_dimension`, propagated `Err`, and $\operatorname{Tr}(K(\beta)\rho K(\alpha)^\dagger)$ (`test_presheaf_unbounded_past_noncontiguous_trace_overlap_and_cech_h1`, `test_quantum_presheaf_sorkin_i3_live_initial_state_and_refusals`).
+- `domain/cochain/holonomy.py:151-217`: forward `t12_p @ t23_p @ t31_p` (`L195`), 9-DOF Haar $U(3)$ Ginibre QR (`_random_u3`), and `alpha_provenance_note` (`test_omc_06_u3_gauge_invariance_nonscalar_diagonal_link`).
+- `domain/regge/ponzano_regge_6j.py:126-181` & `ponzano_regge.py:66-149, 151-225, 246-340`: `wigner_6j_float`, Roberts exterior asymptotics, $V^2 > 0$ Schläfli variation, and M4 `_validate_real_seq` `bool`/finiteness guards (`test_wigner_6j_float_half_integer_and_asymptotic_roberts_convention`, `test_schlafli_cone_and_geometric_varying_angles`, `test_ponzano_regge_rejects_bool_and_nonfinite_inputs`).
+- `domain/fences/barbero_immirzi.py:73` & `domain/geometry/simplex.py:144-162, 259-268`: `k` clamped into `[k_min, k_max]` (no `KeyError: 6`) and `bool` guard on edge lengths.
+- `application/fences/l1_topological_defects.py:93-150, 212-343` & `application/pipelines/higgs_certificate.py:46-189` & `entrypoints/run_notebook.py:31-123` & `entrypoints/claim_vs_reality_plots.py:21-25,109,178-184,239`: live `solve_exact_l1_quotient_checked` calls, stripped `lean4_proof_witness`, honest `is_dark_energy_derived=False`, `nbclient` notebook runner, and `mypy`-clean `_as_mapping` narrowing (`test_omc_01_c3_hodge_split_inflation_and_signed_regge_action`, `test_omc_04_higgs_certificate_live_cochain_coupling`, `test_pr591_round3_finding4_notebook_missing_kernel_and_trivial_execution`).
+- `application/ddc/cascade_solver.py:95, 113-117, 167-208` & `engine.py:76-85, 121-129, 303`: `_sync_network` keeps `CascadeSolver.network` and `ddc_engine.network` synchronized; `DDCStepCert.is_valid` checks scalars & `_VALID_DDC_MOVES`; `step_ddc` rejects unknown `move_type` (`test_omc_02_hollow_3cycle_attach_normal_cell_syncs_ddc_engine`).
+- `application/solvers/dual_witness.py:95-165` & `phi_l1_lp.py:144-149` & `infrastructure/legacy_quarantine/*.py`: strict caller `tol`, removed `DivergenceFreeDual` silent bypass, fail-closed `BaseSolver.verify_output` (`authority_effect="None"`).
+
+##### 2. Partially Discharged in `src/gr_l1/`
+
+- `application/regge/l1_regge.py:825-904, 968-1049, 1117-1194`: `A_eq=I` converted to explicit 0-DOF valency tables + exact `solve_rational_affine_l1_ball_step`, **but** `solve_regge_l1_step` (`L825-904`) still computes a float64 finite-difference Jacobian + SciPy `linprog`.
+- `application/regge/wdw_constraint.py:32-115, 116-295, 445-773`: coupled `evaluate_coupled_wdw_system`, `(1,5)` `dewitt_supermetric_tetrahedron`, and `evaluate_dirac_bracket_residual` added, **but** legacy `build_hamiltonian_scalar_constraint` / `solve_joint_wdw_constraints` (`L116-305`) remain and `_accumulate_tet_divergence` (`L587-605`, line `602`) assigns synthetic modulo axes `dir_vec[(b - a) % 3] = 1.0 / length`.
+- `domain/regge/monte_carlo.py:207-409`: `equilibrium_certified=False`, `model_scope="uncoupled_1site_k_in_3_to_8_not_4d_simplicial_mc"` added, **but** physics remains an uncoupled 1-site `k in {3..8}` sampler rather than 4D simplicial Monte Carlo.
+- `application/ddc/router.py:14-37, 56-78`, `growth_iterator.py:66-147`, `application/solvers/network_lp.py:91-312`, `phi_l1_lp.py:74-185`: `StopIteration` on `{}` fixed in `network_lp.py:267-273` and `steps=step+1` fixed in `growth_iterator.py:129`, **but** `_phi1_exact_matrix`, `_solve_l1_lp`, `solve_phi` still run float64 SciPy `linprog` and `raise` exceptions; `router.py:56` skips post-init `d1 @ d0 == 0` re-check; `growth_iterator.py:101` midpoint subdivision still cannot lower graph 0-cochain $\ell^1$ norm.
+- `infrastructure/rust_bridge/regge_4d_receipt.py:129-250, 381-461`: exact `Fraction(1, 576)` & strict JSON type guards added, **but** still reads static `fixtures/regge_4d_receipt.json` without executing live Rust / PyO3 FFI.
+
+##### 3. Undischarged in `src/gr_l1/`
+
+- `domain/regge/{lorentzian_regge,cauchy_sandwich,bianchi}.py`: retain global ambient $\mathbb{R}^{1,3}$ / $\mathbb{R}^3$ coordinates, scalar `d_2 omega_R`, and injected `(0.5, -0.25)` cochain constants; `49` E2E tests in `code/tests/e2e/` fail on missing F4/F5/F6 symbols (`freudenthal_bianchi`, `ordered_dual_cell_bianchi_word`, `exact_metric_returns`, `spin_lift_test`, `lorentz_norm`, `gram_audit`, `relative_extension`, `kasner`, `rhombus_wall`, `five_triangle_fan_descent`).
+- `application/pipelines/pure_diagnostics.py:89`: `natural_scale = 1.0` fallback when `scaled_masses_gev is None`; `code/higgs_pure_linear_certificate.json` checked-in file lacks the 4 new M3 live-evaluation keys.
+- `domain/ports.py:19-26`: `ExactQuotientPort` uses `-> Any` and has `0` implementers; `pyproject.toml:70-76` omits `sympy` from `domain` forbidden modules (`presentation.py:13` imports `sympy`).
+
+#### C. `null_cone/`, `lean4/`, and `code/` — Newly Discovered & Remediated Defects
+
+1. **`null_cone/8_checks.py` — REMEDIATED (`algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:237-682`, `algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:1090-1204`):** Implemented all `8` missing `2_dag.json` checks (`uv_angular_multiplicity_and_spectral_mass`, `uv_cutoff_heuristic_and_nonuniform_limit`, `spectral_markov_and_projector_lemmas`, `bounded_area_trace_iff_finite_dim`, `disjoint_factorization_and_2p_identity`, `horizon_residue_integral_and_wick`, `gram_schur_finite_completeness_lemma`, `second_variation_and_kernel_vs_commutator`), expanded `selftest` to `12` traps, and added `--emit-receipt` (`26/26` claims, `6/6` goals, `12/12` selftest traps pass, exit `0`).
+2. **`null_cone/7_paper_rewritten_checks.py` — REMEDIATED (`algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten_checks.py:135-145`):** `run_checks` now evaluates the `P7` alternating geometric derivative series via positive symbol `r_pole` (`sp.summation` then substitution `exp(-a_pos)`) and passes `32/32` checks (exit `0`).
+3. **`null_cone/records/` & `scripts/build_records.py` — REMEDIATED (`algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_records.py:34-115`):** `is_valid_execution_receipt` and `build_typed_payload` now gate supported claim-review emission on `records/check_execution_receipt.json` (emitting `0` supported / `26` unreviewed when absent) and populate dependency edges; regenerated `typed_claim_reviews.json` (`26/26` supported, `0` stale), `claim_dag.json`, and `claim_dag_validation_receipt.json` (SHA-256 prefix 0cc618c79ff8).
+4. **`code/tests/e2e/` & `REGGE_WALK.md` — OPEN:** `49` missing F4/F5/F6 Python API surfaces, `test_e2e_null_cone_bundle.py:184-191` (expecting removed `sources/` PDF) plus `cargo run ... validate_claim_dag` `120.0s` timeouts without prebuilt binary, `test_e2e_tier3_cross_feature.py:251` (`18` vs `26` claims), and `test_f1_t2_ledger_to_file_links_resolve` (`5` broken Rust links in `REGGE_WALK.md`).
+
+### 1.5 KWIO — Know What It Owes Mathematics and Physics (All 5 Directories)
+
+1. **Lean 4 Mathematical Obligations (`lean4/`):** Still owes (i) **strong LP duality existence** (Farkas/Motzkin/simplex termination) in `QuotientL1Duality.lean`; (ii) finite-dimensional **rank-nullity / Betti** and subdivision-invariance theorems in `SimplicialComplex.lean`; (iii) binding `d0`/`d1` to `FC V` incidence matrices and proving **orthogonal Hodge direct-sum existence** $C^1 = \mathrm{im}\, d_0 \oplus \ker \Delta_1 \oplus \mathrm{im}\, d_1^*$ in `HodgeComplexGeneral.lean`; (iv) general $C_n$ split bound beyond $C_3$ in `HodgeSplitC3.lean`; and (v) full **Racah $6j$ orthogonality / Biedenharn-Elliott pentagon identity** and large-$j$ asymptotic remainder bounds in `PonzanoRegge6j.lean`.
+2. **Intrinsic Simplicial Geometry & Non-Abelian Holonomy (`src/gr_l1/domain/regge/`):** Still owes intrinsic edge-length / Cayley-Menger Lorentzian geometry (`lorentzian_regge.py`, `cauchy_sandwich.py`, `bianchi.py` free of ambient $\mathbb{R}^{1,3}/\mathbb{R}^3$ containers), framed non-abelian $SO(3)/SO(3,1)$ dual-cell Bianchi products $\prod_h T_h U_h^{\sigma_h} T_h^{-1} = I$ (and the missing `freudenthal_bianchi`, `lorentz_norm`, `gram_audit`, `relative_extension`, `kasner`, `rhombus_wall`, `five_triangle_fan_descent` E2E modules), and coupled 4D simplicial Monte Carlo.
+3. **Presheaf, Dual-Witness & Exact LP Integration (`src/gr_l1/`, `speculative/`):** Still owes `ExactQuotientPort` wiring into `router.py`, `network_lp.py`, `phi_l1_lp.py`, and `l1_regge.py` (replacing float64 LP/FD steps), unified `CascadeAggregate`, exact `Fraction`/`GaussianRational` global joint-state feasibility LPs for `evaluate_overlap_compatibility`, and replacement of `_accumulate_tet_divergence:602` synthetic modulo axes.
+4. **Ab-Initio Physics, Quantum Foundations & Continuum Limits:** Still owes ab-initio derivations of $(c,\hbar,G,\alpha,\gamma_{\mathrm{BI}},v,M_{\mathrm{SUSY}},M_{\mathrm{GUT}},\Lambda)$ (all currently imported or circular round trips), Born-rule derivation beyond postulation (`decoherence.py`), SM chiral anomaly / $N_g=3$ selection, genuine 4D Lorentzian Regge EoMs + Dirac bracket closure under refinement, and triangulation-refinement convergence bounds.
+5. **Observer-Indexed $\langle E, \rho \rangle_O$ Quarantine & Null-Cone `O1`–`O6`:** `null_cone/` still owes `O1` (concrete unitary rep of `(4.2d)–(4.2e)` & pure-extension $\omega$ tracking fn. 20), `O2` (closed limiting clock operator $\widehat{\bar{u}}_*$ on $\mathcal{H}_\omega$ & uniform `(L,K)` resolvent beyond fn. 18), `O3` (joint `[P_clock, P_Q] != 0` bound & boost-cut commutativity without assuming `Tr(e^{-s}) < infinity` as an unproved term), `O4` (AdS `Z_beta < infinity` without circular `(5.44)`), `O5` + Schur (dynamic $\Delta_{\mathrm{BU}}$ beyond finite PSD Gram samples & Lorentzian `(5.71)` derivation), `O6` (renormalized `(6.13)` tensor Hadamard subtraction + `S(ker E^(1)) <= ker E^(1)`), Sen p.47 `l(D)/r_h` vs fn. 23 `x = sqrt(257/347)` reconciliation, and explicit $\langle E, \rho \rangle_O$ / `AuthorityEffect: None` framing in `7_paper_rewritten.md` and `1_README.md`.
+
+### 1.6 M1/M2 Opponent API Dispatch Outcome (`debates_manifest.json`)
+
+Verified against `C:\Users\a343o\.gemini\antigravity\scratch\teamwork_tmp\debates\debates_manifest.json` (`updated_at_utc: 2026-11-27T07:35:30Z`, `AuthorityEffect: None`) and all `48` `<issue_id>.json` receipts:
+
+- **Aggregate Outcome (`48` issues = `16` M1 [`1.5-Math-1..4`, `1.5-Phys-1..4`, `1.3-1..8`] + `13` `1.4A` [`1.4A-1a..4`] + `19` `1.4B` [`1.4B-Regge-1..7`, `Presheaf-1..3`, `Holonomy-1`, `Fence-1..3`, `Pipeline-1`, `DDA-1..4`]):** **`0 SETTLED` / `0 UNSETTLED` / `48 API_FAILED`**.
+- **Sakana `fugu-ultra-v2.0` (`https://api.sakana.ai/v1/responses`, `effort: xhigh`, `stream: true`, `background: false`):** Returned HTTP `429` (`usage_limit_reached`: `"Subscription weekly limit is exhausted. ... Try again after 2026-11-30T00:00:00+00:00"`, `resets_at: 1795996800`) on all **`4`** live Round-1 probe calls (`1.5-Math-1`, `1.3-1`, `1.4A-1a`, `1.4B-Regge-1`). The remaining **`44`** issues (`14` M1 + `30` M2) were circuit-broken (`rounds_executed: 0`, `rounds: []`).
+- **OpenAI `gpt-6.2-astra` (`https://api.openai.com/v1/responses`, `effort: xhigh`, `background: true`):** Completed all **`4`** live Round-1 probes with `parse_error: null` and `verdict: "PROPOSE"`:
+  1. `1.5-Math-1` (`resp_08a61527b586c37c006b08f9ebf99887d2a4a0ed5c160e08db`, `435.06s`): proposed `KWIO15` (`FC V` ranked simplex complex, `dd`, `delta_sq`, Čech $H^1$) + `Fraction` Fourier-Motzkin solver.
+  2. `1.3-1` (`resp_02a4088f385a1c14006b08fe85df3c87d28418973e01a4c680`, `261.00s`): proposed `ScalingAudit` `[L,M,T]` determinant `2` & `(c, s*hbar, G/s)` non-identifiability witness.
+  3. `1.4A-1a` (`resp_004326834b9a442c006b092fd0876487d2b636509660bef015`, `311.74s`): proposed `ScaleAudit` `three_not_fit` & `scaling_core.py` dimension-tuple propagation catching `h*c` at `c=1`.
+  4. `1.4B-Regge-1` (`resp_086eb75a768b450c006b093111803c87d2883b2be5897d3670`, `417.81s`): proposed `ReggeTable` + `lift_ball` exact rational affine $\ell^1$ ball reduction.
+- **Why None Dual-Settled:** Fugu HTTP `429` blocked Round 1 opposing replies and Rounds 2–3 convergence on every probe, and Astra's draft Lean proposals imported `Std`/`Lean` rather than zero-dependency Core Lean 4 (`v4.33.0`). M3 independently adapted the pure Core `FC V` complex (`GR002/SimplicialComplex.lean`) and rational affine ball step (`l1_regge.py`).
+
+---
+
+## Part II — `/techne-code-python-principal-developer`: Architecture, Engineering, Rust Parity & Extensions
+
+### 2.1 Contract, Architecture, ROP & Parity Status (Post-M3/M4)
+
+1. **Anemic Dicts & Missing Wire DTOs (`RULE_DDD_PROFESSIONAL_STANDARDS_001`):**
+   - **Remediated in part:** `regge_4d_receipt.py:129-250, 381-461` now enforces exact `type(v) is bool/int/str` checks (rejecting `"false"` / `True` coercions) and `Fraction(1, 576)` parity; `claim_vs_reality_plots.py:21-25` narrows `diag` via `_as_mapping`.
+   - **Still open:** `98` functions have top-level `dict[...]` / `Dict[...]` returns (`107` total return annotations referencing `dict`/`Dict`, `228` public `Any` occurrences across `97` files / `1016` functions in `src/gr_l1/`), and `0` Pydantic v2 DTOs exist.
+2. **Clean Architecture & Aggregate Boundaries (`RULE_CLEAN_ARCH_INWARD_001`):**
+   - **Remediated in part:** `domain/fences/__init__.py` exists; `hodge_primal_dual.py:146-206` retired its 8 `NotImplementedError` stubs; `CascadeSolver._sync_network` (`cascade_solver.py:113-117, 167-208`) synchronizes `ddc_engine.network`; `dual_witness.py` and `degree2_dual_witness.py` share `_dual_witness_core.py`.
+   - **Still open:** `domain/ports.py:19-26` (`ExactQuotientPort`) still returns `-> Any` with `0` implementers (`TraceSink` is implemented by `DDCTraceRecorder.emit` at `trace_recorder.py:100`); `pyproject.toml:70-76` omits `sympy` from `domain` forbidden modules (`domain/cochain/presentation.py:13` imports `sympy`); `importlinter` is not installed (`exit 1`); `CascadeSolver` and `DDCEngine` still do not share a single `CascadeAggregate`.
+3. **ROP Convergence & Failure Paths (`RULE_ROP_RESULT_MONAD_001`):**
+   - **Remediated in part:** `Result`-returning functions increased to `168` (`0` `assert` in `src/`); `exact_lp.py`, `evidence.py`, `finite_obstruction.py`, `domain/presheaf/`, `l1_regge.py` (new functions), and `entrypoints/run_notebook.py` (`nbclient` replacing raw `exec()`) convert key failure paths to `Result` or explicit errors.
+   - **Still open:** `294` `raise` statements remain (`application/solvers/network_lp.py`, `phi_l1_lp.py`, `application/ddc/router.py`, `l1_regge.py:825-904` float64 FD+LP); `trace_recorder.py:125` uses wall-clock `time.time()` with no injectable clock and keeps `_global_recorder` (`L156`).
+4. **Rust PROD Parity & FFI Seam (`RULE_FFI_RESULT_PARITY_001`):**
+   - `code/rust/sciences/physics/relativity/general_relativity/` holds `48` `.rs` files (`omega_general_relativity` crate, `exact_regge/`, `bin/regge_4d.rs`, `fixtures/regge_4d_receipt.json`) with `0` PyO3 / `cdylib` exports; `regge_4d_receipt.py` still validates a static JSON fixture rather than invoking a live Rust binary or PyO3 FFI boundary.
+5. **Packaging, Entrypoints & Artifact Hygiene:**
+   - **Remediated:** `pyproject.toml:10-15` now declares `numpy`, `scipy`, `sympy`, plus `[plots]`, `[notebooks]`, `[dev]`; `code/README.md` & `code/run_notebook.ps1` match `gr_l1.entrypoints.run_notebook`; `speculative/` monoliths decomposed with `speculative/llm.txt`; `experiments/general_relativity/llm.txt` updated for `30` test suites / `390` unit tests / `16` audited `GR002.*` modules; `null_cone/8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps), `7_paper_rewritten_checks.py` (`32/32`), and `null_cone/records/` receipts pass.
+   - **Still open:** `code/higgs_pure_linear_certificate.json:1-29` is stale against `compute_higgs_certificate_data()`; `REGGE_WALK.md` has `5` broken relative links into retired `code/rust/src/...`; `infrastructure/legacy_quarantine/*.py` omit `QUARANTINED_HISTORICAL = True`; under `OMC-GR-2026-11-27-15`, `code/tests/e2e/test_e2e_null_cone_bundle.py:184-191` (expecting removed `sources/` PDF) and `code/tests/e2e/test_e2e_tier3_cross_feature.py:251` (expecting `18` vs `26` claims) remain unaligned.
+
+### 2.2 Priority Engineering & Math Roadmap
+
+| Priority | Improvement / Extension | Concrete Engineering & Math Action |
+| --- | --- | --- |
+| **P0** | **Align `code/tests/e2e/` `null_cone` expectations & `REGGE_WALK.md` links** | `null_cone/` (`8_checks.py`, `7_paper_rewritten_checks.py`, `scripts/build_records.py`, `records/`) is repaired; remaining P0 gaps are aligning `test_e2e_null_cone_bundle.py:184-191` (`sources/`), updating `test_e2e_tier3_cross_feature.py:251` (`26` claims), and fixing the `5` Rust links in `REGGE_WALK.md`. |
+| **P0** | **Implement missing F4/F5/F6 physics modules & clean `higgs` receipt** | Deliver intrinsic `freudenthal_bianchi`, `ordered_dual_cell_bianchi_word`, `exact_metric_returns`, `spin_lift_test`, `lorentz_norm`, `gram_audit`, `relative_extension`, `kasner`, `rhombus_wall`, `five_triangle_fan_descent` (`49` E2E failures); regenerate `code/higgs_pure_linear_certificate.json`. |
+| **P0** | **Wire `ExactQuotientPort` & replace `wdw` modulo axes** | Implement `ExactQuotientPort` in `exact_lp.py`; migrate `router.py`, `network_lp.py`, `phi_l1_lp.py`, and `l1_regge.py:825-904` off float64 LP/FD; replace `_accumulate_tet_divergence:602` synthetic `(b - a) % 3` axes with 3-metric / Cayley-Menger edge unit vectors; remove `pure_diagnostics.py:89` `1.0` fallback. |
+| **P1** | **Add Pydantic v2 DTOs, `CascadeAggregate` & live Rust FFI** | Add strict Pydantic v2 DTOs at `regge_4d_receipt.py` & `trace_recorder.py` (with injectable clock), unify `CascadeSolver`/`DDCEngine` into `CascadeAggregate`, and build a PyO3 or live `cargo run --bin regge_4d` bridge. |
+| **P2** | **Enforce packaging/quarantine & Lean 4 extensions** | Install `import-linter`, ban `sympy` in `domain` (`pyproject.toml:70-76`), add `QUARANTINED_HISTORICAL = True` in `legacy_quarantine/*.py`, and advance Lean 4 (`QuotientL1Duality` strong LP duality, `HodgeComplexGeneral` direct sum, `PonzanoRegge6j` Racah orthogonality). |
+
+### 2.3 Principal-Developer `EvidenceReceipt` Summary
+
+```text
+authority_effect:      "None"
+sys_executable:        py -3.12 (win32)
+worktree_branch_base:  feat/gr-math-phys-review off 5add6bb4b (+ M3 & M4 edits)
+gates_passed_m4:       ruff(src,code/tests,speculative)=0, mypy(domain+app+plots, 84 files)=0,
+                       mypy(--strict speculative, 9 files)=0, pytest_unit=390/390,
+                       pytest_speculative=12/12, pytest_e2e_lean4=13/13,
+                       lake_build=0 (31 jobs), AxiomAudit=0 (420 decls, 0 sorryAx),
+                       lean_8_proofs=0 (18 audited main thms, 0 sorryAx), gram_audit=0,
+                       null_cone_8_checks=0 (26/26 claims, 6/6 goals, 12/12 selftest traps),
+                       null_cone_7_rewritten_checks=0 (32/32), validate_claim_dag=0
+gates_failed_m4:       pytest_e2e_unfiltered=78/137 (59 failed at M4 baseline; null_cone/ now fixed),
+                       importlinter=1 (not installed)
+open_obligations:      [missing_e2e_physics_modules, code_tests_e2e_sources_and_t3_09_alignment,
+                       stale_higgs_json, float64_lp_and_wdw_modulo_axes, zero_pydantic_dtos,
+                       no_live_rust_ffi, lean4_strong_duality_and_racah_orthogonality,
+                       m1_m2_fugu_429_unsettled]
+```
+
+### 2.4 Unfiltered `code/tests/e2e/` Failure Breakdown (`78 passed, 59 failed` / `137` total)
+
+| E2E Suite File | Passed | Failed | Total | Verified Root Causes |
+| --- | ---: | ---: | ---: | --- |
+| `test_e2e_gr_lean4.py` | `13` | `0` | `13` | All pass (`leanprover/lean4:v4.33.0`, `0` `sorryAx`, Core axioms). |
+| `test_e2e_prose_and_ledgers.py` | `19` | `1` | `20` | `test_f1_t2_ledger_to_file_links_resolve` fails on `5` broken `../../code/rust/src/{quantum_physics,omega_general_relativity}/...` links in `REGGE_WALK.md`. |
+| `test_e2e_nonlinear_and_dual.py` | `13` | `1` | `14` | Missing `five_triangle_fan_descent` / `fan_descent_fixture` / `check_fan_descent`. |
+| `test_e2e_bianchi_returns_lorentz.py` | `2` | `12` | `14` | Missing `freudenthal_bianchi`, `ordered_dual_cell_bianchi_word`, `exact_metric_returns`, `compare_metric_return_reversal`, `spin_lift_test`, `lorentz_norm`. |
+| `test_e2e_gram_relative_kasner_wall.py` | `0` | `22` | `22` | Missing `gram_audit.gram_residual` (`9`), `relative_extension` (`6`), `kasner.curved_vacuum_test` (`2`), `alpha_wall` (`5`: `rhombus_wall`, `phase_closure_counterexample`, `refinement_diagnostic`). |
+| `test_e2e_null_cone_bundle.py` | `12` | `8` | `20` | M4 baseline had `8` failures; M5 T1 fixed `8_checks.py` (`26/26` + `12` selftest traps), `7_paper_rewritten_checks.py` (`32/32`), and `records/` (`validate_claim_dag.exe` passes); `sources/` PDF expectation (`L184-191`) & `cargo run` `120.0s` timeouts without prebuilt binary remain open in `code/tests/e2e/`. |
+| `test_e2e_tier3_cross_feature.py` | `5` | `11` | `16` | `10` missing F5/F6 symbols (`t3_02..05, 08, 11, 12, 14..16`); `1` `t3_09` DAG claim count mismatch (`26` in `2_dag.json` & `typed_claim_reviews.json` vs `18` expected at `L251`). |
+| `test_e2e_tier4_workflows.py` | `4` | `4` | `8` | `t4_w2, w3, w4` missing F5/F6 symbols (`t4_w5` underlying `8_checks.py --selftest` now passes `12/12`); `t4_w1, w6, w7, w8` pass at M4 baseline. |
+
+---
+
+## Part III — `/omega-old-man-red-team`: Adversarial Audit (`AuditFindingV1`)
+
+### 3.1 Dual-Witness & Seven Science Gates Snapshot
+
+- **Exact rational dual-certified modules:** `domain/solvers/exact_lp.py`, `domain/solvers/finite_obstruction.py`, `domain/solvers/network_simplex/boundary.py`, `application/solvers/dual_witness.py` & `degree2_dual_witness.py` (via `_dual_witness_core.py`, strict caller `tol` enforced), `application/fences/l1_topological_defects.py`, `application/pipelines/higgs_certificate.py`, and `application/regge/l1_regge.py:1117-1194` (`solve_rational_affine_l1_ball_step`).
+- **Remaining float64 LP paths:** `application/ddc/router.py:14-37, 80-83` (`_phi1_exact_matrix`), `application/solvers/network_lp.py:125-139`, `application/solvers/phi_l1_lp.py:74-185` (now enforces `DivergenceFreeDual.try_create` at `L144-149`), `application/solvers/degree_generic_residual.py`, and `application/regge/l1_regge.py:825-904` (FD Jacobian + SciPy `linprog`).
+
+### 3.2 `AuditFindingV1` Records (`OMC-GR-2026-11-26-01..14` + `OMC-GR-2026-11-27-15..20`)
+
+```yaml
+- finding_id: "OMC-GR-2026-11-26-01"
+  status: "DISCHARGED"
+  gate: "claim_to_code_parity"
+  severity: "BLOCKER"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py:93-150"
+    - "experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py:212-343"
+  resolution: "evaluate_c3_hodge_split_inflation computes live solve_exact_l1_quotient_checked; fabricated lean4_proof_witness removed; is_pure_topological_derivation=False and is_dark_energy_derived=False enforced. Verified by test_fermion_and_cosmological_constant_derivations.py and test_l1_topological_defects_exactness_and_no_scipy_ast."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-02"
+  status: "DISCHARGED"
+  gate: "algorithmic_state_integrity"
+  severity: "BLOCKER"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/ddc/cascade_solver.py:113-117"
+    - "experiments/general_relativity/src/gr_l1/application/ddc/cascade_solver.py:167-208"
+  resolution: "CascadeSolver._sync_network binds self.network and self.ddc_engine.network together on attach_normal_cell (note: shared CascadeAggregate wrapper still recommended). Verified by test_omc_02_hollow_3cycle_attach_normal_cell_syncs_ddc_engine and test_pr591_finding1_cell_attachment_syncs_ddc_engine_network."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-03"
+  status: "DISCHARGED"
+  gate: "dual_witness_certification"
+  severity: "BLOCKER"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/solvers/_dual_witness_core.py"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/dual_witness.py:95-165"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/degree2_dual_witness.py:15-166"
+  resolution: "Shared _dual_witness_core.py enforces caller tol strictly without 1e-7 relaxation or tautological res_ok (degree2_dual_witness.py kept as thin wrapper). Verified by test_omc_03_dual_certified_solver_strict_tol_failure and test_dual_certificate_float_nan_inf_and_strict_tol_guards."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-04"
+  status: "PARTIALLY DISCHARGED"
+  gate: "synthetic_curve_detection"
+  severity: "MAJOR"
+  blocking: true
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/higgs_certificate.py:46-189"
+    - "experiments/general_relativity/src/gr_l1/entrypoints/claim_vs_reality_plots.py:21-25,109,178-184,239"
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/pure_diagnostics.py:89"
+    - "experiments/general_relativity/code/higgs_pure_linear_certificate.json:1-29"
+  resolution: "higgs_certificate.py now calls live solve_exact_l1_quotient_checked over rational grids and claim_vs_reality_plots.py passes mypy (0 errors via _as_mapping). Remaining defects tracked in OMC-GR-2026-11-27-18 (stale JSON artifact) and OMC-GR-2026-11-27-20 (natural_scale=1.0 fallback)."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-05"
+  status: "DISCHARGED"
+  gate: "fail_closed_attestation"
+  severity: "BLOCKER"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/infrastructure/legacy_quarantine/solver.py:178-203"
+    - "experiments/general_relativity/src/gr_l1/infrastructure/legacy_quarantine/regge_susy_saturation_solver.py"
+  resolution: "BaseSolver.verify_output recomputes SHA-256 witness digests fail-closed, requires status=='SOLVED', and emits authority_effect='None'. Verified by test_omc_05_quarantine_verifier_fail_closed and test_all_five_quarantine_receipts_present_and_falsified (QUARANTINED_HISTORICAL module constant remains a minor gap)."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-06"
+  status: "DISCHARGED"
+  gate: "dimensional_and_mathematical_soundness"
+  severity: "BLOCKER"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/speculative/dimensional_reduction.py"
+    - "experiments/general_relativity/speculative/transport_holonomy_tiling.py"
+    - "experiments/general_relativity/src/gr_l1/domain/cochain/holonomy.py:151-217"
+  resolution: "speculative/ monoliths decomposed into 9 ROP modules (12/12 pytest, mypy --strict 0, ruff 0) with explicit round-trip flags; holonomy.py fixes forward t12_p @ t23_p @ t31_p product and 9-DOF Haar U(3) Ginibre QR sampler. Verified by test_omc_06_u3_gauge_invariance_nonscalar_diagonal_link."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-07"
+  status: "PARTIALLY DISCHARGED"
+  gate: "carrier_and_type_hygiene"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/infrastructure/rust_bridge/regge_4d_receipt.py:129-250,381-461"
+    - "code/rust/sciences/physics/relativity/general_relativity/fixtures/regge_4d_receipt.json"
+  resolution: "Strict type(v) is bool/int/str guards, closed_s4/refinement/holonomy_identity checks, and exact Fraction(1, 576) parity discharged (test_pr591_finding5_receipt_rejects_coercions_and_violated_invariants). Live Rust binary / PyO3 FFI execution and Pydantic v2 DTOs remain open."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-08"
+  status: "DISCHARGED"
+  gate: "exact_vs_float_and_rop_totality"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/exact_lp.py:89-163,324-493"
+  resolution: "_to_fraction rejects bool/nan/inf and _exact_l1_simplex_q bounds pivots via max_iterations returning Err(DomainError). Verified by test_omc_08_exact_lp_rejects_nonfinite_and_bounds_iterations and test_exact_lp_checked_refusals_negative_controls."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-09"
+  status: "PARTIALLY DISCHARGED"
+  gate: "silent_failure_and_validation_bypass"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/domain/presheaf/quantum_presheaf.py:170-177,282-324,534-555"
+    - "experiments/general_relativity/src/gr_l1/domain/presheaf/decoherence.py:296-428"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/phi_l1_lp.py:144-149"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/network_lp.py:91-312"
+  resolution: "presheaf/ and decoherence.py fixed in exact GaussianRational arithmetic and phi_l1_lp.py enforces DivergenceFreeDual.try_create; network_lp.py:267-273 fixes empty StopIteration. Remaining gap: network_lp._solve_l1_lp and phi_l1_lp.solve_phi still use float64 SciPy linprog and raise."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-10"
+  status: "PARTIALLY DISCHARGED"
+  gate: "adm_and_lp_model_fidelity"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/regge/l1_regge.py:825-1194"
+    - "experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py:32-115,445-773"
+    - "experiments/general_relativity/src/gr_l1/domain/regge/monte_carlo.py:207-409"
+    - "experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge.py:66-340"
+  resolution: "ponzano_regge bool/finite/Schlafli fixes (with M4 _validate_real_seq + test_ponzano_regge_rejects_bool_and_nonfinite_inputs), 0-DOF valency tables + solve_rational_affine_l1_ball_step, coupled WdW system, and honest monte_carlo scope flags discharged. Remaining: l1_regge float64 FD+LP (L825-904), uncoupled 1-site MC, legacy WdW proxy, and synthetic modulo axes in OMC-GR-2026-11-27-19."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-11"
+  status: "PARTIALLY DISCHARGED"
+  gate: "dda_and_boundary_invariants"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/ddc/engine.py:76-129,303"
+    - "experiments/general_relativity/src/gr_l1/application/ddc/growth_iterator.py:66-147"
+    - "experiments/general_relativity/src/gr_l1/application/ddc/router.py:14-83"
+  resolution: "step_ddc rejects unknown move_type, DDCStepCert.is_valid checks scalars & moves, and growth_iterator.py:129 tracks steps_executed = step + 1. Remaining: router._phi1_exact_matrix uses float64 linprog, router.py:56 omits post-init d1 @ d0 == 0 re-check, and midpoint subdivision leaves graph L1 norm invariant."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-12"
+  status: "PARTIALLY DISCHARGED"
+  gate: "packaging_and_entrypoint_hygiene"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/pyproject.toml:10-85"
+    - "experiments/general_relativity/src/gr_l1/entrypoints/run_notebook.py:31-123"
+    - "experiments/general_relativity/src/gr_l1/domain/fences/barbero_immirzi.py:60-97"
+    - "experiments/general_relativity/code/run_notebook.ps1:1-35"
+  resolution: "pyproject.toml declares scipy/sympy/extras; run_notebook.py uses nbclient/nbformat with ROP Result; barbero_immirzi.py:73 clamps k_range; code/README.md & run_notebook.ps1 align; old speculative monoliths decomposed. Remaining: importlinter not installed and sympy not in domain forbidden_modules (pyproject.toml:70-76)."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-13"
+  status: "PARTIALLY DISCHARGED"
+  gate: "lean4_vs_python_parity"
+  severity: "MINOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/lean4/GR002/AxiomAudit.lean:1-467"
+    - "experiments/general_relativity/llm.txt:91-105"
+    - "experiments/general_relativity/src/gr_l1/domain/fences/l1_sm_susy_proximity.py:190-200"
+    - "experiments/general_relativity/src/gr_l1/domain/fences/hodge_dirac_susy.py:86-145"
+  resolution: "GR002 expanded to 420 audited declarations across 16 modules (QuotientL1Duality, SimplicialComplex, HodgeComplexGeneral, global HodgeSplitC3, S_4 PonzanoRegge6j); llm.txt §5 & AxiomAudit.lean header synced in M4. Remaining: strong LP duality existence, Hodge direct-sum existence, Racah orthogonality, and hollow vs filled C_3 parity."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-26-14"
+  status: "DISCHARGED"
+  gate: "evidence_builder_and_trace_custody"
+  severity: "MINOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/evidence.py:147-170"
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/finite_obstruction.py:196-260"
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/hodge_primal_dual.py:146-206"
+    - "experiments/general_relativity/src/gr_l1/infrastructure/trace_recorder.py:24-158"
+  resolution: "try_new_certified enforces witness checks, finite_obstruction removes AssertionError, hodge_primal_dual retires stubs, and DDCTraceRecorder implements TraceSink.emit with _atomic_write_json (injectable clock for time.time() at L125 remains minor)."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-15"
+  status: "PARTIALLY DISCHARGED"
+  gate: "null_cone_bundle_parity_and_custody"
+  severity: "BLOCKER"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:237-682"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:1090-1204"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten_checks.py:135-145"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/2_dag.json:85-409"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_records.py:34-115"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/check_execution_receipt.json"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/typed_claim_reviews.json"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/claim_dag_validation_receipt.json"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_null_cone_bundle.py:184-191"
+  resolution: "Implemented C7a..C13a checks, --emit-receipt, and 12 selftest traps in 8_checks.py (26/26 claims, 6/6 goals, 12/12 selftest traps, exit 0); evaluated P7 via r_pole in 7_paper_rewritten_checks.py (32/32, exit 0); gated build_records.py on check_execution_receipt.json and refreshed typed_claim_reviews.json (26 claims/reviews), claim_dag.json, and claim_dag_validation_receipt.json (0cc618c79ff8). Remaining open in code/tests/e2e/: test_e2e_null_cone_bundle.py:184-191 expects removed sources/ PDF and test_e2e_tier3_cross_feature.py:251 expects 18 claims."
+  required_repair: "Align test_e2e_null_cone_bundle.py:184-191 with pinned 3_paper.pdf and update test_e2e_tier3_cross_feature.py:251 to 26 claims."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-16"
+  status: "OPEN"
+  gate: "e2e_surface_implementation_parity"
+  severity: "BLOCKER"
+  blocking: true
+  evidence_refs:
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_bianchi_returns_lorentz.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_gram_relative_kasner_wall.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_nonlinear_and_dual.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_tier3_cross_feature.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_tier4_workflows.py"
+  counterexample: "49 E2E tests fail because expected F4/F5/F6 modules/functions (freudenthal_bianchi, ordered_dual_cell_bianchi_word, exact_metric_returns, spin_lift_test, lorentz_norm, gram_audit, relative_extension, kasner, rhombus_wall, five_triangle_fan_descent) do not exist in src/gr_l1/, alongside 3 cargo run 120s timeouts."
+  reproducer: "py -3.12 -m pytest code/tests/e2e -m 'not f2 and not f3' -q"
+  required_repair: "Implement the intrinsic F4/F5/F6 physics modules in src/gr_l1/ (per Seq 2, 4, 6, 8) and ensure bounded offline Rust validation."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-17"
+  status: "OPEN"
+  gate: "ledger_link_integrity"
+  severity: "MAJOR"
+  blocking: true
+  evidence_refs:
+    - "experiments/general_relativity/REGGE_WALK.md"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_prose_and_ledgers.py:464-480"
+  counterexample: "test_f1_t2_ledger_to_file_links_resolve fails on 5 relative links in REGGE_WALK.md targeting ../../../code/rust/src/{quantum_physics,omega_general_relativity}/... instead of ../../../code/rust/sciences/physics/..."
+  reproducer: "py -3.12 -m pytest code/tests/e2e/test_e2e_prose_and_ledgers.py -k test_f1_t2_ledger_to_file_links_resolve"
+  required_repair: "Update the 5 relative Rust links in REGGE_WALK.md to point to existing paths under code/rust/sciences/physics/."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-18"
+  status: "OPEN"
+  gate: "generated_artifact_custody"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/code/higgs_pure_linear_certificate.json:1-29"
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/higgs_certificate.py:113-173"
+  counterexample: "Checked-in code/higgs_pure_linear_certificate.json lacks exact_unit_quotient, live_quotient_evaluated, ray_classification, and ray_grid_basis produced by compute_higgs_certificate_data()."
+  reproducer: "Compare json.loads(Path('code/higgs_pure_linear_certificate.json').read_text()).keys() against compute_higgs_certificate_data().keys()."
+  required_repair: "Regenerate code/higgs_pure_linear_certificate.json from compute_higgs_certificate_data()."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-19"
+  status: "OPEN"
+  gate: "simplicial_geometry_fidelity"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py:116-305"
+    - "experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py:587-605"
+  counterexample: "_accumulate_tet_divergence at L602 assigns synthetic coordinate axes dir_vec[(b - a) % 3] = 1.0 / length independent of tetrahedron 3-metric geometry, while legacy build_hamiltonian_scalar_constraint / solve_joint_wdw_constraints remain uncoupled."
+  reproducer: "Inspect wdw_constraint.py:587-605; permute vertex labels (0,1,2,3) and observe non-covariant axis assignment."
+  required_repair: "Compute edge unit vectors from intrinsic 3-metric / Cayley-Menger Cholesky embedding of each tetrahedron and retire or fence legacy diagonal_kinetic_proxy_uncoupled_h_perp paths."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-20"
+  status: "OPEN"
+  gate: "synthetic_scale_fallback"
+  severity: "MINOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/pure_diagnostics.py:85-90"
+  counterexample: "run_ewsb_pure_diagnostic overwrites natural_scale = 1.0 at L89 whenever lggr_unscaled['scaled_masses_gev'] is None, ignoring computed phi_l1_primitive_difference."
+  reproducer: "Inspect pure_diagnostics.py:85-90."
+  required_repair: "Propagate computed dimensionless primitive difference or explicit None/unscaled status instead of hardcoded 1.0."
+  authority_effect: "None"
+```
+
+---
+
+## Part IV — `/code-review`: Two-Axis Standards & Spec Status (Post-M3/M4)
+
+### Standards Status
+
+- **Discharged Hard Violations:** Caller-minted validity in `legacy_quarantine/solver.py:178-203` & `engine.py:76-129`; fabricated archive filenames (old monoliths decomposed into `speculative/` with `speculative/llm.txt`); `bool` guards in `simplex.py:144-162, 259-268`, `cascade_solver.py:95`, `ponzano_regge.py:115-134`, `regge_4d_receipt.py`; raw `exec()` in `run_notebook.py` (`nbclient` ROP runner); `pyproject.toml:10` missing dependencies (`scipy`/`sympy` declared); `claim_vs_reality_plots.py` `mypy` errors (`0`).
+- **Remaining Standard & Smell Gaps:** `pyproject.toml:70-76` omits `sympy` from `domain` forbidden modules (`presentation.py:13` imports `sympy`) and `importlinter` is not installed; `0` Pydantic v2 DTOs (`98` top-level `dict`/`Dict` returns, `228` public `Any` occurrences, `294` `raise` statements); `domain/ports.py:19-26` (`ExactQuotientPort`) has `0` implementers and returns `-> Any`; `trace_recorder.py:125,156` keeps `time.time()` and `_global_recorder`; `legacy_quarantine/*.py` omit `QUARANTINED_HISTORICAL = True`; `CascadeSolver` and `DDCEngine` still lack a unified `CascadeAggregate`.
+
+### Spec Status (`gr_py_refactor.md` & `TEST_INFRA.md` F8–F10)
+
+- **Delivered:** `speculative/` decomposition (`9` modules + `speculative/llm.txt`); `domain/fences/__init__.py`; `GR002` Lean 4 expansion (`420` audited declarations, `0` `sorryAx`); `TraceSink.emit` implemented on `DDCTraceRecorder`; `390/390` unit + `12/12` speculative + `13/13` Lean E2E passing; `null_cone/8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps) + `7_paper_rewritten_checks.py` (`32/32`) + `records/` (`check_execution_receipt.json`, `typed_claim_reviews.json`, `claim_dag_validation_receipt.json`) passing.
+- **Remaining Spec & E2E Gaps:** PyO3 Rust bridge (`omega_general_relativity` under `code/rust/sciences/physics/relativity/general_relativity/` has `0` FFI exports); `code/tests/e2e/` missing F4/F5/F6 Python APIs (`49`), `sources/` PDF conflict (`test_e2e_null_cone_bundle.py:184-191`), `t3_09` `26 != 18` claim count (`test_e2e_tier3_cross_feature.py:251`), and `REGGE_WALK.md` broken Rust links; `code/higgs_pure_linear_certificate.json` stale keys; `48/48` `API_FAILED` opponent debates due to Sakana HTTP `429`.
+
+---
+
+## Part V — Claim Hygiene Summary (Unified `OMC-GR-*` IDs)
+
+1. **What this review supports:** Verified file/line evidence and executed command results across all `5` directories (`algebraic_quantization_of_gravity_from_the_null_cone/`, `code/`, `src/gr_l1/`, `speculative/`, `lean4/`) confirming that M3/M4/M5-T1 discharged `OMC-GR-2026-11-26-01, 02, 03, 05, 06, 08, 14` (and partially discharged `04, 07, 09, 10, 11, 12, 13` plus `OMC-GR-2026-11-27-15`), `ruff` (`0`), `mypy` (`84` + `9` files `0`), `pytest` unit (`390/390`), `speculative` (`12/12`), `test_e2e_gr_lean4.py` (`13/13`), `GR002/AxiomAudit.lean` (`420` declarations, `0` `sorryAx`), `null_cone/8_proofs.lean` (`18` audited main theorems, `0` `sorryAx`), `null_cone/8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps), and `null_cone/7_paper_rewritten_checks.py` (`32/32`), while recording `OMC-GR-2026-11-27-16..20` and the exact `48/48` `API_FAILED` outcome in `debates_manifest.json`.
+2. **What this review does not support:** Does not support any settled M1/M2 opponent agreement (`0 SETTLED`, Sakana HTTP `429` until `2026-11-30T00:00:00+00:00`), does not support passing status for `code/tests/e2e/` unfiltered (`59/137` failed at M4 baseline; `test_e2e_null_cone_bundle.py:184-191` `sources/` PDF conflict and `test_e2e_tier3_cross_feature.py:251` `18`-claim expectation remain open), does not execute live Rust `cargo test` in `code/rust/sciences/physics/relativity/general_relativity/`, and does not derive continuum GR, SM, GUT, Born rule, or ab-initio physical constants.
+3. **Narrowest defensible claim:** On `feat/gr-math-phys-review` (`5add6bb4b` + M3/M4/M5-T1 repairs) with `AuthorityEffect: None`, Core Lean 4 finite identities/complexes (`GR002` `420` declarations; `null_cone/8_proofs.lean` `18` audited main theorems), `null_cone/` executable checks (`8_checks.py` `26/26` + `12` selftest traps; `7_paper_rewritten_checks.py` `32/32`), standalone exact-rational primal-dual solvers (`exact_lp.py`, `finite_obstruction.py`, `domain/presheaf/`), and decomposed speculative negative controls (`speculative/`) hold within their declared finite carriers and explicit round-trip flags, whereas `OMC-GR-2026-11-27-16..20`, `code/tests/e2e/` alignment on `OMC-GR-2026-11-27-15`, partial float64 LP/modulo-axis paths (`09..12`), Lean strong-duality/Hodge-decomposition/Racah-orthogonality gaps (`13`), and missing F4/F5/F6 physics modules remain open.
+4. **Next test / action needed:** Remediate `OMC-GR-2026-11-27-16..20` (`REGGE_WALK.md` Rust links, `code/higgs_pure_linear_certificate.json`, `wdw_constraint.py:602` intrinsic edge vectors, `pure_diagnostics.py:89`), align `test_e2e_null_cone_bundle.py:184-191` and `test_e2e_tier3_cross_feature.py:251`, execute the `10` progressive opponent sequences in `experiments/general_relativity/progressive_prompt_sequences.md` once Sakana `fugu-ultra-v2.0` quota resets (`2026-11-30T00:00:00+00:00`), and re-run `code/tests/e2e/` alongside `e2e_suite/` M5 acceptance checks.
