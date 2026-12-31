@@ -158,12 +158,40 @@ pub fn parse_pairs(text: &str, k: usize) -> Result<Vec<(usize, usize, PairVerdic
     }
 }
 
+/// The whole reply must be one integer, with at most a closing period. Reading
+/// a leading number out of "80.5" or "3 out of 5" would record a rating the
+/// judge did not give.
 pub fn parse_rating(text: &str) -> Result<u32, String> {
-    let digits: String = text.trim().chars().take_while(|c| c.is_ascii_digit()).collect();
-    match digits.parse::<u32>() {
-        Ok(n) if n <= 100 => Ok(n),
+    let t = text.trim();
+    let t = t.strip_suffix('.').unwrap_or(t);
+    match t.parse::<u32>() {
+        Ok(n) if n <= 100 && t.bytes().all(|b| b.is_ascii_digit()) => Ok(n),
         _ => Err(format!("no rating in {:?}", text.chars().take(40).collect::<String>())),
     }
+}
+
+/// One item's measurement and everything needed to recompute it.
+struct ItemRun {
+    readings: Vec<String>,
+    pairs: Vec<(usize, usize, PairVerdict)>,
+    measured: Measured,
+    rating: u32,
+}
+
+/// `[[i,j,"WORD"],...]`, numbered from 1 as in the judge prompt.
+fn pairs_json(pairs: &[(usize, usize, PairVerdict)]) -> String {
+    let rows: Vec<String> = pairs
+        .iter()
+        .map(|&(i, j, v)| {
+            let word = match v {
+                PairVerdict::Agree => "SAME",
+                PairVerdict::Unrelated => "PARTIAL",
+                PairVerdict::Contradict => "DIFFERENT",
+            };
+            format!("[{},{},\"{word}\"]", i + 1, j + 1)
+        })
+        .collect();
+    format!("[{}]", rows.join(","))
 }
 
 pub struct Measured {
@@ -219,7 +247,7 @@ pub fn measure(readings: &[String], pairs: &[(usize, usize, PairVerdict)], sampl
     })
 }
 
-fn run_item<P: Tempered>(port: &mut P, model: &str, item: &Item, k: usize, off: ReasoningOff) -> Result<(Vec<String>, Measured, u32), String> {
+fn run_item<P: Tempered>(port: &mut P, model: &str, item: &Item, k: usize, off: ReasoningOff) -> Result<ItemRun, String> {
     let seat = Seat::new("quip", model);
     let mut ask = |stage: &str, t: u64, prompt: &str| -> Result<String, String> {
         port.set_temperature_milli(t);
@@ -241,8 +269,8 @@ fn run_item<P: Tempered>(port: &mut P, model: &str, item: &Item, k: usize, off: 
         parse_pairs(&ask("judge", 0, &pairs_prompt(&readings))?, k)?
     };
     let rating = parse_rating(&ask("rating", 0, &direct_prompt(item))?)?;
-    let m = measure(&readings, &pairs, SAMPLER)?;
-    Ok((readings, m, rating))
+    let measured = measure(&readings, &pairs, SAMPLER)?;
+    Ok(ItemRun { readings, pairs, measured, rating })
 }
 
 /// Runs every item in order and writes one JSON line each. A refused or failed
@@ -260,7 +288,7 @@ pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, off
     let (mut ok, mut failed) = (0, 0);
     for item in items {
         let head = format!(
-            "{{\"index\":{},\"label\":{},\"subclass\":{},\"item_sha256\":{},\"model\":{},\"k\":{k},\"reasoning_off\":\"{}\"",
+            "{{\"index\":{},\"label\":{},\"subclass\":{},\"item_sha256\":{},\"model\":{},\"k\":{k},\"reasoning_off\":\"{}\",\"sampler\":\"{SAMPLER}\",\"feature_map\":\"{FEATURE_MAP}\",\"judge\":\"{PAIR_CHECKER}\"",
             item.index,
             item.label,
             json_escape(&item.subclass),
@@ -269,7 +297,7 @@ pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, off
             off.name(),
         );
         let (tail, stop) = match run_item(port, model, item, k, off) {
-            Ok((readings, m, rating)) => {
+            Ok(ItemRun { readings, pairs, measured: m, rating }) => {
                 ok += 1;
                 let mut distinct = readings.clone();
                 distinct.sort();
@@ -277,8 +305,8 @@ pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, off
                 let texts: Vec<String> = readings.iter().map(|r| json_escape(r)).collect();
                 (
                     format!(
-                        "\"state_bits\":{:.6},\"diagonal_bits\":{:.6},\"cluster_bits\":{:.6},\"groups\":{},\"distinct_texts\":{},\"direct_rating\":{rating},\"readings\":[{}]",
-                        m.state_bits, m.diagonal_bits, m.cluster_bits, m.groups, distinct.len(), texts.join(",")
+                        "\"state_bits\":{:.6},\"diagonal_bits\":{:.6},\"cluster_bits\":{:.6},\"groups\":{},\"distinct_texts\":{},\"direct_rating\":{rating},\"readings\":[{}],\"pairs\":{}",
+                        m.state_bits, m.diagonal_bits, m.cluster_bits, m.groups, distinct.len(), texts.join(","), pairs_json(&pairs)
                     ),
                     false,
                 )
@@ -300,7 +328,7 @@ pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, off
 #[cfg(test)]
 mod tests {
     use super::*;
-    use _v0::app::ports::{ModelReply, ProviderFailure};
+    use _v0::app::ports::{ModelReply, ProviderErrorKind, ProviderFailure};
     use _v0::domain::status::ExecutionOrigin;
 
     /// Reads "bank" as a river bank or a money bank, alternating.
@@ -308,6 +336,7 @@ mod tests {
         temperature: u64,
         reasoning_off: bool,
         n: usize,
+        judged: usize,
     }
     impl ModelPort for Fake {
         fn execution_origin(&self) -> ExecutionOrigin {
@@ -320,6 +349,7 @@ mod tests {
                 self.n += 1;
                 if ambiguous && self.n % 2 == 0 { "the river bank" } else { "the money bank" }.to_string()
             } else if prompt.starts_with("Below are") {
+                self.judged += 1;
                 assert_eq!((self.temperature, self.reasoning_off), (0, true));
                 let kinds: Vec<bool> = prompt.lines().filter(|l| l.contains(". the ")).map(|l| l.contains("river")).collect();
                 let mut s = String::new();
@@ -352,15 +382,18 @@ mod tests {
         let items = parse_items("0\t1\tpolysemy\tWhere is the bank?\t\n1\t0\tnone\tWhat is 2+2?\t\n").unwrap();
         let out = std::env::temp_dir().join(format!("quip_pilot_{}.jsonl", std::process::id()));
         let _ = std::fs::remove_file(&out);
-        let counts = run(&mut Fake { temperature: 0, reasoning_off: false, n: 0 }, "fake", &items, 4, ReasoningOff::Judge, &out).unwrap();
+        let counts = run(&mut Fake { temperature: 0, reasoning_off: false, n: 0, judged: 0 }, "fake", &items, 4, ReasoningOff::Judge, &out).unwrap();
         let text = std::fs::read_to_string(&out).unwrap();
-        assert!(run(&mut Fake { temperature: 0, reasoning_off: false, n: 0 }, "fake", &items, 4, ReasoningOff::Judge, &out).is_err());
+        assert!(run(&mut Fake { temperature: 0, reasoning_off: false, n: 0, judged: 0 }, "fake", &items, 4, ReasoningOff::Judge, &out).is_err());
         assert_eq!(std::fs::read_to_string(&out).unwrap(), text);
         let _ = std::fs::remove_file(&out);
         assert_eq!(counts, (2, 0));
         let lines: Vec<&str> = text.lines().collect();
         assert!(lines[0].contains("\"cluster_bits\":1.000000") && lines[0].contains("\"state_bits\":1.000000"));
         assert!(text.matches("\"reasoning_off\":\"judge\"").count() == 2);
+        assert_eq!(text.matches("\"judge\":\"quip-pairs-v1;temperature=0\"").count(), 2);
+        assert!(lines[0].contains("\"feature_map\":") && lines[0].contains("\"sampler\":"));
+        assert!(lines[0].contains("[1,2,\"DIFFERENT\"]") && lines[1].contains("[1,2,\"SAME\"]"));
         assert!(lines[1].contains("\"cluster_bits\":0.000000") && lines[1].contains("\"direct_rating\":5"));
     }
 
@@ -387,9 +420,82 @@ mod tests {
         assert!(parse_pairs("1 2 SAME\n1 2 SAME\n2 3 SAME", 3).is_err());
         assert!(parse_pairs("1 4 SAME", 3).is_err());
         assert!(parse_rating("maybe").is_err());
+        for bad in ["80.5", "80 out of 100", "8/10", "+5", "-1", "", "80.."] {
+            assert!(parse_rating(bad).is_err(), "{bad}");
+        }
+        assert_eq!(parse_rating("80.").unwrap(), 80);
         assert!(parse_rating("500").is_err());
         assert_eq!(parse_rating(" 70\n").unwrap(), 70);
         assert!(parse_items("1\t2\tx\tq\t").is_err());
         assert!(parse_items("1\t1\tx\tq\t\n1\t1\tx\tq\t").is_err());
+    }
+
+    #[test]
+    fn identical_readings_are_not_sent_to_the_judge() {
+        let items = parse_items("0\t0\tnone\tWhat is 2+2?\t\n").unwrap();
+        let out = std::env::temp_dir().join(format!("quip_same_{}.jsonl", std::process::id()));
+        let _ = std::fs::remove_file(&out);
+        let mut port = Fake { temperature: 0, reasoning_off: false, n: 0, judged: 0 };
+        run(&mut port, "fake", &items, 3, ReasoningOff::Judge, &out).unwrap();
+        let _ = std::fs::remove_file(&out);
+        assert_eq!(port.judged, 0);
+    }
+
+    #[test]
+    fn each_reasoning_setting_parses_and_others_are_refused() {
+        for (text, value) in [("none", ReasoningOff::None), ("judge", ReasoningOff::Judge), ("all", ReasoningOff::All)] {
+            assert_eq!(ReasoningOff::parse(text), Ok(value));
+            assert_eq!(value.name(), text);
+        }
+        assert!(ReasoningOff::parse("some").is_err());
+    }
+
+    #[test]
+    fn prompts_carry_the_item_and_bad_rows_are_refused() {
+        let item = &parse_items("0\t0\tnone\tWhere is the bank?\t\n").unwrap()[0];
+        let asked = direct_prompt(item);
+        assert!(asked.contains("Where is the bank?") && asked.contains("from 0 (clear) to 100"));
+        assert!(parse_items("1\t1\tx\t \t").is_err());
+        assert!(parse_pairs("0 2 SAME", 2).is_err());
+        assert!(parse_pairs("2 1 SAME", 2).is_err());
+        assert!(parse_pairs("1 1 SAME", 2).is_err());
+    }
+
+    /// Fails every call with the given message.
+    struct Failing(&'static str);
+    impl ModelPort for Failing {
+        fn execution_origin(&self) -> ExecutionOrigin {
+            ExecutionOrigin::Synthetic
+        }
+        fn call(&mut self, _: &Seat, _: &str) -> Result<ModelReply, ProviderFailure> {
+            Err(ProviderFailure::new(ProviderErrorKind::ProviderError, self.0.to_string()))
+        }
+    }
+    impl Tempered for Failing {
+        fn set_temperature_milli(&mut self, _: u64) {}
+        fn set_reasoning_off(&mut self, _: bool) {}
+        fn spent_microusd(&self) -> u64 {
+            0
+        }
+    }
+
+    #[test]
+    fn failures_are_counted_and_a_spending_refusal_stops_the_run() {
+        let items = parse_items("0\t0\tnone\ta?\t\n1\t0\tnone\tb?\t\n").unwrap();
+        let path = |name: &str| {
+            let p = std::env::temp_dir().join(format!("quip_{name}_{}.jsonl", std::process::id()));
+            let _ = std::fs::remove_file(&p);
+            p
+        };
+        let out = path("short");
+        assert!(run(&mut Failing("x"), "fake", &items, 1, ReasoningOff::None, &out).is_err());
+        assert!(!out.exists());
+        for (name, message, rows) in [("broken", "server error", 2), ("cap", "PaidRefused", 1), ("key", "missing API key", 1)] {
+            let out = path(name);
+            let result = run(&mut Failing(message), "fake", &items, 2, ReasoningOff::None, &out);
+            assert_eq!(std::fs::read_to_string(&out).unwrap().lines().count(), rows, "{name}");
+            assert_eq!(result.ok(), (rows == 2).then_some((0, 2)), "{name}");
+            let _ = std::fs::remove_file(&out);
+        }
     }
 }

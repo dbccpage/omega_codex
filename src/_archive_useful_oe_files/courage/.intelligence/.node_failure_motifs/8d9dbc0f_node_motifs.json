@@ -1,0 +1,37 @@
+{
+  "run_id": "8d9dbc0f-6a87-4dc2-9b61-cc3ee117c273",
+  "timestamp": "2026-03-08T12:58:28.863625+00:00",
+  "fingerprint": "f406da708aede804",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "/// Calculates the total distance traveled over a series of time intervals.\n///\n",
+      "failure_modes": [
+        "misinterpreting_spec",
+        "faulty_logic",
+        "pedantry"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "2": {
+      "label": "//! # Kinematic Integral Calculation\n//!\n//! This module provides a function to ",
+      "failure_modes": [
+        "misinterpreting_spec",
+        "faulty_logic",
+        "pedantry"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "3": {
+      "label": "//! # Kinematic Integral: Velocity to Distance\n//!\n//! Provides a function to ca",
+      "failure_modes": [
+        "misinterpreting_spec",
+        "faulty_logic",
+        "pedantry"
+      ],
+      "begemot_origin": "//! # Kinematic Integral"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 9
+}

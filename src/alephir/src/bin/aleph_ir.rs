@@ -1666,6 +1666,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
     let mut exporter: Option<PathBuf> = None;
     let mut jobs: usize = std::thread::available_parallelism().map_or(1, |n| n.get());
     let mut include_proofs = false;
+    let mut shared_exprs = false;
     let mut max_decls: Option<usize> = None;
     let mut timeout_s: u64 = 600;
     let mut path_prefix: Option<String> = None;
@@ -1684,6 +1685,11 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
             }
             "--include-proofs" => {
                 include_proofs = true;
+                i += 1;
+                continue;
+            }
+            "--shared-exprs" => {
+                shared_exprs = true;
                 i += 1;
                 continue;
             }
@@ -1728,7 +1734,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
     else {
         return emit_error(
             "usage",
-            "usage: aleph-ir export-pool --sync-db <sync.sqlite> --olean-root <dir> --out <dir> --exporter <aleph-export-ir> [--jobs N] [--include-proofs] [--max N] [--timeout-s S] [--prefix PATH] [--limit N] [--retry-failed] [--toolchain-libdir DIR] [--verify-artifacts]",
+            "usage: aleph-ir export-pool --sync-db <sync.sqlite> --olean-root <dir> --out <dir> --exporter <aleph-export-ir> [--jobs N] [--include-proofs] [--shared-exprs] [--max N] [--timeout-s S] [--prefix PATH] [--limit N] [--retry-failed] [--toolchain-libdir DIR] [--verify-artifacts]",
         );
     };
     emit_result(run_export_pool(&ExportPoolConfig {
@@ -1739,6 +1745,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
         toolchain_libdir,
         jobs,
         include_proofs,
+        shared_exprs,
         max_decls,
         timeout_s,
         path_prefix,
@@ -1764,8 +1771,18 @@ fn parse_corpus_source(
                 i += 2;
             }
             "--jsonl" => {
-                jsonl.push(PathBuf::from(parse_str_flag("--jsonl", args.get(i + 1))?));
+                // `--jsonl a b c` (the usage text's `<file>...`, phase 10.1F)
+                // and repeated `--jsonl a --jsonl b` both work.
+                let first = parse_str_flag("--jsonl", args.get(i + 1))?;
+                if first.starts_with("--") {
+                    return Err(emit_error("usage", format!("--jsonl needs a file, got {first}")));
+                }
+                jsonl.push(PathBuf::from(first));
                 i += 2;
+                while i < args.len() && !args[i].starts_with("--") {
+                    jsonl.push(PathBuf::from(&args[i]));
+                    i += 1;
+                }
             }
             other => match extra(other, args.get(i + 1)) {
                 Some(Ok(())) => i += 2,
@@ -2104,6 +2121,79 @@ fn main() -> ExitCode {
     code
 }
 
+fn run_shared_correspondence(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir shared-correspondence --shared <shared.jsonl> --tree <tree.jsonl> [--parse-limit BYTES]";
+    let (mut shared, mut tree, mut limit) = (None, None, 32usize << 20);
+    let mut i = 0;
+    while i < args.len() {
+        match (args[i].as_str(), args.get(i + 1)) {
+            ("--shared", Some(v)) => shared = Some(std::path::PathBuf::from(v)),
+            ("--tree", Some(v)) => tree = Some(std::path::PathBuf::from(v)),
+            ("--parse-limit", v) => match parse_usize_flag("--parse-limit", v) {
+                Ok(n) => limit = n,
+                Err(code) => return code,
+            },
+            _ => return emit_error("usage", usage),
+        }
+        i += 2;
+    }
+    let (Some(shared), Some(tree)) = (shared, tree) else { return emit_error("usage", usage) };
+    emit_result(aleph_ir::application::shared_check_op::run_correspondence(&shared, &tree, limit))
+}
+
+fn run_acquire_cmd(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir acquire --audit <audit-dir> --out <dir> --source-revision <rev> --acquired-at <RFC3339> [--license-spdx ID] [--license-file PATH] [--independent-check kernel.txt]";
+    let mut a = aleph_ir::application::acquire_op::AcquireArgs {
+        audit_dir: Default::default(), out: Default::default(), source_revision: String::new(), acquired_at: String::new(),
+        license_spdx: "Apache-2.0".into(), license_file: None, independent_check: None,
+    };
+    let mut i = 0;
+    while i < args.len() {
+        let Some(v) = args.get(i + 1) else { return emit_error("usage", usage) };
+        match args[i].as_str() {
+            "--audit" => a.audit_dir = v.into(),
+            "--out" => a.out = v.into(),
+            "--source-revision" => a.source_revision = v.clone(),
+            "--acquired-at" => a.acquired_at = v.clone(),
+            "--license-spdx" => a.license_spdx = v.clone(),
+            "--license-file" => a.license_file = Some(v.into()),
+            "--independent-check" => a.independent_check = Some(v.into()),
+            _ => return emit_error("usage", usage),
+        }
+        i += 2;
+    }
+    if a.audit_dir.as_os_str().is_empty() || a.out.as_os_str().is_empty() || a.source_revision.is_empty() || a.acquired_at.is_empty() {
+        return emit_error("usage", usage);
+    }
+    emit_result(aleph_ir::application::acquire_op::run_acquire(&a))
+}
+
+fn run_dataset_cmd(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir dataset --acquisition <acquire-out> --out <new-dir> --split-seed <seed> [--source-root <project>] [--revocations ids.txt] [--obstructions obstructions.jsonl]";
+    let mut a = aleph_ir::application::dataset_op::DatasetArgs {
+        acquisition: Default::default(), out: Default::default(), split_seed: String::new(),
+        source_root: None, revocations: None, obstructions: None,
+    };
+    let mut i = 0;
+    while i < args.len() {
+        let Some(v) = args.get(i + 1) else { return emit_error("usage", usage) };
+        match args[i].as_str() {
+            "--acquisition" => a.acquisition = v.into(),
+            "--out" => a.out = v.into(),
+            "--split-seed" => a.split_seed = v.clone(),
+            "--source-root" => a.source_root = Some(v.into()),
+            "--revocations" => a.revocations = Some(v.into()),
+            "--obstructions" => a.obstructions = Some(v.into()),
+            _ => return emit_error("usage", usage),
+        }
+        i += 2;
+    }
+    if a.acquisition.as_os_str().is_empty() || a.out.as_os_str().is_empty() || a.split_seed.is_empty() {
+        return emit_error("usage", usage);
+    }
+    emit_result(aleph_ir::application::dataset_op::run_dataset(&a))
+}
+
 fn dispatch(args: &[String]) -> ExitCode {
     match args.first().map(String::as_str) {
         Some("dag-stats") => run_dag_stats(&args[1..]),
@@ -2127,9 +2217,12 @@ fn dispatch(args: &[String]) -> ExitCode {
         Some("audit") => run_audit_cmd(&args[1..]),
         Some("mine-schemas") => run_mine_schemas(&args[1..]),
         Some("archive-statements") => run_archive_statements(&args[1..]),
+        Some("shared-correspondence") => run_shared_correspondence(&args[1..]),
+        Some("acquire") => run_acquire_cmd(&args[1..]),
+        Some("dataset") => run_dataset_cmd(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas|archive-statements|shared-correspondence> [args...]",
         ),
     }
 }

@@ -1,724 +1,889 @@
 {
- "bases": {
-  "scan_def": {
-   "attributes": {
-    "coe": null,
-    "coe_decl": null,
-    "ext": null,
-    "instance": null,
-    "irreducible": null,
-    "reason": "scan mode: no imported environment",
-    "reducibility": null,
-    "reducible": null,
-    "simp": null,
-    "status": "not-queried"
-   },
-   "axiom_census": {
-    "direct_axiom_deps": [],
-    "direct_axiom_deps_status": "module-local-only",
-    "direct_deps_outside_module": 1,
-    "direct_syntactic_deps": [
-     "Nat"
-    ],
-    "direct_syntactic_deps_status": "complete",
-    "transitive_axioms": null,
-    "transitive_method": null,
-    "transitive_status": "not-collected-scan-mode",
-    "unresolved_direct_deps": []
-   },
-   "body_binders": [
-    [
-     "n",
-     0
-    ]
-   ],
-   "body_status": "extracted",
-   "body_tree": [
-    "lam",
-    0,
-    [
-     "c",
-     [
-      null,
-      "Nat"
-     ],
-     []
-    ],
-    [
-     "v",
-     0
-    ]
-   ],
-   "deps_body": [
-    "Nat"
-   ],
-   "deps_direct": [
-    "Nat"
-   ],
-   "deps_rules": [],
-   "deps_type": [
-    "Nat"
-   ],
-   "deps_value": [
-    "Nat"
-   ],
-   "deps_value_status": "complete",
-   "extra": {
-    "all": [
-     "ExpV2Attrs.unfoldMe"
-    ],
-    "body_omitted_reason": null,
-    "module_private_checked": false,
-    "safety": "safe"
-   },
-   "is_private_name": false,
-   "is_unsafe": false,
-   "kind": "def",
-   "kind_status": "extracted",
-   "level_params": [],
-   "module": "ExpV2Attrs",
-   "mutual_group": [
-    "ExpV2Attrs.unfoldMe"
-   ],
-   "name": "ExpV2Attrs.unfoldMe",
-   "reducibility_hints": {
-    "height": 1,
-    "kind": "regular"
-   },
-   "safety": "safe",
-   "schema": "export-ir-v2",
-   "schema_version": 2,
-   "source_file": "/fixtures/ExpV2Attrs.olean",
-   "tree_stats": {
-    "body": {
-     "fvar_nodes": 0,
-     "max_depth": 2,
-     "mdata_erased": 0,
-     "mvar_nodes": 0,
-     "nodes": 3
-    },
-    "type": {
-     "fvar_nodes": 0,
-     "max_depth": 2,
-     "mdata_erased": 0,
-     "mvar_nodes": 0,
-     "nodes": 3
-    }
-   },
-   "type_binders": [
-    [
-     "n",
-     0
-    ]
-   ],
-   "type_tree": [
-    "pi",
-    0,
-    [
-     "c",
-     [
-      null,
-      "Nat"
-     ],
-     []
-    ],
-    [
-     "c",
-     [
-      null,
-      "Nat"
-     ],
-     []
-    ]
-   ]
-  },
-  "stub": {
-   "attributes": {
-    "coe": null,
-    "coe_decl": null,
-    "ext": null,
-    "instance": null,
-    "irreducible": null,
-    "reason": "scan mode: no imported environment",
-    "reducibility": null,
-    "reducible": null,
-    "simp": null,
-    "status": "not-queried"
-   },
-   "axiom_census": {
-    "direct_axiom_deps": [],
-    "direct_axiom_deps_status": "module-local-only",
-    "direct_deps_outside_module": 1,
-    "direct_syntactic_deps": [
-     "Nat"
-    ],
-    "direct_syntactic_deps_status": "incomplete-value-unavailable",
-    "transitive_axioms": null,
-    "transitive_method": null,
-    "transitive_status": "not-collected-scan-mode",
-    "unresolved_direct_deps": []
-   },
-   "body_binders": [],
-   "body_status": "unavailable",
-   "body_tree": null,
-   "deps_body": [],
-   "deps_direct": [
-    "Nat"
-   ],
-   "deps_rules": [],
-   "deps_type": [
-    "Nat"
-   ],
-   "deps_value": [],
-   "deps_value_status": "unavailable",
-   "extra": {
-    "body_omitted_reason": null,
-    "is_unsafe": false,
-    "module_private_checked": false
-   },
-   "is_private_name": false,
-   "is_unsafe": false,
-   "kind": "axiom",
-   "kind_status": "public-stub-unresolved",
-   "level_params": [],
-   "module": "ExpV2Module",
-   "mutual_group": null,
-   "name": "ExpV2Module.pubDef",
-   "reducibility_hints": null,
-   "safety": "safe",
-   "schema": "export-ir-v2",
-   "schema_version": 2,
-   "source_file": "/fixtures/ExpV2Module.olean",
-   "tree_stats": {
-    "body": null,
-    "type": {
-     "fvar_nodes": 0,
-     "max_depth": 1,
-     "mdata_erased": 0,
-     "mvar_nodes": 0,
-     "nodes": 1
-    }
-   },
-   "type_binders": [],
-   "type_tree": [
-    "c",
-    [
-     null,
-     "Nat"
-    ],
-    []
-   ]
-  },
-  "theorem": {
-   "attributes": {
-    "coe": [],
-    "coe_decl": false,
-    "ext": [],
-    "instance": [],
-    "irreducible": false,
-    "not_queried": [
-     "user-defined attributes not registered in this executable",
-     "simp sets not registered in this executable",
-     "local attributes (never stored)"
-    ],
-    "reducibility": "semireducible",
-    "reducibility_entries": [],
-    "reducible": false,
-    "scope": "all-loaded-modules",
-    "simp": [],
-    "simp_sets_queried": [
-     "Std.Internal.tree_tac",
-     "bitvec_to_nat",
-     "bool_to_prop",
-     "int_toBitVec_meta",
-     "method_specs_simp",
-     "mvcgen_simp",
-     "push_cast",
-     "seval",
-     "simp",
-     "wf_preprocess"
-    ],
-    "status": "queried"
-   },
-   "axiom_census": {
-    "direct_axiom_deps": [],
-    "direct_axiom_deps_status": "complete",
-    "direct_syntactic_deps": [
-     "Classical.em",
-     "Not",
-     "Or"
-    ],
-    "direct_syntactic_deps_status": "complete",
-    "missing_direct_deps": [],
-    "missing_transitive_constants": [],
-    "transitive_axioms": [
-     "Classical.choice",
-     "Quot.sound",
-     "propext"
-    ],
-    "transitive_method": "Lean.collectAxioms over importModules(level := private, loadExts := false), setExporting false",
-    "transitive_status": "collected"
-   },
-   "body_binders": [
-    [
-     "p",
-     0
-    ]
-   ],
-   "body_status": "extracted",
-   "body_tree": [
-    "lam",
-    0,
-    [
-     "sort",
-     [
-      "0"
-     ]
-    ],
-    [
-     "@",
-     [
-      "c",
-      [
-       [
-        null,
-        "Classical"
-       ],
-       "em"
+  "bases": {
+    "scan_def": {
+      "attributes": {
+        "coe": null,
+        "coe_decl": null,
+        "ext": null,
+        "instance": null,
+        "irreducible": null,
+        "reason": "scan mode: no imported environment",
+        "reducibility": null,
+        "reducible": null,
+        "simp": null,
+        "status": "not-queried"
+      },
+      "axiom_census": {
+        "direct_axiom_deps": [],
+        "direct_axiom_deps_status": "module-local-only",
+        "direct_deps_outside_module": 1,
+        "direct_syntactic_deps": [
+          "Nat"
+        ],
+        "direct_syntactic_deps_status": "complete",
+        "transitive_axioms": null,
+        "transitive_method": null,
+        "transitive_status": "not-collected-scan-mode",
+        "unresolved_direct_deps": []
+      },
+      "body_binders": [
+        [
+          "n",
+          0
+        ]
       ],
-      []
-     ],
-     [
-      "v",
-      0
-     ]
-    ]
-   ],
-   "deps_body": [
-    "Classical.em"
-   ],
-   "deps_direct": [
-    "Classical.em",
-    "Not",
-    "Or"
-   ],
-   "deps_rules": [],
-   "deps_type": [
-    "Not",
-    "Or"
-   ],
-   "deps_value": [
-    "Classical.em"
-   ],
-   "deps_value_status": "complete",
-   "extra": {
-    "all": [
-     "ExpV2Top.classical"
-    ],
-    "body_omitted_reason": null,
-    "module_private_checked": true
-   },
-   "is_private_name": false,
-   "is_unsafe": false,
-   "kind": "theorem",
-   "kind_status": "extracted",
-   "level_params": [],
-   "module": "ExpV2Top",
-   "mutual_group": [
-    "ExpV2Top.classical"
-   ],
-   "name": "ExpV2Top.classical",
-   "reducibility_hints": null,
-   "safety": "safe",
-   "schema": "export-ir-v2",
-   "schema_version": 2,
-   "source_file": "/fixtures/ExpV2Top.olean",
-   "tree_stats": {
-    "body": {
-     "fvar_nodes": 0,
-     "max_depth": 3,
-     "mdata_erased": 0,
-     "mvar_nodes": 0,
-     "nodes": 5
+      "body_status": "extracted",
+      "body_tree": [
+        "lam",
+        0,
+        [
+          "c",
+          [
+            null,
+            "Nat"
+          ],
+          []
+        ],
+        [
+          "v",
+          0
+        ]
+      ],
+      "deps_body": [
+        "Nat"
+      ],
+      "deps_direct": [
+        "Nat"
+      ],
+      "deps_rules": [],
+      "deps_type": [
+        "Nat"
+      ],
+      "deps_value": [
+        "Nat"
+      ],
+      "deps_value_status": "complete",
+      "extra": {
+        "all": [
+          "ExpV2Attrs.unfoldMe"
+        ],
+        "body_omitted_reason": null,
+        "module_private_checked": false,
+        "safety": "safe"
+      },
+      "is_private_name": false,
+      "is_unsafe": false,
+      "kind": "def",
+      "kind_status": "extracted",
+      "level_params": [],
+      "module": "ExpV2Attrs",
+      "mutual_group": [
+        "ExpV2Attrs.unfoldMe"
+      ],
+      "name": "ExpV2Attrs.unfoldMe",
+      "reducibility_hints": {
+        "height": 1,
+        "kind": "regular"
+      },
+      "safety": "safe",
+      "schema": "export-ir-v2",
+      "schema_version": 2,
+      "source_file": "/fixtures/ExpV2Attrs.olean",
+      "tree_stats": {
+        "body": {
+          "fvar_nodes": 0,
+          "max_depth": 2,
+          "mdata_erased": 0,
+          "mvar_nodes": 0,
+          "nodes": 3
+        },
+        "type": {
+          "fvar_nodes": 0,
+          "max_depth": 2,
+          "mdata_erased": 0,
+          "mvar_nodes": 0,
+          "nodes": 3
+        }
+      },
+      "type_binders": [
+        [
+          "n",
+          0
+        ]
+      ],
+      "type_tree": [
+        "pi",
+        0,
+        [
+          "c",
+          [
+            null,
+            "Nat"
+          ],
+          []
+        ],
+        [
+          "c",
+          [
+            null,
+            "Nat"
+          ],
+          []
+        ]
+      ]
     },
-    "type": {
-     "fvar_nodes": 0,
-     "max_depth": 4,
-     "mdata_erased": 0,
-     "mvar_nodes": 0,
-     "nodes": 9
-    }
-   },
-   "type_binders": [
-    [
-     "p",
-     0
-    ]
-   ],
-   "type_tree": [
-    "pi",
-    0,
-    [
-     "sort",
-     [
-      "0"
-     ]
-    ],
-    [
-     "@",
-     [
-      "@",
-      [
-       "c",
-       [
-        null,
+    "stub": {
+      "attributes": {
+        "coe": null,
+        "coe_decl": null,
+        "ext": null,
+        "instance": null,
+        "irreducible": null,
+        "reason": "scan mode: no imported environment",
+        "reducibility": null,
+        "reducible": null,
+        "simp": null,
+        "status": "not-queried"
+      },
+      "axiom_census": {
+        "direct_axiom_deps": [],
+        "direct_axiom_deps_status": "module-local-only",
+        "direct_deps_outside_module": 1,
+        "direct_syntactic_deps": [
+          "Nat"
+        ],
+        "direct_syntactic_deps_status": "incomplete-value-unavailable",
+        "transitive_axioms": null,
+        "transitive_method": null,
+        "transitive_status": "not-collected-scan-mode",
+        "unresolved_direct_deps": []
+      },
+      "body_binders": [],
+      "body_status": "unavailable",
+      "body_tree": null,
+      "deps_body": [],
+      "deps_direct": [
+        "Nat"
+      ],
+      "deps_rules": [],
+      "deps_type": [
+        "Nat"
+      ],
+      "deps_value": [],
+      "deps_value_status": "unavailable",
+      "extra": {
+        "body_omitted_reason": null,
+        "is_unsafe": false,
+        "module_private_checked": false
+      },
+      "is_private_name": false,
+      "is_unsafe": false,
+      "kind": "axiom",
+      "kind_status": "public-stub-unresolved",
+      "level_params": [],
+      "module": "ExpV2Module",
+      "mutual_group": null,
+      "name": "ExpV2Module.pubDef",
+      "reducibility_hints": null,
+      "safety": "safe",
+      "schema": "export-ir-v2",
+      "schema_version": 2,
+      "source_file": "/fixtures/ExpV2Module.olean",
+      "tree_stats": {
+        "body": null,
+        "type": {
+          "fvar_nodes": 0,
+          "max_depth": 1,
+          "mdata_erased": 0,
+          "mvar_nodes": 0,
+          "nodes": 1
+        }
+      },
+      "type_binders": [],
+      "type_tree": [
+        "c",
+        [
+          null,
+          "Nat"
+        ],
+        []
+      ]
+    },
+    "theorem": {
+      "attributes": {
+        "coe": [],
+        "coe_decl": false,
+        "ext": [],
+        "instance": [],
+        "irreducible": false,
+        "not_queried": [
+          "user-defined attributes not registered in this executable",
+          "simp sets not registered in this executable",
+          "local attributes (never stored)"
+        ],
+        "reducibility": "semireducible",
+        "reducibility_entries": [],
+        "reducible": false,
+        "scope": "all-loaded-modules",
+        "simp": [],
+        "simp_sets_queried": [
+          "Std.Internal.tree_tac",
+          "bitvec_to_nat",
+          "bool_to_prop",
+          "int_toBitVec_meta",
+          "method_specs_simp",
+          "mvcgen_simp",
+          "push_cast",
+          "seval",
+          "simp",
+          "wf_preprocess"
+        ],
+        "status": "queried"
+      },
+      "axiom_census": {
+        "direct_axiom_deps": [],
+        "direct_axiom_deps_status": "complete",
+        "direct_syntactic_deps": [
+          "Classical.em",
+          "Not",
+          "Or"
+        ],
+        "direct_syntactic_deps_status": "complete",
+        "missing_direct_deps": [],
+        "missing_transitive_constants": [],
+        "transitive_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "transitive_method": "Lean.collectAxioms over importModules(level := private, loadExts := false), setExporting false",
+        "transitive_status": "collected"
+      },
+      "body_binders": [
+        [
+          "p",
+          0
+        ]
+      ],
+      "body_status": "extracted",
+      "body_tree": [
+        "lam",
+        0,
+        [
+          "sort",
+          [
+            "0"
+          ]
+        ],
+        [
+          "@",
+          [
+            "c",
+            [
+              [
+                null,
+                "Classical"
+              ],
+              "em"
+            ],
+            []
+          ],
+          [
+            "v",
+            0
+          ]
+        ]
+      ],
+      "deps_body": [
+        "Classical.em"
+      ],
+      "deps_direct": [
+        "Classical.em",
+        "Not",
         "Or"
-       ],
-       []
       ],
-      [
-       "v",
-       0
-      ]
-     ],
-     [
-      "@",
-      [
-       "c",
-       [
-        null,
-        "Not"
-       ],
-       []
+      "deps_rules": [],
+      "deps_type": [
+        "Not",
+        "Or"
       ],
-      [
-       "v",
-       0
+      "deps_value": [
+        "Classical.em"
+      ],
+      "deps_value_status": "complete",
+      "extra": {
+        "all": [
+          "ExpV2Top.classical"
+        ],
+        "body_omitted_reason": null,
+        "module_private_checked": true
+      },
+      "is_private_name": false,
+      "is_unsafe": false,
+      "kind": "theorem",
+      "kind_status": "extracted",
+      "level_params": [],
+      "module": "ExpV2Top",
+      "mutual_group": [
+        "ExpV2Top.classical"
+      ],
+      "name": "ExpV2Top.classical",
+      "reducibility_hints": null,
+      "safety": "safe",
+      "schema": "export-ir-v2",
+      "schema_version": 2,
+      "source_file": "/fixtures/ExpV2Top.olean",
+      "tree_stats": {
+        "body": {
+          "fvar_nodes": 0,
+          "max_depth": 3,
+          "mdata_erased": 0,
+          "mvar_nodes": 0,
+          "nodes": 5
+        },
+        "type": {
+          "fvar_nodes": 0,
+          "max_depth": 4,
+          "mdata_erased": 0,
+          "mvar_nodes": 0,
+          "nodes": 9
+        }
+      },
+      "type_binders": [
+        [
+          "p",
+          0
+        ]
+      ],
+      "type_tree": [
+        "pi",
+        0,
+        [
+          "sort",
+          [
+            "0"
+          ]
+        ],
+        [
+          "@",
+          [
+            "@",
+            [
+              "c",
+              [
+                null,
+                "Or"
+              ],
+              []
+            ],
+            [
+              "v",
+              0
+            ]
+          ],
+          [
+            "@",
+            [
+              "c",
+              [
+                null,
+                "Not"
+              ],
+              []
+            ],
+            [
+              "v",
+              0
+            ]
+          ]
+        ]
       ]
-     ]
-    ]
-   ]
-  },
-  "v1": {
-   "body_tree": [
-    "sort",
-    [
-     "s",
-     [
-      "0"
-     ]
-    ]
-   ],
-   "kind": "def",
-   "level_params": [],
-   "module": "M",
-   "name": "M.x",
-   "source_file": "/fixtures/M.olean",
-   "type_tree": [
-    "sort",
-    [
-     "s",
-     [
-      "0"
-     ]
-    ]
-   ]
-  }
- },
- "cases": [
-  {
-   "base": "theorem",
-   "expect": "accept",
-   "name": "theorem-env-valid"
-  },
-  {
-   "base": "stub",
-   "expect": "accept",
-   "name": "stub-valid"
-  },
-  {
-   "base": "scan_def",
-   "expect": "accept",
-   "name": "scan-def-valid"
-  },
-  {
-   "base": "v1",
-   "expect": "accept",
-   "name": "v1-legacy-no-version"
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "missing-version-on-v2-record",
-   "set": {
-    "schema_version": "__delete__"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "version-string",
-   "set": {
-    "schema_version": "2"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "version-bool",
-   "set": {
-    "schema_version": true
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "version-float",
-   "set": {
-    "schema_version": 2.0
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "version-null",
-   "set": {
-    "schema_version": null
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "version-3",
-   "set": {
-    "schema_version": 3
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "version-negative",
-   "set": {
-    "schema_version": -1
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "wrong-schema-name",
-   "set": {
-    "schema": "export-ir-v3"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "missing-required-field",
-   "set": {
-    "is_private_name": "__delete__"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "missing-census",
-   "set": {
-    "axiom_census": "__delete__"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "name-not-string",
-   "set": {
-    "name": 7
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "private-flag-not-bool",
-   "set": {
-    "is_private_name": 0
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "level-params-not-list",
-   "set": {
-    "level_params": "u"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "unknown-kind",
-   "set": {
-    "kind": "lemma"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "unknown-kind-status",
-   "set": {
-    "kind_status": "guessed"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "unknown-body-status",
-   "set": {
-    "body_status": "elided"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "unknown-safety",
-   "set": {
-    "safety": "maybe"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "body-tree-without-extracted-status",
-   "set": {
-    "body_status": "omitted-policy"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "extracted-status-without-body",
-   "set": {
-    "body_tree": null
-   }
-  },
-  {
-   "base": "stub",
-   "expect": "refuse",
-   "name": "stub-claims-theorem",
-   "set": {
-    "kind": "theorem"
-   }
-  },
-  {
-   "base": "stub",
-   "expect": "refuse",
-   "name": "stub-claims-body",
-   "set": {
-    "body_status": "not-applicable"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "unsafe-flag-disagrees",
-   "set": {
-    "is_unsafe": true
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "unknown-transitive-status",
-   "set": {
-    "axiom_census.transitive_status": "maybe"
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "collected-census-null-axioms",
-   "set": {
-    "axiom_census.transitive_axioms": null
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "collected-census-non-string-axiom",
-   "set": {
-    "axiom_census.transitive_axioms": [
-     1
-    ]
-   }
-  },
-  {
-   "base": "scan_def",
-   "expect": "refuse",
-   "name": "scan-census-with-axioms",
-   "set": {
-    "axiom_census.transitive_axioms": [
-     "propext"
-    ]
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "v2-record-relabelled-v1",
-   "set": {
-    "schema_version": 1
-   }
-  },
-  {
-   "base": "theorem",
-   "expect": "refuse",
-   "name": "v2-record-relabelled-v0",
-   "set": {
-    "schema_version": 0
-   }
-  },
-  {
-   "base": "stub",
-   "expect": "refuse",
-   "name": "stub-relabelled-v1",
-   "set": {
-    "schema_version": 1
-   }
-  },
-  {
-   "base": "v1",
-   "expect": "refuse",
-   "name": "v1-with-schema-identifier",
-   "set": {
-    "schema": "export-ir-v2",
-    "schema_version": 1
-   }
-  },
-  {
-   "base": "v1",
-   "expect": "refuse",
-   "name": "v1-with-kind-status",
-   "set": {
-    "kind_status": "extracted"
-   }
-  },
-  {
-   "base": "v1",
-   "expect": "refuse",
-   "name": "v0-with-axiom-census",
-   "set": {
-    "axiom_census": {
-     "transitive_axioms": [],
-     "transitive_status": "collected"
     },
-    "schema_version": 0
-   }
+    "v1": {
+      "body_tree": [
+        "sort",
+        [
+          "s",
+          [
+            "0"
+          ]
+        ]
+      ],
+      "kind": "def",
+      "level_params": [],
+      "module": "M",
+      "name": "M.x",
+      "source_file": "/fixtures/M.olean",
+      "type_tree": [
+        "sort",
+        [
+          "s",
+          [
+            "0"
+          ]
+        ]
+      ]
+    }
   },
-  {
-   "base": "v1",
-   "expect": "accept",
-   "name": "v1-explicit-valid",
-   "set": {
-    "schema_version": 1
-   }
-  }
- ],
- "description": "Shared export-ir-v2 schema contract cases (ALEPHIR_REFACTOR_002 F05). Read by tests/test_export_ir_v2_schema_contract.py and by src/alephir/src/domain/export_record.rs. 'set' keys use 'a.b' for a nested field; the value \"__delete__\" removes the field."
+  "cases": [
+    {
+      "base": "theorem",
+      "expect": "accept",
+      "name": "theorem-env-valid"
+    },
+    {
+      "base": "stub",
+      "expect": "accept",
+      "name": "stub-valid"
+    },
+    {
+      "base": "scan_def",
+      "expect": "accept",
+      "name": "scan-def-valid"
+    },
+    {
+      "base": "v1",
+      "expect": "accept",
+      "name": "v1-legacy-no-version"
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "missing-version-on-v2-record",
+      "set": {
+        "schema_version": "__delete__"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "version-string",
+      "set": {
+        "schema_version": "2"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "version-bool",
+      "set": {
+        "schema_version": true
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "version-float",
+      "set": {
+        "schema_version": 2.0
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "version-null",
+      "set": {
+        "schema_version": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "version-3",
+      "set": {
+        "schema_version": 3
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "version-negative",
+      "set": {
+        "schema_version": -1
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "wrong-schema-name",
+      "set": {
+        "schema": "export-ir-v3"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "missing-required-field",
+      "set": {
+        "is_private_name": "__delete__"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "missing-census",
+      "set": {
+        "axiom_census": "__delete__"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "name-not-string",
+      "set": {
+        "name": 7
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "private-flag-not-bool",
+      "set": {
+        "is_private_name": 0
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "level-params-not-list",
+      "set": {
+        "level_params": "u"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "unknown-kind",
+      "set": {
+        "kind": "lemma"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "unknown-kind-status",
+      "set": {
+        "kind_status": "guessed"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "unknown-body-status",
+      "set": {
+        "body_status": "elided"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "unknown-safety",
+      "set": {
+        "safety": "maybe"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "body-tree-without-extracted-status",
+      "set": {
+        "body_status": "omitted-policy"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "extracted-status-without-body",
+      "set": {
+        "body_tree": null
+      }
+    },
+    {
+      "base": "stub",
+      "expect": "refuse",
+      "name": "stub-claims-theorem",
+      "set": {
+        "kind": "theorem"
+      }
+    },
+    {
+      "base": "stub",
+      "expect": "refuse",
+      "name": "stub-claims-body",
+      "set": {
+        "body_status": "not-applicable"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "unsafe-flag-disagrees",
+      "set": {
+        "is_unsafe": true
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "unknown-transitive-status",
+      "set": {
+        "axiom_census.transitive_status": "maybe"
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "collected-census-null-axioms",
+      "set": {
+        "axiom_census.transitive_axioms": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "collected-census-non-string-axiom",
+      "set": {
+        "axiom_census.transitive_axioms": [
+          1
+        ]
+      }
+    },
+    {
+      "base": "scan_def",
+      "expect": "refuse",
+      "name": "scan-census-with-axioms",
+      "set": {
+        "axiom_census.transitive_axioms": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "v2-record-relabelled-v1",
+      "set": {
+        "schema_version": 1
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "v2-record-relabelled-v0",
+      "set": {
+        "schema_version": 0
+      }
+    },
+    {
+      "base": "stub",
+      "expect": "refuse",
+      "name": "stub-relabelled-v1",
+      "set": {
+        "schema_version": 1
+      }
+    },
+    {
+      "base": "v1",
+      "expect": "refuse",
+      "name": "v1-with-schema-identifier",
+      "set": {
+        "schema": "export-ir-v2",
+        "schema_version": 1
+      }
+    },
+    {
+      "base": "v1",
+      "expect": "refuse",
+      "name": "v1-with-kind-status",
+      "set": {
+        "kind_status": "extracted"
+      }
+    },
+    {
+      "base": "v1",
+      "expect": "refuse",
+      "name": "v0-with-axiom-census",
+      "set": {
+        "axiom_census": {
+          "transitive_axioms": [],
+          "transitive_status": "collected"
+        },
+        "schema_version": 0
+      }
+    },
+    {
+      "base": "v1",
+      "expect": "accept",
+      "name": "v1-explicit-valid",
+      "set": {
+        "schema_version": 1
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "accept-rust-only",
+      "name": "shared-statement-valid",
+      "set": {
+        "expr_encoding": "shared-dag/v1",
+        "expr_nodes": [
+          [
+            "c",
+            [
+              null,
+              "Nat"
+            ],
+            []
+          ]
+        ],
+        "type_root": 0,
+        "body_root": 0,
+        "type_tree": null,
+        "body_tree": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "shared-tree-not-null",
+      "set": {
+        "expr_encoding": "shared-dag/v1",
+        "expr_nodes": [
+          [
+            "c",
+            [
+              null,
+              "Nat"
+            ],
+            []
+          ]
+        ],
+        "type_root": 0,
+        "body_root": 0,
+        "type_tree": [
+          "c",
+          [
+            null,
+            "Nat"
+          ],
+          []
+        ],
+        "body_tree": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "shared-forward-child",
+      "set": {
+        "expr_encoding": "shared-dag/v1",
+        "expr_nodes": [
+          [
+            "@",
+            0,
+            1
+          ],
+          [
+            "v",
+            0
+          ]
+        ],
+        "type_root": 0,
+        "body_root": 0,
+        "type_tree": null,
+        "body_tree": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "shared-unknown-encoding",
+      "set": {
+        "expr_encoding": "shared-dag/v0",
+        "expr_nodes": [
+          [
+            "c",
+            [
+              null,
+              "Nat"
+            ],
+            []
+          ]
+        ],
+        "type_root": 0,
+        "body_root": 0,
+        "type_tree": null,
+        "body_tree": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "shared-root-outside",
+      "set": {
+        "expr_encoding": "shared-dag/v1",
+        "expr_nodes": [
+          [
+            "c",
+            [
+              null,
+              "Nat"
+            ],
+            []
+          ]
+        ],
+        "type_root": 5,
+        "body_root": 0,
+        "type_tree": null,
+        "body_tree": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "shared-binder-without-name",
+      "set": {
+        "expr_encoding": "shared-dag/v1",
+        "expr_nodes": [
+          [
+            "v",
+            0
+          ],
+          [
+            "lam",
+            0,
+            0,
+            0
+          ]
+        ],
+        "type_root": 1,
+        "body_root": 0,
+        "type_tree": null,
+        "body_tree": null
+      }
+    },
+    {
+      "base": "theorem",
+      "expect": "refuse",
+      "name": "shared-body-root-without-extracted",
+      "set": {
+        "expr_encoding": "shared-dag/v1",
+        "expr_nodes": [
+          [
+            "c",
+            [
+              null,
+              "Nat"
+            ],
+            []
+          ]
+        ],
+        "type_root": 0,
+        "body_root": 0,
+        "type_tree": null,
+        "body_tree": null,
+        "body_status": "omitted-policy"
+      }
+    }
+  ],
+  "description": "Shared export-ir-v2 schema contract cases (ALEPHIR_REFACTOR_002 F05). Read by tests/test_export_ir_v2_schema_contract.py and by src/alephir/src/domain/export_record.rs. 'set' keys use 'a.b' for a nested field; the value \"__delete__\" removes the field."
 }

@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_a79fced1.prompt",
+  "composted_at": "2026-03-07T01:09:22.145325+00:00",
+  "run_id": "a79fced1-0c99-4d4d-84ec-56cca3759055",
+  "fingerprint": "e465afaee40c101d",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "Here is the output in the required JSON format:\n\n{\n\"verdict\": \"PROMOTED\",\n\"epistemic_value\": 0.8,\n\"quality\": 0.85,\n\"reason\": \"The proof is well-structured, and the implementation is correct. The criti",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.694595461217116,
+    "coherence": 0.8636363636363636,
+    "decidability": 0.305404538782884,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

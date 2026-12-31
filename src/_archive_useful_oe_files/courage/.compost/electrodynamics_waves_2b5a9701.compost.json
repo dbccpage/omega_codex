@@ -1,0 +1,22 @@
+{
+  "original_file": "electrodynamics_waves_2b5a9701.py",
+  "composted_at": "2026-02-19T00:03:45.533385+00:00",
+  "verdict": {
+    "file_name": "electrodynamics_waves_2b5a9701.py",
+    "file_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\hardened_lambdas\\electrodynamics_waves_2b5a9701.py",
+    "survives": false,
+    "sbe_score": 0.95,
+    "code_comment_ratio": 1.59,
+    "duplication_ratio": 0.2667,
+    "morphism_count": 1,
+    "import_count": 4,
+    "code_lines": 113,
+    "total_lines": 226,
+    "domain": "physics",
+    "digest": "734c6de93ef62b8e",
+    "reasons": [
+      "Code:Comment 1.6 < 3.0"
+    ],
+    "categorical_flags": []
+  }
+}

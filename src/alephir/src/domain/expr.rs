@@ -823,6 +823,37 @@ impl ExprInterner {
         })
     }
 
+    /// Intern one node whose children are already interned (shared-dag/v1
+    /// ingestion, phase 10.1B): same identity, keys, collision refusal and
+    /// view as a node reached through `intern_with_budget`. Counts one visit.
+    pub fn intern_node(
+        &mut self,
+        tag: &str,
+        scalars: Vec<String>,
+        children: Vec<usize>,
+        budget: &Budget,
+    ) -> Result<usize, InternStop> {
+        if let Some(limit) = budget.max_expr_visits {
+            if self.total_visits >= limit {
+                return Err(InternStop::BudgetHit("max_expr_visits", limit as u64));
+            }
+        }
+        if let Some(limit) = budget.max_scalar_bytes {
+            if scalars.iter().any(|s| s.len() > limit) {
+                return Err(InternStop::BudgetHit("max_scalar_bytes", limit as u64));
+            }
+        }
+        let child_pos = child_positions(tag);
+        if children.len() != child_pos.len() || children.iter().any(|&c| c >= self.nodes.len()) {
+            return Err(InternStop::Refused(RefusalReason {
+                code: "malformed-arity".to_owned(),
+                detail: format!("tag {tag:?}: children do not match the interned table"),
+            }));
+        }
+        self.total_visits += 1;
+        self.finish_shape(NodeShape { tag: tag.to_owned(), scalars, children, child_pos: child_pos.to_vec() }, budget)
+    }
+
     fn intern_finish(
         &mut self,
         frame: InternFrame<'_>,
@@ -834,6 +865,10 @@ impl ExprInterner {
             children: frame.children,
             child_pos: frame.child_pos.to_vec(),
         };
+        self.finish_shape(shape, budget)
+    }
+
+    fn finish_shape(&mut self, shape: NodeShape, budget: &Budget) -> Result<usize, InternStop> {
         if let Some(&existing) = self.by_shape.get(&shape) {
             return Ok(existing);
         }

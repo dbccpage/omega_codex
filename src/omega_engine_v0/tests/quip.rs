@@ -257,3 +257,37 @@ fn route_rechecks_before_asking_and_proceeds_when_readings_agree() {
     let agreed = state(&[(1, vec![1.0, 0.0]), (1, vec![1.0, 0.0])]);
     assert_eq!(assess(&agreed, &clean, &[q]).unwrap().route, QuipRoute::Proceed);
 }
+
+#[test]
+fn contracted_negations_read_as_not() {
+    for (short, long) in [
+        ("We cannot publish.", "We can not publish."),
+        ("We can't publish.", "We can not publish."),
+        ("It won't run.", "It will not run."),
+        ("They shan't pass.", "They shall not pass."),
+    ] {
+        let a = format!("{:?}", literal_demand(short));
+        assert_eq!(a, format!("{:?}", literal_demand(long)), "{short}");
+        assert!(a.contains("not"), "{short} was not protected");
+    }
+}
+
+#[test]
+fn broken_chain_is_the_tree_path_between_the_two_ends() {
+    let chains = |n, pairs: &[_]| group_claims(n, pairs).unwrap().broken_chains;
+    // The ends share two ancestors, which must be trimmed.
+    let fork = [(0, 1, Agree), (1, 2, Agree), (2, 3, Agree), (2, 4, Agree), (3, 4, Contradict)];
+    assert_eq!(chains(5, &fork), vec![vec![3, 2, 4]]);
+    // One end is an ancestor of the other, in each order.
+    let down = [(0, 1, Agree), (1, 2, Agree), (2, 3, Agree), (1, 3, Contradict)];
+    assert_eq!(chains(4, &down), vec![vec![1, 2, 3]]);
+    let up = [(0, 3, Agree), (3, 2, Agree), (2, 1, Agree), (1, 3, Contradict)];
+    assert_eq!(chains(4, &up), vec![vec![1, 2, 3]]);
+}
+
+#[test]
+fn unrelated_pairs_are_still_checked() {
+    assert!(group_claims(2, &[(0, 2, Unrelated)]).is_err());
+    assert!(group_claims(2, &[(2, 0, Unrelated)]).is_err());
+    assert!(group_claims(2, &[(1, 1, Unrelated)]).is_err());
+}

@@ -1,0 +1,83 @@
+# ═══════════════════════════════════════════════════════════════════
+# codex.yaml — CODEX Analyzers (Analyst & Cartographer Roles)
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: ontology (theory/ontology/)
+# Role: Structural analysis tools that examine ATP modules from
+#       the perspective of specific faculty roles (Analyst,
+#       Cartographer). Not operators — they classify and report.
+#
+# Definition: A CODEX analyzer takes an AtpModule as input and produces
+#             a structured report from a specific faculty perspective.
+#
+# Two faculties:
+#   Analyst      — examines what IS (structure, flow, category)
+#   Cartographer — examines what COULD BE (modality, creativity, narrative)
+
+analyzers:
+
+  # ── Analyst Role ──
+  - id: CODEX-1
+    file: codex1_hypergraph.rs
+    name: "Structural / Hypergraph Base"
+    faculty: Analyst
+    role: "Bridges the Lambda Tower to hypergraph-based structural analysis"
+    input: AtpModule
+    output: HypergraphProfile
+    key_types: [HypergraphProfile, HyperedgeKind]
+    key_functions: [analyze_hypergraph]
+
+  - id: CODEX-3
+    file: codex3_higher_arity.rs
+    name: "Category / Higher-Arity Structure"
+    faculty: Analyst
+    role: "Detects higher-arity categorical structure (n-categories, operads)"
+    input: AtpModule
+    output: HigherArityProfile
+    key_types: [HigherArityProfile]
+    key_functions: [analyze_higher_arity]
+
+  - id: CODEX-4
+    file: codex4_information_flow.rs
+    name: "Temporal / Information Flow"
+    faculty: Analyst
+    role: "Traces type propagation, detects flow chains, sinks, sources, bottlenecks"
+    input: AtpModule
+    output: InformationFlowProfile
+    key_types: [InformationFlowProfile, FlowChain, FlowBottleneck]
+    key_functions: [analyze_information_flow]
+
+  # ── Cartographer Role ──
+  - id: CODEX-5
+    file: codex5_creativity.rs
+    name: "Creativity / Generation"
+    faculty: Cartographer
+    role: "Analyzes novelty, generativity, and creative potential"
+    input: AtpModule
+    output: CreativityProfile
+    key_types: [CreativityProfile]
+    key_functions: [analyze_creativity]
+
+  - id: CODEX-6
+    file: codex6_scaffolding.rs
+    name: "Cognitive / Scaffolding / Narrative"
+    faculty: Cartographer
+    role: "Detects narrative scaffolding, cognitive support structures"
+    input: AtpModule
+    output: ScaffoldingProfile
+    key_types: [ScaffoldingProfile]
+    key_functions: [analyze_scaffolding]
+
+  - id: CODEX-7
+    file: codex7_modality.rs
+    name: "Modality — Necessity & Possibility"
+    faculty: Cartographer
+    role: "Classifies modal structure: proofs=necessity, conjectures=possibility"
+    input: AtpModule
+    output: ModalProfile
+    key_types: [ModalProfile, ModalKind]
+    key_functions: [analyze_modality]
+
+# ── Gaps ──
+# CODEX-2: (absorbed into ENC-2a) — complexity analysis (Analyst)
+# CODEX-8: (unimplemented) — would analyze axiom systems (Cartographer)

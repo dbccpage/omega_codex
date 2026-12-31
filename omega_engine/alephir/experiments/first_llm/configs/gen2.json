@@ -1,0 +1,74 @@
+{
+ "generation": "gen2-revoke",
+ "roots": [
+  "Init",
+  "Std"
+ ],
+ "target_prefixes": [
+  "Init",
+  "Std"
+ ],
+ "existing_export": null,
+ "reserved_families_file": "reserved_families.json",
+ "validate": {
+  "split_salt": "first-llm-2026-12-31",
+  "max_input_tokens": 384,
+  "max_labels": 16,
+  "reserved_families": [],
+  "thresholds": {
+   "smoke": [
+    200,
+    50
+   ],
+   "preliminary": [
+    5000,
+    300
+   ]
+  }
+ },
+ "tokenize": {
+  "min_input_freq": 2
+ },
+ "profile": "F0",
+ "profiles": {
+  "F0": {
+   "d": 192,
+   "layers": 3,
+   "heads": 4,
+   "ctx": 416,
+   "lr": 0.001,
+   "batch": 32,
+   "epochs": 8,
+   "seed": 1,
+   "threads": 4,
+   "min_params": 1000000,
+   "max_params": 5000000
+  },
+  "F1": {
+   "d": 384,
+   "layers": 6,
+   "heads": 8,
+   "ctx": 416,
+   "lr": 0.0005,
+   "batch": 32,
+   "epochs": 20,
+   "seed": 1,
+   "threads": 4,
+   "min_params": 10000000,
+   "max_params": 20000000
+  }
+ },
+ "eval": {
+  "max_eval_targets": 300,
+  "random_salt": "r8-2026-12-31",
+  "offline": true
+ },
+ "lean_eval": {
+  "lean_targets": 120,
+  "heartbeats": 20000,
+  "lean_timeout_s": 7200
+ },
+ "evidence": {
+  "revocations": "revoked_gen2.txt"
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "original_file": "solve_47093419.prompt",
+  "composted_at": "2026-03-05T04:14:27.387276+00:00",
+  "run_id": "47093419-68e8-40fa-9383-9ae1f004e8af",
+  "fingerprint": "dbc1c54947d2f042",
+  "failure_categories": [
+    "incomplete_proof",
+    "typeclass_synthesis_failure",
+    "elaboration_error",
+    "mathematical_inaccuracy"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.1,
+    "reason": "The proof is completely missing, ending abruptly in a comment. Furthermore, there are severe elaboration errors due to incorrect handling of typeclass instances in existential binders, invalid implicit arguments, and mathematically incorrect definitions (e.g., two-sided derivative at 0 for a semigroup).",
+    "failure_modes": [
+      "incomplete_proof",
+      "typeclass_synthesis_failure",
+      "elaboration_error",
+      "mathematical_inaccuracy"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Hostile",
+    "morphism_type": "MorphismType.Verify",
+    "entropy": 0.7212952656712799,
+    "coherence": 0.8475699558173785,
+    "decidability": 0.2787047343287201,
+    "hostility": 0.8
+  },
+  "sbe": {
+    "purity": 0.52251257,
+    "entropy_bits": 1.66039737,
+    "l1_coherence": 4.73272361
+  }
+}

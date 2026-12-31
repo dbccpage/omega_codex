@@ -1,0 +1,38 @@
+// L009: Complex Analysis
+// Domain: Series Extensions — analytic continuation, residues, contour integration
+// Dependency: L001 (Power Series)
+//
+// Mapping:
+//   sheaf HolomorphicFunction    -> complex differentiable functions
+//   morphism cauchy_integral     -> computes contour integrals
+//   operator residue_extraction  -> extracts residues at poles
+//   category RiemannSurfaces     -> resolving multi-valued functions
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Holomorphic Functions
+// ////////////////////////////////////////////////////////////////////////////
+sheaf HolomorphicFunction(Domain) where
+  section analytic_germ : HolomorphicFunction(Domain)
+  proof cauchy_riemann : forall f, CR_equations_hold
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Cauchy Integral Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism cauchy_integral : HolomorphicFunction(Domain) -> Real where
+  cauchy_integral(f) = integral_over_gamma
+  proof cauchy_theorem : forall f gamma, gamma is_contractible implies cauchy_integral = 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Residue Extraction Operator
+// ////////////////////////////////////////////////////////////////////////////
+operator residue_extraction : HolomorphicFunction(Domain) -> Real where
+  residue_extraction(f) = res
+  proof residue_theorem : forall f gamma, integral_over_gamma = residue_sum
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Riemann Surfaces Category
+// ////////////////////////////////////////////////////////////////////////////
+category RiemannSurfaces where
+  object BranchedCover
+  object AnalyticContinuation
+  proof monodromy_theorem : forall path, continuation_is_unique_up_to_homotopy

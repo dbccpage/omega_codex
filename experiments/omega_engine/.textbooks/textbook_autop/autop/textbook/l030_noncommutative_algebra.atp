@@ -1,0 +1,43 @@
+// L030: Non-Commutative Algebra
+// Domain: Algebra — Non-commutative rings, division algebras, Brauer group
+// Dependency: L042 (Ring Theory), L029 (Commutative Algebra)
+//
+// Mapping:
+//   category NonCommRings       -> rings where ab ≠ ba in general
+//   operator wedderburn_artin   -> structure theorem for semisimple Artinian rings
+//   morphism brauer_group       -> equivalence classes of central simple algebras
+//   manifold MatrixAlgebra      -> M_n(D) as prototype
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Non-Commutative Rings
+// ////////////////////////////////////////////////////////////////////////////
+category NonCommRings where
+  object Quaternions
+  object MatrixAlgebra
+  object GroupAlgebra
+  proof artin_wedderburn : forall semisimple_artinian_R, R_iso_product_M_ni_Di
+  proof jacobson_radical : forall R, J_R_is_intersection_of_maximal_left_ideals
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Wedderburn-Artin — Structure Theorem
+// ////////////////////////////////////////////////////////////////////////////
+operator wedderburn_artin : NonCommRings -> NonCommRings where
+  wedderburn_artin(R) = product_of_matrix_rings
+  proof simple_artinian : forall simple_artinian_R, R_iso_M_n_D_for_division_ring_D
+  proof uniqueness : forall decomposition, factors_unique_up_to_permutation_and_iso
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Brauer Group — Central Simple Algebras
+// ////////////////////////////////////////////////////////////////////////////
+morphism brauer_group : NonCommRings -> NonCommRings where
+  brauer_group(k) = Br_k
+  proof tensor_product : forall A B csa, A_tensor_B_is_csa
+  proof inverse : forall A, A_tensor_A_op_iso_M_n_k
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Matrix Algebra — M_n(D)
+// ////////////////////////////////////////////////////////////////////////////
+manifold MatrixAlgebra : Dim(100) where
+  section idempotent : MatrixAlgebra
+  section nilpotent : MatrixAlgebra
+  proof density : forall primitive_R, R_dense_in_End_V_as_D_vector_space

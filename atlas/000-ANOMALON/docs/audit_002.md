@@ -21,7 +21,7 @@ No tool here compares an English sentence with a theorem.
 | `capability_catalog_compiler --check` | Open. It needs a file from an old commit that a shallow copy does not have. Not tried in a full copy | |
 | AUD-012, replayed true positives | Open. Dropping repeats is a design choice for the owner of the gate | |
 | AUD-021, two illustrations | Unchanged. They are described as illustrations | |
-| Targets 029 to 043, ANM-112, 115, 116, GAP-08 | Open. New mathematics or outside evidence, not repairs | [prompts](campaign_029_043.md) |
+| Targets 029 to 043, ANM-112, 115, 116, GAP-08 | Open. New mathematics or outside evidence, not repairs | [prompts](prompts/campaign_029_043.md) |
 
 ## Limits of the bridges
 

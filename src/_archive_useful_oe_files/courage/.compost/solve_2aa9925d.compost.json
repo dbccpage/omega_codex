@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_2aa9925d.prompt",
+  "composted_at": "2026-03-07T01:10:21.088426+00:00",
+  "run_id": "2aa9925d-7483-4ee4-af19-e6a959a18ce7",
+  "fingerprint": "d1d38b77cec7babd",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**VERDICT**\n{\"verdict\": \"PROMOTED\", \"epistemic_value\": 0.8, \"quality\": 0.8, \"reason\": \"The proof is generally sound, but minor issues with notation, assumptions, and missing cases are identified.\", \"f",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7101373498765526,
+    "coherence": 0.8405797101449275,
+    "decidability": 0.28986265012344736,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

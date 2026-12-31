@@ -1,0 +1,3 @@
+{"schema":"sg.problem/v1","problem_id":"path_solvable","vertices":["a","b","c"],
+ "edges":[{"u":"a","v":"b","weight":"1"},{"u":"b","v":"c","weight":"1/2"},{"u":"a","v":"c","weight":"2"}],
+ "claims":["1","2","3"]}

@@ -1,0 +1,39 @@
+{
+  "original_file": "solve_a062db5f.prompt",
+  "composted_at": "2026-03-08T23:39:43.475023+00:00",
+  "run_id": "a062db5f-3a2b-46f3-8e2c-86a374bc4e76",
+  "fingerprint": "16530332c152f144",
+  "failure_categories": [
+    "Incorrectness",
+    "JargonOversell",
+    "UnverifiableClaims",
+    "Incompleteness"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 1.5,
+    "quality": 2.0,
+    "reason": "The submission presents a standard software pattern (dynamic dispatch via trait objects) disguised as a rigorous formal proof through the misappropriation of advanced mathematical terminology. Its central thesis\u2014that type-system conformance guarantees semantic integrity\u2014is demonstrably false. The construction fails to adhere to Single Obstruction Theory because a trivial, semantically incorrect implementation (a 'MaliciousSort') satisfies the syntactic requirements of the `AbstractOperation` trait, acting as a fatal obstruction that collapses the entire logical framework. The claims regarding cohomology are baseless, as the type checker alone cannot form a valid chain complex that captures semantics, meaning H\u00b9 is not guaranteed to be zero. The artifact is an exercise in jargon-heavy hand-waving, not a formal construction.",
+    "failure_modes": [
+      "Incorrectness",
+      "JargonOversell",
+      "UnverifiableClaims",
+      "Incompleteness"
+    ],
+    "sync_reason": "safety_veto",
+    "sync_flag": null
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.6707626705438393,
+    "coherence": 0.9344262295081968,
+    "decidability": 0.3292373294561607,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.59801046,
+    "entropy_bits": 1.36999006,
+    "l1_coherence": 3.43262763
+  }
+}

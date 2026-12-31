@@ -1,0 +1,237 @@
+//! Automata and quantum: Rule 110, Wolfram hypergraph, quantum teleportation
+//!
+//! P-IV-089: Rule 110 cellular automaton
+//! P-IV-091: Wolfram hypergraph rewriting
+//! P-IV-095: Quantum teleportation protocol
+
+/// Rule 110 elementary cellular automaton state.
+#[derive(Debug, Clone)]
+pub struct Rule110State {
+    pub cells: Vec<bool>,
+    pub generation: usize,
+}
+
+/// Wolfram hypergraph rewriting step.
+#[derive(Debug, Clone)]
+pub struct HypergraphState {
+    pub edges: Vec<(usize, usize)>,
+    pub generation: usize,
+}
+
+/// Quantum teleportation state.
+#[derive(Debug, Clone)]
+pub struct TeleportationStep {
+    pub step_name: &'static str,
+    pub state_description: String,
+    pub classical_bits: Option<(bool, bool)>,
+    pub bob_correction: Option<&'static str>,
+}
+
+// ============================================================================
+// P-IV-089: Rule 110 Cellular Automaton
+// ============================================================================
+
+impl Rule110State {
+    /// Apply Rule 110: lookup table for all 8 neighborhoods.
+    /// Rule 110 in binary: 01101110, so outputs for (111..000) = (0,1,1,0,1,1,1,0).
+    pub fn step(&self) -> Rule110State {
+        let n = self.cells.len();
+        let lookup = |l: bool, c: bool, r: bool| -> bool {
+            match (l, c, r) {
+                (true, true, true) => false,    // 111 -> 0
+                (true, true, false) => true,    // 110 -> 1
+                (true, false, true) => true,    // 101 -> 1
+                (true, false, false) => false,  // 100 -> 0
+                (false, true, true) => true,    // 011 -> 1
+                (false, true, false) => true,   // 010 -> 1
+                (false, false, true) => true,   // 001 -> 1
+                (false, false, false) => false, // 000 -> 0
+            }
+        };
+        let new_cells: Vec<bool> = (0..n)
+            .map(|i| {
+                let l = match i > 0 {
+                    true => self.cells[i - 1],
+                    false => false,
+                };
+                let c = self.cells[i];
+                let r = match i + 1 < n {
+                    true => self.cells[i + 1],
+                    false => false,
+                };
+                lookup(l, c, r)
+            })
+            .collect();
+        Rule110State {
+            cells: new_cells,
+            generation: self.generation + 1,
+        }
+    }
+
+    pub fn population(&self) -> usize {
+        self.cells.iter().filter(|&&c| c).count()
+    }
+}
+
+/// Single-seed initial condition: ...0001000...
+pub fn rule_110_single_seed(width: usize) -> Rule110State {
+    let cells: Vec<bool> = (0..width).map(|i| i == width - 1).collect();
+    Rule110State {
+        cells,
+        generation: 0,
+    }
+}
+
+// ============================================================================
+// P-IV-091: Wolfram Hypergraph Rewriting
+// ============================================================================
+
+/// Apply one step of hypergraph rewriting: {{x,y},{y,z}} -> {{w,y},{y,w},{w,x}}.
+pub fn hypergraph_rewrite(state: &HypergraphState) -> HypergraphState {
+    let next_node = state
+        .edges
+        .iter()
+        .flat_map(|&(a, b)| vec![a, b])
+        .max()
+        .unwrap_or(0)
+        + 1;
+
+    // Find first matching pattern {{x,y},{y,z}} (share a middle node)
+    let new_edges: Vec<(usize, usize)> = state
+        .edges
+        .iter()
+        .enumerate()
+        .flat_map(|(i, &(x, y))| {
+            state
+                .edges
+                .iter()
+                .enumerate()
+                .filter(move |&(j, &(a, _))| j > i && a == y) // {y, z} where a=y
+                .take(1)
+                .flat_map(move |(_, &(_, _z))| {
+                    let w = next_node;
+                    vec![(w, y), (y, w), (w, x)]
+                })
+        })
+        .collect();
+
+    let remaining: Vec<(usize, usize)> = match new_edges.is_empty() {
+        true => state.edges.clone(), // no match, keep as-is
+        false => {
+            // Remove first two used edges, add new ones
+            let mut kept = state.edges[2..].to_vec();
+            kept.extend(new_edges);
+            kept
+        }
+    };
+
+    HypergraphState {
+        edges: remaining,
+        generation: state.generation + 1,
+    }
+}
+
+// ============================================================================
+// P-IV-095: Quantum Teleportation Protocol
+// ============================================================================
+
+/// The full quantum teleportation protocol as a sequence of steps.
+pub fn teleportation_protocol() -> Vec<TeleportationStep> {
+    vec![
+        TeleportationStep {
+            step_name: "1. Initial State",
+            state_description: "|psi>_A x |Phi+>_BC = (alpha|0>+beta|1>) x (|00>+|11>)/sqrt(2)".into(),
+            classical_bits: None,
+            bob_correction: None,
+        },
+        TeleportationStep {
+            step_name: "2. Alice applies CNOT_{A->B}",
+            state_description: "alpha|0>(|00>+|11>)/sqrt(2) + beta|1>(|10>+|01>)/sqrt(2)".into(),
+            classical_bits: None,
+            bob_correction: None,
+        },
+        TeleportationStep {
+            step_name: "3. Alice applies H_A",
+            state_description: "(1/2)[|00>(alpha|0>+beta|1>) + |01>(alpha|1>+beta|0>) + |10>(alpha|0>-beta|1>) + |11>(alpha|1>-beta|0>)]".into(),
+            classical_bits: None,
+            bob_correction: None,
+        },
+        TeleportationStep {
+            step_name: "4a. Alice measures |00>",
+            state_description: "Bob has alpha|0> + beta|1> = |psi>".into(),
+            classical_bits: Some((false, false)),
+            bob_correction: Some("I (no correction)"),
+        },
+        TeleportationStep {
+            step_name: "4b. Alice measures |01>",
+            state_description: "Bob has alpha|1> + beta|0>".into(),
+            classical_bits: Some((false, true)),
+            bob_correction: Some("X (bit flip)"),
+        },
+        TeleportationStep {
+            step_name: "4c. Alice measures |10>",
+            state_description: "Bob has alpha|0> - beta|1>".into(),
+            classical_bits: Some((true, false)),
+            bob_correction: Some("Z (phase flip)"),
+        },
+        TeleportationStep {
+            step_name: "4d. Alice measures |11>",
+            state_description: "Bob has alpha|1> - beta|0>".into(),
+            classical_bits: Some((true, true)),
+            bob_correction: Some("ZX (both)"),
+        },
+    ]
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_rule_110_single_seed_grows() {
+        let state = rule_110_single_seed(20);
+        let after_5 = (0..5).fold(state.clone(), |s, _| s.step());
+        assert!(
+            after_5.population() > state.population(),
+            "Rule 110 from single seed should grow in 5 steps"
+        );
+    }
+
+    #[test]
+    fn test_hypergraph_rewrite_produces_more_edges() {
+        let initial = HypergraphState {
+            edges: vec![(0, 1), (1, 2)],
+            generation: 0,
+        };
+        let step1 = hypergraph_rewrite(&initial);
+        assert!(
+            step1.edges.len() >= 3,
+            "Rewrite {{0,1},{1,2}} produces >=3 edges"
+        );
+        assert_eq!(step1.generation, 1);
+    }
+
+    #[test]
+    fn test_teleportation_has_4_measurement_outcomes() {
+        let protocol = teleportation_protocol();
+        let measurement_steps: Vec<_> = protocol
+            .iter()
+            .filter(|s| s.classical_bits.is_some())
+            .collect();
+        assert_eq!(
+            measurement_steps.len(),
+            4,
+            "4 possible measurement outcomes"
+        );
+    }
+
+    #[test]
+    fn test_teleportation_corrections_cover_all_paulis() {
+        let protocol = teleportation_protocol();
+        let corrections: Vec<_> = protocol.iter().filter_map(|s| s.bob_correction).collect();
+        assert!(corrections.contains(&"I (no correction)"));
+        assert!(corrections.contains(&"X (bit flip)"));
+        assert!(corrections.contains(&"Z (phase flip)"));
+        assert!(corrections.contains(&"ZX (both)"));
+    }
+}

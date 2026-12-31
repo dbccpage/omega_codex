@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_a9952ebf.prompt",
+  "composted_at": "2026-03-23T05:57:42.898787+00:00",
+  "run_id": "a9952ebf-684c-4537-bf69-98551ae7be25",
+  "fingerprint": "062f37dacb2a0b84",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "The \"BEST CODE\" provided is severely incomplete. It correctly identifies the problem and sets up the initial analysis by listing the input-output pairs and defining notation. However, it stops abruptl",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Generate",
+    "entropy": 0.5551029694314925,
+    "coherence": 0.8551236749116607,
+    "decidability": 0.4448970305685075,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.79001078,
+    "entropy_bits": 0.90145905,
+    "l1_coherence": 1.78943985
+  }
+}

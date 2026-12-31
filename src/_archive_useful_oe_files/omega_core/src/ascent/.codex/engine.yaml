@@ -1,0 +1,98 @@
+# ═══════════════════════════════════════════════════════════════════
+# engine.yaml — Execution Layer
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: ascent.yaml
+# Drill-down: runtime.yaml, pipeline.yaml
+# Use: When you need to understand how reasoning actually runs.
+
+purpose: >
+  The engine layer EVALUATES the algebra and constructions. It doesn't
+  define mathematics — it runs it. Contains the runtime services and
+  the execution pipeline.
+
+# ═══ DATA FLOW ═══
+#
+# input → domain → route → [colimit ← algebra] → reason → verify → output
+#         ↓                                         ↑
+#     signature                                   trace
+#
+# The engine calls INTO construct/ and algebra/ but they never call back.
+
+# ═══ RUNTIME OVERVIEW ═══
+runtime:
+  dir: "engine/runtime/"
+  file_count: 12
+  purpose: "System services implementing the categorical operating system"
+  service_flow:
+    - {step: 1, service: input_manager,    role: "Receives and normalizes external input"}
+    - {step: 2, service: domain_registry,  role: "Identifies domain fingerprint"}
+    - {step: 3, service: orchestrator,     role: "Controls pipeline sequencing"}
+    - {step: 4, service: router,           role: "Routes to correct Lambda kernel(s)"}
+    - {step: 5, service: reasoning_trace,  role: "Records steps for verification"}
+    - {step: 6, service: verifier,         role: "Validates output against invariants"}
+    - {step: 7, service: output_engine,    role: "Formats and emits response"}
+  type_files:
+    - {file: meta_routing,              role: "Routing type definitions"}
+    - {file: routing_meta,              role: "Meta-routing type definitions"}
+    - {file: verification_consistency,  role: "Verification type definitions"}
+    - {file: registry_wiring,           role: "Registry wiring configuration"}
+  details: runtime.yaml
+
+# ═══ PIPELINE OVERVIEW ═══
+pipeline:
+  dir: "engine/pipeline/"
+  file_count: 2
+  purpose: "7-stage reasoning pipeline enum"
+  stages:
+    - Ingest
+    - Classify
+    - Route
+    - Construct
+    - Reason
+    - Verify
+    - Emit
+  details: pipeline.yaml
+
+# ═══ RUST ENGINE MODULES (from kernels.yaml) ═══
+rust_engines:
+  - {id: K1,  name: "Invariant Extraction (Noether Engine)", file: "omega_engine_k1_invariant.rs",  morphism: COMPUTE}
+  - {id: M5,  name: "Universal Coherence (Gluing Engine)",   file: "omega_engine_m5_coherence.rs",  morphism: VERIFY}
+  - {id: COB, name: "Coboundary Engine (ℓ¹ + Cohomology)",   file: "omega_engine_coboundary.rs",    morphism: VERIFY}
+
+# ═══ FSP PIPELINE (Fermion Sign Problem) ═══
+fsp_pipeline:
+  - {id: RING1,    name: "Symmetry Analysis",      file: "omega_engine_symmetry_analysis.rs"}
+  - {id: RING2,    name: "Gauge Optimizer",         file: "omega_engine_gauge_optimizer.rs"}
+  - {id: RING3,    name: "Frustration Transport",   file: "omega_engine_frustration_transport.rs"}
+  - {id: MERON,    name: "Meron-Cluster Solver",    file: "omega_engine_meron_cluster.rs"}
+  - {id: EXACT,    name: "Exact Diagonalization",   file: "omega_engine_exact_diag.rs"}
+  - {id: LEFSCHETZ, name: "Lefschetz Thimble",      file: "omega_engine_lefschetz_thimble.rs"}
+  - {id: BRIDGE,   name: "Omniversal Bridge",       file: "omniversal_bridge.rs"}
+
+# ═══ PYTHON PORTING STATUS ═══
+python_deprecation:
+  ported:
+    - {py: "k1_invariant.py",      rust: "omega_engine_k1_invariant.rs"}
+    - {py: "m5_coherence.py",      rust: "omega_engine_m5_coherence.rs"}
+    - {py: "coboundary.py",        rust: "omega_engine_coboundary.rs"}
+    - {py: "meta6_supervisor.py",  rust: "theory/metas/meta_06/meta_06.rs"}
+    - {py: "meta7_pedagogy.py",    rust: "theory/metas/meta_07/meta_07.rs"}
+    - {py: "meta8_cognitive.py",   rust: "theory/metas/meta_08/meta_08.rs"}
+    - {py: "meta9_rules.py",       rust: "theory/metas/meta_09/meta_09.rs"}
+    - {py: "meta10_axioms.py",     rust: "theory/metas/meta_10/meta_10.rs"}
+  needs_port:
+    - governance_checker.py
+    - rules_context.py
+    - canonical_lambdas.py
+    - crystal_engine_lifecycle.py
+    - k15_fusion.py
+    - k7_representation.py
+    - kernels.py
+    - cohomology.py
+    - diagnostics.py
+    - nerve.py
+    - parser.py
+    - pipeline.py
+    - stable_norm.py
+    - types.py

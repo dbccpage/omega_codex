@@ -1,0 +1,34 @@
+{
+  "run_id": "79a068dc-286c-4af5-beea-40e6f5152761",
+  "timestamp": "2026-03-08T12:52:52.785918+00:00",
+  "fingerprint": "328db86b3849e24c",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "#![forbid(unsafe_code)]\n#![allow(clippy::all)]\n\n/// Calculates the total energy ",
+      "failure_modes": [
+        "incorrect_verification",
+        "domain_error"
+      ],
+      "begemot_origin": "#![forbid(unsafe_code)]\n#![allow(clippy"
+    },
+    "2": {
+      "label": "#![forbid(unsafe_code)]\n#![deny(warnings)]\n\n/// Calculates the total energy tran",
+      "failure_modes": [
+        "incorrect_verification",
+        "domain_error"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "3": {
+      "label": "#![forbid(unsafe_code)]\n#![deny(\n    clippy::all,\n    clippy::pedantic,\n    futu",
+      "failure_modes": [
+        "incorrect_verification",
+        "domain_error"
+      ],
+      "begemot_origin": "#![forbid(unsafe_code)]\n#![deny(\n    clippy"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 6
+}

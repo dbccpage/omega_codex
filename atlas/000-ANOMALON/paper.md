@@ -103,7 +103,7 @@ refuted. In a system with three states, a capability set hits every obstruction 
 reaches the target only through the forbidden state, and no other set does better ([ANM-066](paper_claim_ledger.md#anm-066)).
 The implication holds when each obstruction is stated for the protected goal, which also survives additions.
 What stays open is a condition on obstructions and forbidden sets under which one set can hit the first and
-avoid the second ([target 031](docs/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
+avoid the second ([target 031](docs/prompts/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
 
 ## 8. Carrying a correction
 
@@ -179,7 +179,7 @@ Six files with Mathlib repeat results of core files. For each pair the main theo
 
 ## Open work
 
-- [Fifteen further problems](docs/campaign_029_043.md) that the audit found unanswered, written as independent prompts.
+- [Fifteen further problems](docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts.
 - Recover or retire the six fragments, each marked at its top as not compiled, listed in [lean4](lean4/README.md#not-built).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
 - Discovery of rules from samples (C15-099 and C15-105 in [Phase 2](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE2.md)).
@@ -334,7 +334,7 @@ The [verification receipts](docs/verification_receipts.md) preserve the v0.1.0 t
 
 ### 13. Coverage and Remaining Work
 
-The [coverage ledger](docs/coverage_ledger.md#5-coverage-and-open-gaps) records the proof, code, and evidence supporting each gap.
+The [coverage ledger](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/coverage_ledger.md#5-coverage-and-open-gaps) records the proof, code, and evidence supporting each gap.
 
 - **GAP-01.** The offline Rust parity crate remains deferred.
 - **GAP-02.** Monotone operators on arbitrary powersets have least and greatest fixed points. The Kleene theorem requires preservation of ascending countable unions. The omega-iteration countermodel exhibits why that term is needed.
@@ -350,10 +350,10 @@ The [coverage ledger](docs/coverage_ledger.md#5-coverage-and-open-gaps) records 
 | Folder | Holds |
 |---|---|
 | [code](code/README.md), [docs](docs/README.md) | Code with its tests; supporting documents, essays and merged dumps (not audited) |
-| [lean4](lean4/README.md) | All Lean, including the first formalization; see its [coverage ledger](docs/coverage_ledger.md) and [receipts](docs/verification_receipts.md) |
+| [lean4](lean4/README.md) | All Lean, including the first formalization; see its [coverage ledger](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/coverage_ledger.md) and [receipts](docs/verification_receipts.md) |
 | [recovery records](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/RECOVERY_REPORT.md), in Git history | Claims recovered from the discussions; their Lean is in [lean4](lean4/README.md) |
 | [two reports on carrying a correction](https://github.com/dbccpage/omega_codex/tree/7a6762198d/atlas/000-ANOMALON/foundations/to_review), in Git history | Sources of section 8, with their run records |
-| [docs/change_register.md](docs/change_register.md) | Earlier edits to the foundation question |
+| [docs/change_register.md](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/change_register.md) | Earlier edits to the foundation question |
 
 Related: the wider [project status paper](../ANA-003-WOLAND/paper_foundation.md)
 and [ANA-000-ALEPH](../ANA-000-ALEPH/paper.md).

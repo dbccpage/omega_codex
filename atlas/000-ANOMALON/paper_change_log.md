@@ -34,7 +34,7 @@ obstruction theorems from the core. `optAdvStrategy_forces_value` completes ANM-
 package in [lean4/mathlib](lean4/mathlib). Six fragments cannot be recovered.
 
 **Added.** ANM-121 to ANM-125. A table in section 7 of what each step from a failure to a repair rests on.
-[Fifteen prompts](docs/campaign_029_043.md), targets 029 to 043.
+[Fifteen prompts](docs/prompts/campaign_029_043.md), targets 029 to 043.
 
 **Corrected in review.** Section 7 called an implication open that this project refutes: hitting every
 obstruction of an unprotected goal does not give a protected repair. The new theorem
@@ -80,7 +80,7 @@ records remain [in Git history](https://github.com/dbccpage/omega_codex/tree/7a6
 
 ## 1.5 (2026-12-30)
 
-**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](docs/change_register.md).
+**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/change_register.md).
 
 **Links.** The recovery records and essay folder were moved or removed outside
 this log. Links now point at `docs/` or at Git history.

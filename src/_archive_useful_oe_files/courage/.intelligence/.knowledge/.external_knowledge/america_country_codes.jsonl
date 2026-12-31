@@ -1,0 +1,64 @@
+{"factbook_code": "al", "country_name": "Albania", "region": "Europe", "schema_name": "albania", "database_name": "albania"}
+{"factbook_code": "an", "country_name": "Andorra", "region": "Europe", "schema_name": "andorra", "database_name": "andorra"}
+{"factbook_code": "au", "country_name": "Austria", "region": "Europe", "schema_name": "austria", "database_name": "austria"}
+{"factbook_code": "ax", "country_name": "Akrotiri", "region": "Europe", "schema_name": "akrotiri_dhekelia", "database_name": "akrotiri_dhekelia"}
+{"factbook_code": "dx", "country_name": "Dhekelia", "region": "Europe", "schema_name": "akrotiri_dhekelia", "database_name": "akrotiri_dhekelia"}
+{"factbook_code": "be", "country_name": "Belgium", "region": "Europe", "schema_name": "belgium", "database_name": "belgium"}
+{"factbook_code": "bk", "country_name": "Bosnia and Herzegovina", "region": "Europe", "schema_name": "bosnia_herzegovina", "database_name": "bosnia_herzegovina"}
+{"factbook_code": "bo", "country_name": "Belarus", "region": "Europe", "schema_name": "belarus", "database_name": "belarus"}
+{"factbook_code": "bu", "country_name": "Bulgaria", "region": "Europe", "schema_name": "bulgaria", "database_name": "bulgaria"}
+{"factbook_code": "cy", "country_name": "Cyprus", "region": "Europe", "schema_name": "cyprus", "database_name": "cyprus"}
+{"factbook_code": "da", "country_name": "Denmark", "region": "Europe", "schema_name": "denmark", "database_name": "denmark"}
+{"factbook_code": "ee", "country_name": "European Union", "region": "Europe", "schema_name": "european_union", "database_name": "european_union"}
+{"factbook_code": "ei", "country_name": "Ireland", "region": "Europe", "schema_name": "ireland", "database_name": "ireland"}
+{"factbook_code": "en", "country_name": "Estonia", "region": "Europe", "schema_name": "estonia", "database_name": "estonia"}
+{"factbook_code": "ez", "country_name": "Czech Republic", "region": "Europe", "schema_name": "czechia", "database_name": "czechia"}
+{"factbook_code": "fi", "country_name": "Finland", "region": "Europe", "schema_name": "finland", "database_name": "finland"}
+{"factbook_code": "fo", "country_name": "Faroe Islands", "region": "Europe", "schema_name": "faroe_islands", "database_name": "faroe_islands"}
+{"factbook_code": "fr", "country_name": "France", "region": "Europe", "schema_name": "france", "database_name": "france"}
+{"factbook_code": "gi", "country_name": "Gibraltar", "region": "Europe", "schema_name": "gibraltar", "database_name": "gibraltar"}
+{"factbook_code": "gk", "country_name": "Guernsey", "region": "Europe", "schema_name": "guernsey", "database_name": "guernsey"}
+{"factbook_code": "gm", "country_name": "Germany", "region": "Europe", "schema_name": "germany", "database_name": "germany"}
+{"factbook_code": "gr", "country_name": "Greece", "region": "Europe", "schema_name": "greece", "database_name": "greece"}
+{"factbook_code": "hr", "country_name": "Croatia", "region": "Europe", "schema_name": "croatia", "database_name": "croatia"}
+{"factbook_code": "hu", "country_name": "Hungary", "region": "Europe", "schema_name": "hungary", "database_name": "hungary"}
+{"factbook_code": "ic", "country_name": "Iceland", "region": "Europe", "schema_name": "iceland", "database_name": "iceland"}
+{"factbook_code": "im", "country_name": "Isle of Man", "region": "Europe", "schema_name": "isle_of_man", "database_name": "isle_of_man"}
+{"factbook_code": "it", "country_name": "Italy", "region": "Europe", "schema_name": "italy", "database_name": "italy"}
+{"factbook_code": "je", "country_name": "Jersey", "region": "Europe", "schema_name": "jersey", "database_name": "jersey"}
+{"factbook_code": "jn", "country_name": "Jan Mayen", "region": "Europe", "schema_name": "jan_mayen", "database_name": "jan_mayen"}
+{"factbook_code": "kv", "country_name": "Kosovo", "region": "Europe", "schema_name": "kosovo", "database_name": "kosovo"}
+{"factbook_code": "lg", "country_name": "Latvia", "region": "Europe", "schema_name": "latvia", "database_name": "latvia"}
+{"factbook_code": "lh", "country_name": "Lithuania", "region": "Europe", "schema_name": "lithuania", "database_name": "lithuania"}
+{"factbook_code": "lo", "country_name": "Slovakia", "region": "Europe", "schema_name": "slovakia", "database_name": "slovakia"}
+{"factbook_code": "ls", "country_name": "Liechtenstein", "region": "Europe", "schema_name": "liechtenstein", "database_name": "liechtenstein"}
+{"factbook_code": "lu", "country_name": "Luxembourg", "region": "Europe", "schema_name": "luxembourg", "database_name": "luxembourg"}
+{"factbook_code": "md", "country_name": "Moldova", "region": "Europe", "schema_name": "moldova", "database_name": "moldova"}
+{"factbook_code": "mj", "country_name": "Montenegro", "region": "Europe", "schema_name": "montenegro", "database_name": "montenegro"}
+{"factbook_code": "mk", "country_name": "North Macedonia", "region": "Europe", "schema_name": "north_macedonia", "database_name": "north_macedonia"}
+{"factbook_code": "mn", "country_name": "Monaco", "region": "Europe", "schema_name": "monaco", "database_name": "monaco"}
+{"factbook_code": "mt", "country_name": "Malta", "region": "Europe", "schema_name": "malta", "database_name": "malta"}
+{"factbook_code": "nl", "country_name": "Netherlands", "region": "Europe", "schema_name": "netherlands", "database_name": "netherlands"}
+{"factbook_code": "no", "country_name": "Norway", "region": "Europe", "schema_name": "norway", "database_name": "norway"}
+{"factbook_code": "pl", "country_name": "Poland", "region": "Europe", "schema_name": "poland", "database_name": "poland"}
+{"factbook_code": "po", "country_name": "Portugal", "region": "Europe", "schema_name": "portugal", "database_name": "portugal"}
+{"factbook_code": "ri", "country_name": "Serbia", "region": "Europe", "schema_name": "serbia", "database_name": "serbia"}
+{"factbook_code": "ro", "country_name": "Romania", "region": "Europe", "schema_name": "romania", "database_name": "romania"}
+{"factbook_code": "rs", "country_name": "Russia", "region": "Europe", "schema_name": "russia", "database_name": "russia"}
+{"factbook_code": "si", "country_name": "Slovenia", "region": "Europe", "schema_name": "slovenia", "database_name": "slovenia"}
+{"factbook_code": "sm", "country_name": "San Marino", "region": "Europe", "schema_name": "san_marino", "database_name": "san_marino"}
+{"factbook_code": "sp", "country_name": "Spain", "region": "Europe", "schema_name": "spain", "database_name": "spain"}
+{"factbook_code": "sv", "country_name": "Svalbard", "region": "Europe", "schema_name": "svalbard", "database_name": "svalbard"}
+{"factbook_code": "sw", "country_name": "Sweden", "region": "Europe", "schema_name": "sweden", "database_name": "sweden"}
+{"factbook_code": "sz", "country_name": "Switzerland", "region": "Europe", "schema_name": "switzerland", "database_name": "switzerland"}
+{"factbook_code": "uk", "country_name": "United Kingdom", "region": "Europe", "schema_name": "united_kingdom", "database_name": "united_kingdom"}
+{"factbook_code": "up", "country_name": "Ukraine", "region": "Europe", "schema_name": "ukraine", "database_name": "ukraine"}
+{"factbook_code": "vt", "country_name": "Vatican City", "region": "Europe", "schema_name": "vatican_city", "database_name": "vatican_city"}
+{"factbook_code": "ca", "country_name": "Canada", "region": "North America", "schema_name": "canada", "database_name": "canada"}
+{"factbook_code": "ch", "country_name": "China", "region": "Asia", "schema_name": "china", "database_name": "china"}
+{"factbook_code": "in", "country_name": "India", "region": "Asia", "schema_name": "india", "database_name": "india"}
+{"factbook_code": "ja", "country_name": "Japan", "region": "Asia", "schema_name": "japan", "database_name": "japan"}
+{"factbook_code": "kz", "country_name": "Kazakhstan", "region": "Asia", "schema_name": "kazakhstan", "database_name": "kazakhstan"}
+{"factbook_code": "mx", "country_name": "Mexico", "region": "North America", "schema_name": "mexico", "database_name": "mexico"}
+{"factbook_code": "ni", "country_name": "Nigeria", "region": "Africa", "schema_name": "nigeria", "database_name": "nigeria"}
+{"factbook_code": "us", "country_name": "United States", "region": "North America", "schema_name": "america", "database_name": "america"}

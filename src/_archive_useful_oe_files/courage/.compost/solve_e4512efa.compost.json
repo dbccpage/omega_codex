@@ -1,0 +1,16 @@
+{
+  "original_file": "solve_e4512efa.prompt",
+  "composted_at": "2026-03-26T21:40:18.040579+00:00",
+  "run_id": "e4512efa-759f-470b-91bc-a540338870ba",
+  "fingerprint": "924a744c00a025fc",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated",
+    "failure_modes": []
+  },
+  "perception": {},
+  "sbe": {}
+}

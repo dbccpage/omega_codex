@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_c95dc53d.prompt",
+  "composted_at": "2026-03-07T01:08:37.324387+00:00",
+  "run_id": "c95dc53d-5931-4da1-8321-e13b686787d0",
+  "fingerprint": "6020e64d8b8972df",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**SYSTEM**\n**VERDICT**\n{\"verdict\": \"COMPOSTED\", \"epistemic_value\": 0.0, \"quality\": 0.0, \"reason\": \"The proof lacks a clear explanation of how the characteristic polynomial is related to the eigenvalue",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.6891825247929192,
+    "coherence": 0.8808664259927798,
+    "decidability": 0.3108174752070808,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

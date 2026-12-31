@@ -1,0 +1,6 @@
+{"resource_type_id": 1, "resource_type_code": "forum", "resource_type_name": "Forum"}
+{"resource_type_id": 2, "resource_type_code": "tool", "resource_type_name": "Tool"}
+{"resource_type_id": 3, "resource_type_code": "service", "resource_type_name": "Service"}
+{"resource_type_id": 4, "resource_type_code": "marketplace", "resource_type_name": "Marketplace"}
+{"resource_type_id": 5, "resource_type_code": "tutorial", "resource_type_name": "Tutorial"}
+{"resource_type_id": 6, "resource_type_code": "leak_site", "resource_type_name": "Leak Site"}

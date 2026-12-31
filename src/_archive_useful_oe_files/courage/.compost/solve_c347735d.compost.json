@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_c347735d.prompt",
+  "composted_at": "2026-03-07T05:09:17.328667+00:00",
+  "run_id": "c347735d-277c-478a-8aa4-6e2f643cfd82",
+  "fingerprint": "f57f29ba4f4d1b90",
+  "failure_categories": [
+    "Invalid Involution",
+    "Unstable Canonical Choice",
+    "Misapplication of Local Rule for Global Pairing"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.3,
+    "quality": 0.2,
+    "reason": "The proof is rejected because its central cancellation mechanism is invalid. The proposed mapping `\u03c6(C) = flip(C, find_canonical_meron(C))` is not an involution, meaning `\u03c6(\u03c6(C)) \u2260 C` in the general case. This is because the deterministic rule for selecting the 'canonical meron' (based on the lowest index `i` where `p[i] \u2260 i`) is not stable under the flip operation itself. The canonical meron of a configuration `C` is not, in general, the same as the canonical meron of its supposed partner `\u03c6(C)`. This breaks the required symmetry for a bijective pairing. The failure to establish a valid involution means the set of meron-containing configurations is not partitioned into cancelling pairs, and the entire argument for the reduction of the partition function collapses.",
+    "failure_modes": [
+      "Invalid Involution",
+      "Unstable Canonical Choice",
+      "Misapplication of Local Rule for Global Pairing"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7069606842356791,
+    "coherence": 0.8899129544290835,
+    "decidability": 0.29303931576432085,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

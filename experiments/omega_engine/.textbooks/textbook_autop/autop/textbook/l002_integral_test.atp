@@ -1,0 +1,45 @@
+// L002: Integral Test
+// Domain: Series Analysis — convergence matching with improper integrals
+// Dependency: L001 (Power Series) - establishes sequence/series mechanics
+//
+// Mapping:
+//   manifold FunctionL1        -> Lebesque integrable non-negative decreasing functions
+//   morphism integral_test     -> maps a sequence sum to an improper integral
+//   category ConvergenceTests  -> unifying category of sequence bounds
+//   functor SeriesToIntegral   -> embeds discrete summation into continuous integration
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Function Space: Decreasing, Non-Negative
+// ////////////////////////////////////////////////////////////////////////////
+// The domain for the integral test requires continuous, eventually decreasing
+// and non-negative functions on [N, infinity).
+manifold FunctionL1 : Dim(1) where
+  section decreasing_tail : FunctionL1
+  section non_negative_ray : FunctionL1
+  proof monotonicity : forall x y, x > y implies f(x) <= f(y)
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Integral Test Mechanism
+// ////////////////////////////////////////////////////////////////////////////
+// Relates the convergence of sum(a_n) to the convergence of integral(f(x) dx).
+morphism integral_test : FunctionL1 -> Real where
+  integral_test(f) = limit_integral
+  proof maclaurin_cauchy : forall f, converges(sum(f(n))) iff converges(integral(f(x)))
+  proof error_bound : forall N, remainder(N) <= integral_from_N(f(x))
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Convergence Test Category
+// ////////////////////////////////////////////////////////////////////////////
+// Formal classification space for all convergence criteria.
+category ConvergenceTests where
+  object DiscreteSum
+  object ContinuousIntegral
+  proof comparison_validity : forall A B, A <= B and B_converges implies A_converges
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Series to Integral Translation Functor
+// ////////////////////////////////////////////////////////////////////////////
+// Maps the category of discrete sums to their continuous integral bounds.
+functor SeriesToIntegral : ConvergenceTests -> ConvergenceTests where
+  object DiscreteSum -> ContinuousIntegral
+  morphism integral_test -> integral_test

@@ -1,0 +1,96 @@
+# --- yaml
+# title: omega_core_cargo
+# file_name: Cargo.toml
+# file_location: ~/anomalon/anomalon_kernel/omega_core/Cargo.toml
+# status: Liquid
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Ω)
+# substrate: TOML
+# ---
+
+# ============================================================================
+# omega_core: Rust-accelerated categorical computation kernel
+#
+# Architectural intent: every engine is a functor between typed categories.
+# Free functor (UP): domain data → Rust IR.  Forgetful (DOWN): PyO3 → Python.
+# This crate is both a cdylib (PyO3 extension) and an rlib (Rust library).
+# ============================================================================
+
+[package]
+name = "omega_core"
+version = "0.1.0"
+edition = "2021"
+description = "Categorical computation kernel — functors, sheaves, and arrows over typed domains"
+authors = ["Anomalon Contributors"]
+license = "MIT"
+repository = "https://github.com/anomalon/anomalon"
+keywords = ["category-theory", "functors", "quantum", "pyo3"]
+
+[dependencies]
+anyhow = "1.0"
+futures = "0.3"
+tokio = { version = "1.0", features = ["rt-multi-thread", "sync", "time", "macros"] }
+tracing = "0.1"
+erased-serde = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+pyo3 = { version = "0.25" }
+rand = "0.10.0"
+regex = "1.10.0"
+num-complex = { version = "0.4.6", features = ["serde"] }
+rayon = "1.10"
+wide = "0.7"
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
+logos = "0.14"
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "sqlite", "macros", "runtime-tokio-native-tls"], optional = true }
+aho-corasick = "1.1.4"
+reqwest = { version = "0.13.2", features = ["json"] }
+blake3 = { version = "1.8.3", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+bincode = "1.3.3"
+tempfile = "3"
+thiserror = "2"
+nom = "7"
+sha2 = "0.10"
+hex = "0.4"
+omega_macros = { path = "../omega_macros" }
+petgraph = "0.8.3"
+itertools = "0.14"
+
+[features]
+default = []
+extension-module = ["pyo3/extension-module"]
+sql = ["sqlx"]
+lambdas = []
+sqlx = ["dep:sqlx"]
+
+[dev-dependencies]
+proptest = "1.10.0"
+pyo3 = { version = "0.25", features = ["auto-initialize"] }
+
+[package.metadata.tarpaulin]
+out = ["Html"]
+output-dir = "coverage"
+all-features = false
+skip-clean = true
+
+[lib]
+name = "anomalon_core"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "sign_breaker"
+path = "src/bin/sign_breaker.rs"
+
+[[bin]]
+name = "autop_test"
+path = "src/bin/autop_test.rs"
+
+[[bin]]
+name = "compute_cognitive_z"
+path = "src/bin/compute_cognitive_z.rs"
+
+[[bin]]
+name = "synthesize_kaggle_data"
+path = "src/bin/synthesize_kaggle_data.rs"

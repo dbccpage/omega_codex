@@ -1,0 +1,16 @@
+{
+  "original_file": "solve_45b57deb.prompt",
+  "composted_at": "2026-03-26T21:40:18.452247+00:00",
+  "run_id": "45b57deb-f674-4643-afea-5a779a3c0568",
+  "fingerprint": "2b0457aa9723a9e7",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated",
+    "failure_modes": []
+  },
+  "perception": {},
+  "sbe": {}
+}
