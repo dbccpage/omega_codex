@@ -47,7 +47,8 @@ Protected reachability has certificates and a cut law for added capabilities
 a least fixed point with a matching trap ([ANM-014](paper_claim_ledger.md#anm-014), [ANM-070](paper_claim_ledger.md#anm-070), [ANM-072](paper_claim_ledger.md#anm-072)). The terms must
 require every action to have an outcome ([ANM-071](paper_claim_ledger.md#anm-071)). A player who cannot see the
 state needs a plan over possible states ([ANM-015](paper_claim_ledger.md#anm-015), [ANM-044](paper_claim_ledger.md#anm-044)). Asking adaptively can
-save exponentially many tests ([ANM-076](paper_claim_ledger.md#anm-076), [ANM-032](paper_claim_ledger.md#anm-032)).
+save exponentially many tests on one family ([ANM-076](paper_claim_ledger.md#anm-076)). Exact OR still needs
+every bit on the all-zero input ([ANM-032](paper_claim_ledger.md#anm-032)).
 
 ## 4. New operations
 
@@ -83,15 +84,15 @@ Monotone learning over finitely many facts stops ([ANM-023](paper_claim_ledger.m
 one case does not license the next ([ANM-025](paper_claim_ledger.md#anm-025)), and withdrawing a premise must
 remove circular support ([ANM-026](paper_claim_ledger.md#anm-026)). Detectors, gates and votes need stated
 joint behaviour ([ANM-030](paper_claim_ledger.md#anm-030), [ANM-045](paper_claim_ledger.md#anm-045), [ANM-102](paper_claim_ledger.md#anm-102), [ANM-103](paper_claim_ledger.md#anm-103), [ANM-104](paper_claim_ledger.md#anm-104)). Averages and finite samples
-do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)). No rule that only counts votes is right in every case; a sound
-certificate settles it ([ANM-103](paper_claim_ledger.md#anm-103)).
+do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)). Votes alone cannot recover an independent truth bit. A sound
+refutation remains valid despite contrary votes ([ANM-103](paper_claim_ledger.md#anm-103)).
 
 **What "remove the obstruction, otherwise acquire structure" rests on.** Each step has its own
 result, and none stands in for the next.
 
 | Step | What is proved | What it does not give |
 |---|---|---|
-| Detect a failure | Two cases with one report and no common answer ([ANM-049](paper_claim_ledger.md#anm-049)) | Which capability is missing |
+| Detect a failure | A realized report whose cases have no common answer ([ANM-049](paper_claim_ledger.md#anm-049)) | Which capability is missing |
 | Certify it | A minimal obstruction, a trap or a balance certificate ([ANM-005](paper_claim_ledger.md#anm-005), [ANM-014](paper_claim_ledger.md#anm-014), [ANM-057](paper_claim_ledger.md#anm-057)) | A certificate in a language fixed in advance |
 | Remove it | Hitting every minimal obstruction is enough for a goal that survives additions ([ANM-005](paper_claim_ledger.md#anm-005)) | Protected states kept, or an order in which steps run ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-067](paper_claim_ledger.md#anm-067)) |
 | Acquire | A target becomes reachable exactly when every excluding invariant is broken ([ANM-016](paper_claim_ledger.md#anm-016)) | A least addition ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)) |
