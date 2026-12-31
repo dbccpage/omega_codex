@@ -110,7 +110,7 @@ theorem order_le_iff (E : Shape I V) (s : Finset I) (k : ℕ) :
   · exact Nat.find_min' (show ∃ k, Decides E s k from ⟨_,card_decides E s⟩)
 
 theorem order_le_card (E : Shape I V) (s : Finset I) : order E s ≤ s.card :=
-  (order_le_iff ..).2 (card_decides ..)
+  (order_le_iff ..).2 (card_decides E s)
 
 theorem empty_order (E : Shape I V) : order E ∅ = 0 :=
   Nat.eq_zero_of_le_zero (order_le_card E ∅)

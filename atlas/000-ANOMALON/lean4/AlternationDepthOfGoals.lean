@@ -23,7 +23,7 @@ def Ends (F : P → Prop) : ℕ → P → Prop
 theorem ends_color {F : P → Prop} {n : ℕ} {x : P}
     (h : Ends F n x) : Color F n x := by
   cases n with
-  | zero => exact ⟨fun_ => trivial, fun _ => h⟩
+  | zero => exact ⟨fun _ => trivial, fun _ => h⟩
   | succ n => exact h.1
 
 def Layer (F : P → Prop) (n : ℕ) (x : P) :=
@@ -46,7 +46,7 @@ theorem nested_le {A : ℕ → P → Prop} (h : Nested A)
     {i j : ℕ} (e : i ≤ j) {x : P} (hx : A j x) : A i x := by
   induction e with
   | refl => exact hx
-  | step e ih => exact ih (h_ _ hx)
+  | step e ih => exact ih (h _ _ hx)
 
 theorem layer_boundary {F : P → Prop} {n : ℕ} {x : P}
     (h : Layer F n x) (hn : ¬ Layer F (n+1) x) : Color F n x := by
@@ -92,7 +92,7 @@ theorem canonical_least {F : P → Prop} {A : ℕ → P → Prop}
     exact nested_le nest (Nat.zero_le j) h
   | succ n ih =>
     obtain ⟨hc,z,hz,hez⟩ := he
-    have h := up n hz.le (ih hez)
+    have h := up n hz.le (ih z (hz.le.trans hy) hez)
     by_contra hn
     have a := (rep y).trans (difference_boundary nest h hn)
     change F y ↔ ¬ Positive n at hc
@@ -183,7 +183,7 @@ abbrev Goal (U : Type*) := Finset U → Prop
 theorem finite_short (F : Goal U) : Short F (Fintype.card U + 1) := by
   intro x hx
   have h := ends_rank (fun s : Finset U => s.card)
-    (fun __ h => Finset.card_lt_card h) hx
+    (fun _ _ h => Finset.card_lt_card h) hx
   have := Finset.card_le_univ x
   omega
 
@@ -218,7 +218,7 @@ theorem length_mem {F : Goal U} [DecidablePred F] {n : ℕ} :
     exact (Finset.mem_filter.mp hj).2
   · rintro ⟨x,h⟩
     have b := ends_rank (fun s : Finset U => s.card)
-      (fun __ e => Finset.card_lt_card e) h
+      (fun _ _ e => Finset.card_lt_card e) h
     have := Finset.card_le_univ x
     exact Finset.mem_image.mpr ⟨n,Finset.mem_filter.mpr
       ⟨Finset.mem_range.mpr (by omega),x,h⟩,rfl⟩
@@ -245,12 +245,12 @@ theorem neg_gap (F : Goal U) [DecidablePred F] :
     depthCode (fun x => ¬ F x) ≤ depthCode F + 1 ∧
     depthCode F ≤ depthCode (fun x => ¬ F x) + 1 := by
   constructor
-  · apply (depthCode_le_iff_ _).mpr
-    exact neg_short ((depthCode_le_iff __).mp le_rfl)
-  · apply (depthCode_le_iff_ _).mpr
+  · apply (depthCode_le_iff _ _).mpr
+    exact neg_short ((depthCode_le_iff _ _).mp le_rfl)
+  · apply (depthCode_le_iff _ _).mpr
     intro x h
-    exact (depthCode_le_iff_ _).mp (le_refl (depthCode (fun x => ¬ F x))) x
-      (drop_first_ h)
+    exact (depthCode_le_iff _ _).mp (le_refl (depthCode (fun x => ¬ F x))) x
+      (drop_first _ h)
 
 def Minimal (A : Goal U) (s : Finset U) :=
   A s ∧ ∀ t, t ⊂ s → ¬ A t
@@ -332,9 +332,9 @@ def duplicate (n : ℕ) (_ : Unit) := n < 2
 
 theorem duplicate_example :
     Nested duplicate ∧ (∀ i, Up (duplicate i)) ∧ Cut duplicate 2 ∧
-    (∀ x, ¬ Difference duplicate x) ∧ duplicate ≠ (fun_ _=> False) := by
-  refine ⟨fun n_ h => by unfold duplicate at *; omega,
-    fun __ __ h => h,fun _ => by decide,?_,?_⟩
+    (∀ x, ¬ Difference duplicate x) ∧ duplicate ≠ (fun _ _ => False) := by
+  refine ⟨fun n _ h => by unfold duplicate at *; omega,
+    fun _ _ _ _ h => h,fun _ h => (by decide : ¬ (2 : ℕ) < 2) h,?_,?_⟩
   · rintro x ⟨n,h,hn,hp⟩
     change n < 2 at h
     change ¬ n+1 < 2 at hn
@@ -342,16 +342,16 @@ theorem duplicate_example :
     subst n
     exact hp trivial
   · intro e
-    have h : duplicate 0 () := by decide
+    have h : duplicate 0 () := show 0 < 2 by decide
     rw [e] at h
     exact h
 
-# print axioms normal_form_iff
-# print axioms canonical_least
-# print axioms depthCode_le_iff
-# print axioms neg_gap
-# print axioms alternating_hits
-# print axioms double_blocker
-# print axioms cheapest_exists
+#print axioms normal_form_iff
+#print axioms canonical_least
+#print axioms depthCode_le_iff
+#print axioms neg_gap
+#print axioms alternating_hits
+#print axioms double_blocker
+#print axioms cheapest_exists
 
 end AlternationDepth

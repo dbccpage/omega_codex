@@ -5,7 +5,7 @@ All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0, ex
 - `lake build` here builds [AnomalonV000.lean](AnomalonV000.lean), [OnlineMemory.lean](OnlineMemory.lean),
   [AuditRepairs.lean](AuditRepairs.lean), [LevelClaims.lean](LevelClaims.lean) and [Recovery.lean](Recovery.lean)
   with the modules they import. No Mathlib.
-- `lake exe cache get && lake build` in [mathlib](mathlib) builds the files that need Mathlib v4.35.0: 22 developments,
+- `lake exe cache get && lake build` in [mathlib](mathlib) builds the files that need Mathlib v4.35.0: 28 developments,
   [LevelClaimsMathlib.lean](LevelClaimsMathlib.lean), the six `Core*Bridge.lean` files below with the core modules they
   use, and four files of [Aleph](../../../fm/lean/Aleph/SciencesTFQMPaper) that ANM-158 rests on.
 
@@ -39,11 +39,8 @@ MinimumPhantomFreeLibraries.lean, OptimalAdaptiveAcquisition.lean,
 OptimalEnergyInterfaceAcquisition.lean, QuantitativeGlobalization.lean and
 RelationalTransferCalculus.lean.
 
-Seven files were added on 2026-12-31 and belong to no build target: AlternationDepthOfGoals.lean, AnytimeFalseDiscoveryControl.lean,
-ConsistencyOrderOfAHypergraph.lean, InvariantLanguageCompleteness.lean, LearningLawsFromRefutations.lean, MissingEquation.lean and
-TwoSidedRepairCertificates.lean. None of them compiles as it stands.
-LearningLawsFromRefutations.lean holds only `#print axioms` lines and one `end`. No claim here cites them.
-[PR 1932](https://github.com/dbccpage/omega_codex/pull/1932) repairs and records six of them.
+LearningLawsFromRefutations.lean (target 039) holds only its `#print axioms` lines. It waits for the
+full file and nothing in the paper rests on it.
 
 Three files are scripts, run with `lake env lean` after a build: AxiomAudit.lean prints axioms,
 CheckClaims.lean and CheckDuplicates.lean check the recovered claims.

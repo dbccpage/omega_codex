@@ -1,4 +1,3 @@
-```lean
 import Mathlib
 
 namespace FixedLanguage
@@ -18,7 +17,7 @@ theorem Language.bot_mem (L : Language X) : ∅ ∈ L.sets := by
 
 theorem Language.join_mem (L : Language X) {s t : Set X}
     (hs : s ∈ L.sets) (ht : t ∈ L.sets) : s ∪ t ∈ L.sets := by
-  simpa using L.neg_mem (L.meet_mem (L.neg_mem hs) (L.neg_mem ht))
+  simpa [Set.compl_inter] using L.neg_mem (L.meet_mem (L.neg_mem hs) (L.neg_mem ht))
 
 abbrev Reach (R : X → X → Prop) := Relation.ReflTransGen R
 
@@ -211,13 +210,13 @@ private theorem stage_union (R : X → X → Prop) (s : Set X) :
       obtain ⟨n,hn⟩ := ih
       exact ⟨n+1,Or.inr ⟨_,hn,e⟩⟩
   · intro h
-    obtain ⟨n,hn⟩ := Set.mem_iUnion.mp h
+    obtain ⟨n,hn⟩ := Set.mem_iUnion.mp h; clear h
     induction n generalizing y with
     | zero => exact ⟨y,hn,.refl⟩
     | succ n ih =>
       rcases hn with hn | ⟨z,hz,e⟩
-      · exact ih hn
-      · obtain ⟨x,hx,w⟩ := ih hz
+      · exact ih _ hn
+      · obtain ⟨x,hx,w⟩ := ih _ hz
         exact ⟨x,hx,w.tail e⟩
 
 /-- Only the reflexively padded one-step image needs to preserve openness. -/
@@ -339,7 +338,7 @@ def finiteCofinite (X : Type*) : Language X where
     · exact Or.inl (h.subset Set.inter_subset_left)
     rcases ht with k | k
     · exact Or.inl (k.subset Set.inter_subset_right)
-    · exact Or.inr (by simpa using h.union k)
+    · exact Or.inr (by rw [Set.compl_inter]; exact h.union k)
 
 def successor {A : Type*} [Add A] [One A] (x y : A) := y = x+1
 
@@ -350,7 +349,7 @@ theorem nat_walk {x y : ℕ} (h : x ≤ y) : Reach successor x y := by
 
 theorem nat_complete : Complete successor (finiteCofinite ℕ) := by
   intro x y no
-  refine ⟨Ici x,Or.inr ?_,?_,le_rfl,fun le => no (nat_walk le)⟩
+  refine ⟨Ici x,Or.inr ?_,?_,Set.mem_Ici.2 le_rfl,fun le => no (nat_walk le)⟩
   · simpa using (Set.finite_Iio x)
   · intro a b ha e
     change x ≤ a at ha
@@ -370,7 +369,7 @@ theorem int_walk_iff (x y : ℤ) : Reach successor x y ↔ x ≤ y := by
     subst y
     induction n with
     | zero => simpa using (Relation.ReflTransGen.refl : Reach successor x x)
-    | succ n ih => exact ih.tail (by simp [successor,add_assoc])
+    | succ n ih => exact (ih (by omega)).tail (by simp [successor,add_assoc])
 
 theorem int_incomplete : ¬ Complete successor (finiteCofinite ℤ) := by
   intro h
@@ -394,8 +393,8 @@ theorem equal_topologies_not_enough :
       generateFrom L.sets = ⊥ :=
     eq_bot_of_singletons_open (t := generateFrom L.sets)
       (fun x => TopologicalSpace.GenerateOpen.basic _ (sing x))
-  exact ⟨(disc _ (fun x => Or.inl (Set.finite_singleton x))).trans
-    (disc _ (fun _ => trivial)).symm,unrestricted _,int_incomplete⟩
+  exact ⟨(disc (finiteCofinite ℤ) (fun x => Or.inl (Set.finite_singleton x))).trans
+    (disc (allSets ℤ) (fun _ => trivial)).symm,unrestricted _,int_incomplete⟩
 
 theorem empty_carrier [IsEmpty X] (R : X → X → Prop) (L : Language X) :
     Complete R L := fun x => isEmptyElim x
@@ -496,4 +495,3 @@ end Search
 #print axioms search_none_iff
 
 end FixedLanguage
-```

@@ -189,7 +189,7 @@ example :
   · intro h
     have e := h {true,false} (by simp)
     rcases e with ⟨x,hx⟩ | ⟨x,hx,free⟩
-    · cases x <;> simp at hx
+    · have := congrArg Finset.card hx; simp at this
     · exact free _ (by simp) hx
   · decide
 
@@ -406,10 +406,10 @@ def solveLists [Fintype U] [Encodable U] (os bs : List (List U))
       (bs.map List.toFinset).toFinset a = true} := by
   let O := (os.map List.toFinset).toFinset
   let B := (bs.map List.toFinset).toFinset
-  let candidate (n : ℕ) : Answer U := (Encodable.decode (Answer U) n).getD (.inl [])
+  let candidate (n : ℕ) : Answer U := (Encodable.decode (α := Answer U) n).getD (.inl [])
   have ex : ∃ n, accept O B (candidate n) = true := by
     obtain ⟨a,ha⟩ := answer_exists O B ho hb
-    exact ⟨Encodable.encode a,by simpa [candidate] using ha⟩
+    exact ⟨Encodable.encode a,by simp only [candidate, Encodable.encodek, Option.getD_some]; exact ha⟩
   exact ⟨candidate (Nat.find ex),Nat.find_spec ex⟩
 
 #print axioms derivation_iff

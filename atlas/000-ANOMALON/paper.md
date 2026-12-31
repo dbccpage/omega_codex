@@ -39,6 +39,10 @@ states does not give a repair that keeps them ([ANM-066](paper_claim_ledger.md#a
 one another's results, it can happen that no order works ([ANM-067](paper_claim_ledger.md#anm-067)). For reachability every obstruction after a new
 capability was one before, but a different one can become minimal. A goal that is not monotone can lose a success by gaining a capability ([ANM-066](paper_claim_ledger.md#anm-066)). Every finite obstruction family is realized by a smallest
 assignment space ([ANM-062](paper_claim_ledger.md#anm-062), [ANM-063](paper_claim_ledger.md#anm-063)).
+A goal that is not monotone is still made of monotone ones. It has no chain of m steps that alternates between success
+and failure exactly when it is A₀ − A₁ + A₂ − ··· for m nested upward-closed sets, and the layers read off the chains are
+the least such list ([ANM-144](paper_claim_ledger.md#anm-144)). On a finite set the depth is computed, negation moves it by at most one, and success
+means hitting the blockers of one layer but not of the next ([ANM-145](paper_claim_ledger.md#anm-145)).
 
 ## 3. Paths and games
 
@@ -49,6 +53,12 @@ require every action to have an outcome ([ANM-071](paper_claim_ledger.md#anm-071
 state needs a plan over possible states ([ANM-015](paper_claim_ledger.md#anm-015), [ANM-044](paper_claim_ledger.md#anm-044)). Asking adaptively can
 save exponentially many tests on one family ([ANM-076](paper_claim_ledger.md#anm-076)). Exact OR still needs
 every bit on the all-zero input ([ANM-032](paper_claim_ledger.md#anm-032)).
+
+**Certificates from a fixed language.** Failure to reach is always certified by a set from a fixed language that the
+steps never leave exactly when every such failure is seen by a finite abstraction whose readings lie in the language
+([ANM-142](paper_claim_ledger.md#anm-142)). In the topology the language generates, completeness makes reachability a closed relation. On a compact
+space, closedness together with open one-step images is enough, and Cantor space shows that closedness alone is not.
+Finite and cofinite sets certify the successor walk on ℕ but not on ℤ, though on ℤ they generate the same topology as all sets ([ANM-143](paper_claim_ledger.md#anm-143)).
 
 ## 4. New operations
 
@@ -76,8 +86,23 @@ Consistent local answers glue on trees, and compatible ones under running inters
 there before it ([ANM-094](paper_claim_ledger.md#anm-094)). A fixed table of correlations can have no local
 account at all ([ANM-099](paper_claim_ledger.md#anm-099)), and for balanced tables whose four CHSH winning probabilities sum
 to at least 3 its distance to the nearest local one is known exactly ([ANM-124](paper_claim_ledger.md#anm-124)). For constraints that each read finitely many variables over finite domains, every
-finite part solvable is enough ([ANM-121](paper_claim_ledger.md#anm-121)). A verdict that ignores relabeling sees only orbits
+finite part solvable is enough ([ANM-121](paper_claim_ledger.md#anm-121)).
+How many pieces must agree before all do depends only on the hypergraph. This number is at most 2 when the hypergraph is built
+by adding ears, does not grow under gluing along a shared edge ([ANM-148](paper_claim_ledger.md#anm-148)), equals the number of edges on a cycle,
+and is not fixed by which edges meet ([ANM-149](paper_claim_ledger.md#anm-149)). A verdict that ignores relabeling sees only orbits
 ([ANM-101](paper_claim_ledger.md#anm-101), [ANM-031](paper_claim_ledger.md#anm-031)).
+
+**Contracts that assume each other.** Components that each rely on the promises of the others may be combined
+when every promise is a nonempty safety property, reaches one step further than what it relies on, and the
+premise is checked on prefixes ([ANM-134](paper_claim_ledger.md#anm-134)). Checked on whole traces only, the premise is enough
+for two components and not for three. The class cannot be enlarged ([ANM-135](paper_claim_ledger.md#anm-135)), and promises that are sound
+together need not be sound alone ([ANM-136](paper_claim_ledger.md#anm-136)). Contracts for a goal exist exactly when the closures
+of the components meet inside it, so always for components that are safety properties ([ANM-137](paper_claim_ledger.md#anm-137)).
+If contracts may mention shared variables only, this still holds for finite value sets and goals about those
+variables ([ANM-138](paper_claim_ledger.md#anm-138)). The delay can be any well founded order on events ([ANM-139](paper_claim_ledger.md#anm-139)). When every
+step loses a little, the loss grows at the mean of the two largest rates, not at the largest
+([ANM-140](paper_claim_ledger.md#anm-140)). For finite automata all premises are decided, with a trace or a word when one fails
+([ANM-141](paper_claim_ledger.md#anm-141)). Rules of this kind are known from model checking.
 
 ## 7. Learning and judging evidence
 
@@ -86,7 +111,10 @@ one case does not license the next ([ANM-025](paper_claim_ledger.md#anm-025)), a
 remove circular support ([ANM-026](paper_claim_ledger.md#anm-026)). Detectors, gates and votes need stated
 joint behaviour ([ANM-030](paper_claim_ledger.md#anm-030), [ANM-045](paper_claim_ledger.md#anm-045), [ANM-102](paper_claim_ledger.md#anm-102), [ANM-103](paper_claim_ledger.md#anm-103), [ANM-104](paper_claim_ledger.md#anm-104)). Averages and finite samples
 do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)). Votes alone cannot recover an independent truth bit. A sound
-refutation remains valid despite contrary votes ([ANM-103](paper_claim_ledger.md#anm-103)).
+refutation remains valid despite contrary votes ([ANM-103](paper_claim_ledger.md#anm-103)). A rule that spends its levels
+within q times its acceptances bounds expected false acceptances by q times expected acceptances at any stopping time,
+but not the expected share of false ones; a fixed total budget bounds the share ([ANM-150](paper_claim_ledger.md#anm-150)). Whether a given rule
+keeps a level under every stopping is decided exactly by backward induction ([ANM-151](paper_claim_ledger.md#anm-151)).
 
 **What "remove the obstruction, otherwise acquire structure" rests on.** Each step has its own
 result, and none stands in for the next.
@@ -100,6 +128,17 @@ result, and none stands in for the next.
 | Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
 | Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)), and an exact test for ending when repair changes the menu or the state ([ANM-129](paper_claim_ledger.md#anm-129), [ANM-131](paper_claim_ledger.md#anm-131)) | The measures the test asks for, except by search on a finite set ([ANM-133](paper_claim_ledger.md#anm-133)) |
 
+**What a paid discovery buys later.** Fix an unknown report on n ≥ 1 cases. Each question asks whether a
+total demand can be decoded on its realized reports. Keep the join of honest failure witnesses and the meet
+of confirmed demand kernels. Their rank gap bounds the remaining calls, at most n − 1 from scratch.
+If a repair changes the report on the same cases, justify the new bounds and charge any increase in the
+gap ([ANM-126](paper_claim_ledger.md#anm-126)). With verdicts alone, certifying every proper Boolean cut
+as obstructed on a constant report takes 2^(n−1) − 1 calls. With witnesses, repeatedly asking for the lower
+endpoint needs at most one confirmation ([ANM-127](paper_claim_ledger.md#anm-127)). The call ceiling can
+fall while a particular stream costs more. Pairwise questions have a different bound
+([ANM-128](paper_claim_ledger.md#anm-128)). The [review](docs/ANSWER.md) compares the costs of asking,
+testing the stored bounds and evaluating the report directly.
+
 **When repair changes its own measure.** Each stage can make finite progress and the whole still go round
 forever, even if a menu change touches nothing but the menu ([ANM-131](paper_claim_ledger.md#anm-131)). What has to be compared is not one
 step with the next but every configuration with every later one: if finitely many measures with values in ℕ suffice so that one
@@ -112,8 +151,11 @@ from program verification; for the others earlier versions were not searched for
 refuted. In a system with three states, a capability set hits every obstruction of the unprotected goal and
 reaches the target only through the forbidden state, and no other set does better ([ANM-066](paper_claim_ledger.md#anm-066)).
 The implication holds when each obstruction is stated for the protected goal, which also survives additions.
-What stays open is a condition on obstructions and forbidden sets under which one set can hit the first and
-avoid the second ([target 031](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
+Whether one set can hit the first and avoid the second has a checked certificate either way: a tree of case splits
+proves that no such set exists, or that each costs at least k, exactly when that is so ([ANM-146](paper_claim_ledger.md#anm-146)). Single repairs
+combine when every banned set of two or more elements has an element outside all obstructions. When all sets have at most
+two elements, there is an exact criterion: a cycle through an element and its negation ([ANM-147](paper_claim_ledger.md#anm-147)). For larger sets no
+condition that avoids search is known here.
 
 ## 8. Carrying a correction
 
@@ -165,7 +207,9 @@ This gives a rule for reuse:
 3. Refuse the target only with a counterexample to the target.
 4. Record a result that still assumes the law as conditional, never as accepted.
 
-Where a law could come from is a draft: the subterm at which a rewrite got stuck
+For ground equations the missing law can be searched for: if one added equation proves the target, one between two
+subterms already present does as well, so the candidates are at most quadratic in number ([ANM-152](paper_claim_ledger.md#anm-152)), and quadratically many can be
+needed ([ANM-153](paper_claim_ledger.md#anm-153)). With variables this is a draft: the subterm at which a rewrite got stuck
 yields a short list of candidates ([ANM-115](paper_claim_ledger.md#anm-115) ‡). Whether left identity is the
 weakest useful law of its form is open ([ANM-116](paper_claim_ledger.md#anm-116) ‡). Learning the law from
 failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
@@ -174,23 +218,23 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 133 |
-| Backed by Lean core code | 108 |
-| Backed by Lean with Mathlib v4.35.0 | 21 |
+| Claims | 156 |
+| Backed by Lean core code | 119 |
+| Backed by Lean with Mathlib v4.35.0 | 33 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
 
 Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
 sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more. Six files in
-[lean4](lean4/README.md#not-built) are fragments whose definitions are lost, and seven newer ones belong to no build target. No claim uses them.
+[lean4](lean4/README.md#not-built) are fragments whose definitions are lost, and a seventh holds only `#print axioms` lines. No claim uses them.
 Six files with Mathlib repeat results of core files. For each pair the theorems named in the bridge now follow from the core
 ([ANM-125](paper_claim_ledger.md#anm-125) and [ANM-154](paper_claim_ledger.md#anm-154) to [ANM-157](paper_claim_ledger.md#anm-157)); three of the pairs only for types in the lowest universe.
 
 ## Open work
 
-- [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133).
-- Recover or retire the six fragments, each marked at its top as not compiled, listed in [lean4](lean4/README.md#not-built).
+- [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133). Target 035 is answered by [ANM-134](paper_claim_ledger.md#anm-134) to [ANM-141](paper_claim_ledger.md#anm-141). Targets 029, 030, 031, 033, 037 and 040 are answered by [ANM-142](paper_claim_ledger.md#anm-142) to [ANM-153](paper_claim_ledger.md#anm-153). 039 waits for its full file. Prompts 034, 036, 038, 041 and 042 remain in [docs/prompts](docs/prompts).
+- Recover or retire the six fragments, each marked at its top as not compiled, and the seventh file, all listed in [lean4](lean4/README.md#not-built).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
 - Discovery of rules from samples (C15-099 and C15-105 in [Phase 2](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE2.md)).
 - Carrying a correction without a supplied law ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
@@ -334,7 +378,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 12. Verification Receipts and Deferred Rust Note
 
-The [verification receipts](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/verification_receipts.md) preserve the v0.1.0 transcripts and record the current v0.2.0 verification. The original pass used the following commands and results.
+The [verification receipts](https://github.com/dbccpage/omega_codex/blob/24f26bfd9f/atlas/000-ANOMALON/docs/verification_receipts.md) preserve the v0.1.0 transcripts and record the current v0.2.0 verification. The original pass used the following commands and results.
 
 - `lean --version`: `Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)`.
 - `lake build`: exit `0`, `12` jobs, zero errors, zero warnings.
@@ -345,7 +389,7 @@ The [verification receipts](https://github.com/dbccpage/omega_codex/blob/a98186a
 
 ### 13. Coverage and Remaining Work
 
-The [coverage ledger](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/coverage_ledger.md#5-coverage-and-open-gaps) records the proof, code, and evidence supporting each gap.
+The [coverage ledger](https://github.com/dbccpage/omega_codex/blob/d00f6a4d38/atlas/000-ANOMALON/docs/coverage_ledger.md#5-coverage-and-open-gaps) records the proof, code, and evidence supporting each gap.
 
 - **GAP-01.** The offline Rust parity crate remains deferred.
 - **GAP-02.** Monotone operators on arbitrary powersets have least and greatest fixed points. The Kleene theorem requires preservation of ascending countable unions. The omega-iteration countermodel exhibits why that term is needed.
@@ -360,11 +404,11 @@ The [coverage ledger](https://github.com/dbccpage/omega_codex/blob/a98186ae39/at
 
 | Folder | Holds |
 |---|---|
-| [code](code/README.md), [docs](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/README.md) | Code with its tests; supporting documents, essays and merged dumps (not audited) |
-| [lean4](lean4/README.md) | All Lean, including the first formalization; see its [coverage ledger](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/coverage_ledger.md) and [receipts](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/verification_receipts.md) |
+| [code](code/README.md), [docs](docs) | Code with its tests; supporting documents, essays and merged dumps (not audited) |
+| [lean4](lean4/README.md) | All Lean, including the first formalization; see its [coverage ledger](https://github.com/dbccpage/omega_codex/blob/d00f6a4d38/atlas/000-ANOMALON/docs/coverage_ledger.md) and [receipts](https://github.com/dbccpage/omega_codex/blob/24f26bfd9f/atlas/000-ANOMALON/docs/verification_receipts.md) |
 | [recovery records](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/RECOVERY_REPORT.md), in Git history | Claims recovered from the discussions; their Lean is in [lean4](lean4/README.md) |
 | [two reports on carrying a correction](https://github.com/dbccpage/omega_codex/tree/7a6762198d/atlas/000-ANOMALON/foundations/to_review), in Git history | Sources of section 8, with their run records |
-| [docs/change_register.md](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/change_register.md) | Earlier edits to the foundation question |
+| [change register](https://github.com/dbccpage/omega_codex/blob/d00f6a4d38/atlas/000-ANOMALON/docs/change_register.md), in Git history | Earlier edits to the foundation question |
 
 Related: the wider [project status paper](../ANA-003-WOLAND/paper_foundation.md)
 and [ANA-000-ALEPH](../ANA-000-ALEPH/paper.md).
