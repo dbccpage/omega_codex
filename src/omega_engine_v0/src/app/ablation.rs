@@ -347,11 +347,12 @@ pub struct RunRecord {
     pub claimed_terminal: Option<Terminal>,
 }
 
-const TERMINAL_ORDER: [Terminal; 4] = [
+const TERMINAL_ORDER: [Terminal; 5] = [
     Terminal::Verified,
     Terminal::OpenObstruction,
     Terminal::DiagnosticOnly,
     Terminal::Stalled,
+    Terminal::ObligationOpen,
 ];
 
 fn terminal_index(t: Terminal) -> usize {
@@ -360,6 +361,7 @@ fn terminal_index(t: Terminal) -> usize {
         Terminal::OpenObstruction => 1,
         Terminal::DiagnosticOnly => 2,
         Terminal::Stalled => 3,
+        Terminal::ObligationOpen => 4,
     }
 }
 
@@ -370,11 +372,11 @@ pub struct ArmTally {
     pub declared_seeds: usize,
     pub config_digest: String,
     /// Counted terminals, in `TERMINAL_ORDER`.
-    pub counts: [u64; 4],
+    pub counts: [u64; 5],
     /// Terminals reported but not counted (synthetic-checker runs, and
     /// mathematical terminals below CheckerReexecuted), in
     /// `TERMINAL_ORDER`.
-    pub unverified_counts: [u64; 4],
+    pub unverified_counts: [u64; 5],
     pub synthetic_runs: u64,
     /// Declared seeds with no record, plus below-reexecution notes, as
     /// (seed, reason) pairs.
@@ -406,8 +408,8 @@ pub struct AblationTable {
 impl AblationTable {
     pub fn markdown(&self) -> String {
         let mut lines = vec![
-            "| Arm | Kind | Seeds | Verified | OpenObstruction | DiagnosticOnly | Stalled | Unverified | Incomplete |".to_string(),
-            "|---|---|---:|---:|---:|---:|---:|---:|---:|".to_string(),
+            "| Arm | Kind | Seeds | Verified | OpenObstruction | DiagnosticOnly | Stalled | ObligationOpen | Unverified | Incomplete |".to_string(),
+            "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|".to_string(),
         ];
         for arm in &self.arms {
             let kind = match arm.kind {
@@ -415,7 +417,7 @@ impl AblationTable {
                 ArmKind::Split => "split",
             };
             lines.push(format!(
-                "| {} | {} | {} | {} | {} | {} | {} | {} | {} |",
+                "| {} | {} | {} | {} | {} | {} | {} | {} | {} | {} |",
                 arm.arm,
                 kind,
                 arm.declared_seeds,
@@ -423,6 +425,7 @@ impl AblationTable {
                 arm.counts[1],
                 arm.counts[2],
                 arm.counts[3],
+                arm.counts[4],
                 arm.unverified_counts.iter().sum::<u64>(),
                 arm.incomplete.len(),
             ));
@@ -453,8 +456,8 @@ pub fn tally_ablation(
             kind: monolithic.kind,
             declared_seeds: monolithic.seeds.len(),
             config_digest: monolithic.config_digest(),
-            counts: [0; 4],
-            unverified_counts: [0; 4],
+            counts: [0; 5],
+            unverified_counts: [0; 5],
             synthetic_runs: 0,
             incomplete: Vec::new(),
             counted_runs: 0,
@@ -464,8 +467,8 @@ pub fn tally_ablation(
             kind: split.kind,
             declared_seeds: split.seeds.len(),
             config_digest: split.config_digest(),
-            counts: [0; 4],
-            unverified_counts: [0; 4],
+            counts: [0; 5],
+            unverified_counts: [0; 5],
             synthetic_runs: 0,
             incomplete: Vec::new(),
             counted_runs: 0,

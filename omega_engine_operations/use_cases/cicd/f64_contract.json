@@ -687,6 +687,74 @@
       "kinds": {
         "f64": 3
       }
+    },
+    "src/omega_engine_v0/src/domain/quip/ablate.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Change in a score when one part is left out; never accepts an answer.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "src/omega_engine_v0/src/domain/quip/ask.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Expected entropy drop, used to rank questions; never accepts an answer.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 9,
+        "float_literal": 9
+      }
+    },
+    "src/omega_engine_v0/src/domain/quip/report.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Entropy figures shown in the QUIP report; never accepts an answer.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 3
+      }
+    },
+    "src/omega_engine_v0/src/domain/quip/state.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Entropy of sampled readings and its ordinary-probability twins; never accepts an answer.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 29,
+        "float_literal": 7
+      }
+    },
+    "src/omega_engine_v0/tests/quip.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Tests of the QUIP entropy figures.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 12,
+        "float_literal": 111
+      }
+    },
+    "src/omega_engine_v0_runtime/src/openrouter.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Reads the cost OpenRouter reports as a decimal number.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 1,
+        "float_literal": 2
+      }
+    },
+    "src/omega_engine_v0_runtime/src/quip_pilot.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Pilot measurements written to the results file; never accepts an answer.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 6,
+        "float_literal": 11
+      }
     }
   },
   "legacy_debt": {
