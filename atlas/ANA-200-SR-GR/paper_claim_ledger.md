@@ -847,6 +847,7 @@ Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstructio
 | [TS and IR](../010_theory_of_finite_quantum_mechanics/docs/ir/review.md) | Exact independent Q8 comparison with all partners and identity control requires at least eight messages per side. | Lean lower bound and finite Python replay. Restricted partners change the bound. |
 | [DYN and HJ](../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper_claim_ledger.md) | Equal endpoints can lose quadratic cost. The recurrence uses supplied costs and attained optima. | Finite identities and executable controls. No derivation of the action or smooth limit. |
 | [QC families](../007_quantum_computing/paper_claim_ledger.md) | Gate, terminal pairs and miss-only recursion have separate resource terms. | Three Lean modules and finite replay. Missing witnesses retain the original refusals. |
+| [TS-V-01–12](docs/two_ships/paper_claim_ledger.md#6-video-comparison-of-comparisons-ts-v-01ts-v-12-papermd-7-2026-12-31-revised-after-review) | Twin films and a joined Bell table on one reunion: tick-cochain period `−(k−1)²j`, frame closure on every loop, no area law, table blind to aging under a fixed trial-ID join, rational quantum realization of `η = 3/5`. | Lean `fm/lean/Aleph/TwoShipsVideos.lean` (29 theorems, core) and Rust `two_ships_videos` (12 tests). Nothing gravitational forced on these terms; film-only switch reading needs the sampling condition. |
 
 
 ## ONE–ALEPH finite-control bridge — claim receipt (new slice)

@@ -23,19 +23,34 @@ Results, all exact over `Int`, kernel axioms at most `propext`/`Quot.sound`:
   at half its own time; `A` sees it at `k^2/(k^2+1)` of its own time. The ship whose
   switch comes earlier in its own record is the one that turned, with no
   accelerometer.
+* `turner_first_two_leg`: the same ordering for every two-leg reunion with an
+  outbound `k > 1` and a return `k < 1` (continuous model; reading it from integer
+  film frames needs the sampling condition checked in Rust).
 * `tick_cochain_not_exact`: on the triangle `O → turn → R → O` the elapsed-tick
   cochain has period `-(k-1)^2 j`, so it has no potential (`CyclePeriod`). The
   mismatch is a holonomy in the cochain sense.
-* `loop_closes`: the displacements close (`(k^2+1) j` both ways), so the whole
-  record lives on one flat lattice: the holonomy above needs no curvature.
+* `loop_closes`: the displacements close (`(k^2+1) j` both ways): the ships reunite.
+  This is displacement closure only.
+* `frame_changes_telescope`, `frame_loop_closes`: frame closure. Composing the frame
+  changes `k_next / k_prev` along any list of legs, from home's frame and back to it,
+  gives `1`. `frame_loop_not_leg_product` shows the leg Doppler product is the wrong
+  test: legs `(2, 16), (1/3, 9)` reunite at `(35, 35)` with leg product `2/3` and
+  frame loop `1`. Together: the whole record lives on one flat lattice and the
+  holonomy above needs no curvature.
 * `mismatch_linear_area_quadratic`, `no_area_law_witness`: scaling the loop by `l`
   scales the mismatch by `l` and the enclosed light-cone area by `l^2`, so no
   constant-curvature area law fits.
 * `equal_area_unequal_mismatch`: two reunions with the same enclosed area and
   different mismatch, so the mismatch is not any function of area.
-* `chsh_table_perm_invariant`, `chsh_blind_to_aging`: the Bell count table survives
-  any re-pairing of trials, and two joint records with different aging have equal
-  tables (`S = 12/5` on both ships).
+* `chsh_table_perm_invariant`, `chsh_table_retimestamp`: with the trial-ID join held
+  fixed, reordering the joined rows or changing any timestamps keeps the table.
+  `join_matters`: breaking the join does not. Swapping Bob's outcomes between one
+  `(0,0,0,0)` row and one `(0,0,1,1)` row keeps both local logs' counts and drops
+  `S` from `12/5` to `2`.
+* `eta_table_is_quantum`: the `η = 3/5` table is produced exactly by a rational
+  two-qubit state and rational projective measurements (no `√2`).
+* `chsh_blind_to_aging`: two joint records, timestamps inside trips of `200` and
+  `160` ticks, have equal tables (`S = 12/5`) and unequal clock records.
 
 AuthorityEffect: None. Holds on the terms: integer ticks, reciprocal Doppler legs,
 straight light rays in null coordinates, trial identity carried with each record.
@@ -128,6 +143,43 @@ theorem turner_sees_switch_first {k j : Int} (hk : 1 < k) (hj : 0 < j) :
   have pos : 0 < k * j * j * (k * k - 1) := Int.mul_pos hkj hkk
   omega
 
+/-- `x < y` from `x * x < y * y` for nonnegative `x, y`. -/
+theorem lt_of_sq_lt {x y : Int} (hx : 0 ≤ x) (hy : 0 ≤ y) (h : x * x < y * y) : x < y := by
+  apply Int.lt_of_not_ge
+  intro hyx
+  have : y * y ≤ x * x := Int.mul_le_mul hyx hyx hy hx
+  omega
+
+/-- Turner first, any two-leg reunion (continuous model). The traveller's corner is
+`(a, b)` with `a > b > 0` (outbound, `k > 1`); the return leg moves `(c, d)` with
+`0 < c < d` (`k < 1`); reunion is at `U = a + c = b + d`; leg ticks `t1, t2` satisfy
+`t1^2 = a b`, `t2^2 = c d`. The traveller sees the switch at `t1 / (t1 + t2)` of its
+own time and home at `a / U`; cross-multiplied, the first is smaller. The reunion
+equation is not needed for the inequality. -/
+theorem turner_first_two_leg {a b c d t1 t2 : Int} (hb : 0 < b) (hab : b < a) (hc : 0 < c)
+    (hcd : c < d) (h1 : t1 * t1 = a * b) (h2 : t2 * t2 = c * d) (ht1 : 0 ≤ t1) (ht2 : 0 ≤ t2) :
+    t1 * (a + c) < a * (t1 + t2) := by
+  have ha : 0 < a := by omega
+  have hbc : b * c < a * c := Int.mul_lt_mul_of_pos_right hab hc
+  have hac : a * c < a * d := Int.mul_lt_mul_of_pos_left hcd ha
+  have hacpos : 0 < a * c := Int.mul_pos ha hc
+  have key : a * c * (b * c) < a * c * (a * d) :=
+    Int.mul_lt_mul_of_pos_left (by omega) hacpos
+  have sq : (t1 * c) * (t1 * c) < (a * t2) * (a * t2) := by
+    have e1 : (t1 * c) * (t1 * c) = a * c * (b * c) := by
+      have : (t1 * c) * (t1 * c) = (t1 * t1) * (c * c) := by poly_omega
+      rw [this, h1]; poly_omega
+    have e2 : (a * t2) * (a * t2) = a * c * (a * d) := by
+      have : (a * t2) * (a * t2) = (a * a) * (t2 * t2) := by poly_omega
+      rw [this, h2]; poly_omega
+    rw [e1, e2]; exact key
+  have lt : t1 * c < a * t2 :=
+    lt_of_sq_lt (Int.mul_nonneg ht1 (by omega)) (Int.mul_nonneg (by omega) ht2) sq
+  have e : t1 * (a + c) = t1 * a + t1 * c := Int.mul_add _ _ _
+  have e' : a * (t1 + t2) = a * t1 + a * t2 := Int.mul_add _ _ _
+  rw [e, e', Int.mul_comm t1 a]
+  omega
+
 /-- Same comparison read the other way: at `k = 1` both fractions are one half. -/
 theorem switch_fractions_equal_without_motion (j : Int) :
     halfTrip 1 j * homeTicks 1 j = aWatchesOut 1 j * travTicks 1 j := by
@@ -163,7 +215,8 @@ def outLeg (k j : Int) : Int × Int := (k * k * j, j)
 def backLeg (k j : Int) : Int × Int := (j, k * k * j)
 def homeLeg (k j : Int) : Int × Int := (homeTicks k j, homeTicks k j)
 
-/-- The loop closes on one flat lattice: no translation defect, no frame defect. -/
+/-- Displacement closure: the two ships reunite. This says nothing about frames;
+see `frame_loop_closes`. -/
 theorem loop_closes (k j : Int) :
     ((outLeg k j).1 + (backLeg k j).1, (outLeg k j).2 + (backLeg k j).2) = homeLeg k j := by
   unfold outLeg backLeg homeLeg homeTicks
@@ -177,6 +230,59 @@ theorem leg_ticks_sq (k j : Int) :
     (homeLeg k j).1 * (homeLeg k j).2 = homeTicks k j * homeTicks k j := by
   unfold outLeg backLeg homeLeg halfTrip
   refine ⟨?_, ?_, rfl⟩ <;> simp only [Int.mul_comm, Int.mul_left_comm]
+
+/-! ### Frame closure
+
+A frame is a positive rational Doppler factor `p/q` against home, kept as the pair
+`(p, q)`. At each corner the frame changes by `k_next / k_prev`. -/
+
+/-- A Doppler frame `p / q` relative to home. -/
+abbrev DFrame := Int × Int
+
+/-- Numerator of the composed frame changes from frame `prev` through the legs `ks`
+and back into home's frame `(1, 1)`. -/
+def frameNum : DFrame → List DFrame → Int
+  | prev, [] => prev.2
+  | prev, k :: rest => k.1 * prev.2 * frameNum k rest
+
+/-- Denominator of the same composition. -/
+def frameDen : DFrame → List DFrame → Int
+  | prev, [] => prev.1
+  | prev, k :: rest => prev.1 * k.2 * frameDen k rest
+
+/-- The frame changes telescope: their composition from `prev` back to home is
+`prev.2 / prev.1`, the inverse of `prev`. -/
+theorem frame_changes_telescope (prev : DFrame) (ks : List DFrame) :
+    frameNum prev ks * prev.1 = frameDen prev ks * prev.2 := by
+  induction ks generalizing prev with
+  | nil => simp only [frameNum, frameDen]; exact Int.mul_comm _ _
+  | cons k rest ih =>
+    have h := ih k
+    simp only [frameNum, frameDen]
+    calc k.1 * prev.2 * frameNum k rest * prev.1
+        = (frameNum k rest * k.1) * (prev.1 * prev.2) := by poly_omega
+      _ = (frameDen k rest * k.2) * (prev.1 * prev.2) := by rw [h]
+      _ = prev.1 * k.2 * frameDen k rest * prev.2 := by poly_omega
+
+/-- Frame closure: from home's frame, through any legs, back to home's frame, the
+composed frame change is `1`. -/
+theorem frame_loop_closes (ks : List DFrame) : frameNum (1, 1) ks = frameDen (1, 1) ks := by
+  have h := frame_changes_telescope (1, 1) ks
+  simp only [Int.mul_one] at h
+  exact h
+
+/-- Product of the leg Doppler factors (numerator, denominator). -/
+def legProduct (ks : List DFrame) : Int × Int :=
+  ks.foldl (fun acc k => (acc.1 * k.1, acc.2 * k.2)) (1, 1)
+
+/-- The reviewer's trip: legs `(k, τ) = (2, 16), (1/3, 9)` move `(32, 8)` and
+`(3, 27)`, reunite at `(35, 35)`, have leg product `2/3`, and frame loop `1`. -/
+theorem frame_loop_not_leg_product :
+    (32 + 3, 8 + 27) = ((35 : Int), (35 : Int)) ∧
+    2 * 16 = (32 : Int) ∧ 16 = 2 * (8 : Int) ∧ 9 = 3 * (3 : Int) ∧ 3 * 9 = (27 : Int) ∧
+    legProduct [(2, 1), (1, 3)] = (2, 3) ∧
+    frameNum (1, 1) [(2, 1), (1, 3)] = 6 ∧ frameDen (1, 1) [(2, 1), (1, 3)] = 6 :=
+  ⟨rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
 
 /-- Twice the light-cone area between home's leg and `B`'s two legs:
 `(a+b)(a-b)` with `a = k^2 j`, `b = j`. -/
@@ -215,8 +321,8 @@ theorem equal_area_unequal_mismatch :
   ⟨rfl, rfl, rfl, rfl, rfl, rfl⟩
 
 /-- One hour against a year. With `k = 17532`, `j = 1`: the traveller counts
-`35064` ticks (one hour at about a tenth of a second per tick), home counts
-`307371025` (8766.00003 hours, one Julian year to five digits). -/
+`35064` ticks (one hour at `3600/35064` s per tick), home counts `307371025`
+(8766.00003 hours, one Julian year to five digits). -/
 theorem hour_and_year :
     travTicks 17532 1 = 35064 ∧ homeTicks 17532 1 = 307371025 ∧
     bFilmsOut 17532 1 = 1 ∧ bFilmsBack 17532 1 = 307371024 ∧
@@ -231,8 +337,9 @@ abbrev Trial := Bool × Bool × Bool × Bool
 /-- Count table entry `N(x,y,a,b)`. -/
 def count (r : List Trial) (t : Trial) : Nat := r.count t
 
-/-- Re-pairing trials by any reordering (a video's clock map, a different
-reading order, a different ship's tick labels) keeps every table entry. -/
+/-- With the trial-ID join fixed, reordering the joined rows (a video's clock map,
+a different reading order) keeps every table entry. Re-pairing the two ships'
+records differently is not a reordering; see `join_matters`. -/
 theorem chsh_table_perm_invariant {r s : List Trial} (h : r.Perm s) (t : Trial) :
     count r t = count s t := h.count_eq t
 
@@ -261,17 +368,114 @@ def etaTable : List Trial :=
 
 theorem eta_table_chsh : chsh10 etaTable = 24 := by decide
 
-/-- A tagged record: each trial carries the own-tick at which it ran. -/
+/-! ### A rational quantum realization of the table
+
+The `η = 3/5` table is a quantum table with rational entries, no `√2`:
+`ρ = 7/8 |Φ+⟩⟨Φ+| + 1/8 |Φ-⟩⟨Φ-|`, Alice measures `Z` or `X`, Bob measures
+`(3Z ± 4X)/5`. Then `E00 = E01 = E10 = 3/5`, `E11 = -3/5`, every marginal is `1/2`,
+and `p(a,b|x,y) = 2/5` or `1/10`, which is `(4,1,1,4)` out of `10`. Matrices are kept
+as integers: `16 ρ`, `2 P` for Alice's projectors, `10 Q` for Bob's, so a probability
+is a trace divided by `320`. Basis order `|00⟩, |01⟩, |10⟩, |11⟩`; outcome `false`
+is eigenvalue `+1`. -/
+
+abbrev M2 := Fin 2 → Fin 2 → Int
+abbrev M4 := Fin 4 → Fin 4 → Int
+
+def mul4 (m n : M4) : M4 := fun i k => (List.finRange 4).foldl (fun s j => s + m i j * n j k) 0
+def trace4 (m : M4) : Int := m 0 0 + m 1 1 + m 2 2 + m 3 3
+def kron (p q : M2) : M4 := fun i k =>
+  p ⟨i.val / 2, by omega⟩ ⟨k.val / 2, by omega⟩ * q ⟨i.val % 2, by omega⟩ ⟨k.val % 2, by omega⟩
+def m2 (a b c d : Int) : M2 := fun i k =>
+  if i.val = 0 then (if k.val = 0 then a else b) else (if k.val = 0 then c else d)
+def m4 (r : List (List Int)) : M4 := fun i k => (r.getD i.val []).getD k.val 0
+
+/-- `2 |Φ±⟩⟨Φ±|`. -/
+def phiPlus2 : M4 := m4 [[1,0,0,1],[0,0,0,0],[0,0,0,0],[1,0,0,1]]
+def phiMinus2 : M4 := m4 [[1,0,0,-1],[0,0,0,0],[0,0,0,0],[-1,0,0,1]]
+/-- `16 ρ = 7 (2 Φ+) + 1 (2 Φ-)`. -/
+def rho16 : M4 := fun i k => 7 * phiPlus2 i k + phiMinus2 i k
+
+/-- Alice's `2 P`: setting `x = false` is `Z`, `x = true` is `X`. -/
+def alice2 (x a : Bool) : M2 :=
+  match x, a with
+  | false, false => m2 2 0 0 0
+  | false, true  => m2 0 0 0 2
+  | true,  false => m2 1 1 1 1
+  | true,  true  => m2 1 (-1) (-1) 1
+
+/-- Bob's `10 Q` for `(3Z + 4X)/5` (`y = false`) and `(3Z - 4X)/5` (`y = true`). -/
+def bob10 (y b : Bool) : M2 :=
+  match y, b with
+  | false, false => m2 8 4 4 2
+  | false, true  => m2 2 (-4) (-4) 8
+  | true,  false => m2 8 (-4) (-4) 2
+  | true,  true  => m2 2 4 4 8
+
+/-- `320 p(a, b | x, y)`. -/
+def prob320 (x y a b : Bool) : Int := trace4 (mul4 rho16 (kron (alice2 x a) (bob10 y b)))
+
+theorem rho_is_mixture_of_projectors :
+    mul4 phiPlus2 phiPlus2 = (fun i k => 2 * phiPlus2 i k) ∧
+    mul4 phiMinus2 phiMinus2 = (fun i k => 2 * phiMinus2 i k) ∧
+    trace4 rho16 = 16 := by
+  refine ⟨?_, ?_, by decide⟩ <;> funext i k <;> revert i k <;> decide
+
+theorem measurements_are_projective (x y : Bool) :
+    (∀ a i k, (List.finRange 2).foldl (fun s j => s + alice2 x a i j * alice2 x a j k) 0
+        = 2 * alice2 x a i k) ∧
+    (∀ i k, alice2 x false i k + alice2 x true i k = if i = k then 2 else 0) ∧
+    (∀ b i k, (List.finRange 2).foldl (fun s j => s + bob10 y b i j * bob10 y b j k) 0
+        = 10 * bob10 y b i k) ∧
+    (∀ i k, bob10 y false i k + bob10 y true i k = if i = k then 10 else 0) := by
+  revert x y; decide
+
+/-- The quantum table is the `η = 3/5` count table: `320 p = 32 N` in every cell. -/
+theorem eta_table_is_quantum (x y a b : Bool) :
+    prob320 x y a b = 32 * (count etaTable (x, y, a, b) : Int) := by
+  revert x y a b; decide
+
+/-- A tagged record: each joined trial carries the own-tick at which it ran. -/
 def tagged (ticks : List Int) (r : List Trial) : List (Int × Trial) := ticks.zip r
 
-/-- The Bell table cannot see who aged: home tags trial `i` with tick
-`i * (k^2+1)` and the traveller with `i * 2k` (`k = 2`, ticks `5 i` and `4 i`);
-forgetting tags gives the same 40 trials, hence `10 S = 24` on both ships, while
-the two clock records differ by the mismatch. -/
+/-- Changing any timestamps, with the join fixed, keeps the joined trials. -/
+theorem chsh_table_retimestamp (f : Int → Int) (r : List (Int × Trial)) :
+    (r.map fun p => (f p.1, p.2)).map Prod.snd = r.map Prod.snd := by
+  induction r with
+  | nil => rfl
+  | cons p rest ih => simp only [List.map_cons, ih]
+
+/-- Alice's local row `(x, a)` and Bob's `(y, b)`. -/
+def alice (t : Trial) : Bool × Bool := (t.1, t.2.2.1)
+def bob (t : Trial) : Bool × Bool := (t.2.1, t.2.2.2)
+
+/-- `etaTable` with Bob's outcomes swapped between its first `(0,0,0,0)` row and its
+first `(0,0,1,1)` row. -/
+def etaBroken : List Trial :=
+  (false, false, false, true) :: (false, false, true, false) :: etaTable.drop 2
+
+/-- Breaking the join changes the table. Alice's log is unchanged row by row, Bob's
+log keeps every count, and `10 S` drops from `24` to `20` (`S = 2`). -/
+theorem join_matters :
+    etaTable.take 2 = [(false, false, false, false), (false, false, true, true)] ∧
+    etaBroken.map alice = etaTable.map alice ∧
+    [(false, false), (false, true), (true, false), (true, true)].map
+      (fun yb => (etaBroken.map bob).count yb) =
+    [(false, false), (false, true), (true, false), (true, true)].map
+      (fun yb => (etaTable.map bob).count yb) ∧
+    chsh10 etaBroken = 20 ∧ chsh10 etaTable = 24 := by
+  decide
+
+/-- The Bell table cannot see who aged. On the trip `k = 2`, `j = 40` home counts
+`200` ticks and the traveller `160`. Home runs trial `i` at tick `5 i`, the traveller
+at tick `4 i`, all inside the trip. With the trial-ID join fixed, both give the
+same 40 joined trials and `10 S = 24`, while the clock records differ. -/
 theorem chsh_blind_to_aging :
     let n := etaTable.length
-    let home := tagged ((List.range n).map fun (i : Nat) => (i : Int) * homeTicks 2 1) etaTable
-    let trav := tagged ((List.range n).map fun (i : Nat) => (i : Int) * travTicks 2 1) etaTable
+    let home := tagged ((List.range n).map fun (i : Nat) => (i : Int) * 5) etaTable
+    let trav := tagged ((List.range n).map fun (i : Nat) => (i : Int) * 4) etaTable
+    homeTicks 2 40 = 200 ∧ travTicks 2 40 = 160 ∧
+    (home.map Prod.fst).all (· < homeTicks 2 40) = true ∧
+    (trav.map Prod.fst).all (· < travTicks 2 40) = true ∧
     chsh10 (home.map Prod.snd) = 24 ∧ chsh10 (trav.map Prod.snd) = 24 ∧
     home.map Prod.fst ≠ trav.map Prod.fst := by
   decide
