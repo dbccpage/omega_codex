@@ -11,7 +11,9 @@ from frontend.infrastructure import engine
 from tests import reference
 
 CODE = Path(__file__).resolve().parents[2]
+# Answered by the Lean model of the host; see `lean/HostFixtures.lean`.
 CASES = [json.loads(line) for line in (CODE / "tests/fixtures/host_cases.jsonl").read_text().splitlines()]
+GAMES = [c for c in CASES if "problem" in c and c["expected"] != "INVALID_PROBLEM"]
 SCHEMA = engine.call("schema")
 
 
@@ -41,7 +43,7 @@ def test_move_variants_match():
 
 
 def test_rational_pattern_accepts_no_more_than_rust():
-    problem = CASES[0]["problem"]
+    problem = next(g["problem"] for g in GAMES if g["problem"]["claims"])
     for text in ["0", "1", "-1", "3/4", "-0", "01", "2/4", "4/1", "1/0", "+1", " 1", "1 "]:
         sent = {**problem, "claims": [text] * len(problem["claims"])}
         rust_ok = engine.call_raw(json.dumps({"command": "validate_problem", "problem": sent}).encode())["ok"]
@@ -56,14 +58,25 @@ def test_rational_pattern_accepts_no_more_than_rust():
         assert rust_ok == (text in {"0", "1", "-1", "3/4"}), text
 
 
-def test_every_lean_case_crosses_both_ways():
+def test_python_refuses_nothing_that_lean_accepts():
     for case in CASES:
+        if case.get("rational") and case["expected"]:
+            contracts.VerifyDual.model_validate({"op": "verify_dual", "dual": [case["rational"]]})
+
+
+def test_every_lean_game_crosses_both_ways():
+    duals = 0
+    for case in GAMES:
         sent = contracts.dump(contracts.ProblemSpec.model_validate(case["problem"]))
         assert sent == case["problem"]
         back = engine.call("validate_problem", problem=sent)["problem"]
         assert contracts.dump(contracts.ProblemSpec.model_validate(back)) == sent
-        assert str(reference.defect(sent, case["section"])) == case["defect"]
-        assert reference.dual_ok(sent, case["section"], case["dual"]) == (case["dual_verdict"] == "OK")
+        for before, move, after in zip(case["expected"], case["moves"], case["expected"][1:]):
+            assert str(reference.defect(sent, after["section"])) == after["defect"]
+            if move["op"] == "verify_dual" and len(move["dual"]) == len(sent["edges"]):
+                assert reference.dual_ok(sent, before["section"], move["dual"]) == (after["refusal"] is None)
+                duals += 1
+    assert duals > 100
 
 
 rationals = st.fractions(min_value=-20, max_value=20, max_denominator=7).map(str)

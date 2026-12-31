@@ -1,0 +1,18 @@
+name = "symbol_game"
+defaultTargets = ["DiscreteCochainRetractionAndInvolutions", "Rewriting", "HostFixtures"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+# The supported files only. The other files here have needs of their own; see
+# `../code/README.md`.
+[[lean_lib]]
+name = "DiscreteCochainRetractionAndInvolutions"
+
+[[lean_lib]]
+name = "Rewriting"
+
+[[lean_lib]]
+name = "HostFixtures"
