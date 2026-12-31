@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.15 (2026-12-31), ANM-134 to ANM-153 read again and the next derivations listed.
+**AuthorityEffect:** None. **Version:** 1.16, interface modes added from Lean source.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
@@ -78,6 +78,33 @@ next state, the coarsest report that predicts every future is the future equival
 refinement ([ANM-019](paper_claim_ledger.md#anm-019), [ANM-021](paper_claim_ledger.md#anm-021), [ANM-082](paper_claim_ledger.md#anm-082), [ANM-083](paper_claim_ledger.md#anm-083)). The price of an insufficient report is
 the number of extra labels its worst fibre needs ([ANM-085](paper_claim_ledger.md#anm-085), [ANM-087](paper_claim_ledger.md#anm-087), [ANM-088](paper_claim_ledger.md#anm-088)). Joining
 two computations needs a specific interface summary ([ANM-022](paper_claim_ledger.md#anm-022), [ANM-084](paper_claim_ledger.md#anm-084)).
+
+**Interface modes.** Fix input slots and a demand on their joint values. A mode is a
+product of per-slot predicates, all of whose combinations meet the demand; the cost is the
+number of modes in a cover. On finite inputs a least cover exists. The least cover has zero modes exactly
+when the demand is empty. For two slots a nonempty demand has one mode exactly when mixing
+the first coordinate of any accepted pair with the second of another always stays accepted
+([ANM-167](paper_claim_ledger.md#anm-167)). This is a cost for the stated product interface,
+not a universal measure of difficulty.
+
+Pairwise incompatible accepted inputs give a lower bound on the number of modes; equality
+of two n-bit inputs needs exactly 2ⁿ modes. Such a witness need not be sharp: on four values,
+inequality needs four modes but no pairwise witness has more than three
+([ANM-168](paper_claim_ledger.md#anm-168)). Requiring modes to be disjoint can cost more:
+one finite relation needs two overlapping modes and three disjoint ones
+([ANM-169](paper_claim_ledger.md#anm-169)).
+
+For a composite, expanding a cover of the outer demand by covers of the induced inner
+demands gives a cover of the whole. Its size is an upper bound, not automatically the
+minimum: even optimal local covers can expand to two modes when one suffices globally
+([ANM-170](paper_claim_ledger.md#anm-170)). A forest of n operations has at most mⁿ modes
+when every gate supports every output predicate with at most m modes; this bound is attained
+for suitable examples. Bounds on unrelated demands do not imply this hypothesis
+([ANM-171](paper_claim_ledger.md#anm-171)). The same development treats partial operations
+by requiring an actual output: undefined inputs fail the demand
+([ANM-172](paper_claim_ledger.md#anm-172)). For finite enumerated inputs and a complete finite
+encoding of modes, exhaustive search returns a least cover and can certify that shorter ones
+fail; no running-time bound is claimed ([ANM-173](paper_claim_ledger.md#anm-173)).
 
 ## 6. Local pieces and the whole
 
@@ -230,13 +257,16 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 164 |
+| Claims | 171 |
 | Backed by Lean core code | 127 |
 | Backed by Lean with Mathlib v4.35.0 | 33 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
+| Lean source, not independently built for this update | 7 |
 
-Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
+The previous 164 claims retain the recorded build status. The seven interface-mode claims are readings of
+`InterfaceModes.lean`, which was not independently built for this update. Lean 4.35.0 built the earlier cited
+files from source. No declaration in either of those packages uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
 sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more, and a [third](docs/whats_under_aleph.md#j-review-of-the-files-added-on-30-and-31-december) covered ANM-134 to ANM-153. Six files in
 [lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
