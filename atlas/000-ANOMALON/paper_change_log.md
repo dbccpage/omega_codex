@@ -2,6 +2,26 @@
 
 **AuthorityEffect:** None.
 
+## 1.16 (2026-12-31)
+
+**Proved.** ANM-167 to ANM-174 answer target 038 from [AlmostSureSuccessUnseenState.lean](lean4/AlmostSureSuccessUnseenState.lean)
+(3,000 lines, Mathlib v4.35.0), moved from `docs/responses/038_almost_sure_success_unseen_state.lean`
+([PR 1939](https://github.com/dbccpage/omega_codex/pull/1939)) and now a root of the Mathlib package. It compiles with Lean 4.35.0
+in about 20 seconds with no warnings. Every cited declaration has at most `propext`, `Classical.choice` and
+`Quot.sound`, with no `sorryAx`. The statement census and the Lean anti-pattern auditor report nothing. The package build
+was not run as a package; the file was compiled alone with the Mathlib revision the package pins.
+
+**Answers.** Almost sure success depends only on which probabilities are zero, and is decided by a fixed point on sets of possible
+states (ANM-168). The current set of possible states is not enough memory, a set with one subset of it is, and one family needs 2ⁿ
+memory states (ANM-170, ANM-171). Limit sure success is strictly weaker than almost sure success and depends on the numbers
+(ANM-172, ANM-173). The safety version and a procedure that returns the strategy are included (ANM-168, ANM-174).
+
+**Limits stated in the rows.** Strategies are deterministic. The least memory in general is only bounded between two exponentials.
+The threshold 1/2 for limit sure success is for one family; limit sure success is not decided in general.
+No second reader has compared the rows with the statements.
+
+**Not claimed.** Novelty: decidability of almost sure reaching under partial observation is known. What is added is the Lean proof.
+
 ## 1.15 (2026-12-31)
 
 **Corrected.** ANM-134 to ANM-153 were compared with their Lean statements. No theorem is wrong. Two sentences were false as

@@ -3047,3 +3047,6 @@ end UnseenState
 #print axioms UnseenState.door_decided
 #print axioms UnseenState.coin_safe
 #print axioms UnseenState.door_not_safe
+#print axioms UnseenState.reachProb_eq_one_iff
+#print axioms UnseenState.limitSureWin_iff
+#print axioms UnseenState.WinsSurely.almostSurely

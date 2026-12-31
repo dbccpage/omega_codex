@@ -14,6 +14,7 @@ roots = [
   "Acquisition",
   "AcyclicGlobalization",
   "AdversarialRepair",
+  "AlmostSureSuccessUnseenState",
   "AlternationDepthOfGoals",
   "AnytimeFalseDiscoveryControl",
   "CompactSeparation",
