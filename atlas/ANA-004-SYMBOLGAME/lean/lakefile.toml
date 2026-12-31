@@ -6,8 +6,9 @@ name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "v4.35.0"
 
-# The supported files only. The other files here have needs of their own; see
-# `../code/README.md`.
+# The first three hold the supported theorems. The next four are older and are only
+# built for `AxiomLedger.lean`; nothing supported imports them. FutureFaithfulness
+# and Replay need modules of `fm/lean/Aleph` and are not built here.
 [[lean_lib]]
 name = "DiscreteCochainRetractionAndInvolutions"
 
@@ -16,3 +17,15 @@ name = "Rewriting"
 
 [[lean_lib]]
 name = "HostFixtures"
+
+[[lean_lib]]
+name = "SymbolGame"
+
+[[lean_lib]]
+name = "OmegaEngine"
+
+[[lean_lib]]
+name = "Protocol"
+
+[[lean_lib]]
+name = "Supplement"
