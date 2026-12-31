@@ -305,17 +305,28 @@ pub fn is_auxiliary_name(name: &str) -> bool {
     })
 }
 
+/// Auxiliary name, or a compiler-made companion by its last component
+/// (`T.mk.inj`, `T.mk.injEq`, `C.mk.congr_simp`, `T.rec`, ...).
+pub fn is_generated_name(name: &str) -> bool {
+    let last = name.rsplit('.').next().unwrap_or(name);
+    is_auxiliary_name(name) || GENERATED_SUFFIXES.contains(&last) || last == "congr_simp"
+}
+
+/// Class of a cluster from its user-named members: generated companions
+/// (which may share a user theorem's statement) neither make nor break a
+/// theorem class; with fewer than two user-named members it is generated.
 pub fn classify_cluster(members: &[&AuditDecl]) -> ClusterClass {
     if members.iter().any(|d| d.type_is_sort) {
         return ClusterClass::TrivialType;
     }
-    if members.iter().any(|d| is_auxiliary_name(&d.name)) {
+    let user: Vec<&&AuditDecl> = members.iter().filter(|d| !is_generated_name(&d.name)).collect();
+    if user.len() < 2 {
         return ClusterClass::GeneratedAuxiliary;
     }
-    if members.iter().any(|d| d.kind != "theorem") {
+    if user.iter().any(|d| d.kind != "theorem") {
         return ClusterClass::DefinitionType;
     }
-    let mods: BTreeSet<&str> = members.iter().map(|d| d.module.as_str()).collect();
+    let mods: BTreeSet<&str> = user.iter().map(|d| d.module.as_str()).collect();
     if mods.len() >= 2 {
         ClusterClass::CrossModuleTheorem
     } else {
@@ -340,8 +351,9 @@ pub fn dup_clusters(decls: &[AuditDecl], rev: &RevIndex, facts: &RepFacts<'_>) -
         .filter(|(_, m)| m.len() >= 2)
         .map(|(k, mut m)| {
             m.sort_by(|a, b| {
-                let ka = (!(facts.clean)(&a.name), a.attrs.elaboration.is_empty(), usize::MAX - rev.count(&a.name));
-                let kb = (!(facts.clean)(&b.name), b.attrs.elaboration.is_empty(), usize::MAX - rev.count(&b.name));
+                // Phase 10.1C: a user-named member represents before a generated one.
+                let ka = (is_generated_name(&a.name), !(facts.clean)(&a.name), a.attrs.elaboration.is_empty(), usize::MAX - rev.count(&a.name));
+                let kb = (is_generated_name(&b.name), !(facts.clean)(&b.name), b.attrs.elaboration.is_empty(), usize::MAX - rev.count(&b.name));
                 ka.cmp(&kb).then_with(|| a.name.cmp(&b.name))
             });
             let tkeys: BTreeSet<&str> = m.iter().filter_map(|d| d.type_key.as_deref()).collect();
@@ -866,6 +878,40 @@ mod tests {
         }
     }
 
+    fn in_mod(name: &str, module: &str, kind: &str, key: &str) -> AuditDecl {
+        AuditDecl { module: module.into(), ..decl(name, kind, Some(key), &[], &[]) }
+    }
+
+    #[test]
+    fn phase_10_1c_cluster_classes_rank_theorems_first() {
+        let mut ty = in_mod("A.T", "M1", "def", "kT", );
+        ty.type_is_sort = true;
+        let mut ty2 = in_mod("B.T", "M2", "def", "kT");
+        ty2.type_is_sort = true;
+        let decls = vec![
+            ty, ty2,                                                     // 2 members, trivial type
+            in_mod("A.d", "M1", "def", "kD"), in_mod("B.d", "M2", "def", "kD"),  // definitions
+            in_mod("A.t", "M1", "theorem", "kX"), in_mod("B.t", "M2", "theorem", "kX"),
+            in_mod("A.mk.congr_simp", "M1", "theorem", "kG"), in_mod("A.mk.congr_simp", "M2", "theorem", "kG"),
+            in_mod("A.s", "M1", "theorem", "kS"), in_mod("A.s2", "M1", "theorem", "kS"),
+            // a user pair plus a generated companion stays a theorem cluster,
+            // and the representative is user-named
+            in_mod("C.mk.inj", "M3", "theorem", "kU"), in_mod("C.u", "M1", "theorem", "kU"), in_mod("D.u", "M2", "theorem", "kU"),
+        ];
+        let rev = rev_index(&decls);
+        let clean = |_: &str| true;
+        let cl = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
+        let classes: Vec<&str> = cl.iter().map(|c| c.class.as_str()).collect();
+        assert_eq!(
+            classes,
+            vec!["cross-module-theorem", "cross-module-theorem", "same-module-theorem", "definition-type-only",
+                 "generated-auxiliary", "trivial-type"]
+        );
+        assert_eq!(cl[0].members.len(), 3, "the 3-member theorem cluster leads on size");
+        assert_eq!(cl[0].representative, "C.u");
+        assert!(is_generated_name("X.mk.congr_simp") && is_generated_name("X._proof_1") && !is_generated_name("X.tally_inj"));
+    }
+
     fn row(l: &str, r: &str, promoted: bool, class: &str, axioms: &[&str]) -> Value {
         json!({"request_id": "rq", "left": l, "right": r, "edge_promoted": promoted, "class": class, "axioms": axioms,
                "left_universes": [], "right_universes": []})
@@ -1122,6 +1168,9 @@ pub struct ClosureBinding {
     pub compared: usize,
     /// Constants reached outside every non-toolchain loaded module.
     pub toolchain_constants: usize,
+    /// Auxiliary declarations bound through their module's identical shards.
+    #[serde(default)]
+    pub artifact_bound: usize,
     pub mismatches: Vec<String>,
 }
 
@@ -1136,7 +1185,29 @@ pub fn bind_closure(
     corpus: &BTreeMap<&str, Option<String>>,
     fresh: &BTreeMap<String, Value>,
 ) -> ClosureBinding {
-    let mut out = ClosureBinding { name: root.to_owned(), compared: 0, toolchain_constants: 0, mismatches: Vec::new() };
+    bind_closure_with(root, corpus, fresh, &BTreeSet::new())
+}
+
+/// [`bind_closure`], plus artifact-level binding (phase 10.1C): an auxiliary
+/// declaration (`_proof_1`, `match_2`, ... which the corpus export policy
+/// leaves out) reached in the replay environment is bound when its module's
+/// shards in the replay environment are byte-identical (SHA-256) to the shards
+/// the corpus was exported from (`artifact_bound_modules`): then every
+/// declaration of that module, the auxiliary ones included, is the corpus's.
+/// A user-named declaration missing from the corpus stays a mismatch.
+pub fn bind_closure_with(
+    root: &str,
+    corpus: &BTreeMap<&str, Option<String>>,
+    fresh: &BTreeMap<String, Value>,
+    artifact_bound_modules: &BTreeSet<String>,
+) -> ClosureBinding {
+    let mut out = ClosureBinding {
+        name: root.to_owned(),
+        compared: 0,
+        toolchain_constants: 0,
+        artifact_bound: 0,
+        mismatches: Vec::new(),
+    };
     let mut seen: BTreeSet<String> = BTreeSet::new();
     let mut stack = vec![root.to_owned()];
     while let Some(n) = stack.pop() {
@@ -1152,7 +1223,9 @@ pub fn bind_closure(
             continue;
         };
         let here = decl_identity(rec);
+        let rec_module = rec.get("module").and_then(Value::as_str).unwrap_or("");
         match corpus.get(n.as_str()) {
+            None if is_auxiliary_name(&n) && artifact_bound_modules.contains(rec_module) => out.artifact_bound += 1,
             None => out.mismatches.push(format!("{n}: reached in the replay environment but has no corpus record")),
             Some(None) => out.mismatches.push(format!("{n}: corpus record lacks the parts its identity needs")),
             Some(Some(id)) if here.as_deref() != Some(id.as_str()) => {

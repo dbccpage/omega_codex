@@ -32,7 +32,7 @@ use crate::application::export_pool_op::{run_export_pool, ExportPoolConfig};
 use crate::application::normal_forms_op::{audit_scan, CorpusSource, NormalFormsOptions};
 use crate::application::sync_op::{run_sync, SyncConfig};
 use crate::domain::audit::{
-    bind_closure, ClosureBinding,
+    bind_closure_with, ClosureBinding,
     dup_clusters, hubs, AttrFacts, judge_rows, replay_candidates, rev_index, trim_report, AuditDecl,
     request_id, DupCluster, Hub, RepFacts, ReplayCandidate, RequestContext, ReplayVerdict, TrimInputs, TrimReport,
     apply_rebuild, strip_ranges, RebuildOutcome, SourceRange, TRIM_REBUILT, TRIM_SCOPED,
@@ -175,6 +175,10 @@ pub struct ReplayBinding {
     pub bound_pairs: usize,
     pub closures: Vec<ClosureBinding>,
     pub mismatches: Vec<String>,
+    /// Modules whose replay shards are byte-identical to the corpus export's
+    /// (their auxiliary declarations bind at artifact level, phase 10.1C).
+    #[serde(default)]
+    pub artifact_bound_modules: usize,
 }
 
 #[derive(Clone, Debug, Serialize)]
@@ -661,12 +665,33 @@ fn pins_of(receipts: &[Value], libdir: &Path) -> Result<(Vec<ArtifactPin>, BTree
 
 /// Review 1872 F1: bind the replay environment to the exported records.
 /// Returns the binding and the candidate pairs that may be replayed.
+/// `(module, role) -> sha256` of the shards each corpus shard's export
+/// receipt names for its own module (project mode); empty without receipts.
+fn corpus_artifacts(shards: &[PathBuf]) -> BTreeMap<String, BTreeMap<String, String>> {
+    let mut out: BTreeMap<String, BTreeMap<String, String>> = BTreeMap::new();
+    for s in shards {
+        let rp = crate::infrastructure::export_runner::receipt_path_of(s);
+        let Ok(text) = fs::read_to_string(&rp) else { continue };
+        let Ok(r) = serde_json::from_str::<Value>(&text) else { continue };
+        let Some(me) = r.get("module_identity").and_then(Value::as_str) else { continue };
+        let Some(arts) = r.pointer("/provenance/artifacts").and_then(Value::as_array) else { continue };
+        for a in arts {
+            let get = |k: &str| a.get(k).and_then(Value::as_str).unwrap_or("");
+            if get("module") == me && get("hash_status") == "hashed" && get("sha256").len() == 64 {
+                out.entry(me.to_owned()).or_default().insert(get("role").to_owned(), get("sha256").to_owned());
+            }
+        }
+    }
+    out
+}
+
 fn bind_replay(
     v: &VerifyOptions,
     lean_path: &[PathBuf],
     cands: &[ReplayCandidate],
     decls: &[AuditDecl],
     scratch: &Path,
+    corpus_arts: &BTreeMap<String, BTreeMap<String, String>>,
 ) -> (ReplayBinding, BTreeSet<(String, String)>) {
     let mut b = ReplayBinding {
         status: "unavailable".into(),
@@ -781,10 +806,29 @@ fn bind_replay(
     for n in &dup_fresh {
         b.mismatches.push(format!("{n}: exported twice from the replay environment"));
     }
+    // Modules whose replay shards equal the corpus export's shards, role by
+    // role (every hashed corpus shard pinned with the same digest, and no
+    // replay shard of that module the corpus did not hash).
+    let mut replay_arts: BTreeMap<&str, BTreeMap<&str, &str>> = BTreeMap::new();
+    for p in &b.artifacts {
+        replay_arts.entry(p.module.as_str()).or_default().insert(p.role.as_str(), p.sha256.as_str());
+    }
+    let artifact_bound: BTreeSet<String> = corpus_arts
+        .iter()
+        .filter(|(m, want)| {
+            replay_arts.get(m.as_str()).is_some_and(|got| {
+                !want.is_empty()
+                    && got.len() == want.len()
+                    && want.iter().all(|(role, sha)| got.get(role.as_str()) == Some(&sha.as_str()))
+            })
+        })
+        .map(|(m, _)| m.clone())
+        .collect();
+    b.artifact_bound_modules = artifact_bound.len();
     let mut ok_names: BTreeSet<String> = BTreeSet::new();
     let names: BTreeSet<&String> = cands.iter().flat_map(|c| [&c.left, &c.right]).collect();
     for n in names {
-        let cb = bind_closure(n, &corpus, &fresh);
+        let cb = bind_closure_with(n, &corpus, &fresh, &artifact_bound);
         if cb.mismatches.is_empty() {
             ok_names.insert(n.clone());
         }
@@ -973,7 +1017,14 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
             replay.status = "ran:no-candidates".into();
             rows = Some(Vec::new());
         } else {
-            let (binding, ok) = bind_replay(v, &lean_path, &cands, decls, &replay_dir.join("binding"));
+            // Project mode only: there the shards and their receipts were
+            // written by this run's export pool (shard and receipt SHA-256
+            // bound in its sync store); a caller's JSONL carries no such tie.
+            let corpus_arts = match &source {
+                CorpusSource::Jsonl(files) if mode == "project" => corpus_artifacts(files),
+                _ => BTreeMap::new(),
+            };
+            let (binding, ok) = bind_replay(v, &lean_path, &cands, decls, &replay_dir.join("binding"), &corpus_arts);
             replay.binding = binding;
             bound = ok;
             let is_bound = |c: &ReplayCandidate| bound.contains(&(c.left.clone(), c.right.clone()));
