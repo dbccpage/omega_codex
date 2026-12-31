@@ -99,6 +99,17 @@ result, and none stands in for the next.
 | Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
 | Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)), and an exact test for ending when repair changes the menu or the state ([ANM-129](paper_claim_ledger.md#anm-129), [ANM-131](paper_claim_ledger.md#anm-131)) | The measures the test asks for, except by search on a finite set ([ANM-133](paper_claim_ledger.md#anm-133)) |
 
+**What a paid discovery buys later.** Fix an unknown report on n ≥ 1 cases. Each question asks whether a
+total demand can be decoded on its realized reports. Keep the join of honest failure witnesses and the meet
+of confirmed demand kernels. Their rank gap bounds the remaining calls, at most n − 1 from scratch.
+If a repair changes the report on the same cases, justify the new bounds and charge any increase in the
+gap ([ANM-126](paper_claim_ledger.md#anm-126)). With verdicts alone, certifying every proper Boolean cut
+as obstructed on a constant report takes 2^(n−1) − 1 calls. With witnesses, repeatedly asking for the lower
+endpoint needs at most one confirmation ([ANM-127](paper_claim_ledger.md#anm-127)). The call ceiling can
+fall while a particular stream costs more. Pairwise questions have a different bound
+([ANM-128](paper_claim_ledger.md#anm-128)). The [review](docs/ANSWER.md) compares the costs of asking,
+testing the stored bounds and evaluating the report directly.
+
 **When repair changes its own measure.** Each stage can make finite progress and the whole still go round
 forever, even if a menu change touches nothing but the menu ([ANM-131](paper_claim_ledger.md#anm-131)). What has to be compared is not one
 step with the next but every configuration with every later one: if finitely many measures suffice so that one
@@ -173,8 +184,8 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 128 |
-| Backed by Lean core code | 108 |
+| Claims | 131 |
+| Backed by Lean core code | 111 |
 | Backed by Lean with Mathlib v4.35.0 | 16 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |

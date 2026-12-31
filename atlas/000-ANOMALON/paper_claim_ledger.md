@@ -7,7 +7,7 @@ Claim numbers 001 to 048 are those of the former v000 ledger, now merged here wi
 
 | Status | Claims | Meaning |
 |---|---:|---|
-| `LEAN_CORE` | 108 | At least one cited Lean core file, built with Lean 4.35.0 by `lake build` in [lean4](lean4) |
+| `LEAN_CORE` | 111 | At least one cited Lean core file, built with Lean 4.35.0 by `lake build` in [lean4](lean4) |
 | `LEAN_MATHLIB` | 16 | Rests on a Mathlib file, built with Mathlib v4.35.0 by `lake build` in [lean4/mathlib](lean4/mathlib) |
 | `LEAN_AND_PYTHON` | 1 | Lean code plus a Python test kept outside this folder, both rerun on 2026-12-30 |
 | `DRAFT` | 3 | Stated in a draft only, or open |
@@ -188,10 +188,21 @@ The first four rest on files that were in the folder without a claim and did not
 | <a id="anm-124"></a>`ANM-124` | For a balanced two-by-two correlation table whose four CHSH winning probabilities sum to W ≥ 3, the least largest total-variation distance to a table with a local account is (W − 3)/4, and one local table attains it. | `LEAN_MATHLIB` | Ordered fields, one sign pattern of the CHSH sum, balanced outcomes. A table with signaling can satisfy the inequality and lie at distance 1/2. | [SharpCHSHSeparation.lean](lean4/SharpCHSHSeparation.lean) (Mathlib): [`chsh_maxTV_lower_bound`](lean4/SharpCHSHSeparation.lean#L482), [`balancedChsh_sharp_separation`](lean4/SharpCHSHSeparation.lean#L632), [`rationalChshTable_sharp_one_tenth`](lean4/SharpCHSHSeparation.lean#L850), [`cm1_signaling_satisfies_chsh_yet_distance_half`](lean4/SharpCHSHSeparation.lean#L915) | — |
 | <a id="anm-125"></a>`ANM-125` | The obstruction duality and the double hitting-set theorem for finite sets of any type follow from the core theorems on bit vectors, along an order isomorphism that carries every definition. | `LEAN_MATHLIB` | Finite types. This makes `Acquisition.lean` the owner and `MonotoneAcquisition.lean` a presentation of it. | [CoreFinsetBridge.lean](lean4/CoreFinsetBridge.lean) (Mathlib): [`toSet`](lean4/CoreFinsetBridge.lean#L26), [`obstructions_iff`](lean4/CoreFinsetBridge.lean#L86), [`blocker_iff`](lean4/CoreFinsetBridge.lean#L114), [`feasible_iff_hits_obstructions_from_core`](lean4/CoreFinsetBridge.lean#L130), [`blocker_involution_from_core`](lean4/CoreFinsetBridge.lean#L141) | — |
 
+## J. What a paid discovery buys later
+
+The [review](docs/ANSWER.md) separates Lean statements from counting arguments and cost assumptions.
+See Angluin (1988) on exact learning and Helmbold, Sloan and Warmuth (1990) on intersection-closed
+classes. No novelty is claimed. The references below use the [axiom audit](lean4/AxiomAudit.lean).
+
+| Claim | Statement | Status | Terms | Files | Atlas and DAG |
+|---|---|---|---|---|---|
+| <a id="anm-126"></a>`ANM-126` | The join lo of witnesses and meet hi of confirmations describe the compatible kernels and force exactly the settled verdicts. Failures cost at most rank(k) − rank(lo) calls, confirmations at most rank(hi) − rank(k). Rank plus class count equals n. From scratch at most n − 1 calls suffice. A descending chain keeps every passive step open. Across repairs, total calls plus final gap are at most initial gap plus the sum of positive gap increases at repairs. | `LEAN_CORE` | Fixed report k within each finite block, n ≥ 1, total demand kernels, honest witnesses. A repair stays in the same ranked partial order and the next block requires revalidated bounds. The passive necessity argument uses certainty and queries limited to the current demand. | [`consistent_iff_holds`](lean4/SettledDemands.lean#L105), [`forced_iff_settled`](lean4/SettledDemands.lean#L80), [`step_free_iff`](lean4/SettledDemands.lean#L171), [`run_verdicts`](lean4/SettledDemands.lean#L222), [`calls_le`](lean4/SettledDemands.lean#L259), [`representatives_spec`](lean4/SettledDemands.lean#L720), [`patRk_add_classes`](lean4/SettledDemands.lean#L737), [`partition_calls_le`](lean4/SettledDemands.lean#L491), [`partition_passive_tight`](lean4/SettledDemands.lean#L505), [`known_add_gap`](lean4/AnomalonV000.lean#L59), [`interval_learning_bound`](lean4/AnomalonV000.lean#L81), [`history_calls_le`](lean4/SettledDemands.lean#L875) | — |
+| <a id="anm-127"></a>`ANM-127` | On a constant report with n + 1 cases, a verdict-only transcript forcing rejection of every proper Boolean cut has length at least 2ⁿ − 1. With witness feedback, runs asking for the current lower endpoint have at most one confirmation. | `LEAN_CORE` | Arbitrary partition queries. A proper cut fixes case zero to false and takes true somewhere. The lower bound requires certainty from verdicts alone. The active policy requires lo to be an accepted query. | [`two_valued_top`](lean4/SettledDemands.lean#L524), [`proper_distinct`](lean4/SettledDemands.lean#L561), [`verdict_only_open`](lean4/SettledDemands.lean#L546), [`must_ask`](lean4/SettledDemands.lean#L748), [`verdict_only_lower_bound`](lean4/SettledDemands.lean#L787), [`ask_lo`](lean4/SettledDemands.lean#L302), [`ask_lo_confirmed_le_one`](lean4/SettledDemands.lean#L824) | — |
+| <a id="anm-128"></a>`ANM-128` | On four cases, knowing one more merge costs two failures instead of one. With a third case, keeping a specified pair apart cannot be expressed by one kernel inclusion. On a discrete report each unchecked pair can still be merged. Two bits each fail to determine parity and jointly suffice. Dominance for every nonnegative integer weighting and finite list is inclusion of settled sets. | `LEAN_CORE` | The stream uses fixed honest witnesses. Certifying all pairs from pair verdicts alone needs n(n−1)/2 calls by counting unordered pairs by hand. The additive comparison concerns the present state. | [`knowing_more_can_cost_more`](lean4/SettledDemands.lean#L651), [`apart_not_principal`](lean4/SettledDemands.lean#L812), [`pair_verdicts_open`](lean4/SettledDemands.lean#L622), [`jointly_enough`](lean4/SettledDemands.lean#L705), [`every_weighting_iff`](lean4/SettledDemands.lean#L321) | — |
+
 ## K. Ending when repair changes its own measure
 
 Added 2026-12-31 for [target 032](docs/prompts/032%20%E2%80%94%20Termination%20when%20repair%20changes%20its%20own%20measure.md).
-Letter J and numbers ANM-126 to ANM-128 are taken by [PR 1926](https://github.com/dbccpage/omega_codex/pull/1926).
 
 | Claim | Statement | Status | Terms | Files | Atlas and DAG |
 |---|---|---|---|---|---|

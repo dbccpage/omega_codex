@@ -23,6 +23,7 @@ import AnomalonHypothesis
 import AnomalonTrees
 import SeparatorBoundary
 import ReusablePreconditions
+import SettledDemands
 import TerminationUnderRevision
 
 /-!
