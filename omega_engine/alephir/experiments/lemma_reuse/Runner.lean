@@ -128,6 +128,10 @@ unsafe def census (mod : Name) : IO Unit := do
 structure Cond where
   name : String
   candidates : Array Name
+  /-- For a random condition: the retrieved condition whose surviving lemmas it matches. -/
+  matchName : String := ""
+  pools : Array (Array Name) := #[]
+  quarters : NameMap Nat := {}
 
 /-- One step of the recipe. `tactic` names the base tactic the step depends on ("" = none). -/
 structure Tmpl where
@@ -158,6 +162,8 @@ def runGoal (env : Environment) (lps : List Name) (ty : Expr) (conds : Array Con
     if unknownConst s && t.tactic != "" then off := off.push t.tactic
     if s.ok || baseCpu > budget then break
   let baseOk := baseSteps.any (·.ok)
+  -- lemmas each condition kept after filtering, and their size quarters
+  let mut kept : Array (String × Array Nat) := #[]
   for cond in conds do
     let mut steps := baseSteps
     let mut charged := baseCpu
@@ -172,13 +178,27 @@ def runGoal (env : Environment) (lps : List Name) (ty : Expr) (conds : Array Con
     let mut usabilityMs := 0
     let mut setupHit := false
     if !baseOk && cond.name != "N" then
-      -- leak rule: drop lemmas that close the goal by `exact` alone; not charged
+      -- leak rule: drop lemmas that close the goal by `exact` alone; not charged.
+      -- A random condition draws one lemma per surviving matched lemma, from the same quarter.
+      let want := if cond.matchName == "" then #[] else
+        ((kept.find? (·.1 == cond.matchName)).map (·.2)).getD #[]
+      for q in want do
+        for l in cond.pools.getD q #[] do
+          if lemmas.contains l then continue
+          if !env.contains l then dropsMissing := dropsMissing.push (toString l); continue
+          let s ← runScript env lps ty "leak" s!"exact {nameStr l}" hb
+          leakMs := leakMs + s.cpuMs
+          if s.ok then dropsLeak := dropsLeak.push (toString l)
+          else
+            lemmas := lemmas.push l
+            break
       for l in cond.candidates do
         if lemmas.size ≥ maxLemmas then break
         if !env.contains l then dropsMissing := dropsMissing.push (toString l); continue
         let s ← runScript env lps ty "leak" s!"exact {nameStr l}" hb
         leakMs := leakMs + s.cpuMs
         if s.ok then dropsLeak := dropsLeak.push (toString l) else lemmas := lemmas.push l
+      kept := kept.push (cond.name, lemmas.filterMap (cond.quarters.find? ·))
       -- usability: one lemma at a time, charged
       for l in lemmas do
         if timedOut then break
@@ -220,6 +240,7 @@ def runGoal (env : Environment) (lps : List Name) (ty : Expr) (conds : Array Con
     emit <| base.mergeObj <| Json.mkObj [("event", "attempt"), ("condition", cond.name),
       ("candidates", toJson (cond.candidates.map toString)),
       ("lemmas", toJson (lemmas.map toString)),
+      ("quarters", toJson (lemmas.filterMap (cond.quarters.find? ·))),
       ("simp_usable", toJson (simpOk.map toString)), ("grind_usable", toJson (grindOk.map toString)),
       ("drops_missing", toJson dropsMissing), ("drops_leak", toJson dropsLeak),
       ("drops_unusable_simp", if off.contains "simp" then 0 else lemmas.size - simpOk.size),
@@ -234,9 +255,15 @@ def getNat (j : Json) (k : String) (d : Nat) : Nat := (j.getObjValAs? Nat k).toO
 def getArr (j : Json) (k : String) : Array Json := (j.getObjValAs? (Array Json) k).toOption.getD #[]
 
 def condsOf (j : Json) : Array Cond :=
+  let names (xs : Array Json) := xs.map fun x => (x.getStr?.toOption.getD "").toName
   getArr j "conditions" |>.map fun c =>
-    { name := getStr c "name", candidates := (getArr c "candidates").map fun x =>
-        (x.getStr?.toOption.getD "").toName }
+    let pools := (getArr c "pools").map fun p => names (p.getArr?.toOption.getD #[])
+    let quarters := match (c.getObjVal? "quarters").toOption with
+      | some (.obj kv) => kv.toList.foldl (init := ({} : NameMap Nat)) fun m (k, v) =>
+          m.insert k.toName (v.getNat?.toOption.getD 0)
+      | _ => {}
+    { name := getStr c "name", candidates := names (getArr c "candidates"),
+      matchName := getStr c "match", pools, quarters }
 
 def recipeOf (j : Json) : Recipe :=
   let r := (j.getObjVal? "recipe").toOption.getD Json.null

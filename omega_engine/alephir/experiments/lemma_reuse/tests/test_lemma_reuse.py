@@ -4,6 +4,7 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
+import json
 import random
 
 import pytest
@@ -81,7 +82,18 @@ def _conds(c: dict, t: str, l2a: dict[str, int]) -> dict[str, list[str]]:
     for n, x in th.items():
         h2n.setdefault(x["statement_hash"], set()).add(n)
     conds = lr.conditions_for(t, c, l2a, "salt", "seed", {}, by_module, helpers, h2n, [0.0])
-    return {x["name"]: x["candidates"] for x in conds}
+    return {x["name"]: x["candidates"] + [n for p in x.get("pools", []) for n in p] for x in conds}
+
+
+def _conds_full(c: dict, t: str) -> dict[str, dict]:
+    th = c["theorems"]
+    by_module: dict[str, list[str]] = {}
+    for n, x in th.items():
+        by_module.setdefault(x["module"], []).append(n)
+    conds = lr.conditions_for(t, c, {}, "salt", "seed", {}, by_module, set(), {}, [0.0])
+    for x in conds:
+        x.pop("retrieval_cpu_s")
+    return {x["name"]: x for x in conds}
 
 
 def test_leak_rules_remove_twins_helpers_and_same_l2a() -> None:
@@ -114,19 +126,21 @@ def test_query_uses_statement_only() -> None:
     # R draws use the target name only as a random seed, never as a query
 
 
-def test_random_matches_retrieved_size_quarters_and_is_seeded() -> None:
+def test_random_pools_are_grouped_by_quarter_and_seeded() -> None:
     c, t = _setup(["C1", "C2", "C5", "C9"])
-    a = _conds(c, t, {})
-    b = _conds(c, t, {})
-    assert a == b
+    a = _conds_full(c, t)
+    assert a == _conds_full(c, t)
     th = c["theorems"]
     by_module: dict[str, list[str]] = {}
     for n, x in th.items():
         by_module.setdefault(x["module"], []).append(n)
     idx = lr.Index(th, lr.memory_modules(c["imports"], "Init.Data.M39", 1.0, "salt"), by_module)
-    qm = sorted(idx.quarter(n) for n in a["M100"])
-    qr = sorted(idx.quarter(n) for n in a["R100"])
-    assert qm == qr
+    r, m = a["R100"], a["M100"]
+    assert r["match"] == "M100" and r["candidates"] == []
+    assert any(r["pools"])
+    for q, pool in enumerate(r["pools"]):
+        assert all(idx.quarter(n) == q and r["quarters"][n] == q for n in pool)
+    assert m["quarters"] == {n: idx.quarter(n) for n in m["candidates"]}
 
 
 def test_memory_lemmas_come_from_the_right_fraction() -> None:
@@ -177,3 +191,38 @@ def test_verdict_rule() -> None:
     assert lr.verdict({**base, "M100-M25 proved": (0.0, -0.1, 0.1)}) == "Reuse without growth"
     assert lr.verdict({**base, "M100-R100 proved": (0.02, 0.0, 0.04)}) == "Not supported"
     assert lr.verdict({**base, "M100-R100 proved": (0.03, 0.01, 0.05)}) == "Unclear"
+
+
+def _row(target: str, cond: str) -> dict:
+    return {"event": "attempt", "target": target, "condition": cond, "outcome": "failed"}
+
+
+def test_resume_reruns_partly_recorded_targets(tmp_path) -> None:
+    out = tmp_path / "j.jsonl"
+    rows = [_row("a", c) for c in lr.CONDITIONS] + [_row("b", "N")]
+    out.write_text("".join(json.dumps(r) + "\n" for r in rows) + '{"event": "att')
+    wanted = {t: set(lr.CONDITIONS) for t in ("a", "b", "c")}
+    assert lr.resume_state(out, wanted) == {"a"}
+    left = [json.loads(l) for l in out.read_text().splitlines()]
+    assert left == rows[:-1]
+
+
+def test_analysis_refuses_incomplete_or_wrong_target_sets() -> None:
+    full = [_row("a", c) for c in lr.CONDITIONS]
+    lr.check_complete(full, {"a"})
+    lr.check_complete(full + [{"target": "b", "outcome": "setup-failure"}], {"a", "b"})
+    for bad in (full[:-1], full + full[:1]):
+        with pytest.raises(SystemExit):
+            lr.check_complete(bad)
+    with pytest.raises(SystemExit):
+        lr.check_complete(full, {"a", "b"})
+
+
+def test_test_run_uses_the_frozen_wall_limit(tmp_path, monkeypatch) -> None:
+    fz = tmp_path / "frozen.json"
+    fz.write_text(json.dumps({"code_sha256": {}, "job_sha256": {}, "limits": {"wall_s": 60}}))
+    monkeypatch.setattr(lr.subprocess, "run", lambda *a, **k: lr.subprocess.CompletedProcess(a, 0))
+    assert lr.check_frozen([], fz) == 60.0
+    assert lr.check_frozen([], fz, 60.0) == 60.0
+    with pytest.raises(SystemExit, match="wall"):
+        lr.check_frozen([], fz, 30.0)

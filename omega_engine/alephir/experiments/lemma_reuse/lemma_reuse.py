@@ -30,6 +30,7 @@ HERE = Path(__file__).resolve().parent
 CONDITIONS = ["N", "M25", "M50", "M100", "R25", "R50", "R100", "O"]
 FRACTIONS = {"25": 0.25, "50": 0.50, "100": 1.0}
 CANDIDATES = 16
+POOL = 32
 
 _HELPER_SUBSTR = ("_simp_", "_private", ".proof_", ".match_", "._", "_sunfold", "_unfold")
 _HELPER_LAST = re.compile(r"^(eq_\d+|eq_def|proof_\d+|match_\d+)$")
@@ -195,18 +196,14 @@ class Index:
         v = self.nodes[n]
         return sum(v >= x for x in self.q)
 
-    def random_like(self, like: list[str], banned: set[str], rng: random.Random) -> list[str]:
-        """One random lemma per retrieved lemma, from the same statement-size quarter."""
-        pools: dict[int, list[str]] = defaultdict(list)
+    def random_pools(self, banned: set[str], rng: random.Random, size: int = POOL) -> list[list[str]]:
+        """Seeded random lemmas per statement-size quarter. Runner.lean draws from these only after
+        the matched M list has been filtered, one lemma per surviving lemma, same quarter."""
+        pools: list[list[str]] = [[], [], [], []]
         for n in self.names:
             if n not in banned:
                 pools[self.quarter(n)].append(n)
-        out: list[str] = []
-        for n in like:
-            pool = [x for x in pools[self.quarter(n)] if x not in out]
-            if pool:
-                out.append(pool[rng.randrange(len(pool))])
-        return out
+        return [rng.sample(p, min(size, len(p))) for p in pools]
 
 
 def banned_for(target: str, info: dict[str, Any], theorems: dict[str, dict[str, Any]], l2a: dict[str, int]) -> set[str]:
@@ -320,10 +317,12 @@ def conditions_for(target: str, corpus: dict[str, Any], l2a: dict[str, int], mem
         m = idx.rank(info["tokens"], banned, CANDIDATES)
         t1 = time.process_time()
         rng = random.Random(hkey(seed, target, fk))
-        r = idx.random_like(m, banned, rng)
+        pools = idx.random_pools(banned, rng)
         t2 = time.process_time()
-        conds.append({"name": f"M{fk}", "candidates": m, "retrieval_cpu_s": t1 - t0})
-        conds.append({"name": f"R{fk}", "candidates": r, "retrieval_cpu_s": t2 - t1})
+        conds.append({"name": f"M{fk}", "candidates": m, "retrieval_cpu_s": t1 - t0,
+                      "quarters": {n: idx.quarter(n) for n in m}})
+        conds.append({"name": f"R{fk}", "candidates": [], "retrieval_cpu_s": t2 - t1, "match": f"M{fk}",
+                      "pools": pools, "quarters": {n: q for q, p in enumerate(pools) for n in p}})
     mem100 = set(cache[(module, "100")].names)
     o = sorted(d for d in info["deps_value"] if d in mem100 and d not in banned)[:CANDIDATES]
     conds.append({"name": "O", "candidates": o, "retrieval_cpu_s": 0.0})
@@ -481,6 +480,31 @@ def cmd_jobs(a: argparse.Namespace) -> None:
                       "indexes": len(cache), "cpu_s_total": round(total, 2), "cpu_s_index_build": round(build_s[0], 2)}))
 
 
+def resume_state(out_path: Path, wanted: dict[str, set[str]]) -> set[str]:
+    """Targets whose every condition is already recorded. Rows of partly recorded targets and a
+    half-written last line are removed, so those targets run again from the start."""
+    if not out_path.exists():
+        return set()
+    rows: list[tuple[str, dict[str, Any]]] = []
+    for line in out_path.read_text().splitlines():
+        try:
+            rows.append((line, json.loads(line)))
+        except json.JSONDecodeError:
+            continue
+    seen: dict[str, set[str]] = defaultdict(set)
+    whole: set[str] = set()
+    for _, x in rows:
+        if x.get("event") == "attempt" and not x.get("control"):
+            if "condition" in x:
+                seen[x["target"]].add(x["condition"])
+            else:
+                whole.add(x["target"])
+    done = {t for t, c in wanted.items() if t in whole or seen[t] >= c}
+    keep = [line for line, x in rows if x.get("event") != "attempt" or x.get("control") or x["target"] in done]
+    out_path.write_text("".join(k + "\n" for k in keep))
+    return done
+
+
 def _run_one(job_path: Path, out_path: Path, wall_limit: float) -> None:
     """Run one module job; restart after a kill, marking the stuck target's open conditions timeout."""
     job = json.loads(job_path.read_text())
@@ -491,6 +515,7 @@ def _run_one(job_path: Path, out_path: Path, wall_limit: float) -> None:
             if x.get("event") == "attempt" and not x.get("control"):
                 done.add(x["target"])
     targets = {t["target"]: t for t in job["targets"]}
+    done = resume_state(out_path, {n: {c["name"] for c in t["conditions"]} for n, t in targets.items()})
     while True:
         remaining = [t for t in targets if t not in done]
         if not remaining:
@@ -516,7 +541,7 @@ def _run_one(job_path: Path, out_path: Path, wall_limit: float) -> None:
                         break
                     continue
                 line = p.stdout.readline()
-                if not line:
+                if not line.endswith("\n"):
                     break
                 x = json.loads(line)
                 if x.get("event") == "start":
@@ -553,13 +578,14 @@ def _run_one(job_path: Path, out_path: Path, wall_limit: float) -> None:
 
 def cmd_run(a: argparse.Namespace) -> None:
     jobs = sorted(Path(a.jobs).glob(f"{a.split}.*.json"))
+    wall = 60.0 if a.wall is None else a.wall
     if a.split == "test":
-        check_frozen(jobs, HERE / "frozen.json")
+        wall = check_frozen(jobs, Path(a.frozen).resolve() if a.frozen else HERE / "frozen.json", a.wall)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(a.workers) as ex:
-        list(ex.map(lambda j: _run_one(j, out / (j.stem + ".jsonl"), a.wall), jobs))
+        list(ex.map(lambda j: _run_one(j, out / (j.stem + ".jsonl"), wall), jobs))
 
 
 # ---------------------------------------------------------------- analysis
@@ -575,6 +601,31 @@ def load_attempts(paths: Iterable[Path]) -> list[dict[str, Any]]:
                 if x.get("event") == "attempt" and not x.get("control"):
                     rows.append(x)
     return rows
+
+
+def check_complete(rows: list[dict[str, Any]], expected: set[str] | None = None) -> None:
+    """Refuse result sets where conditions would be compared over different targets."""
+    seen: dict[str, Counter[str]] = defaultdict(Counter)
+    for x in rows:
+        seen[x["target"]][x.get("condition", "*")] += 1
+    bad = sorted(t for t, c in seen.items() if not (set(c) == {"*"} or set(c) == set(CONDITIONS))
+                 or max(c.values()) > 1)
+    if bad:
+        raise SystemExit(f"incomplete or duplicated conditions for {len(bad)} targets, e.g. {bad[:3]}")
+    if expected is not None and set(seen) != expected:
+        raise SystemExit(f"targets differ from frozen: missing {len(expected - set(seen))}, "
+                         f"extra {len(set(seen) - expected)}")
+
+
+def quarter_mismatches(rows: list[dict[str, Any]]) -> dict[str, int]:
+    """Targets where R's lemmas do not have the same size quarters as M's (needs `quarters` rows)."""
+    r = {(x["target"], x.get("condition")): x for x in rows}
+    out = {}
+    for fk in FRACTIONS:
+        out[fk] = sum(1 for (t, c), x in r.items()
+                      if c == f"M{fk}" and "quarters" in x and "quarters" in r.get((t, f"R{fk}"), {})
+                      and sorted(x["quarters"]) != sorted(r[(t, f"R{fk}")]["quarters"]))
+    return out
 
 
 def per_target(rows: list[dict[str, Any]], unsolved_cost: float = 20.0) -> dict[str, dict[str, tuple[int, float]]]:
@@ -675,7 +726,7 @@ def cmd_freeze(a: argparse.Namespace) -> None:
     print(json.dumps({"targets": len(frozen["targets"]), "jobs": len(jobs)}))
 
 
-def check_frozen(jobs: list[Path], frozen_path: Path) -> None:
+def check_frozen(jobs: list[Path], frozen_path: Path, wall: float | None = None) -> float:
     """G5: a test run needs a committed frozen.json that matches the code and the jobs."""
     fz = json.loads(frozen_path.read_text())
     for n, d in fz["code_sha256"].items():
@@ -689,6 +740,10 @@ def check_frozen(jobs: list[Path], frozen_path: Path) -> None:
                        capture_output=True)
     if r.returncode or t.returncode:
         raise SystemExit("G5: frozen.json is not committed")
+    limit = float(fz["limits"]["wall_s"])
+    if wall is not None and wall != limit:
+        raise SystemExit(f"G5: --wall {wall} differs from the frozen limit {limit}")
+    return limit
 
 
 def cmd_verify(a: argparse.Namespace) -> None:
@@ -741,6 +796,7 @@ def rates(pt: dict[str, dict[str, tuple[int, float]]]) -> dict[str, list[float]]
 
 def cmd_analyze(a: argparse.Namespace) -> None:
     rows = load_attempts(Path(p) for p in a.attempts)
+    check_complete(rows, set(json.loads(Path(a.frozen).read_text())["targets"]) if a.frozen else None)
     pt = per_target(rows)
     module_of = {x["target"]: x["module"] for x in rows}
     rate = {c: sum(v[c][0] for v in pt.values() if c in v) / max(1, sum(c in v for v in pt.values()))
@@ -765,7 +821,7 @@ def cmd_analyze(a: argparse.Namespace) -> None:
            "single_lemma_targets": len(single),
            "without_single_lemma": {"targets": len(rest), "proved": {c: r[0] for c, r in rates(rest).items()},
                                     "M100-R100 proved": bootstrap(rest, module_of, "M100", "R100", 0, a.boot)},
-           "lost_by_M100": lost, "proved_rate": rate, "mean_cost_s": cost,
+           "lost_by_M100": lost, "quarter_mismatches": quarter_mismatches(rows), "proved_rate": rate, "mean_cost_s": cost,
            "comparisons": comps, "setup_failure_share": setup,
            "outcomes": {f"{k[0]}:{k[1]}": v for k, v in sorted(outcomes.items(), key=str)}}
     print(json.dumps(res, indent=1))
@@ -799,7 +855,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--max-lemmas", type=int, default=8); p.set_defaults(f=cmd_controls)
     p = sp.add_parser("run"); p.add_argument("--jobs", required=True); p.add_argument("--out", required=True)
     p.add_argument("--split", default="dev"); p.add_argument("--workers", type=int, default=3)
-    p.add_argument("--wall", type=float, default=60.0); p.set_defaults(f=cmd_run)
+    p.add_argument("--wall", type=float); p.add_argument("--frozen"); p.set_defaults(f=cmd_run)
     p = sp.add_parser("freeze")
     for k in ("corpus", "selection", "jobs", "commit", "out"):
         p.add_argument(f"--{k}", required=True)
@@ -808,7 +864,7 @@ def main(argv: list[str] | None = None) -> None:
     p = sp.add_parser("verify"); p.add_argument("attempts", nargs="+")
     p.add_argument("--jobs", required=True); p.add_argument("--out", required=True); p.add_argument("--split", default="test")
     p.add_argument("--workers", type=int, default=3); p.set_defaults(f=cmd_verify)
-    p = sp.add_parser("analyze"); p.add_argument("attempts", nargs="+"); p.add_argument("--boot", type=int, default=10000)
+    p = sp.add_parser("analyze"); p.add_argument("attempts", nargs="+"); p.add_argument("--frozen"); p.add_argument("--boot", type=int, default=10000)
     p.set_defaults(f=cmd_analyze)
     a = ap.parse_args(argv)
     a.f(a)
