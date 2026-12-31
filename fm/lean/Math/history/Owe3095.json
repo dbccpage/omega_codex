@@ -1,7 +1,0 @@
-{
-  "files": {
-    "Owe3095/CalibratedChain.lean": {"blob": "553f840505bd1ac9702cec07df77bc3067d92b31", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "Owe3095/ClockCore.lean": {"blob": "7b96b41303b21b6cf522b1cd175717ccdc897f45", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "Owe3095/IndexedIntervals.lean": {"blob": "afe7dc4aef0589ffe21bcb287871022051b6f842", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
-  }
-}

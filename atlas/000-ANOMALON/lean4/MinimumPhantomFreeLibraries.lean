@@ -1,3 +1,7 @@
+/-
+FRAGMENT. This file does not compile: the definitions it depends on are lost.
+Nothing cites it, and no statement in it counts as proved.
+-/
 fl, hp⟩
           · rfl
           · rw [proj_mkRow2] at hp; exact False.elim (hsep_ne hp.symm)

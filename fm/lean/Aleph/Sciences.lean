@@ -64,8 +64,8 @@ import Aleph.Sciences.Quantum.WorldRebitHiddenDirection
 import Aleph.Sciences.Relativity.BoxReggeAction
 import Aleph.Sciences.Relativity.BoxSubdivision
 import Aleph.Sciences.Relativity.FiniteQFTAndGravity
-import Aleph.Sciences.Relativity.HappyMincut
-import Aleph.Sciences.Relativity.PatchInterval
+import Aleph.Sciences.HappyMincut
+import Aleph.Sciences.PatchInterval
 import Aleph.Sciences.Relativity.ReggeWdwCore
 import Aleph.Sciences.Relativity.VarietyGraphLean
 import Aleph.Sciences.Relativity.CosmologicalCouplingReplay

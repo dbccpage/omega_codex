@@ -1,3 +1,7 @@
+/-
+FRAGMENT. This file does not compile: the definitions it depends on are lost.
+Nothing cites it, and no statement in it counts as proved.
+-/
 negative_cost_unbounded_below :
     let obs : Unit → Unit → Unit := fun _ _ => ()
     let cost : Unit → ℤ := fun _ => -1

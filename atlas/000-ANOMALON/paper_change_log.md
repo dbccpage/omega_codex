@@ -2,6 +2,96 @@
 
 **AuthorityEffect:** None.
 
+## 1.13 (2026-12-31)
+
+**Proved.** ANM-154 to ANM-157: the pairs of files that audit 001 matched by reading are now joined by proofs.
+ANM-158: reaching a final word is undecidable for one fixed rule set, on words over a finite set of marks closed under it.
+[LevelClaims.lean](lean4/LevelClaims.lean) and [LevelClaimsMathlib.lean](lean4/LevelClaimsMathlib.lean) prove
+CODA-01 to 11 and the induction under CODA-24, as stated in the [level notes](levels).
+
+**Corrected.** The ten level notes, never audited before. Errors and their replacements are listed in
+[audit 002](docs/audit_002.md). The header of `Acquisition.lean` claimed a termination proof for `execCegarHS`;
+the proof is for `acquire`. A second reading of every ledger row found sentences that audit 001 had passed
+and that said more than, or something other than, their theorems. They are listed in audit 002.
+
+**Repaired.** Aleph's default build target. The six fragments say at their top that they do not compile.
+The core package on main did not build, because an import of `SettledDemands` was lost in a merge; it is back.
+
+**Not changed.** ANM-112, 115 and 116 stay open. This version answers no target.
+
+**Merged with 1.11 and 1.12.** Both changed the same files on main first. The import of `SettledDemands`
+that this version restored was restored there too, and ANM-126 to ANM-153 keep their numbers. Section N follows
+section M in the ledger. The new rows of 1.11 and 1.12 were not part of the second reading.
+
+## 1.12 (2026-12-31)
+
+**Proved.** Six files from [PR 1928](https://github.com/dbccpage/omega_codex/pull/1928) answer targets 029, 030, 031,
+033, 037 and 040: [InvariantLanguageCompleteness](lean4/InvariantLanguageCompleteness.lean) (ANM-142, 143),
+[AlternationDepthOfGoals](lean4/AlternationDepthOfGoals.lean) (ANM-144, 145),
+[TwoSidedRepairCertificates](lean4/TwoSidedRepairCertificates.lean) (ANM-146, 147),
+[ConsistencyOrderOfAHypergraph](lean4/ConsistencyOrderOfAHypergraph.lean) (ANM-148, 149),
+[AnytimeFalseDiscoveryControl](lean4/AnytimeFalseDiscoveryControl.lean) (ANM-150, 151) and
+[MissingEquation](lean4/MissingEquation.lean) (ANM-152, 153). Sections 2, 3, 6, 7 and 8 gain a sentence or paragraph each,
+and the paragraph on target 031 no longer calls the whole question open.
+
+**Repaired.** None of the six built as committed. Fixes, none of which changes a statement:
+a Markdown fence around InvariantLanguageCompleteness; binders and `#print` lost in pasting AlternationDepthOfGoals
+(`fun_`, `h_ _`, `depthCode_le_iff_ _`, `# print`) and one induction hypothesis applied to the wrong arguments there; and
+Mathlib v4.35.0 drift in all six (`Quotient.exact` and `.sound` by eta, `simp` and `omega` steps, the `Encodable.decode`
+argument, `0 : Fin (arity map)`, `..` arguments, `change` steps that need `balance initial = 0`). All six are now roots of the
+[Mathlib package](lean4/mathlib/lakefile.toml) and build with `lake build`. `#print axioms` on every cited declaration gives at most
+`propext`, `Classical.choice` and `Quot.sound`.
+
+**Not recorded.** [LearningLawsFromRefutations](lean4/LearningLawsFromRefutations.lean) (target 039) holds only its
+39 `#print axioms` lines; it is listed with the fragments until the full file is added.
+
+**Not claimed.** Novelty for the binary case of ANM-147 (2-SAT), the ear case of ANM-148 (acyclic hypergraphs) and
+the decision procedure of ANM-152 (congruence closure). For the rest the literature was not searched.
+
+**Links.** Links to documents removed in PR 1928 point to their last revision.
+
+## 1.11 (2026-12-31)
+
+**Proved.** [lean4/CircularContracts.lean](lean4/CircularContracts.lean): ANM-134 to ANM-141, the answer to
+target 035. Section 6 gains one paragraph. Built with `lake build AnomalonV000` (Lean 4.35.0, no Mathlib);
+axioms at most `propext`, `Classical.choice` and `Quot.sound`, and none for `circular_rule`.
+
+**Found in the prompt.** The premise "the promises of the others lie inside the assumption", read as sets of
+traces, does not support the rule from three components on, even for nonempty safety promises
+(`premise_rule_breaks_three`). So part 035.02 is false as worded for more than two components. The rule is
+proved with the premise on prefixes, and the class is determined exactly for both readings. The prompt says that
+targets 2 to 4 were not found in this form. Close relatives of 3 and 4 are in Namjoshi and Trefler (2010).
+
+**Repaired.** The merge of [PR 1927](https://github.com/dbccpage/omega_codex/pull/1927) had dropped the import of
+`SettledDemands`, and `lake build AnomalonV000` failed. It had also dropped ANM-126 to ANM-128, their paragraph
+and entry 1.9. All are back as they were in [PR 1926](https://github.com/dbccpage/omega_codex/pull/1926).
+
+**Not claimed.** Novelty for any of ANM-134 to ANM-141. Maier (2003) was found and not read.
+
+## 1.10 (2026-12-31)
+
+**Proved.** [lean4/TerminationUnderRevision.lean](lean4/TerminationUnderRevision.lean): ANM-129 to ANM-133, the
+answer to target 032. Section 7 gains one paragraph and its "Keep going" row changes. Built with
+`lake build AnomalonV000` (Lean 4.35.0, no Mathlib); axioms at most `propext`, `Classical.choice` and
+`Quot.sound`, and none for `ends_iff_finite_cover`.
+
+**Found in the prompt.** Part 032.05 asks that menu steps, projected to menus, end. Then every run ends and
+there is no condition to find (`ends_of_projected_menus`). The countermodel of 032.01 needs the weaker reading of the
+main prompt, that menu steps end when nothing else happens. The theorem uses neither.
+
+**Not claimed.** Novelty for ANM-129. For ANM-130 to ANM-133 the literature was not searched in depth.
+
+## 1.9 (2026-12-31)
+
+**PROVED.** [SettledDemands](lean4/SettledDemands.lean) and the
+[bridge to ANM-023](lean4/AnomalonV000.lean) support ANM-126 through ANM-128. Section 7 covers
+the two endpoints, transcript lower bound and changes of report. Section 3 separates the adaptive
+example from the OR lower bound. The [review](docs/ANSWER.md) gives the active pair cost by hand,
+the limits of transfer and the AlephIR replay decision. Apeiron gains the suffix example.
+
+**CHECKED.** Lean 4.35.0 core builds and the [axiom audit](lean4/AxiomAudit.lean) passed.
+The additions use at most `propext`, `Classical.choice` and `Quot.sound`.
+
 ## 1.8 (2026-12-30)
 
 **Audited.** Every ledger sentence was compared with the elaborated type of each declaration it cites.
@@ -19,7 +109,7 @@ obstruction theorems from the core. `optAdvStrategy_forces_value` completes ANM-
 package in [lean4/mathlib](lean4/mathlib). Six fragments cannot be recovered.
 
 **Added.** ANM-121 to ANM-125. A table in section 7 of what each step from a failure to a repair rests on.
-[Fifteen prompts](docs/campaign_029_043.md), targets 029 to 043.
+[Fifteen prompts](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md), targets 029 to 043.
 
 **Corrected in review.** Section 7 called an implication open that this project refutes: hitting every
 obstruction of an unprotected goal does not give a protected repair. The new theorem
@@ -65,7 +155,7 @@ records remain [in Git history](https://github.com/dbccpage/omega_codex/tree/7a6
 
 ## 1.5 (2026-12-30)
 
-**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](docs/change_register.md).
+**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](https://github.com/dbccpage/omega_codex/blob/d00f6a4d38/atlas/000-ANOMALON/docs/change_register.md).
 
 **Links.** The recovery records and essay folder were moved or removed outside
 this log. Links now point at `docs/` or at Git history.
@@ -92,7 +182,7 @@ lean4's. Declaration names are unchanged. `lake build`, `check_phase2.py` and
 ## 1.2 (2026-12-30)
 
 **Moved.** All v000 Lean is now flat in [lean4](lean4/README.md), and the two
-v000 documents are in [docs](docs/README.md). `anomalon_v000/` is gone.
+v000 documents are in [docs](https://github.com/dbccpage/omega_codex/blob/24f26bfd9f/atlas/000-ANOMALON/docs/README.md). `anomalon_v000/` is gone.
 Module imports lost the `AnomalonV000.` prefix; declaration names are unchanged.
 `lake build` passes (23 jobs) and the axiom audit shows no `sorryAx`. The 18
 Mathlib files and `OnlineMemory.lean` still do not compile.

@@ -1,7 +1,0 @@
-{
-  "files": {
-    "RiemannHypothesis/QuasiRiemannHypothesis.lean": {"blob": "e7d1caf6c579dc9afbf0d2b01f79e5cd2511b028", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "RiemannHypothesis/RiemannHypothesis.lean": {"blob": "d61564428c03040e5d0161bc03721333dabdea19", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
-    "RiemannHypothesis/RiemannZetaAbelContinuation.lean": {"blob": "76fb9d783f9a0f06b8b2d28cea8247291b1010ce", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
-  }
-}
