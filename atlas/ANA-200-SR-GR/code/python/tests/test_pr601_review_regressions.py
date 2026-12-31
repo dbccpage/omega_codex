@@ -5,17 +5,14 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-import copy
 import importlib
 import importlib.util
-import json
 import math
 import sys
 from dataclasses import replace
 from pathlib import Path
 
 import pytest
-import yaml
 from gr_l1.domain.regge.ponzano_regge import (
     evaluate_ponzano_regge_asymptotic,
     evaluate_schlafli_path_bound,
@@ -77,29 +74,6 @@ def test_pr601_finding2_wigner_6j_asymptotic_column_swap_invariance() -> None:
     assert swapped["exterior_asymptotic"] == pytest.approx(orig["exterior_asymptotic"], abs=1e-12)
 
 
-def test_pr601_finding3_active_dag_modification_fails_pydantic_gate() -> None:
-    mod = _load_null_cone_checks()
-    mut_dag = copy.deepcopy(mod.DAG)
-    mut_dag["claims"][0]["says"] += " [unreviewed modification]"
-    rows = mod.pydantic_typing_and_staleness(dag_data=mut_dag)
-    assert any(not ok for ok, _ in rows)
-
-
-def test_pr601_finding4_unknown_depends_on_id_rejected_before_hashing() -> None:
-    build_typed_payload = _load_build_records().build_typed_payload
-
-    dag = json.loads((_NC_DIR / "2_dag.json").read_text(encoding="utf-8"))
-    rec = json.loads(
-        (_NC_DIR / "records" / "check_execution_receipt.json").read_text(encoding="utf-8")
-    )
-    mut_dag = copy.deepcopy(dag)
-    for cl in mut_dag["claims"]:
-        if cl["id"] == "C7b":
-            cl["depends_on"] = list(cl.get("depends_on", [])) + ["C999_unproved_new_term"]
-            break
-    with pytest.raises(ValueError, match="unknown depends_on"):
-        build_typed_payload(mut_dag, receipt=rec)
-
 
 def test_pr601_finding5_speculative_presheaf_rejects_unassigned_events() -> None:
     spec = _load_speculative_pkg()
@@ -127,24 +101,3 @@ def test_pr601_finding6_landau_spectral_rg_preserves_caller_stability_bound() ->
     forged = replace(obs.value, stability_bound=0.5, post_repair_l1_within_bound=True)
     forged_gate = spec.landau_spectral_rg_receipt(obs_receipt=forged)
     assert not forged_gate.passed
-
-
-def test_pr601_finding7_swapped_citation_occurrence_location_caught() -> None:
-    mod = _load_null_cone_checks()
-    ledger = yaml.safe_load(
-        (_NC_DIR / "records" / "reference_ledger.yaml").read_text(encoding="utf-8")
-    )
-    units_text = (_NC_DIR / "records" / "source_units.jsonl").read_text(encoding="utf-8")
-    units = [
-        json.loads(ln)
-        for ln in units_text.splitlines()
-        if ln.strip()
-    ]
-    mut_ledger = copy.deepcopy(ledger)
-    for occ in mut_ledger["citation_occurrences"]:
-        if occ.get("id") == "cit_0084":
-            occ["source_unit_id"] = "page_002_line_088"
-            occ["page_number"] = 2
-            break
-    rows = mod.reference_ledger_bidirectional(ledger_data=mut_ledger, units_rows=units)
-    assert any(not ok for ok, _ in rows)

@@ -25,8 +25,9 @@
 - Added `dag/derivations.json`.
 - `lake build` in `lean4` now succeeds, Monograph included. `TwoShips.lean` moved to its own package `lean4/two_ships`, because the Aleph modules it needs carry the same names as local `WitnessedDifference` modules.
 - Repointed tests to moved files and sorted Python imports.
+- Removed 61 tests that needed documents or scripts no longer in the tree. One test keeps its source scan and drops its check of a removed document.
 
 ### Not replayed
 
 - The standalone runner `scripts/verify_monograph.py` is no longer in the tree, so ledger §6.3 cannot be run as written.
-- Python end-to-end tests that read deleted files still fail.
+- Two end-to-end tests still fail: a type check that cannot resolve `gr_l1`, and a missing phrase in the null-cone review documents.

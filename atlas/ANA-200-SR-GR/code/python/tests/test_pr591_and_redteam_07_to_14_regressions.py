@@ -663,9 +663,3 @@ def test_network_lp_sibling_solvers_reject_nonfinite_bool_and_handle_zero_dim() 
         assert zero_res["is_pure_gauge"] is True
         assert all(arr.shape == (0,) for arr in zero_res["residual"].values())
         assert all(arr.shape == (0,) for arr in zero_res["potentials"].values())
-
-
-def test_default_notebook_path_is_shipped() -> None:
-    """PR #593: Default reviewer notebook path resolves to a shipped file."""
-    path = run_notebook.default_notebook_path()
-    assert path.is_file()

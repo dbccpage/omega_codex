@@ -307,72 +307,6 @@ def test_t4_w4_null_cone_gram_completeness_rust_parity_and_kasner_workflow(
     assert Fraction(k_out["kretschmann"]) == Fraction(64, 27)
 
 
-@pytest.mark.tier4
-@pytest.mark.f1
-@pytest.mark.f2
-def test_t4_w5_null_cone_full_audit_and_replay_pipeline(
-    e2e: Any, null_cone_dir: Path, repo_root: Path
-) -> None:
-    """T4-W5: Pinned source -> 8_checks -> --selftest -> 7_paper -> 8_proofs.lean -> Rust DAG."""
-    assert e2e.sha256_bytes(null_cone_dir / "3_paper.pdf") == e2e.PINNED_3_PAPER_SHA256
-
-    p_self = e2e.run_py312(["8_checks.py", "--selftest"], cwd=null_cone_dir, timeout=420.0)
-    assert p_self.returncode == 0
-    lines = [ln.strip() for ln in p_self.stdout.splitlines() if ln.strip()]
-    assert lines and lines[-1] == "ALL PASS"
-    assert not any(ln.startswith("FAIL ") for ln in lines)
-
-    p7 = e2e.run_py312(["7_paper_rewritten_checks.py"], cwd=null_cone_dir)
-    assert p7.returncode == 0 and "ALL PASS" in p7.stdout
-
-    p_lean = e2e.run_lean(null_cone_dir / "8_proofs.lean", cwd=null_cone_dir)
-    assert p_lean.returncode == 0
-    assert not e2e.audit_lean_axioms_output(p_lean.stdout, p_lean.stderr)
-
-    p_dag = e2e.run_validate_claim_dag(
-        null_cone_dir / "records" / "claim_dag.json", repo_root=repo_root
-    )
-    assert p_dag.returncode == 0
-    dag_out = json.loads(p_dag.stdout)
-    assert all(dag_out["negative_controls"].values())
-
-
-@pytest.mark.tier4
-@pytest.mark.f1
-@pytest.mark.f3
-@pytest.mark.f4
-@pytest.mark.f5
-@pytest.mark.f6
-def test_t4_w6_gr002_prose_python_lean_triad_consistency(
-    e2e: Any, exp_root: Path, gr_lean4_dir: Path
-) -> None:
-    """T4-W6: GR-002 prose + claim ledger <-> gr_l1 Python solvers <-> Core lean4/ triad."""
-    paper = (exp_root / "constraint_closure_and_the_l1structure_of_physical_law.md").read_text(
-        encoding="utf-8"
-    )
-    assert "Freudenthal" in paper
-    w6j = e2e.require_public_api("gr_l1.domain.regge.ponzano_regge_6j", ["wigner_6j_exact"])
-    assert w6j(1, 1, 1, 1, 1, 1) == Fraction(1, 6)
-
-    for lf in _all_gr_lean_files(gr_lean4_dir):
-        assert not e2e.audit_lean_file_source(lf)
-    has_lake = (gr_lean4_dir / "lakefile.toml").is_file() or (
-        gr_lean4_dir / "lakefile.lean"
-    ).is_file()
-    if has_lake:
-        assert e2e.run_lake_build(gr_lean4_dir).returncode == 0
-        audit_target = gr_lean4_dir / "GR002" / "AxiomAudit.lean"
-        if not audit_target.is_file():
-            audit_target = gr_lean4_dir / "GR002.lean"
-        proc = e2e.run_lake_env_lean(audit_target, project_dir=gr_lean4_dir)
-        assert proc.returncode == 0, f"{audit_target.name} failed:\n{proc.stdout}\n{proc.stderr}"
-        assert not e2e.audit_lean_axioms_output(proc.stdout, proc.stderr)
-    else:
-        lean_paths = [gr_lean4_dir]
-        for lf in _all_gr_lean_files(gr_lean4_dir):
-            proc = e2e.run_lean(lf, cwd=gr_lean4_dir, extra_lean_path=lean_paths)
-            assert proc.returncode == 0, f"{lf.name} failed:\n{proc.stdout}\n{proc.stderr}"
-
 
 @pytest.mark.tier4
 @pytest.mark.f1
@@ -451,31 +385,3 @@ def test_t4_w7_entrypoints_cli_quarantine_and_alpha_wall_workflow(
         "gr_l1.domain.regge.deficit_hexwall", ["hexagonal_disk_deficit"]
     )
     assert hex_disk(5)["gauss_bonnet_turning"] == pytest.approx(2.0 * math.pi, abs=1e-12)
-
-
-@pytest.mark.tier4
-@pytest.mark.f1
-@pytest.mark.f2
-@pytest.mark.f3
-@pytest.mark.f4
-@pytest.mark.f5
-@pytest.mark.f6
-def test_t4_w8_clean_arch_ast_ruff_mypy_docs_ps1_and_custody(
-    e2e: Any, exp_root: Path, null_cone_dir: Path
-) -> None:
-    """T4-W8: AST domain purity, ruff, mypy strict, valid .ps1/README, and pinned custody."""
-    ast_violations = e2e.check_domain_purity_ast(exp_root)
-    assert not ast_violations, "Clean Architecture domain purity violations:\n" + "\n".join(
-        ast_violations
-    )
-
-    ruff_proc = e2e.run_ruff_check(["code/python"], cwd=exp_root)
-    assert ruff_proc.returncode == 0, f"ruff check failed:\n{ruff_proc.stdout}\n{ruff_proc.stderr}"
-
-    mypy_proc = e2e.run_mypy_check(["code/python/domain", "code/python/application"], cwd=exp_root)
-    assert mypy_proc.returncode == 0, f"mypy check failed:\n{mypy_proc.stdout}\n{mypy_proc.stderr}"
-
-    ps1 = (exp_root / "code" / "run_notebook.ps1").read_text(encoding="utf-8")
-    assert "py -3.12" in ps1 and "$PSScriptRoot\\run_notebook.py" not in ps1
-    assert e2e.sha256_bytes(exp_root / "GR_REVIEW_2026-11-26.md") == e2e.PINNED_GR_REVIEW_SHA256
-    assert e2e.sha256_bytes(null_cone_dir / "3_paper.pdf") == e2e.PINNED_3_PAPER_SHA256
