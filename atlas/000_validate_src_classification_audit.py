@@ -5,7 +5,12 @@ Usage (from anywhere inside the repository):
     python3 atlas/000_validate_src_classification_audit.py              # validate
     python3 atlas/000_validate_src_classification_audit.py --self-test  # negative controls
 
-Standard library only. Needs the pinned commit to be present in the local clone.
+The snapshot is the merge of two pinned commits: a branch that adds files under src/
+and the main commit it is merged with. git merge-tree rebuilds that tree, so nothing
+has to be committed to reproduce it.
+
+Standard library only. Needs git 2.38 or later and both pinned commits in the local
+clone (git fetch origin added-oe-v0.2-files-to-src main).
 AuthorityEffect: None.
 """
 import collections
@@ -17,7 +22,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 AUDIT = HERE / "000_SRC_CLASSIFICATION_AUDIT.json"
-PINNED = "ce25cb7930a28ee860edae25bc2bc8c91d549684"
+PINNED = "1f6078e4b9e5802eb1c8c003539c30372b10cc38"  # branch added-oe-v0.2-files-to-src
+MERGED_WITH = "a98186ae39a7c172cd80e2054c324256694a5494"  # main
 
 PROGRAMMES = {"MATH", "PHYSICS", "WOLAND", "COGOPS", "EIS", "PCIV", "SYMBOL_GAME", "OPERADS", "WDP",
               "DDC", "PRIME_ALGOS", "LGGR", "CODA", "OEOS", "PAPER", "OTHER"}
@@ -32,6 +38,10 @@ RELOCATIONS = {"MOVE_TO_PROGRAMME", "MOVE_TO_PAPER"}
 
 def git(*args):
     return subprocess.run(["git", "-C", str(HERE), *args], capture_output=True, check=True).stdout
+
+
+def merged_tree():
+    return git("merge-tree", "--write-tree", MERGED_WITH, PINNED).split()[0].decode()
 
 
 def snapshot(commit):
@@ -57,8 +67,10 @@ def validate(doc, src, whole, atlas):
     def bad(check, message):
         errors.append(f"[{check}] {message}")
 
-    if doc.get("source_commit") != PINNED:
-        bad(7, "source_commit is not the pinned commit")
+    if doc.get("source_commit") != PINNED or doc.get("merged_with") != MERGED_WITH:
+        bad(7, "source_commit or merged_with is not the pinned commit")
+    if doc.get("source_tree") != merged_tree():
+        bad(7, "source_tree is not the merge of the pinned commits")
     files = doc["files"]
     locations = [r["location"] for r in files]
     for path, n in collections.Counter(locations).items():
@@ -144,6 +156,7 @@ def self_test(doc, src, whole, atlas):
         ("invalid disposition", 5, lambda d: d["files"][0].update(disposition="DELETE")),
         ("invalid confidence", 6, lambda d: d["files"][0].update(confidence="CERTAIN")),
         ("wrong object id", 7, lambda d: d["files"][0].update(git_object_id="0" * 40)),
+        ("wrong source tree", 7, lambda d: d.update(source_tree="0" * 40)),
         ("wrong name", 8, lambda d: d["files"][0].update(name="x")),
         ("unknown atlas owner", 9, lambda d: d["files"][0].update(atlas_owner="atlas/ANA-777-NONE")),
         ("paper without owner", 10, lambda d: d["files"][paper].update(atlas_owner=None, review_required=False)),
@@ -166,7 +179,7 @@ def self_test(doc, src, whole, atlas):
 
 def main():
     doc = json.loads(AUDIT.read_text(encoding="utf-8"))  # check 1
-    src, whole, atlas = snapshot(PINNED)
+    src, whole, atlas = snapshot(merged_tree())
     errors = validate(doc, src, whole, atlas)
     if "--self-test" in sys.argv[1:]:
         if errors:
