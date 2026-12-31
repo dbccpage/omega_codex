@@ -17704,5 +17704,3 @@ date: "2026-11-02 · candid · for Threads planning, not for posting as-is"
 # 6. What we do not have
 
 No refutation of Everett; no finite countermodel to a named Deutsch–Wallace premise (B2 of the assessment suggests none exists over $\mathbb Q$, $\mathbb Q(i)$ or real-closed fields, apart from branching indifference itself); no engagement yet with Sebens–Carroll's epistemic separability principle, which is the premise critics target; and no finite statement about emergence of quasi-classical branches beyond "record overlaps are small, not zero". Checked on 2026-11-02: the Deutsch quotations (via the passage recorded in `double_slit_research_receipt.md`), Everett's note added in proof, DeWitt 1970, Bao–Carroll–Singh 2017, Carroll–Singh 2021, Sebens–Carroll 2018. Not yet checked against a printed source: the exact wording and primary source of Wheeler's withdrawal, and page-level citations for Kent 2010, Albert 2010, Dizadji-Bahmani 2015 and Mandolesi 2019. Verify those before posting.
-
-
