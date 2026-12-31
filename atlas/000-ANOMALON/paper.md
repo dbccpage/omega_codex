@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.10 (2026-12-31), corrected against the Lean statements.
+**AuthorityEffect:** None. **Version:** 1.11 (2026-12-31), corrected against the Lean statements.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md)
 
 ## The question
@@ -78,6 +78,18 @@ exactly ([ANM-124](paper_claim_ledger.md#anm-124)). For constraints that each re
 finite part solvable is enough ([ANM-121](paper_claim_ledger.md#anm-121)). A verdict that ignores relabeling sees only orbits
 ([ANM-101](paper_claim_ledger.md#anm-101), [ANM-031](paper_claim_ledger.md#anm-031)).
 
+**Contracts that assume each other.** Components that each rely on the promises of the others may be combined
+when every promise is a nonempty safety property, reaches one step further than what it relies on, and the
+premise is checked on prefixes ([ANM-134](paper_claim_ledger.md#anm-134)). Checked on whole traces only, the premise is enough
+for two components and not for three. The class cannot be enlarged ([ANM-135](paper_claim_ledger.md#anm-135)), and promises that are sound
+together need not be sound alone ([ANM-136](paper_claim_ledger.md#anm-136)). Contracts for a goal exist exactly when the closures
+of the components meet inside it, so always for components that are safety properties ([ANM-137](paper_claim_ledger.md#anm-137)).
+If contracts may mention shared variables only, this still holds for finite value sets and goals about those
+variables ([ANM-138](paper_claim_ledger.md#anm-138)). The delay can be any well founded order on events ([ANM-139](paper_claim_ledger.md#anm-139)). When every
+step loses a little, the loss grows at the mean of the two largest rates, not at the largest
+([ANM-140](paper_claim_ledger.md#anm-140)). For finite automata all premises are decided, with a trace or a word when one fails
+([ANM-141](paper_claim_ledger.md#anm-141)). Rules of this kind are known from model checking.
+
 ## 7. Learning and judging evidence
 
 Monotone learning over finitely many facts stops ([ANM-023](paper_claim_ledger.md#anm-023), [ANM-024](paper_claim_ledger.md#anm-024)). Success on
@@ -98,6 +110,17 @@ result, and none stands in for the next.
 | Acquire | A target becomes reachable exactly when every excluding invariant is broken ([ANM-016](paper_claim_ledger.md#anm-016)) | A least addition ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)) |
 | Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
 | Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)), and an exact test for ending when repair changes the menu or the state ([ANM-129](paper_claim_ledger.md#anm-129), [ANM-131](paper_claim_ledger.md#anm-131)) | The measures the test asks for, except by search on a finite set ([ANM-133](paper_claim_ledger.md#anm-133)) |
+
+**What a paid discovery buys later.** Fix an unknown report on n ≥ 1 cases. Each question asks whether a
+total demand can be decoded on its realized reports. Keep the join of honest failure witnesses and the meet
+of confirmed demand kernels. Their rank gap bounds the remaining calls, at most n − 1 from scratch.
+If a repair changes the report on the same cases, justify the new bounds and charge any increase in the
+gap ([ANM-126](paper_claim_ledger.md#anm-126)). With verdicts alone, certifying every proper Boolean cut
+as obstructed on a constant report takes 2^(n−1) − 1 calls. With witnesses, repeatedly asking for the lower
+endpoint needs at most one confirmation ([ANM-127](paper_claim_ledger.md#anm-127)). The call ceiling can
+fall while a particular stream costs more. Pairwise questions have a different bound
+([ANM-128](paper_claim_ledger.md#anm-128)). The [review](docs/ANSWER.md) compares the costs of asking,
+testing the stored bounds and evaluating the report directly.
 
 **When repair changes its own measure.** Each stage can make finite progress and the whole still go round
 forever, even if a menu change touches nothing but the menu ([ANM-131](paper_claim_ledger.md#anm-131)). What has to be compared is not one
@@ -173,8 +196,8 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 128 |
-| Backed by Lean core code | 108 |
+| Claims | 139 |
+| Backed by Lean core code | 119 |
 | Backed by Lean with Mathlib v4.35.0 | 16 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
@@ -186,7 +209,7 @@ sentence with the types it cites and corrected 23 of them or their terms. Six fi
 
 ## Open work
 
-- [Fifteen further problems](docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133).
+- [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133). Target 035 is answered by [ANM-134](paper_claim_ledger.md#anm-134) to [ANM-141](paper_claim_ledger.md#anm-141).
 - Recover or retire the six fragments listed in [lean4](lean4/README.md#not-built).
 - Bridge theorems for the four pairs of files that repeat each other (see the [audit](docs/audit_001.md#duplicates)).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
