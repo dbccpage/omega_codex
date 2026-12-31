@@ -638,19 +638,17 @@ pub fn export_records(
     cmd.env("LEAN_PATH", lean_path);
     cmd.stdin(Stdio::null()).stdout(out).stderr(err);
     own_process_group(&mut cmd);
+    crate::infrastructure::memory_cap::wait_for_child_headroom(timeout);
     let mut child = cmd.spawn().map_err(|e| format!("exporter spawn failed: {e}"))?;
     let deadline = Instant::now() + timeout;
-    let status = loop {
-        match child.try_wait().map_err(|e| e.to_string())? {
-            Some(st) => break st,
-            None if Instant::now() >= deadline => {
-                kill_tree(&mut child);
-                return Err(format!("{tag} export timed out after {} s", timeout.as_secs()));
-            }
-            None => std::thread::sleep(Duration::from_millis(50)),
-        }
+    let status = match wait_capped(&mut child, deadline, Duration::from_millis(50)).map_err(|e| e.to_string())? {
+        Ok(Some(st)) => st,
+        Ok(None) => return Err(format!("{tag} export timed out after {} s", timeout.as_secs())),
+        Err(rss) => return Err(crate::infrastructure::memory_cap::child_kill_detail(&format!("{tag} exporter"), rss)),
     };
-    let err_text = fs::read_to_string(&err_path).unwrap_or_default();
+    let err_text = fs::File::open(&err_path)
+        .map(|f| String::from_utf8_lossy(&read_stderr_bounded(f)).into_owned())
+        .unwrap_or_default();
     if !status.success() {
         let tail: String = err_text.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
         return Err(format!("{tag} export exited with {status}: {tail}"));
@@ -665,6 +663,7 @@ pub fn export_records(
         let rec = parse_json_bounded(&line, MAX_JSON_DEPTH)
             .map_err(|e| format!("{tag} export line {}: {}", i + 1, e.detail))?;
         set.records.push(rec);
+        crate::infrastructure::memory_cap::guard("replay binding").map_err(|e| e.detail)?;
     }
     for line in err_text.lines() {
         let t = line.trim();

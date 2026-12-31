@@ -22,13 +22,13 @@ stderr (Rust).
 | Rust heap | counting allocator; soft line 80% of (cap - SQLite share), hard line = cap - SQLite share |
 | SQLite | quarter of cap, max 1 GiB: `PRAGMA hard_heap_limit`, page cache half of that, temp files for sorts; `SQLITE_NOMEM` -> `memory-cap-exceeded` |
 | resident set | soft checks also stop at 90% of cap RSS (Linux `/proc`, Windows working set); spills call `malloc_trim` |
-| children (Lean exporter, replay verifier) | sampled every 100 ms; parent heap + all children > cap kills the largest child (`exporter-memory-cap`); new children wait for 25% headroom |
+| children (Lean exporter, replay verifier; not the `lake build` of a trim check) | sampled every 100 ms; parent heap + all children > cap kills the largest child (`exporter-memory-cap`); new children wait for 25% headroom |
 
 Outcomes, never an abort:
 
 | Command | Under pressure |
 |---|---|
-| `ingest` | spills (commit open batch, drop caches, return pages); admits each record at 40x its line length (measured); stops with resumable `budget_exhausted` `max_memory`, `counted_as: committed` |
+| `ingest` | spills (commit open batch, drop caches, return pages); admits each record at 40x its line length (measured); stops with resumable `budget_exhausted` `max_memory`, `counted_as: committed-unpublished` (readers see the rows once a resumed run completes) |
 | `dag-stats` | `budget_exhausted` `max_memory` (whole-input DAG cannot spill) |
 | `normal-forms`, `axiom-census`, `audit`, `mine-schemas`, `sync`, `detect`, `generalize` | refusal `memory-cap-exceeded`, exit 11 |
 | whole-file reads (`account`, `archive-statements`, replay rows) | refused before reading if the file cannot fit |

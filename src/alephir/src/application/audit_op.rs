@@ -248,13 +248,7 @@ fn hash_file(path: &Path) -> Result<InputFile, EngineError> {
         total += n as u64;
     }
     let sha256: String = h.finalize().iter().map(|b| format!("{b:02x}")).collect();
-    Ok(InputFile {
-        kind: "file".into(),
-        path: path.display().to_string(),
-        sha256,
-        bytes: total,
-        snapshot: None,
-    })
+    Ok(InputFile { kind: "file".into(), path: path.display().to_string(), sha256, bytes: total, snapshot: None })
 }
 
 fn write_atomic(path: &Path, bytes: &[u8]) -> Result<String, EngineError> {

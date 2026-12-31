@@ -2044,7 +2044,7 @@ fn run_archive_statements(args: &[String]) -> ExitCode {
             clear(&out);
             return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(
                 aleph_ir::outcome::RefusalReason::new(memory_cap::REFUSAL_CODE, e.to_string()),
-            )));
+            )))
         }
         Err(e) => {
             clear(&out);
