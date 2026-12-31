@@ -65,7 +65,7 @@ FDA organizes the movement from a proposal to a finite packet, verifier result, 
 Analogies only.
 
 - [Genesis Level 15](../../ANA-000-ALEPH/levels/gen/15_progress_licensing_contract.md) describes a reference implementation that binds execution licenses to their inputs, and says identity of the authority remains the consumer's obligation.
-- [Genesis Level 80](../../ANA-000-ALEPH/levels/gen/80_scoped_authorization_invariants.md) proves that certain all-event invariants are constant on reachable states, and says this does not authenticate a license.
+- [Genesis Level 80](../../ANA-000-ALEPH/levels/gen/80_scoped_authorization_invariants.md) reports that an invariant kept by every event is constant on reachable states, and says this does not authenticate a license.
 - [Domain D of the four domains](../../../omega_engine_operads/skills/governance-pfp/references/two_object_identity_and_four_domains.md) declares that local receipts never confer authority.
 
 ---

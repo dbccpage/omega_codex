@@ -1,17 +1,18 @@
 # Audit 002 of Anomalon: repairs of the open findings
 
-**AuthorityEffect:** None. **Date:** 2026-12-31. **Verdict:** the open findings that were repairs are closed. The open mathematics stays open.
+**AuthorityEffect:** None. **Date:** 2026-12-31. **Verdict:** the bridges, Aleph's default target,
+the level notes and one failing test are repaired. Four other items and the open mathematics stay open.
 **Follows:** [audit 001](audit_001.md)
 
-Three model subagents (Claude Sonnet 5.6) did the repairs. A separate reviewer (Claude Opus 5.6) then compared the
-finished work with the Lean types. Both are the same family of model, so this is not an independent human review.
+Three model subagents (Claude Sonnet 5.6) did the repairs. A separate reviewer (Claude Opus 5.6) then read the new Lean
+files, every ledger row, the level notes and the paper against the Lean types. It found further errors, listed below. Both are the same family of model, so this is not an independent human review.
 No tool here compares an English sentence with a theorem.
 
 ## Outcome of each open item
 
 | Item in audit 001 | Now | Evidence |
 |---|---|---|
-| AUD-026, four pairs matched by reading | Closed for the main theorems, with limits below | [ANM-126](../paper_claim_ledger.md#anm-126) to [ANM-129](../paper_claim_ledger.md#anm-129) |
+| AUD-026, four pairs matched by reading | Closed for the theorems named in the bridges, with limits below | [ANM-126](../paper_claim_ledger.md#anm-126) to [ANM-129](../paper_claim_ledger.md#anm-129) |
 | AUD-031, start word in Aleph | Closed by another route. The original statement stays open | [ANM-130](../paper_claim_ledger.md#anm-130) |
 | AUD-030, Aleph's default target | Closed. It builds | `lake build` in `fm/lean`, 145 jobs |
 | AUD-023, six fragments | Open. Each file now says at its top that it does not compile and proves nothing | [list](../lean4/README.md#not-built) |
@@ -25,8 +26,8 @@ No tool here compares an English sentence with a theorem.
 
 ## Limits of the bridges
 
-- **What is derived.** Each bridge ends with checks that the derived theorem has the same type as the original. The
-  declarations that are not derived are listed at the top of each file.
+- **What is derived.** Theorems whose names end in `_from_core`. Each bridge ends with checks that they have the types of the
+  originals, and says at its top what is not derived.
 - **Lowest universe.** The core files on gluing, repair and games are stated for types in `Type`. The derived theorems
   hold there. For larger universes the Mathlib files rest on their own proofs.
 - **Searches.** The core search and the `Finset` search agree in least cost, or both find nothing, when the core search
@@ -36,8 +37,9 @@ No tool here compares an English sentence with a theorem.
 
 ## Limits of ANM-130
 
-- It is about one fixed rule set over a finite alphabet, under any numbering of the alphabet.
-- The rule set comes from a universal machine that Mathlib shows to exist. No program here prints its rules.
+- It is about one fixed rule set and a finite set of marks closed under it, under any numbering of those marks.
+- The rules are defined without choice. The finite set of marks and the start state depend on a universal code that
+  Mathlib shows to exist, and no program here lists that set.
 - The question decided is whether *some* word that allows no further step can be reached.
 - The term `Computable startWord` in Aleph is not proved. `startWord` picks a word by choice. The new file replaces it
   by a computed coded word that reaches a final word exactly when the original does.
@@ -61,13 +63,35 @@ Each note says near its top what is proved.
 | All | Links to Genesis and MSS levels as if they supported the claims | Reading links or analogies, with what the linked page says |
 | All | Lean proofs cited in a file that is not in the repository | [LevelClaims.lean](../lean4/LevelClaims.lean) and [LevelClaimsMathlib.lean](../lean4/LevelClaimsMathlib.lean) |
 
+## Errors in the ledger and paper that audit 001 had passed
+
+| Place | Was | Now |
+|---|---|---|
+| ANM-010 | Joint answers are checked in ANM-106 | In ANM-059 |
+| ANM-011 | A target is reachable exactly when a certificate exists | It is *not* reachable exactly when one exists, from a protected start |
+| ANM-014 | All states | Protected states |
+| ANM-017 | More seeds can remove a protected result | An operation can leave a larger set while it stays inside a smaller one |
+| ANM-019 | Every relation contains a largest congruence | Every equivalence relation does |
+| ANM-023 | Growing knowledge becomes complete | A bound on the number of strict gains |
+| ANM-052 | Pairwise faithful parts | Parts that are each faithful |
+| ANM-060 | Greedy removal reaches a minimal subset | A minimal subset exists |
+| ANM-091 | The converse fails | It fails when only monotone transformations are considered |
+| ANM-002, 007, 044, 045, 047, 099 | Terms missing or in conflict | Terms stated |
+| ANM-067, 077 | One half without a cited theorem | Theorem cited |
+| ANM-041 | Three parts, evidence for one | Says that no theorem is cited for the first two |
+| Paper, sections 3, 6, 7 and 8 | Certificates of reachability; gluing fails on cycles; two cases; no finite set of tests is enough | Certificates of failure; can fail; cases; not while a case is untested |
+| Paper, v0.2.0 part | Two files said to be in the tree, two line counts | Marked as recorded at the time |
+
 ## Seen outside this folder, not changed
 
-- `atlas/ANA-100-CODA/lean4` holds one file, `Coda.lean`, with no build target. Its ledger marks CODA-01 to 04, 07, 08 and 11
-  as `PROVED_LOCAL` and links them to files that are not there. The proofs in this folder cover those seven.
+- `atlas/ANA-100-CODA/lean4` holds one file, `Coda.lean`, with no build target. Its ledger marks CODA-01 to 04, 07 and 08
+  as `PROVED_LOCAL` and CODA-11 as `DECLARED_POLICY`, and links the proofs of all seven to files that are not there. The proofs in this folder cover those seven.
 - In the CODA paper, the theorem cited for Policy 8.3 states much less than the sentence. Its ledger and Policy 8.7 disagree on CODA-25.
-- Three CODA diagrams disagree with the corrected notes: `coda_03` (over the rationals), `coda_04` (no floating point numbers) and `coda_06` (4 local).
-- Aleph has many files outside its default target that do not build, among them `Aleph.Sciences` and all of `AnomalonCosmosStudies`.
+- Four CODA diagrams disagree with the corrected notes: `coda_03` (over the rationals), `coda_04` (no floating point numbers), `coda_06` (4 local) and
+  `coda_07` (parentheses missing in $(L_N + R_N)/2$).
+- Aleph has many files outside its default target that do not build, among them `Aleph.Sciences`. The target `AnomalonCosmosStudies`
+  points at a folder that does not exist.
+- `docs/coverage_ledger.md` and `docs/change_register.md` were removed from main on 2026-12-31. Links here now point at their last version in Git history.
 
 ## Checks
 

@@ -42,7 +42,7 @@ assignment space ([ANM-062](paper_claim_ledger.md#anm-062), [ANM-063](paper_clai
 
 ## 3. Paths and games
 
-Protected reachability has certificates and a cut law for added capabilities
+Failure of protected reachability has certificates, and added capabilities obey a cut law
 ([ANM-011](paper_claim_ledger.md#anm-011), [ANM-012](paper_claim_ledger.md#anm-012), [ANM-068](paper_claim_ledger.md#anm-068), [ANM-013](paper_claim_ledger.md#anm-013), [ANM-069](paper_claim_ledger.md#anm-069)). Against an adversary, the sure-win region is
 a least fixed point with a matching trap ([ANM-014](paper_claim_ledger.md#anm-014), [ANM-070](paper_claim_ledger.md#anm-070), [ANM-072](paper_claim_ledger.md#anm-072)). The terms must
 require every action to have an outcome ([ANM-071](paper_claim_ledger.md#anm-071)). A player who cannot see the
@@ -69,7 +69,7 @@ two computations needs a specific interface summary ([ANM-022](paper_claim_ledge
 
 ## 6. Local pieces and the whole
 
-Local answers glue on trees and under running intersection, and fail on cycles
+Local answers glue on trees and under running intersection, and can fail on cycles
 ([ANM-037](paper_claim_ledger.md#anm-037), [ANM-046](paper_claim_ledger.md#anm-046), [ANM-092](paper_claim_ledger.md#anm-092), [ANM-093](paper_claim_ledger.md#anm-093), [ANM-097](paper_claim_ledger.md#anm-097)). A map can hide an incompatibility that was
 there before it ([ANM-094](paper_claim_ledger.md#anm-094)). A fixed table of correlations can have no local
 account at all ([ANM-099](paper_claim_ledger.md#anm-099)), and for balanced tables its distance to the nearest local one is known
@@ -91,7 +91,7 @@ result, and none stands in for the next.
 
 | Step | What is proved | What it does not give |
 |---|---|---|
-| Detect a failure | Two cases with one report and no common answer ([ANM-049](paper_claim_ledger.md#anm-049)) | Which capability is missing |
+| Detect a failure | Cases with one report and no common answer ([ANM-049](paper_claim_ledger.md#anm-049)) | Which capability is missing |
 | Certify it | A minimal obstruction, a trap or a balance certificate ([ANM-005](paper_claim_ledger.md#anm-005), [ANM-014](paper_claim_ledger.md#anm-014), [ANM-057](paper_claim_ledger.md#anm-057)) | A certificate in a language fixed in advance |
 | Remove it | Hitting every minimal obstruction is enough for a goal that survives additions ([ANM-005](paper_claim_ledger.md#anm-005)) | Protected states kept, or an order in which steps run ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-067](paper_claim_ledger.md#anm-067)) |
 | Acquire | A target becomes reachable exactly when every excluding invariant is broken ([ANM-016](paper_claim_ledger.md#anm-016)) | A least addition ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)) |
@@ -145,8 +145,8 @@ no best law. One added test repairs it, and the join of the two is the only
 repair that certifies nothing new. The target itself, "`op 0` is an
 involution", is the largest repair ([ANM-118](paper_claim_ledger.md#anm-118),
 [ANM-120](paper_claim_ledger.md#anm-120)). The join needs only the verdict
-"sound or not" for each listed test. No finite set of passed cases gives that
-verdict ([ANM-119](paper_claim_ledger.md#anm-119)).
+"sound or not" for each listed test. Passed cases do not give that
+verdict while some case is left untested ([ANM-119](paper_claim_ledger.md#anm-119)).
 
 This gives a rule for reuse:
 
@@ -172,9 +172,9 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
-sentence with the types it cites and corrected 23 of them or their terms. Six files in
+sentence with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more. Six files in
 [lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
-Six files with Mathlib repeat results of core files. For each pair the main theorems now follow from the core
+Six files with Mathlib repeat results of core files. For each pair the theorems named in the bridge now follow from the core
 ([ANM-125](paper_claim_ledger.md#anm-125) to [ANM-129](paper_claim_ledger.md#anm-129)); three of the pairs only for types in the lowest universe.
 
 ## Open work
@@ -192,7 +192,8 @@ Six files with Mathlib repeat results of core files. For each pair the main theo
 ## The first formalization (v0.2.0)
 
 This part was the separate v000 paper (status `DRAFT`, Lean 4.35.0, `Init` only, no Mathlib).
-Its section numbers are kept, and its build counts are those recorded at the time.
+Its section numbers are kept. Its build counts, line counts and file paths are those recorded at the time; some of those files
+have since been moved, changed or removed.
 
 ### 1. Terms, Scope, and Summary
 
@@ -210,14 +211,14 @@ The initial formalization performed four operations on the Anomalon Foundations 
 1. **What it supports.** The current package adds arbitrary-carrier fixed points, finite sure-winning belief policies, conditional finite FDP bounds, and a bounded-width solver that builds its own bag tables from a supplied decomposition. It also includes the Fugu 001–006 integration and checks the Semi-Thue simulation used in the CM28 reduction.
 2. **Where the terms matter.** Gluing assumes running intersection and edge coverage. Sure winning requires every feasible observation branch to progress. The FDP mean bounds require the stated support and gate conditions, and the finite e-value bound assumes the stated weighted mean bound.
 3. **Countermodels and source.** The [claim ledger](paper_claim_ledger.md) records the witnesses and exact axiom dependencies. The Fugu receipt (`fugu_integration_001_receipt.md`, not in the repository) records the integrated derivations.
-4. **Open measurements and proofs.** CM28 still needs an effective universal machine construction for an unconditional undecidability result in the core package. With Mathlib, Aleph has one for a fixed rule set ([ANM-130](paper_claim_ledger.md#anm-130)). CM27 has hash-verified historical token and lexical records, and semantic acceptance measurements remain open. The companion Rust parity crate remains deferred.
+4. **Open measurements and proofs.** CM28 still needs an effective universal machine construction for an unconditional undecidability result in the core package. With Mathlib, Aleph has an unconditional undecidability result for one fixed rule set ([ANM-130](paper_claim_ledger.md#anm-130)); its universal code is shown to exist and is not constructed. CM27 has hash-verified historical token and lexical records, and semantic acceptance measurements remain open. The companion Rust parity crate remains deferred.
 
 
 ### 2. Independent Audit of Pass-1 and Aleph Deduplication
 
 #### 2.1 Committed Pass-1 Retrieval and Audit (`task-117`)
 
-No standalone "Antigravity" branch existed locally or on `origin`. The committed pass-1 work resides in commit `cadf195c021cbc5bb5897ba9043978b64ba6c294` (ancestor of `3530d12362`) as `001_monotone_acquisition.{lean,md}`, preserved untouched under `lean4/`.
+No standalone "Antigravity" branch existed locally or on `origin`. The committed pass-1 work resides in commit `cadf195c021cbc5bb5897ba9043978b64ba6c294` (ancestor of `3530d12362`) as `001_monotone_acquisition.{lean,md}`, no longer in the current tree.
 
 Evaluating the untouched file with monolithic `import Mathlib` timed out past 60s (`task-64`). Checking a scratch copy with narrowed imports (`Mathlib.Data.Finset.Powerset`, `Mathlib.Data.Fintype.Basic`, `Mathlib.Tactic.ByContra`) against cached Mathlib `v4.36.0` exited `1` with 5 elaboration errors:
 
@@ -233,7 +234,7 @@ Those 5 errors caused `sorryAx` to appear on `minimal_edges_of_hitting_represent
 
 Pass-1 redefined 7 items already present in Mathlib (`ProperSubset`, `UpwardClosed`, `Intersects`, `AreDisjoint`, `IsClutter`, copy-pasted `exists_max_card`/`exists_min_card`, and `univ_sdiff_sdiff_cancel`). Rather than pulling monolithic Mathlib into `AnomalonV000`, `Core.lean` implements a compact, executable `Init`-only `BitSet n` library with one parametric `exists_extremal_list`.
 
-Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, `Aleph.Refinement`, `Aleph.Discovery.Pfp.{FutureTable,OperadicInterface,DetectorCustody}`, `AlephCore.{TwoRulesObstructionAlgebra,RepairMinimality,OperadAndLocalBounds,ExecutableObstructionSearch}`, `Anomalon.Interaction`) are cross-referenced in `docs/coverage_ledger.md` §4 rather than duplicated.
+Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, `Aleph.Refinement`, `Aleph.Discovery.Pfp.{FutureTable,OperadicInterface,DetectorCustody}`, `AlephCore.{TwoRulesObstructionAlgebra,RepairMinimality,OperadAndLocalBounds,ExecutableObstructionSearch}`, `Anomalon.Interaction`) are cross-referenced in the [coverage ledger](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/coverage_ledger.md) §4 rather than duplicated.
 
 
 ### 3. Compressed Shared Core (`AnomalonV000.Core`)

@@ -29,7 +29,7 @@ source_paths:
 
 The diagram is a schematic. It is not evidence for any claim on this page.
 
-FOC outcomes can be independently verified by supplying a matching **dual witness** that certifies the primal repair is optimal.
+A claimed value of $\Phi_1$ can be checked by supplying a matching **dual witness**. The same theorem with $a_2$ in place of $d_0$ checks $\Gamma_2$. That a matching witness always exists is not proved here.
 
 ---
 

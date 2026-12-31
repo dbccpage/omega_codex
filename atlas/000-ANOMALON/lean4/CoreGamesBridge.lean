@@ -11,7 +11,8 @@ AuthorityEffect: None.
 `GeneralRepairAndGames.lean` states finite-branching games without Mathlib: the successors of an
 action are a `List`. `AdversarialRepair.lean` states them with a `Finset`. This file translates
 arenas in both directions and derives Mathlib-side theorems from the core ones. The core theorem
-occurs in each derivation.
+occurs in each derivation. The Mathlib-side definition `memoryless` itself uses
+`exists_rank_decreasing_action`, so statements about `memoryless` mention that proof.
 
 `Matches m c` says that a `Finset` arena and a `List` arena have the same enabled actions, safe
 states, target states and successor members. `toCore` turns any `Finset` arena into a matching
@@ -213,11 +214,15 @@ theorem oneStep_iff (x : X) (a : A) :
   exact good_iff h x a c.target
 
 theorem rank_eq (x : X) : m.rank x = G.rank c x := by
+  classical
   by_cases hx : x ∈ m.winning
   · have hc : G.winning c x := (mem_winning_iff h x).1 hx
-    apply Nat.le_antisymm
-    · exact m.rank_le_of_mem_win ((mem_win_iff h _ x).2 (G.mem_win_rank c hc))
-    · exact G.rank_le_of_mem_win c ((mem_win_iff h _ x).1 (m.mem_win_rank hx))
+    have hm : ∃ n, x ∈ m.win n := hx
+    unfold AdversarialRepair.Arena.rank
+    rw [dite_eq_left hm]
+    exact Nat.le_antisymm
+      (Nat.find_min' hm ((mem_win_iff h _ x).2 (G.mem_win_rank c hc)))
+      (G.rank_le_of_mem_win c ((mem_win_iff h _ x).1 (Nat.find_spec hm)))
   · have hm : ¬ ∃ n, x ∈ m.win n := hx
     have hc : ¬ ∃ n, G.win c n x := fun hw => hx ((mem_winning_iff h x).2 hw)
     unfold AdversarialRepair.Arena.rank AnomalonV000.GeneralRepairAndGames.Arena.rank

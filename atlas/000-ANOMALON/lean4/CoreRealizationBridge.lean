@@ -31,6 +31,9 @@ Differences in terms:
 
 Not proved here: transfer of the weighted statements, of the core executable
 enumeration as a `Finset` program, or of the core uniqueness up to bijection.
+Also not derived: `exists_maximal_compatible`, `canonical_realizes_set`,
+`arbitrary_minimal_obstruction_arity`, and the lemmas on empty and singleton
+families.
 -/
 
 namespace CoreRealizationBridge

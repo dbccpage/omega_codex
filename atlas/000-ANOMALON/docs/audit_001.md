@@ -39,6 +39,9 @@ covered: no ledger claim cites them.
 | Not listed though proved | 5 | 0 |
 | Files that do not compile | 29 | 6, listed, uncited |
 
+A second reading on 2026-12-31 found more sentences that this table counts as agreeing. They are listed in
+[audit 002](audit_002.md).
+
 The 9 claims missing from the "before" column rested on files that did not compile, so agreement could not be judged.
 The two partial cases are ANM-041, which mixes Lean with Python, and ANM-104, where two of six checks are illustrations.
 "Agree" is a reader's judgment made against the types in the table. No tool here can certify it.
@@ -515,6 +518,8 @@ maintenance requests and was not run.
 | G. Repository | See the pull request | |
 
 ## Open
+
+State of 2026-12-30. For what has changed since, see [audit 002](audit_002.md).
 
 | Type | Item |
 |---|---|

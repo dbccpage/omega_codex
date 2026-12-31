@@ -10,15 +10,16 @@ All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0.
   use, and four files of [Aleph](../../../fm/lean/Aleph/SciencesTFQMPaper) that ANM-130 rests on.
 
 [AuditRepairs.lean](AuditRepairs.lean) holds the statements that replaced weaker, wrong or empty ones
-in the [2026-12-30 audit](../docs/audit_001.md). The two `LevelClaims` files prove the mathematical claims of the
-[level notes](../levels). [Recovery.lean](Recovery.lean) holds the claims recovered
+in the [2026-12-30 audit](../docs/audit_001.md). The two `LevelClaims` files prove CODA-01 to 11 and the
+induction under CODA-24, as stated in the [level notes](../levels). [Recovery.lean](Recovery.lean) holds the claims recovered
 from the discussions. Their records and replay script were later removed; see
 [recovered_mathematics](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/RECOVERY_REPORT.md).
 
 ## Owners of repeated results
 
-In each pair the main theorems of the Mathlib file are derived from the core file. What is not derived is
-listed at the top of each bridge.
+In each pair the theorems whose names end in `_from_core` are derived from the core file, and each bridge ends with
+checks that they have the types of the originals. The other theorems of the Mathlib file rest on their own proofs.
+Each bridge says at its top which those are.
 
 | Core file, the owner | Mathlib file with the same results | Bridge | Terms |
 |---|---|---|---|

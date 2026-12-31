@@ -40,7 +40,7 @@ OR (Omniversal Re-Presentation) is illustrated here by one finite system in whic
      $$s_0 + s_1 = 0, \quad s_1 + s_2 = 0, \quad s_2 + s_0 = 1$$
    - **Theorem:** Each edge equation has solutions, but the three equations have no common solution.
    - **Proof:** $s_0 = s_1 = s_2$ from the first two, contradicting the third. Equivalently, summing in $\mathbb{F}_2$ gives $0 = 1$.
-   - **Counts:** each edge equation has 2 solutions on its own two vertices, 4 among the 8 assignments to all three vertices; the three equations have 0 common solutions.
+   - **Counts:** each edge equation has 2 solutions on its own two vertices, 4 among the 8 assignments to all three vertices; the three equations have 0 common solutions. The count of 4 is proved for the edge $s_0, s_1$; the other two follow by renaming the vertices.
    - **Status:** Lean theorems [`triangle_each_edge_satisfiable`](../lean4/LevelClaims.lean#L119), [`triangle_no_global_section`](../lean4/LevelClaims.lean#L116), [`edge_satisfiable`](../lean4/LevelClaims.lean#L124), [`solutions_on_the_edge`](../lean4/LevelClaims.lean#L130), [`solutions_on_three_vertices`](../lean4/LevelClaims.lean#L136). No axioms. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0.
 
 2. **Cycles of any length:** for equations $s_i + s_{i+1} = b_i$ ($i < n$) around a cycle with $s_n = s_0$, a solution exists exactly when $\sum_i b_i = 0$ in $\mathbb{F}_2$.

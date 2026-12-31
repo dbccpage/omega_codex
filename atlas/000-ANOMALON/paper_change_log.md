@@ -5,13 +5,14 @@
 ## 1.9 (2026-12-31)
 
 **Proved.** ANM-126 to ANM-129: the pairs of files that audit 001 matched by reading are now joined by proofs.
-ANM-130: reaching a final word is undecidable for one fixed rule set over its finite alphabet.
-[LevelClaims.lean](lean4/LevelClaims.lean) and [LevelClaimsMathlib.lean](lean4/LevelClaimsMathlib.lean) prove the
-mathematical claims of the [level notes](levels).
+ANM-130: reaching a final word is undecidable for one fixed rule set, on words over a finite set of marks closed under it.
+[LevelClaims.lean](lean4/LevelClaims.lean) and [LevelClaimsMathlib.lean](lean4/LevelClaimsMathlib.lean) prove
+CODA-01 to 11 and the induction under CODA-24, as stated in the [level notes](levels).
 
 **Corrected.** The ten level notes, never audited before. Errors and their replacements are listed in
 [audit 002](docs/audit_002.md). The header of `Acquisition.lean` claimed a termination proof for `execCegarHS`;
-the proof is for `acquire`.
+the proof is for `acquire`. A second reading of every ledger row found sentences that audit 001 had passed
+and that said more than, or something other than, their theorems. They are listed in audit 002.
 
 **Repaired.** Aleph's default build target. The six fragments say at their top that they do not compile.
 

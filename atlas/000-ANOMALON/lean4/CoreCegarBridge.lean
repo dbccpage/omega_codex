@@ -33,6 +33,11 @@ that is sound for the feasibility predicate, and a Boolean test equal to it.
 
 Not proved: that the two optimizers return the same set. A minimum need not be
 unique, and `exhaustiveOptimizer` scans an order chosen by `Finset.toList`.
+
+Not derived: every theorem of `OptimalCounterexampleAcquisition.lean` without a
+`_from_core` version here, among them `executable_acquisition_terminates` and
+`exhaustiveOptimizer_exact`. `executable_acquisition_correct_from_core` takes
+the exactness of `exhaustiveOptimizer` from that file.
 -/
 
 namespace CoreCegarBridge
