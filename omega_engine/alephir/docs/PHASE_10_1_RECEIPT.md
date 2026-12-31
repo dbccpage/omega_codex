@@ -171,6 +171,23 @@ verified, 50 families), now with unique ids; dataset gives identical task counts
 (A 57, G 50, H 6 TRAINING_ELIGIBLE) and splits. Rust: lib 149 passed, 16 integration
 targets 112 passed, each target run alone (`cargo test -j 2 --lib`, `--test <name>`).
 
+## Second review of PR 1901 (Jeremy, 2026-12-31): five findings, all fixed
+
+| # | Finding | Fix | Regression witness |
+|---|---|---|---|
+| P1 | source excerpts read the current file at the recorded lines | acquire binds each member to the audited source digest: the audit's `sync.sqlite`, accepted only when its `state_digest` equals the audit's `sync_state_digest` (it covers every source file's SHA-256). The dataset quotes source only from bytes with that digest; otherwise the excerpt is `{"omitted": reason}` and the verified row keeps its state | `source_excerpts_come_only_from_the_audited_bytes` |
+| P1 | task H accepted any string category | closed table: the log must name the operation's module and show the category's diagnostic (`missing-module`, `missing-module:transitive`, `missing-import`, `type-mismatch` / `elaboration-failure:statement-drift`); any other category is not established. The row records `category_established_by_log` | `obstruction_labels_must_be_shown_by_their_log`, `obstruction_category_must_be_shown_by_the_log` |
+| P2 | task A could name a definition | theorem clusters are represented by a theorem; task A needs theorem endpoints (a definition stays a presentation in task G). On T100 one cluster had a definition as representative (`PrimDiff.symmetric_no_equivariant_classifier`); its new theorem pair was checked by the independent kernel check (KSAME), so 57/57 still agree | `theorem_clusters_are_represented_by_a_theorem`, `theorem_recognition_names_theorems_only` |
+| P2 | shared ingest skipped `--max-expr-depth` | the shared interner computes each root's height in the DAG and refuses past the limit, as the tree interner does (root at depth 0) | `shared_and_tree_interning_share_the_depth_limit` |
+| P2 | concurrent dataset runs could mix files | output is staged in a private sibling directory and published with one rename, which fails onto a non-empty directory; a non-empty destination is refused up front | `concurrent_dataset_runs_publish_once` (four racing runs: one publishes, three get `dataset-exists`, files match the manifest, no staging left) |
+
+T100 after the second review: re-audit K=50 rc 0, 57/57 promoted; acquire 1,333 edges, 57
+verified, 57/57 independent agreement, 50 families, source binding `bound`; dataset
+A 56, G 50, H 6 TRAINING_ELIGIBLE (A lost the two rows whose "existing theorem" was a
+definition and gained the theorem pair), all six H categories established by their
+logs, 55 of 56 task-A prompts carry a bound excerpt (one record has no declaration
+range). Rust: lib 152 passed, 16 integration targets 116 passed, each run alone.
+
 ## Mathematical acquisition (T100)
 
 `aleph-ir acquire` over the T06 audit: 1,333 representative edges (all-pairs would be
@@ -244,7 +261,7 @@ repairs in this phase are to AlephIR itself.
 | Computational defects actually repaired | 12 in AlephIR (table above), each with a regression witness |
 | Remaining obligations | 6 seeds; 5 pending verification; 1,271 search-only candidates |
 | New operad / antibody candidates | 0 formal (no consumer wired here); the 12 defect witnesses are kept as regression tests |
-| Admitted training records | 113 (A 57, G 50, H 6) |
+| Admitted training records | 112 (A 56, G 50, H 6), after the second review; 113 before it |
 | Machine time, whole pipeline | ≈ 22 min: build 27.5 s, audit with T06 verification 64 s, ingest 23–65 s, schema mining 187 s, blind replay of 32 held-out modules ~16 min |
 | Peak memory | T06 K=50: 1.14 GB cgroup peak under an OS-enforced 2 GiB limit (2.56 GB summed VmRSS before the census fix); every other stage under 1 GB |
 | Disk | audit temp 125–153 MB; exports 57 MB shared / 212 MB tree; DB 341–496 MB |
@@ -259,7 +276,7 @@ not of raw throughput.
 **Metrics (first batch).** M1 verified declarations acquired: 10,257 per ~22 min of
 machine time. M2 redundancies eliminated: 0. M3 defects repaired: 0 mathematical, 12
 computational. M4 reuse: unchanged rerun 25.1 s vs 86.8 s fresh; edit rerun reuses
-123/124 module exports. M5 admitted training evidence: 113 records.
+123/124 module exports. M5 admitted training evidence: 112 records.
 
 ### Next batches (plan, not done in 10.1)
 
@@ -279,6 +296,6 @@ computational. M4 reuse: unchanged rerun 25.1 s vs 86.8 s fresh; edit rerun reus
 
 **READY FOR PHASE 11.** All fifteen gates pass, including G04 (T06 K=50 inside an
 OS-enforced 2 GiB cgroup, peak 1.14 GB). Limits that phase 11 inherits: the T100
-dataset is small (113 TRAINING_ELIGIBLE task records: A 57, G 50, H 6); only
+dataset is small (112 TRAINING_ELIGIBLE task records: A 56, G 50, H 6); only
 TRAINING_ELIGIBLE records may be trained on; quarantined candidates are preparation
 input only; and T100 was an analysis batch, so no Aleph redundancy has been removed yet.

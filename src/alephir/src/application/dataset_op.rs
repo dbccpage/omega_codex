@@ -55,27 +55,42 @@ fn read_json(p: &Path) -> Result<Value, EngineError> {
 }
 
 /// Source text of a declaration, cut at its first `:=` (a source excerpt,
-/// not the kernel statement). `None` when the source is not readable.
-fn statement_excerpt(root: Option<&Path>, fact: &Value) -> Option<Value> {
-    let root = root?;
-    let olean = fact.pointer("/source/olean")?.as_str()?;
-    let rel = olean.split("/.lake/build/lib/lean/").nth(1)?.strip_suffix(".olean")?;
-    let path = root.join(format!("{rel}.lean"));
-    let text = std::fs::read_to_string(&path).ok()?;
-    let r = fact.pointer("/source/decl_range")?;
-    let (s, e) = (r.get("start_line")?.as_u64()? as usize, r.get("end_line")?.as_u64()? as usize);
+/// not the kernel statement), read only from bytes equal to the audited
+/// snapshot: the file under `root` must hash to the `lean_sha256` the
+/// acquisition bound from the audit's sync store. Otherwise the excerpt is
+/// omitted with its reason (`Err`), never quoted from other bytes.
+fn statement_excerpt(root: Option<&Path>, fact: &Value) -> Result<Value, &'static str> {
+    let root = root.ok_or("no --source-root")?;
+    let rel = fact.pointer("/source/lean_file").and_then(Value::as_str).ok_or("no audited source binding")?;
+    let want = fact.pointer("/source/lean_sha256").and_then(Value::as_str).ok_or("no audited source binding")?;
+    let path = root.join(rel);
+    let bytes = std::fs::read(&path).map_err(|_| "source file unreadable")?;
+    let got = crate::domain::accounting::sha256_hex(&bytes);
+    if got != want {
+        return Err("source differs from the audited snapshot");
+    }
+    let text = String::from_utf8(bytes).map_err(|_| "source is not UTF-8")?;
+    let r = fact.pointer("/source/decl_range").ok_or("no declaration range")?;
+    let (s, e) = match (r.get("start_line").and_then(Value::as_u64), r.get("end_line").and_then(Value::as_u64)) {
+        (Some(s), Some(e)) => (s as usize, e as usize),
+        _ => return Err("no declaration range"),
+    };
     let lines: Vec<&str> = text.lines().collect();
     if s == 0 || e > lines.len() || s > e {
-        return None;
+        return Err("declaration range outside the audited source");
     }
     let decl = lines[s - 1..e].join("\n");
     let (stmt, cut) = match decl.find(":=") {
         Some(i) => (decl[..i].trim_end().to_owned(), true),
         None => (decl.clone(), false),
     };
-    Some(json!({"text": stmt, "cut_at_first_assign": cut, "source_file": path.display().to_string(),
-                "source_sha256": crate::domain::accounting::sha256_hex(text.as_bytes()),
-                "method": "source span up to the first ':=' (an excerpt, not kernel-checked)"}))
+    Ok(json!({"text": stmt, "cut_at_first_assign": cut, "source_file": rel,
+              "source_sha256": got, "bound_to": "audited sync-store digest",
+              "method": "source span up to the first ':=' (an excerpt, not kernel-checked)"}))
+}
+
+fn excerpt_json(root: Option<&Path>, fact: &Value) -> Value {
+    statement_excerpt(root, fact).unwrap_or_else(|why| json!({"omitted": why}))
 }
 
 fn write_jsonl(path: &Path, rows: &[Value]) -> Result<String, EngineError> {
@@ -104,7 +119,8 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
     }
     // never overwrite a published dataset silently
     let out_manifest = a.out.join("manifest.json");
-    if out_manifest.exists() {
+    let out_nonempty = std::fs::read_dir(&a.out).is_ok_and(|mut d| d.next().is_some());
+    if out_manifest.exists() || out_nonempty {
         return Ok(MathematicalOutcome::Refused(RefusalReason::new(
             "dataset-exists",
             format!("{} already holds a dataset; write a new version to a new directory", a.out.display()),
@@ -200,7 +216,9 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
             .iter()
             .filter(|r| r["left"]["name"] == json!(rep) && members.iter().any(|m| r["right"]["name"] == json!(m)))
             .collect();
-        for e in &edges {
+        // Task A asks for an existing theorem: both endpoints must be theorems
+        // (a definition sharing the type is a presentation, kept in task G).
+        for e in edges.iter().filter(|e| e["left"]["kind"] == json!("theorem") && e["right"]["kind"] == json!("theorem")) {
             let m = e["right"]["name"].as_str().unwrap_or("");
             let (st, failed, _) = admit_rec(&[e], &[rep, m], e["verification"]["result"] == json!("kernel-definitional"));
             tasks.push(json!({
@@ -210,7 +228,7 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
                 "admission_state": st, "failed_checks": failed,
                 "input": {"statement": {"name": m, "module": e["right"]["module"], "statement_ref": e["right"]["statement_ref"],
                                         "level_params": e["right"]["level_params"],
-                                        "excerpt": statement_excerpt(a.source_root.as_deref(), &e["right"])},
+                                        "excerpt": excerpt_json(a.source_root.as_deref(), &e["right"])},
                           "environment": {"binding_manifest_sha256": e.pointer("/verification/environment/binding_manifest_sha256"),
                                           "toolchain": e.pointer("/verification/environment/toolchain"),
                                           "imports": e.pointer("/verification/environment/imports")},
@@ -233,7 +251,7 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
             "split": split(rep), "group": group.get(rep),
             "admission_state": st, "failed_checks": failed,
             "input": {"presentations": members.iter().map(|m| json!({"name": m, "module": facts.get(*m).map(|f| &f["module"]),
-                                                                     "excerpt": facts.get(*m).and_then(|f| statement_excerpt(a.source_root.as_deref(), f))})).collect::<Vec<_>>()},
+                                                                     "excerpt": facts.get(*m).map_or(json!({"omitted": "no declaration facts"}), |f| excerpt_json(a.source_root.as_deref(), f))})).collect::<Vec<_>>()},
             "target": {"canonical_owner": rep, "verified_reuse": ids, "preserved_distinctions": distinctions,
                        "removal": "not licensed: no dependency and interface evidence for removal was produced (no trim certificate)"},
             "evidence": ids,
@@ -246,17 +264,24 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
         for line in std::fs::read_to_string(p).map_err(|e| io(p, e))?.lines().filter(|l| !l.trim().is_empty()) {
             let o = crate::infrastructure::jsonl::parse_json_bounded(line, crate::infrastructure::jsonl::MAX_JSON_DEPTH)?;
             let op = o["operation"].as_str().unwrap_or("").to_owned();
-            let checked = o["category"].is_string() && o["evidence"].is_object();
+            let category = o["category"].as_str().unwrap_or("");
             // The obstruction counts as observed only when its log is present
             // and still hashes to the recorded digest (path as written, else
             // next to the obstructions file); it is fresh only when it was
             // observed on the acquisition's source revision.
-            let log_ok = o.pointer("/evidence/log").and_then(Value::as_str).is_some_and(|l| {
+            let log_path = o.pointer("/evidence/log").and_then(Value::as_str).and_then(|l| {
                 let want = o.pointer("/evidence/sha256").and_then(Value::as_str);
                 [PathBuf::from(l), p.parent().unwrap_or(Path::new(".")).join(l)]
-                    .iter()
-                    .any(|c| c.is_file() && sha_file(c).ok().as_deref() == want)
+                    .into_iter()
+                    .find(|c| c.is_file() && sha_file(c).ok().as_deref() == want)
             });
+            let log_ok = log_path.is_some();
+            // the label counts only when that log shows the operation and the
+            // category (a relabelled row with the original log does not)
+            let established = log_path
+                .as_ref()
+                .map(|lp| std::fs::read_to_string(lp).map_err(|_| "log unreadable").and_then(|t| crate::domain::acquisition::obstruction_established(&op, category, &t)));
+            let checked = o["evidence"].is_object() && matches!(established, Some(Ok(())));
             let fresh = o.pointer("/evidence/environment/source_revision").is_some_and(|r| Some(r) == acq_manifest.get("source_revision"));
             let f = AdmissionFacts {
                 relationship_state: if log_ok { state::VERIFIED_RELATIONSHIP } else { state::VERIFICATION_PENDING }.into(),
@@ -274,7 +299,12 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
                 "split": split_of(&a.split_seed, &format!("op:{op}")), "group": format!("op:{op}"),
                 "admission_state": st, "failed_checks": failed,
                 "input": {"operation": op, "evidence": o["evidence"]},
-                "target": {"category": o["category"], "detail": o["detail"]},
+                "target": {"category": o["category"], "detail": o["detail"],
+                           "category_established_by_log": match &established {
+                               Some(Ok(())) => json!(true),
+                               Some(Err(why)) => json!({"established": false, "reason": why}),
+                               None => json!({"established": false, "reason": "log missing or digest differs"}),
+                           }},
                 "evidence": [o.pointer("/evidence/sha256")],
             }));
             h_count += 1;
@@ -336,11 +366,26 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
     }
     let preference: Vec<Value> = Vec::new();
 
-    std::fs::create_dir_all(&a.out).map_err(|e| io(&a.out, e))?;
+    // Stage every file in a private sibling directory, then publish it with
+    // one rename: a rename onto a non-empty directory fails, so of two runs
+    // aimed at one directory exactly one publishes and the files always match
+    // their manifest.
+    let parent = a.out.parent().filter(|p| !p.as_os_str().is_empty()).unwrap_or(Path::new("."));
+    std::fs::create_dir_all(parent).map_err(|e| io(parent, e))?;
+    let leaf = a.out.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_else(|| "dataset".into());
+    let stage = parent.join(format!(".{leaf}.staging.{}.{}", std::process::id(), std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_nanos())));
+    std::fs::create_dir(&stage).map_err(|e| io(&stage, e))?;
+    struct StageGuard(PathBuf);
+    impl Drop for StageGuard {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.0);
+        }
+    }
+    let _guard = StageGuard(stage.clone());
     let mut hashes = BTreeMap::new();
     let mut counts = BTreeMap::new();
     for (name, rows) in [("sft", &sft), ("retrieval", &retrieval), ("ranking", &ranking), ("preference", &preference), ("verification", &verification)] {
-        let path = a.out.join(format!("{name}.jsonl"));
+        let path = stage.join(format!("{name}.jsonl"));
         hashes.insert(name, write_jsonl(&path, rows)?);
         let mut c: BTreeMap<String, usize> = BTreeMap::new();
         for r in rows.iter() {
@@ -418,6 +463,17 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
         "license_policy": acq_manifest.get("license"),
         "revocations": revoked.len(),
     });
-    std::fs::write(&out_manifest, serde_json::to_vec_pretty(&manifest).unwrap_or_default()).map_err(|e| io(&out_manifest, e))?;
+    let staged_manifest = stage.join("manifest.json");
+    std::fs::write(&staged_manifest, serde_json::to_vec_pretty(&manifest).unwrap_or_default()).map_err(|e| io(&staged_manifest, e))?;
+    if let Err(e) = std::fs::rename(&stage, &a.out) {
+        // an existing non-empty destination (another run published first)
+        if a.out.exists() {
+            return Ok(MathematicalOutcome::Refused(RefusalReason::new(
+                "dataset-exists",
+                format!("{} was published by another run while this one ran: {e}", a.out.display()),
+            )));
+        }
+        return Err(io(&a.out, e));
+    }
     Ok(MathematicalOutcome::Accepted(manifest))
 }

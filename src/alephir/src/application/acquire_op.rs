@@ -120,6 +120,33 @@ fn read_independent(p: &Path) -> Result<BTreeMap<(String, String), Value>, Engin
     Ok(out)
 }
 
+/// Lean source digests of the audited snapshot: the audit's sync store,
+/// accepted only when its state digest is the one the audit recorded (the
+/// digest covers every source file's SHA-256). Module -> (path, sha256),
+/// plus how the binding was established or why it was not.
+fn audited_sources(audit_dir: &Path, generation: &Value) -> (BTreeMap<String, (String, String)>, String) {
+    let db = audit_dir.join("sync.sqlite");
+    if !db.exists() {
+        return (BTreeMap::new(), "unbound: the audit directory has no sync.sqlite".into());
+    }
+    let store = match crate::infrastructure::sync_store::SyncStore::open(&db) {
+        Ok(s) => s,
+        Err(e) => return (BTreeMap::new(), format!("unbound: sync store unreadable: {}", e.detail)),
+    };
+    match store.state_digest() {
+        Ok(d) if generation.as_str() == Some(d.as_str()) => {}
+        Ok(_) => return (BTreeMap::new(), "unbound: sync store state differs from the audit's sync_state_digest".into()),
+        Err(e) => return (BTreeMap::new(), format!("unbound: {}", e.detail)),
+    }
+    match store.lean_sources() {
+        Ok(rows) => (
+            rows.into_iter().map(|(p, m, h)| (m, (p, h))).collect(),
+            "bound: sync store state digest equals the audit's sync_state_digest".into(),
+        ),
+        Err(e) => (BTreeMap::new(), format!("unbound: {}", e.detail)),
+    }
+}
+
 fn unify(pair: &(String, String), m: &BTreeMap<(String, String), Value>) -> Option<Value> {
     m.get(pair).or_else(|| m.get(&(pair.1.clone(), pair.0.clone()))).cloned()
 }
@@ -210,6 +237,16 @@ pub fn run_acquire(a: &AcquireArgs) -> EngineResult<Value> {
             "member-not-in-export",
             format!("{} cluster members have no export record, first {}", missing.len(), missing[0]),
         )));
+    }
+
+    // Bind every member to the audited source bytes of its module (the
+    // dataset quotes source only when the file still has these bytes).
+    let generation_v = audit.pointer("/project/sync_state_digest").cloned().unwrap_or(Value::Null);
+    let (sources, source_binding) = audited_sources(&a.audit_dir, &generation_v);
+    for f in facts.values_mut() {
+        let hit = f["module"].as_str().and_then(|m| sources.get(m));
+        f["source"]["lean_file"] = hit.map_or(Value::Null, |(p, _)| json!(p));
+        f["source"]["lean_sha256"] = hit.map_or(Value::Null, |(_, h)| json!(h));
     }
 
     // Content addresses come from the shared node table. A tree record has no
@@ -402,6 +439,7 @@ pub fn run_acquire(a: &AcquireArgs) -> EngineResult<Value> {
         "pairs_all_against_all": pairs_total,
         "verified_with_independent_agreement": independent_agree,
         "same_name_members_skipped": same_name_skipped,
+        "source_binding": source_binding,
         "reserved_relations_not_emitted": relation::RESERVED,
         "license": {"spdx": a.license_spdx, "file_sha256": license_sha},
         "non_claims": [

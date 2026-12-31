@@ -354,16 +354,20 @@ pub fn dup_clusters(decls: &[AuditDecl], rev: &RevIndex, facts: &RepFacts<'_>) -
         .into_iter()
         .filter(|(_, m)| m.len() >= 2)
         .map(|(k, mut m)| {
+            let class = classify_cluster(&m);
+            // Review of #1901: a theorem cluster is represented by a theorem,
+            // never by a definition that shares its type.
+            let theorem_class = matches!(class, ClusterClass::CrossModuleTheorem | ClusterClass::SameModuleTheorem);
             m.sort_by(|a, b| {
                 // Phase 10.1C: a user-named member represents before a generated one.
-                let ka = (is_generated_name(&a.name), !(facts.clean)(&a.name), a.attrs.elaboration.is_empty(), usize::MAX - rev.count(&a.name));
-                let kb = (is_generated_name(&b.name), !(facts.clean)(&b.name), b.attrs.elaboration.is_empty(), usize::MAX - rev.count(&b.name));
+                let ka = (theorem_class && a.kind != "theorem", is_generated_name(&a.name), !(facts.clean)(&a.name), a.attrs.elaboration.is_empty(), usize::MAX - rev.count(&a.name));
+                let kb = (theorem_class && b.kind != "theorem", is_generated_name(&b.name), !(facts.clean)(&b.name), b.attrs.elaboration.is_empty(), usize::MAX - rev.count(&b.name));
                 ka.cmp(&kb).then_with(|| a.name.cmp(&b.name))
             });
             let tkeys: BTreeSet<&str> = m.iter().filter_map(|d| d.type_key.as_deref()).collect();
             let mods: BTreeSet<&str> = m.iter().map(|d| d.module.as_str()).collect();
             DupCluster {
-                class: classify_cluster(&m).as_str().to_owned(),
+                class: class.as_str().to_owned(),
                 key: k.to_owned(),
                 representative: m[0].name.clone(),
                 distinct_type_keys: tkeys.len(),
@@ -916,6 +920,21 @@ mod tests {
         assert_eq!(cl[0].members.len(), 3, "the 3-member theorem cluster leads on size");
         assert!(cl.iter().any(|c| c.representative == "C.u"));
         assert!(is_generated_name("X.mk.congr_simp") && is_generated_name("X._proof_1") && !is_generated_name("X.tally_inj"));
+    }
+
+    /// Review of #1901 (P2): a theorem cluster is represented by a theorem
+    /// even when a definition sharing the type sorts first by every other key.
+    #[test]
+    fn theorem_clusters_are_represented_by_a_theorem() {
+        let decls = vec![
+            in_mod("A.alias", "M1", "def", "k"), in_mod("B.t", "M1", "theorem", "k"), in_mod("C.t", "M2", "theorem", "k"),
+        ];
+        let rev = rev_index(&decls);
+        let clean = |_: &str| true;
+        let cl = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
+        assert_eq!(cl[0].class, "cross-module-theorem");
+        assert_eq!(cl[0].representative, "B.t");
+        assert_eq!(cl[0].members, vec!["B.t", "C.t", "A.alias"]);
     }
 
     fn row(l: &str, r: &str, promoted: bool, class: &str, axioms: &[&str]) -> Value {

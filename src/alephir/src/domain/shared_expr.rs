@@ -359,6 +359,28 @@ impl<'a> SharedView<'a> {
     /// interner ids of the type root and the body root.
     pub fn intern_into(&self, interner: &mut ExprInterner, budget: &Budget) -> Result<(usize, Option<usize>), InternStop> {
         let last = self.body_root.unwrap_or(self.type_root).max(self.type_root);
+        // `--max-expr-depth` as the tree interner applies it (root at depth
+        // 0, refused when a node lies deeper than the limit): the height of
+        // each root in the DAG, children before parents in the table.
+        if let Some(limit) = budget.max_expr_depth {
+            let mut height: Vec<usize> = Vec::with_capacity(last + 1);
+            for i in 0..=last {
+                let (arr, tag) = self.node(i);
+                let cpos = child_positions(tag);
+                let h = arr
+                    .iter()
+                    .enumerate()
+                    .filter(|(k, _)| cpos.contains(k))
+                    .map(|(_, part)| height.get(self.child(part)).map_or(0, |c| c + 1))
+                    .max()
+                    .unwrap_or(0);
+                height.push(h);
+            }
+            let deepest = [Some(self.type_root), self.body_root].into_iter().flatten().map(|r| height[r]).max().unwrap_or(0);
+            if deepest > limit {
+                return Err(InternStop::BudgetHit("max_expr_depth", limit as u64));
+            }
+        }
         let mut ids: Vec<usize> = Vec::with_capacity(last + 1);
         for i in 0..=last {
             let (arr, tag) = self.node(i);
@@ -509,6 +531,29 @@ mod tests {
             5,
             Some(6),
         )
+    }
+
+    /// Review of #1901 (P2): shared ingest applies `--max-expr-depth` exactly
+    /// as the tree interner does, so one declaration is refused or accepted
+    /// in both encodings alike.
+    #[test]
+    fn shared_and_tree_interning_share_the_depth_limit() {
+        use crate::domain::expr::{Budget, ExprInterner, InternStop};
+        // f (f (f c)): depth 3 below the root, as a shared chain
+        let nodes = json!([["c", [null, "c"], []], ["c", [null, "f"], []], ["@", 1, 0], ["@", 1, 2], ["@", 1, 3]]);
+        let r = rec(nodes, 4, None);
+        let v = SharedView::of(&r).unwrap();
+        let tree = v.expand_value(4, 100).unwrap();
+        for (limit, ok) in [(1usize, false), (2, false), (3, true), (4, true)] {
+            let b = Budget { max_expr_depth: Some(limit), ..Budget::unbounded() };
+            let shared = v.intern_into(&mut ExprInterner::new(), &b);
+            let treed = ExprInterner::new().intern_with_budget::<std::time::Instant>(&tree, &b, None, 0);
+            assert_eq!(shared.is_ok(), ok, "shared at limit {limit}");
+            assert_eq!(treed.is_ok(), ok, "tree at limit {limit}");
+            if !ok {
+                assert!(matches!(shared, Err(InternStop::BudgetHit("max_expr_depth", _))));
+            }
+        }
     }
 
     /// Review of #1901 (P2): the streamed exact key stops at the caller's

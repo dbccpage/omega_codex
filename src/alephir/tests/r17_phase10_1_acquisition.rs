@@ -173,9 +173,9 @@ fn obstruction_tasks_need_their_log_and_the_same_revision() {
     let ad = fixture(&d);
     let acq = d.join("acq");
     acquire(&ad, &acq);
-    std::fs::write(d.join("log.txt"), "error: unknown module\n").unwrap();
+    std::fs::write(d.join("log.txt"), "M.ok M.tampered M.old: error: unknown identifier `x`\n").unwrap();
     let good = sha(&d.join("log.txt"));
-    let row = |op: &str, digest: &str, rev: &str| json!({"operation": op, "category": "missing-import", "detail": "d",
+    let row = |op: &str, digest: &str, rev: &str| json!({"operation": format!("build M.{op}"), "category": "missing-import", "detail": "d",
         "evidence": {"log": "log.txt", "sha256": digest, "environment": {"toolchain": "Lean 4.35.0", "source_revision": rev}}}).to_string();
     let obs = d.join("obs.jsonl");
     std::fs::write(&obs, [row("ok", &good, "rev"), row("tampered", &"0".repeat(64), "rev"), row("old", &good, "other")].join("\n")).unwrap();
@@ -186,7 +186,7 @@ fn obstruction_tasks_need_their_log_and_the_same_revision() {
     assert_eq!(m["task_counts"]["H-obstruction-recognition"]["TRAINING_ELIGIBLE"], 1);
     assert_eq!(m["task_counts"]["H-obstruction-recognition"]["QUARANTINED"], 2);
     let sft: Vec<Value> = std::fs::read_to_string(d.join("ds/sft.jsonl")).unwrap().lines().map(|l| serde_json::from_str(l).unwrap()).collect();
-    let checks = |op: &str| sft.iter().find(|t| t["prompt"]["operation"] == op).unwrap()["failed_checks"].clone();
+    let checks = |op: &str| sft.iter().find(|t| t["prompt"]["operation"] == format!("build M.{op}")).unwrap()["failed_checks"].clone();
     assert!(checks("tampered").as_array().unwrap().contains(&json!("provenance-incomplete")));
     assert_eq!(checks("old"), json!(["evidence-stale"]));
 }
@@ -397,4 +397,130 @@ fn final_env_inputs_cover_private_companions_and_transitive_imports() {
         {"path": up.display().to_string(), "exists": true, "hash_status": "loaded-not-hashed", "sha256": null}]}});
     std::fs::write(&err, format!("{unhashed}\n")).unwrap();
     assert!(loaded_inputs_of(&err).is_none());
+}
+
+/// Rewrite the acquisition's relationships and re-pin them in its manifest
+/// (a test stands in for an acquisition that bound source digests).
+fn edit_relationships(acq: &Path, f: impl Fn(&mut Value)) {
+    let p = acq.join("relationships.jsonl");
+    let rows: Vec<String> = rels(acq).into_iter().map(|mut r| { f(&mut r); r.to_string() }).collect();
+    std::fs::write(&p, rows.join("\n") + "\n").unwrap();
+    let mp = acq.join("manifest.json");
+    let mut m: Value = serde_json::from_slice(&std::fs::read(&mp).unwrap()).unwrap();
+    m["outputs"]["relationships_jsonl_sha256"] = json!(sha(&p));
+    std::fs::write(&mp, m.to_string()).unwrap();
+}
+
+fn sft_rows(ds: &Path) -> Vec<Value> {
+    std::fs::read_to_string(ds.join("sft.jsonl")).unwrap().lines().map(|l| serde_json::from_str(l).unwrap()).collect()
+}
+
+/// Review of #1901 (P1): a source excerpt is quoted only from bytes equal to
+/// the audited snapshot; another file at the same path gives no excerpt.
+#[test]
+fn source_excerpts_come_only_from_the_audited_bytes() {
+    let d = tmp("excerpt");
+    let ad = fixture(&d);
+    let acq = d.join("acq");
+    acquire(&ad, &acq);
+    let m = rels(&acq);
+    assert!(m.iter().all(|r| r["right"]["source"]["lean_file"].is_null()), "no sync store: no binding");
+    let root = d.join("src");
+    std::fs::create_dir_all(&root).unwrap();
+    let audited = "theorem B.t : P := pB\n";
+    std::fs::write(root.join("M2.lean"), audited).unwrap();
+    let digest: String = Sha256::digest(audited.as_bytes()).iter().map(|b| format!("{b:02x}")).collect();
+    edit_relationships(&acq, |r| {
+        r["right"]["source"]["lean_file"] = json!("M2.lean");
+        r["right"]["source"]["lean_sha256"] = json!(digest);
+    });
+    let run = |out: &str| {
+        let MathematicalOutcome::Accepted(_) = run_dataset(&DatasetArgs {
+            acquisition: acq.clone(), out: d.join(out), split_seed: "s".into(), source_root: Some(root.clone()), revocations: None, obstructions: None,
+        }).unwrap() else { panic!("refused") };
+        sft_rows(&d.join(out)).into_iter().find(|t| t["prompt"]["statement"]["name"] == "B.t").unwrap()
+    };
+    let t = run("ds1");
+    assert_eq!(t["prompt"]["statement"]["excerpt"]["text"], "theorem B.t : P");
+    std::fs::write(root.join("M2.lean"), "theorem Other : Q := q\n").unwrap(); // another checkout
+    let t = run("ds2");
+    assert_eq!(t["prompt"]["statement"]["excerpt"], json!({"omitted": "source differs from the audited snapshot"}));
+    assert_eq!(t["admission_state"], "TRAINING_ELIGIBLE", "the verified target stands; only the quote is withheld");
+}
+
+/// Review of #1901 (P1): an obstruction label counts only when its log shows
+/// it; relabelling a row while keeping the log quarantines it.
+#[test]
+fn obstruction_labels_must_be_shown_by_their_log() {
+    let d = tmp("relabel");
+    let ad = fixture(&d);
+    let acq = d.join("acq");
+    acquire(&ad, &acq);
+    std::fs::write(d.join("log.txt"), "T.lean:21:5: error: unknown namespace `OmegaCore` in M.T\n").unwrap();
+    let digest = sha(&d.join("log.txt"));
+    let row = |cat: &str| json!({"operation": "build M.T", "category": cat, "detail": "d",
+        "evidence": {"log": "log.txt", "sha256": digest, "environment": {"toolchain": "Lean 4.35.0", "source_revision": "rev"}}}).to_string();
+    let obs = d.join("obs.jsonl");
+    std::fs::write(&obs, [row("missing-import"), row("type-mismatch")].join("\n")).unwrap();
+    let MathematicalOutcome::Accepted(m) = run_dataset(&DatasetArgs {
+        acquisition: acq, out: d.join("ds"), split_seed: "s".into(), source_root: None, revocations: None, obstructions: Some(obs),
+    }).unwrap() else { panic!("refused") };
+    assert_eq!(m["task_counts"]["H-obstruction-recognition"]["TRAINING_ELIGIBLE"], 1);
+    assert_eq!(m["task_counts"]["H-obstruction-recognition"]["QUARANTINED"], 1);
+    let bad = sft_rows(&d.join("ds")).into_iter().find(|t| t["completion"]["category"] == "type-mismatch").unwrap();
+    assert_eq!(bad["failed_checks"], json!(["task-target-not-checked"]));
+}
+
+/// Review of #1901 (P2): task A names theorems only; a definition in a
+/// theorem family stays a presentation in task G.
+#[test]
+fn theorem_recognition_names_theorems_only() {
+    let d = tmp("thmonly");
+    let ad = fixture(&d);
+    let shard = d.join("shard.jsonl");
+    let text = std::fs::read_to_string(&shard).unwrap().replace(r#""kind":"theorem","level_params":[],"module":"M2","name":"C.alias""#, r#""kind":"definition","level_params":[],"module":"M2","name":"C.alias""#);
+    std::fs::write(&shard, &text).unwrap();
+    assert!(text.contains(r#""kind":"definition""#), "fixture edited");
+    let s = sha(&shard);
+    edit_audit(&ad, |a| a["inputs"][0]["sha256"] = json!(s));
+    let acq = d.join("acq");
+    let MathematicalOutcome::Accepted(_) = acquire(&ad, &acq) else { panic!("refused") };
+    let MathematicalOutcome::Accepted(m) = dataset(&acq, &d.join("ds"), None) else { panic!("refused") };
+    assert_eq!(m["task_counts"]["A-existing-theorem-recognition"]["TRAINING_ELIGIBLE"], 1, "only B.t");
+    assert_eq!(m["task_counts"]["G-mathematical-consolidation"]["TRAINING_ELIGIBLE"], 1);
+    assert!(sft_rows(&d.join("ds")).iter().all(|t| t["task"] != "A-existing-theorem-recognition" || t["prompt"]["statement"]["name"] == "B.t"));
+}
+
+/// Review of #1901 (P2): two runs aimed at one directory: exactly one
+/// publishes, and the files match its manifest; no staging is left behind.
+#[test]
+fn concurrent_dataset_runs_publish_once() {
+    let d = tmp("race");
+    let ad = fixture(&d);
+    let acq = d.join("acq");
+    acquire(&ad, &acq);
+    let out = d.join("ds");
+    let results: Vec<MathematicalOutcome<Value>> = std::thread::scope(|sc| {
+        let hs: Vec<_> = ["seed-a", "seed-b", "seed-c", "seed-d"].iter().map(|seed| {
+            let (acq, out) = (acq.clone(), out.clone());
+            sc.spawn(move || run_dataset(&DatasetArgs {
+                acquisition: acq, out, split_seed: (*seed).into(), source_root: None, revocations: None, obstructions: None,
+            }).unwrap())
+        }).collect();
+        hs.into_iter().map(|h| h.join().unwrap()).collect()
+    });
+    let won: Vec<&Value> = results.iter().filter_map(|r| match r { MathematicalOutcome::Accepted(m) => Some(m), _ => None }).collect();
+    assert_eq!(won.len(), 1, "exactly one run publishes");
+    assert!(results.iter().all(|r| match r {
+        MathematicalOutcome::Accepted(_) => true,
+        MathematicalOutcome::Refused(x) => x.code == "dataset-exists",
+        _ => false,
+    }));
+    let man: Value = serde_json::from_slice(&std::fs::read(out.join("manifest.json")).unwrap()).unwrap();
+    assert_eq!(&man, won[0]);
+    for (view, h) in man["content_hashes"].as_object().unwrap() {
+        assert_eq!(sha(&out.join(format!("{view}.jsonl"))), h.as_str().unwrap(), "{view} matches the manifest");
+    }
+    let leftovers: Vec<_> = std::fs::read_dir(&d).unwrap().flatten().filter(|e| e.file_name().to_string_lossy().contains("staging")).collect();
+    assert!(leftovers.is_empty(), "no staging directory left");
 }

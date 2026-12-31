@@ -438,6 +438,17 @@ impl SyncStore {
         Ok(out)
     }
 
+    /// `(path, module, sha256)` of every Lean source of the store, in path
+    /// order: the source bytes the sync hashed (and `state_digest` covers).
+    pub fn lean_sources(&self) -> Result<Vec<(String, String, String)>, EngineError> {
+        let mut st = self.db.prepare("SELECT path, module, sha256 FROM sync_file WHERE is_lean=1 ORDER BY path")?;
+        let mut out = Vec::new();
+        while st.step()? {
+            out.push((st.col_text(0), st.col_text(1), st.col_text(2)));
+        }
+        Ok(out)
+    }
+
     /// Publication state (F01): published only while the newest run is
     /// `complete`. Any older complete run does not count: a newer run that
     /// started has already committed fact batches the closures do not

@@ -183,6 +183,37 @@ pub struct AdmissionFacts {
     pub revoked: bool,
 }
 
+/// Whether a failure log establishes an obstruction row's operation and
+/// category. Closed table: each category names the Lean (or closure tool)
+/// diagnostic that shows it; any other category is not established. The
+/// operation `build M` must name the module, by its last component, in the
+/// log. Returns the reason when not established.
+pub fn obstruction_established(operation: &str, category: &str, log: &str) -> Result<(), &'static str> {
+    let module = operation.strip_prefix("build ").ok_or("operation is not `build <module>`")?;
+    let last = module.rsplit_once('.').map_or(module, |(_, l)| l);
+    // `Aleph.«0.2.4.0.13.Name»`: the guillemet-quoted last component
+    let last = match (module.find('«'), module.rfind('»')) {
+        (Some(i), Some(j)) if i < j => &module[i + '«'.len_utf8()..j],
+        _ => last,
+    };
+    if last.is_empty() || !log.contains(last) {
+        return Err("log does not name the operation's module");
+    }
+    let lower = log.to_lowercase();
+    let shows = match category {
+        "missing-module" => lower.contains("unknown module prefix") || lower.contains("unknown module") || (lower.contains("object file") && lower.contains("does not exist")),
+        "missing-module:transitive" => lower.contains(" missing ["),
+        "missing-import" => lower.contains("unknown namespace") || lower.contains("unknown identifier") || lower.contains("` is unknown"),
+        "elaboration-failure:statement-drift" | "type-mismatch" => lower.contains("type mismatch"),
+        _ => return Err("category has no diagnostic rule"),
+    };
+    if shows {
+        Ok(())
+    } else {
+        Err("log does not show the category's diagnostic")
+    }
+}
+
 /// Admission state and the checks that failed (empty when eligible).
 /// `REVOKED` wins; a relationship not verified is `QUARANTINED` with its
 /// reason; a verified one with any failed check is `QUARANTINED` too.
@@ -231,6 +262,17 @@ pub fn axioms_standard(axioms: &[String]) -> bool {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn obstruction_category_must_be_shown_by_the_log() {
+        let log = "0.2.4.0.21.TransportObstruction.lean:21:5: error: unknown namespace `OmegaCore`";
+        let op = "build Aleph.«0.2.4.0.21.TransportObstruction»";
+        assert_eq!(obstruction_established(op, "missing-import", log), Ok(()));
+        assert!(obstruction_established(op, "type-mismatch", log).is_err(), "relabelled row");
+        assert!(obstruction_established(op, "made-up", log).is_err(), "unknown category");
+        assert!(obstruction_established("build Aleph.«0.2.4.0.22.Other»", "missing-import", log).is_err(), "another module's log");
+        assert!(obstruction_established("run X", "missing-import", log).is_err());
+    }
+
     use super::*;
 
     #[test]
