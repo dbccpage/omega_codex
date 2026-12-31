@@ -1,0 +1,39 @@
+{
+  "original_file": "solve_bbba03e1.prompt",
+  "composted_at": "2026-03-08T22:25:56.975357+00:00",
+  "run_id": "bbba03e1-a8b0-4766-89d9-172302f02c2c",
+  "fingerprint": "300aa3418712bfc8",
+  "failure_categories": [
+    "InvalidObjectConstruction",
+    "MathematicalModelMismatch",
+    "NumericalInstability",
+    "IncompleteImplementation"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.05,
+    "reason": "This submission is a profound failure of rigor, fundamentally misrepresenting the concept of a 'formal object'. It violates every core constraint of the problem. The object's construction is architecturally unsound, its mathematical basis is incorrect, and its numerical implementation is naive to the point of being useless. It is not merely incomplete; it is structurally rotten.\n\n1.  **Total Violation of Single Obstruction Theory:** The primary directive was to enforce validity at a single point of entry. The `MetricTensor::new` constructor, which serves as this conceptual gateway, performs zero validation. It blindly accepts any matrix, failing to check for symmetry or the positive-definite property, which is the defining characteristic of a Riemannian metric. An object that can be constructed in an invalid state is anathema to the principles of formal construction.\n\n2.  **Gross Mathematical Incompetence:** The implementation of the Christoffel symbols, essential for describing the manifold's connection, is fundamentally wrong. The code calculates the symbols of the *first* kind but uses them in the geodesic equation where symbols of the *second* kind are required. This is not a minor bug; it is a failure to understand the underlying mathematics, resulting in dynamics that have no connection to Riemannian geometry. The omission of the inverse metric tensor, which is required for this conversion, is an equally damning error.\n\n3.  **Numerically Unsound:** The choice of Euler's method for integrating the geodesic equation is indefensible for a Tier 3 lambda. This first-order method is notoriously unstable and inaccurate, guaranteeing the violation of conserved quantities (like energy) along geodesics. This directly violates the spirit and letter of the 'Cech coboundary norm' constraint, which implies a requirement for stable, non-divergent behavior. The object cannot be trusted to produce meaningful results.",
+    "failure_modes": [
+      "InvalidObjectConstruction",
+      "MathematicalModelMismatch",
+      "NumericalInstability",
+      "IncompleteImplementation"
+    ],
+    "sync_reason": "compilation_failed",
+    "sync_flag": null
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.6687026812849838,
+    "coherence": 0.933806146572104,
+    "decidability": 0.3312973187150162,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.75031641,
+    "entropy_bits": 0.88390973,
+    "l1_coherence": 2.76379377
+  }
+}

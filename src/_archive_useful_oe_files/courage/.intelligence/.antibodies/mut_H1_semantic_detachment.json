@@ -1,0 +1,17 @@
+{
+  "category": "H^1 semantic detachment",
+  "type": "suppress",
+  "compact": "H1_semantic_detachment",
+  "verbose": "avoid H^1 semantic detachment \u2014 6\u00d7 occurrences detected",
+  "source": "auto_mutation_synthesis",
+  "frequency": 6,
+  "severity": 3,
+  "mutation_rule": {
+    "description": "Auto-generated structural fix for H^1 semantic detachment",
+    "trigger_threshold": 5,
+    "injection_location": "before_output_spec",
+    "injection_text": "### KNOWN FAILURE: H^1 SEMANTIC DETACHMENT\nPrevious runs failed with `H^1 semantic detachment` (6\u00d7). Actively avoid this pattern.\nScore every paragraph of your output: could this trigger `H^1 semantic detachment`?",
+    "poison_phrases": []
+  },
+  "created": "2026-03-18T08:11:21.885652+00:00"
+}

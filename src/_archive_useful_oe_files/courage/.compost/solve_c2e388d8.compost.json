@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_c2e388d8.prompt",
+  "composted_at": "2026-03-14T04:39:12.672239+00:00",
+  "run_id": "c2e388d8-d168-4eca-ab58-be07ad8b4731",
+  "fingerprint": "6ee4ec9a639a4c53",
+  "failure_categories": [
+    "floating_point_validation_error",
+    "broken_encapsulation",
+    "invariant_violation"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.8,
+    "quality": 0.2,
+    "reason": "The solution presents a facade of robustness that collapses under minimal scrutiny. It fails on two critical, fundamental principles of safe software design. First, its primary validation logic for `TimeDuration` is flawed due to a misunderstanding of IEEE 754 floating-point comparisons; the check `seconds < 0.0` incorrectly permits `f64::NAN`, violating the type's core invariant of representing a non-negative, physical time. This allows poison `NaN` values to propagate through the system. Second, the `Force` and `Impulse` newtypes break encapsulation by declaring their inner fields public (`pub f64`). This completely subverts the purpose of using the newtype pattern to enforce invariants, as any user can construct an invalid state directly (e.g., `Force(f64::NAN)`), rendering the pattern's safety benefits moot. The code is a textbook example of implementing the form of safety patterns without understanding their substance.",
+    "failure_modes": [
+      "floating_point_validation_error",
+      "broken_encapsulation",
+      "invariant_violation"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.742663531270999,
+    "coherence": 0.8724559023066486,
+    "decidability": 0.25733646872900096,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.61939674,
+    "entropy_bits": 1.40640494,
+    "l1_coherence": 3.9724316
+  }
+}

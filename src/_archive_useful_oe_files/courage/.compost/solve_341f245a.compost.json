@@ -1,0 +1,33 @@
+{
+  "original_file": "solve_341f245a.prompt",
+  "composted_at": "2026-03-07T05:17:19.968157+00:00",
+  "run_id": "341f245a-b2ab-44a1-9bf7-051cca7de5eb",
+  "fingerprint": "f57f29ba4f4d1b90",
+  "failure_categories": [
+    "H^2 formal bound violation",
+    "H^1 semantic detachment"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.1,
+    "reason": "The proof is invalid due to a catastrophic failure in its foundational model. The entire cancellation argument relies on a 'meron flip' operation that must satisfy two properties: weight invariance (W(C') = W(C)) and sign inversion (sign(C') = -sign(C)). The provided implementation violates both of these axioms according to its own definitions.\n\n1.  **Violation of Weight Invariance:** The weight is defined as the sum of the state vector's elements. The flip operation transforms a `[1, 0, 1]` pattern into `[1, 1, 1]`, which mechanically increases the weight by 1. Thus, `W(C') = W(C) + 1`, which invalidates cancellation.\n\n2.  **Violation of Sign Inversion:** The sign is defined by the parity of the number of `[1, 1]` patterns. The flip operation creates exactly two new `[1, 1]` pairs, changing the count by an even number (`\u0394N = +2`). This leaves the sign invariant (`sign(C') = sign(C)`), directly contradicting the requirement for cancellation.\n\nBecause the proposed transformation fails to produce pairs of configurations whose contributions `sign(C)W(C)` cancel, the central claim that the partition function reduces to the zero-meron sector is baseless. The proof does not contain a logical gap; it is constructed upon a self-contradictory premise.",
+    "failure_modes": [
+      "H^2 formal bound violation",
+      "H^1 semantic detachment"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7069606842356788,
+    "coherence": 0.8899129544290835,
+    "decidability": 0.2930393157643212,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

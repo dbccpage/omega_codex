@@ -1,0 +1,13 @@
+{"system_id": 1, "system_code": "threat_response", "system_name": "Threat Response", "description": "Fight/flight/freeze systems", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 2, "system_code": "social_fear", "system_name": "Social Fear", "description": "Fear of social rejection/exposure", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 3, "system_code": "reward_system", "system_name": "Reward System", "description": "Dopaminergic reward pathways", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 4, "system_code": "attention", "system_name": "Attention", "description": "Attentional control systems", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 5, "system_code": "memory", "system_name": "Memory", "description": "Memory encoding and retrieval", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 6, "system_code": "decision_making", "system_name": "Decision Making", "description": "Executive function and choice", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 7, "system_code": "trust", "system_name": "Trust", "description": "Social trust evaluation", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 8, "system_code": "identity", "system_name": "Identity", "description": "Self-concept and identity", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 9, "system_code": "emotion_regulation", "system_name": "Emotion Regulation", "description": "Affect modulation systems", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 10, "system_code": "social_cognition", "system_name": "Social Cognition", "description": "Theory of mind and social reasoning", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"system_id": 11, "system_code": "evidence_accumulation", "system_name": "Evidence Accumulation", "description": "Noisy integration of sensory evidence toward decision boundaries", "created_at": "2025-12-04T22:48:58.828782+00:00"}
+{"system_id": 12, "system_code": "criterion_control", "system_name": "Criterion Control", "description": "Setting and adjusting response thresholds based on context", "created_at": "2025-12-04T22:48:58.828782+00:00"}
+{"system_id": 13, "system_code": "perceptual_awareness", "system_name": "Perceptual Awareness", "description": "Conscious experience of sensory information", "created_at": "2025-12-04T22:48:58.828782+00:00"}

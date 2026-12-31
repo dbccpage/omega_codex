@@ -1,0 +1,36 @@
+// L169: FSP Variance and ℓ¹ Diagnostics
+// Domain: Computational Complexity — Statistical Mechanics
+// Tier: 9 (Many-Worlds DAG / Subobject Logic)
+//
+// Formalizes the relationship between the computational hardness of the Fermion Sign Problem (FSP)
+// and the ℓ¹ coboundary defect diagnostic.
+// In Quantum Monte Carlo, the partition function Z = sum(W) = sum(|W| * sign(W)).
+// When signs heavily oscillate, the variance of the estimator explodes exponentially with system size.
+// The ℓ¹ norm measures the total magnitude of defects across edges in the configuration graph.
+
+category MonteCarloSpace where
+  object Configuration
+  morphism phase_update : Configuration -> Configuration
+  proof finite_variance : forall c, exists v, phase_update(c) = v
+
+category SheafDefect where
+  object Coboundary
+  morphism l1_norm : Coboundary -> Coboundary
+  proof bounded_defect : forall s, exists b, l1_norm(s) <= b
+
+// Mapping statistical variance to categorical defect geometry
+functor VarianceToDefect : MonteCarloSpace -> SheafDefect where
+  object Configuration -> Coboundary
+  morphism phase_update -> l1_norm
+
+functor DefectToVariance : SheafDefect -> MonteCarloSpace where
+  object Coboundary -> Configuration
+  morphism l1_norm -> phase_update
+
+// The equivalence asserts that tracking the exponential variance growth of computational hardness 
+// maps functionally to tracking the ℓ¹ magnitude of the geometric topological defect.
+adjunction FspHardnessDuality where
+  left VarianceToDefect : MonteCarloSpace -> SheafDefect
+  right DefectToVariance : SheafDefect -> MonteCarloSpace
+  unit : forall c, DefectToVariance(VarianceToDefect(c)) = c
+  counit : forall s, VarianceToDefect(DefectToVariance(s)) = s

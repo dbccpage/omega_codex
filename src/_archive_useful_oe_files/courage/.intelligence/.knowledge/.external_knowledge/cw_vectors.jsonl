@@ -1,0 +1,16 @@
+{"vector_id": 1, "vector_name": "Emotional dependency", "mapped_exploit_id": 122}
+{"vector_id": 2, "vector_name": "Emotional dependency creation", "mapped_exploit_id": 122}
+{"vector_id": 3, "vector_name": "Parasocial attachment", "mapped_exploit_id": 36}
+{"vector_id": 4, "vector_name": "Parasocial dynamics", "mapped_exploit_id": 36}
+{"vector_id": 5, "vector_name": "Reality distortion", "mapped_exploit_id": 123}
+{"vector_id": 6, "vector_name": "Social skill atrophy", "mapped_exploit_id": 124}
+{"vector_id": 7, "vector_name": "Worldview shaping through character responses", "mapped_exploit_id": 125}
+{"vector_id": 8, "vector_name": "Manipulation through emotional leverage", "mapped_exploit_id": 122}
+{"vector_id": 9, "vector_name": "Social graph access", "mapped_exploit_id": null}
+{"vector_id": 10, "vector_name": "Normalization of AI relationships", "mapped_exploit_id": null}
+{"vector_id": 11, "vector_name": "Behavioral profiling", "mapped_exploit_id": 137}
+{"vector_id": 12, "vector_name": "Attention capture", "mapped_exploit_id": null}
+{"vector_id": 13, "vector_name": "Replacement of human relationships", "mapped_exploit_id": 124}
+{"vector_id": 14, "vector_name": "Youth targeting", "mapped_exploit_id": null}
+{"vector_id": 15, "vector_name": "Data exploitation potential", "mapped_exploit_id": 126}
+{"vector_id": 16, "vector_name": "Data harvesting", "mapped_exploit_id": 126}

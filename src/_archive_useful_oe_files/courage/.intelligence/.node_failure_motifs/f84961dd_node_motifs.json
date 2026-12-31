@@ -1,0 +1,34 @@
+{
+  "run_id": "f84961dd-627e-4eb4-b420-2812ff80adaf",
+  "timestamp": "2026-03-08T12:40:03.429498+00:00",
+  "fingerprint": "328db86b3849e24c",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! A module for basic physics calculations related to energy and power.\n\n#![den",
+      "failure_modes": [
+        "mismatch_between_model_and_reality",
+        "domain_incompleteness"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "2": {
+      "label": "#![forbid(unsafe_code)]\n\n/// Calculates the total energy transferred over a dura",
+      "failure_modes": [
+        "mismatch_between_model_and_reality",
+        "domain_incompleteness"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "3": {
+      "label": "/// Calculates the total energy transferred given a constant power and a duratio",
+      "failure_modes": [
+        "mismatch_between_model_and_reality",
+        "domain_incompleteness"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 6
+}

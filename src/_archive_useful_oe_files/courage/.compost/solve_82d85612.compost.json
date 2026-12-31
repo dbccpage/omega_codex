@@ -1,0 +1,26 @@
+{
+  "original_file": "solve_82d85612.prompt",
+  "composted_at": "2026-03-06T03:39:33.803269+00:00",
+  "run_id": "82d85612-00cf-44fa-af3a-13fa61aa6d9c",
+  "fingerprint": "c0c96e82ae8ad1a9",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated"
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Hostile",
+    "morphism_type": "MorphismType.Search",
+    "entropy": 0.6948996456862605,
+    "coherence": 0.9193277310924369,
+    "decidability": 0.3051003543137395,
+    "hostility": 0.8
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

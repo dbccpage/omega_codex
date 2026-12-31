@@ -1,0 +1,24 @@
+{
+  "original_file": "frontier_physics_holography_58c10714.py",
+  "composted_at": "2026-02-18T23:10:18.327416+00:00",
+  "verdict": {
+    "file_name": "frontier_physics_holography_58c10714.py",
+    "file_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\hardened_lambdas\\frontier_physics_holography_58c10714.py",
+    "survives": false,
+    "sbe_score": 1.0,
+    "code_comment_ratio": 5.43,
+    "duplication_ratio": 0.4,
+    "morphism_count": 3,
+    "import_count": 5,
+    "code_lines": 114,
+    "total_lines": 167,
+    "domain": "physics",
+    "digest": "3735f122351f8db9",
+    "reasons": [
+      "Duplication 0.40 > 0.3"
+    ],
+    "categorical_flags": [
+      "partial_morphism"
+    ]
+  }
+}

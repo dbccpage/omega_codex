@@ -1,0 +1,26 @@
+{
+  "original_file": "solve_c232a28e.prompt",
+  "composted_at": "2026-03-05T07:08:42.417322+00:00",
+  "run_id": "c232a28e-6f9f-4319-8302-b5705f689095",
+  "fingerprint": "823667f0380db435",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated"
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7381492822482598,
+    "coherence": 0.799373040752351,
+    "decidability": 0.2618507177517402,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.60731202,
+    "entropy_bits": 1.41680523,
+    "l1_coherence": 3.86847454
+  }
+}

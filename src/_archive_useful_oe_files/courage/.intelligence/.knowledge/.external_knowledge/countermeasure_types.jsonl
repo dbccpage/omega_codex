@@ -1,0 +1,5 @@
+{"type_id": 1, "type_code": "behavioral", "type_name": "Behavioral", "description": "Countermeasures targeting behavior modification", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"type_id": 2, "type_code": "cognitive", "type_name": "Cognitive", "description": "Countermeasures targeting cognitive processes", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"type_id": 3, "type_code": "educational", "type_name": "Educational", "description": "Training and awareness-based countermeasures", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"type_id": 4, "type_code": "social", "type_name": "Social", "description": "Community and social support countermeasures", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"type_id": 5, "type_code": "technical", "type_name": "Technical", "description": "Technology-based countermeasures", "created_at": "2025-12-04T04:20:15.470746+00:00"}

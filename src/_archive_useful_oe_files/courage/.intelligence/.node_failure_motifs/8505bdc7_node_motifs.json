@@ -1,0 +1,34 @@
+{
+  "run_id": "8505bdc7-a37d-47b2-a559-3bf83f19e1f2",
+  "timestamp": "2026-03-08T12:40:03.868605+00:00",
+  "fingerprint": "328db86b3849e24c",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "#![deny(unsafe_code)]\n#![forbid(warnings)]\n\n/// Calculates the total energy tran",
+      "failure_modes": [
+        "unhandled_edge_cases",
+        "domain_mismatch"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "2": {
+      "label": "#![deny(unsafe_code)]\n\n/// Calculates the total energy transferred given a const",
+      "failure_modes": [
+        "unhandled_edge_cases",
+        "domain_mismatch"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "3": {
+      "label": "/// Calculates the total energy transferred given a constant power and duration.",
+      "failure_modes": [
+        "unhandled_edge_cases",
+        "domain_mismatch"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 6
+}

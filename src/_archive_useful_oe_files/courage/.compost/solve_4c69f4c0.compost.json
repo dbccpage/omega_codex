@@ -1,0 +1,37 @@
+{
+  "original_file": "solve_4c69f4c0.prompt",
+  "composted_at": "2026-03-08T23:02:17.423580+00:00",
+  "run_id": "4c69f4c0-0d49-4e5c-9300-74b55f9adeb5",
+  "fingerprint": "5953f1fcd72e91be",
+  "failure_categories": [
+    "Assertive Correctness",
+    "Numerical Instability",
+    "Computational Complexity"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 8.5,
+    "quality": 8.0,
+    "reason": "The lambda successfully constructs a formal object representing General Relativity. It correctly implements the core differential geometric engine, deriving curvature from the metric via Christoffel symbols, thus rectifying the critical flaws of its predecessor. The object's structure correctly adheres to Single Obstruction Theory by making the global manifold's existence contingent on the vanishing of a formal H\u00b2 obstruction class, satisfying the prompt's primary constraint. The Lie algebra for the Lorentz group is correctly implemented. The primary weakness\u2014the non-computational, assertive nature of the obstruction check\u2014is deemed an acceptable simplification for a formal object of this type, where establishing the correct logical dependencies is paramount.",
+    "failure_modes": [
+      "Assertive Correctness",
+      "Numerical Instability",
+      "Computational Complexity"
+    ],
+    "sync_reason": "compilation_failed",
+    "sync_flag": null
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.669918442365098,
+    "coherence": 0.933649289099526,
+    "decidability": 0.330081557634902,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.67247479,
+    "entropy_bits": 1.0948188,
+    "l1_coherence": 3.29492771
+  }
+}

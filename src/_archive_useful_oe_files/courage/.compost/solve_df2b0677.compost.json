@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_df2b0677.prompt",
+  "composted_at": "2026-03-05T17:08:10.506397+00:00",
+  "run_id": "df2b0677-34e5-4f88-9aab-05f30b0816c8",
+  "fingerprint": "8d6622e64a5a1a11",
+  "failure_categories": [
+    "Semantic Mismatch: `CoveringPoset.edges` does not enforce covering relations or distinctness, failing to represent $E_{\\text{cov}}(P)$.",
+    "Over-Generalization/Missing Axioms: `BanachPresheaf.res` lacks functorial properties and is defined for arbitrary pairs of vertices, not just ordered ones.",
+    "Tautological Lemma: The lemma is a direct restatement of an axiom, lacking independent mathematical content or proof."
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.3,
+    "quality": 0.4,
+    "reason": "The formalization suffers from fundamental semantic mismatches between the informal mathematical statement and its Lean 4 representation. The primary flaw is that `CoveringPoset.edges` is merely an arbitrary `List (vertices \u00d7 vertices)` and carries no guarantee of representing 'covering edges' ($E_{\\text{cov}}(P)$) as required by the informal statement. It lacks constraints for order, the covering property, and allows for duplicate edges, which fundamentally misrepresents the sum $\\sum_{e \\in E_{\\text{cov}}(P)}$. Additionally, the `BanachPresheaf.res` definition is over-generalized and lacks the crucial functorial axioms expected of a presheaf on a poset. While the `edge_functional_reduction` lemma itself is syntactically correct and trivially proven by extracting components from the `CoboundaryLocal` structure, its correctness hinges on these flawed foundational definitions, rendering the entire formalization unfaithful to the mathematical intent.",
+    "failure_modes": [
+      "Semantic Mismatch: `CoveringPoset.edges` does not enforce covering relations or distinctness, failing to represent $E_{\\text{cov}}(P)$.",
+      "Over-Generalization/Missing Axioms: `BanachPresheaf.res` lacks functorial properties and is defined for arbitrary pairs of vertices, not just ordered ones.",
+      "Tautological Lemma: The lemma is a direct restatement of an axiom, lacking independent mathematical content or proof."
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Verify",
+    "entropy": 0.72348284509569,
+    "coherence": 0.8244837758112095,
+    "decidability": 0.27651715490430995,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.57676516,
+    "entropy_bits": 1.52754267,
+    "l1_coherence": 4.77301085
+  }
+}

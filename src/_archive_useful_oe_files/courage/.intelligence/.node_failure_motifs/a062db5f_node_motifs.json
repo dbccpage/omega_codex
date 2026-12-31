@@ -1,0 +1,40 @@
+{
+  "run_id": "a062db5f-3a2b-46f3-8e2c-86a374bc4e76",
+  "timestamp": "2026-03-08T23:39:43.473650+00:00",
+  "fingerprint": "16530332c152f144",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! l066.rs: Formal object `Programming Abstraction`\n//!\n//! This lambda exists ",
+      "failure_modes": [
+        "Incorrectness",
+        "JargonOversell",
+        "UnverifiableClaims",
+        "Incompleteness"
+      ],
+      "begemot_origin": "//! l066.rs"
+    },
+    "2": {
+      "label": "//! l066: Programming Abstraction\n//!\n//! This lambda formally constructs the co",
+      "failure_modes": [
+        "Incorrectness",
+        "JargonOversell",
+        "UnverifiableClaims",
+        "Incompleteness"
+      ],
+      "begemot_origin": "//! l066"
+    },
+    "3": {
+      "label": "//! l066.rs - Formal Object: Programming Abstraction\n//!\n//! This lambda defines",
+      "failure_modes": [
+        "Incorrectness",
+        "JargonOversell",
+        "UnverifiableClaims",
+        "Incompleteness"
+      ],
+      "begemot_origin": "//! l066.rs - Formal Object"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 12
+}

@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_849de93a.prompt",
+  "composted_at": "2026-03-07T00:00:42.173850+00:00",
+  "run_id": "849de93a-a467-4d24-b3d7-130670d60cf1",
+  "fingerprint": "1b8abcb99da9b597",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**VERDICT:** PROMOTED\n\n**EPISTEMIC VALUE:** 0.9\n\n**QUALITY:** 0.8\n\n**REASON:** The proof is mathematically sound and follows the correct steps. The Rabi oscillation probability P(|1>) is calculated co",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Command",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.685891073415156,
+    "coherence": 0.9292929292929293,
+    "decidability": 0.314108926584844,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

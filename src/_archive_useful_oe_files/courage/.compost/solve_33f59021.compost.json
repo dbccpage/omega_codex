@@ -1,0 +1,33 @@
+{
+  "original_file": "solve_33f59021.prompt",
+  "composted_at": "2026-03-07T21:39:14.400547+00:00",
+  "run_id": "33f59021-6b99-45fe-ac2c-76f9877a5542",
+  "fingerprint": "b344ef04b1362068",
+  "failure_categories": [
+    "H2 formal bound violation",
+    "H1 semantic detachment"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 1.0,
+    "quality": 2.0,
+    "reason": "The proof contains a fatal mathematical error that invalidates its central claim. The entire meron-cluster cancellation mechanism relies on pairing configurations (C, C') such that their Boltzmann weights are identical (W(C) = W(C')) and their fermion signs are opposite. The provided implementation fails the first condition.\n\nThe code defines clusters as connected regions of sites with the same occupation state. It then defines a cluster flip as inverting the occupation numbers within such a region. For the chosen Ising-like action, S = -U * \u03a3 \u03c3_i \u03c3_j, this operation does NOT preserve the action or the Boltzmann weight. The change in action is proportional to the number of bonds crossing the cluster's boundary, which is non-zero for any non-trivial cluster. This violates the fundamental precondition of the algorithm.\n\nA correct implementation requires defining clusters based on a bond-variable decomposition of the partition function (the Swendsen-Wang method), which this proof completely omits. Because the weight-invariance property fails, the pairing of configurations does not lead to cancellation, and the subsequent reduction of the partition function is baseless.",
+    "failure_modes": [
+      "H2 formal bound violation",
+      "H1 semantic detachment"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7062593488350448,
+    "coherence": 0.8889973958333334,
+    "decidability": 0.2937406511649552,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.72644506,
+    "entropy_bits": 0.97393681,
+    "l1_coherence": 3.02472323
+  }
+}

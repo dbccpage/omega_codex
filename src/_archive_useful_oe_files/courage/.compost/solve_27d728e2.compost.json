@@ -1,0 +1,37 @@
+{
+  "original_file": "solve_27d728e2.prompt",
+  "composted_at": "2026-03-05T04:34:15.646540+00:00",
+  "run_id": "27d728e2-03fc-4e31-9f91-7e128f90856d",
+  "fingerprint": "dbc1c54947d2f042",
+  "failure_categories": [
+    "missing_proof",
+    "dummy_definitions",
+    "fragmented_submission",
+    "typeclass_resolution_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.0,
+    "quality": 0.0,
+    "reason": "The submission is a fragmented meta-commentary rather than a valid Lean 4 proof. It contains no actual formalization, explicitly admits to using dummy definitions to bypass rigorous calculus, and fails to provide any executable Lean 4 code. The existential typeclass binder approach discussed is also syntactically and logically flawed in Lean 4.",
+    "failure_modes": [
+      "missing_proof",
+      "dummy_definitions",
+      "fragmented_submission",
+      "typeclass_resolution_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Hostile",
+    "morphism_type": "MorphismType.Verify",
+    "entropy": 0.7212952656712798,
+    "coherence": 0.8475699558173785,
+    "decidability": 0.2787047343287202,
+    "hostility": 0.8
+  },
+  "sbe": {
+    "purity": 0.52251257,
+    "entropy_bits": 1.66039737,
+    "l1_coherence": 4.73272361
+  }
+}

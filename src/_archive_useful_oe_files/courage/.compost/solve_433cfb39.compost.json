@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_433cfb39.prompt",
+  "composted_at": "2026-03-07T00:48:33.898833+00:00",
+  "run_id": "433cfb39-5dde-408a-96e5-9999e4fd3e65",
+  "fingerprint": "f9d0f2c2539e0353",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**VERDICT**\n{\"verdict\": \"COMPOSTED\", \"epistemic_value\": 0.0, \"quality\": 0.0, \"reason\": \"The proof lacks a demonstration of convergence for the Riemann sum, inconsistent notation, and unjustified choic",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7095883667794225,
+    "coherence": 0.8690095846645367,
+    "decidability": 0.2904116332205775,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

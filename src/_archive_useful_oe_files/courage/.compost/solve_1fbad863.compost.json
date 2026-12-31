@@ -1,0 +1,37 @@
+{
+  "original_file": "solve_1fbad863.prompt",
+  "composted_at": "2026-03-07T04:21:58.263986+00:00",
+  "run_id": "1fbad863-c126-4a09-ace3-67be0200ab73",
+  "fingerprint": "88937dd810cdaadf",
+  "failure_categories": [
+    "mathematical_error",
+    "invalid_assumptions",
+    "incomplete_implementation",
+    "misrepresentation_of_algorithm"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.1,
+    "reason": "The proof is a catastrophic failure of mathematical implementation and logical setup. \n1. **Incorrect Physics:** The core of the algorithm, the Hubbard-Stratonovich (HS) transformation, is implemented incorrectly. As detailed in the critique, the propagator for the interaction term is effectively inverted, applying fields to the wrong electronic configurations. This means the simulation is not modeling the Hubbard interaction correctly.\n2. **Incorrect Parameters:** The `gamma` parameter for the HS transformation is calculated with an incorrect formula (`cosh(\u03b3) = exp(\u0394\u03c4*U/4)` instead of the standard `exp(\u0394\u03c4*U/2)`), which would lead to quantitatively wrong results even if the propagator's structure were correct.\n3. **Circular Logic:** The proof uses the exact ground state, obtained from exact diagonalization, as both the trial wavefunction (`psi_t`) and the initial state for all walkers. This is a fatal logical flaw. The purpose of a QMC simulation is to find the ground state properties without prior knowledge of the exact answer. Using the answer as the input and guide makes the simulation a trivial exercise that proves nothing about the algorithm's ability to solve the problem.\n4. **Incompleteness:** The provided code is not a complete, executable program as requested by the prompt, cutting off before the main simulation step logic is defined.",
+    "failure_modes": [
+      "mathematical_error",
+      "invalid_assumptions",
+      "incomplete_implementation",
+      "misrepresentation_of_algorithm"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7233746898888131,
+    "coherence": 0.8719236564540432,
+    "decidability": 0.27662531011118685,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}
