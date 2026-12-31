@@ -361,10 +361,10 @@ than the theorem or left out a condition. All are corrected in the [ledger](../p
 | [ConsistencyOrderOfAHypergraph](../lean4/ConsistencyOrderOfAHypergraph.lean) | ANM-148, 149 | ANM-148 needs nonempty relations and covers sets of at most k. ANM-149 holds as written. |
 | [AnytimeFalseDiscoveryControl](../lean4/AnytimeFalseDiscoveryControl.lean) | ANM-150, 151 | Weights and e-values must be nonnegative, and the exact criterion is about the false share only. |
 | [MissingEquation](../lean4/MissingEquation.lean) | ANM-152, 153 | ANM-152 is about one finite carrier and holds up to equivalence. ANM-153 holds as written. |
-| [LearningLawsFromRefutations](../lean4/LearningLawsFromRefutations.lean) | ANM-159 to 163 | New. It answers target 039 and is now in the core build. It does not settle ANM-112. |
+| [LearningLawsFromRefutations](../lean4/LearningLawsFromRefutations.lean) | ANM-159 to 166 | Recorded the same day in [PR 1935](https://github.com/dbccpage/omega_codex/pull/1935). ANM-162 left out that every target needs a weakest sound law. It does not settle ANM-112. |
 
 **What this changes above.** Section E counts what failures and confirmations buy when the demand is a partition.
-There is now an exact condition for learning from failures alone ([ANM-160](../paper_claim_ledger.md#anm-160)): for all
+There is now an exact condition for learning from failures alone ([ANM-161](../paper_claim_ledger.md#anm-161)): for all
 targets, the list of laws must be closed under unions and have no infinite strictly descending sequence. The learner settles but is
 never told so, and an engine that must stop needs a confirmation or a budget. Circular contracts allow components
 that rely on each other to be checked for safety. They say nothing about whether the loop ever answers
@@ -435,7 +435,7 @@ that removal is safe. Its lemma-reuse experiment ended unclear. This is why item
    answer may wait only on answers of lower rank. Find when such a rank exists. *Trap:* two components each wait for the other,
    and every safety promise holds. *Unlocks* a proof that the repair loop does not hang.
 10. **Retrying when the state is hidden.** Decide when retries succeed with probability one, and how much memory they need.
-    This is target 038, beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
+    This is target 038, already being worked on, beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
     and the two cases look the same.
 11. **The earliest safe verdict.** Seats report in any order. Deciding early is safe exactly when every completion gives the same
     verdict. Prove it, then find the fewest reports that can force one and the cost of late corrections. *Trap:* “the first two that agree”

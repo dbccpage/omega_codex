@@ -2,19 +2,32 @@
 
 **AuthorityEffect:** None.
 
-## 1.14 (2026-12-31)
-
-**Proved.** [LearningLawsFromRefutations](lean4/LearningLawsFromRefutations.lean): ANM-159 to ANM-163, the answer to target 039.
-The full file replaced a stub in [PR 1934](https://github.com/dbccpage/omega_codex/pull/1934) and built as committed
-(Lean 4.35.0, no Mathlib). It is now a root of the core package.
+## 1.15 (2026-12-31)
 
 **Corrected.** ANM-134 to ANM-153 were compared with their Lean statements. No theorem is wrong. Two sentences were false as
-worded (ANM-143 and ANM-147, the second also in the paper), and others left out a condition or said more than was proved. The list is in
+worded (ANM-143 and ANM-147, the second also in the paper), and others left out a condition or said more than was proved.
+ANM-162 now says that every target needs a weakest sound law. The list is in
 [the review](docs/whats_under_aleph.md#j-review-of-the-files-added-on-30-and-31-december).
 
-**Links.** `docs/ANSWER.md` is now `docs/whats_under_aleph.md`.
+**Added.** [Fifteen next derivations](docs/whats_under_aleph.md#k-the-next-fifteen-derivations), none of them proved.
 
-**Not changed.** ANM-112, 115 and 116 stay open.
+## 1.14 (2026-12-31)
+
+**Proved.** ANM-159 to ANM-166 answer target 039, from the full
+[LearningLawsFromRefutations.lean](lean4/LearningLawsFromRefutations.lean) (1,906 lines, core Lean only).
+It builds unchanged, in 15 seconds, and is now a root of the core package. Every cited declaration has at most
+`propext`, `Classical.choice` and `Quot.sound`, with no `sorryAx`. All targets, converses, countermodels and degenerate
+cases of the prompt have a theorem. Each row was compared with its declaration.
+
+**Limits stated in the rows.** The general criterion (ANM-160) and its computable version (ANM-164) re-encode a learner as
+labels and vetoes and add little beyond its existence; the telltale and isolation forms are the informative ones. The
+computable class is defined in the file, relative to the listing of cases. The bound on changes is proved for menus that are
+finite up to mutual implication, not under the weaker condition of target 4. The ε version (ANM-166) is an instance of ANM-160.
+
+**Not claimed.** Novelty: the results mirror learning from positive data (Gold 1967, Angluin 1980, Blum and Blum 1975,
+Angluin 1988). ANM-112 stays open, because the law must be on a list given in advance.
+
+**Links.** `docs/ANSWER.md` was renamed `docs/whats_under_aleph.md` on main; the three links to it now use the new name.
 
 ## 1.13 (2026-12-31)
 
