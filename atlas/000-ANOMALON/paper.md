@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.13 (2026-12-31), some of the open audit findings repaired.
+**AuthorityEffect:** None. **Version:** 1.14 (2026-12-31), target 039 answered: when failures alone find the weakest sound law.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
@@ -116,6 +116,18 @@ within q times its acceptances bounds expected false acceptances by q times expe
 but not the expected share of false ones; a fixed total budget bounds the share ([ANM-150](paper_claim_ledger.md#anm-150)). Whether a given rule
 keeps a level under every stopping is decided exactly by backward induction ([ANM-151](paper_claim_ledger.md#anm-151)).
 
+**Finding the weakest sound law from failures alone.** Fix a list of decidable laws and an unknown target T.
+A learner sees every case outside T, in any order, and names a law after each one. Having a weakest sound law for each
+target is necessary and not enough, even when every subset of ℕ has one ([ANM-159](paper_claim_ledger.md#anm-159)). What decides it is a finite sample of failures
+that settles the answer for T and for every larger target in the class that fits the sample ([ANM-160](paper_claim_ledger.md#anm-160)). When the class holds every
+target that leaves out finitely many cases, this becomes: some finite set of failures leaves unrefuted only laws below one sound law.
+Then a learner that keeps its answer until refuted is enough, and for the class of all targets learning is possible exactly when the
+list is closed under unions and has no infinite strictly descending chain ([ANM-161](paper_claim_ledger.md#anm-161)). If finitely many laws survive some sample, the
+weakest law is enough. On a list of r laws up to mutual implication, a learner that keeps its answer until refuted changes it at most
+r − 1 times, and on one family of n + 1 laws every learner can be made to change n times ([ANM-162](paper_claim_ledger.md#anm-162), [ANM-165](paper_claim_ledger.md#anm-165)). Asking whether a case is in T makes the failures unnecessary and can
+help, but not always ([ANM-163](paper_claim_ledger.md#anm-163)). Computable learners and learning within ε are characterized the same way
+([ANM-164](paper_claim_ledger.md#anm-164), [ANM-166](paper_claim_ledger.md#anm-166)). The law must be on a list given in advance, so this does not settle ANM-112.
+
 **What "remove the obstruction, otherwise acquire structure" rests on.** Each step has its own
 result, and none stands in for the next.
 
@@ -136,7 +148,7 @@ gap ([ANM-126](paper_claim_ledger.md#anm-126)). With verdicts alone, certifying 
 as obstructed on a constant report takes 2^(n−1) − 1 calls. With witnesses, repeatedly asking for the lower
 endpoint needs at most one confirmation ([ANM-127](paper_claim_ledger.md#anm-127)). The call ceiling can
 fall while a particular stream costs more. Pairwise questions have a different bound
-([ANM-128](paper_claim_ledger.md#anm-128)). The [review](docs/ANSWER.md) compares the costs of asking,
+([ANM-128](paper_claim_ledger.md#anm-128)). The [review](docs/whats_under_aleph.md) compares the costs of asking,
 testing the stored bounds and evaluating the report directly.
 
 **When repair changes its own measure.** Each stage can make finite progress and the whole still go round
@@ -212,14 +224,14 @@ subterms already present does as well, so the candidates are at most quadratic i
 needed ([ANM-153](paper_claim_ledger.md#anm-153)). With variables this is a draft: the subterm at which a rewrite got stuck
 yields a short list of candidates ([ANM-115](paper_claim_ledger.md#anm-115) ‡). Whether left identity is the
 weakest useful law of its form is open ([ANM-116](paper_claim_ledger.md#anm-116) ‡). Learning the law from
-failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
+failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-112) ‡). Choosing the weakest sound law from a list given in advance is answered in section 7 ([ANM-159](paper_claim_ledger.md#anm-159) to [ANM-166](paper_claim_ledger.md#anm-166)).
 
 ## What is checked
 
 | | |
 |---|---|
-| Claims | 156 |
-| Backed by Lean core code | 119 |
+| Claims | 164 |
+| Backed by Lean core code | 127 |
 | Backed by Lean with Mathlib v4.35.0 | 33 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
@@ -227,14 +239,14 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
 sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more. Six files in
-[lean4](lean4/README.md#not-built) are fragments whose definitions are lost, and a seventh holds only `#print axioms` lines. No claim uses them.
+[lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
 Six files with Mathlib repeat results of core files. For each pair the theorems named in the bridge now follow from the core
 ([ANM-125](paper_claim_ledger.md#anm-125) and [ANM-154](paper_claim_ledger.md#anm-154) to [ANM-157](paper_claim_ledger.md#anm-157)); three of the pairs only for types in the lowest universe.
 
 ## Open work
 
-- [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133). Target 035 is answered by [ANM-134](paper_claim_ledger.md#anm-134) to [ANM-141](paper_claim_ledger.md#anm-141). Targets 029, 030, 031, 033, 037 and 040 are answered by [ANM-142](paper_claim_ledger.md#anm-142) to [ANM-153](paper_claim_ledger.md#anm-153). 039 waits for its full file. Prompts 034, 036, 038, 041 and 042 remain in [docs/prompts](docs/prompts).
-- Recover or retire the six fragments, each marked at its top as not compiled, and the seventh file, all listed in [lean4](lean4/README.md#not-built).
+- [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133). Target 035 is answered by [ANM-134](paper_claim_ledger.md#anm-134) to [ANM-141](paper_claim_ledger.md#anm-141). Targets 029, 030, 031, 033, 037 and 040 are answered by [ANM-142](paper_claim_ledger.md#anm-142) to [ANM-153](paper_claim_ledger.md#anm-153). Target 039 is answered by [ANM-159](paper_claim_ledger.md#anm-159) to [ANM-166](paper_claim_ledger.md#anm-166). Prompts 034, 036, 038, 041 and 042 remain in [docs/prompts](docs/prompts).
+- Recover or retire the six fragments, each marked at its top as not compiled, listed in [lean4](lean4/README.md#not-built).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
 - Discovery of rules from samples (C15-099 and C15-105 in [Phase 2](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE2.md)).
 - Carrying a correction without a supplied law ([ANM-112](paper_claim_ledger.md#anm-112) ‡).

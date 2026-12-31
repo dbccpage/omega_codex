@@ -3,7 +3,8 @@
 All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0, except those listed under [Not built](#not-built).
 
 - `lake build` here builds [AnomalonV000.lean](AnomalonV000.lean), [OnlineMemory.lean](OnlineMemory.lean),
-  [AuditRepairs.lean](AuditRepairs.lean), [LevelClaims.lean](LevelClaims.lean) and [Recovery.lean](Recovery.lean)
+  [AuditRepairs.lean](AuditRepairs.lean), [LevelClaims.lean](LevelClaims.lean),
+  [LearningLawsFromRefutations.lean](LearningLawsFromRefutations.lean) and [Recovery.lean](Recovery.lean)
   with the modules they import. No Mathlib.
 - `lake exe cache get && lake build` in [mathlib](mathlib) builds the files that need Mathlib v4.35.0: 28 developments,
   [LevelClaimsMathlib.lean](LevelClaimsMathlib.lean), the six `Core*Bridge.lean` files below with the core modules they
@@ -38,9 +39,6 @@ cannot be compiled and nothing in the paper rests on them: HiddenFirstHitRepair.
 MinimumPhantomFreeLibraries.lean, OptimalAdaptiveAcquisition.lean,
 OptimalEnergyInterfaceAcquisition.lean, QuantitativeGlobalization.lean and
 RelationalTransferCalculus.lean.
-
-LearningLawsFromRefutations.lean (target 039) holds only its `#print axioms` lines. It waits for the
-full file and nothing in the paper rests on it.
 
 Three files are scripts, run with `lake env lean` after a build: AxiomAudit.lean prints axioms,
 CheckClaims.lean and CheckDuplicates.lean check the recovered claims.
