@@ -9,8 +9,8 @@ checked. The limitations are in sections 5 and 10.
 | | |
 | --- | --- |
 | Base of the programme | `b84017a30dc06f391e22760d94424195836d0e05` |
-| `main` merged into this branch at | `73ffd2ae20a3692d09c51ae9ee86dc25179638ab` |
-| Head that the results below were run on | `0a9586d869b698001ad22d1a0eb26231ab13f86f` |
+| `main` merged into this branch at | `d00f6a4d38820d79056d0eba2076c36ffe8b794c` |
+| Head that the results below were run on | `aea87f3cb01e52f29e85b00b0c4671a900f4796f` |
 
 The commit that adds this record follows that head and changes only this file.
 
@@ -31,9 +31,9 @@ The commit that adds this record follows that head and changes only this file.
   dependents. It is now the definition its companion file already used, and the theorem
   drafted about it is proved. Nothing supported imports either file.
 - **CI.** Two jobs in `.github/workflows/symbol-game-pr.yml` run `code/tools/check.sh`.
-- **Size.** The pull request adds 7,991 lines; it added 41,257. By kind: source 2,124; tests
+- **Size.** The pull request adds 8,017 lines; it added 41,257. By kind: source 2,124; tests
   1,648; Lean 1,082; generated records, fixtures and lock files 1,727; tools and CI 888;
-  prose 509. The file inventories (33,000 lines) are no longer stored. `code/tools/inventory.py`
+  prose 535. The file inventories (33,000 lines) are no longer stored. `code/tools/inventory.py`
   rebuilds them, checked byte for byte except for rows about files this branch changed. What was
   found by reading stays in `code/tools/rust_findings.json`.
 
@@ -119,7 +119,8 @@ rustc 1.100.1, clippy of the same release, Python 3.12.3, Lean 4.35.0, Mathlib v
 
 Each gate was also seen to fail on a planted fault: a changed answer in the shared cases, a changed
 demonstration, a `sorry` in a supported file, a project axiom under a supported theorem, and an
-import of a retired module. The Python code was not mutation tested.
+import of a retired module. The last one also failed on GitHub when this record first named a
+retired module; the audit now lists the record as prose. The Python code was not mutation tested.
 
 Red checks on the pull request that are not about this work: `Fast gate`, `Web product checks` and
 `Development CI` fail on every pull request, because files they need are missing from `main`.
@@ -135,7 +136,8 @@ its SHA-256, whether the data is equal, and any difference in behaviour. The rec
 - Behaviour: equal in 180. `docs/pcc_obstruction_contract.py` supplied the placeholder
   `urn:omega:unnamed` for a document with no `contract_id`. Decision: it stays absent. The
   document names itself by `packet_id`.
-- Consumers: none. Searched: imports, dynamic loading, file discovery and the 181 names, in every
+- Consumers: none. Three tracked files name a retired module without using it: a stored list of
+  duplicates, the test of the ledger, and this record. Searched: imports, dynamic loading, file discovery and the 181 names, in every
   tracked file. Code outside this repository was not searched.
 
 ## 9. Lean and Rust
