@@ -5,7 +5,6 @@ from __future__ import annotations
 from fractions import Fraction
 
 import pytest
-
 from gr_l1.domain.result import DomainError, Ok, Result
 from gr_l1.domain.solvers.gram_audit import (
     GramSchurReport,

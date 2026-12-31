@@ -15,7 +15,6 @@ from fractions import Fraction
 from typing import Dict, List, Mapping, Sequence, Tuple, cast
 
 import numpy as np
-
 from gr_l1.domain.regge.lorentzian_regge import (
     IntrinsicLorentzian4Complex,
     Lorentzian4Complex,

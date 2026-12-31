@@ -16,7 +16,6 @@ from fractions import Fraction
 
 import numpy as np
 import pytest
-
 from gr_l1.application.solvers.phi_l1_lp import solve_phi
 from gr_l1.domain.geometry.finite_cochain_complex import FiniteCochainComplex
 from gr_l1.domain.solvers.finite_obstruction import (

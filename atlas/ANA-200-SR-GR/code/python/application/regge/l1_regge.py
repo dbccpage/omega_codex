@@ -14,9 +14,6 @@ from itertools import product
 from typing import Any, Dict, List, Literal, Optional
 
 import numpy as np
-from numpy.typing import NDArray
-from scipy.optimize import linprog
-
 from gr_l1.domain.geometry.complex import SimplicialComplex
 from gr_l1.domain.geometry.simplex import (
     cayley_menger_volume_sq,
@@ -28,6 +25,8 @@ from gr_l1.domain.solvers.nonlinear_certificate import (
     NonlinearLowerBoundCertificate,
     evaluate_conditional_lower_bound,
 )
+from numpy.typing import NDArray
+from scipy.optimize import linprog
 
 
 def _freeze_array(arr: NDArray[np.float64]) -> NDArray[np.float64]:

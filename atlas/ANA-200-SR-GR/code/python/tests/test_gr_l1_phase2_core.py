@@ -18,9 +18,6 @@ from fractions import Fraction
 
 import numpy as np
 import pytest
-from hypothesis import given, settings
-from hypothesis import strategies as st
-
 from gr_l1.application.pipelines.certified import (
     FingerprintedBag,
     Pipeline,
@@ -39,6 +36,8 @@ from gr_l1.domain.solvers.exact_lp import (
     exact_rational_l1_quotient,
     solve_exact_l1_quotient_checked,
 )
+from hypothesis import given, settings
+from hypothesis import strategies as st
 
 TRIANGLE_D0 = (
     (Fraction(-1), Fraction(1), Fraction(0)),

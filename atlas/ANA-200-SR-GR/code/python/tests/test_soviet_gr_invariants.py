@@ -21,7 +21,6 @@ from fractions import Fraction
 
 import numpy as np
 import pytest
-
 from gr_l1.application.regge.wdw_constraint import (
     CauchySlice3D,
     DiscreteWDWConstraintSystem,

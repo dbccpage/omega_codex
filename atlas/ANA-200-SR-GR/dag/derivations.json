@@ -1,0 +1,3610 @@
+{
+ "schema": "ana-200.derivations/1",
+ "authority_effect": "None",
+ "ledger": "atlas/ANA-200-SR-GR/paper_claim_ledger.md",
+ "paper": "atlas/ANA-200-SR-GR/paper.md",
+ "paths": "relative to the repository root",
+ "reading": "A listed file holds declarations or tests that the ledger cites for the row. The listing does not say the whole claim is proved; the ledger status and its terms decide that.",
+ "claims": [
+  {
+   "id": "P01",
+   "ledger_section": "2.1",
+   "title": "Finite real spaces, a linear repair map, strictly positive coordinate weights, and a datum define a weighted absolute residual problem.",
+   "status": "DEFINED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/RestrictionContractivity.lean",
+     "declarations": [
+      "repairCost"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P02",
+   "ledger_section": "2.1",
+   "title": "Distance to \\operatorname{im}D is attained and defines a quotient norm; zero iff image membership; translation invariance, absolute homogeneity, triangle inequality, and a Lipschitz estimate.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/QuotientL1Duality.lean",
+     "declarations": [
+      "isRepairMin_gauge_invariant"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P03",
+   "ledger_section": "2.1",
+   "title": "Exact weighted duality: \\Phi=\\max_{D^Tw=0,\\,\\lvert w_i\\rvert\\le a_i}w^T\\omega. Feasible primal and dual data with equal objective certify optimality; rational data admit rational optimal certificates.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/QuotientL1Duality.lean",
+     "declarations": [
+      "weighted_zero_gap_optimality"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/StrongLPDuality.lean",
+     "declarations": [
+      "weighted_l1_strong_duality_exists"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P04",
+   "ledger_section": "2.1",
+   "title": "On the cyclic triangle, \\Phi=a_{\\min}\\lvert\\sum_i\\omega_i\\rvert. Equal spreading is optimal for equal weights, generally not for unequal weights.",
+   "status": "PROVED by a lower bound and saturating certificate",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/StrongLPDuality.lean",
+     "declarations": [
+      "cyc_strong_duality_check"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P05",
+   "ledger_section": "2.1",
+   "title": "For ED=0, 0\\to\\ker E/\\operatorname{im}D\\to V/\\operatorname{im}D\\to\\operatorname{im}E\\to0.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/SimplicialComplex.lean",
+     "declarations": [
+      "class_eq_iff"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P06",
+   "ledger_section": "2.1",
+   "title": "Faithful cell inclusion with the same old positive weights gives \\Phi_K(i^*\\omega')\\le\\Phi_{K'}(\\omega'). Adding only successor cells leaves the old predecessor repair quotient unchanged.",
+   "status": "PROVED by restriction",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/RestrictionContractivity.lean",
+     "declarations": [
+      "restriction_inf_contractivity"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_f6_relative_kasner_wall.py",
+     "declarations": [
+      "test_triangle_attachment_and_loss_cocycle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "ledger_section": "2.1",
+   "title": "Filling a triangle changes H^1:\\mathbb R\\to0, exposes E\\omega=1, preserves \\Phi(1,0,0)=1, and changes the counting-inner-product Laplacian spectrum from \\{0,3,3\\} to \\{3,3,3\\}.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/HodgeDiracSUSY.lean",
+     "declarations": [
+      "delta1_is_3_identity"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/SimplicialComplex.lean",
+     "declarations": [
+      "ring3_h1_nontrivial",
+      "tri3_h1_trivial"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P08",
+   "ledger_section": "2.1",
+   "title": "A class extends as a closed class iff its relative connecting class is zero. The filled-triangle connecting map is an isomorphism.",
+   "status": "PROVED via the short exact sequence of cellular cochains",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/SimplicialComplex.lean",
+     "declarations": [
+      "tri3_omega_not_closed"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P09",
+   "ledger_section": "2.1",
+   "title": "Bounded finite filtrations converge to associated-graded cohomology; integral extension data may remain. The displayed cokernels are \\mathbb Z/4 and (\\mathbb Z/2)^2.",
+   "status": "IMPORTED convergence [R2]; PROVED/CHECKED elementary cokernel example",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_f6_relative_kasner_wall.py",
+     "declarations": [
+      "test_snf_invariants_and_graded_tensor_sign"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "P10",
+   "ledger_section": "2.2",
+   "title": "Repair-compatible contractions decrease quotient cost. Reflection of zero holds exactly when F^{-1}(\\operatorname{im}D')=\\operatorname{im}D. A contractive repair-compatible retraction gives equality.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/LossCocycle.lean",
+     "declarations": [
+      "cochain_map_contractive_transport"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P11",
+   "ledger_section": "2.2",
+   "title": "Residual-cost loss is nonnegative and telescopes under composition.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/LossCocycle.lean",
+     "declarations": [
+      "contractive_transport_loss_nonneg",
+      "loss_cocycle_additivity"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P12",
+   "ledger_section": "2.2",
+   "title": "Signals encoded inside the repair image are erased by the quotient. A direct-sum block with zero repair component retains an independent signal and yields \\Phi_D(p)+\\lVert H\\rVert.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/QuotientL1Duality.lean",
+     "declarations": [
+      "weighted_gauge_pairing_invariant"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P13",
+   "ledger_section": "2.2",
+   "title": "An observable factors through a report iff it is constant on report fibres. A preceding bijection does not turn a noninjective report into an injective one.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/HorizonReportFibre.lean",
+     "declarations": [
+      "no_readBack_of_merge",
+      "readBack_after_step_iff"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P14",
+   "ledger_section": "2.2",
+   "title": "A deterministic exact readout alternating sign after each repeatable loop needs two states and has a two-state realization; constant return needs one.",
+   "status": "PROVED for fixed initial output and state-determined output",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "P15",
+   "ledger_section": "2.2",
+   "title": "For the five-triangle fan, a private-edge residual increases under every positive coexact quadratic-gradient step. The common-edge fixture changes 5\\to20/3 at step 1/3.",
+   "status": "PROVED",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr_review_extensions.py",
+     "declarations": [
+      "test_five_triangle_fan_descent_exact"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "P16",
+   "ledger_section": "2.2",
+   "title": "A dual linearization witness with \\lVert J^Ty\\rVert_\\infty\\le\\eta and a validated remainder budget excludes roots locally when y^TF_0-\\eta\\rho-M\\rho^2/2>0.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/NonlinearL1Bound.lean",
+     "declarations": [
+      "conditional_no_root_in_ball"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_nonlinear_regge_certificate.py",
+     "declarations": [
+      "test_nonlinear_certificate_quadratic_1d_fixture"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P17",
+   "ledger_section": "2.3",
+   "title": "The explicit \\Delta^2*C_6 edge data give positive-definite simplex Grams, isometric shared-face gluings, and identity/half-turn normal return.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+     "declarations": [
+      "star_holonomy_examples"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P18",
+   "ledger_section": "2.3",
+   "title": "Sector-development and deficit-holonomy conventions are inverse; generic rotations detect the distinction. A half-turn endpoint has order-four lifts under \\mathrm{Spin}(2)\\to\\mathrm{SO}(2).",
+   "status": "DEFINED/PROVED covering algebra; orientation control CHECKED",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr_review_extensions.py",
+     "declarations": [
+      "test_metric_returns_reversal_and_spin2_lifts"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "P19",
+   "ledger_section": "2.3",
+   "title": "On a nondegenerate piecewise-Euclidean manifold, signed Regge action, area-weighted absolute curvature, and edge stationarity residual are different quantities. Boundary turning uses \\pi. Restricted hinge subdivision …",
+   "status": "DEFINED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/ReggeFiniteAction.lean",
+     "declarations": [
+      "zero_action_does_not_imply_flat"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/WitnessedDifference/BoxReggeAction.lean",
+     "declarations": [
+      "first_variation",
+      "stationary_iff"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/bin/regge_4d.rs",
+     "declarations": []
+    }
+   ]
+  },
+  {
+   "id": "P20",
+   "ledger_section": "2.3",
+   "title": "The analytic \\partial\\Delta^5 family with s_{01}=x\\in(1,8/3) is realizable and gives d_2\\varepsilon=2\\theta_B-\\theta_C-\\theta_0<0.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+     "declarations": [
+      "cayley_menger_d4"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P21",
+   "ledger_section": "2.3",
+   "title": "Appropriate dual-cell Regge Bianchi identities use ordered transported rotations.",
+   "status": "IMPORTED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/RaveraDfmCartanRegge.lean",
+     "declarations": [
+      "cartan_regge_hinge_holonomy_witness"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr_review_extensions.py",
+     "declarations": [
+      "test_ordered_dual_cell_bianchi_word_and_negative_controls"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P22",
+   "ledger_section": "2.3",
+   "title": "A nonzero Lorentz-algebra element conjugate to all positive multiples prevents a finite-valued, positive-definite, homogeneous, fully conjugation-invariant magnitude.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/LorentzNormObstruction.lean",
+     "declarations": [
+      "no_positive_homogeneous_conjugation_invariant_separating_scalar_on_so13_rat"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P23",
+   "ledger_section": "2.3",
+   "title": "For any two nondegenerate Euclidean tetrahedra, the consistent interior or exterior phase satisfies \\lvert S(J')-S(J)\\rvert\\le\\pi\\lVert J'-J\\rVert_1.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/PonzanoRegge6j.lean",
+     "declarations": [
+      "discrete_path_action_bound_two_step",
+      "fixed_angle_holder_6"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+     "declarations": [
+      "schlafli_rational_d3"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P24",
+   "ledger_section": "2.3",
+   "title": "A positive finite Hilbert-space Gram form gives the Schur residual, span-inclusion criterion, and rank increment formula, including singular preparation blocks.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/docs/8_proofs.lean",
+     "declarations": [
+      "gram_example_schur_witness"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/GramSchurCompleteness.lean",
+     "declarations": [
+      "schur_zero_iff_connected_in_product_span"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/Monograph/BoundaryGluing.lean",
+     "declarations": [
+      "two_filling_gluing_forms"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_boundary_filling.py",
+     "declarations": [
+      "test_generated_family_is_not_complete_and_residuals_match"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/bin/boundary_gluing.rs",
+     "declarations": []
+    }
+   ]
+  },
+  {
+   "id": "P25",
+   "ledger_section": "2.3",
+   "title": "Bounded positive A plus finite \\operatorname{Tr}(e^{-A}) implies finite dimension. Boundedness alone does not. Fixed-regulator convergence does not imply uniform convergence.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/docs/8_proofs.lean",
+     "declarations": [
+      "two_cutoff_mode_cost_bounds"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P26",
+   "ledger_section": "2.3",
+   "title": "A synchronous radius-r update has radius-rt dependency after t steps.",
+   "status": "PROVED by induction",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_f6_relative_kasner_wall.py",
+     "declarations": [
+      "test_lattice_anisotropy_and_kasner_vacuum_jet"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "P27",
+   "ledger_section": "2.3",
+   "title": "The coordinate \\ell^1 gradient cost distinguishes Euclidean-unit gradients by 1 versus 7/5, and uniform refinement does not remove that anisotropy.",
+   "status": "PROVED by explicit linear fields",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_f6_relative_kasner_wall.py",
+     "declarations": [
+      "test_lattice_anisotropy_and_kasner_vacuum_jet"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "P28",
+   "ledger_section": "2.3",
+   "title": "Fixed linear quotient energies are absolutely homogeneous and convex along affine lines; no separated wells arise on that fixed ray. Nonlinear encodings can create two minima.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/LinearEnergy.lean",
+     "declarations": [
+      "linear_energy_convex"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "P29",
+   "ledger_section": "2.3",
+   "title": "With orthogonal degree spaces, (d+d^*)^2=\\Delta, parity anticommutes, and the finite index is Euler characteristic. The graded tensor sign is necessary in characteristic zero.",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/HodgeComplexGeneral.lean",
+     "declarations": [
+      "hodge_kernel_iff_harmonic"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/WittenSpectralPairing.lean",
+     "declarations": [
+      "hodge_filled_triangle_witten_index"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_f6_relative_kasner_wall.py",
+     "declarations": [
+      "test_snf_invariants_and_graded_tensor_sign"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "O01",
+   "ledger_section": "5",
+   "title": "Certified nonlinear Regge solve or exclusion",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "O02",
+   "ledger_section": "5",
+   "title": "Geometric transport coupled to spinor dynamics",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "O03",
+   "ledger_section": "5",
+   "title": "Physical preparation completeness",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "O04",
+   "ledger_section": "5",
+   "title": "Continuum and isotropic limit",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "O05",
+   "ledger_section": "5",
+   "title": "Limiting clock and finite-dimensionality argument",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "O06",
+   "ledger_section": "5",
+   "title": "General structural growth/descent",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "O07",
+   "ledger_section": "5",
+   "title": "Selection of physical terms from the primitive program",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "O08",
+   "ledger_section": "5",
+   "title": "Fermion-sign computational result",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "V01",
+   "ledger_section": "6.1",
+   "title": "All 125 integer triples in [-2,2]^3, each with weights (1,1,1),(1,2,3),(3,1,2): potential, residual, dual feasibility, and zero objective gap.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V02",
+   "ledger_section": "6.1",
+   "title": "ED=0, ranks, both triangle Laplacians, and a basis of hollow-triangle eigenvectors.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V03",
+   "ledger_section": "6.1",
+   "title": "Reweighting loss telescopes; allowing the identity repair removes a previously nonzero scalar datum.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V04",
+   "ledger_section": "6.1",
+   "title": "Five-fan Gram, common-edge 5\\to20/3, its 1/7 cancellation, and the private-edge formula at four positive steps.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V05",
+   "ledger_section": "6.1",
+   "title": "Six-sector identity and half-turn products, positive normal Gram determinants, and generic rotation distinct from its inverse.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V06",
+   "ledger_section": "6.1",
+   "title": "Lorentz-algebra membership, metric preservation, and boost conjugation N\\mapsto2N.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V07",
+   "ledger_section": "6.1",
+   "title": "Orthogonal preparation projector, full three-filling residual Gram, residual rank 1, combined rank 3.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V08",
+   "ledger_section": "6.1",
+   "title": "Graded tensor differential squares to zero; unsigned version has the nonzero cross term.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V09",
+   "ledger_section": "6.1",
+   "title": "Three copies of a primitive cube-root phase multiply to 1 with charge sum 3.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V10",
+   "ledger_section": "6.1",
+   "title": "Two 2-by-2 integer matrices have Smith invariants (1,4) and (2,2).",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "V11",
+   "ledger_section": "6.1",
+   "title": "Three rational metrics: Gram positive definiteness, determinant formula, inverse-Gram dihedral cosine squares and signs.",
+   "status": "CHECKED",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "N01",
+   "ledger_section": "6.1",
+   "title": "Independently enumerate all six four-simplices and all 20 triangle hinges of \\partial\\Delta^5; reconstruct deficit angles and compare the scalar coboundary with P20's formula at x=121/100.",
+   "status": "CHECKED (floating)",
+   "lean": [],
+   "code": [],
+   "note": "The program is the Python block in ledger §8."
+  },
+  {
+   "id": "R01-EMERGENT-CAUSALITY",
+   "ledger_section": "10",
+   "title": "Under continuum carrier refinement a\\to 0, the Lieb–Robinson Duhamel influence envelope converges to the sharp Minkowski forward causal cone with c_{\\mathrm{eff}}=v_{\\mathrm{LR}}, and the discrete defect 4-current …",
+   "status": "REQUIRES_CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "R02-RELATIONAL-SPINE",
+   "ledger_section": "10",
+   "title": "Formal operational definition of the 8-stage vocabulary Presentation \\to Family \\to Representation \\to Fiber Bundle \\to Fact \\to Compression \\to Obstruction \\to Relational Regge Curvature, grounding relational …",
+   "status": "REQUIRES_CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "R03-REGGE-HOLONOMY",
+   "ledger_section": "10",
+   "title": "Regge deficit \\epsilon_h=2\\pi-\\sum\\theta on codimension-2 bones is identical to irreducible cochain quotient holonomy without an ambient metric container, and d^1\\circ d^0\\equiv 0. [Correction (OBL-R03-02): the original …",
+   "status": "REQUIRES_CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "R04-OPERATIONAL-STICKINESS",
+   "ledger_section": "10",
+   "title": "Projection friction \\inf_\\alpha\\|\\delta-d^0\\alpha\\|_1>0 halts fluent continuation when a difference cochain cannot factor through local gauge repair, certified by a dual witness y\\in\\ker((d^0)^T) with \\|y\\|_\\infty\\le 1 …",
+   "status": "REQUIRES_CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "GR090-M1",
+   "ledger_section": "11",
+   "title": "Additive cochain curvature and gauge-invariant holonomy on the oriented triangle, exact `Rat`: d^1\\circ d^0=0; exact iff zero holonomy; curvature descends to C^1/\\operatorname{im}(d^0) with \\ker\\overline{d^1}=H^1 …",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR002/SimplicialComplex.lean",
+     "declarations": [
+      "ring3_h1_nontrivial",
+      "tri3_h1_trivial"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR090/CochainHolonomy.lean",
+     "declarations": [
+      "GR090.CochainHolonomy.curvatureBarCycle_eq_zero",
+      "GR090.CochainHolonomy.curvatureBar_eq_zero_iff",
+      "GR090.CochainHolonomy.cycleWitness_class_ne_zero",
+      "GR090.CochainHolonomy.d1_d0_zero",
+      "GR090.CochainHolonomy.exact_holonomy_zero",
+      "GR090.CochainHolonomy.exact_isFlatCycle",
+      "GR090.CochainHolonomy.flat_not_exact_unfilled_cycle",
+      "GR090.CochainHolonomy.holonomy_gauge_invariant",
+      "GR090.CochainHolonomy.zero_holonomy_exact"
+     ]
+    },
+    {
+     "file": "fm/lean/Aleph/WitnessedDifference/NonabelianCurvatureShadow.lean",
+     "declarations": [
+      "walkBij_closed_loop_conjugacy",
+      "walkBij_gauge_covariant"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr090_mechanisms.py",
+     "declarations": [
+      "test_cycle_holonomy_gauge_invariant_random",
+      "test_d1_d0_zero_exhaustive_small",
+      "test_exact_iff_residuals_vanish",
+      "test_flat_not_exact_unfilled_four_cycle",
+      "test_nonabelian_holonomy_conjugates_under_gauge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GR090-M2",
+   "ledger_section": "11",
+   "title": "Exact ℓ¹ dual witness on the triangle: y\\in\\ker((d^0)^T), \\|y\\|_\\infty\\le1 certifies y\\cdot\\delta\\le\\|\\delta-d^0\\alpha\\|_1 for all \\alpha; exact data bound 0. Exact optimum (theorem claim, unit-weight P04 in …",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR090/CochainHolonomy.lean",
+     "declarations": [
+      "GR090.CochainHolonomy.curvatureBar_bijective",
+      "GR090.CochainHolonomy.dual_bound_zero_on_exact",
+      "GR090.CochainHolonomy.dual_witness_bound",
+      "GR090.CochainHolonomy.ker_d0T_triangle",
+      "GR090.CochainHolonomy.triangle_ones_repair_cost_three",
+      "GR090.CochainHolonomy.triangle_repair_cost_exact",
+      "GR090.CochainHolonomy.triangle_stickiness_witness"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr090_mechanisms.py",
+     "declarations": [
+      "test_dual_witness_certifies_l1_lower_bound"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GR090-M3",
+   "ledger_section": "11",
+   "title": "Regge deficit bookkeeping from declared angles, exact coefficients of \\pi; closed-surface counting \\sum\\mathrm{deficit}=2\\chi from face-angle sum and 3F=2E; tetra/octa/icosa totals 4; decoupling witness curvature 1\\ne …",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR090/ReggeGaussBonnet.lean",
+     "declarations": [
+      "GR090.ReggeGaussBonnet.curvature_deficit_decoupled",
+      "GR090.ReggeGaussBonnet.flat_vertex_deficit_zero",
+      "GR090.ReggeGaussBonnet.gauss_bonnet_counting",
+      "GR090.ReggeGaussBonnet.icosahedron_total",
+      "GR090.ReggeGaussBonnet.octahedron_total",
+      "GR090.ReggeGaussBonnet.six_equilateral_flat",
+      "GR090.ReggeGaussBonnet.tetrahedron_total",
+      "GR090.ReggeGaussBonnet.total_deficit_eq"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr090_mechanisms.py",
+     "declarations": [
+      "test_regge_deficit_decoupled_from_cochain_curvature"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GR090-M4",
+   "ledger_section": "11",
+   "title": "ℓ¹ causal lattice on \\mathbb Z^2: partial order, positive dilation preserves causality, finite propagation neighbourhood. Diamond: Lean proves the recurrence arithmetic of the defined `diamondCount n = 2n^2+2n+1` (step …",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR090/L1CausalLattice.lean",
+     "declarations": [
+      "GR090.L1CausalLattice.causal_antisymm",
+      "GR090.L1CausalLattice.causal_refl",
+      "GR090.L1CausalLattice.causal_trans",
+      "GR090.L1CausalLattice.diamondCount_succ",
+      "GR090.L1CausalLattice.diamond_ratio_bounds",
+      "GR090.L1CausalLattice.dilate_preserves"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr090_mechanisms.py",
+     "declarations": [
+      "test_l1_causal_lattice_scaling_and_propagation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GR090-M5",
+   "ledger_section": "11",
+   "title": "Finite constraint-algebra closure: antisymmetry ⇒ self-bracket 0; closure under linear combinations given bilinearity and a subspace-closed target; Dirac parity instances only: Lean dimension 1 (`dirac_1x1_singular`: …",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR090/ConstraintClosure.lean",
+     "declarations": [
+      "GR090.ConstraintClosure.antisymm_not_jacobi_witness",
+      "GR090.ConstraintClosure.closure_under_combination",
+      "GR090.ConstraintClosure.dirac_1x1_singular",
+      "GR090.ConstraintClosure.dirac_3x3_det_zero",
+      "GR090.ConstraintClosure.dirac_pair_invertible",
+      "GR090.ConstraintClosure.self_bracket_zero_of_antisymm",
+      "dirac_1x1_singular",
+      "dirac_3x3_det_zero"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr090_mechanisms.py",
+     "declarations": [
+      "test_constraint_closure_examples_and_counterexample",
+      "test_dirac_matrix_parity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GR090-M6",
+   "ledger_section": "11",
+   "title": "Graded vs unsigned tensor sign, specific coefficient only: in the two-step tensor square, the e_1\\otimes e_1 coefficient of D^2(e_0\\otimes e_0) for D=d\\otimes I+s\\,I\\otimes d is 1+s: 0 graded (s=-1), 2\\ne0 unsigned …",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/lean4/GR090/TensorSign.lean",
+     "declarations": [
+      "GR090.TensorSign.graded_d_squared_zero",
+      "GR090.TensorSign.unsigned_d_squared_two",
+      "GR090.TensorSign.unsigned_not_nilpotent"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/tests/test_gr090_mechanisms.py",
+     "declarations": [
+      "test_tensor_sign_graded_vs_unsigned"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X-A-01-30-and-OP-series",
+   "ledger_section": "cross-paper",
+   "title": "Closed additive walks cancel origin shifts. A full-support Bell table can lack a positive global extension.",
+   "status": "CROSS-PAPER",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "X-TS-and-IR",
+   "ledger_section": "cross-paper",
+   "title": "Exact independent Q8 comparison with all partners and identity control requires at least eight messages per side.",
+   "status": "CROSS-PAPER",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "X-DYN-and-HJ",
+   "ledger_section": "cross-paper",
+   "title": "Equal endpoints can lose quadratic cost. The recurrence uses supplied costs and attained optima.",
+   "status": "CROSS-PAPER",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "X-QC-families-007-quantum-computing-paper-claim-ledger-md-not-in-the-current-tree",
+   "ledger_section": "cross-paper",
+   "title": "Gate, terminal pairs and miss-only recursion have separate resource terms.",
+   "status": "CROSS-PAPER",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "X-TS-V-01-12",
+   "ledger_section": "cross-paper",
+   "title": "Twin films and a joined Bell table on one reunion: tick-cochain period `−(k−1)²j`, frame closure on every loop, no area law, table blind to aging under a fixed trial-ID join, rational quantum realization of `η = 3/5`.",
+   "status": "CROSS-PAPER",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "X-TS-C-01-12",
+   "ledger_section": "cross-paper",
+   "title": "Two gravitating clocks: reunion scores `±2√2` at half a turn of mixed phase, separable bound `√2` with trusted analyzers, exact static response of linearized 4D Regge, battery null, interaction time.",
+   "status": "CROSS-PAPER",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "A-01",
+   "ledger_section": "14.1",
+   "title": "Echo bounds `a ≺ b ≺ a'` and non-privileged local record structure",
+   "status": "PROVED as record algebra",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "echo_bounds",
+      "order_does_not_fix_durations"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a01_echo_gives_bounds_and_no_instant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-02",
+   "ledger_section": "14.1",
+   "title": "Archimedean/no-crossing repetition group embeds in `(R, +)` up to unit",
+   "status": "CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "free_but_not_uniform",
+      "no_archimedean_mark",
+      "repeats_never_reach"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a02_repeats_can_fail_to_reach_a_larger_step"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-03",
+   "ledger_section": "14.1",
+   "title": "Unit invariance of echo product `K` and multiplicativity on relays",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "echo_product_unit_free",
+      "relay_multiplies"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a03_echo_product_ignores_units_and_relays_multiply"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-04",
+   "ledger_section": "14.1",
+   "title": "Lossless stationary `(R,S,W)` presentation, origin-gauge cycle sums, relay coupling",
+   "status": "PROVED within affine model",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "cycleSum3_gauge_invariant",
+      "cycleSum4_gauge_invariant",
+      "exp04_relay_bound",
+      "normalized_origin_shift",
+      "op06_relay_dominance_gap",
+      "round_trip_reads_symmetric",
+      "unnormalized_shift_breaks"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a04_op06_s604_origin_shifts_keep_cycle_sums",
+      "a04_round_trip_and_relay_bound"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-05",
+   "ledger_section": "14.1",
+   "title": "Exact bilinear lift `B^(o)` and three-ship determinant factorization",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "det_factorization",
+      "det_negative",
+      "det_positive",
+      "det_zero",
+      "lift_inverse"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a05_triangle_sign_is_the_signature"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-06",
+   "ledger_section": "14.1",
+   "title": "Degeneracy-safe quadratic signature and hidden-null countermodel (`CM-P-03`)",
+   "status": "CHECKED/CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "cm_p03_five_ship"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a06_two_ships_fit_alone_and_not_together"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-07",
+   "ledger_section": "14.1",
+   "title": "Recoverability criterion by reconstruction maps and fiber collisions",
+   "status": "PROVED",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a07_a12_a13_forgotten_records_collide"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "A-08",
+   "ledger_section": "14.1",
+   "title": "Nonaffine unforced transverse comparison and scalar information loss",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "flyby_is_not_affine"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a08_unforced_flyby_has_a_bent_comparison"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-09",
+   "ledger_section": "14.1",
+   "title": "Flat inertial quadratic delay law and finite algebraic feasibility test",
+   "status": "CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "cancel",
+      "quadratic_third_difference",
+      "superluminal_record_refused",
+      "three_samples_fix_quadratic"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a09_delay_readings_are_fitted_or_refused"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-10",
+   "ledger_section": "14.1",
+   "title": "Correctly paired stationary-point identity",
+   "status": "PROVED within model",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "midpoint_contact",
+      "paired_emission_contact",
+      "stationary_point_values"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a10_paired_emission_identity_from_exact_derivatives"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-11",
+   "ledger_section": "14.1",
+   "title": "Conditional `kappa`-transformation family and normalized Lorentz branch",
+   "status": "CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "lines_do_not_force_affine",
+      "move_keeps_form",
+      "moves_compose"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a11_moves_compose_inside_the_family"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-12",
+   "ledger_section": "14.1",
+   "title": "Indefinite invariant `Q` and invariant-only collision",
+   "status": "PROVED/CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "boost_keeps_product",
+      "same_interval_different_record"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a07_a12_a13_forgotten_records_collide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-13",
+   "ledger_section": "14.1",
+   "title": "Accumulated histories not fixed by endpoint factors",
+   "status": "PROVED by countermodels",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "endpoints_do_not_fix_total"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a07_a12_a13_forgotten_records_collide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-14",
+   "ledger_section": "14.1",
+   "title": "Minkowski reconstruction from affine inertia, cones, clocks, global assumptions",
+   "status": "CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "null_rays_fix_form_up_to_scale",
+      "one_clock_fixes_scale"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a14_a18_nine_light_rays_leave_one_scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-15",
+   "ledger_section": "14.1",
+   "title": "Rindler flat countermodel and ruler/optical distinction",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "optical_is_not_ruler",
+      "rindler_round_trip"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a15_accelerated_ships_in_flat_space"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-16",
+   "ledger_section": "14.1",
+   "title": "Nonnegative second difference for flat inertial squared separation; `(4,4,1) -> -3`",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "affine_sq_second_diff",
+      "exp09_record_refused"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a16_second_difference_rejects_the_tidal_record"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-17",
+   "ledger_section": "14.1",
+   "title": "Route/loop equivalence exactly for invertible comparisons",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "resets_have_no_loop",
+      "route_is_loop"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a17_routes_are_loops_exactly_for_invertible_maps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-18",
+   "ledger_section": "14.1",
+   "title": "Causal → conformal, free fall → projective, EPS → Weyl",
+   "status": "CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "null_rays_fix_form_up_to_scale",
+      "one_clock_fixes_scale"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a14_a18_nine_light_rays_leave_one_scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-19",
+   "ledger_section": "14.1",
+   "title": "Clock integrability requires exactness, not merely closedness",
+   "status": "CONDITIONAL",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a19_closed_is_not_exact_on_a_ring"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "A-20",
+   "ledger_section": "14.1",
+   "title": "CHSH bound `",
+   "status": "S",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "chsh_det_bound",
+      "negative_mass_bound",
+      "no_negative_mass",
+      "positive_joint_bound",
+      "score_cons",
+      "signed_table_exact",
+      "signed_table_optimal",
+      "signed_table_values",
+      "squared_amplitudes_do_not_help",
+      "wins_one_or_three"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a20_a21_s601_signed_tables_repair_bell_at_a_price"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-21",
+   "ledger_section": "14.1",
+   "title": "Exact PR/isotropic signed residuals (`N*(4)=1/2`, `N*(12/5)=1/10`, weights `3/16`, `-1/16`)",
+   "status": "PROVED/CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "chsh_det_bound",
+      "negative_mass_bound",
+      "no_negative_mass",
+      "positive_joint_bound",
+      "score_cons",
+      "signed_table_exact",
+      "signed_table_optimal",
+      "signed_table_values",
+      "squared_amplitudes_do_not_help",
+      "wins_one_or_three"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a20_a21_s601_signed_tables_repair_bell_at_a_price"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-22",
+   "ledger_section": "14.1",
+   "title": "Finite and measure-theoretic square-root identities",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "fourth_power_fails",
+      "hellinger",
+      "plane_interference",
+      "products_fix_bilinear",
+      "root_unique",
+      "second_reading_needed",
+      "sign_is_lost",
+      "weight_keeps_polar",
+      "weights_cannot_cancel"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a22_a23_square_roots_and_layers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-23",
+   "ledger_section": "14.1",
+   "title": "Layer-cake `sqrt(d_1)` embedding and failure of ordinary `L^1` Hilbert isometry",
+   "status": "PROVED",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a22_a23_square_roots_and_layers"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "A-24",
+   "ledger_section": "14.1",
+   "title": "Nonnegative squared-amplitude forgetting cannot repair CHSH",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "chsh_det_bound",
+      "negative_mass_bound",
+      "no_negative_mass",
+      "positive_joint_bound",
+      "score_cons",
+      "signed_table_exact",
+      "signed_table_optimal",
+      "signed_table_values",
+      "squared_amplitudes_do_not_help",
+      "wins_one_or_three"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a24_squared_amplitudes_stay_classical"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-25",
+   "ledger_section": "14.1",
+   "title": "Signed-real and real-plane interference representations",
+   "status": "CHECKED within additive model",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "fourth_power_fails",
+      "hellinger",
+      "plane_interference",
+      "products_fix_bilinear",
+      "root_unique",
+      "second_reading_needed",
+      "sign_is_lost",
+      "weight_keeps_polar",
+      "weights_cannot_cancel"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a25_a26_interference_and_polarization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-26",
+   "ledger_section": "14.1",
+   "title": "Conditional polarization and tensor-product closure (real local-tomography failure)",
+   "status": "CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "fourth_power_fails",
+      "hellinger",
+      "plane_interference",
+      "products_fix_bilinear",
+      "root_unique",
+      "second_reading_needed",
+      "sign_is_lost",
+      "weight_keeps_polar",
+      "weights_cannot_cancel"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a25_a26_interference_and_polarization",
+      "a26_op08_real_states_that_local_tests_cannot_separate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-27",
+   "ledger_section": "14.1",
+   "title": "Independence of unequal histories and Bell infeasibility",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "aging_and_bell_independent",
+      "flat_has_joint",
+      "strong_has_none"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a27_aging_and_bell_failure_vary_separately"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-28",
+   "ledger_section": "14.1",
+   "title": "Microcausal local-algebra model gives no-signaling with Bell compatibility",
+   "status": "CONDITIONAL",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "commuting_ports_do_not_signal",
+      "exp16_tables_are_quantum"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a28_a29_exp16_tables_come_from_one_state"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-29",
+   "ledger_section": "14.1",
+   "title": "Explicit joint relativistic/quantum realization",
+   "status": "CHECKED as model",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "commuting_ports_do_not_signal",
+      "exp16_tables_are_quantum"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a28_a29_exp16_tables_come_from_one_state"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A-30",
+   "ledger_section": "14.1",
+   "title": "Einstein dynamics, unique QM, and joint backreaction",
+   "status": "NOT DERIVED",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "OP-3.5",
+   "ledger_section": "14.2",
+   "title": "Bounded `J_Q` and `J_NS` compatibility; PR box separates `J_NS` from `J_Q`; `J_0` and `J_delta` finite tidal-phase exclusions; unrestricted drift blocks backreaction attribution",
+   "status": "CLOSED ON BOUNDED / FINITE MODELS; general joint obstruction NOT DERIVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "op09_bounded_drift",
+      "op09_free_drift_fits_anything",
+      "op35_constant_phase_refused",
+      "op35_linear_phase_refused",
+      "phase_second_diff_linear",
+      "phase_second_diff_shift",
+      "prBox_beyond_quantum",
+      "prBox_no_signaling_alice",
+      "prBox_no_signaling_bob",
+      "prBox_norm"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "op35_op09_phase_laws_and_drift"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OP-06",
+   "ledger_section": "14.2",
+   "title": "Original stationary `(R,S,W)` realization, normalized gauge group, 3- and 4-cycle holonomy, `EXP-04` relay bound (`2`), relay-order gap (`-1/24`), full `CM-P-03` derivation (`d45^2_pred = 64`, `delta45 = 1`, `det = -1`)",
+   "status": "CLOSED ON FINITE WITNESSES; general graph solver open",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "cycleSum3_gauge_invariant",
+      "cycleSum4_gauge_invariant",
+      "exp04_relay_bound",
+      "normalized_origin_shift",
+      "op06_relay_dominance_gap",
+      "round_trip_reads_symmetric",
+      "unnormalized_shift_breaks"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a04_op06_s604_origin_shifts_keep_cycle_sums"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OP-07",
+   "ledger_section": "14.2",
+   "title": "Single bearing at `t = t_*` distinguishes inertial `(0,1,0)` from twirled `(sin θ, 0, cos θ)` sharing identical `(r, tau, F_12, F_21)`; corrected acceleration formula nonzero (`769/15625` on `(3/5, 4/5)`)",
+   "status": "CLOSED ON FINITE WITNESS",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "op07_bearing_distinguishes",
+      "op07_twirl_accelerates",
+      "stage6_cm4_asymmetry"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "op07_s602_one_bearing_separates_the_twirl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OP-08",
+   "ledger_section": "14.2",
+   "title": "Local 3-MUB certificate vs bipartite local-tomography certificate (`rho_0 = I/4`, `rho_1 = (I + Y⊗Y)/4`); local tomography alone does not force complex QM",
+   "status": "PARTIALLY CLOSED (counts `6`/`11` are upper bounds; minimality lower bounds open)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "op08_joint_test_separates",
+      "op08_real_local_tests_blind",
+      "op08_rho1_positive"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a26_op08_real_states_that_local_tests_cannot_separate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OP-09",
+   "ledger_section": "14.2",
+   "title": "Calibration-invariant tidal-phase residual (`Delta_{kk'}` algebraic and linear-phase second difference `p1+p3-2*p2`); bounded-drift rejection `",
+   "status": "R",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "op09_bounded_drift",
+      "op09_free_drift_fits_anything",
+      "op35_constant_phase_refused",
+      "op35_linear_phase_refused",
+      "phase_second_diff_linear",
+      "phase_second_diff_shift"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "op35_op09_phase_laws_and_drift"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OP-10",
+   "ledger_section": "14.2",
+   "title": "One-loop joint record `(K_{ab}, Δφ)` separates metric `(Rot90, π/4)` from fixed flat `(I, 0)` and flat+drift `(I, π/4)`, not from adjustable flat transport; no backreaction identified",
+   "status": "CLOSED ON DISCRETE KINEMATIC MODEL (differential-geometric phase integral open)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "octant_phase",
+      "octant_turns_frame",
+      "op10_flat_with_drift_refused",
+      "op10_free_transport_fits"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "op10_octant_loop_turns_frame_and_phase"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6-01",
+   "ledger_section": "14.3",
+   "title": "Agreement across `A-20`/`A-21`/`CM-P-03`/`A-28`–`A-30`, including exact PR signed weights `3/16` (`8x`), `-1/16` (`8x`), sum `1`, `N* = 1/2`",
+   "status": "CONFIRMED",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a20_a21_s601_signed_tables_repair_bell_at_a_price"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "S6-02",
+   "ledger_section": "14.3",
+   "title": "Stage 6 Countermodel #4 `L(s) = 9/8 s + 15/8 sqrt(s^2+16)` gives `102/8 != 48/8` at `s = ±3` (asymmetric conflation with directed `F(e)` vs symmetric centered `L(m) = 2 sqrt(v^2 m^2 + b^2)`)",
+   "status": "REJECTED (formula)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "op07_bearing_distinguishes",
+      "op07_twirl_accelerates",
+      "stage6_cm4_asymmetry"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "op07_s602_one_bearing_separates_the_twirl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6-03",
+   "ledger_section": "14.3",
+   "title": "Unverified Rindler `H^2` / Schwarzschild `(2,1)` `B^(1)` signature extensions lie outside `paper.md` `EXP-06`/`A-15`",
+   "status": "HELD",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "S6-04",
+   "ledger_section": "14.3",
+   "title": "Normalized origin-gauge shift `u_i = h_i/a_i` (`b_{ij}' = b_{ij} + a_j(u_j - u_i)`) preserves `R_{ij}`, `S_{ij}`, and cycle sums of `W_{ij}`",
+   "status": "CORRECTED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClaims.lean",
+     "declarations": [
+      "cycleSum3_gauge_invariant",
+      "cycleSum4_gauge_invariant",
+      "exp04_relay_bound",
+      "normalized_origin_shift",
+      "op06_relay_dominance_gap",
+      "round_trip_reads_symmetric",
+      "unnormalized_shift_breaks"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/ship_claims.rs",
+     "declarations": [
+      "a04_op06_s604_origin_shifts_keep_cycle_sums"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6-05",
+   "ledger_section": "14.3",
+   "title": "`{O_1, O_2, O_3}` retained as an organizing taxonomy, not a proved minimal/independent theorem",
+   "status": "DOWNGRADED",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "RN-025a",
+   "ledger_section": "14.5",
+   "title": "Abstract witness: on `Hist3 = {Gc, Gs, Gr}` with proper-time record `T = (2,2,3)` and spin record `Q = (false,true,true)`, neither record's kernel refines the other's; no two-element carrier exhibits both failures",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/Counterexamples.lean",
+     "declarations": [
+      "Aleph.Counterexamples.p4_three_history_clock_spin_underdetermination"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "RN-025b",
+   "ledger_section": "14.5",
+   "title": "Physical reading: physical proper-time and restricted spin-transport records vary independently in the sense of RN-025a",
+   "status": "ASSUMED (context)",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "RN-026",
+   "ledger_section": "14.5",
+   "title": "`e^{iP} = e^{-imc²ΔT/ħ} Ξ(W₁,W₂)` for the reunion phase `P`, proper-time difference `ΔT`, and spin-transport factor `Ξ`",
+   "status": "CONDITIONAL",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "RN-027",
+   "ledger_section": "14.5",
+   "title": "The quotient `Q8 → Q8/{±1}` (owner: `Q8.rotation`) preserves the conjugation/rotation action and erases the sign distinction read by coherent interference (`1` vs `-1`: same rotation, contrasts `+1`/`-1`); no …",
+   "status": "PROVED / CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/0.8.6.2.0.IndependentComparison.lean",
+     "declarations": [
+      "Aleph.IndependentComparison.rotationToContrastCollision"
+     ]
+    },
+    {
+     "file": "fm/lean/Aleph/TwoShipMemory.lean",
+     "declarations": [
+      "Aleph.TwoShipMemory.Q8.sign_loss",
+      "Q8.rotation",
+      "no_homomorphic_section",
+      "sign_composition"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "RN-028a",
+   "ledger_section": "14.5",
+   "title": "Joint classes for the Q8 contrast model by control menu: `3` (`[0]/[0]`), `5` (`cyclicI/[0]`), `8` (`cyclicI/cyclicJ`), `8` (all/all)",
+   "status": "PROVED / CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipMemory.lean",
+     "declarations": [
+      "Aleph.TwoShipMemory.Q8.joint_counts"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "RN-028b",
+   "ledger_section": "14.5",
+   "title": "Independent participants against unrestricted partners: any exact independent encoding is injective on the 8 histories, so ≥ 8 messages per ship; sending the history attains 8",
+   "status": "PROVED / CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/0.8.6.2.0.IndependentComparison.lean",
+     "declarations": [
+      "Aleph.IndependentComparison.q8_minimum_messages"
+     ]
+    },
+    {
+     "file": "fm/lean/Aleph/TwoShipMemory.lean",
+     "declarations": [
+      "Aleph.TwoShipMemory.Q8.local_encoders_injective",
+      "diagonal_left",
+      "diagonal_right"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "RN-029",
+   "ledger_section": "14.5",
+   "title": "Determine sufficient retention without assuming a complete externally supplied description of all future comparison demands",
+   "status": "OPEN",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "TS-V-01",
+   "ledger_section": "14.6",
+   "title": "Each film holds exactly the other ship's tick count; both agree on who aged",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "videos_count_the_other_clock"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "films_hold_the_other_clock_and_the_same_doppler_pair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-02",
+   "ledger_section": "14.6",
+   "title": "Both films show the same rates `1/k` out, `k` back",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "same_doppler_pair"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "TS-V-03",
+   "ledger_section": "14.6",
+   "title": "Turner's switch fraction is smaller than home's: symmetric `1/2` vs `k²/(k²+1)`, and every two-leg reunion with `k_out > 1 > k_back`; readable from the films only under the sampling condition, divided by an explicit …",
+   "status": "PROVED (trajectory, general two-leg) / CHECKED (films, under `sampling_condition`)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "switch_fractions_equal_without_motion",
+      "turner_first_two_leg",
+      "turner_sees_switch_first"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/two_ships_videos.rs",
+     "declarations": [
+      "sampling_condition"
+     ]
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "films_alone_decode_the_switch_under_the_sampling_condition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-04",
+   "ledger_section": "14.6",
+   "title": "Reverse triangle: corner path shorter by `(a−b)²` squared ticks",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "home_minus_traveller",
+      "mismatch_pos",
+      "no_mismatch_without_motion",
+      "reverse_triangle_sq"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "reverse_triangle_and_tick_holonomy_on_the_census"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-05",
+   "ledger_section": "14.6",
+   "title": "Elapsed-tick cochain on parting→turn→reunion has period `−(k−1)²j`, not exact",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/Core/1.0.Core.lean",
+     "declarations": [
+      "Aleph.CyclePeriod.exact_iff_period_zero"
+     ]
+    },
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "tick_cochain_not_exact",
+      "tick_period"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "TS-V-06",
+   "ledger_section": "14.6",
+   "title": "Displacement closure and frame closure (composed `k_next/k_prev` from home and back is `1` for every leg list); leg Doppler product is not a frame test (`(2,16),(1/3,9)`: product `2/3`, loop `1`) ; closure follows from …",
+   "status": "PROVED (corrected; direction stated)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "frame_changes_telescope",
+      "frame_loop_closes",
+      "frame_loop_not_leg_product",
+      "leg_ticks_sq",
+      "loop_closes"
+     ]
+    },
+    {
+     "file": "fm/lean/Aleph/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+     "declarations": [
+      "metric_induced_loop_sep"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "frame_closure_is_not_the_leg_doppler_product"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-07",
+   "ledger_section": "14.6",
+   "title": "No area law: mismatch linear, area quadratic; equal area `105` with mismatch `1` vs `3`",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "equal_area_unequal_mismatch",
+      "mismatch_linear_area_quadratic",
+      "no_area_law_witness"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "no_area_law"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-08",
+   "ledger_section": "14.6",
+   "title": "With the trial-ID join fixed, table invariant under reordering either log and retimestamping; `S = 12/5`; breaking the join (swap two Bob outcomes) keeps local counts and gives `S = 2`",
+   "status": "PROVED (restated)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "chsh_table_perm_invariant",
+      "chsh_table_retimestamp",
+      "eta_table_chsh",
+      "join_matters"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "bell_tables_with_a_fixed_trial_id_join"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-09",
+   "ledger_section": "14.6",
+   "title": "Joined table blind to aging, timestamps inside the trips (`200`, `160` ticks); light-ray schedule in Rust. Two scopes: Lean `5i`/`4i` is an in-bounds retagging witness, Rust executes the light-ray schedule; events are …",
+   "status": "PROVED (corrected witness; scope stated)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "chsh_blind_to_aging"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "bell_table_cannot_see_who_aged"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-10",
+   "ledger_section": "14.6",
+   "title": "Within the §7 terms nothing gravitational is forced: the whole joint record has one flat realization",
+   "status": "NOT DERIVED (decisive negative on the stated terms)",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "TS-V-11",
+   "ledger_section": "14.6",
+   "title": "Rational quantum realization of the `η = 3/5` table: `7/8 Φ⁺ + 1/8 Φ⁻`, `Z`/`X` against `(3Z ± 4X)/5`",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsVideos.lean",
+     "declarations": [
+      "eta_table_is_quantum",
+      "measurements_are_projective",
+      "rho_is_mixture_of_projectors"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_videos.rs",
+     "declarations": [
+      "eta_table_has_a_rational_quantum_realization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-V-12",
+   "ledger_section": "14.6",
+   "title": "Owed discriminating experiments: metric-induced contractible loop (`metric_induced_loop_sep`) or EXP-09 tidal test; joint transport+phase with fixed transport class (OP-10 limit); RN-026 cross record (CONDITIONAL, `ħ`, …",
+   "status": "OPEN",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+     "declarations": [
+      "metric_induced_loop_sep"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "TS-C-01",
+   "ledger_section": "14.7",
+   "title": "Mixed phase unchanged by row and column resets; zero exactly when it splits",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "mixed_reset",
+      "mixed_reset_mod",
+      "mixed_zero_iff"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_clocks.rs",
+     "declarations": [
+      "local_resets_keep_the_mixed_phase_and_move_the_score",
+      "retained_records_do_not_see_the_joint_phase"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-C-02",
+   "ledger_section": "14.7",
+   "title": "Scores `2√2, −2√2, √2`; zero without aging or without interaction; two distinct half scores",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "half_scores_differ",
+      "score_alice_pi",
+      "score_bob_pi",
+      "score_half_dwell",
+      "score_no_aging",
+      "score_no_interaction",
+      "score_operator",
+      "score_quarter_pi"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_clocks.rs",
+     "declarations": [
+      "score_law_on_every_phase",
+      "three_photograph_scores"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-C-03",
+   "ledger_section": "14.7",
+   "title": "`⟨YZ⟩ = +sin χ/2` on the Alice itinerary (design-note sign corrected)",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "yz_alice",
+      "yz_no_aging"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "TS-C-04",
+   "ledger_section": "14.7",
+   "title": "`V² + S/(2√2) = 1` on the Alice itinerary, no coupling constant",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "visibility_concurrence",
+      "visibility_score_link"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_clocks.rs",
+     "declarations": [
+      "visibility_and_score_are_linked_without_a_coupling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-C-05",
+   "ledger_section": "14.7",
+   "title": "Separable states give `S ≤ √2` with trusted analyzers; feedback attains it and matches the aging sign and the quarter-turn score",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "feedback_attains",
+      "mixture_bound",
+      "product_bound"
+     ]
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "TS-C-06",
+   "ledger_section": "14.7",
+   "title": "`S = √2(v_A + v_B)`; thresholds `1/2` (trusted) and `1/√2` (Bell); failures kept",
+   "status": "CHECKED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "coherence_budget"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_clocks.rs",
+     "declarations": [
+      "sampled_records_joined_by_trial_id"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-C-07",
+   "ledger_section": "14.7",
+   "title": "A fixed-background entangling circuit gives the same state on every protocol tested",
+   "status": "CHECKED (algebraic identity)",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "TS-C-08",
+   "ledger_section": "14.7",
+   "title": "Linearized 4D Regge static response is the lattice Laplacian exactly",
+   "status": "CHECKED (exact polynomial identity); Lean OWED",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_regge.rs",
+     "declarations": [
+      "a_changed_entry_breaks_the_identities",
+      "full_solve_at_generic_wave_vectors",
+      "kernel_identities_hold_as_polynomials"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "TS-C-09",
+   "ledger_section": "14.7",
+   "title": "Mixed difference of four total branch energies `= −4πG ε_A ε_B G_lattice(R)`; supports cancel; reciprocity; held-out scores",
+   "status": "CHECKED; bilinear core PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "mixed_of_quadratic_energy",
+      "source_probe_reciprocal"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_regge.rs",
+     "declarations": [
+      "four_branch_actions_reduce_to_the_lattice_newton_energy",
+      "held_out_scores_from_a_frozen_coefficient",
+      "larger_box_and_mesh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-C-10",
+   "ledger_section": "14.7",
+   "title": "A battery beside either clock makes `χ = 0`",
+   "status": "PROVED",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "battery_beside_clock"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_regge.rs",
+     "declarations": [
+      "a_battery_beside_the_clock_removes_the_effect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TS-C-11",
+   "ledger_section": "14.7",
+   "title": "`T_π = hRc⁴/(2Gε²)`: `5.0×10⁴⁴ s` for Sr at 1 mm; `1.13 J` gap for one year",
+   "status": "CHECKED (CODATA `G`)",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_clocks.rs",
+     "declarations": [
+      "interaction_time_in_si"
+     ]
+    }
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "TS-C-12",
+   "ledger_section": "14.7",
+   "title": "Archive deficit and clock deficit share one phase-averaging form; the archive's amplitude and spreading are not forced; two free couplings fit both readings, four clocks test a shared one",
+   "status": "CHECKED / NOT DERIVED (no value of `α`)",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/TwoShipsClocks.lean",
+     "declarations": [
+      "couplings_fit_any_pair",
+      "shared_coupling_factorizes"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/two_ships_clocks.rs",
+     "declarations": [
+      "archive_triangle_does_not_fix_its_amplitude",
+      "the_clocks_use_the_same_operation_with_a_two_point_measure",
+      "two_free_couplings_fit_the_two_linked_readings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CR-01",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-02",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-03",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-04",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-05",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-06",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-07",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-08",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-09",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-10",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-11",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-12",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-13",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-14",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-15",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-16",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-17",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-18",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-19",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "CR-20",
+   "ledger_section": "14.4",
+   "title": "Correction receipt kept from the Two Ships paper §P.3",
+   "status": "ACTIVE CORRECTION",
+   "lean": [],
+   "code": [],
+   "note": "No Lean or code file is cited for this row; see the ledger."
+  },
+  {
+   "id": "ONE-ALEPH-BRIDGE",
+   "ledger_section": "ONE–ALEPH",
+   "title": "Report fibres preserve all demanded future readouts iff they refine contextual equivalence",
+   "status": "UNEXECUTED in its own integration session",
+   "lean": [
+    {
+     "file": "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
+     "declarations": []
+    },
+    {
+     "file": "fm/lean/Aleph/0.4.1.12.6.RelayGauge.lean",
+     "declarations": []
+    },
+    {
+     "file": "fm/lean/Aleph/FiniteControlDescent.lean",
+     "declarations": []
+    },
+    {
+     "file": "fm/lean/Aleph/SemanticQuotient.lean",
+     "declarations": []
+    }
+   ],
+   "code": []
+  },
+  {
+   "id": "LEGACY GR-THM-1.1",
+   "ledger_section": "4.1",
+   "title": "Retain nilpotency of cellular/simplicial boundary and coboundary maps; used in P05–P09 and P29.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P29"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-2.1",
+   "ledger_section": "4.1",
+   "title": "Retain the positive-area zero-deficit criterion in P19. Additional local-flatness claims need the manifold and geometric hypotheses; global embedding is separate.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P19"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-3.1",
+   "ledger_section": "4.1",
+   "title": "Conditional local-star variation: at stationarity, a specified shared-coordinate variation can yield -\\sum_w\\varepsilon_{vw}\\widehat e_{vw}=0. A generic curved star need not admit one simultaneous Euclidean vertex …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY GR-THM-3.2",
+   "ledger_section": "4.1",
+   "title": "Split: abelian F=dA gives dF=0; explicitly symmetric cancellations remain finite examples. Universal scalar Regge closure is RETIRED AS STATED; the revised source already retires its general linearized subclaim. P20 …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P20",
+    "P21"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-4.1; GR-DEF-4.2",
+   "ledger_section": "4.1",
+   "title": "Retain as P02. The word “closure” in the old optimization definition meant exact repairability; distinguish it from successor closure in P05.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P02",
+    "P05"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-5.1; GR-THM-5.2",
+   "ledger_section": "4.1",
+   "title": "Retain as P03, with a general annihilator and the narrower incidence/circulation interpretation. The full LP existence theorem is not claimed as freshly mechanized.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P03"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-6.1",
+   "ledger_section": "4.1",
+   "title": "Fixed-angle Hölder and Schläfli path bounds retained; the endpoint statement is strengthened by P23's explicit admissible path.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P23"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-8.3",
+   "ledger_section": "4.1",
+   "title": "Retain P12. On the source's regular \\partial\\Delta^4 fixture, the reported direct-sum scalar cost is about 51.8061411, not its earlier doubled value. That fixture is not rerun here.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P12"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-8.4",
+   "ledger_section": "4.1",
+   "title": "Retain rational certificate mathematics in P03. Correct the implication that Gauss–Jordan elimination alone solves an LP. The referenced solver implementation is REPORTED.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P03"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-8.5",
+   "ledger_section": "4.1",
+   "title": "Retain P07/P29; no physical SUSY inference.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P07",
+    "P29"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-8.6",
+   "ledger_section": "4.1",
+   "title": "Retain P02/P28 with convexity, not strict convexity, and the zero-ray exception.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P02",
+    "P28"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-THM-8.7",
+   "ledger_section": "4.1",
+   "title": "Retain and strengthen the finite descent counterexample in P15. The behavior of the subsequently repaired engine remains REPORTED.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P15"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-QRN-7.1–7.5",
+   "ledger_section": "4.1",
+   "title": "Keep retired as physical derivations: forced Standard Model group, derived 246 GeV scale, the angle-number SUSY scale, the proposed fine-structure constant, and isolated edges as cold dark matter. See §4.4.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.1",
+   "ledger_section": "4.2",
+   "title": "Finite GL_2(\\mathbb Q)/Borel transport, tree gauge, gauge-trivial/flat-nontrivial/curved distinctions, two-stage dressing, and a finite DGA identity.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.2",
+   "ledger_section": "4.2",
+   "title": "Report fibres, reversible readback, factorization, and the Hadamard matrix K^2=2I.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P13"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.3",
+   "ledger_section": "4.2",
+   "title": "Diamond diagnostics can have zero Hasse mismatch and nonzero shared-past mismatch.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.3b",
+   "ledger_section": "4.2",
+   "title": "Signed triangular adapter, two tetrahedral cofaces, a constant dual witness, and coordinated orientation covariance.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P04"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.4",
+   "ledger_section": "4.2",
+   "title": "Product vectors e_1,e_2,e_1+e_2, connected vectors (2,1,0),(2,1,1),(0,0,2), rank-one residual Gram.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P24",
+    "V07"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.5",
+   "ledger_section": "4.2",
+   "title": "Attachment can expose nonclosure without reducing old cost; restriction can conceal new defects.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P05",
+    "P06",
+    "P07",
+    "P08"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.6",
+   "ledger_section": "4.2",
+   "title": "A finite Lorentzian hinge-star/Dirac fixture retains nonidentity boost despite a vanishing surrogate; joint frame/spinor/connection covariance is reported.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.7",
+   "ledger_section": "4.2",
+   "title": "Finite Kasner scalar-ODE fixtures and a negative control.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY GR-INT-M4.8",
+   "ledger_section": "4.2",
+   "title": "Finite diagonal-clock surrogate, low-energy stabilization, counting bounds, and a truncation that loses a constraint partner.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-C1, C7–C9, C13–C14, C17–C18, C22",
+   "ledger_section": "4.3",
+   "title": "Supplied terms or interpretation: “no container,” first cut, precedence, chosen cost, exchange characters, geometry, family/scale indices. Not promoted to emergent physical theorems.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-C2–C6, C20, C26–C28, C30–C32",
+   "ledger_section": "4.3",
+   "title": "Finite algebra retained where covered by P02, P05–P06, P10–P13. Open implies nonexact; exactification must change the relevant image or preservation terms. The unit-cost lower bound needs a zero-separating …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P02",
+    "P05",
+    "P06",
+    "P10",
+    "P11",
+    "P12",
+    "P13"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY BB-C10–C12",
+   "ledger_section": "4.3",
+   "title": "Retain the triangle's distinct old cost, newly exposed closure defect, and separately allowed repair as P04–P08. Attachment alone is not a repair.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY BB-C19, C23–C24, C29",
+   "ledger_section": "4.3",
+   "title": "Higher-degree finite fixtures remain REPORTED, with their stated incidence/degree hypotheses. String, gerbe, or M-theory interpretation is OPEN.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-C25",
+   "ledger_section": "4.3",
+   "title": "Bounded \\mathbb F_2 searches in degrees 1–62 are REPORTED, not a universal dimensional theorem or fresh replay.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-C15",
+   "ledger_section": "4.3",
+   "title": "Retain the counterexample to dimensional forcing: a two-dimensional angular deficit does not force a third spatial dimension.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-C16",
+   "ledger_section": "4.3",
+   "title": "OPEN bridge from primitive difference to a selected four-dimensional metric carrier, signature, action, and dynamics.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-C21",
+   "ledger_section": "4.3",
+   "title": "Imported complexity statements apply to their specified instance families. They do not make a single fixed fixture NP-hard or establish a DDA/meron/bosonization solver. No new complexity claim is made by this paper.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-U1, BB-U3, BB-U4, BB-U7",
+   "ledger_section": "4.3",
+   "title": "`PL-GTOC-BB1`, `BB3`, `BB5`, `BB8`",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-U2",
+   "ledger_section": "4.3",
+   "title": "`PL-GTOC-BB4`",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-U5",
+   "ledger_section": "4.3",
+   "title": "`PL-GTOC-BB6`",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-U6",
+   "ledger_section": "4.3",
+   "title": "`PL-GTOC-BB7`",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-U8",
+   "ledger_section": "4.3",
+   "title": "`PL-GTOC-BB9`",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-U9",
+   "ledger_section": "4.3",
+   "title": "`PL-GTOC-BB11`",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY BB-U10",
+   "ledger_section": "4.3",
+   "title": "`PL-GTOC-BB12`",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY HELL-C0–C2, C4–C5, C23–C25; HELL-W0, W2C, W2F; HELL-META",
+   "ledger_section": "4.4",
+   "title": "Retain adopted definitions and scoped finite identities, including noncancellation, admissibility under supplied representation data, Hodge algebra, update reach, and a telescoping series conditional on its chosen …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY HELL-C3: fixed-angle phase closure implies zero charge",
+   "ledger_section": "4.4",
+   "title": "RETIRED AS STATED. Closure gives \\theta\\sum_iq_i\\in2\\pi\\mathbb Z. Three unit charges at \\theta=2\\pi/3 close with total charge 3 (V09). Closure on an open angle interval forces zero total; a fixed irrational-angle …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "V09"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY HELL-C5A; HELL-W2B: rank drop or stiffness yields mass/inertia/Higgs/W–Z–photon spectrum",
+   "ledger_section": "4.4",
+   "title": "Retain the declared topological or operator calculation only. P07 shows exactly what a finite gap can mean. Physical units, dynamics, and identification are absent.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P07"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY HELL-C4A–C4B, C18A, C20–C22; HELL-W1–W4, W5",
+   "ledger_section": "4.4",
+   "title": "Finite fixture or distance reports, without a derivation of four-dimensional chirality, Einstein dynamics, physical SUSY, or particle masses. The compact `W1`–`W4` grouping does not erase the distinct suffixed …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY HELL-C6–C9, C11–C12, C19; matching GR-QRN rows",
+   "ledger_section": "4.4",
+   "title": "RETIRED physical derivations: generations selected through an imposed \\mathbb Z_3, Standard Model group from boundary counts, injected Higgs potential, hard-coded 246 GeV scale, unsupported hypercharge assignments, free …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY HELL-C10, C13–C18; HELL-W2D, W2G",
+   "ledger_section": "4.4",
+   "title": "Unsupported identification with weak bosons, \\alpha, neutrino masses, dark matter/energy, black holes, or unique Hawking behavior. Any explicitly supplied Boolean diagnostic remains only that finite diagnostic.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY HELL-W2E; Regge-wall \\alpha conjecture",
+   "ledger_section": "4.4",
+   "title": "The boundary-inclusive count 6+18R used an interior full-turn convention at a boundary. Correct flat-disk total turning is 2\\pi. A post-hoc polynomial near 137 is not a QED derivation.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY Archive 42_alpha_from_topology.py (anomalon_archive 3c19f4d9, AuthorityEffect None)",
+   "ledger_section": "4.4",
+   "title": "Quarantined, no physical claim. The verbatim copy asserts a=3/\\pi and a 4\\pi spreading without derivation. The Rust re-derivation bounds \\pi by Machin partial sums and gives exact rational intervals: …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/python/42_alpha_from_topology.py",
+     "declarations": []
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/alpha_from_topology.rs",
+     "declarations": []
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/tests/alpha_from_topology.rs",
+     "declarations": []
+    }
+   ],
+   "via": [],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "LEGACY Isolated edge as a persistent obstruction / dark matter",
+   "ledger_section": "4.4",
+   "title": "An arbitrary one-cochain on an isolated interval is exact: choose endpoint potentials with the required difference. No noncontractible cycle is present. A dark-matter claim would independently require stress-energy, …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY A linear quotient necessarily generates a double well",
+   "ledger_section": "4.4",
+   "title": "RETIRED for the fixed linear ray. P28 gives the exact conclusion and a nonlinear encoding that changes its premises.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P28"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY OMC-GR-2026-11-26-01, 02, 03, 05, 06, 08, 14",
+   "ledger_section": "4.5",
+   "title": "Discharged in the run reported by S13; underlying artifacts were not supplied for this consolidation.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY OMC-GR-2026-11-26-04, 07, 09, 10, 11, 12, 13; OMC-GR-2026-11-27-15",
+   "ledger_section": "4.5",
+   "title": "Partially discharged in that historical snapshot. Current mathematical content is governed by the P claims above.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY OMC-GR-2026-11-27-16–20",
+   "ledger_section": "4.5",
+   "title": "Open in that snapshot. Do not infer the present repository state without inspecting it.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY TFQ-1134",
+   "ledger_section": "4.5",
+   "title": "Reported formal proof in a 2\\times2 rational boost plane; not a general four-dimensional theorem.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY TFQ-1135",
+   "ledger_section": "4.5",
+   "title": "Lowered to prose; general dressed affine transport is not supplied as a 4D Lean theorem.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY TFQ-1136",
+   "ledger_section": "4.5",
+   "title": "Scoped hinge computation; inverse-word cancellation is not the complete simplicial Bianchi construction.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY TFQ-1106",
+   "ledger_section": "4.5",
+   "title": "Scoped two-stage Borel computation; cited Lean construction is one fixed triangle.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY TFQ-1130, TFQ-1131",
+   "ledger_section": "4.5",
+   "title": "Narrow finite controls, not general SU(3) Gribov resolution.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY TFQ-1137",
+   "ledger_section": "4.5",
+   "title": "OPEN: edge-derived 4D Regge transport with curved-hinge \\mathrm{Spin}^+(1,3) dressing preserving the coupled discrete Dirac action.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY ReggeWdwCore.lean and eleven Tier-D scaffolds",
+   "ledger_section": "4.5",
+   "title": "Quarantined source artifacts. Names or tautological declarations do not serve as proof citations.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY S14 refactor plan and S17 package configuration",
+   "ledger_section": "4.5",
+   "title": "Architecture and dependency information; static/collection statements are not runtime verification of the mathematical functions.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY S15 prompt sequences 1–10",
+   "ledger_section": "4.5",
+   "title": "Research proposals, not theorem receipts. A requested Lean theorem name does not establish existence or correctness.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY Later module listings in S16 versus older absence reports",
+   "ledger_section": "4.5",
+   "title": "Documentation evolution. No fresh execution and no basis for reasserting an already corrected absence as a current defect.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY §3, (3.25f)–(3.27)",
+   "ledger_section": "4.6",
+   "title": "The expanding caustic-free ray supplies an affine-invariant clock. Native characteristic evolution tests prescribed data. A derivation of Lorentzian geometry remains O07.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/null_cone/characteristic.rs",
+     "declarations": []
+    }
+   ],
+   "via": [
+    "O07"
+   ],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "LEGACY §4, (4.32)–(4.34)",
+   "ledger_section": "4.6",
+   "title": "The single-angular-channel amplitude sums radial modes. The native replay checks truncation and small-coupling behavior against Python.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/null_cone/replay/analytic.rs",
+     "declarations": []
+    }
+   ],
+   "via": [],
+   "note": "No Lean declaration is cited for this row."
+  },
+  {
+   "id": "LEGACY §5.1, pp. 35–38",
+   "ledger_section": "4.6",
+   "title": "The clock spectral projection is part of a cutoff-removal argument. Footnote 18, p. 37, explicitly labels a classical-estimate substitution for the exact noncommuting clock matrix element as heuristic. P25 preserves the …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P25"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY §5.2, equation (5.21), and subsequent cut/uncut argument",
+   "ledger_section": "4.6",
+   "title": "The proposal bounds an area operator and separately argues for finite dimension. Do not attribute “bounded area alone implies finite dimension” to the author. Finite trace is an additional premise in P25. …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/docs/8_proofs.lean",
+     "declarations": [
+      "cauchy_schwarz_area_clock_bound"
+     ]
+    }
+   ],
+   "code": [],
+   "via": [
+    "P25"
+   ]
+  },
+  {
+   "id": "LEGACY §5.4, p. 50, (5.70)",
+   "ledger_section": "4.6",
+   "title": "A Gram form describes filling-state inner products and rank. P24 is a finite linear-algebra comparison.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P24"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY §5.4, (5.71)–(5.74)",
+   "ledger_section": "4.6",
+   "title": "Gluing/Hilbert–Schmidt identification and product-preparation completeness support the proposal's factorization conclusion. P24 does not establish these physical premises.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P24"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY §5.3, (5.67c)–(5.69) and §6, (6.11)–(6.14)",
+   "ledger_section": "4.6",
+   "title": "The local spin and ghost contractions and plane-wave response evaluate specific terms. `sen_log_coefficient_and_fn23_consistency` proves the cleared-denominator identities. Full saddle control and a conserved …",
+   "status": "LEGACY DISPOSITION",
+   "lean": [
+    {
+     "file": "atlas/ANA-200-SR-GR/docs/8_proofs.lean",
+     "declarations": [
+      "sen_log_coefficient_and_fn23_consistency"
+     ]
+    }
+   ],
+   "code": [
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/null_cone/plane_wave.rs",
+     "declarations": []
+    },
+    {
+     "file": "atlas/ANA-200-SR-GR/code/rust/src/null_cone/schwarzschild.rs",
+     "declarations": []
+    }
+   ],
+   "via": []
+  },
+  {
+   "id": "LEGACY G1–G6; C1–C18, including C7a/b/c, C8a, C9a, C12a/b, C13a",
+   "ledger_section": "4.6",
+   "title": "Identifiers of the source-reported audit bundle, not newly supplied proof artifacts.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY O1–O6",
+   "ledger_section": "4.6",
+   "title": "Unresolved representation, domains/uniform limits, joint cutoff, trace, completeness, and renormalized-smearing obligations.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY W1–W8",
+   "ledger_section": "4.6",
+   "title": "Withdrawn audit objections remain withdrawn. In particular, the spectral-calculus objection `W7` and overbroad baby-universe/trace objection `W8` are not revived.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  },
+  {
+   "id": "LEGACY DER-12800, DER-12802",
+   "ledger_section": "4.6",
+   "title": "Finite report-fibre models; P13 retains their abstract mathematics without astrophysical conclusions.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [
+    "P13"
+   ],
+   "note": "Files are those of the claims listed in via."
+  },
+  {
+   "id": "LEGACY DER-12801",
+   "ledger_section": "4.6",
+   "title": "Finite HaPPY comparison; the reported 340/40 mincut split is not a continuum Ryu–Takayanagi theorem.",
+   "status": "LEGACY DISPOSITION",
+   "lean": [],
+   "code": [],
+   "via": [],
+   "note": "Retired, open or reported only. The ledger cites no file."
+  }
+ ]
+}

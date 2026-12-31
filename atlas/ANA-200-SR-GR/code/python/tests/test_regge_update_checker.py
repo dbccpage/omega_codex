@@ -107,9 +107,7 @@ def test_malformed_bound_fields_are_refused() -> None:
 
 def test_checker_source_does_not_import_the_inlet_solver() -> None:
     source = (
-        Path(__file__).parents[3]
-        / "src"
-        / "gr_l1"
+        Path(__file__).parents[1]
         / "domain"
         / "regge"
         / "regge_update_checker.py"

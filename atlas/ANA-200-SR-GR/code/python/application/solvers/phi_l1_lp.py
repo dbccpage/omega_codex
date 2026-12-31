@@ -5,11 +5,10 @@ from __future__ import annotations
 from typing import Optional, Tuple
 
 import numpy as np
-from scipy.optimize import linprog
-
 from gr_l1.domain.cochain.dual_certificate import DivergenceFreeDual, PhiCertificate
 from gr_l1.domain.cochain.l1_seminorm import EdgeCochain
 from gr_l1.domain.result import Err
+from scipy.optimize import linprog
 
 
 def _contains_bool(value: object) -> bool:

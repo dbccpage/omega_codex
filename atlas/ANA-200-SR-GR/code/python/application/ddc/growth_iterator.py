@@ -9,9 +9,8 @@ from dataclasses import dataclass
 from typing import List, Tuple
 
 import numpy as np
-from scipy.optimize import linprog
-
 from gr_l1.domain.geometry.poset import Extension, Poset
+from scipy.optimize import linprog
 
 
 @dataclass

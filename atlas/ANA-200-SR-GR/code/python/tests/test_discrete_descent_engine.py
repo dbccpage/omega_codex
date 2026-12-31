@@ -17,7 +17,6 @@ import os
 
 import numpy as np
 import pytest
-
 from gr_l1.application.ddc.cascade_solver import CascadeSolver, SolverCascadeReceipt
 from gr_l1.application.ddc.router import DdcCascadeRouter, QuotientDescentRouter
 from gr_l1.domain.cochain.network import Network

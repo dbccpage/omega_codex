@@ -20,7 +20,6 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-
 from gr_l1.application.fences.l1_topological_defects import (
     compute_4d_chiral_winding_number,
     compute_non_resonant_defect_fraction,
@@ -483,9 +482,7 @@ def test_l1_topological_defects_exactness_and_no_scipy_ast() -> None:
 
     # AST check: l1_topological_defects.py must not import scipy
     mod_path = (
-        Path(__file__).resolve().parents[3]
-        / "src"
-        / "gr_l1"
+        Path(__file__).resolve().parents[1]
         / "application"
         / "fences"
         / "l1_topological_defects.py"

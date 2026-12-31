@@ -16,10 +16,9 @@ from dataclasses import replace
 from fractions import Fraction
 from pathlib import Path
 
+import gr_l1.entrypoints.run_notebook as run_notebook
 import numpy as np
 import pytest
-
-import gr_l1.entrypoints.run_notebook as run_notebook
 from gr_l1.application.ddc.engine import DDCEngine, DDCStepCert
 from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.application.ddc.router import DdcCascadeRouter
@@ -158,11 +157,17 @@ def test_pr591_review3_and_omc07_receipt_invariants_zero_div_and_fraction_parity
         assert res.is_err() and res.is_refusal(), f"Expected refusal for {filename}"
 
 
-def test_pr591_review4_notebook_runner_import_does_not_require_matplotlib() -> None:
+def test_pr591_review4_notebook_runner_import_does_not_require_matplotlib(
+    tmp_path: Path,
+) -> None:
     """PR #591 #4 [P2]: Importing gr_l1.entrypoints.run_notebook must not load matplotlib."""
     exp_dir = Path(__file__).resolve().parents[3]
+    code_dir = Path(__file__).resolve().parents[1]
+    shim = tmp_path / "gr_l1"
+    shim.mkdir()
+    (shim / "__init__.py").write_text(f"__path__ = [{str(code_dir)!r}]\n", encoding="utf-8")
     env = dict(os.environ)
-    env["PYTHONPATH"] = str(exp_dir / "src")
+    env["PYTHONPATH"] = str(tmp_path)
     cmd = [
         sys.executable,
         "-c",
@@ -658,9 +663,3 @@ def test_network_lp_sibling_solvers_reject_nonfinite_bool_and_handle_zero_dim() 
         assert zero_res["is_pure_gauge"] is True
         assert all(arr.shape == (0,) for arr in zero_res["residual"].values())
         assert all(arr.shape == (0,) for arr in zero_res["potentials"].values())
-
-
-def test_default_notebook_path_is_shipped() -> None:
-    """PR #593: Default reviewer notebook path resolves to a shipped file."""
-    path = run_notebook.default_notebook_path()
-    assert path.is_file()

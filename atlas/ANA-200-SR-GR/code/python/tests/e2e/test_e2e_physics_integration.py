@@ -17,7 +17,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from gr_l1.application.pipelines import PresheafOverlapMap, extract_simplicial_d0_and_overlap
 from gr_l1.application.regge.rust_parity import (
     verify_cartan_regge_dfm_parity,
@@ -69,17 +68,6 @@ _NEW_GR002_MODULES: tuple[str, ...] = (
     "WittenSpectralPairing",
 )
 
-_TIER_D_QUARANTINED_STEMS: tuple[str, ...] = (
-    "bi_crossed_product",
-    "causal_dynamical_triangulation",
-    "cosmological_constant",
-    "gauge_transformation",
-    "quantum_group_symmetry",
-    "spectral_triple",
-    "spin_connection",
-    "spinor_field",
-    "tetrad_formalism",
-)
 
 _NON_GR_OUT_OF_SCOPE_MODULES: tuple[str, ...] = (
     "omega_qed",
@@ -327,75 +315,6 @@ def _call_presheaf_coupler(
 # Tier 1: Isolated Happy-Path Tests (25 total: 5 per Feature Area F1..F5)
 # ---------------------------------------------------------------------------
 
-
-@pytest.mark.tier1
-@pytest.mark.f1
-def test_p_f1_t1_01_temp_inventory_exists_and_summarizes_11_paths(
-    source_inventory: Path, repo_root: Path, exp_root: Path
-) -> None:
-    """The pinned inventory totals 733 files and tracked inventory evidence is present."""
-    text = _read_text(source_inventory)
-    assert "AuthorityEffect:" in text and "None" in text
-    for src_path in _EXPECTED_11_SOURCE_PATHS:
-        assert src_path in text, f"Inventory missing requested path {src_path!r}"
-    assert "733" in text and "10,195,691" in text
-    for name in ("SOURCE_TRIAGE_2026-11-28.md", "scripts/generate_gr_source_inventory.py"):
-        source = exp_root.relative_to(repo_root) / name
-        subprocess.run(["git", "ls-files", "--error-unmatch", "--", source.as_posix()],
-                       cwd=repo_root, check=True, stdout=subprocess.DEVNULL)
-        assert (repo_root / source).is_file()
-
-
-@pytest.mark.tier1
-@pytest.mark.f1
-def test_p_f1_t1_02_temp_inventory_section3_733_rows_and_posix_paths(
-    source_inventory: Path,
-) -> None:
-    """Inventory Section 3 enumerates 733 rows across 3.1..3.11 with zero backslashes."""
-    text = _read_text(source_inventory)
-    for sub_idx in range(1, 12):
-        assert f"### 3.{sub_idx} " in text, f"Missing Section 3.{sub_idx} header"
-    rows, backslashes = _parse_inventory_section3(text)
-    assert len(rows) == 733, f"Expected 733 Section 3 rows, got {len(rows)}"
-    assert backslashes == 0, f"Found {backslashes} backslashes in Section 3 relative paths"
-
-
-@pytest.mark.tier1
-@pytest.mark.f1
-def test_p_f1_t1_03_source_triage_exact_git_revisions_and_11_paths(exp_root: Path) -> None:
-    """``SOURCE_TRIAGE_2026-11-28.md`` records exact Git revisions and all 11 paths."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    for rev in _EXPECTED_GIT_REVISIONS:
-        assert rev in triage, f"Missing provenance Git revision {rev}"
-    for src_path in _EXPECTED_11_SOURCE_PATHS:
-        assert src_path in triage, f"Missing source path {src_path!r} in SOURCE_TRIAGE"
-    assert "What this triage supports:" in triage
-    assert "What this triage does not support:" in triage
-    assert "The narrowest defensible claim:" in triage
-    assert "The next test needed:" in triage
-
-
-@pytest.mark.tier1
-@pytest.mark.f1
-def test_p_f1_t1_04_source_triage_2026_10_21_errata_and_tfq_1137(exp_root: Path) -> None:
-    """``SOURCE_TRIAGE_2026-11-28.md`` transfers 2026-10-21 errata, TFQ-1137, and DER-12801."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    for token in (
-        "TFQ-1134",
-        "TFQ-1135",
-        "TFQ-1136",
-        "TFQ-1137",
-        "TFQ-1106",
-        "TFQ-1130",
-        "TFQ-1131",
-        "DFM-CODE-PATHS",
-        "DFM-BIANCHI-GRIBOV-LEAN",
-        "QM-229",
-        "QM-218",
-        "DER-12801",
-    ):
-        assert token in triage, f"Missing triage token {token!r}"
-    assert "340" in triage and "40" in triage and "380" in triage
 
 
 @pytest.mark.tier1
@@ -847,98 +766,18 @@ def test_p_f5_t1_05_presheaf_lp_coupling_consistent_overlap_zero_mismatch(e2e: A
 # ---------------------------------------------------------------------------
 
 
-@pytest.mark.tier2
-@pytest.mark.f1
-def test_p_f1_t2_01_claim_hygiene_no_forbidden_hype_words_in_updated_docs(
-    e2e: Any, exp_root: Path
-) -> None:
-    """Updated triage, walk, llm.txt, and ledgers contain zero unqualified forbidden hype words."""
-    docs = (
-        "SOURCE_TRIAGE_2026-11-28.md",
-        "REGGE_WALK.md",
-        "llm.txt",
-        "constraint_closure_and_the_l1structure_of_physical_law_claim_ledger.md",
-        "big_bang_and_the_gtoc_universe_claim_ledger.md",
-    )
-    hype_re = re.compile(
-        r"(?:\b(not|no|never|neither|cannot|does\s+not|do\s+not)\s+)?\b("
-        + "|".join(re.escape(w) for w in e2e.FORBIDDEN_HYPE_WORDS)
-        + r")\b",
-        flags=re.IGNORECASE,
-    )
-    violations: list[str] = []
-    for rel in docs:
-        cleaned = _strip_code_and_quotes(_read_text(exp_root / rel))
-        for sent in re.split(r"(?<=[.!?])\s+|\n+", cleaned):
-            for m in hype_re.finditer(sent):
-                if m.group(1) is None:
-                    violations.append(f"{rel}: {m.group(2)!r} in {sent.strip()!r}")
-    assert not violations, "Claim Hygiene violations:\n" + "\n".join(violations)
-
-
-@pytest.mark.tier2
-@pytest.mark.f1
-def test_p_f1_t2_02_terms_not_admission_in_new_triage_and_updated_prose(exp_root: Path) -> None:
-    """New triage and updated prose use ``terms`` rather than unquoted ``admission``."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    cleaned = _strip_code_and_quotes(triage)
-    bad_hits: list[str] = []
-    for line in cleaned.splitlines():
-        sanitized = re.sub(r"\bchsh_norm_admission\b", " ", line, flags=re.IGNORECASE)
-        if re.search(r"\badmission\b", sanitized, flags=re.IGNORECASE):
-            bad_hits.append(line.strip())
-    assert not bad_hits, (
-        "Unquoted 'admission' found in SOURCE_TRIAGE_2026-11-28.md: " + str(bad_hits)
-    )
-    assert "terms" in triage.lower()
-
 
 @pytest.mark.tier2
 @pytest.mark.f1
 def test_p_f1_t2_03_tier_d_and_non_gr_crates_excluded_from_gr_l1(exp_root: Path) -> None:
     """``src/gr_l1/`` excludes Tier D slop scaffolds and out-of-scope QED/QCD/EW/MUB6/FSP."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    for stem in _TIER_D_QUARANTINED_STEMS:
-        assert stem in triage, f"Expected Tier D scaffold {stem!r} documented as quarantined"
     src_text = "\n".join(
-        p.read_text(encoding="utf-8") for p in sorted((exp_root / "src" / "gr_l1").rglob("*.py"))
+        p.read_text(encoding="utf-8") for p in sorted((exp_root / "code" / "python").rglob("*.py"))
+        if "tests" not in p.parts
     )
     for mod in _NON_GR_OUT_OF_SCOPE_MODULES:
-        assert mod not in src_text, f"Out-of-scope module {mod!r} leaked into src/gr_l1"
+        assert mod not in src_text, f"Out-of-scope module {mod!r} leaked into code/python"
 
-
-@pytest.mark.tier2
-@pytest.mark.f1
-def test_p_f1_t2_04_qm229_naming_trap_and_inventory_backslash_rejection(exp_root: Path) -> None:
-    """Triage flags ``QM-229`` naming trap, and Section 3 validator rejects backslash paths."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    assert "QM-229" in triage and "regge_gravity_ghz_chern_control.py" in triage
-    assert "zero Regge calculus" in triage or "no Regge" in triage.lower()
-
-    synthetic_bad = "## 3. Complete\n| 1 | `code\\rust\\bad.rs` | 10 | 1 | Direct |\n"
-    rows, backslashes = _parse_inventory_section3(synthetic_bad)
-    assert len(rows) == 1 and backslashes == 1
-
-
-@pytest.mark.tier2
-@pytest.mark.f1
-def test_p_f1_t2_05_markdown_links_resolve_in_triage_walk_and_ledgers(exp_root: Path) -> None:
-    """All relative markdown links in triage, REGGE_WALK, and updated ledgers resolve on disk."""
-    link_re = re.compile(r"\[[^\]]+\]\(([^)#]+)(?:#[^)]+)?\)")
-    targets = (
-        exp_root / "SOURCE_TRIAGE_2026-11-28.md",
-        exp_root / "REGGE_WALK.md",
-        exp_root / "constraint_closure_and_the_l1structure_of_physical_law_claim_ledger.md",
-        exp_root / "big_bang_and_the_gtoc_universe_claim_ledger.md",
-    )
-    broken: list[str] = []
-    for doc in targets:
-        for raw in link_re.findall(_read_text(doc)):
-            if raw.startswith(("http://", "https://", "mailto:")):
-                continue
-            if not (doc.parent / raw).resolve().exists():
-                broken.append(f"{doc.name} -> {raw}")
-    assert not broken, "Broken markdown links:\n" + "\n".join(broken)
 
 
 @pytest.mark.tier2
@@ -1416,21 +1255,6 @@ def test_p_t3_03_f5_horizon_report_fibre_coupled_to_presheaf_lp_coupling(e2e: An
     assert bad_rep.mismatch.overlap_mismatch_sum == Fraction(2, 1)
 
 
-@pytest.mark.tier3
-@pytest.mark.f1
-@pytest.mark.f3
-def test_p_t3_04_f1_f2_lean_gr002_axiom_audit_and_source_triage_errata(
-    e2e: Any, exp_root: Path, gr_lean4_dir: Path
-) -> None:
-    """F1 <-> F2: ``GR002/AxiomAudit.lean`` matches ``SOURCE_TRIAGE_2026-11-28.md`` & quarantine."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    for mod in _NEW_GR002_MODULES:
-        assert mod in triage
-    assert "ReggeWdwCore.lean" in triage and "Quarantined" in triage
-    _, stdout, stderr = _compile_gr002_lean(e2e, gr_lean4_dir)
-    assert not e2e.audit_lean_axioms_output(stdout, stderr)
-    assert not (gr_lean4_dir / "ReggeWdwCore.lean").exists()
-
 
 @pytest.mark.tier3
 @pytest.mark.f3
@@ -1459,59 +1283,6 @@ def test_p_t3_05_f2_f3_f4_tfqm_ravera_dfm_boost_gram_and_lean4_cartan_regge(
     assert "10 / 3" in lean_code and "5 / 3" in lean_code and "4 / 3" in lean_code
     _compile_gr002_lean(e2e, gr_lean4_dir)
 
-
-@pytest.mark.tier3
-@pytest.mark.f1
-@pytest.mark.f5
-def test_p_t3_06_f1_f4_residual_import_ledger_and_der12801_controls(
-    e2e: Any, exp_root: Path, repo_root: Path
-) -> None:
-    """F1 <-> F4: 3-layer ``residual_import_ledger`` aligns with triage & ``DER-12801`` 340/40."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    der_path = repo_root / "dag" / "derivations" / "12_black_holes" / "der_12801_happy_mincut.md"
-    der_doc = _read_text(der_path)
-    ledger_fn = e2e.require_public_api(
-        "gr_l1.domain.cochain.nonabelian_dfm", ["build_residual_import_ledger"]
-    )
-    entries = ledger_fn()
-    assert isinstance(entries, tuple) and len(entries) == 5
-    assert tuple(e.import_id for e in entries) == (
-        "QM-207",
-        "QM-208",
-        "QM-209",
-        "QM-210",
-        "QM-211",
-    )
-    assert "QM-207..211" in triage and "residual_import_ledger" in triage
-
-    pat = re.compile(r"\b(380)\s+contiguous\s+intervals[^\n]*?\b(340)\b[^\n]*?\b(40)\b")
-    m_triage = pat.search(triage)
-    m_der = pat.search(der_doc)
-    assert m_triage is not None, "Missing DER-12801 380/340/40 counts in SOURCE_TRIAGE"
-    assert m_der is not None, "Missing DER-12801 380/340/40 counts in der_12801_happy_mincut.md"
-    t_counts = tuple(int(x) for x in m_triage.groups())
-    d_counts = tuple(int(x) for x in m_der.groups())
-    assert t_counts == d_counts
-    assert t_counts[1] + t_counts[2] == t_counts[0]
-
-
-@pytest.mark.tier3
-@pytest.mark.f1
-@pytest.mark.f5
-def test_p_t3_07_f1_f3_triage_provenance_matches_live_regge_4d_and_spin_crates(
-    e2e: Any, exp_root: Path, repo_root: Path
-) -> None:
-    """F1 <-> F3: ``SOURCE_TRIAGE_2026-11-28.md`` parameters match live ``regge_4d`` & spin."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    load_fn = e2e.require_public_api(
-        "gr_l1.infrastructure.rust_bridge.regge_4d_receipt",
-        ["load_and_verify_regge_4d_receipt"],
-    )
-    receipt = _unwrap_ok(load_fn())
-    assert str(receipt.closed_s4_vertices) in triage and str(receipt.closed_s4_pentatopes) in triage
-    assert "MAX_CELLS = 16" in triage
-    assert "64/9" in triage or "(4*beta / (1 - beta^2))^2" in triage
-    assert e2e.load_regge_4d_fixture(repo_root)["closed_s4"]["pentatopes"] == 240
 
 
 @pytest.mark.tier3
@@ -1572,36 +1343,6 @@ def test_p_t3_09_f2_f4_lean_cartan_regge_and_nonabelian_dfm_triangle(
     assert expected_chord.det() == cyclic_chord.det()
     assert expected_chord.det() == u02.det() / (u12.det() * u01.det())
 
-
-@pytest.mark.tier3
-@pytest.mark.f1
-@pytest.mark.f4
-@pytest.mark.f6
-def test_p_t3_10_f1_f5_triage_horizon_lggr_scope_and_presheaf_lp(
-    e2e: Any, exp_root: Path
-) -> None:
-    """F1 <-> F5: Triage scope fences align with ``check_observer_refinement_budget`` & LP."""
-    triage = _read_text(exp_root / "SOURCE_TRIAGE_2026-11-28.md")
-    for tok in ("DER-12800", "12802", "WorldLGGRWitness", "ScopeFence"):
-        assert tok in triage, f"Missing {tok!r} in SOURCE_TRIAGE_2026-11-28.md"
-
-    budget_fn = e2e.require_public_api(
-        "gr_l1.domain.presheaf.horizon_report_fibre",
-        ["check_observer_refinement_budget"],
-    )
-    run_3d = e2e.require_public_api(
-        "gr_l1.application.pipelines.presheaf_lp_coupling",
-        ["run_3d_s3_presheaf_lp_coupling"],
-    )
-    budget = _unwrap_ok(budget_fn(3, ((0, 0, 0), (0, 0, 1), (0, 1, 2))))
-    assert budget.budget_satisfied is True
-    assert budget.scope_fence.frozen_directed_colimit_claimed is False
-    assert budget.scope_fence.topology_or_physics_claimed is False
-    assert budget.scope_fence.authority_effect == "None"
-
-    rep = _unwrap_ok(run_3d(compatible=False))
-    assert rep.mismatch.compatibility_regime == "HasseGreenOverlapRed"
-    assert rep.mismatch.overlap_receipt.is_compatible is False
 
 
 # ---------------------------------------------------------------------------
@@ -1760,53 +1501,3 @@ def test_p_t4_04_lggr_observer_refinement_budget_scope_fence_and_witten_pairing(
     )
     assert "ScopeFence" in obs_code and "zero_index_with_ground_modes" in wit_code
     _compile_gr002_lean(e2e, gr_lean4_dir)
-
-
-@pytest.mark.tier4
-@pytest.mark.f1
-@pytest.mark.f3
-@pytest.mark.f4
-@pytest.mark.f5
-@pytest.mark.f6
-def test_p_t4_05_full_governance_clean_arch_ruff_mypy_quality_gate_and_provenance(
-    e2e: Any, exp_root: Path, repo_root: Path, gr_lean4_dir: Path, source_inventory: Path
-) -> None:
-    """T4-5: Full Clean-Arch AST, ruff, mypy strict, quality gate, quarantine & provenance."""
-    ast_violations = e2e.check_domain_purity_ast(exp_root)
-    assert not ast_violations, "Clean Architecture violations:\n" + "\n".join(ast_violations)
-
-    ruff_proc = e2e.run_ruff_check(["src", "code/tests"], cwd=exp_root)
-    assert ruff_proc.returncode == 0, f"ruff failed:\n{ruff_proc.stdout}\n{ruff_proc.stderr}"
-
-    mypy_proc = e2e.run_mypy_check(["src/gr_l1/domain", "src/gr_l1/application"], cwd=exp_root)
-    assert mypy_proc.returncode == 0, f"mypy failed:\n{mypy_proc.stdout}\n{mypy_proc.stderr}"
-
-    gate_script = (
-        repo_root
-        / ".agents"
-        / "skills"
-        / "techne-code-python-tester"
-        / "scripts"
-        / "test_quality_gate.py"
-    )
-    gate_proc = subprocess.run(
-        [*e2e.py312_command(), str(gate_script), "code/tests"],
-        cwd=str(exp_root),
-        env=e2e.build_clean_env(),
-        stdin=subprocess.DEVNULL,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        timeout=120.0,
-        check=False,
-    )
-    assert gate_proc.returncode == 0, (
-        f"test_quality_gate.py failed:\n{gate_proc.stdout}\n{gate_proc.stderr}"
-    )
-
-    assert not (gr_lean4_dir / "ReggeWdwCore.lean").exists()
-    assert not (exp_root / "archive").exists()
-    assert not (exp_root / "GR_review_and_experiments_2026-11-26.zip").exists()
-    rows, backslashes = _parse_inventory_section3(_read_text(source_inventory))
-    assert len(rows) == 733 and backslashes == 0

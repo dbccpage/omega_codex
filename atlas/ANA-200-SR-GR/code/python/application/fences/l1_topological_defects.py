@@ -11,7 +11,6 @@ from fractions import Fraction
 from typing import Any, Dict, List, Optional
 
 import numpy as np
-
 from gr_l1.domain.result import Err
 from gr_l1.domain.solvers.exact_lp import solve_exact_l1_quotient_checked
 

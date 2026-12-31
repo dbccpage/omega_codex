@@ -9,12 +9,11 @@ from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
-from sympy import Matrix
-
 from gr_l1.application.ddc.engine import DDCEngine, TerminationStatus
 from gr_l1.application.solvers.dual_witness import DualCertifiedL1Solver
 from gr_l1.application.solvers.network_lp import multi_cycle_l1_joint
 from gr_l1.domain.cochain.network import Network
+from sympy import Matrix
 
 
 @dataclass

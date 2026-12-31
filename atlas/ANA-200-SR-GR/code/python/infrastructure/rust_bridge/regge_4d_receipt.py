@@ -15,7 +15,6 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-
 from gr_l1.domain.geometry.simplex import cayley_menger_volume_sq
 from gr_l1.domain.ports import OrthogonalPentatopeCheck, Regge4DReceipt
 from gr_l1.domain.result import DomainError, Err, Ok, Result

@@ -2887,23 +2887,23 @@ def test_t4_05_clean_architecture_zero_float_zero_assert_and_claim_hygiene(
     ast_violations = e2e.check_domain_purity_ast(exp_root)
     assert not ast_violations, "Clean Architecture violations:\n" + "\n".join(ast_violations)
 
-    presheaf_files = sorted((exp_root / "src" / "gr_l1" / "domain" / "presheaf").glob("*.py"))
+    presheaf_files = sorted((exp_root / "code" / "python" / "domain" / "presheaf").glob("*.py"))
     strict_exact = presheaf_files + [
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "lorentz_norm.py",
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "conformal_descent.py",
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "kasner.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "lorentz_norm.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "conformal_descent.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "kasner.py",
     ]
     intrinsic_compat = [
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "lorentzian_regge.py",
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "cauchy_sandwich.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "lorentzian_regge.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "cauchy_sandwich.py",
     ]
     m_targets = [
-        "src/gr_l1/domain/regge/lorentzian_regge.py",
-        "src/gr_l1/domain/regge/cauchy_sandwich.py",
-        "src/gr_l1/domain/regge/lorentz_norm.py",
-        "src/gr_l1/domain/presheaf/horizon_gluing.py",
-        "src/gr_l1/domain/regge/conformal_descent.py",
-        "src/gr_l1/domain/regge/kasner.py",
+        "code/python/domain/regge/lorentzian_regge.py",
+        "code/python/domain/regge/cauchy_sandwich.py",
+        "code/python/domain/regge/lorentz_norm.py",
+        "code/python/domain/presheaf/horizon_gluing.py",
+        "code/python/domain/regge/conformal_descent.py",
+        "code/python/domain/regge/kasner.py",
     ]
     for rel in m_targets:
         assert (exp_root / rel).is_file(), f"Missing M1-M3 domain module: {rel}"
@@ -2919,7 +2919,7 @@ def test_t4_05_clean_architecture_zero_float_zero_assert_and_claim_hygiene(
     assert not issues, "Exactness / Assert / Claim-Hygiene issues:\n" + "\n".join(issues)
 
     ruff_proc = e2e.run_ruff_check(
-        m_targets + ["code/tests/e2e/test_e2e_relational_milestones.py"], cwd=exp_root
+        m_targets + ["code/python/tests/e2e/test_e2e_relational_milestones.py"], cwd=exp_root
     )
     assert ruff_proc.returncode == 0, f"ruff failed:\n{ruff_proc.stdout}\n{ruff_proc.stderr}"
     mypy_proc = e2e.run_mypy_check(m_targets, cwd=exp_root)

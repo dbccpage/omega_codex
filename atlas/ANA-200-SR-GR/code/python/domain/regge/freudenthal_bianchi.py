@@ -11,7 +11,6 @@ from fractions import Fraction
 from itertools import combinations, permutations, product
 
 import sympy as sp
-
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 _PERTURBED_ORIGIN = (0, 0, 0, 0)
