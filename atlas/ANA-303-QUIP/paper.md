@@ -1,6 +1,6 @@
 # QUIP: a density-state measure of prompt ambiguity, and what it cannot do
 
-**AuthorityEffect:** None. **Version:** 0.1.3 (draft). **Date:** 2026-12-30.
+**AuthorityEffect:** None. **Version:** 0.1.4 (draft). **Date:** 2026-12-31.
 
 Claims are labelled in [paper_claim_ledger.md](paper_claim_ledger.md). Edits are recorded in [paper_change_log.md](paper_change_log.md).
 
@@ -208,6 +208,28 @@ In the second run, density entropy minus diagonal entropy had a 95% interval of 
 - *Coherent prompt combination.* Diffusion language models may allow real superposition [16], with access to model internals. That is a separate study.
 
 **Limits.** All samples can share one mistake and give low entropy. The pair checker's errors create false contradictions. Results may depend on the model and the feature map.
+
+### 9.1 A second set: code-construction prompts
+
+The author supplied ten older prompts, each asking for a Rust module about one mathematical topic (L021 to L030). Nine are short templates that differ only in the topic. L021 fixes an architecture. None has a label saying it is ambiguous, so this run measures something else: how much the answers to one prompt differ in design.
+
+**Run.** `deepseek/deepseek-v4.1-flash-1214`, eight answers per prompt at temperature 1, at most 32,000 output tokens. The same model then answered eight closed questions about each answer's design (points, cover, coefficient field, coboundary, obstruction rule, role of the Lie generators, matrix size, use of the topic). The score is the plain Shannon entropy of each question over the answers. No density matrix is used here. Each answer was checked with `cargo check`. The run cost about $0.73.
+
+**Sharpened prompts.** For L022 to L030, the decisions of L021 were appended with a fixed public API (`code/ladder_spec.md`). Three points of L021 had to be changed to make it definite: the threshold rule was kept and the top-k wording dropped; a Lie generator, which cannot act on a finite set of points, conjugates the density matrix and the cover is rebuilt; and the first cohomology may have dimension above one.
+
+| | Original, 10 prompts | Sharpened, 9 prompts |
+| --- | --- | --- |
+| Answers | 80 | 72 |
+| Cut off at the token limit | 4 (all L021) | 1 |
+| Compiled | 71 | 68 |
+| Mean design entropy, bits per question | 0.61 | under 0.01 |
+| Passed all four known-answer tests | not testable, no common API | 68 of the 68 that compiled |
+
+The four tests use 28-point matrices with a known answer: no coherence (rank 0), all coherences equal (rank 0), one ring of coherences (rank 1) and two separate rings (rank 2).
+
+In the original answers the obstruction was a number compared with a tolerance in 55 of 76 complete answers and the rank of the first cohomology in 5. The Lie generators were only checked among themselves in 70. The topic appeared only in names and comments in 60.
+
+**Limits.** The agreement after sharpening is expected, since the appended text states the choices the questions ask about; the known-answer tests are the separate check. The same model wrote and classified the answers, and only two classifications were spot-checked by hand. The sharpened prompts say the topic adds no requirement, so the nine modules are the same module under nine names. What a topic such as symplectic geometry should compute is a decision the prompts do not make.
 
 ## 10. Sources
 
