@@ -1007,6 +1007,20 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         max_decls: cfg.max_decls,
         timeout: Duration::from_secs(timeout_s),
     };
+    // Phase 10.1F: an olean written less than `RACY_WINDOW_NS` before its
+    // export starts fails the fence below ("artifact-changed-during-export"),
+    // so `lake build` followed at once by an export lost the changed module
+    // for that run. Wait (at most the window) until every pending artifact is
+    // older than the window instead.
+    let newest = pending
+        .iter()
+        .filter_map(|p| fs::metadata(&p.olean).ok().map(|m| mtime_ns(&m)))
+        .max()
+        .unwrap_or(0);
+    let wait_ns = newest.saturating_add(RACY_WINDOW_NS).saturating_add(50_000_000).saturating_sub(now_ns());
+    if wait_ns > 0 {
+        std::thread::sleep(Duration::from_nanos(u64::try_from(wait_ns.min(RACY_WINDOW_NS + 50_000_000)).unwrap_or(0)));
+    }
     let queue = Arc::new(Mutex::new(pending.into_iter().rev().collect::<Vec<_>>()));
     let (tx, rx) = mpsc::channel::<(Pending, i64, JobResult)>();
     std::thread::scope(|scope| -> Result<(), EngineError> {

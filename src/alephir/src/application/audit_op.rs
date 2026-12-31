@@ -913,6 +913,18 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
             }
             AuditInput::Project(p) => match run_project(p)? {
                 MathematicalOutcome::Accepted(run) => {
+                    // Phase 10.1A: a module the memory cap stopped is a
+                    // resource refusal for the whole run, never a smaller
+                    // corpus reported as accepted (at 512M, 72 of 124
+                    // modules were cap-stopped and the audit "succeeded"
+                    // with 148 clusters instead of 701).
+                    let capped = run.summary.pointer("/failed/exporter-memory-cap").and_then(Value::as_u64).unwrap_or(0);
+                    if capped > 0 {
+                        return refused(
+                            crate::infrastructure::memory_cap::REFUSAL_CODE,
+                            format!("{capped} modules stopped by the memory cap ({}); raise --max-memory or export them separately", run.detail),
+                        );
+                    }
                     if run.shards.is_empty() {
                         return refused("no-exported-modules", run.detail);
                     }
@@ -1139,13 +1151,14 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
             &cfg.out_dir,
             Duration::from_secs(*timeout_s),
         ) {
-            Ok((found, records)) => {
+            Ok((found, records, reused)) => {
                 attributes_final = true;
                 attributes_detail = format!(
-                    "attributes and references of {} possible removals re-read from one export of all {} modules in one environment ({} records, private and auxiliary declarations included)",
+                    "attributes and references of {} possible removals re-read from one export of all {} modules in one environment ({} records, private and auxiliary declarations included){}",
                     wanted.len(),
                     pairs.len(),
-                    records
+                    records,
+                    if reused { "; export reused: exporter, LEAN_PATH and every olean unchanged since the last pass" } else { "" }
                 );
                 for d in decls_final.iter_mut().filter(|d| wanted.contains(&d.name)) {
                     let facts = found.get(&d.name);

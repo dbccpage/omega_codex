@@ -523,8 +523,23 @@ pub fn query_final_env(
     names: &std::collections::BTreeSet<String>,
     scratch: &Path,
     timeout: Duration,
-) -> Result<(std::collections::BTreeMap<String, FinalEnvFacts>, usize), String> {
-    use std::io::BufRead;
+) -> Result<(std::collections::BTreeMap<String, FinalEnvFacts>, usize, bool), String> {
+    // Phase 10.1F: reuse the last pass when nothing it reads has changed.
+    // The key covers the exporter binary, LEAN_PATH, the flags and every
+    // (module, olean SHA-256) pair, so adding, modifying, renaming or removing
+    // a module, an upstream change and a changed environment artifact all
+    // miss. Not minimal: one changed module reruns the whole pass, because an
+    // attribute set in any module can change any record of this environment.
+    let key = final_env_key(exporter, lean_path, pairs)?;
+    let cache_dir = scratch.join("final_env_cache");
+    let cached = cache_dir.join(format!("{key}.jsonl"));
+    let cached_sum = cache_dir.join(format!("{key}.sha256"));
+    if let (Ok(sum), true) = (fs::read_to_string(&cached_sum), cached.exists()) {
+        if file_sha256_hex(&cached).ok().as_deref() == Some(sum.trim()) {
+            let (found, records) = parse_final_env(&cached, names)?;
+            return Ok((found, records, true));
+        }
+    }
     let out_path = scratch.join("final_env.jsonl");
     let err_path = scratch.join("final_env.stderr");
     let out = fs::File::create(&out_path).map_err(|e| format!("{}: {e}", out_path.display()))?;
@@ -556,9 +571,60 @@ pub fn query_final_env(
         let tail: String = tail.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
         return Err(format!("final-environment export exited with {status}: {tail}"));
     }
+    let (found, records) = parse_final_env(&out_path, names)?;
+    // keep the output for the next run under its key (best effort)
+    if fs::create_dir_all(&cache_dir).is_ok() {
+        if let Ok(sum) = file_sha256_hex(&out_path) {
+            if let Ok(entries) = fs::read_dir(&cache_dir) {
+                for e in entries.flatten() {
+                    let _ = fs::remove_file(e.path());
+                }
+            }
+            if fs::rename(&out_path, &cached).is_ok() {
+                let _ = fs::write(&cached_sum, sum);
+            }
+        }
+    }
+    let _ = fs::remove_file(&out_path);
+    Ok((found, records, false))
+}
+
+/// SHA-256 of a file, streamed.
+fn file_sha256_hex(p: &Path) -> Result<String, String> {
+    use sha2::{Digest, Sha256};
+    let mut f = fs::File::open(p).map_err(|e| format!("{}: {e}", p.display()))?;
+    let mut h = Sha256::new();
+    std::io::copy(&mut f, &mut h).map_err(|e| format!("{}: {e}", p.display()))?;
+    Ok(h.finalize().iter().map(|b| format!("{b:02x}")).collect())
+}
+
+/// Cache key of one final-environment pass (see `query_final_env`).
+pub fn final_env_key(exporter: &Path, lean_path: &str, pairs: &[(String, PathBuf)]) -> Result<String, String> {
+    use sha2::{Digest, Sha256};
+    let mut h = Sha256::new();
+    h.update(b"final-env-key/v1\0--pairs --include-internal --shared-exprs\0");
+    h.update(file_sha256_hex(exporter)?.as_bytes());
+    h.update(b"\0");
+    h.update(lean_path.as_bytes());
+    for (m, f) in pairs {
+        h.update(b"\0");
+        h.update(m.as_bytes());
+        h.update(b"\0");
+        h.update(file_sha256_hex(f)?.as_bytes());
+    }
+    Ok(h.finalize().iter().map(|b| format!("{b:02x}")).collect())
+}
+
+/// Read the facts of a final-environment export file.
+fn parse_final_env(
+    out_path: &Path,
+    names: &std::collections::BTreeSet<String>,
+) -> Result<(std::collections::BTreeMap<String, FinalEnvFacts>, usize), String> {
+    use std::io::BufRead;
     let mut found: std::collections::BTreeMap<String, FinalEnvFacts> = std::collections::BTreeMap::new();
+    let mut seen_ident: std::collections::BTreeMap<String, Option<String>> = std::collections::BTreeMap::new();
     let mut records = 0usize;
-    let f = fs::File::open(&out_path).map_err(|e| e.to_string())?;
+    let f = fs::File::open(out_path).map_err(|e| e.to_string())?;
     for (i, line) in std::io::BufReader::new(f).lines().enumerate() {
         let line = line.map_err(|e| e.to_string())?;
         if line.trim().is_empty() {
@@ -590,10 +656,23 @@ pub fn query_final_env(
             }
         }
         if names.contains(name) {
+            let ident = crate::domain::audit::decl_identity(&rec);
             let e = found.entry(name.to_owned()).or_default();
             if !e.attributes.is_null() {
-                return Err(format!("final-environment export: {name} exported twice"));
+                // Lean realizes equation and congruence lemmas (`eq_1`,
+                // `congr_simp`) on demand in every module that needs them, so
+                // two oleans can both carry one generated constant (phase
+                // 10.1F). The same declaration with the same attributes is
+                // one fact; anything else is refused.
+                let same = ident.is_some()
+                    && seen_ident.get(name) == Some(&ident)
+                    && rec.get("attributes") == Some(&e.attributes);
+                if !same {
+                    return Err(format!("final-environment export: {name} exported twice with different content"));
+                }
+                continue;
             }
+            seen_ident.insert(name.to_owned(), ident);
             e.attributes = rec.get("attributes").cloned().unwrap_or(serde_json::Value::Null);
             if e.attributes.is_null() {
                 return Err(format!("final-environment export: {name} has no attributes object"));
@@ -602,7 +681,10 @@ pub fn query_final_env(
             e.module = rec.get("module").and_then(serde_json::Value::as_str).unwrap_or("").to_owned();
         }
     }
-    let _ = fs::remove_file(&out_path);
+    for e in found.values_mut() {
+        e.referenced_by.sort();
+        e.referenced_by.dedup();
+    }
     Ok((found, records))
 }
 

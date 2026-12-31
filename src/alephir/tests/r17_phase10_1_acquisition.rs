@@ -191,3 +191,42 @@ fn normal_forms_takes_several_files_after_one_jsonl_flag() {
     let (c4, _) = run(&["--jsonl", a_s, b_s, "--bogus", "1"]);
     assert_ne!(c4, Some(0));
 }
+
+/// Phase 10.1F: the final-environment pass is reused only when nothing it
+/// reads changed; add, modify, rename, remove, upstream and exporter/env
+/// changes all miss.
+#[test]
+fn final_env_key_misses_on_every_input_change() {
+    use aleph_ir::infrastructure::export_runner::final_env_key;
+    let d = tmp("fek");
+    let w = |n: &str, b: &[u8]| { let p = d.join(n); std::fs::write(&p, b).unwrap(); p };
+    let ex = w("exporter", b"bin1");
+    let (a, b, up) = (w("A.olean", b"a1"), w("B.olean", b"b1"), w("Up.olean", b"u1"));
+    let pairs = |v: &[(&str, &PathBuf)]| v.iter().map(|(m, p)| (m.to_string(), (*p).clone())).collect::<Vec<_>>();
+    let base = pairs(&[("Up", &up), ("A", &a), ("B", &b)]);
+    let k0 = final_env_key(&ex, "/lib", &base).unwrap();
+    assert_eq!(k0, final_env_key(&ex, "/lib", &base).unwrap(), "unchanged inputs reuse");
+    let c = w("C.olean", b"c1");
+    let mut keys = vec![
+        final_env_key(&ex, "/lib", &pairs(&[("Up", &up), ("A", &a), ("B", &b), ("C", &c)])).unwrap(), // add
+        final_env_key(&ex, "/lib", &pairs(&[("Up", &up), ("A", &a)])).unwrap(),                       // remove
+        final_env_key(&ex, "/lib", &pairs(&[("Up", &up), ("A", &a), ("B2", &b)])).unwrap(),           // rename
+        final_env_key(&ex, "/lib2", &base).unwrap(),                                                  // env path
+    ];
+    std::fs::write(&b, b"b2").unwrap();
+    keys.push(final_env_key(&ex, "/lib", &base).unwrap()); // modify
+    std::fs::write(&b, b"b1").unwrap();
+    std::fs::write(&up, b"u2").unwrap();
+    keys.push(final_env_key(&ex, "/lib", &base).unwrap()); // upstream
+    std::fs::write(&up, b"u1").unwrap();
+    std::fs::write(&ex, b"bin2").unwrap();
+    keys.push(final_env_key(&ex, "/lib", &base).unwrap()); // exporter
+    std::fs::write(&ex, b"bin1").unwrap();
+    assert_eq!(k0, final_env_key(&ex, "/lib", &base).unwrap(), "restored inputs hit again");
+    for k in &keys {
+        assert_ne!(*k, k0);
+    }
+    keys.sort();
+    keys.dedup();
+    assert_eq!(keys.len(), 7);
+}
