@@ -23,6 +23,8 @@
 - Removed `code/higgs_pure_linear_certificate.json`, `code/latest_ddc_trace.json`, and the Python comparison and mutation scripts of the former replay crate.
 - Restored `pyproject.toml` so that `code/python` imports as `gr_l1`.
 - Added `dag/derivations.json`.
+- `lake build` in `lean4` now succeeds, Monograph included. `TwoShips.lean` moved to its own package `lean4/two_ships`, because the Aleph modules it needs carry the same names as local `WitnessedDifference` modules.
+- Repointed tests to moved files and sorted Python imports.
 
 ### Not replayed
 

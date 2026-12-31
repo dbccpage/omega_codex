@@ -1,0 +1,12 @@
+# Separate package: it needs the Aleph closure in fm/lean, whose WitnessedDifference
+# module names collide with the ones in the parent package.
+name = "TwoShips"
+version = "0.1.0"
+defaultTargets = ["TwoShips"]
+
+[[require]]
+name = "Eschaton"
+path = "../../../../fm/lean"
+
+[[lean_lib]]
+name = "TwoShips"
