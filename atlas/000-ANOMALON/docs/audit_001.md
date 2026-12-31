@@ -209,7 +209,7 @@ MINOR, witness cited for a general claim. Class before: `PARTIAL`.
 
 - **Evidence.** The cited theorem removes one two-element cycle.
 - **Consequence.** General claim, single example.
-- **Repair.** `unfounded_not_supported` covers any set whose rules all lean on the set.
+- **Repair.** `unfounded_not_supported` covers any set without grounds whose rules all lean on the set.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** None known.
 
@@ -247,11 +247,11 @@ MINOR, bound off by one. Class before: `LEAN_WEAKER`.
 
 MINOR, "smallest" for "minimal". Class before: `OVERCLAIMED`.
 
-- **Evidence.** The two minimal contexts in the witness differ in size, so they are not both smallest.
+- **Evidence.** The two minimal signature sets in the witness differ in size, so they are not both smallest.
 - **Consequence.** Minimal under inclusion was reported as least in size.
 - **Repair.** Sentence corrected.
 - **Verification.** Read against the elaborated type.
-- **Limitation.** Whether smallest contexts are unique is not addressed.
+- **Limitation.** Whether smallest signature sets or contexts are unique is not addressed.
 
 ### <a id="aud-018"></a>AUD-018 · ANM-045
 
@@ -422,8 +422,8 @@ How the parts relate, by strength of the relation.
 | Relation | Parts |
 |---|---|
 | One result, proved so | Obstruction duality on bit vectors and on `Finset` (ANM-125) |
-| One is a special case of the other | Upward closed goals inside convex goals inside all finite goals (ANM-005, 008, 056). Two-valued tags inside colourings (ANM-050, 122). |
-| Joined by a proved translation | Cost-bounded and plain reachability by lifting (ANM-012). Halting and rewriting (ANM-047). |
+| One is a special case of the other | Upward closed goals inside convex goals inside all finite goals (ANM-005, 008, 056). Tags for conflicting pairs inside tags for conflict hypergraphs (ANM-050, 122). |
+| Joined by a proved translation | Cost-bounded and plain reachability by lifting (ANM-013). Halting and rewriting (ANM-047). |
 | Same statement, relation read by hand | The four pairs under Duplicates |
 | Analogy only | Operads and antibodies with obstructions. The Symbol Game with report sufficiency. |
 | Independent | Energy certificates (ANM-057), correlation tables (ANM-099, 124), false discovery (ANM-045) |

@@ -18,7 +18,8 @@ from the discussions. Their records and replay script were later removed; see
 ## Owners of repeated results
 
 In each pair the theorems whose names end in `_from_core` are derived from the core file, and each bridge ends with
-checks that they have the types of the originals. The other theorems of the Mathlib file rest on their own proofs.
+checks that they have the types of the originals. Two of them have no original and so no such check:
+`everyInitialReachesEveryTarget_iff_cuts_from_core` and `exists_hittingOpt_iff_from_core`. The other theorems of the Mathlib file rest on their own proofs.
 Each bridge says at its top which those are.
 
 | Core file, the owner | Mathlib file with the same results | Bridge | Terms |

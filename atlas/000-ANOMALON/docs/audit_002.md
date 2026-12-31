@@ -27,7 +27,8 @@ No tool here compares an English sentence with a theorem.
 ## Limits of the bridges
 
 - **What is derived.** Theorems whose names end in `_from_core`. Each bridge ends with checks that they have the types of the
-  originals, and says at its top what is not derived.
+  originals, and says at its top what is not derived. Two of them have no original and so no such check:
+  `everyInitialReachesEveryTarget_iff_cuts_from_core` and `exists_hittingOpt_iff_from_core`.
 - **Lowest universe.** The core files on gluing, repair and games are stated for types in `Type`. The derived theorems
   hold there. For larger universes the Mathlib files rest on their own proofs.
 - **Searches.** The core search and the `Finset` search agree in least cost, or both find nothing, when the core search
@@ -76,11 +77,20 @@ Each note says near its top what is proved.
 | ANM-052 | Pairwise faithful parts | Parts that are each faithful |
 | ANM-060 | Greedy removal reaches a minimal subset | A minimal subset exists |
 | ANM-091 | The converse fails | It fails when only monotone transformations are considered |
-| ANM-002, 007, 044, 045, 047, 099 | Terms missing or in conflict | Terms stated |
-| ANM-067, 077 | One half without a cited theorem | Theorem cited |
-| ANM-041 | Three parts, evidence for one | Says that no theorem is cited for the first two |
-| Paper, sections 3, 6, 7 and 8 | Certificates of reachability; gluing fails on cycles; two cases; no finite set of tests is enough | Certificates of failure; can fail; cases; not while a case is untested |
-| Paper, v0.2.0 part | Two files said to be in the tree, two line counts | Marked as recorded at the time |
+| ANM-012, 068 | Any start | A protected start |
+| ANM-026 | Infinite rule sets | Finite lists of rules, over any set of statements |
+| ANM-036, 108 | A general law from one example | What the example shows |
+| ANM-080 | Parity looks random | It is not determined. No probability is proved |
+| ANM-093 | Any local answer | Every answer at a scope, when shared variables stay connected |
+| ANM-105 | Finitely many members | The minimal members, finitely many |
+| ANM-002, 007, 009, 033, 044, 045, 047, 050, 051, 057, 075, 099, 100, 121, 122 | Terms missing, loose or in conflict | Terms stated |
+| ANM-030, 052, 054 | "Is" or "still" from one example, or a missing condition | "Can" or "need not", condition stated |
+| ANM-034, 043, 067, 073, 077 | One part without a cited theorem | Theorem cited |
+| ANM-041 | Three parts, evidence for one | Cites the theorems for the first two |
+| Paper, sections 1 to 4 | Fewest tags from pairwise conflicts; order matters; a lift "must"; certificates of reachability | Several answers need a hypergraph; no order may work; a lift "can" fail; certificates of failure |
+| Paper, sections 6 to 8 | Gluing fails on cycles; two cases; a ban by syntax; no finite set of tests is enough | Can fail; cases; a ban by wording; not while a case the test accepts is untried |
+| Paper, v0.2.0 part | Two files said to be in the tree, two line counts; a rank bound on every path; a "zero-axiom" label on two theorems | Marked as recorded at the time; the later theorem without the stream; label removed |
+| Audit 001 itself | AUD-013, AUD-017 and two rows under Coherence | Corrected there |
 
 ## Seen outside this folder, not changed
 

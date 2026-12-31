@@ -20,9 +20,9 @@ stated but not proved.
 ## 1. What a report can answer
 
 A report suffices exactly when the cases it cannot tell apart share an
-acceptable answer ([ANM-049](paper_claim_ledger.md#anm-049)). When it does not, a tag repairs it exactly when
-conflicting presentations get different tags ([ANM-050](paper_claim_ledger.md#anm-050)), so the fewest tags is a
-chromatic number ([ANM-122](paper_claim_ledger.md#anm-122)). Agreement in pairs is
+acceptable answer ([ANM-049](paper_claim_ledger.md#anm-049)). When it does not and each case has one right answer, a tag
+repairs it exactly when conflicting presentations get different tags ([ANM-050](paper_claim_ledger.md#anm-050)). In general the
+fewest tags is the chromatic number of a conflict hypergraph ([ANM-122](paper_claim_ledger.md#anm-122)). Agreement in pairs is
 not agreement altogether ([ANM-051](paper_claim_ledger.md#anm-051)), and repairs can work only as a group
 ([ANM-052](paper_claim_ledger.md#anm-052)). Invariant reports factor through orbit labels ([ANM-054](paper_claim_ledger.md#anm-054)). A closed
 language can leave a distinction only an outside context sees ([ANM-055](paper_claim_ledger.md#anm-055)).
@@ -31,12 +31,12 @@ language can leave a distinction only an outside context sees ([ANM-055](paper_c
 
 When a goal survives adding capabilities, failure is described by minimal
 obstructions, and success means hitting all of them ([ANM-004](paper_claim_ledger.md#anm-004), [ANM-005](paper_claim_ledger.md#anm-005), [ANM-006](paper_claim_ledger.md#anm-006)).
-Search by counterexample finds a cheapest repair ([ANM-007](paper_claim_ledger.md#anm-007), [ANM-009](paper_claim_ledger.md#anm-009)). Without that
+Search by counterexample finds a cheapest repair or reports that none exists ([ANM-007](paper_claim_ledger.md#anm-007), [ANM-009](paper_claim_ledger.md#anm-009)). Without that
 monotonicity, obstructions both require and forbid ([ANM-010](paper_claim_ledger.md#anm-010), [ANM-056](paper_claim_ledger.md#anm-056)). The strength of the
 obstruction picture under score errors has a sharp radius ([ANM-123](paper_claim_ledger.md#anm-123)). Failures
 carry certificates ([ANM-057](paper_claim_ledger.md#anm-057), [ANM-058](paper_claim_ledger.md#anm-058)). Hitting every obstruction of a goal that leaves out the protected
-states does not give a repair that keeps them ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-064](paper_claim_ledger.md#anm-064), [ANM-065](paper_claim_ledger.md#anm-065)), and order of application
-matters ([ANM-067](paper_claim_ledger.md#anm-067)). For reachability every obstruction after a new
+states does not give a repair that keeps them ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-064](paper_claim_ledger.md#anm-064), [ANM-065](paper_claim_ledger.md#anm-065)), and when repairs undo
+one another's results, it can happen that no order works ([ANM-067](paper_claim_ledger.md#anm-067)). For reachability every obstruction after a new
 capability was one before, but a different one can become minimal. A goal that is not monotone can lose a success by gaining one ([ANM-066](paper_claim_ledger.md#anm-066)). Every finite obstruction family is realized by a smallest
 assignment space ([ANM-062](paper_claim_ledger.md#anm-062), [ANM-063](paper_claim_ledger.md#anm-063)).
 
@@ -56,8 +56,9 @@ A target can be generated exactly when no invariant excludes it
 and a least addition need not exist ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)). An abstraction tells whether a
 target can be generated, for every choice of seeds, exactly when each state that looks like a target can itself
 generate one ([ANM-079](paper_claim_ledger.md#anm-079)). Protection does not
-transfer from reachable states to all states ([ANM-017](paper_claim_ledger.md#anm-017)). A lift must preserve
-steps and reflect obstructions, or it invents success ([ANM-018](paper_claim_ledger.md#anm-018), [ANM-036](paper_claim_ledger.md#anm-036), [ANM-039](paper_claim_ledger.md#anm-039)).
+transfer from reachable states to all states ([ANM-017](paper_claim_ledger.md#anm-017)). A lift that does not
+preserve steps or reflect obstructions can invent success ([ANM-018](paper_claim_ledger.md#anm-018), [ANM-036](paper_claim_ledger.md#anm-036)). A new operation can
+shorten generation, and revising a generator can lose coverage ([ANM-039](paper_claim_ledger.md#anm-039)).
 
 ## 5. Sequences, contexts and memory
 
@@ -130,8 +131,8 @@ statement of the form "P k for every k" while the target stays easy
 ([ANM-114](paper_claim_ledger.md#anm-114)). So an attempt ends in one of three ways: accepted with a proof,
 refused with a witness, or open.
 
-**Choosing the law takes the right evidence.** A ban on restating the target
-cannot be done by syntax ([ANM-108](paper_claim_ledger.md#anm-108)). Cases where the target fails cannot choose
+**Choosing the law takes the right evidence.** A ban that compares wording
+misses a law that is worded differently and equivalent to the target ([ANM-108](paper_claim_ledger.md#anm-108)). Cases where the target fails cannot choose
 among sound laws ([ANM-109](paper_claim_ledger.md#anm-109)). What can tell laws apart is a case where the target
 holds and the law fails.
 
@@ -146,7 +147,7 @@ repair that certifies nothing new. The target itself, "`op 0` is an
 involution", is the largest repair ([ANM-118](paper_claim_ledger.md#anm-118),
 [ANM-120](paper_claim_ledger.md#anm-120)). The join needs only the verdict
 "sound or not" for each listed test. Passed cases do not give that
-verdict while some case is left untested ([ANM-119](paper_claim_ledger.md#anm-119)).
+verdict while some case the test accepts is left untried ([ANM-119](paper_claim_ledger.md#anm-119)).
 
 This gives a rule for reuse:
 
@@ -253,7 +254,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 - **Constructive existence:** `exists_maximal_infeasible_superset_dec` removes `Classical.choice` (`[propext, Quot.sound]`).
 - **Executable obstruction and CEGAR-HS routines (`F306`):** `execObstructions` (`execObstructions_iff`), `execMinCostHittingSet` (`execMinCostHittingSet_some_optimal`, `execMinCostHittingSet_none_iff`), `execCegarHS` (`execCegarHS_some_optimal`), and `cegar_strict_progress`.
-- **Bipolar and weighted structure (`F367`, `F369`, `F376`):** zero-axiom `orderConvex_iff_bipolar`, `min_weight_upward_iff`, `pos_weight_argmin_iff`, and `zero_weight_argmin_countermodel` showing why strict positivity matters for argmin-to-minimal alignment.
+- **Bipolar and weighted structure (`F367`, `F369`, `F376`):** zero-axiom `orderConvex_iff_bipolar`; `min_weight_upward_iff` and `pos_weight_argmin_iff`, which use standard axioms; and `zero_weight_argmin_countermodel`, showing that at cost zero a cheapest set of the upward closure need not be feasible.
 - **Signed exclusions, coarsest repair, and Helly failure (`F356`, `F362`, `F363`, `D4`):** `signed_obstruction_representation`, `unique_coarsest_repair_iff`, `downward_iff_sub_maximal_satisfiable`, `polarity_covers_maximal_satisfiable`, and `helly3_no_common_answer`.
 
 
@@ -339,7 +340,7 @@ The [coverage ledger](https://github.com/dbccpage/omega_codex/blob/a98186ae39/at
 
 - **GAP-01.** The offline Rust parity crate remains deferred.
 - **GAP-02.** Monotone operators on arbitrary powersets have least and greatest fixed points. The Kleene theorem requires preservation of ascending countable unions. The omega-iteration countermodel exhibits why that term is needed.
-- **GAP-03.** The finite belief-space solver computes sure-winning actions. The rank proof forces a goal within the initial rank on every feasible observation path. Probabilistic winning criteria remain open.
+- **GAP-03.** The finite belief-space solver computes sure-winning actions. The first rank proof needs an observation stream that fits every belief and action, which many games lack ([AUD-008](docs/audit_001.md#aud-008)). `winning_belief_plays_to_goal` replaces it: from a winning belief, following the computed plan reaches the goal within $2^n$ steps, whatever allowed outcomes the environment picks. Probabilistic winning criteria remain open.
 - **GAP-04.** Finite active runs meeting the support bound satisfy the mean FDP bound. Under the unprotected gate and strict support condition, stopped runs admit the stated overshoot allowance. The first-support counterexample rules out the same unconditional guarantee there.
 - **GAP-05.** SymbolGame checks an injective edge encoding and canonical decoder, and classifies supplied pairs with either negative coordinate as unverified. The registered Lean hunter uses the nested-comment scanner.
 - **GAP-06.** The solver builds tables by enumerating the finite domain, prunes them bottom-up, and checks the supplied width bound. Success gives a domain-valued assignment satisfying all constraints under running intersection and edge coverage. The triangle witness has pairwise-consistent local data and no global 2-colouring. Finding the decomposition remains a separate problem.
