@@ -4,8 +4,8 @@
 
 ## 1.9 (2026-12-31)
 
-**Proved.** ANM-126 to ANM-129: the pairs of files that audit 001 matched by reading are now joined by proofs.
-ANM-130: reaching a final word is undecidable for one fixed rule set, on words over a finite set of marks closed under it.
+**Proved.** ANM-154 to ANM-157: the pairs of files that audit 001 matched by reading are now joined by proofs.
+ANM-158: reaching a final word is undecidable for one fixed rule set, on words over a finite set of marks closed under it.
 [LevelClaims.lean](lean4/LevelClaims.lean) and [LevelClaimsMathlib.lean](lean4/LevelClaimsMathlib.lean) prove
 CODA-01 to 11 and the induction under CODA-24, as stated in the [level notes](levels).
 

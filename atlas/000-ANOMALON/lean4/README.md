@@ -7,7 +7,7 @@ All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0.
   with the modules they import. No Mathlib.
 - `lake exe cache get && lake build` in [mathlib](mathlib) builds the files that need Mathlib v4.35.0: 22 developments,
   [LevelClaimsMathlib.lean](LevelClaimsMathlib.lean), the six `Core*Bridge.lean` files below with the core modules they
-  use, and four files of [Aleph](../../../fm/lean/Aleph/SciencesTFQMPaper) that ANM-130 rests on.
+  use, and four files of [Aleph](../../../fm/lean/Aleph/SciencesTFQMPaper) that ANM-158 rests on.
 
 [AuditRepairs.lean](AuditRepairs.lean) holds the statements that replaced weaker, wrong or empty ones
 in the [2026-12-30 audit](../docs/audit_001.md). The two `LevelClaims` files prove CODA-01 to 11 and the

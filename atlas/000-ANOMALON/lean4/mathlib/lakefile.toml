@@ -50,7 +50,7 @@ roots = [
   "WitnessRelativeClosure",
 ]
 
-# Aleph's rewriting files need Mathlib, and fm/lean does not require it. ANM-130 rests on them.
+# Aleph's rewriting files need Mathlib, and fm/lean does not require it. ANM-158 rests on them.
 [[lean_lib]]
 name = "AlephRewriting"
 srcDir = "../../../../fm/lean/Aleph/SciencesTFQMPaper"

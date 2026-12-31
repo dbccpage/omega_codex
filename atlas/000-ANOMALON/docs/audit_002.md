@@ -12,8 +12,8 @@ No tool here compares an English sentence with a theorem.
 
 | Item in audit 001 | Now | Evidence |
 |---|---|---|
-| AUD-026, four pairs matched by reading | Closed for the theorems named in the bridges, with limits below | [ANM-126](../paper_claim_ledger.md#anm-126) to [ANM-129](../paper_claim_ledger.md#anm-129) |
-| AUD-031, start word in Aleph | Closed by another route. The original statement stays open | [ANM-130](../paper_claim_ledger.md#anm-130) |
+| AUD-026, four pairs matched by reading | Closed for the theorems named in the bridges, with limits below | [ANM-154](../paper_claim_ledger.md#anm-154) to [ANM-157](../paper_claim_ledger.md#anm-157) |
+| AUD-031, start word in Aleph | Closed by another route. The original statement stays open | [ANM-158](../paper_claim_ledger.md#anm-158) |
 | AUD-030, Aleph's default target | Closed. It builds | `lake build` in `fm/lean`, 145 jobs |
 | AUD-023, six fragments | Open. Each file now says at its top that it does not compile and proves nothing | [list](../lean4/README.md#not-built) |
 | Level notes, not covered | Audited and corrected | Section below |
@@ -36,7 +36,7 @@ No tool here compares an English sentence with a theorem.
 - **Games.** A list of outcomes has an order and may repeat. A finite set has neither, so only one of the two round trips
   gives back the same arena.
 
-## Limits of ANM-130
+## Limits of ANM-158
 
 - It is about one fixed rule set and a finite set of marks closed under it, under any numbering of those marks.
 - The rules are defined without choice. The finite set of marks and the start state depend on a universal code that
@@ -74,8 +74,10 @@ Each note says near its top what is proved.
 | ANM-017 | More seeds can remove a protected result | An operation can leave a larger set while it stays inside a smaller one |
 | ANM-019 | Every relation contains a largest congruence | Every equivalence relation does |
 | ANM-013 | Zero cost breaks minimality | The budgeted graph need not be the smallest; one example |
-| ANM-018 | An obstruction persists under any lift | When the projection commutes with the maps |
-| ANM-053 | Directed bounds | Bounds on absolute differences |
+| ANM-018 | Every old answer is reproduced; an obstruction persists under any lift | From old states with a lifted state over them; when the projection commutes with the maps |
+| ANM-028 | A forbidden part makes any whole forbidden | When the forbidden operations form a two-sided ideal, which is assumed |
+| ANM-030 | Tests that never err on the same case | That never raise a false alarm on the same case |
+| ANM-053 | Directed bounds | Bounds on absolute differences, predicted from consistent values |
 | ANM-084 | Count and partial match suffice; no border works for run counts | Kept for the left part only; no border for the greedy count of pairs `00` |
 | ANM-087 | Smaller than any partition | Than any partition that respects steps and outputs |
 | ANM-117 | A search in every case | When the cases can be listed |
@@ -94,7 +96,7 @@ Each note says near its top what is proved.
 | ANM-080 | Parity looks random | It is not determined. No probability is proved |
 | ANM-093 | Any local answer; on a tree always | Every answer at a scope, when shared variables stay connected; on a tree, every answer at the root |
 | ANM-105 | Finitely many members | The minimal members, finitely many |
-| ANM-002, 007, 009, 033, 044, 045, 047, 050, 051, 054, 057, 059, 067, 075, 077, 085, 099, 100, 121, 122 | Terms missing, loose or in conflict | Terms stated |
+| ANM-002, 007, 009, 033, 044, 045, 047, 050, 051, 054, 057, 059, 067, 075, 077, 079, 085, 099, 100, 121, 122 | Terms missing, loose or in conflict | Terms stated |
 | ANM-030, 052, 054 | "Is" or "still" from one example, or a missing condition | "Can" or "need not", condition stated |
 | ANM-034, 043, 067, 073, 077 | One part without a cited theorem | Theorem cited |
 | ANM-041 | Three parts, evidence for one | Cites the theorems for the first two |

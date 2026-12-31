@@ -176,7 +176,7 @@ axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/a
 sentence with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more. Six files in
 [lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
 Six files with Mathlib repeat results of core files. For each pair the theorems named in the bridge now follow from the core
-([ANM-125](paper_claim_ledger.md#anm-125) to [ANM-129](paper_claim_ledger.md#anm-129)); three of the pairs only for types in the lowest universe.
+([ANM-125](paper_claim_ledger.md#anm-125) to [ANM-157](paper_claim_ledger.md#anm-157)); three of the pairs only for types in the lowest universe.
 
 ## Open work
 
@@ -212,7 +212,7 @@ The initial formalization performed four operations on the Anomalon Foundations 
 1. **What it supports.** The current package adds arbitrary-carrier fixed points, finite sure-winning belief policies, conditional finite FDP bounds, and a bounded-width solver that builds its own bag tables from a supplied decomposition. It also includes the Fugu 001–006 integration and checks the Semi-Thue simulation used in the CM28 reduction.
 2. **Where the terms matter.** Gluing assumes running intersection and edge coverage. Sure winning requires every feasible observation branch to progress. The FDP mean bounds require the stated support and gate conditions, and the finite e-value bound assumes the stated weighted mean bound.
 3. **Countermodels and source.** The [claim ledger](paper_claim_ledger.md) records the witnesses and exact axiom dependencies. The Fugu receipt (`fugu_integration_001_receipt.md`, not in the repository) records the integrated derivations.
-4. **Open measurements and proofs.** CM28 still needs an effective universal machine construction for an unconditional undecidability result in the core package. With Mathlib, Aleph has an unconditional undecidability result for one fixed rule set ([ANM-130](paper_claim_ledger.md#anm-130)); its universal code is shown to exist and is not constructed. CM27 has hash-verified historical token and lexical records, and semantic acceptance measurements remain open. The companion Rust parity crate remains deferred.
+4. **Open measurements and proofs.** CM28 still needs an effective universal machine construction for an unconditional undecidability result in the core package. With Mathlib, Aleph has an unconditional undecidability result for one fixed rule set ([ANM-158](paper_claim_ledger.md#anm-158)); its universal code is shown to exist and is not constructed. CM27 has hash-verified historical token and lexical records, and semantic acceptance measurements remain open. The companion Rust parity crate remains deferred.
 
 
 ### 2. Independent Audit of Pass-1 and Aleph Deduplication
