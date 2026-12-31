@@ -6,9 +6,11 @@ the level notes and one failing test are repaired. Four other items and the open
 
 Three model subagents (Claude Sonnet 5.6) did the repairs. A separate reviewer (Claude Opus 5.6) then read the new Lean
 files, every ledger row, the level notes and the paper against the Lean types. It worked in rounds, each by a fresh
-reader, until this version. The rounds found 32, 33, 13, 10, 7, 16 and 24 sentences to correct and no wrong proof. Most left out a
-condition that the Lean statement has. The last full round still found some, so more of this kind may remain; the ledger
-now says that the Lean statement decides. The corrections are listed below. Both are the same family of model, so this is not an independent human review.
+reader. The rounds reported 32, 33, 13, 10, 7, 16 and 24 findings, nearly all of them about sentences, and no false theorem.
+One was about a proof: in the games bridge, `rank_eq` used lemmas of the Mathlib file that the bridge is meant to derive from
+the core. It is now proved without them. Most of the others left out a condition that the Lean statement has. A closing check of
+the last changes, of the rows never changed before and of this page found three more, all on this page. More of this kind
+may remain; the ledger now says that the Lean statement decides. The main corrections are listed below. Both are the same family of model, so this is not an independent human review.
 No tool here compares an English sentence with a theorem.
 
 ## Outcome of each open item
@@ -24,7 +26,7 @@ No tool here compares an English sentence with a theorem.
 | `test_cull_candidates.py` | Open. It imports `omega_engine_operating_system`, which is not in the repository | Owner's decision |
 | `capability_catalog_compiler --check` | Open. It needs a file from an old commit that a shallow copy does not have. Not tried in a full copy | |
 | AUD-012, replayed true positives | Open. Dropping repeats is a design choice for the owner of the gate | |
-| AUD-021, two illustrations | Unchanged. They are described as illustrations | |
+| AUD-021, two illustrations | Not strengthened. The ledger now names a third, `cm19_4`, and says that `cm19_5` checks only the costs | [ANM-104](../paper_claim_ledger.md#anm-104) |
 | Targets 029 to 043, ANM-112, 115, 116, GAP-08 | Not part of this work: new mathematics or outside evidence, not repairs. Target 032 was answered separately by [ANM-129](../paper_claim_ledger.md#anm-129) to [ANM-133](../paper_claim_ledger.md#anm-133), and [PR 1932](https://github.com/dbccpage/omega_codex/pull/1932) records answers to more of them | [prompts](https://github.com/dbccpage/omega_codex/blob/a98186ae39/atlas/000-ANOMALON/docs/campaign_029_043.md) |
 
 ## Limits of the bridges
@@ -95,7 +97,8 @@ Each note says near its top what is proved.
 | ANM-002, 043 | The least fixed point is reached | From the empty set; as the union of the stages |
 | ANM-046 | Any constraint problem | Constraints on pairs over one finite domain |
 | ANM-070 | The losing region is the largest obstruction | The safe states outside the winning region are |
-| ANM-072, 073, 082, 083 | Finite states | With natural-number costs, or one next state for each input |
+| ANM-072, 073 | Finite games; finite states | With natural-number costs; for 073 also deterministic partial steps |
+| ANM-082, 083 | Finite nonempty state sets; any number of states | The same, with one next state for each input |
 | ANM-102 | The spent budget bounds false acceptances | The starting budget plus what true acceptances earn does |
 | ANM-104 | Two illustrations | Three, and one that checks only costs |
 | ANM-052 | Pairwise faithful parts | Parts that are each faithful |

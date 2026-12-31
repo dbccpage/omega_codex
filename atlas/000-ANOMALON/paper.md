@@ -63,8 +63,8 @@ shorten generation, and revising a generator can lose coverage ([ANM-039](paper_
 
 ## 5. Sequences, contexts and memory
 
-Agreement now says little about agreement later ([ANM-020](paper_claim_ledger.md#anm-020), [ANM-090](paper_claim_ledger.md#anm-090)). The coarsest
-report that predicts every future is the future equivalence, reached by
+Agreement now says little about agreement later ([ANM-020](paper_claim_ledger.md#anm-020), [ANM-090](paper_claim_ledger.md#anm-090)). When each input leads to one
+next state, the coarsest report that predicts every future is the future equivalence, reached by
 refinement ([ANM-019](paper_claim_ledger.md#anm-019), [ANM-021](paper_claim_ledger.md#anm-021), [ANM-082](paper_claim_ledger.md#anm-082), [ANM-083](paper_claim_ledger.md#anm-083)). The price of an insufficient report is
 the number of extra labels its worst fibre needs ([ANM-085](paper_claim_ledger.md#anm-085), [ANM-087](paper_claim_ledger.md#anm-087), [ANM-088](paper_claim_ledger.md#anm-088)). Joining
 two computations needs a specific interface summary ([ANM-022](paper_claim_ledger.md#anm-022), [ANM-084](paper_claim_ledger.md#anm-084)).
