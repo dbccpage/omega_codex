@@ -1091,6 +1091,7 @@ srcDir = "."
 roots = [
   "AlephIR.DemandCheck",
   "AlephIR.ExportIR",
+  "AlephIR.Sha256",
   "AlephIR.KernelCongruence",
   "AlephIR.ReconstructIR",
   "AlephIR.SubstDemand",

@@ -14,6 +14,10 @@
 //!   never reported `standard-only`; it is `incomplete` unless Lean's
 //!   collected census covers it;
 //! * axioms found are always reported, complete or not (positive evidence);
+//!   the edges a record does list (`deps_direct`, `deps_type`) are followed
+//!   even when its list is incomplete, so a partial record keeps the taint
+//!   it is known to carry and is reported `incomplete`, never clean (review
+//!   1872 F7);
 //! * a collected census that disagrees with the closure is listed in
 //!   `disagreements` and both sets are kept (union).
 
@@ -52,6 +56,9 @@ pub struct CensusInput {
     /// `None` when the record cannot give a complete direct dependency list.
     pub deps: Option<Vec<String>>,
     pub deps_incomplete_reason: Option<String>,
+    /// Edges the record lists even when `deps` is `None` (a lower bound,
+    /// followed for positive evidence only).
+    pub known_deps: Vec<String>,
     /// Lean `collectAxioms` result, only when `transitive_status = collected`.
     pub collected: Option<Vec<String>>,
 }
@@ -68,6 +75,22 @@ fn collected_of(record: &Value) -> Option<Vec<String>> {
         .get("axiom_census")
         .filter(|c| c.get("transitive_status").and_then(Value::as_str) == Some("collected"))
         .and_then(|c| str_list(c.get("transitive_axioms")))
+}
+
+/// Every name a record lists as a dependency, whatever its completeness.
+fn known_of(record: &Value) -> Vec<String> {
+    let mut out: BTreeSet<String> = BTreeSet::new();
+    for k in ["deps_direct", "deps_type", "deps_value", "deps_rules"] {
+        if let Some(a) = record.get(k).and_then(Value::as_array) {
+            out.extend(a.iter().filter_map(Value::as_str).filter(|s| !s.is_empty()).map(str::to_owned));
+        }
+    }
+    if record.get("kind").and_then(Value::as_str) == Some("inductive") {
+        if let Some(a) = record.get("extra").and_then(|e| e.get("ctors")).and_then(Value::as_array) {
+            out.extend(a.iter().filter_map(Value::as_str).map(str::to_owned));
+        }
+    }
+    out.into_iter().collect()
 }
 
 impl CensusInput {
@@ -114,6 +137,7 @@ impl CensusInput {
                                     deps_incomplete_reason: Some(
                                         "inductive-without-extra.ctors".to_owned(),
                                     ),
+                                    known_deps: known_of(record),
                                     collected: collected_of(record),
                                 })
                             }
@@ -136,6 +160,7 @@ impl CensusInput {
             safety,
             deps,
             deps_incomplete_reason: reason,
+            known_deps: known_of(record),
             collected,
         })
     }
@@ -298,7 +323,15 @@ pub fn run_census(inputs: &[CensusInput], opts: &CensusOptions) -> CensusReport 
         if d.is_axiom.is_none() && node.reason.is_none() {
             node.reason = Some("public-stub-unresolved".to_owned());
         }
-        for dep in d.deps.iter().flatten() {
+        let listed: &[String] = d.deps.as_deref().unwrap_or(&d.known_deps);
+        for dep in listed {
+            if d.deps.is_none() {
+                // lower bound only: follow known edges, completeness already false
+                if let Some(ix) = by_name.get(dep.as_str()).filter(|ix| ix.len() == 1) {
+                    node.deps.push(ix[0]);
+                }
+                continue;
+            }
             match by_name.get(dep.as_str()) {
                 Some(ix) if ix.len() == 1 => node.deps.push(ix[0]),
                 Some(_) => {
@@ -461,13 +494,15 @@ pub fn run_census(inputs: &[CensusInput], opts: &CensusOptions) -> CensusReport 
     }
 }
 
+/// `incomplete` whenever the axiom set is not known to be complete, even
+/// when non-standard axioms were found (they are listed as a lower bound).
 fn axiom_status(nonstd: &[&String], complete: bool) -> &'static str {
-    if !nonstd.is_empty() {
-        "nonstandard"
-    } else if complete {
-        "standard-only"
-    } else {
+    if !complete {
         "incomplete"
+    } else if !nonstd.is_empty() {
+        "nonstandard"
+    } else {
+        "standard-only"
     }
 }
 

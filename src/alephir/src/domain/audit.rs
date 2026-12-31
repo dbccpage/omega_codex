@@ -1,6 +1,6 @@
 //! `aleph-ir audit` domain logic (TARGET 008): duplicate clusters, replay
 //! candidate selection, replay verdict acceptance, dependency hubs and the
-//! IR4-style trim certificate.
+//! IR4-style trim candidates.
 //!
 //! AuthorityEffect: None. Pure: no file system, process or clock. The
 //! application layer reads the corpus, runs Lean and writes the dossier.
@@ -23,6 +23,14 @@
 //! Because a candidate has no reverse dependent, removing any set of
 //! candidates leaves every remaining declaration's dependency list inside the
 //! remaining corpus (checked again by [`trim_closure_check`]).
+//!
+//! These facts give *scoped candidates*, not a certificate (review 1872 F5):
+//! an elaborator, a macro or a downstream client can look a name up without
+//! a recorded dependency. A removal set is offered only after a clean
+//! rebuild of the project with the candidates' source ranges removed
+//! succeeded ([`apply_rebuild`]); the status is then
+//! `rebuild-verified-scoped`, and the removal is a breaking change to the
+//! project's public interface (clients outside the project are not checked).
 
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -109,6 +117,9 @@ pub struct AuditDecl {
     /// Complete direct dependency list, or `None` (incomplete or absent).
     pub deps: Option<Vec<String>>,
     pub attrs: AttrFacts,
+    /// Build identity of the record ([`decl_identity`]); `None` when the
+    /// record lacks a part it needs.
+    pub identity: Option<String>,
 }
 
 impl AuditDecl {
@@ -141,6 +152,7 @@ impl AuditDecl {
             type_key,
             deps,
             attrs: AttrFacts::from_record(record),
+            identity: decl_identity(record),
         }
     }
 }
@@ -273,6 +285,34 @@ pub struct ReplayCandidate {
     pub right: String,
     pub left_universe_count: u64,
     pub right_universe_count: u64,
+    /// Digest of the request this pair is sent under ([`request_id`]); empty
+    /// until the pair is sent. A row is judged only against its own request.
+    #[serde(default)]
+    pub request_id: String,
+}
+
+/// What one audit run asks the verifier, apart from the pair itself.
+#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct RequestContext {
+    /// 128 random bits, hex: a row of an earlier run never fits this one.
+    pub nonce: String,
+    pub binding_manifest_sha256: String,
+    pub input_sha256: Vec<String>,
+    pub imports: Vec<String>,
+    pub axiom_policy: Vec<String>,
+    /// SHA-256 of `verify_replay.py`, or `absent`.
+    pub verifier_sha256: String,
+}
+
+/// SHA-256 over the context and the pair (review 1872 F10). The verifier
+/// copies it into the row; [`judge_rows`] refuses a row that carries another
+/// one. It binds a row to its request; it does not authenticate the verifier.
+pub fn request_id(ctx: &RequestContext, c: &ReplayCandidate) -> String {
+    let v = serde_json::json!([
+        "replay-request/v1", ctx.nonce, ctx.binding_manifest_sha256, ctx.input_sha256, ctx.imports,
+        ctx.axiom_policy, ctx.verifier_sha256, c.left, c.right, c.left_universe_count, c.right_universe_count
+    ]);
+    crate::domain::accounting::sha256_hex(v.to_string().as_bytes())
 }
 
 /// Pairs for the top `top` clusters, at most `max_members` members each
@@ -298,6 +338,7 @@ pub fn replay_candidates(
                 right: d.name.clone(),
                 left_universe_count: rep.universe_count,
                 right_universe_count: d.universe_count,
+                request_id: String::new(),
             });
         }
     }
@@ -317,7 +358,8 @@ pub struct ReplayVerdict {
     pub row_index: Option<usize>,
 }
 
-/// Accept a verifier row only if it is for exactly this candidate, the
+/// Accept a verifier row only if it carries this candidate's request id and
+/// names, the
 /// verifier promoted it, the class is declaration-wide definitional, the
 /// universe counts are the requested ones and every axiom is standard.
 pub fn judge_rows(cands: &[ReplayCandidate], rows: Option<&[Value]>) -> Vec<ReplayVerdict> {
@@ -356,6 +398,10 @@ pub fn judge_rows(cands: &[ReplayCandidate], rows: Option<&[Value]>) -> Vec<Repl
             }
             let r = &rows[ix[0]];
             v.row_index = Some(ix[0]);
+            if c.request_id.is_empty() || r.get("request_id").and_then(Value::as_str) != Some(c.request_id.as_str()) {
+                v.reason = "row not bound to this request".into();
+                return v;
+            }
             v.class = r.get("class").and_then(Value::as_str).unwrap_or("absent").to_owned();
             let axioms: Option<Vec<String>> = r.get("axioms").and_then(Value::as_array).and_then(|a| {
                 a.iter().map(|x| x.as_str().map(str::to_owned)).collect()
@@ -410,7 +456,9 @@ pub struct TrimRefusal {
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct TrimReport {
-    /// `certified`, or `refused:<code>` for the whole corpus.
+    /// `scoped-candidates` (dependency facts only, no rebuild yet),
+    /// `rebuild-verified-scoped` (a clean rebuild without the removals
+    /// succeeded), or `refused:<code>` for the whole corpus.
     pub status: String,
     pub status_detail: String,
     pub removable_duplicates: Vec<TrimCertificate>,
@@ -422,6 +470,118 @@ pub struct TrimReport {
     /// After removing every candidate, remaining declarations that depend
     /// on a removed one (must be empty).
     pub closure_violations: Vec<String>,
+    /// The clean rebuild without the removals (`null` until checked).
+    #[serde(default)]
+    pub rebuild: Value,
+    /// What the removal does to the project's public interface.
+    #[serde(default)]
+    pub public_interface: Value,
+}
+
+/// Status before any rebuild: the dependency facts alone.
+pub const TRIM_SCOPED: &str = "scoped-candidates";
+pub const TRIM_REBUILT: &str = "rebuild-verified-scoped";
+
+/// Outcome of a clean rebuild of the project with the candidates removed.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RebuildOutcome {
+    /// `ran`, or why it could not run (`unavailable:<detail>`).
+    pub status: String,
+    pub exit: Option<i32>,
+    pub detail: String,
+    pub record: Value,
+}
+
+/// Fold a rebuild outcome into a scoped trim report: only a successful clean
+/// rebuild keeps the removals; anything else moves them to the refusals.
+pub fn apply_rebuild(report: &mut TrimReport, outcome: &RebuildOutcome) {
+    report.rebuild = outcome.record.clone();
+    if report.status != TRIM_SCOPED {
+        return;
+    }
+    let ok = outcome.status == "ran" && outcome.exit == Some(0);
+    let removed: Vec<String> = report.removable_duplicates.iter().map(|c| c.name.clone()).collect();
+    if ok {
+        report.status = TRIM_REBUILT.into();
+        report.status_detail = format!(
+            "a clean rebuild of the project without these {} declarations succeeded; clients outside the project were not checked",
+            removed.len()
+        );
+        report.public_interface = serde_json::json!({
+            "status": "breaking",
+            "removed_names": removed,
+            "detail": "every removed name leaves the project's public interface; downstream clients may break",
+        });
+        return;
+    }
+    let code = if outcome.status == "ran" { "rebuild-failed" } else { "rebuild-unavailable" };
+    report.status = format!("refused:{code}");
+    report.status_detail = outcome.detail.clone();
+    let why = format!("clean rebuild without the removals: {code}");
+    report.refused_duplicates.extend(
+        report.removable_duplicates.drain(..).map(|c| TrimRefusal { name: c.name, reasons: vec![why.clone()] }),
+    );
+    report.public_interface = serde_json::json!({"status": "unchanged", "removed_names": []});
+}
+
+/// A declaration's source range: lines 1-based, columns in codepoints.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct SourceRange {
+    pub start_line: usize,
+    pub start_col: usize,
+    pub end_line: usize,
+    pub end_col: usize,
+}
+
+impl SourceRange {
+    pub fn from_json(v: &Value) -> Option<Self> {
+        let g = |k: &str| v.get(k).and_then(Value::as_u64).map(|x| x as usize);
+        let r = Self { start_line: g("start_line")?, start_col: g("start_col")?, end_line: g("end_line")?, end_col: g("end_col")? };
+        (r.start_line >= 1 && (r.start_line, r.start_col) < (r.end_line, r.end_col)).then_some(r)
+    }
+}
+
+fn char_offset(text: &str, line: usize, col: usize) -> Option<usize> {
+    let mut l = 1usize;
+    let mut c = 0usize;
+    for (i, ch) in text.char_indices() {
+        if l == line && c == col {
+            return Some(i);
+        }
+        if ch == '\n' {
+            if l == line {
+                return None;
+            }
+            l += 1;
+            c = 0;
+        } else {
+            c += 1;
+        }
+    }
+    (l == line && c == col).then_some(text.len())
+}
+
+/// Remove the given ranges from a source text. Overlapping or out-of-text
+/// ranges are an error (nothing is removed silently in part).
+pub fn strip_ranges(text: &str, ranges: &[SourceRange]) -> Result<String, String> {
+    let mut spans: Vec<(usize, usize)> = Vec::new();
+    for r in ranges {
+        let a = char_offset(text, r.start_line, r.start_col).ok_or_else(|| format!("range start {r:?} outside the text"))?;
+        let b = char_offset(text, r.end_line, r.end_col).ok_or_else(|| format!("range end {r:?} outside the text"))?;
+        spans.push((a, b));
+    }
+    spans.sort();
+    if spans.windows(2).any(|w| w[0].1 > w[1].0) {
+        return Err("overlapping ranges".into());
+    }
+    let mut out = String::with_capacity(text.len());
+    let mut at = 0;
+    for (a, b) in spans {
+        out.push_str(&text[at..a]);
+        at = b;
+    }
+    out.push_str(&text[at..]);
+    Ok(out)
 }
 
 pub struct TrimInputs<'a> {
@@ -484,13 +644,15 @@ pub fn trim_report(inp: &TrimInputs<'_>) -> TrimReport {
     let by_name: BTreeMap<&str, &AuditDecl> =
         inp.decls.iter().map(|d| (d.name.as_str(), d)).collect();
     let mut report = TrimReport {
-        status: "certified".into(),
-        status_detail: String::new(),
+        status: TRIM_SCOPED.into(),
+        status_detail: "dependency facts only; no rebuild checked yet".into(),
         removable_duplicates: Vec::new(),
         refused_duplicates: Vec::new(),
         unreferenced_theorems: Vec::new(),
         unreferenced_theorems_total: 0,
         closure_violations: Vec::new(),
+        rebuild: Value::Null,
+        public_interface: Value::Null,
     };
     if !inp.corpus_whole {
         report.status = "refused:corpus-coverage".into();
@@ -508,7 +670,7 @@ pub fn trim_report(inp: &TrimInputs<'_>) -> TrimReport {
             inp.rev.incomplete_names.len()
         );
     }
-    let certified = report.status == "certified";
+    let certified = report.status == TRIM_SCOPED;
     let mut in_dup: BTreeSet<&str> = BTreeSet::new();
     for c in inp.clusters {
         in_dup.extend(c.members.iter().map(String::as_str));
@@ -609,11 +771,12 @@ mod tests {
                 elaboration: attrs.iter().map(|s| (*s).to_owned()).collect(),
                 not_queried: vec!["user attributes".into()],
             },
+            identity: Some(format!("id-{name}")),
         }
     }
 
     fn row(l: &str, r: &str, promoted: bool, class: &str, axioms: &[&str]) -> Value {
-        json!({"left": l, "right": r, "edge_promoted": promoted, "class": class, "axioms": axioms,
+        json!({"request_id": "rq", "left": l, "right": r, "edge_promoted": promoted, "class": class, "axioms": axioms,
                "left_universes": [], "right_universes": []})
     }
 
@@ -644,7 +807,8 @@ mod tests {
         let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
         assert_eq!(clusters[0].representative, "t");
         let by: BTreeMap<&str, &AuditDecl> = decls.iter().map(|d| (d.name.as_str(), d)).collect();
-        let cands = replay_candidates(&clusters, &by, 10, 10);
+        let mut cands = replay_candidates(&clusters, &by, 10, 10);
+        cands.iter_mut().for_each(|c| c.request_id = "rq".into());
         assert_eq!(cands.len(), 1);
         let rows = vec![row("t", "t'", true, "kernel-definitional", &["propext"])];
         let verdicts = judge_rows(&cands, Some(&rows));
@@ -660,7 +824,16 @@ mod tests {
             attributes_detail: String::new(),
             unreferenced_limit: 10,
         });
-        assert_eq!(rep.status, "certified");
+        assert_eq!(rep.status, TRIM_SCOPED);
+        let mut ok = rep.clone();
+        let n = ok.removable_duplicates.len();
+        apply_rebuild(&mut ok, &RebuildOutcome { status: "ran".into(), exit: Some(0), detail: String::new(), record: json!({"exit": 0}) });
+        assert_eq!(ok.status, TRIM_REBUILT);
+        assert_eq!(ok.public_interface["removed_names"].as_array().map(Vec::len), Some(n));
+        let mut bad = rep.clone();
+        apply_rebuild(&mut bad, &RebuildOutcome { status: "ran".into(), exit: Some(1), detail: "x".into(), record: json!({"exit": 1}) });
+        assert_eq!(bad.status, "refused:rebuild-failed");
+        assert!(bad.removable_duplicates.is_empty());
         assert_eq!(rep.removable_duplicates.len(), 1);
         assert_eq!(rep.removable_duplicates[0].name, "t'");
         assert_eq!(rep.removable_duplicates[0].kept_duplicate.as_deref(), Some("t"));
@@ -681,7 +854,8 @@ mod tests {
         let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
         assert_eq!(clusters[0].representative, "a");
         let by: BTreeMap<&str, &AuditDecl> = decls.iter().map(|d| (d.name.as_str(), d)).collect();
-        let cands = replay_candidates(&clusters, &by, 10, 10);
+        let mut cands = replay_candidates(&clusters, &by, 10, 10);
+        cands.iter_mut().for_each(|c| c.request_id = "rq".into());
         let rows = vec![row("a", "b", true, "kernel-definitional", &[])];
         let verdicts = judge_rows(&cands, Some(&rows));
         let rep = trim_report(&TrimInputs {
@@ -696,7 +870,7 @@ mod tests {
     #[test]
     fn rows_are_judged_fail_closed() {
         let c = vec![ReplayCandidate { cluster_key: "K".into(), left: "a".into(), right: "b".into(),
-            left_universe_count: 0, right_universe_count: 0 }];
+            left_universe_count: 0, right_universe_count: 0, request_id: "rq".into() }];
         assert!(!judge_rows(&c, None)[0].promoted);
         assert!(!judge_rows(&c, Some(&[]))[0].promoted);
         let bad_ax = [row("a", "b", true, "kernel-definitional", &["sorryAx"])];
@@ -717,6 +891,47 @@ mod tests {
         assert!(!judge_rows(&c, Some(&[univ]))[0].promoted);
         let ok = [row("a", "b", true, "exact-structural", &["Classical.choice", "Quot.sound", "propext"])];
         assert!(judge_rows(&c, Some(&ok))[0].promoted);
+        // Review 1872 F10: the same row under another request, or none.
+        for id in [json!("other"), json!(""), json!(7), Value::Null] {
+            let mut foreign = ok.clone();
+            foreign[0]["request_id"] = id;
+            let v = judge_rows(&c, Some(&foreign));
+            assert!(!v[0].promoted);
+            assert_eq!(v[0].reason, "row not bound to this request");
+        }
+        let mut unsent = c.clone();
+        unsent[0].request_id.clear();
+        let mut blank = ok.clone();
+        blank[0]["request_id"] = json!("");
+        assert!(!judge_rows(&unsent, Some(&blank))[0].promoted);
+    }
+
+    #[test]
+    fn request_id_changes_with_every_part() {
+        let c = ReplayCandidate { cluster_key: "K".into(), left: "a".into(), right: "b".into(),
+            left_universe_count: 0, right_universe_count: 0, request_id: String::new() };
+        let ctx = RequestContext { nonce: "n".into(), binding_manifest_sha256: "m".into(), input_sha256: vec!["i".into()],
+            imports: vec!["M".into()], axiom_policy: vec!["propext".into()], verifier_sha256: "v".into() };
+        let base = request_id(&ctx, &c);
+        assert_eq!(base, request_id(&ctx.clone(), &c.clone()));
+        let mut ids = BTreeSet::from([base]);
+        let edits: [fn(&mut RequestContext); 6] = [
+            |x| x.nonce.push('x'), |x| x.binding_manifest_sha256.push('x'), |x| x.input_sha256.push("x".into()),
+            |x| x.imports.push("x".into()), |x| x.axiom_policy.push("x".into()), |x| x.verifier_sha256.push('x'),
+        ];
+        for e in edits {
+            let mut x = ctx.clone();
+            e(&mut x);
+            assert!(ids.insert(request_id(&x, &c)));
+        }
+        let edits: [fn(&mut ReplayCandidate); 4] = [
+            |x| x.left.push('x'), |x| x.right.push('x'), |x| x.left_universe_count += 1, |x| x.right_universe_count += 1,
+        ];
+        for e in edits {
+            let mut x = c.clone();
+            e(&mut x);
+            assert!(ids.insert(request_id(&ctx, &x)));
+        }
     }
 
     #[test]
@@ -764,5 +979,161 @@ mod tests {
         assert_eq!(trim_closure_check(&decls, &removed), vec!["b -> a"]);
         let removed: BTreeSet<&str> = ["b"].into();
         assert!(trim_closure_check(&decls, &removed).is_empty());
+    }
+}
+
+// ------------------------------------------------------------ replay binding
+
+/// Build identity of one exported declaration (review 1872 F1): what the
+/// replay `@a = @b := rfl` depends on. Kind, universe count, safety, type
+/// tree, and for every kind but `theorem` the value tree and the `extra`
+/// block (constructors, recursor rules). A theorem's proof is irrelevant to
+/// definitional equality and is left out. `None` when the record lacks a
+/// part the identity needs (a definition without an extracted value).
+pub fn decl_identity(record: &Value) -> Option<String> {
+    let kind = record.get("kind").and_then(Value::as_str)?;
+    let levels = record.get("level_params").and_then(Value::as_array).map(Vec::len)?;
+    let ty = record.get("type_tree")?;
+    let mut parts = vec![
+        Value::from("decl-identity/v1"),
+        Value::from(kind),
+        Value::from(levels as u64),
+        record.get("safety").cloned().unwrap_or(Value::Null),
+        ty.clone(),
+    ];
+    if kind != "theorem" {
+        let has_value = matches!(kind, "def" | "opaque");
+        if has_value {
+            if record.get("body_status").and_then(Value::as_str) != Some("extracted") {
+                return None;
+            }
+            parts.push(record.get("body_tree")?.clone());
+        }
+        parts.push(record.get("extra").cloned().unwrap_or(Value::Null));
+    }
+    let text = serde_json::to_string(&Value::Array(parts)).ok()?;
+    Some(crate::domain::accounting::sha256_hex(text.as_bytes()))
+}
+
+/// Outcome of binding one replay candidate's dependency closure.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ClosureBinding {
+    pub name: String,
+    /// Declarations compared (in the corpus and in the replay environment).
+    pub compared: usize,
+    /// Constants reached outside every non-toolchain loaded module.
+    pub toolchain_constants: usize,
+    pub mismatches: Vec<String>,
+}
+
+/// Walk `root`'s dependency closure in the replay environment's export
+/// (`fresh`, every non-toolchain loaded module, internal names included)
+/// and compare each reached declaration with the corpus record of the same
+/// name. A name absent from `fresh` belongs to a toolchain module (the
+/// caller checked every non-toolchain loaded module was exported). Theorems
+/// contribute their type dependencies only (proof irrelevance).
+pub fn bind_closure(
+    root: &str,
+    corpus: &BTreeMap<&str, Option<String>>,
+    fresh: &BTreeMap<String, Value>,
+) -> ClosureBinding {
+    let mut out = ClosureBinding { name: root.to_owned(), compared: 0, toolchain_constants: 0, mismatches: Vec::new() };
+    let mut seen: BTreeSet<String> = BTreeSet::new();
+    let mut stack = vec![root.to_owned()];
+    while let Some(n) = stack.pop() {
+        if !seen.insert(n.clone()) {
+            continue;
+        }
+        let Some(rec) = fresh.get(&n) else {
+            if n == root {
+                out.mismatches.push(format!("{n}: not in the replay environment's export"));
+            } else {
+                out.toolchain_constants += 1;
+            }
+            continue;
+        };
+        let here = decl_identity(rec);
+        match corpus.get(n.as_str()) {
+            None => out.mismatches.push(format!("{n}: reached in the replay environment but has no corpus record")),
+            Some(None) => out.mismatches.push(format!("{n}: corpus record lacks the parts its identity needs")),
+            Some(Some(id)) if here.as_deref() != Some(id.as_str()) => {
+                out.mismatches.push(format!("{n}: replay environment differs from the exported record"));
+            }
+            Some(Some(_)) => out.compared += 1,
+        }
+        let theorem = rec.get("kind").and_then(Value::as_str) == Some("theorem");
+        let field = if theorem { "deps_type" } else { "deps_direct" };
+        let complete = theorem
+            || matches!(rec.get("deps_value_status").and_then(Value::as_str), Some("complete" | "not-applicable"));
+        if !complete {
+            out.mismatches.push(format!("{n}: replay environment's dependency list incomplete"));
+            continue;
+        }
+        match rec.get(field).and_then(Value::as_array) {
+            Some(deps) => {
+                for d in deps {
+                    match d.as_str() {
+                        Some(s) => stack.push(s.to_owned()),
+                        None => out.mismatches.push(format!("{n}: malformed dependency")),
+                    }
+                }
+            }
+            None => out.mismatches.push(format!("{n}: no {field} in the replay environment's export")),
+        }
+    }
+    out
+}
+
+#[cfg(test)]
+mod binding_tests {
+    use super::*;
+    use serde_json::json;
+
+    fn rec(name: &str, kind: &str, body: Value, deps: &[&str]) -> Value {
+        json!({"name": name, "kind": kind, "level_params": [], "safety": "safe",
+               "type_tree": ["c", [null, "Nat"], []], "body_status": "extracted", "body_tree": body,
+               "deps_direct": deps, "deps_type": ["Nat"], "deps_value_status": "complete"})
+    }
+
+    #[test]
+    fn changed_upstream_value_is_a_mismatch() {
+        let exported = rec("up", "def", json!(["lit", 1]), &[]);
+        let replayed = rec("up", "def", json!(["lit", 0]), &[]);
+        let left = rec("left", "def", json!(["c", [null, "up"], []]), &["up", "Nat"]);
+        let ids: Vec<(String, Option<String>)> =
+            vec![("left".into(), decl_identity(&left)), ("up".into(), decl_identity(&exported))];
+        let corpus: BTreeMap<&str, Option<String>> = ids.iter().map(|(n, i)| (n.as_str(), i.clone())).collect();
+        let fresh: BTreeMap<String, Value> =
+            [("left".to_owned(), left.clone()), ("up".to_owned(), replayed)].into_iter().collect();
+        let b = bind_closure("left", &corpus, &fresh);
+        assert_eq!(b.mismatches.len(), 1, "{:?}", b.mismatches);
+        assert!(b.mismatches[0].starts_with("up:"));
+        let fresh_ok: BTreeMap<String, Value> =
+            [("left".to_owned(), left), ("up".to_owned(), exported)].into_iter().collect();
+        let ok = bind_closure("left", &corpus, &fresh_ok);
+        assert!(ok.mismatches.is_empty());
+        assert_eq!((ok.compared, ok.toolchain_constants), (2, 1));
+    }
+
+    #[test]
+    fn theorem_proofs_are_not_compared_but_defs_without_value_are_refused() {
+        let a = rec("t", "theorem", json!(["lit", 1]), &["x"]);
+        let b = rec("t", "theorem", json!(["lit", 2]), &["y"]);
+        assert_eq!(decl_identity(&a), decl_identity(&b));
+        let mut d = rec("d", "def", json!(["lit", 1]), &[]);
+        d["body_status"] = json!("omitted");
+        assert_eq!(decl_identity(&d), None);
+    }
+
+    #[test]
+    fn strip_ranges_removes_exact_spans() {
+        let text = "a\ntheorem x : True := trivial\nb é\nc\n";
+        let r = SourceRange { start_line: 2, start_col: 0, end_line: 2, end_col: 27 };
+        assert_eq!(strip_ranges(text, &[r]).unwrap(), "a\n\nb é\nc\n");
+        let r2 = SourceRange { start_line: 3, start_col: 2, end_line: 4, end_col: 1 };
+        assert_eq!(strip_ranges(text, &[r2]).unwrap(), "a\ntheorem x : True := trivial\nb \n");
+        let off = SourceRange { start_line: 9, start_col: 0, end_line: 9, end_col: 1 };
+        assert!(strip_ranges(text, &[off]).is_err());
+        assert!(strip_ranges(text, &[r, SourceRange { start_line: 2, start_col: 5, end_line: 3, end_col: 0 }]).is_err());
     }
 }

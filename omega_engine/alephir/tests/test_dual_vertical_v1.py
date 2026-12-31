@@ -8,7 +8,7 @@ Covers:
 2. Rust `decl_dep` + `decl_structural_sig` (`conclusion_head`, `coercion_depth >= 5` on
    Mathlib `mul_inv_cancel_right`, `coercion_stripped_key` clustering `Group`/`AddGroup` leads).
 3. Cross-language Python `index.py` <-> Rust `store.rs` compatibility with the additive
-   `decl_dep` / `decl_structural_sig` tables (`PRAGMA user_version = 4` preserved) plus
+   `decl_dep` / `decl_structural_sig` tables (`PRAGMA user_version = 5` since review 1872 F3) plus
    real `proc.kill()` mid-stream crash recovery.
 4. `analyze_families` and `query_deps` CLI/client envelope contracts.
 """
@@ -221,7 +221,7 @@ class TestDualVerticalV1(unittest.TestCase):
             db = Path(td) / "dual.sqlite"
             ing = engine_client.ingest(db, jsonl_bytes=jsonl_bytes, compiler="4.36.0", package="test")
             self.assertEqual(ing.outcome, "accepted")
-            self.assertEqual(ing.payload["schema_version"], 4)
+            self.assertEqual(ing.payload["schema_version"], 5)
             self.assertEqual(ing.payload["sigs_inserted"], 3)
             self.assertEqual(ing.payload["deps_inserted"], 8)
 
@@ -324,7 +324,7 @@ class TestDualVerticalV1(unittest.TestCase):
 
             conn = sqlite3.connect(str(db))
             try:
-                self.assertEqual(conn.execute("PRAGMA user_version").fetchone()[0], 4)
+                self.assertEqual(conn.execute("PRAGMA user_version").fetchone()[0], 5)
                 self.assertEqual(conn.execute("PRAGMA quick_check").fetchone()[0], "ok")
                 self.assertEqual(conn.execute("PRAGMA foreign_key_check").fetchall(), [])
                 total_decls = conn.execute("SELECT COUNT(*) FROM declaration").fetchone()[0]

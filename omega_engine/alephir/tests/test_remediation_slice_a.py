@@ -134,9 +134,9 @@ class TestP0DagIdentity(SliceACase):
 
 class TestP1IndexIdentity(SliceACase):
     def test_schema_version_bumped_and_v1_refused(self):
-        self.assertEqual(_ixs.SCHEMA_VERSION, 4)  # Audit-qualified evidence identity
+        self.assertEqual(_ixs.SCHEMA_VERSION, 5)  # Audit-qualified evidence identity
         self.assertEqual(
-            self.conn.execute("PRAGMA user_version").fetchone()[0], 4)
+            self.conn.execute("PRAGMA user_version").fetchone()[0], 5)
         old = sqlite3.connect(os.path.join(self.tmp, "old.db"))
         old.execute("CREATE TABLE expr_node(id INTEGER PRIMARY KEY,"
                     " node_key TEXT UNIQUE, tag TEXT, scalars_json TEXT,"

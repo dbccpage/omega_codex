@@ -71,6 +71,27 @@ fn nest_pi(depth: usize, leaf: Value) -> Value {
     t
 }
 
+/// Declaration rows durably written but held in an open (unpublished)
+/// ingest generation (review 1872 F3).
+fn pending_count(db: &Path) -> usize {
+    use libsqlite3_sys as ffi;
+    let path = std::ffi::CString::new(db.to_str().unwrap()).unwrap();
+    let sql = std::ffi::CString::new("SELECT COUNT(*) FROM declaration WHERE pending_generation IS NOT NULL").unwrap();
+    // SAFETY: a read-only connection and one prepared statement, both
+    // finalized/closed before return; pointers come from SQLite itself.
+    unsafe {
+        let mut h: *mut ffi::sqlite3 = std::ptr::null_mut();
+        assert_eq!(ffi::sqlite3_open_v2(path.as_ptr(), &mut h, ffi::SQLITE_OPEN_READONLY, std::ptr::null()), ffi::SQLITE_OK);
+        let mut st: *mut ffi::sqlite3_stmt = std::ptr::null_mut();
+        assert_eq!(ffi::sqlite3_prepare_v2(h, sql.as_ptr(), -1, &mut st, std::ptr::null_mut()), ffi::SQLITE_OK);
+        assert_eq!(ffi::sqlite3_step(st), ffi::SQLITE_ROW);
+        let n = ffi::sqlite3_column_int64(st, 0);
+        ffi::sqlite3_finalize(st);
+        ffi::sqlite3_close(h);
+        n as usize
+    }
+}
+
 fn row_count(db: &Path) -> usize {
     match query_declarations(
         db,
@@ -199,6 +220,8 @@ impl BufRead for StallingReader {
 
 /// (c) A time budget hit mid-batch dropped the open transaction (rollback)
 /// while the receipt said `counted_as: completed` for every row seen.
+/// Since review 1872 F3 the committed rows stay unpublished until a run
+/// completes.
 /// Obligation: zero rolled-back rows counted as completed.
 #[test]
 fn c_ingest_time_budget_mid_batch_counts_only_durable_rows() {
@@ -236,12 +259,15 @@ fn c_ingest_time_budget_mid_batch_counts_only_durable_rows() {
         other => panic!("expected budget exhaustion, got {other:?}"),
     };
     assert_eq!(receipt.budget_kind, "max_time_ms");
+    assert_eq!(receipt.counted_as, "committed-unpublished");
     assert!(receipt.declarations_processed > 0, "{receipt:?}");
     assert_eq!(
-        row_count(&db),
+        pending_count(&db),
         receipt.declarations_processed,
         "rows durably committed must equal declarations_processed ({receipt:?})"
     );
+    // review 1872 F3: an interrupted ingest is not published to readers
+    assert_eq!(row_count(&db), 0);
     let _ = std::fs::remove_dir_all(&dir);
 }
 
@@ -295,7 +321,8 @@ fn c_max_nodes_is_run_wide() {
         MathematicalOutcome::BudgetExhausted(r) => {
             assert_eq!(r.budget_kind, "max_nodes");
             assert!(r.unique_dag_nodes <= 4, "{r:?}");
-            assert_eq!(row_count(&db), r.declarations_processed);
+            assert_eq!(pending_count(&db), r.declarations_processed);
+            assert_eq!(row_count(&db), 0);
         }
         other => panic!("6 new nodes must exhaust a run-wide limit of 4, got {other:?}"),
     }

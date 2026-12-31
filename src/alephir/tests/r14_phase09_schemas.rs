@@ -94,8 +94,16 @@ fn frozen_phase08_export_reconstructs_exactly_and_archives_decode() {
         .map(|l| serde_json::from_str(l).unwrap())
         .collect();
     let a = decode(&std::fs::read(out.join("heldout.schemas.asd")).unwrap()).unwrap();
-    assert_eq!(a.entries.len(), recs.len());
-    for (e, r) in a.entries.iter().zip(&recs) {
+    // Review 1872 F8: held-out twins of training statements and ill-scoped
+    // statements are counted, never archived.
+    let h = &p["heldout"];
+    let skipped = h["cross_split_twins"].as_u64().unwrap() + h["invalid_statements"].as_u64().unwrap();
+    assert_eq!(a.entries.len() as u64, h["statements"].as_u64().unwrap());
+    assert_eq!(a.entries.len() as u64 + skipped, recs.len() as u64);
+    let by_name: std::collections::BTreeMap<&str, &Value> =
+        recs.iter().map(|r| (r["name"].as_str().unwrap(), r)).collect();
+    for e in &a.entries {
+        let r = by_name[e.name.as_str().unwrap()];
         let t = match &e.body {
             EntryBody::Literal(t) => t.clone(),
             EntryBody::Instance { schema, subst } => instantiate(&a.schemas[*schema], subst, e.level_count).unwrap(),
@@ -125,7 +133,7 @@ fn held_out_family_matches_mined_schema() {
 }
 
 #[test]
-fn reserved_tags_and_open_terms_are_kept_literally_and_exactly() {
+fn reserved_tags_and_open_terms_are_counted_not_archived() {
     let d = tmp("bad");
     let rows = vec![
         rec("ok1", 0, family(1)),
@@ -138,7 +146,10 @@ fn reserved_tags_and_open_terms_are_kept_literally_and_exactly() {
     let h = write_jsonl(&d, "h.jsonl", &[rec("h", 0, family(5))]);
     let p = run(&["mine-schemas", "--train", &t, "--heldout", &h, "--min-weight", "2"]);
     assert_eq!(p["train"]["invalid_statements"], 3);
-    assert_eq!(p["train"]["reconstructed_exactly"], 5);
+    // Review 1872 F8: ill-scoped statements are not archived, so not counted
+    // as reconstructed.
+    assert_eq!(p["train"]["statements"], 2);
+    assert_eq!(p["train"]["reconstructed_exactly"], 2);
 }
 
 #[test]

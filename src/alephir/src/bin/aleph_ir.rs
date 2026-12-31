@@ -1832,7 +1832,7 @@ fn run_axiom_census(args: &[String]) -> ExitCode {
 fn run_audit_cmd(args: &[String]) -> ExitCode {
     use aleph_ir::application::audit_op::{run_audit, AuditConfig, AuditInput, ProjectInput, VerifyOptions};
     use aleph_ir::application::normal_forms_op::CorpusSource;
-    let usage = "usage: aleph-ir audit --out <dir> (--project <lean root> --olean-root <dir> --exporter <aleph-export-ir> [--sync-db P] [--export-dir D] [--prefix P] [--toolchain-libdir D] [--export-timeout-s S] | --db <corpus.sqlite> [--whole-project] [--single-environment] | --jsonl <file>... [--whole-project] [--single-environment]) [--verify-top K] [--verify-max-members N] [--python BIN] [--verifier-root DIR] [--lean BIN] [--import M]... [--lean-path DIR]... [--verify-timeout-s S] [--jobs N] [--cluster-limit N] [--census-limit N] [--hub-limit N] [--unreferenced-limit N]";
+    let usage = "usage: aleph-ir audit --out <dir> (--project <lean root> --olean-root <dir> --exporter <aleph-export-ir> [--sync-db P] [--export-dir D] [--prefix P] [--toolchain-libdir D] [--export-timeout-s S] [--lake BIN] | --db <corpus.sqlite> [--whole-project] [--single-environment] | --jsonl <file>... [--whole-project] [--single-environment]) [--exporter <aleph-export-ir>] [--verify-top K] [--verify-max-members N] [--python BIN] [--verifier-root DIR] [--lean BIN] [--import M]... [--lean-path DIR]... [--verify-timeout-s S] [--jobs N] [--cluster-limit N] [--census-limit N] [--hub-limit N] [--unreferenced-limit N]";
     let mut out: Option<PathBuf> = None;
     let mut db: Option<PathBuf> = None;
     let mut jsonl: Vec<PathBuf> = Vec::new();
@@ -1843,6 +1843,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
     let mut export_dir: Option<PathBuf> = None;
     let mut prefix: Option<String> = None;
     let mut toolchain_libdir: Option<PathBuf> = None;
+    let mut lake = PathBuf::from("lake");
     let mut export_timeout_s: u64 = 600;
     let mut whole = false;
     let mut single_env = false;
@@ -1897,6 +1898,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
                         "--export-dir" => export_dir = Some(PathBuf::from(v)),
                         "--prefix" => prefix = Some(v),
                         "--toolchain-libdir" => toolchain_libdir = Some(PathBuf::from(v)),
+                        "--lake" => lake = PathBuf::from(v),
                         "--python" => python = PathBuf::from(v),
                         "--verifier-root" => verifier_root = Some(PathBuf::from(v)),
                         "--lean" => lean = Some(PathBuf::from(v)),
@@ -1916,6 +1918,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
     let Some(out_dir) = out else {
         return emit_error("usage", usage);
     };
+    let verify_exporter = exporter.clone();
     let input = match (project, db, jsonl.is_empty()) {
         (Some(root), None, true) => {
             let (Some(olean_root), Some(exporter)) = (olean_root, exporter) else {
@@ -1934,6 +1937,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
                 prefix,
                 toolchain_libdir,
                 timeout_s: export_timeout_s,
+                lake,
             })
         }
         (None, Some(d), true) => AuditInput::Corpus { source: CorpusSource::Db(d), whole_project: whole, single_environment: single_env },
@@ -1951,6 +1955,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
         extra_imports: imports,
         lean_path,
         timeout_s: verify_timeout_s,
+        exporter: verify_exporter,
     });
     emit_result(run_audit(&AuditConfig {
         input,
@@ -2025,14 +2030,26 @@ fn run_archive_statements(args: &[String]) -> ExitCode {
         i += 2;
     }
     let (Some(archive), Some(out)) = (archive, out) else { return emit_error("usage", usage) };
+    // Review 1872 F8: a failed decode leaves nothing at --out (an earlier
+    // output there would read as this archive's statements); a success is
+    // written to a temporary file and renamed into place.
+    let clear = |out: &std::path::Path| {
+        if out.is_file() {
+            let _ = std::fs::remove_file(out);
+        }
+    };
     let bytes = match memory_cap::read_capped("archive-statements", &archive) {
         Ok(b) => b,
         Err(e) if e.kind() == std::io::ErrorKind::OutOfMemory => {
+            clear(&out);
             return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(
                 aleph_ir::outcome::RefusalReason::new(memory_cap::REFUSAL_CODE, e.to_string()),
             )))
         }
-        Err(e) => return emit_error("io", format!("{}: {e}", archive.display())),
+        Err(e) => {
+            clear(&out);
+            return emit_error("io", format!("{}: {e}", archive.display()));
+        }
     };
     let res = std::thread::Builder::new()
         .stack_size(512 << 20)
@@ -2041,15 +2058,24 @@ fn run_archive_statements(args: &[String]) -> ExitCode {
     use aleph_ir::outcome::MathematicalOutcome;
     let lines = match res {
         Ok(Ok(Ok(v))) => v,
-        Ok(Ok(Err(r))) => return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(r))),
-        _ => return emit_error("internal", "decode thread failed"),
+        Ok(Ok(Err(r))) => {
+            clear(&out);
+            return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(r)));
+        }
+        _ => {
+            clear(&out);
+            return emit_error("internal", "decode thread failed");
+        }
     };
     let mut text = String::new();
     for l in &lines {
         text.push_str(&l.to_string());
         text.push('\n');
     }
-    if let Err(e) = std::fs::write(&out, text) {
+    let tmp = out.with_extension(format!("tmp.{}", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text).and_then(|_| std::fs::rename(&tmp, &out)) {
+        let _ = std::fs::remove_file(&tmp);
+        clear(&out);
         return emit_error("io", format!("{}: {e}", out.display()));
     }
     emit_result(Ok(MathematicalOutcome::Accepted(

@@ -19,6 +19,7 @@ name = "aleph-ir"
 version = "0.1.0"
 dependencies = [
  "flate2",
+ "getrandom",
  "libsqlite3-sys",
  "rayon",
  "serde",
