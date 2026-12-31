@@ -6,6 +6,7 @@ pub mod acquire_op;
 pub mod audit_op;
 pub mod compress_op;
 pub mod corpus_ops;
+pub mod dataset_op;
 pub mod dag_ops;
 pub mod detect_op;
 pub mod export_pool_op;

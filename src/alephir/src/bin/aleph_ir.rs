@@ -2158,6 +2158,32 @@ fn run_acquire_cmd(args: &[String]) -> ExitCode {
     emit_result(aleph_ir::application::acquire_op::run_acquire(&a))
 }
 
+fn run_dataset_cmd(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir dataset --acquisition <acquire-out> --out <new-dir> --split-seed <seed> [--source-root <project>] [--revocations ids.txt] [--obstructions obstructions.jsonl]";
+    let mut a = aleph_ir::application::dataset_op::DatasetArgs {
+        acquisition: Default::default(), out: Default::default(), split_seed: String::new(),
+        source_root: None, revocations: None, obstructions: None,
+    };
+    let mut i = 0;
+    while i < args.len() {
+        let Some(v) = args.get(i + 1) else { return emit_error("usage", usage) };
+        match args[i].as_str() {
+            "--acquisition" => a.acquisition = v.into(),
+            "--out" => a.out = v.into(),
+            "--split-seed" => a.split_seed = v.clone(),
+            "--source-root" => a.source_root = Some(v.into()),
+            "--revocations" => a.revocations = Some(v.into()),
+            "--obstructions" => a.obstructions = Some(v.into()),
+            _ => return emit_error("usage", usage),
+        }
+        i += 2;
+    }
+    if a.acquisition.as_os_str().is_empty() || a.out.as_os_str().is_empty() || a.split_seed.is_empty() {
+        return emit_error("usage", usage);
+    }
+    emit_result(aleph_ir::application::dataset_op::run_dataset(&a))
+}
+
 fn dispatch(args: &[String]) -> ExitCode {
     match args.first().map(String::as_str) {
         Some("dag-stats") => run_dag_stats(&args[1..]),
@@ -2183,6 +2209,7 @@ fn dispatch(args: &[String]) -> ExitCode {
         Some("archive-statements") => run_archive_statements(&args[1..]),
         Some("shared-correspondence") => run_shared_correspondence(&args[1..]),
         Some("acquire") => run_acquire_cmd(&args[1..]),
+        Some("dataset") => run_dataset_cmd(&args[1..]),
         _ => emit_error(
             "usage",
             "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas|archive-statements|shared-correspondence> [args...]",
