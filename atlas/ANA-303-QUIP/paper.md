@@ -1,6 +1,6 @@
 # QUIP: a density-state measure of prompt ambiguity, and what it cannot do
 
-**AuthorityEffect:** None. **Version:** 0.1.4 (draft). **Date:** 2026-12-31.
+**AuthorityEffect:** None. **Version:** 0.1.5 (draft). **Date:** 2026-12-31.
 
 Claims are labelled in [paper_claim_ledger.md](paper_claim_ledger.md). Edits are recorded in [paper_change_log.md](paper_change_log.md).
 
@@ -230,6 +230,27 @@ The four tests use 28-point matrices with a known answer: no coherence (rank 0),
 In the original answers the obstruction was a number compared with a tolerance in 55 of 76 complete answers and the rank of the first cohomology in 5. The Lie generators were only checked among themselves in 70. The topic appeared only in names and comments in 60.
 
 **Limits.** The agreement after sharpening is expected, since the appended text states the choices the questions ask about; the known-answer tests are the separate check. The same model wrote and classified the answers, and only two classifications were spot-checked by hand. The sharpened prompts say the topic adds no requirement, so the nine modules are the same module under nine names. What a topic such as symplectic geometry should compute is a decision the prompts do not make.
+
+### 9.2 A third set: two long, unstructured prompts
+
+The author wrote two prompts on the fermion sign problem in a deliberately rambling style, one on the Hubbard model (1,090 words) and one on worldlines (1,399 words). We listed 21 separate asks in each.
+
+**Run.** Same model, eight answers per prompt at up to 64,000 output tokens, and eight more with the list of asks appended. The same model graded each ask as worked out, only asserted, or missing, and answered closed questions on stated claims. The run cost about $0.32.
+
+| | As written, 16 answers | With the list, 16 answers |
+| --- | --- | --- |
+| Asks graded as worked out, of 336 | 306 | 335 |
+| Hubbard answers with a Python block of 15 lines or more, of 8 | 0 | 6 (3 ran) |
+
+The gain in graded asks is partly expected, since the grader used the same list.
+
+**Where the answers agreed and were right.** All 16 worldline answers said that with one hop at a time the full occupation history determines the permutation, that equal occupations and equal move counts with opposite signs need four vertices, that a ring gives the negative sign for even particle number, and that a parity bit does not solve the sampling problem. All 16 explicit pairs of histories pass `code/worldline_check.py`. The four-vertex bound has a short argument for two hard-core particles on simple graphs: three vertices form a path, where particles cannot pass, or a triangle, where the parity of a closed history equals the parity of its number of hops. On a square, four hops give either sign.
+
+**Where all answers fell short and spread showed nothing.** None of the 16 Hubbard answers gave a finite sign obstruction made of actual Hubbard determinants. Each used a made-up signed graph, and 15 said so. The grader still marked that ask as worked out. This is the limit stated in Section 8: agreement between samples is not correctness.
+
+**Where spread helped.** Six of the eight answers as written related the two half-filling determinants by a positive factor and two were classed as calling them equal. Reading the two found one error: it takes the determinant of the time-ordered propagator to be 1, which already fails for one site with no hopping. The other was about equal signs and was correct.
+
+**Limits.** One model wrote, graded and classified the answers. A first, cheaper transcription of the history pairs miscopied several of them and was replaced. The claims were checked by hand only where the answers disagreed.
 
 ## 10. Sources
 

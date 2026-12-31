@@ -26,6 +26,10 @@ Code-construction prompts (paid; Section 9.1). Prompts and answers are kept outs
     python code/ladder_run.py choices PROMPTS OUT
     python code/ladder_run.py check OUT CRATE
 
+Exact worldline sign checks (Section 9.2, standard library only):
+
+    python code/worldline_check.py
+
 The archived 28 and 364 dimensional state, rebuilt and tested (needs numpy, no paid calls):
 
     python code/letter_pair_state.py ../.. clamber_benchmark.jsonl

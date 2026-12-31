@@ -11,3 +11,4 @@
 | 2026-12-30 | 0.1.2. Section 3.1 recovers the archived 364-dimensional recipe from saved runs, reports its entropy error and tests what it can see. The pilot scorer can compare each measure with question length. |
 | 2026-12-30 | 0.1.3. Pilot results in Section 9. Hidden reasoning is off for the judge call, a change made after the first run lost 23 of 48 items at the token limit. |
 | 2026-12-31 | 0.1.4. Section 9.1: ten code-construction prompts, design differences between answers, and a sharpened rerun with known-answer tests. |
+| 2026-12-31 | 0.1.5. Section 9.2: two long unstructured prompts, with and without a list of their asks. |

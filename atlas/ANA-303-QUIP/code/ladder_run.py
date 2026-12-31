@@ -58,7 +58,7 @@ def chat(prompt, temperature, max_tokens, out_dir, cap, effort=None):
         req = urllib.request.Request(
             "https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(),
             {"Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("OPENROUTER_API_KEY", "dummy")})
-        d = json.load(urllib.request.urlopen(req, timeout=900))
+        d = json.load(urllib.request.urlopen(req, timeout=1800))
         cost = d.get("usage", {}).get("cost", worst)
         c = d["choices"][0]
         return c["message"].get("content") or "", c.get("finish_reason"), cost
@@ -84,13 +84,13 @@ def retry(job):
     print("failed:", err, flush=True)
 
 
-def gen(prompts, out, k, cap):
+def gen(prompts, out, k, cap, max_tokens=MAX_TOKENS):
     def one(job):
         p, i = job
         path = out / f"{p.stem}__{i}.json"
         if path.exists():
             return
-        r = retry(lambda: chat(p.read_text(), 1.0, MAX_TOKENS, out, cap))
+        r = retry(lambda: chat(p.read_text(), 1.0, max_tokens, out, cap))
         if r:
             path.write_text(json.dumps({"prompt": p.stem, "i": i, "text": r[0], "finish": r[1], "cost": r[2]}))
             print(path.name, r[1], len(r[0]), round(r[2], 4), flush=True)
@@ -176,7 +176,8 @@ def main():
         return test(Path(args[1]), Path(args[2]), opt("--tests", "ladder_known.rs"))
     out = Path(args[2])
     out.mkdir(parents=True, exist_ok=True)
-    {"gen": gen, "choices": choices}[args[0]](Path(args[1]), out, int(opt("--k", 8)), float(opt("--cap-usd", 5)))
+    extra = [int(opt("--max-tokens", MAX_TOKENS))] if args[0] == "gen" else []
+    {"gen": gen, "choices": choices}[args[0]](Path(args[1]), out, int(opt("--k", 8)), float(opt("--cap-usd", 5)), *extra)
 
 
 main()
