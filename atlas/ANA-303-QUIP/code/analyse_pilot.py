@@ -12,6 +12,7 @@ import sys
 
 MEASURES = ["state_bits", "diagonal_bits", "cluster_bits", "direct_rating"]
 LENGTH = "fewer_words"
+TERMS = ["sampler", "feature_map", "judge"]  # rows from earlier runners lack these
 
 
 def add_length(rows, items):
@@ -55,14 +56,17 @@ def check(rows):
         if r["index"] in seen:
             raise SystemExit(f"item {r['index']} has more than one row; keep one run per item")
         seen.add(r["index"])
-    if len({(r["model"], r["k"], r.get("reasoning_off", "none")) for r in rows}) > 1:
-        raise SystemExit("rows differ in model, number of readings or reasoning setting")
+    terms = {(r["model"], r["k"], r.get("reasoning_off", "none"), *(r.get(t) for t in TERMS)) for r in rows}
+    if len(terms) > 1:
+        raise SystemExit("rows differ in model, number of readings, reasoning setting, sampler, feature map or judge")
 
 
 def report(rows):
     check(rows)
     good = [r for r in rows if "error" not in r]
     lines = [f"items {len(rows)}, measured {len(good)}, failed {len(rows) - len(good)}"]
+    if any(t not in r for r in rows for t in TERMS):
+        lines.append("warning: these rows do not record sampler, feature map or judge, so their terms are unchecked")
     for r in rows:
         if "error" in r:
             lines.append(f"  failed {r['index']}: {r['error'][:100]}")

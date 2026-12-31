@@ -25,6 +25,10 @@ Code-construction prompts (paid; Section 9.1). Prompts and answers are kept outs
     python code/ladder_run.py gen PROMPTS OUT --cap-usd 5
     python code/ladder_run.py choices PROMPTS OUT
     python code/ladder_run.py check OUT CRATE
+    python code/ladder_run.py test OUT CRATE --tests code/ladder_known.rs
+    pytest code/test_ladder.py
+
+`check` and `test` need Linux with `bwrap` (bubblewrap). `CRATE` holds a `Cargo.toml` and `Cargo.lock` for a package `l` with `nalgebra = "0.33"`.
 
 Exact worldline sign checks (Section 9.2, standard library only):
 

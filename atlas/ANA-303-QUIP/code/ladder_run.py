@@ -6,15 +6,22 @@ usage: ladder_run.py gen|choices PROMPT_DIR OUT_DIR [--k 8] [--cap-usd 5]
 
 gen      k answers per prompt at temperature 1 (paid)
 choices  one closed-choice reading of each answer's design at temperature 0 (paid)
-check    `cargo check` each answer in a scratch crate; never runs model code
-test     run the known-answer tests (--tests FILE.rs, Section 9.1 of paper.md) against answers that compile (needs the API in ladder_spec.md);
-         this runs model-written code, so it uses `unshare -rn` (no network) and an empty environment
+check    `cargo check` each answer in a scratch crate, inside a sandbox
+test     run the known-answer tests (--tests FILE.rs, Section 9.1 of paper.md) against answers that compile
+         (they need the API in ladder_spec.md)
 
-CRATE_DIR holds a Cargo.toml for a package `l` depending on nalgebra 0.33.
+check and test need Linux with bubblewrap (`bwrap`) and refuse to run without it. Model-written code is
+compiled with no network and sees only the toolchain, the crate registry and the crate directory. The test
+binary then runs with nothing writable but a small /tmp, under CPU, memory and file-size limits for each
+process; there is no limit on their total. The test harness shares a process with the code under test, so
+a hostile answer could fake a pass.
+
+CRATE_DIR holds a Cargo.toml and Cargo.lock for a package `l` depending on nalgebra 0.33.
+The cap counts one OUT_DIR; run one process per OUT_DIR.
 
 AuthorityEffect: None.
 """
-import json, os, re, subprocess, sys, threading, time, urllib.request
+import json, os, re, resource, shutil, subprocess, sys, tempfile, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -41,35 +48,48 @@ QUESTIONS = {
 lock = threading.Lock()
 
 
+def worst_cost(prompt, max_tokens):
+    """Most one call can cost in dollars. A token is at least one byte; 1024 covers the chat template."""
+    return ((len(prompt.encode()) + 1024) * PRICE["prompt"] + max_tokens * PRICE["completion"]) / 1e6
+
+
+def spent(ledger):
+    return sum(float(x) for x in ledger.read_text().split()) if ledger.exists() else 0.0
+
+
+def record(ledger, amount):
+    with ledger.open("a") as f:
+        f.write(f"{amount}\n")
+
+
+def reserve(ledger, worst, cap):
+    """Write the worst case to the ledger before the call, so a crash cannot lose it."""
+    with lock:
+        total = spent(ledger)
+        if total + worst > cap:
+            raise RuntimeError(f"cap: {total:.3f} spent or held, call up to {worst:.3f}, cap {cap}")
+        record(ledger, worst)
+
+
 def chat(prompt, temperature, max_tokens, out_dir, cap, effort=None):
     ledger = out_dir / "spend.txt"
-    worst = max_tokens * PRICE["completion"] / 1e6
+    worst = worst_cost(prompt, max_tokens)
+    reserve(ledger, worst, cap)
+    body = {"model": MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": temperature,
+            "max_tokens": max_tokens, "provider": {"max_price": PRICE}}
+    if effort:
+        body["reasoning"] = {"effort": effort}
+    req = urllib.request.Request(
+        "https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(),
+        {"Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("OPENROUTER_API_KEY", "dummy")})
+    d = json.load(urllib.request.urlopen(req, timeout=1800))  # on failure the reservation stands
+    cost = d.get("usage", {}).get("cost")
+    if not isinstance(cost, (int, float)):
+        cost = worst
     with lock:
-        spent = sum(float(x) for x in ledger.read_text().split()) if ledger.exists() else 0.0
-        if spent + chat.held + worst > cap:
-            raise RuntimeError(f"cap: spent {spent:.3f}, held {chat.held:.3f}, call up to {worst:.3f}, cap {cap}")
-        chat.held += worst
-    cost = worst  # kept if the call fails without a reported cost
-    try:
-        body = {"model": MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": temperature,
-                "max_tokens": max_tokens, "provider": {"max_price": PRICE}}
-        if effort:
-            body["reasoning"] = {"effort": effort}
-        req = urllib.request.Request(
-            "https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(),
-            {"Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("OPENROUTER_API_KEY", "dummy")})
-        d = json.load(urllib.request.urlopen(req, timeout=1800))
-        cost = d.get("usage", {}).get("cost", worst)
-        c = d["choices"][0]
-        return c["message"].get("content") or "", c.get("finish_reason"), cost
-    finally:
-        with lock:
-            chat.held -= worst
-            with ledger.open("a") as f:
-                f.write(f"{cost}\n")
-
-
-chat.held = 0.0
+        record(ledger, cost - worst)
+    c = d["choices"][0]
+    return c["message"].get("content") or "", c.get("finish_reason"), cost
 
 
 def retry(job):
@@ -132,6 +152,51 @@ def code_of(text):
     return max(blocks, key=len) if blocks else text
 
 
+def limits(cpu_seconds, memory_bytes, file_bytes):
+    def apply():
+        for what, value in ((resource.RLIMIT_CPU, cpu_seconds), (resource.RLIMIT_AS, memory_bytes),
+                            (resource.RLIMIT_FSIZE, file_bytes), (resource.RLIMIT_CORE, 0)):
+            resource.setrlimit(what, (value, value))
+    return apply
+
+
+def sandbox(command, binds, wall_seconds, limit, env=()):
+    """Run `command` with no network, a cleared environment and only `binds` added to /usr.
+    Returns (exit status or None on timeout, last 64 KiB of output)."""
+    bwrap = shutil.which("bwrap")
+    if not bwrap:
+        raise SystemExit("bwrap not found: model-written code is only compiled or run inside a sandbox")
+    args = [bwrap, "--unshare-all", "--unshare-user", "--uid", "65534", "--gid", "65534", "--cap-drop", "ALL",
+            "--die-with-parent", "--new-session", "--clearenv",
+            "--ro-bind", "/usr", "/usr", "--ro-bind-try", "/etc/alternatives", "/etc/alternatives",
+            "--symlink", "usr/bin", "/bin", "--symlink", "usr/lib", "/lib", "--symlink", "usr/lib64", "/lib64",
+            "--proc", "/proc", "--dev", "/dev", "--size", str(256 << 20), "--tmpfs", "/tmp"]
+    for flag, source, target in binds:
+        args += [flag, str(source), str(target)]
+    for name, value in env:
+        args += ["--setenv", name, value]
+    args += ["--remount-ro", "/", "--chdir", "/tmp", "--", *command]
+    with tempfile.TemporaryFile() as log:
+        try:
+            status = subprocess.run(args, stdout=log, stderr=subprocess.STDOUT, timeout=wall_seconds,
+                                    preexec_fn=limit).returncode
+        except subprocess.TimeoutExpired:
+            status = None
+        log.seek(max(0, log.seek(0, 2) - (64 << 10)))
+        return status, log.read().decode(errors="replace")
+
+
+def build(crate, *cargo_args):
+    """Run cargo offline inside the sandbox. The crate directory is the only writable path."""
+    crate = crate.resolve()
+    sysroot = subprocess.run(["rustc", "--print", "sysroot"], capture_output=True, text=True, check=True).stdout.strip()
+    registry = Path(os.environ.get("CARGO_HOME", Path.home() / ".cargo")) / "registry"
+    binds = [("--ro-bind", sysroot, "/toolchain"), ("--bind", crate, "/crate"), ("--ro-bind", registry, "/tmp/cargo/registry")]
+    env = [("PATH", "/toolchain/bin:/usr/bin"), ("CARGO_HOME", "/tmp/cargo"), ("HOME", "/tmp"), ("CARGO_TARGET_DIR", "/crate/target")]
+    command = ["/toolchain/bin/cargo", *cargo_args, "--offline", "--manifest-path", "/crate/Cargo.toml"]
+    return sandbox(command, binds, 600, limits(900, 8 << 30, 1 << 30), env)
+
+
 def check(out, crate):
     for path in sorted(out.glob("*__*.json")):
         a = json.loads(path.read_text())
@@ -140,30 +205,32 @@ def check(out, crate):
         else:
             (crate / "src/lib.rs").write_text(code_of(a["text"]))
             os.utime(crate / "src/lib.rs")
-            p = subprocess.run(["cargo", "check", "-q", "--message-format=short"], cwd=crate, capture_output=True, text=True, timeout=300)
-            errors = [l for l in p.stderr.splitlines() if " error" in l or l.startswith("error")]
-            result = {"compiles": p.returncode == 0, "why": errors[0][:200] if errors else ""}
+            status, output = build(crate, "check", "--message-format=short")
+            errors = [l for l in output.splitlines() if " error" in l or l.startswith("error")]
+            result = {"compiles": status == 0, "why": "" if status == 0 else (errors or ["timed out or failed"])[0][:200]}
         path.with_suffix(".check").write_text(json.dumps(result))
 
 
 def test(out, crate, tests):
-    """Run the known-answer tests on each answer that compiles, with no network and an empty environment."""
+    """Compile the known-answer tests against each answer that compiles, then run the binary with nothing writable."""
     (crate / "tests").mkdir(exist_ok=True)
     (crate / "tests/known.rs").write_text(Path(tests).read_text())
-    env = {"PATH": os.environ["PATH"], "HOME": os.environ["HOME"]}
     for path in sorted(out.glob("*__*.json")):
         checked = path.with_suffix(".check")
         if not json.loads(checked.read_text())["compiles"]:
             continue
+        (crate / "tests/known.rs").write_text(Path(tests).read_text())
         (crate / "src/lib.rs").write_text(code_of(json.loads(path.read_text())["text"]))
         os.utime(crate / "src/lib.rs")
-        try:
-            p = subprocess.run(["unshare", "-rn", "cargo", "test", "-q", "--offline", "--release", "--test", "known"],
-                               cwd=crate, env=env, capture_output=True, text=True, timeout=180)
-            m = re.search(r"(\d+) passed; (\d+) failed", p.stdout)
-            result = {"passed": int(m.group(1))} if m else {"passed": 0, "why": "tests did not build or crashed"}
-        except subprocess.TimeoutExpired:
-            result = {"passed": 0, "why": "timed out"}
+        status, output = build(crate, "test", "--release", "--test", "known", "--no-run", "--message-format=json")
+        built = re.findall(r'"executable":"/crate/target/([^"]*/known-[^"]*)"', output)
+        if status != 0 or not built:
+            result = {"passed": 0, "why": "tests did not build"}
+        else:
+            binary = crate.resolve() / "target" / built[-1]
+            status, output = sandbox(["/known"], [("--ro-bind", binary, "/known")], 120, limits(60, 4 << 30, 16 << 20))
+            m = re.search(r"(\d+) passed; (\d+) failed", output)
+            result = {"passed": int(m.group(1))} if m else {"passed": 0, "why": "timed out" if status is None else "crashed"}
         path.with_suffix(".test").write_text(json.dumps(result))
 
 
@@ -180,4 +247,5 @@ def main():
     {"gen": gen, "choices": choices}[args[0]](Path(args[1]), out, int(opt("--k", 8)), float(opt("--cap-usd", 5)), *extra)
 
 
-main()
+if __name__ == "__main__":
+    main()
