@@ -1,0 +1,11 @@
+[package]
+name = "two-ships-videos"
+version = "0.1.0"
+edition = "2021"
+description = "Exact twin-ship videos, CHSH tables and the comparison of comparisons (std only, no floats)"
+publish = false
+license = "PolyForm-Noncommercial-1.0.0"
+
+[dependencies]
+
+[workspace]

@@ -4494,3 +4494,144 @@ Trivial non-solutions, excluded by the statement: retain everything (no
 compression, and "everything" is itself undefined without a carrier
 decision); assume the complete demand list (that is the supplied-description
 case the problem explicitly removes). No result is claimed for this item.
+
+# 7. Video comparison of comparisons TS-V-01–TS-V-10 (2026-12-31)
+
+**AuthorityEffect:** None. This section runs the EXP-08 + EXP-12 story as one
+finite exact experiment: two ships part and reunite, each films the other, each
+runs Bell trials, and the two films are then compared with each other. The test
+asked whether the comparison of the two comparisons forces anything
+gravitational, or quantum-gravitational, beyond special-relativistic kinematics.
+Status labels follow §0.
+
+**Terms (`holds_on`).** Integer or rational own ticks; reciprocal collinear
+Doppler legs `(k, τ)` moving `(Δu, Δv) = (kτ, τ/k)` in null coordinates
+`u = t + x`, `v = t − x` (the convention of II.4); straight light rays, so light
+from the traveller to home keeps `u` and light from home to the traveller keeps
+`v`; trial identity carried with each Bell record. The terms are the II.2/II.4
+terms. No curvature, lapse or tidal record is part of them.
+
+**Owners.** Lean `fm/lean/Aleph/TwoShipsVideos.lean` (library
+`TwoShipsVideosSource`, Lean 4.35.0, core only, 19 theorems, axioms at most
+`[propext, Quot.sound]`; `chsh_blind_to_aging`, `hour_and_year`,
+`eta_table_chsh` and `no_area_law_witness` use no axioms). Rust
+`src/physics/relativity/two_ships_videos` (std only, exact `i128` rationals, no
+floats; `cargo test --offline`: 8 passed, 0 failed). The tick-cochain result
+reuses `Aleph.CyclePeriod.exact_iff_period_zero`.
+
+## 7.1 The scene
+
+Ship `A` stays home. Ship `B` goes out at Doppler factor `k` for `kj` of its own
+ticks and back at `1/k` for `kj` more. The legs are `(k²j, j)` and `(j, k²j)`.
+Home's leg is `((k²+1)j, (k²+1)j)`. The loop closes on one lattice
+(`loop_closes`).
+
+| Quantity | Value | Owner |
+|---|---|---|
+| Traveller ticks | `2kj` | `travTicks` |
+| Home ticks | `(k²+1)j` | `homeTicks` |
+| Reunion mismatch | `(k−1)²j` | `home_minus_traveller`, `mismatch_pos` |
+| One hour against a year | `k = 17532`, `j = 1`: `35064` against `307371025` ticks, ratio `8766.00003` | `hour_and_year`, Rust `hour_and_year` |
+
+With a tenth of a second per tick, the traveller counts one hour and home counts
+8766.00003 hours, one Julian year to five digits. The traveller's film of home
+shows `1` home tick on the way out and `307371024` on the way back.
+
+## 7.2 TS-V-01..TS-V-04 — what the two films agree on
+
+**TS-V-01 (PROVED).** Each film holds exactly the other ship's own tick count:
+`j + k²j = (k²+1)j` home frames on the traveller's film, and `kj + kj` traveller
+frames on home's film, all arrived by reunion (`videos_count_the_other_clock`;
+Rust checks every frame and its arrival order). The two comparisons agree on who
+aged and by how much.
+
+**TS-V-02 (PROVED).** Both films show the same two rates, `1/k` on the way out
+and `k` on the way back (`same_doppler_pair`; Rust measures the rates from the
+frames). Each film, taken alone, is a slow stretch then a fast stretch.
+
+**TS-V-03 (PROVED; CHECKED beyond the symmetric case).** The comparison of the
+comparisons separates the ships. The traveller sees the rate switch at one half
+of its own time. Home sees it at `k²/(k²+1)` of its own time, which exceeds one
+half exactly when `k > 1` (`turner_sees_switch_first`,
+`switch_fractions_equal_without_motion`). The ship whose switch comes earlier in
+its own record is the one that turned, read from the two films alone with no
+accelerometer. Rust checks the same ordering on more than 100 asymmetric
+two-leg reunions with rational Doppler factors up to `6`
+(`turner_sees_switch_first_on_asymmetric_trips`). The general asymmetric case is
+CHECKED, not PROVED.
+
+**TS-V-04 (PROVED).** Reverse triangle: a corner path `(a,b)`, `(b,a)` with
+`t² = ab` per leg is shorter than the straight path by `(a−b)²` in squared ticks
+(`reverse_triangle_sq`). The straight ship is the one that ages more.
+
+## 7.3 TS-V-05..TS-V-07 — the mismatch is a holonomy, and not a curvature
+
+**TS-V-05 (PROVED).** On the triangle parting → turn → reunion → parting, the
+elapsed-tick cochain `(kj, kj, −(k²+1)j)` has period `−(k−1)²j`, so for `k > 1`
+it is not exact: no tick potential on events gives both ships' counts
+(`tick_period`, `tick_cochain_not_exact`). The mismatch is a holonomy in the
+cochain sense of `Aleph.CyclePeriod` and of III.8: a nonzero loop period.
+
+**TS-V-06 (PROVED).** The same records live on one flat lattice: the
+displacements close, each leg's squared ticks are `Δu·Δv`, and the Doppler
+factors along any reuniting trip multiply to `1` (Rust, including a three-leg
+trip). The holonomy of TS-V-05 is present with no translation defect and no
+frame defect. It is the kinematic path dependence of II.5, not a curvature
+witness (compare III.2: clock-rate differences and acceleration are not
+curvature).
+
+**TS-V-07 (PROVED).** No area law. Scaling the trip by `l` scales the mismatch
+by `l` and the enclosed null-coordinate area by `l²`
+(`mismatch_linear_area_quadratic`), so `mismatch = c·area` fails
+(`no_area_law_witness`: mismatch `1, 2` against twice-area `15, 60`). Stronger:
+two reunions with Doppler legs `(4/3, 10), (2/3, 7)` and `(3/2, 9), (1/4, 2)`
+enclose the same area (twice-area `105`; `3780` after scaling the coordinates by
+`6`) and differ by `1` and `3` ticks (`equal_area_unequal_mismatch`, Rust
+`no_area_law`). The mismatch is not any function of the enclosed area. A
+curvature holonomy (Regge deficit, `atlas/ANA-200-SR-GR/lean4/ReggeDeficit.lean`) is fixed by the hinges
+enclosed, whatever the loop's size. This one is not.
+
+## 7.4 TS-V-08..TS-V-09 — Bell statistics through the comparison
+
+**TS-V-08 (PROVED).** The Bell count table survives any re-pairing of trials:
+a film's clock map, a different reading order, or the other ship's tick labels
+(`chsh_table_perm_invariant`, via `List.Perm.count_eq`; Rust re-pairs 50
+times). With the `η = 3/5` sample of EXP-12, ten trials `(4,1,1,4)` per setting
+pair, `S = 12/5 > 2` on both ships (`eta_table_chsh`).
+
+**TS-V-09 (PROVED).** The table cannot see who aged. Two joint records, home
+tagging trial `i` at tick `5i` and the traveller at `4i` (`k = 2`), have equal
+tables and unequal clock records (`chsh_blind_to_aging`). Rust adds a `k = 1`
+trip, zero mismatch, with the same table again. Time dilation changes how many
+trials fit into each ship's history, not what any table says. This sharpens VI.1
+on a finite witness.
+
+## 7.5 TS-V-10 — verdict on "quantum gravity is the answer"
+
+**TS-V-10 (decisive negative within these terms).** Every record of this
+experiment is realized by the flat lattice model above: the two films, the
+reunion counts, the switch fractions, the tick holonomy and both Bell tables.
+The comparison of comparisons therefore cannot force curvature, a gravitational
+constant, or any coupling between the Bell tables and the clock records. What it
+does force is kinematic: a nonzero loop period of elapsed ticks (TS-V-05) that
+scales with the length of the trip and is not an area law (TS-V-07), a
+film-only verdict on which ship turned (TS-V-03), and Bell tables that pass
+through unchanged and blind (TS-V-08, TS-V-09).
+
+**What would have to be added (owed, each a term of its own).**
+
+1. A loop whose frame transport does not close. Its finite form is a boost
+   holonomy `≠ 1` around a hinge (the Regge deficit of
+   `atlas/ANA-200-SR-GR/lean4/ReggeDeficit.lean`), or the tidal second-difference record of EXP-09/A-16.
+   No arrangement of ships on the flat lattice produces either.
+2. A cross record between quantum and clock data. The nearest one in this paper
+   is RN-026: if one quantum system is split across the two histories, the
+   mismatch `ΔT` enters an interference phase `e^{−imc²ΔT/ħ}`. That record
+   carries `ħ` and `m` but no `G`, and it is CONDITIONAL on the propagator
+   factorization. A per-ship Bell table, as TS-V-09 shows, does not carry it.
+3. A dependence of the Bell table on the gravitational preparation (the `M₁`
+   residual of VI.5). The present terms have no gravitational preparation.
+
+**Does not establish.** Anything about curved backgrounds; that no other
+experiment forces quantum gravity; the general asymmetric case of TS-V-03 beyond
+the Rust census; a continuum limit.

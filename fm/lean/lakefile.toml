@@ -1082,6 +1082,10 @@ name = "TwoShipMemorySource"
 roots = ["Aleph.TwoShipMemory"]
 
 [[lean_lib]]
+name = "TwoShipsVideosSource"
+roots = ["Aleph.TwoShipsVideos"]
+
+[[lean_lib]]
 name = "IndependentComparison"
 roots = ["Aleph.«0.8.6.2.0.IndependentComparison»"]
 

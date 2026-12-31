@@ -90,3 +90,25 @@ this section; the 2026-12-25 receipts are re-runs from this registration pass
 | `RN-028a` | Joint classes for the Q8 contrast model by control menu: `3` (`[0]/[0]`), `5` (`cyclicI/[0]`), `8` (`cyclicI/cyclicJ`), `8` (all/all) | PROVED / CHECKED | Lean `Aleph.TwoShipMemory.Q8.joint_counts` (axioms `[propext, Classical.choice, Quot.sound]`, re-run 2026-12-25); Python replay reproduces joint `3,5,8,8`. General-`T` formula is a paper proof in the ANA-300 IR review `TS-03`, not re-derived here |
 | `RN-028b` | Independent participants against unrestricted partners: any exact independent encoding is injective on the 8 histories, so ≥ 8 messages per ship; sending the history attains 8 | PROVED / CHECKED | Lean `Aleph.TwoShipMemory.Q8.local_encoders_injective` (`[propext, Quot.sound]`), `diagonal_left`, `diagonal_right` (`[propext]`), `Aleph.IndependentComparison.q8_minimum_messages` (`[propext, Quot.sound]`); Python replay per-ship `A = B = 8` in all four menu rows |
 | `RN-029` | Determine sufficient retention without assuming a complete externally supplied description of all future comparison demands | OPEN | — (registered in the ANA-300 claim ledger, Part 4 register, entry `RN-029`; trivial non-solutions named there and in `paper.md` §6.5; no result claimed) |
+
+## 6. Video Comparison of Comparisons (`TS-V-01`–`TS-V-10`, `paper.md` §7, 2026-12-31)
+
+Lean `fm/lean/Aleph/TwoShipsVideos.lean` (library `TwoShipsVideosSource`, Lean
+`4.35.0`, core only, `19` theorems, axioms at most `[propext, Quot.sound]`,
+built 2026-12-31 with `lean` directly on the module and its one import
+`Aleph.«0.4.0.0.0.CyclePeriod»`, exit `0`). Rust
+`src/physics/relativity/two_ships_videos` (`cargo test --offline`, `8` passed,
+`0` failed, std only, no floats).
+
+| ID | Claim | Paper Status | Rust / Lean Check |
+|---|---|---|---|
+| `TS-V-01` | Each film holds exactly the other ship's tick count; both agree on who aged | PROVED | Lean `videos_count_the_other_clock`; Rust `videos_hold_the_other_clock_and_the_same_doppler_pair` |
+| `TS-V-02` | Both films show the same rates `1/k` out, `k` back | PROVED | Lean `same_doppler_pair`; Rust same test (rates measured from frames) |
+| `TS-V-03` | Turner sees the switch at `1/2` of own time, home at `k²/(k²+1)`; films alone identify who turned | PROVED (symmetric) / CHECKED (asymmetric census) | Lean `turner_sees_switch_first`, `switch_fractions_equal_without_motion`; Rust `turner_sees_switch_first_on_asymmetric_trips`, `hour_and_year` |
+| `TS-V-04` | Reverse triangle: corner path shorter by `(a−b)²` squared ticks | PROVED | Lean `reverse_triangle_sq`, `home_minus_traveller`, `mismatch_pos`, `no_mismatch_without_motion` |
+| `TS-V-05` | Elapsed-tick cochain on parting→turn→reunion has period `−(k−1)²j`, not exact | PROVED | Lean `tick_period`, `tick_cochain_not_exact` (reuses `Aleph.CyclePeriod.exact_iff_period_zero`); Rust `tick_cochain_period` checks |
+| `TS-V-06` | All records close on one flat lattice; Doppler product `1` | PROVED | Lean `loop_closes`, `leg_ticks_sq`; Rust `three_leg_trip_closes_flat_and_keeps_counts` |
+| `TS-V-07` | No area law: mismatch linear, area quadratic; equal area `105` with mismatch `1` vs `3` | PROVED | Lean `mismatch_linear_area_quadratic`, `no_area_law_witness`, `equal_area_unequal_mismatch`; Rust `no_area_law` |
+| `TS-V-08` | Bell table invariant under any re-pairing; `S = 12/5` on the `η = 3/5` sample | PROVED | Lean `chsh_table_perm_invariant`, `eta_table_chsh`; Rust `bell_tables_survive_and_cannot_see_aging` |
+| `TS-V-09` | Bell table blind to aging: equal tables, unequal clock records | PROVED | Lean `chsh_blind_to_aging`; Rust same test (adds `k = 1`) |
+| `TS-V-10` | Within the §7 terms nothing gravitational is forced; owed terms: non-closing frame loop, quantum–clock cross record (RN-026), gravitational preparation (VI.5 `M₁`) | NOT DERIVED (decisive negative on the stated terms) | — (follows from TS-V-06..TS-V-09) |
