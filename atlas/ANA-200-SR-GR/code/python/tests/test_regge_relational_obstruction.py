@@ -21,7 +21,7 @@ import math
 
 import numpy as np
 import pytest
-from regge_relational_obstruction import (
+from gr_l1.regge_relational_obstruction import (
     Compression,
     Fact,
     FiberBundle,

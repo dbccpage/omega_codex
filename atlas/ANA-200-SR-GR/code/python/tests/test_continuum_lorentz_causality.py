@@ -20,7 +20,7 @@ import math
 
 import numpy as np
 import pytest
-from continuum_lorentz_causality import (
+from gr_l1.continuum_lorentz_causality import (
     CarrierNetwork,
     ContinuumCausalityError,
     analyze_continuum_scaling_limit,

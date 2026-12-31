@@ -12,7 +12,7 @@
 use super::manifold::{ManifoldError, SimplicialManifold4D};
 use super::orientation::{tetra_boundary_of_pentatope, triangle_boundary_of_tetra};
 use super::simplicity::hinge_bivector_in_pentatope;
-use linear_algebra::regge_exact::{q_i64, Bivector4};
+use crate::regge_exact::{q_i64, Bivector4};
 
 /// Contracted closure identity inside one pentatope chart.
 ///

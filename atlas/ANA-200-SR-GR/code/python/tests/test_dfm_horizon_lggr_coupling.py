@@ -88,9 +88,9 @@ def test_m4_modules_ast_purity_and_zero_floats() -> None:
     """Invariant: M4 domain and coupling modules have zero floats and zero outer/spec imports."""
     exp_root = Path(__file__).resolve().parents[3]
     targets = (
-        exp_root / "src" / "gr_l1" / "domain" / "cochain" / "nonabelian_dfm.py",
-        exp_root / "src" / "gr_l1" / "domain" / "presheaf" / "horizon_report_fibre.py",
-        exp_root / "src" / "gr_l1" / "application" / "pipelines" / "presheaf_lp_coupling.py",
+        exp_root / "code" / "python" / "domain" / "cochain" / "nonabelian_dfm.py",
+        exp_root / "code" / "python" / "domain" / "presheaf" / "horizon_report_fibre.py",
+        exp_root / "code" / "python" / "application" / "pipelines" / "presheaf_lp_coupling.py",
     )
     forbidden = {"numpy", "scipy", "matplotlib", "cmath", "speculative", "subprocess"}
     for path in targets:

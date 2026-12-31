@@ -42,9 +42,7 @@ ILLEGAL_IMPORT_PREFIXES = (
 
 def test_module_has_no_illegal_imports() -> None:
     src_path = (
-        Path(__file__).resolve().parents[3]
-        / "src"
-        / "gr_l1"
+        Path(__file__).resolve().parents[1]
         / "domain"
         / "fences"
         / "l1_sm_susy_proximity.py"

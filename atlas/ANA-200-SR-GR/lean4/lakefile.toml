@@ -83,7 +83,7 @@ roots = [
 
 [[require]]
 name = "Eschaton"
-path = "../../../../../fm/lean"
+path = "../../../fm/lean"
 
 [[lean_lib]]
 name = "TwoShips"

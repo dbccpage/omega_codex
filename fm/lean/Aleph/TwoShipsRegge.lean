@@ -2,7 +2,7 @@
 # The static response of linearized four-dimensional Regge gravity
 
 Claim TS-C-08 of `atlas/ANA-200-SR-GR/paper.md`. Rust twin:
-`src/physics/relativity/two_ships/src/regge.rs`.
+`atlas/ANA-200-SR-GR/code/rust/src/two_ships/regge.rs`.
 
 Each unit hypercube is cut into 24 four-simplices, one for each order of the axes. The
 corners of a simplex are `v₀ ⊂ v₁ ⊂ … ⊂ v₄`, written as bit masks with bit `0` for time.

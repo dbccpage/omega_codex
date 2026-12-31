@@ -6,7 +6,7 @@
 
 #![forbid(unsafe_code)]
 
-use linear_algebra::regge_exact::{cayley_menger, q_i64, q_ratio, signed_volume_4, So4};
+use omega_general_relativity::regge_exact::{cayley_menger, q_i64, q_ratio, signed_volume_4, So4};
 use num_rational::BigRational;
 use omega_general_relativity::exact_regge::{
     all_hinges_simple, all_tetra_closures_vanish, closed_s4_cube_boundary, defect_bound_holds,

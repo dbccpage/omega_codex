@@ -64,6 +64,23 @@ _QM122_GRAVITY_CHECK_KEYS: tuple[str, ...] = (
 )
 
 
+# Crates outside the paper's own workspace, relative to the repository root.
+_EXTERNAL_MANIFESTS: dict[str, Path] = {
+    "tfqm_ravera_dfm": Path("src/physics/quantum_physics/field_theory/dressing_field_method")
+    / "Cargo.toml",
+}
+
+
+def _default_manifest(package: str, root: Path) -> Path:
+    """The paper's crate, or the package's own manifest elsewhere in the repository."""
+    rel = _EXTERNAL_MANIFESTS.get(package)
+    if rel is not None:
+        for parent in Path(__file__).resolve().parents:
+            if (parent / rel).is_file():
+                return parent / rel
+    return root / "code" / "rust" / "Cargo.toml"
+
+
 def default_ravera_dfm_dossier_path() -> Path:
     """Locate dag/derivations/evidence/ravera_dfm/dossier.json."""
     rel = Path("dag") / "derivations" / "evidence" / "ravera_dfm" / "dossier.json"
@@ -189,7 +206,7 @@ def _resolve_package_binary_command(
             DomainError("MISSING_CARGO_MANIFEST", "Could not locate code/rust/Cargo.toml"),
             refusal=True,
         )
-    manifest = (root / "code" / "rust" / "Cargo.toml") if cargo_manifest is None else cargo_manifest
+    manifest = _default_manifest(package, root) if cargo_manifest is None else cargo_manifest
     if prefer_prebuilt:
         binary = resolve_rust_binary(binary_name, repo_root=root)
         if binary is not None:
@@ -334,7 +351,7 @@ def run_rust_crate_tests(
             DomainError("MISSING_CARGO_MANIFEST", "Could not locate code/rust/Cargo.toml"),
             refusal=True,
         )
-    manifest = (root / "code" / "rust" / "Cargo.toml") if cargo_manifest is None else cargo_manifest
+    manifest = _default_manifest(package, root) if cargo_manifest is None else cargo_manifest
     if not manifest.is_file():
         return Err(
             DomainError("MISSING_CARGO_MANIFEST", f"Cargo manifest not found: {manifest}"),

@@ -901,7 +901,7 @@ def test_p_f1_t2_03_tier_d_and_non_gr_crates_excluded_from_gr_l1(exp_root: Path)
     for stem in _TIER_D_QUARANTINED_STEMS:
         assert stem in triage, f"Expected Tier D scaffold {stem!r} documented as quarantined"
     src_text = "\n".join(
-        p.read_text(encoding="utf-8") for p in sorted((exp_root / "src" / "gr_l1").rglob("*.py"))
+        p.read_text(encoding="utf-8") for p in sorted((exp_root / "code" / "python").rglob("*.py"))
     )
     for mod in _NON_GR_OUT_OF_SCOPE_MODULES:
         assert mod not in src_text, f"Out-of-scope module {mod!r} leaked into src/gr_l1"
@@ -1775,7 +1775,7 @@ def test_p_t4_05_full_governance_clean_arch_ruff_mypy_quality_gate_and_provenanc
     ast_violations = e2e.check_domain_purity_ast(exp_root)
     assert not ast_violations, "Clean Architecture violations:\n" + "\n".join(ast_violations)
 
-    ruff_proc = e2e.run_ruff_check(["src", "code/tests"], cwd=exp_root)
+    ruff_proc = e2e.run_ruff_check(["code/python"], cwd=exp_root)
     assert ruff_proc.returncode == 0, f"ruff failed:\n{ruff_proc.stdout}\n{ruff_proc.stderr}"
 
     mypy_proc = e2e.run_mypy_check(["src/gr_l1/domain", "src/gr_l1/application"], cwd=exp_root)

@@ -57,7 +57,7 @@ def _gmat(rows: list[list[tuple[int, int]]]) -> BasicMatrix[GaussianRational]:
 
 def test_presheaf_package_contains_zero_float_or_numpy_imports_and_literals() -> None:
     """Enforce zero float/complex literals and zero numpy/cmath imports in domain/presheaf."""
-    presheaf_dir = Path(__file__).resolve().parents[3] / "src" / "gr_l1" / "domain" / "presheaf"
+    presheaf_dir = Path(__file__).resolve().parents[1] / "domain" / "presheaf"
     py_files = sorted(presheaf_dir.glob("*.py"))
     assert {p.name for p in py_files} >= {
         "__init__.py",

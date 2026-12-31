@@ -85,7 +85,7 @@ def exp_root() -> Path:
 @pytest.fixture(scope="session")
 def repo_root(exp_root: Path) -> Path:
     """Return ``omega_codex`` repository root and verify AGENTS.md."""
-    root = exp_root.parents[3]
+    root = exp_root.parents[1]
     if not (root / "AGENTS.md").is_file():
         raise AssertionError(f"Expected AGENTS.md under {root}")
     return root
@@ -125,9 +125,9 @@ def py312_command() -> list[str]:
     """Resolve the Python 3.12 executable command on Windows/POSIX."""
     if shutil.which("py"):
         return ["py", "-3.12"]
-    if sys.version_info[:2] == (3, 12):
+    if sys.version_info[:2] >= (3, 12):
         return [sys.executable]
-    raise AssertionError("Python 3.12 interpreter ('py -3.12') is required but unavailable")
+    raise AssertionError("Python 3.12 or later ('py -3.12') is required but unavailable")
 
 
 def build_clean_env(
@@ -327,8 +327,8 @@ def invoke_entrypoint_subprocess(
     env_overrides: dict[str, str] | None = None,
     temp_dir: Path | None = None,
 ) -> subprocess.CompletedProcess[str]:
-    """Invoke ``py -3.12 -m gr_l1.entrypoints.<module_name>`` with src PYTHONPATH."""
-    overrides = {"PYTHONPATH": str(exp_root / "src")}
+    """Invoke ``py -3.12 -m gr_l1.entrypoints.<module_name>``."""
+    overrides: dict[str, str] = {}
     if env_overrides:
         overrides.update(env_overrides)
     return run_py312(
@@ -368,7 +368,7 @@ def check_domain_purity_ast(exp_root: Path) -> list[str]:
             "source_modules", []
         ):
             forbidden.extend(contract.get("forbidden_modules", []))
-    domain_dir = exp_root / "src" / "gr_l1" / "domain"
+    domain_dir = exp_root / "code" / "python" / "domain"
     violations: list[str] = []
     for py_file in sorted(domain_dir.rglob("*.py")):
         tree = ast.parse(py_file.read_text(encoding="utf-8"), filename=str(py_file))
@@ -462,25 +462,7 @@ def require_module_any(
 def load_regge_4d_fixture(repo_root: Path) -> dict[str, Any]:
     """Load the Rust 4D Regge receipt fixture JSON."""
     candidates = (
-        repo_root
-        / "code"
-        / "rust"
-        / "sciences"
-        / "physics"
-        / "relativity"
-        / "general_relativity"
-        / "fixtures"
-        / "regge_4d_receipt.json",
-        repo_root
-        / "code"
-        / "rust"
-        / "src"
-        / "sciences"
-        / "physics"
-        / "relativity"
-        / "general_relativity"
-        / "fixtures"
-        / "regge_4d_receipt.json",
+        repo_root / "atlas/ANA-200-SR-GR/code/rust/fixtures/regge_4d_receipt.json",
     )
     for fixture in candidates:
         if fixture.is_file():

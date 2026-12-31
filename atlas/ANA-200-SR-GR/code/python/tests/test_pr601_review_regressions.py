@@ -6,6 +6,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import copy
+import importlib
 import importlib.util
 import json
 import math
@@ -23,7 +24,6 @@ from gr_l1.domain.regge.ponzano_regge import (
 
 _EXP_ROOT = Path(__file__).resolve().parents[3]
 _NC_DIR = _EXP_ROOT / "algebraic_quantization_of_gravity_from_the_null_cone"
-_SPEC_DIR = _EXP_ROOT / "speculative"
 
 
 def _load_null_cone_checks():
@@ -37,18 +37,8 @@ def _load_null_cone_checks():
 
 
 def _load_speculative_pkg():
-    if "speculative" in sys.modules:
-        return sys.modules["speculative"]
-    spec = importlib.util.spec_from_file_location(
-        "speculative",
-        _SPEC_DIR / "__init__.py",
-        submodule_search_locations=[str(_SPEC_DIR)],
-    )
-    assert spec is not None and spec.loader is not None
-    mod = importlib.util.module_from_spec(spec)
-    sys.modules["speculative"] = mod
-    spec.loader.exec_module(mod)
-    return mod
+    """The speculative suite is the top level of `gr_l1` since the move to code/python."""
+    return importlib.import_module("gr_l1")
 
 
 def _load_build_records():

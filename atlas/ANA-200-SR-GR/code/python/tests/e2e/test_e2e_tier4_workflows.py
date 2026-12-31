@@ -392,7 +392,6 @@ def test_t4_w7_entrypoints_cli_quarantine_and_alpha_wall_workflow(
     p_plot = e2e.run_py312(
         ["-c", script],
         cwd=exp_root,
-        env_overrides={"PYTHONPATH": str(exp_root / "src")},
         temp_dir=tmp_path,
     )
     assert p_plot.returncode == 0, f"claim_vs_reality failed:\n{p_plot.stdout}\n{p_plot.stderr}"
@@ -427,7 +426,6 @@ def test_t4_w7_entrypoints_cli_quarantine_and_alpha_wall_workflow(
     p_nb_ok = e2e.run_py312(
         ["-c", nb_script],
         cwd=exp_root,
-        env_overrides={"PYTHONPATH": str(exp_root / "src")},
         temp_dir=tmp_path,
     )
     assert p_nb_ok.returncode == 0, (
@@ -471,7 +469,7 @@ def test_t4_w8_clean_arch_ast_ruff_mypy_docs_ps1_and_custody(
         ast_violations
     )
 
-    ruff_proc = e2e.run_ruff_check(["src", "code/tests"], cwd=exp_root)
+    ruff_proc = e2e.run_ruff_check(["code/python"], cwd=exp_root)
     assert ruff_proc.returncode == 0, f"ruff check failed:\n{ruff_proc.stdout}\n{ruff_proc.stderr}"
 
     mypy_proc = e2e.run_mypy_check(["src/gr_l1/domain", "src/gr_l1/application"], cwd=exp_root)

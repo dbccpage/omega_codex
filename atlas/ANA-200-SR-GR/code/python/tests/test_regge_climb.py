@@ -46,9 +46,7 @@ def _imported(path: Path) -> set[str]:
 
 def test_regge_climb_has_no_illegal_imports() -> None:
     src = (
-        Path(__file__).resolve().parents[3]
-        / "src"
-        / "gr_l1"
+        Path(__file__).resolve().parents[1]
         / "domain"
         / "regge"
         / "climb.py"

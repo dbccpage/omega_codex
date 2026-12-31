@@ -12,7 +12,7 @@
 
 use super::manifold::{ManifoldError, PentatopeChart, SimplicialManifold4D};
 use super::permute::lex_permutations_4;
-use linear_algebra::regge_exact::q_i64;
+use crate::regge_exact::q_i64;
 use num_rational::BigRational;
 
 /// Orthogonal corner pentatope on

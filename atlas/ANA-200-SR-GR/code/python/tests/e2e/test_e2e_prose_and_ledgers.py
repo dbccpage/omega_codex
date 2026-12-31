@@ -338,7 +338,7 @@ def test_f1_t1_workspace_docs_and_ps1_valid(exp_root: Path) -> None:
     code_readme = _read(exp_root / "code" / "README.md")
     assert "py -3.12" in ps1, "run_notebook.ps1 must invoke 'py -3.12' instead of bare 'python'"
     assert "gr_l1.entrypoints.run_notebook" in ps1 or (
-        exp_root / "src" / "gr_l1" / "entrypoints" / "run_notebook.py"
+        exp_root / "code" / "python" / "entrypoints" / "run_notebook.py"
     ).is_file(), "run_notebook.ps1 must target existing gr_l1.entrypoints.run_notebook"
     assert "$PSScriptRoot\\run_notebook.py" not in ps1, (
         "run_notebook.ps1 must not point to nonexistent code/run_notebook.py"

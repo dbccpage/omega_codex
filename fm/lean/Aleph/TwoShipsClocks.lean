@@ -1,7 +1,7 @@
 /-!
 # Two gravitating clocks: the mixed phase and the reunion score
 
-Finite exact companion of the Rust crate `src/physics/relativity/two_ships`
+Finite exact companion of the Rust crate `atlas/ANA-200-SR-GR/code/rust/src/two_ships`
 (claims TS-C-01–12 of `atlas/ANA-200-SR-GR/paper.md`). Two clocks each carry one energy bit. A joint phase acts
 only when both bits are high.
 

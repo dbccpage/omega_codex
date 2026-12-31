@@ -2887,15 +2887,15 @@ def test_t4_05_clean_architecture_zero_float_zero_assert_and_claim_hygiene(
     ast_violations = e2e.check_domain_purity_ast(exp_root)
     assert not ast_violations, "Clean Architecture violations:\n" + "\n".join(ast_violations)
 
-    presheaf_files = sorted((exp_root / "src" / "gr_l1" / "domain" / "presheaf").glob("*.py"))
+    presheaf_files = sorted((exp_root / "code" / "python" / "domain" / "presheaf").glob("*.py"))
     strict_exact = presheaf_files + [
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "lorentz_norm.py",
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "conformal_descent.py",
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "kasner.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "lorentz_norm.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "conformal_descent.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "kasner.py",
     ]
     intrinsic_compat = [
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "lorentzian_regge.py",
-        exp_root / "src" / "gr_l1" / "domain" / "regge" / "cauchy_sandwich.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "lorentzian_regge.py",
+        exp_root / "code" / "python" / "domain" / "regge" / "cauchy_sandwich.py",
     ]
     m_targets = [
         "src/gr_l1/domain/regge/lorentzian_regge.py",

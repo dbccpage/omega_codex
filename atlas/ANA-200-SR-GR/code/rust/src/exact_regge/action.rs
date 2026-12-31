@@ -15,7 +15,7 @@
 #![forbid(unsafe_code)]
 
 use super::manifold::{ManifoldError, SimplicialManifold4D};
-use linear_algebra::regge_exact::{cayley_menger, q_i64, q_zero};
+use crate::regge_exact::{cayley_menger, q_i64, q_zero};
 use num_rational::BigRational;
 use num_traits::Zero;
 use std::cmp::Ordering;
@@ -286,7 +286,7 @@ impl BoundaryRecord75d79d49 {
 #[cfg(test)]
 mod tests {
     use super::defect_bound_holds;
-    use linear_algebra::regge_exact::{q_i64, q_ratio};
+    use crate::regge_exact::{q_i64, q_ratio};
 
     #[test]
     fn defect_bound_holds_on_exact_rationals() {
