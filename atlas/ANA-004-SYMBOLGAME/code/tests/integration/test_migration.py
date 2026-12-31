@@ -1,4 +1,5 @@
 """Scenario G: a legacy generated contract and what replaced it."""
+import hashlib
 import json
 from pathlib import Path
 
@@ -26,9 +27,26 @@ def test_every_retained_contract_yaml_loads():
     assert len(paths) >= 181
 
 
-def test_the_ledger_accounts_for_every_deleted_twin():
+def test_the_ledger_accounts_for_every_retired_module():
     ledger = json.loads((CODE / "contract_migration.json").read_text())
-    assert len(ledger["entries"]) == ledger["twins_deleted"] == 181
+    assert len(ledger["entries"]) == ledger["retirement"]["count"] == 181
     for entry in ledger["entries"]:
-        assert not (ROOT / entry["original_path"]).exists()
-        assert (ROOT / entry["replacement"][0]).is_file()
+        assert entry["data_equal"]
+        assert not (ROOT / entry["retired"]).exists()
+        kept = (ROOT / entry["kept"]).read_bytes()
+        assert hashlib.sha256(kept).hexdigest() == entry["kept_sha256"], entry["kept"]
+
+
+def test_a_missing_contract_id_stays_missing():
+    """One retired class filled in 'urn:omega:unnamed'. The replacement says None."""
+    ledger = json.loads((CODE / "contract_migration.json").read_text())
+    unnamed = []
+    for entry in ledger["entries"]:
+        data = yaml.safe_load((ROOT / entry["kept"]).read_text())
+        if "contract_id" not in data:
+            unnamed.append(entry)
+            assert ContractDescriptor.model_validate(data).contract_id is None
+    assert [e["retired"] for e in unnamed] == ["docs/pcc_obstruction_contract.py"]
+    assert [e["retired"] for e in ledger["entries"] if e["differences"]] == ["docs/pcc_obstruction_contract.py"]
+    data = yaml.safe_load((ROOT / unnamed[0]["kept"]).read_text())
+    assert data["packet_id"] == "urn:omega:packet:omega:pcc_obstruction:v1.0.0", "its real name is here"

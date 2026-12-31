@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Mechanical Phase 1 inventory. Run from the repository root:
+"""Mechanical inventory of this folder and the five related trees. From the repository root:
 
-    python3 -I atlas/ANA-004-SYMBOLGAME/code/tools/inventory.py <base-revision>
+    python3 -I atlas/ANA-004-SYMBOLGAME/code/tools/inventory.py b84017a30dc06f391e22760d94424195836d0e05
 
-Reads files at <base-revision> through git, so the result does not depend on
-later edits. It records facts a script can establish. It does not judge meaning.
+Writes about 33,000 lines under code/target/inventory/, which git ignores: the
+files are read from <base-revision>, so anyone can rebuild them and nobody has
+to maintain them. What a person found by reading is in tools/rust_findings.json
+and is merged in. The script records facts it can establish; it does not judge
+meaning.
 """
 import collections, hashlib, json, re, subprocess, sys
 
@@ -13,7 +16,7 @@ ROOT = "atlas/ANA-004-SYMBOLGAME"
 CODE = ROOT + "/code/"
 EXTERNAL = ["omega_engine_pfp", "omega_engine_woland", "omega_engine_operads",
             "omega_engine_eis", "omega_engine_pciv"]
-OUT = ROOT + "/code/audit/"
+OUT = ROOT + "/code/target/inventory/"
 
 
 def git(*a):
@@ -142,7 +145,7 @@ def main():
                "note": "Files under code/src and code/tests are read from the working tree; the rest from base_revision. self_description quotes the file header and is not checked. Declaration lists are extracted by regular expression. Entries with UNRESOLVED disposition were inventoried but not read for meaning.",
                "count": len(rust),
                "dispositions": dict(collections.Counter(r["proposed_disposition"] for r in rust)),
-               "files": rust}, open(ROOT + "/code/rust_audit.json", "w"), indent=1)
+               "files": rust}, open(OUT + "rust_audit.json", "w"), indent=1)
     print(len(files), "local;", sum(sum(v.values()) for v in cats.values()), "external;", len(rust), "rust")
 
 
