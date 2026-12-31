@@ -2,6 +2,20 @@
 
 **AuthorityEffect:** None.
 
+## 1.16 — Interface modes
+
+**Added.** The paper's section 5 and ledger ANM-167–173 describe product-mode covers,
+lower bounds, disjoint covers, substitution, forests, partial maps and finite search in
+[InterfaceModes.lean](lean4/InterfaceModes.lean), at main commit
+[`79ac38c7251dfd2722c2469190904f4c055648ab`](https://github.com/dbccpage/omega_codex/blob/79ac38c7251dfd2722c2469190904f4c055648ab/atlas/000-ANOMALON/lean4/InterfaceModes.lean).
+The Aleph note distinguishes the formal interface cost from an interpretation of acquisition.
+ANM-159–166 are used on main; they are not reassigned here.
+
+**Verification boundary.** The declarations were read against the source, but Lean and the
+printed axiom dependencies were not independently run for this update. The seven additions
+are marked `LEAN_SOURCE`; previous build and audit receipts are not extended to them. No
+complexity or empirical claim is made.
+
 ## 1.15 (2026-12-31)
 
 **Corrected.** ANM-134 to ANM-153 were compared with their Lean statements. No theorem is wrong. Two sentences were false as
