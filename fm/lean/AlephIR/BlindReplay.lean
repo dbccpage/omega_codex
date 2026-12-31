@@ -812,6 +812,26 @@ def elabProof (src : String) (us : List Name) (ty : Expr) : TermElabM Expr := do
   if e.hasMVar || e.hasFVar then throwError "replacement-proof-incomplete"
   return e
 
+/-- Rename universe parameters without touching the level algebra.
+`Expr.instantiateLevelParams` rebuilds every `max`/`imax` it passes through
+with the simplifying constructors, so `Sort (max 1 (u_2+1))` comes back as
+`Sort (v+1)`: equal levels, different expressions. A structural comparison
+after renaming must not see that (phase 10.1F, `Aleph.ImageFactor.SubtypeImage`). -/
+partial def renameLevelExact (m : List (Name × Level)) : Level → Level
+  | .zero => .zero
+  | .succ l => .succ (renameLevelExact m l)
+  | .max a b => .max (renameLevelExact m a) (renameLevelExact m b)
+  | .imax a b => .imax (renameLevelExact m a) (renameLevelExact m b)
+  | .param n => (m.lookup n).getD (.param n)
+  | l => l
+
+def renameLevelsExact (e : Expr) (us : List Name) (vs : List Level) : Expr :=
+  let m := us.zip vs
+  e.replace fun
+    | .sort l => some (.sort (renameLevelExact m l))
+    | .const n ls => some (.const n (ls.map (renameLevelExact m)))
+    | _ => none
+
 /-- Erase binder names in the oracle's canonical encoding (same as `eraseNames`). -/
 partial def eraseJsonNames : Json → Json
   | .arr #[.str "lam", _, bi, t, b] => .arr #["lam", .null, bi, eraseJsonNames t, eraseJsonNames b]
@@ -1055,7 +1075,7 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
         -- the kernel generated this constant from the replayed block; the
         -- archive statement must be it, modulo binder and universe names
         ci.levelParams.length == us.length &&
-          (match FaithfulExpr.ofExpr (ci.type.instantiateLevelParams ci.levelParams (us.map Level.param)) with
+          (match FaithfulExpr.ofExpr (renameLevelsExact ci.type ci.levelParams (us.map Level.param)) with
            | .ok f => eraseNames f == eraseNames tyF
            | .error _ => false)
       else if o.proof == "statement" && !isBlock then ci.value?.any (·.equal ty) else ci.type.equal ty
@@ -1108,7 +1128,7 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
               match decodeBinderName u with
               | .ok f => olsN := olsN.push (FName.toName f)
               | .error e => oracleMismatch := oracleMismatch.push e
-          let renamed := ty.instantiateLevelParams us (olsN.toList.map Level.param)
+          let renamed := renameLevelsExact ty us (olsN.toList.map Level.param)
           match FaithfulExpr.ofExpr renamed, (ent.getObjVal? "type").toOption with
           | .ok f, some oj =>
             unless eraseJsonNames oj == (eraseNames f).json do
@@ -1120,7 +1140,7 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
             match env.find? targetName |>.bind (·.value? (allowOpaque := true)) with
             | none => oracleMismatch := oracleMismatch.push s!"{targetName}: no value"
             | some v =>
-              match FaithfulExpr.ofExpr (v.instantiateLevelParams us (olsN.toList.map Level.param)),
+              match FaithfulExpr.ofExpr (renameLevelsExact v us (olsN.toList.map Level.param)),
                     (ent.getObjVal? "value").toOption with
               | .ok fv, some ov =>
                 unless fv.json == ov do oracleMismatch := oracleMismatch.push s!"{targetName}: value"
