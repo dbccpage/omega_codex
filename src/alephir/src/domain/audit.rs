@@ -120,6 +120,10 @@ pub struct AuditDecl {
     /// Build identity of the record ([`decl_identity`]); `None` when the
     /// record lacks a part it needs.
     pub identity: Option<String>,
+    /// The type is a bare universe (`Sort u`, `Type`, `Prop`): a cluster of
+    /// such declarations is structurally legitimate but says nothing about
+    /// their mathematics (phase 10.1C).
+    pub type_is_sort: bool,
 }
 
 impl AuditDecl {
@@ -153,6 +157,12 @@ impl AuditDecl {
             deps,
             attrs: AttrFacts::from_record(record),
             identity: decl_identity(record),
+            type_is_sort: record
+                .get("type_tree")
+                .and_then(Value::as_array)
+                .and_then(|a| a.first())
+                .and_then(Value::as_str)
+                == Some("sort"),
         }
     }
 }
@@ -239,6 +249,93 @@ pub struct DupCluster {
     /// Kept member: standard-only axioms first, then elaboration
     /// attributes, then most reverse dependents, then name.
     pub representative: String,
+    /// What equal statement keys mean for this cluster (phase 10.1C), see
+    /// [`ClusterClass`]; clusters are ranked by it before size.
+    #[serde(default)]
+    pub class: String,
+}
+
+/// Cluster classes in ranking order (phase 10.1C). Only theorem clusters say
+/// "the same proposition is stated twice"; equal types of definitions do not
+/// say the definitions behave alike (their values were not compared).
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub enum ClusterClass {
+    /// Every member a user-named theorem, in two or more modules.
+    CrossModuleTheorem,
+    /// Every member a user-named theorem, all in one module.
+    SameModuleTheorem,
+    /// Some member is a definition (or opaque): equal types only.
+    DefinitionType,
+    /// Some member is an auxiliary or generated name.
+    GeneratedAuxiliary,
+    /// The common type is a bare universe.
+    TrivialType,
+}
+
+impl ClusterClass {
+    pub fn as_str(self) -> &'static str {
+        match self {
+            ClusterClass::CrossModuleTheorem => "cross-module-theorem",
+            ClusterClass::SameModuleTheorem => "same-module-theorem",
+            ClusterClass::DefinitionType => "definition-type-only",
+            ClusterClass::GeneratedAuxiliary => "generated-auxiliary",
+            ClusterClass::TrivialType => "trivial-type",
+        }
+    }
+    pub fn rank_of(s: &str) -> u8 {
+        match s {
+            "cross-module-theorem" => 0,
+            "same-module-theorem" => 1,
+            "definition-type-only" => 2,
+            "generated-auxiliary" => 3,
+            _ => 4,
+        }
+    }
+}
+
+/// A name component that marks an auxiliary or compiler-made declaration
+/// (`_proof_1`, `match_2`, `eq_1`, `proof_3`, `_private`, numeric).
+pub fn is_auxiliary_name(name: &str) -> bool {
+    name.split('.').any(|c| {
+        c.starts_with('_')
+            || c.starts_with("match_")
+            || c.starts_with("proof_")
+            || c.starts_with("eq_")
+            || c.parse::<u64>().is_ok()
+    })
+}
+
+/// Auxiliary name, or a compiler-made companion by its last component
+/// (`T.mk.inj`, `T.mk.injEq`, `C.mk.congr_simp`, `T.rec`, ...).
+pub fn is_generated_name(name: &str) -> bool {
+    let last = name.rsplit('.').next().unwrap_or(name);
+    is_auxiliary_name(name) || GENERATED_SUFFIXES.contains(&last) || last == "congr_simp"
+}
+
+/// Class of a cluster from its user-named members: generated companions
+/// (which may share a user theorem's statement) neither make nor break a
+/// theorem class; with fewer than two user-named members it is generated.
+pub fn classify_cluster(members: &[&AuditDecl]) -> ClusterClass {
+    if members.iter().any(|d| d.type_is_sort) {
+        return ClusterClass::TrivialType;
+    }
+    let user: Vec<&&AuditDecl> = members.iter().filter(|d| !is_generated_name(&d.name)).collect();
+    if user.len() < 2 {
+        return ClusterClass::GeneratedAuxiliary;
+    }
+    // Phase 10.1C: the class follows the user-named theorems. A definition
+    // sharing their type (an `abbrev` alias of a theorem, say) does not hide a
+    // theorem duplicate; it stays a member of the cluster.
+    let thms: Vec<&&&AuditDecl> = user.iter().filter(|d| d.kind == "theorem").collect();
+    if thms.len() < 2 {
+        return ClusterClass::DefinitionType;
+    }
+    let mods: BTreeSet<&str> = thms.iter().map(|d| d.module.as_str()).collect();
+    if mods.len() >= 2 {
+        ClusterClass::CrossModuleTheorem
+    } else {
+        ClusterClass::SameModuleTheorem
+    }
 }
 
 /// Facts used to choose a representative.
@@ -257,14 +354,20 @@ pub fn dup_clusters(decls: &[AuditDecl], rev: &RevIndex, facts: &RepFacts<'_>) -
         .into_iter()
         .filter(|(_, m)| m.len() >= 2)
         .map(|(k, mut m)| {
+            let class = classify_cluster(&m);
+            // Review of #1901: a theorem cluster is represented by a theorem,
+            // never by a definition that shares its type.
+            let theorem_class = matches!(class, ClusterClass::CrossModuleTheorem | ClusterClass::SameModuleTheorem);
             m.sort_by(|a, b| {
-                let ka = (!(facts.clean)(&a.name), a.attrs.elaboration.is_empty(), usize::MAX - rev.count(&a.name));
-                let kb = (!(facts.clean)(&b.name), b.attrs.elaboration.is_empty(), usize::MAX - rev.count(&b.name));
+                // Phase 10.1C: a user-named member represents before a generated one.
+                let ka = (theorem_class && a.kind != "theorem", is_generated_name(&a.name), !(facts.clean)(&a.name), a.attrs.elaboration.is_empty(), usize::MAX - rev.count(&a.name));
+                let kb = (theorem_class && b.kind != "theorem", is_generated_name(&b.name), !(facts.clean)(&b.name), b.attrs.elaboration.is_empty(), usize::MAX - rev.count(&b.name));
                 ka.cmp(&kb).then_with(|| a.name.cmp(&b.name))
             });
             let tkeys: BTreeSet<&str> = m.iter().filter_map(|d| d.type_key.as_deref()).collect();
             let mods: BTreeSet<&str> = m.iter().map(|d| d.module.as_str()).collect();
             DupCluster {
+                class: class.as_str().to_owned(),
                 key: k.to_owned(),
                 representative: m[0].name.clone(),
                 distinct_type_keys: tkeys.len(),
@@ -273,7 +376,14 @@ pub fn dup_clusters(decls: &[AuditDecl], rev: &RevIndex, facts: &RepFacts<'_>) -
             }
         })
         .collect();
-    out.sort_by(|a, b| b.members.len().cmp(&a.members.len()).then_with(|| a.key.cmp(&b.key)));
+    // Phase 10.1C: rank by class first (cross-module theorems lead), then
+    // size, then key. Lower classes stay in the list for other analyses.
+    out.sort_by(|a, b| {
+        ClusterClass::rank_of(&a.class)
+            .cmp(&ClusterClass::rank_of(&b.class))
+            .then_with(|| b.members.len().cmp(&a.members.len()))
+            .then_with(|| a.key.cmp(&b.key))
+    });
     out
 }
 
@@ -772,7 +882,59 @@ mod tests {
                 not_queried: vec!["user attributes".into()],
             },
             identity: Some(format!("id-{name}")),
+            type_is_sort: false,
         }
+    }
+
+    fn in_mod(name: &str, module: &str, kind: &str, key: &str) -> AuditDecl {
+        AuditDecl { module: module.into(), ..decl(name, kind, Some(key), &[], &[]) }
+    }
+
+    #[test]
+    fn phase_10_1c_cluster_classes_rank_theorems_first() {
+        let mut ty = in_mod("A.T", "M1", "def", "kT", );
+        ty.type_is_sort = true;
+        let mut ty2 = in_mod("B.T", "M2", "def", "kT");
+        ty2.type_is_sort = true;
+        let decls = vec![
+            ty, ty2,                                                     // 2 members, trivial type
+            in_mod("A.d", "M1", "def", "kD"), in_mod("B.d", "M2", "def", "kD"),  // definitions
+            in_mod("A.t", "M1", "theorem", "kX"), in_mod("B.t", "M2", "theorem", "kX"),
+            in_mod("A.mk.congr_simp", "M1", "theorem", "kG"), in_mod("A.mk.congr_simp", "M2", "theorem", "kG"),
+            in_mod("A.s", "M1", "theorem", "kS"), in_mod("A.s2", "M1", "theorem", "kS"),
+            // a user pair plus a generated companion stays a theorem cluster,
+            // and the representative is user-named
+            in_mod("C.mk.inj", "M3", "theorem", "kU"), in_mod("C.u", "M1", "theorem", "kU"), in_mod("D.u", "M2", "theorem", "kU"),
+            // an `abbrev` alias of a theorem does not hide the theorem pair
+            in_mod("E.alias", "M1", "def", "kA"), in_mod("E.a", "M1", "theorem", "kA"), in_mod("F.a", "M2", "theorem", "kA"),
+        ];
+        let rev = rev_index(&decls);
+        let clean = |_: &str| true;
+        let cl = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
+        let classes: Vec<&str> = cl.iter().map(|c| c.class.as_str()).collect();
+        assert_eq!(
+            classes,
+            vec!["cross-module-theorem", "cross-module-theorem", "cross-module-theorem", "same-module-theorem", "definition-type-only",
+                 "generated-auxiliary", "trivial-type"]
+        );
+        assert_eq!(cl[0].members.len(), 3, "the 3-member theorem cluster leads on size");
+        assert!(cl.iter().any(|c| c.representative == "C.u"));
+        assert!(is_generated_name("X.mk.congr_simp") && is_generated_name("X._proof_1") && !is_generated_name("X.tally_inj"));
+    }
+
+    /// Review of #1901 (P2): a theorem cluster is represented by a theorem
+    /// even when a definition sharing the type sorts first by every other key.
+    #[test]
+    fn theorem_clusters_are_represented_by_a_theorem() {
+        let decls = vec![
+            in_mod("A.alias", "M1", "def", "k"), in_mod("B.t", "M1", "theorem", "k"), in_mod("C.t", "M2", "theorem", "k"),
+        ];
+        let rev = rev_index(&decls);
+        let clean = |_: &str| true;
+        let cl = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
+        assert_eq!(cl[0].class, "cross-module-theorem");
+        assert_eq!(cl[0].representative, "B.t");
+        assert_eq!(cl[0].members, vec!["B.t", "C.t", "A.alias"]);
     }
 
     fn row(l: &str, r: &str, promoted: bool, class: &str, axioms: &[&str]) -> Value {
@@ -991,6 +1153,14 @@ mod tests {
 /// definitional equality and is left out. `None` when the record lacks a
 /// part the identity needs (a definition without an extracted value).
 pub fn decl_identity(record: &Value) -> Option<String> {
+    // shared-dag/v1 (phase 10.1B): stream the same bytes from the table.
+    if let Some(obj) = record.as_object().filter(|o| o.contains_key("expr_nodes")) {
+        use crate::domain::shared_expr::{write_decl_identity, Sha256Writer};
+        let mut w = Sha256Writer(sha2::Sha256::new(), 0);
+        write_decl_identity(obj, &mut w).ok()??;
+        use sha2::Digest;
+        return Some(w.0.finalize().iter().map(|b| format!("{b:02x}")).collect());
+    }
     let kind = record.get("kind").and_then(Value::as_str)?;
     let levels = record.get("level_params").and_then(Value::as_array).map(Vec::len)?;
     let ty = record.get("type_tree")?;
@@ -1023,6 +1193,9 @@ pub struct ClosureBinding {
     pub compared: usize,
     /// Constants reached outside every non-toolchain loaded module.
     pub toolchain_constants: usize,
+    /// Auxiliary declarations bound through their module's identical shards.
+    #[serde(default)]
+    pub artifact_bound: usize,
     pub mismatches: Vec<String>,
 }
 
@@ -1037,7 +1210,29 @@ pub fn bind_closure(
     corpus: &BTreeMap<&str, Option<String>>,
     fresh: &BTreeMap<String, Value>,
 ) -> ClosureBinding {
-    let mut out = ClosureBinding { name: root.to_owned(), compared: 0, toolchain_constants: 0, mismatches: Vec::new() };
+    bind_closure_with(root, corpus, fresh, &BTreeSet::new())
+}
+
+/// [`bind_closure`], plus artifact-level binding (phase 10.1C): an auxiliary
+/// declaration (`_proof_1`, `match_2`, ... which the corpus export policy
+/// leaves out) reached in the replay environment is bound when its module's
+/// shards in the replay environment are byte-identical (SHA-256) to the shards
+/// the corpus was exported from (`artifact_bound_modules`): then every
+/// declaration of that module, the auxiliary ones included, is the corpus's.
+/// A user-named declaration missing from the corpus stays a mismatch.
+pub fn bind_closure_with(
+    root: &str,
+    corpus: &BTreeMap<&str, Option<String>>,
+    fresh: &BTreeMap<String, Value>,
+    artifact_bound_modules: &BTreeSet<String>,
+) -> ClosureBinding {
+    let mut out = ClosureBinding {
+        name: root.to_owned(),
+        compared: 0,
+        toolchain_constants: 0,
+        artifact_bound: 0,
+        mismatches: Vec::new(),
+    };
     let mut seen: BTreeSet<String> = BTreeSet::new();
     let mut stack = vec![root.to_owned()];
     while let Some(n) = stack.pop() {
@@ -1053,7 +1248,9 @@ pub fn bind_closure(
             continue;
         };
         let here = decl_identity(rec);
+        let rec_module = rec.get("module").and_then(Value::as_str).unwrap_or("");
         match corpus.get(n.as_str()) {
+            None if is_auxiliary_name(&n) && artifact_bound_modules.contains(rec_module) => out.artifact_bound += 1,
             None => out.mismatches.push(format!("{n}: reached in the replay environment but has no corpus record")),
             Some(None) => out.mismatches.push(format!("{n}: corpus record lacks the parts its identity needs")),
             Some(Some(id)) if here.as_deref() != Some(id.as_str()) => {

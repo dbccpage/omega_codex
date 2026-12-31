@@ -145,9 +145,24 @@ pub fn check_record_schema(obj: &Map<String, Value>) -> Result<i64, String> {
     if !missing.is_empty() {
         return Err(format!("export-ir-v2 record missing {missing:?}"));
     }
+    // shared-dag/v1 (phase 10.1B): trees are null and the node table carries
+    // the expressions; the table itself is checked by `SharedView::of`.
+    let shared = obj.contains_key("expr_encoding") || obj.contains_key("expr_nodes");
     for (f, ty) in FIELDS {
+        if shared && matches!(*f, "type_tree" | "body_tree") {
+            if !obj[*f].is_null() {
+                return Err(format!("shared record: {f} must be null"));
+            }
+            continue;
+        }
         if !type_ok(&obj[*f], *ty) {
             return Err(format!("export-ir-v2 field {f} has wrong type"));
+        }
+    }
+    if shared {
+        let view = crate::domain::shared_expr::SharedView::of(obj).map_err(|e| e.refusal().detail)?;
+        if view.body_root.is_some() != (obj["body_status"].as_str() == Some("extracted")) {
+            return Err("body_root present iff body_status is extracted".into());
         }
     }
     if obj["schema"].as_str() != Some(RECORD_SCHEMA) {
@@ -159,7 +174,7 @@ pub fn check_record_schema(obj: &Map<String, Value>) -> Result<i64, String> {
     str_in(obj, "deps_value_status", DEPS_VALUE_STATUSES)?;
     str_in(obj, "safety", SAFETIES)?;
     let body_status = obj["body_status"].as_str();
-    if !obj["body_tree"].is_null() != (body_status == Some("extracted")) {
+    if !shared && !obj["body_tree"].is_null() != (body_status == Some("extracted")) {
         return Err("body_tree present iff body_status is extracted".into());
     }
     if obj["kind_status"].as_str() == Some("public-stub-unresolved")
@@ -235,7 +250,7 @@ mod tests {
             let got = check_record_schema(record.as_object().unwrap());
             let name = case["name"].as_str().unwrap();
             match case["expect"].as_str().unwrap() {
-                "accept" => assert!(got.is_ok(), "{name}: {got:?}"),
+                "accept" | "accept-rust-only" => assert!(got.is_ok(), "{name}: {got:?}"),
                 _ => assert!(got.is_err(), "{name}: accepted"),
             }
         }

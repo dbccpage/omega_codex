@@ -79,6 +79,8 @@ pub struct ExportPoolConfig {
     pub toolchain_libdir: Option<PathBuf>,
     pub jobs: usize,
     pub include_proofs: bool,
+    /// `--shared-exprs` (phase 10.1B): records carry a shared node table.
+    pub shared_exprs: bool,
     pub max_decls: Option<usize>,
     pub timeout_s: u64,
     pub path_prefix: Option<String>,
@@ -695,11 +697,14 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
     let artifact_root = fs::canonicalize(&cfg.olean_root)
         .map_err(|e| EngineError::new("io-error", format!("{}: {e}", cfg.olean_root.display())))?;
     let toolchain = resolve_toolchain(cfg)?;
+    // The shared encoding is part of the settings only when asked for, so an
+    // existing tree pool keeps its settings string (and its reuse).
     let settings = format!(
-        "include_proofs={};max={}",
+        "include_proofs={};max={}{}",
         cfg.include_proofs,
         cfg.max_decls
-            .map_or("default".to_owned(), |m| m.to_string())
+            .map_or("default".to_owned(), |m| m.to_string()),
+        if cfg.shared_exprs { ";expr_encoding=shared-dag/v1" } else { "" }
     );
     let timeout_s = cfg.timeout_s.max(1);
     let mut report = ExportPoolReport {
@@ -998,9 +1003,24 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         exporter: cfg.exporter.clone(),
         lean_path: artifact_root.to_string_lossy().into_owned(),
         include_proofs: cfg.include_proofs,
+        shared_exprs: cfg.shared_exprs,
         max_decls: cfg.max_decls,
         timeout: Duration::from_secs(timeout_s),
     };
+    // Phase 10.1F: an olean written less than `RACY_WINDOW_NS` before its
+    // export starts fails the fence below ("artifact-changed-during-export"),
+    // so `lake build` followed at once by an export lost the changed module
+    // for that run. Wait (at most the window) until every pending artifact is
+    // older than the window instead.
+    let newest = pending
+        .iter()
+        .filter_map(|p| fs::metadata(&p.olean).ok().map(|m| mtime_ns(&m)))
+        .max()
+        .unwrap_or(0);
+    let wait_ns = newest.saturating_add(RACY_WINDOW_NS).saturating_add(50_000_000).saturating_sub(now_ns());
+    if wait_ns > 0 {
+        std::thread::sleep(Duration::from_nanos(u64::try_from(wait_ns.min(RACY_WINDOW_NS + 50_000_000)).unwrap_or(0)));
+    }
     let queue = Arc::new(Mutex::new(pending.into_iter().rev().collect::<Vec<_>>()));
     let (tx, rx) = mpsc::channel::<(Pending, i64, JobResult)>();
     std::thread::scope(|scope| -> Result<(), EngineError> {

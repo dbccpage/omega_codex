@@ -16,7 +16,7 @@ use crate::domain::expr::{canonical_json, node_content_key, ExprInterner, Struct
 use crate::domain::families::{self, FamilyKey, FamilyMetric, FamilyRepository};
 use crate::domain::ir_keys::{
     build_scope_parts, record_dep_pairs, BackfillReport, DeclarationSummary, DepHub, DepNodeInfo,
-    DependencyPairs, FamilyAnalysisReport, FamilyCluster, QueryFilter, CORPUS_CONTRACT_VERSION,
+    DependencyPairs, FamilyAnalysisReport, FamilyCluster, QueryFilter,
 };
 use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use crate::infrastructure::sqlite_ffi::{SqliteDb, Stmt, TxGuard};
@@ -26,6 +26,15 @@ use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::path::Path;
 
 /// SQLite `user_version` of the corpus store (moved from `domain::ir_keys`).
+
+/// The type tree of a stored record of either encoding (phase 10.1B). A
+/// shared type too large to expand reads as absent, the same as a record
+/// without a type: these readers skip such rows, as before.
+fn stored_type_tree(rec: &Value) -> Option<Value> {
+    let obj = rec.as_object()?;
+    crate::domain::shared_expr::type_tree_of(obj, crate::domain::shared_expr::DEFAULT_TREE_NODES).ok().flatten()
+}
+
 pub const SCHEMA_VERSION: i32 = 5;
 
 /// One active declaration row with its parsed export record.
@@ -631,11 +640,12 @@ impl CorpusStore {
         compiler_identity: &str,
         exporter_identity: &str,
         proof_body_policy: &str,
+        contract: &str,
         seen: usize,
         inserted: usize,
     ) -> Result<(), EngineError> {
         let tx = self.db.begin_immediate()?;
-        self.record_snapshot(snapshot_digest, compiler_identity, exporter_identity, proof_body_policy, seen, inserted)?;
+        self.record_snapshot(snapshot_digest, compiler_identity, exporter_identity, proof_body_policy, contract, seen, inserted)?;
         let mut up = self.db.prepare("UPDATE declaration SET pending_generation=NULL WHERE pending_generation=?")?;
         up.bind_i64(1, generation)?;
         let _ = up.step()?;
@@ -665,6 +675,7 @@ impl CorpusStore {
         compiler_identity: &str,
         exporter_identity: &str,
         proof_body_policy: &str,
+        contract: &str,
         seen: usize,
         inserted: usize,
     ) -> Result<(), EngineError> {
@@ -675,7 +686,7 @@ impl CorpusStore {
         snap.bind_text(2, compiler_identity)?;
         snap.bind_text(3, exporter_identity)?;
         snap.bind_text(4, crate::domain::expr::REPRESENTATION_VERSION)?;
-        snap.bind_text(5, CORPUS_CONTRACT_VERSION)?;
+        snap.bind_text(5, contract)?;
         snap.bind_text(6, proof_body_policy)?;
         snap.bind_i64(7, seen as i64)?;
         snap.bind_i64(8, inserted as i64)?;
@@ -1035,7 +1046,8 @@ impl CorpusStore {
                 if needs_sig || expected.as_ref().is_some_and(|deps| deps != &actual) {
                     declarations_scanned += 1;
                 }
-                if let Some(type_tree) = row.get("type_tree").filter(|_| needs_sig) {
+                let type_tree = if needs_sig { stored_type_tree(&row) } else { None };
+                if let Some(type_tree) = type_tree.as_ref() {
                     let sig = compute_sig(type_tree)?;
                     ins_sig.reset()?;
                     ins_sig.bind_i64(1, decl_id)?;
@@ -1120,7 +1132,7 @@ impl CorpusStore {
         let decls = rows.into_iter().filter_map(
             |(decl_id, kind, universe_count, skeleton_key, rec_json)| {
                 let rec = parse_json_bounded(&rec_json, MAX_JSON_DEPTH).ok()?;
-                let type_tree = rec.get("type_tree").cloned()?;
+                let type_tree = stored_type_tree(&rec)?;
                 Some(ConditionInput {
                     decl_id,
                     kind,
@@ -2259,7 +2271,7 @@ impl ConditionRepository for SqlConditionRepository<'_> {
         let Ok(rec) = parse_json_bounded(&st.col_text(1), MAX_JSON_DEPTH) else {
             return Ok(None);
         };
-        Ok(rec.get("type_tree").cloned().map(|type_tree| NormalMatch {
+        Ok(stored_type_tree(&rec).map(|type_tree| NormalMatch {
             decl_id: other_id,
             type_tree,
             universe_count: other_uc,

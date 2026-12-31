@@ -20,7 +20,7 @@ from gr_l1.domain.geometry.simplex import cayley_menger_volume_sq
 from gr_l1.domain.ports import OrthogonalPentatopeCheck, Regge4DReceipt
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
-_PAPER_RUST = Path(__file__).resolve().parents[4] / "rust"
+_PAPER_RUST = Path(__file__).resolve().parents[4] / "code" / "rust"
 _TEAMWORK_TMP_ANCHOR = Path(
     r"C:\Users\a343o\.gemini\antigravity\scratch\teamwork_tmp"
 )

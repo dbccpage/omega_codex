@@ -92,6 +92,12 @@ def _type_ok(value, allowed) -> bool:
 
 
 def _check_v2(record: dict) -> None:
+    if "expr_encoding" in record or "expr_nodes" in record:
+        # Phase 10.1B: shared node tables are read by the Rust engine only
+        # (aleph-ir); the Python readers expect trees.  Typed refusal, never a
+        # silent misread of a null tree.
+        raise UnsupportedRecordAuthority(
+            "unsupported-representation: shared-dag/v1 records are read by aleph-ir (Rust) only")
     missing = [f for f in V2_REQUIRED_FIELDS if f not in record]
     if missing:
         raise UnsupportedRecordAuthority(f"export-ir-v2 record missing {missing}")

@@ -39,7 +39,7 @@ no extra `LEAN_PATH` entry.
 
 Flags: `--include-proofs`, `--env-or-scan` (environment mode; a module whose import fails is scanned instead and its receipt says so in `environment_error`), `--include-internal` (auxiliary `_` names and private
 names), `--include-private` (private names only), `--max N`,
-`--max-body-nodes N`, `--hash-all-loaded` (SHA-256 every loaded declaration
+`--max-body-nodes N`, `--shared-exprs` (shared node table instead of trees, `shared-dag/v1`), `--hash-all-loaded` (SHA-256 every loaded declaration
 shard, not only the requested modules'), `--timings`, `--sysroot DIR`.
 
 ## Output
@@ -269,6 +269,120 @@ def treeWithStats (us : List Name) (e0 : Expr) : Json × TreeStats := Id.run do
 
 def tree (us : List Name) (e : Expr) : Json := (treeWithStats us e).1
 
+/-! ## Shared encoding (`shared-dag/v1`, ALEPHIR phase 10.1B)
+
+The same node vocabulary as the tree, but each distinct subterm is written once
+and referenced by its index in one node table (`expr_nodes`) shared by the type
+and the body of a record.  Children are written as node indices; a child always
+precedes its parent.  Identity of two subterms is `Expr.equal` (binder names and
+binder info included), never a hash: the hash only chooses the bucket.  Binder
+nodes carry their binder name as a last element (`Name.toString`, or the
+structured `nm` name under `--structured-names`), so the separate binder lists
+are not needed.  `Expr.mdata` is erased exactly as in the tree; expanding the
+table from a root gives the tree encoding back node for node (consumers check
+this; `decode(encode e) = tree e`).  `tree_stats` are the counts of that
+expanded tree, computed on the table. -/
+
+structure ExprKey where
+  e : Expr
+
+instance : BEq ExprKey := ⟨fun a b => a.e.equal b.e⟩
+instance : Hashable ExprKey := ⟨fun a => a.e.hash⟩
+
+/-- Counts of the expanded tree rooted at one node (as `TreeStats`). -/
+structure Agg where
+  size : Nat := 0
+  height : Nat := 0
+  mdata : Nat := 0
+  fvars : Nat := 0
+  mvars : Nat := 0
+
+structure SharedTable where
+  nodes : Array Json := #[]
+  memo : Std.HashMap ExprKey (Nat × Agg) := {}
+
+/-- Strip `mdata` wrappers, counting them. -/
+def stripMdata (e0 : Expr) : Expr × Nat := Id.run do
+  let mut e := e0
+  let mut n := 0
+  while true do
+    match e with
+    | .mdata _ i => e := i; n := n + 1
+    | _ => break
+  return (e, n)
+
+inductive SWork where
+  | visit (e : Expr)
+  | build (e : Expr)
+
+def binderNameJson (structured : Bool) (n : Name) : Json :=
+  if structured then nm n else toJson n.toString
+
+/-- Add `e0` (and its subterms) to the table; returns the root index and the
+expanded-tree counts of `e0`, its own `mdata` wrappers included. -/
+def SharedTable.add (tb0 : SharedTable) (us : List Name) (structured : Bool) (e0 : Expr) :
+    SharedTable × Nat × TreeStats := Id.run do
+  let mut tb := tb0
+  let (root, rootWrap) := stripMdata e0
+  let mut work : Array SWork := #[.visit root]
+  while true do
+    let some w := work.back? | break
+    work := work.pop
+    match w with
+    | .visit e =>
+      if tb.memo.contains ⟨e⟩ then continue
+      work := work.push (.build e)
+      match e with
+      | .app f x => work := work.push (.visit (stripMdata x).1) |>.push (.visit (stripMdata f).1)
+      | .lam _ t b _ | .forallE _ t b _ =>
+        work := work.push (.visit (stripMdata b).1) |>.push (.visit (stripMdata t).1)
+      | .letE _ t v b _ =>
+        work := work.push (.visit (stripMdata b).1) |>.push (.visit (stripMdata v).1)
+          |>.push (.visit (stripMdata t).1)
+      | .proj _ _ v => work := work.push (.visit (stripMdata v).1)
+      | _ => pure ()
+    | .build e =>
+      if tb.memo.contains ⟨e⟩ then continue
+      -- children are built: look them up (with the mdata wrappers on each edge)
+      let child := fun (c : Expr) => Id.run do
+        let (s, w) := stripMdata c
+        let (i, a) := tb.memo.getD ⟨s⟩ (0, {})
+        return (i, { a with mdata := a.mdata + w })
+      let leaf := fun (j : Json) (fv mv : Nat) => (j, ({ size := 1, height := 1, fvars := fv, mvars := mv } : Agg))
+      let comb := fun (j : Json) (cs : List Agg) =>
+        (j, ({ size := 1 + (cs.map (·.size)).sum, height := 1 + (cs.map (·.height)).foldl max 0,
+               mdata := (cs.map (·.mdata)).sum, fvars := (cs.map (·.fvars)).sum,
+               mvars := (cs.map (·.mvars)).sum } : Agg))
+      let (j, a) : Json × Agg := match e with
+        | .bvar i => leaf (tag "v" #[toJson i]) 0 0
+        | .fvar id => leaf (tag "fvar" #[toJson id.name.toString]) 1 0
+        | .mvar _ => leaf (tag "mvar") 0 1
+        | .sort l => leaf (tag "sort" #[level us l]) 0 0
+        | .const n ls => leaf (tag "c" #[nm n, .arr (ls.map (level us)).toArray]) 0 0
+        | .lit (.natVal i) => leaf (tag "nat" #[toJson i]) 0 0
+        | .lit (.strVal s) => leaf (tag "str" #[toJson s]) 0 0
+        | .app f x =>
+          let (fi, fa) := child f; let (xi, xa) := child x
+          comb (tag "@" #[toJson fi, toJson xi]) [fa, xa]
+        | .lam n t b k =>
+          let (ti, ta) := child t; let (bi', ba) := child b
+          comb (tag "lam" #[bi k, toJson ti, toJson bi', binderNameJson structured n]) [ta, ba]
+        | .forallE n t b k =>
+          let (ti, ta) := child t; let (bi', ba) := child b
+          comb (tag "pi" #[bi k, toJson ti, toJson bi', binderNameJson structured n]) [ta, ba]
+        | .letE n t v b nd =>
+          let (ti, ta) := child t; let (vi, va) := child v; let (bi', ba) := child b
+          comb (tag "let" #[toJson nd, toJson ti, toJson vi, toJson bi', binderNameJson structured n]) [ta, va, ba]
+        | .proj n i v =>
+          let (vi, va) := child v
+          comb (tag "proj" #[nm n, toJson i, toJson vi]) [va]
+        | .mdata _ _ => leaf .null 0 0  -- unreachable: stripped above
+      tb := { nodes := tb.nodes.push j, memo := tb.memo.insert ⟨e⟩ (tb.nodes.size, a) }
+  let (ri, ra) := tb.memo.getD ⟨root⟩ (0, {})
+  let st : TreeStats := { nodes := ra.size, maxDepth := ra.height, mdataErased := ra.mdata + rootWrap,
+                          fvars := ra.fvars, mvars := ra.mvars }
+  return (tb, ri, st)
+
 /-- Binder `[name, kind]` pairs in pre-order (v1 order: binder, domain, body). -/
 def binders (e0 : Expr) : Array Json := Id.run do
   let mut work : Array Expr := #[e0]
@@ -364,6 +478,7 @@ structure Opts where
   hashAllLoaded : Bool := false
   timings : Bool := false
   structuredNames : Bool := false
+  sharedExprs : Bool := false
   sysroot : Option String := none
   decls : List String := []
 
@@ -377,6 +492,7 @@ partial def parse : List String → Opts → List String → Except String (Opts
   | "--hash-all-loaded" :: rest, o, files => parse rest { o with hashAllLoaded := true } files
   | "--timings" :: rest, o, files => parse rest { o with timings := true } files
   | "--structured-names" :: rest, o, files => parse rest { o with structuredNames := true } files
+  | "--shared-exprs" :: rest, o, files => parse rest { o with sharedExprs := true } files
   | "--max" :: n :: rest, o, files =>
     match n.toNat? with
     | some v => parse rest { o with maxDecls := v } files
@@ -586,6 +702,87 @@ def missingReachable (env : Environment) (roots : Array Name) (visited0 : NameSe
       for n in s do work := work.push n
   return (visited, missing)
 
+/-! ### Transitive axioms, memoized across declarations (phase 10.1)
+
+`Lean.collectAxioms` starts from an empty cache on every call, and with
+`loadExts := false` the imported-axioms extension is empty, so each call walks
+the whole import closure again: on T100 this was 26 s of a 34 s export. The
+answer of a fresh `collectAxioms c` is exactly the set of `axiomInfo`
+constants reachable from `c` over its edges (type and value constants;
+inductive to constructors), which is what is computed here once for the run:
+Tarjan strongly connected components, each component's set being the union of
+its members' own axioms and its successors' sets. Edges follow
+`Lean.CollectAxioms.collect` (kernel view of the private environment). -/
+namespace AxiomMemo
+
+structure St where
+  index : Std.HashMap Name Nat := {}
+  low : Std.HashMap Name Nat := {}
+  onStack : NameSet := {}
+  stack : Array Name := #[]
+  next : Nat := 0
+  acc : Std.HashMap Name NameSet := {}
+  done : Std.HashMap Name (Array Name) := {}
+
+def edges (env : Environment) (c : Name) : Array Name × Bool :=
+  let used (e : Expr) := e.getUsedConstants
+  match env.checked.get.find? c with
+  | some (.axiomInfo v)  => (used v.type, true)
+  | some (.defnInfo v)   => (used v.type ++ used v.value, false)
+  | some (.thmInfo v)    => (used v.type ++ used v.value, false)
+  | some (.opaqueInfo v) => (used v.type ++ used v.value, false)
+  | some (.quotInfo _)   => (#[], false)
+  | some (.ctorInfo v)   => (used v.type, false)
+  | some (.recInfo v)    => (used v.type, false)
+  | some (.inductInfo v) => (used v.type ++ v.ctors.toArray, false)
+  | none                 => (#[], false)
+
+partial def visit (env : Environment) (v : Name) : StateM St Unit := do
+  let s ← get
+  let i := s.next
+  set { s with index := s.index.insert v i, low := s.low.insert v i, next := i + 1,
+               onStack := s.onStack.insert v, stack := s.stack.push v,
+               acc := s.acc.insert v (if (edges env v).2 then ({} : NameSet).insert v else {}) }
+  for w in (edges env v).1 do
+    let s ← get
+    if let some r := s.done[w]? then
+      modify fun s => { s with acc := s.acc.insert v (r.foldl (·.insert ·) (s.acc.getD v {})) }
+    else if s.index.contains w then
+      -- on the stack: same component, its axioms join at the component's root
+      modify fun s => { s with low := s.low.insert v (min (s.low.getD v i) (s.index.getD w i)) }
+    else
+      visit env w
+      let s ← get
+      if let some r := s.done[w]? then
+        modify fun s => { s with acc := s.acc.insert v (r.foldl (·.insert ·) (s.acc.getD v {})) }
+      else
+        modify fun s => { s with low := s.low.insert v (min (s.low.getD v i) (s.low.getD w i)) }
+  let s ← get
+  if s.low.getD v i == i then
+    -- pop the component rooted at v
+    let mut st := s.stack
+    let mut members : Array Name := #[]
+    let mut union : NameSet := {}
+    repeat
+      let some m := st.back? | break
+      st := st.pop
+      members := members.push m
+      union := (s.acc.getD m {}).foldl (·.insert ·) union
+      if m == v then break
+    let res := union.toArray.qsort Name.lt
+    set { s with stack := st,
+                 onStack := members.foldl (·.erase ·) s.onStack,
+                 done := members.foldl (fun d m => d.insert m res) s.done }
+
+/-- Transitive axioms of every name in `roots`, extending `s0`. -/
+def run (env : Environment) (roots : Array Name) (s0 : St) : St :=
+  let go : StateM St Unit := roots.forM fun c => do
+    let s : St ← get
+    if !s.done.contains c then visit env c
+  (go.run s0).2
+
+end AxiomMemo
+
 structure Census where
   env? : Option Environment
   /-- constants of the module being scanned (scan mode only) -/
@@ -594,6 +791,9 @@ structure Census where
   closureComplete : Option Bool
   /-- scan mode: public `axiomInfo` stubs whose real kind is unknown -/
   localStubs : NameSet := {}
+  /-- environment mode: transitive axioms per constant, computed once per run
+  (`AxiomMemo`); a constant missing here falls back to `collectAxioms` -/
+  axioms? : Option (Std.HashMap Name (Array Name)) := none
 
 def censusJson (cx : Census) (ci : ConstantInfo) (direct : Array Name) (directComplete : Bool) : Json :=
   match cx.env? with
@@ -615,7 +815,9 @@ def censusJson (cx : Census) (ci : ConstantInfo) (direct : Array Name) (directCo
         let (_, m) := missingReachable env #[ci.name] {}
         if m.isEmpty then (#[], "collected")
         else (sortedNames m, "incomplete-missing-constants")
-    let axs := (collectAxioms (m := StateM Environment) ci.name).run' env
+    let axs := match cx.axioms? >>= (·[ci.name]?) with
+      | some a => a
+      | none => (collectAxioms (m := StateM Environment) ci.name).run' env
     let axs := axs.qsort (fun a b => a.toString < b.toString)
     Json.mkObj [
       ("direct_syntactic_deps", namesJson direct),
@@ -762,10 +964,26 @@ def record (cx : Ctx) (ci : ConstantInfo) (ks : KindStatus := .extracted)
     | .axiomInfo _, .publicStubPossible => "unavailable"
     | _, _ => if value?.isSome then "complete" else "not-applicable"
   let directComplete := valueStatus != "unavailable"
-  let (typeTree, typeStats) := treeWithStats us ci.type
-  let (bodyTree, bodyStats) : Json × Json := match body with
-    | some b => let (t, s) := treeWithStats us b; (t, s.json)
-    | none => (.null, .null)
+  -- shared-dag/v1: one node table for type and body; trees stay null.
+  let shared? : Option (SharedTable × Nat × TreeStats × Option (Nat × TreeStats)) :=
+    if o.sharedExprs then
+      let (tb, tr, ts) := SharedTable.add {} us o.structuredNames ci.type
+      match body with
+      | some b => let (tb2, br, bs) := tb.add us o.structuredNames b; some (tb2, tr, ts, some (br, bs))
+      | none => some (tb, tr, ts, none)
+    else none
+  let (typeTree, typeStats) := match shared? with
+    | some (_, _, ts, _) => (Json.null, ts)
+    | none => treeWithStats us ci.type
+  let (bodyTree, bodyStats) : Json × Json := match shared?, body with
+    | some (_, _, _, some (_, bs)), _ => (.null, bs.json)
+    | some _, _ => (.null, .null)
+    | none, some b => let (t, s) := treeWithStats us b; (t, s.json)
+    | none, none => (.null, .null)
+  let sharedFields : List (String × Json) := match shared? with
+    | some (tb, tr, _, br?) => [("expr_encoding", toJson "shared-dag/v1"), ("expr_nodes", .arr tb.nodes),
+        ("type_root", toJson tr), ("body_root", match br? with | some (br, _) => toJson br | none => .null)]
+    | none => []
   let safety := match ci with
     | .defnInfo d => safetyStr d.safety
     | _ => if ci.isUnsafe then "unsafe" else "safe"
@@ -783,8 +1001,8 @@ def record (cx : Ctx) (ci : ConstantInfo) (ks : KindStatus := .extracted)
     ("type_tree", typeTree),
     ("body_tree", bodyTree),
     ("body_status", toJson bodyStatus),
-    ("type_binders", .arr (binders ci.type)),
-    ("body_binders", .arr (match body with | some b => binders b | none => #[])),
+    ("type_binders", .arr (if o.sharedExprs then #[] else binders ci.type)),
+    ("body_binders", .arr (match body with | some b => if o.sharedExprs then #[] else binders b | none => #[])),
     ("deps_type", namesJson (sortedNames typeDeps)),
     ("deps_body", match body with | some b => depsJson b | none => Json.arr #[]),
     ("deps_value", namesJson (sortedNames valueDeps)),
@@ -798,11 +1016,12 @@ def record (cx : Ctx) (ci : ConstantInfo) (ks : KindStatus := .extracted)
     ("axiom_census", censusJson cx.census ci direct directComplete),
     ("attributes", attributesJson cx.census.env? cx.attrs? ci.name),
     ("tree_stats", Json.mkObj [("type", typeStats.json), ("body", bodyStats)]),
-    ("extra", extra)] ++ (if o.structuredNames then [("structured_names", Json.mkObj [
+    ("extra", extra)] ++ sharedFields ++ (if o.structuredNames then [("structured_names", Json.mkObj [
       ("name", nm ci.name),
       ("level_params", .arr (us.map nm).toArray),
-      ("type_binders", .arr (binderNames ci.type)),
-      ("body_binders", .arr (match body with | some b => binderNames b | none => #[]))])] else [])
+      ("type_binders", .arr (if o.sharedExprs then #[] else binderNames ci.type)),
+      ("body_binders", .arr (match body with
+        | some b => if o.sharedExprs then #[] else binderNames b | none => #[]))])] else [])
 
 /-! ## Provenance -/
 
@@ -1140,14 +1359,17 @@ partial def exportEnvPairs (o : Opts) (pairs : Array PairIn) : IO Unit := do
     let shardJsons ← shards.mapM shardJson
     let coverage := if o.hashAllLoaded then "all-loaded-declaration-shards" else "requested-module-shards"
     let t2 ← IO.monoNanosNow
+    let mut axSt : AxiomMemo.St := {}
     for (p, mod) in ok do
       let some idx := env.getModuleIdx? mod
         | failReceipt o p.file p.moduleStr "failed" "module missing after import" "environment"
       let consts := (env.header.moduleData[idx.toNat]?.map (·.constants)).getD #[]
       -- closure completeness, once per module
       let (_, missing) := missingReachable env (consts.map (·.name)) {}
+      axSt := AxiomMemo.run env (consts.map (·.name)) axSt
       let cx : Ctx := { opts := o, module := p.moduleStr, sourceFile := p.file,
-                        census := { env? := some env, local? := none, closureComplete := some missing.isEmpty },
+                        census := { env? := some env, local? := none, closureComplete := some missing.isEmpty,
+                                    axioms? := some axSt.done },
                         attrs? := some ix }
       -- take each constant from the environment (private view), never from a shard stub
       let resolve (ci : ConstantInfo) : ConstantInfo × KindStatus :=
