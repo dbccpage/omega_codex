@@ -512,6 +512,17 @@ theorem execCegarHS_agrees {F : Finset U → Prop} (w : U → ℕ) (dec : Finset
     · refine Or.inr ⟨?_, hB, hNoF⟩
       rw [heq, hI]
 
+/-! ## Same statements
+
+Each line checks that the theorem derived from the core has the type of the original. -/
+
+example : @acquire_correct_from_core = @OptimalCounterexampleAcquisition.acquire_correct := rfl
+example : @executable_acquisition_correct_from_core = @OptimalCounterexampleAcquisition.executable_acquisition_correct := rfl
+example : @abstract_acquisition_terminates_from_core = @OptimalCounterexampleAcquisition.abstract_acquisition_terminates := rfl
+example : @trace_candidates_hit_from_core = @OptimalCounterexampleAcquisition.trace_candidates_hit := rfl
+example : @acquire_trace_nodup_from_core = @OptimalCounterexampleAcquisition.acquire_trace_nodup := rfl
+example : @unsuccessful_iterations_bounded_from_core = @OptimalCounterexampleAcquisition.unsuccessful_iterations_bounded := rfl
+
 end CoreCegarBridge
 
 #print axioms CoreCegarBridge.acquire_eq_core

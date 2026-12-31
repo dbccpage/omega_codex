@@ -192,6 +192,15 @@ theorem minimum_assignment_space_cardinality_from_core (H : Finset (Finset V)) :
             Fintype.card Y :=
   ⟨canonical_realizes_from_core H, fun _ hA => card_maximalCompatible_le_from_core H hA⟩
 
+/-! ## Same statements
+
+Each line checks that the theorem derived from the core has the type of the original. -/
+
+example : @canonical_realizes_from_core = @ObstructionHypergraph.canonical_realizes := rfl
+example : @minimalIncompatible_iff_mem_from_core = @ObstructionHypergraph.minimalIncompatible_iff_mem := rfl
+example : @card_maximalCompatible_le_from_core = @ObstructionHypergraph.card_maximalCompatible_le := rfl
+example : @minimum_assignment_space_cardinality_from_core = @ObstructionHypergraph.minimum_assignment_space_cardinality := rfl
+
 end CoreRealizationBridge
 
 #print axioms CoreRealizationBridge.canonical_realizes_from_core
