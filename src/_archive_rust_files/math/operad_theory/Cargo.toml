@@ -6,8 +6,7 @@ name = "engine_operad_theory"
 version = "0.1.0"
 edition = "2021"
 description = "Colored operads, planar tree composition, algebraic realizations, deformation theory, and PyO3 bridge for the engine"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 doctest = false
 path = "lib.rs"

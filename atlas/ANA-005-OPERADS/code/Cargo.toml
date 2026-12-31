@@ -2,7 +2,7 @@
 name = "omega_moscow_operads"
 version = "0.1.0"
 edition = "2021"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 description = "Moscow Operads integration crate (Woland Swarm operad and parity helpers) integrated from code/rust/omega_engine/moscow/operads. AuthorityEffect: None."
 
 [dependencies]

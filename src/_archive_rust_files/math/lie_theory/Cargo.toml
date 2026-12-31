@@ -5,8 +5,7 @@ name = "engine_lie_theory"
 version = "0.1.0"
 edition = "2021"
 description = "Exact finite groups, Lie groups and Lie algebras over number fields: Cayley charts, SU(2)/SO(3), Lorentz boosts, su(N), Clifford algebras, Pauli/symplectic groups, Weyl-Heisenberg (AuthorityEffect None)"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [dependencies]
 algebraic_fields = { path = "../algebraic_fields" }
 engine_category_theory = { path = "../category_theory" }

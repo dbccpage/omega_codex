@@ -7,7 +7,7 @@ name = "{{PAPER_SLUG}}"
 version = "1.0.0"
 description = "{{PAPER_TITLE}} - CODA Research Monograph & Computational Kernel"
 authors = [{ name = "Jeremy H. Carroll" }]
-license = { text = "PolyForm-Noncommercial-1.0.0" }
+license = { text = "Apache-2.0" }
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

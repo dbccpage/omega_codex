@@ -5,8 +5,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Sovereign Rust Epistemic Immune System (EIS): anti-skill motifs, central tolerance thymus gate, two-signal danger gating, and formulary admission fences"
 authors = ["Anomalon Contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [dependencies]
 engine_types = { path = "../../core/types" }
 engine_kernel = { path = "../../core/kernel" }

@@ -6,8 +6,7 @@ name = "omega_qed"
 version = "0.1.0"
 edition = "2021"
 description = "Exact QED, Dirac Clifford families, lattice Dirac doubling, Lamb shift, vacuum polarization, Feynman diagrams, and finite QCD area-law certifiers (AuthorityEffect None)"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 doctest = false
 path = "lib.rs"

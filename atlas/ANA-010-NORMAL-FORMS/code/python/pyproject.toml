@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Boundary-Certified Data Architecture, Relational Normalization, Cochain Retraction & NF-IR Compiler"
 readme = "normal_forms/README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "Apache-2.0"
 authors = [
     { name = "Simplex Normal Forms Authors" }
 ]

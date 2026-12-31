@@ -6,8 +6,7 @@ name = "engine_fusion_categories"
 version = "0.1.0"
 edition = "2021"
 description = "Exact fusion rings, multiplicity-free fusion, braided and modular data (F- and R-symbols, pentagon, hexagon, Verlinde) over exact number fields (AuthorityEffect None)"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 path = "lib.rs"
 doctest = false

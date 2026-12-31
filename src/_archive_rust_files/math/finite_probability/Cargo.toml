@@ -2,8 +2,7 @@
 name = "engine_finite_probability"
 version = "0.1.0"
 edition = "2021"
-license = "Apache-2.0 AND PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 name = "engine_finite_probability"
 path = "lib.rs"

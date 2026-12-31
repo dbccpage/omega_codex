@@ -7,8 +7,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Shared IDs, hashes, errors, and DTOs for the omega_engine workspace"
 authors = ["Engine contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 # Run crate unit tests directly; integration suites remain external until consolidated.
 [lib]
 path = "lib.rs"

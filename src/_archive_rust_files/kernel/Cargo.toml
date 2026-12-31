@@ -7,8 +7,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Tier 0 substrate: the exact rational scalar, the canonical digest, and observer identity"
 authors = ["Engine contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 # Upstream unit tests and examples are not built here; code/rust only links the library.
 [lib]
 path = "lib.rs"

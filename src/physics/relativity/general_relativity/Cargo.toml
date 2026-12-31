@@ -5,8 +5,7 @@ name = "omega_general_relativity"
 version = "0.1.0"
 edition = "2021"
 description = "Domain dual-face GR: finite Regge calculus on engine_homology simplicial complexes (AuthorityEffect None)"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [features]
 tfqm-errors = ["dep:tfqm_linear_algebra"]
 

@@ -7,7 +7,7 @@ name = "coda_higher_cell"
 version = "0.3.0"
 description = "Finite product-state residuals, simplicial cochains, and retraction examples"
 readme = {text = "PO-034 numerical examples; manuscript package version 0.3.0", content-type = "text/plain"}
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 authors = [{name = "Jeremy H. Carroll"}]
 requires-python = ">=3.12"
 dependencies = ["numpy>=1.24", "pyyaml>=6"]

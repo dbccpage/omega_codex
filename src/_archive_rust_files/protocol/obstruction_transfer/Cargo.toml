@@ -1,7 +1,7 @@
 [package]
 name = "omega_obstruction_transfer"
 version = "0.1.0"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 edition = "2021"
 description = "Exact obstruction-class transfer test: replay a solved case's structural DDC trace on another case and score it with certified Phi1"
 

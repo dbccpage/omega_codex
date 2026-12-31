@@ -6,8 +6,7 @@ name = "engine_quantum_physics"
 version = "0.1.0"
 edition = "2021"
 description = "Exact finite quantum physics: states, operators, channels, measurements, correlations and dynamics (AuthorityEffect None)"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 path = "lib.rs"
 doctest = false
