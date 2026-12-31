@@ -702,6 +702,87 @@ def missingReachable (env : Environment) (roots : Array Name) (visited0 : NameSe
       for n in s do work := work.push n
   return (visited, missing)
 
+/-! ### Transitive axioms, memoized across declarations (phase 10.1)
+
+`Lean.collectAxioms` starts from an empty cache on every call, and with
+`loadExts := false` the imported-axioms extension is empty, so each call walks
+the whole import closure again: on T100 this was 26 s of a 34 s export. The
+answer of a fresh `collectAxioms c` is exactly the set of `axiomInfo`
+constants reachable from `c` over its edges (type and value constants;
+inductive to constructors), which is what is computed here once for the run:
+Tarjan strongly connected components, each component's set being the union of
+its members' own axioms and its successors' sets. Edges follow
+`Lean.CollectAxioms.collect` (kernel view of the private environment). -/
+namespace AxiomMemo
+
+structure St where
+  index : Std.HashMap Name Nat := {}
+  low : Std.HashMap Name Nat := {}
+  onStack : NameSet := {}
+  stack : Array Name := #[]
+  next : Nat := 0
+  acc : Std.HashMap Name NameSet := {}
+  done : Std.HashMap Name (Array Name) := {}
+
+def edges (env : Environment) (c : Name) : Array Name × Bool :=
+  let used (e : Expr) := e.getUsedConstants
+  match env.checked.get.find? c with
+  | some (.axiomInfo v)  => (used v.type, true)
+  | some (.defnInfo v)   => (used v.type ++ used v.value, false)
+  | some (.thmInfo v)    => (used v.type ++ used v.value, false)
+  | some (.opaqueInfo v) => (used v.type ++ used v.value, false)
+  | some (.quotInfo _)   => (#[], false)
+  | some (.ctorInfo v)   => (used v.type, false)
+  | some (.recInfo v)    => (used v.type, false)
+  | some (.inductInfo v) => (used v.type ++ v.ctors.toArray, false)
+  | none                 => (#[], false)
+
+partial def visit (env : Environment) (v : Name) : StateM St Unit := do
+  let s ← get
+  let i := s.next
+  set { s with index := s.index.insert v i, low := s.low.insert v i, next := i + 1,
+               onStack := s.onStack.insert v, stack := s.stack.push v,
+               acc := s.acc.insert v (if (edges env v).2 then ({} : NameSet).insert v else {}) }
+  for w in (edges env v).1 do
+    let s ← get
+    if let some r := s.done[w]? then
+      modify fun s => { s with acc := s.acc.insert v (r.foldl (·.insert ·) (s.acc.getD v {})) }
+    else if s.index.contains w then
+      -- on the stack: same component, its axioms join at the component's root
+      modify fun s => { s with low := s.low.insert v (min (s.low.getD v i) (s.index.getD w i)) }
+    else
+      visit env w
+      let s ← get
+      if let some r := s.done[w]? then
+        modify fun s => { s with acc := s.acc.insert v (r.foldl (·.insert ·) (s.acc.getD v {})) }
+      else
+        modify fun s => { s with low := s.low.insert v (min (s.low.getD v i) (s.low.getD w i)) }
+  let s ← get
+  if s.low.getD v i == i then
+    -- pop the component rooted at v
+    let mut st := s.stack
+    let mut members : Array Name := #[]
+    let mut union : NameSet := {}
+    repeat
+      let some m := st.back? | break
+      st := st.pop
+      members := members.push m
+      union := (s.acc.getD m {}).foldl (·.insert ·) union
+      if m == v then break
+    let res := union.toArray.qsort Name.lt
+    set { s with stack := st,
+                 onStack := members.foldl (·.erase ·) s.onStack,
+                 done := members.foldl (fun d m => d.insert m res) s.done }
+
+/-- Transitive axioms of every name in `roots`, extending `s0`. -/
+def run (env : Environment) (roots : Array Name) (s0 : St) : St :=
+  let go : StateM St Unit := roots.forM fun c => do
+    let s : St ← get
+    if !s.done.contains c then visit env c
+  (go.run s0).2
+
+end AxiomMemo
+
 structure Census where
   env? : Option Environment
   /-- constants of the module being scanned (scan mode only) -/
@@ -710,6 +791,9 @@ structure Census where
   closureComplete : Option Bool
   /-- scan mode: public `axiomInfo` stubs whose real kind is unknown -/
   localStubs : NameSet := {}
+  /-- environment mode: transitive axioms per constant, computed once per run
+  (`AxiomMemo`); a constant missing here falls back to `collectAxioms` -/
+  axioms? : Option (Std.HashMap Name (Array Name)) := none
 
 def censusJson (cx : Census) (ci : ConstantInfo) (direct : Array Name) (directComplete : Bool) : Json :=
   match cx.env? with
@@ -731,7 +815,9 @@ def censusJson (cx : Census) (ci : ConstantInfo) (direct : Array Name) (directCo
         let (_, m) := missingReachable env #[ci.name] {}
         if m.isEmpty then (#[], "collected")
         else (sortedNames m, "incomplete-missing-constants")
-    let axs := (collectAxioms (m := StateM Environment) ci.name).run' env
+    let axs := match cx.axioms? >>= (·[ci.name]?) with
+      | some a => a
+      | none => (collectAxioms (m := StateM Environment) ci.name).run' env
     let axs := axs.qsort (fun a b => a.toString < b.toString)
     Json.mkObj [
       ("direct_syntactic_deps", namesJson direct),
@@ -1273,14 +1359,17 @@ partial def exportEnvPairs (o : Opts) (pairs : Array PairIn) : IO Unit := do
     let shardJsons ← shards.mapM shardJson
     let coverage := if o.hashAllLoaded then "all-loaded-declaration-shards" else "requested-module-shards"
     let t2 ← IO.monoNanosNow
+    let mut axSt : AxiomMemo.St := {}
     for (p, mod) in ok do
       let some idx := env.getModuleIdx? mod
         | failReceipt o p.file p.moduleStr "failed" "module missing after import" "environment"
       let consts := (env.header.moduleData[idx.toNat]?.map (·.constants)).getD #[]
       -- closure completeness, once per module
       let (_, missing) := missingReachable env (consts.map (·.name)) {}
+      axSt := AxiomMemo.run env (consts.map (·.name)) axSt
       let cx : Ctx := { opts := o, module := p.moduleStr, sourceFile := p.file,
-                        census := { env? := some env, local? := none, closureComplete := some missing.isEmpty },
+                        census := { env? := some env, local? := none, closureComplete := some missing.isEmpty,
+                                    axioms? := some axSt.done },
                         attrs? := some ix }
       -- take each constant from the environment (private view), never from a shard stub
       let resolve (ci : ConstantInfo) : ConstantInfo × KindStatus :=
