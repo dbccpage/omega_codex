@@ -2131,6 +2131,33 @@ fn run_shared_correspondence(args: &[String]) -> ExitCode {
     emit_result(aleph_ir::application::shared_check_op::run_correspondence(&shared, &tree, limit))
 }
 
+fn run_acquire_cmd(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir acquire --audit <audit-dir> --out <dir> --source-revision <rev> --acquired-at <RFC3339> [--license-spdx ID] [--license-file PATH] [--independent-check kernel.txt]";
+    let mut a = aleph_ir::application::acquire_op::AcquireArgs {
+        audit_dir: Default::default(), out: Default::default(), source_revision: String::new(), acquired_at: String::new(),
+        license_spdx: "Apache-2.0".into(), license_file: None, independent_check: None,
+    };
+    let mut i = 0;
+    while i < args.len() {
+        let Some(v) = args.get(i + 1) else { return emit_error("usage", usage) };
+        match args[i].as_str() {
+            "--audit" => a.audit_dir = v.into(),
+            "--out" => a.out = v.into(),
+            "--source-revision" => a.source_revision = v.clone(),
+            "--acquired-at" => a.acquired_at = v.clone(),
+            "--license-spdx" => a.license_spdx = v.clone(),
+            "--license-file" => a.license_file = Some(v.into()),
+            "--independent-check" => a.independent_check = Some(v.into()),
+            _ => return emit_error("usage", usage),
+        }
+        i += 2;
+    }
+    if a.audit_dir.as_os_str().is_empty() || a.out.as_os_str().is_empty() || a.source_revision.is_empty() || a.acquired_at.is_empty() {
+        return emit_error("usage", usage);
+    }
+    emit_result(aleph_ir::application::acquire_op::run_acquire(&a))
+}
+
 fn dispatch(args: &[String]) -> ExitCode {
     match args.first().map(String::as_str) {
         Some("dag-stats") => run_dag_stats(&args[1..]),
@@ -2155,6 +2182,7 @@ fn dispatch(args: &[String]) -> ExitCode {
         Some("mine-schemas") => run_mine_schemas(&args[1..]),
         Some("archive-statements") => run_archive_statements(&args[1..]),
         Some("shared-correspondence") => run_shared_correspondence(&args[1..]),
+        Some("acquire") => run_acquire_cmd(&args[1..]),
         _ => emit_error(
             "usage",
             "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas|archive-statements|shared-correspondence> [args...]",

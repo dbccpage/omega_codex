@@ -239,6 +239,34 @@ impl<'a> SharedView<'a> {
         out.pop().ok_or_else(|| bad("empty expansion"))
     }
 
+    /// Content address of the expression under `root` that does not depend on
+    /// the table layout: SHA-256 Merkle hash over (tag, scalars, child hashes),
+    /// binder names included, linear in the table (a 2^61-node tree costs 61
+    /// hashes). Two equal hashes name a candidate identity only; identity of
+    /// expressions stays `Expr.equal` (structural comparison).
+    pub fn merkle_sha256(&self, root: usize) -> String {
+        let mut h: Vec<[u8; 32]> = Vec::with_capacity(root + 1);
+        for i in 0..=root {
+            let (arr, tag) = self.node(i);
+            let kids = child_positions(tag);
+            let mut d = Sha256::new();
+            d.update(b"expr-merkle/v1\0");
+            for (pos, v) in arr.iter().enumerate() {
+                if kids.contains(&pos) {
+                    d.update(b"c");
+                    d.update(h[self.child(v)]);
+                } else {
+                    let t = serde_json::to_string(v).unwrap_or_default();
+                    d.update(b"s");
+                    d.update((t.len() as u64).to_be_bytes());
+                    d.update(t.as_bytes());
+                }
+            }
+            h.push(d.finalize().into());
+        }
+        h[root].iter().map(|b| format!("{b:02x}")).collect()
+    }
+
     /// SHA-256 of the compact tree JSON under `root` (the bytes `expand_to`
     /// writes), streamed: equal to hashing `serde_json::to_string(tree)`.
     pub fn tree_sha256(&self, root: usize) -> Result<(String, u64), SharedError> {
@@ -538,6 +566,16 @@ mod tests {
             assert_eq!(from_tree, from_table, "{kind}");
             assert_eq!(from_tree, from_view, "{kind}");
         }
+    }
+
+    #[test]
+    fn merkle_hash_ignores_layout_and_sees_names() {
+        let a = rec(json!([["c", [null, "Nat"], []], ["c", [null, "Bool"], []], ["@", 0, 1]]), 2, None);
+        let b = rec(json!([["c", [null, "Bool"], []], ["c", [null, "Nat"], []], ["@", 1, 0]]), 2, None);
+        let c = rec(json!([["c", [null, "Nat"], []], ["c", [null, "Int"], []], ["@", 0, 1]]), 2, None);
+        let m = |r: &Map<String, Value>| SharedView::of(r).unwrap().merkle_sha256(2);
+        assert_eq!(m(&a), m(&b), "same expression, different table order");
+        assert_ne!(m(&a), m(&c));
     }
 
     #[test]
