@@ -76,10 +76,14 @@ Each note says near its top what is proved.
 | ANM-013 | Zero cost breaks minimality | The budgeted graph need not be the smallest; one example |
 | ANM-018 | An obstruction persists under any lift | When the projection commutes with the maps |
 | ANM-053 | Directed bounds | Bounds on absolute differences |
-| ANM-084 | No border works for run counts | For the greedy count of pairs `00` |
+| ANM-084 | Count and partial match suffice; no border works for run counts | Kept for the left part only; no border for the greedy count of pairs `00` |
 | ANM-087 | Smaller than any partition | Than any partition that respects steps and outputs |
 | ANM-117 | A search in every case | When the cases can be listed |
 | ANM-123 | The family changes above the margin | Some error above the margin changes it |
+| ANM-032 | Any plan of yes/no questions | Plans that ask for one bit at a time |
+| ANM-045 | An early stop costs a stated excess | Exceeds the threshold by at most that amount |
+| ANM-078 | Breaking an invariant does not reach the target | Need not |
+| ANM-125 | Every definition is carried | The definitions the two theorems use |
 | ANM-023 | Growing knowledge becomes complete | A bound on the number of strict gains |
 | ANM-052 | Pairwise faithful parts | Parts that are each faithful |
 | ANM-060 | Greedy removal reaches a minimal subset | A minimal subset exists |
@@ -88,9 +92,9 @@ Each note says near its top what is proved.
 | ANM-026 | Infinite rule sets | Finite lists of rules, over any set of statements |
 | ANM-036, 108 | A general law from one example | What the example shows |
 | ANM-080 | Parity looks random | It is not determined. No probability is proved |
-| ANM-093 | Any local answer | Every answer at a scope, when shared variables stay connected |
+| ANM-093 | Any local answer; on a tree always | Every answer at a scope, when shared variables stay connected; on a tree, every answer at the root |
 | ANM-105 | Finitely many members | The minimal members, finitely many |
-| ANM-002, 007, 009, 033, 044, 045, 047, 050, 051, 057, 075, 099, 100, 121, 122 | Terms missing, loose or in conflict | Terms stated |
+| ANM-002, 007, 009, 033, 044, 045, 047, 050, 051, 054, 057, 059, 067, 075, 077, 085, 099, 100, 121, 122 | Terms missing, loose or in conflict | Terms stated |
 | ANM-030, 052, 054 | "Is" or "still" from one example, or a missing condition | "Can" or "need not", condition stated |
 | ANM-034, 043, 067, 073, 077 | One part without a cited theorem | Theorem cited |
 | ANM-041 | Three parts, evidence for one | Cites the theorems for the first two |

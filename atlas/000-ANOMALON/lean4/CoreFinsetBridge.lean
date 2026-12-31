@@ -11,7 +11,7 @@ AuthorityEffect: None.
 `Acquisition.lean` states obstruction duality for `BitSet n := Fin n → Bool`
 without Mathlib. `MonotoneAcquisition.lean` states it for `Finset U`. This file
 gives the order isomorphism `toSet e : BitSet n ≃ Finset U` for an enumeration
-`e : Fin n ≃ U`, carries every definition across it, and then reads off the
+`e : Fin n ≃ U`, carries the definitions used by the two theorems below across it, and then reads off the
 `Finset` duality and blocker theorems from the core ones for every finite `U`.
 The core file is therefore the owner of those theorems. Only `feasible_iff_hits_obstructions`
 and `blocker_involution` are derived here; the other theorems of the `Finset` file are not.
