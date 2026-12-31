@@ -1,0 +1,192 @@
+{
+ "src/": {
+  "proposed_disposition": "RETAIN",
+  "proposed_destination": "(current location)",
+  "disposition_evidence": [
+   "Standalone engine written from the recovered modules below."
+  ],
+  "verification_status": "TESTED_IMPLEMENTATION",
+  "compilation_status": "BUILDS"
+ },
+ "tests/": {
+  "proposed_disposition": "RETAIN",
+  "proposed_destination": "(current location)",
+  "disposition_evidence": [
+   "Tests of the standalone engine."
+  ],
+  "verification_status": "TESTED_IMPLEMENTATION",
+  "compilation_status": "BUILDS"
+ },
+ "symbol_host_runtime/": {
+  "proposed_disposition": "UNRESOLVED",
+  "proposed_destination": "",
+  "disposition_evidence": [
+   "Fork of symbol_game_runtime under renamed crates; only symbol_host.rs was compared line by line."
+  ],
+  "verification_status": "UNVERIFIED"
+ },
+ "symbol_game_runtime/symbol_game_host.rs": {
+  "proposed_disposition": "EXTRACT",
+  "proposed_destination": "src/domain/{problem,game,exact}.rs",
+  "disposition_evidence": [
+   "Read in full and ported."
+  ],
+  "verification_status": "REPAIRED_IN_PORT",
+  "mathematical_responsibilities": [
+   "weighted L1 defect on a finite graph",
+   "weak duality certificate"
+  ],
+  "execution_responsibilities": [
+   "cut, verify, retract, refuse",
+   "digest-linked events"
+  ],
+  "known_defects": [
+   "try_new skipped the invariant checks, so a deserialized problem could panic in compute_defect",
+   "claimed_defect was never compared",
+   "digests concatenated unframed strings",
+   "no size bounds"
+  ],
+  "paper_claim_ids": [
+   "SG-01",
+   "SG-02",
+   "SG-03"
+  ],
+  "lean_declarations": [
+   "SymbolGame001.Graph.host_check_optimal"
+  ]
+ },
+ "symbol_host_runtime/symbol_host.rs": {
+  "proposed_disposition": "DELETE_AFTER_VERIFICATION",
+  "proposed_destination": "src/domain/",
+  "disposition_evidence": [
+   "Same text as symbol_game_host.rs after removing CR, comments, spaces and renaming two types. Delete together with its crate."
+  ],
+  "verification_status": "UNVERIFIED"
+ },
+ "symbol_game_runtime/strict_json.rs": {
+  "proposed_disposition": "EXTRACT",
+  "proposed_destination": "src/infrastructure/strict_json.rs",
+  "disposition_evidence": [
+   "Parser body copied."
+  ],
+  "verification_status": "TESTED_IMPLEMENTATION",
+  "execution_responsibilities": [
+   "duplicate-key refusal"
+  ]
+ },
+ "symbol_game_runtime/rewriting/reduction.rs": {
+  "proposed_disposition": "EXTRACT",
+  "proposed_destination": "src/domain/rewrite.rs",
+  "disposition_evidence": [
+   "apply and bounded closure copied."
+  ],
+  "verification_status": "TESTED_IMPLEMENTATION",
+  "mathematical_responsibilities": [
+   "string rewriting step",
+   "reachability"
+  ]
+ },
+ "symbol_game_runtime/rewriting/peak.rs": {
+  "proposed_disposition": "RETAIN",
+  "proposed_destination": "future rewrite module",
+  "disposition_evidence": [
+   "Critical-peak decision with host pins; not ported."
+  ],
+  "verification_status": "UNVERIFIED",
+  "mathematical_responsibilities": [
+   "joinability of one peak"
+  ]
+ },
+ "symbol_game_runtime/packets.rs": {
+  "proposed_disposition": "GENERALIZE",
+  "proposed_destination": "src/domain",
+  "disposition_evidence": [
+   "Its split between candidate and host record is the pattern the port follows (events are Serialize only). Move kinds and frontier not ported."
+  ],
+  "verification_status": "UNVERIFIED",
+  "execution_responsibilities": [
+   "candidate packet",
+   "host round record",
+   "bounded versus exhausted stop"
+  ]
+ },
+ "symbol_game_runtime/canonical.rs": {
+  "proposed_disposition": "RETAIN",
+  "proposed_destination": "shared library",
+  "disposition_evidence": [
+   "Only the digest framing was reused."
+  ],
+  "verification_status": "UNVERIFIED",
+  "execution_responsibilities": [
+   "tagged canonical wire format",
+   "framed digests"
+  ]
+ },
+ "symbol_game_runtime/scratch_board.rs": {
+  "proposed_disposition": "GENERALIZE",
+  "proposed_destination": "src/domain",
+  "disposition_evidence": [
+   "Idea of rejecting a repeated cut is realised as STATIONARY_CUT; the history detector is not ported."
+  ],
+  "verification_status": "UNVERIFIED",
+  "execution_responsibilities": [
+   "stationary attractor detection"
+  ]
+ },
+ "symbol_game_runtime/immune_fence.rs": {
+  "proposed_disposition": "MOVE",
+  "proposed_destination": "Woland Retinue",
+  "disposition_evidence": [
+   "Renders reviewed antibody guidance into a prompt."
+  ],
+  "verification_status": "UNVERIFIED",
+  "execution_responsibilities": [
+   "antibody prompt fence"
+  ]
+ },
+ "symbol_game_runtime/prompt_turn.rs": {
+  "proposed_disposition": "GENERALIZE",
+  "proposed_destination": "Woland Retinue",
+  "disposition_evidence": [
+   "The standalone game renders one registered prompt; obstruction and demand lists are Retinue material."
+  ],
+  "verification_status": "UNVERIFIED",
+  "execution_responsibilities": [
+   "prompt artifact",
+   "elimination receipt"
+  ]
+ },
+ "symbol_game_runtime/prompt_artifact.rs": {
+  "proposed_disposition": "MOVE",
+  "proposed_destination": "Woland Retinue",
+  "disposition_evidence": [
+   "Python-compatible prompt compilation; not ported."
+  ],
+  "verification_status": "UNVERIFIED",
+  "execution_responsibilities": [
+   "prompt compilation and admission"
+  ]
+ },
+ "symbol_game_runtime/f2.rs": {
+  "proposed_disposition": "MOVE",
+  "proposed_destination": "math library",
+  "disposition_evidence": [
+   "Exact F2 linear algebra, not used by the rational game."
+  ],
+  "verification_status": "UNVERIFIED",
+  "mathematical_responsibilities": [
+   "gauge trichotomy over F2"
+  ]
+ },
+ "symbol_game_runtime/game.rs": {
+  "proposed_disposition": "UNRESOLVED",
+  "proposed_destination": "",
+  "disposition_evidence": [
+   "A second, different game (lexicon packets). Depends on absent kernel and wdp crates."
+  ],
+  "verification_status": "UNVERIFIED",
+  "mathematical_responsibilities": [
+   "lexicon trace checker"
+  ]
+ }
+}
