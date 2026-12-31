@@ -114,7 +114,7 @@ def stage(work: Path, cfg: dict[str, Any], corpus_path: Path):
                              "family": fam(m), "stmt": stmt_key(r),
                              "input": toks, "labels": sorted(set(labels)),
                              "label_dropped": dict(sorted(drop.items()))})
-                reasons["admitted"] += 1
+                reasons["kept"] += 1
         pairs.close()
         excl.close()
         if pairs.count == 0:

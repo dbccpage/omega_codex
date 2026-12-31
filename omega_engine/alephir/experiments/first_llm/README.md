@@ -29,6 +29,7 @@ On Windows set in the config:
 `"tools": {"exporter": "<repo>\\fm\\lean\\.lake\\build\\bin\\aleph-export-ir.exe"}`.
 `--until <stage>` stops early. A rerun reuses every stage whose config and inputs are
 unchanged; an interrupted `train` resumes from its last epoch.
+F1 (about 12M parameters) is `configs\gen1_f1.json`; it needs about 7 GB of free RAM.
 
 Stages: preflight, extract, build, validate, tokenize, train, export, infer, baselines,
 eval-retrieval, eval-lean. Each writes `WORK/cache/<stage>/<key>/manifest.json`;

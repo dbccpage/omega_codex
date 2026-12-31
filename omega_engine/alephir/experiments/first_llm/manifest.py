@@ -108,6 +108,12 @@ def peak_rss_mb() -> float:
     if resource is None:
         return _windows_peak_mb()
     own = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    try:
+        # Linux keeps ru_maxrss across exec, so a fresh worker would report its parent's peak.
+        with open("/proc/self/status") as f:
+            own = next(int(line.split()[1]) for line in f if line.startswith("VmHWM:"))
+    except (OSError, StopIteration):
+        pass
     kids = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
     return round(max(own, kids) / 1024.0, 1)
 

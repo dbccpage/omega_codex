@@ -59,7 +59,7 @@ One Python package, `omega_engine/alephir/experiments/first_llm/` (Python is all
 under `omega_engine/alephir`), run from a terminal:
 
 ```
-python -m first_llm <stage> --config CONFIG.json --work WORK_DIR
+python -m experiments.first_llm run --config CONFIG.json --work WORK_DIR [--until STAGE]
 ```
 
 | Stage | Reads | Writes |
@@ -74,13 +74,12 @@ python -m first_llm <stage> --config CONFIG.json --work WORK_DIR
 | `infer` | exported model, statements | `suggestions.jsonl` |
 | `eval-retrieval` | suggestions, baselines | recall@8, precision@8, valid-name rate |
 | `eval-lean` | suggestions per condition | Lean outcomes per attempt |
-| `report` | all manifests | `REPORT.md`, gate table |
 
-Every stage writes `manifests/<stage>.json`: config, SHA-256 of every input and output,
-start and end time, CPU seconds, peak RSS, status (`ok`, `refused:<reason>`,
-`failed:<reason>`), and the exact command. A stage whose input hashes and config match
-its last manifest is skipped. A changed input reruns that stage and everything after it.
-That is how a second generation reuses unchanged work.
+Every stage writes `WORK/cache/<stage>/<key>/manifest.json`: config, input and output
+hashes, wall and CPU seconds, peak RSS, status. The key covers config, input hashes and
+the stage's own code, so a changed input or changed code reruns that stage. That is how a
+second generation reuses unchanged work. The gate report is written by hand in
+`experiments/first_llm/REPORT.md`.
 
 No database, registry service, web app or orchestration framework. The AlephIR schema-5
 database and `aleph-ir acquire` relationships are read when present; nothing new is
@@ -92,7 +91,7 @@ stored there.
 |---|---|---|---|
 | Smoke | at least 200 | at least 50 | Proves the factory runs. No claim about learning |
 | Preliminary | at least 5,000 | at least 300 | First learning numbers, reported with intervals |
-| Meaningful | the lemma-reuse plan's 500 frozen test targets | 500 | Comparable to the lemma-reuse verdict |
+| Meaningful | 500 test targets from families not used before | 500 | Comparable to the lemma-reuse verdict (its own 500 are spent) |
 
 **Splits.** Group = union-find over module family (first three name parts), statement
 content address, L2a normal-form key where available, and verified AlephIR relationships.
@@ -121,6 +120,7 @@ a quantized file only where a local runtime loads them in a test. Not claimed ot
 |---|---|
 | N | none |
 | R8 | 8 random eligible lemmas, same statement-size quarter |
+| P8 | the 8 most frequent training labels that are eligible (popularity control) |
 | M8 | 8 by BM25 over statement constants (reusing `retrieval_eval.py` helpers) |
 | L0 | untrained model of the same profile, up to 8 |
 | L | trained model, up to 8 |
@@ -204,6 +204,6 @@ stage measures it); the lemma-reuse plan's own probe numbers.
 |---|---|
 | 11 Dataset | Factory `build` and `validate`; Task A and G join when there are enough |
 | 12 Verifier | Lemma-reuse runner, `aleph-blind-replay`, `lake comparator`. No new verifier |
-| 13 Baselines | N, R8, M8, L0, O here; M100, R100 in lemma-reuse |
+| 13 Baselines | N, R8, P8, M8, L0, O here; M100, R100 in lemma-reuse |
 | 14 Training | F0, F1, F2 here |
 | 15 Closed loop | Hold. No router. Failed attempts are kept as evidence for the next generation |
