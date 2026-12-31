@@ -117,6 +117,22 @@ values only up to component constants. Linearization constructs a new language a
 compress it. An arbitrary homomorphism already has a cokernel in abelian groups. Neither a
 chain complex nor a comparison of reports is required to define it.
 
+**SOURCE READING.** [Interface modes](../lean4/InterfaceModes.lean) add a cost to a
+specified product interface. A mode is a product of slot predicates contained in a demand;
+a cover collects such modes, and its cost is their number. The zero and one criteria, the
+pairwise clash lower bound, and the finite search are stated in
+[ANM-167–173](../paper_claim_ledger.md#anm-167). Equality of n-bit inputs costs 2ⁿ modes,
+while four-value inequality shows that pairwise clashes do not always certify the minimum.
+A disjoint cover may cost more than an overlapping one. A composite cover comes from the
+outer demand and the inner demands it induces, but optimal local covers can still give a
+nonminimal global cover. The finite search needs an enumerated carrier and a complete codec;
+no efficiency bound follows. This source was not independently built in this update.
+
+**INTERPRETATION.** A new interface or operation may change the mode cost of a named demand;
+that cost alone does not establish acquisition, transfer, intelligence or a benefit on other
+tasks. Compare the same demand and account for the permitted slots and operations before
+calling a change a saving. For partial maps, an undefined result does not satisfy the demand.
+
 ## D. Compression, obstruction and fertility
 
 **PROVED.** The coarsest report preserving a family of total demands has the intersection of
