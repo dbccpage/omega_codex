@@ -323,10 +323,14 @@ pub fn classify_cluster(members: &[&AuditDecl]) -> ClusterClass {
     if user.len() < 2 {
         return ClusterClass::GeneratedAuxiliary;
     }
-    if user.iter().any(|d| d.kind != "theorem") {
+    // Phase 10.1C: the class follows the user-named theorems. A definition
+    // sharing their type (an `abbrev` alias of a theorem, say) does not hide a
+    // theorem duplicate; it stays a member of the cluster.
+    let thms: Vec<&&&AuditDecl> = user.iter().filter(|d| d.kind == "theorem").collect();
+    if thms.len() < 2 {
         return ClusterClass::DefinitionType;
     }
-    let mods: BTreeSet<&str> = user.iter().map(|d| d.module.as_str()).collect();
+    let mods: BTreeSet<&str> = thms.iter().map(|d| d.module.as_str()).collect();
     if mods.len() >= 2 {
         ClusterClass::CrossModuleTheorem
     } else {
@@ -897,6 +901,8 @@ mod tests {
             // a user pair plus a generated companion stays a theorem cluster,
             // and the representative is user-named
             in_mod("C.mk.inj", "M3", "theorem", "kU"), in_mod("C.u", "M1", "theorem", "kU"), in_mod("D.u", "M2", "theorem", "kU"),
+            // an `abbrev` alias of a theorem does not hide the theorem pair
+            in_mod("E.alias", "M1", "def", "kA"), in_mod("E.a", "M1", "theorem", "kA"), in_mod("F.a", "M2", "theorem", "kA"),
         ];
         let rev = rev_index(&decls);
         let clean = |_: &str| true;
@@ -904,11 +910,11 @@ mod tests {
         let classes: Vec<&str> = cl.iter().map(|c| c.class.as_str()).collect();
         assert_eq!(
             classes,
-            vec!["cross-module-theorem", "cross-module-theorem", "same-module-theorem", "definition-type-only",
+            vec!["cross-module-theorem", "cross-module-theorem", "cross-module-theorem", "same-module-theorem", "definition-type-only",
                  "generated-auxiliary", "trivial-type"]
         );
         assert_eq!(cl[0].members.len(), 3, "the 3-member theorem cluster leads on size");
-        assert_eq!(cl[0].representative, "C.u");
+        assert!(cl.iter().any(|c| c.representative == "C.u"));
         assert!(is_generated_name("X.mk.congr_simp") && is_generated_name("X._proof_1") && !is_generated_name("X.tally_inj"));
     }
 
