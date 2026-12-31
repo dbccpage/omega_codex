@@ -3427,6 +3427,282 @@ theorem smallest_counterexamples :
 
 end Graphs
 
+open Finset
+
+
+/-! ## 13. Degenerate cases and countermodels -/
+
+section Degenerate
+
+variable {V : Type} [Fintype V] [DecidableEq V] {G : SimpleGraph V} {P : Table V Bool}
+
+/-- With no pairs there is nothing to miss. -/
+theorem distance_of_no_edges (h : ∀ i j, ¬ G.Adj i j) (P : Table V Bool) : IsDistance G P 0 :=
+  isDistance_zero_iff.2 ⟨fun x => if x = fun _ => true then 1 else 0,
+    ⟨fun x => by split_ifs <;> norm_num, by simp⟩, fun i j hij => absurd hij (h i j)⟩
+
+/-- A graph without cycles gives no cycle to test. -/
+theorem no_cycle_of_isAcyclic (hG : G.IsAcyclic) {n : ℕ} (hn : 3 ≤ n) :
+    IsEmpty (SimpleGraph.Copy (SimpleGraph.cycleGraph n) G) := by
+  by_contra h
+  rw [not_isEmpty_iff] at h
+  obtain ⟨v, p, hp, _⟩ := (SimpleGraph.cycleGraph_isContained_iff (by omega)).1 h
+  exact hG p hp
+
+/-- A forest has no triangle minor. -/
+theorem no_minor_of_isAcyclic (hG : G.IsAcyclic) {k : ℕ} (hk : 3 ≤ k) : ¬ HasCliqueMinor G k := by
+  rintro ⟨B, h1, h2, h3⟩
+  have e01 : (⟨0, by omega⟩ : Fin k) ≠ ⟨1, by omega⟩ := by simp
+  have e02 : (⟨0, by omega⟩ : Fin k) ≠ ⟨2, by omega⟩ := by simp
+  have e12 : (⟨1, by omega⟩ : Fin k) ≠ ⟨2, by omega⟩ := by simp
+  obtain ⟨u, hu, v, hv, huv⟩ := h3 _ _ e01
+  obtain ⟨u', hu', w, hw, huw⟩ := h3 _ _ e02
+  obtain ⟨v', hv', w', hw', hvw⟩ := h3 _ _ e12
+  have hb := SimpleGraph.isAcyclic_iff_forall_adj_isBridge.1 hG huv
+  rw [SimpleGraph.isBridge_iff] at hb
+  refine hb ?_
+  -- inside one part the edge `uv` is not used
+  have inside : ∀ i (a b : V), a ∈ B i → b ∈ B i →
+      (G.deleteEdges {s(u, v)}).Reachable a b := by
+    intro i a b ha hb
+    obtain ⟨p⟩ := (h1 i).preconnected ⟨a, ha⟩ ⟨b, hb⟩
+    have : ∀ (x y : B i), (G.induce (B i)).Walk x y →
+        (G.deleteEdges {s(u, v)}).Reachable x.1 y.1 := by
+      intro x y p
+      induction p with
+      | nil => exact SimpleGraph.Reachable.refl _
+      | @cons x y _ hxy _ ih =>
+        refine SimpleGraph.Reachable.trans (SimpleGraph.Adj.reachable ?_) ih
+        refine SimpleGraph.deleteEdges_adj.2 ⟨hxy, fun hc => ?_⟩
+        rw [Set.mem_singleton_iff, Sym2.eq_iff] at hc
+        have hne : ∀ z, z ∈ B i → z ∈ B ⟨0, by omega⟩ → i = ⟨0, by omega⟩ := fun z a b => by
+          by_contra hh; exact Set.disjoint_left.1 (h2 _ _ hh) a b
+        have hne' : ∀ z, z ∈ B i → z ∈ B ⟨1, by omega⟩ → i = ⟨1, by omega⟩ := fun z a b => by
+          by_contra hh; exact Set.disjoint_left.1 (h2 _ _ hh) a b
+        rcases hc with ⟨a1, a2⟩ | ⟨a1, a2⟩
+        · exact e01 ((hne _ x.2 (a1 ▸ hu)).symm.trans (hne' _ y.2 (a2 ▸ hv)))
+        · exact e01 ((hne _ y.2 (a2 ▸ hu)).symm.trans (hne' _ x.2 (a1 ▸ hv)))
+    exact this _ _ p
+  have across : ∀ (a b : V), G.Adj a b → (∃ i, i ≠ ⟨0, by omega⟩ ∧ i ≠ ⟨1, by omega⟩ ∧ b ∈ B i) →
+      (G.deleteEdges {s(u, v)}).Reachable a b := by
+    rintro a b hab ⟨i, hi0, hi1, hbi⟩
+    refine SimpleGraph.Adj.reachable (SimpleGraph.deleteEdges_adj.2 ⟨hab, fun hc => ?_⟩)
+    rw [Set.mem_singleton_iff, Sym2.eq_iff] at hc
+    rcases hc with ⟨_, a2⟩ | ⟨_, a2⟩
+    · exact Set.disjoint_left.1 (h2 _ _ hi1) hbi (a2 ▸ hv)
+    · exact Set.disjoint_left.1 (h2 _ _ hi0) hbi (a2 ▸ hu)
+  exact ((inside _ _ _ hu hu').trans (across _ _ huw ⟨_, e02.symm, e12.symm, hw⟩)).trans
+    ((inside _ _ _ hw hw').trans
+      ((across _ _ hvw ⟨_, e02.symm, e12.symm, hw'⟩).symm.trans (inside _ _ _ hv' hv)))
+
+/-- On a tree, or any graph without cycles, a consistent table has distance zero. -/
+theorem distance_of_isAcyclic (hG : G.IsAcyclic) (hP : IsTable G P) (hC : Consistent G P) :
+    IsDistance G P 0 :=
+  (zero_on_cycles_iff G).2 (no_minor_of_isAcyclic hG (by norm_num)) P hP hC
+    fun r ⟨_, c, hn, _⟩ => ((no_cycle_of_isAcyclic hG hn).false c).elim
+
+/-- The table of one assignment. -/
+def certain (x : V → Bool) : Table V Bool := fun i j a b => if x i = a ∧ x j = b then 1 else 0
+
+/-- A deterministic consistent table is the table of one assignment, on every graph. -/
+theorem distance_of_deterministic (hP : IsTable G P) (hC : Consistent G P)
+    (hD : ∀ i j, G.Adj i j → ∀ a b, P i j a b = 0 ∨ P i j a b = 1) : IsDistance G P 0 := by
+  classical
+  let x : V → Bool := fun i => decide (varShare G P i = 1)
+  refine isDistance_zero_iff.2 ⟨fun y => if y = x then 1 else 0,
+    ⟨fun y => by split_ifs <;> norm_num, by simp⟩, fun i j h => ?_⟩
+  have h1 := varShare_eq hC h
+  have h2 := varShare_eq hC h.symm
+  have hx : ∀ i, x i = decide (varShare G P i = 1) := fun _ => rfl
+  have ht := hP.total i j h
+  simp only [Fintype.sum_bool] at h1 h2 ht
+  rw [hP.symm i j h, hP.symm i j h] at h2
+  funext a b
+  have h3 : tableOf (fun y => if y = x then (1 : ℚ) else 0) i j a b
+      = if x i = a ∧ x j = b then 1 else 0 := by
+    unfold tableOf
+    rw [Finset.sum_eq_single x (fun y _ hy => by simp [hy]) (by simp)]
+    simp
+  rw [h3, hx, hx, ← h1, ← h2]
+  rcases hD i j h true true with a1 | a1 <;> rcases hD i j h true false with a2 | a2 <;>
+    rcases hD i j h false true with a3 | a3 <;> rcases hD i j h false false with a4 | a4 <;>
+    rw [a1, a2, a3, a4] at ht <;> norm_num at ht <;>
+    cases a <;> cases b <;> simp [a1, a2, a3, a4]
+
+end Degenerate
+
+/-! ### Tables on the triangle -/
+
+section Triangle
+
+/-- A balanced triangle given by its three differences. -/
+def triangle (u v w : ℚ) : Table (Fin 3) Bool := fun i j => pairTable (1 / 2) (1 / 2)
+  (if i = j then 0 else if i.val + j.val = 1 then u else if i.val + j.val = 3 then v else w)
+
+theorem triangle_spec {u v w : ℚ} (hu : 0 ≤ u ∧ u ≤ 1) (hv : 0 ≤ v ∧ v ≤ 1) (hw : 0 ≤ w ∧ w ≤ 1) :
+    IsTable (SimpleGraph.cycleGraph 3) (triangle u v w) ∧
+      Balanced (SimpleGraph.cycleGraph 3) (triangle u v w) := by
+  have h : ∀ i j : Fin 3, ∀ a b, 0 ≤ triangle u v w i j a b := by
+    intro i j a b
+    unfold triangle
+    split_ifs <;> cases a <;> cases b <;> simp only [pairTable] <;> linarith [hu.1, hu.2, hv.1, hv.2, hw.1, hw.2]
+  refine ⟨⟨fun i j _ => h i j, fun i j _ => ?_, fun i j _ a b => ?_⟩, fun i j _ a => ?_⟩
+  · simp only [triangle, pairTable, Fintype.sum_bool]; ring
+  · unfold triangle; rw [pairTable_swap, add_comm i.val j.val]; simp only [eq_comm]
+  · cases a <;> simp only [triangle, pairTable, Fintype.sum_bool] <;> ring
+
+theorem triangle_excess {u v w : ℚ} (hu : 0 ≤ u ∧ u ≤ 1) (hv : 0 ≤ v ∧ v ≤ 1) (hw : 0 ≤ w ∧ w ≤ 1)
+    (s : Fin 3 → Bool) : excess (triangle u v w) s = (1 - ((if s 0 then u else 1 - u)
+      + (if s 1 then v else 1 - v) + (if s 2 then w else 1 - w))) / 3 := by
+  rw [excess_eq (by norm_num) (triangle_spec hu hv hw).1, Fin.sum_univ_three]
+  rw [show triangle u v w 0 (0 + 1) = pairTable (1 / 2) (1 / 2) u from rfl,
+    show triangle u v w 1 (1 + 1) = pairTable (1 / 2) (1 / 2) v from rfl,
+    show triangle u v w 2 (2 + 1) = pairTable (1 / 2) (1 / 2) w from rfl]
+  simp only [miss_pairTable]
+  norm_num
+
+/-- The distance of a balanced triangle: the worst of its four sign patterns. -/
+theorem triangle_distance {u v w : ℚ} (hu : 0 ≤ u ∧ u ≤ 1) (hv : 0 ≤ v ∧ v ≤ 1)
+    (hw : 0 ≤ w ∧ w ≤ 1) (d : ℚ) :
+    IsDistance (SimpleGraph.cycleGraph 3) (triangle u v w) d ↔
+      IsGreatest {0, (u + v + w - 2) / 3, (u - v - w) / 3, (v - u - w) / 3, (w - u - v) / 3} d := by
+  rw [cycle_distance_eq_greatest (by norm_num) (triangle_spec hu hv hw).1
+    (triangle_spec hu hv hw).2.consistent]
+  have h : ({0} ∪ {r | ∃ s : Fin 3 → Bool, OddSigns s ∧ excess (triangle u v w) s = r} : Set ℚ)
+      = {0, (u + v + w - 2) / 3, (u - v - w) / 3, (v - u - w) / 3, (w - u - v) / 3} := by
+    ext r
+    simp only [Set.mem_union, Set.mem_singleton_iff, Set.mem_setOf_eq, Set.mem_insert_iff]
+    refine or_congr Iff.rfl ⟨?_, ?_⟩
+    · rintro ⟨s, hs, rfl⟩
+      rw [triangle_excess hu hv hw]
+      unfold OddSigns at hs
+      rw [Fin.prod_univ_three] at hs
+      cases h0 : s 0 <;> cases h1 : s 1 <;> cases h2 : s 2 <;> rw [h0, h1, h2] at hs <;>
+        norm_num [spin] at hs
+      · left; simp; ring
+      · right; left; simp; ring
+      · right; right; left; simp; ring
+      · right; right; right; simp; ring
+    · have mk : ∀ s : Fin 3 → Bool, (spin (s 0) * spin (s 1) * spin (s 2) = -1) → OddSigns s :=
+        fun s h => by unfold OddSigns; rw [Fin.prod_univ_three]; exact h
+      rintro (rfl | rfl | rfl | rfl)
+      · refine ⟨![false, false, false], mk _ (by norm_num [spin]), ?_⟩
+        rw [triangle_excess hu hv hw]; simp; ring
+      · refine ⟨![false, true, true], mk _ (by norm_num [spin]), ?_⟩
+        rw [triangle_excess hu hv hw]; simp; ring
+      · refine ⟨![true, false, true], mk _ (by norm_num [spin]), ?_⟩
+        rw [triangle_excess hu hv hw]; simp; ring
+      · refine ⟨![true, true, false], mk _ (by norm_num [spin]), ?_⟩
+        rw [triangle_excess hu hv hw]; simp; ring
+  rw [h]
+
+/-- On the boundary of a cycle condition the distance is exactly zero: here the condition of the
+signs `(-,-,-)` holds with equality. -/
+theorem boundary_distance :
+    IsDistance (SimpleGraph.cycleGraph 3) (triangle (2 / 3) (2 / 3) (2 / 3)) 0 ∧
+      excess (triangle (2 / 3) (2 / 3) (2 / 3)) (fun _ => false) = 0 := by
+  constructor
+  · rw [triangle_distance (by norm_num) (by norm_num) (by norm_num)]
+    constructor
+    · simp
+    · rintro r (rfl | rfl | rfl | rfl | rfl) <;> norm_num
+  · rw [triangle_excess (by norm_num) (by norm_num) (by norm_num)]; norm_num
+
+/-- Exchange the two values of the variables that `f` marks. -/
+def relabel {V : Type} (f : V → Bool) (P : Table V Bool) : Table V Bool :=
+  fun i j a b => P i j (xor (f i) a) (xor (f j) b)
+
+/-- **The converse fails.** Two balanced triangles have the same distance on every cycle, once zero
+and once positive, and no exchange of values takes one to the other. -/
+theorem distances_do_not_determine_table :
+    (IsDistance (SimpleGraph.cycleGraph 3) (triangle (1 / 2) (1 / 2) (1 / 2)) 0 ∧
+      IsDistance (SimpleGraph.cycleGraph 3) (triangle (1 / 4) (1 / 4) (1 / 4)) 0 ∧
+      ∀ f, relabel f (triangle (1 / 2) (1 / 2) (1 / 2)) 0 1 ≠ triangle (1 / 4) (1 / 4) (1 / 4) 0 1) ∧
+    (IsDistance (SimpleGraph.cycleGraph 3) (triangle 1 1 (1 / 2)) (1 / 6) ∧
+      IsDistance (SimpleGraph.cycleGraph 3) (triangle (5 / 6) (5 / 6) (5 / 6)) (1 / 6) ∧
+      ∀ f, relabel f (triangle 1 1 (1 / 2)) 0 1 ≠ triangle (5 / 6) (5 / 6) (5 / 6) 0 1) := by
+  refine ⟨⟨?_, ?_, by decide +kernel⟩, ?_, ?_, by decide +kernel⟩ <;>
+    rw [triangle_distance (by norm_num) (by norm_num) (by norm_num)] <;>
+    refine ⟨by norm_num, ?_⟩ <;> rintro r (rfl | rfl | rfl | rfl | rfl) <;> norm_num
+
+/-- What does hold: exchanging values never changes a distance. -/
+theorem relabel_distance {V : Type} [Fintype V] [DecidableEq V] {G : SimpleGraph V}
+    {P : Table V Bool} (f : V → Bool) {d : ℚ} :
+    IsDistance G (relabel f P) d ↔ IsDistance G P d := by
+  have key : ∀ (P : Table V Bool) (μ : (V → Bool) → ℚ), IsAccount μ →
+      ∃ ν, IsAccount ν ∧ tableDist G (relabel f P) (tableOf ν) = tableDist G P (tableOf μ) := by
+    intro P μ hμ
+    let e : (V → Bool) ≃ (V → Bool) :=
+      ⟨fun x i => xor (f i) (x i), fun x i => xor (f i) (x i), fun x => by funext i; simp,
+        fun x => by funext i; simp⟩
+    refine ⟨fun x => μ (e x), ⟨fun x => hμ.nonneg _, (e.sum_comp μ).trans hμ.total⟩, ?_⟩
+    have h1 : ∀ i j, tableOf (fun x => μ (e x)) i j = relabel f (tableOf μ) i j := by
+      intro i j; funext a b
+      unfold relabel tableOf
+      rw [← e.sum_comp fun x => if x i = xor (f i) a ∧ x j = xor (f j) b then μ x else 0]
+      refine Finset.sum_congr rfl fun x _ => ?_
+      have : (e x i = xor (f i) a ∧ e x j = xor (f j) b) ↔ (x i = a ∧ x j = b) := by
+        simp only [e, Equiv.coe_fn_mk]
+        cases f i <;> cases f j <;> cases x i <;> cases x j <;> cases a <;> cases b <;> simp
+      simp only [this]
+    have h2 : ∀ i j, tv (relabel f P i j) (tableOf (fun x => μ (e x)) i j)
+        = tv (P i j) (tableOf μ i j) := by
+      intro i j
+      rw [h1]
+      unfold tv relabel
+      congr 1
+      cases f i <;> cases f j <;> simp only [Fintype.sum_bool, Bool.false_bne, Bool.true_bne,
+        Bool.not_true, Bool.not_false] <;> ring
+    refine le_antisymm (tableDist_le_iff.2 ⟨tableDist_nonneg _ _ _, fun i j h => ?_⟩)
+      (tableDist_le_iff.2 ⟨tableDist_nonneg _ _ _, fun i j h => ?_⟩)
+    · rw [h2]; exact tv_le_tableDist _ _ h
+    · rw [← h2]; exact tv_le_tableDist _ _ h
+  have hinv : relabel f (relabel f P) = P := by
+    funext i j a b; simp [relabel]
+  have one : ∀ (P : Table V Bool), IsDistance G P d → IsDistance G (relabel f P) d := by
+    intro P h
+    obtain ⟨μ, hμ, hd⟩ := h.1
+    obtain ⟨ν, hν, h1⟩ := key P μ hμ
+    refine isDistance_of hν (h1.trans hd).le fun κ hκ => ?_
+    obtain ⟨κ', hκ', h2⟩ := key (relabel f P) κ hκ
+    rw [← h2, show relabel f (relabel f P) = P by funext i j a b; simp [relabel]]
+    exact h.le hκ'
+  exact ⟨fun h => hinv ▸ one _ h, one P⟩
+
+/-- Three certain pairs that cannot be read together: `(+,+)`, `(-,+)`, `(+,-)` around the cycle. -/
+def clash : Table (Fin 3) Bool := fun i j a b =>
+  let v : Fin 3 → Fin 3 → Bool := fun i j =>
+    match i.val, j.val with
+    | 1, 2 => false
+    | 0, 2 => false
+    | _, _ => true
+  if v i j = a ∧ v j i = b then 1 else 0
+
+/-- **Without consistency the cycle conditions say nothing.** `clash` meets every one of them, and
+its distance is `1/2`. -/
+theorem clash_distance :
+    IsTable (SimpleGraph.cycleGraph 3) clash ∧ ¬ Consistent (SimpleGraph.cycleGraph 3) clash ∧
+      (∀ s, OddSigns s → excess clash s ≤ 0) ∧
+      IsDistance (SimpleGraph.cycleGraph 3) clash (1 / 2) := by
+  have hT : IsTable (SimpleGraph.cycleGraph 3) clash :=
+    ⟨by decide +kernel, by decide +kernel, by decide +kernel⟩
+  refine ⟨hT, fun h => ?_, by unfold OddSigns; decide +kernel, ?_⟩
+  · have := h 1 0 2 (by decide) (by decide) true
+    revert this; decide +kernel
+  · refine isDistance_of (μ := fun x => (if x = ![true, true, true] then 1 / 2 else 0)
+      + if x = ![false, false, true] then 1 / 2 else 0)
+      ⟨by decide +kernel, by decide +kernel⟩
+      (tableDist_le_iff.2 ⟨by norm_num, by decide +kernel⟩) fun ν hν => ?_
+    have h := unmeetable_lower_bound hT (ι := Bool) (fun k => if k then (1, 0) else (1, 2))
+      (by decide) (fun k a _ => a = k) (fun x => ⟨!(x 1), by cases hx : x 1 <;> simp [hx]⟩) hν
+    have h1 : (∑ k : Bool, ∑ a, ∑ b, if a = k then clash (if k then ((1 : Fin 3), (0 : Fin 3)) else (1, 2)).1
+        (if k then ((1 : Fin 3), (0 : Fin 3)) else (1, 2)).2 a b else 0) = 2 := by decide +kernel
+    rw [h1, Fintype.card_bool] at h
+    push_cast at h
+    linarith
+
+end Triangle
+
 end CommonAccount
 
 #print axioms CommonAccount.unmeetable_lower_bound
@@ -3447,3 +3723,10 @@ end CommonAccount
 #print axioms CommonAccount.balanced_distance
 #print axioms CommonAccount.balanced_of_card_le_four
 #print axioms CommonAccount.smallest_counterexamples
+#print axioms CommonAccount.distance_of_isAcyclic
+#print axioms CommonAccount.distance_of_deterministic
+#print axioms CommonAccount.triangle_distance
+#print axioms CommonAccount.boundary_distance
+#print axioms CommonAccount.distances_do_not_determine_table
+#print axioms CommonAccount.relabel_distance
+#print axioms CommonAccount.clash_distance
