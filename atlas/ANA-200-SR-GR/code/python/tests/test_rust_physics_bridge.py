@@ -52,7 +52,7 @@ from gr_l1.infrastructure.rust_bridge import (
 
 
 def _src_root() -> Path:
-    return Path(__file__).resolve().parents[2] / "src" / "gr_l1"
+    return Path(__file__).resolve().parents[3] / "src" / "gr_l1"
 
 
 def test_exact_quotient_port_protocol_and_adapter_parity() -> None:

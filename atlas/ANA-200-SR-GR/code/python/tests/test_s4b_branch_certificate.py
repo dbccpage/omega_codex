@@ -22,7 +22,7 @@ from gr_l1.domain.regge.s4b_branch_certificate import (
     vanishes_on_closed_interval,
 )
 
-REPO = Path(__file__).resolve().parents[6]
+REPO = Path(__file__).resolve().parents[7]
 LEAN_SPIN = REPO / "lean4" / "WitnessedDifference" / "JointLorentzianCausalSpinor.lean"
 PILOT = REPO / "experiments" / "chalmers" / "code" / "python" / "s4b_coupled_capstone.py"
 WIDE = (Fraction(1, 12), Fraction(1, 4))

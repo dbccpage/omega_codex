@@ -460,7 +460,7 @@ def test_intrinsic_cauchy_sandwich_unit_tet_and_adversarial_rejections() -> None
 def test_lean4_intrinsic_lorentzian_regge_source_hygiene() -> None:
     """Verify GR002/IntrinsicLorentzianRegge.lean has no forbidden imports or axioms."""
     lean_path = (
-        Path(__file__).resolve().parents[2]
+        Path(__file__).resolve().parents[3]
         / "lean4"
         / "GR002"
         / "IntrinsicLorentzianRegge.lean"

@@ -908,7 +908,7 @@ The following finite mechanisms — and only these — are newly
 mechanized, in core-only Lean 4 (toolchain v4.33.0, exact `Rat`, no
 Mathlib) under `lean4/GR090/` and in exact `Fraction` Python at
 `code/python/gr090_mechanisms.py` with tests at
-`code/tests/test_gr090_mechanisms.py`. They formalize the finite
+`code/python/tests/test_gr090_mechanisms.py`. They formalize the finite
 content underneath R02–R04, the scaling/spectral notes, and Class-A
 constraint closure, with the ledger fences applied: additive cochain
 curvature is **decoupled** from metric Regge deficit, and float LP
