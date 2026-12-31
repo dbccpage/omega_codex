@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.EllipticCurves.TranslationPoints.SingleTranslation
+import Gln.AnabelianGeometry.Foundations.EllipticCurves.TranslationPoints.SmallTranslation
+import Gln.AnabelianGeometry.Foundations.EllipticCurves.TranslationPoints.Part02
+import Gln.AnabelianGeometry.Foundations.EllipticCurves.GenericTranslation.InverseCoefficients
+noncomputable section
+namespace PadicSections.G.LocalCurveModels
+
+theorem chord_map_of_two_translations (hF2 : BasePointsJoinedByTwoTranslations) : ChordMapOnCovers :=
+  chord_map_of_chain_rule_of_independence smallTranslationBound_holds nearPointDifferenceSize_holds chordClassChainRule_holds
+    (basePointIndependence_of_translations smallTranslationBound_holds nearPointDifferenceSize_holds (translationInvariance_of_coefficientBounds LtL_U2E_P_p1 LtL_U2E_P_p2) hF2)
+
+end PadicSections.G.LocalCurveModels

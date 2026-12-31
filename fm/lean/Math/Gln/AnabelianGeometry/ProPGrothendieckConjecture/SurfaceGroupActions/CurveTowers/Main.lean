@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CurveTowers.OpenSubgroupIntegralElement
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CurveTowers.ThricePuncturedLine
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CurveTowers.RootCharacter
+
+namespace ProPGrothendieck.TowerLevels₃
+theorem curveTower_head : SurfaceActionLimitTower.HyperbolicOneFibreCriterion ∧ SurfaceActionLimitTower.MM ∧ SurfaceActionLimitTower.SubPadicHyperbolicFibreCriterion ∧ SurfaceActionLimitTower.SubPadicCuspExamples := ⟨fm_holds₃, mm_holds₂, fy_holds, my_holds₂⟩
+end ProPGrothendieck.TowerLevels₃

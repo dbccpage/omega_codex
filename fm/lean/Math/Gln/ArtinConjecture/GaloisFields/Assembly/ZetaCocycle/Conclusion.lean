@@ -1,0 +1,44 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ZetaCocycle.CocycleHypotheses
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GodementJacquetLocal.GammaFactorNonvanishing
+import Gln.ArtinConjecture.GaloisFields.Analysis.HermitianMatrixIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConeQuotientIntegration.ConeAction
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ZetaIntegralEntire.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.ThetaSeries.DecayAtInfinity
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ThetaPoisson.DecayAtZero
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ThetaPullback.Main
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.PolynomialRepresentations.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConeQuotientIntegration.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ZetaIntegralUnfolding.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ArchimedeanFibreIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.StokesOnQuotient.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DivergenceTheorem.Main
+import Gln.ArtinConjecture.GaloisFields.RealGroups.GindikinIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ArchimedeanFibreIntegral.FibreIdentity
+import Gln.ArtinConjecture.GaloisFields.Analysis.HermitianConeKernel.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FibreIntegralSmooth.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FibreIntegralDerivative.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ClosedFormGrowth.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.DifferentialForms.StokesHomotopyInvariance
+import Gln.ArtinConjecture.GaloisFields.Analysis.ShuffleTriangulation.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FundamentalDomain.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.SegmentHomotopy.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GindikinHomotopy.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ZetaIntegralEulerProduct.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.EulerProductDoubleCosets.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.UnramifiedZetaIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GodementJacquetLocal.RamifiedPlaces
+namespace ArtinGalois.ZA
+open ArtinGalois.Z ArtinGalois.ConeSegmentHomotopy ArtinGalois.QuotientStokesForms
+theorem tool : DifferentialFormLemmas := ⟨stokes_simplex_holds, homInv_holds, tri_holds, dominatedParametricIntegralSmooth_holds, fundamentalDomainOfQuotient_holds s0_holds quoL_holds⟩
+theorem pullS : PullbackHasSum := pullM_holds polHi_holds polLo_holds theta_decay_at_infinity_holds
+theorem stY : StY := quotientStokesOfDivergence_holds (divergenceOfQuotient_holds s0_holds quo_holds quoL_holds)
+theorem s1 : S1 := s1M_holds theta_decay_at_infinity_holds thetaDecayAtZero_holds pullS quo_holds quoL_holds
+theorem cocycleFormHypotheses_holds : CocycleFormHypotheses := ⟨tool, stY, s1, pullS⟩
+theorem p4C_holds : P4C := p4J_holds ArtinGalois.AutZ.archimedeanIntegralFormula_holds s0_holds s1 (s2N_holds s0_holds quo_holds quoL_holds)
+  (s3N_holds quo_holds quoL_holds stY gindikinIntegral_holds
+    (kernelIntegralPropertyOfEquivariance_holds kerBdS_holds fibreIntegral_smooth_holds kernelIntegralEquivariant_holds etaGr2_holds tool etaGr_holds gamInt_holds)
+    (homotopyFormulaOfSegmentHomotopy_holds gIntP_holds segmentHomotopyFormula_holds segmentHomotopyEquivariant_holds segGP_holds kerBdS_holds fibreIntegral_smooth_holds kernelWedgeLeibnizPointwise_holds stokesCP_holds
+      kernelIntegralEquivariant_holds tool etaGr2_holds gamInt_holds))
+theorem s4C_holds : S4C := ArtinGalois.HeckeEigenStandardLevel.s4J_holds ArtinGalois.HeckeEigenStandardLevel.stdD_holds ArtinGalois.HeckeEigenStandardLevel.doubleCosetEulerProduct_holds ArtinGalois.HeckeEigenStandardLevel.sphSer_holds
+  ArtinGalois.HeckeEigenStandardLevel.locUnr_holds ArtinGalois.HeckeEigenStandardLevel.locT_holds
+end ArtinGalois.ZA

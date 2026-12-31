@@ -1,0 +1,12 @@
+import Gln.Functoriality.SmallRank.Assembly.UnitaryBaseChange.ConditionalLift
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryLatticeDatum.ProductAtInfinity
+import Gln.Functoriality.SmallRank.LieTheory.UnitaryCohomology.Main
+import Gln.Functoriality.SmallRank.LieTheory.UnitaryCohomology.HighestWeights
+import Gln.Functoriality.SmallRank.Assembly.UnitaryBaseChange.ZetaIntegralTheorems
+import Gln.Functoriality.SmallRank.Adeles.UnitaryGroups.Main
+import Gln.Functoriality.SmallRank.Assembly.SimpleTraceFormula.Main
+
+namespace UnitaryBaseChange
+theorem gu' (h : UnitaryLatticeDatum₂) : UnitaryGroupSideStatement := unitaryGroupSideStatement_of_latticeDatum aut eulerPoincareExists_holds eulerPoincare_casimir_eigenvalue eulerPoincare_homotopic_id eulerPoincare_decomposition eulerPoincare_lefschetz_one geo ellipticOrbitsProper_holds twistedOrbitalIntegral_eq_zero_of_reducible fla soft am lm stV existsInvariantCochain_holds SimpleTraceFormula.supercuspidalCoefficients_holds
+  SimpleTraceFormula.AP_holds SimpleTraceFormula.soft UnitaryWhittaker.tMeas' UnitaryWhittaker.tDec' UnitaryWhittaker.endGlob_all UnitaryWhittaker.stAdm h
+end UnitaryBaseChange

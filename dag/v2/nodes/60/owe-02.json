@@ -62,10 +62,10 @@
     "N03",
     "N05"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The original oriented construction from the inscription '<>' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the Unpointed route (OWE-203, DER-802).",
-  "statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
+  "statement_sha256": "4b72434fd8301251e1d306079c1b789b167c11267252df70ad790e5bd9c5486c",
   "status_detail": "SUPPLIED_HOST_TERMS",
   "subjects": [
     {
@@ -91,7 +91,7 @@
     "rationale": "The directed route supplies a related pair of distinct positions and a carrier. The Unpointed route reaches the oriented comparison after selection.",
     "reviewed_statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
     "slug": "oriented-off-diagonal-witness",
-    "status": "CURRENT",
+    "status": "NEEDS_RE_REVIEW",
     "topic_review": "statement-reviewed"
   },
   "title": "Oriented Off-Diagonal Mark Witness (S1)"

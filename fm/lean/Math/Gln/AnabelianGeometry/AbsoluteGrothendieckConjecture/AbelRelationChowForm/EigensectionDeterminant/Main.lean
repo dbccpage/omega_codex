@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AbelRelationChowForm.EigensectionDeterminant.LeadingCoefficient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AbelRelationChowForm.DeterminantReduction.Tau
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AbelRelationChowForm.DeterminantReduction.Class
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AbelRelationChowForm.DeterminantReduction.Main
+
+namespace AbsoluteGrothendieck.PointsSpecialisationsForms.EigensectionDeterminant
+variable {p : ℕ} [Fact p.Prime]
+
+theorem eigensection_det_of_inputs : InC p → GaussFieldCocycleHypotheses p → DerivationAgreementNormBound p → EigensectionDeterminantLimit p := fun hC =>
+  AbsoluteGrothendieck.PointsSpecialisationsForms.Dx.determinant_reduction_of_etaClassSum AbsoluteGrothendieck.PointsSpecialisationsForms.Dx.etaClassSum_holds (leadingCoeffEquivariant_of_twist (AbsoluteGrothendieck.PointsSpecialisationsForms.Dx.characterTwistRingHom_of_discFunctionProperties hC.fn)) hC
+
+end AbsoluteGrothendieck.PointsSpecialisationsForms.EigensectionDeterminant

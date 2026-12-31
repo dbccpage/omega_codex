@@ -9,7 +9,7 @@ use std::path::{Path, PathBuf};
 
 const DOC: &str = include_str!(concat!(
     env!("CARGO_MANIFEST_DIR"),
-    "/../../../dag/derivations/cw_migration/der_10582_replay_institution.md"
+    "/../../../../dag/derivations/cw_migration/der_10582_replay_institution.md"
 ));
 const BASE: &str = "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay";
 const FILES: [&str; 3] = ["manuscript.md", "positive.json", "negative.json"];
@@ -22,7 +22,7 @@ struct Pin {
 type Pins = BTreeMap<String, [Pin; 3]>;
 
 fn root() -> PathBuf {
-    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..").join(BASE)
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..").join(BASE)
 }
 
 fn expected_dirs() -> BTreeSet<String> {

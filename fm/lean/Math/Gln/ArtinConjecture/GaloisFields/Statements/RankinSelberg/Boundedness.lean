@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.Basic
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.InducedOftenGood
+def BoundednessOfExtendedInputs : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.GrunwaldWangSoluble → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehFixedFormBound → ArtinGalois.AutomorphicAnalyticInputs.TensorConductorInequality →
+  ArtinGalois.EllipticWhittakerLocal.EllipticParameterPrimeRank → ArtinGalois.TwistedNonvanishingTowers₂.SumWeakBaseChangeLemma → ArtinGalois.AutomorphicAnalyticInputs.Ca → ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFinitePart → EulerProductBound
+def OftenGoodOfExtendedInputs : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.GrunwaldWangSoluble → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehFixedFormBound → ArtinGalois.AutomorphicAnalyticInputs.TensorConductorInequality →
+  ArtinGalois.EllipticWhittakerLocal.EllipticParameterPrimeRank → ArtinGalois.TwistedNonvanishingTowers₂.SumWeakBaseChangeLemma → ArtinGalois.AutomorphicAnalyticInputs.Ca → ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFinitePart → ArtinGalois.TwistedNonvanishingTowers₂.TowerMembersOftenGood
+def OftenGoodExtendedAssembly : Prop := EntirenessOfAnalyticInputs → BoundednessOfExtendedInputs → FunctionalEquationOfInputs → OftenGoodOfExtendedInputs
+end ArtinGalois.InducedOftenGood

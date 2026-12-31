@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): nonreify_carrier_bound (legacy Refusal.lean:142). Read in dag/derivations/01_pregenesis/foundation_notes_research_map.md (sha256 e605078eb974), Refusal section. The reader could not decide whether a node carries it (possibly DER-09 nonreify_data_preserved_on_dup). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
+  "statement_sha256": "938858c8dbc14d049964c26195b25c9237ba244bf8dcc8b59b0a4d8358f7d7e3",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The source preserves the at-most-one-token condition in the three declared modes when every token event uses the named token.",
-    "reviewed_statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
+    "reviewed_statement_sha256": "938858c8dbc14d049964c26195b25c9237ba244bf8dcc8b59b0a4d8358f7d7e3",
     "slug": "legacy-nonreifying-same-token-carrier-bound",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

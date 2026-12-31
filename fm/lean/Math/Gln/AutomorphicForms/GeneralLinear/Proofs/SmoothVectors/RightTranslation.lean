@@ -1,0 +1,7 @@
+import Gln.AutomorphicForms.GeneralLinear.Proofs.SmoothVectors.TranslateDifferenceBound
+
+namespace GeneralLinearForms.Proofs₂.SmoothVectorRightTranslation
+
+theorem main : GeneralLinearForms.SmoothVectors₃.AllRightTranslationProperties := NearIdentityTestVectors.rtA
+
+end GeneralLinearForms.Proofs₂.SmoothVectorRightTranslation

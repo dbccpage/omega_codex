@@ -78,10 +78,10 @@
     "N05",
     "N06"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Unpointed supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.",
-  "statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
+  "statement_sha256": "3e1f0f89dd9f05a6ca25bbd00d8e929a4b74350a38fc6db06297d434a9d62c31",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {
@@ -116,7 +116,7 @@
     "rationale": "The free single orbit gives a unique edge modulo exchange and a swap ambiguity before quotienting. Uniform ordered extraction on the stated carriers has the BinarySelection requirement.",
     "reviewed_statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
     "slug": "unordered-pointing-and-binary-selection",
-    "status": "CURRENT",
+    "status": "NEEDS_RE_REVIEW",
     "topic_review": "statement-reviewed"
   },
   "title": "A Free Single Orbit and the Price of Unordered Pointing"

@@ -1,0 +1,16 @@
+import Gln.Functoriality.SmallRank.LieTheory.UnitaryCohomology.LowestComponents
+import Gln.Functoriality.SmallRank.LieTheory.WignerLemma.CharacteristicIdentity
+import Gln.Functoriality.SmallRank.LieTheory.UnitaryCohomology.Majorisation
+import Gln.Functoriality.SmallRank.RealGroups.UnitaryCohomology.RankLemmas
+import Gln.Functoriality.SmallRank.RealGroups.UnitaryCohomology.DualCoefficientModule
+open Matrix
+set_option linter.unusedSectionVars false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+set_option linter.unnecessarySeqFocus false
+noncomputable section
+namespace UnitaryBaseChange.UnitaryModuleCohomology
+theorem existsInvariantCochain_of_cochainModule (h1 : CochainCoefficientsUnitaryModule) (h2 : CochainCoefficientsTopVector) : ExistsInvariantCochain := existsInvariantCochain_of_majorisation UnitaryBaseChange.ch RealMajorisation₂.maj topSetShiftDifference_holds stEta stRank stTel h1 h2
+end UnitaryBaseChange.UnitaryModuleCohomology

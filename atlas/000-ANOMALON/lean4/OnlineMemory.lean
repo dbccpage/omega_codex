@@ -139,7 +139,7 @@ theorem surj_to_inj {α : Type u} {β : Type v} {g : α → β} (hg : Surjective
   intro b₁ b₂ h
   have h₁ : g (Classical.choose (hg b₁)) = b₁ := Classical.choose_spec (hg b₁)
   have h₂ : g (Classical.choose (hg b₂)) = b₂ := Classical.choose_spec (hg b₂)
-  rw [← h₁, ← h₂, h]
+  exact h₁.symm.trans ((congrArg g h).trans h₂)
 
 private theorem nat_exists_min_aux {P : Nat → Prop} :
     ∀ k m, m ≤ k → P m → ∃ n, P n ∧ ∀ j, j < n → ¬ P j := by
@@ -235,7 +235,7 @@ theorem fin_injective_le : ∀ {k n : Nat} (f : Fin k → Fin n), Injective f �
         have hfeq : f (emb i) = f (emb j) :=
           punchOut_inj (f last) (f (emb i)) (f (emb j)) (hne i) (hne j) hij
         have hemb : emb i = emb j := hf hfeq
-        exact Fin.ext (congrArg Fin.val hemb)
+        exact Fin.ext (by have h' := congrArg Fin.val hemb; exact h')
       exact Nat.succ_le_succ (ih g hg)
 
 theorem fitsIn_fin_iff (k n : Nat) : FitsIn (Fin k) n ↔ k ≤ n := by
@@ -245,7 +245,7 @@ theorem fitsIn_fin_iff (k n : Nat) : FitsIn (Fin k) n ↔ k ≤ n := by
   · intro h
     refine ⟨fun i => ⟨i.val, by have := i.isLt; omega⟩, ?_⟩
     intro i j hij
-    exact Fin.ext (congrArg Fin.val hij)
+    exact Fin.ext (by have h' := congrArg Fin.val hij; exact h')
 
 theorem fitsIn_zero_iff {α : Type u} : FitsIn α 0 ↔ (α → False) := by
   constructor
@@ -259,7 +259,7 @@ theorem fitsIn_mono {α : Type u} {m n : Nat} (h : FitsIn α m) (hmn : m ≤ n) 
   | ⟨f, hf⟩ =>
     refine ⟨fun a => ⟨(f a).val, by have := (f a).isLt; omega⟩, ?_⟩
     intro x y hxy
-    exact hf (Fin.ext (congrArg Fin.val hxy))
+    exact hf (Fin.ext (by have h' := congrArg Fin.val hxy; exact h'))
 
 theorem fitsIn_of_inj {α : Type u} {β : Type v} {n : Nat}
     (g : α → β) (hg : Injective g) (hβ : FitsIn β n) : FitsIn α n := by
@@ -320,7 +320,7 @@ theorem ExtNat.le_trans {x y z : ExtNat} (hxy : ExtNat.le x y) (hyz : ExtNat.le 
 theorem ExtNat.le_antisymm {x y : ExtNat} (hxy : ExtNat.le x y) (hyx : ExtNat.le y x) :
     x = y := by
   cases x <;> cases y
-  · exact congrArg ExtNat.ofNat (by omega)
+  · exact congrArg ExtNat.ofNat (Nat.le_antisymm hxy hyx)
   · exact False.elim hyx
   · exact False.elim hxy
   · rfl
@@ -602,7 +602,7 @@ theorem realizableWithin_mono {X : Type u} {Y : Type v} {spec : Spec X Y} {m n :
   match h with
   | ⟨M, hM⟩ =>
     let f : Fin m → Fin n := fun i => ⟨i.val, by have := i.isLt; omega⟩
-    have hf : Injective f := fun _ _ hij => Fin.ext (congrArg Fin.val hij)
+    have hf : Injective f := fun i j hij => Fin.ext (by have h' := congrArg Fin.val hij; exact h')
     refine ⟨M.reindexFin f, fun w => ?_⟩
     rw [M.reindexFin_eval f hf w]
     exact hM w
@@ -792,6 +792,7 @@ theorem mn_runFrom {X : Type u} {Y : Type v} (spec : Spec X Y) (u w : List X) :
     change (myhillNerodeAutomaton spec).runFrom (Quot.mk (mnEquiv spec) (u ++ [a])) rest =
       Quot.mk (mnEquiv spec) (u ++ (a :: rest))
     rw [ih (u ++ [a]), list_append_assoc]
+    rfl
 
 theorem mn_run {X : Type u} {Y : Type v} (spec : Spec X Y) (w : List X) :
     (myhillNerodeAutomaton spec).run w = Quot.mk (mnEquiv spec) w :=
@@ -812,9 +813,11 @@ theorem mn_observable {X : Type u} {Y : Type v} (spec : Spec X Y) :
     (myhillNerodeAutomaton spec).Observable := by
   intro s₁ s₂ h
   revert s₂ h
-  refine Quot.ind (fun u => ?_) s₁
+  revert s₁
+  refine Quot.ind (fun u => ?_)
   intro s₂
-  refine Quot.ind (fun v hv => ?_) s₂
+  revert s₂
+  refine Quot.ind (fun v hv => ?_)
   apply Quot.sound
   intro z y
   have hz := hv z y
@@ -834,7 +837,9 @@ def isoMyhillNerodeConstructive {X : Type u} {Y : Type v} {S : Type s}
         rw [← A.run_append, ← A.run_append]
         exact (hspec (u ++ z) y).trans ((huv z y).trans (hspec (v ++ z) y).symm))
       invFun := fun q => Quot.mk (mnEquiv spec) (reachWord q)
-      left_inv := fun q => Quot.ind (fun w => by
+      left_inv := fun q => by
+        revert q
+        refine Quot.ind (fun w => ?_)
         change Quot.mk (mnEquiv spec) (reachWord (A.run w)) = Quot.mk (mnEquiv spec) w
         apply Quot.sound
         intro z y
@@ -846,11 +851,15 @@ def isoMyhillNerodeConstructive {X : Type u} {Y : Type v} {S : Type s}
           rw [← A.run_append]
           exact hspec _ y
         rw [hreach (A.run w)] at h1
-        exact h1.trans h2) q
+        exact h1.trans h2
       right_inv := fun q => hreach q }
   map_init := rfl
-  map_step q a := Quot.ind (fun w => A.run_snoc w a) q
-  map_acc q y := Quot.ind (fun w => (hspec w y).symm) q
+  map_step q a := by
+    induction q using Quot.ind with
+    | mk w => exact A.run_snoc w a
+  map_acc q y := by
+    induction q using Quot.ind with
+    | mk w => exact (hspec w y).symm
 
 noncomputable def isoMyhillNerode {X : Type u} {Y : Type v} {S : Type s}
     {spec : Spec X Y} (A : SpecAutomaton X Y S)
@@ -1346,14 +1355,16 @@ noncomputable def congrPartition_bijection {X : Type u} {Y : Type v} {S : Type s
     funext x
     exact propext ⟨fun h => P.iseqv.trans (P.iseqv.symm h12) h, fun h => P.iseqv.trans h12 h⟩)
   invFun c := Quot.mk P.rel (Classical.choose c.property)
-  left_inv x := Quot.ind (fun q => by
+  left_inv x := by
+    revert x
+    refine Quot.ind (fun q => ?_)
     have hspec : congrBlock P q = congrBlock P (Classical.choose (⟨q, rfl⟩ : congrPartition P (congrBlock P q))) :=
       Classical.choose_spec (⟨q, rfl⟩ : congrPartition P (congrBlock P q))
     have hrel : P.rel (Classical.choose (⟨q, rfl⟩ : congrPartition P (congrBlock P q))) q := by
       have hq : congrBlock P q q := P.iseqv.refl q
       rw [hspec] at hq
       exact hq
-    exact Quot.sound hrel) x
+    exact Quot.sound hrel
   right_inv c := by
     apply Subtype.ext
     exact (Classical.choose_spec c.property).symm
@@ -1415,9 +1426,11 @@ theorem disjointFullCover_congruence_inj {X : Type u} {Y : Type v} {S : Type s}
   refine ⟨Quot.lift pick hwell, ?_⟩
   intro x y hxy
   revert y hxy
-  refine Quot.ind (fun s₁ => ?_) x
+  revert x
+  refine Quot.ind (fun s₁ => ?_)
   intro y
-  refine Quot.ind (fun s₂ hxy => ?_) y
+  revert y
+  refine Quot.ind (fun s₂ hxy => ?_)
   apply Quot.sound
   refine ⟨(pick s₁).val, (pick s₁).property, hpick_mem s₁, ?_⟩
   have hval : (pick s₁).val = (pick s₂).val := congrArg Subtype.val hxy
@@ -1488,7 +1501,9 @@ theorem iso_preserves_hasSetCoverWithin {X : Type u} {Y : Type v} {S₁ : Type s
     have hG : IsClosedCompatibleSetCover B G :=
       { rooted := match hcov.rooted with
           | ⟨C, hC, hinit⟩ =>
-            ⟨fun q => C (iso.bij.invFun q), ⟨C, hC, rfl⟩, by rw [iso.inv_init]; exact hinit⟩
+            ⟨fun q => C (iso.bij.invFun q), ⟨C, hC, rfl⟩, by
+              change C (iso.bij.invFun B.init)
+              rw [iso.inv_init]; exact hinit⟩
         step_closed := fun D ⟨C, hC, hDeq⟩ a =>
           match hcov.step_closed C hC a with
           | ⟨C', hC', hmap⟩ =>
@@ -1511,7 +1526,7 @@ theorem iso_preserves_hasSetCoverWithin {X : Type u} {Y : Type v} {S₁ : Type s
           | ⟨C, hC, hDeq⟩ =>
             have heq : (fun q => d.val (iso.bij.toFun q)) = C := by
               funext q
-              rw [hDeq, iso.bij.left_inv]
+              rw [hDeq]; exact congrArg C (iso.bij.left_inv q)
             rw [heq]
             exact hC⟩
         left_inv := fun c => by
@@ -1564,8 +1579,8 @@ theorem iso_preserves_hasCongruenceWithin {X : Type u} {Y : Type v} {S₁ : Type
           exact h12)
         invFun := Quot.lift (fun q => Quot.mk P.rel (iso.bij.invFun q))
           (fun _ _ h12 => Quot.sound h12)
-        left_inv := fun x => Quot.ind (fun q => congrArg (Quot.mk P.rel) (iso.bij.left_inv q)) x
-        right_inv := fun y => Quot.ind (fun q => congrArg (Quot.mk Q.rel) (iso.bij.right_inv q)) y }
+        left_inv := Quot.ind (fun q => congrArg (Quot.mk P.rel) (iso.bij.left_inv q))
+        right_inv := Quot.ind (fun q => congrArg (Quot.mk Q.rel) (iso.bij.right_inv q)) }
     exact ⟨Q, (fitsIn_of_bijection e).mp hfit⟩
 
 theorem iso_reflects_hasCongruenceWithin {X : Type u} {Y : Type v} {S₁ : Type s} {S₂ : Type t}
@@ -1610,9 +1625,11 @@ theorem realizableWithin_iff_historyCongruence {X : Type u} {Y : Type v}
     refine ⟨Quot.lift (fun w => M.run w) (fun _ _ h => h), ?_⟩
     intro x y hxy
     revert y hxy
-    refine Quot.ind (fun u => ?_) x
+    revert x
+    refine Quot.ind (fun u => ?_)
     intro y
-    refine Quot.ind (fun v hxy => Quot.sound hxy) y
+    revert y
+    refine Quot.ind (fun v hxy => Quot.sound hxy)
   · intro h
     exact (realizableWithin_iff_hasSetCoverWithin (historyAutomaton spec)
       (historyAutomaton_spec spec) n).mpr (hasSetCoverWithin_of_hasCongruenceWithin h)
@@ -1650,9 +1667,11 @@ theorem mnCongruence_iff_coarseningHistoryCongruence {X : Type u} {Y : Type v}
         (fun _ _ h => Quot.sound h) : Quot H.rel → Quot P.rel) := by
       intro x y hxy
       revert y hxy
-      refine Quot.ind (fun u => ?_) x
+      revert x
+      refine Quot.ind (fun u => ?_)
       intro y
-      refine Quot.ind (fun v hxy => Quot.sound (quot_exact P.iseqv hxy)) y
+      revert y
+      refine Quot.ind (fun v hxy => Quot.sound (quot_exact P.iseqv hxy))
     exact ⟨H, hcoars, fitsIn_of_inj _ hinj hfit⟩
   · intro ⟨H, hcoars, hfit⟩
     let liftRel : MNState spec → MNState spec → Prop :=
@@ -1660,49 +1679,54 @@ theorem mnCongruence_iff_coarseningHistoryCongruence {X : Type u} {Y : Type v}
         (fun v₁ v₂ hv => propext
           ⟨fun h => H.iseqv.trans h (hcoars v₁ v₂ hv),
            fun h => H.iseqv.trans h (H.iseqv.symm (hcoars v₁ v₂ hv))⟩))
-        (fun u₁ u₂ hu => funext fun q => Quot.ind (fun v => propext
+        (fun u₁ u₂ hu => funext (Quot.ind (fun v => propext
           ⟨fun h => H.iseqv.trans (H.iseqv.symm (hcoars u₁ u₂ hu)) h,
-           fun h => H.iseqv.trans (hcoars u₁ u₂ hu) h⟩) q)
+           fun h => H.iseqv.trans (hcoars u₁ u₂ hu) h⟩)))
     let P : CompatCongruence (myhillNerodeAutomaton spec) :=
       { rel := liftRel
         iseqv :=
-          { refl := fun x => Quot.ind (fun u => H.iseqv.refl u) x
+          { refl := Quot.ind (fun u => H.iseqv.refl u)
             symm := fun {x y} h => by
-              revert y h
-              refine Quot.ind (fun u => ?_) x
-              intro y
-              refine Quot.ind (fun v h => H.iseqv.symm h) y
+              induction x using Quot.ind with
+              | mk u => induction y using Quot.ind with
+                | mk v => exact H.iseqv.symm h
             trans := fun {x y z} h₁ h₂ => by
-              revert y z h₁ h₂
-              refine Quot.ind (fun u => ?_) x
-              intro y
-              refine Quot.ind (fun v => ?_) y
-              intro z
-              refine Quot.ind (fun w h₁ h₂ => H.iseqv.trans h₁ h₂) z }
+              induction x using Quot.ind with
+              | mk u => induction y using Quot.ind with
+                | mk v => induction z using Quot.ind with
+                  | mk w => exact H.iseqv.trans h₁ h₂ }
         step_congr := fun x y a h => by
           revert y h
-          refine Quot.ind (fun u => ?_) x
+          revert x
+          refine Quot.ind (fun u => ?_)
           intro y
-          refine Quot.ind (fun v h => H.step_congr u v a h) y
-        class_compat := fun x => Quot.ind (fun u =>
+          revert y
+          refine Quot.ind (fun v h => H.step_congr u v a h)
+        class_compat := Quot.ind (fun u =>
           match H.class_compat u with
-          | ⟨y, hy⟩ => ⟨y, fun q => Quot.ind (fun v huv => hy v huv) q⟩) x }
+          | ⟨y, hy⟩ => ⟨y, Quot.ind (fun v huv => hy v huv)⟩) }
     have hinj : Injective (Quot.lift (Quot.lift (fun u => Quot.mk H.rel u)
         (fun u v huv => Quot.sound (hcoars u v huv)))
         (fun x y hxy => by
           revert y hxy
-          refine Quot.ind (fun u => ?_) x
+          revert x
+          refine Quot.ind (fun u => ?_)
           intro y
-          refine Quot.ind (fun v hxy => Quot.sound hxy) y) : Quot P.rel → Quot H.rel) := by
+          revert y
+          refine Quot.ind (fun v hxy => Quot.sound hxy)) : Quot P.rel → Quot H.rel) := by
       intro x y hxy
       revert y hxy
-      refine Quot.ind (fun q₁ => ?_) x
+      revert x
+      refine Quot.ind (fun q₁ => ?_)
       intro y
-      refine Quot.ind (fun q₂ => ?_) y
+      revert y
+      refine Quot.ind (fun q₂ => ?_)
       revert q₂
-      refine Quot.ind (fun u => ?_) q₁
+      revert q₁
+      refine Quot.ind (fun u => ?_)
       intro q₂
-      refine Quot.ind (fun v hxy => Quot.sound (quot_exact H.iseqv hxy)) q₂
+      revert q₂
+      refine Quot.ind (fun v hxy => Quot.sound (quot_exact H.iseqv hxy))
     exact ⟨P, fitsIn_of_inj _ hinj hfit⟩
 
 /-! ### Selectors and Classical Single-Valued Myhill-Nerode Collapse -/
@@ -1719,9 +1743,11 @@ theorem singleSpec_futureCompatible_subsingleton {X : Type u} {Y : Type v}
     ∀ s₁ s₂, C s₁ → C s₂ → s₁ = s₂ := by
   intro s₁ s₂ h₁ h₂
   revert s₂ h₁ h₂
-  refine Quot.ind (fun u => ?_) s₁
+  revert s₁
+  refine Quot.ind (fun u => ?_)
   intro s₂
-  refine Quot.ind (fun v h₁ h₂ => ?_) s₂
+  revert s₂
+  refine Quot.ind (fun v h₁ h₂ => ?_)
   apply Quot.sound
   intro z y
   match hfc z with
@@ -1788,13 +1814,15 @@ theorem singleSpec_minOnlineMemory_eq_minCongruenceSize {X : Type u} {Y : Type v
       { rel := Eq
         iseqv := { refl := fun _ => rfl, symm := fun h => h.symm, trans := fun h₁ h₂ => h₁.trans h₂ }
         step_congr := fun _ _ a h => congrArg (fun q => (myhillNerodeAutomaton (singleSpec f)).step q a) h
-        class_compat := fun q => Quot.ind (fun w => ⟨f w, fun q' hq' => by rw [← hq']; rfl⟩) q }
+        class_compat := Quot.ind (fun w => ⟨f w, fun q' hq' => by rw [← hq']; rfl⟩) }
     have hinj : Injective (Quot.lift (fun q => q) (fun _ _ h => h) : Quot P.rel → MNState (singleSpec f)) := by
       intro x y hxy
       revert y hxy
-      refine Quot.ind (fun q₁ => ?_) x
+      revert x
+      refine Quot.ind (fun q₁ => ?_)
       intro y
-      refine Quot.ind (fun q₂ hxy => Quot.sound hxy) y
+      revert y
+      refine Quot.ind (fun q₂ hxy => Quot.sound hxy)
     exact ⟨P, fitsIn_of_inj _ hinj hfit⟩
 
 def HasSelectorMNWithin {X : Type u} {Y : Type v} (spec : Spec X Y) (n : Nat) : Prop :=
@@ -2055,7 +2083,7 @@ theorem clamp_of_ge (n k : Nat) (h : n ≤ k) : clamp n k = ⟨n, by omega⟩ :=
   apply Fin.ext
   rw [clamp_val]
   cases (inferInstance : Decidable (k ≤ n)) with
-  | isTrue hk => rw [if_pos hk]; omega
+  | isTrue hk => rw [if_pos hk]; change k = n; omega
   | isFalse hnk => rw [if_neg hnk]
 
 theorem clamp_add (n a b : Nat) : clamp n ((clamp n a).val + b) = clamp n (a + b) := by
@@ -2089,11 +2117,11 @@ theorem hysteresis_runFrom_false (n : Nat) (st : Fin (n + 1)) (k : Nat) :
     (hysteresisAutomaton n).runFrom st (rep false k) =
       ⟨st.val - k, by have := st.isLt; omega⟩ := by
   induction k generalizing st with
-  | zero => exact Fin.ext (by omega)
+  | zero => exact Fin.ext (show st.val = st.val - 0 by omega)
   | succ k ih =>
     change (hysteresisAutomaton n).runFrom ⟨st.val - 1, by have := st.isLt; omega⟩ (rep false k) = _
     rw [ih]
-    exact Fin.ext (by omega)
+    exact Fin.ext (show st.val - 1 - k = st.val - (k + 1) by omega)
 
 theorem hysteresis_runFrom_true (n : Nat) (st : Fin (n + 1)) (k : Nat) :
     (hysteresisAutomaton n).runFrom st (rep true k) = clamp n (st.val + k) := by
@@ -2113,6 +2141,7 @@ theorem hysteresis_run_rep_true (n : Nat) (st : Fin (n + 1)) :
   unfold SpecAutomaton.run
   rw [hysteresis_runFrom_true]
   apply Fin.ext
+  change (clamp n (0 + st.val)).val = st.val
   rw [clamp_of_le n (0 + st.val) (by have := st.isLt; omega)]
   omega
 
@@ -2295,7 +2324,7 @@ theorem hysteresis_congr_eq {n : Nat} (hn : 1 ≤ n)
     have h0d : P.rel ⟨0, by omega⟩ ⟨d, by omega⟩ := by
       have hshift := P.runFrom_congr hrel (rep false x.val)
       rw [hysteresis_runFrom_false, hysteresis_runFrom_false] at hshift
-      have e1 : (⟨x.val - x.val, by omega⟩ : Fin (n + 1)) = ⟨0, by omega⟩ := Fin.ext (by omega)
+      have e1 : (⟨x.val - x.val, by omega⟩ : Fin (n + 1)) = ⟨0, by omega⟩ := Fin.ext (show x.val - x.val = 0 by omega)
       have e2 : (⟨y.val - x.val, by omega⟩ : Fin (n + 1)) = ⟨d, by omega⟩ := Fin.ext rfl
       rw [e1, e2] at hshift
       exact hshift
@@ -2352,9 +2381,11 @@ theorem hysteresis_hasCongruenceWithin_iff {n : Nat} (hn : 1 ≤ n) (m : Nat) :
     have hinj : Injective (Quot.lift (fun st => st) (fun _ _ h => h) : Quot P.rel → Fin (n + 1)) := by
       intro x y hxy
       revert y hxy
-      refine Quot.ind (fun s₁ => ?_) x
+      revert x
+      refine Quot.ind (fun s₁ => ?_)
       intro y
-      refine Quot.ind (fun s₂ hxy => Quot.sound hxy) y
+      revert y
+      refine Quot.ind (fun s₂ hxy => Quot.sound hxy)
     exact ⟨P, fitsIn_of_inj _ hinj ((fitsIn_fin_iff (n + 1) m).mpr hle)⟩
 
 theorem hysteresis_minCongruenceSize_mn {n : Nat} (hn : 1 ≤ n) :
@@ -2417,9 +2448,11 @@ theorem hysteresis_every_minimal_machine_splits_mn {n : Nat} (hn : 2 ≤ n)
       refine ⟨Quot.lift (fun w => M.run w) (fun _ _ h => h), ?_⟩
       intro x y hxy
       revert y hxy
-      refine Quot.ind (fun u => ?_) x
+      revert x
+      refine Quot.ind (fun u => ?_)
       intro y
-      refine Quot.ind (fun v hxy => Quot.sound hxy) y
+      revert y
+      refine Quot.ind (fun v hxy => Quot.sound hxy)
     have hmn : HasCongruenceWithin (myhillNerodeAutomaton (hysteresisSpec n)) 2 :=
       (mnCongruence_iff_coarseningHistoryCongruence (hysteresisSpec n) 2).mpr ⟨H, hcoars, hfit⟩
     have hc : HasCongruenceWithin (hysteresisAutomaton n) 2 :=
@@ -2483,12 +2516,12 @@ theorem unb_runFrom_dec_run (m : Nat) (st : Fin (m + 3)) (k : Nat) :
     unboundedHysteresisAutomaton.runFrom (UnbState.run m st) (rep UnbInput.dec k) =
       UnbState.run m ⟨st.val - k, by have := st.isLt; omega⟩ := by
   induction k generalizing st with
-  | zero => exact congrArg (UnbState.run m) (Fin.ext (by omega))
+  | zero => exact congrArg (UnbState.run m) (Fin.ext (show st.val = st.val - 0 by omega))
   | succ k ih =>
     change unboundedHysteresisAutomaton.runFrom
       (UnbState.run m ⟨st.val - 1, by have := st.isLt; omega⟩) (rep UnbInput.dec k) = _
     rw [ih]
-    exact congrArg (UnbState.run m) (Fin.ext (by omega))
+    exact congrArg (UnbState.run m) (Fin.ext (show st.val - 1 - k = st.val - (k + 1) by omega))
 
 theorem unb_runFrom_inc_run (m : Nat) (st : Fin (m + 3)) (k : Nat) :
     unboundedHysteresisAutomaton.runFrom (UnbState.run m st) (rep UnbInput.inc k) =
@@ -2514,11 +2547,12 @@ theorem unb_run_reachWord (q : UnbState) :
     unboundedHysteresisAutomaton.run (unbReachWord q) = q := by
   cases q with
   | setup n =>
-    unfold SpecAutomaton.run unbReachWord
+    change unboundedHysteresisAutomaton.runFrom (UnbState.setup 0) (rep UnbInput.bump n) = _
     rw [unb_runFrom_bump_setup]
     exact congrArg UnbState.setup (by omega)
   | run m st =>
-    unfold SpecAutomaton.run unbReachWord
+    change unboundedHysteresisAutomaton.runFrom (UnbState.setup 0)
+      (rep UnbInput.bump m ++ [UnbInput.dec] ++ rep UnbInput.inc st.val) = _
     rw [SpecAutomaton.runFrom_append, SpecAutomaton.runFrom_append, unb_runFrom_bump_setup]
     have e0 : 0 + m = m := by omega
     rw [e0]
@@ -2604,11 +2638,11 @@ theorem unb_observable : unboundedHysteresisAutomaton.Observable := by
           have hy_true : unbAcc (unboundedHysteresisAutomaton.runFrom (UnbState.run b y)
               (rep UnbInput.dec x.val)) true := by
             rw [unb_runFrom_dec_run]
-            exact ⟨fun h0 => by omega, fun _ => rfl⟩
+            exact ⟨fun h0 => by change y.val - x.val = 0 at h0; omega, fun _ => rfl⟩
           have hx_true : unbAcc (unboundedHysteresisAutomaton.runFrom (UnbState.run a x)
               (rep UnbInput.dec x.val)) true := (hxy (rep UnbInput.dec x.val) true).mpr hy_true
           rw [unb_runFrom_dec_run] at hx_true
-          have htf : true = false := hx_true.1 (by omega)
+          have htf : true = false := hx_true.1 (show x.val - x.val = 0 by omega)
           cases htf
       have hsval : s₁.val = s₂.val := by
         have h1 := hs_le m₁ m₂ s₁ s₂ h

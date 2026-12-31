@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.RootStatements
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.RootsExist
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.RootsFixed
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.FixerOfRoots
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.HurwitzAssembly
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.PicardTorsionBasis
+
+namespace PadicSections
+namespace G
+
+theorem kummerRootsGenerateUnramifiedLayer_holds : KummerRootsGenerateUnramifiedLayer :=
+  kummerRootsGenerateUnramifiedLayer_of_le_of_ge existsKummerRootsInTower_holds unramifiedKernelFixesRoots_holds fixingRootsMemUnramifiedKernel_holds
+
+theorem unramifiedLayerHurwitz_holds : UnramifiedLayerHurwitz := unramifiedLayerHurwitz_of_picTorsion_of_kummer_roots exists_kummer_basis_picTorsion kummerRootsGenerateUnramifiedLayer_holds
+
+end G
+end PadicSections

@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.TeichmullerForms.Complements.Parameters
+import Gln.AnabelianGeometry.TeichmullerForms.LGroup.SplitExtension
+import Gln.AnabelianGeometry.ReciprocityLaw.ComplementsMain
+
+set_option autoImplicit false
+
+namespace MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup
+
+theorem curvesAreParameters : CurvesAreParameters :=
+  Parameters.curvesAreParameters_of AnabelianReciprocityLaw.Complements.commonType lGroupTheorem_holds
+
+end MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup

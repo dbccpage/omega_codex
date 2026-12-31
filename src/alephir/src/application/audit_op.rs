@@ -231,15 +231,24 @@ fn io(path: &Path, e: std::io::Error) -> EngineError {
     EngineError::new("io-error", format!("{}: {e}", path.display()))
 }
 
+/// Streamed: inputs may be far larger than the memory cap.
 fn hash_file(path: &Path) -> Result<InputFile, EngineError> {
-    let bytes = fs::read(path).map_err(|e| io(path, e))?;
-    Ok(InputFile {
-        kind: "file".into(),
-        path: path.display().to_string(),
-        sha256: sha256_hex(&bytes),
-        bytes: bytes.len() as u64,
-        snapshot: None,
-    })
+    use sha2::Digest;
+    use std::io::Read;
+    let mut f = fs::File::open(path).map_err(|e| io(path, e))?;
+    let mut h = sha2::Sha256::new();
+    let mut buf = vec![0u8; 1 << 20];
+    let mut total = 0u64;
+    loop {
+        let n = f.read(&mut buf).map_err(|e| io(path, e))?;
+        if n == 0 {
+            break;
+        }
+        h.update(&buf[..n]);
+        total += n as u64;
+    }
+    let sha256: String = h.finalize().iter().map(|b| format!("{b:02x}")).collect();
+    Ok(InputFile { kind: "file".into(), path: path.display().to_string(), sha256, bytes: total, snapshot: None })
 }
 
 fn write_atomic(path: &Path, bytes: &[u8]) -> Result<String, EngineError> {

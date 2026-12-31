@@ -284,6 +284,10 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
     // Phase 1: walk (stat only).
     let t = Instant::now();
     let walked = walk_tree(&root_real, &exclude)?;
+    // The walk list and the file-facts index are held in memory (about
+    // 300 bytes a file); file contents are read in chunks and written to
+    // the store per chunk, so only the index can push past the cap.
+    crate::infrastructure::memory_cap::guard("sync: tree walk")?;
     phase_ms.insert("walk".to_owned(), t.elapsed().as_millis() as u64);
 
     // Phase 2: decide reads.
@@ -350,6 +354,7 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
             }
             take = take.min(limit - files_read);
         }
+        crate::infrastructure::memory_cap::guard("sync: reading files")?;
         let chunk = &to_read[pos..pos + take];
         let results: Vec<Result<FileFacts, EngineError>> = pool.install(|| {
             chunk
@@ -396,6 +401,7 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
             ),
         ));
     }
+    crate::infrastructure::memory_cap::guard("sync: building the import index")?;
     let lean_files_seen = all.iter().filter(|f| f.is_lean).count();
     let mut index: HashMap<&str, Vec<&str>> = HashMap::new();
     for f in &all {

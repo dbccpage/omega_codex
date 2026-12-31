@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerDatum.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.DegenerateKummerCase.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerEquivariance.DegenerateElements
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerEquivariance.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.TwistedCharacterData.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.ValuationFromCharacter.Main
+
+namespace PadicSections
+namespace G
+
+theorem blockP_of_existsKummerDatumNormalisation (hPc : ExistsKummerDatumNormalisation) : BlockP :=
+  kummerDatum_block_of_parts degenerateOfKummerVanishing_holds hPc kummerVanishingOffNondegenerate_holds placeOfValuesAndRing_holds freeP2_holds freeP3_holds
+
+end G
+end PadicSections

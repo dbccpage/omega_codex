@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.CanonicalGenerator
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.ProcyclicGeneration
+
+namespace PadicSections
+namespace G
+
+theorem specialisationRespectsInertia_of_le (hL : SpecialisedInertiaLeStabiliser) : SpecialisationRespectsInertia :=
+  specialisationRespectsInertia_of hL (specialisedInertiaEqStabiliser_of procyclicGenerationByKummerRoot_holds) canonicalGeneratorsCorrespond_holds
+
+end G
+end PadicSections

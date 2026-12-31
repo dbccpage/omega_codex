@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Restates R5C7 inclusion-minimality (see audit.md). Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_answers.md (sha256 190a0023b32a), answers. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "87dba9846b2a88e28918597338cbb77cb477428acafc6459fd1aeeab0e001cae",
+  "statement_sha256": "5bf54cc08f248c138a2fe27a53257c9f41de77b7703e76ccf44298550aa08724",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The audit holds logic, signature and target fixed and checks one deletion at a time by countermodel. The claim is inclusion-minimality in that deletion class.",
-    "reviewed_statement_sha256": "87dba9846b2a88e28918597338cbb77cb477428acafc6459fd1aeeab0e001cae",
+    "reviewed_statement_sha256": "5bf54cc08f248c138a2fe27a53257c9f41de77b7703e76ccf44298550aa08724",
     "slug": "fixed-signature-clause-deletion-inclusion-minimality",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

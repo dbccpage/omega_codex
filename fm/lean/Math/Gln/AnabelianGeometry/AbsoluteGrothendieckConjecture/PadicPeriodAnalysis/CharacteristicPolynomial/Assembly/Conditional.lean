@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.Assembly.FromCoefficients
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.Coefficients.Main
+
+namespace AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial
+
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Stmt.Split
+
+theorem charPolyBoundTheorem_of_latticeReduction_of_radiusChange (hiv : charpolyLatticeReductionModSmall) (hdp : stableBasisPairRadiusChange) : charPolyBoundTheorem :=
+  charPolyBoundTheorem_of_charpolyApprox (charpolyApproxCompatibleRadii_cond hiv hdp)
+
+end AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial

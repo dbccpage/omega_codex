@@ -1,0 +1,14 @@
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyCount.DeepClasses
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyCount.LocalCount
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyCount.CentralCharacterBound
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyCount.EllipticComponents
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyCount.TwistFibre
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyCount.FloorFinite
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyCount.FixedLevelCount
+set_option autoImplicit false
+
+theorem ArtinGalois.BaseChangeLemmaOfInputs.aFamCount_holds : ArtinGalois.BaseChangeLemmaOfInputs.AFamCount :=
+  ArtinGaloisProofs.FamilyCount.head_of ArtinGaloisProofs.FamilyCount.floorFin (ArtinGaloisProofs.FamilyCount.familyRelationsAreEquivalences_of_centralCharacter ArtinGaloisProofs.FamilyCount.membersShareCentralCharacter_holds)
+    (ArtinGaloisProofs.FamilyCount.deepClasses_of ArtinGaloisProofs.FamilyCount.polarizationHalfOfPlaces_holds ArtinGaloisProofs.FamilyCount.compEll ArtinGaloisProofs.FamilyCount.locCount
+      ArtinGaloisProofs.FamilyCount.twFibre)
+    (ArtinGaloisProofs.FamilyCount.deepFibre_of ArtinGaloisProofs.FamilyCount.membersShareCentralCharacter_holds ArtinGaloisProofs.FamilyCount.cenBound ArtinGaloisProofs.FamilyCount.supercuspidalFamilyCount)

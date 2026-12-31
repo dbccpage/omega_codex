@@ -1,0 +1,10 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreier.Points
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreier.FunctionFieldMap
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreier.CoefficientMap
+namespace PadicSections.G.ArtinSchreierPicard
+
+theorem A1_of : A1 :=
+  ModelStatement.glue ArtinSchreierExistence₂.Ex_of ArtinSchreierExistence₂.artinSchreier_model_ff_holds FunctionFieldMap.artinSchreier_model_po_holds ArtinSchreierExistence₂.In_of ArtinSchreierPoints.Pt_of CoefficientMap₂.modelCondition_of_hypotheses
+
+end PadicSections.G.ArtinSchreierPicard

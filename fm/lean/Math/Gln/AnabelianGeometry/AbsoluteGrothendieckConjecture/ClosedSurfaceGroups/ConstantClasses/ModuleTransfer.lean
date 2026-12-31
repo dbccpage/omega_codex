@@ -1,0 +1,90 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.ConstantClasses.OpenSubgroupTransfer
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TransportRankOne.TransportsAndPairs.ConjugationForms
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Ce
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup Filter Topology Matrix
+open AbsoluteGrothendieck.L0 (KK Eqv Tors Hol val es form chi onZ onS IsEig dd ThetaConnection FunAuxiliaryStatement BaseChangeStatement toV Bare)
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+theorem exists_module_transfer_top (hX : ClosedGroupDataExist p) {X : Ctx p} {M : Mod X} (z : Pt M) (hfull : M.IsFull) (X1 : Ctx p)
+    (j : X1.F →* X.F) (hjc : Continuous j) (hji : Function.Injective j) (hjr : j.range = M.V) (hH : X1.H0 ≤ X.H0)
+    (hρ : ∀ (τ1 : X1.H0) (τ : X.H0), (τ1 : padicInertiaSubgroup p) = τ → ∀ v, j (X1.ρ τ1 v) = X.ρ τ (j v))
+    (f : X.F) (hf : ∀ w, w ∈ M.V ↔ f * w * f⁻¹ ∈ M.V) :
+    ∃ (M1 : Mod X1) (z1 : Pt M1) (y : Sym M M1) (N : Matrix (Fin (M1.d + 1)) (Fin (M.d + 1)) ℂ_[p]), M1.V = ⊤ ∧
+      (∀ v : M1.V, M1.ab (v : X1.F) = 0 → ∀ φ ∈ HomsOfWeight₂ p X1.ρ M1.V 1, φ v = 0) ∧ y.Lat z z1 N ∧ y.σ = 1 ∧
+      y.u = inertiaCoboundary X f := by
+  obtain ⟨act, c, up, U, hP, -, hB, hc, -⟩ := (((hX.2.2.2 X).2.2 M).2.2.2.2 z).2
+  obtain ⟨G, hG, hle, hG1, ψ, φ, hψV, hψm, hψc, hψ1, hψφ, hφψ, hφm, hφc, hu, htw, hab, hP1⟩ :=
+    exists_open_subgroup_transfer hP X1 j hjc hji hjr hH hρ f hf
+  obtain ⟨M0, hM0, -⟩ := (hX.2.2.2 X1).1 ⊤ isOpen_univ
+  have hV0 : M0.up.V = (⊤ : Subgroup X1.F).comap X1.pr := Subgroup.ext fun y => hM0 ▸ M0.hV y
+  obtain ⟨b, hb⟩ : ∃ b : Fin M0.FreeModuleRank → (⊤ : Subgroup X1.F).comap X1.pr, IsFreeProPBasis p _ M0.FreeModuleRank b :=
+    hV0 ▸ ⟨M0.up.b, M0.up.ex.2.1⟩
+  obtain ⟨D, T, hI⟩ := (hX.2.2.2 X1).2.1 ⊤ M.d M.e M0.FreeModuleRank b _ _ c up isOpen_univ hb hP1 (hodgeTate_restrictToOpenSubgroup₂ hB.1 hG hle)
+  have h1 : M.ab 1 = 0 := by
+    have := ab_mul_of_isHom hP.2.2.1 M.V.one_mem M.V.one_mem
+    rwa [mul_one, left_eq_add] at this
+  have hwt : ∀ l, (fun v : (⊤ : Subgroup X1.F) => form (z.c l) (M.ab (ψ v))) ∈ HomsOfWeight₂ p X1.ρ ⊤ 1 := fun l => by
+    obtain ⟨H, h1, h2, ⟨h3, h4⟩, h5⟩ := z.c_wt l
+    have h6 : Continuous fun w : (⊤ : Subgroup X1.F) => (⟨ψ w, hψV w⟩ : M.V) :=
+      (hψc.comp continuous_subtype_val).subtype_mk _
+    have h7 := h3.comp h6
+    refine ⟨H ⊓ G, h1.inter hG, fun τ h => hG1 h.2, ⟨h7, fun v w => ?_⟩, fun σ hσ w _ => ?_⟩
+    · show form (z.c l) (M.ab (ψ ((v : X1.F) * w))) = _
+      rw [hψm]
+      exact h4 ⟨_, hψV v⟩ ⟨_, hψV w⟩
+    · show form (z.c l) (M.ab (ψ (X1.ρ σ w))) = _
+      rw [hab σ hσ.2]
+      exact h5 ⟨σ, hH σ.2⟩ hσ.1 ⟨_, hψV w⟩ ((hP.2.1 ⟨σ, hH σ.2⟩ (hle hσ.2) _).2 (hψV w))
+  have hfu : ∀ v : (⊤ : Subgroup X1.F), M.ab (ψ v) = 0 → ∀ g ∈ HomsOfWeight₂ p X1.ρ ⊤ 1, g v = 0 := fun v hv g hg => by
+    obtain ⟨H, h1, h2, ⟨h3, h4⟩, h5⟩ := hg
+    have h6 : ∀ a b : M.V, g ⟨φ (a * b : M.V), trivial⟩ = g ⟨φ a, trivial⟩ + g ⟨φ b, trivial⟩ := fun a b => by
+      rw [← h4]
+      exact congrArg g (Subtype.ext (hφm _ a.2 _ b.2))
+    have hw : (fun a : M.V => g ⟨φ a, trivial⟩) ∈ HomsOfWeight₂ p X.ρ M.V 1 := by
+      refine ⟨H ⊓ G, h1.inter hG, fun τ h => hP.1 (hle h.2),
+        ⟨h3.comp (hφc.restrict.subtype_mk _), h6⟩, fun σ hσ a ha => ?_⟩
+      rw [← h5 ⟨σ, hG1 hσ.2⟩ hσ.1 ⟨φ a, trivial⟩ trivial]
+      have h7 := TransportRankOne.Pair.additive_apply_inv_mul_mul p (φ := fun a : M.V => g ⟨φ a, trivial⟩) h6 ⟨_, hu σ hσ.2⟩⁻¹ ⟨_, ha⟩
+      rw [inv_inv] at h7
+      exact h7.symm.trans (congrArg g (Subtype.ext (htw σ hσ.2 a a.2).symm))
+    have := (hfull ⟨ψ v, hψV v⟩).1 hv _ hw
+    simpa only [hφψ] using this
+  let M1 : Mod X1 :=
+    { V := ⊤
+      up := ⟨_, M.d, M.e, M0.FreeModuleRank, b, _, D, T, hI, fun _ _ => trivial, fun y hy => by
+        simp only [(X1.pr_ker y).2 hy, hψ1, h1]⟩
+      ab := fun w => M.ab (ψ w)
+      hV := fun _ => Iff.rfl
+      hab := fun _ _ => rfl }
+  let z1 : Pt M1 :=
+    { c := z.c
+      c_wt := hwt
+      c_ind := z.c_ind
+      G := z.G }
+  let y : Sym M M1 :=
+    { φ := φ
+      bij := ⟨fun _ _ => trivial, fun v hv w hw h => by rw [← hψφ v hv, h, hψφ w hw],
+        fun w _ => ⟨ψ w, hψV w, hφψ w⟩⟩
+      mul := hφm
+      cont := hφc
+      σ := 1
+      u := inertiaCoboundary X f
+      tw := ⟨G, hG, hle.trans hP.1, (continuousOn_inertiaCoboundary X f).mono (hle.trans hP.1), fun τ hτ =>
+        ⟨hu τ hτ, ⟨τ, hG1 hτ⟩, by simp, htw τ hτ⟩⟩
+      q := LinearEquiv.refl _ _
+      hq := fun v hv => congrArg M.ab (hψφ v hv) }
+  refine ⟨M1, z1, y, 1, rfl, hfu, ⟨?_, ⟨1, ?_, mul_one _, mul_one _⟩, fun l a => ?_⟩, rfl, rfl⟩
+  · intro l k
+    rw [Matrix.one_apply]
+    split_ifs <;> simp
+  · intro l k
+    rw [Matrix.one_apply]
+    split_ifs <;> simp
+  · show form (z.c l) a = chi p 1 * ∑ k, (1 : Matrix _ _ ℂ_[p]) l k * (1 : padicAbsGaloisGroup p) • form (z.c k) a
+    have h1 : ∀ t : ℂ_[p], (1 : padicAbsGaloisGroup p) • t = t := fun t => one_smul (padicAbsGaloisGroup p) t
+    simp [chi, Matrix.one_apply, h1]
+
+end
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Ce

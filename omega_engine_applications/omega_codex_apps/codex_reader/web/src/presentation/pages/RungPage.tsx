@@ -41,7 +41,7 @@ export function RungPage() {
       <div>
         <h1 className="font-display text-3xl font-semibold">Seven-Rung Reading Path</h1>
         <p className="mt-1 text-sm" style={{ color: "var(--muted)" }}>
-          Replaces <code className="font-mono-code">atlas/reconstruction_map.html</code>,{" "}
+          Replaces <code className="font-mono-code">atlas/000-ATLAS-DAG/reconstruction_map.html</code>,{" "}
           <code className="font-mono-code">reconstruction_steps.tsv</code>, and the four priced
           rung micro-step tables (R1–R4).
         </p>

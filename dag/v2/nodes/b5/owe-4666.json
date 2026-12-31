@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24666. Recovered claim (low value): Bridge outcomes are mutually exclusive Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), bridge_mutual_exclusion. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:bridge_mutual_exclusion) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a87dfa4e588c42804e3aa610476654f69de80f638670061678d917f973b36dda",
+  "statement_sha256": "b5622fa8cc2ce0e43699981fc5bea64f608e21a2265015114051bc079ae4ee0a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "b6d308eeef4b6745e8f57c2046f19eebb097b5584a3a455386a7e68eca5af7ea"
     },
     "rationale": "The two bridge constructors give different outcomes for any supplied diagnostic text and guarded authority evidence.",
-    "reviewed_statement_sha256": "a87dfa4e588c42804e3aa610476654f69de80f638670061678d917f973b36dda",
+    "reviewed_statement_sha256": "b5622fa8cc2ce0e43699981fc5bea64f608e21a2265015114051bc079ae4ee0a",
     "slug": "typed-diagnostic-and-authority-outcomes-are-disjoint",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

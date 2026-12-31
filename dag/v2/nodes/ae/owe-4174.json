@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16775. Recovered claim (low value): deadline_bin_packing_codebase_edf_and_overload_admission_audit: Whenever the deadline/overload surcharge `surcharge = 4 * misses + 2 * lateness + 2 * deficit + 4 * halt` satisfies `surcharge ≥ 6`, the net settlement payout Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6047. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.deadline_bin_packing_codebase_edf_and_overload_admission_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "9be8c1ec213e635654a5031999b457a7db7c362a440c49f3e05afc8fd4e62838",
+  "statement": "Discharged by DER-16775. Recovered claim (low value): deadline_bin_packing_codebase_edf_and_overload_admission_audit: Whenever the deadline/overload surcharge `surcharge = 4 * misses + 2 * lateness + 2 * deficit + 4 * halt` satisfies `surcharge ≥ 6`, the net settlement payout Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6047. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.deadline_bin_packing_codebase_edf_and_overload_admission_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2dc86772fd72b1adc3dde757dc135121bc4e9b3b945c9e7181b2e93469d14655",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

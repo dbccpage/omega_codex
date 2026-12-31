@@ -1,0 +1,22 @@
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.DimensionSum
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.ConstituentBound
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.IndexBound
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.EigensystemSeparation
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.IsotypicDimension
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.CoefficientLattice
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.LocalDecomposition
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.Hecke
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.CompleteReducibility
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.WeylModuleLattice.Main
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.AbstractCount.Main
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.AbstractCount.AlgebraicCount
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ArtinAllFieldsProofs.EligibleFormCount.Count
+
+theorem definiteUnitaryFormCount_holds : DefiniteUnitaryFormCount :=
+  definiteUnitaryFormCount_of_dimBound_of_indexBound constituentDimBound_holds (indexLeLevelDimension_of congruentEigenvectorBound_holds eigensystemSeparation_holds (ArtinGalois.AutomorphyLiftingGlobalData.n_abs_holds ArtinGalois.BMid.countAlg_holds)
+    (padicCoefficientSystemExists_of ArtinGalois.UnitaryFormCount.weylLat_holds) splitPlaceDecomposition_holds heckeD_holds constituentSpanning_holds)
+
+end ArtinAllFieldsProofs.EligibleFormCount.Count

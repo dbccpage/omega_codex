@@ -1,0 +1,20 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.LowerBound
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.UpperBound
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.BasisLifting
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.IntegralReductions
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.Transcendence
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.DegreeInequality
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.DimensionCount
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionRiemannRoch.ResidueFieldClosed
+import Gln.AnabelianGeometry.Foundations.Valuations.ReductionData.Main
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem of_nineA (hA : IntegralLatticeFree) : GenusLowerBoundFromReductions :=
+  GrdNineBGlue_main grdNineBLow_holds (GrdNineBLift_of hA) GrdNineBRedInt_holds grdNineBUp_holds
+    GrdNineBTrans_holds (GrdNineBDeg_of GrdDataExFund_holds) GrdNineBLin_holds GrdNineBAlgCl_holds

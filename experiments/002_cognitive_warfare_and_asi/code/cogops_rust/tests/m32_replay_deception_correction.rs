@@ -10,7 +10,7 @@ use std::{
 
 const DOC: &str = include_str!(concat!(
     env!("CARGO_MANIFEST_DIR"),
-    "/../../../dag/derivations/cw_migration/der_10583_replay_deception_correction.md"
+    "/../../../../dag/derivations/cw_migration/der_10583_replay_deception_correction.md"
 ));
 const ROOT: &str = "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay";
 const LEAVES: [&str; 3] = ["manuscript.md", "positive.json", "negative.json"];
@@ -78,7 +78,7 @@ fn record(bytes: &[u8], role: &str) -> Result<Value, String> {
 }
 
 fn repo() -> PathBuf {
-    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..")
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..")
 }
 
 fn load() -> BTreeMap<String, [Value; 2]> {
@@ -337,7 +337,7 @@ fn pinned_dec_family_and_semantic_witnesses() {
 #[test]
 fn edition_source_boundary() {
     let src = fs::read_to_string(repo().join(
-        "code/rust/cognitive_warfare/bin/replay_observer_context.rs"
+        "experiments/002_cognitive_warfare_and_asi/code/cogops_rust/bin/replay_observer_context.rs"
     )).unwrap();
     assert!(src.contains("observer-context editions"));
     assert!(no_replay_literal(&src));

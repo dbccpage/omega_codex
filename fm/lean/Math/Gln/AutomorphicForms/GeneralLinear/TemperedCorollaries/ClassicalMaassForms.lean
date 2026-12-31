@@ -1,0 +1,14 @@
+import Gln.AutomorphicForms.GeneralLinear.Background.MaassFormsEveryRank
+import Gln.AutomorphicForms.GeneralLinear.BoundedCoefficients.OneFinitePlace
+import Gln.AutomorphicForms.GeneralLinear.ExactTransfers.Statement
+
+open NumberField IsDedekindDomain Filter Complex RamanujanSelberg Matrix MeasureTheory Polynomial
+open scoped Classical ComplexConjugate ENNReal Topology
+
+noncomputable section
+namespace GeneralLinearForms.TemperedCorollaries
+open GeneralLinearForms.SatakeSystemBackground GeneralLinearForms.SymmetricFunctions GeneralLinearForms.RankinSelbergDefinitions GeneralLinearForms.ConverseTheoremPreliminaries GeneralLinearForms.GodementJacquet GeneralLinearForms.WhittakerRays GeneralLinearForms.AdaptedFunctions
+
+def ClassicalMaassFormsStatement : Prop := ClU
+
+end GeneralLinearForms.TemperedCorollaries

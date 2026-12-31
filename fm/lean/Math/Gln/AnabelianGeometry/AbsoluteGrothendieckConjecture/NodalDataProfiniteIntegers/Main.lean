@@ -1,0 +1,84 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CyclotomicCharacter
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Converse.RootsOfUnityFinite
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Converse.ImageGraph
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Converse.GluedExtensionDatum
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Converse.Existence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Coverings.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.MaximalProPQuotient.GraphConnected
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.MaximalProPQuotient.GraphOfGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Rigidity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Rigidity.CuspGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.GraphFunctoriality.Stabilisers
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.GraphFunctoriality.GenusZeroAutomorphisms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.GraphFunctoriality.Functoriality
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.WeightCondition.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.KummerCocycles.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CurveIsomorphisms.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CurveIsomorphisms.CurveGroupDescriptions
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CurveIsomorphisms.VertexCurve
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CurveIsomorphisms.Gluing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.InducedIsomorphisms.UniversalProperty
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.InducedIsomorphisms.GluingStabiliserIsomorphisms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.InducedIsomorphisms.InnerAutomorphisms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.InducedIsomorphisms.Surjectivity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.GaloisAction.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.EquivariantIsomorphisms.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.SurfaceSystems.FundamentalGroupSignature
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.SurfaceSystems.VertexGroupsInject
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Amalgamation.UniversalProperty
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Amalgamation.FundamentalGroupExistence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Amalgamation.AmalgamatedExtension
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Amalgamation.GraphFixed
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Classification.Instances
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Classification.DatumExistence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Classification.Main
+
+namespace AbsoluteGrothendieck.NodalCurveGraphOfGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem cyclotomicCharacterLaws_holds₂ : CyclotomicCharacterLaws p := cyclotomicCharacterLaws_holds
+theorem padicPowers_holds : PadicPowers := padicPowers_holds₂
+theorem nodalCurveGraphOfGroups_H0 : H0_Cut p := h0_main
+theorem cusp_groups_holds : Cusp_Cut p := hyperbolic_cusp_groups p
+theorem nodalCurveGraphOfGroups_Con : Con_Cut := presentation_graph_connected
+theorem profinite_universal_property_holds : Lim_Cut := profinite_universal_property
+theorem graphOfGroups_covering_holds : Cov_Cut := graphOfGroups_covering_theorem
+theorem nodalCurveGraphOfGroups_Cpl : Cpl_Cut p := maximal_proP_quotient_graph_of_groups p
+theorem profinite_graph_rigidity_holds : Rig_Cut p := profinite_graph_rigidity p
+theorem stabilizers_holds : Stab_Cut p := st_stab p (st_rig p (cusp_groups_holds p) nodalCurveGraphOfGroups_Con graphOfGroups_covering_holds (nodalCurveGraphOfGroups_Cpl p) (profinite_graph_rigidity_holds p))
+theorem extension_isom_holds : ExtensionIsoFromTowers p := extension_isom_of_cusp_groups (cusp_groups_holds p)
+theorem extension_lift_holds : CurveIsoLiftsToExtensions p := curve_extension_lift
+theorem vertex_curve_holds₂ : Crv_Cut p := vertex_curve_theorem
+theorem inner_of_inner_on_stabilizers_holds : Inj_Cut p := inner_of_inner_on_stabilizers
+theorem stabilizer_isoms_extend_holds : Ext_Cut p := stabilizer_isoms_extend
+theorem stabilizer_isoms_extend_graphFixing_holds : StabilizerIsosGlue p := stabilizer_isoms_extend_graphFixing
+theorem graphGivesLevelTrees_holds : SpecialCaseStatement p := graphGivesLevelTrees_of_covering p nodalCurveGraphOfGroups_Con graphOfGroups_covering_holds (nodalCurveGraphOfGroups_Cpl p) (stabilizers_holds p)
+theorem graphRigidityAndAction_holds : GraphVertexProperties p := graphRigidityAndAction_of_stab_of_crv (stabilizers_holds p) (vertex_curve_holds₂ p)
+theorem discFunctionProperties_holds : FunAuxiliaryStatement p := st_fun p (st_rig p (cusp_groups_holds p) nodalCurveGraphOfGroups_Con graphOfGroups_covering_holds (nodalCurveGraphOfGroups_Cpl p) (profinite_graph_rigidity_holds p))
+  nodalCurveGraphOfGroups_Con graphOfGroups_covering_holds (nodalCurveGraphOfGroups_Cpl p)
+theorem actionOnUnionOfTowers_holds : ActionOnUnionOfTowers p := actionOnUnionOfTowers_of_isom_of_stabilizers (extension_isom_holds p) (stabilizers_holds p)
+theorem profinite_parameterKummerCocycle : KummerCocycleProperties p := parameterKummerCocycle_holds p
+theorem edgeThicknessClass_holds₂ : EdgeThicknessClass₂ p := edgeThicknessClass_of_stabilizers p (stabilizers_holds p)
+theorem nodalIsomTheoremFixedGraph_holds : NodalIsomTheoremFixedGraph p := nodalIsomTheoremFixedGraph_of_parts (extension_isom_holds p) (extension_lift_holds p) (discFunctionProperties_holds p) (profinite_parameterKummerCocycle p) (edgeThicknessClass_holds₂ p) (stabilizer_isoms_extend_holds p)
+  (inner_of_inner_on_stabilizers_holds p) profinite_universal_property_holds (nodalCurveGraphOfGroups_H0 p) (stabilizers_holds p)
+theorem actionOnCurveDatum_holds : ActionOnCurveDatum p := ad_main (extension_isom_holds p) (stabilizers_holds p) (edgeThicknessClass_holds₂ p)
+theorem nodalIsomTheorem_holds : NodalIsomTheorem p := nodalIsomTheorem_of_parts (extension_isom_holds p) (extension_lift_holds p) (discFunctionProperties_holds p) (profinite_parameterKummerCocycle p) (edgeThicknessClass_holds₂ p)
+  (stabilizer_isoms_extend_graphFixing_holds p) profinite_universal_property_holds (nodalCurveGraphOfGroups_H0 p) (stabilizers_holds p)
+theorem nodalCurveGraphOfGroups_FEx : ProfiniteFundamentalGroupExists := profiniteFundamentalGroupExists_holds
+theorem nodalCurveGraphOfGroups_LimU : FundamentalGroupProfiniteUniversal := fundamentalGroupProfiniteUniversal_holds
+theorem nodalCurveGraphOfGroups_Type : Type_Cut := surfaceSystem_fundamentalGroup_type
+theorem nodalCurveGraphOfGroups_InjV : VertexGroupsInject := surfaceSystem_vertexGroups_inject
+theorem nodalData_gd_holds : ImageGraphOfGroups := imageGraphOfGroups_holds
+theorem amalgamation_holds₃ : AmalgamationOfVertexExtensions p := amalgamation_holds₂ p
+theorem nodalCurveGraphOfGroups_Loc : Loc_Cut p := curveIso_loc
+theorem edge_group_holds : Edge_Cut p := edge_group_of_cusp_groups p (cusp_groups_holds p)
+theorem nodalCurveGraphOfGroups_Fix : Fix_Cut p := am_fix (cusp_groups_holds p) nodalCurveGraphOfGroups_Con graphOfGroups_covering_holds (nodalCurveGraphOfGroups_Cpl p)
+theorem nodalCurveGraphOfGroups_Re : Re_Cut p := re_main (extension_isom_holds p) (vertex_curve_holds₂ p) (graphGivesLevelTrees_holds p)
+theorem profiniteNodalDatumRealised_holds : ProfiniteNodalDatumRealised p := as_ex nodalCurveGraphOfGroups_FEx nodalCurveGraphOfGroups_LimU nodalCurveGraphOfGroups_Type nodalCurveGraphOfGroups_InjV nodalData_gd_holds (amalgamation_holds₃ p) (nodalCurveGraphOfGroups_Loc p)
+  (edge_group_holds p) (profinite_graph_rigidity_holds p) (nodalCurveGraphOfGroups_Fix p) (stabilizers_holds p) (nodalCurveGraphOfGroups_Re p) (graphGivesLevelTrees_holds p)
+theorem markedExtensionHasNodalDatum_holds₂ : MarkedExtensionHasNodalDatum p := markedExtensionHasNodalDatum_of_steps (stabilizers_holds p) (vertex_curve_holds₂ p) nodalCurveGraphOfGroups_Con (profinite_parameterKummerCocycle p) (edgeThicknessClass_holds₂ p)
+theorem unramifiedOfTrivialVertexKernels_holds₃ : LevelExtensionStatement p := unramifiedOfTrivialVertexKernels_of_nodalIsom (stabilizers_holds p) (profinite_parameterKummerCocycle p) (edgeThicknessClass_holds₂ p) (nodalIsomTheoremFixedGraph_holds p)
+theorem existsCompleteCurveInstance_holds₆ : ExistsCompleteCurveInstance p := in_inst p
+theorem nodalInstance_holds₂ : NodalInstance p := in_instN p (profiniteNodalDatumRealised_holds p)
+
+end AbsoluteGrothendieck.NodalCurveGraphOfGroups

@@ -5,9 +5,9 @@ use inquiry_boundary::finite_decisions::{
 use serde_json::{json, Value};
 
 const INSTITUTION: &str =
-    include_str!("../../../dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json");
+    include_str!("../../../../../dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json");
 const FROZEN_DEMO: &str =
-    include_str!("../../../dag/derivations/cw_migration/source/publication_records/evidence/demo.json");
+    include_str!("../../../../../dag/derivations/cw_migration/source/publication_records/evidence/demo.json");
 
 fn fixture_json() -> Value {
     serde_json::from_str(INSTITUTION).unwrap()
@@ -70,7 +70,7 @@ fn matches_frozen_demo_results_and_checks_legacy_receipts() {
 #[test]
 fn reverse_countermodels_respond_only_to_the_independent_receipt() {
     let data: Value = serde_json::from_str(include_str!(
-        "../../../dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json"
+        "../../../../../dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json"
     ))
     .unwrap();
     let models = data["models"].as_object().unwrap();

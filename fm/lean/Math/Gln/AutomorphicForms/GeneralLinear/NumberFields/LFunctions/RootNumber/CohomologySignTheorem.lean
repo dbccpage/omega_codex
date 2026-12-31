@@ -1,0 +1,4 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.RootNumber.CohomologySign
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesOverNumberFields.Main
+
+theorem GeneralLinearForms.EpsilonFactors₂.joinSign : GeneralLinearForms.EpsilonFactors₂.JoinSign := GeneralLinearForms.EpsilonFactors₂.joinSign_of GeneralLinearForms.Link.V.holds GeneralLinearForms.Link.W.s_res

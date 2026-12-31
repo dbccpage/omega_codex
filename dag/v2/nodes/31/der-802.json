@@ -65,10 +65,10 @@
     "N04",
     "N05"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Selecting an end gives the oriented relation from Unpointed. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.",
-  "statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
+  "statement_sha256": "69309866496c18168ac834c3acdc09bd14473e54fcfde2f9dfa00d62c3c84c6b",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {
@@ -103,7 +103,7 @@
     "rationale": "On a supplied selected end, the local terms for the oriented construction are equivalent to decidable carrier equality. The Boolean case exhibits the pointed initial object.",
     "reviewed_statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
     "slug": "selected-end-gives-pointed-initiality-under-decidable-equality",
-    "status": "CURRENT",
+    "status": "NEEDS_RE_REVIEW",
     "topic_review": "statement-reviewed"
   },
   "title": "The Oriented Floor from a Selected End of Unpointed"

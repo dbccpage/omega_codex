@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.Topology.GaloisActionLemmas.Part09
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.Topology.GaloisActionLemmas.Part08
+
+namespace PadicSections.GrothendieckTeichmullerTheory.GaloisActionOnCovers
+
+theorem galoisExistsUniqueImplication_holds : galoisExistsUniqueImplication := galoisExistsUniqueImplication_of_unique_of_exists galoisUniquenessImplication_holds galoisExistenceImplication_holds
+
+end PadicSections.GrothendieckTeichmullerTheory.GaloisActionOnCovers

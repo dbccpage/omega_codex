@@ -1,0 +1,31 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyAssembly.OpenHypotheses
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.AutomorphicHypotheses
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TensorDecomposition.HypothesesHold
+import Gln.ArtinConjecture.GaloisFields.Assembly.ZetaTower.Step
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.EigenclassExistence
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.IsobaricEigensystems.CuspidalNotSum
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.BaseChangeSupport.SphericalAlmostEverywhere
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SplitPlaceSupport.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.TorusSupport.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.InductionSupport.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.HighestWeight
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.LatticeDatum.TotallyComplexExistence
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Cuspidality.TotallyComplexField
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ParabolicCohomology.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.Weight
+import Gln.ArtinConjecture.GaloisFields.RealGroups.LocalParameters.ArchimedeanPlace
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.VectorExistence
+import Gln.ArtinConjecture.GaloisFields.Statements.HidaFamilies.AdmissibleLoci
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.LocalComponents.Flath
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.LocalComponents.PrincipalSeriesLevel
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.IdeleCharacters.IdeleNorm
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.IdeleCharacters.CentralCharacterParameter
+set_option autoImplicit false
+theorem ArtinGaloisProofs.AutomorphicInputsProof.inGt : ArtinGalois.ArchimedeanStandardDatum.InGt := ⟨ArtinGalois.RCt.hWD_holds, ArtinGalois.ArchimedeanStandardDatum.gNEx_holds, ArtinGalois.ArchimedeanStandardDatum.cuspN_holds, ArtinGalois.ArchimedeanStandardDatum.cohN_holds, ArtinGalois.ArchimedeanStandardDatum.wtN_holds,
+  ArtinGalois.ArchimedeanStandardDatum.archN_holds, ArtinGalois.ArchimedeanStandardDatum.vecN_holds, ArtinGalois.ArchimedeanStandardDatum.zStep_holds⟩
+theorem ArtinGaloisProofs.AutomorphicInputsProof.parDAll_holds₂ : ArtinGalois.RCt.ParDAll := ArtinGalois.CuspidalCohomologyInputs.cuspidalCohomologyInputsAll_holds.1.1.2.2.1
+theorem ArtinGaloisProofs.AutomorphicInputsProof.ins : ArtinGalois.Fam.AutomorphicInputs :=
+  @ArtinGalois.Fam.FAsmD.automorphicInputsOfCited_holds ArtinGalois.Fam.canSpec ⟨ArtinSoluble.X.d9.CenParC_holds, ArtinSoluble.X.d9.complexParameter_rank_one, ArtinSoluble.X.d9.ideleNorm_holds,
+    ArtinSoluble.X.D9.isotypicOfSameSpace_holds, ArtinSoluble.X.D9.LevDn_holds, ArtinSoluble.X.D9.LevUp_holds⟩ ArtinGaloisProofs.l3b.llc ArtinGalois.CuspidalCohomologyInputs.cuspidal_eigensystem_not_sum
+    (ArtinGalois.Fam.toralParameterOfSupportToral_holds ArtinGalois.Fam.splitSupp_holds ArtinGalois.Fam.suppTor_holds) ArtinGalois.Fam.l3b_holds (ArtinGalois.ArchimedeanStandardDatum.parabolicStepImplication_holds₄ ArtinGaloisProofs.AutomorphicInputsProof.inGt) ArtinGaloisProofs.AutomorphicInputsProof.parDAll_holds₂
+theorem ArtinGalois.Fam.FFin.automorphicInputsUnconditional_holds : ArtinGalois.Fam.FFin.AutomorphicInputsUnconditional := ArtinGaloisProofs.AutomorphicInputsProof.ins

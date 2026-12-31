@@ -1,0 +1,16 @@
+import Gln.ArtinConjecture.AllFieldsProofs.DeformationComponents.Statements.Families
+import Gln.ArtinConjecture.AllFieldsProofs.DeformationComponents.Families.Family
+import Gln.ArtinConjecture.AllFieldsProofs.DeformationComponents.Families.Delta
+import Gln.ArtinConjecture.AllFieldsProofs.DeformationComponents.Families.Power
+import Gln.ArtinConjecture.AllFieldsProofs.DeformationComponents.Families.Diagonal
+import Gln.ArtinConjecture.AllFieldsProofs.DeformationComponents.Families.DeterminantAtPoint
+import Gln.ArtinConjecture.AllFieldsProofs.DeformationComponents.Families.PeriodEquality
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ArtinAllFieldsProofs.CrystallinePath
+variable {p : ℕ} [Fact p.Prime]
+
+theorem three_b : ST.three_b (p := p) := three_b_of deformationFamily_family deformationFamily_delta deformationFamily_pow deformationFamily_diagonal deformationFamily_det_at_point deformationFamily_period_eq
+
+end ArtinAllFieldsProofs.CrystallinePath

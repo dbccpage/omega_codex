@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.AllFields.EveryField.Operators.TestVectors.PartialKernel.TensorAction
+import Gln.ArtinConjecture.AllFieldsProofs.Operators.BoundaryMeasure.FormalSumRules
+import Gln.ArtinConjecture.AllFieldsProofs.Operators.BoundaryMeasure.Measure
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3

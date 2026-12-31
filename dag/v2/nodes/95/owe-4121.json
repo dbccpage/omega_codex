@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16722. Recovered claim (low value): multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule: Multi-cycle constructor catalyst wear and periodic rejuvenation schedule audit: 1. general uniform-wear ceiling breach vs. bounded rejuvenation laws: - For any integer-scaled wear delta ≥ 1 and global tolerance tau_cat ≥ 0, whenever n * Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2922. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "523998063a301573d7eb0808e7b026c4868c49afe1c7325c7a7394d968ee1154",
+  "statement": "Discharged by DER-16722. Recovered claim (low value): multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule: Multi-cycle constructor catalyst wear and periodic rejuvenation schedule audit: 1. general uniform-wear ceiling breach vs. bounded rejuvenation laws: - For any integer-scaled wear delta ≥ 1 and global tolerance tau_cat ≥ 0, whenever n * Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2922. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8f22829c47d63149befad7e35bfef2bb1fcf4f36f67d8e93491b9f47e142160a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

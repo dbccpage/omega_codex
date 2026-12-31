@@ -9,6 +9,13 @@
 //!   12 = unresolved
 //!   13 = budget_exhausted
 //!   2  = usage error or infrastructure EngineError
+//!
+//! Every subcommand accepts `--max-memory SIZE` (default 2G, or the
+//! `ALEPH_IR_MAX_MEMORY` environment variable; `unlimited` turns it off) and
+//! `--memory-report` (one `aleph_ir.memory-report/v1` JSON line on stderr at
+//! exit). See `infrastructure::memory_cap`. A run stopped by the cap prints a
+//! `memory-cap-exceeded` refusal (exit 11) or, where a command can spill,
+//! a resumable `max_memory` budget receipt (exit 13).
 
 use aleph_ir::application::compress_op::{run_compress, run_compress_raw};
 use aleph_ir::application::corpus_ops::IngestConfig;
@@ -44,6 +51,40 @@ use std::fs::File;
 use std::io::{self, BufReader};
 use std::path::PathBuf;
 use std::process::ExitCode;
+use aleph_ir::infrastructure::memory_cap;
+
+#[global_allocator]
+static ALLOC: memory_cap::CountingAlloc = memory_cap::CountingAlloc;
+
+/// Called once by the allocator when the Rust heap would cross the hard
+/// line: print the refusal envelope and exit 11 (never abort).
+fn on_memory_trip(requested: usize, live: usize) {
+    let detail = format!(
+        "an allocation of {} KiB with {} MiB live would cross the hard line of the {} MiB cap; raise it with {} or {}",
+        requested >> 10,
+        live >> 20,
+        memory_cap::cap_bytes().unwrap_or(0) >> 20,
+        memory_cap::FLAG,
+        memory_cap::ENV_VAR,
+    );
+    let _ = emit_json(&EngineEnvelope::wrap(MathematicalOutcome::<serde_json::Value>::Refused(
+        aleph_ir::outcome::RefusalReason::new(memory_cap::REFUSAL_CODE, detail),
+    )));
+    if MEMORY_REPORT.load(std::sync::atomic::Ordering::Relaxed) {
+        print_memory_report();
+    }
+    std::process::exit(11);
+}
+
+static MEMORY_REPORT: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+static CAP_SOURCE: std::sync::OnceLock<&'static str> = std::sync::OnceLock::new();
+
+fn print_memory_report() {
+    let mut v = memory_cap::report_json();
+    v["schema"] = json!("aleph_ir.memory-report/v1");
+    v["source"] = json!(CAP_SOURCE.get().copied().unwrap_or("default"));
+    eprintln!("{v}");
+}
 
 fn emit_json<T: serde::Serialize>(value: &T) -> bool {
     match serde_json::to_string(value) {
@@ -125,6 +166,10 @@ fn emit_result<T: serde::Serialize>(result: aleph_ir::outcome::EngineResult<T>) 
                 ExitCode::from(2)
             }
         }
+        // A memory-cap stop deep in a use case is a refusal, not a fault.
+        Err(err) if err.code == memory_cap::REFUSAL_CODE => emit_result::<serde_json::Value>(Ok(
+            MathematicalOutcome::Refused(aleph_ir::outcome::RefusalReason::new(err.code, err.detail)),
+        )),
         Err(err) => {
             let _ = emit_json(&json!({
                 "schema": aleph_ir::outcome::ENGINE_RESULT_SCHEMA,
@@ -1993,8 +2038,14 @@ fn run_archive_statements(args: &[String]) -> ExitCode {
             let _ = std::fs::remove_file(out);
         }
     };
-    let bytes = match std::fs::read(&archive) {
+    let bytes = match memory_cap::read_capped("archive-statements", &archive) {
         Ok(b) => b,
+        Err(e) if e.kind() == std::io::ErrorKind::OutOfMemory => {
+            clear(&out);
+            return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(
+                aleph_ir::outcome::RefusalReason::new(memory_cap::REFUSAL_CODE, e.to_string()),
+            )))
+        }
         Err(e) => {
             clear(&out);
             return emit_error("io", format!("{}: {e}", archive.display()));
@@ -2033,7 +2084,27 @@ fn run_archive_statements(args: &[String]) -> ExitCode {
 }
 
 fn main() -> ExitCode {
-    let args: Vec<String> = std::env::args().skip(1).collect();
+    let mut args: Vec<String> = std::env::args().skip(1).collect();
+    if let Some(i) = args.iter().position(|a| a == "--memory-report") {
+        args.remove(i);
+        MEMORY_REPORT.store(true, std::sync::atomic::Ordering::Relaxed);
+    }
+    let env = std::env::var(memory_cap::ENV_VAR).ok();
+    match memory_cap::resolve(&mut args, env.as_deref()) {
+        Ok((setting, source)) => {
+            let _ = CAP_SOURCE.set(source.as_str());
+            memory_cap::install(setting, on_memory_trip);
+        }
+        Err(e) => return emit_error("usage", e),
+    }
+    let code = dispatch(&args);
+    if MEMORY_REPORT.load(std::sync::atomic::Ordering::Relaxed) {
+        print_memory_report();
+    }
+    code
+}
+
+fn dispatch(args: &[String]) -> ExitCode {
     match args.first().map(String::as_str) {
         Some("dag-stats") => run_dag_stats(&args[1..]),
         Some("verify-witness") => run_verify_witness(&args[1..]),

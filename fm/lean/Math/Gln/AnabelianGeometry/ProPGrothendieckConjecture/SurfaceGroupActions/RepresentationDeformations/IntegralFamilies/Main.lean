@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.IntegralFamilies.FiniteImageAtOrigin
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.SurfaceRelation.RingFiltration
+
+namespace ProPGrothendieck.SurfaceGroupOuterActions
+theorem mb_of_an_of_rp_of_op_of_ni (an : LogarithmConvergenceBounds) (_ : FamiliesDerivationsFromGenerators) (op : InducedOperatorExists) (ni : InducedOperatorSecondStatement) : InducedOperatorMultiplication := mb_of_rv_of_an_of_op_of_ni A.ring_filtration_property an op ni
+end ProPGrothendieck.SurfaceGroupOuterActions

@@ -1,0 +1,24 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.GaussFieldsAndJets
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GaussFieldsAbelConverse.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.GaussFieldBase.Unconditional
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.PointExistence.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.PureWeightJets.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.SenOperatorJets.EquivariantMapCommutes
+
+namespace AbsoluteGrothendieck.W71
+open AbsoluteGrothendieck.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem w71_Ex_atEveryPrime : GenusZeroDataExistAtEveryPrime p := Ex.ex_main_atEveryPrime p (GaussFieldEmbeddings.isCompatibleRootsOfUnity_eps p) (GaussFieldEmbeddings.nonempty_gaussField p)
+
+theorem leafBaseOverGaussField_holds₂_atEveryPrime : LeafBaseOverGaussFieldAtEveryPrime p := GaussFieldBase.base_all_atEveryPrime p
+
+theorem thetaEigenvalueOnJets_holds_atEveryPrime : ThetaEigenvalueOnJetsAtEveryPrime p := Sn.thetaEigenvalueOnJets_at_one_atEveryPrime
+
+theorem functionJetsEigenvalue_holds_atEveryPrime : EulerEigenvalueOnFunctionJetsAtEveryPrime p := Sn.function_jets_eigenvalue_of_pure_weight_atEveryPrime
+
+theorem equivariantMapCommutesWithTheta_holds_atEveryPrime : EquivariantMapCommutesThetaAtEveryPrime p := Sn.equivariant_map_commutes_with_theta_atEveryPrime
+
+theorem pureWeightJetsOnSigma_holds_atEveryPrime : ThetaEigenvaluePureWeightOnSigmaAtEveryPrime p := Js.pure_weight_jets_on_sigma_of_axFixedFields_atEveryPrime GaussFieldAbelConverse.axFixedFieldsTwistedInvariants_holds₂_atEveryPrime
+
+end AbsoluteGrothendieck.W71

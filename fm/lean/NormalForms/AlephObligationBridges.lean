@@ -1,4 +1,6 @@
+import Aleph.«0.4.4.0.125.SnTheorems»
 import Aleph.«0.0.2.3.0.PrimDiff»
+import Aleph.«1.1.0.0.137.PrimitivePassage»
 import Aleph.«0.0.1.0.0.PointedRelations»
 
 /-!
@@ -691,6 +693,36 @@ theorem boxed_law_two_rejects_external :
   intro h
   have := h SourceTag.external (by simp)
   cases this
+
+/-! ## AONF two-rule in the form of the historical source -/
+
+open WitnessedDifference.PrimitivePassage in
+/-- The statement of `two_rule` in the archived 19L57G1 `PrimitivePassage.lean`
+(`atlas/ANA-300-TFQM/lean4/PrimitivePassage.lean`), derived from the ported theorem. -/
+theorem aonf_two_rule_source_form (s : PState) (i j : Nat) (hobst : obstP s i j = true)
+    (hij : i ≠ j) (hi : i < s.occ.length) (_hprot : (i, j) ∈ s.prot) :
+    repairFamily s i j ≠ [] ∨
+      (repairFamily s i j = [] ∧ extensionProposals s i j ≠ []) := by
+  cases h : repairFamily s i j with
+  | nil =>
+      rcases two_rule s i j hobst hij hi with h' | ⟨_, h'⟩
+      · exact absurd h h'
+      · exact Or.inr ⟨rfl, List.ne_nil_of_mem h'⟩
+  | cons a l => exact Or.inl (List.cons_ne_nil a l)
+
+#print axioms aonf_two_rule_source_form
+
+/-- Uniform old-image law, same statement as `SnTheorems.old_image_base`, proved without
+`Classical.choice`. -/
+theorem sernf_old_image_base (n : Nat) (p : SnCarrier.BasePresentation) :
+    SnCarrier.retractionDownMap n (SnCarrier.sectionLift n p) = .accepted p.toPresentation := by
+  have h : (n == n) = true := Nat.beq_refl n
+  cases p with
+  | ground g => exact ite_eq_left h
+  | supplied s => exact ite_eq_left h
+  | relation r => cases r <;> exact ite_eq_left h
+
+#print axioms sernf_old_image_base
 
 end NormalForms.AlephObligationBridges
 

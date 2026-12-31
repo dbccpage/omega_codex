@@ -1,0 +1,21 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerTransfer.ReductionToPairingKey
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerTransfer.PairingKey
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenericTower.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerLayers.Main
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusOnUnits.UnramifiedKummerCharacter
+import Gln.AnabelianGeometry.Foundations.Curves.CyclicCovers.PairingTrivialKey
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem universalTransfer_of_cover_of_transfer (hC : KummerKernelLayerCyclicCover) (hTr : KummerTransferEqNormCharacterOpen) : NormCorestrictionKeyStatement :=
+  universalTransfer_of_kummer_of_unramified_of_pairing (towerKummerTheory_of_layerTowerEqTower twLayer) kummerCharacter_unramified_iff
+    (pairing_of_cover_of_transfer_of_abstract_pairing (towerKummerTheory_of_layerTowerEqTower twLayer) hC hTr key_cyclicCover_pairing_div_trivial)
+
+end G
+end PadicSections
+
+end

@@ -1,0 +1,24 @@
+import Gln.AnabelianGeometry.Foundations.TraceFormula.CurveTraceFormula.FromParts
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FiniteLevels.Main
+import Gln.AnabelianGeometry.Foundations.TraceFormula.CurveTraceFormula.FrobeniusElements
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FreeProLCocycles.Main
+import Gln.AnabelianGeometry.Foundations.TraceFormula.CurveTraceFormula.FiniteLevelAlgebra
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FiniteLevels.ConjugationAutomorphism
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FiniteLevels.StableSubgroups
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FiniteLevels.FreeProLGroup
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FiniteLevels.CocycleReduction
+
+namespace PadicSections
+namespace G
+namespace TraceFormulaFromFiniteLevels
+
+theorem of_C12 (h1 : PadicSections.G.TraceFormulaFiniteLevelParts.FiniteLevelCocycleTrace) (h2 : PadicSections.G.TraceFormulaFiniteLevelParts.LayerTraceOrbitCount) : PadicSections.G.CurveTraceFormula.Stmt :=
+  PadicSections.G.TraceFormulaAssembly.curveTraceFormula_of_parts PadicSections.G.fixedPlacesFiniteFrobenius_holds PadicSections.G.cocyclesFiniteFree_holds
+    (PadicSections.G.FiniteLevelTraceAssembly.finiteLevelTraceFormula_of_parts PadicSections.G.StableOpenNormalSubgroups.smallStableOpenNormalSubgroups_holds h1 h2
+      PadicSections.G.CocycleReductionModPower.cocycleTraceModPower_holds PadicSections.G.twistedFrobeniusConjBicontinuous_holds PadicSections.G.TraceFormulaFiniteLevelParts.galoisGroupFreeProL_holds
+      PadicSections.G.fixedPlacesFiniteFrobenius_holds)
+    PadicSections.G.FiniteLevelTraceAlgebraProof.finiteLevelTraceAlgebra_holds
+
+end TraceFormulaFromFiniteLevels
+end G
+end PadicSections

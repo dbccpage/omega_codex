@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.Families.LimitComparison.LimitLemma
+set_option autoImplicit false
+noncomputable section
+theorem ArtinGalois.Fam.padicHeckeComparisonOfFiniteModel_holds : ArtinGalois.Fam.PadicHeckeComparisonOfFiniteModel := ArtinGaloisProofs.LimitComplexComparison.join ArtinGaloisProofs.LimitComplexComparison.limIsoH

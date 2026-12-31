@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16386. Recovered claim (medium value): completion_relative_obstruction_on_carrier_extension: Formalizes the LGGR IV Completion-Relative Obstruction (Finite-Stage Green + Projective Thread Compatibility + Original-Carrier Integer Obstruction): 1. (Finite-Stage Solvability): For stages `n = 1, 2, 3, 4` with moduli `2, 4, 8, 16`, the witnes Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L598. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.completion_relative_obstruction_on_carrier_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "1fd4907b5fc843868a57717ead8457c225030a4f0f97fdbda9037a8ad318e0bd",
+  "statement": "Discharged by DER-16386. Recovered claim (medium value): completion_relative_obstruction_on_carrier_extension: Formalizes the LGGR IV Completion-Relative Obstruction (Finite-Stage Green + Projective Thread Compatibility + Original-Carrier Integer Obstruction): 1. (Finite-Stage Solvability): For stages `n = 1, 2, 3, 4` with moduli `2, 4, 8, 16`, the witnes Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L598. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.completion_relative_obstruction_on_carrier_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "99154bc6b6e6bf99da5e1dbdaf2e0af412120166194c5772f7f66a4334a958c0",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

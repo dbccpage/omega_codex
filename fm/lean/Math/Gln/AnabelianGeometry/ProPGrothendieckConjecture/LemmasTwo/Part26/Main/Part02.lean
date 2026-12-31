@@ -1,0 +1,214 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part06.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part02.Lemmas.Part28
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.StatementsPart02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.PreliminariesPart02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.SecondLemmas.Part16
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part19
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.LemmasFive.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part16
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Assembly.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Divisors.ConstantFieldChange
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.LemmasFour.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Divisors.AdeleMultiplication
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Assembly.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Coverings.PullbackDegree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Coverings.KummerCovering
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Assembly.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Coverings.NewOrdinaryPart
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.SecondLemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.SecondLemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.SecondLemmas.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part18
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part14
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.LemmasFive.Part18
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.ThirdLemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part15
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.StatementsPart01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Assembly.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.LemmasFive.Part24
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.BasePoints.NoBasePoint
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Divisors.NoCommonZero
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.SecondLemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part19
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.AuxiliaryLemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part20
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.FirstLemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.FirstLemmas.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part15
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.AuxiliaryLemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part25
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.FirstLemmas.Preliminaries
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part16
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.SecondLemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.ThirdLemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.ThirdLemmas.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part08.ThirdLemmas.Part18
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part07.Lemmas.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part26
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.Divisors.DegreeZeroClassesTorsion
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.SecondLemmas.Part15
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.AuxiliaryLemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part22
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part13.Lemmas.Part23
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part02.Lemmas.Part27
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part02.Lemmas.Part14
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part02.Lemmas.Part26
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part02.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part12.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part02.Lemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part02.Lemmas.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Main
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.T1.Top
+theorem r_sq : ProPGrothendieck.MotivicMarkedExtensions.T1.CenterlessWithSurfaceGroupLayers := ProPGrothendieck.MotivicMarkedExtensions.T1.t1e_sq_holds
+theorem main_lemma67 : ProPGrothendieck.MotivicMarkedExtensions.T1.ProPQuotientCocyclesPass := ProPGrothendieck.MotivicMarkedExtensions.T1.proPQuotientCocyclesPass_holds
+theorem main_lemma42 : ProPGrothendieck.MotivicMarkedExtensions.T1.EnoughRamifiedLayers := ProPGrothendieck.MotivicMarkedExtensions.T1.E.enoughRamifiedLayers_holds
+theorem main_lemma39 : ProPGrothendieck.CurveTowers.M.LC := ProPGrothendieck.CurveTowers.L.lc_holds
+theorem r_ci : ProPGrothendieck.MotivicMarkedExtensions.T1.TailsGiveRigidCharacters₂ := ProPGrothendieck.MotivicMarkedExtensions.T1.E.ci_of r_sq main_lemma67 main_lemma39
+theorem main_lemma41 : ProPGrothendieck.MotivicMarkedExtensions.T1.RamifiedLayerConclusion := ProPGrothendieck.MotivicMarkedExtensions.T1.ramifiedLayerConclusion_holds
+theorem main_lemma24 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.ReductionBasicStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.rc_holds
+theorem r_b_st : ProPGrothendieck.MotivicMarkedExtensions.T1.B.ST := ProPGrothendieck.MotivicMarkedExtensions.T1.B.st_of main_lemma67
+theorem main_lemma95 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.LayersOverTameLayer := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.layersOverTameLayer_holds
+theorem main_lemma56 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.FT := ProPGrothendieck.MotivicMarkedExtensions.T1.M.aux_statement_of_surface_group_layers r_sq
+theorem main_lemma104 : ProPGrothendieck.MotivicMarkedExtensions.T1.Z.TowerLayersStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.Z.towerLayersStatement_holds
+theorem main_lemma81 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.LayerLevelsStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.layerLevelsStatement_of main_lemma104
+theorem main_lemma69 : ProPGrothendieck.MotivicMarkedExtensions.T1.InertiaProPTameLayersGood := ProPGrothendieck.MotivicMarkedExtensions.T1.Z.inertiaProPTameLayersGood_holds
+theorem main_lemma91 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.ClassesAndPairing := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.classesAndPairing_holds
+theorem main_lemma10 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.D0 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.d0_holds
+theorem main_lemma20 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.N1 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.n1_of main_lemma10
+theorem main_lemma84 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.FormsModP := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.formsModP_of main_lemma104 main_lemma81 main_lemma95 main_lemma69 main_lemma91 main_lemma20
+theorem main_lemma98 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.V0 := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.v0_of main_lemma104 main_lemma81 main_lemma95 main_lemma69 main_lemma91
+theorem main_lemma26 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.ReductionExists := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.reductionExists_of_reductionBasicStatement main_lemma24
+theorem main_lemma16 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.HS := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.hs_holds
+theorem main_lemma29 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.ReductionPointsAndForms := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.reductionPointsAndForms_holds
+theorem main_lemma25 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.ReductionDivisorsAndGenus := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.reductionDivisorsAndGenus_holds
+theorem main_lemma30 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.TorsionRank := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.torsionRank_holds
+theorem main_lemma97 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.LevelReducesToLevel := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.levelReducesToLevel_of main_lemma104 main_lemma81 main_lemma95 main_lemma24 main_lemma16 main_lemma25 main_lemma30
+theorem main_lemma28 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.RiemannRochWithForms := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.rk_holds
+theorem main_lemma8 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.BB := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.exact_form_statement_holds
+theorem main_lemma23 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.CurvePullbackStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.curvePullbackStatement_holds
+theorem main_lemma17 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.LevelCoveringStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.levelCoveringStatement_of_curvePullback main_lemma23
+theorem main_lemma11₂ : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.F1 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.f1_holds
+theorem main_lemma12 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.F2 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.f2_holds
+theorem main_lemma18 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.NewOrdinaryPartEmbeds := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.lb_of main_lemma16 main_lemma28 main_lemma8 main_lemma23 main_lemma17 main_lemma11₂ main_lemma12
+theorem main_lemma22 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.OrdinaryRootCyclicCovering := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.ordinaryRootCyclicCovering_holds
+theorem main_lemma80 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.StableComplementExists := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.nodalCurveReduction_holds₆
+theorem main_lemma32 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.U0 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.u0_holds
+theorem main_lemma33 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.U1 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.u1_holds
+theorem main_lemma34 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.U2 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.u2_holds
+theorem main_lemma35 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.U3 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.u3_holds
+theorem main_lemma36 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.UnramifiedCoveringsAreGood := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.unramifiedCoveringsAreGood_of_lemmas main_lemma24 main_lemma26 main_lemma16 main_lemma28 main_lemma23 main_lemma25 main_lemma33 main_lemma34 main_lemma35
+theorem main_lemma83 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.PadicModelStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.padicModelStatement_of main_lemma104
+theorem main_lemma79 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.IZ := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.auxiliaryStatement_of_hypotheses main_lemma104 main_lemma81 main_lemma32 main_lemma36 main_lemma91 r_b_st main_lemma83 main_lemma95
+theorem main_lemma27 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.DeckGroupsReduce := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.deckGroupsReduce_of_pointsAndForms main_lemma24 main_lemma29
+theorem main_lemma94 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.RestrictionOfForms := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.restrictionOfForms_of_lemmas main_lemma104 main_lemma81 main_lemma95 main_lemma91 main_lemma24 main_lemma26 main_lemma16 main_lemma28 main_lemma25 main_lemma27
+theorem main_lemma102₂ : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.V4 := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.v4_of main_lemma104 main_lemma81 main_lemma95 main_lemma69 main_lemma91 main_lemma84 r_b_st main_lemma80 main_lemma79 main_lemma94
+theorem main_lemma49 : ProPGrothendieck.MotivicMarkedExtensions.T1.H.InertiaFieldSmooth := ProPGrothendieck.MotivicMarkedExtensions.T1.H.inertiaFieldSmooth_holds
+theorem main_lemma47 : ProPGrothendieck.MotivicMarkedExtensions.T1.G.PP := ProPGrothendieck.MotivicMarkedExtensions.T1.G.place_model_aux_statement_holds
+theorem r_z_df : ProPGrothendieck.MotivicMarkedExtensions.T1.Z.DecompositionFieldImmediate := ProPGrothendieck.MotivicMarkedExtensions.T1.Z.df_holds
+theorem r_th : ProPGrothendieck.MotivicMarkedExtensions.T1.TameGeneratorStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.Z.th_of r_z_df main_lemma104
+theorem r_d_d1 : ProPGrothendieck.MotivicMarkedExtensions.T1.D.D1 := ProPGrothendieck.MotivicMarkedExtensions.T1.D.d1_of main_lemma10 main_lemma104
+theorem main_lemma40 : ProPGrothendieck.MotivicMarkedExtensions.T1.D.DiscUnderAllSteps := ProPGrothendieck.MotivicMarkedExtensions.T1.D.derivedSeries_all
+theorem main_lemma75 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.NormsInFreeQuotient := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.normsInFreeQuotient_holds
+theorem main_lemma77 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.GG := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.secondAuxiliaryStatement_holds
+theorem main_lemma76 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.FramesStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.framesStatement_of main_lemma95 main_lemma69 main_lemma77 main_lemma75
+theorem main_lemma15 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.FX := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.fx_holds₄
+theorem main_lemma31 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.FixedSectionPowerIsForm := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.fixedSectionPowerIsForm_holds
+theorem main_lemma72 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.DD := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.auxiliary_statement_holds₆
+theorem main_lemma103 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.FrameAuxiliaryStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.xa_of r_b_st
+theorem main_lemma78 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.SectionAuxiliaryStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.gm_of r_b_st
+theorem main_lemma9 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.OperatorOnForms := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.operatorOnForms_holds
+theorem main_lemma37 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.RatiosAndCoordinates := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.ratiosAndCoordinates_of_operatorOnForms main_lemma16 main_lemma9 main_lemma23
+theorem main_lemma92 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.R3 := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.r3_of main_lemma104 main_lemma95 main_lemma81 main_lemma24 main_lemma26 main_lemma16 main_lemma28 main_lemma29 main_lemma25 main_lemma27 main_lemma91 main_lemma37
+theorem main_lemma14 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.F9 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.f9_of main_lemma28
+theorem main_lemma86 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.N9 := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.n9_of main_lemma104 main_lemma95 main_lemma81 main_lemma24 main_lemma26 main_lemma16 main_lemma28 main_lemma29 main_lemma25 main_lemma27 main_lemma14
+theorem r_m_p1 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.P1 := ProPGrothendieck.MotivicMarkedExtensions.T1.M.p1_holds
+theorem main_lemma65 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.SizesAndRootsOfUnity := ProPGrothendieck.MotivicMarkedExtensions.T1.M.sizesAndRootsOfUnity_of_inertiaProPTameLayersGood main_lemma69 main_lemma47
+theorem r_m_kf : ProPGrothendieck.MotivicMarkedExtensions.T1.M.LargerConstantFields := ProPGrothendieck.MotivicMarkedExtensions.T1.M.kf_of main_lemma69 main_lemma47
+theorem r_m_rh : ProPGrothendieck.MotivicMarkedExtensions.T1.M.RegularFormsStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.M.rationalFunction_holds
+theorem r_h_f1 : ProPGrothendieck.MotivicMarkedExtensions.T1.H.F1 := ProPGrothendieck.MotivicMarkedExtensions.T1.H.f1_holds
+theorem r_h_f2p : ProPGrothendieck.MotivicMarkedExtensions.T1.H.F2p := ProPGrothendieck.MotivicMarkedExtensions.T1.H.t1h_f2p_of r_h_f1
+theorem main_lemma61 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.SeedsAsFunctions := ProPGrothendieck.MotivicMarkedExtensions.T1.M.seedsAsFunctions_of_lemmas r_b_st main_lemma49 r_m_rh r_h_f2p main_lemma10 main_lemma47
+theorem r_m_u2 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.U2 := ProPGrothendieck.MotivicMarkedExtensions.T1.M.u2_of main_lemma103 main_lemma78
+theorem main_lemma45 : ProPGrothendieck.MotivicMarkedExtensions.T1.G.TamePartOfMap := ProPGrothendieck.MotivicMarkedExtensions.T1.G.tamePartOfMap_holds
+theorem r_g_cm : ProPGrothendieck.MotivicMarkedExtensions.T1.G.ComplementsStatement₂ := ProPGrothendieck.MotivicMarkedExtensions.T1.G.cm_of main_lemma45
+theorem main_lemma55 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.AV := ProPGrothendieck.MotivicMarkedExtensions.T1.M.aux_statement_of_stableComplement main_lemma49 main_lemma65 main_lemma45 r_g_cm
+theorem main_lemma64 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.NumericalInequalityStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.M.numericalInequalityStatement_holds
+theorem r_h_s3 : ProPGrothendieck.MotivicMarkedExtensions.T1.H.S3 := ProPGrothendieck.MotivicMarkedExtensions.T1.H.s3_holds
+theorem main_lemma50 : ProPGrothendieck.MotivicMarkedExtensions.T1.H.TowersLiveOnInertia := ProPGrothendieck.MotivicMarkedExtensions.T1.H.aux_statement_of_inertiaFieldSmooth main_lemma49
+theorem main_lemma48 : ProPGrothendieck.MotivicMarkedExtensions.T1.G.FewClassesVanishOnInertia := ProPGrothendieck.MotivicMarkedExtensions.T1.G.fewClassesVanishOnInertia_of r_b_st
+theorem main_lemma43 : ProPGrothendieck.MotivicMarkedExtensions.T1.G.IsotropicLatticesFromFreeQuotients := ProPGrothendieck.MotivicMarkedExtensions.T1.G.isotropicLatticesFromFreeQuotients_of r_b_st main_lemma91 main_lemma77 main_lemma75
+theorem r_g_hf : ProPGrothendieck.MotivicMarkedExtensions.T1.G.CellsExist := ProPGrothendieck.MotivicMarkedExtensions.T1.G.hf_of r_b_st main_lemma43
+theorem main_lemma46 : ProPGrothendieck.MotivicMarkedExtensions.T1.G.CellAuxiliaryStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.G.cellAuxiliaryStatement_of main_lemma45 r_g_cm
+theorem r_h_h4 : ProPGrothendieck.MotivicMarkedExtensions.T1.H.H4 := ProPGrothendieck.MotivicMarkedExtensions.T1.H.h4_holds
+theorem r_h_s1 : ProPGrothendieck.MotivicMarkedExtensions.T1.H.S1 := ProPGrothendieck.MotivicMarkedExtensions.T1.H.s1_of
+theorem r_h_s2 : ProPGrothendieck.MotivicMarkedExtensions.T1.H.S2 := ProPGrothendieck.MotivicMarkedExtensions.T1.H.s2_of r_h_h4 main_lemma10 main_lemma104 r_h_s1
+theorem main_lemma51₂ : ProPGrothendieck.MotivicMarkedExtensions.T1.H.SU := ProPGrothendieck.MotivicMarkedExtensions.T1.H.second_aux_statement_of_inertiaFieldSmooth r_h_s2 r_h_s3 main_lemma49 r_b_st
+theorem main_lemma44 : ProPGrothendieck.MotivicMarkedExtensions.T1.G.CommonLatticeForCells := ProPGrothendieck.MotivicMarkedExtensions.T1.G.commonLatticeForCells_of main_lemma45 r_g_cm
+theorem main_lemma58 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.LayerPairingIndexMultiple := ProPGrothendieck.MotivicMarkedExtensions.T1.M.layerPairingIndexMultiple_of r_b_st
+theorem main_lemma57 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.FreeQuotientInertiaStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.M.freeQuotientInertiaStatement_of_towerGaloisCorrespondence r_b_st main_lemma58 main_lemma45 r_g_cm main_lemma43
+theorem r_m_sz : ProPGrothendieck.MotivicMarkedExtensions.T1.M.DerivationSlowGrowth := ProPGrothendieck.MotivicMarkedExtensions.T1.M.sz_of main_lemma49
+theorem r_m_is : ProPGrothendieck.MotivicMarkedExtensions.T1.M.DivisionMakesLatticeIsotropic := ProPGrothendieck.MotivicMarkedExtensions.T1.M.is_of main_lemma49 main_lemma57 r_m_sz
+theorem r_m_fr : ProPGrothendieck.MotivicMarkedExtensions.T1.M.FrameStatement := ProPGrothendieck.MotivicMarkedExtensions.T1.M.fr_of r_b_st main_lemma49 main_lemma47 main_lemma69 main_lemma51₂ main_lemma44 r_m_is
+theorem main_lemma73 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.PointFormsAndSystems := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.EF_of_KM_TL_RC_RK_VB main_lemma104 main_lemma95 main_lemma81 main_lemma24 main_lemma26 main_lemma16 main_lemma28 main_lemma29 main_lemma25 main_lemma27 main_lemma37
+theorem main_lemma13 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.F8 := ProPGrothendieck.MotivicMarkedExtensions.T1.CurvesPositiveChar.f8_holds
+theorem main_lemma90 : ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.SectionZerosOverOnePoint := ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames.OE_of_TL_LY_TX_F8 main_lemma104 main_lemma95 main_lemma81 main_lemma24 main_lemma26 main_lemma16 main_lemma28 main_lemma29 main_lemma25 main_lemma27 main_lemma97 main_lemma17 main_lemma13
+theorem r_m_u1 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.U1 := ProPGrothendieck.MotivicMarkedExtensions.T1.M.u1_of r_b_st main_lemma49 main_lemma72 main_lemma103 main_lemma78
+theorem r_m_s1 : ProPGrothendieck.MotivicMarkedExtensions.T1.M.S1 := ProPGrothendieck.MotivicMarkedExtensions.T1.M.s1_of main_lemma16
+theorem r_m_sc : ProPGrothendieck.MotivicMarkedExtensions.T1.M.SectionsWithoutCommonZero := ProPGrothendieck.MotivicMarkedExtensions.T1.M.sc_of main_lemma24 main_lemma26 main_lemma29 main_lemma16 main_lemma10 main_lemma104 main_lemma95 main_lemma27 r_m_u1 r_m_s1
+theorem main_lemma7 : ProPGrothendieck.MotivicMarkedExtensions.T1.B.RimOfRamifiedLayer := ProPGrothendieck.MotivicMarkedExtensions.T1.B.rimOfRamifiedLayer_holds
+theorem main_lemma5 : ProPGrothendieck.MotivicMarkedExtensions.T1.B.TowerGroupStatement₂ := ProPGrothendieck.MotivicMarkedExtensions.T1.B.towerGroupStatement_of r_b_st
+theorem r_b_lt : ProPGrothendieck.MotivicMarkedExtensions.T1.B.LocalTowerFormsPass := ProPGrothendieck.MotivicMarkedExtensions.T1.B.lt_of r_b_st main_lemma49
+theorem r_b_b1 : ProPGrothendieck.MotivicMarkedExtensions.T1.B.B1 := ProPGrothendieck.MotivicMarkedExtensions.T1.B.b1_of r_b_st main_lemma49 r_b_lt
+theorem main_lemma53 : ProPGrothendieck.MotivicMarkedExtensions.T1.L.CircleAuxiliaryStatement := (ProPGrothendieck.MotivicMarkedExtensions.T1.L.all_holds).2.2.2.1
+theorem main_lemma54 : ProPGrothendieck.MotivicMarkedExtensions.T1.L.TM := (ProPGrothendieck.MotivicMarkedExtensions.T1.L.all_holds).2.2.1
+theorem r_b_b3 : ProPGrothendieck.MotivicMarkedExtensions.T1.B.B3 := ProPGrothendieck.MotivicMarkedExtensions.T1.B.b3_of main_lemma49 r_b_lt main_lemma53 main_lemma54
+theorem r_l_d1 : ProPGrothendieck.MotivicMarkedExtensions.T1.L.D1 := (ProPGrothendieck.MotivicMarkedExtensions.T1.L.all_holds).1
+theorem main_lemma52 : ProPGrothendieck.MotivicMarkedExtensions.T1.L.CircleCoreStatement := (ProPGrothendieck.MotivicMarkedExtensions.T1.L.all_holds).2.2.2.2
+theorem main_lemma70 : ProPGrothendieck.MotivicMarkedExtensions.T1.TM := ProPGrothendieck.MotivicMarkedExtensions.T1.tower_aux_statement_holds
+theorem main_lemma71 : ProPGrothendieck.MotivicMarkedExtensions.T1.CurveGroupIsMotivic := ProPGrothendieck.MotivicMarkedExtensions.T1.curveGroupIsMotivic_holds
+theorem r_b_e2 : ProPGrothendieck.MotivicMarkedExtensions.T1.B.E2 := ProPGrothendieck.MotivicMarkedExtensions.T1.B.e2_holds
+theorem main_lemma105 : ProPGrothendieck.MotivicMarkedExtensions.T1.Z.FixedClassOrdersAtSpecialPoint := ProPGrothendieck.PlaceModelReduction.L.placeModel_all
+theorem r_z_zd : ProPGrothendieck.MotivicMarkedExtensions.T1.Z.PointsHaveParameterAndValues := ProPGrothendieck.PlaceModelReduction.L.zd_holds
+theorem main_lemma107 : ProPGrothendieck.MotivicMarkedExtensions.T1.VanishingCycleExists := (ProPGrothendieck.MotivicMarkedExtensions.T1.Z.inertiaRootsOfUnity_pre2 main_lemma105 r_z_zd).1
+theorem main_lemma106 : ProPGrothendieck.MotivicMarkedExtensions.T1.Z.ZB' := (ProPGrothendieck.MotivicMarkedExtensions.T1.Z.inertiaRootsOfUnity_pre2 main_lemma105 r_z_zd).2
+end ProPGrothendieck.MotivicMarkedExtensions.T1.Top

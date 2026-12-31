@@ -1,0 +1,17 @@
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.HeckeStatement
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.WeakInduction
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.HeckeCharacterExists
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.CompositumDegree
+
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.HeckeWeakInduction.heckeCharacterReduction_holds : ArtinGalois.Fam.HeckeWeakInduction.HeckeCharacterReduction := by
+  unfold ArtinGalois.Fam.HeckeWeakInduction.HeckeCharacterReduction
+  exact ArtinGaloisProofs.HeckeWeakInduction.pHk
+
+theorem ArtinGalois.Fam.HeckeWeakInduction.weakInductionParameterReduction_holds : ArtinGalois.Fam.HeckeWeakInduction.WeakInductionParameterReduction := by
+  unfold ArtinGalois.Fam.HeckeWeakInduction.WeakInductionParameterReduction
+  intro hAI
+  exact ArtinGaloisProofs.HeckeWeakInduction.pWk_of hAI ArtinGaloisProofs.HeckeWeakInduction.compositum_degree_eq_p
+
+theorem ArtinGalois.Fam.HeckeWeakInduction.compositumDegreeEqP_holds : ArtinGalois.Fam.HeckeWeakInduction.CompositumDegreeEqP := ArtinGaloisProofs.HeckeWeakInduction.compositum_degree_eq_p

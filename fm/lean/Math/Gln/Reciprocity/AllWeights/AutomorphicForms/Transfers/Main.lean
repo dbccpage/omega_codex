@@ -1,0 +1,4 @@
+import Gln.Reciprocity.AllWeights.AutomorphicForms.Transfers.Exact
+import Gln.Reciprocity.AllWeights.AutomorphicForms.Transfers.OfExact
+
+theorem ReciprocityAllWeights.transfers : GeneralLinearForms.AdelicTransferComparison.Transfers := ReciprocityAllWeights.transfers_of_exact ReciprocityAllWeights.exact

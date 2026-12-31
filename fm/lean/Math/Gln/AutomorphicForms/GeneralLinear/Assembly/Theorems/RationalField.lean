@@ -1,0 +1,23 @@
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Statement.RationalFieldConclusion
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Eigenforms.EigenformOfForm
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Eigenforms.WeakApproximationIdeles
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Eigenforms.CentralCharacter
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Eigenforms.Cuspidality
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Eigenforms.FormOfEigenform
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Eigenforms.WeakProducts
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Exponents.HalfShifts
+import Gln.AutomorphicForms.GeneralLinear.Assembly.EulerProducts.NumeratorDenominator
+import Gln.AutomorphicForms.GeneralLinear.Assembly.EulerProducts.FactorsAtFiniteSet
+import Gln.AutomorphicForms.GeneralLinear.Assembly.EulerProducts.OffFiniteSet
+import Gln.AutomorphicForms.GeneralLinear.Assembly.EulerProducts.GammaNonvanishing
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Eigenforms.TrivialSatakeParameter
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Exponents.GammaRecursion
+import Gln.AutomorphicForms.GeneralLinear.Assembly.EulerProducts.EntireCancellation
+import Gln.AutomorphicForms.GeneralLinear.Assembly.EulerProducts.RapidConvergence
+import Gln.AutomorphicForms.GeneralLinear.Assembly.EulerProducts.PolynomialDecay
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Exponents.GammaProductRoots
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Exponents.ConjugateEulerFactor
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Exponents.Unitarity
+
+theorem GeneralLinearForms.LanglandsGroupStatements.rationalFieldConclusion_holds : GeneralLinearForms.LanglandsGroupStatements.RationalFieldConclusion :=
+  open GeneralLinearForms.LanglandsGroupStatements in glue eigenformOfFormStatement_holds s_den s_cen cuspConstantTermsVanish_holds formOfEigenformImplication_holds weak_products_over_rat s_uni halfShifts_holds completionEulerProductEquation_holds s_move s_off s_nz s_t1 s_step s_cmp s_fast s_poly s_exps transferAtInfinityRational_holds s_end

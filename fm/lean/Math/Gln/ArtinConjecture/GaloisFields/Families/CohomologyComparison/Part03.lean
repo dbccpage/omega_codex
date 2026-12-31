@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CochainOperators.ClosedForms
+import Gln.ArtinConjecture.GaloisFields.Families.LevelSubgroups.TwistedAction
+import Gln.ArtinConjecture.GaloisFields.Families.Nebentypus.Character
+import Gln.ArtinConjecture.GaloisFields.Families.Nebentypus.WeightPart
+import Gln.ArtinConjecture.GaloisFields.Families.Nebentypus.LevelPart
+import Gln.ArtinConjecture.GaloisFields.LocalFields.LocalNorm.Main
+import Gln.ArtinConjecture.GaloisFields.Families.CoefficientLattice.IntegralStability
+import Gln.ArtinConjecture.GaloisFields.Families.LevelSubgroups.OpenCompact
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.levelActionOnCoefficientsExistsAllBases_holds : ArtinGalois.Fam.LevelActionOnCoefficientsExistsAllBases :=
+  ArtinGalois.Fam.levelActionOfNebentypusHom_holds (ArtinGalois.Fam.nebentypusHomOfNormDetLogDet_holds (ArtinGalois.Fam.normDetHomOfLocalNorm_holds ArtinGalois.Fam.locNorm_holds ArtinGalois.Fam.levelSubgroupOpenCompactAllBases_holds) ArtinGalois.Fam.logDetIsHomomorphism_holds)
+    ArtinGalois.Fam.descendedLatticeIntegralStableAllBases_holds ArtinGalois.Fam.levelSubgroupOpenCompactAllBases_holds

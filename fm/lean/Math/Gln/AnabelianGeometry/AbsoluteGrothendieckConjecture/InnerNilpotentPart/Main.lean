@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InnerNilpotentPart.AuxiliaryTheorems
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InnerNilpotentPart.TwistedClasses.WholeGroupCase
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InnerNilpotentPart.Transfer.WeightOneEigenvectors
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InnerNilpotentPart.KoszulAlgebra.NilpotentPartInner
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InnerNilpotentPart.RankBound.ClosedGroupPassage
+
+namespace AbsoluteGrothendieck.InnerNilpotentPart
+variable (p : ℕ) [Fact p.Prime]
+
+theorem whole_group_case_holds : Q1_Cut p := TwistedClasses.whole_group_case_of_openSubgroupsAreSurfaceGroups p (basicProperties_derivative_holds p) (openSubgroupsAreSurfaceGroups_holds p) (senOperatorCyclicRelation_holds p) alternatingRankLeTwo_holds
+theorem innerNilpotentPart_Q12 : Q12_Cut p := SurfaceGroups₂.surfaceGroup_Q12 p (basicProperties_derivative_holds p) (twistedClassesClosedGroup_holds p) (innerNilpotentPart_RK p) (whole_group_case_holds p)
+theorem orthogonalWeightOneEigenvectors_holds : OrthogonalWeightOneEigenvectors p := TransferCorestriction.orthogonalWeightOneEigenvectors_of_traceFromLevel p (basicProperties_derivative_holds p) (openSubgroupsAreSurfaceGroups_holds p) (levelsExist_holds p) (innerNilpotentPart_Q12 p) (conjugationStableSpace_holds p)
+  (innerNilpotentPart_TW p) (traceFromLevel_holds p) (normBoundOnLevel_valid p) (finiteExponentCharacterDecomposition_holds p)
+theorem innerNilpotentAlgebraStep_holds : AlgebraicStep p := KoszulAlgebra.innerNilpotentAlgebraStep_of_cyclicRelation (basicProperties_derivative_holds p) (openSubgroupsAreSurfaceGroups_holds p) (senOperatorCyclicRelation_holds p)
+theorem depthThreeInnerOfUniform_holds : DepthThreeInnerOfUniform p :=
+  AdjointOperator.depthThreeInnerOfUniform_of_steps (basicProperties_derivative_holds p) (openSubgroupsAreSurfaceGroups_holds p) (levelsExist_holds p) (autMapsStabilisers_holds p) (orthogonalWeightOneEigenvectors_holds p) (innerNilpotentAlgebraStep_holds p)
+theorem depthThreeInnerOfInertiaCondition_holds : DepthThreeInnerOfInertiaCondition p := AdjointOperator.depthThreeInnerOfInertiaCondition_of_uniform (depthThreeInnerOfUniform_holds p)
+theorem depthThreeInnerClosedGroup_holds : DepthThreeInnerClosedGroup p := RankLeTwo.depthThreeInnerClosedGroup_of_uniform (depthThreeInnerOfUniform_holds p) (closedGroupPolynomialsFinite_holds₂ p)
+end AbsoluteGrothendieck.InnerNilpotentPart

@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_o_a: O does not imply A (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N10. Discharged by DER-705.",
-  "statement_sha256": "aa48a13fa4339238c3cfca529466015a1bdfa213cb4d41dcc9777660cc58b3f5",
+  "statement_sha256": "548ac101ff0e3d3714657e37c0cc07d32f042abea8248c7eb8f835f43fbc8849",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The declared edge is one-way in a model with a loop at another position.",
-    "reviewed_statement_sha256": "aa48a13fa4339238c3cfca529466015a1bdfa213cb4d41dcc9777660cc58b3f5",
+    "reviewed_statement_sha256": "548ac101ff0e3d3714657e37c0cc07d32f042abea8248c7eb8f835f43fbc8849",
     "slug": "one-way-edge-does-not-force-irreflexivity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

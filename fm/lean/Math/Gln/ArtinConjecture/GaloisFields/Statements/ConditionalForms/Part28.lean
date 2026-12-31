@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralDecomposition.JointSpectralRepresentation
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def SphericalClosureInvarianceClaim : Prop := ArtinGalois.AutomorphicHeckeAnalysis.Kx.CalculusPreservesSphericalClosure
+def XCalc2 : Prop := ArtinGalois.AutomorphicHeckeAnalysis.HeckeFunctionalCalculus.HeckeCalculusInput
+end ArtinGalois.ConditionalImplications

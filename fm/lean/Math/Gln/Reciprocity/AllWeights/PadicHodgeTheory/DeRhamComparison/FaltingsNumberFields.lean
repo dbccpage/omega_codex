@@ -1,0 +1,16 @@
+import Gln.Reciprocity.AllWeights.PadicHodgeTheory.DeRhamComparison.PadicFields
+import Gln.Reciprocity.AllWeights.PadicHodgeTheory.DeRhamComparison.NumberFields
+
+set_option maxHeartbeats 200000
+
+noncomputable section
+
+open AlgebraicGeometry
+
+namespace ReciprocityAllWeights.EtaleCohomologyOfVarieties.DeRhamComparison
+
+
+
+theorem _root_.ReciprocityAllWeights.EtaleCohomologyOfVarieties.deRhamOverNumberFields : DeRhamOverNumberFields := overNumberFields_of deRhamOverPAdicFields_holds
+
+end ReciprocityAllWeights.EtaleCohomologyOfVarieties.DeRhamComparison

@@ -1,0 +1,51 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ConstantClasses.Nonpersistence.NoPersistentClass
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.BoundedBasis.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.BaseProperties.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.DifferentialCommutation.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.PlaneDuality.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.EigensectionFreeness.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.ConstantClassGroup.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.InvariantFrame.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.JetCocycleTriviality.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.Jets.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.ConstantTermLift.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.PlaneSplitting.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.LineRestriction.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.PlaneSpectralNorm.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.CharacterDiscRestriction.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.PlaneRestriction.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.AlmostInvariantSmall.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.BaseExistence.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.TateBound.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.Nonpersistence.DataConstruction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.Nonpersistence.ConstantClassStatements
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ConstantClasses.Nonpersistence.MultiplicityDrop
+
+namespace AbsoluteGrothendieck.ConstantClassPlane
+open AbsoluteGrothendieck.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem w73_Inv_atEveryPrime : Inv_Cut_atEveryPrime p :=
+  InvariantFrame.invariantFrame_of_cocycleTrivialModPow_atEveryPrime p Orth.or_main AlmostOrthonormalBasisLattice.tateModuleAlmostOrthonormalBasis_holds BoundedCocycles.cc_main BoundedCocycles.cc_lam (JetCocycleTriviality.cocycleTrivialModPow_holds_atEveryPrime p) (Free.fr_main_atEveryPrime p)
+
+theorem gramInverseNormBound_holds_atEveryPrime : GramInverseNormBoundAtEveryPrime p := BoundedBasis.boundedBasis_of_orthogonality_atEveryPrime p Orth.or_main (AlmostInvariantSmall₂.almostInvariantSmall_holds_atEveryPrime p)
+
+theorem lineBounds_holds_atEveryPrime : Line_Cut_atEveryPrime p := Line.lineBounds_of_almostOrthonormalBasis_atEveryPrime p GaussPointExistence₂.gaussPoint_exists AlmostOrthonormalBasisLattice.tateModuleAlmostOrthonormalBasis_holds
+
+theorem constantClassBaseProperties_holds_atEveryPrime : ConstantClassBasePropertiesAtEveryPrime p := Bp.baseProperties_of_tateBound_atEveryPrime p AxLemma₂.ax_lemma_isometry_group (Tf.tateBound_holds_atEveryPrime p)
+
+theorem w73_Build_atEveryPrime (H : HypAtEveryPrime p) : Build_Cut_atEveryPrime p :=
+  Top.build_of_atEveryPrime H (BaseExistence₃.baseExistence_holds_atEveryPrime p) (constantClassBaseProperties_holds_atEveryPrime p) (Onp.op_main_atEveryPrime p) Ona.characterDiscRestriction_holds_atEveryPrime
+    (Grp.gr_of_atEveryPrime p (Tf.tateBound_holds_atEveryPrime p) (constantClassBaseProperties_holds_atEveryPrime p) (Onp.op_main_atEveryPrime p) Ona.characterDiscRestriction_holds_atEveryPrime) (DifferentialCommutation.action_commutes_deriv_atEveryPrime p) (DifferentialCommutation.actionCommutesWithDifferential_holds_atEveryPrime p)
+    (Norm.planeSpectralNorm_holds_atEveryPrime p) (Lg.planeSplittingProjectorBound_holds₂_atEveryPrime p) (Jets.jetsAtOrigin_holds_atEveryPrime p) (Dual.planeDuality_holds_atEveryPrime p) (Lft.lt_main_atEveryPrime p)
+
+theorem constantClassDimensionBoundOfHypotheses_holds_atEveryPrime : ConstantClassDimensionBoundOfHypothesesAtEveryPrime p := fun H =>
+  Top.constantClassDimensionBound_of_parts_atEveryPrime H.2.2.2.2.2.1 H.2.2.2.2.2.2.2.2.2.1 H.2.2.2.2.2.2.2.2.1 (w73_Build_atEveryPrime p H) (w73_Inv_atEveryPrime p) (gramInverseNormBound_holds_atEveryPrime p)
+    (lineBounds_holds_atEveryPrime p)
+
+theorem multiplicityDropsOfStep_holds_atEveryPrime : MultiplicityDropsOfStepAtEveryPrime p := fun H hS =>
+  Top.multiplicityDrops_of_dimensionBound_atEveryPrime H.2.2.2.2.2.1 H.2.2.2.2.2.2.2.2.2.1 hS (constantClassDimensionBoundOfHypotheses_holds_atEveryPrime p H)
+
+theorem noConstantClassOfStep_holds_atEveryPrime : NoConstantClassOfStepAtEveryPrime p := fun H hS => Top.familyContainsLevel_of_multiplicityDrops_atEveryPrime H.2.2.2.2.2.2.2.2.2.1 (multiplicityDropsOfStep_holds_atEveryPrime p H hS)
+
+end AbsoluteGrothendieck.ConstantClassPlane

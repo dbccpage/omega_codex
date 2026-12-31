@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.Descent
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.SpanBasis
+
+noncomputable section
+namespace ProPGrothendieck.SenTheoryCharts
+open NormedSpace IntermediateField Polynomial AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal Filter
+open scoped Pointwise Topology
+theorem un_of_ex_dc_ev_tb : PadicExponential → Decompletion₂ → PlaceValuesAndConjugacy → TateBound₃ → SenOperatorUnique := un_of_ld_ex_dc_ev_tb ld_holds₂
+end ProPGrothendieck.SenTheoryCharts

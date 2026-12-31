@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.UnramifiedComputations.InertUnfolding
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.SymmetricSpace.NormalisedMeasure
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.InertUnfoldingInvariantMeasure.nMuEx_holds : ArtinGalois.AutomorphicHeckeAnalysis.InertUnfoldingInvariantMeasure.NormalizedInvariantMeasureExists := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.InertUnfoldingInvariantMeasure.NormalizedInvariantMeasureExists
+  intro k _ _ G Q m
+  exact ArtinGaloisProofs.NormalisedInvariantMeasureExistence.exists_mu Q

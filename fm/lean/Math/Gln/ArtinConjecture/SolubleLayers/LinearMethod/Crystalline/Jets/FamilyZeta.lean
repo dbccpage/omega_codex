@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.MultivectorDefs
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.GaloisRepresentations.Assembly.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.FixedPrimes.BoundaryFunctionProperties
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 200000
+noncomputable section
+namespace ArtinSoluble.L.Crys.CrystallineJets
+end ArtinSoluble.L.Crys.CrystallineJets

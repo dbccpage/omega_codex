@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.NonsplitExtension
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.CrossedProducts.LocalTheorem.NonsplitExtension
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂
+variable {p : ℕ} [Fact p.Prime] (h : InAtEveryPrime p)
+include h
+
+theorem localTheoremNonsplitExtension_holds_atEveryPrime : LocalTheoremForExtensionAtEveryPrime p := X.localTheoremForExtension_holds_atEveryPrime (completeCurveLocalTheorem₂_Inp_atEveryPrime h)
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂

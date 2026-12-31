@@ -16,6 +16,7 @@ import zlib
 
 from ..models import DagFileRow, EditionBuildSummary, RelocationVerificationReport
 from ..rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from .dag_v2_reader import ATLAS_HOME
 
 FILE_INDEX_FIELDS = (
     "path",
@@ -148,8 +149,8 @@ def extract_added_spine_claims(
     added = current.keys() - old.keys()
     if not added:
         return Ok({})
-    ledger = read_bytes("atlas/atlas_claim_ledger.md").decode("utf-8").splitlines()
-    atlas = read_bytes("atlas/atlas.md").decode("utf-8").splitlines()
+    ledger = read_bytes(f"{ATLAS_HOME}/atlas_claim_ledger.md").decode("utf-8").splitlines()
+    atlas = read_bytes(f"{ATLAS_HOME}/atlas.md").decode("utf-8").splitlines()
     claims: dict[str, Any] = {}
     rungs = {r["key"] for r in spine["rungs"]}
     for key in sorted(added):
@@ -270,9 +271,9 @@ def build_snapshot_crosswalk_data(
     files = (
         "dag/derivation_dag.json",
         "dag/codex_spine.json",
-        "atlas/atlas_claim_map.yaml",
-        "atlas/atlas.md",
-        "atlas/atlas_claim_ledger.md",
+        f"{ATLAS_HOME}/atlas_claim_map.yaml",
+        f"{ATLAS_HOME}/atlas.md",
+        f"{ATLAS_HOME}/atlas_claim_ledger.md",
     )
     digest = {name: hashlib.sha256(data).hexdigest() for name, data in contents.items()}
     dag = json.loads(contents[files[0]])

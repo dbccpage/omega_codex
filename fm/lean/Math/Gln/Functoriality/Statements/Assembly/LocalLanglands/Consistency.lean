@@ -1,0 +1,11 @@
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.LocalGlobal.WeilDeligneTwists
+import Gln.Functoriality.Statements.LocalFields.Transport.Completions
+import Gln.Functoriality.Statements.PadicGroups.LocalLanglands.InvariantMeasure
+import Gln.Functoriality.Statements.PadicGroups.LocalLanglands.IntegralConvergence
+import Gln.Functoriality.Statements.PadicGroups.LocalLanglands.GelfandKazhdanDual
+import Gln.Functoriality.Statements.PadicGroups.LocalLanglands.HenniartConverse
+namespace LocalCorrespondence
+theorem checks : Checks := ⟨fields Fin0.all model_aux_statement_holds, invariant invariantMeasureStatement_holds,
+  converge generic_induced_data_holds jacquet_piatetskiShapiro_first_statement fun x m μ h => invariantRadonMeasure_unique_up_to_scalar x m _ μ (isInvariantRadonMeasure_map_iwasawa x m) h, dualOf generic_induced_data_holds,
+  converse generic_induced_data_holds Fin0.modelNonempty_holds Fin1.aux_term_four Fin1.jacquet_piatetski_shapiro_shalika_second_property Fin1.functional_equation_property⟩
+end LocalCorrespondence

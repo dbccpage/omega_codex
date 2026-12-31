@@ -89,8 +89,8 @@ theorem DPath.unsnoc {X : Type u} {G : WeightedDigraph X} :
       have hpos' : 0 < (DPath.cons h' q').length := by simp [DPath.length]
       obtain ⟨u, c, q₁, hut, hlen, hcost⟩ := DPath.unsnoc (.cons h' q') hpos'
       refine ⟨u, c, .cons hxy q₁, hut, ?_, ?_⟩
-      · simp only [DPath.length]; omega
-      · simp only [DPath.cost]; omega
+      · simp only [DPath.length] at hlen ⊢; omega
+      · simp only [DPath.cost] at hcost ⊢; omega
 
 /-- The `k`-th vertex along a directed path `p` (for `k ≤ p.length`). -/
 def DPath.vertexAt {X : Type u} {G : WeightedDigraph X} :
@@ -123,8 +123,9 @@ theorem DPath.take_length {X : Type u} {G : WeightedDigraph X} :
       subst this; rfl
   | _, _, .cons _ _, 0, _ => rfl
   | _, _, .cons _ p, k + 1, hk => by
-      simp only [DPath.take, DPath.length, DPath.take_length p k _]
-      omega
+      have ih := DPath.take_length p k (by simp [DPath.length] at hk; omega)
+      simp only [DPath.take, DPath.length]
+      exact (congrArg (1 + ·) ih).trans (Nat.add_comm 1 k)
 
 theorem DPath.drop_length {X : Type u} {G : WeightedDigraph X} :
     ∀ {s t : X} (p : DPath G s t) (k : ℕ) (hk : k ≤ p.length),
@@ -134,8 +135,9 @@ theorem DPath.drop_length {X : Type u} {G : WeightedDigraph X} :
       subst this; rfl
   | _, _, .cons _ _, 0, _ => rfl
   | _, _, .cons _ p, k + 1, hk => by
-      simp only [DPath.drop, DPath.length, DPath.drop_length p k _]
-      omega
+      have ih := DPath.drop_length p k (by simp [DPath.length] at hk; omega)
+      simp only [DPath.drop, DPath.length]
+      exact ih.trans (by omega)
 
 theorem DPath.take_cost_add_drop_cost {X : Type u} {G : WeightedDigraph X} :
     ∀ {s t : X} (p : DPath G s t) (k : ℕ) (hk : k ≤ p.length),
@@ -143,9 +145,9 @@ theorem DPath.take_cost_add_drop_cost {X : Type u} {G : WeightedDigraph X} :
   | _, _, .nil _, _, _ => rfl
   | _, _, .cons _ _, 0, _ => by simp [DPath.take, DPath.drop, DPath.cost]
   | _, _, .cons (c := c) _ p, k + 1, hk => by
-      simp only [DPath.take, DPath.drop, DPath.cost]
       have ih := DPath.take_cost_add_drop_cost p k (by simp [DPath.length] at hk; omega)
-      omega
+      simp only [DPath.take, DPath.drop, DPath.cost]
+      exact (Nat.add_assoc _ _ _).trans (congrArg (c + ·) ih)
 
 theorem DPath.take_cost_mono {X : Type u} {G : WeightedDigraph X} :
     ∀ {s t : X} (p : DPath G s t) {i j : ℕ} (hi : i ≤ p.length) (hj : j ≤ p.length),
@@ -154,10 +156,10 @@ theorem DPath.take_cost_mono {X : Type u} {G : WeightedDigraph X} :
   | _, _, .cons _ _, 0, _, _, _, _ => Nat.zero_le _
   | _, _, .cons _ _, _ + 1, 0, _, _, hij => False.elim (by omega)
   | _, _, .cons (c := c) _ p, i + 1, j + 1, hi, hj, hij => by
-      simp only [DPath.take, DPath.cost]
-      have ih := DPath.take_cost_mono p
+      have ih := DPath.take_cost_mono p (i := i) (j := j)
         (by simp [DPath.length] at hi; omega) (by simp [DPath.length] at hj; omega) (by omega)
-      omega
+      simp only [DPath.take, DPath.cost]
+      exact Nat.add_le_add_left ih c
 
 private theorem cast_path_cost {X : Type u} {G : WeightedDigraph X} {x y z : X}
     (h : x = y) (p : DPath G x z) : (h ▸ p).cost = p.cost := by
@@ -227,10 +229,10 @@ private theorem finset_inf_le_coe_iff {α : Type u} [DecidableEq α] (s : Finset
   induction s using Finset.induction_on with
   | empty =>
     rw [Finset.inf_empty, top_le_iff]
-    exact ⟨fun h => False.elim (WithTop.coe_ne_top h.symm),
+    exact ⟨fun h => False.elim (WithTop.coe_ne_top h),
            fun ⟨_, ha, _⟩ => by simp at ha⟩
   | insert x t _ ih =>
-    rw [Finset.inf_insert, inf_eq_min, min_le_iff, ih]
+    rw [Finset.inf_insert, inf_le_iff, ih]
     constructor
     · rintro (hx | ⟨a, ha, hfa⟩)
       · exact ⟨x, Finset.mem_insert_self x t, hx⟩
@@ -250,13 +252,13 @@ theorem distAtMost_le_coe_iff {X : Type u} [Fintype X] [DecidableEq X]
       dsimp only [distAtMost]
       by_cases hys : y = s
       · subst hys
-        simp only [↓reduceIte, WithTop.coe_le_coe, Nat.zero_le, true_iff]
-        exact ⟨.nil y, le_rfl, Nat.zero_le d⟩
+        rw [if_pos rfl]
+        exact ⟨fun _ => ⟨DPath.nil y, le_rfl, Nat.zero_le d⟩, fun _ => Nat.cast_le.mpr (Nat.zero_le d)⟩
       · simp only [hys, ↓reduceIte, top_le_iff]
-        refine ⟨fun h => False.elim (WithTop.coe_ne_top h.symm), ?_⟩
+        refine ⟨fun h => False.elim (WithTop.coe_ne_top h), ?_⟩
         rintro ⟨p, hlen, _⟩
         cases p with
-        | nil _ => exact hys rfl
+        | nil _ => exact absurd rfl hys
         | cons _ _ => simp [DPath.length] at hlen
   | k + 1, y, d => by
       dsimp only [distAtMost]
@@ -267,22 +269,22 @@ theorem distAtMost_le_coe_iff {X : Type u} [Fintype X] [DecidableEq X]
         · cases hedge : G.edge x y with
           | none =>
             rw [hedge] at hx
-            exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hx).symm)
+            exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hx))
           | some c =>
             rw [hedge] at hx
+            dsimp only at hx
             cases hdx : distAtMost G s k x with
-            | none =>
-              change (⊤ : WithTop ℕ) + (c : WithTop ℕ) ≤ (d : WithTop ℕ) at hx
-              rw [top_add, top_le_iff] at hx
-              exact False.elim (WithTop.coe_ne_top hx.symm)
-            | some dx =>
+            | top =>
+              rw [hdx, top_add, top_le_iff] at hx
+              exact False.elim (WithTop.coe_ne_top hx)
+            | coe dx =>
               rw [hdx] at hx
               have hle_nat : dx + c ≤ d := by
                 have hx' : ((dx + c : ℕ) : WithTop ℕ) ≤ (d : WithTop ℕ) := by
-                  rw [WithTop.coe_add]
+                  rw [Nat.cast_add]
                   exact hx
                 exact WithTop.coe_le_coe.mp hx'
-              have hdx_le : distAtMost G s k x ≤ (dx : WithTop ℕ) := by rw [hdx]
+              have hdx_le : distAtMost G s k x ≤ (dx : WithTop ℕ) := le_of_eq hdx
               obtain ⟨p₁, hp1_len, hp1_cost⟩ := (distAtMost_le_coe_iff G s k x dx).mp hdx_le
               refine ⟨p₁.append (DPath.single hedge), ?_, ?_⟩
               · rw [DPath.length_append]; simp [DPath.single, DPath.length]; omega
@@ -298,9 +300,9 @@ theorem distAtMost_le_coe_iff {X : Type u} [Fintype X] [DecidableEq X]
           have hu : distAtMost G s k u ≤ (p₁.cost : WithTop ℕ) :=
             (distAtMost_le_coe_iff G s k u p₁.cost).mpr ⟨p₁, by omega, le_rfl⟩
           calc distAtMost G s k u + (c : WithTop ℕ)
-              ≤ (p₁.cost : WithTop ℕ) + (c : WithTop ℕ) := add_le_add_right hu _
+              ≤ (p₁.cost : WithTop ℕ) + (c : WithTop ℕ) := add_le_add_left hu _
             _ = ((p₁.cost + c : ℕ) : WithTop ℕ) := (WithTop.coe_add p₁.cost c).symm
-            _ ≤ (d : WithTop ℕ) := WithTop.coe_le_coe.mpr (by omega)
+            _ ≤ (d : WithTop ℕ) := Nat.cast_le.mpr (by omega)
 
 /-- Exact characterization of `minDist G s t ≤ d` over all paths of arbitrary length (constructive). -/
 theorem minDist_le_coe_iff {X : Type u} [Fintype X] [DecidableEq X]
@@ -326,10 +328,10 @@ theorem minDist_self {X : Type u} [Fintype X] [DecidableEq X]
     minDist G s s = (0 : ℕ) := by
   have hle : minDist G s s ≤ ((0 : ℕ) : WithTop ℕ) := minDist_le_path_cost G (.nil s)
   cases h : minDist G s s with
-  | none =>
+  | top =>
     rw [h] at hle
-    exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hle).symm)
-  | some d =>
+    exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hle))
+  | coe d =>
     rw [h] at hle
     have hd0 : d = 0 := Nat.le_zero.mp (WithTop.coe_le_coe.mp hle)
     subst hd0
@@ -340,12 +342,12 @@ theorem minDist_triangle_edge {X : Type u} [Fintype X] [DecidableEq X]
     (G : WeightedDigraph X) (s : X) {x y : X} {c : ℕ} (h : G.edge x y = some c) :
     minDist G s y ≤ minDist G s x + (c : WithTop ℕ) := by
   cases hx : minDist G s x with
-  | none =>
+  | top =>
     change minDist G s y ≤ ⊤ + (c : WithTop ℕ)
     rw [top_add]
     exact le_top
-  | some dx =>
-    obtain ⟨p, hp⟩ := (minDist_le_coe_iff G s x dx).mp (by rw [hx])
+  | coe dx =>
+    obtain ⟨p, hp⟩ := (minDist_le_coe_iff G s x dx).mp (le_of_eq hx)
     have hle := minDist_le_path_cost G (p.append (DPath.single h))
     rw [DPath.cost_append] at hle
     have hsingle : (DPath.single h).cost = c := by simp [DPath.single, DPath.cost]
@@ -371,14 +373,14 @@ theorem minDist_ne_top_iff_reachable {X : Type u} [Fintype X] [DecidableEq X]
   constructor
   · intro hne
     cases h : minDist G s t with
-    | none => exact False.elim (hne h)
-    | some d =>
+    | top => exact False.elim (hne h)
+    | coe d =>
       obtain ⟨p, _⟩ := exists_path_of_minDist_eq_coe G h
       exact ⟨p⟩
   · rintro ⟨p⟩ htop
     have hle := minDist_le_path_cost G p
     rw [htop, top_le_iff] at hle
-    exact WithTop.coe_ne_top hle.symm
+    exact WithTop.coe_ne_top hle
 
 theorem minDist_eq_top_iff_not_reachable {X : Type u} [Fintype X] [DecidableEq X]
     (G : WeightedDigraph X) (s t : X) :
@@ -388,8 +390,8 @@ theorem minDist_eq_top_iff_not_reachable {X : Type u} [Fintype X] [DecidableEq X
     exact (minDist_ne_top_iff_reachable G s t).mpr hreach htop
   · intro hnot
     cases h : minDist G s t with
-    | none => rfl
-    | some d =>
+    | top => rfl
+    | coe d =>
       obtain ⟨p, _⟩ := exists_path_of_minDist_eq_coe G h
       exact False.elim (hnot ⟨p⟩)
 
@@ -427,31 +429,27 @@ theorem cappedPotential_admissible {X : Type u} [Fintype X] [DecidableEq X]
   have htri := minDist_triangle_edge G s hxy
   unfold cappedPotential
   cases hx : minDist G s x with
-  | none =>
+  | top =>
     cases hy : minDist G s y with
-    | none => simp
-    | some dy =>
-      have hle : min dy M ≤ M := Nat.min_le_right dy M
+    | top => simp
+    | coe dy =>
+      change min (dy : ℤ) (M : ℤ) - (M : ℤ) ≤ (c : ℤ)
       omega
-  | some dx =>
+  | coe dx =>
     cases hy : minDist G s y with
-    | none =>
+    | top =>
       rw [hx, hy] at htri
       change (⊤ : WithTop ℕ) ≤ (dx : WithTop ℕ) + (c : WithTop ℕ) at htri
-      rw [← WithTop.coe_add, top_le_iff] at htri
-      exact False.elim (WithTop.coe_ne_top htri.symm)
-    | some dy =>
+      rw [← Nat.cast_add, top_le_iff] at htri
+      exact False.elim (WithTop.coe_ne_top htri)
+    | coe dy =>
       rw [hx, hy] at htri
       have hnat : dy ≤ dx + c := by
-        rw [← WithTop.coe_add] at htri
-        exact WithTop.coe_le_coe.mp htri
-      have h1 : min dy M ≤ dy := Nat.min_le_left dy M
-      have h2 : min dy M ≤ M := Nat.min_le_right dy M
-      by_cases hdx : dx ≤ M
-      · have hm : min dx M = dx := Nat.min_eq_left hdx
-        rw [hm]; omega
-      · have hm : min dx M = M := Nat.min_eq_right (by omega)
-        rw [hm]; omega
+        have htri' : ((dy : ℕ) : WithTop ℕ) ≤ ((dx + c : ℕ) : WithTop ℕ) := by
+          rw [Nat.cast_add]; exact htri
+        exact Nat.cast_le.mp htri'
+      change min (dy : ℤ) (M : ℤ) - min (dx : ℤ) (M : ℤ) ≤ (c : ℤ)
+      omega
 
 theorem cappedPotential_source {X : Type u} [Fintype X] [DecidableEq X]
     (G : WeightedDigraph X) (s : X) (M : ℕ) :
@@ -512,15 +510,13 @@ theorem budget_obstruction_iff_potential {X : Type u} [Fintype X] [DecidableEq X
     rw [cappedPotential_source]
     unfold cappedPotential
     cases h : minDist G s t with
-    | none =>
+    | top =>
       change (B : ℤ) < ((B + 1 : ℕ) : ℤ) - 0
       omega
-    | some d =>
+    | coe d =>
       obtain ⟨p, hp⟩ := exists_path_of_minDist_eq_coe G h
       have hBd : B < d := hp ▸ hobstr p
-      have hmin : min d (B + 1) = B + 1 := Nat.min_eq_right (by omega)
-      change (B : ℤ) < (min d (B + 1) : ℤ) - 0
-      rw [hmin]
+      change (B : ℤ) < min (d : ℤ) ((B + 1 : ℕ) : ℤ) - 0
       omega
   · rintro ⟨φ, hφ, hgt⟩ p
     have hle := potential_le_path_cost hφ p
@@ -551,8 +547,8 @@ theorem matching_receipts_certify_optimal {X : Type u} [Fintype X] [DecidableEq 
   have hdist : minDist G s t = (p.cost : WithTop ℕ) := by
     apply le_antisymm (minDist_le_path_cost G p)
     cases h : minDist G s t with
-    | none => exact le_top
-    | some d =>
+    | top => exact le_top
+    | coe d =>
       obtain ⟨q, hq⟩ := exists_path_of_minDist_eq_coe G h
       exact WithTop.coe_le_coe.mpr (hq ▸ hopt_p q)
   exact ⟨hopt_p, hopt_φ, hdist⟩
@@ -583,8 +579,8 @@ theorem minDist_le_protected_minDist {X : Type u} [Fintype X] [DecidableEq X]
     (s t : {x : X // Prot x}) :
     minDist G s.val t.val ≤ minDist (protectedSubgraph G Prot) s t := by
   cases h : minDist (protectedSubgraph G Prot) s t with
-  | none => exact le_top
-  | some d =>
+  | top => exact le_top
+  | coe d =>
     obtain ⟨p, hp⟩ := exists_path_of_minDist_eq_coe (protectedSubgraph G Prot) h
     have hle := minDist_le_path_cost G (liftProtectedPath p)
     rwa [liftProtectedPath_cost, hp] at hle
@@ -616,7 +612,10 @@ theorem costNonincreasing_of_edgeCostNonincreasing {X : Type u} {Y : Type v}
     CostNonincreasing G H f := by
   intro x y c hxy
   rcases hf x y c hxy with heq | ⟨c', h', hc'⟩
-  · exact ⟨heq ▸ .nil (f x), by rw [cast_path_cost]; exact Nat.zero_le c⟩
+  · have hnil : ∀ {a b : Y}, a = b → ∃ p : DPath H a b, p.cost ≤ c := by
+      rintro a _ rfl
+      exact ⟨DPath.nil a, Nat.zero_le c⟩
+    exact hnil heq
   · exact ⟨DPath.single h', by simp [DPath.single, DPath.cost, hc']⟩
 
 /-- Forward path transport: every path in `G` maps to a path in `H` of cost `≤ p.cost`. -/
@@ -640,8 +639,8 @@ theorem minDist_map_le {X : Type u} {Y : Type v}
     (hf : CostNonincreasing G H f) (s t : X) :
     minDist H (f s) (f t) ≤ minDist G s t := by
   cases h : minDist G s t with
-  | none => exact le_top
-  | some d =>
+  | top => exact le_top
+  | coe d =>
     obtain ⟨p, hp⟩ := exists_path_of_minDist_eq_coe G h
     obtain ⟨q, hq⟩ := path_transport_cost_le hf p
     calc minDist H (f s) (f t) ≤ (q.cost : WithTop ℕ) := minDist_le_path_cost H q
@@ -687,33 +686,33 @@ theorem minDist_exact_of_retraction {X : Type u} {Y : Type v}
 def quotientGraph {X : Type u} {Y : Type v} [Fintype X] [DecidableEq Y]
     (G : WeightedDigraph X) (q : X → Y) : WeightedDigraph Y where
   edge y₁ y₂ :=
-    Finset.univ.inf fun p : X × X =>
-      if q p.1 = y₁ ∧ q p.2 = y₂ then (G.edge p.1 p.2 : WithTop ℕ) else ⊤
+    show WithTop ℕ from Finset.univ.inf fun p : X × X =>
+      if q p.1 = y₁ ∧ q p.2 = y₂ then (show WithTop ℕ from G.edge p.1 p.2) else ⊤
 
 theorem quotientGraph_edgeCostNonincreasing {X : Type u} {Y : Type v}
     [Fintype X] [DecidableEq Y] (G : WeightedDigraph X) (q : X → Y) :
     EdgeCostNonincreasing G (quotientGraph G q) q := by
   intro x y c hxy
   right
-  have hle : (quotientGraph G q).edge (q x) (q y) ≤ (c : WithTop ℕ) := by
+  have hle : (show WithTop ℕ from (quotientGraph G q).edge (q x) (q y)) ≤ (c : WithTop ℕ) := by
     have hinf := Finset.inf_le (f := fun p : X × X =>
-      if q p.1 = q x ∧ q p.2 = q y then (G.edge p.1 p.2 : WithTop ℕ) else ⊤)
+      if q p.1 = q x ∧ q p.2 = q y then (show WithTop ℕ from G.edge p.1 p.2) else ⊤)
       (Finset.mem_univ (x, y))
-    change (quotientGraph G q).edge (q x) (q y) ≤
-      (if q x = q x ∧ q y = q y then (G.edge x y : WithTop ℕ) else ⊤) at hinf
+    change (show WithTop ℕ from (quotientGraph G q).edge (q x) (q y)) ≤
+      (if q x = q x ∧ q y = q y then (show WithTop ℕ from G.edge x y) else ⊤) at hinf
     rw [if_pos ⟨rfl, rfl⟩, hxy] at hinf
     exact hinf
   cases hq : (quotientGraph G q).edge (q x) (q y) with
   | none =>
     rw [hq] at hle
-    exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hle).symm)
+    exact False.elim (WithTop.coe_ne_top (top_le_iff.mp (show (⊤ : WithTop ℕ) ≤ (c : WithTop ℕ) from hle)))
   | some c' =>
     rw [hq] at hle
-    exact ⟨c', rfl, WithTop.coe_le_coe.mp hle⟩
+    exact ⟨c', rfl, WithTop.coe_le_coe.mp (show WithTop.some c' ≤ WithTop.some c from hle)⟩
 
 /-! ## Section 6: Countermodels (Requirements 8, 9, 10 and protected subgraph separation) -/
 
-/-- Requirement 8 countermodels: directed distance is asymmetric (both finite-vs-infinite
+/- Requirement 8 countermodels: directed distance is asymmetric (both finite-vs-infinite
     and finite-vs-finite `1 ≠ 3`). -/
 namespace CountermodelAsymmetry
 
@@ -721,7 +720,7 @@ def G_oneWay : WeightedDigraph Bool where
   edge a b := if a = false ∧ b = true then some 1 else none
 
 theorem oneWay_forward : minDist G_oneWay false true = (1 : ℕ) := by
-  have hp : DPath G_oneWay false true := DPath.single (show G_oneWay.edge false true = some 1 from rfl)
+  let hp : DPath G_oneWay false true := DPath.single (show G_oneWay.edge false true = some 1 from rfl)
   have hφ : AdmissiblePotential G_oneWay (fun b => if b then 1 else 0) := by
     intro x y c h
     cases x <;> cases y <;> simp [G_oneWay] at h
@@ -752,12 +751,12 @@ theorem finiteAsym_dists :
     minDist G_finiteAsym true false = (3 : ℕ) ∧
     minDist G_finiteAsym false true ≠ minDist G_finiteAsym true false := by
   have h1 : minDist G_finiteAsym false true = (1 : ℕ) := by
-    have hp : DPath G_finiteAsym false true := DPath.single (show G_finiteAsym.edge false true = some 1 from rfl)
+    let hp : DPath G_finiteAsym false true := DPath.single (show G_finiteAsym.edge false true = some 1 from rfl)
     have hφ : AdmissiblePotential G_finiteAsym (fun b => if b then 1 else 0) := by
       intro x y c h; cases x <;> cases y <;> simp [G_finiteAsym] at h <;> subst h <;> decide
     exact (matching_receipts_certify_optimal G_finiteAsym hp _ hφ rfl).2.2
   have h2 : minDist G_finiteAsym true false = (3 : ℕ) := by
-    have hp : DPath G_finiteAsym true false := DPath.single (show G_finiteAsym.edge true false = some 3 from rfl)
+    let hp : DPath G_finiteAsym true false := DPath.single (show G_finiteAsym.edge true false = some 3 from rfl)
     have hφ : AdmissiblePotential G_finiteAsym (fun b => if b then 0 else 3) := by
       intro x y c h; cases x <;> cases y <;> simp [G_finiteAsym] at h <;> subst h <;> decide
     exact (matching_receipts_certify_optimal G_finiteAsym hp _ hφ rfl).2.2
@@ -768,7 +767,7 @@ theorem finiteAsym_dists :
 
 end CountermodelAsymmetry
 
-/-- Requirement 9 countermodel: zero directed distance (even mutually zero!) does not
+/- Requirement 9 countermodel: zero directed distance (even mutually zero!) does not
     imply equality of vertices. -/
 namespace CountermodelZeroDistanceDistinct
 
@@ -779,7 +778,7 @@ theorem zero_dist_both_ways :
     (false : Bool) ≠ true ∧
     minDist G_zero false true = (0 : ℕ) ∧
     minDist G_zero true false = (0 : ℕ) := by
-  have h0 : AdmissiblePotential G_zero (fun _ => 0) := fun _ _ _ _ => by omega
+  have h0 : AdmissiblePotential G_zero (fun _ => 0) := fun _ _ _ _ => by simp
   have hft : minDist G_zero false true = (0 : ℕ) :=
     (matching_receipts_certify_optimal G_zero
       (DPath.single (show G_zero.edge false true = some 0 from rfl)) _ h0 rfl).2.2
@@ -790,7 +789,7 @@ theorem zero_dist_both_ways :
 
 end CountermodelZeroDistanceDistinct
 
-/-- Requirement 10 countermodel: an equality-invariant quotient map `q : Fin 3 → Bool`
+/- Requirement 10 countermodel: an equality-invariant quotient map `q : Fin 3 → Bool`
     (merging `1` and `2` while keeping `0` separate) destroys BOTH a quantitative
     obstruction (`minDist 0 2 = 11 > 10` collapses to `1 ≤ 10`) AND a directional
     irreversibility (`minDist 2 1 = ⊤` collapses to `0`). -/
@@ -823,7 +822,7 @@ def q (x : Fin 3) : Bool :=
 def Gq : WeightedDigraph Bool := quotientGraph G q
 
 theorem G_dist_0_2 : minDist G v0 v2 = (11 : ℕ) := by
-  have hp : DPath G v0 v2 :=
+  let hp : DPath G v0 v2 :=
     .cons (show G.edge v0 v1 = some 1 from rfl)
       (DPath.single (show G.edge v1 v2 = some 10 from rfl))
   let φ : Fin 3 → ℤ := fun x => match x.val with | 0 => 0 | 1 => 1 | _ => 11
@@ -831,7 +830,7 @@ theorem G_dist_0_2 : minDist G v0 v2 = (11 : ℕ) := by
     intro x y c h
     rcases fin3_cases x with rfl | rfl | rfl <;>
       rcases fin3_cases y with rfl | rfl | rfl <;>
-      simp [G] at h
+      simp [G, v0, v1, v2] at h
     · subst h; decide
     · subst h; decide
   exact (matching_receipts_certify_optimal G hp φ hφ rfl).2.2
@@ -841,15 +840,15 @@ theorem G_reverse_2_1_unreachable : minDist G v2 v1 = ⊤ := by
   rintro ⟨p⟩
   cases p with
   | cons h _ =>
-    rename_i y _
-    rcases fin3_cases y with rfl | rfl | rfl <;> simp [G] at h
+    rename_i y _ _
+    rcases fin3_cases y with rfl | rfl | rfl <;> simp [G, v0, v1, v2] at h
 
 theorem quotient_destroys_quantitative_and_directional :
     minDist Gq (q v0) (q v2) ≤ (1 : ℕ) ∧ minDist Gq (q v2) (q v1) = (0 : ℕ) := by
   refine ⟨?_, ?_⟩
   · have hstep := quotientGraph_edgeCostNonincreasing G q v0 v1 1 rfl
     rcases hstep with heq | ⟨c', hc', hle⟩
-    · exact Bool.noConfusion heq
+    · exact (by first | cases heq | exact absurd heq (by simp))
     · have hpath : minDist Gq false true ≤ (c' : WithTop ℕ) :=
         minDist_le_path_cost Gq (DPath.single hc')
       exact le_trans hpath (WithTop.coe_le_coe.mpr hle)
@@ -857,7 +856,7 @@ theorem quotient_destroys_quantitative_and_directional :
 
 end CountermodelQuotientDestroysObstruction
 
-/-- Protected subgraph separation countermodel:
+/- Protected subgraph separation countermodel:
     `0 → 1` (cost 1), `1 → 2` (cost 1), `0 → 2` (cost 10), with `1` unprotected (`¬ Prot 1`).
     Unprotected `minDist 0 2 = 2`, while protected `minDist 0 2 = 10` (strictly greater,
     certified by a protected potential that does not extend to an admissible potential on `G`). -/
@@ -891,7 +890,7 @@ def s0 : {x : Fin 3 // Prot x} := ⟨v0, by decide⟩
 def s2 : {x : Fin 3 // Prot x} := ⟨v2, by decide⟩
 
 theorem unprotected_dist : minDist G v0 v2 = (2 : ℕ) := by
-  have hp : DPath G v0 v2 :=
+  let hp : DPath G v0 v2 :=
     .cons (show G.edge v0 v1 = some 1 from rfl)
       (DPath.single (show G.edge v1 v2 = some 1 from rfl))
   let φ : Fin 3 → ℤ := fun x => match x.val with | 0 => 0 | 1 => 1 | _ => 2
@@ -899,22 +898,22 @@ theorem unprotected_dist : minDist G v0 v2 = (2 : ℕ) := by
     intro x y c h
     rcases fin3_cases x with rfl | rfl | rfl <;>
       rcases fin3_cases y with rfl | rfl | rfl <;>
-      simp [G] at h <;> subst h <;> decide
+      simp [G, v0, v1, v2] at h <;> subst h <;> decide
   exact (matching_receipts_certify_optimal G hp φ hφ rfl).2.2
 
 theorem protected_dist : minDist (protectedSubgraph G Prot) s0 s2 = (10 : ℕ) := by
-  have hp : DPath (protectedSubgraph G Prot) s0 s2 :=
+  let hp : DPath (protectedSubgraph G Prot) s0 s2 :=
     DPath.single (show (protectedSubgraph G Prot).edge s0 s2 = some 10 from rfl)
   let φ : {x : Fin 3 // Prot x} → ℤ := fun x => if x.val = v0 then 0 else 10
   have hφ : AdmissiblePotential (protectedSubgraph G Prot) φ := by
     rintro ⟨x, hx⟩ ⟨y, hy⟩ c h
     rcases fin3_cases x with rfl | rfl | rfl
     · rcases fin3_cases y with rfl | rfl | rfl
-      · simp [protectedSubgraph, G] at h
+      · simp [protectedSubgraph, G, v0, v1, v2] at h
       · exact False.elim (hy rfl)
-      · simp [protectedSubgraph, G] at h; subst h; decide
+      · simp [protectedSubgraph, G, v0, v1, v2] at h; subst h; simp [φ, v0, v2]
     · exact False.elim (hx rfl)
-    · rcases fin3_cases y with rfl | rfl | rfl <;> simp [protectedSubgraph, G] at h
+    · rcases fin3_cases y with rfl | rfl | rfl <;> simp [protectedSubgraph, G, v0, v1, v2] at h
   exact (matching_receipts_certify_optimal (protectedSubgraph G Prot) hp φ hφ rfl).2.2
 
 theorem protected_dist_strictly_larger :

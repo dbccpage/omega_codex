@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.ValuationExtension
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.FrobeniusPlace
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.GaloisTransitive
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem kummerChebotarevInfinitePoints_of_mod (hM : KummerExtensionModel) : KummerChebotarevInfinitePoints :=
+  kummer_chebotarev_of_subfield valuation_ring_extends_algebraic (kummer_chebotarev_over_subfield_of_model hM galois_transitive_on_valuation_rings frobenius_place_kummer_residue)
+
+end G
+end PadicSections

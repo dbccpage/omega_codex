@@ -1,0 +1,4 @@
+import Gln.GaussianModel.Ramanujan.Averaging.DescentVariety.Cohomology
+import Gln.GaussianModel.Ramanujan.Averaging.DescentVariety.Jets
+import Gln.GaussianModel.Ramanujan.Averaging.DescentVariety.FiniteFlatCover
+import Gln.GaussianModel.Ramanujan.Averaging.DescentVariety.SpreadingOut

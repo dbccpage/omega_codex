@@ -50,7 +50,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -72,7 +72,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (2)**: `code/rust/tests/cw_paper000.rs`, `code/rust/checks/checks_g05/tests/test_grade_one_pairs.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/integration/grade_one_agent_1/paired/README.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/integration/grade_one_agent_1/paired/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -94,7 +94,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -116,7 +116,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -138,7 +138,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -160,7 +160,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -182,7 +182,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -204,7 +204,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -226,7 +226,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper000_relational_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper000.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -249,7 +249,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `see discharging node(s) `DER-16808``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16808`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/integration/grade_one_agent_1/README.md`, `dag/derivations/integration/grade_one_agent_1/paired/README.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/integration/grade_one_agent_1/README.md`, `dag/derivations/integration/grade_one_agent_1/paired/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16808`. Retrieve `DER-16808` for its exact statement, terms, and evidence.
 
@@ -271,7 +271,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -293,7 +293,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10500_paper000_relational.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -315,7 +315,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper001_contextual_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper001.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.0.0.Paper001Contextual.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -337,7 +337,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper001_contextual_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper001.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.0.0.Paper001Contextual.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -359,7 +359,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper001_contextual_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper001.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.0.0.Paper001Contextual.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -381,7 +381,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper001_contextual_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper001.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.0.0.Paper001Contextual.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -403,7 +403,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -425,7 +425,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -447,7 +447,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10509_paper001_contextual.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -469,7 +469,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper002_institutions_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper002.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.1.0.Paper002Institutions.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -491,7 +491,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper002_institutions_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper002.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.1.0.Paper002Institutions.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -513,7 +513,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper002_institutions_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper002.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.1.0.Paper002Institutions.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -535,7 +535,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper002_institutions_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper002.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.1.0.Paper002Institutions.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -557,7 +557,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -579,7 +579,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -601,7 +601,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10513_paper002_institutions.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -623,7 +623,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper003_bell_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper003.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/Paper003Bell.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -645,7 +645,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper003_bell_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper003.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/Paper003Bell.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -667,7 +667,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper003_bell_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper003.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/Paper003Bell.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -689,7 +689,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/paper003_bell_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_paper003.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/Paper003Bell.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -711,7 +711,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -733,7 +733,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -755,7 +755,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10517_paper003_bell.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -777,7 +777,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers004to008_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers004.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.2.0.Papers004to008.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -799,7 +799,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers004to008_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers004.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.2.0.Papers004to008.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -821,7 +821,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers004to008_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers004.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.2.0.Papers004to008.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -843,7 +843,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers004to008_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers004.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.2.0.Papers004to008.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -865,7 +865,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -887,7 +887,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -909,7 +909,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10521_papers004to008.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -931,7 +931,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers009to014_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers009.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -953,7 +953,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers009to014_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers009.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -975,7 +975,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers009to014_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers009.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -997,7 +997,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers009to014_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers009.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1019,7 +1019,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers009to014_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers009.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1041,7 +1041,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/papers009to014_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_papers009.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1063,7 +1063,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1085,7 +1085,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1107,7 +1107,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10525_papers009to014.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1129,7 +1129,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/research_dossiers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_research_dossiers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.10.0.ResearchDossiers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1151,7 +1151,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/research_dossiers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_research_dossiers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.10.0.ResearchDossiers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1173,7 +1173,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/research_dossiers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_research_dossiers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.10.0.ResearchDossiers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1195,7 +1195,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/research_dossiers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_research_dossiers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.10.0.ResearchDossiers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1217,7 +1217,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1239,7 +1239,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1261,7 +1261,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10531_research_dossiers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1283,7 +1283,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/atlas_spine_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_atlas_spine.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1305,7 +1305,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/atlas_spine_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_atlas_spine.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1327,7 +1327,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/atlas_spine_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_atlas_spine.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1349,7 +1349,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/atlas_spine_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_atlas_spine.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1371,7 +1371,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1393,7 +1393,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1415,7 +1415,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10535_atlas_spine.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1437,7 +1437,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/code_arena_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_code_arena.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.1.0.CodeArena.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1459,7 +1459,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/code_arena_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_code_arena.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.1.0.CodeArena.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1481,7 +1481,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/code_arena_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_code_arena.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.1.0.CodeArena.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1503,7 +1503,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10539_code_arena.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1525,7 +1525,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/perception_divergence_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_divergence.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.3.0.PerceptionDivergence.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1547,7 +1547,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/perception_divergence_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_divergence.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.3.0.PerceptionDivergence.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1569,7 +1569,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/perception_divergence_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_divergence.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.3.0.PerceptionDivergence.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1591,7 +1591,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10542_perception_divergence.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1613,7 +1613,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/deficiency_lp_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_deficiency_lp.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1635,7 +1635,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/deficiency_lp_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_deficiency_lp.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1657,7 +1657,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/deficiency_lp_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_deficiency_lp.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1679,7 +1679,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/deficiency_lp_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_deficiency_lp.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1701,7 +1701,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10545_deficiency_lp.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1723,7 +1723,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_probabilistic_gluing.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.4.0.0.ProbabilisticGluing.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1745,7 +1745,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_probabilistic_gluing.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.4.0.0.ProbabilisticGluing.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1767,7 +1767,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_probabilistic_gluing.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.4.0.0.ProbabilisticGluing.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1789,7 +1789,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_probabilistic_gluing.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.4.0.0.ProbabilisticGluing.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1811,7 +1811,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1833,7 +1833,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/cochain_boundary_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_cochain_boundary.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1855,7 +1855,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/cochain_boundary_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_cochain_boundary.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1877,7 +1877,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/cochain_boundary_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_cochain_boundary.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1899,7 +1899,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10553_cochain_boundary.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -1921,7 +1921,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/guarded_query_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_guarded_query.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.2.0.GuardedQuery.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1943,7 +1943,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/guarded_query_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_guarded_query.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.2.0.GuardedQuery.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1965,7 +1965,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/guarded_query_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_guarded_query.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.2.0.GuardedQuery.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -1987,7 +1987,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10556_guarded_query.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -2009,7 +2009,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/report_fibers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_report_fibers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.4.0.ReportFibers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2031,7 +2031,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/report_fibers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_report_fibers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.4.0.ReportFibers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2053,7 +2053,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/report_fibers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_report_fibers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.4.0.ReportFibers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2075,7 +2075,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/report_fibers_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_report_fibers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.4.0.ReportFibers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2097,7 +2097,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10559_report_fibers.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -2119,7 +2119,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/synthetic_trials_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_synthetic_trials.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/SyntheticTrials.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2141,7 +2141,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/synthetic_trials_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_synthetic_trials.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/SyntheticTrials.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2163,7 +2163,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/synthetic_trials_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_synthetic_trials.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/SyntheticTrials.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2185,7 +2185,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/synthetic_trials_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_synthetic_trials.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/SyntheticTrials.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2207,7 +2207,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/synthetic_trials_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_synthetic_trials.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/SyntheticTrials.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2229,7 +2229,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10563_synthetic_trials.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -2251,7 +2251,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/unit_catalogue_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/unit_catalogue.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/source/derivation_unit_catalogue.json`, `dag/derivations/cw_migration/der_10568_unit_catalogue.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/source/derivation_unit_catalogue.json`, `dag/derivations/cw_migration/der_10568_unit_catalogue.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/Source/UnitCatalogue.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2273,7 +2273,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/observer_edition_fixtures_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/observer_edition_fixtures.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md`, `dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json`, `dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json`, `dag/derivations/cw_migration/source/proof_knowledge_obligations/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md`, `dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json`, `dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json`, `dag/derivations/cw_migration/source/proof_knowledge_obligations/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.2.0.SourceObserverEditionFixtures.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2295,7 +2295,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/report_memory_horizon_notes_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m19_report_memory_notes.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md`, `dag/derivations/cw_migration/source/binary_comparison_parity/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md`, `dag/derivations/cw_migration/source/binary_comparison_parity/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.10.0.SourceReportMemoryHorizonNotes.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2317,7 +2317,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/query_intervention_notes_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m20_query_intervention_notes.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10571_query_intervention_notes.md`, `dag/derivations/cw_migration/source/action_dependent_query_planning/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10571_query_intervention_notes.md`, `dag/derivations/cw_migration/source/action_dependent_query_planning/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.4.0.SourceQueryInterventionNotes.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2339,7 +2339,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/deficiency_recovery_notes_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md`, `dag/derivations/cw_migration/source/balanced_erasure_recovery/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md`, `dag/derivations/cw_migration/source/balanced_erasure_recovery/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.0.0.SourceDeficiencyRecoveryNotes.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2361,7 +2361,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/gluing_cycle_repair_notes_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md`, `dag/derivations/cw_migration/source/archived_born_support/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md`, `dag/derivations/cw_migration/source/archived_born_support/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.1.0.SourceGluingCycleRepairNotes.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2383,7 +2383,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/programme_protocols_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m23_programme_protocols.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10574_programme_protocols.md`, `dag/derivations/cw_migration/source/documentation/programme/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10574_programme_protocols.md`, `dag/derivations/cw_migration/source/documentation/programme/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/Source/ProgrammeProtocols.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2405,7 +2405,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/adaptive_queries_verification.json`
   - **Executable Rust checks (2)**: `code/rust/cognitive_warfare/tests/adaptive_queries.rs`, `code/rust/cognitive_warfare/tests/intervention_planning.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.10.0.AdaptiveQueries.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2427,7 +2427,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/bounded_loss_verification.json`
   - **Executable Rust checks (10)**: `code/rust/cognitive_warfare/tests/bounded_loss.rs`, `code/rust/cognitive_warfare/tests/deficiency.rs`, `code/rust/cognitive_warfare/tests/deficiency_composition.rs`, `code/rust/cognitive_warfare/tests/deficiency_decision.rs`, `code/rust/cognitive_warfare/tests/deficiency_lp.rs`, `code/rust/cognitive_warfare/tests/deficiency_simplex.rs`, `code/rust/cognitive_warfare/tests/least_favorable.rs`, `code/rust/cognitive_warfare/tests/primal_slacks.rs`, `code/rust/cognitive_warfare/tests/prior_deficiency.rs`, `code/rust/cognitive_warfare/tests/task_compression.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2449,7 +2449,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/pairwise_global_obstruction_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/constraint_triangle.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.1.13.9.PairwiseGlobalObstruction.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2471,7 +2471,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/context_graph_boundary_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/context_graph_boundary.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.1.13.8.ContextGraphBoundary.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2493,7 +2493,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/joint_report_stopping_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/joint_report_stopping.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.14.0.JointReportStopping.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2515,7 +2515,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/divergence_verification.json`
   - **Executable Rust checks (1)**: `code/rust/tests/cw_divergence.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.5.0.SourceDivergence.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2537,7 +2537,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/replay_observer_context_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m30_replay_observer_context.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10581_replay_observer_context.md`, `dag/derivations/cw_migration/astra_DER-10581_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10581_replay_observer_context.md`, `dag/derivations/cw_migration/astra_DER-10581_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.8.0.SourceReplayObserverContext.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2559,7 +2559,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/replay_institution_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m31_replay_institution.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10582_replay_institution.md`, `dag/derivations/cw_migration/astra_DER-10582_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10582_replay_institution.md`, `dag/derivations/cw_migration/astra_DER-10582_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.7.0.SourceReplayInstitution.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2581,7 +2581,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/replay_deception_correction_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m32_replay_deception_correction.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10583_replay_deception_correction.md`, `dag/derivations/cw_migration/astra_DER-10583_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10583_replay_deception_correction.md`, `dag/derivations/cw_migration/astra_DER-10583_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.5.0.SourceReplayDeceptionCorrection.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2603,7 +2603,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/replay_situated_practice_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m33_replay_situated_practice.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10584_replay_situated_practice.md`, `dag/derivations/cw_migration/astra_DER-10584_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10584_replay_situated_practice.md`, `dag/derivations/cw_migration/astra_DER-10584_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.9.0.SourceReplaySituatedPractice.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2625,7 +2625,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/replay_finite_cover_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m34_replay_finite_cover.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10585_replay_finite_cover.md`, `dag/derivations/cw_migration/astra_DER-10585_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10585_replay_finite_cover.md`, `dag/derivations/cw_migration/astra_DER-10585_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.6.0.SourceReplayFiniteCover.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2647,7 +2647,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/archive_owed_census_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/m35_archive_owed_census.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10586_archive_owed_census.md`, `dag/derivations/cw_migration/astra_DER-10586_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/inventory/summary.json`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10586_archive_owed_census.md`, `dag/derivations/cw_migration/astra_DER-10586_audit.json`, `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/inventory/summary.json`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/ProofChecks/CognitiveWarfare/Source/ArchiveOwedCensus.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2669,7 +2669,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/cap_bounded_elimination_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/probabilistic_gluing.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.1.13.7.CapBoundedElimination.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2691,7 +2691,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/certified_guarded_transition_planner_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/certified_guarded_transition_planner.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.8.0.SourceCertifiedGuardedTransitionPlanner.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2713,7 +2713,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/checked_archive_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/checked_archive.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.12.0.CheckedArchive.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2735,7 +2735,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/finite_prefix_budget_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/prefix_budget.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.13.0.FinitePrefixBudget.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2757,7 +2757,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/intervention_planning_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/intervention_planning.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.6.0.SourceInterventionPlanning.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2779,7 +2779,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/minimum_rsi_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/minimum_rsi.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.1.6.1.0.SourceMinimumRSI.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2801,7 +2801,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/finite_support_gluing_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/finite_support_gluing.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.4.1.13.6.FiniteSupportGluing.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2823,7 +2823,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/latency_endpoints_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/latency_endpoints.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.15.0.LatencyEndpoints.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2845,7 +2845,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/report_fibers_verification.json`
   - **Executable Rust checks (6)**: `code/rust/cognitive_warfare/tests/distinguishing_update_words.rs`, `code/rust/cognitive_warfare/tests/future_equivalence_partition.rs`, `code/rust/cognitive_warfare/tests/future_memory.rs`, `code/rust/cognitive_warfare/tests/guarded_updates.rs`, `code/rust/cognitive_warfare/tests/memory_updates.rs`, `code/rust/cognitive_warfare/tests/report_fibers.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.16.0.ReportFibers.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2867,7 +2867,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/report_grounded_ranking_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/report_grounded_ranking.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.7.0.SourceReportGroundedRanking.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2889,7 +2889,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/shared_report_ranking_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/shared_report_ranking.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.17.0.SharedReportRanking.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2911,7 +2911,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/whole_fiber_acceptance_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/whole_fiber.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.18.0.WholeFiberAcceptance.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2933,7 +2933,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/fiber_minimax_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/fiber_minimax.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.6.4.2.5.FiberMinimax.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2955,7 +2955,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/inquiry_boundary_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/inquiry_boundary.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2977,7 +2977,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/institutions_core_verification.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.2.4.9.0.InstitutionRecovery.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -2999,7 +2999,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `dag/derivations/cw_migration/evidence/lean_receipts/proof_knowledge_obligations_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/proof_obligations.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.8.5.3.0.SourceProofKnowledgeObligations.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -3021,7 +3021,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/source/weighted_profile_defect/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/source/weighted_profile_defect/README.md`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -3043,7 +3043,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/papers_009_011.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
@@ -3065,7 +3065,7 @@ Every claim assigned primarily to `dag/derivations/cw_migration/` is documented 
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `fm/lean/Aleph/0.3.5.6.0.SourceInstitution.lean`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `fm/lean/Aleph/0.3.5.6.0.SourceInstitution.lean`, `dag/derivations/cw_migration/der_10568_bulk_registration.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 

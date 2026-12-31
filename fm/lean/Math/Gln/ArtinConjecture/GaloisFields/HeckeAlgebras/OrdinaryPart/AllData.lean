@@ -1,0 +1,15 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.Main
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.OrdinaryPart.Conclusion
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.JacquetEigenspace.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.PrincipalSeriesSupport.PairsOccur
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.JacquetLifting.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.JacquetModules.Admissibility
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.SmoothRepresentations.Admissibility
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.ConsequencesOfLocalLanglands.ordinaryLineOfLocalLanglands_holds : ArtinGalois.ConsequencesOfLocalLanglands.OrdinaryLineOfLocalLanglands := by
+  unfold ArtinGalois.ConsequencesOfLocalLanglands.OrdinaryLineOfLocalLanglands
+  intro _ _
+  exact ArtinGalois.ParahoricJacquetModule.ordinaryLineOfNonvanishing_holds ArtinGalois.PrincipalSeriesJacquet.l4Done_holds ArtinGalois.ParahoricJacquetModule.principalSeriesEigenspaceNeZero_holds₂
+    (ArtinGalois.ParahoricJacquetModule.invertiblePartIsoJacquetOfAdmissible_holds ArtinGalois.ParahoricJacquetModule.jacAdm_holds ArtinGalois.ParahoricJacquetModule.parahoricEigenspaceFinite_holds)

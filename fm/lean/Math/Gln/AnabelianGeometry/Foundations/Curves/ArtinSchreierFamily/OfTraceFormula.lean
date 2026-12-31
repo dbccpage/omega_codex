@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierFamily.OfRamification
+import Gln.AnabelianGeometry.Foundations.Valuations.FunctionFieldRamification.Ramification
+import Gln.AnabelianGeometry.Foundations.Valuations.FundamentalIdentity.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaLifting.Main
+
+namespace PadicSections
+namespace G
+
+theorem artinSchreierFamilyOddPrime_of_traceFormula (hTF : FrobeniusTraceFormula.TraceFormulaModPrimePower) : ArtinSchreierFamilyOddPrime :=
+  artinSchreierFamilyOddPrime_of_traceFormula_ramification hTF (ramificationFromInertia_of_fund_of_lift fundamentalIdentityRamification_holds wildInertiaLifting_holds)
+
+end G
+end PadicSections

@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Monotone separation: extending a unary predicate family on finite X never loses separated pairs and stabilizes in <= |X|(|X|-1)/2 steps Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.4. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f92365c4a6f2460dde6132736b35cab82f1a4ad5b8f4ca37c1a83643387b2f3a",
+  "statement_sha256": "df97c3231c0a7ca3200a6566508e3adcaf50206728d150ce9fd71526c5dd7773",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "Extending a finite predicate profile retains all separated pairs. Strict progress is bounded by pair count and more sharply by growth of the profile partition.",
-    "reviewed_statement_sha256": "f92365c4a6f2460dde6132736b35cab82f1a4ad5b8f4ca37c1a83643387b2f3a",
+    "reviewed_statement_sha256": "df97c3231c0a7ca3200a6566508e3adcaf50206728d150ce9fd71526c5dd7773",
     "slug": "monotone-predicate-separation-strict-profile-refinement-bound",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

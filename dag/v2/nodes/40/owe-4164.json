@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16765. Recovered claim (low value): shared_chord_diamond_codebase_hodge_and_mayer_vietoris_audit: Shared-chord perturbation coupling, outer-diamond boundary invariance & surcharge floor law: - On the shared-chord bicyclic diamond complex `K = T_filled ∪_{e01} T_unfilled` with shared chord `e0 = (v0, v1)`, perturbing `h0 ↦ h0 + d0` sim Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5412. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.shared_chord_diamond_codebase_hodge_and_mayer_vietoris_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "75a5d2fc51ac45e8fd587532beb68a887af1c16d0e70acfbcd20603ffbde5291",
+  "statement": "Discharged by DER-16765. Recovered claim (low value): shared_chord_diamond_codebase_hodge_and_mayer_vietoris_audit: Shared-chord perturbation coupling, outer-diamond boundary invariance & surcharge floor law: - On the shared-chord bicyclic diamond complex `K = T_filled ∪_{e01} T_unfilled` with shared chord `e0 = (v0, v1)`, perturbing `h0 ↦ h0 + d0` sim Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5412. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.shared_chord_diamond_codebase_hodge_and_mayer_vietoris_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a671c2326699c7f7cc480241e6eb090ba081c5504d35d9d07caa9b467fd323ec",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

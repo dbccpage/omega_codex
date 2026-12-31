@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.Families.NaturalModel.HomotopyEquivalence
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.naturalBothMapsOfShapiro_holds : ArtinGalois.Fam.NaturalBothMapsOfShapiro := ArtinGaloisProofs.NaturalModelProductMap.join

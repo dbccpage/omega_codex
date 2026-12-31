@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HomConjecture.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.ProSigmaHomConjecture.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.ProSigmaHomConjecture.KernelAndConstants
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.ProSigmaHomConjecture.LargestQuotientMain
+
+namespace ProPGrothendieck
+theorem hs_main : HS := hs_of (homConjectureSinglePrime_of_hypothesis hv_holds) kl_main
+end ProPGrothendieck

@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.Assembly.FromShiftBound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.Equivariance.ShiftBound
+
+namespace AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial
+
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Stmt.Split
+
+theorem charPolyBoundTheorem_of_charpolyApprox (hCD : charpolyApproxCompatibleRadii) : charPolyBoundTheorem :=
+  charPolyBoundTheorem_of_approx_of_shiftBound hCD actionShiftNormBound_thm
+
+end AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial

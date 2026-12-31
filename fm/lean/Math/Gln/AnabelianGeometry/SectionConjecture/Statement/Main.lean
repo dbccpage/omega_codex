@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.SectionConjecture.CompletionReduction.Main
+import Gln.AnabelianGeometry.SectionConjecture.RiemannRoch.Main
+import Gln.AnabelianGeometry.ReciprocityLaw.Layers.RiemannExistenceFunctionFields
+import Gln.AnabelianGeometry.ReciprocityLaw.Layers.MochizukiHomTheorem
+import Gln.AnabelianGeometry.PadicSection.Main
+import Gln.AnabelianGeometry.ReciprocityLaw.LocalToGlobalMain
+
+set_option autoImplicit false
+
+theorem SectionsAndComplements.sectionConjecture : SectionsAndComplements.SectionConjecture :=
+  sectionConjecture_good FunctionField₂.RiemannRochCurve.lib MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.section_riemannExistence MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.section_hom
+    MainClauses.AnabelianReciprocity.PadicSection.goodReductionForm MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.localToGlobal

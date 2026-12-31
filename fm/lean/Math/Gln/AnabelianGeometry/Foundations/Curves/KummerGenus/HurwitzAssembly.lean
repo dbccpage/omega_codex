@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.Chain
+import Gln.AnabelianGeometry.Foundations.Curves.KummerGenus.KummerDegree
+
+namespace PadicSections
+namespace G
+
+theorem unramifiedLayerHurwitz_of_picTorsion_of_kummer_roots (hP : KummerBasisPicTorsion) (hT : KummerRootsGenerateUnramifiedLayer) : UnramifiedLayerHurwitz :=
+  unramifiedLayerHurwitz_of_generatorsDegree_of_chainDegree (unramified_layer_generators_of_basis_of_degree_of_roots hP kummerDegreeOfIndependent_holds hT) unramified_kummer_layer_chain_holds
+
+end G
+end PadicSections

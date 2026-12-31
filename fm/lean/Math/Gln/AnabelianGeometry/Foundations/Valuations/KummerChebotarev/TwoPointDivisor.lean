@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.TwoPointDivisorStatements
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.FrobeniusFiniteOrbits
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.PicardTwoPointFunction
+
+namespace PadicSections
+namespace G
+
+theorem picard_divisor_step_holds : PicardTwoPointDivisorFunction := two_point_divisor_function_of picard_frobenius_step_holds finiteExtensionHasFrobenius_holds
+
+end G
+end PadicSections

@@ -1,0 +1,12 @@
+import Gln.Functoriality.SmallRank.Assembly.AbelianSurfaces.GoodPrimes
+import Gln.Functoriality.SmallRank.AutomorphicForms.AbelianSurfaceModularity.AuxiliaryCurve
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AbelianSurfaces.SystemMember
+import Gln.Functoriality.SmallRank.AutomorphicForms.AbelianSurfaceModularity.PotentialModularity
+import Gln.Functoriality.SmallRank.AutomorphicForms.AbelianSurfaceModularity.UnramifiedDescent
+import Gln.Functoriality.SmallRank.AutomorphicForms.AbelianSurfaceModularity.SphericalForm
+import Gln.Functoriality.SmallRank.AbelianVarieties.AbelianSurfaces.QuasiProjective
+namespace AbelianSurfaceModularity
+open TotallyRealModularity.AbelianSurfaceAuxiliary
+theorem final : Final := L.final_of (fontaineMazur_ordinary_exact_of (potentialModularityLiftAtP_of_residual (residualPotentialModularityAtP_of_solubleTower curveP solubleTowerTwoPrimes_holds)) down par ker)
+theorem finalB : AbelianSurfaceEndomorphismCase.Statement := endomorphismCase_statement_of_final final
+end AbelianSurfaceModularity

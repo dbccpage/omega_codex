@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.SolubleLayers.ClassicalTheorems.Anticyclotomic
+import Gln.ArtinConjecture.SolubleLayers.ClassicalTheorems.ClassFieldTheory.ZpExtensions
+import Gln.ArtinConjecture.SolubleLayers.SelmerGroups.Chebotarev.OpenSubgroups
+namespace ArtinSoluble.ClassicalResults
+theorem anticyclotomic_rank_proof : type_of% @anticyclotomic_rank := @anticyclotomic_rank
+theorem unramified_proof : type_of% @padicInt_character_trivial_of_unramified := @padicInt_character_trivial_of_unramified
+end ArtinSoluble.ClassicalResults

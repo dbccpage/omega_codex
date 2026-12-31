@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ThetaFormEquivariance.ScalingInvariance
+set_option autoImplicit false
+
+theorem ArtinGalois.QuotientStokesForms.omegaIntegrandAlternating_holds : ArtinGalois.QuotientStokesForms.OmegaIntegrandAlternating := ArtinGaloisProofs.AlternatingMapIntegrals.omegaIntegrandAlternating'
+
+theorem ArtinGalois.QuotientStokesForms.thetaForm_omEq_holds : ArtinGalois.QuotientStokesForms.KernelIntegralEquivariant₂ := ArtinGaloisProofs.AlternatingMapIntegrals.omEq'
+
+theorem ArtinGalois.QuotientStokesForms.omJ_holds : ArtinGalois.QuotientStokesForms.OmJ := ArtinGaloisProofs.AlternatingMapIntegrals.omJ

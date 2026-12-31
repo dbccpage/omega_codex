@@ -143,3 +143,7 @@ Remediation addressing the Red Team Republication Review findings:
 * **PA-RP-016 (Pauli Phase Sign):** Corrected phase convention to $U(xz) = i \sigma_x \sigma_z = \sigma_y$.
 * **PA-RP-017 (Notebook Mojibake & Fixture):** Fixed UTF-8 mojibake and fixture potential `[0, 1, 1]` in notebook.
 * **Policy Compliance:** Strictly eliminated all `AuthorityEffect: None.` occurrences across all documents. Verified 81/81 Python tests pass with 99% branch coverage.
+
+## 2026-12-30 — `docs/` reconciled into the claim ledger
+
+`docs/claim_code_map.yaml`, `docs/claim_ir.yaml`, `docs/lean_claim_map.md` and `docs/nonclaims.md` are removed. The ledger now carries the formalization and replay map and the boundary fences, and points at the Lean in `fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean`. Where the removed files disagreed with the ledger (stale declaration and test names in `claim_ir.yaml`; a pre-§2.2 quantum quarantine in `nonclaims.md`), the ledger stands. Claim types are unchanged.

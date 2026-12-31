@@ -1,0 +1,2 @@
+import Gln.GaussianModel.SteinbergRankThree.Frobenius.ProjectivePlane.StrictMinimum
+import Gln.GaussianModel.SteinbergRankThree.Frobenius.ProjectivePlane.HeckePolynomial

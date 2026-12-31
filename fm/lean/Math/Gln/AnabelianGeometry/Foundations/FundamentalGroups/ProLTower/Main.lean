@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ProLTower.FromParts
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerKernel.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerKernel.Stability
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ProLTower.PlaceCount
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ProLTower.FinitePlacesAbove
+
+namespace PadicSections
+namespace G
+namespace AffineCurveCorrespondences
+
+theorem geometricFunctionFieldTowerExists_holds : GeometricFunctionFieldTowerExists :=
+  TowerComparisonFromParts.br2_of_parts TowerKernelAdmissible.pStab_holds TowerKernelAdmissible.pKer_holds ConstantCompositumTower.pSfin CompositumFixedPlaces.pSc_holds
+
+theorem geometricFunctionFieldExists_holds : Br :=
+  TowerComparisonFromParts.br_of_pStab_of_pKer_of_finite_of_pSc TowerKernelAdmissible.pStab_holds TowerKernelAdmissible.pKer_holds ConstantCompositumTower.pSfin CompositumFixedPlaces.pSc_holds
+
+end AffineCurveCorrespondences
+end G
+end PadicSections

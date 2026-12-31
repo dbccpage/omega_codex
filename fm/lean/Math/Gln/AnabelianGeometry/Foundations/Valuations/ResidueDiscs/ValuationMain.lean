@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.ValuationFromInertia
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.GoodReduction
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.ValuesAtTwoPoints
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.InertiaCongruence
+
+namespace PadicSections
+namespace G
+namespace FrobeniusTraceConstantExtension
+
+theorem valueAtValuationRing_holds : ValueAtValuationRing :=
+  val_of_core
+    (inertiaCongruenceCore_of_steps constantReductionExists_holds residueDiscValueValuation_holds inert_holds)
+
+end FrobeniusTraceConstantExtension
+end G
+end PadicSections

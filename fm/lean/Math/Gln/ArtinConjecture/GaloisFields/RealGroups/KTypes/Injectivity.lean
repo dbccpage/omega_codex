@@ -1,0 +1,25 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.KTypes.WithoutMultiplicityOne
+import Gln.ArtinConjecture.GaloisFields.RealGroups.CohomologicalWeights.FrobeniusReciprocity
+import Gln.ArtinConjecture.GaloisFields.RealGroups.CohomologicalWeights.UnitaryModel
+import Gln.ArtinConjecture.GaloisFields.RealGroups.CohomologicalWeights.TemperedParameters
+import Gln.ArtinConjecture.GaloisFields.RealGroups.CohomologicalWeights.TorusProjections
+import Gln.ArtinConjecture.GaloisFields.RealGroups.TorusProjection.Main
+import Gln.ArtinConjecture.GaloisFields.RealGroups.TorusWeightVector.Main
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypes.AveragedPairingSemisimplicity
+import Gln.ArtinConjecture.GaloisFields.RealGroups.CohomologicalWeights.LocalProjection
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypes.Core
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.TorusWeights.DualSpannedByWeights
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypes.InjectivityReduction
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypes.WeightPartialSums
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.TorusWeights.TopWeightOfDual
+set_option autoImplicit false
+
+theorem ArtinGalois.HarmonicFormComparison.kTypeInjectiveStatement_holds : ArtinGalois.HarmonicFormComparison.KTypeInjectiveStatement := by
+  unfold ArtinGalois.HarmonicFormComparison.KTypeInjectiveStatement
+  intro hP B
+  have piFrob : ArtinGalois.HarmonicFormComparison.PiFrob :=
+    ArtinGalois.HarmonicFormComparison.piFrobOf3_holds ArtinGalois.HarmonicFormComparison.piMod_holds ArtinGalois.HarmonicFormComparison.piParN_holds
+      (ArtinGalois.HarmonicFormComparison.piInfOfC_holds ArtinGalois.HarmonicFormComparison.torProjC_holds
+        (ArtinGalois.HarmonicFormComparison.onePlaceOfC_holds ArtinGalois.HarmonicFormComparison.kSemi_holds ArtinGalois.HarmonicFormComparison.piLoc_holds))
+  exact ArtinGalois.HarmonicFormComparison.kTypeInjectiveOfVanishing_holds (ArtinGalois.HarmonicFormComparison.cochainVanishingOfInputs_holds hP piFrob ArtinGalois.HarmonicFormComparison.dualSpannedByWeights_holds)
+    ArtinGalois.HarmonicFormComparison.topWedgeWeightUnique_holds ArtinGalois.HarmonicFormComparison.dualHasTopWeight_holds hP

@@ -2,6 +2,48 @@
 
 **AuthorityEffect:** None.
 
+## 1.8 (2026-12-30)
+
+**Audited.** Every ledger sentence was compared with the elaborated type of each declaration it cites.
+[docs/audit_001.md](docs/audit_001.md) lists 32 findings, and
+[its table](docs/audit_001_correspondence.jsonl) gives the types and axioms for each claim.
+
+**Corrected.** ANM-001, 026, 034, 044, 047, 062, 064, 066, 072, 074, 079, 086, 102, 103, 105 and 110 have new
+sentences. ANM-002, 009, 041, 045, 082, 101 and 104 have new terms or citations. The earlier wording is in the table.
+
+**Proved.** [AuditRepairs.lean](lean4/AuditRepairs.lean) holds the statements the corrected sentences need, with
+countermodels to the old ones. [CoreFinsetBridge.lean](lean4/CoreFinsetBridge.lean) derives the `Finset`
+obstruction theorems from the core. `optAdvStrategy_forces_value` completes ANM-072.
+
+**Repaired.** 23 Lean files that did not compile. 29 did not, and the paper said 19. The Mathlib files have a
+package in [lean4/mathlib](lean4/mathlib). Six fragments cannot be recovered.
+
+**Added.** ANM-121 to ANM-125. A table in section 7 of what each step from a failure to a repair rests on.
+[Fifteen prompts](docs/campaign_029_043.md), targets 029 to 043.
+
+**Corrected in review.** Section 7 called an implication open that this project refutes: hitting every
+obstruction of an unprotected goal does not give a protected repair. The new theorem
+`hitting_unprotected_obstructions_gives_no_protected_repair` states it for every capability set. ANM-066 said that
+new capabilities only remove obstructions. Minimality can change, as `minimal_obstruction_can_be_new` shows.
+
+**Not changed.** `dag/derivation_dag.json` has no Anomalon nodes, so no DAG status depends on these corrections.
+
+## 1.7 (2026-12-30)
+
+**Proved.** [lean4/ReusablePreconditions.lean](lean4/ReusablePreconditions.lean)
+works target 028 (reusable proof preconditions): claims ANM-117 to ANM-120, from
+corpus claims `C06-100`, `C06-115`, `C06-125`, `C07-050`, `C07-056` (in part) and
+`C15-117`. Section 8 gains one paragraph.
+
+**Corrected.** A comment in `AnomalonTransfer.lean` said the `twice` argument is
+reusable "precisely" where a left identity can be supplied. It is enough, not
+needed (`C15-117`).
+
+**Not done.** `C07-051` (a schema with a universal validity proof, from tapes) is
+covered only by listing cases on a finite set. `C07-052`, `C07-053` and `C07-054`
+belong to other families (invalidity witnesses, global libraries, regret bounds)
+and are untouched. `C07-055` is a list of adopted restrictions with nothing to prove.
+
 ## 1.6 (2026-12-30)
 
 **Built in.** The two reports in `foundations/to_review` are worked into section 8

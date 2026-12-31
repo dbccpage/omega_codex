@@ -1,0 +1,8 @@
+import Gln.Functoriality.SmallRank.Assembly.SimpleTraceFormula.JacquetLanglandsReductions
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglands.OrbitalIntegralComparison
+import Gln.Functoriality.SmallRank.ClassFieldTheory.BrauerGroup.AlbertBrauerHasseNoether
+namespace SimpleTraceFormula
+theorem jacquetLanglandsGeometricSidesEqual_holds : JacquetLanglandsGeometricSidesEqual := jacquetLanglands_geometric_sides soft AP_holds div albert_brauer_hasse_noether divisionIdeleGroupProperties_holds emb
+theorem jacquetLanglandsComponentIdentity_of_smo (h : AutomorphicRepresentationsGL.StrongMultiplicityOne₃) : JacquetLanglandsComponentIdentity := jacquetLanglandsComponentIdentity_of h jacquetLanglandsGeometricSidesEqual_holds
+theorem localJacquetLanglandsTransfer_of (h : BaseChangeAndInduction.UnitaryIsobaricStrongMultiplicityOne) (gl : BaseChangeAndInduction.Glob) : LocalJacquetLanglandsTransfer := localJacquetLanglandsTransfer_of' (strongMultiplicityOne_of_isobaric₄ h gl) jacquetLanglandsGeometricSidesEqual_holds
+end SimpleTraceFormula

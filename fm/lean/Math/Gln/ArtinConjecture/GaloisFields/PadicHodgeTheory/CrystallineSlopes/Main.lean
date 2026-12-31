@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.CrystallineSlopes.DualRepresentation
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.CrystallineSlopes.NonnegativeSlopes
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.CrystallineSlopes.PeriodVanishing
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphyLiftingGlobalData.crystallineSlopeLemmaOfCount_holds : ArtinGalois.AutomorphyLiftingGlobalData.CrystallineSlopeLemmaOfCount := by
+  unfold ArtinGalois.AutomorphyLiftingGlobalData.CrystallineSlopeLemmaOfCount
+  exact ArtinGaloisProofs.UnramifiedSlopeZero.crystallineSlopeLemma_of_nonneg_of_count
+
+theorem ArtinGalois.AutomorphyLiftingGlobalData.slNonneg_holds : ArtinGalois.AutomorphyLiftingGlobalData.SlNonneg := ArtinGaloisProofs.UnramifiedSlopeZero.slNonneg ArtinGaloisProofs.UnramifiedSlopeZero.noNegativeSlopeEigenvectors₂

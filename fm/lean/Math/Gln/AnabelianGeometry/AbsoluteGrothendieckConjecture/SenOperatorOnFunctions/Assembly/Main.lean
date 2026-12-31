@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.Assembly.FirstStep
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.DepthFour
+namespace AbsoluteGrothendieck.SenOperatorOnFunctions.Top
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Arch AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.MagnusFoxCusps
+  AbsoluteGrothendieck.MagnusFoxCusps.Top AbsoluteGrothendieck.TruncatedMagnusSeries AbsoluteGrothendieck.SenOperatorTraceBound Filter Topology
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem depthFourStatement_holds : DepthFourStatement p := depthFourStatement_of_senOperatorBoundFirst p (senOperatorBoundFirst_holds p)
+theorem senOperatorBoundSecond_holds : SenOperatorBoundSecond p := senOperatorBoundSecond_of_traceBound p (senOperator_traceBound_holds p) (depthFourStatement_holds p)
+theorem inertiaFrobeniusOutsideFiniteSet_holds : GoodnessStatement p := inertiaFrobeniusOutsideFiniteSet_of_traceBound p (senOperator_traceBound_holds p) (depthFourStatement_holds p)
+theorem hodgeTateJetsOfOpenSubgroup_holds : HodgeTateJetsOfOpenSubgroup p := hodgeTateJetsOfOpenSubgroup_of_traceBound p (senOperator_traceBound_holds p) (depthFourStatement_holds p)
+end
+end AbsoluteGrothendieck.SenOperatorOnFunctions.Top

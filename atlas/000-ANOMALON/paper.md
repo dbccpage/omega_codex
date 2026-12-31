@@ -1,7 +1,7 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.6 (2026-12-30), a consolidation of two papers, with section 8 extended.
-**Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md)
+**AuthorityEffect:** None. **Version:** 1.8 (2026-12-30), corrected against the Lean statements.
+**Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md)
 
 ## The question
 
@@ -14,14 +14,15 @@ for a result to count: what may be used and what each party can check. A reader,
 a persistent object, a comparison or a common space can each supply part of the
 answer without saying so. The system owes an account of where it came from.
 
-Everything below is finite or states its carrier. † marks a claim whose only
-source does not compile. ‡ marks a claim that is stated but not proved.
+Everything below is finite or states its carrier. ‡ marks a claim that is
+stated but not proved.
 
 ## 1. What a report can answer
 
 A report suffices exactly when the cases it cannot tell apart share an
 acceptable answer ([ANM-049](paper_claim_ledger.md#anm-049)). When it does not, a tag repairs it exactly when
-conflicting presentations get different tags ([ANM-050](paper_claim_ledger.md#anm-050)). Agreement in pairs is
+conflicting presentations get different tags ([ANM-050](paper_claim_ledger.md#anm-050)), so the fewest tags is a
+chromatic number ([ANM-122](paper_claim_ledger.md#anm-122)). Agreement in pairs is
 not agreement altogether ([ANM-051](paper_claim_ledger.md#anm-051)), and repairs can work only as a group
 ([ANM-052](paper_claim_ledger.md#anm-052)). Invariant reports factor through orbit labels ([ANM-054](paper_claim_ledger.md#anm-054)). A closed
 language can leave a distinction only an outside context sees ([ANM-055](paper_claim_ledger.md#anm-055)).
@@ -31,17 +32,19 @@ language can leave a distinction only an outside context sees ([ANM-055](paper_c
 When a goal survives adding capabilities, failure is described by minimal
 obstructions, and success means hitting all of them ([ANM-004](paper_claim_ledger.md#anm-004), [ANM-005](paper_claim_ledger.md#anm-005), [ANM-006](paper_claim_ledger.md#anm-006)).
 Search by counterexample finds a cheapest repair ([ANM-007](paper_claim_ledger.md#anm-007), [ANM-009](paper_claim_ledger.md#anm-009)). Without that
-monotonicity, obstructions both require and forbid ([ANM-010](paper_claim_ledger.md#anm-010), [ANM-056](paper_claim_ledger.md#anm-056) †). Failures
-carry certificates ([ANM-057](paper_claim_ledger.md#anm-057), [ANM-058](paper_claim_ledger.md#anm-058)). Hitting every obstruction still does not
-build a repair that runs ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-064](paper_claim_ledger.md#anm-064), [ANM-065](paper_claim_ledger.md#anm-065)), and order of application
-matters ([ANM-067](paper_claim_ledger.md#anm-067) †). Every finite obstruction family is realized by a smallest
+monotonicity, obstructions both require and forbid ([ANM-010](paper_claim_ledger.md#anm-010), [ANM-056](paper_claim_ledger.md#anm-056)). The strength of the
+obstruction picture under score errors has a sharp radius ([ANM-123](paper_claim_ledger.md#anm-123)). Failures
+carry certificates ([ANM-057](paper_claim_ledger.md#anm-057), [ANM-058](paper_claim_ledger.md#anm-058)). Hitting every obstruction of a goal that leaves out the protected
+states does not give a repair that keeps them ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-064](paper_claim_ledger.md#anm-064), [ANM-065](paper_claim_ledger.md#anm-065)), and order of application
+matters ([ANM-067](paper_claim_ledger.md#anm-067)). For reachability every obstruction after a new
+capability was one before, but a different one can become minimal. A goal that is not monotone can lose a success by gaining one ([ANM-066](paper_claim_ledger.md#anm-066)). Every finite obstruction family is realized by a smallest
 assignment space ([ANM-062](paper_claim_ledger.md#anm-062), [ANM-063](paper_claim_ledger.md#anm-063)).
 
 ## 3. Paths and games
 
 Protected reachability has certificates and a cut law for added capabilities
-([ANM-011](paper_claim_ledger.md#anm-011), [ANM-012](paper_claim_ledger.md#anm-012), [ANM-068](paper_claim_ledger.md#anm-068), [ANM-013](paper_claim_ledger.md#anm-013), [ANM-069](paper_claim_ledger.md#anm-069) †). Against an adversary, the sure-win region is
-a least fixed point with a matching trap ([ANM-014](paper_claim_ledger.md#anm-014), [ANM-070](paper_claim_ledger.md#anm-070), [ANM-072](paper_claim_ledger.md#anm-072) †). The terms must
+([ANM-011](paper_claim_ledger.md#anm-011), [ANM-012](paper_claim_ledger.md#anm-012), [ANM-068](paper_claim_ledger.md#anm-068), [ANM-013](paper_claim_ledger.md#anm-013), [ANM-069](paper_claim_ledger.md#anm-069)). Against an adversary, the sure-win region is
+a least fixed point with a matching trap ([ANM-014](paper_claim_ledger.md#anm-014), [ANM-070](paper_claim_ledger.md#anm-070), [ANM-072](paper_claim_ledger.md#anm-072)). The terms must
 require every action to have an outcome ([ANM-071](paper_claim_ledger.md#anm-071)). A player who cannot see the
 state needs a plan over possible states ([ANM-015](paper_claim_ledger.md#anm-015), [ANM-044](paper_claim_ledger.md#anm-044)). Asking adaptively can
 save exponentially many tests ([ANM-076](paper_claim_ledger.md#anm-076), [ANM-032](paper_claim_ledger.md#anm-032)).
@@ -49,8 +52,10 @@ save exponentially many tests ([ANM-076](paper_claim_ledger.md#anm-076), [ANM-03
 ## 4. New operations
 
 A target can be generated exactly when no invariant excludes it
-([ANM-016](paper_claim_ledger.md#anm-016), [ANM-079](paper_claim_ledger.md#anm-079)). So an addition helps only if it breaks each such invariant,
-and a least addition need not exist ([ANM-077](paper_claim_ledger.md#anm-077) †, [ANM-078](paper_claim_ledger.md#anm-078)). Protection does not
+([ANM-016](paper_claim_ledger.md#anm-016)). So an addition helps only if it breaks each such invariant,
+and a least addition need not exist ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)). An abstraction tells whether a
+target can be generated, for every choice of seeds, exactly when each state that looks like a target can itself
+generate one ([ANM-079](paper_claim_ledger.md#anm-079)). Protection does not
 transfer from reachable states to all states ([ANM-017](paper_claim_ledger.md#anm-017)). A lift must preserve
 steps and reflect obstructions, or it invents success ([ANM-018](paper_claim_ledger.md#anm-018), [ANM-036](paper_claim_ledger.md#anm-036), [ANM-039](paper_claim_ledger.md#anm-039)).
 
@@ -58,8 +63,8 @@ steps and reflect obstructions, or it invents success ([ANM-018](paper_claim_led
 
 Agreement now says little about agreement later ([ANM-020](paper_claim_ledger.md#anm-020), [ANM-090](paper_claim_ledger.md#anm-090)). The coarsest
 report that predicts every future is the future equivalence, reached by
-refinement ([ANM-019](paper_claim_ledger.md#anm-019), [ANM-021](paper_claim_ledger.md#anm-021), [ANM-082](paper_claim_ledger.md#anm-082) †, [ANM-083](paper_claim_ledger.md#anm-083)). The price of an insufficient report is
-the number of extra labels its worst fibre needs ([ANM-085](paper_claim_ledger.md#anm-085), [ANM-087](paper_claim_ledger.md#anm-087) †, [ANM-088](paper_claim_ledger.md#anm-088) †). Joining
+refinement ([ANM-019](paper_claim_ledger.md#anm-019), [ANM-021](paper_claim_ledger.md#anm-021), [ANM-082](paper_claim_ledger.md#anm-082), [ANM-083](paper_claim_ledger.md#anm-083)). The price of an insufficient report is
+the number of extra labels its worst fibre needs ([ANM-085](paper_claim_ledger.md#anm-085), [ANM-087](paper_claim_ledger.md#anm-087), [ANM-088](paper_claim_ledger.md#anm-088)). Joining
 two computations needs a specific interface summary ([ANM-022](paper_claim_ledger.md#anm-022), [ANM-084](paper_claim_ledger.md#anm-084)).
 
 ## 6. Local pieces and the whole
@@ -67,7 +72,9 @@ two computations needs a specific interface summary ([ANM-022](paper_claim_ledge
 Local answers glue on trees and under running intersection, and fail on cycles
 ([ANM-037](paper_claim_ledger.md#anm-037), [ANM-046](paper_claim_ledger.md#anm-046), [ANM-092](paper_claim_ledger.md#anm-092), [ANM-093](paper_claim_ledger.md#anm-093), [ANM-097](paper_claim_ledger.md#anm-097)). A map can hide an incompatibility that was
 there before it ([ANM-094](paper_claim_ledger.md#anm-094)). A fixed table of correlations can have no local
-account at all ([ANM-099](paper_claim_ledger.md#anm-099)). A verdict that ignores relabeling sees only orbits
+account at all ([ANM-099](paper_claim_ledger.md#anm-099)), and for balanced tables its distance to the nearest local one is known
+exactly ([ANM-124](paper_claim_ledger.md#anm-124)). For constraints that each read finitely many variables over finite domains, every
+finite part solvable is enough ([ANM-121](paper_claim_ledger.md#anm-121)). A verdict that ignores relabeling sees only orbits
 ([ANM-101](paper_claim_ledger.md#anm-101), [ANM-031](paper_claim_ledger.md#anm-031)).
 
 ## 7. Learning and judging evidence
@@ -76,7 +83,27 @@ Monotone learning over finitely many facts stops ([ANM-023](paper_claim_ledger.m
 one case does not license the next ([ANM-025](paper_claim_ledger.md#anm-025)), and withdrawing a premise must
 remove circular support ([ANM-026](paper_claim_ledger.md#anm-026)). Detectors, gates and votes need stated
 joint behaviour ([ANM-030](paper_claim_ledger.md#anm-030), [ANM-045](paper_claim_ledger.md#anm-045), [ANM-102](paper_claim_ledger.md#anm-102), [ANM-103](paper_claim_ledger.md#anm-103), [ANM-104](paper_claim_ledger.md#anm-104)). Averages and finite samples
-do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)).
+do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)). No rule that only counts votes is right in every case; a sound
+certificate settles it ([ANM-103](paper_claim_ledger.md#anm-103)).
+
+**What "remove the obstruction, otherwise acquire structure" rests on.** Each step has its own
+result, and none stands in for the next.
+
+| Step | What is proved | What it does not give |
+|---|---|---|
+| Detect a failure | Two cases with one report and no common answer ([ANM-049](paper_claim_ledger.md#anm-049)) | Which capability is missing |
+| Certify it | A minimal obstruction, a trap or a balance certificate ([ANM-005](paper_claim_ledger.md#anm-005), [ANM-014](paper_claim_ledger.md#anm-014), [ANM-057](paper_claim_ledger.md#anm-057)) | A certificate in a language fixed in advance |
+| Remove it | Hitting every minimal obstruction is enough for a goal that survives additions ([ANM-005](paper_claim_ledger.md#anm-005)) | Protected states kept, or an order in which steps run ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-067](paper_claim_ledger.md#anm-067)) |
+| Acquire | A target becomes reachable exactly when every excluding invariant is broken ([ANM-016](paper_claim_ledger.md#anm-016)) | A least addition ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)) |
+| Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
+| Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)) | Any bound once repair changes the menu, the states or the demand |
+
+**Hitting the obstructions of an unprotected goal does not give a protected repair.** This implication is
+refuted. In a system with three states, a capability set hits every obstruction of the unprotected goal and
+reaches the target only through the forbidden state, and no other set does better ([ANM-066](paper_claim_ledger.md#anm-066)).
+The implication holds when each obstruction is stated for the protected goal, which also survives additions.
+What stays open is a condition on obstructions and forbidden sets under which one set can hit the first and
+avoid the second ([target 031](docs/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
 
 ## 8. Carrying a correction
 
@@ -108,6 +135,19 @@ cannot be done by syntax ([ANM-108](paper_claim_ledger.md#anm-108)). Cases where
 among sound laws ([ANM-109](paper_claim_ledger.md#anm-109)). What can tell laws apart is a case where the target
 holds and the law fails.
 
+**Which law to try is a question about a language.** Take the laws one can
+write as a finite list of tests. The best one to reuse is the weakest test that
+still implies the target. It exists exactly when the list contains the join of
+its sound tests, and a short search finds it or shows it is missing
+([ANM-117](paper_claim_ledger.md#anm-117)). Left identity and "is the swap" are
+both sound and neither implies the other, so a list holding just those two has
+no best law. One added test repairs it, and the join of the two is the only
+repair that certifies nothing new. The target itself, "`op 0` is an
+involution", is the largest repair ([ANM-118](paper_claim_ledger.md#anm-118),
+[ANM-120](paper_claim_ledger.md#anm-120)). The join needs only the verdict
+"sound or not" for each listed test. No finite set of passed cases gives that
+verdict ([ANM-119](paper_claim_ledger.md#anm-119)).
+
 This gives a rule for reuse:
 
 1. Prove the law again on each new presentation. A proof on one is not a proof on the next.
@@ -124,21 +164,22 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 114 |
-| Backed by Lean core code built with Lean 4.35.0 | 98 |
-| Resting only on files that do not compile | 12 |
-| Lean with a Python test, not rerun | 1 |
+| Claims | 123 |
+| Backed by Lean core code | 103 |
+| Backed by Lean with Mathlib v4.35.0 | 16 |
+| Lean with a Python test | 1 |
 | Draft or open | 3 |
-| Claims linked to the atlas and DAG | 45 |
 
-19 Lean files in [lean4](lean4) do not compile: all 18
-that import Mathlib, against Mathlib v4.35.0, and
-[OnlineMemory.lean](lean4/OnlineMemory.lean). Some have pasted
-copies or end mid-statement. Their theorem counts are not evidence.
+Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
+axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
+sentence with the types it cites and corrected 23 of them or their terms. Six files in
+[lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
 
 ## Open work
 
-- Repair or retire the 19 files that do not compile.
+- [Fifteen further problems](docs/campaign_029_043.md) that the audit found unanswered, written as independent prompts.
+- Recover or retire the six fragments listed in [lean4](lean4/README.md#not-built).
+- Bridge theorems for the four pairs of files that repeat each other (see the [audit](docs/audit_001.md#duplicates)).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
 - Discovery of rules from samples (C15-099 and C15-105 in [Phase 2](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE2.md)).
 - Carrying a correction without a supplied law ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
@@ -300,7 +341,7 @@ The [coverage ledger](docs/coverage_ledger.md#5-coverage-and-open-gaps) records 
 - **GAP-04.** Finite active runs meeting the support bound satisfy the mean FDP bound. Under the unprotected gate and strict support condition, stopped runs admit the stated overshoot allowance. The first-support counterexample rules out the same unconditional guarantee there.
 - **GAP-05.** SymbolGame checks an injective edge encoding and canonical decoder, and classifies supplied pairs with either negative coordinate as unverified. The registered Lean hunter uses the nested-comment scanner.
 - **GAP-06.** The solver builds tables by enumerating the finite domain, prunes them bottom-up, and checks the supplied width bound. Success gives a domain-valued assignment satisfying all constraints under running intersection and edge coverage. The triangle witness has pairwise-consistent local data and no global 2-colouring. Finding the decomposition remains a separate problem.
-- **GAP-07.** CM28 checks executable steps, failure of any fixed search cutoff, a reduction from machine halting to rewriting, and decidability for length-reducing rules. The undecidability corollary assumes the stated diagonal realization. The broader corpus audit remains open.
+- **GAP-07.** CM28 checks executable steps, failure of any fixed search cutoff, a reduction from machine halting to rewriting, and decidability for length-reducing rules. The first undecidability corollary is empty, because its diagonal realization cannot hold ([AUD-007](docs/audit_001.md#aud-007)). Its replacement speaks about a class of functions and takes the undecidability of halting as a term. The broader corpus audit remains open.
 - **GAP-08.** The CM27 source audit reproduces the recorded compression ratio and lexical counts. Measuring semantic acceptance with a specified model and verifier remains open.
 
 ## Where things are

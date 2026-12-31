@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.ZilberPink.ModularCurves.AxSchanuel.ProjectionSurjective
+import Gln.ZilberPink.ModularCurves.AxSchanuel.LieSubalgebra
+import Gln.ZilberPink.ModularCurves.AxSchanuel.ArcVectorField
+import Gln.ZilberPink.ModularCurves.AxSchanuel.CuspArcsMain
+import Gln.ZilberPink.ModularCurves.AxSchanuel.Subalgebras
+import Gln.ZilberPink.ModularCurves.AxSchanuel.Brackets
+import Gln.ZilberPink.ModularCurves.AxSchanuel.CountableExceptionsMain
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace ZilberPinkModularCurves.I
+
+theorem axSchanuel_holds : ZilberPinkModularCurves.I.AxSchanuelForPieces :=
+  ZilberPinkModularCurves.I.axSchanuel_of_parts ZilberPinkModularCurves.I.lieSubalgebra_holds ZilberPinkModularCurves.I.arcVectorField_mem_holds ZilberPinkModularCurves.I.cuspArcs_holds ZilberPinkModularCurves.I.I4b_holds ZilberPinkModularCurves.I.I4c_holds ZilberPinkModularCurves.I.I5a_holds ZilberPinkModularCurves.I.I5b_holds ZilberPinkModularCurves.I.I6_holds
+
+end ZilberPinkModularCurves.I

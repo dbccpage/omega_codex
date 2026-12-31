@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.ClassesAndPoints
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.PointClasses
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.PointEigensection
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.SectionToBlock.Solution
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.RestrictionSplitting.FreeModuleSplitting
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.GaussFieldsAndJets
+
+namespace AbsoluteGrothendieck.W71
+open AbsoluteGrothendieck.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem freeModuleSplittingOnSigma_holds_atEveryPrime : FreeModuleSplittingOnSigmaAtEveryPrime p := Ti.freeModuleSplittingOnSigma_of_leafExists_atEveryPrime (leafExists_holds₂ p) (leafBaseOverGaussField_holds₂_atEveryPrime p) (discFunctionProperties_holds₃ p)
+
+theorem classesOfPoint_holds₂_atEveryPrime : ClassesOfPointAtEveryPrime p :=
+  Ch.classesOfPoint_of_descent₂_atEveryPrime (w71_Ex_atEveryPrime p) (discFunctionProperties_holds₃ p) (restrictionToSigmaRingHom_holds p) (freeModuleSplittingOnSigma_holds_atEveryPrime p) (splittingProperty_holds p) (equivariantMapCommutesWithTheta_holds_atEveryPrime p) (restrictionEquivariance_holds p) (denseArithmeticFormsExist_holds p) (etaExistsUnique_holds₂ p)
+    (etaBoundByIndex_holds p) GaussFieldAbelConverse.restrictionToOpenSubgroup_holds₂ GaussFieldAbelConverse.axFixedFieldsTwistedInvariants_holds₂_atEveryPrime GaussFieldAbelConverse.etaFormProperties_holds₂ GaussFieldAbelConverse.descentTheorem_holds₄_atEveryPrime GaussFieldAbelConverse.eigenvectorSumsEqKernel_holds₂_atEveryPrime
+
+theorem sectionGivesBlock_holds_atEveryPrime : GenusZeroSectionGivesBlockAtEveryPrime p :=
+  Pn.section_gives_block_of_eigensectionInKernelExists_atEveryPrime (etaExistsUnique_holds₂ p) (classesOfPoint_holds₂_atEveryPrime p) (Ch.point_eigensection_of_higgsComponentsHolomorphic_atEveryPrime (w71_Ex_atEveryPrime p) (discFunctionProperties_holds₃ p) (restrictionToSigmaRingHom_holds p) (classesOfPoint_holds₂_atEveryPrime p) (restrictionEquivariance_holds p)
+    (etaExistsUnique_holds₂ p) GaussFieldAbelConverse.restrictionToOpenSubgroup_holds₂ (higgsComponentsHolomorphic_holds p) (pureWeightJetsOnSigma_holds_atEveryPrime p) (w71_Cont p))
+
+end AbsoluteGrothendieck.W71

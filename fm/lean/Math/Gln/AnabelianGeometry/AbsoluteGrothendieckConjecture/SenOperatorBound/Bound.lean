@@ -1,0 +1,23 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.MagnusExpansion.PolynomialFunctions
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.MagnusExpansion.Existence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.MagnusExpansion.FiniteQuotientCoordinates
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.Cocycle.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.Cocycle.TiltComparison
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.AugmentationNilpotence.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.NormBounds.Naturality
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.NormBounds.EntryBound
+namespace AbsoluteGrothendieck.SenOperatorTraceBound
+variable (p : ℕ) [Fact p.Prime]
+
+theorem polynomialFunctionsSpan_holds : PolynomialFunctionStatement p := MagnusExpansion₂.polynomialFunctionsSpan_holds₂ p
+theorem senBound_magnusExpansion_holds : MagnusExpansion p := MagnusExpansion₂.magnusExpansion_holds p
+theorem senBound_wordMatrixIntegralCocycle_holds : WordMatrixIntegralCocycle p := SenBoundCocycle.wordMatrixIntegralCocycle_holds p
+theorem wordDerivativeNormBound_holds : WordDerivativeNormBound p := SenBoundCocycle.wordDerivativeNormBound_holds₂ p
+theorem derivativeNaturality_holds₂ : DerivativeNaturalityBoundedMap p := Ba.derivativeNaturality_holds p
+theorem augmentationPowerInclusion₂ : AugmentationPowerInclusion p := AugmentationNilpotence.augmentationPowerInclusion_holds p
+theorem coordinatesContinuousSmallSpan_holds₂ : CoordinatesContinuousSmallSpan p := MagnusExpansion₂.coordinatesContinuousSmallSpan_holds p
+
+theorem senOperator_traceBound_holds : BoundStatement p :=
+  Ba.boundFromParts_holds p (polynomialFunctionsSpan_holds p) (senBound_magnusExpansion_holds p) (derivativeNaturality_holds₂ p) (senBound_wordMatrixIntegralCocycle_holds p) (wordDerivativeNormBound_holds p) (augmentationPowerInclusion₂ p) (coordinatesContinuousSmallSpan_holds₂ p)
+
+end AbsoluteGrothendieck.SenOperatorTraceBound

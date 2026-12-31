@@ -1,0 +1,23 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.CentralizerNorm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.Steps.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.Pullback
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.AdditiveFunctions
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.CentralExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.CommutingElements
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.CharacterCount
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.Steps.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.Detection
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.CentralStep
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.Steps.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FreeProPQuotients.CoreTransfer
+
+namespace ProPGrothendieck.SO.V
+theorem su_holds₂ : SU := localToGlobal_statement_of fz_holds (localToGlobal_input_of_productOfTrees (productOfTrees_of fz_holds))
+theorem fc_holds₃ : FreeProPCentralizers := freeProPCentralizers_holds fz_holds
+theorem freeProPQuotient_d1 : D1 := d1_of su_holds₂ fc_holds₃ (stabilizerDetection_of su_holds₂)
+theorem q3_holds : Q3 := q3_of (c3_of freeProPQuotient_d1)
+theorem freeProPQuotient_c1 : C1 := c1_of fc_holds₃ freeProPQuotient_d1
+theorem auxiliary_proposition_holds₂ : U.ClassDiesInFreeQuotient := u.vf_of_ta_v0_v2_cu freeProPQuotients_pullback_holds (v0_of fz_holds freeProPQuotients_pullback_holds (tt_of fz_holds freeProPQuotients_pullback_holds))
+  (v2_of fz_holds freeProPQuotients_pullback_holds fc_holds₃ freeProPQuotient_c1 (v1_of fz_holds freeProPQuotients_pullback_holds fc_holds₃ (stabilizerDetection_of su_holds₂) freeProPQuotient_d1 (c2_of fr_holds fz_holds fc_holds₃ freeProPQuotient_d1 freeProPQuotient_c1 freeProPQuotients_pullback_holds))) exponentPQuotientStatement_holds
+theorem freeProPQuotients_fq_holds : C.CanonicalFreeQuotient := c.freeGroupTowers_of q1_holds q2_holds q3_holds
+end ProPGrothendieck.SO.V

@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.Foundations.Curves.BaseChange.Existence
+import Gln.AnabelianGeometry.Foundations.Curves.BaseChange.Places
+import Gln.AnabelianGeometry.Foundations.Curves.BaseChange.Part01
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots₂
+
+theorem functionFieldBaseChange_holds : FunctionFieldBaseChange₂ := fEx0_of_parts curveBaseChange_existence_holds curveBaseChange_places_holds curveBaseChange_third_part_holds
+
+end FunctionFieldLFunctionRoots₂
+end G
+end PadicSections

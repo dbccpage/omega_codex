@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalMeans.StripIdentity
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.StripIdentityDualRank
+def XStripId9b : Prop := ArtinGalois.AutomorphicHeckeAnalysis.LocalMeanUniquenessFixedData.ParGen → ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.GamUnr → ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.RootsPt → ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.RootBd →
+  ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.ExpId → ArtinGalois.AsaiFamilyMasses.SatakeBoundAndDual → ArtinGalois.AutomorphicHeckeAnalysis.LocalValueStripIdentity.StripId9
+end ArtinGalois.AutomorphicHeckeAnalysis.StripIdentityDualRank

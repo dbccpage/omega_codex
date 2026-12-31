@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.SliceLimitForms
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.SliceStatements
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.SpectralAnalyticity
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.Tower
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.Genericity
+import Gln.ArtinConjecture.GaloisFields.NumberFields.FieldChains.CyclicChain
+import Gln.ArtinConjecture.GaloisFields.NumberFields.FieldChains.ModelHypotheses
+namespace ArtinSoluble.L.PatchedFamilies
+open Fam
+set_option maxHeartbeats 800000
+
+end ArtinSoluble.L.PatchedFamilies

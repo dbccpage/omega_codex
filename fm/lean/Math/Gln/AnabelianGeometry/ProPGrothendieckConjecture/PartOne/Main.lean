@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part15
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Lemmas.Part16
+
+namespace ProPGrothendieck.PlaceModelReduction.L
+theorem placeModel_all : ProPGrothendieck.MotivicMarkedExtensions.T1.Z.FixedClassOrdersAtSpecialPoint := aux_of_secondReductionStatement (secondReductionStatement_of_discs rc_holds (discStatement_of_sizesExist rc_holds) (gr_of rim_holds) to_holds)
+end ProPGrothendieck.PlaceModelReduction.L

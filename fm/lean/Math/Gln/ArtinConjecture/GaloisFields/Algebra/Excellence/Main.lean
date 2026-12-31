@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.Assembly
+set_option autoImplicit false
+
+theorem ArtinGalois.ReciprocityTheoremAssembly.completionNormalOfParts_holds : ArtinGalois.ReciprocityTheoremAssembly.CompletionNormalOfParts := by
+  unfold ArtinGalois.ReciprocityTheoremAssembly.CompletionNormalOfParts
+  exact ArtinGaloisProofs.ConductorAdjoinRoot.completedLocalRingNormal_of_normalisation

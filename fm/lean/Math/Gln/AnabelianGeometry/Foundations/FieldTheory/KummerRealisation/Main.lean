@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerRealisation.Transfer
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerRealisation.General
+import Gln.AnabelianGeometry.Foundations.Curves.CorrespondenceProL.InducedCharacters
+import Gln.AnabelianGeometry.Foundations.Curves.CorrespondenceProL.ExponentActsTrivially
+
+namespace PadicSections
+namespace G
+
+theorem inducedCharactersAsKummerSums_holds : InducedCharactersAsKummerSums := inducedCharactersAsKummerSums_of inducedCharactersKummerRealization_holds exponentActsAsOne_holds inducedCharacterMulEquivInvariant_holds
+
+end G
+end PadicSections

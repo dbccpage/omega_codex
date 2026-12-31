@@ -1,0 +1,56 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.UnramifiedExtensions.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.SurfaceGroupCase.Lemmas.PadicPowers
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part24.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.SectionOne.Part32
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.SectionOne.Part33
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.SectionOne.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.SectionOne.Part38
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.SectionOne.Part23
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.SectionTwo.LemmasPart15.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part40
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part34
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part18
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part02.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part31
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part33
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part26
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part15
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part23
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part34
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Lemmas.Part27
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part30
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part24
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part21
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part17
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part01.Lemmas.Part19
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Part03.Lemmas.Part07
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.CurveAtEachPlace
+theorem allTailsAndMotivesGiveMember_of_three_hypotheses (j2 : S.J2) (l7 : S.L7) (l8 : S.L8) : CurveAtEachPlace.AllTailsAndMotivesGiveMember := S.allTailsAndMotivesGiveMember_of_eight_hypotheses S.edgeGroup_holds S.j0_holds (S.j1_of S.exists_covering_of_character_ker CurveAtEachPlace.auxiliary_tower_statement_holds) j2 S.j3_holds (S.j4_of MotivicMarkedExtensions.G.mb_holds₂ S.cutOutDescentToPadics_holds) l7 l8
+theorem y_ne (sx : CurveAtEachPlace.AllTailsAndMotivesGiveMember) : CurveAtEachPlace.NoEdge₂ := CurveAtEachPlace.ne_of IR.universalStatement_holds SO.y_fn (localReduction_graphOfCurvesImplications' V.allTailsOnBall_holds sx) CurveAtEachPlace.deep_layers_rank_no_loop (CurveAtEachPlace.k4_of CurveAtEachPlace.mv_holds CurveAtEachPlace.measureValuedCocycles_holds (CurveAtEachPlace.open_subgroup_preserves_two_families CurveAtEachPlace.mv_holds (CurveAtEachPlace.k2_of CurveAtEachPlace.mv_holds CurveAtEachPlace.k1_holds)))
+  (CurveAtEachPlace.nf_of MotivicMarkedExtensions.sh_holds (MotivicMarkedExtensions.noWeightTwoQuotient_of IR.SingleIrreducibleLayer.w_rc) (SO.N.finiteOrbits_s1_holds (SO.N.exists_pow_small_automorphism SO.A.affine_first_preliminary) SO.FiniteOrbits₃.z_s1) SO.FiniteOrbits₃.graphOfOrthogonalFamily_holds (Z.exists_not_isOfFinOrder_cyclotomicCharacter @IR.exists_not_isOfFinOrder_cyclotomicCharacter_subPadic MotivicMarkedExtensions.X.numberField_prime_aux_property))
+theorem motivesGiveCurveAtPlaces_of_noEdge (ne : CurveAtEachPlace.NoEdge₂) : CurveAtEachPlace.MotivesGiveCurveAtPlaces := CurveAtEachPlace.motivesGiveCurveAtPlaces_of MotivicMarkedExtensions.sq_holds MotivicMarkedExtensions.lq_holds (MotivicMarkedExtensions.localDataTransfer_of MotivicMarkedExtensions.sh_holds) MotivicMarkedExtensions.G.senTheoryCharts_holds₂ (CurveAtEachPlace.weightsAtEachPlace_of_surfaceGroupOuterActions MotivicMarkedExtensions.W.LH_holds₂ (MotivicMarkedExtensions.W.WK_of_VT (MotivicMarkedExtensions.W.VT_of_TT_OU MotivicMarkedExtensions.W.tt_holds MotivicMarkedExtensions.W.towerQuotientOffBranchPoints_holds))) CurveAtEachPlace.curveOrPreservedClass_holds (CurveAtEachPlace.closedLevelForClass_of_level SO.M.existsDeepLevels_holds) CurveAtEachPlace.gc_holds ne
+theorem g_pre (j2 : S.J2) (l7 : S.L7) (l8 : S.L8) : CurveAtEachPlace.MotivesGiveCurveAtPlaces ∧ Z.MotivesGiveCurveAllTypes ∧ Z.GenusTwoMembersExist ∧ (CurveTowers.W.CanonicalCuspTheorem → Z.MarkedMotivesCurveAtPlaces) ∧ (CurveTowers.V.HyperellipticOrdinaryTheorem → CurveTowers.X.CompleteCurveLogFormOneZero → Z.ClosedMotivesTowerGiveCurve) :=
+  have ne := y_ne (allTailsAndMotivesGiveMember_of_three_hypotheses j2 l7 l8)
+  have na := Z.motivesGiveCurveAllTypes_of_atPlaces (motivesGiveCurveAtPlaces_of_noEdge ne) MotivicMarkedExtensions.W.motivesHaveWeightsZeroOne_holds MotivicMarkedExtensions.W.wp_holds MotivicMarkedExtensions.W.g1_of CurveAtEachPlace.gc_holds ne
+  ⟨motivesGiveCurveAtPlaces_of_noEdge ne, na, Z.genusTwoMembersExist_of_threePointCase MotivicMarkedExtensions.surfaceGroupThreePointCase_holds₂, Z.markedMotivesCurveAtPlaces_of_motivesGiveCurve (motivesGiveCurveAtPlaces_of_noEdge ne) Z.lo_holds, Z.closedMotivesTowerGiveCurve_of_lemmas na Z.lo_holds Z.tw_holds⟩
+end ProPGrothendieck.MotivicMarkedExtensions.CurveAtEachPlace

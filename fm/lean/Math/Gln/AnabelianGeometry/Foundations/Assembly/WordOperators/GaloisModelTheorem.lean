@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.Foundations.Algebra.ThetaFixedVectors.Main
+import Gln.AnabelianGeometry.Foundations.Algebra.SaturatedModules.Main
+import Gln.AnabelianGeometry.Foundations.Algebra.PsiTorsion.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisModel.Main
+import Gln.AnabelianGeometry.Foundations.LocalFields.WittRing.Completeness
+
+namespace PadicSections
+namespace G
+namespace Hzk
+
+theorem BL2_holds : FrobeniusLevelData.LevelSubmoduleStatementDVR := FrobeniusLevelData.generationAbsorptionImplication_holds FrobeniusLevelData.stableSubmoduleGenerationDVR_holds FrobeniusLevelData.finiteThetaAbsorption_holds
+
+theorem galoisModelSubmoduleStatement_holds : GaloisModelSubmoduleStatement := cover_statement_of_level_statement R1c_holds BL2_holds
+
+end Hzk
+end G
+end PadicSections

@@ -20,7 +20,7 @@
 - **Obligation-specific directories:** `owe_05_occurrence_license/`, `owe_10_carriers_and_completion/`, `owe_350_r7_presentation_paths/`, `owe_10601_scalar_walk_terms/`, `owe_10702_spin_ladder_and_area/`.
 - **Top-level ledgers and relocation maps:**
   - [`CLAIM_LEDGER.md`](../derivations/claim_ledger.md): Unified ledger of derivation claims.
-  - [`FILE_RECEIPTS.tsv`](../derivations/FILE_RECEIPTS.tsv): Tracked paths and LF-normalized SHA-256 digests (`derivation_files.tsv` in `atlas/documentation/` additionally records raw Git blob OIDs, modes, and aliases).
+  - [`FILE_RECEIPTS.tsv`](../derivations/FILE_RECEIPTS.tsv): Tracked paths and LF-normalized SHA-256 digests (`derivation_files.tsv` in `atlas/000-ATLAS-DAG/` additionally records raw Git blob OIDs, modes, and aliases).
   - [`lean_receipt_relocations.json`](../derivations/lean_receipt_relocations.json): Maps pre-migration Lean and receipt paths to their current locations (`6,593` total mappings including updated relocations).
   - [`qm_problem_and_proof_atlas.md`](../derivations/qm_problem_and_proof_atlas.md): Quantum mechanics problem/proof directory.
 

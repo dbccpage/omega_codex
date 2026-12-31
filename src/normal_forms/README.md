@@ -7,7 +7,7 @@ This crate is the canonical home for Normal Forms Rust implementation code and t
 ## Related Canonical Homes
 
 - **Canonical Lean 4:** [`fm/lean/NormalForms/`](../../fm/lean/NormalForms/README.md) (`lake build NormalForms`, `leanprover/lean4:v4.35.0`)
-- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
+- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 76 flat files)
 - **Claim ledger & maps:** [`paper_claim_ledger.md`](../../atlas/ANA-010-NORMAL-FORMS/paper_claim_ledger.md), [`paper_lean_reference_map.yaml`](../../atlas/ANA-010-NORMAL-FORMS/paper_lean_reference_map.yaml), [`paper_rust_reference_map.yaml`](../../atlas/ANA-010-NORMAL-FORMS/paper_rust_reference_map.yaml)
 
 ## Implemented Slices (`contracts/` + `cochain/` + `relational/` + `domain/` + `composition/`)
@@ -61,10 +61,10 @@ All 81 files under `atlas/ANA-010-NORMAL-FORMS/code/` are accounted for with exp
 | --- | --- |
 | `rop/` | `FULL_PORT` — Typed `RopResult` and structured `Refusal` carriers (`NF-28`) |
 | `contracts/{golden,parser}.rs` | `BOUNDED_FINITE_SLICE` — Golden fields/definitions, parser, v0/v1, migration, catalog, totality, allowlisted SQL (`NF-29`) |
-| `cochain/repair.rs` | `BOUNDED_FINITE_SLICE` — Explicit-op CDC replay with checked sums, validator, strict `fsign`, sales total, S(n) dispatch (`NF-30`) |
-| `relational/extensions.rs` | `BOUNDED_FINITE_SLICE` — MVD trivial/superkey, ETNF/SKNF JD screens, RFNF, syntactic DKNF, PNF nest/unnest, GYO, temporal 6NF, local-superkey Tsou-Fischer (`NF-31`) |
+| `cochain/repair.rs` | `BOUNDED_FINITE_SLICE` — Explicit-op CDC replay with checked sums, validator, strict `fsign`, sales total, S(n) form names (`NF-30`) |
+| `relational/extensions.rs` | `BOUNDED_FINITE_SLICE` — MVD trivial/superkey, ETNF/RFNF/SKNF over a declared JD theory, DKNF screen, PNF nest/unnest, GYO, temporal 6NF, BCNF decomposition (`NF-31`) |
 | `domain/forms.rs` | `BOUNDED_FINITE_SLICE` — ASRF guard, integer weight normalization, ledger diff, finite topology closure, checked level indices (`NF-32`) |
-| `tower/` | `BOUNDED_FINITE_SLICE` — Bounded level-sequence grammar, parser, golden corpus (`NF-33`) |
+| `tower/` | `FULL_PORT` (`v0.8.6`) — Grammar-000 parser, golden corpus, levels 0-8 validator; Python outputs pinned in `tests/data/` (`NF-33`) |
 | `ir/` | `FULL_PORT` (`v0.6.0`) — 7-file modular NF-IR (`value.rs`, `prng.rs`, `kernel.rs`, `subsumption.rs`, `wiring.rs`, `lowering.rs`, `mod.rs`): Python-compatible JSON equality (zero floats), pure-integer `SeededMt19937`, WDP/OBNF witness micro-kernel + `decode_from_finite`, 13-arrow subsumption poset & DCE, 7-level terminal severity semilattice + pure-`std` SHA-256 Merkle loss-chain custody + independent verifier guard, SQLite trigger DDL, seeded counterexample fixture synthesis, and strict scalar lowering (`tests/ir_{kernel,subsumption,wiring,lowering}_tests.rs`, `NF-16`, `NF-34`) |
 | `composition/multi_hop.rs` | `BOUNDED_FINITE_SLICE` — Lossless key-based project-and-rejoin, transport hop, monotone watermarks, paid revenue, evidence-only certificate status (`NF-35`) |
 | `ai/` | `BOUNDED_FINITE_SLICE` — Structured WDNF cut, structured OBNF collision, CODA_MUR token conservation & protected-determinant checks, ASRF, freshness (`NF-36`) |

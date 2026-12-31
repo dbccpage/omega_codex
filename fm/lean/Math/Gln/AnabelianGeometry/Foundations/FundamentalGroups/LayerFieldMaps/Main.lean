@@ -1,0 +1,25 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.LayerData
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.KummerCovers
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.PlaceBijection
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.KummerCorrespondenceStabilizer
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.KummerRoots
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.KummerStep
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.KummerOrders
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.TowerOrders
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.PrincipalDivisors
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.RestrictionSurjective
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.LayerFunctionField
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.HigherPlaces
+
+namespace PadicSections
+namespace G
+
+theorem layerFieldMapsExist_holds : LayerFieldMapsExist :=
+  layerFieldMapsExist_of_kummerCovers layerPlaceBijection_holds layerConstantsFunField_holds placeBijectionKeepsPrincipal_holds
+    (layerKummerCovers_of layerConstantsFunField_holds layerPlaceBijection_holds placeBijectionKeepsPrincipal_holds towerHasLthRoots_holds rootStabilizerOpen_holds
+      kummerPartnerStabilizers_holds upperLayerFunField_holds upperLayerPlaceBijection_holds kummerPartnerOrderCoprime_holds)
+    (of_side layerConstantsFunField_holds) (layerMapsTowerCompatible_of_side layerConstantsFunField_holds)
+
+end G
+end PadicSections

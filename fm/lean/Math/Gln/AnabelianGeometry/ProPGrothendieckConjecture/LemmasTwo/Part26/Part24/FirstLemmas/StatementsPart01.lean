@@ -1,0 +1,24 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.SecondLemmas.Part16
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.SecondLemmas.Part17
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.ThirdLemmas.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part24.FirstLemmas.Part18
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames
+theorem g1_holds : G1 := g1_of q5_holds (q6_of classesAndPairing_holds) (q8_of (q4_of (q2_of q1_holds) q3_holds q5_holds) q5_holds (q7_of q1_holds classesAndPairing_holds)) q9_holds
+theorem secondAuxiliaryStatement_holds : GG := aux_statement_of_classesAndPairing classesAndPairing_holds auxiliaryVanishing_holds proPQuotientCocyclesPass_holds g1_holds
+theorem layerLevelsStatement_holds : LayerLevelsStatement := layerLevelsStatement_of Z.towerLayersStatement_holds
+theorem padicModelStatement_holds : PadicModelStatement := padicModelStatement_of Z.towerLayersStatement_holds
+end ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames

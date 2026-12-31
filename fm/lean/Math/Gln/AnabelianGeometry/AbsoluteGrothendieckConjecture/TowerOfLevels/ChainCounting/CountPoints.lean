@@ -1,0 +1,68 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowerOfLevels.ChainCounting.OrbitBound
+
+namespace AbsoluteGrothendieck.W77.ChainCounting
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.L0
+  AbsoluteGrothendieck.CrossedProductTowers AbsoluteGrothendieck.W77 Filter Topology Matrix
+noncomputable section
+open Classical
+variable {p : ℕ} [Fact p.Prime] {X : Ctx p} {A : Arith X} (Φ : Fam A)
+
+theorem card_classes_succ_le_R₃ (hB0 : AncestorLimitsBaseLevel p) (m : ℕ) : Φ.n m + 1 ≤ (Φ.M m).R := by
+  have hs := (hB0 X A Φ).2.1 m
+  have h1 : ∑ _x : Φ.I m, 1 ≤ ∑ x, Φ.m m x :=
+    Finset.sum_le_sum fun x _ => ((hB0 X A Φ).1 m x).2.2.2.1
+  simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul, mul_one] at h1
+  omega
+
+theorem R_sub_one_eq_relIndex_mul₃ (hNL : LevelMatricesCocycle p) {l m : ℕ} (hl : l ≤ m) :
+    (Φ.M m).R - 1 = (Φ.V m).relIndex (Φ.V l) * ((Φ.M l).R - 1) ∧ (Φ.V m).relIndex (Φ.V l) ≠ 0 := by
+  have hm := (hNL X A Φ.toSc m).2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hl' := (hNL X A Φ.toSc l).2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hp := (hNL X A Φ.toSc m).2.2.2.2.2.2.2.2.2.2.2.2.2.2.1
+  have hmul := Subgroup.relIndex_mul_relIndex _ _ _ (levelSubgroup_le_of_le₂ Φ hNL hl) (levelSubgroup_le_zero₆ Φ hNL l)
+  have hpos : 0 < (Φ.V m).relIndex (Φ.V 0) :=
+    lt_of_lt_of_le (pow_pos (Fact.out : p.Prime).pos _) hp
+  refine ⟨?_, fun h0 => ?_⟩
+  · change (Φ.toSc.M m).R - 1 = _
+    rw [hm, hl', ← mul_assoc]
+    exact congrArg (· * _) hmul.symm
+  · rw [← hmul, h0, zero_mul] at hpos; exact lt_irrefl _ hpos
+
+theorem card_inequivalent_limit_points_lt (hI : In p) (hNL : LevelMatricesCocycle p) (hPR : PairsPermuteClasses p) (hB0 : AncestorLimitsBaseLevel p) (a : Φ.J 0) (l m : ℕ)
+    (hlm : l ≤ m) (n : ℕ) (f : Fin n → Φ.J m → Φ.C 0) (hf : ∀ i, f i ∈ Φ.VisibleLimitPoints₄ a m)
+    (hd : ∀ i j, ∀ v ∈ Φ.V l, f j = Φ.nF m v (f i) → i = j) : n < (Φ.M l).R := by
+  have hV0 : ∀ r, r ∈ Φ.V l → r ∈ Φ.V 0 := fun r hr => levelSubgroup_le_zero₆ Φ hNL l hr
+  have hn1 : ∀ i, ∀ r, r ∈ Φ.V l → Φ.nF m r (f i) (Φ.ι0 m a) = 1 := fun i r hr => by
+    rw [nF_apply_iota0₂ Φ hNL m r (hV0 r hr) _ a, (hf i).1]
+  have hdisj : (↑(Finset.univ : Finset (Fin n)) : Set (Fin n)).PairwiseDisjoint
+      fun i => orbitClasses₇ Φ l m (f i) := by
+    intro i _ j _ hne
+    rw [Function.onFun, Finset.disjoint_left]
+    intro x hx hx'
+    simp only [orbitClasses₇, Finset.mem_filter, Finset.mem_univ, true_and] at hx hx'
+    obtain ⟨v, hv, e1⟩ := hx
+    obtain ⟨w, hw, e2⟩ := hx'
+    have he := normalised_point_unique₅ Φ hB0 a x _ _ e1 (hn1 i v hv) e2 (hn1 j w hw)
+    apply hne
+    refine hd i j (w⁻¹ * v) (mul_mem (inv_mem hw) hv) ?_
+    rw [nF_mul₂ Φ hNL m _ _ (inv_mem (hV0 w hw)) (hV0 v hv), ← he]
+    exact (nF_inv_of_eq Φ hNL m w (hV0 w hw) _ _ rfl).symm
+  have hsum : n * (Φ.V m).relIndex (Φ.V l) ≤ Φ.n m := by
+    calc n * (Φ.V m).relIndex (Φ.V l) = ∑ _i : Fin n, (Φ.V m).relIndex (Φ.V l) := by simp
+      _ ≤ ∑ i : Fin n, (orbitClasses₇ Φ l m (f i)).card := Finset.sum_le_sum fun i _ => by
+          obtain ⟨x0, -, hx0⟩ := (hf i).2
+          exact relIndex_le_card_orbitClasses₇ Φ hI hNL hPR hB0 hlm a (f i) (hf i).1 x0 hx0
+      _ = (Finset.univ.biUnion fun i => orbitClasses₇ Φ l m (f i)).card := (Finset.card_biUnion hdisj).symm
+      _ ≤ (Finset.univ : Finset (Φ.I m)).card := Finset.card_le_card (Finset.subset_univ _)
+      _ = Φ.n m := by simp
+  have hR := R_sub_one_eq_relIndex_mul₃ Φ hNL hlm
+  have hI1 := card_classes_succ_le_R₃ Φ hB0 m
+  have hl1 := card_classes_succ_le_R₃ Φ hB0 l
+  have h2 : n * (Φ.V m).relIndex (Φ.V l) ≤ (Φ.V m).relIndex (Φ.V l) * ((Φ.M l).R - 1) := by
+    rw [← hR.1]; omega
+  rw [mul_comm] at h2
+  have h3 := Nat.le_of_mul_le_mul_left h2 (Nat.pos_of_ne_zero hR.2)
+  omega
+
+end
+end AbsoluteGrothendieck.W77.ChainCounting

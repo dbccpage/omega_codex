@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.FixedPlaces.MatchingAssembly
+import Gln.AnabelianGeometry.Foundations.Curves.FixedPlaces.Matching
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspGroups.HurwitzStep
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspGroups.LayerGalois
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspGroups.FixedPlaceClasses
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspGroups.FixedFieldGenus
+
+namespace PadicSections
+namespace G
+
+theorem hurwitzFixedPlacesOfElement_holds : HurwitzFixedPlacesOfElement :=
+  hurwitz_of_match fixedPlacesMatchUniqueExtension_holds
+
+theorem fixedPlaceCountEq_holds : FixedPlacesCountEqOfGroupIso :=
+  fixedPlacesCountEqOfGroupIso_of_match fixedPlacesMatchUniqueExtension_holds
+
+theorem hurwitzCyclicLayerStep_holds : HurwitzCyclicLayerStep :=
+  hurwitzCyclicLayerStep_of_hurwitzFixedPlaces hurwitzFixedPlacesOfElement_holds fixedLayerGaloisPrimePower_holds fixedPlacesEqCuspClassCount_holds
+    fixedFieldGenusTransfer_holds
+
+end G
+end PadicSections

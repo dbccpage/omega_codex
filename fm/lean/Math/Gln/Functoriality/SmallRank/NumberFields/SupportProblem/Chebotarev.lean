@@ -1,0 +1,7 @@
+import Gln.Functoriality.SmallRank.NumberFields.SupportProblem.FrobeniusClassPrimes
+import Gln.Functoriality.SmallRank.NumberFields.SupportProblem.ComplexAutomorphisms
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.Main
+namespace ModularityOverCMFields.Z
+theorem chb : ChebotarevBoundedPrimePart := ModularityOverCMFields.ComplexAutTranscendental.bounded_part_primes_of_chebotarev EllipticTateModule.L.cheb
+theorem iota : PadicComplexIsoExists := ModularityOverCMFields.ComplexAutTranscendental.padicComplexIsoExists_holds
+end ModularityOverCMFields.Z

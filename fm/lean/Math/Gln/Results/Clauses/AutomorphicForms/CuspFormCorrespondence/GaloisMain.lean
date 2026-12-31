@@ -1,0 +1,12 @@
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.Main
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.RealExponents
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.ArtinRepresentations
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.AdicRepresentations
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.BoundedVectors
+
+set_option autoImplicit false
+
+open MainClauses.ArithmeticGeometry.Dict in
+theorem MainClauses.ArithmeticGeometry.galois_rep_definitions_comparison_holds : MainClauses.ArithmeticGeometry.GaloisRepDefinitionsComparison := fun k _ =>
+  have E := (GeneralLinearForms.MainStatements₂.representations_theorem_of_transfers Collection.Top.transfers).fields
+  ⟨s_shifts E MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds k, s_artin E MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds k, s_adic E MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds k, s_allVectors E MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds k⟩

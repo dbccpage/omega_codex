@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.TwistedChains.SmallCovering
+import Gln.ArtinConjecture.GaloisFields.Topology.TwistedChains.SlabRescaling
+set_option autoImplicit false
+theorem ArtinGalois.TwistedCoverLabelReduction.smallTwistedCoverOfRelZero_holds : ArtinGalois.TwistedCoverLabelReduction.SmallTwistedCoverOfRelZero := fun h =>
+  ArtinGaloisProofs.TwistedSlabComparison.twistedCoverLabelSplit_holds h ArtinGaloisProofs.TwistedSlabComparison.twistedChainSlabIntegral_holds

@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ThetaPoisson.ReductionToPoisson
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ThetaPoisson.PoissonEstimate
+set_option autoImplicit false
+
+theorem ArtinGalois.Z.thetaDecayAtZero_holds : ArtinGalois.Z.ThetaDecayAtZero := ArtinGaloisProofs.ThetaPoissonAsymptotics.t1b_of_monomialPoisson ArtinGaloisProofs.ThetaPoissonAsymptotics.monoPois

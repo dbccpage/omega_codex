@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.FunctionField
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.Degree
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.InertiaCorrespondence
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.InertiaOverBase
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.Conclusion
+
+namespace PadicSections
+namespace G
+
+theorem ratFuncRigidityLevelTransport_holds : RatFuncRigidityLevelTransport :=
+  ratFuncRigidityLevelTransport_of_transports finiteExtensionIsFunctionField_holds geometricKernelTransport_holds constantDegreeTransport_holds degreeCongruenceTransport_holds inertialPairTransport_holds inertialPairsOverBase_holds
+    kummerPullBackTransport_holds
+
+end G
+end PadicSections

@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part24.Part02.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part24.Part02.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part24.Part02.Part02
+
+namespace ProPGrothendieck.CurveTowers.X.E
+theorem freeClassesOnHighLevels_holds : FreeClassesOnHighLevels := freeClassesOnHighLevels_of (r1_of curve_towers_aux_property_holds)
+theorem enoughLayersLemma_holds : EnoughLayersLemma := enoughLayersLemma_of_freeClassesOnHighLevels freeClassesOnHighLevels_holds r2_holds
+end ProPGrothendieck.CurveTowers.X.E

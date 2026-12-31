@@ -1,0 +1,28 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.LocalLanglandsHypotheses
+import Gln.ArtinConjecture.GaloisFields.Statements.MainTheorems.SmoothInfinitesimalParameter
+import Gln.Functoriality.SmallRank.Assembly.MainTheorems.MaassModusPonens
+import Gln.Functoriality.SmallRank.AutomorphicForms.RamanujanExtensions.CentralCharacter
+import Gln.Functoriality.SmallRank.AutomorphicForms.RankOne.Lemmas
+import Gln.Reciprocity.RegularWeight.Assembly.Reciprocity.FullReciprocity
+import Gln.Functoriality.Statements.Assembly.AutomorphicRepresentations.CuspidalTheorems
+import Gln.Functoriality.Statements.Assembly.LocalLanglands.Main
+import Gln.Functoriality.Statements.Assembly.LocalGlobal.Main
+namespace ArtinSoluble.X.d8
+
+theorem Chebotarev_holds : CharactersWithLocalConditions.Chebotarev := EllipticTateModule.L.cheb
+theorem PoitouTate_holds : CharactersWithLocalConditions.PoitouTate := WeilDeligneTheory.poitouTate ClassFieldsTheory.classFieldTheory_of_reciprocity.gr LocalCoefficients.wlf.hecke LocalCoefficients.wlf.rc LocalCoefficients.wlf.weil
+theorem A21_holds : CharactersWithLocalConditions.ExtensionWithPrescribedCompletions := WeilDeligneTheory.a21 (WeilDeligneTheory.solvableExtPrescribedCompletions_of_cft_of_cheb ClassFieldsTheory.classFieldTheory_of_reciprocity ClassFieldsTheory.chebotarev_holds₂)
+theorem ReciprocityC_holds : RegularReciprocity.St.ReciprocityCompatibleEverywhere := RegularReciprocity.Top.reciprocityC
+theorem localComponentsWellDefined_holds : RegularReciprocity.St.LocalComponentsWellDefined := RegularReciprocity.LocalGlobal₂.locSan
+theorem unitaryBaseChangeAscent_holds : UnitaryBaseChange.UnitaryBaseChangeAscent := AutomorphicTensorProduct.TensorProductFromCohomology.UB_unitaryBaseChangeAscent
+theorem unitaryBaseChangeDescent_holds : UnitaryBaseChange.UnitaryBaseChangeDescent := AutomorphicTensorProduct.TensorProductFromCohomology.UB_unitaryBaseChangeDescent
+theorem unitaryBasicFacts_holds : UnitaryBaseChange.UnitaryBasicFacts := AutomorphicTensorProduct.ubsoft
+theorem ExB_holds : UnitaryBaseChange.ExB := TameTaylorWilesSystems.exB
+theorem Checks_holds : WeilDeligneDictionary.Checks := WeilDeligneDictionary.checksS LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal
+theorem X2_holds : ArtinGalois.TopN2.X2 := have k := AutomorphicRepComparison.automorphicHypotheses_of_assumption ModusPonensForm.ga1
+  ⟨LocalCorrespondence.local_langlands_of_supercuspidal_correspondence LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal, AutomorphicRepComparison.checks, AutomorphicRepComparison.checks2G ModusPonensForm.ga1, AutomorphicRepComparison.ArtinRepresentationModel.wellDef k AutomorphicRepComparison.models (AutomorphicRepComparison.cuspidalModelLifting_holds k)⟩
+theorem Lent2_holds : ArtinGalois.LocalGlobalInputs.Lent2 := have k := AutomorphicRepComparison.automorphicHypotheses_of_assumption ModusPonensForm.ga1
+  ⟨k, AutomorphicRepComparison.cuspidalModelLifting_holds k, AutomorphicRepComparison.formalSumModelLifting_holds k, AutomorphicRepComparison.models, SolubleTowers.M.I, CyclicBaseChange.C.arthurClozel_totallyComplex, CyclicBaseChange.C.converseTheoremEntire_holds, CyclicBaseChange.C.archimedeanBoundAllTwists_holds, CyclicBaseChange.C.pQ, LocalCorrespondence.checks,
+    LocalCorrespondence.furtherS LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal, WeilDeligneDictionary.conductorsS LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal⟩
+
+end ArtinSoluble.X.d8

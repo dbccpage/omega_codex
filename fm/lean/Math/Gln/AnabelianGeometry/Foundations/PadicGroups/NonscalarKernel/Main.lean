@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.Foundations.PadicGroups.Logarithm.Main
+import Gln.AnabelianGeometry.Foundations.LieTheory.PadicLieAlgebra.Main
+import Gln.AnabelianGeometry.Foundations.PadicGroups.NonscalarKernel.Gluing
+
+namespace PadicSections
+namespace G
+namespace Hzk
+
+theorem nonscalarKernelOverFractionField_holds : NonscalarKernelOverFractionField := groupLieImplicationFinite_holds compactGroupLogLieLattice_holds lieProjectionObstructionFinite_holds
+
+end Hzk
+end G
+end PadicSections

@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-709. Each tag has one point per bit and both tags share the frame numeral 7. The points differ. The readout-preserving map from tag false to tag true is sect true composed with read false, and every other such map agrees with it on every point. Source: dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), section 1.",
-  "statement_sha256": "2cd6ddd4ccc8a12c4fa8be257fb9e0a48b949e81054cca85021670586e7160f6",
+  "statement_sha256": "98d096af4111b549c3b313ba4d9807cfef1c5cbc9534f70a3798d41475f09aab",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "c5a88fdeb927fc48a21276bb4ebbce3097a77d7d2743846fc22f081084c9b51f"
     },
     "rationale": "Each tag has exactly one point with each bit. Sending a source point to the unique target point for its bit gives the required map, though the source and target points differ.",
-    "reviewed_statement_sha256": "2cd6ddd4ccc8a12c4fa8be257fb9e0a48b949e81054cca85021670586e7160f6",
+    "reviewed_statement_sha256": "98d096af4111b549c3b313ba4d9807cfef1c5cbc9534f70a3798d41475f09aab",
     "slug": "unique-readout-preserving-map-between-tagged-carriers",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

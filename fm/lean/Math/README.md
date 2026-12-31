@@ -18,6 +18,14 @@ The root Lake project builds [DitaTorus](DitaTorus.lean), [Computation](Computat
 
 In the nested math package, the corresponding Lake targets are `DitaTorus`, `computation`, `born_observer`, `+NumberTheory.FermatPrimes` and `finite_to_continuum`. Before the PascalCase move, a scoped build with its Lean 4.34.1 settings compiled all 103 source files and their 67 local dependencies.
 
+## Refreshing from upstream math repos and the history
+
+`fm/code/refresh_math_repos.py` pulls the math checkouts under `C:\Users\a343o\source\repos`, checks each Lean file against its path here, and upserts: equal files stay, changed files are updated, new files are added, nothing is deleted. Give it one switch per source (`-math-constantterm`, `-math-openai`, ...) or `-full` for all of them plus a scan of this directory. Add `-dry-run` to see the counts without writing. Tests: `cd fm/code && python -m pytest tests/test_refresh_math_repos.py`.
+
+[constantterm/gln](https://github.com/constantterm/gln) lands in [Gln](Gln) with its own imports prefixed `Gln.`, and builds as the non-default `gln` library. [Its license note](../_licenses/constantterm/README.md)
+
+The [history](history) shards record every Lean file here: git blob hash, source, upstream commit, `first_seen_date` and `last_updated_date`. The date moves only when the bytes change, so `python fm/code/refresh_math_repos.py -changed-since 2026-12-30` lists what the AlephIR scrape has to read again. Files present before 2026-12-30 were seeded that day with source `omega_codex`, because their upstream revisions were not recorded at intake.
+
 ## Package provenance and checks
 
 The dependency declarations and compatibility hook trace to revision `3344da59991ed94f9ba711217b29c1d760badfa6` of OpenAI's math repository. The nested toolchain pins Lean 4.34.1. Its manifest and all 28 patch files reproduce the upstream Git blobs. The library declarations in the local Lake configuration account for the directory names used here. Individual sources retain their author and license notices. [OpenAI package license](../licenses/oai/LICENSE) · [Source attributions](../licenses/README.md). [Upstream Lean package](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean)

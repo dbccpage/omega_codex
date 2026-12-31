@@ -26,7 +26,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0536 · Failed sameness under a reflexive comparison
 
-The [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#tfq-0536) corresponds
+The [Atlas claim](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#tfq-0536) corresponds
 to node TFQ-0536 in the [DAG JSON](../../derivation_dag.json). The archived
 source is WDP-CH01-P01 in the [claim ledger](../../../atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md)
 and [Chapter 1, §1.2](../../../atlas/ANA-004-WDP/paper.md#chapter-01)

@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.Assembly.Linear.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.Jets.RowCoefficients
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem surjectionGeometricOnForms_and : SurjectionGeometricOnForms ∧ UnipotentCompletionExamples := ⟨j_uni.2.2 (j3_of leadingCoefficientEstimate_holds jetGauge_holds b9_holds), mu_holds⟩
+end ProPGrothendieck.HyperbolicCurves

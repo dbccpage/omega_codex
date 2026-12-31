@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPIsomorphisms.Deductions
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointExistence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusBound.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PuncturedLine.TsenAndLineGroup
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.KummerTheory.CanonicalGenerators
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.KummerTheory.InertiaImages
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.ConstantExtension.SemilinearAction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.Assembly.GroupAction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.Freeness.SemilinearInertiaGenerator
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.Weights.InnerAutomorphisms
+
+namespace AbsoluteGrothendieck.ProPCurveIsomorphisms
+variable (p : ℕ) [Fact p.Prime]
+
+theorem hypotheses_of_localTheoremConverse (hc : CurveSurfaceGroup.CurveGroupLocalTheoremConverse p) : In p :=
+  ⟨W83.genusBound_hypotheses p, DeterminantFactorization.surfaceSubgroupFirstProperty_holds p, W71.etaEmbeddingNaturality_holds p, TowerFormsPoints.towersAtCuspProperties_holds p (W83.genusBound_hypotheses p).w, hc, CurveSurfaceGroup.curveGroupExists_of_kummer p, CurveSurfaceGroup.inertia_image_finite_pGroup p,
+    CurveSurfaceGroup.semilinear_action_closure_holds p, CurveSurfaceGroup.curve_group_action_holds, CurveSurfaceGroup.fr_mk p (CurveSurfaceGroup.inertia_image_finite_pGroup p), CurveSurfaceGroup.innerAutomorphisms_holds, PuncturedLineInertia.proPPadicPowers_holds₂ p⟩
+theorem anyGenus_localTheorem : L1.L1c p := W83.local_theorem_of_towerHasBranchPoint p (W82.towerHasBranchPoint_holds₂ p)
+
+end AbsoluteGrothendieck.ProPCurveIsomorphisms

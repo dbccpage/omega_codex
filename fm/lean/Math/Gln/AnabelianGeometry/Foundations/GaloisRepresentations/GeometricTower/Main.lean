@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.FromPlacesAndOrder
+import Gln.AnabelianGeometry.Foundations.LocalFields.SquareRoots.Main
+import Gln.AnabelianGeometry.Foundations.Curves.PlacesAbove.Main
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots
+
+theorem existsTowerSetup_holds : PadicSections.G.FunctionFieldLFunctionRoots.ExistsTowerSetup :=
+  existsTowerSetup_of2 placesOverFiniteNonempty_holds existsIntegralOrder_holds
+
+end FunctionFieldLFunctionRoots
+end G
+end PadicSections

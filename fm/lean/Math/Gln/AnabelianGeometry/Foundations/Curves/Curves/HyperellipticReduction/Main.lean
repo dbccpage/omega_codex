@@ -1,0 +1,45 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPlaces.PointOfPlace
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticUniformizers.Main
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPlaces.PlaceAtPointExists
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticDivisors.Main
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticConstantFunctions.OneSimplePole
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticConstantFunctions.GenusManySimplePoles
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticRiemannRoch.LowerBound
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticReduction.ReductionOfPlaces
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticReduction.DivisorReduction
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticReduction.ReductionOfClasses
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticReduction.EffectiveDivisorUnique
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticReduction.Smoothness
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticReduction.ResidueFieldAlgebraicallyClosed
+import Gln.AnabelianGeometry.Foundations.HyperellipticJacobian.GaussValuation.Main
+import Gln.AnabelianGeometry.Foundations.HyperellipticJacobian.KernelPoints.Existence
+import Gln.AnabelianGeometry.Foundations.HyperellipticJacobian.ReductionKernel.TorsionFree
+import Gln.AnabelianGeometry.Foundations.HyperellipticJacobian.ReductionKernel.CoordinateBound
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPicardDivisibility.TorsionAtAlgebraicPoints
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPicardDivisibility.ExtensionOfPlaces
+
+noncomputable section
+
+namespace PadicSections
+namespace K
+namespace S1DoneA
+
+universe u
+
+open PadicSections.K.HyperellipticRiemannBound PadicSections.K.ChevalleyPlaceExtension
+
+theorem fOne : ConstantOfOneSimplePole.{u} := constantOfOneSimplePole_of placeAtSomeChartPoint_holds hyperellipticUniformizers_holds curvePointHasPlace_holds curvePointPlaceUnique_holds hyperellipticPlaceDegreeOne_holds hyperellipticDivisorExistsUnique_holds hyperellipticPrincipalDegreeZero_holds
+theorem fGen : ConstantOfGenericSimplePoles.{u} := constantOfGenericSimplePoles_of placeAtSomeChartPoint_holds hyperellipticUniformizers_holds curvePointHasPlace_holds curvePointPlaceUnique_holds hyperellipticPlaceDegreeOne_holds hyperellipticDivisorExistsUnique_holds hyperellipticPrincipalDegreeZero_holds
+theorem uniq : S1Uniq.{u} := S1Uniq_of fOne fGen
+theorem divisor_reduction_of_local_inequality (hLoc : ReducedOrderSumInequality.{u}) : DivisorOfReductionEqReducedDivisor.{u} := divisorOfReductionEqReducedDivisor_of hLoc placeReductionUnique₂_holds oneAndYLinearIndependent_holds hyperellipticDivisorExistsUnique_holds hyperellipticPrincipalDegreeZero_holds
+theorem red (hLoc : ReducedOrderSumInequality.{u}) : ClassReductionExists.{u} := classReductionExists_of_place_reduction (divisor_reduction_of_local_inequality hLoc) placeReductionExists_holds placeReductionUnique₂_holds hyperellipticDivisorExistsUnique_holds
+theorem inj (hLZ : PadicSections.J.S1LinZ.{u}) : ReductionInjectiveOnTorsion.{u} := PadicSections.J.reductionKernel_torsionFree_of_placeUnique PadicSections.J.S1Exist_holds hLZ curvePointPlaceUnique_holds curvePointHasPlace_holds goodReductionSmooth_holds
+theorem n1 (hLZ : PadicSections.J.S1LinZ.{u}) : ClassNormLeDiscDifferences.{u} := PadicSections.J.classNormLeDiscDifferences_of_linear PadicSections.J.S1Exist_holds hLZ
+theorem torsion_at_algebraic_points (hLoc : ReducedOrderSumInequality.{u}) (hLZ : PadicSections.J.S1LinZ.{u}) : TorsionAtAlgebraicPoints.{u} := torsionAtAlgebraicPoints_of (red hLoc) (inj hLZ)
+
+end S1DoneA
+end K
+end PadicSections
+
+end

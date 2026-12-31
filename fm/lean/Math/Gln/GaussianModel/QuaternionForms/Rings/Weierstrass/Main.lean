@@ -1,0 +1,3 @@
+import Gln.GaussianModel.QuaternionForms.Rings.Weierstrass.Preparation
+import Gln.GaussianModel.QuaternionForms.Rings.Weierstrass.SeveralVariables
+import Gln.GaussianModel.QuaternionForms.Rings.Weierstrass.Perturbation

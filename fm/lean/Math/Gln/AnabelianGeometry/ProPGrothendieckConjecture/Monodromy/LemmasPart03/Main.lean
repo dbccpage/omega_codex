@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part11.MainResults.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part15
+
+namespace ProPGrothendieck.MonodromyTensorLemmas.E.B
+theorem z_ep : LayerRootLemma2 := layerRootLemma2_of (p2_of (ProPGrothendieck.MarkedExtensions₂.B.wk_of ProPGrothendieck.MarkedExtensions₂.L.weightsOnCurve_holds) wp_holds) ProPGrothendieck.MotivicMarkedExtensions.T1.K.uniformApprox_holds
+theorem mainResults_lemma3 : NoInvariantClass := noInvariantClass_of_cyclotomic_infinite_order ProPGrothendieck.MotivicMarkedExtensions.sh_holds (ProPGrothendieck.SO.N.finiteOrbits_s1_holds (ProPGrothendieck.SO.N.exists_pow_small_automorphism ProPGrothendieck.SO.A.affine_first_preliminary) ProPGrothendieck.SO.FiniteOrbits₃.z_s1) ProPGrothendieck.SO.FiniteOrbits₃.graphOfOrthogonalFamily_holds (ProPGrothendieck.MotivicMarkedExtensions.CurveAtEachPlace.Z.exists_not_isOfFinOrder_cyclotomicCharacter @ProPGrothendieck.IR.exists_not_isOfFinOrder_cyclotomicCharacter_subPadic ProPGrothendieck.MotivicMarkedExtensions.X.numberField_prime_aux_property)
+theorem en_pre (t3 : T3) : MonodromyFinalStatementVariant := monodromy_final_of_lemmas ProPGrothendieck.MotivicMarkedExtensions.T1.Top.c1_head.1 (layer_action_of_root_lemmas (layerActionLemma4_of mainResults_lemma3 ProPGrothendieck.MotivicMarkedExtensions.W.g1_of ProPGrothendieck.MotivicMarkedExtensions.CurveAtEachPlace.gc_holds ProPGrothendieck.MotivicMarkedExtensions.IrreducibleMotivesCurve.z_ne) layerRootLemma1_holds z_ep (monodromy_lemma_of_complex_embedding (fun p _ => (ProPGrothendieck.MarkedExtensions₂.M.nonempty_Qb_ringEquiv_complex p).map (·.toRingHom)) (ProPGrothendieck.MotivicMarkedExtensions.X.xa_of ProPGrothendieck.MeasureValuedCocycles.places_lemma_one_holds)) t3 (layer_root_lemma_three_of_aux t3)
+  (ProPGrothendieck.MotivicMarkedExtensions.T1.K.lo_of ProPGrothendieck.MotivicMarkedExtensions.T1.t1e_sq_holds)) ab_holds layerRootLemma1_holds z_ep formalLine_statement_holds ProPGrothendieck.MotivicMarkedExtensions.T1.K.inertiaActionStatement_holds (ProPGrothendieck.MotivicMarkedExtensions.T1.K.k_g0 ProPGrothendieck.PlaceModelReduction.L.K.relativeDegree_all) ProPGrothendieck.MotivicMarkedExtensions.T1.K.necessityAuxiliaryStatement_holds
+end ProPGrothendieck.MonodromyTensorLemmas.E.B

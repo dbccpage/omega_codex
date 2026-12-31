@@ -55,7 +55,7 @@ This folder is the primary home for **4** DAG claims (`DERIVED`: 2, `OWED`: 2; s
   - **Lean verification receipt**: `dag/derivations/test_civ/evidence/lean_receipts/witness_independence_verification.json`
   - **Executable Rust checks (1)**: `code/rust/cognitive_warfare/tests/witness_independence.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/test_civ/der_10603_witness_independence.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/test_civ/der_10603_witness_independence.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Aleph/0.3.5.8.0.TestCivWitnessIndependence.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -77,7 +77,7 @@ This folder is the primary home for **4** DAG claims (`DERIVED`: 2, `OWED`: 2; s
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/test_civ/der_10603_witness_independence.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/test_civ/der_10603_witness_independence.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 

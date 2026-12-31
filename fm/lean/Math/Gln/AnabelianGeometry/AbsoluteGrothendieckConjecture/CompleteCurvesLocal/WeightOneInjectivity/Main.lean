@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.WeightOneInjectivity.Reduction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.SurfaceGroupTowers.Forms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalCurves.TreeAndVertexCurves
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusBound.Main
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers.WeightOneInjectivity
+variable {p : ℕ} [Fact p.Prime]
+
+theorem differentialInjective_of_fullTower (hP : PuncturedCurveFullTower p) : DifferentialInjective p :=
+  differentialInjective_of_closure (CrossedProductTowers.closedSurfaceTowers_Gal p) (SmoothCurveNoNode.smoothCurveGroupNoNode_holds p (MarkedGraphOfGroups.nodeGivesBranchPoint_holds₂ p)) (W83.differentialInjective_holds p) hP
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers.WeightOneInjectivity

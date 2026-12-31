@@ -1,0 +1,16 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MainTermExpansion.SeparatedBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MainTermExpansion.RemainderTerms
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MainTermExpansion.DiagonalProduct
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MainTermExpansion.DiagonalTerm
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MainTermExpansion.DiagonalPositivity
+set_option autoImplicit false
+namespace ArtinGaloisProofs.ResidueExpansionBound
+theorem yExp3_of_matchedResidueIdentity (h : ArtinGalois.AutomorphicHeckeAnalysis.MatchedResidueIdentity) : ArtinGalois.AutomorphicHeckeAnalysis.Pl.ExpansionOfRestrictedResidue :=
+  xeJ (separatedBoundImplication_holds h unmatchedResidueSmall_holds) differenceHolomorphic_holds
+theorem yExp3_of_matchedMean_pairFactor_expProduct (h1 : ArtinGalois.AutomorphicHeckeAnalysis.MatchedMeanEqOne) (h2 : ArtinGalois.AutomorphicHeckeAnalysis.PairFactorValueEqResidue) (h3 : ArtinGalois.AutomorphicHeckeAnalysis.ExponentialProductIdentity) : ArtinGalois.AutomorphicHeckeAnalysis.Pl.ExpansionOfRestrictedResidue :=
+  yExp3_of_matchedResidueIdentity (matchedResidueImplication_holds h1 h2 h3)
+theorem yExp3_of_matchedMean_of_pairFactorResidue (h1 : ArtinGalois.AutomorphicHeckeAnalysis.MatchedMeanEqOne) (h2 : ArtinGalois.AutomorphicHeckeAnalysis.PairFactorValueEqResidue) : ArtinGalois.AutomorphicHeckeAnalysis.Pl.ExpansionOfRestrictedResidue :=
+  yExp3_of_matchedMean_pairFactor_expProduct h1 h2 exponentialProductIdentity_holds
+theorem yExp3_of_matchedMeanEqOne (h1 : ArtinGalois.AutomorphicHeckeAnalysis.MatchedMeanEqOne) : ArtinGalois.AutomorphicHeckeAnalysis.Pl.ExpansionOfRestrictedResidue :=
+  yExp3_of_matchedMean_of_pairFactorResidue h1 pairFactorValueEqResidue_holds
+end ArtinGaloisProofs.ResidueExpansionBound

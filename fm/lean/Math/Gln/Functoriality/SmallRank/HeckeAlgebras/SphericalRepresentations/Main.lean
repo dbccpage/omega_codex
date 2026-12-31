@@ -1,0 +1,2 @@
+import Gln.Functoriality.SmallRank.HeckeAlgebras.SphericalRepresentations.CasselmanShalika
+import Gln.Functoriality.SmallRank.HeckeAlgebras.SphericalRepresentations.SatakeParameters

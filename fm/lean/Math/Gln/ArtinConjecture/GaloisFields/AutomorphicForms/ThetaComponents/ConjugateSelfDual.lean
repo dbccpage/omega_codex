@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part21
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ThetaComponents.SplitPlaces
+set_option autoImplicit false
+
+theorem ArtinGalois.ConditionalImplications.periodConjSelfDualOfSmoothness_holds : ArtinGalois.ConditionalImplications.PeriodConjSelfDualOfSmoothness := by
+  unfold ArtinGalois.ConditionalImplications.PeriodConjSelfDualOfSmoothness
+  intro hBr hSm
+  exact ArtinGaloisProofs.PeriodConjugateSelfDual.conjugateSelfDualOfPeriodOfInputs_of_parts hBr ArtinGaloisProofs.PeriodConjugateSelfDual.xSp hSm

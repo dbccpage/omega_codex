@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16773. Recovered claim (low value): mermin_peres_codebase_parity_obstruction_and_noncontextual_audit: Whenever `n_viol ≥ 1` and `p_obs ≥ 1`, the Mermin-Peres parity surcharge `surcharge = 2 * n_viol + 4 * p_obs` satisfies `surcharge ≥ 6` and ` Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5913. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.mermin_peres_codebase_parity_obstruction_and_noncontextual_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "2fc04daf27a02ea801d0cd03fb8e32affcea433c4797f65085b180173b15c850",
+  "statement": "Discharged by DER-16773. Recovered claim (low value): mermin_peres_codebase_parity_obstruction_and_noncontextual_audit: Whenever `n_viol ≥ 1` and `p_obs ≥ 1`, the Mermin-Peres parity surcharge `surcharge = 2 * n_viol + 4 * p_obs` satisfies `surcharge ≥ 6` and ` Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5913. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.mermin_peres_codebase_parity_obstruction_and_noncontextual_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "df99451123b633ed25a15a3cf64c6d7ef0c30c4832fb1251734131bf0b40ab41",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -1,0 +1,21 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.FiniteExtension
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.Unramified
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.EllAdicPower
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.FiniteFibre
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.DecompositionReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.DecompositionImage
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RepresentationPullback.Degree
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem representationPullback_holds : RepresentationPullback :=
+  representationPullback_of_unramified_of_frobenius openSubgroupFixedFunctionField_holds (pullbackUnramified_of_padicCongruenceImageTrivial ladicCongruenceElementEqOne_holds) finitePointsUnderCommonPlace_holds
+    (pullbackFrobeniusAtHit_of_decomposition_of_degree decompositionPreservedAtHit_holds hitDegreePositive_holds)
+
+end G
+end PadicSections

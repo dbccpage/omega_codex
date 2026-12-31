@@ -1,0 +1,53 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.GoodReductionRankOne.Part05
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueExtension.Unramified
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.Main
+import Gln.AnabelianGeometry.Foundations.Curves.PicardTorsion.AllClosedFields
+import Gln.AnabelianGeometry.Foundations.Curves.PicardTorsion.CountableClosedFields
+import Gln.AnabelianGeometry.Foundations.Curves.CuspPlaces.Assembly
+import Gln.AnabelianGeometry.Foundations.Curves.CuspPlaces.Main
+import Gln.AnabelianGeometry.Foundations.Curves.CuspPlaces.FiniteLayer
+import Gln.AnabelianGeometry.Foundations.Curves.CuspPlaces.PlaceComparison
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueFixedField.GenusPreserved
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem grdOne2R1_holds : DecompositionImageCardLe := grdOne2R1_of_unr layerResidueExtensionUnramified_holds
+
+theorem grdOne2R4_holds : GoodReductionGeneraSumEq := grdOne2R4_of_unr layerResidueExtensionUnramified_holds
+
+theorem grdOne2StabF_holds : StableRingGoodOnFiniteLayers := grdOne2StabF_of_unr layerResidueExtensionUnramified_holds
+
+theorem grdOne2GenRes_holds : GoodRingResidueExtension := goodRingResidueExtension_of_unramified grdOne2R4_holds layerResidueExtensionUnramified_holds
+
+theorem grdOne2Abv_holds : GoodRingsAboveInUnramifiedLayer := grdOne2Abv_of_unr layerResidueExtensionUnramified_holds grdOne2GenRes_holds
+
+theorem finiteLayerUniqueGoodReduction_holds : FiniteLayerUniqueGoodReduction :=
+  finiteLayerUniqueGoodReduction_of_hurwitz grdOne2N0_holds unramifiedLayerHurwitz_holds grdOne2Abv_holds goodRingBelowUnramifiedLayer_holds grdOne2R4_holds
+
+theorem grdOne2R5_holds : GaloisLayerUniqueGoodReduction := grdOne2R5_of finiteLayerUniqueGoodReduction_holds
+
+theorem grdOne2Union_holds : ExistsRingGoodOnPositiveGenusLayers := existsRingGoodOnPositiveGenusLayers_of_uniqueReduction grdOne2R5_holds
+
+theorem grdOne2GenEq_holds : LayerGeneraEqual := of_stabF grdOne2StabF_holds
+
+theorem grdOne2CuspFix_holds : CuspGroupReductionFiniteLevel :=
+  cuspFiniteLevel_of_hurwitz_of_genus_eq hurwitzCyclicLayerStep_holds grdOne2GenEq_holds
+
+theorem grdOne2Cusp_holds : ReducedSurjectionCuspGroups := grdOne2Cusp_of_unr layerResidueExtensionUnramified_holds hurwitzCyclicLayerStep_holds
+
+theorem cuspGroupStabilizesResiduePlace_holds : CuspGroupStabilizesResiduePlace :=
+  exists_reducedCuspPlace_of_residueTower (cuspGroupStabilizesResidueFieldPlace_of_layers
+    (cuspGroupLayerStablePlacesFinite_of_bijection grdOne2StabF_holds GrdOne2T1GenRes_holds layer_residue_fixed_places_comparison))
+
+theorem rankOneGoodReduction_of_layerResidueUnramified (hPl : LayerResidueUnramifiedOffPlaces) : RankOneGoodReductionOfPicTorsion :=
+  rankOneGoodReductionOfPicTorsion_of_unramified layerResidueExtensionUnramified_holds hPl
+
+theorem towerGoodReduction_of_layerResidueUnramified (hPl : LayerResidueUnramifiedOffPlaces) : TowerGoodReductionWithCounts :=
+  towerGoodReductionWithCounts_of_picTorsion_of_rankOne (PicardTorsionClosedField.picAll PicardCountableClosedField.picAny) (rankOneGoodReduction_of_layerResidueUnramified hPl) towerGoodReductionOfRankOne_holds
+
+end G
+end PadicSections

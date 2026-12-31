@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SenOperator.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SenOperator.Existence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SenOperator.SectionChange
+
+namespace AbsoluteGrothendieck.ClosedSurfaceClasses.UnconditionalSenOperator
+variable (p : ℕ) [Fact p.Prime]
+
+theorem b0_all_atEveryPrime : SenEigenvalueOnJetsAtOneAtEveryPrime p ∧ SenEigenvalueOfCoboundaryTwistAtEveryPrime p ∧ SenSectionChangeOnKernelAtEveryPrime p ∧ SenSectionChangeOnKoszulVectorsAtEveryPrime p ∧ EquivariantMapCommutesSenOperatorAtEveryPrime p ∧ SenOperatorOnJetEigenvectorsAtEveryPrime p ∧ JetsOfFunctionsAtEveryPrime p ∧ SenMatrixOnSmallerGroupAtEveryPrime p ∧ SenMatrixExists₃AtEveryPrime p ∧ SenMatrixDependsOnGermAtEveryPrime p ∧
+    AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.MarkedGroupDataExist₂AtEveryPrime p ∧
+    (AbsoluteGrothendieck.ClosedSurfaceClasses.L0.ClosedGroupStatementAtEveryPrime p → AbsoluteGrothendieck.ClosedSurfaceClasses.L0.ClosedGroupDataExist₂AtEveryPrime p ∧ AbsoluteGrothendieck.ClosedSurfaceClasses.L0.OneCaseStatementAtEveryPrime p) :=
+  ⟨senEigenvalueOnJetsAtOne_holds_atEveryPrime p, senEigenvalueOfCoboundaryTwist_holds_atEveryPrime p, senSectionChange_holds_atEveryPrime p, senSectionChangeOnKoszulVectors_holds_atEveryPrime p, equivariantMapCommutesSenOperator_holds_atEveryPrime p, senOperatorOnJetEigenvectors_holds_atEveryPrime p, jetsOfFunctions_holds_atEveryPrime p, senMatrixOnSmallerGroup_holds_atEveryPrime p, senMatrixExists_holds_atEveryPrime p, senMatrixDependsOnGerm_holds_atEveryPrime p,
+    b0_upEx_atEveryPrime p, fun h => ⟨b0_Ex_atEveryPrime h, b0_One_atEveryPrime h⟩⟩
+
+end AbsoluteGrothendieck.ClosedSurfaceClasses.UnconditionalSenOperator

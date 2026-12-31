@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.SliceIntegrand.IntegrabilityReduction
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.SliceIntegrand.AbsoluteValueOnSlice
+import Gln.ArtinConjecture.GaloisFields.Adeles.IntegrandMajorant.ArchimedeanBound
+import Gln.ArtinConjecture.GaloisFields.Adeles.IntegrandMajorant.FiniteBound
+import Gln.ArtinConjecture.GaloisFields.Adeles.IntegrandMajorant.ProductIntegrable
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.SD.slice_integrability_holds : ArtinGalois.AutomorphicHeckeAnalysis.SD.MajorantIntegralsOfFubini :=
+  ArtinGalois.AutomorphicHeckeAnalysis.SliceIntegrability.slice_integrability_of_factors ArtinGaloisProofs.SliceKernelIntegral.abs_on_slice_eq_inv_mul_absInf ArtinGalois.AutomorphicHeckeAnalysis.KernelIntegralBounds.kArch_holds ArtinGalois.AutomorphicHeckeAnalysis.KernelIntegralBounds.kFin_holds ArtinGalois.AutomorphicHeckeAnalysis.KernelIntegralBounds.kVol_holds
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.SD.xInt_holds : ArtinGalois.AutomorphicHeckeAnalysis.SD.MajorantIntegralOfFubini := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.SD.MajorantIntegralOfFubini
+  exact fun h => (ArtinGalois.AutomorphicHeckeAnalysis.SD.slice_integrability_holds h).1

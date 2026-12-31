@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ConnectingMap.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ConnectingMap.ProcyclicCharacter
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ConnectingMap.CocycleCoboundary
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.TreeExactnessGluing.CrossedMapGluing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.TreeExactnessGluing.ExactnessModPrimePower
+
+namespace AbsoluteGrothendieck.ProPTreeDecomposition.ConnectingMap
+variable (p : ℕ) [Fact p.Prime]
+
+theorem connectingMapJumps_holds₂ : AbsoluteGrothendieck.ProPTreeDecomposition.ConnectingMapJumps p :=
+  connectingMapJumps_of_stabilizerHomsGlue p (AbsoluteGrothendieck.ProPTreeDecomposition.TreeExactModPrimePower.df_exact_main p) (coboundaryOfRelatorCentralPartZero_holds p) (procyclicCharacterExtension_holds p) AbsoluteGrothendieck.ProPTreeDecomposition.TreeExactModPrimePower.df_glue_main
+end AbsoluteGrothendieck.ProPTreeDecomposition.ConnectingMap

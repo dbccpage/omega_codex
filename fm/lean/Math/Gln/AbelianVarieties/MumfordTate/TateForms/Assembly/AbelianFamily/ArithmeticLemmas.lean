@@ -1,0 +1,10 @@
+import Gln.AbelianVarieties.MumfordTate.TateForms.LocalFields.ApproximationLemmas.PolycircleCoefficientBound
+import Gln.AbelianVarieties.MumfordTate.TateForms.LocalFields.ApproximationLemmas.NewtonIteration
+import Gln.AbelianVarieties.MumfordTate.TateForms.Parts.Part02
+import Gln.AbelianVarieties.MumfordTate.TateForms.LocalFields.ApproximationLemmas.SeparatedSets
+import Gln.AbelianVarieties.MumfordTate.TateForms.LocalFields.ApproximationLemmas.FormCoefficients
+import Gln.AbelianVarieties.MumfordTate.TateForms.LocalFields.ApproximationLemmas.SmallIrreducibleFactor
+import Gln.AbelianVarieties.MumfordTate.TateForms.LocalFields.ApproximationLemmas.Scaling
+import Gln.AbelianVarieties.MumfordTate.TateForms.NumberFields.DegreeOnePrimes.MertensEstimate
+import Gln.AbelianVarieties.MumfordTate.TateForms.NumberFields.DegreeOnePrimes.IdealCounting
+import Gln.AbelianVarieties.MumfordTate.TateForms.NumberFields.DegreeOnePrimes.PrimesInWindow

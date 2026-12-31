@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.LimitSections.RigidForm
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.LimitSections.LimitCocycle
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaAndFrobenius.AbsoluteGaloisGroup.Hermite
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaAndFrobenius.Cyclotomic.FrobeniusPowers
+
+namespace PadicSections
+namespace B
+
+theorem hermiteOpenSubgroupFiniteness_holds : HermiteOpenSubgroupFiniteness := AbsoluteGrothendieck.FrobeniusInertiaGalois.hermiteBoundedIndexSubgroup_holds
+
+theorem frobeniusElementsDensity_holds : FrobeniusElementsDensity := AbsoluteGrothendieck.FrobeniusInertiaGalois.conjugateToFrobeniusPower_holds
+
+theorem sections_unramified_limit_rigid : SectionsUnramifiedLimitRigid :=
+  unramifiedLimitRigidOfParts_holds cocycleDiagonalLimit_holds.{0, 0} twistClassClosed_holds.{0, 0} hermiteOpenSubgroupFiniteness_holds frobeniusElementsDensity_holds
+
+theorem corG (hT : ThmCPure) : SectionsUnramifiedLimit :=
+  sectionsUnramifiedLimitOfParts_holds hT cocycleDiagonalLimit_holds.{0, 0} twistClassClosed_holds.{0, 0} hermiteOpenSubgroupFiniteness_holds frobeniusElementsDensity_holds
+
+end B
+end PadicSections

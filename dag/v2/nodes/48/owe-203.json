@@ -41,10 +41,10 @@
     "N05",
     "N06"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record Unpointed includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.",
-  "statement_sha256": "93bf4e933c4fb33c6e2a05e58368d3cf0a47c5e7fc3b6a02ecc956d5f41188ff",
+  "statement_sha256": "48e9e96b485636848056536928d0d4159c101fd194bc2379cd7a64fbbbcaa11f",
   "status_detail": "SUPPLIED_HOST_TERMS",
   "subjects": [
     {
@@ -70,7 +70,7 @@
     "rationale": "The terms supply a carrier with a free partner map and coverage by one orbit. The record includes involutivity and points to its separate recovery from freeness and coverage.",
     "reviewed_statement_sha256": "93bf4e933c4fb33c6e2a05e58368d3cf0a47c5e7fc3b6a02ecc956d5f41188ff",
     "slug": "free-single-orbit-carrier",
-    "status": "CURRENT",
+    "status": "NEEDS_RE_REVIEW",
     "topic_review": "statement-reviewed"
   },
   "title": "Supplied Unpointed Carrier and Free Single Orbit"

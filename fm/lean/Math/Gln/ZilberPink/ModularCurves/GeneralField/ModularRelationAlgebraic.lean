@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.ZilberPink.ModularCurves.GeneralField.Descent
+import Gln.ZilberPink.ModularCurves.GaloisOrbits.ModularRelationTransport
+import Gln.ZilberPink.ModularCurves.GeneralField.EmbeddingExtension
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace ZilberPinkModularCurves.C
+
+theorem modularRelAlgebraic_holds : ZilberPinkModularCurves.C.ModularRelAlgebraic :=
+  ZilberPinkModularCurves.C.modularRelAlgebraic_of_transport ZilberPinkModularCurves.G.modularRelTransport_holds ZilberPinkModularCurves.C.C1_holds
+
+end ZilberPinkModularCurves.C

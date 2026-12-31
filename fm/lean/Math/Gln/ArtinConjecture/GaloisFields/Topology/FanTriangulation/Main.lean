@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.Triangulation.OrderedFan
+import Gln.ArtinConjecture.GaloisFields.Topology.FanTriangulation.TriangulationOfOrderedFan
+set_option autoImplicit false
+
+theorem ArtinGalois.LoewnerFineOrderedFan.triangulation_of_orderedFan_holds : ArtinGalois.LoewnerFineOrderedFan.NeighbourhoodTriangulationOfOrderedFan := by
+  unfold ArtinGalois.LoewnerFineOrderedFan.NeighbourhoodTriangulationOfOrderedFan
+  exact fun h => ArtinGaloisProofs.FineTriangulationFan.nhdsTriangulation_of_orderedFan h

@@ -1,0 +1,35 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierFamily.OddCharacteristicOfParts
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierCurve.GenericFibre
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierReduction.InertiaActsTrivially
+import Gln.AnabelianGeometry.Foundations.Valuations.RationalFunctionClosure.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierFamily.OpenKernel
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierPlaces.FixedPlaceCount
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierPlaces.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.CharacterSums.Main
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.IsotypicPart.Main
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.IsotypicPart.StableLattice
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.DualOfDivisibleGroup.Main
+import Gln.AnabelianGeometry.Foundations.GroupTheory.DivisibleTorsionGroups.StructureTheorem
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.FiniteInertiaImage.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.HurwitzStatementAlgebraic
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.HurwitzDegreeOne
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.GaloisReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.KrullSeparation
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.InfinitePlace
+import Gln.AnabelianGeometry.Foundations.Valuations.FunctionFieldRamification.Conjugacy
+
+namespace PadicSections
+namespace G
+
+theorem artinSchreierFamilyOddPrime_of_goodReduction (hTF : FrobeniusTraceFormula.TraceFormulaModPrimePower) (hRam : RamificationFromInertia) (hGood : ArtinSchreierGoodReduction) :
+    ArtinSchreierFamilyOddPrime :=
+  artinSchreierFamilyOddPrime_of_fixedPlaces hTF
+    (hurwitz_finiteness_of_affineLine_tame_trivial (affineLine_tame_trivial_of_finite_cover_algebraic (tameCoverFiniteReductionAlgebraic_of_inertia krullClosedSubgroupSeparation_holds valuationRingConjugacy_holds uniquePoleValuationRing_holds hRam)
+      tameCover_affineLine_hurwitz_algebraic_holds))
+    quadraticFamilyCount_holds (of_lat exists_stable_lattice_integralClosure) (dualTateModule_of_structure divisible_primary_structure_card) genericArtinSchreierCurveExists_holds
+    (picTorsionGoodReduction_of_valuationRings hGood ratFuncClosure_valuation_rings) (picTorsionUnramifiedOffInfinity_of_valuationRings hGood ratFuncClosure_valuation_rings) picTorsion_open_stabilizer
+    (ArtinSchreierFixedPlaceCount.main artinSchreier_places)
+
+end G
+end PadicSections

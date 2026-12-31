@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.Foundations.Assembly.UnramifiedCorrespondence.ChebotarevOnCurves
+import Gln.AnabelianGeometry.Foundations.Assembly.UnramifiedCorrespondence.Part06
+import Gln.AnabelianGeometry.Foundations.Assembly.UnramifiedCorrespondence.Part07
+import Gln.AnabelianGeometry.Foundations.Assembly.UnramifiedCorrespondence.Products
+import Gln.AnabelianGeometry.Foundations.Assembly.UnramifiedCorrespondence.BigImage
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CurvesAndFunctionFields.ConstantExtension
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CurvesAndFunctionFields.OpenSubcurve
+namespace PadicSections.G.FunctionFieldLanglands
+open PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution (higherDimensionalFacts_holds equidistributionPlaceCorrespondence_holds cutE_holds)
+theorem ks_holds₂ : CurveSystemFacts := ks_of_asmH higherDimensionalFacts_holds mergeForAll_and_chebotarev_holds
+theorem xRed_holds : SumOfTwistedInductions := ks_holds₂.2.2.2.2.1
+theorem xMin_holds : SimpleSystemTraceIndependence := ks_holds₂.2.2.2.2.2.1
+theorem hOrth_holds : OrthogonalityOnCurve := ks_holds₂.2.2.2.2.2.2.1
+theorem hProd_holds : VirtualProductForAll := product_of_higherDimensionalFacts higherDimensionalFacts_holds ks_holds₂ equidistributionPlaceCorrespondence_holds cutE_holds
+theorem hBig_of : ProductFormulaTraceTheory.DualityForAllSystems → TestCharactersExist := bigImage_of_higherDimensionalFacts higherDimensionalFacts_holds ks_holds₂
+end PadicSections.G.FunctionFieldLanglands

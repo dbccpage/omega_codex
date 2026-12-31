@@ -1,0 +1,5 @@
+import Gln.Functoriality.SmallRank.PadicGroups.IntertwiningOperators.PolynomialFamilies
+namespace SymplecticTransfer
+theorem t5Inv : SymplecticTransfer.IntertwinerInversionObligation := PolynomialSectionFamilies.t5Inv
+theorem gindikinKarpelevich_of_rankOne : SymplecticTransfer.GindikinKarpelevichOfRankOne := PolynomialSectionFamilies.gindikinKarpelevichOfRankOne_holds
+end SymplecticTransfer

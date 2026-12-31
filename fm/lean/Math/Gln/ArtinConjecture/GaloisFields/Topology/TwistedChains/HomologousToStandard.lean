@@ -1,0 +1,89 @@
+import Gln.ArtinConjecture.GaloisFields.Topology.TwistedChains.LatticeComparison
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+open NumberField Matrix MeasureTheory
+open scoped Classical
+noncomputable section
+namespace ArtinGaloisProofs.TwistedSlabComparison
+open ArtinGalois.Z ArtinGalois.FundamentalChainEigenclass ArtinGalois.FundamentalChainRealization ArtinGalois.TwistedCoverLabel ArtinSoluble
+
+def TwistedChainSlabIntegral : Prop := ∀ (K : Type) [Field K] [NumberField K] (N : ℕ) (X : Setup K N)
+  (o : Fin (Fintype.card X.ι) ≃ X.ι) (b : FiniteAdelicGeneralLinear₂ K N) (c : ℝ) (ch : (Fin (Fintype.card X.ι) → X.Z) →₀ ℤ),
+  X.Std → IsFundT X b o c ch →
+  ∀ (D : Set X.Z), X.IsStrictFundamentalDomain D → ∀ f : X.Z → ℂ, (∀ a, ContinuousOn (fun y => f (y, a)) X.cone) →
+    (∀ g z, f (X.vertexAction₂ g z) = f z) → (∀ z, ShortT X b c z → f z = 0) →
+    ∑ σ ∈ ch.support, (ch σ * X.orient o σ : ℤ) *
+      ∫ y in X.openSimplexCone σ ∩ {y | 1 ≤ X.detProduct₂ y * Setup.adet (X.tag σ).out ∧ X.detProduct₂ y * Setup.adet (X.tag σ).out ≤ Real.exp 1},
+        f (y, X.tag σ) * (X.detProduct₂ y : ℂ) ^ (-(N : ℂ)) =
+    ∫ z in X.slab D, f z * (X.detProduct₂ z.1 : ℂ) ^ (-(N : ℂ)) ∂X.μ
+
+theorem sum_sub_supp {T M : Type} [AddCommGroup M] (a b : T →₀ ℤ) (F : T → ℤ → M)
+    (hF : ∀ t x y, F t (x - y) = F t x - F t y) :
+    ∑ σ ∈ (a - b).support, F σ ((a - b) σ) = ∑ σ ∈ a.support, F σ (a σ) - ∑ σ ∈ b.support, F σ (b σ) :=
+  Finsupp.sum_sub_index hF
+
+theorem homChgTw_of (hRZ : ArtinGalois.FactorFourHomologousChains.RelZero4) (hSS : TwistedChainSlabIntegral) : HomChgTw := by
+  intro K _ _ N X o b hS hT
+  obtain ⟨m, hm, hcmp⟩ := latCmp_holds K N b
+  have hκ := kap_pos X b
+  set κ := Setup.adet b ^ ((1 : ℝ) / (N * Fintype.card X.Φ)) with hκdef
+  have hN : (0 : ℝ) < N := by exact_mod_cast X.pos
+  have hm1 : (0 : ℝ) < m := by exact_mod_cast hm
+  have hm2 : (0 : ℝ) < (m : ℝ) ^ 2 := by positivity
+  refine ⟨min (1 / (4 * N)) (κ / (4 * N * (m : ℝ) ^ 2)), by positivity, ?_⟩
+  intro c e ch ch' hc0 hc he0 he hc1 he1 hF hsmT hF' hsm'
+  have hc' : (0 : ℝ) < 1 / (4 * N) := by positivity
+  have hc'2 : (1 : ℝ) / (4 * N) < 1 / (2 * N) := one_div_lt_one_div_of_lt (by positivity) (by linarith)
+  have hec : e ≤ 1 / (4 * N) := (lt_of_lt_of_le he (min_le_left _ _)).le
+  have hmc : (m : ℝ) ^ 2 * c < 1 / (4 * N) * κ := by
+    have h1 := (lt_div_iff₀ (by positivity)).1 (lt_of_lt_of_le hc (min_le_right _ _))
+    have e1 : 1 / (4 * (N : ℝ)) * κ = κ / (4 * N) := by ring
+    rw [e1, lt_div_iff₀ (by positivity)]
+    nlinarith
+  have hm0 : (m : K) ≠ 0 := Nat.cast_ne_zero.2 hm.ne'
+  have hlen : ∀ z v, twistedNormalizedLength X b z v < c → X.scaleFreeLength z ((m : K) • v) < 1 / (4 * N) := by
+    intro z v h
+    rw [twistedNormalizedLength_eq'] at h
+    rw [scaleFreeLength_nsmul]
+    have h2 : ((m : ℝ) ^ 2 * X.scaleFreeLength z v) * κ < 1 / (4 * N) * κ := by
+      have := mul_lt_mul_of_pos_left h hm2
+      nlinarith
+    exact lt_of_mul_lt_mul_right h2 hκ.le
+  have hshort : ∀ z, ShortT X b c z → X.Short (1 / (4 * N)) z := by
+    rintro z ⟨v, hv0, hlat, hl⟩
+    exact ⟨(m : K) • v, smul_ne_zero hm0 hv0, hcmp _ _ hlat, hlen z v hl⟩
+  have hshort' : ∀ z, X.Short e z → X.Short (1 / (4 * N)) z := by
+    rintro z ⟨v, hv0, hlat, hl⟩
+    exact ⟨v, hv0, hlat, lt_of_lt_of_le hl hec⟩
+  have hbdc : ∀ s, IsTwistedBoundarySimplex X b c s → X.Bdc (1 / (4 * N)) s := by
+    rintro s ⟨a, ha, v, hv0, hlat, hy⟩
+    exact ⟨a, ha, (m : K) • v, smul_ne_zero hm0 hv0, hcmp _ _ hlat, fun y hy' => hlen _ v (hy y hy')⟩
+  have hbdc' : ∀ s, X.Bdc e s → X.Bdc (1 / (4 * N)) s := by
+    rintro s ⟨a, ha, v, hv0, hlat, hy⟩
+    exact ⟨a, ha, v, hv0, hlat, fun y hy' => lt_of_lt_of_le (hy y hy') hec⟩
+  obtain ⟨hF1, hF2, hF3⟩ := hF
+  obtain ⟨hF1', hF2', hF3'⟩ := hF'
+  have hsupp : ∀ σ ∈ (ch - ch').support, σ ∈ ch.support ∨ σ ∈ ch'.support := fun σ hσ =>
+    Finset.mem_union.1 (Finsupp.support_sub hσ)
+  obtain ⟨P, R, hP, hR, hid⟩ := hRZ K N X o (1 / (4 * N)) (ch - ch') hS hc' hc'2
+    (fun σ hσ => by
+      rcases hsupp σ hσ with h | h
+      · exact ⟨(hF1 σ h).1, (hF1 σ h).2, (smallT_iff X b σ (hF1 σ h).1).1 (hsmT σ h)⟩
+      · exact ⟨(hF1' σ h).1, (hF1' σ h).2, hsm' σ h⟩)
+    (fun e' f hfi hfB => by
+      refine (sum_sub_supp ch ch' (fun σ x => x * ∑ k : Fin (Fintype.card X.ι - 1 + 1),
+        (-1) ^ k.val * f (fun a => σ (e' ▸ k.succAbove a))) (fun _ _ _ => sub_mul _ _ _)).trans ?_
+      rw [hF2 e' f hfi (fun t ht => hfB t (hbdc _ ht)), hF2' e' f hfi (fun t ht => hfB t (hbdc' _ ht)), sub_zero])
+    (fun D₀ hD₀ f hfc hfi hfs => by
+      refine (sum_sub_supp ch ch' (fun σ x => ((x * X.orient o σ : ℤ) : ℂ) *
+        ∫ y in X.openSimplexCone σ ∩ {y | 1 ≤ X.detProduct₂ y * Setup.adet (X.tag σ).out ∧ X.detProduct₂ y * Setup.adet (X.tag σ).out ≤ Real.exp 1},
+          f (y, X.tag σ) * (X.detProduct₂ y : ℂ) ^ (-(N : ℂ))) (fun _ _ _ => by push_cast; ring)).trans ?_
+      rw [hSS K N X o b c ch hS ⟨hF1, hF2, hF3⟩ D₀ hD₀ f hfc hfi (fun z hz => hfs z (hshort z hz)),
+        hF3' D₀ hD₀ f hfc hfi (fun z hz => hfs z (hshort' z hz)), sub_self])
+  refine ⟨1 / (4 * N), P, R, hc'2, hP, hR, fun f hf => ?_⟩
+  have h1 := hid f hf
+  have h2 := sum_sub_supp ch ch' (fun σ x => (x : ℂ) * f σ) (fun _ _ _ => by push_cast; ring)
+  rw [h2] at h1
+  linear_combination h1
+
+end ArtinGaloisProofs.TwistedSlabComparison

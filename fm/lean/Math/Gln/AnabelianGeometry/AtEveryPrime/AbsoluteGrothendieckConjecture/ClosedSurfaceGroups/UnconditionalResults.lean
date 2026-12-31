@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.UnconditionalResults
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Results
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem
+open AbsoluteGrothendieck.CompleteCurveLocalTheorem.L0 AbsoluteGrothendieck.ClosedSurfaceGroupGalois
+variable (p : ℕ) [Fact p.Prime]
+
+theorem classHypotheses_holds_atEveryPrime : ClassHypothesesAtEveryPrime p :=
+  ⟨closedSurface_existence_atEveryPrime p, closedSurface_classesOfPoint_atEveryPrime p, cuspStatement_holds₂_atEveryPrime p, closedSurface_kernelClassesInvariant_atEveryPrime p, closedSurface_stepsExist_atEveryPrime p, closedSurface_stepProperties_atEveryPrime p, familyContainsLevel_holds₂_atEveryPrime p, closedSurface_transportPreservesMultiplicity_atEveryPrime p, closedSurface_transportsAndPairsExist_atEveryPrime p,
+    closedSurface_etaComponentsGrowthBound_atEveryPrime p, Up.up_Ex_atEveryPrime p, Up.markedGroups_classesOfPoint_atEveryPrime p⟩
+
+theorem closed_surface_point_statement_holds_atEveryPrime : SectionGivesBlockAtEveryPrime p := completeCurveLocalTheorem_Pt_atEveryPrime (classHypotheses_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem

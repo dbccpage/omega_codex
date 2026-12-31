@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.Foundations.MagnusExpansion.RankThreeAssembly
+import Gln.AnabelianGeometry.Foundations.MagnusExpansion.SurfaceFiltration
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.AdaptedLetters.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.LinearData.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.NormalForm.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolExistence.Generators
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolFiltration.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolExistence.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolExistence.Divisibility
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolExistence.Coefficients
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.AdaptedNormalWords.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolAction.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolAction.ActionOnLetters
+
+namespace PadicSections
+namespace MagnusFiltration
+
+theorem surf3M : RankThreeSurfaceWords :=
+  s3glue PadicSections.MagnusRankThree.s3adapt PadicSections.MagnusRankThree.rankThreeLinearData_holds PadicSections.MagnusRankThree.rankThreeNormalForms_holds s2Step (PadicSections.MagnusRankThree.rankThreeSymbolExists_of_dvd_of_coeff PadicSections.MagnusRankThree.stepAbelianizationDvd_holds PadicSections.MagnusRankThree.stepSymbolCoeff_holds PadicSections.MagnusRankThree.adaptedNormalWords_holds) (PadicSections.MagnusRankThree.s3genC s2Step) PadicSections.MagnusRankThree.s3filt (PadicSections.MagnusRankThree.s3actC PadicSections.MagnusRankThree.s3actT)
+
+end MagnusFiltration
+end PadicSections

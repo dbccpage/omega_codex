@@ -1,3 +1,5 @@
+mod common;
+
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
@@ -82,7 +84,7 @@ const SUITES: &[(&str, usize, usize)] = &[
 ];
 
 fn root() -> &'static Path {
-    Path::new(env!("CARGO_MANIFEST_DIR")).ancestors().nth(3).unwrap()
+    Path::new(env!("CARGO_MANIFEST_DIR")).ancestors().nth(4).unwrap()
 }
 
 fn read(n: &Note) -> Vec<u8> {
@@ -193,7 +195,8 @@ fn read_and_bind_m21() {
     assert_eq!(SUITES.iter().map(|&(_, _, old)| old).sum::<usize>(), 99);
 
     let root = root();
-    assert!(root.join("fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean").is_file());
+    assert!(common::ported_lean(&root, "BoundedLoss.lean").is_some_and(|p| p.is_file()));
+    assert!(common::ported_lean(&root, "WeightedProfileDefect.lean").is_none());
     assert!(!root.join("lean4/CognitiveWarfare/Source/WeightedProfileDefect.lean").exists());
     // Distinguish genuine absence from a dangling link or a metadata error.
     assert!(matches!(
@@ -201,10 +204,10 @@ fn read_and_bind_m21() {
         Err(e) if e.kind() == std::io::ErrorKind::NotFound
     ));
     for f in src.keys() {
-        assert!(root.join("code/rust/cognitive_warfare").join(f).is_file(), "source: {f}");
+        assert!(root.join("experiments/002_cognitive_warfare_and_asi/code/cogops_rust").join(f).is_file(), "source: {f}");
     }
     for f in tests.keys() {
-        assert!(root.join("code/rust/cognitive_warfare/tests").join(f).is_file(), "test: {f}");
+        assert!(root.join("experiments/002_cognitive_warfare_and_asi/code/cogops_rust/tests").join(f).is_file(), "test: {f}");
     }
 }
 

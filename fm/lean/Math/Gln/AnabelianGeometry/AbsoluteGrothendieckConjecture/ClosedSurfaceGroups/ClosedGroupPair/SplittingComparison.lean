@@ -1,0 +1,36 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Notation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.ClosedGroupPair.Basic
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.W72
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights
+  AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 Filter Topology
+noncomputable section
+
+section
+variable {CC : Type} [NontriviallyNormedField CC] [CharZero CC] {h R : ℕ}
+variable {p : ℕ} [Fact p.Prime]
+end
+
+variable (p : ℕ) [Fact p.Prime]
+
+def StepEx_Top : Prop := ClosedGroupDataExist p → EmbeddingStatement p → TransportsAndPairsExist p → StepsExist p
+
+end
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.W72
+end
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.TransportRankOne
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.GaussFields.LogDerivativeLimits AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights
+  AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.FreeProPHodgeTateWeights.B AbsoluteGrothendieck.SenOperatorDepthTwo.E AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 Filter Topology
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+def Pair_Of : Prop := ClosedGroupDataExist p → EmbeddingStatement p → ClassesOfPoint p → StepProperties p → GaussFieldAbelConverse.TateTwistH1VanishingCp → TransportPreservesMultiplicity p → TransportsAndPairsExist p
+
+end
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.TransportRankOne
+end

@@ -1,0 +1,24 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.LFunctions.ModEllCongruence.Reduction
+import Gln.AnabelianGeometry.Foundations.LinearAlgebra.TraceIdentities.CharpolyFromTraces
+import Gln.AnabelianGeometry.Foundations.LFunctions.DivisibilityModPrime.CharpolyLinearAlgebra
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.CharacterPullback.Main
+import Gln.AnabelianGeometry.Foundations.LFunctions.ModEllCongruence.Transport
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FourPuncturedLine.RootMain
+import Gln.AnabelianGeometry.Foundations.LFunctions.ModEllCongruence.FromModEll
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.DivisorClasses.AutomorphismsPreserveDegree
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace LFunctionModPrime
+
+theorem lPolynomialComparisonModPrime_of_trace_kummer_residue (ht : GeometricTraceStatement) (hk : KummerDescription) (hr : FrobeniusPowerResidueInclusion) : SUnitExceptionalSet.LPolynomialComparisonModPrime :=
+  lPolynomialComparisonModPrime_of_hypotheses PadicSections.B.placeDegreeAutInvariant_holds.{0} hk (one_of_cut alg_holds ht) hr sideLin_holds
+    (pull_of TameCoverOfLine.openNormalSubgroupTameQuotient_holds TameCoverOfLine.rootsMemTameExtension_holds) trans_holds LPolynomialComparison.ramifiedSUnitLPolynomialBound_holds CharacterLPolynomial.genusEx_holds
+    CharacterLPolynomial.line_holds SUnitExceptionalSet.baUnit_holds
+
+end LFunctionModPrime
+end G
+end PadicSections

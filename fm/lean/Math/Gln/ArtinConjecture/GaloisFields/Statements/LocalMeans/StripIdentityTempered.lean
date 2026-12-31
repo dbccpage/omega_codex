@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalMeans.StripIdentityRank
+import Gln.ArtinConjecture.GaloisFields.Statements.GammaFactors.UnramifiedGamma
+import Gln.ArtinConjecture.GaloisFields.Statements.EpsilonFactors.Unramified
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.StripIdentityTemperedGeneric
+def XStripId9c : Prop := ArtinGalois.AutomorphicHeckeAnalysis.LocalMeanUniquenessFixedData.ParGen → ArtinGalois.AutomorphicHeckeAnalysis.UnramifiedGammaFactor.GamUnr2 → ArtinGalois.AutomorphicHeckeAnalysis.UnramifiedEpsilonTempered.TemperedIsGeneric → ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.RootsPt →
+  ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.RootBd → ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.ExpId → ArtinGalois.AsaiFamilyMasses.SatakeBoundAndDual → ArtinGalois.AutomorphicHeckeAnalysis.LocalValueStripIdentity.StripId9
+end ArtinGalois.AutomorphicHeckeAnalysis.StripIdentityTemperedGeneric

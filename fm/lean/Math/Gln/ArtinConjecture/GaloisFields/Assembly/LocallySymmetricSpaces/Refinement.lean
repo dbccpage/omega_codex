@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RelativeHomology.Subdivision
+import Gln.ArtinConjecture.GaloisFields.Topology.Subdivision.Refinement
+import Gln.ArtinConjecture.GaloisFields.Topology.Subdivision.FaceOrbitSplitting
+import Gln.ArtinConjecture.GaloisFields.Topology.Subdivision.Main
+set_option autoImplicit false
+noncomputable section
+theorem ArtinGalois.FactorFourRefinement.refine4_holds : ArtinGalois.FactorFourRefinement.Refine4 :=
+  ArtinGalois.FactorFourRefinement.refine4J_holds ArtinGalois.FactorFourRefinement.faceSplit_holds ArtinGalois.FactorFourRefinement.subCore_holds

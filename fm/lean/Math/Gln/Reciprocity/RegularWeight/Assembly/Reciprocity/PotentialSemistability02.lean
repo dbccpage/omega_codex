@@ -1,0 +1,7 @@
+import Gln.Reciprocity.RegularWeight.Assembly.Reciprocity.TotallyRealCharacters
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.Automorphy.RankTwoGeometric
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.NonPolarizable.LevelsAndLattices
+namespace RegularReciprocity.ReciprocityAssembly₂
+open St
+theorem galoisRepPotSemistable_of (l3 : GaloisRepExistsAlmostEverywhere) (g : NonPolarizableAndCovers.J.AutomorphicPotSemistableCM) : GaloisRepPotSemistable := PotentiallySemistableGeometric.galoisRepPotSemistable_of₂ basic hodge w0Laws w0Calc w0Skel l3 g
+end RegularReciprocity.ReciprocityAssembly₂

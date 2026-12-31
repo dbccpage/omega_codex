@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.Statement
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.ScalarAction
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.KummerCore
+
+namespace PadicSections
+namespace Y
+
+theorem wildCharacterTheorem_holds : WildCharacterTheorem := wildCharacterTheorem_of_kummerBound primitiveScalarLogarithm_holds kummerBound_from_reciprocity
+
+end Y
+end PadicSections

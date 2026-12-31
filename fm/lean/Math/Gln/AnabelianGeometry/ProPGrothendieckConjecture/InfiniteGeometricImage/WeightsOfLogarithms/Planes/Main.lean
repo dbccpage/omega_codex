@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.Planes.PlaneFromVector
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.GradedFrames.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.GradedFrames.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.GradedFrames.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.GradedFrames.Frame
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.GradedFrames.LowestPartKernel
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.GradedFrames.ChangeOfBasis
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.DerivedGroup.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.GenericPoint.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.WeightsOfLogarithms.FormalLine.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LogarithmWeights.UniversalCocycles
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LogarithmWeights.Steps.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LogarithmWeights.EchelonForm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LogarithmWeights.Steps.Part13
+
+namespace ProPGrothendieck.SO.F
+theorem t4_holds : T4 :=
+  have st := P.st_of P.saturatedStableFree_holds
+  have g := g1_of P.existsEigenbasis_holds st
+  have t := gt_of P.existsEigenbasis_holds st
+  t4_of VirtuallySolubleAction.nodalCurveReduction_holds₇ (P.ev_of VirtuallySolubleAction.nodalCurveReduction_holds₇) (auxiliary_claim_of_inputs residueMapsRaiseWeight_holds g t sq_of) (secondPlaneStatement_of_secondPlaneAtGoodPoint residueMapsRaiseWeight_holds g t (secondPlaneAtGoodPoint_of_gradedCohomologyBasis t sq_of)) fd_holds (go_of formalLine_statement_holds) P.l3_holds
+end ProPGrothendieck.SO.F

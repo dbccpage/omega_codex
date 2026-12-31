@@ -66,7 +66,7 @@ const ROWS: [Row; 12] = [
 ];
 
 fn root() -> &'static Path {
-    Path::new(env!("CARGO_MANIFEST_DIR")).ancestors().nth(3).unwrap()
+    Path::new(env!("CARGO_MANIFEST_DIR")).ancestors().nth(4).unwrap()
 }
 
 fn read(path: &Path) -> Vec<u8> {
@@ -138,17 +138,17 @@ struct Archive {
 
 const ARCHIVES: [Archive; 3] = [
     Archive {
-        src: "code/rust/cognitive_warfare/economics_benchmark/files.rs",
+        src: "experiments/002_cognitive_warfare_and_asi/code/cogops_rust/economics_benchmark/files.rs",
         slot: Slot::Protocol,
         refs: &[EP],
     },
     Archive {
-        src: "code/rust/cognitive_warfare/longitudinal/archive.rs",
+        src: "experiments/002_cognitive_warfare_and_asi/code/cogops_rust/longitudinal/archive.rs",
         slot: Slot::NativeList,
         refs: &[LP, README],
     },
     Archive {
-        src: "code/rust/cognitive_warfare/ranking_campaign/archive.rs",
+        src: "experiments/002_cognitive_warfare_and_asi/code/cogops_rust/ranking_campaign/archive.rs",
         slot: Slot::Protocol,
         refs: &[RP],
     },

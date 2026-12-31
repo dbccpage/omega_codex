@@ -1,0 +1,179 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.CrossedProductTowers.Notation.Part02
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.CrossedProductTowers.SurfaceGroupClasses.Statement
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.CrossedProductTowers.LevelTower.ZeroExponentPoints
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.CrossedProductTowers.CompleteCurveTowers.Defs
+
+section
+
+namespace AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.LevelTower.Cl
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+noncomputable section
+open Classical
+variable {p : ℕ} [Fact p.Prime] {X : Ctx p} {A : Arith X.toBase} (Φ : Fam A)
+
+theorem cl_atlim (l : ℕ) (x : Φ.I l) (a : Φ.J 0) (y : Φ.J l → Φ.C 0) (hA : Φ.PointTendsTo₂ l x y)
+    (hy : y (Φ.ι0 l a) = 1) (j : Φ.J l) (b : Φ.J 0) :
+    Tendsto (fun t => Φ.Y l x t j b) NonprincipalUltrafilter (𝓝 (Φ.φ0 l (Φ.LevelZeroCoords (Φ.ancestorZero l x) a b * y j))) := by
+  have h1 := hA b j (Φ.ι0 l a)
+  rw [hy, map_one] at h1
+  have h2 := (cl_lim Φ l x a b).mul_const (Φ.φ0 l (y j))
+  have h3 := h1.add h2
+  rw [zero_add, ← map_mul] at h3
+  refine h3.congr fun t => ?_
+  ring
+
+theorem E0_ancestorZero_eq_mul₂ (l : ℕ) (x : Φ.I l) (a : Φ.J 0) (y : Φ.J l → Φ.C 0) (hA : Φ.PointTendsTo₂ l x y)
+    (hy : y (Φ.ι0 l a) = 1) (j b : Φ.J 0) :
+    Φ.LevelZeroCoords (Φ.ancestorZero l x) j b = Φ.LevelZeroCoords (Φ.ancestorZero l x) a b * y (Φ.ι0 l j) :=
+  (Φ.φ0 l).injective (tendsto_nhds_unique (cl_lim Φ l x j b) (cl_atlim Φ l x a y hA hy (Φ.ι0 l j) b))
+
+theorem cl_E_R1 (hI : In p) (x : Φ.I 0) : ∃ (r : Φ.C 0) (F : Φ.J 0 → Φ.C 0), r ≠ 0 ∧ F ≠ 0 ∧
+    ∀ j k, Φ.LevelZeroCoords x j k = r * F j * F k := by
+  obtain ⟨⟨r, yv, hr, he⟩, -⟩ := hI.r1 X (Φ.M 0) (Φ.z 0) (Φ.full 0) Φ.lev0 _ (zeroExponentPoints_x0 Φ x)
+  have hE : ∀ j k, Φ.LevelZeroCoords x j k = r * (Φ.z 0).G.frm ((Φ.z 0).c j) yv * (Φ.z 0).G.frm ((Φ.z 0).c k) yv := by
+    intro j k
+    show (Φ.z 0).G.frm ((Φ.z 0).c j) (fun i => (Φ.z 0).eta (Φ.x0 x) i k) = _
+    simp only [he]
+    exact cl_frm_smul _ _ _ _ _
+  refine ⟨r, _, hr, ?_, hE⟩
+  intro h0
+  apply eta_x0_ne_zero₂ Φ x
+  funext i k
+  rw [he]
+  have : (Φ.z 0).G.frm ((Φ.z 0).c k) yv = 0 := congrFun h0 k
+  rw [this, mul_zero]; rfl
+
+theorem cl_Eaa (hI : In p) (l : ℕ) (x : Φ.I l) (a : Φ.J 0) (y : Φ.J l → Φ.C 0) (hA : Φ.PointTendsTo₂ l x y)
+    (hy : y (Φ.ι0 l a) = 1) : Φ.LevelZeroCoords (Φ.ancestorZero l x) a a ≠ 0 := by
+  intro h0
+  obtain ⟨r, F, hr, hF, hE⟩ := cl_E_R1 Φ hI (Φ.ancestorZero l x)
+  have hFa : F a = 0 := by
+    rw [hE] at h0
+    have : r * (F a * F a) = 0 := by rw [← h0]; ring
+    rcases mul_eq_zero.mp this with h | h
+    · exact absurd h hr
+    · exact mul_self_eq_zero.mp h
+  apply hF
+  funext j
+  have h1 := E0_ancestorZero_eq_mul₂ Φ l x a y hA hy j j
+  rw [hE, hE a j, hFa] at h1
+  simp only [mul_zero, zero_mul] at h1
+  have : r * (F j * F j) = 0 := by rw [← h1]; ring
+  rcases mul_eq_zero.mp this with h | h
+  · exact absurd h hr
+  · exact mul_self_eq_zero.mp h
+
+theorem cl_atuniq (hI : In p) (l : ℕ) (x : Φ.I l) (a : Φ.J 0) (y : Φ.J l → Φ.C 0) (hA : Φ.PointTendsTo₂ l x y)
+    (hy : y (Φ.ι0 l a) = 1) (y' : Φ.J l → Φ.C 0) (hA' : Φ.PointTendsTo₂ l x y') (hy' : y' (Φ.ι0 l a) = 1) : y' = y := by
+  funext j
+  have h1 := (Φ.φ0 l).injective (tendsto_nhds_unique (cl_atlim Φ l x a y hA hy j a) (cl_atlim Φ l x a y' hA' hy' j a))
+  exact (mul_left_cancel₀ (cl_Eaa Φ hI l x a y hA hy) h1).symm
+
+theorem at_zero_ancestorZero (l : ℕ) (x : Φ.I l) (a : Φ.J 0) (y : Φ.J l → Φ.C 0) (hA : Φ.PointTendsTo₂ l x y)
+    (hy : y (Φ.ι0 l a) = 1) : Φ.PointTendsTo₂ 0 (Φ.ancestorZero l x) fun j => y (Φ.ι0 l j) := by
+  intro b j j'
+  simp only [Y_level_zero_eq_E0₂, show Φ.φ0 0 = RingHom.id _ from rfl, RingHom.id_apply]
+  have : Φ.LevelZeroCoords (Φ.ancestorZero l x) j b * y (Φ.ι0 l j') - Φ.LevelZeroCoords (Φ.ancestorZero l x) j' b * y (Φ.ι0 l j) = 0 := by
+    rw [E0_ancestorZero_eq_mul₂ Φ l x a y hA hy j b, E0_ancestorZero_eq_mul₂ Φ l x a y hA hy j' b]; ring
+  rw [this]
+  exact tendsto_const_nhds
+
+theorem cl_atpar (l : ℕ) (x' : Φ.I (l + 1)) (y' : Φ.J (l + 1) → Φ.C 0) (hA : Φ.PointTendsTo₂ (l + 1) x' y') :
+    Φ.PointTendsTo₂ l (Φ.par l x') fun j => y' ((Φ.s l).ι j) := by
+  intro b j j'
+  have e : ∀ w, Φ.φ0 (l + 1) w = (Φ.s l).φ (Φ.φ0 l w) := fun _ => rfl
+  have h1 := hA b ((Φ.s l).ι j) ((Φ.s l).ι j')
+  have h2 := (cl_step Φ l x' j b).mul_const (Φ.φ0 (l + 1) (y' ((Φ.s l).ι j')))
+  have h3 := (cl_step Φ l x' j' b).mul_const (Φ.φ0 (l + 1) (y' ((Φ.s l).ι j)))
+  have h4 := (h1.sub h2).add h3
+  have h5 : (0 : Φ.C (l + 1)) - 0 * Φ.φ0 (l + 1) (y' ((Φ.s l).ι j')) + 0 * Φ.φ0 (l + 1) (y' ((Φ.s l).ι j)) = 0 := by
+    ring
+  rw [h5] at h4
+  rw [tendsto_zero_iff_norm_tendsto_zero] at h4 ⊢
+  refine h4.congr fun t => ?_
+  rw [← (Φ.s l).φ_norm]
+  congr 1
+  simp only [e, map_sub, map_mul]
+  ring
+
+end
+end AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.LevelTower.Cl
+end
+
+section
+
+namespace AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.LevelTower.Cl
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+noncomputable section
+open Classical
+variable {p : ℕ} [Fact p.Prime]
+
+variable {X : Ctx p} {A : Arith X.toBase} (Φ : Fam A)
+
+theorem phi0_apply_io : ∀ (l : ℕ) (c : ℂ_[p]), Φ.φ0 l ((Φ.z 0).G.io c) = (Φ.z l).G.io c
+  | 0, _ => rfl
+  | l + 1, c => by
+    show (Φ.s l).φ (Φ.φ0 l ((Φ.z 0).G.io c)) = _
+    rw [phi0_apply_io l c, (Φ.s l).mapCompEmbedding]
+
+theorem norm_E0_ancestorZero_mul_le₂ (hI : In p) (hD : WeightZeroOneDecomposition p) (l : ℕ) (x' : Φ.I (l + 1)) (a : Φ.J 0)
+    (y : Φ.J (l + 1) → Φ.C 0) (𝒴 : ContinuousPadicComplexHoms p (Φ.V (l + 1)) →ₗ[ℂ_[p]] Φ.C 0) (hA : Φ.PointTendsTo₂ (l + 1) x' y)
+    (hy : y (Φ.ι0 (l + 1) a) = 1) (hE : IsEv (Φ.z (l + 1)) y 𝒴) (i : Fin (Φ.M (l + 1)).h)
+    (φ : ContinuousPadicComplexHoms p (Φ.V (l + 1))) (hφ : ∀ v : Φ.V (l + 1), (φ : Φ.V (l + 1) → ℂ_[p]) v = GaussFieldAbelConverse.zc p ((Φ.M (l + 1)).ab v i))
+    (b : Φ.J 0) :
+    ‖Φ.LevelZeroCoords (Φ.ancestorZero (l + 1) x') a b * 𝒴 φ‖ ≤ (p : ℝ) ^ ((Φ.k l : ℝ) + cH (Φ.M l)) := by
+  obtain ⟨-, -, L, hL⟩ := hD.1 X (Φ.M (l + 1)) (Φ.z (l + 1)) (Φ.full (l + 1))
+  have hφc : φ = cl_co _ i := Subtype.ext (funext hφ)
+  have h𝒴 : 𝒴 φ = ∑ j, (Φ.z 0).G.io (L i j) * y j := by
+    rw [hφc]; exact cl_ev_co _ _ L (hL _ _) y 𝒴 hE i
+  have hlim : Tendsto (fun t => ∑ j, (Φ.z (l + 1)).G.io (L i j) * Φ.Y (l + 1) x' t j b) NonprincipalUltrafilter
+      (𝓝 (Φ.φ0 (l + 1) (Φ.LevelZeroCoords (Φ.ancestorZero (l + 1) x') a b * 𝒴 φ))) := by
+    have e : Φ.φ0 (l + 1) (Φ.LevelZeroCoords (Φ.ancestorZero (l + 1) x') a b * 𝒴 φ) =
+        ∑ j, (Φ.z (l + 1)).G.io (L i j) * Φ.φ0 (l + 1) (Φ.LevelZeroCoords (Φ.ancestorZero (l + 1) x') a b * y j) := by
+      rw [h𝒴, Finset.mul_sum, map_sum]
+      refine Finset.sum_congr rfl fun j _ => ?_
+      rw [map_mul, map_mul, map_mul, phi0_apply_io]; ring
+    rw [e]
+    exact tendsto_finsetSum _ fun j _ => (cl_atlim Φ (l + 1) x' a y hA hy j b).const_mul _
+  have hev : ∀ᶠ t in NonprincipalUltrafilter, ‖∑ j, (Φ.z (l + 1)).G.io (L i j) * Φ.Y (l + 1) x' t j b‖ ≤
+      (p : ℝ) ^ ((Φ.k l : ℝ) + cH (Φ.M l)) := by
+    refine (cl_repCl Φ (l + 1)).mono fun t h => ?_
+    have h1 := hL _ (Φ.z (l + 1)).G (fun i => (Φ.zt t (l + 1)).eta (Φ.rep (l + 1) x' t) i (Φ.ι0 (l + 1) b))
+      (fun c hc => (hI.cl X _ (Φ.zt t (l + 1))).2.2.2.2.2.2.2.2 _ (h x') |>.2.2.1 c hc _) i
+    have h2 := Φ.hi t l _ (h x') i (Φ.ι0 l b)
+    have h3 : ∑ j, (Φ.z (l + 1)).G.io (L i j) * Φ.Y (l + 1) x' t j b =
+        (Φ.zt t (l + 1)).eta (Φ.rep (l + 1) x' t) i (Φ.ι0 (l + 1) b) := h1.symm
+    rw [h3]
+    exact h2
+  have h4 := le_of_tendsto hlim.norm hev
+  rwa [cl_φ0_norm] at h4
+
+end
+end AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.LevelTower.Cl
+end
+
+section
+
+namespace AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.LevelTower.Cl
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+theorem cl_B0 (hI : In p) (hD : WeightZeroOneDecomposition p) : AncestorLimitsBaseLevel p := by
+  intro X A Φ
+  refine ⟨fun l x => ⟨fun a b => cl_lim Φ l x a b, cl_bdd Φ l x, fun a y hA hy =>
+      ⟨cl_Eaa Φ hI l x a y hA hy, fun j b => cl_atlim Φ l x a y hA hy j b,
+        fun y' hA' hy' => cl_atuniq Φ hI l x a y hA hy y' hA' hy', at_zero_ancestorZero Φ l x a y hA hy⟩,
+      tower_m_pos Φ l x, (cl_repCl Φ l).mono fun t h => h x, fun b => sum_m_succ_filter_parent_class_eq Φ hI.cl l x b⟩,
+    fun l => cl_sum Φ hI.cl l,
+    fun l x' => ⟨fun j b => cl_step Φ l x' j b, fun y' h => cl_atpar Φ l x' y' h,
+      fun a y 𝒴 hA hy hE i φ hφ b => norm_E0_ancestorZero_mul_le₂ Φ hI hD l x' a y 𝒴 hA hy hE i φ hφ b⟩,
+    cl_x0_inj Φ, reps_image_x0₂ Φ, fun t => zt_level_zero₂ Φ t,
+    fun x => ⟨cl_m0 Φ x, fun t j b => Y_level_zero_eq_E0₂ Φ x t j b, fun y hy => at_level_zero_iff₂ Φ x y hy, fun a => vis_level_zero_iff Φ x a⟩⟩
+
+end
+end AbsoluteGrothendieck.SurfaceGroupCrossedProduct.CompleteCurveLocalTheorem.LevelTower.Cl
+end

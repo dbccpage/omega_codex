@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.UnitaryWeakApproximation.Reduction
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.UnitaryWeakApproximation.Neighbourhood
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.UnitaryWeakApproximation.SplitPlaces
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.UnitaryWeakApproximation.Density
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+namespace ThetaMeasures.UnitaryWeakApproximationAtP
+theorem unitary_weakApproximation : WaP := weakApproximation_of_nbhd_splitting_dense nbhdContainsPadicBall_holds adelicSplittingAtP_holds rationalPointsDenseAtP_holds
+end ThetaMeasures.UnitaryWeakApproximationAtP

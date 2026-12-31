@@ -266,10 +266,10 @@ pub fn split_lines(text: &str) -> Vec<&str> {
     lines
 }
 
-/// The repository root: four levels above this crate's manifest.
+/// The repository root, four levels above the directory of this crate's manifest.
 pub fn repository_root() -> Result<PathBuf, String> {
     Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()
         .map_err(|error| format!("repository root: {error}"))
 }

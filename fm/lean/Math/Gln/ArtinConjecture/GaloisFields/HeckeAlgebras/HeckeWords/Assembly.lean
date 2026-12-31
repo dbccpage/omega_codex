@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralDecomposition.SpectralMeasureComparison
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.HeckeWords.Main
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.HeckeOperators.CosetConjugation
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.HeckeWords.Annihilator
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.HeckeWords.Conjugation
+import Gln.ArtinConjecture.GaloisFields.Adeles.Unimodularity.Main
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureComparison.xBr_holds : ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureComparison.XBr := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureComparison.XBr
+  intro hs hsp
+  exact ArtinGalois.AutomorphicHeckeAnalysis.SpectralComparisonPremises.spectralMeasuresComparison_holds hs hsp ArtinGalois.AdelicMeasuresSpectralDensities.zUni_holds ArtinGalois.AutomorphicHeckeAnalysis.SpectralComparisonPremises.hkR_holds
+    ArtinGalois.AutomorphicHeckeAnalysis.SpectralComparisonPremises.xAnn_holds ArtinGalois.AutomorphicHeckeAnalysis.SpectralComparisonPremises.xConj_holds

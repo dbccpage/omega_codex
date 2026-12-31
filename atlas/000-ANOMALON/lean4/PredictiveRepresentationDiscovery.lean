@@ -5,8 +5,8 @@ import Mathlib
 
 Algebraic realization, exact finite-depth identification, minimal realization
 reconstruction, and unbounded-rank failure for linear predictive representations
-over an arbitrary field `K` and alphabet `Σ`:
-1. Linear realizations `LinearRealization K Σ f V` and the canonical Hankel
+over an arbitrary field `K` and alphabet `Act`:
+1. Linear realizations `LinearRealization K Act f V` and the canonical Hankel
    predictive space `hankelSpace K f = span {u ↦ (v ↦ f (u ++ v))}`.
 2. Fliess–Carlyle–Paz characterization: finite Hankel rank characterizes
    finite-dimensional linear realizability, and `hankelRank K f` is the exact
@@ -24,7 +24,7 @@ over an arbitrary field `K` and alphabet `Σ`:
 6. Failure without a rank bound: for every depth `N : ℕ`, explicit finite-dim
    realizable series `f₀` (rank `0`) and `fImp N` (rank `N + 2`) agree on all
    words of length `≤ N` yet differ at length `N + 1`.
-7. Degenerate cases: `f = 0` (rank `0`), empty alphabet `IsEmpty Σ` (rank `≤ 1`),
+7. Degenerate cases: `f = 0` (rank `0`), empty alphabet `IsEmpty Act` (rank `≤ 1`),
    and sharp depth-`r - 1` and depth-`1` countermodels.
 -/
 
@@ -34,68 +34,68 @@ universe u v w
 
 /-! ## Section 1: Linear realizations, Hankel space, and dimension helpers -/
 
-/-- Run a family of linear transition maps along a finite word `w : List Σ`
+/-- Run a family of linear transition maps along a finite word `w : List Act`
     from left to right: `runLinear step [a, b] v = step b (step a v)`. -/
-def runLinear {K : Type u} {Σ : Type v} {V : Type w}
+def runLinear {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    (step : Σ → (V →ₗ[K] V)) : List Σ → V → V
+    (step : Act → (V →ₗ[K] V)) : List Act → V → V
   | [], v => v
   | a :: rest, v => runLinear step rest (step a v)
 
-theorem runLinear_nil {K : Type u} {Σ : Type v} {V : Type w}
+theorem runLinear_nil {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    (step : Σ → (V →ₗ[K] V)) (v : V) :
+    (step : Act → (V →ₗ[K] V)) (v : V) :
     runLinear step [] v = v := rfl
 
-theorem runLinear_cons {K : Type u} {Σ : Type v} {V : Type w}
+theorem runLinear_cons {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    (step : Σ → (V →ₗ[K] V)) (a : Σ) (w : List Σ) (v : V) :
+    (step : Act → (V →ₗ[K] V)) (a : Act) (w : List Act) (v : V) :
     runLinear step (a :: w) v = runLinear step w (step a v) := rfl
 
-theorem runLinear_append {K : Type u} {Σ : Type v} {V : Type w}
+theorem runLinear_append {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    (step : Σ → (V →ₗ[K] V)) (u w : List Σ) (v : V) :
+    (step : Act → (V →ₗ[K] V)) (u w : List Act) (v : V) :
     runLinear step (u ++ w) v = runLinear step w (runLinear step u v) := by
   induction u generalizing v with
   | nil => rfl
   | cons a rest ih => exact ih (step a v)
 
-theorem runLinear_add {K : Type u} {Σ : Type v} {V : Type w}
+theorem runLinear_add {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    (step : Σ → (V →ₗ[K] V)) :
-    ∀ (w : List Σ) (x y : V), runLinear step w (x + y) = runLinear step w x + runLinear step w y
+    (step : Act → (V →ₗ[K] V)) :
+    ∀ (w : List Act) (x y : V), runLinear step w (x + y) = runLinear step w x + runLinear step w y
   | [], _, _ => rfl
   | a :: rest, x, y => by
       simp only [runLinear, map_add]
       exact runLinear_add step rest (step a x) (step a y)
 
-theorem runLinear_smul {K : Type u} {Σ : Type v} {V : Type w}
+theorem runLinear_smul {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    (step : Σ → (V →ₗ[K] V)) :
-    ∀ (w : List Σ) (c : K) (x : V), runLinear step w (c • x) = c • runLinear step w x
+    (step : Act → (V →ₗ[K] V)) :
+    ∀ (w : List Act) (c : K) (x : V), runLinear step w (c • x) = c • runLinear step w x
   | [], _, _ => rfl
   | a :: rest, c, x => by
       simp only [runLinear, map_smul]
       exact runLinear_smul step rest c (step a x)
 
-/-- A linear realization of `f : List Σ → K` on a `K`-vector space `V`. -/
-structure LinearRealization (K : Type u) (Σ : Type v) [Field K]
-    (f : List Σ → K) (V : Type w) [AddCommGroup V] [Module K V] where
+/-- A linear realization of `f : List Act → K` on a `K`-vector space `V`. -/
+structure LinearRealization (K : Type u) (Act : Type v) [Field K]
+    (f : List Act → K) (V : Type w) [AddCommGroup V] [Module K V] where
   init : V
-  step : Σ → (V →ₗ[K] V)
+  step : Act → (V →ₗ[K] V)
   out  : V →ₗ[K] K
-  realizes : ∀ w : List Σ, out (runLinear step w init) = f w
+  realizes : ∀ w : List Act, out (runLinear step w init) = f w
 
 /-- Transport a realization along a linear equivalence `V ≃ₗ[K] W`. -/
-def LinearRealization.transport {K : Type u} {Σ : Type v} {V : Type w} {W : Type*}
+def LinearRealization.transport {K : Type u} {Act : Type v} {V : Type w} {W : Type*}
     [Field K] [AddCommGroup V] [Module K V] [AddCommGroup W] [Module K W]
-    {f : List Σ → K} (R : LinearRealization K Σ f V) (e : V ≃ₗ[K] W) :
-    LinearRealization K Σ f W where
+    {f : List Act → K} (R : LinearRealization K Act f V) (e : V ≃ₗ[K] W) :
+    LinearRealization K Act f W where
   init := e R.init
   step a := (e.toLinearMap.comp (R.step a)).comp e.symm.toLinearMap
   out := R.out.comp e.symm.toLinearMap
   realizes := fun w => by
-    have hrun : ∀ (u : List Σ) (x : V),
+    have hrun : ∀ (u : List Act) (x : V),
         runLinear (fun a => (e.toLinearMap.comp (R.step a)).comp e.symm.toLinearMap) u (e x) =
           e (runLinear R.step u x) := by
       intro u
@@ -110,30 +110,30 @@ def LinearRealization.transport {K : Type u} {Σ : Type v} {V : Type w} {W : Typ
     rw [hrun w R.init, e.symm_apply_apply, R.realizes w]
 
 /-- Hankel row (predictive residual function) of `f` at prefix `u`: `v ↦ f(u ++ v)`. -/
-def hankelRow {K : Type u} {Σ : Type v} (f : List Σ → K) (u : List Σ) : List Σ → K :=
+def hankelRow {K : Type u} {Act : Type v} (f : List Act → K) (u : List Act) : List Act → K :=
   fun v => f (u ++ v)
 
 /-- The Hankel space of `f`: linear span of all predictive residual functions `hankelRow f u`. -/
-def hankelSpace (K : Type u) {Σ : Type v} [Field K] (f : List Σ → K) :
-    Submodule K (List Σ → K) :=
+def hankelSpace (K : Type u) {Act : Type v} [Field K] (f : List Act → K) :
+    Submodule K (List Act → K) :=
   Submodule.span K (Set.range (hankelRow f))
 
-/-- Left-shift linear operator on functions `List Σ → K`: `(shiftLeft a g) v = g (a :: v)`. -/
-def shiftLeft (K : Type u) {Σ : Type v} [Field K] (a : Σ) :
-    (List Σ → K) →ₗ[K] (List Σ → K) where
+/-- Left-shift linear operator on functions `List Act → K`: `(shiftLeft a g) v = g (a :: v)`. -/
+def shiftLeft (K : Type u) {Act : Type v} [Field K] (a : Act) :
+    (List Act → K) →ₗ[K] (List Act → K) where
   toFun g v := g (a :: v)
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 
-theorem shiftLeft_hankelRow {K : Type u} {Σ : Type v} [Field K]
-    (f : List Σ → K) (a : Σ) (u : List Σ) :
+theorem shiftLeft_hankelRow {K : Type u} {Act : Type v} [Field K]
+    (f : List Act → K) (a : Act) (u : List Act) :
     shiftLeft K a (hankelRow f u) = hankelRow f (u ++ [a]) := by
   funext v
   change f (u ++ a :: v) = f ((u ++ [a]) ++ v)
   rw [List.append_assoc, List.singleton_append]
 
-theorem hankelSpace_shiftLeft_invariant (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) (a : Σ) :
+theorem hankelSpace_shiftLeft_invariant (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) (a : Act) :
     ∀ g ∈ hankelSpace K f, shiftLeft K a g ∈ hankelSpace K f := by
   intro g hg
   have hle : hankelSpace K f ≤ Submodule.comap (shiftLeft K a) (hankelSpace K f) := by
@@ -301,8 +301,8 @@ private theorem surjective_of_injective_same_finrank {K : Type u} {V W : Type*}
 /-! ## Section 2: Canonical Hankel realization & Fliess–Carlyle–Paz characterization -/
 
 /-- The canonical minimal realization of `f` on its Hankel space `hankelSpace K f` (constructive). -/
-def canonicalHankelRealization (K : Type u) {Σ : Type v} [Field K] (f : List Σ → K) :
-    LinearRealization K Σ f (hankelSpace K f) where
+def canonicalHankelRealization (K : Type u) {Act : Type v} [Field K] (f : List Act → K) :
+    LinearRealization K Act f (hankelSpace K f) where
   init := ⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩
   step a :=
     { toFun := fun g => ⟨shiftLeft K a g.val, hankelSpace_shiftLeft_invariant K f a g.val g.property⟩
@@ -313,7 +313,7 @@ def canonicalHankelRealization (K : Type u) {Σ : Type v} [Field K] (f : List Σ
       map_add' := fun _ _ => rfl
       map_smul' := fun _ _ => rfl }
   realizes := fun w => by
-    have hrun : ∀ (u t : List Σ),
+    have hrun : ∀ (u t : List Act),
         (runLinear (fun a =>
           ({ toFun := fun g : hankelSpace K f =>
               ⟨shiftLeft K a g.val, hankelSpace_shiftLeft_invariant K f a g.val g.property⟩
@@ -330,33 +330,36 @@ def canonicalHankelRealization (K : Type u) {Σ : Type v} [Field K] (f : List Σ
                 (Submodule.subset_span ⟨u, rfl⟩)⟩ : hankelSpace K f) =
             ⟨hankelRow f (u ++ [a]), Submodule.subset_span ⟨u ++ [a], rfl⟩⟩ :=
           Subtype.ext (shiftLeft_hankelRow f a u)
-        change (runLinear _ rest _).val = hankelRow f (u ++ a :: rest)
+        change (runLinear _ rest (⟨shiftLeft K a (hankelRow f u),
+              hankelSpace_shiftLeft_invariant K f a (hankelRow f u)
+                (Submodule.subset_span ⟨u, rfl⟩)⟩ : hankelSpace K f) : hankelSpace K f).val = hankelRow f (u ++ a :: rest)
         rw [hstep, ih (u ++ [a]), List.append_assoc, List.singleton_append]
-    change (runLinear _ w ⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩).val [] = f w
+    change (runLinear _ w (⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩ : hankelSpace K f) :
+      hankelSpace K f).val [] = f w
     rw [hrun [] w]
     change f (([] ++ w) ++ []) = f w
     simp
 
 /-- Observability map of any realization `R`: sends `x : V` to its future prediction `v ↦ out(run v x)`. -/
-def obsMap {K : Type u} {Σ : Type v} {V : Type w}
+def obsMap {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    {f : List Σ → K} (R : LinearRealization K Σ f V) :
-    V →ₗ[K] (List Σ → K) where
+    {f : List Act → K} (R : LinearRealization K Act f V) :
+    V →ₗ[K] (List Act → K) where
   toFun x v := R.out (runLinear R.step v x)
   map_add' x y := funext fun v => by rw [runLinear_add, map_add]; rfl
   map_smul' c x := funext fun v => by rw [runLinear_smul, map_smul]; rfl
 
-theorem obsMap_run_init {K : Type u} {Σ : Type v} {V : Type w}
+theorem obsMap_run_init {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    {f : List Σ → K} (R : LinearRealization K Σ f V) (u : List Σ) :
+    {f : List Act → K} (R : LinearRealization K Act f V) (u : List Act) :
     obsMap R (runLinear R.step u R.init) = hankelRow f u := by
   funext v
   change R.out (runLinear R.step v (runLinear R.step u R.init)) = f (u ++ v)
   rw [← runLinear_append, R.realizes]
 
-theorem hankelSpace_le_range_obsMap {K : Type u} {Σ : Type v} {V : Type w}
+theorem hankelSpace_le_range_obsMap {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V]
-    {f : List Σ → K} (R : LinearRealization K Σ f V) :
+    {f : List Act → K} (R : LinearRealization K Act f V) :
     hankelSpace K f ≤ LinearMap.range (obsMap R) := by
   unfold hankelSpace
   rw [Submodule.span_le]
@@ -365,9 +368,9 @@ theorem hankelSpace_le_range_obsMap {K : Type u} {Σ : Type v} {V : Type w}
 
 /-- Necessity & exact lower bound: any finite-dimensional linear realization of `f` on `V`
     forces `hankelSpace K f` to be finite-dimensional with `finrank (hankelSpace K f) ≤ finrank V`. -/
-theorem finiteDimensional_hankelSpace_of_realization {K : Type u} {Σ : Type v} {V : Type w}
+theorem finiteDimensional_hankelSpace_of_realization {K : Type u} {Act : Type v} {V : Type w}
     [Field K] [AddCommGroup V] [Module K V] [FiniteDimensional K V]
-    {f : List Σ → K} (R : LinearRealization K Σ f V) :
+    {f : List Act → K} (R : LinearRealization K Act f V) :
     FiniteDimensional K (hankelSpace K f) ∧
       Module.finrank K (hankelSpace K f) ≤ Module.finrank K V := by
   have hle := hankelSpace_le_range_obsMap R
@@ -381,8 +384,8 @@ theorem finiteDimensional_hankelSpace_of_realization {K : Type u} {Σ : Type v} 
   exact ⟨inferInstance, by omega⟩
 
 /-- Extract a finite basis `Fin (finrank V) → S` from any spanning set `S` of a finite-dim space. -/
-private theorem exists_fin_basis_from_spanning {K : Type u} {V : Type w}
-    [Field K] [AddCommGroup V] [Module K V] :
+private theorem exists_fin_basis_from_spanning {K : Type u}
+    [Field K] :
     ∀ (n : ℕ) (W : Type w) [AddCommGroup W] [Module K W] [FiniteDimensional K W]
       (S : Set W),
       Module.finrank K W = n →
@@ -419,10 +422,11 @@ private theorem exists_fin_basis_from_spanning {K : Type u} {V : Type w}
           { toFun := fun c => ⟨c • s₀, Submodule.mem_span_singleton.mpr ⟨c, rfl⟩⟩
             invFun := fun v => Classical.choose (Submodule.mem_span_singleton.mp v.property)
             left_inv := fun c => by
+              have hmem : c • s₀ ∈ Submodule.span K {s₀} := Submodule.mem_span_singleton.mpr ⟨c, rfl⟩
               have hspec := Classical.choose_spec
-                (Submodule.mem_span_singleton.mp (Submodule.mem_span_singleton.mpr ⟨c, rfl⟩))
+                (Submodule.mem_span_singleton.mp hmem)
               have hsub : (Classical.choose
-                (Submodule.mem_span_singleton.mp (Submodule.mem_span_singleton.mpr ⟨c, rfl⟩)) - c) • s₀ = 0 := by
+                (Submodule.mem_span_singleton.mp hmem) - c) • s₀ = 0 := by
                 rw [sub_smul, sub_eq_zero]; exact hspec
               exact sub_eq_zero.mp ((smul_eq_zero.mp hsub).resolve_right hs₀ne)
             right_inv := fun v => Subtype.ext
@@ -494,10 +498,10 @@ private theorem exists_fin_basis_from_spanning {K : Type u} {V : Type w}
         rw [hrange_eq, ← Submodule.map_span] at hqx
         rcases hqx with ⟨y, hy_span, hqy⟩
         have hdiff : x - y ∈ L0 := by
-          rw [← Submodule.Quotient.mk_eq_zero, map_sub, hqy, sub_self]
+          rw [← Submodule.ker_mkQ L0, LinearMap.mem_ker, map_sub, hqy, sub_self]
         rcases Submodule.mem_span_singleton.mp hdiff with ⟨c₀, hc₀⟩
         have hx_eq : x = c₀ • s₀ + y := by
-          rw [← hc₀]; abel
+          rw [hc₀]; abel
         rw [hx_eq]
         refine Submodule.add_mem _ (Submodule.smul_mem _ c₀ (Submodule.subset_span ⟨0, rfl⟩)) ?_
         have hsub : Submodule.span K (Set.range lift) ≤ Submodule.span K (Set.range b) := by
@@ -512,7 +516,7 @@ private noncomputable def equivFinFun {K : Type u} {V : Type w}
     (Fin (Module.finrank K V) → K) ≃ₗ[K] V := by
   have hspan : Submodule.span K (Set.univ : Set V) = ⊤ := by
     ext x; exact ⟨fun _ => trivial, fun _ => Submodule.subset_span trivial⟩
-  let h := exists_fin_basis_from_spanning (Module.finrank K V) V Set.univ rfl hspan
+  let h := exists_fin_basis_from_spanning (K := K) (Module.finrank K V) V Set.univ rfl hspan
   let b : Fin (Module.finrank K V) → V := Classical.choose h
   have hb : LinearIndependent K b ∧ Submodule.span K (Set.range b) = ⊤ :=
     ⟨(Classical.choose_spec h).2.1, (Classical.choose_spec h).2.2⟩
@@ -532,13 +536,13 @@ private noncomputable def equivFinFun {K : Type u} {V : Type w}
   exact LinearEquiv.ofBijective φ ⟨hinj, hsurj⟩
 
 /-- Fliess–Carlyle–Paz Characterization Theorem:
-    `f : List Σ → K` has finite Hankel rank iff `f` admits a finite-dimensional linear
+    `f : List Act → K` has finite Hankel rank iff `f` admits a finite-dimensional linear
     realization (equivalently on `Fin d → K` for some `d`), and the minimum realization
     dimension equals `Module.finrank K (hankelSpace K f)`. -/
-theorem finite_hankel_rank_iff_realizable (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) :
+theorem finite_hankel_rank_iff_realizable (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) :
     FiniteDimensional K (hankelSpace K f) ↔
-      ∃ d : ℕ, Nonempty (LinearRealization K Σ f (Fin d → K)) := by
+      ∃ d : ℕ, Nonempty (LinearRealization K Act f (Fin d → K)) := by
   constructor
   · intro hfin
     let e := (equivFinFun (K := K) (V := hankelSpace K f)).symm
@@ -548,11 +552,11 @@ theorem finite_hankel_rank_iff_realizable (K : Type u) {Σ : Type v} [Field K]
 
 /-- Exact minimality of `hankelRank`: for finite-dimensional `hankelSpace K f`,
     `d = finrank (hankelSpace K f)` is attained and lower-bounds every finite-dim realization. -/
-theorem minimal_realization_dimension (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) [FiniteDimensional K (hankelSpace K f)] :
-    Nonempty (LinearRealization K Σ f (Fin (Module.finrank K (hankelSpace K f)) → K)) ∧
+theorem minimal_realization_dimension (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) [FiniteDimensional K (hankelSpace K f)] :
+    Nonempty (LinearRealization K Act f (Fin (Module.finrank K (hankelSpace K f)) → K)) ∧
       ∀ (V : Type w) [AddCommGroup V] [Module K V] [FiniteDimensional K V]
-        (_ : LinearRealization K Σ f V),
+        (_ : LinearRealization K Act f V),
         Module.finrank K (hankelSpace K f) ≤ Module.finrank K V := by
   refine ⟨⟨(canonicalHankelRealization K f).transport (equivFinFun (K := K)).symm⟩, ?_⟩
   intro V _ _ _ R
@@ -561,11 +565,11 @@ theorem minimal_realization_dimension (K : Type u) {Σ : Type v} [Field K]
 /-! ## Section 3: Exact prefix and suffix stabilization under a known rank bound `r` -/
 
 /-- Prefix-depth-`k` Hankel subspace: span of `hankelRow f u` with `u.length ≤ k`. -/
-def prefixSpace (K : Type u) {Σ : Type v} [Field K] (f : List Σ → K) (k : ℕ) :
+def prefixSpace (K : Type u) {Act : Type v} [Field K] (f : List Act → K) (k : ℕ) :
     Submodule K (hankelSpace K f) :=
-  Submodule.span K {g : hankelSpace K f | ∃ u : List Σ, u.length ≤ k ∧ g.val = hankelRow f u}
+  Submodule.span K {g : hankelSpace K f | ∃ u : List Act, u.length ≤ k ∧ g.val = hankelRow f u}
 
-theorem prefixSpace_mono (K : Type u) {Σ : Type v} [Field K] (f : List Σ → K)
+theorem prefixSpace_mono (K : Type u) {Act : Type v} [Field K] (f : List Act → K)
     {k₁ k₂ : ℕ} (h : k₁ ≤ k₂) :
     prefixSpace K f k₁ ≤ prefixSpace K f k₂ := by
   unfold prefixSpace
@@ -575,13 +579,13 @@ theorem prefixSpace_mono (K : Type u) {Σ : Type v} [Field K] (f : List Σ → K
 
 /-- One-step shift-stabilization: if `prefixSpace K f (k + 1) = prefixSpace K f k`,
     then `prefixSpace K f k = ⊤` (contains all Hankel rows, 100% constructive). -/
-theorem prefixSpace_eq_top_of_step_eq (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) {k : ℕ}
+theorem prefixSpace_eq_top_of_step_eq (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) {k : ℕ}
     (heq : prefixSpace K f (k + 1) = prefixSpace K f k) :
     prefixSpace K f k = ⊤ := by
-  let S : Σ → (hankelSpace K f →ₗ[K] hankelSpace K f) :=
+  let S : Act → (hankelSpace K f →ₗ[K] hankelSpace K f) :=
     (canonicalHankelRealization K f).step
-  have hinv : ∀ (a : Σ) (g : hankelSpace K f),
+  have hinv : ∀ (a : Act) (g : hankelSpace K f),
       g ∈ prefixSpace K f k → S a g ∈ prefixSpace K f k := by
     intro a g hg
     have hle : prefixSpace K f k ≤ Submodule.comap (S a) (prefixSpace K f k) := by
@@ -594,7 +598,7 @@ theorem prefixSpace_eq_top_of_step_eq (K : Type u) {Σ : Type v} [Field K]
       change shiftLeft K a _ = hankelRow f (u ++ [a])
       rw [hgu, shiftLeft_hankelRow]
     exact hle hg
-  have hall_rows : ∀ (u : List Σ),
+  have hall_rows : ∀ (u : List Act),
       (⟨hankelRow f u, Submodule.subset_span ⟨u, rfl⟩⟩ : hankelSpace K f) ∈ prefixSpace K f k := by
     intro u
     induction u using List.reverseRecOn with
@@ -622,10 +626,10 @@ theorem prefixSpace_eq_top_of_step_eq (K : Type u) {Σ : Type v} [Field K]
 
 /-- Prefix stabilization bound: if `finrank (hankelSpace K f) ≤ r`, then
     prefixes of length `< r` (equivalently `≤ r - 1` when `r ≥ 1`) already span `hankelSpace K f`. -/
-theorem prefixSpace_stabilizes (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) [FiniteDimensional K (hankelSpace K f)]
+theorem prefixSpace_stabilizes (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) [FiniteDimensional K (hankelSpace K f)]
     {r : ℕ} (hr : Module.finrank K (hankelSpace K f) ≤ r) :
-    Submodule.span K {g : hankelSpace K f | ∃ u : List Σ, u.length < r ∧ g.val = hankelRow f u} = ⊤ := by
+    Submodule.span K {g : hankelSpace K f | ∃ u : List Act, u.length < r ∧ g.val = hankelRow f u} = ⊤ := by
   cases r with
   | zero =>
     have h0 : Module.finrank K (hankelSpace K f) = 0 := Nat.le_zero.mp hr
@@ -633,8 +637,8 @@ theorem prefixSpace_stabilizes (K : Type u) {Σ : Type v} [Field K]
     exact ⟨fun _ => trivial, fun _ => by
       rw [eq_zero_of_finrank_eq_zero h0 g]; exact Submodule.zero_mem _⟩
   | succ m =>
-    have hset : {g : hankelSpace K f | ∃ u : List Σ, u.length < m + 1 ∧ g.val = hankelRow f u} =
-        {g : hankelSpace K f | ∃ u : List Σ, u.length ≤ m ∧ g.val = hankelRow f u} := by
+    have hset : {g : hankelSpace K f | ∃ u : List Act, u.length < m + 1 ∧ g.val = hankelRow f u} =
+        {g : hankelSpace K f | ∃ u : List Act, u.length ≤ m ∧ g.val = hankelRow f u} := by
       ext g; simp [Nat.lt_succ_iff]
     rw [hset]
     change prefixSpace K f m = ⊤
@@ -653,7 +657,8 @@ theorem prefixSpace_stabilizes (K : Type u) {Σ : Type v} [Field K]
         have hmem : (⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩ : hankelSpace K f) ∈
             prefixSpace K f 0 := Submodule.subset_span ⟨[], le_rfl, rfl⟩
         have hz := congrArg Subtype.val
-          (eq_zero_of_finrank_eq_zero h0 ⟨⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩, hmem⟩)
+          (eq_zero_of_finrank_eq_zero h0
+            (⟨(⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩ : hankelSpace K f), hmem⟩ : prefixSpace K f 0))
         have hf_eq : f = 0 := by
           funext v
           have hv := congrFun (congrArg Subtype.val hz) v
@@ -686,32 +691,32 @@ theorem prefixSpace_stabilizes (K : Type u) {Σ : Type v} [Field K]
       exact le_antisymm le_top (htop_k ▸ prefixSpace_mono K f hkm)
 
 /-- Suffix-depth-`m` kernel inside `hankelSpace K f`: elements vanishing on all words of length `≤ m`. -/
-def suffixKer (K : Type u) {Σ : Type v} [Field K] (f : List Σ → K) (m : ℕ) :
+def suffixKer (K : Type u) {Act : Type v} [Field K] (f : List Act → K) (m : ℕ) :
     Submodule K (hankelSpace K f) where
-  carrier := {g : hankelSpace K f | ∀ v : List Σ, v.length ≤ m → g.val v = 0}
+  carrier := {g : hankelSpace K f | ∀ v : List Act, v.length ≤ m → g.val v = 0}
   zero_mem' := fun _ _ => rfl
-  add_mem' := fun ha hb v hv => by change _ v + _ v = 0; rw [ha v hv, hb v hv, add_zero]
-  smul_mem' := fun c _ hx v hv => by change c * _ v = 0; rw [hx v hv, mul_zero]
+  add_mem' := fun {a b} ha hb v hv => by change a.val v + b.val v = 0; rw [ha v hv, hb v hv, add_zero]
+  smul_mem' := fun c x hx v hv => by change c * x.val v = 0; rw [hx v hv, mul_zero]
 
-theorem suffixKer_anti (K : Type u) {Σ : Type v} [Field K] (f : List Σ → K)
+theorem suffixKer_anti (K : Type u) {Act : Type v} [Field K] (f : List Act → K)
     {m₁ m₂ : ℕ} (h : m₁ ≤ m₂) :
     suffixKer K f m₂ ≤ suffixKer K f m₁ :=
   fun _ hg v hv => hg v (Nat.le_trans hv h)
 
 /-- One-step suffix stabilization: if `suffixKer K f (m + 1) = suffixKer K f m`,
     then `suffixKer K f m = ⊥` (100% constructive). -/
-theorem suffixKer_eq_bot_of_step_eq (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) {m : ℕ}
+theorem suffixKer_eq_bot_of_step_eq (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) {m : ℕ}
     (heq : suffixKer K f (m + 1) = suffixKer K f m) :
     suffixKer K f m = ⊥ := by
-  have hshift : ∀ (a : Σ) (g : hankelSpace K f),
+  have hshift : ∀ (a : Act) (g : hankelSpace K f),
       g ∈ suffixKer K f m →
       (⟨shiftLeft K a g.val, hankelSpace_shiftLeft_invariant K f a g.val g.property⟩ :
         hankelSpace K f) ∈ suffixKer K f m := by
     intro a g hg v hv
     have hg1 : g ∈ suffixKer K f (m + 1) := heq.symm ▸ hg
     exact hg1 (a :: v) (by simp; omega)
-  have hzero : ∀ (v : List Σ) (g : hankelSpace K f), g ∈ suffixKer K f m → g.val v = 0 := by
+  have hzero : ∀ (v : List Act) (g : hankelSpace K f), g ∈ suffixKer K f m → g.val v = 0 := by
     intro v
     induction v with
     | nil => intro g hg; exact hg [] (Nat.zero_le m)
@@ -726,10 +731,10 @@ theorem suffixKer_eq_bot_of_step_eq (K : Type u) {Σ : Type v} [Field K]
 
 /-- Suffix stabilization bound: if `finrank (hankelSpace K f) ≤ r`, any `g ∈ hankelSpace K f`
     vanishing on all suffixes of length `< r` is identically `0`. -/
-theorem suffixKer_stabilizes (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) [FiniteDimensional K (hankelSpace K f)]
+theorem suffixKer_stabilizes (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) [FiniteDimensional K (hankelSpace K f)]
     {r : ℕ} (hr : Module.finrank K (hankelSpace K f) ≤ r) :
-    ∀ g : hankelSpace K f, (∀ v : List Σ, v.length < r → g.val v = 0) → g = 0 := by
+    ∀ g : hankelSpace K f, (∀ v : List Act, v.length < r → g.val v = 0) → g = 0 := by
   cases r with
   | zero =>
     intro g _
@@ -792,10 +797,10 @@ theorem suffixKer_stabilizes (K : Type u) {Σ : Type v} [Field K]
 
 /-- Single-series zero detection at depth `< r`: if `hankelRank f ≤ r` and `f` vanishes on
     all words of length `< r`, then `f = 0` everywhere. -/
-theorem eq_zero_of_agree_zero_lt_rank (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) [FiniteDimensional K (hankelSpace K f)]
+theorem eq_zero_of_agree_zero_lt_rank (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) [FiniteDimensional K (hankelSpace K f)]
     {r : ℕ} (hr : Module.finrank K (hankelSpace K f) ≤ r)
-    (hobs : ∀ w : List Σ, w.length < r → f w = 0) :
+    (hobs : ∀ w : List Act, w.length < r → f w = 0) :
     f = 0 := by
   have hg0 : (⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩ : hankelSpace K f) = 0 :=
     suffixKer_stabilizes K f hr ⟨hankelRow f [], Submodule.subset_span ⟨[], rfl⟩⟩
@@ -805,13 +810,13 @@ theorem eq_zero_of_agree_zero_lt_rank (K : Type u) {Σ : Type v} [Field K]
   simpa [hankelRow] using hw
 
 /-- Rank subadditivity for differences: `hankelRank (f - g) ≤ hankelRank f + hankelRank g`. -/
-theorem finiteDimensional_hankelSpace_sub (K : Type u) {Σ : Type v} [Field K]
-    (f g : List Σ → K)
+theorem finiteDimensional_hankelSpace_sub (K : Type u) {Act : Type v} [Field K]
+    (f g : List Act → K)
     [FiniteDimensional K (hankelSpace K f)] [FiniteDimensional K (hankelSpace K g)] :
     FiniteDimensional K (hankelSpace K (f - g)) ∧
       Module.finrank K (hankelSpace K (f - g)) ≤
         Module.finrank K (hankelSpace K f) + Module.finrank K (hankelSpace K g) := by
-  let addMap : (hankelSpace K f × hankelSpace K g) →ₗ[K] (List Σ → K) :=
+  let addMap : (hankelSpace K f × hankelSpace K g) →ₗ[K] (List Act → K) :=
     { toFun := fun p => p.1.val - p.2.val
       map_add' := fun p q => by simp [sub_add_sub_comm]
       map_smul' := fun c p => by simp [smul_sub] }
@@ -853,13 +858,13 @@ theorem finiteDimensional_hankelSpace_sub (K : Type u) {Σ : Type v} [Field K]
     if `hankelRank f ≤ r₁`, `hankelRank g ≤ r₂`, and `f w = g w` for all words of
     length `< r₁ + r₂` (in particular, length `< 2r` when both have rank `≤ r`),
     then `f = g` on all words. -/
-theorem eq_of_agree_lt_add_rank (K : Type u) {Σ : Type v} [Field K]
-    (f g : List Σ → K)
+theorem eq_of_agree_lt_add_rank (K : Type u) {Act : Type v} [Field K]
+    (f g : List Act → K)
     [FiniteDimensional K (hankelSpace K f)] [FiniteDimensional K (hankelSpace K g)]
     {r₁ r₂ : ℕ}
     (hf : Module.finrank K (hankelSpace K f) ≤ r₁)
     (hg : Module.finrank K (hankelSpace K g) ≤ r₂)
-    (hagree : ∀ w : List Σ, w.length < r₁ + r₂ → f w = g w) :
+    (hagree : ∀ w : List Act, w.length < r₁ + r₂ → f w = g w) :
     f = g := by
   have hsub := finiteDimensional_hankelSpace_sub K f g
   haveI : FiniteDimensional K (hankelSpace K (f - g)) := hsub.1
@@ -872,8 +877,8 @@ theorem eq_of_agree_lt_add_rank (K : Type u) {Σ : Type v} [Field K]
 /-! ## Section 5: Minimal realization reconstruction from finite observation depth `< 2r` -/
 
 /-- Finite-table Hankel block linear map `H₀(c)_i = ∑_j f(u_j ++ v_i) * c_j`. -/
-def hankelBlockMap {K : Type u} {Σ : Type v} [Field K] {d : ℕ}
-    (f : List Σ → K) (u v : Fin d → List Σ) :
+def hankelBlockMap {K : Type u} {Act : Type v} [Field K] {d : ℕ}
+    (f : List Act → K) (u v : Fin d → List Act) :
     (Fin d → K) →ₗ[K] (Fin d → K) where
   toFun c i := ∑ j : Fin d, f (u j ++ v i) * c j
   map_add' c₁ c₂ := funext fun i => by simp only [Pi.add_apply, mul_add, Finset.sum_add_distrib]
@@ -882,8 +887,8 @@ def hankelBlockMap {K : Type u} {Σ : Type v} [Field K] {d : ℕ}
     exact Finset.sum_congr rfl fun j _ => by ring
 
 /-- Shifted finite-table Hankel block linear map `H_a(c)_i = ∑_j f(u_j ++ a :: v_i) * c_j`. -/
-def shiftedHankelBlockMap {K : Type u} {Σ : Type v} [Field K] {d : ℕ}
-    (f : List Σ → K) (u v : Fin d → List Σ) (a : Σ) :
+def shiftedHankelBlockMap {K : Type u} {Act : Type v} [Field K] {d : ℕ}
+    (f : List Act → K) (u v : Fin d → List Act) (a : Act) :
     (Fin d → K) →ₗ[K] (Fin d → K) where
   toFun c i := ∑ j : Fin d, f (u j ++ a :: v i) * c j
   map_add' c₁ c₂ := funext fun i => by simp only [Pi.add_apply, mul_add, Finset.sum_add_distrib]
@@ -892,21 +897,21 @@ def shiftedHankelBlockMap {K : Type u} {Σ : Type v} [Field K] {d : ℕ}
     exact Finset.sum_congr rfl fun j _ => by ring
 
 /-- Finite-table readout linear map `c ↦ ∑_j f(u_j) * c_j`. -/
-def prefixOutMap {K : Type u} {Σ : Type v} [Field K] {d : ℕ}
-    (f : List Σ → K) (u : Fin d → List Σ) : (Fin d → K) →ₗ[K] K where
+def prefixOutMap {K : Type u} {Act : Type v} [Field K] {d : ℕ}
+    (f : List Act → K) (u : Fin d → List Act) : (Fin d → K) →ₗ[K] K where
   toFun c := ∑ j : Fin d, f (u j) * c j
   map_add' c₁ c₂ := by simp only [Pi.add_apply, mul_add, Finset.sum_add_distrib]
   map_smul' a c := by
     simp only [Pi.smul_apply, smul_eq_mul, RingHom.id_apply, Finset.mul_sum]
     exact Finset.sum_congr rfl fun j _ => by ring
 
-/-- Extract `d` bounded-length separating suffixes on any `d`-dimensional subspace of `List Σ → K`
+/-- Extract `d` bounded-length separating suffixes on any `d`-dimensional subspace of `List Act → K`
     on which words of length `< r` are separating. -/
-private theorem exists_separating_suffixes_aux {K : Type u} {Σ : Type v} [Field K] (r : ℕ) :
-    ∀ (n : ℕ) (W : Submodule K (List Σ → K)) [FiniteDimensional K W],
+private theorem exists_separating_suffixes_aux {K : Type u} {Act : Type v} [Field K] (r : ℕ) :
+    ∀ (n : ℕ) (W : Submodule K (List Act → K)) [FiniteDimensional K W],
       Module.finrank K W = n →
-      (∀ g : W, (∀ v : List Σ, v.length < r → g.val v = 0) → g = 0) →
-      ∃ v : Fin n → List Σ,
+      (∀ g : W, (∀ v : List Act, v.length < r → g.val v = 0) → g = 0) →
+      ∃ v : Fin n → List Act,
         (∀ i, (v i).length < r) ∧
         Function.Injective (fun g : W => fun i : Fin n => g.val (v i))
   | 0, W, _, h0, _ =>
@@ -922,13 +927,13 @@ private theorem exists_separating_suffixes_aux {K : Type u} {Σ : Type v} [Field
         have h0 := finrank_eq_zero_of_subsingleton (K := K) (V := W)
         omega
       rcases hex_g with ⟨g₀, hg₀⟩
-      have hex_v : ∃ v₀ : List Σ, v₀.length < r ∧ g₀.val v₀ ≠ 0 := by
+      have hex_v : ∃ v₀ : List Act, v₀.length < r ∧ g₀.val v₀ ≠ 0 := by
         by_contra hno
         exact hg₀ (hsep g₀ fun v hv => Classical.byContradiction fun hne => hno ⟨v, hv, hne⟩)
       rcases hex_v with ⟨v₀, hv₀len, hv₀ne⟩
       let ev : W →ₗ[K] K :=
         { toFun := fun g => g.val v₀, map_add' := fun _ _ => rfl, map_smul' := fun _ _ => rfl }
-      let W' : Submodule K (List Σ → K) := Submodule.map W.subtype (LinearMap.ker ev)
+      let W' : Submodule K (List Act → K) := Submodule.map W.subtype (LinearMap.ker ev)
       have hW'le : W' ≤ W := by rintro _ ⟨g, _, rfl⟩; exact g.property
       haveI : FiniteDimensional K W' :=
         FiniteDimensional.of_injective (Submodule.inclusion hW'le) (Submodule.inclusion_injective hW'le)
@@ -947,10 +952,10 @@ private theorem exists_separating_suffixes_aux {K : Type u} {Σ : Type v} [Field
         have hrn := LinearMap.finrank_range_add_finrank_ker ev
         rw [hr, LinearEquiv.finrank_eq eKer, hdim] at hrn
         omega
-      have hsep' : ∀ g : W', (∀ v : List Σ, v.length < r → g.val v = 0) → g = 0 := by
+      have hsep' : ∀ g : W', (∀ v : List Act, v.length < r → g.val v = 0) → g = 0 := by
         intro g hg
         have hW0 : (⟨g.val, hW'le g.property⟩ : W) = 0 := hsep ⟨g.val, hW'le g.property⟩ hg
-        exact Subtype.ext (congrArg Subtype.val hW0)
+        exact Subtype.ext (congrArg (fun z : W => z.val) hW0)
       obtain ⟨v', hv'len, hv'inj⟩ := exists_separating_suffixes_aux r n W' hW'dim hsep'
       refine ⟨Fin.cons v₀ v', fun i => Fin.cases hv₀len hv'len i, ?_⟩
       intro g₁ g₂ hEq
@@ -975,24 +980,24 @@ private theorem exists_separating_suffixes_aux {K : Type u} {Σ : Type v} [Field
     2. The finite Hankel block `H₀` is bijective (`H₀_equiv : (Fin d → K) ≃ₗ[K] (Fin d → K)`);
     3. The reconstructed `d`-dimensional realization `(init, H_a ∘ H₀⁻¹, out ∘ H₀⁻¹)`
        exactly realizes `f` on ALL words and attains minimum possible dimension `d`. -/
-theorem reconstruct_minimal_realization_from_depth (K : Type u) {Σ : Type v} [Field K]
-    (f : List Σ → K) [FiniteDimensional K (hankelSpace K f)]
+theorem reconstruct_minimal_realization_from_depth (K : Type u) {Act : Type v} [Field K]
+    (f : List Act → K) [FiniteDimensional K (hankelSpace K f)]
     {r : ℕ} (hr : Module.finrank K (hankelSpace K f) ≤ r) :
     let d := Module.finrank K (hankelSpace K f)
-    ∃ (u v : Fin d → List Σ) (H₀_equiv : (Fin d → K) ≃ₗ[K] (Fin d → K)),
+    ∃ (u v : Fin d → List Act) (H₀_equiv : (Fin d → K) ≃ₗ[K] (Fin d → K)),
       (∀ j, (u j).length < r) ∧
       (∀ i, (v i).length < r) ∧
       (∀ j i a, (u j ++ a :: v i).length < 2 * r) ∧
       (H₀_equiv.toLinearMap = hankelBlockMap f u v) ∧
-      (∃ R : LinearRealization K Σ f (Fin d → K),
+      (∃ R : LinearRealization K Act f (Fin d → K),
         R.init = (fun i => f (v i)) ∧
-        (∀ a : Σ, R.step a = (shiftedHankelBlockMap f u v a).comp H₀_equiv.symm.toLinearMap) ∧
+        (∀ a : Act, R.step a = (shiftedHankelBlockMap f u v a).comp H₀_equiv.symm.toLinearMap) ∧
         R.out = (prefixOutMap f u).comp H₀_equiv.symm.toLinearMap) := by
   intro d
   have hspan_pref := prefixSpace_stabilizes K f hr
   obtain ⟨b, hb_mem, hb_li, hb_span⟩ :=
-    exists_fin_basis_from_spanning d (hankelSpace K f) _ rfl hspan_pref
-  let u : Fin d → List Σ := fun j => Classical.choose (hb_mem j)
+    exists_fin_basis_from_spanning (K := K) d (hankelSpace K f) _ rfl hspan_pref
+  let u : Fin d → List Act := fun j => Classical.choose (hb_mem j)
   have hu_len : ∀ j, (u j).length < r := fun j => (Classical.choose_spec (hb_mem j)).1
   have hu_eq : ∀ j, (b j).val = hankelRow f (u j) := fun j => (Classical.choose_spec (hb_mem j)).2
   obtain ⟨v, hv_len, hv_inj⟩ :=
@@ -1026,7 +1031,7 @@ theorem reconstruct_minimal_realization_from_depth (K : Type u) {Σ : Type v} [F
   let R_can := (canonicalHankelRealization K f).transport Φe
   have hinit_eq : R_can.init = (fun i => f (v i)) := by
     funext i; change f ([] ++ v i) = f (v i); rfl
-  have hstep_eq : ∀ a : Σ,
+  have hstep_eq : ∀ a : Act,
       R_can.step a = (shiftedHankelBlockMap f u v a).comp H₀_equiv.symm.toLinearMap := by
     intro a
     apply LinearMap.ext; intro x
@@ -1065,7 +1070,7 @@ theorem reconstruct_minimal_realization_from_depth (K : Type u) {Σ : Type v} [F
 
 /-! ## Section 6: Countermodels — failure without a rank bound, sharpness, and empty alphabet -/
 
-/-- Countermodel: failure of finite-depth identification without a known rank bound.
+/- Countermodel: failure of finite-depth identification without a known rank bound.
     For EVERY finite observation depth `N : ℕ` and EVERY field `K`, there exist two
     finite-dimensional linearly realizable series `f₀` (rank `0`) and `fImp N`
     (realized on `Fin (N + 2) → K`) that agree identically on all words of length `≤ N`
@@ -1183,7 +1188,7 @@ theorem depth_sharp_at_rank_one (K : Type u) [Field K] :
         | cons _ rest =>
           have h0 : ∀ u : List Unit, runLinear (fun _ : Unit => (0 : (Fin 1 → K) →ₗ[K] (Fin 1 → K))) u 0 = 0 := by
             intro u; induction u with | nil => rfl | cons _ _ ih => exact ih
-          change (runLinear _ rest 0) 0 = if _ :: rest = [] then 1 else 0
+          change (runLinear (fun _ : Unit => (0 : (Fin 1 → K) →ₗ[K] (Fin 1 → K))) rest 0) 0 = _
           rw [h0 rest]
           simp }
   refine ⟨⟨R1, trivial⟩, ⟨R2, trivial⟩, ?_, ?_⟩
@@ -1196,12 +1201,12 @@ theorem depth_sharp_at_rank_one (K : Type u) [Field K] :
 
 end CountermodelNoRankBound
 
-/-- Degenerate case (empty alphabet `IsEmpty Σ`): every series `f : List Σ → K`
+/-- Degenerate case (empty alphabet `IsEmpty Act`): every series `f : List Act → K`
     is realizable in dimension `1`, so `hankelRank K f ≤ 1`. -/
-theorem empty_alphabet_rank_le_one (K : Type u) {Σ : Type v} [Field K] [IsEmpty Σ]
-    (f : List Σ → K) :
+theorem empty_alphabet_rank_le_one (K : Type u) {Act : Type v} [Field K] [IsEmpty Act]
+    (f : List Act → K) :
     FiniteDimensional K (hankelSpace K f) ∧ Module.finrank K (hankelSpace K f) ≤ 1 := by
-  let R : LinearRealization K Σ f (Fin 1 → K) :=
+  let R : LinearRealization K Act f (Fin 1 → K) :=
     { init := fun _ => f []
       step := fun a => isEmptyElim a
       out := { toFun := fun x => x 0, map_add' := fun _ _ => rfl, map_smul' := fun _ _ => rfl }

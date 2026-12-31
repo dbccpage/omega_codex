@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerIndependence.ReductionToRoots
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FourPuncturedLine.RootMain
+
+namespace PadicSections
+namespace G
+namespace SUnitExceptionalSet
+
+theorem h0_holds : ExceptionalSetUniformlyBounded := exceptionalSet_bounded_of_roots_mem TameCoverOfLine.rootsMemTameExtension_holds
+
+end SUnitExceptionalSet
+end G
+end PadicSections

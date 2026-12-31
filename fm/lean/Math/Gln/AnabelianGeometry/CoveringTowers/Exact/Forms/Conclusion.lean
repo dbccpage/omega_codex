@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.CoveringTowers.Exact.Forms.Main
+import Gln.AnabelianGeometry.CoveringTowers.Exact.Main
+import Gln.AnabelianGeometry.CoveringTowers.Forms.Conclusion
+
+set_option autoImplicit false
+
+namespace MainClauses.AnabelianReciprocity.Tower
+
+theorem exactMatchingTheorem : ExactMatchingTheorem :=
+  Exact.exactMatchingTheorem_of normalisationTheorem metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties
+    Forms.satisfiesTate
+
+theorem exactTowerTheorem : ExactTowerTheorem :=
+  Exact.exactTowerTheorem_of normalisationTheorem metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties
+    Forms.satisfiesTate
+
+theorem exactCurveTheorem : ExactCurveTheorem :=
+  Exact.exactCurveTheorem_of normalisationTheorem metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties
+    Forms.satisfiesTate AnabelianReciprocityLaw.reciprocityLaw
+
+end MainClauses.AnabelianReciprocity.Tower

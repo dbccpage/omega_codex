@@ -1,0 +1,22 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Forms
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.LocalFactors
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.ConductorRootNumber
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.ShiftedSums
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.IsobaricSums
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Model
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.LanglandsGroup
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.RamanujanSelberg
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.FieldExtensionLifts
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.CuspidalLifts
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.RiemannHypothesis
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.SatoTate
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.LocalParameters
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.DatumParameter
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.ArtinSum
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Transfers
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.MaassArtinType
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Reciprocity
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Varieties
+
+theorem GeneralLinearForms.MainStatements₂.representations_theorem_of_transfers : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.MainStatements₂.Result :=
+  glue s_form s_factor s_level s_shift s_sum s_scene s_group s_lifts s_extension s_cuspidal s_riemann s_sato s_places s_datum s_artin s_transfers s_maass s_recip s_variety

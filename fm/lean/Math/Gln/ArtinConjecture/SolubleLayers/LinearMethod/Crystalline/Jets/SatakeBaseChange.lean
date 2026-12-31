@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Multivectors.Germ.EulerPolynomials
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Jets.SatakeUniversalPolynomials
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Jets.Jet
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.InducedAxis.FamilyStatements
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Hypotheses.CyclicTowerBaseChange
+import Gln.ArtinConjecture.SolubleLayers.ZetaCocycles.FormCusp
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyModel.Basic
+namespace ArtinSoluble.L.Crys.CrystallineJets
+open Polynomial Multivectors
+set_option synthInstance.maxHeartbeats 200000
+set_option maxHeartbeats 800000
+
+end ArtinSoluble.L.Crys.CrystallineJets

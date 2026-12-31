@@ -1,0 +1,4 @@
+import Gln.Reciprocity.AllWeights.GaloisRepresentations.AutomorphicToGalois.Existence
+import Gln.AutomorphicForms.GeneralLinear.BridgeGalois.Implications
+
+theorem GeneralLinearForms.Reciprocity.infinitesimalCharacterClaim_of_transfers : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.InfinitesimalCharacterComparison.Claim := fun t => GeneralLinearForms.InfinitesimalCharacterComparison.claim_of_algebraic_forms_have_representations (GeneralLinearForms.Reciprocity.existence t)

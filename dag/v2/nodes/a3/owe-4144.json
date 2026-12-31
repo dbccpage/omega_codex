@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16745. Recovered claim (low value): regge_codebase_hinge_deficit_and_gauss_bonnet_holonomy_audit: Simplicial mesh Regge hinge-deficit curvature & boundary Gauss-Bonnet holonomy in a 3-module codebase (`pricing_mesh`, `tax_mesh`, `settlement_mesh`): 1. Symbolic 3-triangle star Gauss-Bonnet holonomy vs. interior hinge-deficit law (in `1 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4172. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.regge_codebase_hinge_deficit_and_gauss_bonnet_holonomy_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d229c634154a5a7d53211c6e0fd04507ba2c547a402f4133add8e93bfd6c1d07",
+  "statement": "Discharged by DER-16745. Recovered claim (low value): regge_codebase_hinge_deficit_and_gauss_bonnet_holonomy_audit: Simplicial mesh Regge hinge-deficit curvature & boundary Gauss-Bonnet holonomy in a 3-module codebase (`pricing_mesh`, `tax_mesh`, `settlement_mesh`): 1. Symbolic 3-triangle star Gauss-Bonnet holonomy vs. interior hinge-deficit law (in `1 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4172. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.regge_codebase_hinge_deficit_and_gauss_bonnet_holonomy_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4f91fa8f32e09a07b62ae93b868566c98334809b2a451d52083dc52d36e041e3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part03
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part02
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part05
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part06
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part08
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part09
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part07
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part10
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.EllipticCurves.UniformizationLemmas.Part04
+
+namespace PadicSections.GrothendieckTeichmullerTheory.R
+
+theorem l21_closed (sq : X.SquarePathsHomotopic) : UniformizationLemma21 :=
+  l21_of sq sh_of sd_of uniformizationFirst_holds uniformizationSecond_holds uniformizationThirdPartOne_holds uniformizationThirdPartTwo_holds uniformizationThird_holds uniformizationStatement3_holds ks2_of
+
+end PadicSections.GrothendieckTeichmullerTheory.R

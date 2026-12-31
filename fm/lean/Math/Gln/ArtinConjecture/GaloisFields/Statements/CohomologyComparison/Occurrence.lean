@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.OccurrenceAndCuspidalPoints
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.WeightComparison
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.Fam
+def OccurrenceOfBlockOperators : Prop := OpsPMF → ArtinGalois.CuspidalCohomologyInputs.CoefficientModuleIsAlgebraic → PadicHeckeComparisonAtPoint → ComplexHeckeComparisonAtPoint → OccursInAlgebraicCohomology
+end ArtinGalois.Fam

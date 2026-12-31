@@ -1,10 +1,11 @@
 #![forbid(unsafe_code)]
 
+mod common;
+
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet};
 use std::ffi::OsStr;
 use std::fs;
-use std::io::ErrorKind;
 use std::path::{Path, PathBuf};
 use std::str;
 
@@ -108,7 +109,7 @@ fn krate() -> &'static Path {
     Path::new(env!("CARGO_MANIFEST_DIR"))
 }
 fn repo() -> &'static Path {
-    krate().ancestors().nth(3).unwrap()
+    krate().ancestors().nth(4).unwrap()
 }
 fn directory(r: &Row) -> PathBuf {
     repo().join(BASE).join("source").join(r.dir)
@@ -174,7 +175,7 @@ fn without_digest<'a>(r: &Row, raw: &'a [u8]) -> Result<[&'a str; 3], Fault> {
             }
             let file = dest.split(['#', '?']).next().unwrap_or(dest);
             if !in_family
-                && !dest.starts_with("../../../atlas/papers/")
+                && !dest.starts_with("../../../atlas/archive/")
                 && (file.ends_with(".rs") || file.ends_with(".lean"))
             {
                 return Err(Fault::Links);
@@ -232,15 +233,13 @@ fn reads_registered_notes_and_checks_migrated_targets() {
     for r in &ROWS {
         let raw = note_bytes(r);
         let [l, s, t] = pinned(r, &raw).unwrap_or_else(|e| panic!("{}: {e:?}", r.dir));
-        let lp = repo().join("lean4/CognitiveWarfare/Source").join(l);
         let ported = LEAN[r.l].1.is_some();
-        assert_eq!(lp.try_exists().unwrap(), ported, "{}", lp.display());
-        if ported {
-            regular(&lp);
+        let placed = common::ported_lean(repo(), l);
+        assert_eq!(placed.is_some(), ported, "{l}");
+        if let Some(path) = placed {
+            regular(&path);
             ported_notes += 1;
         } else {
-            // Distinguish absence from permission errors and dangling links.
-            assert_eq!(fs::symlink_metadata(&lp).unwrap_err().kind(), ErrorKind::NotFound);
             owed_notes += 1;
         }
         regular(&krate().join(".").join(s));
@@ -262,7 +261,7 @@ fn reads_registered_notes_and_checks_migrated_targets() {
 fn historical_count_is_per_suite_not_per_note() {
     // Read the dated statement, scoped to this node. Counting present-day
     // #[test] strings would neither identify that run nor establish a pass.
-    let book = fs::read_to_string(repo().join("atlas/atlas_claim_ledger.md")).unwrap();
+    let book = fs::read_to_string(repo().join("atlas/000-ATLAS-DAG/atlas_claim_ledger.md")).unwrap();
     let block = book.split_once("<a id=\"der-10573\"></a>").unwrap().1
         .split("<a id=\"").next().unwrap();
     let list = block.split_once("The crate tests ").unwrap().1

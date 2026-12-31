@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.Splitting.SplittingFromProjectors
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.Splitting.ClassProjectors
+
+namespace AbsoluteGrothendieck.PadicPeriodAnalysis.Split
+
+theorem classSplittingOfPieces_thm : classSplittingOfPieces :=
+  classSplittingOfPieces_of classProjectorsPolynomialLimit_thm
+
+end AbsoluteGrothendieck.PadicPeriodAnalysis.Split

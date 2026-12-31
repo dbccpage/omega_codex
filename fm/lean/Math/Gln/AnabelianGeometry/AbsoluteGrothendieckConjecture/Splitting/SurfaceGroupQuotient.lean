@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.Splitting.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SurfaceQuotient.Main
+
+namespace AbsoluteGrothendieck.WeightTowerSplitting
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.SenOperatorClosedSurface AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights
+  AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.T0 Matrix
+open AbsoluteGrothendieck.L0 (form chi shift dZ)
+open AbsoluteGrothendieck.UniformWeightSurfaceGroups (inv neg)
+open AbsoluteGrothendieck.DeterminantFactorization (ev Tor)
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem invariantRankDivisibleByIndex_holds : UniformWeightSurfaceGroups.InvariantRankDivisibleByIndex p := SurfaceGroupFreeCover.ranksOfTower_holds p (towerProperty_holds₇ p)
+theorem w96_Elv : Elv_Cut p := w96_Elv_of p (invariantRankDivisibleByIndex_holds p) (SurfaceGroupFreeCover.w97_Act p)
+theorem splittingAnyWeights_holds : SplittingAssembly.SplittingAnyWeights p := splittingAnyWeights_of_rank_of_action p (invariantRankDivisibleByIndex_holds p) (SurfaceGroupFreeCover.w97_Act p)
+theorem splittingProperty_holds₂ : UniformWeightSurfaceGroups.SplittingProperty p := splittingProperty_of_rank_of_action p (invariantRankDivisibleByIndex_holds p) (SurfaceGroupFreeCover.w97_Act p)
+theorem demushkin_allQuotientsSurfaceGroups_of_freeQuotient (h : UniformWeights.FreeQuotientIsSurfaceGroup p) : UniformWeights.DemushkinAllQuotientsSurfaceGroups p :=
+  SurfaceGroupFreeCover.demushkin_allQuotientsSurfaceGroups_of_splittingProperty p (open_subgroup_inherits_hypotheses p) (weight_set_symmetric p) (towerProperty_holds₇ p) (splittingProperty_holds₂ p) h
+
+end
+end AbsoluteGrothendieck.WeightTowerSplitting

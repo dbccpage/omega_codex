@@ -1,0 +1,19 @@
+import Gln.ArtinConjecture.SolubleLayers.Core.Chain
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.MainTheorems
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.ClozelRationality.Franke
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.LocalComponents.Flath
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.LocalComponents.PrincipalSeriesLevel
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.Chebotarev.ClassicalStatements
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.IdeleCharacters.CentralCharacterParameter
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.IdeleCharacters.IdeleNorm
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.HypothesisFreePart
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.AutomorphicHypotheses
+import Gln.ArtinConjecture.GaloisFields.Assembly.Germs.ContinuousJetModels
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.BaseChangeSupport.SphericalAlmostEverywhere
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TensorDecomposition.HypothesesHold
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SplitPlaceSupport.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.TorusSupport.Main
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 20000
+namespace ArtinSoluble
+end ArtinSoluble

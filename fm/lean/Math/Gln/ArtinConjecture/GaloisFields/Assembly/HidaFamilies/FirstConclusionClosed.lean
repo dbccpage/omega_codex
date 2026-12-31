@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyAssembly.FirstConclusionClosed
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.FirstConclusionLocal
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.LocalComponents.CentralCharacterUnits
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.IdeleCharacters.CentralCharacterParameter
+
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.FamilyFirstConclusionClosed.familyFirstConclusion_holds : ArtinGalois.Fam.FamilyFirstConclusionClosed.FamilyFirstConclusion := by
+  unfold ArtinGalois.Fam.FamilyFirstConclusionClosed.FamilyFirstConclusion
+  exact ArtinGalois.Fam.FamilyFirstConclusionLocal.firstConclusionOfCentralChar_holds ArtinSoluble.X.D9.N_Units_holds ArtinSoluble.X.d9.CenParC_holds

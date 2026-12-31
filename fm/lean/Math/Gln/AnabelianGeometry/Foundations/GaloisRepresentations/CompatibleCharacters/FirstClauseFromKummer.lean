@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.CompatibleCharacters.FirstClauseFromFrobenius
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.FromFunctionField
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.CompatibleCharacters.SecondClause
+
+namespace PadicSections
+namespace G
+
+theorem equivariantCharSystemTrivial_of_functionField (hF : FunctionFieldOverClosureConstants) (hC : KummerPicardMapExists) (hFr : FrobeniusFixingFiniteExtension) : EquivariantCharSystemTrivial :=
+  equivariantCharSystemTrivial_of_kummerPicard (kummerPicardCorrespondence_of_functionField hF hC) charSystemRestrictionInjective_holds hFr
+
+end G
+end PadicSections

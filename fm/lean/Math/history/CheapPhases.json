@@ -1,0 +1,9 @@
+{
+  "files": {
+    "CheapPhases/CliffordFromBookedPhases.lean": {"blob": "3ceea357e3048b2e00cc4e11622de5e3686cf21c", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "CheapPhases/EighthTurnBoundary.lean": {"blob": "c8ccf85c255afebd508970a2d3514ce6fd62399c", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "CheapPhases/QutritWigner.lean": {"blob": "abcc158943d9c4fe3e11778b447b988fd5af69e7", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "CheapPhases/SymplecticPresentation.lean": {"blob": "50575ab8cc38e5b287acd1c373308190b5d9ca19", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "CheapPhases/WeightsFromTable.lean": {"blob": "2fb81c3a432aebf328c602b4f54b6b8164e4e73b", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
+  }
+}

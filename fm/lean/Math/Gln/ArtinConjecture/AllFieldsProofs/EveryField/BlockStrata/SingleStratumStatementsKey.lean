@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.BlockStrata.DefsKey
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.BlockStrata.Unipotent.ParabolicElement
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.BlockStrata.Shapiro
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.BlockStrata.Unipotent.Main
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3

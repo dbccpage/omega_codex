@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralDecomposition.FibreFamily
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.FibreFamily
+def MeasurableFibreFamilyStatement : Prop := MeasurableFibreFamilyExists
+end ArtinGalois.AutomorphicHeckeAnalysis.FibreFamily

@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Unpriced countermodels with forced successor Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_priced_containers.md (sha256 d9e7423aaa44), countermodels. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "01fd13c06708177086be38b17c07ac7f7b75fa846dc52754ac853251df4e47fb",
+  "statement_sha256": "5818e32b0de5a34ef3595399d6b00a131ce72648f427caffa6a2bae683747e1f",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The two-state deterministic model and the unary canonical-mark regime each have one successor on the stated transition rules without a price ledger.",
-    "reviewed_statement_sha256": "01fd13c06708177086be38b17c07ac7f7b75fa846dc52754ac853251df4e47fb",
+    "reviewed_statement_sha256": "5818e32b0de5a34ef3595399d6b00a131ce72648f427caffa6a2bae683747e1f",
     "slug": "unpriced-deterministic-and-restricted-grammar-successor-controls",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

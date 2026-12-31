@@ -1,0 +1,10 @@
+import Gln.Reciprocity.AllWeights.Assembly.MainTheorems.Semisimplicity
+import Gln.Reciprocity.AllWeights.Assembly.MainTheorems.ConditionalPeriodRings
+import Gln.Reciprocity.FontaineMazur.WeightMonodromy
+
+theorem ReciprocityAllWeights.MainTheorems₅.rings : ReciprocityAllWeights.LocalGlobalCompatibility.FontaineLocalGlobalCompatibility ∧ ReciprocityAllWeights.LocalGlobalCompatibility.WeilDeligneDefinitionsAgree ∧ ReciprocityAllWeights.LocalGlobalCompatibility.DeRhamDefinitionsAgree ∧ ReciprocityAllWeights.LocalGlobalCompatibility.RingsAgree :=
+  ReciprocityAllWeights.ClosingFull.rings ReciprocityAllWeights.base
+
+theorem ReciprocityAllWeights.MainTheorems₅.galois : (GlobalDeRham.ArithmeticRepresentationsAreDeRham ∧ ReciprocityAllWeights.WeightMonodromy₂.WeightMonodromy ∧ ReciprocityAllWeights.CorrespondenceIsUnique) ∧
+    FontaineMazurTheory.GeometricRepresentationsAreArithmetic ∧ FontaineMazurTheory.WeightMonodromyForPureRepresentations ∧ ArtinAllFields.EF.Head :=
+  ⟨ReciprocityAllWeights.ClosingPre.galois, FontaineMazurTheory.geometricRepresentationsAreArithmetic, FontaineMazurTheory.weightMonodromyForPureRepresentations, ReciprocityAllWeights.everyFieldHead⟩

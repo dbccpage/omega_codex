@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaElements.FrobeniusReduction
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusExistence.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.TameInertia.FunctionFieldClosure
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RationalFunctionField.IsFunctionField
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ValueComparison.Main
+
+namespace PadicSections
+namespace G
+
+theorem inertialPairOfNontrivialImage_holds : InertialPairOfNontrivialImage := inertialPair_of_frobeniusExistsAtValuationRing functionFieldGaloisInertia_holds ratFunc_isFunctionField frobeniusExistsAtValuationRing_holds
+
+theorem unitValuesAtInertialPairs_holds : UnitValuesAtInertialPairs := unitValuesAtInertialPairs_of_nontrivialImage inertialPairOfNontrivialImage_holds
+
+end G
+end PadicSections

@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerGaloisGroup.StabilizerSurjectiveOfTransitive
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerGaloisGroup.Monotone
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerGaloisGroup.RelativeTransitivity
+
+namespace PadicSections
+namespace G
+
+theorem inertiaRestrictionSurjective_holds : InertiaRestrictionSurjective := towersStabOnto_of towerMonotoneRestrictionOnto_holds towerRelativeTransitive_holds
+
+end G
+end PadicSections

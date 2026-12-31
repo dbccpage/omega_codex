@@ -125,3 +125,10 @@ Toolchain: Lean 4.35.0, cargo 1.100.1, Python 3.13.18, Linux x86_64.
 Still open: F11b (re-ingest of a changed declaration keeps both versions) and
 F15 (some cross-split twins are not excluded). Verified training data stays on
 hold for both.
+
+Merged with `main` at `939ad22498` (memory cap, #1893). Conflicts resolved so
+that both hold: a refused or failed `archive-statements` read clears `--out`,
+and the replay-binding exporter runs under the child memory cap. The
+`lake build` of a trim check is not capped. On the merged tree: `cargo test`
+all targets exit 0 (lib 130); `pytest tests -n 3 --dist loadscope` exit 0, 830
+passed, 6 skipped, 1 xfailed.

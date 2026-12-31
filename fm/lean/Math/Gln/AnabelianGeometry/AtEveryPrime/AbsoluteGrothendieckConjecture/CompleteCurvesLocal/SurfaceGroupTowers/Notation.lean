@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.SurfaceGroupTowers.Notation
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.GaloisAction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowersAndLogarithmicForms.WeightOneForms.ConjugateTower.SemidirectConjugation
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 (BaseAtEveryPrime ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.OM
+export _root_.AbsoluteGrothendieck.CrossedProductTowers.OM (om_openSubgroupNhds_atEveryPrime)
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.OM

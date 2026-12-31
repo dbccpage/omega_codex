@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CochainOperators.ClosedForms
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyFiniteness.Main
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyFiniteness.DoubleCosetDecomposition
+import Gln.ArtinConjecture.GaloisFields.Families.ShapiroLemma.Main
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyFiniteness.StabilizerResolutionOpenLevel
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.TruncatedResolution.Main
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.lem5A_holds : ArtinGalois.Fam.Lem5A :=
+  ArtinGalois.Fam.cohomology_finiteness_holds ArtinGalois.Fam.double_coset_decomposition_holds ArtinGalois.Fam.shapiroStabiliserDecomposition_holds ArtinGalois.Fam.compactOpenStabiliserTypeFPInfinity_holds ArtinGalois.Fam.l5Hom2_holds

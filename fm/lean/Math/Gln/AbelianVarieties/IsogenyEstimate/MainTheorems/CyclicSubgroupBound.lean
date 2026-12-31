@@ -1,0 +1,19 @@
+import Mathlib
+import Gln.AbelianVarieties.IsogenyEstimate.Statement
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimateStatement
+import Gln.AbelianVarieties.IsogenyEstimate.Assembly.DiscriminantDichotomy
+import Gln.AbelianVarieties.IsogenyEstimate.MainTheorems.CyclicSubgroupBoundOfDiscriminant
+import Gln.AbelianVarieties.IsogenyEstimate.MainTheorems.IsogenyEstimate
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace IsogenyEstimate.MainTheorems₂
+
+theorem cyclicSubgroupBoundOfAbc_holds : IsogenyEstimate.CyclicSubgroupBoundOfAbc := cyclicSubgroupBoundOfAbc_of_discriminant IsogenyEstimate.F.F2_holds
+
+theorem topA : IsogenyEstimate.NonCMBoundOfAbcAndIsogenyEstimate := nonCMBoundOfAbcAndIsogenyEstimate_of_discriminant IsogenyEstimate.F.F2_holds
+
+theorem cyclicIsogenyBoundOfAbcPoly_holds : IsogenyEstimate.CyclicIsogenyBoundOfAbcPoly := IsogenyEstimate.cyclicIsogenyBoundOfAbcPoly_of_isogenyEstimate topA explicitIsogenyEstimate_holds
+
+end IsogenyEstimate.MainTheorems₂

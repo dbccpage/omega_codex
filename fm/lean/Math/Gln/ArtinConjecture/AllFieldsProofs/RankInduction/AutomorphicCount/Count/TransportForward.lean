@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.TransportDefs
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.ForwardTransport.Main
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ArtinAllFieldsProofs.EligibleFormCount.Count
+
+theorem forwardPadicTransport_holds : ForwardPadicTransport := ArtinAllFieldsProofs.EigenvectorForwardTransfer.forwardTransport_holds
+
+end ArtinAllFieldsProofs.EligibleFormCount.Count

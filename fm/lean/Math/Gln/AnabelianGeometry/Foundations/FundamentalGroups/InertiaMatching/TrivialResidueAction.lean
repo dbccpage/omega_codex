@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.StabilizerMaximalIdeal
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.ResidueConstant
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.AlgebraicOverTranscendental
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem stabilizerTrivialOnResidue_holds : StabilizerTrivialOnResidue :=
+  stabilizerTrivialOnResidue_of automorphismKeepsMaximalIdeal_holds residueRootCongruentConstant_holds residuallyTranscendentalSubfield_holds algebraicOverTranscendentalSubfield_holds sbResTop_holds
+
+end G
+end PadicSections
+
+end

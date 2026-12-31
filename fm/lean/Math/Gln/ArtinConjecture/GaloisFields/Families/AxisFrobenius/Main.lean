@@ -1,0 +1,11 @@
+import Gln.ArtinConjecture.GaloisFields.Families.AxisFrobenius.ValuationAssembly
+import Gln.ArtinConjecture.GaloisFields.Families.AxisFrobenius.DistinctPrimes
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.FrobeniusPowerValuation.frobPow2_holds : ArtinGalois.Fam.FrobeniusPowerValuation.FrobPow2 := ArtinGaloisProofs.FrobeniusPowerAction.frobPow2
+
+theorem ArtinGalois.Fam.FrobeniusPowerValuation.primesApart_holds : ArtinGalois.Fam.FrobeniusPowerValuation.PrimesApart := ArtinGaloisProofs.FrobeniusPowerAction.primesApart
+
+theorem ArtinGalois.Fam.FrobeniusPowerValuation.n_join3_holds : ArtinGalois.Fam.FrobeniusPowerValuation.ValuationOfRefinedFrobeniusPower := by
+  unfold ArtinGalois.Fam.FrobeniusPowerValuation.ValuationOfRefinedFrobeniusPower
+  exact ArtinGaloisProofs.FrobeniusPowerAction.characterValuation_of_frobeniusPower

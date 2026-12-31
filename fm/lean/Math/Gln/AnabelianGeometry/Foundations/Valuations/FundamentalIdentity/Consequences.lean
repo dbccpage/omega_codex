@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.Foundations.Valuations.FundamentalIdentity.Main02
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FrobeniusTrace.Part03
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FrobeniusTrace.Part04
+import Gln.AnabelianGeometry.Foundations.LFunctions.FrobeniusCounts.Part02
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+theorem frobeniusTrace_two_holds : T2 := frobeniusTrace_two_of_fundamentalIdentity fundamentalIdentity_holds
+theorem frobeniusTrace_three_holds : T3 := frobeniusTrace_three_of_fundamentalIdentity fundamentalIdentity_holds
+theorem frobeniusCount_two_holds : C2 := frobeniusCount_two_of_fundamentalIdentity fundamentalIdentity_holds
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

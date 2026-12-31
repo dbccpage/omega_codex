@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.TwistedNonvanishing.Statements
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.SolubleBaseChangeReduction
+def SolubleReductionOfInputs : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.GrunwaldWangSoluble → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehFixedFormBound → ArtinGalois.AutomorphicAnalyticInputs.TensorConductorInequality →
+  ArtinGalois.EllipticPrimeRank.E2p → ArtinGalois.TwistedNonvanishingTowers₂.SumWeakBaseChangeLemma → ArtinGalois.TwistedNonvanishingTowers₂.TowerMembersOftenGood
+end ArtinGalois.SolubleBaseChangeReduction

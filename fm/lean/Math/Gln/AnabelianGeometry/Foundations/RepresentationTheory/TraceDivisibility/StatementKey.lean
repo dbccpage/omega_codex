@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.TraceDivisibility.Main
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.TraceDivisibility.Part01
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.TraceDivisibility.Part02
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.TraceDivisibility.Part03
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.TraceDivisibility.Part04
+import Gln.AnabelianGeometry.Foundations.PadicGroups.CentralElement.Main
+import Gln.AnabelianGeometry.Foundations.Algebra.SymmetricFunctions.Divisibility
+namespace PadicSections.G.FunctionFieldLanglands
+theorem key_holds : Key :=
+  TraceDivisibilityCharacters.kOf_holds LocalSystemEquidistribution.cen_holds SymmetricFunctionAlgebra.div_holds TraceDivisibilityCharacters.k1_holds TraceDivisibilityCharacters.k2_holds TraceDivisibilityCharacters.k3_holds TraceDivisibilityCharacters.k4_holds
+end PadicSections.G.FunctionFieldLanglands

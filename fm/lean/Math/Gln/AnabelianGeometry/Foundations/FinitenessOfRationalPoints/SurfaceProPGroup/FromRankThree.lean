@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.SurfaceProPGroup.CompactnessReduction
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.SurfaceProPGroup.PencilConstants
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.SurfaceProPGroup.ConjugationGenerators
+
+namespace PadicSections
+namespace B
+
+theorem pure_group_theorem_of_rank_three : PureGroupTheoremOfRankThree := DeviationSymbols.pureGroupTheoremOfRankThree_of_pencil_constants padicPencilConstants_holds conjugationGeneratorCondition_holds
+
+end B
+end PadicSections

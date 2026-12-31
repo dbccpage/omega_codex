@@ -1,0 +1,115 @@
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.SecondComposition
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.SecondHypothesesPart01
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.SecondHypothesesPart02
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.FirstHypothesesPart01
+import Gln.ArtinConjecture.GaloisFields.Algebra.FiniteExtensions.Degree
+import Gln.ArtinConjecture.GaloisFields.Families.EisensteinPoints.EisensteinPolynomial
+import Gln.ArtinConjecture.GaloisFields.Families.SliceRings.Slice
+import Gln.ArtinConjecture.GaloisFields.Families.SliceRings.Main
+import Gln.ArtinConjecture.GaloisFields.Families.SliceDensity.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CyclicDescent.Main
+import Gln.ArtinConjecture.GaloisFields.Families.FamilyComparison.Main
+import Gln.ArtinConjecture.GaloisFields.Families.SeparatingHeckeElement.CoefficientExtension
+import Gln.ArtinConjecture.GaloisFields.Families.SeparatingHeckeElement.FamilyAtLevel
+import Gln.ArtinConjecture.GaloisFields.Families.SeparatingHeckeElement.MinimalPolynomial
+import Gln.ArtinConjecture.GaloisFields.Families.SeparatingHeckeElement.Separation
+import Gln.ArtinConjecture.GaloisFields.Algebra.PowerSeriesNormality.FlatnessAndConductor
+import Gln.ArtinConjecture.GaloisFields.Algebra.PowerSeriesNormality.Reducedness
+import Gln.ArtinConjecture.GaloisFields.Algebra.PowerSeriesNormality.ResidualReducedness
+import Gln.ArtinConjecture.GaloisFields.Algebra.PowerSeriesNormality.HypersurfaceReducedness
+import Gln.ArtinConjecture.GaloisFields.Algebra.PowerSeriesNormality.HeightOne
+import Gln.ArtinConjecture.GaloisFields.Algebra.PowerSeriesNormality.Main
+import Gln.ArtinConjecture.GaloisFields.Algebra.FiniteExtensions.NormalTensorProduct
+import Gln.ArtinConjecture.GaloisFields.Families.HidaLimit.Main
+import Gln.ArtinConjecture.GaloisFields.Families.HidaExistence.Main
+import Gln.ArtinConjecture.GaloisFields.Families.HidaSeparation.Main
+import Gln.ArtinConjecture.GaloisFields.Families.HidaSeparation.SeparatingElementMain
+import Gln.ArtinConjecture.GaloisFields.Families.HidaSeparation.Part03
+import Gln.ArtinConjecture.GaloisFields.Families.HidaVanishing.Main
+import Gln.ArtinConjecture.GaloisFields.Families.HidaVanishing.OccurrenceInDegree
+import Gln.ArtinConjecture.GaloisFields.Families.HidaVanishing.ComponentsMain
+import Gln.ArtinConjecture.GaloisFields.Families.HidaUniqueness.Main
+import Gln.ArtinConjecture.GaloisFields.Families.HidaNeighbourhood.Main
+import Gln.ArtinConjecture.GaloisFields.Families.HidaNeighbourhood.SeparationMain
+import Gln.ArtinConjecture.GaloisFields.Families.HidaNeighbourhood.Existence
+import Gln.ArtinConjecture.GaloisFields.Families.HidaLimit.ClassicalDensity
+import Gln.ArtinConjecture.GaloisFields.Families.ExtendedLimit.Main
+import Gln.ArtinConjecture.GaloisFields.Families.CoefficientExtension.IwasawaMain
+import Gln.ArtinConjecture.GaloisFields.Families.CoefficientExtension.AlgebraMain
+import Gln.ArtinConjecture.GaloisFields.Families.CoefficientExtension.ClassicalDensity
+import Gln.ArtinConjecture.GaloisFields.Families.LimitPoints.Main
+import Gln.ArtinConjecture.GaloisFields.Families.FixedComponent.Main
+import Gln.ArtinConjecture.GaloisFields.Families.CyclicAction.Main
+import Gln.ArtinConjecture.GaloisFields.Families.SplitWeightSpace.Main
+import Gln.ArtinConjecture.GaloisFields.Families.SplitWeightSpace.PlaceTorsor
+import Gln.ArtinConjecture.GaloisFields.Families.SplitWeightSpace.UnitsDecomposition
+import Gln.ArtinConjecture.GaloisFields.Families.SplitWeightSpace.DeltaDecomposition
+import Gln.ArtinConjecture.GaloisFields.Families.ConjugateForm.Main
+import Gln.ArtinConjecture.GaloisFields.Families.ConjugateForm.Ordinary
+import Gln.ArtinConjecture.GaloisFields.Families.ConjugateForm.Blocks
+import Gln.ArtinConjecture.GaloisFields.Families.ConjugateForm.LevelAndSatake
+import Gln.ArtinConjecture.GaloisFields.Families.CyclicExtension.Main
+import Gln.ArtinConjecture.GaloisFields.Families.ClassicalPointSelection.Continuity
+import Gln.ArtinConjecture.GaloisFields.Families.ClassicalPointSelection.FrobeniusPolynomial
+import Gln.ArtinConjecture.GaloisFields.Families.ClassicalPointSelection.Main
+import Gln.ArtinConjecture.GaloisFields.Families.EulerFactors.Main
+import Gln.ArtinConjecture.GaloisFields.Families.TraceApproximation.RationalLimit
+import Gln.ArtinConjecture.GaloisFields.Families.TraceApproximation.LocalParameters
+import Gln.ArtinConjecture.GaloisFields.Families.TraceApproximation.FrobeniusBounds
+import Gln.ArtinConjecture.GaloisFields.Families.CyclicExtension.FixedComponentMain
+import Gln.ArtinConjecture.GaloisFields.Families.UnramifiedDescent.Main
+import Gln.ArtinConjecture.GaloisFields.Families.DescentLevel.Main
+import Gln.ArtinConjecture.GaloisFields.Families.DescentLevel.UniformExponent
+import Gln.ArtinConjecture.GaloisFields.Parts.Part01
+import Gln.ArtinConjecture.GaloisFields.Families.OrdinaryDescent.Main
+import Gln.ArtinConjecture.GaloisFields.Families.OrdinaryDescent.Blocks
+import Gln.ArtinConjecture.GaloisFields.Families.BaseChangeMap.Main
+import Gln.ArtinConjecture.GaloisFields.Families.BaseChangeMap.Construction
+import Gln.ArtinConjecture.GaloisFields.Families.BaseChangeMap.Comparison
+import Gln.ArtinConjecture.GaloisFields.Families.BaseChangeMap.FractionField
+import Gln.ArtinConjecture.GaloisFields.Families.RamifiedDescent.LocalParameters
+import Gln.ArtinConjecture.GaloisFields.Families.TwistedEulerProduct.Main
+import Gln.ArtinConjecture.GaloisFields.Families.RamifiedDescent.LocalProduct
+import Gln.ArtinConjecture.GaloisFields.Families.TwistedEulerProduct.UniquenessAndUnramified
+import Gln.ArtinConjecture.GaloisFields.Families.CyclicDescent.Approximants
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyAssembly.Conclusions
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+noncomputable section
+
+open ArtinGalois.Fam in
+theorem ArtinGalois.Fam.FamilyAssemblyConclusions.familySecondConclusion_holds : ArtinGalois.Fam.FamilyAssemblyConclusions.FamilySecondConclusion := by
+  unfold ArtinGalois.Fam.FamilyAssemblyConclusions.FamilySecondConclusion ArtinGalois.Fam.FamilySecondComposition.SecondConclusionWithTraces
+  intro inst up
+  have f61 : OccurringPointsClosed := up.occurringPointsClosed₂
+  have f62 : SimplePointLifting := up.f62
+  have f63 : SimplePointEtaleOverBase := up.f63
+  have hFA := ArtinGalois.Fam.FirstHypotheses.normalityComposition_holds ArtinGalois.FA.powerSeriesExtensionFlat_holds ArtinGalois.FA.conductorOfFlat_holds ArtinGalois.FA.faithfulReducedOfFlat_holds
+    ArtinGalois.FA.charPReducedOfFlat_holds ArtinGalois.FA.coprimeKernelReducedOfFaithful_holds ArtinGalois.FA.heightOneReducedOfCoprimeCase_holds ArtinGalois.FA.valuativeOfFlatHeightOneReduced_holds
+    ArtinGalois.FA.normalityOfFaithfulReduced_holds ArtinGalois.FA.normal_tensorProduct_holds
+  have h11 : N_F11_1 := ArtinGalois.Fam.SecondHypotheses.c_11_holds ArtinGalois.Fam.F11_one.n_join_holds ArtinGalois.Fam.HidaExistenceSeparation.n_join_holds
+    ArtinGalois.Fam.PointSeparation.n_join2_holds ArtinGalois.Fam.PointSeparation.heckeElementSeparatesFibre_holds ArtinGalois.Fam.PointSeparation.approximantUniqueInFibre_holds ArtinGalois.Fam.PointSeparation.etaleAtApproximantPoint_holds
+    ArtinGalois.Fam.HidaVanishing.n_join_holds ArtinGalois.Fam.HidaVanishing.rootsAreHeckeValues_holds ArtinGalois.Fam.HidaVanishing.pCo_holds ArtinGalois.Fam.PointUniqueness.n_join_holds
+    ArtinGalois.Fam.NearbyPoints.n_join_holds ArtinGalois.Fam.NearbyPoints.nearSep_holds ArtinGalois.Fam.NearbyPoints.nearEx_holds
+    ArtinGalois.Fam.F11_one.pDense_holds ArtinGalois.Fam.UnramifiedIwasawaPoints.n_join_holds ArtinGalois.Fam.UnramifiedIwasawaPoints.iwasawaPointExtension_holds ArtinGalois.Fam.UnramifiedIwasawaPoints.derivativeClearsDenominators_holds
+    ArtinGalois.Fam.UnramifiedIwasawaPoints.tensorIntegrallyClosed_holds ArtinGalois.Fam.UnramifiedIwasawaPoints.pDenseW_holds ArtinGalois.Fam.limitEigensystemImplication_holds ArtinGalois.Fam.simplePointUniqueComponentImplication_holds
+    f61 f62 f63
+  have h120 : N_F12_0 := ArtinGalois.Fam.SecondHypotheses.c_120_holds ArtinGalois.Fam.F12_zero.n_join_holds ArtinGalois.Fam.WeightGaloisAction.n_sig_holds
+    ArtinGalois.Fam.WeightGaloisAction.n_coord_holds ArtinGalois.Fam.WeightGaloisAction.pNorm_holds ArtinGalois.Fam.WeightGaloisAction.pTorsor_holds
+    ArtinGalois.Fam.WeightGaloisAction.rankinSelbergTowerBounds_holds ArtinGalois.Fam.WeightGaloisAction.pD_holds ArtinGalois.Fam.ConjugateForm.n_join_holds ArtinGalois.Fam.ConjugateForm.pOrd_holds
+    ArtinGalois.Fam.ConjugateForm.pBlk_holds ArtinGalois.Fam.ConjugateForm.pLev_holds ArtinGalois.Fam.ConjugateForm.pSat_holds
+  have h121a : N_F12_1a := ArtinGalois.Fam.SecondHypotheses.c_121a_holds ArtinGalois.Fam.F12_one.n_join_holds ArtinGalois.Fam.F12_one.p_cont_holds
+    ArtinGalois.Fam.CharacterContinuity.n_lim_holds ArtinGalois.Fam.CharacterContinuity.pAxFrob_holds ArtinGalois.Fam.F12_one.nonvanishingAtFiniteOrderPoint_holds
+  have heul : TwistedEulerOfTraceFormula := ArtinGalois.Fam.SecondHypotheses.c_eul_holds ArtinGalois.Fam.TwistedEulerPolynomialsAnalytic.n_join_holds ArtinGalois.Fam.TwistedEulerPolynomialsAnalytic.pTr_holds
+    ArtinGalois.Fam.TwistedEulerPolynomialsAnalytic.pLoc_holds ArtinGalois.Fam.TwistedEulerPolynomialsAnalytic.pBd_holds
+  have hbcd := ArtinGalois.Fam.SecondHypotheses.fixedComponentDescentBothForms_holds ArtinGalois.Fam.FixedComponentDescentParts.n_join_holds ArtinGalois.Fam.FixedComponentDescentParts.pFix_holds
+    ArtinGalois.Fam.CyclicDescentUnramified.n_join_holds ArtinGalois.Fam.CyclicDescentLevel.n_join_holds ArtinGalois.Fam.CyclicDescentLevel.qLev_holds
+    ArtinGalois.Fam.CyclicDescentOldform.n_join_holds ArtinGalois.Fam.CyclicDescentOldform.ordinarityDescends_holds ArtinGalois.Fam.CyclicDescentOldform.blocksDescend_holds
+    ArtinGalois.Fam.CyclicDescentHeckeAlgebra.n_join_holds (ArtinGalois.Fam.ShiftedDatumTransfer.n_join_holds ArtinGalois.Fam.ShiftedDatumTransfer.qCmp_holds) ArtinGalois.Fam.CyclicDescentHeckeAlgebra.pFrac_holds
+    ArtinGalois.Fam.FixedComponentDescentParts.pLoc_holds ArtinGalois.Fam.TwistedEulerPolynomials₂.n_join_holds ArtinGalois.Fam.TwistedEulerPolynomials₂.qLoc_holds
+    ArtinGalois.Fam.TwistedEulerPolynomials₂.qUniq_holds ArtinGalois.Fam.TwistedEulerPolynomials₂.anchorIsClassical_holds ArtinGalois.Fam.TwistedEulerPolynomials₂.qUnr_holds ArtinGalois.Fam.fixedComponentBaseChangeOfParts_holds
+  exact (ArtinGalois.Fam.SecondComposition.j2_holds ArtinGalois.FA.f_degree_holds ArtinGalois.FA.finite_extension_roots_holds hFA.2 ArtinGalois.Fam.existsEisensteinPolynomial_holds
+    h11 ArtinGalois.Fam.sliceBasicProperties_holds ArtinGalois.Fam.sliceCompleteLocal_holds ArtinGalois.Fam.sliceExistenceAndDensity_holds
+    h120 h121a ArtinGalois.Fam.cyclicDescent_holds heul hbcd.1 hbcd.2
+    ArtinGalois.Fam.F12_three.coefficientExtensionGeneration_holds ArtinGalois.Fam.F12_three.n_Lev_holds ArtinGalois.Fam.F12_three.minimalPolynomialTheorem_holds
+    ArtinGalois.Fam.F12_three.separationAboveOriginTheorem_holds ArtinGalois.Fam.F12_three.n_join2_holds) up

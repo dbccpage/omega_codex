@@ -1,0 +1,11 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.RegularPlace.InertiaAction
+import Gln.AnabelianGeometry.Foundations.Valuations.RegularPlace.Existence
+
+namespace PadicSections
+namespace G
+
+theorem existsTameInertiaElement_holds : ExistsTameInertiaElement := existsTameInertiaElement_of existsRegularPlaceAtConstant_holds tameInertiaAtRegularPlace_holds
+
+end G
+end PadicSections
