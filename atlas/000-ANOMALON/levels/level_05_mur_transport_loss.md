@@ -51,7 +51,7 @@ MUR (Meta-Unifying Re-Presentation) concerns transport of representations betwee
    - **Approximated** (preserved within a stated tolerance)
    - **Unresolved** (no determination made)
 
-4. **Quantitative Transport** (prose): for FOC packets, compatible linear transports satisfy $T_1 d_0 = d_0' T_0$, $T_2 d_1 = d_1' T_1$, and $T_2 a_2 = a_2' S_2$. The first and third give $T_1(\operatorname{im} d_0) \subseteq \operatorname{im} d_0'$ and $T_2(\operatorname{im} a_2) \subseteq \operatorname{im} a_2'$, so classes go to classes. They give no inequality between $\Phi_1$ or $\Gamma_2$ before and after; that needs a norm bound on $T_1$, $T_2$.
+4. **Quantitative Transport** (prose): for FOC packets, compatible linear transports satisfy $T_1 d_0 = d_0' T_0$, $T_2 d_1 = d_1' T_1$, and $T_2 a_2 = a_2' S_2$. The first and third give $T_1(\operatorname{im} d_0) \subseteq \operatorname{im} d_0'$ and $T_2(\operatorname{im} a_2) \subseteq \operatorname{im} a_2'$, so classes go to classes. In finite dimension $T_1$ and $T_2$ have finite weighted norms $C_1$, $C_2$, and the squares give $\Phi_1' \le C_1\Phi_1$ and $\Gamma_2' \le C_2\Gamma_2$. They do not show that the values stay the same or do not grow; not growing follows if $C_1, C_2 \le 1$. This has no Lean proof here.
 
 ---
 

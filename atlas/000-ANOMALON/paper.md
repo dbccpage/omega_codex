@@ -37,7 +37,7 @@ obstruction picture under score errors has a sharp radius ([ANM-123](paper_claim
 carry certificates ([ANM-057](paper_claim_ledger.md#anm-057), [ANM-058](paper_claim_ledger.md#anm-058)). Hitting every obstruction of a goal that leaves out the protected
 states does not give a repair that keeps them ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-064](paper_claim_ledger.md#anm-064), [ANM-065](paper_claim_ledger.md#anm-065)), and when repairs undo
 one another's results, it can happen that no order works ([ANM-067](paper_claim_ledger.md#anm-067)). For reachability every obstruction after a new
-capability was one before, but a different one can become minimal. A goal that is not monotone can lose a success by gaining one ([ANM-066](paper_claim_ledger.md#anm-066)). Every finite obstruction family is realized by a smallest
+capability was one before, but a different one can become minimal. A goal that is not monotone can lose a success by gaining a capability ([ANM-066](paper_claim_ledger.md#anm-066)). Every finite obstruction family is realized by a smallest
 assignment space ([ANM-062](paper_claim_ledger.md#anm-062), [ANM-063](paper_claim_ledger.md#anm-063)).
 
 ## 3. Paths and games
@@ -70,11 +70,11 @@ two computations needs a specific interface summary ([ANM-022](paper_claim_ledge
 
 ## 6. Local pieces and the whole
 
-Local answers glue on trees and under running intersection, and can fail on cycles
+Consistent local answers glue on trees, and compatible ones under running intersection. On a cycle, answers can agree on every pair and have no global one
 ([ANM-037](paper_claim_ledger.md#anm-037), [ANM-046](paper_claim_ledger.md#anm-046), [ANM-092](paper_claim_ledger.md#anm-092), [ANM-093](paper_claim_ledger.md#anm-093), [ANM-097](paper_claim_ledger.md#anm-097)). A map can hide an incompatibility that was
 there before it ([ANM-094](paper_claim_ledger.md#anm-094)). A fixed table of correlations can have no local
-account at all ([ANM-099](paper_claim_ledger.md#anm-099)), and for balanced tables its distance to the nearest local one is known
-exactly ([ANM-124](paper_claim_ledger.md#anm-124)). For constraints that each read finitely many variables over finite domains, every
+account at all ([ANM-099](paper_claim_ledger.md#anm-099)), and for balanced tables whose four CHSH winning probabilities sum
+to at least 3 its distance to the nearest local one is known exactly ([ANM-124](paper_claim_ledger.md#anm-124)). For constraints that each read finitely many variables over finite domains, every
 finite part solvable is enough ([ANM-121](paper_claim_ledger.md#anm-121)). A verdict that ignores relabeling sees only orbits
 ([ANM-101](paper_claim_ledger.md#anm-101), [ANM-031](paper_claim_ledger.md#anm-031)).
 
@@ -139,7 +139,7 @@ holds and the law fails.
 **Which law to try is a question about a language.** Take the laws one can
 write as a finite list of tests. The best one to reuse is the weakest test that
 still implies the target. It exists exactly when the list contains the join of
-its sound tests, and a short search finds it or shows it is missing
+its sound tests. When the cases can be listed, a short search finds it or shows it is missing
 ([ANM-117](paper_claim_ledger.md#anm-117)). Left identity and "is the swap" are
 both sound and neither implies the other, so a list holding just those two has
 no best law. One added test repairs it, and the join of the two is the only

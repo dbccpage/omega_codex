@@ -73,6 +73,13 @@ Each note says near its top what is proved.
 | ANM-014 | All states | Protected states |
 | ANM-017 | More seeds can remove a protected result | An operation can leave a larger set while it stays inside a smaller one |
 | ANM-019 | Every relation contains a largest congruence | Every equivalence relation does |
+| ANM-013 | Zero cost breaks minimality | The budgeted graph need not be the smallest; one example |
+| ANM-018 | An obstruction persists under any lift | When the projection commutes with the maps |
+| ANM-053 | Directed bounds | Bounds on absolute differences |
+| ANM-084 | No border works for run counts | For the greedy count of pairs `00` |
+| ANM-087 | Smaller than any partition | Than any partition that respects steps and outputs |
+| ANM-117 | A search in every case | When the cases can be listed |
+| ANM-123 | The family changes above the margin | Some error above the margin changes it |
 | ANM-023 | Growing knowledge becomes complete | A bound on the number of strict gains |
 | ANM-052 | Pairwise faithful parts | Parts that are each faithful |
 | ANM-060 | Greedy removal reaches a minimal subset | A minimal subset exists |
@@ -88,7 +95,7 @@ Each note says near its top what is proved.
 | ANM-034, 043, 067, 073, 077 | One part without a cited theorem | Theorem cited |
 | ANM-041 | Three parts, evidence for one | Cites the theorems for the first two |
 | Paper, sections 1 to 4 | Fewest tags from pairwise conflicts; order matters; a lift "must"; certificates of reachability | Several answers need a hypergraph; no order may work; a lift "can" fail; certificates of failure |
-| Paper, sections 6 to 8 | Gluing fails on cycles; two cases; a ban by syntax; no finite set of tests is enough | Can fail; cases; a ban by wording; not while a case the test accepts is untried |
+| Paper, sections 6 to 8 | Gluing fails on cycles; two cases; a ban by syntax; no finite set of tests is enough | Consistent answers glue, and cycles can fail; cases; a ban by wording; not while a case the test accepts is untried |
 | Paper, v0.2.0 part | Two files said to be in the tree, two line counts; a rank bound on every path; a "zero-axiom" label on two theorems | Marked as recorded at the time; the later theorem without the stream; label removed |
 | Audit 001 itself | AUD-013, AUD-017 and two rows under Coherence | Corrected there |
 
