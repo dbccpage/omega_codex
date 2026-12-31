@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.13 (2026-12-31), open audit findings repaired.
+**AuthorityEffect:** None. **Version:** 1.13 (2026-12-31), some of the open audit findings repaired.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
@@ -104,7 +104,7 @@ result, and none stands in for the next.
 forever, even if a menu change touches nothing but the menu ([ANM-131](paper_claim_ledger.md#anm-131)). What has to be compared is not one
 step with the next but every configuration with every later one: if finitely many measures suffice so that one
 of them has fallen between any two, every run ends ([ANM-129](paper_claim_ledger.md#anm-129)). When the measures have heights k₁ to kₙ, a run has at
-most (k₁ + 1)···(kₙ + 1) configurations, and this is attained ([ANM-130](paper_claim_ledger.md#anm-130)). For finitely many menus it is enough to look at
+most (k₁ + 1)···(kₙ + 1) configurations, and this is attained ([ANM-130](paper_claim_ledger.md#anm-130)). For finitely many menus, when the steps at each fixed menu end, it is enough to look at
 returns: one measure per menu, compared only when the run comes back to that menu. The first result is known
 from program verification; for the others earlier versions were not searched for in depth.
 
@@ -182,10 +182,10 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
-sentence with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more. Six files in
-[lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.
+sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more. Six files in
+[lean4](lean4/README.md#not-built) are fragments whose definitions are lost, and seven newer ones belong to no build target. No claim uses them.
 Six files with Mathlib repeat results of core files. For each pair the theorems named in the bridge now follow from the core
-([ANM-125](paper_claim_ledger.md#anm-125) to [ANM-157](paper_claim_ledger.md#anm-157)); three of the pairs only for types in the lowest universe.
+([ANM-125](paper_claim_ledger.md#anm-125) and [ANM-154](paper_claim_ledger.md#anm-154) to [ANM-157](paper_claim_ledger.md#anm-157)); three of the pairs only for types in the lowest universe.
 
 ## Open work
 

@@ -1,6 +1,6 @@
 # Lean
 
-All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0.
+All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0, except those listed under [Not built](#not-built).
 
 - `lake build` here builds [AnomalonV000.lean](AnomalonV000.lean), [OnlineMemory.lean](OnlineMemory.lean),
   [AuditRepairs.lean](AuditRepairs.lean), [LevelClaims.lean](LevelClaims.lean) and [Recovery.lean](Recovery.lean)
@@ -38,6 +38,12 @@ cannot be compiled and nothing in the paper rests on them: HiddenFirstHitRepair.
 MinimumPhantomFreeLibraries.lean, OptimalAdaptiveAcquisition.lean,
 OptimalEnergyInterfaceAcquisition.lean, QuantitativeGlobalization.lean and
 RelationalTransferCalculus.lean.
+
+Seven files were added on 2026-12-31 and belong to no build target: AlternationDepthOfGoals.lean, AnytimeFalseDiscoveryControl.lean,
+ConsistencyOrderOfAHypergraph.lean, InvariantLanguageCompleteness.lean, LearningLawsFromRefutations.lean, MissingEquation.lean and
+TwoSidedRepairCertificates.lean. Six of them do not compile as they stand; for AlternationDepthOfGoals.lean this was not settled.
+LearningLawsFromRefutations.lean holds only `#print axioms` lines. No claim here cites them.
+[PR 1932](https://github.com/dbccpage/omega_codex/pull/1932) repairs and records six of them.
 
 Three files are scripts, run with `lake env lean` after a build: AxiomAudit.lean prints axioms,
 CheckClaims.lean and CheckDuplicates.lean check the recovered claims.

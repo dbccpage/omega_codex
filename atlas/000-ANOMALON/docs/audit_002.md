@@ -86,19 +86,22 @@ Each note says near its top what is proved.
 | ANM-045 | An early stop costs a stated excess | Exceeds the threshold by at most that amount |
 | ANM-078 | Breaking an invariant does not reach the target | Need not |
 | ANM-125 | Every definition is carried | The definitions the two theorems use |
+| ANM-022 | Costs through a boundary need the best plan at each value | At most the sum of the best costs at any value; one example where greed pays double |
+| ANM-024 | An invariant of each step holds along every history | When it holds at the start |
 | ANM-023 | Growing knowledge becomes complete | A bound on the number of strict gains |
 | ANM-052 | Pairwise faithful parts | Parts that are each faithful |
 | ANM-060 | Greedy removal reaches a minimal subset | A minimal subset exists |
 | ANM-091 | The converse fails | It fails when only monotone transformations are considered |
-| ANM-012, 068 | Any start | A protected start |
+| ANM-012, 068 | Any start; any closed region | A protected start; a closed region that contains it |
 | ANM-026 | Infinite rule sets | Finite lists of rules, over any set of statements |
 | ANM-036, 108 | A general law from one example | What the example shows |
 | ANM-080 | Parity looks random | It is not determined. No probability is proved |
 | ANM-093 | Any local answer; on a tree always | Every answer at a scope, when shared variables stay connected; on a tree, every answer at the root |
 | ANM-105 | Finitely many members | The minimal members, finitely many |
-| ANM-002, 007, 009, 033, 044, 045, 047, 050, 051, 054, 057, 059, 067, 075, 077, 079, 085, 099, 100, 121, 122 | Terms missing, loose or in conflict | Terms stated |
+| ANM-002, 007, 009, 033, 038, 043, 044, 045, 047, 050, 051, 054, 057, 059, 061, 067, 075, 077, 079, 085, 099, 100, 121, 122 | Terms missing, loose or in conflict | Terms stated |
 | ANM-030, 052, 054 | "Is" or "still" from one example, or a missing condition | "Can" or "need not", condition stated |
 | ANM-034, 043, 067, 073, 077 | One part without a cited theorem | Theorem cited |
+| ANM-130, 131, 133 and one sentence in section 7 (from main) | No bound at all; menus "without a repeat"; no choice; state steps not mentioned | There need not be one; different menus; choice for infinite runs; state steps must end |
 | ANM-041 | Three parts, evidence for one | Cites the theorems for the first two |
 | Paper, sections 1 to 4 | Fewest tags from pairwise conflicts; order matters; a lift "must"; certificates of reachability | Several answers need a hypergraph; no order may work; a lift "can" fail; certificates of failure |
 | Paper, sections 6 to 8 | Gluing fails on cycles; two cases; a ban by syntax; no finite set of tests is enough | Consistent answers glue, and cycles can fail; cases; a ban by wording; not while a case the test accepts is untried |
@@ -129,7 +132,7 @@ Lean 4.35.0, Mathlib v4.35.0, Linux x86-64.
 | `lake build` | `atlas/000-ANOMALON/lean4/mathlib` | exit 0, 9089 jobs |
 | `lake build` | `fm/lean` | exit 0, 145 jobs |
 | `StatementCensus.lean` on the eight new modules | both packages | exit 0, no flags |
-| `lean4_anti_pattern_auditor.py --path lean4 --package lean4` | `atlas/000-ANOMALON` | 0 findings |
+| `lean4_anti_pattern_auditor.py --path lean4 --package lean4` | `atlas/000-ANOMALON` | 7 findings, all `AP_LN_005`: the seven files from main that belong to no build target |
 | `pytest` on `test_concrete_defect_repairs.py`, `test_lean_comment_scanner.py`, `test_lean_statement_shapes.py` | repository root | 42 passed |
 
 The new files use no `sorry`, no `native_decide` and no axiom outside `propext`, `Classical.choice` and `Quot.sound`.

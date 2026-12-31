@@ -20,7 +20,7 @@ Steps are relations on `C`. A run takes a step of any relation at any time.
    configurations, and for every `n` and `k` some system attains it.
 4. Two-level revision: all runs end exactly when, at every menu, the state
    changes from one arrival to a later one end, and no run visits
-   infinitely many menus without repeating one (`allRunsFinite_iff_interaction`).
+   infinitely many different menus (`allRunsFinite_iff_interaction`).
 
 Known: item 1 is the termination theorem of Podelski and Rybalchenko (2004).
 Constructive proofs are due to Vytiniotis, Coquand and Wahlstedt (almost full
@@ -620,7 +620,7 @@ def Round (St : M → Q → Q → Prop) (Me : M × Q → M × Q → Prop) (c d :
 def Return (St : M → Q → Q → Prop) (Me : M × Q → M × Q → Prop) (m : M) (s s' : Q) : Prop :=
   TransGen (Round St Me) (m, s) (m, s')
 
-/-- Rounds never pass through infinitely many menus without repeating one. -/
+/-- Rounds never pass through infinitely many different menus. -/
 def NoEscape (St : M → Q → Q → Prop) (Me : M × Q → M × Q → Prop) : Prop :=
   ¬ ∃ f : Nat → M × Q, (∀ k, TransGen (Round St Me) (f k) (f (k + 1))) ∧
     ∀ i j, (f i).1 = (f j).1 → i = j
