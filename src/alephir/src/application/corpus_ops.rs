@@ -296,9 +296,24 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         } else {
             None
         };
-        let null_tree = Value::Null;
-        let type_tree = match &shared {
-            Some(_) => &null_tree,
+        // Statement keys, head and structural signature read the type tree:
+        // a shared record's type is expanded (types are small; past the
+        // allowance the record is refused, never keyed from nothing). Its
+        // exact key streams the body from the table.
+        let expanded_type = match &shared {
+            Some(v) => match v.expand_value(v.type_root, crate::domain::shared_expr::DEFAULT_TREE_NODES) {
+                Ok(t) => Some(t),
+                Err(e) => {
+                    return Ok(MathematicalOutcome::Refused(crate::outcome::RefusalReason::new(
+                        "budget-exceeded",
+                        format!("line {line_idx}: type tree: {}", e.refusal().detail),
+                    )))
+                }
+            },
+            None => None,
+        };
+        let type_tree = match &expanded_type {
+            Some(t) => t,
             None => obj.get("type_tree").ok_or_else(|| {
                 EngineError::new(
                     "malformed-record",
@@ -477,7 +492,10 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             mid
         };
 
-        let ek = exact_key(universe_count, type_tree, body_tree)?;
+        let ek = match &shared {
+            Some(v) => v.exact_key(universe_count).map_err(|e| e.engine())?,
+            None => exact_key(universe_count, type_tree, body_tree)?,
+        };
         let tk = type_key(universe_count, type_tree)?;
         let sk = skeleton_key(universe_count, type_tree)?;
         let hc = head_constant(type_tree);
@@ -1048,6 +1066,77 @@ mod tests {
         }
 
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Phase 10.1 regression witness: a shared record gets the same exact,
+    /// type and skeleton keys, head constant and structural signature as the
+    /// tree record of the same declaration (before the fix every shared
+    /// record was keyed from a null type tree).
+    #[test]
+    fn shared_and_tree_records_get_the_same_keys() {
+        use crate::domain::shared_expr::SharedView;
+        let nm = |s: &str| json!([null, s]);
+        let shared: Value = json!({"name": "M.k", "module": "M", "kind": "def", "level_params": ["u"], "safety": "safe",
+            "schema": "export-ir-v2", "schema_version": 2, "expr_encoding": "shared-dag/v1",
+            "expr_nodes": [["c", nm("Nat"), []], ["c", nm("Eq"), [["u", 0]]], ["v", 0], ["@", 1, 2],
+                           ["pi", 0, 0, 3, "x"], ["lam", 0, 0, 2, "x"]],
+            "type_root": 4, "body_root": 5, "type_tree": null, "body_tree": null,
+            "body_status": "extracted", "extra": {}, "kind_status": "extracted", "deps_value_status": "complete",
+            "is_private_name": false, "is_unsafe": false, "type_binders": [["x", 0]], "body_binders": [["x", 0]],
+            "deps_type": ["Eq", "Nat"], "deps_body": [], "deps_value": [], "deps_rules": [], "deps_direct": ["Eq", "Nat"],
+            "mutual_group": ["M.k"], "reducibility_hints": {"kind": "opaque"}, "attributes": {}, "tree_stats": {},
+            "decl_range": {"start_line": 1, "end_line": 1, "start_col": 0, "end_col": 1},
+            "source_file": "/p/.lake/build/lib/lean/M.olean"});
+        let mut shared = shared;
+        shared["axiom_census"] = json!({"direct_axiom_deps": [], "direct_axiom_deps_status": "complete",
+                "direct_syntactic_deps": ["Eq", "Nat"], "direct_syntactic_deps_status": "complete",
+                "missing_direct_deps": [], "missing_transitive_constants": [], "transitive_axioms": [],
+                "transitive_method": "test", "transitive_status": "collected"});
+        let o = shared.as_object().unwrap();
+        let v = SharedView::of(o).unwrap();
+        let mut tree = o.clone();
+        for k in ["expr_encoding", "expr_nodes", "type_root", "body_root"] {
+            tree.remove(k);
+        }
+        tree.insert("type_tree".into(), v.expand_value(4, 100).unwrap());
+        tree.insert("body_tree".into(), v.expand_value(5, 100).unwrap());
+        let mut keys = Vec::new();
+        for (tag, line) in [("tree", Value::Object(tree)), ("shared", shared.clone())] {
+            let dir = std::env::temp_dir().join(format!("aleph_ir_shared_keys_{tag}_{}", std::process::id()));
+            let _ = std::fs::remove_dir_all(&dir);
+            std::fs::create_dir_all(&dir).unwrap();
+            let db_path = dir.join("c.sqlite");
+            let out = ingest_jsonl(
+                Cursor::new(line.to_string() + "\n"),
+                &IngestConfig {
+                    db_path: db_path.clone(),
+                    compiler_identity: String::new(),
+                    exporter_identity: "ExportIR".to_owned(),
+                    proof_body_policy: "omitted".to_owned(),
+                    package: "aleph".to_owned(),
+                    source_sha256: String::new(),
+                    owner: String::new(),
+                    batch_size: 10,
+                    resume: false,
+                    budget: Budget::unbounded(),
+                },
+            )
+            .unwrap();
+            assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{tag}: {out:?}");
+            let row = match inspect_declaration(&db_path, None, Some("M.k"), Some("M")).unwrap() {
+                MathematicalOutcome::Accepted(d) => {
+                    assert!(d.verified_round_trip, "{tag}: round trip");
+                    let m = d.summary;
+                    (m.exact_key, m.type_key, m.skeleton_key, m.head_constant)
+                }
+                other => panic!("{tag}: {other:?}"),
+            };
+            keys.push(row);
+            let _ = std::fs::remove_dir_all(&dir);
+        }
+        assert_eq!(keys[0], keys[1]);
+        assert_eq!(keys[0].3, None, "a pi type has no head constant");
+        assert_eq!(keys[0].0, crate::domain::ir_keys::exact_key(1, &v.expand_value(4, 100).unwrap(), Some(&v.expand_value(5, 100).unwrap())).unwrap());
     }
 
     #[test]

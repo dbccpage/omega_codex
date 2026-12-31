@@ -287,6 +287,26 @@ impl<'a> SharedView<'a> {
         Ok((h.0.finalize().iter().map(|b| format!("{b:02x}")).collect(), bytes))
     }
 
+    /// `exact_key` of the record (`sha256(canonical_json([universe_count,
+    /// type_tree, body_tree|null]))`, see `ir_keys::exact_key`) streamed from
+    /// the table: the same key a tree record of the same declaration gets,
+    /// without building the body tree.
+    pub fn exact_key(&self, universe_count: i64) -> Result<String, SharedError> {
+        let io = |e: std::io::Error| bad(format!("write failed: {e}"));
+        let mut h = Sha256Writer(Sha256::new(), 0);
+        h.write_all(format!("[{universe_count},").as_bytes()).map_err(io)?;
+        self.expand_to(self.type_root, &mut h, None)?;
+        h.write_all(b",").map_err(io)?;
+        match self.body_root {
+            Some(b) => {
+                self.expand_to(b, &mut h, None)?;
+            }
+            None => h.write_all(b"null").map_err(io)?,
+        }
+        h.write_all(b"]").map_err(io)?;
+        Ok(h.0.finalize().iter().map(|b| format!("{b:02x}")).collect())
+    }
+
     /// `[name, binder_kind]` for every binder of the tree under `root`, in the
     /// tree's pre-order (the `type_binders` / `body_binders` of a tree record;
     /// `let` binders have kind 0). Refuses past `max_binders`.
