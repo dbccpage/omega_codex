@@ -558,3 +558,13 @@ fn the_values_a_game_records_are_bounded() {
     log.push(honest(&g, Move::VerifyZero {}));
     assert_eq!(application::replay(p, &log).unwrap_err(), more);
 }
+
+/// Counted by hand, numerator bits plus denominator bits, zero being 0/1.
+#[test]
+fn recorded_bits_count_sections_and_duals() {
+    let mut g = Game::new(triangle());
+    g.submit(&honest(&g, cut(&["0", "1", "2"]))).unwrap();
+    assert_eq!(g.recorded_bits(), 1 + 2 + 3);
+    g.submit(&honest(&g, Move::VerifyDual { dual: rs(&["1", "1", "1"]) })).unwrap();
+    assert_eq!(g.recorded_bits(), 6 + 6 + 6);
+}

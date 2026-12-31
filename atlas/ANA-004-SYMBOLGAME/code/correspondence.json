@@ -1,272 +1,85 @@
 {
- "schema": "sg.correspondence/v1",
- "lean_toolchain": "v4.35.0",
- "mathlib": "v4.35.0",
- "claims": [
-  {
-   "claim_id": "SG-01",
-   "paper_location": "paper.md \u00a74",
-   "mathematical_statement": "If y is a weight-bounded circulation and <residual(x), y> = D(x), then D(x) <= D(s) for every section s.",
-   "lean_declarations": [
-    "SymbolGame001.Graph.host_check_optimal",
-    "SymbolGame001.Graph.weak_duality",
-    "SymbolGame001.Graph.balance_bridge"
-   ],
-   "lean_status": "PROVED_LEAN (over Mathlib rationals)",
-   "axiom_dependencies": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "rust_symbols": [
-    "domain::game::check_dual"
-   ],
-   "python_interfaces": [
-    "SessionController.submit"
-   ],
-   "test_ids": [
-    "a_dual_certificate_establishes_the_minimum_and_survives_retraction",
-    "rust_agrees_with_every_lean_case",
-    "a_certified_minimum_is_never_beaten"
-   ],
-   "counterexample_ids": [
-    "DUAL_NOT_CIRCULATION, DUAL_EXCEEDS_WEIGHT, DUALITY_GAP fixture cases"
-   ],
-   "paper_lean_correspondence": "EXACT",
-   "lean_rust_correspondence": "FIXTURE_TESTED (160 cases from lean/HostFixtures.lean); no proof that the Rust code realises the Lean definitions",
-   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
-   "verification_evidence": [
-    "lake env lean on the whole file, 0 errors, 0 sorry"
-   ],
-   "remaining_obligations": [
-    "Formal Lean-to-Rust realization"
-   ]
-  },
-  {
-   "claim_id": "SG-02",
-   "paper_location": "paper.md \u00a74",
-   "mathematical_statement": "D(x) = 0 exactly when x matches every claim.",
-   "lean_declarations": [
-    "SymbolGame001.Graph.zero_cost_exact",
-    "SymbolGame001.Graph.exact_zero_cost",
-    "SymbolGame001.Graph.phi_zero_iff_exact"
-   ],
-   "lean_status": "PROVED_LEAN",
-   "axiom_dependencies": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "rust_symbols": [
-    "domain::game::defect",
-    "Move::VerifyZero"
-   ],
-   "python_interfaces": [
-    "SessionController.submit"
-   ],
-   "test_ids": [
-    "cut_descends_and_solves"
-   ],
-   "counterexample_ids": [],
-   "paper_lean_correspondence": "EXACT",
-   "lean_rust_correspondence": "FIXTURE_TESTED (160 cases from lean/HostFixtures.lean)",
-   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
-   "verification_evidence": [
-    "same Lean check"
-   ],
-   "remaining_obligations": []
-  },
-  {
-   "claim_id": "SG-03",
-   "paper_location": "paper.md \u00a75",
-   "mathematical_statement": "An accepted cut does not increase the defect.",
-   "lean_declarations": [
-    "SymbolGame001.Host.cut_not_worse"
-   ],
-   "lean_status": "PROVED_LEAN (model). Governor.CutTerms states a strict form the engine does not require",
-   "axiom_dependencies": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "rust_symbols": [
-    "Game::check"
-   ],
-   "python_interfaces": [],
-   "test_ids": [
-    "descent_and_replay",
-    "every_refusal_is_typed_and_changes_nothing"
-   ],
-   "counterexample_ids": [
-    "retraction can raise the defect"
-   ],
-   "paper_lean_correspondence": "EXACT",
-   "lean_rust_correspondence": "UNVERIFIED",
-   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
-   "verification_evidence": [
-    "proptest"
-   ],
-   "remaining_obligations": [
-    "Rust refinement of the Host model"
-   ]
-  },
-  {
-   "claim_id": "SG-04",
-   "paper_location": "paper.md \u00a75",
-   "mathematical_statement": "A refused proposal leaves section, state digest, events and certified minimum unchanged.",
-   "lean_declarations": [
-    "SymbolGame001.Host.next"
-   ],
-   "lean_status": "DEFINITIONAL in the model",
-   "axiom_dependencies": [],
-   "rust_symbols": [
-    "Game::submit"
-   ],
-   "python_interfaces": [
-    "SessionController.submit"
-   ],
-   "test_ids": [
-    "every_refusal_is_typed_and_changes_nothing",
-    "test_b_invalid_proposal_changes_nothing"
-   ],
-   "counterexample_ids": [],
-   "paper_lean_correspondence": "UNFORMALIZED",
-   "lean_rust_correspondence": "UNVERIFIED",
-   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
-   "verification_evidence": [
-    "unit and e2e tests"
-   ],
-   "remaining_obligations": []
-  },
-  {
-   "claim_id": "SG-05",
-   "paper_location": "paper.md \u00a76",
-   "mathematical_statement": "Replaying the same problem and proposal log yields the same state, events and log digest.",
-   "lean_declarations": [],
-   "lean_status": "UNFORMALIZED",
-   "axiom_dependencies": [],
-   "rust_symbols": [
-    "application::replay"
-   ],
-   "python_interfaces": [
-    "SessionController.load"
-   ],
-   "test_ids": [
-    "descent_and_replay",
-    "test_f_replay_recomputes_the_same_state",
-    "the_log_digest_covers_the_whole_record"
-   ],
-   "counterexample_ids": [
-    "a changed move with old digests is refused",
-    "a reworded or dropped proposal leaves the events equal; only log_digest differs",
-    "digests are unkeyed, so a fully rebuilt record replays cleanly"
-   ],
-   "paper_lean_correspondence": "UNFORMALIZED",
-   "lean_rust_correspondence": "UNVERIFIED",
-   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
-   "verification_evidence": [
-    "proptest and e2e"
-   ],
-   "remaining_obligations": []
-  },
-  {
-   "claim_id": "SG-06",
-   "paper_location": "paper.md \u00a74",
-   "mathematical_statement": "Every problem has an optimal section with a dual certificate, reached by at most two accepted moves.",
-   "lean_declarations": [
-    "SymbolGame001.LP.farkas",
-    "SymbolGame001.Graph.certificate_exists",
-    "SymbolGame001.Graph.phi_exists_unique",
-    "SymbolGame001.Host.two_moves_decide"
-   ],
-   "lean_status": "PROVED_LEAN (existence; not constructive search)",
-   "axiom_dependencies": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "rust_symbols": [],
-   "python_interfaces": [],
-   "test_ids": [
-    "optimal fixture cases find a certificate for all 40 small problems",
-    "a_solution_longer_than_its_claims_can_be_submitted"
-   ],
-   "counterexample_ids": [
-    "fixed: with one 96-character limit for claims and moves, a solvable path had no expressible solution"
-   ],
-   "paper_lean_correspondence": "EXACT",
-   "lean_rust_correspondence": "PARTIAL: the literal bound that lets the engine express such moves is argued in problem.rs, not mechanized",
-   "rust_python_correspondence": "UNVERIFIED",
-   "verification_evidence": [
-    "Lean check",
-    "finite search on 40 cases"
-   ],
-   "remaining_obligations": [
-    "A certificate finder in the engine",
-    "Mechanize the literal bound"
-   ]
-  },
-  {
-   "claim_id": "SG-07",
-   "paper_location": "paper.md \u00a78",
-   "mathematical_statement": "A rewrite reachability result marked closed lists every reachable term.",
-   "lean_declarations": [],
-   "lean_status": "UNFORMALIZED",
-   "axiom_dependencies": [],
-   "rust_symbols": [
-    "domain::rewrite::reachable"
-   ],
-   "python_interfaces": [
-    "SessionController.rewrite"
-   ],
-   "test_ids": [
-    "reachability_closes_or_says_it_did_not",
-    "expansions_are_counted_over_fitting_positions_only"
-   ],
-   "counterexample_ids": [],
-   "paper_lean_correspondence": "UNFORMALIZED",
-   "lean_rust_correspondence": "UNVERIFIED",
-   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
-   "verification_evidence": [
-    "unit tests"
-   ],
-   "remaining_obligations": [
-    "Completeness proof; link to lean/Rewriting.lean"
-   ]
-  },
-  {
-   "claim_id": "SG-08",
-   "paper_location": "paper.md \u00a75",
-   "mathematical_statement": "After any sequence of moves, a recorded minimum is the true minimum.",
-   "lean_declarations": [
-    "SymbolGame001.Host.run_sound",
-    "SymbolGame001.Host.history_kept"
-   ],
-   "lean_status": "PROVED_LEAN (model)",
-   "axiom_dependencies": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "rust_symbols": [
-    "Game::submit",
-    "Game::certified_minimum"
-   ],
-   "python_interfaces": [],
-   "test_ids": [
-    "a_dual_certificate_establishes_the_minimum_and_survives_retraction",
-    "a_zero_minimum_is_not_an_obstruction"
-   ],
-   "counterexample_ids": [],
-   "paper_lean_correspondence": "EXACT",
-   "lean_rust_correspondence": "UNVERIFIED",
-   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
-   "verification_evidence": [
-    "proptest"
-   ],
-   "remaining_obligations": [
-    "Rust refinement of the Host model"
-   ]
-  }
- ]
+ "schema": "sg.correspondence/v2",
+ "evidence_classes": {
+  "LEAN_VERIFIED": "A theorem about the Lean definitions. It says nothing about the Rust code by itself.",
+  "DIFFERENTIALLY_CHECKED": "The compiled Lean model and Rust gave equal answers on shared cases. Not a theorem.",
+  "COMPUTATIONALLY_CHECKED": "Tests of the Rust or Python code alone.",
+  "ASSUMED": "Taken as true and not checked here.",
+  "OPEN": "Neither shown nor refuted.",
+  "REFUTED": "Shown false, with the witness named."
+ },
+ "not_established": "No theorem connects any Rust function to a Lean definition. Every link between the two languages is DIFFERENTIALLY_CHECKED at most.",
+ "shared_cases": {
+  "file": "tests/fixtures/host_cases.jsonl",
+  "lines": 275,
+  "answered_by": "lean/HostFixtures.lean",
+  "also_run": "400 new problems in CI, and 1,500 games once by hand (seed 77), with no disagreement"
+ },
+ "axioms": "axiom_ledger.json lists what every theorem named here rests on",
+ "claims": {
+  "SG-01": "certificate optimality",
+  "SG-02": "defect computation",
+  "SG-03": "supported moves",
+  "SG-04": "refusal semantics",
+  "SG-05": "event replay",
+  "SG-06": "certificate optimality",
+  "SG-07": "rewriting",
+  "SG-08": "terminal states",
+  "SG-09": "certificate optimality"
+ },
+ "topics": {
+  "problem validation": [
+   {"evidence": "DIFFERENTIALLY_CHECKED", "claim": "Rust accepts a problem exactly when the Lean `Wire.problem` does: names, counts, duplicates, loops, positive weights, literal limits.", "lean": ["Wire.problem"], "rust": ["domain::problem::Problem::try_from"], "tests": ["rust_gives_the_answers_of_the_lean_model", "test_python_refuses_nothing_that_lean_accepts"], "unproved": "Both are separate statements of the same rules. No theorem relates them, and the shared cases do not reach every limit."},
+   {"evidence": "LEAN_VERIFIED", "claim": "A problem that Lean accepts satisfies the hypotheses of the theorems, because `Wire.problem` has to build a `Graph.Terms` to accept it.", "lean": ["Wire.problem", "SymbolGame001.Graph.Terms"]},
+   {"evidence": "COMPUTATIONALLY_CHECKED", "claim": "Each limit is inclusive and enforced on both sides.", "rust": ["domain::problem"], "tests": ["invalid_problems_cannot_be_built_or_deserialized", "weights_and_claims_are_bounded_apart_and_together"]}
+  ],
+  "rational representation": [
+   {"evidence": "LEAN_VERIFIED", "claim": "The Lean parser accepts one spelling for each value.", "lean": ["Wire.parseRat_spelling", "Wire.parseRat_injective"]},
+   {"evidence": "DIFFERENTIALLY_CHECKED", "claim": "Rust accepts and refuses the same literals.", "lean": ["Wire.parseRat"], "rust": ["domain::exact::Rat::parse"], "tests": ["rust_gives_the_answers_of_the_lean_model", "rationals_have_one_spelling"], "unproved": "Equality of the two parsers on every string. Not Unicode digits, signs or lengths beyond the listed cases."},
+   {"evidence": "ASSUMED", "claim": "num-bigint and num-rational compute exactly.", "rust": ["Cargo.lock"]}
+  ],
+  "defect computation": [
+   {"evidence": "DIFFERENTIALLY_CHECKED", "claim": "Rust `defect` is the Lean `D`. Rust sums integers over one common denominator; Lean sums rationals.", "lean": ["SymbolGame001.Graph.D"], "rust": ["domain::game::defect", "domain::exact::reduced"], "tests": ["rust_gives_the_answers_of_the_lean_model", "test_engine_defect_equals_reference_on_rationals", "fractional_weights_claims_and_duals_are_exact"], "unproved": "That the integer form equals the rational form for every input."},
+   {"evidence": "LEAN_VERIFIED", "claim": "`D` is zero exactly when every claim is matched.", "lean": ["SymbolGame001.Graph.phi_zero_iff_exact", "SymbolGame001.Graph.zero_cost_exact"]}
+  ],
+  "certificate validity": [
+   {"evidence": "DIFFERENTIALLY_CHECKED", "claim": "Rust `check_dual` accepts and refuses the same duals as the model, with the same reason.", "lean": ["SymbolGame001.Host.stepE"], "rust": ["domain::game::check_dual"], "tests": ["rust_gives_the_answers_of_the_lean_model", "every_refusal_is_typed_and_changes_nothing"], "unproved": "Equality of the two checks for every dual."},
+   {"evidence": "LEAN_VERIFIED", "claim": "Zero divergence as the engine computes it is the balance condition of the theorem.", "lean": ["SymbolGame001.Graph.balance_bridge"]}
+  ],
+  "certificate optimality": [
+   {"evidence": "LEAN_VERIFIED", "claim": "A dual that passes the check shows that no vertex values have a smaller defect.", "lean": ["SymbolGame001.Graph.host_check_optimal", "SymbolGame001.Graph.weak_duality"], "rust": ["domain::game::check_dual"], "tests": ["a_certified_minimum_is_never_beaten"], "unproved": "For the Rust function: only through the row above."},
+   {"evidence": "LEAN_VERIFIED", "claim": "Every problem has a section and a dual that pass. This is an existence proof and gives no algorithm.", "lean": ["SymbolGame001.Graph.certificate_exists", "SymbolGame001.Host.two_moves_decide"]},
+   {"evidence": "COMPUTATIONALLY_CHECKED", "claim": "The finder returned a certificate the host accepted on every problem tried.", "rust": ["domain::finder::search", "application::complete"], "tests": ["the_host_accepts_every_result", "known_minima", "coprime_denominators_at_the_input_limit"], "unproved": "That it always finishes. finder.rs gives an argument on paper; Lean does not check it."},
+   {"evidence": "OPEN", "claim": "A useful bound on the number of search steps.", "rust": ["domain::finder::MAX_SEARCH_STEPS"], "unproved": "The most seen is 50,053, against a limit of 100,000."},
+   {"evidence": "ASSUMED", "claim": "Some optimal section and dual always fit the literal limits.", "rust": ["domain::problem::MAX_INPUT_CHARS_TOTAL"], "tests": ["a_solution_longer_than_its_claims_can_be_submitted"], "unproved": "Rests on total unimodularity of incidence matrices, which is classical and not mechanized here."},
+   {"evidence": "REFUTED", "claim": "The recovered descent, reading each claim whole, is fast on small problems.", "tests": ["leapfrogging_claims_finish_quickly"], "unproved": "Five vertices and eight edges took it more than 100,000 steps. Reading claims four bits at a time takes fewer than 200."}
+  ],
+  "supported moves": [
+   {"evidence": "DIFFERENTIALLY_CHECKED", "claim": "cut, verify_zero, verify_dual, retract and assert have the effect of the runnable model on sections, defects and minima.", "lean": ["SymbolGame001.Host.stepE"], "rust": ["domain::game::Game::check", "domain::game::Game::submit"], "tests": ["rust_gives_the_answers_of_the_lean_model", "test_every_lean_game_crosses_both_ways"], "unproved": "Refinement for every game."},
+   {"evidence": "LEAN_VERIFIED", "claim": "The runnable model is the model of the theorems.", "lean": ["SymbolGame001.Host.stepE_eq_step"]},
+   {"evidence": "LEAN_VERIFIED", "claim": "An accepted cut does not raise the defect.", "lean": ["SymbolGame001.Host.cut_not_worse"]},
+   {"evidence": "REFUTED", "claim": "No accepted move raises the defect.", "tests": ["retraction_restores_the_section_before_the_target"], "unproved": "A retract can, by design."}
+  ],
+  "refusal semantics": [
+   {"evidence": "DIFFERENTIALLY_CHECKED", "claim": "For the eight reasons in the model, Rust gives the same one, checked in the same order.", "lean": ["SymbolGame001.Host.Code", "SymbolGame001.Host.stepE"], "rust": ["domain::game::RefusalCode"], "tests": ["rust_gives_the_answers_of_the_lean_model"], "unproved": "Agreement on every input."},
+   {"evidence": "LEAN_VERIFIED", "claim": "A refused move anywhere in a game changes nothing that follows.", "lean": ["SymbolGame001.Host.refused_move_is_inert"], "tests": ["every_refusal_is_typed_and_changes_nothing"]},
+   {"evidence": "COMPUTATIONALLY_CHECKED", "claim": "The other eight reasons concern the envelope: schema, problem, parent state, proposer text, literal size, dimension, claimed defect, claimed digest.", "rust": ["domain::game::Game::submit"], "tests": ["every_refusal_is_typed_and_changes_nothing"], "unproved": "They are not in the Lean model."}
+  ],
+  "terminal states": [
+   {"evidence": "LEAN_VERIFIED", "claim": "After any moves, SOLVED, OBSTRUCTED and OBSTRUCTED_AT_MINIMUM are true of the problem. OPEN claims nothing.", "lean": ["SymbolGame001.Host.status_sound", "SymbolGame001.Host.run_sound"]},
+   {"evidence": "DIFFERENTIALLY_CHECKED", "claim": "Rust reports the status the model reports.", "lean": ["SymbolGame001.Host.status"], "rust": ["domain::game::Game::status"], "tests": ["rust_gives_the_answers_of_the_lean_model", "obstructed_is_distinct_from_open_and_from_at_minimum"], "unproved": "Agreement on every game."},
+   {"evidence": "COMPUTATIONALLY_CHECKED", "claim": "No request field sets a status, a minimum or an event.", "rust": ["domain::game::Event"], "tests": ["test_a_forged_outcome_is_refused_or_recomputed"]},
+   {"evidence": "REFUTED", "claim": "A search that stops at its limit shows that a problem has no certificate.", "lean": ["SymbolGame001.Graph.certificate_exists"], "rust": ["application::SearchOutcome::SearchExhausted"], "tests": ["exhaustion_is_not_impossibility"], "unproved": "Every problem has one."}
+  ],
+  "event replay": [
+   {"evidence": "LEAN_VERIFIED", "claim": "In the model, playing a log in two parts gives the state of playing it whole, and history only grows.", "lean": ["SymbolGame001.Host.run_append", "SymbolGame001.Host.history_kept"]},
+   {"evidence": "COMPUTATIONALLY_CHECKED", "claim": "Replaying a Rust session gives the same state, events and digest of the log.", "rust": ["application::replay"], "tests": ["descent_and_replay", "test_f_replay_recomputes_the_same_state", "the_log_digest_covers_the_whole_record"], "unproved": "Digests are not in the Lean model."},
+   {"evidence": "COMPUTATIONALLY_CHECKED", "claim": "A changed move, a stale proposal or a digest of another game is refused.", "rust": ["domain::game::Game::submit"], "tests": ["test_f_replay_recomputes_the_same_state", "every_refusal_is_typed_and_changes_nothing"]},
+   {"evidence": "ASSUMED", "claim": "SHA-256 collisions are not found.", "rust": ["domain::game::framed_sha256"], "tests": ["digests_match_an_independent_computation"]},
+   {"evidence": "REFUTED", "claim": "A digest shows who wrote a record, or that it was never rebuilt.", "tests": ["the_log_digest_covers_the_whole_record"], "unproved": "Digests carry no key. A record rebuilt from the start replays cleanly."}
+  ],
+  "rewriting": [
+   {"evidence": "COMPUTATIONALLY_CHECKED", "claim": "A reachable set marked closed is complete.", "rust": ["domain::rewrite::reachable"], "tests": ["reachability_closes_or_says_it_did_not", "expansions_are_counted_over_fitting_positions_only"], "unproved": "No completeness proof, and no link to lean/Rewriting.lean."}
+  ]
+ }
 }

@@ -31,9 +31,11 @@ this folder's crates: `immune_fence.rs`, `prompt_artifact.rs`, `prompt_turn.rs`.
 ## 3. Missing in the Symbol Game (add only when a phase needs it)
 
 - A proposer field richer than an id, if seats must be told apart in events.
-- A certificate finder. The host only checks; Lean proves that a certificate always exists
-  (`Graph.certificate_exists`), so a failed search never means there is none.
 - Persistence: sessions are in memory.
+
+The game can already finish itself: the `complete` command returns proposals that end in a
+certificate, or says that its search ran out of steps. The second never means that a
+certificate does not exist. A seat may use it as an opponent or a check, through `sg` only.
 
 ## 4. Phases
 
