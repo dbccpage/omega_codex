@@ -54,7 +54,13 @@ jobs:
           python-version: "3.12"
       - name: Check the Aleph import boundary
         run: |
-          if ! git diff --quiet "$BASE_REF" -- fm/lean lean4/lakefile.toml lakefile.toml; then
+          # The generated Lean estate inventory is not an input to the boundary check.
+          if ! git diff --quiet "$BASE_REF" -- fm/lean lean4/lakefile.toml lakefile.toml \
+            ':(exclude,glob)fm/lean/_lean_tree/**/*.jsonl.gz' \
+            ':(exclude,glob)fm/lean/_lean_batches/*.json' \
+            ':(exclude)fm/lean/_lean_tree.json' \
+            ':(exclude)fm/lean/_lean_processing.json' \
+            ':(exclude)fm/lean/_lean_summary.json'; then
             python fm/lean/Aleph/check_import_boundary.py
           fi
       - name: Select lanes
