@@ -21,7 +21,7 @@ from gr_l1.domain.regge.ponzano_regge import (
     evaluate_schlafli_path_bound,
 )
 
-_EXP_ROOT = Path(__file__).resolve().parents[2]
+_EXP_ROOT = Path(__file__).resolve().parents[3]
 _NC_DIR = _EXP_ROOT / "algebraic_quantization_of_gravity_from_the_null_cone"
 _SPEC_DIR = _EXP_ROOT / "speculative"
 

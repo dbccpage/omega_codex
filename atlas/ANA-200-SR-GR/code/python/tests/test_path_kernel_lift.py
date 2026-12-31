@@ -36,7 +36,7 @@ ILLEGAL = (
 
 def test_no_illegal_imports() -> None:
     src = (
-        Path(__file__).resolve().parents[2]
+        Path(__file__).resolve().parents[3]
         / "src"
         / "gr_l1"
         / "domain"
