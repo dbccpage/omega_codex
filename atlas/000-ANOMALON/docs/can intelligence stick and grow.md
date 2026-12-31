@@ -1,6 +1,7 @@
 # Can intelligence stick and grow?
 
 Research programme, 2026-11-01; dependency crosswalk reviewed 2026-10-31.
+Updated 2026-12-31 from the [ANA-011-COGOPS index](../../ANA-011-COGOPS/README.md). AuthorityEffect: None.
 
 Section index: [research core](research_core.md) (canonical finite manuscript) ·
 [claim ledger](claims.md) · [sources and prior art](sources.md) ·
@@ -12,6 +13,21 @@ experiments: [economics](../experiments/economics.md), [longitudinal](../experim
 The central question is how actors and institutions accumulate, retain and improve
 their ability to answer relevant questions—and how that process stalls, degrades
 or is disrupted. More stored claims or more computation alone are not evidence of growth.
+
+## Where the manuscripts now stand (ANA-011-COGOPS, 2026-12-31)
+
+The [ANA-011 index](../../ANA-011-COGOPS/README.md) groups the later manuscripts. Each result holds only on its manuscript's stated terms and comparison class. None is a measured fact about people or institutions.
+
+- **Memory and handoff** (011, 016, 018, 022): six rotating desks need one to six retained bits, depending on authorized shifts and the handoff deadline. A known retry window can reduce the exact handoff-state count. Teaching a successor after record loss costs one, two or four replies, depending on prompts and whether a reply may be lost.
+- **Locating faults** (012, 019): path comparisons identify a faulty desk. For seven serial desks, batching review rounds changes the exact diagnosis cost from seven to four to three. Passage receipts alone cannot reveal masked faults.
+- **Stopping and remedies** (013, 014): in a two-step review, exact worst expected regret falls from 2 to 8/9 when the actor may privately choose a stopping time. A certificate resisting f withdrawals needs f + 1 independent vetoes per remedy on the one-veto terms.
+- **Shared referents** (015): the largest class of interchangeable labels sets how many anchors a receiver needs.
+- **Warrant and mandate** (020, 021, 032, 033): separate totals bound readiness, and execution needs its own evidence. Benchmark warrant implies external warrant exactly on pair subsumption. A declared capability is diagnosable from a report exactly when it is constant on that report's fibres.
+- **Custody and counts** (021, 025-031): an eight-case register prices counts under different starting records. Disjoint supports can share equal full marginals. A protected pin rejects a store-local replacement.
+- **Intelligence claims** (005): the surviving sections of a reading of George Hotz and his sources. The original P-numbered claim ledger is missing.
+- **Papers 000-008**: relational memory and recursive-improvement limits (000), contextual self-certification (001), institutions that can know (002), Bell extensions (003), institutional knowledge (004), cognitive warfare (005), observer limits (006), carrier-relative first contact (007, 008).
+
+Caveats. The ANA-011 claim ledgers have not been audited against the papers and DAG, so treat each claim as unverified until checked. Where this file says "admitted", read "on terms": the word "admission" is retired in favour of "terms" (Jeremy, 2026-11-17). The sections below keep their 2026-11-01 wording until a rename pass.
 
 ## The conceptual spine
 
