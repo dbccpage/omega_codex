@@ -1,14 +1,3 @@
---- yaml
-title: 40_fsp_problem_examples
-file_name: 40_fsp_problem_examples.md
-file_location: ~/anomalon_kernel/.canon/batch_00_fsp/
-status: Goo
-invariance_level: Tier 8
-logic_system: Unclassified
-substrate: Markdown
-content_hash: 2f8f58fe0906df7fcddc1d7eef9c3f70bfa225f38a212088dd4d67c7fc57723a
-version: 1
----
 # Fermion Sign Problem (FSP) Benchmark Catalog
 *A reference set of canonical systems where the Fermion Sign Problem appears.*
 
@@ -17,7 +6,7 @@ Date: 2026
 
 ---
 
-# Overview
+## Overview
 
 The **Fermion Sign Problem (FSP)** occurs when the configuration weights in Monte Carlo sampling are not positive-definite.  
 Instead:
