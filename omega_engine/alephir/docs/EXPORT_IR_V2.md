@@ -149,6 +149,27 @@ are recomputed here; a claim that fails is refused, not downgraded.
 Snapshot reuse (`expr_dag`) keys on `artifact_set_digest`, the SHA-256 over all
 present shards, so a changed private or server shard is a changed artifact.
 
+## Shared expressions (`--shared-exprs`, `shared-dag/v1`, phase 10.1B)
+
+With `--shared-exprs` each record carries its expressions as a table instead of
+trees: `expr_encoding: "shared-dag/v1"`, `expr_nodes` (a list of nodes, each
+the tree node with child positions replaced by indices of earlier nodes; binder
+nodes carry the binder name last), `type_root`, `body_root` (or `null`), and
+`type_tree: null`, `body_tree: null`. Nodes are shared when `Expr.equal`, so
+the table is linear in distinct subterms: the GaussianIntegers proof line that
+was 245 MB as a tree is 90 KB. A forward or self reference is refused.
+
+| Reader | Behaviour |
+|---|---|
+| Rust `ingest` | interns the table directly; type expanded for statement keys (refused past 2^20 nodes); exact key streamed from the table. Same nodes, keys, deps and signatures as the tree record (T100: all 10,257 equal) |
+| Rust `normal-forms`, `axiom-census`, `audit` | read a tree view (`shared-dag/v1:tree-view`): type expanded; a theorem's proof stays in the table (`body_tree: null`, `body_tree_view: in-table`, `body_tree_nodes`) |
+| Rust `shared-correspondence` | checks a shared export against a tree export of the same module (expansion byte-equal) |
+| Python `export_ir_v2` | refuses shared records (Rust only) |
+
+`SharedView::merkle_sha256` (`expr-merkle/v1`) is a layout-independent content
+address used for acquisition references. Equal hashes name a candidate only;
+identity stays `Expr.equal`.
+
 ## Compatibility
 
 * v1 record fields keep their names and meaning; on the Mark module the native
