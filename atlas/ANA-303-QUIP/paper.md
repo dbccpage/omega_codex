@@ -1,6 +1,6 @@
 # QUIP: a density-state measure of prompt ambiguity, and what it cannot do
 
-**AuthorityEffect:** None. **Version:** 0.1.5 (draft). **Date:** 2026-12-31.
+**AuthorityEffect:** None. **Version:** 0.1.6 (draft). **Date:** 2026-12-31.
 
 Claims are labelled in [paper_claim_ledger.md](paper_claim_ledger.md). Edits are recorded in [paper_change_log.md](paper_change_log.md).
 
@@ -169,6 +169,8 @@ The route "proceed" accepts nothing. It means only that this stage has no questi
 
 Leave-one-out ablation has a known blind spot: two parts that say the same thing each score zero, because either covers for the other.
 
+**Build and mutation checks (2026-12-31).** `lake build` from the committed `lean4/` files succeeds, and the reported axioms are only `propext`, `Classical.choice` and `Quot.sound`. `cargo mutants` made 320 changes to `domain/quip` and `quip_pilot.rs`: 285 were caught, 2 caused a timeout, 17 did not compile and 16 went unnoticed. The 16 are boundary and arithmetic changes in code that returns floating-point values (`state.rs`, `ask.rs`, and one in `measure`). Tests for them would add floating-point use beyond the approved counts.
+
 ## 9. Experiment: pilot run, full test not run
 
 **Pilot.** The pilot takes 48 items from CLAMBER [14], 24 marked ambiguous and 24 clear. The published file has 3,202 rows. For each item it draws five readings at temperature 1, makes one pairwise judgement and one direct rating of ambiguity at temperature 0. Same, partly overlapping and different pairs get similarity 1, 1/2 and 0. A reading's features are its mean similarities to each group. Four measures are scored by AUROC: density entropy, diagonal entropy, cluster entropy and the direct rating. Question length is scored beside them, because short questions are more often marked ambiguous in this set (Section 3.1).
@@ -225,7 +227,7 @@ The author supplied ten older prompts, each asking for a Rust module about one m
 | Mean design entropy, bits per question | 0.61 | under 0.01 |
 | Passed all four known-answer tests | not testable, no common API | 68 of the 68 that compiled |
 
-The four tests use 28-point matrices with a known answer: no coherence (rank 0), all coherences equal (rank 0), one ring of coherences (rank 1) and two separate rings (rank 2).
+The four tests use 28-point matrices with a known answer: no coherence (rank 0), all coherences equal (rank 0), one ring of coherences (rank 1) and two separate rings (rank 2). They are in `code/ladder_known.rs`. `code/ladder_run.py` compiles answers and runs the tests only inside a `bwrap` sandbox; a rerun of the 72 saved answers there again compiled 68 and passed all four tests on all 68.
 
 In the original answers the obstruction was a number compared with a tolerance in 55 of 76 complete answers and the rank of the first cohomology in 5. The Lie generators were only checked among themselves in 70. The topic appeared only in names and comments in 60.
 

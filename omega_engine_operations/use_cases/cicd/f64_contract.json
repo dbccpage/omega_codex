@@ -3,6 +3,16 @@
   "authority_effect": "None",
   "_note": "Float use in tracked Rust code. sealed: agreed use only, each entry added or raised by Jeremy (dbccpage) alone, class SEARCH_OR_SOLVER or DIAGNOSTIC_ONLY; a float may propose but never authorize a result. legacy_debt: float use present when the gate was introduced on 2026-10-16 (origin/main bef50fb2e). Counts may shrink. A path the snapshot omitted may be recorded up to the count already in that file at the merge base, and not above that count or the ceiling. Lower it with f64_contract_gate.py --shrink.",
   "sealed": {
+    "atlas/ANA-303-QUIP/code/ladder_known.rs": {
+      "class": "DIAGNOSTIC_ONLY",
+      "reason": "Known-answer matrices for model-written code in a prompt experiment; never accepts an engine result.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-12-30",
+      "kinds": {
+        "f64": 1,
+        "float_literal": 8
+      }
+    },
     "omega_engine/crates_rs/auto_p/src/bin/autop_check.rs": {
       "class": "SEARCH_OR_SOLVER",
       "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
