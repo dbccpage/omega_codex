@@ -115,3 +115,22 @@ rationals, no floats).
 | `TS-V-10` | Within the §7 terms nothing gravitational is forced: the whole joint record has one flat realization | NOT DERIVED (decisive negative on the stated terms) | follows from TS-V-06, TS-V-08, TS-V-09, TS-V-11 |
 | `TS-V-11` | Rational quantum realization of the `η = 3/5` table: `7/8 Φ⁺ + 1/8 Φ⁻`, `Z`/`X` against `(3Z ± 4X)/5` | PROVED | Lean `eta_table_is_quantum`, `rho_is_mixture_of_projectors`, `measurements_are_projective`; Rust `eta_table_has_a_rational_quantum_realization` |
 | `TS-V-12` | Owed discriminating experiments: metric-induced contractible loop (`metric_induced_loop_sep`) or EXP-09 tidal test; joint transport+phase with fixed transport class (OP-10 limit); RN-026 cross record (CONDITIONAL, `ħ`, `m`, no `G`); VI.5 `M₁` residual | OPEN | — |
+
+## 7. Two Gravitating Clocks (`TS-C-01`–`TS-C-12`, `paper.md` §8, 2026-12-31)
+
+AuthorityEffect: None. Lean = `fm/lean/Aleph/TwoShipsClocks.lean` (Lean 4.35.0, core, axioms ⊆ `[propext, Quot.sound]`). Rust = `src/physics/relativity/two_ships` (24 tests, exact). Theorems here are about a circuit or a lattice action. The coherent response of gravity to a superposed source is a supplied term.
+
+| ID | Claim | Status | Owner |
+|---|---|---|---|
+| `TS-C-01` | Mixed phase unchanged by row and column resets; zero exactly when it splits | PROVED | Lean `mixed_reset`, `mixed_reset_mod`, `mixed_zero_iff`; Rust `local_resets_keep_the_mixed_phase_and_move_the_score`, `retained_records_do_not_see_the_joint_phase` |
+| `TS-C-02` | Scores `2√2, −2√2, √2`; zero without aging or without interaction; two distinct half scores | PROVED | Lean `score_operator`, `score_alice_pi`, `score_bob_pi`, `score_quarter_pi`, `score_no_aging`, `score_no_interaction`, `score_half_dwell`, `half_scores_differ`; Rust `three_photograph_scores`, `nulls`, `score_law_on_every_phase` |
+| `TS-C-03` | `⟨YZ⟩ = +sin χ/2` on the Alice itinerary (design-note sign corrected) | PROVED | Lean `yz_alice`, `yz_no_aging` |
+| `TS-C-04` | `V² + S/(2√2) = 1` on the Alice itinerary, no coupling constant | PROVED | Lean `visibility_concurrence`, `visibility_score_link`; Rust `visibility_and_score_are_linked_without_a_coupling` |
+| `TS-C-05` | Separable states give `S ≤ √2` with trusted analyzers; feedback attains it and matches the aging sign and the quarter-turn score | PROVED | Lean `product_bound`, `mixture_bound`, `feedback_attains`; Rust `rivals` |
+| `TS-C-06` | `S = √2(v_A + v_B)`; thresholds `1/2` (trusted) and `1/√2` (Bell); failures kept | CHECKED | Rust `coherence_budget`, `sampled_records_joined_by_trial_id` |
+| `TS-C-07` | A fixed-background entangling circuit gives the same state on every protocol tested | CHECKED (algebraic identity) | Rust `rivals` |
+| `TS-C-08` | Linearized 4D Regge static response is the lattice Laplacian exactly | CHECKED (exact polynomial identity); Lean OWED | Rust `kernel_identities_hold_as_polynomials`, `full_solve_at_generic_wave_vectors`, `a_changed_entry_breaks_the_identities` |
+| `TS-C-09` | Mixed difference of four total branch energies `= −4πG ε_A ε_B G_lattice(R)`; supports cancel; reciprocity; held-out scores | CHECKED; bilinear core PROVED | Lean `mixed_of_quadratic_energy`, `source_probe_reciprocal`; Rust `four_branch_actions_reduce_to_the_lattice_newton_energy`, `held_out_scores_from_a_frozen_coefficient`, `larger_box_and_mesh` |
+| `TS-C-10` | A battery beside either clock makes `χ = 0` | PROVED | Lean `battery_beside_clock`; Rust `a_battery_beside_the_clock_removes_the_effect` |
+| `TS-C-11` | `T_π = hRc⁴/(2Gε²)`: `5.0×10⁴⁴ s` for Sr at 1 mm; `1.13 J` gap for one year | CHECKED (CODATA `G`) | Rust `interaction_time_in_si` |
+| `TS-C-12` | Archive deficit and clock deficit share one phase-averaging form; the archive's amplitude and spreading are not forced; two free couplings fit both readings, four clocks test a shared one | CHECKED / NOT DERIVED (no value of `α`) | Lean `couplings_fit_any_pair`, `shared_coupling_factorizes`; Rust `archive_triangle_does_not_fix_its_amplitude`, `the_clocks_use_the_same_operation_with_a_two_point_measure`, `two_free_couplings_fit_the_two_linked_readings` |

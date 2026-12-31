@@ -4746,3 +4746,178 @@ discriminate, in the atlas's own sharper forms.
 **Does not establish.** Anything about curved backgrounds. That no other
 experiment forces quantum gravity. Film-only switch reading without the sampling
 condition or a switch marker. A continuum limit.
+
+---
+
+# 8. Two gravitating clocks TS-C-01–TS-C-12 (2026-12-31)
+
+The experiment owed as TS-V-12 item 3 now has a model with `G` in it. Two clocks
+each carry one energy bit with gap `ε`. One ship makes a detour that costs half a
+tick. The ships then dwell at separation `R`, separate, measure, and compare signs
+by trial ID. The idea that two clocks entangle through their mass–energy is due to
+Castro Ruiz, Giacomini and Brukner ([arXiv:1507.01955](https://arxiv.org/abs/1507.01955)).
+The benchmark here adds the aging sign, the bolted analyzers, the rivals and a
+Regge action.
+
+**Terms.** Fine hands start in `|+⟩|+⟩` with shared classical calibration and no
+shared entanglement. The detour gives the traveller's hand a net `π`. The analyzers
+stay with the named ships: `A₀ = −X`, `A₁ = Z`, `B₀ = (Z+X)/√2`, `B₁ = (Z−X)/√2`,
+and `S = E₀₀ + E₀₁ + E₁₀ − E₁₁`. The joint phase `χ` acts on `|11⟩`. **Supplied, not
+derived:** each branch of a superposed source acquires the phase of its own
+gravitational action. That term is what makes the gravity quantum here.
+
+**Owners.** Rust `src/physics/relativity/two_ships` (exact over `ℚ(√2, i)`, no
+floats). Lean `fm/lean/Aleph/TwoShipsClocks.lean` (core only, 32 theorems).
+
+## 8.1 The circuit
+
+**TS-C-01 (PROVED).** The mixed difference `χ = φ₁₁ − φ₁₀ − φ₀₁ + φ₀₀` is unchanged by
+any reset on either ship, and it vanishes exactly when the four phases split into a
+part for Alice plus a part for Bob (`mixed_reset`, `mixed_zero_iff`,
+`mixed_reset_mod`). The retained logs and the energy photograph (`1/4` each) are
+identical at `χ = 0` and `χ = π` (Rust
+`retained_records_do_not_see_the_joint_phase`).
+
+**TS-C-02 (PROVED).** `√2·S = 2(−XZ + ZX)` as an operator (`score_operator`). With
+`u = (1 − cos χ)/2`:
+
+| Protocol | `S` | at `χ = π` |
+|---|---|---|
+| Alice travels | `2√2 u` | `2√2` |
+| Bob travels | `−2√2 u` | `−2√2` |
+| Nobody travels, any `χ` | `0` | `0` |
+| No interaction | `0` | — |
+| Alice travels, then a quarter turn on her analyzer | — | `√2` |
+| Alice travels, half the dwell (`χ = π/2`) | `√2` | — |
+
+The last two rows share a score and differ in their correlators: `(XZ, ZX) = (0, 1)`
+against `(−1/2, 1/2)` (`half_scores_differ`).
+
+**TS-C-03 (PROVED; corrects the design note).** The score cannot see the sign of `χ`. One
+extra setting can: `⟨YZ⟩ = +sin χ/2` when Alice travels. The design note had `−sin χ/2`,
+which is the value when nobody travels (`yz_alice`, `yz_no_aging`; convention
+`Y|0⟩ = i|1⟩`). The half turn of aging flips it.
+
+**TS-C-04 (PROVED). A link with no coupling in it.** On the Alice itinerary, either
+ship's own fringe visibility and the reunion score satisfy
+`V² + S/(2√2) = 1` at every `χ` (`visibility_score_link`; Rust
+`visibility_and_score_are_linked_without_a_coupling`). It is the known pure-state
+relation `V² + C² = 1` at zero predictability
+([Jakob–Bergou](https://arxiv.org/abs/quant-ph/0302075)) with `C² = u`. Local phase
+repairs change neither `V` nor `C`. The score itself needs the calibrated analyzers.
+
+## 8.2 The rivals
+
+**TS-C-05 (PROVED).** With these analyzers trusted, every separable state obeys
+`S ≤ √2`, not only `S ≤ 2` (`product_bound`, `mixture_bound`). This is the known
+stronger bound for locally orthogonal settings
+([Uffink–Seevinck](https://arxiv.org/abs/quant-ph/0604145)). Measure-and-feedback
+reaches it (`feedback_attains`).
+
+| Rival | Alice, Bob, quarter turn | `V² + S/(2√2)` on the Alice run |
+|---|---|---|
+| Independent clocks | `0, 0, 0` | `1` (nothing happened) |
+| Measure Alice's energy, flip Bob | `√2, −√2, √2` | `1/2` |
+| Hidden entangling bus | `2√2, −2√2, √2` | `1` |
+
+Consequences for the design. The aging sign is reproduced by a classical rival. The
+quarter-turn score `√2` is also reproduced by it, so the third number in the
+inscription separates nothing. The same holds for the half dwell. The evidence is in
+the magnitude of the first two numbers. A score above `√2` certifies entanglement if
+the analyzers are trusted. A score above `2` is needed if they are not.
+
+**TS-C-06 (CHECKED).** If a pointer leaks which branch the hand took, the coherences
+`v_A, v_B` give `S = √2(v_A + v_B)` at `χ = π`. Equal coherences must exceed `1/2` for the
+trusted test and `1/√2` for the Bell test. Failed trials stay in the record with
+preassigned outcomes `+1, +1`.
+
+**TS-C-07 (CHECKED, algebraic identity).** The hidden-bus circuit produces the same state on
+every protocol and phase, so nothing done at the two clock ports separates it from the
+gravitational account (Rust `rivals`).
+
+## 8.3 The Regge backend
+
+**TS-C-08 (CHECKED as a polynomial identity).** Take the 4D Regge action on the
+Freudenthal lattice (24 four-simplices per cube) to second order about flat space.
+Areas and angles are irrational, but every product `∂A·∂ε` is rational, so the
+15×15 kernel `H` is exact. Three identities hold for all wave vectors: `H` is
+Hermitian, moving a vertex costs nothing, and the static weak-field metric
+`δs_b = (2|b|_space − 2 b_time) φ` satisfies
+
+$$H\,\delta s = (-\Delta_{\rm lattice}\,\phi)\; e_{\rm time}.$$
+
+So the static response to rest masses is the lattice Laplacian exactly, at every
+spacing. With the standard `−(1/8πG) Σ Aε + Σ mℓ` the energy of two masses is
+`−4πG m m' G_lattice(R)`. No coefficient is fitted. The step to `−G m m'/R` uses the
+standard large-distance limit `G_lattice → 1/(4πR)` and is imported. For one wave the
+lattice-to-continuum ratio is bracketed exactly and closes quadratically in the
+spacing. Weak-field Regge calculus on this lattice is established
+([Hamber–Williams](https://arxiv.org/abs/hep-th/9406163)). We did not find this exact
+static form stated, and novelty is not established.
+
+**TS-C-09 (CHECKED, with a PROVED core).** The backend computes four total branch
+energies including supports, on a periodic box with the uniform mode removed. Their
+mixed difference is `−4πG ε_A ε_B G_lattice(R)`: rest masses, self-energies and
+balanced supports change every total and cancel
+(`mixed_of_quadratic_energy`; Rust
+`four_branch_actions_reduce_to_the_lattice_newton_energy`). Both source–probe shifts
+equal the same number (`source_probe_reciprocal`). Sign: `χ = −(mixed energy)·T/ħ`,
+positive for attraction. A strut with nothing to push against is refused as an
+unbalanced source. A rate frozen from a source–probe run then predicts the held-out
+scores for other dwells and gaps.
+
+**TS-C-10 (PROVED; the battery objection is decisive).** If one ship's battery sits
+beside its clock, that ship's total source is the same in both branches and `χ = 0`
+exactly (`battery_beside_clock`; Rust `a_battery_beside_the_clock_removes_the_effect`).
+One local battery is enough to kill the effect. With both batteries moved away, the
+rate is the four-point combination of clock–clock, clock–battery and
+battery–battery terms.
+
+**TS-C-11 (CHECKED in SI).** `T_π = hRc⁴/(2Gε²)`. Two strontium optical clocks one
+millimetre apart need about `5.0×10⁴⁴ s`, some `10²⁷` ages of the universe. To reach
+`χ = π` in one year at one millimetre, each clock needs a coherent gap of about
+`1.13 J`, the mass-energy of `1.3×10⁻¹⁷ kg`. For one second it is about `6.3 kJ`. The
+experiment is a consistency test of the terms. It is not a proposal for present
+clocks.
+
+## 8.4 TS-C-12: is the archived triangle the same operation?
+
+The archived script (`code/python/42_alpha_from_topology.py`) sets `a = 3/π`, takes
+`D = 1 − a²` and spreads it over `4π`.
+
+**One operation: yes, in form.** Both cases average a unit phase over what the record
+leaves out, square the modulus and subtract from one: `D[μ] = 1 − |∫e^{iθ}dμ|²`. For
+the clocks `μ` is the partner's unread energy bit, `D = (1 − cos χ)/2`, and
+`S = 2√2 D`. For a uniform arc of angle `2π/n` the amplitude is `sin(π/n)/(π/n)`.
+
+**The amplitude is not forced.** `3/π` is the `n = 6` arc. The script speaks of a
+stable 3-cycle, whose arc gives `3√3/(2π)`. The spreading is not forced either: the
+text names a four-dimensional hypersphere, whose surface is `2π²`, and uses `4π`.
+
+| Choice | `spread / D` |
+|---|---|
+| sixth of a turn, `4π` (the script) | `142.622…` |
+| third of a turn, `4π` | `39.757…` |
+| sixth of a turn, `2π²` | `224.030…` |
+
+The operation takes `μ` as an input in both places. In Two Ships the input is measured
+by the source–probe run. In the archive nothing supplies it. The nearby value
+`4π³ + π² + π` comes from a separate expression and is not reached by this operation.
+
+**One intervention, two linked readings.** Give each clock a charge gap as well, and
+reverse one of them. The half-sum of the two phases is gravitational and the
+half-difference is `α` times known charges, times `cT/R`. This is an honest
+electromagnetic readout of `α` beside a gravitational phase shift. It measures `α`; it
+does not predict it. Two freely chosen couplings fit every pair of readings
+(`couplings_fit_any_pair`), so the pair cannot tie one constant to the other. The
+further operation that separates a shared coupling from pair-by-pair fitting is a
+change of partners among four clocks at equal separations: one shared coupling
+requires `χ_AB χ_CD = χ_AC χ_BD` (`shared_coupling_factorizes`).
+
+**Verdict.** The result that survives every local phase repair is TS-C-04. It relates a
+one-ship reading to a reunion reading and certifies coherence. It does not name the
+carrier of the interaction, and it contains neither `G` nor `α`.
+
+**Does not establish.** That gravity acts coherently on superposed sources. Any value
+of `α`. Anything beyond the static linear order: no retardation, recoil or support
+dynamics. A physical design whose reservoirs meet TS-C-10.
