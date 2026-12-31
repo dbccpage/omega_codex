@@ -2,6 +2,21 @@
 
 **AuthorityEffect:** None.
 
+## 1.10 (2026-12-31)
+
+**Proved.** [lean4/TerminationUnderRevision.lean](lean4/TerminationUnderRevision.lean): ANM-129 to ANM-133, the
+answer to target 032. Section 7 gains one paragraph and its "Keep going" row changes. Built with
+`lake build AnomalonV000` (Lean 4.35.0, no Mathlib); axioms at most `propext`, `Classical.choice` and
+`Quot.sound`, and none for `ends_iff_finite_cover`.
+
+**Found in the prompt.** Part 032.05 asks that menu steps, projected to menus, end. Then every run ends and
+there is no condition to find (`ends_of_projected_menus`). The countermodel of 032.01 needs the weaker reading of the
+main prompt, that menu steps end when nothing else happens. The theorem uses neither.
+
+**Not claimed.** Novelty for ANM-129. For ANM-130 to ANM-133 the literature was not searched in depth.
+
+Version 1.9 and ANM-126 to ANM-128 belong to [PR 1926](https://github.com/dbccpage/omega_codex/pull/1926).
+
 ## 1.8 (2026-12-30)
 
 **Audited.** Every ledger sentence was compared with the elaborated type of each declaration it cites.

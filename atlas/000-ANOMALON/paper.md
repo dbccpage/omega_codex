@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.8 (2026-12-30), corrected against the Lean statements.
+**AuthorityEffect:** None. **Version:** 1.10 (2026-12-31), corrected against the Lean statements.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md)
 
 ## The question
@@ -96,14 +96,22 @@ result, and none stands in for the next.
 | Remove it | Hitting every minimal obstruction is enough for a goal that survives additions ([ANM-005](paper_claim_ledger.md#anm-005)) | Protected states kept, or an order in which steps run ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-067](paper_claim_ledger.md#anm-067)) |
 | Acquire | A target becomes reachable exactly when every excluding invariant is broken ([ANM-016](paper_claim_ledger.md#anm-016)) | A least addition ([ANM-077](paper_claim_ledger.md#anm-077), [ANM-078](paper_claim_ledger.md#anm-078)) |
 | Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
-| Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)) | Any bound once repair changes the menu, the states or the demand |
+| Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)), and an exact test for ending when repair changes the menu or the state ([ANM-129](paper_claim_ledger.md#anm-129), [ANM-131](paper_claim_ledger.md#anm-131)) | The measures the test asks for, except by search on a finite set ([ANM-133](paper_claim_ledger.md#anm-133)) |
+
+**When repair changes its own measure.** Each stage can make finite progress and the whole still go round
+forever, even if a menu change touches nothing but the menu ([ANM-131](paper_claim_ledger.md#anm-131)). What has to be compared is not one
+step with the next but every configuration with every later one: if finitely many measures suffice so that one
+of them has fallen between any two, every run ends ([ANM-129](paper_claim_ledger.md#anm-129)). When the measures have heights k₁ to kₙ, a run has at
+most (k₁ + 1)···(kₙ + 1) configurations, and this is attained ([ANM-130](paper_claim_ledger.md#anm-130)). For finitely many menus it is enough to look at
+returns: one measure per menu, compared only when the run comes back to that menu. The first result is known
+from program verification; for the others earlier versions were not searched for in depth.
 
 **Hitting the obstructions of an unprotected goal does not give a protected repair.** This implication is
 refuted. In a system with three states, a capability set hits every obstruction of the unprotected goal and
 reaches the target only through the forbidden state, and no other set does better ([ANM-066](paper_claim_ledger.md#anm-066)).
 The implication holds when each obstruction is stated for the protected goal, which also survives additions.
 What stays open is a condition on obstructions and forbidden sets under which one set can hit the first and
-avoid the second ([target 031](docs/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
+avoid the second ([target 031](docs/prompts/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
 
 ## 8. Carrying a correction
 
@@ -164,8 +172,8 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 123 |
-| Backed by Lean core code | 103 |
+| Claims | 128 |
+| Backed by Lean core code | 108 |
 | Backed by Lean with Mathlib v4.35.0 | 16 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
@@ -177,7 +185,7 @@ sentence with the types it cites and corrected 23 of them or their terms. Six fi
 
 ## Open work
 
-- [Fifteen further problems](docs/campaign_029_043.md) that the audit found unanswered, written as independent prompts.
+- [Fifteen further problems](docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133).
 - Recover or retire the six fragments listed in [lean4](lean4/README.md#not-built).
 - Bridge theorems for the four pairs of files that repeat each other (see the [audit](docs/audit_001.md#duplicates)).
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
