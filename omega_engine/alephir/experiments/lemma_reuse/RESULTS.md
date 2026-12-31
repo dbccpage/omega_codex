@@ -22,6 +22,30 @@ not shown.
 | M100 - R100 cost, s | -0.46 | -0.78 to -0.20 |
 | O - R100 proved, points | +1.2 | +0.2 to +2.4 |
 
+## Rerun with the corrected random baseline (after the result was seen)
+
+A review found that the published run matched R to M's statement-size quarters before the
+leak filter, not after it. The filter changed M100's list on 69 targets and R100's on none,
+and 25 targets ended with different quarters. R now draws in the runner, one lemma per
+surviving M lemma from the same quarter. Same 500 targets, `frozen_rerun.json`, post hoc.
+
+| Condition | N | M25 | M50 | M100 | R25 | R50 | R100 | O |
+|---|---|---|---|---|---|---|---|---|
+| Original, proved % | 13.4 | 15.0 | 15.8 | 16.2 | 13.6 | 13.6 | 13.8 | 15.0 |
+| Rerun, proved % | 13.4 | 15.0 | 15.8 | 16.2 | 13.6 | 13.8 | 13.8 | 15.0 |
+
+- Verdict unchanged: **Unclear**. M100 - R100 is +2.4 points (+1.0 to +4.0), M100 - M25 +1.2
+  (-0.2 to +3.0), as before. Quarter mismatches: 0.
+- 96 of 96 successes confirmed in a fresh process.
+- 3 non-R attempts that were `failed` before were `timeout` this time (near the 10 s CPU
+  limit). No proved count moved outside R.
+- The same review found that a restarted run could skip conditions and that `--wall` could
+  override the frozen limit. Both are fixed with tests. The published run was not affected:
+  all 500 targets have eight rows and it used the default 60 s.
+
+To reproduce the original run, check out commit `1bccd0e065`; the current code refuses
+`frozen.json` because the code hashes differ.
+
 ## What limits how far to read it
 
 - **O is not a ceiling.** M100 proved more than O. O takes the real proof's lemmas in name
