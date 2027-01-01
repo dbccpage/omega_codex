@@ -10,7 +10,7 @@ Each round has its prompt, its visible response, and the raw JSON reply
 (including token usage, provider, and finish reason).
 
 | Round | Prompt | Response | Cost | Finish | Notes |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | SG-META-001 | sg_meta_001_prompt.txt | sg_meta_001_response.md | $0.0038 | stop | 32k cap, medium reasoning |
 | SG-META-002 (1st try) | sg_meta_002_prompt.txt | (empty) | $0.00049 | length | 4,096 cap, low reasoning; all output spent on hidden reasoning |
 | SG-META-002 (rerun) | sg_meta_002_prompt.txt | sg_meta_002_response.md | $0.0026 | stop | 32k cap, medium reasoning; Python checker verified locally, passes |
@@ -28,4 +28,6 @@ from a single model pass, not host-verified receipts.
 
 ## Regge Walk (regge_walk/)
 
-A 30-call walk was run with egge_walk/run_walk.py. It stopped after 7 calls (RW-007 hit the 32k token cap on hidden reasoning, no retries), total about USD 0.048. See egge_walk/REPORT.md. The earlier statement that the walk stopped before any call is superseded.
+A 30-call walk was run with
+egge_walk/run_walk.py. It stopped after 7 calls (RW-007 hit the 32k token cap on hidden reasoning, no retries), total about USD 0.048. See
+egge_walk/REPORT.md. The earlier statement that the walk stopped before any call is superseded.
