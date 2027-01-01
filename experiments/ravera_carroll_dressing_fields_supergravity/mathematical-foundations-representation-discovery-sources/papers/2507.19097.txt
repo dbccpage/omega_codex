@@ -1,0 +1,3443 @@
+alphaXiv: https://www.alphaxiv.org/abs/2507.19097
+
+Interpolation in model theory
+∗
+Jouko V¨a¨an¨anen
+University of Helsinki
+July 28, 2025
+Abstract
+We bring an abstract model theory perspective to interpolation. We
+ask, what is the role of interpolation in the study of extensions of first order
+logic, such as infinitary logics, generalized quantifiers and higher order
+logics? The abstract model theory approach reveals the basic connections
+between various interpolation properties in isolation, on their own, as well
+as with respect to other model theoretic properties, such as compactness.
+Contents
+1 Introduction 1
+2 The abstract setting 3
+3 Generalized quantifiers 14
+4 Infinitary logics 17
+5 Higher order logics 23
+6 Conclusion 26
+1 Introduction
+The Craig Interpolation Theorem ([10]) was originally proved by proof theo-
+retic methods. Even today proof theory or methods such as tableaux methods
+derived from proof theory are the most popular road to interpolation. The
+model theoretic version of interpolation is the Robinson property ([46]), which
+can be readily proved with purely model theoretic methods. The statement of
+the Robinson property resembles amalgamation which is at the heart of modern
+∗
+This project has received funding from the European Research Council (ERC) under the
+European Union’s Horizon 2020 research and innovation programme (grant agreement No
+101020762).
+1
+arXiv:2507.19097v1 [math.LO] 25 Jul 2025
+
+model theory. Neither interpolation nor the Robinson property seem to be cen-
+tral in current model theory but the idea of amalgamation is certainly central
+(see e.g. [27]). Moreover, the model theoretic proof of the Robinson property
+is in principle based on the use of one form or another of saturated models and
+saturated models are certainly important in model theory.
+In this chapter we take the axiomatic (or abstract) approach to model the-
+ory. We investigate which model theoretic properties of first order logic, which
+we denote in this chapter by L
+ωω 
+, are behind interpolation and the Robinson
+property. For this to make sense we recall the concept of an abstract logic as
+well as a variety of extensions of first order logic, some with interpolation and
+some without. This indicates what it is in first order (or some other) logic that
+allows us to derive the interpolation theorem.
+The topic of interpolation and its weaker forms in model theoretic languages
+is a vast topic and we will only touch upon some basic results in this chapter.
+The topic is so extensive because there are numerous extensions of first order
+logic as well as numerous weaker forms of interpolation. This leads to a huge
+potential for implications and counter-examples. We have chosen to include in
+this chapter only what we think as illustrative of the situation. A good reference
+to a more complete picture is still today [1].
+Section 2 introduces the basic concepts of abstract model theory and the
+basic general results about compactness, interpolation, the Robinson property
+and the Beth Definability Theorem ([6]). We prove some basic relationships
+between these properties. The focus is on how much we have to assume of
+the logics for the relationships to hold. Section 3 concentrates on generalized
+quantifiers, wherein we present the basic facts. The amount of material here
+is huge but we focus on what we think is illuminating. Section 4 presents the
+basic facts about interpolation in infinitary logics ending with Shelah’s relatively
+new logic L
+1
+κ
+, which has an interpolation property ([51]). Finally in Section 5
+we discuss the matter of interpolation in higher order logics, including logics
+without negation such as existential second order logic and dependence logic
+([53]).
+We consider both single-sorted and many-sorted logic, as the difference be-
+tween the two is relevant in the study of interpolation. Everything is many-
+sorted unless otherwise specified. As is well-known, many-sorted logic can be
+reduced to single-sorted logic, but this reduction is not so perfect that many-
+sorted vocabularies would be rendered useless.
+The reader is assumed to know basic first order model theory. Otherwise
+we try to be self-contained. For details on generalized quantifiers, infinitary
+languages and abstract model theory, a good source is [1]. For unexplained
+concepts of set theory we refer to [29]. For basics of model theory we refer to
+[27].
+2
+
+2 The abstract setting
+By abstract model theory we mean here the study of extensions of first order
+logic, such as logics with generalized quantifiers, infinitary logics and higher
+order logics. Interpolation by and large fails in such logics but there are notable
+exceptions, such as L
+ω
+1
+ω 
+(see Section 4), and in some cases interpolation can be
+established in a relative sense meaning that the interpolant is found, not in the
+logic under consideration, but in a hopefully not too much bigger logic.
+In its most general form, an abstract logic, semantically conceived, is just
+a triple L = (S, F, |=) where S and F are classes and |= is a subclass of S ×
+F . Elements of S are called the structures of L, elements of F are called the
+sentences of L, and the relation |= is called the satisfaction relation of L. Note
+that we do not assume anything about the “structures” that constitute S. They
+need not be structures in the sense of ordinary first order model theory. They
+can also be Kripke models or valuations of propositional logic or whatnot. In
+this generality the concept of an abstract logic covers first order logic and its
+extensions by generalized quantifiers and infinitary operations, but also modal
+logic, propositional logic, topological logic [19], etc. Likewise, the elements of
+F , i.e. the “sentences” of L, need not be sentences in any usual sense. Normally
+sentences are identified with finite strings of symbols but sentences of infinitary
+logics, such as L
+ω
+1
+ω 
+are best thought of as sets (or perhaps trees). Finally,
+the satisfaction relation |= does not have to have any inductive definition tying
+together S and F . All we assume is that it is a subclass of S × F , which means
+that it is a class in the sense of set theory
+1 
+i.e. it is a definable predicate of
+set-theory, perhaps from some parameters.
+On this level of generality it is, of course, hardly possible to prove any deep
+results about abstract logics. But if some simple results could be proved, they
+would automatically apply to first order logic, propositional logic, modal logic,
+and so on, and would manifest similarity or a “family resemblance” of the logics
+from this point of view, while the logics mentioned live otherwise lightyears from
+each other. Indeed, as we shall see, some very basic facts about interpolation
+and model theoretic properties around it can be proved even in our very general
+setup. Whether the results that can be proved in this generality are interesting
+or not, is a reasonable question. Be that as it may, it is however notable that
+we can perfectly formulate many fundamental model theoretic concepts on this
+level of generality, even if no deep results can be proved.
+The basic concepts of abstract logics are the following: A structure M ∈ S
+is a model of φ ∈ F if M |= φ, and a model of Σ ⊆ F , in symbols M |= Σ, if
+M is a model of each φ ∈ Σ. The sentence φ ∈ F , or a set Σ ⊆ F , is consistent
+if it has a model. Whenever φ, ψ ∈ F , we write φ |= ψ, if for every model
+M ∈ S, M |= φ implies M |= ψ, and φ ≡ ψ if φ |= ψ and ψ |= φ. Whenever
+Σ ∪ {ψ} ⊆ F , we write Σ |= ψ, if M |= Σ implies M |= ψ for all M ∈ S.
+Two models M, M
+′ 
+∈ S are L-equivalent, in symbols M ≡
+L 
+M
+′
+, if they are
+models of the same sentences of F . A set Σ ⊆ F is called complete if for some
+1
+Nothing essential would change if we worked in class theory instead of set theory.
+3
+
+M ∈ S we have Σ = {φ ∈ F : M |= φ}. Any consistent set Σ ⊆ F can be
+extended to a complete consistent Σ
+′ 
+by taking a model M of Σ and letting
+Σ
+′ 
+= {φ ∈ F : M |= φ}.
+Already this very general approach imposes an equivalence relation ≡
+L 
+on
+S. Different abstract logics may impose different equivalence relations on the
+same class S. Intuitively speaking a stronger logic imposes a finer equivalence
+relation, if S is fixed. Respectively, the structures in S impose relationships
+between sentences in F , e.g. the relation φ |= ψ.
+We can identify a sentence with the class of its models. Likewise, we can
+identify a structure with the class of sentences it is a model of. Such identi-
+fications would lead to further abstraction without necessarily being helpful.
+But this demonstrates a certain duality between structures and sentences, well-
+known and much studied in the development of mathematical logic. Of course,
+these basic relationships between structures and sentences depend heavily on
+what is our (abstract) logic L.
+Definition 1 We say that an abstract logic L satisfies the Compactness The-
+orem or is compact, if for every set Σ ⊆ F the following holds: If every finite
+Γ ⊆ Σ is consistent, then Σ itself is consistent. If this holds for all countable
+Σ, we say that L satisfies the Countable Compactness Theorem or is countably
+compact.
+To formulate interpolation we introduce the vocabulary (class) function τ
+which has S ∪ F as its domain. The values of τ are arbitrary sets but intuitively
+τ (φ) is the set of relation, constant, proposition, function, etc -symbols occurring
+in the sentence φ. Intuitively, τ (M) is the set of relation, constant, proposition,
+function, etc -symbols that are interpreted in M. We assume always that M |= φ
+implies τ (φ) ⊆ τ (M). If Σ ⊆ F , we write τ (Σ) for 
+S
+φ∈Σ 
+τ (φ). We could go
+ahead and formulate natural axioms that τ should satisfy in order to correspond
+to our intuition about the vocabulary of a sentence or of a structure. However,
+we skip that here, as it is not relevant for us now. We just call the quadruple
+(S, F, |=, τ ) an abstract logic. For such a quadruple we can now define the
+concept of interpolation:
+Definition 2 The abstract logic L = (S, F, |=, τ ) has the Interpolation property
+if for every φ, ψ ∈ F , the relation φ |= ψ implies the existence of θ ∈ F such
+that
+1. φ |= θ
+2. θ |= ψ
+3. τ (θ) ⊆ τ (φ) ∩ τ (ψ).
+In the sense of this definition, first order logic, the infinitary logic L
+ω
+1
+ω 
+([30],
+see section 4 below), Shelah’s L
+1
+κ 
+([51], see section 4 below), single-sorted second
+order logic (see section 5), propositional logic, modal logic and topological logic
+([19]) all have the interpolation property. Still, considering how many extensions
+4
+
+of first order logic have been introduced, see e.g. [1], it is a little surprising how
+few of them have the interpolation property. This circumstance has led to a
+study of weaker forms of interpolation as well as of the possible reasons why
+many logics fail to satisfy interpolation.
+For the history of the birth of the Interpolation property of first order logic
+we refer to [13].
+Assuming the Compactness Theorem, there is an alternative formulation of
+interpolation:
+Definition 3 The abstract logic L = (S, F, |=, τ ) has the Robinson (Consis-
+tency) property ([46]) if for every complete Σ
+0 
+⊆ F , every consistent Σ
+1 
+⊆ F
+extending Σ
+0
+, and every consistent Σ
+2 
+⊆ F extending Σ
+0
+, such that τ (Σ
+1
+) ∩
+τ (Σ
+2
+) = τ (Σ
+0
+), the set Σ
+1 
+∪ Σ
+2 
+is consistent.
+The model theoretic proof of the Robinson property for first order logic is
+based on the following simple idea: Take an infinite saturated model M
+1 
+of Σ
+1
+and a saturated model M
+2 
+of Σ
+2 
+such that M
+1 
+and M
+2 
+have the same cardinality.
+Now M
+1 
+↾ τ (Σ
+0
+) and M
+2 
+↾ τ (Σ
+0
+) are saturated elementary equivalent (since Σ
+0
+is complete) models of the same cardinality. Hence they are isomorphic. The
+isomorphism can be used to transfer the interpretations of symbols in τ (Σ
+2
+) \
+τ (Σ
+0
+) from M
+2 
+to M
+1
+. This yields an expansion N of M
+1 
+such that N ↾ τ (Σ
+1
+) =
+M
+1 
+and N ↾ τ (Σ
+2
+) 
+∼
+= 
+M
+2
+. Thus N is a model of Σ
+1 
+∪ Σ
+2
+. It should be noted
+that this proof is an overkill but worth knowing because it is probably the
+quickest proof. Indeed, saturated models are only known to exist if we assume
+some amount of the Generalized Continuum Hypothesis or alternatively the
+existence of strongly inaccessible cardinals, neither of which is really needed
+for the result. The use of saturated models can be avoided by more refined
+methods, for example special models ([8]) or recursively saturated models ([4]),
+which always exist. Alternatively, we present below in Theorem 17 a gentler
+proof due to Lindstr¨om. We will also prove below in Theorem 5 the Robinson
+property from compactness and interpolation in a very general setting.
+To connect the Interpolation property and the Robinson property we need
+to assume a little bit about abstract logics. To this end we define:
+Definition 4 1. The abstract logic L = (S, F, |=, τ ) is closed under con-
+junction if for every φ, ψ ∈ F there is θ ∈ F , denoted φ ∧ ψ, such that
+τ (θ) = τ (φ) ∪ τ (ψ) and for all M ∈ S:
+M |= φ ∧ ψ ⇐⇒ M |= φ and M |= ψ.
+2. L is closed under negation if for every φ ∈ F there is θ ∈ F , denoted ¬φ,
+such that τ (θ) = τ (φ) and for all M ∈ S:
+M |= ¬φ ⇐⇒ M̸ |= φ.
+3. If L is closed under both conjunction and negation, we denote ¬(¬φ ∧ ¬ψ)
+by φ ∨ ψ and (φ ∧ ψ) ∨ (¬φ ∧ ¬ψ) by φ ↔ ψ.
+5
+
+Theorem 5 If L is closed under negation and conjunction, and satisfies the
+Compactness Theorem, then the following conditions are equivalent:
+1. L has the Interpolation property.
+2. L has the Robinson property.
+Rather than proving this, we formulate and prove a stronger version. Since
+in abstract model theory there are numerous examples of the failure of the
+Interpolation property as well as of the Robinson property, it makes sense to
+introduce relative versions of both. To this end we need the concept of a sublogic:
+Definition 6 1. A logic L = (S, F, |=, τ ) is a sublogic of L
+′ 
+= (S
+′
+, F 
+′
+, |=
+′
+, τ 
+′
+),
+in symbols L ≤ L
+′
+, if S = S
+′ 
+and for every φ ∈ F there is φ
+′ 
+∈ F 
+′ 
+such
+that φ ≡ φ
+′ 
+i.e. for all M ∈ S, M |= φ if and only if M |=
+′ 
+ψ, and
+in addition, τ (φ) = τ 
+′
+(φ
+′
+). We usually identify φ and φ
+′ 
+and thereby
+F ⊆ F 
+′
+.
+2. Logics L and L
+′ 
+are equivalent, L ≡ L
+′
+, if L ≤ L
+′ 
+and L
+′ 
+≤ L.
+Note that here both logics in the above definition have the same class S of
+structures. The more general case of different classes of structures can be dealt
+with by means of the so-called Chu-transform, see [15]. Note that a sublogic of
+a (countably) compact logic is (countably) compact.
+Definition 7 Suppose L = (S, F, |=, τ ) and L
+′ 
+= (S
+′
+, F 
+′
+, |=
+′
+, τ 
+′
+) are abstract
+logics such that L ≤ L
+′
+.
+1. Craig(L, L
+′
+) holds if for every φ, ψ ∈ F , the relation φ |= ψ implies the
+existence of θ ∈ F 
+′ 
+such that for all M ∈ S, M |= φ ⇒ M |=
+′ 
+θ, M |=
+′
+θ ⇒ M |= ψ, and τ (θ) ⊆ τ (φ) ∩ τ (ψ). By Craig(L) we mean Craig(L, L).
+2. Rob(L, L
+′
+) holds if for every complete Σ
+0 
+⊆ F 
+′
+, every Σ
+1 
+⊆ F , such that
+Σ
+0 
+∪ Σ
+1 
+is consistent, and every Σ
+2 
+⊆ F , such that Σ
+0 
+∪ Σ
+2 
+is consistent,
+if τ (Σ
+0 
+∪ Σ
+1
+) ∩ τ (Σ
+0 
+∪ Σ
+2
+) = τ (Σ
+0
+), then the set (Σ
+0 
+∩ F ) ∪ Σ
+1 
+∪ Σ
+2 
+is
+consistent. By Rob(L) we mean Rob(L, L).
+Theorem 8 If L ≤ L
+′ 
+are closed under negation and conjunction, and L
+′ 
+sat-
+isfies the Compactness Theorem, then the following are equivalent:
+1. Craig(L, L
+′
+).
+2. Rob(L, L
+′
+).
+Proof. We follow the standard proof, as e.g. in [1, Chapter II, 7.1.5.].
+(1) implies (2): Suppose a complete Σ
+0 
+⊆ F 
+′ 
+is given. Suppose also Σ
+1 
+⊆ F ,
+such that Σ
+0 
+∪ Σ
+1 
+is (wlog) complete, and Σ
+2 
+⊆ F , such that Σ
+0 
+∪ Σ
+2 
+is (wlog)
+complete, are given, and furthermore τ (Σ
+0 
+∪ Σ
+1
+) ∩ τ (Σ
+0 
+∪ Σ
+2
+) = τ (Σ
+0
+). Fi-
+nally, suppose the set (Σ
+0 
+∩ F ) ∪ Σ
+1 
+∪ Σ
+2 
+is inconsistent. By the Compactness
+Theorem of L
+′ 
+there are some {η
+0
+, . . . , η
+k
+} ⊆ Σ
+0 
+∩ F , {φ
+1
+, . . . , φ
+n
+} ⊆ Σ
+1 
+and
+6
+
+{ψ
+1
+, . . . , ψ
+m
+} ⊆ Σ
+2 
+such that {η
+0
+, . . . , η
+k
+} ∪ {φ
+1
+, . . . , φ
+n
+} ∪ {ψ
+1
+, . . . , ψ
+m
+} is in-
+consistent. Since Σ
+0 
+∪ Σ
+1 
+and Σ
+0 
+∪ Σ
+2 
+are individually both consistent, we have
+n > 0 and m > 0. Let η = η
+1 
+∧. . .∧η
+n
+, φ = φ
+1 
+∧. . .∧φ
+n 
+and ψ = ¬(ψ
+1 
+∧. . .∧ψ
+m
+).
+Thus η∧φ |= ψ. Let θ ∈ F such that η∧φ |= θ, θ |= ψ and τ (θ) ⊆ τ (η∧φ)∩τ (ψ).
+Since Σ
+0 
+∪Σ
+1 
+is complete, θ ∈ Σ
+0 
+∪Σ
+1
+. Since Σ
+0 
+∪Σ
+2 
+is complete and consistent,
+¬θ ∈ Σ
+0 
+∪ Σ
+2
+. Since Σ
+0 
+is complete, {θ, ¬θ} ⊆ Σ
+0
+, contrary to the consistency
+of Σ
+0
+.
+(2) implies (1): Suppose φ |= ψ, where φ, ψ ∈ F and τ
+0 
+= τ (φ) ∩ τ (ψ).
+Let Σ
+0 
+be the set of θ ∈ F 
+′ 
+such that φ |= θ and τ (θ) ⊆ τ
+0
+. We show now
+that Σ
+0 
+|= ψ. Otherwise there is a model M of Σ
+0 
+∪ {¬ψ}. Let Σ
+∗
+0 
+be the
+set of θ ∈ F 
+′ 
+such that M |= θ and τ (θ) ⊆ τ
+0
+. Note that Σ
+∗
+0 
+is complete.
+The set Σ
+∗
+0 
+∪ {ψ} is consistent for otherwise the Compactness Theorem gives
+{θ
+1
+, . . . , θ
+k
+} ⊆ Σ
+∗
+0 
+such that ψ |= ¬(θ
+1 
+∧ . . . ∧ θ
+k
+) implying ¬(θ
+1 
+∧ . . . ∧ θ
+k
+) ∈ Σ
+0
+,
+a contradiction. Now both Σ
+∗
+0 
+∪ {¬ψ} and Σ
+∗
+0 
+∪ {ψ} are consistent. By (2),
+(Σ
+∗
+0 
+∩F )∪{φ}∪{¬ψ} is consistent, a contradiction. Having now proved Σ
+0 
+|= ψ
+we use again the Compactness Theorem. We obtain {θ
+1
+, . . . , θ
+k
+} ⊆ Σ
+0 
+such that
+{θ
+1
+, . . . , θ
+k
+} |= ψ. Letting θ = θ
+1 
+∧ . . . ∧ θ
+k 
+yields θ ∈ F 
+′
+, φ |= θ, θ |= ψ and
+τ (θ) ⊆ τ (φ) ∩ τ (ψ).
+In the above theorem it is enough to assume that L
+′ 
+is countably compact,
+provided that L
+′ 
+satisfies the condition that there are only countably many
+sentences with a given countable vocabulary and the property Rob(L, L
+′
+) is
+formulated for countable vocabularies only.
+Definition 9 An abstract logic (S, F, |=, τ ) is classical, if:
+1. τ (φ) consists, for all φ ∈ F , of relation, constant and function symbols.
+2. S is a class of structures M in the sense of first order logic and τ (M) has
+its usual meaning as the vocabulary of the structure M.
+3. If M ∈ S and a
+1
+, . . . , a
+n 
+∈ M , we assume that the structure (M, a
+1
+, . . . , a
+n
+),
+obtained from M by distinguishing the elements a
+1
+, . . . , a
+n 
+as interpreta-
+tions of new constant symbols c
+1
+, . . . , c
+n 
+is also in S.
+4. If σ is a subvocabulary of τ (M), then the reduct M ↾ σ is in S.
+5. If M ∈ S and φ ∈ F , then M |= φ iff M ↾ τ (φ) |= φ.
+6. L satisfies renaming
+2 
+in the sense of Definition 1.1.1 of [1].
+7. A formula
+3 
+φ(x
+1
+, . . . , x
+n
+) of L is a sentence φ(c
+1
+, . . . , c
+n
+), where c
+1
+, . . . , c
+n
+are new constant symbols.
+A classical logic L is atomic if for every relation symbol R(x
+1
+, . . . , x
+n
+) and
+constant symbols c
+1
+, . . . , c
+n 
+there is a sentence φ(c
+1
+, . . . , c
+n
+) ∈ F , such that
+2
+Essentially, renaming says that we can change symbols in a formula and truth is preserved,
+if we make the respective changes in structures.
+3
+We use constant symbols to play the role of variables.
+7
+
+τ (φ(c
+1
+, . . . , c
+n
+)) = {R, c
+1
+, . . . , c
+n
+} and for all M ∈ S with τ (φ) ⊆ τ (M), and all
+a
+1
+, . . . , a
+n 
+∈ M .
+(M, a
+1
+, . . . , a
+n
+) |= φ(c
+1
+, . . . , c
+n
+) ⇐⇒ (a
+1
+, . . . , a
+n
+) ∈ R
+M
+.
+We write φ(c
+1
+, . . . , c
+n
+) as R(c
+1
+, . . . , c
+n
+).
+Apart from ordinary first order logic and its extension by generalized quanti-
+fiers, infinitary logical operations, and higher order quantifiers, first order logic
+with finite models is a classical atomic abstract logic. Also first order logic with
+ordered models, i.e. models with a distinguished linear order <, which is an
+element of every vocabulary considered, and does not disappear in a reduct, is
+a classical atomic abstract logic. The two-variable fragment of first order logic,
+where vocabularies consist only of binary and unary predicates symbols, con-
+stant symbols and contain no function symbols, and only two variables are used
+overall, is a classical atomic abstract logic.
+A stronger but still natural and prevalent property of logics is regularity in
+the sense of [1, Chapter II].
+For classical logics it makes sense to talk about the cardinality of the mod-
+els. In particular, we can formulate the important L¨owenheim property: Every
+sentence with a model has a countable model.
+An EC(L)-class (“E” for “elementary”) is a subclass K of S such that for
+some φ ∈ F , M ∈ K if and only if M |= φ. We then write τ (K) = τ (φ). A
+PC(L)-class (“P” for “projective”) is a subclass K of S such that τ (M) is a
+fixed τ for M ∈ K, and for some φ ∈ F , M ∈ K if and only if N |= φ for some
+N such that N ↾ τ = M
+4
+. We then write τ (K) = τ . Here τ (φ) may have more
+sorts than τ 
+5
+. If no new sort occur in τ (φ), then PC(L
+ωω 
+)-definability coincides
+with existential second order definability. We may consider the family of all
+PC(L)-classes an abstract logic in the obvious sense.
+Craig [11] showed that his interpolation theorem has an equivalent formula-
+tion as a separation property:
+Definition 10 The separation property Sep(L, L
+′
+) holds if any two disjoint
+PC(L)-classes K
+0 
+and K
+1 
+with the same vocabulary τ can be separated by an
+EC(L
+′
+)-class K, i.e. K
+0 
+⊆ K and K ∩K
+1 
+= ∅ with τ (K) = τ . A logic L satisfies
+the separation property if it satisfies Sep(L, L). Two logics L and L
+′ 
+satisfy the
+Souslin-Kleene interpolation property, SK(L, L
+′
+), if every PC(L)-class K whose
+complement in the class {M ∈ S : τ (M) = τ (K)} is also a PC(L)-class, is an
+EC(L
+′
+)-class.
+Naturally Sep(L, L
+′
+) implies SK(L, L
+′
+), but not conversely ([28]). Note that
+Sep(L, L
+′
+) implies L ≤ L
+′
+, if L is closed under negation. The family of all PC(L)-
+classes can be construed as a logic itself, as is carefully explained in ([40]). This
+4
+For example, the class K of infinite models of the empty vocabulary is a PC(L
+ωω 
+)-class
+as we can let φ be the first order sentence of vocabulary {<} which says that < is a linear
+order without last element.
+5
+This will be relevant when we discuss second order logic.
+8
+
+logic, denoted ∆(L), has similar regularity properties as L. For example, it is
+classical, atomic and closed under conjunction and negation if L is. It is the
+smallest extension of a regular abstract logic L to a regular abstract logic with
+the Souslin-Kleene Interpolation property ([40]). In fact, the Souslin-Kleene
+Interpolation property is also called the ∆-interpolation property ([9]). If we
+limit ourselves to PC(L)-classes that do not add new sorts (i.e. the defining
+formula does not have new sorts, only new predicates, functions and constants)
+we obtain a more restrictive extension ∆
+1
+1
+(L) which behaves very much in the
+same way as ∆(L). Of course, ∆
+1
+1
+(L) ⊆ ∆(L).
+Example 11 The class of models (M, E), where E ⊆ M × M is an equivalence
+relation with uncountably many uncountable classes, is definable in ∆(L(Q
+1
+))
+but not in L(Q
+1
+) (see Theorem 19, especially its proof ). Hence ∆(L(Q
+1
+)) is a
+proper extension of L(Q
+1
+).
+We prove the following simple result, generalizing a result from [11], in some
+detail because we assume in a sense the minimal amount of the logics, so it is
+not so clear that the classical proof works. It is perhaps interesting to see where
+the different assumptions are used.
+Proposition 12 Assume L and L
+′ 
+are classical and satisfy S = S
+′
+. Suppose
+also that L is closed under negation. The following conditions are equivalent:
+1. Craig(L, L
+′
+).
+2. Sep(L, L
+′
+)
+Proof. Assume (1). Suppose K
+0 
+and K
+1 
+are disjoint PC(L)-classes and
+τ = τ (K
+0
+) = τ (K
+1
+). Let φ
+0 
+∈ F with M ∈ K
+0 
+if and only if N |= φ
+0 
+for some
+N such that N ↾ τ = M and φ
+1 
+∈ F with M ∈ K
+1 
+if and only if N |= φ
+1 
+for some
+N such that N ↾ τ = M. Using the renaming property of L we can change the
+non-logical symbols of φ
+1
+, other than those in τ , to something completely new,
+and thereby make sure τ = τ (φ
+0
+) ∩ τ (φ
+1
+). Using closure of L under negation,
+we can find ¬φ
+1 
+∈ F . Since K
+0 
+and K
+1 
+are disjoint, φ
+0 
+|= ¬φ
+1
+. By (1), there
+is θ ∈ F 
+′ 
+such that φ
+0 
+|= θ, θ |= φ
+1 
+and τ (θ) ⊆ τ . Now the EC(L
+′
+)-class
+K = {M ∈ S : M |= θ} separates K
+0 
+and K
+1 
+i.e. K
+0 
+⊆ K and K ∩ K
+1 
+= ∅.
+Assume (2). Suppose φ |= ψ, where φ, ψ ∈ F . Let τ = τ (φ) ∩ τ (ψ). Since
+L is closed under negation, ¬ψ ∈ F . Let K
+0 
+= {M ↾ τ : M ∈ S, M |= φ} and
+K
+1 
+= {M ↾ τ : M ∈ S, M |= ¬ψ}. Now K
+0 
+∩ K
+1 
+= ∅. By (2) there is an
+EC(L
+′
+)-class K such that K
+0 
+⊆ K, K ∩ K
+1 
+= ∅ and τ (K) = τ . Let θ ∈ F 
+′ 
+such
+that τ (θ) = τ and K = {M ∈ S : τ (M) = τ and M |= θ}. Now φ |= θ, θ |= ψ,
+and τ (θ) ⊆ τ (φ) ∩ τ (ψ).
+The assumption about being closed under negation is essential as the fol-
+lowing example from [24] shows: Let L be first order logic, with negation only
+in front of atomic formulas, added with the generalized quantifier “there are
+infinitely many x such that ...”, i.e. the quantifier Q
+0
+. Every PC(L)-class is
+PC(L
+ωω 
+), as can be proved by induction on PC(L)-definitions, and therefore
+9
+
+separation holds for L, even Sep(L, L
+ωω 
+). On the other hand, the proof of
+Theorem 19 shows that Craig(L) fails.
+A famous consequence of the Craig Interpolation Theorem is the Beth De-
+finability Theorem ([6]), which can be formulated as follows in the abstract logic
+setting:
+Definition 13 Suppose L and L
+′ 
+are classical, atomic and closed under con-
+junction, and negation.
+1. We say that Beth(L, L
+′
+) holds if every φ ∈ F and every predicate symbol
+P ∈ τ (φ) of arity n satisfy: If φ
+′ 
+denotes φ with P renamed as P 
+′ 
+/∈ τ (φ)
+and φ∧φ
+′ 
+|= P (c
+1
+, . . . , c
+n
+) ↔ P 
+′
+(c
+1
+, . . . , c
+n
+), where c
+1
+, . . . , c
+n 
+/∈ τ (φ), then
+there is θ ∈ F 
+′ 
+such that P /∈ τ (θ) and φ |= P (c
+1
+, . . . , c
+n
+) ↔ θ. A logic L
+has the Beth property, Beth(L), if Beth(L, L) holds.
+2. We say that WBeth(L, L
+′
+) holds if the above condition for Beth(L, L
+′
+)
+holds with the additional assumption that every M ∈ S with τ (M) =
+τ (φ) \ {P } can be expanded to a model N ∈ S such that N |= φ. A logic
+L has the weak Beth property ([21]), WBeth(L), if WBeth(L, L) holds.
+Clearly, Beth(L, L
+′
+) implies WBeth(L, L
+′
+). Note also, that WBeth(L, L
+′
+)
+implies L ≤ L
+′
+.
+It is interesting to note that the fact that first order logic has the Beth
+property, was proved by Beth well before the Craig Interpolation Theorem was
+published. The Beth property is sometimes formulated with a theory in place
+of our single sentence φ. The two formulations are equivalent for L
+ωω 
+, thanks
+to the Compactness Property.
+The following establishes an easy connection between interpolation and the
+Beth property:
+Proposition 14 Suppose L and L
+′ 
+are classical abstract logics, closed under
+conjunction and negation, and L ≤ L
+′
+. Then Craig(L, L
+′
+) implies Beth(L, L
+′
+).
+Proof. Suppose φ ∈ F such that if φ
+′ 
+denotes φ with P renamed as P 
+′
+,
+which is not in τ (φ), then φ ∧ φ
+′ 
+|= P (c
+1
+, . . . , c
+n
+) ↔ P 
+′
+(c
+1
+, . . . , c
+n
+). Thus
+φ ∧ P (c
+1
+, . . . , c
+n
+) |= φ
+′ 
+→ P 
+′
+(c
+1
+, . . . , c
+n
+). By Craig(L, L
+′
+) there is θ ∈ F 
+′ 
+such
+that φ ∧ P (c
+1
+, . . . , c
+n
+) |= θ, θ |= φ
+′ 
+→ P 
+′
+(c
+1
+, . . . , c
+n
+), and τ (θ) = (τ (φ) \ {P }) ∪
+{c
+1
+, . . . , c
+n
+}. Then φ |= P (c
+1
+, . . . , c
+n
+) ↔ θ.
+Even compactness does not help to prove the converse: The logic L(Q
+cof
+≤2
+ω 
+)
+(see section 3) has an extension (the so-called “Beth-closure” of L(Q
+cof
+≤2
+ω 
+)) which
+has the Beth property and is compact but it does not satisfy interpolation, not
+even Souslin-Kleene interpolation [50]. However, there is a stronger form of the
+Beth property, projective Beth(L), which is actually equivalent to Craig(L) for
+regular logics ([1, p. 76]). Interpolation cannot be weakened to Souslin-Kleene
+interpolation in Proposition 14, as the ∆-closure of L(Q
+cof
+≤2
+ω 
+) does not have the
+Beth property [38, 48].
+10
+
+Definition 15 1. A classical abstract logic L = (S, F, |=, τ ) is fully classical
+if S consists of all structures of first order logic.
+2. The logic L satisfies relativization if for every φ ∈ F and every formula
+ψ(x) ∈ F there is a sentence θ ∈ F such that for all structures M we have
+M |= θ if and only if the relativization
+6 
+M
+(A) 
+of M to A satisfies φ, where
+A is the set of a ∈ M such that M |= ψ(a), and it is assumed that A is
+closed under the functions of M and also contains the constants of M.
+3. The classical logic L satisfies isomorphism closure, if M |= φ ⇐⇒ N |= φ
+whenever M, N ∈ S, M 
+∼
+= 
+N, and φ ∈ F .
+Examples of fully classical abstract logics satisfying relativization and iso-
+morphism closure are first order logic, L
+ω
+1
+ω 
+, second order logic as well as many
+extensions of first order logic by generalized quantifiers.
+Theorem 16 ([37]) Assume that the abstract logic L is fully classical, satisfies
+both relativization and isomorphism closure, and has the property that the vocab-
+ulary of each sentence is finite.
+7 
+If L has the (many-sorted) Robinson property
+then it satisfies the Compactness Theorem.
+Proof. We present a rough sketch only and refer to [37] for a detailed proof.
+We indicate the main idea of proving countable compactness which should give
+a good idea of the proof in the general case. Suppose T = {φ
+n 
+: n < ω}
+is a counter-example to countable compactness. For each n there is M
+n 
+|=
+{φ
+m 
+: m < n}. W.l.o.g. the domains of the models M
+n 
+are disjoint and the
+structures M
+n 
+are relational. Let A be the disjoint union of the models M
+n
+,
+n < ω. We expand A with a new sort s consisting of a copy of the natural
+numbers with their natural order < as well as a function f which maps each
+element of M
+n 
+to the n’th natural number in the order <. Let A
+′ 
+be the
+expansion. Now in any model B that is L-equivalent to A
+′ 
+the order-type of
+<
+B 
+must be ω, for if there were a non-standard number b in the sort s part of
+B, its pre-image (f 
+B
+)
+−1
+(b) would determine a model in which each φ
+n 
+is true,
+contrary to the inconsistency of T . Let τ
+0 
+consist of the sort {s} and unary
+predicates P
+n
+, n < ω, of sort s. Let A
+∗ 
+be the expansion of A
+′ 
+by letting P 
+A
+∗
+n
+consist of the first n elements of < for all n < ω. Let A
+′′ 
+be a new τ
+0 
+∪ {c}-
+structure, where c is a new constant of sort s, which has ω + 1 as its domain
+and P 
+A
+′′
+n 
+= {0, . . . , n − 1} as well as c
+A
+′′
+= ω. By isomorphism closure and the
+finite occurrence assumption, A
+∗ 
+↾ τ
+0 
+≡
+L 
+A
+′′ 
+↾ τ
+0
+. By the Robinson property,
+there is B such that B ↾ τ (A
+∗
+) ≡
+L 
+A
+∗ 
+and B ↾ τ (A
+′′
+) ≡
+L 
+A
+′′
+. This contradicts
+the inconsistency of T , as (f 
+B
+)
+−1
+(c
+B
+) gives rise to a model of each φ
+n
+.
+6
+The relativization M
+(A) 
+of M to A is the structure which has A as the domain and
+interpretations of the non-logical symbols as follows: The n-ary relation symbols R in the
+vocabulary of M are interpreted as R
+M 
+∩ A
+n
+. The n-ary function symbols f are interpreted
+as restrictions of f 
+M 
+to A
+n
+. Finally, the constant symbols are interpreted in the same way as
+in M.
+7
+This is called the “Finite Occurrence property”. It essentially means that each sentence
+is a finite string a symbols. It follow easily from compactness.
+11
+
+The assumption of the finite occurrence property in Theorem 16 can be
+considerably weakened, see [37].
+To present an elementary proof of the Robinson property of first order logic,
+we recall the following game, due to A. Ehrenfeucht [16]: Let L be a finite
+relational vocabulary and A, B L-structures such that A ∩ B = ∅. We use
+EF
+n
+(A, B) to denote the n-move Ehrenfeucht-Fra¨ıss`e game on A and B. During
+each round of the game player I first picks an element from one of the models,
+and then player II picks an element from the other model. In this way a relation
+p = {(a
+1
+, b
+1
+), . . . , (a
+n
+, b
+n
+)} ⊆ A × B is built. If p is a partial isomorphism
+between A and B, player II is the winner of this play. Player II has a winning
+strategy in this game if and only if the models A and B satisfy the same first
+order sentences of quantifier rank at most n. If player II has a winning strategy τ
+in EF
+n
+(A, B), the set I
+i 
+of sets of positions {(a
+1
+, b
+1
+), . . . , (a
+j 
+, b
+j 
+)} ⊆ A×B which
+can be continued to a position {(a
+1
+, b
+1
+), . . . , (a
+n−i
+, b
+n−i
+)} ⊆ A × B in which
+player II has used τ , form an increasing chain I
+n 
+⊆ I
+n−1 
+⊆ . . . ⊆ I
+0 
+known as a
+back-and-forth sequence, introduced by R. Fra¨ıss`e [20]. The name derives from
+the fact that if p ∈ I
+i+1
+, |p| = k, and a ∈ M (or b ∈ M 
+′
+), then there is b ∈ M 
+′
+(respectively, a ∈ M ) such that p ∪ {(a, b)} ∈ I
+i
+. In this case we say that I
+i+1
+satisfies the k-back-and-forth condition w.r.t. I
+i 
+for k-sequences between the
+models A and B. Conversely, if a back-and-forth sequence I
+n 
+⊆ I
+n−1 
+⊆ . . . ⊆ I
+0
+exists, then player II can use it to win the game EF
+n
+(A, B). So back-and-forth
+sequences and winning strategies of II go hand in hand. This explains why
+the game is generally called the Ehrenfeucht-Fra¨ıss`e game. The infinite version,
+where players play ω moves, is denoted EF(A, B).
+The following proof of the Robinson property for L
+ωω 
+, using the back-and-
+forth method just described, is due to Per Lindstr¨om (see [34]). This is the
+argument that became the proof of the so-called Lindstr¨om’s Theorem ([33]).
+Theorem 17 ([33]) Suppose L is a regular abstract logic in the sense of [1,
+Chapter II] such that L is compact, has the L¨owenheim property, and has the
+property that the vocabulary of each sentence is finite.
+8 
+Then L has the Robinson
+property and, in fact, L ≡ L
+ωω 
+.
+Proof. In the Robinson property, suppose Σ
+1 
+and Σ
+2 
+are consistent extensions
+of a complete theory Σ
+0
+. Let τ
+1 
+be the vocabulary of Σ
+1
+, τ
+2 
+that of Σ
+2
+, and τ
+that of Σ
+0
+, where τ = τ
+1 
+∩ τ
+2
+. By assumption, there is a model M
+1 
+of Σ
+1 
+and
+a model M
+2 
+of Σ
+2 
+and then M
+1 
+↾ τ ≡ M
+2 
+↾ τ . Thus there is, for any n ∈ N, a
+back-and-forth sequence (I
+i 
+: i ≤ n) for M
+1 
+↾ τ and M
+2 
+↾ τ . Let τ 
+′
+2 
+be a copy
+of τ
+2 
+such that τ
+2 
+∩ τ 
+′
+2 
+= ∅. Let τ 
+′ 
+be the vocabulary resulting from τ in this
+translation. Let M
+′
+2 
+be the translation of M
+2 
+to the vocabulary τ 
+′
+2
+. Let R be a
+new unary and < a new binary predicate symbol. Let Γ be the set of first order
+sentences which state:
+1. The complete first order τ
+1
+-theory of M
+1
+.
+2. The complete first order τ 
+′
+2
+-theory of M
+2
+.
+8
+This actually follows from compactness with an easy argument.
+12
+
+3. (R, <) is a non-empty linear order in which every element with a prede-
+cessor has an immediate predecessor.
+4. First order sentences which state, by means of new 2n + 1-ary predicates
+I
+n
+, that there is, for each n < ω, an n-back-and-forth sequence I
+n
+(i, ·, ·),
+parametrized by i ∈ R, between the τ -reduct and the τ 
+′
+-reduct of the
+universe, meaning that if i−1 denotes the predecessor (if it exists) of i in R,
+then I
+n
+(i, ·, ·) satisfies the n-back-and-forth condition w.r.t. I
+n+1
+(i−1, ·, ·)
+for n-sequences between the τ -reduct and the τ 
+′
+-reduct of the universe.
+For all n ∈ N there is a model of Γ with (R, <) of length n. By the Com-
+pactness Theorem, there is a model N of Γ with (R, <) non-well-founded. By
+the L¨owenheim property we may assume N is countable. Let N
+1 
+= N ↾ τ
+1 
+and
+N
+2 
+= N ↾ τ 
+′
+2
+. Since (R, <)
+N 
+is non-well-founded, player II has a winning strategy
+for the infinite game EF(N
+1
+, N
+2
+). Since N
+1 
+and N
+2 
+are countable, N
+1 
+∼
+= 
+N
+2
+.
+This implies that N
+1 
+can be expanded to a model of Σ
+1 
+∪ Σ
+2
+. This ends the
+proof of Robinson property.
+Lindstr¨om observed that the above argument works for any logic which is
+countably compact and has the L¨owenheim property. But are there such ex-
+tensions of L
+ωω 
+? To see why there are none, let us write M ∼
+n 
+M
+′ 
+if player
+II has a winning strategy in EF
+n
+(A, B). This equivalence relation divides the
+class of all models with a finite vocabulary L into a finite number of equivalence
+classes C, each definable by a first order sentence of quantifier rank at most n,
+namely the conjunction of all first order sentence of quantifier rank at most n
+that are true in one (hence all) models in C. Suppose now φ ∈ F is not first
+order definable, i.e. there is no first order ψ such that φ ≡ ψ and τ (φ) = τ (ψ).
+By our assumption, τ (φ) is finite. There is no n such that the class of models
+of φ is closed under ∼
+n
+. In other words, for all n there are models M
+n 
+and N
+n
+such that M
+n 
+∼
+n 
+N
+n
+, M
+n 
+|= φ and N
+n 
+|= ¬φ. By countable compactness there
+are elementarily equivalent M and N such that M |= φ and M |= ¬φ. Now
+we can continue as above and obtain two isomorphic models, one of φ and the
+other of ¬φ, a contradiction.
+An amusing corollary of the above Lindstr¨om Theorem is that L
+ωω 
+satisfies
+the Souslin-Kleene Interpolation theorem: Consider ∆(L
+ωω 
+). It is a regular
+logic, compact and has the L¨owenheim property. Hence ∆(L
+ωω 
+) ≡ L
+ωω 
+. There
+is no similarly easy way (as far as is known) to deduce the Beth property or the
+Craig Interpolation property directly from Lindstr¨om’s Theorem.
+The proof of Theorem 17 actually gives the following slightly more general
+result:
+Theorem 18 ([18], see also [24]) Suppose L is a regular abstract logic, ex-
+cept that L is not assumed to be closed under negation. If L is compact, satis-
+fies the L¨owenheim property, and has the property that the vocabulary of each
+sentence is finite, then any two disjoint EC(L)-classes can be separated by an
+EC(L
+ωω 
+)-class.
+For Lindstr¨om Theorems for fragments of first order logic we refer to [56].
+13
+
+3 Generalized quantifiers
+Sometimes one may want a logic that can express some particular property, be it
+cardinality, cofinality, connectedness, well-foundedness, or some other structural
+property. One way to accomplish this is by means of the concept of a generalized
+quantifier, introduced in [44] and extended in [32]. Generalized quantifiers allow
+one to add a particular feature to a logic. Unsurprisingly, there is no guarantee
+that such an addition results in a nice logic, e.g. a logic with interpolation.
+To obtain a nice logic one probably has to add many generalized quantifiers.
+But then another problem arises. Any logic (closed under substitution) can be
+represented as the result of adding a number of generalized quantifiers to first
+order logic. Since it is unlikely that every logic is “nice” in any sense, it makes
+sense to limit oneself to adding just one or finitely many generalized quantifiers.
+The first generalized quantifier to be considered (in [44]) was
+Q
+α
+xφ(x) ⇐⇒ |{a : φ(a)}| ≥ ℵ
+α
+.
+Here α is a fixed ordinal chosen in advance. The best-known cases are α = 0
+or α = 1. The extension L(Q
+α
+) of first order logic by this quantifier has the
+L¨owenheim property for α = 0 and is countably compact for α = 1. The
+following simple result, due to Keisler, is from [35]:
+Theorem 19 L(Q
+α
+) does not have the interpolation property.
+Proof. Let E be a binary relation symbol and S, S
+′ 
+unary relation symbols.
+Let φ the conjunction of
+(1) ∀x(xEx) ∧ ∀x∀y(xEy → yEx) ∧ ∀x∀y∀z((xEy ∧ yEz) → xEz)).
+(2) ∀x∃y(xEy ∧ S(y)).
+(3) ∀x∀y((S(x) ∧ S(y) ∧ xEy) → x = y).
+(4) Q
+α
+xS(x).
+Let ψ the sentence
+(5) ∀x∃y(S
+′
+(y) ∧ xEy) → Q
+α
+xS
+′
+(x).
+Clearly, φ |= ψ. Suppose φ |= θ and θ |= ψ, where θ ∈ L(Q
+1
+) has vocabulary
+{E} only. Then θ says that E is an equivalence relation with at least ℵ
+α
+equivalence classes. But we now use an Ehrenfeucht-Fra¨ıss`e game to show that
+such a θ cannot exist. In the Ehrenfeucht-Fra¨ıss`e game of L(Q
+α
+) on two models
+M and N players build a partial isomorphism between M and N. Suppose
+a partial isomorphism p has been built. In addition to the usual moves of
+the Ehrenfeucht-Fra¨ıss`e game of first order logic, player I has the option of
+choosing a subset X of cardinality ≥ ℵ
+α 
+of one of the models, say M, after
+which player II chooses a subset Y of size ≥ ℵ
+α 
+of the other model, in this case
+N. After this player I chooses an element y ∈ Y and player II responds by
+14
+
+choosing an element x ∈ X. The game continues now with the partial mapping
+p ∪ {(x, y)} while X and Y are abandoned. It is not hard to show that if II
+has a winning strategy in such a game of any finite length, then the models are
+L(Q
+α
+)-equivalent (see e.g. [54, Chapter 10]). For the current case we can use
+a model M which is an equivalence relation with ℵ
+α 
+classes, each of them of
+size ℵ
+α
+. For N we can use an equivalence relation with ℵ
+0 
+classes, each of size
+ℵ
+α
+. The winning strategy of player II is the following. Suppose player I has
+played a set X ⊆ M , and player II now has to choose the set Y ⊆ N . Let A
+be the union of all equivalence classes of elements of dom(p), and B the union
+of all equivalence classes of elements of ran(p). If X \ A̸ = ∅, we let II choose
+N \ B. This is clearly a move that keeps II in the game. We can therefore
+assume w.l.o.g. that X ⊆ A. Since X \ dom(p) is infinite, there is a ∈ dom(p)
+such that X \ dom(p) meets the equivalence class of a. Now we let II choose Y
+to be what is in the equivalence class of p(a) outside ran(p). This is clearly a
+winning strategy for any finite number of moves. This contradicts the fact that
+θ separates M and N.
+The proof also shows that even Souslin-Kleene Interpolation fails for L(Q
+α
+).
+In fact, the proof shows
+9 
+that ∆(L(Q
+α
+))̸ ≤ L
+∞ω 
+(Q
+α
+). The Beth theorem fails
+for L(Q
+1
+) ([21]), but surprisingly, it is consistent, relative to the consistency of
+ZF, that the weak Beth property holds for L(Q
+1
+) ([43]).
+Theorem 20 ([45]) L(Q
+0
+) does not have the weak Beth property.
+Proof. The crucial property of L(Q
+0
+) here is that it can express “every natural
+number has only finitely many predecessors”. Let φ ∈ L(Q
+0
+) say of its models
+(A, E, R) that (A, E) is a model of a suitable finite part T of ZF C and either
+the natural numbers of (A, E) have non-standard elements
+10 
+and R = ∅ or the
+natural numbers of (A, E) are standard
+11 
+and R is the set of pairs (η, f ), where
+(A, E) satisfies
+1. η ∈ L(Q
+0
+), and
+2. f is a function such that the inductive clauses for satisfaction of L(Q
+0
+)-
+formulae of the vocabulary {E} hold.
+An example of the inductive clauses here is:
+• (Q
+0
+xη, f ) ∈ R if and only if for infinitely many y there exists g ∈ A such
+that g(z) = f (y) for variables z̸ = x, g(x) = y and (η, g) ∈ R.
+lf (A, E, R) and (A, E, R
+′
+) are models of φ, and (w.l.o.g.) the integers of (A, E)
+are all standard, then one can use induction on formulas of L(Q
+0
+) of the vocab-
+ulary {E} to prove that R = R
+′
+. Moreover, for all (A, E) there is always an R
+such that (A, E, R) |= φ. Suppose that there were a formula η(x, y) ∈ L(Q
+0
+)
+9
+This is because the strategy of player II works not only for any finite game but even for
+the game of length ω.
+10
+I.e. elements which have infinitely many predecessors. This is where we use Q
+0
+.
+11
+I.e. they all have only finitely many predecessors. This is again where we use Q
+0
+.
+15
+
+which defines R explicitly in models of φ. Let κ > ω be a cardinal such that
+M = (H
+κ
+, ∈), where H
+κ 
+is the set of sets whose transitive closure has cardinality
+< κ, is a model of T . If now R is chosen such that (H
+κ
+, ∈, R) |= φ, then
+R = {(φ, f ) : φ ∈ L(Q
+0
+) and f satisfies φ in M}.
+Combining this with the choice of η(x, y) yields
+M |= η(φ, f ) if and only if f satisfies φ in M.
+The standard diagonal argument ends the proof. To this end, let ξ(= ξ(x)) be
+the formula ¬η(x, f ), where f is a term denoting the function which maps the
+variable x to x (f = {(x, x)}). We now have ξ ∈ H
+κ 
+and
+M |= ξ(ξ) ↔ η(ξ, {(x, x)}) ↔ ¬ξ(ξ).
+This contradiction shows that φ constitutes a counter-example to the weak Beth
+property for the logic L(Q
+0
+).
+The point of the above proof is that with L(Q
+0
+) we can capture the stan-
+dard natural numbers and thereby use induction on objects, which are formulas
+“merely” in the sense of the model (A, E). Otherwise it does not matter what
+the new quantifier Q
+0 
+says. The same proof gives a result about any general-
+ized quantifiers Q
+1
+, . . . , Q
+n 
+in the sense of [32]: If L(Q
+1
+, . . . , Q
+n
+)̸ ≡ L
+ωω 
+has
+L¨owenheim property, then the weak Beth property fails ([33]).
+If we look how much we have to add to L(Q
+0
+) to obtain weak Beth (or even
+interpolation), the optimal answer is WBeth(L(Q
+0
+), L
+HYP
+), where HYP is the
+smallest admissible set containing ω (see [2] for details) and L
+HYP 
+= L
+ω
+1
+ω 
+∩HYP.
+Thus we have to resort to infinitary propositional operations to obtain Beth
+definability for L(Q
+0
+), and then we get full interpolation as a bonus.
+If we want interpolation for a logic of the form L(Q
+1
+, . . . , Q
+n
+), we need to
+have countable (or at least “recursive”) compactness. However, no proper ex-
+tension of first order logic is known which has both interpolation and countable
+compactness.
+Problem: Are F O quantifiers the only generalized quantifiers which give rise
+to a regular logic with the Craig Interpolation property? The same for the Beth
+property and Souslin-Kleene. Does weak Beth hold for L(Q
+1
+) provably in ZFC?
+Problem: Is there any proper extension of first order logic that is (countably)
+compact and has the interpolation property?
+One of the most notorious generalized quantifiers is the cofinality quantifier
+Q
+cof
+κ 
+([49]). For a regular κ it is defined as follows:
+M |= Q
+cof
+κ 
+xyφ(x, y,⃗a ) ⇐⇒ {(c, d) : M |= φ(c, d,⃗a )}
+is a linear order of cofinality κ.
+What is remarkable about this quantifier is that it is compact in a vocabulary
+of any cardinality, which is why it is called “fully compact”. It has also a nice
+16
+
+complete axiomatization. However, the logic L(Q
+cof
+ω 
+) does not have interpolation
+or Beth properties ([39]). Still, interestingly, there is a countably compact logic
+L(aa) with Craig(L(Q
+cof
+ω 
+), L(aa)), see Theorem 27.
+4 Infinitary logics
+Infinitary logics, such as L
+ω
+1
+ω 
+, are based on a completely different idea than
+generalized quantifiers. Here we add new logical operations
+12 
+which resemble
+the familiar logical operations of L
+ωω 
+but are “infinitary”. While in the case of
+generalized quantifiers we did not mind if the meaning of formulas became “in-
+finitary”, as in “there are infinitely many” and “there are uncountably many”,
+here we do not mind if the formulas themselves become syntactically “infini-
+tary”, as in φ
+0 
+∨ φ
+1 
+∨ . . .. The advantage of this change of perspective is that
+we obtain lots of examples of extensions of first order logic with interpolation.
+Since we lose compactness (apart from so-called Barwise compactness), we can-
+not obtain the Robinson property, the model theoretic version of interpolation.
+The first proofs of interpolation for infinitary logics were indeed proof-theoretic.
+A paradigmatic example of an L
+ω
+1
+ω 
+-sentence is ∀x 
+W
+n
+(x = s
+n
+(0)) which says
+of a unary function s and a constant 0 that every element is either 0 or obtained
+from 0 by iterating the function s, taking s
+0
+(0) to be 0.
+We embrace now fully the many-sorted approach to logic as it yields a par-
+ticularly powerful form of interpolation. Thus we have variables x
+s 
+of different
+sorts s. Let sort(τ ) denote the set of sorts of the vocabulary τ .
+Let us recall the auxiliary concept of a Hintikka set: Suppose τ is countable,
+C
+s 
+is a countable set of new constant symbols for s ∈ sort(τ ), and τ 
+′ 
+= τ ∪ C
+∗
+,
+where C
+∗ 
+= 
+S
+s 
+C
+s
+. A Hintikka set is any set H of τ 
+′
+-sentence of L
+ω
+1
+ω 
+, which
+satisfies:
+1. t = t ∈ H for every constant τ 
+′
+-term t.
+2. If φ(t) ∈ H, φ(t) atomic, and t = t
+′ 
+∈ H, then φ(t
+′
+) ∈ H.
+3. If ¬φ ∈ H, then φ¬ ∈ H.
+13
+4. If 
+W
+n 
+φ
+n 
+∈ H, then φ
+n 
+∈ H for some n.
+5. If 
+V
+n 
+φ
+n 
+∈ H, then φ
+n 
+∈ H for all n.
+6. If ∃x
+s
+φ(x
+s
+) ∈ H, then φ(c) ∈ H for some c ∈ C
+s
+.
+7. If ∀x
+s
+φ(x
+s
+) ∈ H, then φ(c) ∈ H for all c ∈ C
+s
+.
+8. For every constant τ 
+′
+-term t of sort s there is c ∈ C
+s 
+such that t = c ∈ H.
+12
+In L
+κλ 
+conjunctions and disjunctions of sets of formulas of size < κ are allowed as well
+as quatification of sequences of variables of length < λ. Then L
+∞λ 
+is 
+S
+κ 
+L
+κλ 
+and L
+∞∞ 
+is
+S
+λ 
+L
+∞λ
+.
+13
+φ¬ is ¬φ, if φ is atomic, (¬φ)¬ is φ, (
+V
+n 
+φ
+n
+)¬ is 
+W
+n 
+¬φ
+n
+, (
+W
+n 
+φ
+n
+)¬ is 
+V
+n 
+¬φ
+n
+, (∀x
+s
+φ)¬
+is ∃x
+s
+¬φ, and (∃x
+s
+φ)¬ is ∀x
+s
+¬φ
+17
+
+9. There is no atomic φ such that φ ∈ H and ¬φ ∈ H.
+The Hintikka set H is a Hintikka set for a sentence φ of L
+ω
+1
+ω 
+(or L
+ωω 
+) if φ ∈ H.
+The basic property of Hintikka sets is that if φ ∈ L
+ω
+1
+ω 
+does have a model M,
+then there is a Hintikka set for φ, built directly from formulas true in M; and
+conversely, if there is a Hintikka set H for a given φ ∈ L
+ω
+1
+ω 
+, then φ has a
+model, as we shall now see. A model M is built from H as follows: Define
+on C
+∗ 
+= 
+S
+s 
+C
+s 
+an equivalence relation c ∼ c
+′ 
+by the condition c = c
+′ 
+∈ H.
+Let the domain of sort s in M be M
+s 
+= {[c] : c ∈ C
+s
+}. The interpretations
+in M are defined by c
+M 
+= [c], f 
+M
+([c
+i
+1 
+], . . . , [c
+i
+n 
+]) = [c] for c ∈ C
+∗ 
+such that
+f (c
+i
+1 
+, . . . , c
+i
+n 
+) = c ∈ H. For any constant term t of sort s there is a c ∈ C
+s
+such that t = c ∈ H. It is easy to see that t
+M 
+= [c]. If R is an n-ary predicate
+symbol, we let (t
+1
+, . . . , t
+n
+) ∈ R
+M 
+if and only if R(t
+1
+, . . . , t
+n
+) ∈ H. By induction
+on φ(x
+1
+, . . . , x
+n
+) one can now easily prove that if d
+1 
+. . . , d
+n 
+∈ C
+∗ 
+then,
+φ(d
+1
+, . . . , d
+n
+) ∈ H ⇒ M |= φ(d
+1
+, . . . , d
+n
+)
+¬φ(d
+1
+, . . . , d
+n
+) ∈ H ⇒ M̸ |= φ(d
+1
+, . . . , d
+n
+).
+In particular, M |= φ for the φ we started with, since φ ∈ H.
+How do we find useful Hintikka sets? The basic tool is the auxiliary concept
+of a consistency property. Roughly speaking, a consistency property is a set ∆
+of (usually) finite sets S which are consistent and ∆ has information about how
+to extend S to a Hintikka set.
+A consistency property is any set ∆ of countable sets S of τ -formulas of L
+ω
+1
+ω 
+,
+which satisfies the conditions:
+1. If S ∈ ∆, then S ∪ {t = t} ∈ ∆ for every constant τ 
+′
+-term t.
+2. If φ(t) ∈ S ∈ ∆, φ(t) atomic, and t = t
+′ 
+∈ S, then S ∪ {φ(t
+′
+)} ∈ ∆.
+3. If ¬φ ∈ S ∈ ∆, then S ∪ {φ¬} ∈ ∆.
+4. If 
+W
+n 
+φ
+n 
+∈ S ∈ ∆, then S ∪ {φ
+n
+} ∈ ∆ for some n.
+5. If 
+V
+n 
+φ
+n 
+∈ S ∈ ∆, then S ∪ {φ
+n
+} ∈ ∆ for all n.
+6. If ∃x
+s
+φ(x
+s
+) ∈ S ∈ ∆, then S ∪ {φ(c)} ∈ ∆ for some c ∈ C
+s
+.
+7. If ∀x
+s
+φ(x
+s
+) ∈ S ∈ ∆, then S ∪ {φ(c)} ∈ ∆ for all c ∈ C
+s
+.
+8. For every constant L
+′
+-term t of sort s there is c ∈ C
+s 
+such that S ∪ {t =
+c} ∈ ∆.
+9. There is no atomic formula φ such that φ ∈ S and ¬φ ∈ S.
+The consistency property ∆ is a consistency property for a set T of infinitary
+τ -sentences if for all S ∈ ∆ and all φ ∈ T we have S ∪ {φ} ∈ ∆.
+A τ -fragment of L
+ω
+1
+ω 
+is any set F of formulas of L
+ω
+1
+ω 
+in the vocabulary
+τ such that F is closed under substitutions of terms, F contains the atomic
+τ -formulas, ¬φ ∈ F if and only if φ ∈ F, ∧Φ ∈ F if Φ ⊆ F is finite, ∨Φ ∈ F
+18
+
+if Φ ⊆ F, is finite, ∧Φ ∈ F if and only if ∨Φ ∈ F, and then Φ ⊆ F, ∀x
+s
+φ ∈ F
+if and only if φ ∈ F, ∃x
+s
+φ ∈ F if and only if φ ∈ F. Note that a fragment is
+necessarily closed under subformulas. It is easy to see that if φ ∈ L
+ω
+1
+ω 
+with a
+countable vocabulary τ , then there is a countable fragment F ⊆ L
+ω
+1
+ω 
+such that
+φ ∈ F.
+Lemma 21 Let T be a countable set of τ -sentences of L
+ω
+1
+ω 
+or L
+ωω 
+and F ⊆
+L
+ω
+1
+ω 
+a countable fragment such that T ⊆ F. Suppose ∆ is a consistency prop-
+erty for T . Then for any S ∈ ∆ there is a Hintikka set H for T such that
+S ⊆ H.
+Proof: We can define H as the union of an increasing sequence S
+n
+, n < ω,
+where S
+0 
+= S. The sequence is constructed straightforwardly in such a way,
+maintaining judicious bookkeeping, that in the end the set H is a Hintikka set.
+2
+Let Un(φ) be all sorts s such that a variable of sort s occurs universally
+quantified in φ. Similarly Un(S) for a set S of formulas. Let Ex(φ) be all sorts
+s such that a variable of sort s occurs existentially quantified in φ. Similarly
+Ex(S) for a set S of formulas. For example, suppose φ is ∀x
+1
+∃x
+0
+(x
+0 
+= x
+1
+). Then
+Un(φ) = {1} and Ex(φ) = {0}. Suppose φ is ∀x
+0
+∀y
+3
+(R(x
+0
+, y
+3
+) ↔ R
+′
+(x
+0
+, y
+3
+)).
+Then Un(φ) = {0, 3} and Ex(φ) = ∅.
+Theorem 22 ([17]) Suppose φ |= ψ, where φ and ψ are sentences of L
+ω
+1
+ω 
+in
+a relational vocabulary. Then there is a sentence θ of L
+ω
+1
+ω 
+such that
+1. φ |= θ and θ |= ψ
+2. τ (θ) ⊆ τ (φ) ∩ τ (ψ)
+3. Un(θ) ⊆ Un(φ) and Ex(θ) ⊆ Ex(ψ).
+Proof: Let us assume that the claim of the theorem is false and derive a
+contradiction. Since φ |= ψ, the set {φ, ¬ψ} has no models. We construct a
+consistency property for {φ, ¬ψ}. It then follows that {φ, ¬ψ} has a model,
+which is a contradiction. Let τ
+1 
+= τ (φ), τ
+2 
+= τ (ψ), and τ = τ
+1 
+∩ τ
+2
+. Suppose
+C
+s 
+= {c
+s
+n 
+: n ∈ N} is a set of new constant symbols for each sort s of τ
+1 
+∪ τ
+2
+.
+Let C
+∗ 
+= 
+S
+s 
+C
+s
+. Given a set S of sentences, let S
+1 
+consists of all τ
+1 
+∪ C
+∗
+-
+sentences in S with only finitely many constant from C
+∗
+, and let S
+2 
+consists of
+all τ
+2 
+∪ C
+∗
+-sentences in S with only finitely many constant from C
+∗
+. Let us say
+that θ separates S
+′ 
+and S
+′′ 
+if
+1. S
+′ 
+|= θ,
+2. S
+′′ 
+|= ¬θ,
+3. Un
+′
+(θ) ⊆ Un(S
+′
+),
+4. Ex
+′
+(θ) ⊆ Un(S
+′′
+),
+19
+
+where Un
+′
+(θ) consists of sorts s ∈ Un(θ) and sorts of constants c ∈ C
+∗ 
+occurring
+in θ, and Ex
+′
+(θ) consists of sorts s ∈ Ex(θ) and sorts of constants c ∈ C
+∗
+occurring in θ.
+Let ∆ consist of finite sets S of sentences of L
+ω
+1
+ω 
+such that S = S
+1 
+∪ S
+2 
+and:
+(⋆) There is no L ∪ C
+∗
+-sentence that separates S
+1 
+and S
+2
+.
+Note that {φ, ¬ψ} ∈ ∆. We show that ∆ is a consistency property. This involves
+checking the nine conditions that a consistency property has to satisfy. Most
+are almost trivial. For example, let us look at condition 7. Consider S ∈ ∆
+and ∃x
+s
+φ(x
+s
+) ∈ S
+1
+. Let c
+0 
+∈ C
+s 
+be such that c
+0 
+does not occur in S. Now the
+sets S
+1 
+∪ {φ(c
+0
+)} and S
+2 
+satisfy (⋆). On the other hand, consider S ∈ ∆ and
+∃x
+s
+φ(x
+s
+) ∈ S
+2
+. Let again c
+0 
+∈ C
+s 
+be such that c
+0 
+does not occur in S. Now
+the sets S
+1 
+and S
+2 
+∪ {φ(c
+0
+)} satisfy (⋆). Theorem 22 is proved. 2
+If above φ, ψ ∈ A, where A is a countable admissible set, then also θ ∈ A
+[2].
+Many sorted interpolation gives numerous preservation results of which we
+mention just one. It should be noted that we are dealing with infinitary logic,
+so we do not have a compactness theorem. Also, for example, it is not true that
+every formula has a prenex normal form ([14]). On the other hand, Theorem 22
+gives also many-sorted interpolation for first order logic, so it can be used to
+prove preservation results for first order logic as well.
+Here is an example:
+Theorem 23 ([41]) A formula φ of L
+ω
+1
+ω 
+is preserved by submodels if and only
+if it is logically equivalent to a universal formula.
+Proof. Let us assume the single sorted φ is written in sort 0 variables and
+has just one binary predicate symbol R. Let φ
+′ 
+be the same written in sort 1
+variables and with R replaced by R
+′
+. Let EXT be the conjunction
+∀x
+1
+∃x
+0
+(x
+0 
+= x
+1
+) ∧ ∀x
+1
+∀y
+1
+(R
+′
+(x
+1
+, y
+1
+) ↔ R(x
+1
+, y
+1
+)). (1)
+Note that ({M
+0
+, M
+1
+}, R, R
+′
+) |= ∀x
+1
+∃x
+0
+(x
+0 
+= x
+1
+) iff M
+1 
+⊆ M
+0
+. The sentence
+(1) is true in ({M
+0
+, M
+1
+}, R, R
+′
+) iff (M
+1
+, R
+′
+) ⊆ (M
+0
+, R). By assumption, EXT ∧
+¬φ
+′ 
+|= ¬φ. Let θ ∈ L
+ω
+1
+ω 
+be given by Theorem 22. Thus EXT ∧ ¬φ
+′ 
+|= θ and
+θ |= ¬φ. The only common sort is 0, so θ has only sort 0 symbols. To see that θ
+is existential we note that if a sort 0 variable was universally quantified in θ, then
+it is universally quantified in EXT ∧ ¬φ
+′
+, but there is no universally quantified
+sort 0 variable in EXT ∧ ¬φ
+′
+. Thus θ is existential. Moreover, |= ¬φ ↔ θ.
+The infinitary logic L
+ω
+1
+ω 
+can be extended by new logical operations pre-
+serving its “good” properties such as interpolation: Let us call any function
+P(ω) → 2 a propositional connective. If P is a propositional connective, then
+L
+ω
+1
+ω 
+(P ) is the extension of L
+ω
+1
+ω 
+by the connective
+M |=
+P 
+C(⟨φ
+i 
+: i < ω⟩)(⃗a ) ⇐⇒ P ({i : M |=
+P 
+φ
+i
+(⃗a )}) = 1.
+20
+
+Harrington [26] proved that there are 2
+2
+ω
+propositional connectives P such that
+L
+ω
+1
+ω 
+(P ) satisfies the Craig Interpolation Theorem as well as a form of the
+Barwise Compactness Theorem. Unfortunately Harrington’s new propositional
+connectives are just abstract functions with no intuitive or natural meaning.
+Still their existence demonstrates that L
+ω
+1
+ω 
+is by no means maximal with re-
+spect to the Craig Interpolation Theorem, even if a weak form of compactness
+is added.
+The situation changes radically when we move to L
+ω
+2
+ω 
+:
+Theorem 24 ([42]) Craig(L
+ω
+2
+ω 
+, L
+∞ω 
+) fails.
+Proof. Let φ ∈ L
+ω
+2
+ω 
+say “< is a linear order of order-type ω
+1
+” [47]. Let
+ψ ∈ L
+ω
+1
+ω 
+say “<
+′ 
+is a total linear order of order-type ω”. Clearly φ |= ¬ψ.
+Suppose θ ∈ L
+∞ω 
+is such that φ |= θ, θ |= ¬ψ and the vocabulary of θ is ∅.
+Then (ω
+1
+, <) |= φ, so (ω
+1
+) |= θ. But (ω
+1
+) ≡
+∞ω 
+(ω), as an easy application of
+the Ehrenfeucht-Fra¨ıss`e game of length ω shows. So (ω) |= θ, a contradiction.
+The method of proof of Theorem 20, i.e. essentially an undefinability of
+truth argument, can be used to prove:
+Theorem 25 ([25]) 1. WBeth(L
+ω
+2
+ω 
+, L
+ω
+2
+ω
+2 
+) fails.
+2. WBeth(L
+ω
+1
+ω
+1 
+, L
+∞∞
+) fails.
+However, with an appropriate modification of the method of the proof of
+Theorem 22 one can show Craig(L
+κω 
+, L
+(2
+<κ
+)
++
+κ
+), where κ is regular ([42]). By
+modifying the question of interpolation suitably, one can obtain a more balanced
+result, see [5]. The result Craig(L
+κω 
+, L
+(2
+<κ
+)
++
+κ
+) raises the question, whether or
+not there is a logic L such that L
+κω 
+≤ L ≤ L
+(2
+<κ
+)
++
+κ 
+and L has interpolation?
+Shelah’s new infinitary logic L
+1
+κ 
+gives one answer to this question ([51]).
+To see this, let us redefine L
+κω 
+as 
+S
+λ<κ 
+L
+λ
++
+ω 
+and L
+κκ 
+as 
+S
+λ<κ 
+L
+λ
++
+λ
++ 
+in
+the case that κ is a limit cardinal. For regular limits this agrees with the old
+notation for L
+κω 
+and L
+κκ
+, but for singular cardinals the new notation seems
+more canonical. Let κ = ℶ
+κ
+, where ℶ
+0 
+= ω, ℶ
+α+1 
+= 2
+ℶ
+α 
+and ℶ
+ν 
+= sup{ℶ
+α 
+:
+α < ν} for limit ordinals ν. The new infinitary logic L
+1
+κ 
+introduced in [51]
+satisfies L
+κω 
+≤ L
+1
+κ
+, L
+1
+κ 
+≤ L
+κκ 
+and Craig(L
+1
+κ
+). Moreover, L
+1
+κ 
+has a Lindstr¨om
+style model theoretic characterization in terms of a strong form of undefinability
+of well-order.
+The main ingredient of L
+1
+κ 
+is a new variant G
+β
+θ 
+(A, B), where β is an ordinal
+and θ a cardinal, of the Ehrenfeucht-Fra¨ıss`e game for L
+κκ
+. In this variant player
+II gives only partial answers to moves of player I. She makes promises and fulfills
+the promises move by move. If the game lasted for ω moves, the partial answers
+of II would constitute full answers. But the game has a well-founded clock, so
+II never ends up fully completing her answers. Although L
+1
+κ 
+cannot express
+well-ordering, it can express e.g. the property of a linear order of not having an
+uncountable descending chain.
+Shelah’s game G
+β
+θ 
+(A, B) proceeds as follows:
+21
+
+• At first player I picks β
+0 
+< β and
+⃗
+ a
+0 
+from A with len(
+⃗
+a
+0
+) ≤ θ. The move
+β
+0 
+is a “clock” move which controls the (finite) length of the game. The
+move
+⃗
+ a
+0 
+is player I’s challenge to player II. He wants to know what are
+the images of the ≤ θ elements of the sequence
+⃗
+ a
+0
+.
+• Next II picks f
+0 
+:
+⃗
+ a
+0 
+→ ω and g
+0 
+: A → B a partial isomorphism such
+that f 
+−1
+0 
+(0) ⊆ dom(g
+0
+). Here player II responds to the challenge made
+by player I. But now comes the catch. Player II divides the set
+⃗
+ a
+0 
+into
+ω pieces with f
+0
+. She is not going to respond yet to the entire challenge
+⃗
+a
+0
+, only to a piece, namely f 
+−1
+0 
+(0). To the other pieces she is going to
+respond later, one by one. With good luck the game ends before she has
+to respond to f 
+−1
+0 
+(10
+10
+)!
+• Next I picks β
+1 
+< β
+0 
+and
+⃗
+ b
+1 
+from B such that len(
+⃗
+b
+1
+) ≤ θ. Here I
+challenges II to give the preimages of the ≤ θ elements of
+⃗
+ b
+1
+.
+• Next II picks f
+1 
+:
+⃗
+ b
+1 
+→ ω and g
+1 
+: A → B a partial isomorphism, g
+1 
+⊇ g
+0
+such that f 
+−1
+0 
+(1) ⊆ dom(g
+1
+) and f 
+−1
+1 
+(0) ⊆ ran(g
+1
+). With f
+1 
+player II
+splits the challenge
+⃗
+ b
+1 
+into ω pieces to which she is going to respond one
+by one while the game continues. With g
+1 
+she starts responding to the
+challenge
+⃗
+ b
+1
+. In order for her responses to remain consistent, it is necessary
+that g
+1 
+⊇ g
+0
+. By making sure that f 
+−1
+1 
+(0) ⊆ ran(g
+1
+) she responds to the
+challenge f 
+−1
+1 
+(0). Now she has to also continue responding to the challenge
+⃗
+a
+0 
+by making sure f 
+−1
+0 
+(1) ⊆ dom(g
+1
+).
+• And so on until β
+n 
+= 0.
+Player II wins if she can play all her moves, otherwise Player I wins. A ∼
+β
+θ 
+B
+if Player II has a winning strategy in the game. A ≡
+β
+θ 
+B is defined as the
+transitive closure of A ∼
+β
+θ 
+B. A union of ≤ ℶ
+β+1
+(θ) equivalence classes of ≡
+β
+θ
+for some θ < κ and β < θ
++ 
+is called a sentence of L
+1
+κ
+.
+How does this definition make L
+1
+κ 
+an abstract logic? One has to work a bit
+to prove that all the closure properties that we require of a logic are satisfied.
+In the end, L
+1
+κ 
+is an abstract logic in the sense of Definition 1.1.1 of [1]. But
+what is the syntax like? All we know about the sentences of L
+1
+κ 
+is that they are
+classes of models. Still we can prove:
+Theorem 26 (Shelah [51]) Suppose κ = ℶ
+κ
+. Then L
+1
+κ 
+satisfies the Craig
+Interpolation Theorem.
+The proof is based entirely on properties of the game G
+β
+θ 
+(A, B) and is not
+totally unlike the proof of Theorem 17. It is somewhat surprising that many
+model theoretic results can be proved for L
+1
+κ 
+although we are not able (yet) to
+answer the question:
+Problem: What is the syntax of Shelah’s logic?
+Cartagena logic [31] is a syntactic fragment of Shelah’s logic. Its ∆-extension
+is Shelah’s logic L
+1
+κ
+. For more on L
+1
+κ
+, see [57].
+22
+
+5 Higher order logics
+Higher order logic are the oldest extensions of first order logic. In weak second
+order logic L
+2
+w 
+there are variables for individuals, as in first order logic, but also
+variables for finite sets of individuals. If X is a set-variable and t is a term
+denoting an individual, then we can form the atomic formula X(t). Quantifiers
+range over individual and over set variables. The logic L
+2
+w 
+is quite close to the
+logic L(Q
+0
+) (see section 3), in fact, ∆(L
+2
+w
+) ≡ ∆(L(Q
+0
+)).
+It was shown in [45] that the Beth property fails for weak second order logic,
+and for monadic second order logic in which second order variables range over
+arbitrary subsets of the domain but vocabularies are canbe non-monadic. The
+former claim is proved by means of an undefinability of truth argument, almost
+verbatim as we did in the proof of Theorem 20, while the latter claim is proved
+by reduction to the decidable monadic second order theory of the successor
+function ([7]). Namely, in the standard model of the successor function, which
+is definable in monadic second order logic, addition and multiplication are im-
+plicitly definable by their familiar recursive definitions. If they were explicitly
+definable, arithmetic would be reducible to the monadic second order theory
+of the successor function. However, this is impossible because the former is
+non-arithmetic but the latter is decidable by [7].
+In stationary logic L(aa), introduced in [49] and [3], we have variables for
+individuals and also for countable sets of individuals. If s is a set-variable and t
+is a term denoting an individual, then we can again form the atomic formula s(t).
+This time we do not have existential and universal quantifiers for set-variables.
+Instead we have a quantifier which can say that “most” countable sets have
+some property. What does “most” mean when we talk about countable sets?
+Here we use the concept of a club set. A set C of countable subsets of M is
+unbounded if for every countable X ⊆ M there is Y ∈ C such that X ⊆ Y . The
+set C is closed if it is closed under unions of increasing ω-chains. A club set
+means a closed unbounded set. The club (countable) subsets of a set M form a
+(normal) filter
+14
+, which however is not an ultrafilter. Still, it is a useful measure
+of largeness. We adopt the following generalized second order quantifier:
+M |= aasφ(s,⃗a ) ⇐⇒ {A ⊆ M : |A| ≤ ω, (M, A) |= φ(A,⃗a )}
+contains a club of countable subsets of M .
+As proved in [49] and [3], the logic L(aa) is countably compact and has a nice
+complete axiomatization. Of course, it does not have the L¨owenheim property,
+but every consistent sentence has a model of cardinality at most ℵ
+1
+. It extends
+both L(Q
+1
+) and L(Q
+cof
+ω 
+). The logic L(aa) does not have Beth property [39], but:
+Theorem 27 ([50]) Craig(L(Q
+cof
+ω 
+), L(aa)).
+Proof. (A rough sketch) We actually prove Rob(L(Q
+cof
+ω 
+), L(aa)). This involves
+proving that if T
+1 
+and T
+2 
+are countable complete L(aa)-theories, T
+0 
+= T
+1 
+∩ T
+2
+14
+For the definitions of filter and ultrafilter, see [29].
+23
+
+is complete, and τ (T
+1
+) ∩ τ (T
+2
+) = τ (T
+0
+), then (T
+1 
+∩ L(Q
+cof
+ω 
+)) ∪ (T
+2 
+∩ L(Q
+cof
+ω 
+)) is
+consistent. Theories T
+1 
+and T
+2 
+are first enriched by new unary predicates P
+α
+,
+α < ω
+1
+. We add the axiom φ(P
+α
+1 
+, . . . , P
+α
+n 
+) to T 
+′
+l 
+, whenever α
+1 
+< . . . < α
+n 
+< ω
+1
+and aas
+1 
+. . . aas
+n
+φ(s
+1
+, . . . , s
+n
+) ∈ T
+l
+. These predicates build a canonical club in
+our final model giving us control of L(aa)-truth. To see how this works in a
+simple case, consider the set of
+∀x
+1 
+. . . ∀x
+n
+((P (x
+1
+) ∧ . . . ∧ P (x
+n+1
+)) → φ
+(P )
+(x
+1
+, . . . , x
+n
+)), (2)
+where
+aas∀x
+1 
+. . . ∀x
+n
+((s(x
+1
+) ∧ . . . ∧ s(x
+n+1
+)) → φ
+(s)
+(x
+1
+, . . . , x
+n
+)) ∈ T
+1 
+(3)
+and φ(x
+1
+, . . . , x
+n
+) is first order. Since every model has a closed unbounded set
+of countable subsets that are domains of elementary submodels with respect to
+first order logic,
+15 
+and the club sets form a filter, the collection of all sentences
+(2) essentially “says” in a model M that P 
+M 
+is the domain of a countable
+elementary submodel of M.
+Next T 
+′
+1 
+and T 
+′
+2 
+are reduced to complete first order theories T 
+∗
+1 
+, T 
+∗
+2 
+by in-
+troducing new relation symbols, namely an n-ary symbol R
+φ 
+for each formula
+φ(x
+1
+, . . . , x
+n
+) of L(aa), with the defining axiom
+∀x
+1 
+. . . x
+n
+(R
+φ
+(x
+1
+, . . . , x
+n
+) ↔ φ(x
+1
+, . . . , x
+n
+)),
+and taking only the resulting first order formulas.
+Then we use the Robinson property of first order logic to obtain a model M
+of T 
+∗
+1 
+∪ T 
+∗
+2 
+. W.l.o.g. M is ℵ
+2
+-saturated (see e.g. [27, p. 480] for the definition
+and basic properties of ℵ
+2
+-saturation). Let N be the union of the submodels
+of M determined by the predicates P
+α
+. Now we can show that if N thinks
+the cofinality of a definable linear order is uncountable, it is in N exactly ℵ
+1
+.
+On the other hand, if N thinks the cofinality of a definable linear order is ω,
+the real cofinality of the linear order in N is actually ℵ
+2
+. The final step is a
+chain argument, using a chain of length ω, to turn cofinality ℵ
+2 
+to cofinality ℵ
+0
+without losing the cofinalities that are ℵ
+1
+. 2
+Why the above result is remarkable is that it is the closest we have got so far
+in obtaining interpolation among countably compact proper extensions of L
+ωω 
+.
+The situation raises the following intriguing question:
+Problem: Is there a logic L such that L(Q
+cof
+ω 
+) ≤ L ≤ L(aa) and L has the
+Craig interpolation property?
+Note that if a logic L as in the above problem exists, then L is also countably
+compact.
+In full single-sorted second order logic L
+2
+, with variables for arbitrary re-
+lations, interpolation (even uniform
+16
+) holds trivially, because we can quan-
+tify over relations. The separation property, in particular, becomes trivially
+15
+One first forms Skolem-functions and then takes submodels that are closed under the
+Skolem-functions. The collections of such submodels is always closed unbounded.
+16
+See [9]
+24
+
+true as single-sorted PC(L
+2
+)-classes are always EC(L
+2
+)-classes. In particular,
+∆
+1
+1
+(L
+2
+) ≡ L
+2
+. In many-sorted second order logic interpolation (even the weak
+Beth property) fails because we can use new sorts to define truth implicitly,
+but not explicitly ([12], [25]), imitating the proof of Theorem 20. The differ-
+ence between the single-sorted and the many-sorted case is that in the latter
+the predicates that one would like to quantify away may involve new sorts, i.e.
+elements outside the current model. There is no way L
+2 
+can reach out to them.
+In particular, ∆(L
+2
+)̸ ≡ L
+2
+.
+Problem: Is there any (set-theoretically definable) extension of second order
+logic that has many-sorted interpolation?
+If we drop the requirement of set-theoretical definability, there is a solution:
+sort logic ([55]). If we just want a proper extension of first order logic with
+many-sorted interpolation, the logic L
+ω
+1
+ω 
+offers a solution, as we have seen.
+Existential second order logic ESO (i.e. single-sorted PC(L
+ωω 
+)) is a per-
+fectly nice abstract logic, only it is not closed under negation. It satisfies (even
+uniform) single-sorted Craig Interpolation Theorem, as we can quantify over
+relations, i.e. in the single-sorted context PC(ESO) ≡ ESO. For the same rea-
+son ESO satisfies the Souslin-Kleene Interpolation and Beth Theorems. In each
+case the claim is trivially true. The usual proof of the Robinson property works
+also for ESO. The logic ESO satisfies also compactness and has the L¨owenheim
+property. This does not violate Lindstr¨om’s Theorem, because ESO is not
+closed under negation. In [52] it is proved that there is no strongest abstract
+logic without negation which is compact and satisfies the L¨owenheim property.
+Many-sorted PC(L
+ωω 
+) is actually equivalent to single-sorted PC(L
+ωω 
+) ([36]).
+Thus also many-sorted ESO satisfies interpolation and the related properties
+following from interpolation.
+Dependence logic D, based on the atom =(⃗x,⃗y ), which says that⃗x totally
+determines⃗y , was introduced in [53]. On the level of sentences D is equivalent
+to ESO, hence it satisfies (even uniform) Craig Interpolation, Souslin-Kleene
+Interpolation, Beth theorem, and the Robinson property, whether single- or
+many-sorted. The Craig Interpolation property holds for D formulas also in the
+following form: Suppose φ(⃗x,⃗y ) |= ψ(⃗x,⃗z ), where⃗y ∩⃗z = ∅. Then there is θ(⃗x )
+such that φ(⃗x,⃗y ) |= θ(⃗x ) and θ(⃗x ) |= ψ(⃗x,⃗z ). Namely, we can take θ(⃗x ) to be
+∃⃗yφ (⃗x,⃗y ). This works, because of locality
+17 
+([53, Lemma 3.27]).
+Inclusion Logic I ([22]), based on atoms of the form⃗x ⊆⃗y , which say that
+every value of⃗x occurs as a value of⃗y , is not equal to ESO on the level of
+sentences. Rather, inclusion logic is equivalent to Positive Greatest Fixed Point
+Logic GFP
++
+, i.e. the fragment of Greatest Fixed Point Logic in which fixed
+point operators occur only positively ([23]). Thus we cannot use reduction to
+ESO to infer any interpolation properties for inclusion logic.
+Problem: Does Inclusion Logic I ([22]) satisfy the Craig Interpolation prop-
+erty?
+17
+Locality of a formula means that the truth of the formula depends only on values of
+assignments on variables which are free in the formula.
+25
+
+6 Conclusion
+Interpolation in all its forms mostly fails in extensions of first order logic. It
+seems difficult to extend first order logic in a way which leads to the kind of bal-
+ance required by interpolation and the Beth property. There is the artificial way
+of using the ∆-operation to obtain ∆(L), which always has the Souslin-Kleene
+Interpolation property and therefore the weak Beth property. But there is no
+general method to find a syntax for the semantically defined ∆(L). The infini-
+tary logic L
+ω
+1
+ω 
+is remarkable in the richness of its model theory and, as we have
+seen, it has the interpolation property. In bigger infinitary logics interpolation
+systematically fails, signalling, perhaps, that there is something incomplete in
+their syntax. The new large infinitary logic L
+1
+κ 
+enjoys interpolation, but lacks so
+far a satisfactory syntax. Overall, the area abounds with open problems, only
+some of which have been mentioned above.
+References
+[1] J. Barwise and S. Feferman, editors. Model-theoretic logics. Perspectives
+in Mathematical Logic. Springer-Verlag, New York, 1985.
+[2] Jon Barwise. Admissible sets and structures. Perspectives in Mathematical
+Logic. Springer-Verlag, Berlin-New York, 1975. An approach to definability
+theory.
+[3] Jon Barwise, Matt Kaufmann, and Michael Makkai. Stationary logic. Ann.
+Math. Logic, 13(2):171–224, 1978.
+[4] Jon Barwise and John Schlipf. An introduction to recursively saturated
+and resplendent models. J. Symbolic Logic, 41(2):531–536, 1976.
+[5] Jon Barwise and Johan van Benthem. Interpolation, preservation, and
+pebble games. J. Symbolic Logic, 64(2):881–903, 1999.
+[6] E. W. Beth. On Padoa’s method in the theory of definition. Indag. Math.,
+15:330–339, 1953. Nederl. Akad. Wetensch. Proc. Ser. A 56.
+[7] J. Richard B¨uchi. On a decision method in restricted second order arith-
+metic. In Logic, Methodology and Philosophy of Science (Proc. 1960 Inter-
+nat. Congr.), pages 1–11. Stanford Univ. Press, Stanford, CA, 1962.
+[8] C. C. Chang and H. J. Keisler. Model theory, volume 73 of Studies in
+Logic and the Foundations of Mathematics. North-Holland Publishing Co.,
+Amsterdam, third edition, 1990.
+[9] Balder ten Cate Jesse Comer. Interpolation in first-order logic. Ubiq-
+uity Press, 2026. To appear, preprints accessible from https://cibd.
+bitbucket.io/taci/.
+26
+
+[10] William Craig. Linear reasoning. A new form of the Herbrand-Gentzen
+theorem. J. Symbolic Logic, 22:250–268, 1957.
+[11] William Craig. Three uses of the Herbrand-Gentzen theorem in relating
+model theory and proof theory. J. Symbolic Logic, 22:269–285, 1957.
+[12] William Craig. Satisfaction for n-th order languages defined in n-th order
+languages. J. Symbolic Logic, 30:13–25, 1965.
+[13] William Craig. The road to two theorems of logic. Synthese, 164(3):333–
+339, 2008.
+[14] M. A. Dickmann. Large infinitary languages, volume Vol. 83 of Studies in
+Logic and the Foundations of Mathematics. North-Holland Publishing Co.,
+Amsterdam-Oxford; American Elsevier Publishing Co., Inc., New York,
+1975. Model theory.
+[15] Mirna Dˇzamonja and Jouko V¨a¨an¨anen. Chain logic and Shelah’s infinitary
+logic. Israel J. Math., 245(1):93–134, 2021.
+[16] A. Ehrenfeucht. An application of games to the completeness problem for
+formalized theories. Fund. Math., 49:129–141, 1960/61.
+[17] Solomon Feferman. Lectures on proof theory. In Proceedings of the Summer
+School in Logic (Leeds, 1967), volume No. 70 of Lecture Notes in Math.,
+pages 1–107. Springer, Berlin-New York, 1968.
+[18] J¨org Flum. Characterizing logics. In Model-theoretic logics, Perspect. Math.
+Logic, pages 77–120. Springer, New York, 1985.
+[19] J¨org Flum and Martin Ziegler. Topological model theory, volume 769 of
+Lecture Notes in Mathematics. Springer, Berlin, 1980.
+[20] Roland Fra¨ıss´e. Sur quelques classifications des relations, bas´ees sur des
+isomorphismes restreints. Publ. Sci. Univ. Alger. S´er. A, 2:15–60, 1955.
+[21] Harvey Friedman. Beth’s theorem in cardinality logics. Israel J. Math.,
+14:205–212, 1973.
+[22] Pietro Galliani. Inclusion and exclusion dependencies in team semantics—
+on some logics of imperfect information. Ann. Pure Appl. Logic, 163(1):68–
+84, 2012.
+[23] Pietro Galliani and Lauri Hella. Inclusion logic and fixed point logic. In
+Computer science logic 2013, volume 23 of LIPIcs. Leibniz Int. Proc. In-
+form., pages 281–295. Schloss Dagstuhl. Leibniz-Zent. Inform., Wadern,
+2013.
+[24] Marta Garc´ıa-Matos and Jouko V¨a¨an¨anen. Abstract model theory as
+a framework for universal logic. In Logica universalis, pages 19–33.
+Birkh¨auser, Basel, 2005.
+27
+
+[25] Richard Gostanian and Karel Hrb´aˇcek. On the failure of the weak Beth
+property. volume 58, pages 245–249. 1976.
+[26] Leo Harrington. Extensions of countable infinitary logic which preserve
+most of its nice properties. Arch. Math. Logik Grundlag., 20(3-4):95–102,
+1980.
+[27] Wilfrid Hodges. Model theory, volume 42 of Encyclopedia of Mathematics
+and its Applications. Cambridge University Press, Cambridge, 1993.
+[28] John E. Hutchinson. Model theory via set theory. Israel J. Math., 24(3-
+4):286–304, 1976.
+[29] Thomas Jech. Set theory. Springer Monographs in Mathematics. Springer-
+Verlag, Berlin, millennium edition, 2003.
+[30] H. Jerome Keisler. Model theory for infinitary logic. Logic with count-
+able conjunctions and finite quantifiers, volume Vol. 62 of Studies in
+Logic and the Foundations of Mathematics. North-Holland Publishing Co.,
+Amsterdam-London, 1971.
+[31] Siiri Kivim¨aki, Jouko V¨a¨an¨anen, and Andr´es Villaveces. Cartagena logic
+(available in arXiv), 2024.
+[32] Per Lindstr¨om. First order predicate logic with generalized quantifiers.
+Theoria, 32:186–195, 1966.
+[33] Per Lindstr¨om. On extensions of elementary logic. Theoria, 35:1–11, 1969.
+[34] Per Lindstr¨om. Prologue. In Quantifiers: logics, models and computation.
+Vol. 1. Surveys, volume 248 of Synthese Lib., pages 21–24. Kluwer Acad.
+Publ., Dordrecht, 1995.
+[35] Menachem Magidor and Jerome Malitz. Compact extensions of L(Q). Ia.
+Ann. Math. Logic, 11(2):217–261, 1977.
+[36] M. Makkai. On P C
+∆
+-classes in the theory of models. Publ. Math. Inst.
+Hung. Acad. Sci., Ser. A, 9:159–194, 1964.
+[37] J. A. Makowsky and D. Mundici. Abstract equivalence relations. In Model-
+theoretic logics, Perspect. Math. Logic, pages 717–746. Springer, New York,
+1985.
+[38] J. A. Makowsky and S. Shelah. The theorems of Beth and Craig in abstract
+model theory. I. The abstract setting. Trans. Amer. Math. Soc., 256:215–
+239, 1979.
+[39] J. A. Makowsky and S. Shelah. The theorems of Beth and Craig in abstract
+model theory. II. Compact logics. Arch. Math. Logik Grundlag., 21(1-2):13–
+35, 1981.
+28
+
+[40] J. A. Makowsky, Saharon Shelah, and Jonathan Stavi. ∆-logics and gen-
+eralized quantifiers. Ann. Math. Logic, 10(2):155–192, 1976.
+[41] Jerome Malitz. Universal classes in infinitary languages. Duke Math. J.,
+36:621–630, 1969.
+[42] Jerome Malitz. Infinitary analogs of theorems from first order model theory.
+J. Symbolic Logic, 36:216–228, 1971.
+[43] Alan H. Mekler and Saharon Shelah. Stationary logic and its friends. I.
+Notre Dame J. Formal Logic, 26(2):129–138, 1985.
+[44] A. Mostowski. On a generalization of quantifiers. Fund. Math., 44:12–36,
+1957.
+[45] Andrzej Mostowski. Craig’s interpolation theorem in some extended sys-
+tems of logic. In Logic, Methodology and Philos. Sci. III (Proc. Third
+Internat. Congr., Amsterdam, 1967), pages 87–103. North-Holland, Ams-
+terdam, 1968.
+[46] Abraham Robinson. A result on consistency and its application to the
+theory of definition. Indag. Math., 18:47–58, 1956. Nederl. Akad. Wetensch.
+Proc. Ser. A 59.
+[47] Dana Scott. Logic with denumerably long formulas and finite strings of
+quantifiers. In Theory of Models (Proc. 1963 Internat. Sympos. Berkeley),
+pages 329–341. North-Holland, Amsterdam, 1965.
+[48] S. Shelah. The theorems of Beth and Craig in abstract model theory. III.
+∆-logics and infinitary logics. Israel J. Math., 69(2):193–213, 1990.
+[49] Saharon Shelah. Generalized quantifiers and compact logic. Trans. Amer.
+Math. Soc., 204:342–364, 1975.
+[50] Saharon Shelah. Remarks in abstract model theory. Ann. Pure Appl. Logic,
+29(3):255–288, 1985.
+[51] Saharon Shelah. Nice infinitary logics. J. Amer. Math. Soc., 25(2):395–427,
+2012.
+[52] Saharon Shelah and Jouko V¨a¨an¨anen. Positive logics. Arch. Math. Logic,
+62(1-2):207–223, 2023.
+[53] Jouko V¨a¨an¨anen. Dependence logic, volume 70 of London Mathematical
+Society Student Texts. Cambridge University Press, Cambridge, 2007. A
+new approach to independence friendly logic.
+[54] Jouko V¨a¨an¨anen. Models and games, volume 132 of Cambridge Studies in
+Advanced Mathematics. Cambridge University Press, Cambridge, 2011.
+29
+
+[55] Jouko V¨a¨an¨anen. Sort logic and foundations of mathematics. In Infinity and
+truth, volume 25 of Lect. Notes Ser. Inst. Math. Sci. Natl. Univ. Singap.,
+pages 171–186. World Sci. Publ., Hackensack, NJ, 2014.
+[56] Johan Van Benthem, Balder Ten Cate, and Jouko V¨a¨an¨anen. Lindstr¨om
+theorems for fragments of first-order logic. Log. Methods Comput. Sci.,
+5(3):3:3, 27, 2009.
+[57] Jouko V¨a¨an¨anen and Boban Velickovic. On some infinitary logics (available
+in arXiv), 2024.
+30
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

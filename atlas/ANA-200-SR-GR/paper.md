@@ -1422,6 +1422,7 @@ successfully (75 jobs, including the Monograph library with the six
 copies), and `lake build GrQmDagImports` in ANA-300 completed
 successfully (4 jobs). The copies compile in their atlas packages;
 their claim status remains exactly their DAG status at source.
+<<<<<<< HEAD
 
 ---
 
@@ -1481,3 +1482,5 @@ that distinguishes them — or one precise proof that a proposed
 observation cannot distinguish the competing reconstructions.
 The flat-quantum-reunion and competing clock-coupling realizations
 remain explicit negative controls for any such attempt.
+=======
+>>>>>>> main

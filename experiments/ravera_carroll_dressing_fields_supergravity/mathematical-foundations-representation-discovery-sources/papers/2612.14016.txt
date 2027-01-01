@@ -1,0 +1,1960 @@
+alphaXiv: https://www.alphaxiv.org/abs/2612.14016
+
+Short Propositions with Long Proofs,
+or Short Types with Long Programs
+in Martin-Löf Type Theory
+Yoshihiro Maruyama
+1 
+and Kiyoshi Seya
+2
+1 
+Department of Mathematical and Information Sciences, Kyoto University
+maruyama@i.h.kyoto-u.ac.jp
+2 
+Graduate School of Informatics, Nagoya University
+seya.kiyoshi.s8@s.mail.nagoya-u.ac.jp
+Abstract. 
+Are there propositions whose statements we can grasp but
+whose proofs all lie beyond our cognitive reach? We study a quantita-
+tive version of this question in intensional Martin-Löf type theory by
+comparing the source needed to state a problem, compute its answers,
+and certify them. For any total computable function F and every suffi-
+ciently large bit budget H, we construct two provable propositions, each
+of length O
+F 
+(log H). For the first, every exact program for the specified
+Boolean answers exceeds max{H, F (H)} bits, as does every proof of the
+proposition. For the second, H bits of code suffice to compute the output
+bits, yet every proof certifying that output exceeds max{H, F (H)} bits.
+Even when such solutions are too long for us to read in full, artificial
+intelligence may still be able to deal with the proofs and programs, and
+could help mathematicians and computer scientists explore the infinite
+space of proofs and programs beyond the finitude of human cognition.
+Keywords: Dependent type theory · Homotopy type theory · Curry–
+Howard correspondence · Proof length · Program size · Hamming distance
+1 Introduction
+A mathematician understands a proposition and asks an AI system to prove
+it. The proof comes back too long to read. Could the statement fit within the
+reader’s budget even if its shortest formal proof exceeds that budget? We show
+that it can. Fix a reading budget of H bits for a single complete source expression.
+For every sufficiently large H, we construct in intensional Martin-Löf type theory
+a provable proposition of at most H bits whose shortest proof has more than
+2
+H 
+bits (Corollary 11). The proposition concerns a machine that prints a finite
+binary word. From any proof, a fixed operation extracts a program that returns
+the bit at any requested position. In this example, every program in the theory
+that returns all those bits already exceeds 2
+H 
+bits.
+Can the shortest proof still be that long when a short program already returns
+every bit correctly? We show that it can. In our second construction, a machine
+halts with a pair of binary words. A lookup program stores the first word and
+arXiv:2612.14016v2 [cs.LO] 12 Dec 2026
+
+2 Y. Maruyama and K. Seya
+returns any requested bit. The entire program, including its table, fits in H bits.
+What remains to be proved is that the specified computation halts with that
+word as the first component of its output. The proposition fits in H bits, yet
+its shortest proof has more than 2
+H 
+bits (Corollary 12). In both results, we can
+prescribe any total computable bound in place of 2
+H 
+.
+Under the Curry–Howard correspondence [10,13], a proof is itself a program.
+In the second example, the lookup program and a proof of the proposition
+have different types. The lookup program takes a position and returns a bit. A
+proof supplies the first output word together with evidence that the specified
+computation produced it. From any such proof, we can extract a program that
+reads the bits of the word.
+We formally measure three source lengths in intensional Martin-Löf type
+theory T as follows. A specification A has length |A|. Its Boolean function f has
+a shortest implementation of length K
+T 
+(f ), and A has a shortest proof of length
+L
+T 
+(A). We count bits of source before evaluation, with no bound on running
+time.
+For the first construction, fix a total computable bound F : N → N. The
+parameter n indexes the specifications, and F (n) is the length bound that every
+proof and every exact implementation must exceed. Taking F (n) = 2
+n 
+and
+n = H gives the exponential lower bound in the opening paragraph. On input n,
+a machine in the metatheory evaluates every Boolean program of T of length at
+most F (n) + c on the same O(F (n) + 1) inputs. The constant c covers the cost
+of extracting answers from a proof. A counting argument shows that some truth
+table differs from each program’s table on more than a quarter of those inputs.
+The machine selects the first such table in lexicographic order. Let f
+n 
+give its
+bits, extended by zeros beyond the table.
+The external algorithm selects the table. Inside T , the specification describes
+how to check a proposed finite run of that algorithm. Its source therefore needs
+only the fixed machine description and the binary numeral for n. For each query,
+the type A
+n 
+asks for the bit, a step count, and evidence that the machine has
+halted with that bit by that step. The completed run supplies a proof. A proof
+of at most F (n) bits would yield one of the very programs the table disagrees
+with. Hence, Theorem 6 gives
+|A
+n
+| = O
+F 
+(log(n + 2)), K
+T 
+(f
+n
+) > F (n), L
+T 
+(A
+n
+) > F (n).
+For F (n) = n, the search cannot be implemented uniformly in T , since specializing
+such a program to the binary numeral for n would give an implementation of
+length O(log(n + 2)). Recording the output and the first halting time of the same
+machine yields the same bounds for a mere proposition, a type in which any two
+proofs are equal (Theorem 7).
+In this first construction, the answers alone account for the proof lower bound.
+Can certifying them cost much more than computing them? At stage n, one
+computation produces two words. Storing the n + 1 bits of the first word gives
+an exact implementation by table lookup. A proof of C
+n,0 
+records this word and
+certifies its value at the first halting time. Given n, a fixed program can run the
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 3
+machine for the time recorded in the proof and read the second word. A short
+proof for the first word would thus give a short procedure for recovering the
+second. The lookup table for the first word has n + 1 bits regardless of the length
+of the second word.
+How do we choose the second word so that recovering it still requires a
+long program, even when the first word is known? We construct an externally
+computable binary sequence in which the two words occur as adjacent blocks. For
+either block of length N , exact recovery requires at least N − O(1) bits of typed
+program and advice, even when the other block is known. The predictor can read
+every bit outside the block, choose which bit to predict next, and learn the true
+value after each prediction. Applying the exact recovery result to the second word
+gives the lower bound on proof length for the first. When errors are allowed, the
+upper and lower bounds on recovery cost agree to within logarithmically many
+bits (Theorem 8).
+The recovery bound and the table lookup give matching linear bounds on the
+shortest implementation length K
+n 
+of the first word. For every total computable
+G : N → N, Theorem 9 gives a family of word pairs satisfying
+|C
+n,0
+| = O
+G
+(log(n + 2)), K
+n 
+= Θ(n + 1), L
+T 
+(C
+n,0
+) > G(K
+n
+)
+for all sufficiently large n. The same lower bound G(K
+n
+) applies to the combined
+length of any procedure and advice supplying a sufficient simulation time. There
+is also a proof of length O
+G
+(log(n + 2)) that any two inhabitants of C
+n,0 
+are
+equal.
+A product of two mere propositions can give the numerical separation by
+requiring a proof of both factors and reading the answers from the first. The
+shared computation explains a further property of our certificates. Its first halting
+time certifies either output, so a certificate for either word can be converted
+uniformly into one for the other. Their shortest proofs consequently differ in length
+by only O
+G
+(log(n + 2)) bits, even though every ordinary program for the second
+word has length greater than G(K
+n
+) for all sufficiently large n (Corollary 10).
+1.1 Related Work
+Hrubeš obtains an exponential lower bound on the number of proof lines in
+intuitionistic propositional logic [11], and Castellan, Clairambault and Dybjer
+prove that inhabitation is undecidable in a fragment of intensional Martin-Löf
+type theory [4]. Escardó and Knapp give a subsingleton interpretation of halting
+domains [7].
+Blum [2], Constable [5] and Meyer [15] compare program sizes for the same
+function in different formalisms. Hartmanis shows how the information supplied
+by a proof of finiteness affects the size bound for an equivalent finite automaton [8].
+Our specifications let us measure both the cost of computing a function and the
+cost of certifying its answers within one type theory.
+Shannon counts descriptions to obtain Boolean functions of high circuit
+complexity [16]. Lynch, Meyer and Fischer establish complexity lower bounds for
+
+4 Y. Maruyama and K. Seya
+recursive sets computed relative to one another [12]. Daylight, Koolen and Vitányi
+construct, for each computable time bound, computable sequences whose prefixes
+require descriptions of at least linear length to compute within that bound [6].
+Vereshchagin and Vitányi study the description length of distortion-bounded
+approximations to individual data [17], and Merhav and Ziv study distortion for
+individual sequences with decoder side information under finite-state resource
+bounds [14]. Here, the predictor can query every exterior bit and use feedback
+from earlier predictions. Its cost is the combined length of its typed program and
+its advice.
+1.2 Organization of the Paper
+Section 2 fixes the type theory and the measure of source length. Section 3 gives
+two types for the output of a halting computation. Section 4 uses these types and
+a diagonal argument to give short specifications for Boolean functions that require
+long programs. Section 5 bounds the cost of recovering a hidden block with an
+exterior oracle and feedback. Given any total computable G, Section 6 uses exact
+recovery to construct a proposition whose shortest proof exceeds G(k) bits, where
+k is the shortest implementation length. Section 7 compares the three lengths
+under a common reading budget. Section 8 discusses human understanding of
+AI-generated programs and proofs.
+2 Type Theory and Source Length
+We work in an intensional Martin-Löf type theory T with dependent products,
+dependent sums, identity types, the empty type, and the natural numbers with
+induction. An element of
+∏︁
+ 
+x:A 
+B
+(x) is a function sending each x : A to an element
+of B(x). An element of
+∑︁
+ 
+x:A 
+B(x) is a pair (x, y) with x : A and y : B(x). When
+B is independent of x, we write A × B for
+∑︁
+ 
+x:A 
+B. An element of Id
+A
+(a, b) is a
+proof that a and b are equal in A.
+Fix a predicative universe of small types, with natural number elimination
+into this universe, as in the calculus of Adjedj et al. [1]. This supplies internal
+decidable equality and order on natural numbers, as well as disjointness of zero
+and successor. The judgment ⊢
+T 
+u : A says that u has type A in the empty
+context, and n denotes a closed term representing the natural number n. We
+write π
+1
+, π
+2 
+for the projections of a dependent pair and refl for the reflexivity
+proof of Id
+A
+(a, a).
+We use an annotated presentation with decidable checking, an effective
+evaluation procedure taking each closed natural number term to a numeral,
+and the ground equality property
+⊢
+T 
+e : Id
+N
+(r, s) =⇒ r = s.
+The metatheory of the cited calculus gives these properties. In particular, ground
+equality follows from consistency and the internal separation of distinct numerals.
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 5
+All fixed primitive recursive operations on natural numbers used below are
+definable by composition and the natural number recursor. Their definitions
+compute on numeral arguments.
+We take the Boolean type to be the finite ordinal
+2 =
+∑︂
+j:N
+Id
+N
+(j 
+˙
+− 1, 0), val(b) = π
+1
+(b),
+where 
+˙
+− 
+denotes truncated subtraction. We write 1 + j for the successor of j.
+The numerals zero and one, paired with reflexivity, give the two Boolean values.
+Ground equality and natural number canonicity ensure that the first projection of
+any closed Boolean evaluates to one of these two numerals. An ordinary program
+is a closed term p : N → 2. We write [[p]](i) for the external numerical value of
+val(p i).
+Coding Convention. Fix a binary code for the annotated syntax before choosing
+any budget. Use constructor tags of fixed width, variables with self-delimiting de
+Bruijn indices, and an ordered serialization of the immediate subtrees of each
+constructor. Binders carry their domains, dependent pair introductions carry
+their type annotations, and application and projections synthesize their result
+types from their operands. The cost |u| is the bit length of the source of u, before
+evaluation. A tag determines the fields to parse, and each numerical payload is
+self-delimiting. Parsing a complete term therefore determines its endpoint, so
+complete sources form a prefix-free set. A local definition carries its full body.
+Standard defined operations in displays denote their fixed defining terms. Their
+costs, including any finite machine used by a simulator, enter the constants in
+the size bounds. A subscript on O indicates an additional fixed parameter. For
+example, the constant in O
+G
+(log(n + 2)) may depend on the presentation and
+the chosen machine for G, and is uniform in n.
+If C[−] is a fixed term context containing its hole once, there is a constant
+c
+C 
+with
+|C[u]| ≤ |u| + c
+C 
+(1)
+for every closed u for which the expression has the indicated type. Inserting
+a closed subtree preserves its internal variable indices. All surrounding tags,
+binders, and annotations in the fixed context have constant cost. For compact
+numerals, start at zero and read binary digits from left to right, applying the fixed
+closed function j ↦ → 2j or j ↦ → 2j + 1 at each digit. For example, 13 = (1101)
+2
+gives 13 = D
+1
+(D
+0
+(D
+1
+(D
+1
+(0)))), where D
+0
+(j) = 2j and D
+1
+(j) = 2j + 1. Each
+application contains one copy of the prefix already written. Thus, the term n
+reduces to the numeral for n and has length at most a
+0 
++ b
+0
+⌈log
+2
+(n + 2)⌉, for
+constants a
+0
+, b
+0 
+depending only on the fixed presentation. Its unary normal
+form S
+n
+(0), where S denotes successor, has source length Θ(n + 1) under the
+same coding convention. In particular, a literal truth table packed into a natural
+number costs at most a constant per bit.
+Definition 1 (Proof length and implementation length).
+ For an inhabited
+closed type A and an external function h : N → {0, 1} computed by some closed
+
+6 Y. Maruyama and K. Seya
+program of T , define
+L
+T 
+(A) = min{|u| : ⊢
+T 
+u : A},
+K
+T 
+(h) = min{|p| : ⊢
+T 
+p : N → 2, [[p]](i) = h(i) for all i}.
+For an inhabited closed type A and a term context O[−], we call f the observable
+function of A under O[−] if every closed u : A yields an ordinary program
+O[u] : N → 2 with [[O[u]]] = f . Let R(i, b) be a type family in context i : N, b : 2.
+For a closed term u :
+∏︁
+ 
+i:N
+∑︁
+ b:2 
+R(i, b), its Boolean observation is the ordinary
+program obs[u] = λi : N. π
+1
+(u i). The syntax of this context is independent of
+R. Equation (1) gives a common additive cost for observing any such term. All
+equalities of external functions below mean agreement on every numerical input.
+3 Two Types for a Completed Computation
+We use two types for the output of the same machine. For each query, an
+inhabitant of the first type returns a bit and an upper bound on the machine’s
+halting time. An inhabitant of the second type records the numerical output and
+the first halting time. Any two inhabitants of this second type are equal.
+A Bounded Reader. Fix a deterministic machine M taking a natural number
+as input and producing a natural number as output upon halting. Represent a
+machine configuration by two stacks of digits in a fixed base, the symbol under
+the head, and the control state. Initialization, one transition, the halt test, and
+output decoding are primitive recursive. A transition uses division and remainder
+by the base and a finite table lookup. Let c
+M 
+(x, t) be the configuration after t
+steps, with halted configurations absorbing.
+Define read
+M 
+(x, t, i) : N by inspecting c
+M 
+(x, t). On a running configuration, it
+returns zero. On a halted configuration with output w, it returns 1 + val(bit(w, i)).
+Thus, zero records a pending computation, and the two positive answers record the
+two bits. Here, bit(w, i) reads binary digit i of w, starting at the least significant
+digit and extending with zeros. Inside T , it is the Boolean-valued primitive
+recursive lookup. In an external function, we take its numerical value. Inspecting
+the configuration first lets a closed simulation reduce to a bit lookup while the
+query index is still a variable.
+In the context x : N, define
+B
+M 
+(x) =
+∏︂
+i:N
+∑︂
+ 
+b:2
+∑︂
+ 
+t:N
+Id
+N
+(︁
+ 
+read
+M 
+(x, t, i), 1 + val(b)
+)︁
+ . (2)
+At each i, a proof supplies a bit b, a step count t, and evidence that by step t the
+machine has halted with b as bit i of its output. For fixed M , the source length
+of the bounded reader includes the encoding of the transition table.
+Lemma 2 (Specifying a completed computation). Suppose M (n) halts with
+numerical output w. Then B
+M 
+(n) is inhabited. The Boolean observation of every
+closed inhabitant computes i ↦ → bit(w, i). Moreover, for some constants a
+M 
+, b
+M 
+,
+|B
+M 
+(n)| ≤ a
+M 
++ b
+M 
+⌈log
+2
+(n + 2)⌉ (n ∈ N).
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 7
+Proof. Let t
+0 
+be the number of steps in a completed run. Using the usual notation
+for nested dependent pairs, take
+u = λi : N.
+⟨︁
+ bit(w, i), ⟨t
+0
+, refl⟩
+⟩︁
+ . (3)
+Indeed, c
+M 
+(n, t
+0
+) reduces to a particular halted configuration. The decoded
+output and w reduce to the same numeral. Thus, with the bit and time from (3),
+the two sides of the identity in (2) are definitionally equal in the context i : N,
+so refl proves the identity. Pair annotations in the chosen syntax are obtained
+from (2).
+Conversely, evaluate any closed inhabitant on i. Its bit has numerical value
+b ∈ {0, 1}, its time field has numerical value s, and its last projection gives a
+closed identity proof between natural numbers. Ground equality implies that the
+reader at time s returned 1 + b. The configuration at that time was therefore
+halted. Determinism and absorption give output w, so b is digit i of w. Finally,
+insertion of the binary numeral in the fixed type expression (2) costs at most
+O
+M 
+(1 + log(n + 2)) bits, including its finitely many occurrences in fully written
+annotations. ⊓⊔
+A First Halting Time. For any small type Y , write
+isProp(Y ) =
+∏︂
+u,v:Y
+Id
+Y 
+(u, v).
+We call Y a subsingleton, or mere proposition, if isProp(Y ) is inhabited. A term of
+this type gives, for any u, v : Y , a proof that u = v. If M (n) first halts at t
+0
+, both
+t
+0 
+and t
+0 
++ 1 certify the same bit in B
+M 
+(n). Recording the first halt fixes the
+time field as well as the output, making the type of run records a subsingleton.
+Each completed run supplies an inhabitant.
+For a fixed machine M , define first
+M 
+(x, t) : N as follows. It is 1 + w when the
+first halted configuration on input x occurs at time t with output w, and zero
+otherwise. This is a bounded test. At time zero, it checks the initial configuration.
+At a positive time, it checks that the preceding configuration is running and the
+current one is halted. Set
+S
+M 
+(x) =
+∑︂
+w:N
+∑︂
+ t:N
+Id
+N
+(︁
+ 
+first
+M 
+(x, t), 1 + w
+)︁
+ . (4)
+For u : S
+M 
+(x), the word-reading context W [u] = λi : N. bit(π
+1
+u, i) reads the
+digits of the stored output.
+Lemma 3 (Uniqueness of the recorded run).
+ The type theory proves
+∏︁
+ 
+x:N 
+isProp
+(S
+M 
+(x)).
+If M (n) halts with output w, then S
+M 
+(n) is inhabited and the output stored in
+every closed inhabitant is w.
+Proof. Work internally with two elements (w, t, e) and (w
+′
+, t
+′
+, e
+′
+) of S
+M 
+(x). Both
+first
+M 
+(x, t) and first
+M 
+(x, t
+′
+) are successors. From the definition of first
+M 
+and
+disjointness of zero and successor, the configurations at t, t
+′ 
+are halted and each
+
+8 Y. Maruyama and K. Seya
+has a running predecessor whenever its time is positive. By induction on j, a
+halted configuration at t remains the same at t + j. At each time t + j + 1,
+the predecessor is therefore halted. If t
+′ 
+> t, the machine has already halted by
+step t
+′ 
+− 1, contradicting the assumption that it first halts at t
+′
+. Thus, t
+′ 
+≤ t
+by decidable comparison. Interchanging the two records gives t ≤ t
+′
+, hence an
+identity t = t
+′
+. Substituting this identity into e, e
+′ 
+gives 1 + w = 1 + w
+′
+, hence
+w = w
+′ 
+by successor injectivity.
+For fixed a : A, identity elimination reduces a claim about b : A and p : Id
+A
+(a, b)
+to its instance at a and refl : Id
+A
+(a, a). Applying it to the equalities of the two
+numerical fields puts e and e
+′ 
+in the same identity type of natural numbers.
+Decidability of equality on N gives uniqueness of its identity proofs by Hedberg’s
+theorem [9]. Identity elimination on the field identities, followed by congruence of
+pairing, now gives an identity of the original nested pairs. All steps are uniform
+in x. For the last assertion, take the actual first halting time t
+0
+. Then (w, t
+0
+, refl)
+inhabits (4) by computation, and the internal uniqueness proof identifies every
+inhabitant with it. ⊓⊔
+4 Short Types with Long Boolean Implementations
+We construct a Boolean function whose truth table separates it from every
+program of at most k source bits. The construction evaluates these programs on
+a common test set and selects a table outside the Hamming balls around their
+tables. Both types of Section 3 specify the output of the same machine.
+4.1 A Truth Table Far from Every Short Program
+For a source budget k, put L
+k 
+= 8(k + 1) and I
+k 
+= {0, . . . , L
+k 
+− 1}. A Boolean
+program g determines the word
+v
+g 
+=
+(︁
+ [[g]](0), . . . , [[g]](L
+k 
+− 1)
+)︁
+ ∈ {0, 1}
+L
+k 
+.
+For words v, w of the same length, their Hamming distance d(v, w) is the number
+of positions at which they differ. For words of positive length, the relative
+Hamming distance is this number divided by their length. We select a word at
+distance greater than L
+k
+/4 from every v
+g 
+with |g| ≤ k.
+Lemma 4 (Finite separation). There is a deterministic machine D that, on
+each input k, halts with a natural number m
+k
+. Let h
+k
+(i) = bit(m
+k
+, i), where
+bit(m, i) reads binary digit i of m, starting at digit zero and extending with zeros.
+The function h
+k 
+vanishes outside I
+k
+. For every closed g : N → 2 with |g| ≤ k,
+#{i ∈ I
+k 
+: [[g]](i)̸ = h
+k
+(i)} > L
+k
+/4. (5)
+Moreover, there are constants a, b independent of k such that k < K
+T 
+(h
+k
+) ≤
+a + bL
+k
+.
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 9
+Proof. Write L = L
+k
+. There are at most 2
+k+1 
+− 1 binary sources of length at most
+k, counting the empty string. Each source that checks at type N → 2 contributes
+one word. A Hamming ball of radius L/4 centered at that word has size
+V =
+L/4
+∑︂
+j=0
+(︃
+L
+j
+)︃
+ 
+≤ 3
+L/4
+L
+∑︂
+j=0
+(︃
+L
+j
+)︃
+ 
+3
+−j 
+= 3
+L/4
+(4/3)
+L
+.
+The inequality weights each term in the partial sum by 3
+L/4−j 
+≥ 1. The fraction
+of the Boolean cube covered by all the balls is therefore strictly less than
+2
+k+1 
+3
+L/4
+(2/3)
+L 
+=
+(︃
+ 
+512
+729
+)︃
+k+1
+< 1.
+Choose the lexicographically first uncovered word w
+k
+, using 0 < 1 and reading
+coordinates in increasing index order.
+The machine D enumerates the sources, checks each at the indicated closed
+function type, and evaluates each accepted program at all L inputs. Type checking
+terminates for every candidate, and every accepted program evaluates to a Boolean
+value on each test input. Thus, D computes the entire list of tables. Testing
+words in lexicographic order finds w
+k
+. The machine returns m
+k 
+=
+∑︁
+ 
+i<L 
+w
+k
+(i)2
+i
+.
+Binary digit lookup gives the required zero-padded word, and the choice of w
+k
+gives (5).
+Any exact implementation agrees on every test input, so its length exceeds
+k. Conversely, use the term λi : N. bit(m
+k
+, i). The bit operation is primitive
+recursive, with a Boolean result obtained by branching on its numerical digit.
+Since m
+k 
+< 2
+L
+, its binary numeral contributes at most a fixed cost per digit.
+This gives the upper bound. ⊓⊔
+Corollary 5 (Number of test inputs). Suppose every program of at most k
+bits differs from a given word somewhere on the initial segment of length L. Then
+k < a + bL for some fixed constants a, b > 0 of the presentation. Thus, any initial
+segment witnessing a disagreement for every program of at most k bits has length
+Ω(k), so the initial-segment length in Lemma 4 is asymptotically optimal.
+Proof. The zero-padded word has a digit-lookup implementation of length at
+most a + bL, by the final construction in the lemma. This program agrees at
+every position, so its length exceeds k. ⊓⊔
+4.2 From a Table to a Specification
+The selector in Lemma 4 takes the program budget as input. Composing the
+selector with a machine for a total computable F lets us specify the budget F (n)
+by writing n in binary. For fixed F , the resulting type has length O
+F 
+(log(n + 2)).
+A family of types A
+n 
+is effective if a single metatheoretic algorithm takes n
+to the source code of A
+n
+.
+
+10 Y. Maruyama and K. Seya
+Theorem 6 (Short types with long implementations). For every total
+computable function F : N → N, there is an effective family of closed dependent
+function types A
+n 
+with the following properties. Each A
+n 
+is inhabited and has
+length at most C
+F 
++ D
+F 
+⌈log
+2
+(n + 2)⌉, for constants C
+F 
+, D
+F 
+independent of
+n. The observations of all its closed inhabitants compute the same function
+f
+n 
+: N → {0, 1}, and
+L
+T 
+(A
+n
+) > F (n), K
+T 
+(f
+n
+) > F (n). (6)
+There is a constant c of the presentation such that, on the first 8(F (n) + c + 1)
+inputs, the truth table of f
+n 
+has relative Hamming distance greater than 1/4 from
+that of every ordinary program of at most F (n) bits. The function f
+n 
+has an
+exact implementation of length O(F (n) + 1).
+Proof. 
+Choose an integer c bounding the additive cost in (1) for both fixed
+contexts obs[−] and W [−]. Fix a machine for F , and let M
+F 
+, on input n, compute
+k = F (n) + c and then run the selector D of Lemma 4 on k. This deterministic
+computation halts with output m
+k
+. Define
+A
+n 
+= B
+M
+F 
+(
+n), f
+n 
+= h
+k
+.
+Lemma 2 gives inhabitation, a common observable function, and the type-size
+estimate. The machine for F occurs in the fixed description of M
+F 
+, so it con-
+tributes to C
+F 
+, D
+F 
+. To construct the source of A
+n
+, substitute n for x in the fixed
+type expression B
+M
+F 
+(x).
+If u : A
+n 
+is closed, obs[u] computes h
+k
+. Consequently,
+|u| + c ≥ |obs[u]| ≥ K
+T 
+(h
+k
+) > k = F (n) + c.
+Taking the minimum over u proves the first inequality in (6). The bound on K
+T 
+,
+the Hamming distance on the common initial segment I
+k
+, and the upper bound
+for exact implementation all follow from Lemma 4. ⊓⊔
+Theorem 7 (Short mere propositions with long proofs). For the same
+F and functions f
+n 
+as in Theorem 6, there are inhabited types Q
+n 
+of length
+O
+F 
+(log(n + 2)) such that L
+T 
+(Q
+n
+) > F (n). The type isProp(Q
+n
+) has a proof of
+length O
+F 
+(log(n + 2)). A fixed term context turns every closed proof of Q
+n 
+into
+an ordinary program computing f
+n
+.
+Proof. 
+Use Q
+n 
+= S
+M
+F 
+(n). Equation (4) gives the length estimate, and Lemma 3
+gives inhabitation. Let ρ
+M 
+:
+∏︁
+ 
+x:N 
+isProp
+(S
+M 
+(x)) be the uniform proof from that
+lemma. The term ρ
+M
+F 
+n proves isProp(Q
+n
+). Its source comprises a fixed proof for
+M
+F 
+, an application, and the binary numeral for n, giving the claimed length. For
+any closed u : Q
+n
+, the program W [u] reads the digits of the first field of u. That
+field is m
+k 
+for k = F (n) + c. It follows that |u| + c ≥ |W [u]| ≥ K
+T 
+(h
+k
+) > F (n) + c,
+as required. ⊓⊔
+For example, F (n) = 2
+2
+n
+gives logarithmic-size types A
+n 
+and Q
+n
+. Both types
+specify the same Boolean function, and every program computing it has length
+greater than 2
+2
+n
+. Projecting the answers from a proof gives the same lower bound
+on proof length.
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 11
+5 Recovering Hidden Bits with an Exterior Oracle and
+Feedback
+Consider two adjacent words in an infinite sequence. Suppose a certificate for the
+first word records when the computation producing both words first halts. Given
+the public stage n, a fixed program can use that time to recover the second word.
+A certificate of length ℓ therefore gives an exact predictor with empty advice and
+cost at most ℓ + c, for a fixed constant c. If every exact predictor costs at least r
+bits, the certificate requires at least r − c bits. We measure recovery for either
+word individually and for both words together. The predictor may read every
+bit outside the hidden positions, choose the order in which to visit them, and
+learn the true bit after each prediction. Section 6 uses the lower bound for exact
+recovery. For the sequence constructed here, predicting all N bits of a hidden
+block correctly requires at least N − O(1) bits of program and advice even when
+the other block is exposed. The bounds for approximate recovery quantify how
+this cost changes with the number of errors allowed.
+Prediction Model. Write X : N → {0, 1} for an external sequence. It is externally
+computable if a single algorithm in the metatheory computes X(i) from i for
+every i ∈ N. For a finite set J ⊆ N, the exterior oracle X
+\J 
+agrees with X
+outside J and returns zero on J. At stage n, fix positive lengths m
+0
+(n) and
+m
+1
+(n). The first interval I
+n,0 
+starts at b
+n 
+and has length m
+0
+(n). The second, I
+n,1
+,
+immediately follows it and has length m
+1
+(n). Choose a nonempty S ⊆ {0, 1}, put
+J =
+⋃︁
+ 
+j∈S 
+I
+n,j 
+, and write N = #J. If j
+0 
+< · · · < j
+N −1 
+enumerate J, the hidden
+word is (X(j
+0
+), . . . , X(j
+N −1
+)). The public data are n, b
+n
+, m
+0
+(n), m
+1
+(n), S, and an
+allowed number of errors d. Fix primitive-recursive encodings of finite tuples and
+binary strings by natural numbers, with primitive-recursive projections, string
+length, and digit access. For a string, prepending a 1 before reading its digits in
+base two preserves any leading zeros.
+A predictor consists of a finite binary advice string a and a closed term of T
+with type
+p : (N → 2) → N → (N × 2).
+Its cost is |p| + |a|, where |p| is the source length of the term and |a| is the
+number of bits in the advice string. The advice may be chosen for the particular
+sequence and task. The arguments of p are the exterior oracle and a code for
+the public data, advice, and history. Its output is an absolute position in the
+sequence and a predicted bit. The history lists the positions already visited and
+their true bits. The protocol uses the proposed position if it is fresh and belongs
+to J, and the least unused position in J otherwise. It predicts the proposed bit
+at that position and then reveals the true bit, as in string guessing with known
+history [3]. This protocol visits each position exactly once in N rounds. For a
+fixed interval schedule (b
+n
+, m
+0
+(n), m
+1
+(n))
+n∈N
+, write R
+X 
+(n, S, d) for the minimum
+of |p| + |a| over all pairs (p, a) that complete the protocol with at most d errors
+using X
+\J 
+. Each instance (n, S, d) has its own minimum. External computability
+of X supplies an algorithm in the metatheory. A sequence computed by a closed
+
+12 Y. Maruyama and K. Seya
+term r : N → 2 of T admits a fixed exact predictor with empty advice. It applies
+r to the absolute position of each hidden bit. Theorem 8 constructs a sequence
+for which the bounds on R
+X 
+hold at every stage for either designated block or
+for both together.
+We use the pure, normalizing presentation of T with deterministic ground
+evaluation. We type-check the predictor with the oracle as an ordinary argument
+of type N → 2. A call to X
+\J 
+evaluates its argument to a numeral with value k,
+records k, and returns the canonical Boolean representing X
+\J 
+(k). The trace of
+a round includes every query made while computing the proposed position and
+the numerical value of the predicted bit. A Boolean oracle has finite support if
+the set of indices where it returns 1 is finite. Two properties of this evaluation
+let us construct the sequence in finite stages. With a finite-support oracle, each
+well-typed ground prediction terminates, and a completed trace is reproduced by
+any oracle agreeing on its finitely many queries. For the first fact, a finite-support
+oracle can be implemented by a closed finite lookup function. Substitution of
+this function simulates each ordinary reduction and each query on a numeral
+by typed reduction (the lookup can be chosen strict in its numerical argument).
+Normalization and canonical forms give the ground result. For the second fact,
+induction on the deterministic evaluation trace gives the same next step and
+answer at every query. The same argument applies to a finite sequence of calls
+with the same revealed history.
+Theorem 8 (Recovery with exterior access and feedback).
+ For any two
+positive total computable length functions m
+0
+, m
+1
+, there are an externally com-
+putable binary sequence X and a computable sequence of starting positions b
+n
+,
+with the interval pairs disjoint and in increasing order. Exact recovery of the
+N hidden bits costs R
+X 
+(n, S, 0) = N + O(1), uniformly over all stages n and
+nonempty masks S ⊆ {0, 1}. For each allowed number of errors 0 ≤ d ≤ N , put
+V (N, d) =
+d
+∑︂
+i=0
+(︃
+N
+i
+)︃
+ 
+, B(N, d) = N − log
+2 
+V (N, d).
+There is a constant c of the presentation such that, simultaneously for all n, S, d,
+B(N, d) − 2 log
+2
+(d + 1) − 5 < R
+X 
+(n, S, d)
+≤ B(N, d) + log
+2
+(N + 1) + c. 
+(7)
+One fixed typed decoder attains the upper bound for all instances by varying its
+advice.
+Proof. 
+We first count the words on which one predictor succeeds. Fix the public
+data, the program, its advice, and an exterior oracle for which every choice of the
+N hidden bits yields N completed rounds. Ground evaluation gives this property
+for each finite-support oracle used below. Associate to a hidden word its N -bit
+sequence of mistakes in chronological order. This map is a bijection. To invert it,
+replay the first prediction and use the first mistake bit to recover the true answer
+at its chosen position. Feed that answer back, recover the next position and true
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 13
+answer, and continue. The rule for fresh positions fills all N entries. Thus, exactly
+V (N, d) words yield at most d mistakes for each such adaptive predictor.
+At the start of stage n, the values X(i) have been fixed for all i < b
+n
+. Initially,
+b
+0 
+= 0. We first find two blocks for which, with zeros in all later positions, each
+tested predictor makes more than its allowed number of errors. We then start
+the next stage beyond every position those predictors queried, so each predictor
+receives the same answers in the final sequence.
+Independently choose the two proposed block words uniformly, and tem-
+porarily fill all later positions with zero. For a fixed mask S, condition on the
+word in the other block if there is one. The exterior oracle is now fixed and the
+hidden word remains uniform. A particular predictor succeeds with probability
+V (N, d)/2
+N 
+.
+For this mask and radius, test all pairs of combined length k satisfying
+32 2
+k
+(d + 1)
+2
+V (N, d) ≤ 2
+N 
+.
+For fixed N and d, this inequality lets us compute the finite set of program-and-
+advice lengths to test. An empty test set contributes zero to the probability of
+success. For a nonempty test set, let s be the largest admissible length. Each
+program p of length at most s admits fewer than 2
+s−|p|+1 
+advice strings within
+the budget. Its extensions to length s occupy 2
+s−|p| 
+positions among the 2
+s
+binary strings, and distinct programs have disjoint extensions by prefix-freeness.
+Summing over these programs gives fewer than 2
+s+1 
+tested pairs. The probability
+of success by any tested pair is at most 1/(16(d + 1)
+2
+), both conditionally and
+after averaging. Since
+∑︁
+ 
+d≥0
+(d + 1)
+−2 
+≤ 1 +
+∫︁
+ 
+∞
+1 
+x
+−2 
+dx 
+= 2, summing over radii
+and the three masks gives probability at most 3/8. Thus, for at least 5/8 of the
+word pairs, every predictor making at most d errors has combined length k with
+32 2
+k
+(d + 1)
+2
+V 
+(N, d) > 2
+N 
+. This holds simultaneously for all three masks and all
+radii.
+Choose the lexicographically first such pair. To find it, enumerate the finitely
+many candidates, type-check the programs, and run the finite protocols with
+their finite-support exterior oracles. For the chosen pair, record all exterior query
+indices in all tested protocols. Choose b
+n+1 
+to be the least integer such that
+b
+n+1 
+≥ b
+n 
++ m
+0
+(n) + m
+1
+(n) and b
+n+1 
+> i for every recorded query index i. Fix
+the new blocks and the intervening zeros through position b
+n+1 
+− 1. For each
+tested protocol, all answers to its exterior queries and all its revealed hidden bits
+are now permanent. Induction on the rounds and on each query trace shows that
+the final infinite oracle reproduces the tested run. The lower bound therefore
+holds with access to the entire exterior of J in the final sequence.
+The construction is deterministic, each stage terminates, and the fixed prefix
+grows by at least m
+0
+(n) + m
+1
+(n) positions at stage n. On input i, running
+stages until the prefix includes position i computes X(i). For this sequence, every
+successful typed predictor of combined length k satisfies 32 2
+k
+(d+1)
+2
+V 
+(N, d) > 2
+N 
+.
+Taking logarithms gives the strict lower inequality in (7).
+For the upper bound, a fixed decoder uses a covering of the N -dimensional
+Boolean cube by radius-d Hamming balls. Whenever u words remain uncovered,
+
+14 Y. Maruyama and K. Seya
+summing over all possible centers counts exactly uV (N, d) center–word incidences.
+A center of maximum coverage therefore leaves at most u(1 − V (N, d)/2
+N 
+) words
+uncovered. Starting with the entire cube, at most
+M =
+⌈︁
+ (N + 1)2
+N 
+/V (N, d)
+⌉︁
+choices suffice, since 2
+N 
+exp(−(N +1)) < 1. The lexicographically first maximizing
+center at each step is found by bounded finite search. Word enumeration, coverage
+tests and the loop of length M are primitive recursive and hence definable in
+T . Advice supplies the index of a center covering the actual hidden word. For
+r = 0, . . . , N − 1, the decoder predicts bit r of that center at position j
+r
+. Since
+the center lies within Hamming distance d of the hidden word, the decoder makes
+at most d errors. The index of the center costs at most ⌈log
+2 
+M ⌉ bits and the
+decoder has fixed source. This proves the upper inequality. At d = 0, the hidden
+word itself serves as N -bit advice to a fixed decoder that reads its digits in order.
+Here, B(N, 0) = N , so the lower bound gives the matching estimate within a
+constant. ⊓⊔
+Taking S = {0, 1} gives the exact-recovery estimate for the sum of the two
+block lengths. Each individual block has the same estimate with the other block
+exposed. For fixed 0 < δ < 1/2 and d = ⌊δN ⌋, the elementary binomial estimate
+gives R
+X 
+(n, S, d) = N (1 − H
+2
+(δ)) + O
+δ 
+(log(N + 2)), where H
+2
+(x) = −x log
+2 
+x −
+(1 − x) log
+2
+(1 − x). Indeed, V (N, d) lies between
+(︁
+ 
+N
+d
+)︁
+ 
+and (N + 1)
+(︁
+ 
+N
+d
+)︁
+ 
+in this range.
+Stirling’s formula therefore gives log
+2 
+V (N, d) = N H
+2
+(δ) + O
+δ 
+(log(N + 2)).
+6 Certification Cost Relative to the Shortest
+Implementation
+The certification cost of an inhabited certificate type C is L
+T 
+(C), the source
+length of a shortest closed proof of C. At stage n, exact recovery of the first word
+gives a lower bound on its shortest implementation length K
+n
+, and a literal copy
+of the word gives an upper bound of the same order. Exact recovery of the second
+word gives a lower bound on the length of a certificate for the first, because the
+public stage n and the recorded time suffice to compute the second. For every
+total computable G : N → N, we obtain a family in which the shortest certificate
+for the first word has more than G(K
+n
+) bits for all sufficiently large n.
+Fix algorithms computing the positive block lengths m
+0
+, m
+1
+, and let D
+stage 
+be
+the deterministic stage machine obtained from these algorithms by the construc-
+tion in the proof of Theorem 8. On input n, it executes the construction through
+stage n, encoding each chosen word w of public length m as
+∑︁
+ 
+i<m 
+w
+(i)2
+i
+. It
+returns the code of the ordered pair of these numbers, in block order, using the
+fixed primitive-recursive tuple encoding. The two blocks start at s
+n,0 
+= b
+n 
+and
+s
+n,1 
+= b
+n 
++ m
+0
+(n), respectively. For j ∈ {0, 1}, define the observable function
+f
+n,j 
+: N → {0, 1} on local indices by
+f
+n,j 
+(i) =
+{︄
+ 
+X(s
+n,j 
++ i) if i < m
+j 
+(n),
+0 if i ≥ m
+j 
+(n).
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 15
+Let HaltTime(x) be the type of witnesses to the first halting time of D
+stage
+(x),
+namely
+HaltTime(x) =
+∑︂
+t:N
+Id
+N
+(firstFlag
+D
+stage 
+(x, t), 1).
+The flag tests whether the first halt occurs at exactly t. The internal proof
+in Lemma 3 gives
+∏︁
+ 
+x:N 
+isProp(HaltTime(x)) by its comparison of times and
+uniqueness of natural-number identity proofs. For h : HaltTime(x), compute
+v
+j 
+(x, h) by simulating the machine on x for π
+1
+h steps. On a halted configuration,
+return component j of the coded output pair, numbering components from zero.
+On a running configuration, return zero. Define the types
+C
+j 
+(x) =
+∑︂
+h:HaltTime(x)
+∑︂
+ 
+w:N
+Id
+N
+(w, v
+j 
+(x, h)), C
+n,j 
+= C
+j 
+(n), j ∈ {0, 1}. (8)
+A certificate of type C
+j 
+(x) stores the numerical code of word j in its w-field.
+Its h-field records the first halting time of the computation that produces both
+words. For each closed u : C
+n,j 
+, the observation λi : N. bit(π
+1
+(π
+2
+u), i) reads the
+digits of this code and computes f
+n,j 
+.
+We call the two families uniformly equivalent if fixed terms give maps C
+0
+(x) →
+C
+1
+(x) and C
+1
+(x) → C
+0
+(x) for every x : N, together with proofs, also uniform in
+x, that each composite is pointwise equal to the corresponding identity.
+For the task with S = {1} and d = 0, a clock consists of a finite binary advice
+string a and a closed term q : (N → 2) → N → N. Its inputs are the exterior
+oracle X
+\I
+n,1 
+and a code for the public data and a. The clock is sufficient at stage
+n if its output is at least the first halting time of D
+stage
+(n). Its cost is |q| + |a|.
+Theorem 9 (Certification cost versus shortest implementation). For
+every total computable G : N → N, the construction can be chosen so that the
+families C
+0
+(x) and C
+1
+(x) are uniformly equivalent in T . For every n ∈ N and
+j ∈ {0, 1}, the type C
+n,j 
+is an inhabited subsingleton of size O
+G
+(log(n + 2)). Each
+isProp(C
+n,j 
+) has a proof of length O
+G
+(log(n + 2)). Every closed proof of C
+n,0
+gives the same f
+n,0 
+by a fixed projection and digit lookup. With K
+n 
+= K
+T 
+(f
+n,0
+),
+for all sufficiently large n,
+K
+n 
+= Θ(n + 1), L
+T 
+(C
+n,0
+) > G(K
+n
+).
+For the same n, every sufficient clock for the second word costs more than G(K
+n
+)
+bits of program and advice.
+Proof. For each v : N, the type
+∑︁
+ 
+w:N 
+Id
+N
+(w, v) is contractible. Its center is (v, refl),
+and identity elimination gives an identity from this center to every element of
+the type. Thus, projection onto h in (8) is an equivalence to HaltTime(x), with
+section h ↦ → (h, v
+j 
+(x, h), refl). To convert a certificate, project to its witness
+h : HaltTime(x) of the first halting time and apply the section for the other word.
+These terms and the identities for their composites are uniform in x. They give a
+uniform equivalence between the two families of certificate types and uniform
+proofs of their subsingleton property. Let t
+n 
+be the first halting time on input n.
+
+16 Y. Maruyama and K. Seya
+Then h
+n 
+= (t
+n
+, refl) inhabits HaltTime(n), and (h
+n
+, v
+j 
+(n, h
+n
+), refl) inhabits C
+n,j 
+.
+Each C
+n,j 
+is obtained by substituting the binary numeral for n into the fixed
+expression C
+j 
+(x), so its size is O
+G
+(log(n + 2)). Applying a uniform subsingleton
+proof to that numeral likewise gives a proof of logarithmic length.
+Set m
+0
+(n) = n + 1. Let U (n) = a + b(n + 1), with fixed positive integer
+constants chosen so that every word of length n + 1 has a zero-padded digit-
+lookup implementation of length at most U (n), as in Lemma 4. The block lengths
+must be fixed before the first word is selected. Its literal encoding gives K
+n 
+≤ U (n)
+for every possible choice. Since G need not be monotone, we bound G(K
+n
+) by
+taking the maximum over all lengths up to U (n). Set
+g(n) = max
+0≤v≤U (n) 
+G(v), m
+1
+(n) = 2
+(︁
+ n + g(n) + 2
+)︁
+ .
+Both block-length functions are total and computable, so the exterior theorem
+applies. For the lower bound on K
+n
+, a fixed context turns any exact ordinary
+implementation of f
+n,0 
+into a predictor that visits the first word in order, with
+empty advice. By (7) at d = 0 and S = {0}, K
+n 
+≥ n + 1 − O(1), proving the
+linear estimate. For each external n, the completed run supplies an inhabitant of
+C
+0
+(n). If a single closed term s :
+∏︁
+ 
+x:N 
+C
+0
+(x) supplied such certificates uniformly,
+applying the fixed stored-word observation to s n would give an implementation
+of f
+n,0 
+of length O(log(n + 2)), contradicting the linear lower bound on K
+n
+.
+Fix S = {1} and d = 0, and let t be the output of a sufficient clock at stage
+n. A fixed predictor context simulates D
+stage
+(n) for t steps, reads its second
+output, and predicts the bits in order. It runs the clock on the same oracle and
+public data on each round, forwarding the original advice. If the simulation is
+still running, the predictor proposes the next position in order and predicts bit
+zero. The context contains the clock procedure once. Consequently, its length
+overhead is O
+G
+(1), and (7) gives the clock lower bound
+m
+1
+(n) − O
+G
+(1).
+The exterior contains the entire first word as well as all bits outside the pair. Since
+m
+1
+(n) = 2(n + g(n) + 2), the displayed bound exceeds g(n) for all sufficiently
+large n. Finally, any closed proof u : C
+n,0 
+yields a sufficient clock with empty
+advice and procedure
+q
+u 
+= λo : (N → 2). λz : N. π
+1
+(π
+1
+u).
+This procedure returns the recorded first halting time for every oracle o and
+input code z. Its source contains u once, so |q
+u
+| ≤ |u| + O(1). Absorbing this
+constant in the same estimate proves L
+T 
+(C
+n,0
+) > g(n) ≥ G(K
+n
+). ⊓⊔
+The numerical separation also follows from a product of subsingletons. Apply
+Theorem 7 with F (n) = n, and denote the resulting proposition by P
+n
+. By
+Theorem 6, its observable function has shortest implementation length k
+n 
+with
+n < k
+n 
+≤ U (n) for some linear U : N → N. Set H(n) = c + max
+v≤U (n) 
+G(v),
+where c bounds the source overhead of the second projection. Applying both
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 17
+theorems with F = H gives a subsingleton R
+n 
+with observable function f 
+R
+n 
+such
+that L
+T 
+(R
+n
+) > H(n) and K
+T 
+(f 
+R
+n 
+) > H(n). Projecting any proof of P
+n 
+× R
+n
+onto R
+n 
+gives L
+T 
+(P
+n 
+× R
+n
+) > G(k
+n
+). The two product families P
+n 
+× R
+n 
+and
+R
+n 
+× P
+n 
+are uniformly equivalent by (p, r) ↦ → (r, p). Observing the first factor
+in each order gives shortest implementation lengths k
+n 
+and K
+T 
+(f 
+R
+n 
+) > G(k
+n
+),
+respectively.
+For u : C
+n,0
+, the observation reads the bits of the stored first word. The map
+to the second certificate type also has access to the recorded halting time and
+uses it to recover the second word. Reusing the common halting time keeps the
+two shortest proof lengths within logarithmically many bits of one another. The
+shortest program that computes the bits of the second word can nevertheless be
+much longer than the shortest program for the first.
+Corollary 10 (Observable functions of equivalent types). For the family
+of Theorem 9, write K
+n,j 
+= K
+T 
+(f
+n,j 
+). Then
+⃓⃓
+L
+T 
+(C
+n,1
+) − L
+T 
+(C
+n,0
+)
+⃓⃓
+ 
+= O
+G
+(log(n + 2)), K
+n,1 
+> G(K
+n,0
+)
+where the strict inequality holds for all sufficiently large n.
+Proof. 
+Specializing either uniform map between the certificate types to n costs
+O
+G
+(log(n + 2)) bits. Applying it to a shortest proof of its domain uses the proof
+once. The two directions give the absolute difference bound. Given any exact
+implementation of f
+n,1
+, a fixed context uses it to predict the second word in
+order, with empty advice. Exact recovery therefore gives K
+n,1 
+≥ m
+1
+(n) − O(1).
+The choice of m
+1
+(n) gives m
+1
+(n) − O(1) > g(n) ≥ G(K
+n,0
+) eventually. ⊓⊔
+For example, take G(k) = 2
+2
+k
+. For all sufficiently large n, every exact program
+for the second word has length greater than 2
+2
+K
+n,0
+. A reader holding a certificate
+for the first word can recover the second by simulating the common computation
+on the public input n for the recorded time.
+7 What Fits in a Common Reading Budget?
+Under Curry–Howard, the type A
+n 
+of Theorem 6 expresses
+∀i : N ∃b : 2 ∃t : N read
+M
+F 
+(
+n, t, i) = 1 + val(b).
+Here, ∀ denotes a dependent product and each ∃ a dependent sum. At input i, a
+proof supplies the witnesses b, t and an identity certifying the bit at that time.
+The type Q
+n 
+of Theorem 7 expresses the existence of the output and first halting
+time of the same machine. A short proof of isProp(Q
+n
+) establishes that Q
+n 
+is
+a mere proposition. The completed run supplies an inhabitant of Q
+n
+. We ask
+whether the statement, a program computing the specified function, and a proof
+can each be written in at most H bits.
+
+18 Y. Maruyama and K. Seya
+Corollary 11 (A common reading budget). For every total computable
+F : N → N and every sufficiently large H, there are an inhabited dependent
+function type A and an inhabited subsingleton type Q such that the Boolean
+observation obs[−] for A and the word-reading context W [−] for Q yield the same
+external function f . The lengths of A, Q, and a shortest proof of isProp(Q) are
+each O
+F 
+(log(H + 2)) and hence at most H bits. Moreover,
+max{H, F (H)} < min{L
+T 
+(A), L
+T 
+(Q), K
+T 
+(f )}.
+Proof. Apply Theorems 6 and 7 at n = H with the total computable bound
+n ↦ → max{n, F (n)}. This gives the three strict lower bounds, and the logarithmic
+upper bounds are at most H for sufficiently large H. ⊓⊔
+For the second proposition, an exact implementation also fits within the
+reading budget.
+Corollary 12 (Readable answers and long certificates). For every total
+computable P : N → N and every sufficiently large H, there is an inhabited
+subsingleton type C whose stored-word observation, defined after (8), computes a
+function f such that
+max{|C|, L
+T 
+(isProp(C)), K
+T 
+(f )} ≤ H, L
+T 
+(C) > max{H, P (H)}.
+Proof. Apply Theorem 9 with
+G(k) = max
+(︁
+ {k
+2
+} ∪ {P (j) : 0 ≤ j ≤ k
+2
+}
+)︁
+ .
+Fix a positive integer b with K
+n 
+≤ b(n + 1) for all sufficiently large n, and take
+n = ⌊H/(2b)⌋. Then K
+n 
+≤ H for large H. The linear lower bound on K
+n 
+gives
+K
+2
+n 
+≥ H 
+eventually, so G(K
+n
+) ≥ max{H, P (H)}. Choose C = C
+n,0 
+and f = f
+n,0
+.
+The type and the specialized proof of isProp(C) both have logarithmic length in
+H + 2, and L
+T 
+(C) > G(K
+n
+). ⊓⊔
+8 Discussion
+Suppose, for the sake of illustration, that a reader can work through at most one
+million bits of formal source. An AI system returns a program whose specification
+the reader understands but whose implementation is too long to read in full. It
+is natural to ask for a shorter program. A mathematician faced with a long proof
+of a short proposition might likewise ask for a more economical argument. Can
+both requests be impossible to meet within the reader’s budget?
+Let H denote the reader’s limit and take F (n) = n in Corollary 11. The
+resulting proposition Q
+H 
+describes a fixed rule for selecting a word and gives H
+in binary. Its length is therefore at most a + b⌈log
+2
+(H + 2)⌉ bits for constants a, b
+of the chosen encoding. The rule selects a word whose table differs from that of
+each Boolean program of at most H + c bits, where c covers the cost of extracting
+the answers from a proof. An exact program of at most H bits would contradict
+
+Short Propositions with Long Proofs, or Short Types with Long Programs 19
+this choice directly. A proof of at most H bits would do so as well, since its
+extracted program has at most H + c bits. Thus, for every sufficiently large H,
+the proposition fits within the reader’s limit while every proof of it and every
+exact implementation of its answers in T exceed that limit. For the million-bit
+reader, it suffices that a + 20b ≤ 10
+6 
+for the statement to fit. Every proof and
+every exact implementation of this instance requires at least 1,000,001 bits.
+What can the reader understand about a word whose bits are so costly
+to compute? Consider a proposed Boolean program of at most H bits. Before
+seeing the word or running the program, the reader can predict that it will give
+the wrong answer with probability greater than 1/4 when the input is drawn
+uniformly from the first 8(H + c + 1) positions (Theorem 6). To see why, mark
+every table that agrees with some program of at most H + c bits on at least three
+quarters of the positions. Counting shows that some tables remain unmarked,
+and the rule selects one of them. The reader can thus say how well any proposed
+shortcut could perform without inspecting the selected word entry by entry.
+Even having a program the reader can inspect need not put a proof within
+reach. In Corollary 12, a short program answers every query by looking up a bit
+in a table. What still calls for proof is that the table contains the first output of
+the specified computation. Every certificate in T records the first halting time.
+Given the input, we can run the machine for that many steps and read the second
+word. A proof within budget would therefore contradict the lower bound on the
+program length needed to recover that word exactly.
+The reader could even give a machine a short instruction that recovers a
+shortest proof. Given Q
+H 
+, enumerate binary strings in order of length and stop
+at the first one that checks as a closed proof of Q
+H 
+. Checking is decidable and
+Q
+H 
+is inhabited, so the search eventually succeeds for each H. This instruction
+runs in the metatheory. If a single closed term s in T supplied such proofs from
+H, then s H would already be a proof of Q
+H 
+with only O(log(H + 2)) bits of
+source, contradicting the lower bound for large H. A reader can thus understand
+how to obtain a shortest proof and why the procedure terminates, even when
+the proof it returns exceeds the reading budget. A more intelligent search might
+find a proof much sooner than enumeration does, even where both methods must
+return a long certificate.
+As AI systems take on more of the work of writing programs and finding proofs,
+it may become commonplace to understand a question while relying on a solution
+too long to read in full. We might think of superintelligence as a spacecraft for
+exploring the infinite universe of proofs and programs. The examples here suggest
+how we could choose a destination beyond our own cognitive reach. Within a finite
+reading budget, we can describe exactly what would count as solving a problem,
+even when every implementation and every proof that supplies its answers in T
+exceeds that budget. What might such an expedition bring back? A complete
+certificate would let an independent checker verify that the original question had
+been answered. A short explanation could let the person who posed the question
+draw a further inference. The error bound above is one such inference. In this way,
+we might be able to explore broader new regions of mathematics and computer
+
+20 Y. Maruyama and K. Seya
+science beyond what any one person can survey and still understand something
+of what we find there.
+References
+1. Adjedj, A., Lennon-Bertrand, M., Maillard, K., Pédrot, P.M., Pujet, L.: Martin-Löf
+à la Coq. In: Certified Programs and Proofs (CPP). pp. 230–245. ACM (2024)
+2. Blum, M.: On the size of machines. Information and Control 11(3), 257–265 (1967)
+3. Böckenhauer, H.J., Hromkovič, J., Komm, D., Krug, S., Smula, J., Sprock, A.:
+The string guessing problem as a method to prove lower bounds on the advice
+complexity. Theoretical Computer Science 554, 95–108 (2014)
+4. Castellan, S., Clairambault, P., Dybjer, P.: Undecidability of equality in the free
+locally cartesian closed category (extended version). Logical Methods in Computer
+Science 13(4:22), 1–38 (2017)
+5. Constable, R.L.: Subrecursive programming languages II on program size. Journal
+of Computer and System Sciences 5(3), 315–334 (1971)
+6. Daylight, E.G., Koolen, W.M., Vitányi, P.M.B.: Time-bounded incompressibility
+of compressible strings and sequences. Information Processing Letters 109(18),
+1055–1059 (2009)
+7. Escardó, M.H., Knapp, C.M.: Partial elements and recursion via dominances in
+univalent type theory. In: Computer Science Logic (CSL). LIPIcs, vol. 82, pp.
+21:1–21:16 (2017)
+8. Hartmanis, J.: On the succinctness of different representations of languages. SIAM
+Journal on Computing 9(1), 114–120 (1980)
+9. Hedberg, M.: A coherence theorem for Martin-Löf’s type theory. Journal of Func-
+tional Programming 8(4), 413–436 (1998)
+10. Howard, W.A.: The formulae-as-types notion of construction. In: Seldin, J.P.,
+Hindley, J.R. (eds.) To H. B. Curry: Essays on Combinatory Logic, Lambda
+Calculus and Formalism, pp. 479–490. Academic Press (1980)
+11. Hrubeš, P.: A lower bound for intuitionistic logic. Annals of Pure and Applied Logic
+146(1), 72–90 (2007)
+12. Lynch, N.A., Meyer, A.R., Fischer, M.J.: Relativization of the theory of computa-
+tional complexity. Transactions of the American Mathematical Society 220, 243–287
+(1976)
+13. Martin-Löf, P.: Constructive mathematics and computer programming. In: Cohen,
+L.J., Łoś, J., Pfeiffer, H., Podewski, K.P. (eds.) Logic, Methodology and Philosophy
+of Science VI, pp. 153–175. North-Holland (1982)
+14. Merhav, N., Ziv, J.: On the Wyner–Ziv problem for individual sequences. IEEE
+Transactions on Information Theory 52(3), 867–873 (2006)
+15. Meyer, A.R.: Program size in restricted programming languages. Information and
+Control 21(4), 382–394 (1972)
+16. Shannon, C.E.: The synthesis of two-terminal switching circuits. Bell System
+Technical Journal 28(1), 59–98 (1949)
+17. Vereshchagin, N.K., Vitányi, P.M.B.: Rate distortion and denoising of individual
+data using Kolmogorov complexity. IEEE Transactions on Information Theory
+56(7), 3438–3454 (2010)
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

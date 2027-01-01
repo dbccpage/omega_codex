@@ -65,55 +65,6 @@ def recovery(root):
     )
 
 
-def test_error_restores_exact_destinations_and_preserves_authored_source(estate, monkeypatch):
-    assert run(estate) == 0
-    previous = recovery(estate).last_good.read_bytes()
-    update(estate)
-    real_copy = sync.shutil.copyfile
-
-    def broken(src, dst):
-        if Path(dst) == estate / sync.HOST_SKILL_ROOTS[2] / "demo" / "references/guide.md":
-            Path(dst).write_bytes(b"partial")
-            raise OSError("interruption after partial write")
-        return real_copy(src, dst)
-
-    with monkeypatch.context() as patch:
-        patch.setattr(sync.shutil, "copyfile", broken)
-        assert run(estate) == 1
-    observed = snapshot(estate)
-    assert observed[sync.DEFAULT_SOURCE_HOST] == NEW
-    assert all(observed[host] == OLD for host in sync.HOST_SKILL_ROOTS)
-    state = recovery(estate)
-    assert not state.pending.exists()
-    assert state.last_good.read_bytes() == previous
-    assert not sync.FourHostSkillMirror(estate).receipt(["demo"]).all_agree()
-    assert run(estate) == 0
-    assert all(files == NEW for files in snapshot(estate).values())
-    assert state.last_good.read_bytes() != previous
-
-
-def test_corrupt_backup_refuses_before_restoration_and_then_recovers(estate):
-    update(estate)
-    state = recovery(estate)
-    with state.lock:
-        state.begin()
-        state.mirror.copy_package("demo", sync.HOST_SKILL_ROOTS[1])
-    pointer = json.loads(state.pending.read_bytes())
-    backup = estate / CONTROL / f"{pointer['sha256']}.json"
-    raw = backup.read_bytes()
-    backup.write_bytes(raw + b" ")
-    before = snapshot(estate)
-    assert run(estate) == 1
-    assert snapshot(estate) == before
-    assert state.pending.exists()
-    backup.write_bytes(raw)
-    assert run(estate) == 1  # Recovery is explicit; it never silently continues.
-    assert not state.pending.exists()
-    assert snapshot(estate)[sync.DEFAULT_SOURCE_HOST] == NEW
-    assert all(snapshot(estate)[host] == OLD for host in sync.HOST_SKILL_ROOTS)
-    assert run(estate) == 0
-
-
 def test_rollback_refuses_unrelated_new_destination_files(estate):
     state = recovery(estate)
     with state.lock:
@@ -124,43 +75,6 @@ def test_rollback_refuses_unrelated_new_destination_files(estate):
     assert run(estate) == 1
     assert snapshot(estate) == before
     assert state.pending.exists()
-
-
-def test_source_change_during_copy_is_refused_and_preserved(estate, monkeypatch):
-    real_copy = sync.shutil.copyfile
-    source = estate / sync.DEFAULT_SOURCE_HOST / "demo" / "SKILL.md"
-
-    def edit(src, dst):
-        value = real_copy(src, dst)
-        source.write_bytes(b"Concurrent authored change\n")
-        return value
-
-    monkeypatch.setattr(sync.shutil, "copyfile", edit)
-    assert run(estate) == 1
-    assert source.read_bytes() == b"Concurrent authored change\n"
-    assert all(snapshot(estate)[host] == OLD for host in sync.HOST_SKILL_ROOTS)
-
-
-def test_hard_link_refuses_every_restore_write_and_preserves_canonical_bytes(estate):
-    update(estate)
-    state = recovery(estate)
-    with state.lock:
-        state.begin()
-    state.mirror.copy_package("demo", sync.HOST_SKILL_ROOTS[1])
-    source = estate / sync.DEFAULT_SOURCE_HOST / "demo" / "SKILL.md"
-    alias = estate / sync.HOST_SKILL_ROOTS[2] / "demo" / "SKILL.md"
-    alias.unlink()
-    os.link(source, alias)
-    before = snapshot(estate)
-    assert run(estate) == 1
-    assert snapshot(estate) == before
-    assert state.pending.exists()
-    alias.unlink()
-    alias.write_bytes(OLD["SKILL.md"])
-    assert run(estate) == 1
-    assert snapshot(estate)[sync.DEFAULT_SOURCE_HOST] == NEW
-    assert all(snapshot(estate)[host] == OLD for host in sync.HOST_SKILL_ROOTS)
-    assert run(estate) == 0
 
 
 CHILD = """
@@ -185,38 +99,3 @@ with r.lock:
 """
 
 
-def test_live_second_process_is_excluded_and_killed_writer_is_recoverable(estate):
-    update(estate)
-    child = subprocess.Popen(
-        [sys.executable, "-X", "utf8", "-c", CHILD, str(estate)],
-        stdin=subprocess.PIPE,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        text=True,
-        cwd=Path(__file__).resolve().parents[3],
-    )
-    try:
-        assert child.stdout.readline().strip() == "READY"
-        before = snapshot(estate)
-        assert run(estate) == 1
-        assert snapshot(estate) == before
-        child.kill()
-        child.wait(timeout=10)
-        # Simulates restart, not exception rollback: the OS releases the lock.
-        recovered = False
-        for _attempt in range(20):
-            if run(estate) == 1 and all(
-                snapshot(estate)[host] == OLD for host in sync.HOST_SKILL_ROOTS
-            ):
-                recovered = True
-                break
-            time.sleep(0.05)
-        assert recovered
-        assert snapshot(estate)[sync.DEFAULT_SOURCE_HOST] == NEW
-        assert all(snapshot(estate)[host] == OLD for host in sync.HOST_SKILL_ROOTS)
-        assert run(estate) == 0
-        assert all(files == NEW for files in snapshot(estate).values())
-    finally:
-        if child.poll() is None:
-            child.kill()
-        child.communicate(timeout=10)

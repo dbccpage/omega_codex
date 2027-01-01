@@ -1,0 +1,98 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.center-equivariant-label-hierarchies",
+    "title": "Center-Equivariant Label Hierarchies and Exact Collective Observables",
+    "abstract": "An equivariant finite observation hierarchy is constructed at every finite cutoff. A sufficiently fine center-refined partition carries a free center action on raw links, giving an exact orbit/relative-increment representation of the compressed two-time law. The construction preserves the prior action-budget comparison but does not establish an efficient physical blocking or any uniform affinity bound.",
+    "publicationDate": "2026-12-27T00:00:00.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.02555",
+    "title": "Sequential Recovery Updates for Learned Controllers under Successful-Trajectory Preservation",
+    "abstract": "A competent learned controller already recovers from many disturbances. Improving it means learning a correction, and learning when not to apply it. Freezing a skill's parameters does not settle the second half. In a controller that routes among frozen skills, a new entry rule can redirect the states an old skill succeeded on. We therefore constrain entry instead of parameters. Each update searches for a feedback skill at a measured failure. It fits an entry rule that reads observations and rejects every state on an accumulated successful trajectory. The skill is admitted only if the composed controller reproduces the new recovery on its own and replays every protected trajectory exactly. A finite-trajectory condition states when this preserves the previous controller. One mechanism runs on four streams: two motions on each of two humanoid systems. Two updates per stream add 62 recoveries over 192 withheld perturbations, and lose none of the base controller's successes. We then price that guarantee. Removing the constraint recovers 33 more conditions but stops eight protected ones from completing at all, and excluding only what admission proves necessary recovers none of that cost.",
+    "publicationDate": "2026-11-02T05:28:18.000Z",
+    "votes": 7
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.09471",
+    "title": "When Should an In-Context Learner Expand Its Hypothesis Space?",
+    "abstract": "Learning systems adapt quickly within a familiar family of models. The harder step is deciding, from a prediction failure, whether opening a richer family is worth its cost. We cast this as a costly sequential decision and introduce the Structural Revision Environment (SRE), which produces matched failures from noise, exceptions, change within the family or structure outside it, varies the price of expansion and the remaining horizon independently of the evidence, and admits an exact normative solution of the one-shot decision. The solution shows that revision is a value boundary, not an evidence threshold: except at the lowest prices, the richer family becomes the more probable explanation long before expanding becomes optimal. Small Transformers trained in SRE reproduce the expansion boundary from utility alone. Pretrained 7B and 8B language models fail at a definite point: their predictions carry a failure-sensitive signal that their decisions do not reflect. Told the gain of expanding, they weigh it against price and horizon only when they reason, and the one model that finishes its reasoning on the history alone still does not estimate that gain. Controlled post-training of the small Transformers moves the prior and the sharpness of predictions, and neither moves the criterion.",
+    "publicationDate": "2026-10-07T05:26:15.000Z",
+    "votes": 10
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.40129",
+    "title": "The Generalised Kessler Syndrome and the Persian Gulf",
+    "abstract": "The term Kessler syndrome was coined for a runaway orbital cascade creating a high-density debris field. The idea is generalised and applied to supply chains. An additive channel enables failures to generate further failures; a subtractive channel erodes the capacity to contain and restore. When damage outpaces repair, failure becomes irreversible and the system settles into a new state. Supplies connect the theory to its application. Stocks insulate subsystems from one another, and their exhaustion exposes dependencies. For the Persian Gulf states, restrictions on maritime supplies from spring 2026 are inadequately compensated by air and road transport alternatives. This depletes inventories unevenly across products and impairs the functioning of the logistics system itself. Throughput optimisation builds fragility everywhere; the Gulf is where it is becoming visible, with the Strait of Hormuz restriction as the trigger. Formulated as a Kelly portfolio allocation under a weakest-link payoff, the optimal strategy concentrates resources on the lagging rather than the leading inputs.",
+    "publicationDate": "2026-10-29T14:21:42.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.19993",
+    "title": "Why 3D Reconstruction Breaks Down on Under-Ice AUV Video, and How to Predict It",
+    "abstract": "Reconstruction of 3D structures using under-ice AUV video footage has been inaccurate, although it is not certain whether this is due to shortcomings in the methods or an inherent deficiency of the capture system. We test four different models for reconstruction on the same Antarctic under-ice AUV video (Icefin, Kamb Ice Stream): classical feature matching SfM, differentiable photometric splatting, volumetric depth fusion, and a pose-free feed-forward foundation model. All four fail, each in a distinct way: near-total registration yielding almost no structure, geometrically broken output despite healthy photometric metrics, a persistent coverage artifact, and unstable cross-chunk scale. We show that all four are consistent with the same capture regime, a small camera-baseline-to-scene-depth ratio. Following our analysis, we propose a detection system that flags this type of failure in minutes, rather than hours of wasted compute.",
+    "publicationDate": "2026-10-14T11:10:03.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.23592",
+    "title": "Collapse, Not Complexity: Failure-Conditioned Decomposition Repair for End-to-End Document Parsing",
+    "abstract": "End-to-end document parsers increasingly offer an optional reasoning mode for complex pages. On a 180-page entropy-stratified discovery sample with one frozen 4B checkpoint, complexity is the wrong decision variable. Reasoning lowers mean quality by 2.21 Overall at 1.54x tokens; a preregistered input-only model cannot predict its signed benefit (held-out AUROC 0.47, indistinguishable from chance). The benefit concentrates on pages whose ordinary pass has already collapsed, and they do not look complex: shared collapses have lower layout entropy than healthy ones yet consume 19x the tokens as degenerate repetition that doubling the budget does not cure. Switching modes rarely repairs them: 83% recur under reasoning. We instead detect collapse from the ordinary-pass trace, decompose the page by projection, and re-parse each region. Repair gains 1.40 Overall (95% CI [0.68, 2.16]) at 1.13x tokens, replicates across three checkpoints, and, with all parameters frozen, gains 2.41 (CI [1.64, 3.46]) on the remaining 1,175 benchmark pages.",
+    "publicationDate": "2026-09-20T12:23:36.000Z",
+    "votes": 2
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.20462",
+    "title": "Unpriced Internal Externalities and Structural Inefficiency in Organizations",
+    "abstract": "Organizations often invest substantial effort in improving internal mechanisms such as processes, governance, and technology, yet realize only modest performance gains. This paper proposes a structural explanation for this pattern. We introduce the concept of internal externalities: unpriced cross-effects generated by internal organizational mechanisms that act simultaneously on multiple objectives. When these effects oppose one another, effort cancels internally, limiting attainable performance even without incentive misalignment or informational constraints. We formalize this mechanism by modeling internal mechanisms as primitives that exert signed effects across performance objectives. This structure gives rise to internal conflict, a measurable property that captures the fraction of organizational activity lost to cancellation. We show that conflict constitutes a form of structural inefficiency that constrains the returns to effort and renders allocative optimization ineffective unless addressed first. The framework implies a natural sequencing of interventions, in which structural cleanup precedes effort reallocation and optimization. The analysis yields testable predictions and governance implications for how organizations should scale, constrain, redesign, or deprioritize internal mechanisms.",
+    "publicationDate": "2026-09-17T14:24:38.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.27591",
+    "title": "Two blind spots in the demographic inference of human origins from genomic data",
+    "abstract": "Ancient DNA and new inference methods have transformed the study of human origins, but consensus has not followed. Evidence increasingly indicates that hominin populations were pervasively structured and admixed, so complexity rather than simplicity is the appropriate prior. Here I highlight two blind spots that impede resolving that complexity. First, every inference passes through summaries of the data, and those summaries bound what can be recovered. Second, the space of candidate models is vast, yet competing model classes are rarely fit to common data, so a reported best model carries little evidence about untested model classes. This second blind spot reflects practice rather than data. It can be narrowed by testing competing models against withheld summaries and by reporting the models that were tried and rejected rather than only the winner.",
+    "publicationDate": "2026-08-27T18:20:21.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.08477",
+    "title": "VectraYX-Vision-1B: A Sub-2B Spanish/LATAM Cybersecurity Vision-Language Model, and What Limits Its Visual Grounding",
+    "abstract": "We build VectraYX-Vision-1B, a sub-2B Spanish/LATAM cybersecurity vision-language model for offline use, and measure what limits its visual grounding. A frozen 1.04B-parameter decoder is coupled to a frozen vision encoder through a trainable projector: first SigLIP, then the Qwen2-VL-2B tower with a projector shaped for this http URL's mmproj export. With SigLIP, after five fine-tuning defects were repaired, a nine-field extraction gate with a shuffled-image control passes the same 2/9 fields under every configuration that keeps the encoder and adds no text hint. A frozen-feature probe explains why. Transplanting the Qwen2-VL tower with its own merger reads an 8-nibble address SigLIP never read (0.00 to 0.81 exact match). On B8 (2,040 items, 34 fields, 16 templates, shuffled-image and best-constant controls), 9 fields pass on a Qwen-tower checkpoint, all within trained template-field pairs. Screenshot tool identification (B6) sat at exactly 0.000. That was not a perception ceiling. Stock Qwen2-VL-2B transcribes the same images at word recall 0.93 at our pixel budget (0.52 with our letterboxing). Training only the projector on B6's task format and render family lifts B6 tool identification to 0.96 and recall to 0.48-0.51. Perception of rendered text is therefore present and trainable in this frozen-backbone design. The evidence is narrow. B6 is nearly in-distribution for that projector, which also forgets part of B8 (mean field accuracy 0.53 to 0.29 on a retention check); runs are single-seed, and no checkpoint yet has both. We document four harness defects, retract an earlier B6 score, and release code, benchmarks and checkpoints.",
+    "publicationDate": "2026-08-09T04:46:58.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.12321",
+    "title": "LLMs Know the Constraint But Do Not Use It: Activation Bottlenecks in Pragmatic Constraint Reasoning",
+    "abstract": "When a salient surface cue competes with an implicit feasibility constraint, LLMs often fail -- but aggregate accuracy conflates genuine constraint inference with conservative defaulting. We formalize the distinction as conditional constraint activation: the constraint is internally encoded (Knowledge) symmetrically across constraint-present and -absent prompts (Symmetry), yet only sometimes routed into the decision (Routing) and repairable by a donor activation (Repair). A quartet diagnostic over 14 models reveals two failure modes; probes on two open weights decode the constraint above $88\\%$, yet activation patching repairs one ($+6.4$ nats) and not the other ($-0.07$). On a mitigation frontier, no prompted intervention reaches the repair corner: all inflate conservative bias through a single mediation pathway -- prerequisite mention. Hidden-constraint failure is a routing problem, not a knowledge problem.",
+    "publicationDate": "2026-05-29T01:42:07.000Z",
+    "votes": 10
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.26827",
+    "title": "ContextGuard: Structured Self-Auditing for Context Learning in Language Models",
+    "abstract": "Recent benchmarks reveal that despite strong reasoning capabilities, large language models (LLMs) still struggle to faithfully apply complex contextual knowledge. These failures are often not wholesale reasoning collapses: in context-rich tasks, models may follow the central reasoning path while missing peripheral, persistent, or format-sensitive requirements.",
+    "publicationDate": "2026-05-26T10:45:24.000Z",
+    "votes": 7
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.14033",
+    "title": "Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents",
+    "abstract": "Scientific theory shift in AI agents requires more than fitting equations to data. An artificial scientific agent must detect whether an existing representational framework remains transportable into a new regime, or whether its language has become locally-to-globally obstructed and must be extended. This paper develops a finite sheaf-theoretic framework for detecting theory-shift candidates through transport and obstruction. Contexts are organized as a local-to-global structure in which source, overlap, target, and validation charts are fitted, restricted, and tested for gluing. Obstruction measures failure of coherence through residual fit, overlap incompatibility, constraint violation, limiting-relation failure, and representational cost. We evaluate the framework on a controlled transition-card benchmark designed to separate deformation within a source language from extension of that language. The main result is direct obstruction ranking: the intended deformation or extension is usually the lowest-obstruction candidate, and transition type is separated in the benchmark. A constellation kernel over the same signatures is included only as a secondary representational-similarity probe. The aim is not to reconstruct historical paradigm shifts or solve open-ended autonomous theory invention, but to isolate a finite diagnostic subproblem for AI agents: detecting when representational transport fails and extension becomes the coherent next move.",
+    "publicationDate": "2026-05-13T18:46:17.000Z",
+    "votes": 3
+  }
+]

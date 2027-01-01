@@ -1,0 +1,114 @@
+alphaXiv: https://www.alphaxiv.org/abs/2604.26311
+
+The following report provides a detailed analysis of the research paper "DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent."
+
+---
+
+## Report: DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent
+
+### 1. Authors and Institution(s)
+
+The research was conducted by Youyuan Zhang, Jialiang Sun, Hangrui Bi, Chuqin Geng, Zhaoyu Li, and Xujie Si from the University of Toronto, and Wenjie Ma from UC Berkeley. Youyuan Zhang and Jialiang Sun contributed equally, while Zhaoyu Li and Xujie Si provided equal advising.
+
+### 2. How this Work Fits into the Broader Research Landscape
+
+Automated theorem proving (ATP) has undergone development, notably influenced by advancements in large language models (LLMs) and the maturation of formal proof assistants such as Lean. LLMs have contributed reasoning capabilities for proof planning and generation, while extensive formal libraries, like mathlib, provide a foundation of mathematical definitions and theorems. These developments have broadened the scope of ATP, enabling systems to address increasingly complex mathematical problems, including those at competitive levels.
+
+Despite these advancements, a prevailing characteristic of many existing LLM-based ATP approaches is their tendency to treat individual theorems largely in isolation. While proofs often incorporate lemmas—either from pre-existing libraries or synthesized as intermediate steps—these lemmas are typically constructed in a problem-specific manner and often lack the generality required for reuse across different theorems. This contrasts with established human mathematical practice, where mathematicians systematically accumulate and abstract a core set of transferable lemmas from prior experiences. Such a practice enables more efficient problem-solving within related mathematical domains.
+
+The concept of "library learning," which involves accumulating intermediate results for reuse, has been explored in various fields such as program synthesis, robotics, and planning. Within theorem proving, this concept involves maintaining abstractions of existing lemmas and proposing reusable ones across problems. Previous efforts in this area, such as Lego-Prover, have shown limited evidence of effective reuse or performance improvements under controlled computational budgets. Seed-Prover, another system, maintains an instance-specific lemma pool that does not persist across problems.
+
+DreamProver positions itself within this landscape by addressing the limitation of generating problem-specific, non-transferable lemmas. It introduces an agentic framework designed to explicitly learn and consolidate reusable lemmas over time, drawing inspiration from the "wake-sleep" algorithm. The system aims to progressively evolve a compact set of high-level, transferable lemmas, thereby enhancing adaptability and efficiency in formal theorem proving. It differentiates itself from prior library learning approaches by emphasizing the continual abstraction, consolidation, and pruning of lemmas into a persistent library of reusable knowledge.
+
+### 3. Key Objectives and Motivation
+
+The primary objective of this research is to develop an agentic framework, named DreamProver, that leverages a "wake-sleep" program induction paradigm to discover and evolve reusable lemmas for formal theorem proving. This framework aims to facilitate the continuous improvement of theorem-proving capabilities by systematically accumulating and refining mathematical knowledge.
+
+The motivation for DreamProver arises from several limitations observed in current automated theorem-proving systems, particularly those incorporating large language models:
+*   **Isolation of Proof Attempts:** Despite the power of LLMs, many state-of-the-art theorem provers tend to address each theorem as an independent problem. This approach often neglects the potential for learning from past experiences to improve future proving efficiency.
+*   **Lack of Lemma Transferability:** While proofs frequently involve intermediate lemmas, these are typically synthesized in a highly specific manner, tailored to the individual theorem being addressed. Consequently, such lemmas often lack the generality required to be transferable and reusable across a broader set of mathematical problems. This limitation results in redundant effort, as similar reasoning patterns must be rediscovered or re-derived for each new problem.
+*   **Discrepancy with Human Practice:** The current state of automated theorem proving stands in contrast to human mathematical practice. Human mathematicians consistently accumulate, abstract, and consolidate a core set of transferable lemmas and problem-solving strategies from their experiences. This accumulated knowledge forms a foundation that enables more efficient and sophisticated reasoning in related mathematical domains.
+*   **Ineffectiveness of Prior Library Learning:** Previous attempts at "library learning" in theorem proving have not consistently demonstrated significant improvements in lemma reuse or overall performance. This suggests a need for more robust mechanisms to identify, abstract, and manage a library of genuinely transferable mathematical knowledge.
+
+To address these motivations, DreamProver's specific objectives include:
+1.  **Iterative Lemma Evolution:** To establish an iterative two-stage "wake-sleep" process that enables the system to progressively evolve a compact set of high-level, transferable lemmas.
+2.  **Enhanced Proof Success Rates:** To demonstrate a substantial improvement in proof success rates across diverse mathematical benchmarks by effectively utilizing the evolved lemma library.
+3.  **Improved Proof Conciseness and Efficiency:** To produce more concise and structured proofs, while simultaneously reducing computational costs, particularly in terms of LLM token usage.
+4.  **Generalization to Unseen Domains:** To evaluate the system's ability to generalize its learned lemmas and improve performance not only in domains well-represented in existing LLM training data but also in underrepresented mathematical areas.
+5.  **Robust Library Management:** To implement mechanisms for abstraction, refinement, consolidation, and pruning of candidate lemmas, ensuring the maintenance of a high-quality, compact, and reusable lemma library.
+
+### 4. Methodology and Approach
+
+DreamProver is structured as an agentic framework that operates through iterative "wake-sleep" cycles, conceptually analogous to human cognitive processes of learning and consolidation. The system maintains and refines a lemma library, which stores acquired knowledge in the form of reusable skills.
+
+**4.1 Wake Stage: Theorem Discovery**
+This stage focuses on exploration and the acquisition of new experiences, specifically through the discovery of intermediate theorems from a training set.
+*   **Initial State:** The process begins with an empty lemma library. As iterations proceed, the library gradually expands, equipping the system with an evolving set of lemmas.
+*   **Learnable Theorem Identification:** The system attempts to prove theorems from the training set by directly prompting an LLM, utilizing the current lemma library. A predefined computational budget (maximum proof and error-correction attempts) is enforced. If a theorem is successfully proved within this budget, it is considered "learnable" and its derived intermediate steps are collected for subsequent processing in the sleep stage.
+*   **Intermediate Theorem Discovery via Decomposition:** For theorems that resist direct proof, DreamProver employs recursive theorem decomposition.
+    *   **Proof Sketch Generation:** An LLM generates a formal proof sketch for the challenging theorem.
+    *   **Intermediate Theorem Extraction:** Sub-theorems are extracted from sections of the proof sketch that remain unproven (indicated by `sorry` tactics). These sub-theorems are designed to be simpler and collectively contribute to the main proof.
+    *   **Validation:** To ensure the validity of extracted intermediate theorems, the system attempts to reassemble the full proof from the sketch and its sub-theorems. Additionally, an LLM checks the natural language proof sketch to filter out potentially incorrect decompositions. This decomposition process can be recursive, adapting to the current capabilities of the lemma library.
+
+**4.2 Sleep Stage: Lemma Abstraction and Library Update**
+This stage involves learning from the experiences gathered during the wake stage by summarizing them into transferable skills (new lemmas) and optimizing the lemma library.
+*   **Lemma Abstraction:** This is a cluster-based strategy for evolving general lemmas.
+    *   **Theorem Annotation:** Each intermediate theorem collected during the wake stage is annotated with a natural language description by an LLM. This description includes the theorem's sub-domain, difficulty level, and references to any known lemmas that could be used in its proof.
+    *   **Semantic Clustering:** Embeddings of these natural language descriptions are generated using a sentence transformer. K-Means clustering is then applied to group semantically similar theorems, with the number of clusters determined by the elbow method.
+    *   **Candidate Lemma Generation:** For each cluster, an LLM is prompted with the grouped theorems and their descriptions to generate candidate lemmas. These candidates are intended to be more general and reusable, capable of proving the theorems within their respective clusters.
+    *   **Structural Similarity Validation:** To ensure the applicability of proposed candidates, their structural similarity to the theorems within their cluster is assessed. Both the candidate lemma and the clustered theorems are converted into simplified first-order logic expression trees. A lemma is retained as a valid candidate if its maximum structural similarity to any theorem in the cluster surpasses a predefined threshold.
+*   **Library Update:** This process involves three main steps to maintain an optimized lemma library.
+    *   **Forgetting Unused Lemmas:** To manage library size and focus on relevant knowledge, a least-recently-used (LRU) strategy is implemented. Lemmas with the lowest usage frequency across past wake stages are removed when the library reaches its maximum capacity (empirically maintained below 100 lemmas).
+    *   **Storing New Lemmas (Duplicate Removal):** Newly proposed and validated candidate lemmas are compared against existing lemmas in the library using tree edit distance. Candidates exhibiting high structural similarity (low edit distance) to existing lemmas are identified as duplicates and are discarded, preserving library diversity and preventing redundancy.
+    *   **Formal Verification:** Each remaining, non-duplicate candidate lemma undergoes formal verification. The system attempts to prove these lemmas using the direct LLM prompting strategy, similar to that used in the wake stage. The proposed lemmas are typically well-known and concise, facilitating their proof under a small sampling budget.
+
+**4.3 Inference**
+DreamProver employs a lightweight inference framework for proving unseen theorems:
+*   **Direct Proving:** Initially, it attempts to prove the target theorem directly by prompting an LLM with access to the evolved lemma library.
+*   **Sketch-and-Prove Fallback:** If direct proving fails, the system resorts to a sketch-and-prove workflow. It first generates a high-level proof sketch and then proceeds to prove each subgoal within the sketch individually. The lemma library is utilized in both the sketch generation and subgoal-solving phases. This strategy leverages the learned knowledge throughout the proving process, aiming for more effective and token-efficient solutions.
+
+### 5. Main Findings and Results
+
+The experimental evaluation of DreamProver addressed four research questions across diverse mathematical domains.
+
+**5.1 RQ1: Well-Represented Domain Capability**
+DreamProver was evaluated on three mathematical domains well-represented in LLM training data: inequalities (using 567NEQ, ChenNEQ, MO-INT benchmarks), number theory (PutnamBench, ProverBench subsets), and combinatorics (CombiBench subset). Domain-specific lemma libraries were constructed using separate training sets of 100 problems per domain.
+*   **Performance:** DreamProver consistently demonstrated improved proof success rates across all tested benchmarks and different LLM backbones (GPT-5.3-Codex, Claude Opus 4.6, Gemini 2.5 Pro, Gemini 3.1 Pro Preview).
+*   **Comparison to Baselines:** Compared to the prior state-of-the-art agentic system Hilbert, DreamProver achieved relative performance improvements of 20% on inequalities, 114% on number theory, and 50% on combinatorics, resulting in an average gain of 61% across these domains. This performance was achieved using off-the-shelf LLMs, contrasting with Hilbert's reliance on a combination of Goedel-Prover-V2 and proprietary LLMs.
+
+**5.2 RQ2: Inference Efficiency and Proof Quality**
+The efficiency and quality of proofs were assessed by measuring output token usage and proof length.
+*   **Inference Efficiency:** DreamProver, using GPT-5.3-Codex as the base model, achieved stronger proving performance while consuming fewer output tokens. Compared to Goedel-Prover-V2, it reduced output token usage by an average of 62% across the three domains. Against Hilbert, the reduction averaged 48%.
+*   **Proof Quality:** Proof length was used as a proxy for proof quality, with shorter proofs generally considered more readable. DreamProver reduced proof length by an average of 32% compared to Goedel-Prover-V2 and 50% compared to Hilbert. While proprietary LLMs occasionally produced shorter proofs on average for problems they solved, DreamProver's proofs were generally longer when considering all problems solved, which is attributed to its capability to solve more challenging instances that inherently require more extensive proofs.
+
+**5.3 RQ3: Effectiveness of Learned Lemmas**
+This section investigated the actual reuse of learned lemmas and the impact of DreamProver's design choices.
+*   **Lemma Reuse:** Empirical data indicated significant lemma reuse. On average, 58% of the lemmas generated during training were reused on the test sets, contributing to the proofs of 71% of all successfully proved theorems. This provides evidence for the transferability of the learned lemmas.
+*   **Ablation Studies:**
+    *   **Without library optimization (iterative wake-sleep refinement):** The number of solved problems dropped from 104 to 76 on inequality benchmarks, suggesting that iterative refinement is crucial for evolving and optimizing reusable lemmas.
+    *   **Without cluster-based lemma evolution (semantic clustering):** The number of solved problems further decreased from 76 to 53. This performance was even lower than a no-library baseline (55), indicating that semantic clustering is essential for effectively identifying and retrieving useful lemmas from a potentially large pool of intermediate theorems.
+    *   **Comparison to Retrieval-Based Methods:** A comparison to a single-pass lemma evolution method with semantic retrieval (similar to LEGO-Prover) confirmed that maintaining a compact library of reusable, abstract lemmas is more effective than retrieval from a large, low-level library.
+
+**5.4 RQ4: Underrepresented Domain Generalization**
+DreamProver's generalization capability was tested on plane geometry (LeanGeo-Bench) and machine learning theory (FormalML), domains typically underrepresented in existing formal libraries and LLM training data.
+*   **Performance:** DreamProver achieved consistent improvements and state-of-the-art performance across all datasets and backbone LLMs in these new domains.
+*   **Relative Improvements:** It demonstrated relative improvements of 64% on plane geometry and 161% on machine learning theory compared to proprietary LLM baselines, even when these baselines were provided with additional contextual information.
+*   **Challenging Problems:** Notably, on difficult plane geometry problems from high school competition and Olympiad benchmarks, where LLMs alone solved only 0-3 instances, DreamProver significantly improved performance, solving up to 14-16 instances using its learned lemma library.
+*   **Broad Applicability:** These results suggest that DreamProver's methodology generalizes beyond domains extensively covered by LLM training knowledge, indicating its applicability to a wider range of mathematical problems.
+
+### 6. Significance and Potential Impact
+
+DreamProver introduces a method for automated theorem proving by integrating a "wake-sleep" program induction paradigm for the dynamic discovery and evolution of reusable lemma libraries. This approach addresses a limitation in current LLM-based theorem provers, which frequently treat mathematical problems in isolation without effectively leveraging learned knowledge across tasks.
+
+The research indicates that DreamProver can lead to tangible improvements in proof success rates across a range of mathematical domains, including those that are less represented in existing training data for LLMs. This suggests a potential to expand the accessibility and capability of automated theorem proving to new areas of mathematics.
+
+Furthermore, the system demonstrates an ability to produce more concise and structured proofs while simultaneously reducing the computational resources required, as indicated by lower LLM token usage. This efficiency gain could contribute to making complex formal verification tasks more feasible within practical computational constraints. The mechanism of selectively pruning less-used lemmas helps maintain a compact and relevant library, which is important for scalability as problem sets grow.
+
+The iterative "wake-sleep" learning cycle, which consolidates problem-specific experiences into generalized, transferable lemmas, represents a step toward systems that can accumulate mathematical knowledge in a manner analogous to human mathematicians. This could facilitate more intuitive and robust mathematical reasoning capabilities in AI agents.
+
+The findings from DreamProver also present directions for future research. The authors note the challenge of adapting the learned lemma libraries to smaller models with limited context windows, especially when multiple domain-specific libraries might be needed. This points to the importance of developing more sophisticated premise selection models that can efficiently retrieve relevant lemmas. Additionally, the framework offers a foundation for exploring online learning strategies, where systems could incrementally accumulate useful lemmas during evaluation, particularly in research-level mathematics where training data may be sparse. The underlying principles of learning reusable abstractions through a wake-sleep mechanism may also extend beyond theorem proving to other AI domains requiring complex problem-solving and knowledge accumulation.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

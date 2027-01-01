@@ -1,0 +1,79 @@
+﻿filename,bytes,first_line
+0.txt,285,---STDERR---
+00056-6.txt,366,---STDERR---
+10.1007_10722167_15.txt,525,# Counterexample-Guided Abstraction Refinement
+10.1007_978-3-030-79876-5_37.txt,1296,# The Lean 4 Theorem Prover and Programming Language
+10.1007_978-3-540-31987-0_2.txt,547,# Trace Partitioning in Abstract Interpretation Based Static Analyzers
+10.1007_s11225-007-9043-z.txt,518,# An Institution-independent Proof of the Beth Definability Theorem
+10.1007_s13218-020-00655-w.txt,1263,# LETHE: Forgetting and Uniform Interpolation for Expressive Description Logics
+10.1016_0022-0000(81)90002-7.txt,534,# A complete proof of correctness of the Knuth-Bendix completion algorithm
+10.1016_0022-0000.txt,360,---STDERR---
+10.1016_0022-0531(82)90040-0.txt,456,# A simple proof of Blackwell's “comparison of experiments” theorem
+10.1016_j.entcs.2007.02.019.txt,1490,# The Category Theoretic Understanding of Universal Algebra: Lawvere Theories and Monads
+10.1016_j.ic.2024.105224.txt,1632,"# Logical equivalences, homomorphism indistinguishability, and forbidden minors"
+10.1016_s0019-9958(67)91165-5.txt,472,# Language identification in the limit
+10.1016_s0019-9958(80)90285-5.txt,522,# Inductive inference of formal languages from positive data
+10.1016_s0019-9958.txt,361,---STDERR---
+10.1016_s0304-3975(00)00056-6.txt,512,# Universal coalgebra: a theory of systems
+10.1016_s0304-3975.txt,361,---STDERR---
+10.1017_cbo9780511666353.txt,1569,# Comparison of Statistical Experiments
+10.1017_jsl.2017.59.txt,846,# A SYNTACTIC CHARACTERIZATION OF MORITA EQUIVALENCE
+10.1017_s1755020316000186.txt,807,# MORITA EQUIVALENCE
+10.1088_1367-2630_13_11_113036.txt,2371,# The sheaf-theoretic structure of non-locality and contextuality
+10.1109_tit.2004.838346.txt,1633,# Kolmogorov's Structure Functions and Model Selection
+10.1145_333979.333989.txt,2051,# Making abstract interpretations complete
+10.1145_3372885.3373824.txt,912,# The lean mathematical library
+10.1145_3453483.3454080.txt,1553,# DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning
+10.1145_3571234.txt,1678,# Top-Down Synthesis for Library Learning
+10.1145_3689801.txt,2662,# Fast and Optimal Extraction for Sparse Equality Graphs
+10.1145_512950.512973.txt,1899,# Abstract interpretation: a unified lattice model for static analysis of programs by construction or approximation of fixpoints
+1104.2825.txt,92009,alphaXiv: https://www.alphaxiv.org/abs/1104.2825
+2004.03082.txt,111171,alphaXiv: https://www.alphaxiv.org/abs/2004.03082
+2006.08381.txt,15840,alphaXiv: https://www.alphaxiv.org/abs/2006.08381
+2302.00277.txt,24357,alphaXiv: https://www.alphaxiv.org/abs/2302.00277
+2407.15510.txt,41243,alphaXiv: https://www.alphaxiv.org/abs/2407.15510
+2503.24036.txt,21337,alphaXiv: https://www.alphaxiv.org/abs/2503.24036
+2504.00063.txt,13430,alphaXiv: https://www.alphaxiv.org/abs/2504.00063
+2504.09763.txt,18745,alphaXiv: https://www.alphaxiv.org/abs/2504.09763
+2506.01664.txt,113272,alphaXiv: https://www.alphaxiv.org/abs/2506.01664
+2507.19097.txt,86722,alphaXiv: https://www.alphaxiv.org/abs/2507.19097
+2509.20534.txt,25482,alphaXiv: https://www.alphaxiv.org/abs/2509.20534
+2601.21150.txt,41667,alphaXiv: https://www.alphaxiv.org/abs/2601.21150
+2602.05216.txt,22212,alphaXiv: https://www.alphaxiv.org/abs/2602.05216
+2603.06849.txt,52812,alphaXiv: https://www.alphaxiv.org/abs/2603.06849
+2603.20396.txt,129496,alphaXiv: https://www.alphaxiv.org/abs/2603.20396
+2603.21399.txt,147801,alphaXiv: https://www.alphaxiv.org/abs/2603.21399
+2604.06107.txt,20534,alphaXiv: https://www.alphaxiv.org/abs/2604.06107
+2604.24797.txt,220349,alphaXiv: https://www.alphaxiv.org/abs/2604.24797
+2604.26311.txt,19495,alphaXiv: https://www.alphaxiv.org/abs/2604.26311
+2605.09985.txt,19720,alphaXiv: https://www.alphaxiv.org/abs/2605.09985
+2605.13137.txt,21816,alphaXiv: https://www.alphaxiv.org/abs/2605.13137
+2605.14033.txt,21946,alphaXiv: https://www.alphaxiv.org/abs/2605.14033
+2605.26591.txt,11871,alphaXiv: https://www.alphaxiv.org/abs/2605.26591
+2606.07303.txt,73614,alphaXiv: https://www.alphaxiv.org/abs/2606.07303
+2606.23959.txt,38106,alphaXiv: https://www.alphaxiv.org/abs/2606.23959
+2606.25357.txt,18871,alphaXiv: https://www.alphaxiv.org/abs/2606.25357
+2606.28747.txt,84985,alphaXiv: https://www.alphaxiv.org/abs/2606.28747
+2607.09128.txt,76639,alphaXiv: https://www.alphaxiv.org/abs/2607.09128
+2608.08118.txt,37204,alphaXiv: https://www.alphaxiv.org/abs/2608.08118
+2609.14527.txt,147152,alphaXiv: https://www.alphaxiv.org/abs/2609.14527
+2610.09471.txt,224144,alphaXiv: https://www.alphaxiv.org/abs/2610.09471
+2610.21376.txt,92112,alphaXiv: https://www.alphaxiv.org/abs/2610.21376
+2611.29603.txt,43348,alphaXiv: https://www.alphaxiv.org/abs/2611.29603
+2612.00698.txt,147230,alphaXiv: https://www.alphaxiv.org/abs/2612.00698
+2612.14016.txt,61246,alphaXiv: https://www.alphaxiv.org/abs/2612.14016
+2612.31380.txt,220285,alphaXiv: https://www.alphaxiv.org/abs/2612.31380
+80.txt,2099,# The binding of organic phosphates to human methaemoglobin A. Perturbation of the polymerization of proteins by effectors.
+81.txt,1524,"# N-terminal spin label studies of hemoglobin, Ligand and pH dependence."
+90002-7.txt,366,---STDERR---
+90285-5.txt,366,---STDERR---
+full_2503.24036.txt,159905,alphaXiv: https://www.alphaxiv.org/abs/2503.24036
+full_2504.09763.txt,83758,alphaXiv: https://www.alphaxiv.org/abs/2504.09763
+full_2509.20534.txt,53992,alphaXiv: https://www.alphaxiv.org/abs/2509.20534
+full_2602.05216.txt,81955,alphaXiv: https://www.alphaxiv.org/abs/2602.05216
+full_2603.06849.txt,53500,alphaXiv: https://www.alphaxiv.org/abs/2603.06849
+full_2604.26311.txt,99086,alphaXiv: https://www.alphaxiv.org/abs/2604.26311
+full_2605.09985.txt,79230,alphaXiv: https://www.alphaxiv.org/abs/2605.09985
+full_2605.13137.txt,98510,alphaXiv: https://www.alphaxiv.org/abs/2605.13137
+full_2606.25357.txt,152867,alphaXiv: https://www.alphaxiv.org/abs/2606.25357
+full_2606.28747.txt,88390,alphaXiv: https://www.alphaxiv.org/abs/2606.28747

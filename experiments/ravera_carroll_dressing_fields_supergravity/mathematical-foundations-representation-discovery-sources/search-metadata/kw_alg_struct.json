@@ -1,0 +1,182 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.43955",
+    "title": "Recursive Structure Discovery as an Inductive Bias for Symbolic Regression",
+    "abstract": "Symbolic regression (SR) can recover analytic laws from data, but its search space is enormous. Many scientific targets are structurally simple, for example additively or multiplicatively separable, often inside a nonlinearity, yet most SR pipelines do not exploit this. We introduce a recursive structure discovery step that tests for separability using accurate derivatives from a small neural model trained with second-order updates. The method decomposes $y=f(\\mathbf{x})$ into a hierarchy of simpler subfunctions, which we feed to SR as a soft structure prior rather than a hard constraint, so that guidance is followed when it helps and abandoned when it misleads. This plug-in reduces search complexity, improves interpretability, and can attach to any SR backend; here we pair it with a deep RL generator. On SRBench (Feynman, 116 equations), the structure-aware pipeline achieves state-of-the-art exact recovery at $72.4\\%$, and is the first structure-aware method to remain effective under noise, recovering $61.2\\%$ at $10\\%$ noise where prior separability-based approaches fall to between $0.7\\%$ and $10.7\\%$.",
+    "publicationDate": "2026-12-27T20:44:02.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Recursive Structure Discovery as an Inductive Bias for Sym-\nbolic Regression\nWassim Tenachi wassim.tenachi@mila.quebec\nDépartement de physique, Université de Montréal\nCiela - Montreal Institute for As..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Recursive Structure Discovery as an Inductive Bias for Sym-\nbolic Regression\nWassim Tenachi wassim.tenachi@mila.quebec\nDépartement de physique, Université de Montréal\nCiela - Montreal Institute for As..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.42566",
+    "title": "Algebraic Positive Certificates of Schubert Structure Constants for Schubert times Two-Row Schur Polynomials",
+    "abstract": "Manifest positivity of Schubert structure constants is a problem of wide interest in Schubert calculus. In this paper we study the special case for the multiplication of an arbitrary Schubert polynomial and a two-row Schur one and introduce the algebraic positive certificate of such a product, which rewrites the product as a positive sum of Schubert polynomials and a polynomial combination with respect to the Gröbner basis. We show that the positive certificate, which proves manifestly the positivity of the constants, can always be constructed in this case. The construction is based on a positive formula called the parent identity derived from Monk's rule to reduce the construction to that for its child products. In the same algebraic framework, we also propose the notion of mixed reduction of a polynomial by Schubert polynomials and a Gröbner basis to interpret the Schubert structure constants as the leading coefficients for reduction with Schubert polynomials.",
+    "publicationDate": "2026-12-26T06:22:59.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ALGEBRAIC POSITIVE CERTIFICATES OF SCHUBERT STRUCTURE\nCONSTANTS FOR SCHUBERT TIMES TWO-ROW SCHUR POLYNOMIALS\nCHENQI MOU\nAbstract. Manifest positivity of Schubert structure constants is a problem of wi..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ALGEBRAIC POSITIVE CERTIFICATES OF SCHUBERT STRUCTURE\nCONSTANTS FOR SCHUBERT TIMES TWO-ROW SCHUR POLYNOMIALS\nCHENQI MOU\nAbstract. Manifest positivity of Schubert structure constants is a problem of wi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.26232",
+    "title": "Time Series Structure Learning with Local Causal Parent Discovery",
+    "abstract": "Learning and inference on time series can pose significant statistical challenges, including autocorrelated observations, distribution shift over time, and the curse of dimensionality. These challenges complicate the practical application of causal discovery algorithms, which already suffer from high computational and sample complexity in the general case. To mitigate these issues, this work introduces Iterative Temporal Parent Discovery (ITPD): a sound and complete constraint-based procedure for causal structure learning on multivariate time series with causal nonstationarity. ITPD takes a local-to-global learning approach that discovers the global graph by sequentially discovering the parent set for each variable. ITPD exploits temporal structural priors, graph partitioning, and the local Markov condition to swap higher-order conditional independence tests for lower-order alternatives. With an exact oracle, ITPD performed the least number of tests and used the smallest average conditioning set sizes relative to baselines. In benchmarking simulations, ITPD sat on the Pareto frontier with respect to F1 and wall-clock time and was faster than baselines on large graphs ($\\geq$ 1000 nodes). For graphs with 2000 nodes, ITPD ran $2.3\\times$, $9.1\\times$, and $40.9\\times$ faster than iterative IAMB, DF-PC, and PCMCI, respectively.",
+    "publicationDate": "2026-11-19T15:06:06.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Time Series Structure Learning with Local Causal Parent Discovery\nJacqueline Maasch\nCornell Tech\njam887@cornell.edu\nShu Wan\nAbel AI\nshu.wan@abel.ai\nHank Zhu\nAbel AI\nhank.zhu@abel.ai\nHuan Liu\nArizona S..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Time Series Structure Learning with Local Causal Parent Discovery\nJacqueline Maasch\nCornell Tech\njam887@cornell.edu\nShu Wan\nAbel AI\nshu.wan@abel.ai\nHank Zhu\nAbel AI\nhank.zhu@abel.ai\nHuan Liu\nArizona S..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.33361",
+    "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+    "abstract": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework decoupling crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules connected by feature-wise linear modulation (FiLM) and cross-attention, enabling targeted single-module upgrades across tasks. Bottleneck analysis shows that lattice prediction is the primary factor limiting structure recovery; replacing the lattice head with conditional flow matching yields StageCrystal-Flow (68.10 M parameters, roughly one-third the size of 200 M-scale baselines), exceeding an 82% 20-candidate match rate on MP-20 with markedly lower geometric error. For 3.0 eV wide-band-gap design, a 41.89 M configuration achieves a 6.3% yield of stability-, novelty-, and first-principles-verified candidates.",
+    "publicationDate": "2026-12-20T15:03:19.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Staged Crystal Generation for Structure Prediction and\nBandgap-Guided Discovery\nJiaqi Wan\n1†\n, Zhennan Zhang\n1†\n, Haoting Zhang\n1\n, Junjie Wang\n1*\n, Jian Sun\n1*\n1\nNational Laboratory of Solid State Mi..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Staged Crystal Generation for Structure Prediction and\nBandgap-Guided Discovery\nJiaqi Wan\n1†\n, Zhennan Zhang\n1†\n, Haoting Zhang\n1\n, Junjie Wang\n1*\n, Jian Sun\n1*\n1\nNational Laboratory of Solid State Mi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.32500",
+    "title": "Rondo: Unsupervised Discovery of Recurring Temporal Structure",
+    "abstract": "Many real-world time series data exhibit structural properties at multiple scales, from short, recurring units to complex sequences composed of these units. Unsupervised discovery of both these components and structure enables the design of intelligent systems that help interpret temporal data, thereby limiting the amount of costly human annotations required. Existing modeling approaches typically overlook the hierarchical structure inherent to many time series, treating recurring patterns at different temporal scales as independent structures. Moreover, most assume access to the complete data sequence and treat discovery as a static process, limiting their ability to evolve as new observations arrive. We introduce Rondo, an unsupervised approach for modeling recurring hierarchical structure in continuous temporal streams. By explicitly constructing vocabularies of reusable units and their recurring compositions, Rondo captures structure shared across complex temporal patterns while refining and expanding its discoveries as the stream evolves. Evaluations on temporal sequences spanning diverse domains and data modalities show that Rondo outperforms existing unsupervised recurrence-discovery baselines, with particularly pronounced advantages in limited-data and continual-stream settings. These capabilities provide a stronger foundation for recurring-pattern discovery, scalable behavior understanding, and adaptive intelligent systems operating on long, unlabeled temporal streams.",
+    "publicationDate": "2026-09-26T11:40:37.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "RONDO: UNSUPERVISED DISCOVERY OF RECURRING\nTEMPORAL STRUCTURE\nYingtian Shi\n∗\nSchool of Interactive Computing\nGeorgia Institute of Technology\nyshi457@gatech.edu\nAnkith Chandra\n∗\nSchool of Interactive C..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "RONDO: UNSUPERVISED DISCOVERY OF RECURRING\nTEMPORAL STRUCTURE\nYingtian Shi\n∗\nSchool of Interactive Computing\nGeorgia Institute of Technology\nyshi457@gatech.edu\nAnkith Chandra\n∗\nSchool of Interactive C..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.36727",
+    "title": "Finite Fields: Root Sets, Frobenius, and Algebraic Structure",
+    "abstract": "This monograph develops finite field theory through root sets, Frobenius orbits, trace duality, and cyclic modules, with applications to polynomial constructions and algebraic coding theory. Root-set descent and linearized polynomials connect field extensions, normal bases, invariant subspaces, and linear recurrences. Cyclotomic cosets link additive symmetries and local phase data with polynomial composition, factorization, and compatible lifting. Low-degree subfield representations and relative traces lead to root-block recovery, while return maps on root fibers organize constructions of irreducible polynomials. Coding applications include duality, distance bounds, Fourier support, and syndrome decoding. Character sums yield trace-norm distributions, the primitive normal basis theorem, and recurrences for extension-field sums and curve point counts. The final chapter constructs finite fields as residue fields of unramified p-adic extensions and relates Teichmuller representatives and Hensel lifting to cyclotomic orbits, periodic digit expansions, Witt carries, coefficient valuations, and Newton slopes. The emphasis throughout is on explicit proofs and reusable connections between field structure, orbit structure, and linear dependence.",
+    "publicationDate": "2026-10-27T06:48:00.000Z",
+    "votes": 6,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "FINITE FIELDS\nFinite Fields\nRoot Sets, Frobenius, and Algebraic Structure\nHongfeng Wu and Li Zhu\nCompiled on 6 November 2026\narXiv:2610.36727v2 [math.NT] 6 Nov 2026"
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "FINITE FIELDS\nFinite Fields\nRoot Sets, Frobenius, and Algebraic Structure\nHongfeng Wu and Li Zhu\nCompiled on 6 November 2026\narXiv:2610.36727v2 [math.NT] 6 Nov 2026"
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.11455",
+    "title": "Nonlinear differential-algebraic systems with dissipative port-Hamiltonian structure",
+    "abstract": "Different representations of nonlinear dissipative Hamiltonian and port-Hamiltonian (pH) differential-algebraic equations (DAE) systems are derived and compared. Using global geometric and algebraic points of view, including singular Lagrange and Dirac structures, as well as Morse families and their skew counterparts, constraints are incorporated in the models. The results are illustrated specifically with constrained mechanical systems using kinematic and geometric constraints. The relation between the different representations is studied and in particular the conversion of Lagrange into Dirac algebraic constraints and vice versa is discussed. To incorporate dissipation also maximally monotone structures are studied.",
+    "publicationDate": "2026-10-08T08:09:39.000Z",
+    "votes": 10,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Nonlinear differential-algebraic systems with\ndissipative port-Hamiltonian structure\nV. Mehrmann\n‡∗ \nA.J. van der Schaft \n†\nOctober 9, 2026\nAbstract\nDifferent representations of nonlinear dissipative ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Nonlinear differential-algebraic systems with\ndissipative port-Hamiltonian structure\nV. Mehrmann\n‡∗ \nA.J. van der Schaft \n†\nOctober 9, 2026\nAbstract\nDifferent representations of nonlinear dissipative ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.31314",
+    "title": "A Novel Method for Differential-Algebraic Dynamic Model Discovery in Power Systems: An LLM-Based Multi-Agent Collaborative Framework",
+    "abstract": "With large-scale integration of emerging power electronic devices represented by grid-forming inverters, power system dynamics increasingly exhibit strong nonlinearity, multi-timescale coupling, and black-box control logic. These features hinder conventional parameter identification requiring known model structures and structure identification based on predefined function libraries, making complete differential-algebraic dynamic model recovery difficult under weak prior information. To address this challenge, this paper proposes an LLM-based multi-agent collaborative framework for differential-algebraic dynamic model discovery in power systems. It integrates heterogeneous exploratory agents, individual candidate model memories, parameter fitting and evaluation, and a coordinator agent. Under unified measurement-data constraints, agents generate candidate equation structures in parallel, while candidates are optimized, evaluated, retained, and summarized to provide closed-loop search guidance. The task is decomposed into differential equation structure discovery and algebraic closure discovery, enabling joint recovery of state dynamics, algebraic constraints, and key intermediate variables with incomplete prior information. Case studies on synchronous generators and grid-forming inverters show that the proposed method outperforms single-agent LLM-based discovery and conventional symbolic regression in reconstruction accuracy, generalization, search efficiency, and noise robustness. In the generator case, OOD MAPE reaches 0.19\\%; in the inverter case, discovery time is reduced by 25.7\\% compared with the single-agent LLM baseline.",
+    "publicationDate": "2026-06-30T08:23:44.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A Novel Method for Differential-Algebraic Dynamic Model\nDiscovery in Power Systems: An LLM-Based Multi-Agent\nCollaborative Framework\nXinming Wang\n1\n, Fan Tang\n1\n, Yingli Wei\n1\n, Yakun He\n2\n, Zhe Liu\n1..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "... control logic. These features hinder conventional param-\neter identification requiring known model structures and structure identification based on\npredefined function libraries, making complete diff..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.00478",
+    "title": "Algebraic structure in holographic tensor networks",
+    "abstract": "In a previous work 2511.21852, we explored the hypothesis that in general theories of quantum gravity, spacetime regions known as generalized entanglement wedges (introduced by Bousso and Penington) have an associated subalgebra of observables in a semiclassical limit. We defined an entropy associated with these subalgebras that obeys the same monotonicity and strong subadditivity properties as the generalized gravitational entropy of generalized entanglement wedges. Here, we test aspects of these ideas making use of tensor network toy models for holography. In this context, the analog of a generalized entanglement wedge is a region for which no region containing it has a smaller number of boundary legs. In the limit of large bond dimension (analogous to the semiclassical limit), we argue that each such region has a canonically associated subalgebra of the full algebra of observables on the boundary Hilbert space, as well as a family of unitarily related von Neumann factor subalgebras. We investigate in detail how various algebraic operations on these subalgebras (e.g. their intersections, joins, and commutants) are related to corresponding geometrical operations on the tensor network regions. We study to what extent the monotonicity and strong subadditivity properties of generalized entropy for generalized entanglement wedges follow from properties of our algebraic entropy. We also introduce an alternative entropic quantity $S(\\omega || \\omega \\circ E_{\\mathcal{A}'})$ associated with a subalgebra $\\mathcal{A}$ that also obeys monotonicity and strong subadditivity properties with suitable conditions. Finally, we explain how to define a type $II_1$ von Neumann algebra based on an infinite family of random tensor networks with increasing bond dimension such that the regions corresponding to generalized entanglement wedges can be associated with exact subalgebras of this full algebra.",
+    "publicationDate": "2026-09-30T18:00:10.000Z",
+    "votes": 6,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Algebraic structure in holographic tensor networks\nAbhisek Sahu, Jeremy van der Heijden, Mark Van Raamsdonk, Rana Zibakhsh\nDepartment of Physics and Astronomy, University of British Columbia,\n6224 Agr..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Algebraic structure in holographic tensor networks\nAbhisek Sahu, Jeremy van der Heijden, Mark Van Raamsdonk, Rana Zibakhsh\nDepartment of Physics and Astronomy, University of British Columbia,\n6224 Agr..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.08118",
+    "title": "Neurosymbolic Discovery of Algebraic Graph Constructions",
+    "abstract": "There are several methods for searching for graphs with prescribed properties, such as SAT solvers and specialized generators. These methods return the result as raw data: an adjacency matrix or a string encoding. The raw data certifies that the graph exists, but it does not reveal any structural properties of the graph. We ask whether one can automatically discover a short algebraic description if only this raw data is provided. We look for a description such as a Cayley graph $\\mathrm{Cay}(\\Gamma, S)$ or a lexicographic product $C_5[K_3]$.\nWe address this question with a neurosymbolic approach. We propose an agent that runs on a general-purpose large language model with no fine-tuning or per-target training. The model interleaves reasoning with calls to the computer algebra system SageMath: it analyzes the target graph, proposes and tests candidate constructions, and revises them until the output matches the target. The agent communicates with SageMath through a Model Context Protocol (MCP) server, which we release as a general-purpose bridge. Whether a construction matches the target is checked by a single exact isomorphism test, and therefore rests on the symbolic side and not on the model. We test the approach on a benchmark of 100 highly symmetric graphs, namely two-orbit graphs on up to 25 vertices; the benchmark was fixed in advance. Our agent could find verified algebraic constructions for all of them, without falling back to raw encodings. A strong template-enumeration baseline reaches only about $20\\%$, and a catalog lookup could not identify any of these graphs. However, construction quality declines when symmetry is removed.\nAs a concrete application, we identify the smallest known counterexample to the Bernhart-Kainen dispersability conjecture, a $16$-vertex graph that enumeration found as raw data. For this graph, our agent found an explicit algebraic construction.",
+    "publicationDate": "2026-08-08T13:07:51.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Neurosymbolic Discovery of\nAlgebraic Graph Constructions\n∗\nDavid Seka Stefan Szeider\nAlgorithms and Complexity Group\nTU Wien, Vienna, Austria\n{dseka,sz}@ac.tuwien.ac.at\nAbstract\nThere are several meth..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...metry is removed, as\nexpected. The agent returns the raw encoding only when no symmetry-exploitable\nstructure is available.\nAs a concrete application of our approach, we identify the smallest known co..."
+      }
+    ]
+  }
+]

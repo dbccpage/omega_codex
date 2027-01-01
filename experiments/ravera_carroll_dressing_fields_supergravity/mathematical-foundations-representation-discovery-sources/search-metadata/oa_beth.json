@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1201/9780429064937-31",
+    "title": "Beth's Definability Theorem",
+    "abstract": "An important application of Craig’s Interpolation Lemma is that it provides a particularly neat proof of an important result, called Definability Theorem, by the Dutch logician Evert Beth. This chapter considers a finite set of sentences without parameters and involving only unary predicates. There is a notion of definability, called implicit definability.",
+    "publicationDate": "2008-12-22",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s11225-007-9043-z",
+    "title": "An Institution-independent Proof of the Beth Definability Theorem",
+    "abstract": "",
+    "publicationDate": "2007-05-02",
+    "citations": 18
+  },
+  {
+    "source": "openalex",
+    "id": "W7248237025",
+    "title": "Beth's definability theorem in relevant logics",
+    "abstract": "",
+    "publicationDate": "1999-01-01",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-642-86718-7_15",
+    "title": "Craig’s Interpolation Lemma and Beth’s Definability Theorem",
+    "abstract": "",
+    "publicationDate": "1968-01-01",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "W2566918755",
+    "title": "[Entries] 'Beth definability theorem'; 'categorical theory'; 'Craig's interpolation theorem'; 'model theory'; 'satisfiable'; 'standard model'",
+    "abstract": "",
+    "publicationDate": "1995-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.apal.2021.102990",
+    "title": "Beth definability and the Stone-Weierstrass Theorem",
+    "abstract": "",
+    "publicationDate": "2021-05-04",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/bf02762675",
+    "title": "Beth’s theorem in cardinality logics",
+    "abstract": "",
+    "publicationDate": "1973-06-01",
+    "citations": 33
+  },
+  {
+    "source": "openalex",
+    "id": "10.4324/9780415249126-y021-1",
+    "title": "Beth’s theorem and Craig’s theorem",
+    "abstract": "Beth’s theorem is a central result about definability of non-logical symbols in classical first-order theories. It states that a symbol P is implicitly defined by a theory T if and only if an explicit definition of P in terms of some other expressions of the theory T can be deduced from the theory T. Intuitively, the symbol P is implicitly defined by T if, given the extension of these other symbols, T fixes the extension of the symbol P uniquely. In a precise statement of Beth’s theorem this will be replaced by a condition on the models of T. An explicit definition of a predicate symbol states necessary and sufficient conditions: for example, if P is a one-place predicate symbol, an explicit definition is a sentence of the form (x) (Px ≡φ(x)), where φ(x) is a formula with free variable x in which P does not occur. Thus, Beth’s theorem says something about the expressive power of first-order logic: there is a balance between the syntax (the deducibility of an explicit definition) and the semantics (across models of T the extension of P is uniquely determined by the extension of other symbols). Beth’s definability theorem follows immediately from Craig’s interpolation theorem. For first-order logic with identity, Craig’s theorem says that if φ is deducible from ψ, there is an interpolant θ, a sentence whose non-logical symbols are common to φ and ψ, such that θ is deducible from ψ, while φ is deducible from θ. Craig’s theorem and Beth’s theorem also hold for a number of non-classical logics, such as intuitionistic first-order logic and classical second-order logic, but fail for other logics, such as logics with expressions of infinite length.",
+    "publicationDate": "2018-09-11",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s11229-010-9778-3",
+    "title": "Beth definability, interpolation and language splitting",
+    "abstract": "",
+    "publicationDate": "2010-08-31",
+    "citations": 21
+  },
+  {
+    "source": "openalex",
+    "id": "10.1093/mind/fzp132",
+    "title": "Beth's Theorem and Deflationism",
+    "abstract": "In 1999, Jeffrey Ketland published a paper which posed a series of technical problems for deflationary theories of truth. Ketland argued that deflationism is incompatible with standard mathematical formalizations of truth, and he claimed that alternate deflationary formalizations are unable to explain some central uses of the truth predicate in mathematics. He also used Beth’s definability theorem to argue that, contrary to deflationists’ claims, the T-schema cannot provide an ‘implicit definition’ of truth. In this article, I want to challenge this final argument. Whatever other faults deflationism may have, the T-schema does provide an implicit definition of the truth predicate. Or so, at any rate, I shall argue.",
+    "publicationDate": "2009-10-01",
+    "citations": 7
+  }
+]

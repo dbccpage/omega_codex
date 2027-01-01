@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2607.12970",
+    "title": "Preservation and definability for the fluted fragment",
+    "abstract": "This paper investigates preservation and definability for the equality-free fluted fragment over finite relational signatures. We first prove an equirank homomorphism preservation theorem: every homomorphism-preserved fluted sentence has an existential-positive fluted equivalent of no greater quantifier rank. We then refute Purdy's claimed Los--Tarski preservation theorem for the fluted fragment. Our counterexample is a rank-three sentence over one binary relation that is preserved under extensions but has no existential fluted equivalent. Finally, a two-variable counterexample over a unary base signature shows that weak and ordinary Beth definability both fail. All three results hold over all structures and over finite structures.",
+    "publicationDate": "2026-07-14T17:13:08.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...nt. Finally, a two-variable counterexample over a unary base\nsignature shows that weak and ordinary Beth definability both fail. All three results hold\nover all structures and over finite structures.\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "PRESERVATION AND DEFINABILITY FOR THE FLUTED\nFRAGMENT\nYIWEN DING\nSchool of Business and Economics, Vrije Universiteit Amsterdam, De Boelelaan 1105, 1081 HV\nAmsterdam, The Netherlands\ne-mail address: d..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.03871",
+    "title": "A definability principle for coherent theories and computability structures in arithmetic",
+    "abstract": "We prove a synthetic definability principle that holds in the internal logic of the classifying topos of any coherent theory, generalising the related duality axioms for Horn theories that have seen recent use in synthetic mathematics. In the case of the classifying topos of a coherent theory of arithmetic, the definability principle substantiates a new analogy between synthetic computability and arithmetic. In particular, we show that its generic model $\\mathsf{N}$ in its classifying topos satisfies Church's thesis; we also have a dominance $\\Sigma$ of definable propositions, equivalently $\\mathsf{N}$-semi-decidable propositions, which satisfies the enumerability axiom $\\mathsf{N} \\twoheadrightarrow \\Sigma^{\\mathsf{N}}$ from synthetic computability. This makes $\\Sigma$ a Lawvere fixed-point object, corresponding to Gödel's fixed-point construction. We also prove the second incompleteness theorem for coherent arithmetic via the definability principle, by constructing the internal provability predicate $\\square \\colon \\Sigma \\to \\Sigma$ and showing it has strong Löb induction.",
+    "publicationDate": "2026-12-02T14:02:13.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A definability principle for coherent theories and\ncomputability structures in arithmetic\nJonathan Sterling # Ñ\nComputer Laboratory, University of Cambridge, United Kingdom\nLingyuan Ye # Ñ\nComputer La..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "... object, corresponding to Gödel’s fixed-point construction. We also\nprove the second incompleteness theorem for coherent arithmetic via the definability principle, by\nconstructing the internal provabi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.34321",
+    "title": "A class definability theorem for compact polyhedra",
+    "abstract": "Modal logic is most commonly interpreted over Kripke frames,\nbut it also admits a polyhedral semantics, in which formulas of the logic\nhttp://S4.Grz are evaluated on compact polyhedra,\nwith the diamond modality read as the topological closure.\nThis semantics is compatible with the classical relational semantics:\nany triangulation of a polyhedron induces a finite poset,\nits face poset, and the downward closed subposets correspond to\nclosed polyhedral subsets that are unions of faces of that triangulation.\nWe utilize a version of the Goldblatt-Thomason theorem for finite transitive frames,\nwhich characterizes the classes modally definable within this setting as exactly those\nclosed under finite disjoint unions, generated subframes, and p-morphic images.\nWe transfer this characterization to the polyhedral setting.\nAn open polyhedral subset of a compact polyhedron need not be compact,\nso the classical closure conditions cannot be used directly.\nWe replace them with a weaker notion, the face up-reduction,\ndefined using the upper Alexandrov topology on face posets.\nOur main result shows that a class of compact polyhedra is modally definable\nif and only if it is closed under finite disjoint unions and face up-reductions.",
+    "publicationDate": "2026-12-21T08:52:52.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A CLASS DEFINABILITY THEOREM FOR COMPACT POLYHEDRA\nD. GABELAIA AND F. TOGNETTI\nABSTRACT. \nModal logic is most commonly interpreted over Kripke frames, but it also\nadmits a polyhedral semantics, in whi..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "A CLASS DEFINABILITY THEOREM FOR COMPACT POLYHEDRA\nD. GABELAIA AND F. TOGNETTI\nABSTRACT. \nModal logic is most commonly interpreted over Kripke frames, but it also\nadmits a polyhedral semantics, in whi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.03601",
+    "title": "Beth companions of finitary essentially algebraic theories",
+    "abstract": "For categories, being balanced (meaning that every arrow that is both epic and monic is an isomorphism) can be regarded as a strong tameness property which plays an important role, for example, in algebra and logic.\nWe study the problem of associating a balanced companion category, called a \\emph{Beth companion}, to a locally finitely presentable category (equivalently, the category of models of a finitary essentially algebraic theory). We show that, if it exists, the Beth companion is unique and can be described in terms of \\emph{saturated} objects. Under additional assumptions, we prove that Beth companions can be computed as orthogonality classes, and admit a syntactic presentation via Gabriel--Ulmer duality. Furthermore, we establish conditions for the transfer of properties from a category to its Beth companion.\nA number of examples of categories that do or do not admit a Beth companion are provided. In particular, we show that the category of commutative rings does not admit a Beth companion, and employ Pierce sheaf representations to describe the Beth companion of other classes of rings.",
+    "publicationDate": "2026-09-03T09:47:35.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "BETH COMPANIONS OF FINITARY ESSENTIALLY\nALGEBRAIC THEORIES\nIVAN DI LIBERTI AND LUCA REGGIO\nAbstract. For categories, being balanced (meaning that every arrow that is\nboth epic and monic is an isomorph..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...ries Tych and\nCHaus, though not lfp and hence outside our framework, exemplify what we shall\ncall a Beth companion (for an explanation of this terminology, see the paragraph\n“Balancedness, implicit op..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.38871",
+    "title": "Connecting Base-Extension Semantics, Beth Semantics, and Ecumenical Logic",
+    "abstract": "We investigate the relationship between base-extension semantics, Beth semantics, and Prawitz's ecumenical logic. We first present a base-extension semantics for the propositional fragment of Prawitz's system and prove that it is sound and complete. The semantics interprets intuitionistic and classical operators directly within a common proof-theoretic framework, without reducing the classical operators to their intuitionistic counterparts by means of a translation. We then analyse the effect of incorporating Beth-style clauses into base-extension semantics. When arbitrary bases are admitted and $\\bot$ is governed by atomic explosion, these clauses trivialise. By contrast, when $\\bot$ is treated as a basic sentence and attention is restricted to consistent bases, the Beth-style clauses for atoms and disjunction characterise, respectively, classical atoms and classical disjunction in Prawitz's system. We also obtain equivalent, path-independent formulations of the classical clauses for atoms, disjunction, and implication. These results reveal that the consistency constraint is not merely a technical restriction: within base-extension semantics, it transforms clauses originally associated with intuitionistic semantics into semantic characterisations of classical operators.",
+    "publicationDate": "2026-10-28T20:42:06.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Connecting Base-Extension Semantics, Beth\nSemantics, and Ecumenical Logic\nVictor Barroso-Nascimento \n, Joaquim T. Waddington , and\nElaine Pimentel\nDepartment of Computer Science, University College Lo..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...al model-theoretic semantics is\nnevertheless far from exhausted. In particular, its connection with Beth se-\nmantics [7, 8] remains largely unexplored. This is especially intriguing because\nthe two ap..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.44710",
+    "title": "PDL Strikes Back: Expressiveness and Definability on Words-on-Trees Languages",
+    "abstract": "Logical definability problems ask whether a language specified in an expressive formalism can be defined in a weaker logic. For regular languages of infinite trees, these problems remain largely open. We investigate them for words-on-trees (WoT) languages, a subclass of the omega-regular tree languages in which a tree is accepted precisely when all its branches, viewed as infinite words, belong to an omega-regular word language. Our approach builds on two early extensions of propositional dynamic logic over infinite unordered binary trees: Loop PDL (LPDL) and Delta PDL (DPDL). We first determine where these logics lie within the expressive hierarchies of the modal mu-calculus, MSO, and tree automata. We show that DPDL is effectively equivalent in expressive power to monadic chain logic (MCL) and characterise it by a corresponding syntactic fragment of the mu-calculus. For LPDL, we give an effective translation into an equivalent fragment of the alternation-free modal mu-calculus, and introduce a matching automata model, called hesitant weak tree automata. We then use these characterisations to solve the corresponding definability problems over WoT languages. We show that LPDL is as expressive as weak monadic second-order logic (WMSO) over WoT languages. More precisely, a WoT language is LPDL-definable exactly when its underlying word language is a recurrence language in the Manna-Pnueli hierarchy. This characterisation makes the following problem decidable: given an MSO sentence defining a WoT language, check whether that language is definable in LPDL. We also show that a WoT language is definable in weak monadic chain logic (WMCL), resp. first-order logic (FO), if and only if its underlying word language is a safety language, resp. a star-free safety language. We then get that both the WMCL- and FO-definability problems are decidable for WoT languages specified by MSO sentences.",
+    "publicationDate": "2026-12-28T11:48:55.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "PDL Strikes Back: Expressiveness and Definability\non Words-on-Trees Languages\nMassimo Benerecetti #\nUniversità degli Studi di Napoli “Federico II”, Italy\nDario Della Monica #\nUniversità degli Studi di..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "XX:2 PDL Strikes Back: Expressiveness and Definability on Words-on-Trees Languages\nContents\n1 Introduction 3\n2 Preliminaries 6\n3 Loop PDL and ∆PDL 9\n4 An automaton-based characterisation of Loop PDL 1..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.37774",
+    "title": "Cubic Homogeneous Bent Functions with Charnes-Rötteler-Beth Symmetry",
+    "abstract": "For every integer $n\\geq2$, we construct a homogeneous cubic bent function on $4n$ variables invariant under a permutation with cycles of lengths $2$ and $4n-2$, which affirmatively resolves the Charnes-Rötteler-Beth conjecture. Pairing opposite coordinates of the long cycle reduces bentness to the invertibility of $S$ and $S+S^{-1}$, where $S$ is the cyclic shift on the even-weight subspace of length $2n-1$. The construction gives an affine family of dimension $\\lceil 2n(n-1)/3\\rceil$. For $n\\ge3$ this family contains two functions with the same number of monomials that are inequivalent under extended-affine transformations.\nWe also study solutions that split into two interleaved copies of a cyclically invariant cubic. Quadratic-residue and duadic codes yield infinite families of such solutions. Exhaustive searches exclude this decomposition at $n=6$ and $7$. In $24$ variables we determine all $128$ solutions fixed by the multiplier $3$ and identify the $32$ that arise from the cyclic construction in the given coordinates. In $28$ variables we exhibit an $884$-term solution and explain why four restricted searches miss it.",
+    "publicationDate": "2026-12-22T18:59:10.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "1\nCubic Homogeneous Bent Functions with\nCharnes-Rötteler-Beth Symmetry\nMegan du Preez\n1\n, Brandon Goodell\n2,3\n, Lukas Kölsch\n4\n, Cooper O’Kuhn\n4\n, Freeman Slaughter\n4,B\n,\nKovid Tandon\n5\n, and Divyesh ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...iables [4].\nSeberry, Xia, and Pieprzyk gave a construction in every even dimension at least ten [5, Theorem 8]. Charnes, Rötteler, and\nBeth used direct sums of examples in six, eight, and ten variable..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.08901",
+    "title": "A Stone-Weierstrass Theorem for Polish Spaces, Given by Logic",
+    "abstract": "The Stone-Weierstrass theorem obtains every continuous function on a compact space as a uniform limit of functions built from a separating family by finitely many operations. We extend the theorem to every separable metric space, and in particular to every Polish space, by admitting countable suprema and infima according to weights computed from the construction. For a countable, uniformly bounded separating family whose supremum metric makes the space separable, the functions so built are exactly the bounded Lipschitz functions, and their uniform limits are exactly the bounded uniformly continuous functions. The theorem was discovered, and first proved, in infinitary real-valued logic, where the weights are the a priori bounds of formulas and the uniform approximation is equivalent to an approximate form of Beth's definability theorem, which carries Reggio's correspondence from compact spaces to separable metric spaces. The same bounds draw an exact line between the two forms of definability when the values of the coordinates in the models of the implicit definition form a set separable for the supremum metric: an implicitly defined predicate has an explicit definition precisely when the defining function is Lipschitz, and admits uniform approximation by sentences precisely when that function is uniformly continuous. We also give a purely topological-analytic proof of the theorem.",
+    "publicationDate": "2026-11-06T02:43:09.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...e a priori bounds of formulas\nand the uniform approximation is equivalent to an approximate form of Beth’s definability\ntheorem, which carries Reggio’s correspondence from compact spaces to separable ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ori bounds of formulas\nand the uniform approximation is equivalent to an approximate form of Beth’s definability\ntheorem, which carries Reggio’s correspondence from compact spaces to separable metric ..."
+      }
+    ]
+  }
+]

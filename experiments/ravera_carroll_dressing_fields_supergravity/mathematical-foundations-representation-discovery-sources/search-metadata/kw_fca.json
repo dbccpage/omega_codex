@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2608.29311",
+    "title": "Formal Concept Analysis with Three Types of Negation",
+    "abstract": "Classic Formal Concept Analysis (FCA) primarily focuses on the positive relationships between objects and attributes and does not have mechanisms for handling this http URL overcome this limitation, we introduce three types of negation concepts (contradictory negation, opposite negation, intermediary negation) into this http URL on the set SCOI and logic LCOI+PLCOI with these three types negation, we define formal context, Galois connection operators, formal concept and concept lattice with three types of negation,this leads to the proposal of a FCACOI: Formal Concept Analysis with contradictory negation, opposite negation and intermediary this http URL the reasoning in FCACOI, this paper focuses on attribute implication reasoning. Based on the logic LCOI+PLCOI and its semantics, we introduce the notion of ICOI-entailment as the semantic implication for attribute implication reasoning in FCACOI. Through ICOI-entailment, a connection is established between attribute implication reasoning in FCACOI and inference in the logic LCOI+PLCOI, it indicate that formally proven inference rules (theorems) in LCOI+PLCOI are valid in the attribute implication reasoning of FCACOI, LCOI+PLCOI provides a logical foundation for attribute implication reasoning in FCACOI. To illustrate the capability of attribute implication reasoning in FCACOI, we discuss its application in a concrete example. Moreover, we explore attribute reduction of the formal context in FCACOI, propose two research frameworks for attribute reduction from different perspectives, and compare their this http URL believe that, based on richer logic and semantics, FCACOI elevates FCA from a theory that describes affirmations to one that can describe affirmations and its contradiction(either this or that), opposition(extreme negation) and intermediary (transitional states between oppositions).",
+    "publicationDate": "2026-08-29T14:54:04.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...he State Key\nLaboratory for Novel Software Technology, Nanjing University, P.R. China [KFKT2020B01]\nFormal Concept Analysis with Three Types of Negation\nZhenghua Pan\nSchool of Mathematics and Data Sci..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...e Key\nLaboratory for Novel Software Technology, Nanjing University, P.R. China [KFKT2020B01]\nFormal Concept Analysis with Three Types of Negation\nZhenghua Pan\nSchool of Mathematics and Data Science, J..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.42901",
+    "title": "Beyond Erasure: Editing Text-to-Image Diffusion Models to Generate a Concept with a Chosen Attribute",
+    "abstract": "We introduce the problem of concept binding, in which the weights of a text-to-image diffusion model are edited so that a given concept has to be generated with a target attribute. For example, after binding the concept \"car\" to the target attribute \"red\", every prompt that refers to a car should yield a red car. Such a binding can serve a model provider who wants to enforce a rule on a sensitive concept or to tie a product to a commercial brand. The binding should hold however a prompt describes the concept, while other concepts are generated as before. Unlike the well-studied problem of concept erasure, which removes a concept, concept binding keeps the concept while associating it with a target attribute. We propose BATCON (Binding ATtributes to CONcepts), a method that fine-tunes a small part of the model, pulling the concept toward the target attribute and away from conflicting attributes, while keeping the model's behavior on other concepts unchanged. We further introduce BindBench, the first benchmark for concept binding, covering diverse domains, with prompts held out from editing to evaluate generalization. BATCON achieves the best performance, binding the concept more reliably than all compared methods, including on held-out prompts, while preserving other concepts and image quality.",
+    "publicationDate": "2026-12-26T16:00:32.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Beyond Erasure: Editing Text-to-Image Diffusion Models\nto Generate a Concept with a Chosen Attribute\nZvika Guttman\n1 \nShimon Malnick\n1 \nOhad Fried\n2\n1\nTel Aviv University \n2\nReichman University\nProjec..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Beyond Erasure: Editing Text-to-Image Diffusion Models\nto Generate a Concept with a Chosen Attribute\nZvika Guttman\n1 \nShimon Malnick\n1 \nOhad Fried\n2\n1\nTel Aviv University \n2\nReichman University\nProjec..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.01773",
+    "title": "Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis",
+    "abstract": "Ontology construction requires deciding which objects, attributes, and structural relations should be accepted as valid knowledge. Language models can propose such structures from text, but their outputs can still be unsupported or inconsistent. This paper proposes a retrieval-augmented small language model (SLM) framework that uses formal concept analysis (FCA) as a symbolic verification loop for knowledge expansion. Starting from seed attributes, FCA proposes implications over a growing formal context. A retrieval-grounded SLM oracle then validates each implication or returns a counterexample. The oracle also supports incidence judgments, consistency checks, and attribute proposals, making accepted implications, counterexamples, contradictions, and corrections inspectable. In a rare ataxia setting constructed from Orphadata resources, retrieval-grounded 10-seed runs obtain relation F1 of 0.29-0.52 and closure-based implication F1 of 0.22-0.30. Larger seed sets increase the number of evaluated implications and often improve implication F1. The lower implication scores reflect a stricter evaluation of derived implications, where one missed or extra relation can affect several implication judgments. Ablations show that incidence judgments in a fixed object-attribute setting can improve closure-based implication scores. However, identifying positive object-attribute pairs remains difficult even when the candidate objects and attributes are fixed.",
+    "publicationDate": "2026-07-02T06:44:35.000Z",
+    "votes": 25,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Verifiable Knowledge Expansion through Retrieval-Grounded\nFormal Concept Analysis\nYujin Yang\nyujinyang@hanyang.ac.kr\nHanyang University\nSeoul, Korea\nHeejung Lee\n∗\nstdream@hanyang.ac.kr\nHanyang Univers..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Verifiable Knowledge Expansion through Retrieval-Grounded\nFormal Concept Analysis\nYujin Yang\nyujinyang@hanyang.ac.kr\nHanyang University\nSeoul, Korea\nHeejung Lee\n∗\nstdream@hanyang.ac.kr\nHanyang Univers..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.26631",
+    "title": "Quantales as formal concept lattices",
+    "abstract": "We establish a new bridge connecting quantales, semigroups and the theory of formal concept analysis. By introducing residuated relations whose domains are semigroups, we show that every quantale arises as the formal concept lattice induced by such a relation. Furthermore, this construction yields an equivalence between the category of quantales and a category of such residuated relations whose morphisms are multiplicative bonds.",
+    "publicationDate": "2026-08-27T05:40:34.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Quantales as formal concept lattices\nLili Shen\na\n, Xiaojuan Zhao\nb,∗\na\nSchool of Mathematics, Sichuan University, Chengdu 610064, China\nb\nSchool of Mathematics, Southwest Jiaotong University, Chengdu ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Quantales as formal concept lattices\nLili Shen\na\n, Xiaojuan Zhao\nb,∗\na\nSchool of Mathematics, Sichuan University, Chengdu 610064, China\nb\nSchool of Mathematics, Southwest Jiaotong University, Chengdu ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.20190",
+    "title": "Unsupervised Concept Discovery with Dirichlet Concept Diffusion Models",
+    "abstract": "We show that a generative model can discover concepts from data in an unsupervised setting while learning to generate. The Dirichlet Concept Diffusion Model (DCDM) embeds concept discovery into diffusion-based generation. DCDM learns concept centers and infers a Dirichlet distribution over them for each input. The resulting weighted center shapes the forward diffusion mean and reverse denoising process, so components are learned through the same evidence lower bound used to model the data. The method uses no class labels, attribute annotations, captions, pretrained text-to-image priors, or semantic concept supervision. Analysis shows how the formulation preserves concept-level information along diffusion paths and reduces denoising ambiguity, creating pressure for concept centers to capture stable modes. Experiments across diverse image domains show that the learned components form coherent prototypes, support interventions, and reflect recurring visual structure. Code is available at https://github.com/Yuchong-Geng/dcdm.",
+    "publicationDate": "2026-12-12T19:05:04.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Unsupervised Concept Discovery\nwith Dirichlet Concept Diffusion Models\nYuchong Geng Ao Tang\nSchool of Electrical and Computer Engineering\nCornell University\nIthaca, NY 14853\n{yg534, atang}@cornell.edu..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ribute an-\nnotations, captions, pretrained text-to-image priors, or semantic concept super-\nvision. Analysis shows how the formulation preserves concept-level informa-\ntion along diffusion paths and r..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.26776",
+    "title": "Possibilistic operators in Formal Concept Analysis as Kan extensions",
+    "abstract": "In this paper we prove that Dubois--Prade's eight possibilistic operators in Formal Concept Analysis arise canonically from Kan extensions of the underlying boolean profunctor. This provides a conceptual explanation for the result that $N\\Pi$-pairs are the formal concepts of the complement context. We further prove that the FCA closure operator and the $N\\Pi$-pairs are the only symmetric or asymmetric operator compositions that give formal concepts. Finally we use these eight possibilistic operators to construct new closure operators on a formal context via standard categorical arguments.",
+    "publicationDate": "2026-07-29T11:15:08.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Possibilistic operators in Formal Concept Analysis as Kan extensions\nTorgeir Aambø\n∗\nAbstract\nIn this paper we prove that Dubois–Prade’s eight\npossibilistic operators in Formal Concept Analy-\nsis aris..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Possibilistic operators in Formal Concept Analysis as Kan extensions\nTorgeir Aambø\n∗\nAbstract\nIn this paper we prove that Dubois–Prade’s eight\npossibilistic operators in Formal Concept Analy-\nsis aris..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.35512",
+    "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+    "abstract": "Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them. We introduce wizmos (word gizmos): reusable, parameterized controls attached to prompt words, mapping meaningful attribute parameters to corresponding visual changes. Each wizmo exposes a continuous attribute-specific domain, such as a colour wheel or a two-dimensional spatial region, through which users can explore different values of the attribute. Once constructed, wizmos transfer across generations and compose on and across objects, forming a reusable toolbox for exploring the generator's unspecified choices. Our general framework learns mappings from attribute parameters to contextualized text-state offsets in a frozen multimodal diffusion transformer. We fit these mappings to produce continuous visual changes along attribute scales defined through geometric measurements, reference comparisons, or scores from predictors and VLMs. We demonstrate wizmos spanning geometry, appearance, and semantic and perceptual attributes, including specifications and parameterizations unsupported by prior art. We evaluate their accuracy, progression, preservation, transfer and composition, and show applications in interactive editing and exploration. Project page: https://www.cs.toronto.edu/~zhaoqi/wizmos/",
+    "publicationDate": "2026-11-26T04:10:53.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control\nQingcheng Zhao\n1 \nKarran Pandey\n1 \nOr Patashnik\n2 \nKaran Singh\n1\n1\nUniversity of Toronto \n2\nTel Aviv University\nbananas ripenes..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ogression, preservation, transfer and\ncomposition, and show applications in interactive editing\nand exploration.\nProject page: www.cs.toronto.edu/˜zhaoqi/wizmos\n1\narXiv:2611.35512v1 [cs.CV] 26 Nov 202..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.03059",
+    "title": "LLM-Assisted Exploration of Equally Good Concept Bottleneck Models",
+    "abstract": "Interpretability is essential for high-stakes scenarios as it allows users to verify models' decision making process. Concept bottleneck models (CBMs) provide such interpretability by making predictions from intermediate, human-understandable concepts. Recent methods use large language models (LLMs) to automatically construct concept vocabularies and build CBMs with scalability and transparency. However, they typically produce a single model through a deterministic pipeline, overlooking the diversity and complementary information available within large concept spaces. In this work, we introduce PluralCBM, a diversity-regularized joint-training framework for discovering semantically distinct yet comparably accurate CBMs within LLM-generated concept spaces. We evaluate the coverage and validity of the resulting concept spaces across two text classification tasks. Empirically, our method exhibits more semantically distinct decision-making rationales than existing baselines across four practical high-stakes tasks in medicine, finance, and content safety, allowing users to audit and steer model behavior.",
+    "publicationDate": "2026-12-02T03:17:01.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "LLM-Assisted Exploration of Equally Good Concept Bottleneck Models\nHaosen Shi\n1∗\n, Sichao Li\n2∗\n, Sai Ma\n3\n, Chudi Zhong\n4†\n1\nXi’an Jiaotong-Liverpool University\n2\nThe University of Sydney\n3\nThe Austr..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "LLM-Assisted Exploration of Equally Good Concept Bottleneck Models\nHaosen Shi\n1∗\n, Sichao Li\n2∗\n, Sai Ma\n3\n, Chudi Zhong\n4†\n1\nXi’an Jiaotong-Liverpool University\n2\nThe University of Sydney\n3\nThe Austr..."
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2206.10540",
+    "title": "Rethinking Symbolic Regression Datasets and Benchmarks for Scientific Discovery",
+    "abstract": "This paper revisits datasets and evaluation criteria for Symbolic Regression (SR), specifically focused on its potential for scientific discovery. Focused on a set of formulas used in the existing datasets based on Feynman Lectures on Physics, we recreate 120 datasets to discuss the performance of symbolic regression for scientific discovery (SRSD). For each of the 120 SRSD datasets, we carefully review the properties of the formula and its variables to design reasonably realistic sampling ranges of values so that our new SRSD datasets can be used for evaluating the potential of SRSD such as whether or not an SR method can (re)discover physical laws from such datasets. We also create another 120 datasets that contain dummy variables to examine whether SR methods can choose necessary variables only. Besides, we propose to use normalized edit distances (NED) between a predicted equation and the true equation trees for addressing a critical issue that existing SR metrics are either binary or errors between the target values and an SR model's predicted values for a given input. We conduct benchmark experiments on our new SRSD datasets using various representative SR methods. The experimental results show that we provide a more realistic performance evaluation, and our user study shows that the NED correlates with human judges significantly more than an existing SR metric. We publish repositories of our code and 240 SRSD datasets.",
+    "publicationDate": "2022-06-21",
+    "citations": 86
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/ssci50451.2021.9659860",
+    "title": "Symbolic regression for scientific discovery: an application to wind speed forecasting",
+    "abstract": "Symbolic regression corresponds to an ensemble of techniques that allow to uncover an analytical equation from data. Through a closed form formula, these techniques provide great advantages such as potential scientific discovery of new laws, as well as explainability, feature engineering as well as fast inference. Similarly, deep learning based techniques has shown an extraordinary ability of modeling complex patterns. The present paper aims at applying a recent end-to-end symbolic regression technique, i.e. the equation learner (EQL), to get an analytical equation for wind speed forecasting. We show that it is possible to derive an analytical equation that can achieve reasonable accuracy for short term horizons predictions only using few number of features.",
+    "publicationDate": "2021-12-05",
+    "citations": 40
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.knosys.2021.107077",
+    "title": "Probabilistic grammars for equation discovery",
+    "abstract": "Equation discovery, also known as symbolic regression, is a type of automated modeling that discovers scientific laws, expressed in the form of equations, from observed data and expert knowledge. Deterministic grammars, such as context-free grammars, have been used to limit the search spaces in equation discovery by providing hard constraints that specify which equations to consider and which not. In this paper, we propose the use of probabilistic context-free grammars in equation discovery. Such grammars encode soft constraints, specifying a prior probability distribution on the space of possible equations. We show that probabilistic grammars can be used to elegantly and flexibly formulate the parsimony principle, that favors simpler equations, through probabilities attached to the rules in the grammars. We demonstrate that the use of probabilistic, rather than deterministic grammars, in the context of a Monte-Carlo algorithm for grammar-based equation discovery, leads to more efficient equation discovery. Finally, by specifying prior probability distributions over equation spaces, the foundations are laid for Bayesian approaches to equation discovery.",
+    "publicationDate": "2021-04-27",
+    "citations": 83
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s10462-023-10622-0",
+    "title": "Interpretable scientific discovery with symbolic regression: a review",
+    "abstract": "Symbolic regression is emerging as a promising machine learning method for learning succinct underlying interpretable mathematical expressions directly from data. Whereas it has been traditionally tackled with genetic programming, it has recently gained a growing interest in deep learning as a data-driven model discovery tool, achieving significant advances in various application domains ranging from fundamental to applied sciences. In this survey, we present a structured and comprehensive overview of symbolic regression methods, review the adoption of these methods for model discovery in various areas, and assess their effectiveness. We have also grouped state-of-the-art symbolic regression applications in a categorized manner in a living review.",
+    "publicationDate": "2024-01-02",
+    "citations": 584
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2401.00282",
+    "title": "Deep Generative Symbolic Regression",
+    "abstract": "Symbolic regression (SR) aims to discover concise closed-form mathematical equations from data, a task fundamental to scientific discovery. However, the problem is highly challenging because closed-form equations lie in a complex combinatorial search space. Existing methods, ranging from heuristic search to reinforcement learning, fail to scale with the number of input variables. We make the observation that closed-form equations often have structural characteristics and invariances (e.g., the commutative law) that could be further exploited to build more effective symbolic regression solutions. Motivated by this observation, our key contribution is to leverage pre-trained deep generative models to capture the intrinsic regularities of equations, thereby providing a solid foundation for subsequent optimization steps. We show that our novel formalism unifies several prominent approaches of symbolic regression and offers a new perspective to justify and improve on the previous ad hoc designs, such as the usage of cross-entropy loss during pre-training. Specifically, we propose an instantiation of our framework, Deep Generative Symbolic Regression (DGSR). In our experiments, we show that DGSR achieves a higher recovery rate of true equations in the setting of a larger number of input variables, and it is more computationally efficient at inference time than state-of-the-art RL symbolic regression solutions.",
+    "publicationDate": "2023-05-01",
+    "citations": 67
+  },
+  {
+    "source": "openalex",
+    "id": "10.3847/1538-4357/ad014c",
+    "title": "Deep Symbolic Regression for Physics Guided by Units Constraints: Toward the Automated Discovery of Physical Laws",
+    "abstract": "Symbolic regression (SR) is the study of algorithms that automate the search for analytic expressions that fit data. While recent advances in deep learning have generated renewed interest in such approaches, the development of SR methods has not been focused on physics, where we have important additional constraints due to the units associated with our data. Here we present Φ-SO, a physical symbolic optimization framework for recovering analytical symbolic expressions from physics data using deep reinforcement learning techniques by learning units constraints. Our system is built, from the ground up, to propose solutions where the physical units are consistent by construction. This is useful not only in eliminating physically impossible solutions but also because the grammatical rules of dimensional analysis enormously restrict the freedom of the equation generator, thus vastly improving performance. The algorithm can be used to fit noiseless data, which can be useful, for instance, when attempting to derive an analytical property of a physical model, and it can also be used to obtain analytical approximations of noisy data. We test our machinery on a standard benchmark of equations from the Feynman Lectures on Physics and other physics textbooks, achieving state-of-the-art performance in the presence of noise (exceeding 0.1%) and show that it is robust even in the presence of substantial (10%) noise. We showcase its abilities on a panel of examples from astrophysics.",
+    "publicationDate": "2023-12-01",
+    "citations": 222
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/mind67540.2025.11351556",
+    "title": "Physics-Preserving Evolutionary Operators for Symbolic Regression",
+    "abstract": "Symbolic regression via Genetic Programming (GP) has gained popularity for its ability to produce interpretable, closed-form expressions that fit empirical data. However, conventional GP methods often generate expressions that violate fundamental physical principles or produce numerically unstable results, which significantly limits their applicability in scientific modeling. In this work, we propose a novel physics-informed symbolic regression framework that integrates physical laws into the evolutionary search process. Our method incorporates three key innovations: (1) a physics-augmented fitness function that penalizes violations of known physical constraints (e.g., conservation laws, dimensional balance), (2) physics-preserving genetic operators that ensure dimensional consistency and mathematical validity during crossover and mutation, and (3) a limited retry strategy that iteratively refines genetic variations to increase the probability of fitness improvement. Experimental results conducted on physical systems governed by classical mechanics and partial differential equations demonstrate that our method significantly outperforms existing approaches in terms of accuracy, physical consistency, and symbolic compactness. This work bridges the gap between data-driven symbolic modeling and physically consistent equation discovery, opening new avenues for interpretable machine learning in the scientific domain.",
+    "publicationDate": "2025-10-31",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/tnnls.2020.3017010",
+    "title": "Integration of Neural Network-Based Symbolic Regression in Deep Learning for Scientific Discovery",
+    "abstract": "Symbolic regression is a powerful technique to discover analytic equations that describe data, which can lead to explainable models and the ability to predict unseen data. In contrast, neural networks have achieved amazing levels of accuracy on image recognition and natural language processing tasks, but they are often seen as black-box models that are difficult to interpret and typically extrapolate poorly. In this article, we use a neural network-based architecture for symbolic regression called the equation learner (EQL) network and integrate it with other deep learning architectures such that the whole system can be trained end-to-end through backpropagation. To demonstrate the power of such systems, we study their performance on several substantially different tasks. First, we show that the neural network can perform symbolic regression and learn the form of several functions. Next, we present an MNIST arithmetic task where a convolutional network extracts the digits. Finally, we demonstrate the prediction of dynamical systems where an unknown parameter is extracted through an encoder. We find that the EQL-based architecture can extrapolate quite well outside of the training data set compared with a standard neural network-based architecture, paving the way for deep learning to be applied in scientific exploration and discovery.",
+    "publicationDate": "2020-08-28",
+    "citations": 331
+  },
+  {
+    "source": "openalex",
+    "id": "10.5281/zenodo.22993223",
+    "title": "Enhancing Scientific Discovery: A Critical Review and Extension of Physics-Guided LLM Agents for Symbolic Equation Inference",
+    "abstract": "The automated search for fundamental physical laws, known as Symbolic Regression (SR), faces an epistemological crisis as traditional methods struggle with combinatorial search space, and Large Language Models (LLMs) introduce the peril of discovery through memorization. This report provides a critical, exhaustive review of the emerging field of Physics-Guided LLM Agent frameworks, specifically analyzing KeplerAgent, LLM-SR, and SR-Scientist, and evaluating their performance against rigorous new benchmarks designed to test reasoning over recall. While these agents successfully utilize geometric and kinematic priors, a significant theoretical gap is identified: the exclusion of dynamic, thermodynamic constraints. To address this, we propose a novel extension—a Thermodynamic Multi-Agent System—that systematically incorporates non-equilibrium thermodynamic principles, such as Onsager reciprocity and entropy production inequalities, to guide the discovery of physically realizable laws in complex, dissipative systems. This approach aims to constrain the search space to the finite manifold of physical reality, promising a next frontier where AI does not just fit data but discovers causal, irreversible laws. Mamun, SM (2026) …………………………………………………………………………1 Enhancing Scientific Discovery: A Critical Review and Extension of Physics-Guided LLM Agents for Symbolic Equation Inference Also available on Academia.edu: https://www.academia.edu/attachments/131784540/download_file?s=portfolio",
+    "publicationDate": "2026-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/tevc.2026.3689815",
+    "title": "EvoSR-LLM: Evolutionary Symbolic Regression Guided by Large Language Models",
+    "abstract": "Mathematical equations describe fundamental laws across various disciplines, yet discovering concise and effective mathematical expressions from data remains a challenging task. Traditional symbolic regression methods often make limited use of the domain-specific prior knowledge, while large language model (LLM)-based symbolic regression approaches can more effectively utilize it. However, the existing LLM-based symbolic regression methods require substantial computational resources to generate equations while still suffering from low efficiency in producing effective ones. To address this issue, we propose EvoSR-LLM, a prompt-guided evolutionary search algorithm for equation discovery. EvoSR-LLM represents each equation as an individual composed of knowledge, insights, and code, integrating an evolutionary algorithm for iterative refinement. By leveraging an adaptive prompt mechanism, EvoSR-LLM constructs diverse prompts to guide the LLM in generating more effective equations. Experimental results demonstrate that EvoSR-LLM outperforms state-of-the-art symbolic regression baselines on 24 scientific benchmark problems, discovering equations with higher accuracy, stronger generalization, and lower complexity.",
+    "publicationDate": "2026-01-01",
+    "citations": 3
+  }
+]

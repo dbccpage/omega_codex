@@ -1,0 +1,182 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.20190",
+    "title": "Unsupervised Concept Discovery with Dirichlet Concept Diffusion Models",
+    "abstract": "We show that a generative model can discover concepts from data in an unsupervised setting while learning to generate. The Dirichlet Concept Diffusion Model (DCDM) embeds concept discovery into diffusion-based generation. DCDM learns concept centers and infers a Dirichlet distribution over them for each input. The resulting weighted center shapes the forward diffusion mean and reverse denoising process, so components are learned through the same evidence lower bound used to model the data. The method uses no class labels, attribute annotations, captions, pretrained text-to-image priors, or semantic concept supervision. Analysis shows how the formulation preserves concept-level information along diffusion paths and reduces denoising ambiguity, creating pressure for concept centers to capture stable modes. Experiments across diverse image domains show that the learned components form coherent prototypes, support interventions, and reflect recurring visual structure. Code is available at https://github.com/Yuchong-Geng/dcdm.",
+    "publicationDate": "2026-12-12T19:05:04.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Unsupervised Concept Discovery\nwith Dirichlet Concept Diffusion Models\nYuchong Geng Ao Tang\nSchool of Electrical and Computer Engineering\nCornell University\nIthaca, NY 14853\n{yg534, atang}@cornell.edu..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Unsupervised Concept Discovery\nwith Dirichlet Concept Diffusion Models\nYuchong Geng Ao Tang\nSchool of Electrical and Computer Engineering\nCornell University\nIthaca, NY 14853\n{yg534, atang}@cornell.edu..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.37608",
+    "title": "Thinking Like a Mathematician: Counterexample-Guided Bidirectional Reasoning for Mathematical Discovery",
+    "abstract": "As AI integrates into mathematical research, a major unresolved risk is the pursuit of intermediate goals that are either stronger than required by the theorem or too weak to support its conclusion. Mathematicians handle such impasses by reasoning forward from hypotheses and backward from the goal, testing proposed claims against counterexamples, and revising the goal when a route fails. Our agent workflow mirrors this practice, running the three modes concurrently and revising intermediate goals from independently checked findings. It answers Yukic's question with a sharp almost-sure transport law on the square, proves Le Gall's circle-packing conjecture, and proves positive measure for the volumes of field-free tori near axisymmetric vessels, as Grad conjectured. On nine previously solved Erd$ő$s problems it develops alternative proofs, extensions and conjectures, plus a half-density theorem for a Problem 5 variant. Recording why each goal changed, and what it rests on, turns automated research into reasoning that mathematicians can examine, understand and build on. This study is hopeful to provide a general paradigm for building mathematical research agents inspired by how mathematicians think and reason, and shed light on how to evaluate open-ended automated mathematical discovery beyond merely checking final-theorem correctness.",
+    "publicationDate": "2026-11-27T15:30:53.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ity theorem for a Problem 5 variant. Record-\ning why each goal changed, and what it rests on, turns automated research into reasoning that\nmathematicians can examine, understand and build on. This stu..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Thinking Like a Mathematician: Counterexample-Guided\nBidirectional Reasoning for Mathematical Discovery\nWeitao Huang\n1\n, Renzhen Wang\n1\n, Yichen Wu\n2\n, Deyu Meng\n1\n1\nXi’an Jiaotong University, Xi’an, ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.33966",
+    "title": "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models",
+    "abstract": "There are several approaches to AI-driven mathematical discovery. One of these involves the use of large language models (LLMs) to resolve well-specified conjectures via text-based reasoning, while another uses narrow models and interpretability for more open-ended, human-in-the-loop exploration using object-based mathematical data. The latter is limited in its ability to move beyond simple empirical pattern detection while the former is not well-designed for direct, open-ended exploration of large mathematical datasets. In this paper we introduce PatternMiner, a system that combines these two paradigms. In PatternMiner, an LLM agent generates mathematical datasets based on an initial broad question, trains narrow machine learning models on them, uses interpretability techniques to extract patterns from these trained models, and uses these patterns to formulate conjectures. Once an initial conjecture has been formulated, PatternMiner instructs the agent to search for counterexamples using calls to mathematical software. If a set of counterexamples can be found, these are used as feedback for conjecture refinement or another round of training and interpretability. The conjecture progressively evolves through this iterative sequence with the agent allowed to try to prove it at any point. We describe the results of applying PatternMiner to five well-known positivity problems in algebraic combinatorics. PatternMiner proves several new theorems related to Schubert positivity and projection, a character-row evaluation formula, a restricted version of the Kazhdan--Lusztig combinatorial invariance conjecture, and Schur positivity for a family of immanant coefficients. We end by analyzing the most common routes to conjecture generation that are used by PatternMiner in our case studies as well as documenting the most common failure modes.",
+    "publicationDate": "2026-11-25T08:30:13.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "PatternMiner: Automated Mathematical Discovery\nThrough LLM-Guided Training and Interpretation of Small\nModels\nMichael Ruofan Zeng, Junaid Hasan,\nXuanyu Yang, Emily Xia Meng zengrf@uw.edu\nUniversity of..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "PatternMiner: Automated Mathematical Discovery\nThrough LLM-Guided Training and Interpretation of Small\nModels\nMichael Ruofan Zeng, Junaid Hasan,\nXuanyu Yang, Emily Xia Meng zengrf@uw.edu\nUniversity of..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.28562",
+    "title": "OptScientist: Automated Discovery of Optimization Laws",
+    "abstract": "Many scientific phenomena are best understood as outcomes of underlying optimization problems, yet automated scientific discovery has largely focused on recovering equations that describe observed input-output patterns. We introduce OptScientist, a novel automated framework for discovering compact symbolic optimization laws directly from data. OptScientist comprises (i) a model that infers symbolic optimization problems by first learning to represent data as an optimization problem and then extracting its symbolic form, and (ii) an LLM agentic system embedding the model in a discovery process that integrates theoretical priors from scientific literature, discovers candidate laws, abstracts their underlying mechanisms, and suggests new data to collect. We first evaluate OptScientist on OptFeynman, a novel benchmark of 99 physics-derived optimization problems, where OptScientist recovers ground-truth laws for over 80% of the problems and remains robust to noisy contextual information, while substantially outperforming machine-learning, symbolic, and LLM-based model-discovery baselines. On human risky choice and central-bank monetary policy, OptScientist discovers compact symbolic optimization laws that achieve held-out predictive performance competitive with leading baselines, while using few parameters and substantially fewer tokens than LLM baselines. Overall, OptScientist extends automated scientific discovery to uncovering optimization laws that generate observed phenomena, enabling automated theory building across the physical, biological, behavioral, and social sciences.",
+    "publicationDate": "2026-10-20T17:23:40.000Z",
+    "votes": 17,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "OptScientist:\nAutomated Discovery of Optimization Laws\nMa ZhenYao\n∗ 1,2\n, Yue Liang\n1,3\n, and Jian-Qiao Zhu\n4\n1\nPlokerm AI Lab\n2\nXiamen University\n3\nUniversity of Tübingen\n4\nThe University of Hong Kon..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "OptScientist:\nAutomated Discovery of Optimization Laws\nMa ZhenYao\n∗ 1,2\n, Yue Liang\n1,3\n, and Jian-Qiao Zhu\n4\n1\nPlokerm AI Lab\n2\nXiamen University\n3\nUniversity of Tübingen\n4\nThe University of Hong Kon..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.gaseo-mathematical-formula-search",
+    "title": "GASEO Mathematical Formula Search: An Intent-Driven Mathematical Expression Retrieval and Dual-Channel Knowledge Discovery Architecture",
+    "abstract": "Mathematical knowledge is distributed across textbooks, academic papers, educational websites, technical documentation, digital libraries, and other online information resources. However, conventional text-oriented search generally treats mathematical expressions as textual fragments or relies on surrounding keywords, making it difficult for users to retrieve information based on the mathematical expression itself. Mathematical Information Retrieval (MIR) research has established important foundations for formula indexing, structural matching, semantic similarity, and mathematical document retrieval. Nevertheless, a unified user-facing architecture that connects formula-centered input, mathematical expression understanding, multi-purpose resource discovery, and intent-driven delivery within an integrated generative AI and search orchestration framework remains an important system-design direction.\n\nThis paper introduces Mathematical Formula Search (MFS) as a new GASEO extension and presents the world's first GASEO-integrated Mathematical Formula Search architecture that explicitly establishes mathematical expressions as first-class retrieval objects within an intent-driven dual-channel search and generation framework. The architecture allows users to submit mathematical formulas, equations, symbolic expressions, or images containing mathematical formulas. It identifies and interprets the mathematical expression itself rather than relying exclusively on surrounding textual keywords. Based on the recognized expression, the system can retrieve formula definitions, mathematical explanations, textbooks, academic papers, derivations, proof materials, worked examples, and practical applications. Its technical design combines multimodal formula input, mathematical expression recognition, symbolic normalization, structural representation, semantic and contextual matching, formula-level indexing, intent-aware retrieval, and adaptive result organization.\n\nThe proposed architecture distinguishes formula recognition from mathematical interpretation and distinguishes mathematical expression similarity from document relevance. It supports exact formula retrieval, structural similarity retrieval, subexpression retrieval, generalized formula retrieval, semantic retrieval, and context-assisted retrieval. It further integrates these capabilities into GASEO's unified natural-language entry point, intent-driven execution routing, uncertainty-aware hybrid execution, user-controlled operating modes, and Adaptive Search–Generation Allocation (ASGA).\n\nThe architecture preserves GASEO's independent Generation Channel and Resource Channel. The Generation Channel independently delivers formula explanations, derivations, conceptual analyses, and synthesized mathematical answers. The Resource Channel independently delivers original textbooks, academic papers, webpages, digital-library records, mathematical references, and other accessible resources containing the target or related expressions. The two channels can operate together without substituting for one another, and the primary output is selected according to user intent.\n\nThe two ChatGPT product-interface screenshots recorded on December 8, 2026, document product functions that are identical or highly similar to GASEO's unified interaction, intent-driven coordination of generative answers and web search, and coordinated Generation Channel / Resource Channel delivery architecture at the level of observable user-facing functionality. This paper extends the GASEO architecture with mathematical expression-centered retrieval as a dedicated technical capability, establishing an integrated approach to mathematical formula discovery, mathematical knowledge access, and original-resource delivery.",
+    "publicationDate": "2026-12-18T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "GASEO Mathematical Formula Search: An Intent-\nDriven Mathematical Expression Retrieval and Dual-\nChannel Knowledge Discovery Architecture\nJincheng Zhang\n*1\n1 \nIndependent Researcher\nzjc1639834588@gmai..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...cal Formula Search: An Intent-\nDriven Mathematical Expression Retrieval and Dual-\nChannel Knowledge Discovery Architecture\nJincheng Zhang\n*1\n1 \nIndependent Researcher\nzjc1639834588@gmail.com\nAbstract...."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.02224",
+    "title": "Evaluating and Improving Concept Prediction Models for Histopathological Discovery",
+    "abstract": "Histopathology models predict molecular alterations, patient outcomes, and treatment responses with remarkable accuracy. Although interpretability techniques can expose image regions relevant to the model predictions, translating such visual information into human-interpretable biomarkers remains challenging. A promising approach is to use a contrastive vision-language model (VLM) with a pathology-specific concept bank to predict the presence of pre-defined concepts in relevant image patches. To evaluate this approach, we introduce a new concept prediction benchmark called HistoConceptBench and assess three VLMs. Our analysis suggests that concept co-activation connected to the geometry of the image embedding space is a major barrier to reliable discovery. We then explore methods to improve concept prediction and find that combining finetuning with sparsification enhances concept predictability at low co-activation. Finally, we demonstrate the potential of improved concept prediction models for (re-)discovering diagnostic and survival-associated biomarkers. We make our benchmark available at: https://github.com/microsoft/HistoConceptBench.",
+    "publicationDate": "2026-12-01T17:04:12.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Evaluating and Improving Concept Prediction Models\nfor Histopathological Discovery\nJulius Hense\n1,2,∗ \nDaniel Coelho de Castro\n3 \nShruthi Bannur\n3\nFarnoush Rezaei Jafari\n1,2,∗ \nDaniel Shao\n5,∗ \nEric Z..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Evaluating and Improving Concept Prediction Models\nfor Histopathological Discovery\nJulius Hense\n1,2,∗ \nDaniel Coelho de Castro\n3 \nShruthi Bannur\n3\nFarnoush Rezaei Jafari\n1,2,∗ \nDaniel Shao\n5,∗ \nEric Z..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.40324",
+    "title": "Cogentic: Multi-Agent Orchestration for Automated Proof Discovery",
+    "abstract": "We present Cogentic, a multi-agent harness for automated proof discovery on open research problems. While frontier language models can generate strong mathematical ideas in a single shot, single-shot generation is often insufficient for open problems that require exploring multiple competing conjectures, overcoming subtle technical obstructions, and retaining intermediate progress over a long horizon. Cogentic addresses these challenges through an iterative prove-verify loop in which an orchestrator allocates a population of independent provers across distinct proof directions, subjects their output to adversarial verification by several specialized components, and promotes confirmed intermediate results into a persistent verified ledger that later rounds build on. The harness is designed to be able to solve research-level math and theoretical computer science problems. Using either Gemini 3.1 Pro or an early version of Gemini 4 Argon as the base model, Cogentic produced novel results on open problems across online learning, auction theory, and mechanism design. Each result was independently verified by domain experts and is developed in full in companion papers. We list these results, and new ones as they are verified, at this https URL .",
+    "publicationDate": "2026-09-30T17:55:22.000Z",
+    "votes": 36,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "2026-10-01\nCogentic: Multi-Agent Orchestration for\nAutomated Proof Discovery\nYang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas and Di Wang\nGoogle Research\nWe pr..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...mated proof discovery on open research problems.\nWhile frontier language models can generate strong mathematical ideas in a single shot, single-shot\ngeneration is often insufficient for open problems ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.37190",
+    "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+    "abstract": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and validation of a hybrid AI platform that integrates image preprocessing, LLM-based criteria generation, and an AI grader capable of assigning partial scores without using reference solutions. Experimental evaluation on 192 solution-expert score pairs from 60 applicants demonstrates substantial agreement between AI and expert assessments (Q = 85.9%, $\\kappa = 0.815$). A systematic underestimation bias (-9.9%) is identified and attributed to stricter adherence to criteria, which can be mitigated by calibrating grading rules in advance. The proposed system offers a viable path toward reducing routine grading workload while achieving consistency with expert judgments in this experimental setting.",
+    "publicationDate": "2026-12-22T14:40:04.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Hybrid AI Platform for Automated Grading of\nHandwritten Mathematical Solutions \n⋆\nMaxim Pugachev, Kristina Popova, Ilya Karsakov, and Mikhail Semenov\nSirius University of Science and Technology,\nScien..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Hybrid AI Platform for Automated Grading of\nHandwritten Mathematical Solutions \n⋆\nMaxim Pugachev, Kristina Popova, Ilya Karsakov, and Mikhail Semenov\nSirius University of Science and Technology,\nScien..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.02829",
+    "title": "ProtoCDisco: Unsupervised Concept Discovery using Foundation Model Representations",
+    "abstract": "Visual concept discovery aims to identify recurring visual patterns in data, providing a structured vocabulary for describing visual content. However, in learned representations, concepts are not explicitly defined: they remain hidden within high-dimensional features, without clear structure. Existing approaches attempt to uncover such concepts through post-hoc discovery methods, supervised prototype-based models, or clustering-based approaches, but typically struggle to simultaneously achieve spatial precision, unsupervised discovery, and semantic consistency across images. We propose ProtoCDisco, a framework that discovers visual concepts from foundation model representations without supervision. Our method learns a set of prototype anchors in a structured feature space, yielding precise concepts that are spatially coherent (consistently localized across images), distinct (minimally overlapping), and complete (preserving the backbone's discriminative power). Across diverse datasets and backbones, our concepts achieve competitive classification-probing performance while substantially improving coherence and distinctness. A 75-participant study evaluating 2,000 concepts on CUB-200 finds significantly higher ratings for semantic consistency, spatial focus, and interpretability for ProtoCDisco, with greater inter-rater agreement than baselines.",
+    "publicationDate": "2026-12-01T22:03:14.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint\nProtoCDisco: Unsupervised Concept Discovery using Foundation Model\nRepresentations\nZhicheng Guo Maximillian Machado Jon Donnelly Cynthia Rudin\nDuke University\nzhicheng.guo@duke.edu, maximilli..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint\nProtoCDisco: Unsupervised Concept Discovery using Foundation Model\nRepresentations\nZhicheng Guo Maximillian Machado Jon Donnelly Cynthia Rudin\nDuke University\nzhicheng.guo@duke.edu, maximilli..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.15820",
+    "title": "AlgoEvo: Self-Evolving Agentic Search for Automated Algorithm Discovery",
+    "abstract": "Large language models have advanced automated algorithm discovery by synthesizing executable code, but existing frameworks trap them in rigid search pipelines with pre-defined control flows. This limitation restricts adaptive reasoning, blocks cross-paradigm transfer, and overlooks richer execution feedback. To bridge this gap, we introduce an end-to-end framework, AlgoEvo, a unified agentic architecture that transforms automated algorithm discovery into an interactive, knowledge-accumulating process. An autonomous agent dynamically inspects, diagnoses, and edits code based on runtime feedback. A design skill hub decouples paradigm-specific knowledge from the core discovery engine, allowing a unified workflow to seamlessly handle single-heuristic, multi-objective, and multi-component design. Meanwhile, a hierarchical experience bank organizes search trajectories into a task-level tree to guide exploration and consolidates cross-task patterns into reusable skills. Across six representative benchmark tasks, AlgoEvo reaches state-of-the-art performance with as little as 7% of the evaluation budget and reduced token consumption, demonstrating strong intra-task accumulation, cross-task transfer, and the ability to reproduce or exceed the strongest existing methods through flexible skill activation.",
+    "publicationDate": "2026-09-14T16:24:27.000Z",
+    "votes": 46,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint\nALGOEVO: SELF-EVOLVING AGENTIC SEARCH FOR\nAUTOMATED ALGORITHM DISCOVERY\nJunhao Qiu\n1\n, Qinglong Hu\n1\n, Ji Cheng\n1\n, Xialiang Tong\n2\n, Liyong Lin\n3\n, Qingfu Zhang\n1\n1\nDepartment of Computer Sc..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint\nALGOEVO: SELF-EVOLVING AGENTIC SEARCH FOR\nAUTOMATED ALGORITHM DISCOVERY\nJunhao Qiu\n1\n, Qinglong Hu\n1\n, Ji Cheng\n1\n, Xialiang Tong\n2\n, Liyong Lin\n3\n, Qingfu Zhang\n1\n1\nDepartment of Computer Sc..."
+      }
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.04180",
+    "title": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
+    "abstract": "E-graph extraction requires an acyclic program, yet equality saturation naturally introduces cycles. Existing extractors either enforce acyclicity at additional solving cost or break cycles heuristically, potentially discarding optimal solutions. We show that not all e-graph cycles are equal. Some cycles can be eliminated losslessly by removing e-nodes that are intrinsically unrealizable (local-dead) or cannot participate in any legal extraction of the designated root (root-context-dead). The remaining cycles encode incompatible dependency orders among individually legal extractions, a property we call topological choice freedom. Breaking any such residual cycle through e-node deletion necessarily sacrifices a legal extraction. We formalize this distinction by establishing a bijection between legal DAG extractions and inclusion-minimal B-hyperpaths in a directed B-hypergraph, reducing dead-node identification to established hypernetwork problems. Local-dead e-nodes can be identified in polynomial time, while exact root-context analysis takes linear time on acyclic e-graphs but is NP-hard in general. Exhaustive validation on 1062 small e-graphs confirms that semantic pruning preserves every legal extraction. Across the 87 real e-graphs from the XEG evaluation, local-dead removal eliminates 8.2% of all e-nodes, and lossless pruning makes 12 of the 70 cyclic e-graphs entirely acyclic. Our implementation is publicly available at https://github.com/ZenuSunB/Eclear.git.",
+    "publicationDate": "2026-12-02T17:06:26.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles\nfor Extraction\nBin Sun\nState Key Lab of Processors, Institute\nof Computing Technology, Chinese\nAcademy of Sciences\nBeijing, China\nUnivers..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles\nfor Extraction\nBin Sun\nState Key Lab of Processors, Institute\nof Computing Technology, Chinese\nAcademy of Sciences\nBeijing, China\nUnivers..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.36662",
+    "title": "CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction",
+    "abstract": "Knowledge-graph-based retrieval-augmented generation relies on an LLM extractor to build a graph index, the quality of which directly governs retrieval effectiveness and storage efficiency. Yet existing methods supervise the extractor only through downstream QA accuracy. This sparse, end-to-end signal cannot diagnose whether failures arise from insufficient semantic coverage or from redundant extractions that introduce noise into retrieval. We introduce CoverKG, a framework that characterizes index quality through two complementary objectives, namely coverage and compactness, and converts this characterization into a construction-time training signal that can be computed for every source chunk and used to optimize the extractor with reinforcement learning. Coverage aligns the source sentences with the extracted graph elements to pinpoint missing semantics at the sentence level. Compactness evaluates each element's marginal contribution relative to the other elements in the same extraction, directly penalizing redundancy. A composite reward balancing both objectives drives policy optimization. The framework is readily applicable to the graph construction stage of various graph-based RAG systems. Experiments across multiple graph-based RAG pipelines and QA benchmarks show that, even under the same downstream evaluation protocol as prior work, extractors trained with CoverKG consistently achieve higher accuracy with more compact graph indices, demonstrating that per-chunk, dual-objective supervision at index construction time yields both more effective retrieval and more efficient storage.",
+    "publicationDate": "2026-12-22T09:48:12.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... University of China, Suzhou, China\n∗\nEqual contribution. \n†\nCorresponding author.\nABSTRACT\nKnowledge-graph-based retrieval-augmented generation relies on an LLM extrac-\ntor to build a graph index, th..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "COVERKG: COVERAGE AND COMPACTNESS DUAL\nREWARDS FOR KNOWLEDGE GRAPH EXTRACTION\nWenzhuo Fan\n1,2,∗ \nXintong Li\n2,∗ \nYaoze Zhang\n1 \nQinyuan Qin\n1 \nGaopeng Wang\n3\nYao Zhu\n4 \nBotian Shi\n1 \nChunlong Huang\n2,..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.31887",
+    "title": "Efficient Extraction for Effectful E-Graphs",
+    "abstract": "Egraphs have enabled recent advances in program optimization, synthesis, and verification, yet remain difficult to apply to effectful programs whose memory and I/O operations must respect execution order. Existing effect-aware extraction algorithms rely on integer linear programming (ILP) and dominate total runtime.\nWe introduce Statewalk DP, a new extraction algorithm that enforces effect ordering efficiently without external solvers. We prove that finding any effect-safe extraction is NP-complete, but show that Statewalk DP is tractable in statewalk width, a parameter that measures the complexity of dataflow interactions among effects. In practice, statewalk width generally remains small, enabling Statewalk DP to achieve order-of-magnitude speedups over ILP extraction while producing programs comparable to LLVM across our benchmarks. We implement the algorithm in eggcc, a prototype egraph-based compiler for imperative Bril programs and demonstrate that effect-aware extraction is no longer a bottleneck.",
+    "publicationDate": "2026-09-25T18:25:36.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Efficient Extraction for Effectful E-graphs\nOLIVER FLATT, University of Washington, USA\nANJALI PAL, University of Washington, USA\nYIHONG ZHANG, University of Washington, USA\nRYAN TJOA, University of W..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Efficient Extraction for Effectful E-graphs\nOLIVER FLATT, University of Washington, USA\nANJALI PAL, University of Washington, USA\nYIHONG ZHANG, University of Washington, USA\nRYAN TJOA, University of W..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.03503",
+    "title": "E-WL: Sampling-Free Uncertain Graph Embeddings",
+    "abstract": "Edges in many real-world graphs carry existence probabilities, and evaluating structural queries over such uncertain graphs is #P-hard under Possible World Semantics (PWS). We ask whether a single fixed-length vector can serve as a whole-graph surrogate for learning over uncertain graph collections, and present Sketch-EWL, a closed-form, training-free, and inductive embedding that requires no possible-world enumeration. Its core, Expected-WL (E-WL), augments the Weisfeiler--Lehman test with the closed-form mean and variance of neighborhood label counts in linear time. We prove these are the exact first two PWS moments of the label counts with node labels fixed across possible worlds, that the variance channel strictly refines the mean-only scheme, and that topology-only embeddings are provably blind to uncertainty. A deterministic count-sketch then compresses the E-WL tokens into a fixed-length, training-free vector, whose guarantees carry end-to-end. Empirically, Sketch-EWL attains ARI 0.97-1.00 on uncertainty-driven clustering where Graph2Vec is at chance, runs three orders of magnitude faster than sampling 100 possible worlds while achieving nearly double the ARI, attains the highest mean accuracy on all four real-world brain-connectivity datasets (up to 84.8% accuracy and 0.941 AUC) and, across 137 real graphs as large as 106M edges or 59M nodes, runs at a 1.72x median slowdown over standard WL. The same E-WL features can further augment message-passing GNNs, yielding accuracy gains in some settings.",
+    "publicationDate": "2026-12-02T09:44:17.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...nder Possible World Semantics (PWS). We ask whether a single\nfixed-length vector can serve as a whole-graph surrogate for learn-\ning over uncertain graph collections, and present Sketch-EWL, a\nclosed-..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...esses 𝑐 (𝐺)\ninto a fixed-length vector with a linear sketch.\nProblem statement. We generalize whole-graph embeddings to\nthe uncertain setting: map a distribution over graphs (encoded as\nan uncertain..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.12507",
+    "title": "PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison",
+    "abstract": "Phase diagrams are fundamental to alloy development, providing essential knowledge of phase stability and transformation pathways across composition and temperature. Yet, despite their central role in materials science, a substantial body of phase-equilibrium knowledge remains embedded in archival images, limiting its accessibility to data-driven materials research. Here, we introduce PhaseGraph, a physics-informed graph framework for the automated extraction, representation, and comparison of binary alloy phase diagrams. By encoding the physical organization of phase regions in graph construction and validating the extracted structures against controlled geometric benchmarks and expert-labelled references, PhaseGraph transforms phase-diagram images into machine-readable representations that preserve the organization and relationships of phase regions. Applied to 96 Al- and Ni-based binary phase diagrams, the framework enables quantitative structural comparison and retrieval within alloy collections without requiring explicit phase-name correspondence. Expert validation demonstrates reliable phase-region enumeration, while graph representations quantify connectivity, path-distance distributions, and node heterogeneity to provide a consistent basis for comparing systems of different structural complexity. As a downstream task, graph size is associated with tabulated mixing enthalpy in both collections and distinguishes negative from nonnegative mixing enthalpies, showing that structure recovered from images carries thermodynamic information. Beyond automated image analysis, PhaseGraph unlocks the structural data value of archival phase diagrams, providing reusable inputs for materials discovery and inverse alloy-design workflows.",
+    "publicationDate": "2026-12-08T05:36:05.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "PhaseGraph: Unlocking Materials Knowledge\nfrom Archival Phase Diagrams through Graph\nExtraction and Structural Comparison\nYuanhao Li\n1,†\n, Keyuan Lai\n1,2,†\n, Weixiang Ben\n3\n, Taiwu Yu\n1\n, Yiqi Wang\n1\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...nd node hetero-\ngeneity to provide a consistent basis for comparing systems of different structural complexity.\nAs a downstream task, graph size is associated with tabulated mixing enthalpy in both\nco..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.18457",
+    "title": "On the Computational Complexity of Explaining Graph Neural Networks",
+    "abstract": "We study the computational complexity of local post-hoc explanations for graph classification using Graph Neural Networks (GNNs). These explanations clarify why a GNN predicts a label on a given graph. Explaining these predictions is key to their safe deployment and can enable scientific knowledge discovery. Factual explanations highlight a subgraph that suffices for the prediction, and counterfactual explanations identify a minimal change that flips it. We use computational complexity to analyse these explanations. We make three key contributions. First, we formalise computational problems that capture factual and counterfactual GNN explanations. Second, we fully characterise their computational complexity. Our complexity analysis treats the GNN as fixed, rather than as part of the input, and establishes hardness even in this setting. Third, we show that for fixed bounded GNNs, these problems are fixed-parameter tractable on bounded-treewidth graphs. Our results give a systematic basis for comparing different types of GNN explanations and establish tractability for practically relevant graph classes.",
+    "publicationDate": "2026-12-11T12:57:08.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint\nOn the Computational Complexity of\nExplaining Graph Neural Networks\nChristoph Sandrock\n∗\nTU Wien, Vienna, Austria\nchristoph.sandrock@tuwien.ac.at\nThomas Gärtner\nTU Wien, Vienna, Austria\nthoma..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...\nstructural parameters such as treewidth. We make three main contributions:\nTable 1: Summary of our complexity results for bounded AC-GNNs with a final bounded readout\nlayer. Membership holds for all ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.01462",
+    "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
+    "abstract": "Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined to effective, ineffective and aggravating; each record quotes the corresponding original sentence verbatim so that it can be traced back manually. The 4232-character diary is split at paragraph boundaries into 6 chunks, each of which is sent to the cloud-based Doubao LLM to output a JSON array; the whole extraction takes 43 s and yields 127 records. The records are then written into the Neo4j graph database with MERGE statements, forming a knowledge graph of 103 nodes and 127 relationships. The results show that a colloquial treatment diary can be converted, through information extraction with a general-purpose LLM, into a visualizable and queryable knowledge graph.",
+    "publicationDate": "2026-12-01T10:15:53.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "1\nFrom Treatment Diary of Frozen Shoulder to Knowledge Graph:\nLLM-Based Information Extraction\nLeye Zhang\n1\n，Shijiao Tang\n1,*\n，Hongjun Zhang\n2\n（1. Nanjing Audit University Jinshen College, Nanjing, 21..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...nclusion quickly”[2].\nThe most critical step in building a knowledge graph from text is information extraction (IE). The language\nunderstanding capability of today’s large language models (LLMs) is al..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.13276",
+    "title": "E-ALS: Approximation-Potential-Aware E-Graph Rewriting for Approximate Logic Synthesis",
+    "abstract": "Approximate logic synthesis (ALS) improves circuit power, performance, and area by trading exact correctness for bounded functional error. However, existing structural ALS methods largely overlook structural bias: even functionally equivalent netlists can expose markedly different approximation opportunities and lead to substantially different outcomes under the same downstream ALS flow. Our experiments show that this effect can induce final area gaps of up to 42.77%. To unlock this opportunity, we propose E-ALS, an e-graph-based framework for approximation-aware structural search. E-ALS combines Function-Reduced Saturation, an ALS-coupled surrogate, search-based extraction, and budget-guided refinement to identify approximation-friendly equivalent structures. Experiments on well-established arithmetic and logic benchmarks show that E-ALS achieves additional area reductions of 3.2 and 7.0 percentage points under maximum Hamming-Distance and Error-Distance constraints, respectively. Code is available in this https URL.",
+    "publicationDate": "2026-09-08T02:17:39.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "E-ALS: Approximation-Potential-Aware E-Graph Rewriting for\nApproximate Logic Synthesis\nBin Sun\n1,2\n, Jianan Mu\n1\n, Jiaxi Zhang\n4\n, Rengang Zhang\n1,2\n, Zhiteng Chao\n1\n, Jing Ye\n1,2,3\n, Huawei Li\n1,2,3\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ructural search. E-ALS combines Function-Reduced Saturation,\nan ALS-coupled surrogate, search-based extraction, and budget-\nguided refinement to identify approximation-friendly equivalent\nstructures. ..."
+      }
+    ]
+  }
+]

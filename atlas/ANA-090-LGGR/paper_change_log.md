@@ -293,6 +293,20 @@ This note does not mint a DOI. The DOI remains `10.5281/zenodo.22882042`.
 
 - Created the package change log and initial finite-model description.
 
+### 2027-01-01 — foundation pass IV return-audit correction
+
+- Section 4.1 of the manuscript named the opened owner of the
+  pairwise-versus-global obstruction as
+  `experiments/ana_000_to_cog_war_asi/lean4/PairwiseGlobalObstruction.lean`.
+  That path does not exist in the current tree; the experiments folders were
+  renamed after the volume was written. The file now lives at
+  `experiments/002_cognitive_warfare_and_asi/lean4/PairwiseGlobalObstruction.lean`,
+  and the three theorems the section names (`pairs_satisfiable`,
+  `singleton_projections_full`, `no_global_assignment`) are declared there
+  (lines 14, 20 and 30 at the revision checked). The manuscript path is
+  corrected to the current one. The historical entry above (version 1.3.2)
+  keeps the path as written at the time. No claim, status or theorem changed.
+
 <a name="volume-iii"></a>
 
 ## Volume III — A Finite Evaluator Overlay Across Six System Roles
