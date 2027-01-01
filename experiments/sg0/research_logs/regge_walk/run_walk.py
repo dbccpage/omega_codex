@@ -17,8 +17,10 @@ ROOT = HERE.parents[3]
 ROUNDS = HERE / "rounds"
 MODEL = "deepseek/deepseek-v4.1-flash-1214"
 MAX_CALLS = 30
-BUDGET_USD = 0.20
-MAX_TOKENS = 32000
+BUDGET_USD = 100.0  # operator lifted the USD 0.20 cap on request; max_tokens is still bounded
+MAX_TOKENS = 393216  # model max_completion_tokens per OpenRouter /models
+PRICE_PER_TOKEN_UPPER = 0.25e-6
+RESUME_FROM = 7
 LEDGER_CAP = 6000
 
 HEADER = """You are playing the Anomalon Symbol Game.
@@ -80,11 +82,11 @@ def key() -> str:
     raise SystemExit("no OPENROUTER_API_KEY")
 
 
-def call(api_key: str, prompt: str):
+def call(api_key: str, prompt: str, max_tokens: int):
     body = json.dumps({
         "model": MODEL,
         "messages": [{"role": "user", "content": prompt}],
-        "max_tokens": MAX_TOKENS,
+        "max_tokens": max_tokens,
         "reasoning": {"effort": "high"},
         "usage": {"include": True},
     }).encode()
@@ -124,7 +126,27 @@ def main():
     task = RW001_TASK
     spent, bad = 0.0, 0
     summary = []
-    for n in range(1, MAX_CALLS + 1):
+    start = 1
+    if RESUME_FROM > 1:
+        old = json.loads((HERE / "summary.json").read_text(encoding="utf-8"))
+        prior = [r for r in old["rounds"] if r.get("cost") is not None and int(r["round"][3:]) < RESUME_FROM]
+        summary = list(prior)
+        spent = sum(float(r["cost"]) for r in old["rounds"] if r.get("cost") is not None)
+        trunc = ROUNDS / f"RW-{RESUME_FROM:03d}"
+        if trunc.exists():
+            trunc.rename(ROUNDS / f"RW-{RESUME_FROM:03d}_length_truncated_run1")
+        for k in range(1, RESUME_FROM):
+            rec = json.loads((ROUNDS / f"RW-{k:03d}" / "record.json").read_text(encoding="utf-8"))
+            ledger.append({"round": f"RW-{k:03d}", "line": str(rec.get("ledger_line", ""))[:300],
+                           "move_class": rec.get("move_class"), "lift": (rec.get("selected_lift") or {}).get("name")})
+            for o in rec.get("operads") or []:
+                operads[str(o.get("name"))] = {x: str(o.get(x))[:200] for x in ("name", "scope", "open_obligations")} | {"from": f"RW-{k:03d}"}
+            for a in rec.get("antibodies") or []:
+                antibodies[str(a.get("name"))] = {x: str(a.get(x))[:200] for x in ("name", "scope", "open_obligations")} | {"from": f"RW-{k:03d}"}
+            obligations.extend(str(x)[:200] for x in rec.get("open_obligations") or [])
+            task = str(rec["next_prompt"])[:2500]
+        start = RESUME_FROM
+    for n in range(start, MAX_CALLS + 1):
         rid = f"RW-{n:03d}"
         carried = (
             "COMPACT LEDGER (full records preserved on disk, not resent):\n" + (ledger_text(ledger) or "(empty: first round)")
@@ -137,7 +159,7 @@ def main():
         d.mkdir(exist_ok=True)
         (d / "prompt.txt").write_text(prompt, encoding="utf-8")
         try:
-            raw, lat = call(api_key, prompt)
+            raw, lat = call(api_key, prompt, max(1000, min(MAX_TOKENS, int((BUDGET_USD - spent) / PRICE_PER_TOKEN_UPPER))))
         except Exception as exc:  # no retry
             (d / "error.txt").write_text(repr(exc)[:2000], encoding="utf-8")
             summary.append({"round": rid, "stop": f"transport error {type(exc).__name__}"})

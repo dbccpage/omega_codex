@@ -1,0 +1,135 @@
+{
+ "round": "RW-010",
+ "selected_lift": {
+  "name": "SELECTED-LIFT: SubdivisionCoboundaryOrbitRepresentation",
+  "obstruction": "A canonical signed split of a subdivided edge can fail edgewise divisibility by the primitive normalization factor 6 even though a vertex coboundary supplies an integral primitive representative; a broken face can also have nonzero boundary modulo m.",
+  "structure": "One formal intermediate vertex w, two directed edges replacing a1 with sum-preserving boundary, and consideration of the full integer vertex-coboundary orbit; face coefficients are transported uniformly under subdivision.",
+  "retained": "Cycle sums (12,18,30), integral edge-chain boundary, raw versus primitive normalization, canonical versus orbit divisibility, and broken-face evaluation orbits.",
+  "obligation": "Verify that edgewise d-divisibility after a coboundary is equivalent to all cycle sums being zero mod d, and verify that distributed subdivision leaves the broken-face boundary and evaluation unchanged while restricting to 12Z under divisibility-preserving coboundaries.",
+  "cost": "Adds one vertex and one edge to the finite graph; no higher cell, metric, or physical structure is added.",
+  "assumptions": [
+   "A sum-preserving subdivision replaces coefficient k on a1 by k on each segment of the two-edge path.",
+   "Vertex coboundaries act by t(head)-t(tail) on directed edges.",
+   "Signed integer split values are permitted.",
+   "Face incidences are transported uniformly unless a localized break is explicitly introduced.",
+   "Modular tests use the ring Z/m."
+  ]
+ },
+ "alternative_lifts": [
+  {
+   "name": "CanonicalSplitOnly",
+   "why_not_selected": "It rejects splits such as (3,9) and (-2,14) as non-integral although a single intermediate-vertex coboundary gives (0,12), so it confuses presentation with orbit invariant."
+  },
+  {
+   "name": "UnsubdividedEdgeOnly",
+   "why_not_selected": "It preserves cycle sums but cannot test segment-by-segment divisibility or the difference between canonical and coboundary realizations."
+  },
+  {
+   "name": "AdjoinTorsionColumnBeforeComparison",
+   "why_not_selected": "It changes rank and H1 before the c6/c7 deletion comparison is complete and costs an unnecessary face at this stage."
+  }
+ ],
+ "new_terms": [
+  "double-flip broken boundary orbit",
+  "canonical-versus-orbit edgewise d-integrality",
+  "closure-preserving torsion column T_k",
+  "literal-deletion versus zero-slot H2 convention",
+  "restricted edgewise-divisible coboundary suborbit"
+ ],
+ "claims": [
+  {
+   "id": "RW010-C1",
+   "status": "CHECKED",
+   "text": "For E=(-2,2,1,-1,-1,-1), partial_1 E=2v0-4v1+2v2, so closure mod m survives among the tested moduli only at m=2."
+  },
+  {
+   "id": "RW010-C2",
+   "status": "CHECKED",
+   "text": "phi(E)=-36 and the evaluation orbit under all vertex coboundaries is -36+2Z; modulo even m it is the even-residue class, and modulo odd m it is all of Z/m."
+  },
+  {
+   "id": "RW010-C3",
+   "status": "PROVED",
+   "text": "For the subdivided edge, edgewise 6-divisibility in some coboundary representative holds iff all cycle sums are 0 mod 6; with x+y=12,18,30 this holds for every integer split."
+  },
+  {
+   "id": "RW010-C4",
+   "status": "CHECKED",
+   "text": "Of the five tested splits (6,6),(3,9),(0,12),(-6,18),(-2,14), only those with x divisible by 6 pass the canonical /6 test, while all five pass the orbit test."
+  },
+  {
+   "id": "RW010-C5",
+   "status": "CHECKED",
+   "text": "Uniform transport of the broken face to the subdivided edge leaves its evaluation at -36 and its boundary orbit at -36+2Z; restricting to edgewise-divisible representatives restricts the evaluation orbit to -36+12Z."
+  },
+  {
+   "id": "RW010-C6",
+   "status": "CHECKED",
+   "text": "Literally deleting c7 gives L=P, SNF (1,1,0), H1=Z, H2 rank 5; deleting c6 gives L=Z3, SNF (1,1,1), H1=0, H2 rank 4. Retaining a zero column adds one to both H2 ranks."
+  },
+  {
+   "id": "RW010-C7",
+   "status": "PROVED",
+   "text": "Ordinary duplication of a retained face does not change image lattice, nonzero SNF factors, saturation, H1, or cohomological exactness; it increases H2 rank by one per genuinely added duplicate cell."
+  },
+  {
+   "id": "RW010-C8",
+   "status": "CHECKED",
+   "text": "The closed column T_k=(k,0,0) adjoined after deleting c7 yields SNF (1,1,k), saturation index k, and H1=Z_k for k>1; T_1 restores H1=0."
+  },
+  {
+   "id": "RW010-C9",
+   "status": "CHECKED",
+   "text": "After deleting c7, raw exactness modulo the tested m occurs for {2,3,4,5,6,12,20,30} and primitive exactness only for {5}; after deleting c6, raw exactness occurs for every tested m and primitive exactness for all odd m {3,5,7,9,25}."
+  },
+  {
+   "id": "RW010-C10",
+   "status": "PROVED",
+   "text": "After deleting c7 and adding T_k, raw exactness is governed by gcd(m,k)|30 for odd m and gcd(m/2,k)|30 for even m; primitive exactness fails for even m and for odd m requires gcd(m,k)|5."
+  },
+  {
+   "id": "RW010-C11",
+   "status": "CHECKED",
+   "text": "The round contains pure R1, pure R2, both, and neither operations, so R1/R2 neither collapse nor partition every recorded operation unless certification/refusal is independently ruled in or out."
+  },
+  {
+   "id": "RW010-C12",
+   "status": "UNRESOLVED",
+   "text": "It remains undecided whether certification/refusal and literal face deletion are permanent additional move classes or only higher-order obligations."
+  }
+ ],
+ "countermodels": [
+  "E demonstrates that raw face evaluation 0 mod m does not imply closure mod m: at m=3 the raw evaluation is 0 while partial_1 E=(2,2,2,0) is nonzero.",
+  "The split (3,9) is a counterexample to inferring failure of orbit edgewise /6 integrality from failure in the canonical split; t_w=-3 gives (0,12).",
+  "T_2 shows that rank restoration alone does not eliminate torsion: rank becomes 3 but H1=Z_2, not 0.",
+  "Duplicating retained faces changes H2 but provides a counterexample to any claim that SNF or H1 must change when cells are added."
+ ],
+ "operads": [
+  {
+   "name": "BrokenBoundaryCoboundaryOrbit",
+   "scope": "Finite directed Z-chain complexes with paired closed graph edges, formal 2-cell columns, arbitrary single- or multi-edge sign flips, vertex coboundary action, raw evaluation, and reduction modulo m.",
+   "evidence": "RW-010 double-flip E gives pair differences (-4,2,0), raw evaluation -36, orbit -36+2Z, shift subgroup gcd(2,m)Z/m, and closure only when m divides gcd(4,2). Distributed subdivision leaves the orbit unchanged, while edgewise-divisibility restriction cuts it to -36+12Z.",
+   "open_obligations": "Multiple independently broken faces, cancellation between defects on shared edges, localized breaks after subdivision, torsion-valued comparisons, and higher-cell differentials."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "FaceDuplication-Preserves-Image-Lattice",
+   "scope": "Finite integer chain complexes where a cell is represented by a column of partial_2 and is duplicated without scaling or changing entries.",
+   "evidence": "Deleting c7 or c6 and selectively duplicating retained columns leaves determinantal ideals and the generated lattice unchanged; only the domain kernel, hence H2 rank, grows.",
+   "open_obligations": "Interactions with a nonzero partial_3, restrictions to specified modular subrings, and weighted or scaled copies that are not literal duplicates."
+  }
+ ],
+ "move_class": "ambiguous",
+ "move_class_note": "The round contains pure R1 (coboundary correction of divisibility), pure R2 (subdivision and literal duplication), a both-class operation (T_1 restores rank and removes free H1), and neither-class operations (certification, diagnosis, literal deletion). Whether neither-class certification is legitimate progress remains unresolved; R1/R2 do not collapse.",
+ "ledger_line": "RW-010 [ambiguous]: double-flip face has boundary (2,-4,2,0), orbit -36+2Z, closure mod m only m=2. Canonical vs orbit /6 differs; del c7 gives H1=Z vs del c6 0; duplicates only change H2; T_k gives Z_k. R1/R2/certification mixed.",
+ "open_obligations": [
+  "Decide whether certification/refusal and literal deletion require permanent move classes outside R1/R2.",
+  "Test simultaneous breaks on two distinct faces and classify cancellation or reinforcement of their boundary defects and evaluation orbit subgroups.",
+  "Classify all closure-preserving new faces that restore rank while producing prescribed torsion orders and index-k saturation defects.",
+  "Determine how localized breaks after subdivision interact with the intermediate-vertex coboundary subgroup.",
+  "Test whether nonzero partial_3 changes the duplication antibody by allowing relations among duplicated faces or nontrivial H2 torsion.",
+  "Extend modular exactness classification to composite torsion lattices not of the form P+Z(k,0,0)."
+ ],
+ "next_prompt": "RW-011: MULTI-FACE BREAKS AND GENERAL TORSION LATTICES. Use the same vertices v0..v3, edges a_i:v0->vi and b_i:vi->v0, edge order (a1,b1,a2,b2,a3,b3), canonical cochain (12,0,18,0,30,0), and faces c1..c8 mapped by (u,v,w)->(u,u,v,v,w,w) with triples (2,-1,-1),(4,-1,-3),(4,-3,-1),(2,1,-3),(1,0,-1),(1,-1,0),(1,0,0),(1,0,-1). (1) Break two distinct faces simultaneously by choosing one flipped edge in each, including a choice where their boundary defects partially cancel at a vertex and a choice where they add; compute total boundary, raw paired evaluation, vertex-coboundary orbit subgroup and coset modulo m=2,3,4,5,6,7,8,9,12,16,18,20,24,25,30,36. Distinguish per-face closures from joint closure. (2) After deleting c7, adjoin two closed columns T_k=(k,0,0), T_l=(l,0,0) and more generally columns (p,q,0); classify rank, SNF, saturation index, H1, H2, and raw/primitive exactness. Include at least examples (k,l)=(2,3),(4,6), and (p,q)=(2,1). (3) Test whether a formal 3-cell can impose a chosen relation among face columns without changing partial_1 partial_2=0 only if a concrete ambiguity between H2 and H1 is first exhibited; otherwise record the refusal and obligation. (4) Classify each operation as R1,R2,both,neither without assuming certification/refusal is a new rule. Exact certificates only; return at most one operad and one antibody."
+}

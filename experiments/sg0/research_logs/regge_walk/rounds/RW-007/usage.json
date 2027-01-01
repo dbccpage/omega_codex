@@ -1,12 +1,12 @@
 {
  "round": "RW-007",
- "finish": "length",
+ "finish": "stop",
  "prompt_tokens": 2790,
- "completion_tokens": 32000,
- "reasoning_tokens": 28795,
- "cost": 0.007486836,
- "latency_s": 139.0,
- "record_parsed": false,
- "move_class": null,
+ "completion_tokens": 40752,
+ "reasoning_tokens": 34001,
+ "cost": 0.0043821,
+ "latency_s": 140.5,
+ "record_parsed": true,
+ "move_class": "neither",
  "lift": null
 }

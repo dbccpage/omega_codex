@@ -1,0 +1,109 @@
+{
+ "round": "RW-012",
+ "selected_lift": null,
+ "alternative_lifts": [
+  {
+   "name": "Formal3Cell",
+   "why_not_selected": "No witnessed record ambiguously assignable between an H2 kernel relation and an H1 quotient class; refusal recorded."
+  },
+  {
+   "name": "GlobalDivisionOfJointOrbitBy6",
+   "why_not_selected": "Division of the whole coset gives rational subgroup h/6 Z and differs from the integral edgewise-normalized orbit E/6+hZ; it is not equivalent to lifting a cochain."
+  }
+ ],
+ "new_terms": [
+  "triple-break total boundary defect",
+  "joint coboundary orbit E+hZ",
+  "reduced coset r[d_m]",
+  "edgewise /6 normalization",
+  "cycle-functional scalar evaluation",
+  "sum-gcd saturation index"
+ ],
+ "claims": [
+  {
+   "id": "RW-012-C1",
+   "status": "CHECKED",
+   "text": "Faces c1,c4,c2 with breaks b1,b1,a1 give D=(0,0,0), E=-228, no single or pair closed."
+  },
+  {
+   "id": "RW-012-C2",
+   "status": "PROVED",
+   "text": "For three one-axis nonzero defects, zero total plus a closed pair forces the remaining single defect to be zero."
+  },
+  {
+   "id": "RW-012-C3",
+   "status": "CHECKED",
+   "text": "Faces c5,c7,c1 give D=(4,0,0), E=-54, joint h=4 versus individual-defect gcd 2."
+  },
+  {
+   "id": "RW-012-C4",
+   "status": "PROVED",
+   "text": "Sum-preserving subdivision preserves total boundary D, raw pairing E, and E+hZ; integral edgewise division by 6 can fail or depend on the lift."
+  },
+  {
+   "id": "RW-012-C5",
+   "status": "CHECKED",
+   "text": "In RW-012, edgewise-normalized orbit is -9+4Z while scaling the whole orbit gives -9+(2/3)Z; these are distinct from the raw -54+4Z."
+  },
+  {
+   "id": "RW-012-C6",
+   "status": "CHECKED",
+   "text": "With base c1..c6,c8 and three columns sums having gcd g>0, SNF is (1,1,g), saturation index g, H1=Z_g, full H2=Z^7; base alone H2=Z^5."
+  },
+  {
+   "id": "RW-012-C7",
+   "status": "CHECKED",
+   "text": "For the g=2 three-column example, v1+v2-v3=0 is an H2-domain relation while H1=Z_2 remains nontrivial."
+  },
+  {
+   "id": "RW-012-C8",
+   "status": "CHECKED",
+   "text": "Raw cocycle and raw exactness modulo m hold iff m divides 6; primitive cocycle and exactness hold only for m=1."
+  },
+  {
+   "id": "RW-012-C9",
+   "status": "CHECKED",
+   "text": "No concrete H2/H1 ambiguity is present in the displayed presentations, so a formal 3-cell is refused."
+  },
+  {
+   "id": "RW-012-C10",
+   "status": "UNRESOLVED",
+   "text": "Whether diagnostic countermodel generation should ever count as persistent progress outside R1/R2 remains unresolved; certification/refusal itself is not treated as a new rule."
+  }
+ ],
+ "countermodels": [
+  "D=+4,+4,-8 sums to zero with neither any single defect nor any pair zero.",
+  "When a three-defect total and one proper pair are zero, the third defect must be zero, giving a degenerate closed face.",
+  "Individual defect gcds 2,2,4 have gcd 2, but their axis-aligned sum (4,0,0) has joint gcd 4.",
+  "Columns (1,1,0),(2,0,0),(3,1,0) satisfy v1+v2-v3=0 while gcd sums=2 gives H1=Z_2.",
+  "Divisible lift (6,6) and divisible lift (0,12) admit edgewise /6 normalization but differ by intermediate-vertex potential; lift (5,7) has no integral edgewise /6 normalization."
+ ],
+ "operads": [
+  {
+   "name": "TripleBreakJointOrbit",
+   "scope": "Finite directed graph presentations with additive Z-valued comparisons, duplicated a_i/b_i cycle pairs, and three or more single-occurrence face sign breaks.",
+   "evidence": "RW-012 part (1): joint-zero/no-pair, pair-cancellation degeneracy, changed gcd, and all closed-form reduced cosets checked exactly.",
+   "open_obligations": "Extend to four or more breaks, repeated occurrences, breaks on zero coefficients across multiple axes, composite torsion, and nonabelian composition only if introduced."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "Edgewise-Divisibility-Is-Not-Cycle-Normalization",
+   "scope": "Subdivided additive cochains whose edge values may be divided by a global divisor, with sum-preserving lifts and possible broken boundaries.",
+   "evidence": "RW-012 part (2): (6,6),(0,12),(5,7) lifts show integral edgewise /6 depends on lift while total E/6 and raw E+hZ remain invariant.",
+   "open_obligations": "Classify other divisors and repeated subdivisions; determine when h shares factors with the divisor and how intermediate potentials affect naive quotient orbit definitions."
+  }
+ ],
+ "move_class": "ambiguous",
+ "move_class_note": "Adjoining columns is R2 structure construction; triple-break countermodels and formal-3-cell/certification checks are diagnostic/refusal operations outside R1/R2; subdivision is ambiguous between adding vertices (R2) and controlled presentation change. Certification/refusal is not promoted to a new rule.",
+ "ledger_line": "RW-012 [ambiguous] lift=None: triple breaks joint-zero E=-228, pair-zero=>third-zero E=-138, joint h4 vs ind gcd2 E=-54; subdivision /6 lift-dependent; base+3 cols SNF(1,1,g), g=1,2,3,4,6, H1=Z_g; formal 3-cell refused/cert neither.",
+ "open_obligations": [
+  "Extend triple-break orbit classification to four or more breaks and breaks repeated on one face.",
+  "Determine all possible joint-boundary gcd changes when three defects occupy two or three graph-cycle axes.",
+  "Classify edgewise normalization for divisors other than 6 and under repeated subdivision of one or several edges.",
+  "Test whether intermediate potential freedom ever yields distinct integral edgewise orbits beyond E/6+hZ.",
+  "Determine whether any future genuine H2/H1 ambiguity can occur without adding higher cells by assumption.",
+  "Resolve whether diagnostic countermodel generation ever constitutes legitimate progress outside R1/R2; keep certification/refusal outside any new rule."
+ ],
+ "next_prompt": "RW-013: FOUR-FACE AND REPEATED-SUBDIVISION TEST. Use the same oriented graph a_i:v0->vi,b_i:vi->v0, i=1,2,3, edge order (a1,b1,a2,b2,a3,b3), canonical cochain (12,0,18,0,30,0), boundary U(u,v,w)=(u,u,v,v,w,w), and faces c1..c8=(2,-1,-1),(4,-1,-3),(4,-3,-1),(2,1,-3),(1,0,-1),(1,-1,0),(1,0,0),(1,0,-1). (1) Construct four-face one-occurrence breaks giving: (i) total D=0 with no zero single face and no zero proper pair; (ii) total D nonzero with joint gcd different from every subset-lattice gcd; (iii) two independent graph-cycle coordinates nonzero. Compute D,E,h=gcd(D), orbit E+hZ, and reduced cosets for m=2,3,4,5,6,8,9,10,12,16,18,20,24,30,36. (2) Subdivide one broken edge twice by inserting two ordered intermediate vertices; compare all integral lifts of 12 (or 18) including non-divisible-by-6 lifts, and distinguish E/6+hZ from (E+hZ)/6. (3) Extend the base after deleting c7 to five added columns (p_j,q_j,0), with column relations of rank at least two and sum gcds g=1,2,4,6,12; compute rank, SNF, saturation index, H1,H2 and exact certificates. (4) Introduce a formal 3-cell only upon exhibiting a concrete record whose data genuinely cannot be separated into an H2 kernel relation versus an H1 quotient class; otherwise refuse. (5) Seek a genuine counterexample to R1/R2, distinguish it from certification/refusal, return at most one operad and one antibody, and classify the round."
+}
