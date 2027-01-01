@@ -1224,7 +1224,6 @@ roots = [
   "Aleph.Core.«7.2.GenesisGluingAndBell»",
   "Aleph.Core.«7.3.GenesisAuthAndWdp»",
   "Aleph.Core.«7.4.GenesisPrimitives»",
-  "Aleph.Core.«8.1.CodaPrimitiveAxiomatics»",
   "Aleph.Core.HistoricalMinusOne",
 ]
 

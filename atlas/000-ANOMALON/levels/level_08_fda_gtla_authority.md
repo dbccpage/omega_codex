@@ -41,7 +41,7 @@ FDA organizes the movement from a proposal to a finite packet, verifier result, 
    - **Proof:** A conjunction gives its second part. $E = \text{True}, G = \text{False}$ has evidence but lacks standing.
    - **Status:** Lean theorems [`standing_requires_grant`](../lean4/LevelClaims.lean#L176), [`evidence_alone_insufficient`](../lean4/LevelClaims.lean#L178). No axioms. The Lean files linked on this page are part of the default builds in [lean4](../lean4/README.md), Lean 4.35.0. They are properties of the declared definition, not of any authorization system.
 
-2. **Seven FDA Guards** (names defined in the [FDA package](../../ANA-107-CODA-FDA/code/coda_fda_core.py)):
+2. **Seven FDA Guards** (names defined in the [FDA package](../../ANA-100-CODA/code/fda/coda_fda_core.py)):
    - g₁ `accepted`, g₂ `deterministic`, g₃ `zero_residual_mass`, g₄ `skeleton_preserving`, g₅ `exhaustive`, g₆ `no_pending_lift`, g₇ `no_refusal`.
 
 3. **Six Authority Boundaries (CODA-21 through CODA-26):**
