@@ -21,232 +21,278 @@ with its scan-only checker `antibody_ledger_group_notation.py`).
 
 ---
 
-# Part A — Antibodies
+## Part A — Antibodies
 
-# Antibodies mined by Regge Walk Expedition I (RW-001–RW-030) — AuthorityEffect: None
-# Source: experiments/sg0/regge_walk/summary.json `antibodies`. Scope-limited; none checked by code; none universal.
+- Antibodies mined by Regge Walk Expedition I (RW-001–RW-030) — AuthorityEffect: None
+
+- Source: experiments/sg0/regge_walk/summary.json `antibodies`. Scope-limited; none checked by code; none universal
 
 ## AB-RW: Holonomy-Is-Not-Curvature
+
 - from: RW-001
 - scope: Comparison-only records possessing closed-cycle sums but no face, transport structure, metric, or connection.
 - open_obligations: Formalize the minimal face/connection structure required before any curvature claim is legitimate.
 
 ## AB-RW: Holonomy-Filling-Quotient-Not-Curvature
+
 - from: RW-002
 - scope: Comparison records with closed cycles, optional formal faces, gauge-like vertex shifts, subdivision refinements, and coefficient quotients, but no metric or geometric structure.
 - open_obligations: Check multi-face shared-edge cases, formalize when a separate 2-transport is required, and prevent physical-gauge interpretations of finite characters.
 
 ## AB-RW: RawReduction-May-Erase-PrimitiveHolonomy
+
 - from: RW-003
 - scope: Finite directed graphs with additive Z-comparisons whose nonzero loop image is dZ and whose reduction modulus m shares a factor with d.
 - open_obligations: Classify all gcd(d,m)>1 cases, test composite moduli, and state behavior when the image is zero.
 
 ## AB-RW: Single-Occurrence-Flip-Breaks-d2-Zero
+
 - from: RW-004
 - scope: Formal directed cell complexes in which one directed edge occurs in several oriented face boundaries and additive signs are used.
 - open_obligations: Systematize the distinction among global edge-coordinate reversal, full face-orientation reversal, and compensating sign changes that preserve partial_1 partial_2=0.
 
 ## AB-RW: RawMod-m-Exactness-Can-Hide-PrimitiveClass
+
 - from: RW-005
 - scope: Finite graphs with additive integer cochain values whose loop image is dZ and whose reduction modulus shares a factor with d, compared against formal face boundaries that are multiples of cycles.
 - open_obligations: Composite moduli and partial gcd factors, zero loop image, and interaction with multiple independent face boundaries.
 
 ## AB-RW: Rank-Alone-Does-Not-Determine-Quotient
+
 - from: RW-006
 - scope: Finite integer matrices mapping into a free lattice, especially face-boundary maps into ker partial_1 with possible non-saturated images.
 - open_obligations: Pair with explicit Smith or determinantal-divisor certification; classify when additional columns change only torsion versus also saturation or kernel.
 
 ## AB-RW: FaceDefectGcd-Not-Saturation-Or-SNF
+
 - from: RW-007
 - scope: Integer face complexes with a Z-cochain and raw or primitive face defects; prevents inference of image index, saturation, or homology from the gcd of face defects.
 - open_obligations: Determine additional invariants needed to reconstruct image saturation and test composite-modulus face defects without relying on defect gcd.
 
 ## AB-RW: Edgewise-Divisibility-Is-Not-Cycle-Invariant-Under-Subdivision
+
 - from: RW-008
 - scope: Additive Z cochains on formal directed graphs where an edge shared by multiple faces is replaced by signed directed segments.
 - open_obligations: Classify all integer signed splits preserving edgewise divisibility by d and distinguish intermediate vertex potentials from invariant cycle data under repeated subdivisions.
 
 ## AB-RW: Edgewise-Divisibility-Is-Lift-Dependent
+
 - from: RW-009
 - scope: Connected directed graphs with additive Z-comparisons whose cycle sums are divisible by d, especially after signed subdivision and vertex-coboundary changes.
 - open_obligations: Specify when a canonical tree/lift is intended, distinguish chosen-lift from orbit-existence claims, and test broken faces where coboundary shifts do not cancel.
 
 ## AB-RW: FaceDuplication-Preserves-Image-Lattice
+
 - from: RW-010
 - scope: Finite integer chain complexes where a cell is represented by a column of partial_2 and is duplicated without scaling or changing entries.
 - open_obligations: Interactions with a nonzero partial_3, restrictions to specified modular subrings, and weighted or scaled copies that are not literal duplicates.
 
 ## AB-RW: JointBreak-Does-Not-Factor-Into-PerFace-Data
+
 - from: RW-011
 - scope: Simultaneous broken faces in an additive chain/cochain framework where one graph coboundary acts on the summed chain.
 - open_obligations: Determine a general composition rule only if simultaneous breaks of three or more faces expose further non-factorable cases; do not generalize beyond additive Z-valued records.
 
 ## AB-RW: Edgewise-Divisibility-Is-Not-Cycle-Normalization
+
 - from: RW-012
 - scope: Subdivided additive cochains whose edge values may be divided by a global divisor, with sum-preserving lifts and possible broken boundaries.
 - open_obligations: Classify other divisors and repeated subdivisions; determine when h shares factors with the divisor and how intermediate potentials affect naive quotient orbit definitions.
 
 ## AB-RW: Subdivision-Division-Not-Edgewise-or-Orbit-Scaled
+
 - from: RW-013
 - scope: Additive cochain records where a common divisor of total comparisons labels an evaluation quotient but individual integral subdivision lifts need not share that divisor.
 - open_obligations: Classify divisors other than 6 and interactions with simultaneous subdivision of several edges.
 
 ## AB-RW: RepeatedEqualSixthSplit-NotIntegral
+
 - from: RW-014
 - scope: Broken integer-valued edges with values 12 or 18 under two successive equal six-way subdivisions.
 - open_obligations: Classify arbitrary divisors d, uneven repeated subdivisions, simultaneous subdivision of three or more edges, and any positivity or divisibility constraints.
 
 ## AB-RW: SegmentLocalizedReversal-Is-Not-WholePath-Evaluation
+
 - from: RW-015
 - scope: Broken edges or paths subdivided into integral segments where a reversal may occur on one segment.
 - open_obligations: Determine whether positivity bounds ever restrict the full residue orbit modulo m beyond the quotient by gcd(h,m).
 
 ## AB-RW: CancelPair-Retains-Proper-GCD
+
 - from: RW-016
 - scope: Records where two breaks reverse both paired edge occurrences of the same face and axis.
 - open_obligations: Check whether cancellation pairs can affect higher-cell relations or H2 multiplicities without altering H1/gcd invariants.
 
 ## AB-RW: EightBreakThreeAxis-NeedsAtLeastNineTerms
+
 - from: RW-017
 - scope: Strict subset-gcd-avoiding classes with eight single-occurrence breaks, h>1, all three D-coordinates nonzero, and |m_i|<=8.
 - open_obligations: Cases with h=1, with relaxations of subset-gcd avoidance, with removable cancellations admitted, or with recorded coefficients exceeding magnitude 8.
 
 ## AB-RW: SmithForm-Does-Not-Determine-Augmented-Torsion
+
 - from: RW-018
 - scope: Integer presentations whose cokernel torsion is quotiented by newly recorded columns; bare Smith invariants alone are insufficient.
 - open_obligations: Always record the full residue functional for each added column, not merely the un-augmented Smith form.
 
 ## AB-RW: Bare-Base-SNF-Does-Not-Fix-Augmented-Quotient
+
 - from: RW-019
 - scope: Adding columns to an integer presentation when only the SNF of the base matrix is retained; includes cyclic cokernel cases.
 - open_obligations: Determine and record the minimal additional invariant (left-unimodular class data or augmented SNF) needed, and test noncyclic cases only when required.
 
 ## AB-RW: Scalar-Gcd-Cannot-Detect-Noncyclic-Augmentation
+
 - from: RW-020
 - scope: Finite abelian cokernel presentations with noncyclic base SNF and appended columns, where only column sums or a single entry gcd are available.
 - open_obligations: Replace scalar tests by class vectors or determinantal-divisor/SNF computation in all higher-rank cases; classify when cyclic specialization legitimately reduces to scalar gcd.
 
 ## AB-RW: CoordinateSum-And-EntryGcd-Not-Cokernel-Invariant
+
 - from: RW-021
 - scope: Augmented abelian relation matrices where scalar column sums or global entry gcd are proposed as sufficient data.
 - open_obligations: Do not generalize beyond abelian presentations without a separately witnessed composition law; use vector residues or full SNF.
 
 ## AB-RW: RawDiagonalResidues-Not-InvariantFactorCoordinates
+
 - from: RW-022
 - scope: Diagonal integer bases not in divisibility-chain form, such as diag(2,3,6), or other non-SNF ambient coordinates with appended columns.
 - open_obligations: Extend audit to non-diagonal and rank-deficient bases, and keep the left ambient transformation on appended columns distinct from right generator changes of the base columns.
 
 ## AB-RW: Paired-Ambient-Basis-Not-Single-Appended-Inverse
+
 - from: RW-023
 - scope: Augmented integer presentations [D|C] under U in GL_m(Z), especially when col(D) is not U-stable.
 - open_obligations: Characterize exactly when L+Zc and L+Z(U^{-1}c) generate the same subgroup or merely isomorphic cokernels, and extend the criterion to multiple appended columns.
 
 ## AB-RW: AbstractCokernelIsomorphism-Is-Not-Ambient-Subgroup-Equality
+
 - from: RW-024
 - scope: Quotients of Z^m by embedded subgroups generated after fixing D and appending one or more columns.
 - open_obligations: Classify embedded subgroups with isomorphic cokernels in higher rank and with torsion; do not conflate equality with isomorphism in later rounds.
 
 ## AB-RW: BaseSNFAlone-Is-Not-Enough-For-AugmentedCokernel
+
 - from: RW-024
 - scope: Augmentation of a fixed integer matrix D by specified integer columns, especially rank-deficient D.
 - open_obligations: Determine exact Aut(G)-invariant special cases where the warning does not apply.
 
 ## AB-RW: PairedRowAction-Is-Not-FixedD-Covariance
+
 - from: RW-024
 - scope: Comparisons of [D|C], [UD|UC], and [D|U^-1 C] under U in GL_m(Z).
 - open_obligations: Keep ambient subgroup equality distinct from cokernel isomorphism under U when U does not preserve L.
 
 ## AB-RW: Same-Cokernel-Type-Not-Same-ResidueSubgroup
+
 - from: RW-025
 - scope: Augmented integer matrices where U^-1 acts on appended columns while the base lattice is held fixed.
 - open_obligations: Determine when isomorphism type plus subgroup order forces subgroup equality; find sharp criteria beyond U-stability.
 
 ## AB-RW: Base-SNF-Alone-Not-Augmented-Cokernel
+
 - from: RW-025
 - scope: Comparisons of same abstract base cokernel type with different sublattice embeddings or different appended residue positions.
 - open_obligations: Characterize minimal additional residue data needed for every finite abelian base type and for bases with free summands.
 
 ## AB-RW: Characteristic-Alone-Not-Enough
+
 - from: RW-025
 - scope: Finite abelian groups and appended subgroups guaranteed only to be Aut(G)-invariant.
 - open_obligations: Classify cases where size/type of a characteristic subgroup does force the quotient type.
 
 ## AB-RW: Subgroup-Order-Alone-Not-Enough
+
 - from: RW-025
 - scope: Non-elementary finite abelian groups and noncyclic free parts.
 - open_obligations: Give exact order-plus-type criteria across all finite abelian p-groups.
 
 ## AB-RW: Order-Exponent-Type-Can-Fail-To-Determine-Quotient
+
 - from: RW-026
 - scope: Fixed finite abelian group G and Aut-invariant subgroups H, even when H has the same abstract type.
 - open_obligations: Determine the minimal general obstruction for all finite abelian groups and for p odd.
 
 ## AB-RW: ResidueOrderGcd-Not-Quotient-Data
+
 - from: RW-026
 - scope: Appended column sets C in a finite presentation [D|C], with residue orders in coker(D).
 - open_obligations: Test whether equal column-count and residue-order moments of higher order can still separate quotient types.
 
 ## AB-RW: SaturationIndex-Not-Torsion-Type
+
 - from: RW-026
 - scope: G=Z^r plus finite torsion; H with image K and finite intersection F.
 - open_obligations: Find intrinsic conditions on the lift classes beyond prime-coprimality.
 
 ## AB-RW: ResidueOrder-GCD-Not-Quotient-Type
+
 - from: RW-027
 - scope: Diagonal D and column residues in Z^s/D where column counts, individual residue orders, gcd, or generated subgroup order agree.
 - open_obligations: Determine minimal complete residue-subgroup data; extend to rank-deficient D and mixed-prime saturation.
 
 ## AB-RW: Characteristic-Type-Not-Unique-p2
+
 - from: RW-027
 - scope: Finite abelian 2-groups containing the proved diagonal family H_c=<2^c e1+2^{b-1}e2> with b<=c<=a-2, and the verified (4,2,1) family.
 - open_obligations: Complete classification beyond the inspected types; determine whether noncyclic same-type characteristic pairs occur.
 
 ## AB-RW: Certification-Is-Meta-Check
+
 - from: RW-027
 - scope: Audits of already declared claims and finite symbolic records.
 - open_obligations: Test whether any future certification operation requires an object not expressible by R1/R2; keep unresolved refutations separate from moves.
 
 ## AB-RW: ScalarOrderGcdNotEnoughForResidueEmbedding
+
 - from: RW-028
 - scope: Abelian quotients by generated residue subgroups in groups with nontrivial p-filtration.
 - open_obligations: Test higher-rank multi-generator residues where individual profiles may need simultaneous intersection data.
 
 ## AB-RW: UniquePartNeedsGapForTwist
+
 - from: RW-028
 - scope: 2-primary characteristic-subgroup comparisons using the socle-twist construction.
 - open_obligations: Verify scope beyond total exponent 8 before claiming a universal characteristic-subgroup theorem.
 
 ## AB-RW: ExtensionOrbitNotMiddleGroupType
+
 - from: RW-028
 - scope: Abelian extension records with fixed A and B and filtered Aut equivalence.
 - open_obligations: Classify all rank-one A coincidence cases and determine whether rank>=2 adds new coincidences.
 
 ## AB-RW: SameTypeVocabularyAmbiguity
+
 - from: RW-028
 - scope: Discussions comparing characteristic subgroups or quotient types.
 - open_obligations: Always state which of the three equalities is intended.
 
 ## AB-RW: Individual-Profile-Addition-Is-Not-Joint
+
 - from: RW-029
 - scope: Residue-generated subgroups when more than one residue is present.
 - open_obligations: Determine the minimal joint data needed when residue multiplicity varies.
 
 ## AB-RW: Abstract-Intersection-Type-Is-Not-RankDef-Embedding
+
 - from: RW-029
 - scope: Rank-deficient diagonal presentations with a free part.
 - open_obligations: Classify all free-saturation invariants needed for arbitrary free rank.
 
 ## AB-RW: Characteristic-Subgroup-Type-Does-Not-Fix-Embedding
+
 - from: RW-029
 - scope: Finite 2-primary abelian groups with nonregular characteristic subgroups.
 - open_obligations: Record embedded characteristic pairs rather than subgroup types alone.
 
 ## AB-RW: TorsionOnlyProfile-Erases-FreePosition
+
 - from: RW-030
 - scope: Finitely generated abelian groups with both free and torsion summands.
 - open_obligations: Classify the minimal free-rank and free-filtration data needed for every number of free summands.
 
 ## AB-RW: Exceptional-Cyclic-H-Closure-Check
+
 - from: RW-030
 - scope: Types (7,1), (5,3), (4,2,1,1) only.
 - open_obligations: Prove a general classification for larger exceptional types rather than extrapolating from these three.
@@ -327,174 +373,209 @@ File `regge_walk/antibody_abx_ledger_group_notation_v1.md` (status: CANDIDATE + 
 # Part B — Operads
 
 # Operads mined by Regge Walk Expedition I (RW-001–RW-030) — AuthorityEffect: None
-# Source: experiments/sg0/regge_walk/summary.json `operads`. Scope-limited; none universal.
+
+# Source: experiments/sg0/regge_walk/summary.json `operads`. Scope-limited; none universal
 
 ## OP-RW: LoopDefect
+
 - from: RW-001
 - scope: Finite connected directed graphs with abelian comparison values, reversal and concatenation, tested for exact potential representation.
 - open_obligations: Generalize to multiple independent cycles, torsion-valued comparisons, and nonabelian composition only if such composition is later introduced.
 
 ## OP-RW: TransportBoundaryDefect
+
 - from: RW-002
-- scope: Finite directed graphs with additive abelian 1-cochains, formal reversal, concatenation, sum-preserving subdivision, and optional oriented 2-cell boundary incidences; separates unfilled-loop holonomy 
+- scope: Finite directed graphs with additive abelian 1-cochains, formal reversal, concatenation, sum-preserving subdivision, and optional oriented 2-cell boundary incidences; separates unfilled-loop holonomy
 - open_obligations: Extend to multiple independent cycles and faces, shared boundaries, torsion coefficients, gcd normalization of loop values, and nonabelian composition only if later introduced.
 
 ## OP-RW: PrimitiveCellularDefect
+
 - from: RW-003
 - scope: Finite connected directed graphs with Z-valued additive 1-cochains, formal oriented 2-cell boundaries, shared edges, and sum-preserving subdivision; separates cycle evaluation, image subgroup gcd, pri
 - open_obligations: Multiple faces with boundary relations and nonzero H2, zero image, torsion coefficients, orientation changes, and nonabelian composition only if a concrete failure demands it.
 
 ## OP-RW: MultiFaceBoundaryKernelDefect
+
 - from: RW-004
 - scope: Finite connected directed formal 2-complexes with Z-valued additive 1-cochains, oriented face boundaries satisfying partial_1 partial_2=0, possible redundant faces, integral kernel of partial_2, and f
 - open_obligations: Non-saturated face-boundary images and torsion in H1, multiple independent 2-cycles, nonzero H1, higher cells, and nonabelian composition only after a witnessed additive failure.
 
 ## OP-RW: NonSaturatedFaceDefect
+
 - from: RW-005
-- scope: Finite connected directed formal 2-complexes with Z-valued additive 1-cochains and face boundaries that are integer multiples of cycles; tracks image saturation, integral H1 torsion, formal 2-cycles, 
+- scope: Finite connected directed formal 2-complexes with Z-valued additive 1-cochains and face boundaries that are integer multiples of cycles; tracks image saturation, integral H1 torsion, formal 2-cycles,
 - open_obligations: Multiple independent cycles and face relations, higher-index sublattices, composite moduli, compensating edge-orientation changes, and zero cycle images; nonabelian data only after a concrete failure.
 
 ## OP-RW: MultiGeneratorFaceLattice
+
 - from: RW-006
 - scope: Finite connected directed graphs with abelian Z-valued 1-cochains and formal 2-cell attachments whose boundaries lie in ker partial_1; computes cycle-basis matrices, Smith data, saturation, H1/H2, raw
 - open_obligations: Test cycle rank above two, higher composite Smith interactions, arbitrary torsion products, compensating multi-edge reversals, and subdivisions of several shared edges; extend beyond abelian compositi
 
 ## OP-RW: RankThreeCompositeLatticeDefect
+
 - from: RW-007
 - scope: Finite connected directed graphs with a free rank-three cycle basis and Z-valued additive 1-cochains, supporting integer face-relation matrices, SNF, H2, saturation, and raw/primitive face defects.
 - open_obligations: Generalize to arbitrary rank; classify shared-edge compensated reversals; compare multiple moduli and non-saturated lattice additions; test whether primitive normalization can be edgewise integer afte
 
 ## OP-RW: FaceAttachmentCohomologyAudit
+
 - from: RW-008
 - scope: Finite connected directed graphs with Z-valued additive 1-cochains and formal directed 2-cell boundaries expressed in a cycle basis; ordered face attachments, duplicates, signed face reversals, and si
 - open_obligations: Higher cells, torsion-valued coefficients, multiple subdivisions, non-saturated images after selective face deletion, and nonabelian composition only if later required.
 
 ## OP-RW: BrokenFaceCoboundaryOrbit
+
 - from: RW-009
 - scope: Finite connected directed graphs with Z-valued additive 1-cochains, formal faces whose lifted boundaries may fail closure, and evaluation modulo m under all integer vertex coboundaries.
 - open_obligations: Multiple broken coefficients on distinct edges, simultaneous vertex boundaries, composite moduli beyond the tested list, torsion-valued comparisons, and refinement/face-deletion compatibility.
 
 ## OP-RW: BrokenBoundaryCoboundaryOrbit
+
 - from: RW-010
 - scope: Finite directed Z-chain complexes with paired closed graph edges, formal 2-cell columns, arbitrary single- or multi-edge sign flips, vertex coboundary action, raw evaluation, and reduction modulo m.
 - open_obligations: Multiple independently broken faces, cancellation between defects on shared edges, localized breaks after subdivision, torsion-valued comparisons, and higher-cell differentials.
 
 ## OP-RW: SimultaneousBreakOrbit
+
 - from: RW-011
 - scope: Finite directed graphs with integer additive 1-cochains and formal oriented 2-faces mapped to cycles, under simultaneous single-occurrence edge sign flips of two or more faces; returns the joint verte
 - open_obligations: Test three or more simultaneous breaks, breaks on zero entries, subdivision compatibility, and canonical or lift-relative primitive normalization of the joint orbit.
 
 ## OP-RW: TripleBreakJointOrbit
+
 - from: RW-012
 - scope: Finite directed graph presentations with additive Z-valued comparisons, duplicated a_i/b_i cycle pairs, and three or more single-occurrence face sign breaks.
 - open_obligations: Extend to four or more breaks, repeated occurrences, breaks on zero coefficients across multiple axes, composite torsion, and nonabelian composition only if introduced.
 
 ## OP-RW: BrokenBoundaryOrbitSubdivision
+
 - from: RW-013
 - scope: Finite connected three-loop oriented graphs with Z-valued additive 1-cochains, formal face columns, single-occurrence sign breaks, boundary gcd orbit E+hZ, and sum-preserving path subdivision.
 - open_obligations: Extend beyond three cycle axes, to repeated breaks on one face, to nonabelian composition only if introduced, and to other subdivision divisors; prove scope boundaries.
 
 ## OP-RW: MultiBreakBoundaryOrbit
+
 - from: RW-014
 - scope: Finite connected directed graphs with abelian Z-valued comparison cochains, formal faces with paired-edge boundaries, single-occurrence breaks, total boundary vector D, evaluation E, and gcd potential
 - open_obligations: Extend to six or more breaks on mixed axes, repeated occurrences on one face, arbitrary subdivision divisors, and nonabelian composition only if a concrete failure requires it.
 
 ## OP-RW: IntegralSubdivisionLift
+
 - from: RW-015
 - scope: Finite additive integer cochains on broken edges with sum-preserving subdivision and a distinguished whole-path broken occurrence.
 - open_obligations: Extend to uneven subdivisions, non-additive cochain values, and multiple simultaneously broken occurrences on the same subdivided path.
 
 ## OP-RW: SevenBreakStrictGcdAvoidance
+
 - from: RW-016
 - scope: Finite six-edge split rank-3 bouquet records with single-occurrence break magnitudes in {2,4,6,8}, coordinate-sum defects D, and comparison of full gcd against proper restricted subset sums and genera
 - open_obligations: Map the magnitude multiset to explicit c1..c8 occurrences and compute exact E; extend the classification to larger coefficients, more axes, and repeated occurrences.
 
 ## OP-RW: AugmentedTorsionColumnQuotient
+
 - from: RW-017
 - scope: Rank-three integer lattices with recorded six-column Smith form (1,1,g), a designated cyclic residue functional s, and one or more added columns.
 - open_obligations: General rank and noncyclic torsion; cases where the residue functional is not coordinate sum; interaction with higher cells only if an H2/H1 fusion is witnessed.
 
 ## OP-RW: AddedColumnCokernelQuotient
+
 - from: RW-018
 - scope: Three-dimensional integer presentations with SNF diag(1,1,g), one or two added columns, and a recorded residue functional r to Z_g.
 - open_obligations: Generalize to noncyclic torsion, rank greater than three, and presentations without a rank-three Smith diag(1,1,g); do not use it to infer gauge groups.
 
 ## OP-RW: CyclicCokernelAddedColumnQuotient
+
 - from: RW-019
 - scope: Integer presentations with cyclic cokernel Z_g and one or more appended columns whose classes r_j in Z_g are computed under the presentation relations.
 - open_obligations: Extend to noncyclic cokernels using class vectors or augmented SNF, and specify coordinate-free transformation rules under unimodular changes.
 
 ## OP-RW: BoundedAxisPartitionAndAugmentedSNFAudit
+
 - from: RW-020
 - scope: Finite three-axis integer-sum realizations with per-term bound B<h and finite free-abelian presentation matrices whose base is in Smith diagonal form with at most two appended columns, tested in ranks
 - open_obligations: Generalize to non-diagonal original bases, higher rank, more than two columns, noncyclic torsion beyond exponent two, and multi-axis coefficient occurrences; keep the unavailable historical occurrence
 
 ## OP-RW: AugmentedDiagonalCokernel
+
 - from: RW-021
 - scope: Finite free abelian presentations with full-rank diagonal relation matrix D and finitely many appended integer relator columns, including cyclic and noncyclic finite cokernels.
 - open_obligations: Account explicitly for unimodular basis changes, rank-deficient presentations, free parts, and arbitrary rank if such a case is witnessed.
 
 ## OP-RW: AugmentedCokernelPresentationInvariance
+
 - from: RW-022
 - scope: Finite-rank free abelian presentations [D|C] with finitely many appended columns, compared by left GL_m(Z), right generator changes of D, and ambient automorphisms stabilizing col(D); invariant factor
 - open_obligations: Test general non-stabilizing left changes in the paired form [UD|UC], rank-deficient bases and free parts, non-diagonal bases, and more than three appended columns.
 
 ## OP-RW: RankDeficientAugmentedSubgroupAudit
+
 - from: RW-023
 - scope: Finite integer matrices with possible rank deficiency, finitely many appended columns, and exact cokernel computation via determinantal divisors or SNF; paired ambient coordinate changes use U in GL_m
 - open_obligations: More than three appended columns, arbitrary non-diagonal rank-deficient bases, exact criteria for subgroup equality versus abstract cokernel isomorphism without stabilizer, and non-unimodular presenta
 
 ## OP-RW: GeneratedResidueSubgroupAugmentation
+
 - from: RW-024
 - scope: Finite free abelian ambient lattice Z^m with fixed column lattice L=col(D), arbitrary finite appended column list C, and comparison under U in GL_m(Z) or fixed-D augmentation.
 - open_obligations: Extend to arbitrary numbers of appended columns and general rank-deficient bases; classify when so-called base-SNF-only cases are Aut(G)-invariant; keep separate from any geometric or physical interpr
 
 ## OP-RW: CumulativeColumnSNFAudit
+
 - from: RW-024
 - scope: Cumulative appending of columns to a fixed 4-row rank-deficient non-diagonal integer matrix, with exact determinantal divisors, free rank and torsion.
 - open_obligations: Test more than four appended columns, non-redundant rank-deficient bases, and bases with equal SNF but different residue embeddings.
 
 ## OP-RW: AugmentedResidueSubgroupMembership
+
 - from: RW-025
 - scope: Integer matrices D and C, quotient G=Z^m/col(D), and left GL_m matrices U; exact generated-lattice equality via subgroup equality in G and integer membership witnesses.
 - open_obligations: Characterize minimal witnesses for nonstable U; extend audits to arbitrary rank and arbitrary numbers of columns; nonabelian variants only if later composition is introduced.
 
 ## OP-RW: BaseSNFInferenceAudit
+
 - from: RW-025
 - scope: Finite or finitely generated abelian base cokernels together with constraints on appended subgroup position, order, characteristicity, or triviality.
 - open_obligations: Classify Aut(G)-invariant subgroups with order/type data for general finite abelian groups; extend systematically to free parts; decide when order plus exponent data suffices.
 
 ## OP-RW: RankDeficientAugmentedSmithAudit
+
 - from: RW-025
 - scope: Four-row rank-deficient integer bases with cumulative appended columns, tracking all determinantal divisors, SNF, free rank, and torsion.
 - open_obligations: Generalize beyond diagonal-equivalent examples and the present five-column sequence; compare non-saturated bases with equal SNF and equal residue-side constraints.
 
 ## OP-RW: CharacteristicQuotientFiber
+
 - from: RW-026
 - scope: Finite abelian 2- and 3-primary groups in the audited orders, with Aut-invariant subgroups and quotient comparison.
 - open_obligations: Extend beyond orders 64 and 81, classify p=2 exceptions in all ranks, and prove or refute the universal characteristic-subgroup theorem.
 
 ## OP-RW: TorsionFreeLiftFiber
+
 - from: RW-026
 - scope: Groups of form Z^r plus finite torsion, arbitrary subgroups H, with image K and intersection F=H cap T.
 - open_obligations: Classify lift orbits modulo Aut(T_F) in the shared-prime case and extend to non-abelian or non-finitely generated records only if later demanded.
 
 ## OP-RW: SharedPrimeExtensionPresentation
+
 - from: RW-027
 - scope: Finitely generated abelian G=Z^r plus finite T quotiented by finitely many columns, with Smith-reduced free projection and prime-by-prime torsion extension classes.
 - open_obligations: Extend orbit classification beyond small s<=3 and arbitrary m; separate extension-orbit equivalence from middle-group isomorphism in larger cases; test nonabelian extensions only if later introduced.
 
 ## OP-RW: FilteredResidueQuotientProfile
+
 - from: RW-028
 - scope: Finitely generated abelian presentations with residue-generated subgroup H and quotient by H, including finite and free parts.
 - open_obligations: Extend scope only if nonabelian composition or non-finitely generated records are explicitly introduced; keep Aut orbit classification separate from quotient-type classification.
 
 ## OP-RW: JointSubgroupOrbitRecord
+
 - from: RW-029
 - scope: Finite presentable abelian groups with diagonal relations, subgroup generated by columns, and tested rank<=2 plus one-free-summand examples.
 - open_obligations: General rank, multiple free summands, arbitrary prime powers, and comparison with full Aut-orbit canonicalization.
 
 ## OP-RW: FilteredSubgroupOrbitAudit
+
 - from: RW-030
 - scope: Finite abelian p-groups of rank three and small total degree, with distinguished characteristic subgroups and subgroups generated by at most three columns.
 - open_obligations: Extend to rank four and to odd primes; test larger total degrees and groups with multiple free summands.
@@ -554,7 +635,7 @@ File `regge_walk/antibody_abx_ledger_group_notation_v1.md` (status: CANDIDATE + 
 ### 4.2 NOT in ANA-200 — Expedition I results (exact wording quoted/paraphrased from the walk's ledger lines; all UNVERIFIED, none recomputed by the host or by this review)
 
 | # | RW | Claim (walk's wording) | Finite-checkable? |
-|---|----|------------------------|-------------------|
+| --- | ---- | ------------------------ | ------------------- |
 | N1 | RW-006, RW-007, RW-008 | Integral SNF/H₁ torsion for small face-attached graphs, e.g. RW-006: "D1-D4 SNF (1,6)/(1,4)/(1,1)/(3); H1=Z6/Z4/0/Z3+Z; H2=0/0/Z/Z3"; RW-007: "rank-3 bouquet phi=(12,18,30); D1-D4 SNF (1,1,30),(1,1,12),(1,1,12),(1,2); H1=Z30,Z12,Z12,Z+Z2; sat indices 30,12,12". ANA-200 works over R with weighted ℓ¹ quotients (P01–P04) and has no integral SNF table of this kind. | **Yes** — exact integer SNF recomputation per stated matrix; the consolidated report names RW-007 as a sample for exactly this next test. |
 | N2 | RW-003, RW-005 | Raw vs primitive defect distinction: "raw mod2 differs from primitive mod2" (RW-003); "raw mod2 exact vs primitive not" (RW-004/RW-006 form). No raw/primitive pair appears in P01–P29. | **Yes** — finite integer/modular arithmetic on the stated examples. |
 | N3 | RW-009, RW-010 | Broken-face coboundary orbit: "broken face orbit E+2uZ; invariant mod gcd(2u,m)" (RW-009); RW-010 double-flip face "boundary (2,-4,2,0), orbit -36+2Z, closure mod m only m=2". ANA-200 has no broken-face (∂₁∂₂≠0) orbit construction. | **Yes** — finite orbit/gcd computation on stated data. |
@@ -568,7 +649,7 @@ File `regge_walk/antibody_abx_ledger_group_notation_v1.md` (status: CANDIDATE + 
 ### 4.3 NOT in ANA-200 — Expedition II results (wording from `expedition_ii/summary.json` state lines; checker recorded EXECUTED_PASS for all ten steps, host receipt pending for most — see Antibody §2.5 Checker-Weakness)
 
 | # | RW | Claim (walk's wording) | Finite-checkable? |
-|---|----|------------------------|-------------------|
+| --- | ---- | ------------------------ | ------------------- |
 | N10 | RW-038 | "four-context table c00=20/29, c01=20/29, c10=21/29, c11=-21/29 has CHSH 82/29>2; no nonnegative global ±1 measure, signed Fourier weight exists; rational real 2x2 matrices and projections realize same and noncommute; complex/QM unnecessary". ANA-200 has the Bell positive-extension *theme* (§4.1.6) but not this table, this CHSH value, the signed Fourier weight, or the real-matrix realization. | **Yes** — exact rational arithmetic; the step's checker is recorded EXECUTED_PASS with a negative control (evaluator summary). Necessity OPEN. |
 | N11 | RW-031 | "Q-equal 3-mark/4-edge scalar complexes differ only in hidden 3-token reversible loop actions; ordered commutator returns in commuting case and not in noncommuting case." A concrete separating pair for P13's criterion in token-transport form; the pair itself is not in ANA-200. | **Yes** — finite token/permutation check; evaluator notes C5/C3 weak or redundant, C6 proved, C7 open, C8 assumed. |
 | N12 | RW-032 | "D_ord compares AB and BA with equal multiset Q data. Static Q cannot separate. Two-mark constant-0 and swap maps give 1 vs 0; reversible minimum is 3 marks; invertible group not needed." The minimality claim (reversible minimum 3) is the novel, falsifiable part. | **Yes** — finite enumeration for the stated small cases; the reversible-minimum claim is checkable by exhaustive search over 2-mark reversible systems as stated. |
@@ -641,4 +722,3 @@ and is the reason this Part exists:
   compression quality for that identity only. No transfer, no
   discovery, and no reliability guarantee follows, per the walk's own
   report.
-
