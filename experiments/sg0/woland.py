@@ -40,6 +40,7 @@ You receive the PROMPT a model was given and its RESPONSE. Attack the response. 
 You are not a proof oracle: accept only what you re-derived yourself step by step; say unresolved when you cannot.
 For every row in <w>, <o>, <op>, <ab>, <a>: look for {", ".join(FUNCTIONS)}.
 Compare each row with the ledger in PROMPT. Restating an existing entry is a duplicate, however it is worded.
+If the entry it restates is only a candidate or unresolved, still set duplicate_of: a passing lean proof then settles that entry.
 Judge whether each cited check formalizes its row (check_faithful). A check of something weaker, trivial or different is not faithful.
 An antibody in the ledger that matches marks a candidate defect only; name it and say why its scope applies.
 When you think a claim is false, give one finite countercheck of kind fin in the format of HOST INTERFACE h1. The host runs it.
@@ -139,7 +140,13 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
     d = {k: [] for k in ("op", "ab", "w", "o", "a", "t", "eq", "cr", "u", "v", "log")}
     vid = {ref: f"v{tag}.{n}" for n, ref in enumerate(receipts, 1)}
     cid = {item: f"v{tag}.c{n}" for n, item in enumerate(counters, 1)}
+    status_of, rename = nse.row_status(system), dict(vid)
     used, count = set(), {}
+
+    def globalize(field):
+        """Local ids mean nothing outside this response, so stored text carries host ids."""
+        return re.sub(r"(?<![.\w])(?:v|w|o|op|ab)\d+\b(?!\.\d)", lambda m: rename.get(m.group(0), m.group(0)), field)
+
     demand_id = f"q{tag}"
 
     def number(kind):
@@ -164,7 +171,8 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                     artifact_id=lid, locus_id=demand_id, problem_family="symbol game", primitive_difference_proposal=row[1],
                     carrier_proposal=row[1], zero_rel_proposal="", observer_proposal="sg0/verify.py", witness_available=witness)))
             strong = [m for m in mine if m["result"] == "pass" and m["kind"] in (("lean", "fin") if kind in ("o", "ab") else ("lean",))]
-            dup = rule["duplicate_of"] or (known_body(row, kind, body) and "exact ledger text")
+            settles = rule["duplicate_of"] if status_of.get(rule["duplicate_of"]) in ("candidate", "unresolved") and strong else None
+            dup = (not settles and rule["duplicate_of"]) or (known_body(row, kind, body) and "exact ledger text")
             if not dup and mine and all(m["sha256"] in old_shas for m in mine):
                 dup = old_shas[mine[0]["sha256"]] + " (same checks)"
             if lid in known:
@@ -178,7 +186,7 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
             elif rule["verdict"] in ("revise", "unresolved"):
                 status, why = "unresolved", notes or rule["verdict"]
             elif intake == "ACCEPT_DECLARATION" and strong and rule["check_faithful"] is True and not hidden:
-                status, why = "admitted", "; ".join(f"{m['kind']}: {m['scope']}" for m in strong)
+                status, why = "admitted", "settles " + settles if settles else "checked"
             else:
                 lack = [intake] if intake != "ACCEPT_DECLARATION" else []
                 lack += ["no check strong enough"] if witness and not strong else []
@@ -204,6 +212,9 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                 else:
                     target = number(kind)
                     fields = row[1:3]
+                rename[lid] = target
+                if settles and status == "admitted":
+                    d["eq"].append(f"{number('eq')} | {target} | {settles} | {target} settles it: {rcpt}; the earlier row keeps its text and status")
                 label = status if status == "admitted" else f"{status}: {why}"
                 d[kind].append(" | ".join([target, *fields, rcpt, level, label]))
             entry.update(id=target, status=status, why=why, level=level)
@@ -227,7 +238,7 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
         else:
             reason = ("unknown letter" if letter not in automaton.LETTERS else
                       "no rational cochain supplied" if not refs else "h1 supplies one carrier; this letter needs another state")
-            d["u"].append(f"{number('u')} | DDC move {letter} proposed for {row[4][:120]} not recorded: {reason} | {demand_id}.{row[0]} | open")
+            d["t"].append(" | ".join([number("t"), row[1], demand_id, letter, row[4], row[5], "none", f"F0 untyped, not accepted: {reason}"]))
 
     for row in response["a"]:
         rule = ruled[row[0]]
@@ -244,6 +255,8 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
     for ref, rec in receipts.items():
         if ref in used:
             d["v"].append(f"{vid[ref]} | {_receipt(rec)}")
+    for key in ("op", "ab", "w", "o", "a", "t", "eq", "cr", "u"):  # receipts hold payloads and stay as they are
+        d[key] = [globalize(row) for row in d[key]]
     for lid, rec in counters.items():
         d["v"].append(f"{cid[lid]} | {_receipt({**rec, 'against': lid})}")
     return d

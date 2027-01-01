@@ -132,8 +132,10 @@ def test_first_round_acquires_rejects_and_deduplicates(mocked):
     assert "rejected: false_claim" in row["w008.2"]
     assert "op007" in row["eq008.1"]
     assert "F3 automaton: lawful" in row["t008.1"] or any("F3 automaton: lawful" in l for l in row.values())
+    assert any("untyped, not accepted" in l and " | C | " in l for l in row.values())
     assert any("refused by automaton: ExactRepairFromNonExactClass" in l for l in row.values())
     m = dict(nse.json_rows(text, "ROUND METRICS:"))["m008"]
+    assert m["N"] == 2 and len(m["admitted_ids"]) == 4  # two checks, written up four ways
     assert m["operads_reused"] == ["op007"]
     assert m["antibodies_triggered"] == m["antibodies_confirmed"] == ["ab004"]
     assert m["rows"]["op"] == {"admitted": 1, "candidate": 1, "duplicate": 1}
@@ -214,8 +216,8 @@ def test_unreported_cost_is_charged_at_the_reservation_and_stays_unreported(tmp_
 
 
 @pytest.mark.parametrize("script,finish,code", [
-    (["", "", "", ""], "stop", "REPEATED_MALFORMED"),
-    ([R1] * 4, "length", "REPEATED_MALFORMED"),
+    ([""] * 6, "stop", "REPEATED_MALFORMED"),
+    ([R1] * 6, "length", "REPEATED_MALFORMED"),
     ([run.CallFailed("HTTP_503", True, False)] * 3, "stop", "TRANSPORT_FAILED"),
     ([run.CallFailed("HTTP_401", False, False)], "stop", "TRANSPORT_FAILED"),
     ([R2, ruling([("w1", "reject")]), R2, ruling([("w1", "reject")])], "stop", "NO_ACQUISITION"),
@@ -269,6 +271,22 @@ def test_admission_needs_a_faithful_check_and_no_hidden_admission():
         assert woland.dispose(8, packet, r, j, receipts, {})["log"][0]["status"] == status
 
 
+def test_stored_rows_carry_host_ids_and_a_proof_settles_an_open_candidate(tmp_path):
+    """Both faults were seen in the first live generation."""
+    first = reply(w="w1 | non-apartness is transitive | by hand, compare v1 | none\nw2 | see w1 | with v1 | v1", v=f"v1 | fin | {FIN_OK}", q="n")
+    second = reply(w="w1 | non-apartness is transitive | split at y | v1", v=f"v1 | lean | {LEAN_OK}", q="n")
+    mock = Mock([first, ruling([("w1", "accept"), ("w2", "accept")], next_demand="q010: q011: 1. Settle the open candidate."),
+                 second, ruling([{"id": "w1", "verdict": "accept", "duplicate_of": "w008.1"}])])
+    run.play(cfg(tmp_path, "--rounds", "2"), mock)
+    packet = nse.load(tmp_path / "NSE0_SG009.yaml")
+    assert "| see w008.1 | with v008.1 | v008.1 |" in packet["system_prompt"]
+    assert "\nq009: 1. Settle" in packet["user_prompt"]
+    later = nse.load(tmp_path / "NSE0_SG010.yaml")["system_prompt"]
+    status = nse.row_status(later)
+    assert status["w008.1"] == "candidate" and status["w009.1"] == "admitted" and "w009.1 settles it" in later
+    assert nse.acquired(later, 8) == 0 and nse.acquired(later, 9) == 1
+
+
 @pytest.mark.parametrize("text,needle", [
     ("<a>none</a>", "exactly once"),
     (reply(q="n"), "delta is empty"),
@@ -281,6 +299,12 @@ def test_admission_needs_a_faithful_check_and_no_hidden_admission():
 def test_malformed_responses_are_named(text, needle):
     with pytest.raises(nse.NseError, match=needle):
         nse.parse_response(text)
+
+
+def test_tag_names_inside_a_row_do_not_open_a_section():
+    """Seen in the first live round: NSE packets in prose use the same letters as the envelope."""
+    got = nse.parse_response(reply(w="w1 | <<t><t1>> binds a trace | <t> is a tag | none", u="u1 | open | why | where", q="n"))
+    assert got["t"] == [] and got["w"][0][1] == "<<t><t1>> binds a trace" and got["u"] == [["u1", "open; why; where"]]
 
 
 @pytest.mark.parametrize("text", [

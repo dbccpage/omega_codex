@@ -141,9 +141,9 @@ def parse_response(text: str) -> dict:
     """Sections and typed rows, or NseError naming every defect found."""
     bad, sections = [], {}
     for tag in SECTIONS:
-        found = re.findall(rf"<{tag}>(.*?)</{tag}>", text, re.S)
+        found = re.findall(rf"^[ \t]*<{tag}>(.*?)</{tag}>[ \t]*$", text, re.S | re.M)
         if len(found) != 1:
-            bad.append(f"section <{tag}> must appear exactly once and be closed (found {len(found)})")
+            bad.append(f"section <{tag}> must appear exactly once, start its own line and be closed (found {len(found)})")
         else:
             sections[tag] = clean(found[0]).strip("\n")
     if bad:
@@ -186,13 +186,16 @@ def _rows(tag, body, arity, bad):
             bad.append(f"<{tag}> has text before its first row: {line.strip()[:60]!r}")
             return []
     rows, seen = [], set()
+    shape = next(l.split(">", 1)[1].strip() for l in HOST_INTERFACE.split("\n") if l.startswith(f"  <{tag}>")) if tag != "v" else "v1 | kind | payload"
     for chunk in chunks:
         parts = [p.strip() for p in chunk.split(" | ", arity - 1)] if tag == "v" else \
                 [" ".join(p.split()) for p in re.split(r"\s\|\s", chunk)]
         if tag == "v" and len(parts) == 3:
             parts[2] = re.sub(r"^```\w*\n|\n?```$", "", chunk.split(" | ", 2)[2].strip("\n ")).rstrip()
+        if tag == "u" and len(parts) > arity:  # extra notes on an obligation lose nothing when joined
+            parts = [parts[0], "; ".join(parts[1:])]
         if len(parts) != arity:
-            bad.append(f"<{tag}> row {parts[0]!r} has {len(parts)} fields, needs {arity}")
+            bad.append(f"<{tag}> row {parts[0]!r} has {len(parts)} fields, needs {arity}: {shape}")
             continue
         if not parts[0].startswith(tag):
             bad.append(f"<{tag}> row id {parts[0]!r} must start with {tag}")
@@ -268,6 +271,32 @@ def block_rows(system: str, header: str) -> list[list[str]]:
         elif on and " | " in line:
             out.append([p.strip() for p in line.strip().split(" | ", 1)])
     return out
+
+
+def row_status(system: str) -> dict[str, str]:
+    """Host row id -> status word, for every piped w, o, op and ab row."""
+    out = {}
+    for line in system.split("\n"):
+        parts = line.strip().split(" | ")
+        if len(parts) >= 6 and re.fullmatch(r"(op|ab)\d{3}|[wo]\d{3}\.\d+", parts[0]):
+            out[parts[0]] = parts[-1].split(":")[0]
+    return out
+
+
+def acquired(system: str, gen: int) -> int:
+    """N: distinct checks, first seen in round ``gen``, that stand behind admitted rows.
+
+    Rows are not counted: one fact written as a result, a countermodel and an antibody is one fact.
+    """
+    sha = {rid: r["sha256"] for rid, r in json_rows(system, "VERIFICATION RECEIPTS:") if r["result"] == "pass"}
+    tag = f"v{gen:03d}."
+    before = {s for rid, s in sha.items() if int(rid[1:4]) < gen}
+    cited = set()
+    for line in system.split("\n"):
+        parts = line.strip().split(" | ")
+        if len(parts) >= 6 and parts[-1] == "admitted":
+            cited |= {sha[r] for r in parts[-3].split(",") if r.startswith(tag) and r in sha}
+    return len(cited - before)
 
 
 def json_rows(system: str, header: str) -> list[tuple[str, dict]]:

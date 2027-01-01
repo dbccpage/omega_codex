@@ -30,7 +30,7 @@ HERE = Path(__file__).resolve().parent
 API = "https://openrouter.ai/api/v1"
 MODEL = "deepseek/deepseek-v4.1-flash-1214"
 CHECKPOINT = 5
-TRANSPORT_RETRIES, FORMAT_REPAIRS, MALFORMED_LIMIT, IDLE_LIMIT = 2, 1, 2, 2
+TRANSPORT_RETRIES, FORMAT_REPAIRS, MALFORMED_LIMIT, IDLE_LIMIT = 2, 2, 2, 2
 
 
 class Stop(Exception):
@@ -246,10 +246,11 @@ def rebuild(packet, delta, ruling, gen, metrics):
         system = nse.append_rows(system, header.strip(), delta[key])
     system = nse.append_rows(system, "ROUND METRICS:", [f"m{gen:03d} | {json.dumps(metrics, ensure_ascii=False)}"])
     n = f"{gen + 1:03d}"
-    user = (f"<<sg><{n}>><<m><0><1><3>><<q><{n}>>\nq{n}: {nse.clean(ruling['next_demand']).strip()}\n"
+    demand = re.sub(r"^(\s*q\d+\s*:\s*)+", "", nse.clean(ruling["next_demand"]).strip())  # the host numbers demands
+    user = (f"<<sg><{n}>><<m><0><1><3>><<q><{n}>>\nq{n}: {demand}\n"
             f"EXECUTION: delta only, under UPDATE CONTRACT and HOST INTERFACE h1. Reuse ledger entries by ID. Parent demand q{gen:03d}; "
             "its open parts are in UNRESOLVED OBLIGATIONS. Give a check for every w, o, op and ab row that a check can settle; "
-            "general claims need lean. 800 tokens + essential proof.\n")
+            "general claims need lean. To settle an open candidate, restate it with a lean check. 800 tokens + essential proof.\n")
     new = nse.check_packet({"system_prompt": nse.clean(system), "user_prompt": user})
     nse.guard(packet["system_prompt"], new["system_prompt"])
     return new
@@ -270,7 +271,7 @@ def score(gen, packet, response, ruling, delta, receipts, counters, calls, verif
     nid = [e["id"] for e in fresh]
     fixes = [s for s in delta["t"] if s.split(" | ")[3] == "E"]
     return {
-        "V": levels, "N": len(fresh),
+        "V": levels, "N": None, "N_rule": "distinct new checks behind admitted rows",
         "C": {"prompt_bytes": len((packet["system_prompt"] + packet["user_prompt"]).encode()), "prompt_tokens": derive[0]["in"],
               "delta_bytes": added, "duplicates_collapsed": len(delta["eq"]), "round_trip": True},
         "O": {"new_obligations": len(delta["u"]), "unresolved_rows": sum(e["status"] == "unresolved" for e in log),
@@ -278,7 +279,7 @@ def score(gen, packet, response, ruling, delta, receipts, counters, calls, verif
         "L": {"derive_s": round(sum(c["seconds"] for c in derive), 2), "adjudicate_s": round(sum(c["seconds"] for c in judge), 2),
               "verify_s": round(verify_seconds, 2)},
         "B": totals(derive + judge), "demand": f"q{gen:03d}", "models": [derive[-1]["model"], judge[-1]["model"]],
-        "rows": per, "new_ids": nid, "operads_reused": [o for o in ruling["operads_reused"] if o in nse.ledger_ids(packet["system_prompt"])],
+        "rows": per, "new_ids": nid, "admitted_ids": [e["id"] for e in log if e["status"] == "admitted"], "operads_reused": [o for o in ruling["operads_reused"] if o in nse.ledger_ids(packet["system_prompt"])],
         "antibodies_triggered": sorted({a for e in log for a in e["antibodies"]}),
         "antibodies_confirmed": sorted({a for e in log if e["confirmed"] and e["status"] == "rejected" for a in e["antibodies"]}),
         "repairs": {"format": len(derive) + len(judge) - 2, "ddc_exact_lawful": sum("lawful" == s.rsplit(": ", 1)[-1] for s in fixes),
@@ -300,6 +301,12 @@ def play_round(path: Path, packet: dict, caller: Caller, cfg) -> tuple[Path, dic
     seconds = time.perf_counter() - start
     delta = woland.dispose(gen, packet, response, ruling, receipts, counters)
     metrics = score(gen, packet, response, ruling, delta, receipts, counters, (derive, judge), seconds, cfg, caller.ledger.spent())
+    # N is read off the rebuilt text, so a reader of the YAML can recompute it.
+    metrics["N"] = nse.acquired(rebuild(packet, delta, ruling, gen, metrics)["system_prompt"], gen)
+    old = {k: nse.acquired(packet["system_prompt"], int(k[1:])) for k, m in nse.json_rows(packet["system_prompt"], "ROUND METRICS:")
+           if "N_rule" not in m}
+    if old:
+        metrics["N_restated"] = old  # rounds written when N still counted rows
     new = rebuild(packet, delta, ruling, gen, metrics)
     # Prime 001: every stable ID and demand must survive transport into the next generation.
     old_ids = tuple(dict.fromkeys(known))
@@ -373,7 +380,7 @@ def play(cfg, transport=None) -> dict:
             print(f"{path.name}: V={metrics['V']} N={metrics['N']} O={metrics['O']} B={metrics['B']}", flush=True)
             if not metrics["demand_preserved"]:
                 raise Stop("DEMAND_FIDELITY_LOST", f"adjudicator: the reply to {metrics['demand']} did not keep its demand")
-            if left and len(history) >= IDLE_LIMIT and not any(m["N"] for m in history[-IDLE_LIMIT:]):
+            if left and len(history) >= IDLE_LIMIT and not any(m["N"] or m["new_ids"] for m in history[-IDLE_LIMIT:]):
                 raise Stop("NO_ACQUISITION", f"{IDLE_LIMIT} rounds in a row acquired nothing")
             # Prime 002. No lift or carrier change is made here, so minimal_lift holds vacuously.
             if left and not prime.PrimeTriadEngine(budget=1, delta_control=1).can_continue(
@@ -410,7 +417,7 @@ def _compare(text):
 
 def reconstruct(cfg, caller, packet, block) -> dict:
     """Ask one earlier demand again, without and with what was acquired since, and compare."""
-    target = next((m for m in block if "F3" in m["V"]), None) or next((m for m in block if m["N"]), None)
+    target = next((m for m in block if "F3" in m["V"]), None) or next((m for m in block if m["new_ids"]), None)
     if target is None:
         return {"status": "nothing was acquired, so there is nothing to reconstruct"}
     gen = int(target["demand"][1:])
