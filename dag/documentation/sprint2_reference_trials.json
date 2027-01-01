@@ -1,0 +1,2513 @@
+{
+ "base_revision": "fa749ab4d979684bffdb57c242b69ff0c4af66ca",
+ "note": "Reference objects for the Sprint 2 contract trial. Node fields, edges and spine assignment extracted from dag/v2 and dag/codex_spine.json at the base revision; locator classes recomputed at the base revision (git blob bytes vs recorded hashes, Sprint 1 classification rules); identical to the Sprint 1 pin classes for all ten objects.",
+ "objects": {
+  "R1_primitive_difference": {
+   "id": "DER-01",
+   "code": "N03-N09-PRIMITIVE-DIFFERENCE",
+   "title": "Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution",
+   "bucket": "DERIVED",
+   "status_detail": "LEAN4_AND_RUST_VERIFIED",
+   "claim_role": "characterization",
+   "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+   "gate_status": "LEGACY_UNATTESTED",
+   "schema_version": "2.0.0",
+   "revision": 2,
+   "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
+   "statement_first_300": "Global pairwise soundness of a relation R (every related pair is non-identical) is equivalent to irreflexivity of R; a local off-diagonal pair does not force global irreflexivity on larger carriers; on Bool, S2 is irreflexive, symmetric, and complete off-diagonal with unique counterpart involution.",
+   "holds_on": [
+    "S0_lean_core_host",
+    "S1_off_diagonal_pair_witness"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "08A02",
+     "key": "relational-structures",
+     "label": "Relational systems, laws of composition",
+     "review_slug": "primitive-difference",
+     "role": "primary",
+     "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
+     "system": "MSC2020"
+    },
+    {
+     "code": "20",
+     "key": "group-theory",
+     "label": "Group theory and generalizations",
+     "review_slug": "primitive-difference",
+     "role": "secondary",
+     "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "propext"
+     ],
+     "file": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+     "kind": "lean_decl",
+     "module": "PrimitiveDifference",
+     "receipt_path": "dag/derivations/01_pregenesis/lean_receipts_primitive_difference_verification.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+     "theorems": [
+      "irrefl_witness_ne",
+      "irrefl_iff_soundness",
+      "universal_soundness_iff_entails_irrefl",
+      "local_pair_does_not_force_irrefl",
+      "S2_legacy_reading",
+      "S2_irrefl",
+      "counterpart_involution",
+      "counterpart_ne",
+      "counterpart_characterization",
+      "counterpart_unique",
+      "swap_preserves_relation",
+      "counterpart_equivariant",
+      "no_swap_fixed_participant",
+      "no_invariant_unary_separator",
+      "difference_correct",
+      "binary_difference_swap_invariant",
+      "binary_difference_nonconstant",
+      "nontrivial_output_action",
+      "identified_witness_violates_irrefl",
+      "reject_iff_identifies",
+      "reject_invariant_under_input_swap",
+      "reject_invariant_under_output_swap",
+      "registered_refusal_correct",
+      "registered_refusal_on_collapse",
+      "registered_acceptance_on_identity",
+      "static_relation_does_not_force_refusal"
+     ]
+    },
+    {
+     "content_sha256": "b756359658ae331b550f3a0e6390e9ca79fbccc5d55f242c739b29c21d4d3216",
+     "kind": "local_disk",
+     "path": "fm/lean/AnomalonCosmos/Unpointed/PrimitiveWitness.lean",
+     "role": "secondary_lean_source"
+    },
+    {
+     "kind": "local_disk",
+     "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+     "role": "secondary_lean_source"
+    },
+    {
+     "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+     "crate": "checks_g02",
+     "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_primitive_difference"
+    },
+    {
+     "content_sha256": "1995a79d840d1b6b58acaaea126edf445ded279e3861c4a03ab72c2b1e28d866",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_01_evidence_symmetric_primitive_difference.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "7fb55c20bcba7c2ec39c87b5d2ef8ad90e17cd1c36c550b4dc0e2e8ed9603049",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "2edb173b2a1eae6b594f72b7f99759a58ad24a1bcd2dc5b19c51ced3c0bde764",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "f73aafbb87993e3dd6feed130be16c27309d1e59d65a82e0f917b5fad1631a1a",
+     "kind": "local_disk",
+     "path": "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "6b96295514bcc0a873cd0e99147f535d29d556c8a8e8448490485c6a8689cabc",
+     "kind": "local_disk",
+     "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Primitive_Witness.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "5bc72b323890f83d2c718d6ddd503e9fabe33fe529d56efdf13def10624294bd",
+     "kind": "local_disk",
+     "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/primitive_witness.json",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "d9115795bd50b7119ebd47296e663e629e92d754abdb9e7492ee46ca7e09d356",
+     "kind": "local_disk",
+     "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py",
+     "role": "legacy_audit_script_archived"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-02",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-02",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-04",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-103",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-112",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-143",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-16002",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-16602",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-183",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-250",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-330",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-36",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-45",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-83",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-86",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-90",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "DER-157",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "DER-193",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "OWE-7109",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "OWE-3949",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "OWE-3950",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "OWE-4436",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/47/der-01.json",
+   "spine_assignment": "R1",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/01_pregenesis/lean_receipts_primitive_difference_verification.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "local_disk",
+     "path": "fm/lean/AnomalonCosmos/Unpointed/PrimitiveWitness.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_01_evidence_symmetric_primitive_difference.md",
+     "classification": "matching"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md",
+     "classification": "matching"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+     "classification": "matching"
+    },
+    {
+     "kind": "local_disk",
+     "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Primitive_Witness.md",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/primitive_witness.json",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py",
+     "classification": "matching"
+    }
+   ]
+  },
+  "R2_additive_L1_derivation": {
+   "id": "DER-11040",
+   "code": "DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1",
+   "title": "A gauge additive on disjoint supports and homogeneous on each axis is a weighted L1; the unweighted L1 needs equal unit gauges of value 1",
+   "bucket": "DERIVED",
+   "status_detail": "LEAN4_AND_RUST_VERIFIED",
+   "claim_role": "characterization",
+   "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+   "gate_status": "LEGACY_UNATTESTED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "ea4fab73a5f503f83ee743f13922046dcaf8e2ca70a0c57065f893184f4bb4c1",
+   "statement_first_300": "In fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 3, written against TFQ-0357, and nothing is copied from a legacy reposit",
+   "holds_on": [
+    "S0_lean_core_host"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "15",
+     "key": "linear-algebra",
+     "label": "Linear and multilinear algebra; matrix theory",
+     "review_slug": "disjoint-additive-axis-homogeneous-gauges-are-weighted-l1",
+     "role": "primary",
+     "statement_sha256": "ea4fab73a5f503f83ee743f13922046dcaf8e2ca70a0c57065f893184f4bb4c1",
+     "system": "MSC2020"
+    },
+    {
+     "code": "46",
+     "key": "functional-analysis",
+     "label": "Functional analysis",
+     "review_slug": "disjoint-additive-axis-homogeneous-gauges-are-weighted-l1",
+     "role": "secondary",
+     "statement_sha256": "ea4fab73a5f503f83ee743f13922046dcaf8e2ca70a0c57065f893184f4bb4c1",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "file": "fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean",
+     "kind": "lean_decl",
+     "module": "WitnessedDifference.DisjointAdditiveGauge",
+     "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "9daa28b6e61454624d8097f7ec33253c424e65c5b9cdc30b1f2a8521b9b9a6fa",
+     "theorems": [
+      "add_zero_zero",
+      "gauge_zero",
+      "trunc_zero",
+      "trunc_succ",
+      "trunc_disjoint_single",
+      "disjoint_additive_is_weighted_l1",
+      "sumTo_scale",
+      "sumTo_congr",
+      "symmetric_is_multiple_of_l1",
+      "normalised_symmetric_is_l1",
+      "weighted_disjoint_additive",
+      "single_at_ne",
+      "single_at_self",
+      "weighted_axis_homogeneous",
+      "weighted_has_both_properties",
+      "weighted_is_not_l1",
+      "two_properties_do_not_force_l1"
+     ]
+    },
+    {
+     "bound_sha256": "4a37936df8d8291b741d236b99dd20f435aa3a349284461ffd0a510b3f2da345",
+     "crate": "checks_g07",
+     "file": "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "test:test_disjoint_additive_gauge"
+    },
+    {
+     "bound_sha256": "ecc6b21d86e6194d9716f1807b01e0be84eafb20e8530cae22e840e657f97728",
+     "crate": "checks_g09",
+     "file": "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "test:test_disjoint_additive_gauge_mutations"
+    },
+    {
+     "content_sha256": "803f1458f1036c6748a000eb4ba5464b89a652cb4cf250714663dcdf9b283038",
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/disjoint_additive_gauge.rs",
+     "role": "rust_implementation"
+    },
+    {
+     "content_sha256": "21b60733e04b7b3c8e0c4915e506e6db4d0523a9ef30f24877e893df8ce5ddc0",
+     "kind": "local_disk",
+     "path": "dag/derivations/09_information/der_11040_disjoint_additive_gauge.md",
+     "role": "document_reference"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "from_id": "TFQ-0357",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "DER-12300",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "DER-12308",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/57/der-11040.json",
+   "spine_assignment": "B-GEO",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/09_information/evidence/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/disjoint_additive_gauge.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/09_information/der_11040_disjoint_additive_gauge.md",
+     "classification": "stale"
+    }
+   ]
+  },
+  "R3_quadratic_L2_selection": {
+   "id": "DER-12300",
+   "code": "POWER-CHART-KEPT-BY-TWO-SECTOR-MIXING-IS-EQUAL-WEIGHT-SQUARE",
+   "title": "A two-sector power chart keeps weight under the exchange (a, b) to (a + b, a - b) exactly when its weights are equal and its exponent is 2",
+   "bucket": "DERIVED",
+   "status_detail": "LEAN4_AND_RUST_VERIFIED",
+   "claim_role": "characterization",
+   "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+   "gate_status": "LEGACY_UNATTESTED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "21c0586c159e6ac0e99bb1949679985e794d0d06408b518176d4ebfd535843ab",
+   "statement_first_300": "In fm/lean/Math/WitnessedDifference/PowerChartSelector.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.TwoMoves; Milestone 3, sub-derivation 3.6 of dag/derivations/08_spine/milestones/top_ten_milestones.md, with the first piece of the IMG-03 slice ap",
+   "holds_on": [
+    "S0_lean_core_host"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "15",
+     "key": "linear-algebra",
+     "label": "Linear and multilinear algebra; matrix theory",
+     "review_slug": "equal-weight-square-power-chart-selected-by-sum-and-difference-mixing",
+     "role": "primary",
+     "statement_sha256": "21c0586c159e6ac0e99bb1949679985e794d0d06408b518176d4ebfd535843ab",
+     "system": "MSC2020"
+    },
+    {
+     "code": "26D",
+     "key": "inequalities",
+     "label": "Inequalities in real analysis",
+     "review_slug": "equal-weight-square-power-chart-selected-by-sum-and-difference-mixing",
+     "role": "secondary",
+     "statement_sha256": "21c0586c159e6ac0e99bb1949679985e794d0d06408b518176d4ebfd535843ab",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "file": "fm/lean/Math/WitnessedDifference/PowerChartSelector.lean",
+     "kind": "lean_decl",
+     "module": "WitnessedDifference.PowerChartSelector",
+     "receipt_path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_power_chart_selector_verification.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5",
+     "theorems": [
+      "mix_twice",
+      "mix_not_onto",
+      "absPow_zero_left",
+      "absPow_one",
+      "absPow_neg_one",
+      "absPow_two",
+      "absPow_sq",
+      "absPow_exp_zero",
+      "square_identity",
+      "equal_squares_keep",
+      "keeping_forces_scale_two",
+      "two_pow_eq_four",
+      "keeping_forces_exponent_two",
+      "selector",
+      "l1_does_not_keep",
+      "unequal_squares_do_not_keep",
+      "zero_exponent_keeps",
+      "zero_weights_keep",
+      "swap_keeps",
+      "swap_selects_no_exponent",
+      "no_unit_scale",
+      "keeps_iff_parallelogram",
+      "squareComparison_N",
+      "square_capacity_conservation",
+      "square_reciprocity",
+      "c4_parseval",
+      "c4_l1_not_scaled"
+     ]
+    },
+    {
+     "bound_sha256": "308500622d3f261f31b30ce5649de2eb0c9168d11de0ae116a38d2aff0bbaffb",
+     "crate": "checks_g07",
+     "file": "code/rust/checks/checks_g07/tests/test_power_chart_selector.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "test:test_power_chart_selector"
+    },
+    {
+     "bound_sha256": "f2d82c89a8d3beee425159e58d328617af1317d93c439daedea7c3ee5d96661b",
+     "crate": "checks_g09",
+     "file": "code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "test:test_power_chart_selector_mutations"
+    },
+    {
+     "content_sha256": "870f862127d9d01e14f6a75f02be25fac6333dabca1ec00376a7a0ae5a6a17ef",
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/power_chart_selector.rs",
+     "role": "rust_implementation"
+    },
+    {
+     "content_sha256": "e4d337ddb8893d94cfa174de8dc00ac477ef23292484506e87a7caeb2a92b68d",
+     "kind": "local_disk",
+     "path": "dag/derivations/08_l1_to_l2/der_12300_power_chart_selector.md",
+     "role": "document_reference"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "from_id": "DER-11040",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-82",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "DER-12301",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "DER-12306",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "IMG-03",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "OWE-10300",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/4e/der-12300.json",
+   "spine_assignment": "B-PHYS",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/Math/WitnessedDifference/PowerChartSelector.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_power_chart_selector_verification.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g07/tests/test_power_chart_selector.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/power_chart_selector.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/08_l1_to_l2/der_12300_power_chart_selector.md",
+     "classification": "stale"
+    }
+   ]
+  },
+  "R4_owed_conservation_premise": {
+   "id": "OWE-15",
+   "code": "WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE",
+   "title": "Witness Capacity Conservation Admission Bridge (Move 2)",
+   "bucket": "OWED",
+   "status_detail": "PRICED_PROOF_OBLIGATION",
+   "claim_role": "open-obligation",
+   "layer": "6_OWED_BRIDGES",
+   "gate_status": "OWED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",
+   "statement_first_300": "The 18-field comparison on integer pairs fails the proposed conservation equation at two basis vectors. Conservation costs an additional term. Historical obligation: OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison. Bare counting cost exhibits a +4 two-sector quadratic capacity defect",
+   "holds_on": [
+    "capacity_conservation_terms"
+   ],
+   "defines_terms": [
+    "capacity_conservation_terms"
+   ],
+   "subjects": [
+    {
+     "code": "46",
+     "key": "functional-analysis",
+     "label": "Functional analysis",
+     "review_slug": "two-sector-quadratic-conservation",
+     "role": "primary",
+     "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",
+     "system": "MSC2020"
+    },
+    {
+     "code": "15",
+     "key": "linear-algebra",
+     "label": "Linear and multilinear algebra; matrix theory",
+     "review_slug": "two-sector-quadratic-conservation",
+     "role": "secondary",
+     "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+     "crate": "checks_g08",
+     "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_one_way_of_seeing"
+    },
+    {
+     "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "3a79345a3bb8eb0c7703e4fe854ab2b7a59b83bde5b19f1dd1cd4c2fbc514e1f",
+     "kind": "local_disk",
+     "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
+     "kind": "local_disk",
+     "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+     "role": "document_reference"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "from_id": "DER-84",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "from_id": "DER-85",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "from_id": "DER-9202",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "IMG-03",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "IMG-04",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-82",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/b8/owe-15.json",
+   "spine_assignment": "R4",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+     "classification": "stale"
+    }
+   ]
+  },
+  "R5_bell_local_to_global": {
+   "id": "DER-12611",
+   "code": "SR-BIPARTITE-NO-SIGNALLING-CORE-AND-PR-BOX-SEPARATION",
+   "title": "Milestone 6.3: Exact Bipartite Marginal No-Signalling, Local Product CHSH Bound, PR-Box Separation, and Signalling Control",
+   "bucket": "DERIVED",
+   "status_detail": "LEAN4_AND_RUST_VERIFIED",
+   "claim_role": "verification",
+   "layer": "6_WDP_CANONICAL_CHAPTER",
+   "gate_status": "LEGACY_UNATTESTED",
+   "schema_version": "2.0.0",
+   "revision": 2,
+   "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
+   "statement_first_300": "In fm/lean/NoSignallingCore.lean, formalizes unnormalized integer bipartite correlation boxes with uniform setting total D > 0, checks that local product strategies satisfy Alice and Bob marginal no-signalling and obey CHSH <= 2 D across all 16 deterministic tables, checks that the Popescu-Rohrlich ",
+   "holds_on": [
+    "S0_lean_core_host"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "81P13",
+     "key": "contextuality",
+     "label": "Contextuality in quantum theory",
+     "review_slug": "local-chsh-bound-and-nonsignalling-pr-box-control",
+     "role": "primary",
+     "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
+     "system": "MSC2020"
+    },
+    {
+     "code": "81",
+     "key": "quantum-theory",
+     "label": "Quantum theory",
+     "review_slug": "local-chsh-bound-and-nonsignalling-pr-box-control",
+     "role": "secondary",
+     "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
+     "system": "MSC2020"
+    },
+    {
+     "code": "60",
+     "key": "probability",
+     "label": "Probability theory and stochastic processes",
+     "review_slug": "local-chsh-bound-and-nonsignalling-pr-box-control",
+     "role": "secondary",
+     "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "file": "fm/lean/Sciences/Physics/Quantum/NoSignallingCore.lean",
+     "kind": "lean_decl",
+     "module": "WitnessedDifference.NoSignallingCore",
+     "receipt_path": "dag/derivations/09_information/no_signalling_core/evidence/lean.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "e9c5714fdd436b13a4a6df472b99a1af4c51ff151669f77e9b8a01f61a6b0e91",
+     "theorems": [
+      "sumRange_add",
+      "sumRange_mul_left",
+      "sumRange_mul_right",
+      "sumRange_swap",
+      "sumRange_congr",
+      "checkNoSignalling_sound",
+      "product_is_noSignalling",
+      "add_noSignalling",
+      "scale_noSignalling",
+      "local_bob_kernel_marginal",
+      "local_bob_kernel_preserves_alice_ns",
+      "coinTable_noSignalling_not_product",
+      "prTable_exceeds_all_deterministic",
+      "sigTable_refused"
+     ]
+    },
+    {
+     "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+     "crate": "checks_g02",
+     "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_primitive_difference"
+    },
+    {
+     "bound_sha256": "43208efcfb90845481b40e7c0a6d69acabe0cda33af049150723a6066855ea0c",
+     "crate": "checks_g07",
+     "file": "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "test:test_relativity_m6_m7"
+    },
+    {
+     "content_sha256": "64a1e8211d94ee65ec00261f20c31d60a52e7f693d96a6226d228ad2f8789dc1",
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/no_signalling_core.rs",
+     "role": "rust_implementation"
+    },
+    {
+     "content_sha256": "3d17d81bed23b02cf57e20877cffa5bff0355576e0440fdd2ca1ff2248bb560b",
+     "kind": "local_disk",
+     "path": "dag/derivations/09_information/der_12610_special_relativity_slices.md",
+     "role": "document_reference"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-16577",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/53/der-12611.json",
+   "spine_assignment": "B-PHYS",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/Sciences/Physics/Quantum/NoSignallingCore.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/09_information/no_signalling_core/evidence/lean.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/no_signalling_core.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/09_information/der_12610_special_relativity_slices.md",
+     "classification": "stale"
+    }
+   ]
+  },
+  "R6_counterexample": {
+   "id": "DER-80",
+   "code": "WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE",
+   "title": "Readout Non-Uniqueness: Quartic Conservation Failure and Z[sqrt(2)] Galois Conjugate Plurality",
+   "bucket": "DERIVED",
+   "status_detail": "LEAN4_AND_RUST_VERIFIED",
+   "claim_role": "countermodel",
+   "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+   "gate_status": "LEGACY_UNATTESTED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "f2ca52671291613aff89acc36130007435b9b6fdafe9d8e6ddfe32cce45cda4b",
+   "statement_first_300": "Constructive Lean 4.33.0 formalization in WitnessedDifference.ReadoutPlurality (Slice S5, 10 theorems, zero placeholders, zero Classical.choice): shows that two-sector comparison on [3,4,0] conserves the quadratic total (50 = 50) but breaks the quartic total (1348 != 2402), while over QS2 (Z[sqrt(2)",
+   "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "16",
+     "key": "rings-and-algebras",
+     "label": "Associative rings and algebras",
+     "review_slug": "quadratic-readout-and-conjugate-alternatives",
+     "role": "primary",
+     "statement_sha256": "f2ca52671291613aff89acc36130007435b9b6fdafe9d8e6ddfe32cce45cda4b",
+     "system": "MSC2020"
+    },
+    {
+     "code": "15",
+     "key": "linear-algebra",
+     "label": "Linear and multilinear algebra; matrix theory",
+     "review_slug": "quadratic-readout-and-conjugate-alternatives",
+     "role": "secondary",
+     "statement_sha256": "f2ca52671291613aff89acc36130007435b9b6fdafe9d8e6ddfe32cce45cda4b",
+     "system": "MSC2020"
+    },
+    {
+     "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+     "key": "quantum-formalism",
+     "label": "Quantum correlations, foundations & formalism",
+     "review_slug": "quadratic-readout-and-conjugate-alternatives",
+     "role": "secondary",
+     "statement_sha256": "f2ca52671291613aff89acc36130007435b9b6fdafe9d8e6ddfe32cce45cda4b",
+     "system": "PhySH"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "file": "fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean",
+     "kind": "lean_decl",
+     "module": "WitnessedDifference.ReadoutPlurality",
+     "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_readout_plurality_verification.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "0b429610c55805125563a706e185d9e262b2fce9d4fbec1c43f7a927ca729e20",
+     "theorems": [
+      "quadratic_conserved_two_sector",
+      "quartic_not_conserved_two_sector",
+      "qs2_weights",
+      "qs2_weights_nonneg",
+      "qs2_both_readouts_normalise",
+      "qs2_readouts_diverge",
+      "qs2_order_reversal",
+      "g_half_nonneg",
+      "g_half_two_sector_conserved",
+      "g_half_sq_ne"
+     ]
+    },
+    {
+     "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+     "crate": "checks_g02",
+     "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_primitive_difference"
+    },
+    {
+     "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+     "crate": "checks_g08",
+     "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_one_way_of_seeing"
+    },
+    {
+     "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+     "crate": "workspace",
+     "file": "code/rust/tests/spine/information.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "file:information"
+    },
+    {
+     "content_sha256": "838262a3d6988c98e897c18e24a6da56c34ac6b7df54ff38513f177ab767d3fc",
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/pair_scalars.rs",
+     "role": "rust_implementation"
+    },
+    {
+     "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
+     "kind": "local_disk",
+     "path": "dag/README.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "15177dda266408e618ea209c259c157a774bf36d82782af6ce2931718cc2281a",
+     "kind": "local_disk",
+     "path": "dag/derivations/06_wdp/der_80_wdp_readout_plurality_quartic_and_qs2_conjugate.md",
+     "role": "document_reference"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-62",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-76",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-03",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-04",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-82",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "OWE-3885",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/f3/der-80.json",
+   "spine_assignment": "R4",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/Math/WitnessedDifference/ReadoutPlurality.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_readout_plurality_verification.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/tests/spine/information.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/pair_scalars.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/README.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/06_wdp/der_80_wdp_readout_plurality_quartic_and_qs2_conjugate.md",
+     "classification": "stale"
+    }
+   ]
+  },
+  "R7_computable_lean_definition": {
+   "id": "DER-24507",
+   "code": "INTAKE-RESULT-4507",
+   "title": "Quantum trace of identity is quantum dimension, by rfl (quantumTrace_id_eq_quantumDim)",
+   "bucket": "DERIVED",
+   "status_detail": "LEAN4_VERIFIED",
+   "claim_role": "definition",
+   "layer": "5_INTERNAL_METATHEORY",
+   "gate_status": "APPROVED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "6443636e1466e3d32c1800cc1083e2afaf4d2175aef458412f4bd1fad6f8cad5",
+   "statement_first_300": "Quantum trace of identity is quantum dimension, by rfl (quantumTrace_id_eq_quantumDim).",
+   "holds_on": [
+    "S0_lean_core_host"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "18M10",
+     "key": "compact-closed-categories",
+     "label": "Traced monoidal categories, compact closed categories, star-autonomous categories",
+     "review_slug": "identity-quantum-trace",
+     "role": "primary",
+     "statement_sha256": "6443636e1466e3d32c1800cc1083e2afaf4d2175aef458412f4bd1fad6f8cad5",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "file": "fm/lean/ProofChecks/Reasoning/GradeOne/HigherCategories.lean",
+     "kind": "lean_decl",
+     "module": "Reasoning.GradeOne.HigherCategories",
+     "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+     "theorems": [
+      "quantumTrace_id_eq_quantumDim"
+     ]
+    },
+    {
+     "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
+     "kind": "local_disk",
+     "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "4d5c0626c8b26b5a1d2fb30792a9b7190cbfcf150b72a6a788d75e6e401236e6",
+     "kind": "local_disk",
+     "path": "fm/lean/Math/Analysis/FourierLLogL/Paths/Ribbon.lean",
+     "role": "document_reference"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "extends_to",
+     "is_deductive": true,
+     "to_id": "OWE-4507",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/81/der-24507.json",
+   "spine_assignment": null,
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/ProofChecks/Reasoning/GradeOne/HigherCategories.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "fm/lean/Math/Analysis/FourierLLogL/Paths/Ribbon.lean",
+     "classification": "matching"
+    }
+   ]
+  },
+  "R8_nonmathematical_object": {
+   "id": "OWE-04",
+   "code": "M1-M3-UNFREEZING-MECHANISMS",
+   "title": "Post-Seal Unfreezing Mechanisms: Multiplicity, Indexed Family, or Dynamics (M1-M3)",
+   "bucket": "OWED",
+   "status_detail": "UNFREEZING_CHOICE",
+   "claim_role": "design-choice",
+   "layer": "0_HOST_AND_ADMISSIONS",
+   "gate_status": "OWED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "720792d75824ec75430d85c0782cd287d316df2a01cb3817618d899f673dd697",
+   "statement_first_300": "Because S2Bool has exactly two elements and C2 has one non-identity involution, any post-seal growth beyond cardinality 2 requires choosing at least one unfreezing mechanism: carrier multiplicity |alpha| >= 3 (M1), an indexed family of regimes/contexts (M2), or an external step/history index (M3).",
+   "holds_on": [
+    "M1_carrier_multiplicity",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+   ],
+   "defines_terms": [
+    "M1_carrier_multiplicity",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+   ],
+   "subjects": [
+    {
+     "code": "08A02",
+     "key": "relational-structures",
+     "label": "Relational systems, laws of composition",
+     "review_slug": "growth-beyond-two-states",
+     "role": "primary",
+     "statement_sha256": "720792d75824ec75430d85c0782cd287d316df2a01cb3817618d899f673dd697",
+     "system": "MSC2020"
+    },
+    {
+     "code": "68Q45",
+     "key": "finite-state-behavior",
+     "label": "Formal languages and automata",
+     "review_slug": "growth-beyond-two-states",
+     "role": "secondary",
+     "statement_sha256": "720792d75824ec75430d85c0782cd287d316df2a01cb3817618d899f673dd697",
+     "system": "MSC2020"
+    },
+    {
+     "code": "20",
+     "key": "group-theory",
+     "label": "Group theory and generalizations",
+     "review_slug": "growth-beyond-two-states",
+     "role": "secondary",
+     "statement_sha256": "720792d75824ec75430d85c0782cd287d316df2a01cb3817618d899f673dd697",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "bound_sha256": "44113f203cf8542d74ce0d437b8c4a27c2bd93e607d9d83a3b359e510e65c9c2",
+     "crate": "checks_g07",
+     "file": "code/rust/checks/checks_g07/bin/check_record_reading_lift.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_record_reading_lift"
+    },
+    {
+     "content_sha256": "e9d65e0a6fee74360938857d3d6698e3d4c0aaf433ed116361d2ff364c39f6c2",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_priced_containers.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "0c480c4ee125ee067027dd474b49467c35932ae05a01a980e76b27f2e59d89b0",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_6_minimal_chain.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "59d7c5d8ea936bf673a37c8877e9a22dd9a0032cbd2b3ec91587028c31894012",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py",
+     "role": "legacy_audit_script_archived"
+    },
+    {
+     "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py",
+     "role": "legacy_audit_script_archived"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [],
+   "outgoing_edges": [
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "OWE-4230",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-03",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-05",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-06",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-08",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-10",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-100",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-106",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-11300",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-124",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-127",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-128",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-13",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-134",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-135",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-136",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-137",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-138",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-139",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-140",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-141",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-14202",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-144",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-145",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-146",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-147",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-148",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-149",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-15",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16102",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16103",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16104",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16106",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16108",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16109",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16115",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-16116",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-165",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-172",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-18",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-199",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-21",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-22",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-23",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-24",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-25",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-250",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-26",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-30",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-31",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-32",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-33",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-34",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-35",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-36",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-37",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-38",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-39",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-40",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-41",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-42",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-44",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-46",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-47",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-48",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-49",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-50",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-51",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-52",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-53",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-54",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-55",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-56",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-58",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-59",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-600",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-61",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-62",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-63",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-64",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-65",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-66",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-67",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-68",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-69",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-70",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-73",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-74",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-75",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-80",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-85",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-86",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-88",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-89",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-91",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-92",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-93",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-95",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-96",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-97",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "to_id": "DER-99",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/05/owe-04.json",
+   "spine_assignment": "R3",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g07/bin/check_record_reading_lift.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_priced_containers.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_6_minimal_chain.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py",
+     "classification": "stale"
+    }
+   ]
+  },
+  "X1_conditional_route_node": {
+   "id": "DER-82",
+   "code": "WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS",
+   "title": "Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness",
+   "bucket": "DERIVED",
+   "status_detail": "DERIVED_CONDITIONALLY",
+   "claim_role": "theorem",
+   "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+   "gate_status": "LEGACY_UNATTESTED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+   "statement_first_300": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 24 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full ",
+   "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "reciprocity_terms",
+    "capacity_conservation_terms",
+    "sqrt2_scalar_action_terms"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "15",
+     "key": "linear-algebra",
+     "label": "Linear and multilinear algebra; matrix theory",
+     "review_slug": "conditional-polarization-and-integer-capacity",
+     "role": "primary",
+     "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+     "system": "MSC2020"
+    },
+    {
+     "code": "26D",
+     "key": "inequalities",
+     "label": "Inequalities in real analysis",
+     "review_slug": "conditional-polarization-and-integer-capacity",
+     "role": "secondary",
+     "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+     "system": "MSC2020"
+    },
+    {
+     "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+     "key": "quantum-formalism",
+     "label": "Quantum correlations, foundations & formalism",
+     "review_slug": "conditional-polarization-and-integer-capacity",
+     "role": "secondary",
+     "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+     "system": "PhySH"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "file": "fm/lean/Math/WitnessedDifference/TwoMoves.lean",
+     "kind": "lean_decl",
+     "module": "WitnessedDifference.TwoMoves",
+     "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
+     "theorems": [
+      "upper_implies_law",
+      "polar_additive",
+      "polar_additive_right",
+      "polar_int_homogeneous",
+      "polar_int_homogeneous_right",
+      "four_N_linear_comb",
+      "law_implies_capacity_bound",
+      "law_implies_reciprocity",
+      "polar_is_the_readout",
+      "N_double",
+      "N_neg",
+      "N_nonneg",
+      "N_zero",
+      "add_sub_add_sub",
+      "add_sub_rearrange_neg",
+      "add_sub_rearrange_pos",
+      "polar_diag",
+      "polar_nat_homogeneous",
+      "polar_neg_left",
+      "polar_sum_diff",
+      "polar_symm",
+      "polar_zero_left",
+      "sub_add_sub",
+      "sub_self"
+     ]
+    },
+    {
+     "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+     "crate": "checks_g02",
+     "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_primitive_difference"
+    },
+    {
+     "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+     "crate": "checks_g08",
+     "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_one_way_of_seeing"
+    },
+    {
+     "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+     "crate": "workspace",
+     "file": "code/rust/tests/spine/information.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "file:information"
+    },
+    {
+     "content_sha256": "fe8b6c12d2982723c31251e2e7980564bb85e471ad1621dff4c3dcb3ebaeb93a",
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/recovery_two_moves.rs",
+     "role": "rust_implementation"
+    },
+    {
+     "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
+     "kind": "local_disk",
+     "path": "dag/README.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "b4dc1a9e03956f99f76f77d5de55bdffea4841db71e6a94540fe2b25bd24dbfa",
+     "kind": "local_disk",
+     "path": "dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md",
+     "role": "document_reference"
+    }
+   ],
+   "discrepancy_record": null,
+   "incoming_edges": [
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-51",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-61",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-62",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-78",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-79",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-80",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "DER-81",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-03",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-14",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-15",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-16",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-12300",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "DER-14600",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "motivates_bridge",
+     "is_deductive": false,
+     "to_id": "IMG-03",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/36/der-82.json",
+   "spine_assignment": "R4",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/Math/WitnessedDifference/TwoMoves.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/tests/spine/information.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "code/rust/math/information_theory/information/recovery_two_moves.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/README.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md",
+     "classification": "stale"
+    }
+   ]
+  },
+  "X2_conflicting_claims_node": {
+   "id": "TFQ-0571",
+   "code": "PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION",
+   "title": "Wdp Out 1 Sharp Observer Completion",
+   "bucket": "DERIVED",
+   "status_detail": "LEAN4_AND_RUST_VERIFIED",
+   "claim_role": "bound",
+   "layer": "6_WDP_CANONICAL_CHAPTER",
+   "gate_status": "LEGACY_UNATTESTED",
+   "schema_version": "2.0.0",
+   "revision": 1,
+   "statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
+   "statement_first_300": "In fm/lean/Math/WitnessedDifference/WdpBatch2.lean, observer completion is stated over a supplied package of natural-number dimensions (CompletionDimensionPackage: dimK, dimKB, dimRK, dimRKB, dimKL, dimRKL and row count m, with inclusion hypotheses and the rank bounds dimRK - dimRKL <= m and dimK - ",
+   "holds_on": [
+    "S0_lean_core_host"
+   ],
+   "defines_terms": [],
+   "subjects": [
+    {
+     "code": "15",
+     "key": "linear-algebra",
+     "label": "Linear and multilinear algebra; matrix theory",
+     "review_slug": "conditional-observer-row-count",
+     "role": "primary",
+     "statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
+     "system": "MSC2020"
+    },
+    {
+     "code": "90C27",
+     "key": "discrete-optimization",
+     "label": "Combinatorial optimization",
+     "review_slug": "conditional-observer-row-count",
+     "role": "secondary",
+     "statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
+     "system": "MSC2020"
+    }
+   ],
+   "artifacts": [
+    {
+     "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "file": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean",
+     "kind": "lean_decl",
+     "module": "WitnessedDifference.WdpBatch2",
+     "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch2_verification.json",
+     "role": "primary_lean_proof",
+     "source_sha256": "2c291ea48df4038b73d765c15f365134c753e8fcd507ab37bd727b0853f4f248",
+     "theorems": [
+      "failed_sameness_not_interchangeable",
+      "failed_sameness_is_local",
+      "failed_sameness_supplies_no_order",
+      "algebraic_difference_separation",
+      "active_closure_forces_positive_phi",
+      "diagnostic_trichotomy_exclusive_exhaustive",
+      "no_reverse_bound_when_h1_nontrivial",
+      "gamma2_quotient_norm_laws",
+      "irrational_weight_accumulation_violates_trichotomy",
+      "tetrahedron_d2_d1_zero",
+      "degree_k_window_exact_and_bounded",
+      "sumOverQ_add",
+      "finite_graph_divergence_sum_zero",
+      "gauss_law_necessary_zero_sum",
+      "cycle_pairing_gauge_invariant",
+      "rp2_delta1_delta0_zero",
+      "rp2_delta1_double_right_inverse",
+      "rp2_column_sum_even",
+      "rp2_no_integral_repair_for_single_triangle",
+      "raw_completion_lower_bound",
+      "quotient_completion_lower_bound",
+      "sharp_joint_completion_lower_bound",
+      "sharp_joint_gap_identity",
+      "sharp_observer_completion_formula_gen_wdp_70",
+      "equal_image_regime_reduction",
+      "native_repair_realization_iff_preimage"
+     ]
+    },
+    {
+     "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+     "crate": "checks_g02",
+     "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_primitive_difference"
+    },
+    {
+     "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
+     "crate": "checks_g10",
+     "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
+     "kind": "rust_check",
+     "role": "rust_check",
+     "target": "bin:check_wave2_and_po"
+    },
+    {
+     "content_sha256": "168f1956243e42bcf7682d38161be1e08b95ea64fa3b0997fd485a3a9f03ade2",
+     "kind": "local_disk",
+     "path": "code/rust/presentation/observers/histories.rs",
+     "role": "rust_implementation"
+    },
+    {
+     "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "role": "document_reference"
+    },
+    {
+     "content_sha256": "e1a2bab914ca6b1cbc30a604a14ac037d4b86fe9747d6e017ae57b1082206e61",
+     "kind": "local_disk",
+     "path": "dag/derivations/06_wdp/tfq_0571_wdp_out_1_sharp_observer_completion.md",
+     "role": "document_reference"
+    },
+    {
+     "kind": "local_disk",
+     "path": "code/rust/wdp/observer_completion.rs",
+     "role": "tfq_primary_rust_module"
+    }
+   ],
+   "discrepancy_record": {
+    "finding": "The previous statement's formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is not the conclusion of any cited theorem. sharp_observer_completion_formula_gen_wdp_70 is about dim(R cap B_1) - dim((R cap B_1) cap ker O_0) and assumes attainment (hAttained). The joint lower bound is sharp_joint_completion_lower_bound. The previous formula is kept here as an unsupported claim.",
+    "previous_statement": "Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes. Joint completion dimension equals $\\dim(R + B_1) - \\dim((R \\cap B_1) \\cap \\ker O_0)$.",
+    "recorded": "2026-11-13"
+   },
+   "incoming_edges": [
+    {
+     "kind": "supplies_terms",
+     "is_deductive": true,
+     "from_id": "OWE-01",
+     "gate_status": "LEGACY_UNATTESTED"
+    },
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "from_id": "TFQ-0549",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "outgoing_edges": [
+    {
+     "kind": "derives",
+     "is_deductive": true,
+     "to_id": "TFQ-0572",
+     "gate_status": "LEGACY_UNATTESTED"
+    }
+   ],
+   "node_path": "dag/v2/nodes/61/tfq-0571.json",
+   "spine_assignment": "R5",
+   "locators_at_base_fa749ab4": [
+    {
+     "kind": "lean_decl",
+     "path": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean",
+     "classification": "missing"
+    },
+    {
+     "kind": "receipt_path",
+     "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch2_verification.json",
+     "classification": "uncheckable"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "rust_check",
+     "path": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "code/rust/presentation/observers/histories.rs",
+     "classification": "missing"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+     "classification": "stale"
+    },
+    {
+     "kind": "local_disk",
+     "path": "dag/derivations/06_wdp/tfq_0571_wdp_out_1_sharp_observer_completion.md",
+     "classification": "stale"
+    }
+   ]
+  }
+ }
+}
