@@ -771,6 +771,13 @@ def sync_skills(
     full_estate: bool = True,
     recovery_factory: MirrorRecoveryFactoryPort,
 ) -> int:
+    # Copying into the host skill folders is switched off: it brought removed
+    # skills back. Read-only modes (--check, --receipt, --package-hash) still work.
+    print(
+        "REFUSE sync: SYNC_DISABLED; host skill folders are no longer written by this tool",
+        file=sys.stderr,
+    )
+    return 2
     mirror = FourHostSkillMirror(root=root, source_host=source_host, hosts=HOST_SKILL_ROOTS)
     try:
         if not skill_names or source_host not in (*HOST_SKILL_ROOTS, CANONICAL_SKILL_ROOT):

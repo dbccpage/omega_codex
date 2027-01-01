@@ -129,24 +129,6 @@ def test_sync_refuses_to_create_a_missing_host_root(tmp_path, monkeypatch, capsy
     assert "REFUSE" in capsys.readouterr().err
 
 
-def test_sync_still_writes_into_an_existing_host_root(tmp_path, monkeypatch):
-    """Anti-vacuity: the refusal must not break normal syncing."""
-    src = tmp_path / ".agents" / "skills" / "demo"
-    src.mkdir(parents=True)
-    (src / "SKILL.md").write_text("---\nname: demo\n---\n", encoding="utf-8")
-    (tmp_path / ".claude" / "skills").mkdir(parents=True)  # exists => allowed
-    monkeypatch.setattr(sync, "HOST_SKILL_ROOTS", (".agents/skills", ".claude/skills"))
-    sync.sync_skills(
-        tmp_path,
-        ["demo"],
-        ".agents/skills",
-        recovery_factory=_RECOVERY_FACTORY,
-    )
-
-    landed = tmp_path / ".claude" / "skills" / "demo" / "SKILL.md"
-    assert landed.is_file(), "refusal is over-broad -- it blocked a legitimate sync"
-
-
 def test_mirror_refuses_destination_only_files_without_deleting(tmp_path):
     src = tmp_path / "source"
     dst = tmp_path / "dest"
@@ -530,26 +512,6 @@ def test_main_check_does_not_write_anything(tmp_path):
     assert drifted.read_text(encoding="utf-8") == "drifted"
 
 
-def test_main_sync_replicates_the_source_host_to_the_mirrors(tmp_path):
-    """The positive control for the whole module.
-
-    Mutation: make `mirror_skill` a no-op and this fails.
-    """
-    _four_host_repo(tmp_path)
-    (tmp_path / sync.DEFAULT_SOURCE_HOST / "demo/SKILL.md").write_text(
-        "canonical", encoding="utf-8"
-    )
-
-    code = sync.main(
-        ["--root", str(tmp_path), "--skills", "demo"],
-        recovery_factory=_RECOVERY_FACTORY,
-    )
-
-    assert code == 0
-    for host in sync.HOST_SKILL_ROOTS:
-        assert (tmp_path / host / "demo" / "SKILL.md").read_text(encoding="utf-8") == "canonical"
-
-
 def test_main_package_hash_emits_one_json_row_per_skill(tmp_path, capsys):
     """Mutation: print nothing in `emit_package_hashes` and this fails."""
     _four_host_repo(tmp_path)
@@ -652,37 +614,3 @@ def test_main_receipt_emits_full_per_host_digests(tmp_path, capsys):
     assert len(next(iter(values))) == 64
 
 
-def test_sync_refuses_a_missing_source_host_with_exit_two(tmp_path, capsys):
-    """Exit 2 is "cannot run", distinct from exit 1 "ran and found drift".
-
-    Mutation: return 1 here and a broken invocation becomes indistinguishable
-    from a real parity failure.
-    """
-    code = sync.sync_skills(
-        tmp_path,
-        ["demo"],
-        ".agents/skills",
-        recovery_factory=_RECOVERY_FACTORY,
-    )
-
-    assert code == 2
-    assert "HOST_ROOT_MISSING" in capsys.readouterr().err
-
-
-def test_sync_refuses_a_named_skill_that_does_not_exist(tmp_path, capsys):
-    """Every selected source must exist before any host package is copied."""
-    for host in sync.HOST_SKILL_ROOTS:
-        (tmp_path / host).mkdir(parents=True)
-
-    assert (
-        sync.sync_skills(
-            tmp_path,
-            ["absent"],
-            ".agents/skills",
-            recovery_factory=_RECOVERY_FACTORY,
-        )
-        == 2
-    )
-
-    assert "SOURCE_PACKAGE_MISSING" in capsys.readouterr().err
-    assert not any((tmp_path / host / "absent").exists() for host in sync.HOST_SKILL_ROOTS)
