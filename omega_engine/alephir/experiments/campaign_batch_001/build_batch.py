@@ -7,12 +7,15 @@ cgroup whose limit is read back before anything runs (no cgroup, no run). The
 cap's size syntax and environment variable are AlephIR's own
 (``aleph_ir.infrastructure.memory_cap``), which does not bound a child tree by
 itself. The Lake project stays under /tmp and is reused between runs.
+New receipts and evidence go into a fresh directory for each run. Pass
+`--output-dir` to keep the run directories in a persistent location.
 
 Exit: 0 every candidate was replayed; 2 usage; 3 no enforceable cap;
 4 verification incomplete; 5 replay unavailable.
 """
 from __future__ import annotations
 
+import argparse
 import gzip
 import hashlib
 import json
@@ -21,7 +24,7 @@ import re
 import signal
 import subprocess
 import sys
-import time
+import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -200,10 +203,12 @@ def verification(candidates: list[dict], rows: list[dict]) -> dict:
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) != 1:
-        print("usage: build_batch.py <batch id>")
-        return 2
-    batch_id = argv[0]
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("batch_id")
+    parser.add_argument("--output-dir", type=Path,
+                        help="parent directory for the new receipt and evidence")
+    args = parser.parse_args(argv)
+    batch_id = args.batch_id
     manifest_path = HERE / f"batch_{batch_id}_manifest.json"
     files = json.loads(manifest_path.read_text(encoding="utf-8"))["files"]
     cap = memory_cap.parse_size(os.environ.get(memory_cap.ENV_VAR) or "2G")
@@ -230,7 +235,12 @@ def main(argv: list[str]) -> int:
     modules = build_modules(files, lambda m: capped(["lake", "build", "+" + m], MODULE_TIMEOUT_S))
     built = sum(r["status"] == "BUILT" for r in modules.values())
 
-    out_dir = work / f"audit-{int(time.time())}"
+    # Keep every new receipt and its evidence together outside the repository.
+    # Building a recorded batch again must preserve its checked-in artifacts.
+    output_dir = args.output_dir.resolve() if args.output_dir is not None else work
+    output_dir.mkdir(parents=True, exist_ok=True)
+    run_dir = Path(tempfile.mkdtemp(prefix=f"batch-{batch_id}-", dir=output_dir))
+    out_dir = run_dir / "audit"
     code, output, oom, peak = capped(
         [str(ALEPH_IR), "audit", "--out", str(out_dir), "--project", str(work),
          "--olean-root", str(work / ".lake" / "build" / "lib" / "lean"),
@@ -262,9 +272,8 @@ def main(argv: list[str]) -> int:
     audit_path = out_dir / "audit.json"
     if code == 0 and audit_path.is_file():
         audit = json.loads(audit_path.read_text(encoding="utf-8"))
-        # Batch 001 keeps its recorded path; later batches must not overwrite it.
-        evidence = HERE / ("repair" if batch_id == "001" else f"repair_{batch_id}")
-        evidence.mkdir(exist_ok=True)
+        evidence = run_dir / "evidence"
+        evidence.mkdir()
         receipt["export"].update(status="ran", declarations=audit.get("declarations"),
                                  clusters_total=audit.get("clusters_total"),
                                  corpus_whole=audit.get("corpus_whole"))
@@ -304,10 +313,12 @@ def main(argv: list[str]) -> int:
     else:
         receipt["export"]["output_tail"] = output[-2000:]
 
-    (HERE / f"batch_{batch_id}_repair_receipt.json").write_text(
+    receipt_path = run_dir / f"batch_{batch_id}_repair_receipt.json"
+    receipt_path.write_text(
         json.dumps(receipt, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     summary = {k: receipt["build"][k] for k in ("status", "built", "files")}
-    print(json.dumps({"build": summary, "export": receipt["export"]["status"],
+    print(json.dumps({"receipt": str(receipt_path),
+                      "build": summary, "export": receipt["export"]["status"],
                       "replay": receipt["replay"]["status"],
                       "verification": {k: v for k, v in receipt["verification"].items() if k != "outcomes"},
                       "not_built": {m: r["status"] for m, r in modules.items() if r["status"] != "BUILT"}},
