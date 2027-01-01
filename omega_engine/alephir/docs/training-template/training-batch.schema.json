@@ -859,6 +859,14 @@
             "failed",
             "unchecked"
           ]
+        },
+        "control_kind": {
+          "enum": [
+            "known_duplicate",
+            "distinguishing_witness",
+            "axiom_increase",
+            "stale_source"
+          ]
         }
       },
       "required": [
@@ -956,6 +964,10 @@
                   },
                   "license_status": {
                     "const": "verified"
+                  },
+                  "license_spdx": {
+                    "type": "string",
+                    "minLength": 1
                   }
                 }
               },
@@ -1124,7 +1136,8 @@
           },
           "then": {
             "required": [
-              "control_outcome"
+              "control_outcome",
+              "control_kind"
             ],
             "properties": {
               "dataset": {
@@ -1138,8 +1151,17 @@
           },
           "else": {
             "not": {
-              "required": [
-                "control_outcome"
+              "anyOf": [
+                {
+                  "required": [
+                    "control_outcome"
+                  ]
+                },
+                {
+                  "required": [
+                    "control_kind"
+                  ]
+                }
               ]
             }
           }

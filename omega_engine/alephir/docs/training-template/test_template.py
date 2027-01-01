@@ -1,3 +1,4 @@
+from copy import deepcopy
 import json
 import unittest
 from pathlib import Path
@@ -35,6 +36,45 @@ class TemplateTests(unittest.TestCase):
             cases.write_text("changed")
             with self.assertRaisesRegex(ValueError, "digest differs"):
                 verify_artifacts(self.blank, root, cases)
+
+    def test_completed_review_reconciles_before_publication(self):
+        # Synthetic records exercise the contract without releasing archived examples.
+        result = self.blank
+        result.update(status="complete", batch_id="synthetic")
+        result["publication"]["state"] = "approved"
+        result["stages"] = dict.fromkeys(result["stages"], "complete")
+        result["selection"].update(actual_seeds=100, closure_modules=100, source_revision="1" * 40,
+                                   inventory_sha256="2" * 64, selection_sha256="3" * 64,
+                                   selection_rule="fixture", split_seed_commitment_sha256="4" * 64,
+                                   lean_toolchain="fixture", tools=[{"name": "fixture", "file_sha256": "5" * 64}],
+                                   memory_limit_bytes=1024, stage_limits="1s", candidate_budget=5)
+        for artifact in result["artifacts"]:
+            artifact.update(status="present", sha256="6" * 64)
+        groups = SCHEMA["$defs"]["results"]["properties"]["measurements"]["anyOf"][0]["properties"]
+        metrics = {key: dict.fromkeys(group["required"], 0) for key, group in groups.items()}
+        result["measurements"] = metrics
+        metrics["build"]["built"] = 100
+        metrics["discovery"]["production_requests_selected"] = 1
+        metrics["production_replay"]["confirmed"] = 1
+        metrics["decisions"]["reuse_owner"] = 1
+        metrics["dataset"].update(eligible=1, train=1)
+        fixture = deepcopy(self.examples[0])
+        fixture.update(batch_id="synthetic", origin="live", split="train")
+        fixture["dataset"].update(disposition="eligible", reasons=[])
+        fixture["provenance"].update(replay_binding="bound", license_status="verified", license_spdx="MIT")
+        cases = [fixture]
+        for kind in SCHEMA["$defs"]["case"]["properties"]["control_kind"]["enum"]:
+            control = deepcopy(self.examples[0])
+            control.update(batch_id="synthetic", case_id=kind, cohort="control", control_kind=kind,
+                           control_outcome="passed", origin="live")
+            cases.append(control)
+            metrics["controls"]["passed"] += 1
+        validate_batch(result, cases)
+        with self.assertRaisesRegex(ValueError, "missing required control"):
+            validate_batch(result, cases[:-1])
+        metrics["dataset"]["test"] = 1
+        with self.assertRaisesRegex(ValueError, "split total differs"):
+            validate_batch(result, cases)
 
     def test_empty_run_cannot_be_approved(self):
         self.blank["publication"]["state"] = "approved"

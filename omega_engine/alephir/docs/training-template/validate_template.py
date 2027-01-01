@@ -31,6 +31,7 @@ def validate_batch(result, cases):
     ids, families = set(), {}
     decisions = Counter()
     controls = Counter()
+    control_kinds = set()
     dispositions = Counter()
     splits = Counter()
     for record in cases:
@@ -51,6 +52,7 @@ def validate_batch(result, cases):
                 splits[split] += 1
         else:
             controls[record["control_outcome"]] += 1
+            control_kinds.add(record["control_kind"])
         comparison = record["target"]["axiom_comparison"]
         if comparison and all(comparison[k] is not None for k in ("existing", "proposed_owner")):
             added = set(comparison["proposed_owner"]) - set(comparison["existing"])
@@ -74,6 +76,8 @@ def validate_batch(result, cases):
     require(totals["edits_applied"] <= totals["edits_proposed"], "applied edits exceed proposals")
     require(totals["passing_compatibility_checks"] >= totals["edits_applied"], "missing compatibility checks")
     if result["publication"]["state"] == "approved":
+        required_controls = SCHEMA["$defs"]["case"]["properties"]["control_kind"]["enum"]
+        require(control_kinds == set(required_controls), "missing required control kind")
         for key, value in metrics["controls"].items():
             require(controls[key] == value, f"{key}: control total differs")
         for key in ("eligible", "quarantined", "evaluation_only"):
