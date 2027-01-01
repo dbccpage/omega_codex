@@ -97,7 +97,9 @@ def call(job):
 def passed(level):
     for trial in range(1, 4):
         r = json.loads((ROOT / f"{level}-2-{trial}.json").read_text(encoding="utf-8"))
-        if r.get("finish") != "stop" or r["checks"]["status"] != "pass":
+        if (r.get("level") != level or r.get("spin") != 2 or r.get("trial") != trial
+                or r.get("request") != dict(SETTINGS, messages=[dict(role="user", content=inscription(level, 2))])
+                or r.get("finish") != "stop" or score(r.get("raw_response", ""), 2) != "pass"):
             return False
     return True
 
