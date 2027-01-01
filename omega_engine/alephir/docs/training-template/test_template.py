@@ -1,9 +1,11 @@
 import json
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from jsonschema import ValidationError
 
-from validate_template import Draft202012Validator, HERE, SCHEMA, VALIDATOR, decision_prompt, validate_batch
+from validate_template import Draft202012Validator, HERE, SCHEMA, VALIDATOR, decision_prompt, validate_batch, verify_artifacts
 
 
 class TemplateTests(unittest.TestCase):
@@ -21,6 +23,18 @@ class TemplateTests(unittest.TestCase):
         prompt = decision_prompt(self.examples[0])
         self.assertEqual(set(prompt), {"input", "observations"})
         self.assertEqual([c["name"] for c in prompt["observations"]], ["archived Lean replay"])
+
+    def test_digest_is_checked_against_artifact_bytes(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cases = root / "cases.jsonl"
+            cases.write_bytes(b"")
+            entry = next(a for a in self.blank["artifacts"] if a["path"] == "cases.jsonl")
+            entry.update(status="present", sha256="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855")
+            verify_artifacts(self.blank, root, cases)
+            cases.write_text("changed")
+            with self.assertRaisesRegex(ValueError, "digest differs"):
+                verify_artifacts(self.blank, root, cases)
 
     def test_empty_run_cannot_be_approved(self):
         self.blank["publication"]["state"] = "approved"

@@ -852,6 +852,13 @@
             "reasons"
           ],
           "additionalProperties": false
+        },
+        "control_outcome": {
+          "enum": [
+            "passed",
+            "failed",
+            "unchecked"
+          ]
         }
       },
       "required": [
@@ -1103,6 +1110,59 @@
             "properties": {
               "split": {
                 "const": "unassigned"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "cohort": {
+                "const": "control"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "control_outcome"
+            ],
+            "properties": {
+              "dataset": {
+                "properties": {
+                  "disposition": {
+                    "const": "quarantined"
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "not": {
+              "required": [
+                "control_outcome"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "dataset": {
+                "properties": {
+                  "disposition": {
+                    "const": "evaluation_only"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "split": {
+                "enum": [
+                  "validation",
+                  "test"
+                ]
               }
             }
           }
