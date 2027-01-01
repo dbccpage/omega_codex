@@ -2,6 +2,43 @@
 
 **AuthorityEffect:** None.
 
+## 1.19 (2027-01-01)
+
+**Added.** ANM-191 to ANM-209, from [GreedyAcquisition.lean](lean4/GreedyAcquisition.lean) (3,040 lines) and
+[QuantitativeDuality.lean](lean4/QuantitativeDuality.lean) (1,043 lines), at main commit
+[`cfd7a26fcd4b3867f1334e9eefdf41f464832a76`](https://github.com/dbccpage/omega_codex/blob/cfd7a26fcd4b3867f1334e9eefdf41f464832a76/atlas/000-ANOMALON/lean4/GreedyAcquisition.lean).
+The paper's section 2 gains greedy acquisition and greedy removal, and section 3 gains quantitative duality
+for rule systems. Greedy acquisition: greedy is optimal exactly under matroid exchange on hereditary
+families (ANM-192) and exactly under strong exchange on accessible families, for all, nonnegative and
+{0, 1} weights (ANM-193); bottleneck optimality is exactly bottleneck augmentation (ANM-194), a strictly
+weaker property (ANM-195, ANM-200); greedy removal on upward-closed goals is optimal exactly under circuit
+elimination of the minimal obstructions (ANM-196); the approximation factor is 1 + exchange deficiency
+(ANM-197) and the ratio is unbounded without bottleneck augmentation (ANM-198); a finite decision and
+witness procedure, countermodels and degenerate cases are ANM-199 to ANM-201. Quantitative duality: the
+packing inequality in natural and rational form (ANM-203), least derivation cost (ANM-204), exact duality
+when every rule has at most one non-start premise (ANM-205) or at most one premise (ANM-206), the
+no-rational-advantage converse under equality for all costs (ANM-207), and the triangle countermodel system
+with least costs 3 and 2 under its two named costs (ANM-208).
+
+**Verification boundary.** Both files were read in full at the pin and their statements compared with the
+rows when the rows were added; no `lake build` was run, no `#print axioms` output was run or checked, and
+no axiom audit was performed. The eighteen result rows are therefore marked `LEAN_SOURCE`, not
+`LEAN_MATHLIB`, although both files begin `import Mathlib`. Declaration census by text scan:
+GreedyAcquisition.lean 168 declarations (75 public theorems or lemmas, 16 private helper lemmas), no
+`sorry`, `admit` or declared axiom in the text, 22 `#print axioms` lines at the end of the file;
+QuantitativeDuality.lean 73 declarations (41 theorems or lemmas, one of them a trivial `Iff.rfl`
+restatement), no `#print axioms` lines.
+
+**Not proved.** `KUnitNatPacking_isPacking` in QuantitativeDuality.lean: its proof text contains a
+`sorry` (line 1038) and a placeholder tactic line. It is recorded as ANM-209, marked `DRAFT` and ‡, and no
+claim in the paper rests on it. The packing side of duality for the triangle system is therefore not
+established here.
+
+**Not claimed.** Novelty. Greedy characterizations of matroids and greedoids and packing–covering duality
+are classical subjects; no search for earlier work was made in this update. Neither file was cited in the
+paper or the ledger before; ANM-069's `DirectedQuantitativeDuality.lean` is a different file and none of
+its statements are carried over.
+
 ## 1.18 (2026-12-31)
 
 **Proved.** ANM-182 to ANM-190 answer target 043. ANM-182 to ANM-186 come from
