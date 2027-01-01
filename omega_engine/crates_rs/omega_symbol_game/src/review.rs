@@ -42,7 +42,7 @@ pub const SEVERITIES: [&str; 3] = ["HIGH", "MEDIUM", "LOW"];
 /// One copy, owned by `omega_symbol_game_runtime/src/catalog/`.
 const CHECKS_JSON: &str = omega_symbol_game_runtime::catalog::REVIEW_CHECKS_JSON;
 const HYGIENE_ANTIBODY_JSON: &str =
-    include_str!("../../../../omega_engine_epistemic_immune_system/antibodies/ab_coda_claim_hygiene_unhedged_verbs.json");
+    include_str!("../../../../omega_engine_eis/antibodies/ab_coda_claim_hygiene_unhedged_verbs.json");
 
 pub const PRODUCER_OBJECTIVE: &str = "You review one section of a research paper for an author who will check your work. \
 Find mistakes: wrong mathematics, unsupported or overstated assertions, unstated or mistaken assumptions, citations that need checking, \

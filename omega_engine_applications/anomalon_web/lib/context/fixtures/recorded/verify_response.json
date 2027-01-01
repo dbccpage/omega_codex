@@ -1,0 +1,40 @@
+{
+  "accepted_limits": {
+    "work_units": {
+      "declared": "8",
+      "max": null
+    }
+  },
+  "authority_effect": "None",
+  "evidence": {
+    "attestation_sha256": "sha256:56b2af0d07a47ea7fd44724614a047b8a82e25d3b7072823c44b2958041839ba",
+    "executable_sha256": "sha256:756c7a0266346ebd238562ad37799df43938be79165dd1ec6ade8d0c9b5f9c51",
+    "manifest_sha256": "sha256:8582ae00bc727b681c39a144fd25aeb5f28a936033497cd33fa484529292b74d",
+    "status": "BOUND"
+  },
+  "input_sha256": "d3376819eeec4b77657f54f1c58f12b825138a174b7bfed9a47347eaa32c2bbe",
+  "instance_canon": "omega.canon.py-sortkeys.v1",
+  "instance_sha256": "c5be35173b5e8ba015c4e1defc0dfa6041df5e84f145d1b8ebcc8e39147c474d",
+  "operation": "observation-cost/verify",
+  "operator": "2bd806c97f0e00af1a1fc3328fa763a9269723c8db8fac4f93af71db186d6e90",
+  "outcome": {
+    "kind": "resolved",
+    "result": {
+      "code": "VERIFIED",
+      "detail": "complete fixed and adaptive optimality tables replayed; AuthorityEffect None",
+      "status": "verified"
+    }
+  },
+  "record_ref": {
+    "log": {
+      "head": "424b280256893337d3e7af5878efb1e93e9259ab2e2a3d4b8c962c5b79993ac5",
+      "len": 2,
+      "run": "host-log",
+      "segment": 0
+    },
+    "record_custody": "sha256:c4aa44876e2ceb414f94beb8ba90111f6913c0d8e99dce4352be0b878c014471",
+    "record_semantic": "omegaCanonJcsUtf16v1_sha256:2f9b9a6b75b3db6737216ecc09d5163cc7924c54c8ef48c490d164676ccd0ba6",
+    "run_id": "run-f1ecc1a1b322768703a5eea3"
+  },
+  "schema": "omega.context.response.v1"
+}

@@ -38,7 +38,7 @@ fn sha(raw: &[u8]) -> String {
     format!("sha256:{}", hex::encode(Sha256::digest(raw)))
 }
 fn bank_subject() -> Value {
-    let bank: Value = serde_json::from_slice(include_bytes!("../../../../omega_engine_epistemic_immune_system/antiskills/ooutwire/truth_boundary_v2/truth-boundary.fixture-bank.json")).unwrap();
+    let bank: Value = serde_json::from_slice(include_bytes!("../../../../omega_engine_eis/antiskills/ooutwire/truth_boundary_v2/truth-boundary.fixture-bank.json")).unwrap();
     bank["cases"]
         .as_array()
         .unwrap()

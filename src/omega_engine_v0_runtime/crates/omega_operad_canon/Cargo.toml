@@ -1,0 +1,17 @@
+[package]
+name = "omega_operad_canon"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+description = "Closed operad type vocabularies, sub-colour payload schemas, and deterministic JSON/Python renderings"
+
+[dependencies]
+# WIM-1a: no omega_types owner exists under src/ at the migration baseline;
+# the only owner is the archive crate, so the path points there until omega_types
+# is itself restored under src/ (required before Slice 7 can delete the archive).
+omega_types = { path = "../../../../omega_engine/crates_rs/omega_types" }
+serde = { version = "1.0", features = ["derive"] }
+
+[[bin]]
+name = "operad_canon"
+path = "src/bin/operad_canon.rs"

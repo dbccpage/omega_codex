@@ -25,7 +25,7 @@ export const OUTCOME_RS = "omega_engine/crates_rs/omega_types/src/context_outcom
 export const PILOT_SOURCES = {
   "evidence_manifest.json": "omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_manifest.json",
   "codex_pin.json": "omega_engine/crates_rs/omega_symbol_game/context/observation_cost.codex_pin.json",
-  "obl04_record.json": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+  "obl04_record.json": "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json",
 };
 export const RECORDER = {
   test: "omega_engine/crates_rs/tests/omega_symbol_game/context_offline_verify.rs::record_anomalon_web_pilot_fixtures",
