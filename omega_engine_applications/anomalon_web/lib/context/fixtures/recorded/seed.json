@@ -1,0 +1,34 @@
+{
+  "instance": {
+    "instruments": [
+      {
+        "cost": "1",
+        "name": "A",
+        "outcomes": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "cost": "3/2",
+        "name": "B",
+        "outcomes": [
+          "0",
+          "1"
+        ]
+      }
+    ],
+    "query": [
+      "a",
+      "b"
+    ],
+    "states": [
+      "1",
+      "2"
+    ],
+    "visible": [
+      "v",
+      "v"
+    ]
+  }
+}

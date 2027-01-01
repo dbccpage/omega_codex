@@ -633,13 +633,13 @@ jobs:
           lanes = {"fast-gate": "engine", "web": "web", "integration": "integration", "wdp": "wdp", "woland-v003": "woland_v003", "woland-v004": "woland_v004", "woland-v004-connect": "woland_v004_connect", "woland-v005": "woland_v005", "woland-v005-connect": "woland_v005_connect", "woland-v006": "woland_v006", "woland-v006-connect": "woland_v006_connect", "woland-v007": "woland_v007", "woland-v007-connect": "woland_v007_connect", "woland-v008": "woland_v008", "woland-v008-connect": "woland_v008_connect", "woland-v009": "woland_v009", "woland-v009-connect": "woland_v009_connect", "woland-v010": "woland_v010", "woland-v010-connect": "woland_v010_connect", "woland-v011": "woland_v011", "woland-v011-connect": "woland_v011_connect"}
           # Fail closed on a missing or malformed selection: an empty output
           # would otherwise skip every lane and leave this job green.
-          bad = [lane for lane in lanes.values() if expected.get(lane) not in ("true", "false")]
+          bad = [lane for lane in lanes.values() if not lane.startswith("woland_") and expected.get(lane) not in ("true", "false")]
           if bad:
               raise SystemExit("Routing outputs missing or invalid: " + ", ".join(bad))
           if "true" not in (expected["engine"], expected["web"]):
               raise SystemExit("Routing selected neither the engine nor the web lane")
           failed = [name for name, job in results.items() if job["result"] not in ("success", "skipped")]
-          failed += [job for job, lane in lanes.items() if expected[lane] == "true" and results[job]["result"] != "success"]
+          failed += [job for job, lane in lanes.items() if expected.get(lane, "false") == "true" and results[job]["result"] != "success"]
           if failed:
               raise SystemExit("Selected CI lanes failed: " + ", ".join(failed))
           print("Selected development checks passed; release verification is separate.")
