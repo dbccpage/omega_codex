@@ -1,0 +1,235 @@
+{
+ "walk": "RW-038",
+ "demand": "D_PAIRJOINT: exhibit one carrier reusing four binary marks A0,A1,B0,B1 in both contexts where each occurs and realizing the four pair records 20/29, 20/29, 21/29, -21/29 under the chosen pair-evaluation semantics.",
+ "existing_representation": "Finite local scalar comparison records, cycle defects, durations, and finite state maps with ordered path actions inherited through RW-037; no signed global mixing functional or context-dependent noncommuting operator carrier.",
+ "branch_A": {
+  "summary": "Context-indexed lists, deterministic Boolean assignments, or nonnegative mixtures/integer multiplicities over finite states.",
+  "succeeds": "no",
+  "why": "Context-indexed data violate shared-mark reuse. Every deterministic Boolean assignment has CHSH expression at most 2, and every nonnegative mixture preserves that bound, while the table requires 82/29 > 2."
+ },
+ "branch_B": {
+  "lost_distinction": "The scalar record representation discards whether the same four records arise from a context-local listing, a normalized signed global functional, or a context-dependent noncommuting operator carrier.",
+  "separating_witness": {
+   "s": "The four pair entries 20/29,20/29,21/29,-21/29 with no shared-carrier realization.",
+   "t": "The same four entries completed by the normalized 16-assignment signed weight w=(1/16)(1+20/29*a0*b0+20/29*a0*b1+21/29*a1*b0-21/29*a1*b1).",
+   "q_equal": "Both map to the identical four scalar pair records in Q.",
+   "demand_differs": "D_PAIRJOINT is absent for s and present for t; t also has negative entries, so it is signed rather than probabilistic."
+  },
+  "structure": "Candidate B1 adds a normalized real signed functional on the sixteen global assignments. Candidate B2 uses rational real symmetric 2x2 involutions and rank-one idempotent plus-projections on a two-dimensional vector. Complex scalar amplitudes add nothing for the real equations; global nonnegative Born weights remain excluded.",
+  "comparison_maps": "Both candidates map to the same four real pair evaluations: signed sum over assignments versus real bilinear state expectation. The map preserves the four pair records but does not preserve positivity (signed) or a simultaneous Boolean valuation (matrix).",
+  "preserved_demands": [
+   "All four individual pair values",
+   "Exact rational arithmetic for the finite table",
+   "Shared reuse of A0,A1,B0,B1 within the chosen carrier"
+  ],
+  "newly_satisfied_demands": [
+   "D_PAIRJOINT for the displayed four-record table",
+   "D_ORDER in the matrix carrier, and D_IDEMPOTENT_EFFECT when plus-projections are used"
+  ],
+  "assumptions": [
+   "Normalized real signed weights are admitted as a candidate functional.",
+   "Real 2x2 symmetric involutions, a real vector state, and real bilinear expectation are admitted for the matrix candidate.",
+   "Cross-candidate comparison uses only the common real pair observations; no physical quantum or probability interpretation is assumed."
+  ],
+  "information_lost": "Signed weights lose nonnegativity; matrix operators lose a single simultaneous ±1 assignment. Neither loss is declared physically or mathematically final.",
+  "succeeds": "yes"
+ },
+ "preferred_branch": "B",
+ "preferred_reason": "Branch A fails D_PAIRJOINT under nonnegative realistic semantics. The signed-measure candidate realizes the four records with fewer added operations than matrices or projections. Preference does not establish necessity or uniqueness; real matrices and projections are preserved as inequivalent alternatives.",
+ "seats_invoked": [
+  {
+   "seat": "Begemot",
+   "finding": "Generated signed-weight, real-matrix, projection, complex-amplitude, and context-indexed candidates."
+  },
+  {
+   "seat": "Koroviev",
+   "finding": "Rejected any inference from CHSH violation to quantum mechanics or from one successful carrier to necessity."
+  },
+  {
+   "seat": "Polina",
+   "finding": "Forced explicit shared-mark reuse in D_PAIRJOINT so that context listing cannot silently count as joint realization."
+  },
+  {
+   "seat": "Annushka",
+   "finding": "Provided the negative weight at a0=-1,b0=b1=1 and the corrupted-matrix negative control."
+  },
+  {
+   "seat": "Margarita",
+   "finding": "Preserved signed and matrix realizations as inequivalent under current comparisons."
+  },
+  {
+   "seat": "Yeshua",
+   "finding": "Kept all four local pair invariants intact during both candidate extensions."
+  },
+  {
+   "seat": "Master",
+   "finding": "Formalized the table, CHSH bound, signed Fourier weight, and rational matrix calculations."
+  },
+  {
+   "seat": "Jeremy",
+   "finding": "Required exact rational finite checks rather than approximate probability language."
+  },
+  {
+   "seat": "Pilate",
+   "finding": "Checked that matrix evaluation was not silently equated with a probability assignment and recorded the semantic difference."
+  },
+  {
+   "seat": "Aphranius",
+   "finding": "No independent host receipt is yet available; checker execution is left to the host."
+  },
+  {
+   "seat": "Stravinsky",
+   "finding": "Blocked repetition of the old cyclic-defect basin by routing to the four-record CHSH witness and signed/matrix alternatives."
+  },
+  {
+   "seat": "Woland",
+   "finding": "Routed to structural exploration for D_PAIRJOINT while leaving independent evaluation to the host."
+  }
+ ],
+ "claims": [
+  {
+   "id": "RW-038.C-1",
+   "status": "CHECKED",
+   "text": "Each of the four pair records lies in [-1,1] and is individually realized by a nonnegative two-product binary distribution.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-2",
+   "status": "PROVED",
+   "text": "Every deterministic Boolean assignment and every nonnegative mixture has CHSH expression at most 2, while the table gives 82/29 > 2.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-3",
+   "status": "PROVED",
+   "text": "No single nonnegative probability distribution on four ±1 variables realizes all four pair records simultaneously.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-4",
+   "status": "CHECKED",
+   "text": "The 16-entry Fourier weight w is normalized, matches all four pair moments, and has negative entries.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-5",
+   "status": "CHECKED",
+   "text": "The four rational real symmetric matrices A0,A1,B0,B1 and e0 realize the same four pair records.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-6",
+   "status": "CHECKED",
+   "text": "A1 and B0 do not commute, ordered applications to e0 differ, plus-projections are idempotent, and the projection residual is nonzero.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-7",
+   "status": "PROVED",
+   "text": "Complex scalar weights add no capacity for the present real pair equations because their real parts already solve them; global nonnegative squared-modulus weights remain blocked by the CHSH bound.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-038.C-8",
+   "status": "REFUTED",
+   "text": "The present obstruction forces complex amplitudes, Hilbert-space semantics, or quantum mechanics.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-9",
+   "status": "CHECKED",
+   "text": "Order sensitivity is already realizable by three-state total permutations, so matrices are not necessary for order alone.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-038.C-10",
+   "status": "OPEN",
+   "text": "Whether any future coupled demand makes the matrix or projection realization necessary or minimal.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-038.C-11",
+   "status": "ASSUMED",
+   "text": "Cross-candidate comparison uses a common real-valued pair observation and grants no physical quantum, probability, metric, or curvature meaning.",
+   "checker_covers": false
+  }
+ ],
+ "imports_declared": [
+  "Normalized real linear functional on sixteen Boolean assignments as an exploratory signed-measure candidate.",
+  "Real 2x2 symmetric matrix algebra, real vector inner product, and rank-one plus-projections as exploratory candidates.",
+  "No Hilbert-space dynamics, Born-rule physical claim, tensor product, geometry, gauge theory, or quantum interpretation is assumed or derived."
+ ],
+ "operads": [
+  {
+   "name": "OP-SEPARATE",
+   "scope": "Finite four-record table and shared-carrier demand.",
+   "evidence": "The same four Q records distinguish a context-local listing from a signed completed carrier.",
+   "open_obligations": "No universal minimality claim."
+  },
+  {
+   "name": "OP-EXHAUST",
+   "scope": "Bounded domain of sixteen Boolean assignments and rational 2x2 matrices.",
+   "evidence": "Exact enumeration establishes all Boolean CHSH values lie in {-2,2}.",
+   "open_obligations": "Bounded exhaustion is not universal impossibility beyond the declared model."
+  },
+  {
+   "name": "OP-LIFT",
+   "scope": "Signed weight and real matrix/projector extensions.",
+   "evidence": "Witnessed classical obstruction; additional capacity produces exact pair moments.",
+   "open_obligations": "Necessity and minimality remain OPEN."
+  },
+  {
+   "name": "OP-COUNTERMODEL",
+   "scope": "Claims of quantum or complex necessity.",
+   "evidence": "A rational signed measure and rational real 2x2 matrices both realize the table.",
+   "open_obligations": "Test complex necessity under a future imaginary-output demand."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "AB-NECESSITY",
+   "scope": "Signed, matrix, projection, and complex claims.",
+   "evidence": "Successful constructions do not imply uniqueness; signed, matrix, and product alternatives remain.",
+   "open_obligations": "Future coupled demand must decide separation."
+  },
+  {
+   "name": "AB-IMPORT",
+   "scope": "Hilbert-space or quantum phrasing.",
+   "evidence": "Matrix expectations and projections are finite algebra only; no QM semantics is derived.",
+   "open_obligations": "Physical interpretation remains unlicensed."
+  },
+  {
+   "name": "AB-NOVELTY",
+   "scope": "Complex-amplitude novelty claim.",
+   "evidence": "Real parts solve the real equations and real matrices already realize noncommutativity.",
+   "open_obligations": "An admitted imaginary-valued demand could change this."
+  },
+  {
+   "name": "AB-DEMAND-DRIFT",
+   "scope": "Comparison of signed and matrix candidates.",
+   "evidence": "D_PAIRJOINT was fixed as reuse and pair-value realization before candidate evaluation; semantic differences were recorded.",
+   "open_obligations": "Future coupled demands must be stated before branch routing."
+  },
+  {
+   "name": "AB-UNDERDETERMINATION",
+   "scope": "Choice among signed, matrix, projection, and context-local structures.",
+   "evidence": "Inequivalent carriers satisfy the same four pair observations.",
+   "open_obligations": "Find an admitted demand separating them."
+  },
+  {
+   "name": "AB-BASIN",
+   "scope": "Avoiding another cyclic-defect refinement.",
+   "evidence": "The walk introduced a four-context CHSH witness and signed/matrix carriers rather than renaming cycle defect.",
+   "open_obligations": "Monitor RW-039 for repeated refinement."
+  }
+ ],
+ "residuals": [
+  "No necessity or minimality theorem for signed, matrix, or projection structures.",
+  "No decision whether a single-carrier coupled CHSH-plus-order demand separates matrices from signed weights plus inherited permutations on a product carrier.",
+  "No physical semantics for signed negativity, matrix expectation, or projection residual.",
+  "No admitted demand presently requiring complex rather than real amplitudes.",
+  "Host checker execution receipt and any Lean verification remain unavailable."
+ ],
+ "next_frontier": "RW-039: constrain the same four marks to support both the CHSH pair records and ordered sequential action on one carrier; compare signed weights plus inherited permutations on product carriers, real matrix/projector realization, and complex matrix realization using an observable ordered composite, not a storage tag.",
+ "ledger_line": "RW-038: four-context table c00=20/29,c01=20/29,c10=21/29,c11=-21/29 has CHSH 82/29>2; no nonnegative global ±1 measure, signed Fourier weight exists; rational real 2x2 matrices and projections realize same and noncommute; complex/QM unnecessary; necessity OPEN; host receipt pending."
+}

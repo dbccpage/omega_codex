@@ -1,0 +1,208 @@
+{
+ "walk": "RW-037",
+ "demand": "D-RW37: on finite state-carrying comparison networks, decide whether admitted observations give a presentation-invariant distinction between mark-level scalar transport and carrier-state transport; if not, produce finite non-identifiability witnesses. Literal geometric/internal containers are not presupposed.",
+ "existing_representation": "Finite marked directed graph with rational/integer scalar edge records, optional nonnegative duration records, finite local state carriers, total edge maps, sequential composition, declared face-boundary residuals, and local bijective re-presentations; no spacetime, fiber, metric, connection, gauge or quantum primitive.",
+ "branch_A": {
+  "summary": "Use only existing finite permutation enumeration, scalar records, duration records, identity residuals and local-bijection conjugacy. Preserve relative invariants and exhibit the four-state R/S nonconjugacy witness plus coordinate-exchange and Z/3 storage-location witnesses.",
+  "succeeds": "yes",
+  "why": "D-RW37 explicitly permits a non-identifiability certificate when no presentation-invariant split exists. Existing operations produce such finite certificates without adding structure."
+ },
+ "branch_B": {
+  "lost_distinction": "Identity-only and even scalar/state-typed observations do not canonically record how an isomorphic factor is allocated between scalar records and carrier maps, nor which product factor would deserve the label geometric rather than internal.",
+  "separating_witness": {
+   "s": "Single-loop presentation with scalar record c=1 reduced mod 3 and trivial singleton state.",
+   "t": "Single-loop presentation with scalar record c=0 and a 3-cycle state permutation.",
+   "q_equal": "Under Z/3-valued loop evaluation both send k traversals to k mod 3 and have identical zero/trivial set k congruent 0 mod 3.",
+   "demand_differs": "None under any admitted observation; only the proposed unlicensed storage/factor tag differs."
+  },
+  "structure": "Tagged product carriers X_v = B_v x I_v with edge pairs (beta_e,g_e), factor-preserving local bijections, and a channel tag declaring B_v mark-level/geometric and I_v internal.",
+  "comparison_maps": "Forgetful maps to scalar sums and identity residuals, plus factor-preserving local bijections; unrestricted coordinate exchanges are excluded only by the proposed tag.",
+  "preserved_demands": [
+   "RW-031 through RW-034 state/path separation demands",
+   "RW-035 local-bijection identity and image invariants",
+   "RW-036 nonnegative duration route-minimum records"
+  ],
+  "newly_satisfied_demands": [
+   "A tagged report of which factor is mark-level/geometric and which is internal"
+  ],
+  "assumptions": [
+   "Every carrier admits a nontrivial product decomposition",
+   "One factor is privileged as geometric/mark-level",
+   "The factor tag is operationally observable rather than supplied by stipulation"
+  ],
+  "information_lost": "Projection to identity residuals discards conjugacy and orbit structure; forcing a product split discards indecomposable and trivial-factor carriers; the privileged tag hides factor-swap ambiguity.",
+  "succeeds": "no"
+ },
+ "preferred_branch": "A",
+ "preferred_reason": "Branch A uses only admitted finite operations, preserves every inherited demand and supplies finite non-identifiability certificates. Branch B's only separating difference is a stipulated storage/factor tag rejected by AB-FAKE-ESCAPE and AB-IMPORT.",
+ "seats_invoked": [
+  {
+   "seat": "Polina",
+   "finding": "Rejected primitive geometric/internal containers and reframed the issue as mark-level scalar versus carrier-state transport."
+  },
+  {
+   "seat": "Begemot",
+   "finding": "Generated the R/S permutation pair, coordinate-exchange ambiguity and scalar-versus-state Z/3 storage witness."
+  },
+  {
+   "seat": "Annushka",
+   "finding": "Supplied the four-state cycle-type counterexample and the identity-only negative control."
+  },
+  {
+   "seat": "Koroviev",
+   "finding": "Found no necessity argument for a product split or privileged factor."
+  },
+  {
+   "seat": "Pilate",
+   "finding": "Detected the fake escape consisting solely of relocating an isomorphic factor between channels."
+  },
+  {
+   "seat": "Margarita",
+   "finding": "Kept both branches and declined to claim global minimality of the four-state witness."
+  },
+  {
+   "seat": "Yeshua",
+   "finding": "Observed that coordinate interchange preserves existing invariants without adding structure."
+  },
+  {
+   "seat": "Master",
+   "finding": "Restricted claims to finite permutation identities and explicit observation signatures."
+  },
+  {
+   "seat": "Jeremy",
+   "finding": "Provided executable finite checks including exhaustive conjugation in the symmetric group on four points."
+  },
+  {
+   "seat": "Aphranius",
+   "finding": "Recorded that host execution, not the proposal, supplies any receipt."
+  },
+  {
+   "seat": "Levy Matvei",
+   "finding": "Preserved provenance and left inherited unresolved c1..c8/E data unchanged."
+  }
+ ],
+ "claims": [
+  {
+   "id": "RW-037.RW037.C-1",
+   "status": "CHECKED",
+   "text": "The four-state R/S generator pairs satisfy the displayed commutation and involution relations, generate four elements, agree on identity/nonidentity for every word, and have identical scalar and duration records.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-037.RW037.C-2",
+   "status": "CHECKED",
+   "text": "The generators r_a and s_a have different cycle types, and exhaustive conjugation over all 24 permutations of four points shows no local bijection carries r_a to s_a.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-037.RW037.C-3",
+   "status": "CHECKED",
+   "text": "Coordinate exchange interchanges the two binary translation factors while fixing their diagonal product, so a single diagonal-loop observation cannot identify a favored factor.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-037.RW037.C-4",
+   "status": "CHECKED",
+   "text": "The Z/3-valued loop evaluation can be stored either in a scalar record reduced mod 3 or in a state 3-cycle; adding an idle fourth state preserves loop-power identity while changing carrier cardinality.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-037.RW037.C-5",
+   "status": "REFUTED",
+   "text": "Identity/nonidentity residuals together with scalar records and durations determine the local-bijection conjugacy class of the loop action.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-037.RW037.C-6",
+   "status": "PROVED",
+   "text": "The constructions supply no metric, spacetime, connection, curvature, gauge group or quantum structure.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-037.RW037.C-7",
+   "status": "PROVED",
+   "text": "No inherited demand through RW-036 names or separates a derived geometric factor from an internal factor; the demonstrated distinctions are relative scalar/state, constancy and identity/conjugacy distinctions.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-037.RW037.C-8",
+   "status": "ASSUMED",
+   "text": "Finite carriers, total edge maps, local-bijective re-presentation semantics, scalar records and nonnegative durations are supplied definitions inherited from RW-031 through RW-036.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-037.RW037.C-9",
+   "status": "OPEN",
+   "text": "A future operational interface demand may license a narrow separation; none is then available and global minimality of the four-state countermodel remains unproved.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-037.RW037.C-10",
+   "status": "CHECKED",
+   "text": "Negative control: identity/nonidentity alone does not separate r_a from s_a because both are nonidentity, while cycle data does separate them.",
+   "checker_covers": true
+  }
+ ],
+ "imports_declared": [
+  "Finite state carriers, total edge maps and local-bijective presentation semantics from RW-031 through RW-036",
+  "Scalar Q records and nonnegative duration records from the inherited representation",
+  "Finite permutation and cycle-type facts used by the checker"
+ ],
+ "operads": [
+  {
+   "name": "OP-COUNTERMODEL",
+   "scope": "Four-state R/S nonconjugacy and coordinate-exchange examples",
+   "evidence": "RW037.C-1, RW037.C-2, RW037.C-3",
+   "open_obligations": "Global minimality over smaller carriers not proved"
+  },
+  {
+   "name": "OP-FORGET",
+   "scope": "Forgetting channel tags and conjugacy data when projecting to identity residuals",
+   "evidence": "RW037.C-5 and Branch B comparison",
+   "open_obligations": "Determine whether a future admitted observation survives the projection"
+  },
+  {
+   "name": "OP-EXHAUST",
+   "scope": "All 24 permutations on four points and words bounded to length 10, backed by verified commutation/involution reduction",
+   "evidence": "Checker claims RW037.C-1 and RW037.C-2",
+   "open_obligations": "Bounded enumeration is not universal impossibility outside the stated reduction"
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "AB-IMPORT",
+   "scope": "Rejects unlicensed geometric spacetime or internal-fiber containers",
+   "evidence": "RW037.C-6 and RW037.C-7",
+   "open_obligations": "Future interface demand could license a narrower distinction"
+  },
+  {
+   "name": "AB-FAKE-ESCAPE",
+   "scope": "Rejects the scalar-versus-3-cycle storage-tag proposal as having no admitted demand difference",
+   "evidence": "Branch B separating_witness and RW037.C-4",
+   "open_obligations": "None within this walk"
+  },
+  {
+   "name": "AB-UNDERDETERMINATION",
+   "scope": "Records inequivalent four-state actions with identical identity-residual observations",
+   "evidence": "RW037.C-1 and RW037.C-2",
+   "open_obligations": "Stronger conjugacy observations separate this pair but do not name geometry"
+  },
+  {
+   "name": "AB-NECESSITY",
+   "scope": "Blocks necessity claims for a product carrier or privileged factor",
+   "evidence": "Coordinate-exchange witness RW037.C-3",
+   "open_obligations": "None within this walk"
+  }
+ ],
+ "residuals": [
+  "Literal geometric versus internal transport is not defined in the inherited calculus.",
+  "Global minimality of the four-state nonconjugacy witness is open.",
+  "Full conjugacy observations separate the R/S pair but still do not identify a geometric factor.",
+  "A future interface-behavior demand may or may not license a narrow carrier-state separation.",
+  "Noninvertible endomaps and basepoint-independent conjugacy retain the open RW-034 issues.",
+  "Host receipt is pending; Lean was not executed.",
+  "Inherited c1..c8/E data remain unresolved."
+ ],
+ "next_frontier": "Search for a finite interface-behavior demand invariant under local bijections and under carrier enlargement or quotienting, without importing spacetime or a fiber. If no such demand can be witnessed, retain storage/channel underdetermination rather than declaring geometric/internal separation.",
+ "ledger_line": "RW-037 [A_suffices; host pending]: no invoked demand separates geometric from internal transport. Two order-4 exponent-2 actions on 4 states agree on Q, durations and all word identity residuals but differ in cycle type; coordinate swap hides factor tags. Z/3 loop evaluation can sit in Q mod3 or a 3-cycle state map. No geometry/gauge; future interface demand OPEN."
+}

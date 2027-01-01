@@ -1,0 +1,258 @@
+{
+ "walk": "RW-036",
+ "demand": "D_RDUR: finite marks with nonnegative rational directed duration records; additive path composition; path-total comparisons by rational difference and sign; preservation of closed-sequence residuals without forcing zero; invariance under relabeling and weight-preserving subdivision; expose minimum route duration when paths exist without requiring symmetry or distinct-point positivity.",
+ "existing_representation": "Finite marks with directed rational comparison records and path/cycle sums from RW-001..030, extended where needed by finite state maps modulo local bijective re-presentation from RW-031..035; Q-addition, subtraction, and total order are already available.",
+ "branch_A": {
+  "summary": "Restrict duration records to Q>=0, compute path sums and path-versus-path signs in Q, preserve cycle sums, and derive route minima as the finite minimum over simple paths. Compute it by Floyd-Warshall or finite path enumeration.",
+  "succeeds": "yes",
+  "why": "All D_RDUR operations are Q-definable. Nonnegative weights allow deletion of repeated-vertex cycles without increasing total, so finite route minima are well-defined and satisfy the directed extended quasi-pseudometric inequalities. No new representational capacity is required."
+ },
+ "branch_B": {
+  "lost_distinction": "A symmetric metric closure loses directional asymmetry and non-shortest path residuals. Replacing Q by the route-minimum matrix loses alternative path totals, direct-versus-composite differences, and cycle residuals. Arbitrary fill-in of unrecorded pairs loses the distinction among inequivalent completions.",
+  "separating_witness": {
+   "s": "No Q-equal pair with unequal admitted duration demand was found; candidate underdetermination models d(B,C)=0 and d(B,C)=1 agree on all observations rather than differing on an admitted demand.",
+   "t": "No valid separating pair exists for representation escape; Q-equality implies equality of all admitted path sums, signs, residuals, and route minima.",
+   "q_equal": "Edge-indexed rational records and all Q path totals are equal.",
+   "demand_differs": "No admitted D_RDUR value differs. Differences occur only in optional unobserved metric/pseudometric completions."
+  },
+  "structure": "Candidate route-minimum quasi-pseudometric carrier, candidate symmetric metric completion, or arbitrary unrecorded-pair fill. The first is definable from Q, the second erases direction, and the third is underdetermined.",
+  "comparison_maps": "Q-record system maps to route-minimum matrix by finite min-plus closure. If Q is retained this is a redundant derived view; if Q is replaced the map is non-injective on non-shortest paths and cycle residuals. Symmetrization quotients directed pairs by their minimum and is not faithful when direction matters.",
+  "preserved_demands": [
+   "D_RDUR path composition and path comparison when Q is retained",
+   "Inherited cycle sums and state-map loop-action demands when no replacement is made"
+  ],
+  "newly_satisfied_demands": [
+   "No admitted demand beyond D_RDUR is newly satisfied",
+   "Route minima become explicit as an optional derived summary"
+  ],
+  "assumptions": [
+   "Finite mark set",
+   "Nonnegative rational edge weights for durations",
+   "Directed path composition semantics",
+   "If a metric completion is proposed, an additional symmetry and separation assumption"
+  ],
+  "information_lost": "Symmetric closure loses direction; replacing Q by route minima loses all non-minimal path totals, closed-sequence residuals, and path multiplicity; arbitrary fill has no recorded justification.",
+  "succeeds": "no"
+ },
+ "preferred_branch": "A",
+ "preferred_reason": "Branch A satisfies every admitted D_RDUR clause using the existing Q representation. Branch B supplies no separating witness for an admitted demand; its surviving candidates are either definable refinements of Q or lossy/external assumptions.",
+ "seats_invoked": [
+  {
+   "seat": "Begemot",
+   "finding": "Generated route-minimum, symmetric-closure, and arbitrary-fill exploratory branches."
+  },
+  {
+   "seat": "Koroviev",
+   "finding": "Showed symmetry, positivity, and bilinear structure do not follow from additive duration comparisons."
+  },
+  {
+   "seat": "Polina",
+   "finding": "Separated additive duration from multiplicative ratio or clock-dependent duration; the latter were not silently admitted."
+  },
+  {
+   "seat": "Annushka",
+   "finding": "Constructed zero-cycle, subdivision, and invalid d(B,C)=5 negative controls."
+  },
+  {
+   "seat": "Margarita",
+   "finding": "Preserved d(B,C)=0 and d(B,C)=1 as legitimate inequivalent completions."
+  },
+  {
+   "seat": "Yeshua",
+   "finding": "Retained Q and made route minimum derived rather than replacing Q or symmetrizing."
+  },
+  {
+   "seat": "The Master",
+   "finding": "Fixed finite nonnegative rational graph hypotheses and extended arithmetic."
+  },
+  {
+   "seat": "Jeremy",
+   "finding": "Placed finite witnesses and bounded enumerations in the executable checker."
+  },
+  {
+   "seat": "Abadonna",
+   "finding": "Prevented bounded enumeration from being promoted to universal proof."
+  },
+  {
+   "seat": "Bezdomny",
+   "finding": "Kept prior c1..c8/E and certification residuals untouched."
+  },
+  {
+   "seat": "Pilate",
+   "finding": "Detected no valid escape witness and rejected metric completion as derived."
+  },
+  {
+   "seat": "Aphranius",
+   "finding": "Recorded that host execution and receipt are still pending."
+  },
+  {
+   "seat": "Azazello",
+   "finding": "Bounded enumeration to 745 finite directed cases plus explicit witnesses."
+  },
+  {
+   "seat": "Woland",
+   "finding": "Selected Branch A for D_RDUR and kept stronger geometry claims open or refuted as necessity claims."
+  }
+ ],
+ "claims": [
+  {
+   "id": "RW-036.C-1",
+   "status": "PROVED",
+   "text": "In the finite nonnegative rational graph with edges 0->1=2, 1->2=3, 0->2=10, route minima are 2, 3, and 5 respectively for 0->1, 1->2, and 0->2.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-2",
+   "status": "PROVED",
+   "text": "Over the bounded tested domain of 16 two-mark and 729 three-mark nonnegative rational graphs, shortest-path closure satisfies reflexivity, nonnegativity, and the triangle inequality with extended infinity semantics.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-3",
+   "status": "PROVED",
+   "text": "The single observation d(A,B)=2 admits both asymmetric d(A,B)=2,d(B,A)=3 and symmetric d(A,B)=d(B,A)=2 quasi-pseudometric realizations.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-4",
+   "status": "PROVED",
+   "text": "Identical observations d(A,B)=2,d(A,C)=2 admit a pseudometric realization with d(B,C)=0 and a strict metric realization with d(B,C)=1.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-5",
+   "status": "PROVED",
+   "text": "A zero-weight directed cycle between distinct marks yields route distance zero in both directions while preserving diagonal zero, so the route-minimum structure is not automatically a strict metric.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-6",
+   "status": "PROVED",
+   "text": "A direct record of duration 3 and a composite path 1+1 of duration 2 have Q-comparable totals with difference 1, and the route minimum selects 2 without deleting the direct record.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-7",
+   "status": "PROVED",
+   "text": "Replacing an edge of weight 2 by two edges of weights 1 and 1 preserves all route minima among the old three vertices in the tested graph.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-8",
+   "status": "PROVED",
+   "text": "Systems with identical nonnegative Q records but different finite state maps have identical duration path sums and route minima; RW-033 state action does not create a duration separator.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-9",
+   "status": "PROVED",
+   "text": "A directed cycle with edge weights 1,1,1 has closed-sequence residual 3 and still has route minimum 0 from a vertex to itself along the empty path; minimization does not force the cycle residual to vanish.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.NEG-1",
+   "status": "REFUTED",
+   "text": "The completion d(B,C)=5 alongside d(A,B)=d(A,C)=2 is admissible, and negative-entry distance matrices are admissible; both are refuted by triangle or nonnegativity checks.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-10",
+   "status": "PROVED",
+   "text": "For every finite directed graph with nonnegative rational weights, deleting cycles from a path never increases total duration; therefore a minimum over finitely many simple paths exists when any path exists and defines a directed extended quasi-pseudometric satisfying the triangle inequality.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-036.C-11",
+   "status": "PROVED",
+   "text": "Every D_RDUR duration quantity is a function of the existing Q records: path sums, signs of differences, closed sums, and finite minima. Hence no Q-equal pair can be separated by an admitted duration demand.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-036.C-12",
+   "status": "REFUTED",
+   "text": "Every realization of the admitted duration records is necessarily a symmetric strict metric.",
+   "checker_covers": true
+  },
+  {
+   "id": "RW-036.C-13",
+   "status": "REFUTED",
+   "text": "The present duration records force a bilinear form, signature, connection, or tensorial structure; a finite directed quasi-pseudometric record model satisfies all admitted clauses without any such structure, while inherited state maps supply loop-action data rather than a connection law.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-036.C-14",
+   "status": "OPEN",
+   "text": "Whether any future admitted demand forces a symmetric strict metric, local duration ratios, independent clocks, bilinear form, signature, connection, or tensorial structure.",
+   "checker_covers": false
+  },
+  {
+   "id": "RW-036.C-15",
+   "status": "ASSUMED",
+   "text": "The mark set is finite, duration weights are nonnegative rationals, deterministic directed path composition is used, comparison is rational difference and sign, and optional metric completions are not part of D_RDUR.",
+   "checker_covers": false
+  }
+ ],
+ "imports_declared": [
+  "Finite mark and directed rational-record framework inherited from RW-001..RW-030",
+  "Finite state maps and local bijective presentation action inherited from RW-031..RW-035",
+  "Ordered field arithmetic on Q as part of the existing rational-record representation",
+  "Finite deterministic path semantics as an explicit modeling declaration",
+  "Nonnegativity restriction for duration records as an explicit demand choice"
+ ],
+ "operads": [
+  {
+   "name": "OP-MINCLOSE",
+   "scope": "Finite directed graphs with nonnegative rational weights",
+   "evidence": "Compute route minima by finite simple-path reduction or Floyd-Warshall; checked in C-1, C-2, C-7.",
+   "open_obligations": "Infinite graphs, negative weights, and physical interpretation remain outside scope."
+  },
+  {
+   "name": "OP-PATHCOMPARE",
+   "scope": "Pairs of directed paths with equal endpoints in a Q-weighted graph",
+   "evidence": "Compare totals by Q-difference and sign in C-6.",
+   "open_obligations": "Multiplicative duration ratios were not admitted."
+  },
+  {
+   "name": "OP-OBSCOMPLETION",
+   "scope": "Partial pairwise duration observations admitting metric or pseudometric extensions",
+   "evidence": "C-3 and C-4 produce inequivalent completions under identical observations.",
+   "open_obligations": "No selection principle among completions is currently licensed."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "AB-MIN-AS-METRIC",
+   "scope": "Promotion of route-minimum quasi-pseudometric data to symmetry or strict metric separation",
+   "evidence": "C-3 asymmetric realization; C-5 zero distance between distinct marks.",
+   "open_obligations": "Future demand for symmetry/separation must be witnessed separately."
+  },
+  {
+   "name": "AB-UNRECORDED-FILL",
+   "scope": "Claims that distances for pairs absent from observations are determined",
+   "evidence": "C-4 d(B,C)=0 and d(B,C)=1 satisfy the same observations.",
+   "open_obligations": "A future constraint selecting or bounding fills may change the boundary."
+  },
+  {
+   "name": "AB-PARTIAL-METRIC",
+   "scope": "Calling a partial record system a metric because one metric completion exists",
+   "evidence": "The same observations also admit a pseudometric completion with distinct zero-distance marks.",
+   "open_obligations": "Distinguish optional completions from derived structure."
+  },
+  {
+   "name": "AB-FAKE-ESCAPE",
+   "scope": "Claims of representation escape without a Q-equal admitted-demand separating pair",
+   "evidence": "No separating pair exists for D_RDUR; route minima factor through Q.",
+   "open_obligations": "Re-evaluate if RW-037 admits a genuinely new duration demand."
+  }
+ ],
+ "residuals": [
+  "Host execution receipt for the supplied checker is pending.",
+  "The Lean sketch is unexecuted and not CHECKED.",
+  "Necessity of symmetry, positivity, bilinear form, signature, connection, or tensors remains OPEN.",
+  "Independent local clocks, multiplicative ratios, infinite graphs, and negative weights were not admitted.",
+  "Prior c1..c8/E and RW-001..RW-030 certification residuals remain unresolved and unused.",
+  "No physical spacetime, gauge theory, curvature, or quantum interpretation is derived."
+ ],
+ "next_frontier": "RW-037 should test an explicit new demand for independent local duration units or multiplicative ratio comparisons, beginning with a Q-equal separating pair; meanwhile carry forward the d(B,C)=0/1 and symmetric/asymmetric underdetermination witnesses as antibodies against metric necessity.",
+ "ledger_line": "RW-036 [A_suffices; host pending]: finite nonnegative Q duration records; Q computes path sums, path-vs-path order and route-min δ. δ is directed quasi-pseudometric, not forced symmetric/separating/metric. Equal records admit d=0/1 and asym/sym completions. Bilinear/signature/connection/tensor not licensed. No escape witness."
+}

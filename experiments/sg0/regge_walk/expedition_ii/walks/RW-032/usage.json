@@ -1,0 +1,28 @@
+{
+ "walk": "RW-032",
+ "calls": [
+  {
+   "call": "research",
+   "finish": "stop",
+   "cost": 0.0109614,
+   "prompt_tokens": 6101,
+   "completion_tokens": 21311,
+   "reasoning_tokens": 14360,
+   "latency_s": 67.6
+  },
+  {
+   "call": "evaluator",
+   "finish": "stop",
+   "cost": 0.00156594,
+   "prompt_tokens": 4856,
+   "completion_tokens": 3763,
+   "reasoning_tokens": 3099,
+   "latency_s": 12.2
+  }
+ ],
+ "record_parsed": true,
+ "checker": "EXECUTED_PASS",
+ "branch_verdict": "B_justified",
+ "separating_witness_valid": true,
+ "checker_assessment": "non_trivial"
+}
