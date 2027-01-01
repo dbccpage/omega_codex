@@ -11,6 +11,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -24,6 +25,7 @@ DDC_DIR = REPO / "atlas/ANA-008-DDC/code/ddc"
 PRIME_DIR = REPO / "atlas/ANA-009-PRIME-ALGOS/code"
 LEAN_TOOLCHAIN = "leanprover--lean4---v4.35.0"  # fm/lean/lean-toolchain
 MAX_STRUCTURES, LEAN_SECONDS, LEAN_MB = 200_000, 60, 2048
+MAX_FORMULA_STEPS = 2_000_000
 
 for _d in (DDC_DIR, PRIME_DIR):
     if str(_d) not in sys.path:
@@ -130,7 +132,13 @@ class Formula:
                 raise CheckError("formula: at most 6 nested variables")
             body, quant = self._iff(scope + tuple(names)), all if tok == "all" else any
             def run(s, e, names=names):
-                return quant(body(s, {**e, **dict(zip(names, vals))}) for vals in product(range(s["n"]), repeat=len(names)))
+                def evaluate(vals):
+                    budget = s["_budget"]
+                    budget[0] -= 1
+                    if budget[0] < 0:
+                        raise CheckError("REFUSED_BUDGET_EXHAUSTED: formula evaluation")
+                    return body(s, {**e, **dict(zip(names, vals))})
+                return quant(evaluate(vals) for vals in product(range(s["n"]), repeat=len(names)))
             return run
         if tok == "(":
             self._take()
@@ -225,12 +233,14 @@ def structure(d: dict) -> dict:
 def check_fin(text: str) -> dict:
     d = _payload(text, {"n", "rel", "pred", "map", "const", "hold", "fail"})
     s = structure(d)
+    s["_budget"] = [MAX_FORMULA_STEPS]
     hold, fail = _formulas(d.get("hold", []), s), _formulas(d.get("fail", []), s)
     if not hold and not fail:
         raise CheckError("nothing to check: give hold or fail")
     wrong = [f"hold[{i}] is false" for i, f in enumerate(hold) if not f.run(s, {})]
     wrong += [f"fail[{i}] is true" for i, f in enumerate(fail) if f.run(s, {})]
-    return {"pass": not wrong, "scope": f"this structure, n={s['n']}", "detail": "; ".join(wrong) or "all formulas as stated"}
+    return {"pass": not wrong, "scope": f"this structure, n={s['n']}", "detail": "; ".join(wrong) or "all formulas as stated",
+            "counterexample": bool(fail) and not wrong}
 
 
 def check_all(text: str) -> dict:
@@ -241,19 +251,22 @@ def check_all(text: str) -> dict:
     sig = {k: d.get(k, []) for k in ("rel", "pred", "map", "const")}
     if any(not isinstance(v, list) or any(not isinstance(x, str) for x in v) for v in sig.values()):
         raise CheckError("rel, pred, map and const are lists of names")
+    names = [x for values in sig.values() for x in values]
+    if len(set(names)) != len(names):
+        raise CheckError("signature names must be distinct across all kinds")
     hyp, goal = _formulas(d.get("hyp", []), sig), Formula(d.get("goal"), sig)
     r, p, f, c = (len(sig[k]) for k in ("rel", "pred", "map", "const"))
     total = sum(2 ** (k * k * r + k * p) * k ** (k * f + c) for k in range(1, n + 1)) if r + p + f + c <= 12 else MAX_STRUCTURES + 1
     if total > MAX_STRUCTURES:
         raise CheckError(f"REFUSED_BUDGET_EXHAUSTED: more than {MAX_STRUCTURES} structures")
-    met = 0
+    met, budget = 0, [MAX_FORMULA_STEPS]
     for k in range(1, n + 1):
         pairs, pts = list(product(range(k), repeat=2)), range(k)
         rels = [frozenset(q for q, b in zip(pairs, bits) if b) for bits in product((0, 1), repeat=k * k)] if r else []
         preds = [frozenset(q for q, b in zip(pts, bits) if b) for bits in product((0, 1), repeat=k)] if p else []
         maps = list(product(pts, repeat=k)) if f else []
         for choice in product(*[rels] * r, *[preds] * p, *[maps] * f, *[pts] * c):
-            s = {"n": k, "rel": dict(zip(sig["rel"], choice)), "pred": dict(zip(sig["pred"], choice[r:])),
+            s = {"n": k, "_budget": budget, "rel": dict(zip(sig["rel"], choice)), "pred": dict(zip(sig["pred"], choice[r:])),
                  "map": dict(zip(sig["map"], choice[r + p:])), "const": dict(zip(sig["const"], choice[r + p + f:]))}
             if all(h.run(s, {}) for h in hyp):
                 met += 1
@@ -263,7 +276,7 @@ def check_all(text: str) -> dict:
                           "map": {a: list(v) for a, v in s["map"].items()}, "const": s["const"]}
                     return {"pass": False, "scope": f"sizes 1..{n}", "detail": "countermodel " + json.dumps(cm)}
     if not met:
-        return {"pass": False, "scope": f"sizes 1..{n}", "detail": "vacuous: no structure meets the hypotheses"}
+        raise CheckError("vacuous: no structure meets the hypotheses")
     return {"pass": True, "scope": f"sizes 1..{n} only, classical", "detail": f"{met} of {total} structures meet hyp; goal true in each"}
 
 
@@ -296,6 +309,21 @@ def lean_binary() -> Path:
     return exe
 
 
+def isolated_lean_command(tmp):
+    exe = lean_binary()
+    bwrap = shutil.which("bwrap")
+    if sys.platform != "linux" or not bwrap:
+        raise CheckError("Lean isolation unavailable: use a Linux bubblewrap environment; no unsandboxed fallback")
+    toolchain = exe.parent.parent.resolve()
+    cmd = [bwrap, "--unshare-all", "--die-with-parent", "--new-session",
+           "--ro-bind", str(toolchain), "/toolchain", "--bind", str(tmp), "/work",
+           "--proc", "/proc", "--dev", "/dev", "--tmpfs", "/tmp", "--chdir", "/work"]
+    for folder in ("/usr", "/lib", "/lib64", "/bin"):
+        if Path(folder).exists():
+            cmd += ["--ro-bind", folder, folder]
+    return cmd + ["/toolchain/bin/lean", "-M", str(LEAN_MB), "Claim.lean"]
+
+
 def check_lean(text: str) -> dict:
     hit = _LEAN_DENY.search(text)
     if hit:
@@ -313,11 +341,13 @@ def check_lean(text: str) -> dict:
         path = Path(tmp) / "Claim.lean"
         path.write_text(source, encoding="utf-8", newline="\n")
         try:
-            p = subprocess.run([str(lean_binary()), "-M", str(LEAN_MB), "Claim.lean"], cwd=tmp, env=env,
+            p = subprocess.run(isolated_lean_command(tmp), cwd=tmp, env=env,
                                capture_output=True, timeout=LEAN_SECONDS, stdin=subprocess.DEVNULL)
         except subprocess.TimeoutExpired:
             raise CheckError(f"Lean exceeded {LEAN_SECONDS} s") from None
     out = (p.stdout + p.stderr).decode("utf-8", "replace")
+    if p.returncode and out.startswith("bwrap:"):
+        raise CheckError("Lean isolation failed; no unsandboxed fallback")
     if p.returncode or "error" in out:
         first = next((l for l in out.split("\n") if "error" in l), out[:200])
         return {"pass": False, "scope": "Lean kernel", "detail": "not proved: " + " ".join(first.split())[:240]}
@@ -372,10 +402,12 @@ CHECKERS = {"fin": check_fin, "all": check_all, "lean": check_lean, "ddc": check
 IDENTITY = {"fin": "sg0/verify.py fin", "all": "sg0/verify.py all", "lean": "Lean 4.35.0 kernel", "ddc": "ANA-008-DDC automaton.measure"}
 
 
-def run_check(kind: str, payload: str) -> dict:
+def run_check(kind: str, payload: str, *, allow_lean=True) -> dict:
     """One receipt. ``result`` is pass, fail or error; error means nothing was learned."""
     start = time.perf_counter()
     try:
+        if kind == "lean" and not allow_lean:
+            raise CheckError("Lean disabled in finite-only mode")
         got = CHECKERS[kind](payload)
         result = "pass" if got["pass"] else "fail"
     except CheckError as e:
@@ -384,7 +416,7 @@ def run_check(kind: str, payload: str) -> dict:
         got, result = {"scope": "none", "detail": f"checker defect {type(e).__name__}"}, "error"
     return {"kind": kind, "checker": IDENTITY[kind], "result": result, "scope": got["scope"], "detail": got["detail"][:400],
             "sha256": hashlib.sha256(f"{kind}\n{payload}".encode()).hexdigest(), "payload": payload,
-            "seconds": round(time.perf_counter() - start, 3)}
+            "seconds": round(time.perf_counter() - start, 3), "counterexample": got.get("counterexample", False)}
 
 
 SELF_TEST = (
@@ -398,7 +430,8 @@ SELF_TEST = (
 )
 
 
-def self_test() -> list[str]:
+def self_test(require_lean=True) -> list[str]:
     """Each checker must accept a true case and refuse a false one before money is spent."""
     return [f"{k}: wanted {want}, got {got['result']} ({got['detail']})"
-            for k, p, want in SELF_TEST if (got := run_check(k, p))["result"] != want]
+            for k, p, want in SELF_TEST if (require_lean or k != "lean") and (got := run_check(k, p))["result"] != want]
+

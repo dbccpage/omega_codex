@@ -26,7 +26,7 @@ MOVES = {
     "correct": ("cr", ("target", "proposal"), ()),
 }
 HEADER = re.compile(r"[A-Z]{3,}[A-Z /]*(:| h\d)")
-LEDGER_ID = re.compile(r"^\s*((?:op|ab)\d{3})\b", re.M)
+LEDGER_ID = re.compile(r"^\s*((?:op|ab)\d{3,}|(?:w|o|a|t|eq|cr|u|v|m)\d{3,}(?:\.c?\d+)?)\s*(?:\||:)", re.M)
 
 HOST_INTERFACE = """\
 HOST INTERFACE h1 (additive; earlier meanings unchanged; host executes checks, you never claim to have run them):
@@ -249,19 +249,20 @@ def _play(move, out, targets, checks) -> str | None:
 
 # --- reconstruction -------------------------------------------------------------------
 
-def host_ready(system: str) -> bool:
-    return all(re.search("^" + re.escape(b), system, re.M) for b in HOST_BLOCKS)
+def host_ready(system: str, moves: bool = True) -> bool:
+    """Whether the host blocks are present. Generations written before h2 lack only that one."""
+    return all(re.search("^" + re.escape(b), system, re.M) for b in HOST_BLOCKS if moves or b != "HOST INTERFACE h2")
 
 
-def add_host_blocks(packet: dict) -> dict:
+def add_host_blocks(packet: dict, moves: bool = True) -> dict:
     """The one-time additive step from a supplied seed: no seed line or demand changes."""
     system = clean(packet["system_prompt"])
-    for block in HOST_BLOCKS:
+    for block in (b for b in HOST_BLOCKS if moves or b != "HOST INTERFACE h2"):
         if not re.search("^" + re.escape(block), system, re.M):
             text = {"HOST INTERFACE h1": HOST_INTERFACE, "HOST INTERFACE h2": MOVE_INTERFACE}.get(block)
             system += "\n" + (text or _HOST_INTRO[block] + "\n")
     user = clean(packet["user_prompt"])
-    new = {"system_prompt": system, "user_prompt": user if REPLY_LINE in user else user + REPLY_LINE + "\n"}
+    new = {"system_prompt": system, "user_prompt": user if REPLY_LINE in user or not moves else user + REPLY_LINE + "\n"}
     guard(packet["system_prompt"], system, header=False)
     return new
 
@@ -311,18 +312,18 @@ def block_rows(system: str, header: str) -> list[list[str]]:
 
 
 def row_status(system: str) -> dict[str, str]:
-    """Host row id -> status word, for every piped w, o, op and ab row."""
+    """Status of each historical claim row, never edited in place."""
     out = {}
     for line in system.split("\n"):
         parts = line.strip().split(" | ")
-        if len(parts) >= 6 and re.fullmatch(r"(op|ab)\d{3}|[wo]\d{3}\.\d+", parts[0]):
+        if len(parts) >= 6 and re.fullmatch(r"(op|ab)\d{3,}|[wo]\d{3,}\.\d+", parts[0]):
             out[parts[0]] = parts[-1].split(":")[0]
     return out
 
 
 def entry_ids(system: str) -> set[str]:
     """Every id a move may name: operads, antibodies, results, countermodels and obligations."""
-    return set(ledger_ids(system)) | set(row_status(system)) | {i for i, _ in block_rows(system, "UNRESOLVED OBLIGATIONS:")}
+    return {i for i in ledger_ids(system) if re.match(r"(op|ab|w|o|u)\d", i)}
 
 
 def settled(system: str) -> set[str]:
@@ -338,13 +339,13 @@ def open_targets(system: str) -> list[str]:
 
 
 def acquired(system: str, gen: int) -> int:
-    """N: distinct checks, first seen in round ``gen``, that stand behind admitted rows.
+    """Distinct passing receipt digests first seen in gen behind admitted rows.
 
-    Rows are not counted: one fact written as a result, a countermodel and an antibody is one fact.
+    This counts formal checks, not the number of semantically distinct facts.
     """
     sha = {rid: r["sha256"] for rid, r in json_rows(system, "VERIFICATION RECEIPTS:") if r["result"] == "pass"}
     tag = f"v{gen:03d}."
-    before = {s for rid, s in sha.items() if int(rid[1:4]) < gen}
+    before = {digest for rid, digest in sha.items() if int(rid[1:].split(".")[0]) < gen}
     cited = set()
     for line in system.split("\n"):
         parts = line.strip().split(" | ")
@@ -355,3 +356,4 @@ def acquired(system: str, gen: int) -> int:
 
 def json_rows(system: str, header: str) -> list[tuple[str, dict]]:
     return [(rid, json.loads(body)) for rid, body in block_rows(system, header)]
+

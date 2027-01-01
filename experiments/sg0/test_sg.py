@@ -16,6 +16,7 @@ import nse
 import run
 import verify
 import woland
+from test_offline import reply
 
 SEED = Path(__file__).with_name("NSE0_SG008.yaml")
 SYSTEM = nse.add_host_blocks(nse.load(SEED))["system_prompt"]
@@ -27,23 +28,6 @@ ALL_OK = '{"n":2,"rel":["R"],"hyp":["all x. not R(x,x)"],"goal":"all x y. (x = y
 ALL_BAD = '{"n":2,"rel":["R"],"hyp":["all x. not R(x,x)"],"goal":"all x y. (R(x,y) -> R(y,x))"}'
 CYCLE = '{"v":["a","b","c"],"e":[["a","b"],["b","c"],["c","a"]],"x":["1","1","-2"]}'
 OPEN = '{"v":["a","b","c"],"e":[["a","b"],["b","c"],["c","a"]],"x":["0","0","1"]}'
-
-
-def reply(*extra, **s):
-    """Rows written compactly, sent as moves. ``v`` rows are inlined into the moves that cite them."""
-    def rows(kind):
-        return [[p.strip() for p in r.split(" | ", 2 if kind == "v" else -1)] for r in re.split(rf"\n(?={kind}\d+ \|)", s.get(kind, "")) if r]
-    checks = {i: {"kind": k, "payload": p if k == "lean" else json.loads(p)} for i, k, p in rows("v")}
-    def cited(field):
-        return [checks[c] for c in nse.ids_in(field)]
-    moves = [{"op": "assume", "assumption": r[1], "scope": r[2]} for r in rows("a")]
-    moves += [{"op": "prove", "claim": r[1], "proof": r[2], "checks": cited(r[3])} for r in rows("w")]
-    moves += [{"op": "refute", "claim": r[1], "witness": r[2], "checks": cited(r[3])} for r in rows("o")]
-    moves += [{"op": "operad", "signature": r[1], "scope": r[2], "prerequisites": r[3], "construction": r[4], "checks": cited(r[5])} for r in rows("op")]
-    moves += [{"op": "antibody", "rejected": r[1], "scope": r[2], "trigger": r[3], "countermodel": r[4], "checks": cited(r[5])} for r in rows("ab")]
-    moves += [{"op": "ddc", "letter": r[3], "source": r[1], "target": r[4], "checks": cited(r[6])} for r in rows("t")]
-    moves += [{"op": "open", "obligation": r[1]} for r in rows("u")]
-    return json.dumps({"moves": [*moves, *extra]})
 
 
 def moves(text):
@@ -86,7 +70,7 @@ R4 = reply(o="o1 | nothing recurs | none | none", u="u1 | does the ladder have a
 R5 = R1
 SCRIPT = [R1, J1, R2, ruling([("w1", "reject")], reject_all=True), "no moves at all", R3, ruling([("w1", "accept"), ("op1", "accept")]),
           R4, ruling([("o1", "unresolved")]), R5, J1.replace("op007", "op007")]
-COMPARE = json.dumps({a: {"items": [{"id": "w008.1", "recovered": True, "equivalent": True, "extra_assumptions": "none", "proof_complete": True}],
+COMPARE = json.dumps({a: {"items": [{"id": i, "recovered": True, "equivalent": True, "extra_assumptions": "none", "proof_complete": True} for i in ("w008.1", "o008.1", "op027", "op028", "ab049")],
                           "new_errors": [], "operads_reused": []} for a in ("independent", "assisted")})
 
 
@@ -111,19 +95,41 @@ class Mock:
                 "choices": [{"finish_reason": self.finish, "message": {"content": text}}]}
 
 
-def cfg(out, *extra, cap="1"):
-    c = run.config(["--out", str(out), "--max-cost", cap, "--max-output-tokens", "1000", *extra])
+def cfg(out, *extra, cap="1", require_lean=False):
+    c = run.config(["--out", str(out), "--max-cost", cap, "--max-output-tokens", "1000", *( [] if require_lean else ["--finite-only"]), *extra])
     c.backoff = 0
     return c
+
+
+KERNEL = verify.CHECKERS["lean"]
+
+
+@pytest.fixture(autouse=True, scope="module")
+def scripted_lean():
+    """Where no isolated Lean exists, answer Lean checks from a script so the host rules are still tested.
+
+    The kernel is not run then: nothing here is evidence that a proof checks.
+    """
+    if not verify.self_test():
+        yield
+        return
+    verdicts = {p: want == "pass" for k, p, want in verify.SELF_TEST if k == "lean"} | {LEAN_OK: True, LEAN_BAD: False}
+    def scripted(text):
+        if verify._LEAN_DENY.search(text) or text not in verdicts:
+            return KERNEL(text)
+        return {"pass": verdicts[text], "scope": "scripted, kernel not run", "detail": "scripted"}
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setitem(verify.CHECKERS, "lean", scripted)
+        yield
 
 
 def five_rounds(out):
     """Acquisition, rejection, malformed output, a crash with restart, deduplication, then the checkpoint."""
     first = Mock(SCRIPT[:7] + [KeyboardInterrupt()])
     with pytest.raises(KeyboardInterrupt):
-        run.play(cfg(out), first)
+        run.play(cfg(out, require_lean=True), first)
     second = Mock(SCRIPT[7:] + [R1, R1, COMPARE])
-    return first, second, run.play(cfg(out, "--resume"), second)
+    return first, second, run.play(cfg(out, "--resume", require_lean=True), second)
 
 
 @pytest.fixture(scope="module")
@@ -151,10 +157,10 @@ def test_first_round_acquires_rejects_and_deduplicates(mocked):
     assert "rejected: false_claim" in row["w008.2"]
     assert "op007" in row["eq008.1"]
     assert "F3 automaton: lawful" in row["t008.1"] or any("F3 automaton: lawful" in l for l in row.values())
-    assert any("untyped, not accepted" in l and " | C | " in l for l in row.values())
     assert any("refused by automaton: ExactRepairFromNonExactClass" in l for l in row.values())
+    assert any("untyped, not accepted" in l and " | C | " in l for l in row.values())
     m = dict(nse.json_rows(text, "ROUND METRICS:"))["m008"]
-    assert m["N"] == 2 and len(m["admitted_ids"]) == 4  # two checks, written up four ways
+    assert m["N"] == 2 and len(m["admitted_ids"]) == 4
     assert m["operads_reused"] == ["op007"]
     assert m["antibodies_triggered"] == m["antibodies_confirmed"] == ["ab004"]
     assert m["rows"]["op"] == {"admitted": 1, "candidate": 1, "duplicate": 1}
@@ -184,7 +190,7 @@ def test_every_generation_keeps_the_seed_and_runs_alone(mocked):
 
 
 def test_stored_receipts_replay(mocked, capsys):
-    assert run.review(cfg(mocked[0])) == 0
+    assert run.review(cfg(mocked[0], require_lean=True)) == 0
     assert "0 differ" in capsys.readouterr().out
 
 
@@ -296,7 +302,7 @@ def test_stored_rows_carry_host_ids_and_a_proof_settles_an_open_candidate(tmp_pa
     second = reply(w="w1 | non-apartness is transitive | split at y | v1", v=f"v1 | lean | {LEAN_OK}")
     mock = Mock([first, ruling([("w1", "accept"), ("w2", "accept")], next_demand="q010: q011: 1. Settle the open candidate."),
                  second, ruling([{"id": "w1", "verdict": "accept", "duplicate_of": "w008.1"}])])
-    run.play(cfg(tmp_path, "--rounds", "2"), mock)
+    run.play(cfg(tmp_path, "--rounds", "2", require_lean=True), mock)
     packet = nse.load(tmp_path / "NSE0_SG009.yaml")
     assert "| see w008.1 | with v008.1 | v008.1 |" in packet["system_prompt"]
     assert "\nq009: 1. Settle" in packet["user_prompt"]
@@ -359,7 +365,7 @@ def test_a_receipt_settles_a_ledger_entry_or_an_obligation_only_if_the_adjudicat
                  reply(settle("op002", 1), settle("u008.1", 2), settle("op003", 3), {**settle("u008.1", 4), "checks": []}),
                  ruling([{"id": "w1", "verdict": "accept", "duplicate_of": "op002"}, {"id": "w2", "verdict": "accept", "duplicate_of": "u008.1"},
                          ("w3", "accept"), {"id": "w4", "verdict": "accept", "duplicate_of": "u008.1"}])])
-    run.play(cfg(tmp_path, "--rounds", "2"), mock)
+    run.play(cfg(tmp_path, "--rounds", "2", require_lean=True), mock)
     assert "claims to settle op003" in mock.seen[3]["messages"][1]["content"]
     first, last = (nse.load(tmp_path / f"NSE0_SG{n:03d}.yaml") for n in (9, 10))
     assert "OPEN TARGETS: u008.1\n" in first["user_prompt"]
@@ -374,15 +380,20 @@ def test_a_correction_is_filed_and_the_entry_stays(tmp_path):
     assert "cr008.1 | op005 | state R ⊆ C | proposed, not adjudicated, human review" in text
 
 
-def test_a_generation_in_the_old_format_resumes_without_an_edit(tmp_path):
-    old = nse.load(SEED.with_name("NSE0_SG010.yaml"))
-    nse.persist(tmp_path / "NSE0_SG010.yaml", old)
-    run.play(cfg(tmp_path, "--resume", "--single-round"), Mock([reply(u="u1 | open"), ruling([])]))
+def test_a_chain_in_the_old_format_resumes_without_an_edit(tmp_path):
+    for name in ("NSE0_SG008_h1.yaml", "NSE0_SG009.yaml", "NSE0_SG010.yaml"):
+        (tmp_path / name).write_bytes(SEED.with_name(name).read_bytes())
+    rows = SEED.with_name("ledger.jsonl").read_text(encoding="utf-8").splitlines(True)
+    (tmp_path / "ledger.jsonl").write_text("".join(r for r in rows if "SG011" not in r and '"reserve"' not in r and '"settle"' not in r), encoding="utf-8")
+    old = nse.load(tmp_path / "NSE0_SG010.yaml")
+    found = {"op": "refute", "claim": "apartness is transitive", "witness": "v", "checks": [{"kind": "fin", "payload": json.loads(FIN_OK)}]}
+    assert run.play(cfg(tmp_path, "--resume", "--single-round"), Mock([reply(found), ruling([("o1", "accept")])]))["stop"] == "ROUNDS_DONE"
     ready, new = nse.load(tmp_path / "NSE0_SG010_h2.yaml"), nse.load(tmp_path / "NSE0_SG011.yaml")
     assert ready["user_prompt"] == old["user_prompt"] + nse.REPLY_LINE + "\n"
     nse.guard(old["system_prompt"], ready["system_prompt"], header=False)
     nse.guard(old["system_prompt"], new["system_prompt"])
     assert new["system_prompt"].index("m010 |") < new["system_prompt"].index("HOST INTERFACE h2")
+    assert run.open_state(cfg(tmp_path, "--resume"))[0].name == "NSE0_SG011.yaml"  # the h2 step is part of the checked chain
 
 
 @pytest.mark.parametrize("text", [
@@ -396,7 +407,7 @@ def test_lean_filter_refuses_text_that_could_run_code(text):
 
 
 def test_checkers_tell_pass_fail_and_error_apart():
-    assert verify.self_test() == []
+    assert verify.self_test(require_lean=False) == []
     assert verify.run_check("fin", '{"n":2,"hold":["all x. Q(x)"]}')["result"] == "error"
     assert verify.run_check("fin", "__import__('os')")["result"] == "error"
     assert verify.run_check("all", '{"n":2,"rel":["R"],"hyp":["ex x. x != x"],"goal":"all x. R(x,x)"}')["detail"].startswith("vacuous")
@@ -419,3 +430,4 @@ if __name__ == "__main__":
     target.mkdir(parents=True, exist_ok=False)
     sys.stdout.reconfigure(encoding="utf-8")
     print(json.dumps(five_rounds(target)[2], indent=1, ensure_ascii=False))
+
