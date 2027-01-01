@@ -1,0 +1,49 @@
+{
+  "code": "AB",
+  "name": "ab_gov_02",
+  "title": "Memory Persistence, Revocation & Distributed Forgetting Guard",
+  "text": "Equating present redaction or permission revocation with erasure of received knowledge; assuming single-store deletion guarantees institutional forgetting.",
+  "trigger": "Consent withdrawal handled solely by editing current schema p_t or deleting one replica",
+  "check": "Audit ker(M_t) across all institutional stores + verify AuthUse / observer-routing separation.",
+  "scope": "governance",
+  "antibody_id": "AB-GOV-02",
+  "aliases": [
+    "AB-CON-017"
+  ],
+  "pharmacy_status": "candidate",
+  "authority_effect": "None",
+  "verification_status": "review_specification",
+  "counterexamples": "CM-4 (R5); CM-R6-5 (distributed backup retains R-distinction)",
+  "rejection_or_repair": "Enforce AuthUse=False, route to unexposed observer, or execute verified multi-store forgetting.",
+  "related_operads": [
+    "OP-GEN-04"
+  ],
+  "related_theorems": [
+    "THM-08"
+  ],
+  "source": {
+    "repository": "dbccpage/omega_codex",
+    "revision": "bef863e584d1188799d279076178c6a3b5969386",
+    "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+    "lines": [
+      4935,
+      4944
+    ],
+    "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L4935-L4944"
+  },
+  "earlier_checks": [
+    {
+      "check": "Flag an active belief that conflicts with a superseding verified record. This concerns belief correction. The correction alone is not evidence of forgetting.",
+      "source": {
+        "repository": "dbccpage/omega_codex",
+        "revision": "bef863e584d1188799d279076178c6a3b5969386",
+        "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+        "lines": [
+          3852,
+          3852
+        ],
+        "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L3852-L3852"
+      }
+    }
+  ]
+}

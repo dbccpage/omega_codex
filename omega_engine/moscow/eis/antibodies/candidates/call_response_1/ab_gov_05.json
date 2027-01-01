@@ -1,0 +1,49 @@
+{
+  "code": "AB",
+  "name": "ab_gov_05",
+  "title": "Delegation Path, Unrooted Acyclicity & COI-Redundancy Guard",
+  "text": "Summarizing delegations in non-associative order; accepting acyclic unrooted chains; declaring equal-information bodies redundant despite COI separation.",
+  "trigger": "Intermediate COI filtering on collapsed edges. missing RootWarrant. merging COI-isolated bodies",
+  "check": "Full-path validation (OP-GOV-01) and COI isolation check.",
+  "scope": "governance",
+  "antibody_id": "AB-GOV-05",
+  "aliases": [
+    "AB-CON-020"
+  ],
+  "pharmacy_status": "candidate",
+  "authority_effect": "None",
+  "verification_status": "review_specification",
+  "counterexamples": "CM-1 (R5); CM-R6-1A/B",
+  "rejection_or_repair": "Require complete rooted `DPath` verification and preserve COI-separated offices.",
+  "related_operads": [
+    "OP-GOV-01"
+  ],
+  "related_theorems": [
+    "THM-09"
+  ],
+  "source": {
+    "repository": "dbccpage/omega_codex",
+    "revision": "bef863e584d1188799d279076178c6a3b5969386",
+    "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+    "lines": [
+      4968,
+      4977
+    ],
+    "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L4968-L4977"
+  },
+  "earlier_checks": [
+    {
+      "check": "Check the delegation graph for circular authorization. Also check for a root warrant.",
+      "source": {
+        "repository": "dbccpage/omega_codex",
+        "revision": "bef863e584d1188799d279076178c6a3b5969386",
+        "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+        "lines": [
+          3846,
+          3846
+        ],
+        "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L3846-L3846"
+      }
+    }
+  ]
+}

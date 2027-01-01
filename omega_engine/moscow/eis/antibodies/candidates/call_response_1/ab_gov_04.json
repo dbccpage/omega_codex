@@ -1,0 +1,34 @@
+{
+  "code": "AB",
+  "name": "ab_gov_04",
+  "title": "Forgiveness–Erasure & Standing–Vindication Separation Guard",
+  "text": "Equating restoration of civic standing or forgiveness with erasing historical truth, compelled reconciliation, or permanent punishment.",
+  "trigger": "Standing restoration coupled to deleting provenance log or forcing victim reconciliation",
+  "check": "Verify representational fiber separation between historical provenance, standing, sanction, and voluntary relation (while tracking dynamical coupling).",
+  "scope": "governance",
+  "antibody_id": "AB-GOV-04",
+  "aliases": [
+    "AB-CON-011"
+  ],
+  "pharmacy_status": "candidate",
+  "authority_effect": "None",
+  "verification_status": "review_specification",
+  "counterexamples": "CM-6 (R5)",
+  "rejection_or_repair": "Maintain append-only truthful history (privacy-bounded) while updating standing/sanction independently.",
+  "related_operads": [
+    "OP-GEN-04"
+  ],
+  "related_theorems": [
+    "THM-08"
+  ],
+  "source": {
+    "repository": "dbccpage/omega_codex",
+    "revision": "bef863e584d1188799d279076178c6a3b5969386",
+    "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+    "lines": [
+      4957,
+      4966
+    ],
+    "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L4957-L4966"
+  }
+}
