@@ -861,3 +861,25 @@ held at
 to its last `atlas/ANA-004-WDP/` revision. Full accounting:
 `docs/ana004_wdp_consolidation_2026_12_27.md`; migration record:
 `migration_ledger.md` §5. `AuthorityEffect: None.`
+
+---
+
+## TRC — Two Rules consolidation (2027-01-01)
+
+Owner: `fm/lean/Aleph/TwoRulesConsolidation.lean` unless an existing
+owner is named. Evidence: PR #1970, frozen
+`22e3409a931efa6075da462b3f92f74f60acf1c1`. `AuthorityEffect: None`.
+
+| ID | Claim | Classification | Owner / Lean |
+|---|---|---|---|
+| TRC-A01 | Descent to the realized report image iff ker(p) subset ker(d) iff no obstruction pair; full-codomain decoder needs priced section/lookup hypotheses | ALREADY ESTABLISHED | `Aleph.Obstruction.realized_fiber_decode_iff`; pair form `TwoRulesConsolidation.descends_iff_not_obstructed` |
+| TRC-A02 | Faithful repair `p*=(p,d)`, ker(p*) = ker(p) cap ker(d), adequacy/universal/least | ALREADY ESTABLISHED | `Aleph.Refinement.Joint`, `joint_kernel_iff_inter` |
+| TRC-A03 | TR-017 two-state table: O(p,d) nonempty, O(q,d) empty, O(p,e) empty, and the last two are different operations | CHECKED FINITE EXAMPLE | `TwoRulesConsolidation.tr017_*` |
+| TRC-A04 | Descent of a changed demand does not discharge an existing obstruction of the original demand (same carrier; mechanized content is the TR-017 separation). The arbitrary-carrier `demand_change_keeps_original_obstruction` is a tautology (conclusion = first hypothesis) retained only as a scope fence: it establishes no evidence transport across carriers, demands, or legal-operation sets | CHECKED FINITE EXAMPLE + scope fence (tautology downgraded, 2027-01-01 review) | `TwoRulesConsolidation.weakened_descent_does_not_discharge`; fence `demand_change_keeps_original_obstruction` |
+| TRC-A05 | Coverage status W/A/U, computed from the canonical executable search, never from unchecked flags: a non-covering search reports only W or U and never certifies absence; a covering search (coverage proof is an input) never reports U (TR-018) and its A is backed by descent; partial clear is not certified (TR-008/TR-016) | NEW THEOREM (epistemic status only) | `TwoRulesConsolidation.ObstructionStatus`, `statusOfSearch`, `statusOfCoveringSearch`, `statusOfSearch_ne_certifiedAbsent`, `covering_search_never_unresolved`, `statusOfCoveringSearch_certified`; search owner `AlephCore.ExecutableObstructionSearch.findObstructionList` |
+| TRC-A06 | TR-016 three-comparison example: obstruction at comparison 1 unobserved | CHECKED FINITE EXAMPLE | `TwoRulesConsolidation.tr016_hidden_obstruction` |
+| TRC-A07 | Demand-preserving quotient need not preserve enabledness E | ALREADY ESTABLISHED (finite countermodel, owner `FutureFaithfulCompression`) | `Aleph.Discovery.Pfp.enablement_not_faithful` |
+| TRC-A08 | Demand-preserving quotient need not preserve resulting successor class R; three-state countermodel (label = demand = `[0,0,1]`, total step `m = [0,2,2]`); three states are necessary (no two-state table separates R) | NEW THEOREM (finite countermodel, in the owner's vocabulary) | `TwoRulesConsolidation.resultTable`, `label_preserving_not_result_preserving` |
+| TRC-A09 | Composition of genuinely demand-preserving factorings holds; TR-007 does not refute it | CORRECTION | `Aleph.Refinement.factors_trans` (canonical owner; no local copy kept) |
+| TRC-A10 | R1/R2 universal exhaustiveness | REFUSED / UNRESOLVED (stays OPEN) | no owner; no claim made |
+| TRC-A11 | U (unresolved) is a third primitive mathematical rule | REFUSED / UNRESOLVED (rejected as stated) | TR-017/TR-018 records; `ObstructionStatus` is epistemic only |

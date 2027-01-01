@@ -3291,3 +3291,45 @@ Organizational evaluator gluing remains Volume II. Council mathematics remains t
 - The recommended later layout, with `code/`, `lean4/`, `evidence/`, and `archive/`, was not carried out.
 
 The chord notes [editable_chord_square.md](https://github.com/dbccpage/omega_codex/blob/5eb6fab6adefea30ec142e2a336baf157911a226/atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/editable_chord_square.md), [hidden_chord_square.md](https://github.com/dbccpage/omega_codex/blob/5eb6fab6adefea30ec142e2a336baf157911a226/atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/hidden_chord_square.md), and [priced_hidden_chord_square.md](https://github.com/dbccpage/omega_codex/blob/5eb6fab6adefea30ec142e2a336baf157911a226/atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/priced_hidden_chord_square.md) point to the original ANA-005 exposition. Their historical ownership and references are unchanged.
+
+---
+
+## Two Rules consolidation — 2027-01-01 (TRC)
+
+Source evidence: the 20-round Symbol Game experiment, frozen at
+`22e3409a931efa6075da462b3f92f74f60acf1c1`
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970).
+`AuthorityEffect: None` throughout; the experiment did **not**
+establish exhaustiveness of the two rules, a third primitive
+rule, or the emergence of GR or QM — exhaustiveness of R1/R2
+remains **OPEN** (full evidence record in ANA-000-ALEPH).
+
+The shared mathematics is owned by ANA-000-ALEPH (its TRC
+section and `fm/lean/Aleph/TwoRulesConsolidation.lean`, with
+the pre-existing owners named there). This section records
+only this paper's specific consequences.
+
+### Coverage: two different "local green" phenomena, kept separate
+
+The experiment sharpens, and this paper keeps separate, two
+phenomena that must not be merged:
+
+1. **Local green because the conflicting cases remain unobserved**
+   (coverage defect). TR-008 and TR-016: every performed comparison
+   can be locally green while an unperformed comparison carries
+   the obstruction. Status: U (unresolved), owned formally by
+   `TwoRulesConsolidation.ObstructionStatus` /
+   `tr016_hidden_obstruction`. Absence of an observed witness is
+   not a certification of absence; equally, partial coverage does
+   not prohibit certification by an independent proof.
+2. **Local green despite complete local coverage, with no
+   compatible global realization** (gluing defect). This is this
+   paper's existing false-green theorem (Vol V §3) and the
+   evaluator-gluing / moving-witness material: coverage is total,
+   the status is A locally, and the obstruction is global
+   (e.g. `bell_local_green_global_red`, `globallyGreen_iff_exact`).
+
+TR-016's "minimum three statuses" claim is therefore scoped: W/A/U
+is an epistemic trichotomy for *coverage reporting*, not a third
+mathematical phenomenon alongside (1) and (2), and on complete
+tables U is empty (TR-018).

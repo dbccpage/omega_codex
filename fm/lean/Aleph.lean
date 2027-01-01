@@ -479,6 +479,7 @@ import Aleph.«1.2.0.1.0.LooseFileAxioms»
 import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 import Aleph.«1.1.0.0.198.FiniteDistinction»
 import Aleph.Sciences
+import Aleph.TwoRulesConsolidation
 
 /-!
 # Aleph

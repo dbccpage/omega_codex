@@ -142,3 +142,12 @@ The SHA-256 digests identify the local sources tested on top of the base revisio
 The base DAG contains no Apeiron claim. The local context came from a depth-one extract of the committed graph around DER-21, DER-23 and TFQ-0452, including their supplied terms and open obligations. The ledger links to the relevant source spans.
 
 The repository's `sync-dag --revision HEAD --dry-run` rejects the base edition before indexing. The v2 manifest names a v1 digest starting with `df37b501`, while the committed `dag/derivation_dag.json` hashes to `4cbb1641`. This prevents a PostgreSQL packet from that edition. The graph and historical manifests are untouched. The evidence above covers the new files only.
+
+
+## 2027-01-01 — Two Rules consolidation (TRC)
+
+- TRC consolidation (2027-01-01): appended W/A/U, future-faithfulness E/R consequences, and the AP-01/AP-02 vs Two Rules naming fence to `paper.md`; TRC rows to `paper_claim_ledger.md`. No existing claim changed or removed.
+
+## 2027-01-01 — TRC repair (PR #1979 review)
+
+- TRC repair (2027-01-01, PR #1979 review): E/R attribution corrected — E countermodel is owned by `FutureFaithfulCompression` (`enablement_not_faithful`), R countermodel is the three-state `label_preserving_not_result_preserving`; TRC-P02 owner cell corrected. Repeated TRC header block compressed to a pointer to ANA-000-ALEPH.

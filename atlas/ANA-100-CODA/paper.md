@@ -6511,3 +6511,60 @@ jobs.
    Springer, 1998. <https://doi.org/10.1007/978-1-4757-4721-8>
 10. S. Axler, *Linear Algebra Done Right*, 3rd ed., Springer, 2015.
     <https://doi.org/10.1007/978-3-319-11080-6>
+
+---
+
+## Two Rules consolidation — 2027-01-01 (TRC)
+
+Source evidence: the 20-round Symbol Game experiment, frozen at
+`22e3409a931efa6075da462b3f92f74f60acf1c1`
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970).
+`AuthorityEffect: None` throughout; the experiment did **not**
+establish exhaustiveness of the two rules, a third primitive
+rule, or the emergence of GR or QM — exhaustiveness of R1/R2
+remains **OPEN** (full evidence record in ANA-000-ALEPH).
+
+The shared mathematics is owned by ANA-000-ALEPH (its TRC
+section and `fm/lean/Aleph/TwoRulesConsolidation.lean`, with
+the pre-existing owners named there). This section records
+only this paper's specific consequences.
+
+### When has an obstruction actually been removed?
+
+An obstruction `O(p, d)` is removed only by a repair of the report
+(or of the carrier, under declared transport) that preserves the
+demand `d`: the TR-017 separation, owned by ANA-000-ALEPH
+(`TwoRulesConsolidation.tr017_*`,
+`weakened_descent_does_not_discharge`; Bool instance
+`AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`).
+The arbitrary-carrier
+`demand_change_keeps_original_obstruction` is a tautology
+(conclusion = first hypothesis) retained only as a scope fence;
+it is not cited as a theorem anywhere in this consolidation.
+Consequences for this paper's existing machinery:
+
+- **Typed residuals (custody convention, TRC-C02).** A residual produced under a changed demand,
+  evaluator, carrier, legal-operation set, acceptance criterion,
+  coverage or evidence version is a residual *of the new terms*.
+  It does not close the old obligation. (A CORRECTION /
+  custody rule, not a mechanized theorem; the mechanized
+  separation is the same-carrier demand-change case, TR-017.)
+- **Demand preservation** is a hypothesis to be checked, not a
+  default: descent is `ker(p) subset ker(d)` on the declared terms
+  (TRC-A01).
+- **Representation transport.** A certificate belongs to its
+  original terms. Transport to different terms needs its own
+  descent/transport evidence (cf. MUR descent squares); silent
+  transfer is the STALE-CERTIFICATE failure mode (crosswalk in
+  ANA-000 `operads_and_antibodies.md`).
+- **Repair costs.** The abstract faithful repair `(p, d)` exists
+  independently of the cost of acquiring the missing distinction;
+  neither existence nor a changed-demand success is a cost receipt
+  for the original repair.
+- **Refusal and unresolved obligations.** Refusal and U status are
+  host dispositions (TRC-N02): they keep an obligation open and
+  honestly labelled; they neither discharge it nor negate the
+  existence of a repair.
+- **Evidence vs authority.** Nothing here changes
+  `AuthorityEffect: None`. A checked finite example is evidence
+  about its finite table, not authority over a universal claim.

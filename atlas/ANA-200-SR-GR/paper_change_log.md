@@ -50,3 +50,12 @@
 
 - The standalone runner `scripts/verify_monograph.py` is no longer in the tree, so ledger §6.3 cannot be run as written.
 - Two end-to-end tests still fail: a type check that cannot resolve `gr_l1`, and a missing phrase in the null-cone review documents.
+
+
+## 2027-01-01 — Two Rules consolidation (TRC)
+
+- TRC consolidation (2027-01-01): appended Two Ships D0–D6 research-demand status table to `paper.md`; TRC rows to `paper_claim_ledger.md`. Negative controls TS-V-10, TS-C-05/07/10 retained; no GR/QM derivation claimed. No existing claim changed or removed.
+
+## 2027-01-01 — TRC repair (PR #1979 review)
+
+- TRC repair (2027-01-01, PR #1979 review): corrected the D0–D6 table in `paper.md` — D2 now records OP-07 as the established finite bearing-separation witness (was wrongly stated OPEN with no witness); D1 records the OP-10 finite joint transport-and-phase separation and stays open only in general; D3 keeps additive periods and oriented holonomy distinct; D4 keeps the general derivation open while retaining the bounded metric/transport results; D6 separates the rivals (TS-C-05 classical feedback reaches only `√2`; TS-C-07 entangling circuit reproduces the tested states and the `2√2` scores). Ledger: TRC-S03 rewritten (OP-07 established), TRC-S06 corrected, TRC-S08 added for the remaining general separation. Merged onto current main, preserving the concurrent §15.5 build-verification record.

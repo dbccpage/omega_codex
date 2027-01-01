@@ -3553,3 +3553,115 @@ claims:
     owe_ids: []
     axioms_observed: {}
     scope_note: "Historical atlas/ANA-000-ALEPH/lean4/Historical/MinusOneToToe.lean (retired 2026-12-27) lines 2234-5544 fail on Lean v4.35.0: L2234 unknown namespace _root_.Historical.MinusOneToTOE.One (repeated L2758, L3277, L3699), L2466 Unknown identifier FiberConstant (repeated L3704), plus cascading KernelO/Factors/O_blocks_factors/Idx3/Diff errors."
+
+  - claim_id: TRC-A01
+    regime: finite_model
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/Aleph/TwoRulesConsolidation.lean
+    staging_file: null
+    declarations:
+      - Aleph.TwoRulesConsolidation.descends_iff_not_obstructed
+    owe_ids: []
+    axioms_observed:
+      Aleph.TwoRulesConsolidation.descends_iff_not_obstructed: [propext, Classical.choice, Quot.sound]
+    scope_note: "Pair-level descent/obstruction iff over the canonical Aleph.Obstruction predicates (FiberConstant vs ExistsPair). Classifier form owned by Aleph.Discovery.FiberDescent.descent_classifier; realized-image decoding owned by Aleph.Obstruction.realized_fiber_decode_iff (ALEPH-C04)."
+
+  - claim_id: TRC-A03
+    regime: finite_model
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/Aleph/TwoRulesConsolidation.lean
+    staging_file: null
+    declarations:
+      - Aleph.TwoRulesConsolidation.tr017_original_obstructed
+      - Aleph.TwoRulesConsolidation.tr017_original_not_descends
+      - Aleph.TwoRulesConsolidation.tr017_repair_descends
+      - Aleph.TwoRulesConsolidation.tr017_demand_change_descends
+    owe_ids: []
+    axioms_observed:
+      Aleph.TwoRulesConsolidation.tr017_original_obstructed: [propext]
+      Aleph.TwoRulesConsolidation.tr017_original_not_descends: [propext]
+      Aleph.TwoRulesConsolidation.tr017_repair_descends: []
+      Aleph.TwoRulesConsolidation.tr017_demand_change_descends: [propext]
+    scope_note: "TR-017 checked two-state table (p=[0,0], d=[0,1], q=[0,1], e=[0,0]): original pair obstructed, refined report repairs, weakened demand descends without repairing."
+
+  - claim_id: TRC-A04
+    regime: finite_model
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/Aleph/TwoRulesConsolidation.lean
+    staging_file: null
+    declarations:
+      - Aleph.TwoRulesConsolidation.weakened_descent_does_not_discharge
+      - Aleph.TwoRulesConsolidation.demand_change_keeps_original_obstruction
+    owe_ids: []
+    axioms_observed:
+      Aleph.TwoRulesConsolidation.weakened_descent_does_not_discharge: [propext]
+      Aleph.TwoRulesConsolidation.demand_change_keeps_original_obstruction: []
+    scope_note: "Separation: descent of a weakened demand does not discharge the original obstruction. The second declaration is a tautology (conclusion = first hypothesis) retained only as an explicit scope fence (downgraded in the 2027-01-01 PR #1979 review); it establishes no evidence transport across carriers, demands, or legal-operation sets."
+
+  - claim_id: TRC-A05
+    regime: finite_model
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/Aleph/TwoRulesConsolidation.lean
+    staging_file: null
+    declarations:
+      - Aleph.TwoRulesConsolidation.ObstructionStatus
+      - Aleph.TwoRulesConsolidation.statusOfSearch
+      - Aleph.TwoRulesConsolidation.statusOfCoveringSearch
+      - Aleph.TwoRulesConsolidation.statusOfSearch_witnessed
+      - Aleph.TwoRulesConsolidation.statusOfSearch_ne_certifiedAbsent
+      - Aleph.TwoRulesConsolidation.statusOfCoveringSearch_witnessed
+      - Aleph.TwoRulesConsolidation.statusOfCoveringSearch_certified
+      - Aleph.TwoRulesConsolidation.covering_search_never_unresolved
+      - Aleph.TwoRulesConsolidation.tr017_status_witnessed
+      - Aleph.TwoRulesConsolidation.tr017_covering_status_certified
+    owe_ids: []
+    axioms_observed:
+      Aleph.TwoRulesConsolidation.statusOfSearch_witnessed: [propext]
+      Aleph.TwoRulesConsolidation.statusOfSearch_ne_certifiedAbsent: []
+      Aleph.TwoRulesConsolidation.statusOfCoveringSearch_witnessed: [propext]
+      Aleph.TwoRulesConsolidation.statusOfCoveringSearch_certified: [propext]
+      Aleph.TwoRulesConsolidation.covering_search_never_unresolved: []
+      Aleph.TwoRulesConsolidation.tr017_status_witnessed: [propext]
+      Aleph.TwoRulesConsolidation.tr017_covering_status_certified: [propext, Quot.sound]
+    scope_note: "W/A/U epistemic coverage status computed from AlephCore.ExecutableObstructionSearch.findObstructionList (soundness/completeness, BAOL-07..10). certifiedAbsent is produced only by statusOfCoveringSearch, whose inputs include a proof the searched list covers the carrier; no unchecked Boolean flag certifies. Epistemic status only; not a third rule."
+
+  - claim_id: TRC-A06
+    regime: finite_model
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/Aleph/TwoRulesConsolidation.lean
+    staging_file: null
+    declarations:
+      - Aleph.TwoRulesConsolidation.tr016_hidden_obstruction
+    owe_ids: []
+    axioms_observed:
+      Aleph.TwoRulesConsolidation.tr016_hidden_obstruction: [propext]
+    scope_note: "TR-016 checked finite example: an obstruction at an unobserved comparison; the observed record alone cannot certify absence."
+
+  - claim_id: TRC-A07
+    regime: finite_model
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean
+    staging_file: null
+    declarations:
+      - Aleph.Discovery.Pfp.enablement_not_faithful
+    owe_ids: []
+    axioms_observed:
+      Aleph.Discovery.Pfp.enablement_not_faithful: [propext, Quot.sound]
+    scope_note: "E separation owned by FutureFaithfulCompression: a label-preserving quotient need not preserve enablement (Fin 3 enableTable). Recorded here so the TRC ledger row TRC-A07 resolves in this map."
+
+  - claim_id: TRC-A08
+    regime: finite_model
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/Aleph/TwoRulesConsolidation.lean
+    staging_file: null
+    declarations:
+      - Aleph.TwoRulesConsolidation.resultTable
+      - Aleph.TwoRulesConsolidation.resultTable_label_preserved
+      - Aleph.TwoRulesConsolidation.resultTable_step_total
+      - Aleph.TwoRulesConsolidation.label_preserving_not_result_preserving
+    owe_ids: []
+    axioms_observed:
+      Aleph.TwoRulesConsolidation.resultTable_label_preserved: [propext, Quot.sound]
+      Aleph.TwoRulesConsolidation.resultTable_step_total: [propext, Quot.sound]
+      Aleph.TwoRulesConsolidation.label_preserving_not_result_preserving: [propext, Quot.sound]
+    scope_note: "R separation in FutureFaithfulCompression vocabulary: three-state table (label = demand = currentReport = [0,0,1], total step m = [0,2,2]); label preserved and step total, successor class not preserved, so currentReport is not Stable. Three states are necessary: no two-state table separates R (exhaustive enumeration)."

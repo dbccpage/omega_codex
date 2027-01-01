@@ -389,3 +389,12 @@ The file names in these entries are the v000 copies of that time.
 - **Deferred:** Companion offline Rust verification crate (`anomalon_v000/code/`, never created) skipped per user directive (`skip rust code for now`).
 - **Docs added:** `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, `anomalon_v000/docs/coverage_ledger.md`, `anomalon_v000/docs/verification_receipts.md`.
 
+
+
+## 2027-01-01 — Two Rules consolidation (TRC)
+
+- TRC consolidation (2027-01-01): appended the Two Rules consolidation section to `paper.md` and TRC rows to `paper_claim_ledger.md`. R1/R2 unchanged; certify/refuse/suspend separated from mathematical moves; exhaustiveness stays OPEN. Canonical owner: ANA-000-ALEPH / `fm/lean/Aleph/TwoRulesConsolidation.lean`. No existing claim changed or removed.
+
+## 2027-01-01 — TRC repair (PR #1979 review)
+
+- TRC repair (2027-01-01, PR #1979 review): the demand-change bullet in `paper.md` scoped to what TR-017 mechanizes (changed demand, same carrier); the carrier/legal-operations/coverage extension is identified as the TRC-C02 custody convention, not a theorem. Repeated TRC header block compressed to a pointer to ANA-000-ALEPH.

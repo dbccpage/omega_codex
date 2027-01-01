@@ -393,3 +393,13 @@ different file `DirectedQuantitativeDuality.lean`.
 |---|---|---|---|---|
 | `ANM-040` | Rust parity | v000 `code/` (not created) | `DEFERRED_RUST` | Skipped per user directive (`skip rust code for now`). |
 | `ANM-042` | Upstream Aleph | `fm/lean/Aleph/{0.0.0.0.3,0.0.0.0.4,0.2.3.1.5,0.8.6.1.0,0.8.6.0.2,0.3.6.1.0}.*.lean` | `EXTERNAL_OWNER_ALEPH` | Cross-referenced rather than duplicated. |
+
+---
+
+## TRC — Two Rules consolidation (2027-01-01)
+
+| ID | Claim | Classification | Owner |
+|---|---|---|---|
+| TRC-N01 | R1/R2 unchanged; no modification forced by the 20-round experiment | ALREADY ESTABLISHED | ANA-000-ALEPH §7; this consolidation |
+| TRC-N02 | Certify/refuse/suspend/request-evidence are host dispositions, not mathematical moves; W/A/U is epistemic reporting only | CORRECTION (of disposition/move conflation in TR-008/TR-016 claims) | `TwoRulesConsolidation.ObstructionStatus` |
+| TRC-N03 | R1/R2 exhaustiveness | REFUSED / UNRESOLVED (OPEN) | — |
