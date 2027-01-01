@@ -1,0 +1,19 @@
+{
+  "replay": {
+    "rows": 1,
+    "replay_failures": []
+  },
+  "summary": {
+    "A": {
+      "calls": 1,
+      "verified": 1,
+      "failed": 0,
+      "statuses": {
+        "VERIFIED": 1
+      },
+      "median_latency_s": 0.66,
+      "mean_tokens_out": 14.0,
+      "mean_tokens_in": 69.0
+    }
+  }
+}
