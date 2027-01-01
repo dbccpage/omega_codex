@@ -1,9 +1,0 @@
-{
-  "category": "false_lemma",
-  "constraint": "RULE (auto-synthesized from freq:2 x sev:3 score=6): Avoid pattern 'false_lemma'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
-  "source": "motif_mining_auto_synthesis",
-  "frequency": 2,
-  "severity": 3,
-  "score": 6,
-  "created": "2026-03-08T22:31:47.791629+00:00"
-}
