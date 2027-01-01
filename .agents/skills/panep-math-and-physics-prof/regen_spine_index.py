@@ -1,1 +1,0 @@
-../../../omega_engine/moscow/operads/skills/panep-math-and-physics-prof/regen_spine_index.py
