@@ -71,6 +71,26 @@ def load_plan(path: Path) -> list[Step]:
     return steps
 
 
+def repetition_warning(findings: list[dict]) -> dict | None:
+    """Flag lexical overlap as a lead for review, not a semantic verdict."""
+    import re
+    from difflib import SequenceMatcher
+
+    recent = [(item["step"], (item.get("proposal") or {}).get("statement", "")) for item in findings]
+    recent = [(step, text) for step, text in recent if text]
+    if len(recent) < 2:
+        return None
+    step, text = recent[-1]
+    words = lambda value: set(re.findall(r"[a-z]{5,}", value.lower()))
+    for prior_step, prior in reversed(recent[:-1]):
+        a, b = words(text), words(prior)
+        if a and b and (len(a & b) / len(a | b) >= 0.45 or
+                        SequenceMatcher(None, text.lower(), prior.lower()).ratio() >= 0.75):
+            return {"matching_steps": [prior_step, step], "previous_claim": text[:420],
+                    "instruction": "Possible repeated objection: challenge or replace this finding with a materially different mathematical objection; explain the difference."}
+    return None
+
+
 def build_prompt(question: str, step: Step, findings: list[dict], limit: int) -> str:
     selected = [] if step.blind else [
         {"step": item["step"], "status": item.get("status", "outcome_unknown"),
@@ -84,8 +104,9 @@ def build_prompt(question: str, step: Step, findings: list[dict], limit: int) ->
         "basin": step.basin.value, "role": ROLE[step.basin],
         "assignment": step.assignment, "deliverable": step.deliverable,
         "findings": selected,
+        "repetition_warning": repetition_warning(findings) if not step.blind else None,
         "output": {
-            "kind": ["conjecture", "counterexample", "repair", "question"],
+            "kind": "exactly one string: conjecture, counterexample, repair, or question",
             "statement": "one challengeable claim", "evidence": "argument or countermodel",
             "assumptions": "array of the terms used",
             "next_attack": "one pointed question for a later pass",

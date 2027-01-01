@@ -98,6 +98,8 @@ class NanoEngine:
             )
             receipt = self._dispatch(number, request)
             append_event(stream, events, type="settle", **receipt.as_json())
+            from .export_walk import export_walk
+            export_walk(self.ledger_path, self.ledger_path.parent / (self.ledger_path.stem + "_expedition"), update=True)
             return receipt
 
     def _dispatch(self, number: int, request: dict) -> Receipt:
@@ -123,11 +125,13 @@ class NanoEngine:
             return Receipt(
                 number, status, proposal, result, reply.text, sha256_text(reply.text),
                 reply.input_tokens, reply.output_tokens, format(cost, "f") if cost is not None else None,
+                reply.provider_receipt,
             )
         return Receipt(
             number, status, response=reply.text if bounded else None, response_sha256=sha256_text(reply.text),
             input_tokens=reply.input_tokens, output_tokens=reply.output_tokens,
             cost_usd=format(cost, "f") if cost is not None else None,
+            provider_receipt=reply.provider_receipt,
         )
 
 

@@ -6,7 +6,7 @@ from pathlib import Path
 
 from omega_engine_nano.code.engine import NanoEngine, RunConfig, replay
 from omega_engine_nano.code.export_walk import export_walk
-from omega_engine_nano.code.prompts import Step
+from omega_engine_nano.code.prompts import Step, repetition_warning
 from omega_engine_nano.code.providers import ModelReply, ScriptedProvider
 from omega_engine_nano.code.records import Basin
 
@@ -17,6 +17,31 @@ class MalformedProvider(ScriptedProvider):
 
 
 class EngineTests(unittest.TestCase):
+    def test_live_evidence_and_repeat_warning(self):
+        class Recorded(ScriptedProvider):
+            def complete(self, request):
+                reply = super().complete(request)
+                return ModelReply(reply.text, reply.model, 3, 5, "0.01", {
+                    "provider": "openrouter", "latency_s": 1.5,
+                    "response": {"id": "gen", "model": self.model,
+                                 "choices": [{"finish_reason": "stop"}],
+                                 "usage": {"completion_tokens_details": {"reasoning_tokens": 2}}}})
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            ledger = root / "run.jsonl"
+            engine = NanoEngine(Recorded(), ledger, RunConfig("Test."))
+            engine.call(Step(1, Basin.SYMBOL_GAME, "Attack.", "Claim."))
+            evidence = root / "run_expedition" / "TR-001"
+            self.assertEqual(len(list(evidence.iterdir())), 5)
+            raw = json.loads((evidence / "raw.json").read_text())
+            usage = json.loads((evidence / "usage.json").read_text())
+            self.assertEqual(raw["provider_response"]["id"], "gen")
+            self.assertEqual((usage["finish"], usage["reasoning_tokens"], usage["latency_s"]), ("stop", 2, 1.5))
+            replay(ledger)
+        findings = [{"step": 1, "proposal": {"statement": "Unavailable witnesses do not demonstrate absence of obstruction"}},
+                    {"step": 2, "proposal": {"statement": "Unavailable witnesses do not demonstrate absence of obstruction"}}]
+        self.assertEqual(repetition_warning(findings)["matching_steps"], [1, 2])
+
     def test_response_replays_a_scoped_collision(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "ledger.jsonl"

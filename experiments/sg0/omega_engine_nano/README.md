@@ -35,3 +35,5 @@ The baseline Python has a consolidated, package-relative home under `code/import
 
     python -m omega_engine_nano.code.imported.run --dry-run --finite-only --resume
     python -m unittest omega_engine_nano.code.tests.imported.test_offline
+
+Future runs write five evidence files per call under `<ledger stem>_expedition/TR-NNN/` immediately after settlement, plus a summary. Successful OpenRouter responses retain the complete provider envelope and measured latency in the hash-linked ledger and `raw.json`; missing metadata remains null. Re-export historical ledgers with `python -m omega_engine_nano.code.export_walk LEDGER OUTPUT`. Repetition warnings compare claim wording as a heuristic and ask for a different objection; they cannot prove mathematical equivalence or guarantee a new idea. OpenRouter cost limits remain retrospective, not a hard per-call spending ceiling.

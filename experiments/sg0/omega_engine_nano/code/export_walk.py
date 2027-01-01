@@ -34,29 +34,29 @@ def _diagnostic(response: str | None) -> tuple[str | None, object]:
     return None, None
 
 
-def export_walk(ledger: Path, out: Path) -> dict:
+def export_walk(ledger: Path, out: Path, *, update: bool = False) -> dict:
     calls = replay(ledger)
-    if out.resolve().exists():
+    if out.resolve().exists() and not update:
         raise ValueError("export destination already exists; preserve historical evidence")
-    if any(r["step"] != i for i, (r, _) in enumerate(calls, 1)):
-        raise ValueError("nonconsecutive campaign steps")
-    out.mkdir(parents=True)
+    out.mkdir(parents=True, exist_ok=update)
     costs, rows = [], []
     for reservation, settlement in calls:
         n = reservation["step"]
-        name = f"TR-{n:03d}"
+        name = f"TR-{reservation['call']:03d}"
         folder = out / name
-        folder.mkdir()
+        folder.mkdir(exist_ok=update)
         request = reservation["request"]
         result = settlement or {}
         response = result.get("response")
         status = result.get("status", "outcome_unknown")
         verification = result.get("verification")
         diagnostic, rejected = _diagnostic(response) if status == "malformed" else (None, None)
+        provider_receipt = result.get("provider_receipt") or {}
+        provider_response = provider_receipt.get("response")
         raw = {
             "schema": "nano.recorded-event-pair/v1",
-            "provider_response": None,
-            "provenance": "Exact recorded Nano ledger events; provider HTTP response was not retained.",
+            "provider_response": provider_response,
+            "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
             "reservation": reservation,
             "settlement": settlement,
         }
@@ -84,12 +84,16 @@ def export_walk(ledger: Path, out: Path) -> dict:
         cost = result.get("cost_usd")
         if cost is not None:
             costs.append(Decimal(cost))
+        provider_usage = (provider_response or {}).get("usage") or {}
+        choices = (provider_response or {}).get("choices") or []
         usage = {
             "round": name, "model_requested": reservation["model"],
             "prompt_tokens": result.get("input_tokens"), "completion_tokens": result.get("output_tokens"),
             "cost_usd": cost, "record_parsed": result.get("proposal") is not None,
-            "finish": None, "reasoning_tokens": None, "latency_s": None, "provider": None,
-            "generation_id": None, "model_served": None,
+            "finish": choices[0].get("finish_reason") if choices else None,
+            "reasoning_tokens": (provider_usage.get("completion_tokens_details") or {}).get("reasoning_tokens"),
+            "latency_s": provider_receipt.get("latency_s"), "provider": provider_receipt.get("provider"),
+            "generation_id": (provider_response or {}).get("id"), "model_served": (provider_response or {}).get("model"),
             "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
         }
         (folder / "usage.json").write_text(_json(usage), encoding="utf-8", newline="\n")
@@ -112,7 +116,7 @@ def export_walk(ledger: Path, out: Path) -> dict:
         "known_prompt_tokens": sum(row["prompt_tokens"] or 0 for row in rows),
         "known_completion_tokens": sum(row["completion_tokens"] or 0 for row in rows),
         "rounds": rows,
-        "limitations": ["provider envelopes, exact provider IDs, finish reasons, reasoning tokens and latency were not retained"],
+        "limitations": ["Provider metadata is unavailable for calls whose receipts were not retained."] if any(not (s or {}).get("provider_receipt") for _, s in calls) else [],
     }
     (out / "summary.json").write_text(_json(summary), encoding="utf-8", newline="\n")
     return summary

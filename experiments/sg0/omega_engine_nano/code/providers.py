@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import os
 import subprocess
+import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
@@ -19,6 +20,7 @@ class ModelReply:
     input_tokens: int | None = None
     output_tokens: int | None = None
     cost_usd: str | None = None
+    provider_receipt: dict | None = None
 
 
 class ScriptedProvider:
@@ -81,6 +83,7 @@ class RelayProvider:
         return ModelReply(
             reply["text"], reply["model"], reply.get("input_tokens"),
             reply.get("output_tokens"), str(cost) if cost is not None else None,
+            {"provider": "relay", "response": reply},
         )
 
 
@@ -103,6 +106,7 @@ class OpenRouterProvider:
         call = urllib.request.Request(
             "https://openrouter.ai/api/v1/chat/completions", data=body,
             headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"}, method="POST")
+        started = time.monotonic()
         try:
             with urllib.request.urlopen(call, timeout=600) as response:
                 result = json.load(response)
@@ -120,4 +124,6 @@ class OpenRouterProvider:
         usage = result.get("usage") or {}
         cost = usage.get("cost", usage.get("total_cost"))
         return ModelReply(text, result.get("model", ""), usage.get("prompt_tokens"),
-                          usage.get("completion_tokens"), str(cost) if cost is not None else None)
+                          usage.get("completion_tokens"), str(cost) if cost is not None else None,
+                          {"provider": "openrouter", "response": result,
+                           "latency_s": time.monotonic() - started})

@@ -67,6 +67,7 @@ class Receipt:
     input_tokens: int | None = None
     output_tokens: int | None = None
     cost_usd: str | None = None
+    provider_receipt: dict[str, Any] | None = None
 
     def as_json(self) -> dict[str, Any]:
         return asdict(self)
