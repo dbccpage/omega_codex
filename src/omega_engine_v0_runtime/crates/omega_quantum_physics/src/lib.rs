@@ -283,3 +283,127 @@ mod hilbert_power_checks {
         assert!(matches!(FiniteHilbertPower::try_new(0), Err(HilbertPowerError::Empty)));
     }
 }
+
+// --- Combined from src/physics/quantum_physics (crate engine_quantum_physics)
+// on 2027-01-01 at pin 2128d7f45e581261a6c2f1454d9a3c934273de11 ---
+// These are the modules the source crate's lib.rs declares that this crate
+// did not yet have. Files keep the source crate's categorized layout under
+// src/ and are wired here with the same #[path] discipline the source uses.
+// Two source #[path]s pointed at a nonexistent foundations/ prefix
+// (foundations/born_rule/...); the real locations (born_rule/,
+// reconstruction/) are used here. Crate references were rewired to this
+// estate's owners (engine_* -> omega_*, algebraic_fields::linear_algebra::
+// -> linear_algebra::). The remaining algebraic_fields references
+// (provider, finite_cyclotomic_tower, gaussian_identities) have no owner in
+// the moved estate and are fenced in COMBINATION_LEDGER.md.
+// AuthorityEffect: None
+#[path = "gravity/regge_walk.rs"]
+pub mod regge_walk;
+#[path = "entrypoints/exact_token.rs"]
+pub mod exact_token;
+#[path = "api.rs"]
+pub mod api;
+#[path = "born_rule/born_effect_valuation.rs"]
+pub mod born_effect_valuation;
+#[path = "born_rule/born_hermitian_valuation.rs"]
+pub mod born_hermitian_valuation;
+#[path = "entrypoints/bridge.rs"]
+mod bridge;
+#[path = "verification/campaigns/mod.rs"]
+pub mod campaigns;
+#[path = "verification/causal_prices.rs"]
+pub mod causal_prices;
+#[path = "entrypoints/cli.rs"]
+pub mod cli;
+#[path = "dynamics/discrete_time_stone.rs"]
+pub mod discrete_time_stone;
+#[path = "verification/domain_checks.rs"]
+pub mod domain;
+#[path = "information/entropy_bounds.rs"]
+pub mod entropy_bounds;
+#[path = "information/entropy_solver.rs"]
+pub mod entropy_solver;
+#[path = "entrypoints/mod.rs"]
+pub mod entrypoints;
+#[path = "verification/evidence_routes.rs"]
+pub mod evidence_routes;
+#[path = "gravity/finite_spinfoam_suite.rs"]
+pub mod finite_spinfoam_suite;
+#[path = "representations/finite_wigner.rs"]
+pub mod finite_wigner;
+#[path = "verification/finite_witness.rs"]
+pub mod finite_witness;
+#[path = "reconstruction/hilbert_lift_completion.rs"]
+pub mod hilbert_lift_completion;
+#[path = "reconstruction/inner_product_uniqueness.rs"]
+pub mod inner_product_uniqueness;
+#[path = "verification/legacy_suites.rs"]
+pub mod legacy_suites;
+#[path = "verification/observer_functor.rs"]
+pub mod observer_functor;
+#[path = "verification/obstruction_calc.rs"]
+pub mod obstruction_calc;
+#[path = "verification/packet_protocol.rs"]
+pub mod packet_protocol;
+#[path = "verification/qm_suite.rs"]
+pub mod qm_suite;
+#[path = "verification/quantum_packet.rs"]
+pub mod quantum_packet;
+#[path = "verification/report_fiber.rs"]
+pub mod report_fiber;
+#[path = "gravity/simplicial_grav.rs"]
+pub mod simplicial_grav;
+#[path = "verification/suites.rs"]
+pub mod suites;
+#[path = "verification/textbook_problems.rs"]
+pub mod textbook_problems;
+#[path = "verification/tower_walk.rs"]
+pub mod tower_walk;
+#[path = "information/state_trace_distance.rs"]
+pub mod state_trace_distance;
+#[path = "information/spectrum_entropy_comparison.rs"]
+mod spectrum_entropy_comparison;
+
+pub use omega_functional::group_parameter as group_parameter;
+pub use qm_suite::{
+    run_finite_qm_verification_suite, DensityOperator, FiniteQmSuiteReport, QmError,
+};
+
+pub mod qm {
+    pub use crate::api;
+    pub use crate::born_effect_valuation;
+    pub use crate::born_hermitian_valuation;
+    pub(crate) use crate::bridge;
+    pub use crate::campaigns;
+    pub use crate::causal_prices;
+    pub use crate::cli;
+    pub use crate::discrete_time_stone;
+    pub use crate::domain;
+    pub use crate::entropy_bounds;
+    pub use crate::entropy_solver;
+    pub use crate::entrypoints;
+    pub use crate::evidence_routes;
+    pub use crate::exact_token;
+    pub use crate::finite_spinfoam_suite as finite_spinfoam;
+    pub use crate::finite_wigner;
+    pub use crate::finite_witness;
+    pub use omega_functional::group_parameter as group_param;
+    pub use crate::hilbert_lift_completion;
+    pub use crate::inner_product_uniqueness;
+    pub use crate::legacy_suites;
+    pub use crate::observer_functor;
+    pub use crate::obstruction_calc;
+    pub use crate::packet_protocol;
+    pub use crate::qm_suite::{
+        run_finite_qm_verification_suite, DensityOperator, FiniteQmSuiteReport, QmError,
+    };
+    pub use crate::quantum_packet;
+    pub use crate::report_fiber;
+    pub use crate::simplicial_grav;
+    pub use crate::suites;
+    pub use crate::textbook_problems;
+    pub use crate::tower_walk;
+    // Fenced: the source facade also re-exports
+    // algebraic_fields::u1_phase_completion here; that symbol has no owner
+    // in the moved estate (see COMBINATION_LEDGER.md).
+}

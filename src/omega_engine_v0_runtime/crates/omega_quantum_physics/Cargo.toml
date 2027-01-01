@@ -18,6 +18,13 @@ omega_number_theory = { path = "../omega_number_theory" }
 omega_finite_probability = { path = "../omega_finite_probability" }
 omega_fusion_categories = { path = "../omega_fusion_categories" }
 omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+# Combined from src/physics/quantum_physics on 2027-01-01: the source crate's
+# general-relativity dependency, used by regge_walk / simplicial_grav.
+omega_general_relativity = { path = "../../../physics/relativity/general_relativity" }
+# FENCE (see COMBINATION_LEDGER.md): five combined files still reference
+# algebraic_fields::provider / finite_cyclotomic_tower / gaussian_identities.
+# That crate was not moved into src/ on 2027-01-01 and has no owner in this
+# estate yet, so no dependency is declared for it here.
 omega_combinatorics = { path = "../omega_combinatorics" }
 omega_category_theory = { path = "../omega_category_theory" }
 omega_lie_theory = { path = "../omega_lie_theory" }
@@ -39,6 +46,15 @@ proptest = "1.5"
 [[bin]]
 name = "emit_pfp_workpads"
 path = "src/bin/emit_pfp_workpads.rs"
+
+# Combined from src/physics/quantum_physics/bin on 2027-01-01.
+[[bin]]
+name = "entropy_cli"
+path = "src/bin/entropy_cli.rs"
+
+[[bin]]
+name = "finite_cli"
+path = "src/bin/finite_cli.rs"
 
 [[test]]
 name = "qddc"
