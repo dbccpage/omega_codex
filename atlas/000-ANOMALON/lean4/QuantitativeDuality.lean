@@ -1032,11 +1032,143 @@ lemma KUnitNatPacking_isPacking : NatPacking KSystem kUnitCost KUnitNatPacking :
       · exact ⟨kPair 2, by simp, by simp_all⟩
     · simp at hpos
   · intro r
-    have hsum : (∑ C : Finset KRule,
-        if r ∈ C then KUnitNatPacking C else 0) ≤ 1 := by
-      apply Finset.sum_le_of_sum_eq_one? -- placeholder
-      sorry
-    exact hsum
+    cases r with
+    | inl i =>
+      fin_cases i
+      · -- r = kToken 0, unique support {kToken 0, kPair 1}
+        have hEq : (∑ C : Finset KRule,
+            if kToken 0 ∈ C then KUnitNatPacking C else 0) = 1 := by
+          trans (if kToken 0 ∈ ({kToken 0, kPair 1} : Finset KRule)
+            then KUnitNatPacking ({kToken 0, kPair 1} : Finset KRule) else 0)
+          · apply Finset.sum_eq_single ({kToken 0, kPair 1} : Finset KRule)
+            · intro C _ hCne
+              by_cases hrC : kToken 0 ∈ C
+              · have hvan : KUnitNatPacking C = 0 := by
+                  simp only [KUnitNatPacking]
+                  split_ifs with h
+                  · rcases h with rfl | rfl | rfl
+                    · exact absurd rfl hCne
+                    · simp [kToken, kPair] at hrC
+                    · simp [kToken, kPair] at hrC
+                  · rfl
+                simp [hrC, hvan]
+              · simp [hrC]
+            · intro hCnot
+              exact (hCnot (Finset.mem_univ _)).elim
+          · simp [KUnitNatPacking]
+        exact hEq.le
+      · -- r = kToken 1, unique support {kToken 1, kPair 2}
+        have hEq : (∑ C : Finset KRule,
+            if kToken 1 ∈ C then KUnitNatPacking C else 0) = 1 := by
+          trans (if kToken 1 ∈ ({kToken 1, kPair 2} : Finset KRule)
+            then KUnitNatPacking ({kToken 1, kPair 2} : Finset KRule) else 0)
+          · apply Finset.sum_eq_single ({kToken 1, kPair 2} : Finset KRule)
+            · intro C _ hCne
+              by_cases hrC : kToken 1 ∈ C
+              · have hvan : KUnitNatPacking C = 0 := by
+                  simp only [KUnitNatPacking]
+                  split_ifs with h
+                  · rcases h with rfl | rfl | rfl
+                    · simp [kToken, kPair] at hrC
+                    · exact absurd rfl hCne
+                    · simp [kToken, kPair] at hrC
+                  · rfl
+                simp [hrC, hvan]
+              · simp [hrC]
+            · intro hCnot
+              exact (hCnot (Finset.mem_univ _)).elim
+          · simp [KUnitNatPacking]
+        exact hEq.le
+      · -- r = kToken 2, unique support {kToken 2, kPair 0}
+        have hEq : (∑ C : Finset KRule,
+            if kToken 2 ∈ C then KUnitNatPacking C else 0) = 1 := by
+          trans (if kToken 2 ∈ ({kToken 2, kPair 0} : Finset KRule)
+            then KUnitNatPacking ({kToken 2, kPair 0} : Finset KRule) else 0)
+          · apply Finset.sum_eq_single ({kToken 2, kPair 0} : Finset KRule)
+            · intro C _ hCne
+              by_cases hrC : kToken 2 ∈ C
+              · have hvan : KUnitNatPacking C = 0 := by
+                  simp only [KUnitNatPacking]
+                  split_ifs with h
+                  · rcases h with rfl | rfl | rfl
+                    · simp [kToken, kPair] at hrC
+                    · simp [kToken, kPair] at hrC
+                    · exact absurd rfl hCne
+                  · rfl
+                simp [hrC, hvan]
+              · simp [hrC]
+            · intro hCnot
+              exact (hCnot (Finset.mem_univ _)).elim
+          · simp [KUnitNatPacking]
+        exact hEq.le
+    | inr e =>
+      fin_cases e
+      · -- r = kPair 0, unique support {kToken 2, kPair 0}
+        have hEq : (∑ C : Finset KRule,
+            if kPair 0 ∈ C then KUnitNatPacking C else 0) = 1 := by
+          trans (if kPair 0 ∈ ({kToken 2, kPair 0} : Finset KRule)
+            then KUnitNatPacking ({kToken 2, kPair 0} : Finset KRule) else 0)
+          · apply Finset.sum_eq_single ({kToken 2, kPair 0} : Finset KRule)
+            · intro C _ hCne
+              by_cases hrC : kPair 0 ∈ C
+              · have hvan : KUnitNatPacking C = 0 := by
+                  simp only [KUnitNatPacking]
+                  split_ifs with h
+                  · rcases h with rfl | rfl | rfl
+                    · simp [kToken, kPair] at hrC
+                    · simp [kToken, kPair] at hrC
+                    · exact absurd rfl hCne
+                  · rfl
+                simp [hrC, hvan]
+              · simp [hrC]
+            · intro hCnot
+              exact (hCnot (Finset.mem_univ _)).elim
+          · simp [KUnitNatPacking]
+        exact hEq.le
+      · -- r = kPair 1, unique support {kToken 0, kPair 1}
+        have hEq : (∑ C : Finset KRule,
+            if kPair 1 ∈ C then KUnitNatPacking C else 0) = 1 := by
+          trans (if kPair 1 ∈ ({kToken 0, kPair 1} : Finset KRule)
+            then KUnitNatPacking ({kToken 0, kPair 1} : Finset KRule) else 0)
+          · apply Finset.sum_eq_single ({kToken 0, kPair 1} : Finset KRule)
+            · intro C _ hCne
+              by_cases hrC : kPair 1 ∈ C
+              · have hvan : KUnitNatPacking C = 0 := by
+                  simp only [KUnitNatPacking]
+                  split_ifs with h
+                  · rcases h with rfl | rfl | rfl
+                    · exact absurd rfl hCne
+                    · simp [kToken, kPair] at hrC
+                    · simp [kToken, kPair] at hrC
+                  · rfl
+                simp [hrC, hvan]
+              · simp [hrC]
+            · intro hCnot
+              exact (hCnot (Finset.mem_univ _)).elim
+          · simp [KUnitNatPacking]
+        exact hEq.le
+      · -- r = kPair 2, unique support {kToken 1, kPair 2}
+        have hEq : (∑ C : Finset KRule,
+            if kPair 2 ∈ C then KUnitNatPacking C else 0) = 1 := by
+          trans (if kPair 2 ∈ ({kToken 1, kPair 2} : Finset KRule)
+            then KUnitNatPacking ({kToken 1, kPair 2} : Finset KRule) else 0)
+          · apply Finset.sum_eq_single ({kToken 1, kPair 2} : Finset KRule)
+            · intro C _ hCne
+              by_cases hrC : kPair 2 ∈ C
+              · have hvan : KUnitNatPacking C = 0 := by
+                  simp only [KUnitNatPacking]
+                  split_ifs with h
+                  · rcases h with rfl | rfl | rfl
+                    · simp [kToken, kPair] at hrC
+                    · exact absurd rfl hCne
+                    · simp [kToken, kPair] at hrC
+                  · rfl
+                simp [hrC, hvan]
+              · simp [hrC]
+            · intro hCnot
+              exact (hCnot (Finset.mem_univ _)).elim
+          · simp [KUnitNatPacking]
+        exact hEq.le
 
 end CountermodelTriangle
 
