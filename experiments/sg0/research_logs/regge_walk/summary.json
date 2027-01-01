@@ -1,6 +1,6 @@
 {
  "model": "deepseek/deepseek-v4.1-flash-1214",
- "spent_usd": 0.04843,
+ "spent_usd": 0.268401,
  "rounds": [
   {
    "round": "RW-001",
@@ -76,19 +76,291 @@
   },
   {
    "round": "RW-007",
-   "finish": "length",
+   "finish": "stop",
    "prompt_tokens": 2790,
-   "completion_tokens": 32000,
-   "reasoning_tokens": 28795,
-   "cost": 0.007486836,
-   "latency_s": 139.0,
-   "record_parsed": false,
-   "move_class": null,
+   "completion_tokens": 40752,
+   "reasoning_tokens": 34001,
+   "cost": 0.0043821,
+   "latency_s": 140.5,
+   "record_parsed": true,
+   "move_class": "neither",
    "lift": null
   },
   {
-   "round": "RW-007",
-   "stop": "no parsable RECORD/next_prompt; cannot continue coherently"
+   "round": "RW-008",
+   "finish": "stop",
+   "prompt_tokens": 2964,
+   "completion_tokens": 40334,
+   "reasoning_tokens": 34419,
+   "cost": 0.019716,
+   "latency_s": 115.1,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": "CanonicalTreeEdgeLift"
+  },
+  {
+   "round": "RW-009",
+   "finish": "stop",
+   "prompt_tokens": 3064,
+   "completion_tokens": 33902,
+   "reasoning_tokens": 28758,
+   "cost": 0.00636181,
+   "latency_s": 110.7,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-010",
+   "finish": "stop",
+   "prompt_tokens": 3213,
+   "completion_tokens": 38054,
+   "reasoning_tokens": 31357,
+   "cost": 0.01398861,
+   "latency_s": 73.0,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": "SELECTED-LIFT: SubdivisionCoboundaryOrbitRepresentation"
+  },
+  {
+   "round": "RW-011",
+   "finish": "stop",
+   "prompt_tokens": 3338,
+   "completion_tokens": 29963,
+   "reasoning_tokens": 24065,
+   "cost": 0.005508093,
+   "latency_s": 102.2,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-012",
+   "finish": "stop",
+   "prompt_tokens": 3542,
+   "completion_tokens": 39486,
+   "reasoning_tokens": 32834,
+   "cost": 0.014397804,
+   "latency_s": 78.6,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-013",
+   "finish": "stop",
+   "prompt_tokens": 3558,
+   "completion_tokens": 42958,
+   "reasoning_tokens": 37220,
+   "cost": 0.007439264,
+   "latency_s": 194.8,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": "CycleFunctionalSubdivisionNormalization"
+  },
+  {
+   "round": "RW-014",
+   "finish": "stop",
+   "prompt_tokens": 3759,
+   "completion_tokens": 38082,
+   "reasoning_tokens": 33110,
+   "cost": 0.01156449,
+   "latency_s": 182.5,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-015",
+   "finish": "stop",
+   "prompt_tokens": 3881,
+   "completion_tokens": 74691,
+   "reasoning_tokens": 69649,
+   "cost": 0.00789601,
+   "latency_s": 345.9,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": "WholePathCycleFunctionalSubdivision"
+  },
+  {
+   "round": "RW-016",
+   "finish": "stop",
+   "prompt_tokens": 3854,
+   "completion_tokens": 39287,
+   "reasoning_tokens": 35484,
+   "cost": 0.00498422,
+   "latency_s": 200.7,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-017",
+   "finish": "stop",
+   "prompt_tokens": 3871,
+   "completion_tokens": 32499,
+   "reasoning_tokens": 28877,
+   "cost": 0.014056035,
+   "latency_s": 111.8,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-018",
+   "finish": "stop",
+   "prompt_tokens": 4015,
+   "completion_tokens": 27748,
+   "reasoning_tokens": 23867,
+   "cost": 0.00321645,
+   "latency_s": 98.0,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-019",
+   "finish": "stop",
+   "prompt_tokens": 4075,
+   "completion_tokens": 21094,
+   "reasoning_tokens": 17362,
+   "cost": 0.004059198,
+   "latency_s": 67.1,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-020",
+   "finish": "stop",
+   "prompt_tokens": 4237,
+   "completion_tokens": 33945,
+   "reasoning_tokens": 27852,
+   "cost": 0.01260153,
+   "latency_s": 90.5,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-021",
+   "finish": "stop",
+   "prompt_tokens": 4296,
+   "completion_tokens": 32037,
+   "reasoning_tokens": 27896,
+   "cost": 0.005869995,
+   "latency_s": 103.7,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-022",
+   "finish": "stop",
+   "prompt_tokens": 4364,
+   "completion_tokens": 26555,
+   "reasoning_tokens": 22104,
+   "cost": 0.00995256,
+   "latency_s": 90.9,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-023",
+   "finish": "stop",
+   "prompt_tokens": 4431,
+   "completion_tokens": 15191,
+   "reasoning_tokens": 11219,
+   "cost": 0.00213309,
+   "latency_s": 69.4,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-024",
+   "finish": "stop",
+   "prompt_tokens": 4449,
+   "completion_tokens": 35541,
+   "reasoning_tokens": 30352,
+   "cost": 0.006268584,
+   "latency_s": 154.1,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-025",
+   "finish": "stop",
+   "prompt_tokens": 4491,
+   "completion_tokens": 32725,
+   "reasoning_tokens": 27197,
+   "cost": 0.005821382,
+   "latency_s": 139.7,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-026",
+   "finish": "stop",
+   "prompt_tokens": 4453,
+   "completion_tokens": 60934,
+   "reasoning_tokens": 55485,
+   "cost": 0.00658323,
+   "latency_s": 172.5,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-027",
+   "finish": "stop",
+   "prompt_tokens": 4411,
+   "completion_tokens": 39093,
+   "reasoning_tokens": 33094,
+   "cost": 0.016076748,
+   "latency_s": 106.9,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-028",
+   "finish": "stop",
+   "prompt_tokens": 4392,
+   "completion_tokens": 48051,
+   "reasoning_tokens": 43120,
+   "cost": 0.018458325,
+   "latency_s": 186.5,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": "PrimewiseFilteredIntersectionProfile"
+  },
+  {
+   "round": "RW-029",
+   "finish": "stop",
+   "prompt_tokens": 4256,
+   "completion_tokens": 53995,
+   "reasoning_tokens": 47423,
+   "cost": 0.009755557,
+   "latency_s": 290.4,
+   "record_parsed": true,
+   "move_class": "ambiguous",
+   "lift": "JointIndexedPrimeFilteredProfile"
+  },
+  {
+   "round": "RW-030",
+   "finish": "stop",
+   "prompt_tokens": 4246,
+   "completion_tokens": 47730,
+   "reasoning_tokens": 42790,
+   "cost": 0.008879606,
+   "latency_s": 166.9,
+   "record_parsed": true,
+   "move_class": "neither",
+   "lift": null
   }
  ],
  "ledger": [
@@ -125,6 +397,150 @@
   {
    "round": "RW-006",
    "line": "RW-006 [neither]: D1-D4 SNF (1,6)/(1,4)/(1,1)/(3); H1=Z6/Z4/0/Z3+Z; H2=0/0/Z/Z3; raw mod2 exact vs primitive not; edge flip breaks closure, cycle/face flips preserve closure; refusal/certification outside R1/R2.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-007",
+   "line": "RW-007 [neither]: rank-3 bouquet phi=(12,18,30); D1-D4 SNF (1,1,30),(1,1,12),(1,1,12),(1,2); H1=Z30,Z12,Z12,Z+Z2; H2=0,0,Z2,Z2; sat indices 30,12,12,D4 plane index2; reversals and signed splits checked.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-008",
+   "line": "RW-008 [ambiguous]: face ladder SNF (1,2)->(1,1)->(1,1,1); saturation index 2->1; H2 ranks 2,3,4,4,5. Raw/primitive cocycle and exactness separated; flips and (18,-6)/(5,7) splits show closure, edge divisibility and intermediate potentials differ.",
+   "move_class": "ambiguous",
+   "lift": "CanonicalTreeEdgeLift"
+  },
+  {
+   "round": "RW-009",
+   "line": "RW-009 [ambiguous]: broken face orbit E+2uZ; invariant mod gcd(2u,m). Subdivision: edgewise /6 lift-dependent vs cycle-functional. Delete c7 gives rank2,H1=Z,H2=6; else rank3,H2=5. Raw cocycle/exact m=2,3,6; primitive none. R2+neither certification.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-010",
+   "line": "RW-010 [ambiguous]: double-flip face has boundary (2,-4,2,0), orbit -36+2Z, closure mod m only m=2. Canonical vs orbit /6 differs; del c7 gives H1=Z vs del c6 0; duplicates only change H2; T_k gives Z_k. R1/R2/certification mixed.",
+   "move_class": "ambiguous",
+   "lift": "SELECTED-LIFT: SubdivisionCoboundaryOrbitRepresentation"
+  },
+  {
+   "round": "RW-011",
+   "line": "RW-011 [ambiguous] no lift: pair-break joint h=gcd(D); addition h=12 vs individual 4,8; full cancellation joint closed neither closed. Base+columns SNF(1,1,g), H1=Z_g; (2,3) 0, (4,6) Z2, (2,1,0) Z3. Refused formal 3-cell; raw exact m=2,3,6, primitive none.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-012",
+   "line": "RW-012 [ambiguous] lift=None: triple breaks joint-zero E=-228, pair-zero=>third-zero E=-138, joint h4 vs ind gcd2 E=-54; subdivision /6 lift-dependent; base+3 cols SNF(1,1,g), g=1,2,3,4,6, H1=Z_g; formal 3-cell refused/cert neither.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-013",
+   "line": "RW-013 [ambiguous] lift=CycleFunctionalSubdivisionNormalization: 4-break D=0/24/(12,8) E=42/-168/18 h=0/24/4; mod cosets tabulated; 3-path lifts preserve E but edgewise /6 fails; five cols g=1,2,4,6,12 SNF(1,1,g), H2=Z^9; 3-cell refused; no genuine non-R1/R2.",
+   "move_class": "ambiguous",
+   "lift": "CycleFunctionalSubdivisionNormalization"
+  },
+  {
+   "round": "RW-014",
+   "line": "RW-014 [ambiguous]: 5-break minimal D=0,E=-228,h0; D=(40,0,0),E=-300,h40; double flip D=(-4,2,0),E=-36; repeated 6-split preserves D/E/h via integral lifts but equal second split fails; g=8,9,16 give SNF(1,1,g),H1=Z_g,H2=Z^9; 3-cell refused; no new R1/R2 counterexample.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-015",
+   "line": "RW-015 [ambiguous]: six-break strict h-avoidance and subset-minimal zero-D impossible; D=(-12,8,8),E=30,h=4 orbit; whole-path subdivision invariant; SNF(1,1,g),H1=Z_g,H2=Z^10 for g=14,15,21,25.",
+   "move_class": "ambiguous",
+   "lift": "WholePathCycleFunctionalSubdivision"
+  },
+  {
+   "round": "RW-016",
+   "line": "RW-016 [ambiguous]: seven-break strict two-axis escape D=(30,-20,0), h=10; no three-axis nonzero escape; cancel pairs fail; positive lifts k<=12, triple3 fails at27; extra coprime-sum column kills Z_g; E exact unresolved.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-017",
+   "line": "RW-017 [ambiguous]: h=10 partition unique abstractly; numeric E blocked by absent c1..c8; no strict 3-axis 8-break class if |m|<=8,h>1; weighted whole-path orbit unchanged; added column gives Z_gcd(sum,g); no new R1/R2.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-018",
+   "line": "RW-018 [neither]: c1..c8 absent, E unresolved; weak h1 D=(16,11,9) and h2 countermodel D=(2,4,6); h>M strict quotient needs >=9 terms for M=8,9,10,12; added columns give Z_gcd(g,r1,r2); bare SNF insufficient.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-019",
+   "line": "RW-019 [neither]: c1..c8/a-b/x/m absent; seven-break E permanently UNRESOLVED. D=(2,4,6), q=(1,2,3), strict clause-dependent. 9-term M=9,10,12 checked; 8-term (1,2,2) survives h>coeff. Same-SNF bases give trivial vs Z2 after added columns; no 3-cell.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-020",
+   "line": "RW-020 [neither]: froze S1-S4; S2 admits 8-term q=(1,2,2) (h>=3), 9-term q=(1,2,3) (h>=4); standalone 8-break no-go refuted; diag(2,2)/(1,2,2) two-column pairs separate 0 from Z2 despite equal scalar sums; c1..c8/E unresolved.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-021",
+   "line": "RW-021 [neither] lift=None: diag(2,4)/diag(1,2,6)+2/3 columns give exact Delta/SNF; equal sums/gcd yield 0 vs Z2/Z6/Z2^2; residues mod D plus generated subgroup suffice; diag(2,3,6) not SNF; S1/S2 table conditional; c/E unresolved. (full: rounds/RW-021/)",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-022",
+   "line": "RW-022 [neither]: U1 stabilizes diag(1,2,6); Δ=(1,1,2) for [D|C] and [D|U1^-1 C], cokernel Z2. diag(2,3,6) SNF (1,6,6); 2/3 cols give Δ=(1,1,6)/(1,1,2). Raw residues not invariant coords. h=2 strict fail; parity/c/E unresolved.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-023",
+   "line": "RW-023 [neither]: paired [D|C]->[UD|UC] proved; non-stable U: [D|e1]=Z+Z2 vs [D|U^-1e1]=Z2; rank-def D audit at 0/2/3 appended cols; RW-021 conditional; c1..c8/E and parity unresolved; no 3-cell.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-024",
+   "line": "RW-024 [neither]: proved cyclic-subgroup iff and 2-col residue criterion; diamond iso-unequal; nonstable examples; 4x4 rank3 D audit A2/A3/A4 SNF (1,1,1,0),(1,1,1,6),(1,1,1,2); base SNF insufficient; historical unresolved.",
+   "move_class": "neither",
+   "lift": null
+  },
+  {
+   "round": "RW-025",
+   "line": "RW-025 [ambiguous]: general-k lattice equality iff residue subgroups equal; k=3 unequal planes iso cokernel; Aut/order criteria; 4-row D five-stage Delta/SNF table; C'/D' compare; no new R1/R2 rule; c1..c8/E unresolved.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-026",
+   "line": "RW-026 [ambiguous]: enumerated characteristic subgroups p2<=64,p3<=81; p2 exceptions; type fails only (3,1),(4,1),(5,1),(4,2); exact free/torsion formula; D|C SNF vs D|C' separates equal gcd; certification meta-check.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-027",
+   "line": "RW-027 [ambiguous] lift=None: shared-prime extension SNF/orbit criteria; p2 degeneracy persists (6,1),(5,2),(4,2,1), absent (4,3),(5,1,1); equal residue orders/gcd give Z4 vs Z2^2; certification meta-check triggers R1/R2 or neither.",
+   "move_class": "ambiguous",
+   "lift": null
+  },
+  {
+   "round": "RW-028",
+   "line": "RW-028 [ambiguous] lift=PrimewiseFilteredIntersectionProfile: finite filtered orbit reduction; extension/middle-group coincidence and separation; 2-group pairs sum7/8; genuine gap>=2; counterexamples rank-def/mixed-prime; audit only extra.",
+   "move_class": "ambiguous",
+   "lift": "PrimewiseFilteredIntersectionProfile"
+  },
+  {
+   "round": "RW-029",
+   "line": "RW-029 [ambiguous]: p2 exceptions n7=3,n8=5; (4,3,1) rejected; orbit tables 9/12/6; D4,2,D4,0,D12,6 profile collisions; selected JointIndexedProfile; failed candidate neither.",
+   "move_class": "ambiguous",
+   "lift": "JointIndexedPrimeFilteredProfile"
+  },
+  {
+   "round": "RW-030",
+   "line": "RW-030 [neither]: rank3 deg4/5 2-types orbits 9/14/12, all profile-separated; exceptions (7,1),(5,3),(4,2,1,1) closed under sums/intersections; rank-def Z2+Z4 needs free tag; CRT splits; no new move; c/E unresolved.",
    "move_class": "neither",
    "lift": null
   }
@@ -165,6 +581,174 @@
    "scope": "Finite connected directed graphs with abelian Z-valued 1-cochains and formal 2-cell attachments whose boundaries lie in ker partial_1; computes cycle-basis matrices, Smith data, saturation, H1/H2, raw",
    "open_obligations": "Test cycle rank above two, higher composite Smith interactions, arbitrary torsion products, compensating multi-edge reversals, and subdivisions of several shared edges; extend beyond abelian compositi",
    "from": "RW-006"
+  },
+  "RankThreeCompositeLatticeDefect": {
+   "name": "RankThreeCompositeLatticeDefect",
+   "scope": "Finite connected directed graphs with a free rank-three cycle basis and Z-valued additive 1-cochains, supporting integer face-relation matrices, SNF, H2, saturation, and raw/primitive face defects.",
+   "open_obligations": "Generalize to arbitrary rank; classify shared-edge compensated reversals; compare multiple moduli and non-saturated lattice additions; test whether primitive normalization can be edgewise integer afte",
+   "from": "RW-007"
+  },
+  "FaceAttachmentCohomologyAudit": {
+   "name": "FaceAttachmentCohomologyAudit",
+   "scope": "Finite connected directed graphs with Z-valued additive 1-cochains and formal directed 2-cell boundaries expressed in a cycle basis; ordered face attachments, duplicates, signed face reversals, and si",
+   "open_obligations": "Higher cells, torsion-valued coefficients, multiple subdivisions, non-saturated images after selective face deletion, and nonabelian composition only if later required.",
+   "from": "RW-008"
+  },
+  "BrokenFaceCoboundaryOrbit": {
+   "name": "BrokenFaceCoboundaryOrbit",
+   "scope": "Finite connected directed graphs with Z-valued additive 1-cochains, formal faces whose lifted boundaries may fail closure, and evaluation modulo m under all integer vertex coboundaries.",
+   "open_obligations": "Multiple broken coefficients on distinct edges, simultaneous vertex boundaries, composite moduli beyond the tested list, torsion-valued comparisons, and refinement/face-deletion compatibility.",
+   "from": "RW-009"
+  },
+  "BrokenBoundaryCoboundaryOrbit": {
+   "name": "BrokenBoundaryCoboundaryOrbit",
+   "scope": "Finite directed Z-chain complexes with paired closed graph edges, formal 2-cell columns, arbitrary single- or multi-edge sign flips, vertex coboundary action, raw evaluation, and reduction modulo m.",
+   "open_obligations": "Multiple independently broken faces, cancellation between defects on shared edges, localized breaks after subdivision, torsion-valued comparisons, and higher-cell differentials.",
+   "from": "RW-010"
+  },
+  "SimultaneousBreakOrbit": {
+   "name": "SimultaneousBreakOrbit",
+   "scope": "Finite directed graphs with integer additive 1-cochains and formal oriented 2-faces mapped to cycles, under simultaneous single-occurrence edge sign flips of two or more faces; returns the joint verte",
+   "open_obligations": "Test three or more simultaneous breaks, breaks on zero entries, subdivision compatibility, and canonical or lift-relative primitive normalization of the joint orbit.",
+   "from": "RW-011"
+  },
+  "TripleBreakJointOrbit": {
+   "name": "TripleBreakJointOrbit",
+   "scope": "Finite directed graph presentations with additive Z-valued comparisons, duplicated a_i/b_i cycle pairs, and three or more single-occurrence face sign breaks.",
+   "open_obligations": "Extend to four or more breaks, repeated occurrences, breaks on zero coefficients across multiple axes, composite torsion, and nonabelian composition only if introduced.",
+   "from": "RW-012"
+  },
+  "BrokenBoundaryOrbitSubdivision": {
+   "name": "BrokenBoundaryOrbitSubdivision",
+   "scope": "Finite connected three-loop oriented graphs with Z-valued additive 1-cochains, formal face columns, single-occurrence sign breaks, boundary gcd orbit E+hZ, and sum-preserving path subdivision.",
+   "open_obligations": "Extend beyond three cycle axes, to repeated breaks on one face, to nonabelian composition only if introduced, and to other subdivision divisors; prove scope boundaries.",
+   "from": "RW-013"
+  },
+  "MultiBreakBoundaryOrbit": {
+   "name": "MultiBreakBoundaryOrbit",
+   "scope": "Finite connected directed graphs with abelian Z-valued comparison cochains, formal faces with paired-edge boundaries, single-occurrence breaks, total boundary vector D, evaluation E, and gcd potential",
+   "open_obligations": "Extend to six or more breaks on mixed axes, repeated occurrences on one face, arbitrary subdivision divisors, and nonabelian composition only if a concrete failure requires it.",
+   "from": "RW-014"
+  },
+  "IntegralSubdivisionLift": {
+   "name": "IntegralSubdivisionLift",
+   "scope": "Finite additive integer cochains on broken edges with sum-preserving subdivision and a distinguished whole-path broken occurrence.",
+   "open_obligations": "Extend to uneven subdivisions, non-additive cochain values, and multiple simultaneously broken occurrences on the same subdivided path.",
+   "from": "RW-015"
+  },
+  "SevenBreakStrictGcdAvoidance": {
+   "name": "SevenBreakStrictGcdAvoidance",
+   "scope": "Finite six-edge split rank-3 bouquet records with single-occurrence break magnitudes in {2,4,6,8}, coordinate-sum defects D, and comparison of full gcd against proper restricted subset sums and genera",
+   "open_obligations": "Map the magnitude multiset to explicit c1..c8 occurrences and compute exact E; extend the classification to larger coefficients, more axes, and repeated occurrences.",
+   "from": "RW-016"
+  },
+  "AugmentedTorsionColumnQuotient": {
+   "name": "AugmentedTorsionColumnQuotient",
+   "scope": "Rank-three integer lattices with recorded six-column Smith form (1,1,g), a designated cyclic residue functional s, and one or more added columns.",
+   "open_obligations": "General rank and noncyclic torsion; cases where the residue functional is not coordinate sum; interaction with higher cells only if an H2/H1 fusion is witnessed.",
+   "from": "RW-017"
+  },
+  "AddedColumnCokernelQuotient": {
+   "name": "AddedColumnCokernelQuotient",
+   "scope": "Three-dimensional integer presentations with SNF diag(1,1,g), one or two added columns, and a recorded residue functional r to Z_g.",
+   "open_obligations": "Generalize to noncyclic torsion, rank greater than three, and presentations without a rank-three Smith diag(1,1,g); do not use it to infer gauge groups.",
+   "from": "RW-018"
+  },
+  "CyclicCokernelAddedColumnQuotient": {
+   "name": "CyclicCokernelAddedColumnQuotient",
+   "scope": "Integer presentations with cyclic cokernel Z_g and one or more appended columns whose classes r_j in Z_g are computed under the presentation relations.",
+   "open_obligations": "Extend to noncyclic cokernels using class vectors or augmented SNF, and specify coordinate-free transformation rules under unimodular changes.",
+   "from": "RW-019"
+  },
+  "BoundedAxisPartitionAndAugmentedSNFAudit": {
+   "name": "BoundedAxisPartitionAndAugmentedSNFAudit",
+   "scope": "Finite three-axis integer-sum realizations with per-term bound B<h and finite free-abelian presentation matrices whose base is in Smith diagonal form with at most two appended columns, tested in ranks",
+   "open_obligations": "Generalize to non-diagonal original bases, higher rank, more than two columns, noncyclic torsion beyond exponent two, and multi-axis coefficient occurrences; keep the unavailable historical occurrence",
+   "from": "RW-020"
+  },
+  "AugmentedDiagonalCokernel": {
+   "name": "AugmentedDiagonalCokernel",
+   "scope": "Finite free abelian presentations with full-rank diagonal relation matrix D and finitely many appended integer relator columns, including cyclic and noncyclic finite cokernels.",
+   "open_obligations": "Account explicitly for unimodular basis changes, rank-deficient presentations, free parts, and arbitrary rank if such a case is witnessed.",
+   "from": "RW-021"
+  },
+  "AugmentedCokernelPresentationInvariance": {
+   "name": "AugmentedCokernelPresentationInvariance",
+   "scope": "Finite-rank free abelian presentations [D|C] with finitely many appended columns, compared by left GL_m(Z), right generator changes of D, and ambient automorphisms stabilizing col(D); invariant factor",
+   "open_obligations": "Test general non-stabilizing left changes in the paired form [UD|UC], rank-deficient bases and free parts, non-diagonal bases, and more than three appended columns.",
+   "from": "RW-022"
+  },
+  "RankDeficientAugmentedSubgroupAudit": {
+   "name": "RankDeficientAugmentedSubgroupAudit",
+   "scope": "Finite integer matrices with possible rank deficiency, finitely many appended columns, and exact cokernel computation via determinantal divisors or SNF; paired ambient coordinate changes use U in GL_m",
+   "open_obligations": "More than three appended columns, arbitrary non-diagonal rank-deficient bases, exact criteria for subgroup equality versus abstract cokernel isomorphism without stabilizer, and non-unimodular presenta",
+   "from": "RW-023"
+  },
+  "GeneratedResidueSubgroupAugmentation": {
+   "name": "GeneratedResidueSubgroupAugmentation",
+   "scope": "Finite free abelian ambient lattice Z^m with fixed column lattice L=col(D), arbitrary finite appended column list C, and comparison under U in GL_m(Z) or fixed-D augmentation.",
+   "open_obligations": "Extend to arbitrary numbers of appended columns and general rank-deficient bases; classify when so-called base-SNF-only cases are Aut(G)-invariant; keep separate from any geometric or physical interpr",
+   "from": "RW-024"
+  },
+  "CumulativeColumnSNFAudit": {
+   "name": "CumulativeColumnSNFAudit",
+   "scope": "Cumulative appending of columns to a fixed 4-row rank-deficient non-diagonal integer matrix, with exact determinantal divisors, free rank and torsion.",
+   "open_obligations": "Test more than four appended columns, non-redundant rank-deficient bases, and bases with equal SNF but different residue embeddings.",
+   "from": "RW-024"
+  },
+  "AugmentedResidueSubgroupMembership": {
+   "name": "AugmentedResidueSubgroupMembership",
+   "scope": "Integer matrices D and C, quotient G=Z^m/col(D), and left GL_m matrices U; exact generated-lattice equality via subgroup equality in G and integer membership witnesses.",
+   "open_obligations": "Characterize minimal witnesses for nonstable U; extend audits to arbitrary rank and arbitrary numbers of columns; nonabelian variants only if later composition is introduced.",
+   "from": "RW-025"
+  },
+  "BaseSNFInferenceAudit": {
+   "name": "BaseSNFInferenceAudit",
+   "scope": "Finite or finitely generated abelian base cokernels together with constraints on appended subgroup position, order, characteristicity, or triviality.",
+   "open_obligations": "Classify Aut(G)-invariant subgroups with order/type data for general finite abelian groups; extend systematically to free parts; decide when order plus exponent data suffices.",
+   "from": "RW-025"
+  },
+  "RankDeficientAugmentedSmithAudit": {
+   "name": "RankDeficientAugmentedSmithAudit",
+   "scope": "Four-row rank-deficient integer bases with cumulative appended columns, tracking all determinantal divisors, SNF, free rank, and torsion.",
+   "open_obligations": "Generalize beyond diagonal-equivalent examples and the present five-column sequence; compare non-saturated bases with equal SNF and equal residue-side constraints.",
+   "from": "RW-025"
+  },
+  "CharacteristicQuotientFiber": {
+   "name": "CharacteristicQuotientFiber",
+   "scope": "Finite abelian 2- and 3-primary groups in the audited orders, with Aut-invariant subgroups and quotient comparison.",
+   "open_obligations": "Extend beyond orders 64 and 81, classify p=2 exceptions in all ranks, and prove or refute the universal characteristic-subgroup theorem.",
+   "from": "RW-026"
+  },
+  "TorsionFreeLiftFiber": {
+   "name": "TorsionFreeLiftFiber",
+   "scope": "Groups of form Z^r plus finite torsion, arbitrary subgroups H, with image K and intersection F=H cap T.",
+   "open_obligations": "Classify lift orbits modulo Aut(T_F) in the shared-prime case and extend to non-abelian or non-finitely generated records only if later demanded.",
+   "from": "RW-026"
+  },
+  "SharedPrimeExtensionPresentation": {
+   "name": "SharedPrimeExtensionPresentation",
+   "scope": "Finitely generated abelian G=Z^r plus finite T quotiented by finitely many columns, with Smith-reduced free projection and prime-by-prime torsion extension classes.",
+   "open_obligations": "Extend orbit classification beyond small s<=3 and arbitrary m; separate extension-orbit equivalence from middle-group isomorphism in larger cases; test nonabelian extensions only if later introduced.",
+   "from": "RW-027"
+  },
+  "FilteredResidueQuotientProfile": {
+   "name": "FilteredResidueQuotientProfile",
+   "scope": "Finitely generated abelian presentations with residue-generated subgroup H and quotient by H, including finite and free parts.",
+   "open_obligations": "Extend scope only if nonabelian composition or non-finitely generated records are explicitly introduced; keep Aut orbit classification separate from quotient-type classification.",
+   "from": "RW-028"
+  },
+  "JointSubgroupOrbitRecord": {
+   "name": "JointSubgroupOrbitRecord",
+   "scope": "Finite presentable abelian groups with diagonal relations, subgroup generated by columns, and tested rank<=2 plus one-free-summand examples.",
+   "open_obligations": "General rank, multiple free summands, arbitrary prime powers, and comparison with full Aut-orbit canonicalization.",
+   "from": "RW-029"
+  },
+  "FilteredSubgroupOrbitAudit": {
+   "name": "FilteredSubgroupOrbitAudit",
+   "scope": "Finite abelian p-groups of rank three and small total degree, with distinguished characteristic subgroups and subgroups generated by at most three columns.",
+   "open_obligations": "Extend to rank four and to odd primes; test larger total degrees and groups with multiple free summands.",
+   "from": "RW-030"
   }
  },
  "antibodies": {
@@ -203,6 +787,240 @@
    "scope": "Finite integer matrices mapping into a free lattice, especially face-boundary maps into ker partial_1 with possible non-saturated images.",
    "open_obligations": "Pair with explicit Smith or determinantal-divisor certification; classify when additional columns change only torsion versus also saturation or kernel.",
    "from": "RW-006"
+  },
+  "FaceDefectGcd-Not-Saturation-Or-SNF": {
+   "name": "FaceDefectGcd-Not-Saturation-Or-SNF",
+   "scope": "Integer face complexes with a Z-cochain and raw or primitive face defects; prevents inference of image index, saturation, or homology from the gcd of face defects.",
+   "open_obligations": "Determine additional invariants needed to reconstruct image saturation and test composite-modulus face defects without relying on defect gcd.",
+   "from": "RW-007"
+  },
+  "Edgewise-Divisibility-Is-Not-Cycle-Invariant-Under-Subdivision": {
+   "name": "Edgewise-Divisibility-Is-Not-Cycle-Invariant-Under-Subdivision",
+   "scope": "Additive Z cochains on formal directed graphs where an edge shared by multiple faces is replaced by signed directed segments.",
+   "open_obligations": "Classify all integer signed splits preserving edgewise divisibility by d and distinguish intermediate vertex potentials from invariant cycle data under repeated subdivisions.",
+   "from": "RW-008"
+  },
+  "Edgewise-Divisibility-Is-Lift-Dependent": {
+   "name": "Edgewise-Divisibility-Is-Lift-Dependent",
+   "scope": "Connected directed graphs with additive Z-comparisons whose cycle sums are divisible by d, especially after signed subdivision and vertex-coboundary changes.",
+   "open_obligations": "Specify when a canonical tree/lift is intended, distinguish chosen-lift from orbit-existence claims, and test broken faces where coboundary shifts do not cancel.",
+   "from": "RW-009"
+  },
+  "FaceDuplication-Preserves-Image-Lattice": {
+   "name": "FaceDuplication-Preserves-Image-Lattice",
+   "scope": "Finite integer chain complexes where a cell is represented by a column of partial_2 and is duplicated without scaling or changing entries.",
+   "open_obligations": "Interactions with a nonzero partial_3, restrictions to specified modular subrings, and weighted or scaled copies that are not literal duplicates.",
+   "from": "RW-010"
+  },
+  "JointBreak-Does-Not-Factor-Into-PerFace-Data": {
+   "name": "JointBreak-Does-Not-Factor-Into-PerFace-Data",
+   "scope": "Simultaneous broken faces in an additive chain/cochain framework where one graph coboundary acts on the summed chain.",
+   "open_obligations": "Determine a general composition rule only if simultaneous breaks of three or more faces expose further non-factorable cases; do not generalize beyond additive Z-valued records.",
+   "from": "RW-011"
+  },
+  "Edgewise-Divisibility-Is-Not-Cycle-Normalization": {
+   "name": "Edgewise-Divisibility-Is-Not-Cycle-Normalization",
+   "scope": "Subdivided additive cochains whose edge values may be divided by a global divisor, with sum-preserving lifts and possible broken boundaries.",
+   "open_obligations": "Classify other divisors and repeated subdivisions; determine when h shares factors with the divisor and how intermediate potentials affect naive quotient orbit definitions.",
+   "from": "RW-012"
+  },
+  "Subdivision-Division-Not-Edgewise-or-Orbit-Scaled": {
+   "name": "Subdivision-Division-Not-Edgewise-or-Orbit-Scaled",
+   "scope": "Additive cochain records where a common divisor of total comparisons labels an evaluation quotient but individual integral subdivision lifts need not share that divisor.",
+   "open_obligations": "Classify divisors other than 6 and interactions with simultaneous subdivision of several edges.",
+   "from": "RW-013"
+  },
+  "RepeatedEqualSixthSplit-NotIntegral": {
+   "name": "RepeatedEqualSixthSplit-NotIntegral",
+   "scope": "Broken integer-valued edges with values 12 or 18 under two successive equal six-way subdivisions.",
+   "open_obligations": "Classify arbitrary divisors d, uneven repeated subdivisions, simultaneous subdivision of three or more edges, and any positivity or divisibility constraints.",
+   "from": "RW-014"
+  },
+  "SegmentLocalizedReversal-Is-Not-WholePath-Evaluation": {
+   "name": "SegmentLocalizedReversal-Is-Not-WholePath-Evaluation",
+   "scope": "Broken edges or paths subdivided into integral segments where a reversal may occur on one segment.",
+   "open_obligations": "Determine whether positivity bounds ever restrict the full residue orbit modulo m beyond the quotient by gcd(h,m).",
+   "from": "RW-015"
+  },
+  "CancelPair-Retains-Proper-GCD": {
+   "name": "CancelPair-Retains-Proper-GCD",
+   "scope": "Records where two breaks reverse both paired edge occurrences of the same face and axis.",
+   "open_obligations": "Check whether cancellation pairs can affect higher-cell relations or H2 multiplicities without altering H1/gcd invariants.",
+   "from": "RW-016"
+  },
+  "EightBreakThreeAxis-NeedsAtLeastNineTerms": {
+   "name": "EightBreakThreeAxis-NeedsAtLeastNineTerms",
+   "scope": "Strict subset-gcd-avoiding classes with eight single-occurrence breaks, h>1, all three D-coordinates nonzero, and |m_i|<=8.",
+   "open_obligations": "Cases with h=1, with relaxations of subset-gcd avoidance, with removable cancellations admitted, or with recorded coefficients exceeding magnitude 8.",
+   "from": "RW-017"
+  },
+  "SmithForm-Does-Not-Determine-Augmented-Torsion": {
+   "name": "SmithForm-Does-Not-Determine-Augmented-Torsion",
+   "scope": "Integer presentations whose cokernel torsion is quotiented by newly recorded columns; bare Smith invariants alone are insufficient.",
+   "open_obligations": "Always record the full residue functional for each added column, not merely the un-augmented Smith form.",
+   "from": "RW-018"
+  },
+  "Bare-Base-SNF-Does-Not-Fix-Augmented-Quotient": {
+   "name": "Bare-Base-SNF-Does-Not-Fix-Augmented-Quotient",
+   "scope": "Adding columns to an integer presentation when only the SNF of the base matrix is retained; includes cyclic cokernel cases.",
+   "open_obligations": "Determine and record the minimal additional invariant (left-unimodular class data or augmented SNF) needed, and test noncyclic cases only when required.",
+   "from": "RW-019"
+  },
+  "Scalar-Gcd-Cannot-Detect-Noncyclic-Augmentation": {
+   "name": "Scalar-Gcd-Cannot-Detect-Noncyclic-Augmentation",
+   "scope": "Finite abelian cokernel presentations with noncyclic base SNF and appended columns, where only column sums or a single entry gcd are available.",
+   "open_obligations": "Replace scalar tests by class vectors or determinantal-divisor/SNF computation in all higher-rank cases; classify when cyclic specialization legitimately reduces to scalar gcd.",
+   "from": "RW-020"
+  },
+  "CoordinateSum-And-EntryGcd-Not-Cokernel-Invariant": {
+   "name": "CoordinateSum-And-EntryGcd-Not-Cokernel-Invariant",
+   "scope": "Augmented abelian relation matrices where scalar column sums or global entry gcd are proposed as sufficient data.",
+   "open_obligations": "Do not generalize beyond abelian presentations without a separately witnessed composition law; use vector residues or full SNF.",
+   "from": "RW-021"
+  },
+  "RawDiagonalResidues-Not-InvariantFactorCoordinates": {
+   "name": "RawDiagonalResidues-Not-InvariantFactorCoordinates",
+   "scope": "Diagonal integer bases not in divisibility-chain form, such as diag(2,3,6), or other non-SNF ambient coordinates with appended columns.",
+   "open_obligations": "Extend audit to non-diagonal and rank-deficient bases, and keep the left ambient transformation on appended columns distinct from right generator changes of the base columns.",
+   "from": "RW-022"
+  },
+  "Paired-Ambient-Basis-Not-Single-Appended-Inverse": {
+   "name": "Paired-Ambient-Basis-Not-Single-Appended-Inverse",
+   "scope": "Augmented integer presentations [D|C] under U in GL_m(Z), especially when col(D) is not U-stable.",
+   "open_obligations": "Characterize exactly when L+Zc and L+Z(U^{-1}c) generate the same subgroup or merely isomorphic cokernels, and extend the criterion to multiple appended columns.",
+   "from": "RW-023"
+  },
+  "AbstractCokernelIsomorphism-Is-Not-Ambient-Subgroup-Equality": {
+   "name": "AbstractCokernelIsomorphism-Is-Not-Ambient-Subgroup-Equality",
+   "scope": "Quotients of Z^m by embedded subgroups generated after fixing D and appending one or more columns.",
+   "open_obligations": "Classify embedded subgroups with isomorphic cokernels in higher rank and with torsion; do not conflate equality with isomorphism in later rounds.",
+   "from": "RW-024"
+  },
+  "BaseSNFAlone-Is-Not-Enough-For-AugmentedCokernel": {
+   "name": "BaseSNFAlone-Is-Not-Enough-For-AugmentedCokernel",
+   "scope": "Augmentation of a fixed integer matrix D by specified integer columns, especially rank-deficient D.",
+   "open_obligations": "Determine exact Aut(G)-invariant special cases where the warning does not apply.",
+   "from": "RW-024"
+  },
+  "PairedRowAction-Is-Not-FixedD-Covariance": {
+   "name": "PairedRowAction-Is-Not-FixedD-Covariance",
+   "scope": "Comparisons of [D|C], [UD|UC], and [D|U^-1 C] under U in GL_m(Z).",
+   "open_obligations": "Keep ambient subgroup equality distinct from cokernel isomorphism under U when U does not preserve L.",
+   "from": "RW-024"
+  },
+  "Same-Cokernel-Type-Not-Same-ResidueSubgroup": {
+   "name": "Same-Cokernel-Type-Not-Same-ResidueSubgroup",
+   "scope": "Augmented integer matrices where U^-1 acts on appended columns while the base lattice is held fixed.",
+   "open_obligations": "Determine when isomorphism type plus subgroup order forces subgroup equality; find sharp criteria beyond U-stability.",
+   "from": "RW-025"
+  },
+  "Base-SNF-Alone-Not-Augmented-Cokernel": {
+   "name": "Base-SNF-Alone-Not-Augmented-Cokernel",
+   "scope": "Comparisons of same abstract base cokernel type with different sublattice embeddings or different appended residue positions.",
+   "open_obligations": "Characterize minimal additional residue data needed for every finite abelian base type and for bases with free summands.",
+   "from": "RW-025"
+  },
+  "Characteristic-Alone-Not-Enough": {
+   "name": "Characteristic-Alone-Not-Enough",
+   "scope": "Finite abelian groups and appended subgroups guaranteed only to be Aut(G)-invariant.",
+   "open_obligations": "Classify cases where size/type of a characteristic subgroup does force the quotient type.",
+   "from": "RW-025"
+  },
+  "Subgroup-Order-Alone-Not-Enough": {
+   "name": "Subgroup-Order-Alone-Not-Enough",
+   "scope": "Non-elementary finite abelian groups and noncyclic free parts.",
+   "open_obligations": "Give exact order-plus-type criteria across all finite abelian p-groups.",
+   "from": "RW-025"
+  },
+  "Order-Exponent-Type-Can-Fail-To-Determine-Quotient": {
+   "name": "Order-Exponent-Type-Can-Fail-To-Determine-Quotient",
+   "scope": "Fixed finite abelian group G and Aut-invariant subgroups H, even when H has the same abstract type.",
+   "open_obligations": "Determine the minimal general obstruction for all finite abelian groups and for p odd.",
+   "from": "RW-026"
+  },
+  "ResidueOrderGcd-Not-Quotient-Data": {
+   "name": "ResidueOrderGcd-Not-Quotient-Data",
+   "scope": "Appended column sets C in a finite presentation [D|C], with residue orders in coker(D).",
+   "open_obligations": "Test whether equal column-count and residue-order moments of higher order can still separate quotient types.",
+   "from": "RW-026"
+  },
+  "SaturationIndex-Not-Torsion-Type": {
+   "name": "SaturationIndex-Not-Torsion-Type",
+   "scope": "G=Z^r plus finite torsion; H with image K and finite intersection F.",
+   "open_obligations": "Find intrinsic conditions on the lift classes beyond prime-coprimality.",
+   "from": "RW-026"
+  },
+  "ResidueOrder-GCD-Not-Quotient-Type": {
+   "name": "ResidueOrder-GCD-Not-Quotient-Type",
+   "scope": "Diagonal D and column residues in Z^s/D where column counts, individual residue orders, gcd, or generated subgroup order agree.",
+   "open_obligations": "Determine minimal complete residue-subgroup data; extend to rank-deficient D and mixed-prime saturation.",
+   "from": "RW-027"
+  },
+  "Characteristic-Type-Not-Unique-p2": {
+   "name": "Characteristic-Type-Not-Unique-p2",
+   "scope": "Finite abelian 2-groups containing the proved diagonal family H_c=<2^c e1+2^{b-1}e2> with b<=c<=a-2, and the verified (4,2,1) family.",
+   "open_obligations": "Complete classification beyond the inspected types; determine whether noncyclic same-type characteristic pairs occur.",
+   "from": "RW-027"
+  },
+  "Certification-Is-Meta-Check": {
+   "name": "Certification-Is-Meta-Check",
+   "scope": "Audits of already declared claims and finite symbolic records.",
+   "open_obligations": "Test whether any future certification operation requires an object not expressible by R1/R2; keep unresolved refutations separate from moves.",
+   "from": "RW-027"
+  },
+  "ScalarOrderGcdNotEnoughForResidueEmbedding": {
+   "name": "ScalarOrderGcdNotEnoughForResidueEmbedding",
+   "scope": "Abelian quotients by generated residue subgroups in groups with nontrivial p-filtration.",
+   "open_obligations": "Test higher-rank multi-generator residues where individual profiles may need simultaneous intersection data.",
+   "from": "RW-028"
+  },
+  "UniquePartNeedsGapForTwist": {
+   "name": "UniquePartNeedsGapForTwist",
+   "scope": "2-primary characteristic-subgroup comparisons using the socle-twist construction.",
+   "open_obligations": "Verify scope beyond total exponent 8 before claiming a universal characteristic-subgroup theorem.",
+   "from": "RW-028"
+  },
+  "ExtensionOrbitNotMiddleGroupType": {
+   "name": "ExtensionOrbitNotMiddleGroupType",
+   "scope": "Abelian extension records with fixed A and B and filtered Aut equivalence.",
+   "open_obligations": "Classify all rank-one A coincidence cases and determine whether rank>=2 adds new coincidences.",
+   "from": "RW-028"
+  },
+  "SameTypeVocabularyAmbiguity": {
+   "name": "SameTypeVocabularyAmbiguity",
+   "scope": "Discussions comparing characteristic subgroups or quotient types.",
+   "open_obligations": "Always state which of the three equalities is intended.",
+   "from": "RW-028"
+  },
+  "Individual-Profile-Addition-Is-Not-Joint": {
+   "name": "Individual-Profile-Addition-Is-Not-Joint",
+   "scope": "Residue-generated subgroups when more than one residue is present.",
+   "open_obligations": "Determine the minimal joint data needed when residue multiplicity varies.",
+   "from": "RW-029"
+  },
+  "Abstract-Intersection-Type-Is-Not-RankDef-Embedding": {
+   "name": "Abstract-Intersection-Type-Is-Not-RankDef-Embedding",
+   "scope": "Rank-deficient diagonal presentations with a free part.",
+   "open_obligations": "Classify all free-saturation invariants needed for arbitrary free rank.",
+   "from": "RW-029"
+  },
+  "Characteristic-Subgroup-Type-Does-Not-Fix-Embedding": {
+   "name": "Characteristic-Subgroup-Type-Does-Not-Fix-Embedding",
+   "scope": "Finite 2-primary abelian groups with nonregular characteristic subgroups.",
+   "open_obligations": "Record embedded characteristic pairs rather than subgroup types alone.",
+   "from": "RW-029"
+  },
+  "TorsionOnlyProfile-Erases-FreePosition": {
+   "name": "TorsionOnlyProfile-Erases-FreePosition",
+   "scope": "Finitely generated abelian groups with both free and torsion summands.",
+   "open_obligations": "Classify the minimal free-rank and free-filtration data needed for every number of free summands.",
+   "from": "RW-030"
+  },
+  "Exceptional-Cyclic-H-Closure-Check": {
+   "name": "Exceptional-Cyclic-H-Closure-Check",
+   "scope": "Types (7,1), (5,3), (4,2,1,1) only.",
+   "open_obligations": "Prove a general classification for larger exceptional types rather than extrapolating from these three.",
+   "from": "RW-030"
   }
  }
 }

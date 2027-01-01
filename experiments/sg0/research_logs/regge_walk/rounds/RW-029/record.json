@@ -1,0 +1,143 @@
+{
+ "round": "RW-029",
+ "selected_lift": {
+  "name": "JointIndexedPrimeFilteredProfile",
+  "obstruction": "Unindexed individual residue primewise filtered profiles collide for D=diag(4,2) pairs (b,b) vs (b,c), for rank-deficient D=diag(4,0) with L0=<2f> vs Le=<2f+e>, and for mixed-prime D=diag(12,6).",
+  "structure": "First generate the joint subgroup L, then record primewise intersections L_p intersect p^k A_p together with their isomorphism types and indices in L_p; in rank-deficient cases also record free rank, saturation rank, and p-adic saturation indices of the free projection.",
+  "retained": "Joint versus individual residue intersections, finite-torsion/free placement, mixed-prime decomposition, and the distinction between equal order, equal subgroup type, and equal ambient type.",
+  "obligation": "Prove or refute completeness beyond the tested rank<=2 finite diagonal cases and the displayed rank-deficient family; check rank 3 and multiple free summands; compare with full Aut(A)-orbit classification.",
+  "cost": "Finite Smith normal form, elementary divisor extraction, and subgroup-index computations; moderate.",
+  "assumptions": [
+   "Presentations are finitely generated abelian groups from diagonal D with columns C.",
+   "The image subgroup L is formed before taking intersection profiles.",
+   "Prime-primary decomposition is used only as an algebraic invariant, not as a physical decomposition."
+  ]
+ },
+ "alternative_lifts": [
+  {
+   "name": "IndividualPrimewiseFilteredProfile",
+   "why_not_selected": "Refuted by D=diag(4,2) duplicate-versus-joint pair, by D=diag(4,0), and by the mixed-prime CRT example."
+  },
+  {
+   "name": "FullAutOrbitCanonicalization",
+   "why_not_selected": "Sufficient but unnecessarily costly for the witnessed defects and not yet implemented uniformly for rank-deficient lattices."
+  },
+  {
+   "name": "RawColumnPresentationCanonicalForm",
+   "why_not_selected": "Retains presentation artifacts and still needs Aut(B) reduction; does not by itself track free saturation or joint filtered intersections."
+  }
+ ],
+ "new_terms": [
+  "Aut-invariant regular characteristic subgroup",
+  "second-level multiplicity",
+  "top-two characteristic obstruction",
+  "joint indexed primewise filtered profile",
+  "free saturation index"
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "status": "CHECKED",
+   "text": "For all 15 partitions of degree 7, the exceptional 2-primary types are (6,1),(5,2),(4,2,1); all others have only regular characteristic subgroups."
+  },
+  {
+   "id": "C2",
+   "status": "CHECKED",
+   "text": "For all 22 partitions of degree 8, the exceptional 2-primary types are (7,1),(6,2),(5,3),(5,2,1),(4,2,1,1); (4,3,1) is not exceptional."
+  },
+  {
+   "id": "C3",
+   "status": "PROVED",
+   "text": "Nonregular characteristic 2-primary pairs require strict first two parts a>b with a-b>=2 and b occurring once; then the extra subgroups are <2^r e1+2^(b-1)e2>, r=b,...,a-2, of cyclic types (2),...,(a-b)."
+  },
+  {
+   "id": "C4",
+   "status": "PROVED",
+   "text": "In type (4,3,1), the shear e2 -> e2+2e3 moves <2e2+e3> to a different subgroup, so an internal gap below an adjacent top part does not create a characteristic subgroup."
+  },
+  {
+   "id": "C5",
+   "status": "CHECKED",
+   "text": "There are respectively 9, 12, and 6 Aut(A)xAut(B) orbit types for rank two with m=2 in ambient types (3,1),(3,2),(2,2), with the displayed subgroup and quotient types."
+  },
+  {
+   "id": "C6",
+   "status": "PROVED",
+   "text": "SNF of the presented quotient alone does not separate all orbit types; in ambient (3,1), quotient SNF (2) occurs for subgroup types (1,1) and (2)."
+  },
+  {
+   "id": "C7",
+   "status": "PROVED",
+   "text": "In D=diag(4,2), residues b=e2 and c=e2+2e1 have identical individual profiles, while pairs (b,b) and (b,c) have different joint intersections with 2A and quotient types (2) versus (1)."
+  },
+  {
+   "id": "C8",
+   "status": "PROVED",
+   "text": "In D=diag(4,0), L0=<2f> and Le=<2f+e> have identical abstract primewise intersection types at every level but quotients Z4+Z2 and Z8 and different saturation indices."
+  },
+  {
+   "id": "C9",
+   "status": "CHECKED",
+   "text": "The mixed-prime CRT example with D=diag(12,6) has identical individual prime profiles but yields SNF (3,12) versus (3,6)."
+  },
+  {
+   "id": "C10",
+   "status": "UNRESOLVED",
+   "text": "Universal completeness of JointIndexedPrimeFilteredProfile outside the tested rank<=2, small mixed-prime, and one-free-summand families is not established."
+  },
+  {
+   "id": "C11",
+   "status": "CHECKED",
+   "text": "Rejecting the failed individual-profile candidate is neither R1 nor R2, while the accepted indexed joint construction is R2 with an R1 effect; the round is therefore ambiguous overall."
+  }
+ ],
+ "countermodels": [
+  "D=diag(4,2): C_I=(b,b) versus C_II=(b,c), b=e2, c=e2+2e1; individual profiles agree, joint intersections and quotients differ.",
+  "D=diag(4,0): L0=<2f> versus Le=<2f+e>; all abstract primewise intersection types agree, quotients are (2,1)-finite versus (3), and Aut orbits differ.",
+  "D=diag(12,6): CRT residues b=(0,3), c=(6,3); individual prime profiles agree while SNFs are (3,12) and (3,6).",
+  "Characteristic-type countermodel: in A=(3,1), <2e1> and <2e1+e2> are both characteristic C4 subgroups but have quotients C2^2 and C4.",
+  "Internal-gap countermodel: (4,3,1) has top gap 1 and an internal gap 2, but the top shear destroys invariance of the candidate subgroup."
+ ],
+ "operads": [
+  {
+   "name": "JointSubgroupOrbitRecord",
+   "scope": "Finite presentable abelian groups with diagonal relations, subgroup generated by columns, and tested rank<=2 plus one-free-summand examples.",
+   "evidence": "9/12/6 orbit tables and the D=diag(4,2), diag(4,0), diag(12,6) countermodels.",
+   "open_obligations": "General rank, multiple free summands, arbitrary prime powers, and comparison with full Aut-orbit canonicalization."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "Individual-Profile-Addition-Is-Not-Joint",
+   "scope": "Residue-generated subgroups when more than one residue is present.",
+   "evidence": "D=diag(4,2) and D=diag(12,6) pairs with identical individual profiles but different generated subgroup intersections.",
+   "open_obligations": "Determine the minimal joint data needed when residue multiplicity varies."
+  },
+  {
+   "name": "Abstract-Intersection-Type-Is-Not-RankDef-Embedding",
+   "scope": "Rank-deficient diagonal presentations with a free part.",
+   "evidence": "D=diag(4,0), L0=<2f> versus Le=<2f+e>.",
+   "open_obligations": "Classify all free-saturation invariants needed for arbitrary free rank."
+  },
+  {
+   "name": "Characteristic-Subgroup-Type-Does-Not-Fix-Embedding",
+   "scope": "Finite 2-primary abelian groups with nonregular characteristic subgroups.",
+   "evidence": "Two distinct characteristic C4 subgroups in type (3,1) with different quotients.",
+   "open_obligations": "Record embedded characteristic pairs rather than subgroup types alone."
+  }
+ ],
+ "move_class": "ambiguous",
+ "move_class_note": "The correction of the characteristic criterion is R1-like, the orbit tables and indexed joint profile construct structure (R2), and rejection of the failed individual-profile candidate is a certification/refutation operation that is neither. R1 and R2 overlap in accepted constructions but do not collapse because the failed-candidate audit remains outside both.",
+ "ledger_line": "RW-029 [ambiguous]: p2 exceptions n7=3,n8=5; (4,3,1) rejected; orbit tables 9/12/6; D4,2,D4,0,D12,6 profile collisions; selected JointIndexedProfile; failed candidate neither.",
+ "open_obligations": [
+  "Test completeness of JointIndexedPrimeFilteredProfile for rank 3 and for multiple free summands.",
+  "Compare the indexed joint profile against full Aut(A)-orbit canonicalization on all small 2-primary groups.",
+  "Extend the rank-two orbit table to odd primes and to m>2 columns where duplicate generators may alter presentation but not image.",
+  "Keep c1 through c8 and the seven-break E UNRESOLVED; invent no occurrence or sign table.",
+  "Keep h=2 separate from unresolved occurrence parity.",
+  "Do not introduce a 3-cell absent a concretely witnessed H2/H1 fusion.",
+  "Keep RW-021 S1/S2 conditional and invent no missing M.",
+  "Continue distinguishing pure certification moves from R1 and R2 rather than declaring a universal third rule."
+ ],
+ "next_prompt": "RW-030: Stress-test JointIndexedPrimeFilteredProfile. Enumerate 2-primary rank-3 diagonal types of total degree 4 and 5 with m<=3 columns, classify Aut(A)-orbits versus joint indexed profiles, and search specifically for two subgroups with equal joint filtered intersection types and indices but different Aut orbits or quotients. Include one rank-deficient case with two free summands and one mixed-prime CRT case. Independently verify that the sums and intersections of the extra characteristic subgroups in exceptional types (7,1),(5,3),(4,2,1,1) introduce no additional nonregular characteristic subgroup beyond the displayed cyclic H_r and regular subgroups. Keep c1..c8 and seven-break E unresolved, keep h=2 separate from parity, add no 3-cell absent witnessed H2/H1 fusion, and retain RW-021 S1/S2 as conditional. Apply the R1/R2 certification trigger to one accepted and one rejected operation and state explicitly whether a new neither-class move appears. End with the exact RECORD JSON."
+}

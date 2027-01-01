@@ -7,7 +7,7 @@ Model `deepseek/deepseek-v4.1-flash-1214` via OpenRouter, reasoning effort high,
 **7 of 30 calls were made; the walk stopped at RW-007.** Total cost USD 0.0484 (cap 0.20). RW-007 ended with `finish_reason=length`: 28,795 of the 32,000 completion tokens went to hidden reasoning and the reply was cut off before its RECORD block, so there was no next prompt. Retries were not permitted, so the stop rule "inability to continue coherently" applied. The 10.6k characters of RW-007 visible text are preserved but are not in the ledger.
 
 | Round | Finish | Cost (USD) | Latency (s) | Reasoning tokens | move_class | Selected lift |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | RW-001 | stop | 0.0041 | 40.8 | 9,264 | ambiguous | Z-graded comparison cover (voltage lift) |
 | RW-002 | stop | 0.0070 | 68.2 | 14,100 | ambiguous | FormalFace-MinimalTransport |
 | RW-003 | stop | 0.0079 | 99.6 | 18,954 | ambiguous | PrimitiveDeckNormalization |
@@ -26,6 +26,7 @@ Model `deepseek/deepseek-v4.1-flash-1214` via OpenRouter, reasoning effort high,
 ## R1/R2 classification test
 
 The test did not show R1 ∪ R2 to be exhaustive, and it did not show the classes collapse.
+
 - Rounds 1 to 3 were `ambiguous`. A cover both builds structure (R2) and removes the obstruction to a potential by changing the domain (R1-like).
 - Rounds 4 to 6 were `neither`. The model said certification, refusal of information-losing quotients and negative-control probes change no object and remove no object-level obstruction. This is a candidate third rule (certify/refuse), and the model left open whether it is just discharging obligations (RW-006 C9).
 - Caveat: the model graded its own moves under a "strict" obstruction definition it chose. The `neither` verdicts depend on that definition, and nothing in this walk tested it independently.
@@ -55,4 +56,3 @@ Holonomy-Is-Not-Curvature; Holonomy-Filling-Quotient-Not-Curvature; RawReduction
   2. Rerun with `max_tokens` of about 128k, as the earlier RW-001 run used, so reasoning does not truncate the RECORD, and continue rounds 7 to 30.
   3. Have an independent check of the `neither` classification, because here the model graded itself.
   4. Force a round that asks for the first non-cochain demand (for example transport between different marks) to leave the homology loop.
-

@@ -11,8 +11,8 @@
 **Enforcement status:** CANDIDATE plus a scan-only check, `antibody_ledger_group_notation.py`. It compares ledger tokens against the same round's claims and prints findings. It does not edit records, is not wired into `run_walk.py`, and is not a gate.
 
 **Unresolved obligations:**
+
 1. Wire the check into the runner (or the prompt) for a later rerun. Not done here, to keep RW-001 to RW-030 comparable.
 2. Test on a negative control. The check fires on any bare `Z<n>` that matches a claims token, so it over-flags drift that the claims disambiguate (see `claims_disagree_on_form`), and no false-negative test exists yet.
 3. Check other lossy compressions (subscripts, Smith normal form tuples such as `(1,6)`).
 4. Aleph IR coverage: an intermediate representation would need typed group constructors rather than strings. That is not designed here.
-
