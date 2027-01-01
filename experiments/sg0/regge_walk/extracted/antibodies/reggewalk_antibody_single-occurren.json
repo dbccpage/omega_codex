@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "35130e0825e7c747083d8fe1c54a6810f645b50c4717323572a7b601d729caa4",
+  "prompt_file": "reggewalk_prompt_rw004-multi-fac.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-004",
+  "source": "expedition_i/RW-004/record.json",
+  "name": "Single-Occurrence-Flip-Breaks-d2-Zero",
+  "scope": "Formal directed cell complexes in which one directed edge occurs in several oriented face boundaries and additive signs are used.",
+  "evidence": "RW-004: global reversal of s preserves defects and homology, but reversing only its occurrence in F2 changes defect 4 to 2 and produces partial_1 partial_2=2(v0-v1) nonzero.",
+  "open_obligations": "Systematize the distinction among global edge-coordinate reversal, full face-orientation reversal, and compensating sign changes that preserve partial_1 partial_2=0."
+}

@@ -391,87 +391,10 @@ theorem iso_letters {α β : Type} (e : MonoidIso α β) (a : α) :
   rcases (indecomposable_iff _).mp h with ⟨b, hb⟩
   exact ⟨b, hb⟩
 
-private def findHit {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
-    (k : Nat) → k ≤ n + 1 → Option (Fin (n + 1))
-  | 0, _ => none
-  | k + 1, hk =>
-    let i : Fin (n + 1) := ⟨k, hk⟩
-    if f i.castSucc = last then some i
-    else findHit f last k (Nat.le_of_lt hk)
-
-private theorem findHit_some {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
-    ∀ (k : Nat) (hk : k ≤ n + 1) (i : Fin (n + 1)),
-      findHit f last k hk = some i → f i.castSucc = last
-  | 0, _, _, h => by simp [findHit] at h
-  | k + 1, hk, i, h => by
-    simp only [findHit] at h
-    split at h
-    · injection h with hEq
-      subst hEq
-      assumption
-    · exact findHit_some f last k (Nat.le_of_lt hk) i h
-
-private theorem findHit_none {n : Nat} (f : Fin (n + 2) → Fin (n + 1)) (last : Fin (n + 1)) :
-    ∀ (k : Nat) (hk : k ≤ n + 1),
-      findHit f last k hk = none →
-      ∀ (i : Fin (n + 1)), i.val < k → f i.castSucc ≠ last
-  | 0, _, _, i, hi => by omega
-  | k + 1, hk, h, i, hi => by
-    simp only [findHit] at h
-    split at h
-    · contradiction
-    · next hNe =>
-      rcases Nat.lt_succ_iff_lt_or_eq.mp hi with hLt | hEq
-      · exact findHit_none f last k (Nat.le_of_lt hk) h i hLt
-      · have hIdx : i = ⟨k, hk⟩ := Fin.ext hEq
-        subst hIdx
-        exact hNe
-
-private def shrinkVal {n : Nat} (lastVal y : Fin (n + 1)) (hy : y ≠ lastVal) : Fin n :=
-  if _hLt : y.val < lastVal.val then ⟨y.val, by omega⟩
-  else ⟨y.val - 1, by
-    have hyLt : y.val < n + 1 := y.isLt
-    have hNe : y.val ≠ lastVal.val := fun hv => hy (Fin.ext hv)
-    omega⟩
-
-private theorem shrinkVal_inj {n : Nat} {lastVal y₁ y₂ : Fin (n + 1)}
-    (hy₁ : y₁ ≠ lastVal) (hy₂ : y₂ ≠ lastVal)
-    (hEq : shrinkVal lastVal y₁ hy₁ = shrinkVal lastVal y₂ hy₂) : y₁ = y₂ := by
-  have hVal : (shrinkVal lastVal y₁ hy₁).val = (shrinkVal lastVal y₂ hy₂).val :=
-    congrArg Fin.val hEq
-  have hn1 : y₁.val ≠ lastVal.val := fun hv => hy₁ (Fin.ext hv)
-  have hn2 : y₂.val ≠ lastVal.val := fun hv => hy₂ (Fin.ext hv)
-  apply Fin.ext
-  unfold shrinkVal at hVal
-  split at hVal <;> split at hVal <;> simp at hVal <;> omega
-
-/-- Constructive finite pigeonhole principle on `Fin (n + 1) → Fin n` (zero `Classical.choice`). -/
+/-- Constructive finite pigeonhole principle; the proof is `Aleph.Capacity.fin_pigeonhole`. -/
 theorem fin_pigeonhole :
-    ∀ {n : Nat} (f : Fin (n + 1) → Fin n), ∃ i j : Fin (n + 1), i ≠ j ∧ f i = f j
-  | 0, f => absurd (f ⟨0, by decide⟩).isLt (by omega)
-  | n + 1, f => by
-    let lastIdx : Fin (n + 2) := ⟨n + 1, Nat.lt_succ_self (n + 1)⟩
-    let lastVal : Fin (n + 1) := f lastIdx
-    cases hSearch : findHit f lastVal (n + 1) (Nat.le_refl (n + 1)) with
-    | some i =>
-      refine ⟨i.castSucc, lastIdx, ?_, findHit_some f lastVal (n + 1) (Nat.le_refl _) i hSearch⟩
-      intro hEq
-      have hVal := congrArg Fin.val hEq
-      have hiLt : i.val < n + 1 := i.isLt
-      simp [Fin.castSucc, lastIdx] at hVal
-      omega
-    | none =>
-      have hAvoid : ∀ i : Fin (n + 1), f i.castSucc ≠ lastVal := fun i =>
-        findHit_none f lastVal (n + 1) (Nat.le_refl _) hSearch i i.isLt
-      let shrink (i : Fin (n + 1)) : Fin n :=
-        shrinkVal lastVal (f i.castSucc) (hAvoid i)
-      rcases fin_pigeonhole shrink with ⟨i, j, hNe, hEqShrink⟩
-      refine ⟨i.castSucc, j.castSucc, ?_, ?_⟩
-      · intro hEq
-        exact hNe (Fin.ext (by
-          have hv := congrArg Fin.val hEq
-          simpa [Fin.castSucc] using hv))
-      · exact shrinkVal_inj (hAvoid i) (hAvoid j) hEqShrink
+    ∀ {n : Nat} (f : Fin (n + 1) → Fin n), ∃ i j : Fin (n + 1), i ≠ j ∧ f i = f j :=
+  Aleph.Capacity.fin_pigeonhole
 
 private def headFinLetter {n k : Nat} (e : MonoidIso (Fin n) (Fin (k + 1))) (a : Fin n) : Fin (k + 1) :=
   match e.toFun [a] with

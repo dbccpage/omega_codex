@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "bbca3af0f3362abda33076ab07405ef30b72f8ea9a8e6e7fd0baaff8e014b659",
+  "prompt_file": "reggewalk_prompt_rw012-three-fac.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-012",
+  "source": "expedition_i/RW-012/record.json",
+  "name": "TripleBreakJointOrbit",
+  "scope": "Finite directed graph presentations with additive Z-valued comparisons, duplicated a_i/b_i cycle pairs, and three or more single-occurrence face sign breaks.",
+  "evidence": "RW-012 part (1): joint-zero/no-pair, pair-cancellation degeneracy, changed gcd, and all closed-form reduced cosets checked exactly.",
+  "open_obligations": "Extend to four or more breaks, repeated occurrences, breaks on zero coefficients across multiple axes, composite torsion, and nonabelian composition only if introduced."
+}

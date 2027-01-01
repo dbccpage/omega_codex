@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "adf8a4faa9e9ce1b4ebb766e910a415e84bf91357263e6943d5f1cf47f23469e",
+  "prompt_file": "researchlogs_prompt_sg-meta-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "COMP",
+  "definition": "- **O1 `COMP`**\n  - in: finite undirected graph \\((V,E)\\), \\(E\\subseteq\\{\\{u,v\\}:u\\ne v\\}\\)\n  - out: partition \\(\\pi\\in\\mathrm{Part}(V)\\)\n  - applicability: finite, undirected, loopless\n  - transformation: union-find over \\(E\\)\n  - verification: compare with transitive closure on all graphs up to \\(n=4\\); general proof: \\(u\\sim v\\iff\\) path exists.",
+  "source": "sg_meta_001_response.md"
+}

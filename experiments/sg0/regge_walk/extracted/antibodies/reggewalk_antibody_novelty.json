@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "28349bd916120d0b4cc785287b3ebd7377f7481b6cffeb0d13a08986a3048586",
+  "prompt_file": "reggewalk_prompt_rw032-main-orde.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-032",
+  "source": "expedition_ii/RW-032/record.json",
+  "name": "AB-NOVELTY",
+  "scope": "Reject false novelty when RW-031 already supplies an equivalent ordered reversible witness.",
+  "evidence": "Three-token adjacent transpositions are explicitly retained as the reusable RW-031-type realization.",
+  "open_obligations": "Only the noninvertible two-state minimality is recorded as new."
+}

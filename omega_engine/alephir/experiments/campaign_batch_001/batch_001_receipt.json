@@ -1,0 +1,77 @@
+{
+  "batch_id": "campaign-001",
+  "files_taken": 102,
+  "seed_files": 75,
+  "theorems_by_source_scan": 2607,
+  "memory_cap_requested_bytes": 2147483648,
+  "memory_cap_enforced_by_os": true,
+  "memory_cap_mechanism": "cgroup-v1 (no systemd in this sandbox; systemd-run unavailable)",
+  "steps": {
+    "lake_build": {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "attempts": [
+        {
+          "exit": 1,
+          "roots_remaining": 102,
+          "cgroup_peak_bytes": 2147483648
+        },
+        {
+          "exit": 1,
+          "roots_remaining": 101,
+          "cgroup_peak_bytes": 240693248
+        },
+        {
+          "exit": 0,
+          "roots_remaining": 100,
+          "cgroup_peak_bytes": 211599360
+        }
+      ],
+      "final_exit": 0,
+      "stdout_tail": "eph/1.2.0.0.20.EmpiricalRepair.lean:131:0: 'WitnessedDifference.EmpiricalRepair.matching_objective_lower_bound' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/1.2.0.0.20.EmpiricalRepair.lean:132:0: 'WitnessedDifference.EmpiricalRepair.matching_certificate_optimal' depends on axioms: [propext, Quot.sound]\n\u2139 [93/102] Replayed Aleph.Discovery.ProjectionObstruction.ProjectionFactor.Fibers.Core\ninfo: Aleph/Discovery/ProjectionObstruction/ProjectionFactor/Fibers/Core.lean:89:0: 'ProjectionFiber.Core.classOf_eq_iff' depends on axioms: [propext, Quot.sound]\n\u2139 [100/102] Replayed Aleph.Discovery.ProjectionObstruction.TwoComplexes\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:353:0: 'FiniteObstructionTwoComplexes.d1_d0' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:354:0: 'FiniteObstructionTwoComplexes.phi1_attained' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:355:0: 'FiniteObstructionTwoComplexes.phi1_lower' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:356:0: 'FiniteObstructionTwoComplexes.equiv_iff_d1' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:357:0: 'FiniteObstructionTwoComplexes.sample_phi1' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:358:0: 'FiniteObstructionTwoComplexes.sample_gamma2' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:359:0: 'FiniteObstructionTwoComplexes.sample_rcl' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:360:0: 'FiniteObstructionTwoComplexes.sample_ratio_one' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:361:0: 'FiniteObstructionTwoComplexes.recorded_residual_l1' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:362:0: 'FiniteObstructionTwoComplexes.zero_signature' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:363:0: 'FiniteObstructionTwoComplexes.comparison_is_not_the_quotient' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:364:0: 'FiniteObstructionTwoComplexes.rcl_refuses_zero_over_one' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:365:0: 'FiniteObstructionTwoComplexes.triangle_rcl_defined' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:366:0: 'FiniteObstructionTwoComplexes.phi1Cycle_attained' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:367:0: 'FiniteObstructionTwoComplexes.phi1Cycle_lower' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:368:0: 'FiniteObstructionTwoComplexes.cycle_rcl_defined' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:369:0: 'FiniteObstructionTwoComplexes.cycle_signature' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:370:0: 'FiniteObstructionTwoComplexes.holonomy_d0' depends on axioms: [propext, Quot.sound]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:372:0: 'FiniteObstructionTwoComplexes.vertex_count' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:374:0: 'FiniteObstructionTwoComplexes.edge_count_triangle' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:376:0: 'FiniteObstructionTwoComplexes.edge_count_cycle' does not depend on any axioms\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:378:0: 'FiniteObstructionTwoComplexes.triangle_vertices_complete' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:380:0: 'FiniteObstructionTwoComplexes.triangle_edges_complete' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean:382:0: 'FiniteObstructionTwoComplexes.cycle_edges_complete' depends on axioms: [propext]\n\u2139 [101/102] Replayed Aleph.Discovery.ProjectionObstruction.TwoMarkCoboundary\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:118:0: 'TwoMarkCoboundary.sealed_nibble_count' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:119:0: 'TwoMarkCoboundary.sealed_nibbles_match' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:120:0: 'TwoMarkCoboundary.all_self_coboundaries_zero' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:121:0: 'TwoMarkCoboundary.edge_coboundaries' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:122:0: 'TwoMarkCoboundary.images_are_the_four' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:123:0: 'TwoMarkCoboundary.images_pairwise_distinct' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:124:0: 'TwoMarkCoboundary.every_value_pair_is_listed' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:125:0: 'TwoMarkCoboundary.pairing_keeps_sealed' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:126:0: 'TwoMarkCoboundary.pairing_indices' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:127:0: 'TwoMarkCoboundary.pairing_distinct' depends on axioms: [propext]\ninfo: Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean:128:0: 'TwoMarkCoboundary.green_receipt_two_edge_values' depends on axioms: [propext]\nBuild completed successfully (102 jobs).\n",
+      "stderr_tail": "",
+      "peak_rss_kb_children": 1960464,
+      "over_2gb_parked": [
+        "FrontierHappyMincut",
+        "AdsHappyEntropyMincutTarget"
+      ],
+      "built_root_count": 100
+    },
+    "aleph_ir_audit": {
+      "command": [
+        "taskset",
+        "-c",
+        "0",
+        "/home/user/omega_codex/src/alephir/target/release/aleph-ir",
+        "audit",
+        "--out",
+        "/tmp/aleph_campaign_batch_001/audit",
+        "--project",
+        "/tmp/aleph_campaign_batch_001",
+        "--olean-root",
+        "/tmp/aleph_campaign_batch_001/.lake/build/lib/lean",
+        "--exporter",
+        "/home/user/omega_codex/fm/lean/.lake/build/bin/aleph-export-ir",
+        "--jobs",
+        "1",
+        "--verify-top",
+        "50"
+      ],
+      "exit": 0,
+      "seconds": 174.2,
+      "stdout_tail": "{\"schema\":\"aleph_ir.engine_result/v1\",\"authority_effect\":\"None\",\"outcome\":\"accepted\",\"payload\":{\"schema\":\"aleph_ir.audit-dossier/v1\",\"out_dir\":\"/tmp/aleph_campaign_batch_001/audit\",\"receipt_sha256\":\"5345f6f96e1c98d2a02ca53f6af606c9dba0062e0d1beef4f88b1cd6c4be6c5c\",\"files\":{\"audit.json\":\"86398d155bc28668be901e25da9214d43076f3d4e369d7ad0bafbd0366c633b1\",\"audit.md\":\"06586720d5dadf3407a2109124bb2b4186de17cbfcbd1003ec3ef9d2110ab092\",\"replay/candidates.json\":\"c08d783387397aa662b44b5da18d5e5cfdfaa9ba36a92411d8f44917ab68a7b2\",\"replay/verifier.log\":\"3950e7f9e7fb528bdd80abe30b72949ff1f9055d98f65d1e422d49fbfb2b32e5\"},\"declarations\":15644,\"nonstandard_declarations\":0,\"clusters_total\":1146,\"replay_status\":\"unavailable: verifier exited with exit status: 1: ine 1029, in main\\n    result = verify_pairs(pairs, env=env, out_path=args.out,\\n                          batch_size=args.batch_size,\\n                          recovery_budget=args.recovery_budget)\\n  File \\\"/home/user/omega_codex/omega_engine/alephir/aleph_ir/infrastructure/verify_replay.py\\\", line 959, in verify_pairs\\n    _validate_pair(pair)\\n    ~~~~~~~~~~~~~~^^^^^^\\n  File \\\"/home/user/omega_codex/omega_engine/alephir/aleph_ir/infrastructure/verify_replay.py\\\", line 34, in _validate_pair\\n    validate_name(pair.right, \\\"right name\\\")\\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/home/user/omega_codex/omega_engine/alephir/aleph_ir/infrastructure/verify_names.py\\\", line 33, in validate_name\\n    raise ValueError(f\\\"unsafe {what}: {name!r}\\\")\\nValueError: unsafe right name: 'DRE.BoolTerms.zero\u2082'\\n\",\"replay_promoted\":0,\"trim_status\":\"refused:corpus-coverage\",\"removable_duplicates\":0,\"corpus_whole\":false}}\n",
+      "stderr_tail": "",
+      "peak_rss_kb_children": 1960464,
+      "cgroup_peak_bytes": 2147483648
+    }
+  },
+  "audit_summary": {
+    "corpus_whole": false,
+    "clusters": 200,
+    "removable_duplicates": 0,
+    "flagged_axioms": 0,
+    "replay_status": "unavailable: verifier exited with exit status: 1: ine 1029, in main\n    result = verify_pairs(pairs, env=env, out_path=args.out,\n                          batch_size=args.batch_size,\n                          recovery_budget=args.recovery_budget)\n  File \"/home/user/omega_codex/omega_engine/alephir/aleph_ir/infrastructure/verify_replay.py\", line 959, in verify_pairs\n    _validate_pair(pair)\n    ~~~~~~~~~~~~~~^^^^^^\n  File \"/home/user/omega_codex/omega_engine/alephir/aleph_ir/infrastructure/verify_replay.py\", line 34, in _validate_pair\n    validate_name(pair.right, \"right name\")\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/omega_codex/omega_engine/alephir/aleph_ir/infrastructure/verify_names.py\", line 33, in validate_name\n    raise ValueError(f\"unsafe {what}: {name!r}\")\nValueError: unsafe right name: 'DRE.BoolTerms.zero\u2082'\n"
+  }
+}

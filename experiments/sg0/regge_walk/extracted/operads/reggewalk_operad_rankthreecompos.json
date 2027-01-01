@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8e1a9fb44094a5baa3bae16ae4b6486f2e3ad08e9504bf7fb9f85fb7773c2108",
+  "prompt_file": "reggewalk_prompt_rw007-three-cyc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-007",
+  "source": "expedition_i/RW-007/record.json",
+  "name": "RankThreeCompositeLatticeDefect",
+  "scope": "Finite connected directed graphs with a free rank-three cycle basis and Z-valued additive 1-cochains, supporting integer face-relation matrices, SNF, H2, saturation, and raw/primitive face defects.",
+  "evidence": "Exact computations for D1-D4 in RW-007, including rank-deficient saturation, duplicate faces, signed reversal probes, and sum-preserving subdivision.",
+  "open_obligations": "Generalize to arbitrary rank; classify shared-edge compensated reversals; compare multiple moduli and non-saturated lattice additions; test whether primitive normalization can be edgewise integer after all signed subdivisions."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "82f9dd6dbd9fdcae3dadf50d6a25acac898a29126dc411a05cf384ff73b04a37",
+  "prompt_file": "reggewalk_prompt_rw029-independe.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-029",
+  "source": "expedition_i/RW-029/record.json",
+  "name": "Individual-Profile-Addition-Is-Not-Joint",
+  "scope": "Residue-generated subgroups when more than one residue is present.",
+  "evidence": "D=diag(4,2) and D=diag(12,6) pairs with identical individual profiles but different generated subgroup intersections.",
+  "open_obligations": "Determine the minimal joint data needed when residue multiplicity varies."
+}

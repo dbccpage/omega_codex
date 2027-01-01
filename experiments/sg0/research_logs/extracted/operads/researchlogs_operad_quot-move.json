@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "80192a98aabf637c60cbc40885ce576ab5f0e52062fc618d913a78287a8cf977",
+  "prompt_file": "researchlogs_prompt_sg-meta-002.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "QUOT-MOVE",
+  "definition": "## 4. Operad delta\n\n**New partial operation \\(\\operatorname{QUOT\\text{-}MOVE}\\) — PROVED.**  \nInput: representation quotient \\(q:X\\twoheadrightarrow Q\\), partial move \\(m:X\\rightharpoonup X\\), demand \\(d:X\\to D\\).  \nVerification obligation:\n\\[\nd\\text{ factors through }q,\\qquad (E),\\qquad (R).\n\\]\nIf satisfied, output \\((q,m/q,\\bar m)\\) with\n\\[\n\\bar m(q(x))=q(m(x)).\n\\]\nIf violated, output a finite obstruction packet\n\\[\n(\\text{fiber }C;\\ x,y;\\ \\bot_{\\!E}\\ \\text{or}\\ \\bot_{\\!R})\n\\]\nand refuse. There is no implicit inverse adapter. Composition with another quotient must replay the obligation.\n\nExisting DDC-style operations suffice to express the packet: COMP forms fibers, QUOT forms the quotient, REP-SWITCH records any adapter (without assuming an inverse), FUTURE-QUOTIENT records the warning about later moves, FINITE-UNIVERSAL limits finite checking to the present move system. No new calculus is needed. The obstruction is a negative certificate, not a reason to alter evaluation rules.",
+  "source": "sg_meta_002_response.md"
+}

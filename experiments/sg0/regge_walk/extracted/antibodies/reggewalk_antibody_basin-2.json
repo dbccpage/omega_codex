@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+  "prompt_file": "reggewalk_prompt_rw038-main-inco.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-038",
+  "source": "expedition_ii/RW-038/record.json",
+  "name": "AB-BASIN",
+  "scope": "Avoiding another cyclic-defect refinement.",
+  "evidence": "The walk introduced a four-context CHSH witness and signed/matrix carriers rather than renaming cycle defect.",
+  "open_obligations": "Monitor RW-039 for repeated refinement."
+}

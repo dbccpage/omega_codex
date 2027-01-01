@@ -1,0 +1,9 @@
+sha256: 5e30c05f382016fe94ba9c229a21b5dc96d95ef89dd73e27e09f77084d24449d
+prompt_sha256: "ae5c984c34502ce9be43f11588690c23a1ac98238f905a98d3bf650187272e16"
+prompt_file: "reggewalk_prompt_bound-g2.yaml"
+step: "bound_screen g2 spin 2 trial 1"
+source: "bound_screen/g2-2-1.json"
+finish: "stop"
+checks: {"status": "format", "W": [false, false, false, false, false], "W_length_ok": false, "T": [false, false, false, false, false], "T_length_ok": false, "left": false, "right": false}
+response: |2-
+  [[["1/5","-1/10","-3/70","4/35","2/35"],["1/125","3/1000","-27/68600","-64/6125","72/42875"],"9/4900","9/4900"]

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "e157d0d762a9516fed173c0f834852d9e7aff03258971b067b02e95043f1c13c",
+  "prompt_file": "reggewalk_prompt_rw022-invarianc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-022",
+  "source": "expedition_i/RW-022/record.json",
+  "name": "RawDiagonalResidues-Not-InvariantFactorCoordinates",
+  "scope": "Diagonal integer bases not in divisibility-chain form, such as diag(2,3,6), or other non-SNF ambient coordinates with appended columns.",
+  "evidence": "diag(2,3,6) has SNF diag(1,6,6). Appended e1,e2 have raw residues (1,0,0),(0,1,0) modulo (2,3,6) but U0-residues 3,2 in a single Z_6 coordinate, with gcd(3,2,6)=1; augmented SNFs are (1,1,6) for two columns and (1,1,2) after adding 2e3.",
+  "open_obligations": "Extend audit to non-diagonal and rank-deficient bases, and keep the left ambient transformation on appended columns distinct from right generator changes of the base columns."
+}

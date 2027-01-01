@@ -2,6 +2,18 @@
 
 **AuthorityEffect:** None.
 
+## Audit 003 (2027-01-01)
+
+**Audited.** The whole folder at main `4c3c7a5193e103c7817c23dcd93c54cb422a3c5f`, in
+[audit 003](docs/audit_003.md). The claim table [audit_001_correspondence.jsonl](docs/audit_001_correspondence.jsonl)
+now covers all 207 claims (ANM-001 to ANM-209): the 84 claims ANM-126 to ANM-209 gained records, and the
+475 declaration entries of the old records were re-pinned (262 had moved by 1 to 8 lines). `InterfaceModes.lean`
+was compiled and made a root of the core package in `lean4/lakefile.toml`; ANM-167 to ANM-173 are `LEAN_CORE`.
+`GreedyAcquisition.lean` and `QuantitativeDuality.lean` were made roots of the Mathlib package in
+`lean4/mathlib/lakefile.toml`. One sentence in section 6 of the paper was corrected ("Finding c amounts to a
+linear program"). Audit 001 and audit 002 gained dated update notes; their texts are unchanged. The `levels/`
+folder they link to was deleted on main the same day (commit `10299db5b`).
+
 ## 1.19 (2027-01-01)
 
 **Added.** ANM-191 to ANM-209, from [GreedyAcquisition.lean](lean4/GreedyAcquisition.lean) (3,040 lines) and

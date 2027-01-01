@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "81e18e8e6cd5684a4d2cde71f6dd81b2ef738ed17ad69411a0858d288f984399",
+  "prompt_file": "reggewalk_prompt_rw024-cokernel.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-024",
+  "source": "expedition_i/RW-024/record.json",
+  "name": "GeneratedResidueSubgroupAugmentation",
+  "scope": "Finite free abelian ambient lattice Z^m with fixed column lattice L=col(D), arbitrary finite appended column list C, and comparison under U in GL_m(Z) or fixed-D augmentation.",
+  "evidence": "RW-024 exact cyclic and two-column mutual-membership criteria; nonstabilizer and isomorphic-unequal examples; exact 4-row rank-deficient staged SNF audit.",
+  "open_obligations": "Extend to arbitrary numbers of appended columns and general rank-deficient bases; classify when so-called base-SNF-only cases are Aut(G)-invariant; keep separate from any geometric or physical interpretation."
+}

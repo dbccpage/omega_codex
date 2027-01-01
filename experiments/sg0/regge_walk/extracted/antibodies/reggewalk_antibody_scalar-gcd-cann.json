@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "3813f378bd67cc2ff94e6cc7269250ce74e682d28550df4c35abdcb7f28c5182",
+  "prompt_file": "reggewalk_prompt_rw020-strict-pr.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-020",
+  "source": "expedition_i/RW-020/record.json",
+  "name": "Scalar-Gcd-Cannot-Detect-Noncyclic-Augmentation",
+  "scope": "Finite abelian cokernel presentations with noncyclic base SNF and appended columns, where only column sums or a single entry gcd are available.",
+  "evidence": "Base diag(2,2) and diag(1,2,2): two column pairs with identical sums (1,1) yield trivial cokernel versus Z/2.",
+  "open_obligations": "Replace scalar tests by class vectors or determinantal-divisor/SNF computation in all higher-rank cases; classify when cyclic specialization legitimately reduces to scalar gcd."
+}

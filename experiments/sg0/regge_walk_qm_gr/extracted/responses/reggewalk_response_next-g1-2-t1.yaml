@@ -1,0 +1,12 @@
+sha256: 3b723dfca86bbb8445007f52b3aaac41505fd0757e548506543b7cc6ec77e381
+prompt_sha256: "0998b42b8ac78266293a73a639d98b462fb8bfbb0e121f735d32b58b945d7368"
+prompt_file: "reggewalk_prompt_next-g1.yaml"
+step: "next_screen g1 spin 2 trial 1"
+source: "next_screen/g1-2-1.json"
+finish: "stop"
+checks: {"status": "format", "W": [false, false, false, false, false], "W_length_ok": false, "T": [false, false, false, false, false], "T_length_ok": false, "left": false, "right": false}
+response: |2-
+  {
+    "error": "insufficient_context",
+    "message": "The tag does not specify enough to compute Ponzano–Regge signed summands. Please provide the six 6j labels (or 3j coupling), the intended meaning of '2w', whether '0 to 4' is a label or summation range, and the desired JSON schema."
+  }

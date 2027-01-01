@@ -1087,7 +1087,6 @@ source file, which this pass did not edit. Compilation changes no
 claim's evidence class: P30–P35 and TFQM-89/90 still stand at their DAG
 status at source, and the §15.2 fences are unchanged.
 
-<<<<<<< HEAD
 
 ---
 
@@ -1102,6 +1101,5 @@ status at source, and the §15.2 fences are unchanged.
 | TRC-S05 | D4 metric reconstruction / curvature derivation | REFUSED / UNRESOLVED (NOT DERIVED) | A-30 |
 | TRC-S06 | D5/D6: tested scores do not distinguish gravitational coupling from the fixed-background entangling rival (TS-C-07, reproduces the tested states and the `2√2` clock scores); classical feedback (TS-C-05) is a strictly weaker rival — separable bound `S ≤ √2`, attained — and does not reproduce the `2√2` scores | ALREADY ESTABLISHED (negative controls, rivals kept distinct) | TS-C-05, TS-C-07, TS-C-10 |
 | TRC-S07 | GR, QM or their unification derived from the Two Rules experiment | REFUSED / UNRESOLVED (not claimed anywhere in this consolidation) | — |
-| TRC-S08 | General D1 separation, and D2/D1 separation beyond the OP-07 / OP-10 finite cases (OP-10: joint transport-and-phase separation against fixed flat and flat+drift rivals, not adjustable flat transport) | REFUSED / UNRESOLVED (OPEN; not constructed) | owed, cf. TS-V-12 |
-=======
->>>>>>> main
+| TRC-S08 | General D1 separation, and D2/D1 separation beyond the OP-07 / OP-10 finite cases and the D1 declared leg-split class case (TRC-S09) (OP-10: joint transport-and-phase separation against fixed flat and flat+drift rivals, not adjustable flat transport) | REFUSED / UNRESOLVED (OPEN; not constructed) | owed, cf. TS-V-12 |
+| TRC-S09 | D1 finite case on the declared leg-split class: totals and reunion difference do not determine the intermediate clock comparison δ1 (witness pair (6,4,3,5) / (4,6,5,3), report (10,8,+2), δ1 = +3 vs −1); the refined report (p, δ1) descends; sign separates the pair but does not determine δ1 on the class, and no single Boolean supplement does; the equal-split restriction determines δ1 (`2·δ1 = totA − totB`) and is retained as the negative control | CLOSED ON FINITE WITNESS (declared leg-split class only; the general D1 separation remains open, TRC-S08) | Lean `Aleph.TwoRulesConsolidation.d1_obstructed`, `d1_no_factorization`, `d1_refined_descent`, `d1_sign_does_not_determine`, `d1_no_one_bit_factorization`, `d1_equal_split_determines` (`fm/lean/Aleph/TwoRulesConsolidation.lean`); experiment record `experiments/sg0/two_ships_d1/` (PR #1981) |

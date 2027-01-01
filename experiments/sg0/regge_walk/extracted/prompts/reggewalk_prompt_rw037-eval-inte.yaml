@@ -1,0 +1,239 @@
+sha256: 8af8f75a132bca69a9ae11944c1a416e2bdab8be34d7c611acd2d534c654e826
+step: "RW-037"
+role: "eval"
+source: "expedition_ii/RW-037/prompt_eval.txt"
+prompt: |2-
+  You are an independent evaluator for a finite-mathematics research walk. You did not write the research text and you see none of its narrative. You see only: the demand, the structured RECORD, the checker source, and the host's execution receipt.
+  Judge strictly. Do not reward rhetoric. AuthorityEffect: None.
+  Decide:
+  - whether Branch B's separating witness really satisfies q(s)=q(t) and d(s)!=d(t) for the stated demand (check the arithmetic yourself where you can);
+  - whether Branch B is justified, Branch A suffices, both succeed, or neither (the directive: if both succeed prefer the less structurally demanding unless another admitted demand separates them);
+  - for each claim, the status you assign. PROVED requires a valid argument visible in the RECORD; CHECKED requires that the checker covers the claim AND the receipt is EXECUTED_PASS AND the checker is non-trivial; otherwise ASSUMED/CONJECTURE/OPEN; REFUTED if the record or receipt contradicts it;
+  - whether the checker is trivial (cannot fail, tests only tautologies, or the negative control is missing);
+  - violations of these antibodies: AB-BASIN, AB-NOVELTY, AB-IMPORT, AB-DEMAND-DRIFT, AB-FAKE-ESCAPE, AB-NECESSITY, AB-UNDERDETERMINATION, AB-UNIFICATION.
+  Reply with a short justification, then exactly one fenced ```json block:
+  {"separating_witness_valid": true|false|"unresolved", "branch_verdict": "A_suffices"|"B_justified"|"both_succeed"|"neither"|"unresolved", "preferred_branch": "A"|"B"|"neither"|"undecided",
+   "claims": [{"id": str, "assigned_status": str, "reason": str}],
+   "checker_assessment": "non_trivial"|"trivial"|"partial"|"absent"|"failed",
+   "antibody_violations": [{"id": str, "reason": str}],
+   "additional_residuals": [str], "summary": at most 300 characters}
+
+
+  WALK SPEC:
+  RW-037 — Internal versus geometric transport
+
+  Investigate whether the preceding calculus can distinguish transport of geometric records from transport of internal states.
+
+  Do not introduce spacetime and internal fiber as primitive separate containers.
+
+  Ask whether a witnessed operational demand forces such a separation.
+
+  If it does, derive the narrowest justified distinction.
+
+  If it does not, construct a finite non-identifiability witness.
+
+  Investigate whether multiple inequivalent algebraic realizations satisfy the same comparison demands.
+
+  No particular gauge group is privileged.
+
+  RECORD:
+  {"walk": "RW-037", "demand": "D-RW37: on finite state-carrying comparison networks, decide whether admitted observations give a presentation-invariant distinction between mark-level scalar transport and carrier-state transport; if not, produce finite non-identifiability witnesses. Literal geometric/internal containers are not presupposed.", "existing_representation": "Finite marked directed graph with rational/integer scalar edge records, optional nonnegative duration records, finite local state carriers, total edge maps, sequential composition, declared face-boundary residuals, and local bijective re-presentations; no spacetime, fiber, metric, connection, gauge or quantum primitive.", "branch_A": {"summary": "Use only existing finite permutation enumeration, scalar records, duration records, identity residuals and local-bijection conjugacy. Preserve relative invariants and exhibit the four-state R/S nonconjugacy witness plus coordinate-exchange and Z/3 storage-location witnesses.", "succeeds": "yes", "why": "D-RW37 explicitly permits a non-identifiability certificate when no presentation-invariant split exists. Existing operations produce such finite certificates without adding structure."}, "branch_B": {"lost_distinction": "Identity-only and even scalar/state-typed observations do not canonically record how an isomorphic factor is allocated between scalar records and carrier maps, nor which product factor would deserve the label geometric rather than internal.", "separating_witness": {"s": "Single-loop presentation with scalar record c=1 reduced mod 3 and trivial singleton state.", "t": "Single-loop presentation with scalar record c=0 and a 3-cycle state permutation.", "q_equal": "Under Z/3-valued loop evaluation both send k traversals to k mod 3 and have identical zero/trivial set k congruent 0 mod 3.", "demand_differs": "None under any admitted observation; only the proposed unlicensed storage/factor tag differs."}, "structure": "Tagged product carriers X_v = B_v x I_v with edge pairs (beta_e,g_e), factor-preserving local bijections, and a channel tag declaring B_v mark-level/geometric and I_v internal.", "comparison_maps": "Forgetful maps to scalar sums and identity residuals, plus factor-preserving local bijections; unrestricted coordinate exchanges are excluded only by the proposed tag.", "preserved_demands": ["RW-031 through RW-034 state/path separation demands", "RW-035 local-bijection identity and image invariants", "RW-036 nonnegative duration route-minimum records"], "newly_satisfied_demands": ["A tagged report of which factor is mark-level/geometric and which is internal"], "assumptions": ["Every carrier admits a nontrivial product decomposition", "One factor is privileged as geometric/mark-level", "The factor tag is operationally observable rather than supplied by stipulation"], "information_lost": "Projection to identity residuals discards conjugacy and orbit structure; forcing a product split discards indecomposable and trivial-factor carriers; the privileged tag hides factor-swap ambiguity.", "succeeds": "no"}, "preferred_branch": "A", "preferred_reason": "Branch A uses only admitted finite operations, preserves every inherited demand and supplies finite non-identifiability certificates. Branch B's only separating difference is a stipulated storage/factor tag rejected by AB-FAKE-ESCAPE and AB-IMPORT.", "seats_invoked": [{"seat": "Polina", "finding": "Rejected primitive geometric/internal containers and reframed the issue as mark-level scalar versus carrier-state transport."}, {"seat": "Begemot", "finding": "Generated the R/S permutation pair, coordinate-exchange ambiguity and scalar-versus-state Z/3 storage witness."}, {"seat": "Annushka", "finding": "Supplied the four-state cycle-type counterexample and the identity-only negative control."}, {"seat": "Koroviev", "finding": "Found no necessity argument for a product split or privileged factor."}, {"seat": "Pilate", "finding": "Detected the fake escape consisting solely of relocating an isomorphic factor between channels."}, {"seat": "Margarita", "finding": "Kept both branches and declined to claim global minimality of the four-state witness."}, {"seat": "Yeshua", "finding": "Observed that coordinate interchange preserves existing invariants without adding structure."}, {"seat": "Master", "finding": "Restricted claims to finite permutation identities and explicit observation signatures."}, {"seat": "Jeremy", "finding": "Provided executable finite checks including exhaustive conjugation in the symmetric group on four points."}, {"seat": "Aphranius", "finding": "Recorded that host execution, not the proposal, supplies any receipt."}, {"seat": "Levy Matvei", "finding": "Preserved provenance and left inherited unresolved c1..c8/E data unchanged."}], "claims": [{"id": "RW-037.RW037.C-1", "status": "CHECKED", "text": "The four-state R/S generator pairs satisfy the displayed commutation and involution relations, generate four elements, agree on identity/nonidentity for every word, and have identical scalar and duration records.", "checker_covers": true}, {"id": "RW-037.RW037.C-2", "status": "CHECKED", "text": "The generators r_a and s_a have different cycle types, and exhaustive conjugation over all 24 permutations of four points shows no local bijection carries r_a to s_a.", "checker_covers": true}, {"id": "RW-037.RW037.C-3", "status": "CHECKED", "text": "Coordinate exchange interchanges the two binary translation factors while fixing their diagonal product, so a single diagonal-loop observation cannot identify a favored factor.", "checker_covers": true}, {"id": "RW-037.RW037.C-4", "status": "CHECKED", "text": "The Z/3-valued loop evaluation can be stored either in a scalar record reduced mod 3 or in a state 3-cycle; adding an idle fourth state preserves loop-power identity while changing carrier cardinality.", "checker_covers": true}, {"id": "RW-037.RW037.C-5", "status": "REFUTED", "text": "Identity/nonidentity residuals together with scalar records and durations determine the local-bijection conjugacy class of the loop action.", "checker_covers": true}, {"id": "RW-037.RW037.C-6", "status": "PROVED", "text": "The constructions supply no metric, spacetime, connection, curvature, gauge group or quantum structure.", "checker_covers": false}, {"id": "RW-037.RW037.C-7", "status": "PROVED", "text": "No inherited demand through RW-036 names or separates a derived geometric factor from an internal factor; the demonstrated distinctions are relative scalar/state, constancy and identity/conjugacy distinctions.", "checker_covers": false}, {"id": "RW-037.RW037.C-8", "status": "ASSUMED", "text": "Finite carriers, total edge maps, local-bijective re-presentation semantics, scalar records and nonnegative durations are supplied definitions inherited from RW-031 through RW-036.", "checker_covers": false}, {"id": "RW-037.RW037.C-9", "status": "OPEN", "text": "A future operational interface demand may license a narrow separation; none is then available and global minimality of the four-state countermodel remains unproved.", "checker_covers": false}, {"id": "RW-037.RW037.C-10", "status": "CHECKED", "text": "Negative control: identity/nonidentity alone does not separate r_a from s_a because both are nonidentity, while cycle data does separate them.", "checker_covers": true}], "imports_declared": ["Finite state carriers, total edge maps and local-bijective presentation semantics from RW-031 through RW-036", "Scalar Q records and nonnegative duration records from the inherited representation", "Finite permutation and cycle-type facts used by the checker"], "operads": [{"name": "OP-COUNTERMODEL", "scope": "Four-state R/S nonconjugacy and coordinate-exchange examples", "evidence": "RW037.C-1, RW037.C-2, RW037.C-3", "open_obligations": "Global minimality over smaller carriers not proved"}, {"name": "OP-FORGET", "scope": "Forgetting channel tags and conjugacy data when projecting to identity residuals", "evidence": "RW037.C-5 and Branch B comparison", "open_obligations": "Determine whether a future admitted observation survives the projection"}, {"name": "OP-EXHAUST", "scope": "All 24 permutations on four points and words bounded to length 10, backed by verified commutation/involution reduction", "evidence": "Checker claims RW037.C-1 and RW037.C-2", "open_obligations": "Bounded enumeration is not universal impossibility outside the stated reduction"}], "antibodies": [{"name": "AB-IMPORT", "scope": "Rejects unlicensed geometric spacetime or internal-fiber containers", "evidence": "RW037.C-6 and RW037.C-7", "open_obligations": "Future interface demand could license a narrower distinction"}, {"name": "AB-FAKE-ESCAPE", "scope": "Rejects the scalar-versus-3-cycle storage-tag proposal as having no admitted demand difference", "evidence": "Branch B separating_witness and RW037.C-4", "open_obligations": "None within this walk"}, {"name": "AB-UNDERDETERMINATION", "scope": "Records inequivalent four-state actions with identical identity-residual observations", "evidence": "RW037.C-1 and RW037.C-2", "open_obligations": "Stronger conjugacy observations separate this pair but do not name geometry"}, {"name": "AB-NECESSITY", "scope": "Blocks necessity claims for a product carrier or privileged factor", "evidence": "Coordinate-exchange witness RW037.C-3", "open_obligations": "None within this walk"}], "residuals": ["Literal geometric versus internal transport is not defined in the inherited calculus.", "Global minimality of the four-state nonconjugacy witness is open.", "Full conjugacy observations separate the R/S pair but still do not identify a geometric factor.", "A future interface-behavior demand may or may not license a narrow carrier-state separation.", "Noninvertible endomaps and basepoint-independent conjugacy retain the open RW-034 issues.", "Host receipt is pending; Lean was not executed.", "Inherited c1..c8/E data remain unresolved."], "next_frontier": "Search for a finite interface-behavior demand invariant under local bijections and under carrier enlargement or quotienting, without importing spacetime or a fiber. If no such demand can be witnessed, retain storage/channel underdetermination rather than declaring geometric/internal separation.", "ledger_line": "RW-037 [A_suffices; host pending]: no invoked demand separates geometric from internal transport. Two order-4 exponent-2 actions on 4 states agree on Q, durations and all word identity residuals but differ in cycle type; coordinate swap hides factor tags. Z/3 loop evaluation can sit in Q mod3 or a 3-cycle state map. No geometry/gauge; future interface demand OPEN."}
+
+  CHECKER SOURCE:
+  # CHECKER
+  import sys
+  import itertools
+
+
+  def comp(p, q):
+      return tuple(p[q[i]] for i in range(len(p)))
+
+
+  def inv(p):
+      out = [0] * len(p)
+      for i in range(len(p)):
+          out[p[i]] = i
+      return tuple(out)
+
+
+  def identity(n):
+      return tuple(range(n))
+
+
+  def is_identity(p):
+      return p == identity(len(p))
+
+
+  def generated_group(gens, n):
+      e = identity(n)
+      seen = {e}
+      frontier = [e]
+      while frontier:
+          nxt = []
+          for g in frontier:
+              for h in gens:
+                  z = comp(h, g)
+                  if z not in seen:
+                      seen.add(z)
+                      nxt.append(z)
+          frontier = nxt
+      return seen
+
+
+  def perm_pow(p, k, n):
+      out = identity(n)
+      for _ in range(k):
+          out = comp(p, out)
+      return out
+
+
+  def cycle_type(p):
+      n = len(p)
+      visited = [False] * n
+      lengths = []
+      for i in range(n):
+          if not visited[i]:
+              j = i
+              length = 0
+              while not visited[j]:
+                  visited[j] = True
+                  j = p[j]
+                  length += 1
+              lengths.append(length)
+      return tuple(sorted(lengths))
+
+
+  def conjugate_by(p, h):
+      return comp(comp(h, p), inv(h))
+
+
+  def are_conjugate(p, q, n):
+      for h in itertools.permutations(range(n)):
+          if conjugate_by(p, h) == q:
+              return True
+      return False
+
+
+  # Four-state action pair R and S.
+  reg_a = (1, 0, 3, 2)
+  reg_b = (2, 3, 0, 1)
+  split_a = (1, 0, 2, 3)
+  split_b = (0, 1, 3, 2)
+
+  id4 = identity(4)
+
+  relations_ok = (
+      comp(reg_a, reg_a) == id4
+      and comp(reg_b, reg_b) == id4
+      and comp(reg_a, reg_b) == comp(reg_b, reg_a)
+      and comp(split_a, split_a) == id4
+      and comp(split_b, split_b) == id4
+      and comp(split_a, split_b) == comp(split_b, split_a)
+  )
+
+  nonzero_ok = (
+      not is_identity(reg_a)
+      and not is_identity(reg_b)
+      and not is_identity(comp(reg_a, reg_b))
+      and not is_identity(split_a)
+      and not is_identity(split_b)
+      and not is_identity(comp(split_a, split_b))
+  )
+
+  groups_ok = (
+      len(generated_group((reg_a, reg_b), 4)) == 4
+      and len(generated_group((split_a, split_b), 4)) == 4
+  )
+
+  word_ok = True
+  for length in range(0, 11):
+      for word in itertools.product((0, 1), repeat=length):
+          pr = id4
+          ps = id4
+          for symbol in word:
+              if symbol == 0:
+                  pr = comp(reg_a, pr)
+                  ps = comp(split_a, ps)
+              else:
+                  pr = comp(reg_b, pr)
+                  ps = comp(split_b, ps)
+          if is_identity(pr) != is_identity(ps):
+              word_ok = False
+
+  q_r = (0, 0)
+  q_s = (0, 0)
+  dur_r = (1, 1)
+  dur_s = (1, 1)
+  records_ok = (q_r == q_s and dur_r == dur_s)
+
+  ok1 = relations_ok and nonzero_ok and groups_ok and word_ok and records_ok
+
+  # Exhaustive non-conjugacy in S_4.
+  ct_reg_a = cycle_type(reg_a)
+  ct_split_a = cycle_type(split_a)
+  ok2 = (
+      ct_reg_a != ct_split_a
+      and not are_conjugate(reg_a, split_a, 4)
+      and not are_conjugate(reg_b, split_b, 4)
+  )
+
+  # Coordinate-exchange factor ambiguity.
+  tau1 = (1, 0, 3, 2)
+  tau2 = (2, 3, 0, 1)
+  diagonal = comp(tau1, tau2)
+  swap_coordinates = (0, 2, 1, 3)
+  swap_inv = inv(swap_coordinates)
+  ok3 = (
+      conjugate_by(tau1, swap_coordinates) == tau2
+      and conjugate_by(diagonal, swap_coordinates) == diagonal
+      and comp(swap_coordinates, swap_inv) == id4
+  )
+
+  # Z/3 scalar-channel versus state-channel profile, plus idle fourth state.
+  pi3 = (1, 2, 0)
+  pi3_sq = comp(pi3, pi3)
+  id3 = identity(3)
+  residue_table = {id3: 0, pi3: 1, pi3_sq: 2}
+
+  ok4 = True
+  for k in range(9):
+      pk = perm_pow(pi3, k, 3)
+      if pk not in residue_table or residue_table[pk] != k % 3:
+          ok4 = False
+
+  pi4 = (1, 2, 0, 3)
+  for k in range(9):
+      zero3 = is_identity(perm_pow(pi3, k, 3))
+      zero4 = is_identity(perm_pow(pi4, k, 4))
+      if zero3 != zero4:
+          ok4 = False
+
+  # Refutation: same Q/durations/identity residuals do not force conjugacy.
+  ok5 = word_ok and records_ok and (not are_conjugate(reg_a, split_a, 4))
+
+  # Negative control: identity alone does not separate, cycle type does.
+  identity_separates = (is_identity(reg_a) != is_identity(split_a))
+  cycle_separates = (cycle_type(reg_a) != cycle_type(split_a))
+  ok10 = (not identity_separates) and cycle_separates
+
+  results = [
+      ("RW-037.C-1", ok1),
+      ("RW-037.C-2", ok2),
+      ("RW-037.C-3", ok3),
+      ("RW-037.C-4", ok4),
+      ("RW-037.C-5", ok5),
+      ("RW-037.C-10", ok10),
+  ]
+
+  for claim_id, ok in results:
+      if ok:
+          print("CHECK " + claim_id + ": PASS")
+      else:
+          print("CHECK " + claim_id + ": FAIL")
+
+  if not all(ok for _, ok in results):
+      sys.exit(1)
+
+
+  HOST RECEIPT:
+  {"status": "EXECUTED_PASS", "exit_code": 0, "sha256": "363934906899ef7e64774285ec637592af47e786951e2c637849021f2820e1bc", "seconds": 0.07, "pass_ids": ["RW-037.C-1", "RW-037.C-2", "RW-037.C-3", "RW-037.C-4", "RW-037.C-5", "RW-037.C-10"], "fail_ids": [], "stdout": "CHECK RW-037.C-1: PASS\nCHECK RW-037.C-2: PASS\nCHECK RW-037.C-3: PASS\nCHECK RW-037.C-4: PASS\nCHECK RW-037.C-5: PASS\nCHECK RW-037.C-10: PASS\n", "stderr": "", "python": "3.14.2", "note": "static allowlist scan plus stripped env; not an OS sandbox", "lean": "NONE_PROVIDED"}

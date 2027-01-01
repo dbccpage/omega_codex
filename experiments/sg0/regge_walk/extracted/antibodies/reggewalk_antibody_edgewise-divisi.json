@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "96caae1f43637bcb056ce5a7bb0d83bb085e499cf93653a89a175b7849c2989f",
+  "prompt_file": "reggewalk_prompt_rw008-non-satur.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-008",
+  "source": "expedition_i/RW-008/record.json",
+  "name": "Edgewise-Divisibility-Is-Not-Cycle-Invariant-Under-Subdivision",
+  "scope": "Additive Z cochains on formal directed graphs where an edge shared by multiple faces is replaced by signed directed segments.",
+  "evidence": "The splits 12=18+(-6) and 12=5+7 leave cycle values (12,18,30) and every face defect unchanged, but only the first preserves divisibility of every edge value by 6 and permits an integer primitive edge cochain.",
+  "open_obligations": "Classify all integer signed splits preserving edgewise divisibility by d and distinguish intermediate vertex potentials from invariant cycle data under repeated subdivisions."
+}

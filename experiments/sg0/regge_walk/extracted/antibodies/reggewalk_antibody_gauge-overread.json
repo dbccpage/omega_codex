@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "d109d8531b0adfef6ca807d8c2291f51024026923e7e74b408400559368ceab4",
+  "prompt_file": "reggewalk_prompt_rw035-main-gaug.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-035",
+  "source": "expedition_ii/RW-035/record.json",
+  "name": "AB-GAUGE-OVERREAD",
+  "scope": "Promotion from permutation action, groupoid, or loop conjugacy to physical gauge symmetry or curvature",
+  "evidence": "RW-035.C-4, C-7, C-10, C-15",
+  "open_obligations": "Any physical interpretation requires separate admitted geometry and connection structure."
+}

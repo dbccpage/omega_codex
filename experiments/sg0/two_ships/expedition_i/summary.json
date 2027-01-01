@@ -1,0 +1,257 @@
+{
+  "authority_effect": "None",
+  "calls": 20,
+  "host_checked_outcomes": {
+    "fail": 2,
+    "fail_rounds": [
+      "TR-011",
+      "TR-015"
+    ],
+    "pass": 9
+  },
+  "host_statuses": {
+    "checked": 11,
+    "not_run": 1,
+    "refused": 7,
+    "unverified": 1
+  },
+  "known_completion_tokens": 162758,
+  "known_cost_usd": "0.0331748502",
+  "known_prompt_tokens": 21263,
+  "limitations": [
+    "No separate frontier model ID was supplied: every call records model_requested and model_served as deepseek/deepseek-v4.1-flash-1214 via openrouter (usage.json), so cross-examination rounds are independent in demand and prompt only, not in provider or model identity.",
+    "TR-003 returned a malformed response ({\"type\":\"json_object\"}); it has no check payload, no host verification, and its cost is unknown (recorded null, not zero).",
+    "A host status of 'checked' covers only the finite check payload and scope recorded in that round's record.json; the prose statement beside it is not checked. Of the 11 checked rounds, 9 passed and 2 failed (TR-011, TR-015).",
+    "Host statuses are the run's recorded verification fields; the finite payloads are replayable with the pre-existing checker experiments/sg0/verify.py (run_check), which is not part of this change."
+  ],
+  "missing_cost_records": 1,
+  "protocol_note": "All 20 calls used deepseek/deepseek-v4.1-flash-1214 because no separate frontier model ID was supplied; the five cross-examination rounds TR-004, TR-008, TR-012, TR-016 and TR-020 retain their independent cross-examination assignments, independent in demand and prompt only.",
+  "rounds": [
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 10046,
+      "host_status": "refused",
+      "known_cost_usd": "0.0030603",
+      "prompt_tokens": 620,
+      "response_sha256": "0e0daae0e100eebcc024148a0ab263aee69c42a84b106f9c80a3d25aa450f6bd",
+      "round": "TR-001",
+      "statement": "Aleph and Aperion do not survive unchanged: identical p- and d-marginals can coexist with no witnessed obstruction in one model and a witnessed obstruction in the other, so 'remove obstruction; otherwise, build structure' is not a two-rule decision unless the joint pairing, domain, demand, witness status, and acceptance terms are fixed.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 7796,
+      "host_status": "refused",
+      "known_cost_usd": "0.001110972",
+      "prompt_tokens": 780,
+      "response_sha256": "4b997abae17dcc4a9e5aa6def704f46ad590c07b849657926f9eef5fac231f02",
+      "round": "TR-002",
+      "statement": "Within scope S\u2014fixed finite domain X, pointwise report p and demand d on X, and acceptance defined by existence of a pair with p(x)=p(y) and d(x)\u2260d(y)\u2014equal p- and d-marginals plus a produced-witness verdict do not determine acceptance; the joint pairing and witness-search status are necessary, so 'remove obstruction; otherwise, build structure' is not two primitive rules and Aleph and Aperion do not survive unchanged.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 7,
+      "host_status": null,
+      "known_cost_usd": null,
+      "prompt_tokens": 969,
+      "response_sha256": "376bde7986cc2f8fd182f04e745c607933760bea7c306ea6e8e992b7f70be25a",
+      "round": "TR-003",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 4603,
+      "host_status": "checked",
+      "known_cost_usd": "0.00059555",
+      "prompt_tokens": 617,
+      "response_sha256": "eec68bd68f0cfd7d31a4abe70711ca506a394e5bca641ca8f3964a90a214a885",
+      "round": "TR-004",
+      "statement": "The common operational presentation 'remove obstruction; otherwise, build structure' cannot be accepted as two primitive rules on p and d until it specifies that deletion of a case is not repair and that absence of a witness on the reduced domain is not absence of obstruction on the original domain.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 6316,
+      "host_status": "checked",
+      "known_cost_usd": "0.00234261",
+      "prompt_tokens": 765,
+      "response_sha256": "e3f663e4811f049af25b6a4508e138cdab0af54da44ef7e05b953ef6da5e6e55",
+      "round": "TR-005",
+      "statement": "On a fixed (p,d,X), 'remove obstruction; otherwise, build structure' is not an adequate two-primitive-rule presentation: deleting a case changes X and loses the exact witness, refining p is simultaneously build and repair, and without an original-domain certificate neither reduced-domain non-detection nor a changed demand or acceptance rule distinguishes absence from unavailability.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 11449,
+      "host_status": "checked",
+      "known_cost_usd": "0.0037968732",
+      "prompt_tokens": 1258,
+      "response_sha256": "67ca3be65cd7008d151e7c1c5ccb0e62b6b5c00db21755e5d7d967f463a9bb68",
+      "round": "TR-006",
+      "statement": "Within finite binary X={0,...,5} split into T and C, the trigger and spared control have equal p- and d-marginals (one true point of three each) and can both report 'no produced witness', yet T contains the witnessed obstruction (1,2) while C has no obstruction; therefore Aleph and Aperion cannot survive as a two-rule world keyed only on marginal counts and produced-witness reports, and must retain the joint incidence geometry plus witness-search status.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 7460,
+      "host_status": "refused",
+      "known_cost_usd": "0.00277245",
+      "prompt_tokens": 965,
+      "response_sha256": "d96d54f5e855e263cfaa6bdd3ce9f7ee2c28c8a43385be7c3fc547f040e65245",
+      "round": "TR-007",
+      "statement": "Aleph and Aperion cannot survive as a two-rule world keyed only on p/d marginals and produced-witness reports: on the stated six-point domain, T and C have identical marginals and no produced witness, while T has a witnessed obstruction and C does not; any repair must retain joint p\u2013d incidence or an original-domain completeness certificate.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 9034,
+      "host_status": "unverified",
+      "known_cost_usd": "0.001294443",
+      "prompt_tokens": 971,
+      "response_sha256": "1c2d4cf21acdbd52deb59d126393f97e75f109769344ff85cc85193a7c2bcc13",
+      "round": "TR-008",
+      "statement": "Equal p/d marginals plus the same 'no produced witness' report refutes only a classifier keyed solely on those two observables; it does not refute Aleph and Aperion as a general two-rule world. The defensible repair is that any build decision on the stated domain must carry either pair-level joint p-d incidence or an explicit search-completeness status distinguishing unavailability from demonstrated absence, while 'must retain joint incidence' as an extra primitive and any quantum attachment remain unsupported.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 9953,
+      "host_status": "refused",
+      "known_cost_usd": "0.001781038",
+      "prompt_tokens": 1215,
+      "response_sha256": "8f71a332bd5990939d9a428ec010389a8bbd0b89206fccf07c8c9a83c5351fa2",
+      "round": "TR-009",
+      "statement": "Aleph and Aperion cannot survive unchanged as a two-rule world keyed only on separate p/d reports plus absence of a produced witness: a three-point pairing T has the same separate p and d value multisets as a witness-free pairing C yet contains a witnessed obstruction, and a single refinement or deletion can be repair, build, or task drift; survival requires retaining pointwise joint p-d incidence and an original-domain completeness/acceptance certificate.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 20462,
+      "host_status": "checked",
+      "known_cost_usd": "0.00218249",
+      "prompt_tokens": 1239,
+      "response_sha256": "58d34a42942dc8890532b8b3a82a19aca1ecbe251aa1ecc1defaf9d4f877a6bb",
+      "round": "TR-010",
+      "statement": "For a fixed finite X with fixed point labels, even full pointwise current (p,d) incidence plus a completed no-witness search over the retained original points is insufficient to distinguish 'remove obstruction' from 'build structure' when the initial report is not part of the record: two histories can share the same final joint table and both pass the final search while only one had an initial witness. The missing datum is a time-indexed initial report or event trace, not another final-domain completeness flag.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 10657,
+      "host_status": "checked",
+      "known_cost_usd": "0.0039375",
+      "prompt_tokens": 1122,
+      "response_sha256": "19acabfa3c4595c48fc4003f6716a1b77027c48e6ff47979a89bf83f181873eb",
+      "round": "TR-011",
+      "statement": "The step-10 disjunction is insufficient: an event-trusted final record without a trusted initial pointwise (p,d) snapshot still cannot distinguish 'remove obstruction' from 'otherwise build structure', so survival requires one typed record joining both snapshots and the action to the same comparison event on the fixed domain.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 7531,
+      "host_status": "checked",
+      "known_cost_usd": "0.00097624",
+      "prompt_tokens": 1036,
+      "response_sha256": "4c9adf260347febe48b41e89b204bd8aa81610f12fede7e3d082b18ca4eb7c23",
+      "round": "TR-012",
+      "statement": "The two-rule account does not survive as a genuine separation: an accepted final-clean report comparison can be represented by a mixed refinement that both retains an initial witnessed obstruction and builds structure, while a linked history with the same final clean readout lacks that initial witness; unless the accepted record is typed and binds trusted initial/final pointwise (p,d), the action, and explicit witness-unavailable versus demonstrated-absence status to the same comparison event on fixed X, 'remove obstruction; otherwise build structure' cannot distinguish local repair from genuinely nonseparable joint phase change.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 11403,
+      "host_status": "checked",
+      "known_cost_usd": "0.00130398",
+      "prompt_tokens": 1488,
+      "response_sha256": "31c3e88b4c98345e4715fc71c3005c9f1325e54a5dba12a0845856a98bea493e",
+      "round": "TR-013",
+      "statement": "The prior no-survival conclusion overreaches: a fixed-domain action can both remove an initial witnessed obstruction and build distinctions and still be an unambiguous repair under 'remove obstruction; otherwise build,' so survival is refuted only if an unstated exclusive-separation requirement is added; under priority semantics the necessary condition is the complete fixed-domain initial/final joint record, action, and witness status, not mutual exclusion.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 8348,
+      "host_status": "checked",
+      "known_cost_usd": "0.0010698",
+      "prompt_tokens": 972,
+      "response_sha256": "c256dca251e423c33449546a9befede8a364d2b29c481729401bebdb611d538b",
+      "round": "TR-014",
+      "statement": "A two-rule 'remove obstruction; otherwise build structure' account does not survive demand replacement as an account of repair: a demand-constantizing action produces a final-clean record with p unchanged, so the first rule labels demand retreat as repair; survival is possible only in the narrower scope where demand identity is explicitly immutable and trusted initial/final pointwise records plus the action are bound, while the nearby case of a disclosed task-level demand replacement must be spared.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 4020,
+      "host_status": "checked",
+      "known_cost_usd": "0.000846111",
+      "prompt_tokens": 1353,
+      "response_sha256": "86b331db6d311351abd5a3b5da3a098787cfb0b92a5659b791ac7cc733762a67",
+      "round": "TR-015",
+      "statement": "The strongest surviving competitor is not a two-rule account keyed on p/d marginals or final witnesses; within the bounded scope of fixed X and immutable d, it is a joint initial/final pointwise classifier with an action binding and three-valued witness status, using priority rather than exclusive repair/build. It survives only there: any demand-changing clean final record is demand retreat, not repair, and an unavailable initial witness cannot license the 'otherwise build' branch.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 5622,
+      "host_status": "refused",
+      "known_cost_usd": "0.000988785",
+      "prompt_tokens": 569,
+      "response_sha256": "3bf2c47428bcd415a0093cf3ab27a423e189ed713ffb0599758e74476317798e",
+      "round": "TR-016",
+      "statement": "Under any fixed task T=(X,p,d,A), 'remove obstruction; otherwise, build structure' is not two primitive rules: 'otherwise' must distinguish unavailability of a witness from demonstrated absence of obstruction, and any transition that makes a failure vanish by changing X, d, A, or by dropping a witness is a task change rather than a repair.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 4982,
+      "host_status": "checked",
+      "known_cost_usd": "0.00163044",
+      "prompt_tokens": 1132,
+      "response_sha256": "3706b5dd4a2691b8b4af2b976b9cd7070fbe9cdac921635d7ddf17abda722430",
+      "round": "TR-017",
+      "statement": "Aleph and Aperion cannot survive unchanged as a two-rule world keyed only on separate p/d marginals plus absence of a produced witness: the three-point pair T and C have identical separate marginals, but T contains a witnessed obstruction and C does not.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 6519,
+      "host_status": "refused",
+      "known_cost_usd": "0.000978633",
+      "prompt_tokens": 1125,
+      "response_sha256": "e868c3af05e3a839f60d82774b6d7548be21b9b5823e1e275d5d39898cee2eb9",
+      "round": "TR-018",
+      "statement": "An untyped two-rule account keyed only on separate p/d marginals plus absence of a produced witness cannot survive: T and C have identical separate p/d marginals and can share a clean final readout, yet T contains a witnessed obstruction pair and C contains none.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 10002,
+      "host_status": "checked",
+      "known_cost_usd": "0.001474824",
+      "prompt_tokens": 1472,
+      "response_sha256": "ac6745ad69c1166c13582ad585406923e1e5fab2c760a82dc588c79f7b665b2e",
+      "round": "TR-019",
+      "statement": "A survivor that replaces witnessed difference but still collapses 'no produced witness' into demonstrated absence is falsified by the n=4 record with a covered clean p-equal pair (0,1) and an uncovered p-equal pair (2,3); the smallest further physical comparison is one coverage probe on (2,3) with X,d,Act and acceptance fixed.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 6548,
+      "host_status": "refused",
+      "known_cost_usd": "0.001031811",
+      "prompt_tokens": 1595,
+      "response_sha256": "9ab2014e1a931d31e36f849b15ad2c3d9f47d3262e519db601736ddba7e164bb",
+      "round": "TR-020",
+      "statement": "The two presentations do not survive as untyped primitive-rule worlds: equal separate p/d marginals plus the same clean no-produced-witness readout cannot distinguish a history with a witnessed obstruction pair from one without, and the n=4 covered-clean pair (0,1) versus uncovered-clean pair (2,3) forces any survivor to bind fixed (X,p,d,A), pointwise initial and final p,d, explicit witness status, and coverage or search-completeness before otherwise build structure; only that typed protocol survives.",
+      "status": "answered"
+    }
+  ],
+  "settled_calls": 20,
+  "source_ledger_sha256": "94caeeaffbe3cc53ee1fe88004d710f965e9b3fce203dc27dd9cc4972d2a6b6e",
+  "statuses": {
+    "answered": 19,
+    "malformed": 1
+  }
+}

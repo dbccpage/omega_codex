@@ -1422,7 +1422,6 @@ successfully (75 jobs, including the Monograph library with the six
 copies), and `lake build GrQmDagImports` in ANA-300 completed
 successfully (4 jobs). The copies compile in their atlas packages;
 their claim status remains exactly their DAG status at source.
-<<<<<<< HEAD
 
 ---
 
@@ -1463,7 +1462,7 @@ Nothing here derives GR, QM, or their unification.
 | Demand | Status after this consolidation |
 |---|---|
 | D0 Elapsed counts and reunion comparisons | ALREADY ESTABLISHED as insufficient for curvature: unequal reunion counts are permitted by SR; the tick mismatch is a loop period, not curvature (`tick_cochain_not_exact`, TS-V-05/TS-V-10). |
-| D1 Event correspondence and scalar clock transport | OPEN (general): correspondence must be explicitly witnessed. A finite joint transport-and-phase separation is already established (OP-10, against fixed flat and flat+drift rivals; not against adjustable flat transport), but no general D1 separation witness on declared terms has been constructed. Negative controls retained (below). |
+| D1 Event correspondence and scalar clock transport | OPEN (general): correspondence must be explicitly witnessed. The declared leg-split class case is CLOSED on its stated finite terms (TRC-S09): totals and reunion difference do not determine the intermediate clock comparison δ1 — witness pair (6,4,3,5) / (4,6,5,3) at report (10,8,+2) with δ1 = +3 vs −1; the refined report (p, δ1) descends, sign and any single Boolean supplement do not determine δ1 on the class, and the equal-split restriction is retained as a negative control in which the report does determine δ1. A finite joint transport-and-phase separation is also established (OP-10, against fixed flat and flat+drift rivals; not against adjustable flat transport). No general D1 separation witness on declared terms beyond this finite class has been constructed. Negative controls retained (below). |
 | D2 Bearing and oriented frame transport | ESTABLISHED (finite case): a checked finite bearing-separation witness already exists — OP-07: inertial and twirled paths share identical scalar comparison records `(r, tau, F_12, F_21)`, and a single bearing measurement distinguishes them (Lean `op07_bearing_distinguishes`, `op07_twirl_accelerates`; Rust `op07_s602_one_bearing_separates_the_twirl`). The general D2 reconstruction question remains open (see D4); the finite separation is established and is not to be rediscovered. |
 | D3 Closed-loop composition and holonomy | PARTIAL: gauge-compatible closed-walk sums and nonzero period blocking exact gluing are established (`RelayGauge`, `CyclePeriod`); additive loop periods and oriented holonomy are distinct records and are kept distinct in this paper; a nonzero loop period alone does not establish curvature. |
 | D4 Metric reconstruction and curvature | OPEN / NOT DERIVED (`A-30`, `TS-V-12` owed discriminating experiments). The general derivation remains open; the bounded metric and transport results already established in this paper (the OP-07 and OP-10 finite cases and the §7/§14 records) are retained and are not reopened by this consolidation. |
@@ -1471,9 +1470,10 @@ Nothing here derives GR, QM, or their unification.
 | D6 Gravitational coupling vs competing fixed-background quantum mechanisms | OPEN: the rivals are distinct and must not be conflated. Classical feedback reaches only the trusted-analyzer bound: separable states give `S ≤ √2` and feedback attains `√2` (TS-C-05). The fixed-background entangling circuit reproduces the tested quantum states (TS-C-07) and reaches the clock-experiment scores `2√2`, which classical feedback does not reproduce. Scores certify coherence, they do not name the carrier. Battery null control `TS-C-10` retained. |
 
 **Preferred next result (unchanged in kind, now precisely
-scoped):** the remaining general separation. OP-07 (bearing, D2)
-and OP-10 (joint transport-and-phase) already supply exact
-finite separation witnesses against their stated rivals; what
+scoped):** the remaining general separation. OP-07 (bearing, D2),
+OP-10 (joint transport-and-phase) and TRC-S09 (D1, declared
+leg-split class) already supply exact
+finite separation witnesses on their stated terms; what
 is still owed is a separation on the general declared D1/D2
 terms beyond those finite cases — two inequivalent
 relational reconstructions reproducing
@@ -1482,5 +1482,3 @@ that distinguishes them — or one precise proof that a proposed
 observation cannot distinguish the competing reconstructions.
 The flat-quantum-reunion and competing clock-coupling realizations
 remain explicit negative controls for any such attempt.
-=======
->>>>>>> main

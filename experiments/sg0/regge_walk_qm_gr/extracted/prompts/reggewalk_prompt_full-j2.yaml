@@ -1,0 +1,6 @@
+sha256: 279d1ff0b02b020e4d80db4bf50734065535cc9a54fd9d33ca4bea99c2dc73c9
+step: "screen full spin 2"
+sources: ["screen/full-2-1.json", "screen/full-2-2.json", "screen/full-2-3.json"]
+prompt: |2-
+  Use ordinary integer spin j=2. For every integer x from 0 through 2j in ascending order compute the Wigner 6j symbol W(x)={j j x; j j j}. Compute each signed summand T(x)=(-1)^(3j+x)(2x+1)W(x)^3. Evaluate W(j)^2 and the sum of T independently.
+  JSON only [ [W₀,…,W₂ⱼ], [T₀,…,T₂ⱼ], Wⱼ², ΣₓTₓ ]. Each number a quoted exact integer or fraction p/q.

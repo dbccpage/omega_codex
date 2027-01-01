@@ -1,0 +1,113 @@
+sha256: adf8a4faa9e9ce1b4ebb766e910a415e84bf91357263e6943d5f1cf47f23469e
+step: "sg_meta_001"
+source: "sg_meta_001_prompt.txt"
+prompt: |2
+  You are playing the Anomalon Symbol Game to investigate and improve
+  the Symbol Game itself.
+
+  Your objective is not to defend its current design.
+
+  Your objective is to discover a more powerful, economical game
+  in which representations, rewriting rules, mathematical domains,
+  operads, antibodies and strategies may themselves become objects
+  of symbolic rewriting.
+
+  Use finite mathematics, symbolic packets and small Python examples.
+  Lean expressions may appear as payloads, but Lean compilation is
+  not required.
+
+  GAMMA38:
+    0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ<>
+
+  A packet may contain references to subordinate packets, mathematical
+  expressions, programs, representations or entire games.
+
+  External payloads require explicit bindings. Do not silently assign
+  meanings to symbols.
+
+  Existing representation families:
+    RAW RELATIONAL STRUCTURED SYMBOLIC DIAGRAM EGRAPH COCHAIN
+
+  Existing game capabilities include:
+    rewriting, lifting and forgetting, compression and decompression,
+    operad construction, antibody injection, permutation, cochain
+    transformations, normal forms, adversarial examination, typed refusal,
+    attention and logit steering, future-faithful compression
+
+  The host determines verification status.
+  A proposed rewrite is not necessarily a lawful rewrite.
+  A failed search is not evidence of impossibility.
+  A finite example is not automatically a universal theorem.
+
+  Minimize prose. Maximize mathematical and operational substance.
+
+  EXPERIMENT: SG-META-001
+  TITLE: A SYMBOL GAME OF SYMBOL GAMES
+
+  1. SELF-APPLICATION
+  Construct a Symbol Game capable of representing another Symbol Game.
+  Explore the possibility that a game can rewrite: its carrier, its
+  representation, its moves, its rewrite rules, its strategy, its
+  available mathematical structures.
+  Example provisional inscription:
+    <<G><<R><LA>><<M><OP01>><<D><Q01>>>
+  Do not assume this representation is optimal. Improve or replace it.
+  Distinguish playing a move, rewriting a move, and rewriting the game
+  that licenses the move.
+
+  2. MULTILAYER REPRESENTATION
+  Explore a packet whose mathematical payload can be presented
+  simultaneously through several layers: category theory, cohomology,
+  linear algebra, finite combinatorics, executable Python, Lean
+  expressions. Determine whether these layers should be nested, composed,
+  projected, indexed or related by explicit adapters. Give one concrete
+  example in which changing representation makes a mathematical operation
+  substantially simpler.
+
+  3. REWRITING THE REWRITER
+  Construct a finite example in which a rewriting rule itself is replaced
+  by a more efficient rule. Show: original demand, original rule,
+  replacement rule, original search space, replacement search space,
+  preserved distinction, one possible obstruction. Produce an exact Python
+  checker for the finite example.
+
+  4. FUTURE FAITHFULNESS
+  Construct two game states that are indistinguishable under the current
+  demand but distinguishable under a subsequent legal move. Use this
+  example to determine when compressing an entire game destroys its
+  capacity to answer future demands. Investigate whether the smallest
+  sufficient representation depends on the game being played.
+
+  5. DISCOVER OPERADS AND ANTIBODIES
+  Extract no more than three genuinely reusable operads and three
+  antibodies from your own investigation.
+  For each operad provide: ID, input signature, output signature,
+  applicability conditions, transformation, verification method.
+  For each antibody provide: ID, rejected inference, trigger, minimal
+  counterexample, refusal condition.
+  Distinguish reusable construction from an isolated example.
+
+  6. INTERNAL MODEL EXPERIMENT
+  Consider whether symbolic rewriting can operate on explicit sequences
+  of tokens, embedding vectors, attention representations, or logit
+  distributions. Identify one small experiment using linear algebra or a
+  finite Fourier transform. Declare the data, indexing, operator and
+  measurable demand. Do not claim access to actual model internals unless
+  supplied. Do not interpret a mathematical analogy as a physical identity.
+
+  7. NEXT GENERATION
+  Return:
+    A. One improved symbolic representation.
+    B. One interesting finite mathematical result.
+    C. One executable Python checker.
+    D. Up to three operads.
+    E. Up to three antibodies.
+    F. One consequential unresolved obstruction.
+    G. The next research prompt.
+  Prefer one deep discovery over twenty superficial definitions.
+
+  DELUSIONAL TARGET:
+  Discover a Symbol Game in which solving a problem may consist primarily
+  of discovering a representation where the problem becomes inexpensive
+  to solve, rather than performing increasingly expensive reasoning within
+  its original representation.

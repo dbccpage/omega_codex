@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "46d9713022fcb433f46d0b79a5ef9bcb553c08ad5a7536573244d3bee5c97171",
+  "prompt_file": "reggewalk_prompt_rw021-noncyclic.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-021",
+  "source": "expedition_i/RW-021/record.json",
+  "name": "CoordinateSum-And-EntryGcd-Not-Cokernel-Invariant",
+  "scope": "Augmented abelian relation matrices where scalar column sums or global entry gcd are proposed as sufficient data.",
+  "evidence": "Matching per-column sums and entry gcd with differing SNFs and nonisomorphic cokernels, including Z6 versus Z2+Z2 examples.",
+  "open_obligations": "Do not generalize beyond abelian presentations without a separately witnessed composition law; use vector residues or full SNF."
+}

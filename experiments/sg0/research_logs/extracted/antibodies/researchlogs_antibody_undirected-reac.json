@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "adf8a4faa9e9ce1b4ebb766e910a415e84bf91357263e6943d5f1cf47f23469e",
+  "prompt_file": "researchlogs_prompt_sg-meta-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "UNDIRECTED-REACH",
+  "definition": "- **A2 `UNDIRECTED-REACH`**\n  - rejected inference: union-find replacement preserves all graph distinctions\n  - trigger: demand includes directed reachability or path length\n  - minimal counterexample: \\(G_1=\\{0\\to1,1\\to2\\}\\), \\(G_2=\\{0\\to1,2\\to1\\}\\); same undirected component, different \\(0\\leadsto2\\)\n  - refusal: if demand includes directed reachability, refuse undirected union-find.",
+  "source": "sg_meta_001_response.md"
+}

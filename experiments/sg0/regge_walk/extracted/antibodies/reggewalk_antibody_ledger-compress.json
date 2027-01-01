@@ -1,0 +1,21 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-006": "30c5ddff5688fcfa90dee45c81c07e2e515497abb695c3c5b82d5d1c09fced43",
+    "RW-007": "8e1a9fb44094a5baa3bae16ae4b6486f2e3ad08e9504bf7fb9f85fb7773c2108",
+    "RW-008": "96caae1f43637bcb056ce5a7bb0d83bb085e499cf93653a89a175b7849c2989f",
+    "RW-016": "1867b594120ae573c2eb06afc54a593f6170bb1c841784babed8594a33916f15",
+    "RW-017": "7b4154500f6fc898caeca08f7391eff5aed1b65028c4878c395d22bbc783c5b6",
+    "RW-018": "72b044d401e7af51eaccd89ee246b0dc9d0d806e95b7805ffa279532b3f7ad78",
+    "RW-019": "45e1b8752bd6bc3caf6fe551eccfaea9b40b103cba91c0e5ff36725cf8f06ff8",
+    "RW-020": "3813f378bd67cc2ff94e6cc7269250ce74e682d28550df4c35abdcb7f28c5182",
+    "RW-023": "a85ca823311e767b099ff5850c3dd64bb8d7771e909fd8d6fe52dade84dc9151",
+    "RW-025": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+    "RW-030": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60"
+  },
+  "name": "AB-REVIEW: Ledger-Compression-Loses-The-Data",
+  "definition": "- pattern: Free-text ledger compression silently drops the data later rounds need: (i) bare Z<n> collapses Z/n vs Z^n (RW-006, carried into RW-007/RW-008 prompts); (ii) numeric data c1..c8 and E are referenced by ledger lines but never carried as values, so a seven-break evaluation stays permanently UNRESOLVED.\n- citations: RW-006/RW-007 (notation); RW-016, RW-017, RW-018, RW-019, RW-020, RW-023, RW-025, RW-030 (c1..c8/E unresolved). Rule: carry ledger items as typed structured data (group constructors, numeric values), never as free-text lines — the consolidated report's own 'next test' 2.",
+  "source": "antibodies_and_operads.md"
+}

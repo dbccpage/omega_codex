@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "5a330ce42c2507326ba31333c2b3136b31be43d861d9e73f103cf9fb86499590",
+  "prompt_file": "reggewalk_prompt_rw034-main-curv.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-034",
+  "source": "expedition_ii/RW-034/record.json",
+  "name": "AB-FACE-BASIS-DEPENDENCE",
+  "scope": "Reject treating the elementary-face residual list as invariant without fixing the face presentation.",
+  "evidence": "Outer trivial face versus two nontrivial split triangles.",
+  "open_obligations": "Determine invariant formulations under allowed face moves."
+}

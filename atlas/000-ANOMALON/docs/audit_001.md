@@ -533,3 +533,26 @@ State of 2026-12-30. For what has changed since, see [audit 002](audit_002.md).
 
 The derivation graph `dag/derivation_dag.json` has no Anomalon nodes, so no status there changes. The links from the ledger to
 the atlas were kept.
+
+---
+
+## Update 2027-01-01 (audit 003 pass)
+
+This audit's text above is the record of 2026-12-30 and is not rewritten. State at the
+[audit 003](audit_003.md) pin (`4c3c7a5193e103c7817c23dcd93c54cb422a3c5f`):
+
+- The claim table [audit_001_correspondence.jsonl](audit_001_correspondence.jsonl) now covers all 207 claims
+  (ANM-001 to ANM-209, less the two non-claims ANM-040 and ANM-042): the 123 records of this audit, with
+  declaration line numbers updated to the pin (262 of 475 cited declarations had moved by 1 to 8 lines), plus
+  84 records added by audit 003 for ANM-126 to ANM-209. Gap records now carry the claims that answered them.
+- Counts in the "Lean" section above are superseded: at the audit 003 pin the core package builds with exit 0
+  and the Mathlib package's build at the pin is reported in audit 003, Checks. The census at the pin is 114 Lean
+  files, 6,259 declarations by text scan (3,925 theorems and lemmas); see audit 003 for the per-file table.
+- AUD-030 (Aleph's default target) was closed by audit 002; it is still listed under "Open" above as of
+  2026-12-30. The "Open" table is a record of that date.
+- The ten notes in `levels/` that this audit did not cover were deleted from main on 2027-01-01
+  (commit `10299db5b`), so the link to `../levels` in "Scope and revisions" no longer resolves in the
+  tree; the notes remain in Git history at that commit's parent.
+- Three cells of the Coherence table above lost their closing parenthesis when the table was written
+  (the rows for ANM-125, for failure certificates and for transport). The sense is complete in each case;
+  audit 003 lists them. They are left as written here, as part of the record.

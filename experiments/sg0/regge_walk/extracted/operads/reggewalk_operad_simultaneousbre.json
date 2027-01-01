@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "52a146298f738419fac5a0ca50e705bcb676a6e034ad1e5d6ba565bc1814895e",
+  "prompt_file": "reggewalk_prompt_rw011-multi-fac.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-011",
+  "source": "expedition_i/RW-011/record.json",
+  "name": "SimultaneousBreakOrbit",
+  "scope": "Finite directed graphs with integer additive 1-cochains and formal oriented 2-faces mapped to cycles, under simultaneous single-occurrence edge sign flips of two or more faces; returns the joint vertex boundary, raw evaluation, and coboundary orbit E+gcd(D_v)Z.",
+  "evidence": "Three exact pair-break cases gave partial cancellation, addition, and full joint cancellation; all reduced cosets were computed for sixteen moduli.",
+  "open_obligations": "Test three or more simultaneous breaks, breaks on zero entries, subdivision compatibility, and canonical or lift-relative primitive normalization of the joint orbit."
+}

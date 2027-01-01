@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "2bbd1f77d31a63856a48a20afa76813cfb4dc5191bd7d9864705adc79d47d4c2",
+  "prompt_file": "researchlogs_prompt_rw-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "Boundary-Evaluation",
+  "definition": "## 8. At most one new operad — proposed, unexecuted\n\n**Boundary-Evaluation Operad \\(\\partial\\!\\mathcal E\\) (proposal):**\n\n\\[\n\\partial_3(c_{AB},c_{BC},c_{CA})\n\\mapsto\n(f,\\;K_f=c_{AB}+c_{BC}+c_{CA}),\n\\]\n\nlicensed only when the directed endpoints compose cyclically. Composition with edge-reversal inserts a minus sign. It produces a formal face/defect record, never a geometric curvature claim. No higher composition is granted without a separate license.",
+  "source": "rw_001_response.md"
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "a85ca823311e767b099ff5850c3dd64bb8d7771e909fd8d6fe52dade84dc9151",
+  "prompt_file": "reggewalk_prompt_rw023-covarianc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-023",
+  "source": "expedition_i/RW-023/record.json",
+  "name": "RankDeficientAugmentedSubgroupAudit",
+  "scope": "Finite integer matrices with possible rank deficiency, finitely many appended columns, and exact cokernel computation via determinantal divisors or SNF; paired ambient coordinate changes use U in GL_m(Z).",
+  "evidence": "RW-023 exact two- and three-column augmentation of a three-row rank-two base, recovering free rank and torsion changes.",
+  "open_obligations": "More than three appended columns, arbitrary non-diagonal rank-deficient bases, exact criteria for subgroup equality versus abstract cokernel isomorphism without stabilizer, and non-unimodular presentation changes if ever needed."
+}

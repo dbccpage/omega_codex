@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "b26d4dc434d1557734b9f28833aac77500d8008a1a6d81f4041dbc46cd291d99",
+  "prompt_file": "reggewalk_prompt_rw037-main-inte.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-037",
+  "source": "expedition_ii/RW-037/record.json",
+  "name": "OP-EXHAUST",
+  "scope": "All 24 permutations on four points and words bounded to length 10, backed by verified commutation/involution reduction",
+  "evidence": "Checker claims RW037.C-1 and RW037.C-2",
+  "open_obligations": "Bounded enumeration is not universal impossibility outside the stated reduction"
+}

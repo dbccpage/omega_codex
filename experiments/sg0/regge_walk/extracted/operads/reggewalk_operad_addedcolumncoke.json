@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "72b044d401e7af51eaccd89ee246b0dc9d0d806e95b7805ffa279532b3f7ad78",
+  "prompt_file": "reggewalk_prompt_rw018-boundary.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-018",
+  "source": "expedition_i/RW-018/record.json",
+  "name": "AddedColumnCokernelQuotient",
+  "scope": "Three-dimensional integer presentations with SNF diag(1,1,g), one or two added columns, and a recorded residue functional r to Z_g.",
+  "evidence": "RW-018: coker(A,v1,...,vk) is Z_g modulo the generated residues, giving Z_gcd(g,r1,...,rk); explicit Z12 versus Z2 example demonstrates dependence on r.",
+  "open_obligations": "Generalize to noncyclic torsion, rank greater than three, and presentations without a rank-three Smith diag(1,1,g); do not use it to infer gauge groups."
+}

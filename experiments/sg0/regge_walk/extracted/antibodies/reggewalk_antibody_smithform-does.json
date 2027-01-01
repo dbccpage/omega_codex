@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "72b044d401e7af51eaccd89ee246b0dc9d0d806e95b7805ffa279532b3f7ad78",
+  "prompt_file": "reggewalk_prompt_rw018-boundary.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-018",
+  "source": "expedition_i/RW-018/record.json",
+  "name": "SmithForm-Does-Not-Determine-Augmented-Torsion",
+  "scope": "Integer presentations whose cokernel torsion is quotiented by newly recorded columns; bare Smith invariants alone are insufficient.",
+  "evidence": "The presentations diag(1,1,12) and A'=U^{-1}diag(1,1,12) with U last row (2,3,1) have the same SNF but adding e1 gives Z12 and Z2 respectively.",
+  "open_obligations": "Always record the full residue functional for each added column, not merely the un-augmented Smith form."
+}

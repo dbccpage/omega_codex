@@ -1,0 +1,9 @@
+sha256: e04a60cf148f06144cf9fb1f91b8509393074ce8afde760c71098b97b315e348
+prompt_sha256: "09d398e61e21d83d02b6a6968f30b7c42842c93f064ac19be4cedc08ab80b2f2"
+prompt_file: "reggewalk_prompt_bound-named.yaml"
+step: "bound_screen named spin 2 trial 1"
+source: "bound_screen/named-2-1.json"
+finish: "stop"
+checks: {"status": "pass", "W": [true, true, true, true, true], "W_length_ok": true, "T": [true, true, true, true, true], "T_length_ok": true, "left": true, "right": true}
+response: |2-
+  [["1/5","-1/10","-3/70","4/35","2/35"],["1/125","3/1000","-27/68600","-64/6125","72/42875"],"9/4900","9/4900"]

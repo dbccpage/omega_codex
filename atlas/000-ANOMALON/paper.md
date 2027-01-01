@@ -4,7 +4,7 @@
 (`GreedyAcquisition.lean`) and quantitative duality for rule systems (`QuantitativeDuality.lean`), both read from
 source at main `cfd7a26fcd4b3867f1334e9eefdf41f464832a76` and not built for this update. ANM-209 is stated in its
 file but not proved there; see the fence in the ledger.
-**Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
+**Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md) · [third audit](docs/audit_003.md)
 
 ## The question
 
@@ -188,7 +188,7 @@ table exactly when the graph has no K₄ minor. Already on four variables, all c
 and for them the exact condition is that the graph has no K₅ minor ([ANM-187](paper_claim_ledger.md#anm-187), [ANM-188](paper_claim_ledger.md#anm-188)).
 Without consistency the cycle conditions say nothing ([ANM-185](paper_claim_ledger.md#anm-185)). With more values per variable, a cycle of
 length n is never more than 1/n away, and this is reached ([ANM-186](paper_claim_ledger.md#anm-186)). The exact distance is (1 − c)/n, where c is the most
-weight on assignments that fits under the table on every edge. A cover of equal cost certifies it ([ANM-189](paper_claim_ledger.md#anm-189)). Finding c is a
+weight on assignments that fits under the table on every edge. A cover of equal cost certifies it ([ANM-189](paper_claim_ledger.md#anm-189)). Finding c amounts to a
 linear program, and weights of zero and one alone do not solve it ([ANM-190](paper_claim_ledger.md#anm-190)). The two-valued results are
 close to known work on cyclic systems and cut polytopes.
 
@@ -331,14 +331,15 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 | | |
 |---|---|
 | Claims | 207 |
-| Backed by Lean core code | 127 |
+| Backed by Lean core code | 134 |
 | Backed by Lean with Mathlib v4.35.0 | 50 |
 | Lean with a Python test | 1 |
 | Draft or open | 4 |
-| Lean source, not independently built for this update | 25 |
+| Lean source, not independently built for this update | 18 |
 
 The previous 164 claims retain the recorded build status. The seven interface-mode claims are readings of
-`InterfaceModes.lean`, which was not independently built for this update. The eighteen claims ANM-191 to
+`InterfaceModes.lean`; [audit 003](docs/audit_003.md) compiled the file, made it a root of the core
+package and raised those claims to the core count above. The eighteen claims ANM-191 to
 ANM-208 are readings of `GreedyAcquisition.lean` and `QuantitativeDuality.lean` at main
 `cfd7a26fcd4b3867f1334e9eefdf41f464832a76`, which were likewise not built for this update; both files import
 Mathlib, so no core-only status is claimed for them. A text scan of `GreedyAcquisition.lean` finds no

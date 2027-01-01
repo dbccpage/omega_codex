@@ -1,0 +1,6 @@
+sha256: c20c5247525dc112c485b2b945ab6cc61910b9e5307916d9f622fb879410dbba
+step: "screen short spin 4"
+sources: ["screen/short-4-1.json"]
+prompt: |2-
+  j=4;x=0…2j;Wₓ={j j x;j j j}₆ⱼ;Tₓ=(−1)^(3j+x)(2x+1)Wₓ³
+  JSON only [[W₀,…,W₂ⱼ],[T₀,…,T₂ⱼ],Wⱼ²,ΣTₓ] quoted fractions

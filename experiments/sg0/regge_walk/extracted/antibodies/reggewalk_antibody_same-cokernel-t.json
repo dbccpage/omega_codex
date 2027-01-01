@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+  "prompt_file": "reggewalk_prompt_rw025-multi-col.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-025",
+  "source": "expedition_i/RW-025/record.json",
+  "name": "Same-Cokernel-Type-Not-Same-ResidueSubgroup",
+  "scope": "Augmented integer matrices where U^-1 acts on appended columns while the base lattice is held fixed.",
+  "evidence": "The k=3 unequal-plane example in (Z/2)^3.",
+  "open_obligations": "Determine when isomorphism type plus subgroup order forces subgroup equality; find sharp criteria beyond U-stability."
+}

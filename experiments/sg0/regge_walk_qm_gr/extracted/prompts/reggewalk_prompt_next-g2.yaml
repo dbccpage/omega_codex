@@ -1,0 +1,5 @@
+sha256: e139458f6ba9ae181c1cff7526ede5b66b201b29d2a600b2fc2b924bfabbfcaf
+step: "next_screen g2 spin 2"
+sources: ["next_screen/g2-2-1.json"]
+prompt: |2-
+  <<ponzanoregge23><j2><w0to4><signedsummands><json>>

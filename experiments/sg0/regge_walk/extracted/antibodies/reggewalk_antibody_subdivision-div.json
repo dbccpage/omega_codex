@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "132ca42a11c593d7891f9f7786be4cd7c003cb511fdb5d5a5d1da61081c5bd4f",
+  "prompt_file": "reggewalk_prompt_rw013-four-face.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-013",
+  "source": "expedition_i/RW-013/record.json",
+  "name": "Subdivision-Division-Not-Edgewise-or-Orbit-Scaled",
+  "scope": "Additive cochain records where a common divisor of total comparisons labels an evaluation quotient but individual integral subdivision lifts need not share that divisor.",
+  "evidence": "Value-18 edge lift (1,2,15), invariant total E=18, and the inequality between E/6+hZ and (E+hZ)/6.",
+  "open_obligations": "Classify divisors other than 6 and interactions with simultaneous subdivision of several edges."
+}

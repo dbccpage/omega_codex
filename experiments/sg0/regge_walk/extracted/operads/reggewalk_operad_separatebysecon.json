@@ -1,0 +1,12 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-031": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+    "RW-033": "8bf8696abe298aa0d787d21ed86a101788f218a0a2cb6cc7599e65184b5df424"
+  },
+  "name": "OP-RW2: SeparateBySecondCarrier",
+  "definition": "- in: representation q: S -> Q, demand d, pair s,t with q(s)=q(t), d(s)!=d(t). out: a second carrier (token state set with per-edge maps) whose path action separates s,t. preserves: Q data. loses: nothing on Q; adds external state maps (RW-033: 'State maps external'). citations: RW-031 (3-token loop actions, commutator), RW-033 (id/id vs id/swap). necessity: OPEN in both.",
+  "source": "antibodies_and_operads.md"
+}

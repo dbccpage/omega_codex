@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "1816f89203544f4afbef330a8f00ad37d2a0606f74a9b13efa93d29147aaff01",
+  "prompt_file": "reggewalk_prompt_rw039-main-obst.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-039",
+  "source": "expedition_ii/RW-039/record.json",
+  "name": "AB-FORCED-GROUPOID",
+  "scope": "Claims that representation-changing transitions are necessarily invertible, unique, or groupoid-like.",
+  "evidence": "RW-039.C-8 and RW-039.C-11 witness a non-invertible quotient and four distinct maps between trivial actions.",
+  "open_obligations": "Classifying exactly which restricted witnesses are invertible or unique."
+}

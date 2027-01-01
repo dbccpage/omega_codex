@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "adf8a4faa9e9ce1b4ebb766e910a415e84bf91357263e6943d5f1cf47f23469e",
+  "prompt_file": "researchlogs_prompt_sg-meta-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "FINITE-UNIVERSAL",
+  "definition": "- **A3 `FINITE-UNIVERSAL`**\n  - rejected inference: finite check \\(n\\le4\\) proves universal claim\n  - trigger: universal quantifier over all finite graphs\n  - minimal counterexample: \\(K_5\\) for “every graph has a vertex of degree \\(\\le3\\)” (true for \\(n\\le4\\), false for \\(K_5\\))\n  - refusal: if proof only enumerates \\(n\\le4\\) and claim is universal, refuse.",
+  "source": "sg_meta_001_response.md"
+}

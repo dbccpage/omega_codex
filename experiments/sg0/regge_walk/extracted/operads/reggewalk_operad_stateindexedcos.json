@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-040": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e"
+  },
+  "name": "OP-RW2: StateIndexedCostProfile",
+  "definition": "- in: a demand for duration conditional on token state (D_COND). out: state-indexed rational cost profiles separating systems that scalar+token tags identify (path ef costs 0/4 vs 2/2), preserving mean cost c by averaging and the token maps. citation: RW-040. necessity/minimality: OPEN.\n\n```",
+  "source": "antibodies_and_operads.md"
+}

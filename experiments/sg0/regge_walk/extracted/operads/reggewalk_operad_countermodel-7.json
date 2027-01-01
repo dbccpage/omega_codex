@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e",
+  "prompt_file": "reggewalk_prompt_rw040-main-the.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-040",
+  "source": "expedition_ii/RW-040/record.json",
+  "name": "OP-COUNTERMODEL",
+  "scope": "Alternative realizations and constant-profile control.",
+  "evidence": "Weighted-automaton and augmented-state alternatives remain possible.",
+  "open_obligations": "Construct inequivalent realizations satisfying all observations."
+}

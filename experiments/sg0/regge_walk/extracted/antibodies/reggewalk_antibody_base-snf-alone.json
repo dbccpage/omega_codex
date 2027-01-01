@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+  "prompt_file": "reggewalk_prompt_rw025-multi-col.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-025",
+  "source": "expedition_i/RW-025/record.json",
+  "name": "Base-SNF-Alone-Not-Augmented-Cokernel",
+  "scope": "Comparisons of same abstract base cokernel type with different sublattice embeddings or different appended residue positions.",
+  "evidence": "D versus D' with g_1..g_5; Z/4^2 equal-order subgroups.",
+  "open_obligations": "Characterize minimal additional residue data needed for every finite abelian base type and for bases with free summands."
+}

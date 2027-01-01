@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "1816f89203544f4afbef330a8f00ad37d2a0606f74a9b13efa93d29147aaff01",
+  "prompt_file": "reggewalk_prompt_rw039-main-obst.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-039",
+  "source": "expedition_ii/RW-039/record.json",
+  "name": "OP-SYNC",
+  "scope": "Finite families of component representations with componentwise laws.",
+  "evidence": "RW-039.C-1, RW-039.C-2, and the concrete projection/composition checks in RW-039.C-4.",
+  "open_obligations": "Cross-component constraints, minimal synchronized carrier, and necessity or uniqueness."
+}

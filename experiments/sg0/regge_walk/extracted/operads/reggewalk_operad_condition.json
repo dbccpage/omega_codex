@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e",
+  "prompt_file": "reggewalk_prompt_rw040-main-the.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-040",
+  "source": "expedition_ii/RW-040/record.json",
+  "name": "OP-CONDITION",
+  "scope": "Construct and check state-indexed cost profiles coupled to token maps.",
+  "evidence": "A/B witness and checker claims RW040.C-1, C-2, C-4, C-5.",
+  "open_obligations": "General finite carriers, partial maps, multiple edges, and minimality."
+}

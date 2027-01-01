@@ -148,3 +148,23 @@ Lean 4.35.0, Mathlib v4.35.0, Linux x86-64.
 | `pytest` on `test_concrete_defect_repairs.py`, `test_lean_comment_scanner.py`, `test_lean_statement_shapes.py` | repository root | 42 passed |
 
 The new files use no `sorry`, no `native_decide` and no axiom outside `propext`, `Classical.choice` and `Quot.sound`.
+
+---
+
+## Update 2027-01-01 (audit 003 pass)
+
+This audit's text above is the record of 2026-12-31 and is not rewritten. State at the
+[audit 003](audit_003.md) pin (`4c3c7a5193e103c7817c23dcd93c54cb422a3c5f`):
+
+- The Checks table's job counts are those of 2026-12-31. At the audit 003 pin the core package builds
+  with exit 0 and the Mathlib package's build at the pin is reported in audit 003; the two files added on 2027-01-01
+  (`GreedyAcquisition.lean`, `QuantitativeDuality.lean`) are roots of the Mathlib package from this pass,
+  and `InterfaceModes.lean` is a root of the core package, so the seven files "that belong to no build
+  target" are now the six fragments; the three scripts belong to no target by design.
+- ANM-167 to ANM-173 (`InterfaceModes.lean`) are `LEAN_CORE` in the ledger from this pass: the file was
+  compiled standalone (exit 0, standard axioms only) and is now built by `lake build` in `lean4`.
+- The level notes discussed below were deleted from main on 2027-01-01 (commit `10299db5b`); the link
+  to `../levels` no longer resolves in the tree. The corrections recorded in the table below stand as
+  the record of what was wrong in them.
+- ANM-191 to ANM-209 (added 2027-01-01, after this audit) are covered by audit 003 and by new records
+  in [the claim table](audit_001_correspondence.jsonl).

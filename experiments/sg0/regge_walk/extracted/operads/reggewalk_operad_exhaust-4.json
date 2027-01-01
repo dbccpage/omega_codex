@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+  "prompt_file": "reggewalk_prompt_rw038-main-inco.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-038",
+  "source": "expedition_ii/RW-038/record.json",
+  "name": "OP-EXHAUST",
+  "scope": "Bounded domain of sixteen Boolean assignments and rational 2x2 matrices.",
+  "evidence": "Exact enumeration establishes all Boolean CHSH values lie in {-2,2}.",
+  "open_obligations": "Bounded exhaustion is not universal impossibility beyond the declared model."
+}

@@ -1,0 +1,1131 @@
+{
+  "batch_id": "campaign-002b",
+  "seed_count": 64,
+  "closure_count": 80,
+  "rejected_seeds": {
+    "AdditiveCharacter": "missing-module: Mathlib.Tactic.Ring imported by SharedKernelAdditiveCharacter",
+    "AdmissionFloor": "missing-module: Mathlib.Data.Fintype.Prod imported by AdmissionFloor",
+    "AdsCftDualityImport": "missing-module: Mathlib.Tactic.Ring imported by AdsCftDualityImport",
+    "AdsHappyToyNotDualityGap": "missing-module: Mathlib.Tactic.Ring imported by AdsHappyToyNotDualityGap",
+    "AdsReggeAreaRtGap": "missing-module: Mathlib.Tactic.Ring imported by AdsReggeAreaRtGap",
+    "AdsRtFormulaImport": "missing-module: Mathlib.Tactic.Ring imported by AdsRtFormulaImport",
+    "Aleph.AlephExplanations.FoundationalCorrespondences": "stale-inventory: Aleph.AlephExplanations.FoundationalCorrespondences",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.106.Reach\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.25.Cost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.106.Reach\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.111.Rename\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.15.Compare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.111.Rename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.12.Carry\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.36.SecondStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.12.Carry\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.127.State\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.40.SeventhRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.127.State\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.128.Step\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.127.State\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.128.Step\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.146.Answers\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.10.FifthReach\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.146.Answers\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.15.Compare\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.106.Reach\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.15.Compare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.21.Contain\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.23.FourthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.21.Contain\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.25.Cost\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.128.Step\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.25.Cost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.48.Finite\u00bb": "missing-module: Mathlib.Tactic imported by Aleph.AlephExternal.\u00ab0.4.4.0.48.Finite\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.83.Order\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.92.Paths\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.83.Order\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.4.0.92.Paths\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.26.H3V7N5QFCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.4.0.92.Paths\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.0.EleventhCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.3.EleventhStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.0.EleventhCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.1.EleventhRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.0.EleventhCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.1.EleventhRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.10.FifthReach\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.9.FifthCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.10.FifthReach\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.11.FifthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.8.FifthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.11.FifthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.12.FifthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.21.FourthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.12.FifthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.13.FifthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.12.FifthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.13.FifthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.14.FourteenthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.17.FourteenthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.14.FourteenthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.15.FourteenthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.14.FourteenthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.15.FourteenthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.16.FourteenthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.63.ThirteenthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.16.FourteenthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.17.FourteenthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.16.FourteenthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.17.FourteenthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.18.FourthAnswers\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.20.FourthCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.18.FourthAnswers\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.19.FourthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.18.FourthAnswers\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.19.FourthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.2.EleventhState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.54.TenthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.2.EleventhState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.20.FourthCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.21.Contain\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.20.FourthCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.21.FourthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.19.FourthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.21.FourthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.22.FourthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.57.ThirdAnswers\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.22.FourthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.23.FourthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.22.FourthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.23.FourthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.24.H3V7N5QFAnswers\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.92.Paths\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.24.H3V7N5QFAnswers\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.26.H3V7N5QFCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.48.Finite\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.26.H3V7N5QFCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.27.NinthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.29.NinthReach\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.27.NinthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.28.NinthCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.32.NinthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.28.NinthCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.29.NinthReach\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.28.NinthCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.29.NinthReach\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.3.EleventhStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.2.EleventhState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.3.EleventhStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.30.NinthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.27.NinthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.30.NinthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.31.NinthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.111.Rename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.31.NinthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.32.NinthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.31.NinthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.32.NinthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.33.SecondAnswers\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.35.SecondRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.33.SecondAnswers\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.34.SecondCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.12.Carry\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.34.SecondCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.35.SecondRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.34.SecondCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.35.SecondRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.36.SecondStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.24.H3V7N5QFAnswers\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.36.SecondStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.37.SeventhCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.39.SeventhReach\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.37.SeventhCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.38.SeventhCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.42.SeventhStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.38.SeventhCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.39.SeventhReach\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.38.SeventhCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.39.SeventhReach\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.4.FifteenthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.7.FifteenthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.4.FifteenthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.40.SeventhRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.37.SeventhCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.40.SeventhRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.41.SeventhState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.50.SixthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.41.SeventhState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.42.SeventhStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.41.SeventhState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.42.SeventhStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.43.SixteenthCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.46.SixteenthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.43.SixteenthCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.44.SixteenthReach\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.43.SixteenthCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.44.SixteenthReach\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.45.SixteenthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.5.FifteenthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.45.SixteenthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.46.SixteenthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.45.SixteenthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.46.SixteenthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.47.SixthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.49.SixthReach\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.47.SixthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.48.SixthCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.52.SixthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.48.SixthCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.49.SixthReach\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.48.SixthCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.49.SixthReach\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.5.FifteenthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.4.FifteenthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.5.FifteenthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.50.SixthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.47.SixthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.50.SixthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.51.SixthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.11.FifthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.51.SixthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.52.SixthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.51.SixthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.52.SixthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.53.TenthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.56.TenthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.53.TenthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.54.TenthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.53.TenthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.54.TenthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.55.TenthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.30.NinthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.55.TenthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.56.TenthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.55.TenthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.56.TenthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.57.ThirdAnswers\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.60.ThirdRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.57.ThirdAnswers\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.58.Contain\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.61.ThirdStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.58.Contain\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.59.ThirdCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.58.Contain\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.59.ThirdCost\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.6.FifteenthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.15.FourteenthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.6.FifteenthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.60.ThirdRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.59.ThirdCost\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.60.ThirdRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.61.ThirdStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.33.SecondAnswers\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.61.ThirdStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.62.ThirteenthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.65.ThirteenthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.62.ThirteenthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.63.ThirteenthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.62.ThirteenthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.63.ThirteenthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.64.ThirteenthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.67.TwelfthRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.64.ThirteenthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.65.ThirteenthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.64.ThirteenthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.65.ThirteenthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.66.TwelfthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.69.TwelfthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.66.TwelfthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.67.TwelfthRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.66.TwelfthCompare\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.67.TwelfthRename\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.68.TwelfthState\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.1.EleventhRename\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.68.TwelfthState\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.69.TwelfthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.68.TwelfthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.69.TwelfthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.7.FifteenthStep\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.6.FifteenthState\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.7.FifteenthStep\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.70.Refusal\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.92.Paths\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.70.Refusal\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.8.FifthCompare\u00bb": "missing-module: AlephExternal.\u00ab0.4.4.0.146.Answers\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.8.FifthCompare\u00bb",
+    "Aleph.AlephExternal.\u00ab0.4.5.0.9.FifthCost\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.13.FifthStep\u00bb imported by Aleph.AlephExternal.\u00ab0.4.5.0.9.FifthCost\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.10.GenesisHottShadow\u00bb": "outside-own-collections: Tfqm.CellGrammar imported by Aleph.AlephExternal.\u00ab1.0.0.0.10.GenesisHottShadow\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.11.GenesisHottTruncation\u00bb": "outside-own-collections: Tfqm.PregenConstructive imported by Aleph.AlephExternal.\u00ab1.0.0.0.11.GenesisHottTruncation\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.12.GenesisNoReturn\u00bb": "missing-module: SecondRun.Run imported by Aleph.AlephExternal.\u00ab1.0.0.0.12.GenesisNoReturn\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.13.GenesisOngoingRefinement\u00bb": "missing-module: AlephExternal.\u00ab1.0.0.0.14.GenesisOngoingRename\u00bb imported by Aleph.AlephExternal.\u00ab1.0.0.0.13.GenesisOngoingRefinement\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.14.GenesisOngoingRename\u00bb": "missing-module: AlephExternal.\u00ab0.4.5.0.34.SecondCost\u00bb imported by Aleph.AlephExternal.\u00ab1.0.0.0.14.GenesisOngoingRename\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.15.GenesisProcessComparison\u00bb": "missing-module: Mathlib.Data.Fintype.Card imported by Aleph.AlephExternal.\u00ab1.0.0.0.15.GenesisProcessComparison\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.16.GenesisReplayRefinement\u00bb": "missing-module: SecondRun.Run imported by Aleph.AlephExternal.\u00ab1.0.0.0.16.GenesisReplayRefinement\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.20.PregenesisLiftChecklist\u00bb": "missing-module: Mathlib.Tactic imported by Aleph.AlephExternal.\u00ab1.0.0.0.20.PregenesisLiftChecklist\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.21.PregenesisPresentationLift\u00bb": "missing-module: Mathlib.Logic.Function.Basic imported by Aleph.AlephExternal.\u00ab1.0.0.0.21.PregenesisPresentationLift\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.22.PromptGenesisImplementation\u00bb": "outside-own-collections: Tfqm.LggrFiniteResults imported by Aleph.AlephExternal.\u00ab1.0.0.0.22.PromptGenesisImplementation\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.23.ProtectedAnswerTransport\u00bb": "outside-own-collections: Tfqm.OldImageInjective imported by Aleph.AlephExternal.\u00ab1.0.0.0.23.ProtectedAnswerTransport\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.26.SixOperations\u00bb": "missing-module: Mathlib.Data.Fintype.Basic imported by Aleph.AlephExternal.\u00ab1.0.0.0.26.SixOperations\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.27.SnCarrierPfp\u00bb": "missing-module: Mathlib.Tactic.Ring imported by Aleph.AlephExternal.\u00ab1.0.0.0.27.SnCarrierPfp\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.33.WdpBridgeObligations\u00bb": "missing-module: Mathlib.Tactic.NormNum imported by Aleph.AlephExternal.\u00ab1.0.0.0.33.WdpBridgeObligations\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.34.WdpDiagnosticRouting\u00bb": "missing-module: Mathlib.Data.Fintype.Prod imported by Aleph.AlephExternal.\u00ab1.0.0.0.34.WdpDiagnosticRouting\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.5.GenesisCarrierBridge\u00bb": "missing-module: Derivation.Basic imported by Aleph.AlephExternal.\u00ab1.0.0.0.5.GenesisCarrierBridge\u00bb",
+    "Aleph.AlephExternal.\u00ab1.0.0.0.6.GenesisDemandPolicy\u00bb": "missing-module: Mathlib.Data.List.Range imported by Aleph.AlephExternal.\u00ab1.0.0.0.6.GenesisDemandPolicy\u00bb",
+    "Aleph.AlephPhysics": "missing-module: WitnessedDifference.RelatedFamily2Groupoid imported by Aleph.\u00ab1.1.0.0.114.LocalGlobalObstructionSchema\u00bb",
+    "Aleph.Core": "missing-module: WitnessedDifference.RelatedFamily2Groupoid imported by Aleph.\u00ab1.1.0.0.114.LocalGlobalObstructionSchema\u00bb",
+    "Aleph.Discovery.AlephBridge": "outside-own-collections: ProjectionObstruction.OperatorNorm.SchattenOrthogonal imported by Aleph.Discovery.AlephBridge",
+    "Aleph.Discovery.Gs003CoordinateL1": "missing-module: Mathlib.Data.Real.Basic imported by Aleph.Discovery.Gs003CoordinateL1",
+    "Aleph.Discovery.LpGeneralCertificate": "missing-module: L1ObstructionFramework.LpCochains imported by Aleph.Discovery.LpGeneralCertificate",
+    "Aleph.Discovery.ProjectionObstruction": "outside-own-collections: ProjectionObstruction.Presheaf.StrictCompletion imported by Aleph.Discovery.ProjectionObstruction",
+    "Aleph.Discovery.ProjectionObstruction.AxiomAudit": "outside-own-collections: ProjectionObstruction.HigherCell.Theorem42Isolation imported by Aleph.Discovery.ProjectionObstruction.AxiomAudit",
+    "Aleph.Discovery.ProjectionObstruction.CertificateCountermodels": "outside-own-collections: ProjectionObstruction.DualWitness.GeneralCertificate imported by Aleph.Discovery.ProjectionObstruction.CertificateCountermodels",
+    "Aleph.Discovery.ProjectionObstruction.CombinatorialCertificates": "outside-own-collections: ProjectionObstruction.DualWitness.LinearCertificates imported by Aleph.Discovery.ProjectionObstruction.CombinatorialCertificates",
+    "Aleph.Discovery.ProjectionObstruction.CurvatureCochain": "outside-own-collections: ProjectionObstruction.Curvature.ReggeBianchi imported by Aleph.Discovery.ProjectionObstruction.CurvatureCochain",
+    "Aleph.Discovery.ProjectionObstruction.Duhamel": "outside-own-collections: ProjectionObstruction.CAQD.Core imported by Aleph.Discovery.ProjectionObstruction.Duhamel",
+    "Aleph.Discovery.ProjectionObstruction.ErrorBound": "outside-own-collections: ProjectionObstruction.CAQD.LocalDecomposition imported by Aleph.Discovery.ProjectionObstruction.ErrorBound",
+    "Aleph.Discovery.ProjectionObstruction.FiberDynamicsCongruence": "outside-own-collections: ProjectionObstruction.Factorization.ProjectionFactor.Fibers.ProjectionFiberPrimitiveDifference imported by Aleph.Discovery.ProjectionObstruction.FiberDynamicsCongruence",
+    "Aleph.Discovery.ProjectionObstruction.FiberQuotientEquivalence": "outside-own-collections: ProjectionObstruction.Factorization.ProjectionFactor.Fibers.ProjectionFiberPrimitiveDifference imported by Aleph.Discovery.ProjectionObstruction.FiberQuotientEquivalence",
+    "Aleph.Discovery.ProjectionObstruction.GeneralCertificate": "outside-own-collections: ProjectionObstruction.DualWitness.ZeroGap imported by Aleph.Discovery.ProjectionObstruction.GeneralCertificate",
+    "Aleph.Discovery.ProjectionObstruction.GroupPlaquetteHolonomy": "missing-module: WitnessedDifference.ChordSquareRepairPrice imported by Aleph.Discovery.ProjectionObstruction.GroupPlaquetteHolonomy",
+    "Aleph.Discovery.ProjectionObstruction.IsingBond": "outside-own-collections: ProjectionObstruction.Factorization.ShortTimeJets imported by Aleph.Discovery.ProjectionObstruction.IsingBond",
+    "Aleph.Discovery.ProjectionObstruction.LocalDecomposition": "outside-own-collections: ProjectionObstruction.CAQD.Duhamel imported by Aleph.Discovery.ProjectionObstruction.LocalDecomposition",
+    "Aleph.Discovery.ProjectionObstruction.ProjectionEscapeResidual": "outside-own-collections: ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core imported by Aleph.Discovery.ProjectionObstruction.ProjectionEscapeResidual",
+    "Aleph.Discovery.ProjectionObstruction.ProjectionFiberPrimitiveDifference": "outside-own-collections: ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core imported by Aleph.Discovery.ProjectionObstruction.ProjectionFiberPrimitiveDifference",
+    "Aleph.Discovery.ProjectionObstruction.SelectedProjectedMap": "outside-own-collections: ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core imported by Aleph.Discovery.ProjectionObstruction.SelectedProjectedMap",
+    "Aleph.Discovery.ProjectionObstruction.ShortTimeRate": "outside-own-collections: ProjectionObstruction.CAQD.ErrorBound imported by Aleph.Discovery.ProjectionObstruction.ShortTimeRate",
+    "Aleph.Discovery.ProjectionObstruction.Theorem41Idempotence": "outside-own-collections: ProjectionObstruction.HigherCell.Core imported by Aleph.Discovery.ProjectionObstruction.Theorem41Idempotence",
+    "Aleph.Discovery.ProjectionObstruction.Theorem42Isolation": "outside-own-collections: ProjectionObstruction.HigherCell.Theorem41Idempotence imported by Aleph.Discovery.ProjectionObstruction.Theorem42Isolation",
+    "Aleph.Discovery.ProjectionObstruction.TwoMarkReport": "outside-own-collections: ProjectionObstruction.Factorization.AuthorizationBoundary.TwoMarkCoboundary imported by Aleph.Discovery.ProjectionObstruction.TwoMarkReport",
+    "Aleph.Discovery.ProjectionObstruction.UniqueDescendedDynamics": "outside-own-collections: ProjectionObstruction.Factorization.ProjectionFactor.Fibers.SelectedProjectedMap imported by Aleph.Discovery.ProjectionObstruction.UniqueDescendedDynamics",
+    "Aleph.Discovery.ProjectionObstruction.WeakDuality": "outside-own-collections: ProjectionObstruction.DualWitness.DiscreteLinearSystem imported by Aleph.Discovery.ProjectionObstruction.WeakDuality",
+    "Aleph.Discovery.ProjectionObstruction.ZeroGap": "outside-own-collections: ProjectionObstruction.DualWitness.DiscreteLinearSystem imported by Aleph.Discovery.ProjectionObstruction.ZeroGap",
+    "Aleph.Discovery.WdpBatch5": "missing-module: WitnessedDifference.Core imported by Aleph.Discovery.WdpBatch5",
+    "Aleph.PhysicsAscent": "missing-module: WitnessedDifference.RelatedFamily2Groupoid imported by Aleph.\u00ab1.1.0.0.114.LocalGlobalObstructionSchema\u00bb",
+    "Aleph.RationalQubitCarrier": "missing-module: WitnessedDifference.FiniteStateEffectReadout imported by Aleph.RationalQubitCarrier",
+    "Aleph.Sciences": "stale-inventory: Aleph.Sciences",
+    "Aleph.Sciences.AnyonRibbonRacahGauge": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.AnyonRibbonRacahGauge",
+    "Aleph.Sciences.BooleanValuationVsSimplex": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.BooleanValuationVsSimplex",
+    "Aleph.Sciences.BornGaussianFrameRays": "missing-module: AlephExternal.Sciences.Physics.Quantum.BornGaussianRationalFrameObstruction imported by Aleph.Sciences.BornGaussianFrameRays",
+    "Aleph.Sciences.BornGaussianParallelogramRigidity": "missing-module: AlephExternal.Sciences.Physics.Quantum.BornGaussianTomographyReduction imported by Aleph.Sciences.BornGaussianParallelogramRigidity",
+    "Aleph.Sciences.BornGaussianRationalFrameObstruction": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.BornGaussianRationalFrameObstruction",
+    "Aleph.Sciences.BornGaussianRationalNoColouring": "missing-module: AlephExternal.Sciences.Physics.Quantum.BornGaussianRationalFrameObstruction imported by Aleph.Sciences.BornGaussianRationalNoColouring",
+    "Aleph.Sciences.BornGaussianTomographyReduction": "missing-module: Mathlib.Tactic.LinearCombination imported by Aleph.Sciences.BornGaussianTomographyReduction",
+    "Aleph.Sciences.BornHermitianCarrier": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.BornHermitianCarrier",
+    "Aleph.Sciences.BornHermitianTraceRepresentation": "missing-module: Mathlib.Tactic.Module imported by BornLinearExtension",
+    "Aleph.Sciences.CHSHNormAdmission": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.CHSHNormAdmission",
+    "Aleph.Sciences.CarrierTests": "missing-module: Imported.LegacyTopLevel.TowerZeta imported by ShadowBoundary",
+    "Aleph.Sciences.CausalPriceList": "missing-module: Aleph.Sciences.Quantum.GroupParameter imported by Aleph.Sciences.CausalPriceList",
+    "Aleph.Sciences.ColorTwinCoverage": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.ColorTwinCoverage",
+    "Aleph.Sciences.ConfK5TorsionReadings": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.ConfK5TorsionReadings",
+    "Aleph.Sciences.ContinuumDerivationSpine": "missing-module: AlephExternal.Sciences.Physics.Quantum.GleasonContinuumDevelopment imported by Aleph.Sciences.ContinuumDerivationSpine",
+    "Aleph.Sciences.ContinuumVolumeInterfaceInventory": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.ContinuumVolumeInterfaceInventory",
+    "Aleph.Sciences.DiquarkAntitripletChannel": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.DiquarkAntitripletChannel",
+    "Aleph.Sciences.EvaluatorControls": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.EvaluatorControls",
+    "Aleph.Sciences.FermionSignAll": "missing-module: AlephExternal.Sciences.Physics.Quantum.FermionSign.FoliatedFracton2Gauge imported by Aleph.Sciences.FermionSignAll",
+    "Aleph.Sciences.FermionSignHubbardProtected": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FermionSignHubbardProtected",
+    "Aleph.Sciences.FermionSignImaginaryMuRealDet": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.FermionSignImaginaryMuRealDet",
+    "Aleph.Sciences.FermionSignLatticeAnomalyInflow": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.FermionSignLatticeAnomalyInflow",
+    "Aleph.Sciences.FermionSignLatticeWessZuminoSusy": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FermionSignLatticeWessZuminoSusy",
+    "Aleph.Sciences.FermionSignQcdChemicalPotentialDet": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FermionSignQcdChemicalPotentialDet",
+    "Aleph.Sciences.FermionSignSu2AdjointRealDet": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FermionSignSu2AdjointRealDet",
+    "Aleph.Sciences.FermionSignU1WilsonAction": "missing-module: Mathlib.Data.ZMod.Basic imported by Aleph.Sciences.FermionSignU1WilsonAction",
+    "Aleph.Sciences.FermionSignWilsonDiracGamma5": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FermionSignWilsonDiracGamma5",
+    "Aleph.Sciences.FiniteGroupoidConvolutionAlgebra": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FiniteGroupoidConvolutionAlgebra",
+    "Aleph.Sciences.FiniteHilbertBoundary": "missing-module: AlephExternal.Sciences.Physics.Quantum.BornPairingBoundary imported by Aleph.Sciences.FiniteHilbertBoundary",
+    "Aleph.Sciences.FiniteQcdColorWilsonLoops": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FiniteQcdColorWilsonLoops",
+    "Aleph.Sciences.FiniteQedElectroweakShadow": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FiniteQedElectroweakShadow",
+    "Aleph.Sciences.FoliatedFracton2Gauge": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FoliatedFracton2Gauge",
+    "Aleph.Sciences.GaugeActionFoundationChecks": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeActionFoundationChecks",
+    "Aleph.Sciences.GaugeActionInteractionChecks": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.GaugeActionInteractionChecks",
+    "Aleph.Sciences.GaugeBlackHoleRegularityObstructions": "missing-module: Mathlib imported by Aleph.Sciences.GaugeBlackHoleRegularityObstructions",
+    "Aleph.Sciences.GaugeCalibrationAppendixChecks": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeCalibrationAppendixChecks",
+    "Aleph.Sciences.GaugeChargePhaseDescent": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.GaugeChargePhaseDescent",
+    "Aleph.Sciences.GaugeConnectionMetricChoices": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.GaugeConnectionMetricChoices",
+    "Aleph.Sciences.GaugeCosmologyWorldlineObstructions": "missing-module: Mathlib.Topology.Order.Compact imported by Aleph.Sciences.GaugeCosmologyWorldlineObstructions",
+    "Aleph.Sciences.GaugeDarkSectorObstructions": "missing-module: Mathlib.Topology.LocallyConstant.Basic imported by Aleph.Sciences.GaugeDarkSectorObstructions",
+    "Aleph.Sciences.GaugeDeterminantInformationLoss": "missing-module: Mathlib.Tactic.NormNum imported by Aleph.Sciences.GaugeDeterminantInformationLoss",
+    "Aleph.Sciences.GaugeFiveSphereObstructions": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeFiveSphereObstructions",
+    "Aleph.Sciences.GaugeFlavorPhaseObstructions": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeFlavorPhaseObstructions",
+    "Aleph.Sciences.GaugeFormalBayesChecks": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeFormalBayesChecks",
+    "Aleph.Sciences.GaugeFoundationChecks": "missing-module: Mathlib.Topology.Homotopy.Basic imported by Aleph.Sciences.GaugeFoundationChecks",
+    "Aleph.Sciences.GaugeGravityMeasurementObstructions": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.GaugeGravityMeasurementObstructions",
+    "Aleph.Sciences.GaugeGroupGravityChecks": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeGroupGravityChecks",
+    "Aleph.Sciences.GaugeIntroductionChecks": "missing-module: Mathlib.Tactic.NormNum imported by Aleph.Sciences.GaugeIntroductionChecks",
+    "Aleph.Sciences.GaugeNeutrinoModeObstructions": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeNeutrinoModeObstructions",
+    "Aleph.Sciences.GaugePhaseInformationLoss": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugePhaseInformationLoss",
+    "Aleph.Sciences.GaugePrequantizationChecks": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.GaugePrequantizationChecks",
+    "Aleph.Sciences.GaugeRegularizationAnomalyObstructions": "missing-module: Mathlib imported by Aleph.Sciences.GaugeRegularizationAnomalyObstructions",
+    "Aleph.Sciences.GaugeRenormalizationPredictionObstructions": "missing-module: Mathlib.Tactic.FinCases imported by Aleph.Sciences.GaugeRenormalizationPredictionObstructions",
+    "Aleph.Sciences.GaugeRightActionEquivariance": "missing-module: Mathlib.Tactic.NormNum imported by Aleph.Sciences.GaugeRightActionEquivariance",
+    "Aleph.Sciences.GaugeSpectralDeterminantObstruction": "missing-module: Mathlib.Tactic.NormNum imported by Aleph.Sciences.GaugeSpectralDeterminantObstruction",
+    "Aleph.Sciences.GaugeSpectralFoundationChecks": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.GaugeSpectralFoundationChecks",
+    "Aleph.Sciences.GaugeSpectralReductionObstructions": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeSpectralReductionObstructions",
+    "Aleph.Sciences.GaugeTorsionQuadraticObstruction": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeTorsionQuadraticObstruction",
+    "Aleph.Sciences.GaugeTorsorOriginObstruction": "missing-module: Mathlib.Algebra.Torsor.Basic imported by Aleph.Sciences.GaugeTorsorOriginObstruction",
+    "Aleph.Sciences.GaugeTorusSpectralChecks": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeTorusSpectralChecks",
+    "Aleph.Sciences.GleasonBornCompletion": "missing-module: Mathlib.Topology.Instances.Matrix imported by Aleph.Sciences.GleasonBornCompletion",
+    "Aleph.Sciences.GleasonContinuumDevelopment": "missing-module: AlephExternal.Sciences.Physics.Quantum.GleasonContinuumShadow imported by Aleph.Sciences.GleasonContinuumDevelopment",
+    "Aleph.Sciences.GleasonContinuumShadow": "missing-module: Mathlib.Topology.Instances.Matrix imported by GleasonBornCompletion",
+    "Aleph.Sciences.GravityProxyVsReggeSum": "missing-module: Aleph.Sciences.Relativity.FiniteQFTAndGravity imported by Aleph.Sciences.GravityProxyVsReggeSum",
+    "Aleph.Sciences.HWFullThread": "missing-module: AlephExternal.Sciences.Physics.Quantum.HWThread imported by Aleph.Sciences.HWFullThread",
+    "Aleph.Sciences.HilbertWalkAll": "missing-module: AlephExternal.Sciences.Physics.Quantum.U1SelectorBoundary imported by Aleph.Sciences.HilbertWalkAll",
+    "Aleph.Sciences.HilbertWalkCircle": "missing-module: AlephExternal.Sciences.Physics.Quantum.U1SelectorBoundary imported by Aleph.Sciences.HilbertWalkCircle",
+    "Aleph.Sciences.HilbertWalkGleason": "missing-module: AlephExternal.Sciences.Physics.Quantum.BornPairingBoundary imported by Aleph.Sciences.HilbertWalkGleason",
+    "Aleph.Sciences.HilbertWalkGleasonExtras": "missing-module: AlephExternal.Sciences.Physics.Quantum.HilbertWalkGleason imported by Aleph.Sciences.HilbertWalkGleasonExtras",
+    "Aleph.Sciences.HilbertWalkGleasonExtrasDropOne": "missing-module: AlephExternal.Sciences.Physics.Quantum.HilbertWalkGleasonExtras imported by Aleph.Sciences.HilbertWalkGleasonExtrasDropOne",
+    "Aleph.Sciences.HilbertWalkGleasonFinish": "missing-module: AlephExternal.Sciences.Physics.Quantum.HilbertWalkGleasonExtrasDropOne imported by Aleph.Sciences.HilbertWalkGleasonFinish",
+    "Aleph.Sciences.IntervalMeasurementEvidence": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.IntervalMeasurementEvidence",
+    "Aleph.Sciences.JordanQubit.CatalogueApplications": "missing-module: AlephExternal.Sciences.Physics.Quantum.JordanQubit.SupportedJordanCatalogue imported by Aleph.Sciences.JordanQubit.CatalogueApplications",
+    "Aleph.Sciences.JordanQubit.CatalogueGeometry": "missing-module: ReconstructionGeometry imported by Aleph.Sciences.JordanQubit.CatalogueGeometry",
+    "Aleph.Sciences.JordanQubit.ClassicalModel": "missing-module: Mathlib.Analysis.Convex.StdSimplex imported by Aleph.Sciences.JordanQubit.ClassicalModel",
+    "Aleph.Sciences.JordanQubit.ConcreteJordanProducts": "missing-module: ReconstructionArithmetic imported by Aleph.Sciences.JordanQubit.ConcreteJordanProducts",
+    "Aleph.Sciences.JordanQubit.JordanConeSquares": "missing-module: AlephExternal.Sciences.Physics.Quantum.JordanQubit.ConcreteJordanProducts imported by Aleph.Sciences.JordanQubit.JordanConeSquares",
+    "Aleph.Sciences.JordanQubit.QubitModel": "missing-module: AlephExternal.Sciences.Physics.Quantum.JordanQubit.CatalogueGeometry imported by Aleph.Sciences.JordanQubit.QubitModel",
+    "Aleph.Sciences.JordanQubit.SupportedJordanCatalogue": "missing-module: AlephExternal.Sciences.Physics.Quantum.JordanQubit.QubitModel imported by Aleph.Sciences.JordanQubit.SupportedJordanCatalogue",
+    "Aleph.Sciences.LatticeDiracDoubling": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.LatticeDiracDoubling",
+    "Aleph.Sciences.MajoranaCliffordParity": "missing-module: Mathlib.Tactic imported by Aleph.Sciences.MajoranaCliffordParity",
+    "Aleph.Sciences.MesonColorChannels": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.MesonColorChannels",
+    "Aleph.Sciences.PatchInterval": "stale-inventory: Aleph.Sciences.PatchInterval",
+    "Aleph.Sciences.PromptBornBoundaries": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.PromptBornBoundaries",
+    "Aleph.Sciences.PromptBoundaries": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.PromptBoundaries",
+    "Aleph.Sciences.PromptPhaseScope": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.PromptPhaseScope",
+    "Aleph.Sciences.PromptResources": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.PromptResources",
+    "Aleph.Sciences.QcSelfObstruction": "missing-module: Mathlib.Tactic.Positivity imported by QcRepairQueue",
+    "Aleph.Sciences.QuantumReadouts": "missing-module: Aleph.Sciences.Quantum.DerivationDagQMClosure imported by Aleph.Sciences.QuantumReadouts",
+    "Aleph.Sciences.QuaternionQ8GaugeShadow": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.QuaternionQ8GaugeShadow",
+    "Aleph.Sciences.QuaternionQ8InSU2": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.QuaternionQ8InSU2",
+    "Aleph.Sciences.RationalQubitCarrier": "missing-module: WitnessedDifference.FiniteStateEffectReadout imported by Aleph.Sciences.RationalQubitCarrier",
+    "Aleph.Sciences.RibbonCategoryCatalog": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.RibbonCategoryCatalog",
+    "Aleph.Sciences.Su3GribovDiamond": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.Su3GribovDiamond",
+    "Aleph.Sciences.TetronHomology": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.TetronHomology",
+    "Aleph.Sciences.U1PhaseSynthesis": "missing-module: Mathlib.Tactic.Ring imported by U1PythagoreanObstruction",
+    "Aleph.Sciences.WeightedFlipChannel": "missing-module: AlephExternal.Sciences.Physics.Quantum.RationalQubitCarrier imported by Aleph.Sciences.WeightedFlipChannel",
+    "Aleph.Sciences.WilsonSpeciesCount": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.WilsonSpeciesCount",
+    "Aleph.Sciences.WorldWGOCSealedRefusal": "missing-module: AlephExternal.Sciences.Physics.Quantum.WorldReconstructionRetraction imported by Aleph.Sciences.WorldWGOCSealedRefusal",
+    "Aleph.Sciences2.AmplitudeBridge": "missing-module: Aleph.Sciences.Quantum.AmplitudeBridge imported by Aleph.Sciences2.AmplitudeBridge",
+    "Aleph.Sciences2.BfLinkedFluxBraiding": "missing-module: Aleph.Sciences.Quantum.FermionSign.BfLinkedFluxBraiding imported by Aleph.Sciences2.BfLinkedFluxBraiding",
+    "Aleph.Sciences2.BornGaussianFrameRays": "missing-module: Mathlib.Tactic.Ring imported by BornGaussianRationalFrameObstruction",
+    "Aleph.Sciences2.BornGaussianRationalFrameObstruction": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.BornGaussianRationalFrameObstruction",
+    "Aleph.Sciences2.BornGaussianTomographyReduction": "missing-module: Mathlib.Tactic.LinearCombination imported by Aleph.Sciences2.BornGaussianTomographyReduction",
+    "Aleph.Sciences2.BornHermitianCarrier": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.BornHermitianCarrier",
+    "Aleph.Sciences2.BoxReggeAction": "missing-module: Aleph.Sciences.Relativity.BoxReggeAction imported by Aleph.Sciences2.BoxReggeAction",
+    "Aleph.Sciences2.BoxSubdivision": "missing-module: Aleph.Sciences.Relativity.BoxSubdivision imported by Aleph.Sciences2.BoxSubdivision",
+    "Aleph.Sciences2.BuildabilitySetS": "missing-module: Aleph.Sciences.Quantum.BuildabilitySetS imported by Aleph.Sciences2.BuildabilitySetS",
+    "Aleph.Sciences2.CabelloVertexData": "missing-module: Aleph.Sciences.Quantum.CabelloVertexData imported by Aleph.Sciences2.CabelloVertexData",
+    "Aleph.Sciences2.CarrierTests": "missing-module: Imported.LegacyTopLevel.TowerZeta imported by ShadowBoundary",
+    "Aleph.Sciences2.CausalPriceList": "missing-module: Aleph.Sciences.Quantum.GroupParameter imported by Aleph.Sciences.CausalPriceList",
+    "Aleph.Sciences2.ChiralSuperconductorCore": "missing-module: Aleph.Sciences.Quantum.ChiralSuperconductorCore imported by Aleph.Sciences2.ChiralSuperconductorCore",
+    "Aleph.Sciences2.ComponentQuantum": "missing-module: Aleph.Sciences.Quantum.ComponentQuantum imported by Aleph.Sciences2.ComponentQuantum",
+    "Aleph.Sciences2.ContextualityThresholds": "missing-module: Aleph.Sciences.Quantum.ContextualityThresholds imported by Aleph.Sciences2.ContextualityThresholds",
+    "Aleph.Sciences2.ContinuousTimeLocalityLimit": "missing-module: Aleph.Sciences.Quantum.ContinuousTimeLocalityLimit imported by Aleph.Sciences2.ContinuousTimeLocalityLimit",
+    "Aleph.Sciences2.ContinuumLiftBoundary": "missing-module: Aleph.Sciences.Quantum.ContinuumLiftBoundary imported by Aleph.Sciences2.ContinuumLiftBoundary",
+    "Aleph.Sciences2.Core": "missing-module: Aleph.Sciences.Quantum.Majorana.Core imported by Aleph.Sciences2.Core",
+    "Aleph.Sciences2.CptpChannelsStinespring": "missing-module: Aleph.Sciences.Quantum.CptpChannelsStinespring imported by Aleph.Sciences2.CptpChannelsStinespring",
+    "Aleph.Sciences2.DerivationDagQMClosure": "missing-module: Aleph.Sciences.Quantum.DerivationDagQMClosure imported by Aleph.Sciences2.DerivationDagQMClosure",
+    "Aleph.Sciences2.DiscreteDynamicsStone": "missing-module: Aleph.Sciences.Quantum.DiscreteDynamicsStone imported by Aleph.Sciences2.DiscreteDynamicsStone",
+    "Aleph.Sciences2.DynamicsDichotomy": "missing-module: Aleph.Sciences.Quantum.DynamicsDichotomy imported by Aleph.Sciences2.DynamicsDichotomy",
+    "Aleph.Sciences2.EmbeddingRelativity": "missing-module: Aleph.Sciences.Quantum.EmbeddingRelativity imported by Aleph.Sciences2.EmbeddingRelativity",
+    "Aleph.Sciences2.EntropyDefs": "missing-module: Aleph.Sciences.Quantum.EntropyDefs imported by Aleph.Sciences2.EntropyDefs",
+    "Aleph.Sciences2.ExactWitnesses": "missing-module: Aleph.Sciences.Quantum.Majorana.ExactWitnesses imported by Aleph.Sciences2.ExactWitnesses",
+    "Aleph.Sciences2.FermionGinCore": "missing-module: Aleph.Sciences.Quantum.FermionGinCore imported by Aleph.Sciences2.FermionGinCore",
+    "Aleph.Sciences2.FermionSignAll": "missing-module: Mathlib.Tactic.Ring imported by FoliatedFracton2Gauge",
+    "Aleph.Sciences2.FermionSignCore": "missing-module: Aleph.Sciences.Quantum.FermionSign.FermionSignCore imported by Aleph.Sciences2.FermionSignCore",
+    "Aleph.Sciences2.FermionSignOrbits": "missing-module: Aleph.Sciences.Quantum.FermionSign.FermionSignOrbits imported by Aleph.Sciences2.FermionSignOrbits",
+    "Aleph.Sciences2.FermionSignThetaTermComplexWeight": "missing-module: Aleph.Sciences.Quantum.FermionSign.FermionSignThetaTermComplexWeight imported by Aleph.Sciences2.FermionSignThetaTermComplexWeight",
+    "Aleph.Sciences2.FiniteOperationalClosureContract": "missing-module: Aleph.Sciences.Quantum.FiniteOperationalClosureContract imported by Aleph.Sciences2.FiniteOperationalClosureContract",
+    "Aleph.Sciences2.FiniteQFTAndGravity": "missing-module: Aleph.Sciences.Relativity.FiniteQFTAndGravity imported by Aleph.Sciences2.FiniteQFTAndGravity",
+    "Aleph.Sciences2.FiniteQM": "missing-module: Aleph.Sciences.Quantum.FiniteQM imported by Aleph.Sciences2.FiniteQM",
+    "Aleph.Sciences2.FoliatedFracton2Gauge": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.FoliatedFracton2Gauge",
+    "Aleph.Sciences2.GaugeAuthorForcingCore": "missing-module: Aleph.Sciences.Quantum.Gauge.GaugeAuthorForcingCore imported by Aleph.Sciences2.GaugeAuthorForcingCore",
+    "Aleph.Sciences2.GaugeDarkSectorObstructions": "missing-module: Mathlib.Topology.LocallyConstant.Basic imported by Aleph.Sciences.GaugeDarkSectorObstructions",
+    "Aleph.Sciences2.GaugeFormalBayesChecks": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeFormalBayesChecks",
+    "Aleph.Sciences2.GaugeNeutrinoModeObstructions": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.GaugeNeutrinoModeObstructions",
+    "Aleph.Sciences2.GinAndKitaev": "missing-module: Aleph.Sciences.Quantum.Majorana.GinAndKitaev imported by Aleph.Sciences2.GinAndKitaev",
+    "Aleph.Sciences2.GleasonBornCompletion": "missing-module: Mathlib.Topology.Instances.Matrix imported by Aleph.Sciences.GleasonBornCompletion",
+    "Aleph.Sciences2.GleasonContinuumDevelopment": "missing-module: Mathlib.Topology.Instances.Matrix imported by GleasonBornCompletion",
+    "Aleph.Sciences2.GleasonContinuumShadow": "missing-module: Mathlib.Topology.Instances.Matrix imported by GleasonBornCompletion",
+    "Aleph.Sciences2.GleasonRationalPlane": "missing-module: Aleph.Sciences.Quantum.GleasonRationalPlane imported by Aleph.Sciences2.GleasonRationalPlane",
+    "Aleph.Sciences2.GravityProxyVsReggeSum": "missing-module: Mathlib.Tactic imported by Aleph.Sciences2.GravityProxyVsReggeSum",
+    "Aleph.Sciences2.GroupParameter": "missing-module: Aleph.Sciences.Quantum.GroupParameter imported by Aleph.Sciences2.GroupParameter",
+    "Aleph.Sciences2.HappyMincut": "stale-inventory: Aleph.Sciences2.HappyMincut",
+    "Aleph.Sciences2.HeisenbergRepresentationUniqueness": "missing-module: Aleph.Sciences.Quantum.HeisenbergRepresentationUniqueness imported by Aleph.Sciences2.HeisenbergRepresentationUniqueness",
+    "Aleph.Sciences2.HigherDimConductorBounds": "missing-module: Aleph.Sciences.Quantum.HigherDimConductorBounds imported by Aleph.Sciences2.HigherDimConductorBounds",
+    "Aleph.Sciences2.JordanQubit.CatalogueApplications": "missing-module: SupportedJordanCatalogue imported by Aleph.Sciences2.JordanQubit.CatalogueApplications",
+    "Aleph.Sciences2.JordanQubit.CatalogueGeometry": "missing-module: ReconstructionGeometry imported by Aleph.Sciences.JordanQubit.CatalogueGeometry",
+    "Aleph.Sciences2.JordanQubit.ClassicalModel": "missing-module: Mathlib.Analysis.Convex.StdSimplex imported by Aleph.Sciences2.JordanQubit.ClassicalModel",
+    "Aleph.Sciences2.JordanQubit.ConcreteJordanProducts": "missing-module: ReconstructionArithmetic imported by Aleph.Sciences.JordanQubit.ConcreteJordanProducts",
+    "Aleph.Sciences2.JordanQubit.JordanConeSquares": "missing-module: ConcreteJordanProducts imported by Aleph.Sciences2.JordanQubit.JordanConeSquares",
+    "Aleph.Sciences2.JordanQubit.QubitModel": "missing-module: CatalogueGeometry imported by Aleph.Sciences2.JordanQubit.QubitModel",
+    "Aleph.Sciences2.JordanQubit.SupportedJordanCatalogue": "missing-module: QubitModel imported by Aleph.Sciences2.JordanQubit.SupportedJordanCatalogue",
+    "Aleph.Sciences2.KitaevSectorBlock": "missing-module: Aleph.Sciences.Quantum.FermionSign.KitaevSectorBlock imported by Aleph.Sciences2.KitaevSectorBlock",
+    "Aleph.Sciences2.L1ResidualSectorWeights": "missing-module: Aleph.Sciences.Quantum.L1ResidualSectorWeights imported by Aleph.Sciences2.L1ResidualSectorWeights",
+    "Aleph.Sciences2.LatticeGaugeManybodyBenchmark": "missing-module: Aleph.Sciences.Quantum.LatticeGaugeManybodyBenchmark imported by Aleph.Sciences2.LatticeGaugeManybodyBenchmark",
+    "Aleph.Sciences2.LaughlinRootAmbiguity": "missing-module: Aleph.Sciences.Quantum.FermionSign.LaughlinRootAmbiguity imported by Aleph.Sciences2.LaughlinRootAmbiguity",
+    "Aleph.Sciences2.MeronCharacter": "missing-module: Aleph.Sciences.Quantum.FermionSign.MeronCharacter imported by Aleph.Sciences2.MeronCharacter",
+    "Aleph.Sciences2.MeronClusterInvolution": "missing-module: Aleph.Sciences.Quantum.FermionSign.MeronClusterInvolution imported by Aleph.Sciences2.MeronClusterInvolution",
+    "Aleph.Sciences2.NoSignallingCore": "missing-module: Aleph.Sciences.Quantum.NoSignallingCore imported by Aleph.Sciences2.NoSignallingCore",
+    "Aleph.Sciences2.OperationalAxiomSelection": "missing-module: Aleph.Sciences.Quantum.OperationalAxiomSelection imported by Aleph.Sciences2.OperationalAxiomSelection",
+    "Aleph.Sciences2.PatchInterval": "stale-inventory: Aleph.Sciences2.PatchInterval",
+    "Aleph.Sciences2.PrimToQmSelection": "missing-module: Aleph.Sciences.Quantum.PrimToQmSelection imported by Aleph.Sciences2.PrimToQmSelection",
+    "Aleph.Sciences2.PromptPhaseScope": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.PromptPhaseScope",
+    "Aleph.Sciences2.PromptResources": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.PromptResources",
+    "Aleph.Sciences2.QcLimitsSchedules": "missing-module: Aleph.Sciences.Quantum.Majorana.QcLimitsSchedules imported by Aleph.Sciences2.QcLimitsSchedules",
+    "Aleph.Sciences2.QuantumReadouts": "missing-module: Aleph.Sciences.Quantum.QuantumReadouts imported by Aleph.Sciences2.QuantumReadouts",
+    "Aleph.Sciences2.RationalQubitCarrier": "missing-module: Imported.WitnessedDifference.WitnessedDifference.FiniteHermitianization imported by FiniteStateEffectReadout",
+    "Aleph.Sciences2.RaveraDfmFiniteToContinuum": "missing-module: Aleph.Sciences.Quantum.Gauge.RaveraDfmFiniteToContinuum imported by Aleph.Sciences2.RaveraDfmFiniteToContinuum",
+    "Aleph.Sciences2.ReadoutControls": "missing-module: Aleph.Sciences.Quantum.Majorana.ReadoutControls imported by Aleph.Sciences2.ReadoutControls",
+    "Aleph.Sciences2.ReadoutObstructions": "missing-module: Aleph.Sciences.Quantum.Majorana.ReadoutObstructions imported by Aleph.Sciences2.ReadoutObstructions",
+    "Aleph.Sciences2.RefinementSubsystemTower": "missing-module: Aleph.Sciences.Quantum.RefinementSubsystemTower imported by Aleph.Sciences2.RefinementSubsystemTower",
+    "Aleph.Sciences2.ReggeWdwCore": "missing-module: Aleph.Sciences.Relativity.ReggeWdwCore imported by Aleph.Sciences2.ReggeWdwCore",
+    "Aleph.Sciences2.TensorCommutingCorrelationFrontier": "missing-module: Aleph.Sciences.Quantum.TensorCommutingCorrelationFrontier imported by Aleph.Sciences2.TensorCommutingCorrelationFrontier",
+    "Aleph.Sciences2.TerminalPriceList": "missing-module: Aleph.Sciences.Quantum.TerminalPriceList imported by Aleph.Sciences2.TerminalPriceList",
+    "Aleph.Sciences2.TorusDistance": "missing-module: Aleph.Sciences.Quantum.Majorana.TorusDistance imported by Aleph.Sciences2.TorusDistance",
+    "Aleph.Sciences2.TowerTopologicalCompletion": "missing-module: Aleph.Sciences.Quantum.TowerTopologicalCompletion imported by Aleph.Sciences2.TowerTopologicalCompletion",
+    "Aleph.Sciences2.VarietyGraphLean": "missing-module: Aleph.Sciences.Relativity.VarietyGraphLean imported by Aleph.Sciences2.VarietyGraphLean",
+    "Aleph.Sciences2.WeightedFlipChannel": "missing-module: RationalQubitCarrier imported by Aleph.Sciences2.WeightedFlipChannel",
+    "Aleph.Sciences2.WeylCcrResidual": "missing-module: Aleph.Sciences.Quantum.WeylCcrResidual imported by Aleph.Sciences2.WeylCcrResidual",
+    "Aleph.Sciences2.WilsonSpeciesCount": "missing-module: Mathlib.Tactic.Ring imported by Aleph.Sciences.WilsonSpeciesCount",
+    "Aleph.Sciences2.WorldCovariantWignerYanase": "missing-module: Aleph.Sciences.Quantum.WorldCovariantWignerYanase imported by Aleph.Sciences2.WorldCovariantWignerYanase",
+    "Aleph.Sciences2.WorldRebitHiddenDirection": "missing-module: Aleph.Sciences.Quantum.WorldRebitHiddenDirection imported by Aleph.Sciences2.WorldRebitHiddenDirection",
+    "Aleph.WitnessedDifference.AbstractSuccessionRecursion": "missing-module: WitnessedDifference.SuccessionNaturals imported by Aleph.WitnessedDifference.AbstractSuccessionRecursion",
+    "Aleph.WitnessedDifference.ActivationScore": "outside-own-collections: Algebra.ConstructiveRationalHost imported by Aleph.\u00ab0.6.3.0.1.ActivationScore\u00bb",
+    "Aleph.WitnessedDifference.AdditiveReachContainment": "missing-module: InternalMetatheory imported by Aleph.WitnessedDifference.AdditiveReachContainment",
+    "Aleph.WitnessedDifference.AnnulusRepairMinimum": "missing-module: WitnessedDifference.Obstruction imported by Aleph.WitnessedDifference.AnnulusRepairMinimum"
+  },
+  "files": [
+    {
+      "module": "Aleph.ContextualCongruence",
+      "path": "Aleph/ContextualCongruence.lean",
+      "sha256": "f0b2801229c59e5426f0a015079a9f810eb4a0044653778c2c5cf66b087f63bf",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.Contraction",
+      "path": "Aleph/Contraction.lean",
+      "sha256": "b1476eb124520ff50c9a9f65946d3b160d25801d2296d20ee6e73faad48fe9a5",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.Counterexamples",
+      "path": "Aleph/Counterexamples.lean",
+      "sha256": "99f47aec988ea2af301581724aa3ceecdf0548db66b39d7dbd48890e568a1d8e",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.ExtremalQuotient",
+        "Aleph.LiftReceipt",
+        "Aleph.NormalForm",
+        "Aleph.PortGluing",
+        "Aleph.Spectrum",
+        "Aleph.Transport"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.ExtremalQuotient",
+      "path": "Aleph/ExtremalQuotient.lean",
+      "sha256": "03ace58fb8049a3607793da44855744b09bed77b556118bd4fd2d33a572f46a2",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.FiniteControlDescent",
+      "path": "Aleph/FiniteControlDescent.lean",
+      "sha256": "e3e7b1fb6e7542d3fad062d45765a2af22af5a448a6103e8b9babfba89b7a43d",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.SemanticQuotient",
+        "Aleph.TwoShipMemory",
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.4.0.0.0.CyclePeriod\u00bb",
+        "Aleph.\u00ab1.2.0.0.46.SummarySufficiency\u00bb"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.FiniteDistinctionAlephCheck",
+      "path": "Aleph/FiniteDistinctionAlephCheck.lean",
+      "sha256": "3adef12ff157923b4f127013ba09117269a3446f493764a85503ab31e0091632",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab1.1.0.0.198.FiniteDistinction\u00bb"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.HadamardGate",
+      "path": "Aleph/HadamardGate.lean",
+      "sha256": "2c4161d4204a187240f301ac64729ebdb79a61b52c23892c55cd93cd4df42098",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.HamiltonJacobi",
+      "path": "Aleph/HamiltonJacobi.lean",
+      "sha256": "b966971f985b16fd6da2246fe93a0440edc4f81905b0f1f7ede7c4b69e2eeaec",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.IRSource",
+      "path": "Aleph/IRSource.lean",
+      "sha256": "dc94997e3ab53a42256474906a5f15df2230b6cd2a0de9ae16883b7b5aadb5b8",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.ContextualCongruence",
+        "Aleph.Contraction",
+        "Aleph.Counterexamples",
+        "Aleph.ExtremalQuotient",
+        "Aleph.LiftReceipt",
+        "Aleph.NormalForm",
+        "Aleph.PortGluing",
+        "Aleph.SemanticQuotient",
+        "Aleph.Spectrum",
+        "Aleph.Transport",
+        "Aleph.TwoShipMemory",
+        "Aleph.WitnessRelation"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.IrLedgerCore",
+      "path": "Aleph/IrLedgerCore.lean",
+      "sha256": "e0f3a76fd895c370a847db79beb81abaa8a6d4c322a531016fc1c20028e51af0",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.LiftReceipt",
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.IrLedgerCounterexamples",
+      "path": "Aleph/IrLedgerCounterexamples.lean",
+      "sha256": "3c8df14e1a71ad76b7c23abd8a4c4ddf661e30dacb08500c78e042c2828d720d",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.IrLedgerCore",
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.LiftReceipt",
+      "path": "Aleph/LiftReceipt.lean",
+      "sha256": "f1642bfc648d5d0d3678bc6fc786cfffc5723a3e407e02def11a403c2096d556",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.SemanticQuotient"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.NormalForm",
+      "path": "Aleph/NormalForm.lean",
+      "sha256": "f9b31a68c2be59297b133f40391fa3e39270745f60d2cffdc7268651117ed42c",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.PortGluing",
+      "path": "Aleph/PortGluing.lean",
+      "sha256": "59001960d066ad67501ce4cc16d8f6ddaf4c04f1a6feb091bda48a85b5dcbedc",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.AmplitudeBridge",
+      "path": "Aleph/Sciences/AmplitudeBridge.lean",
+      "sha256": "886654b3b9b0b44f511136e188b889b90130842c3fec5f095a50b8affe0856bb",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.BfLinkedFluxBraiding",
+      "path": "Aleph/Sciences/BfLinkedFluxBraiding.lean",
+      "sha256": "23a7a202572778b614eb868d6f7a9106906dec8dca46e74dda43ae941773ffed",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.BoxReggeAction",
+      "path": "Aleph/Sciences/BoxReggeAction.lean",
+      "sha256": "7a9492ff3a31f3365c2e245c22cb0c1c915900ddc295eac50285b40dcd2b7c51",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.BoxSubdivision",
+      "path": "Aleph/Sciences/BoxSubdivision.lean",
+      "sha256": "82048b08974877c64128b723fe84102ec0eb274b5689a59a82594fe57c816587",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.BuildabilitySetS",
+      "path": "Aleph/Sciences/BuildabilitySetS.lean",
+      "sha256": "f69465a9e85f09e2f883281a830c7c3f2723944b57ff19dd78a1533550246bf0",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.CabelloVertexData",
+      "path": "Aleph/Sciences/CabelloVertexData.lean",
+      "sha256": "d797ec55f41a9f7f5306bc1ab0eb9e4662c4a5d3cc60ef6f00a995b816e3f7fe",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.ChiralSuperconductorCore",
+      "path": "Aleph/Sciences/ChiralSuperconductorCore.lean",
+      "sha256": "db6ea9e1c9c6f3fa28797420bfef20cce4a1c85a2eb0dc7068ee1fbb8a6c5f49",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.ClassicalActionCounterexamples",
+      "path": "Aleph/Sciences/ClassicalActionCounterexamples.lean",
+      "sha256": "2db8226a51d01957906bf86131b0b035eb677988e4e4c7ce188f581389dcfe6c",
+      "collection": "Aleph",
+      "imports": [
+        "ClassicalActionWave"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.ComponentQuantum",
+      "path": "Aleph/Sciences/ComponentQuantum.lean",
+      "sha256": "d4afdc5f11fb503d0a7bebd56a9a2001a36b4b17a5f81501c1cb241038b64fe3",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.Core",
+      "path": "Aleph/Sciences/Core.lean",
+      "sha256": "4af69d56e93e520132b4615574fd5d86f46b9c6a404d88d8397ffc622cce337c",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.CosmologicalCouplingReplay",
+      "path": "Aleph/Sciences/CosmologicalCouplingReplay.lean",
+      "sha256": "f3940fe713968612f4c61dc9507099e467abc5ca758232c1f544177424c1ebe4",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.DerivationDagQMClosure",
+      "path": "Aleph/Sciences/DerivationDagQMClosure.lean",
+      "sha256": "f30b25080df4db12bae22d9a9606e86de88139164c6b344c30d07348a108b09d",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.EntropyDefs",
+      "path": "Aleph/Sciences/EntropyDefs.lean",
+      "sha256": "d6f1791338327c064788fff5520aa01f97c05aa9cec1e8bf98924380f1218f6f",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.ExactWitnesses",
+      "path": "Aleph/Sciences/ExactWitnesses.lean",
+      "sha256": "c66b2686de8285a9ec1510ecf4b38b87a003569cb4bb7832da191a34a69915ab",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.FermionGinCore",
+      "path": "Aleph/Sciences/FermionGinCore.lean",
+      "sha256": "92724e6337035d449e79589a24ef4dd25a58e19130f1e0b1ea42bbe78cbfbc50",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.FermionSignCore",
+      "path": "Aleph/Sciences/FermionSignCore.lean",
+      "sha256": "9e2c72566620ab9d1981e20bbfac6ac250f8a351736d6160170ba434c7f6bb99",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.FermionSignOrbits",
+      "path": "Aleph/Sciences/FermionSignOrbits.lean",
+      "sha256": "5aba532360fce7757d5db791f087e0a50bf4a544907a832bdc9ead99b51f88af",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.FermionSignThetaTermComplexWeight",
+      "path": "Aleph/Sciences/FermionSignThetaTermComplexWeight.lean",
+      "sha256": "0c5b529e46ce6a12d1a765a3c590ef760dee405fc5ff99095e207c1c8ab481a2",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.FieldEquationConstraintReplay",
+      "path": "Aleph/Sciences/FieldEquationConstraintReplay.lean",
+      "sha256": "68074a8cc7ad3e5f4432573ad56f28f88fa15ab63299a4c3a7c4f5437a8195a6",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.FiniteQFTAndGravity",
+      "path": "Aleph/Sciences/FiniteQFTAndGravity.lean",
+      "sha256": "166abd2a80cdc87913e31219b5199dae9c13d3b6fd941d3ad46738a840efb253",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.FiniteQM",
+      "path": "Aleph/Sciences/FiniteQM.lean",
+      "sha256": "0720aa77c77ffeeedc1304e6e51a8f626d0ad94ebdf47ce9e6785fc7b30992e6",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.GaugeAuthorForcingCore",
+      "path": "Aleph/Sciences/GaugeAuthorForcingCore.lean",
+      "sha256": "2818fba3d25f4ddcc5956e8139c78718813f8f389aaa19291e67f570de9f4a4f",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.GinAndKitaev",
+      "path": "Aleph/Sciences/GinAndKitaev.lean",
+      "sha256": "ec49096e275926cbf106894d7c6a5bd62e00b8da04277761796343096e942ecc",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.GleasonRationalPlane",
+      "path": "Aleph/Sciences/GleasonRationalPlane.lean",
+      "sha256": "3d62f278d1753d10d6ea2397382c6791445dae030a3c71b9b9068b85c677109f",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.GroupParameter",
+      "path": "Aleph/Sciences/GroupParameter.lean",
+      "sha256": "e56b05815d89577bf66d6398e33d13dbbdac97f3ea67385ab2e3ce8735558ee2",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.KitaevSectorBlock",
+      "path": "Aleph/Sciences/KitaevSectorBlock.lean",
+      "sha256": "d440e663b520702584fe3c9ef5c0a857c6fbe00f1602d8bb96dbecaaaf531b0d",
+      "collection": "Aleph",
+      "imports": [
+        "Std"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.L1ResidualSectorWeights",
+      "path": "Aleph/Sciences/L1ResidualSectorWeights.lean",
+      "sha256": "3db6ba790277febc7668d374a74ebf0a8e16433684f7dfe2ddfc656db00d3908",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.LaughlinRootAmbiguity",
+      "path": "Aleph/Sciences/LaughlinRootAmbiguity.lean",
+      "sha256": "2d597f04b4a43a9237e3adca9dbd91c61bf4c4ab5eb60476d031b14abf73df09",
+      "collection": "Aleph",
+      "imports": [
+        "Std"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.LossLedgerAssociativity",
+      "path": "Aleph/Sciences/LossLedgerAssociativity.lean",
+      "sha256": "6fdd211186f9bf786976a78ce27f7b209fd93bf587b55946751b2728079e1549",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.MeronCharacter",
+      "path": "Aleph/Sciences/MeronCharacter.lean",
+      "sha256": "8300f839c0d7dfba742391b23a1bad163f8d4b726f374dfeee3f1d7fac957107",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.MeronClusterInvolution",
+      "path": "Aleph/Sciences/MeronClusterInvolution.lean",
+      "sha256": "abed06436f85e74cd681777cd8f6c584699bf35228eeddb69b4f5c77c11fda1f",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.NoSignallingCore",
+      "path": "Aleph/Sciences/NoSignallingCore.lean",
+      "sha256": "4e47703d75d5163dcad419f83acf9775ac32d665b4350b111adfa6491a81313e",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.PrimToQmSelection",
+      "path": "Aleph/Sciences/PrimToQmSelection.lean",
+      "sha256": "0cfda6b1b2e7fb1c69cdf2b2d5db2270e0a1f3967b4e6ef18f8a57ebf7072173",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.QcLimitsSchedules",
+      "path": "Aleph/Sciences/QcLimitsSchedules.lean",
+      "sha256": "42e8364c9c568e9ba04aa8d70e1b92e99c2794c12316e28e5f5bd5d606a4d4bb",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.RaveraDfmFiniteToContinuum",
+      "path": "Aleph/Sciences/RaveraDfmFiniteToContinuum.lean",
+      "sha256": "d357012b7ae1ff28e31ef567f7dbd7f71ac5a2d0edcfd80d939b00dbf8235f2b",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.ReadoutControls",
+      "path": "Aleph/Sciences/ReadoutControls.lean",
+      "sha256": "6b05d4baa397cb178da6c5586ed33dc194308068c456debad67acdd0ce7b8749",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.ReadoutObstructions",
+      "path": "Aleph/Sciences/ReadoutObstructions.lean",
+      "sha256": "6f57ac4c4fcf4ecc20c65e00c84982fe16986a344093933e4853af3dcc6a500d",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.ReggeWdwCore",
+      "path": "Aleph/Sciences/ReggeWdwCore.lean",
+      "sha256": "dc573577ed3704fb60b858e79e7faf8ed6a4f9232889507655fb2b2684eb2462",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.TorusDistance",
+      "path": "Aleph/Sciences/TorusDistance.lean",
+      "sha256": "6929b6d722d326a8e4c36d1d060debc3962eb9be16c0b080c55e045d946fca15",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.VarietyGraphLean",
+      "path": "Aleph/Sciences/VarietyGraphLean.lean",
+      "sha256": "97163d3a000068c66211a40359181919f2f8339a702d60a77b51d0e08e0e2dd0",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.WorldCovariantWignerYanase",
+      "path": "Aleph/Sciences/WorldCovariantWignerYanase.lean",
+      "sha256": "d839a69458fde254f4c5cffedcadee53f28299450a46dbf2834f4c48d6c5efcc",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Sciences.WorldRebitHiddenDirection",
+      "path": "Aleph/Sciences/WorldRebitHiddenDirection.lean",
+      "sha256": "44a34d29a51b05a5306d7349d8470797e5162410d40b55bce6533887eedc3afa",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.SemanticQuotient",
+      "path": "Aleph/SemanticQuotient.lean",
+      "sha256": "fb886958a32418fe93d02eca81063ab7b63e54eed0e9a09753e8f28f94dfecad",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.ContextualCongruence"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Spectrum",
+      "path": "Aleph/Spectrum.lean",
+      "sha256": "84771331366be63dafdfe82d8e400827f7ab632631a68dea1137b81e73a91381",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.Transport",
+      "path": "Aleph/Transport.lean",
+      "sha256": "7eef0a60f62b809df49ced3669950b52b0654fa3a7960e618d922968686fd638",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.TwoShipMemory",
+      "path": "Aleph/TwoShipMemory.lean",
+      "sha256": "18f5a2ddf9924c07f83c8e6195c790f4b90ef30ff6a34eec749bfd7ae725ca1f",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.UniqueMarkQuery",
+      "path": "Aleph/UniqueMarkQuery.lean",
+      "sha256": "bd65b2c3a4de21408c2d6f934946ae27599bd209f9ccfa42957c6b0f90205637",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.UnorderedPairs",
+      "path": "Aleph/UnorderedPairs.lean",
+      "sha256": "3c55b537e26954485c5fda21109187b0b3e387de4600931d34cb07f0d50b321f",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.WitnessRelation",
+      "path": "Aleph/WitnessRelation.lean",
+      "sha256": "088f21d22d8373be2a2fc655d05c581ea8b234ed8d5eb0444810a91b9267feff",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.WitnessedDifference.ActionPhaseRefinement",
+      "path": "Aleph/WitnessedDifference/ActionPhaseRefinement.lean",
+      "sha256": "2697d5885ea4f4fa2e300e476285544c3f095a3983f791993c153610a0eeabcf",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab1.1.0.0.13.DyadicPresentation\u00bb"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.WitnessedDifference.ActionSufficiency",
+      "path": "Aleph/WitnessedDifference/ActionSufficiency.lean",
+      "sha256": "81fb879308c34052ada2fc4ff7241d23aa9d1a0ff18ef4e64ef9b9a300da2235",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab1.1.0.0.141.ProposalAdmissionBridge\u00bb"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.WitnessedDifference.AdaptiveQueryBudget",
+      "path": "Aleph/WitnessedDifference/AdaptiveQueryBudget.lean",
+      "sha256": "702bff4645863e9d99c92a0be71379497d96a2640cad1d40f96802d2990cedb4",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.WitnessedDifference.AdjointProbing",
+      "path": "Aleph/WitnessedDifference/AdjointProbing.lean",
+      "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": true
+    },
+    {
+      "module": "Aleph.WitnessedDifference.AnonymousWitnessStep",
+      "path": "Aleph/WitnessedDifference/AnonymousWitnessStep.lean",
+      "sha256": "9408aa0f5161f0f0b52a5b2a453f0924343602455b7a4c374e82e333033006ee",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": true
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.0.MinusOne\u00bb",
+      "path": "Aleph/0.0.0.0.0.MinusOne.lean",
+      "sha256": "fbb6de42a8d9b69e454d13549b3445e5adc72ff7458069b4f229b5762687310a",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.1.Mark\u00bb",
+      "path": "Aleph/0.0.0.0.1.Mark.lean",
+      "sha256": "b153ae1ece931bcfcaf7563a2ccf2b60dbd519ea93c0e417a3e2336e299a73a8",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.2.Relation\u00bb",
+      "path": "Aleph/0.0.0.0.2.Relation.lean",
+      "sha256": "37c36cddcc1929078bfe7f20a1973d974e20e6e1cf75a206580104309e3cf58a",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.1.Mark\u00bb"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.3.MarkReports\u00bb",
+      "path": "Aleph/0.0.0.0.3.MarkReports.lean",
+      "sha256": "a171f3e7b63e9308f43eaf0dfb74c848926cb78c34b2fe0c629f07718398a92a",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+      "path": "Aleph/0.0.0.0.4.FiberObstruction.lean",
+      "sha256": "2c88e506b775dd9cb0b9792411ffff3183790f05d98f85bd762a8911336d0b64",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.0.MinusOne\u00bb",
+        "Aleph.\u00ab0.0.0.0.3.MarkReports\u00bb"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.2.3.1.1.TransformationDescent\u00bb",
+      "path": "Aleph/0.2.3.1.1.TransformationDescent.lean",
+      "sha256": "e34bb11cba9a3a686106eb53a3d6a8e35bc20ec157cb7d55119a13f2ee31f540",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.4.0.0.0.CyclePeriod\u00bb",
+      "path": "Aleph/0.4.0.0.0.CyclePeriod.lean",
+      "sha256": "5a7976685c6d164917f3f7be20729b41b4e4f5509b88cf6c2b76994f861bb16c",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab1.1.0.0.13.DyadicPresentation\u00bb",
+      "path": "Aleph/1.1.0.0.13.DyadicPresentation.lean",
+      "sha256": "223c41543745b28c94249eabadd2b307cee4b1287a2504d051ab8e261c20921c",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab1.1.0.0.141.ProposalAdmissionBridge\u00bb",
+      "path": "Aleph/1.1.0.0.141.ProposalAdmissionBridge.lean",
+      "sha256": "9c401ee8e410dea80131094650654219719319126b39a40bdf2dd1192cb49a0a",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab1.1.0.0.198.FiniteDistinction\u00bb",
+      "path": "Aleph/1.1.0.0.198.FiniteDistinction.lean",
+      "sha256": "3243419adb1ddb9c578abdc9db9df74a68be0635cf6382e96b88698311ecad36",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.2.3.1.1.TransformationDescent\u00bb"
+      ],
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab1.2.0.0.46.SummarySufficiency\u00bb",
+      "path": "Aleph/1.2.0.0.46.SummarySufficiency.lean",
+      "sha256": "5dffc7673740784d85359c5aafec618684ff058b99c7e31c893a565e6970f925",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": false
+    },
+    {
+      "module": "ClassicalActionWave",
+      "path": "Aleph/SciencesTFQMPaper/ClassicalActionWave.lean",
+      "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+      "collection": "Aleph",
+      "imports": [],
+      "seed": false
+    }
+  ],
+  "derived_from": "batch_002_manifest.json",
+  "set_aside": {
+    "reason": "replay refused: declaration names defined by several modules in one environment (HilbertWalk, PrimitiveDifference, falsification_degenerate_carrier) and HappyMincut over the 2 GB cap; dependents set aside too",
+    "modules": [
+      "Aleph.LGGRPrimitiveDifference",
+      "Aleph.Sciences.BornPairingBoundary",
+      "Aleph.Sciences.ContextualityThresholds",
+      "Aleph.Sciences.ContinuousTimeLocalityLimit",
+      "Aleph.Sciences.ContinuumLiftBoundary",
+      "Aleph.Sciences.CptpChannelsStinespring",
+      "Aleph.Sciences.DiscreteDynamicsStone",
+      "Aleph.Sciences.DynamicsDichotomy",
+      "Aleph.Sciences.EmbeddingRelativity",
+      "Aleph.Sciences.FiniteOperationalClosureContract",
+      "Aleph.Sciences.HWCarrierThread",
+      "Aleph.Sciences.HWThread",
+      "Aleph.Sciences.HappyMincut",
+      "Aleph.Sciences.HeisenbergRepresentationUniqueness",
+      "Aleph.Sciences.HigherDimConductorBounds",
+      "Aleph.Sciences.LatticeGaugeManybodyBenchmark",
+      "Aleph.Sciences.OperationalAxiomSelection",
+      "Aleph.Sciences.RefinementSubsystemTower",
+      "Aleph.Sciences.TensorCommutingCorrelationFrontier",
+      "Aleph.Sciences.TerminalPriceList",
+      "Aleph.Sciences.TowerTopologicalCompletion",
+      "Aleph.Sciences.U1SelectorBoundary",
+      "Aleph.Sciences.WeylCcrResidual",
+      "Aleph.Sciences.WorldReconstructionRetraction",
+      "Aleph.Sciences2.BornPairingBoundary",
+      "Aleph.Sciences2.FiniteHilbertBoundary",
+      "Aleph.Sciences2.HWCarrierThread",
+      "Aleph.Sciences2.HWFullThread",
+      "Aleph.Sciences2.HWThread",
+      "Aleph.Sciences2.HilbertWalkCircle",
+      "Aleph.Sciences2.HilbertWalkGleason",
+      "Aleph.Sciences2.HilbertWalkGleasonExtras",
+      "Aleph.Sciences2.HilbertWalkGleasonExtrasDropOne",
+      "Aleph.Sciences2.HilbertWalkGleasonFinish",
+      "Aleph.Sciences2.U1SelectorBoundary",
+      "Aleph.Sciences2.WorldReconstructionRetraction",
+      "BilinearProduct",
+      "BornPairingBoundary",
+      "Complexification",
+      "ContinuousDynamicsFork",
+      "DilationCount",
+      "FinitePresentedCarrier",
+      "FreeLinearization",
+      "HWCarrierThread",
+      "HWKernel",
+      "HWThread",
+      "HilbertWalkCircle",
+      "HilbertWalkGleason",
+      "HilbertWalkGleasonExtras",
+      "HilbertWalkGleasonExtrasDropOne",
+      "HilbertWalkGleasonFin",
+      "HilbertWalkInterface",
+      "HilbertWalkPhaseBlindPresentation",
+      "HilbertWalkSameContract",
+      "InnerProductAdmission",
+      "InterferenceNonDescent",
+      "IrreversibleFork",
+      "MatrixFiniteRecovery",
+      "OperatorAlgebraShadow",
+      "PermutationUnitary",
+      "PhaseFiber",
+      "PrimitiveDifference",
+      "ProbabilitySimplex",
+      "ReportDynamics",
+      "ReversibilityGate",
+      "TensorCompositionBoundary",
+      "U1SelectorBoundary",
+      "WorldFiniteReconstruction",
+      "WorldPresentation"
+    ]
+  }
+}

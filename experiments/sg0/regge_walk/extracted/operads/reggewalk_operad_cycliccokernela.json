@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "45e1b8752bd6bc3caf6fe551eccfaea9b40b103cba91c0e5ff36725cf8f06ff8",
+  "prompt_file": "reggewalk_prompt_rw019-strictnes.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-019",
+  "source": "expedition_i/RW-019/record.json",
+  "name": "CyclicCokernelAddedColumnQuotient",
+  "scope": "Integer presentations with cyclic cokernel Z_g and one or more appended columns whose classes r_j in Z_g are computed under the presentation relations.",
+  "evidence": "A1/A2 same-SNF pair, including the non-coordinate class 4=1-3 mod 6; cyclic quotient formula Z_gcd(g,r1,r2).",
+  "open_obligations": "Extend to noncyclic cokernels using class vectors or augmented SNF, and specify coordinate-free transformation rules under unimodular changes."
+}
