@@ -21,10 +21,10 @@ omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
 # Combined from src/physics/quantum_physics on 2027-01-01: the source crate's
 # general-relativity dependency, used by regge_walk / simplicial_grav.
 omega_general_relativity = { path = "../../../physics/relativity/general_relativity" }
-# FENCE (see COMBINATION_LEDGER.md): five combined files still reference
-# algebraic_fields::provider / finite_cyclotomic_tower / gaussian_identities.
-# That crate was not moved into src/ on 2027-01-01 and has no owner in this
-# estate yet, so no dependency is declared for it here.
+# algebraic_fields moved into this estate on 2027-01-01 as
+# src/omega_engine_v0_runtime/crates/omega_algebraic_fields (package name
+# kept), closing the fence recorded in COMBINATION_LEDGER.md.
+algebraic_fields = { path = "../omega_algebraic_fields" }
 omega_combinatorics = { path = "../omega_combinatorics" }
 omega_category_theory = { path = "../omega_category_theory" }
 omega_lie_theory = { path = "../omega_lie_theory" }

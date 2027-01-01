@@ -403,7 +403,5 @@ pub mod qm {
     pub use crate::suites;
     pub use crate::textbook_problems;
     pub use crate::tower_walk;
-    // Fenced: the source facade also re-exports
-    // algebraic_fields::u1_phase_completion here; that symbol has no owner
-    // in the moved estate (see COMBINATION_LEDGER.md).
+    pub use algebraic_fields::u1_phase_completion;
 }

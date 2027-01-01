@@ -931,3 +931,20 @@ Rewiring applied to every combined file: `engine_quantum_physics` -> `omega_quan
 - `src/omega_engine_v0_runtime/crates/omega_quantum_physics/src/w_state.rs` (9384 bytes, sha256 `938f77c5f5cc1600…`)
 - `src/omega_engine_v0_runtime/crates/omega_quantum_physics/src/wigner.rs` (16800 bytes, sha256 `99995318d1534192…`)
 - `src/omega_engine_v0_runtime/crates/omega_quantum_physics/src/yang_baxter_equation.rs` (7214 bytes, sha256 `81cef7530a42b0fd…`)
+
+## Addendum — 2027-01-01, the algebraic_fields fence is closed
+
+`algebraic_fields` was moved into the estate as
+`src/omega_engine_v0_runtime/crates/omega_algebraic_fields` (package name
+kept, following the `omega_linear_algebra` precedent), restored byte-identical
+from `a23389c7c^` — the last tree before the 2026-12-29 `code/` consolidation
+(`a23389c7c`) deleted `code/rust/math/algebraic_fields` (50 files; 47 of 49
+moved files blob-identical, the exceptions being the rewritten `Cargo.toml`
+and the dropped governance `build.rs`; `provider_scalars.rs` rewired
+`engine_number_theory` -> `omega_number_theory`). This crate now declares
+`algebraic_fields = { path = "../omega_algebraic_fields" }`, the `qm` facade
+re-export of `algebraic_fields::u1_phase_completion` is restored, and the two
+other live path references (`src/physics/quantum_physics/Cargo.toml`,
+`src/physics/relativity/general_relativity/Cargo.toml`) were repointed to the
+new home. The crate is held in the `src/Cargo.toml` workspace `exclude` list
+with the other moved crates, pending the same link repair.
