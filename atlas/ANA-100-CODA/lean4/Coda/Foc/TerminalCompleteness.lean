@@ -87,18 +87,11 @@ theorem classify_unique (Tri : C1 → Terminal) (x : C1) :
   intro y hy
   exact hy.symm
 
-/-- A fixed classifier always lands in a unique terminal tag. -/
-theorem terminal_tag_unique (Tri : C1 → Terminal) (x : C1) :
-    ∃ t : Terminal,
-      Tri x = t ∧ ∀ y : Terminal, Tri x = y → y = t :=
-  classify_unique Tri x
-
 #print axioms exact_implies_closed
 #print axioms native_trichotomy_total_decidable
 #print axioms exact_excludes_coherent_residual
 #print axioms coherent_residual_excludes_nonclosed_defect
 #print axioms exact_excludes_nonclosed_defect
 #print axioms exact_excludes_nonclosed
-#print axioms terminal_tag_unique
 
 end FOC.TerminalCompleteness

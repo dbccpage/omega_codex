@@ -342,13 +342,6 @@ theorem grammar_bound {Report : Type} (visible grammar : List Report)
     visible.length ≤ grammar.length :=
   List.Sublist.length_le visible_subgrammar
 
-/-- Theorem `grammar_cardinality_bound` (Proposition O6 / I7):
-    The visible report count of any subgrammar cannot exceed total grammar capacity. -/
-theorem grammar_cardinality_bound {Report : Type} (visible grammar : List Report)
-    (visible_subgrammar : visible.Sublist grammar) :
-    visible.length ≤ grammar.length :=
-  grammar_bound visible grammar visible_subgrammar
-
 theorem grammar_no_injective_visible_count_if_over_capacity {Core Report : Type}
     (classes : List Core) (visible grammar : List Report)
     (visible_subgrammar : visible.Sublist grammar)
@@ -430,7 +423,7 @@ theorem not_injective_fin_of_lt : ∀ (m n : Nat), m < n → ∀ (f : Fin n → 
     exact not_injective_fin_of_lt m n h_lt_mn g g_inj
 
 /-- Existence of an explicit collision in over-capacity assignments. -/
-theorem fin_collision_of_lt {n m : Nat} (hlt : m < n) (f : Fin n → Fin m) :
+theorem pigeonhole_resolution_limit {n m : Nat} (hlt : m < n) (f : Fin n → Fin m) :
     ∃ x y : Fin n, x ≠ y ∧ f x = f y := by
   apply byContradiction
   intro hcollision
@@ -441,26 +434,6 @@ theorem fin_collision_of_lt {n m : Nat} (hlt : m < n) (f : Fin n → Fin m) :
     exact hcollision ⟨x, y, hne, hxy⟩
   exact not_injective_fin_of_lt m n hlt f hinj
 
-/-- Combinatorial Pigeonhole Collision: Any map from `Fin n` to `Fin m` with `m < n` admits a collision. -/
-theorem fin_pigeonhole_collision {n m : Nat} (hlt : m < n) (f : Fin n → Fin m) :
-    ∃ x y : Fin n, x ≠ y ∧ f x = f y :=
-  fin_collision_of_lt hlt f
-
-/-- Proposition O6 / I7 Pigeonhole Resolution Limit:
-    Any report mapping with fewer available reports than input states cannot be injective. -/
-theorem pigeonhole_resolution_limit {n m : Nat} (hlt : m < n) (f : Fin n → Fin m) :
-    ∃ x y : Fin n, x ≠ y ∧ f x = f y :=
-  fin_collision_of_lt hlt f
-
-/-- Backward-compatible alias for non-injectivity under over-capacity. -/
-theorem not_injective_of_card_lt {m n : Nat} (h : m < n) (f : Fin n → Fin m) :
-    ¬ Function.Injective f :=
-  not_injective_fin_of_lt m n h f
-
-/-- Backward-compatible alias for collision existence under over-capacity. -/
-theorem grammar_collision_of_card_lt {m n : Nat} (h : m < n) (f : Fin n → Fin m) :
-    ∃ x y : Fin n, x ≠ y ∧ f x = f y :=
-  fin_collision_of_lt h f
 end GrammarBound
 
 namespace ConstructorIncrement
@@ -627,16 +600,12 @@ end Aleph.Models.CodaAxiomatics
 #print axioms Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.observer_kernel_preorder
 #print axioms Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.observer_same_kernel_equivalence
 #print axioms Aleph.Models.CodaAxiomatics.GrammarBound.grammar_bound
-#print axioms Aleph.Models.CodaAxiomatics.GrammarBound.grammar_cardinality_bound
 #print axioms Aleph.Models.CodaAxiomatics.GrammarBound.grammar_no_injective_visible_count_if_over_capacity
 #print axioms Aleph.Models.CodaAxiomatics.GrammarBound.fin_pred_val_inj
 #print axioms Aleph.Models.CodaAxiomatics.GrammarBound.fin_pred_above_inj
 #print axioms Aleph.Models.CodaAxiomatics.GrammarBound.not_injective_fin_of_lt
-#print axioms Aleph.Models.CodaAxiomatics.GrammarBound.fin_collision_of_lt
-#print axioms Aleph.Models.CodaAxiomatics.GrammarBound.fin_pigeonhole_collision
 #print axioms Aleph.Models.CodaAxiomatics.GrammarBound.pigeonhole_resolution_limit
-#print axioms Aleph.Models.CodaAxiomatics.GrammarBound.not_injective_of_card_lt
-#print axioms Aleph.Models.CodaAxiomatics.GrammarBound.grammar_collision_of_card_lt
+#print axioms Aleph.Models.CodaAxiomatics.GrammarBound.pigeonhole_resolution_limit
 #print axioms Aleph.Models.CodaAxiomatics.ConstructorIncrement.confluent_increment_initiality
 #print axioms Aleph.Models.CodaAxiomatics.ConstructorIncrement.confluent_system_hom_factorization
 #print axioms Aleph.Models.CodaAxiomatics.ConstructorIncrement.unconstrained_initiality_fails

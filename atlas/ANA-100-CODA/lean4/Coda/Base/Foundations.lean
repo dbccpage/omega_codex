@@ -1,3 +1,4 @@
+import Coda.Shared.Foundations
 import Std
 
 /- Independent CODA-side proofs of the stated elementary lemmas.
@@ -27,10 +28,6 @@ theorem detector_pair_distinct {X : Type u} {V : Type v}
   subst b
   exact nonzero (diagonal a)
 
-def FiberConstant {X : Type u} {P : Type v} {Y : Type w}
-    (p : X → P) (q : X → Y) : Prop :=
-  ∀ x y, p x = p y → q x = q y
-
 def Image {X : Type u} {P : Type v} (p : X → P) :=
   {z : P // ∃ x, p x = z}
 
@@ -40,19 +37,6 @@ def imagePoint {X : Type u} {P : Type v} (p : X → P) (x : X) : Image p :=
 theorem observation_equivalence {X : Type u} {P : Type v} (p : X → P) :
     Equivalence (fun x y => p x = p y) :=
   ⟨fun _ => rfl, fun h => h.symm, fun h₁ h₂ => h₁.trans h₂⟩
-
-theorem factor_implies_constant {X : Type u} {P : Type v} {Y : Type w}
-    (p : X → P) (q : X → Y) (factor : P → Y)
-    (spec : ∀ x, factor (p x) = q x) : FiberConstant p q := by
-  intro x y h
-  rw [← spec x, ← spec y, h]
-
-theorem collision_obstructs_factor {X : Type u} {P : Type v} {Y : Type w}
-    (p : X → P) (q : X → Y) {x y : X}
-    (same : p x = p y) (different : q x ≠ q y) :
-    ¬ ∃ factor : P → Y, ∀ z, factor (p z) = q z := by
-  rintro ⟨factor, spec⟩
-  exact different (factor_implies_constant p q factor spec x y same)
 
 noncomputable def imageFactor {X : Type u} {P : Type v} {Y : Type w}
     (p : X → P) (q : X → Y) (z : Image p) : Y :=
@@ -94,7 +78,7 @@ theorem augmentation_must_separate {X : Type u} {P : Type v} {Y : Type w}
     (spec : ∀ x, factor (p x) = q x) {x y : X}
     (different : q x ≠ q y) : p x ≠ p y := by
   intro same
-  exact different (factor_implies_constant p q factor spec x y same)
+  exact different (factor_implies_constant ⟨factor, spec⟩ x y same)
 
 def Exhausted {X : Type u} (menu works : X → Prop) : Prop :=
   ∀ x, menu x → ¬ works x

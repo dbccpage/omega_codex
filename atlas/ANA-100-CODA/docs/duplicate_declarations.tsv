@@ -1,0 +1,14 @@
+# 630 authored declarations, 13 duplicate groups, 17 redundant copies
+inductive	Coda.A.T01AnomalonTerminal:CodaA.InitialityStatus	Coda.CsQ.Algebra:Coda.CSQ.Point3	Coda.Foc.L20AKernel:FOC.L20A.Witness.Q3	Coda.Foc.TerminalCompleteness:FOC.TerminalCompleteness.Terminal
+inductive	Coda.CsQ.D01D02Records:CodaCsQ.CompletionWitness	Coda.CsQ.D01D02Records:CodaCsQ.ReflectionDescent	Coda.CsQ.D01D02Records:CodaCsQ.RouteIndependence
+def	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_01	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_02	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_12
+inductive	Coda.A.D01D02Records:CodaA.AuthEvidence	Coda.Mur.T02T07Kernel:CODA_MUR.TransportTwoCell
+inductive	Coda.A.D01D02Records:CodaA.ResidualTerminal	Coda.Mur.D01D02D03Records:CODA_MUR.MorphismKind
+inductive	Coda.Cs.D01D02Records:CodaCs.ContinuumSignal	Coda.CsQ.D01D02Records:CodaCsQ.SchemaSlot
+inductive	Coda.CsQ.D01D02Records:CodaCsQ.FinitePacketValidity	Coda.CsQ.D01D02Records:CodaCsQ.TowerCoherence
+inductive	Coda.Foc.EpkPrimitiveDifference:FOC.EPK.LocalProbe	Coda.Foc.EpkPrimitiveDifference:FOC.EPK.MinimalTrace
+def	Coda.Foc.PrimitiveDifference:OmegaCore.PrimitiveDifference.contextGlobal	Coda.Foc.PrimitiveDifference:OmegaCore.PrimitiveDifference.contextLocal
+inductive	Coda.Mur.D01D02D03Records:CODA_MUR.RepresentationTransportCertificate	Coda.Or.D01D02Records:CodaOr.SupportArrow
+inductive	Coda.Or.D01D02Records:CodaOr.RepresentationRegime	Coda.Or.D01D02Records:CodaOr.WeightClass
+def	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual12
+inductive	Coda.Q.D01D02Records:CodaQ.ClaimMachineStatus	Coda.Q.D01D02Records:CodaQ.QuarantineStatus

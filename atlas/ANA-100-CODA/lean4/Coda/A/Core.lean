@@ -20,7 +20,6 @@ open CodaA
 #print axioms residual_not_auth
 #print axioms authExtractor_empty
 #print axioms authority_only_via_evidence
-#print axioms firewall_toy
 #print axioms toy_anomalon_exists
 #print axioms firewall_from_toy_anomalon
 

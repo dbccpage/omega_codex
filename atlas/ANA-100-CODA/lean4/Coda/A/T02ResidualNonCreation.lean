@@ -7,7 +7,7 @@ Formalizes:
 1. GTLA-03 / GTLA-14: Residual terminals cannot be authority terminals.
 2. Emptiness of authority extractors: `AuthExtractor → False`.
 3. Authority only via finite descent evidence (`authority_only_via_evidence`).
-4. Toy level firewall: `anomalon_toy_exists` and `firewall_toy` (axiom-free in toy).
+4. Toy level firewall: see T03.
 
 AuthorityEffect: None.
 -/
@@ -37,14 +37,5 @@ theorem authority_only_via_evidence (t : Terminal) (h : IsAuth t) :
   cases t with
   | auth e => exact ⟨e, rfl⟩
   | residual r => contradiction
-
-/-- Pure-residual existence in the toy type (axiom-free). -/
-theorem anomalon_toy_exists : ∃ X : GtlaObject, HasResidual X ∧ ¬ ObjAuth X :=
-  ⟨anomalonToy, anomalonToy_hasResidual, anomalonToy_no_auth⟩
-
-/-- Toy firewall — axiom-free: residual possession alone does not imply object-level authority. -/
-theorem firewall_toy : ¬ (∀ X : GtlaObject, HasResidual X → ObjAuth X) := by
-  intro α
-  exact anomalonToy_no_auth (α anomalonToy anomalonToy_hasResidual)
 
 end CodaA

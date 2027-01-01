@@ -1,3 +1,4 @@
+import Coda.Shared.Foundations
 /-!
 # Reconstruction CS algebra
 
@@ -16,31 +17,6 @@ AuthorityEffect: None.
 namespace Coda
 
 universe u v w x
-
-/-- Definition CS-D1: Fiber constancy. -/
-def FiberConstant {X : Type u} {P : Type v} {Y : Type w}
-    (p : X → P) (q : X → Y) : Prop :=
-  ∀ a b, p a = p b → q a = q b
-
-/-- Definition CS-D2: Factorization. -/
-def Factors {X : Type u} {P : Type v} {Y : Type w}
-    (p : X → P) (q : X → Y) : Prop :=
-  ∃ g : P → Y, ∀ a, g (p a) = q a
-
-/-- Lemma CS-L1: Factorization implies fiber constancy. -/
-theorem factor_implies_constant {X : Type u} {P : Type v} {Y : Type w}
-    {p : X → P} {q : X → Y} (h : Factors p q) : FiberConstant p q := by
-  obtain ⟨g, hg⟩ := h
-  intro a b hab
-  rw [← hg a, ← hg b, hab]
-
-/-- Contrapositive obstruction form: collision obstructs factorization.
-    If p(x) = p(y) but q(x) ≠ q(y), then q does not factor through p. -/
-theorem collision_obstructs_factor {X : Type u} {P : Type v} {Y : Type w}
-    {p : X → P} {q : X → Y} {a b : X}
-    (same : p a = p b) (different : q a ≠ q b) : ¬ Factors p q := by
-  intro h
-  exact different (factor_implies_constant h a b same)
 
 namespace CS
 
@@ -63,7 +39,7 @@ theorem family_observation {I : Type u} {X : Type v} {P : I → Type w}
 /-- Theorem CS-T3: The first coordinate does not determine the second (collision). -/
 theorem finite_shadow_collision :
     ¬ Coda.Factors (fun x : Bool × Bool => x.1) (fun x => x.2) := by
-  exact Coda.collision_obstructs_factor (a := (false, false)) (b := (false, true)) rfl (by decide)
+  exact Coda.collision_obstructs_factor (x := (false, false)) (y := (false, true)) rfl (by decide)
 
 /-- Theorem CS-T4: The fine look can factor when the coarse look cannot. -/
 theorem refinement_strict_countermodel :

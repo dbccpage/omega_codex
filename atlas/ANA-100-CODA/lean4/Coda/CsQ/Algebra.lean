@@ -1,3 +1,4 @@
+import Coda.Shared.Foundations
 /-!
 # CODA-CS-Q Algebra: Finite Profile Factorization and Sampling Limits
 
@@ -20,14 +21,6 @@ namespace Coda.CSQ
 
 set_option linter.unusedVariables false
 set_option warn.classDefReducibility false
-
-/-- Fiber constancy: equal profiles imply equal query values. -/
-def FiberConstant {X P Y : Type _} (p : X → P) (q : X → Y) : Prop :=
-  ∀ x y : X, p x = p y → q x = q y
-
-/-- Total profile factorization: q = g ∘ p for some g : P → Y. -/
-def Factors {X P Y : Type _} (p : X → P) (q : X → Y) : Prop :=
-  ∃ g : P → Y, ∀ x : X, g (p x) = q x
 
 /-- Bundled realized image point: a profile value with an explicit domain witness. -/
 structure ImagePoint {X P : Type _} (p : X → P) where
