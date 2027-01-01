@@ -5,10 +5,9 @@ Self-contained finite separation experiment (experiments/sg0/two_ships_d1).
 Lean 4 core only, `import Init`, no sorry / admit / custom axioms, no Mathlib.
 
 Declared terms (see spec.md in this directory):
-- A voyage with a common departure event D, a common reunion event R, and ONE
-  intermediate event E whose correspondence between the two ships is explicitly
-  witnessed (both ships present / signal exchanged at E). The correspondence
-  is a declared term of the experiment, not a hidden identification.
+- A voyage with a common departure event D, a common reunion event R, and
+  one pair of intermediate events linked by an explicitly witnessed
+  correspondence E. The model uses that correspondence as a declared term.
 - A reconstruction is a leg-split tick count `(a1, a2, b1, b2) : Nat^4`:
   ship A reads `a1` ticks on leg D->E and `a2` on leg E->R; ship B likewise.
   The declared class is ALL such splits (no constant-rate term).
@@ -26,12 +25,9 @@ from fixed flat and flat+drift, not from adjustable flat transport; CLOSED ON
 DISCRETE KINEMATIC MODEL). No novelty is claimed over OP-07 / OP-10.
 
 The definitions `Obstructed` / `FactorsThrough` are stated locally in the
-style of fm/lean/Aleph's obstruction calculus. This file deliberately does
-NOT import Aleph: the consolidation module fm/lean/Aleph/TwoRulesConsolidation
-(PR #1979) is not on main at the time of writing. OWED: when #1979 lands,
-wire these results into the Aleph owner (or record them as subsumed) and
-register the claim in atlas/ANA-200-SR-GR/paper_claim_ledger.md section 14.
-That integration is a follow-up; it is not part of this experiment.
+style of the Aleph obstruction calculus. The experiment is standalone.
+Integration with the consolidation from PR #1979 and registration in the
+ANA-200 ledger are follow-up work.
 
 What this file establishes is underdetermination inside the declared class
 only. It establishes nothing about curvature, GR, QM, or nature.
@@ -61,8 +57,8 @@ def report (s : Split) : Nat × Nat × Int :=
 /-- The demand: the leg-1 clock difference at the intermediate event E. -/
 def demand (s : Split) : Int := (s.a1 : Int) - (s.b1 : Int)
 
-/-- The refined report: the report together with the leg-1 difference,
-equivalently both ships' tick counts witnessed at E. -/
+/-- The refined report adds the leg-1 difference. The two counts at E
+suffice to compute this difference. -/
 def refined (s : Split) : (Nat × Nat × Int) × Int := (report s, demand s)
 
 /-- Sign of an integer, as -1 / 0 / +1. -/
@@ -84,7 +80,7 @@ def witX : Split := ⟨6, 4, 3, 5⟩
 /-- Second witness: leg profiles (4,6) against (5,3). -/
 def witY : Split := ⟨4, 6, 5, 3⟩
 
-/-- Third split, used for the one-bit insufficiency counterexample:
+/-- Third split, used in the sign and one-bit insufficiency proofs:
 same totals as `witX`, same sign of the leg-1 difference, different value. -/
 def witZ : Split := ⟨5, 5, 3, 5⟩
 
@@ -111,18 +107,43 @@ report, because it is a projection of it. -/
 theorem refined_descent : FactorsThrough refined demand :=
   ⟨fun r => r.2, fun _ => rfl⟩
 
-/-- One bit suffices for THIS pair: the sign of the leg-1 difference
-separates the two witnesses (+1 against -1). -/
+/-- The sign of the leg-1 difference distinguishes the two witnesses. -/
 theorem sign_separates_pair : sign (demand witX) ≠ sign (demand witY) := by
   decide
 
-/-- But one bit does not determine the demand over the whole declared class:
+/-- The Boolean test for a positive difference distinguishes this pair. -/
+theorem positive_bit_separates_pair :
+    decide (0 < demand witX) ≠ decide (0 < demand witY) := by
+  decide
+
+/-- The three-valued sign fails to determine the demand:
 `witX` and `witZ` share the report and the sign (+1) yet their leg-1
 differences are +3 and +2. -/
 theorem sign_does_not_determine_demand :
     ∃ u v, report u = report v ∧ sign (demand u) = sign (demand v) ∧
       demand u ≠ demand v :=
   ⟨witX, witZ, by decide, by decide, by decide⟩
+
+/-- No Boolean supplement lets the report recover the demand on all splits.
+Three splits share a report and have pairwise distinct demands. -/
+theorem no_one_bit_factorization (bit : Split → Bool) :
+    ¬ FactorsThrough (fun s => (report s, bit s)) demand := by
+  rintro ⟨decode, h⟩
+  have separates (u v : Split) (same_report : report u = report v)
+      (different_demand : demand u ≠ demand v) : bit u ≠ bit v := by
+    intro same_bit
+    apply different_demand
+    rw [h u, h v]
+    change decode (report u, bit u) = decode (report v, bit v)
+    rw [same_report, same_bit]
+  have xy := separates witX witY pair_report_eq pair_demand_ne
+  have xz := separates witX witZ (by decide) (by decide)
+  have yz := separates witY witZ (by decide) (by decide)
+  cases hx : bit witX <;> cases hy : bit witY <;> cases hz : bit witZ <;>
+    first
+    | exact xy (hx.trans hy.symm)
+    | exact xz (hx.trans hz.symm)
+    | exact yz (hy.trans hz.symm)
 
 /-- Negative control, in theorem form: under the equal-split restriction
 (each ship splits its own total equally between the two legs), the leg-1
@@ -142,5 +163,7 @@ end TwoShipsD1
 #print axioms TwoShipsD1.no_factorization
 #print axioms TwoShipsD1.refined_descent
 #print axioms TwoShipsD1.sign_separates_pair
+#print axioms TwoShipsD1.positive_bit_separates_pair
 #print axioms TwoShipsD1.sign_does_not_determine_demand
+#print axioms TwoShipsD1.no_one_bit_factorization
 #print axioms TwoShipsD1.equal_split_determines

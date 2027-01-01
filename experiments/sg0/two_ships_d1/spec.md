@@ -3,8 +3,8 @@
 **Status:** CHECKED FINITE EXAMPLE (Lean, core-only) + exact Python enumeration.
 **AuthorityEffect: None.**
 **Base:** main `14c505117b2dca90d0a93d1db5bf27001d349128` (re-pinned 2027-01-01).
-**Home:** `experiments/sg0/two_ships_d1/` — new files only. Integration into
-ANA-200 / Aleph is a follow-up owed after PR #1979 lands (see receipt.md).
+**Home:** `experiments/sg0/two_ships_d1/`. Integration with the Aleph
+consolidation from PR #1979 and registration in ANA-200 are follow-up work.
 
 ## Question
 
@@ -13,19 +13,17 @@ determines how their clocks compared at an intermediate event — not merely
 at departure and reunion?
 
 This is demand **D1** (event correspondence + scalar clock transport) in the
-ANA-200 D0–D6 ladder. D0 (elapsed counts and reunion comparison alone) is
-already known insufficient: TS-V-05 (elapsed-tick cochain has nonzero period,
-PROVED) and TS-V-10 (the whole joint record of §7 has one flat realization,
-NOT DERIVED) — cited here, not re-claimed.
+ANA-200 D0–D6 ladder. Related ledger rows cover the nonzero elapsed-tick
+cochain period (TS-V-05) and the flat realization of the joint record
+(TS-V-10). This experiment asks what the elapsed counts and reunion
+comparison determine once the intermediate correspondence is supplied.
 
 ## Declared terms
 
-- A voyage with a **common departure event D** and a **common reunion
-  event R**, and **one intermediate event E** whose correspondence between
-  the two ships is *explicitly witnessed*: both ships are present at E / a
-  signal is exchanged at E. This correspondence is a declared term of the
-  experiment. No event identification is smuggled in beyond D, E, R as
-  declared.
+- A voyage with a **common departure event D**, a **common reunion event R**
+  and **one intermediate correspondence E**. The correspondence pairs one
+  event on each ship and is supplied as a witnessed term. A shared event
+  is the special case where both entries of the pair refer to that event.
 - A **reconstruction** is a leg-split tick count
   `(a1, a2, b1, b2) : ℕ⁴`: ship A reads `a1` ticks on leg D→E and `a2` on
   leg E→R; ship B reads `b1`, `b2` likewise.
@@ -33,13 +31,12 @@ NOT DERIVED) — cited here, not re-claimed.
   equal-split discipline, no ambient clock, no privileged observer, no
   ambient geometry.
 - **Report** `p = (a1+a2, b1+b2, (a1+a2) − (b1+b2))`: the two totals and
-  the reunion difference — everything the D0 record carries about this
-  voyage, plus the fact that E is a common event (the splits are over the
-  *same* two legs for both ships).
+  the reunion difference. The correspondence E is held fixed across all
+  reconstructions.
 - **Demand** `d = δ1 = a1 − b1 ∈ ℤ`: which clock was ahead at E, and by
   how much.
 
-## Result (checked finite example + one general theorem)
+## Obstruction from a finite witness
 
 Witness pair:
 
@@ -50,7 +47,8 @@ Witness pair:
 
 `p(x) = p(y)` and `d(x) ≠ d(y)`: the totals and the reunion comparison do
 **not** determine the intermediate comparison at E, even with the event
-correspondence at E declared. (`TwoShipsD1.obstructed`, by `decide`.)
+correspondence at E declared. `TwoShipsD1.obstructed` uses the two splits
+and the decidable checks of their reports and demands.
 
 General form (`TwoShipsD1.no_factorization`): on the declared class the
 demand does not factor through the report — there is no function `f` with
@@ -63,10 +61,9 @@ is carried by all of them, and δ1 attains **every integer in [−8, 10]**
 (19 values). The report therefore carries no information at all about δ1
 at these totals beyond the class itself.
 
-### Interpretations (labelled as interpretations, not established physics)
+### Interpretations
 
-- x can be read as asymmetric leg profiles with no transport defect:
-  A simply ran fast before E and slow after; B the reverse.
+- x can be read as asymmetric leg profiles after supplying leg durations.
 - y can be read as a different leg-1 relation whose difference is absorbed
   on leg 2 — a scalar clock-transport-defect reading.
 
@@ -74,23 +71,26 @@ The mathematics establishes only that the *record* cannot distinguish
 readings of this kind within the declared class. It does not establish
 that either reading is realized by any physical protocol.
 
-## The separating lift, and its exact minimality
+## The separating lift and its information bounds
 
-Refined report `p* = (p, δ1)` — equivalently, witnessing both ships' tick
-counts *at E*, not only at reunion. The demand descends through `p*`
-because it is a projection of it (`TwoShipsD1.refined_descent`).
+The refined report `p* = (p, δ1)` recovers the demand by projection
+(`TwoShipsD1.refined_descent`). Witnessing both leg-1 counts supplies
+`δ1` by subtraction. The difference alone can leave those counts
+underdetermined.
 
 Minimality, stated precisely:
 
 1. **Zero added comparisons cannot separate x and y** — that is the
    obstruction itself.
-2. **For this pair, one bit suffices:** sign(δ1) is +1 for x and −1 for y
-   (`TwoShipsD1.sign_separates_pair`).
-3. **One bit does not suffice over the whole declared class:** z = (5,5,3,5)
-   has the same report (10,8,+2) and the same sign (+1) as x, but δ1 = +2
-   ≠ +3 (`TwoShipsD1.sign_does_not_determine_demand`). Determining the
-   demand over the class requires the integer δ1 itself, i.e. the actual
-   leg-1 counts at E.
+2. **For this pair, one bit suffices.** The Boolean test `δ1 > 0` is true
+   for x and false for y (`TwoShipsD1.positive_bit_separates_pair`).
+3. **Every one-bit supplement fails on the whole declared class.** With
+   z = (5,5,3,5), the three splits have one report (10,8,+2) and three
+   distinct demands (+3, −1, +2). Any function from splits to Booleans
+   assigns the same bit to two of these splits, so the original report and
+   the bit cannot recover both demands (`TwoShipsD1.no_one_bit_factorization`).
+4. **The three-valued sign also fails to recover the difference.** x and z
+   both have sign +1 (`TwoShipsD1.sign_does_not_determine_demand`).
 
 ## Negative control (ran, passed)
 
@@ -135,7 +135,8 @@ the declared class being unrestricted; it is a statement about what the
 - No claim that any physical protocol realizes x or y; the splits are
   reconstructions inside the declared class.
 - No exhaustiveness claim for any rule set; no new primitive.
-- The result is about the declared finite class. Adding terms (a rate
+- The result covers all splits in `ℕ⁴`. The witness set and the Python
+  enumerations are finite. Adding terms (a rate
   discipline, a transport law, a bearing, a phase record) changes the
   class and may remove the obstruction — the equal-split control is one
   exhibited instance of exactly that.

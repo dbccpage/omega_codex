@@ -24,10 +24,10 @@ In `atlas/ANA-200-SR-GR/paper_claim_ledger.md` at the base SHA:
   protocol tested — CHECKED. Distinct rows, not conflated.
 - **TS-V-05** (§14.6): elapsed-tick cochain period `−(k−1)²j`, not exact —
   PROVED. **TS-V-10** (§14.6): within the §7 terms the whole joint record
-  has one flat realization — NOT DERIVED. D0 insufficiency is already
-  established; cited, not re-claimed.
+  has one flat realization — NOT DERIVED. These rows give the prior
+  context for the D1 experiment.
 
-## Commands run (on the staged copies, byte-identical to the pushed files)
+## Original verification at `6a05882524ecd9982598cb2823e4959c8c23042d`
 
 Lean (pinned toolchain, standalone file check):
 
@@ -68,7 +68,7 @@ restriction `a2=a1 ∧ b2=b1`: `2·δ1 = A − B` holds for all **121**
 restricted splits with totals ≤ 20, and the restricted class at totals
 (10, 8) is exactly `[(5,5,4,4)]` with δ1=+1.
 
-## Staged-file hashes (SHA-256; the pushed files are these bytes)
+## Original file hashes (SHA-256)
 
 ```
 3f02edae02641d37967bc6299fb1b9b3c78fd221d5d3a6a975a43b309a28c4d5  spec.md
@@ -76,7 +76,29 @@ restricted splits with totals ≤ 20, and the restricted class at totals
 442e0dac924032797f18d02e459359d9b638b3cbc007db11c951781037a4e1e3  check_d1.py
 ```
 
-(receipt.md is written after the runs, so it carries no hash of itself.)
+## Review verification
+
+The repair states the exact comparison class in Lean. The Boolean test
+`δ1 > 0` separates x and y. The three splits x, y and z witness that
+`δ1` cannot factor through the report augmented by any Boolean-valued
+function on splits. The original sign counterexample remains distinct.
+
+From this directory, the standalone Lean 4.35.0 command
+`lean D1Separation.lean` and `python3 -I check_d1.py` both exited 0. The
+Python checker passed all 12 checks, including every Boolean assignment
+on the three witnesses. The new theorems
+`TwoShipsD1.positive_bit_separates_pair` and
+`TwoShipsD1.no_one_bit_factorization` have no axiom dependencies. In the
+repeated audit, seven theorems showed no axiom dependencies.
+`TwoShipsD1.equal_split_determines` reported `[propext, Quot.sound]`.
+
+SHA-256 for the reviewed files:
+
+```
+e4c9841a1482100769f19b52af4bdf1cf1ece88f081372864c18f74cd114105e  spec.md
+d707a03dbaf26f4d13b3dbf7a42f2a90c6fbcf02871ae42c7df68fc0e82772a1  D1Separation.lean
+f1ae66f6b4ac35c9b0c0381a6017b46138c16c2e3fd296af58419837e1687f12  check_d1.py
+```
 
 ## Fences
 
@@ -86,7 +108,7 @@ restricted splits with totals ≤ 20, and the restricted class at totals
 - **New files only**, all under `experiments/sg0/two_ships_d1/`. No path
   belonging to PR #1979 (open/unmerged at head `612b0f8f` at the time of
   this run, under repair in another chat) was touched.
-- **Integration owed (follow-up, after #1979 lands):** wire
+- **Integration owed (follow-up to #1979):** wire
   `D1Separation` into the Aleph obstruction owner (or record it as
   subsumed by `TwoRulesConsolidation`), and register the D1 claim in
   `atlas/ANA-200-SR-GR/paper_claim_ledger.md` §14 alongside OP-07/OP-10.
