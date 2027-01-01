@@ -1,0 +1,35 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_panel:v1.0.0
+title: 'Primitive — the **certification panel**: certifies up to the panel, never
+  up to correspondence.  Crate boundary: repr...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/panel.rs
+module: primitives::panel
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::panel
+  file: crates_rs/omega_wdp/src/primitives/panel.rs
+symbols:
+- Evaluator
+- full
+- verdict
+- valid_for
+- cert_pos
+- cert_neg
+owns:
+- evaluator
+- full
+- verdict
+- valid_for
+- cert_pos
+- cert_neg
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

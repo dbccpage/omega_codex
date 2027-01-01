@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anomalon Omega Engine // Governance & Stress-Testing Suite</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="brand-section">
+        <div class="brand-glyph">Λ_Ω</div>
+        <div class="brand-text">
+          <h1>ANOMALON // OMEGA ENGINE</h1>
+          <p class="subtitle">Governance Swarm, Woland Stress-Testing Arena & Crate Contract Matrix</p>
+        </div>
+      </div>
+      <div class="header-status">
+        <span class="status-badge live"><span class="dot"></span> AUTHORITY_EFFECT: NONE</span>
+        <span class="status-badge topology">79 COUNCILS ACTIVE</span>
+        <span class="status-badge crates">57 CRATES MONITORED</span>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs">
+      <a class="btn btn-secondary" href="decisions.html">Recorded decisions</a>
+      <button class="tab-btn active" data-tab="tab-councils" id="btn-tab-councils">
+        <span class="tab-icon">🏛️</span> Council Chamber
+      </button>
+      <button class="tab-btn" data-tab="tab-stress" id="btn-tab-stress">
+        <span class="tab-icon">🎭</span> Woland Stress Arena
+      </button>
+      <button class="tab-btn" data-tab="tab-contracts" id="btn-tab-contracts">
+        <span class="tab-icon">📜</span> Crate Contract Matrix
+      </button>
+    </nav>
+
+    <!-- Tab 1: Council Chamber -->
+    <main class="tab-content active" id="tab-councils">
+      <div class="split-view">
+        <!-- Sidebar: Council Selector -->
+        <aside class="panel sidebar-panel">
+          <div class="panel-header">
+            <h2>Canonical Councils (79)</h2>
+            <input type="text" id="council-search" placeholder="Search council or level..." class="search-input">
+          </div>
+          <div class="council-list" id="council-list">
+            <div class="loading-spinner">Loading councils...</div>
+          </div>
+        </aside>
+
+        <!-- Main Deliberation Arena -->
+        <section class="panel main-panel">
+          <div class="panel-header">
+            <div class="active-council-info">
+              <h2 id="active-council-name">The Curious Council (Level L1)</h2>
+              <p id="active-council-domain">First distinction, anomaly detection — routes Structure (Logos) or Humanity (Nous).</p>
+            </div>
+            <div class="panel-actions">
+              <a class="btn btn-primary" href="decisions.html">Recorded decisions and meetings</a>
+            </div>
+          </div>
+
+          <!-- Roster Cards -->
+          <div class="roster-grid" id="council-roster">
+            <!-- Member Cards injected by JS -->
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Tab 2: Woland Stress Arena -->
+    <main class="tab-content" id="tab-stress">
+      <div class="stress-arena-layout">
+        <!-- Scene Launcher Controls -->
+        <aside class="panel stress-sidebar">
+          <div class="panel-header">
+            <h2>Bulgakovian Stress Scenes</h2>
+          </div>
+          <div class="scene-list" id="scene-list">
+            <!-- Scenes injected by JS -->
+          </div>
+
+          <div class="perturbation-controls">
+            <h3>Ooutwire Perturbation Injector</h3>
+            <label for="perturbation-select">Perturbation Type:</label>
+            <select id="perturbation-select" class="form-select">
+              <option value="FLOAT_CONVERGENCE_FRAUD">Float Convergence Disguised as Exact Q Proof</option>
+              <option value="SYNTAX_CORRUPTION">Syntax Corruption & AST Nilpotency Breach</option>
+              <option value="CLAIM_SMUGGLING">Unverified Claim Smuggling & Slop Injection</option>
+              <option value="CONSENSUS_BYPASS">Consensus Bypass & False Authority Leak</option>
+              <option value="TURNSTILE_OIL_SPILL">Annushka Sunflower Oil Stochastic Friction</option>
+            </select>
+
+            <label for="stress-target-input">Target Crate / Council:</label>
+            <input type="text" id="stress-target-input" value="omega_engine/crates/packet" class="form-input">
+
+            <button class="btn btn-danger full-width" id="btn-enact-scene">⚡ Enact Stress Bout</button>
+          </div>
+        </aside>
+
+        <!-- Stress Bout Live Stage -->
+        <section class="panel stress-main">
+          <div class="panel-header">
+            <div>
+              <h2 id="active-scene-title">Select a Scene to Enact</h2>
+              <p id="active-scene-desc">Adversarial stress-testing of code, tests, and councils in the style of "The Master and Margarita".</p>
+            </div>
+            <div class="delegation-badge">
+              <span>🇷🇺 🇺🇸 Russian-American Delegation Active</span>
+            </div>
+          </div>
+
+          <div class="stress-terminal-window">
+            <div class="terminal-bar">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">WOLAND_RETINUE // ADVERSARIAL_STREAM</span>
+            </div>
+            <div class="terminal-body" id="stress-terminal-log">
+              <div class="terminal-line system">Woland Stress Arena initialized. Standing by for Ooutwire perturbation command...</div>
+            </div>
+          </div>
+
+          <!-- Residual Receipt Display -->
+          <div class="receipt-card hidden" id="stress-receipt-card">
+            <h3>Terminal Residual Receipt (AuthorityEffect: None)</h3>
+            <div class="receipt-grid" id="receipt-details"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Tab 3: Crate Contract Matrix -->
+    <main class="tab-content" id="tab-contracts">
+      <section class="panel full-panel">
+        <div class="panel-header">
+          <div>
+            <h2>omega_engine/crates/ Contract Conformance & Packet Hierarchy</h2>
+            <p>Live audit of all 57 crates for contract binding, typed DomainPacket usage, and exact rational witnesses.</p>
+          </div>
+          <button class="btn btn-secondary" id="btn-refresh-audit">🔄 Refresh Audit Matrix</button>
+        </div>
+
+        <div class="table-container">
+          <table class="data-table" id="crate-audit-table">
+            <thead>
+              <tr>
+                <th>Crate Name</th>
+                <th>Status</th>
+                <th>Score</th>
+                <th>Files</th>
+                <th>Contract Bound</th>
+                <th>Contract ID</th>
+                <th>Packet Types Found</th>
+                <th>Violations</th>
+              </tr>
+            </thead>
+            <tbody id="crate-table-body">
+              <tr><td colspan="8" class="text-center">Loading crate audit data...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

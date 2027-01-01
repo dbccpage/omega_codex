@@ -1,0 +1,47 @@
+# Alpha Engine: Rust implementation of the Paper 6 harness
+# (omega_engine_ppo/architecture_review/099_project_anomalon/000_the_alpha_engine_replayable_harness).
+# AuthorityEffect: None. Cross-checked against the Python receipt. Runs on the
+# shared kernel omega_wdp::primitives; it has no regime, event or replay of its
+# own (2026-11-12). Not a proved equivalent of 19L57G1 code/derivation/.
+[package]
+autotests = false
+name = "alpha_engine"
+version.workspace = true
+edition = "2021"
+license.workspace = true
+publish = false
+description = "The Alpha Engine harness: proposal / evaluation / authorization on the omega_wdp::primitives kernel. AuthorityEffect: None."
+
+[features]
+# Default build is offline: core engine, CLI, mock proposer, on omega_wdp.
+default = []
+# Opt-in network + web (increment 2). Kept out of the default build.
+web = ["dep:tiny_http"]
+real_api = ["dep:omega_woland", "dep:omega_symbol_game_runtime", "dep:serde_json"]
+
+[dependencies]
+# The one kernel: events, regime, replay, separability, isomorphism, candidates.
+omega_wdp = { path = "../omega_wdp" }
+tiny_http = { version = "0.12", optional = true }
+# The single OpenRouter client in the repo; no second HTTP stack here.
+omega_woland = { path = "../omega_woland", optional = true }
+# PFP task turns (ar_008): the proposer sends only a prepared turn.
+omega_symbol_game_runtime = { path = "../omega_symbol_game_runtime", optional = true }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"], optional = true }
+
+[lib]
+name = "alpha_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "alpha"
+path = "src/bin/alpha.rs"
+
+# Integration tests live in the shared tree, `../tests/alpha_engine`.
+[[test]]
+name = "crosscheck"
+path = "../tests/alpha_engine/crosscheck.rs"
+
+[[test]]
+name = "driver_a"
+path = "../tests/alpha_engine/driver_a.rs"

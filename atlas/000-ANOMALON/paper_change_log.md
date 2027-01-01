@@ -2,6 +2,48 @@
 
 **AuthorityEffect:** None.
 
+## 1.18 (2026-12-31)
+
+**Proved.** ANM-182 to ANM-190 answer target 043. ANM-182 to ANM-186 come from
+[DistanceToACommonAccount.lean](lean4/DistanceToACommonAccount.lean) ([PR 1937](https://github.com/dbccpage/omega_codex/pull/1937), where
+they were numbered ANM-167 to ANM-171). The distance on cycles is exact for every consistent two-valued table, balanced or not. The
+cycles decide the distance on a graph exactly when it has no K₄ minor. The smallest counterexamples have four variables, and five when balanced.
+
+**Proved after that PR.** Its two open items. Balanced tables: the cycles decide the distance exactly when the graph has no K₅ minor
+(ANM-187, ANM-188, [BalancedTablesWithoutK5.lean](lean4/BalancedTablesWithoutK5.lean)). Three or more values on a cycle: the distance is
+(1 − c)/n, with c the common value of a packing and a cover (ANM-189), and zero-one covers are not enough (ANM-190,
+[CycleDistanceFormula.lean](lean4/CycleDistanceFormula.lean)). All three files are roots of the Mathlib package.
+
+**Checked.** `lake build` of the whole Mathlib package with Lean 4.35.0 and Mathlib v4.35.0 succeeds (9,099 jobs, exit 0), which also covers
+AlmostSureSuccessUnseenState.lean from 1.17. `#print axioms` on the principal theorems of the three files gives at most `propext`,
+`Classical.choice` and `Quot.sound`. The statement census and the Lean anti-pattern auditor report nothing on them. The formula of ANM-189
+was compared with a linear-program solver on 600 random tables; that comparison is not part of the proof.
+
+**Not proved.** An expression for c without an optimization, and whether zero-one covers suffice on a three-cycle.
+
+**Not claimed.** Novelty. Cyclic systems, cut polytopes and weakly bipartite graphs are well studied; the sources named in the rows were
+found in a search and not read in full. No second reader has compared the new rows with the statements.
+
+## 1.17 (2026-12-31)
+
+**Proved.** ANM-174 to ANM-181 answer target 038 from [AlmostSureSuccessUnseenState.lean](lean4/AlmostSureSuccessUnseenState.lean)
+(3,000 lines, Mathlib v4.35.0), moved from `docs/responses/038_almost_sure_success_unseen_state.lean`
+([PR 1939](https://github.com/dbccpage/omega_codex/pull/1939)) and now a root of the Mathlib package. It compiles with Lean 4.35.0
+in about 20 seconds with no warnings. Every cited declaration has at most `propext`, `Classical.choice` and
+`Quot.sound`, with no `sorryAx`. The statement census and the Lean anti-pattern auditor report nothing. The package build
+was not run as a package; the file was compiled alone with the Mathlib revision the package pins.
+
+**Answers.** Almost sure success depends only on which probabilities are zero, and is decided by a fixed point on sets of possible
+states (ANM-175). The current set of possible states is not enough memory, a set with one subset of it is, and one family needs 2ⁿ
+memory states (ANM-177, ANM-178). Limit sure success is strictly weaker than almost sure success and depends on the numbers
+(ANM-179, ANM-180). The safety version and a procedure that returns the strategy are included (ANM-175, ANM-181).
+
+**Limits stated in the rows.** Strategies are deterministic. The least memory in general is only bounded between two exponentials.
+The threshold 1/2 for limit sure success is for one family; limit sure success is not decided in general.
+No second reader has compared the rows with the statements.
+
+**Not claimed.** Novelty: decidability of almost sure reaching under partial observation is known. What is added is the Lean proof.
+
 ## 1.16 — Interface modes
 
 **Added.** The paper's section 5 and ledger ANM-167–173 describe product-mode covers,

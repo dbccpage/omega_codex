@@ -1,0 +1,49 @@
+{
+  "schema": "omega.context.codex_pin.v1",
+  "ticket": "OBL-01",
+  "authority_effect": "None",
+  "operation": ["observation-cost/solve", "observation-cost/verify"],
+  "codex": {
+    "repository": "dbccpage/omega_codex",
+    "commit": "23625844698e11754968b147eaed837790862152",
+    "claims": ["GEN-WDP-47"],
+    "classification": "Proved in prose with no new Lean (bridge register). This record does not re-prove it; OBL-03 adds Lean evidence in the omega_codex root lean4 package (decision CODEX-C, 2026-11-10T03:15Z).",
+    "files": [
+      {
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+        "role": "section 14.6, theorem GEN-WDP-47 at line 4733",
+        "git_blob": "1812a5a44b1b69218dc9793308cfad368413d090",
+        "sha256": "753d1c99c799f84f9a71912b98082d590c89c531f980c112b62ee2a86ab2726b"
+      },
+      {
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/minimum_cost_sufficient_observation.md",
+        "role": "the full finite proof and certificates section 14.6 cites",
+        "git_blob": "12e7761af7e6b65203aa0661c24ead34246ed089",
+        "sha256": "48d49793c5c88b8cd525f3d956b4f15085e80213c0f6772b901a83e6c46c5c87"
+      },
+      {
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+        "role": "bridge-register row 58: classification and declared scope",
+        "git_blob": "d11a29f529b9449c3aad457ea9312b9b5db0756c",
+        "sha256": "e411f9eace9de18c2583922d16d85be03fcbe4c35976ca3d7a33a0c3cfdea143"
+      },
+      {
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/finite_observation/source_provenance.json",
+        "role": "correction and source record for the supplied derivation",
+        "git_blob": "c7959b9be710d3228d5e056c97da4c66e69ce0c4",
+        "sha256": "618c6478157e1d9256f63f7dae33b4864a62d5fdf5153278041ac11af78d76e4"
+      }
+    ]
+  },
+  "scope": "Exact bounded computation. Not a polynomial-time algorithm, not instrument physics, and not permission to buy or use the selected observations (section 14.6).",
+  "assumptions": [
+    {"id": "A1", "statement": "X and I are finite", "status": "checked", "test": "ic4_caps_refuse_and_never_truncate"},
+    {"id": "A2", "statement": "the report p, the question q and each measurement m_i are supplied functions", "status": "relied_on", "note": "the input is the table; nothing checks that it describes real instruments"},
+    {"id": "A3", "statement": "prices are positive exact rationals", "status": "checked", "test": "ic3_price_forms"},
+    {"id": "A4", "statement": "outcome equality is supplied label equality", "status": "relied_on", "note": "IC-2 fixes which equality (code point after unescape); whether it is the right one for a user's instruments is outside the contract", "test": "ic2_label_identity_is_code_point_after_unescape"},
+    {"id": "A5", "statement": "the reference caps: 10 states, 12 instruments, 256-bit prices", "status": "checked", "test": "ic4_caps_refuse_and_never_truncate"},
+    {"id": "A6", "statement": "adaptive cost is worst case (minimax), not expected", "status": "relied_on", "note": "the recursion is coded that way; OBL-03 T4 and T5 are the proof obligations"},
+    {"id": "A7", "statement": "measurements leave the state unchanged (section 14.6, not 14.7)", "status": "not_checkable"},
+    {"id": "A8", "statement": "a fixed suite costs the sum of its prices", "status": "relied_on", "note": "suite_cost sums prices; OBL-03 states it in the model"}
+  ]
+}

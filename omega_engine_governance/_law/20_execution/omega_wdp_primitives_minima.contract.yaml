@@ -1,0 +1,35 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_minima:v1.0.0
+title: 'Primitive — **minimum responses**, quotiented into **classes**.  Never a choice.  Crate
+  boundary: coda-price.  Source...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/minima.rs
+module: primitives::minima
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::minima
+  file: crates_rs/omega_wdp/src/primitives/minima.rs
+symbols:
+- MinResponses
+- Class
+- min_responses
+- quotient
+- try_quotient
+- Challenge3
+- challenge3
+owns:
+- min_responses
+- class
+- quotient
+- try_quotient
+- challenge3
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

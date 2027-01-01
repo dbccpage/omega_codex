@@ -1,6 +1,6 @@
 # Checked native/model correspondence and selected session repair
 
-AuthorityEffect: None. HoTT goals were removed by the user on 2026-10-16.
+AuthorityEffect: None.
 
 The runtime reuses the existing Rust normal form, inventory, PFP stage runner,
 native observation owners and selected DPO rule. There is no new operad crate,

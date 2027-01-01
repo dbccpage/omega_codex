@@ -1,0 +1,58 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_alpha_projection_obstruction_cochain_presentation:v1.0.0
+title: '§7.2 — the three certification levels on one exact linear presentation: an
+  induced cochain (observation maps applied ...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/cochain_presentation.rs
+module: primitives::alpha_projection_obstruction::cochain_presentation
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::alpha_projection_obstruction::cochain_presentation
+  file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/cochain_presentation.rs
+symbols:
+- ObservationMap
+- observe
+- InducedCochain
+- as_vector
+- ObservationPresentation
+- new
+- induce_field
+- ExactnessCertificate
+- verify
+- certificate
+- QuotientDistanceCertificate
+- CochainRefusal
+- AdmittedComplexV1
+- verify_cochain_complex
+- is_closed
+- coboundary_2
+- repair_problem
+- cohomology_classification
+- CohomologyClassification
+- is_nontrivial_cohomology_class
+- bigon_2complex
+- minimal_nontrivial_3patch_2complex
+- three_patch_cycle_2complex
+- LinearRepairProblem
+- exactness_certificate
+- quotient_l1_distance
+- receipt_presentation
+owns:
+- observation_map
+- observe
+- induced_cochain
+- as_vector
+- observation_presentation
+- new
+- induce_field
+- exactness_certificate
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

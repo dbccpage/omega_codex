@@ -1,0 +1,29 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_enumeration:v1.0.0
+title: 'Primitive — **enumeration** of the candidate space: pruned by four named lemmas,
+  cross-checked against the unpruned s...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/enumeration.rs
+module: primitives::enumeration
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::enumeration
+  file: crates_rs/omega_wdp/src/primitives/enumeration.rs
+symbols:
+- iter_cost1_items
+- iter_cost2_deltas
+- iter_full_deltas
+owns:
+- iter_cost1_items
+- iter_cost2_deltas
+- iter_full_deltas
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims
