@@ -1,0 +1,2306 @@
+{
+  "schema": "omega.contract-projections.v1",
+  "authority_effect": "None",
+  "entries": [
+    {
+      "contract_id": "urn:omega:constitution:authority_redirect:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/authority_redirect.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/authority_redirect.contract.yaml",
+      "source_sha256": "cb7c0b849d69cf4126bbdf2cb5f7e360e93ee3278d514abc6ad06ced1143c665",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "b83b85b8f236b8857b67d02fa415e926945cc23da5fa300167a1ff7f07332323",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:constitution:contract_constitution:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/contract_constitution.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/contract_constitution.contract.yaml",
+      "source_sha256": "37d265fd9edfccef98d32564bcdaf4a044c4492391a09124b93fdbf6efc80d2f",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "308ce8a59c60ad656882d1b11edd9619fff4e3e37f3a4c3e6a45165c494a9d5e",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:constitution:functional_kernel:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/functional_kernel.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/functional_kernel.contract.yaml",
+      "source_sha256": "73930340a6c0f3df3ac64300acf0f24009766b6d24f0525509f2b59ca556f21d",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "30019b89c25ae7cf63a9e9dc7cb56b7960d011216f5788f6fc850834b34e7c39",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:constitution:law_hierarchy:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/law_hierarchy.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/law_hierarchy.contract.yaml",
+      "source_sha256": "08e15e9d1d5ef12f094e01fe26d2817a4a0e3c0108f516d80bf34c3717b1f909",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "c0501d09794600bfc633ce6f1b5d16a3b20f955175f3fe24ff1a21d3f8b8c238",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:constitution:measurement_authority:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/measurement/measurement_authority.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/measurement_authority.contract.yaml",
+      "source_sha256": "97195d231353b60a35a441d5ee9ac5f8d0a3db4a9c3ec8d4ca045b26aeb7d3ed",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "271211452f661ff2a76757a3c6beab481d83e3a0e6945e435877fab163d30c7a",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:state:boundary:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/cohomology/boundary.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/01_core_state/boundary.contract.yaml",
+      "source_sha256": "6cd7ded9c342b37c90cd59f9fb7b98fd8e79ce48cb434722c85d3932decf0121",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "8d6a81b07960f9ad17aefc385789ca834695b47a6bd9a7a0faca8aed00a84425",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:state:canonical_carrier:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/cohomology/canonical_carrier.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/01_core_state/canonical_carrier.contract.yaml",
+      "source_sha256": "986d5ae5c372d13b74f99c68988f99baf4229f7ed63e38141fafd5ea42b542d0",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "58114b9ac56106ed552cb118eade5e089dada557d1c5d4c35a3102cf6f935936",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:state:type_and_kind:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_canonical_definitions/01_core_state/type_and_kind.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/01_core_state/type_and_kind.contract.yaml",
+      "source_sha256": "ee2898e3c68e418348747411fa1c5bc4797c20898d4114eebfb638694cdc6752",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "d52532b9214c5d98a141f95c968f34b0200df1e454904aa0d25a80ee22f3ddd3",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:analysis_unit:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/analysis_unit.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/analysis_unit.contract.yaml",
+      "source_sha256": "ca05ecfcc29c4acf9a113ae5b6d3f2f463eed8da454001f1dba0036e7a7ad8b9",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "3282c1d3eb279ea9c94f002712a3e5b92c134c6570a47a003167d1f2d7323070",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:append_log:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/append_log.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/append_log.contract.yaml",
+      "source_sha256": "e2ce2b7f963044a2526141570cb69d056a67beae50ec9adf6bd6d4c6b7113020",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "670262f2c93412767d7afaf5090630fec2bdf511466ec210cb6ddf8e5ef89aa5",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:authority_minting:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/authority_minting.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/authority_minting.contract.yaml",
+      "source_sha256": "ac2e0b634a4a40c58f8ad916a3c60795bc7cfc07ad559329da3c9a83a6a5c380",
+      "review": {
+        "baseline_commit": "f7f032a33ea17e315d1ae9cbba64df7fad93b21b",
+        "previous_projection_sha256": "ac2e0b634a4a40c58f8ad916a3c60795bc7cfc07ad559329da3c9a83a6a5c380",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:certificate_boundary:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/certificate_boundary.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/certificate_boundary.contract.yaml",
+      "source_sha256": "390dbd38326d487d6ea1ebf694f746726240877077db6c88c51be93fa4463646",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "fd3298d18cb1d632ac678f7547565a6e18d4bb11155e3571da6d246a1530a12a",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:certificate_kernel:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/certificate_kernel.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/certificate_kernel.contract.yaml",
+      "source_sha256": "38bc158bf84853c374cc587983d926987900f7a595fcf787b8d1b95d541ee9d8",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "d56448d0e888c4a167f9402051b7998ddefda0841104425c6d8cabbf0bdfd7aa",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:closure_certificate:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/closure_certificate.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/closure_certificate.contract.yaml",
+      "source_sha256": "908a2c079a99fe570f1318af68ce8fcd7597ce6843979af38b6a13f8a9434397",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "b97a6e5887073984b6ccd9bd61dc000b6801cd2276968659cb3db1a19e70885d",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:counterfeit_detection:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/counterfeit_detection.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/counterfeit_detection.contract.yaml",
+      "source_sha256": "061c6bf256f2f6b4887f9029dc23f03189c206a4b62647db90e67551d0f41f79",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "fd3065d0f4d4b5b22db493b2fe39810a666eca382906fbbf62116a5ba8c709f7",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:deposit:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/deposit.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/deposit.contract.yaml",
+      "source_sha256": "a287f68217f1e0bdccc1d0c0743aef07f7e5051c206faaa7fb5e3848fa70a3fd",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "13b44ad40f7f548f1220505128753ed5e6678d7dd6033514bf4fe5d77788d4c3",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:diagnostic:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/diagnostic/diagnostic.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/diagnostic.contract.yaml",
+      "source_sha256": "eebf0b69cc8b6c78d198170ee3d8513153b0d9bec9ba2f1c8de96b89914229c1",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "9e4c676e1d5e754a32c6db6fe939dde74158d6a7e4429ad353e7623cfde70cce",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:dual_trace_memory:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/trace/dual_trace_memory.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/dual_trace_memory.contract.yaml",
+      "source_sha256": "1ca6ced55ecd6fc92df42a50239709686fd816112ab7993e5c185a496eb23998",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "4fed69c621e70488ba7bf201bc70a79cba9e3900bae51e948f062d280d8b03d3",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:measurement_access_control:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/measurement/measurement_access_control.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/measurement_access_control.contract.yaml",
+      "source_sha256": "53155cf80ca506061e3ff936d36f6c2c6b1a7966927f7e12eb99e79dd4bd59d8",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "40b0a602523dc74fdb7cea4bcc1e3c10178fc1922f2e3de5c715e66e30e27749",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:measurement_kernel:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/measurement/measurement_kernel.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/measurement_kernel.contract.yaml",
+      "source_sha256": "8ba6ed10527c23d8bedf455a2bfdf1816e12879e2f0324e39ae44af4c2243615",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "1a56da59cb5080fa6d4a5ccec69ea2af67ecff1bfc8823500843bffe78214e17",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:measurement_observable_redirect:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/measurement/measurement_observable_redirect.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/measurement_observable_redirect.contract.yaml",
+      "source_sha256": "4dc83ae22935ecb2f5930dff146e6fc390aba40328f56a6798fbf9d11dd8ac5f",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "f98be9fd778aa8283a4331b39beccc1ad2e67934cc8144aedd98dfcc54f85988",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:observable:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/functional/observable.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/observable.contract.yaml",
+      "source_sha256": "4717a1c3b31f136a437563e5cb0322d0dfe6bc02c343555d44b2f43cf3a237ef",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "0bd3c5b2c0a83f6bd24042164332e950d0a8dd3bcfdcce7b5e9d73d155d83d4d",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:phi1_certificate:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/functional/phi1_certificate.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/phi1_certificate.contract.yaml",
+      "source_sha256": "02a2dbdcbccdda3f22dc6b002a3b2d9d3cdd3ebc09e5daefd67e9d1708620584",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "e0d7a367870d73ea8de02477b6a09d9132e414ee314d031e24950ba86328f1b3",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:published_paper_carrier:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/published_paper_carrier.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/published_paper_carrier.contract.yaml",
+      "source_sha256": "4e1f744e2a70e2e7f93fa0c643069cedee053db01faf0efe1ef33c722a9b2e97",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "6461c8fda36cd3d79e97aef84540375156b55e70e5ca0d00db3a5127960bf9c5",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:replay_kernel:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/replay_kernel.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/replay_kernel.contract.yaml",
+      "source_sha256": "dcfb2337899493c045138736607375c6e683a2d60b41047e8bca632c6c09edb5",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "297c6163bb81d917e61f33829d127e2bdfbfaa64cb2f470a90fb88e59988ecbc",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:replay_trace_containers:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/trace/replay_trace_containers.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/replay_trace_containers.contract.yaml",
+      "source_sha256": "3de9f7ce55e41e429f3bc33b79a32a254dc14bf1120d3cd2aed43691eb472eef",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "8962d8ae55bb92663aa391709a8f56a64a6d221a1041e4c1be1ade191254b299",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:replay_trace_redirect:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/trace/replay_trace_redirect.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/replay_trace_redirect.contract.yaml",
+      "source_sha256": "76e8542d8e495a9166c7c341aa47818163fbacc18af44af1a60909081d64ae31",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "d182d3825cd7577d8e1b6084c12044d271a8e3525c666607cb96490299c8b067",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:retention:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/retention.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/retention.contract.yaml",
+      "source_sha256": "a0f0d30c76e9380c18795a8a9320575a5e35af5a875a4d3a0fcc72b9ee7d745c",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "abe3c4f20e1320141af197d7331cda9ef8981f370eba1b440f4475b0a191f582",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:trace_artifact:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/trace_artifact.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/trace_artifact.contract.yaml",
+      "source_sha256": "f572eb7d286d932cd78d1361b7c60c41a5b3433637885bf59ba9fdddc32bb7f2",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "a8a8c940646126319e1ea27a168c873708f6ce9cf2233d3aee9b89205febea22",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:trace_config:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/trace/trace_config.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/trace_config.contract.yaml",
+      "source_sha256": "9f7e2d0f60306acb99dcbdace99afe588a98d8ce00b6181475e12fab4cad08f5",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "a61af505af7e77b1738c900fe8f86a1e5a214ec51ef001d5856642a3547a62b6",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:trace_paths:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/trace/trace_paths.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/trace_paths.contract.yaml",
+      "source_sha256": "08f6e024aa181c0719a6a08eefa6d36c19ef017cced5c4b101a2525a498cc811",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "a66d0e37fda86a1b7043e9dc93a219cab43574bc2d42bfcc0f977664db9a677d",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:trace_policy:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/trace_policy.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/trace_policy.contract.yaml",
+      "source_sha256": "a3ce9308bc98f3699e4a1d1bc1292f949d0376e665c86ee5684f30e7bc4f368b",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "5fbc2d13e4f7177dfd3409a55469d8f65e72a23cd929c1f50471f80999970eb8",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:evidence:trace_writer:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/trace_writer.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/trace_writer.contract.yaml",
+      "source_sha256": "69149c5d6a80a2f4af02b9dd3f1e30c1db94e195b9f68f456e6d2a01a40e9a68",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "6eff4f18e5a94de7c39f0f719bfdddcb23eff792a45d9ee1bec993851216419f",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:obstruction:admissible_repair:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/admissible_repair.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/03_core_obstruction/admissible_repair.contract.yaml",
+      "source_sha256": "f5eb22689baf00b80955dad3e8f9869be7ab136a369953591da77115d7701b6c",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "ea641b91d2db3f15e97d79357be45a1d84c07ac88e45a93c7870a6f2a68de9e1",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:obstruction:obstruction:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/functional/obstruction.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/03_core_obstruction/obstruction.contract.yaml",
+      "source_sha256": "fb9130c30a5def901294907cbccdfd03cb72725e669a6aa96a513a3b905da9d7",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "6f444ca9aedeb0def73a619eb1331574fdb57aa51af0d595c8567bbc5d49bb08",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:obstruction:residual_projection:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/residual_projection.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/03_core_obstruction/residual_projection.contract.yaml",
+      "source_sha256": "12323ff0790247470da9a17c8c2f05add350f11c1108b6d59cbaecd89eaf3010",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "773d70bd61f8584cc4e60189294111fd2bb2c62eb039842c5d52151e5fb26058",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:obstruction:xi_tiebreak:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/xi_tiebreak.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/03_core_obstruction/xi_tiebreak.contract.yaml",
+      "source_sha256": "b9f60b10c4a95ad71d5447609f9a5fb282d55020b13426ac8fd94c22ecc869d1",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "4e1d8f608aa34311cd6fb02619d42deebdd84d9f00652a368f92b7acba017ae1",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:governance:auth_interface:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/cohomology/auth_interface.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/auth_interface.contract.yaml",
+      "source_sha256": "2cfe0034f1dc2fb5e25b9a408c4e1ff795926127d02c28bd4c0894f8d86570e3",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "0a1db895fd375242cd93de1674e7742374124af6932a4159e92c50de9eb2dd12",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:governance:council_decision:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/council_decision.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/council_decision.contract.yaml",
+      "source_sha256": "fe3dc951a012cdaa17133dad5bf3de6c4921f459de0a1fd908cedf1bf6859978",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "fed7f8c17aa1cde30d53bcd169aeb18b6e142de28bee57a206c06ccd2e707474",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:governance:council_meeting_agenda:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/council_meeting_agenda.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/council_meeting_agenda.contract.yaml",
+      "source_sha256": "1491995238229d7a1270deada352ae2cf5be6432e27a92011bd0cb387c2f85f9",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "bc7b2089dccc3cba2787640360ae28c6c2e637f0c5383950c028dac500781e48",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:governance:council_meeting_minutes:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/council_meeting_minutes.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/council_meeting_minutes.contract.yaml",
+      "source_sha256": "2f0371ad99c7f90e0745a32608f895e976d06a383053311406b508a8ccf387f8",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "4054abe6f00136bebbfed79e8c022f27f3f341b8373c63e948eadc67f58c7ca5",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:governance:policy:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/policy.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/policy.contract.yaml",
+      "source_sha256": "f5faaa87e240273e5ef19b8630c9deb92e8d7c5e3b8863a1781f545911d92e7e",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "7dd1fbcc027e61df2929a5f06d2497539eaa8fda0208f6ade254c63eb7aa5094",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:governance:terminal_mapper:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/terminal_mapper.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/terminal_mapper.contract.yaml",
+      "source_sha256": "d82a5bf8b066967bb512b5bfc696c1a3fa31b1e32f254d857c07cca1f279f1e1",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "c5370178017646990ba891745762eb7568bd675a63998519a75f65a1e5c0a53d",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:governance:validator:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/validator.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/validator.contract.yaml",
+      "source_sha256": "8ec9537a9844f07b60eccf36a49d74a22d97011de07a0038421a45b4727766af",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "78c7a4bfc4845e4a7466baaef9d323b530a458b604c7c1c9f2fe7fd0feb02f2b",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:execution:engine:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/engine.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/engine.contract.yaml",
+      "source_sha256": "0e1e56124ec3ba164a478e8d8b99ef8a94c74b0b54d1f8a92016a9c0234f9405",
+      "review": {
+        "baseline_commit": "32b5fb20c3559a67be7ddc20108285a03bd5d9d7",
+        "previous_projection_sha256": "e404227da5f49f5980aca2fea81e4406f3bafb56b837808e8c6e40d7d56bc52f",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:execution:pipeline:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/pipeline.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/pipeline.contract.yaml",
+      "source_sha256": "f43ddf1d4076a86a85ddfc9e16a7324683e85de677bc79a0de307d1d1bf09d07",
+      "review": {
+        "baseline_commit": "32b5fb20c3559a67be7ddc20108285a03bd5d9d7",
+        "previous_projection_sha256": "5b49a3aa7b823c963da3611e850951d36a5fcfec3943d09cbbe86d8314ab27b7",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:execution:solver_kernel:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/solver.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/solver_kernel.contract.yaml",
+      "source_sha256": "888064381b6ef3cb9fb38bda53b3e1a7d328f56b9188159f35d5fab697434067",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "810fe42edaca0e20dace849180f2bfc0d8566a351f9f1783f94f0e508b3f89c4",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:products:anomalon_certificate:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/base/anomalon_certificate.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/07_core_products/anomalon_certificate.contract.yaml",
+      "source_sha256": "5f978cc818d955d3b3a31b7c2735d51bc8c77430926df4de39039df29b6b02c0",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "601289b24336e3449c30b1d305cf344ceaa8d299a9f96165792886359a3cda6d",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:products:certificate_api_interface:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contract_governance/certificate_api_interface.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/07_core_products/certificate_api_interface.contract.yaml",
+      "source_sha256": "ec079034acf9a18e65ecd86eb9fa6942277dae065322257a98d7424b276f03b5",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "5724874311e8ce387ee91e71a27326bbf82f3d3c0c332bf5d1dcd3a3516f5a7a",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:products:llm_adapter:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/llm_adapter.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/07_core_products/llm_adapter.contract.yaml",
+      "source_sha256": "d9863ac682a70895fe87bf2c5accc8f2a5947539d3f2806dd4d0bc01bb35a292",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "ca89b4c8cbe31baa7dc2235b96aceedfa5790ad86449fd382fbe46f0f7164b57",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:products:symbol_game:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_pfp/symbol_game.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/07_core_products/symbol_game.contract.yaml",
+      "source_sha256": "92c2c869dd8a614ca4b236802045400c67ef5911410200375433a86b0fc92ddb",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "18655348db2c2d30c39b486360c3486927b6df9eedcddf8553be3734b9b76c47",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:aggregation_functional:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/meta_theory/aggregation_functional.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/aggregation_functional.contract.yaml",
+      "source_sha256": "526e16b74385fe5ad0841a8109b5a82d7cefe0a7429bb3f8cf40c7b28313dc49",
+      "review": {
+        "baseline_commit": "6edba2316c4991f5b8ee2820e3612e92c2b40853",
+        "previous_projection_sha256": "526e16b74385fe5ad0841a8109b5a82d7cefe0a7429bb3f8cf40c7b28313dc49",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:binary_degree_functional:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/obstruction_theory/binary_degree_functional.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/binary_degree_functional.contract.yaml",
+      "source_sha256": "8d41c77ea13794f05d282f432f6e81a015cc342e7bcece88f51cb5ebb140e106",
+      "review": {
+        "baseline_commit": "32b5fb20c3559a67be7ddc20108285a03bd5d9d7",
+        "previous_projection_sha256": "b0e21ff48b3007617975a5adcf7993d9e85cb8bb3376ead2408fe67592218ffc",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:born_probabilities:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/quantum_mechanics/born_probabilities.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/born_probabilities.contract.yaml",
+      "source_sha256": "03721044c7ee5f92bf9dd540c5dd209ea1e3e474efda5503acd3550298d2cf80",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "03721044c7ee5f92bf9dd540c5dd209ea1e3e474efda5503acd3550298d2cf80",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:candidate_obstruction_window:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/obstruction_theory/candidate_obstruction_window.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/candidate_obstruction_window.contract.yaml",
+      "source_sha256": "56023cf448db7b76077f8b2f104afdea36c81c10f800e24fc917b22946318d6d",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "4cb60342e8452fded0cc99a9d449a7affa8c8158393cafac209d6c96775cf435",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:closed_sector:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/cohomology/closed_sector.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/closed_sector.contract.yaml",
+      "source_sha256": "314b5f9b298d8a1b6d3921c1fb993b70b5c834167e49eee07cd2fafcb7dc9a9d",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "314b5f9b298d8a1b6d3921c1fb993b70b5c834167e49eee07cd2fafcb7dc9a9d",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:closure_ratio_invariant:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/obstruction_theory/closure_ratio_invariant.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/closure_ratio_invariant.contract.yaml",
+      "source_sha256": "db61f082b35d52adac36f145095357ca4e5116d41dff82ac2b75990f426ea4d3",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "9d4e2baf99cffae8f00f7c5352be85fdb977182d04ed166f128b891bdab669fc",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:cochain_layer:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/cohomology/cochain_layer.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/cochain_layer.contract.yaml",
+      "source_sha256": "cc122e7b6623844fe6a42da9c8c9b2e19a5a09b6ef65824edabcb4488a51dbb4",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "6f02e3a9c6f3bfcfb05e800097e33c653e2418217c21cc786bb062c9bdf4384c",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:context_embedding_operator:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/context_embedding_operator.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/context_embedding_operator.contract.yaml",
+      "source_sha256": "03c810af885ec8564e29b2f7077f5c65544086eb2ea26a8bda18cedd3d6c286e",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "aaef890ccb351134c3df9e1b82484e3a18b1b8295ce0ac9fd1e60ab391f93479",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:distinguishability_functional:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/meta_theory/distinguishability_functional.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/distinguishability_functional.contract.yaml",
+      "source_sha256": "a732272fec63e585118f127fdb0adc68d3cc0edc579c9c760fc9e1278bbf176d",
+      "review": {
+        "baseline_commit": "c8d495790849d87b7844353913e7150c9df0292f",
+        "previous_projection_sha256": "2aa7fcc3731d3e6b65b80d5c2c044236e5647c961f4623e777003ffaa58455bc",
+        "decision": "GOVERNANCE_ADDS_DEPENDENCIES"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:dual_verification:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/meta_theory/dual_verification.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/dual_verification.contract.yaml",
+      "source_sha256": "312970f65da0d921f157710b47b1ade7bdd698fc7767667181897335478a7f5e",
+      "review": {
+        "baseline_commit": "4a9735d643ef1ca872fafa51f1b4956ebd1306b2",
+        "previous_projection_sha256": "312970f65da0d921f157710b47b1ade7bdd698fc7767667181897335478a7f5e",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:exact_repair_operator:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/exact_repair_operator.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/exact_repair_operator.contract.yaml",
+      "source_sha256": "de9e5cac12218ecdded121987d1b75a9f96b64357db04c72c7b1b3bb40d011eb",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "c3b069d222446d57d6240876b241bafb6ce4c32af80d79db2578919e087ea7cd",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:exact_repair_space:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/exact_repair_space.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/exact_repair_space.contract.yaml",
+      "source_sha256": "14f82ccb16fe1c95d4175df0d39a16f39fb5d328ec976397ebaf6c4a540f057d",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "50c18601d621743e17e475b45c5dfdcaeb4b863d22b6a8853a2065bc4bdf4dd6",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:functional_factory:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/meta_theory/functional_factory.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/functional_factory.contract.yaml",
+      "source_sha256": "2f186a757f2d9d387140cf881c73af1f0c3ca71eb09fc48431bfd46f982aa6fd",
+      "review": {
+        "baseline_commit": "c5828ddb8280db596e67ecaa2358f24b67817d44",
+        "previous_projection_sha256": "99b356b54e646f320aa1df12b3184121d3e8aeb8c0b0aa66aa80d8dbfe41af28",
+        "decision": "GOVERNANCE_ADDS_DEPENDENCIES"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:graph_phi1_quotient_distance:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/obstruction_theory/graph_phi1_quotient_distance.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/graph_phi1_quotient_distance.contract.yaml",
+      "source_sha256": "eeb6b30ef7ef252103c244d42ba089ded248ebb98017f62bfc8f1e992dd86837",
+      "review": {
+        "baseline_commit": "32b5fb20c3559a67be7ddc20108285a03bd5d9d7",
+        "previous_projection_sha256": "6568828f4b4c2096d931ab05b0a9638927066dff12df6d06f60f39cd34e9065c",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:l1_seminorm:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/functional_analysis/l1_seminorm.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/l1_seminorm.contract.yaml",
+      "source_sha256": "b825e481c24533313f8f358543c4f08f5af03b030f96687375585067a013be85",
+      "review": {
+        "baseline_commit": "2c5e3611dda3fdccf803eeae7f070ae51993e57e",
+        "previous_projection_sha256": "734ac264c6031c62fc6eb331eddb8c4db2a491f570b3be076bbd696ff2cad817",
+        "decision": "GOVERNANCE_ADDS_DEPENDENCIES"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:mutation_operator:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/mutation_operator.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/mutation_operator.contract.yaml",
+      "source_sha256": "9c5a8c27168e25d391faded011436bbd3b668e66ebee011e4636a98f72a13a18",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "8b5b0ecaea20436eb5a77139b60ca276b196c49e895e367d880d5ff6cca50827",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:norms:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/linear_algebra/norms.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/norms.contract.yaml",
+      "source_sha256": "579edd6db0c8b111cbe1da02578c1daef4f2b24c327b5d3f0a394cea2e330b63",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "579edd6db0c8b111cbe1da02578c1daef4f2b24c327b5d3f0a394cea2e330b63",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:phi1_exact_certificate_solver:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/obstruction_theory/phi1_exact_certificate_solver.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/phi1_exact_certificate_solver.contract.yaml",
+      "source_sha256": "302319253201337a6a77946289fad3e11c5e92b04d8ea5e91537f10bb5864710",
+      "review": {
+        "baseline_commit": "32b5fb20c3559a67be7ddc20108285a03bd5d9d7",
+        "previous_projection_sha256": "ee00cc78d61f92b83b912aad8f730730e193b40ecec7e43477eba31c23634e84",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:quantum_gap_functional:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_gap_functional.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/quantum_gap_functional.contract.yaml",
+      "source_sha256": "b32bf26b57038db4f1b16fe4ce3fad069d05205363485209f310b232b5600d5d",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "b32bf26b57038db4f1b16fe4ce3fad069d05205363485209f310b232b5600d5d",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:quantum_gaps:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_gaps.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/quantum_gaps.contract.yaml",
+      "source_sha256": "a43d378ee70343b5d3fa5aa81d12bbc97e1d88681b02ec4557d5af9098c96191",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "a43d378ee70343b5d3fa5aa81d12bbc97e1d88681b02ec4557d5af9098c96191",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:quotient_isometry_operator:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/linear_algebra/quotient_isometry_operator.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/quotient_isometry_operator.contract.yaml",
+      "source_sha256": "2515181457909d1c90ead18ab464d60ae743cea16ae2ff32eb18b0b0e6bd5d7b",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "be417499fbdb13805a6f60b0e46f44c04e259639e98d653d536dd2ad8bb52de7",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:quotient_space:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/quotient_space.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/quotient_space.contract.yaml",
+      "source_sha256": "3789320e1621a0910094bcd356816eb6893f625a18024ee9b1978e181f48243b",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "0e47f26a262812afa5ee446513f6ec9778cff88b3687572399775347e17c790a",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:quotient_transport:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/quotient_transport.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml",
+      "source_sha256": "8bf709e1d4f4f3cd40427b7cd79e81cbf71b255fde3afb466f54355f4a58c861",
+      "review": {
+        "baseline_commit": "d8faf0b43b76ffb571df40f9910c253db9f69cfe",
+        "previous_projection_sha256": "8bf709e1d4f4f3cd40427b7cd79e81cbf71b255fde3afb466f54355f4a58c861",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:raw_closure_defect:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/obstruction_theory/raw_closure_defect.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/raw_closure_defect.contract.yaml",
+      "source_sha256": "ef70a7b80cedb9f0b596c75a82553921edd32b6e6e02d5f045719d599749b662",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "0c7ad26d92f692006db0c3f5bd991d1b6eca053f928162b2ad4ccd21834e98e8",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:residual_projection:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/residual_projection.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/residual_projection.contract.yaml",
+      "source_sha256": "2f3db83f00aa713a73d901829fcf5c7635066f82b5fdc610d768b255e9eba254",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "5550ceefb3e9429c4ab31b94998ec9857311007bbc85c89b2a3f07786c7cb94c",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:tie_r:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/tie_r.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml",
+      "source_sha256": "f9a9415283a64317b0098fb58e68eb0789dfa04cbde53199b7c74a80766dda07",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "144c2c523661b8c06dbeb09d07f78ad051c3a3e8f230c8ae81f6e79fc0fc3719",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:trace_diagnostics:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/meta_theory/trace_diagnostics.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/trace_diagnostics.contract.yaml",
+      "source_sha256": "7746aa0f71df8645e7d5a24aa13814d0eca5261d62f20d69b0a196362645c508",
+      "review": {
+        "baseline_commit": "32b5fb20c3559a67be7ddc20108285a03bd5d9d7",
+        "previous_projection_sha256": "7746aa0f71df8645e7d5a24aa13814d0eca5261d62f20d69b0a196362645c508",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:transport_loss_ledger:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/transport_loss_ledger.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/transport_loss_ledger.contract.yaml",
+      "source_sha256": "e706dc32cdcce3b96226685ccdb94d2870692cea48d14dda10b37112e97a7c70",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "56f79d22583259c89c5d137e94e929dbac69662435b338ca9c6f4d7cade7704c",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:validated_cochain_complex:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/homology/validated_cochain_complex.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/validated_cochain_complex.contract.yaml",
+      "source_sha256": "5092dfd45d78e821b24be5533c087fb19e22001f1e844c6b3512177bd1b59ff0",
+      "review": {
+        "baseline_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+        "previous_projection_sha256": "5f4bcfb36739375c17b808e80c519eda5dd5e5aa372b49f99f2ef135ba1237c3",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:math:vector:v0.1.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/mathematics/linear_algebra/vector.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/vector.contract.yaml",
+      "source_sha256": "44c3348533a2eea8ad39fb71ed411c71ebb54759294ad083a8cbfa95163aa5b9",
+      "review": {
+        "baseline_commit": "32b5fb20c3559a67be7ddc20108285a03bd5d9d7",
+        "previous_projection_sha256": "45533cc4e8a548ba8884887108d91b3f4fad9fec0c6073852622d5f19d697a6c",
+        "decision": "GOVERNANCE_OMITS_NONCANONICAL_DEBATE"
+      }
+    },
+    {
+      "contract_id": "urn:omega:execution:multipath_iterator:v1.4.2",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/engine/multipath_iterator.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/multipath_iterator.contract.yaml",
+      "source_sha256": "8d2da80d9a3595b434de84805292fa374f664567f12197366deccdfd7ee768f7",
+      "review": {
+        "baseline_commit": "5d4410a2cdf39b24c636be657949a39a2d3498b3",
+        "previous_projection_sha256": "6cb4b24501cddd385f66239c18730a51258bb8625e49614113be3f8700551a39",
+        "decision": "GOVERNANCE_ADDS_RELATIONSHIPS"
+      }
+    },
+    {
+      "contract_id": "urn:omega:rust:omega_kernel:digest:v1.0.0",
+      "schema_version": "omega.file_contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_oe/omega_kernel/digest.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_kernel/digest.contract.yaml",
+      "source_sha256": "b7442d2bb86912d779e729f1f84306e5e2c1b73b393b1fcbd849fd10f232a34a",
+      "review": {
+        "baseline_commit": "56716c154549227c135ab47e95e662b684cf94ea",
+        "previous_projection_sha256": "b7442d2bb86912d779e729f1f84306e5e2c1b73b393b1fcbd849fd10f232a34a",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    },
+    {
+      "contract_id": "urn:omega:rust:pfp_immune:decide:v1.0.0",
+      "schema_version": "omega.contract.v1",
+      "source": "omega_engine_governance/contracts/contracts_pfp/pfp_immune_decide.contract.yaml",
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/pfp_immune_decide.contract.yaml",
+      "source_sha256": "578918166ef771a2ee4212cc132cbe51c298533971143772b87f8775c2ccc191",
+      "review": {
+        "baseline_commit": "edc3ff05ba02deb12de285eb8af4929a3b9acb59",
+        "previous_projection_sha256": "578918166ef771a2ee4212cc132cbe51c298533971143772b87f8775c2ccc191",
+        "decision": "IDENTICAL_DEFINITION"
+      }
+    }
+  ],
+  "unreconciled": [
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/global_conventions.contract.yaml",
+      "sha256": "de65d746731ebcbd5847ffcb021b0a19c4601781fe9ea0789484a9cdbd930d62",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/global_taxonomy.contract.yaml",
+      "sha256": "577a0d809938db2e5a073bf37b1a960cb9b490d17c24d4b95580b99f67c84ab9",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/00_core_constitution/meta_judgment.contract.yaml",
+      "sha256": "0fb3743b445813e71923f5e8a5796264a7ab803f80851116cc1350051be551df",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/01_core_state/carrier.contract.yaml",
+      "sha256": "0d13514dd0f393a360d681ed38c9c8f5df85a99de2a32c7f818d53d7e396eb1e",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/01_core_state/packet.contract.yaml",
+      "sha256": "95b85f64d917c38bf088aab40180a8dc27cb64c12d41df025f682fb359a891cd",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/checked_packet.contract.yaml",
+      "sha256": "adbb9c52e2d37de2db7097ac62074f012bdcb8a36bce80f609bdc6c91c8f1e23",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/published_series_coordinates.contract.yaml",
+      "sha256": "b97c51e9f11632e9d714229376ebc02afb3e85ca919b5f7313a56b9f45fa2278",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/record_log.contract.yaml",
+      "sha256": "5526c56bf50475d555f1b28c40a228f5fd60c76d991c5977d66736de06234c70",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/secret_scrubber.contract.yaml",
+      "sha256": "8f0bd721b5ad94fb05b4c019623ac09146b7cd8ebdd07d84eb41df391cef48eb",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/02_core_evidence/witness.contract.yaml",
+      "sha256": "e63b9bf22aaec2eaa105ce81aa6d88a09364249a1eb02877334305252dcad0ed",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/03_core_obstruction/lift.contract.yaml",
+      "sha256": "bd26448e61026019560a8572e0600f9b728e3ff31c78b38cebcf4164a29adba2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/04_actions_contracts.yaml",
+      "sha256": "9c84ae82c15b29c0142e335272da00b71bfe604ced2c37966899f61a7fae16b5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/05_core_governance/evaluator.contract.yaml",
+      "sha256": "8ab04ef793929d3a58fc0c86a3657faa6fa61efbe3a56e0f8cbc544e195ec816",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/fsr_retrieval.contract.yaml",
+      "sha256": "1b70efbcae4cea45afe36b1f344b32b7ca2fd671ec4607ed26fddb0e22a9c0eb",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/health_model.contract.yaml",
+      "sha256": "3ebd9d9ddc0a8b2f16500a849507956167dd6e0750010169b929fd5f892d7c16",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/health_reporting_interface.contract.yaml",
+      "sha256": "905ea7039873c85e6aa89aad53a4a1b16eb3c64596a09ea1be7ae1af26570962",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/kernel.contract.yaml",
+      "sha256": "6a03884f7c3dd9fecc6a627f5088b12c0f09ff12cae944d19ed4cc6e800f9ff4",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/06_core_execution/search_kernel.contract.yaml",
+      "sha256": "f1274f38984f77eb1e3d771cd590bc1d9b7290057c9f2567da322e881594f4da",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/07_core_products/llm_symbol_game_interface.contract.yaml",
+      "sha256": "17eb869c8519e726f12be44dba4568db634c25fd006412a2adbe4dd8a372d0fe",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/07_core_products/packetization.contract.yaml",
+      "sha256": "8804de8792b1888361af0aa67a5b4fa24b0cbec4457016632e549360ea57c44e",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/07_core_products/structure_sweep.contract.yaml",
+      "sha256": "4e7d90b5b1514aecf5c03542784d727184893d4c2051cb58fd9979093b3b1b6d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/08_core_lifts/lift_license.contract.yaml",
+      "sha256": "4bbdc1a419430676f97ce129b29adf0e2ba4c1cb352362fdd5423d3e9cc34d65",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/08_core_lifts/semantic_lift_category.contract.yaml",
+      "sha256": "42c9cc384ee6e08b99ac927400b67bd2ac43ffe1d514d2b3a5905500eae69a28",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/basic_matrix.contract.yaml",
+      "sha256": "adf36fcf75eb9e4397d6fd23e12ae8732b112b1e6f91f539bbc58f05a9b24ff6",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/chain_complex.contract.yaml",
+      "sha256": "94b6040843880b583680c7c2278c90de6c6b8bef8cfd22a46a9d9576307c1679",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/circle_piecewise_linear.contract.yaml",
+      "sha256": "324c3e487b8cb013e03939faf35865349c478c27fcfc3b075620983b70b5b903",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/closure_defect.contract.yaml",
+      "sha256": "0bab8d01d16149ff611c67b8b653b726f6cb00c7f7e1b05a7eaf83f9d03c8949",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/closure_regime.contract.yaml",
+      "sha256": "46598e04c575e1ec3efa33e10a5e96bf6caba70cd44abb1804237ca14707cbe9",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/coboundary_map.contract.yaml",
+      "sha256": "975fcaa257e05b4f489bb5ce96b4a9bb609b043012c08e32aadaa37be20690bf",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/cochain_complex.contract.yaml",
+      "sha256": "536f413aa057a83e9155332968556036884c08bdb399e2ef761e020bbaa7afa3",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/cocycle.contract.yaml",
+      "sha256": "40b0aabcd7c4d96c19addb7e1459bf598e49b08abbd13800c013828c533a7a27",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/cohomology.contract.yaml",
+      "sha256": "cde3a601ee319a93579e6cd0a4ea7a80d357b6701b1d08c82fae11a3d14ab7ab",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/cohomology_class.contract.yaml",
+      "sha256": "fb2812a3f8455dbdbcd2b6d9ab18252f72ec3aa52e67a4eac2e642f013fbbf65",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/combinatorial_chain_functor.contract.yaml",
+      "sha256": "1a9a3f428beace5563add9d3db9a45a8ac17a1e460ad75e5e72d0344178d1b5c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/complex_matrix.contract.yaml",
+      "sha256": "66bc66d3231d4940977ed9a55744a6650eef685ecdc0a50f52c1eba8a16bd985",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/contract_descriptors.contract.yaml",
+      "sha256": "7ed78e55183a05522ff2512d07a8f9271804f8bb990fd5e59bb7b56acce7b56d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/contract_property_witnesses.contract.yaml",
+      "sha256": "cc41db26d13a02958a8ecd42ccb0ba722afc05eb83b4f7c5916ce39bfc34dc0c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/cycle.contract.yaml",
+      "sha256": "ecf61247cd5acdd0d68399c7d85835f098ae2780e5f0d3cb225655e483ad6ad7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/decoherence.contract.yaml",
+      "sha256": "1aab7a3b14f6ac78e604d3fd59529573f6f8487d15284998ccf44351a0298139",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/density_matrix.contract.yaml",
+      "sha256": "b31e6eef328b0b330b6b1ac466af91e9a6ede2e80e936737a98e091dc0d6eefe",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/diagnostic_vector.contract.yaml",
+      "sha256": "a33e479450a1627c053495783fadac0758634faa6b04a71a281aeeffdd3c28dc",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/dual_witness.contract.yaml",
+      "sha256": "1c2b083b1c3ca6a2e00e1cdd48fa1f3dbb054ec1407195cf0dc7a0a44e253a9a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/eigenvalue.contract.yaml",
+      "sha256": "dcfd83e9aa3d17ecc35ca5bc7c6fccb0e683c7ba12d1b5c3a444255dd1d85abe",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/evaluation_hierarchy.contract.yaml",
+      "sha256": "ddea6bdd5efb40933b634d1c9ae03c4bbb659361bfd4c8e4ac8ea027da216552",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/exact_carrier.contract.yaml",
+      "sha256": "013dd2eb77b1aa80706d10f79107121152f4413462a651ac0124dab6f9976aa5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/exact_repair.contract.yaml",
+      "sha256": "20c68cc8c9c331111efb853d7ed2197dd865e26a2aa5486ae9266119d816b5f0",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/finite_obstruction_trichotomy.contract.yaml",
+      "sha256": "f8eefbb9febaadc704a0e8ba968564e9784e414e684e44bdaeb79824a69dc7ee",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/finite_qm/finite_qm_contract_v1.contract.yaml",
+      "sha256": "01e174878023565de5942ee6903edebfc4dd2253ad6bf597ff9d7b4908fa2bcc",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/functional_layer_boundary.contract.yaml",
+      "sha256": "03927c45b940a6684bd13f96a2c3b611508819de5b58346dc3aa0f727b9dc61b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/gamma2_closure_defect.contract.yaml",
+      "sha256": "b843c27ea74f89485a1b7edebe9b08b4971961457c10f7bb12474ad233ba6de4",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/gamma_reconciliation.contract.yaml",
+      "sha256": "c2a16bccd26e381f3aeef1933a807c61ba1fb11d15e59858cc69a0c9d17672fa",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/gram_schmidt.contract.yaml",
+      "sha256": "7a3261661fa64d2b07666f9cb826e71344f9bc6e44d862de6f2a6631fd1fb46d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/hashes.contract.yaml",
+      "sha256": "963c05d4160b2da1884b0fea8254fe458ab22123abf5746b6ea1fb6623ed68e7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/homology_class.contract.yaml",
+      "sha256": "98e1cc1c42ca7aadb7a4c31ce1d521927584ce8c2c42c4507a2d7a069e558404",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/image_kernel.contract.yaml",
+      "sha256": "5eb1abbf5abab79bcea2ef936b7df831e0be6233254c9412fc18b618b52ffcd1",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/incidence_matrix.contract.yaml",
+      "sha256": "94ce9e108da4f7dd27683450f658e64fc563c82dab5d9fd73263d6d441182e5b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/inner_product.contract.yaml",
+      "sha256": "10e7438188193feae0ac9a68b2713b23b9026ecac8164e066a9410b02353cc70",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/invariant_defect_profile.contract.yaml",
+      "sha256": "8830fe5ce41038fdcc53265bb09b67413576e1ab9363713a69a285bb797eed23",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/kleisli_refusal_pipeline.contract.yaml",
+      "sha256": "8604207968da3cdd3f1f408e60735f575a319efb8b3b8d8c28a669fd8cf9fc11",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/lefschetz_operator.contract.yaml",
+      "sha256": "f9c259bc50d4f95f070d40466f8ec12cc1b484b5199e6e7fa79f29e4807e4917",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/lift_candidate.contract.yaml",
+      "sha256": "36723073d645b2966e487be24f732b48667c373b780a762d9183643f006b2d82",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/lift_certificate.contract.yaml",
+      "sha256": "797a82686285b4ddab75202e90fcbb27da0e0227177d10443e693ae1c0ca5230",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/lift_forget_fixed_point.contract.yaml",
+      "sha256": "614ab85bce74590e2e0d42ee4bb5ff47f9edbd4fa5b8a3e73029373def473f75",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/linear_map.contract.yaml",
+      "sha256": "c49301e8446c483add9fd3bee5973548c86029f912a2065ad497a77bc1093f00",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/linear_observer_presentation.contract.yaml",
+      "sha256": "f91b660d8c16c43e9c32d17a98dda7ae301a1db9b532eb05ed1ccae719c097de",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/maurer_cartan_equation.contract.yaml",
+      "sha256": "78fb40b1e1d15af42a18ca2443b34bc3e5d6adf63300fa2671b8964896a4ebf2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/mub_feasibility_wall.contract.yaml",
+      "sha256": "0656a08275a373712f84ae2bc125b6536afebc780c4fcd071d33de399d4196f4",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/normal_form.contract.yaml",
+      "sha256": "0c584f54ddb2488cfaeffeecaf683117057477843c7ea6fc9668de9de5d5d08c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/normal_projection.contract.yaml",
+      "sha256": "cc6f69024be4bc293749e9d92d8bafea7799b3462ad4f4bdbbde2f8c644e6dee",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/observer.contract.yaml",
+      "sha256": "7239792f5cb5734b7958ea5075e0f381b98cf55f077c26ca1862cd285c29e2d1",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/observer_comparison.contract.yaml",
+      "sha256": "2c3342f5c7741c8199be5e2ae0acc38bcc3d90406f245d7a4f3c1b50f9e291d5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/observer_family.contract.yaml",
+      "sha256": "a936a7c813b18ed368a8d8e5e6ccae0a054d251dbf4dffed081140fdaa1ec423",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/observer_gauge.contract.yaml",
+      "sha256": "c01b2c3b3193e96d23c6b1bff42e1ab7ec58cb351e5c47b4e443ec559ad34e8a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/observer_quotient.contract.yaml",
+      "sha256": "d3f2f37444759117a62840e395af7c8c78db925064d066117a60b2efe443b8f3",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/phi1.contract.yaml",
+      "sha256": "693d9a4cbeeb93f6d8753f50ca4625f9acbd6355d60e3c1c3bcd0274fb7453f2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/phi1_obstruction_mass.contract.yaml",
+      "sha256": "29fbf9302d41dd865aa3582f86e68e48c48b7f2cc22bb01c1e6680ac76198f2d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/phi2_quotient_obstruction.contract.yaml",
+      "sha256": "c39a63a0a3c82c3fe7d27b9c311d2368b873e168aa045104849daba619932be4",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/phi3_quotient_obstruction.contract.yaml",
+      "sha256": "ca9e9362f5f372298854941d8c56ebb2397ba5097b311d81cf75d936629a122d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/phi4_quotient_obstruction.contract.yaml",
+      "sha256": "6a3c8632ef0b7a04e2ba4fdf9fe039baa37b8bcf7c914ad17ee8cbfd324dd20c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/primitive_difference.contract.yaml",
+      "sha256": "5d07ddef2128dad3eda22aadc347e23cb1fb026d524edf3e6011b7e0702c8e24",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/product_distance.contract.yaml",
+      "sha256": "dcc18a7e95e57bbd0e03f7f6d60a0f55653fbd1df2394b696e10b37ac5db245f",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/quotient_mass.contract.yaml",
+      "sha256": "c2e95b9a3eacfb41d62ab9e49817184357f51604fb5b0648a1103af5fa737f28",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/replay_hash.contract.yaml",
+      "sha256": "d95b090d037e973b9632ebfcf9f8b3559dc0923ea70beabab0acc070ea6947e7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/residual.contract.yaml",
+      "sha256": "50bb27247b03e96539f20fafa566b18aacf878714ead0fae81197e7225331ed5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/residual_splitting.contract.yaml",
+      "sha256": "7d058216f4f609c647369cf01e3f8f2f995655fd2c54aa702be344f1a16207d4",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/scalar.contract.yaml",
+      "sha256": "5e903b3e24c433a6b3941150347bb9b8b543d752c937512cfc6f8e06069c0217",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/seed.contract.yaml",
+      "sha256": "31021332a977e3a2922a7c5840371bb3aade0ec51e81b6142b6655d42b4a2c64",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/shor_topos.contract.yaml",
+      "sha256": "7cadfc122996f9463dac3acf5bbbb37308e11fa7a5b08a25c9389d1c964e8274",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/simplicial_defect.contract.yaml",
+      "sha256": "93de55b68971b5ce3e4e87cd2a74b6722b465eee2a8cc3a065d0d6943c21327a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/t3_authority.contract.yaml",
+      "sha256": "3b2dc46ba33afd58974fd70e8edf4a7394351513e3fd9322f691305b99615f21",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/transport_amplitude.contract.yaml",
+      "sha256": "b5d14d84150fb4b1e2ee6a650d0f8ecfe3b4603df062397b2f78fd54d6125f49",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/vector_space.contract.yaml",
+      "sha256": "5ad994220f0c2c5c47e574d790e97685e8996efaa0d88d60eec8a9a84a3aa810",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/weighted_l1_norm.contract.yaml",
+      "sha256": "299ab7eed7bdeabe9ebf36f79d1371ebfea7fa30f7c6dc0e071c36f5b0efcb3c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/xi_comparison_policy.contract.yaml",
+      "sha256": "01966e3ce43f5ca518aa05f123a76a47c75aeaa76bc673bfc4704604a8c4710e",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/xi_diagnostic.contract.yaml",
+      "sha256": "8984fde19fc78f28819d36aa79c04b9e2eb8460a13ca4a737e1d514afec3f3e7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/math/xi_tie_breaker.contract.yaml",
+      "sha256": "92cc926941e79ebd67a222dbef0e30349d4c1fa54a329652fac7f6693683a7ed",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/omega_morphism/verdict.morphism.contract.yaml",
+      "sha256": "0667bc602db1e844d472429b85381f8e438da31b3e3750bd18334d7e06cf4809",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/constructor.yaml",
+      "sha256": "e994c5f3abd79ed683dfe601c55caec862f22c5485007f269b3e5b4f48bbba4d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/generator.yaml",
+      "sha256": "99d37c6f90bf1940e9a58f13f5b9df877bac2a5aadd71b4c6eb59821c28ac5e7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/lambda.yaml",
+      "sha256": "d5e0aec116bb832a8aeabc3e3adacf5dda6fc577b3392a2c5752581112c418fa",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/meta.yaml",
+      "sha256": "c2947e6b98fec0b4f0dc1d3ff4c53df47a57a7a218fcaa5a23fc1af3b9277ea2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/omega_id_run.yaml",
+      "sha256": "1f9b912563fdd909aa364fa7e10c7a596e22f5d89ac325d691fec632dedbf135",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/operator.yaml",
+      "sha256": "ed0fab289733ff2459a4558a686768ef5840071f493159946d365e8eba63f62b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/reducer.yaml",
+      "sha256": "bb3af1bb7194312b7d311bb3be6804d9150b2897a38ae6fa9e6b360cfaab3fd1",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/os/transform.yaml",
+      "sha256": "459c47596e6fb53a73547aa93ce97e469a5dc5dc95ab27be49e4e4671c1406c9",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/authority_minting.contract.yaml",
+      "sha256": "26632652e2d494e296591e4f570c7e06324aea7f18f22f0c9fc296a22e64b595",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/bounded_rewrite.contract.yaml",
+      "sha256": "4b8acad7b62fbe4514fc208aa74bd6b100c961b462bdcba5ad80a3f62ece06f8",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/certificate_boundary.contract.yaml",
+      "sha256": "f8af056a889694aa64b233f7926d05b5a6d3f4ef4e912b05179073f0bb4c964e",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/certifiers_lib.contract.yaml",
+      "sha256": "08e328f043dd77c6e9a2bd31283b8d91e590dbf87590fcd89713dddf88fc54ac",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/checked_packet.contract.yaml",
+      "sha256": "0018d22d9b7588a0b1d4c2160f8f6fea6aad82b1c5fc2f6b584a272d191d3fb7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/closure_certificate.contract.yaml",
+      "sha256": "bcc1bc1c0a1d740a098cf3a5b15dbec7cfa157538f7c85721d8af0ba59c8ce4f",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/closure_defect.contract.yaml",
+      "sha256": "00564705dc8840c61bdbcc57914cabf78df1c129d7ed66c8a87c6cb610f920d0",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/closure_regime.contract.yaml",
+      "sha256": "e1db1510766bc94a87bfba5fa63dd072e67dbef898f22f23705cddc140c3e131",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/cochain_primitive_difference.yaml",
+      "sha256": "a330157a9e9425d83d3c55d5c6c21e618c94331607251e8523e5e7665026193d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/coda_gtla.contract.yaml",
+      "sha256": "dc4dfd4ade3f43899b3ff76b546fe05457b00c06b64a547de157c543d79b77e0",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/contract_descriptors.contract.yaml",
+      "sha256": "813d07ff9e77476f7916f35f33cd875242f2ecea55336ca1b927bbf94a962777",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/contract_property_witnesses.contract.yaml",
+      "sha256": "7bdbd2ba0e28d89e9a9708a443e5b6f1f6d704ae3186a62ff4f8dde25b3738e2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/council_standard_decision.contract.yaml",
+      "sha256": "00f8f9f8a7c87d2840e7516c6075dc90b0815cbfe1120badf2618bd5a5e8fe26",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/counterfeit_detection.contract.yaml",
+      "sha256": "c88624ad3027917888b4c67b00315a63ac45b4f9706df308b00df8fdd680b5b2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/deposit.contract.yaml",
+      "sha256": "3d50a7b1da0ba5501645418a873e8a3ab3f6959dbcaf67abe53e1f6319afa69c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/diagnostic_vector.contract.yaml",
+      "sha256": "63eb29647b74aea1fdc8d0218283801d2b39a8635daf95b990cbc6e2c3f6c164",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/dual_witness.contract.yaml",
+      "sha256": "dfbcf8e08994ad8650e1713d0a752937912e780934b456213fb6f8c0afe295e7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/complex_quantum_density_engine.contract.yaml",
+      "sha256": "98fa595b4f19aac021c1ddc3bbc765ef7ec9905ef30e3460c973d50d7d607302",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/cycle_aware_engine.contract.yaml",
+      "sha256": "274a9723bf8ce6210ca880fdb7b9c1a22091af11e6f7424da6c7dec95adfe807",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/cycle_space_projector.contract.yaml",
+      "sha256": "9e50db4b05de3a2e74d3f1185525e6aa16a251aec1572f1d35e6d48fdf142767",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/density_from_h1.contract.yaml",
+      "sha256": "d76ce2fc4d3eb5f96198b6d51818bdd0e302b91122756571f4ca3cdb71097176",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/multipath_iterator_engine.contract.yaml",
+      "sha256": "41ab3c35ca9e924234b6fa5dc46226ac650e37ed476bf898725d91002d62c117",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/obstruction_branch_search_engine.contract.yaml",
+      "sha256": "f91787899865d1317cc6df85bc61689d02be7ba653dc7b486115c305ee620577",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/obstruction_runtime_engine.contract.yaml",
+      "sha256": "e67cacb0332726c68316a63514c42548ec37bb4fe49d0cb3a613adb7a27e9596",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/operator_algebra_engine.contract.yaml",
+      "sha256": "ee4fedfbcebaf0c3093aaf0d035d2769f017ac82db4f33b369ca034110bd1946",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/process_matrix_engine.contract.yaml",
+      "sha256": "435a5c23c0ed209bc97292f8dd6b0a1bfb4a9025f24cef264b9eca383fd3aa72",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/prompt_intake_engine.contract.yaml",
+      "sha256": "6b335235dc8e47db28e4b3e3bebd9a6d8be58745d5bde33e55a976783844ae3b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/qm_engine_validator_rules.yaml",
+      "sha256": "f2f518f0fed0e00e69e8f4c4d8371cf5c60eccd1ba67fbcd821f3628646ca83b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/quantum_channel.contract.yaml",
+      "sha256": "a770bb5c8612456d0ca2dda5b008a3a6853dd0075fe32f310356ea4be9e71ae8",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/quantum_density_engine.contract.yaml",
+      "sha256": "2058bece0258655c0c26f21f76b57348fe11c5cadb05877af968871b5f1bfa40",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/quantum_information_engine.contract.yaml",
+      "sha256": "a1669e5ea5b3d24e48009fef2c17a9c718dd78d204319fc29b4b0791afadc7f6",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/engines/reasoning_density_engine.contract.yaml",
+      "sha256": "dfa93762e23fd160d3fd8e784b38022f4c1a5ee5c1752eac50a6cf5dfae4cf0b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/evaluation_hierarchy.contract.yaml",
+      "sha256": "a13e6d09a560c6bfae59f9547a5c470e736c7ca55f3fd6e0dfbc70b267ccbb21",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/exact_repair.contract.yaml",
+      "sha256": "6d097d8a2ef9b549e936515da73805e483182d30fd9eea246da383153f00f1bb",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/finite_lambda_adapter.contract.yaml",
+      "sha256": "d81c338b5d599d7a391f758be8e44ea75f5aee7f25d28ef81c335e1c5b8e37ad",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/finite_qm_contract_v1.contract.yaml",
+      "sha256": "109c18b02c2ae9078c2e64c05f3eb718f6e1bdcbca90846a9ce3a59c7a05f953",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/functional_lib.contract.yaml",
+      "sha256": "59a031f287ca14979ade73fdb36362e70959a065daa856026f6c8beeb6a4ac6e",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/gamma2.contract.yaml",
+      "sha256": "10247b86f27445b408f0a3147c25a56de6570750c80200749bf371099e498bd7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/gtoc_gtla.contract.yaml",
+      "sha256": "c3a69136be29777f29cb26e6784f43dae51f4a723821bd4c1c11a7ac58f80552",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/hashes.contract.yaml",
+      "sha256": "1a18d61efb47eb64dabf32bdbc0361ebf807096251a7e6bde95ad606c0f284a7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/lib.contract.yaml",
+      "sha256": "2df803fbcf657a37cd7b09de9d1af6e7569359576582a1596970b7eb114d519a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/loop_step.contract.yaml",
+      "sha256": "d0a79e5a395bd01e19fc3ac9c8701b04450a6943e12d6eb6d80968f81017604b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/meron_certificate.contract.yaml",
+      "sha256": "c4eaf564a64b906faedc1d2380533a32444004a2e81d9b099672b1863fbccfa7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/meron_hamiltonian_bridge.contract.yaml",
+      "sha256": "c7b0601e5c3f06cfad278d96f5a6945d96a8a9bdfac1de1a76885b1ece7e58e6",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/observer.contract.yaml",
+      "sha256": "1ad538f7b3008599ea346f110ff865bf044c033363480808abac3befc4603174",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/observer_family.contract.yaml",
+      "sha256": "562d6c216f2ead2dd59869aec976d4b7e6ac41b9d5c717bbcb08bf5fbe8f719e",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/observer_quotient.contract.yaml",
+      "sha256": "9fc15f90c9839c3e3692abfd1d4f0410110606341eb305dcb3d20022853dc546",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/obstruction_mass.contract.yaml",
+      "sha256": "c3ae7c92bfe43e5bdc869afc80c2d69a233e74a1a205523847701cb3e741a80c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_discrete_deformation_algebra/discrete_deformation_algebra.contract.yaml",
+      "sha256": "276f21e686e07316918a76c4885e11140c997adb3c55fbc5c3eee2e42dc71294",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_discrete_deformation_algebra/mub_cochain.contract.yaml",
+      "sha256": "7ba410b791ff8e826193c9d2a178847bcb8442592b0ea48fb88f1027c31891a7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/bi_crossed_product.contract.yaml",
+      "sha256": "edaa768477a2bce95d68a78918d763276eb1112f34856fcab371a5e17dccc111",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/causal_dynamical_triangulation.contract.yaml",
+      "sha256": "a728491fa10ea55ecaad7ef28b6190a0da25df9a7524739e1f1cea6d0aa12642",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/causal_set.contract.yaml",
+      "sha256": "15be41c612059051ed513f8178a961f8afb0d75c34e434ccd9eb8bdf430bf111",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/connection.contract.yaml",
+      "sha256": "0ba929ba9942f6aa332da00b8181ea5b1aaad3f0adc1b2c8d9c2cccb7b7b87be",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/cosmological_constant.contract.yaml",
+      "sha256": "151456c632319d9b67ced93f830f8483f59694006e5ada99a8d232b01f92d0c5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/curvature_tensor.contract.yaml",
+      "sha256": "f13edd6c92bab0c1460aed2ed357b3b7cb4ac233b1ab2d6ee2752e65e8862a7d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/dirac_operator_discrete.contract.yaml",
+      "sha256": "2e840db23ff8d46bcb4a218bbbcf2499a8edc4249ef017c022d605d7c7e45003",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/discrete_spacetime.contract.yaml",
+      "sha256": "11bca5ef3fa21f988ea9077b615828a24d9e8bd53f6192323875cbda49644f18",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/einstein_hilbert_action.contract.yaml",
+      "sha256": "1aeb4853b4af3d781e7e4d74388f6893dfe1b4ab0526f52b73627031be5d1662",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/field_equation.contract.yaml",
+      "sha256": "81f5b8e6de041a405b842005c7cb2e3f3b78c620eef99ba692ab4d4d9a684c57",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/gauge_transformation.contract.yaml",
+      "sha256": "34e0e2f308e64afb486b9c150b466b1b1162751ee3f25f047262738185acb977",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/hamiltonian_constraint.contract.yaml",
+      "sha256": "5fe040ce9b6cc18973dd33f63cd5042c6f60d62ea0c38cdfad83771615f4f6c1",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/holonomy.contract.yaml",
+      "sha256": "53f7fd34d72823318e35446ce00e56fb582c5b9b1fdc740ffe698864471d1855",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/initial_value_formulation.contract.yaml",
+      "sha256": "76ea15e25b8313b4af54d78d1b40b49dc87f6e6d0c2f859f65eef8eb7a606a23",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/loop_quantum_gravity.contract.yaml",
+      "sha256": "95dde4f554c305bf9189df153e2517fb6b68e76a95347cb180c8858b3ca1bb69",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/quantum_group_symmetry.contract.yaml",
+      "sha256": "6c7874eb098d95d0a3a9489a360dfccdf87fc60c4b8b05430c6f62675f6c7243",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/regge_calculus.contract.yaml",
+      "sha256": "5528d02f5a484a64a878f51a9469e05b331043c200a905f52e1374877b7aa85a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/ricci_curvature.contract.yaml",
+      "sha256": "62a713efd035c8c60ce02531366bbabee832ca51f20d29ae31bd409c4de50b5d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/scalar_curvature.contract.yaml",
+      "sha256": "77b7db56bbe3a15009ee5f27d9ce99b210c83e5d4ac87e67348edebc03142b50",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/spectral_triple.contract.yaml",
+      "sha256": "3c151c301777fe742cc121d0504e104d39083b70ede7e8a19df0be166b99ab59",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/spin_connection.contract.yaml",
+      "sha256": "4b4e0882b6f5c0f7182e9c0b8eac01d7c4559fbd5b63bc0d2afbd411fa76fdb9",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/spin_foam.contract.yaml",
+      "sha256": "1e0e4cb32014712019b8c5513c6b553b38ddf5c8cf00e58cf5e27f6ec492a0c0",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/spinor_field.contract.yaml",
+      "sha256": "fd3b7813a787adacf5f5808985264fe2793634fd6efdb29d4182bb339d2e5f78",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_general_relativity/tetrad_formalism.contract.yaml",
+      "sha256": "1e4ccb9308c13e6b598ba731cf97277d05dea8b5a5b3cb87b77d6fd9b6f7451f",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_id_run.contract.yaml",
+      "sha256": "e759e28586452b5e97d0989a24ea013ed0270374f30d6ccb133ffa0620d218ea",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_kernel/exact.contract.yaml",
+      "sha256": "c50f90db489c19496ed80a609abe7e5ad870ac9ec755189791fdd9b31a2743c3",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_kernel/obligation.contract.yaml",
+      "sha256": "7728578ae5d0dac8e95aa86964e9d32cb0db2b72757ba9460b7aad180d489780",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_kernel/observer.contract.yaml",
+      "sha256": "7859101866d0374fcce10ccfa1489ca94ae340778c3dcaa373f5a80cea5f1eb5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_kernel/residual.contract.yaml",
+      "sha256": "bd50fcd8ff2e0712aa6ff97e08b29de4753b9c2c4016ea49312c217f07b3d5ae",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_q_admission.contract.yaml",
+      "sha256": "fc257f69fb0b9f571c194e77576c3abb89305c0fa590ce88de697cad3d7e4729",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_q_descent.contract.yaml",
+      "sha256": "ecec88480763fe5e07bfe51ff0fbbb8e0fc2c9fc48312a7d790f4feb4409bfa5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_q_ledger.contract.yaml",
+      "sha256": "86ecd25c1de56c77d3e3f01a6e416f4468d5e4280faa353351c3de7fb7eefd94",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_q_lib.contract.yaml",
+      "sha256": "9d4efc80279d3e9977b1fa7e6ce367eae43f65a8700b4203577a351ece4d093a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_q_packet.contract.yaml",
+      "sha256": "7d601882692ab00427bc19cce1cfbcab26b9994b54f5a58cde21d7acecd3241d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/algebraic_qft.contract.yaml",
+      "sha256": "ff3ccfd8247208bbc5ccf9c943a08db249f34c45342fb407eaa36195ac37265b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/anyon.contract.yaml",
+      "sha256": "82931435bbe0a8a4b250cd6c2c8f3f541c07968683ae1db1c5a4221701249e0f",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/anyon_model.contract.yaml",
+      "sha256": "37618b59e0f7d6288408baec0582baca3c5f3ba0c309b01c744a4848a236e108",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/bell_state.contract.yaml",
+      "sha256": "35a66620729ed8777e978b086e24ce5e4355c38e6edb37d5e97cff564aa27833",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/classical_structure.contract.yaml",
+      "sha256": "4e53670b2bf5eefc1bc55858a83356335c1da2f6748bf0f152084c9956837fb4",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/completely_positive_map.contract.yaml",
+      "sha256": "e402f88f3054ea184f59f0663671cd194054f48646d7e3ad404d2c4fd9b13644",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/dagger_category.contract.yaml",
+      "sha256": "a8e99678e0c31645d37a515f83c03431a8253685f063c2ac60d14d28eaac61bf",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/density_matrix.contract.yaml",
+      "sha256": "635735d2bc7415c2abaa05642dda0aafd6b0889a88ff0e8576ec5cf00feb6145",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/entanglement.contract.yaml",
+      "sha256": "92a9397f759b0eafc94deb52a473035cae586339608cd0314a76bd76afe29d17",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/entropy.contract.yaml",
+      "sha256": "514bc312d7e521412264a2e91455d4c7668192364d67b9fd4d21f6a8f96df554",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/feynman_diagram.contract.yaml",
+      "sha256": "3455bdaee4d314b8db3615c409fa0d51f74b724ae26834848139fdfd4aff4a99",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/frobenius_algebra.contract.yaml",
+      "sha256": "f3d04b3c82908602e0cc815485d96763638b37832673b8af68fca0c034634f18",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/ghz_state.contract.yaml",
+      "sha256": "ebcb4099f24831f5c3e23b0dcabdc68a50c903636d3b001b71699164909e2b10",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/hilbert_space.contract.yaml",
+      "sha256": "d794f582ae6a33e4e13045da796036282d07a5c3e1c18e852abaee0d7da13f18",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/kraus_operators.contract.yaml",
+      "sha256": "27a9ba247556e9f9b027687508e2823d2dc2112416bf054419d2720f7ccea42c",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/local_operator_algebra.contract.yaml",
+      "sha256": "9e18d4f783f6efe9133e97d2291feda2f403f80877e68b95a70a3b35b6186073",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/measurement.contract.yaml",
+      "sha256": "87afed23750c790c4debedaef00fe8ad1bdd6882f07af3a7bf3ace04be0c0126",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/measurement_update.contract.yaml",
+      "sha256": "4a403385d51e468ff58b90a12eb4707181d282ea94f58375baa3780b2dcbdf1b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/modular_tensor_category.contract.yaml",
+      "sha256": "21a2d5493934f788f35f0ee4302a55e1af329f3938e898c8ee6d12b05ecebbb8",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/no_cloning.contract.yaml",
+      "sha256": "195b2b3c8a9d510d02cab70c9ed1e53635a5050f0320e918fb7dad8737229854",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/observable.contract.yaml",
+      "sha256": "5bc5b7cb48dfa4a2b777e140efa190317f7c3ee34ffaa7774d2360a803d748b2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/path_integral.contract.yaml",
+      "sha256": "f9e07ad9dccd5cd8abae3baab020a3a81eecda9853bc0a6749b9c8aae1cb03e9",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/perturbation_theory.contract.yaml",
+      "sha256": "68b5f1bea009c5cf307e254dde2cae0e29ff6f7087abaa2ce655305695abad98",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/purification.contract.yaml",
+      "sha256": "9e1aa80644519db5207ed89be1e0fcd5d0baca1fdd925c56d5e64e13e0195af5",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/quantum_channel.contract.yaml",
+      "sha256": "01ac9993824b001b4ef5940fa814882509c8a6ef4dbd314254564e26569f19c6",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/quantum_entropy_cone.contract.yaml",
+      "sha256": "ada85f6cfbb5d9dd8b2df1ca9e9e52e87136beb59302a81508d41101799798dd",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/quantum_hamiltonian.contract.yaml",
+      "sha256": "1a260bcd4f875393b22aa1ef2c80c71931ebb558285ceb7ebd30edab5c8b0d5e",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/quantum_mutual_information.contract.yaml",
+      "sha256": "abff02d218ee21a974c2047295ccab76c7d242bb3c13f331130ef26139b6b0f1",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/quantum_relative_entropy.contract.yaml",
+      "sha256": "46bceeaf3fbbd941e51798f4f35ba6d9db91fd632c4d27add8de59c4d37ef3cf",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/quantum_state.contract.yaml",
+      "sha256": "4f8f2deb25f7203d28339a3d1e7c3149fea66ed602589165089489729f8cf92d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/r_matrix.contract.yaml",
+      "sha256": "54d782af62f195bb603b75da09c0ccdd32b673c014afa7d90f912f2a32cd7d64",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/s_matrix.contract.yaml",
+      "sha256": "5c8d1562a15ddd32cb330ae2136131e7ebe1bc3d4a438f46ff08a38bcea0b59a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/scattering_amplitude.contract.yaml",
+      "sha256": "1fc090246c9ede1ccbecc49ef1aae7a4d7cf5f84d153f18a2b91ad59ca7f30ad",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/stinespring_dilation.contract.yaml",
+      "sha256": "715e638ea7758bb2ae60961dd2ee31cc8e29a22f1a579a4e8a606873f2f376a0",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/superselection_sector.contract.yaml",
+      "sha256": "af6642ebd96e4618e7c06b37fa522240ad67a9e26976c45fed93b0cc38be0770",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/teleportation.contract.yaml",
+      "sha256": "a647a69899b11fba2a803f8b2e46527e374e90031c6c8bd7dc5444ca67317b9b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/topological_quantum_computing.contract.yaml",
+      "sha256": "f37db2dd7e70df2fcab831eb41f7aa8f59b290f2cb39078bfcaae38e3bb00aed",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/toric_code.contract.yaml",
+      "sha256": "8052a23943071cb6d805f72b0d442a8b71b956a73de58be132455881348e01ef",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/unitary_operator.contract.yaml",
+      "sha256": "7cf04376312ca3544d68c13694781801d62bfda4de18ed4a815ffe5e9061f040",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/w_state.contract.yaml",
+      "sha256": "4f8ca854edfd760a8fe3e054e795b7716fc8409e4a2aab5d7435742a80a3fd2d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_quantum_physics/yang_baxter_equation.contract.yaml",
+      "sha256": "b6584de73eec473d76d8091846b0c15dc4e981c50d77d224a023b91e4565f6fe",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_runtime.contract.yaml",
+      "sha256": "c14c5e8cef206d4ab7df2201dec4a63914fb69498f83fedf61946fe88c842706",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_solvers/cdcl_sat_solver.contract.yaml",
+      "sha256": "7f113339084d74b05f4479ed76108c6d0bfcda975f96037e386215832e5fa3f2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_solvers/l1_obstruction_solver.contract.yaml",
+      "sha256": "20b52fd7d8c1d1e1fe06423fdd2e2f29c32e8da0c7db41a8e103e96558e902cd",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_solvers/mcts_obstruction_solver.contract.yaml",
+      "sha256": "c9775026288f07d39fc69b529c95637dfcca428b81c49848bbae2b040b063ecc",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_solvers/network_simplex_solver.contract.yaml",
+      "sha256": "592d278a1bf4282805f8b31248c4e272a4e47141315021e1644ed8b203634aaa",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_solvers/omega_solvers.contract.yaml",
+      "sha256": "33eedff95ef5c768ca548ec5f19e87bba1e3aa6cefd7fe2ad42e73f019f9afe7",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_solvers/sheaf_cohomology_solver.contract.yaml",
+      "sha256": "3cd5d72cb27e4f4193c206ccc6a86796e0226a0eb304c286e6dddc23ab323302",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_solvers/yang_mills_solver.contract.yaml",
+      "sha256": "5ad3e7d845c08d05feda8a721fa89f5cf49b10d97f95869872b584fa48a3c4d9",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+      "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+      "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+      "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+      "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/packet.contract.yaml",
+      "sha256": "7591268b5c9a9ce04b42fa28623ad197295cb87bf1f1ecc8fda7b6986027c960",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/terminal_status.contract.yaml",
+      "sha256": "dcebceea6283de914c1f1fc395922abeef57a505bf85c6e47fce0d87dbe0fb21",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/tolerant_float.contract.yaml",
+      "sha256": "a2d7f2d940362ba2bedf358e25e68b7e25ee1428b6cc8a18a1494dc049393151",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+      "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/phi1.contract.yaml",
+      "sha256": "af8a9375630d64dd8bceb51ef2f0c6ee5f3dd4f6e922e7d73d296220d427ed27",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/phi1.yaml",
+      "sha256": "dd6d620d0e6d28b18c91b763e2e72a80c5fda201810385f579af3a7a4b663745",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/primitive_difference.yaml",
+      "sha256": "4e9f68ba7fe80e76bdf4891be3e6875cb9de3df7e1549730df3ef56b2f97a4fa",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/quotient_mass.contract.yaml",
+      "sha256": "a7d4a653eeda9ca36d6316d798ac7b998d6c52b4aab923ce5412a17f1d94abc0",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/rewrite_scheduler.contract.yaml",
+      "sha256": "5d907bc18a7dfc768d8a901e019c95e0fd27fee879aafbc4ce0009f1b1a8b30a",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/run.contract.yaml",
+      "sha256": "c23769b676e0020441d9abc01e47eaf09a646902818aab80b7006e46a7046f4d",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/run_folder.contract.yaml",
+      "sha256": "b0221d51f5abff00fab2d50c3f4cfd082a681b6d5fbaea49ce17d8d4bebb980b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/seed.contract.yaml",
+      "sha256": "d10a30b5c1539844e1d4907425b6fade0d50977af6ae3638cf0a26e133dfcfa6",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/trichotomy.contract.yaml",
+      "sha256": "af98ec5be7658c82aa5ba68f62c853ad50933f59358d65b49514bd90947a47b2",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/trichotomy.yaml",
+      "sha256": "b9aea5b5aa2d0e7e693981df31a9ef10e8000a710aa66e8307529092b198221f",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/xi_diagnostic.contract.yaml",
+      "sha256": "04145bf6b2f1ba16c39c6a54cae565d7278e7732546dbf7d727db61d3b4632cd",
+      "disposition": "RECONCILIATION_REQUIRED"
+    },
+    {
+      "projection": "omega_engine_governance/contracts/contract_canonical_definitions/rust/xi_tiebreak.contract.yaml",
+      "sha256": "f8c14856fc8e3af04526c7f659f002434dcfa3583a0dca2efc62c5c2dc2d3b0b",
+      "disposition": "RECONCILIATION_REQUIRED"
+    }
+  ]
+}

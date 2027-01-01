@@ -1,0 +1,24 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives:v1.0.0
+title: '# omega_wdp::primitives  `AuthorityEffect: None.`  Named modules for the 19L57G1
+  primitives and their local interpretat...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/mod.rs
+module: primitives
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives
+  file: crates_rs/omega_wdp/src/primitives/mod.rs
+symbols: []
+owns:
+- lib
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

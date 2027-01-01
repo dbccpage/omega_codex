@@ -1,0 +1,1 @@
+{"AuthorityEffect": "None", "receipts": 84, "refused": []}

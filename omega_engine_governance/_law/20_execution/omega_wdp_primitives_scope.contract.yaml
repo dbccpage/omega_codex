@@ -1,0 +1,29 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_scope:v1.0.0
+title: 'Primitive — **scope**: a result carries the scope it was certified under.  Crate
+  boundary: coda-terminal.  Source: `F...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/scope.rs
+module: primitives::scope
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::scope
+  file: crates_rs/omega_wdp/src/primitives/scope.rs
+symbols:
+- Scope
+- sealed
+- with_note
+owns:
+- scope
+- sealed
+- with_note
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

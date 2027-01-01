@@ -1,0 +1,118 @@
+{
+  "authority_effect": "None",
+  "outside_repository": true,
+  "rows": [
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "symbol-game-help.txt",
+      "name": "symbol-game-help",
+      "output_sha256": "11bbb50ab18b5c471852e63b9864c85dc91a00e6e29bd41ccf20f4768c82b213",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "alias-help.txt",
+      "name": "alias-help",
+      "output_sha256": "92ff4c636938af29c0f38c39755fa3b8d7bc9944963d1d7849380eb65a6c2dfb",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "gate-list.txt",
+      "name": "gate-list",
+      "output_sha256": "bdd24302a3a8b2ee592b469872727c3c2952fe3e98ec1307aea96591cb56000d",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "no-research-import.txt",
+      "name": "no-research-import",
+      "output_sha256": "49e70cf299bde05851d9651a6cc1eebd14834186d8793e1e1cbe926543735b53",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "pins.txt",
+      "name": "pins",
+      "output_sha256": "374fba9798b92ee30665d072b99aef247b725f26035a014a507556663aace0d8",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "preflight.txt",
+      "name": "preflight",
+      "output_sha256": "4039937b46057f120cf5183e6bbc91d1940d421f37acb25ddb421c0dd6c00e5d",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "lifts.txt",
+      "name": "lifts",
+      "output_sha256": "8c7209d8088daef910183669cf33326d0476e42a4600bbb50a090bb37dbcd38f",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "build.txt",
+      "name": "build",
+      "output_sha256": "bbf6142fdc6914b5f2bcadc261aa02a72eb650837a0af42c7adbfc29e95d692d",
+      "status": "PASS"
+    },
+    {
+      "mismatches": [],
+      "name": "installed-record-parity",
+      "records": 837,
+      "status": "PASS"
+    },
+    {
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "log": "occupied-output.txt",
+      "name": "occupied-output",
+      "output_sha256": "c57896c91d60d77233b261fe6bede7c40007c7b073864a7f5b2e8f3c22fa16fa",
+      "status": "PASS"
+    },
+    {
+      "name": "occupied-output-preserved",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "log": "history-without-repository.txt",
+      "name": "history-without-repository",
+      "output_sha256": "c4748b8b9a409ea40d839f762733e0218d10c9b4c02b6f40cf6093e1ecbf8102",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "historical-replay.txt",
+      "name": "historical-replay",
+      "output_sha256": "ac88476f0eb836a411492e6379a1194a7a93ba88ea621bb39a95f24b6fbb6101",
+      "status": "PASS"
+    },
+    {
+      "name": "historical-receipt-closure",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "log": "historical-ledger.txt",
+      "name": "historical-ledger",
+      "output_sha256": "ac88476f0eb836a411492e6379a1194a7a93ba88ea621bb39a95f24b6fbb6101",
+      "status": "PASS"
+    }
+  ],
+  "schema": "omega.level-engine.installed-wheel-validation.v2",
+  "status": "PASS"
+}

@@ -1,0 +1,69 @@
+[package]
+autotests = false
+name = "omega_epk"
+version.workspace = true
+edition = "2021"
+description = "Evaluated Path Kernels (LGGR I, II, III, IV, V, and VI: exact path composition, completion reflection, soundness check, Gram probing, and detector adequacy)."
+authors = ["Anomalon Contributors"]
+license.workspace = true
+
+[dependencies]
+omega_kernel = { path = "../omega_kernel" }
+blake3 = "1.8"
+omega_policy = { path = "../omega_policy" }
+omega_holonomy = { path = "../omega_holonomy" }
+omega_homology = { path = "../omega_homology" }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "2"
+omega_types = { path = "../omega_types" }
+omega_functional = { path = "../omega_functional" }
+omega_replay = { path = "../omega_replay" }
+omega_linear_algebra = { package = "linear_algebra", path = "../omega_linear_algebra" }
+
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/omega_local_green_global_red_lggr`.
+
+[[test]]
+name = "lggr_prime_seam"
+path = "../tests/omega_local_green_global_red_lggr/lggr_prime_seam.rs"
+
+[[test]]
+name = "residual_family_wiring"
+path = "../tests/omega_local_green_global_red_lggr/residual_family_wiring.rs"
+
+[[test]]
+name = "v2_field_isolation"
+path = "../tests/omega_local_green_global_red_lggr/v2_field_isolation.rs"
+
+[[test]]
+name = "canary_no_raw_payload"
+path = "../tests/omega_local_green_global_red_lggr/canary_no_raw_payload.rs"
+
+[[test]]
+name = "cross_instance_stability"
+path = "../tests/omega_local_green_global_red_lggr/cross_instance_stability.rs"
+
+[[test]]
+name = "recurrence_accounting"
+path = "../tests/omega_local_green_global_red_lggr/recurrence_accounting.rs"
+
+[[test]]
+name = "round_trip_gamma2_zero"
+path = "../tests/omega_local_green_global_red_lggr/round_trip_gamma2_zero.rs"
+
+[[test]]
+name = "terminalize_row_seal"
+path = "../tests/omega_local_green_global_red_lggr/terminalize_row_seal.rs"
+
+[[test]]
+name = "wire_phi1_gamma2"
+path = "../tests/omega_local_green_global_red_lggr/wire_phi1_gamma2.rs"
+
+[[test]]
+name = "lggr_v_allocation_budget"
+path = "../tests/omega_local_green_global_red_lggr/lggr_v_allocation_budget.rs"

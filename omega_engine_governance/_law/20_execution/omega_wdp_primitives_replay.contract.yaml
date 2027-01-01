@@ -1,0 +1,27 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_replay:v1.0.0
+title: 'Primitive — **replay**: rebuild a regime from genesis.  Crate boundary: coda-carrier.  Source:
+  `model.py::replay`; Le...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/replay.rs
+module: primitives::replay
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::replay
+  file: crates_rs/omega_wdp/src/primitives/replay.rs
+symbols:
+- replay_from
+- replay
+owns:
+- replay_from
+- replay
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

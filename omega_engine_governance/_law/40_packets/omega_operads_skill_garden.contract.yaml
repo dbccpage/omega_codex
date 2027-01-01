@@ -1,0 +1,24 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_operads:skill_garden:v1.0.0
+title: Nomination-only skill archival policy. This kernel performs no filesystem effects.
+kind: rust_file_contract
+status: active
+crate: omega_operads
+file: crates_rs/omega_operads/src/skill_garden.rs
+module: skill_garden
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_operads
+  module: skill_garden
+  file: crates_rs/omega_operads/src/skill_garden.rs
+symbols:
+- execute
+owns:
+- execute
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

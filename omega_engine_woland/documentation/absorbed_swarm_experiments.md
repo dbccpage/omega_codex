@@ -10,21 +10,6 @@ This note keeps what they measured and says where each useful piece now sits in
 Woland. Jeremy approved deleting the whole folder on 2026-11-16 once these lessons
 landed. Its bytes remain in git at commit `cb9c724145b420f7e0067ce95c05b5263ab965d2`.
 
-## Receipts
-
-Reviewed 2026-11-16 by Claude (thread "Fold other swarms into Woland"). The tree
-digest is the SHA-256 of `sha256sum` over every file in sorted path order, cut to
-16 hex characters.
-
-| Folder | Files | Bytes | Tree digest | Finding | Disposition |
-|---|---:|---:|---|---|---|
-| `concurrent_code_engineering_swarm` | 96 | 48,837,497 | `2d35fd2f19997e9d` | Compact role directives beat raw-receipt and traceback feedback on one seed | Folded: `domain/role_directives.py`, `LggrGluingAdapter.role_directives`; folder deleted |
-| `lggr_rsi_swarm` | 79 | 207,587,453 | `ed5630b8848c66e9` | LGGR helps host rules, live controllers absorb it, out-of-model false accepts rise | Folded as rules R2 and R3 below; folder deleted |
-| `concurrent_five_agent_swarm` | 68 | 24,028,906 | `e47b179bee3aa812` | No LGGR advantage over a strong conventional checker | Folded as rule R4; folder deleted |
-| `live_five_agent_swarm` | 55 | 5,939,790 | `89a082674dd3868d` | Same null result, serial scheduler | Folded as rule R4; folder deleted |
-| `grok_swarm_lab` | 58 | 10,244,078 | `8de24a031491375e` | Offline v2 rerun: B and C tie (33 commits each, 309 vs 310 attempts) | Folded as rule R4; folder deleted; its sealed zip (SHA-256 `fd233b5e…`) stays in history at `cb9c7241` |
-| `parent.py` | 1 | | `ac7b7d705f028b96` | Shared arm/wave loop for the five children | Deleted; superseded by Woland bouts and `replay.py` |
-
 ## Rules Woland keeps
 
 **R1. Give each seat one compact directive, not the raw receipt.** Raw signed receipts
