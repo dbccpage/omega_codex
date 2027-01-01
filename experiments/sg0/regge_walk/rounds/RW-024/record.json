@@ -1,0 +1,111 @@
+{
+ "round": "RW-024",
+ "selected_lift": null,
+ "alternative_lifts": [],
+ "new_terms": [
+  "ambient cyclic-subgroup equality criterion",
+  "generated residue-subgroup criterion",
+  "combined-residue augmentation audit",
+  "embedding-sensitive cokernel equality"
+ ],
+ "claims": [
+  {
+   "id": "RW-024-C1",
+   "status": "PROVED",
+   "text": "For L=col(D), c in Z^m, U in GL_m(Z), and d=U^-1 c, one has L+Zc=L+Zd iff in G=Z^m/L the classes satisfy [d] in Z[c] and [c] in Z[d]."
+  },
+  {
+   "id": "RW-024-C2",
+   "status": "PROVED",
+   "text": "For two appended columns C, equality L+col(C)=L+col(U^-1 C) is equivalent to mutual containment of the two generated residue subgroups in G, equivalently to integer matrices A,B,X,Y with U^-1 C=C A+D X and C=U^-1 C B+D Y."
+  },
+  {
+   "id": "RW-024-C3",
+   "status": "PROVED",
+   "text": "Paired covariance [D|C] to [UD|UC] always preserves the cokernel up to isomorphism and preserves all determinantal divisors and Smith invariants because U is unimodular; this does not imply equality with [D|U^-1 C]."
+  },
+  {
+   "id": "RW-024-C4",
+   "status": "CHECKED",
+   "text": "With L=Z(0,2), U=[[1,1],[0,1]], c=(1,2), d=(-1,2), L+Zc=L+Zd although U does not stabilize L; with c=(0,1), the two augmented quotients are Z and Z_2."
+  },
+  {
+   "id": "RW-024-C5",
+   "status": "CHECKED",
+   "text": "For D=diag(2,2), U=[[1,1],[0,1]], c=(0,1), d=(-1,1), the ambient subgroups L+Zc and L+Zd are distinct but both quotients are Z_2, proving abstract quotient isomorphism does not imply subgroup equality."
+  },
+  {
+   "id": "RW-024-C6",
+   "status": "CHECKED",
+   "text": "For the declared 4x4 rank-3 D and cumulative columns v1,v2,v3,v4, the augmented matrices have ranks and determinantal divisors (1,1,2,0), (1,1,1,0), (1,1,1,6), (1,1,1,2), with cokernels Z+Z2, Z, Z6, Z2 respectively."
+  },
+  {
+   "id": "RW-024-C7",
+   "status": "PROVED",
+   "text": "The invariant factors of D alone do not generally determine the cokernel after appending columns; same D with odd-parity v1,v2 gives coker Z, while appending even vectors in L leaves coker Z+Z2."
+  },
+  {
+   "id": "RW-024-C8",
+   "status": "UNRESOLVED",
+   "text": "Whether certification/refutation is universally a genuine operation outside R1 and R2 beyond this finite audit remains unresolved."
+  },
+  {
+   "id": "RW-024-C9",
+   "status": "UNRESOLVED",
+   "text": "Historical c1 through c8, the seven-break E, and the occurrence-parity condition remain unresolved; no missing table or M is recovered or invented, and h=2 remains separate."
+  }
+ ],
+ "countermodels": [
+  "D=diag(2,2), U=[[1,1],[0,1]], c=(0,1), d=(-1,1): L+Zc and L+Zd are distinct but both cokernels are Z2.",
+  "L=Z(0,2), U=[[1,1],[0,1]], c=(1,2), d=(-1,2): equality holds without U stabilizing L.",
+  "Same L and U with c=(0,1), d=(-1,1): cokernels Z and Z2 are not even abstractly isomorphic.",
+  "Same 4x4 D: appending odd-parity columns v1=(1,0,0,0), v2=(0,1,0,0) gives cokernel Z, while appending even columns in L leaves cokernel Z+Z2, refuting determination by base SNF alone."
+ ],
+ "operads": [
+  {
+   "name": "GeneratedResidueSubgroupAugmentation",
+   "scope": "Finite free abelian ambient lattice Z^m with fixed column lattice L=col(D), arbitrary finite appended column list C, and comparison under U in GL_m(Z) or fixed-D augmentation.",
+   "evidence": "RW-024 exact cyclic and two-column mutual-membership criteria; nonstabilizer and isomorphic-unequal examples; exact 4-row rank-deficient staged SNF audit.",
+   "open_obligations": "Extend to arbitrary numbers of appended columns and general rank-deficient bases; classify when so-called base-SNF-only cases are Aut(G)-invariant; keep separate from any geometric or physical interpretation."
+  },
+  {
+   "name": "CumulativeColumnSNFAudit",
+   "scope": "Cumulative appending of columns to a fixed 4-row rank-deficient non-diagonal integer matrix, with exact determinantal divisors, free rank and torsion.",
+   "evidence": "RW-024 D and stages v1,v2; v3; v4 giving SNF sequences (1,1,1,0), (1,1,1,6), (1,1,1,2).",
+   "open_obligations": "Test more than four appended columns, non-redundant rank-deficient bases, and bases with equal SNF but different residue embeddings."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "AbstractCokernelIsomorphism-Is-Not-Ambient-Subgroup-Equality",
+   "scope": "Quotients of Z^m by embedded subgroups generated after fixing D and appending one or more columns.",
+   "evidence": "RW-024 diag(2,2) example where distinct L+Zc and L+Zd yield isomorphic Z2 quotients.",
+   "open_obligations": "Classify embedded subgroups with isomorphic cokernels in higher rank and with torsion; do not conflate equality with isomorphism in later rounds."
+  },
+  {
+   "name": "BaseSNFAlone-Is-Not-Enough-For-AugmentedCokernel",
+   "scope": "Augmentation of a fixed integer matrix D by specified integer columns, especially rank-deficient D.",
+   "evidence": "RW-024 same D produces coker Z or Z+Z2 depending on parity residues of appended columns.",
+   "open_obligations": "Determine exact Aut(G)-invariant special cases where the warning does not apply."
+  },
+  {
+   "name": "PairedRowAction-Is-Not-FixedD-Covariance",
+   "scope": "Comparisons of [D|C], [UD|UC], and [D|U^-1 C] under U in GL_m(Z).",
+   "evidence": "RW-024 paired covariance proof and non-stabilizing U examples.",
+   "open_obligations": "Keep ambient subgroup equality distinct from cokernel isomorphism under U when U does not preserve L."
+  }
+ ],
+ "move_class": "neither",
+ "move_class_note": "The round proves a criterion, supplies exact counterexamples, and audits determinantal divisors/SNF using existing abelian-lattice structure. No new structural lift or witnessed-defect repair occurs; certification/refutation is recorded separately and is only a scope-limited candidate outside R1/R2.",
+ "ledger_line": "RW-024 [neither]: proved cyclic-subgroup iff and 2-col residue criterion; diamond iso-unequal; nonstable examples; 4x4 rank3 D audit A2/A3/A4 SNF (1,1,1,0),(1,1,1,6),(1,1,1,2); base SNF insufficient; historical unresolved.",
+ "open_obligations": [
+  "Extend the exact criterion and audit to arbitrary numbers of appended columns and general non-diagonal rank-deficient or non-saturated D.",
+  "Characterize exactly when base SNF plus no residue data can determine an augmented cokernel, including Aut(G)-invariant subgroup conditions.",
+  "Keep RW-021 S1/S2 conditional and do not recover or invent M.",
+  "Keep historical c1 through c8 and the seven-break E UNRESOLVED; do not invent a missing occurrence or sign table.",
+  "Keep the h=2 strict failure separate from unresolved occurrence parity.",
+  "Do not introduce a 3-cell absent a concretely witnessed H2/H1 fusion.",
+  "Determine whether certification/refutation remains a genuine non-R1/R2 operation beyond the present finite audit."
+ ],
+ "next_prompt": "ROUND RW-025: MULTI-COLUMN RESIDUE SUBGROUPS AND AUT(G)-INVARIANT CASES. (1) Extend RW-024 to k appended columns C in Mat_{m x k}(Z): prove exact necessary and sufficient membership conditions for L+col(C)=L+col(U^-1 C) under U in GL_m(Z), and give explicit examples for k>=3 where the two generated residue subgroups are unequal yet the two cokernels are isomorphic. (2) Give exact conditions under which the SNF or cokernel type of [D|C] can be inferred from the base SNF alone; separate cases where the appended subgroup is Aut(G)-invariant, trivial, full, or forced by order data from cases needing combined residues. (3) Use one explicit 4-row non-diagonal rank-deficient integer D with at least five appended columns cumulatively; compute exact determinantal divisors, SNF, free rank and torsion at every listed stage. Include a comparison with a second set of appended columns using the same D and another base D with equal SNF but different residues. (4) Continue the R1/R2 test: seek any operation that is genuinely neither obstruction removal nor structure construction, and distinguish certification/refutation from a possible new rule. Restrictions: keep RW-021 S1/S2 conditional; recover or invent no M; keep the h=2 strict failure separate from unresolved occurrence parity; keep historical c1..c8 and seven-break E UNRESOLVED; invent no table; introduce no 3-cell absent a witnessed H2/H1 fusion. End with the exact RECORD JSON including move_class and scope-limited reusable operads/antibodies."
+}

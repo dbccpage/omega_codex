@@ -1,0 +1,12 @@
+{
+ "round": "RW-024",
+ "finish": "stop",
+ "prompt_tokens": 4449,
+ "completion_tokens": 35541,
+ "reasoning_tokens": 30352,
+ "cost": 0.006268584,
+ "latency_s": 154.1,
+ "record_parsed": true,
+ "move_class": "neither",
+ "lift": null
+}

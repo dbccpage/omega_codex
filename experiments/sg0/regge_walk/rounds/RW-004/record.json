@@ -1,0 +1,88 @@
+{
+ "round": "RW-004",
+ "selected_lift": null,
+ "alternative_lifts": [],
+ "new_terms": [
+  "formal redundant face",
+  "2-boundary kernel relation",
+  "single-occurrence sign reversal",
+  "sum-preserving subdivision",
+  "certification-or-refusal guard"
+ ],
+ "claims": [
+  {
+   "id": "RW4-C1",
+   "status": "PROVED",
+   "text": "For F1=s+a+b, F2=s+c+d, F3=F1-F2, the integral kernel of partial_2 is Z(1,-1,-1), H2 is Z, H1 is 0, and H0 is Z."
+  },
+  {
+   "id": "RW4-C2",
+   "status": "PROVED",
+   "text": "The face defects are 2,4,-2; D(n1F1+n2F2+n3F3)=2n1+4n2-2n3; every 2-cycle has zero defect, and F1 and F2+F3 have equal boundary and equal defect 2."
+  },
+  {
+   "id": "RW4-C3",
+   "status": "PROVED",
+   "text": "Reversing all occurrences of the shared edge s globally preserves defects and homology, while reversing only the s-occurrence in F2 gives partial_1 partial_2(F2')=2(v0-v1) nonzero and destroys validity of the cell complex."
+  },
+  {
+   "id": "RW4-C4",
+   "status": "CHECKED",
+   "text": "Raw modulo-2 reduction of phi is vertex-exact before and after adding faces, whereas primitive normalization by the cycle-image gcd 2 is not exact modulo 2,3, or 5; raw modulo 3 and 5 are also not exact."
+  },
+  {
+   "id": "RW4-C5",
+   "status": "PROVED",
+   "text": "Subdividing s into s1+s2 with values (2,-1) leaves partial_2 kernel, H1, H2, and all face defects unchanged; intermediate vertex potential values depend on the chosen sum-preserving split while cycle/face data do not."
+  },
+  {
+   "id": "RW4-C6",
+   "status": "CHECKED",
+   "text": "Under an object-level definition of obstruction, exact certification, diagnostic countermodel construction, and refusal of a lossy inference are neither R1 nor R2; primitive normalization is R1 in this case and redundant face attachment is R2."
+  },
+  {
+   "id": "RW4-C7",
+   "status": "UNRESOLVED",
+   "text": "It remains unresolved whether certification/refusal constitutes a genuine universal third progress class or merely discharge of verification obligations; universal exhaustion by R1/R2 is not claimed."
+  },
+  {
+   "id": "RW4-C8",
+   "status": "PROVED",
+   "text": "The formal 2-cycle F1-F2-F3 and the basis relations among gamma1,gamma2 are distinct: gamma1,gamma2 are Z-independent in ker(partial_1), while F1-F2-F3 is a nonzero kernel element of partial_2."
+  }
+ ],
+ "countermodels": [
+  "Single-occurrence reversal F2'=-s+c+d yields partial_1(F2')=2(v0-v1), so partial_1 partial_2 is nonzero; retaining F3 gives rank-3 columns and zero kernel, while refitting F3'=F1-F2' still leaves a nonzero graph boundary.",
+  "Raw modulo-2 reduction admits the vertex potential (0,1,0,0), while primitive-normalized loop data L(gamma1)=1 gives no potential modulo 2; raw and primitive reductions cannot be identified when gcd(2,2)>1.",
+  "Adding F3=boundary(gamma1-gamma2) does not enlarge im(partial_2), so H1 is already zero without F3; the new face creates a kernel/H2 element rather than filling a previously unfilled 1-cycle."
+ ],
+ "operads": [
+  {
+   "name": "MultiFaceBoundaryKernelDefect",
+   "scope": "Finite connected directed formal 2-complexes with Z-valued additive 1-cochains, oriented face boundaries satisfying partial_1 partial_2=0, possible redundant faces, integral kernel of partial_2, and face-defect evaluation.",
+   "evidence": "RW-004: computed kernel Z(1,-1,-1), H2=Z, H1=0, defects 2,4,-2, equal-boundary evaluation, and invariance under sum-preserving subdivision.",
+   "open_obligations": "Non-saturated face-boundary images and torsion in H1, multiple independent 2-cycles, nonzero H1, higher cells, and nonabelian composition only after a witnessed additive failure."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "Single-Occurrence-Flip-Breaks-d2-Zero",
+   "scope": "Formal directed cell complexes in which one directed edge occurs in several oriented face boundaries and additive signs are used.",
+   "evidence": "RW-004: global reversal of s preserves defects and homology, but reversing only its occurrence in F2 changes defect 4 to 2 and produces partial_1 partial_2=2(v0-v1) nonzero.",
+   "open_obligations": "Systematize the distinction among global edge-coordinate reversal, full face-orientation reversal, and compensating sign changes that preserve partial_1 partial_2=0."
+  }
+ ],
+ "move_class": "neither",
+ "move_class_note": "The round contains R2 face attachment and R1 primitive normalization, but its central certification test gives clear neither operations: exact proof certification, countermodel diagnosis, and refusal of a lossy inference change no structure and remove no already witnessed object-level compatibility failure. Meta-guards straddle the classification if epistemic uncertainty is counted as obstruction; universal R1/R2 exhaustion remains unresolved.",
+ "ledger_line": "RW-004 [neither]: F3=gamma1-gamma2 gives Z2=Z(1,-1,-1), H2=Z, H1=0, defects 2,4,-2; single-occurrence reversal breaks d2=0; raw mod2 exact vs primitive not; certification/refusal outside R1/R2.",
+ "open_obligations": [
+  "Test complexes where im(partial_2) is a proper sublattice of ker(partial_1), including non-saturated boundaries and torsion in H1.",
+  "Test multiple independent 2-cycles and several face-boundary relations rather than a single kernel generator.",
+  "Keep certification, obligation discharge, and object-level obstruction removal distinguished without making the taxonomy definitional.",
+  "Formalize global edge reversal, complete face reversal, and compensating sign changes that preserve partial_1 partial_2=0.",
+  "Determine behavior of primitive normalization when the cycle image is zero or when gcd(d,m)>1 for composite m.",
+  "Check whether refinements of multiple shared edges can affect any invariant beyond presentation-level potential values.",
+  "Prevent formal H2, face attachment, or torsion from being interpreted as geometric filling, curvature, or physical structure."
+ ],
+ "next_prompt": "RW-005: NON-SATURATED FACE IMAGES, H1 TORSION, AND CERTIFICATION SCOPE. Work only with finite symbolic directed cell complexes and additive Z or Z/m comparisons; assume no geometry, metric, connection, symmetry, or physical interpretation. Use the five-edge graph s:v0->v1, a:v1->v2, b:v2->v0, c:v1->v3, d:v3->v0 with cochain values s=1,a=1,b=0,c=1,d=2 and cycles gamma1=s+a+b (raw value 2), gamma2=s+c+d (raw value 4). Compare three complexes: A with one face F having boundary gamma1; B with one face G having boundary 2*gamma1; C with faces G1,G2 both having boundary 2*gamma1. For each compute partial_1 partial_2, rank, ker(partial_2), im(partial_2), H1 as an abelian group, H2, and all face defects. Determine exact vertex-potential existence and cocycle status for raw phi and for primitive loop functional L(gamma1)=1,L(gamma2)=2 modulo 2,3,5, noting that B and C may yield Z/2 torsion in H1. Check whether C's kernel G1-G2 is a 2-cycle and whether it changes H1 or defects. Reverse one occurrence of a shared edge or of a doubled gamma1 cycle and report exactly which failures violate partial_1 partial_2=0. Subdivide one edge appearing in two faces with two different integer sum-preserving splits and compare all invariant data versus intermediate potential values. Classify each operation under R1/R2, explicitly testing certification, refusal of a lossy quotient, normalization, and face attachment; report any clear neither operation. Do not introduce torsion-valued comparisons or nonabelian composition unless a witnessed failure demands it. No lift menu unless genuinely required; selected lift must be fully recorded. Return exact certificates, at most one operad and one antibody, and a self-contained next prompt."
+}

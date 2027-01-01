@@ -1,0 +1,104 @@
+{
+ "round": "RW-020",
+ "selected_lift": null,
+ "alternative_lifts": [],
+ "new_terms": [
+  "axis-partition realization",
+  "bounded-coordinate lower bound L_B",
+  "S1-S4 strict predicates",
+  "S4a/S4b repeated-one split",
+  "determinantal divisor Delta_k",
+  "scalar-sum augmented-column predictor"
+ ],
+ "claims": [
+  {
+   "id": "RW020-C01",
+   "status": "ASSUMED",
+   "text": "The strict-realization comparison is conducted in the coordinate-partition model: each nonzero coefficient c_j is assigned to one of three axes and D_i is the sum on axis i. Applicability to the historical graph requires the absent occurrence table."
+  },
+  {
+   "id": "RW020-C02",
+   "status": "PROVED",
+   "text": "For bound B, every N-term realization satisfies L_B(D)=sum_{D_i!=0} ceil(|D_i|/B) <= N; for B=1, N is congruent mod 2 to sum |D_i|. S2 is B=h-1; fixed-M S1 is B=M with M<h; existential S1 is equivalent to S2."
+  },
+  {
+   "id": "RW020-C03",
+   "status": "CHECKED",
+   "text": "Under S2, q=(1,2,2) admits both 8 and 9 terms iff h>=3; q=(1,1,2) admits 8 but not 9 at h=2, and both at h>=3; q=(1,2,3) never admits 8 and admits 9 iff h>=4. Signed (-1,1,2) and (1,-1,2) have the same criteria."
+  },
+  {
+   "id": "RW020-C04",
+   "status": "CHECKED",
+   "text": "For fixed S1 bound M>=2: q=(1,2,2) admits 8 and 9 iff M<h<=floor(3M/2); q=(1,1,2) admits 8 and 9 iff M<h<=2M; q=(1,2,3) admits 9 and never 8 iff M<h<=floor(4M/3). For M=1 only q=(1,1,2),h=2 gives 8 terms."
+  },
+  {
+   "id": "RW020-C05",
+   "status": "CHECKED",
+   "text": "S3 rejects (1,2,2), (1,1,2), and both signed variants among the listed cases, accepting (1,2,3). S4a accepts (1,1,2) and (1,2,3) but rejects (1,2,2); S4b accepts only (1,2,3). With no coefficient bound, every accepted three-coordinate q admits both 8 and 9 terms."
+  },
+  {
+   "id": "RW020-C06",
+   "status": "CHECKED",
+   "text": "The universal recorded eight-break no-go is refuted under each standalone variant S1, S2, S3, S4a, S4b. A conjunction of S2 (or tight S1) with S3 or S4b excludes eight terms among the listed cases, while S4a does not because of q=(1,1,2)."
+  },
+  {
+   "id": "RW020-C07",
+   "status": "CHECKED",
+   "text": "For diag(2,2) augmented by two columns, SNF is (Delta_1,Delta_2/Delta_1) with Delta_1=gcd(2,a,b,c,d) and Delta_2=gcd(4,2a,2b,2c,2d,ad-bc). The pairs ((1,0),(0,1)) and ((1,0),(1,0)) give SNF (1,1) and (1,2), respectively, despite identical column sums 1,1."
+  },
+  {
+   "id": "RW020-C08",
+   "status": "CHECKED",
+   "text": "For diag(1,2,2), the same embedded pairs give SNF (1,1,1) versus (1,1,2), i.e. trivial cokernel versus Z/2, again with identical column sums 1,1 and entry gcd 1."
+  },
+  {
+   "id": "RW020-C09",
+   "status": "PROVED",
+   "text": "A scalar-sum or single-entry-gcd predictor cannot determine the cokernel of an augmented noncyclic base presentation; the diag(2,2) and diag(1,2,2) pairs are explicit countermodels. Class vectors or determinantal divisors/augmented SNF must be retained."
+  },
+  {
+   "id": "RW020-C10",
+   "status": "UNRESOLVED",
+   "text": "The historical c1..c8 boundary/occurrence/a-b/x table and modulus remain absent, so the exact relational E and the seven-break orbit modulo m are unresolved; no values were invented."
+  },
+  {
+   "id": "RW020-C11",
+   "status": "ASSUMED",
+   "text": "No 3-cell is adjoined and no geometric, metric, connection, curvature, or physical gauge interpretation is inferred from these finite algebraic checks."
+  }
+ ],
+ "countermodels": [
+  "S2 8-term counterexample to universal no-go: q=(1,2,2), h=3, D=(3,6,6), coefficients 2+1, 2+2+2, 2+2+2; all |c_j|<3.",
+  "S1 8-term counterexample with M=8,h=9: D=(9,18,18), coefficients 8+1, 8+8+2, 8+8+2; all |c_j|<=8<9.",
+  "Unit-bound parity case: q=(1,1,2), h=2 gives D=(2,2,4); eight unit terms are possible but nine are impossible, while opposite signs in (-1,1,2) do not change the parity.",
+  "Noncyclic augmentation: diag(2,2) with columns (1,0),(0,1) gives trivial cokernel, while columns (1,0),(1,0) gives Z/2; both have column sums (1,1).",
+  "Rank-three extension: diag(1,2,2) with columns (0,1,0),(0,0,1) gives trivial cokernel, while (0,1,0),(0,1,0) gives Z/2; both have column sums (1,1)."
+ ],
+ "operads": [
+  {
+   "name": "BoundedAxisPartitionAndAugmentedSNFAudit",
+   "scope": "Finite three-axis integer-sum realizations with per-term bound B<h and finite free-abelian presentation matrices whose base is in Smith diagonal form with at most two appended columns, tested in ranks two and three.",
+   "evidence": "RW-020 derives exact N=8/9 criteria for q=(1,2,2),(1,1,2),(1,2,3), reproduces the seven-term D=(30,-20,0) at B=9, and computes exact SNFs for diag(2,2) and diag(1,2,2).",
+   "open_obligations": "Generalize to non-diagonal original bases, higher rank, more than two columns, noncyclic torsion beyond exponent two, and multi-axis coefficient occurrences; keep the unavailable historical occurrence table unresolved."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "Scalar-Gcd-Cannot-Detect-Noncyclic-Augmentation",
+   "scope": "Finite abelian cokernel presentations with noncyclic base SNF and appended columns, where only column sums or a single entry gcd are available.",
+   "evidence": "Base diag(2,2) and diag(1,2,2): two column pairs with identical sums (1,1) yield trivial cokernel versus Z/2.",
+   "open_obligations": "Replace scalar tests by class vectors or determinantal-divisor/SNF computation in all higher-rank cases; classify when cyclic specialization legitimately reduces to scalar gcd."
+  }
+ ],
+ "move_class": "neither",
+ "move_class_note": "The round certifies predicate distinctions, refutes a universal no-go with countermodels, and exhibits failure of a scalar SNF predictor. It neither removes a witnessed symbolic obstruction using existing structure nor constructs a selected new structure; refusal/refutation certification again falls outside R1/R2.",
+ "ledger_line": "RW-020 [neither]: froze S1-S4; S2 admits 8-term q=(1,2,2) (h>=3), 9-term q=(1,2,3) (h>=4); standalone 8-break no-go refuted; diag(2,2)/(1,2,2) two-column pairs separate 0 from Z2 despite equal scalar sums; c1..c8/E unresolved.",
+ "open_obligations": [
+  "Keep c1..c8, occurrence, a-b, x, and modulus data absent; exact seven-break E remains permanently unresolved in this transcript.",
+  "Distinguish standalone S1-S4 from historical conjunctive predicates in any future citation; conditioned survival is recorded for S2/S1 with S3 or S4a/S4b.",
+  "Test whether multi-axis occurrence of a single break invalidates the coordinate-partition lower bound; this requires the missing occurrence table.",
+  "Extend augmented-SNF classification beyond diag(2,2) and diag(1,2,2), beyond two appended columns, and to higher-rank noncyclic bases.",
+  "Do not introduce a 3-cell unless an H2/H1 fusion is concretely witnessed; do not infer geometry or physical gauge structure from these finite presentations."
+ ],
+ "next_prompt": "RW-021: NONCYCLIC HIGHER-RANK AUGMENTATION AND CONJUNCTION AUDIT. (1) Extend the augmented-column test to base SNF diag(2,4) and rank-three diag(1,2,6) or diag(2,3,6), with two and three appended concrete columns. Give exact determinantal divisors/SNFs, and produce at least one pair with equal coordinate sums and equal entry gcd but different cokernels; also state whether any vector-residue rule works uniformly. (2) For the strict predicates, record explicitly the conjunction tables S1/S2 with S3, S4a, S4b for eight and nine terms on q=(1,2,2),(1,1,2),(-1,1,2),(1,-1,2),(1,2,3), including h=2 parity and zero-coordinate conventions. (3) Keep c1..c8 and seven-break E unresolved; invent no table. No 3-cell without witnessed H2/H1 fusion. (4) Report R1/R2 move class and at most one operad and one antibody. Try to distinguish certification/refutation from any genuine obstruction removal or structure construction."
+}

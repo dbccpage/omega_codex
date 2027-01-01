@@ -1,0 +1,84 @@
+{
+ "round": "RW-018",
+ "selected_lift": null,
+ "alternative_lifts": [],
+ "new_terms": [
+  "cokernel residue functional r(v)",
+  "weak-strict model",
+  "strict quotient-coprime condition"
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "status": "CHECKED",
+   "text": "The explicit c1..c8 boundary, occurrence, a/b, axis, and x-value table is not present in the supplied record."
+  },
+  {
+   "id": "C2",
+   "status": "UNRESOLVED",
+   "text": "Because the c1..c8 and x-table is absent, the seven-break realizations and the exact E, E+2Z orbit, and E modulo m cannot be enumerated without inventing values."
+  },
+  {
+   "id": "C3",
+   "status": "CHECKED",
+   "text": "Under the weak no-cancellation three-axis reading, the eight positive entries 1..8 distributed as (8+7+1),(6+5),(4+3+2) give D=(16,11,9), h=1, and pairwise gcd 1."
+  },
+  {
+   "id": "C4",
+   "status": "CHECKED",
+   "text": "The weak h=2 example (1,1),(1,3),(1,1,1,3) gives D=(2,4,6), h=2 and quotients (1,2,3), showing that any historical strictness predicate must exclude more than non-cancellation, nonzero axes, and pairwise coprime quotients."
+  },
+  {
+   "id": "C5",
+   "status": "CHECKED",
+   "text": "Under h>M and pairwise coprime distinct quotients, the minimal number of terms is at least 9 for M=8,9,10,12 and is attained at h=M+1; explicit nine-term witnesses exist for M=9,10,12."
+  },
+  {
+   "id": "C6",
+   "status": "PROVED",
+   "text": "For a 3-dimensional presentation with Smith form diag(1,1,g), adding columns v1,...,vk produces Z_{gcd(g,r(v1),...,r(vk))}, where r(v) is the induced functional to Z_g; two added columns give gcd(g,r(v1),r(v2))."
+  },
+  {
+   "id": "C7",
+   "status": "CHECKED",
+   "text": "Two presentations with Smith form (1,1,12) can give different quotients after adding e1: Z12 for diag(1,1,12) and Z2 for a unimodularly transformed presentation with residue functional (2,3,1)."
+  },
+  {
+   "id": "C8",
+   "status": "UNRESOLVED",
+   "text": "No new genuine R1/R2 counterexample was verified; this round is diagnostic and algebraic verification rather than a structural lift."
+  }
+ ],
+ "countermodels": [
+  "Weak-strict reading: (1,1),(1,3),(1,1,1,3) gives D=(2,4,6), h=2 and pairwise coprime quotients (1,2,3), so no unqualified eight-break h>1 no-go follows from the stated weak conditions.",
+  "Same Smith form (1,1,12): A=diag(1,1,12) and A'=U^{-1}A with U last row (2,3,1) give different quotients after adding e1: Z12 versus Z2.",
+  "The same multiset {8,8,8,6,-8,-6,-6} can support multiple face/occurrence assignments; without x-values their E-values cannot be collapsed into one orbit."
+ ],
+ "operads": [
+  {
+   "name": "AddedColumnCokernelQuotient",
+   "scope": "Three-dimensional integer presentations with SNF diag(1,1,g), one or two added columns, and a recorded residue functional r to Z_g.",
+   "evidence": "RW-018: coker(A,v1,...,vk) is Z_g modulo the generated residues, giving Z_gcd(g,r1,...,rk); explicit Z12 versus Z2 example demonstrates dependence on r.",
+   "open_obligations": "Generalize to noncyclic torsion, rank greater than three, and presentations without a rank-three Smith diag(1,1,g); do not use it to infer gauge groups."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "SmithForm-Does-Not-Determine-Augmented-Torsion",
+   "scope": "Integer presentations whose cokernel torsion is quotiented by newly recorded columns; bare Smith invariants alone are insufficient.",
+   "evidence": "The presentations diag(1,1,12) and A'=U^{-1}diag(1,1,12) with U last row (2,3,1) have the same SNF but adding e1 gives Z12 and Z2 respectively.",
+   "open_obligations": "Always record the full residue functional for each added column, not merely the un-augmented Smith form."
+  }
+ ],
+ "move_class": "neither",
+ "move_class_note": "The round is exact diagnosis, finite verification, and a routine cokernel-quotient theorem; there is no new structural lift and no confirmed obstruction removal. The h=2 countermodel is a definitional audit, not a new R1/R2 rule. No genuine new counterexample beyond diagnostic/refusal operations was established.",
+ "ledger_line": "RW-018 [neither]: c1..c8 absent, E unresolved; weak h1 D=(16,11,9) and h2 countermodel D=(2,4,6); h>M strict quotient needs >=9 terms for M=8,9,10,12; added columns give Z_gcd(g,r1,r2); bare SNF insufficient.",
+ "open_obligations": [
+  "Recover the absent c1..c8 boundary/occurrence/a-b/x table or permanently mark the exact E enumeration as unavailable.",
+  "State the historical strictness predicate so that the h=2 example D=(2,4,6) is included or excluded explicitly.",
+  "Resolve whether the strict condition really requires h>M, distinct quotients, or pairwise coprime quotients.",
+  "Resolve the exact E and E+2Z orbit modulo m once the missing x-values and modulus are supplied.",
+  "Generalize added-column torsion reduction only when a noncyclic torsion or rank-greater-than-three presentation is actually witnessed."
+ ],
+ "next_prompt": "RW-019: STRICTNESS AND RESIDUE RECORD AUDIT. (1) Check whether the full historical record supplies c1..c8 boundary, a/b occurrence, face-sign, x-value, and modulus m. If not, do not invent them; mark the seven-break E enumeration permanently UNRESOLVED and list the missing fields. (2) Compare RW-018's weak h=2 example D=(2,4,6) from (1,1),(1,3),(1,1,1,3) against the historical strict predicate. Until explicitly excluded, mark the eight-break no-go for h>1 CONDITIONAL; distinguish the clauses h>M, h greater than every actual |m_i|, distinct quotients, and pairwise coprime quotients. (3) Verify the nine-term witnesses for h>M, M=9,10,12, and test whether any eight-term construction with quotient pattern (1,2,2) or signed terms survives the precise strict predicate. (4) For two added columns, test the formula Z_gcd(g,r1,r2) on non-coordinate functionals and give one same-SNF pair with different two-column quotients. (5) Continue R1/R2 search; do not add a 3-cell without a witnessed H2/H1 fusion. At most one operad and one antibody."
+}

@@ -1,0 +1,44 @@
+{
+  "replay": {
+    "rows": 15,
+    "replay_failures": []
+  },
+  "summary": {
+    "A": {
+      "calls": 5,
+      "verified": 1,
+      "failed": 4,
+      "statuses": {
+        "VERIFIED": 1,
+        "WRONG": 4
+      },
+      "median_latency_s": 0.82,
+      "mean_tokens_out": 21.2,
+      "mean_tokens_in": 69.6
+    },
+    "B": {
+      "calls": 5,
+      "verified": 1,
+      "failed": 4,
+      "statuses": {
+        "VERIFIED": 1,
+        "WRONG": 4
+      },
+      "median_latency_s": 0.75,
+      "mean_tokens_out": 17.6,
+      "mean_tokens_in": 200.6
+    },
+    "C": {
+      "calls": 5,
+      "verified": 1,
+      "failed": 4,
+      "statuses": {
+        "VERIFIED": 1,
+        "WRONG": 4
+      },
+      "median_latency_s": 0.96,
+      "mean_tokens_out": 22.0,
+      "mean_tokens_in": 320.6
+    }
+  }
+}

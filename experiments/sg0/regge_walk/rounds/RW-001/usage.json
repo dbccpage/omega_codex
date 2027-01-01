@@ -1,0 +1,12 @@
+{
+ "round": "RW-001",
+ "finish": "stop",
+ "prompt_tokens": 1080,
+ "completion_tokens": 13285,
+ "reasoning_tokens": 9264,
+ "cost": 0.0041151,
+ "latency_s": 40.8,
+ "record_parsed": true,
+ "move_class": "ambiguous",
+ "lift": "Z-graded comparison cover (voltage lift)"
+}

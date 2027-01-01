@@ -1,0 +1,104 @@
+{
+ "round": "RW-007",
+ "selected_lift": null,
+ "alternative_lifts": [],
+ "new_terms": [
+  "determinantal divisor",
+  "saturation quotient",
+  "compensated pair reversal",
+  "whole multiple-cycle subset reversal",
+  "signed sum-preserving subdivision split",
+  "intermediate potential"
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "status": "PROVED",
+   "text": "The rank-three graph has cycle basis gamma_i=a_i+b_i, and every face column in the cycle basis satisfies partial_1 partial_2=0 exactly."
+  },
+  {
+   "id": "C2",
+   "status": "CHECKED",
+   "text": "SNF factors are D1:(1,1,30), D2:(1,1,12), D3:(1,1,12), D4:(1,2) with rank 2; corresponding H1 are Z/30, Z/12, Z/12, Z plus Z/2, and H2 are 0,0,Z^2,Z^2."
+  },
+  {
+   "id": "C3",
+   "status": "CHECKED",
+   "text": "Image indices in saturation are 30,12,12, and D4 saturation index 2; D4 saturation is the plane x+y+z=0 while its image is the even-x sublattice."
+  },
+  {
+   "id": "C4",
+   "status": "CHECKED",
+   "text": "Raw face-defect gcds are 6,6,6,12; primitive face-defect gcds are 1,1,1,2 for D1-D4."
+  },
+  {
+   "id": "C5",
+   "status": "CHECKED",
+   "text": "For tested moduli 4,6,8,9,12, raw exactness holds only at m=6; raw D4 cocycle holds at m=4,6,12, giving non-exact cocycles at m=4,12; primitive exactness/cocycle never holds among the tested m>1."
+  },
+  {
+   "id": "C6",
+   "status": "CHECKED",
+   "text": "A single-occurrence edge flip breaks closure; compensated a_i,b_i flips, constituent-cycle reversal, whole-face reversal, and proper subset reversals preserve closure."
+  },
+  {
+   "id": "C7",
+   "status": "CHECKED",
+   "text": "Whole-face reversal only changes the sign of a defect, while reversing a proper multiple-cycle subset changes face evaluation by -2 sum_{i in S} c_i p_i and can alter modular residues."
+  },
+  {
+   "id": "C8",
+   "status": "CHECKED",
+   "text": "Subdividing a1 with splits 5+7 and -4+16 preserves cycle evaluations, face defects, SNF and homology data, while intermediate potentials differ modulo 6 (5 versus 2)."
+  },
+  {
+   "id": "C9",
+   "status": "PROVED",
+   "text": "Equal raw face-defect gcd does not determine image index or saturation, as witnessed by D1 versus D2 and by D3 versus D4."
+  },
+  {
+   "id": "C10",
+   "status": "CHECKED",
+   "text": "Adding a duplicate face in D3 changes H2 from 0 to Z^2 without changing image, SNF, H1 or saturation."
+  },
+  {
+   "id": "C11",
+   "status": "UNRESOLVED",
+   "text": "Whether certification and refusal are permanently distinct move classes or discharges of higher-order obligations remains open."
+  }
+ ],
+ "countermodels": [
+  "D1 and D2 have the same raw face-defect gcd 6 but different image indices 30 and 12, so face-defect equality cannot determine image index.",
+  "D4 has raw face-defect gcd 12 yet rank-two image, saturation quotient Z/2, and free H1 summand; face divisibility cannot determine saturation or full homology.",
+  "D3 duplicates a face without changing image, showing that a duplicate 2-cell can alter H2 while leaving the cycle obstruction unchanged.",
+  "Signed subdivisions 5+7 and -4+16 produce different intermediate potentials modulo 6 while giving identical cycle, defect, and SNF invariants.",
+  "A single-occurrence edge flip breaks closure in Z, while reversing the paired a_i,b_i occurrences restores it and only negates a constituent-cycle term."
+ ],
+ "operads": [
+  {
+   "name": "RankThreeCompositeLatticeDefect",
+   "scope": "Finite connected directed graphs with a free rank-three cycle basis and Z-valued additive 1-cochains, supporting integer face-relation matrices, SNF, H2, saturation, and raw/primitive face defects.",
+   "evidence": "Exact computations for D1-D4 in RW-007, including rank-deficient saturation, duplicate faces, signed reversal probes, and sum-preserving subdivision.",
+   "open_obligations": "Generalize to arbitrary rank; classify shared-edge compensated reversals; compare multiple moduli and non-saturated lattice additions; test whether primitive normalization can be edgewise integer after all signed subdivisions."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "FaceDefectGcd-Not-Saturation-Or-SNF",
+   "scope": "Integer face complexes with a Z-cochain and raw or primitive face defects; prevents inference of image index, saturation, or homology from the gcd of face defects.",
+   "evidence": "D1 versus D2 share raw defect gcd 6 but have indices 30 and 12; D4 has raw defect gcd 12 but saturation index 2 and free H1 summand.",
+   "open_obligations": "Determine additional invariants needed to reconstruct image saturation and test composite-modulus face defects without relying on defect gcd."
+  }
+ ],
+ "move_class": "neither",
+ "move_class_note": "The round mainly certifies arithmetic, saturation, homology, reversal, and subdivision data in the existing formal framework. Certification and refusal are clear neither operations; duplicate-face attachment is clear structure construction while face attachment can be ambiguous; therefore neither class is forced to cover the round.",
+ "ledger_line": "RW-007 [neither]: rank-3 bouquet phi=(12,18,30); D1-D4 SNF (1,1,30),(1,1,12),(1,1,12),(1,2); H1=Z30,Z12,Z12,Z+Z2; H2=0,0,Z2,Z2; sat indices 30,12,12,D4 plane index2; reversals and signed splits checked.",
+ "open_obligations": [
+  "Classify all compensated multi-edge sign reversals in graphs with shared edges among several cycles.",
+  "Resolve when signed subdivision preserves an edgewise integer primitive normalization and when only the cycle functional remains integral.",
+  "Test composite moduli and partial gcd factors beyond 4,6,8,9,12.",
+  "Determine whether certification and refusal are permanent additional move classes or higher-order obligations.",
+  "Test additions of faces to the D4 non-saturated plane lattice and track changes in saturation, SNF, and defect cocycles."
+ ],
+ "next_prompt": "RW-008: NON-SATURATED PLANE ADDITION AND SHARED-EDGE COMPENSATION. Work only with finite directed cells and Z-valued additive comparisons, with no geometry or physical interpretation. Start from the four-field graph with vertices v0,v1,v2,v3, edges a_i:v0->v_i and b_i:v_i->v0, cycles gamma_i=a_i+b_i and cycle cochain phi(gamma)=(12,18,30). Let L be generated by (2,-1,-1),(4,-1,-3),(4,-3,-1),(2,1,-3), which has rank two, saturation x+y+z=0, and index 2. Add admissible face columns one at a time that can enlarge or saturate L: for example (1,0,-1) (an element of L_sat with odd x), then (1,-1,0), then a face not in the plane and finally a duplicate of a chosen face. For each stage compute exact partial_1 partial_2, SNF, determinantal divisors, H1, H2, image saturation, index, and raw/primitive face defects. Test cocycle and exactness modulo 2,3,4,5,6,7,8,9,10,12,18,24. Use two different faces sharing coefficient a1 and perform single-edge flips, compensated two-edge flips, whole-face reversals, and reversal of at least one multi-cycle subset; report closure versus exactness versus cocycle residues separately. Subdivide one edge appearing in at least three faces using two signed sum-preserving splits, one retaining divisibility of all edge values by 6 and one not, and separate invariant cycle data from intermediate potentials. Explicitly classify each operation as R1, R2, both, or neither, and do not force certification or refusal into R1/R2. Return exact certificates and at most one operad and one antibody."
+}
