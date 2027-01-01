@@ -825,3 +825,20 @@ Bounded equivalence E_n compares all demanded readouts after words of length at 
 The Ray4 fixture adds what the signed-Hadamard gate fixture does not: closed projective rays with nonzero representatives (`rayCross` requires nonzeroness), closure of the H/X/Z controls on rays (`ray_controls_closed`), a stable sound Z/X readout (`rayZX_stable`, `rayZX_sound`), and H unsoundness for that readout (`rayH_unsound`) — sign/ray identification separated from sector-energy splitting.
 
 Canonical source: `fm/lean/Aleph/FiniteControlDescent.lean`. Compiled 2026-12-24 under Lean v4.35.0 (pinned toolchain), Lean core + local Aleph modules (no Mathlib), exit 0. Axiom audit: 40 `#print axioms` prints (every public theorem in the module) in one end-of-file block, no `sorryAx`. `canDecodeAll_iff_sound` depends on `Classical.choice` (its realized-report decoder chooses representatives); every other audited public theorem is choice-free, with axioms a subset of {propext, Quot.sound}. Propositional wrappers (`liftKernel_maximal`, `liftKernel_no_obstruction`, `liftKernel_idempotent`, `repair_exact`) are not headline results. These are demand-relative mathematical statements, not a derivation of physical controls or TOE.
+
+## GR-QM DAG imports [TFQM-89, TFQM-90]
+
+Added 2027-01-01 (see the claim ledger section "GR-QM DAG imports
+(2027-01-01)" and the change log). Two DERIVED GR-QM nodes from
+`dag/derivation_dag.json` are now carried in this package's `lean4/`:
+DER-12701, the area-spectrum ladder as a finite fixture (Casimir n(n+2),
+smallest nonzero level 3 at spin one half, never a perfect square;
+DERIVED_CONDITIONALLY at source), and DER-16579, the shared 1+3 simplicial
+Cauchy sandwich with its Spin(2) lift and proper SR × GR × QM image
+(LEAN4_AND_RUST_VERIFIED at source). Both are finite fixtures at their
+stated terms. Neither is a continuum gravity result, and no `lake build`
+was run in the importing pass; the scoped build is owed. DER-24461 (the
+LQG/GR kinematical witness) and DER-15042 (HaPPY) were located in the same
+search and deliberately not copied, for the import-closure and
+aggregate-size reasons recorded in the ledger.
+

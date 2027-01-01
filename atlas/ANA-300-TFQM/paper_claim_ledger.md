@@ -234,4 +234,26 @@ Read the [integrated section](paper.md#which-records-survive-composition), the [
 
 **Countermodels:** Q8 same rotation/different contrast, H₂ same pre-magnitude/different post-intensity, Bell local consistency without positive joint extension. The last is not a proof of the first two nor conversely.
 
+## GR-QM DAG imports (2027-01-01)
+
+**AuthorityEffect:** None. From the same strict Regge/GR/GR-QM search of
+`dag/derivation_dag.json` that produced ANA-200 ledger §15. The two Lean
+copies below were **not compiled in this pass**; their status is their DAG
+status at source. Registered here as TFQM-89 and TFQM-90, continuing the
+master table's numbering without editing its rows.
+
+| ID | Sec | Tag | Scoped Statement | Lean 4 On-Disk Evidence | Rust / Python On-Disk Evidence | Supplied Terms & Exact Limit |
+|---|---|---|---|---|---|---|
+| `TFQM-89` | §7 (GR-QM) | Derived [Lean 4], conditional at source | DER-12701: area spectrum as a finite fixture — one Casimir n(n+2) on every weight of a spin ladder, smallest nonzero level 3 at spin one half, never a perfect square. | `lean4/AreaSpectrumLadder.lean` (copied from `fm/lean/Aleph/WitnessedDifference/AreaSpectrumLadder.lean`, sha256 in its provenance block; lib `GrQmDagImports`; not compiled in this pass) | — | DAG status DERIVED_CONDITIONALLY. A finite fixture, not the LQG area operator; no continuum or Barbero–Immirzi claim (cf. OWE-10704: those constants are not in the Codex). |
+| `TFQM-90` | §7 (GR-QM) | Derived [Lean 4] | DER-16579: shared 1+3 simplicial Cauchy sandwich, 24 pentachora (3,1) inertia, cover-compatible Spin(2) lift, 1-bit sheet memory, proper SR × GR × QM image. | `lean4/JointLorentzianCausalSpinor.lean` (copied from `fm/lean/Aleph/WitnessedDifference/JointLorentzianCausalSpinor.lean`, sha256 in its provenance block; lib `GrQmDagImports`; not compiled in this pass) | — | DAG status LEAN4_AND_RUST_VERIFIED at source. Also present in ANA-669-CHALMERS; the finite sandwich is the whole claim — no dynamics, no continuum limit. |
+
+**Located, not copied (fences).** DER-24461 (LQG/GR kinematical witness:
+SU(2) trivalent spin admissibility and flat Regge deficit 360 − 6·60 = 0;
+theorem verified in `fm/lean/Derivations/Reasoning/FiniteQuantumModels.lean`)
+is not copied: that file imports `Aleph.Sciences.Quantum.*`, outside this
+package's closure. DER-15042 (HaPPY mechanisms) is not copied: its only
+source is the 330 KB aggregate `fm/lean/Derivations/HappyThreeReadings.lean`.
+DER-12610 is not shortlisted: the existing `lean4/CausalOrder.lean` copy
+lacks the node's key theorem `boost_preserves_timelikeLt`; a diff is owed
+before any use.
 

@@ -4,6 +4,14 @@
 
 ---
 
+## GR-QM DAG imports — 2027-01-01
+
+- `paper_claim_ledger.md` gained the section "GR-QM DAG imports (2027-01-01)": **TFQM-89** (DER-12701, area-spectrum ladder, DERIVED_CONDITIONALLY at source) and **TFQM-90** (DER-16579, joint Lorentzian causal spinor, LEAN4_AND_RUST_VERIFIED at source), plus located-not-copied fences for DER-24461, DER-15042 and DER-12610. No existing TFQM-nn row changed and no DAG node is closed by this entry.
+- Copied `lean4/AreaSpectrumLadder.lean` and `lean4/JointLorentzianCausalSpinor.lean` from their `fm/lean/Aleph/WitnessedDifference/` owners, provenance blocks with source sha256 prepended, no declaration edited; registered both under a new `GrQmDagImports` lib at the end of `lean4/lakefile.lean`.
+- Verification in this pass: none — no `lake build` was run. The copies' status is their DAG status at source; a scoped `lake build GrQmDagImports` is the owed check.
+
+---
+
 ## RN-025–RN-029 cross-registration and RN-029 open entry — 2026-12-25
 
 - `paper_claim_ledger.md` Part 4 gained entry 6: **RN-029 (OPEN)** — sufficient retention without a complete externally supplied description of future comparison demands, with its solution criterion and the two excluded trivial non-solutions. No TFQM-nn claim was added and no DAG node is closed by it.

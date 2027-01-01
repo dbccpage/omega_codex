@@ -1866,3 +1866,8 @@ lean_lib CliffordCartanReconstruction where
   roots := #[`CliffordReconstruction, `PauliCliffordEquivalence, `PauliModuleClassification,
     `GaussianRationalMixer, `BellSumOfSquares,
     `LorentzCartanReconstruction]
+
+-- GR-QM DAG imports (2027-01-01): DER-12701 area-spectrum ladder and
+-- DER-16579 joint Lorentzian causal spinor, copied from fm/lean/Aleph.
+lean_lib GrQmDagImports where
+  roots := #[`AreaSpectrumLadder, `JointLorentzianCausalSpinor]
