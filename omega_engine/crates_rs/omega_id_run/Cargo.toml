@@ -7,13 +7,13 @@ description = "ID-Calculus end-to-end run: seed -> invariant-defect discovery ->
 
 [dependencies]
 omega_policy = { path = "../omega_policy" }
-omega_homology = { path = "../omega_homology" }
-linear_algebra = { path = "../omega_linear_algebra" }
+omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
+linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 # Rung A — exact Φ₁ solver + dual witness, the sealed exact classifier, and the
 # contract government (SchemaGate admission, NoAuthorityGuard firewall, Blackrod/Woland).
-omega_solvers = { path = "../omega_solvers" }
-omega_functional = { path = "../omega_functional" }
-omega_engines = { path = "../omega_engines" }
+omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
+omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
+omega_engines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_engines" }
 omega_contracts = { path = "../omega_contracts" }
 omega_types = { path = "../omega_types" }
 omega_lifts = { path = "../omega_lifts" }

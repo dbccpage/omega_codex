@@ -1,0 +1,197 @@
+[package]
+autotests = false
+name = "omega_solvers"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+description = "Canonical solver/certifier set for the Omega Engine"
+
+[dependencies]
+omega_category_theory = { path = "../omega_category_theory" }
+omega_policy = { path = "../../../../omega_engine/crates_rs/omega_policy" }
+
+omega_types = { path = "../../../../omega_engine/crates_rs/omega_types" }
+linear_algebra = { path = "../omega_linear_algebra" }
+omega_homology = { path = "../omega_homology" }
+omega_functional = { path = "../omega_functional" }
+omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_combinatorics = { path = "../omega_combinatorics" }
+omega_holonomy = { path = "../omega_holonomy" }
+omega_number_theory = { path = "../omega_number_theory" }
+omega_homotopy_type_theory = { path = "../omega_homotopy_type_theory" }
+# hodge_global_evaluator implements omega_epk::v2::GlobalEvaluatorReplay in the lib
+# target. omega_epk must never depend on omega_solvers (that WOULD cycle).
+omega_epk = { path = "../../../../omega_engine/crates_rs/omega_local_green_global_red_lggr" }
+nalgebra = "0.33"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+thiserror = "2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+rand = "=0.10.2"
+blake3 = "1.5"
+num-complex = { version = "0.4.6", features = ["serde"] }
+sprs = "0.11"
+rand_distr = "=0.6.0"
+hex = "0.4"
+
+[dev-dependencies]
+omega_replay = { path = "../../../../omega_engine/crates_rs/omega_replay" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/omega_solvers`.
+
+[[test]]
+name = "blind_spot_capacity_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/blind_spot_capacity_conformance.rs"
+
+[[test]]
+name = "bqnf_cochain_bqnf_fsign"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_bqnf_fsign.rs"
+
+[[test]]
+name = "bqnf_cochain_pyval"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_pyval.rs"
+
+[[test]]
+name = "bqnf_cochain_quantile_boundaries"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_quantile_boundaries.rs"
+
+[[test]]
+name = "bqnf_cochain_store"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_store.rs"
+
+[[test]]
+name = "bqnf_cochain_streams"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_streams.rs"
+
+[[test]]
+name = "bounded_l1_allocation"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/bounded_l1_allocation.rs"
+
+[[test]]
+name = "conformance_phi1"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/conformance_phi1.rs"
+
+[[test]]
+name = "convex_geometry_denominators"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/convex_geometry_denominators.rs"
+
+[[test]]
+name = "dead_module_audit"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/dead_module_audit.rs"
+
+[[test]]
+name = "claim_terms_gate_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/claim_terms_gate_conformance.rs"
+
+[[test]]
+name = "f2_cubic_fibre_peel"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/f2_cubic_fibre_peel.rs"
+
+[[test]]
+name = "f2_cubic_fibre_published_tables"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/f2_cubic_fibre_published_tables.rs"
+
+[[test]]
+name = "finite_belief_game"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/finite_belief_game.rs"
+
+[[test]]
+name = "finite_computation_extension"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/finite_computation_extension.rs"
+
+[[test]]
+name = "finite_stream_interpreter"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/finite_stream_interpreter.rs"
+
+[[test]]
+name = "hodge_false_green_kill"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/hodge_false_green_kill.rs"
+
+[[test]]
+name = "hodge_packet_binding"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/hodge_packet_binding.rs"
+
+[[test]]
+name = "lggr_soundness_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/lggr_soundness_conformance.rs"
+
+[[test]]
+name = "normal_forms_parity"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/normal_forms_parity.rs"
+
+[[test]]
+name = "network_simplex_basic"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/network_simplex_basic.rs"
+
+[[test]]
+name = "network_simplex_hardening"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/network_simplex_hardening.rs"
+
+[[test]]
+name = "obl1a_distribution_bound_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/obl1a_distribution_bound_conformance.rs"
+
+[[test]]
+name = "obl1a_sharp_distribution_bound_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/obl1a_sharp_distribution_bound_conformance.rs"
+
+[[test]]
+name = "periodic_refinement_spectrum_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/periodic_refinement_spectrum_conformance.rs"
+
+[[test]]
+name = "phi1_boundary"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/phi1_boundary.rs"
+
+[[test]]
+name = "phi1_carrier_validation"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/phi1_carrier_validation.rs"
+
+[[test]]
+name = "plan_grammar_tests"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/plan_grammar_tests.rs"
+
+[[test]]
+name = "q_solver_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/q_solver_conformance.rs"
+
+[[test]]
+name = "rational_cut_tree"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/rational_cut_tree.rs"
+
+[[test]]
+name = "reaction_network"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/reaction_network.rs"
+
+[[test]]
+name = "reasoning_gates_stage8"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/reasoning_gates_stage8.rs"
+
+[[test]]
+name = "refinement_spectrum_conformance"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/refinement_spectrum_conformance.rs"
+
+[[test]]
+name = "reverse_search_vertices"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/reverse_search_vertices.rs"
+
+[[test]]
+name = "solver_integration"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/solver_integration.rs"
+
+[[test]]
+name = "solver_parity"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/solver_parity.rs"
+
+[[test]]
+name = "swarm_learning_stage9"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/swarm_learning_stage9.rs"
+
+[[test]]
+name = "test_neville_aitken_enclosure"
+path = "../../../../omega_engine/crates_rs/tests/omega_solvers/test_neville_aitken_enclosure.rs"

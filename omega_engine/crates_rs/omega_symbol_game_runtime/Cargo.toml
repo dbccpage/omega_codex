@@ -8,16 +8,16 @@ authors = ["Anomalon Contributors"]
 license.workspace = true
 
 [dependencies]
-linear_algebra = { path = "../omega_linear_algebra" }
+linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_kernel = { path = "../omega_kernel" }
 omega_operad_theory = { path = "../omega_operad_theory" }
-omega_prompt_civilization = { path = "../omega_prompt_civilization" }
+omega_prompt_civilization = { path = "../../../src/omega_engine_v0_runtime/crates/omega_prompt_civilization" }
 omega_wdp = { path = "../omega_wdp" }
-omega_functional = { path = "../omega_functional" }
-omega_quantum_physics = { path = "../omega_quantum_physics" }
-omega_homology = { path = "../omega_homology" }
-omega_holonomy = { path = "../omega_holonomy" }
-omega_engines = { path = "../omega_engines" }
+omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
+omega_quantum_physics = { path = "../../../src/omega_engine_v0_runtime/crates/omega_quantum_physics" }
+omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
+omega_holonomy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_holonomy" }
+omega_engines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_engines" }
 num-bigint = "0.4"
 num-rational = { version = "0.4", features = ["num-bigint"] }
 num-traits = "0.2"

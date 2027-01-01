@@ -17,7 +17,7 @@ serde_json = "1.0"
 sha2 = "0.10"
 thiserror = "2"
 uuid = { version = "1", features = ["v4"] }
-omega_functional = { path = "../omega_functional" }
+omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_kernel = { path = "../omega_kernel" }
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 

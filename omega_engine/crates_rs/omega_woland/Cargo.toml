@@ -30,17 +30,17 @@ chrono = { version = "0.4", default-features = false, features = ["clock"] }
 tempfile = "3"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "native-tls"] }
 omega_epk = { path = "../omega_local_green_global_red_lggr" }
-omega_linear_algebra = { package = "linear_algebra", path = "../omega_linear_algebra" }
-omega_solvers = { path = "../omega_solvers" }
-omega_sheaf_theory = { path = "../omega_sheaf_theory" }
-omega_homology = { path = "../omega_homology" }
-omega_number_theory = { path = "../omega_number_theory" }
+omega_linear_algebra = { package = "linear_algebra", path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
+omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
+omega_sheaf_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_sheaf_theory" }
+omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
+omega_number_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_number_theory" }
 
 [dev-dependencies]
 ed25519-dalek = "=3.0.0"
 omega_epk = { path = "../omega_local_green_global_red_lggr" }
-omega_linear_algebra = { package = "linear_algebra", path = "../omega_linear_algebra" }
-omega_solvers = { path = "../omega_solvers" }
+omega_linear_algebra = { package = "linear_algebra", path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
+omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
 
 [target.'cfg(unix)'.dependencies]
 # woland_check_gate: waitid(WNOWAIT) and killpg, so the verifier's process

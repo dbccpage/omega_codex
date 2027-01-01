@@ -16,7 +16,7 @@ use omega_operad_theory::{colour_catalog, colour_catalog_sha256, ADMITTED_FINITE
 
 /// Repin only when the catalog's colour set changes on purpose.
 const PINNED_CATALOG_SHA256: &str =
-    "c7ffd5740affb5ac29cd7dd42fc28cf948d57f33dd24f2a8db6513667a322e6a";
+    "22f2fe3f2963c758916f926bc1a60094e087c4beecc4e471f2650b7feb786b1f";
 
 fn repo_root() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..")

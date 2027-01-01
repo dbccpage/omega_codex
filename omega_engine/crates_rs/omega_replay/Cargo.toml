@@ -8,8 +8,8 @@ authors = ["Anomalon Contributors"]
 license.workspace = true
 
 [dependencies]
-omega_functional = { path = "../omega_functional" }
-linear_algebra = { path = "../omega_linear_algebra" }
+omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
+linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_types = { path = "../omega_types" }
 blake3 = { version = "1.8", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }
