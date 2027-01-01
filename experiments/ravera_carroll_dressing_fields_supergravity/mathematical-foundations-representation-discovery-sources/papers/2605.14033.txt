@@ -1,0 +1,153 @@
+alphaXiv: https://www.alphaxiv.org/abs/2605.14033
+
+The following report provides a detailed analysis of the research paper "Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents."
+
+---
+
+## Detailed Report: Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents
+
+### 1. Authors and Institution(s)
+
+The authors of this research paper are David N. Olivieri and Roque J. Hernández, affiliated with the Department of Computer Science (LSI) at Universidade de Vigo, Spain.
+
+### 2. How this Work Fits into the Broader Research Landscape
+
+This research is situated within the field of artificial intelligence for science, specifically addressing the challenge of how AI agents can perform scientific theory change. The paper contextualizes its contributions against two main lines of contemporary AI-for-science efforts:
+
+First, it acknowledges the progress in automating aspects of the scientific process, including equation discovery, program search, hypothesis generation, and experimental planning. Early computational discovery systems focused on law discovery and hypothesis search (Langley et al., 1987), while modern systems extend these capabilities through symbolic regression and sparse identification (Schmidt & Lipson, 2009; Brunton et al., 2016; Udrescu & Tegmark, 2020; Cranmer et al., 2020). Recent benchmarks have highlighted the limitations of formula-recovery tasks, emphasizing the need for evaluation beyond simple curve-fitting (Matsubara et al., 2022).
+
+Second, the paper notes the emergence of interactive and agentic scientific systems, such as program-search systems leveraging large language models (Romera-Paredes et al., 2024), and interactive environments for planning, experimenting, and inference (Wang et al., 2022; Jansen et al., 2024). More recent benchmarks and autonomous research workflows aim to test data-driven tasks and paper-like research loops (Majumder et al., 2025; Chen et al., 2025; Lu et al., 2024).
+
+The authors identify a critical gap within this landscape: current AI systems, even sophisticated ones, largely operate within predefined search spaces or representational languages. They argue that a deeper question remains regarding whether an AI agent can recognize when its existing representational resources are no longer adequate, necessitating a shift in the underlying theory language rather than merely further search or pattern learning. This gap represents the "diagnostic boundary" that the paper aims to address.
+
+Conceptually, the work draws parallels to philosophical and cognitive accounts of scientific change. It aligns with Popperian ideas that prediction failure alone does not pinpoint the nature of a problem (Popper, 1959), and with Kuhnian and cognitive theories that emphasize representational changes in major scientific shifts, not just numerical fits (Kuhn, 1962; Thagard, 2012; Nersessian, 2008). It also connects to computational models of knowledge generation and representational change in cognitive systems (Sun, 2009; Lieto et al., 2019).
+
+Methodologically, the paper leverages sheaf theory, a mathematical framework known for organizing local-to-global structures. It uses ideas from classical sheaf theory in geometry and logic (Mac Lane & Moerdijk, 1992; Johnstone, 2002) as well as applied sheaf theory for data fusion, networked consistency, and finite/cellular sheaf methods that make compatibility and obstruction computationally tractable (Curry, 2014; Robinson, 2017; Hansen & Ghrist, 2019; Ayzenberg et al., 2025). This applied perspective is extended to knowledge representation and graph learning, where sheaf-theoretic formulations describe embeddings, local schema constraints, or structured data on graphs (Gebhart et al., 2023; Bodnar et al., 2022). The paper aims to operationalize this local-to-global consistency for scientific representations.
+
+### 3. Key Objectives and Motivation
+
+The primary objective of this research is to develop a computational diagnostic for AI agents to detect when a scientific theory, or representational framework, requires fundamental modification. This diagnostic aims to differentiate between two scenarios:
+1.  **Transport:** An existing representational framework remains valid and can be reused or deformed within its current language to apply to a new context or regime.
+2.  **Extension:** The existing representational language is no longer adequate and must be fundamentally enlarged or extended to coherently describe a new regime, implying a "theory shift."
+
+The core motivation stems from the perceived limitation of current AI-for-science systems. While these systems excel at finding equations or patterns within given search spaces, they typically lack the ability to self-diagnose when the *representational language itself* is the source of failure, rather than just inadequate parameters or data. If AI agents are to engage in genuine scientific progress comparable to historical paradigm shifts (e.g., Newtonian to Einsteinian mechanics), they must be able to:
+*   Identify the boundary between "deformation" (adjustments within an existing conceptual framework) and "extension" (enlargement of the framework).
+*   Recognize when representational failure is not merely due to poor parameterization or insufficient data, but a fundamental inadequacy of the representational language being applied.
+
+To achieve this, the authors introduce a "representational constellation" as the structured object representing a scientific theory. This constellation encompasses not only predictive equations but also observables, law schemas, constraints, measurement roles, limiting regimes, theoretical posits, and admissible transformations. The idea is that theory shifts involve changes to this broader constellation, not just individual formulas.
+
+The paper's ambition is a formal account of scientific theory shift based on local-to-global reasoning. However, its immediate objective is more focused: to isolate and solve a "finite diagnostic subproblem" for AI agents. This specific goal is to enable an agent to detect, in a controlled finite setting, when representational transport fails and when an extension of the representational language is the coherent next step. This diagnostic ability is considered a prerequisite for more ambitious goals like autonomous theory invention or reconstructing historical paradigm shifts.
+
+### 4. Methodology and Approach
+
+The methodology centers on developing a finite, operational, sheaf-theoretic framework to detect candidates for scientific theory shift. The approach involves defining core concepts within a computational context and evaluating them on controlled benchmarks.
+
+**Sheaf-Theoretic Formalism:**
+The paper instantiates key sheaf-theoretic concepts operationally:
+*   **Contexts (C):** Defined as a finite category of scientific regimes, denoted as $U_s$ (source), $U_o$ (overlap), $U_t$ (target), and $U_v$ (validation). These are not merely data subsets but specific domains where models are expected to be meaningful under particular assumptions.
+*   **Refinements/Restrictions (Morphisms):** A morphism $V \to U$ signifies that $V$ is a more specific view of $U$. Operationally, this means evaluating a description valid in $U$ within the more specific or overlapping regime $V$.
+*   **Covers:** The collection $\{U_s, U_o, U_t\}$ forms the operational cover used to test whether a candidate representation can be treated as coherent across regimes. The overlap context ($U_o$) is crucial for comparing independently fitted descriptions.
+*   **Presheaves (F):** A presheaf $F(U)$ associates a set of "admissible descriptions" (representational constellations) to each context $U$. Restriction maps $\rho_{U}^{V}$ specify how descriptions in $U$ are interpreted in $V$.
+*   **Sheaf Condition (Approximation):** Instead of exact compatibility, the framework uses a *quantitative obstruction* measure. If local descriptions agree (approximately) when restricted to their overlaps, they can "glue" into a coherent global description. If they disagree, an "obstruction" is detected.
+
+**Representational Constellations (K):**
+*   **Structure:** A constellation $K = (O, P, L, C_{str}, M, R_{lim}, T)$ is a structured local chart for a scientific regime. It includes Observables (O), Theoretical Posits (P), Law Schemas (L), Structural Constraints (C_str), Measurement Roles (M), Limit Relations (R_lim), and Admissible Transformations (T).
+*   **Graph Encoding:** For computation, $K$ is encoded as a typed graph $G_K = (V_K, E_K, \tau_V, \tau_E)$, where nodes ($V_K$) are representational elements with types ($\tau_V$), and edges ($E_K$) represent relations with types ($\tau_E$). This allows for tracking specific commitments and changes.
+*   **Deformation vs. Extension:**
+    *   **Deformation ($K \leadsto K_\theta$):** Modifies a law schema or parameterization within the same representational language, preserving basic variables, constraints, and limiting interpretations.
+    *   **Extension ($K \leadsto K^+$):** Enlarges the constellation by introducing a new primitive, constraint, transformation rule, limiting relation, or theoretical posit, thereby changing the set of admissible descriptions ($F \leadsto F^+$).
+
+**Transition Cards:**
+*   A "transition card" $T = (K_0, D_s, D_o, D_t, D_v, \{\Delta_j\}^m_{j=1})$ is a computational object that defines a theory-shift problem. It specifies:
+    *   $K_0$: The initial source constellation.
+    *   $D_s, D_o, D_t, D_v$: Datasets for source, overlap, target, and validation contexts.
+    *   $\{\Delta_j\}$: A finite set of candidate representational moves (e.g., base, deformation, incorrect alternatives, intended move), each producing a candidate constellation $K_j = \Delta_j(K_0)$.
+
+**Local Fitting and Restriction:**
+*   For each candidate $K_j$, predictive charts ($f_{K_j,\theta}$) are fitted to the context-specific datasets to obtain `bK_j,s` (fitted on $D_s$) and `bK_j,t` (fitted on $D_t$). A global fit `bK_j,g` is also computed across $D_s \cup D_o \cup D_t$.
+*   Restriction involves evaluating `bK_j,s` and `bK_j,t` on the overlap dataset $D_o$, yielding $\rho_{s \to o}(bK_{j,s})$ and $\rho_{t \to o}(bK_{j,t})$.
+
+**Obstruction Functional (Obs_S(K_j)):**
+This is the central quantitative criterion for ranking candidate moves. It aggregates several terms:
+*   **Residual Terms ($R_c(K_j)$):** Normalized Root Mean Square Error (nRMSE) of the global fit `bK_j,g` on data from source ($R_s$), overlap ($R_o$), and target ($R_t$) contexts. The validation residual ($R_v$) is for diagnostics only.
+*   **Gluing Residual ($G_{glue}(K_j)$):** A normalized discrepancy ($d_o$) between the restricted predictions/constraint profiles of the source-fitted and target-fitted charts on the overlap data $D_o$. High values indicate incompatible local descriptions.
+*   **Constraint Violation ($C_{viol}(K_j)$):** Penalizes violations of structural constraints (e.g., boundedness, conservation laws) embedded in the constellation.
+*   **Limit Preservation ($P_{limit}(K_j)$):** Penalizes failure to recover the original source constellation $K_0$ as a limiting case in the appropriate source regime.
+*   **Representational Cost ($\lambda \text{Cost}(\Delta_j)$):** A penalty for introducing new representational resources. Base moves have zero cost, deformations have low cost, and extensions have higher costs, scaled by $\lambda$.
+
+The selection obstruction is defined as:
+$Obs_S(K_j) = w_s R_s(K_j) + w_o R_o(K_j) + w_t R_t(K_j) + w_g G_{glue}(K_j) + w_c C_{viol}(K_j) + w_l P_{limit}(K_j) + \lambda \text{Cost}(\Delta_j)$
+
+**Decision Rule:**
+The candidate move $\Delta_{j^*}$ with the minimum $Obs_S(K_j)$ is selected.
+*   If $K_{j^*}$ is a deformation, the transition is classified as "transportable."
+*   If $K_{j^*}$ is an extension, the transition is classified as "extension-required."
+
+**Benchmark Design:**
+*   **Transition Families:** Six physics-inspired families, divided into three "deformation-sufficient" (e.g., small-angle pendulum to finite-angle) and three "extension-required" (e.g., Galilean to Lorentzian velocity).
+*   **Cards:** Each family comprises five transition cards, totaling 30 cards.
+*   **Candidate Moves:** Each card includes a "base" (unchanged $K_0$), several "deformations," "incorrect alternatives," and the "intended move."
+*   **Fixed Weights:** The weights ($w_s, ..., \lambda$) for $Obs_S$ are fixed, with sensitivity analysis performed.
+
+**Secondary Evaluation: Constellation Kernels:**
+*   An "obstruction signature" $\Phi(T, \Delta_j)$ captures all components of $Obs_S$ plus graph features $\psi(G_{K_j})$ (typed node/edge counts, specific commitments).
+*   An additive block kernel $k(a,b)$ compares two candidate moves based on their residual, gluing, constraint, limit, and graph feature blocks. This tests if obstruction components induce a transferable similarity space across families using a leave-one-family-out protocol.
+
+**Stress Tests and Robustness Analysis:**
+*   **Stress Test:** Expands candidate sets with additional incorrect formulas, randomized candidates, and matched-cost incorrect extensions to challenge the ranking.
+*   **Robustness:** Perturbs observation data by adding noise and reducing record availability to assess the stability of the diagnosis.
+
+### 5. Main Findings and Results
+
+The experiments evaluated the performance of the obstruction functional $Obs_S(K_j)$ in identifying the correct representational move (deformation or extension) within a set of controlled transition cards.
+
+1.  **Direct Obstruction Ranking Performance:**
+    *   The primary evaluation, where candidates were ranked by ascending $Obs_S(K_j)$, achieved high accuracy without supervised training.
+    *   **Top-1 Accuracy:** The lowest-obstruction candidate matched the benchmark-correct move in 27 out of 30 cards (0.900).
+    *   **Mean Reciprocal Rank (MRR):** 0.950, indicating that the correct candidate typically ranked very high.
+    *   **Transition-Type Accuracy:** Achieved a perfect score of 1.000, meaning the selected move was consistently a deformation in deformation-sufficient families and an extension in extension-required families. This result supports the diagnostic claim that the framework effectively distinguishes between these two types of theory shifts.
+
+2.  **Baselines and Ablations:**
+    *   Comparing $Obs_S(K_j)$ to simpler baselines (e.g., using only target residual or a combination of residuals) revealed that while target residual alone could achieve a similar Top-1 accuracy (0.900), its transition-type accuracy was lower (0.900). This indicates that the full obstruction functional provides critical diagnostic information beyond mere predictive fit, enabling the correct classification of the *type* of representational change.
+    *   Adding representational cost to residuals without other structural terms worsened performance, as it could penalize necessary extensions. Conversely, adding only the gluing term to residuals restored perfect transition-type accuracy, underscoring its diagnostic importance.
+    *   Ablation studies on individual components of $Obs_S(K_j)$ showed that removing the limit preservation term (P_limit) reduced both Top-1 and type accuracy, affirming its role in maintaining coherence with source theories. Removing the gluing term (G_glue) slightly increased Top-1 accuracy in this specific benchmark but lowered transition-type accuracy, suggesting its structural role in classifying the type of change.
+
+3.  **Weight and Cost Sensitivity:**
+    *   The ranking proved robust to moderate changes in the weights assigned to residual, gluing, constraint, and limit terms.
+    *   However, the representational cost multiplier ($\lambda$) was the most sensitive parameter. Excessive penalization of cost suppressed necessary extensions, leading to reduced accuracy, which aligns with the expected behavior if theory change is to be justified by improved coherence rather than being unduly constrained by cost.
+
+4.  **Wrong-Candidate Stress Test:**
+    *   Expanding the candidate set with various incorrect alternatives (e.g., randomized formulas, matched-cost incorrect extensions) did not significantly degrade the obstruction ranking. Top-1 accuracy remained at 0.900, and MRR at 0.925.
+    *   Few boundary cases emerged, primarily within noisy ideal-gas-to-virial transition cards. In these instances, lower-cost, partial corrections sometimes ranked higher than the intended quadratic virial correction due to noisy or sparse data, highlighting the interaction between data quality and the cost component.
+
+5.  **Robustness to Noise and Reduced Evidence:**
+    *   The diagnostic stability was tested by adding noise to observations and reducing the number of available records.
+    *   Accuracy remained high under moderate subsampling of records, indicating that the diagnosis does not rely on having all available data.
+    *   Accuracy decreased more noticeably with increasing observation noise, suggesting that the integrity of local evidence is more critical for robust diagnosis than the sheer quantity of records.
+
+6.  **Secondary Constellation-Kernel Probe:**
+    *   The constellation kernel, designed to measure similarity between candidate moves across different transition families using obstruction signatures and graph features, achieved a Top-1 accuracy of 0.600, MRR of 0.783, and transition-type accuracy of 0.800 in a leave-one-family-out evaluation.
+    *   While lower than the direct obstruction ranking, these results indicate that the obstruction signatures, including typed graph features of the constellations, carry transferable structural information across different scientific transition types. Ablations showed that both gluing and graph features contributed to the kernel's ability to discriminate between transition types.
+
+### 6. Significance and Potential Impact
+
+This research presents a framework for AI agents to address a fundamental problem in scientific discovery: discerning when an existing scientific theory needs to be merely adapted (transported) versus fundamentally reformed (extended). This has several significant implications:
+
+1.  **A Computational Primitive for Scientific Theory Shift:** The paper operationalizes the qualitative distinction between "deformation" and "extension" into a computable diagnostic. This provides a formal basis for AI agents to assess representational adequacy and initiate theory change, moving beyond mere parameter tuning or formula fitting. This diagnostic capability is framed as a prerequisite for more advanced autonomous scientific discovery.
+
+2.  **Bridging AI and Philosophy of Science:** By integrating concepts from sheaf theory with ideas from the philosophy and cognitive science of science (e.g., Kuhnian paradigm shifts, Nersessian's model-based reasoning), the work offers a concrete computational model for abstract notions of conceptual change and representational reorganization. It frames the problem not just as finding better models, but as detecting *when* the very language of a model is breaking down.
+
+3.  **Enhanced Interpretability for AI-for-Science:** The obstruction functional provides a structured, multi-faceted explanation for why a particular theory shift candidate is favored. An AI agent can report not only that a new theory fits better, but *why* it is more coherent—e.g., due to improved gluing across contexts, better satisfaction of structural constraints, or successful preservation of limiting cases, thus offering diagnostic insights into the nature of scientific progress.
+
+4.  **Foundation for Autonomous Theory Generation:** While this paper focuses on selecting from a given set of candidates, the ability to robustly identify the *need* for extension is a crucial step towards AI systems that can autonomously propose novel scientific theories. An agent that can detect representational strain could then be tasked with searching for or generating new primitives, constraints, or law schemas to resolve the detected obstruction.
+
+5.  **New Benchmarking Paradigms:** The "transition card" concept provides a structured format for creating benchmarks that evaluate AI systems on scientific theory shift, moving beyond traditional tasks like symbolic regression or hypothesis generation. This can foster development of AI that operates at a more sophisticated, conceptual level of scientific inquiry.
+
+6.  **Insights into the Nature of Scientific Progress:** The results, particularly the success in separating deformation from extension and the robustness against various perturbations, suggest that "representational strain" in science is a coherent, detectable pattern (failure of local-to-global consistency) rather than an isolated anomalous datum. It highlights that successful scientific extensions often preserve older theories as limiting cases, aligning with historical observations.
+
+Future work suggested by the authors includes expanding the transition card database beyond hand-designed physics cases, potentially using large language models for initial card synthesis followed by validation. This could enable training and evaluating AI systems for autonomous generation of representational changes. Further mathematical development could involve richer categorical or topos-theoretic treatments for theory transport, offering more abstract and general ways to describe how theories relate across different conceptual landscapes.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

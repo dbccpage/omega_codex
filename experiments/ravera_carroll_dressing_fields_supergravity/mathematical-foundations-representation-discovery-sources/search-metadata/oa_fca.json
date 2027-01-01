@@ -1,0 +1,66 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-642-80098-6_39",
+    "title": "Attribute Exploration with Background Implications and Exceptions",
+    "abstract": "",
+    "publicationDate": "1996-01-01",
+    "citations": 82
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-030-63872-6_8",
+    "title": "Attribute Exploration in Formal Concept Analysis and Measuring of Pupils’ Computational Thinking",
+    "abstract": "",
+    "publicationDate": "2020-12-22",
+    "citations": 2
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.procs.2026.08.009",
+    "title": "Formal Concept Analysis for Digital Education: Attribute Exploration and Conceptual Landscapes in Topology",
+    "abstract": "Digital learning environments are most effective when they support not only content delivery but also the construction of robust conceptual understanding. This need becomes acute in mathematically intensive domains, where learners must master subtle definitions, navigate non-obvious dependencies, and learn to reason with counterexamples. In this paper we advocate Formal Concept Analysis (FCA) as a principled foundation for digital education and innovation: FCA provides an explicit, explainable representation of conceptual structure via concept lattices and supports human-in-the-loop knowledge acquisition through FCA-based methods such as attribute exploration. We demonstrate this approach on challenging notions from general topology, focusing on separation axioms and compactness-related properties. Using examples and counterexamples from the classical compendium by Steen and Seebach, we build formal contexts and perform attribute exploration to derive validated implication bases and conceptual landscapes. The resulting structures reveal connections between topological properties beyond their textbook definitions, highlight minimal counterexamples that witness failed implications, and provide a transparent dependency network that can be embedded into e-learning and blended-learning scenarios for guided discovery, formative assessment, and skills development in abstract reasoning.",
+    "publicationDate": "2026-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.4018/978-1-4666-4936-1.ch011",
+    "title": "Knowledge Representation Using Formal Concept Analysis: A study on Concept Generation",
+    "abstract": "Introduced by Rudolf Wille in the mid-80s, Formal Concept Analysis (FCA) is a mathematical framework that offers conceptual data analysis and knowledge discovery. FCA analyzes the data, which is represented in the form of a formal context, that describe the relationship between a particular set of objects and a particular set of attributes. From the formal context, FCA produces hierarchically ordered clusters called formal concepts and the basis of attribute dependencies, called attribute implications. All the concepts of a formal context form a hierarchical complete lattice structure called concept lattice that reflects the relationship of generalization and specialization among concepts. Several algorithms are proposed in the literature to extract the formal concepts from a given context. The objective of this chapter is to analyze, demonstrate, and compare a few standard algorithms that extract the formal concepts. For each algorithm, the analysis considers the functionality, output, complexity, delay time, exploration type, and data structures involved.",
+    "publicationDate": "2013-12-16",
+    "citations": 47
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-44583-8_11",
+    "title": "Formal Concept Analysis Methods for Dynamic Conceptual Graphs",
+    "abstract": "",
+    "publicationDate": "2001-07-12",
+    "citations": 19
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-030-77867-5_11",
+    "title": "Triadic Exploration and Exploration with Multiple Experts",
+    "abstract": "",
+    "publicationDate": "2021-06-22",
+    "citations": 7
+  },
+  {
+    "source": "openalex",
+    "id": "10.17170/kobra-20190213189",
+    "title": "Discovering Knowledge in Bipartite Graphs with Formal Concept Analysis",
+    "abstract": "🇬🇧 Since the 1970s knowledge based approaches are a crucial part of artificial intelligence (AI) research. In this work we investigate data sets in the form of bipartite graphs, i.e., graphs where a bipartition of the vertex set respecting the edge set can be found, for knowledge. To this end we first relate those bipartite graphs to the structure formal context, as used in formal concept analysis (FCA). This link enables us to employ the whole tool-set of FCA to bipartite graphs and therefore, notably, to bipartite social networks. In particular, notions for formal concepts, orderings of those, and implicational bases. All these then can be considered as aspects of knowledge in bipartite graphs. For the most part of our work we focus on implicational knowledge and how to compute all valid implications in a bipartite graph, also called theory. The common approach here is to compute a minimal basis of implications due to the possibly exponential size of the theory. Although our approach is mathematically elegant, it opened an immense number of a computational problems. First of all the size of common data sets is to large for classical algorithms from FCA. We overcome this limitation in our work by employing ideas from probably approximately correct (PAC) learning. This led to the development of PAC implicational bases. Furthermore, we developed a PAC exploration method, based on the attribute exploration algorithm, which is able to compute a basis of implications for implicit data sets in a PAC fashion. In experiments on PAC bases we encountered a dependency on the distribution of data in high dimensional attribute space. In order to express this observation in terms of a measure we developed a novel approach for measuring the intrinsic dimension of a data set. The goal here was to incorporate the particular set of features employed by a machine learning or knowledge procedure, like formal concepts, into the measure. In the later part of our work we point our attention to the order structures in bipartite social networks. We provide a first notion for individuality in social networks and clones, i.e., exchangeable vertices with respect to the concept structure. Finally, we show how to employ a social network of (local) domain experts to conduct a collaborative attribute exploration, and conclude our work by pointing out different tasks and applications as well as possible next steps.",
+    "publicationDate": "2019-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.procs.2014.05.325",
+    "title": "Negative Attributes and Implications in Formal Concept Analysis",
+    "abstract": "The mining of negative attributes from datasets has been studied in the last decade to obtain additional and useful information. There exists an exhaustive study around the notion of negative association rules between sets of attributes. However, in Formal Concept Analysis, the needed theory for the management of negative attributes is in an incipient stage. In this work we present an algorithm, based on the NextClosure algorithm, that allows to obtain mixed implications. The proposed algorithm returns a feasible and complete basis of mixed implications by performing a reduced number of requests to the formal context.",
+    "publicationDate": "2014-01-01",
+    "citations": 48
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.16218",
+    "title": "Sketches, Theories, and the Small Object Argument",
+    "abstract": "We present a new approach to the completion of enriched limit sketches, making use of Quillen's small object argument to construct a weak factorisation system on the category of enriched sketches whose injectives are precisely enriched limit theories. To show the flexibility of our approach, we use it to further prove enriched generalisations of two related completion theorems for sketches: the existence of realisations for limit sketches and the existence of completions for mixed limit-colimit sketches. Moreover, we show that under certain conditions, our completion theorem for enriched limit sketches extends to enhanced 2-sketches (as introduced by Arkor, Bourke, and Ko) with their enhanced 2-categories of models and weak homomorphisms. None of these generalisation follow obviously from an earlier approach for the existence of completion of enriched limit sketches due to Kelly.",
+    "publicationDate": "2026-12-10T06:38:17.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...f the sketch of groups taken in the category of topological spaces.\nA prior categorical approach to algebraic structures was introduced by Lawvere in his 1963 thesis\n[17, 18]. According to Lawvere’s a..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Sketches, Theories, and the Small Object Argument\nJonathan Osser\n∗\nDepartment of Mathematics and Statistics, Masaryk University,\nKotlařská 2, Brno 61137, Czech Republic\nDecember 11, 2026\nAbstract\nWe p..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.27667",
+    "title": "A categorical model structure for generalized algebraic theories",
+    "abstract": "We describe a (combinatorial, monoidal, Cat-enriched) Quillen model structure on the category of Cartmell's generalized algebraic theories (gats); its homotopy bicategory consists essentially of Taylor's rooted display map categories. This allows us to compare two kinds of morphisms of gats: one where sort dependency and substitution are preserved strictly, thus directly matching the syntax, and one where the given structure is preserved up to isomorphism.\nWe prove a strictification result for morphisms out of cofibrant theories, which are the retracts of theories without sort equality axioms. Along the way, we give a structural characterization of when a contextual category can be presented without sort equality axioms. Our results also imply that when restricted to cofibrant objects, the tensor product of gats has the expected semantic behaviour, namely, it corresponds to the tensor product of locally finitely presentable categories equipped with a cofibrantly generated weak factorization system.\nStrict and weak morphisms specialize, respectively, to two familiar concepts of model of a gat A: ones valued in iterated families of sets, with substitution interpreted as reindexing, and set-valued models of the contextual category C(A) viewed as a finite-limit sketch. We characterize strictifiability of a model of the latter kind via a loop freeness condition on a certain map of functors out of the category of context projections of A.",
+    "publicationDate": "2026-08-27T19:54:51.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A categorical model structure\nfor generalized algebraic theories\nDaniel Almeida\n∗\nAbstract\nWe describe a (combinatorial, monoidal, Cat-enriched) Quillen model structure on the category of Cartmell’s g..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "A categorical model structure\nfor generalized algebraic theories\nDaniel Almeida\n∗\nAbstract\nWe describe a (combinatorial, monoidal, Cat-enriched) Quillen model structure on the category of Cartmell’s g..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.28540",
+    "title": "Algebraic coherators, controlled theories, and Grothendieck realizations",
+    "abstract": "We introduce a construction of algebraic coherators for Grothendieck $\\infty$-groupoids using the algebraic small object argument, replacing previous approaches we have used based on distributive series of monads with a more direct method for freely adjoining coherence data. Given a controlled theory, we define unreduced and reduced Grothendieck realizations, producing $\\infty$-Lawvere theories and extending this construction functorially to connected diagrams of controlled theories. We apply this framework to construct globular models for monoidal $\\infty$-groupoids, symmetric monoidal $\\infty$-groupoids, coherent $\\infty$-groups, and Picard $\\infty$-groupoids. We define canonical semi-model structures on categories of models over $\\infty$-Lawvere theories and formulate a generalized pushout conjecture that implies the existence of these semi-model structures and the Homotopy Hypothesis for Grothendieck $\\infty$-groupoids.",
+    "publicationDate": "2026-07-30T17:10:11.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ALGEBRAIC COHERATORS, CONTROLLED THEORIES, AND\nGROTHENDIECK REALIZATIONS\nJOHNATHON TAYLOR\nAbstract. We introduce a construction of algebraic coherators for Grothendieck ∞-\ngroupoids using the algebrai..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ALGEBRAIC COHERATORS, CONTROLLED THEORIES, AND\nGROTHENDIECK REALIZATIONS\nJOHNATHON TAYLOR\nAbstract. We introduce a construction of algebraic coherators for Grothendieck ∞-\ngroupoids using the algebrai..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.20788",
+    "title": "Sliced Wasserstein Sketches with Error Certificates",
+    "abstract": "Compact representations that support geometrically meaningful comparisons are valuable for learning from probability distributions. We study optimal, free-weight $M$-atom quantization of one-dimensional probability measures in quadratic Wasserstein distance and extend it to higher dimensions via slicing. Using $L$ shared projections yields a sketch with $O(LM)$ comparison time. Our main result is an exact decomposition of squared distance error into residual and partition-mismatch terms, yielding computable certificates for arbitrary centroid sketches. For optimal sketches, a finite $(2+\\delta)$ moment for some $\\delta&gt;0$ guarantees $O(M^{-1})$ error in the finite-direction sliced distance, while equal-mass sketches can converge more slowly. Each slice preserves its mean, while storing residual energies enables covariance recovery from sufficiently many generic directions. Experiments on document, point-cloud, and flow-cytometry benchmarks show that optimal sketches substantially reduce storage while preserving the classification performance of uncompressed sliced distances. They also improve generalization from few labelled subjects and support end-to-end learning as compact pooling layers.",
+    "publicationDate": "2026-10-14T18:32:22.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Sliced Wasserstein Sketches with Error Certificates\nElaheh Akbari\n1\n, James Liu\n1\n, Keaton Hamm\n2\n, Soheil Kolouri\n1\n1\nCollege of Connected Computing, Vanderbilt University\n2\nDepartment of Mathematics..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "Sliced Wasserstein Sketches with Error Certificates 2\n1\n2\ntwo bags in \n2\n, shared directions \n1\n, \n2\nbag\nbag (weighted)\n2 0\n1 \nx\nprojected atoms, cells, weighted centroids\n0.00 0.25 0.50 0.75 1.00\nmas..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.08608",
+    "title": "Derived supergeometry and perfect obstruction theories on algebraic superstacks",
+    "abstract": "We develop a deformation-theoretic framework for algebraic superstacks and apply it to the construction of perfect obstruction theories on moduli spaces of stable supermaps. In order to achieve this we employ the tools and concepts from derived algebraic geometry, extending them to the supergeometric setting. Our main technical contributions are (i) the notions of derived superstacks, (ii) their cotangent supercomplexes and (iii) perfect obstruction theories for algebraic superstacks. We prove that a quasi-smooth derived enhancement of an algebraic superstack always yields a perfect obstruction theory: this generalizes a well-known principle from classical deformation theory. We then turn to the case of the Deligne--Mumford superstack $\\boldsymbol{\\mathcal{M}}^{\\mathsf{st-}\\mathrm{SUSY}}_{g,\\mathfrak{n}}(\\boldsymbol{Y})$ of stable supermaps of fixed genus, homology class and numbers of Neveu--Schwarz and Ramond--Ramond punctures, with target a smooth projective superscheme $\\boldsymbol{Y}$. We exhibit a natural derived enhancement $\\mathbb{R} \\boldsymbol{\\mathcal{M}}^{\\mathsf{st-}\\mathrm{SUSY}}_{g,\\mathfrak{n}}(\\boldsymbol{Y})$ and compute its cotangent supercomplex; we prove that the induced obstruction theory on $\\boldsymbol{\\mathcal{M}}^{\\mathsf{st-}\\mathrm{SUSY}}_{g,\\mathfrak{n}}(\\boldsymbol{Y})$ is perfect. Finally, we compute its virtual dimension by super Grothendieck--Riemann--Roch. The resulting formula gives, in particular, a deformation-theoretic proof of the virtual dimension formula previously conjectured for stable supermaps and specializes to the usual virtual dimension of the classical moduli stack of stable maps.",
+    "publicationDate": "2026-10-06T16:09:58.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...\n1. INTRODUCTION\n1.1. Overview and motivation. Algebraic geometry can be seen as “contained in”, or generalized by\ntwo modern theories: derived algebraic geometry (DAG, for short), and algebraic super..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "DERIVED SUPERGEOMETRY AND PERFECT OBSTRUCTION\nTHEORIES ON ALGEBRAIC SUPERSTACKS\nUGO BRUZZO, DANIEL HERNÁNDEZ RUIPÉREZ,\nEMANUELE PAVIA AND ANDREA T. RICOLFI\nABSTRACT. We develop a deformation-theoretic..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.01608",
+    "title": "Solvable Algebraic Generalized Ricci Solitons in low dimensions",
+    "abstract": "We prove new structural results for algebraic generalized Ricci solitons on solvable Lie algebras and we discuss the existence of examples in low dimensions. We establish that all non-trivial solvable algebraic generalized Ricci solitons must be expanding and give necessary conditions for the existence of such solitons on one-dimensional extensions of abelian Lie algebras. Finally, we classify algebraic generalized Ricci solitons on three-dimensional Lie algebras, and algebraic generalized Ricci solitons on four-dimensional solvable unimodular Lie algebras, up to isometry and scaling.",
+    "publicationDate": "2026-10-01T12:50:24.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "SOLVABLE ALGEBRAIC GENERALIZED RICCI SOLITONS IN LOW\nDIMENSIONS\nLORENZO MUCCIANTE\nAbstract. We prove new structural results for algebraic generalized Ricci solitons on\nsolvable Lie algebras and we dis..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "SOLVABLE ALGEBRAIC GENERALIZED RICCI SOLITONS IN LOW\nDIMENSIONS\nLORENZO MUCCIANTE\nAbstract. We prove new structural results for algebraic generalized Ricci solitons on\nsolvable Lie algebras and we dis..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.18433",
+    "title": "Algebraic Direct Sums and Generalized Drazin Invertibility",
+    "abstract": "Let $T$ be a bounded linear operator on a complex Banach space $X$. We prove that the algebraic decomposition \\[ X=\\K(T)\\oplus \\Hq(T) \\] forces both summands to be closed and hence characterizes generalized Drazin invertibility. This improves the classical characterizations of Mbekhta~\\resultcite{Theorem~1.6}{MbekhtaKato}, Schmoeger~\\resultcite{Theorem~4}{Schmoeger}, and Dajić and Koliha~\\resultcite{Theorem~6.7}{DajicKoliha}, by removing their closedness assumptions. We also show that $T$ is generalized Drazin invertible if and only if \\[ \\dim\\bigl(\\K(T)\\cap \\Hq(T)\\bigr)&lt;\\infty \\quad\\text{and}\\quad \\codim\\bigl(\\K(T)+\\Hq(T)\\bigr)&lt;\\infty. \\] For ordinary Drazin invertibility, we obtain analogous finite-defect characterizations involving the hyperkernel and the hyperrange. We also give a characterization using pointwise nilpotence on an invariant summand. Finally, we consider arbitrary invariant algebraic decompositions and give a counterexample when the inverse of the restriction to one summand is not assumed bounded.",
+    "publicationDate": "2026-10-13T14:10:01.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Algebraic Direct Sums and Generalized Drazin Invertibility\nZakariae Aznay Fadil Chabbabi\nLaboratory (A.F.N.L.A), Department of Mathematics, Faculty of Sciences,\nAbdelmalek Essaâdi University, Tetouan,..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Algebraic Direct Sums and Generalized Drazin Invertibility\nZakariae Aznay Fadil Chabbabi\nLaboratory (A.F.N.L.A), Department of Mathematics, Faculty of Sciences,\nAbdelmalek Essaâdi University, Tetouan,..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.08859",
+    "title": "Harmonic torsion of algebraic generalized Ricci solitons and the structure of solvable extensions",
+    "abstract": "We prove harmonicity for nonshrinking algebraic generalized Ricci solitons and for all algebraic generalized Ricci solitons on solvable Lie algebras. In the solvable setting, we characterize expanding solitons by normal extensions of generalized nilsolitons, and derive a sharp rank bound.",
+    "publicationDate": "2026-10-05T13:17:34.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "HARMONIC TORSION OF ALGEBRAIC GENERALIZED RICCI SOLITONS\nAND THE STRUCTURE OF SOLVABLE EXTENSIONS\nHUIBIN CHEN, ZHIQI CHEN, AND FUHAI ZHU\nAbstract. \nWe prove harmonicity for nonshrinking algebraic gene..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "HARMONIC TORSION OF ALGEBRAIC GENERALIZED RICCI SOLITONS\nAND THE STRUCTURE OF SOLVABLE EXTENSIONS\nHUIBIN CHEN, ZHIQI CHEN, AND FUHAI ZHU\nAbstract. \nWe prove harmonicity for nonshrinking algebraic gene..."
+      }
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.25926",
+    "title": "Morita equivalence for $SQ_{p}$ algebras",
+    "abstract": "For $1&lt;p&lt;\\infty$, we develop a theory of strong Morita equivalence for $SQ_p$ algebras with contractive approximate identities, using the $p$-Haagerup tensor product of $p$-operator bimodules. We show that this equivalence is strictly finer than Morita equivalence of Banach algebras in the sense of Lafforgue. It preserves the centers of unital algebras up to $p$-completely isometric isomorphism, as well as $p$-nuclearity, the $p$-CCAP, the $p$-CBAP, the $p$-OAP and the strong $p$-OAP. The optimal $p$-CBAP constant is also preserved. For $L^p$-operator algebras, we establish the invariance of Lee's conditions $C_p$, $C'_p$ and $C''_p$. We also study primitive ideal spaces and the Jacobson radical under Banach algebra Morita equivalence and give counterexamples to the preservation of several homological and approximation properties. As applications, we establish strong Morita equivalences between the respective full and reduced $L^p$-operator algebras of equivalent locally compact, locally Hausdorff, étale groupoids with Hausdorff unit spaces, and between the $\\ell^p$ uniform algebra and the $\\ell^p$ uniform Roe algebra of a bounded geometry metric space.",
+    "publicationDate": "2026-12-16T05:23:04.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "MORITA EQUIVALENCE FOR SQ\np \nALGEBRAS\nYEONG CHYUAN CHUNG AND ZEGUI ZHANG\nAbstract. For 1 < p < ∞, we develop a theory of strong Morita equiv-\nalence for SQ\np \nalgebras with contractive approximate ide..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MORITA EQUIVALENCE FOR SQ\np \nALGEBRAS\nYEONG CHYUAN CHUNG AND ZEGUI ZHANG\nAbstract. For 1 < p < ∞, we develop a theory of strong Morita equiv-\nalence for SQ\np \nalgebras with contractive approximate ide..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.39764",
+    "title": "Morita Equivalence and Quantum Complementarity in M2-Branes",
+    "abstract": "A perfect finite pairing associated with a level-restricted torsion in compactified M2-branes determines a marked Weyl--Heisenberg $*$-algebra. We establish its isomorphism with the Weyl algebra of the MUF formalism and construct explicit invertible Morita bimodules. The correspondence preserves correlators and quantum complementarity, yielding arithmetic constraints on MUB and real SIC fiducials. Tannakian reconstruction recovers the finite central extension and its tensor structure. Subgroup projection modifies holonomy observables and quantum overlaps while preserving ordinary Morita equivalence. We further obtain a sufficient criterion for torsion-induced spectral multiplicities in a physical realization of the reduced algebra.",
+    "publicationDate": "2026-12-23T18:59:41.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ication\nunder the terms and conditions of the\nCreative Commons Attribution\n(CC BY) license.\nArticle\nMorita Equivalence and Quantum Complementarity in\nM2-Branes\nFabián Caro-Pérez \n1,2\n, María Pilar Gar..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...\nunder the terms and conditions of the\nCreative Commons Attribution\n(CC BY) license.\nArticle\nMorita Equivalence and Quantum Complementarity in\nM2-Branes\nFabián Caro-Pérez \n1,2\n, María Pilar García del..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.30400",
+    "title": "Morita equivalence classification for irrational noncommutative solenoids",
+    "abstract": "Given a prime integer $p$, we define a $p$-angle to be an element of the $p$-solenoid ${\\mathcal S}_p$ or equivalently an element of $\\mathbb{R}\\times \\mathbb{Q}_p$ modulo $\\mathbb{Z}[1/p]$. Noncommutative $p$-solenoids, or equivalently $p$-rotation algebras, are $C^*$-algebras defined by a $p$-angle in the same way as non-commutative tori or usual rotation algebras are defined by an angle. We give a complete classification, in terms of their $p$-angles and in the irrational case, of these $C^*$-algebras up to strong Morita equivalence, but also the associated groupoids up to Morita equivalence; more precisely, we obtain the following classification result: two irrational $p$-angles define strong Morita equivalent noncommutative solenoids if and only if they define isomorphic dimension groups if and only if they are congruent modulo $GL_2(\\mathbb{Z}[1/p])$ if and only if they define Morita equivalent groupoids. This generalises, with a different proof, the classification up to isomorphism, previously obtained by Latrémolière and Packer. We also give a geometrical construction of projective $C^*$-modules in terms of proper $G$-spaces which exhaust the dimension group up to a shift and implement all relevant Morita equivalences by groupoid equivalences.",
+    "publicationDate": "2026-11-23T10:02:57.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "MORITA EQUIVALENCE CLASSIFICATION FOR IRRATIONAL\nNONCOMMUTATIVE SOLENOIDS\nPAULO CARRILLO ROUSE, LAURENT GUILLAUME, AND JEAN RENAULT\nAbstract. Given a prime integer p, we define a p-angle to be an elem..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MORITA EQUIVALENCE CLASSIFICATION FOR IRRATIONAL\nNONCOMMUTATIVE SOLENOIDS\nPAULO CARRILLO ROUSE, LAURENT GUILLAUME, AND JEAN RENAULT\nAbstract. Given a prime integer p, we define a p-angle to be an elem..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.11982",
+    "title": "An invariant higher index pairing under Morita equivalence for proper étale groupoids",
+    "abstract": "For suitable proper étale groupoids, we study a part of the higher index that is invariant under Morita equivalence. We capture this part by a pairing between cyclic homology classes associated with isotropy groups and cyclic cohomology classes of the groupoid convolution algebra. We show that the pushforward is compatible with the maps induced by essential equivalences. This gives a numerical invariant depending only on the Morita equivalence class of the groupoid. In the case of a finite group action, we relate the resulting pairing to the equivariant index and to the Atiyah-Bott fixed-point formula.",
+    "publicationDate": "2026-11-09T07:07:05.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "AN INVARIANT HIGHER INDEX PAIRING UNDER MORITA\nEQUIVALENCE FOR PROPER ÉTALE GROUPOIDS\nYU QIAO, BING KWAN SO, AND HANG WANG\nAbstract. \nFor suitable proper étale groupoids, we study a part of the higher..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "AN INVARIANT HIGHER INDEX PAIRING UNDER MORITA\nEQUIVALENCE FOR PROPER ÉTALE GROUPOIDS\nYU QIAO, BING KWAN SO, AND HANG WANG\nAbstract. \nFor suitable proper étale groupoids, we study a part of the higher..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.22560",
+    "title": "Maximal defect $2$-blocks with dihedral defect groups up to splendid Morita equivalence",
+    "abstract": "We classify, up to splendid Morita equivalence, all maximal defect blocks whose defect groups are dihedral \\(2\\)-groups of order at least \\(8\\). The classification holds for blocks over an algebraically closed field as well as for those over a suitable discrete valuation ring of characteristic zero. As a consequence, Puig's conjecture holds for this infinite family of blocks. Beyond the classification result itself, a central feature of the present work is the variety of methods required in its proof. Our arguments combine classical techniques of block theory with a broad range of tools and techniques that have emerged over the past twenty-five years. Amongst others these include in a crucial manner the Gorenstein-Walter classification of finite groups with dihedral Sylow \\(2\\)-subgroups, Linckelmann's glueing of local Morita equivalences to obtain a stable equivalence of Morita type, the modern versions of Fong's 1st and 2nd reduction theorems in terms of splendid and endo-permutation source Morita equivalences, the structure of the Dade group of endo-permutation modules, Boltje-Perepelitsky's extended theory of Brauer pairs for \\(p\\)-permutation modules, the fusion systems of the blocks involved, or the concrete knowledge of their decomposition matrices.",
+    "publicationDate": "2026-11-17T10:46:48.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "MAXIMAL DEFECT 2-BLOCKS WITH DIHEDRAL DEFECT GROUPS UP\nTO SPLENDID MORITA EQUIVALENCE\nSHIGEO KOSHITANI , CAROLINE LASSUEUR , \n˙\nIPEK TUVAY , DENIZ YILMAZ\nAbstract. We classify, up to splendid Morita e..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MAXIMAL DEFECT 2-BLOCKS WITH DIHEDRAL DEFECT GROUPS UP\nTO SPLENDID MORITA EQUIVALENCE\nSHIGEO KOSHITANI , CAROLINE LASSUEUR , \n˙\nIPEK TUVAY , DENIZ YILMAZ\nAbstract. We classify, up to splendid Morita e..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.38695",
+    "title": "Equivariant Morita equivalence for finite cyclic group actions on noncommutative tori",
+    "abstract": "Li proved that the noncommutative tori $A_\\theta$ and $A_{g\\theta}$ are strongly Morita equivalent whenever $g\\in\\mathrm{SO}(n,n|\\mathbb{Z})$ and $g\\theta$ is defined. We study equivariant extensions of these equivalences for canonical finite cyclic group actions. Let $W\\in\\mathrm{GL}_n(\\mathbb{Z})$ satisfy $W^t\\theta W=\\theta$, $W^k=I_n$ and $1\\notin\\operatorname{spec}(W)$, and write $\\rho(R)=\\operatorname{diag}(R,(R^t)^{-1})$. If $g\\rho(W^t)g^{-1}=\\rho(P)$ for some $P\\in\\mathrm{GL}_n(\\mathbb{Z})$, we equip Li's $A_{g\\theta}$--$A_\\theta$ Heisenberg equivalence bimodule with a compatible $\\mathbb{Z}_k$-action. Consequently, the crossed products $A_{g\\theta}\\rtimes_{\\alpha_{P^t}}\\mathbb{Z}_k$ and $A_\\theta\\rtimes_{\\alpha_W}\\mathbb{Z}_k$ are strongly Morita equivalent. For the canonical flip action by $\\mathbb{Z}_2$, we prove that Morita equivalence of crossed products implies Morita equivalence of the underlying tori in every dimension, and prove the converse in dimensions two through four. For each fixed dimension $2\\leq n\\leq 4$, the complete invariants are the central rank and canonical $K_0$-trace range of the underlying torus, with the latter taken up to positive scaling. For the standard cyclic group actions of orders $2$, $3$, $4$ and $6$ on rotation algebras, we prove that the crossed products are Morita equivalent exactly when the action orders agree and the parameters lie in the same fractional-linear $\\mathrm{GL}_2(\\mathbb{Z})$-orbit, generalizing the result of Bönicke et al.\\ from irrational to arbitrary real parameters. We also construct infinite families of distinct parameters giving Morita-equivalent crossed products for each fixed $W$ satisfying the stated hypotheses.",
+    "publicationDate": "2026-10-28T19:00:09.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "EQUIVARIANT MORITA EQUIVALENCE FOR FINITE CYCLIC GROUP\nACTIONS ON NONCOMMUTATIVE TORI\nSAYAN CHAKRABORTY AND PRATIK KUMAR KUNDU\nAbstract. Li proved that the noncommutative tori A\nθ \nand A\ngθ \nare stron..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "EQUIVARIANT MORITA EQUIVALENCE FOR FINITE CYCLIC GROUP\nACTIONS ON NONCOMMUTATIVE TORI\nSAYAN CHAKRABORTY AND PRATIK KUMAR KUNDU\nAbstract. Li proved that the noncommutative tori A\nθ \nand A\ngθ \nare stron..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.12662",
+    "title": "Morita equivalence of graded C*-algebras",
+    "abstract": "We define two notions of Morita equivalence for graded C*-algebras (graded Morita equivalence and homogeneous Morita equivalence) and provide Brown-Green-Rieffel Stabilization Type Theorems for both notions of graded equivalence. We apply our results to finite regular graphs by establishing an explicit connection between graded C*-algebras and coactions. Lastly, we incorporate Cartan subalgebras with totally disconnected spectra and obtain Brown-Green-Rieffel Stabilization Type Theorems for these cases.",
+    "publicationDate": "2026-08-12T23:50:27.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "MORITA EQUIVALENCE OF GRADED C\n∗\n-ALGEBRAS\nJOHN QUIGG, EFREN RUIZ, AND AIDAN SIMS\nAbstract. We define two notions of Morita equivalence for graded C\n∗\n-\nalgebras (graded Morita equivalence and homogen..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MORITA EQUIVALENCE OF GRADED C\n∗\n-ALGEBRAS\nJOHN QUIGG, EFREN RUIZ, AND AIDAN SIMS\nAbstract. We define two notions of Morita equivalence for graded C\n∗\n-\nalgebras (graded Morita equivalence and homogen..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.36550",
+    "title": "Lifting stable equivalences of Morita type via central $p$-extensions",
+    "abstract": "Let $G$ and $H$ be finite groups with a common Sylow $p$-subgroup $P$ and a common central $p$-subgroup $Z$, where $p$ is a prime. Assume that $G$ and $H$ have the same fusion system on $P$. We establish a stable analogue of a result of S. Koshitani, C. Lassueur and B. Sambale concerning central extensions of Morita equivalences induced by Scott modules. Without assuming the Brauer indecomposability of the relevant Scott module, we prove that this Scott module induces a relatively $Z$-stable equivalence of Morita type between the principal blocks of $G$ and $H$ if and only if the corresponding Scott module induces a stable equivalence of Morita type between the principal blocks of $G/Z$ and $H/Z$. As an application, we consider finite groups having a common generalized quaternion Sylow $2$-subgroup. We prove that, if two such finite groups have the same fusion system on their common Sylow $2$-subgroup, then the corresponding Scott module is Brauer indecomposable.",
+    "publicationDate": "2026-12-22T08:42:28.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Lifting stable equivalences of Morita type via central\np-extensions\nYu Kuzuhara\nAbstract\nLet G and H be finite groups with a common Sylow p-subgroup P and a common\ncentral p-subgroup Z, where p is a p..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Lifting stable equivalences of Morita type via central\np-extensions\nYu Kuzuhara\nAbstract\nLet G and H be finite groups with a common Sylow p-subgroup P and a common\ncentral p-subgroup Z, where p is a p..."
+      }
+    ]
+  }
+]

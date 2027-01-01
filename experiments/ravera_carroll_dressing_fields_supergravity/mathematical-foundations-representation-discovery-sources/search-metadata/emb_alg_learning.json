@@ -1,0 +1,82 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.21981",
+    "title": "Deep Learning of Topological Equivalence Classes",
+    "abstract": "We demonstrate an application of deep learning to the problem of identifying whether two generating vectors correspond to topologically equivalent finite group actions on Riemann surfaces, showing how architectures developed for semantic understanding have use for pure mathematical problems. In doing so we discuss how desired algebraic structure influences model design, and explore which structural properties of topological equivalence classes the model has successfully learnt.",
+    "publicationDate": "2026-10-15T14:33:36.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.22513",
+    "title": "From Symmetry to Invariance: Learning Galois Equivalent Representations in Finite Fields",
+    "abstract": "Neural networks can learn algebraic operations from finite examples, but it remains unclear whether this ability transfers across mathematically equivalent representations of the same operation. We study this question through multiplication in finite fields under changes of basis. The Galois action organizes basis representations into orbits, and bases in the same orbit induce the same coordinate multiplication map. This structure allows us to separate learning multiplication from transferring it to basis representations that are not used for training. We examine several ways of providing or recovering the relevant orbit structure, including invariant labels, basis matrices, orbit recognition, and algebraic decomposition. Our main approach trains a model to predict the Galois action between basis representations. Repeated applications of the learned transformation are then used to construct a canonical representative for each orbit, which supports multiplication on held-out bases through exact canonical matching. This provides a concrete mechanism for converting a learned algebraic symmetry into an invariant representation that can be used for transfer.",
+    "publicationDate": "2026-08-23T17:19:54.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.26212",
+    "title": "A General Framework for Learning Algebraic Properties from Cayley Graphs using Graph Neural Networks",
+    "abstract": "In this work, we present a general Graph Neural Network (GNN) framework for learning algebraic properties of finite groups from their Cayley graph representations. The framework provides a unified computational pipeline consisting of a common graph construction procedure, feature representation, training methodology, and GNN architecture, with only the target labeling function varying across classification tasks. To demonstrate the generality of the proposed approach, we consider three representative algebraic properties: abelianity, nilpotency, and solvability. Experiments were conducted on a benchmark of 176 finite groups drawn from several classical families, with all groups included in each classification task. To address class imbalance, class-weighted cross-entropy loss was employed where appropriate during training. Furthermore, the family PSL(2,q) was reserved exclusively for testing, enabling evaluation of the framework's ability to generalize to previously unseen group families. The best-performing models achieved test balanced accuracies of 1.000, 0.856, and 0.875 for abelianity, nilpotency, and solvability, respectively. Although the same computational framework was employed across all tasks, different GNN architectures proved optimal for different algebraic properties, suggesting that the representational complexity required to learn a property depends on its underlying algebraic structure. These results demonstrate that GNNs can effectively learn multiple algebraic properties directly from Cayley graph representations while exhibiting strong generalization to unseen group families. More broadly, the proposed framework establishes a computational methodology for studying algebraic properties of finite groups using graph-based machine learning.",
+    "publicationDate": "2026-06-24T17:37:16.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.07619",
+    "title": "Do Cayley Graph Features Predict Finite-Group Solvability? Evidence of Generating-Set Dependence",
+    "abstract": "This study investigates which structural features of Cayley graphs carry predictive information about finite-group solvability under a fixed generating-set protocol. A two-layer graph convolutional network (GCN) is compared with classifiers using explicit graph-level features. On the original structurally matched dataset, the GNN and enhanced logistic regression achieved mean balanced accuracies (BAs) of 0.7395 and 0.7952, respectively, compared with 0.5263 and 0.5517 under common generating-set sampling. Experiments on 300 groups consider four settings: S-reserved, A-reserved, SL2-reserved, and PSL2-reserved. The corresponding families are excluded from training and validation, while test sets also include non-reserved groups. Logistic regression using normalized growth series and other structural features achieved higher mean BAs than the GNN in all four settings and on the original matched dataset. Across 40 random seeds using isomorphism-controlled splits, the GNN achieved mean BAs of 0.9383, 0.8864, 0.9409, and 0.9143, respectively. Corrected resampled paired t-tests with Holm adjustment detected significant GNN advantages over basic baselines, but no significant differences relative to enhanced baselines in any setting. Isomorphism-controlled cross-protocol experiments yielded mean BA ranging from 0.5244 to 0.8529, revealing generating-set dependence. Evaluation on structurally matched solvable and non-solvable pairs revealed sensitivity to hyperparameter selection and reduced GNN performance. Generalization to unseen group families remains limited by the small number of distinct reserved groups. Under the protocols and datasets studied, no structural predictor robust to generating-set construction was identified.",
+    "publicationDate": "2026-05-30T08:34:26.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2602.19533",
+    "title": "Grokking Finite-Dimensional Algebra",
+    "abstract": "This paper investigates the grokking phenomenon, which refers to the sudden transition from a long memorization to generalization observed during neural networks training, in the context of learning multiplication in finite-dimensional algebras (FDA). While prior work on grokking has focused mainly on group operations, we extend the analysis to more general algebraic structures, including non-associative, non-commutative, and non-unital algebras. We show that learning group operations is a special case of learning FDA, and that learning multiplication in FDA amounts to learning a bilinear product specified by the algebra's structure tensor. For algebras over the reals, we connect the learning problem to matrix factorization with an implicit low-rank bias, and for algebras over finite fields, we show that grokking emerges naturally as models must learn discrete representations of algebraic elements. This leads us to experimentally investigate the following core questions: (i) how do algebraic properties such as commutativity, associativity, and unitality influence both the emergence and timing of grokking, (ii) how structural properties of the structure tensor of the FDA, such as sparsity and rank, influence generalization, and (iii) to what extent generalization correlates with the model learning latent embeddings aligned with the algebra's representation. Our work provides a unified framework for grokking across algebraic structures and new insights into how mathematical structure governs neural network generalization dynamics.",
+    "publicationDate": "2026-02-23T05:55:52.000Z",
+    "votes": 7
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2601.21150",
+    "title": "Can Neural Networks Learn Small Algebraic Worlds? An Investigation Into the Group-theoretic Structures Learned By Narrow Models Trained To Predict Group Operations",
+    "abstract": "While a real-world research program in mathematics may be guided by a motivating question, the process of mathematical discovery is typically open-ended. Ideally, exploration needed to answer the original question will reveal new structures, patterns, and insights that are valuable in their own right. This contrasts with the exam-style paradigm in which the machine learning community typically applies AI to math. To maximize progress in mathematics using AI, we will need to go beyond simple question answering. With this in mind, we explore the extent to which narrow models trained to solve a fixed mathematical task learn broader mathematical structure that can be extracted by a researcher or other AI system. As a basic test case for this, we use the task of training a neural network to predict a group operation (for example, performing modular arithmetic or composition of permutations). We describe a suite of tests designed to assess whether the model captures significant group-theoretic notions such as the identity element, commutativity, or subgroups. Through extensive experimentation we find evidence that models learn representations capable of capturing abstract algebraic properties. For example, we find hints that models capture the commutativity of modular arithmetic. We are also able to train linear classifiers that reliably distinguish between elements of certain subgroups (even though no labels for these subgroups are included in the data). On the other hand, we are unable to extract notions such as the concept of the identity element. Together, our results suggest that in some cases the representations of even small neural networks can be used to distill interesting abstract structure from new mathematical objects.",
+    "publicationDate": "2026-01-29T01:18:22.000Z",
+    "votes": 3
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2511.23152",
+    "title": "Functional Compression as Occam's Razor: Algebraic Complexity from Sensitivity Minimization",
+    "abstract": "Discovering discrete algebraic structures from data is a fundamental challenge in machine learning. We ask how continuous learning objectives can favor functional compression---representing data through shared algebraic composition rather than low-rank representations. We analyze the global optima of a canonical factorization model for algebraic completion (recovering finite binary operations) that demonstrated a preference for group operations. We measure algebraic complexity by the infimum of parameter sensitivity under exact reconstruction. We establish a universal complexity floor, whose attainment forces geometric alignment and unitarity of the latent representations. At the floor, input representations compose into the corresponding output representations; their reuse across the operation table propagates these local identities to enforce a globally shared algebraic structure. If the floor is not attained, a positive gap separates it from the feasible infimum. For cancellative operations, floor attainment forces the model's latent representation to be an injective homomorphism, equivalent to the target being isotopic to a group. In this case, every global minimizer is equivalent to the underlying group's unitary left-regular representation, up to isotopy and unitary gauge, resolving the central conjecture of Huh (2025). For non-cancellative operations, floor attainment forces exact structural redundancies (identical rows or columns) and is equivalent to a unitary factorization of the target's row- and column-reduced table with orthonormal output matrices, yielding the fewest distinct input matrices compatible with exact reconstruction. The resulting cancellative table then embeds in a group-isotope table. This analysis reveals a structural bias toward functional compression: at the sensitivity floor, algebraic composition of latent representations implements the target operation.",
+    "publicationDate": "2025-11-28T12:58:13.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2510.27652",
+    "title": "On three generalizations of the group concept: groupoid, generalized group and almost groupoid",
+    "abstract": "The aim of this paper is to describe the definitions and main properties of three generalizations of the group concept, namely: groupoid, generalized group and almost groupoid. Some constructions of these algebraic structures and corresponding examples are presented.",
+    "publicationDate": "2025-10-31T17:26:11.000Z",
+    "votes": 3
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2512.01867",
+    "title": "Uniformity in learning structures",
+    "abstract": "The standard framework for studying learning problems on algebraic structures assumes that the structures in the target family are pairwise nonisomorphic. Under this assumption, the most widely investigated learning criterion--Ex-learning--becomes inherently equivalent to the well-known paradigm of Bc-learning. This paper explores what happens when the nonisomorphism requirement is removed and analyzes the extent to which these two learning criteria remain uniformly equivalent.",
+    "publicationDate": "2025-12-01T16:49:38.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2507.04117",
+    "title": "Relational inductive biases on attention mechanisms",
+    "abstract": "Inductive learning aims to construct general models from specific examples, guided by biases that influence hypothesis selection and determine generalization capacity. In this work, we focus on characterizing the relational inductive biases present in attention mechanisms, understood as assumptions about the underlying relationships between data elements. From the perspective of geometric deep learning, we analyze the most common attention mechanisms in terms of their equivariance properties with respect to permutation subgroups, which allows us to propose a classification based on their relational biases. Under this perspective, we show that different attention layers are characterized by the underlying relationships they assume on the input data.",
+    "publicationDate": "2025-07-05T17:46:52.000Z",
+    "votes": 3
+  }
+]

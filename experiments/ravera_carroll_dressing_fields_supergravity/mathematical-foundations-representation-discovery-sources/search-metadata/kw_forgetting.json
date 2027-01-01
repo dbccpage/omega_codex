@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.34236",
+    "title": "Interpolation in the Logic of Here and There",
+    "abstract": "The logic of here and there (HT), or Gödel's $G_3$, is a three-valued superintuitionistic logic that plays a central role in logic programming. We prove Craig interpolation, right-uniform interpolation and left-uniform interpolation for HT, with constructive proofs intended as foundation for practical applications of interpolation in answer set programming. Our technical framework is three-layered, bridging HT and classical logic with a three-valued mediator logic, NHNNF. The interpolation theorems then specify how to construct an interpolant at each layer from one at the layer below, using classical logic as base where constructions are known and implemented. The construction of an HT interpolant involves a formula transformation that semantically strengthens the underlying NHNNF interpolant to an HT formula. We investigate this in detail. A semantic characterization of NHNNF linked to that of HT indicates that NHNNF is more than an ad-hoc tool. Semantically, it generalizes HT. Its natural syntax is a negation normal form with a straightforward correspondence to classical logic. The mediator logic enables to address advanced reasoning tasks, such as interpolation, largely within a three-valued nonclassical framework, while supporting the transfer of results from classical logic and the use of implemented classical automated reasoning tools.",
+    "publicationDate": "2026-12-21T07:58:05.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...tionistic logic that\nplays a central role in logic programming. We prove Craig interpolation, right-uniform interpo-\nlation and left-uniform interpolation for HT, with constructive proofs intended as ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "1\nInterpolation in the Logic of Here and There\n∗\nCHRISTOPH WERNHARD\nUniversity of Potsdam, Germany\nDecember 2026\nAbstract\nThe logic of here and there (HT), or Gödel’s G\n3\n, is a three-valued superintu..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.38896",
+    "title": "The Failure of the Uniform Interpolation Property of Intuitionistic Epistemic Logic IEL",
+    "abstract": "We prove that neither intuitionistic epistemic logic IEL nor its weaker variant IEL$^{-}$, obtained by omitting the weak factivity axiom $\\Box\\varphi\\to\\neg\\neg\\varphi$, has the uniform interpolation property. More precisely, the formula $((q\\to p)\\land(\\Box p\\to p))\\land(p\\to r)$ has no uniform post-interpolant, and the formula $(((q\\to p)\\land(\\Box p\\to p))\\land(p\\to r))\\to r$ has no uniform pre-interpolant, both with respect to the same propositional variable $p$. The counterexamples work in every logic between IEL$^{-}$ and IEL. The proof is syntactic and uses the cut-free sequent calculus of Krupski and Yatmanov.",
+    "publicationDate": "2026-11-28T15:14:14.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "The Failure of the Uniform Interpolation Property of\nIntuitionistic Epistemic Logic IEL\nXin Li\nThe Tsinghua-UvA JRC for Logic, Department of Philosophy, Tsinghua University, China\nAbstract\nWe prove th..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "The Failure of the Uniform Interpolation Property of\nIntuitionistic Epistemic Logic IEL\nXin Li\nThe Tsinghua-UvA JRC for Logic, Department of Philosophy, Tsinghua University, China\nAbstract\nWe prove th..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.35529",
+    "title": "Endogenous Forgetting in RL Post-Training",
+    "abstract": "A central challenge in scaling reinforcement learning (RL) for LLM post-training is how models continue to learn new behaviors while preserving previously acquired ones. We study endogenous forgetting---where a model loses previously accessible behaviors due to non-stationarity that arises because the evolving model determines the effective data distribution---as a potential barrier to scaling on-policy RL. We first isolate endogenous forgetting via a controlled experiment: we collect successful traces from an RL run and show that supervised learning on these traces in temporal order leads to substantially more forgetting and lower solution coverage than training with a shuffled order. We then investigate successful-trajectory replay as a way to mitigate endogenous forgetting. Across multiple reasoning tasks and model families, replay reduces forgetting and prompt-level performance oscillations, achieves comparable or higher final pass@1, and substantially improves solution coverage relative to standard RL.",
+    "publicationDate": "2026-11-26T04:31:05.000Z",
+    "votes": 24,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Endogenous Forgetting in RL Post-Training\nJingyan Shen\n1*\n \nStephanie Milani\n2† \nAkshay Krishnamurthy\n2† \nJordan T. Ash\n2†\n1\nNew York University \n2\nMicrosoft Research NYC\nAbstract\nA central challenge ..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...genous curriculum\nAdvantage-reweighted prompt distribution\nSampled Early Mid Late\nPrompt difficulty\nuniform\ntraining\nGRPO + replay\n(b) Learning and forgetting\nSuccess probability\nOscillation slows lea..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.32335",
+    "title": "Non-Expansive Fuzzy Modal Logic Has Uniform Interpolation",
+    "abstract": "Fuzzy logics with truth values in the unit interval vary in their choice of propositional connectives and their semantics, ranging from just minimum and maximum as in Zadeh logics to truncated addition and subtraction as in Łukasiewicz logics or their extensions with truth constants, known as Pavelka logics. In the more specific world of fuzzy modal logics, non-expansive fuzzy modal logic has recently been proposed as a sweet spot between Łukasiewicz (more precisely, Pavelka) and Zadeh fuzzy modal logic; it restricts Łukasiewicz propositional connectives to have one argument constant, equivalently extends the Zadeh propositional base with constant shift operators. It retains reasonable expressiveness both in practical terms and abstractly; in particular, it characterizes the standard notion of behavioural distance on fuzzy Kripke frames. At the same time, it allows for satisfiability checking in the same complexity as for its two-valued correspondent (the modal logic K, or the description logic ALC), in contrast to the notorious computational hardness of Łukasiewicz modal logic. In the present work, we show that non-expansive fuzzy modal logic admits uniform interpolation, a key property in modularization, information hiding, summarization, and other applications that fails for both Łukasiewicz (or Pavelka) and Zadeh modal logic.",
+    "publicationDate": "2026-10-23T08:29:15.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Non-Expansive Fuzzy Modal Logic\nHas Uniform Interpolation\nStefan Gebhart #\nFriedrich-Alexander-University Erlangen-Nürnberg, Germany\nLutz Schröder\nFriedrich-Alexander-University Erlangen-Nürnberg, Ger..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Non-Expansive Fuzzy Modal Logic\nHas Uniform Interpolation\nStefan Gebhart #\nFriedrich-Alexander-University Erlangen-Nürnberg, Germany\nLutz Schröder\nFriedrich-Alexander-University Erlangen-Nürnberg, Ger..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.14002",
+    "title": "Autonomous Flows: Exact Finite Interpolation and Uniform Approximation Obstructions",
+    "abstract": "In dimension at least two, a class of locally Lipschitz vector fields realizes every finite correspondence between distinct inputs and distinct targets at any prescribed positive time, provided that it is linear, its members generate global flows, and it approximates every smooth vector field of bounded support uniformly on bounded sets. The input and target sets may overlap. The proof constructs a smooth autonomous reference flow and finitely many localized correction fields, then uses uniform stability and Brouwer degree to obtain exact endpoints within the approximating class. The argument uses only uniform approximation of the vector fields; it does not require control of their derivatives. Applied to shallow ReLU vector fields, the result gives exact finite interpolation without time-dependent coefficients or additional state variables, together with bounds on width and normalized coefficient strength. In contrast, no continuous autonomous semiflow can exchange and compress two disjoint balls. Its time maps therefore fail to approximate all continuous maps uniformly on compact sets. The results distinguish exact interpolation at finitely many points from uniform control of neighborhoods.",
+    "publicationDate": "2026-09-12T15:28:54.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Autonomous Flows: Exact Finite Interpolation and\nUniform Approximation Obstructions\nQiaomu Liu\n∗ \nQi Lü\n† \nEnrique Zuazua\n‡\nAbstract\nIn dimension at least two, a class of locally Lipschitz vector fiel..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Autonomous Flows: Exact Finite Interpolation and\nUniform Approximation Obstructions\nQiaomu Liu\n∗ \nQi Lü\n† \nEnrique Zuazua\n‡\nAbstract\nIn dimension at least two, a class of locally Lipschitz vector fiel..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.30181",
+    "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+    "abstract": "Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the end, while dense session-level rewards certify only that newly written content is answerable now. Later memory maintenance can therefore render previously answerable questions unanswerable without these rewards noticing---a failure mode we formalize as silent forgetting and measure with a longitudinal protocol separating never-acquired, stably retained, and silently forgotten outcomes, plus the normalized Memory Retention Length (nMRL). We propose MemRetain, which replays historical questions against the current memory as a retention reward. Uniform replay already reduces forgetting, yet a training-side diagnosis shows that it squanders most of its budget: ${\\sim}75\\%$ of replay groups score identically across rollouts and carry no retention signal. Variance-Prioritized Replay (VPR) therefore allocates the budget to questions whose cross-rollout answer variance predicts informative GRPO gradients. On LoCoMo, LongMemEval, and PerLTQA, MemRetain reduces the silent-forgetting (SilF) rate by 1.69, 1.33, and 0.61 points over the MemBuilder baseline (RL without replay), while improving end-of-dialogue accuracy and nMRL on all three.",
+    "publicationDate": "2026-12-18T07:06:42.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...e MemRetain, which replays histor-\nical questions against the current memory as\na retention reward. Uniform replay already\nreduces forgetting, yet a training-side diagno-\nsis shows that it squanders m..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MemRetain: Combating Silent Forgetting in Long-Term Memory\nConstruction via Variance-Prioritized Retention Replay\nLeikun Liang\n* \nGuoshuai Wang\n* \nYushan Han\nXingsheng He\n† \nQifang Zhao Xiaoxiao Xu Li..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.31887",
+    "title": "Uniform Interpolation of Basic Tense Logic",
+    "abstract": "This paper establishes the uniform interpolation theorem for basic tense logic, which is also known as two-way modal logic or modal logic with converse. First introduced by Arthur Prior, basic tense logic is a syntactic expansion of basic modal logic with a converse modality. Its corresponding accessibility relation is defined as the converse of the standard accessibility relation in a given Kripke model. Although basic tense logic has been widely studied since its introduction, its uniform interpolation property has yet to be fully established. For basic modal logic K, Albert Visser (1996) provided a semantic argument formulated in terms of layered (or bounded) bisimulation, explicitly attributing the uniform interpolation property of K to Silvio Ghilardi. This paper extends Visser's semantic argument to demonstrate that basic tense logic also enjoys the uniform interpolation property.",
+    "publicationDate": "2026-06-30T16:01:10.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...0.4204/EPTCS.447.37\n© K. Sano\nThis work is licensed under the\nCreative Commons Attribution License.\nUniform Interpolation of Basic Tense Logic\nKatsuhiko Sano\nFaculty of Humanities and Human Sciences, ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...PTCS.447.37\n© K. Sano\nThis work is licensed under the\nCreative Commons Attribution License.\nUniform Interpolation of Basic Tense Logic\nKatsuhiko Sano\nFaculty of Humanities and Human Sciences, Hokkaido..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.11020",
+    "title": "Unified Factored Representations Resist Catastrophic Forgetting",
+    "abstract": "This paper explores an unexpected connection between the quality of a neural network's (NN's) internal representation and its vulnerability to catastrophic forgetting. The representational forgetting hypothesis is that networks with unified, factored representation (UFR) can resist catastrophic forgetting without any modification to the underlying fine-tuning algorithm or network architecture. The key insight is that catastrophic forgetting may largely result from fractured entangled representation (FER): fine-tuning on only part of the input domain results in disruptive changes for other input patterns, because of how individual features are globally entangled. In contrast, if a gradient update is compatible with how a UFR network factors its representation, such an update may result in coordinated change across the input domain, alleviating catastrophic forgetting. Experiments in two domains provide evidence for this hypothesis: (1) an illustrative 1D regression task, in which UFR networks constructed by hand are compared against networks trained from scratch with SGD, and (2) an image-regression task with NNs previously shown to exhibit UFR. In both settings, UFR networks forget substantially less than their FER counterparts when repeatedly fine-tuned on UFR-compatible variations. Further experiments show that a training loss that distills UFR representations into fresh NNs reduces forgetting; along with several additional controls, these results help isolate representation as the critical factor. Together these results suggest that representational quality is an underappreciated contributor to catastrophic forgetting, and that the encouragement and maintenance of such quality may require attending to what patterns a particular NN is ready to learn.",
+    "publicationDate": "2026-11-07T23:36:48.000Z",
+    "votes": 7,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Unified Factored Representations\nResist Catastrophic Forgetting\nJoel Lehman & Kenneth O. Stanley\nAbstract\nThis paper explores an unexpected connection between the quality of a neural\nnetwork’s (NN’s) ..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "a connection is unexpected, as catastrophic forgetting is assumed to be an intrinsic property of\ncurrent neural architectures and training methods, one requiring extrinsic algorithmic modifications\nto..."
+      }
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2611.22994",
+    "title": "Making Future-Predictive Representations Actionable",
+    "abstract": "Recent world action models (WAMs) drop future prediction at inference, assuming that representations learned through auxiliary future supervision still benefit action generation. However, our layerwise analysis of Fast-WAM reveals a depth-dependent mismatch: while probes decode future state transitions more accurately from deeper visual layers, the gradients and visual focuses of the future and action objectives increasingly diverge with depth, leaving much of this predictive information unused by the action pathway. To address this issue, we introduce RelayWAM, which adds an explicit transition space between the video and action backbones. Conditioned on the task instruction, robot state, and current action estimate, recurrent transition layers extract step-relevant predictive cues across depth and relay them directly into the action attention, without generating future frames at inference. Experiments show that RelayWAM substantially amplifies the benefit of future supervision, translating into stronger generalization under distribution shifts in both simulation and real-world robot tasks. On LIBERO-Plus, RelayWAM achieves 72.03% mean success, compared to 56.42% without future supervision and 51.50% for Fast-WAM.",
+    "publicationDate": "2026-11-17T16:10:09.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Making Future-Predictive Representations Actionable\nFangchuan Wang\n1 \nHao Zhang\n2 \nQiyan Zhao\n3 \nHuanqi Zhao\n1\nGuanting Ye\n4 \nXu-Yao Zhang\n3,* \nYuqing Gao\n2,*\n1\nXinjiang University \n2\nTongji Universit..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...our layerwise analysis of Fast-WAM re-\nveals a depth-dependent mismatch: while probes decode\nfuture state transitions more accurately from deeper visual\nlayers, the gradients and visual focuses of the..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.30646",
+    "title": "PSWS: Learning Predictive Semantic World State for Multimodal Understanding",
+    "abstract": "Most multimodal understanding models optimize representations for recognizing the semantic label of the current observation. Such supervision, however, does not explicitly require the representation to preserve evidence that is predictive of subsequent semantic changes. We formalize this limitation as Semantic Transition Aliasing (STA): histories with the same current label but different next-label transitions may remain insufficiently separated in the learned state space. We propose Predictive Semantic World State (PSWS) model, a task-grounded and action-free predictive semantic-state model that infers a current state from past-only textual, acoustic, and visual observations and predicts its one-step evolution without accessing future observations at inference. PSWS factorizes current-semantic and transition-oriented evidence through dedicated latent queries, predicts modality- and interaction-specific state increments using an evidence-conditioned router, and aligns the predicted state with an EMA-encoded future target available only during training. A shared decoder grounds current and predicted states in the same label space. PSWS improves over reported current-recognition references and yields gains in future-label prediction and changed-transition performance under a unified causal protocol with supervision- and modality-matched baselines. \\rev{Its future-prediction advantage persists when the strongest controlled baseline is trained with the same contrastive objective on transition signatures.} Additional analyses evaluate transition separation, routing behavior, statistical reliability, and computational cost.",
+    "publicationDate": "2026-12-18T12:43:37.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Published as a conference paper at ICLR 2027\nPSWS: LEARNING PREDICTIVE SEMANTIC WORLD\nSTATE FOR MULTIMODAL UNDERSTANDING\nChunlei Meng\n1\n, Jacqueline J. Pang\n2\n, Chih-Ting Liao\n3\n, Pengbin Feng\n4\n, Chu..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Published as a conference paper at ICLR 2027\nPSWS: LEARNING PREDICTIVE SEMANTIC WORLD\nSTATE FOR MULTIMODAL UNDERSTANDING\nChunlei Meng\n1\n, Jacqueline J. Pang\n2\n, Chih-Ting Liao\n3\n, Pengbin Feng\n4\n, Chu..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.24270",
+    "title": "Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking",
+    "abstract": "State-space representations have been widely used to mathematically model the dynamics of systems. Embedding state-space modules within neural architectures, deep state space models (DSSMs), have demonstrated significant success in sequence modeling. Through the DSSM, in this paper, we propose a deep state space model predictive control (DSSMPC), a novel model predictive control (MPC) framework that pro- vides full-state prediction and optimal control for a quadrotor, a complex dynamical system, along with detailed discussions with a control-theoretic perspective on DSSMs. The prediction model is trained exclusively on trajectory data obtained from a closed- loop control system without incorporating any prior physical knowledge. By formulating an optimization problem based on the prediction model, DSSMPC provides optimal control inputs while ensuring constraint satisfaction. To the best of our knowl- edge, this is the first attempt to integrate DSSMs with MPC, providing a data-driven approach to optimal control of complex systems. The overall Python-based implementation details are illustrated step-by-step. Finally, the DSSMPC is tested on the high-fidelity quadrotor simulator, RotorPy, demonstrating the effectiveness of the proposed method in trajectory tracking tasks.",
+    "publicationDate": "2026-12-15T11:29:25.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "This manuscript was completed in October 2025.\nDeep State Space Model Predictive Control\nfor Quadrotor Trajectory Tracking\nKyungSoo Kim, Minseon Gwak, Hae Seong Lee, and PooGyeon Park\nAbstract— State-..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "This manuscript was completed in October 2025.\nDeep State Space Model Predictive Control\nfor Quadrotor Trajectory Tracking\nKyungSoo Kim, Minseon Gwak, Hae Seong Lee, and PooGyeon Park\nAbstract— State-..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.40636",
+    "title": "Probing Spatial State Representations in Visual Foundation Models",
+    "abstract": "An observer sees only part of the surrounding world, yet must keep track of what lies beyond the current view. Spatial perception therefore involves more than recognizing individual images: it calls for a persistent spatial state that is updated under self-motion and used to guide action. Do visual foundation models provide representations that support such a state? We study this question through four levels of spatial capability---spatial structure, object persistence, predictive spatial update, and actionability---using frozen-feature probes on ten representations under streaming egocentric observations of static indoor environments. The resulting capability profiles vary across tasks, network layers, and prefix lengths: strong readout of the visible scene does not ensure accurate object persistence or future-feature retrieval. Matched controls separate readout accuracy from reliance on visual history and motion. Native future prediction retains recoverable spatial structure, but a spatial reader trained on real features does not transfer to predicted features unchanged. Finally, goal-dependent candidate selection does not establish reliable continuous action utility: predicted actions respond to goal changes, yet supplying the correct goal does not reliably improve progress. Across the four levels, object persistence and actionability build on camera-pose readout, whereas feature prediction builds on visible-scene readout. Together, these findings motivate evaluating spatial representations not only by what can be decoded from them, but by whether that information is maintained beyond observation, updated predictively, and used for goal-directed action.",
+    "publicationDate": "2026-10-29T17:58:16.000Z",
+    "votes": 80,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...tudy this question through four levels of spatial\ncapability—spatial structure, object persistence, predictive spatial update, and actionability—using frozen-\nfeature probes on ten representations und..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Probing Spatial State Representations\nin Visual Foundation Models\nBaiqiao Yin\n1,2\n, Zhongang Cai\n2\n, Ruisi Wang\n2\n, Qiwei Liang\n3\n, Lei Yang\n4\n, Ziwei Liu\n2\n1\nNew York University, \n2\nNanyang Technolog..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.24517",
+    "title": "Comparing Neural Network Representations with Bayesian Prior Predictive Distributions",
+    "abstract": "How best to compare internal representations of neural networks remains a highly relevant unresolved question, even though numerous similarity measures have been proposed. Here, we extend and extensively evaluate a new measure based on a Bayesian perspective on linear readouts called BayesCompare. BayesCompare compares the prior predictive distributions of linear readouts from the representations using metrics or divergences for probability distributions. We evaluated BayesCompare with a suite of experiments using 6 popular architectures trained on ImageNet-1k, comparing BayesCompare against a wide range of existing methods, including Representational Similarity Analysis (RSA) and Centered Kernel Alignment (CKA). First, we quantify each method's ability to retrieve the corresponding layer from five instances of the same architecture. All methods can retrieve layers to some extent, but some metrics within BayesCompare improve layer retrieval over all existing methods. Second, we confirm that BayesCompare preserves the gradual change between representations throughout the network resulting from incremental operations of layers, to a similar extent as the existing methods. Third, we measure the methods' consistency under different random image sets and set sizes. All BayesCompare metrics provide highly reliable results even with only 50 input images, whereas RSA shows the lowest consistency. Fourth, we measure the correspondence between representational and functional similarity, measured by the similarity of linear probe predictions. Here, BayesCompare performs similarly to existing methods, but Jaccard distance and unbiased CKA perform noticeably better. We also analyze the effects of rank transformation and assess agreement across metrics. BayesCompare metrics are closely aligned with each other, but distinct from existing methods, suggesting that BayesCompare captures a different ...",
+    "publicationDate": "2026-12-15T14:06:34.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Comparing Neural Network Representations with\nBayesian Prior Predictive Distributions\nSezan Oral\nDepartment of Behavioral and Cognitive Sciences\nUniversity of Luxembourg\nEsch-sur-Alzette, Luxembourg, ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Comparing Neural Network Representations with\nBayesian Prior Predictive Distributions\nSezan Oral\nDepartment of Behavioral and Cognitive Sciences\nUniversity of Luxembourg\nEsch-sur-Alzette, Luxembourg, ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.28164",
+    "title": "From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation",
+    "abstract": "Effective manipulation requires a policy to capture not only about the current scene geometry, but also about how that geometry will evolve under interaction. Existing approaches either augment policies with geometric information from current observations or introduce future prediction as auxiliary supervision, leaving open how predictive geometry should be represented for action generation. Therefore, we propose a two-stage framework, which learns complementary predictive representations from multi-view video clips. During pretraining, a frozen 3D foundation model provides dense geometric features that are compressed into predictive geometric representations and optimized to preserve scene structure and its temporal evolution. Action supervision is then applied to geometric transitions to extract a complementary motor representation that emphasizes action-relevant transitions. During downstream post-training, predictive geometry is transferred through geometry queries, while the motor representation guides intermediate features along the action-generation pathway. Future observations are used only as privileged supervision during training and are not required at inference time. Across LIBERO, LIBERO-Plus, SimplerEnv, and real-world bimanual and single-arm tasks, our approach consistently improves downstream policies, including an absolute gain of 10.4 percentage points on the WidowX evaluation. We further demonstrate transfer across multiple VLA architectures and WAMs, with improvements in both future-world and action prediction. The code will be available at https://github.com/xuxiaoxxxx/CPR.",
+    "publicationDate": "2026-10-20T13:08:01.000Z",
+    "votes": 11,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "From Predictive Geometry to Action: Learning Complementary Predictive\nRepresentations for Embodied Manipulation\nXiaoxu Xu\n1,2 \nHao Li\n2 \nHongtao Zhang\n2 \nYili Tang\n2 \nJiafei Cao\n2 \nJunhao Cai\n2\nHaoxia..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...on\nNeed extra sensors, or vision\nfoundational models\n(b) Prediction-Centric Dynamic\nHolistic Latent\nStates\nFuture Dense\nObservations\nAction\nHolistic feature or dense observations\nnot always relevant t..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.38901",
+    "title": "Geometric Time Score Estimators: Bridging Self-Predictive Representations and Generative Occupancy Models For Reinforcement Learning",
+    "abstract": "In reinforcement learning (RL), temporal reasoning is essential for estimating the density of future outcomes under a policy's occupancy measure. While self-predictive representations have been a dominant paradigm for occupancy density estimation, we find that they yield surprisingly poor estimates. On the other hand, generative occupancy models can produce remarkably accurate samples from the occupancy measure. Yet, they cannot easily recover occupancy densities, limiting their use for control despite their expressivity. In this paper, we propose Geometric Time Score Estimators (GTSE), a framework that bridges the two paradigms by learning occupancy density estimators along probability paths. We analyze how GTSE implicitly induces better occupancy estimators through improved representation learning and show how to directly extract self-predictive representations from this framework. Through experiments across several locomotion and manipulation tasks, we show that GTSE improves performance over state-of-the-art methods by $2\\times$ to $6\\times$ in goal-conditioned RL settings, and that the representations learned using our framework transfer effectively to downstream RL tasks. Website: https://aravindvenu7.github.io/website/gtse/",
+    "publicationDate": "2026-10-28T20:57:13.000Z",
+    "votes": 14,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint\nGEOMETRIC TIME SCORE ESTIMATORS:\nBRIDGING SELF-PREDICTIVE REPRESENTATIONS AND\nGENERATIVE OCCUPANCY MODELS FOR REINFORCE-\nMENT LEARNING\nAravind Venugopal Grace Liu\nCarnegie Mellon University C..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ments across several locomotion and\nmanipulation tasks, we show that GTSE improves performance over state-of-the-\nart methods by 2× to 6× in goal-conditioned RL settings, and that the represen-\ntation..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.02922",
+    "title": "TwinJEPA: Action-Preferred Predictive Representations for Goal-Conditioned Control",
+    "abstract": "Joint-Embedding Predictive Architectures (JEPAs) are a promising paradigm for representation learning by predicting future latent states without reconstructing observations. Recent work has adapted JEPA-style latent prediction to offline zero-shot control through action-conditioned temporal prediction, enabling representations to capture long-horizon dynamics from fixed behavioral data. However, transition-level predictive objectives supervise actions in isolation and provide limited information about which actions are preferable when similar states admit different goal-conditioned outcomes. We introduce TwinJEPA, a framework for learning action-preferred predictive representations by augmenting JEPA-based control with offline-mined action-preference supervision. TwinJEPA identifies approximately matched states across offline trajectories and constructs preference pairs via goal-conditioned reward relabeling. It then learns two complementary objectives: reward-gap regression, which preserves the magnitude of outcome differences, and preference classification, which captures the relative ordering of alternative actions. Both objectives are used only during training and incur no additional inference-time cost. We evaluate TwinJEPA on long-horizon navigation and continuous-control benchmarks with state- and pixel-based observations. TwinJEPA yields positive benchmark-level mean differences across all matched state-based evaluations, while analyses across domains and observation modalities indicate that larger gains tend to arise when local action alternatives provide more informative outcome contrasts. The results suggest that local action-comparison supervision can complement temporal prediction by encouraging JEPA-based representations to retain both long-horizon temporal structure and fine-grained distinctions among locally observed actions for offline zero-shot control.",
+    "publicationDate": "2026-10-02T07:13:23.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...tem Lab\nN \ni \nCE\nNetwork Intelligence and Computing Ecosystem Lab\nn\ni\nce\nTWINJEPA: ACTION-PREFERRED PREDICTIVE REP-\nRESENTATIONS FOR GOAL-CONDITIONED CONTROL\nFeiran You\n1\n, Hongyang Du\n1,∗\nThe Univers..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ve recently emerged as a\npromising paradigm for representation learning by predicting future latent states\nwithout reconstructing observations. Recent work has adapted JEPA-style latent\nprediction to ..."
+      }
+    ]
+  }
+]

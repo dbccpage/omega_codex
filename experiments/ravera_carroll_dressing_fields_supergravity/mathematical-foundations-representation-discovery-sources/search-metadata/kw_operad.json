@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.41904",
+    "title": "Lax-idempotent monads in homotopy theory",
+    "abstract": "We extend the theory of lax-idempotent monads to the setting of $(\\infty,2)$-categories. In particular, we prove an analogue of Kock and Zöberlein's characterization of the category of algebras over a lax-idempotent monad. We then apply this theory to many examples that arise naturally in homotopy theory. For example, we show that $(\\infty,1)$-toposes are monadic over presentable $(\\infty,1)$-categories, with left adjoint given by the symmetric $(\\infty,1)$-topos. We also show that $\\infty$-operads are comonadic over symmetric monoidal $(\\infty,1)$-categories through the monoidal envelope construction, obtaining along the way a new proof of Barkan-Steinebrunner's result that the envelope functor is a faithful inclusion. We furthermore use this theory to simplify Ramzi's proof that dualizable stable $(\\infty,1)$-categories are comonadic over $\\aleph_1$-compactly generated stable $(\\infty,1)$-categories.",
+    "publicationDate": "2026-10-30T15:39:48.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...table (∞, 1)-categories, with\nleft adjoint given by the symmetric (∞, 1)-topos. We also show that ∞-operads are\ncomonadic over symmetric monoidal (∞, 1)-categories through the monoidal envelope\nconstr..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "LAX-IDEMPOTENT MONADS IN HOMOTOPY THEORY\nFERNANDO ABELLÁN AND THOMAS BLOM\nAbstract. We extend the theory of lax-idempotent monads to the setting of (∞, 2)-\ncategories. In particular, we prove an analo..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.28540",
+    "title": "Algebraic coherators, controlled theories, and Grothendieck realizations",
+    "abstract": "We introduce a construction of algebraic coherators for Grothendieck $\\infty$-groupoids using the algebraic small object argument, replacing previous approaches we have used based on distributive series of monads with a more direct method for freely adjoining coherence data. Given a controlled theory, we define unreduced and reduced Grothendieck realizations, producing $\\infty$-Lawvere theories and extending this construction functorially to connected diagrams of controlled theories. We apply this framework to construct globular models for monoidal $\\infty$-groupoids, symmetric monoidal $\\infty$-groupoids, coherent $\\infty$-groups, and Picard $\\infty$-groupoids. We define canonical semi-model structures on categories of models over $\\infty$-Lawvere theories and formulate a generalized pushout conjecture that implies the existence of these semi-model structures and the Homotopy Hypothesis for Grothendieck $\\infty$-groupoids.",
+    "publicationDate": "2026-07-30T17:10:11.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ALGEBRAIC COHERATORS, CONTROLLED THEORIES, AND\nGROTHENDIECK REALIZATIONS\nJOHNATHON TAYLOR\nAbstract. We introduce a construction of algebraic coherators for Grothendieck ∞-\ngroupoids using the algebrai..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ALGEBRAIC COHERATORS, CONTROLLED THEORIES, AND\nGROTHENDIECK REALIZATIONS\nJOHNATHON TAYLOR\nAbstract. We introduce a construction of algebraic coherators for Grothendieck ∞-\ngroupoids using the algebrai..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2301.01199",
+    "title": "From analytic monads to $\\infty$-operads through Lawvere theories",
+    "abstract": "We show that Lurie's model for $\\infty$-operads (or more precisely a\n\"flagged\" or \"pinned\" version thereof) is equivalent to the analytic monads\npreviously studied by Gepner, Kock, and the author, with an $\\infty$-operad\n$\\mathcal{O}$ corresponding to the monad for $\\mathcal{O}$-algebras in spaces.\nIn particular, the $\\infty$-operad $\\mathcal{O}$ is completely determined by\nthis monad. To prove this we study the Lawvere theories of analytic monads, and\nshow that these are precisely pinned $\\infty$-operads in a slight (equivalent)\nvariant of Lurie's definition, where finite pointed sets are replaced by spans\nin finite sets.",
+    "publicationDate": "2023-01-03T16:59:16.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "FROM ANALYTIC MONADS TO 1-OPERADS\nTHROUGH LAWVERE THEORIES\nRUNE HAUGSENG\nAbstract. We show that Lurie’s model for 1-operads (or more precisely a “flagged”\nor “pinned” version thereof ) is equivalent t..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...n¹F º-1-operads and Lawvere theories 8\n2.3. Algebras, monoids and models 11\n3. Lawvere theories and algebraic monads 12\n3.1. Algebraic monads from Lawvere theories 12\n3.2. Lawvere theories from algebr..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1110.3294",
+    "title": "Algebraic theories, monads, and arities",
+    "abstract": "Monads are of interest both in semantics and in higher dimensional algebra. It turns out that the idea behind usual notion finitary monads (whose values on all sets can be computed from their values on finite sets) extends to a more general class of monads called monads with arities, so that not only algebraic theories can be computed from a proper set of arities, but also more general structures like n-categories, the computing process being realized using Kan extensions. This Master thesis compiles the required material in order to understand this question of arities and reconstruction of monads, and tries to give some examples of relevant interest from both semantics and higher category theory. A discussion on the promising field of operads is then provided as appendix.",
+    "publicationDate": "2011-10-14T18:43:35.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ant interest from both semantics and higher category\ntheory. A discussion on the promising field of operads is then provided as\nappendix.\n1 Introduction\nIn logics or semantics, it is common to think o..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Algebraic theories, monads, and arities\nMaster thesis\n∗\n- University Paris 6\nCharles Grellois\nAbstract\nMonads are of interest both in semantics and in higher dimensional\nalgebra. It turns out that the..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.13533",
+    "title": "Monads and Distributive Laws in Substructural Contexts (Extended Version)",
+    "abstract": "We present a categorical theory of monads and distributive laws in substructural contexts. In the study of distributive laws, the roles of (the absence of) structural rules for variable contexts have been recognized; our theory formalizes these substructural situations using Tronin's verbal categories $\\mathbf W$, in a uniform and presentation-independent manner. We introduce the classes of $\\mathbf W$-operadic monads (those defined via the structural rules in $\\mathbf W$) and of $\\mathbf W$-commutative monads (those invariant under the structural rules in $\\mathbf W$). We give a canonical construction of a distributive law $ST\\to TS$ of monads on $\\mathbf{Set}$; it is applicable when $S$ is $\\mathbf W$-operadic and $T$ is $\\mathbf W$-commutative (under mild conditions). This accounts for many known and new distributive laws. Even when $S$ fails to be $\\mathbf W$-operadic, we can refine $S$ and force $\\mathbf W$-operadicity; this captures Varacca and Winskel's construction of indexed valuations.",
+    "publicationDate": "2026-05-13T13:46:35.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Monads and Distributive Laws in Substructural\nContexts (Extended Version)\nSoichiro Fujii #\nNational Institute of Informatics, Tokyo, Japan\nYun Chen Tsai #\nNational Institute of Informatics, Tokyo, Jap..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...(C)—in variable contexts is a common tool in logic. In\nthe categorical study of algebraic theories, operads, and binding syntax, it is common to model\nthe application of structural rules with 1) morph..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.09595",
+    "title": "Generalized action monads and descent",
+    "abstract": "We develop a monadic approach to actions of internal categories. Given an internal category, we construct a monad on a slice whose algebras are the actions of that internal category. Then, we give a complete characterization of the monads that arise in this way; we call them generalized action monads. Finally, we prove that these monads yield a well-behaved notion of generalized descent.",
+    "publicationDate": "2026-07-10T16:51:19.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...mmetry\nof a set to general categories, unifying continuous group actions, smooth group actions,\nand algebraic group actions, among others. In [6], an important generalization of ac-\ntions of internal ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "GENERALIZED ACTION MONADS AND DESCENT\nELENA CAVIGLIA, SOPHIE MARQUES, AND LUCA MESITI\nAbstract. We develop a monadic approach to actions of internal categories. Given an\ninternal category, we construc..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1712.06469",
+    "title": "$\\infty$-Operads as Analytic Monads",
+    "abstract": "We develop an $\\infty$-categorical version of the classical theory of\npolynomial and analytic functors, initial algebras, and free monads. Using this\nmachinery, we provide a new model for $\\infty$-operads, namely $\\infty$-operads\nas analytic monads. We justify this definition by proving that the\n$\\infty$-category of analytic monads is equivalent to that of dendroidal Segal\nspaces, known to be equivalent to the other existing models for\n$\\infty$-operads.",
+    "publicationDate": "2017-12-18T15:29:38.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:1712.06469v3 [math.AT] 29 Oct 2020\n∞-OPERADS AS ANALYTIC MONADS\nDAVID GEPNER, RUNE HAUGSENG, AND JOACHIM KOCK\nAbstract. We develop an ∞-categorical version of the classical theory of polynomial ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:1712.06469v3 [math.AT] 29 Oct 2020\n∞-OPERADS AS ANALYTIC MONADS\nDAVID GEPNER, RUNE HAUGSENG, AND JOACHIM KOCK\nAbstract. We develop an ∞-categorical version of the classical theory of polynomial ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2603.19854",
+    "title": "Operads and equivariance",
+    "abstract": "Operads were originally defined by May to have right actions of the symmetric groups, but later formulations have also used no groups actions at all or group actions by such families as the braid groups. We call such families action operads, as they are the algebraic objects that encode parametrized group actions on operads. In Part I of this paper, we study the basic algebra of action operads $\\Lambda$ and the $\\Lambda$-operads they act upon. In Part II, we study $\\Lambda$-operads in the 2-category of small categories.",
+    "publicationDate": "2026-03-20T11:10:58.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Operads and equivariance\nAlexander S. Corner\nalex.corner@shu.ac.uk\nNick Gurski\nnick.gurski@case.edu\nAbstract\nOperads were originally defined by May to have right actions of the symmetric\ngroups, but l..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...actions\nby such families as the braid groups. We call such families action operads, as they are\nthe algebraic objects that encode parametrized group actions on operads. In Part I of\nthis paper, we stu..."
+      }
+    ]
+  }
+]

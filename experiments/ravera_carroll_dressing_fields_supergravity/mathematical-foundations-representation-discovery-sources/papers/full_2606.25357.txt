@@ -1,0 +1,7122 @@
+alphaXiv: https://www.alphaxiv.org/abs/2606.25357
+
+Compositional Behavioral Semantics
+for State Abstraction in Reinforcement Learning
+Yivan Zhang 
+1 2 
+Ziyan "Ray" Luo 
+3 4 
+Manuel Baltieri 
+5 6
+Abstract
+State abstraction plays a key role in scaling re-
+inforcement learning to complex but structured
+systems. In studying such systems, a wide range
+of behavioral structures have been studied in re-
+inforcement learning, including value functions,
+invariants, bisimulation relations, and behavioral
+metrics. However, a general principle for deter-
+mining what structures are provably preserved un-
+der state abstraction is still lacking. In this paper,
+we present a unified framework for defining and
+analyzing behavioral structures in reinforcement
+learning. Our framework provides a composi-
+tional way to specify behavioral semantics based
+on local, one-step descriptions of system dynam-
+ics. Using this framework, we establish results
+showing how behavioral structures can be safely
+transferred between abstract and concrete systems.
+We further show how to construct quantitative
+metrics from logical behavioral semantics with
+soundness guarantees. Together, these results pro-
+vide a principled foundation for reasoning about
+behaviors under state abstraction in reinforcement
+learning and offer reusable definition and proof
+principles for a broad class of behavioral struc-
+tures in reinforcement learning.
+1. Introduction
+Reinforcement learning (RL) (Sutton & Barto, 1998) has
+been applied to increasingly complex domains such as
+robotics and finance (Kober et al., 2013; Tang et al., 2025;
+Moody et al., 1998; Liu et al., 2024), where large or high-
+dimensional state spaces of environments make learning and
+1
+The University of Tokyo 
+2
+RIKEN AIP 
+3
+Mila - Quebec
+Artificial Intelligence Institute 
+4
+McGill University 
+5
+Araya Inc.,
+Tokyo, Japan 
+6
+University of Sussex. Correspondence to: Yi-
+van Zhang <yivan.zhang@k.u-tokyo.ac.jp>, Ziyan "Ray" Luo
+<ziyan.luo@mail.mcgill.ca>.
+Proceedings of the 43 
+rd 
+International Conference on Machine
+Learning, Seoul, South Korea. PMLR 306, 2026. Copyright 2026
+by the author(s).
+planning directly over raw states computationally intractable.
+State abstraction (Abel, 2022) manages this complexity by
+mapping concrete states to abstract states while preserving
+decision-relevant behavioral properties (Mohan et al., 2024;
+Echchahed & Castro, 2025).
+State abstraction has been studied under a variety of forms,
+differing in how states are grouped and what aspects of
+behavior are preserved. In modern RL, state abstraction
+is often realized by learning representations that compress
+high-dimensional observations into latent states for control
+and prediction (Echchahed & Castro, 2025). A prominent
+family is based on bisimulation equivalences and metrics
+(Dean & Givan, 1997; Givan et al., 2003; Ferns et al., 2004;
+2011), originating in the analysis of concurrent systems and
+system semantics (Milner, 1989) and later adapted to RL in
+many variants (Taylor et al., 2008; Castro, 2020; Zhang et al.,
+2021; Castro et al., 2021; Tao et al., 2025). A closely related
+approach trains encoders to preserve rewards and one-step
+dynamics, as in model-irrelevance abstraction (Li et al.,
+2006), self-predictive abstraction (Schwarzer et al., 2021; Ni
+et al., 2024; Voelcker et al., 2024), among others (Fran├ºois-
+Lavet et al., 2019; Gelada et al., 2019). Weaker notions,
+such as value equivalence (Givan et al., 2003; Li et al., 2006;
+Grimm et al., 2020), only identify states that yield similar
+values. However, in practice, state abstraction methods often
+combine multiple objectives, making it difficult to isolate
+individual abstraction requirements (Ni et al., 2024; Luo
+et al., 2025).
+Despite their differences, these state abstraction criteria can
+be understood by asking which aspects of an interactive sys-
+temΓÇÖs behavior are meant to be preserved. This perspective
+shifts the focus from defining abstractions themselves to un-
+derstanding their behavioral consequences. The preserved
+properties may be unary or binary, logical or quantitative,
+and exact or approximate. To study them uniformly, we
+need precise notions of behavioral structure and principled
+ways to compare behaviors across states and systems. As a
+salient example, the value function can be viewed as a unary,
+quantitative behavioral measure that summarizes expected
+returns over time (Sutton & Barto, 1998). On the logical
+side, safe RL uses temporal logic specifications (Alshiekh
+et al., 2018) and various other constraint formulations (Hsu
+1
+arXiv:2606.25357v2 [cs.LG] 7 Aug 2026
+
+Compositional Behavioral Semantics
+et al., 2021; Yu et al., 2022; Wachi et al., 2024) to define
+unary behavioral requirements, while the bisimulation re-
+lation (Dean & Givan, 1997) is a canonical example of a
+binary behavioral structure. On the quantitative side, safety
+value functions are unary behavioral quantities for mea-
+suring risk (Wachi et al., 2024), while various behavioral
+metrics are binary structures central to state abstraction (Luo
+et al., 2025). Despite their shared goal of characterizing be-
+havior via dynamics, these notions remain fragmented and
+come with limited guarantees for how they transfer under
+state abstraction.
+This fragmentation also manifests in a recurring pattern in
+RL theory, where even mild variants of existing behavioral
+structures are analyzed from scratch (Taylor et al., 2008;
+Castro, 2020; Zhang et al., 2021), frequently following the
+same proof template (Ferns et al., 2004). This pattern sug-
+gests the existence of shared definition and proof principles,
+but the RL literature lacks a unified formal toolkit that makes
+these arguments reusable across behavioral structures. Our
+goal is to make such shared principles explicit by providing
+a compositional framework for defining behavioral struc-
+tures and analyzing their transfer through state abstraction.
+In this work, we present a compositional framework for
+defining and analyzing behavioral structures in RL through
+the lens of coalgebras (Rutten, 2000; Jacobs, 2016), which
+provide a uniform language for modeling transition systems
+and their behaviors. The main contributions are threefold:
+A compositional definition of behavioral structures.
+We introduce a uniform definition of behavioral struc-
+tures that subsumes invariants, value functions, and bisim-
+ulation relations or metrics as instances of a shared com-
+positional construction, replacing many case-specific def-
+initions with a common formal recipe.
+General transfer guarantees for state abstraction. We
+model state abstraction as coalgebra homomorphisms
+and prove that behavioral structures transport soundly
+along such abstractions via the pullback and pushforward
+operations between the concrete and abstract systems.
+A general bridge from logical to quantitative seman-
+tics. Under an explicit algebraic compatibility condition,
+we show how quantitative metrics can be constructed
+from logical behavioral semantics systematically.
+Concretely, Section 2 introduces a coalgebraic framework
+for behavioral systems, specifying the systems considered
+in this work. Section 3 develops the core technical tools
+consisting of bundles, liftings, and the pullback and push-
+forward operations, which we use to formally define and
+analyze behavioral structures. Section 4 instantiates the
+abstract framework with some existing semantics in RL,
+illustrating its generality and expressiveness. A rigorous
+description of the theory is deferred to the appendix.
+2. Behavioral Systems
+In this section, we introduce a coalgebraic framework for
+modeling behavioral systems. We formalize state transition
+systems as coalgebras in Section 2.1, define state abstraction
+as a homomorphism between systems of the same type in
+Section 2.2, and formulate policy-dependent transition as a
+natural transformation between systems of different types
+in Section 2.3. We will use two system types throughout:
+stochastic Moore machines for environments, and hidden
+Markov models for the policy-conditioned systems obtained
+by composing an environment with a policy.
+2.1. State transition system
+An RL environment is usually modeled as a Markov decision
+process (MDP) (Puterman, 1994) or a partially observable
+MDP (POMDP) (Kaelbling et al., 1998) with potentially
+infinite spaces of states S, actions A, and observations O,
+and a transition map t : S ├ù A ΓåÆ PS,
+1 
+an observation
+map o : S ΓåÆ O, and an optional notion of initialization and
+termination. The observation space O can be the space S├ùR
+of the states themselves and scalar rewards for an MDP. An
+RL agent interacts with the environment by choosing actions
+based on observations to maximize an optimality criterion,
+e.g., the discounted sum of rewards (Sutton & Barto, 1998).
+In this paper, we work with the same ingredients, but with an
+explicit input-output interface between the environment and
+agent, which allows us to analyze the one-step behaviors
+of each component separately and then combine them to
+understand the overall system compositionally. This focus
+on explicit interface specification and composition aligns
+with recent research on agents and RL (Abel et al., 2023;
+Mohan et al., 2024; Abel et al., 2025; Rosas et al., 2025;
+Boyd et al., 2025).
+A core concept in the coalgebraic framework is that of a
+functor (Mac Lane, 1978), which is informally defined as
+follows (see Section A.1 for a rigorous definition):
+Definition 2.1 (Functor). A functor F is a map assigning
+to each set X a set F X and to each map f : X ΓåÆ Y a map
+F f : F X ΓåÆ F Y , preserving identity and composition.
+A functor is a ΓÇ£type constructorΓÇ¥ that defines the system
+type. Given a functor F , we define state transition systems
+as F -coalgebras (Rutten, 2000; Jacobs, 2016):
+Definition 2.2 (System). A state transition system is an
+F -coalgebra, i.e., a set X with a map t
+X 
+: X ΓåÆ F X.
+1
+For a set X, PX denotes the set of probability distributions
+with finite support on X, and a stochastic map p : X ΓåÆ PY can
+be equivalently viewed as a function X ├ù Y ΓåÆ [0, 1] that maps
+each pair of input and output to the probability of the output given
+the input. We also use the usual probability notation p(y|x) Γêê PY
+to denote the output of a map p : X ΓåÆ PY at the input x Γêê X.
+2
+
+Compositional Behavioral Semantics
+An F -coalgebra t
+X 
+describes a specific one-step behavior
+of type F on the state space X. Following Rutten (2000),
+we use coalgebra and system synonymously.
+Next, we introduce two concrete examples commonly used
+in RL to instantiate the above definitions.
+First, we focus solely on the environment and model its
+dynamics as a stochastic Moore machine (Rutten, 2000;
+Silva et al., 2013).
+2 
+Informally, a Moore machine is a state
+machine whose current state emits an output while the input
+determines the next-state transition. In our RL setting, the
+input is an action and the output is an observation. We can
+specify the system type via a functor and define a transition
+system as follows:
+Example 2.3 (Stochastic Moore machine functor). The
+functor F
+Moore 
+for stochastic Moore machines is given by
+F
+Moore
+X 
+:= (
+PX)
+A 
+├ù O, (1)
+F
+Moore
+f 
+:= (
+Pf )
+A 
+├ù id
+O 
+, (2)
+where PX is the set of probability distributions with finite
+support on X, and Pf : PX ΓåÆ PY is the pushforward of
+distributions on X through f ; (PX)
+A 
+is the set of maps
+from A to PX, and (Pf )
+A 
+: (PX)
+A 
+ΓåÆ (PY )
+A 
+is the
+postcomposition of maps from A to PX with Pf ; id
+O 
+is
+the identity map. In other words, F
+Moore
+X has elements
+(p : A ΓåÆ PX, o Γêê O); F
+Moore
+f : F
+Moore
+X ΓåÆ F
+Moore
+Y
+maps (p, o) to (f
+Γêù
+p, o), where f
+Γêù
+p : A 
+p
+ΓêÆΓåÆ PX 
+Pf
+ΓêÆΓåÆ PY
+maps each action a Γêê A to the pushforward f
+Γêù
+p(a) Γêê PY
+of the distribution p(a) Γêê PX through f .
+Example 2.4 (Stochastic Moore machine). A stochastic
+Moore machine is a system on a set X of type F
+Moore 
+in
+Example 2.3:
+Γƒ¿t
+X 
+, o
+X 
+Γƒ⌐ : X ΓåÆ (PX)
+A 
+├ù O
+x 7 ΓåÆ 
+
+a 7 ΓåÆ t
+X 
+(x
+ΓÇ▓
+|x, a)
+ 
+, o
+X 
+(x)
+ 
+(3)
+where t
+X 
+: X ΓåÆ (PX)
+A 
+is the transition map, mapping
+each state to a map from actions to next state distributions,
+and o
+X 
+: X ΓåÆ O is the observation map, mapping each
+state to an observation.
+3
+The functor F
+Moore 
+captures the input-output interface of
+an RL environment, where the input is an action from A and
+2
+We choose ΓÇ£stochastic transition and deterministic action-
+independent observationΓÇ¥ for simplicity. More complex systems
+such as ΓÇ£stochastic and correlated transition and observation with
+terminationΓÇ¥ can be modeled coalgebraically in a similar way
+(Silva et al., 2013; Jacobs, 2016). See Section A.2 for details.
+3
+For two functions f : C ΓåÆ A and g : C ΓåÆ B, their pairing
+Γƒ¿f, gΓƒ⌐ : C ΓåÆ A ├ù B is the unique function that applies these two
+functions to the same input, mapping an input c Γêê C to a pair
+(f (c), g(c)) Γêê A ├ù B of outputs.
+Note that the transition map t
+X 
+: X ΓåÆ (PX)
+A 
+is isomorphic
+to a binary map t
+X 
+: X ├ù A ΓåÆ PX via currying, which, with
+slight abuse of notation, we also denote by the same symbol.
+the output is an observation from O (cf. Abel et al. (2025)).
+It also captures the dependency structure between the next
+state distribution and the current state and action, while the
+observation only depends on the current state. It does not
+include an optimality criterion (e.g., the discount factor for
+reward aggregation), which we believe should be an agent-
+side design, nor the episode initialization and termination,
+which appear in some formulations of MDPs or POMDPs
+(Puterman, 1994; Kaelbling et al., 1998).
+Next, we consider a hidden Markov model (Rabiner, 1989),
+a system without inputs:
+Example 2.5 (Hidden Markov model functor). The functor
+F
+Markov 
+for hidden Markov models is given by
+F
+Markov
+X 
+:=
+ PX ├ù O, (4)
+F
+Markov
+f 
+:=
+ Pf ├ù id
+O 
+. (5)
+Similar to Example 2.4, a hidden Markov model is a system
+of type F
+Markov 
+in Example 2.5, except that the transition
+map t
+X 
+: X ΓåÆ PX does not depend on actions. We omit
+the explicit definition here for brevity. In RL, composing
+an environment modeled as a stochastic Moore machine
+with an agent results in a closed-loop system parameterized
+by the policy, which can be modeled as a hidden Markov
+model. We discuss this composition in Section 2.3.
+2.2. Homomorphism between systems of the same type
+A central and deliberately strong notion of state abstraction
+is to preserve the dynamics of the original system in the
+abstract system. We show that this requirement can be
+formalized as a coalgebra homomorphism (Rutten, 2000;
+Jacobs, 2016) between two systems of the same type:
+Definition 2.6 (Coalgebra homomorphism). Given two
+F -coalgebras t
+X 
+: X ΓåÆ F X and t
+Y 
+: Y ΓåÆ F Y , a
+map f : X ΓåÆ Y is an F -coalgebra homomorphism if the
+following diagram commutes:
+X Y
+F X F Y
+f
+t
+X 
+t
+Y
+F f
+(6a)
+which means the following equation holds:
+t
+Y 
+Γùª f = F f Γùª t
+X 
+. (6b)
+A homomorphism is a dynamic-preserving map between
+two systems without changing their input-output interfaces.
+For stochastic Moore machines in Example 2.4, Def. 2.6 is
+instantiated as follows:
+X Y
+(PX)
+A 
+├ù O (PY )
+A 
+├ù O
+f
+Γƒ¿t
+X 
+,o
+X 
+Γƒ⌐ Γƒ¿t
+Y 
+,o
+Y 
+Γƒ⌐
+(Pf )
+A
+├ùid
+O
+(7a)
+Γƒ¿t
+Y 
+, o
+Y 
+Γƒ⌐ Γùª f =
+
+(Pf )
+A 
+├ù id
+O
+
+Γùª Γƒ¿t
+X 
+, o
+X 
+Γƒ⌐, (7b)
+3
+
+Compositional Behavioral Semantics
+which is further equivalent to the following two equations:
+4
+ΓêÇx Γêê X. ΓêÇa Γêê A. t
+Y 
+(f (x), a) =
+PY 
+f
+Γêù
+t
+X 
+(x, a), (7c.i)
+ΓêÇx Γêê X. o
+Y 
+(f (x)) =
+O 
+o
+X 
+(x). (7c.ii)
+We can spell out Eq. (7c.i) using pushforward as follows:
+ΓêÇy
+ΓÇ▓ 
+Γêê Y. t
+Y 
+(y
+ΓÇ▓
+|f (x), a) = 
+X
+x
+ΓÇ▓
+Γêêf 
+ΓêÆ1
+(y
+ΓÇ▓
+)
+t
+X 
+(x
+ΓÇ▓
+|x, a), (7c.i
+ΓÇ▓
+)
+where f 
+ΓêÆ1
+(y
+ΓÇ▓
+) := {x
+ΓÇ▓ 
+Γêê X | f (x
+ΓÇ▓
+) = y
+ΓÇ▓
+} Γèå X is the
+inverse image (fiber) of y
+ΓÇ▓ 
+Γêê Y through f : X ΓåÆ Y .
+The homomorphism requirements in Eq. (7) have been
+used for state abstraction in prior works under various
+other names (Li et al., 2006; Fran├ºois-Lavet et al., 2019;
+Schwarzer et al., 2021; Subramanian et al., 2022). Recently,
+Ni et al. (2024); Voelcker et al. (2024); Luo et al. (2025)
+formalized and analyzed these requirements theoretically
+and empirically. Specifically, Eq. (7c.i) is the next latent
+state distribution prediction condition (Ni et al., 2024, ZP),
+while Eq. (7c.ii) is the reward prediction condition (Ni et al.,
+2024, RP) when the observation maps are reward functions.
+Under the coalgebraic framework, Eq. (7) thus unifies these
+two properties as a single homomorphism condition. Such
+a form of state abstraction can be defined as follows:
+Definition 2.7 (Homomorphic abstraction). Given a sys-
+tem S ΓåÆ F S on a state space S, an encoder ╧ò : S ΓåÆ Z
+to a representation space Z abstracts the system if there
+exists an abstract system Z ΓåÆ F Z on the representation
+space Z such that ╧ò is a homomorphism as in Def. 2.6.
+Note that this dynamic-preservation is a strong requirement
+and is not satisfied by all abstractions. Frequently, we may
+only want to preserve certain structures or properties of the
+original system, such as value functions, behavioral metrics,
+or optimal policies (Li et al., 2006; Grimm et al., 2020; Luo
+et al., 2025). We discuss such behavioral structures and how
+they transfer through homomorphisms in Section 3.
+A relevant yet different notion is the MDP homomorphism
+(Ravindran & Barto, 2001; 2002) in state-action abstraction,
+which involves an interface change. We discuss how our
+framework can accommodate this notion in Section F.
+2.3. Transformation between systems of different types
+In RL, we often need to relate systems of different types,
+for example, when an agent interacts with an environment
+to form a closed-loop system, or when the environment
+restricts the available actions or transforms its outputs. We
+therefore turn to natural transformations as a principled
+way to compare and connect such heterogeneous systems
+(Rutten, 2000, Chapter 15):
+4
+The domains of equality predicates are explicitly subscripted.
+S S
+O A
+O
+o
+t
+╧Ç
+stochastic Moore machine
+hidden Markov model
+Figure 1. Policy-dependent transition obtained by closing the loop
+between the observation and action spaces via a policy ╧Ç : O ΓåÆ A.
+t : S├ùA ΓåÆ PS is the stochastic transition map of the environment,
+o : S ΓåÆ O is the observation map, and dots represent copying.
+Definition 2.8 (Natural transformation). Let F and G be
+two functors. A natural transformation ╬▒ : F ΓçÆ G is a
+family of maps ╬▒
+X 
+: F X ΓåÆ GX such that for every map
+f : X ΓåÆ Y , the following diagram commutes:
+F X F Y
+GX GY
+F f
+╬▒
+X 
+╬▒
+Y
+Gf
+(8a)
+which means the following equation holds:
+╬▒
+Y 
+Γùª F f = Gf Γùª ╬▒
+X 
+. (8b)
+An important fact is that we can use a natural transformation
+╬▒ : F ΓçÆ G to transform an F -coalgebra t
+X 
+: X ΓåÆ F X
+into a G-coalgebra ╬▒
+X 
+Γùª t
+X 
+: X 
+t
+X
+ΓêÆΓêÆΓåÆ F X 
+╬▒
+X
+ΓêÆΓêÆΓåÆ GX on
+the same state space X, and this transformation preserves
+homomorphisms. This transformation can be seen as the
+composition of the diagrams in Eqs. (6a) and (8a).
+A key example is the transformation from an environment
+dynamic (modeled as a stochastic Moore machine) to an
+environment-agent interaction (modeled as a hidden Markov
+model):
+Example 2.9 (Policy-dependent transition as a natural
+transformation). Let ╧Ç : O ΓåÆ A be a policy. We can
+define a natural transformation ╬▒
+╧Ç 
+: F
+Moore 
+ΓçÆ F
+Markov
+from F
+Moore 
+in Example 2.3 to F
+Markov 
+in Example 2.5:
+╬▒
+╧Ç
+X 
+: F
+Moore
+X ΓåÆ F
+Markov
+X
+
+p : A ΓåÆ PX
+o Γêê O
+
+7ΓåÆ
+
+p(x|╧Ç(o)) Γêê PX
+o Γêê O
+ 
+(9)
+We can verify that ╬▒
+╧Ç 
+satisfies the naturality condition in
+Def. 2.8. An illustration is shown in Fig. 1.
+This construction models the closed-loop system induced by
+an environment and an agent following a stationary policy,
+which is useful for describing policy-dependent bisimulation
+(Castro, 2020) and value equivalence (Li et al., 2006; Grimm
+et al., 2020).
+4
+
+Compositional Behavioral Semantics
+Table 1. Examples of n-ary bundles X
+n 
+ΓåÆ V
+n = 1 n = 2
+truth values predicate relation
+V = {Γèñ, ΓèÑ} p : X ΓåÆ {Γèñ, ΓèÑ} r : X ├ù X ΓåÆ {Γèñ, ΓèÑ}
+real values quantity distance
+V = [0, Γê₧] q : X ΓåÆ [0, Γê₧] d : X ├ù X ΓåÆ [0, Γê₧]
+Table 2. Examples of combinators, aggregators, and barycenters
+combinator Γèò : V ├ù V ΓåÆ V
+conjunction Γêº : {Γèñ, ΓèÑ} ├ù {Γèñ, ΓèÑ} ΓåÆ {Γèñ, ΓèÑ}
+addition + : [0, Γê₧] ├ù [0, Γê₧] ΓåÆ [0, Γê₧]
+aggregator Γûí
+X 
+: V 
+X 
+ΓåÆ V
+universal quantifier ΓêÇ
+X 
+: {Γèñ, ΓèÑ}
+X 
+ΓåÆ {Γèñ, ΓèÑ}
+summation 
+P
+X 
+: [0, Γê₧]
+X 
+ΓåÆ [0, Γê₧]
+barycenter ΓèÖ : PV ΓåÆ V
+almost surely ΓêÇ : P{Γèñ, ΓèÑ} ΓåÆ {Γèñ, ΓèÑ}
+expectation E : P[0, Γê₧] ΓåÆ [0, Γê₧]
+3. Behavioral Semantics
+Having formalized how state transition systems generate
+behavior, we next develop a framework for specifying and
+reasoning about structures on the state space of such systems
+that determine how behavior is interpreted. In Sections 3.1
+to 3.4, we present the notions of bundle, lifting, pullback,
+and pushforward, which form the technical foundation for
+formally defining behavioral structures. In Section 3.5, we
+present theoretical results regarding behavioral structure
+transfer to justify our framework. We use safety predicates,
+value functions, and bisimulation relations and metrics as
+running examples in this section.
+3.1. Bundle
+First, we introduce the concept of a bundle, which subsumes
+structures such as predicates, quantities, relations, distances,
+and, more generally, n-ary structures over the state space:
+Definition 3.1 (Bundle). Given an arity n Γêê N, an n-ary
+bundle over a set V is a set X with a map h
+X 
+: X
+n 
+ΓåÆ V .
+In this paper, we mainly focus on unary bundles (n = 1),
+binary bundles (n = 2), logical definitions (V = {Γèñ, ΓèÑ}),
+and quantitative measurements (V = [0, Γê₧] or R), with
+examples summarized in Table 1. We equip V with a pre-
+order Γ¬» to compare bundles, e.g., ΓèÑ ΓåÆ Γèñ for {Γèñ, ΓèÑ} and ΓëÑ
+for [0, Γê₧] or R. Note that not all structures are compatible
+with behavioral systems. We will discuss which structures
+qualify as behavioral structures in Section 3.3.
+3.2. Lifting of bundles
+Given a state space X and a one-step behavior space F X
+specified by a functor F , we want to systematically construct
+a structure on F X from a structure on X. This is where
+lifting comes in: defining by induction on the structure of F
+(Kurz, 2001; Pattinson, 2003; Jacobs, 2016). Specifically, a
+bundle lifting ╬╗
+X 
+is a map from a bundle h
+X 
+: X
+n 
+ΓåÆ V to
+a bundle h
+F X 
+: (F X)
+n 
+ΓåÆ V . We defer the rigorous
+definition to Section B and only present some concrete
+procedures for the functors in Examples 2.3 and 2.5 here.
+We give examples for n = 1 and n = 2 separately, while
+keeping the codomain V generic. We will use the operators
+in Table 2, which correspond to the three components of
+the system (product, exponentiation, and probability) in
+Examples 2.3 and 2.5.
+Unary bundle lifting We begin with the relatively simple
+case of n = 1:
+Example 3.2 (Unary bundle lifting for F
+Markov
+). Given
+the operators in Table 2 and a unary bundle h
+O 
+: O ΓåÆ V
+on observations, a unary bundle lifting ╬╗
+X 
+for the functor
+F
+Markov 
+in Example 2.5 is given by
+h
+F
+Markov 
+X 
+(p, o) := (ΓèÖ h
+X 
+Γêù
+p) Γèò h
+O 
+(o). (10)
+Here, h
+X 
+Γêù
+p Γêê PV is the usual pushforward of a state
+distribution p Γêê PX through the map h
+X 
+: X ΓåÆ V .
+Examples 3.3 to 3.5 instantiate the pattern of Example 3.2
+in the RL context for logical, real-valued, and vector-valued
+bundles, respectively:
+Example 3.3 (Safety property). Let V = {Γèñ, ΓèÑ}, and let
+h
+O 
+: O ΓåÆ {Γèñ, ΓèÑ} be a safety predicate on observations.
+The following lifting maps a predicate h
+X 
+: X ΓåÆ {Γèñ, ΓèÑ}
+to an observation-gated safety property:
+h
+F
+Markov 
+X 
+(p, o) := 
+
+ΓêÇ
+xΓê╝p
+h
+X 
+(x)
+ 
+Γêº h
+O 
+(o), (11)
+which means that the observation o Γêê O must be safe
+(h
+O 
+(o)), and (Γèò = Γêº) the predicate h
+X 
+holds almost
+surely (ΓèÖ = ΓêÇ) over the state distribution p Γêê PX.
+This corresponds to a one-step local form of almost-sure
+safety or reach-avoid constraints in safe RL (Alshiekh et al.,
+2018; Hsu et al., 2021; Yu et al., 2022; Wachi et al., 2024).
+Example 3.4 (Reward aggregation). Let V = R, and let
+h
+O 
+: O ΓåÆ R be a reward function on observations. The
+following lifting maps a quantity h
+X 
+: X ΓåÆ R to a reward
+aggregation scheme:
+h
+F
+Markov 
+X 
+(p, o) := ╬│ E
+xΓê╝p 
+h
+X 
+(x) + h
+O 
+(o), (12)
+where ╬│ Γêê [0, 1] is a discount factor.
+The reward aggregation scheme in Example 3.4 does not
+rely on h
+O 
+: O ΓåÆ R being a task reward. If h
+O 
+is instead
+an arbitrary scalar cumulant, such as a sensor reading, an
+5
+
+Compositional Behavioral Semantics
+event indicator, or a component of a feature vector, the
+same lifting specifies the aggregation scheme underlying a
+general value function (Sutton et al., 2011).
+Example 3.5 (Successor feature). Let h
+O 
+: O 
+╧ò
+ΓêÆΓåÆ ╬ª 
+w
+ΓêÆΓåÆ R
+be a scalar cumulant that factors through a vector space of
+features ╬ª = R
+d
+, where ╧ò is a feature map and w is a linear
+map. Taking V = ╬ª gives the vector-valued aggregation
+scheme for a vector-valued bundle h
+╬ª
+X 
+: X ΓåÆ ╬ª:
+h
+╬ª
+F
+Markov 
+X 
+(p, o) := ╬│ E
+xΓê╝p 
+h
+╬ª
+X 
+(x) + ╧ò(o). (13)
+For a real-valued bundle h
+X 
+= w Γùª h
+╬ª
+X 
+, linearity gives
+w(h
+╬ª
+F
+Markov 
+X 
+(p, o)) = h
+F
+Markov 
+X 
+(p, o), where h
+F
+Markov 
+X
+is the real-valued aggregation in Example 3.4.
+This is the one-step vector aggregation scheme behind the
+idea of successor features (Dayan, 1993; Barreto et al., 2017;
+Machado et al., 2023; Wiltzer et al., 2024).
+These examples demonstrate that choosing the operators
+amounts to choosing the semantics of the lifted bundle. The
+bundle arity, codomain, and these design choices together
+determine the behavioral structure under study. For example,
+the almost-sure operator in Example 3.3 defines a more
+stringent semantics.
+5 
+The addition in Example 3.4 can be
+replaced with other combinators such as maximum, yielding
+different reward semantics.
+Binary bundle lifting When n = 2, the design space of
+bundle liftings is richer. A common choice is the following:
+Example 3.6 (Binary bundle lifting for F
+Moore
+). Given the
+operators in Table 2 and a binary bundle h
+O 
+: O ├ù O ΓåÆ V
+on observations, a binary bundle lifting ╬╗
+X 
+for the functor
+F
+Moore 
+in Example 2.3 is defined inductively as follows:
+h
+F X 
+((p, o), (p
+ΓÇ▓
+, o
+ΓÇ▓
+)) := h
+(PX)
+A 
+(p, p
+ΓÇ▓
+) Γèò h
+O 
+(o, o
+ΓÇ▓
+), (14)
+h
+(PX)
+A 
+(p, p
+ΓÇ▓
+) := Γûí
+aΓêêA 
+h
+PX 
+(p(a), p
+ΓÇ▓
+(a)), (15)
+h
+PX 
+(╬╝, ╬╝
+ΓÇ▓
+) := Γê¿
+╧ÇΓêê╬á
+X 
+(╬╝,╬╝
+ΓÇ▓
+)
+ΓèÖ h
+X 
+Γêù
+╧Ç, (16)
+where ╬á
+X 
+(╬╝, ╬╝
+ΓÇ▓
+) Γèé P(X ├ù X) is the set of all couplings
+of ╬╝, ╬╝
+ΓÇ▓ 
+Γêê PX, and Γê¿ is the join operator for (V, Γ¬»), i.e.,
+Γêâ for {Γèñ, ΓèÑ} and inf for [0, Γê₧].
+It is noteworthy that the lifting operation does not depend on
+a specific system (i.e., a coalgebra), but solely on the system
+type (i.e., the functor). Next, we introduce the pullback and
+pushforward operations, which allow us to transfer bundles
+between different spaces along maps.
+5
+For V = {Γèñ, ΓèÑ}, an order-preserving barycenter operator
+ΓèÖ : P{Γèñ, ΓèÑ} ΓåÆ {Γèñ, ΓèÑ} maps (p, 1 ΓêÆ p) to p ΓëÑ ╬╕ or p > ╬╕ for
+some threshold ╬╕ Γêê [0, 1], e.g., p = 1 for the almost-sure operator
+and p > 0 for the positive-probability operator.
+3.3. Pullback of bundles
+The pullback operation transfers bundles contravariantly
+from a target space Y to a source space X along a map
+f : X ΓåÆ Y :
+Definition 3.7 (Pullback). Given a map f : X ΓåÆ Y , the
+pullback of a bundle h
+Y 
+: Y 
+n 
+ΓåÆ V along f is the bundle
+f 
+Γêù
+h
+Y 
+: X
+n 
+ΓåÆ V 
+:=
+ h
+Y 
+Γùª f 
+n 
+given by precomposition.
+Pullback along a system In Section 3.2, we have defined
+a bundle lifting ╬╗
+X 
+that constructs a bundle h
+F X 
+on F X
+from a bundle h
+X 
+on X. Given a system t
+X 
+: X ΓåÆ F X,
+it is natural to pull the lifted bundle h
+F X 
+back along t
+X 
+to
+obtain a new bundle on X, so that we can compare it with
+the original bundle h
+X 
+on the same space:
+Definition 3.8 (Closure operator). Given an F -coalgebra
+t
+X 
+: X ΓåÆ F X and a bundle lifting ╬╗
+X 
+, a closure operator
+is defined as the composition T
+X 
+:=
+ t
+X 
+Γêù 
+Γùª ╬╗
+X 
+. In other
+words, for any bundle h
+X 
+: X
+n 
+ΓåÆ V and x
+1
+, . . . , x
+n 
+Γêê X,
+T
+X 
+(h
+X 
+)(x
+1:n
+) := ╬╗
+X 
+(h
+X 
+)(t
+X 
+(x
+1
+), . . . , t
+X 
+(x
+n
+)).
+6
+We call a bundle h
+X 
+a behavioral structure, as in the sense
+of system behavior specification (Reichel, 1981; Jacobs,
+2016), if it is a post-fixed point or a fixed point of a closure
+operator T
+X 
+:
+Definition 3.9 (Behavioral structure). A behavioral struc-
+ture h
+X 
+is a post-fixed point of the closure operator T
+X 
+,
+i.e., h
+X 
+Γ¬» T
+X 
+(h
+X 
+) or a fixed point, i.e., h
+X 
+= T
+X 
+(h
+X 
+).
+This pattern is ubiquitous in RL. For example, fixing a policy
+╧Ç, the closure operator for the reward aggregation lifting in
+Example 3.4 is exactly the Bellman operator B on quantities
+v : X ΓåÆ R (Sutton & Barto, 1998):
+B(v)(x) := ╬│ E
+x
+ΓÇ▓
+Γê╝t
+╧Ç
+X 
+(x)
+v(x
+ΓÇ▓
+) + h
+O 
+(o
+X 
+(x)), (17)
+where Γƒ¿t
+╧Ç
+X 
+, o
+X 
+Γƒ⌐ : X ΓåÆ PX ├ù O 
+is the policy-dependent
+transition as in Example 2.9, and a fixed point of B is the
+state value function v
+╧Ç 
+. In state abstraction, other examples
+include bisimulation relations (Dean & Givan, 1997; Givan
+et al., 2003) and bisimulation metrics (Ferns et al., 2004;
+2011), which we will spell out in Section 4.
+Pullback along an encoder Another use of pullback is
+to relate bundles on the representation space Z with those
+on the concrete state space S along an encoder ╧ò : S ΓåÆ Z.
+For example, Luo et al. (2025, Definition 1) conceptually
+unified and analyzed several state representation learning
+objectives by requiring the encoder to be an isometry, i.e.,
+d
+S 
+= ╧ò
+Γêù
+d
+Z 
+, where d
+S 
+is a behavioral metric on S and d
+Z
+is a chosen metric on Z, typically reflecting its geometry.
+This allows us to verify whether d
+Z 
+encodes the desired
+behaviors. As pullback is simply precomposition, we can
+6
+x
+1:n 
+is shorthand for the tuple (x
+1
+, . . . , x
+n
+).
+6
+
+Compositional Behavioral Semantics
+also pull back other structures. For example, given a policy
+╧Ç
+Z 
+: Z ΓåÆ A on the representation space Z, we can pull
+it back along an encoder ╧ò : S ΓåÆ Z to obtain a policy
+╧ò
+Γêù
+╧Ç
+Z 
+: S ΓåÆ A on the concrete state space S.
+3.4. Pushforward of bundles
+On the other hand, the pushforward operation constructs
+bundles covariantly from a source space X to a target space
+Y along a map f : X ΓåÆ Y :
+Definition 3.10 (Pushforward). Given a map f : X ΓåÆ Y ,
+the pushforward of a bundle h
+X 
+: X
+n 
+ΓåÆ V along f is the
+bundle f
+Γêù
+h
+X 
+: Y 
+n 
+ΓåÆ V given by
+f
+Γêù
+h
+X 
+(y
+1:n
+) := Γê¿
+x
+i
+Γêêf 
+ΓêÆ1
+(y
+i
+)
+h
+X 
+(x
+1:n
+), (18)
+where f 
+ΓêÆ1
+(y
+i
+) := {x
+i 
+Γêê X | f (x
+i
+) = y
+i
+} Γèå X is the
+inverse image (fiber) of y
+i 
+Γêê Y through f : X ΓåÆ Y , and
+Γê¿ is the join operator for (V, Γ¬»). We assume that this join
+exists for the relevant fibers, including the empty-fiber case
+via the corresponding empty join.
+In this work, the main use case is the pushforward along an
+encoder ╧ò : S ΓåÆ Z: given a bundle h
+S 
+: S
+n 
+ΓåÆ V on the
+concrete state space S, the pushforward ╧ò
+Γêù
+h
+S 
+: Z
+n 
+ΓåÆ V
+produces a well-defined bundle on the representation space
+Z by aggregating h
+S 
+over all concrete realizations of a
+representation in a conservative manner.
+3.5. Behavioral structure transfer
+We now have all the necessary components: behavioral
+systems, maps between systems, behavioral structures, and
+operations for transferring structures. Finally, we present
+our theoretical results regarding behavioral structure transfer
+to show how these components fit together.
+Transfer of behavioral structures along homomorphisms
+First, we present the main theorems that justify the use of
+pullback and pushforward for transferring behavioral struc-
+tures along homomorphisms. These theorems give general
+conditions under which familiar behavioral structures, in-
+cluding safety predicates, value functions, and bisimulation
+relations and metrics, can be pulled back or pushed for-
+ward across abstraction maps. Our results are based on the
+following lemma:
+Lemma 3.11. Given two systems (X, t
+X 
+) and (Y, t
+Y 
+), two
+liftings ╬╗
+X 
+and ╬╗
+Y 
+constructed with the same operators,
+and the induced closure operators T
+X 
+and T
+Y 
+, if a map
+f : X ΓåÆ Y is a homomorphism, then
+T
+X 
+Γùª f 
+Γêù 
+Γ¬» f 
+Γêù 
+Γùª T
+Y 
+, (19)
+f
+Γêù 
+Γùª T
+X 
+Γ¬» T
+Y 
+Γùª f
+Γêù
+. (20)
+This lemma shows that the liftings and closure operators are
+compatible with homomorphisms by construction. Based on
+this lemma, we can prove the following behavioral structure
+transfer and construction theorems:
+Theorem 3.12 (Safe verification). If ╧ò : (S, t
+S 
+) ΓåÆ (Z, t
+Z 
+)
+is a surjective homomorphism, then the pullback ╧ò
+Γêù 
+reflects
+post-fixed points: for any bundle h
+Z 
+: Z
+n 
+ΓåÆ V ,
+(h
+Z 
+Γ¬» T
+Z 
+(h
+Z 
+)) ΓåÉ (╧ò
+Γêù
+h
+Z 
+Γ¬» T
+S 
+(╧ò
+Γêù
+h
+Z 
+)). (21)
+This theorem states that if an encoder ╧ò is surjective and
+preserves the dynamics, then any behavioral structure h
+Z
+on the abstract system can be safely verified on the concrete
+system by pulling it back along the encoder. The surjectivity
+condition, i.e., every abstract state corresponds to at least
+one concrete state, ensures that the abstract system has no
+extra states that could generate unverifiable behaviors.
+Theorem 3.13 (Safe construction). If ╧ò : (S, t
+S 
+) ΓåÆ (Z, t
+Z 
+)
+is a homomorphism, then the pushforward ╧ò
+Γêù 
+preserves
+post-fixed points: for any bundle h
+S 
+: S
+n 
+ΓåÆ V ,
+(h
+S 
+Γ¬» T
+S 
+(h
+S 
+)) ΓåÆ (╧ò
+Γêù
+h
+S 
+Γ¬» T
+Z 
+(╧ò
+Γêù
+h
+S 
+)). (22)
+This theorem ensures that pushing forward any concrete
+behavioral structure along any homomorphism produces an
+abstract behavioral structure.
+Relation of behavioral structures over different values
+Next, we present a theorem that relates logical bundles
+(V = {Γèñ, ΓèÑ}) and quantitative bundles (V = [0, Γê₧]),
+which allows us to systematically construct quantitative
+behavioral structures from logical ones:
+Theorem 3.14 (Relation of logical and quantitative bundles).
+The zero predicate z : [0, Γê₧] ΓåÆ {Γèñ, ΓèÑ} 
+:= [
+x 7 ΓåÆ (x = 0)]
+maps a quantitative bundle h
+X 
+: X
+n 
+ΓåÆ [0, Γê₧] to a logical
+bundle z Γùª h
+X 
+: X
+n 
+ΓåÆ {Γèñ, ΓèÑ}. If a quantitative lifting
+╬╗
+[0,Γê₧]
+X 
+and a logical lifting ╬╗
+{Γèñ,ΓèÑ}
+X 
+are constructed with
+operators in Table 2 such that the zero predicate z is an
+algebra homomorphism between the operators,
+7 
+then
+z Γùª ╬╗
+[0,Γê₧]
+X 
+(h
+X 
+) = ╬╗
+{Γèñ,ΓèÑ}
+X 
+(z Γùª h
+X 
+). (23)
+This theorem states that if the operators used in the liftings
+are homomorphic via the zero predicate, then the value of
+the quantitative bundle is zero if and only if the logical
+bundle evaluates to true. The homomorphism condition
+encodes the relationships between operators such as ΓÇ£the
+sum/max of two non-negative numbers is zero if and only if
+both numbers are zeroΓÇ¥ (combinator), or ΓÇ£the expectation
+of a non-negative random variable is zero if and only if the
+variable is almost surely zeroΓÇ¥ (barycenter). In this way,
+Theorem 3.14 is not only a relation between existing no-
+tions, but a construction principle: once a logical behavioral
+structure is specified as a bundle and the operators satisfy
+the homomorphism condition, the corresponding quantita-
+7
+This means that (i) z Γùª Γèò
+[0,Γê₧] 
+= Γèò
+{Γèñ,ΓèÑ} 
+Γùª (z ├ù z), (ii)
+z Γùª Γûí
+[0,Γê₧] 
+= Γûí
+{Γèñ,ΓèÑ} 
+Γùª z
+A
+, and (iii) z Γùª ΓèÖ
+[0,Γê₧] 
+= ΓèÖ
+{Γèñ,ΓèÑ} 
+Γùª Pz.
+7
+
+Compositional Behavioral Semantics
+tive structure follows automatically. This generalizes the
+connection between bisimulation relations and bisimulation
+metrics (Ferns et al., 2004; 2011; Castro, 2020) to general
+behavioral structures.
+4. State Abstraction in Reinforcement
+Learning
+This section instantiates the framework on four familiar RL
+themes: next-observation prediction, model-irrelevance ab-
+straction, bisimulation equivalences, and policy-dependent
+transition and value functions.
+4.1. Next-observation prediction
+First, we show that the next-observation prediction task used
+in Ota et al. (2020); Subramanian et al. (2022) follows from
+the homomorphism condition of the F
+Moore 
+type in Eq. (7):
+Proposition 4.1. If f : X ΓåÆ Y is a homomorphism from
+Γƒ¿t
+X 
+, o
+X 
+Γƒ⌐ to Γƒ¿t
+Y 
+, o
+Y 
+Γƒ⌐, then it is also a homomorphism from
+(Po
+X 
+)
+A 
+Γùª t
+X 
+: X ΓåÆ (PO)
+A 
+to (Po
+Y 
+)
+A 
+Γùª t
+Y 
+: Y ΓåÆ (PO)
+A
+,
+i.e., ΓêÇx Γêê X. ΓêÇa Γêê A. o
+Y 
+Γêù
+t
+Y 
+(f (x), a) =
+PO 
+o
+X 
+Γêù
+t
+X 
+(x, a).
+Since an F
+Moore
+-homomorphism preserves both the transi-
+tion component in Eq. (7c.i) and the observation component
+in Eq. (7c.ii), it preserves next-observation distributions (see
+also Ni et al. (2024)). The converse need not hold, so next-
+observation prediction alone does not guarantee transition
+and observation preservation.
+4.2. Model-irrelevance abstraction
+Next, we incorporate the model-irrelevance abstraction (Li
+et al., 2006; Li, 2009) into our coalgebra framework and
+show that it is equivalent to the coalgebra homomorphism
+condition:
+Proposition 4.2. A model-irrelevance abstraction in Li et al.
+(2006) is exactly a coalgebra homomorphism in Def. 2.6.
+Concretely, a model-irrelevance abstraction requires that
+for an encoder ╧ò : S ΓåÆ Z, if two states s
+1
+, s
+2 
+Γêê S are
+mapped to the same representation, i.e., ╧ò(s
+1
+) =
+Z 
+╧ò(s
+2
+),
+then they must have the same observation and transition
+distributions, i.e., o
+S 
+(s
+1
+) =
+O 
+o
+S 
+(s
+2
+) and for all actions
+a Γêê A, ╧ò
+Γêù
+t
+S 
+(s
+1
+, a) =
+PZ 
+╧ò
+Γêù
+t
+S 
+(s
+2
+, a).
+This is not written as a homomorphism, since it does not
+require a system on the representation space Z. It is instead
+the kernel view of a homomorphism, requiring ╧ò to satisfy
+ker ╧òΓåÆker(╧ò
+Γêù
+t
+S 
+)Γêºker o
+S 
+, where the consequent is exactly
+ker(F
+Moore
+╧ò Γùª Γƒ¿t
+S 
+, o
+S 
+Γƒ⌐).
+8 
+This implication holds exactly
+when F
+Moore
+╧ò Γùª Γƒ¿t
+S 
+, o
+S 
+Γƒ⌐ factors through ╧ò, which is the
+8
+The kernel ker f : X ├ù X ΓåÆ {Γèñ, ΓèÑ} of a map f : X ΓåÆ Y
+is the pullback f 
+Γêù
+(=
+Y 
+) of the equality =
+Y 
+on the codomain.
+homomorphism condition in Eq. (7). Thus Theorems 3.12
+and 3.13 apply to model-irrelevance abstraction.
+4.3. From homomorphism to bisimulation
+In state abstraction, bisimulation relations are of particular
+interest (Dean & Givan, 1997; Givan et al., 2003). In our
+framework, we can describe a bisimulation relation for a
+system t
+X 
+of type F
+Moore 
+as a post-fixed point of a closure
+operator in Def. 3.8 derived from a lifting in Example 3.6
+where the combinator is conjunction Γêº, the aggregator is
+universal quantification ΓêÇ, and the barycenter operator is the
+almost-sure operator. This particular lifting is forced by the
+homomorphism requirement:
+Proposition 4.3. For an equivalence r : X ├ù X ΓåÆ {Γèñ, ΓèÑ},
+let q
+r 
+: X ΓåÆ X/r be its quotient map. For an F -coalgebra
+(X, t
+X 
+), define a monotone operator T
+X 
+on equivalences
+as follows:
+T
+X 
+(r) := ker(F q
+r 
+Γùª t
+X 
+) = t
+X 
+Γêù 
+ker(F q
+r 
+). (24)
+Then, the quotient map q
+r 
+is a homomorphism if and only if
+the equivalence relation r is a post-fixed point of T
+X 
+.
+In other words, the map from r : X ├ù X ΓåÆ {Γèñ, ΓèÑ} to
+ker(F q
+r 
+) : F X ├ù F X ΓåÆ {Γèñ, ΓèÑ} is exactly the lifting that
+characterizes whether the quotient map of an equivalence
+is a homomorphism. When we instantiate this result to the
+F
+Moore 
+functor, we get the usual definition of bisimulation
+equivalences. We defer the details to Section E.
+Consequently, Propositions 4.2 and 4.3 together imply that
+model-irrelevance abstractions are quotient maps of bisimu-
+lation equivalences. This explains why self-prediction can
+recover bisimulation-based abstractions without explicitly
+computing bisimulation metrics, whose standard formula-
+tions require optimization over couplings (Ferns et al., 2004;
+Castro et al., 2021; Calo et al., 2024).
+4.4. Value function and value equivalence
+In Section 2.3, policy-dependent transition is modeled as
+a natural transformation from F
+Moore 
+in Example 2.3 to
+F
+Markov 
+in Example 2.5. Together with Proposition 4.3, this
+explains policy-dependent bisimulation equivalence (Castro,
+2020) as the bisimulation structure obtained after closing
+the loop with a policy.
+In Section 3.3, we showed that the Bellman operator is the
+closure operator induced by the reward aggregation lifting
+in Example 3.4 and a policy-dependent transition system of
+type F
+Markov
+, and the value function v
+╧Ç 
+is a fixed point of
+this operator. Its kernel, defined by
+(s Γê╝
+v 
+s
+ΓÇ▓
+) := (v
+╧Ç 
+(s) = v
+╧Ç 
+(s
+ΓÇ▓
+)), (25)
+is the value equivalence relation (Li et al., 2006; Li, 2009;
+Castro et al., 2009; Abel et al., 2016; 2020; Grimm et al.,
+8
+
+Compositional Behavioral Semantics
+2020). Unlike bisimulation, value equivalence need not pre-
+serve the one-step decomposition of behavior: equal values
+may result from different immediate cumulants and different
+future distributions that cancel after aggregation. Thus value
+equivalence is better viewed here as a relation derived from
+a unary behavioral structure, rather than as a behavioral
+relation specified directly by a one-step binary lifting.
+5. Conclusion
+Summary We introduce a compositional foundation for
+defining and analyzing behavioral structures in RL, bringing
+unary invariants, value functions, and bisimulation relations
+or metrics into a single transferable framework. The system
+dynamics are modeled as coalgebras, a central and widely
+used notion of state abstraction is characterized as coalgebra
+homomorphisms, and behavioral structures are generated
+uniformly from system dynamics via a general lifting-and-
+pullback construction. We prove sound transfer via pullback
+and pushforward, and derive quantitative metrics from logi-
+cal behavioral semantics.
+Compositionality In this paper, ΓÇ£compositionalΓÇ¥ means
+that global behavioral semantics are built by composing
+smaller components. At the system level, components such
+as transition, observation, and policy are composed into
+coalgebraic behavioral systems via functor constructions.
+At the semantics level, behavioral structures are defined via
+lifting using a wide choice of operators. At the abstraction
+level, these structures are composed with abstraction maps
+by pullback and pushforward, giving transfer results rather
+than case-specific proofs.
+Scope, limitations, and future work This work focuses
+on strict homomorphisms and exact structural preservation.
+A natural next step is to study relaxed commutation with
+explicit slack via lax homomorphisms. From there, one
+can develop a quantitative theory of approximation that
+turns this slack into weaker transfer guarantees, practical
+diagnostics, or training objectives. The bundle viewpoint
+also supports symbolic specifications, including safety and
+temporal logic constraints, although a fuller treatment lies
+beyond the scope of this paper. Another direction is to study
+weaker notions of behavioral structure-preserving maps,
+which may enable more flexible abstractions while retaining
+some behavioral guarantees. Finally, we have focused on
+the theoretical foundations of behavioral structures, but an
+important next step is to develop practical algorithms for
+learning and leveraging these structures in RL.
+Acknowledgements
+We are grateful to Tianwei Ni for helpful discussions on
+representation learning in RL, and Doina Precup for valu-
+able discussion and feedback. We thank the anonymous
+reviewers for their constructive feedback and suggestions.
+YZ was supported by JSPS KAKENHI Grant Number
+JP26K21299. ZL was supported by the Canada CIFAR
+AI Chair Program and the R3AI program of the Canada
+First Research Excellence Fund. MB was supported by the
+Advanced Research + Invention Agency (ARIA) through
+project code MSAI-SE01-P011.
+Impact Statement
+This paper develops theoretical tools intended to advance
+reinforcement learning. The results are primarily conceptual
+and methodological, and we do not anticipate immediate
+direct societal impacts.
+References
+Abel, D. A Theory of Abstraction in Reinforcement Learning.
+PhD thesis, Brown University, 2022. URL https://
+arxiv.org/abs/2203.00397.
+Abel, D., Hershkowitz, D., and Littman, M. Near optimal
+behavior via approximate state abstraction. In Interna-
+tional Conference on Machine Learning, 2016. URL
+https://proceedings.mlr.press/v48/ab
+el16.html.
+Abel, D., Umbanhowar, N., Khetarpal, K., Arumugam, D.,
+Precup, D., and Littman, M. Value preserving state-action
+abstractions. In International Conference on Artificial
+Intelligence and Statistics, 2020. URL https://proc
+eedings.mlr.press/v108/abel20a.html.
+Abel, D., Barreto, A., Van Roy, B., Precup, D., van Hasselt,
+H. P., and Singh, S. A definition of continual reinforce-
+ment learning. In Neural Information Processing Systems,
+2023. URL https://proceedings.neurips.
+cc/paper/2023/hash/9d8cf1247786d6dfe
+efeeb53b8b5f6d7-Abstract.html.
+Abel, D., Ho, M. K., and Harutyunyan, A. Three dogmas
+of reinforcement learning. In Reinforcement Learning
+Conference, 2024. URL https://rlj.cs.umass
+.edu/2024/papers/Paper89.html.
+Abel, D., Bowling, M., Barreto, A., Dabney, W., Dong, S.,
+Hansen, S., Harutyunyan, A., Khetarpal, K., Lyle, C., Pas-
+canu, R., Piliouras, G., Precup, D., Richens, J., Rowland,
+M., Schaul, T., and Singh, S. Plasticity as the mirror of
+empowerment. In Neural Information Processing Sys-
+9
+
+Compositional Behavioral Semantics
+tems, 2025. URL https://openreview.net/f
+orum?id=eOZFqyE9Ok.
+Alshiekh, M., Bloem, R., Ehlers, R., K├╢nighofer, B.,
+Niekum, S., and Topcu, U. Safe reinforcement learning
+via shielding. In AAAI Conference on Artificial Intelli-
+gence, 2018. URL https://doi.org/10.1609/
+aaai.v32i1.11797.
+Altman, E. Constrained Markov Decision Processes. Rout-
+ledge, 1999. URL https://doi.org/10.1201/
+9781315140223.
+Amato, C., Bonet, B., and Zilberstein, S. Finite-state con-
+trollers based on mealy machines for centralized and de-
+centralized POMDPs. In AAAI Conference on Artificial
+Intelligence, 2010. URL https://doi.org/10.1
+609/aaai.v24i1.7748.
+Awodey, S. Category Theory. Oxford University Press,
+2010. URL https://doi.org/10.1093/acpr
+of:oso/9780198568612.001.0001.
+Bakirtzis, G., Savvas, M., and Topcu, U. Categorical seman-
+tics of compositional reinforcement learning. Journal of
+Machine Learning Research, 26(130):1ΓÇô37, 2025. URL
+http://jmlr.org/papers/v26/24-0197.ht
+ml.
+Baldan, P., Bonchi, F., Kerstan, H., and K├╢nig, B. Behav-
+ioral metrics via functor lifting. In 34th International Con-
+ference on Foundation of Software Technology and The-
+oretical Computer Science (FSTTCS 2014), 2014. URL
+https://doi.org/10.4230/LIPIcs.FSTTCS.
+2014.403.
+Barreto, A., Dabney, W., Munos, R., Hunt, J. J., Schaul, T.,
+Van Hasselt, H. P., and Silver, D. Successor features for
+transfer in reinforcement learning. In Neural Information
+Processing Systems, 2017. URL https://proceedi
+ngs.neurips.cc/paper/2017/hash/350db
+081a661525235354dd3e19b8c05-Abstract.
+html.
+Boyd, A., Nowak, F., Hyland, D., Baltieri, M., and Rosas,
+F. E. From monoliths to modules: Decomposing transduc-
+ers for efficient world modelling. arXiv preprint, 2025.
+URL https://arxiv.org/abs/2512.02193.
+Calo, S., Jonsson, A., Neu, G., Schwartz, L., and Segovia-
+Aguas, J. Bisimulation metrics are optimal transport
+distances, and can be computed efficiently. Neural In-
+formation Processing Systems, 2024. URL https:
+//proceedings.neurips.cc/paper/2024/
+hash/f257fe05388ba5d98b7c6089b1841bd
+0-Abstract.html.
+Camacho, A., Icarte, R. T., Klassen, T. Q., Valenzano,
+R. A., and McIlraith, S. A. LTL and beyond: For-
+mal languages for reward function specification in re-
+inforcement learning. In International Joint Confer-
+ence on Artificial Intelligence, 2019. URL https:
+//doi.org/10.24963/ijcai.2019/840.
+Capucci, M. Notes on categorical systems theory, 2025.
+URL https://github.com/mattecapu/cat
+egorical-systems-theory/blob/master/
+main.pdf.
+Castro, P. S. Scalable methods for computing state similarity
+in deterministic Markov decision processes. In AAAI
+Conference on Artificial Intelligence, 2020. URL https:
+//doi.org/10.1609/aaai.v34i06.6564.
+Castro, P. S., Panangaden, P., and Precup, D. Equivalence re-
+lations in fully and partially observable Markov decision
+processes. In International Joint Conference on Artificial
+Intelligence, 2009. URL https://dl.acm.org/d
+oi/abs/10.5555/1661445.1661711.
+Castro, P. S., Kastner, T., Panangaden, P., and Rowland,
+M. MICo: Improved representations via sampling-based
+state similarity for Markov decision processes. In Neural
+Information Processing Systems, 2021. URL https:
+//proceedings.neurips.cc/paper/2021/
+hash/fd06b8ea02fe5b1c2496fe1700e9d16
+c-Abstract.html.
+Dayan, P. Improving generalization for temporal dif-
+ference learning: The successor representation. Neu-
+ral Computation, 5(4):613ΓÇô624, 1993. URL https:
+//doi.org/10.1162/neco.1993.5.4.613.
+Dean, T. and Givan, R. Model minimization in Markov
+decision processes. In National Conference on Artificial
+Intelligence, 1997. URL https://dl.acm.org/d
+oi/abs/10.5555/1867406.1867423.
+Echchahed, A. and Castro, P. S. A survey of state represen-
+tation learning for deep reinforcement learning. Trans-
+actions on Machine Learning Research, 2025. URL
+https://openreview.net/forum?id=gOk3
+4vUHtz. Survey Certification.
+Ferns, N., Panangaden, P., and Precup, D. Metrics for finite
+Markov decision processes. In Conference on Uncertainty
+in Artificial Intelligence, 2004. URL https://dl.a
+cm.org/doi/abs/10.5555/1597148.15972
+74.
+Ferns, N., Panangaden, P., and Precup, D. Bisimulation
+metrics for continuous Markov decision processes. SIAM
+Journal on Computing, 40(6):1662ΓÇô1714, 2011. URL
+https://doi.org/10.1137/10080484X.
+10
+
+Compositional Behavioral Semantics
+Fran├ºois-Lavet, V., Bengio, Y., Precup, D., and Pineau, J.
+Combined reinforcement learning via abstract represen-
+tations. In AAAI Conference on Artificial Intelligence,
+2019. URL https://doi.org/10.1609/aaai
+.v33i01.33013582.
+Fritz, T. A synthetic approach to Markov kernels, condi-
+tional independence and theorems on sufficient statistics.
+Advances in Mathematics, 370:107239, 2020. URL http
+s://doi.org/10.1016/j.aim.2020.107239.
+https://arxiv.org/abs/1908.07021.
+Gelada, C., Kumar, S., Buckman, J., Nachum, O., and Belle-
+mare, M. G. DeepMDP: Learning continuous latent
+space models for representation learning. In Interna-
+tional Conference on Machine Learning, 2019. URL
+https://proceedings.mlr.press/v97/ge
+lada19a.html.
+Givan, R., Dean, T., and Greig, M. Equivalence notions
+and model minimization in Markov decision processes.
+Artificial intelligence, 147(1-2):163ΓÇô223, 2003. URL
+https://doi.org/10.1016/S0004-3702(02
+)00376-4.
+Grimm, C., Barreto, A., Singh, S., and Silver, D. The
+value equivalence principle for model-based reinforce-
+ment learning. In Neural Information Processing Systems,
+2020. URL https://proceedings.neurips.
+cc/paper/2020/hash/3bb585ea00014b0e3
+ebe4c6dd165a358-Abstract.html.
+Hanna, J. and Corrado, N. When can model-free reinforce-
+ment learning be enough for thinking? In Neural In-
+formation Processing Systems, 2025. URL https:
+//proceedings.neurips.cc/paper/2025/
+hash/2a4179ef39846557e99f6bfac580ea2
+e-Abstract.html.
+Hasuo, I., Jacobs, B., and Sokolova, A. Generic trace se-
+mantics via coinduction. Logical Methods in Computer
+Science, 3, 2007. URL https://doi.org/10.216
+8/LMCS-3(4:11)2007.
+Hengst, B. Discovering hierarchy in reinforcement learning
+with HEXQ. In International Conference on Machine
+Learning, 2002. URL https://dl.acm.org/doi
+/abs/10.5555/645531.656017.
+Hsu, K.-C., Rubies-Royo, V., Tomlin, C. J., and Fisac,
+J. F. Safety and liveness guarantees through reach-
+avoid reinforcement learning. In Robotics: Science
+and Systems, 2021. URL https://www.robo
+ticsproceedings.org/rss17/p077.html
+.
+https://arxiv.org/abs/2112.12288.
+Icarte, R. T., Klassen, T., Valenzano, R., and McIlraith, S.
+Using reward machines for high-level task specification
+and decomposition in reinforcement learning. In Inter-
+national Conference on Machine Learning, 2018. URL
+https://proceedings.mlr.press/v80/ic
+arte18a.html.
+Icarte, R. T., Klassen, T. Q., Valenzano, R., and McIlraith,
+S. A. Reward machines: Exploiting reward function
+structure in reinforcement learning. Journal of Artificial
+Intelligence Research, 73:173ΓÇô208, 2022. URL https:
+//doi.org/10.1613/jair.1.12440.
+Jacobs, B. Introduction to Coalgebra: Towards Mathemat-
+ics of States and Observation, volume 59 of Cambridge
+Tracts in Theoretical Computer Science. Cambridge Uni-
+versity Press, 2016. URL https://doi.org/10.1
+017/CBO9781316823187.
+Kaelbling, L. P., Littman, M. L., and Cassandra, A. R.
+Planning and acting in partially observable stochastic
+domains. Artificial Intelligence, 101(1-2):99ΓÇô134, 1998.
+URL https://doi.org/10.1016/S0004-370
+2(98)00023-X.
+Klissarov, M., Bagaria, A., Luo, Z., Konidaris, G., Precup,
+D., and Machado, M. C. Discovering temporal struc-
+ture: An overview of hierarchical reinforcement learning.
+arXiv preprint, 2025. URL https://arxiv.org/
+abs/2506.14045.
+Kober, J., Bagnell, J. A., and Peters, J. Reinforcement
+learning in robotics: A survey. The International Journal
+of Robotics Research, 32(11):1238ΓÇô1274, 2013. URL
+https://doi.org/10.1177/027836491349
+5721.
+Koul, A., Fern, A., and Greydanus, S. Learning finite state
+representations of recurrent policy networks. In Inter-
+national Conference on Learning Representations, 2019.
+URL https://openreview.net/forum?id=
+S1gOpsCctm.
+Kurz, A. Coalgebras and modal logic. Lecture Notes for
+ESSLLI, 2001. URL https://alexhkurz.gith
+ub.io/papers/cml.pdf.
+Kurz, A. and Velebil, J. Relation lifting, a survey. Journal
+of Logical and Algebraic Methods in Programming, 85
+(4):475ΓÇô499, 2016. URL https://doi.org/10.1
+016/j.jlamp.2015.08.002.
+Li, L. A Unifying Framework for Computational Reinforce-
+ment Learning Theory. PhD thesis, The State University
+of New Jersey, 2009. URL https://doi.org/doi:
+10.7282/T3S46S46.
+11
+
+Compositional Behavioral Semantics
+Li, L., Walsh, T. J., and Littman, M. L. Towards a unified
+theory of state abstraction for MDPs. In International
+Symposium on Artificial Intelligence and Mathematics,
+AI&Math, 2006. URL http://anytime.cs.uma
+ss.edu/aimath06/proceedings/P21.pdf.
+Libkind, S. and Myers, D. J. Towards a double operadic
+theory of systems. arXiv preprint, 2025. URL https:
+//arxiv.org/abs/2505.18329.
+Littman, M. and Sutton, R. S. Predictive representations of
+state. In Neural Information Processing Systems, 2001.
+URL https://proceedings.neurips.cc/p
+aper/2001/hash/1e4d36177d71bbb3558e4
+3af9577d70e-Abstract.html.
+Liu, X.-Y., Xia, Z., Yang, H., Gao, J., Zha, D., Zhu, M.,
+Wang, C. D., Wang, Z., and Guo, J. Dynamic datasets and
+market environments for financial reinforcement learning.
+Machine Learning, 113(5):2795ΓÇô2839, 2024. URL ht
+tps://doi.org/10.1007/s10994-023-065
+11-w. https://arxiv.org/abs/2304.13174.
+Luo, Z., Ni, T., Bacon, P.-L., Precup, D., and Si, X. Under-
+standing behavioral metric learning: A large-scale study
+on distracting reinforcement learning environments. In
+Reinforcement Learning Conference, 2025. URL https:
+//openreview.net/forum?id=QqvrpgNtho.
+Mac Lane, S. Categories for the Working Mathematician.
+Springer, 1978. URL https://doi.org/10.100
+7/978-1-4757-4721-8.
+Machado, M. C., Barreto, A., Precup, D., and Bowling, M.
+Temporal abstraction in reinforcement learning with the
+successor representation. Journal of Machine Learning
+Research, 24(80):1ΓÇô69, 2023. URL http://jmlr.o
+rg/papers/v24/21-1213.html.
+Meuleau, N., Peshkin, L., Kim, K.-E., and Kaelbling, L. P.
+Learning finite-state controllers for partially observable
+environments. In Conference on Uncertainty in Artificial
+Intelligence, 1999. URL https://dl.acm.org
+/doi/10.5555/2073796.2073845
+. https:
+//arxiv.org/abs/1301.6721.
+Milner, R. Communication and Concurrency. Prentice-Hall,
+Inc., 1989. URL https://dl.acm.org/doi/boo
+k/10.5555/534666.
+Mohan, A., Zhang, A., and Lindauer, M. Structure in deep
+reinforcement learning: A survey and open problems.
+Journal of Artificial Intelligence Research, 79:1167ΓÇô1236,
+2024. URL https://doi.org/10.1613/jair
+.1.15703.
+Moody, J., Wu, L., Liao, Y., and Saffell, M. Performance
+functions and reinforcement learning for trading systems
+and portfolios. Journal of forecasting, 17(5-6):441ΓÇô470,
+1998. URL https://doi.org/10.1002/(SI
+CI)1099-131X(1998090)17:5/6%3C441::AI
+D-FOR707%3E3.0.CO;2-%23.
+Myers, D. J. Categorical systems theory, 2023. URL http
+s://www.davidjaz.com/Papers/Dynamica
+lBook.pdf.
+Ni, T., Eysenbach, B., Seyedsalehi, E., Ma, M., Gehring, C.,
+Mahajan, A., and Bacon, P.-L. Bridging state and history
+representations: Understanding self-predictive RL. In
+International Conference on Learning Representations,
+2024. URL https://openreview.net/forum
+?id=ms0VgzSGF2.
+Ota, K., Oiki, T., Jha, D., Mariyama, T., and Nikovski,
+D. Can increasing input dimensionality improve deep
+reinforcement learning? In International Conference on
+Machine Learning, 2020. URL https://proceedi
+ngs.mlr.press/v119/ota20a.html.
+Panangaden, P., Rezaei-Shoshtari, S., Zhao, R., Meger, D.,
+and Precup, D. Policy gradient methods in the presence
+of symmetries and state abstractions. Journal of Machine
+Learning Research, 25(71):1ΓÇô57, 2024. URL http:
+//jmlr.org/papers/v25/23-1415.html.
+Pattinson, D. Coalgebraic modal logic: Soundness, com-
+pleteness and decidability of local consequence. Theo-
+retical Computer Science, 309(1):177ΓÇô193, 2003. URL
+https://doi.org/10.1016/S0304-3975(03
+)00201-9.
+Precup, D. Temporal Abstraction in Reinforcement Learning.
+PhD thesis, University of Massachusetts Amherst, 2000.
+URL http://www.incompleteideas.net/pa
+pers/Precup_PhD_thesis.pdf.
+Puterman, M. L. Markov Decision Processes: Discrete
+Stochastic Dynamic Programming. John Wiley & Sons,
+Inc., 1994. URL https://doi.org/10.1002/97
+80470316887.
+Rabiner, L. R. A tutorial on hidden Markov models and
+selected applications in speech recognition. Proceedings
+of the IEEE, 77(2):257ΓÇô286, 1989. URL https://ie
+eexplore.ieee.org/abstract/document/
+18626.
+Ravindran, B. An Algebraic Approach to Abstraction in
+Reinforcement Learning. PhD thesis, University of Mas-
+sachusetts Amherst, 2004. URL https://dl.acm.o
+rg/doi/10.5555/1023021.
+12
+
+Compositional Behavioral Semantics
+Ravindran, B. and Barto, A. G. Symmetries and model
+minimization in Markov decision processes. Technical
+report, University of Massachusetts, 2001. URL https:
+//dl.acm.org/doi/abs/10.5555/897533.
+Ravindran, B. and Barto, A. G. Model minimization in
+hierarchical reinforcement learning. In International
+Symposium on Abstraction, Reformulation, and Approx-
+imation, pp. 196ΓÇô211. Springer, 2002. URL https:
+//doi.org/10.1007/3-540-45622-8_15.
+Ravindran, B. and Barto, A. G. SMDP homomorphisms:
+An algebraic approach to abstraction in semi-Markov
+decision processes. In International Joint Conference on
+Artificial Intelligence, 2003. URL https://dl.acm
+.org/doi/abs/10.5555/1630659.1630804.
+Ravindran, B. and Barto, A. G. Approximate homo-
+morphisms: A framework for non-exact minimization
+in Markov decision processes, 2004. URL https:
+//all.cs.umass.edu/pubs/2004/ravindr
+an_b_KBCS04.pdf.
+Reichel, H. Behavioural equivalence ΓÇô a unifying concept
+for initial and final specifications. In Proceedings of Third
+Hungarian Computer Science Conference. Akademiai
+Kiado, 1981.
+Rezaei-Shoshtari, S., Zhao, R., Panangaden, P., Meger, D.,
+and Precup, D. Continuous MDP homomorphisms and
+homomorphic policy gradient. In Neural Information
+Processing Systems, 2022. URL https://proceedi
+ngs.neurips.cc/paper/2022/hash/7f44f
+98e5e70dea605d0c5baca231c58-Abstract.
+html.
+Rosas, F., Boyd, A., and Baltieri, M. AI in a vat: Fun-
+damental limits of efficient world modelling for agent
+sandboxing and interpretability. In Reinforcement Learn-
+ing Conference, 2025. URL https://openreview
+.net/forum?id=608omWjEcy.
+Rutten, J. Universal coalgebra: A theory of systems. The-
+oretical Computer Science, 249(1):3ΓÇô80, 2000. URL
+https://doi.org/10.1016/S0304-3975(00
+)00056-6.
+Schwarzer, M., Anand, A., Goel, R., Hjelm, R. D., Courville,
+A., and Bachman, P. Data-efficient reinforcement learn-
+ing with self-predictive representations. In International
+Conference on Learning Representations, 2021. URL
+https://openreview.net/forum?id=uCQf
+PZwRaUu.
+Silva, A., Bonchi, F., Bonsangue, M., and Rutten, J. General-
+izing determinization from automata to coalgebras. Logi-
+cal Methods in Computer Science, 9, 2013. URL https:
+//doi.org/10.2168/LMCS-9(1:9)2013.
+Singh, S., James, M. R., and Rudary, M. R. Predictive state
+representations: A new theory for modeling dynamical
+systems. In Proceedings of the 20th conference on Uncer-
+tainty in artificial intelligence, pp. 512ΓÇô519, 2004. URL
+https://dl.acm.org/doi/abs/10.5555/1
+036843.1036905.
+Subramanian, J., Sinha, A., Seraj, R., and Mahajan, A. Ap-
+proximate information state for approximate planning
+and reinforcement learning in partially observed systems.
+Journal of Machine Learning Research, 23(12):1ΓÇô83,
+2022. URL http://jmlr.org/papers/v23/
+20-1165.html.
+Sutton, R. S. and Barto, A. G. Reinforcement Learning: An
+Introduction. The MIT Press, 1998. URL http://in
+completeideas.net/book/the-book.html.
+Sutton, R. S., Precup, D., and Singh, S. Between MDPs
+and semi-MDPs: A framework for temporal abstraction
+in reinforcement learning. Artificial Intelligence, 112(1):
+181ΓÇô211, 1999. URL https://doi.org/10.101
+6/S0004-3702(99)00052-1.
+Sutton, R. S., Modayil, J., Delp, M., Degris, T., Pilarski,
+P. M., White, A., and Precup, D. Horde: A scalable
+real-time architecture for learning knowledge from un-
+supervised sensorimotor interaction. In International
+Conference on Autonomous Agents and MultiAgent Sys-
+tems, 2011. URL https://dl.acm.org/doi/10.
+5555/2031678.2031726. https://sites.ua
+lberta.ca/~amw8/horde.pdf.
+Tang, C., Abbatematteo, B., Hu, J., Chandra, R., Mart├¡n-
+Mart├¡n, R., and Stone, P. Deep reinforcement learning
+for robotics: A survey of real-world successes. Annual
+Review of Control, Robotics, and Autonomous Systems, 8
+(1):153ΓÇô188, 2025. URL https://doi.org/10.1
+146/annurev-control-030323-022510.
+Tao, Z., Xu, W., and You, X. A generalized bisimula-
+tion metric of state similarity between Markov decision
+processes: From theoretical propositions to applications.
+In Neural Information Processing Systems, 2025. URL
+https://openreview.net/forum?id=XR30
+K9zxFm.
+Taylor, J., Precup, D., and Panagaden, P. Bounding per-
+formance loss in approximate MDP homomorphisms.
+In Neural Information Processing Systems, 2008. URL
+https://proceedings.neurips.cc/paper
+/2008/hash/6602294be910b1e3c4571bd98
+c4d5484-Abstract.html.
+van der Pol, E., Kipf, T., Oliehoek, F. A., and Welling,
+M. Plannable approximations to MDP homomorphisms:
+Equivariance under actions. In International Conference
+13
+
+Compositional Behavioral Semantics
+on Autonomous Agents and MultiAgent Systems, 2020a.
+URL https://dl.acm.org/doi/abs/10.55
+55/3398761.3398926.
+van der Pol, E., Worrall, D., van Hoof, H., Oliehoek, F.,
+and Welling, M. MDP homomorphic networks: Group
+symmetries in reinforcement learning. In Neural In-
+formation Processing Systems, 2020b. URL https:
+//proceedings.neurips.cc/paper/2020/
+hash/2be5f9c2e3620eb73c2972d7552b6cb
+5-Abstract.html.
+Voelcker, C., Kastner, T., Gilitschenski, I., and Farahmand,
+A.-m. When does self-prediction help? understand-
+ing auxiliary tasks in reinforcement learning. In Rein-
+forcement Learning Conference, 2024. URL https:
+//openreview.net/forum?id=izAJ8sHF5q.
+Wachi, A., Shen, X., and Sui, Y. A survey of constraint
+formulations in safe reinforcement learning. In Interna-
+tional Joint Conference on Artificial Intelligence, 2024.
+URL https://doi.org/10.24963/ijcai.2
+024/913.
+Wen, Z., Precup, D., Ibrahimi, M., Barreto, A., Van Roy,
+B., and Singh, S. On efficiency in hierarchical reinforce-
+ment learning. In Neural Information Processing Systems,
+2020. URL https://proceedings.neurips.
+cc/paper/2020/hash/4a5cfa9281924139d
+b466a8a19291aff-Abstract.html.
+Wiltzer, H., Farebrother, J., Gretton, A., Tang, Y., Barreto,
+A., Dabney, W., Bellemare, M. G., and Rowland, M. A
+distributional analogue to the successor representation.
+In International Conference on Machine Learning, 2024.
+URL https://proceedings.mlr.press/v2
+35/wiltzer24a.html.
+Yu, D., Ma, H., Li, S., and Chen, J. Reachability constrained
+reinforcement learning. In International Conference on
+Machine Learning, 2022. URL https://proceedi
+ngs.mlr.press/v162/yu22d.html.
+Zhang, A., McAllister, R., Calandra, R., Gal, Y., and Levine,
+S. Learning invariant representations for reinforcement
+learning without reconstruction. In International Confer-
+ence on Learning Representations, 2021. URL https:
+//openreview.net/forum?id=-2FCwDKRREu.
+Zhang, Y. and Sugiyama, M. Enriching disentanglement:
+From logical definitions to quantitative metrics. In Neural
+Information Processing Systems, 2024. URL https:
+//proceedings.neurips.cc/paper/2024/
+hash/84409c45a0defe347c895b004b1c675
+b-Abstract.html.
+14
+
+Compositional Behavioral Semantics
+Contents
+1 Introduction 1
+2 Behavioral Systems 2
+2.1 State transition system . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2.2 Homomorphism between systems of the same type . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.3 Transformation between systems of different types . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3 Behavioral Semantics 5
+3.1 Bundle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+3.2 Lifting of bundles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+3.3 Pullback of bundles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+3.4 Pushforward of bundles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+3.5 Behavioral structure transfer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+4 State Abstraction in Reinforcement Learning 8
+4.1 Next-observation prediction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+4.2 Model-irrelevance abstraction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+4.3 From homomorphism to bisimulation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+4.4 Value function and value equivalence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5 Conclusion 9
+Acknowledgements 9
+Impact Statement 9
+Bibliography 9
+A Preliminaries 17
+A.1 Category, functor, and natural transformation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+A.2 Algebra and coalgebra . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+A.3 Hom-set and hom-functor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+B Lifting 20
+B.1 Bundle lifting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+B.2 Unary bundle lifting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+B.3 Binary bundle lifting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+B.4 Probability lifting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+B.5 Commutative lifting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+C Pullback 28
+C.1 Pullback of order . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+C.2 Pullback of pullback . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+C.3 Pullback of lifting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+C.4 Pullback of closure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+D Pushforward 31
+D.1 Pushforward of order . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+D.2 Pushforward of pullback . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+D.3 Pushforward of lifting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+D.4 Pushforward of closure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+E Proofs 33
+F Discussion 35
+F.1 Functorial transformations of systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+F.2 Basic interface transformations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+F.3 Closing the loop with a policy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+F.4 State-action abstraction: MDP homomorphism . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+F.5 State augmentation: forward statistic aggregation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+F.6 Stateful agent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+F.7 Temporal abstraction: hierarchical reinforcement learning and options . . . . . . . . . . . . . . . . . . . 39
+15
+
+Compositional Behavioral Semantics
+Symbols
+Symbol Name Meaning
+Spaces
+X, Y generic spaces Arbitrary sets used in the general definitions, which can be instantiated to S, Z, etc.
+S state space Concrete state space of the RL environment.
+Z representation space Abstract state or learned representation space.
+A action space Set of actions available to the agent.
+O observation space Set of observations emitted by the environment.
+V value space Codomain of bundles, typically {Γèñ, ΓèÑ}, [0, Γê₧], R, or a vector space ╬ª.
+PX distributions on X Set of finitely supported probability distributions on X.
+Systems and dynamics
+F functor, system type Endofunctor specifying the one-step behavior space F X.
+F
+Moore 
+: X 7 ΓåÆ (PX)
+A 
+├ù O stochastic Moore type Environment type (PX)
+A 
+├ù O.
+F
+Markov 
+: X 7 ΓåÆ PX ├ù O hidden Markov type Policy-conditioned type PX ├ù O.
+t
+X 
+: X ΓåÆ F X system F -coalgebra describing one-step behavior on X.
+t
+X 
+: X ├ù A ΓåÆ PX transition map Maps a state and action to a next-state distribution.
+o
+X 
+: X ΓåÆ O observation map Maps a state to its emitted observation.
+Abstraction and agents
+╧Ç : O ΓåÆ A policy Agent map from observations to actions.
+╧ò : S ΓåÆ Z encoder State abstraction map.
+Behavioral structures
+h
+X 
+: X
+n 
+ΓåÆ V n-ary bundle n-ary structure on X, such as a predicate, value, relation, or metric.
+Γ¬»: V ├ù V ΓåÆ {Γèñ, ΓèÑ} preorder Order used to compare bundles pointwise.
+╬╗
+X 
+: h
+X 
+7
+ 
+ΓåÆ h
+F X 
+lifting Constructs a bundle on F X from a bundle on X.
+f 
+Γêù 
+: h
+Y 
+7
+ 
+ΓåÆ h
+X 
+pullback Contravariant transport (i.e., from Y to X) of bundles by precomposition along f : X ΓåÆ Y .
+f
+Γêù 
+: h
+X 
+7
+ 
+ΓåÆ h
+Y 
+pushforward Covariant transport (i.e., from X to Y ) of bundles by joining over fibers of f : X ΓåÆ Y .
+T
+X 
+= t
+X 
+Γêù 
+Γùª ╬╗
+X 
+closure operator Composition of a pullback and a lifting whose post-fixed points are behavioral structures.
+Operators for defining liftings
+Γèò : V ├ù V ΓåÆ V combinator Operator combining multiple values, e.g., conjunction or addition.
+Γûí
+X 
+: V 
+X 
+ΓåÆ V aggregator Operator aggregating over input-indexed components, e.g., ΓêÇ or 
+P
+.
+ΓèÖ : PV ΓåÆ V barycenter Operator aggregating over probability distributions, e.g., almost-sure truth or expectation.
+List of Figures
+1 Policy-dependent transition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+2 Coupling . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+List of Tables
+1 Examples of n-ary bundles X
+n 
+ΓåÆ V . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+2 Examples of combinators, aggregators, and barycenters . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+16
+
+Compositional Behavioral Semantics
+A. Preliminaries
+In this section, we recall some basic definitions and key results in category theory that we will use throughout the development
+of our theory. Readers are referred to standard textbooks for more details (Mac Lane, 1978; Awodey, 2010).
+A.1. Category, functor, and natural transformation
+The central categorical concepts are categories, functors, and natural transformations:
+Definition A.1 (Category). A category C = (Obj, Hom, Γùª, id) consists of
+a collection Obj of objects,
+a set Hom(A, B) of morphisms between objects,
+an identity morphism id
+A 
+Γêê Hom(A, A) for each object, and
+a composition function Γùª : Hom(B, C) ├ù Hom(A, B) ΓåÆ Hom(A, C) for each triplet of objects,
+subject to identity id
+B 
+Γùªf = f = f Γùª id
+A 
+and associativity (h Γùª g) Γùª f = h Γùª (g Γùª f ).
+Definition A.2 (Functor). For categories C and D, a functor F : C ΓåÆ D consists of two mappings, which send
+C-objects to D-objects F : Obj
+C 
+ΓåÆ Obj
+D 
+and
+C-morphisms to D-morphisms F : Hom
+C
+(A, B) ΓåÆ Hom
+D
+(F A, F B)
+such that F preserves identity F id
+A 
+= id
+F A 
+and composition F (g Γùª
+C 
+f ) = F g Γùª
+D 
+F f .
+Definition A.3 (Natural transformation). A natural transformation ╬▒ : F ΓçÆ G between two functors F, G : C ΓåÆ D is a
+collection of D-morphisms ╬▒
+A 
+: F A ΓåÆ GA indexed by C-objects, satisfying the naturality condition
+F A F B
+GA GB
+F f
+╬▒
+A 
+╬▒
+B
+Gf
+(26a)
+╬▒
+B 
+Γùª F f = Gf Γùª ╬▒
+A
+. (26b)
+In this work, we will work with the following categorical ingredients:
+a category C with finite products
+an endofunctor F : C ΓåÆ C
+C-objects V and V 
+ΓÇ▓
+an arity n Γêê N
+A.2. Algebra and coalgebra
+Next, we review the definitions of algebras and coalgebras for an endofunctor and present a key result that induces functors
+between coalgebra categories.
+Definition A.4 (Algebra). An F -algebra (A, a) is a C-object A together with a C-morphism a : F A ΓåÆ A.
+Definition A.5 (Coalgebra). An F -coalgebra (A, a) is a C-object A together with a C-morphism a : A ΓåÆ F A.
+Definition A.6 (Algebra homomorphism). Given two F -algebras (A, a) and (B, b), an F -algebra homomorphism f :
+(A, a) ΓåÆ (B, b) is a C-morphism f : A ΓåÆ B such that
+F A F B
+A B
+F f
+a 
+b
+f
+(27a)
+f Γùª a = b Γùª F f. (27b)
+The category C
+F 
+of F -algebras has F -algebras as objects and F -algebra homomorphisms as morphisms.
+17
+
+Compositional Behavioral Semantics
+Definition A.7 (Coalgebra homomorphism). Given two F -coalgebras (A, a) and (B, b), an F -coalgebra homomorphism
+f : (A, a) ΓåÆ (B, b) is a C-morphism f : A ΓåÆ B such that
+F A F B
+A B
+F f
+f
+a 
+b 
+(28a)
+F f Γùª a = b Γùª f. (28b)
+The category C
+F 
+of F -coalgebras has F -coalgebras as objects and F -coalgebra homomorphisms as morphisms.
+Definition A.8 (Coalgebra-algebra homomorphism). Given an F -coalgebra (A, a) and an F -algebra (B, b), an F -
+coalgebra-algebra homomorphism f : (A, a) ΓåÆ (B, b) is a C-morphism f : A ΓåÆ B such that
+F A F B
+A B
+F f
+b
+f
+a 
+(29a)
+f = b Γùª F f Γùª a. (29b)
+Readers are referred to Rutten (2000); Jacobs (2016) for a comprehensive treatment of coalgebras and their applications.
+In the main text, we primarily focus on the stochastic Moore machine functor (P(ΓêÆ))
+A 
+├ù O with stochastic transition and
+deterministic observation. Other related functors modeling different types of systems include:
+Moore machine (ΓêÆ)
+A 
+├ù O with deterministic transition and observation,
+Moore machine (ΓêÆ)
+A 
+├ù O + 1 with deterministic transition, observation, and termination,
+Moore machine (P(ΓêÆ))
+A 
+├ù PO with stochastic but independent transition and observation,
+Moore machine P((ΓêÆ)
+A 
+├ù O) with correlated transition and observation, and
+Mealy machine (P(ΓêÆ ├ù O))
+A 
+with stochastic transition and action-dependent observation.
+They capture different input-output interfaces and dependency structures.
+A.3. Hom-set and hom-functor
+The hom-set Hom
+C
+(A, B) of a category C is the set of morphisms from A to B. In particular, we focus on the hom-set
+Hom
+C
+(A, V ) of morphisms from a C-object A to a value object V . For each C-object A, we define a pointwise preorder
+Γ¬» on the hom-set Hom
+C
+(A, V ).
+Definition A.9 (Pointwise preorder). Let Γ¬»
+V 
+: V ├ù V ΓåÆ {Γèñ, ΓèÑ} be an internal preorder on V . Write Γèñ
+A 
+: A ΓåÆ {Γèñ, ΓèÑ}
+for the constantly-true predicate on any C-object A. Define the pointwise preorder on Hom
+C
+(A, V ) by
+ΓêÇh, h
+ΓÇ▓ 
+: A ΓåÆ V. h Γ¬» h
+ΓÇ▓ 
+:= (
+Γ¬»
+V 
+Γùª Γƒ¿h, h
+ΓÇ▓
+Γƒ⌐ = Γèñ
+A
+). (30)
+This is equivalent to the usual generalized-element formulation when C is well-pointed:
+ΓêÇh, h
+ΓÇ▓ 
+: A ΓåÆ V. h Γ¬» h
+ΓÇ▓ 
+:=
+ ΓêÇa : 1 ΓåÆ A. h Γùª a Γ¬» h
+ΓÇ▓ 
+Γùª a. (31)
+Definition A.10 (Order-preserving and order-reflecting function). A function f : A ΓåÆ B between preordered sets (A, Γ¬»
+A
+)
+and (B, Γ¬»
+B 
+) is order-preserving if
+ΓêÇa, a
+ΓÇ▓ 
+Γêê A. (a Γ¬»
+A 
+a
+ΓÇ▓
+) ΓåÆ (f (a) Γ¬»
+B 
+f (a
+ΓÇ▓
+)), (32)
+and order-reflecting if
+ΓêÇa, a
+ΓÇ▓ 
+Γêê A. (a Γ¬»
+A 
+a
+ΓÇ▓
+) ΓåÉ (f (a) Γ¬»
+B 
+f (a
+ΓÇ▓
+)). (33)
+A key tool that we will use is the Yoneda lemma, which relates natural transformations from hom-functors to elements of
+functor values.
+18
+
+Compositional Behavioral Semantics
+Definition A.11 (Hom-functor). The contravariant hom-functor Hom
+C
+(ΓêÆ, V ) : C
+op 
+ΓåÆ Set, abbreviated as H
+V 
+,
+H
+V 
+:= Hom
+C
+(ΓêÆ, V ) : C
+op 
+ΓåÆ Set
+B 7 ΓåÆ Hom
+C
+(B, V )
+f : A ΓåÆ B 7 ΓåÆ Hom
+C
+(f, V ) : Hom
+C
+(B, V ) ΓåÆ Hom
+C
+(A, V )
+(34)
+maps each C-object B to the hom-set of C-morphisms from B to V , and each C-morphism f : A ΓåÆ B to the function
+(ΓêÆ) Γùª f that precomposes with f .
+We denote H
+n
+V 
+:=
+ H
+V 
+Γùª (ΓêÆ)
+n 
+= Hom
+C
+((ΓêÆ)
+n
+, V ) : C
+op 
+ΓåÆ Set as the composition of the contravariant hom-functor H
+V
+and the product functor (ΓêÆ)
+n 
+: C ΓåÆ C.
+Lemma A.12 (Yoneda lemma). Given a contravariant functor H : C
+op 
+ΓåÆ Set, there exists a bijection between natural
+transformations H
+V 
+ΓçÆ H and elements of HV :
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H) 
+Γê╝
+= 
+HV. (35)
+Corollary A.13. Given two C-objects V and V 
+ΓÇ▓
+, there exists a bijection between natural transformations H
+V 
+ΓçÆ H
+V 
+ΓÇ▓ 
+and
+C-morphisms V ΓåÆ V 
+ΓÇ▓
+:
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H
+V 
+ΓÇ▓ 
+) 
+Γê╝
+= Hom
+C
+(V, V 
+ΓÇ▓
+). (36)
+Corollary A.14. Given an endofunctor F : C ΓåÆ C, there exists a bijection between natural transformations H
+V 
+ΓçÆ H
+V 
+F
+and C-morphisms F V ΓåÆ V :
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H
+V 
+F ) 
+Γê╝
+= Hom
+C
+(F V, V ). (37)
+Note that a C-morphism F V ΓåÆ V is exactly an F -algebra on V .
+19
+
+Compositional Behavioral Semantics
+B. Lifting
+Next, we introduce the general notion of functor lifting, which is widely used in coalgebraic modal logic (Kurz, 2001,
+Chapter 5); Pattinson (2003); Hasuo et al. (2007); Baldan et al. (2014). Special instances of functor lifting, such as relation
+lifting and metric lifting, have been used in the study of bisimulation (Kurz & Velebil, 2016).
+The most general definition of functor lifting is as follows:
+Definition B.1 (Functor lifting). A lifting of an endofunctor F : C ΓåÆ C along a forgetful functor U : D ΓåÆ C is a functor
+D(F ) : D ΓåÆ D such that
+D D
+C C
+D(F )
+U U
+F
+(38a)
+U D(F ) = F U. (38b)
+In other words, a lifted functor is the same functor but with a systematically chosen structure.
+B.1. Bundle lifting
+Next, we introduce an instance of functor lifting, which we refer to as bundle lifting. We follow the following procedure:
+1. Define a category of bundles A bundle over a C-object V is simply a C-object A equipped with a C-morphism
+h
+A 
+: A ΓåÆ V . A n-ary bundle A
+n 
+ΓåÆ V is a generalization where the domain is the n-fold product A
+n
+.
+Definition B.2 (Bundle). A n-ary bundle over V is a pair (A, h
+A 
+: A
+n 
+ΓåÆ V ) of a C-object A and a C-morphism
+h
+A 
+: A
+n 
+ΓåÆ V from the product A
+n 
+to V . A lax bundle morphism f : (A, h
+A
+) ΓåÆ (B, h
+B 
+) between n-ary bundles is a
+C-morphism f : A ΓåÆ B such that
+A
+n 
+B
+n
+V
+f 
+n
+h
+A 
+h
+B
+Γ¬» 
+(39a)
+h
+A 
+Γ¬» h
+B 
+Γùª f 
+n
+. (39b)
+The category C
+n
+V 
+of n-ary bundles over V has n-ary bundles as objects and lax bundle morphisms as morphisms.
+When the preorder Γ¬» is the equality, C
+n
+V 
+is the comma category (ΓêÆ)
+n 
+Γåô V . When n = 1, C
+1
+V 
+is the slice category C Γåô V .
+2. Define a forgetful functor
+Definition B.3. A forgetful functor U : C
+n
+V 
+ΓåÆ C is given by
+U : C
+n
+V 
+ΓåÆ C
+(A, h
+A 
+: A
+n 
+ΓåÆ V ) 7 ΓåÆ A
+f : (A, h
+A
+) ΓåÆ (B, h
+B 
+) 7 ΓåÆ f : A ΓåÆ B
+(40)
+3. Define a functor lifting
+Definition B.4 (Bundle lifting). The lifting C
+n
+V 
+(F ) : C
+n
+V 
+ΓåÆ C
+n
+V 
+of an endofunctor F : C ΓåÆ C along U : C
+n
+V 
+ΓåÆ C
+must have the form
+C
+n
+V 
+(F ) : C
+n
+V 
+ΓåÆ C
+n
+V
+(A, h
+A 
+: A
+n 
+ΓåÆ V ) 7 ΓåÆ (F A, ╬╗
+A
+(h
+A
+) : (F A)
+n 
+ΓåÆ V )
+f : (A, h
+A
+) ΓåÆ (B, h
+B 
+) 7 ΓåÆ F f : (F A, ╬╗
+A
+(h
+A
+)) ΓåÆ (F B, ╬╗
+B 
+(h
+B 
+))
+(41)
+where ╬╗
+A 
+is a family of functions indexed by C-objects A, mapping each C-morphism h
+A 
+: A
+n 
+ΓåÆ V to a C-morphism
+20
+
+Compositional Behavioral Semantics
+╬╗
+A
+(h
+A
+) : (F A)
+n 
+ΓåÆ V such that
+A
+n 
+B
+n
+V
+(F A)
+n 
+(F B)
+n
+f 
+n
+h
+A 
+h
+B
+(F f )
+n
+╬╗
+A
+(h
+A
+) ╬╗
+B 
+(h
+B 
+)
+Γ¬»
+Γ¬»
+(42a)
+ΓêÇh
+A 
+: A
+n 
+ΓåÆ V. ΓêÇh
+B 
+: B
+n 
+ΓåÆ V. ΓêÇf : A ΓåÆ B. (h
+A 
+Γ¬» h
+B 
+Γùª f 
+n
+) ΓåÆ (╬╗
+A
+(h
+A
+) Γ¬» ╬╗
+B 
+(h
+B 
+) Γùª (F f )
+n
+). (42b)
+The following two properties of bundle liftings are immediate consequences of Def. B.4.
+A lifting corresponds to a modality A modality is an (oplax) natural transformation between contravariant hom-functors
+(Kurz, 2001). We show that a bundle lifting corresponds to a modality.
+Proposition B.5. The family of functions ╬╗
+A 
+: H
+n
+V 
+A ΓåÆ H
+n
+V 
+F A of a lifting in Def. B.4 forms an oplax natural transformation
+╬╗ : H
+n
+V 
+ΓçÆ H
+n
+V 
+F between contravariant functors, called an n-ary modality:
+H
+n
+V 
+A 
+H
+n
+V 
+B
+H
+n
+V 
+F A H
+n
+V 
+F B
+╬╗
+A
+H
+n
+V 
+f
+╬╗
+B
+H
+n
+V 
+F f
+Γ¬» 
+(43a)
+╬╗
+A 
+Γùª H
+n
+V 
+f Γ¬» H
+n
+V 
+F f Γùª ╬╗
+B 
+. (43b)
+Proof. The functor lifting condition of C
+n
+V 
+(F ) in Eq. (42b) implies the oplax naturality condition of ╬╗ in Eq. (43b) by
+taking h
+A 
+= h
+B 
+Γùª f 
+n
+.
+The following proposition shows that an order-preserving modality defines a functor lifting.
+Proposition B.6. If an n-ary modality ╬╗ : H
+n
+V 
+ΓçÆ H
+n
+V 
+F is order-preserving, i.e., (h Γ¬» h
+ΓÇ▓
+) ΓåÆ (╬╗
+A
+(h) Γ¬» ╬╗
+A
+(h
+ΓÇ▓
+)), then it
+defines a functor lifting C
+n
+V 
+(F ) : C
+n
+V 
+ΓåÆ C
+n
+V 
+of F .
+Proof. If h
+A 
+Γ¬» h
+B 
+Γùª f 
+n
+, then by order preservation, ╬╗
+A
+(h
+A
+) Γ¬» ╬╗
+A
+(h
+B 
+Γùª f 
+n
+). By oplax naturality, ╬╗
+A
+(h
+B 
+Γùª f 
+n
+) Γ¬»
+╬╗
+B 
+(h
+B 
+) Γùª (F f )
+n
+. By transitivity, ╬╗
+A
+(h
+A
+) Γ¬» ╬╗
+B 
+(h
+B 
+) Γùª (F f )
+n
+.
+A unary modality is an F -algebra According to Corollary A.14, when n = 1, there exists a bijection between
+strictly natural modalities ╬╗ : H
+V 
+ΓçÆ H
+V 
+F and F -algebras f
+V 
+: F V ΓåÆ V such that a bundle A 
+h
+A
+ΓêÆΓêÆΓåÆ V is lifted to
+F A 
+F h
+A
+ΓêÆΓêÆΓêÆΓåÆ F V 
+f
+V
+ΓêÆΓêÆΓåÆ V .
+When n > 1, however, not every modality comes from a C-morphism f
+V 
+: (F V )
+n 
+ΓåÆ V , as shown in the following
+counterexample:
+Example B.7. For n = 2 and F = id
+C
+, we have the following counterexample: ╬╗
+A 
+: H
+2
+V 
+A ΓåÆ H
+2
+V 
+A : r
+A 
+7
+ 
+ΓåÆ r
+A 
+ΓùªΓƒ¿p
+2
+, p
+1
+Γƒ⌐
+,
+where p
+1
+, p
+2 
+: A ├ù A ΓåÆ A are the projections. ╬╗ is natural in A but cannot be represented as f
+V 
+Γùª (ΓêÆ) for any f
+V 
+: V ΓåÆ V .
+B.2. Unary bundle lifting
+Next, we investigate bundle liftings for n = 1. We consider the category P 
+:=
+ Set
+1
+{Γèñ,ΓèÑ} 
+= Set Γåô {Γèñ, ΓèÑ} 
+of predicates
+and the category Q 
+:=
+ Set
+1
+[0,Γê₧] 
+= Set Γåô [0, Γê₧] 
+of quantities. We generalize the lifting in Jacobs (2016, Definition 6.1.1)
+by instantiating Lemma A.12 for polynomial functors and using generic operators. Whenever these constructions are used
+as functor liftings on lax bundle categories, we assume that their operators and component modalities are order-preserving.
+Constant functor The constant functor ΓêåX : C ΓåÆ C maps every C-object to a fixed C-object X and every C-morphism
+to the identity morphism id
+X 
+.
+Proposition B.8. Given two C-objects V and X, the following bijection holds:
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H
+V 
+ΓêåX) 
+Γê╝
+= Hom
+C
+(X, V ). (44)
+21
+
+Compositional Behavioral Semantics
+A lifting of the constant functor is just picking a fixed morphism ╬╗
+ΓêåX
+A 
+(h
+A
+) : X ΓåÆ V .
+Identity functor The identity functor id
+C 
+: C ΓåÆ C maps every C-object and every C-morphism to itself.
+Proposition B.9. The following bijection holds:
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H
+V 
+) 
+Γê╝
+= Hom
+C
+(V, V ). (45)
+A lifting of the identity functor is obtained by postcomposing with an endomorphism ╬╗
+id
+C
+A 
+(h
+A
+) : A 
+h
+A
+ΓêÆΓêÆΓåÆ V ΓåÆ V .
+Exponentiation functor The functor F 
+X 
+: C ΓåÆ C is the composition of an endofunctor F : C ΓåÆ C and the exponential
+functor (ΓêÆ)
+X 
+: C ΓåÆ C, which maps every C-object A to the exponential object A
+X 
+and every C-morphism f : A ΓåÆ B to
+the exponential morphism f 
+X 
+: A
+X 
+ΓåÆ B
+X 
+= f Γùª (ΓêÆ).
+Proposition B.10. If C has exponentials, given an C-object X, the following bijection holds:
+Hom
+[C
+op
+,Set]
+
+H
+V 
+, H
+V 
+F 
+X 
+ 
+Γê╝
+= Hom
+C
+((F V )
+X 
+, V ). (46)
+Note that Hom
+C
+((F V )
+X 
+, V ) is richer than Hom
+C
+(F V, V ). A construction of a lifting is as follows:
+Definition B.11. Let Γûí
+X 
+: V 
+X 
+ΓåÆ V be an aggregator. We can construct a lifting using Γûí
+X 
+as follows:
+Hom
+C
+(F V, V ) ├ù Hom
+C
+(V 
+X 
+, V ) ΓåÆ Hom
+C
+((F V )
+X 
+, V )
+f
+V 
+Γûí
+X 
+7
+ 
+ΓåÆ Γûí
+X 
+Γùª f 
+X
+V
+(47)
+Product functor The functor F
+1 
+├ù F
+2 
+: C ΓåÆ C is the pointwise product of two endofunctors F
+1
+, F
+2 
+: C ΓåÆ C, mapping
+a C-object A to F
+1
+A ├ù F
+2
+A and a C-morphism f : A ΓåÆ B to F
+1
+f ├ù F
+2
+f : F
+1
+A ├ù F
+2
+A ΓåÆ F
+1
+B ├ù F
+2
+B.
+Proposition B.12. Given two endofunctors F
+1
+, F
+2 
+: C ΓåÆ C, the following bijection holds:
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H
+V 
+(F
+1 
+├ù F
+2
+)) 
+Γê╝
+= Hom
+C
+(F
+1
+V ├ù F
+2
+V, V ). (48)
+Similarly to the exponentiation functor, a construction of a lifting is as follows:
+Definition B.13. Let Γèò : V ├ù V ΓåÆ V be a combinator. We can construct a lifting using Γèò as follows:
+Hom
+C
+(F
+1
+V, V ) ├ù Hom
+C
+(F
+2
+V, V ) ├ù Hom
+C
+(V ├ù V, V ) ΓåÆ Hom
+C
+(F
+1
+V ├ù F
+2
+V, V )
+c
+1 
+c
+2 
+Γèò 7 ΓåÆ Γèò Γùª (c
+1 
+├ù c
+2
+) 
+(49)
+Coproduct functor The functor F
+1 
++ F
+2 
+: C ΓåÆ C is the pointwise coproduct of two endofunctors F
+1
+, F
+2 
+: C ΓåÆ C,
+mapping a C-object A to F
+1
+A + F
+2
+A and a C-morphism f : A ΓåÆ B to F
+1
+f + F
+2
+f : F
+1
+A + F
+2
+A ΓåÆ F
+1
+B + F
+2
+B.
+Proposition B.14. If C has finite coproducts, given two endofunctors F
+1
+, F
+2 
+: C ΓåÆ C, the following bijection holds:
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H
+V 
+(F
+1 
++ F
+2
+)) 
+Γê╝
+= Hom
+C
+(F
+1
+V + F
+2
+V, V ) (50)
+Γê╝
+= Hom
+C
+(F
+1
+V, V ) ├ù Hom
+C
+(F
+2
+V, V ). (51)
+Due to the universal property of coproducts, a lifting of the coproduct functor is just given by the liftings of its components.
+Probability functor Lastly, we assume that a probability functor P is well-defined on the category C (Fritz, 2020). The
+functor PF : C ΓåÆ C is the composition of an endofunctor F : C ΓåÆ C and the probability functor P : C ΓåÆ C; when
+C = Set, the latter maps a set A to the set PA of probability distributions over A and a function f : A ΓåÆ B to the
+pushforward function Pf : PA ΓåÆ PB.
+Proposition B.15. Given a probability functor P : C ΓåÆ C, the following bijection holds:
+Hom
+[C
+op
+,Set]
+(H
+V 
+, H
+V 
+PF ) 
+Γê╝
+= Hom
+C
+(PF V , V ). (52)
+We can use an extra operator to construct a lifting as follows:
+22
+
+Compositional Behavioral Semantics
+Definition B.16. Let ΓèÖ : PV ΓåÆ V be a barycenter operator. We can construct a lifting using ΓèÖ as follows:
+Hom
+C
+(F V, V ) ├ù Hom
+C
+(PV, V ) ΓåÆ Hom
+C
+(PF V , V )
+f
+V 
+ΓèÖ 7 ΓåÆ ΓèÖ Γùª Pf
+V
+(53)
+B.3. Binary bundle lifting
+Next, we investigate bundle liftings for n = 2. We consider the category R 
+:=
+ Set
+2
+{Γèñ,ΓèÑ} 
+of relations and the category
+D 
+:=
+ Set
+2
+[0,Γê₧] 
+of distances. We generalize the relation lifting in Jacobs (2016, Definition 3.1.1); Kurz & Velebil (2016) by
+allowing generic operators. Since the Yoneda lemma in Lemma A.12 does not directly apply to n > 1, we need to consider
+liftings as natural transformations ╬╗
+F 
+: H
+n
+V 
+ΓçÆ H
+n
+V 
+F .
+Exponentiation functor (F 
+X 
+)
+n 
+Γê╝
+= (
+F 
+n
+)
+X
+Definition B.17. Let Γûí
+X 
+: V 
+X 
+ΓåÆ V be an aggregator. By slight abuse of notation, we denote the natural transformation
+Γûí
+X 
+: H
+V 
+ΓçÆ H
+V 
+(ΓêÆ)
+X 
+with the same symbol. Given ╬╗
+F 
+: H
+n
+V 
+ΓçÆ H
+n
+V 
+F , we can construct a lifting using Γûí
+X 
+as follows:
+╬╗
+F 
+X
+: H
+n
+V
+╬╗
+F
+==ΓçÆ H
+n
+V 
+F 
+Γê╝
+= 
+H
+V 
+F 
+n
+Γûí
+X 
+F 
+n
+====ΓçÆ H
+V 
+(F 
+n
+)
+X 
+Γê╝
+= 
+H
+V 
+(F 
+X 
+)
+n 
+Γê╝
+= 
+H
+n
+V 
+F 
+X 
+.
+(54)
+In other words, ╬╗
+F 
+X
+A 
+(h
+A
+) : ((F A)
+X 
+)
+n 
+Γê╝
+= ((
+F A)
+n
+)
+X 
+╬╗
+F
+A 
+(h
+A
+)
+X
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ V 
+X 
+Γûí
+X
+ΓêÆΓêÆΓåÆ V .
+Product functor (F
+1 
+├ù F
+2
+)
+n 
+Γê╝
+= 
+F 
+n
+1 
+├ù F 
+n
+2
+Definition B.18. Let Γèò : V ├ù V ΓåÆ V be a combinator, and let Hom
+C
+(ΓêÆ, Γèò) : H
+V ├ùV 
+ΓçÆ H
+V 
+be the Yoneda embedding.
+Given ╬╗
+F
+1 
+: H
+n
+V 
+ΓçÆ H
+n
+V 
+F
+1 
+and ╬╗
+F
+2 
+: H
+n
+V 
+ΓçÆ H
+n
+V 
+F
+2
+, we can construct a lifting using Γèò as follows:
+╬╗
+F
+1
+├ùF
+2 
+: H
+n
+V
+Γƒ¿
+╬╗
+F
+1 
+,╬╗
+F
+2 
+Γƒ⌐
+=======ΓçÆ H
+n
+V 
+F
+1 
+├ù H
+n
+V 
+F
+2 
+Γê╝
+= 
+H
+V ├ùV 
+(F 
+n
+1 
+├ù F 
+n
+2 
+)
+Hom
+C
+(ΓêÆ,Γèò)(F 
+n
+1 
+├ùF 
+n
+2 
+)
+==============ΓçÆ H
+V 
+(F 
+n
+1 
+├ù F 
+n
+2 
+) 
+Γê╝
+= 
+H
+V 
+(F
+1 
+├ù F
+2
+)
+n 
+Γê╝
+= 
+H
+n
+V 
+(F
+1 
+├ù F
+2
+).
+(55)
+In other words, ╬╗
+F
+1
+├ùF
+2
+A 
+(h
+A
+) : (F
+1
+A ├ù F
+2
+A)
+n 
+Γê╝
+= (
+F
+1
+A)
+n 
+├ù (F
+2
+A)
+n 
+╬╗
+F
+1
+A 
+(h
+A
+)├ù╬╗
+F
+2
+A 
+(h
+A
+)
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ V ├ù V 
+Γèò
+ΓêÆΓåÆ V .
+B.4. Probability lifting
+For the probability functor, we present two constructions of liftings ╬╗
+PF 
+: H
+n
+V 
+ΓçÆ H
+n
+V 
+PF : independent coupling and
+Wasserstein lifting.
+Independent coupling Note that P is a lax monoidal functor with Γêç : P
+n 
+ΓçÆ P(ΓêÆ)
+n 
+(Fritz, 2020, Proposition 3.1). A
+simple construction of a lifting is as follows:
+Definition B.19. Let ΓèÖ : PV ΓåÆ V be a barycenter operator. By slight abuse of notation, we denote the natural
+transformation ΓèÖ : H
+V 
+ΓçÆ H
+V 
+P with the same symbol. Given a lifting ╬╗
+F 
+: H
+n
+V 
+ΓçÆ H
+n
+V 
+F 
+, we can construct a lifting using
+ΓèÖ as follows:
+╬╗
+PF 
+: H
+n
+V
+╬╗
+F
+==ΓçÆ H
+n
+V 
+F 
+Γê╝
+= 
+H
+V 
+F 
+n
+ΓèÖ F 
+n
+===ΓçÆ H
+V 
+PF 
+n
+H
+V 
+ΓêçF
+=====ΓçÆ H
+V 
+(PF )
+n 
+Γê╝
+= 
+H
+n
+V 
+PF.
+(56)
+In other words, ╬╗
+PF
+A 
+(h
+A
+) : (PF A)
+n 
+Γêç
+F A
+ΓêÆΓêÆΓêÆΓåÆ P(F A)
+n 
+P╬╗
+F
+A 
+(h
+A
+)
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ PV 
+ΓèÖ
+ΓêÆΓåÆ V .
+23
+
+Compositional Behavioral Semantics
+Wasserstein lifting We first introduce the notion of coupling.
+Definition B.20 (Coupling fiber). Let p
+1
+, p
+2 
+: A ├ù A ΓåÆ A be the projections, and let Γêå
+A 
+: P(A ├ù A) ΓåÆ PA ├ù PA 
+:=
+Γƒ¿Pp
+1
+, Pp
+2
+Γƒ⌐ be the marginalization map. A coupling of two probability distributions ╬╝, ╬╜ Γêê PA is a probability distribution
+╧Ç
+A 
+Γêê P(A ├ù A) such that Γêå
+A
+(╧Ç
+A
+) = Γƒ¿╬╝, ╬╜Γƒ⌐. Equivalently, the set ╬á
+A
+(╬╝, ╬╜) of all couplings of ╬╝ and ╬╜ is given by the
+following pullback:
+╬á
+A
+(╬╝, ╬╜) 1
+P(A ├ù A) PA ├ù PA
+Γîƒ 
+Γƒ¿╬╝,╬╜Γƒ⌐
+Γêå
+A
+(57)
+Lemma B.21. Given a map f : A ΓåÆ B and two probability distributions ╬╝, ╬╜ Γêê PA over A, if ╧Ç
+A 
+Γêê P(A├ùA) is a coupling
+of ╬╝ and ╬╜, then the pushforward distribution (f ├ù f )
+Γêù
+╧Ç
+A 
+Γêê P(B ├ù B) is a coupling of f
+Γêù
+╬╝ and f
+Γêù
+╬╜; if ╧Ç
+B 
+Γêê P(B ├ù B) is
+a coupling of f
+Γêù
+╬╝ and f
+Γêù
+╬╜ and f has a retraction r : B ΓåÆ A, then the pushforward distribution (r ├ù r)
+Γêù
+╧Ç
+B 
+Γêê P(A ├ù A) is
+a coupling of ╬╝ and ╬╜.
+Proof. Note that the pushforward commutes with marginalization:
+(Pf ├ù Pf ) Γùª Γêå
+A 
+= Γêå
+B 
+Γùª P(f ├ù f ). (58)
+Then, we have the following equality of compositions:
+╬á
+A
+(╬╝, ╬╜) Γåú P(A ├ù A) 
+P(f ├ùf )
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ P(B ├ù B) 
+Γêå
+B
+ΓêÆΓêÆΓåÆ PB ├ù PB = ╬á
+A
+(╬╝, ╬╜) ΓåÆ 1 
+Γƒ¿f
+Γêù
+╬╝,f
+Γêù
+╬╜Γƒ⌐
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ PB ├ù PB. (59)
+By the universal property, there is a unique morphism ╬á
+A
+(╬╝, ╬╜) ΓåÆ ╬á
+B 
+(f
+Γêù
+╬╝, f
+Γêù
+╬╜), as shown in the following diagram:
+╬á
+A
+(╬╝, ╬╜) 1
+╬á
+B 
+(f
+Γêù
+╬╝, f
+Γêù
+╬╜) 1
+P(A ├ù A) PA ├ù PA
+P(B ├ù B) PB ├ù PB
+Γƒ¿╬╝,╬╜Γƒ⌐
+Γƒ¿f
+Γêù
+╬╝,f
+Γêù
+╬╜Γƒ⌐
+Γêå
+A
+P(f ├ùf )
+Pf ├ùPf
+Γêå
+B
+(60)
+which means that
+{(f ├ù f )
+Γêù
+╧Ç
+A 
+| ╧Ç
+A 
+Γêê ╬á
+A
+(╬╝, ╬╜)} Γèå ╬á
+B 
+(f
+Γêù
+╬╝, f
+Γêù
+╬╜). (61)
+If r : B ΓåÆ A is a retraction of f : A ΓåÆ B, i.e., r Γùª f = id
+A
+, then
+(Pr ├ù Pr) Γùª Γƒ¿f
+Γêù
+╬╝, f
+Γêù
+╬╜Γƒ⌐ = Γƒ¿Pr Γùª f
+Γêù
+╬╝, Pr Γùª f
+Γêù
+╬╜Γƒ⌐ = Γƒ¿(r Γùª f )
+Γêù
+╬╝, (r Γùª f )
+Γêù
+╬╜Γƒ⌐ = Γƒ¿╬╝, ╬╜Γƒ⌐. (62)
+P(r ├ù r) Γùª P(f ├ù f ) = P((r ├ù r) Γùª (f ├ù f )) = P(r Γùª f ) ├ù (r Γùª f ) = P(id
+A 
+├ù id
+A
+) = Pid
+A├ùA 
+= id
+P(A├ùA) 
+. (63)
+(Pr ├ù Pr) Γùª (Pf ├ù Pf ) = (Pr Γùª Pf ) ├ù (Pr Γùª Pf ) = P(r Γùª f ) ├ù P(r Γùª f ) = Pid
+A 
+├ù Pid
+A 
+= id
+PA 
+├ù id
+PA 
+= id
+PA├ùPA 
+. (64)
+Then, there is a unique morphism ╬á
+B 
+(f
+Γêù
+╬╝, f
+Γêù
+╬╜) ΓåÆ ╬á
+A
+(╬╝, ╬╜) such that
+{(r ├ù r)
+Γêù
+╧Ç
+B 
+| ╧Ç
+B 
+Γêê ╬á
+B 
+(f
+Γêù
+╬╝, f
+Γêù
+╬╜)} Γèå ╬á
+A
+(╬╝, ╬╜). (65)
+Definition B.22. Let Γê¿ be the join operator in the preordered set (V, Γ¬»). Given a C-object A, we define a function
+╬║
+A 
+: Hom
+C
+(P(A ├ù A), V ) ΓåÆ Hom
+C
+(PA ├ù PA, V )
+g 7 ΓåÆ
+
+(╬╝, ╬╜) 7 ΓåÆ Γê¿
+╧ÇΓêê╬á
+A
+(╬╝,╬╜) 
+g(╧Ç)
+
+. 
+(66)
+Proposition B.23. The family of functions ╬║
+A 
+: Hom
+C
+(P(A ├ù A), V ) ΓåÆ Hom
+C
+(PA ├ù PA, V ) in Def. B.22 forms an
+oplax natural transformation ╬║ : H
+V 
+P(ΓêÆ)
+2 
+ΓçÆ H
+2
+V 
+P.
+Proof. That ╬║ is an oplax natural transformation means that for every C-morphism f : A ΓåÆ B, the following diagram
+24
+
+Compositional Behavioral Semantics
+commutes up to Γ¬»:
+Hom
+C
+(P(A ├ù A), V ) Hom
+C
+(P(B ├ù B), V )
+Hom
+C
+(PA ├ù PA, V ) Hom
+C
+(PB ├ù PB, V )
+╬║
+A
+Hom
+C
+(P(f ├ùf ),V )
+╬║
+B
+Hom
+C
+(Pf ├ùPf,V )
+Γ¬» 
+(67a)
+╬║
+A 
+Γùª Hom
+C
+(P(f ├ù f ), V ) Γ¬» Hom
+C
+(Pf ├ù Pf, V ) Γùª ╬║
+B 
+, (67b)
+ΓêÇg : P(B ├ù B) ΓåÆ V. ╬║
+A
+(g Γùª P(f ├ù f )) Γ¬» ╬║
+B 
+(g) Γùª (Pf ├ù Pf ), (67c)
+ΓêÇg : P(B ├ù B) ΓåÆ V. ΓêÇ╬╝ Γêê PA. ΓêÇ╬╜ Γêê PA. Γê¿
+╧Ç
+A
+Γêê╬á
+A
+(╬╝,╬╜) 
+g((f ├ù f )
+Γêù
+╧Ç
+A
+) Γ¬» Γê¿
+╧Ç
+B 
+Γêê╬á
+B 
+(f
+Γêù
+╬╝,f
+Γêù
+╬╜) 
+g(╧Ç
+B 
+), (67d)
+which is a result of Lemma B.21 and the monotonicity of Γê¿.
+We can further show that ╬║
+A 
+is a left adjoint of the precomposition of marginalization.
+Proposition B.24. ╬║
+A 
+is a left adjoint of the precomposition Γêå
+A
+Γêù 
+: Hom
+C
+(PA ├ù PA, V ) ΓåÆ Hom
+C
+(P(A ├ù A), V ) of
+marginalization Γêå
+A 
+: P(A ├ù A) ΓåÆ PA ├ù PA:
+Hom
+C
+(P(A ├ù A), V )
+╬║
+A
+ΓêÆΓêÆΓåÆ
+ΓèÑ
+ΓåÉΓêÆΓêÆΓêÆ
+Γêå
+A
+Γêù
+Hom
+C
+(PA ├ù PA, V ), (68)
+which satisfies the following adjunction property:
+ΓêÇg : P(A ├ù A) ΓåÆ V. ΓêÇh : PA ├ù PA ΓåÆ V. (╬║
+A
+(g) Γ¬» h) Γåö (g Γ¬» h Γùª Γêå
+A
+). (69)
+Proof. Let ╬╝, ╬╜ Γêê PA be probability distributions over A, and let ╧Ç Γêê P(A ├ù A) be their coupling, i.e., Γêå
+A 
+Γùª ╧Ç = Γƒ¿╬╝, ╬╜Γƒ⌐.
+Assume ╬║
+A
+(g) Γ¬» h. Then, ╧Ç factors through the fiber ╬á
+A
+(╬╝, ╬╜), hence by definition of ╬║
+A
+(g) as a join over this fiber
+we have g Γùª ╧Ç Γ¬» ╬║
+A
+(g) Γùª Γƒ¿╬╝, ╬╜Γƒ⌐. Composing the assumption with Γƒ¿╬╝, ╬╜Γƒ⌐ yields ╬║
+A
+(g) Γùª Γƒ¿╬╝, ╬╜Γƒ⌐ Γ¬» h Γùª Γƒ¿╬╝, ╬╜Γƒ⌐, so we have
+g Γùª ╧Ç Γ¬» h Γùª Γƒ¿╬╝, ╬╜Γƒ⌐ = h Γùª Γêå
+A 
+Γùª ╧Ç. Since ╧Ç was arbitrary, this shows g Γ¬» h Γùª Γêå
+A
+.
+Assume g Γ¬» h Γùª Γêå
+A
+. Composing the assumption with ╧Ç yields g Γùª ╧Ç Γ¬» h Γùª Γêå
+A 
+Γùª ╧Ç = h Γùª Γƒ¿╬╝, ╬╜Γƒ⌐. Thus, h Γùª Γƒ¿╬╝, ╬╜Γƒ⌐ is an upper
+bound of the family {g Γùª ╧Ç | ╧Ç Γêê ╬á
+A
+(╬╝, ╬╜)}, and since ╬║
+A
+(g) Γùª Γƒ¿╬╝, ╬╜Γƒ⌐ is their join, we obtain ╬║
+A
+(g) Γùª Γƒ¿╬╝, ╬╜Γƒ⌐ Γ¬» h Γùª Γƒ¿╬╝, ╬╜Γƒ⌐.
+As Γƒ¿╬╝, ╬╜Γƒ⌐ was arbitrary, ╬║
+A
+(g) Γ¬» h follows.
+Finally, we can construct the Wasserstein lifting as follows:
+Definition B.25 (Wasserstein lifting). Let ΓèÖ : PV ΓåÆ V be a barycenter operator. We apply ╬║
+F A 
+in Def. B.22 to the
+composition g
+h
+A 
+: P(F A ├ù F A) 
+P╬╗
+F 
+(h
+A
+)
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ PV 
+ΓèÖ
+ΓêÆΓåÆ V 
+. Given a lifting ╬╗
+F 
+: H
+2
+V 
+ΓçÆ H
+2
+V 
+F , we can construct a lifting using
+ΓèÖ and ╬║ as follows:
+╬╗
+PF 
+: H
+2
+V
+╬╗
+F
+==ΓçÆ H
+2
+V 
+F 
+Γê╝
+= 
+H
+V 
+F 
+2
+ΓèÖ F 
+2
+===ΓçÆ H
+V 
+PF 
+2
+╬║F
+==ΓçÆ H
+V 
+(PF )
+2 
+Γê╝
+= 
+H
+2
+V 
+PF.
+(70)
+In other words, ╬╗
+PF
+A 
+(h
+A
+) : PF A ├ù PF A ΓåÆ V 
+:=
+h
+(╬╝, ╬╜) 7 ΓåÆ Γê¿
+╧ÇΓêê╬á
+F A
+(╬╝,╬╜) 
+ΓèÖ ╬╗
+F 
+(h
+A
+)
+Γêù
+╧Ç
+i
+.
+Fig. 2 shows three different ways to lift a relation/distance A ├ù A ΓåÆ V to probability distributions PA ├ù PA ΓåÆ V .
+25
+
+Compositional Behavioral Semantics
+(a) Divergence: allow different clusters,
+disallow different instances with different
+probabilities
+(b) Independent coupling: allow different
+instances within a single cluster, disallow
+different clusters
+(c) Wasserstein lifting: allow different
+clusters and instances, disallow different
+total probabilities within clusters
+Figure 2. Three ways to lift a relation/distance A ├ù A ΓåÆ V to probability distributions PA ├ù PA ΓåÆ V .
+B.5. Commutative lifting
+Next, we investigate the commutativity of liftings between different categories.
+Definition B.26 (Commutative functor lifting). Given two forgetful functors U : D ΓåÆ C and U 
+ΓÇ▓ 
+: D
+ΓÇ▓ 
+ΓåÆ C and a
+functor Z : D ΓåÆ D
+ΓÇ▓ 
+such that U = U 
+ΓÇ▓
+Z, the liftings D(F ) : D ΓåÆ D and D
+ΓÇ▓
+(F ) : D
+ΓÇ▓ 
+ΓåÆ D
+ΓÇ▓ 
+of the same endofunctor
+F : C ΓåÆ C commute with Z if
+D
+ΓÇ▓ 
+D
+ΓÇ▓
+D D
+C C
+D
+ΓÇ▓
+(F )
+U 
+ΓÇ▓ 
+U 
+ΓÇ▓
+D(F )
+U
+Z
+U
+Z
+F
+(71a)
+ZD(F ) = D
+ΓÇ▓
+(F )Z. (71b)
+For our bundle categories, the commutativity condition can be expressed at three different levels: functor level, natural
+transformation level, and morphism level.
+Functor level An order-preserving C-morphism z : V ΓåÆ V 
+ΓÇ▓ 
+induces a functor C
+n
+z 
+: C
+n
+V 
+ΓåÆ C
+n
+V 
+ΓÇ▓ 
+between the
+corresponding bundle categories:
+C
+n
+z 
+: C
+n
+V 
+ΓåÆ C
+n
+V 
+ΓÇ▓
+(A, h
+A 
+: A
+n 
+ΓåÆ V ) 7 ΓåÆ (A, z Γùª h
+A 
+: A
+n 
+h
+A
+ΓêÆΓêÆΓåÆ V 
+z
+ΓêÆΓåÆ V 
+ΓÇ▓
+)
+f : (A, h
+A
+) ΓåÆ (B, h
+B 
+) 7 ΓåÆ f : (A, z Γùª h
+A
+) ΓåÆ (B, z Γùª h
+B 
+)
+(72)
+Given two forgetful functors U : C
+n
+V 
+ΓåÆ C 
+and U 
+ΓÇ▓ 
+: C
+n
+V 
+ΓÇ▓ 
+ΓåÆ C defined in Def. B.3, we have U = U 
+ΓÇ▓
+C
+n
+z 
+. According to
+Def. B.26, two liftings C
+n
+V 
+(F ) : C
+n
+V 
+ΓåÆ C
+n
+V 
+and C
+n
+V 
+ΓÇ▓ 
+(F ) : C
+n
+V 
+ΓÇ▓ 
+ΓåÆ C
+n
+V 
+ΓÇ▓ 
+of the same endofunctor F : C ΓåÆ C commute
+with C
+n
+z 
+: C
+n
+V 
+ΓåÆ C
+n
+V 
+ΓÇ▓ 
+if
+C
+n
+z 
+C
+n
+V 
+(F ) = C
+n
+V 
+ΓÇ▓ 
+(F )C
+n
+z 
+. (73)
+Natural transformation level According to Corollary A.13, a C-morphism z : V ΓåÆ V 
+ΓÇ▓ 
+corresponds to a natural
+transformation ╬╢ : H
+V 
+ΓçÆ H
+V 
+ΓÇ▓ 
+. We denote ╬╢
+n 
+: H
+n
+V 
+ΓçÆ H
+n
+V 
+ΓÇ▓ 
+:=
+ ╬╢(ΓêÆ)
+n 
+as the vertical composition (whiskering) of the
+natural transformation ╬╢ and the product functor (ΓêÆ)
+n
+. Then, the commutativity condition can be expressed in terms of the
+26
+
+Compositional Behavioral Semantics
+corresponding modalities ╬╗ : H
+n
+V 
+ΓçÆ H
+n
+V 
+F and ╬╗
+ΓÇ▓ 
+: H
+n
+V 
+ΓÇ▓ 
+ΓçÆ H
+n
+V 
+ΓÇ▓ 
+F :
+H
+n
+V 
+H
+n
+V 
+ΓÇ▓
+H
+n
+V 
+F H
+n
+V 
+ΓÇ▓ 
+F
+╬╢
+n
+╬╗ 
+╬╗
+ΓÇ▓
+╬╢
+n
+F
+(74a)
+╬╢
+n
+F Γùª ╬╗ = ╬╗
+ΓÇ▓ 
+Γùª ╬╢
+n
+, (74b)
+which means that ╬╗ and ╬╗
+ΓÇ▓ 
+are F -modules in the presheaf category [C
+op
+, Set] and ╬╢
+n 
+is an F -module homomorphism from
+╬╗ to ╬╗
+ΓÇ▓
+.
+H
+n
+V 
+A H
+n
+V 
+ΓÇ▓ 
+A
+H
+n
+V 
+F A H
+n
+V 
+ΓÇ▓ 
+F A
+╬╢
+n
+A
+╬╗
+A 
+╬╗
+ΓÇ▓
+A
+╬╢
+n
+F A
+(75a)
+╬╢
+n
+F A 
+Γùª ╬╗
+A 
+= ╬╗
+ΓÇ▓
+A 
+Γùª ╬╢
+n
+A
+. (75b)
+Morphism level At the level of individual morphisms, the commutativity condition states that for every n-ary bundle
+h
+A 
+: A
+n 
+ΓåÆ V , the following diagram commutes:
+A
+n
+V V 
+ΓÇ▓
+(F A)
+n
+h
+A 
+zΓùªh
+A
+z
+╬╗
+A
+(h
+A
+) 
+╬╗
+ΓÇ▓
+A
+(zΓùªh
+A
+)
+(76a)
+ΓêÇh
+A 
+: A
+n 
+ΓåÆ V. z Γùª ╬╗
+A
+(h
+A
+) = ╬╗
+ΓÇ▓
+A
+(z Γùª h
+A
+). (76b)
+For unary liftings induced by F -algebras, the commutativity condition at the morphism level is equivalent to z : V ΓåÆ V 
+ΓÇ▓
+being an F -algebra homomorphism between the corresponding F -algebras.
+Proposition B.27. When n = 1 and the liftings ╬╗ and ╬╗
+ΓÇ▓ 
+are induced by F -algebras, the commutativity condition at the
+morphism level is equivalent to z : V ΓåÆ V 
+ΓÇ▓ 
+being an F -algebra homomorphism between those algebras.
+Proof. Let h
+A 
+: A ΓåÆ V be a unary bundle. We have ╬╗
+A
+(h
+A
+) = f
+V 
+Γùª F h
+A 
+and ╬╗
+ΓÇ▓
+A
+(z Γùª h
+A
+) = f
+V 
+ΓÇ▓ 
+Γùª F (z Γùª h
+A
+) for some
+F -algebras f
+V 
+: F V ΓåÆ V and f
+V 
+ΓÇ▓ 
+: F V 
+ΓÇ▓ 
+ΓåÆ V 
+ΓÇ▓
+. Then, the commutativity condition in Eq. (76b) becomes
+z Γùª ╬╗
+A
+(h
+A
+) = z Γùª f
+V 
+Γùª F h
+A 
+= f
+V 
+ΓÇ▓ 
+Γùª F z Γùª F h
+A 
+= f
+V 
+ΓÇ▓ 
+Γùª F (z Γùª h
+A
+) = ╬╗
+ΓÇ▓
+A
+(z Γùª h
+A
+). (77)
+By choosing A = V and h
+A 
+= id
+V 
+, this reduces to the condition that z : V ΓåÆ V 
+ΓÇ▓ 
+is an F -algebra homomorphism
+z : (V, f
+V 
+) ΓåÆ (V 
+ΓÇ▓
+, f
+V 
+ΓÇ▓ 
+):
+F V F V 
+ΓÇ▓
+V V 
+ΓÇ▓
+F z
+f
+V 
+f
+V 
+ΓÇ▓
+z
+(78a)
+z Γùª f
+V 
+= f
+V 
+ΓÇ▓ 
+Γùª F z. (78b)
+Such algebra homomorphism conditions have been used in Zhang & Sugiyama (2024) to characterize the relationship
+between logical definitions and quantitative metrics.
+27
+
+Compositional Behavioral Semantics
+C. Pullback
+In this section, we detail the notion of pullback in the context of bundle lifting. Note that this is pullback in the sense of
+inverse image (opposite of pushforward or direct image), not in the sense of limit (opposite of pushout).
+Definition C.1 (Pullback morphism). The pullback of a C-morphism g : B ΓåÆ V along a C-morphism f : A ΓåÆ B is a
+C-morphism f 
+Γêù
+g 
+:=
+ g Γùª f : A ΓåÆ V defined by precomposition of g with f .
+Then, we can define the pullback of bundles as follows.
+Definition C.2 (Pullback bundle). The pullback of an n-ary bundle h
+B 
+: B
+n 
+ΓåÆ V along a morphism f : A ΓåÆ B is the
+pullback morphism (f 
+n
+)
+Γêù
+h
+B 
+:=
+ h
+B 
+Γùª f 
+n 
+along the product morphism f 
+n 
+: A
+n 
+ΓåÆ B
+n
+. With slight abuse of notation, we
+may also write f 
+Γêù
+h
+B 
+for (f 
+n
+)
+Γêù
+h
+B 
+when n is clear from context.
+A
+n 
+B
+n
+V
+f 
+n
+f 
+Γêù
+h
+B 
+h
+B
+(79)
+In other words, the pullback is the contravariant functor H
+n
+V 
+: C
+op 
+ΓåÆ Set acting on morphisms:
+f 
+Γêù 
+:=
+ H
+n
+V 
+f : H
+n
+V 
+B ΓåÆ H
+n
+V 
+A
+h
+B 
+7
+ 
+ΓåÆ h
+B 
+Γùª f 
+n 
+(80)
+Four special cases of pullback bundles are pullback predicates, quantities, relations, and distances.
+Definition C.3 (Pullback predicate). Given a function f : A ΓåÆ B and a predicate p : B ΓåÆ {Γèñ, ΓèÑ} on the codomain B,
+the pullback predicate f 
+Γêù
+p : A ΓåÆ {Γèñ, ΓèÑ} 
+:=
+ p Γùª f is a predicate on the domain A:
+ΓêÇa Γêê A. f 
+Γêù
+p(a) := p(f (a)). (81)
+Definition C.4 (Pullback quantity). Given a function f : A ΓåÆ B and a quantity q : B ΓåÆ [0, Γê₧] on the codomain B, the
+pullback quantity f 
+Γêù
+q : A ΓåÆ [0, Γê₧] := q Γùª f is a quantity on the domain A:
+ΓêÇa Γêê A. f 
+Γêù
+q(a) := q(f (a)). (82)
+Definition C.5 (Pullback relation). Given a function f : A ΓåÆ B and a relation r : B ├ù B ΓåÆ {Γèñ, ΓèÑ} on the codomain B,
+the pullback relation f 
+Γêù
+r : A ├ù A ΓåÆ {Γèñ, ΓèÑ} 
+:=
+ r Γùª (f ├ù f ) is a relation on the domain A:
+ΓêÇa
+1 
+Γêê A. ΓêÇa
+2 
+Γêê A. f 
+Γêù
+r(a
+1
+, a
+2
+) := r(f (a
+1
+), f (a
+2
+)). (83)
+Definition C.6 (Pullback distance). Given a function f : A ΓåÆ B and a distance d : B ├ù B ΓåÆ [0, Γê₧] on the codomain B,
+the pullback distance f 
+Γêù
+d : A ├ù A ΓåÆ [0, Γê₧] := d Γùª (f ├ù f ) is a distance on the domain A:
+ΓêÇa
+1 
+Γêê A. ΓêÇa
+2 
+Γêê A. f 
+Γêù
+d(a
+1
+, a
+2
+) := d(f (a
+1
+), f (a
+2
+)). (84)
+In particular, the pullback of the equality relation =
+B 
+: B ├ù B ΓåÆ {Γèñ, ΓèÑ} is called the kernel relation: ker f 
+:=
+ f 
+Γêù
+(=
+B 
+).
+C.1. Pullback of order
+We can establish the order-preserving and order-reflecting properties of pullback bundles.
+Lemma C.7. The pullback f 
+Γêù 
+is order-preserving.
+Proof. Given two bundles h
+B 
+, h
+ΓÇ▓
+B 
+: B
+n 
+ΓåÆ V 
+, assume h
+B 
+Γ¬» h
+ΓÇ▓
+B 
+. By the definition of the pointwise preorder in Def. A.9,
+h
+B 
+Γ¬» h
+ΓÇ▓
+B 
+means that Γ¬»
+V 
+Γùª Γƒ¿h
+B 
+, h
+ΓÇ▓
+B 
+Γƒ⌐ = Γèñ
+B
+n 
+. Because Γƒ¿f 
+Γêù
+h
+B 
+, f 
+Γêù
+h
+ΓÇ▓
+B 
+Γƒ⌐ = Γƒ¿h
+B 
+Γùª f 
+n
+, h
+ΓÇ▓
+B 
+Γùª f 
+n
+Γƒ⌐ = Γƒ¿h
+B 
+, h
+ΓÇ▓
+B 
+Γƒ⌐ Γùª f 
+n 
+and
+Γèñ
+A
+n 
+= Γèñ
+B
+n 
+Γùª f 
+n
+, we have Γ¬»
+V 
+Γùª Γƒ¿h
+B 
+, h
+ΓÇ▓
+B 
+Γƒ⌐ Γùª f 
+n 
+= Γèñ
+B
+n 
+Γùª f 
+n
+. Hence, Γ¬»
+V 
+Γùª Γƒ¿f 
+Γêù
+h
+B 
+, f 
+Γêù
+h
+ΓÇ▓
+B 
+Γƒ⌐ = Γèñ
+A
+n 
+, which is exactly
+f 
+Γêù
+h
+B 
+Γ¬» f 
+Γêù
+h
+ΓÇ▓
+B 
+.
+Lemma C.8. If f 
+n 
+is an epimorphism, then the pullback f 
+Γêù 
+is order-reflecting.
+Proof. Given two bundles h
+B 
+, h
+ΓÇ▓
+B 
+: B
+n 
+ΓåÆ V , assume f 
+Γêù
+h
+B 
+Γ¬» f 
+Γêù
+h
+ΓÇ▓
+B 
+. By the definition of the pointwise preorder in
+Def. A.9, f 
+Γêù
+h
+B 
+Γ¬» f 
+Γêù
+h
+ΓÇ▓
+B 
+means that Γ¬»
+V 
+Γùª Γƒ¿h
+B 
+Γùª f 
+n
+, h
+ΓÇ▓
+B 
+Γùª f 
+n
+Γƒ⌐ = Γèñ
+A
+n 
+. Because Γƒ¿h
+B 
+Γùª f 
+n
+, h
+ΓÇ▓
+B 
+Γùª f 
+n
+Γƒ⌐ = Γƒ¿h
+B 
+, h
+ΓÇ▓
+B 
+Γƒ⌐ Γùª f 
+n 
+and
+Γèñ
+A
+n 
+= Γèñ
+B
+n 
+Γùª f 
+n
+, we have Γ¬»
+V 
+Γùª Γƒ¿h
+B 
+, h
+ΓÇ▓
+B 
+Γƒ⌐ Γùª f 
+n 
+= Γèñ
+B
+n 
+Γùª f 
+n
+. Because f 
+n 
+is an epimorphism, precomposition with f 
+n 
+is
+cancellable, hence Γ¬»
+V 
+Γùª Γƒ¿h
+B 
+, h
+ΓÇ▓
+B 
+Γƒ⌐ = Γèñ
+B
+n 
+, which is exactly h
+B 
+Γ¬» h
+ΓÇ▓
+B 
+.
+28
+
+Compositional Behavioral Semantics
+C.2. Pullback of pullback
+Lemma C.9. Given an F -coalgebra homomorphism f : (A, t
+A
+) ΓåÆ (B, t
+B 
+), we have
+H
+n
+V 
+F A H
+n
+V 
+F B
+H
+n
+V 
+A H
+n
+V 
+B
+t
+A
+Γêù
+(F f )
+Γêù
+t
+B
+Γêù
+f 
+Γêù
+(85a)
+t
+A
+Γêù 
+Γùª (F f )
+Γêù 
+= f 
+Γêù 
+Γùª t
+B 
+Γêù
+. (85b)
+ΓêÇh
+F B 
+: (F B)
+n 
+ΓåÆ V. t
+A
+Γêù
+(F f )
+Γêù
+h
+F B 
+= f 
+Γêù
+t
+B 
+Γêù
+h
+F B 
+. (85c)
+Proof. This is a direct result of the definition of pullback and the coalgebra homomorphism.
+C.3. Pullback of lifting
+Lemma C.10. Given an F -coalgebra homomorphism f : (A, t
+A
+) ΓåÆ (B, t
+B 
+) and a lifting ╬╗, we have
+H
+n
+V 
+A H
+n
+V 
+B
+H
+n
+V 
+F A H
+n
+V 
+F B
+╬╗
+A
+f 
+Γêù
+╬╗
+B
+(F f )
+Γêù
+Γ¬» 
+(86a)
+╬╗
+A 
+Γùª f 
+Γêù 
+Γ¬» (F f )
+Γêù 
+Γùª ╬╗
+B 
+. (86b)
+ΓêÇh
+B 
+: B
+n 
+ΓåÆ V. ╬╗
+A
+(f 
+Γêù
+h
+B 
+) Γ¬» (F f )
+Γêù
+╬╗
+B 
+(h
+B 
+). (86c)
+If the lifting ╬╗ is strict at f , then the above preorder is an equality.
+Proof. This is a direct result of the definition of lifting in Def. B.4, where h
+A 
+= f 
+Γêù
+h
+B 
+.
+C.4. Pullback of closure
+The composition of a pullback and a lifting is of central importance in our development.
+Definition C.11 (Closure operator). Given a lifting ╬╗ : H
+n
+V 
+ΓçÆ H
+n
+V 
+F 
+and an F -coalgebra t
+A 
+: A ΓåÆ F A, we define a
+closure operator T
+A 
+: H
+n
+V 
+A ΓåÆ H
+n
+V 
+A by
+T
+A 
+:=
+ t
+A
+Γêù 
+Γùª ╬╗
+A 
+: H
+n
+V 
+A 
+╬╗
+A
+ΓêÆΓêÆΓåÆ H
+n
+V 
+F A 
+t
+A
+Γêù
+ΓêÆΓêÆΓåÆ H
+n
+V 
+A
+h
+A 
+7
+ 
+ΓåÆ ╬╗
+A
+(h
+A
+) 7 ΓåÆ t
+A
+Γêù
+╬╗
+A
+(h
+A
+) 
+(87)
+A post-fixed point h
+A 
+: A
+n 
+ΓåÆ V of the closure operator T
+A 
+: H
+n
+V 
+A ΓåÆ H
+n
+V 
+A satisfies
+A
+n 
+(F A)
+n
+V
+t
+n
+A
+h
+A 
+╬╗
+A
+(h
+A
+)
+Γ¬» 
+(88a)
+h
+A 
+Γ¬» T
+A
+(h
+A
+). (88b)
+For n = 1, such post-fixed points correspond to lax homomorphisms from the F -coalgebra to the F -algebra defined by the
+lifting.
+Proposition C.12. If h
+A 
+: A ΓåÆ V is a post-fixed point of a unary closure operator T
+A 
+: H
+V 
+A ΓåÆ H
+V 
+A, then it is a lax
+homomorphism from the F -coalgebra (A, t
+A
+) to the F -algebra (V, f
+V 
+) defined by the lifting ╬╗:
+A F A
+V F V
+t
+A
+h
+A 
+F h
+A
+f
+V
+Γ¬» 
+(89a)
+h
+A 
+Γ¬» f
+V 
+Γùª F h
+A 
+Γùª t
+A
+. (89b)
+29
+
+Compositional Behavioral Semantics
+To relate the closure operators on different coalgebras, we introduce the notion of laxity and oplaxity along pullback.
+Definition C.13 (Lax and oplax along pullback). Given F -coalgebras (A, t
+A
+) and (B, t
+B 
+), a morphism f : A ΓåÆ B, a
+lifting ╬╗ of n-ary bundles, and the closure operators T
+A 
+and T
+B 
+induced by the lifting and the coalgebras, we say that the
+closure operators are oplax (resp. lax) along pullback f 
+Γêù 
+if the following diagram commutes up to Γ¬» (resp. Γ¬░):
+H
+n
+V 
+A H
+n
+V 
+B
+H
+n
+V 
+F A H
+n
+V 
+F B
+H
+n
+V 
+A H
+n
+V 
+B
+╬╗
+A
+f 
+Γêù
+╬╗
+B
+t
+A
+Γêù 
+t
+B
+Γêù
+f 
+Γêù
+Γ¬» 
+(90a)
+T
+A 
+Γùª f 
+Γêù 
+Γ¬» f 
+Γêù 
+Γùª T
+B 
+. (90b)
+ΓêÇh
+B 
+: B
+n 
+ΓåÆ V. T
+A
+(f 
+Γêù
+h
+B 
+) Γ¬» f 
+Γêù
+T
+B 
+(h
+B 
+). (90c)
+ΓêÇh
+B 
+: B
+n 
+ΓåÆ V. ΓêÇa
+1
+, . . . , a
+n 
+Γêê A. ╬╗
+A
+(f 
+Γêù
+h
+B 
+)(t
+A
+(a
+1
+), . . . , t
+A
+(a
+n
+)) Γ¬» ╬╗
+B 
+(h
+B 
+)(t
+B 
+(f (a
+1
+)), . . . , t
+B 
+(f (a
+n
+))). (90d)
+Then, we can establish the following two results about the preservation and reflection of post-fixed points along pullback.
+Lemma C.14. If the closure operators are lax along an order-preserving pullback f 
+Γêù
+, then f 
+Γêù 
+preserves post-fixed points.
+Proof. Assume h
+B 
+is a post-fixed point of T
+B 
+, i.e., h
+B 
+Γ¬» T
+B 
+(h
+B 
+). By order preservation, f 
+Γêù
+h
+B 
+Γ¬» f 
+Γêù
+T
+B 
+(h
+B 
+). By laxity,
+f 
+Γêù
+T
+B 
+(h
+B 
+) Γ¬» T
+A
+(f 
+Γêù
+h
+B 
+). By transitivity, f 
+Γêù
+h
+B 
+Γ¬» T
+A
+(f 
+Γêù
+h
+B 
+), which means that f 
+Γêù
+h
+B 
+is a post-fixed point of T
+A
+.
+Lemma C.15. If the closure operators are oplax along an order-reflecting pullback f 
+Γêù
+, then f 
+Γêù 
+reflects post-fixed points.
+Proof. Assume f 
+Γêù
+h
+B 
+is a post-fixed point of T
+A
+, i.e., f 
+Γêù
+h
+B 
+Γ¬» T
+A
+(f 
+Γêù
+h
+B 
+). By oplaxity, T
+A
+(f 
+Γêù
+h
+B 
+) Γ¬» f 
+Γêù
+T
+B 
+(h
+B 
+). By
+transitivity, f 
+Γêù
+h
+B 
+Γ¬» f 
+Γêù
+T
+B 
+(h
+B 
+). By order reflection, h
+B 
+Γ¬» T
+B 
+(h
+B 
+), which means that h
+B 
+is a post-fixed point of T
+B 
+.
+Summarizing the above results, we obtain the following theorem.
+Theorem C.16. Given an F -coalgebra homomorphism f : (A, t
+A
+) ΓåÆ (B, t
+B 
+), a lifting ╬╗, and the closure operators T
+A
+and T
+B 
+, we have T
+A 
+Γùª f 
+Γêù 
+Γ¬» f 
+Γêù 
+Γùª T
+B 
+, and
+if the lifting ╬╗ is strict at f , then T
+A 
+Γùª f 
+Γêù 
+= f 
+Γêù 
+Γùª T
+B 
+, and the pullback f 
+Γêù 
+preserves post-fixed points;
+if f 
+n 
+is an epimorphism, then the pullback f 
+Γêù 
+reflects post-fixed points.
+Proof. The oplaxity of the closure along pullback is a direct result of Lemma C.9 and Lemma C.10. The post-fixed point
+preservation is due to Lemmas C.7, C.10 and C.14. The post-fixed point reflection is due to Lemmas C.8 and C.15.
+30
+
+Compositional Behavioral Semantics
+D. Pushforward
+We now introduce the notion of pushforward of bundles, which is the left adjoint of pullback.
+Definition D.1 (Pushforward bundle). A pushforward of n-ary V -bundles along a C-morphism f : A ΓåÆ B is a left adjoint
+f
+Γêù 
+: H
+n
+V 
+A ΓåÆ H
+n
+V 
+B of the pullback f 
+Γêù 
+: H
+n
+V 
+B ΓåÆ H
+n
+V 
+A in Def. C.2,
+H
+n
+V 
+A
+f
+Γêù
+ΓêÆΓåÆ
+ΓèÑ
+ΓåÉΓêÆ
+f 
+Γêù
+H
+n
+V 
+B, (91)
+which satisfies the following adjunction property:
+ΓêÇh
+A 
+: A
+n 
+ΓåÆ V. ΓêÇh
+B 
+: B
+n 
+ΓåÆ V. (f
+Γêù
+h
+A 
+Γ¬» h
+B 
+) Γåö (h
+A 
+Γ¬» f 
+Γêù
+h
+B 
+). (92)
+A
+n 
+B
+n
+V
+f 
+n
+h
+A 
+f
+Γêù
+h
+A
+Γ¬» 
+(93)
+In our pointwise setting, the pushforward bundle can be computed as joins over the fibers of f :
+f
+Γêù 
+: H
+n
+V 
+A ΓåÆ H
+n
+V 
+B
+h
+A 
+7
+ 
+ΓåÆ
+"
+b
+1:n 
+7
+ 
+ΓåÆ Γê¿
+a
+i
+Γêêf 
+ΓêÆ1
+(b
+i
+)
+h
+A
+(a
+1:n
+)
+#
+(94)
+A basic property of pushforward and pullback is given by the following unit and counit equations of the adjunction.
+Lemma D.2 (Unit and counit). Under Def. D.1, for every f : A ΓåÆ B we have:
+id
+H
+n
+V 
+A 
+Γ¬» f 
+Γêù 
+Γùª f
+Γêù
+. (95a)
+ΓêÇh
+A 
+: A
+n 
+ΓåÆ V. h
+A 
+Γ¬» f 
+Γêù
+f
+Γêù
+h
+A
+. (95b)
+f
+Γêù 
+Γùª f 
+Γêù 
+Γ¬» id
+H
+n
+V 
+B 
+. (96a)
+ΓêÇh
+B 
+: B
+n 
+ΓåÆ V. f
+Γêù
+f 
+Γêù
+h
+B 
+Γ¬» h
+B 
+. (96b)
+Proof. Eq. (95) is the unit of the adjunction, obtained by instantiating Eq. (92) with h
+B 
+= f
+Γêù
+h
+A
+; Eq. (96) is the counit of
+the adjunction obtained by instantiating Eq. (92) with h
+A 
+= f 
+Γêù
+h
+B 
+.
+D.1. Pushforward of order
+Similarly to Lemma C.7, we can show that the pushforward is order-preserving.
+Lemma D.3. The pushforward f
+Γêù 
+is order-preserving.
+Proof. Given two bundles h
+A
+, h
+ΓÇ▓
+A 
+: A
+n 
+ΓåÆ V , assume h
+A 
+Γ¬» h
+ΓÇ▓
+A
+. By the unit, h
+A 
+Γ¬» h
+ΓÇ▓
+A 
+Γ¬» f 
+Γêù
+f
+Γêù
+h
+ΓÇ▓
+A
+. By the adjunction, this
+is equivalent to f
+Γêù
+h
+A 
+Γ¬» f
+Γêù
+h
+ΓÇ▓
+A
+, which means that f
+Γêù 
+is order-preserving.
+D.2. Pushforward of pullback
+Lemma D.4. Given an F -coalgebra homomorphism f : (A, t
+A
+) ΓåÆ (B, t
+B 
+), we have
+H
+n
+V 
+F A 
+H
+n
+V 
+F B
+H
+n
+V 
+A 
+H
+n
+V 
+B
+t
+A
+Γêù
+(F f )
+Γêù
+t
+B
+Γêù
+f
+Γêù
+Γ¬» 
+(97a)
+f
+Γêù 
+Γùª t
+A
+Γêù 
+Γ¬» t
+B 
+Γêù 
+Γùª (F f )
+Γêù
+. (97b)
+ΓêÇh
+F A 
+: (F A)
+n 
+ΓåÆ V. f
+Γêù
+t
+A
+Γêù
+h
+F A 
+Γ¬» t
+B 
+Γêù
+(F f )
+Γêù
+h
+F A
+. (97c)
+Proof. By Lemma D.2, we have t
+A
+Γêù 
+Γ¬» t
+A
+Γêù 
+Γùª (F f )
+Γêù 
+Γùª (F f )
+Γêù
+. By Lemma C.9, we have t
+A
+Γêù 
+Γùª (F f )
+Γêù 
+= f 
+Γêù 
+Γùª t
+B 
+Γêù
+. Composing
+them yields t
+A
+Γêù 
+Γ¬» f 
+Γêù 
+Γùª t
+B 
+Γêù 
+Γùª (F f )
+Γêù
+, which is equivalent to f
+Γêù 
+Γùª t
+A
+Γêù 
+Γ¬» t
+B 
+Γêù 
+Γùª (F f )
+Γêù 
+by adjunction.
+31
+
+Compositional Behavioral Semantics
+D.3. Pushforward of lifting
+Lemma D.5. Given an F -coalgebra homomorphism f : (A, t
+A
+) ΓåÆ (B, t
+B 
+) and a lifting ╬╗, we have
+H
+n
+V 
+A H
+n
+V 
+B
+H
+n
+V 
+F A H
+n
+V 
+F B
+╬╗
+A
+f
+Γêù
+╬╗
+B
+(F f )
+Γêù
+Γ¬» 
+(98a)
+(F f )
+Γêù 
+Γùª ╬╗
+A 
+Γ¬» ╬╗
+B 
+Γùª f
+Γêù
+. (98b)
+ΓêÇh
+A 
+: A
+n 
+ΓåÆ V. (F f )
+Γêù
+╬╗
+A
+(h
+A
+) Γ¬» ╬╗
+B 
+(f
+Γêù
+h
+A
+). (98c)
+Proof. By Lemma D.2, we have ╬╗
+A 
+Γ¬» ╬╗
+A 
+Γùª f 
+Γêù 
+Γùª f
+Γêù
+. By Lemma C.10, we have ╬╗
+A 
+Γùª f 
+Γêù 
+Γ¬» (F f )
+Γêù 
+Γùª ╬╗
+B 
+. Composing them
+yields ╬╗
+A 
+Γ¬» (F f )
+Γêù 
+Γùª ╬╗
+B 
+Γùª f
+Γêù
+, which is equivalent to (F f )
+Γêù 
+Γùª ╬╗
+A 
+Γ¬» ╬╗
+B 
+Γùª f
+Γêù 
+by adjunction.
+D.4. Pushforward of closure
+As in Def. C.13, we introduce the notion of laxity and oplaxity along pushforward.
+Definition D.6 (Lax and oplax along pushforward). Given F -coalgebras (A, t
+A
+) and (B, t
+B 
+), a morphism f : A ΓåÆ B, a
+lifting ╬╗ of n-ary bundles, and the closure operators T
+A 
+and T
+B 
+induced by the lifting and the coalgebras, we say that the
+closure operators are lax (resp. oplax) along pushforward f
+Γêù 
+if the following diagram commutes up to Γ¬» (resp. Γ¬░):
+H
+n
+V 
+A H
+n
+V 
+B
+H
+n
+V 
+F A H
+n
+V 
+F B
+H
+n
+V 
+A 
+H
+n
+V 
+B
+╬╗
+A
+f
+Γêù
+╬╗
+B
+t
+A
+Γêù 
+t
+B
+Γêù
+f
+Γêù
+Γ¬» 
+(99a)
+f
+Γêù 
+Γùª T
+A 
+Γ¬» T
+B 
+Γùª f
+Γêù
+. (99b)
+ΓêÇh
+A 
+: A
+n 
+ΓåÆ V. f
+Γêù
+T
+A
+(h
+A
+) Γ¬» T
+B 
+(f
+Γêù
+h
+A
+). (99c)
+We can then establish the following result about the preservation of post-fixed points along pushforward.
+Lemma D.7. If the closure operators are lax along an order-preserving pushforward f
+Γêù
+, then f
+Γêù 
+preserves post-fixed points.
+Proof. Assume h
+A 
+is a post-fixed point of T
+A
+, i.e., h
+A 
+Γ¬» T
+A
+(h
+A
+). By order preservation, f
+Γêù
+h
+A 
+Γ¬» f
+Γêù
+T
+A
+(h
+A
+). By laxity,
+f
+Γêù
+T
+A
+(h
+A
+) Γ¬» T
+B 
+(f
+Γêù
+h
+A
+). By transitivity, f
+Γêù
+h
+A 
+Γ¬» T
+B 
+(f
+Γêù
+h
+A
+), which means that f
+Γêù
+h
+A 
+is a post-fixed point of T
+B 
+.
+The dual statement also holds and is omitted here.
+Finally, we can establish the following theorem summarizing the results on pushforward of closure.
+Theorem D.8. Given an F -coalgebra homomorphism f : (A, t
+A
+) ΓåÆ (B, t
+B 
+), a lifting ╬╗, and the closure operators T
+A 
+and
+T
+B 
+, we have f
+Γêù 
+Γùª T
+A 
+Γ¬» T
+B 
+Γùª f
+Γêù
+, and the pushforward f
+Γêù 
+preserves post-fixed points.
+Proof. The laxity of the closure along pushforward is a direct result of Lemma D.4 and Lemma D.5. The post-fixed point
+preservation is due to Lemmas D.3 and D.7.
+32
+
+Compositional Behavioral Semantics
+E. Proofs
+This appendix restates the main transfer theorems and records short proof sketches that expose the argument structure
+without repeating the detailed category-theoretic proofs. The supporting ingredients are the lifting results in Section B, the
+pullback closure theorem in Section C, and the pushforward closure theorem in Section D. We then include the detailed
+proofs of the Section 4 propositions.
+Theorem 3.12 (Safe verification). If ╧ò : (S, t
+S 
+) ΓåÆ (Z, t
+Z 
+) is a surjective homomorphism, then the pullback ╧ò
+Γêù 
+reflects
+post-fixed points: for any bundle h
+Z 
+: Z
+n 
+ΓåÆ V ,
+(h
+Z 
+Γ¬» T
+Z 
+(h
+Z 
+)) ΓåÉ (╧ò
+Γêù
+h
+Z 
+Γ¬» T
+S 
+(╧ò
+Γêù
+h
+Z 
+)). (21)
+Proof sketch. We first establish the oplaxity of closure along pullback. The pullback-of-pullback identity in Lemma C.9 and
+the pullback-of-lifting inequality in Lemma C.10 give the abstract closure comparison; for the coupling-based probability
+component used in our binary liftings, the needed oplaxity premise is supplied by Proposition B.23. Applied to the encoder
+╧ò, this yields
+T
+S 
+(╧ò
+Γêù
+h
+Z 
+) Γ¬» ╧ò
+Γêù
+T
+Z 
+(h
+Z 
+). (100)
+If ╧ò
+Γêù
+h
+Z 
+Γ¬» T
+S 
+(╧ò
+Γêù
+h
+Z 
+), then by transitivity ╧ò
+Γêù
+h
+Z 
+Γ¬» ╧ò
+Γêù
+T
+Z 
+(h
+Z 
+). Next, surjectivity makes ╧ò
+Γêù 
+order-reflecting by Lemma C.8,
+and Lemma C.15 turns these two facts into reflection of post-fixed points. This is summarized in Theorem C.16, so we
+conclude h
+Z 
+Γ¬» T
+Z 
+(h
+Z 
+).
+Theorem 3.13 (Safe construction). If ╧ò : (S, t
+S 
+) ΓåÆ (Z, t
+Z 
+) is a homomorphism, then the pushforward ╧ò
+Γêù 
+preserves
+post-fixed points: for any bundle h
+S 
+: S
+n 
+ΓåÆ V ,
+(h
+S 
+Γ¬» T
+S 
+(h
+S 
+)) ΓåÆ (╧ò
+Γêù
+h
+S 
+Γ¬» T
+Z 
+(╧ò
+Γêù
+h
+S 
+)). (22)
+Proof sketch. We first establish the laxity of closure along pushforward. The adjunction in Lemma D.2, the pullbackΓÇô
+pushforward interaction in Lemma D.4, and the pushforward-of-lifting inequality in Lemma D.5 together yield
+╧ò
+Γêù
+T
+S 
+(h
+S 
+) Γ¬» T
+Z 
+(╧ò
+Γêù
+h
+S 
+). (101)
+If h
+S 
+Γ¬» T
+S 
+(h
+S 
+), then order preservation of pushforward in Lemma D.3 gives
+╧ò
+Γêù
+h
+S 
+Γ¬» ╧ò
+Γêù
+T
+S 
+(h
+S 
+). (102)
+Combining the two displays and using transitivity yields ╧ò
+Γêù
+h
+S 
+Γ¬» T
+Z 
+(╧ò
+Γêù
+h
+S 
+), and Lemma D.7 identifies this as preservation
+of post-fixed points. This is summarized in Theorem D.8.
+Theorem 3.14 (Relation of logical and quantitative bundles). The zero predicate z : [0, Γê₧] ΓåÆ {Γèñ, ΓèÑ} 
+:= [
+x 7 ΓåÆ (x = 0)]
+maps a quantitative bundle h
+X 
+: X
+n 
+ΓåÆ [0, Γê₧] to a logical bundle z Γùª h
+X 
+: X
+n 
+ΓåÆ {Γèñ, ΓèÑ}. If a quantitative lifting
+╬╗
+[0,Γê₧]
+X 
+and a logical lifting ╬╗
+{Γèñ,ΓèÑ}
+X 
+are constructed with operators in Table 2 such that the zero predicate z is an algebra
+homomorphism between the operators,
+9 
+then
+z Γùª ╬╗
+[0,Γê₧]
+X 
+(h
+X 
+) = ╬╗
+{Γèñ,ΓèÑ}
+X 
+(z Γùª h
+X 
+). (23)
+Proof sketch. This is an instance of commutative lifting in Def. B.26. The assumptions say that the zero predicate z is an
+algebra homomorphism for the three operator building blocks in Table 2, so the combinator, aggregator, and barycenter all
+commute with z. By the morphism-level characterization in Eq. (76b), the induced quantitative and logical liftings therefore
+commute with postcomposition by z. Applying that identity to a bundle h
+X 
+gives
+z Γùª ╬╗
+[0,Γê₧]
+X 
+(h
+X 
+) = ╬╗
+{Γèñ,ΓèÑ}
+X 
+(z Γùª h
+X 
+). (103)
+Thus thresholding the quantitative lifting at zero agrees pointwise with lifting the corresponding logical bundle.
+Proposition 4.1. If f : X ΓåÆ Y is a homomorphism from Γƒ¿t
+X 
+, o
+X 
+Γƒ⌐ to Γƒ¿t
+Y 
+, o
+Y 
+Γƒ⌐, then it is also a homomorphism from
+(Po
+X 
+)
+A 
+Γùª t
+X 
+: X ΓåÆ (PO)
+A 
+to (Po
+Y 
+)
+A 
+Γùª t
+Y 
+: Y ΓåÆ (PO)
+A
+, i.e., ΓêÇx Γêê X. ΓêÇa Γêê A. o
+Y 
+Γêù
+t
+Y 
+(f (x), a) =
+PO 
+o
+X 
+Γêù
+t
+X 
+(x, a).
+Proof. The diagram in Eq. (7a) is equivalent to
+X Y
+(PX)
+A 
+(PY )
+A
+f
+t
+X 
+t
+Y
+(Pf )
+A
+and
+X Y
+O O
+f
+o
+X 
+o
+Y
+id
+O
+(104)
+9
+This means that (i) z Γùª Γèò
+[0,Γê₧] 
+= Γèò
+{Γèñ,ΓèÑ} 
+Γùª (z ├ù z), (ii) z Γùª Γûí
+[0,Γê₧] 
+= Γûí
+{Γèñ,ΓèÑ} 
+Γùª z
+A
+, and (iii) z Γùª ΓèÖ
+[0,Γê₧] 
+= ΓèÖ
+{Γèñ,ΓèÑ} 
+Γùª Pz.
+33
+
+Compositional Behavioral Semantics
+The desired result is immediate from these two diagrams:
+X Y
+(PX)
+A 
+(PY )
+A
+(PO)
+A 
+(PO)
+A
+f
+t
+X 
+t
+Y
+(Pf )
+A
+(Po
+X 
+)
+A 
+(Po
+Y 
+)
+A
+id
+(PO)
+A
+(105)
+Proposition 4.2. A model-irrelevance abstraction in Li et al. (2006) is exactly a coalgebra homomorphism in Def. 2.6.
+Proof. The model-irrelevance abstraction condition can be rewritten as: ker ╧ò ΓåÆ ker(╧ò
+Γêù
+t
+S 
+) Γêº ker o
+S 
+, where the consequent
+is exactly ker(F
+Moore
+╧ò Γùª Γƒ¿t
+S 
+, o
+S 
+Γƒ⌐). Thus, ker ╧ò ΓåÆ ker(F
+Moore
+╧ò Γùª Γƒ¿t
+S 
+, o
+S 
+Γƒ⌐) means that F
+Moore
+╧ò Γùª Γƒ¿t
+S 
+, o
+S 
+Γƒ⌐ : S ΓåÆ F
+Moore
+Z
+factors through ╧ò : S ΓåÆ Z; equivalently, there exists a morphism Γƒ¿t
+Z 
+, o
+Z 
+Γƒ⌐ : Z ΓåÆ F
+Moore
+Z such that F
+Moore
+╧ò Γùª Γƒ¿t
+S 
+, o
+S 
+Γƒ⌐ =
+Γƒ¿t
+Z 
+, o
+Z 
+Γƒ⌐ Γùª ╧ò. This is exactly the coalgebra homomorphism condition for F
+Moore 
+in Eq. (7).
+Proposition 4.3. For an equivalence r : X ├ù X ΓåÆ {Γèñ, ΓèÑ}, let q
+r 
+: X ΓåÆ X/r be its quotient map. For an F -coalgebra
+(X, t
+X 
+), define a monotone operator T
+X 
+on equivalences as follows:
+T
+X 
+(r) := ker(F q
+r 
+Γùª t
+X 
+) = t
+X 
+Γêù 
+ker(F q
+r 
+). (24)
+Then, the quotient map q
+r 
+is a homomorphism if and only if the equivalence relation r is a post-fixed point of T
+X 
+.
+Proof. If r is a post-fixed point of T
+X 
+, then r = ker q
+r 
+ΓåÆ ker(F q
+r 
+Γùª t
+X 
+). This means that F q
+r 
+Γùª t
+X 
+: X ΓåÆ F (X/r) factors
+through q
+r 
+: X ΓåÆ X/r, i.e., there exists a morphism t
+X/r 
+: X/r ΓåÆ F (X/r) such that F q
+r 
+Γùª t
+X 
+= t
+X/r 
+Γùª q
+r
+. This is
+exactly the coalgebra homomorphism condition in Def. 2.6. Conversely, if there exists such a coalgebra structure t
+X/r 
+, then
+F q
+r 
+Γùª t
+X 
+= t
+X/r 
+Γùª q
+r 
+implies that ker q
+r 
+ΓåÆ ker(F q
+r 
+Γùª t
+X 
+), i.e., r is a post-fixed point of T
+X 
+.
+34
+
+Compositional Behavioral Semantics
+F. Discussion
+This section clarifies how several nearby RL constructions sit relative to our framework. Coalgebra homomorphisms
+compare systems of the same type and induce state abstraction. By contrast, interface changes, closed-loop feedback,
+temporal abstraction, and agent memory often change the system type or wire systems together before any abstraction map
+is chosen.
+F.1. Functorial transformations of systems
+We first make explicit the categorical mechanism behind Section 2.3. A natural transformation changes the system type
+uniformly on each carrier, and therefore induces a functor between the corresponding coalgebra categories (Rutten, 2000,
+Theorem 15.1):
+Lemma F.1. Given two endofunctors F, G : C ΓåÆ C on a category C, a natural transformation ╬▒ : F ΓçÆ G induces a
+functor C
+╬▒ 
+: C
+F 
+ΓåÆ C
+G 
+between the corresponding coalgebra categories:
+C
+╬▒ 
+: C
+F 
+ΓåÆ C
+G
+(A, a : A ΓåÆ F A) 7 ΓåÆ (A, ╬▒
+A 
+Γùª a : A 
+a
+ΓêÆΓåÆ F A 
+╬▒
+A
+ΓêÆΓêÆΓåÆ GA)
+f : (A, a) ΓåÆ (B, b) 7 ΓåÆ f : (A, ╬▒
+A 
+Γùª a) ΓåÆ (B, ╬▒
+B 
+Γùª b)
+(106)
+A B
+F A F B
+GA GB
+f
+a 
+b
+F f
+╬▒
+A 
+╬▒
+B
+Gf
+(107)
+However, not all functors between coalgebra categories are induced by natural transformations. Being induced by a natural
+transformation is a strong condition: it forces the carrier to stay the same and the change of structure to be uniform.
+The examples below use this distinction to separate changes of system type from state abstraction. They transform the type
+of system while keeping the carrier fixed, before any state abstraction is added. We proceed from uniform interface changes
+to transformations that involve closed-loop feedback or agent memory.
+F.2. Basic interface transformations
+A simple example is the action translation functor, which changes the input interface of the system by translating actions
+from one set to another:
+Example F.2 (Action translation). An action translation g : A ΓåÆ A
+ΓÇ▓ 
+transforms a system t : S ΓåÆ S
+A
+ΓÇ▓
+into a system
+S
+g 
+Γùª t : S ΓåÆ S
+A
+:
+S S
+A
+ΓÇ▓
+A
+t
+g
+(108)
+A functor between coalgebra categories is given by
+C
+(ΓêÆ)
+A
+ΓÇ▓ 
+ΓåÆ C
+(ΓêÆ)
+A
+(S, t : S ΓåÆ S
+A
+ΓÇ▓
+) 7 ΓåÆ (S, S
+g 
+Γùª t : S ΓåÆ S
+A
+)
+f : (S, t) ΓåÆ (S
+ΓÇ▓
+, t
+ΓÇ▓
+) 7 ΓåÆ f : (S, S
+g 
+Γùª t) ΓåÆ (S
+ΓÇ▓
+, S
+ΓÇ▓
+g 
+Γùª t
+ΓÇ▓
+)
+(109)
+where S
+g 
+: S
+A
+ΓÇ▓
+ΓåÆ S
+A 
+:= (
+ΓêÆ) Γùª g is the precomposition map.
+35
+
+Compositional Behavioral Semantics
+The new system has the same carrier S, but presents a different action interface. When the translated system receives an
+action a Γêê A, it runs the original system with action g(a) Γêê A
+ΓÇ▓
+. Thus the map g can identify several actions of the new
+interface, or leave some actions of the original interface unused. In either case, no states are merged; only the way the
+system consumes actions has changed. Thus action translation changes the input interface uniformly. It is the simplest
+interface adapter that will reappear in the discussion of MDP homomorphisms.
+F.3. Closing the loop with a policy
+Another basic transformation closes an input interface by feeding back an action chosen from the current observation.
+Example F.3 (Closed-loop system). A policy ╧Ç : O ΓåÆ A transforms an open-loop system Γƒ¿t, oΓƒ⌐ : S ΓåÆ S
+A 
+├ù O into a
+closed-loop system p
+╧Ç 
+(t, o) : S ΓåÆ S ├ù O:
+S S
+O A
+O
+o
+t
+╧Ç
+(110)
+A functor between coalgebra categories is given by
+C
+(ΓêÆ)
+A
+├ùO 
+ΓåÆ C
+ΓêÆ├ùO
+(S, Γƒ¿t, oΓƒ⌐ : S ΓåÆ S
+A 
+├ù O) 7 ΓåÆ (S, p
+╧Ç 
+(t, o) : S ΓåÆ S ├ù O)
+f : (S, Γƒ¿t, oΓƒ⌐) ΓåÆ (S
+ΓÇ▓
+, Γƒ¿t
+ΓÇ▓
+, o
+ΓÇ▓
+Γƒ⌐) 7 ΓåÆ f : (S, p
+╧Ç 
+(t, o)) ΓåÆ (S
+ΓÇ▓
+, p
+╧Ç 
+(t
+ΓÇ▓
+, o
+ΓÇ▓
+))
+(111)
+where
+p
+╧Ç 
+(t, o) := S 
+Γƒ¿id
+S 
+,oΓƒ⌐
+ΓêÆΓêÆΓêÆΓêÆΓåÆ S ├ù O 
+id
+S 
+├ùΓƒ¿╧Ç,id
+O 
+Γƒ⌐
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ S ├ù (A ├ù O) 
+Γê╝
+=
+ΓêÆΓåÆ (S ├ù A) ├ù O 
+t├ùid
+O
+ΓêÆΓêÆΓêÆΓêÆΓåÆ S ├ù O, (112)
+= S 
+Γƒ¿t,oΓƒ⌐
+ΓêÆΓêÆΓêÆΓåÆ S
+A 
+├ù O 
+id
+S
+A 
+├ùΓƒ¿╧Ç,id
+O 
+Γƒ⌐
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ S
+A 
+├ù (A ├ù O) 
+Γê╝
+=
+ΓêÆΓåÆ (S
+A 
+├ù A) ├ù O 
+╧╡
+S 
+├ùid
+O
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ S ├ù O, (113)
+and ╧╡
+S 
+: S
+A 
+├ù A ΓåÆ S is the evaluation map.
+This is the construction used in Section 2 to obtain closed-loop systems from open-loop systems and policies. Together,
+action translation and closed-loop feedback give the two ingredients needed for the observation-dependent action translation
+below.
+F.4. State-action abstraction: MDP homomorphism
+One relevant notion in the RL literature is MDP homomorphism (Ravindran & Barto, 2001; 2002), which consists of
+a state map S ΓåÆ S
+ΓÇ▓ 
+together with a state-dependent action map S ├ù A ΓåÆ A
+ΓÇ▓
+. This concept has been used for state-
+action abstraction (Ravindran & Barto, 2003; 2004; Ravindran, 2004; Taylor et al., 2008; van der Pol et al., 2020a;b;
+Rezaei-Shoshtari et al., 2022; Panangaden et al., 2024; Bakirtzis et al., 2025). This is not the same construction as the
+coalgebra homomorphism in Def. 2.6. A coalgebra homomorphism compares systems of the same type, so the input-output
+interface, including the action and observation spaces, remains fixed. An MDP homomorphism combines state abstraction
+with an interface adapter. We separate these two components in this paper: the abstraction map is handled by coalgebra
+homomorphisms, while the action map induces a natural transformation between systems of different types.
+The following example records the interface adapter. It combines the two basic transformations above: as in action translation,
+it changes the action interface; as in closed-loop feedback, the translation can depend on the current output observation.
+When the observation is the full state, this specializes to the state-dependent action maps used in MDP homomorphisms.
+36
+
+Compositional Behavioral Semantics
+Example F.4 (Observation-dependent action translation). An observation-dependent action translation g : O ├ù A ΓåÆ A
+ΓÇ▓
+transforms a system Γƒ¿t, oΓƒ⌐ : S ΓåÆ S
+A
+ΓÇ▓
+├ù O into a system p
+g 
+(t, o) : S ΓåÆ S
+A 
+├ù O:
+S S
+O 
+A
+ΓÇ▓
+O A
+o
+t
+g
+(114)
+A functor between coalgebra categories is given by
+C
+(ΓêÆ)
+A
+ΓÇ▓
+├ùO 
+ΓåÆ C
+(ΓêÆ)
+A
+├ùO
+(S, Γƒ¿t, oΓƒ⌐ : S ΓåÆ S
+A
+ΓÇ▓
+├ù O) 7 ΓåÆ (S, p
+g 
+(t, o) : S ΓåÆ S
+A 
+├ù O)
+f : (S, Γƒ¿t, oΓƒ⌐) ΓåÆ (S
+ΓÇ▓
+, Γƒ¿t
+ΓÇ▓
+, o
+ΓÇ▓
+Γƒ⌐) 7 ΓåÆ f : (S, p
+g 
+(t, o)) ΓåÆ (S
+ΓÇ▓
+, p
+g 
+(t
+ΓÇ▓
+, o
+ΓÇ▓
+))
+(115)
+where
+p
+g 
+(t, o) := S 
+Γƒ¿t,oΓƒ⌐
+ΓêÆΓêÆΓêÆΓåÆ S
+A
+ΓÇ▓
+├ù O
+id
+S
+A
+ΓÇ▓ 
+├ùΓƒ¿g,id
+O 
+Γƒ⌐
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ S
+A
+ΓÇ▓
+├ù (A
+ΓÇ▓
+A 
+├ù O) 
+Γê╝
+=
+ΓêÆΓåÆ (S
+A
+ΓÇ▓
+├ù A
+ΓÇ▓
+A
+) ├ù O 
+Γùª├ùid
+O
+ΓêÆΓêÆΓêÆΓêÆΓåÆ S
+A 
+├ù O, (116)
+and Γùª : S
+A
+ΓÇ▓
+├ù A
+ΓÇ▓
+A 
+ΓåÆ S
+A 
+is the composition map.
+Thus the observation-dependent action translation functor can be read as the interface transformation part of MDP homo-
+morphisms (Ravindran & Barto, 2001; 2002). Combined with a coalgebra homomorphism on the state carrier, it gives the
+two ingredients of state-action abstraction without conflating them.
+Relatedly, since pullback is simply precomposition, given a policy ╧Ç
+Z 
+: Z ΓåÆ A on the representation space Z, we can pull
+it back along the encoder ╧ò : S ΓåÆ Z to obtain a policy ╧ò
+Γêù
+╧Ç
+Z 
+: S ΓåÆ A 
+:=
+ ╧Ç
+Z 
+Γùª ╧ò on the concrete state space S. This
+pullback policy construction has been used in Ravindran & Barto (2001; 2002); Rezaei-Shoshtari et al. (2022). Together
+with a section S ├ù A
+ΓÇ▓ 
+ΓåÆ A (a right inverse of the action map S ├ù A ΓåÆ A
+ΓÇ▓ 
+in the second component), it was referred to by
+Panangaden et al. (2024, Definition 7) as a lifted policy in the context of MDP homomorphism. Note that this ΓÇ£liftingΓÇ¥ is an
+RL term for concretizing abstract actions and is unrelated to the bundle lifting discussed in Section 3.2.
+F.5. State augmentation: forward statistic aggregation
+The previous examples modify how an environment exposes or consumes its interface. We next turn to state augmentation:
+an observation-producing system is paired with a forward statistic state that is updated chronologically from the observations
+it emits.
+Example F.5 (Forward statistic aggregation). Let M be a set of auxiliary statistic states. A statistic update map Γû╖ :
+O ├ù M ΓåÆ M updates such a statistic state from a new observation and transforms a system Γƒ¿t, oΓƒ⌐ : S ΓåÆ S ├ù O into an
+augmented system p(t, o, Γû╖) : S ├ù M ΓåÆ S ├ù M :
+S S
+O
+M M
+o
+t
+Γû╖
+(117)
+37
+
+Compositional Behavioral Semantics
+A bifunctor between coalgebra categories is given by
+C
+ΓêÆ├ùO 
+├ù C
+(ΓêÆ)
+O 
+ΓåÆ C
+id
+C
+(S, Γƒ¿t, oΓƒ⌐ : S ΓåÆ S ├ù O) (M, Γû╖ : M ΓåÆ M 
+O 
+) 7 ΓåÆ (S ├ù M, p(t, o, Γû╖) : S ├ù M ΓåÆ S ├ù M )
+f : (S, Γƒ¿t, oΓƒ⌐) ΓåÆ (S
+ΓÇ▓
+, Γƒ¿t
+ΓÇ▓
+, o
+ΓÇ▓
+Γƒ⌐) f
+Γû╖ 
+: (M, Γû╖) ΓåÆ (M 
+ΓÇ▓
+, Γû╖
+ΓÇ▓
+) 7 ΓåÆ f ├ù f
+Γû╖ 
+: (S ├ù M, p(t, o, Γû╖)) ΓåÆ (S
+ΓÇ▓ 
+├ù M 
+ΓÇ▓
+, p(t
+ΓÇ▓
+, o
+ΓÇ▓
+, Γû╖
+ΓÇ▓
+))
+(118)
+where
+p(t, o, Γû╖) := S ├ù M 
+Γƒ¿t,oΓƒ⌐├ùid
+M
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ (S ├ù O) ├ù M 
+Γê╝
+=
+ΓêÆΓåÆ S ├ù (O ├ù M ) 
+id
+S 
+├ùΓû╖
+ΓêÆΓêÆΓêÆΓêÆΓåÆ S ├ù M, (119)
+= S ├ù M 
+Γƒ¿t,oΓƒ⌐├ùΓû╖
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ (S ├ù O) ├ù M 
+O 
+Γê╝
+=
+ΓêÆΓåÆ S ├ù (M 
+O 
+├ù O) 
+id
+S 
+├ù╧╡
+O
+ΓêÆΓêÆΓêÆΓêÆΓêÆΓåÆ S ├ù M, (120)
+and ╧╡
+O 
+: M 
+O 
+├ù O ΓåÆ M is the evaluation map.
+This forward statistic aggregation functor combines two systems: one that produces observations and one that updates a
+statistic from them. The observation may contain more information than this statistic update needs; any extraction of the
+update-relevant part is left implicit in Γû╖. Unlike the backward reward-aggregation closure in Example 3.4, this is a forward,
+chronological construction: it augments the carrier from S to S ├ù M and updates the second component along the generated
+observation stream. Examples include belief-state filters in POMDPs (Kaelbling et al., 1998), predictive state representations
+(Littman & Sutton, 2001; Singh et al., 2004), temporal monitors and reward machines (Camacho et al., 2019; Icarte et al.,
+2018; 2022), and budget or safety-accounting statistics (Altman, 1999; Wachi et al., 2024). In all of these cases, the statistic
+records information about the observation history, but it does not feed actions back into the environment in this construction.
+F.6. Stateful agent
+Forward statistic aggregation already carries an auxiliary statistic state, but that state is passive with respect to the environment
+input: it receives observations and does not choose actions. A stateful agent uses memory in both directions: observations
+update the memory, and the memory produces future actions, as shown below (cf. Fig. 1):
+S S
+O A
+M M
+t
+o
+Γû╖
+╧Ç
+stateful environment
+stateful agent
+(121)
+The environment carries state S, evolves according to the selected action, and emits observations in O. The agent carries
+memory M , updates that memory from each observation, and uses the updated memory to choose future actions. This
+makes the agent state an explicit part of the closed-loop system rather than an implicit implementation detail of the policy.
+In classical finite-state controller architectures, this move corresponds to the need for non-reactive policies, reducing the
+problem to learning finite-state automata (Meuleau et al., 1999); see also Amato et al. (2010) for variations using Mealy
+rather than Moore automata, and Koul et al. (2019) for implementations using RNNs. Belief states in POMDPs (Kaelbling
+et al., 1998) provide a different, yet consistent view, where these memory states correspond to beliefs about environment
+states and are updated by Bayesian filtering. Predictive state representations (Littman & Sutton, 2001) go further by making
+no explicit assumptions about the environment state space. They generate memory states and transitions by compressing
+finite histories of action-observation pairs, a process that can be seen as approximating causal states and their transitions,
+giving ╧╡-transducers of bi-infinite stochastic channels (Rosas et al., 2025). This aligns with the critique of the ΓÇ£environment
+spotlightΓÇ¥ in Abel et al. (2024): if the formal model only exposes the environment state, then agent state and adaptation are
+easy to hide inside the policy.
+Note that this differs from forward statistic aggregation, where the observation-producing system feeds a separate statistic
+38
+
+Compositional Behavioral Semantics
+update, giving a one-way construction that augments the carrier with auxiliary history. In a stateful agent, the memory is not
+only a record of past observations: it also determines future actions, and those actions affect the future environment state and
+future observations. Thus the relevant closed system contains both environment state and agent memory, and abstractions
+may need to preserve behavior that depends on their interaction. This issue appears, for instance, in bisimulations for MDPs,
+which often require rewards (Givan et al., 2003; Ravindran & Barto, 2003; 2004; Ravindran, 2004; Taylor et al., 2008) or
+value (Givan et al., 2003; Li et al., 2006) to be preserved so that the same actions or policies are produced. It also appears for
+POMDPs, which are either transformed into a belief MDP first and then coarse grained using standard MDP bisimulations
+(Castro et al., 2009), or coarse grained directly with extensions of MDP bisimulations that preserve rewards (Rosas et al.,
+2025). These treatments, however, remain mostly feed-forward, in the sense that they simply package properties of the
+environment into an abstraction for an agent to use under certain constraints. In this sense, the reciprocal feedback described
+above is not captured by the one-way functorial construction used for forward statistic aggregation. A fully categorical
+treatment of this wiring would likely require a more general formalism, such as categorical systems theory with wiring
+diagrams, lenses, or optics where the outputs of each component can be connected to the inputs of the other, and a double
+categorical treatment that generalizes natural transformations to squares, or 2-cells; see for instance (Myers, 2023; Capucci,
+2025; Libkind & Myers, 2025). We leave that extension to future work.
+F.7. Temporal abstraction: hierarchical reinforcement learning and options
+The classical options framework formalizes temporal abstraction by adding temporally extended courses of action to a
+primitive MDP (Sutton et al., 1999; Precup, 2000). An option is defined by a triple: the states where the option can be
+initiated, the intra-option policy over primitive actions, and the termination condition (Sutton et al., 1999, Section 2). An
+option can be selected only at states in its initiation set. Once selected, it persists across primitive time steps. The intra-option
+policy chooses primitive actions, the environment evolves, and after each new state or observation the termination condition,
+the agent decides whether control remains with the same option or returns to a policy over options.
+In our framework, the active option can be treated as a part of an agent state. Thus options fit the stateful-agent picture above
+by specializing the agent memory M to a set of option indices I, as shown below:
+S S
+O A
+I I
+t
+o
+Γû╖
+╧Ç
+stateful environment
+agent with options
+(122)
+Following the index-based formulation (Klissarov et al., 2025), the policy becomes an intra-option policy ╧Ç : S ├ù I ΓåÆ PA,
+while the update map Γû╖ : O ├ù I ΓåÆ I summarizes how options terminate and are selected:
+o Γû╖ i 
+:=
+(
+a new option index if option i terminates given observation o,
+option i otherwise. 
+(123)
+This option-selection rule may itself be learned, so it can be a part of the agent rather than part of the environment dynamics.
+When observations are full states, this recovers the usual Markov option formulation. With richer histories, it matches the
+semi-Markov generalization developed by Precup (2000).
+The essential point is that the option index is internal control state that indexes a subpolicy. Fixing i gives the primitive
+policy ╧Ç(ΓêÆ, i) until the update switches to another index. This is the same mechanism used by the thought states of Hanna &
+Corrado (2025): the internal state selects which state-dependent policy is currently executed, while changes to that internal
+state do not directly change the environment state. The macro-action or SMDP view is therefore a derived, temporally
+aggregated description of this closed-loop execution. One runs the primitive system until the active option terminates, then
+records the resulting state, elapsed duration, and accumulated reward. SubMDP and hierarchy-decomposition methods are
+39
+
+Compositional Behavioral Semantics
+closely related and pursue the same temporal abstraction direction by exposing regions, exits, or other environment structure
+(Hengst, 2002; Wen et al., 2020). We leave further investigation of the connections between state abstraction and temporal
+abstraction to future work.
+40

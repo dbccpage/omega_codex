@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.01246",
+    "title": "Augmenting Rewrite Rule Sets via Knuth-Bendix Completion",
+    "abstract": "Equality Saturation (EqSat) is a powerful technique for program optimization, systematically exploring the search space of candidate programs to overcome the phase ordering problem.\nHowever, the feasibility and performance of EqSat rely heavily on the specific rewrite rules used to derive equivalent programs. These rule sets are typically handcrafted, requiring extensive domain expertise and carrying the risk of missing valuable transformations.\nIn this work, we evaluate Knuth-Bendix Completion (KBC) as a method for automatically generating and augmenting rewrite rules for EqSat. Our experiments show faster optimization as well as reaching better terms with previously missed optimizations.",
+    "publicationDate": "2026-10-01T07:42:47.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...enting rewrite rules for EqSat. Our experiments show faster optimization as well as reaching better\nterms with previously missed optimizations.\n1 Introduction\nOptimizing compilers rely heavily on prog..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...if they can uncover\npreviously missed optimizations. Second, we evaluate them using a custom greedy rewriting engine,\nwhich trades the exhaustive exploration of EqSat for compile time and memory effic..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.24883",
+    "title": "The Gilbert-Howie groups H(9,4) and H(9,7) are finite",
+    "abstract": "Among the 9579 group presentations whose relators have total length 11, exactly two resist routine methods: G_7 = &lt; a, b | a^3, a b a b^3 a^-1 b^-1 &gt; and G_4 = &lt; a, b | a^3, a b a b^-3 a^-1 b^-1 &gt;. We show that both are finite, of orders 333 and 86184. They are the extensions, by the shift of order 9, of the two Gilbert-Howie groups whose structure was left undetermined by Chinyere and Williams, and so H(9,7) is cyclic of order 37 and H(9,4) is isomorphic to Z_19 x PSL(2,8). For G_7 the proof is one derived relator and a coset enumeration. For G_4 it has four steps: an element t satisfies t^3 = 1; it has at most 28 conjugates, all of which commute; modulo t the group has order 86184, by a large Knuth-Bendix completion (about 1.8 x 10^8 rules); and t = 1, by a calculation in F_3^28. The argument uses only elementary group theory, and both the derivation of the decisive relator of G_4 from its two defining relators and the order of G_4 have been checked by a program whose soundness is proved in Lean 4. The proof for G_4 was found by the author working with an AI system, Claude Fable 5.2. The key steps of the argument, the software and the first draft of this paper are the system's; the direction of the search, the editing and review, and the responsibility for correctness are the author's.",
+    "publicationDate": "2026-12-15T17:00:01.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...e extensions, by the\nshift of order 9, of the two Gilbert–Howie groups whose structure was left undetermined by\nChinyere and Williams, and so H(9, 7) \n∼\n= \nZ\n37 \nand H(9, 4) \n∼\n= \nZ\n19 \n× PSL(2, 8). F..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...st 28 conjugates, all of which commute; modulo t the group\nhas order 86184, by a large Knuth–Bendix completion (about 1.8 × 10\n8 \nrules); and t = 1,\nby a calculation in F\n28\n3 \n. The argument uses onl..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.34596",
+    "title": "Higher rewriting for strong linearly distributive coherence",
+    "abstract": "Rewriting is a computational method to solve word problems: deciding whether two compound expressions, or words, are equivalent with respect to a set of identities. Higher rewriting generalizes rewriting to higher-dimensional words, or cells, in higher categories.\nFollowing Guiraud and Malbos, we use higher rewriting to generalize Mac Lane's coherence theorem. Our result concerns strong linearly distributive categories: categories equipped with two unital tensor products related by invertible distributors. We show that in a strong linearly distributive category every formal diagram commutes.",
+    "publicationDate": "2026-11-25T15:56:35.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ries 3\n3. The 3-computad \nLD 4\n4. Computads as higher rewrite systems 6\n5. Convergence of LD 9\n5.1. Termination 9\n5.2. Confluence 10\n6. Strong linearly distributive coherence 13\nReferences 16\n1. Intro..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "HIGHER REWRITING FOR\nSTRONG LINEARLY DISTRIBUTIVE COHERENCE\nMAX DEMIRDILEK, CHRISTIAN REIHER, CHRISTOPH SCHWEIGERT\nAbstract. Rewriting is a computational method to solve word problems: deciding whethe..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.11946",
+    "title": "Equivalence of a $(q,t)$-RSK and a $(q,t)$-Bender--Knuth involution",
+    "abstract": "The Bender--Knuth and Lascoux--Schützenberger involutions are closely related to row- an column-insertion RSK respectively in the sense that one can be used to define the other and vice-versa. While the first is known to some experts, the second relation is, to our knowledge, new. We extend this relation under mild assumptions to anticipated lifts of these correspondences for Macdonald polynomials. Finally, we apply it to the recently introduced $q$RS$t$ for words to obtain a partial $(q,t)$-Bender--Knuth involution.",
+    "publicationDate": "2026-12-07T19:08:10.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 5,
+        "snippet": "...ric group. Afterwards, Littlewood and Richardson [13] introduced a formula\nfor these polynomials in terms of semistandard Young tableaux. Since we are interested\nin studying the combinatorial properti..."
+      },
+      {
+        "pageNumber": 6,
+        "snippet": "...orem 2.1 and compute\ns\n(2,1)\n(x\n3\n) using up operators. To ease the notation, we use dots · · · for terms that cannot\nappear in the final expression of s\n(2,1)\n(x\n3\n).\nU\nx\n3 \nU\nx\n2 \nU\nx\n1 \n∅ = U\nx\n3 \n..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "cs/0207068",
+    "title": "Knuth-Bendix constraint solving is NP-complete",
+    "abstract": "We show the NP-completeness of the existential theory of term algebras with the Knuth-Bendix order by giving a nondeterministic polynomial-time algorithm for solving Knuth-Bendix ordering constraints.",
+    "publicationDate": "2002-07-17T18:34:45.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ov}@cs.man.ac.uk\nNovember 9, 2018\nAbstract\nWe show the NP-completeness of the existential theory of term algebras with the Knuth-\nBendix order by giving a nondeterministic polynomial-time algorithm fo..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...Introduction\nSolving ordering constraints in term algebras with various reduction orders is used in rewriting\nto prove termination of recursive definitions and in automated deduction to prune the sear..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1012.3547",
+    "title": "Knuth-Bendix algorithm and the conjugacy problems in monoids",
+    "abstract": "We present an algorithmic approach to the conjugacy problems in monoids, using rewriting systems. We extend the classical theory of rewriting developed by Knuth and Bendix to a rewriting that takes into account the cyclic conjugates.",
+    "publicationDate": "2010-12-16T10:03:48.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...e Chouraqui\nAbstract\nWe present an algorithmic approach to the conjugacy problems in\nmonoids, using rewriting systems. We extend the classical theory of\nrewriting developed by Knuth and Bendix to a re..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:1012.3547v1 [math.GR] 16 Dec 2010\n \nKnuth-Bendix algorithm and the conjugacy\nproblems in monoids\nFabienne Chouraqui\nAbstract\nWe present an algorithmic approach to the conjugacy problems in\nmonoi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.37976",
+    "title": "A mechanized counterexample to Lemma 64 of the Kahrs and Smith proof that non-$ω$-overlapping term rewriting systems have unique normal forms, and its implications for automated provers",
+    "abstract": "Lemma 64 of Kahrs and Smith has a three-term counterexample in which a complete targeted proof graph misses the root equation $d(c)\\Downarrow_A c$. On $A=\\{c,d(c),d(d(c))\\}$, the rule $d(x)\\to x$ takes $d(c)$ to $c$ in one step. Both $d$-terms have $d(d(c))$ as their target. The graph has one parent edge, $d(c)\\mapsto d(d(c))$, so $c$ is alone in its class. In \"Non-$\\omega$-Overlapping TRSs are UN\" (FSCD 2016), the lemma says that every complete targeted proof graph represents all of $\\Downarrow_A$ if $\\Downarrow_A$ is a consistency invariant. Here $\\Downarrow_A$ is a consistency invariant and contains all nine ordered pairs. The graph represents five. With $d(c)$ as target, the chain $d(d(c))\\mapsto d(c)\\mapsto c$ represents all nine. The induction in the published proof needs the missing pair itself, in reverse order. One Lean theorem checks every hypothesis of the lemma and the failure of its conclusion using only the core library. This invalidates the published proof of Problem 79 on the Rewriting Techniques and Applications (RTA) list. The example does not decide whether every non-$\\omega$-overlapping term rewriting system has unique normal forms. CSI and ACP use that assertion as a test. In ACP 0.74 the test is on by default. A YES based on this test still depends on the assertion.",
+    "publicationDate": "2026-10-10T11:20:46.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A mechanized counterexample to Lemma 64 of the Kahrs and\nSmith proof that non-ω-overlapping term rewriting systems have\nunique normal forms, and its implications for automated provers\nMoses Rahnama\nMi..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "A mechanized counterexample to Lemma 64 of the Kahrs and\nSmith proof that non-ω-overlapping term rewriting systems have\nunique normal forms, and its implications for automated provers\nMoses Rahnama\nMi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1905.00129",
+    "title": "Knuth-Bendix Completion Algorithm and Shuffle Algebras For Compiling NISQ Circuits",
+    "abstract": "Compiling quantum circuits lends itself to an elegant formulation in the language of rewriting systems on non commutative polynomial algebras $\\mathbb Q\\langle X\\rangle$. The alphabet $X$ is the set of the allowed hardware 2-qubit gates. The set of gates that we wish to implement from $X$ are elements of a free monoid $X^*$ (obtained by concatenating the letters of $X$). In this setting, compiling an idealized gate is equivalent to computing its unique normal form with respect to the rewriting system $\\mathcal R\\subset \\mathbb Q\\langle X\\rangle$ that encodes the hardware constraints and capabilities. This system $\\mathcal R$ is generated using two different mechanisms: 1) using the Knuth-Bendix completion algorithm on the algebra $\\mathbb Q\\langle X\\rangle$, and 2) using the Buchberger algorithm on the shuffle algebra $\\mathbb Q[L]$ where $L$ is the set of Lyndon words on $X$.",
+    "publicationDate": "2019-04-30T23:03:55.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... 2019\nAbstract\nCompiling quantum circuits lends itself to an elegant formulation in\nthe language of rewriting systems on non commutative polynomial alge-\nbras Q〈X〉. The alphabet X is the set of the al..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Knuth-Bendix Completion Algorithm and\nShuffle Algebras For Compiling NISQ Circuits\nRaouf Dridi\n∗\n, Hedayat Alghassi\n†\n, Sridhar Tayur\n‡\nQuantum Computing Group\nTepper School of Business\nCarnegie Mello..."
+      }
+    ]
+  }
+]

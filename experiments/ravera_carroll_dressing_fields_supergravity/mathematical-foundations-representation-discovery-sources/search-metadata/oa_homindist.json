@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2610.07927",
+    "title": "Topological and Geometric Perspectives on Homomorphism Indistinguishability",
+    "abstract": "Two graphs $G$ and $H$ are homomorphism indistinguishable over a graph class $\\mathcal{F}$ if, for every graph $F \\in \\mathcal{F}$, the number of homomorphisms from $F$ to $G$ is equal to the number of homomorphisms from $F$ to $H$. Lovász (Acta Mathematica Academiae Scientiarum Hungarica, 1967) showed that two graphs are isomorphic if, and only if, they are homomorphism indistinguishable over all graphs. Subsequently, homomorphism indistinguishability relations of a long list of natural graph classes have been equated with natural graph isomorphism relaxations. Given the wealth of such results, Atserias, Kolaitis, & Wu (LICS 2021) asked for an axiomatic characterisation of homomorphism indistinguishability relations. By exhibiting topological and geometric structure associated with homomorphism indistinguishability, we derive such an axiomatic characterisation. Here, a central ingredient is a novel characterisation of graph parameters of the form $\\hom(F, \\star)$ for some graph $F$ alternative to a previous result of Lovász & Schrijver (JCTA 2010). Moreover, we investigate the topology of homomorphism indistinguishability and discuss repercussions for the Ulam--Kelly Reconstruction Conjecture.",
+    "publicationDate": "2026-10-06",
+    "citations": 2
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.lics.2026.75",
+    "title": "Distinguishing Graphs by Counting Homomorphisms from Sparse Graphs",
+    "abstract": "Lovász (1967) showed that two graphs $G$ and $H$ are isomorphic if, and only if, they are homomorphism indistinguishable over all graphs, i.e., $G$ and $H$ admit the same number of number of homomorphisms from every graph $F$. Subsequently, a substantial line of work studied homomorphism indistinguishability over restricted graph classes. For example, homomorphism indistinguishability over minor-closed graph classes $\\mathcal{F}$ such as the class of planar graphs, the class of graphs of treewidth $\\leq k$, pathwidth $\\leq k$, or treedepth $\\leq k$, was shown to be equivalent to quantum isomorphism and equivalences with respect to counting logic fragments, respectively. Via such characterisations, the distinguishing power of e.g. logical or quantum graph isomorphism relaxations can be studied with graph-theoretic means. In this vein, Roberson (2022) conjectured that homomorphism indistinguishability over every graph class excluding some minor is not the same as isomorphism. We prove this conjecture for all vortex-free graph classes. In particular, homomorphism indistinguishability over graphs of bounded Euler genus is not the same as isomorphism. As a negative result, we show that Roberson's conjecture fails when generalised to graph classes excluding a topological minor. Furthermore, we show homomorphism distinguishing closedness for several graph classes including all topological-minor-closed and union-closed classes of forests, and show that homomorphism indistinguishability over graphs of genus $\\leq g$ (and other parameters) forms a strict hierarchy.",
+    "publicationDate": "2026-01-01",
+    "citations": 14
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.jctb.2026.07.003",
+    "title": "Oddomorphisms and homomorphism indistinguishability over graphs of bounded degree",
+    "abstract": "We introduce (weak) oddomorphisms of graphs which are homomorphisms with additional constraints based on parity. These maps turn out to have interesting properties (e.g., they preserve planarity), particularly in relation to homomorphism indistinguishability. Graphs G and H are homomorphism indistinguishable over a family F if hom ⁡ ( F , G ) = hom ⁡ ( F , H ) for all F ∈ F , where hom ⁡ ( F , G ) is the number of homomorphisms from F to G . A classical result of Lovász says that isomorphism is equivalent to homomorphism indistinguishability over the class of all graphs. In recent years it has been shown that many homomorphism indistinguishability relations have natural algebraic and/or logical formulations. Currently, much research in this area is focused on finding such reformulations. We aim to broaden the scope of current research on homomorphism indistinguishability by introducing new concepts/constructions and proposing several conjectures/questions. In particular, we conjecture that every family closed under disjoint unions and minors gives rise to a distinct homomorphism indistinguishability relation. We also show that if F is a family of graphs closed under disjoint unions, restrictions to connected components, and weak oddomorphisms, then F satisfies a certain maximality or closure property: homomorphism indistinguishability over F of G and H does not imply hom ⁡ ( F , G ) = hom ⁡ ( F , H ) for any F ∉ F . This allows us to answer a question raised over ten years ago, showing that homomorphism indistinguishability over graphs of bounded degree is not equivalent to isomorphism.",
+    "publicationDate": "2026-07-24",
+    "citations": 52
+  },
+  {
+    "source": "openalex",
+    "id": "10.46298/theoretics.24.20",
+    "title": "Lasserre Hierarchy for Graph Isomorphism and Homomorphism Indistinguishability",
+    "abstract": "We show that feasibility of the $t^\\text{th}$ level of the Lasserre semidefinite programming hierarchy for graph isomorphism can be expressed as a homomorphism indistinguishability relation. In other words, we define a class $\\mathcal{L}_t$ of graphs such that graphs $G$ and $H$ are not distinguished by the $t^\\text{th}$ level of the Lasserre hierarchy if and only if they admit the same number of homomorphisms from any graph in $\\mathcal{L}_t$. By analysing the treewidth of graphs in $\\mathcal{L}_t$, we prove that the $3t^\\text{th}$ level of Sherali--Adams linear programming hierarchy is as strong as the $t^\\text{th}$ level of Lasserre. Moreover, we show that this is best possible in the sense that $3t$ cannot be lowered to $3t-1$ for any $t$. The same result holds for the Lasserre hierarchy with non-negativity constraints, which we similarly characterise in terms of homomorphism indistinguishability over a family $\\mathcal{L}_t^+$ of graphs. Additionally, we give characterisations of level-$t$ Lasserre with non-negativity constraints in terms of logical equivalence and via a graph colouring algorithm akin to the Weisfeiler--Leman algorithm. This provides a polynomial time algorithm for determining if two given graphs are distinguished by the $t^\\text{th}$ level of the Lasserre hierarchy with non-negativity constraints.",
+    "publicationDate": "2024-09-02",
+    "citations": 19
+  },
+  {
+    "source": "openalex",
+    "id": "10.18154/rwth-2024-08306",
+    "title": "Lasserre Hierarchy for Graph Isomorphism and Homomorphism Indistinguishability",
+    "abstract": "We show that feasibility of the $t^\\text{th}$ level of the Lasserre semidefinite programming hierarchy for graph isomorphism can be expressed as a homomorphism indistinguishability relation. In other words, we define a class $\\mathcal{L}_t$ of graphs such that graphs $G$ and $H$ are not distinguished by the $t^\\text{th}$ level of the Lasserre hierarchy if and only if they admit the same number of homomorphisms from any graph in $\\mathcal{L}_t$. By analysing the treewidth of graphs in $\\mathcal{L}_t$, we prove that the $3t^\\text{th}$ level of Sherali--Adams linear programming hierarchy is as strong as the $t^\\text{th}$ level of Lasserre. Moreover, we show that this is best possible in the sense that $3t$ cannot be lowered to $3t-1$ for any $t$. The same result holds for the Lasserre hierarchy with non-negativity constraints, which we similarly characterise in terms of homomorphism indistinguishability over a family $\\mathcal{L}_t^+$ of graphs. Additionally, we give characterisations of level-$t$ Lasserre with non-negativity constraints in terms of logical equivalence and via a graph colouring algorithm akin to the Weisfeiler--Leman algorithm. This provides a polynomial time algorithm for determining if two given graphs are distinguished by the $t^\\text{th}$ level of the Lasserre hierarchy with non-negativity constraints.",
+    "publicationDate": "2023-01-01",
+    "citations": 13
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.icalp.2024.152",
+    "title": "On Homomorphism Indistinguishability and Hypertree Depth",
+    "abstract": "$GC^k$ is a logic introduced by Scheidt and Schweikardt (2023) to express properties of hypergraphs. It is similar to first-order logic with counting quantifiers ($C$) adapted to the hypergraph setting. It has distinct sets of variables for vertices and for hyperedges and requires vertex variables to be guarded by hyperedge variables on every quantification. We prove that two hypergraphs $G$, $H$ satisfy the same sentences in the logic $GC^k$ with guard depth at most $k$ if, and only if, they are homomorphism indistinguishable over the class of hypergraphs of strict hypertree depth at most $k$. This lifts the analogous result for tree depth $\\leq k$ and sentences of first-order logic with counting quantifiers of quantifier rank at most $k$ due to Grohe (2020) from graphs to hypergraphs. The guard depth of a formula is the quantifier rank with respect to hyperedge variables, and strict hypertree depth is a restriction of hypertree depth as defined by Adler, Gavenčiak and Klimošová (2012). To justify this restriction, we show that for every $H$, the strict hypertree depth of $H$ is at most 1 larger than its hypertree depth, and we give additional evidence that strict hypertree depth can be viewed as a reasonable generalisation of tree depth for hypergraphs.",
+    "publicationDate": "2024-01-01",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.mfcs.2023.82",
+    "title": "Logical Equivalences, Homomorphism Indistinguishability, and Forbidden Minors",
+    "abstract": "Two graphs G and H are homomorphism indistinguishable over a class of graphs ℱ if for all graphs F ∈ ℱ the number of homomorphisms from F to G is equal to the number of homomorphisms from F to H. Many natural equivalence relations comparing graphs such as (quantum) isomorphism, spectral, and logical equivalences can be characterised as homomorphism indistinguishability relations over certain graph classes. Abstracting from the wealth of such instances, we show in this paper that equivalences w.r.t. any self-complementarity logic admitting a characterisation as homomorphism indistinguishability relation can be characterised by homomorphism indistinguishability over a minor-closed graph class. Self-complementarity is a mild property satisfied by most well-studied logics. This result follows from a correspondence between closure properties of a graph class and preservation properties of its homomorphism indistinguishability relation. Furthermore, we classify all graph classes which are in a sense finite (essentially profinite) and satisfy the maximality condition of being homomorphism distinguishing closed, i.e. adding any graph to the class strictly refines its homomorphism indistinguishability relation. Thereby, we answer various questions raised by Roberson (2022) on general properties of the homomorphism distinguishing closure.",
+    "publicationDate": "2023-01-01",
+    "citations": 16
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.ic.2024.105224",
+    "title": "Logical equivalences, homomorphism indistinguishability, and forbidden minors",
+    "abstract": "Two graphs G and H are homomorphism indistinguishable over a graph class F if for all graphs F ∈ F the number of homomorphisms from F to G is equal to the number of homomorphisms from F to H . Many graph isomorphism relaxations such as (quantum) isomorphism, spectral, and logical equivalences can be characterised as homomorphism indistinguishability relations over certain graph classes. Abstracting from the wealth of such instances, we show in this paper that equivalences w.r.t. any self-complementarity logic admitting a characterisation as homomorphism indistinguishability relation can be characterised by homomorphism indistinguishability over a minor-closed graph class. Self-complementarity is a mild property satisfied by most well-studied logics. Furthermore, we classify all graph classes which are in a sense finite and satisfy the maximality condition of being homomorphism distinguishing closed , i.e. adding any graph to the class strictly refines its homomorphism indistinguishability relation. Thereby, we answer various questions raised by Roberson (2022) on properties of the homomorphism distinguishing closure.",
+    "publicationDate": "2024-09-10",
+    "citations": 17
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2607.07934",
+    "title": "Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler--Leman and Hypertree Width",
+    "abstract": "The Weisfeiler--Leman (WL) algorithm is one of the most influential heuristics for the graph isomorphism problem. The expressive power of WL has been extensively studied in the contexts of descriptive complexity, logics, graph neural networks, and the theory of homomorphism indistinguishabily. Notably, two graphs are indistinguishable by the $k$-dimensional WL algorithm if and only if they are indistinguishable by homomorphism-counts from graphs of treewidth at most $k$. An intrinsic question is to find a natural version of the WL algorithm for relational structures of higher arity admitting an equivalent characterisation via homomorphism indistinguishability along bounded generalised hypertree width (GHW). Scheidt and Schweikardt solved this for $k=1$ by defining the RCR algorithm and showing indistinguishability from $α$-acyclic structures. In this work, we resolve this for all $k\\ge1$: we develop a $k$-dimensional version of RCR ($k$-RCR for short) and show that two structures $\\mathcal A$ and $\\mathcal B$ are indistinguishable by $k$-RCR if and only if they have the same number of homomorphisms from all structures $\\mathcal C$ of generalised hypertreewidth at most $k$. Furthermore, we show that on a structure $\\mathcal A$ over a fixed signature, with $\\mathsf{ghw}(\\mathcal{A})\\leq k$, $k$-RCR runs in $O(\\|\\mathcal A\\|^k\\cdot\\log(\\|\\mathcal A\\|))$, where $\\|\\mathcal A\\|$ is the number of all tuples that appear in the relations of $\\mathcal A$.",
+    "publicationDate": "2026-07-08",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2005.01214",
+    "title": "Graph Homomorphism Convolution",
+    "abstract": "In this paper, we study the graph classification problem from the graph homomorphism perspective. We consider the homomorphisms from $F$ to $G$, where $G$ is a graph of interest (e.g. molecules or social networks) and $F$ belongs to some family of graphs (e.g. paths or non-isomorphic trees). We show that graph homomorphism numbers provide a natural invariant (isomorphism invariant and $\\mathcal{F}$-invariant) embedding maps which can be used for graph classification. Viewing the expressive power of a graph classifier by the $\\mathcal{F}$-indistinguishable concept, we prove the universality property of graph homomorphism vectors in approximating $\\mathcal{F}$-invariant functions. In practice, by choosing $\\mathcal{F}$ whose elements have bounded tree-width, we show that the homomorphism method is efficient compared with other methods.",
+    "publicationDate": "2020-11-21",
+    "citations": 11
+  }
+]

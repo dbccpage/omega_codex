@@ -1,0 +1,4466 @@
+alphaXiv: https://www.alphaxiv.org/abs/2603.20396
+GitHub: https://github.com/MuneeswariS1991/BRISQUE-No--Reference-
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS
+VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+Abstract. Human mathematics (HM), the mathematics humans discover and value, is a vanishingly
+small subset of formal mathematics (FM), the totality of all valid deductions. We argue that HM
+is distinguished by its compressibility through hierarchically nested definitions and theorems. We
+model this compression with monoids. A deduction is a string of primitive symbols. A definition or
+theorem is a named substring, a macro, whose use shortens the string. In the free abelian monoid 𝐴
+𝑛
+,
+a sparse set of macros compresses every element exponentially, while in the free monoid 𝐹
+𝑛
+, macros
+compress little unless there are exponentially many of them. We test these models on Mathlib, a
+large Lean 4 library of formalized mathematics that we take as a proxy for HM. Each element has a
+depth (layers of definitional nesting), a wrapped length (tokens in its definition), and an unwrapped
+length (primitive symbols after fully expanding all references). We find that unwrapped length grows
+exponentially with depth and with wrapped length, and that wrapped length grows at most mildly
+with depth. These relations also hold in Anthropic’s Lean formalization of Fermat’s Last Theorem,
+in OpenAI’s recent Lean proofs of various open research problems in mathematics and computer
+science, and in Alpöge’s Lean proof of the Riemann Hypothesis (and in two shorter rewrites of
+it). These results are consistent with 𝐴
+𝑛 
+and inconsistent with 𝐹
+𝑛
+, supporting the thesis that HM
+occupies a polynomially growing subset of the exponentially growing space FM. Finally, we discuss
+how compression itself, refined by a PageRank-style analysis of the dependency graph, can serve as
+a measure of mathematical interest, giving automated agents a sense of direction toward where HM
+lives. Code: github.com/michael-mulligan/compression-is-all-you-need.
+1. Introduction
+In this paper, we argue that math is soft and squishy, and that this is its defining characteristic. By
+“math” we do not mean the totality of all possible formal deductions, formal mathematics (FM), but
+rather human mathematics (HM), the type of arguments humans find and those we will appreciate
+when our AI agents find them for us.
+1 
+By “soft and squishy,” we mean compressible through the
+use of hierarchically nested concepts: definitions, lemmas, and theorems.
+Date: December 9, 2026.
+1
+However mathematics is formalized, we know from Gödel and other sources that there will be true statements without
+proofs (such as consistency of the system). It is possible that extremely simple Π
+0
+1 
+statements of Peano arithmetic,
+such as the Goldbach conjecture (GC: “Every even number > 2 is the sum of two primes”), could be both true and
+without any proof. Since our discussion is anchored to the concept of proof, we would not count GC as part of HM or
+even FM if that is the case, despite the fact that it is of interest to humans. A more subtle question: suppose GC has
+a proof but the shortest one is 10
+100 
+lines long—is it part of HM? Fortunately we do not have to adjudicate this; our
+results are not sharp enough to require us to identify an exact frontier to HM. Moreover, HM might more precisely be
+considered a measure on FM that fades out rather than abruptly terminating at the edge of a subset; see [BDF26].
+1
+arXiv:2603.20396v2 [cs.AI] 8 Dec 2026
+
+2 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+The finding that math is about compression is not new. We were scooped 3,000 years ago by
+the invention of place notation. Consider N, the natural numbers, with generating set {1}. Place
+notation introduces additional symbols, or macros: “10” for ten ones, “100” for ten tens, and so
+on. With logarithmically many macros, expressivity expands exponentially. This (exponential)
+expansion of expressivity is the flip side of notational compression. Creating and exploiting
+definitions expands what we can reach by compressing expressions written in a primitive, definition-
+poor language. (Our theorems below will be stated in terms of expansion; our informal discussions
+often use compression.)
+Formal mathematics can be viewed as a directed hypergraph (DH) generated from the axioms
+by the syntactic rules [BDF26]. The DH records the full deduction space: every possible proof
+step, with each hyperedge specifying which premises are combined (Fig. 1, left). A proof is
+a sub-hypergraph of the DH. Flattened into a linear sequence, it becomes a string of primitive
+symbols. We study finitely generated monoids as models for such strings: word length measures
+size, and naming a substring for reuse, a macro, compresses it.
+2 
+The simplest case is 𝐴
+1 
+= N.
+More generally, we consider the free abelian monoid 𝐴
+𝑛 
+and the free monoid 𝐹
+𝑛 
+on 𝑛 generators.
+Since a formal proof is a string of symbols in which order matters, 𝐹
+𝑛 
+might be presumed to model
+formal deduction. We argue, contrary to this expectation, that the compression exhibited by human
+mathematics is characteristic of 𝐴
+𝑛
+, not 𝐹
+𝑛
+.
+Our main theoretical results quantify the expansion that macros achieve in 𝐴
+𝑛 
+and 𝐹
+𝑛
+. In 𝐴
+𝑛
+,
+logarithmically many macros achieve exponential expansion (Theorem 1), and by Waring’s theorem
+macros with polynomial growth rate (exponent 1/𝑘) yield infinite expansion, meaning that every
+element is expressible with bounded length (Theorem 3). In 𝐹
+𝑛
+, even a polynomially growing set of
+macros yields only linear expansion (Theorem 4). Superlinear expansion in 𝐹
+𝑛 
+can be achieved by
+an exponentially large macro set of vanishing relative density (Theorem 5). The difference reflects
+the growth of the monoids themselves: balls grow polynomially in 𝐴
+𝑛 
+and exponentially in 𝐹
+𝑛
+. Our
+analysis can be extended to the larger class of free nilpotent monoids, which also have polynomial
+growth and nearly the same expansion properties but are generally non-abelian (Section 4.3).
+We test these predictions on Mathlib [Mat20], a repository of mathematics written in Lean 4
+[dMU21] that contains hundreds of thousands of definitions, lemmas, and theorems, and which
+we take as a proxy for HM. (Our results are stable over commits from October 2024, 2025, and
+2026.) Mathlib can be viewed as a DAG extracted from the full deduction hypergraph (Fig. 1).
+Each Mathlib element is a named subgraph of this DAG, rooted at the element and extending down
+to primitives. Flattening this subgraph by recursively expanding all references yields a string of
+primitives. The wrapped length of an element is the number of tokens in its defining expression,
+and the unwrapped length is the number of primitives in the flattened string. The longest element,
+2
+Monoids with relations can simulate Turing machines [Pos47], so this simple framework is computationally universal.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 3
+FM DH
+𝐴 ∧ 𝐵 ∧ 𝐶
+𝐴 ∧ 𝐵 
+𝐶 
+𝐴 
+𝐵 ∧ 𝐶
+Mathlib DAG
+𝐴 ∧ 𝐵 ∧ 𝐶
+𝐴 ∧ 𝐵 
+𝐶
+Figure 1. An FM DH fragment (left) and a corresponding Mathlib DAG (right) for
+deriving 𝐴 ∧ 𝐵 ∧ 𝐶 via ∧-introduction. In the DH, filled dots represent hyperedges:
+each groups the premises used in a single inference step. Both proofs (via 𝐴 ∧ 𝐵
+and via 𝐵 ∧ 𝐶) are recorded. The DAG selects one proof and replaces the hyperedge
+with ordinary edges. If both proofs in the DH were recorded within a DAG, there
+would be an ambiguity in how a given conclusion followed from the premises. This
+example is special in that its hyperedges are reversible.
+fully unwrapped, has 5.7×10
+120 
+primitive terms, about 10
+20 
+googols, the number not the company.
+3
+We make three observations. First, unwrapped length grows exponentially with depth, the longest
+path from the element to a primitive, by about one bit per level. Second, wrapped length grows
+at most mildly with depth. Third, unwrapped length grows exponentially with wrapped length.
+The Mathlib data is consistent with the 𝐴
+𝑛 
+logarithmic-growth regime and inconsistent with the 𝐹
+𝑛
+alternatives we study. We find that the same three relations hold in Anthropic’s Lean formalization
+of Fermat’s Last Theorem [Ant26], in OpenAI’s recent Lean proofs of various open research
+problems in mathematics and computer science [Ope26b, Ope26a], and in Alpöge’s Lean proof of
+the Riemann Hypothesis [Alp26] (and in two shorter rewrites of it [S
++
+26]). Unwrapped length
+again grows by about one bit per level, but wrapped length grows faster with depth, and the rate in
+the third relation differs between works (Section 5.2).
+Our central inference is that HM is a thin subset of polynomial growth within the exponentially
+growing space FM. This is a stronger claim than the observation that HM is a vanishingly small
+subset of FM: the latter would hold if both grew exponentially at different rates [Sha48, CT06].
+We propose 𝐴
+𝑛 
+as a model for HM and products 
+Î 
+𝐹
+𝑛
+𝑖 
+as a model for FM. Since HM ⊂ FM, the
+models must respect this inclusion. The monoid 𝐴
+𝑛 
+embeds into 
+Î 
+𝐹
+𝑛
+𝑖 
+by sending each generator
+to a distinct factor.
+Our toy models map HM to monoids. Compression and hierarchical depth are visible in both
+source and target: in the monoid they are deduced from a postulated macro set, and in Mathlib
+they are measured. The comparison lets us infer properties of a hypothetical “macro set” for HM.
+3
+AlgebraicGeometry.Scheme.preservesColimit_yoneda in Mathlib; see Section 3 for discussion.
+
+4 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+Physical models often gain power from abstractions that are not directly observed, such as the vector
+potential in electromagnetism or the Hilbert space in quantum mechanics. In the same way, our
+model need not be surjective: some abstractions in the monoid, perhaps the macro set itself, may
+have no direct counterpart in HM. We do not identify a “macro set” within Mathlib (or within HM
+more generally) that maps to the macro set of the monoid. We regard this as a deep open problem,
+tantamount to locating the owner’s manual for HM.
+Place notation shows two features of mathematics that our models capture. The first is hierarchy:
+the recursive way in which notation, ideas, definitions, and proofs are fitted together. The second
+is parsimony: we have limited storage for new concepts, so definitions must mark out landmarks
+in an infinite structure without overtaxing our capacity to remember them. HM lives where
+compression is possible: it suits our minds and our inherent laziness, allowing large strides across
+the mathematical landscape with little effort. Logarithmic density, as in the powers of 10, lies
+near this parsimony boundary. Section 2 explores the tradeoff between parsimony and expansion
+systematically, showing how expansion rate depends on macro growth rate in several regimes. The
+Mathlib data of Section 3 confirms the hierarchy quantitatively.
+If compression characterizes human mathematics, it can also serve as a measure of mathematical
+interest. An element whose short statement conceals a long proof has high deductive compression.
+An element whose length falls sharply when definitions are applied sits where the definitional
+hierarchy is useful, and we call this reductive compression. Section 5 develops these ideas into
+quantitative interest measures and a PageRank-style refinement [BP98] that accounts for an ele-
+ment’s role in supporting other high-value mathematics. The goal is to give AI agents exploring
+formal mathematics a sense of direction: stay where compression is possible.
+ChatGPT (OpenAI) and Claude (Anthropic) collaborated with us on the proofs of the theorems
+in Section 2 and Appendix A, on the design and code of the Mathlib measurements, and on the
+writing of this paper. The
+V E R I F I E D
+Lean
+ 
+symbol below indicates that the theorem has been formally
+verified in Lean 4 by Aleph [Log25], a proprietary theorem-proving system developed by Logical
+Intelligence that combines several models.
+The remainder of the paper is organized as follows. Section 2 develops the monoid models
+and proves the main expansion theorems. Section 3 presents the Mathlib analysis. Section 4
+further discusses the results and related ideas. Section 5 considers future work on automating
+mathematical interest, applies our measurements to the Lean proofs of Fermat’s Last Theorem, of
+OpenAI’s results, and of the Riemann Hypothesis, and lists open questions. Appendix A contains
+additional expansion theorems for 𝐴
+𝑛
+.
+2. Monoid Models
+We study two basic monoids on 𝑛 generators 𝐺 = {𝑎
+1
+, . . . , 𝑎
+𝑛 
+}: the free abelian monoid 𝐴
+𝑛
+and the free monoid 𝐹
+𝑛
+. In 𝐴
+𝑛
+, generators commute, so elements essentially live in N
+𝑛 
+with
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 5
+componentwise addition. In 𝐹
+𝑛
+, order matters and there are no relations, so elements are finite
+strings over 𝐺. For an element or word 𝑤 in either monoid, write |𝑤|
+𝐺 
+for its length: the sum of
+coefficients for 𝐴
+𝑛
+, or the string length for 𝐹
+𝑛
+.
+A macro set 𝑀 = {𝑔
+𝑖 
+} consists of additional generators, each defined by 𝑔
+𝑖 
+= 𝑤
+𝑖 
+for some word
+𝑤
+𝑖 
+written in terms of elements from 𝐺. The augmented generating set is 𝐺
+′ 
+= 𝐺 ∪ 𝑀, and |𝑤|
+𝐺
+′
+denotes the minimum number of 𝐺
+′
+-generators needed to represent 𝑤. Conceptually, while each
+𝑔
+𝑖 
+∈ 𝑀 is an individual macro, the set 𝑀 itself represents a compression strategy. 
+4
+We quantify the effectiveness of such a strategy with the expansion function,
+𝑓
+𝐺
+′ 
+(𝑠) = sup{𝑟 ∈ N : 𝐵
+𝐺 
+(𝑟) ⊆ 𝐵
+𝐺
+′ 
+(𝑠)},
+where the ball of radius 𝑟 is 𝐵
+𝐺 
+(𝑟) = {𝑤 : |𝑤|
+𝐺 
+≤ 𝑟}, and 𝐵
+𝐺
+′ 
+(𝑠) is defined analogously. Since
+𝐺 ⊆ 𝐺
+′
+, we have |𝑤|
+𝐺
+′ 
+≤ |𝑤|
+𝐺 
+and thus 𝐵
+𝐺 
+(𝑠) ⊆ 𝐵
+𝐺
+′ 
+(𝑠). The expansion function measures the
+largest 𝐺-radius fully covered by the 𝐺
+′
+-ball of radius 𝑠.
+Our main results are summarized in Table 1. For concreteness, the table states the 𝐴
+𝑛 
+results
+for 𝐴
+1 
+= N; they extend to general 𝐴
+𝑛 
+by taking 𝑛 copies of each macro (one per generator),
+with the same asymptotic expansion rates. In 𝐴
+𝑛
+, balls grow polynomially (|𝐵
+𝐺 
+(𝑟)| = 
+
+𝑟+𝑛
+𝑛
+
+), and
+sparse macros yield exponential or even infinite expansion. The polylogarithmic row is an upper
+bound (Theorem 2). We do not establish a matching lower bound, so the true expansion for such
+macros may lie strictly between exponential and quasi-exponential. In 𝐹
+𝑛
+, balls grow exponentially
+(|𝐵
+𝐺 
+(𝑟)| = 
+𝑛
+𝑟+1
+−1
+𝑛−1 
+), and expansion is linear for a polynomial-dense macro set and superlinear for an
+exponentially growing macro set.
+Monoid Macro 𝑀 Growth Rate Expansion 𝑓
+𝐺
+′ 
+(𝑠) Theorem
+𝐴
+1 
+{𝑚
+𝑘 
+: 𝑚 ≥ 1} 𝑟
+1/𝑘 
+∞ 3
+𝐴
+1 
+{𝑏
+⌊ 𝑗 
+𝑝 
+⌋ 
+: 𝑗 ≥ 1} (log 𝑟)
+1/𝑝 
+≤ 𝑒
+𝑐·𝑠 log 𝑠 
+2
+𝐴
+1 
+{𝑏 
+𝑗 
+: 𝑗 ≥ 1} log 𝑟 Θ(𝑏
+𝑐𝑠
+) 1
+𝐴
+1 
+{Fib
+2 𝑗+1 
+: 𝑗 ≥ 1} log 𝑟 Fib
+2𝑠+2 
+−1 6
+𝐴
+1 
+{𝑏
+𝑏 
+𝑗
+: 𝑗 ≥ 0} log
+𝑏 
+log 𝑟 𝑠
+𝑏/(𝑏−1) 
+to 𝑠
+(2𝑏−1)/(𝑏−1) 
+7
+𝐴
+1 
+finite 𝑂 (1) Θ(𝑠) 8
+𝐹
+𝑛 
+polynomial 𝑟 
+𝑝+1 
+𝑂 (𝑠) 4
+𝐹
+𝑛 
+probabilistic 𝑛
+𝑟 
+/log 𝑟 ≥ 𝑒
+𝑐
+√
+𝑠 
+5
+Table 1. Macro growth rate versus expansion. For 𝐴
+𝑛 
+with 𝑛 > 1, expansion
+rates remain the same. Theorem 2 is interesting when 𝑝 < 1, but holds for any
+𝑝 > 0. The expansion properties for 𝐴
+𝑛 
+also hold for free nilpotent monoids. The
+𝐹
+𝑛 
+polynomial result holds for any polynomial growth rate and 𝑛 ≥ 2; the same
+counting argument extends it, up to constants, to any finitely generated monoid of
+exponential growth. The 𝐹
+𝑛 
+probabilistic macro set has logarithmically vanishing
+sphere density: |𝑀 ∩ 𝑆
+𝑟 
+|/|𝑆
+𝑟 
+| → 0.
+4
+In logic and computer science, “macro” often refers to the transformation rule (the strategy) itself. Here, we maintain
+the monoid-theoretic convention where the macro is the resulting element, and the set 𝑀 constitutes the strategy.
+
+6 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+We now proceed to the theorems that characterize expansion of different macro sets in 𝐴
+𝑛 
+and
+𝐹
+𝑛
+. The detailed proofs are not required for the later parts of the paper.
+2.1. Free Abelian Monoid. Place notation is the archetypal example of compression in 𝐴
+𝑛
+.
+Theorem 1 (Place notation gives exponential expansion
+V E R I F I E D
+Lean
+ ). For 𝐴
+𝑛 
+and any integer 𝑏 ≥ 2,
+the macro set 𝑀 = {𝑏 
+𝑗 
+𝑎
+𝑖 
+: 𝑖 = 1, . . . , 𝑛, 𝑗 ≥ 1} has logarithmic growth rate and satisfies
+𝑏
+𝑠/(𝑛(𝑏−1))−1 
+≤ 𝑓
+𝐺
+′ 
+(𝑠) ≤ 𝑛𝑏 · 𝑏
+𝑠/(𝑛(𝑏−1))
+for all integers 𝑠 ≥ 1. In particular, 𝑓
+𝐺
+′ 
+(𝑠) = Θ(𝑏
+𝑠/(𝑛(𝑏−1)) 
+).
+Proof. The macro set 𝑀 = {𝑔
+𝑖, 𝑗 
+= 𝑏 
+𝑗 
+𝑎
+𝑖 
+: 𝑖 = 1, . . . , 𝑛, 𝑗 ≥ 1} has logarithmic growth rate: the
+number of macros with |𝑔
+𝑖, 𝑗 
+|
+𝐺 
+= 𝑏 
+𝑗 
+≤ 𝑟 is 𝑛⌊log
+𝑏 
+𝑟⌋ = 𝑂 (log 𝑟).
+Lower bound. Any element 𝑤 ∈ 𝐴
+𝑛 
+can be written uniquely as 𝑤 = 𝑥
+1
+𝑎
+1 
++ 𝑥
+2
+𝑎
+2 
++ · · · + 𝑥
+𝑛
+𝑎
+𝑛
+with 𝑥
+𝑖 
+∈ N. Writing each nonzero 𝑥
+𝑖 
+in base 𝑏 as 𝑥
+𝑖 
+= 
+Í
+𝐽
+𝑖
+𝑗=0 
+𝑐
+𝑖, 𝑗 
+𝑏 
+𝑗 
+with 𝑐
+𝑖, 𝑗 
+∈ {0, 1, . . . , 𝑏 − 1} and
+𝐽
+𝑖 
+= ⌊log
+𝑏 
+𝑥
+𝑖
+⌋, we have
+𝑥
+𝑖 
+𝑎
+𝑖 
+= 𝑐
+𝑖,0
+𝑎
+𝑖 
++ 𝑐
+𝑖,1
+𝑔
+𝑖,1 
++ 𝑐
+𝑖,2
+𝑔
+𝑖,2 
++ · · · + 𝑐
+𝑖,𝐽
+𝑖 
+𝑔
+𝑖,𝐽
+𝑖 
+.
+The 𝐺
+′
+-length of 𝑥
+𝑖 
+𝑎
+𝑖 
+is 
+Í
+𝐽
+𝑖
+𝑗=0 
+𝑐
+𝑖, 𝑗 
+≤ (𝑏 − 1)(𝐽
+𝑖 
++ 1) = (𝑏 − 1)(⌊log
+𝑏 
+𝑥
+𝑖
+⌋ + 1). For 𝑤 ∈ 𝐵
+𝐺 
+(𝑟), we
+have |𝑤|
+𝐺 
+= 
+Í
+𝑖 
+𝑥
+𝑖 
+≤ 𝑟, so each 𝑥
+𝑖 
+≤ 𝑟 and thus
+|𝑤|
+𝐺
+′ 
+≤
+𝑛
+∑︁
+𝑖=1
+(𝑏 − 1)(⌊log
+𝑏 
+𝑥
+𝑖
+⌋ + 1) ≤ 𝑛(𝑏 − 1)(log
+𝑏 
+𝑟 + 1).
+Therefore 𝐵
+𝐺 
+(𝑟) ⊆ 𝐵
+𝐺
+′ 
+(𝑠) whenever 𝑠 ≥ 𝑛(𝑏 − 1)(log
+𝑏 
+𝑟 + 1), which gives 𝑓
+𝐺
+′ 
+(𝑠) ≥ 𝑏
+𝑠/(𝑛(𝑏−1))−1
+.
+Upper bound. We exhibit a hard-to-compress element. For any integer 𝑘 ≥ 1, define 𝑤
+𝑘 
+=
+(𝑏
+𝑘 
+−1)(𝑎
+1 
++· · ·+𝑎
+𝑛
+). Then |𝑤
+𝑘 
+|
+𝐺 
+= 𝑛(𝑏
+𝑘 
+−1). Since 𝑏
+𝑘 
+−1 = 
+Í
+𝑘−1
+𝑗=0 
+(𝑏 −1)𝑏 
+𝑗 
+, |𝑤
+𝑘 
+|
+𝐺
+′ 
+= 𝑛(𝑏 −1)𝑘.
+Now given 𝑠 ≥ 1, choose 𝑘 = ⌊𝑠/(𝑛(𝑏 − 1))⌋ + 1. Then |𝑤
+𝑘 
+|
+𝐺
+′ 
+= 𝑛(𝑏 − 1)𝑘 > 𝑠, so 𝑤
+𝑘 
+∉ 𝐵
+𝐺
+′ 
+(𝑠).
+Since 𝑤
+𝑘 
+∈ 𝐵
+𝐺 
+(𝑛(𝑏
+𝑘 
+− 1)) ⊆ 𝐵
+𝐺 
+(𝑛𝑏
+𝑘 
+), we have 𝐵
+𝐺 
+(𝑛𝑏
+𝑘 
+) ⊈ 𝐵
+𝐺
+′ 
+(𝑠), and thus
+𝑓
+𝐺
+′ 
+(𝑠) < 𝑛𝑏
+𝑘 
+≤ 𝑛𝑏 · 𝑏
+𝑠/(𝑛(𝑏−1)) 
+.
+Combining the bounds gives 𝑓
+𝐺
+′ 
+(𝑠) = Θ(𝑏
+𝑠/(𝑛(𝑏−1)) 
+). □
+We next establish an upper bound: with polylogarithmically many macros, expansion is at most
+quasi-exponential.
+Theorem 2 (Polylogarithmic growth rate gives at most quasi-exponential expansion
+V E R I F I E D
+Lean
+ 
+). For
+𝐴
+𝑛
+, let 𝑀 ⊆ 𝐴
+𝑛 
+be a macro set with polylogarithmic growth:
+|𝑀 ∩ 𝐵
+𝐺 
+(𝑟)| ≤ 𝑐(log(𝑒 + 𝑟))
+𝑞 
+for all 𝑟 ≥ 0,
+for some constants 𝑐, 𝑞 > 0. Then there exists a constant 𝐾 > 0 depending only on 𝑛, 𝑐, 𝑞 such that
+𝑓
+𝐺
+′ 
+(𝑠) ≤ exp(𝐾 𝑠 log 𝑠) for all 𝑠 ≥ 2.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 7
+Proof. Fix 𝑠 ∈ N and suppose 𝐵
+𝐺 
+(𝑟) ⊆ 𝐵
+𝐺
+′ 
+(𝑠), i.e., every element of length ≤ 𝑟 can be expressed
+as a sum of at most 𝑠 generators from 𝐺
+′ 
+= 𝐺 ∪ 𝑀. We derive an upper bound on 𝑟 in terms of 𝑠.
+Step 1: Only macros of length ≤ 𝑟 are relevant. Let 𝑤 ∈ 𝐵
+𝐺 
+(𝑟) and write 𝑤 = 𝑦
+1 
++ · · · + 𝑦
+𝑘
+with 𝑘 ≤ 𝑠 and 𝑦
+𝑖 
+∈ 𝐺
+′
+. Each 𝑦
+𝑖 
+has length |𝑦
+𝑖 
+|
+𝐺 
+≥ 0, and additivity of length in N
+𝑛 
+gives
+|𝑤|
+𝐺 
+= |𝑦
+1 
+|
+𝐺 
++ · · · + |𝑦
+𝑘 
+|
+𝐺 
+. Since |𝑤|
+𝐺 
+≤ 𝑟, all |𝑦
+𝑖 
+|
+𝐺 
+≤ 𝑟; otherwise their sum would exceed 𝑟.
+Thus, in any representation of elements of 𝐵
+𝐺 
+(𝑟), only generators of length ≤ 𝑟 can appear.
+Define 𝑀
+𝑟 
+:= 𝑀 ∩𝐵
+𝐺 
+(𝑟), so that |𝑀
+𝑟 
+| ≤ 𝑐(log(𝑒+𝑟))
+𝑞
+, and note that in every such representation
+each 𝑦
+𝑖 
+lies in 𝐺 ∪ 𝑀
+𝑟 
+. Let
+𝑡 (𝑟) := |𝐺 ∪ 𝑀
+𝑟 
+| ≤ 𝑛 + |𝑀
+𝑟 
+| ≤ (𝑛 + 𝑐)(log(𝑒 + 𝑟))
+𝑞 
+.
+Step 2: Upper bound on the number of words of length ≤ 𝑠. The number of words of length
+≤ 𝑠 over an alphabet of size 𝑡 (𝑟) is at most
+𝑁
+words 
+(𝑟, 𝑠) :=
+𝑠
+∑︁
+𝑘=0
+𝑡 (𝑟)
+𝑘 
+≤ (𝑠 + 1)(𝑛 + 𝑐)
+𝑠 
+(log(𝑒 + 𝑟))
+𝑞𝑠 
+.
+Each such word represents some element of 𝐴
+𝑛
+. By our assumption 𝐵
+𝐺 
+(𝑟) ⊆ 𝐵
+𝐺
+′ 
+(𝑠) and Step 1,
+every element of 𝐵
+𝐺 
+(𝑟) is representable by at least one such word. Thus |𝐵
+𝐺 
+(𝑟)| ≤ 𝑁
+words 
+(𝑟, 𝑠).
+Since |𝐵
+𝐺 
+(𝑟)| = 
+
+𝑟+𝑛
+𝑛
+ 
+≥ 
+𝑟
+𝑛
+𝑛! 
+, we have
+𝑟
+𝑛
+𝑛! 
+≤ (𝑠 + 1)(𝑛 + 𝑐)
+𝑠 
+(log(𝑒 + 𝑟))
+𝑞𝑠 
+.
+Taking logarithms, for sufficiently large 𝑠:
+(1) 𝑛 log 𝑟 ≤ (1 + log(𝑛 + 𝑐))𝑠 + 𝑞𝑠 log log(𝑒 + 𝑟).
+Step 3: Bounding 𝑟. We show that (1) fails for 𝐾 > 2𝑞/𝑛 and sufficiently large 𝑠 whenever
+log 𝑟 ≥ 𝐾𝑠 log 𝑠. It suffices to consider log 𝑟 = 𝐾 𝑠 log 𝑠, since larger 𝑟 only further violates the
+inequality.
+For large 𝑠:
+log log(𝑒 + 𝑟) ≤ log 2 + log(𝐾 𝑠 log 𝑠) ≤ log(2𝐾) + 2 log 𝑠.
+Substituting into (1) gives:
+𝑛𝐾𝑠 log 𝑠 ≤ (1 + log(𝑛 + 𝑐) + 𝑞 log(2𝐾))𝑠 + 2𝑞𝑠 log 𝑠.
+Dividing by 𝑠 log 𝑠:
+𝑛𝐾 ≤ 
+1 + log(𝑛 + 𝑐) + 𝑞 log(2𝐾)
+log 𝑠 
++ 2𝑞.
+For large 𝑠, the right-hand side approaches 2𝑞, so choosing 𝐾 > 2𝑞/𝑛 yields a contradiction.
+Thus 𝑓
+𝐺
+′ 
+(𝑠) < exp(𝐾𝑠 log 𝑠) for all sufficiently large 𝑠. For small 𝑠, the bound in Step 2 shows
+𝑓
+𝐺
+′ 
+(𝑠) is finite (since the polynomial growth in 𝑟 eventually beats the polylog growth in 𝑟), so by
+enlarging 𝐾 if necessary, the bound 𝑓
+𝐺
+′ 
+(𝑠) ≤ exp(𝐾 𝑠 log 𝑠) holds for all 𝑠 ≥ 2. □
+
+8 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+Finally, we show that polynomial-growth macros can yield infinite expansion.
+Theorem 3 (Polynomial growth rate gives infinite expansion
+V E R I F I E D
+Lean
+ ). For any integer 𝑘 ≥ 2, there
+exists a macro set 𝑀 ⊆ 𝐴
+𝑛 
+such that:
+|𝑀 ∩ 𝐵
+𝐺 
+(𝑟)| ≤ 𝑛𝑟
+1/𝑘 
+for all 𝑟 ≥ 1,
+and
+𝑓
+𝐺
+′ 
+(𝑠) = ∞ for all 𝑠 ≥ 𝑛𝑔(𝑘),
+where 𝑔(𝑘) is the Waring constant (the smallest integer such that every nonnegative integer is a
+sum of at most 𝑔(𝑘) 𝑘-th powers).
+Proof. For each generator 𝑎
+𝑖 
+∈ 𝐺 and each 𝑚 ∈ N, define the macro 𝑔
+𝑖,𝑚 
+:= 𝑚
+𝑘 
+𝑎
+𝑖
+. Let
+𝑀 := {𝑚
+𝑘 
+𝑎
+𝑖 
+: 𝑖 = 1, . . . , 𝑛, 𝑚 ≥ 1}.
+Growth bound. A macro 𝑚
+𝑘 
+𝑎
+𝑖 
+has 𝐺-length 𝑚
+𝑘 
+. The number of macros with |𝑔
+𝑖,𝑚 
+|
+𝐺 
+= 𝑚
+𝑘 
+≤ 𝑟
+is ⌊𝑟
+1/𝑘 
+⌋ for each 𝑖, so
+|𝑀 ∩ 𝐵
+𝐺 
+(𝑟)| = 𝑛⌊𝑟
+1/𝑘 
+⌋ ≤ 𝑛𝑟
+1/𝑘 
+.
+Infinite expansion. Any element 𝑤 ∈ 𝐴
+𝑛 
+can be written as 𝑤 = 𝑥
+1
+𝑎
+1 
++ · · · + 𝑥
+𝑛
+𝑎
+𝑛 
+with 𝑥
+𝑖 
+∈ N.
+By Waring’s theorem, each 𝑥
+𝑖 
+is a sum of at most 𝑔(𝑘) 𝑘-th powers:
+𝑥
+𝑖 
+= 𝑚
+𝑘
+𝑖,1 
++ · · · + 𝑚
+𝑘
+𝑖,𝑡
+𝑖 
+, 𝑡
+𝑖 
+≤ 𝑔(𝑘).
+Thus
+𝑥
+𝑖 
+𝑎
+𝑖 
+= 𝑚
+𝑘
+𝑖,1
+𝑎
+𝑖 
++ · · · + 𝑚
+𝑘
+𝑖,𝑡
+𝑖 
+𝑎
+𝑖
+,
+where each term 𝑚
+𝑘
+𝑖, 𝑗 
+𝑎
+𝑖 
+lies in 𝑀. Summing over all 𝑖, the total number of macro terms is at most
+Í
+𝑛
+𝑖=1 
+𝑡
+𝑖 
+≤ 𝑛𝑔(𝑘). Hence every element of 𝐴
+𝑛 
+lies in 𝐵
+𝐺
+′ 
+(𝑛𝑔(𝑘)), giving 𝑓
+𝐺
+′ 
+(𝑛𝑔(𝑘)) = ∞. □
+Remark 1. For 𝑘 = 2, Lagrange’s four-square theorem gives 𝑔(2) = 4, so a macro set of squares
+with growth exponent 1/2 achieves 𝑓
+𝐺
+′ 
+(4) = ∞.
+Remark 2. The macro sets in Theorems 1 and 3 exhibit a sort of duality: Theorem 1 uses powers of
+a fixed base {𝑏 
+𝑗 
+𝑎
+𝑖 
+: 𝑗 ≥ 1}, while Theorem 3 uses fixed powers of varying bases {𝑚
+𝑘 
+𝑎
+𝑖 
+: 𝑚 ≥ 1}.
+The sparser logarithmic-growth set achieves exponential expansion; the polynomial-growth set
+achieves infinite expansion.
+Additional results for 𝐴
+𝑛
+, including a Fibonacci macro set with logarithmic growth rate and exact
+exponential expansion, and the cases of double-logarithmic and finite macro growth rates, appear
+in Appendix A.
+2.2. Free Monoid. We now show that in 𝐹
+𝑛 
+a polynomially growing macro set achieves only linear
+expansion, and that superlinear expansion requires an exponentially growing one. This reflects the
+exponential growth of the underlying monoid.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 9
+Theorem 4 (Polynomial growth rate gives linear expansion
+V E R I F I E D
+Lean
+ ). For 𝐹
+𝑛 
+with 𝑛 ≥ 2, let 𝑀 be
+a macro set with at most 𝑐ℓ
+𝑝 
+macros of each 𝐺-length ℓ ≥ 2, for some constants 𝑐 > 0 and 𝑝 ≥ 0.
+Then there exists a constant 𝑑 = 𝑑(𝑛, 𝑝, 𝑐) such that for all integers 𝑠 ≥ 1:
+𝑓
+𝐺
+′ 
+(𝑠) < 𝑑𝑠.
+Moreover, it suffices to choose an integer 𝑑 ≥ 3 satisfying:
+(2) 𝑛
+𝑑 
+> 4𝑒(𝑛 + 𝑐)𝑑 
+𝑝+1
+.
+Proof. Fix integers 𝑟, 𝑠 ≥ 1. Consider words of exact 𝐺-length 𝑟:
+𝑆
+𝑟 
+:= {𝑤 ∈ 𝐹
+𝑛 
+: |𝑤|
+𝐺 
+= 𝑟}, |𝑆
+𝑟 
+| = 𝑛
+𝑟 
+.
+We will show that for an appropriate choice of 𝑑, |{𝑤 ∈ 𝑆
+𝑑𝑠 
+: |𝑤|
+𝐺
+′ 
+≤ 𝑠}| < 𝑛
+𝑑𝑠
+, which implies
+𝐵
+𝐺 
+(𝑑𝑠) ⊈ 𝐵
+𝐺
+′ 
+(𝑠).
+Fix 𝑟 = 𝑑𝑠 and 1 ≤ 𝑘 ≤ 𝑠. Since 𝐹
+𝑛 
+has no relations, any representation 𝑤 = 𝑦
+1 
+· · · 𝑦
+𝑘 
+with
+𝑦
+𝑖 
+∈ 𝐺
+′ 
+and |𝑤|
+𝐺 
+= 𝑑𝑠 is determined by (i) a composition of 𝑑𝑠 into 𝑘 positive parts (ℓ
+1
+, . . . , ℓ
+𝑘 
+),
+where ℓ
+𝑖 
+= |𝑦
+𝑖 
+|
+𝐺 
+, and (ii) a choice of generator in 𝐺
+′ 
+of 𝐺-length ℓ
+𝑖 
+for each 𝑖. For each length
+ℓ ≥ 1, there are at most (𝑛 + 𝑐)ℓ
+𝑝 
+generators in 𝐺
+′ 
+of that length (exactly 𝑛 for ℓ = 1, at most 𝑐ℓ
+𝑝
+for ℓ > 1). Therefore:
+|{(𝑦
+1
+, . . . , 𝑦
+𝑘 
+) : 𝑦
+𝑖 
+∈ 𝐺
+′
+, |𝑦
+𝑖 
+|
+𝐺 
+= ℓ
+𝑖 
+}| ≤ (𝑛 + 𝑐)
+𝑘
+𝑘
+Ö
+𝑖=1
+ℓ
+𝑝
+𝑖 
+≤ (𝑛 + 𝑐)
+𝑘
+ 
+𝑑𝑠
+𝑘
+ 
+𝑝𝑘
+,
+where the right-most inequality follows from AM-GM with 
+Í
+𝑘
+𝑖=1 
+ℓ
+𝑖 
+= 𝑑𝑠:
+𝑘
+Ö
+𝑖=1
+ℓ
+𝑖 
+≤
+ 
+𝑑𝑠
+𝑘
+ 
+𝑘
+.
+There are 
+
+𝑑𝑠−1
+𝑘−1
+ 
+such compositions, so:
+|{𝑤 ∈ 𝑆
+𝑑𝑠 
+: |𝑤|
+𝐺
+′ 
+= 𝑘 }| ≤
+
+𝑑𝑠 − 1
+𝑘 − 1
+
+(𝑛 + 𝑐)
+𝑘
+ 
+𝑑𝑠
+𝑘
+ 
+𝑝𝑘
+.
+Summing over 𝑘 ≤ 𝑠:
+|{𝑤 ∈ 𝑆
+𝑑𝑠 
+: |𝑤|
+𝐺
+′ 
+≤ 𝑠}| ≤
+𝑠
+∑︁
+𝑘=1
+
+𝑑𝑠 − 1
+𝑘 − 1
+
+(𝑛 + 𝑐)
+𝑘
+ 
+𝑑𝑠
+𝑘
+ 
+𝑝𝑘
+≤
+
+𝑑𝑠 − 1
+𝑠 − 1
+ 
+𝑠
+∑︁
+𝑘=1
+(𝑛 + 𝑐)
+𝑘
+ 
+𝑑𝑠
+𝑘
+ 
+𝑝𝑘
+.
+The second inequality uses the fact that for 𝑑 ≥ 2 and 1 ≤ 𝑘 ≤ 𝑠, we have 
+
+𝑑𝑠−1
+𝑘−1
+ 
+≤ 
+
+𝑑𝑠−1
+𝑠−1
+
+.
+Define:
+Σ
+𝑠 
+:=
+𝑠
+∑︁
+𝑘=1
+(𝑛 + 𝑐)
+𝑘
+ 
+𝑑𝑠
+𝑘
+ 
+𝑝𝑘
+.
+Writing 𝑏
+𝑘 
+:= 
+
+(𝑛 + 𝑐)𝑑 
+𝑝 
+ 
+𝑠
+𝑘
+ 
+𝑝 
+ 
+𝑘 
+, comparing consecutive terms shows that if (𝑛 + 𝑐)𝑑 
+𝑝 
+≥ 𝑒
+𝑝
+, the
+sequence 𝑏
+𝑘 
+is increasing in 𝑘 for 1 ≤ 𝑘 ≤ 𝑠. Since 𝑑 ≥ 3 and 𝑛 + 𝑐 ≥ 2, we have (𝑛 + 𝑐)𝑑 
+𝑝 
+≥
+
+10 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+2·3
+𝑝 
+> 𝑒
+𝑝
+, so the monotonicity condition holds. Thus Σ
+𝑠 
+≤ 𝑠 · 𝑏
+𝑠 
+= 𝑠 · ((𝑛+𝑐)𝑑 
+𝑝
+)
+𝑠 
+≤ (2(𝑛+𝑐)𝑑 
+𝑝
+)
+𝑠
+.
+Using 
+
+𝑑𝑠−1
+𝑠−1
+ 
+< 
+
+𝑑𝑠
+𝑠
+ 
+≤ (𝑒𝑑)
+𝑠
+:
+|{𝑤 ∈ 𝑆
+𝑑𝑠 
+: |𝑤|
+𝐺
+′ 
+≤ 𝑠}| ≤ (𝑒𝑑)
+𝑠 
+(2(𝑛 + 𝑐)𝑑 
+𝑝
+)
+𝑠 
+= (2𝑒(𝑛 + 𝑐)𝑑 
+𝑝+1
+)
+𝑠 
+.
+Choose 𝑑 such that 𝑛
+𝑑 
+> 4𝑒(𝑛 + 𝑐)𝑑 
+𝑝+1
+. Then
+|{𝑤 ∈ 𝑆
+𝑑𝑠 
+: |𝑤|
+𝐺
+′ 
+≤ 𝑠}| ≤ (2𝑒(𝑛 + 𝑐)𝑑 
+𝑝+1
+)
+𝑠 
+< (𝑛
+𝑑 
+/2)
+𝑠 
+< 𝑛
+𝑑𝑠 
+.
+Therefore not all words of 𝐺-length 𝑑𝑠 lie in 𝐵
+𝐺
+′ 
+(𝑠), so 𝑓
+𝐺
+′ 
+(𝑠) < 𝑑𝑠. □
+Remark 3. When 𝑝 = 0, condition (2) simplifies to 𝑛
+𝑑 
+> 4𝑒(𝑛 + 𝑐)𝑑, recovering the case of 𝑂 (1)
+macros per length, linear in the radius and hence logarithmic in the ball volume.
+Remark 4. The same count gives linear expansion whenever there are at most 𝑐𝛽
+ℓ 
+macros of each
+length ℓ ≥ 2, for constants 𝑐 > 0 and 1 ≤ 𝛽 < 𝑛. The generators of length ℓ then number at most
+(𝑛 +𝑐) 𝛽
+ℓ
+, so the bound becomes (2𝑒𝑑(𝑛 + 𝑐))
+𝑠 
+𝛽
+𝑑𝑠
+, which is less than 𝑛
+𝑑𝑠 
+once (𝑛/𝛽)
+𝑑 
+> 2𝑒𝑑 (𝑛 +𝑐).
+In particular, every macro set with subexponentially many macros of each length gives only linear
+expansion.
+The next result shows that a macro set of vanishing sphere density, though exponentially large in
+absolute terms, allows superlinear expansion.
+Theorem 5 (Probabilistic sparse macros give superlinear expansion in 𝐹
+𝑛
+V E R I F I E D
+Lean
+ 
+). Let 𝐹
+𝑛 
+be the
+free monoid on 𝑛 ≥ 2 generators 𝐺 = {𝑎
+1
+, . . . , 𝑎
+𝑛 
+}. There exists a macro set 𝑀 ⊂ 𝐹
+𝑛 
+such that
+|𝑀 ∩ 𝑆
+𝑟 
+|
+|𝑆
+𝑟 
+| 
+−→ 0 as 𝑟 → ∞,
+and 
+𝑓
+𝐺
+′ 
+(𝑠)
+𝑠 
+−→ ∞ as 𝑠 → ∞,
+where 𝑆
+𝑟 
+= {𝑤 ∈ 𝐹
+𝑛 
+: |𝑤|
+𝐺 
+= 𝑟}, 𝐺
+′ 
+= 𝐺 ∪ 𝑀, and 𝑓
+𝐺
+′ 
+is the expansion function. More
+quantitatively, there exist constants 𝐾, 𝑐 > 0 (depending only on 𝑛) such that
+𝐵
+𝐺 
+(𝑟) ⊆ 𝐵
+𝐺
+′
+
+𝐾 (log 𝑟)
+2
+ 
+for all sufficiently large 𝑟,
+and hence
+𝑓
+𝐺
+′ 
+(𝑠) ≥ exp
+
+𝑐
+√
+𝑠
+ 
+for all sufficiently large 𝑠.
+Proof. We build 𝑀 as the union of a small deterministic family of log-periodic words and a random
+family. The construction is probabilistic, and we do not exhibit an explicit macro set.
+Step 0: log-periodic words. For a word 𝑤 = 𝑏
+1 
+· · · 𝑏
+𝐿 
+∈ 𝐹
+𝑛 
+of length 𝐿 = |𝑤|
+𝐺 
+, say that 𝑤 has
+period 𝑑 if 1 ≤ 𝑑 ≤ 𝐿 and 𝑏 
+𝑗 
+= 𝑏 
+𝑗+𝑑 
+for all 1 ≤ 𝑗 ≤ 𝐿 − 𝑑. Write per(𝑤) for the least such 𝑑.
+Fix constants 𝐶 > 4 log 𝑛 and 𝐵 ≥ 2𝐶 (natural logarithms). Define the deterministic macro
+family
+𝑃 :=
+n
+𝑤 ∈ 𝐹
+𝑛 
+: per(𝑤) ≤ 𝐵 log
+
+𝑒 + |𝑤|
+𝐺
+
+o
+.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 11
+Step 1: random macros of density 1/log ℓ. Independently for each word 𝑢 ∈ 𝐹
+𝑛 
+of length
+ℓ ≥ 2, include 𝑢 in a random set 𝑅 with probability
+𝑝
+ℓ 
+:= 
+1
+log(𝑒 + ℓ) 
+.
+Let 𝑀 := 𝑃 ∪ 𝑅 and 𝐺
+′ 
+:= 𝐺 ∪ 𝑀.
+Step 2: vanishing sphere density. We have |𝑆
+𝑟 
+| = 𝑛
+𝑟 
+. First, count the deterministic part: any
+word in 𝑃 ∩ 𝑆
+𝑟 
+is determined by its period 𝑑 ≤ 𝐵 log(𝑒 + 𝑟) and its first 𝑑 letters, hence
+|𝑃 ∩ 𝑆
+𝑟 
+| ≤
+∑︁
+𝑑≤𝐵 log(𝑒+𝑟)
+𝑛
+𝑑 
+≤ 𝑛
+𝐵 log(𝑒+𝑟)+1 
+= 𝑂 
+
+𝑟 
+𝐵 log 𝑛
+
+.
+Thus |𝑃 ∩ 𝑆
+𝑟 
+|/𝑛
+𝑟 
+→ 0.
+Second, |𝑅 ∩ 𝑆
+𝑟 
+| is Bin(𝑛
+𝑟 
+, 𝑝
+𝑟 
+) with mean 𝜇
+𝑟 
+= 𝑛
+𝑟 
+/log(𝑒 + 𝑟). A Chernoff bound gives
+Pr
+
+|𝑅 ∩ 𝑆
+𝑟 
+| ≥ 2𝜇
+𝑟
+ 
+≤ exp(−𝜇
+𝑟 
+/3),
+and 
+Í
+𝑟 
+exp(−𝜇
+𝑟 
+/3) < ∞ since 𝜇
+𝑟 
+grows exponentially. By Borel–Cantelli, almost surely |𝑅 ∩ 𝑆
+𝑟 
+| ≤
+2𝑛
+𝑟 
+/log(𝑒 + 𝑟) for all large 𝑟. Thus, almost surely,
+|𝑀 ∩ 𝑆
+𝑟 
+|
+|𝑆
+𝑟 
+| 
+≤ 
+|𝑃 ∩ 𝑆
+𝑟 
+|
+𝑛
+𝑟 
++ 
+|𝑅 ∩ 𝑆
+𝑟 
+|
+𝑛
+𝑟 
+≤ 𝑜(1) + 
+2
+log(𝑒 + 𝑟) 
+−→ 0.
+Step 3: a halving lemma (one macro consumes half the word). Fix a length 𝑟 and set
+𝑘 (𝑟) := ⌈𝐶 log(𝑒 + 𝑟)⌉.
+For a word 𝑤 = 𝑏
+1 
+· · · 𝑏
+𝑟 
+∈ 𝑆
+𝑟 
+, consider the family of long early substrings
+C
+𝑟 
+(𝑤) :=
+n
+𝑏
+𝑖 
+𝑏
+𝑖+1 
+· · · 𝑏
+𝑖+ℓ−1 
+: 1 ≤ 𝑖 ≤ 𝑘 (𝑟), ⌈𝑟/2⌉ ≤ ℓ ≤ 𝑟 − 𝑖 + 1
+o
+.
+Each element of C
+𝑟 
+(𝑤) has length between ⌈𝑟/2⌉ and 𝑟.
+Claim. For every 𝑤 ∈ 𝑆
+𝑟 
+, either C
+𝑟 
+(𝑤) contains an element of 𝑃, or else all words in C
+𝑟 
+(𝑤) are
+pairwise distinct.
+If two elements of C
+𝑟 
+(𝑤) were equal, they would have the same length ℓ. Then
+𝑏
+𝑖 
+· · · 𝑏
+𝑖+ℓ−1 
+= 𝑏 
+𝑗 
+· · · 𝑏 
+𝑗+ℓ−1 
+for some 1 ≤ 𝑖 < 𝑗 ≤ 𝑘 (𝑟).
+Let 𝑑 = 𝑗 − 𝑖 ≤ 𝑘 (𝑟). Then the word 𝑢 = 𝑏
+𝑖 
+· · · 𝑏
+𝑖+ℓ+𝑑−1 
+has period 𝑑, hence
+per(𝑢) ≤ 𝑑 ≤ 𝑘 (𝑟) ≤ 𝐶 log(𝑒 + 𝑟) ≤ 𝐵 log
+
+𝑒 + |𝑢|
+𝐺
+
+,
+for 𝑟 large (since |𝑢|
+𝐺 
+≍ 𝑟 and 𝐵 ≥ 2𝐶). Thus 𝑢 ∈ 𝑃, and in particular C
+𝑟 
+(𝑤) contains an element
+of 𝑃. This proves the claim.
+Now suppose C
+𝑟 
+(𝑤) ∩ 𝑃 = ∅. Then the claim says C
+𝑟 
+(𝑤) is a set of distinct words. Also, a crude
+count gives
+|C
+𝑟 
+(𝑤)| ≥ 𝑘 (𝑟)
+
+⌊𝑟/2⌋ − 𝑘 (𝑟)
+
+≥ 
+𝑟
+4 
+𝑘 (𝑟)
+
+12 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+for all large 𝑟 (since 𝑘 (𝑟) = 𝑂 (log 𝑟)). Because each 𝑢 ∈ C
+𝑟 
+(𝑤) has length ≥ 𝑟/2, we have
+𝑝
+|𝑢|
+𝐺 
+≥ 1/log(𝑒 + 𝑟). Independence of the random choice of 𝑅 across distinct words gives
+Pr
+
+C
+𝑟 
+(𝑤) ∩ 𝑅 = ∅
+ 
+=
+Ö
+𝑢∈C
+𝑟 
+(𝑤)
+(1 − 𝑝
+|𝑢|
+𝐺 
+) ≤ exp
+
+−
+∑︁
+𝑢∈C
+𝑟 
+(𝑤)
+𝑝
+|𝑢|
+𝐺
+
+≤ exp
+
+− 
+|C
+𝑟 
+(𝑤)|
+log(𝑒 + 𝑟)
+
+.
+Using |C
+𝑟 
+(𝑤)| ≥ 
+𝑟
+4 
+𝑘 (𝑟) and 𝑘 (𝑟) = ⌈𝐶 log(𝑒 + 𝑟)⌉ gives
+Pr
+
+C
+𝑟 
+(𝑤) ∩ 𝑅 = ∅
+ 
+≤ exp
+
+−
+𝐶
+4 
+𝑟
+
+.
+Therefore, for every 𝑤 ∈ 𝑆
+𝑟 
+,
+Pr
+
+C
+𝑟 
+(𝑤) ∩ 𝑀 = ∅
+ 
+≤ exp
+
+−
+𝐶
+4 
+𝑟
+
+,
+since if C
+𝑟 
+(𝑤) meets 𝑃 then it certainly meets 𝑀.
+By a union bound over all 𝑤 ∈ 𝑆
+𝑟 
+,
+Pr
+
+∃ 𝑤 ∈ 𝑆
+𝑟 
+with C
+𝑟 
+(𝑤) ∩ 𝑀 = ∅
+ 
+≤ 𝑛
+𝑟 
+exp
+
+−
+𝐶
+4 
+𝑟
+
+= exp
+
+𝑟 (log 𝑛 − 𝐶/4)
+
+.
+Since 𝐶 > 4 log 𝑛, the right-hand side is summable in 𝑟. By Borel–Cantelli, with probability 1
+there is 𝑟
+0 
+such that for all 𝑟 ≥ 𝑟
+0 
+every word 𝑤 ∈ 𝑆
+𝑟 
+satisfies C
+𝑟 
+(𝑤) ∩ 𝑀 ≠ ∅. Equivalently: for all
+large 𝑟, every length-𝑟 word has a macro (deterministic or random) of length ≥ 𝑟/2 starting within
+its first 𝑘 (𝑟) letters.
+Step 4: recursive parsing and the (log 𝑟)
+2 
+bound. Fix 𝑟 ≥ 𝑟
+0 
+and a word 𝑤 ∈ 𝑆
+𝑟 
+. From Step 3,
+choose 1 ≤ 𝑖 ≤ 𝑘 (𝑟) and ℓ ≥ 𝑟/2 such that
+𝑢 := 𝑏
+𝑖 
+· · · 𝑏
+𝑖+ℓ−1 
+∈ 𝑀.
+Then we can write
+𝑤 = (𝑏
+1 
+· · · 𝑏
+𝑖−1
+) · 𝑢 · (𝑏
+𝑖+ℓ 
+· · · 𝑏
+𝑟 
+),
+where the prefix (𝑏
+1 
+· · · 𝑏
+𝑖−1
+) uses 𝑖 − 1 ≤ 𝑘 (𝑟) generators from 𝐺 (fillers), and 𝑢 is one macro.
+The suffix has length at most 𝑟 − ℓ ≤ 𝑟/2.
+Apply the same procedure to the suffix, and iterate. After at most ⌈log
+2 
+𝑟⌉ iterations the remaining
+suffix has bounded length and can be spelled out with generators. At each iteration, we spend at
+most 𝑘 (𝑟) + 1 = 𝑂 (log 𝑟) tokens (fillers plus one macro). Thus there is a constant 𝐾 such that every
+𝑤 ∈ 𝑆
+𝑟 
+has
+|𝑤|
+𝐺
+′ 
+≤ 𝐾 (log 𝑟)
+2
+for all 𝑟 large. The same parsing applies to every length 𝑟
+′ 
+with 𝑟
+0 
+≤ 𝑟
+′ 
+≤ 𝑟, giving |𝑤|
+𝐺
+′ 
+≤
+𝐾 (log 𝑟
+′
+)
+2 
+≤ 𝐾 (log 𝑟)
+2 
+there (words of length < 𝑟
+0 
+are spelled out directly); hence the bound holds
+for every word of length ≤ 𝑟, i.e.
+𝐵
+𝐺 
+(𝑟) ⊆ 𝐵
+𝐺
+′
+
+𝐾 (log 𝑟)
+2
+ 
+for all large 𝑟.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 13
+This gives the claimed expansion bound. Writing 𝑠 = 𝐾 (log 𝑟)
+2 
+implies 𝑟 = exp(
+√︁
+ 𝑠/𝐾), so
+𝑓
+𝐺
+′ 
+(𝑠) ≥ exp(𝑐
+√
+𝑠) for some 𝑐 > 0. In particular 𝑓
+𝐺
+′ 
+(𝑠)/𝑠 → ∞. □
+3. Interpreting Data from Mathlib
+We now compare the predictions of Section 2 with Mathlib, which we take as a proxy for HM.
+Mathlib’s structure is partly shaped by Lean’s type theory and by the choices of its contributor
+community. Because Mathlib is still small (about 580,000 elements in October 2026) and unevenly
+developed, finite-size effects are prominent at its frontier. These limit our ability to infer precise
+dimensional properties, but the data is consistent with the low-dimensional behavior of 𝐴
+𝑛 
+rather
+than 𝐹
+𝑛
+. We study three versions of Mathlib, from October 2024, 2025, and 2026.
+5 
+The figures
+show all three; the numbers in the text refer to the October 2026 commit unless stated otherwise.
+3.1. Constructing the Mathlib dependency graph. Mathlib is written in Lean and is built on
+Lean’s core library, which defines basic elements such as And and Nat, and on seven smaller libraries.
+6
+We construct Mathlib’s dependency graph from Lean’s internal representation of each element. Its
+vertices are all Mathlib elements (lemmas, theorems, definitions, structures, and inductive types),
+all elements of the libraries Mathlib is built on, and a node we call Sort.
+The node Sort comes from the way Lean gives every expression a type. In Lean, every propo-
+sition, such as 1 + 1 = 2, has type Prop, and every data type, such as Nat, has type Type. Prop and
+Type also have types. Lean writes Prop as Sort 0 and Type as Sort 1, and the type of Sort u is
+Sort (u+1). These Sort u are called universes. (The hierarchy of universes avoids a type of all
+types, which would lead to a paradox similar to that of the set of all sets.) Unlike And and Nat, Sort
+is not defined in any library but is part of Lean’s basic syntax. We collapse all universes to the
+single node, Sort. Without this node, an element such as Set, where Set X is defined as X -> Prop,
+would not be defined.
+Each Mathlib element has two parts: a signature (the theorem statement or type definition) and
+an optional body (the proof or defining expression). For each element 𝑢, we count how many times
+each other element 𝑣 is referenced, producing a directed edge from 𝑢 to 𝑣 weighted by this count.
+Edges thus point toward dependencies. The resulting data for each element is a vector of reference
+counts. Note that this construction only records the multiplicity of each reference and forgets the
+order in which references appear within an element’s expression tree. For instance, two proofs
+5
+Commits dc52856 (17 October 2024), d167cc6 (17 October 2025, used in earlier versions of this paper), and
+11b5200 (17 October 2026).
+6
+Lean’s core library consists of the modules Init, Std, Lean, and Lake, with 194,953 elements in all. Init contains
+basic logic and data types such as And and Nat, Std contains data structures, and Lean is the implementation of
+Lean itself, which Mathlib’s tactics use. The seven smaller libraries are Batteries, Aesop, Qq, ProofWidgets,
+Plausible, LeanSearchClient, and ImportGraph, maintained, like Mathlib, by the leanprover-community
+organization. Together they contain 21,414 elements. Batteries extends the core library with data structures and
+lemmas, and the others provide tactics and programming tools.
+
+14 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+that apply the same lemmas with the same multiplicities but in different ways produce identical
+dependency graph entries.
+As a simple example, consider:
+1 lemma simple_lemma {A B : Prop} : A /\ B -> B :=
+2 fun h : A /\ B => And.right h
+For reference, its internal representation is:
+1 type: forallE (A : Sort 0), forallE (B : Sort 0),
+2 forallE (_ : app (app And #1) #0), #1
+3 body: lam (A : Sort 0) => lam (B : Sort 0) =>
+4 lam (h : app (app And #1) #0) => app (app (app And.right #2) #1) #0
+The signature (known as the “type” of an element in the internal representation) contains Sort
+twice, once in the type of each of A and B, and And once. The body contains Sort twice, And once,
+and And.right once.
+To extract these dependencies, we recursively traverse the signature and body of each Mathlib
+element:
+1 def collectElems (e : Expr) (acc : HashMap Name Nat := {}): HashMap Name Nat :=
+2 match e with
+3 | .const declName _ => acc.insert declName (acc.getD declName 0 + 1)
+4 | .app fn arg => collectElems arg (collectElems fn acc)
+5 | .lam _ binderType body _ => collectElems body (collectElems binderType acc)
+6 | .forallE _ binderType body _ => collectElems body (collectElems binderType acc)
+7 | .letE _ type value body _ => collectElems body (collectElems value (collectElems
+type acc))
+8 | .mdata _ expr => collectElems expr acc
+9 | .proj _ _ struct => collectElems struct acc
+10 | .sort _ => acc.insert (Name.mkSimple "Sort") (acc.getD
+(Name.mkSimple "Sort") 0 + 1)
+11 | _ => acc
+The cases that matter are .const declName _, a reference to a named element, and .sort _, a
+reference to a universe. Each occurrence produces an edge in our graph. The other cases (app
+for function application, lam for lambda abstraction, forallE for dependent arrows, letE for let-
+bindings) recurse into their subexpressions. (Note also that we do not include in our list of
+dependencies any dummy variables used to define the element, e.g., in simple_lemma, A, B, and h,
+which appear by name where they are introduced and as #0, #1, and #2 where they are used.)
+Structures, classes, and inductive types need one more edge. Such an element, e.g., the complex
+numbers,
+1 structure Complex : Type where
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 15
+2 re : Real
+3 im : Real
+has a signature (here Type) but no body. Its fields, here the real and imaginary parts, are stored in
+a separate element that Lean generates, the constructor Complex.mk : Real -> Real -> Complex.
+7
+The traversal above would therefore record only Sort for Complex and miss what a complex number
+is made of, which a definition with a body would record. We add an edge from each structure,
+class, or inductive type to each of its constructors.
+8
+We exclude from our graph the 1,329 Mathlib elements that Lean marks unsafe or partial:
+programs that Lean can run but that no proof may use. Most are runnable copies of recursive
+functions. For a recursive function such as Euclid’s algorithm for the greatest common divisor
+(EuclideanDomain.gcd), Lean makes two elements: one for proofs, rewritten so that it does not
+refer to itself, and a runnable copy that calls itself and is therefore marked partial. The other
+elements that we exclude skip proofs that Lean normally requires. For instance, FP.nextUpPos, in
+Mathlib’s experimental floating-point arithmetic, omits the proof that its result is a valid floating-
+point number. Since no proof uses these elements, excluding them changes no other element, and
+it removes the self-references that would otherwise make cycles. We also leave out 202 programs,
+mostly tactics, that call themselves without a proof that they stop. No theorem uses them, and there
+are too few to change any of our results.
+Some Mathlib elements have no source code of their own: Lean and Mathlib create them
+automatically from the elements that authors write.
+9 
+They remain in the graph, where they count
+toward the lengths of the elements that refer to them, but we omit them from all distributions and
+figures below. This leaves 259,912 of the 583,217 Mathlib elements. Including them would leave
+7
+An inductive type is defined by listing the ways to build its elements, called its constructors. A structure or class is an
+inductive type with a single constructor. For instance, for propositions 𝐴 and 𝐵, the conjunction 𝐴 ∧ 𝐵 is an inductive
+type whose elements are proofs of 𝐴 and 𝐵, and its single constructor And.intro builds such a proof from a proof of
+𝐴 and a proof of 𝐵. A proof that builds a conjunction therefore refers to And.intro. For each inductive type, Lean
+also generates a recursor, which uses an element of the type by saying what to do for each constructor. The recursor
+And.rec says that to use a proof of 𝐴 ∧ 𝐵, one may assume a proof of 𝐴 and a proof of 𝐵.
+8
+The type of a constructor ends in the type it builds: Complex.mk : Real -> Real -> Complex refers back to
+Complex, so with the new edge Complex and Complex.mk would refer to each other. This back-reference says only
+what the constructor produces, so we drop it, together with any other reference of a constructor to its own type, e.g.,
+in a tree built from two smaller trees. Types defined together can refer to one another through their constructors, and
+dropping these back-references does not separate them. For instance, the ring tactic writes a polynomial as a sum of
+monomials, a monomial as a product of powers of bases, and a base as an atomic expression or a sum, as in (𝑎 + 𝑏)
+𝑛
+;
+the three types and their constructors refer to one another in a loop. Lean declares such types together, as a single
+definition, so we merge each such loop into a single vertex (four in Mathlib, of four to six elements).
+9
+They come from three sources. First, defining a structure produces the functions needed to use it: defining a complex
+number by its real and imaginary parts (Complex) produces Complex.re and Complex.im, which take the real and
+imaginary parts, and Complex.mk, which builds a complex number from them. Second, Lean stores each proof inside
+a definition as a separate theorem, which keeps the definition small; for instance, in the October 2026 version, the group
+structure on a semidirect product uses 16 such theorems, one of which, SemidirectProduct.instGroup._proof_8,
+states 𝑎
+0 
+= 1. Third, Mathlib’s attributes write variants of written theorems; for instance, the attribute to_additive
+turns inv_mul_eq_div, the identity 𝑎
+−1
+𝑏 = 𝑏/𝑎, into neg_add_eq_sub, the identity −𝑎 + 𝑏 = 𝑏 − 𝑎.
+
+16 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+Figure 5 essentially unchanged and add a sharp peak at small values to Figures 2(a) and (c), since
+most generated elements have small depth.
+3.2. Primitives, “macros,” lengths, and depth. To compare Mathlib with the monoid models
+of Section 2, we now define the Mathlib counterparts of their generators, macro set, and lengths:
+primitive elements, a “macro set,” unwrapped length, and wrapped length. We also define the depth
+of an element; Section 3.7 defines the corresponding depth in a monoid.
+We refer to Sort and every element of the Lean core library that has no body as the primitive
+elements. These elements play the role of the generators 𝐺 in our monoid models and they are the
+sinks in our Mathlib DAG. We count a total of 3,877 primitives: Sort, 1,367 inductive types, 1,968
+constructors, 534 recursors, 4 primitives for quotient types, and the 3 standard axioms of Lean.
+The axioms are propositional extensionality (propext), the axiom of choice (Classical.choice),
+and quotient soundness (Quot.sound).
+We are agnostic about the exact “macro set” of Mathlib. One choice is to take all non-primitive
+elements as the macro set 𝑀, so that Mathlib is 𝐺
+′ 
+= 𝐺 ∪ 𝑀. This choice aligns with the definition
+of depth below, but it conflicts with our intuition that the “macro set” should be parsimonious
+(Section 3.7.7).
+The unwrapped length of an element 𝑢, denoted by |𝑢|
+𝐺 
+, is the total count of primitives when all
+references are recursively expanded. Primitives have unwrapped length 1. For any non-primitive
+element with edges to elements 𝑣
+1
+, . . . , 𝑣
+𝑘 
+with weights 𝑤
+1
+, . . . , 𝑤
+𝑘 
+:
+|𝑢|
+𝐺 
+=
+𝑘
+∑︁
+𝑖=1
+𝑤
+𝑖 
+· |𝑣
+𝑖 
+|
+𝐺 
+.
+As the notation indicates, unwrapped length corresponds directly to the 𝐺-length in the monoid
+model. Consider simple_lemma: it has edge weights 4, 2, and 1 to Sort, And, and And.right; its
+unwrapped length is therefore 4 · 1 + 2 · 1 + 1 · 6 = 12, where we used that And.right has unwrapped
+length 6.
+The wrapped length of an element is the number of tokens in its source code. A token is a name,
+a keyword, a symbol, or a number; whitespace, comments, and annotations such as @[simp] are not
+counted. simple_lemma has wrapped length 24: one token for lemma, 13 for the name, binders, and
+type, one for :=, and nine for the body.
+Why count tokens for the wrapped length, rather than the references in the internal representation?
+(The number of references is the sum 
+Í
+𝑖 
+𝑤
+𝑖 
+in the definition of |𝑢|
+𝐺 
+, with each reference counted
+once rather than expanded; for simple_lemma, it is 4 + 2 + 1 = 7.) Tokens record the code as the
+author writes it, whereas references also record everything that Lean adds when it processes the
+code. Lean processes source code in two steps. First, a parser splits the code into tokens; we take
+the wrapped length at this step, with Lean’s own tokens. Next, elaboration turns the parsed code
+into the internal representation, shown above for simple_lemma, and replaces each tactic with the
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 17
+proof that the tactic finds. For instance, Mathlib proves inv_mul_eq_div, the identity 𝑎
+−1
+𝑏 = 𝑏/𝑎
+in a commutative group, with the two tokens by simp, and elaboration turns them into a proof
+with 164 references. Two of these are the lemmas that simp used to rewrite both sides into the
+same expression, mul_comm (𝑎𝑏 = 𝑏𝑎) and div_eq_mul_inv (𝑎/𝑏 = 𝑎𝑏
+−1
+), and most of the rest
+repeat, at every step, the path through Mathlib’s hierarchy of algebraic structures that fixes which
+multiplication, inverse, and division are meant. Most of a proof produced by a tactic is formal
+manipulation of this kind rather than steps of the argument.
+10
+The depth of an element is the length of the longest path to primitives in the dependency DAG,
+i.e., the maximum number of successive reference-expansion steps required to reach generators.
+Primitives have depth 0. And.right refers only to primitives, so it has depth 1. A longest path from
+simple_lemma is simple_lemma → And.right → And, so simple_lemma has depth 2.
+Table 2 summarizes the correspondence with the monoid quantities of Section 2.
+Mathlib Monoid
+primitives (Sort, core elements without a body) generators 𝐺
+named elements macros 𝑀, so 𝐺
+′ 
+= 𝐺 ∪ 𝑀
+unwrapped length |𝑤|
+𝐺
+wrapped length |𝑤|
+𝐺
+′
+\{𝑤}
+depth longest macro chain under optimal
+representation (Section 3.7)
+Table 2. Correspondence between Mathlib measurements and monoid quantities.
+3.3. Distributions of wrapped and unwrapped lengths, and depth. Figures 2(a)–(c) show the
+distributions of written Mathlib elements by log
+2 
+(unwrapped length), wrapped length, and depth,
+for the three Mathlib versions we study. In each case, the distribution is concentrated at low values
+with a long tail. The declines at large values reflect finite-size effects: Mathlib’s coverage is uneven,
+and the tails extend and fill in as the library grows. From October 2024 to October 2026, the number
+of written elements grew by 48%, while the number of elements with unwrapped length below 2
+21
+stayed about the same and the number of elements at depth 200 or more grew by a factor of 3.4.
+The maximum depth grew from 321 to 362.
+In principle, the growth rate of Mathlib could be read from the rise of the histogram of unwrapped
+length, Figure 2(a). However, this rise spans only about one order of magnitude, from about 600 to
+6,000 elements per bin, and its lower part barely changes between versions. We therefore turn to
+indirect measures to infer Mathlib’s asymptotic growth rate.
+10
+Proofs by tactics have the largest reference counts: about 90% of the written theorems with more than 16,000
+references are proved by tactics, whereas about half of all written theorems are. A typical written element with more
+than 16,000 references refers to about 100 distinct elements, a few hundred times each. Beyond 16,000 references,
+each doubling of the reference count adds only about 2 bits to the median unwrapped length, compared with about 9
+bits below it.
+
+18 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+0 100 200 300 400
+log
+2 
+(unwrapped length)
+0
+2000
+4000
+6000
+Number of elements
+ 
+October 2024
+October 2025
+October 2026
+(a)
+0 100 200 300
+Wrapped length
+0
+2000
+4000
+6000
+8000
+10000
+Number of elements
+ (b)
+0 100 200 300
+Depth
+0
+1000
+2000
+3000
+4000
+5000
+Number of elements
+ (c)
+Figure 2. Distributions of written Mathlib elements in October 2024, 2025, and
+2026 (light to dark) by (a) log
+2 
+(unwrapped length), (b) wrapped length, and (c)
+depth, in bins of width 2.
+3.4. Unwrapped length versus wrapped length. Figure 3 shows median log
+2 
+(unwrapped length)
+versus wrapped length. This plot is the Mathlib counterpart of the expansion function 𝑓
+𝐺
+′ 
+(𝑠) of
+Section 2, with two differences. It shows only the elements of Mathlib’s “macro set,” and it shows
+the median unwrapped length at each wrapped length, whereas 𝑓
+𝐺
+′ 
+(𝑠) is the largest 𝐺-length up
+to which every element can be written with at most 𝑠 symbols of 𝐺
+′
+. The relationship between
+log
+2 
+(unwrapped length) and wrapped length is approximately linear, with slope about 0.26 bits per
+token, so the median unwrapped length grows exponentially with wrapped length. The curves rise
+from October 2024 to October 2026: at about 100 tokens, the median unwrapped length grows
+from 2
+87 
+to 2
+94
+, and the slope from 0.20 to 0.26 bits per token. Here and below, we fit slopes to
+the medians over single tokens or single levels that hold at least 20 elements; the figures merge
+consecutive values until each point holds at least 200.
+Notice the spike at small wrapped length. It arises from elements of three types, among others:
+(i) abbreviations, such as isOpenMap_proj from the module Topology.VectorBundle.Basic with
+wrapped length 7 and unwrapped length 7.9 · 10
+65
+; (ii) “final” theorems using complex intermediate
+ones, such as integrable from the module Analysis.Calculus.BumpFunction.Normed with wrapped
+length 9 and unwrapped length 1.4 · 10
+72
+; (iii) special cases of complex statements, such as
+differentiable_completedZeta
+0 
+from the module NumberTheory.LSeries.RiemannZeta, which states
+that the completed Riemann zeta function with its poles removed is entire and is proved as the
+case 𝑎 = 0 of the corresponding statement for Hurwitz zeta functions, with wrapped length 9 and
+unwrapped length 2.1 · 10
+94
+. (Module names link to the corresponding source.)
+3.5. Wrapped length versus depth. Figure 4 shows the median wrapped length as a function of
+depth. The relationship is flat to mildly linear: in all three versions, median wrapped length lies
+between about 13 and 65 tokens up to depth 200 and between about 35 and 100 beyond it, and
+the data does not distinguish a constant from a mild linear trend. In either reading, individual
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 19
+0 50 100 150 200 250 300 350
+Wrapped length
+60
+80
+100
+120
+140
+Median log
+2
+ 
+(unwrapped length)
+ 
+October 2024
+October 2025
+October 2026
+Figure 3. Median log
+2 
+(unwrapped length) versus wrapped length, in October 2024,
+2025, and 2026 (light to dark). Each point is the median over consecutive wrapped
+lengths holding at least 200 elements.
+definitions grow at most mildly with depth. This is to be expected: a defining expression that grows
+long is split into named pieces, so modularization takes over as wrapped length increases.
+0 50 100 150 200 250 300 350
+Depth
+20
+40
+60
+80
+100
+Median wrapped length
+October 2024
+October 2025
+October 2026
+Figure 4. Median wrapped length versus depth, in October 2024, 2025, and 2026
+(light to dark). Each point is the median over consecutive depths holding at least
+200 elements.
+3.6. Unwrapped length versus depth. Figure 5 shows the median log
+2 
+(unwrapped length) as
+a function of depth. The relationship is approximately linear with slope close to 1 (1.06,
+
+20 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+0.95, and 1.10 bits per level in October 2024, 2025, and 2026), indicating that unwrapped
+length grows exponentially with depth: each additional layer of definitions provides a roughly
+constant multiplicative gain in primitive count. The maximum depth is 362, reached by
+CompletelyPositiveMap.map_cstarMatrix_nonneg, the statement that a completely positive map be-
+tween 𝐶
+∗
+-algebras, applied entrywise, takes positive matrices to positive matrices; its unwrapped
+length is 3.0 · 10
+119
+. The longest element, the algebraic geometry entry noted in the introduction,
+has depth 246 and unwrapped length 5.7 · 10
+120
+; the median unwrapped length at that depth is about
+2 · 10
+87
+.
+At large depths, the October 2025 curve lies below the other two: at depth 150, for instance,
+the median unwrapped length is 2
+180
+, 2
+162
+, and 2
+181 
+in October 2024, 2025, and 2026. Tracing
+individual theorems shows that this dip comes largely from how Lean turns the same code into
+proofs: for instance, much of the rise after 2025 comes from two instances underlying the real
+numbers whose source code did not change but whose generated proofs grew several-fold.
+Figures 3 and 5 show that the median log
+2 
+(unwrapped length) grows linearly with wrapped
+length and with depth, with slopes of about 1/4 and 1, respectively. Naively, this implies that
+wrapped length grows linearly with depth at about 4 tokens per level. However, Figure 4 shows
+median wrapped length growing by well under one token per level. This apparent inconsistency
+is due to marginalization: given a joint distribution 𝑝(𝑋, 𝑌 , 𝑍), where 𝑋 is the unwrapped length,
+𝑌 the wrapped length, and 𝑍 the depth, the marginals 𝑝(𝑋, 𝑌 ) and 𝑝(𝑋, 𝑍) do not, in general,
+determine 𝑝(𝑌 , 𝑍).
+0 50 100 150 200 250 300 350
+Depth
+0
+50
+100
+150
+200
+250
+300
+350
+Median log
+2
+ 
+(unwrapped length)
+ 
+October 2024
+October 2025
+October 2026
+Figure 5. Median log
+2 
+(unwrapped length) versus depth, in October 2024, 2025,
+and 2026 (light to dark). Each point is the median over consecutive depths holding
+at least 200 elements. The approximately linear relationship indicates exponential
+growth of unwrapped length with depth.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 21
+3.7. Discriminating between regimes. We now compare the Mathlib measurements with the
+monoid models of Section 2, using the correspondence of Table 2.
+Unwrapped length corresponds directly to the 𝐺-length |𝑢|
+𝐺 
+in the monoid: both count the
+total number of primitive symbols after fully expanding all references. The wrapped length of an
+element 𝑢 ∈ 𝐺
+′ 
+in the monoid is |𝑢|
+𝐺
+′
+\{𝑢}
+: the minimum cost to represent 𝑢 using all generators
+in 𝐺
+′ 
+= 𝐺 ∪ 𝑀 except 𝑢 itself, where each generator (primitive or macro) contributes cost 1. This
+mirrors the Mathlib wrapped length, the number of tokens in an element’s source code, in which
+each named element that the code uses costs one token.
+The depth of an element 𝑢 in the monoid generated by 𝐺
+′ 
+is defined recursively using its optimal
+representations, the representations of 𝑢 in 𝐺
+′ 
+\ {𝑢} that use the fewest symbols.
+11 
+Every primitive
+𝑔 ∈ 𝐺 has depth 0. For elements 𝑢 ∉ 𝐺, we define depth as follows:
+depth(𝑢) = 1 + min
+𝑟 
+max {depth(𝑣) : 𝑣 ∈ 𝐺
+′ 
+\ {𝑢}, 𝑣 appears in 𝑟},
+where 𝑟 runs over the optimal representations of 𝑢 in 𝐺
+′ 
+\ {𝑢}. Depth thus measures the length of the
+longest chain of macro dependencies required to optimally express 𝑢, bottoming out at primitives.
+(Note that the expansion theorems of Section 2 impose only growth rate conditions on the macro
+set.) This is analogous, but not identical, to Mathlib depth, which uses the longest path to primitives
+in the dependency DAG: Mathlib depth reflects authorial choices, while monoid depth reflects the
+intrinsic hierarchical structure under optimal compression.
+We measured these quantities on the named elements of Mathlib, not on all expressions that
+can be formed from them. Accordingly, in each monoid regime we restrict to the elements of the
+generating set 𝐺
+′ 
+= 𝐺 ∪ 𝑀 rather than to all elements of the monoid.
+Table 3 summarizes the relationships among the three quantities for each monoid regime. The
+Parsimony column indicates whether the macro set grows at a strictly slower rate than the ambient
+monoid: subpolynomial macro growth in 𝐴
+𝑛
+, or subexponential macro growth in 𝐹
+𝑛
+. Parsimonious
+macro sets can achieve exponential expansion in 𝐴
+𝑛 
+but only linear expansion in 𝐹
+𝑛 
+(Remark 4).
+We discuss each row in turn below, specializing to 𝐴
+1 
+= N whenever no generality is lost.
+3.7.1. 𝐴
+𝑛
+, place-notation macros (Theorem 1). The macro set is 𝑀 = {𝑏 
+𝑗 
+: 𝑗 ≥ 1} (specializing
+to 𝐴
+1
+). The macro 𝑏 
+𝑗 
+has unwrapped length |𝑏 
+𝑗 
+|
+𝐺 
+= 𝑏 
+𝑗 
+, so log |𝑏 
+𝑗 
+|
+𝐺 
+= 𝑗 log 𝑏. Excluding 𝑏 
+𝑗 
+, the
+shortest representation of 𝑏 
+𝑗 
+is 𝑏 copies of 𝑏 
+𝑗−1
+. The wrapped length of 𝑏 
+𝑗 
+is therefore 𝑏 for every
+𝑗. Since 𝑏
+1 
+= 𝑏 is written as 𝑏 copies of the primitive, its depth is 1, and each higher power adds
+one level, so depth(𝑏 
+𝑗 
+) = 𝑗. Thus log |𝑏 
+𝑗 
+|
+𝐺 
+is linear in depth, wrapped length is flat, and column 3
+is degenerate because wrapped length takes the single value 𝑏.
+For generic elements of 𝐴
+1
+, rather than macros, columns 2 and 3 become linear. The shortest
+representation of an element 𝑥 with 𝐽 + 1 digits in base 𝑏 is its base-𝑏 expansion, as in the proof
+11
+For general monoids this definition will not be algorithmically computable due to lack of or limited cancellation. It
+is effective for 𝐴
+𝑛
+, 𝑁𝑖𝑙
+𝑛,𝑘 
+(discussed later), and 𝐹
+𝑛
+.
+
+22 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+Regime log |𝑤|
+𝐺 
+vs depth |𝑤|
+𝐺
+′
+\{𝑤 } 
+vs depth log |𝑤|
+𝐺 
+vs |𝑤|
+𝐺
+′
+\{𝑤 } 
+Parsimony
+𝐴
+𝑛
+, place notation Linear Flat
+∗ 
+Degenerate
+∗ 
+Yes
+𝐴
+𝑛
+, Fibonacci Linear Linear Linear Yes
+𝐴
+𝑛
+, Waring Linear
+† 
+Flat Degenerate No
+𝐴
+𝑛
+, double-log Exponential Doubly exp. Logarithmic Yes
+𝐹
+𝑛
+, polynomial Degenerate Degenerate Logarithmic Yes
+𝐹
+𝑛
+, probabilistic Linear Flat Degenerate No
+Table 3. Predicted relationships among log |𝑤|
+𝐺 
+(log unwrapped length), |𝑤|
+𝐺
+′
+\{𝑤}
+(wrapped length), and depth for each monoid regime. Measurements are restricted
+to elements of 𝐺
+′ 
+= 𝐺 ∪ 𝑀. “Degenerate” means the independent variable (i.e.,
+the “x” in “y vs x”) is bounded. The asterisk (∗) indicates that if a generic element
+of the monoid is considered then Flat → Linear and Degenerate → Linear; see
+Section 3.7.7 for discussion. The dagger (†) marks that depth in the Waring regime
+is not fixed by Waring’s theorem; column 1 is linear in our computations for 𝑘 = 2,
+3, and 4.
+of Theorem 1. Its wrapped length is its digit sum, on average (𝑏 − 1)/2 per digit, and its depth is
+𝐽 + 1, so both grow in proportion to log 𝑥 = log |𝑥|
+𝐺 
+.
+3.7.2. 𝐴
+𝑛
+, Fibonacci macros (Theorem 6). The macro set is 𝑀 = {Fib
+2 𝑗+1 
+: 𝑗 ≥ 1}, the odd-
+indexed Fibonacci numbers (specializing to 𝐴
+1
+). By Theorem 6, the macro 𝑚 
+𝑗 
+= Fib
+2 𝑗+1 
+has
+log |𝑚 
+𝑗 
+|
+𝐺 
+= 2 𝑗 log 𝜑 + 𝑂 (1), wrapped length 𝑗 + 1, and depth 𝑗, so all three relationships are
+linear. These macros grow at the same logarithmic rate as place notation and also give exponential
+expansion. Only their wrapped length differs: it grows with depth instead of staying constant. The
+constant wrapped length of place notation, and with it the degenerate column 3, therefore comes
+from its fixed base, not from logarithmic growth or exponential expansion. Generic elements stay
+linear as well: we computed the depth and wrapped length of every element 𝑥 below 10
+6
+, and both
+grow linearly in log 𝑥 = log |𝑥|
+𝐺 
+.
+3.7.3. 𝐴
+𝑛
+, Waring macros (Theorem 3). The macro set is 𝑀 = {𝑚
+𝑘 
+: 𝑚 ≥ 1} for fixed 𝑘 ≥ 2
+(specializing to 𝐴
+1
+). The macro 𝑚
+𝑘 
+has unwrapped length |𝑚
+𝑘 
+|
+𝐺 
+= 𝑚
+𝑘 
+, so log |𝑚
+𝑘 
+|
+𝐺 
+= 𝑘 log 𝑚.
+Its wrapped length is at most 𝑔(𝑘) + 1 for every 𝑚: to see this, write 𝑚
+𝑘 
+= (𝑚 − 1)
+𝑘 
++ 𝑥, and write
+𝑥 as a sum of at most 𝑔(𝑘) 𝑘-th powers by Waring’s theorem. Columns 2 and 3 are therefore flat
+and degenerate, as for place notation.
+Waring’s theorem does not determine the depth, so we computed it for 𝑘 = 2, 3, and 4, with 𝑚
+up to 2000, 464, and 100. In all three cases depth(𝑚
+𝑘 
+) grows like 𝑐 log
+2 
+𝑚; a least-squares fit over
+𝑚 ≥ 16 gives 𝑐 ≈ 1.2, 3.3, and 1.2, so column 1 is linear.
+The Waring and place-notation regimes thus give the same predictions in the first three columns
+of Table 3 but differ in parsimony. They also differ for generic elements: under Waring macros
+every 𝑥 has wrapped length at most 𝑔(𝑘) by Waring’s theorem, so columns 2 and 3 stay flat and
+degenerate, whereas under place notation they become linear.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 23
+3.7.4. 𝐴
+𝑛
+, double-logarithmic growth (Theorem 7). The macro set is 𝑀 = {𝑏
+𝑏 
+𝑗
+: 𝑗 ≥ 0} (special-
+izing to 𝐴
+1
+). Write 𝑚 
+𝑗 
+= 𝑏
+𝑏 
+𝑗
+, so that 𝑚
+0 
+= 𝑏, 𝑚
+1 
+= 𝑏
+𝑏
+, and so on, and log |𝑚 
+𝑗 
+|
+𝐺 
+= 𝑏 
+𝑗 
+log 𝑏.
+Excluding 𝑚 
+𝑗 
+, the shortest representation of 𝑚 
+𝑗 
+is 𝑏 copies of the primitive for 𝑗 = 0 and 𝑚 
+𝑗 
+/𝑚 
+𝑗−1
+copies of 𝑚 
+𝑗−1 
+for 𝑗 ≥ 1. Hence depth(𝑚 
+𝑗 
+) = 𝑗 + 1, and for 𝑗 ≥ 1 the wrapped length of 𝑚 
+𝑗
+is 𝑊
+𝑗 
+= 𝑚 
+𝑗 
+/𝑚 
+𝑗−1 
+= 𝑏
+(𝑏−1)𝑏 
+𝑗 −1
+. For 𝑏 = 2, the macros 2, 4, 16, 256, . . . have depths 1, 2, 3, 4, . . .
+and wrapped lengths 2, 2, 4, 16, . . .. Thus log |𝑚 
+𝑗 
+|
+𝐺 
+grows exponentially in depth (column 1), and
+wrapped length grows doubly exponentially in depth (column 2). Since log 𝑊
+𝑗 
+= (𝑏 − 1)𝑏 
+𝑗−1 
+log 𝑏,
+we have log |𝑚 
+𝑗 
+|
+𝐺 
+= 
+𝑏
+𝑏−1 
+log 𝑊
+𝑗 
+, so log |𝑚 
+𝑗 
+|
+𝐺 
+grows logarithmically in wrapped length (column 3).
+All three columns are inconsistent with the Mathlib data.
+3.7.5. 𝐹
+𝑛
+, polynomial-growth macros (Theorem 4). The macro set has at most 𝑐ℓ
+𝑝 
+elements of
+each length ℓ, out of 𝑛
+ℓ 
+words of that length, so it is parsimonious. Assume the macros of each
+length are chosen at random, and let 𝑚 be a macro of length 𝑟. The chance that some macro of
+length ℓ occurs inside 𝑚 is 𝑂 (𝑟 ℓ
+𝑝 
+𝑛
+−ℓ
+), so with high probability only macros of length 𝑂 (log 𝑟)
+occur inside 𝑚. These are in turn written with macros of length 𝑂 (log log 𝑟), and so on, so the
+depth of 𝑚 is effectively bounded and columns 1 and 2 are degenerate. The proof of Theorem 4
+shows that, with high probability, a random word of length 𝑟 needs more than 𝑟/𝑑 generators, where
+𝑑 is the constant of the theorem. The wrapped length of 𝑚 is therefore between 𝑟/𝑑 and 𝑟, and
+log |𝑚|
+𝐺 
+= log 𝑟 grows logarithmically in wrapped length (column 3). For example, with 𝑛 = 2
+and one random macro of each length up to 2000, the macros longer than 500 have depth 4 or 5
+and wrapped length about 0.45 𝑟. All three columns are inconsistent with the Mathlib data.
+Other scalings are possible if the macros are not random. For instance, the powers of 𝑎
+1 
+form a
+copy of 𝐴
+1 
+inside 𝐹
+𝑛
+. Placing the macro set of Theorem 1 or 6 on it reproduces the abelian scaling,
+but the expansion is only linear, since a word such as 𝑎
+𝑟
+2 
+still needs 𝑟 generators.
+3.7.6. 𝐹
+𝑛
+, probabilistic sparse macros (Theorem 5). The macro set consists of a small family of
+words with a short period, such as 𝑎
+1
+𝑎
+2
+𝑎
+1
+𝑎
+2 
+· · · 𝑎
+1
+𝑎
+2
+, and a random family in which each word of
+length ℓ ≥ 2 is included with probability 1/log(𝑒 + ℓ). There are therefore about 𝑛
+𝑟 
+/log 𝑟 macros of
+length 𝑟: exponentially many, so the set is not parsimonious, but a vanishing fraction 1/log 𝑟 of the
+𝑛
+𝑟 
+words of that length. Let 𝑚 be a macro of length 𝑟. Cutting 𝑚 at one of its 𝑟 − 1 positions gives
+two shorter words, and both are generators (macros or single letters) with probability at least about
+1/(log 𝑟)
+2
+. Different cuts give different words, so these events are nearly independent, and at least
+about 𝑟/(log 𝑟)
+2 
+cuts are expected to give two generators. Almost every macro is therefore two
+generators joined together, so its wrapped length is 2: this implies that column 2 is flat and column
+3 is degenerate. Each cut leaves a piece of length at least 𝑟/2, so each level of depth at most halves
+the length and depth(𝑚) ≥ log
+2 
+𝑟. The cut exactly in the middle rarely gives two generators, but
+one of the many cuts near the middle almost always does, so each level roughly halves the length
+and depth(𝑚) ≈ log
+2 
+𝑟. Column 1 is therefore linear, with about one bit of log
+2 
+|𝑚|
+𝐺 
+per level. For
+
+24 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+example, with 𝑛 = 2, 20 random macros of each length 128, 256, 512, and 1024 all have wrapped
+length 2 and depth log
+2 
+𝑟 + 1 or log
+2 
+𝑟 + 2. The same argument applies to any word, macro or not:
+almost every word of length 𝑟 needs only two generators. Columns 1 and 2 are thus consistent with
+the Mathlib data, but column 3 is degenerate, even for generic words, as for Waring macros.
+3.7.7. Summary and Identifying the “Macro Set”. In the Mathlib data, column 1 is approximately
+linear (Figure 5), column 2 is flat to mildly linear (Figure 4), and column 3 is approximately linear
+(Figure 3). The double-logarithmic and 𝐹
+𝑛 
+polynomial regimes are inconsistent with the data in all
+three columns. The place-notation, Waring, and 𝐹
+𝑛 
+probabilistic regimes are consistent with the
+data in columns 1 and 2, but their macros have bounded wrapped length, so column 3 is degenerate.
+The Fibonacci regime, which has the same logarithmic growth as place notation, is linear in all
+three columns, so logarithmic-growth macros allow either reading of column 2, flat or mildly
+linear. For generic elements, place notation also becomes linear in columns 2 and 3 (the asterisks in
+Table 3), whereas under Waring and 𝐹
+𝑛 
+probabilistic macros almost every element still has bounded
+wrapped length and column 3 stays degenerate. This points to 𝐴
+𝑛 
+with logarithmic-growth macros,
+such as place notation or Fibonacci, which, unlike the Waring and 𝐹
+𝑛 
+probabilistic macro sets, are
+parsimonious.
+The Mathlib data take every non-primitive element as a macro, a convenient choice but not a
+parsimonious one. Many elements are abbreviations or special cases (Section 3.4) that only cite
+a deep element, and making them macros saves only a few tokens, since one could cite the deep
+element directly. Other elements save a great deal, for instance the filter abstraction, which treats
+many kinds of limits as one, so that one theorem about filters covers many limit theorems at once.
+Finding the right “macro set” is a central open problem.
+Following Mathlib from version to version, one can see macros like filters being created. Since
+2019, Mathlib has contained the hyperreal numbers, the real numbers extended by infinitely small
+and infinitely large numbers. Until 2026 they came with six definitions of their own, such as
+Infinitesimal, and many short lemmas of the kind described above. These were then subsumed
+by two definitions that apply to every ordered field: the Archimedean class of an element (its order
+of magnitude) and its standard part (for a finite element, the nearest real number).
+12 
+The hyperreal
+module shrank from 6,361 to 1,920 tokens while the modules holding the two new definitions
+grew by about as much, so the same written length expanded its reach from the hyperreals to every
+ordered field.
+One simple approach to refining the “macro set” is to filter by in-degree in the dependency
+graph, removing elements in the bottom 𝑥 percentile for varying 𝑥. Removing an element from 𝑀
+leaves unwrapped lengths unchanged, but increases wrapped lengths and decreases depths. Another
+option is to restrict the “macro set” to definition-like elements (in Lean, those whose type ends
+in a universe Sort u). These make up 3% of the written elements of Mathlib and provide little
+12
+Mathlib pull request 33650.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 25
+compression: taking only them as macros shortens the median written element by a factor of about
+2
+11 
+from its unwrapped length, while taking every element as a macro shortens it by a factor of
+about 2
+67
+. One could also formulate the problem as an optimization, e.g., given a dependency
+DAG, find the “macro set” of fixed size 𝑘 that minimizes the total wrapped length. Whether these
+or related approaches give a parsimonious “macro set” that still agrees with the predictions of 𝐴
+𝑛
+with logarithmic-growth macros is an open question.
+The difficulty of identifying the “macro set” may reflect limitations of Mathlib itself as a proxy
+for HM. An enriched representation that captures relationships Mathlib leaves implicit (for instance,
+that a family of related theorems are instances of a single pattern), or permits (as a hypergraph
+does) storage of multiple proofs of the same theorem, might admit a more satisfactory “macro set.”
+Finding a representation with an identifiable “macro set” is not merely a question of library science:
+it could reveal new mathematical structure and help direct automated agents.
+4. Discussion
+4.1. Monoids as models. Monoids model the sequential structure of proofs; for the dependency
+structure, where multiple premises are consumed simultaneously, 𝑛-categories and “globular mag-
+mas” offer alternative frameworks. Inspired by the “growth of groups” [Mil68], which is essentially
+independent of generating set, one might expect that the choice of formal system should not greatly
+affect the shape of mathematics. However, the recursive nature of mathematics leads to unex-
+pectedly large distortions: rewriting between different formulations of a mathematical theory with
+identical proof power can be non-recursively inefficient (see [BDF26] and references therein). If
+rules and syntax are fixed, the underlying minimal-proof DAG is a discrete metric space with the
+axioms as base point. This metric geometry is modeled by the Cayley-graph geometry of each
+monoid and underlies the concepts of polynomial and exponential growth.
+4.2. Monoids rather than groups. Groups introduce inverses, and inverses complicate the expan-
+sion analysis. This difficulty has historical precedent: Post [Pos47] encoded the halting problem
+into the word problem for monoids in 1947, but extending this to groups required another decade
+of work by Novikov and Boone [Nov55, Boo59]. The gap reflects the technical complications that
+inverses introduce.
+For our purposes, the problem is concrete. In the free group, any word 𝑤 can be written with
+length 2 by choosing macros 𝑚 and 𝑚
+′ 
+that nearly cancel: 𝑚𝑚
+′ 
+= 𝑤. By making 𝑚 and 𝑚
+′
+sufficiently long, we can do this for every word while keeping the macro density arbitrarily small.
+This “cancellation trick” trivializes the expansion question for groups.
+One might object that deduction rules like Modus Ponens (𝐴 → 𝐵, 𝐴 ⊢ 𝐵) involve a kind of
+cancellation. However, reversible logic is universal with only modest overhead [Ben73], so cancel-
+lation is not essential to computation. More pragmatically, free monoids admit exact analysis—we
+stand where the light is good.
+
+26 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+While on the topic of groups, there is a Lie-theoretic analogy worth noting: the inclusion
+𝐴
+𝑛 
+↩→ 
+Î
+𝑛
+𝑖=1 
+𝐹
+𝑛
+𝑖 
+resembles the inclusion of a maximal torus 𝑇
+𝑛 
+↩→ 𝑈 (𝑛). If 𝐴
+𝑛 
+is broadened to
+the free-nilpotent monoids 𝑁𝑖𝑙
+𝑛,𝑘 
+(𝑛 the homological rank, 𝑘 the nilpotency level), then 𝐴
+𝑛 
+and
+𝑁𝑖𝑙
+𝑛,𝑘 
+loosely play the roles of the abelian factor 𝐴 and the nilpotent factor 𝑁 in the Iwasawa
+decomposition 𝐺 = 𝐾 𝐴𝑁 of a semisimple Lie group. (Unlike 𝐴
+𝑛
+, the monoid 𝑁𝑖𝑙
+𝑛,𝑘 
+with 𝑘 ≥ 2
+admits no embedding into a product of free monoids.)
+4.3. Nilpotent and solvable monoids. The dichotomy between 𝐴
+𝑛 
+and 𝐹
+𝑛 
+reflects different growth
+rates: polynomial versus exponential. This difference, not abelian versus non-abelian, is what
+matters.
+The nonnegative Heisenberg monoid illustrates the polynomial-growth case.
+13 
+It is nilpotent and
+non-abelian, and of polynomial growth. Here again, and in all free nilpotent monoids, logarithmic-
+growth macros yield exponential expansion, just as for 𝐴
+𝑛
+. The proof is simple. 𝑁𝑖𝑙
+𝑛,𝑘 
+is the
+monoid with 𝑛 “base” generators, with additional secondary generators to simulate commutation,
+and the minimal relations needed to encode the level-𝑘 right-nested commutators (recall we have
+no inverses in these monoids). All these generators, and their number is polynomial in 𝑛 and 𝑘,
+individually generate a copy of N. Build separate macro sets in each of these N-directions. Then
+take the union of these N-macro-sets to be the macro set for 𝑁𝑖𝑙
+𝑛,𝑘 
+. Up to polynomial factors it
+will have the same expansion function as the mini-macro-sets in each N. Among monoids with
+cancellation (meaning 𝑎𝑐 = 𝑏𝑐 implies 𝑎 = 𝑏, and 𝑐𝑎 = 𝑐𝑏 implies 𝑎 = 𝑏), polynomial growth
+is characterized by a theorem of Grigorchuk [Gri88] extending Gromov’s criterion [Gro81]: a
+finitely generated cancellative monoid has polynomial growth if and only if it contains a nilpotent
+(in Malcev’s sense) sub-monoid of finite index. So there is at hand a well-understood class of
+slow-growth monoids to help us model HM.
+The nonnegative sector of the SOL lattice illustrates the exponential-growth case. This monoid
+is solvable and non-abelian—more structured than a free monoid—but still has exponential growth.
+Counting arguments parallel to Theorem 4 suggest that it admits no polynomially growing macro
+set with superlinear expansion.
+4.4. Formal mathematics resists compression. That human mathematics compresses well is
+familiar from experience and confirmed by our Mathlib analysis. Less obvious is that FM, as a
+whole, must contain vast regions that resist compression.
+By compression we mean something specific: reductive compression, the local substitution of
+definitions, not arbitrary algorithmic encoding. The digits of 𝜋 illustrate the distinction. The
+number 𝜋 has low Kolmogorov complexity—a short program computes it—but the digit string
+admits no known local compression via pattern substitution. Reductive compression requires
+finding a repeated structure to name. High reductive compressibility does, however, imply low
+13
+The nonnegative Heisenberg monoid consists of 3 × 3 nonnegative integer matrices with zeros below the diagonal
+and ones on the diagonal. It can be presented as ⟨𝑎, 𝑏, 𝑧 | 𝑎𝑏 = 𝑏𝑎𝑧, 𝑎𝑧 = 𝑧𝑎, 𝑏𝑧 = 𝑧𝑏⟩.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 27
+Kolmogorov complexity, since the DAG of definitions encodes a short reconstruction procedure.
+Moreover, this procedure runs in time linear in the length of the expanded element, so reductively
+compressible elements have low logical depth in the sense of Bennett [Ben88]. Thus reductive
+compressibility is a more restrictive condition than low Kolmogorov complexity.
+With this understanding, the incompressibility of most of FM follows from standard complexity
+assumptions. Consider theorems of the form “the Boolean formula 𝑆 is unsatisfiable.” We argue
+that for typical 𝑆 such theorems lie outside HM. Such statements are easy to write down, but for
+generic 𝑆 the shortest proofs are believed to be exponentially long—essentially, one must check
+all possible variable assignments. Proofs compressed by local introduction of definitions are
+precisely proofs in an extended Frege system, and no system of definitions is believed to shortcut
+this exhaustive search: polynomial-size proofs of all such statements, in some proof system, would
+imply NP = coNP [CR79]. (coNP is the mirror of NP: a satisfying assignment is a short, checkable
+certificate that a formula is satisfiable, whereas certifying that one is unsatisfiable—the coNP
+side—has no known short form, which NP = coNP would supply.)
+Thus HM consists of the compressible regions of FM—the mathematics where definitions provide
+leverage. This motivates our search for monoid models that are highly compressible (modeling HM)
+yet embed in larger monoids that resist compression (modeling FM). Compressibility may even
+serve as a first approximation to mathematical taste; Section 5 develops this idea, distinguishing
+reductive compression (shortening an element with definitions) from deductive compression (a
+short statement with a long proof) and using PageRank to combine both into an automated measure
+of mathematical interest.
+4.5. Comparison with cellular automata. Kolmogorov complexity anticipates the action of any
+possible algorithm and thus has no locality restriction, whereas reductive compression requires the
+algorithm to act locally. A cellular automaton (CA) also acts locally, but on a fixed lattice or graph.
+In reductive compression, the underlying lattice also undergoes collapsing at each step (as well
+as changing its site labels); this kind of dynamic may be called a “collapsing cellular automaton”
+(CCA), and is how we think of compression operationally.
+4.6. A self-referential remark. In writing this paper, we have introduced a new mathematical
+concept: the expansion function 𝑓
+𝐺
+′ 
+(𝑠). This generalizes a notion from additive number theory.
+The order of a subset 𝑆 ⊆ N as an additive basis is the fewest copies of 𝑆 whose sumset equals
+N; its asymptotic order is the fewest copies whose sumset contains every sufficiently large integer.
+When 𝑆 is too sparse for any finite number of copies to cover N, these notions break down. Our
+expansion function measures instead how large a ball can be covered by sums of at most 𝑠 elements
+from 𝐺
+′
+—a natural generalization when infinite coverage is impossible.
+That we were led to introduce a definition while studying the role of definitions in mathematics
+is perhaps fitting. Definition formation is so natural to mathematical practice that even analyzing
+math requires new definitions.
+
+28 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+5. Application and Outlook
+Can we give AI agents a sense of direction—an automated criterion for which mathematical
+statements merit attention? Surely historical and cultural factors influence human judgments of
+mathematical interest, but here we attempt to identify observables intrinsic to the mathematical
+representations themselves (see also [BDF26]).
+𝐺 𝐺
+′ 
+\ {𝑢}
+𝑆 |𝑆|
+𝐺 
+|𝑆|
+𝐺
+′
+\{𝑢}
+𝐵 |𝐵|
+𝐺 
+|𝐵|
+𝐺
+′
+\{𝑢}
+Table 4. Four measures of an element with signature 𝑆 (statement) and body 𝐵
+(proof). The ratio between the two columns measures reductive compression; the
+ratio down the 𝐺 column measures deductive compression.
+The central thesis of this paper suggests compressibility as a natural candidate. Here we consider
+two types. For any element 𝑢 in a mathematical corpus, whether a definition, lemma, or theorem,
+define the reductive compression:
+𝑇
+0 
+(𝑢) = 
+|𝑆|
+𝐺 
++ |𝐵|
+𝐺
+|𝑆|
+𝐺
+′
+\{𝑢} 
++ |𝐵|
+𝐺
+′
+\{𝑢}
+,
+the ratio of unwrapped to wrapped length for the full element (signature plus body). Here, we are
+using the monoid notation defined in Section 3.7, where | · |
+𝐺 
+corresponds to unwrapped length
+and | · |
+𝐺
+′
+\{𝑢} 
+to wrapped length. Table 4 summarizes the four resulting measures of an element.
+Elements with large 𝑇
+0 
+(“taste”) live in regions where definitions provide substantial leverage—
+precisely the regions we have identified with human mathematics. An agent exploring mathematics
+can track the average value of 𝑇
+0 
+as it moves from region to region. This might assist it in staying
+close to HM. Although this risks biasing the agent toward abstraction—which should not be pursued
+for its own sake—𝑇
+0 
+can contribute to an agent’s sense of direction.
+The ratio of unwrapped body length to unwrapped signature length measures another type of
+compressibility, deductive compression
+14
+:
+𝐼
+0 
+(𝑢) = 
+|𝐵|
+𝐺
+|𝑆|
+𝐺
+.
+Elements without bodies (primitives, structure declarations, inductive types) have 𝐼
+0 
+= 0; they
+may still achieve high 𝑇
+0 
+using definitions. Elements with large 𝐼
+0 
+(“interest”) have statements
+that unwrap to little but proofs that unwrap to a lot. One imagines that formalized versions of
+14
+An earlier version of this paper used wrapped lengths, |𝐵|
+𝐺
+′
+\{𝑢} 
+/|𝑆|
+𝐺
+′
+\{𝑢} 
+. That ratio depends on how a formalization
+is packaged. In the Lean formalization of Fermat’s Last Theorem (Section 5.2), the top theorem restates the result and
+proves it in one line by citing the lemma below it, so its wrapped ratio is 0.17. The unwrapped ratio counts the cited
+lemma at its full unwrapped length. The unwrapped ratio rewards theorems with simple statements (like Fermat’s Last
+Theorem) whose proofs require elaborate developments (the theory of elliptic curves).
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 29
+landmark results—Fermat’s Last Theorem, the Poincaré conjecture, resolution of singularities—
+would achieve exceptional compression ratios, their terse statements belying vast proof machinery.
+Section 5.2 tests this on Lean proofs of Fermat’s Last Theorem, a case of the Hodge conjecture,
+and the Riemann Hypothesis. Patel et al. [PRH
++
+26] define a ratio of the same kind: the lines of
+proof a statement needs, over the characters needed to state it. Both counts include what the proof
+or statement depends on, as unwrapped length does, but count each lemma or definition once rather
+than once per use. They train an AI that proposes conjectures in Lean with a reward based on this
+ratio. After training, a separate language model judges far fewer of the AI’s proposals to be already
+in Mathlib, in full or in substance (31%, compared with 92% before training).
+When statements become long enough to encode logical conundrums, 𝐼
+0 
+can be gamed: meta-
+mathematical constructions produce arbitrarily large values for elements of questionable interest.
+For example (and with thanks to Sam Buss), the theorem asserting 𝑘-consistency—that a formal
+system has no proof of 0 = 1 in fewer than 𝑘 symbols—can have a tiny statement, even unwrapped,
+since recursion theory allows the rapid description of certain enormously large integers 𝑘. Fried-
+man and Pudlák [Pud86, Pud87] showed that any proof of 𝑘-consistency in a sufficiently rich (and
+consistent) system has symbol length Ω(𝑘
+𝜀
+) for some 𝜀 > 0. The unwrapped length of such a
+proof, its length written out in primitives, is then also Ω(𝑘
+𝜀
+); so taking 𝑘 to be a rapidly growing
+recursive function of 𝑛—a height-𝑛 tower of exponentials, say—one obtains a family of theorems,
+parameterized by 𝑛, with phenomenally large 𝐼
+0 
+≳ 𝑘
+𝜀
+/log 𝑛. Few would consider these that inter-
+esting on an individual basis: each is one of a huge parameterized family, a logical curiosity rather
+than core mathematics.
+5.1. A PageRank-style refinement. The issue is that 𝐼
+0 
+treats all high-compression elements
+equally, regardless of their role in the broader mathematical structure. A refinement should
+incorporate not just the compression achieved by an element, but also its usefulness in building
+other high-value elements. Patel et al. [PRH
++
+26] measure usefulness directly, as the number of
+results that cite a theorem times the length of its proof. Among Mathlib theorems cited at least
+once, this usefulness correlates with their ratio of proof length to statement length (Spearman 0.76).
+Part of the correlation is built in, since both measures contain the proof length.
+Google’s PageRank algorithm [BP98] offers a natural framework. Consider the full dependency
+graph, with edges pointing from each element to its dependencies. A random walk on this graph
+would accumulate at primitives—the sinks of the DAG—which achieve low compression and are
+not mathematically interesting in the sense we seek. The standard fix is teleportation: at each step,
+with probability 𝛼 the walker follows an edge, and with probability 1 − 𝛼 it jumps to a random
+node. At sinks, which have no outgoing edges, the walker teleports with probability 1. Even with
+uniform teleportation, this may produce nontrivial rankings by identifying useful elements from
+graph structure alone. We suggest biasing teleportation toward high-compression elements. We
+parametrically combine our two compression measures into 𝐽
+0 
+= 𝛽𝑇
+0 
++ (1 − 𝛽)𝐼
+0 
+(after normalizing
+
+30 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+each to comparable scales) for some 0 < 𝛽 < 1, and let an element 𝑢 be chosen as the teleportation
+destination with probability 𝐽
+0 
+(𝑢)/
+Í
+𝑣 
+𝐽
+0 
+(𝑣). The resulting transition matrix is
+𝑃(𝑣, 𝑢) = 𝛼 · 
+𝑤(𝑢, 𝑣)
+𝑊 (𝑢) 
++ (1 − 𝛼) · 
+𝐽
+0 
+(𝑣)
+𝑍 
+,
+where 𝑤(𝑢, 𝑣) is the number of times 𝑢 references 𝑣, 𝑊 (𝑢) = 
+Í
+𝑥 
+𝑤(𝑢, 𝑥) is the total reference count
+of 𝑢, and 𝑍 = 
+Í
+𝑥 
+𝐽
+0 
+(𝑥).
+A stationary distribution 𝜋 satisfies 
+Í
+𝑢 
+𝑃(𝑣, 𝑢)𝜋(𝑢) = 𝜋(𝑣); standard PageRank theory (via the
+Perron–Frobenius theorem) guarantees existence and uniqueness since every node has positive
+teleportation probability. Define
+𝐼
+1 
+(𝑢) = 𝜋(𝑢).
+Elements score highly if they are either high-compression themselves (frequent teleportation des-
+tinations) or depended upon by elements that are visited often. This captures “load-bearing”
+elements: those that support the compressible regions of mathematics. We expect that 𝛼 will need
+to be properly tuned to avoid trivial 𝜋, such as when all mass is concentrated at either the axioms
+or the largest 𝐽
+0 
+elements in the DAG.
+5.2. Fermat, Hodge, and Riemann. In the past few months,
+15 
+there has been an explosion of
+remarkable mathematical results primarily driven by AI: Anthropic gave a Lean formalization
+of Fermat’s Last Theorem (FLT) [Ant26]; OpenAI released proofs of ten open math problems
+[Ope26b] and then, in October, several hundred further results in math and computer science
+(the October release) [Ope26a]; in the past two weeks, Alpöge and Claude [Alp26] gave a Lean
+proof of the Riemann Hypothesis and of the generalized Riemann Hypothesis (GRH) for Dirichlet
+𝐿-functions (Alpöge’s release); and a few days later, Sernau and colleagues, also working with
+Claude, released two much shorter versions of the same proof, a readable edition of about 300,000
+lines of code and a compact edition of about 76,000 [S
++
+26]. We study the results that have been
+formalized in Lean, just as we did Mathlib. In contrast to Mathlib, these works are directed toward
+proving particular theorems rather than being general purpose.
+Table 5 gives the three relations of Section 3 for elements in each work
+16 
+and for the versions of
+Mathlib they were built on. The relation between unwrapped length and depth of Figure 5 carries
+over: about one bit per level in every work. Except in the compact rewrite, the median wrapped
+length of elements is 1.8 to 2.8 times that in Mathlib; in every work it grows faster with depth. The
+bits per token of elements differ between works. The two rewrites show that wordiness (median
+number of tokens per element) is a choice: the compact edition’s elements are half as long as the
+readable edition’s and close to Mathlib’s, yet both gain the same 1.17–1.18 bits per level.
+15
+We write in December 2026.
+16
+We count exact copies once: written elements that agree in kind, last name component, references, wrapped length,
+depth, and unwrapped length. This removes 39% of FLT’s written elements and 9% of the October release’s.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 31
+Work 
+Mathlib
+version Elements 
+Max
+depth 
+Median
+wrapped 
+Bits
+per level 
+Tokens
+per level 
+Bits
+per token
+FLT Aug 2026 430,571 538 87 1.22 0.58 0.27
+Ten proofs Jul 2026 27,616 379 79 1.13 0.37 0.48
+October release Sep 2026 656,047 529 72 1.16 0.28 0.43
+Alpöge’s release Aug 2026 1,035,453 456 110 1.20 0.44 0.33
+RH, readable Oct 2026 23,838 453 95 1.17 0.39 0.13
+RH, compact Oct 2026 10,968 432 47 1.18 0.17 0.32
+Mathlib Jul–Sep 2026 253–258k 360–361 40 1.09–1.10 0.15 0.24–0.25
+Table 5. Slopes of median log
+2 
+(unwrapped length) versus depth (bits per level)
+and of median wrapped length versus depth (tokens per level), both over depths 1–
+300, and of median log
+2 
+(unwrapped length) versus wrapped length (bits per token,
+20–250 tokens). The Elements column counts each work’s own written elements,
+with exact copies counted once, and median wrapped length is in tokens. The last
+row gives the range over the three versions of Mathlib that FLT, the ten proofs, and
+the October release were built on (Alpöge’s release uses the version of FLT; the
+rewrites use a version of October 2026, not measured separately). (In FLT, each
+intermediate theorem is stated in one file and proved in another; we count the two as
+one element.) Medians are taken over bins of one level or one token holding at least
+20 elements; the least certain value is the compact rewrite’s bits per token, which
+ranges over 0.20–0.36 as the minimum is varied from 1 to 30 elements.
+Figure 6 tests whether the landmark results have exceptional reductive or deductive compression.
+An element lies on the diagonal 𝑇
+0 
+= 𝐼
+0 
+when its unwrapped body dominates; elements off the
+diagonal typically lie below it, because their statement itself unwraps a lot, as for the CM Hodge
+result below. For most theorems, the proof (the element’s body) unwraps to at most about a million
+times its statement (its signature). In Mathlib and in each AI work, 3–11% of the theorems have
+𝐼
+0 
+< 1: their proof unwraps to less than their statement; most of these proofs are at most three tokens
+long, e.g., one citation of a lemma about simpler objects. The top theorem of FLT stands apart, as
+expected: its 𝐼
+0 
+≈ 2
+481 
+is the largest of any theorem in Mathlib or in the AI works, and its 𝑇
+0 
+≈ 2
+497
+exceeds that of every element of the August 2026 Mathlib (at most 2
+409
+). The largest values of
+𝐼
+0 
+in Mathlib also belong to landmark results with simple statements: Fermat’s Last Theorem
+for exponent 3 (2
+328
+) and Dirichlet’s theorem on primes in arithmetic progressions (2
+301
+). In the
+October release, 745 theorems have a larger 𝑇
+0 
+than the top theorem of FLT, most of them about
+moduli of abelian varieties. Among them is a Lean proof of a case of the Hodge conjecture, the
+CM Hodge result: on a complex abelian variety with complex multiplication (CM), every rational
+Hodge class is a rational linear combination of classes of algebraic subvarieties. Its Lean statement
+is the Formal Conjectures statement of the Hodge conjecture for abelian varieties [LM
++
+26], with
+complex multiplication added as a hypothesis.
+17 
+The CM Hodge result has 𝑇
+0 
+≈ 2
+583 
+but 𝐼
+0 
+≈ 2
+197
+,
+because its statement alone unwraps to about 2
+393
+, compared with about 2
+22 
+for Fermat’s Last
+17
+This is not the Hodge result on products of K3 surfaces that OpenAI withdrew on 7 October 2026, with two other
+papers, after a sign error was found in one of them; none of the three had been formalized in Lean.
+
+32 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+Theorem. In Alpöge’s work, the Riemann Hypothesis has 𝑇
+0 
+≈ 2
+556 
+and 𝐼
+0 
+≈ 2
+250
+; its statement is
+Mathlib’s statement of the Riemann Hypothesis and unwraps to about 2
+309
+. In that release, 2,233
+theorems have a larger 𝑇
+0 
+than the top theorem of FLT, most of them about abelian varieties or
+theta correspondences, and only one has a larger 𝑇
+0 
+than the Riemann Hypothesis: GRH itself.
+The two rewrites prove the same statement (about 2
+311 
+on their newer Mathlib) to a similar depth
+(452 and 431, compared with 456), yet their Riemann Hypothesis has 𝑇
+0 
+≈ 2
+475 
+(readable) and 2
+499
+(compact). Three proofs of one theorem thus differ in 𝑇
+0 
+by a factor of 2
+81
+.
+0 100 200 300 400 500 600
+log
+2 
+T
+0
+−100
+0
+100
+200
+300
+400
+500
+log
+2
+ 
+I
+0
+Fermat's Last Theorem
+Hodge, CM case
+RH, Alpöge
+RH, compact
+RH, readable
+FLT, exponent 3
+Dirichlet
+AI-written works (FLT, OpenAI, Alpöge)
+Mathlib (human-written)
+Figure 6. log
+2 
+𝑇
+0 
+and log
+2 
+𝐼
+0 
+for elements of the various works: 20,000 drawn
+at random from Mathlib (version of August 2026, gray), and 20,000 from the
+AI works (blue), in roughly equal numbers from FLT, the OpenAI works, and
+Alpöge’s release. The dashed line is the diagonal 𝑇
+0 
+= 𝐼
+0
+. Filled stars mark the
+main theorems: Fermat’s Last Theorem, the CM Hodge result, and the Riemann
+Hypothesis in Alpöge’s release and in its two rewrites. Open stars mark two theorems
+of Mathlib: Fermat’s Last Theorem for exponent 3 and Dirichlet’s theorem on primes
+in arithmetic progressions.
+Figures 7 and 8 follow 𝑇
+0 
+and 𝐼
+0 
+along the longest chain of deductions leading to each main
+theorem. We call a theorem of a work a step if another file of the work cites it (unless it is a
+background fact that Lean supplies automatically, such as “Q has characteristic zero”). Lemmas
+and definitions used only within their own file are not steps but part of the proof of the steps that
+use them. From the main theorem we repeatedly move to the cited step with the longest chain of
+steps beneath it (ties go to the larger unwrapped length), until we reach a step that cites no other
+step: its proof uses only lemmas of its own file, definitions, and Mathlib. We count a chain in steps,
+not in levels of depth: a step is coarser than a level, since it absorbs the lemmas of its file, and the
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 33
+chain skips definitions. The longest chains have 126 steps for Fermat’s Last Theorem, 102 for the
+CM Hodge result, and 128 for the Riemann Hypothesis in Alpöge’s release. These counts include
+the main theorem. In FLT, each theorem is stated in one file and proved in another; we treat the two
+files as one. Since each proof contains the step below it, unwrapped length never falls along a chain.
+𝑇
+0
+, which also divides by the wrapped length, rises from 2
+56
+, 2
+62
+, and 2
+79 
+at the first step to 2
+497
+,
+2
+583
+, and 2
+556 
+at the top. Most of the rise comes in a few jumps, where a large object enters, and
+𝑇
+0 
+is above 2
+369 
+within the first fifth of each chain: these proofs take flight early. The shaded bands
+group the steps by subject. All three chains pass through abelian varieties (higher-dimensional
+analogues of elliptic curves); the chains for the CM Hodge result and the Riemann Hypothesis
+cover much the same ground, although the two works share almost no code. 𝐼
+0 
+compares the proof
+with the statement; it rises when a statement becomes simpler than what it uses, and falls when a
+statement invokes a large object. In FLT, the final rise comes from the move to a statement about
+integers, and the dip by a factor of about 2
+100 
+from step 92 to 99 comes from statements that spell
+out a moduli problem (a model of a Shimura curve that parametrizes abelian surfaces).
+In the two rewrites (Figure 8), each file holds many results, so a chain has fewer, coarser steps
+(54 and 55). Their first step is already about adeles, with 𝑇
+0 
+≈ 2
+266
+. The bands follow the authors’
+folders: background results on adeles and theta functions, then the main argument in the last 18
+steps. Along most of these chains 𝐼
+0 
+stays below 2
+46
+, while every statement on them unwraps to
+at least 2
+269
+: the objects a statement is about already carry the size. Only near the top, where the
+statements become GRH and the Riemann Hypothesis, does 𝐼
+0 
+rise, to 2
+167 
+and 2
+191
+.
+The longest chain of deductions is not where most of the size of these proofs comes from. Instead,
+start at each main theorem and repeatedly move to the cited step of largest unwrapped length. This
+heaviest path has 37 steps for Fermat’s Last Theorem, 22 for the CM Hodge result, and 28 for the
+Riemann Hypothesis in Alpöge’s release. It follows the longest chain for its top 10, 16, and 3 steps.
+Near its lower end, each heaviest path reaches a theorem with at most six steps beneath it whose
+statement alone unwraps to about 2
+436 
+(Fermat’s Last Theorem), 2
+540 
+(the CM Hodge result), and
+2
+544 
+(Alpöge’s release): little deduction lies beneath these theorems, but the objects they are about
+are already very large. In the CM Hodge result, for example, the path ends at a theorem whose
+proof is simply “by definition” (rfl), yet which unwraps to 2
+541 
+(the whole proof unwraps to 2
+590
+).
+In the two rewrites, 99% (readable) and 94% (compact) of the unwrapped length of the Riemann
+Hypothesis lies in copies of a single numerical constant 𝑐.
+18 
+For Alpöge’s release, Figure 8 itself
+shows that the longest chain misses most of the size. Two steps below the top, the chain reaches
+a theorem whose proof cites, among others, two steps: one has 124 steps beneath it and unwraps
+18
+The proof works with what it calls admissible data: scales 𝑥, 𝑥
+1
+, and 𝑏 chosen far apart, the first condition on them
+being 10
+12
+𝑐 ≤ log log 𝑏. Here 𝑐 is a few explicit terms plus a number whose existence a theorem proves. Lean defines
+that number by choosing one, so the definition of 𝑐 contains the theorem’s proof, and 𝑐 unwraps to about 2
+404 
+(readable)
+and 2
+415 
+(compact), nearly all of it that proof. Every statement about admissible data mentions 𝑐 through this condition,
+and 𝑐 appears about 2
+73 
+(readable) and 2
+87 
+(compact) times when the Riemann Hypothesis is fully unwrapped.
+
+34 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+to 2
+442
+, the other has 106 steps beneath it and unwraps to 2
+558
+. The chain follows the branch with
+more steps, so near the top 𝑇
+0 
+jumps by a factor of about 2
+116
+, where the larger branch joins.
+Overall, the AI works reproduce Mathlib’s growth of about one bit per level, while their wrapped
+lengths, and with them their bits per token, depend on how they were written. As anticipated,
+Fermat’s Last Theorem, whose statement is the simplest of the main theorems, has the largest 𝐼
+0 
+of
+any theorem we measured. But 𝑇
+0 
+depends on how a proof is built: three proofs of the Riemann
+Hypothesis differ in 𝑇
+0 
+by a factor of 2
+81
+, and in the proofs we traced, the size enters through the
+objects that statements are about rather than along the longest chain of deductions.
+0 50 100
+proof step (FLT at the right)
+0
+100
+200
+300
+400
+500
+600
+log
+2
+modular forms,
+Frey curve
+abelian
+varieties
+algebraic
+curves
+T
+0 
+= 2
+497
+I
+0 
+= 2
+481
+T
+0
+I
+0
+Fermat's Last Theorem (FLT)
+0 50 100
+proof step (Hodge at the right)
+0
+100
+200
+300
+400
+500
+600
+log
+2
+moduli
+abelian
+varieties
+cohomology,
+line bundles 
+T
+0 
+= 2
+583
+I
+0 
+= 2
+197
+T
+0
+I
+0
+Hodge, CM case
+Figure 7. log
+2 
+𝑇
+0 
+and log
+2 
+𝐼
+0 
+along the longest chain of deductions leading to
+Fermat’s Last Theorem and to the CM Hodge result of the October release (at the
+right of each panel); each step is cited by the step above it (steps are defined in the
+text). Shaded bands group the steps by subject, as read from their names.
+5.3. Some Open Questions. First, the computational challenge: determining optimal compression
+requires searching over possible definitions, which is computationally expensive. Our interest
+measures assume a fixed set of definitions, but an agent exploring FM would need to propose new
+definitions on the fly. Can this be done efficiently enough to guide exploration?
+Second, definitional compression occupies one extreme of a spectrum. At the other extreme
+is Kolmogorov complexity, which allows arbitrary algorithmic compression but is uncomputable.
+Definitional compression is local and efficiently verifiable: applying a definition requires only
+checking that certain properties have been derived, and the process runs in time linear in the length
+of its output (in Bennett’s [Ben88] terminology, it has low “logical depth”). Is there useful middle
+ground—compression methods more powerful than local substitution but still computationally
+tractable?
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 35
+0 50 100
+proof step (RH at the right)
+0
+100
+200
+300
+400
+500
+600
+log
+2
+L-functions
+abelian
+varieties
+cohomology
+T
+0 
+= 2
+556
+I
+0 
+= 2
+250
+T
+0
+I
+0
+RH, Alpöge's release
+0 20 40
+proof step (RH at the right)
+0
+100
+200
+300
+400
+500
+600
+log
+2
+main
+argument
+theta
+functions
+adeles
+T
+0 
+= 2
+475
+I
+0 
+= 2
+167
+T
+0
+I
+0
+RH, readable rewrite
+0 20 40
+proof step (RH at the right)
+0
+100
+200
+300
+400
+500
+600
+log
+2
+main
+argument
+theta
+functions
+adeles
+T
+0 
+= 2
+499
+I
+0 
+= 2
+191
+T
+0
+I
+0
+RH, compact rewrite
+Figure 8. The same for the three proofs of the Riemann Hypothesis: Alpöge’s
+release, and the readable and compact rewrites. In Alpöge’s release, 𝑇
+0 
+jumps near
+the top, where a larger branch of the proof joins the chain. In the rewrites, the bands
+follow the authors’ folders (background results, then the main argument); their steps
+are coarser, since each file holds many results.
+Finally, we note an empirical question for Mathlib and similar repositories: Do the proofs of
+“interesting” statements stay close to the ground (using only shallow intermediate lemmas), or
+do they take flight through highly compressed intermediate statements? In physical terms, what
+potential barriers must be overcome to reach deep theorems? Section 5.2 gives three examples,
+Fermat’s Last Theorem, the CM Hodge result, and the Riemann Hypothesis (in three versions),
+whose proofs all take flight (Figures 7 and 8), and in which the size enters through the objects
+that statements are about rather than along the longest chain of deductions; a systematic study over
+many theorems, correlating these measures with human judgments of interest, remains to be done.
+Code and data
+The code for the numbers and figures is at github.com/michael-mulligan/
+compression-is-all-you-need. The dependency graphs and tables are at
+doi:10.5281/zenodo.24963578.
+References
+[Alp26] Levent Alpöge, Lean proof of the Riemann Hypothesis and of GRH for Dirichlet 𝐿-functions, 2026.
+Announcement note, 20 November 2026, https://alpo.ge/remark.pdf; Lean code https://
+alpo.ge/lean.tar.gz.part01 to part14; mirror https://github.com/leanprover-community/
+riemann-hypothesis, branch original.
+[Ant26] Anthropic, Fermat’s Last Theorem in Lean 4, 2026. https://github.com/anthropics/
+fermats-last-theorem, commit aa2d8b3.
+[BDF26] Maissam Barkeshli, Michael R. Douglas, and Michael H. Freedman, Artificial intelligence and the structure
+of mathematics, arXiv e-prints (2026), available at 2604.06107.
+
+36 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+[Ben73] Charles H. Bennett, Logical reversibility of computation, IBM Journal of Research and Development 17
+(1973), no. 6, 525–532.
+[Ben88] , Logical depth and physical complexity, The Universal Turing Machine: A Half-Century Survey
+(1988), 227–257.
+[Boo59] William W. Boone, The word problem, Annals of Mathematics 70 (1959), no. 2, 207–265.
+[BP98] Sergey Brin and Lawrence Page, The anatomy of a large-scale hypertextual web search engine, Computer
+networks and ISDN systems 30 (1998), no. 1-7, 107–117.
+[CR79] Stephen A. Cook and Robert A. Reckhow, The relative efficiency of propositional proof systems, J. Symbolic
+Logic 44 (1979), no. 1, 36–50.
+[CT06] Thomas M. Cover and Joy A. Thomas, Elements of information theory, 2nd ed., Wiley-Interscience, 2006.
+See Chapter 3 for the Asymptotic Equipartition Property and the size of the Typical Set.
+[dMU21] Leonardo de Moura and Sebastian Ullrich, The Lean 4 theorem prover and programming language, Auto-
+mated deduction – cade 28, 2021, pp. 625–635.
+[Gri88] R. I. Grigorchuk, Cancellative semigroups of power growth, Mat. Zametki 43 (1988), no. 3, 305–319.
+English transl. in Math. Notes 43 (1988), no. 3, 175–183.
+[Gro81] Mikhael Gromov, Groups of polynomial growth and expanding maps, Publications Mathématiques de
+l’IHÉS 53 (1981), 53–78.
+[LM
++
+26] Paul Lezeau, Bhavik Mehta, et al., Statement of the Hodge conjecture, 2026. Lean 4 project for the Formal
+Conjectures project, started at the Formal Conjectures workshop, Imperial College London, 7–11 September
+2026. https://github.com/Paul-Lez/HodgeConjecture.
+[Log25] Logical Intelligence, Aleph, 2025. https://logicalintelligence.com/.
+[Mat20] Mathlib Community, The Lean mathematical library, Proceedings of the 9th acm sigplan international
+conference on certified programs and proofs (cpp 2020), 2020, pp. 367–381.
+[Mil68] John Milnor, A note on curvature and fundamental group, Journal of Differential Geometry 2 (1968), no. 1,
+1–7.
+[Nov55] Pyotr S. Novikov, On the algorithmic unsolvability of the word problem in group theory, Trudy Matem-
+aticheskogo Instituta imeni V.A. Steklova 44 (1955), 1–143.
+[Ope26a] OpenAI, OpenAI research catalog, 2026. https://github.com/openai/math, commit 4eaee87.
+[Ope26b] 
+, Ten advances in mathematics and theoretical computer science, 2026. https://openai.com/
+index/ten-advances-in-mathematics/; Lean formalizations: https://github.com/openai/
+ten-proofs, commit 94bc0fe.
+[Pos47] Emil L. Post, Recursive unsolvability of a problem of Thue, The Journal of Symbolic Logic 12 (1947),
+no. 1, 1–11.
+[PRH
++
+26] Niket Patel, Ahmad Rammal, Amaury Hayat, Rémi Munos, and Julia Kempe, Learning to discover inter-
+esting mathematics, 2026. arXiv:2609.28603.
+[Pud86] Pavel Pudlák, On the length of proofs of finitistic consistency statements in first order theories, Logic
+colloquium ’84, 1986, pp. 165–196.
+[Pud87] 
+, Improved bounds to the length of proofs of finitistic consistency statements, Logic and combina-
+torics, 1987, pp. 309–331.
+[Sha48] Claude E. Shannon, A mathematical theory of communication, Bell System Technical Journal 27 (1948),
+no. 3, 379–423.
+[S
++
+26] Luke Sernau et al., GRH for Dirichlet 𝐿-functions, in Lean 4, 2026. https://github.
+com/lsernau/grh-lean, commit 72fead1: readable edition grh/ (also https://github.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 37
+com/leanprover-community/riemann-hypothesis, commit 9211277) and compact edition
+grh-compact/.
+Appendix A. Additional Expansion Theorems
+The following results complete the picture for 𝐴
+1 
+= N summarized in Table 1.
+Theorem 6 (Fibonacci macros give exponential expansion
+V E R I F I E D
+Lean
+ ). Let Fib
+0 
+= 0, Fib
+1 
+= 1, and
+Fib
+𝑛+2 
+= Fib
+𝑛+1 
++ Fib
+𝑛 
+denote the Fibonacci numbers, and let 𝜑 = (1 + 
+√
+5)/2. For 𝐴
+1 
+= N,
+the macro set 𝑀 = {Fib
+2 𝑗+1 
+: 𝑗 ≥ 1} = {2, 5, 13, 34, . . .} of odd-indexed Fibonacci numbers has
+logarithmic growth rate and satisfies
+𝑓
+𝐺
+′ 
+(𝑠) = Fib
+2𝑠+2 
+−1
+for all integers 𝑠 ≥ 0. In particular, 𝑓
+𝐺
+′ 
+(𝑠) = Θ(𝜑
+2𝑠
+). Moreover, for all 𝑗 ≥ 1 the macro
+𝑚 
+𝑗 
+= Fib
+2 𝑗+1 
+has wrapped length and depth (as defined in Section 3.7)
+|𝑚 
+𝑗 
+|
+𝐺
+′
+\{𝑚 
+𝑗 
+} 
+= 𝑗 + 1, depth(𝑚 
+𝑗 
+) = 𝑗 .
+Proof. Write 𝑑 
+𝑗 
+= Fib
+2 𝑗+1 
+for 𝑗 ≥ 0, so that 𝑑
+0 
+= 1 is the primitive generator, 𝐺
+′ 
+= {𝑑 
+𝑗 
+: 𝑗 ≥ 0},
+and |𝑥|
+𝐺 
+= 𝑥 for 𝑥 ∈ N. We use the identities
+(3) 𝑑
+0 
++ 𝑑
+1 
++ · · · + 𝑑
+𝑘 
+= Fib
+2𝑘+2 
+(𝑘 ≥ 0), 2𝑑
+0 
+= 𝑑
+1
+, 3𝑑
+𝑖 
+= 𝑑
+𝑖+1 
++ 𝑑
+𝑖−1 
+(𝑖 ≥ 1).
+The first follows from 𝑑
+𝑘 
+= Fib
+2𝑘+2 
+− Fib
+2𝑘 
+, and the third is the identity Fib
+2𝑖+3 
++ Fib
+2𝑖−1 
+= 3 Fib
+2𝑖+1
+,
+which follows from the recursion.
+Growth. By Binet’s formula, 𝑑 
+𝑗 
+= Θ(𝜑
+2 𝑗 
+), so the number of macros with 𝑑 
+𝑗 
+≤ 𝑟 is 
+log 𝑟
+2 log 𝜑 
++
+𝑂 (1) = 𝑂 (log 𝑟).
+Shortest representations. Let 𝑘 ≥ 1, and let 𝑥 = 
+Í
+𝑘
+𝑖=0 
+𝑐
+𝑖 
+𝑑
+𝑖 
+with 𝑐
+𝑖 
+∈ N be a representation with
+the fewest terms among those using only 𝑑
+0
+, . . . , 𝑑
+𝑘 
+. Then 𝑐
+0 
+≤ 1 and 𝑐
+𝑖 
+≤ 2 for 1 ≤ 𝑖 ≤ 𝑘 − 1,
+since otherwise the second or third identity in (3) would replace two or three terms by fewer. If
+also 𝑐
+𝑘 
+= 0, the first identity gives 𝑥 ≤ 𝑑
+0 
++ 2(𝑑
+1 
++ · · · + 𝑑
+𝑘−1
+) = 2 Fib
+2𝑘 
+−1. Thus
+(4) 𝑐
+𝑘 
+≥ 1 whenever 𝑥 ≥ 2 Fib
+2𝑘 
+.
+Coverage. Set 𝐶
+𝑠 
+= Fib
+2𝑠+2 
+−1. We show by induction on 𝑠 that every integer in [0, 𝐶
+𝑠
+]
+has 𝐺
+′
+-length at most 𝑠. For 𝑠 = 0, 𝐶
+0 
+= 0, and 0 is the empty sum. For 𝑠 ≥ 1, adding one
+generator 𝑑 
+𝑗 
+with 0 ≤ 𝑗 ≤ 𝑠 to the representations of [0, 𝐶
+𝑠−1
+] covers [𝑑 
+𝑗 
+, 𝑑 
+𝑗 
++ 𝐶
+𝑠−1
+] with at
+most 𝑠 generators. These intervals and [0, 𝐶
+𝑠−1
+] leave no gaps, since 𝑑
+0 
+= 1 ≤ 𝐶
+𝑠−1 
++ 1 and
+𝑑 
+𝑗 
+− 𝑑 
+𝑗−1 
+= Fib
+2 𝑗 
+≤ Fib
+2𝑠 
+= 𝐶
+𝑠−1 
++ 1 for 1 ≤ 𝑗 ≤ 𝑠. Their union is [0, 𝑑
+𝑠 
++ 𝐶
+𝑠−1
+] = [0, 𝐶
+𝑠
+], since
+𝑑
+𝑠 
++ 𝐶
+𝑠−1 
+= Fib
+2𝑠+1 
++ Fib
+2𝑠 
+−1 = 𝐶
+𝑠
+. Thus 𝐵
+𝐺 
+(𝐶
+𝑠
+) ⊆ 𝐵
+𝐺
+′ 
+(𝑠), and 𝑓
+𝐺
+′ 
+(𝑠) ≥ 𝐶
+𝑠
+.
+First gap. We show by induction on 𝑠 that | Fib
+2𝑠+2 
+|
+𝐺
+′ 
+= 𝑠 + 1. The first identity in (3)
+gives a representation with 𝑠 + 1 terms. For 𝑠 = 0, Fib
+2 
+= 1 needs one term. For 𝑠 ≥ 1, a
+shortest representation of Fib
+2𝑠+2 
+uses only 𝑑
+0
+, . . . , 𝑑
+𝑠
+, since the other generators exceed Fib
+2𝑠+2
+.
+
+38 VITALY AKSENOV, EVE BODNIA, MICHAEL H. FREEDMAN, AND MICHAEL MULLIGAN
+Since Fib
+2𝑠+2 
+= Fib
+2𝑠+1 
++ Fib
+2𝑠 
+≥ 2 Fib
+2𝑠
+, it contains 𝑑
+𝑠 
+by (4) with 𝑘 = 𝑠. Removing 𝑑
+𝑠
+leaves a representation of Fib
+2𝑠+2 
+−𝑑
+𝑠 
+= Fib
+2𝑠
+, and every representation of Fib
+2𝑠 
+has at least 𝑠
+terms by induction. Thus Fib
+2𝑠+2 
+= 𝐶
+𝑠 
++ 1 is not in 𝐵
+𝐺
+′ 
+(𝑠), so 𝑓
+𝐺
+′ 
+(𝑠) ≤ 𝐶
+𝑠
+. With coverage,
+𝑓
+𝐺
+′ 
+(𝑠) = Fib
+2𝑠+2 
+−1, which is Θ(𝜑
+2𝑠
+) by Binet’s formula.
+Wrapped length. Fix 𝑗 ≥ 1. A representation of 𝑚 
+𝑗 
+= 𝑑 
+𝑗 
+in 𝐺
+′ 
+\ {𝑚 
+𝑗 
+} uses only 𝑑
+0
+, . . . , 𝑑 
+𝑗−1
+,
+since the other generators exceed 𝑑 
+𝑗 
+. Since 𝑚 
+𝑗 
+= 𝑑 
+𝑗−1 
++ Fib
+2 𝑗 
+, the first identity in (3) gives
+(5) 𝑚 
+𝑗 
+= 2𝑑 
+𝑗−1 
++ 𝑑 
+𝑗−2 
++ · · · + 𝑑
+0
+,
+a representation with 𝑗 + 1 terms (read as 𝑚
+1 
+= 2𝑑
+0 
+for 𝑗 = 1). For 𝑗 = 1, it is the only one,
+since only 𝑑
+0 
+is available. For 𝑗 ≥ 2, consider a shortest representation. Since 𝑚 
+𝑗 
+≥ 2 Fib
+2 𝑗−2
+, it
+contains 𝑑 
+𝑗−1 
+by (4) with 𝑘 = 𝑗 − 1. Removing 𝑑 
+𝑗−1 
+leaves a representation of 𝑚 
+𝑗 
+− 𝑑 
+𝑗−1 
+= Fib
+2 𝑗 
+,
+and every representation of Fib
+2 𝑗 
+has at least 𝑗 terms by the first gap. Thus |𝑚 
+𝑗 
+|
+𝐺
+′
+\{𝑚 
+𝑗 
+} 
+= 𝑗 + 1.
+Depth. The representation 𝑚
+1 
+= 2𝑑
+0 
+uses only the primitive 𝑑
+0
+, of depth 0, so depth(𝑚
+1
+) = 1.
+For 𝑗 ≥ 2, every optimal representation of 𝑚 
+𝑗 
+contains 𝑚 
+𝑗−1 
+= 𝑑 
+𝑗−1
+, as shown above, and all its
+generators are 𝑑
+𝑖 
+with 𝑖 ≤ 𝑗 −1, of depth 𝑖 by induction. Thus depth(𝑚 
+𝑗 
+) = 1+depth(𝑚 
+𝑗−1
+) = 𝑗. □
+Theorem 7 (Double-logarithmic growth gives polynomial expansion
+V E R I F I E D
+Lean
+ 
+). For 𝐴
+1 
+= N and
+any integer 𝑏 ≥ 2, the macro set 𝑀 = {𝑏
+𝑏 
+𝑗
+: 𝑗 ≥ 0} has double-logarithmic growth rate and
+satisfies
+𝑐
+1 
+𝑠
+𝑏/(𝑏−1) 
+≤ 𝑓
+𝐺
+′ 
+(𝑠) ≤ 𝑐
+2 
+𝑠
+(2𝑏−1)/(𝑏−1)
+for all 𝑠 ≥ 1, where 𝑐
+1
+, 𝑐
+2 
+> 0 depend only on 𝑏.
+Proof. Let 𝑚 
+𝑗 
+= 𝑏
+𝑏 
+𝑗
+for 𝑗 ≥ 0. The number of macros with 𝐺-length at most 𝑟 is the number of 𝑗
+with 𝑏
+𝑏 
+𝑗
+≤ 𝑟, i.e., 𝑗 ≤ log
+𝑏 
+log
+𝑏 
+𝑟. Thus 𝑀 has double-logarithmic growth.
+Greedy representation of 𝑚
+𝑘 
+− 1. The largest macro not exceeding 𝑚
+𝑘 
+− 1 is 𝑚
+𝑘−1
+. The number
+of copies used is 
+ 
+𝑚
+𝑘 
+− 1
+𝑚
+𝑘−1
+
+=
+j
+𝑏
+𝑏
+𝑘−1 
+(𝑏−1) 
+− 𝑏
+−𝑏
+𝑘−1 
+k
+= 𝑏
+𝑏
+𝑘−1 
+(𝑏−1) 
+− 1,
+with remainder 𝑚
+𝑘−1 
+− 1. Because consecutive denominations divide one another (1 | 𝑚
+0 
+| 𝑚
+1 
+|
+· · · ), this greedy expansion is optimal: any representation with enough copies of one denomination
+to form the next can be shortened by that exchange, and iterating yields the unique mixed-radix
+form, which has the fewest terms. Hence, writing 𝑇
+𝑘 
+= |𝑚
+𝑘 
+− 1|
+𝐺
+′ 
+, we obtain
+𝑇
+𝑘 
+= (𝑏
+𝑏
+𝑘−1 
+(𝑏−1) 
+− 1) + 𝑇
+𝑘−1
+, 𝑇
+0 
+= 𝑏 − 1.
+The first term dominates: 𝑇
+𝑘 
+∼ 𝑏
+𝑏
+𝑘−1 
+(𝑏−1) 
+.
+The elements 𝑚
+𝑘 
+− 1 are hardest to compress. Let 𝑆 
+𝑗 
+= max{|𝑥|
+𝐺
+′ 
+: 𝑥 < 𝑚 
+𝑗 
+}. We claim
+𝑆 
+𝑗 
+= 𝑇
+𝑗 
+for all 𝑗 ≥ 0. The base case 𝑆
+0 
+= 𝑇
+0 
+= 𝑏 − 1 is clear. For the inductive step, suppose
+𝑆 
+𝑗 
+= 𝑇
+𝑗 
+and consider any 𝑥 with 𝑚 
+𝑗 
+≤ 𝑥 < 𝑚 
+𝑗+1
+. Writing 𝑥 = 𝑐 
+𝑗 
+· 𝑚 
+𝑗 
++ 𝑟 with 0 ≤ 𝑟 < 𝑚 
+𝑗 
+, we have
+|𝑥|
+𝐺
+′ 
+≤ 𝑐 
+𝑗 
++ 𝑇
+𝑗 
+. Since 𝑐 
+𝑗 
+≤ 𝑏
+𝑏 
+𝑗 
+(𝑏−1) 
+− 1, we obtain 𝑆 
+𝑗+1 
+≤ 𝑇
+𝑗+1
+. Equality holds at 𝑥 = 𝑚 
+𝑗+1 
+− 1.
+
+COMPRESSION IS ALL YOU NEED: MODELING MATHEMATICS 39
+Upper bound. Fix 𝑠 ≥ 𝑏−1 and let 𝑘 satisfy 𝑇
+𝑘 
+≤ 𝑠 < 𝑇
+𝑘+1
+. The element (𝑠−𝑇
+𝑘 
++1)𝑚
+𝑘 
++(𝑚
+𝑘 
+−1)
+has 𝐺
+′
+-length equal to (𝑠 −𝑇
+𝑘 
++1) +𝑇
+𝑘 
+= 𝑠 +1, so it is not in 𝐵
+𝐺
+′ 
+(𝑠). Thus 𝑓
+𝐺
+′ 
+(𝑠) < (𝑠 +2)𝑚
+𝑘 
+. From
+the recurrence, 𝑇
+𝑘 
+≥ 𝑏
+𝑏
+𝑘−1 
+(𝑏−1) 
+− 1, so 𝑇
+𝑘 
+≤ 𝑠 implies 𝑏
+𝑏
+𝑘−1 
+(𝑏−1) 
+≤ 𝑠 + 1 ≤ 2𝑠. Thus, 𝑏
+𝑘−1 
+≤ 
+log
+𝑏 
+(2𝑠)
+𝑏−1
+and we have 𝑚
+𝑘 
+= 𝑏
+𝑏·𝑏
+𝑘−1
+≤ (2𝑠)
+𝑏/(𝑏−1) 
+. Therefore 𝑓
+𝐺
+′ 
+(𝑠) ≤ 𝑐
+2 
+𝑠
+(2𝑏−1)/(𝑏−1) 
+. For 𝑠 < 𝑏 − 1, we
+simply choose 𝑐
+2 
+sufficiently large.
+Lower bound. With 𝑘 as above, any 𝑥 = 𝑐 · 𝑚
+𝑘 
++ 𝑦 with 0 ≤ 𝑦 < 𝑚
+𝑘 
+satisfies |𝑥|
+𝐺
+′ 
+≤ 𝑐 + 𝑇
+𝑘 
+. If
+𝑐 ≤ 𝑠 − 𝑇
+𝑘 
+then 𝑥 ∈ 𝐵
+𝐺
+′ 
+(𝑠), so 𝑓
+𝐺
+′ 
+(𝑠) ≥ (𝑠 − 𝑇
+𝑘 
++ 1)𝑚
+𝑘 
+− 1.
+Case 𝑠 ≤ 2𝑇
+𝑘 
+. Then 𝑇
+𝑘 
+≥ 𝑠/2, so 𝑚
+𝑘 
+= 𝑏
+𝑏
+𝑘
+≥ 𝑐 𝑇 
+𝑏/(𝑏−1)
+𝑘 
+≥ 𝑐 (𝑠/2)
+𝑏/(𝑏−1) 
+≥ 𝑐
+1 
+𝑠
+𝑏/(𝑏−1) 
+. Since
+𝑠 − 𝑇
+𝑘 
++ 1 ≥ 1, we obtain 𝑓
+𝐺
+′ 
+(𝑠) ≥ 𝑐 𝑠
+𝑏/(𝑏−1) 
+.
+Case 𝑠 > 2𝑇
+𝑘 
+. Then 𝑠 − 𝑇
+𝑘 
++ 1 ≥ 𝑠/2. From 𝑠 < 𝑇
+𝑘+1 
+≤ 𝐶𝑏
+𝑏
+𝑘 
+(𝑏−1) 
+we obtain 𝑏
+𝑘 
+≥ 
+log
+𝑏 
+(𝑠/𝐶)
+𝑏−1
+and thus 𝑚
+𝑘 
+= 𝑏
+𝑏
+𝑘
+≥ (𝑠/𝐶)
+1/(𝑏−1) 
+. Therefore 𝑓
+𝐺
+′ 
+(𝑠) ≥ (𝑠/2)(𝑠/𝐶)
+1/(𝑏−1) 
+≥ 𝑐
+1 
+𝑠
+𝑏/(𝑏−1) 
+. For
+1 ≤ 𝑠 < 𝑏 − 1, the bound 𝑓
+𝐺
+′ 
+(𝑠) ≥ 𝑠 suffices after shrinking 𝑐
+1
+. □
+Theorem 8 (Finite macro gives linear expansion
+V E R I F I E D
+Lean
+ 
+). For 𝐴
+1 
+= N, let 𝑀 be a finite macro
+set. Then 𝑓
+𝐺
+′ 
+(𝑠) = Θ(𝑠).
+Proof. Let 𝐿 = max{|𝑚|
+𝐺 
+: 𝑚 ∈ 𝑀} be the largest 𝐺-length among all macros.
+Upper bound. Any element 𝑥 with |𝑥|
+𝐺
+′ 
+≤ 𝑠 is a sum of at most 𝑠 generators from 𝐺
+′ 
+= 𝐺 ∪ 𝑀.
+Each generator has 𝐺-length at most 𝐿, so |𝑥|
+𝐺 
+≤ 𝑠𝐿. Thus 𝐵
+𝐺
+′ 
+(𝑠) ⊆ 𝐵
+𝐺 
+(𝑠𝐿), which gives
+𝑓
+𝐺
+′ 
+(𝑠) ≤ 𝑠𝐿.
+Lower bound. Since 𝐺 ⊆ 𝐺
+′
+, we have |𝑥|
+𝐺
+′ 
+≤ |𝑥|
+𝐺 
+for all 𝑥. Thus 𝐵
+𝐺 
+(𝑠) ⊆ 𝐵
+𝐺
+′ 
+(𝑠), which
+gives 𝑓
+𝐺
+′ 
+(𝑠) ≥ 𝑠.
+Combining the bounds gives 𝑓
+𝐺
+′ 
+(𝑠) = Θ(𝑠). □
+Remark 5. Theorems 6, 7, and 8 extend to 𝐴
+𝑛 
+with the macro sets {Fib
+2 𝑗+1 
+𝑎
+𝑖 
+: 𝑖 = 1, . . . , 𝑛, 𝑗 ≥ 1},
+{𝑏
+𝑏 
+𝑗
+𝑎
+𝑖 
+: 𝑖 = 1, . . . , 𝑛, 𝑗 ≥ 0}, and any finite 𝑀 ⊆ 𝐴
+𝑛 
+respectively, yielding the same asymptotic
+expansion rates.
+Vitaly Aksenov, Logical Intelligence
+Email address: aksenov@logicalintelligence.com
+Eve Bodnia, Logical Intelligence
+Email address: evebodnia@logicalintelligence.com
+Michael H. Freedman, Logical Intelligence; Center of Mathematical Sciences and Applications, Harvard
+University, Cambridge, MA 02138, USA
+Email address: michael.freedman@logicalintelligence.com, mfreedman@cmsa.fas.harvard.edu
+Michael Mulligan, Logical Intelligence; Department of Physics and Astronomy, University of California,
+Riverside, CA 92521, USA
+Email address: michael.mulligan@logicalintelligence.com, michael.mulligan@ucr.edu
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

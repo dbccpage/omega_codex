@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.1104.2825",
+    "title": "Foundations for Uniform Interpolation and Forgetting in Expressive Description Logics",
+    "abstract": "We study uniform interpolation and forgetting in the description logic ALC. Our main results are model-theoretic characterizations of uniform interpolants and their existence in terms of bisimula- tions, tight complexity bounds for deciding the existence of uniform interpolants, an approach to computing interpolants when they exist, and tight bounds on their size. We use a mix of model- theoretic and automata-theoretic methods that, as a by-product, also provides characterizations of and decision procedures for conservative extensions.",
+    "publicationDate": "2011-04-14",
+    "citations": 167
+  },
+  {
+    "source": "openalex",
+    "id": "W1490659351",
+    "title": "Forgetting and uniform interpolation in large-scale description logic terminologies",
+    "abstract": "Abstract. We develop a framework for forgetting concepts and roles (aka uniform interpolation) in terminologies in the lightweight description logic EL extended with role inclusions and domain and range restrictions. Three different notions of forgetting, preserving, respectively, concept inclusions, concept instances, and answers to conjunctive queries, with corresponding languages for uniform interpolants are investigated. Experiments based on SNOMED CT (Systematised Nomenclature of Medicine Clinical Terms) and NCI (National Cancer Institute Ontology) demonstrate that forgetting is often feasible in practice for large-scale terminologies. 1",
+    "publicationDate": "2009-07-11",
+    "citations": 133
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s13218-020-00655-w",
+    "title": "LETHE: Forgetting and Uniform Interpolation for Expressive Description Logics",
+    "abstract": "Uniform interpolation and forgetting describe the task of projecting a given ontology into a user-specified vocabulary, that is, of computing a new ontology that only uses names from a specified set of names, while preserving all logical entailments that can be expressed with those names. This is useful for ontology analysis, ontology reuse and privacy. Lethe is a tool for performing uniform interpolation on ontologies in expressive description logics, and it can be used from the command line, using a graphical interface, and as a Java library. It furthermore implements methods for computing logical difference and performing abduction using uniform interpolation. We present the tool together with an evaluation on a varied corpus of realistic ontologies.",
+    "publicationDate": "2020-04-13",
+    "citations": 42
+  },
+  {
+    "source": "openalex",
+    "id": "W1527893314",
+    "title": "Forgetting and Uniform Interpolation in Extensions of the Description Logic EL.",
+    "abstract": "Terminologies used in life sciences, health-care, and other knowledge intensive areas are often very large and comprehensive. Examples are the medical terminology SNOMED CT (Systematised Nomenclature of Medicine Clinical Terms) [17] containing about 380 000 concept definitions and the National Cancer Institute ontology (NCI) [16] containing more than 60 000 axioms. For terminologies T of this size, it is often of interest to forget a subvocabularyΣ of the vocabulary of T ; i.e., to transform T into a new terminology TΣ (called aΣ-interpolant of T ) that contains no symbols from Σ and that is indistinguishable from T regarding its consequences that do not use Σ. In AI, this problem has been studied under a variety of names such as forgetting and variable elimination [14, 4, 10]. In mathematical logic, this problem has been investigated as the uniform interpolation problem [18]. Computing Σ-interpolants of terminologies has a number of potential applications, e.g., Re-use of ontologies: when using terminologies such as SNOMED CT in an application, often only a very small fraction of its vocabulary is of interest. In this case, one could use a Σ-interpolant instead of the whole terminology, where Σ is the vocabulary not of interest for the application. Predicate hiding: a terminology developer might not want to publish a terminology completely because a certain part of its vocabulary is not intended for public use. Again, publishing Σ-interpolants, where Σ is the vocabulary to be hidden, appears to be a solution to this problem. Exhibiting hidden relations between terms: large terminologies are difficult to maintain as small changes to its axioms can have drastic and damaging effects. To analyze possibly unwanted consequences over a certain part Γ of the vocabulary, an ontology developer can automatically generate a complete axiomatization of the relations between terms over Γ by computing a Σ-interpolant, where Σ is the complement of Γ . Ontology versioning: to check whether two versions of a terminology have the same consequences over their common vocabulary (or a subset thereof), one can first compute their interpolants by forgetting the vocabulary not shared by the two versions and then check whether the two interpolants are logically equivalent (i.e., have the same models). In the description of Σ-interpolants given above, we have neither specified a language in which they are axiomatized nor did we specify the language wrt. which Σinterpolants should be indistinguishable from the original termininology. The choice of",
+    "publicationDate": "2009-01-01",
+    "citations": 20
+  },
+  {
+    "source": "openalex",
+    "id": "W2403576844",
+    "title": "Saturation-Based Forgetting in the Description Logic SIF",
+    "abstract": "Forgetting, which has also been studied under the names uniform interpolation, projection and variable elimination, deals with the elimination of symbols from an input ontology in such a way that all entailments in the remaining signature are preserved. The computed result, the uniform interpolant, can be seen as a restricted view of the original ontology, projected to a specified subset of the signature. Forgetting has applications in ontology reuse, ontology analysis and information hiding, and has been studied for a variety of description logics in the last years. However, forgetting in description logics with functional role restrictions and inverse roles has been an open problem so far. In this paper, we study the problem of forgetting concept symbols in the description logic SIF , an expressive description logic supporting transitive roles, inverse roles and functional role restrictions. Saturation-based reasoning has been proven to be a well-suited technique for computing uniform interpolants practically in recently introduced methods. Since existing methods are usually optimised towards a specific aim such as satisfiability checking or classification, they cannot always directly be used for forgetting. In this paper we present a new saturation technique that is complete for forgetting concept symbols, and show how it can be used for computing uniform interpolants.",
+    "publicationDate": "2015-01-01",
+    "citations": 12
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-319-08587-6_34",
+    "title": "Count and Forget: Uniform Interpolation of $\\mathcal{SHQ}$ -Ontologies",
+    "abstract": "",
+    "publicationDate": "2014-01-01",
+    "citations": 41
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-642-10439-8_53",
+    "title": "Uniform Interpolation for $\\mathcal{ALC}$ Revisited",
+    "abstract": "",
+    "publicationDate": "2009-01-01",
+    "citations": 6
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-642-45221-5_37",
+    "title": "Forgetting Concept and Role Symbols in $\\mathcal{ALCH}$ -Ontologies",
+    "abstract": "",
+    "publicationDate": "2013-01-01",
+    "citations": 44
+  },
+  {
+    "source": "openalex",
+    "id": "W2999608676",
+    "title": "Computing ALCH -Subsumption Modules Using Uniform Interpolation",
+    "abstract": "We investigate how minimal subsumption modules can be extracted using methods for uniform interpolation and forgetting. Given an ontology and a signature of concept and role names, a subsumption module is a subset of the ontology that preserves all logical entailments that can be expressed in the description logic of the ontology using only terms in the specified signature. As such, they are useful for ontology reuse and ontology analysis. While there exists a range of methods for computing or approximating minimal modules for a range of module types, we are not aware of a practical, implemented method for computing minimal subsumption modules in description logics beyond ELH.In this paper, we present a method that uses uniform interpolation/forgetting to compute subsumption modules in ALCH, and which under certain conditions guarantees minimality of the extracted modules. As a side product, our method computes a so-called LK subsumption module, which over-approximates the union of all minimal subsumption modules, and as such may already have applications of its own. We further present an initial evaluation of this method on a varied corpus of ontologies.",
+    "publicationDate": "2017-12-03",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.5334/bdg.o",
+    "title": "Interpolation in Knowledge Representation",
+    "abstract": "Craig interpolation and uniform interpolation have many applications in knowledge representation, including explainability, forgetting, modularization and reuse, and even learning. At the same time, many relevant knowledge representation formalisms do in general not have Craig or uniform interpolation, and computing interpolants in practice is challenging. We have a closer look at two prominent knowledge representation formalisms, description logics and logic programming, and discuss theoretical results and practical methods for computing interpolants.",
+    "publicationDate": "2026-11-05",
+    "citations": 9
+  }
+]

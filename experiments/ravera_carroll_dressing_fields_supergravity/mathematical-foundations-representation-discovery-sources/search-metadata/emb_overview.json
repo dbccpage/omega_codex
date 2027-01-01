@@ -1,0 +1,98 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.41947",
+    "title": "Were We Ever Meant to Do Mathematics? An evolutionary perspective",
+    "abstract": "If artificial intelligence can surpass human intelligence in mathematics, is there still any reason for us to do mathematics? Or, perhaps more fundamentally, were we ever meant to do mathematics in the first place? Drawing on research in evolutionary biology, cognitive science, and psychology, this article explores how humans came to count, how we became capable of abstract mathematical reasoning, and why some of us actually enjoy doing mathematics. Along the way, we reflect on what these questions might tell us about the future of human mathematical endeavour in the age of artificial intelligence.",
+    "publicationDate": "2026-12-25T08:41:23.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.14016",
+    "title": "Short Propositions with Long Proofs, or Short Types with Long Programs in Martin-Löf Type Theory",
+    "abstract": "Are there propositions whose statements we can grasp but whose proofs all lie beyond our cognitive reach? We study a quantitative version of this question in intensional Martin-Löf type theory by comparing the source needed to state a problem, compute its answers, and certify them. For any total computable function $F$ and every sufficiently large bit budget $H$, we construct two provable propositions, each of length $O_F(\\log H)$. For the first, every exact program for the specified Boolean answers exceeds $\\max\\{H,F(H)\\}$ bits, as does every proof of the proposition. For the second, $H$ bits of code suffice to compute the output bits, yet every proof certifying that output exceeds $\\max\\{H,F(H)\\}$ bits. Even when such solutions are too long for us to read in full, artificial intelligence may still be able to deal with the proofs and programs, and could help mathematicians and computer scientists explore the infinite space of proofs and programs beyond the finitude of human cognition.",
+    "publicationDate": "2026-12-08T21:52:23.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.20422",
+    "title": "A Structural Framework for Succession: Continuation, Recognition, and Realization",
+    "abstract": "Succession asks whether an entity encountered later is the same entity that entered an arrangement earlier. For an artificial system that is fine-tuned, distilled, or copied, it has to be answered. We look for a mathematical structure weak enough to cover any such case and strong enough to support general theorems, so that results follow from the structure's conditions rather than from a particular pipeline or criterion. Succession is modeled on state/modification graphs with relational lifts that compose along paths. Within this framework we separate four questions that are often conflated: which continuations a representation admits, which descendants are compatible with a modification, which are recognized as continuing the identity, and which are realized. The framework allows one to address systematically questions of symmetry, computational complexity, recoverability, and robustness to partial realization, and we establish what the structure settles in each case before any particular criterion of identity is chosen.",
+    "publicationDate": "2026-11-16T02:37:47.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.17388",
+    "title": "Mathematical Discovery in the Wild: AI-Guided Proofs in Banach Space Theory",
+    "abstract": "We investigate the capacity of current language models to contribute to mathematical research. In Banach space theory, AI systems generated key ideas and proofs for five new results, which were then verified and refined by humans. We also developed an automated system that searches the literature for open problems and attempts solutions at scale. Our results show both the potential of language models for mathematical discovery and the continuing importance of expert verification.",
+    "publicationDate": "2026-07-19T19:22:40.000Z",
+    "votes": 15
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.07779",
+    "title": "From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier",
+    "abstract": "Large language models have made rapid progress in generating machine-checked proofs for well-defined mathematical problems. Extending this progress to research mathematics requires more than solving isolated theorems. Research involves choosing questions, developing definitions and conjectures, connecting results, and combining formal proofs with expert judgment. This survey examines how LLM-driven systems can support these broader activities. We review formal-mathematics tasks, datasets, and autoformalization, and organize proof-generation methods into three overlapping areas: training strategies, inference-time search and adaptation, and agentic workflows. We then examine benchmark results, selected research projects, and platforms for collaborative mathematical work. A central distinction runs throughout the survey: checking a formal proof does not by itself establish that it captures the intended problem or makes a new mathematical contribution. We therefore distinguish theorem benchmarks, repository tasks, formalization projects, and research claims, and discuss the evidence needed to assess each. Finally, we identify five priorities for progress: better data and evaluation, representations of mathematical relationships, conjecture and concept generation, reliable tool integration, and human--AI collaboration. Together, these perspectives connect advances in proof generation to the practical demands of mathematical research.",
+    "publicationDate": "2026-07-08T17:46:36.000Z",
+    "votes": 9
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.28747",
+    "title": "Self-Supervised Discovery of Useful Theorems in Formal Axiomatic Systems",
+    "abstract": "Artificial intelligence (AI) systems have recently advanced significantly in mathematical reasoning. Many approaches, including large language models (LLMs), use human prior knowledge from mathematical text, code, or theorem libraries. Although these approaches are highly effective in practice, it remains an open question whether an agent can autonomously discover useful theorems without human-provided theorem, proof, or training-problem data. To examine this question, we develop an agent for discovering useful theorems from axioms alone. Our self-supervised theorem-discovery agent alternates between proof search and useful-theorem extraction, using generality and low reprovability under the current policy to select reusable lemmas for further search. The agent discovers tens of thousands of theorems across three Hilbert-style propositional axiom systems, and its classical-logic instance also proves human-written benchmark problems. Providing the discovered theorems as prompt lemmas improves proof performance across multiple external LLMs on human-written and synthetic benchmarks. The benefits are larger on harder problems and persist in our evaluation with GPT-6 Astra. Qualitative examples show that both well-known and less obvious theorems can provide reusable guidance for constructing different proofs. Further experiments show that our theorem-discovery approach can be extended to first-order logic fragments. These results show that theorem discovery without human-provided theorem or problem data can reveal useful lemmas that humans did not explicitly provide.",
+    "publicationDate": "2026-06-27T05:55:18.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2604.06107",
+    "title": "Artificial Intelligence and the Structure of Mathematics",
+    "abstract": "Recent progress in artificial intelligence (AI) is unlocking transformative capabilities for mathematics. There is great hope that AI will help solve major open problems and autonomously discover new mathematical concepts. In this essay, we further consider how AI may open a grand perspective on mathematics by forging a new route, complementary to mathematical\\textbf{ logic,} to understanding the global structure of formal \\textbf{proof}\\textbf{s}. We begin by providing a sketch of the formal structure of mathematics in terms of universal proof and structural hypergraphs and discuss questions this raises about the foundational structure of mathematics. We then outline the main ingredients and provide a set of criteria to be satisfied for AI models capable of automated mathematical discovery. As we send AI agents to traverse Platonic mathematical worlds, we expect they will teach us about the nature of mathematics: both as a whole, and the small ribbons conducive to human understanding. Perhaps they will shed light on the old question: \"Is mathematics discovered or invented?\" Can we grok the terrain of these \\textbf{Platonic worlds}?",
+    "publicationDate": "2026-04-07T17:19:33.000Z",
+    "votes": 32
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2603.15617",
+    "title": "Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification",
+    "abstract": "Can AI make progress on important, unsolved mathematical problems? Large language models are now capable of sophisticated mathematical and scientific reasoning, but whether they can perform novel research is still widely debated and underexplored. We introduce HorizonMath, a benchmark of 113 predominantly unsolved problems spanning eight domains in mathematics and the mathematical sciences, paired with an open-source evaluation framework for automated verification. Our benchmark targets the generator-verifier gap: problems where discovery is hard and requires meaningful mathematical insight, but verification is computationally straightforward. This contrasts with most existing research-level benchmarks, which instead rely on formal proof verification or manual review, both of which are expensive to scale. Because these solutions are unknown, HorizonMath is resistant to data contamination, and most state-of-the-art models score under 10%. Using this framework, we identify six novel solutions to research problems that either resolve previously open questions or improve on the best-known published results, with GPT-5.4 Pro and GPT-5.6 Sol each discovering three of these solutions. Across seven frontier model families, reasoning efficiency and behavior also vary substantially. We release HorizonMath as an open challenge and a growing community resource, where each verified solution is a candidate contribution to the mathematical literature.",
+    "publicationDate": "2026-03-16T17:59:53.000Z",
+    "votes": 49
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.17289",
+    "title": "Nothing from Something: Can a Language Model Discover 0?",
+    "abstract": "AI systems based on artificial neural networks are being developed with aspirations of pushing the boundary of human mathematical knowledge. A key question for these systems is how much they can reach beyond their training data. Mathematical discovery requires a strong form of out of distribution generalization; the ability to hypothesize genuinely new - and potentially logically more powerful - mathematical structures. It has been hypothesized that language abilities support such generalizations in human cognition. In this work, we use simple arithmetic as a case study for examining how modern AI models could expand their mathematical horizons, evaluating whether these models can independently discover the concept of \"zero\". We show that (1) language models of a GPT-2 size are unable to perform this generalization at test time regardless of language pretraining, but (2) models can improve substantially after training on tens or hundreds of examples of zero. Additionally, we find that language pretraining reduces the number of required examples by approximately $50\\%$, showing that language abilities can scaffold mathematical discovery in neural models.",
+    "publicationDate": "2026-06-15T20:54:04.000Z",
+    "votes": 7
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.03835",
+    "title": "Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories",
+    "abstract": "Formal rigor distinguishes mathematics from other disciplines, in the sense that mathematical statements are derived from explicit axioms by logically verifiable steps. Interactive theorem provers support this by expressing definitions, theorems, and proofs in a fully formal language and verifying them mechanically. We consider the benchmark problem of formalizing all published mathematics as a machine verifiable and continuously updated corpus of mathematical knowledge. This viewpoint treats mathematics as a structured database of interdependent results and raises questions about scalability and organization of large formal libraries. As a case study, we present an ongoing formalization in categorical algebra, namely dilatations of categories, extending classical localizations and illustrating what such an implementation looks like in practice.",
+    "publicationDate": "2026-06-02T16:17:30.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.07303",
+    "title": "Bootstrap Theory of Representational Emergence (TBER): Explanatory Insufficiency, Transition Regimes, and the Emergence of New Representational Levels",
+    "abstract": "Representation learning is central to modern machine learning, yet most research focuses on optimizing representations after a framework has been selected. The Bootstrap Theory of Representational Emergence (TBER) addresses a prior question: when does a new representational level become necessary? Version 4 identifies explanatory insufficiency as a positive epistemic signal for representational transition. A representation may remain useful while becoming unable to make relevant relations, transformations, distinctions, or organizational properties intelligible.\nTBER distinguishes two dimensions. Explanatory insufficiency may be descriptive, transformational, or related to generalization. The resulting response may belong to a local-corrective, representationally resolutive, or structurally recurrent regime. The bootstrap process is recursive: stabilized representations enable observation; anomalies expose persistent insufficiencies; candidate re-representations are generated; discriminating tests constrain them; surviving representations undergo provisional stabilization and closure assessment.\nFormal cases such as Kaprekar's routine and Gödelian incompleteness are used only as boundary examples of distinct transition regimes, not as proofs of TBER or models of physical or biological dynamics. The framework concerns transitions between scientific, mathematical, or computational representations. It has implications for representation learning, latent spaces, foundation models, world models, adaptive biological systems, scientific discovery, and autonomous AI. TBER suggests that future intelligent systems should not only learn representations, but also diagnose their limits, determine when re-representation is warranted, test alternatives, and recognize whether a limitation is locally resolved or structurally recurrent.",
+    "publicationDate": "2026-06-05T14:21:08.000Z",
+    "votes": 2
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2601.13209",
+    "title": "AI for Mathematics: Progress, Challenges, and Prospects",
+    "abstract": "AI for Mathematics (AI4Math) has emerged as a distinct field that leverages machine learning to navigate mathematical landscapes historically intractable for early symbolic systems. While mid-20th-century symbolic approaches successfully automated formal logic, they faced severe scalability limitations due to the combinatorial explosion of the search space. The recent integration of data-driven approaches has revitalized this pursuit. In this review, we provide a systematic overview of AI4Math, highlighting its primary focus on developing AI models to support mathematical research. Crucially, we emphasize that this is not merely the application of AI to mathematical activities; it also encompasses the development of stronger AI systems where the rigorous nature of mathematics serves as a premier testbed for advancing general reasoning capabilities. We categorize existing research into two complementary directions: problem-specific modeling, involving the design of specialized architectures for distinct mathematical tasks, and general-purpose modeling, focusing on foundation models capable of broader reasoning, retrieval, and exploratory workflows. We conclude by discussing key challenges and prospects, advocating for AI systems that go beyond facilitating formal correctness to enabling the discovery of meaningful results and unified theories, recognizing that the true value of a proof lies in the insights and tools it offers to the broader mathematical landscape.",
+    "publicationDate": "2026-01-19T16:38:18.000Z",
+    "votes": 37
+  }
+]
