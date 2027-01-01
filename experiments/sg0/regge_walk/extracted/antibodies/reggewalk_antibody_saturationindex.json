@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "54052333eefdd1b4b462393eee608c81e352b70cda3b572d21bdf1d360cb7e70",
+  "prompt_file": "reggewalk_prompt_rw026-character.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-026",
+  "source": "expedition_i/RW-026/record.json",
+  "name": "SaturationIndex-Not-Torsion-Type",
+  "scope": "G=Z^r plus finite torsion; H with image K and finite intersection F.",
+  "evidence": "Z^2+Z/2 example with equal saturation index and torsion order but different torsion types.",
+  "open_obligations": "Find intrinsic conditions on the lift classes beyond prime-coprimality."
+}

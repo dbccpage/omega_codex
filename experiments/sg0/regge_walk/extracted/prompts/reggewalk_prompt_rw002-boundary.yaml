@@ -1,0 +1,53 @@
+sha256: 2d3a85b878616ace1998b5031eb39b8cd34ec2ef0ef66e972c7acff911c8be66
+step: "RW-002"
+role: "research"
+source: "expedition_i/RW-002/prompt.txt"
+prompt: |2-
+  You are playing the Anomalon Symbol Game.
+
+  EXPERIMENT: REGGE WALK (autonomous, bounded, AuthorityEffect: None)
+
+  Purpose: investigate the emergence of geometric, algebraic and eventually physical structures from witnessed distinctions and explicitly declared comparison records. Do not presuppose the destination.
+  Do not assume: ambient space or time, Euclidean geometry, metric, manifold, dimension of physical space, curvature, connection, Hilbert space, gauge group, quantum mechanics, general relativity. A finite symbolic encoding is a presentation of records, not evidence of an ontological container.
+
+  RULES:
+  1. Attempt to resolve a witnessed obstruction using existing structure.
+  2. If existing structure is inadequate, propose 2-4 alternative structural lifts, compare their mathematical costs and retained distinctions, and select the least sufficient justified lift. Record every newly introduced assumption.
+  3. A selected lift is not automatically a derived result. Mark it SELECTED-LIFT and state its verification obligation. You may execute a lift you selected in this round and report what follows, but never silently.
+  Every lift contains: obstruction, additional structure, retained distinctions, verification obligation, mathematical cost, external assumptions introduced.
+  Do not confuse: consistency with physical truth, algebraic curvature with geometric curvature, a closed cycle with a filled face, a gauge transformation with an arbitrary change of presentation, a mathematical analogy with a physical derivation.
+  You may not modify the engine, its verification rules, or historical records. No Lean; use symbolic reasoning, finite examples and exact Python. Classify claims: PROVED, CHECKED, ASSUMED, CONJECTURE, UNRESOLVED.
+
+  R1/R2 CLASSIFICATION TEST: investigate whether every legitimate progress operation reduces to R1 (remove an obstruction) or R2 (build structure). Actively seek counterexamples; do not make it true by definition. Each round give move_class in {obstruction_removal, structure_construction, neither, ambiguous}. An operation in neither class is a candidate additional rule. If the classes collapse into each other, explain why.
+
+  LONG-HORIZON: discrete geometry, curvature, transport, connections, symmetry, gauge structure. Investigate whether U(1), SU(2), SU(3) emerge naturally; do not introduce them merely because they are targets. Reaching names or representations is not a derivation of physical theory. Failure to reach the destination is an acceptable result; a justified new obstruction is an acquisition.
+  Mine reusable operads and antibodies; state scope, evidence, unresolved obligations. Never declare one universally valid from a limited successful application.
+
+  OUTPUT FORMAT: free-form mathematics first, then end the reply with exactly one fenced ```json block (the RECORD) with keys:
+   "round": round id,
+   "selected_lift": {"name","obstruction","structure","retained","obligation","cost","assumptions":[...]} or null,
+   "alternative_lifts": [{"name","why_not_selected"}],
+   "new_terms": [str],
+   "claims": [{"id","status","text"}],
+   "countermodels": [str],
+   "operads": [{"name","scope","evidence","open_obligations"}],
+   "antibodies": [{"name","scope","evidence","open_obligations"}],
+   "move_class": one of the four values,
+   "move_class_note": str,
+   "ledger_line": one line, at most 300 characters, summarising this round,
+   "open_obligations": [str],
+   "next_prompt": the next-generation symbolic prompt (self-contained task text for the next round; it will be sent together with this fixed header and the compact ledger; at most 2500 characters).
+
+  ---
+  COMPACT LEDGER (full records preserved on disk, not resent):
+  RW-001 [ambiguous] lift=Z-graded comparison cover (voltage lift): RW-001: records 1,1,1 give exact cycle defect 3 and no base potential. Built a Z-cover with lifted potential and monodromy 3; curvature not derived. R1/R2 status ambiguous. (full: rounds/RW-001/)
+
+  OPERADS SO FAR (scope-limited, none universal): [{"name": "LoopDefect", "scope": "Finite connected directed graphs with abelian comparison values, reversal and concatenation, tested for exact potential representation.", "open_obligations": "Generalize to multiple independent cycles, torsion-valued comparisons, and nonabelian composition only if such composition is later introduced.", "from": "RW-001"}]
+
+  ANTIBODIES SO FAR (scope-limited, none universal): [{"name": "Holonomy-Is-Not-Curvature", "scope": "Comparison-only records possessing closed-cycle sums but no face, transport structure, metric, or connection.", "open_obligations": "Formalize the minimal face/connection structure required before any curvature claim is legitimate.", "from": "RW-001"}]
+
+  OPEN OBLIGATIONS: ["Formalize the distinction between a closed 1-chain, a filled 2-cell, and any eventual geometric curvature claim.", "Determine whether a quotient such as Z/3Z is a natural finite character or merely a lossy presentation choice.", "Extend LoopDefect beyond a single abelian cycle without assuming unnecessary structure.", "Resolve whether R1/R2 exhaust progress or whether invariant certification is a third rule."]
+  ---
+  ROUND RW-002
+
+  ROUND RW-002: BOUNDARY AND CONNECTION TEST. The prior result is exact: base comparisons A->B=1, B->C=1, C->A=1 have cycle defect 3 and no single-valued base potential; a Z-cover with p(A_n)=3n, p(B_n)=3n+1, p(C_n)=3n+2 realizes every lifted edge and yields deck monodromy 3. Do not assume geometry. 1) Rigorously distinguish a closed 1-cycle from a filled 2-cell. Compare completions: (i) cover only, (ii) attach one formal oriented 2-cell with boundary defect 3, (iii) quotient values modulo 3. For every lift state obstruction, added structure, retained distinctions, verification obligation, cost, and assumptions; select only for a stated demand. 2) Define minimal formal transport only if demanded: edge transports compose by addition and reverse by negation; test invariance under subdividing an edge with split values. 3) Determine what extra structure is required before the word curvature is legitimate; exhibit a nonzero-holonomy completion with no face and a formal face model without a metric. 4) Analyze the Z/3 quotient: does it delete exact information or yield a finite character of the loop group? If phases are considered, derive possible characters first and do not introduce or name U(1), SU(2), or SU(3) as targets. 5) Seek counterexamples to R1/R2 exhaustiveness and classify each operation. Return strongest result, exact certificates, lift menu, at most one operad and one antibody, and the next prompt.

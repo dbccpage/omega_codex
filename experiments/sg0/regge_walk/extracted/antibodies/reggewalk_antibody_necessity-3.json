@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8bf8696abe298aa0d787d21ed86a101788f218a0a2cb6cc7599e65184b5df424",
+  "prompt_file": "reggewalk_prompt_rw033-main-tran.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-033",
+  "source": "expedition_ii/RW-033/record.json",
+  "name": "AB-NECESSITY",
+  "scope": "claiming the two-state map carrier is universally necessary",
+  "evidence": "Only sufficiency on the exhibited demand and witness has been checked.",
+  "open_obligations": "C-RW033-8 remains OPEN."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "82f9dd6dbd9fdcae3dadf50d6a25acac898a29126dc411a05cf384ff73b04a37",
+  "prompt_file": "reggewalk_prompt_rw029-independe.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-029",
+  "source": "expedition_i/RW-029/record.json",
+  "name": "Abstract-Intersection-Type-Is-Not-RankDef-Embedding",
+  "scope": "Rank-deficient diagonal presentations with a free part.",
+  "evidence": "D=diag(4,0), L0=<2f> versus Le=<2f+e>.",
+  "open_obligations": "Classify all free-saturation invariants needed for arbitrary free rank."
+}

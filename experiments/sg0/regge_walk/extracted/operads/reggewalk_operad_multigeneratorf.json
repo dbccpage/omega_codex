@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "30c5ddff5688fcfa90dee45c81c07e2e515497abb695c3c5b82d5d1c09fced43",
+  "prompt_file": "reggewalk_prompt_rw006-multi-gen.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-006",
+  "source": "expedition_i/RW-006/record.json",
+  "name": "MultiGeneratorFaceLattice",
+  "scope": "Finite connected directed graphs with abelian Z-valued 1-cochains and formal 2-cell attachments whose boundaries lie in ker partial_1; computes cycle-basis matrices, Smith data, saturation, H1/H2, raw and primitive defect subgroups, and exactness versus cocycle status modulo m.",
+  "evidence": "RW-006 D1-D4: rank-two shared-edge graph, multiple face generators, redundant faces, composite moduli 2,3,4,5, reversals and sum-preserving subdivision.",
+  "open_obligations": "Test cycle rank above two, higher composite Smith interactions, arbitrary torsion products, compensating multi-edge reversals, and subdivisions of several shared edges; extend beyond abelian composition only if a concrete failure requires it."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+  "prompt_file": "reggewalk_prompt_rw031-main-esca.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-031",
+  "source": "expedition_ii/RW-031/record.json",
+  "name": "AB-UNDERDETERMINATION",
+  "scope": "Retain inequivalent realizations satisfying D.",
+  "evidence": "Margarita finding and OP-COUNTERMODEL.",
+  "open_obligations": "Enumerate countermodels in RW-032."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "54052333eefdd1b4b462393eee608c81e352b70cda3b572d21bdf1d360cb7e70",
+  "prompt_file": "reggewalk_prompt_rw026-character.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-026",
+  "source": "expedition_i/RW-026/record.json",
+  "name": "Order-Exponent-Type-Can-Fail-To-Determine-Quotient",
+  "scope": "Fixed finite abelian group G and Aut-invariant subgroups H, even when H has the same abstract type.",
+  "evidence": "Z/8+Z/2 with C4 characteristic subgroups having quotients C2^2 and C4.",
+  "open_obligations": "Determine the minimal general obstruction for all finite abelian groups and for p odd."
+}

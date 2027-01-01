@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "28349bd916120d0b4cc785287b3ebd7377f7481b6cffeb0d13a08986a3048586",
+  "prompt_file": "reggewalk_prompt_rw032-main-orde.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-032",
+  "source": "expedition_ii/RW-032/record.json",
+  "name": "OP-SEPARATE",
+  "scope": "Construct a finite pair with equal Q signatures and different ordered endpoints.",
+  "evidence": "Constant-0 plus swap on two states gives endpoints 1 and 0 from start 0.",
+  "open_obligations": "Separate against arbitrary encodings beyond the declared Q calculus."
+}

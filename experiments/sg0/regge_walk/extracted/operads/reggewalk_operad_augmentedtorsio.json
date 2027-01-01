@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "7b4154500f6fc898caeca08f7391eff5aed1b65028c4878c395d22bbc783c5b6",
+  "prompt_file": "reggewalk_prompt_rw017-resolve-t.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-017",
+  "source": "expedition_i/RW-017/record.json",
+  "name": "AugmentedTorsionColumnQuotient",
+  "scope": "Rank-three integer lattices with recorded six-column Smith form (1,1,g), a designated cyclic residue functional s, and one or more added columns.",
+  "evidence": "Exact quotient calculation Z^3/(L+sum Zv_j) = Z_gcd(g,s(v_1),...,s(v_r)).",
+  "open_obligations": "General rank and noncyclic torsion; cases where the residue functional is not coordinate sum; interaction with higher cells only if an H2/H1 fusion is witnessed."
+}

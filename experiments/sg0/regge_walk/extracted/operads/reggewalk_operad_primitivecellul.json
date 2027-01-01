@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "396bf88847c7dd31605c9efda6b492ee82da00982d89e7941e137806e7af0753",
+  "prompt_file": "reggewalk_prompt_rw003-multi-cyc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-003",
+  "source": "expedition_i/RW-003/record.json",
+  "name": "PrimitiveCellularDefect",
+  "scope": "Finite connected directed graphs with Z-valued additive 1-cochains, formal oriented 2-cell boundaries, shared edges, and sum-preserving subdivision; separates cycle evaluation, image subgroup gcd, primitive normalization, raw versus normalized mod-m reduction, and face defects.",
+  "evidence": "W23, W24, and the two-face shared-edge complex with exact defects 2,4 and explicit normalization h=(0,1,1).",
+  "open_obligations": "Multiple faces with boundary relations and nonzero H2, zero image, torsion coefficients, orientation changes, and nonabelian composition only if a concrete failure demands it."
+}

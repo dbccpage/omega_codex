@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "a85ca823311e767b099ff5850c3dd64bb8d7771e909fd8d6fe52dade84dc9151",
+  "prompt_file": "reggewalk_prompt_rw023-covarianc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-023",
+  "source": "expedition_i/RW-023/record.json",
+  "name": "Paired-Ambient-Basis-Not-Single-Appended-Inverse",
+  "scope": "Augmented integer presentations [D|C] under U in GL_m(Z), especially when col(D) is not U-stable.",
+  "evidence": "RW-023 counterexample with D as above, c=e1, yielding Z+Z/2 versus Z/2 under U^{-1} c only, while paired [UD|Uc] preserves the cokernel.",
+  "open_obligations": "Characterize exactly when L+Zc and L+Z(U^{-1}c) generate the same subgroup or merely isomorphic cokernels, and extend the criterion to multiple appended columns."
+}

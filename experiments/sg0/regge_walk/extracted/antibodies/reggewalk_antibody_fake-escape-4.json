@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "51563144d496ee63fea4aaa7f4b2c18cba63fc1888254e7f5fd7881831059282",
+  "prompt_file": "reggewalk_prompt_rw036-main-geom.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-036",
+  "source": "expedition_ii/RW-036/record.json",
+  "name": "AB-FAKE-ESCAPE",
+  "scope": "Claims of representation escape without a Q-equal admitted-demand separating pair",
+  "evidence": "No separating pair exists for D_RDUR; route minima factor through Q.",
+  "open_obligations": "Re-evaluate if RW-037 admits a genuinely new duration demand."
+}

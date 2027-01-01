@@ -1,0 +1,18 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-031": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+    "RW-032": "28349bd916120d0b4cc785287b3ebd7377f7481b6cffeb0d13a08986a3048586",
+    "RW-033": "8bf8696abe298aa0d787d21ed86a101788f218a0a2cb6cc7599e65184b5df424",
+    "RW-034": "5a330ce42c2507326ba31333c2b3136b31be43d861d9e73f103cf9fb86499590",
+    "RW-035": "d109d8531b0adfef6ca807d8c2291f51024026923e7e74b408400559368ceab4",
+    "RW-037": "b26d4dc434d1557734b9f28833aac77500d8008a1a6d81f4041dbc46cd291d99",
+    "RW-038": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+    "RW-040": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e"
+  },
+  "name": "AB-REVIEW: Necessity-From-Success",
+  "definition": "- pattern: A branch is recorded as justified because its separating witness succeeds, while necessity/minimality is simultaneously recorded OPEN. Reading the verdict without the OPEN flag promotes a sufficient construction into a necessary one (directive AB-NECESSITY).\n- citations: RW-031, RW-032, RW-033, RW-034, RW-038, RW-040 (all B_justified with 'necessity OPEN'); RW-035/RW-037 (evaluator: general claims 'rely on visible finite arguments beyond small checked cases'). Rule: quote verdict and necessity status together, always.",
+  "source": "antibodies_and_operads.md"
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-035": "d109d8531b0adfef6ca807d8c2291f51024026923e7e74b408400559368ceab4"
+  },
+  "name": "OP-RW2: PresentationOrbitAudit",
+  "definition": "- in: locally bijective presentation changes. out: which quantities survive (edge/path equality, loop identity/conjugacy) and which change (named entries), by finite orbit enumeration. citation: RW-035 (Branch A suffices; no new separator).",
+  "source": "antibodies_and_operads.md"
+}

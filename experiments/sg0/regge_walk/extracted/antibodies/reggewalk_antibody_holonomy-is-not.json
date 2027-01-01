@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8896bc685f987ef0e90de030775fab2635338936e04e2fe271f9ae671e86bf2e",
+  "prompt_file": "reggewalk_prompt_rw001-from-comp.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-001",
+  "source": "expedition_i/RW-001/record.json",
+  "name": "Holonomy-Is-Not-Curvature",
+  "scope": "Comparison-only records possessing closed-cycle sums but no face, transport structure, metric, or connection.",
+  "evidence": "The Z-cover, circle quotient, and formal face completion preserve the same records while giving distinct interpretations.",
+  "open_obligations": "Formalize the minimal face/connection structure required before any curvature claim is legitimate."
+}

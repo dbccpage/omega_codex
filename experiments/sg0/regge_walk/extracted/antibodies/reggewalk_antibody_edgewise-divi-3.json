@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "bbca3af0f3362abda33076ab07405ef30b72f8ea9a8e6e7fd0baaff8e014b659",
+  "prompt_file": "reggewalk_prompt_rw012-three-fac.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-012",
+  "source": "expedition_i/RW-012/record.json",
+  "name": "Edgewise-Divisibility-Is-Not-Cycle-Normalization",
+  "scope": "Subdivided additive cochains whose edge values may be divided by a global divisor, with sum-preserving lifts and possible broken boundaries.",
+  "evidence": "RW-012 part (2): (6,6),(0,12),(5,7) lifts show integral edgewise /6 depends on lift while total E/6 and raw E+hZ remain invariant.",
+  "open_obligations": "Classify other divisors and repeated subdivisions; determine when h shares factors with the divisor and how intermediate potentials affect naive quotient orbit definitions."
+}

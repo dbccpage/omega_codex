@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "30c5ddff5688fcfa90dee45c81c07e2e515497abb695c3c5b82d5d1c09fced43",
+  "prompt_file": "reggewalk_prompt_rw006-multi-gen.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-006",
+  "source": "expedition_i/RW-006/record.json",
+  "name": "Rank-Alone-Does-Not-Determine-Quotient",
+  "scope": "Finite integer matrices mapping into a free lattice, especially face-boundary maps into ker partial_1 with possible non-saturated images.",
+  "evidence": "RW-006: D1, D2 and D3 all have rank 2 but quotients Z/6, Z/4 and 0; D4 has rank 1 and free-plus-torsion quotient Z/3+Z.",
+  "open_obligations": "Pair with explicit Smith or determinantal-divisor certification; classify when additional columns change only torsion versus also saturation or kernel."
+}

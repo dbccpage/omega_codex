@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60",
+  "prompt_file": "reggewalk_prompt_rw030-stress-te.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-030",
+  "source": "expedition_i/RW-030/record.json",
+  "name": "TorsionOnlyProfile-Erases-FreePosition",
+  "scope": "Finitely generated abelian groups with both free and torsion summands.",
+  "evidence": "A=Z^2⊕Z/4 with <2e1> versus <2e1+t>.",
+  "open_obligations": "Classify the minimal free-rank and free-filtration data needed for every number of free summands."
+}

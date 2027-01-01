@@ -1,0 +1,15 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-024": "81e18e8e6cd5684a4d2cde71f6dd81b2ef738ed17ad69411a0858d288f984399",
+    "RW-025": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+    "RW-027": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+    "RW-028": "23ee71613b1dc17dc9b1a65b15e6cd9de2ffef9a76db413ef8df6c1f9eae2e72",
+    "RW-029": "82f9dd6dbd9fdcae3dadf50d6a25acac898a29126dc411a05cf384ff73b04a37"
+  },
+  "name": "AB-REVIEW: Vocabulary-Collision-On-'Same-Type'",
+  "definition": "- pattern: 'Same type' is used for three different equalities (abstract isomorphism type, Aut-orbit, embedded subgroup equality) and conclusions silently switch between them.\n- citations: Named by the walk itself at RW-028 (SameTypeVocabularyAmbiguity: 'Always state which of the three equalities is intended'); instances RW-024, RW-025, RW-027, RW-029. Rule: every comparison claim must name its equality: type / orbit / embedded.\n\n```",
+  "source": "antibodies_and_operads.md"
+}

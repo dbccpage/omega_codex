@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "faa204b081dba0ee0b8fef2b5e2863716003b4efbe49e6cb2670fc3af7ae0715",
+  "prompt_file": "reggewalk_prompt_rw010-multi-bre.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-010",
+  "source": "expedition_i/RW-010/record.json",
+  "name": "FaceDuplication-Preserves-Image-Lattice",
+  "scope": "Finite integer chain complexes where a cell is represented by a column of partial_2 and is duplicated without scaling or changing entries.",
+  "evidence": "Deleting c7 or c6 and selectively duplicating retained columns leaves determinantal ideals and the generated lattice unchanged; only the domain kernel, hence H2 rank, grows.",
+  "open_obligations": "Interactions with a nonzero partial_3, restrictions to specified modular subrings, and weighted or scaled copies that are not literal duplicates."
+}
