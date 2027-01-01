@@ -1,0 +1,25 @@
+sha256: 1c2d4cf21acdbd52deb59d126393f97e75f109769344ff85cc85193a7c2bcc13
+prompt_sha256: "c9c1b18229086007a78510041067568c9f02bc3da40afe252a755444ee49d9f4"
+prompt_file: "twoships_prompt_tr008-cross-exa.yaml"
+step: "TR-008"
+basin: "cross_examination"
+status: "answered"
+source: "two_ships_walks_i/expedition_i/TR-008/response.md"
+finish: "stop"
+verification: {"status": "unverified"}
+response: |2-
+  {
+    "assumptions": [
+      "report p and demand d are fixed on the stated comparison domain",
+      "witnessed obstruction = a pair x,y with p(x)=p(y) and d(x)!=d(y)",
+      "T and C are finite subsets of X={0,...,5}",
+      "unavailability of a produced witness and demonstrated absence of obstruction are distinct statuses",
+      "a report refinement can both build and repair",
+      "the stated terms define no quantum observable, quantum state, or measurement-to-comparison-event map"
+    ],
+    "check": null,
+    "evidence": "Finite observation: let T={0,1,2} with p_T true only at 0 and d_T true only at 1; let C={3,4,5} with p_C and d_C both true only at 3. Each side has one true p-point and one true d-point, so p/d marginals are equal; both may report 'no produced witness'. In T, (1,2) has p(1)=p(2)=0 and d(1)=1!=d(2)=0, so it is a witnessed obstruction; C has none. This proves only non-identifiability of obstruction from marginal counts plus a produced-witness flag. Mathematical inference: it does not prove that every two-rule architecture fails. A two-rule account can test exists x,y in the original domain with p(x)=p(y) and d(x)!=d(y), or carry an original-domain completeness certificate, and distinguish T from C; joint incidence may be computed rather than stored as an extra primitive. Proposed action: before building, require either pair-level search output or certified exhaustive absence; if neither is available, record 'unknown', not 'none'. Hidden rules exposed: (a) equating no produced witness with demonstrated absence; (b) treating joint incidence as a mandatory stored primitive rather than a testable/computable relation; (c) assuming 'remove obstruction; otherwise build' is disjoint although report refinement can both repair and build; (d) importing quantum measurements despite no quantum term in scope. Changed demand: acceptance by marginal match or absence of a produced report replaces acceptance by absence of witnessed obstruction. Lost witness: pair (1,2) disappears under the marginal/production coarsening. Prior-data limit: step 6's host_check covers only this finite structure n=6; step 7 was refused and supplies no checked support. Strongest rival: Aleph and Aperion survive as a two-rule world whose first rule performs/certifies pair search and whose second builds only after certified absence; they fail only as the narrower classifier keyed solely on marginals and produced-witness reports. The quantum assignment remains unattached and cannot be claimed from this record.",
+    "kind": "repair",
+    "next_attack": "Does Aleph and Aperion's claimed survival record attach the promised quantum measurement to the same comparison event and include point-level pair (1,2) plus an original-domain search-completeness status, or does it report only equal marginals and 'no produced witness'?",
+    "statement": "Equal p/d marginals plus the same 'no produced witness' report refutes only a classifier keyed solely on those two observables; it does not refute Aleph and Aperion as a general two-rule world. The defensible repair is that any build decision on the stated domain must carry either pair-level joint p-d incidence or an explicit search-completeness status distinguishing unavailability from demonstrated absence, while 'must retain joint incidence' as an extra primitive and any quantum attachment remain unsupported."
+  }
