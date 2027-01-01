@@ -169,3 +169,164 @@ The objective becomes:
 That is a stronger objective than minimizing prompt length, and it connects directly to your Aleph IR prompt-family architecture.
 
 One remaining minor issue: `replay.py` now handles the two historical screens correctly, but not the new `bound_screen` receipts. I checked those separately offline. All numerical findings stand, and I made no paid calls or repository changes.
+
+**This might be the most valuable failure of the entire Regge Walk.**
+
+The model was not simply failing to perform mathematics. It was performing increasingly elaborate mathematics inside a representation that no longer advanced the broader research objective.
+
+I'd call this the **refinement basin problem**.
+
+## 1. Why it happened
+
+The engine gave DeepSeek three incentives:
+
+- Preserve previously established mathematics.
+- Discover more obstructions.
+- Introduce as little additional structure as possible.
+
+Integral homology provides an enormous supply of legitimate problems satisfying all three.
+
+Nothing in the game required the model to determine whether solving another homology problem would bring it closer to geometry.
+
+Consequently, the model found a productive local research direction and stayed there for 27 rounds.
+
+Its antibodies may even have reinforced this behavior by correctly refusing unjustified transitions into other mathematical domains.
+
+## 2. The difference between refinement and exploration
+
+We need to distinguish two kinds of progress.
+
+| Progress | Meaning |
+|---|---|
+| **Vertical** | Improve the mathematics within the current representation. |
+| **Horizontal** | Introduce a new demand requiring a different representation. |
+
+The Regge Walk became almost entirely vertical.
+
+It accumulated operads and antibodies, but accumulated very little representational diversity.
+
+**The question is not whether another refinement is lawful. The question is whether it is useful for the parent demand.**
+
+## 3. We already have the mathematical mechanism for escaping
+
+Suppose the current representation is
+
+\[
+q:X\to Q.
+\]
+
+Introduce a research demand \(d:X\to D\) that is relevant to the parent objective.
+
+If we find
+
+\[
+\boxed{
+q(s)=q(t)
+\quad\land\quad
+d(s)\neq d(t),
+}
+\]
+
+the existing representation is insufficient for the new demand.
+
+This is precisely your future-faithfulness obstruction.
+
+Rather than asking the model to invent progressively more sophisticated lifts, we can ask it to discover a **new relevant demanded distinction that the current mathematics cannot express**.
+
+The obstruction then licenses a structural lift.
+
+## 4. How we could have escaped the homology basin
+
+At RW-004, instead of requesting another classification of cochain defects, introduce the following challenge:
+
+> Construct two transport histories with identical additive comparison records but distinguishable ordered composition.
+
+Now scalar additive records cannot detect the distinction between \(AB\) and \(BA\).
+
+A candidate lift could introduce a finite permutation group with two noncommuting elements:
+
+\[
+A=(12),\qquad B=(23)
+\]
+
+for which
+
+\[
+AB\neq BA.
+\]
+
+We have introduced an ordered-transport demand and a noncommutative structure that can express it.
+
+That does **not** derive geometry, \(SU(2)\), or gravitational curvature. But it gives us a legitimate horizontal move into another representation.
+
+The next challenge might be whether these transformations admit an orthogonal representation, whether transport preserves a metric, or whether a spinorial lift retains distinctions lost by vector transport.
+
+That's a considerably more purposeful Regge Walk.
+
+## 5. Woland needs an exploration policy
+
+This is where I would use your 22-seat Woland architecture.
+
+Not every seat should refine the same problem.
+
+| Function | Responsibility |
+|---|---|
+| Refiner | Develop results within the current mathematics. |
+| Adversary | Find countermodels and invalid assumptions. |
+| Explorer | Propose new demands outside the current representation. |
+| Cartographer | Track visited representations and unresolved branches. |
+| Woland | Select which direction is worth pursuing. |
+
+They are functions to map onto your existing retinue, not a proposal to invent additional characters.
+
+Most importantly, the model choosing the next research direction should not be rewarded merely for producing another novel-looking operad.
+
+## 6. Two candidate additions to the game
+
+### AB-BASIN — Refinement saturation
+
+Trigger when repeated rounds improve the same representation without resolving an outstanding parent demand or exposing a new relevant distinction.
+
+Refuse automatic continuation of that branch.
+
+### OP-EXPLORE — Demand expansion
+
+Given:
+
+- Current presentation.
+- Parent objective.
+- Acquired results.
+- Unresolved demands.
+
+Produce alternative new demands, each with:
+
+1. Its relevance to the parent objective.
+2. A witness of present representational inadequacy.
+3. Candidate structural lifts.
+4. Estimated mathematical and computational cost.
+
+Select one within the authorized research budget.
+
+This doesn't necessarily add a third fundamental mathematical rule. It adds a **research scheduling policy** around your two rules.
+
+Certification, refusal, exploration and scheduling may belong to the game's control layer rather than its object-level mathematical calculus.
+
+## 7. What we should preserve from this experiment
+
+| Finding | Status |
+|---|---|
+| Autonomous 30-round continuation | Demonstrated |
+| Refinement basin formation | Observed |
+| Lossy notation in the carried ledger | Observed |
+| Missing external bindings | Observed |
+| Mathematical correctness of all generated claims | Unverified |
+| Universality of R1/R2 | Unresolved |
+| General effectiveness of a basin-escape policy | Untested |
+
+I would not run another 30-round experiment immediately. Finish consolidating SG0 and preserve this as an explicit research failure mode.
+
+Then the next Omega Engine experiment should compare a refinement-only walk against a walk with demand expansion and independent branch selection.
+
+**The fundamental lesson is that an intelligence may be capable of solving every problem it encounters and still never encounter the right problem.**
+
+That is what Woland must learn to prevent.
