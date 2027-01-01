@@ -43,8 +43,10 @@ def audit(nodes, edges, v1):
     )
     v1_nodes = {n["id"]: n for n in v1["nodes"]}
 
-    def triples(xs):
-        return Counter((e["from_id"], e["kind"], e["to_id"]) for e in xs)
+    def triples(xs, src="from_id", dst="to_id"):
+        return Counter((e[src], e["kind"], e[dst]) for e in xs)
+
+    v1_edges = triples(v1["edges"], "from", "to")  # v1 names its endpoints from/to
 
     def order(graph):
         try:
@@ -63,12 +65,12 @@ def audit(nodes, edges, v1):
         "v1_duplicate_node_ids": len(v1["nodes"]) - len(v1_nodes),
         "v1_v2_node_id_difference": len(set(v1_nodes) ^ set(by_id)),
         "v1_v2_node_content_difference": sum(
-            any(v1_nodes[i].get(k) != by_id[i].get(k)
+            any((v1_nodes[i].get(k) or []) != (by_id[i].get(k) or [])  # v1 omits empty lists
                 for k in ("statement", "holds_on", "defines_terms"))
             for i in v1_nodes.keys() & by_id.keys()
         ),
-        "v1_v2_edge_triple_difference": sum((triples(edges) - triples(v1["edges"])).values())
-        + sum((triples(v1["edges"]) - triples(edges)).values()),
+        "v1_v2_edge_triple_difference": sum((triples(edges) - v1_edges).values())
+        + sum((v1_edges - triples(edges)).values()),
         "statement_hash_mismatch": sum(
             hashlib.sha256(n["statement"].encode("utf-8")).hexdigest()
             != n["statement_sha256"] for n in nodes
@@ -163,7 +165,10 @@ class AuditTests(unittest.TestCase):
         self.nodes = [node("A", [], ["E"]), node("B", ["E"], [])]
         self.edges = [dict(edge_id="E", from_id="A", to_id="B", kind="derives",
                            is_deductive=True, edge_terms_docs=[], gate_status="LEGACY_UNATTESTED")]
-        self.v1 = json.loads(json.dumps({"nodes": self.nodes, "edges": self.edges}))
+        v1_edges = [{"from": e["from_id"], "to": e["to_id"], "kind": e["kind"]} for e in self.edges]
+        self.v1 = json.loads(json.dumps({"nodes": self.nodes, "edges": v1_edges}))
+        for n in self.v1["nodes"]:
+            del n["defines_terms"]  # as v1 does when the list is empty
 
     def check(self):
         return audit(self.nodes, self.edges, self.v1)
