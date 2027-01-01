@@ -2,7 +2,7 @@ import Mathlib
 
 /-!
 RW001: exact local Ponzano–Regge 2↔3 benchmark.
-Inputs are doubled SU(2) spins; no floating point in the finite identities.
+Boundary labels are doubled SU(2) spins. W and equilateral take ordinary spins; no floating point in the finite identities.
 The common boundary square root is factored out before comparing amplitudes.
 This is a Lean candidate, not a kernel-verified artifact.
 -/
@@ -85,7 +85,7 @@ def equalSpinRhs (j : ℕ) : ℚ :=
   (Finset.range (2*j+1)).sum fun x =>
     (-1 : ℚ)^(3*j+x) * (2*(x : ℚ)+1) * W j x ^ 3
 
--- Bounded executable proof candidates. No axiom or sorry.
+-- Bounded candidates. native_decide trusts compiled evaluation (Lean.ofReduceBool).
 example : W 1 1 = 1/6 ∧ W 2 2 = -3/70 ∧ W 3 3 = -1/14 := by
   native_decide
 

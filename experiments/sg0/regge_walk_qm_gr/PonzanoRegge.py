@@ -83,6 +83,8 @@ def asymptotic(j):
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError("Benchmark requires assertions. Run without -O.")
     for j in range(13):
         assert W(j,j)**2 == sum((-1)**(3*j+x)*(2*x+1)*W(j,x)**3
                                 for x in range(2*j+1))
