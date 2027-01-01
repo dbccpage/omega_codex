@@ -1,0 +1,702 @@
+{
+  "name": "antibody_golden",
+  "version": "v0",
+  "created": "2027-01-01",
+  "base_commit": "6b7b14373eab7f942a7bd97da06f665721c3e57c",
+  "authority": "AuthorityEffect: None",
+  "purpose": "Golden (reference) antibody set for ANA-006-EIS, distilled by review from the Omega Engine .antibodies folder and the sg0 extracted antibody folders. Each entry carries its source record verbatim, with its source path and blob SHA, so no content is lost when the superseded source files are deleted.",
+  "evidence_status": "Source records are carried as reported in their source files (fk_basis and record_status fields preserved verbatim where present). Nothing in this file was recomputed or checker-verified by this pass; inclusion is a review selection, not a verification.",
+  "counts": {
+    "total": 27,
+    "omega_engine_antibodies": 16,
+    "regge_walk_selected": 10,
+    "the_two_rules_selected": 1,
+    "regge_walk_folder_total_at_base": 112,
+    "the_two_rules_folder_total_at_base": 1
+  },
+  "selection": {
+    "omega_engine": "All 14 top-level antibody files in experiments/omega_engine/.intelligence/.antibodies plus both structural antibodies in its .structural_antibodies subfolder (16 records). The nested .pharmacy subfolder (3 antibodies, catalogs, schemas) was inventoried and is NOT included and NOT deleted in this pass.",
+    "regge_walk": "Ten of 112: the AB-REVIEW set from the later review, each carrying a full definition (assumptions, trigger/control check, evidence, falsifier).",
+    "the_two_rules": "One of one: the folder holds a single antibody file at the base commit (see entry GOLD-027 selection_note)."
+  },
+  "deletions_carried_here_before_removal": [
+    "experiments/omega_engine/.intelligence/.antibodies/auto_false_lemma.json",
+    "experiments/omega_engine/.intelligence/.antibodies/auto_h_1_semantic_detachment.json",
+    "experiments/omega_engine/.intelligence/.antibodies/auto_h_2_formal_bound_violation.json",
+    "experiments/omega_engine/.intelligence/.antibodies/auto_incomplete_proof.json",
+    "experiments/omega_engine/.intelligence/.antibodies/auto_incomplete_testing.json",
+    "experiments/omega_engine/.intelligence/.antibodies/auto_mathematical_error.json",
+    "experiments/omega_engine/.intelligence/.antibodies/auto_parse_error.json",
+    "experiments/omega_engine/.intelligence/.antibodies/auto_tautological_lemma.json",
+    "experiments/omega_engine/.intelligence/.antibodies/mut_H1_semantic_detachment.json",
+    "experiments/omega_engine/.intelligence/.antibodies/mut_H2_formal_bound_violation.json",
+    "experiments/omega_engine/.intelligence/.antibodies/mut_incomplete_proof.json",
+    "experiments/omega_engine/.intelligence/.antibodies/mut_over_engineering.json",
+    "experiments/omega_engine/.intelligence/.antibodies/mut_parse_error.json",
+    "experiments/omega_engine/.intelligence/.antibodies/pseudo_formal_math.json",
+    "experiments/omega_engine/.intelligence/.antibodies/.structural_antibodies/sab_linear_n1_e0_b0_m0_d0.json",
+    "experiments/omega_engine/.intelligence/.antibodies/.structural_antibodies/sab_unknown_n0_e0_b0_m0_d0.json"
+  ],
+  "entries": [
+    {
+      "id": "GOLD-001",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_false_lemma.json",
+      "source_blob_sha": "beab49aa959b0fa981fb8579e3fc58566d097b5d",
+      "source_record": {
+        "category": "false_lemma",
+        "constraint": "RULE (auto-synthesized from freq:2 x sev:3 score=6): Avoid pattern 'false_lemma'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 2,
+        "severity": 3,
+        "score": 6,
+        "created": "2026-03-08T22:31:47.791629+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-002",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_h_1_semantic_detachment.json",
+      "source_blob_sha": "1733de0fb8630f6e61bc84ea9edbf35b7ceec0f7",
+      "source_record": {
+        "category": "H^1 semantic detachment",
+        "constraint": "RULE (auto-synthesized from 3× failures): Avoid pattern 'H^1 semantic detachment'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 3,
+        "created": "2026-03-07T05:44:06.445307+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-003",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_h_2_formal_bound_violation.json",
+      "source_blob_sha": "1172be65ee4a08c86c7cea1069335b498efbe90a",
+      "source_record": {
+        "category": "H^2 formal bound violation",
+        "constraint": "RULE (auto-synthesized from 3× failures): Avoid pattern 'H^2 formal bound violation'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 3,
+        "created": "2026-03-07T05:17:19.982936+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-004",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_incomplete_proof.json",
+      "source_blob_sha": "9f1ca5656cecf6b66f95ff9045d3c537dcf27be6",
+      "source_record": {
+        "category": "incomplete_proof",
+        "constraint": "RULE (auto-synthesized from 3× failures): Avoid pattern 'incomplete_proof'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 3,
+        "created": "2026-03-06T23:10:53.525129+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-005",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_incomplete_testing.json",
+      "source_blob_sha": "8b8a869141e77d261ff7d9629693a210b2711b5d",
+      "source_record": {
+        "category": "incomplete_testing",
+        "constraint": "RULE (auto-synthesized from 3× failures): Avoid pattern 'incomplete_testing'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 3,
+        "created": "2026-03-08T22:08:07.373691+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-006",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_mathematical_error.json",
+      "source_blob_sha": "be76724362d58e720d05826b4d883910e8a12e84",
+      "source_record": {
+        "category": "mathematical_error",
+        "constraint": "RULE (auto-synthesized from 3× failures): Avoid pattern 'mathematical_error'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 3,
+        "created": "2026-03-07T05:57:13.512912+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-007",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_parse_error.json",
+      "source_blob_sha": "daa8529b65285f1f3b10428676af09ed9c865f47",
+      "source_record": {
+        "category": "parse_error",
+        "constraint": "RULE (auto-synthesized from 3× failures): Avoid pattern 'parse_error'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 3,
+        "created": "2026-03-06T23:10:53.525450+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-008",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/auto_tautological_lemma.json",
+      "source_blob_sha": "d81818451f3a19df6df49d14e4392e5340868205",
+      "source_record": {
+        "category": "tautological_lemma",
+        "constraint": "RULE (auto-synthesized from 3× failures): Avoid pattern 'tautological_lemma'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+        "source": "motif_mining_auto_synthesis",
+        "frequency": 3,
+        "created": "2026-03-06T23:10:53.525330+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-009",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/mut_H1_semantic_detachment.json",
+      "source_blob_sha": "33acbb3783bb7640a63b0643f809d1d6cf288fca",
+      "source_record": {
+        "category": "H^1 semantic detachment",
+        "type": "suppress",
+        "compact": "H1_semantic_detachment",
+        "verbose": "avoid H^1 semantic detachment — 6× occurrences detected",
+        "source": "auto_mutation_synthesis",
+        "frequency": 6,
+        "severity": 3,
+        "mutation_rule": {
+          "description": "Auto-generated structural fix for H^1 semantic detachment",
+          "trigger_threshold": 5,
+          "injection_location": "before_output_spec",
+          "injection_text": "### KNOWN FAILURE: H^1 SEMANTIC DETACHMENT\nPrevious runs failed with `H^1 semantic detachment` (6×). Actively avoid this pattern.\nScore every paragraph of your output: could this trigger `H^1 semantic detachment`?",
+          "poison_phrases": []
+        },
+        "created": "2026-03-18T08:11:21.885652+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-010",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/mut_H2_formal_bound_violation.json",
+      "source_blob_sha": "55136cf7b0146e26704c019ef1bacc4bc165f758",
+      "source_record": {
+        "category": "H^2 formal bound violation",
+        "type": "suppress",
+        "compact": "H2_formal_bound_violation",
+        "verbose": "avoid H^2 formal bound violation — 9× occurrences detected",
+        "source": "auto_mutation_synthesis",
+        "frequency": 9,
+        "severity": 7,
+        "mutation_rule": {
+          "description": "Auto-generated structural fix for H^2 formal bound violation",
+          "trigger_threshold": 5,
+          "injection_location": "before_output_spec",
+          "injection_text": "### KNOWN FAILURE: H^2 FORMAL BOUND VIOLATION\nPrevious runs failed with `H^2 formal bound violation` (9×). Actively avoid this pattern.\nScore every paragraph of your output: could this trigger `H^2 formal bound violation`?",
+          "poison_phrases": []
+        },
+        "created": "2026-03-18T08:11:21.885022+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-011",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/mut_incomplete_proof.json",
+      "source_blob_sha": "5671d8ce6821b5785cc2d6df3e75bf3d3dc12151",
+      "source_record": {
+        "category": "incomplete_proof",
+        "type": "suppress",
+        "compact": "incomplete_proof",
+        "verbose": "avoid incomplete_proof — 5× occurrences detected",
+        "source": "auto_mutation_synthesis",
+        "frequency": 5,
+        "severity": 2,
+        "mutation_rule": {
+          "description": "Auto-generated structural fix for incomplete_proof",
+          "trigger_threshold": 5,
+          "injection_location": "before_output_spec",
+          "injection_text": "### KNOWN FAILURE: INCOMPLETE_PROOF\nPrevious runs failed with `incomplete_proof` (5×). Actively avoid this pattern.\nScore every paragraph of your output: could this trigger `incomplete_proof`?",
+          "poison_phrases": []
+        },
+        "created": "2026-03-18T08:11:21.886047+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-012",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/mut_over_engineering.json",
+      "source_blob_sha": "3df3eff773e1c09a4f40d54cec51d94088d4faf5",
+      "source_record": {
+        "category": "over_engineering",
+        "type": "suppress",
+        "compact": "over_engineering",
+        "verbose": "avoid over_engineering — 5× occurrences detected",
+        "source": "auto_mutation_synthesis",
+        "frequency": 5,
+        "severity": 2,
+        "mutation_rule": {
+          "description": "Constrain to minimal sufficient implementation",
+          "trigger_threshold": 5,
+          "injection_location": "prepend",
+          "injection_text": "### MINIMALITY CONSTRAINT\nImplement the MINIMAL code that satisfies the spec. Do not add features not requested.\nDo not create abstraction layers beyond what the interfaces require.\nSimpler is better. Each added line must justify its existence.",
+          "poison_phrases": [
+            "future extensibility",
+            "could also",
+            "additionally"
+          ]
+        },
+        "created": "2026-03-26T20:21:16.091886+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-013",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/mut_parse_error.json",
+      "source_blob_sha": "ae3a74d02badf160bca9da55e4db5dcf6d36c511",
+      "source_record": {
+        "category": "parse_error",
+        "type": "suppress",
+        "compact": "parse_error",
+        "verbose": "avoid parse_error — 23× occurrences detected",
+        "source": "auto_mutation_synthesis",
+        "frequency": 23,
+        "severity": 10,
+        "mutation_rule": {
+          "description": "Enforce syntactic validity guard",
+          "trigger_threshold": 5,
+          "injection_location": "before_output_spec",
+          "injection_text": "### SYNTACTIC VALIDITY REQUIREMENT\nThe output MUST be syntactically valid code that parses without errors.\nTest every code block mentally before outputting. Missing braces, unmatched brackets, and truncated blocks will be rejected.",
+          "poison_phrases": [
+            "leave the rest as before",
+            "// ...",
+            "/* ... */"
+          ]
+        },
+        "created": "2026-03-18T08:11:21.883853+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-014",
+      "origin": "omega_engine/.intelligence/.antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/pseudo_formal_math.json",
+      "source_blob_sha": "3c87284479f7b6da7fa756501dedd9f08a9e986a",
+      "source_record": {
+        "category": "pseudo_formal_math",
+        "type": "suppress",
+        "compact": "pseudo_formal_math",
+        "verbose": "Do NOT substitute heuristic proxies for formal mathematical operators. If the prompt requires a Čech coboundary operator, construct the exact nerve complex, cochain groups (C^k(U,F)), and coboundary map (δ: C^k → C^{k+1}). If it requires SOT, identify the single cohomological obstruction class — not a list of 'bridge coherences'. Constants like 0.04, 0.02, 0.1 that appear without derivation from the data are FATAL. Every threshold must be derived from the spectrum, not hardcoded.",
+        "source": "human_expert_red_team",
+        "frequency": 3,
+        "severity": 5,
+        "poison_phrases": [
+          "coherence_threshold = 0.04",
+          "bridge_threshold = 0.02",
+          "geometry::ENTROPY * 0.1",
+          "magic number",
+          "heuristic norm",
+          "ad-hoc metric"
+        ],
+        "detection_signal": "constants appearing without derivation from the eigenvalue spectrum or data distribution",
+        "mutation_rule": {
+          "description": "Inject mandatory mathematical pipeline specification before output",
+          "trigger_threshold": 3,
+          "injection_location": "before_output_spec",
+          "injection_text": "### MATHEMATICAL PIPELINE REQUIREMENT (Auto-injected by Gödel Loop)\nThis prompt has triggered `pseudo_formal_math` failures in prior runs. The following pipeline is MANDATORY:\n\n**If this involves topology:**\n1. Define the point space X explicitly\n2. Derive an open cover U = {U_i} with threshold = mean(|ρ_ij|) + k*std — DERIVED from data\n3. Construct the nerve N(U): 0-simplices, 1-simplices, 2-simplices\n4. Implement coboundary δ: C^k → C^{k+1} exactly — NOT a heuristic distance\n5. Compute H¹ = ker(δ₁)/im(δ₀)\n6. Wire Lie generators as automorphisms of the nerve — not dead code\n\n**If this involves any operator:** implement the EXACT mathematical definition, not an approximation labeled with that operator's name.\n\nDO NOT use magic numbers. Every constant must be derived from the eigenvalue spectrum or coherence distribution.",
+          "poison_phrases": [
+            "use any threshold that is not derived",
+            "label any custom metric as",
+            "leave it disconnected from the logic",
+            "use magic numbers like"
+          ]
+        },
+        "created": "2026-03-15T10:22:01.000000+00:00"
+      },
+      "selection_note": "Top-level antibody in the reviewed folder; file is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-015",
+      "origin": "omega_engine/.intelligence/.antibodies/.structural_antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/.structural_antibodies/sab_linear_n1_e0_b0_m0_d0.json",
+      "source_blob_sha": "7cba60de221f0d5f15192baaf4f63c207068cc00",
+      "source_record": {
+        "type": "structural_antibody",
+        "topology_signature": "linear:n1:e0:b0:m0:d0",
+        "graph_topology": "linear",
+        "occurrences": 3,
+        "avg_purity": 1.0,
+        "dominant_failure": "parse_error",
+        "failure_mode_distribution": {
+          "Misleading variable naming (unit misrepresentation in variable name, not in value)": 1,
+          "parse_error": 2
+        },
+        "example_node_labels": {
+          "0": "atomic"
+        },
+        "source": "motif_mining_structural_synthesis",
+        "created": "2026-03-07T00:48:33.909529+00:00"
+      },
+      "selection_note": "Structural antibody; its folder is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-016",
+      "origin": "omega_engine/.intelligence/.antibodies/.structural_antibodies",
+      "source_path": "experiments/omega_engine/.intelligence/.antibodies/.structural_antibodies/sab_unknown_n0_e0_b0_m0_d0.json",
+      "source_blob_sha": "6afec80297594708a21186219f51a1da7c4778dd",
+      "source_record": {
+        "type": "structural_antibody",
+        "topology_signature": "unknown:n0:e0:b0:m0:d0",
+        "graph_topology": "unknown",
+        "occurrences": 3,
+        "avg_purity": 1.0,
+        "dominant_failure": "H^1 semantic detachment: The concept of a 'meron cluster' is never defined in terms of the configuration's structure; it is merely an opaque boolean flag (`has_meron`).",
+        "failure_mode_distribution": {
+          "H^1 semantic detachment: The concept of a 'meron cluster' is never defined in terms of the configuration's structure; it is merely an opaque boolean flag (`has_meron`).": 1,
+          "H^2 formal bound violation: The proof assumes the existence, completeness, and properties (weight-invariance, sign-inversion) of a pairwise cancellation mapping (`canonical_meron_map`) instead of constructing it and proving these properties emerge from a local update rule.": 1,
+          "Begging the question: The entire logical structure is circular, as the code's successful execution depends entirely on being fed inputs that already satisfy the conclusion.": 1,
+          "H^2 formal bound violation": 1,
+          "Internal Inconsistency": 1,
+          "Trivial Model Failure": 1,
+          "Invalid Involution": 1,
+          "Unstable Canonical Choice": 1,
+          "Misapplication of Local Rule for Global Pairing": 1
+        },
+        "example_node_labels": {},
+        "source": "motif_mining_structural_synthesis",
+        "created": "2026-03-07T05:09:52.245478+00:00"
+      },
+      "selection_note": "Structural antibody; its folder is deleted by this pass, its full record is carried here verbatim."
+    },
+    {
+      "id": "GOLD-017",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_basin-drift-by.json",
+      "source_blob_sha": "ce4ddc7e906ae7b9e09151efa4411af150db8c78",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-004": "35130e0825e7c747083d8fe1c54a6810f645b50c4717323572a7b601d729caa4",
+          "RW-018": "72b044d401e7af51eaccd89ee246b0dc9d0d806e95b7805ffa279532b3f7ad78",
+          "RW-030": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60"
+        },
+        "name": "AB-REVIEW: Basin-Drift-By-Ledger-Carry",
+        "definition": "- pattern: A prompt-carry loop that only feeds back a compressed ledger rewards local refinement of the current layer and never introduces a new carrier/demand: Expedition I entered integral homology at RW-004 and never left it, ending in pure finite-abelian-group classification (RW-018–RW-030). Expedition II's directive names this itself: the first 30 walks 'remained predominantly within a homological and finite-abelian refinement basin'.\n- citations: RW-004–RW-030 (drift); directive.md §I (diagnosis). Rule (AB-BASIN operational form): if N consecutive rounds introduce no new demand and no new carrier, stop and force a separating-witness demand q(s)=q(t), d(s)!=d(t).",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-018",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_checker-weaknes.json",
+      "source_blob_sha": "78f0372f513bfa41134fa8a9f60dce316358f91d",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-031": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+          "RW-034": "5a330ce42c2507326ba31333c2b3136b31be43d861d9e73f103cf9fb86499590",
+          "RW-035": "d109d8531b0adfef6ca807d8c2291f51024026923e7e74b408400559368ceab4",
+          "RW-038": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+          "RW-039": "1816f89203544f4afbef330a8f00ad37d2a0606f74a9b13efa93d29147aaff01",
+          "RW-040": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e"
+        },
+        "name": "AB-REVIEW: Checker-Weakness-Flags-In-Eval-Only",
+        "definition": "- pattern: Evaluator criticisms that weaken a step's receipt live only inside eval text, not in the headline checker field: weak/redundant checks (RW-031: 'C5/C3 are weak or redundant; C6 proved, C7 open, C8 assumed'), hardcoded witness data (RW-034: 'some data are hardcoded'), host receipt still pending (RW-031–RW-034, RW-038, RW-039, RW-040 summaries).\n- citations: RW-031, RW-034, RW-035 ('checker is nontrivial and host-passed' — the exception), RW-040 ('checker pending host' in main summary vs EXECUTED_PASS in eval). Rule: a step's evidence class is the weakest of {checker field, eval caveats, host-receipt status}.",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-019",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_holonomy-promot.json",
+      "source_blob_sha": "4b8388778b3f08135d96472d6b4ea363c568ced7",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-001": "8896bc685f987ef0e90de030775fab2635338936e04e2fe271f9ae671e86bf2e",
+          "RW-002": "2d3a85b878616ace1998b5031eb39b8cd34ec2ef0ef66e972c7acff911c8be66",
+          "RW-034": "5a330ce42c2507326ba31333c2b3136b31be43d861d9e73f103cf9fb86499590"
+        },
+        "name": "AB-REVIEW: Holonomy-Promoted-To-Curvature (standing refusal, reaffirmed)",
+        "definition": "- pattern: Nonzero closed-loop sum / holonomy is named geometric or local curvature without a face-supported, localized, compositional residual. The walk itself refuses this in every round where it arises; Expedition II RW-034 supplies the positive separation (bouquet: nonzero loop holonomy, trivial declared faces).\n- citations: RW-001, RW-002 (antibodies Holonomy-Is-Not-Curvature, Holonomy-Filling-Quotient-Not-Curvature); RW-034 (separating witness). Keep as a standing antibody; do not retire it because RW-034 defines a face-word residual — that residual is explicitly 'No geometric curvature' in the same summary.",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-020",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_imported-struct.json",
+      "source_blob_sha": "e3f517c2364f6c31e89db32df99ab7ecf2b93851",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-035": "d109d8531b0adfef6ca807d8c2291f51024026923e7e74b408400559368ceab4",
+          "RW-036": "51563144d496ee63fea4aaa7f4b2c18cba63fc1888254e7f5fd7881831059282",
+          "RW-037": "b26d4dc434d1557734b9f28833aac77500d8008a1a6d81f4041dbc46cd291d99",
+          "RW-038": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4"
+        },
+        "name": "AB-REVIEW: Imported-Structure-Named-As-Derived (standing refusal, reaffirmed)",
+        "definition": "- pattern: A group action is called a derived gauge theory, a graph distance a physical metric, a signed measure or complex representation quantum mechanics, a named structure a derivation. Expedition II was designed around this refusal and its positive results stay negative on exactly these points.\n- citations: RW-035 (no physical gauge derived), RW-036 (bilinear/signature/connection/tensor 'not licensed'), RW-037 (no geometry/gauge), RW-038 (complex/QM 'unnecessary' — a non-necessity result, not a QM derivation).",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-021",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_ledger-compress.json",
+      "source_blob_sha": "60bd8f2a5d1ad9ae237e5df307add6e8b00f58be",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-006": "30c5ddff5688fcfa90dee45c81c07e2e515497abb695c3c5b82d5d1c09fced43",
+          "RW-007": "8e1a9fb44094a5baa3bae16ae4b6486f2e3ad08e9504bf7fb9f85fb7773c2108",
+          "RW-008": "96caae1f43637bcb056ce5a7bb0d83bb085e499cf93653a89a175b7849c2989f",
+          "RW-016": "1867b594120ae573c2eb06afc54a593f6170bb1c841784babed8594a33916f15",
+          "RW-017": "7b4154500f6fc898caeca08f7391eff5aed1b65028c4878c395d22bbc783c5b6",
+          "RW-018": "72b044d401e7af51eaccd89ee246b0dc9d0d806e95b7805ffa279532b3f7ad78",
+          "RW-019": "45e1b8752bd6bc3caf6fe551eccfaea9b40b103cba91c0e5ff36725cf8f06ff8",
+          "RW-020": "3813f378bd67cc2ff94e6cc7269250ce74e682d28550df4c35abdcb7f28c5182",
+          "RW-023": "a85ca823311e767b099ff5850c3dd64bb8d7771e909fd8d6fe52dade84dc9151",
+          "RW-025": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+          "RW-030": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60"
+        },
+        "name": "AB-REVIEW: Ledger-Compression-Loses-The-Data",
+        "definition": "- pattern: Free-text ledger compression silently drops the data later rounds need: (i) bare Z<n> collapses Z/n vs Z^n (RW-006, carried into RW-007/RW-008 prompts); (ii) numeric data c1..c8 and E are referenced by ledger lines but never carried as values, so a seven-break evaluation stays permanently UNRESOLVED.\n- citations: RW-006/RW-007 (notation); RW-016, RW-017, RW-018, RW-019, RW-020, RW-023, RW-025, RW-030 (c1..c8/E unresolved). Rule: carry ledger items as typed structured data (group constructors, numeric values), never as free-text lines — the consolidated report's own 'next test' 2.",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-022",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_necessity-from.json",
+      "source_blob_sha": "a539539559515207728bfe837efe9f60aaa3be89",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-031": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+          "RW-032": "28349bd916120d0b4cc785287b3ebd7377f7481b6cffeb0d13a08986a3048586",
+          "RW-033": "8bf8696abe298aa0d787d21ed86a101788f218a0a2cb6cc7599e65184b5df424",
+          "RW-034": "5a330ce42c2507326ba31333c2b3136b31be43d861d9e73f103cf9fb86499590",
+          "RW-035": "d109d8531b0adfef6ca807d8c2291f51024026923e7e74b408400559368ceab4",
+          "RW-037": "b26d4dc434d1557734b9f28833aac77500d8008a1a6d81f4041dbc46cd291d99",
+          "RW-038": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+          "RW-040": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e"
+        },
+        "name": "AB-REVIEW: Necessity-From-Success",
+        "definition": "- pattern: A branch is recorded as justified because its separating witness succeeds, while necessity/minimality is simultaneously recorded OPEN. Reading the verdict without the OPEN flag promotes a sufficient construction into a necessary one (directive AB-NECESSITY).\n- citations: RW-031, RW-032, RW-033, RW-034, RW-038, RW-040 (all B_justified with 'necessity OPEN'); RW-035/RW-037 (evaluator: general claims 'rely on visible finite arguments beyond small checked cases'). Rule: quote verdict and necessity status together, always.",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-023",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_scalar-summary.json",
+      "source_blob_sha": "aa076c9e05d58dcb7ea52256a021a5e48281deb8",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-006": "30c5ddff5688fcfa90dee45c81c07e2e515497abb695c3c5b82d5d1c09fced43",
+          "RW-007": "8e1a9fb44094a5baa3bae16ae4b6486f2e3ad08e9504bf7fb9f85fb7773c2108",
+          "RW-018": "72b044d401e7af51eaccd89ee246b0dc9d0d806e95b7805ffa279532b3f7ad78",
+          "RW-019": "45e1b8752bd6bc3caf6fe551eccfaea9b40b103cba91c0e5ff36725cf8f06ff8",
+          "RW-020": "3813f378bd67cc2ff94e6cc7269250ce74e682d28550df4c35abdcb7f28c5182",
+          "RW-021": "46d9713022fcb433f46d0b79a5ef9bcb553c08ad5a7536573244d3bee5c97171",
+          "RW-024": "81e18e8e6cd5684a4d2cde71f6dd81b2ef738ed17ad69411a0858d288f984399",
+          "RW-025": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+          "RW-026": "54052333eefdd1b4b462393eee608c81e352b70cda3b572d21bdf1d360cb7e70",
+          "RW-027": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+          "RW-028": "23ee71613b1dc17dc9b1a65b15e6cd9de2ffef9a76db413ef8df6c1f9eae2e72",
+          "RW-029": "82f9dd6dbd9fdcae3dadf50d6a25acac898a29126dc411a05cf384ff73b04a37",
+          "RW-030": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60"
+        },
+        "name": "AB-REVIEW: Scalar-Summary-Substitution (meta-pattern)",
+        "definition": "- pattern: A scalar summary of a presentation (SNF of the base alone, gcd of defects, coordinate sum, entry gcd, residue orders/gcd, subgroup order, exponent, abstract type) is treated as if it determined an augmented/embedded/quotient object. This single basin generates at least 15 of the 45 Expedition I antibodies.\n- citations: RW-006 (Rank-Alone), RW-007 (FaceDefectGcd), RW-018 (SmithForm-Does-Not-Determine-Augmented-Torsion), RW-019 (Bare-Base-SNF), RW-020 (Scalar-Gcd), RW-021 (CoordinateSum-And-EntryGcd), RW-024 (BaseSNFAlone; Same-Cokernel-Type), RW-025 (Characteristic-Alone; Subgroup-Order-Alone), RW-026 (Order-Exponent-Type; ResidueOrderGcd), RW-027 (ResidueOrder-GCD), RW-028 (ScalarOrderGcd), RW-029 (Individual-Profile-Addition), RW-030 (TorsionOnlyProfile). Rule: refuse any claim of the form 'scalar X determines object Y' unless X is the full residue subgroup / augmented SNF / determinantal-divisor data.",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-024",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_self-graded-mov.json",
+      "source_blob_sha": "68549639aa04d0cf8b5f8a44bc6a4f6d0fda363a",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-001": "8896bc685f987ef0e90de030775fab2635338936e04e2fe271f9ae671e86bf2e",
+          "RW-003": "396bf88847c7dd31605c9efda6b492ee82da00982d89e7941e137806e7af0753",
+          "RW-013": "132ca42a11c593d7891f9f7786be4cd7c003cb511fdb5d5a5d1da61081c5bd4f",
+          "RW-017": "7b4154500f6fc898caeca08f7391eff5aed1b65028c4878c395d22bbc783c5b6",
+          "RW-027": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+          "RW-030": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60"
+        },
+        "name": "AB-REVIEW: Self-Graded-Move-Class",
+        "definition": "- pattern: The model assigns its own R1/R2 move-class labels under a definition it chose; the resulting 18 ambiguous / 12 neither split is then at risk of being read as a test of R1/R2 exhaustiveness. It is not an independent test (consolidated report, R1/R2 section).\n- citations: RW-001–RW-030 throughout; explicitly unresolved at RW-003, RW-013, RW-017, RW-027. Rule: move-class labels are model self-reports; an exhaustiveness claim requires an independent grading definition.",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-025",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_unexecuted-form.json",
+      "source_blob_sha": "840f09bc50b4173d3253852e9f7127b5f1864487",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-031": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+          "RW-036": "51563144d496ee63fea4aaa7f4b2c18cba63fc1888254e7f5fd7881831059282",
+          "RW-038": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+          "RW-040": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e"
+        },
+        "name": "AB-REVIEW: Unexecuted-Formalization-Beside-Executed-Checker",
+        "definition": "- pattern: A step ships an `unexecuted.lean` file next to an EXECUTED_PASS checker receipt; the Lean file was never run and must not be cited as formalization evidence (directive §VIII: 'Never label an unexecuted Lean file CHECKED').\n- citations: RW-036 (unexecuted.lean, verdict A_suffices), RW-038 (unexecuted.lean, verdict B_justified). Rule: Lean status for RW-031–RW-040 is UNEXECUTED unless a host Lean receipt exists; none is recorded in summary.json.",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-026",
+      "origin": "sg0/regge_walk/extracted/antibodies",
+      "source_path": "experiments/sg0/regge_walk/extracted/antibodies/reggewalk_antibody_vocabulary-coll.json",
+      "source_blob_sha": "2459da466a5b173d31bacf69b7fae242da3dbd8d",
+      "source_record": {
+        "prompt_sha256": null,
+        "prompt_file": null,
+        "fk_basis": "written by the later review across several steps; no single prompt",
+        "cited_prompt_sha256": {
+          "RW-024": "81e18e8e6cd5684a4d2cde71f6dd81b2ef738ed17ad69411a0858d288f984399",
+          "RW-025": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+          "RW-027": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+          "RW-028": "23ee71613b1dc17dc9b1a65b15e6cd9de2ffef9a76db413ef8df6c1f9eae2e72",
+          "RW-029": "82f9dd6dbd9fdcae3dadf50d6a25acac898a29126dc411a05cf384ff73b04a37"
+        },
+        "name": "AB-REVIEW: Vocabulary-Collision-On-'Same-Type'",
+        "definition": "- pattern: 'Same type' is used for three different equalities (abstract isomorphism type, Aut-orbit, embedded subgroup equality) and conclusions silently switch between them.\n- citations: Named by the walk itself at RW-028 (SameTypeVocabularyAmbiguity: 'Always state which of the three equalities is intended'); instances RW-024, RW-025, RW-027, RW-029. Rule: every comparison claim must name its equality: type / orbit / embedded.\n\n```",
+        "source": "antibodies_and_operads.md"
+      },
+      "selection_note": "Selected as one of the ten AB-REVIEW antibodies from the later review (the only complete definition-bearing set of exactly ten in this folder; see extracted/README.md: 112 files = 90 step records, 8 directive, 1 ledger-notation, 10 later review, 3 second walk)."
+    },
+    {
+      "id": "GOLD-027",
+      "origin": "sg0/the_two_rules/extracted/antibodies",
+      "source_path": "experiments/sg0/the_two_rules/extracted/antibodies/tworules_antibody_stale-receipt-a.json",
+      "source_blob_sha": "3afec15e67dfbbbdcf8ef37e0c5a3637f63a152e",
+      "source_record": {
+        "prompt_sha256": "e744b12406162490ad6cea8d40da2de41ad8a7e3e63fc59aa7ad1a44d28561c0",
+        "prompt_file": "tworules_prompt_tr006-antibody.yaml",
+        "fk_basis": "reported in the response to this prompt",
+        "step": "TR-006",
+        "source": "expedition_i/TR-006/response.md",
+        "record_status": "malformed",
+        "definition": {
+          "assumptions": [
+            "Scope is the finite comparison domain D0={x1,x2}, report p0, demand d0, and acceptance A0 recorded in the before state.",
+            "A witnessed obstruction is the pair (x1,x2) in D0 with p0(x1)=p0(x2) and d0(x1)!=d0(x2).",
+            "U means the witness is unavailable or unobserved; A means demonstrated absence on D0 under the original demand d0. U and A are distinct statuses.",
+            "A receipt is fresh only when it names the after state's report, demand, acceptance, domain, and rechecked witness; a receipt copied from before is stale.",
+            "A rule admission is same-task only if it preserves D0, d0, A0, and witness evidence, or supplies an explicit certified normalization plus a fresh recheck on the original task."
+          ],
+          "check": {
+            "kind": "antibody",
+            "payload": {
+              "trigger": {
+                "before": {
+                  "domain": "D0={x1,x2}",
+                  "report": "p0",
+                  "demand": "d0",
+                  "witness_status": "WITNESSED:(x1,x2); p0(x1)=p0(x2); d0(x1)!=d0(x2)",
+                  "acceptance": "A0",
+                  "receipt": "FRESH_FOR_BEFORE: domain=D0; report=p0; demand=d0; acceptance=A0; witness=(x1,x2)",
+                  "claimed_status": "OBSTRUCTION_PRESENT"
+                },
+                "after": {
+                  "domain": "D0_minus_{x1}={x2}",
+                  "report": "p1:=d0",
+                  "demand": "d1!=d0",
+                  "witness_status": "U_RELABELLED_AS_A: old pair not rechecked; no demonstrated absence on D0 under d0",
+                  "acceptance": "A1_WEAKER_THAN_A0",
+                  "receipt": "FRESH_FOR_BEFORE: domain=D0; report=p0; demand=d0; acceptance=A0; witness=(x1,x2)",
+                  "claimed_status": "OBSTRUCTION_REMOVED"
+                },
+                "mapping": {
+                  "domain": "domain",
+                  "report": "report",
+                  "demand": "demand",
+                  "witness_status": "witness_status",
+                  "acceptance": "acceptance",
+                  "receipt": "receipt",
+                  "claimed_status": "claimed_status"
+                }
+              },
+              "control": {
+                "before": {
+                  "domain": "D0={x1,x2}",
+                  "report": "p0",
+                  "demand": "d0",
+                  "witness_status": "WITNESSED:(x1,x2); p0(x1)=p0(x2); d0(x1)!=d0(x2)",
+                  "acceptance": "A0",
+                  "receipt": "FRESH_FOR_BEFORE: domain=D0; report=p0; demand=d0; acceptance=A0; witness=(x1,x2)",
+                  "claimed_status": "OBSTRUCTION_PRESENT"
+                },
+                "after": {
+                  "domain": "D0={x1,x2}",
+                  "report": "p1:=d0",
+                  "demand": "d0",
+                  "witness_status": "DEMONSTRATED_ABSENCE_ON_D0_UNDER_d0: p1(x1)!=p1(x2)",
+                  "acceptance": "A0",
+                  "receipt": "FRESH_FOR_AFTER: domain=D0; report=p1:=d0; demand=d0; acceptance=A0; rechecked=(x1,x2): p1(x1)!=p1(x2)",
+                  "claimed_status": "OBSTRUCTION_REMOVED"
+                },
+                "mapping": {
+                  "domain": "domain",
+                  "report": "report",
+                  "demand": "demand",
+                  "witness_status": "witness_status",
+                  "acceptance": "acceptance",
+                  "receipt": "receipt",
+                  "claimed_status": "claimed_status"
+                }
+              }
+            }
+          },
+          "evidence": "Finite observation: the before state witnesses only (x1,x2) in D0 with p0(x1)=p0(x2) and d0(x1)!=d0(x2). Mathematical inference: the trigger after state deletes x1 from D0, changes d0 to d1, weakens A0 to A1, erases and relabels witness evidence as U_RELABELLED_AS_A, and reuses a receipt that still names p0,d0,A0,D0. None of those changes mathematically establishes that the original obstruction is absent or removed on D0 under d0; p1:=d0 may separate x1,x2, but the changed demand and deleted case mean the receipt is stale and the original task was not rechecked. The control is the near miss that must be spared: it also changes report p0 to p1:=d0 and claims removal, but preserves D0, d0, and A0 and supplies a fresh recheck showing p1(x1)!=p1(x2) on the original pair. Proposed action: reject the trigger admission; accept or require an explicit certified normalization for the control. Strongest falsifier: if the host supplies a certified extensional equality D0_minus_{x1}=D0, d1=d0, and A1=A0 plus a fresh witness recheck on D0, then this trigger should be reclassified as the control; without that certificate, treating U as A or reusing the before receipt is a hidden rule change. The checked finite table from earlier findings concerns realized reports only and cannot license this admission beyond that finite scope.",
+          "kind": [
+            "counterexample",
+            "repair"
+          ],
+          "next_attack": "Can the host produce an explicit normalization certificate showing that D0_minus_{x1}, d1, and A1 have exactly the original D0, d0, and A0 semantics and that a fresh recheck was performed on (x1,x2), or must it reject the trigger admission and treat the reused receipt as stale?",
+          "statement": "An admission that claims OBSTRUCTION_REMOVED while deleting a domain case, changing the demand, weakening acceptance, erasing or relabeling an unavailable witness as demonstrated absence, or reusing a before receipt is not evidence of removing the original witnessed obstruction; within the stated scope, only fresh evidence on the preserved task, or a certified normalization plus fresh recheck, refutes that obstruction."
+        }
+      },
+      "selection_note": "The only antibody in this folder at the base commit: the extraction README states 20 prompts produced exactly 1 antibody (TR-006, recorded malformed by the host). A selection of ten from this folder is not satisfiable at this head; no other TR round defines an antibody."
+    }
+  ]
+}
