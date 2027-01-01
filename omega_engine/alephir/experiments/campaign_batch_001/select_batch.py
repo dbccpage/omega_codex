@@ -27,7 +27,7 @@ LEAN_ROOT = REPO / "fm" / "lean"
 PROGRESS = HERE / "campaign_progress.json"
 OWN = set("Aleph AlephIR Derivations NormalForms OmegaEngine ProofChecks Verifications".split())
 CORE = {"Init", "Std", "Lean", "Lake"}
-BATCH_SIZE = 75
+BATCH_SIZE = 100  # batch 001 used 75
 
 
 def load_mods() -> dict:
