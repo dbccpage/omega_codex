@@ -1,0 +1,86 @@
+{
+  "level": "compact",
+  "spin": 2,
+  "trial": 2,
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "temperature": 0.3,
+    "max_tokens": 32000,
+    "reasoning": {
+      "effort": "high",
+      "exclude": true
+    },
+    "provider": {
+      "only": [
+        "baidu"
+      ],
+      "allow_fallbacks": false,
+      "max_price": {
+        "prompt": 0.03,
+        "completion": 0.1,
+        "request": 0
+      }
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "j=2, x=0..2j. W(x)=Wigner6j(j,j,x,j,j,j). T(x)=(-1)^(3j+x)(2x+1)W(x)^3. Find W,T,W(j)^2,sum(T).\nJSON only [ [W₀,…,W₂ⱼ], [T₀,…,T₂ⱼ], Wⱼ², ΣₓTₓ ]. Each number a quoted exact integer or fraction p/q."
+      }
+    ]
+  },
+  "characters": 196,
+  "system_tokens": 0,
+  "dictionary_tokens": 0,
+  "seconds": 24.455,
+  "http": 200,
+  "provider": "Baidu",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "id": "gen-1798773476-YBMXTXQg9gVZlwz4xyCK",
+  "usage": {
+    "prompt_tokens": 136,
+    "completion_tokens": 6196,
+    "total_tokens": 6332,
+    "cost": 0.0005607,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005607,
+      "upstream_inference_prompt_cost": 3.06e-06,
+      "upstream_inference_completions_cost": 0.00055764
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6133,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "user_with_framing_tokens": 136,
+  "finish": "stop",
+  "raw_response": "[[\"1/5\",\"-1/10\",\"-3/70\",\"4/35\",\"2/35\"],[\"1/125\",\"3/1000\",\"-27/68600\",\"-64/6125\",\"72/42875\"],\"9/4900\",\"9/4900\"]",
+  "checks": {
+    "status": "pass",
+    "W": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "W_length_ok": true,
+    "T": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "T_length_ok": true,
+    "left": true,
+    "right": true
+  }
+}
