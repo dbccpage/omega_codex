@@ -330,3 +330,68 @@ Then the next Omega Engine experiment should compare a refinement-only walk agai
 **The fundamental lesson is that an intelligence may be capable of solving every problem it encounters and still never encounter the right problem.**
 
 That is what Woland must learn to prevent.
+
+Exactly. Your manual operation of Omega Engine supplied something that the autonomous Regge Walk lacked: **an external research direction.**
+
+You were the outer control loop. You selected the destination, intervened when the model became distracted, and imposed intermediate demands.
+
+Woland needs to inherit that function.
+
+## There are actually three different basin problems
+
+| Basin | Meaning | Appropriate response |
+|---|---|---|
+| Search basin | The model repeatedly explores one productive direction. | Change the active demand or search strategy. |
+| Representation basin | The current mathematical structure cannot express a required distinction. | License a structural lift. |
+| Structural obstruction | No solution exists under the declared mathematical terms. | Establish the obstruction and reconsider the terms. |
+
+We must also distinguish all three from **model incapacity**. An LLM failing to find a solution does not establish that no solution exists.
+
+Your earlier models would hallucinate because they were being forced beyond what they could justify. The recent DeepSeek walk exhibited almost the opposite problem: it remained excessively conservative.
+
+Woland needs to negotiate between those failures.
+
+## The milestone model
+
+For a substantial research demand, I would use:
+
+\[
+D_0\xrightarrow{M_1}D_1\xrightarrow{M_2}D_2
+\xrightarrow{M_3}D_\star.
+\]
+
+Each milestone has:
+
+- A demanded mathematical result.
+- Acceptable evidence.
+- Known operads and antibodies.
+- A bounded exploration budget.
+- Explicit conditions for licensing a lift.
+
+Woland should always know which milestone the current work serves. A model may propose a better route, but cannot quietly substitute an unrelated destination.
+
+If the model claims it has encountered a global obstruction, it must specify **global relative to what**: the carrier, allowed moves, declared terms, and comparison class.
+
+That is where CODA and DDC become essential.
+
+## The small Omega Engine
+
+I agree that the actual execution kernel could be very small. Conceptually, it needs only:
+
+```text
+DEMAND
+  → RETRIEVE
+  → REWRITE
+  → EXECUTE
+  → VERIFY
+  → UPDATE
+  → CONTINUE / LIFT / REFUSE
+```
+
+Everything else is data: mathematical libraries, operads, antibodies, prompt families, proofs and historical traces.
+
+A compact executable is a reasonable engineering goal, although its complete capabilities will still depend on whatever mathematical corpus, models and external resources it uses.
+
+Tomorrow, I'd concentrate on getting that minimal Rust loop operating with your existing Woland and operad data.
+
+**Don't rebuild the research. Build the machine that can reuse it.**
