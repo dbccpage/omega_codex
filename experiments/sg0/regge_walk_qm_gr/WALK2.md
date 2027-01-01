@@ -22,12 +22,12 @@ authenticate which prompt was sent. Count truncations and format failures
 as misses. No retries. Code points including the output contract are
 344/196/154 and UTF-8 bytes are 368/220/193. Neither counts model tokens.
 
-Proposed pilot rule: run five shuffled blocks containing all three variants
+Historical proposal, superseded by the protocol in SCREEN.md: run five shuffled blocks containing all three variants
 at ordinary j=2. Require full to pass 5/5 before interpreting compression.
 Freeze the shortest by code points passing 5/5 and compare it against full
 on five fresh blocks with --spin 3 on both prompt and score. Report all
 counts and token costs. This only ranks these rewrites on these tasks.
-The public holdout checks transfer, with memorization still possible.
+The public holdout checks generalization to other spins, with memorization still possible.
 
 The fixed j=2 target is W(2,2) = -3/70 and both sides = 9/4900.
 The checker requires all five ordered 6j values and signed cubic terms,
