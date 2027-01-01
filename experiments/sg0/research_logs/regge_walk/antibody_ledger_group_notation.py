@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROUNDS = Path(__file__).resolve().parent / "rounds"
-BARE = re.compile(r"(?<![A-Za-z/^])Z(\d+)(?!\d)")
+BARE = re.compile(r"(?<![A-Za-z^])Z(\d+)(?!\d)")
 
 
 def check(rec: dict):
@@ -27,7 +27,7 @@ def check(rec: dict):
             in_claims.append(f"Z^{n}")
         if in_claims:
             hits.append({"ledger_token": m.group(0), "claims_use": in_claims,
-                         "ambiguous": len(in_claims) > 1 or True})
+                         "claims_disagree_on_form": len(in_claims) > 1})
     return hits
 
 
