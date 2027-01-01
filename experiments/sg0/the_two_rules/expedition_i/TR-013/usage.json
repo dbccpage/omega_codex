@@ -1,0 +1,15 @@
+{
+  "completion_tokens": 5534,
+  "cost_usd": "0.000853548",
+  "finish": null,
+  "generation_id": null,
+  "latency_s": null,
+  "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+  "model_requested": "deepseek/deepseek-v4.1-flash-1214",
+  "model_served": null,
+  "prompt_tokens": 1172,
+  "provider": null,
+  "reasoning_tokens": null,
+  "record_parsed": false,
+  "round": "TR-013"
+}

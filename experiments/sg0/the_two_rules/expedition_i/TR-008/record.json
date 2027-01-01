@@ -1,0 +1,56 @@
+{
+  "authority_effect": "None",
+  "basin": "cross_examination",
+  "parse_diagnostic": null,
+  "proposal": {
+    "assumptions": [
+      "X is the stated comparison domain; p is a fixed report; d is a fixed demand.",
+      "O(x,y) := (p(x)=p(y)) and (d(x)!=d(y)) on X\u00d7X.",
+      "Witnessed obstruction = ex x. ex y. O(x,y); demonstrated absence = not ex x. ex y. O(x,y); unavailable = neither status certified.",
+      "\u201cOtherwise\u201d is evaluated against the original (X,p,d), not a post-refinement (X',p',d').",
+      "R and W are relations on the same comparison domain.",
+      "Classical/constructive comparison uses R\u2286W = all z. (R(z)->W(z)) and no R\\.W = not ex z. (R(z) and not W(z))."
+    ],
+    "check": {
+      "kind": "fin",
+      "payload": {
+        "fail": [
+          "not ex x. Obstructed(x)"
+        ],
+        "hold": [
+          "not ex x. (Observed(x) and Obstructed(x))",
+          "ex x. Obstructed(x)",
+          "ex x. Observed(x)"
+        ],
+        "n": 2,
+        "pred": {
+          "Observed": [
+            0
+          ],
+          "Obstructed": [
+            1
+          ]
+        }
+      }
+    },
+    "evidence": "Verdict: the two-rule sufficiency claim fails as stated. The checked finite model has domain {0,1}, Observed={0}, Obstructed={1}; it satisfies \u00ac\u2203x(Observed(x)\u2227Obstructed(x)) while satisfying \u2203x Obstructed(x). So a finite observation scan over Observed yields no witnessed obstruction while a global obstruction exists. If \u201cotherwise\u201d fires on no observed witness, it builds in the presence of obstruction; if it fires only on global absence, it requires a decision/certificate rule. This exposes a hidden guard primitive. R1 already contains witness production plus removal/repair; R2 contains building plus acceptance. Selection belongs to the guard; stopping is an additional control rule if accept/reject is not folded into the guard; preservation is an invariant, not a third transform rule, but cannot be omitted. Minimal inventory: two transformations (repair, build) plus at least one three-valued guard/dispatch {witnessed, certified-absent, unavailable-with-stop}, with a preservation record of the original (X,p,d,witness). If E:=\u2203(x,y)O is decidable, the guard may be total; if not, unavailable must not be converted into build. A refinement p\u2192p' that separates p-values can remove the obstruction without changing d, and accepting on p' loses the original witness (x,y) with p(x)=p(y), d(x)\u2260d(y); that is a lost witness, not a solution. Classically, R\u2286W is equivalent to \u00ac\u2203z(R(z)\u2227\u00acW(z)). Constructively, R\u2286W implies \u00ac\u2203z(R(z)\u2227\u00acW(z)), but the converse generally requires stability of W-membership, \u00ac\u00acW(z)\u2192W(z), or decidability/finiteness of W; absence of R\\.W alone is not a positive inclusion witness. Therefore the \u201cotherwise\u201d comparison additionally needs decidability/stability of obstruction existence, or an explicit negative certificate, plus stability of witness status under refinement. Strongest rival account: two transformations plus a total O-decider and a middle typed by (X,p,d,witness-status). It survives only by paying the hidden guard/certificate primitive; as a pure two-rule account it does not.",
+    "kind": "counterexample",
+    "next_attack": "Which rule produces the guard\u2019s negative certificate \u00ac\u2203(x,y)\u2208X\u00b2 O(x,y) for the original (X,p,d), and how does the shared middle record that certificate together with the original witness so that a later refinement cannot erase it?",
+    "statement": "No interpretation of \u201cremove obstruction; otherwise build\u201d saves a pure two-rule account: either \u201cotherwise\u201d uses unavailable-witness status and build is unsound, or it hides a third witness/certificate dispatch-and-stop primitive, while preservation of the original (X,p,d,witness) remains a necessary invariant."
+  },
+  "rejected_response_json": null,
+  "request_sha256": "ef763de2f0eedf790c0fc11c265ad10e01e3e319be42f3493cf5fa95d956776c",
+  "reservation_sha256": "7245acd25b087ad874145b2d0f493bf0e7d30fe418dee78ef4cdb9fa4b8baa48",
+  "response_sha256": "22e96728c47bdbdfe69b2661c500eafbb84ccd4a2b20bfc5d8f034d2850ade68",
+  "round": "TR-008",
+  "settlement_sha256": "6b78e54601b7ec5b45295e55434bcd074796151275ac52489bd3e10fafbe9a1b",
+  "status": "answered",
+  "step": 8,
+  "verification": {
+    "counterexample": true,
+    "detail": "all formulas as stated",
+    "pass": true,
+    "scope": "this structure, n=2",
+    "status": "checked"
+  }
+}

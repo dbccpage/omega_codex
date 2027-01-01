@@ -6,6 +6,8 @@ and first live-round commit `f83b699fddce9d4a853068b68a3aaded6d46c248`.
 The seed `NSE0_SG008.yaml`, DDC and Prime implementations, and Woland/Koroviev
 role texts remain unchanged. AuthorityEffect: None.
 
+The consolidated Python and research runner live in [Omega Engine Nano](omega_engine_nano/README.md). The [Two Rules campaign](the_two_rules/plan.md) uses Nano for its 20-call schedule. The commands below reproduce the original sg0 experiment.
+
 ## Reproduce the offline baseline
 
 From `experiments/sg0`, using Python 3.12+ and PyYAML:
