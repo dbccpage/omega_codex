@@ -1,0 +1,106 @@
+{
+ "round": "RW-015",
+ "selected_lift": {
+  "name": "WholePathCycleFunctionalSubdivision",
+  "obstruction": "Under subdivision, a segment-localized reversal produces E0+sum_i D_i s_i, which depends on the chosen segment and split; no split-invariant E is available without a convention.",
+  "structure": "Replace each broken edge by an oriented path and lift the additive cochain by preserving the sum X_i. Treat the whole broken path as the canonical boundary occurrence; retain segment-localized evaluation only as a diagnostic.",
+  "retained": [
+   "D",
+   "h",
+   "full-path E",
+   "reduced orbit modulo gcd(h,m)",
+   "positivity feasibility of integral lifts"
+  ],
+  "obligation": "Verify that full-path evaluation agrees with the original unsplit broken chain under iterated subdivision and that segment-localized diagnostics are never substituted for the canonical value.",
+  "cost": "Adds an explicit path decomposition and a reversal convention for broken boundary occurrences; no change to the engine or historical records.",
+  "assumptions": [
+   "Additive integer cochain comparisons",
+   "Sum-preserving edge subdivision",
+   "The whole broken path is the canonical broken occurrence",
+   "Segment-localized values are diagnostic only"
+  ]
+ },
+ "alternative_lifts": [
+  {
+   "name": "EqualSegmentNormalization",
+   "why_not_selected": "X_i/d is not integral for most requested divisors; it fails uniformly for d=4,5,7,11 and for a second equal 3-split, and it imposes a positivity restriction not required by the data."
+  },
+  {
+   "name": "SegmentLocalizedReversal",
+   "why_not_selected": "E depends on the chosen segment and split, so it is not invariant under subdivision; it is retained only as an explicit local diagnostic."
+  }
+ ],
+ "new_terms": [
+  "whole-path subdivision lift",
+  "segment-localized reversal diagnostic",
+  "subset-sum gcd obstruction",
+  "strict six-break avoidance"
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "status": "PROVED",
+   "text": "Every single-occurrence break contributes a vector of the form 2*alpha, where alpha has nonzero magnitude in {1,2,4} on axis 1 and in {1,3} on axes 2,3."
+  },
+  {
+   "id": "C2",
+   "status": "CHECKED",
+   "text": "No six-break nonzero-D sequence exists with h different from every proper subset-sum gcd (and hence from every subset-generator gcd)."
+  },
+  {
+   "id": "C3",
+   "status": "CHECKED",
+   "text": "No six-break subset-minimal zero-D sequence exists for the allowed coefficient magnitudes."
+  },
+  {
+   "id": "C4",
+   "status": "CHECKED",
+   "text": "The representative breaks c1,u; c2,u; c3,v; c6,v; c3,w; c4,w give D=(-12,8,8), h=4, E0=-210, E=30, and orbit -210+4Z."
+  },
+  {
+   "id": "C5",
+   "status": "PROVED",
+   "text": "The whole-path subdivision lift preserves D, h, E and the reduced orbit for every integral split; a segment-localized evaluation has the form E0+sum D_i s_i and remains congruent to E0 modulo 4."
+  },
+  {
+   "id": "C6",
+   "status": "CHECKED",
+   "text": "After deleting c7 and appending six columns for g=14,15,21,25, the augmented matrix has rank 3, SNF (1,1,g), saturation index g, H1=Z_g, and H2=Z^10."
+  },
+  {
+   "id": "C7",
+   "status": "PROVED",
+   "text": "No formal 3-cell is required by the augmented data because no H2/H1 fusion ambiguity is present."
+  }
+ ],
+ "countermodels": [
+  "The six-break candidate D=(-12,8,8), h=4 has a singleton c1 with D=(-4,0,0), so its subset gcd already equals 4; it is a counterexample to the existence of a strict construction only under the additional checks that establish no other candidate exists.",
+  "All six-break zero-sum multisets in the allowed magnitudes contain a proper zero-sum submultiset; examples include paired equal positive/negative terms."
+ ],
+ "operads": [
+  {
+   "name": "IntegralSubdivisionLift",
+   "scope": "Finite additive integer cochains on broken edges with sum-preserving subdivision and a distinguished whole-path broken occurrence.",
+   "evidence": "Preserves D, h and E across all integral splits d=2,3,4,5,7,11 and repeated 3-splits; separates segment-localized diagnostic values.",
+   "open_obligations": "Extend to uneven subdivisions, non-additive cochain values, and multiple simultaneously broken occurrences on the same subdivided path."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "SegmentLocalizedReversal-Is-Not-WholePath-Evaluation",
+   "scope": "Broken edges or paths subdivided into integral segments where a reversal may occur on one segment.",
+   "evidence": "Equal d=2 and d=3 give E_local=-90 and -130 while the full-path evaluation is 30; all remain congruent modulo 4 but differ as raw integers.",
+   "open_obligations": "Determine whether positivity bounds ever restrict the full residue orbit modulo m beyond the quotient by gcd(h,m)."
+  }
+ ],
+ "move_class": "ambiguous",
+ "move_class_note": "The round combines a finite obstruction/certification result (outside any clean R1-only story), an explicit structure-construction lift for subdivision, and an appended-lattice SNF test. No new operation beyond R1/R2 is isolated, and certification/refusal remains outside the distinction.",
+ "ledger_line": "RW-015 [ambiguous]: six-break strict h-avoidance and subset-minimal zero-D impossible; D=(-12,8,8),E=30,h=4 orbit; whole-path subdivision invariant; SNF(1,1,g),H1=Z_g,H2=Z^10 for g=14,15,21,25.",
+ "open_obligations": [
+  "Determine whether relaxing the six-break single-occurrence limit to seven or more breaks or adding a fourth coefficient magnitude permits strict subset-gcd avoidance.",
+  "Determine whether a non-uniform positive subdivision count can ever narrow the reduced orbit beyond gcd(h,m).",
+  "Test multiple broken occurrences on one subdivided path while retaining a canonical whole-path reversal convention.",
+  "State scope limits of the IntegralSubdivisionLift operad before applying it to nonabelian or higher-cell data."
+ ],
+ "next_prompt": "RW-016: SEVEN-BREAK AND EXTRA-AXIS ESCAPE TEST. Reuse the same graph and faces c1..c8, with edge order (a1,b1,a2,b2,a3,b3), x=(12,0,18,0,30,0), and D_i=coeff(a_i)-coeff(b_i). (1) Test whether seven single-occurrence breaks can satisfy the strict condition that h=gcd(D) differs from every proper subset-sum and subset-generator gcd while using at least two axes; include both signs and all three axes. (2) Test repeating the same axis coefficient on two edges of one face versus allowing a seventh break, and record whether any solution is just the old six-break obstruction plus a canceling pair. (3) For any strict seven-break solution, record E, h, orbit, and reduced cosets modulo m=2,3,4,5,6,7,8,9,10,12,14,15,18,21,25,30,36,45. (4) Test repeated subdivision by 3 three times and by divisors 6,8,9,10,12,15,18 while keeping only strictly positive integer lifts where feasible; state exact failures. (5) Keep the appended six-column construction with g=14,15,21,25 but add one column with sum-coordinate prime to g to test whether a single extra column changes SNF and H1; do not add a 3-cell unless a concrete H2/H1 fusion appears. (6) Search for a genuine R1/R2 counterexample distinct from certification/refusal; return at most one operad and one antibody."
+}
