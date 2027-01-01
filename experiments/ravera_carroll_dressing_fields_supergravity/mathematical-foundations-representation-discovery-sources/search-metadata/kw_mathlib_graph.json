@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2604.24797",
+    "title": "The Network Structure of Mathlib",
+    "abstract": "The ongoing development of Lean 4's Mathlib has produced a macroscopic structural complexity that interweaves logical, mathematical, and infrastructural dependencies. We present a network analysis of this library, extracting its dependency structure into a multilayer graph of 308,129 declarations, 8.4 million edges, and 7,563 modules. By introducing graph decompositions that isolate explicit edges from those synthesized by the compiler or driven by proofs, we quantify the structural properties of formalized mathematics. Our analysis reveals three findings. First, taxonomies designed by humans diverge from logical structures, exhibiting a 50.9% coupling across namespaces. Second, developers utilize a median of 1.6% of the imported scope. Third, formalization compresses semantic hierarchies, with network centrality capturing language infrastructure rather than mathematical relevance.",
+    "publicationDate": "2026-04-26T19:46:06.000Z",
+    "votes": 6,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "The Network Structure of Mathlib\nXinze Li\n1 \nNanyun Peng\n2,4 \nSimone Severini\n3,4 \nPatrick Shafto\n5\nAbstract\nThe ongoing development of Lean 4’s Mathlib has produced a macroscopic structural complexit..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...al, and infrastructural dependencies. We present a network analysis\nof this library, extracting its dependency structure into a multilayer graph of 308,129 declarations, 8.4\nmillion edges, and 7,563 m..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.tr5-lean4-spin-graph-psd-verification",
+    "title": "Zero-Dependency Machine-Checked Operator Certificates for Quantum Spin-Graph Frustration Bounds and Entanglement Windows in Pure Lean 4",
+    "abstract": "Numerical semidefinite programming (SDP) relaxations and floating-point exact diagonalization are standard tools for bounding ground-state energies and bipartite correlation capacities in spin-1/2 Heisenberg graphs. However, floating-point tolerances and large solver trusted computing bases limit their use as formal mathematical certificates. We present a self-contained, zero-dependency Lean 4.35.0 formalization (GraphPSDBounds.lean, v0.7, 1,999 lines, 102,922 bytes, zero external Mathlib imports, zero sorry placeholders, zero compiler warnings) that machine-checks 88 theorems covering algebraic frustration bounds, operator-level minimal polynomials, exact Sum-of-Squares (SOS) positive semidefinite (PSD) certificates, tight eigenvector witnesses, and a general odd-cycle dichotomy. To prevent kernel blow-up on higher-dimensional Hilbert spaces, we introduce three proof-engineering patterns: splitting $O(N^4)$ cubic polynomial identities into paired $O(N^3)$ steps via closed-form intermediate squares for the $16 \\times 16$ complete graph $K_4$, replacing dense matrix products with $O(|E|)$ sparse exchange actions to certify the irrational ground-state sector $\\lambda = -3 \\pm 2\\sqrt{5}$ and the entanglement witness $R_{\\max}^{\\mathrm{global}}(C_5) \\ge 7/15 > 1/3$ on the $32 \\times 32$ pentagon ring $C_5$, and encoding an exact ordered quadratic-integer ring $\\mathbb{Z}[\\sqrt{5}]$ (Z5) with Hamming-weight block dispatch to certify the full $32 \\times 32$ upper-bound SOS PSD inequality $14{,}520(H_{C_5} + (3 + 2\\sqrt{5})I_{32}) \\succeq 0$ across all 1,024 matrix entries. Furthermore, we prove dimension-independent Gram-to-SOS bridge meta-theorems (matQuad_nonneg_of_gram over Int and matQuadZ5_nonneg_of_gram over Z5) and verify all 1,408 matrix entries across $H_{C_3} + 3I_8$ (64 entries), $H_{K_{1,2}} + 4I_8$ (64 entries), $H_{K_4} + 6I_{16}$ (256 entries), and $14{,}520(H_{C_5} + (3 + 2\\sqrt{5})I_{32})$ (1,024 entries), closing both upper and lower operator bounds across all four spin graphs. Across three independent runs on a standard desktop workstation, the standalone Lean 4.35.0 kernel verifies all 88 theorems in a mean wall-clock time of 22.154 s (21.886–22.639 s) with zero warnings and only standard logical axioms.",
+    "publicationDate": "2026-12-22T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ncy Lean 4.35.0 formalization\n(GraphPSDBounds.lean, v0.7, 1,999 lines, 102,922 bytes, zero external Mathlib imports, zero sorry\nplaceholders, zero compiler warnings) that machine-checks 88 theorems co..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Zero-Dependency Machine-Checked Operator Certificates for Quantum Spin-\nGraph Frustration Bounds and Entanglement Windows in Pure Lean 4\nHyeonseung Lee\nChief Executive Officer and Chief Researcher, TD..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.31811",
+    "title": "How Far Apart Are Two Proofs? Measuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib",
+    "abstract": "We now live in the age of machine-generated mathematics: AI systems produce research-level proofs faster than the human mathematical community can read them. Verification is only part of the challenge. We also need to know whether a \"new proof\" is indeed new, whether a thousand generated proofs contain one idea or many, and where each sits relative to human mathematics. All of these require measuring distances between proofs. Following Hilbert's 24th problem and the identity-of-proofs problem, we ask how far apart two proofs of one theorem are, and what shape the proof space they inhabit has. We define 19 dissimilarity measures in 6 families (syntactic, structural, dependency &amp; resource, semantic, information-theoretic, higher-categorical) and 10 desirable properties, which we argue are the conditions for safely optimising a measure. In a Curry-Howard kernel, 5 machine-checked proofs that the primes are infinite show that raw syntax cannot tell a rewrite from a new argument, that dependency-based and structural measures reproduce the intuitive ordering (Euclid rewritten &lt; Goldbach &lt; Furstenberg), and that semantic measures invert it: Furstenberg's topological proof produces exactly Euclid's witness. A replication in Lean 4/Mathlib (3 theorems, 19 proofs, 18 measures) confirms that dependency-closure measures track intuition best, and shows that equality of normal forms never holds between differently written versions of the same argument, that proofs by citation look unlike the arguments they cite, and that proof irrelevance cannot distinguish any two proofs. We argue for reporting dissimilarity as a multi-level profile, extend the measures to proofs of different theorems, and discuss uses, from detecting duplicated AI proofs and orchestrating prover agents to interpreting AI proofs via their nearest human-understandable counterparts. Code, Lean sources and data are released.",
+    "publicationDate": "2026-11-24T02:02:33.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "How Far Apart Are Two Proofs?\nMeasuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib\nNikolaos Nikolaou\nUniversity College London\n23 November 2026\nAbstract\nWe now live in the age of machin..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...proof space they inhabit? We define 19 dissimilarity measures in 6 families (syntactic,\nstructural, dependency & resource, semantic, information-theoretic, higher-categorical), 12 of\nthem new or adapt..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.41536",
+    "title": "DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving",
+    "abstract": "LLM-based theorem proving in Lean 4 has advanced rapidly, but provers are difficult to leverage newly contributed lemmas, because retrieval skews toward popular foundational lemmas, leaving the right premises buried among hundreds of thousands of candidates. Existing neural selectors rank candidates by semantic similarity, with three intrinsic limitations: frequency-skewed retrieval, isolated pairwise ranking, and degradation on out-of-distribution queries such as competition problems and informal language. Given that mathematics is structured by dependencies rather than similarities, we restore this signal to both the training data and the model. We curate two underused dependency resources. We conduct the first systematic mining of 53 Lean Blueprint projects, a previously untapped corpus of 3,805 manually curated informal+formal nodes that capture rare, research-level premises absent from Mathlib4. We further pair it with the extraction of comprehensive, typed, multi-level Mathlib4 dependencies. We then introduce DAPS, a dependency-aware premise selector with a structural neighborhood encoder, a group-level contrastive objective, and a Mathlib-then-Blueprint adaptation procedure. DAPS reaches 78.74 Recall@16 on Mathlib4-Heldout (+11.41 over the strong selector LeanHammer) and widens the margin to 7xrecall on competition-style queries. Downstream, its selected premises raise Goedel-Prover-V2-8B Pass@4 on miniF2F-test from 49.90 to 54.03 and improve all four general-purpose LLMs on the informal IMO-ProofBench (up to +11.4% relative). Project page: https://daps-eth.github.io/.",
+    "publicationDate": "2026-10-30T10:28:34.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...3,805 manually curated informal+formal nodes that capture\nrare, research-level premises absent from Mathlib4. We further pair it with the\nextraction of comprehensive, typed, multi-level Mathlib4 depen..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "DAPS: Dependency-Aware Premise Selection\nfor LLM Theorem Proving\nZixuan Chen*\nETH Zurich\nzxclara@outlook.com\nWenyuan Jiang\nETH Zurich\nwenyjiang@student.ethz.ch\nJunling Wang\nETH Zurich, ETH AI Center\nj..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.30843",
+    "title": "Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries",
+    "abstract": "We introduce Lean Finder V2, a semantic search framework for Mathlib that disambiguates user queries through complementary model-level adversarial training and input-level query rewriting. Human mathematicians and coding agents rarely search Mathlib by providing detailed context. In practice, they query short properties, notation, aliases, or hypotheses, leaving much of the intended mathematics implicit. In contrast, existing Mathlib search engines unrealistically assume context-rich queries. The scarcity of real-world short queries paired with ground-truth Mathlib statements makes this ambiguity even more intractable. We argue that this is essentially a data problem. Through adversarial training, we scale up the generation of labeled short and ambiguous queries, and learn to disambiguate user queries at both model-level fine-tuning and input-level query rewriting. On the human-curated MathlibQR benchmark, our Lean Finder V2 sets a new state of the art, with at least 11% relative improvement over the previous best Mathlib semantic search engines. On top of our state-of-the-art retriever, optimized query rewriting further improves MathlibQR retrieval. On unlabeled queries from human and coding-agent interactions, Lean Finder V2 is ranked as the strongest system. Integrated with Claude Code, Lean Finder V2 improves proof success on downstream theorem-proving task. Lean Finder V2 is available at: this https URL",
+    "publicationDate": "2026-10-22T07:19:43.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint. Under review.\nLEAN FINDER V2: SEMANTIC SEARCH FOR MATHLIB\nTHAT DISAMBIGUATES USER QUERIES\nJialin Lu\n1∗ \nXiaoyu Liu\n1∗ \nHengrui Luo\n2 \nRodrigo Stehling\n1 \nLinxi Liu\n3\nWeiran Sun\n1 \nYuepeng Wa..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "... tokens (i.e., context-rich) for the statement informalizations commonly\nused for training previous Mathlib search engines. This gap is visible even when a shorter query\nremains semantically aligned w..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.29603",
+    "title": "Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems",
+    "abstract": "Like all code, Lean libraries accumulate technical debt and structural deficiencies over the course of their development. A particular concern is duplicate theorems: different parts of a big library can unwittingly contain and prove the same theorem, duplicating maintenance efforts. Tools can help detect redundancy and clean up. For instance, Mathlib's duplicate-declarations linter compares theorem types syntactically after sorting top-level binders and erasing binder information and universe levels. If detecting an equivalence requires unfolding, reorientation, or logical transformations, it escapes this comparison. In this work, we present a method to detect theorems which are equivalent with regard to argument order and currying/uncurrying of dependent types. We implement our method for Lean. By applying it to Mathlib, a library of more than 200k theorems, we demonstrate that it is computationally cheap and scalable. We discuss how our work may enhance efforts to tackle the maintenance burden of Lean libraries.",
+    "publicationDate": "2026-11-22T16:52:44.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...luated\nHashing Theorems Modulo Rewrites and Binder\nPermutation Enables Equivalence Search over 200k\nMathlib Theorems\nSamuel Leßmann\n1(B) \n, Simon Henniger\n2 \n, Gabriel Poesia\n3 \n, and Nada Amin\n2\n1 \nU..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "... and reordering. Because of this narrowness, the relation is cheap to decide\nover a library of 200k Mathlib theorems while still finding relevant results.\nContributions. We make the following contribu..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.11695",
+    "title": "Structured Sentiment Analysis Using Sequence Labeling as Dependency Graph Parsing",
+    "abstract": "This study addresses the problem of structured sentiment analysis, whose goal is to obtain a fine-grained sentiment graph where the nodes represent spans of sentiment holders, targets, and expressions, while the arcs define the relationships among them. Our proposed approach casts the task as dependency graph parsing, but departs from traditional parsing methods by solving it through sequence labeling. To do so, we leverage recent advances in linearized graph encodings that allow each word in the input to be assigned a label, effectively capturing the structure of the dependency graph. We conducted experiments on seven datasets spanning five languages (English, Spanish, Norwegian, Basque, and Catalan), showing performance competitive with leading, more complex single-model approaches.",
+    "publicationDate": "2026-10-08T11:06:29.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Structured Sentiment Analysis Using Sequence Labeling as\nDependency Graph Parsing\nMuhammad Imran\na,∗\n, Ana Ezquerro\nb\n, Carlos Gómez-Rodríguez\na\n, Anders Søgaard\nc \nand\nDavid Vilares\na\na\nUniversidade ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Structured Sentiment Analysis Using Sequence Labeling as\nDependency Graph Parsing\nMuhammad Imran\na,∗\n, Ana Ezquerro\nb\n, Carlos Gómez-Rodríguez\na\n, Anders Søgaard\nc \nand\nDavid Vilares\na\na\nUniversidade ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.00838",
+    "title": "Can Agentic AI Undermine Its Own Assurance Loop? Closed-Loop Dependency Assurance for Cognitive Network Digital Twins",
+    "abstract": "Agentic Artificial Intelligence (AI) and Network Digital Twins (NDTs) are increasingly combined to form Cognitive Digital Twins (CDTs) that translate operational intents into network changes and support closed-loop management. However, a network change may achieve its intended objective while disrupting the monitoring or recovery mechanisms needed for subsequent decisions. For example, a service may be rerouted while its latency-monitoring traffic continues along the original path, producing measurements that no longer reflect the service's performance. We propose Closed-Loop Dependency Assurance (CLDA), an assurance mechanism that augments agentic AI-enabled NDTs with dependency-aware validation. In our framework, an agentic AI planner generates and refines network plans, while the NDT evaluates the projected network outcomes of these plans. CLDA extends this analysis using a Loop Dependency Graph (LDG) that connects service requirements to monitoring mechanisms, forwarding paths, failure domains, and recovery prerequisites. CLDA projects candidate actions onto these dependencies, checks intermediate states of multistep plans, and supports deterministic make-before-break repairs using temporary monitoring mechanisms. Unlike the Large Language Model (LLM)-based planner, CLDA uses explicit, deterministic rules for assurance decisions and repair. We evaluate CLDA through controlled reconfigurations, a 240-trial LLM-based planning campaign, and live network execution. A separate synthetic study examines deterministic assurance scalability across network models representing up to 1,024 routers.",
+    "publicationDate": "2026-10-31T11:41:33.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "1\nCan Agentic AI Undermine Its Own Assurance Loop? Closed-Loop\nDependency Assurance for Cognitive Network Digital Twins\nAhmed Hussain, Konstantinos Kalogiannis, Salahuddin Salahuddin, Hexu Li, and Thi..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...s the projected network\noutcomes of these plans. CLDA extends this analysis using a Loop\nDependency Graph (LDG) that connects service requirements\nto monitoring mechanisms, forwarding paths, failure d..."
+      }
+    ]
+  }
+]

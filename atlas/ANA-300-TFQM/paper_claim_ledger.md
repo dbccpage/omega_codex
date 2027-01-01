@@ -255,5 +255,10 @@ package's closure. DER-15042 (HaPPY mechanisms) is not copied: its only
 source is the 330 KB aggregate `fm/lean/Derivations/HappyThreeReadings.lean`.
 DER-12610 is not shortlisted: the existing `lean4/CausalOrder.lean` copy
 lacks the node's key theorem `boost_preserves_timelikeLt`; a diff is owed
+before any upgrade is claimed. Verification (2027-01-01 follow-up):
+`lake build GrQmDagImports` at PR #1972 head `9ee0388d`, Lean 4.35.0,
+completed successfully (4 jobs), so TFQM-89 and TFQM-90 compile in
+this package as placed; their evidence class remains their DAG
+status at source.
 before any use.
 

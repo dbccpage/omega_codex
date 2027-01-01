@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1145/512950.512973",
+    "title": "Abstract interpretation: a unified lattice model for static analysis of programs by construction or approximation of fixpoints",
+    "abstract": "A program denotes computations in some universe of objects. Abstract interpretation of programs consists in using that denotation to describe computations in another universe of abstract objects, so that the results of abstract execution give some information on the actual computations. An intuitive example (which we borrow from Sintzoff [72]) is the rule of signs. The text -1515 * 17 may be understood to denote computations on the abstract universe {(+), (-), (±)} where the semantics of arithmetic operators is defined by the rule of signs. The abstract execution -1515 * 17 → -(+) * (+) → (-) * (+) → (-), proves that -1515 * 17 is a negative number. Abstract interpretation is concerned by a particular underlying structure of the usual universe of computations (the sign, in our example). It gives a summary of some facets of the actual executions of a program. In general this summary is simple to obtain but inaccurate (e.g. -1515 + 17 → -(+) + (+) → (-) + (+) → (±)). Despite its fundamentally incomplete results abstract interpretation allows the programmer or the compiler to answer questions which do not need full knowledge of program executions or which tolerate an imprecise answer, (e.g. partial correctness proofs of programs ignoring the termination problems, type checking, program optimizations which are not carried in the absence of certainty about their feasibility, …).",
+    "publicationDate": "1977-01-01",
+    "citations": 8215
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-540-31987-0_2",
+    "title": "Trace Partitioning in Abstract Interpretation Based Static Analyzers",
+    "abstract": "",
+    "publicationDate": "2005-01-01",
+    "citations": 283
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/2395116.2395120",
+    "title": "Theories, solvers and static analysis by abstract interpretation",
+    "abstract": "The algebraic/model theoretic design of static analyzers uses abstract domains based on representations of properties and pre-calculated property transformers. It is very efficient. The logical/proof theoretic approach uses SMT solvers/theorem provers and computation of property transformers on-the-fly. It is very expressive. We propose to unify both approaches, so that they can be combined to reach the sweet spot best adapted to a specific application domain in the precision/cost spectrum. We first give a new formalization of the proof theoretic approach in the abstract interpretation framework, introducing a semantics based on multiple interpretations to deal with the soundness of such approaches. Then we describe how to combine them with any other abstract interpretation-based analysis using an iterated reduction to combine abstractions. The key observation is that the Nelson-Oppen procedure, which decides satisfiability in a combination of logical theories by exchanging equalities and disequalities, computes a reduced product (after the state is enhanced with some new “observations” corresponding to alien terms). By abandoning restrictions ensuring completeness (such as disjointness, convexity, stably-infiniteness, or shininess, etc.), we can even broaden the application scope of logical abstractions for static analysis (which is incomplete anyway).",
+    "publicationDate": "2012-12-01",
+    "citations": 35
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/1921532.1921553",
+    "title": "Static analysis by abstract interpretation of embedded critical software",
+    "abstract": "Formal methods are increasingly used to help ensuring the correctness of complex, critical embedded software systems. We show how sound semantic static analyses based on Abstract Interpretation may be used to check properties at various levels of a software design: from high level models to low level binary code. After a short introduction to the Abstract Interpretation theory, we present a few current applications: checking for run-time errors at the C level, translation validation from C to assembly, and analyzing SAO models of communicating synchronous systems with imperfect clocks. We conclude by briey proposing some requirements to apply Abstract Interpretation to modeling languages such as UML.",
+    "publicationDate": "2011-01-24",
+    "citations": 55
+  },
+  {
+    "source": "openalex",
+    "id": "10.1561/2500000002",
+    "title": "Static Analysis and Verification of Aerospace Software by Abstract Interpretation",
+    "abstract": "We discuss the principles of static analysis by abstract interpretation and report on the automatic verification of the absence of runtime errors in large embedded aerospace software by static analysis based on abstract interpretation. The first industrial applications concerned synchronous control/command software in open loop. Recent advances consider imperfectly synchronous programs, parallel programs, and target code validation as well. Future research directions on abstract interpretation are also discussed in the context of aerospace software.",
+    "publicationDate": "2015-12-15",
+    "citations": 57
+  },
+  {
+    "source": "openalex",
+    "id": "10.5287/ora-xqokzbvye",
+    "title": "Logical abstract interpretation",
+    "abstract": "Logical deduction and abstraction from detail are fundamental, yet distinct aspects of reasoning about programs. This dissertation shows that the combination of logic and abstract interpretation enables a unified and simple treatment of several theoretical and practical topics which encompass the model theory of temporal logics, the analysis of satisfiability solvers, and the construction of Craig interpolants. In each case, the combination of logic and abstract interpretation leads to more general results, simpler proofs, and a unification of ideas from seemingly disparate fields. The first contribution of this dissertation is a framework for combining temporal logics and abstraction. Chapter 3 introduces trace algebras, a new lattice-based semantics for linear and branching time logics. A new representation theorem shows that trace algebras precisely capture the standard trace-based semantics of temporal logics. We prove additional representation theorems to show how structures that have been independently discovered in static program analysis, model checking, and algebraic modal logic, can be derived from trace algebras by abstract interpretation. The second contribution of this dissertation is a framework for proving when two lattice-based algebras satisfy the same logical properties. Chapter 5 introduces functions called subsumption and bisubsumption and shows that these functions characterise logical equivalence of two algebras. We also characterise subsumption and bisubsumption using fixed points and finitary logics. We prove a representation theorem and apply it to derive the transition system analogues of subsumption and bisubsumption. These analogues strictly generalise the well studied notions of simulation and bisimulation. Our fixed point characterisations also provide a technique to construct property preserving abstractions. The third contribution of this dissertation is abstract satisfaction, an abstract interpretation framework for the design and analysis of satisfiability procedures. We show that formula satisfiability has several different fixed point characterisations, and that satisfiability procedures can be understood as abstract interpreters. Our main result is that the propagation routine in modern sat solvers is a greatest fixed point computation involving abstract transformers, and that clause learning is an abstract transformer for a form of negation. The final contribution of this dissertation is an abstract interpretation based analysis of algorithms for constructing Craig interpolants. We identify and analyse a lattice of interpolant constructions. Our main result is that existing algorithms are two of three optimal abstractions of this lattice. A second new result we derive in this framework is that the lattice of interpolation algorithms can be ordered by logical strength, so that there is a strongest and a weakest possible construction.",
+    "publicationDate": "2013-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-319-77935-5_14",
+    "title": "Static Value Analysis of Python Programs by Abstract Interpretation",
+    "abstract": "",
+    "publicationDate": "2018-03-11",
+    "citations": 43
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.entcs.2009.02.011",
+    "title": "Approximating Probabilistic Behaviors of Biological Systems Using Abstract Interpretation",
+    "abstract": "In this paper we apply the Abstract Interpretation approach [P. Cousot and R. Cousot. Abstract Interpretation: A Unified Lattice Model for Static Analysis of Programs by Construction or Approximation of Fixpoints. Proc. of POPL'77, 238–252, 1977; P. Cousot and R. Cousot. Systematic Design of Program Analysis Frameworks. Proc. of POPL'79, 269–282, 1979] for approximating the behavior of biological systems, modeled specifically using the Chemical Ground Form calculus [L. Cardelli. On Process Rate Semantics. Theoretical Computer Science, 391 190–215, 2008], a new stochastic calculus rich enough to model the dynamics of biochemical reactions. Our analysis computes an Interval Markov Chain (IMC) that safely approximates the Discrete-Time Markov Chain, describing the probabilistic behavior of the system, and reports both lower and upper bounds for probabilistic temporal properties. Our analysis has several advantages: (i) the method is effective (even for infinite state systems) and allows us to systematically derive an IMC from an abstract labeled transition system; (ii) using intervals for abstracting the multiplicity of reagents allows us to achieve conservative bounds for the concrete probabilities of a set of concrete experiments which differs only for initial concentrations.",
+    "publicationDate": "2009-02-01",
+    "citations": 18
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-47764-0_24",
+    "title": "Abstract Interpretation-Based Static Analysis of Mobile Ambients",
+    "abstract": "",
+    "publicationDate": "2001-07-04",
+    "citations": 40
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/icess.2009.80",
+    "title": "Abstract Simulation: A Static Analysis of Simulink Models",
+    "abstract": "Simulink is one of the most widely used industrial tools to design embedded systems. Applying formal methods sooner in the cycle of development is an important industrial challenge in order to reduce the cost of bug fixing. In this article, we introduce a new method, called abstract simulation and based on abstract interpretation of Simulink models. Abstract simulation uses several numerical domains such as a domain for Taylor forms or floating-point numbers with errors. These domains allow us to estimate errors introduced by numerical algorithms and by computations during simulations. As a result, our method makes it possible to validate numerical behaviors of embedded systems modeled in Simulink. A prototype has been implemented and experimental results are commented.",
+    "publicationDate": "2009-01-01",
+    "citations": 29
+  }
+]

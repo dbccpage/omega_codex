@@ -1,0 +1,6270 @@
+alphaXiv: https://www.alphaxiv.org/abs/1104.2825
+
+arXiv:1104.2825v1 [cs.LO] 14 Apr 2011
+Foundations for Uniform Interpolation and Forgetting
+in Expressive Description Logics
+Carsten Lutz Frank Wolter
+Fachbereich Informatik Department of Computer Science
+Universit¨at Bremen, Germany University of Liverpool, UK
+Abstract
+We study uniform interpolation and forgetting in
+the description logic ALC. Our main results are
+model-theoretic characterizations of uniform inter-
+polants and their existence in terms of bisimula-
+tions, tight complexity bounds for deciding the
+existence of uniform interpolants, an approach to
+computing interpolants when they exist, and tight
+bounds on their size. We use a mix of model-
+theoretic and automata-theoretic methods that, as a
+by-product, also provides characterizations of and
+decision procedures for conservative extensions.
+1 Introduction
+In Description Logic (DL), a TBox or ontology is a logical
+theory that describes the conceptual knowledge of an ap-
+plication domain using a set of appropriate predicate sym-
+bols. For example, in the domain of universities and students,
+the predicate symbols could include the concept names Uni,
+Undergrad, and Grad, and the role name has 
+student. When
+working with an ontology, it is often useful to eliminate some
+of the used predicates while retaining the meaning of all re-
+maining ones. For example, when re-using an existing on-
+tology in a new application, then typically only a very small
+fraction of the predicates is of interest. Instead of re-using
+the whole ontology, one can thus use the potentially much
+smaller ontology that results from an elimination of the non-
+relevant predicates. Another reason for eliminating predicates
+is predicate hiding, i.e., an ontology is to be published, but
+some part of it should be concealed from the public because
+it is confidential [Grau and Motik, 2010]. Finally, one can
+view the result of predicate elimination as an approach to on-
+tology summary: the resulting, smaller and more focussed
+ontology summarizes what the original ontology says about
+the remaining predicates.
+The idea of eliminating predicates has been studied in
+AI under the name of forgetting a signature (set of predi-
+cates) Σ, i.e., rewriting a knowledge base K such that it does
+not use predicates from Σ anymore and still has the same
+logical consequences that do not refer to predicates from Σ
+[Reiter and Lin, 1994].
+ In propositional logic, forgetting is
+also known as variable elimination 
+[Lang
+ et al., 2003]. In
+mathematical logic, forgetting has been investigated under
+the dual notion of uniform interpolation w.r.t. a signature Σ,
+i.e., rewriting a formula ϕ such that it uses only predicates
+from Σ and has the same logical consequences formulated
+only in Σ. The result of this rewriting is then the uniform
+interpolant of ϕ w.r.t. Σ. This notion can be seen as a gener-
+alization of the more widely known Craig interpolation.
+Due to the various applications briefly discussed
+above, forgetting und uniform interpolation receive in-
+creased interest also in a DL context [Eiter et al., 2006;
+Wang et al., 2010; Wang et al., 2009b; Wang et al., 2008;
+Kontchakov et al., 2010; Konev et al., 2009]. Here,
+the knowledge base K resp. formula ϕ is replaced
+with a TBox T . In fact, uniform interpolation is
+rather well-understood in lightweight DLs such as
+DL-Lite and EL: there, uniform interpolants of
+a TBox T can often be expressed in the DL in
+which T is formulated 
+[Kontchakov
+ et al., 2010;
+Konev et al., 2009]
+ 
+and practical experiments have con-
+firmed the usefulness and feasibility of their compu-
+tation 
+[Konev
+ et al., 2009]. The situation is different
+for ‘expressive’ DLs such as ALC and its various ex-
+tensions, where much less is known. There is a thor-
+ough understanding of uniform interpolation on the
+level of concepts, i.e., computing uniform interpolants
+of concepts instead of TBoxes 
+[ten Cate
+ et al., 2006;
+Wang et al., 2009b], which is also what the literature on
+uniform interpolants in modal logic is about [Visser, 1996;
+Herzig and Mengin, 2008]. On the TBox level, a basic
+observation is that there are very simple ALC-TBoxes and
+signatures Σ such that the uniform interpolant of T w.r.t.
+Σ cannot be expressed in ALC (nor in first-order predicate
+logic) [Ghilardi et al., 2006]. A scheme for approximating
+(existing or non-existing) interpolants of ALC-TBoxes was
+devised in [Wang et al., 2008]. In [Wang et al., 2010], an
+attempt is made to improve this to an algorithm that computes
+uniform interpolants of ALC-TBoxes in an exact way, and
+also decides their existence (resp. expressibility in ALC).
+Unfortunately, that algorithm turns out to be incorrect.
+The aim of this paper is to lay foundations for uniform
+interpolation in ALC and other expressive DLs, with a fo-
+cus on (i) model-theoretic characterizations of uniform inter-
+polants and their existence; (ii) deciding the existence of uni-
+form interpolants and computing them in case they exist; and
+(iii) analyzing the size of uniform interpolants. Clearly, these
+
+are fundamental steps on the way towards the computation
+and usage of uniform interpolation in practical applications.
+Regarding (i), we establish an intimate connection between
+uniform interpolants and the well-known notion of a bisimu-
+lation and characterize the existence of interpolants in terms
+of the existence of models with certain properties based on
+bisimulations. For (ii), our main result is that deciding the ex-
+istence of uniform interpolants is 2-EXPTIME-complete, and
+that methods for computing uniform interpolants on the level
+of concepts can be lifted to the TBox level. Finally, regard-
+ing (iii) we prove that the size of uniform interpolants is at
+most triple exponential in the size of the original TBox (up-
+per bound), and that, in general, no shorter interpolants can
+be found (lower bound). In particular, this shows that the al-
+gorithm from [Wang et al., 2010] is flawed as it always yields
+uniform interpolants of at most double exponential size. Our
+methods, which are a mix of model-theory and automata-
+theory, also provide model-theoretic characterizations of con-
+servative extensions, which are closely related to uniform in-
+terpolation [Ghilardi
+ et al., 2006]. Moreover, we use our ap-
+proach to reprove the 2-EXPTIME upper bound for deciding
+conservative extensions from [Ghilardi et al., 2006], in an al-
+ternative and argueably more transparent way.
+Most proofs in this paper are deferred to the appendix.
+2 Getting Started
+We introduce the description logic ALC and define uniform
+interpolants and the dual notion of forgetting. Let N
+C 
+and
+N
+R 
+be disjoint and countably infinite sets of concept and role
+names. ALC concepts are formed using the syntax rule
+C, D −→ ⊤ | A | ¬C | C ⊓ D | ∃r.C
+where A ∈ N
+C 
+and r ∈ N
+R
+. The concept constructors ⊥,
+⊔, and ∀r.C are defined as abbreviations: ⊥ stands for ¬⊤,
+C ⊔ D for ¬(¬C ⊓ ¬D) and ∀r.C abbreviates ¬∃r.¬C. A
+TBox is a finite set of concept inclusions C ⊑ D, where C, D
+are ALC-concepts. We use C ≡ D as abbreviation for the
+two inclusions C ⊑ D and D ⊑ C.
+The semantics of ALC-concepts is given in terms of in-
+terpretations I = (∆
+I 
+, ·
+I 
+), where ∆
+I 
+is a non-empty set
+(the domain) and ·
+I 
+is the interpretation function, assigning
+to each A ∈ N
+C 
+a set A
+I 
+⊆ ∆
+I 
+, and to each r ∈ N
+R 
+a relation
+r
+I 
+⊆ ∆
+I 
+× ∆
+I 
+. The interpretation function is inductively ex-
+tended to concepts as follows:
+⊤
+I 
+:= ∆
+I 
+(¬C)
+I 
+:= ∆
+I 
+\ C
+I 
+(C ⊓ D)
+I 
+:= C
+I 
+∩ D
+I
+(∃r.C)
+I 
+:= {d ∈ ∆
+I 
+| ∃e.(d, e) ∈ r
+I 
+∧ e ∈ C
+I 
+}
+An interpretation I satisfies an inclusion C ⊑ D if C
+I 
+⊆
+D
+I 
+, and I is a model of a TBox T if it satisfies all inclusions
+in T . A concept C is subsumed by a concept D relative to
+a TBox T (written T |= C ⊑ D) if every model I of T
+satisfies the inclusion C ⊑ D. We write T |= T 
+′ 
+to indicate
+that T |= C ⊑ D for all C ⊑ D ∈ T 
+′
+.
+A set Σ ⊆ N
+C 
+∪ N
+R 
+of concept and role names is called a
+signature. The signature sig(C) of a concept C is the set of
+concept and role names occurring in C, and likewise for the
+signature sig(C ⊑ D) of an inclusion C ⊑ D and sig(T ) of a
+TBox T . A Σ-TBox is a TBox with sig(T ) ⊆ Σ, and likewise
+for Σ-inclusions and Σ-concepts.
+We now introduce the main notions studied in this paper:
+uniform interpolants and conservative extensions.
+Definition 1. Let T , T 
+′ 
+be TBoxes and Σ a signature. T and
+T 
+′ 
+are Σ-inseparable if for all Σ-inclusions C ⊑ D, we have
+T |= C ⊑ D iff T 
+′ 
+|= C ⊑ D. We call
+• T 
+′ 
+a conservative extension of T if T 
+′ 
+⊇ T and T and
+T 
+′ 
+are Σ-inseparable for Σ = sig(T ).
+• T a uniform Σ-interpolant of T 
+′ 
+if sig(T ) ⊆ Σ ⊆
+sig(T 
+′
+) and T and T 
+′ 
+are Σ-inseparable.
+Note that uniform Σ-interpolants are unique up to logical
+equivalence, if they exist.
+The notion of forgetting as investigated in
+[Wang
+ et al., 2010]
+ 
+is dual to uniform interpolation: a
+TBox T 
+′ 
+is the result of forgetting about a signature Σ in a
+TBox T if T 
+′ 
+is a uniform sig(T ) \ Σ-interpolant of T .
+Example 2. Let T consist of the inclusions
+(1) Uni ⊑ ∃has 
+st.Undergrad ⊓ ∃has st.Grad
+(2) Uni ⊓ Undergrad ⊑ ⊥ (3) Uni ⊓ Grad ⊑ ⊥
+(4) Undergrad ⊓ Grad ⊑ ⊥.
+Then the TBox that consists of (2) and
+Uni ⊑ ∃has 
+st.Undergrad ⊓ ∃has st.(¬Undergrad ⊓ ¬Uni)
+is the result of forgetting {Grad}. Additionally forgetting
+Undergrad yields the TBox {Uni ⊑ ∃has st.¬Uni}.
+The following examples will be used to illustrate our char-
+acterizations. Proofs are provided once we have developed
+the appropriate tools.
+Example 3. In the following, we always forget {B}.
+(i) Let T
+1 
+= {A ⊑ ∃r.B ⊓ ∃r.¬B} and Σ
+1 
+= {A, r}. Then
+T 
+′
+1 
+= {A ⊑ ∃r.⊤} is a uniform Σ
+1
+-interpolant of T
+1
+.
+(ii) Let T
+2 
+= {A ≡ B ⊓ ∃r.B} and Σ
+2 
+= {A, r}. Then
+T 
+′
+2 
+= {A ⊑ ∃r.(A ⊔ ¬∃r.A)} is a uniform Σ
+2
+-interpolant
+of T
+2
+.
+(iii) For T
+3 
+= {A ⊑ B, B ⊑ ∃r.B} and Σ
+3 
+= {A, r}, there
+is no uniform Σ
+3
+-interpolant of T
+3
+.
+(iv) For T
+4 
+= {A ⊑ ∃r.B, A
+0 
+⊑ ∃r.(A
+1 
+⊓ B), E ≡ A
+1 
+⊓
+B ⊓ ∃r.(A
+2 
+⊓ B)} and Σ
+4 
+= {A, r, A
+0
+, A
+1
+, E}, there is no
+uniform Σ
+4
+-interpolant of T
+4
+. Note that T
+4 
+is of a very simple
+form, namely an acyclic EL-TBox, see [Konev et al., 2009].
+Bisimulations are a central tool for studying the expressive
+power of ALC, and play a crucial role also in our approach
+to uniform interpolants. We introduce them next. A pointed
+interpretation is a pair (I, d) that consists of an interpretation
+I and a d ∈ ∆
+I 
+.
+Definition 4. Let Σ be a finite signature and (I
+1
+, d
+1
+), (I
+2
+, d
+2
+)
+pointed interpretations. A relation S ⊆ ∆
+I
+1 
+× ∆
+I
+2 
+is a Σ-
+bisimulation between (I
+1
+, d
+1
+) and (I
+2
+, d
+2
+) if (d
+1
+, d
+2
+) ∈ S
+and for all (d, d
+′
+) ∈ S the following conditions are satisfied:
+1. d ∈ A
+I
+1 
+iff d
+′ 
+∈ A
+I
+2 
+, for all A ∈ Σ ∩ N
+C
+;
+2. if (d, e) ∈ r
+I
+1 
+, then there exists e
+′ 
+∈ ∆
+I
+2 
+such that
+(d
+′
+, e
+′
+) ∈ r
+I
+2 
+and (e, e
+′
+) ∈ S, for all r ∈ Σ ∩ N
+R
+;
+
+3. if (d
+′
+, e
+′
+) ∈ r
+I
+2 
+, then there exists e ∈ ∆
+I
+1 
+such that
+(d, e) ∈ r
+I
+1 
+and (e, e
+′
+) ∈ S, for all r ∈ Σ ∩ N
+C
+.
+(I
+1
+, d
+1
+) and (I
+2
+, d
+2
+) are Σ-bisimilar, written (I
+1
+, d
+1
+) ∼
+Σ
+(I
+2
+, d
+2
+), if there exists a Σ-bisimulation between them.
+We now state the main connection between
+bisimulations and ALC, well-known from modal
+logic 
+[Goranko and Otto, 2007].
+ Say that (I
+1
+, d
+1
+)
+and (I
+2
+, d
+2
+) are ALC
+Σ
+-equivalent, in symbols
+(I
+1
+, d
+1
+) ≡
+Σ 
+(I
+2
+, d
+2
+), if for all Σ-concepts C, d
+1 
+∈ C
+I
+1
+iff d
+2 
+∈ C
+I
+2 
+. An interpretation I has finite outdegree if
+{d
+′ 
+| (d, d
+′
+) ∈ 
+⋃
+r∈N
+R 
+r
+I 
+} is finite, for all d ∈ ∆
+I 
+.
+Theorem 5. For all pointed interpretations (I
+1
+, d
+1
+) and
+(I
+2
+, d
+2
+) and all finite signatures Σ, (I
+1
+, d
+1
+) ∼
+Σ 
+(I
+2
+, d
+2
+) im-
+plies (I
+1
+, d
+1
+) ≡
+Σ 
+(I
+2
+, d
+2
+); the converse holds for all I
+1
+, I
+2
+of finite outdegree.
+Bisimulations enable a purely semantic characterization of
+uniform interpolants. For a pointed interpretation (I, d), we
+write (I, d) |= ∃
+∼
+Σ 
+.T when (I, d) is Σ-bisimilar to some
+pointed interpretation (J , d
+′
+) with J a model of T . The no-
+tation reflects that what we express here can be understood as
+a form of bisimulation quantifier, see [French, 2006].
+Theorem 6. Let T be a TBox and Σ ⊆ sig(T ). A Σ-TBox T
+Σ
+is a uniform Σ-interpolant of T iff for all interpretations I,
+I |= T
+Σ 
+⇔ for all d ∈ ∆
+I 
+, (I, d) |= ∃
+∼
+Σ 
+.T . (∗)
+For I of finite outdegree, one can prove this result by employ-
+ing compactness arguments and Theorem 5. To prove it in its
+full generality, we need the automata-theoretic machinery in-
+troduced in Section 4. We illustrate Theorem 6 by sketching
+a proof of Example 3(i). Correctness of 3(ii) is proved in the
+appendix, while 3(iii) and 3(iv) are addressed in Section 3.
+An interpretation I is called a tree interpretation if the undi-
+rected graph (∆
+I 
+, 
+⋃
+r∈N
+R 
+r
+I 
+) is a (possibly infinite) tree and
+r
+I 
+∩ s
+I 
+= ∅ for all distinct r, s ∈ N
+R
+.
+Example 7. Let T
+1 
+= {A ⊑ ∃r.B ⊓ ∃r.¬B}, Σ
+1 
+= {A, r},
+and T 
+′
+1 
+= {A ⊑ ∃r.⊤} as in Example 3(i). We have I |= T 
+′
+1
+iff ∀d ∈ ∆
+I 
+: (I, d) ∼
+Σ
+1 
+(J , d) for a tree model J of T 
+′
+1
+iff ∀d ∈ ∆
+I 
+: (I, d) ∼
+Σ
+1 
+(J , d) for a tree interpretation J
+such that e ∈ A
+J 
+implies |{d | (d, e) ∈ r
+J 
+}| ≥ 2
+iff ∀d ∈ ∆
+I 
+: (I, d) ∼
+Σ
+1 
+(J , d) for a tree interpretation J
+such that e ∈ A
+J 
+implies e ∈ (∃r.B ⊓ ∃r.¬B)
+J
+iff ∀d ∈ ∆
+I 
+: (I, d) |= ∃
+∼
+Σ
+1
+.T
+1
+.
+The first ‘iff’ relies on the fact that unraveling an interpreta-
+tion into a tree interpretation preserves bisimularity, the sec-
+ond one on the fact that bisimulations are oblivious to the du-
+plication of successors, and the third one on a reinterpretation
+of B /∈ Σ
+1 
+in J .
+Theorem 6 also yields a characterization of conservative ex-
+tensions in terms of bisimulations, which is as follows.
+Theorem 8. Let T , T 
+′ 
+be TBoxes. Then T ∪ T 
+′ 
+is a conser-
+vative extension of T iff for all interpretations I, I |= T ⇒
+for all d ∈ ∆
+I 
+, (I, d) |= ∃
+∼
+Σ 
+.T 
+′ 
+where Σ = sig(T ).
+3 Characterizing Existence of Interpolants
+If we admit TBoxes that are infinite, then uniform Σ-
+interpolants always exist: for any TBox T and signature Σ,
+the infinite TBox T 
+∞
+Σ 
+that consists of all Σ-inclusions C ⊑ D
+with T |= C ⊑ D is a uniform Σ-interpolant of T . To refine
+this simple observation, we define the role-depth rd(C) of a
+concept C to be the nesting depth of existential restrictions
+in C. For every finite signature Σ and m ≥ 0, one can fix a
+finite set C
+m
+f 
+(Σ) of Σ-concepts D with rd(D) ≤ m such that
+every Σ-concept C with rd(C) ≤ m is equivalent to some
+D ∈ C
+m
+f 
+(Σ). Let
+T
+Σ,m 
+= {C ⊑ D | T |= C ⊑ D and C, D ∈ C
+m
+f 
+(Σ)}.
+Clearly, T 
+∞
+Σ 
+is equivalent to 
+⋃
+m≥0 
+T
+Σ,m 
+suggesting that if
+a uniform interpolant exists, it is one of the TBoxes T
+Σ,m
+.
+In fact, it is easy to see that the following are equivalent
+(this is similar to the approximation of uniform interpolants
+in [Wang
+ et al., 2008]):
+(a) there does not exist a uniform Σ-interpolant of T ;
+(b) no T
+Σ,m 
+is a uniform Σ-interpolant of T ;
+(c) for all m ≥ 0 there is a k > m such that T
+Σ,m 
+6
+ 
+|= T
+Σ,k 
+.
+Our characterization of the (non)-existence of uniform inter-
+polants is based on an analysis of the TBoxes T
+Σ,m
+. For an
+interpretation I, d ∈ ∆
+I 
+, and m ≥ 0, we use I
+≤m
+(d) to
+denote the m-segment generated by d in I, i.e., the restric-
+tion of I to those elements of ∆
+I 
+that can be reached from
+d in at most m steps in the graph (∆
+I 
+, 
+⋃
+r∈N
+R 
+r
+I 
+). Using
+the definition of T
+Σ,m
+, Theorem 5, and the fact that every m-
+segment can be described up to bisimulation using a concept
+of role-depth m, it can be shown that an interpretation I is a
+model of T
+Σ,m 
+iff each of I’s m-segments is Σ-bisimilar to
+an m-segment of a model of T . Thus, if T
+Σ,m 
+is not a uni-
+form interpolant, then this is due to a problem that cannot be
+‘detected’ by m-segments, i.e., some Σ-part of a model of T
+that is located before an m-segment can pose constraints on
+Σ-parts of the model after that segment, where ‘before’ and
+‘after’ refer to reachability in (∆
+I 
+, 
+⋃
+r∈N
+R 
+r
+I 
+).
+The following result describes this in an exact way. To-
+gether with the equivalence of (a) and (b) above, it yields a
+first characterization of the existence of uniform interpolants.
+ρ
+I 
+denotes the root of a tree interpretation I, I
+≤m 
+abbrevi-
+ates I
+≤m
+(ρ
+I 
+), and a Σ-tree interpretation is a tree interpreta-
+tions that only interprets predicates from Σ.
+Theorem 9. Let T be a TBox, Σ ⊆ sig(T ), and m ≥ 0. Then
+T
+Σ,m 
+is not a uniform Σ-interpolant of T iff
+(∗
+m
+) there exist two Σ-tree interpretations, I
+1 
+and I
+2
+, of fi-
+nite outdegree such that
+1. I
+≤m
+1 
+= I
+≤m
+2 
+;
+2. (I
+1
+, ρ
+I
+1 
+) |= ∃
+∼
+Σ 
+.T ;
+3. (I
+2
+, ρ
+I
+2 
+) 6 |= ∃
+∼
+Σ 
+.T ;
+4. For all successors d of ρ
+I
+2 
+: (I
+2
+, d) |= ∃
+∼
+Σ 
+.T .
+
+Intuitively, Points 1 and 2 ensure that I
+≤m
+1 
+= I
+≤m
+2 
+is an
+m-segment of a model of T
+Σ,m
+, Points 2 and 3 express that in
+models of T , the Σ-part after the m-segment is constrained
+in some way, and Point 4 says that this is due to ρ
+I
+1 
+and ρ
+I
+2 
+,
+i.e., the constraint is imposed ‘before’ the m-segment. The
+following example demonstrates how Theorem 9 can be used
+to prove non-existence of uniform interpolants.
+Example 10. Let T
+3 
+= {A ⊑ B, B ⊑ ∃r.B} and Σ
+3 
+=
+{A, r} as in Example 3(iii). We show that (∗
+m
+) holds for all
+m and thus, there is no uniform Σ
+3
+-interpolant of T
+3
+. Exam-
+ple 3(iv) is treated in the long version.
+Let m ≥ 0. Set I
+1 
+= ({0, 1, . . .}, A
+I
+1 
+, r
+I
+1 
+), where
+A
+I
+1 
+= {0} and r
+I
+1 
+= {(n, n + 1) | n ≥ 0}, and let I
+2 
+be
+the restriction of I
+1 
+to {0, . . . , m}. Then (1) I
+≤m
+1 
+= I
+≤m
+2 
+;
+(2) (I
+1
+, 0) |= ∃
+∼
+Σ
+3
+T
+3 
+as the expansion of I
+1 
+by B
+I
+1 
+=
+{0, 1, . . .} is a model of T
+3
+; (3) (I
+2
+, 0) 6 |= ∃
+∼
+Σ
+3
+T
+3 
+as there
+is no infinite r-sequence in I
+2 
+starting at 0; and (4) (I
+2
+, 1) |=
+∃
+∼
+Σ
+3
+T
+3 
+as the restriction of I
+2 
+to {1, . . . , m} is a model of T
+3
+.
+The next example illustrates another use of Theorem 9 by
+identifying a class of signatures for which uniform inter-
+polants always exist. Details are given in the long version.
+Example 11 (Forgetting stratified concept names). A concept
+name A is stratified in T if all occurrences of A in concepts
+from conc(T ) = {C, D | C ⊑ D ∈ T } are exactly in nesting
+depth n of existential restrictions, for some n ≥ 0. Let T be
+a TBox and Σ a signature such that sig(T ) \ Σ consists of
+stratified concept names only, i.e., we want to forget a set of
+stratified concept names. Then the existence of a uniform Σ-
+interpolant of T is guaranteed; moreover, T
+Σ,m 
+is such an
+interpolant, where m = max{rd(C) | C ∈ conc(T )}.
+To turn Theorem 9 into a decision procedure for the exis-
+tence of uniform interpolants, we prove that rather than test-
+ing (∗
+m
+) for all m, it suffices to consider a single number m.
+This yields the final characterization of the existence of uni-
+form interpolants. We use |T | to denote the length of a TBox
+T , i.e., the number of symbols needed to write it.
+Theorem 12. Let T be a TBox and Σ ⊆ sig(T ). Then there
+does not exist a uniform Σ-interpolant of T iff (∗
+M
+2
+T 
++1
+) from
+Theorem 9 holds, where M
+T 
+:= 2
+2
+|T |
+.
+It suffices to show that (∗
+M
+2
+T 
++1
+) implies (∗
+m
+) for all m ≥
+M 
+2
+T 
++ 1. The proof idea is as follows. Denote by cl(T ) the
+closure under single negation and subconcepts of conc(T ).
+The type of some d ∈ ∆
+I 
+in an interpretation I is
+tp
+I 
+(d) := {C ∈ cl(T ) | d ∈ C
+I 
+}.
+Many constructions for ALC (such as blocking in tableaux,
+filtrations of interpretations, etc.) exploit the fact that the rel-
+evant information about any element d in an interpretation is
+given by its type. This can be exploited e.g. to prove EXP-
+TIME upper bounds as there are ‘only’ exponentially many
+distinct types. In the proof of Theorem 12, we make use
+of a ‘pumping lemma’ that enables us to transform any pair
+I
+1
+, I
+2 
+witnessing (∗
+M
+2
+T 
++1
+) into a witness I
+′
+1
+, I
+′
+2 
+for (∗
+m
+)
+when m ≥ M 
+2
+T 
++ 1. The construction depends on the rele-
+vant information about elements of ∆
+I
+1 
+and ∆
+I
+2 
+; in contrast
+to standard constructions, however, types are not sufficient
+and must be replaced by extension sets Ext
+I 
+(d), defined as
+Ext
+I 
+(d) = {tp
+I 
+(d
+′
+) | ∃J : J |= T and (I, d) ∼
+Σ 
+(J , d
+′
+)}
+and capturing all ways in which the restiction of tp
+I 
+(d) to
+Σ-concepts can be extended to a full type in models of T . As
+the number of such extension sets is double exponential in
+|T | and we have to consider pairs (d
+1
+, d
+2
+) ∈ ∆
+I
+1 
+× ∆
+I
+2 
+, we
+(roughly) obtain a M 
+2
+T 
+bound. Details are in the long version.
+We note that, by Theorem 12, the uniform Σ-interpolant
+of a TBox T exists iff T ∪ T
+Σ,M
+2
+T 
++1 
+is a conservative ex-
+tension of T
+Σ,M
+2
+T 
++1
+. With the decidability of conservative
+extensions proved in [Ghilardi et al., 2006], this yields decid-
+ablity of the existence of uniform interpolants. However, the
+size of T
+Σ,M
+2
+T 
++1 
+is non-elementary, and so is the running time
+of the resulting algorithm. We next show how to improve this.
+4 Automata Constructions / Complexity
+We develop a worst-case optimal algorithm for deciding the
+existence of uniform interpolants in ALC, exploiting Theo-
+rem 12 and making use of alternating automata. As a by-
+product, we prove the fundamental characterization of uni-
+form interpolants in terms of bisimulation stated as Theo-
+rem 6 without the initial restriction to interpretations of finite
+outdegree. We also obtain a representation of uniform inter-
+polants as automata and a novel, more transparent proof of
+the 2-EXPTIME upper bound for deciding conservative ex-
+tensions originally established in [Ghilardi et al., 2006].
+We use amorphous alternating parity tree automata in the
+style of Wilke [Wilke, 2001], which run on unrestricted in-
+terpretations rather than on trees, only. We call them tree
+automata as they are in the tradition of more classical forms
+of such automata. In particular, a run of an automaton is tree-
+shaped, even if the input interpretation is not.
+Definition 13 (APTA). An alternating parity tree automa-
+ton (APTA) is a tuple A = (Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω), where Q
+is a finite set of states, Σ
+N 
+⊆ N
+C 
+is the finite node alpha-
+bet, Σ
+E 
+⊆ N
+R 
+is the finite edge alphabet, q
+0 
+∈ Q is the
+initial state, δ : Q → mov(A), is the transition function with
+mov(A) = {true, false, A, ¬A, q, q ∧ q
+′
+, q ∨ q
+′
+, 〈r〉q, [r]q |
+A ∈ Σ
+N 
+, q, q
+′ 
+∈ Q, r ∈ Σ
+E 
+} the set of moves of the automa-
+ton, and Ω : Q → 
+N is the priority function.
+Intuitively, the move q means that the automaton sends a copy
+of itself in state q to the element of the interpretation that it is
+currently processing, 〈r〉q means that a copy in state q is sent
+to an r-successor of the current element, and [r]q means that
+a copy in state q is sent to every r-successor.
+It will be convenient to use arbitrary modal formulas in
+negation normal form when specifying the transition func-
+tion of APTAs. The more restricted form required by Def-
+inition 13 can then be attained by introducing intermediate
+states. In subsequent constructions that involve APTAs, we
+will not describe those additional states explicitly. However,
+we will (silently) take them into account when stating size
+bounds for automata.
+In what follows, a Σ-labelled tree is a pair (T, ℓ) with T a
+tree and ℓ : T → Σ a node labelling function. A path π in a
+
+tree T is a subset of T such that ε ∈ π and for each x ∈ π
+that is not a leaf in T , π contains one son of x.
+Definition 14 (Run). Let (I, d
+0
+) be a pointed Σ
+N 
+∪ Σ
+E 
+-
+interpretation and A = (Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω) an APTA. A
+run of A on (I, d
+0
+) is a Q × ∆
+I 
+-labelled tree (T, ℓ) such that
+ℓ(ε) = (q
+0
+, d
+0
+) and for every x ∈ T with ℓ(x) = (q, d):
+• δ(q) 6 = false;
+• if δ(q) = A (δ(q) = ¬A), then d ∈ A
+I 
+(d /∈ A
+I 
+);
+• if δ(q) = q
+′ 
+∧ q
+′′
+, then there are sons y, y
+′ 
+of x with
+ℓ(y) = (q
+′
+, d) and ℓ(y
+′
+) = (q
+′′
+, d);
+• if δ(q) = q
+′ 
+∨ q
+′′
+, then there is a son y of x with ℓ(y) =
+(q
+′
+, d) or ℓ(y
+′
+) = (q
+′′
+, d);
+• if δ(q) = 〈r〉q
+′
+, then there is a (d, d
+′
+) ∈ r
+I 
+and a son y
+of x with ℓ(y) = (q
+′
+, d
+′
+);
+• if δ(q) = [r]q
+′ 
+and (d, d
+′
+) ∈ r
+I 
+, then there is a son y of
+x with ℓ(y) = (q
+′
+, d
+′
+).
+A run (T, ℓ) is accepting if for every path π of T , the maximal
+i ∈ 
+N with {x ∈ π | ℓ(x) = (q, d) with Ω(q) = i} infinite
+is even. We use L(A) to denote the language accepted by A,
+i.e., the set of pointed Σ
+N 
+∪ Σ
+E 
+-interpretations (I, d) such
+that there is an accepting run of A on (I, d).
+Using the fact that runs are always tree-shaped, it is easy to
+prove that the languages accepted by APTAs are closed un-
+der Σ
+N 
+∪ Σ
+E 
+-bisimulations. It is this property that makes
+this automaton model particularly useful for our purposes.
+APTAs can be complemented in polytime in the same way
+as other alternating tree automata, and for all APTAs A
+1
+and A
+2
+, one can construct in polytime an APTA that accepts
+L(A
+1
+) ∩ L(A
+2 
+). Wilke shows that the emptiness problem for
+APTAs is EXPTIME-complete [Wilke, 2001].
+We now show that uniform Σ-interpolants of ALC-TBoxes
+can be represented as APTAs, in the sense of the following
+theorem and of Theorem 6.
+Theorem 15. Let T be a TBox and Σ ⊆ sig(T ) a signa-
+ture. Then there exists an APTA A
+T ,Σ 
+= (Q, Σ ∩ N
+C
+, Σ ∩
+N
+R
+, q
+0
+, δ, Ω) with |Q| ∈ 2
+O(|T |) 
+such that L(A
+T ,Σ
+) consists
+of all pointed Σ-interpretations (I, d) with (I, d) |= ∃
+∼
+Σ 
+.T .
+A
+T ,Σ 
+can be constructed in time 2
+p(|T |)
+, p a polynomial.
+The construction of the automaton A
+T ,Σ 
+from Theorem 15
+resembles the construction of uniform interpolants in the
+μ-calculus using non-deterministic automata described in
+[D’Agostino and Hollenberg, 1998],
+ but is transferred to
+TBoxes and alternating automata.
+Fix a TBox T and a signature Σ and assume w.l.o.g. that
+T has the form {⊤ ⊑ C
+T 
+}, with C
+T 
+in negation normal
+form [Baader et al., 2003]. Recall the notion of a type in-
+troduced in Section 3. We use TP(T ) to denote the set
+of all types realized in some model of T , i.e., TP(T ) =
+{tp
+I 
+(d) | I model of T , d ∈ ∆
+I 
+}. Note that TP(T ) can be
+computed in time exponential in the size of T since concept
+satisfiability w.r.t. TBoxes is EXPTIME-complete in ALC
+[Baader
+ et al., 2003]. Given t, t
+′ 
+∈ TP(T ) and r ∈ Σ, we
+write t 
+r 
+t
+′ 
+if C ∈ t
+′ 
+implies ∃r.C ∈ t for all ∃r.C ∈ cl(T ).
+Now define the automaton A
+T ,Σ 
+:= (Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω),
+where
+Q = TP(T ) ⊎ {q
+0
+} Σ
+N 
+= Σ ∩ N
+C 
+Σ
+E 
+= Σ ∩ N
+R
+δ(q
+0
+) = 
+∨ 
+TP(T )
+δ(t) = 
+∧
+A∈t∩N
+C
+∩Σ
+A ∧ 
+∧
+A∈(N
+C
+∩Σ)\t
+¬A
+∧ 
+∧
+r∈Σ∩N
+R
+[r] 
+∨
+{t
+′ 
+∈ TP(T ) | t 
+r 
+t
+′
+}
+∧ 
+∧
+∃r.C∈t,r∈Σ
+〈r〉 
+∨
+{t
+′ 
+∈ TP(T ) | C ∈ t ∧ t 
+r 
+t
+′
+}
+Ω(q) = 0 for all q ∈ Q
+Here, the empty conjunction represents true and the empty
+disjunction represents false. The acceptance condition of the
+automaton is trivial, which (potentially) changes when we
+complement it subsequently. We prove in the appendix that
+this automaton satisfies the conditions in Theorem 15.
+We now develop a decision procedure for the existence of
+uniform interpolants by showing that the characterization of
+the existence of uniform interpolants provided by Theorem 12
+can be captured by APTAs, in the following sense.
+Theorem 16. Let T be a TBox, Σ ⊆ sig(T ) a signa-
+ture, and m ≥ 0. Then there is an APTA A
+T ,Σ,m 
+=
+(Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω) such that L(A) 6 = ∅ iff Condition (∗
+m
+)
+from Theorem 9 is satisfied. Moreover, |Q| ∈ O(2
+O(n) 
++
+log
+2 
+m) and |Σ
+N 
+|, |Σ
+E 
+| ∈ O(n + log m), where n = |T |.
+The size of A
+T ,Σ,m 
+is exponential in |T | and logarithmic
+in m. By Theorem 12, we can set m = 2
+2
+|T |
+, and thus the
+size of A
+T ,Σ,m 
+is exponential in |T |. Together with the EX-
+PTIME emptiness test for APTAs, we obtain a 2-EXPTIME
+decision procedure for the existence of uniform interpolants.
+We construct A
+T ,Σ,m 
+as an intersection of four APTAs, each
+ensuring one of the conditions of (∗
+m
+); building the automa-
+ton for Condition 2 involves complementation. The automa-
+ton A
+T ,Σ,m 
+runs over an extended alphabet that allows to en-
+code both of the interpretations I
+1 
+and I
+2 
+mentioned in (∗
+m
+),
+plus a ‘depth counter’ for enforcing Condition 1 of (∗
+m
+).
+A similar, but simpler construction can be used to reprove
+the 2-EXPTIME upper bound for deciding conservative exten-
+sions established in [Ghilardi et al., 2006]. The construction
+only depends on Theorem 8, but not on the material in Sec-
+tion 3 and is arguably more transparent than the original one.
+Theorem 17. Given TBoxes T and T 
+′
+, it can be decided in
+time 2
+p(|T |·2
+|T 
+′
+|
+) 
+whether T ∪ T 
+′ 
+is a conservative extension
+of T , for some polynomial p().
+A 2-EXPTIME lower bound was also established in
+[Ghilardi
+ et al., 2006], thus the upper bound stated in The-
+orem 17 is tight. This lower bound transfers to the existence
+of uniform interpolants: one can show that T 
+′ 
+= T ∪ {⊤ ⊑
+C} is a conservative extension of T iff there is a uniform
+sig(T ) ∪ {r}-interpolant of
+T
+0 
+= T ∪{¬C ⊑ A, A ⊑ ∃r.A}∪{∃s.A ⊑ A | s ∈ sig(T 
+′
+)},
+with r, A are fresh. This yields the main result of this section.
+
+Theorem 18. It is 2-EXPTIME-complete to decide, given a
+TBox T and a signature Σ ⊆ sig(T ), whether there exists a
+uniform Σ-interpolant of T .
+5 Computing Interpolants / Interpolant Size
+We show how to compute smaller uniform interpolants than
+the non-elementary T
+Σ,M
+2
+T 
++1 
+and establish a matching upper
+bound on their size. Let C be a concept and Σ ⊆ sig(C)
+a signature. A concept C
+′ 
+is called a concept uniform Σ-
+interpolant of C if sig(C) ⊆ Σ, ∅ |= C ⊑ C
+′
+, and ∅ |= C
+′ 
+⊑
+D for every concept D such that sig(D) ⊆ Σ and ∅ |= C ⊑
+D. The following result is proved in [ten Cate et al., 2006].
+Theorem 19. For every concept C and signature Σ ⊆ sig(C)
+one can effectively compute a concept uniform Σ-interpolant
+C
+′ 
+of C of at most exponential size in C.
+This result can be lifted to (TBox) uniform interpolants by
+‘internalization’ of the TBox. This is very similar to what is
+attempted in [Wang et al., 2010], but we use different bounds
+on the role depth of the internalization concepts. More specif-
+ically, let T = {⊤ ⊑ C
+T 
+} have a uniform Σ-interpolant and
+R denote the set of role names in T . For a concept C, define
+inductively
+∀R
+≤0
+.C = C, ∀R
+≤n+1
+.C = C ⊓ ⊓
+r∈R 
+∀r.∀R
+≤n
+.C
+It can be shown using Theorem 12 that for m = 2
+2
+|C
+T 
+|+1
++
+2
+|C
+T 
+| 
++ 2 and C a concept uniform Σ-interpolant of
+∀R
+≤m
+.C
+T 
+, the TBox T 
+′ 
+= {⊤ ⊑ C} is a uniform Σ-
+interpolant of T . A close inspection of the construction un-
+derlying the proof of Theorem 19 applied to ∀R
+≤m
+.C
+T 
+re-
+veals that rd(C) ≤ rd(∀R
+≤m
+.C
+T 
+) and that the size of C is
+at most triple exponential in |T |. This yields the following
+upper bound.
+Theorem 20. Let T be an ALC-TBox and Σ ⊆ sig(T ). If
+there is a uniform Σ-interpolant of T , then there is one of size
+at most 2
+2
+2
+p(|T |)
+, p a polynomial.
+A matching lower bound on the size of uniform interpolants
+can be obtained by transferring a lower bound on the size of
+so-called witness concepts for (non-)conservative extensions
+established in [Ghilardi et al., 2006]:
+Theorem 21. There exists a signature Σ of cardinality 4 and
+a family of TBoxes (T
+n
+)
+n>0 
+such that, for all n > 0,
+(i) |T
+n
+| ∈ O(n
+2
+) and
+(ii) every uniform Σ-interpolant {⊤ ⊑ C
+T 
+} for T
+n 
+is of size
+at least 2
+(2
+n
+·2
+2
+n 
+)−2
+.
+6 Conclusions
+We view the characterizations, tools, and results obtained in
+this paper as a general foundation for working with uniform
+interpolants in expressive DLs. In fact, we believe that the es-
+tablished framework can be extended to other expressive DLs
+such as ALC extended with number restrictions and/or in-
+verse roles without too many hassles: the main modifications
+required should be a suitable modification of the notion of
+bisimulation and (at least in the case of number restrictions)
+a corresponding extension of the automata model. Other ex-
+tensions, such as with nominals, require more efforts.
+In concrete applications, what to do when the desired uni-
+form Σ-interpolant does not exist? In applications such as
+ontology re-use and ontology summary, one option is to ex-
+tend the signature Σ, preferably in a minimal way, and then to
+use the interpolant for the extended signature. We believe that
+Theorem 9 can be helpful to investigate this further, loosely
+in the spirit of Example 11. In applications such as predi-
+cate hiding, an extension of Σ might not be acceptable. It
+is then possible to resort to a more expressive DL in which
+uniform interpolants always exist. In fact, Theorem 15 and
+the fact that APTAs have the same expressive power as the μ-
+calculus [Wilke, 2001] point the way towards the extension
+of ALC with fixpoint operators.
+Acknowledgments. This work was supported by the DFG
+SFB/TR 8 “Spatial Cognition”.
+References
+[Baader
+ et al., 2003] F. Baader, D. Calvanese, D. McGuiness,
+D. Nardi, and P. Patel-Schneider. The Description Logic Hand-
+book. Cambridge University Press, 2003.
+[D’Agostino and Hollenberg, 1998] G. D’Agostino and M. Hollen-
+berg. Uniform interpolation, automata and the modal μ-calculus.
+In AiML, Vol. 1, pages 73–84. CSLI Publications, 1998.
+[Eiter
+ et al., 2006] T. Eiter, G. Ianni, R. Schindlauer, H. Tompits,
+and K. Wang. Forgetting in managing rules and ontologies. In
+Web Intelligence, pages 411–419, 2006.
+[French, 2006] T. French.
+ Bisimulation quantifiers for modal log-
+ics. PhD thesis, University of Western Australia, 2006.
+[Ghilardi
+ et al., 2006] S. Ghilardi, C. Lutz, and F. Wolter. Did I
+damage my ontology? A case for conservative extensions in DL.
+In Proc. of KR06, pages 187–197. AAAI Press, 2006.
+[Goranko and Otto, 2007] V. Goranko and M. Otto. Model theory
+of modal logic. In Handbook of Modal Logic. Elsevier, 2007.
+[Grau and Motik, 2010] B. Cuenca Grau and B. Motik. Pushing the
+limits of reasoning over ontologies with hidden content. In Proc.
+of KR10, AAAI Press, 2010.
+[Herzig and Mengin, 2008] A. Herzig and J. Mengin. Uniform in-
+terpolation by resolution in modal logic. In Proc. of JELIA08,
+vol. 5293 of LNCS, pages 219–231. Springer, 2008.
+[Konev
+ et al., 2009] B. Konev, D. Walther, and F. Wolter. Forget-
+ting and uniform interpolation in large-scale description logic ter-
+minologies. In Proc. of IJCAI09, pages 830–835, 2009.
+[Kontchakov
+ et al., 2010] R. Kontchakov, F. Wolter, and M. Za-
+kharyaschev. Logic-based ontology comparison and module ex-
+traction, with an application to DL-Lite. Artificial Intelligence,
+174(15):1093–1141, 2010.
+[Lang
+ et al., 2003] J. Lang, P. Liberatore, and P. Marquis. Proposi-
+tional independence: formula-variable independence and forget-
+ting. J. of Artificial Intelligence Research, 18:391–443, 2003.
+[Reiter and Lin, 1994] R. Reiter and F. Lin. Forget it!
+ In Proc. of
+AAAI Fall Symposium on Relevance, pages 154–159, 1994.
+[ten Cate
+ et al., 2006] B. ten Cate, W. Conradie, M. Marx, and
+Y. Venema. Definitorially complete description logics. In Proc.
+of KR06, pages 79–89. AAAI Press, 2006.
+
+[Visser, 1996] A. Visser. Uniform interpolation and layered bisim-
+ulation. In Proc. of G¨odel96, vol.˜6 of LNL, pages 139–164.
+Springer Verlag, 1996.
+[Wang
+ et al., 2008] K. Wang, Z. Wang, R.W. Topor, J.Z. Pan, and
+G. Antoniou. Concept and role forgetting in ALC ontologies. In
+Proc. of ISWC09, vol. 5823 of LNCS, pages 666–681. Springer,
+2009.
+[Wang
+ et al., 2009b] Z. Wang, K. Wang, R.W. Topor, J.Z. Pan, and
+G. Antoniou. Uniform interpolation for ALC revisited. In Proc.
+of ACAI09, vol. 5866 of LNCS, pages 528–537. Springer, 2009.
+[Wang
+ et al., 2010] Z. Wang, K. Wang, R. W. Topor, and X. Zhang.
+Tableau-based forgetting in ALC ontologies. In Proc. of ECAI10,
+pages 47–52, IOS Press, 2010.
+[Wilke, 2001] T. Wilke.
+ Alternating tree automata, parity games,
+and modal μ-calculus. Bulletin of the Belg. Math. Soc, 8(2), 2001.
+
+A Proofs for Section 2
+Proof sketch for Example 3 (ii) Recall that T
+2 
+= {A ≡
+B ⊓ ∃r.B} and Σ
+2 
+= {A, r}. We show that T 
+′
+2 
+= {A ⊑
+∃r.(A ⊔ ¬∃r.A)} is a uniform Σ
+2
+-interpolant of T
+2
+. To this
+end, we prove the criterion of Theorem 6.
+Let I be a model of A ⊑ ∃r.(A ⊔ ¬∃r.A). Then every
+(I, d), d ∈ ∆
+I 
+, is bisimilar to a tree-interpretation (J , ρ
+J 
+)
+that is a model of A ⊑ ∃r.(A ⊔ ¬∃r.A). We define a new
+interpretation J 
+′ 
+that coincides with J except that B is in-
+terpreted as follows: for every e ∈ ∆
+J 
+with e ∈ A
+J 
+let
+e ∈ B
+J 
+′
+and, if there does not exist an r-successor of e in
+A
+J 
+, then take an r-successor e
+′ 
+of e with e
+′ 
+6
+ 
+∈ (∃r.A)
+J 
+and
+let e
+′ 
+∈ B
+J 
+′
+as well. Such an e
+′ 
+exists since J is a model of
+A ⊑ ∃r.(A ⊔ ¬∃r.A). It is readily checked that J 
+′ 
+is a model
+of T
+2
+. Thus, for all d ∈ ∆
+I 
+, (I, d) |= ∃
+∼
+Σ
+2
+.T
+2
+.
+Conversely, let (I, d) |= ∃
+∼
+Σ
+2
+.T
+2
+, for all d ∈ ∆
+I 
+. Let d ∈
+A
+I 
+and assume d 6 ∈ ∃r.(A ⊔ ¬∃r.A). Then, no r-successor
+of d is in A
+I 
+and all r-successors of d have an r-successor
+in A
+I 
+. Let (I, d) ∼
+Σ
+2 
+(J , d
+′
+) with J a model of T
+2
+. Then
+d
+′ 
+∈ A
+J 
+, no r-successor of d
+′ 
+is in A
+J 
+, and all r-successors
+of d
+′ 
+have an r-successor in A
+J 
+. We have d
+′ 
+∈ (B ⊓ ∃r.B)
+J
+and so d
+′ 
+∈ B
+J 
+and there exists an r-successor d
+′′ 
+of d
+′ 
+such
+that d
+′′ 
+∈ B
+J 
+. Since d
+′′ 
+6
+ 
+∈ A
+J 
+, there does not exist an r-
+successor of d
+′′ 
+that is in B
+J 
+. But then no r-successor of d
+′′
+is in A
+J 
+and we have derived a contradiction.
+To prove Theorem 6 in its full generality, we will rely
+on the automata-theoretic machinery introduced in Section 4.
+For now, we only establish a modified version where “for all
+interpretation I” is replaced with “for all interpretations I of
+finite outdegree”.
+Theorem 6 (Modified Version) Let T be a TBox and Σ ⊆
+sig(T ). A Σ-TBox T
+Σ 
+is a uniform Σ-interpolant of T iff for
+all interpretations I of finite outdegree,
+I |= T
+Σ 
+⇔ for all d ∈ ∆
+I 
+, (I, d) |= ∃
+∼
+Σ 
+.T . (∗)
+Proof. “if”. Assume that (∗) is satisfied for all interpreta-
+tions I of finite outdegree. We have to show that for all Σ-
+inclusions C ⊑ D,
+T
+Σ 
+|= C ⊑ D iff T |= C ⊑ D.
+Let sig(C ⊑ D) ⊆ Σ and assume T
+Σ 
+6
+ 
+|= C ⊑ D. Then
+C ⊓ ¬D is satisfiable w.r.t. T
+Σ
+, i.e., there is a pointed model
+(I, d) of T
+Σ 
+with finite outdegree and d ∈ (C ⊓ ¬D)
+I 
+. By
+(∗), there is thus a pointed model (J , e) of T with (I, d) ∼
+Σ
+(J , e). Together with d ∈ (C ⊓ ¬D)
+I 
+, the latter implies
+e ∈ (C⊓¬D)
+J 
+. Thus, C⊓¬D is satisfiable w.r.t. T , implying
+T 6 |= C ⊑ D. Conversely, let T 6 |= C ⊑ D. Then there is
+a pointed model (I, d) of T with finite outdegree and d ∈
+(C ⊓ ¬D)
+I 
+. Trivially, I satisfies the right-hand side of (∗),
+whence I |= T
+Σ 
+and we are done.
+For the “only if ” direction, we first need a preliminary. An
+interpretation I is modally saturated iff it satisfies the fol-
+lowing condition, for all r ∈ N
+R
+: if d ∈ ∆
+I 
+and Γ is a
+(potentially infinite) set of concepts such that, for all finite
+Ψ ⊆ Γ, there is a d
+′ 
+with (d, d
+′
+) ∈ r
+I 
+and d
+′ 
+∈ Ψ
+I 
+, then
+there is an e with (d, e) ∈ r
+I 
+and e ∈ Γ
+I 
+. The most im-
+portant facts about modally saturated interpretations we need
+here are (i) every (finite) or infinite set of concepts that is sat-
+isfiable w.r.t. a TBox T is satisfiable in a modally saturated
+model of T ; (ii) every inte rpretation with finite outdegree is
+modally saturated; and (iii) Point 2 of Theorem 5 can be gen-
+eralized from interpretations of finite outdegree to modally
+saturated interpretations [Goranko and Otto, 2007].
+“only if”. Assume that T
+Σ 
+is a uniform Σ-interpolant of
+T . First assume that I is an interpretation that satisfies the
+right-hand side of (∗). By Point 1 of Theorem 5, I |= T and
+since T |= T
+Σ
+, also I |= T
+Σ
+. Now assume that I is a model
+of T
+Σ 
+of finite outdegree and let d ∈ ∆
+I 
+. Define Γ to be the
+set of all Σ-concepts C with d ∈ C
+I 
+. Clearly, every finite
+subset Γ
+′ 
+⊆ Γ is satisfiable w.r.t. T
+Σ
+. Since T
+Σ 
+is a uniform
+Σ-interpolant of T , every such Γ
+′ 
+is also satisfiable w.r.t. T
+(since T
+Σ 
+6
+ 
+|= ⊤ ⊑ ¬ ⊓Γ
+′ 
+implies T 6 |= ⊤ ⊑ ¬ ⊓Γ
+′
+). By
+compactness of ALC, Γ is satisfiable w.r.t. T . By (i), there
+thus exists a modally saturated pointed model (J , e) of T
+such that e ∈ Γ
+J 
+. Since d ∈ Γ
+I 
+and e ∈ Γ
+J 
+(and since,
+by definition, Γ contains each Σ-concept or its negation), we
+have d ∈ C
+I 
+iff e ∈ C
+J 
+for all ALC-concepts C over Σ. By
+(ii) and (iii), this yields I ∼
+Σ 
+J and we are done. 
+❏
+B Proofs for Section 3
+For a tree interpretation I and d ∈ ∆
+I 
+we denote by I(d) the
+tree interpretation induced by the subtree generated by d in I.
+Besides of ALC
+Σ
+-equivalence, we now also require a char-
+acterization of ALC
+Σ
+-equivalence for concepts of roles depth
+bounded by some m.
+Two pointed interpretations are ALC
+Σ
+-m-equivalent, in
+symbols (I
+1
+, d
+1
+) ≡
+m
+Σ 
+(I
+2
+, d
+2
+), if, and only if, for all Σ-
+concepts C with rd(C) ≤ m, d
+1 
+∈ C
+I
+1 
+iff d
+2 
+∈ C
+I
+2 
+.
+The corresponding model-theoretic notion is that of m-
+bisimilarity, which is defined inductively as follows: (I
+1
+, d
+1
+)
+and (I
+2
+, d
+2
+) are
+• (Σ, 0)-bisimilar, in symbols (I
+1
+, d
+1
+) ∼
+0
+Σ 
+(I
+2
+, d
+2
+), if
+d
+1 
+∈ A
+I
+1 
+iff d
+2 
+∈ A
+I
+2 
+for all A ∈ Σ ∩ N
+C
+.
+• (Σ, n+1)-bisimilar, in symbols (I
+1
+, d
+1
+) ∼
+n+1
+Σ 
+(I
+2
+, d
+2
+),
+if (I
+1
+, d
+1
+) ∼
+0
+Σ 
+(I
+2
+, d
+2
+) and
+– for all (d
+1
+, e
+1
+) ∈ r
+I
+1 
+there exists e
+2 
+∈ ∆
+I
+2 
+such
+that (d
+2
+, e
+2
+) ∈ r
+I
+2 
+and (I
+1
+, e
+1
+) ∼
+n
+Σ 
+(I
+2
+, e
+2
+), for all
+r ∈ Σ;
+– for all (d
+2
+, e
+2
+) ∈ r
+I
+2 
+there exists e
+1 
+∈ ∆
+I
+1 
+such
+that (d
+1
+, e
+1
+) ∈ r
+I
+1 
+and (I
+1
+, e
+1
+) ∼
+n
+Σ 
+(I
+2
+, e
+2
+), for all
+r ∈ Σ.
+The following characterization is straightforward to prove
+and can be found in [Goranko and Otto, 2007].
+Lemma 22. For all pointed interpretations (I
+1
+, d
+1
+) and
+(I
+2
+, d
+2
+), all finite signatures Σ, and all m ≥ 0: (I
+1
+, d
+1
+) ≡
+m
+Σ
+(I
+2
+, d
+2
+) if, and only if, (I
+1
+, d
+1
+) ∼
+m
+Σ 
+(I
+2
+, d
+2
+).
+Lemma 23. Let (I
+1
+, d
+1
+) and (I
+2
+, d
+2
+) be pointed Σ-
+interpretations such that (I
+1
+, d
+1
+) ∼
+m
+Σ 
+(I
+2
+, d
+2
+). Then there
+exist Σ-tree interpretations J
+1 
+and J
+2 
+such that
+• (J
+1
+, ρ
+J
+1 
+) ∼
+Σ 
+(I
+1
+, d
+1
+);
+• (J
+2
+, ρ
+J
+2 
+) ∼
+Σ 
+(I
+2
+, d
+2
+);
+
+• J 
+≤m
+1 
+= J 
+≤m
+2 
+.
+Moreover, if I
+1 
+and I
+2 
+have finite outdegree, then one can
+find such J
+1 
+and J
+2 
+that have finite outdegree.
+Proof. Assume (I
+1
+, d
+1
+) and (I
+2
+, d
+2
+) are given. For j = 1, 2,
+we define J
+j 
+as follows. The domain ∆
+J
+j 
+consists of all
+words
+v
+0
+r
+0
+v
+1
+r
+1 
+· · · v
+n
+such that
+• v
+0 
+= (d
+1
+, d
+2
+);
+• for all i ≤ m there are e
+i
+, f
+i 
+such that v
+i 
+= (e
+i
+, f
+i
+) and
+(I
+1
+, e
+i
+) ∼
+m−i
+Σ 
+(I
+2
+, f
+i
+);
+• for all i < m: if v
+i 
+= (e
+i
+, f
+i
+) and v
+i+1 
+= (e
+i+1
+, f
+i+1
+),
+then (e
+i
+, e
+i+1
+) ∈ r
+I
+1
+i 
+and (f
+i
+, f
+i+1
+) ∈ r
+I
+2
+i 
+;
+• for all i > m: v
+i 
+∈ ∆
+J
+j 
+;
+• for all v
+m 
+= (e
+m
+, f
+m
+): if j = 1 then (e
+m
+, v
+m+1
+) ∈ r
+I
+1
+m 
+;
+and if j = 2 then (f
+m
+, v
+m+1
+) ∈ r
+I
+2
+m 
+;
+• for all i > m: (v
+i
+, v
+i+1
+) ∈ r
+J
+j
+i 
+.
+For all concept names A, we set
+A
+J
+j 
+= {v
+0 
+· · · v
+n 
+∈ ∆
+J
+1 
+| n > m, v
+n 
+∈ A
+I
+j 
+} ∪
+{(e
+0
+, f
+0
+) · · · (e
+n
+, f
+n
+) ∈ ∆
+J
+1 
+| n ≤ m, e
+n 
+∈ A
+I
+1 
+},
+and for all role names r, we define
+r
+J
+j 
+= {(w, wrv) | w, wrv ∈ ∆
+J
+j 
+, v ∈ (∆
+I
+j 
+∪ ∆
+I
+1 
+× ∆
+I
+2 
+)}
+It is straightforward to prove that
+S
+1 
+= {(e, w(e, f ) | e ∈ ∆
+I
+1 
+, w(e, f ) ∈ ∆
+J
+1 
+} ∪
+{(e, we) | e ∈ ∆
+I
+1 
+, we ∈ ∆
+J
+1 
+}
+is a Σ-bisimulation between (I
+1
+, ρ
+I
+1 
+) and (J
+1
+, ρ
+J
+1 
+). A Σ-
+bisimulation S
+2 
+between (I
+2
+, ρ
+I
+2 
+) and (J
+2
+, ρ
+J
+2 
+) can be con-
+structed in the same way. Clearly, J 
+≤m
+1 
+= J 
+≤m
+2 
+. ❏
+Theorem 9. Let T be a TBox, Σ ⊆ sig(T ) a signature, and
+m ≥ 0. Then T
+Σ,m 
+is not a uniform Σ-interpolant of T iff
+(∗
+m
+) there exist two Σ-tree interpretations, I
+1 
+and I
+2
+, of finite
+outdegree such that
+1. I
+≤m
+1 
+= I
+≤m
+2 
+;
+2. (I
+1
+, ρ
+I
+1 
+) |= ∃
+∼
+Σ 
+.T ;
+3. (I
+2
+, ρ
+I
+2 
+) 6 |= ∃
+∼
+Σ 
+.T ;
+4. For all sons d of ρ
+I
+2 
+: (I
+2
+, d) |= ∃
+∼
+Σ 
+.T .
+Proof. Assume first that T
+Σ,m 
+is not a uniform Σ-
+interpolant of T . We show (∗
+m
+). There exists m
+′ 
+≥ m such
+that T
+Σ,m
+′ 
+6
+ 
+|= T
+Σ,m
+′ 
++1
+. There exists a Σ-tree interpretation
+I of finite outdegree such that I |= T
+Σ,m
+′ 
+and ρ
+I 
+6
+ 
+∈ C
+I 
+for
+some C with ⊤ ⊑ C ∈ T
+Σ,m
+′ 
++1
+.
+As I |= T
+Σ,m
+′ 
+, the concept
+D = ⊓
+E∈C
+m
+′
+f 
+(Σ),ρ
+I 
+∈E
+I
+E
+is satisfiable w.r.t. T . There exists a Σ-tree interpreta-
+tion J of finite outdegree that is a model of T such that
+(I, ρ
+I 
+) ≡
+m
+′
+Σ 
+(J , ρ
+J 
+). By Lemma 22, we have (I, ρ
+I 
+) ∼
+m
+′
+Σ
+(J , ρ
+J 
+). By Lemma 23, and closure under composition of
+(m)-bisimulations, we can assume that J is a Σ-tree interpre-
+tation of finite outdegree with
+• I
+≤m
+′
+= J 
+≤m
+′
+.
+• (J , ρ
+J 
+) |= ∃
+∼
+Σ 
+.T .
+• I |= T
+Σ,m
+′ 
+.
+• ρ
+I 
+6
+ 
+∈ C
+I 
+for some (⊤ ⊑ C) ∈ T
+Σ,m
+′
++1
+.
+For every son d of ρ
+I 
+, as I(d) is a model of T
+Σ,m
+′ 
+we can
+argue as above and find a Σ-tree interpretation K
+d 
+of finite
+outdegree such that
+(I(d), d) ∼
+m
+′
+Σ 
+(K
+d
+, ρ
+K
+d 
+) |= ∃
+∼
+Σ 
+.T .
+We have
+(J (d), d) ∼
+Σ
+m
+′
+−1 
+(K
+d
+, ρ
+K
+d 
+).
+Thus, by Lemma 23, we find Σ-tree interpretations J
+d 
+and
+M
+d 
+of finite outdegree such that
+• (J
+d
+, ρ
+J
+d 
+) ∼
+Σ 
+(J (d), d);
+• (K
+d
+, ρ
+K
+d 
+) ∼
+Σ 
+(M
+d
+, ρ
+M
+d 
+);
+• J 
+≤m
+′
+−1
+d 
+= M
+≤m
+′
+−1
+d 
+.
+Now define I
+1 
+by replacing, for every son d of ρ
+J 
+, J (d)
+by J
+d 
+in J . Define I
+2 
+by replacing, for every son d of ρ
+I 
+,
+I(d) by M
+d 
+in I. It is readily checked that I
+1 
+and I
+2 
+are as
+required:
+• I
+≤m
+1 
+= I
+≤m
+2 
+: since m
+′ 
+≥ m it is sufficient to show
+I
+≤m
+′
+1 
+= I
+≤m
+′
+2 
+. But since I
+≤1 
+= J 
+≤1 
+this follows
+from J 
+≤m
+′
+−1
+d 
+= M
+≤m
+′
+−1
+d 
+for every son d of ρ
+I 
+.
+• (I
+1
+, ρ
+I
+1 
+) |= ∃
+∼
+Σ 
+.T follows from (J , ρ
+J 
+) |= ∃
+∼
+Σ 
+.T and
+(I
+1
+, ρ
+I
+1 
+) ∼
+Σ 
+(J , ρ
+J 
+).
+• (I
+2
+, ρ
+I
+2 
+) 6 |= ∃
+∼
+Σ 
+.T follows if ρ
+I
+2 
+6
+ 
+∈ C
+I
+2 
+for some Σ-
+concept C such that T |= ⊤ ⊑ C. By construction,
+there exists C ∈ C
+m
+′
++1
+f 
+(Σ) such that ρ
+I 
+6
+ 
+∈ C
+I 
+and
+(⊤ ⊑ C) ∈ T
+Σ,m
+′
++1
+. Thus, by Lemma 22, it is suf-
+ficient to show (I
+2
+, ρ
+I
+2 
+) ∼
+m
+′
++1
+Σ 
+(I, ρ
+I 
+). This follows if
+(I(d), d) ∼
+m
+′
+Σ 
+(M
+d
+, ρ
+M
+d 
+), for every son d of ρ
+I 
+. But
+this follows from
+(I(d), d) ∼
+m
+′
+Σ 
+(K
+d
+, ρ
+K
+d 
+) ∼
+Σ 
+(M
+d
+, ρ
+M
+d 
+).
+• For all sons d of ρ
+I
+2 
+: (I
+2
+, d) |= ∃
+∼
+Σ 
+.T . This follows
+from
+(I
+2
+(d), d) = (M
+d
+, ρ
+M
+d 
+) ∼
+Σ 
+(K
+d
+, ρ
+K
+d 
+) |= ∃
+∼
+Σ 
+.T .
+Now assume that I
+1 
+and I
+2 
+satisfy (∗
+m
+). Then I
+2 
+is a model
+of T
+Σ,m
+. For assume this is not the case. Then d 6 ∈ C
+I
+2 
+for
+some C with ⊤ ⊑ C ∈ T
+Σ,m
+. If d = ρ
+I
+2 
+, then d 6 ∈ C
+I
+1
+because of Point 1. This contradicts I
+1 
+|= ∃
+∼
+Σ 
+.T . If d 6 = ρ
+I
+2 
+,
+then d ∈ I(d
+′
+) for some son d
+′ 
+of ρ
+I
+2 
+. Hence d 6 ∈ C
+I(d
+′
+)
+,
+which contradicts Point 4.
+
+Now assume that T
+Σ,m 
+is a uniform Σ-interpolant of T .
+As I
+2 
+is a model of T
+Σ,m 
+and has finite outdegree, we obtain
+from the modified version of Theorem 6 proved above that
+(I
+2
+, ρ
+I
+2 
+) |= ∃
+∼
+Σ 
+.T , which contradicts Point 3. ❏
+We show Example 3 (iv): for T
+4 
+consisting of
+1. A ⊑ ∃r.B;
+2. A
+0 
+⊑ ∃r.(A
+1 
+⊓ B);
+3. E ≡ A
+1 
+⊓ B ⊓ ∃r.(A
+2 
+⊓ B)};
+and Σ
+4 
+= {A, r, A
+0
+, A
+1
+, E}, there is no uniform Σ
+4
+-
+interpolant of T
+4
+.
+Proof. It is sufficient to show (∗
+m
+) for all m > 0. Let
+I
+1 
+= ({0, . . . , m + 1, (a, 2), . . . , (a, m + 1)}, ·
+I
+1 
+), where
+A
+I
+1 
+= {1, . . . , m}
+E
+I
+1 
+= ∅
+r
+I
+1 
+= {(i, i + 1) | 0 ≤ i ≤ m} ∪
+{(i, (a, i + 1)) | 1 ≤ i ≤ m}
+A
+I
+1
+1 
+= {1, . . . , m + 1}
+A
+I
+1
+2 
+= {(a, 2), . . . , (a, m + 1)}
+A
+I
+1
+0 
+= {0}
+Then (I
+1
+, 0) |= ∃
+∼
+Σ
+4
+.T
+4 
+because the expansion of I
+1 
+by
+B
+I
+1 
+= {1, . . . , m + 1} is a model of T
+4
+.
+Define I
+2 
+as the restriction of I
+1 
+to ∆
+I
+1 
+\ {m + 1}. By
+definition, I
+≤m
+1 
+= I
+≤m
+2 
+,
+Claim 1. (I
+2
+, 0) 6 |= ∃
+∼
+Σ
+4
+.T
+4
+.
+Assume (I
+2
+, 0) |= ∃
+∼
+Σ
+4
+T
+4
+. Take (I
+2
+, 0) ∼
+Σ 
+(J , 0
+′
+) with J
+a model of T
+4
+. Let S be the Σ-bisimulation with (0, 0
+′
+) ∈ S.
+By inclusion (2.) there exists 1
+′ 
+with (1, 1
+′
+) ∈ S such that
+1
+′ 
+∈ (¬E ⊓ A ⊓ A
+1 
+⊓ B)
+J 
+. By inclusion (1.) there exists
+an r-successor 2
+′ 
+of 1
+′ 
+that is in B
+J 
+. We have (2, 2
+′
+) ∈ S or
+((a, 2), 2
+′
+) ∈ S. But ((a, 2), 2
+′
+) 6 ∈ S because otherwise 2
+′ 
+∈
+(A
+2 
+⊓ B)
+J 
+which, since 1
+′ 
+∈ (A
+1 
+⊓ B)
+J 
+, would imply, by
+inclusion (3.), that 1
+′ 
+∈ E
+J 
+, a contradiction. Thus, (2, 2
+′
+) ∈
+S and so 2
+′ 
+∈ (¬E ⊓ A ⊓ A
+1 
+⊓ B)
+J 
+. One can now show in
+same way by induction that there is a m
+′ 
+with (m, m
+′
+) ∈ S
+such that m
+′ 
+∈ (¬E ⊓ A ⊓ A
+1 
+⊓ B)
+J 
+. All r-successors
+of m
+′ 
+are in A
+J
+2 
+since all r-successors of m are in A
+J
+2 
+. By
+inclusions (2.) and (3.) and since m
+′ 
+6
+ 
+∈ E
+J 
+this leads to a
+contradiction.
+As 1 is the only r-successor of 0 in I
+2
+, it remains to
+show that (I
+2
+, 1) |= ∃
+∼
+Σ
+4
+.T
+4
+. Let I
+′
+2 
+be the restriction of
+I
+2 
+to ∆
+I
+2 
+\ {0}. Then (I
+2
+, 1) |= ∃
+∼
+Σ
+4
+.T
+4 
+follows from
+the observation that the expansion of I
+′
+2 
+by setting B
+I
+′
+2 
+=
+{(a, 2), . . . , (a, m + 1)} is a model of T
+4
+. ❏
+In a tree interpretation I, we set dist(ρ
+I 
+, d) = k and say that
+the depth of d in I is k iff d can be reached from ρ
+I 
+in exactly
+k steps.
+Example 11 Let T be a TBox and Σ a signature such that
+sig(T ) \ Σ consists of stratified concept names only, i.e., we
+want to forget a set of stratified concept names. Then the ex-
+istence of a uniform Σ-interpolant of T is guaranteed; more-
+over, T
+Σ,m 
+is such an interpolant, where m = max{rd(C) |
+C ∈ conc(T )}.
+Proof. Assume I
+1
+, I
+2 
+satisfy (∗
+m
+). There exists a tree-
+interpretation J
+1 
+that is a model of T such that (I
+1
+, ρ
+I
+1 
+) ∼
+Σ
+(J
+1
+, ρ
+J
+1 
+), and for every r-successor d
+r 
+of ρ
+I
+2 
+there exists a
+tree-interpretation J
+d
+r 
+that is a model of T with (I
+2
+, d
+r 
+) ∼
+Σ
+(J
+d
+r 
+, ρ
+d
+r 
+). We may assume that I
+1 
+is the Σ-reduct of J
+1
+and that every I
+2
+(d
+r 
+) coincides with the Σ-reduct of J
+d
+r 
+.
+Now expand I
+2 
+to an interpretation J
+2 
+as follows: for every
+B ∈ sig(T ) \ Σ of level k ≤ m set
+B
+J
+2 
+= {d | d ∈ B
+J
+1 
+∧ dist(ρ
+I
+2 
+, d) = k} ∪
+{d | d ∈ B
+J
+dr
+ 
+∧ dist(ρ
+I
+2 
+, d) 6 = k}.
+We show that J
+2 
+is a model of T ; and have derived a con-
+tradiction as I
+2 
+6
+ 
+|= ∃
+∼
+Σ 
+.T . Let C ⊑ D ∈ T and assume that
+d ∈ C
+J
+2 
+\ D
+J
+2 
+. Let dist(ρ
+J
+2 
+, d) = l. If l = 0, then d ∈ X
+J
+2
+iff d ∈ X
+I
+1 
+for all concepts X in T , by the definition of the
+expansion. Thus, d ∈ C
+I
+1 
+\ D
+I
+1 
+which contradicts that I
+1
+is a model of T . If l > 0, then d is in the domain of some
+I
+2
+(d
+r 
+). Then d ∈ X
+J
+2 
+iff d ∈ X
+J
+dr
+ 
+for all concepts X in T ,
+by the definition of the expansion. Thus, d ∈ C
+J
+dr
+ 
+\ D
+J
+dr
+which contradicts that J
+d
+r 
+is a model of T . ❏
+Fix a TBox T and Σ ⊆ sig(T ). Set (I
+1
+, d
+1
+) ∼
+e 
+(I
+2
+, d
+2
+)
+iff Ext
+I
+1 
+(d
+1
+) = Ext
+I
+2 
+(d
+2
+). Note that the number of ∼
+e
+-
+equivalence classes is bounded by M
+T 
+.
+Lemma 24. Let I be a tree interpretation and d ∈ ∆
+I 
+. As-
+sume (I(d), d) ∼
+e 
+(J , ρ
+J 
+) for a tree interpretation J . Re-
+place I(d) by J in I and denote the resulting tree interpre-
+tation by K. Then I |= ∃
+∼
+Σ 
+.T if, and only if, K |= ∃
+∼
+Σ 
+.T .
+Proof. Let I, d, J , and K be as in the formulation of
+Lemma 24. Assume I |= ∃
+∼
+Σ 
+.T . There exists a tree-
+interpretation I
+′ 
+that is a model of T such that (I, ρ
+I 
+) ∼
+Σ
+(I
+′
+, ρ
+I
+′
+). We may assume that there is a Σ-bisimulation
+S between (I, ρ
+I 
+) and (I
+′
+, ρ
+I
+′
+) such that S
+− 
+is an injec-
+tive relation and such that (e, e
+′
+) ∈ S implies that e is
+reached from ρ
+I 
+along the same path as e
+′ 
+from ρ
+I
+′
+. Let
+S(d) = {d
+′ 
+| (d, d
+′
+) ∈ S}. Consider, for every d
+′ 
+∈ S(d), a
+tree-interpretation K
+d
+′ 
+satisfying T such that
+• tp
+I
+′
+,T 
+(d
+′
+) = tp
+K
+d
+′ 
+,T 
+(ρ
+K
+d
+′ 
+);
+• (J , ρ
+J 
+) ∼
+Σ 
+(K
+d
+′ 
+, ρ
+K
+d
+′ 
+).
+Such interpretations K
+d
+′ 
+exist by the definition of the equiva-
+lence relation ∼
+e
+. Now replace, in I
+′ 
+and for all d
+′ 
+∈ S(d),
+the tree interpretation I
+′
+(d
+′
+) by K
+d
+′ 
+, and denote the resulting
+interpretation by K
+′
+. K
+′ 
+is a model of T since tp
+I
+′
+,T 
+(d
+′
+) =
+tp
+K
+d
+′ 
+,T 
+(ρ
+K
+d 
+), I
+′ 
+is a model of T and all K
+d
+′ 
+are models of
+T . It remains to show that (K, ρ
+K
+) ∼
+Σ 
+(K
+′
+, ρ
+K
+′
+). Take for
+every d
+′ 
+∈ S(d) a Σ-bisimulation S
+d
+′ 
+between (J , ρ
+J 
+) and
+(K
+d
+′ 
+, ρ
+K
+d
+′ 
+). Let S
+′ 
+be the restriction of S to
+(∆
+I 
+\ ∆
+I(d)
+) × (∆
+I
+′
+\ ( 
+⋃
+d
+′
+∈S(d)
+∆
+I
+′
+(d
+′
+)
+))
+It is not difficult to show that S
+′ 
+∪
+⋃
+d
+′
+∈S(d) 
+S
+d
+′ 
+is the required
+Σ-bisimulation between (K, ρ
+J 
+) and (K
+′
+, ρ
+K
+). ❏
+
+Theorem 12. Let T be a TBox and Σ ⊆ sig(T ). Then there
+does not exist a uniform Σ-interpolant of T iff (∗
+M
+2
+T 
++1
+) from
+Theorem 9 holds, where M
+T 
+:= 2
+2
+|T |
+.
+Proof. By Theorem 9, it is sufficient to prove that (∗
+M
+2
+T 
++1
+)
+implies (∗
+m
+) for all m ≥ M 
+2
+T 
++ 1. Take Σ-tree interpre-
+tations I
+1 
+and I
+2 
+satisfying (∗
+m
+) of Theorem 9 for some
+m ≥ M 
+2
+T 
++ 1. We show that there exist Σ-tree interpretations
+J
+1 
+and J
+2 
+satisfying (∗
+m+1
+) of Theorem 9. The implication
+then follows by induction.
+Let D be the set of d ∈ ∆
+I
+1 
+with dist(ρ
+I
+1 
+, d) = m such
+that I
+1
+(d)
+≤1 
+6
+ 
+= I
+2
+(d)
+≤1 
+(i.e., the restrictions of I
+1 
+to {d
+′ 
+|
+d
+′ 
+son of d in I
+1
+} and I
+2 
+to {d
+′ 
+| d
+′ 
+son of d in I
+2
+} do not
+coincide). If D = ∅, then I
+≤m+1
+1 
+= I
+≤m+1
+2 
+and the claim
+is proved. Otherwise choose f ∈ D and consider the path
+ρ
+I
+1 
+= d
+0
+r
+0
+d
+1 
+· · · r
+m−1
+d
+m 
+= f
+with (d
+i
+, d
+i+1
+) ∈ r
+I
+1
+i 
+for all i < m. As m ≥ M 
+2
+T 
++ 1, there
+exists 0 < i < j ≤ m such that both,
+(I
+1
+, d
+i
+) ∼
+e 
+(I
+1
+, d
+j 
+), (I
+2
+, d
+i
+) ∼
+e 
+(I
+2
+, d
+j 
+).
+Replace I
+1
+(d
+j 
+) by I
+1
+(d
+i
+) in I
+1 
+and denote the resulting in-
+terpretation by K
+1
+. Similarly, replace I
+2
+(d
+j 
+) by I
+2
+(d
+i
+) in I
+2
+and denote the resulting interpretation K
+2
+. By Lemma 24, K
+1
+and K
+2 
+still have Properties (1)-(4). Moreover, the set D
+′ 
+of
+all d ∈ ∆
+I
+′
+1 
+with dist(ρ
+I
+′
+1 
+, d) = m such that K
+1
+(d)
+≤1 
+6
+ 
+=
+K
+2
+(d)
+≤1 
+is a subset of D not containing f . Thus, we can
+proceed with D
+′ 
+in the same way as above until the set is
+empty. Denote the resulting interpretations by J
+1 
+and J
+2
+,
+respectively. They still have Properties (1)–(4), but now for
+some m
+′ 
+> m. ❏
+C Proofs for Section 4
+We start with establishing some basic results about APTAs.
+To formulate and prove these, we make some technicalities
+more formal than in the main paper. Recall than a run is a
+pair (T, ℓ) with T a tree. Let us make precise what exactly we
+mean by ‘tree’ here. A tree is a non-empty (finite or infinite)
+prefix-closed subset T ⊆ S
+∗
+, for some set S. If d ∈ T and
+d · c ∈ T with d ∈ S
+∗ 
+and c ∈ S, then the node d · c is a son
+of the node d in T . A node d ∈ T that has no sons is a leaf.
+We measure the size of an APTA primarily in the number of
+states. To define a more fine-grained measure, we use ||A||
+to denote the size of A, i.e., |Q| + |Σ
+N 
+| + |Σ
+E 
+|. Note that
+the size of (the representation of) all other components of the
+automaton is bounded polynomially in ||A||. In particular, we
+can w.l.o.g. assume that the values in Ω are bounded by 2|Q|.
+Lemma 25. Let A
+i 
+= (Q
+i
+, Σ
+N 
+, Σ
+E 
+, q
+0,i
+, δ
+i
+, Ω
+i
+) be APTAs,
+i ∈ {1, 2} with Q
+1 
+∩ Q
+2 
+= ∅. Then there is an APTA
+1. A
+′ 
+= (Q
+1
+, Σ
+N 
+, Σ
+E 
+, q
+0,1
+, δ
+′
+, Ω
+′
+) such that L(A
+′
+) =
+L(A
+1
+);
+2. A
+′′ 
+= (Q
+1 
+⊎ Q
+2 
+⊎ {q
+0
+}, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ
+′′
+, Ω
+′′
+) such that
+L(A
+′′
+) = L(A
+1
+) ∩ L(A
+2
+).
+Moreover, A
+′ 
+and A
+′′ 
+can be constructed in time p(||A||), p
+a polynomial.
+Proof. (sketch) The construction of A
+′ 
+is based on the stan-
+dard dualization construction first given in [?
+], i.e.,
+ δ
+′ 
+is ob-
+tained from δ by swapping true and false, A and ¬A, ∧ and
+∨, and diamonds and boxes, and setting Ω
+′
+(q) = Ω(q) + 1 for
+all q ∈ Q. The construction of A
+′′ 
+is standard as well: add a
+fresh initial state q
+0 
+with δ(q
+0
+) = q
+0,1 
+∧ q
+0,1
+, and define δ
+′′
+and Ω
+′′ 
+as the fusion of the respective components of A
+1 
+and
+A
+2 
+(e.g., δ
+′′
+(q) = δ
+1
+(q) for all q ∈ Q
+1 
+and δ
+′′
+(q) = δ
+2
+(q) for
+all q ∈ Q
+2
+). ❏
+The following lemma shows that a language accepted by an
+APTA is closed under bisimulation. It implies that whenever
+for an APTA A we have L(A) 6 = ∅, then there is a pointed
+tree interpretation (I, d) with (I, d) ∈ L(A). As a notational
+convention, whenever x is a node in a Q × ∆
+I 
+-labelled tree
+and ℓ(x) = (q, d), then we use ℓ
+1
+(x) to denote q and ℓ
+2
+(x) to
+denote d.
+Lemma 26. Let A = (Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω) be an APTA,
+(I, d) ∈ L(A), and (I, d) ∼
+Σ
+N 
+∪Σ
+E 
+(J , e). Then (J , e) ∈
+L(A).
+Proof. Let (I, d) ∈ L(A), and (I, d) ∼
+Σ
+N 
+∪Σ
+E 
+(J , e).
+Moreover, let (T, ℓ) be an accepting run of A on (I, d).
+We inductively construct a Q × ∆
+J 
+-labelled tree (T 
+′
+, ℓ
+′
+),
+along with a map μ : T 
+′ 
+→ T such that μ(y) = x implies
+ℓ
+1
+(x) = ℓ
+′
+1
+(y) and (I, ℓ
+2
+(x)) ∼
+Σ
+N 
+∪Σ
+E 
+(J , ℓ
+′
+2
+(y)):
+• start with T 
+′ 
+= {ε}, ℓ
+′
+(ε) = (q, e), and μ(ε) = ε;
+• if y ∈ T 
+′ 
+is a leaf, ℓ
+′
+1
+(y) = q
+′ 
+∧ q
+′′
+, and μ(y) = x, then
+there are sons x
+′
+, x
+′′ 
+of x with ℓ(x
+′
+) = (q
+′
+, ℓ
+2
+(x)) and
+ℓ(x
+′′
+) = (q
+′′
+, ℓ
+2
+(x)); add fresh y · c
+′ 
+and y · c
+′′ 
+to T 
+′
+and put ℓ
+′
+(y · c
+′
+) = (q
+′
+, ℓ
+′
+2
+(y)), ℓ
+′
+(y · c
+′′
+) = (q
+′′
+, ℓ
+′
+2
+(y)),
+μ(y · c
+′
+) = x
+′
+, and μ(y · c
+′′
+) = x
+′′
+;
+• if y ∈ T 
+′ 
+is a leaf, ℓ
+′
+1
+(y) = q
+′ 
+∨ q
+′′
+, and μ(y) = x,
+then there is a son x
+′ 
+of x with ℓ
+1
+(x
+′
+) ∈ {q
+′
+, q
+′′
+} and
+ℓ
+2
+(x
+′
+) = ℓ
+2
+(x); add a fresh y·c
+′ 
+to T 
+′ 
+and put ℓ
+′
+(y·c
+′
+) =
+(ℓ
+1
+(x
+′
+), ℓ
+′
+2
+(y)) and μ(y · c
+′
+) = x
+′
+;
+• if y ∈ T 
+′ 
+is a leaf, ℓ
+′
+1
+(y) = 〈r〉q
+′
+, and μ(y) = x, then
+there is an (ℓ
+2
+(x), d) ∈ r
+I 
+and a son x
+′ 
+of x with ℓ(x
+′
+) =
+(q
+′
+, d); since (I, ℓ
+2
+(x)) ∼
+Σ
+N 
+∪Σ
+E 
+(J , ℓ
+′
+2
+(y)), there is
+an (ℓ
+′
+2
+(y), d
+′
+) ∈ r
+J 
+with (I, d) ∼
+Σ
+N 
+∪Σ
+E 
+(J , d
+′
+); add a
+fresh y·c
+′ 
+to T 
+′ 
+and put ℓ
+′
+(y·c
+′
+) = (q
+′
+, d
+′
+) and μ(y·c
+′
+) =
+x
+′
+;
+• if y ∈ T 
+′ 
+is a leaf, ℓ
+′
+1
+(y) = [r]q
+′
+, and μ(y) = x,
+then do the following for every (ℓ
+′
+2
+(y), d
+′
+) ∈ r
+J 
+: since
+(I, ℓ
+2
+(x)) ∼
+Σ
+N 
+∪Σ
+E 
+(J , ℓ
+′
+2
+(y)), there is an (ℓ
+2
+(x), d) ∈
+r
+I 
+with (I, d) ∼
+Σ
+N 
+∪Σ
+E 
+(J , d
+′
+), and thus also a son x
+′
+of x with ℓ(x
+′
+) = (q
+′
+, d); add a fresh y · c
+′ 
+to T 
+′ 
+and put
+ℓ
+′
+(y · c
+′
+) = (q
+′
+, d
+′
+) and μ(y · c
+′
+) = x
+′
+.
+It can be verified that (T 
+′
+, ℓ
+′
+) is an accepting run of A on
+(J , e). ❏
+Finally, we fix the complexity of the emptiness problem of
+APTAs. The following is proved in [Wilke, 2001] using a
+reduction to parity games.
+Theorem 27 (Wilke). Let A = (Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω) be an
+APTA. Then the emptiness of L(A) can be decided in time
+2
+p(||A||)
+, p a polynomial.
+
+The following lemma establishes the correctness of the con-
+struction of the automata A
+T
+Σ 
+for Theorem 15.
+Lemma 28. (I, d
+0
+) ∈ L(A
+T ,Σ
+) iff (I, d
+0
+) |= ∃
+∼
+Σ 
+.T , for all
+pointed Σ-interpretations (I, d
+0
+).
+Proof. Let (I, d
+0
+) be a pointed Σ-interpretation. By defini-
+tion of A
+T ,Σ
+, we have (I, d
+0
+) ∈ L(A
+T ,Σ
+) iff there exists a
+Q × ∆
+I 
+-labelled tree (T, ℓ) such that
+1. ℓ(ε) = (q
+0
+, d
+0
+);
+2. there exists a son x of ε and t ∈ TP(T ) such that ℓ(x) =
+(t, d
+0
+);
+3. if ℓ(x) = (t, d), then
+(a) d ∈ A
+I 
+for all A ∈ t ∩ N
+C 
+∩ Σ;
+(b) d 6 ∈ A
+I 
+for all A ∈ (N
+C 
+∩ Σ) \ t;
+(c) for all r ∈ Σ and (d, d
+′
+) ∈ r
+I 
+, there exist t
+′ 
+∈
+TP(T ) such that t 
+r 
+t
+′ 
+and a son y of x such that
+ℓ(y) = (t
+′
+, d
+′
+);
+(d) for all ∃r.C ∈ t with r ∈ Σ, there exists (d, d
+′
+) ∈
+r
+I 
+and t
+′ 
+∈ TP(T ) such that C ∈ t
+′ 
+and t 
+r 
+t
+′
+,
+and ℓ(y) = (t
+′
+, d
+′
+) for some son y of x.
+Assume that (I, d
+0
+) |= ∃
+∼
+Σ 
+.T and let (J , e
+0
+) be a pointed
+model of T such that (I, d
+0
+) ∼
+Σ 
+(J , e
+0
+). A path is a se-
+quence (d
+1
+, e
+1
+) · · · (d
+n
+, e
+n
+), n ≥ 0, with d
+1
+, . . . , d
+n 
+∈ ∆
+I
+and e
+1
+, . . . , e
+n 
+∈ ∆
+J 
+such that
+(i) d
+1 
+= d
+0
+;
+(ii) (d
+i
+, d
+i+1
+) ∈ r
+I 
+for some r ∈ Σ ∩ N
+R
+, for 1 ≤ i < n;
+(iii) (I, d
+i
+) ∼
+Σ 
+(J , e
+i
+) for 1 ≤ i ≤ n.
+Define a Q × ∆
+I 
+-labelled tree (T, ℓ) by setting
+• T to the set of all paths;
+• ℓ(ε) = (q
+0
+, d
+0
+);
+• ℓ((d
+1
+, e
+1
+) · · · (d
+n
+, e
+n
+)) = (tp
+J 
+(e
+n
+), d
+n
+) for all paths
+(d
+1
+, e
+1
+) · · · (d
+n
+, e
+n
+) 6 = ε.
+One can now verify that (T, ℓ) satisfies Conditions 1 to 3,
+thus (I, d
+0
+) ∈ L(A
+T ,Σ
+). In fact, Conditions 1 and 2
+are immediate and Conditions 3a and 3b are a consequence
+of the definition of ℓ and (iii). As for Condition 3c, let
+ℓ(x) = (t, d), (d, d
+′
+) ∈ r
+I 
+, and r ∈ Σ, and assume
+x = (d
+1
+, e
+1
+) · · · (d
+n
+, e
+n
+). Then d = d
+n
+, and d
+n 
+∼
+Σ 
+e
+n
+and (d, d
+′
+) ∈ r
+I 
+yield an (e
+n
+, e
+′
+) ∈ r
+J 
+with d
+′ 
+∼
+Σ 
+e
+′
+.
+Thus y := (d
+1
+, e
+1
+) · · · (d
+n
+, e
+n
+)(d
+′
+, e
+′
+) is a son of x and
+t
+′ 
+:= tp
+J 
+(e
+′
+) is as desired, i.e., t 
+r 
+t
+′ 
+and ℓ(y) = (t
+′
+, d
+′
+).
+Condition 3d can be established similarly.
+Conversely, assume that there is a Q × ∆
+I 
+-labelled tree
+(T, ℓ) that satisfies Conditions 1 to 3. Define an interpretation
+J
+0 
+by setting
+• ∆
+J
+0 
+= T \ {x ∈ T | ℓ
+1
+(x) = q
+0
+};
+• A
+J
+0 
+= {x ∈ ∆
+J
+0 
+| A ∈ ℓ
+1
+(x)};
+• (x, y) ∈ r
+J
+0 
+iff y is a son of x, ℓ(x) = (t, d), ℓ(y) =
+(t
+′
+, d
+′
+), t 
+r 
+t
+′
+, and (d, d
+′
+) ∈ r
+I 
+.
+The next step is to extend J
+0 
+to also satisfy existential restric-
+tions ∃r.C with r /∈ Σ. For each x ∈ ∆
+J
+0 
+and ∃r.C ∈ ℓ
+1
+(x)
+with r /∈ Σ, fix a model I
+x,∃r.C 
+of T that satisfies C and
+every D with ∀r.D ∈ ℓ
+1
+(x) at the root. Such models exist
+since ℓ
+1
+(x) ∈ TP(T ), thus it is realized in some model of
+T . Let I
+x
+1
+,∃r
+1
+.C
+1 
+, . . . , I
+x
+k 
+,∃r
+k 
+.C
+k 
+be the chosen models and
+assume w.l.o.g. that their domains are pairwise disjoint, and
+also disjoint from ∆
+J
+0 
+. Now define a new interpretation J
+as follows:
+• ∆
+J 
+= ∆
+J
+0 
+∪ 
+⋃
+1≤i≤k
+∆
+I
+x
+i
+,∃r
+i
+.C
+i 
+;
+• A
+J 
+= A
+J
+0 
+∪ 
+⋃
+1≤i≤k
+A
+I
+x
+i
+,∃r
+i
+.C
+i 
+;
+• r
+J 
+= r
+J
+0 
+∪ 
+⋃
+1≤i≤k
+r
+I
+x
+i
+,∃r
+i 
+.C
+i 
+∪ 
+⋃
+1≤i≤k
+(x
+i
+, ρ
+I
+x
+i
+,∃r
+i 
+.C
+i 
+).
+By Condition 2, there is a son x
+0 
+of ε in T such that ℓ(x
+0
+) =
+(t, d
+0
+). Using Condition 3, it can be verified that {(d, x) ∈
+∆
+I 
+× ∆
+J
+0 
+| ℓ
+2
+(x) = d} is a Σ-bisimulation between (I, d
+0
+)
+and (J , x
+0
+). It thus remains to show that J is a model of T ,
+which is an immediate consequence of the following claim
+and the definition of types for T .
+Claim. For all C ∈ cl(T ):
+(i) for all x ∈ ∆
+J
+0 
+with ℓ(x) = (t, d), C ∈ t implies
+x ∈ C
+J 
+;
+(ii) for 1 ≤ i ≤ k and all x ∈ ∆
+I
+x
+i
+,∃r
+i
+.C
+i 
+, x ∈ C
+I
+x
+i
+,∃r
+i 
+.C
+i
+implies x ∈ C
+J 
+.
+The proof is by induction on the structure of C. We only do
+the case C = ∃r.D explicitly. For Point (i), let x ∈ ∆
+J
+0
+with ℓ(x) = (t, d), and ∃r.D ∈ t. First assume r ∈ Σ. Then
+Condition 3d yields a (d, d
+′
+) ∈ r
+I 
+and t
+′ 
+∈ TP(T ) such that
+D ∈ t
+′ 
+and t 
+r 
+t
+′
+, and a son y of x with ℓ(y) = (t
+′
+, d
+′
+). By
+definition of J
+0
+, (x, y) ∈ r
+J 
+. By IH, D ∈ t
+′ 
+yields y ∈ D
+J 
+,
+thus x ∈ (∃r.D)
+J 
+. Now assume r /∈ Σ. Then (x, ρ
+I
+x,∃r.D 
+) ∈
+r
+J 
+. By IH and choice of ρ
+I
+x,∃r.D 
+, ρ
+I
+x,∃r.D 
+∈ D
+J 
+and we are
+done. For Point (ii), it suffices to apply IH and the semantics.
+❏
+Proof of Theorem 6. We have already proved the modified
+version of the theorem, where “for all interpretations I” is re-
+placed with “for all interpretations I with finite outdegree”.
+The “if” direction of the modified version immediately im-
+plies the one of the original version. For the “only if” direc-
+tion of the original version, assume that T
+Σ 
+is a uniform Σ-
+interpolant of T . The direction “⇐” of (∗) is proved exactly
+as in the modified version. For “⇒”, take an interpretation
+I with I |= T
+Σ 
+and assume to the contrary that there is a
+d ∈ ∆
+I 
+such that (I, d) is not Σ-bisimilar to any pointed
+model of T . Let A be the complement of the automaton
+A
+T ,Σ 
+of Theorem 15. By Lemma 28, (I, d) ∈ L(A). We
+can w.l.o.g. assume that I is a tree interpretation with root
+d (if it is not, apply unravelling). By considering an accept-
+ing run (T, ℓ) of A on I and removing unnecessary subtrees
+synchronously from both I and (T, ℓ), it is easy to show that
+there is a (J , d) ∈ L(A) that is still a model of T
+Σ
+, but of
+finite outdegree. Since J ∈ L(A), J is not Σ-bisimilar to
+any model of T . The existence of such a J contradicts the
+modified Theorem 6, which we already proved to hold.
+
+Our next aim is to prove Theorem 16, which or convenience
+we state in expanded form here. Theorem 16. Let T be a
+TBox, Σ ⊆ sig(T ) a signature, and m ≥ 0. Then there is an
+APTA A
+T ,Σ,m 
+= (Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω) such that L(A) 6 = ∅
+iff there are Σ-tree interpretations (I
+1
+, d
+1
+) and (I
+2
+, d
+2
+) such
+that
+1. I
+≤m
+1 
+= I
+≤m
+2 
+;
+2. (I
+1
+, ρ
+I
+1 
+) |= ∃
+∼
+Σ 
+.T ;
+3. (I
+2
+, ρ
+I
+2 
+) 6 |= ∃
+∼
+Σ 
+.T ;
+4. for all successors d of ρ
+I
+2 
+, we have (I
+2
+, d) |= ∃
+∼
+Σ 
+.T .
+Moreover, |Q| ∈ O(2
+O(n) 
++ log
+2 
+m) and |Σ
+N 
+|, |Σ
+E 
+| ∈
+O(n + log m), where n = |T |.
+Proof. Let T be a TBox, Σ ⊆ sig(T ) a signature, and k ≥
+0. We show how to constuct the APTA A
+T ,Σ,k 
+stipulated in
+Theorem 16 as an intersection of four automata A
+1
+, . . . , A
+4
+.
+Let k = ⌈log(m + 2)⌉. All of the automata A
+i 
+will use the
+alphabets
+Σ
+N 
+= ((Σ ∩ N
+C
+) × {1, 2}) ∪ {c
+1
+, . . . , c
+k
+}
+Σ
+E 
+= (Σ ∩ N
+R
+) × {1, 2, 12}
+We assume w.l.o.g. that Σ
+N 
+⊆ N
+C 
+and Σ
+E 
+⊆ N
+R
+. Intuitively,
+a Σ
+N 
+∪ Σ
+E 
+-interpretation I represents two Σ-interpretations
+I
+1 
+and I
+2 
+where for i ∈ {1, 2}, we set ∆
+I
+i 
+= ∆
+I 
+, A
+I
+i 
+=
+d ∈ (A, i)
+I 
+and r
+I
+i 
+= (r, i)
+I 
+∪ (r, 12)
+I 
+. Thus, edges indexed
+by “12” represent edges that are shared between the two inter-
+pretations. The additional concept names c
+1
+, . . . , c
+k 
+are used
+to implement a counter that counts the depth of elements in
+I up to m + 1, and then stays at m + 1. As a by-product,
+the counter ensures that every element has a uniquely defined
+depth. Formally, a pointed Σ
+N 
+∪ Σ
+E 
+-interpretation (I, d)
+is called m-well-counting if for all d
+0
+, . . . , d
+n 
+∈ ∆
+I 
+with
+d
+0 
+= d and (d
+i
+, d
+i+1
+) ∈ 
+⋃
+r∈Σ
+E 
+r
+I 
+for 0 ≤ i < n, the
+value encoded in binary by the truth of the concept names
+c
+1
+, . . . , c
+k 
+at d
+n 
+is min{n, m + 1}.
+Automaton A
+1 
+ensures Condition 2 of Theorem 16. We
+construct it by starting with the APTA A
+T ,Σ 
+from Theo-
+rem 15, and then modifying it as follows to run on track 1
+of the combined interpretations:
+• replace the node alphabet Σ ∩ N
+R 
+with Σ
+N 
+, and the edge
+alphabet Σ ∩ N
+C 
+with Σ
+E
+• for all states q, δ(q) is obtained from δ(q) by replacing
+A with (A, 1), ¬A with ¬(A, 1), 〈r〉q with 〈(r, 1)〉q ∨
+〈(r, 12)〉q and every [r]q with [(r, 1)]q ∧ [(r, 12)]q
+Automaton A
+2 
+takes care of Condition 3 of Theorem 16.
+We again start with A
+T ,Σ
+, first complement it according to
+Lemma 25 and then modify it as A
+1
+, but using track/index
+2 instead of track/index 1. Automaton A
+3 
+addresses Condi-
+tion 4 of Theorem 16. We start once more with A
+T ,Σ
+, mod-
+ify it to run on track 2, add a new initial state q
+′
+0
+, and put
+δ(q
+′
+0
+) = 
+∧
+r∈(Σ∩N
+R
+)×{2,12}
+[r]q
+0
+, with q
+0 
+the original initial
+state, to start the run of the obtained automaton at every suc-
+cessor of the selected point instead of at the selected point
+itself. The following lemma states the central property of the
+APTAs constructed so far.
+Claim 1 Let (I, d) be a pointed Σ
+N 
+∪Σ
+E 
+-interpretation. Then
+1. (I, d) ∈ L(A
+1
+) iff (I
+1
+, d) ∈ L(A
+T ,Σ
+) iff (I
+1
+, d) |=
+∃
+∼
+Σ 
+.T
+2. (I, d) ∈ L(A
+2
+) iff (I
+2
+, d) /∈ L(A
+T ,Σ
+) iff (I
+2
+, d) 6 |=
+∃
+∼
+Σ 
+.T
+3. (I, d) ∈ L(A
+3
+) iff (I
+2
+(d
+′
+), d
+′
+) ∈ L(A
+T ,Σ
+) for all suc-
+cessors d
+′ 
+of d iff (I
+2
+(d
+′
+), d
+′
+) |= ∃
+∼
+Σ 
+.T for all successors
+d
+′ 
+of d.
+The purpose of the final automaton A
+4 
+is to address Condi-
+tion 1 of Theorem 16. To achieve this, A
+4 
+also enforces that
+accepted interpretations are m-well-counting.
+Q = {q
+0
+, q
+1
+, q
+2
+}
+δ(q
+0
+) = ¬c
+1 
+∧ · · · ∧ ¬c
+k 
+∧ q
+1 
+∧ q
+2
+δ(q
+1
+) = ((c = k + 1) ∨ [r](c++)) ∧
+((c < k + 1) ∨ [r](c==)) ∧ 
+∧
+r∈Σ
+E
+[r]q
+1
+δ(q
+2
+) = 
+∧
+A∈Σ∩N
+C
+((A, 1) ∧ (A, 2)) ∨ (¬(A, 1) ∧ ¬(A, 2)) ∧
+∧
+r∈Σ∩N
+R
+[(r, 1)]false ∧ [(r, 2)]false
+∧ ((c = k + 1) ∨ 
+∧
+r∈Σ∩N
+R
+[(r, 12)]q
+2
+)
+where (c < k + 1) and (c = k + 1) are the obvious
+Boolean NNF formulas expressing that the counter c
+1
+, . . . , c
+k
+is smaller and equal to k + 1, respectively, [r](c==) is a for-
+mula expressing that the counter value does not change when
+travelling to r-successors, and [r](c++) expresses that the
+counter is incremented when travelling to r-successors. It is
+standard to work out the details of these formulas.
+Claim 2. Let (I, d) be a pointed Σ
+N 
+∪ Σ
+E 
+-interpretation.
+Then (I, d) ∈ L(A
+4
+) iff (I, d) is k-well-counting and
+(I
+1
+, d)
+≤k 
+= (I
+2
+, d)
+≤k
+.
+1
+By Claims 1 and 2 and Lemma 26, the intersection of
+A
+1
+, . . . , A
+4 
+satisfies Conditions 1-4 of Theorem 16. The size
+bounds stated in Theorem 16 are also satisfied (note the addi-
+tional states implicit in A
+4
+). ❏
+Theorem 17. Given TBoxes T and T 
+′
+, it can be decided in
+time 2
+p(|T |·2
+|T 
+′
+|
+) 
+whether T ∪ T 
+′ 
+is a conservative extension
+of T , for some polynomial p().
+Proof.(sketch) Let T and T 
+′ 
+be TBoxes and Σ = sig(T ). We
+construct an APTA A such that L(A) = ∅ iff there are Σ-tree
+interpretations I and I
+′ 
+such that I |= T and I 6 |= ∃
+∼
+Σ 
+.T 
+′
+.
+By Theorem 8 and a straightforward unravelling argument,
+it follows that T ∪ T 
+′ 
+is a conservative extension of T iff
+L(A) = ∅. We start with taking automata A
+T ,Σ 
+and A
+T 
+′
+,Σ
+,
+where the latter is constructed according to Theorem 15 and
+the former is defined as (Q, Σ
+N 
+, Σ
+E 
+, q
+0
+, δ, Ω), where Q is the
+1
+The definition of (I, d)
+≤k 
+generalizes from tree interpretations
+to k-well-counting interpretations in the obvious way.
+
+set of all subformulas of C
+T 
+,
+Σ
+N 
+= Σ ∩ N
+C 
+Σ
+E 
+= Σ ∩ N
+R
+δ(q
+0
+) = C
+T 
+∧ 
+∧
+r∈Σ∩N
+R
+[r]q
+0
+δ(A) = A δ(¬A) = ¬A
+δ(C ⊓ D) = C ∧ D δ(C ⊔ D) = C ∨ D
+δ(∃r.C) = 〈r〉C δ(∀r.C) = [r]C
+Set Ω(q) = 0 for all q ∈ Q. We can then use the construc-
+tions from Lemma 25 to obtain a final automaton A such that
+L(A) = L(A
+T ,Σ
+) ∩ 
+L(A
+T 
+′ 
+,Σ
+). It can be verified that the au-
+tomaton is as required, and that Theorem 27 yields the bounds
+stated in Theorem 17. ❏
+Theorem 18. It is 2-EXPTIME-complete to decide for a given
+a TBox T and signature Σ ⊆ sig(T ), whether there exists a
+uniform Σ-interpolant of T .
+Proof. It remains to prove the lower bound. To this end,
+we reduce deciding conservative extensions to deciding the
+existence of uniform interpolants. Assume T ⊆ T 
+′ 
+are given.
+We may assume that T 
+′ 
+= T ∪ {⊤ ⊑ C} and that T 
+′ 
+is
+satisfiable and T 6 |= T 
+′
+. Consider the TBox
+T
+0 
+= T ∪{¬C ⊑ A, A ⊑ ∃r.A}∪{∃s.A ⊑ A | s ∈ sig(T 
+′
+)}
+where A is a fresh concept name and r a fresh role name.
+Claim. T 
+′ 
+is a conservative extension of T iff there exists a
+uniform Σ-interpolant of T
+0 
+for Σ = sig(T ) ∪ {r}.
+Assume first that T 
+′ 
+is a conservative extension of T . We
+show that T is a uniform Σ-interpolant of T
+0
+. By Theorem 6,
+it is sufficient to show the following for all I: I |= T iff for
+all d ∈ ∆
+I 
+: (I, d) |= ∃
+∼
+Σ 
+.T
+0
+. The direction from right to left
+is trivial. Assume now that I |= T and fix a d ∈ ∆
+I 
+. By
+Theorem 8, (I, d) |= ∃
+∼
+sig(T )
+.T 
+′ 
+and thus there is a pointed
+model (J , e) of T 
+′ 
+such that (I, d) ∼
+sig(T ) 
+(I
+d
+, d). As ⊤ ⊑
+C ∈ T 
+′
+, we have C
+J 
+= ∆
+J 
+. Moreover, since A and r do
+not occur in T and T 
+′
+, we may assume that A
+J 
+= ∅. But
+from C
+J 
+= ∆
+J 
+and A
+J 
+= ∅ we obtain J |= T
+0 
+and so
+(I, d) |= ∃
+∼
+Σ 
+.T
+0 
+as required.
+Conversely, assume that T 
+′ 
+is not a conservative extension
+of T . Let C
+0 
+be a sig(T )-concept that is satisfiable w.r.t. T
+but not w.r.t. T 
+′
+. Then T
+0 
+|= C
+0 
+⊑ A. To show this, let I be
+a tree interpretation satisfying T
+0 
+with ρ
+I 
+∈ C
+I
+0 
+. Let I
+0 
+be
+the restriction of I to all d ∈ ∆
+I 
+that are reachable from ρ
+I
+with paths using roles from sig(T 
+′
+) only. Then I
+0 
+is a model
+of T and not a model of T 
+′ 
+and so C
+I
+0 
+6
+ 
+= ∆
+I
+0 
+. From ¬C ⊑
+A ∈ T
+0 
+we obtain A
+I
+0 
+6
+ 
+= ∅. Thus, from ∃s.A ⊑ A ∈ T
+0 
+for
+all s ∈ sig(T 
+′
+), we obtain ρ
+I 
+∈ A
+I
+0 
+⊆ A
+I 
+, as required.
+From A ⊑ ∃r.A ∈ T
+0
+, we obtain T
+0 
+|= C
+0 
+⊑ ∃r. · · · ∃r.⊤
+for arbitrary long sequences ∃r. · · · ∃r. Intuitively, this cannot
+be axiomatized with a uniform interpolant not using A. To
+prove this in a formal way, we apply Theorem 9 and prove
+that (∗
+m
+) holds for all m > 0.
+Assume m > 0 is given. Let J
+0 
+be a tree model satisfying
+T with C
+J
+0
+0 
+∈ ρ
+J
+0 
+and in which each d ∈ ∆
+I 
+with the
+exception of ρ
+J
+0 
+has an r-successor. Let J
+i 
+be tree models
+satisfying T 
+′ 
+with r
+J
+i 
+= ∅, i > 0. We may assume that the
+∆
+J
+i 
+are mutually disjoint. Define I
+1 
+= (∆
+I
+1 
+, ·
+I
+1 
+) by setting
+• ∆
+I
+1 
+= 
+⋃
+i≥0 
+∆
+J
+i 
+,
+• s
+I
+1 
+= 
+⋃
+i≥0 
+s
+J
+i 
+and B
+I
+1 
+= 
+⋃
+i≥0 
+B
+J
+i 
+for all s, B ∈
+sig(T 
+′
+);
+• r
+I
+1 
+= r
+J
+0 
+∪ {(ρ
+J
+i 
+, ρ
+J
+i+1 
+) | i ≥ 0}.
+Note that ρ
+I
+1 
+= ρ
+J
+0 
+. Then (I
+1
+, ρ
+I
+1 
+) |= ∃
+∼
+Σ 
+.T
+0 
+because the
+extension of I
+1 
+defined by setting A
+I
+1 
+= ∆
+J
+0 
+∪{ρ
+J
+i 
+| i > 0}
+is a model of T
+0
+.
+Let I
+2 
+be the restriction of I
+1 
+to 
+⋃
+0≤i≤m 
+∆
+J
+i 
+. Then
+(I
+2
+, ρ
+I
+2 
+) 6 |= ∃
+∼
+Σ 
+.T
+0
+: for any interpretation I
+′
+2 
+with
+(I
+2
+, ρ
+I
+2 
+) ∼
+Σ 
+(I
+′
+2
+, ρ
+I
+′
+2 
+) we have ρ
+I
+′
+2 
+∈ C
+I
+′
+2
+0 
+. If I
+′
+2 
+is a model
+of T
+0
+, then ρ
+I
+′
+2 
+∈ A
+I
+′
+2 
+and so there exist d
+0
+, d
+1
+, . . . such that
+d
+0 
+= ρ
+I
+′
+2 
+and (d
+i
+, d
+i+1
+) ∈ r
+I
+′
+2 
+for i ≥ 0. But then there ex-
+ists such a sequence in I
+2 
+starting at ρ
+I
+2 
+. As such a sequence
+does not exist, we have derived a contradiction.
+On the other hand, for all sons d of ρ
+I
+2 
+, we have (I
+2
+, d) |=
+∃
+∼
+Σ 
+.T
+0
+: for d = ρ
+J
+1 
+this is witnessed by the interpretation
+obtained from I
+2 
+by interpreting A as the empty set. For all
+d ∈ ∆
+J
+0 
+this is witnessed by the interpretation obtained from
+I
+2 
+by interpreting A as the whole domain.
+It follows that I
+1 
+and I
+2 
+satisfy the condition (∗
+m
+) from
+Theorem 9. ❏
+D Proofs for Section 5
+Theorem 20. Let T = {⊤ ⊑ C
+T 
+} and assume that T has
+a uniform Σ-interpolant Let R denote the set of role names
+in T , m = 2
+2
+|C
+T 
+|+1
++ 2
+|C
+T 
+| 
++ 2 and let C be a Σ-concept
+uniform interpolant of ∀R
+≤m
+.C
+T 
+w.r.t. Σ. Then T 
+′ 
+= {⊤ ⊑
+C} is a uniform Σ-interpolant of T .
+Proof. Recall that M
+T 
+= 2
+2
+|C
+T 
+|
+. By Theorem 12, T
+Σ,M
+2
+T 
++1
+is a uniform Σ-interpolant of T . We may assume that
+T
+Σ,M
+2
+T 
++1 
+= {⊤ ⊑ F } for a Σ-concept F with rd(F ) ≤
+M 
+2
+T 
++ 1. We show
+∅ |= ∀R
+≤m
+.C
+T 
+⊑ F
+We provide a sketch only since the argument is similar to the
+standard reduction of “global consequence” to “local conse-
+quence” in modal logic. Suppose this is not the case. Let I be
+a tree interpretation with ρ
+I 
+∈ (∀R
+≤m
+.C
+T 
+)
+I 
+and ρ
+I 
+6
+ 
+∈ F 
+I 
+.
+Let W be the set of d ∈ ∆
+I 
+that are of depth 2
+2
+|C
+T 
+|+1
+. For
+any path of length 2
+|C
+T 
+| 
++ 1 starting at some d ∈ W , there
+exist at least two points on that path, say d
+1 
+and d
+2
+, such that
+{E ∈ sub(C
+T 
+) | d
+1 
+∈ E
+I 
+} = {E ∈ sub(C
+T 
+) | d
+2 
+∈ E
+I 
+}.
+We remove the subtree I(d
+2
+) from I and add the pair (d
+′
+, d
+1
+)
+to r
+I 
+for the unique predecessor d
+′ 
+of d
+2 
+with (d
+′
+, d
+2
+) ∈ r
+I
+for some role r. This modification is repeated until a (non-
+tree!) interpretation I
+′ 
+is reached in which all points are
+reachable from ρ
+I 
+by a path of length bounded by m =
+2
+2
+|C
+T 
+|+1
++ 2
+|C
+T 
+| 
++ 2. Since rd(F ) ≤ M 
+2
+T 
++ 1 and I has
+not changed for points of depth not exceeding M 
+2
+T 
++ 1, we
+still have ρ
+I 
+6
+ 
+∈ F 
+I
+′
+. By construction, I
+′ 
+is a model of
+T = {⊤ ⊑ C
+T 
+}. Thus, we have obtained a contradiction
+
+to the assumption that {⊤ ⊑ F } is a uniform Σ-interpolant
+of T .
+From ∅ |= ∀R
+≤m
+.C
+T 
+⊑ F we obtain ∅ |= C ⊑ F for the
+Σ-concept uniform interpolant C. Thus {⊤ ⊑ C} |= ⊤ ⊑ F
+and so {⊤ ⊑ C} is a uniform Σ-interpolant of T . ❏
+Theorem 21. There exists a signature Σ and a family of
+TBoxes (T
+n
+)
+n>0 
+such that, for all n > 0,
+(i) |T
+n
+| ∈ O(n
+2
+) and
+(ii) every uniform Σ-interpolant {⊤ ⊑ C
+T 
+} for T
+n 
+is of size
+at least 2
+(2
+n
+·2
+2
+n
+)−2
+.
+To prove Theorem 21 in an economic way, we reuse some
+techniques and result from [Ghilardi et al., 2006]. We first
+need a bit of terminology. If T and T 
+′ 
+are TBoxes and
+T 
+′ 
+is not a conservative extension of T , then there is a Σ-
+concept C such that C is satisfiable relative T , but not rel-
+ative to T 
+′
+; such a concept C is a witness concept for non-
+conservativity of the extension of T with T 
+′
+. One main result
+of [Ghilardi et al., 2006] is as follows.
+Theorem 29 ([Ghilardi et al., 2006]). There are families of
+TBoxes (T
+n
+)
+n>0 
+and (T 
+′
+n
+)
+n>0 
+such that, for all n > 0,
+(i) T
+n 
+∪ T 
+′
+n 
+is not a conservative extension of T
+n
+,
+(i) |T
+n
+| ∈ O(n
+2
+), |T 
+′
+n
+| ∈ O(n
+2
+), and
+(ii) every witness concept for non-conservativity of the ex-
+tension of T
+n 
+with T 
+′
+n 
+is of size at least 2
+(2
+n
+·2
+2
+n
+)−1
+.
+To transfer Theorem 29 from witness concepts to uniform
+interpolants, we need to introduce some technicalities from
+its proof. For the reminder of this section, fix a signa-
+ture Σ = {A, B, r, s}. Let I be an intepretation and
+d ∈ ∆
+I 
+. A path starting at d is a sequence d
+1
+, . . . , d
+k
+with d
+1 
+= d and (d
+1
+, d
+1+1
+) ∈ r
+I 
+∪ s
+I 
+, for 1 ≤ i ≤ k.
+In [Ghilardi et al., 2006], I is called strongly n-violating iff
+there exists an x ∈ A
+I 
+such that the following two properties
+are satisfied, where m = (2
+n 
+· 2
+2
+n
+):
+(P1) for all paths x
+1
+, . . . , x
+k 
+in I with k ≤ m starting at x,
+the X values of x
+1
+, . . . , x
+k 
+describe the first k bits of a
+2
+n
+-bit counter counting from 0 to 2
+2
+n
+− 1.
+(P2) there exist elements x
+w 
+∈ ∆
+I 
+, for all w ∈ {r, s}
+∗ 
+of
+length at most m − 1, such that the following are true:
+(a) x
+ε 
+= x;
+(b) (x
+w 
+, x
+w
+′ 
+) ∈ r
+I 
+if w
+′ 
+= w · r, and (x
+w 
+, x
+w
+′ 
+) ∈ s
+I
+if w
+′ 
+= w · s;
+(c) x
+w 
+/∈ B
+I 
+if w is of length m − 1.
+Define a Σ-TBox
+T 
+−
+n 
+= {⊤ ⊑ ∀r.¬A ⊓ ∀s.¬A
+A ⊑ ¬X ⊓ ⊓
+i<2
+n 
+∀(r ∪ s)
+i
+.¬X}
+The following result of [Ghilardi et al., 2006] underlies the
+proof of Theorem 29.
+Lemma 30 ([Ghilardi et al., 2006]). There exist families of
+TBoxes (T
+n
+)
+n>0 
+and (T 
+′
+n
+)
+n>0 
+such that, for all n > 0,
+(i) |T
+n
+| ∈ O(n
+2
+), |T 
+′
+n
+| ∈ O(n
+2
+);
+K
+1 
+= ⊓
+i<m,bit
+i 
+(2
+2
+n 
+)=1
+∀{r, s}
+i
+.X ⊓ (1)
+⊓
+i<m,bit
+i 
+(2
+2
+n 
+)=0
+∀{r, s}
+i
+.¬X (2)
+K
+(0)
+2 
+= ¬B (3)
+K
+(i+1)
+2 
+= ∃r.K
+(i)
+2 
+⊓ ∃s.K
+(i)
+2 
+(4)
+Figure 1: Definition of the concepts K
+1 
+and K
+(m)
+2 
+.
+(ii) a model of T
+n 
+that is strongly n-violating cannot be ex-
+tended to a model of T 
+′
+n
+;
+(iii) a tree model of T
+n 
+that is not strongly n-violating can be
+extended to a model of T 
+′
+n
+;
+(iv) every model of T 
+−
+n 
+can be extended to a model of T
+n
+.
+The TBoxes T
+n 
+and T 
+′
+n 
+from Lemma 29 are formulated in
+extensions of the signature Σ, more precisely we have Σ =
+sig(T
+n
+) ∩ sig(T 
+′
+n
+). Thus, the phrase ‘extended to a model of’
+refers to interpreting those symbols that do not occur in the
+original TBox.
+To estabish Theorem 21, we consider the uniform Σ-
+interpolants of the TBoxes T
+n 
+∪ T 
+′
+n
+. Let
+T
+Σ,n 
+= T 
+−
+n 
+∪ {A ⊑ ¬K
+1 
+⊔ ¬K
+(m)
+2 
+}
+where the concepts K
+1 
+and K
+(m)
+2 
+are shown in Figure 1
+and m = 2
+n 
+· 2
+2
+n
+. In the figure, we use bit
+i
+(m) to denote
+the i-th bit of the string obtained by concatenating all val-
+ues of a binary counter that counts up to m (lowest bit first,
+and with every counter value padded to log(m) bits using
+trailing zeros). Note that ∀{r ∪ s}
+i
+.C is an abbreviation for
+⊓
+r
+1
+···r
+i 
+∈{r,s}
+i
+∀r
+1
+. · · · .∀r
+i
+.C. We show that T
+Σ,n 
+is a uniform
+Σ-interpolant of T
+n 
+∪ T 
+′
+n
+, and that it is essentially of minimal
+size. It is not hard to see that the models of T
+Σ
+n 
+are precisely
+those interpretations that are not strongly n-violating.
+Lemma 31. For all n ≥ 0,
+1. T
+Σ,n 
+is a uniform Σ-interpolant of T
+n 
+∪ T 
+′
+n
+;
+2. every uniform Σ-interpolant {⊤ ⊑ C
+T 
+} for T
+n 
+∪ T 
+′
+n 
+is
+of size at least 2
+(2
+n
+·2
+2
+n
+)−1
+.
+Proof. For Point 1, let C ⊑ D be a Σ-inclusion and assume
+first that T
+Σ,n 
+6
+ 
+|= C ⊑ D, i.e., there is a model I of T
+Σ,n 
+and
+a d ∈ (C ⊓ ¬D)
+I 
+. Since T 
+−
+n 
+⊆ T
+Σ,n 
+and by Point (iv) of
+Lemma 30, I can be extended to a model I
+′ 
+of T
+n
+. Let J be
+the unravelling of I
+′ 
+into a tree with root d. Obviously, J is
+still a model of T
+n 
+and d ∈ (C ⊓¬D)
+J 
+. Since I |= T
+Σ,n
+, I is
+not strongly n-violating, and thus the same holds for J . By
+Point (iii) of Lemma 30, J can be extended to a model J 
+′ 
+of
+T
+n
+, and we have d ∈ (C ⊓ ¬D)
+J 
+′
+, thus T
+n 
+∪ T 
+′
+n 
+6
+ 
+|= C ⊑ D.
+Conversely, let T
+n 
+∪ T 
+′
+n 
+6
+ 
+|= C ⊑ D. Then there is a model
+I of T
+n 
+∪ T 
+′
+n 
+and a d ∈ (C ⊓ ¬D)
+I 
+. By (ii), I is not strongly
+n-violating, thus it is a model of T
+Σ,n 
+and we get T
+Σ,n 
+6
+ 
+|=
+C ⊑ D.
+
+For Point 2, assume that there is a uniform Σ-interpolant
+{⊤ ⊑ C
+T 
+} for T
+n 
+∪ T 
+′
+n 
+that is of size strictly smaller than
+2
+(2
+n
+·2
+2
+n
+)−2
+. Then the size of ¬C
+T 
+is strictly smaller than
+2
+(2
+n
+·2
+2
+n
+)−1
+. By Theorem 29, to obtain a contradiction it
+thus suffices to show that ¬C
+T 
+is a witness concept for non-
+conservativity of the extension of T
+n 
+with T 
+′
+n
+. First, since
+T
+n 
+∪ T 
+′
+n 
+|= ⊤ ⊑ C
+T 
+, ¬C
+T 
+is unsatisfiable relative to T
+n 
+∪ T 
+′
+n
+.
+And second, there clearly is a model I of T 
+−
+n 
+that is not a
+model of T
+Σ,n
+. Since {⊤ ⊑ C
+T 
+} and T
+Σ,n 
+are both uniform
+Σ-interpolants of T
+n 
+∪ T 
+′
+n
+, they are equivalent and thus there
+is a d ∈ ¬C
+I
+T 
+. By Point (iv) of Lemma 30, ¬C
+T 
+is satisfiable
+relative to T
+n
+. ❏
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

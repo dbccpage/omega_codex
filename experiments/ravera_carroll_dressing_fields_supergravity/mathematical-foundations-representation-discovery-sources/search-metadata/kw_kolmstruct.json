@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2611.41373",
+    "title": "The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold",
+    "abstract": "How many independent sources of priced risk are embedded in firm characteristics, and why do existing estimates differ so widely? We address these questions using the Kolmogorov-Arnold representation theorem to develop a two-layer Kolmogorov-Arnold Asset Pricing Model (KAPM): an inner layer that aggregates firm characteristics into synthetic factors and an outer layer that maps these factors into expected returns. We estimate KAPM using the Kolmogorov-Arnold Network (KAN), a state-of-the-art, interpretable machine-learning implementation of the theorem. The selected architecture contains eight synthetic factors, which deliver strong out-of-sample return predictability. A Bayesian analysis of these factors further favors a more parsimonious three-factor model that can explain the cross-section of stock returns, a task that traditional factors and individual anomalies fail to accomplish. Further analysis yields two important asset-pricing implications. First, layer-wise ablation tests compare several classes of asset-pricing models nested in KAPM and show that nonlinear effects of individual characteristics, even without interactions among them, suffice to achieve most of KAPM's out-of-sample portfolio performance. Second, KAPM factors draw on information from a broad range of anomaly themes, suggesting that its parsimonious factor structure does not imply that only a few anomalies matter. Overall, our results suggest that the parsimonious nonlinear structure of KAPM may suffice to capture the pricing-relevant information embedded in the factor zoo to explain the cross-section of asset returns.",
+    "publicationDate": "2026-11-30T15:15:41.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "The Hidden Structure of the Factor Zoo:\nWhen Asset Pricing Meets Kolmogorov–Arnold\nPeng Liu\n* \nMengyu Wang\n† \nYouyou Xu\n‡ \nHong Zhang\n§\nThis Draft: Nov 16, 2026\nAbstract\nHow many independent sources o..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "The Hidden Structure of the Factor Zoo:\nWhen Asset Pricing Meets Kolmogorov–Arnold\nPeng Liu\n* \nMengyu Wang\n† \nYouyou Xu\n‡ \nHong Zhang\n§\nThis Draft: Nov 16, 2026\nAbstract\nHow many independent sources o..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.08267",
+    "title": "Warped Wavelets Kolmogorov-Arnold Networks",
+    "abstract": "We propose the Warped Wavelets Kolmogorov-Arnold Networks (WWKAN). A Kolmogorov-Arnold Network (KAN) is an interpretable representation of a multivariate continuous function. It is used when the domain is bounded and represents the function as a combination of univariate functions, relying on splines to approximate each univariate function. In order to handle multiscale functions we replace splines by warped wavelets and introduce the warped wavelets KAN (WWKAN). Then, we prove theorems about its nonasymptotic rate of convergence in mean integrated squared error (MISE) under suitable conditions. WWKAN reach minimax rates up to a power of a logarithmic factor. When the errors are subexponential, we obtain a comparable result for the warped wavelet estimator of a function, using a type of thresholding. We present a simulation study comparing WWKAN and KAN approximation errors to the theoretical rates of WWKAN. The proposed network's performance is superior when the error has greater variance or the function is less smooth.",
+    "publicationDate": "2026-12-04T20:08:39.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Warped Wavelets Kolmogorov-Arnold Networks\nLucas Perondi Kist lpkist@ime.unicamp.br\nUniversidade Estadual de Campinas (UNICAMP)\nCampinas 13083, Brazil\nRodney Fonseca rodneyfonseca@ufba.br\nFederal Univ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "... A Kolmogorov-\nArnold Network (KAN) is an interpretable representation of a multivariate continuous\nfunction. It is used when the domain is bounded and represents the function as a combina-\ntion of un..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.40290",
+    "title": "Orbits as Strong Models: Kolmogorov Structure Function under Symmetry",
+    "abstract": "Strong models in algorithmic statistics are essentially the cells of simple partitions of $\\{0,1\\}^n$. We study the partitions that come from symmetry, the orbit partitions of groups acting on strings, and the structure function $h^G_x$ they induce. A set is a cell of such a partition exactly when its setwise stabiliser acts transitively on it, so $h^G_x$ is Kolmogorov's structure function restricted to $G$-homogeneous sets. For the full symmetric group this recovers all models and exactly the strong ones. For $GL(n,2)$ the cells are the linearly homogeneous sets, $h^{GL}_x$ lies in a band between $C(x)-\\alpha$ and $n-\\alpha$ with both edges attained, and some stochastic normal strings have simple structure that is invisible to linear symmetry. Writing each permutation group as a Burnside-ring type with a placement, we show that any space of symmetry hypotheses small enough to search is small enough to miss simple structure. Finally we cast the search for orbit models as value estimation on subgroup lattices, with computable bounds, certified training targets and a lattice version of Monte Carlo tree search.",
+    "publicationDate": "2026-09-30T17:49:15.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Orbits as Strong Models:\nKolmogorov Structure Function under Symmetry\nRomie Banerjee\nNovember 2026\nAbstract\nStrong models in algorithmic statistics are essentially the cells of simple partitions of {0..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Orbits as Strong Models:\nKolmogorov Structure Function under Symmetry\nRomie Banerjee\nNovember 2026\nAbstract\nStrong models in algorithmic statistics are essentially the cells of simple partitions of {0..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.34238",
+    "title": "Kolmogorov--Arnold stability under random translations",
+    "abstract": "We investigate the stability of Kolmogorov--Arnold representations under random translations.\nFor an arbitrary Borel probability measure on the unit cube, we show that every Borel target function admits an exact representation almost everywhere by a single Borel outer function applied to a randomly translated sum of universal continuous inner functions, provided that the law of the translation is singular with respect to Lebesgue measure.\nConversely, unless the input measure is concentrated on a finite set, singularity of the translation law is necessary.\nThe proof is based on approximation in the mean by Lipschitz outer functions and the Baire category theorem. For atomless input distributions, we also show that the optimal probability of exact recovery equals the mass of the singular component of the translation law.",
+    "publicationDate": "2026-12-21T07:58:56.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "KOLMOGOROV–ARNOLD STABILITY UNDER RANDOM TRANSLATIONS\nSVIATOSLAV V. DZHENZHER\nAbstract. We investigate the stability of Kolmogorov–Arnold representations under random transla-\ntions. For an arbitrary ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...tions. For an arbitrary Borel probability measure on the unit cube, we show that every Borel target\nfunction admits an exact representation almost everywhere by a single Borel outer function applied t..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.18721",
+    "title": "Terahertz and infrared links in controlled non-Kolmogorov turbulence",
+    "abstract": "Hybrid terahertz/infrared (THz/IR) links are usually modeled with Kolmogorov turbulence, but whether the turbulence spectral type matters equally for both bands has not been investigated. We transmit co-propagating 625 GHz and 1550 nm links through laboratory-controlled turbulence while a Mach-Zehnder interferometer and thermistors independently measure its spectral exponent and structure parameter on the shared path. Inlet-air temperature, not airflow speed, drives the exponent from Kolmogorov-like to non-Kolmogorov. At comparable structure parameters, this change reverses which model better reproduces the IR attenuation at the nominal inner scale, whereas the THz attenuation is insensitive to it. With type-matched models, predicted and measured bit-error-rate trends agree within 0.14 (IR) and 0.06 (THz) decades. IR predictions therefore require the spectral shape and inner scale, not turbulence strength alone.",
+    "publicationDate": "2026-11-09T02:53:54.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... Beijing 100081,\nChina\nAbstr act: Hybrid terahertz/infrared (THz/IR) links are usually modeled with Kolmogorov\nturbulence, but whether the turbulence spectral type matters equally for both bands has n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...while a Mach-Zehnder interferometer and thermistors\nindependently measure its spectral exponent and structure parameter on the shared path. Inlet-\nair temperature, not airflow speed, drives the expone..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.41608",
+    "title": "Quantum Bernstein--Kolmogorov--Arnold approximation",
+    "abstract": "This paper addresses the expressivity and representation gap in Quantum Neural Networks by establishing a quantum analogue of the classical Kolmogorov--Arnold representation theorem.\nWe propose a constructive approximation framework over fixed input coherent states, where the dependence of the function argument is embedded entirely in coordinate qubits, while the target function dictates a single outer unitary evolution.\nBy applying a Sprecher-type representation to the rotation angle of the state, we demonstrate that the multidimensional operator factorises into \\(2d+1\\) commuting universal inner observables.\nWe prove that the resulting measurement probability precisely reproduces the multidimensional Bernstein polynomial of the target function.\nFor any continuous multivariate function, the joint quantum state converges uniformly to the target output register, linking classical superposition theory with probabilistic and coherent quantum circuits.",
+    "publicationDate": "2026-10-30T11:43:46.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "QUANTUM BERNSTEIN–KOLMOGOROV–ARNOLD APPROXIMATION\nSVIATOSLAV V. DZHENZHER\nAbstract. This paper addresses the expressivity and representation gap in Quantum Neural Networks\nby establishing a quantum an..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "... constructive approximation framework over fixed input coherent states, where the dependence\nof the function argument is embedded entirely in coordinate qubits, while the target function dictates a\nsi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.02637",
+    "title": "Higher-Order Kolmogorov-Arnold Networks for Dynamics",
+    "abstract": "The ability to derive the governing equations of a dynamical system from data is essential for prediction and control across many scientific fields. Two challenges, however, are the expansion of candidate terms when reducing higher-order equations to first-order form and noise from estimating derivatives. We propose Higher-Order-KANDy, which addresses both problems by using delay and derivative (\"jet\") embeddings of the original data with derivative-ordered Kolmogorov-Arnold Networks for Dynamics (KANDy) layers stacked into a machine learning architecture. Compared with SINDy and WSINDy on noisy data, Higher-Order-KANDy learns governing equations without a candidate library (e.g., recovering the full-period $-\\sin(u)$ with nothing named in advance), natively for higher-order systems, and holds the correct term structure as noise grows, selecting the exact active set on every seed at noise levels up to 7.5% where an oracle weak-form regression admits a spurious term, though the oracle remains the more accurate coefficient estimator. We leverage the relationship between delay and differential embeddings, along with the Kolmogorov-Arnold representation theorem, to construct a delay-to-jet map and learn it as a Kolmogorov-Arnold network to preserve derivative structure and provide meaningful terms that appear in the governing equation. In our synthetic benchmarks, this construction recovers equations in the presence of coarse sampling and noise.",
+    "publicationDate": "2026-10-02T00:53:16.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "HIGHER-ORDER KOLMOGOROV-ARNOLD NETWORKS\nFOR DYNAMICS\nKevin Slote\nClarkson Center for Complex Systems Science\nClarkson University\nPotsdam, NY, USA\nkslote@clarkson.edu\nJeremie Fish\nClarkson Center for C..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...in(u) with nothing named in advance), natively for higher-order\nsystems, and holds the correct term structure as noise grows, selecting the exact\nactive set on every seed at noise levels up to 7.5% wh..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.05408",
+    "title": "Generating Kolmogorov spectra and structure functions with a Rosenhead profile trefoil vortex knot",
+    "abstract": "Motivated by recent experimental observations by Matsuzawa et al. (2026) of colliding several vortex rings within a water tank, this paper extends a compact trefoil vortex simulation to later times and generates a persistent ==energy spectrum that obeys Kolmogorov scaling, together with other statistics characteristic of fully developed turbulence, including structure function scaling. This temporal extension uses a larger (4pi)3 periodic domain, with the improved compactness being achieved by the use of an algebraic Rosenhead vorticity profile, from which viscosity(nu)-independent finite energy dissipation is generated and pre-reconnection convergence of nu1/4-dependent higher-order vorticity moments. These properties suggest, perhaps for the first time, how decaying Navier-Stokes simulations can generate fully-developed turbulent flow from an unforced initial state that is far from boundaries, thereby suggesting how further simulations at higher values of Re could be harnessed for experimental comparisons. Moreover, the exponents for the energy decay and the integral scale growth, E(t)~(t+t0)-10/7 and and ell(t)~(t+t0)2/7, follow those based upon preservation of the Loitsyanskii integral. On a related question, an integral scale growth rate ell that is close to the experiment rate of ellX~(t+t0)(0.16or1/7)is only obtained if the Fourier modes at the scale of the periodic domain are not considered.",
+    "publicationDate": "2026-10-04T17:48:58.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "1\nGenerating Kolmogorov spectra and structure functions with a Rosenhead profile\ntrefoil vortex knot\nRobert M. Kerr\nUniversity of Warwick, Coventry CV4 7AL, UK\nMotivated by recent experimental observa..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "1\nGenerating Kolmogorov spectra and structure functions with a Rosenhead profile\ntrefoil vortex knot\nRobert M. Kerr\nUniversity of Warwick, Coventry CV4 7AL, UK\nMotivated by recent experimental observa..."
+      }
+    ]
+  }
+]

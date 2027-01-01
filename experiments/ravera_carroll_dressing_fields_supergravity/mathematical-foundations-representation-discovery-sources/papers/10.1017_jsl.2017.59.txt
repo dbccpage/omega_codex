@@ -1,0 +1,12 @@
+# A SYNTACTIC CHARACTERIZATION OF MORITA EQUIVALENCE
+Dimitris Tsementzis
+2017-12-01 · 35 citations
+DOI: https://doi.org/10.1017/jsl.2017.59
+PDF: https://arxiv.org/pdf/1507.02302
+
+We characterize Morita equivalence of theories in the sense of Johnstone in terms of a new syntactic notion of a common definitional extension developed by Barrett and Halvorson for cartesian, regular, coherent, geometric and first-order theories. This provides a purely syntactic characterization of the relation between two theories that have equivalent categories of models naturally in any Grothendieck topos.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

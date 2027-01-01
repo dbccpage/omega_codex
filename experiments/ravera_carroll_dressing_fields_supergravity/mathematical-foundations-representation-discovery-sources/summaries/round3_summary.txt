@@ -1,0 +1,264 @@
+### kw_complete_ai [keyword] 'making abstract interpretations complete' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2607.09128 | 2026-07-10 | Elusive but Coverable: The Recursion-Theoretic Structure of Complete Abstract Interpretations v=0 | Elusive but Coverable: The Recursion-Theoretic Structure of Complete Abstract Interpretations Nicklas Carpenter and Roberto Giacobazzi University of Arizona {npcarpenter | giacobaz
+  - 2606.19686 | 2026-06-18 | Effect Systems as Abstract Interpretations v=4 | Effect Systems as Abstract Interpretations Colin S. Gordon ✉ Drexel University Philadelphia, USA csgordon@drexel.edu Abstract Many forms of static reasoning about program behaviour
+  - 2611.19126 | 2026-11-14 | A Nonlinear Abstract Domain for Bayesian Neural Networks v=0 | ...icitly model epistemic uncertainty by leveraging probability distributions over network parameters, making them better suited for risk-aware decision-making. Yet soundly propaga
+  - 2612.08349 | 2026-12-04 | Rook interpretations of the Lah numbers v=0 | ...ska 8, 6000 Koper, Slovenia 3 University of Primorska, UP IAM, Muzejski trg 2, 6000 Koper, Slovenia Abstract. The Stirling numbers of the first and second kinds have well-known 
+  - 2611.18383 | 2026-11-13 | Self-Interpretations and Kraj\'ı{č}ek-Theories v=0 | SELF-INTERPRETATIONS AND KRAJ´I ˇCEK-THEORIES ALBERT VISSER Abstract. We study self-interpretations of theories and their connection to Kraj´ıˇcek-theories. Our two main results ar
+  - 2612.collatz-real-matrix-barrier | 2026-12-09 | Real Matrix Interpretations Remove No Rule of collatz-T v=0 | ...RCID https://orcid.org/0009-0006-7538-4661 11 December 2026 · v1.16.1 · Preprint, not peer reviewed Abstract Every finite-dimensional nonnegative real matrix family weakly orien
+  - 2611.14552 | 2026-11-02 | Piecewise Interpretations in Many-Sorted Logic v=0 | Piecewise Interpretations in Many-Sorted Logic Benjamin Zayton ∗ Abstract Piecewise interpretations, introduced by Visser, generalize ordinary interpretations between first-order t
+  - 2611.08474 | 2026-11-05 | Limitations of Interpretations in Semiring Semantics v=1 | ....edu.au Phokion G. Kolaitis University of California Santa Cruz kolaitis@ucsc.edu November 20, 2026 Abstract Interpretations have been widely used in the study of provenance of 
+### kw_blackwell [keyword] 'Blackwell comparison of experiments sufficient statistic' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.blackwell-async-pipeline-verification | 2026-12-09 | Verifying NVIDIA Blackwell Asynchronous Pipelines: Cross-Proxy Safety and Exact Cutoffs in Lean 4 v=2 | Verifying NVIDIA Blackwell Asynchronous Pipelines: Cross-Proxy Safety and Exact Cutoffs in Lean 4 Anton Shuravin Independent Researcher December 2026 Abstract NVIDIA Blackwell GPUs
+  - 2612.26434 | 2026-12-16 | Determinacy for Blackwell games with unbounded payoff functions v=0 | Determinacy for Blackwell games with unbounded payoff functions * Galit Ashkenazi-Golan † János Flesch ‡ Arkadi Predtetchinski § Eilon Solan ¶ Omri Nisan Solan ‖ December 17, 2026 
+  - 2612.08293 | 2026-12-04 | Exact finite-sample inference in a discrete Neyman--Scott problem via a latent sufficient statistic v=0 | ...ed on a supremum over the nuisance parameters become conservative and hard to compute as the number of strata grows. Splitting each main count into its unobserved signal and bac
+  - 2611.00510 | 2026-10-31 | Beyond Blackwell: Constrained Data Processing Inequalities v=2 | Beyond Blackwell: Constrained Data Processing Inequalities Brendan van Rooyen Epigraph Solutions brendan.vanrooyen@outlook.com Abstract We study the comparison of statistical exper
+  - 2609.35062 | 2026-09-28 | Blackwell Boundaries v=0 | Blackwell Boundaries Shuo Li Liu shuoliliu@princeton.edu September 2026 Abstract We give a finite simplex theorem. When the number of states equals the number of source sig- nals a
+  - 2612.40161 | 2026-12-24 | Approximate Equilibria in Multiplayer Blackwell Games v=0 | Approximate Equilibria in Multiplayer Blackwell Games ∗ Zihang Yin December 23, 2026 Abstract I prove that every multiplayer stochastic game with finitely many players and actions,
+  - 2612.19167 | 2026-12-09 | Dissecting NVIDIA Blackwell: Tensor Memory And The Limits Of Isolated Kernel Benchmarks v=0 | DISSECTING NVIDIA BLACKWELL: TENSOR MEMORY AND THE LIMITS OF ISOLATED KERNEL BENCHMARKS Yunwei Li 1 Zhongzhu Zhou 2 Zhaofu Li 3 ABSTRACT Blackwell GPUs keep tensor-core accumulator
+  - 2612.14177 | 2026-12-09 | Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell v=2 | Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell wildcard* December 9, 2026 Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Black
+### kw_fca [keyword] 'formal concept analysis attribute exploration' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2608.29311 | 2026-08-29 | Formal Concept Analysis with Three Types of Negation v=0 | ...he State Key Laboratory for Novel Software Technology, Nanjing University, P.R. China [KFKT2020B01] Formal Concept Analysis with Three Types of Negation Zhenghua Pan School of M
+  - 2612.42901 | 2026-12-26 | Beyond Erasure: Editing Text-to-Image Diffusion Models to Generate a Concept with a Chosen Attribute v=0 | Beyond Erasure: Editing Text-to-Image Diffusion Models to Generate a Concept with a Chosen Attribute Zvika Guttman 1 Shimon Malnick 1 Ohad Fried 2 1 Tel Aviv University 2 Reichman 
+  - 2607.01773 | 2026-07-02 | Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis v=25 | Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis Yujin Yang yujinyang@hanyang.ac.kr Hanyang University Seoul, Korea Heejung Lee ∗ stdream@hanyang.a
+  - 2608.26631 | 2026-08-27 | Quantales as formal concept lattices v=3 | Quantales as formal concept lattices Lili Shen a , Xiaojuan Zhao b,∗ a School of Mathematics, Sichuan University, Chengdu 610064, China b School of Mathematics, Southwest Jiaotong 
+  - 2612.20190 | 2026-12-12 | Unsupervised Concept Discovery with Dirichlet Concept Diffusion Models v=0 | Unsupervised Concept Discovery with Dirichlet Concept Diffusion Models Yuchong Geng Ao Tang School of Electrical and Computer Engineering Cornell University Ithaca, NY 14853 {yg534
+  - 2607.26776 | 2026-07-29 | Possibilistic operators in Formal Concept Analysis as Kan extensions v=1 | Possibilistic operators in Formal Concept Analysis as Kan extensions Torgeir Aambø ∗ Abstract In this paper we prove that Dubois–Prade’s eight possibilistic operators in Formal Con
+  - 2611.35512 | 2026-11-26 | Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control v=0 | Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control Qingcheng Zhao 1 Karran Pandey 1 Or Patashnik 2 Karan Singh 1 1 University of Toronto 2 Tel Aviv University
+  - 2612.03059 | 2026-12-02 | LLM-Assisted Exploration of Equally Good Concept Bottleneck Models v=1 | LLM-Assisted Exploration of Equally Good Concept Bottleneck Models Haosen Shi 1∗ , Sichao Li 2∗ , Sai Ma 3 , Chudi Zhong 4† 1 Xi’an Jiaotong-Liverpool University 2 The University o
+### kw_gat_sketch [keyword] 'generalized algebraic theories sketches' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.16218 | 2026-12-10 | Sketches, Theories, and the Small Object Argument v=0 | ...f the sketch of groups taken in the category of topological spaces. A prior categorical approach to algebraic structures was introduced by Lawvere in his 1963 thesis [17, 18]. A
+  - 2608.27667 | 2026-08-27 | A categorical model structure for generalized algebraic theories v=0 | A categorical model structure for generalized algebraic theories Daniel Almeida ∗ Abstract We describe a (combinatorial, monoidal, Cat-enriched) Quillen model structure on the cate
+  - 2607.28540 | 2026-07-30 | Algebraic coherators, controlled theories, and Grothendieck realizations v=3 | ALGEBRAIC COHERATORS, CONTROLLED THEORIES, AND GROTHENDIECK REALIZATIONS JOHNATHON TAYLOR Abstract. We introduce a construction of algebraic coherators for Grothendieck ∞- groupoid
+  - 2610.20788 | 2026-10-14 | Sliced Wasserstein Sketches with Error Certificates v=1 | Sliced Wasserstein Sketches with Error Certificates Elaheh Akbari 1 , James Liu 1 , Keaton Hamm 2 , Soheil Kolouri 1 1 College of Connected Computing, Vanderbilt University 2 Depar
+  - 2610.08608 | 2026-10-06 | Derived supergeometry and perfect obstruction theories on algebraic superstacks v=5 | ... 1. INTRODUCTION 1.1. Overview and motivation. Algebraic geometry can be seen as “contained in”, or generalized by two modern theories: derived algebraic geometry (DAG, for shor
+  - 2610.01608 | 2026-10-01 | Solvable Algebraic Generalized Ricci Solitons in low dimensions v=0 | SOLVABLE ALGEBRAIC GENERALIZED RICCI SOLITONS IN LOW DIMENSIONS LORENZO MUCCIANTE Abstract. We prove new structural results for algebraic generalized Ricci solitons on solvable Lie
+  - 2610.18433 | 2026-10-13 | Algebraic Direct Sums and Generalized Drazin Invertibility v=1 | Algebraic Direct Sums and Generalized Drazin Invertibility Zakariae Aznay Fadil Chabbabi Laboratory (A.F.N.L.A), Department of Mathematics, Faculty of Sciences, Abdelmalek Essaâdi 
+  - 2610.08859 | 2026-10-05 | Harmonic torsion of algebraic generalized Ricci solitons and the structure of solvable extensions v=0 | HARMONIC TORSION OF ALGEBRAIC GENERALIZED RICCI SOLITONS AND THE STRUCTURE OF SOLVABLE EXTENSIONS HUIBIN CHEN, ZHIQI CHEN, AND FUHAI ZHU Abstract. We prove harmonicity for nonshrin
+### kw_operad [keyword] 'operads algebraic theories monads' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2610.41904 | 2026-10-30 | Lax-idempotent monads in homotopy theory v=3 | ...table (∞, 1)-categories, with left adjoint given by the symmetric (∞, 1)-topos. We also show that ∞-operads are comonadic over symmetric monoidal (∞, 1)-categories through the m
+  - 2607.28540 | 2026-07-30 | Algebraic coherators, controlled theories, and Grothendieck realizations v=3 | ALGEBRAIC COHERATORS, CONTROLLED THEORIES, AND GROTHENDIECK REALIZATIONS JOHNATHON TAYLOR Abstract. We introduce a construction of algebraic coherators for Grothendieck ∞- groupoid
+  - 2301.01199 | 2023-01-03 | From analytic monads to $\infty$-operads through Lawvere theories v=4 | FROM ANALYTIC MONADS TO 1-OPERADS THROUGH LAWVERE THEORIES RUNE HAUGSENG Abstract. We show that Lurie’s model for 1-operads (or more precisely a “flagged” or “pinned” version there
+  - 1110.3294 | 2011-10-14 | Algebraic theories, monads, and arities v=0 | ...ant interest from both semantics and higher category theory. A discussion on the promising field of operads is then provided as appendix. 1 Introduction In logics or semantics, 
+  - 2605.13533 | 2026-05-13 | Monads and Distributive Laws in Substructural Contexts (Extended Version) v=4 | Monads and Distributive Laws in Substructural Contexts (Extended Version) Soichiro Fujii # National Institute of Informatics, Tokyo, Japan Yun Chen Tsai # National Institute of Inf
+  - 2607.09595 | 2026-07-10 | Generalized action monads and descent v=4 | ...mmetry of a set to general categories, unifying continuous group actions, smooth group actions, and algebraic group actions, among others. In [6], an important generalization of
+  - 1712.06469 | 2017-12-18 | $\infty$-Operads as Analytic Monads v=4 | arXiv:1712.06469v3 [math.AT] 29 Oct 2020 ∞-OPERADS AS ANALYTIC MONADS DAVID GEPNER, RUNE HAUGSENG, AND JOACHIM KOCK Abstract. We develop an ∞-categorical version of the classical t
+  - 2603.19854 | 2026-03-20 | Operads and equivariance v=2 | Operads and equivariance Alexander S. Corner alex.corner@shu.ac.uk Nick Gurski nick.gurski@case.edu Abstract Operads were originally defined by May to have right actions of the sym
+### kw_hashcons [keyword] 'hash consing substitution trees term indexing' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2509.20534 | 2025-09-24 | Efficient Symbolic Computation via Hash Consing v=1 | Efficient Symbolic Computation via Hash Consing BOWEN ZHU, MIT, USA AAYUSH SABHARWAL, JuliaHub, India SONGCHEN TAN, MIT, USA YINGBO MA, Independent Researcher, USA ALAN EDELMAN, MI
+  - 2612.13463 | 2026-12-08 | Substitution Decomposition Trees, Z-Integrals, and the Planar Packing Problem v=0 | Substitution Decomposition Trees, Z-Integrals, and the Planar Packing Problem Freddy Cachazo, a Matteus Froese, b Bruno Giménez Umbert, c,d and Rowan Yeats b a Perimeter Institute 
+  - 2609.27279 | 2026-09-23 | EnSIMem: Entity-Structured Indexing for Long-Term Agent Memory v=19 | ENSIMEM: ENTITY-STRUCTURED INDEXING FOR LONG-TERM AGENT MEMORY Xuanyu Meng 1 , Xing Fan 2 , Xinyi Fan 1 , Chenlei Guo 2 , Yixuan Xie 1 , Jiawei Han 1 1 University of Illinois Urban
+  - 2612.07147 | 2026-12-04 | RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting v=0 | Preprint RIM-HASH: RETRIEVABLE INFORMATION MAXIMIZATION BASED MULTIRESOLUTION HASH ENCODING FOR EFFICIENT SIGNAL FITTING Linfeng Ye 1 , Zhixiang Chi 1 , Wenbo Yang 2 , Wei Zhang 3 
+  - 2611.33508 | 2026-11-24 | Merkle Trees Minimize Verifier Complexity in the ROM v=0 | ...l.com Abstract Nearly five decades after their introduction, Merkle trees remain the most efficient hash-based vector commitments. They compress a vector x ∈ {0, 1} n into a com
+  - 2612.25238 | 2026-10-21 | MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG v=0 | ...entroid Routing Tree designed for streaming updates. MCHRAG first partitions embeddings into coarse hash buckets via hyperplane locality-sensitive hashing, then builds a coarse-
+  - 2610.27151 | 2026-10-19 | Caterpillar trees are asymmetric, balanced trees are symmetric v=1 | ...tures the symmetries in allele distribu- tions of ultrametric mechanistic models of coalescence and substitution in mathematical phylogeny. The dimension of this model with resp
+  - 2610.41353 | 2026-10-30 | Separating hash families with large universe II v=0 | Separating hash families with large universe II Xin Wei ∗ Gennian Ge † Abstract For fixed integers t, k ≥ 2, put N = (t − 1)(k − 1) + 1. We prove that the maximum universe size of 
+### kw_egraph_extract [keyword] 'e-graph extraction complexity' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.04180 | 2026-12-02 | Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction v=0 | Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction Bin Sun State Key Lab of Processors, Institute of Computing Technology, Chinese Academy of Sciences Be
+  - 2612.36662 | 2026-12-22 | CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction v=2 | ... University of China, Suzhou, China ∗ Equal contribution. † Corresponding author. ABSTRACT Knowledge-graph-based retrieval-augmented generation relies on an LLM extrac- tor to b
+  - 2609.31887 | 2026-09-25 | Efficient Extraction for Effectful E-Graphs v=0 | Efficient Extraction for Effectful E-graphs OLIVER FLATT, University of Washington, USA ANJALI PAL, University of Washington, USA YIHONG ZHANG, University of Washington, USA RYAN T
+  - 2612.03503 | 2026-12-02 | E-WL: Sampling-Free Uncertain Graph Embeddings v=0 | ...nder Possible World Semantics (PWS). We ask whether a single fixed-length vector can serve as a whole-graph surrogate for learn- ing over uncertain graph collections, and presen
+  - 2612.12507 | 2026-12-08 | PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison v=0 | PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison Yuanhao Li 1,† , Keyuan Lai 1,2,† , Weixiang Ben 3 , Taiwu
+  - 2612.18457 | 2026-12-11 | On the Computational Complexity of Explaining Graph Neural Networks v=0 | Preprint On the Computational Complexity of Explaining Graph Neural Networks Christoph Sandrock ∗ TU Wien, Vienna, Austria christoph.sandrock@tuwien.ac.at Thomas Gärtner TU Wien, V
+  - 2612.01462 | 2026-12-01 | From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction v=0 | 1 From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction Leye Zhang 1 ，Shijiao Tang 1,* ，Hongjun Zhang 2 （1. Nanjing Audit University Jinshen 
+  - 2609.13276 | 2026-09-08 | E-ALS: Approximation-Potential-Aware E-Graph Rewriting for Approximate Logic Synthesis v=0 | E-ALS: Approximation-Potential-Aware E-Graph Rewriting for Approximate Logic Synthesis Bin Sun 1,2 , Jianan Mu 1 , Jiaxi Zhang 4 , Rengang Zhang 1,2 , Zhiteng Chao 1 , Jing Ye 1,2,
+### kw_obstruction_sheaf [keyword] 'sheaf cohomology obstruction contextuality' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.condensed-cohomology-quantum-information | 2026-12-24 | Information as the Primitive Object: Condensed Cohomology and Quantum Information Part III of Toward a Condensed Representation Theory of Physics v=0 | ...series established that the assignment of quantum observables to regions organizes into a condensed sheaf, but that the assignment of quantum states does not: the state functor 
+  - 2612.40462 | 2026-12-24 | A sheaf theory framework for spline spaces v=1 | A SHEAF THEORY FRAMEWORK FOR SPLINE SPACES BEIHUI YUAN Abstract. We develop a sheaf-theoretic framework for studying how local smoothness conditions determine global spline spaces 
+  - 2605.00975 | 2026-05-01 | Sheaf-Theoretic Preparation Contextuality v=3 | Sheaf-Theoretic Preparation Contextuality Tom Williams, 1 Mina Doosti, 1 and Farid Shahandeh 2 1 School of Informatics, Quantum Software Lab, University of Edinburgh, United Kingdo
+  - 2612.32559 | 2026-12-19 | Quantum Estimation of Normalized Persistent Sheaf Betti Numbers v=0 | Quantum Estimation of Normalized Persistent Sheaf Betti Numbers Minghua Wang and Vasileios Maroulas Department of Mathematics, University of Tennessee, Knoxville, TN 37996, USA. Ab
+  - 2612.39648 | 2026-12-23 | Local sheaf spectral analysis of protein-ligand binding energies v=0 | Local sheaf spectral analysis of protein-ligand binding energies Jian Liu ∗ Xiugui Liu † Hongsong Feng ‡ December 24, 2026 Abstract Protein–ligand binding affinity depends on the s
+  - 2609.17294 | 2026-09-15 | ConteXtuAlity: an open source Python package for contextuality v=2 | ... computing vari- ous quantities related to contextuality. This package features an interface to the sheaf theoretic framework for contextuality, providing an implementation of m
+  - 2609.23977 | 2026-09-21 | Binding-Motivated Contextuality: A Cross-Domain Cyclic Test in Perception and Judgment v=6 | ...mology class. Only contextuality is tested, since binding’s own residual vanishes here. Building on sheaf formulations of predictive coding (Seely 2025) and contextuality (Abram
+  - 2610.28455 | 2026-10-20 | A Bochner Weitzenböck Decomposition for Cellular Sheaf Laplacians, Curvature and Neural Sheaf Diffusion v=8 | A Bochner–Weitzenb¨ock Decomposition for Cellular Sheaf Laplacians, Curvature and Neural Sheaf Diffusion Francesco Maria Guadagnuolo 1,2∗ Alessio Borgi 1,3 Dorina Thanou 4 Pietro L
+### kw_orthogonal_fact [keyword] 'orthogonal factorization systems lifting' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.29924 | 2026-11-23 | Orthogonal lifting and amenability in ultrapowers v=0 | ORTHOGONAL LIFTING AND AMENABILITY IN ULTRAPOWERS MINGHUI MA, WENMING WU, AND YIFENG YE Abstract. Let M be a type II 1 factor and let ω be a free ultrafilter on N. We prove that an
+  - 2611.27838 | 2026-11-20 | Elementary Factorization For Continuous Orthogonal Matrices v=0 | ELEMENTARY FACTORIZATION FOR CONTINUOUS ORTHOGONAL MATRICES GAOFENG HUANG AND PHAN QUOC BAO TRAN Abstract. We prove that every nullhomotopic continuous map, from a finite-dimension
+  - 2612.04379 | 2026-11-27 | MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression v=0 | MORS: METRIC-ORTHOGONAL SPARSE FACTORIZA- TION FOR LOSS-AWARE LLM COMPRESSION Denis Makhov 1,2∗ , Magauiya Zhussip 1,2 , Stamatis Lefkimmiatis 1,2 1 MWS AI, 2 ITMO University ∗ Cor
+  - 2608.29261 | 2026-08-29 | Factorization Systems on $\infty$-Categories: Un/Straightening and Monadicity v=1 | ...sm in C factors as an egressive morphism followed by an ingressive morphism and the two classes are orthogonal, i.e. every lifting problem a x b y admits a unique solution. In t
+  - 2612.25790 | 2026-12-16 | Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting? v=0 | Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting? Irhas Gill Ravi Garg Mahalakshmi Sabanayagam Hemanth Saratchandran Simon Lucey Australian Institute of 
+  - 2609.39317 | 2026-09-30 | Orthogonal Model Structures v=5 | ORTHOGONAL MODEL STRUCTURES YANG GAO, YU-XIAO YANG, PU ZHANG ∗ SCHOOL OF MATHEMATICAL SCIENCES SHANGHAI JIAO TONG UNIVERSITY, SHANGHAI 200240, CHINA Abstract. This paper studies or
+  - 2612.11326 | 2026-12-07 | Minimal factorization of symmetric matrices over finite chain rings v=0 | ...roblem introduced by Lempel to finite chain rings and establish its connection to the shortest self-orthogonal embedding problem for linear codes over finite chain rings. For fi
+  - 2609.07678 | 2026-09-07 | Piñeiro mixed orthogonal polynomials and bidiagonal factorization v=0 | PIÑEIRO MIXED ORTHOGONAL POLYNOMIALS AND BIDIAGONAL FACTORIZATION AMÍLCAR BRANQUINHO 1 , JUAN E. F. DÍAZ 2 , ANA FOULQUIÉ-MORENO 3 , AND MANUEL MAÑAS 4 Abstract. We study mixed mul
+### kw_egg_equality [keyword] 'egg fast extensible equality saturation' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.00698 | 2026-12-01 | Equality Saturation as an Abstract Interpretation v=0 | ...lity saturation. Many prior works extend e-graphs with the ability to reason about these concepts: Peggy represents branches and loops as cyclic terms [65], slotted and lifting 
+  - 2610.01198 | 2026-10-01 | Associativity and Commutativity in Equality Saturation v=1 | Associativity and Commutativity in Equality Saturation TARIK ROSIN, Saarland University, Germany MARCEL ULLRICH, Saarland University, Germany SEBASTIAN HACK, Saarland University, G
+  - 2609.14527 | 2026-09-13 | Equality saturation theory exploration à la carte v=2 | Equality saturation theory exploration `a la carte A N JA L I PA L University of Washington, USA (email: anjalip@cs.washington.edu) B R E T T S A I K I University of Washington, US
+  - 2004.03082 | 2020-04-07 | egg: Fast and Extensible Equality Saturation v=3 | egg: Fast and Extensible Equality Saturation MAX WILLSEY, University of Washington, Seattle, USA CHANDRAKANA NANDI, University of Washington, Seattle, USA YISU REMY WANG, Universit
+  - 2609.12330 | 2026-09-11 | Unleashing the Power of Equality Saturation for Tensor Program Superoptimization v=4 | ...ram benchmarks, EqiForge achieves a geometric mean speedup of 1.32× and a maximum of 2.74× over the fastest available baseline per configuration. Its attention kernels outperfor
+  - 2605.28694 | 2026-05-27 | E-Path: Equality Saturation for Control-Flow Graphs v=1 | E-Path: Equality Saturation for Control-Flow Graphs Guillermo Garcia Abstract Modern equality saturation systems excel at expression-level rewrites by exploring large spaces of equ
+  - 2611.22316 | 2026-11-17 | Lord/Egg of the LRDs: One geometry for its many faces v=0 | Astronomy & Astrophysics manuscript no. paper ©ESO 2026 November 18, 2026 Lord/Egg of the LRDs: One geometry for its many faces Piero Madau 1, 2 , Roberto Maiolino 3, 4, 5 , Xihan 
+  - 2507.11897 | 2025-07-16 | Towards Relational Contextual Equality Saturation v=1 | ...itioned on where a term appears in an expression. Existing work has brought contextual reasoning to egg; in this paper, we share our ongoing work to extend this to relational eq
+### kw_grokking_groups [keyword] 'grokking group operations neural networks' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2610.36113 | 2026-10-26 | Scaling and Renormalization in Neural Networks: An Effective Renormalization-Group Description of Grokking v=9 | Scaling and Renormalization in Neural Networks: An Effective Renormalization-Group Description of Grokking Min Chen 1 Junqi Wang 1 Zeguan Wu 1 Wenhao Huang 2 Junyu Liu 1 1 Departme
+  - 2611.18396 | 2026-11-13 | Deep Neural Networks Training Efficiency: Does Grokking Modify its Dynamics? v=0 | Deep Neural Networks Training Efficiency: Does Grokking Modify its Dynamics? Eduardo Cueto-Mendoza John D. Kelleher Technological University Dublin Trinity College Dublin Abstract 
+  - 2612.26251 | 2026-12-16 | The Geometric Origin of Grokking: Accelerating Generalization via Active Structural Reorganization v=0 | The Geometric Origin of Grokking: Accelerating Generalization via Active Structural Reorganization Kefei Tao * 1 Zhang Zhang * 2 Mingze Qi 1 Xiaojun Duan 1 Abstract Grokking, the p
+  - 2611.37934 | 2026-11-27 | A Quantum Duality for Grokking Transformers v=0 | Last Update: November 30, 2026 A Quantum Duality for Grokking Transformers Yu-An Chen 1, 2 Henry Liao 3 Jerry Yao-Chieh Hu 1 1 Department of Computer Science, College of Connected 
+  - 2612.44264 | 2026-12-28 | Grokking on Interpolation Fibers: Kernel Tracking and Weight-Decay Clocks in Deep Nonlinear Networks v=0 | Grokking on Interpolation Fibers: Kernel Tracking and Weight-Decay Clocks in Deep Nonlinear Networks Taeyoung Kim taeyoungkim@kias.re.kr Center for AI and Natural Sciences Korea In
+  - 2611.41174 | 2026-11-30 | Delayed Robustness Is Not Grokking v=0 | Delayed Robustness Is Not Grokking Stijn van den Beemt 1 Twan van Laarhoven 1 Marco Loog 1 Abstract We analyze the phenomenon of delayed robust- ness, where a neural network traine
+  - 2610.35112 | 2026-10-26 | Subspace Crystallization in Grokking: Rank Compression Tracks the Phase Transition v=7 | Subspace Crystallization in Grokking: Rank Compression Tracks the Phase Transition Shlok Mehendale ∗ Lossfunk Paras Chopra Lossfunk Abstract Grokking describes understanding someth
+  - 2611.30116 | 2026-11-23 | Grokking as a Subspace Search: Computing the Destination Before Training v=0 | Grokking as a Subspace Search: Computing the Destination Before Training Sunjae Jeong 1 2 Jaeseung Kim 1 Hyoseok Hwang 2 Abstract Grokking is the phenomenon in which a neural netwo
+### kw_mathlib_graph [keyword] 'Mathlib dependency graph network' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2604.24797 | 2026-04-26 | The Network Structure of Mathlib v=6 | The Network Structure of Mathlib Xinze Li 1 Nanyun Peng 2,4 Simone Severini 3,4 Patrick Shafto 5 Abstract The ongoing development of Lean 4’s Mathlib has produced a macroscopic str
+  - 2612.tr5-lean4-spin-graph-psd-verification | 2026-12-22 | Zero-Dependency Machine-Checked Operator Certificates for Quantum Spin-Graph Frustration Bounds and Entanglement Windows in Pure Lean 4 v=0 | ...ncy Lean 4.35.0 formalization (GraphPSDBounds.lean, v0.7, 1,999 lines, 102,922 bytes, zero external Mathlib imports, zero sorry placeholders, zero compiler warnings) that machin
+  - 2611.31811 | 2026-11-24 | How Far Apart Are Two Proofs? Measuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib v=0 | How Far Apart Are Two Proofs? Measuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib Nikolaos Nikolaou University College London 23 November 2026 Abstract We now live 
+  - 2610.41536 | 2026-10-30 | DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving v=3 | ...3,805 manually curated informal+formal nodes that capture rare, research-level premises absent from Mathlib4. We further pair it with the extraction of comprehensive, typed, mul
+  - 2610.30843 | 2026-10-22 | Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries v=2 | Preprint. Under review. LEAN FINDER V2: SEMANTIC SEARCH FOR MATHLIB THAT DISAMBIGUATES USER QUERIES Jialin Lu 1∗ Xiaoyu Liu 1∗ Hengrui Luo 2 Rodrigo Stehling 1 Linxi Liu 3 Weiran S
+  - 2611.29603 | 2026-11-22 | Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems v=0 | ...luated Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems Samuel Leßmann 1(B) , Simon Henniger 2 , Gabriel Poesia 3 , 
+  - 2610.11695 | 2026-10-08 | Structured Sentiment Analysis Using Sequence Labeling as Dependency Graph Parsing v=0 | Structured Sentiment Analysis Using Sequence Labeling as Dependency Graph Parsing Muhammad Imran a,∗ , Ana Ezquerro b , Carlos Gómez-Rodríguez a , Anders Søgaard c and David Vilare
+  - 2611.00838 | 2026-10-31 | Can Agentic AI Undermine Its Own Assurance Loop? Closed-Loop Dependency Assurance for Cognitive Network Digital Twins v=3 | 1 Can Agentic AI Undermine Its Own Assurance Loop? Closed-Loop Dependency Assurance for Cognitive Network Digital Twins Ahmed Hussain, Konstantinos Kalogiannis, Salahuddin Salahudd
+### emb_obstruction2 [embedding] 'obstruction to lifting or factorization requires extending the representation with new generators' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.16061 | 2026-12-10 | Computing a Chow Ring that is not generated by Chern Classes v=0
+  - 2608.24762 | 2026-08-25 | Beyond Uniform Local Isometry and Topology: FactoMap for Disentangled Representations v=5
+  - 2609.25024 | 2026-08-13 | Pushout Attachments and Conditional Complexity of Executable Models v=0
+  - 2607.21176 | 2026-07-23 | Mixed Hodge formality v=9
+  - 2607.16528 | 2026-07-17 | Hierarchical Domain Generalization v=5
+  - 2607.18588 | 2026-07-20 | Non-liftable varieties via etale cohomology rings v=1
+  - 2607.11853 | 2026-07-13 | An obstruction to lifting schemes to spectral schemes v=1
+  - 2606.07303 | 2026-06-05 | Bootstrap Theory of Representational Emergence (TBER): Explanatory Insufficiency, Transition Regimes, and the Emergence of New Representational Levels v=2
+  - 2605.14033 | 2026-05-13 | Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents v=3
+  - 2601.22907 | 2026-01-30 | Examples of finitely presented groups with strong fixed point properties and property (T) v=2
+### emb_generative [embedding] 'compression that generates previously unseen mathematical constructions rather than merely fitting a corpus' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.43157 | 2026-12-27 | Data Compression via Coding Agents v=0
+  - 2611.07233 | 2026-11-04 | Neural Compression over Equivalence Classes: Exact Gauges and Functional Rate-Distortion v=3
+  - 2609.32597 | 2026-09-26 | Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression v=0
+  - 2606.19770 | 2026-06-18 | An Information Theoretic Framework for Graph Novelty Generation via Latent Mixture Modeling v=4
+  - 2603.20396 | 2026-03-20 | Compression is all you need: Modeling Mathematics v=36
+  - 2606.13977 | 2026-06-11 | Creative Integration: A Decidable Criterion of Creativity v=3
+  - 2603.29768 | 2026-03-31 | Big2Small: A Unifying Neural Network Framework for Model Compression v=4
+  - 2601.21150 | 2026-01-29 | Can Neural Networks Learn Small Algebraic Worlds? An Investigation Into the Group-theoretic Structures Learned By Narrow Models Trained To Predict Gro v=3
+  - 2512.06104 | 2025-12-05 | ARC-AGI Without Pretraining v=20
+  - 2407.07723 | 2024-06-24 | Lossless data compression by large models v=34
+### oa_making_complete [openalex] 'Making abstract interpretations complete Giacobazzi Ranzato' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1145/333979.333989 | 2000-03-01 | Making abstract interpretations complete
+  - 10.1109/lics52264.2021.9470608 | 2021-06-29 | A Logic for Locally Complete Abstract Interpretations
+  - 10.1007/978-981-19-9601-6_8 | 2023-07-22 | Local Completeness in Abstract Interpretation
+  - W7248638876 | 2021-01-01 | Partial (In)Completeness in Abstract Interpretation
+  - 10.1145/3498721 | 2022-01-12 | Partial (In)Completeness in abstract interpretation: limiting the imprecision in program analysis
+  - W7239646384 | 2022-01-01 | On the Properties of Partial Completeness in Abstract Interpretation
+  - 10.1145/3371096 | 2019-12-20 | Abstract extensionality: on the properties of incomplete abstract interpretations
+  - 10.1145/3519939.3523453 | 2022-06-09 | Abstract interpretation repair
+### oa_blackwell [openalex] 'Comparison of experiments Blackwell sufficiency' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1016/s0165-0114(01)00139-7 | 2002-08-01 | Blackwell sufficiency and fuzzy experiments
+  - 10.1007/978-3-7908-1773-7_23 | 2002-01-01 | Blackwell Sufficiency and Fuzzy Experiments
+  - 10.1007/bf00050698 | 1992-09-01 | Sufficiency and fuzziness in random experiments
+  - 10.1016/b978-0-444-88029-1.50022-8 | 1989-01-01 | COMPARISON OF EXPERIMENTS WITH WEIGHTED DISTRIBUTIONS
+  - 10.1016/0022-0531(82)90040-0 | 1982-08-01 | A simple proof of Blackwell's “comparison of experiments” theorem
+  - 10.1063/1.3039027 | 2008-01-01 | A possible foundation for Blackwell’s Equivalence
+  - W7249280888 | 1984-01-01 | A ``Bayesian'' exposition of Blackwell's theorem on the comparison of experiments
+  - 10.1017/cbo9780511666353 | 1991-03-14 | Comparison of Statistical Experiments
+### oa_fca [openalex] 'Formal concept analysis attribute exploration implications' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1007/978-3-642-80098-6_39 | 1996-01-01 | Attribute Exploration with Background Implications and Exceptions
+  - 10.1007/978-3-030-63872-6_8 | 2020-12-22 | Attribute Exploration in Formal Concept Analysis and Measuring of Pupils’ Computational Thinking
+  - 10.1016/j.procs.2026.08.009 | 2026-01-01 | Formal Concept Analysis for Digital Education: Attribute Exploration and Conceptual Landscapes in Topology
+  - 10.4018/978-1-4666-4936-1.ch011 | 2013-12-16 | Knowledge Representation Using Formal Concept Analysis: A study on Concept Generation
+  - 10.1007/3-540-44583-8_11 | 2001-07-12 | Formal Concept Analysis Methods for Dynamic Conceptual Graphs
+  - 10.1007/978-3-030-77867-5_11 | 2021-06-22 | Triadic Exploration and Exploration with Multiple Experts
+  - 10.17170/kobra-20190213189 | 2019-01-01 | Discovering Knowledge in Bipartite Graphs with Formal Concept Analysis
+  - 10.1016/j.procs.2014.05.325 | 2014-01-01 | Negative Attributes and Implications in Formal Concept Analysis
+### oa_sketch [openalex] 'essentially algebraic theories sketches generalized algebraic theories' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1017/s0004972700005591 | 1982-08-01 | On the essentially-algebraic theory generated by a sketch
+  - 10.48550/arxiv.2608.27667 | 2026-08-27 | A categorical model structure for generalized algebraic theories
+  - 10.1007/s10485-013-9329-4 | 2013-09-06 | Rigidification of Algebras Over Essentially Algebraic Theories
+  - 10.1090/s0002-9947-1936-1501865-8 | 1936-07-01 | The Theory of Representation for Boolean Algebras
+  - 10.4236/oalib.1114279 | 2025-01-01 | Spectral Theory for Frölicher Algebras via Locally Convex and Convenient Structures
+  - 10.1016/b978-044451560-5/50011-7 | 2007-01-01 | ALGEBRAIC QUANTUM FIELD THEORY
+  - 10.1007/s00220-009-0865-6 | 2009-07-21 | A Topos for Algebraic Quantum Theory
+  - 10.1016/j.aim.2024.109975 | 2024-10-17 | Generalized cohomology theories for algebraic stacks
+### oa_egraph_extract [openalex] 'e-graph extraction NP-hard equality saturation' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1145/3689801 | 2024-10-08 | Fast and Optimal Extraction for Sparse Equality Graphs
+  - 10.48550/arxiv.2612.04180 | 2026-12-02 | Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction
+  - 10.1145/3839499 | 2026-10-01 | A New Approach to Optimal Function Inlining for Code Size Minimization via E-graphs
+  - 10.1109/dac63849.2025.11133110 | 2025-06-22 | E-morphic: Scalable Equality Saturation for Structural Exploration in Logic Synthesis
+  - 10.1145/3808254 | 2026-06-08 | Equality Saturation for Quantum Circuit Optimization
+  - 10.3390/a19050377 | 2026-05-11 | Exact Pattern-Aware Extraction for Equality Saturation via Bounded-Depth Tree Covering
+  - 10.48550/arxiv.2407.12794 | 2024-06-19 | Learned Graph Rewriting with Equality Saturation: A New Paradigm in Relational Query Rewrite and Beyond
+  - 10.1145/3795883 | 2026-03-22 | Equality Saturation for Optimizing High-Level Julia IR
+### oa_subst_tree [openalex] 'substitution tree indexing equational theorem proving' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - W56033816 | 1996-01-01 | An Implementation Kernel for Theorem Proving with Equality Clauses.
+  - 10.1007/978-3-030-79876-5_35 | 2021-07-05 | Twee: An Equational Theorem Prover
+  - 10.1145/116825.116833 | 1991-07-01 | Proving refutational completeness of theorem-proving strategies: the transfinite semantic tree method
+  - 10.1016/j.apal.2015.01.002 | 2015-03-02 | Inductive theorem proving based on tree grammars
+  - 10.1007/978-3-319-21401-6_26 | 2015-07-25 | The Lean Theorem Prover (System Description)
+  - 10.1145/128749.128754 | 1992-04-01 | Theorem proving using equational matings and rigid E -unification
+  - 10.1117/12.912502 | 2011-11-30 | Layout-based substitution tree indexing and retrieval for mathematical expressions
+  - 10.48550/arxiv.2101.02690 | 2021-01-07 | Theorem Proving and Algebra
+### oa_discrim_tree [openalex] 'discrimination tree indexing term retrieval McCune' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - W782668253 | 1992-01-01 | Path indexing for term retrieval
+  - 10.1007/3-540-56610-4_56 | 1993-01-01 | Associative-commutative discrimination nets
+  - 10.1007/3-540-58156-1_37 | 1994-01-01 | Extended path-indexing
+  - W1494503623 | 1999-01-01 | Explorations in the document vector model of information retrieval
+  - 10.1007/978-3-031-99984-0_14 | 2025-07-30 | Verified Path Indexing
+  - W1531100365 | 1992-07-01 | Interactive query expansion and relevance feedback for document retrieval systems
+  - 10.1145/1095483.1095484 | 1988-09-01 | Comparing vector space retrieval with the RUBRIC expert system
+  - 10.25643/bauhaus-universitaet.3942 | 2019-07-08 | Retrieval Enhancements for Task-Based Web Search
+### oa_gold1967 [openalex] 'Language identification in the limit Gold 1967' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1007/s10849-022-09391-w | 2022-12-21 | Language Learnability in the Limit: A Generalization of Gold’s Theorem
+  - 10.1016/j.jmp.2006.10.002 | 2007-01-02 | ‘Ideal learning’ of natural language: Positive results about learning from positive evidence
+  - 10.4230/oasics.memics.2010.62 | 2011-01-01 | On Reliability and Refutability in Nonconstructive Identification
+  - 10.1016/s0304-3975(96)00224-1 | 1997-03-01 | Learning approximately regular languages with reversible languages
+  - 10.1007/978-3-662-48395-4_1 | 2016-05-05 | Gold-Style Learning Theory
+  - W2147152274 | 2007-12-01 | Polynomial Identification in the Limit of Substitutable Context-free Languages
+  - 10.1016/s0010-0277(04)00056-3 | 2004-04-14 | Syntax or semantics? Response to Lidz et al.
+  - W7236547005 | 2026-04-20 | Language Identification in the Limit with Computational Trace
+### oa_rissanen [openalex] 'Modeling by shortest data description Rissanen' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1016/j.jmp.2005.06.008 | 2005-08-11 | Model selection by normalized maximum likelihood
+  - 10.48550/arxiv.2103.03872 | 2021-07-01 | Rissanen Data Analysis: Examining Dataset Characteristics via Description Length
+  - W2292287838 | 2000-01-01 | Model Selection via Rate-Distortion Theory (Invited Paper)
+  - 10.1111/j.1751-5823.2001.tb00456.x | 2001-08-01 | Schwarz, Wallace, and Rissanen: Intertwining Themes in Theories of Model Selection
+  - 10.1080/00207179008953543 | 1990-08-01 | Relations between information criteria for model-structure selection Part 2. Modelling by shortest data description
+  - 10.6062/jcis.2011.02.02.0040 | 2011-01-01 | Selection of Niche-based Models With Minimum Description Length
+  - W2622070237 | 2009-01-01 | Pattern Discovery and Compression in Finite State Transducers
+  - 10.48550/arxiv.1802.07044 | 2018-12-02 | The Description Length of Deep Learning Models
+### oa_sheaf_context [openalex] 'sheaf theoretic structure of non-locality and contextuality' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1088/1367-2630/13/11/113036 | 2011-11-28 | The sheaf-theoretic structure of non-locality and contextuality
+  - 10.48550/arxiv.1510.08708 | 2015-10-29 | Extension of the Sheaf-theoretic Structure to Algebraic Quantum Field Theory
+  - 10.5281/zenodo.20542285 | 2026-06-04 | Chromatic Obstruction Sheaf Theory I: Non-Punctiform Formative Relational Locality, Sheaf Descent, and Reconstruction
+  - 10.4204/eptcs.95.1 | 2012-10-01 | The Cohomology of Non-Locality and Contextuality
+  - 10.4204/eptcs.343.13 | 2021-09-18 | The Sheaf-Theoretic Structure of Definite Causality
+  - 10.1007/978-3-031-24117-8_15 | 2023-08-02 | The Contextuality-by-Default View of the Sheaf-Theoretic Approach to Contextuality
+  - 10.5287/ora-j07d4rerb | 2013-01-01 | The mathematical structure of non-locality and contextuality
+  - 10.48550/arxiv.2605.00975 | 2026-05-01 | Sheaf-Theoretic Preparation Contextuality
+### oa_lean4 [openalex] 'Lean 4 theorem prover de Moura Ullrich' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1007/978-3-030-79876-5_37 | 2021-07-05 | The Lean 4 Theorem Prover and Programming Language
+  - 10.5281/zenodo.24950484 | 2026-12-07 | What is checked in Lean 4: the closing record for the corner threshold and the cube theorem
+  - 10.1007/978-3-031-98682-6_10 | 2025-07-23 | Lean-Auto: An Interface Between Lean 4 and Automated Theorem Provers
+  - 10.5281/zenodo.23023055 | 2026-09-17 | On The Adequacy of E → L^E → E As a "Replacement" For Doing Mathematics or Rather: How To Actually Use a Machine To Assist In It: A 1,179-Digit, 100+ 
+  - 10.48550/arxiv.2606.26442 | 2026-06-24 | AXLE: A Cloud Infrastructure for Lean 4 Theorem Proving Utilities
+  - 10.5281/zenodo.24765100 | 2026-12-03 | Gromov's Polynomial Growth Theorem, Proved in Lean 4
+  - 10.48550/arxiv.2610.22339 | 2026-10-15 | Lean Graph Search for Formal Theorem Proving
+  - 10.1039/d3dd00077j | 2024-01-01 | Formalizing chemical physics using the Lean theorem prover
+### oa_mathlib [openalex] 'Mathlib unified library mathematics community' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1145/3372885.3373824 | 2020-01-20 | The lean mathematical library
+  - 10.48550/arxiv.2510.04070 | 2025-10-05 | Markov kernels in Mathlib's probability library
+  - 10.48550/arxiv.2604.24797 | 2026-04-26 | The Network Structure of Mathlib
+  - 10.5281/zenodo.20710920 | 2026-06-16 | The Axiom Profile of Mathlib
+  - 10.48550/arxiv.2101.00127 | 2021-01-01 | Formalizing Hall's Marriage Theorem in Lean
+  - 10.1007/s10817-023-09668-0 | 2023-05-13 | Engel’s Theorem in Mathlib
+  - 10.1145/3779031.3779102 | 2026-01-08 | Higher Order Differential Calculus in Mathlib
+  - 10.1007/978-3-030-53518-6_16 | 2020-07-17 | Maintaining a Library of Formal Mathematics

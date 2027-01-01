@@ -1,0 +1,388 @@
+### kw_dreamcoder [keyword] 'DreamCoder wake-sleep library learning' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.34043 | 2026-11-25 | WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration v=3 | WISER-RL: A Wake–Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration Kwunhang Wong 1,∗ Yang Bai 2,3,∗ Qingyang Bao 1 Liudi Yang 4 Chenzhi Liu 1 Jiehong
+  - 10.64898/2026.11.22.768422 | 2026-11-27 | Local sleep in wake is widespread across the rat cortex and tracks sleep need v=0 | ...othalamic system, pyramidal neurons tend to be persistently active during wake, even more so during learning [1, 2]. During non-rapid eye movement (NREM) sleep instead, neurons 
+  - 2006.08381 | 2020-06-15 | DreamCoder: Growing generalizable, interpretable knowledge with   wake-sleep Bayesian program learning v=37 | DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning Kevin Ellis, 1,4,5 Catherine Wong, 1,4,5 Maxwell Nye, 1,4,5 Mathias Sabl´e-Meye
+  - 2610.17451 | 2026-10-12 | On Sleep-Wake Disorder Identification from Polysomnographic Representations v=1 | ...ng reversed when supervised pretraining approached comparable scale and modality coverage. Transfer learning from neural sleep scor- ers achieved higher overall performance whil
+  - 10.64898/2026.10.19.759695 | 2026-10-24 | Partial lesions of hypocretin neurons of the rat lateral hypothalamus affect wake and sleep regulation under increased sleep pressure v=0
+  - 2609.01215 | 2026-09-01 | REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs v=8 | REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs Riyaaz Shaik Chandru Venkataraman Apple riyaazs@apple.com Abstract Most current vision-language-action (VLA) mod
+  - 2609.29163 | 2026-09-24 | Edge AI on Constrained Devices for Binary Sleep-Wake Classification in Dynamic Environments v=2 | ...tions in sensing intrusiveness, dataset scale, and system integration. Index Terms—edge ai, machine learning, embedded systems, microcontroller, sleep detection I. INTRODUCTION 
+  - 10.64898/2026.12.09.772604 | 2026-12-11 | Human brain organoids display sleep-like slow-wave activity modulated by cholinergic stimulation v=0 | 6. Huber, R., Felice Ghilardi, M., Massimini, M., Tononi, G.: Local sleep and learning.681 Nature. 430, 78–81 (2004). https://doi.org/10.1038/nature02663682 7. Krueger, J.M., Recto
+### kw_stitch [keyword] 'Stitch library learning' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.35475 | 2026-11-26 | EmbroMaster: Controllable Multi-Stitch Embroidery Synthesis with Craft-Aware Planning v=0 | EmbroMaster: Controllable Multi-Stitch Embroidery Synthesis with Craft-Aware Planning Zhanlin Chen 1,∗ , Zheng Gu 2,∗ , Hao Liang 1 , Wenhua Shi 3,† , Xin Jin 4,5 , Jing Huo 1,† , 
+  - 10.64898/2026.06.03.729557 | 2026-06-06 | STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning v=0 | STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning Sui Wang 1,‡ , Xinyu Wang 1,‡ , Qiangwei Peng 1 , Tiejun Li 1,2,3,∗ 1 LMAM and School of Mathema
+  - 2610.13176 | 2026-10-09 | Fix the Match, Not the Solver: STITCH -- a Self-Supervised Compatibility Measure for Eroded Visual Puzzles v=0 | Fix the Match, Not the Solver: STITCH – A Self-Supervised Compatibility Measure for Eroded Visual Puzzles Nadav Alali, Ohad Ben-Shahar Ben-Gurion University of the Negev, Israel Ab
+  - 2611.06078 | 2026-11-04 | SysPilot: Cross-Library Performance Autotuning via Library Performance Contracts v=4 | SysPilot: Cross-Library Performance Autotuning via Library Performance Contracts Yineng Yan yinengy@utexas.edu University of Texas at Austin Austin, TX, USA Haowei Chen hwchen@cs.u
+  - 2609.34127 | 2026-09-28 | STITCH-RAG: Spatio-Temporal Influence Tracing over Topic Hypergraphs for Multi-Hop Retrieval-Augmented Generation v=0 | STITCH-RAG: Spatio-Temporal Influence Tracing over Topic Hypergraphs for Multi-Hop Retrieval-Augmented Generation Haodong Yang, Mengzhu Chen, Jia Cai ∗ School of Statistics And Dat
+  - 2610.25126 | 2026-10-18 | Trackable Skill Library Lifecycle Management for Agentic Reinforcement Learning v=7 | Trackable Skill Library Lifecycle Management for Agentic Reinforcement Learning Xi Zhu 1,* Yuanlin Duan 1,* Changyi Yang 2 Kai Mei 1 Riyang Bao 1 Shichao Zhu 3 Dimitris N. Metaxas 
+  - 2609.19074 | 2026-09-16 | RLLBC-Lib: An Educational Code Library for Reinforcement Learning and Learning-Based Control v=3 | RLLBC-Lib: An Educational Code Library for Reinforcement Learning and Learning-Based Control Bernd Frauenknecht, Emma Cramer, Artur Eisele, Paul Kruse, Lukas Kesper, Jonas Hertramp
+  - 2609.01215 | 2026-09-01 | REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs v=8 | REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs Riyaaz Shaik Chandru Venkataraman Apple riyaazs@apple.com Abstract Most current vision-language-action (VLA) mod
+### kw_abstrinterp [keyword] 'abstract interpretation completeness Galois connection' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.00698 | 2026-12-01 | Equality Saturation as an Abstract Interpretation v=0 | Equality Saturation as an Abstract Interpretation RUSSEL ARBORE, University of California, Berkeley, USA ALVIN CHEUNG, University of California, Berkeley, USA MAX WILLSEY, Universi
+  - 2610.37006 | 2026-10-27 | Abstract Lipschitz Continuity v=7 | ABSTRACT LIPSCHITZ CONTINUITY MARCO CAMPION a , ISABELLA MASTROENI b , MICHELE PASQUA b , AND CATERINA URBAN c a Sorbonne Universit´e, LIP6, Paris, France e-mail address: marco.cam
+  - 2611.33259 | 2026-11-24 | Fast and Scalable Abstract Interpretation for Deep Neural Networks v=2 | Fast and Scalable Abstract Interpretation for Deep Neural Networks AVALJOT SINGH ∗ , University of Illinois Urbana-Champaign, USA DUSHYANT BHARADWAJ ∗ , University of Illinois Urba
+  - 2609.04073 | 2026-09-03 | A Galois connection between subalgebras and tensor subcategories v=1 | A GALOIS CONNECTION BETWEEN SUBALGEBRAS AND TENSOR SUBCATEGORIES HARSHIT YADAV AND KENICHI SHIMIZU Abstract. Let B be a braided finite tensor category and let A be a simple commuta
+  - 2606.21992 | 2026-06-20 | Analyzing the Analyzers: Model Counting Meets Abstract Interpretation v=1 | Analyzing the Analyzers: Model Counting Meets Abstract Interpretation Junda Zheng and Peisen Yao The State Key Laboratory of Blockchain and Data Security, Zhejiang University {zhen
+  - 2605.26591 | 2026-05-26 | A proof-theoretic approach to abstract interpretation v=5 | A proof-theoretic approach to abstract interpretation Vijay D’Silva 1 , Alessandra Palmigiano 2,3 , Apostolos Tzimoulis 4 , and Caterina Urban 5 1 Google Inc., San Francisco 2 Vrij
+  - 2601.20370 | 2026-01-28 | The Program Logic of Abstract Interpretation v=4 | The Program Logic of Abstract Interpretation PAOLO BALDAN, Dipartimento di Matematica, University of Padova, Italy ROBERTO BRUNI, Dipartimento di Informatica, University of Pisa, I
+  - 2607.20252 | 2026-07-22 | An Approach to the Abstract Interpretation of Goal-Directed Answer Set Programming v=1 | ...c Programming (ICLP 2026) EPTCS 450, 2026, pp. 346–359, doi:10.4204/EPTCS.450.26 An Approach to the Abstract Interpretation of Goal-Directed Answer Set Programming * DANIEL JURJ
+### kw_beth [keyword] 'Beth definability theorem' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2607.12970 | 2026-07-14 | Preservation and definability for the fluted fragment v=5 | ...nt. Finally, a two-variable counterexample over a unary base signature shows that weak and ordinary Beth definability both fail. All three results hold over all structures and o
+  - 2612.03871 | 2026-12-02 | A definability principle for coherent theories and computability structures in arithmetic v=0 | A definability principle for coherent theories and computability structures in arithmetic Jonathan Sterling # Ñ Computer Laboratory, University of Cambridge, United Kingdom Lingyua
+  - 2612.34321 | 2026-12-21 | A class definability theorem for compact polyhedra v=0 | A CLASS DEFINABILITY THEOREM FOR COMPACT POLYHEDRA D. GABELAIA AND F. TOGNETTI ABSTRACT. Modal logic is most commonly interpreted over Kripke frames, but it also admits a polyhedra
+  - 2609.03601 | 2026-09-03 | Beth companions of finitary essentially algebraic theories v=1 | BETH COMPANIONS OF FINITARY ESSENTIALLY ALGEBRAIC THEORIES IVAN DI LIBERTI AND LUCA REGGIO Abstract. For categories, being balanced (meaning that every arrow that is both epic and 
+  - 2610.38871 | 2026-10-28 | Connecting Base-Extension Semantics, Beth Semantics, and Ecumenical Logic v=3 | Connecting Base-Extension Semantics, Beth Semantics, and Ecumenical Logic Victor Barroso-Nascimento , Joaquim T. Waddington , and Elaine Pimentel Department of Computer Science, Un
+  - 2612.44710 | 2026-12-28 | PDL Strikes Back: Expressiveness and Definability on Words-on-Trees Languages v=0 | PDL Strikes Back: Expressiveness and Definability on Words-on-Trees Languages Massimo Benerecetti # Università degli Studi di Napoli “Federico II”, Italy Dario Della Monica # Unive
+  - 2612.37774 | 2026-12-22 | Cubic Homogeneous Bent Functions with Charnes-Rötteler-Beth Symmetry v=0 | 1 Cubic Homogeneous Bent Functions with Charnes-Rötteler-Beth Symmetry Megan du Preez 1 , Brandon Goodell 2,3 , Lukas Kölsch 4 , Cooper O’Kuhn 4 , Freeman Slaughter 4,B , Kovid Tan
+  - 2611.08901 | 2026-11-06 | A Stone-Weierstrass Theorem for Polish Spaces, Given by Logic v=1 | ...e a priori bounds of formulas and the uniform approximation is equivalent to an approximate form of Beth’s definability theorem, which carries Reggio’s correspondence from compa
+### kw_forgetting [keyword] 'uniform interpolation forgetting' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.34236 | 2026-12-21 | Interpolation in the Logic of Here and There v=0 | ...tionistic logic that plays a central role in logic programming. We prove Craig interpolation, right-uniform interpo- lation and left-uniform interpolation for HT, with construct
+  - 2611.38896 | 2026-11-28 | The Failure of the Uniform Interpolation Property of Intuitionistic Epistemic Logic IEL v=0 | The Failure of the Uniform Interpolation Property of Intuitionistic Epistemic Logic IEL Xin Li The Tsinghua-UvA JRC for Logic, Department of Philosophy, Tsinghua University, China 
+  - 2611.35529 | 2026-11-26 | Endogenous Forgetting in RL Post-Training v=24 | Endogenous Forgetting in RL Post-Training Jingyan Shen 1* Stephanie Milani 2† Akshay Krishnamurthy 2† Jordan T. Ash 2† 1 New York University 2 Microsoft Research NYC Abstract A cen
+  - 2610.32335 | 2026-10-23 | Non-Expansive Fuzzy Modal Logic Has Uniform Interpolation v=4 | Non-Expansive Fuzzy Modal Logic Has Uniform Interpolation Stefan Gebhart # Friedrich-Alexander-University Erlangen-Nürnberg, Germany Lutz Schröder Friedrich-Alexander-University Er
+  - 2609.14002 | 2026-09-12 | Autonomous Flows: Exact Finite Interpolation and Uniform Approximation Obstructions v=5 | Autonomous Flows: Exact Finite Interpolation and Uniform Approximation Obstructions Qiaomu Liu ∗ Qi Lü † Enrique Zuazua ‡ Abstract In dimension at least two, a class of locally Lip
+  - 2612.30181 | 2026-12-18 | MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay v=0 | ...e MemRetain, which replays histor- ical questions against the current memory as a retention reward. Uniform replay already reduces forgetting, yet a training-side diagno- sis sh
+  - 2606.31887 | 2026-06-30 | Uniform Interpolation of Basic Tense Logic v=1 | ...0.4204/EPTCS.447.37 © K. Sano This work is licensed under the Creative Commons Attribution License. Uniform Interpolation of Basic Tense Logic Katsuhiko Sano Faculty of Humaniti
+  - 2611.11020 | 2026-11-07 | Unified Factored Representations Resist Catastrophic Forgetting v=7 | Unified Factored Representations Resist Catastrophic Forgetting Joel Lehman & Kenneth O. Stanley Abstract This paper explores an unexpected connection between the quality of a neur
+### kw_morita [keyword] 'Morita equivalence theories' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.25926 | 2026-12-16 | Morita equivalence for $SQ_{p}$ algebras v=0 | MORITA EQUIVALENCE FOR SQ p ALGEBRAS YEONG CHYUAN CHUNG AND ZEGUI ZHANG Abstract. For 1 < p < ∞, we develop a theory of strong Morita equiv- alence for SQ p algebras with contracti
+  - 2612.39764 | 2026-12-23 | Morita Equivalence and Quantum Complementarity in M2-Branes v=0 | ...ication under the terms and conditions of the Creative Commons Attribution (CC BY) license. Article Morita Equivalence and Quantum Complementarity in M2-Branes Fabián Caro-Pérez
+  - 2611.30400 | 2026-11-23 | Morita equivalence classification for irrational noncommutative solenoids v=0 | MORITA EQUIVALENCE CLASSIFICATION FOR IRRATIONAL NONCOMMUTATIVE SOLENOIDS PAULO CARRILLO ROUSE, LAURENT GUILLAUME, AND JEAN RENAULT Abstract. Given a prime integer p, we define a p
+  - 2611.11982 | 2026-11-09 | An invariant higher index pairing under Morita equivalence for proper étale groupoids v=0 | AN INVARIANT HIGHER INDEX PAIRING UNDER MORITA EQUIVALENCE FOR PROPER ÉTALE GROUPOIDS YU QIAO, BING KWAN SO, AND HANG WANG Abstract. For suitable proper étale groupoids, we study a
+  - 2611.22560 | 2026-11-17 | Maximal defect $2$-blocks with dihedral defect groups up to splendid Morita equivalence v=0 | MAXIMAL DEFECT 2-BLOCKS WITH DIHEDRAL DEFECT GROUPS UP TO SPLENDID MORITA EQUIVALENCE SHIGEO KOSHITANI , CAROLINE LASSUEUR , ˙ IPEK TUVAY , DENIZ YILMAZ Abstract. We classify, up t
+  - 2610.38695 | 2026-10-28 | Equivariant Morita equivalence for finite cyclic group actions on noncommutative tori v=1 | EQUIVARIANT MORITA EQUIVALENCE FOR FINITE CYCLIC GROUP ACTIONS ON NONCOMMUTATIVE TORI SAYAN CHAKRABORTY AND PRATIK KUMAR KUNDU Abstract. Li proved that the noncommutative tori A θ 
+  - 2608.12662 | 2026-08-12 | Morita equivalence of graded C*-algebras v=5 | MORITA EQUIVALENCE OF GRADED C ∗ -ALGEBRAS JOHN QUIGG, EFREN RUIZ, AND AIDAN SIMS Abstract. We define two notions of Morita equivalence for graded C ∗ - algebras (graded Morita equ
+  - 2612.36550 | 2026-12-22 | Lifting stable equivalences of Morita type via central $p$-extensions v=0 | Lifting stable equivalences of Morita type via central p-extensions Yu Kuzuhara Abstract Let G and H be finite groups with a common Sylow p-subgroup P and a common central p-subgro
+### kw_coalgebra [keyword] 'universal coalgebra bisimulation' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.19736 | 2026-11-15 | Coalgebra for True Concurrency v=0 | Coalgebra for True Concurrency — Yong Wang — arXiv:2611.19736v2 [cs.LO] 22 Nov 2026
+  - 2612.goncharov-lie-coalgebra-observables | 2026-12-24 | The Goncharov Lie Coalgebra of Observables: Coproduct, Cobracket, and the Decomposition Law v=0 | GrokRxiv:2026.07.lie-coalgebra-of-observables [ math.NT ] 05 Jul 2026 The Goncharov Lie Coalgebra of Observables: Coproduct, Cobracket, and the Decomposition Law Matthew Long The Y
+  - 2611.34641 | 2026-11-25 | Distractor-Robust Reinforcement Learning via Variational Bisimulation v=0 | Preprint DISTRACTOR-ROBUST REINFORCEMENT LEARNING VIA VARIATIONAL BISIMULATION Benjamin Freed ∗ Carnegie Mellon University Vivaan Singh ∗ Carnegie Mellon University Dean Zadok Carn
+  - 2610.15475 | 2026-10-11 | Capturing Bisimulation-Invariant Exponential-Space Complexity Classes v=1 | ...enberger & M. Lange This work is licensed under the Creative Commons Attribution License. Capturing Bisimulation-Invariant Exponential-Space Complexity Classes Florian Bruse TU 
+  - 2607.17470 | 2026-07-20 | Hochschild theory of multiplicative sequences of algebras and coalgebra measurings v=1 | ...oidal category of chain complexes, constructed with the help of the shuffle product. We develop the universal measuring coalgebra, or Sweedler Hom for multiplicative sequences, 
+  - 2609.02307 | 2026-09-02 | The decomposition relations alone present the Goncharov Lie coalgebra v=2 | ... 3. The proof is a symbolic manipulation of the decomposition relation. In Section 2, we recall the universal symbols and isolate the star terms used in the proof. Acknowledgmen
+  - 2604.01103 | 2026-04-01 | A Framework for Coalgebraic Reward-Sensitive Bisimulation (Extended Version) v=0 | A Framework for Coalgebraic Reward-Sensitive Bisimulation Pedro H. Azevedo de Amorim 1 , Mayuko Kori 2 , and Koko Muroya 3 1 University of Bath, Bath, UK 2 Kyoto University, Resear
+  - 2612.17378 | 2026-09-14 | A Theoretical Framework and Efficient Algorithm for Computing Condensed Multi-Level Bisimulation Graph Summaries v=0 | A Theoretical Framework and Efficient Algorithm for Computing Condensed Multi-Level Bisimulation Graph Summaries Ruud van Bakel r.van.bakel@vu.nl Vrije Universiteit Amsterdam Amste
+### kw_myhill [keyword] 'Myhill-Nerode distinguishability' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2601.15104 | 2026-01-21 | A Myhill-Nerode Characterization and Active Learning for One-Clock Timed Automata v=3 | A Myhill-Nerode Characterization and Active Learning for One-Clock Timed Automata Kyveli Doveri 1[0000-0001-9403-2860] , Pierre Ganty 2[0000-0002-3625-6003] , and B. Srivathsan 3,4
+  - 2603.21399 | 2026-03-22 | The Myhill-Nerode Theorem for Bounded Interaction: Canonical Abstractions via Agent-Bounded Indistinguishability v=3 | The Myhill–Nerode Theorem for Bounded Interaction: Canonical Abstractions via Agent-Bounded Indistinguishability Anthony T Nixon ∗ Abstract Any capacity-limited observer induces a 
+  - 1211.1299 | 2012-11-06 | Myhill-Nerode methods for hypergraphs v=0 | Myhill-Nerode methods for hypergraphs ∗ Ren´e van Bevern 1 , Rodney G. Downey 2 , Michael R. Fellows 3 , Serge Gaspers 4 , and Frances A. Rosamond 3 1 Institut f¨ur Softwaretechnik
+  - 2612.21405 | 2026-12-14 | Two Directions of FSM Stepping: Deriving KMP, Boyer-Moore, Character-Class, and $\varepsilon$-Free Regular-Expression Matchers via Path-Sensitive Bind v=0
+  - 2611.11161 | 2026-11-08 | Proximal Myhill-type theorems for $m$-expansive amenable semigroup actions v=0
+  - 2611.22553 | 2026-11-17 | Local distinguishability of five six-partite orthogonal product states v=0 | Local distinguishability of five six-partite orthogonal product states Ben-Hao Zhao, 1 Dong-Huan Jiang, 2 Yu-Guang Yang, 3 and Guang-Bao Xu 1, ∗ 1 College of Computer Science and E
+  - 2210.08298 | 2022-10-15 | Myhill-Nerode Theorem for Higher-Dimensional Automata v=0 | ...cae 192(3-4) : 219–259 (2024) 219 Available at IOS Press through: https://doi.org/10.3233/FI-242194 Myhill-Nerode Theorem for Higher-Dimensional Automata Uli Fahrenberg * EPITA 
+  - 2611.04105 | 2026-11-03 | Anti-distinguishability of quantum channels v=0 | Anti-distinguishability of quantum channels Ardra Ajitha Vijayan 1 and Nidhin Sudarsanan Ragini 2, 3, ∗ 1 Institute of Physics, Slovak Academy of Sciences, Dubravska cesta 9, Brati
+### kw_homindist [keyword] 'homomorphism indistinguishability' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2610.07927 | 2026-10-06 | Topological and Geometric Perspectives on Homomorphism Indistinguishability v=0 | Topological and Geometric Perspectives on Homomorphism Indistinguishability Josse van Dobben de Bruyn 1 , Jérémie Marquès 2 , David E. Roberson 3 , Tim Seppelt 4 , Gian Luca Spitze
+  - 2612.39923 | 2026-12-23 | Weighted Homomorphism Counts and Semiring Semantics: What Makes a Count Count? v=0 | Weighted Homomorphism Counts and Semiring Semantics: What Makes a Count Count? Sophie Brinke RWTH Aachen University Anuj Dawar University of Cambridge Benedikt Pago University of C
+  - 2608.13382 | 2026-08-13 | A Dense Weisfeiler-Leman Algorithm for Deciding Bounded-Cliquewidth Homomorphism Indistinguishability v=2 | A Dense Weisfeiler–Leman Algorithm for Deciding Bounded-Cliquewidth Homomorphism Indistinguishability Radu Curticapean 1,2 , Daniel Neuen 3 , Amir Nikabadi 1 , Tim Seppelt 1 , and 
+  - 2612.25378 | 2026-12-15 | Oracularized Quantum Isomorphism and Homomorphism Counts from String Graphs v=0 | Oracularized Quantum Isomorphism and Homomorphism Counts from String Graphs Prem Nigam Kar Amin Karamlou karpremnigam@gmail.com a.karamlou@ucl.ac.uk Nihil Shah Peter Zeman nihil.sh
+  - 2607.07934 | 2026-07-08 | Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler--Leman and Hypertree Width v=9 | Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler–Leman and Hypertree Width Panagiotis Aivasiliotis # Hasso Plattner Institute, University of Potsdam Hubie Che
+  - 2612.30944 | 2026-12-18 | Oddomorphing a Vortex: A Proof of the Weak Roberson Conjecture v=0 | ... Denmark 5 IT-Universitetet i København, Denmark 21st December 2026 Abstract Two graphs G and H are homomorphism indistinguishable over a graph class F if G and H admit the same
+  - 2610.09042 | 2026-10-06 | Distinguishing graphs with simple spectrum by homomorphism counts v=0 | Distinguishing graphs with simple spectrum by homomorphism counts Takanori Maehara ∗ 21st October 2026 Abstract We study which graph classes distinguish any two non-isomorphic grap
+  - 2612.26784 | 2026-12-16 | Geometric phases controlled by spatial indistinguishability v=0 | Geometric phases controlled by spatial indistinguishability Giorgia Comparato, 1 Alberto Ferrara, 1 Enrico Russo, 1, 2 Farzam Nosrati, 1, 3, 4 and Rosario Lo Franco 1 1 Dipartiment
+### kw_kolmstruct [keyword] 'Kolmogorov structure function' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.41373 | 2026-11-30 | The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold v=0 | The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov–Arnold Peng Liu * Mengyu Wang † Youyou Xu ‡ Hong Zhang § This Draft: Nov 16, 2026 Abstract How many inde
+  - 2612.08267 | 2026-12-04 | Warped Wavelets Kolmogorov-Arnold Networks v=0 | Warped Wavelets Kolmogorov-Arnold Networks Lucas Perondi Kist lpkist@ime.unicamp.br Universidade Estadual de Campinas (UNICAMP) Campinas 13083, Brazil Rodney Fonseca rodneyfonseca@
+  - 2609.40290 | 2026-09-30 | Orbits as Strong Models: Kolmogorov Structure Function under Symmetry v=0 | Orbits as Strong Models: Kolmogorov Structure Function under Symmetry Romie Banerjee November 2026 Abstract Strong models in algorithmic statistics are essentially the cells of sim
+  - 2612.34238 | 2026-12-21 | Kolmogorov--Arnold stability under random translations v=0 | KOLMOGOROV–ARNOLD STABILITY UNDER RANDOM TRANSLATIONS SVIATOSLAV V. DZHENZHER Abstract. We investigate the stability of Kolmogorov–Arnold representations under random transla- tion
+  - 2611.18721 | 2026-11-09 | Terahertz and infrared links in controlled non-Kolmogorov turbulence v=0 | ... Beijing 100081, China Abstr act: Hybrid terahertz/infrared (THz/IR) links are usually modeled with Kolmogorov turbulence, but whether the turbulence spectral type matters equal
+  - 2610.41608 | 2026-10-30 | Quantum Bernstein--Kolmogorov--Arnold approximation v=0 | QUANTUM BERNSTEIN–KOLMOGOROV–ARNOLD APPROXIMATION SVIATOSLAV V. DZHENZHER Abstract. This paper addresses the expressivity and representation gap in Quantum Neural Networks by estab
+  - 2610.02637 | 2026-10-02 | Higher-Order Kolmogorov-Arnold Networks for Dynamics v=0 | HIGHER-ORDER KOLMOGOROV-ARNOLD NETWORKS FOR DYNAMICS Kevin Slote Clarkson Center for Complex Systems Science Clarkson University Potsdam, NY, USA kslote@clarkson.edu Jeremie Fish C
+  - 2610.05408 | 2026-10-04 | Generating Kolmogorov spectra and structure functions with a Rosenhead profile trefoil vortex knot v=0 | 1 Generating Kolmogorov spectra and structure functions with a Rosenhead profile trefoil vortex knot Robert M. Kerr University of Warwick, Coventry CV4 7AL, UK Motivated by recent 
+### kw_gold [keyword] 'language identification in the limit' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.23785 | 2026-12-15 | Non-Uniform Language Identification in the Limit v=0 | Non-Uniform Language Identification in the Limit Anay Mehrotra Amin Saberi Stanford University Stanford University anaymehrotra1@gmail.com saberi@stanford.edu Grigoris Velegkas Car
+  - 2612.20321 | 2026-12-13 | Generation in the Limit as a Criterion of Scientific Success v=0 | ... Mullainathan’s gener- ation in the limit idealizes this standard for the task of learning a formal language. We ask what it amounts to as a criterion of success for generative 
+  - 2610.16601 | 2026-10-12 | MixLID: Token-Level Language Identification in Mixed-Language Text v=7 | MixLID: Token-Level Language Identification in Mixed-Language Text Seongtae Hong, Youngjoon Jang, Seungyoon Lee, Jungseob Lee, Heuiseok Lim * Department of Computer Science and Eng
+  - 2611.39753 | 2026-11-29 | On the Sample Complexity of Language Generation in the Limit with Noise, Prompts, and Feedback v=0 | Preprint. ON THE SAMPLE COMPLEXITY OF LANGUAGE GEN- ERATION IN THE LIMIT WITH NOISE, PROMPTS, AND FEEDBACK Alexandra Butoi ETH Z¨urich alexandra.butoi@inf.ethz.ch Ryan Cotterell ET
+  - 2610.09486 | 2026-10-07 | Mitigating Accent-Language Confusion in Self-Supervised Speech Representations for Language Identification v=2 | MITIGATING ACCENT–LANGUAGE CONFUSION IN SELF-SUPERVISED SPEECH REPRESENTATIONS FOR LANGUAGE IDENTIFICATION Minu Kim 1 , Jihwan Lee 1 , David R. Mortensen 2 , Shrikanth Narayanan 1 
+  - 2610.32382 | 2026-10-23 | Acoustic and Lexical Signals for Native Language Identification of Language Learners v=2 | Acoustic and Lexical Signals for Native Language Identification of Language Learners Ahmet Yavuz Uluslu 1,2 Mengjie Qian 1 Kate Knill 1 Mark Gales 1 1 ALTA Institute, Department of
+  - 2604.08504 | 2026-04-09 | Differentially Private Language Generation and Identification in the Limit v=2 | Differentially Private Language Generation and Identification in the Limit Anay Mehrotra Grigoris Velegkas Stanford University Google Research anaymehrotra1@gmail.com gvelegkas@goo
+  - 2609.11851 | 2026-09-10 | IndicTriMix: Developing Language Identification Datasets and Models for Tri-Language Code-Mixing v=2 | IndicTriMix: Developing Language Identification Datasets and Models for Tri-Language Code-Mixing Pruthwik Mishra 1 , Rudra Trivedi 1 , Avi Patel 1 , Ashok Urlana 2 , Shrikant Malvi
+### kw_psr [keyword] 'predictive state representations' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.22994 | 2026-11-17 | Making Future-Predictive Representations Actionable v=4 | Making Future-Predictive Representations Actionable Fangchuan Wang 1 Hao Zhang 2 Qiyan Zhao 3 Huanqi Zhao 1 Guanting Ye 4 Xu-Yao Zhang 3,* Yuqing Gao 2,* 1 Xinjiang University 2 To
+  - 2612.30646 | 2026-12-18 | PSWS: Learning Predictive Semantic World State for Multimodal Understanding v=0 | Published as a conference paper at ICLR 2027 PSWS: LEARNING PREDICTIVE SEMANTIC WORLD STATE FOR MULTIMODAL UNDERSTANDING Chunlei Meng 1 , Jacqueline J. Pang 2 , Chih-Ting Liao 3 , 
+  - 2612.24270 | 2026-12-15 | Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking v=0 | This manuscript was completed in October 2025. Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking KyungSoo Kim, Minseon Gwak, Hae Seong Lee, and PooGyeon P
+  - 2610.40636 | 2026-10-29 | Probing Spatial State Representations in Visual Foundation Models v=80 | ...tudy this question through four levels of spatial capability—spatial structure, object persistence, predictive spatial update, and actionability—using frozen- feature probes on 
+  - 2612.24517 | 2026-12-15 | Comparing Neural Network Representations with Bayesian Prior Predictive Distributions v=0 | Comparing Neural Network Representations with Bayesian Prior Predictive Distributions Sezan Oral Department of Behavioral and Cognitive Sciences University of Luxembourg Esch-sur-A
+  - 2610.28164 | 2026-10-20 | From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation v=11 | From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation Xiaoxu Xu 1,2 Hao Li 2 Hongtao Zhang 2 Yili Tang 2 Jiafei Cao 2 Junh
+  - 2610.38901 | 2026-10-28 | Geometric Time Score Estimators: Bridging Self-Predictive Representations and Generative Occupancy Models For Reinforcement Learning v=14 | Preprint GEOMETRIC TIME SCORE ESTIMATORS: BRIDGING SELF-PREDICTIVE REPRESENTATIONS AND GENERATIVE OCCUPANCY MODELS FOR REINFORCE- MENT LEARNING Aravind Venugopal Grace Liu Carnegie
+  - 2610.02922 | 2026-10-02 | TwinJEPA: Action-Preferred Predictive Representations for Goal-Conditioned Control v=4 | ...tem Lab N i CE Network Intelligence and Computing Ecosystem Lab n i ce TWINJEPA: ACTION-PREFERRED PREDICTIVE REP- RESENTATIONS FOR GOAL-CONDITIONED CONTROL Feiran You 1 , Hongya
+### kw_rewriting_completion [keyword] 'term rewriting Knuth-Bendix completion' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2610.01246 | 2026-10-01 | Augmenting Rewrite Rule Sets via Knuth-Bendix Completion v=1 | ...enting rewrite rules for EqSat. Our experiments show faster optimization as well as reaching better terms with previously missed optimizations. 1 Introduction Optimizing compile
+  - 2612.24883 | 2026-12-15 | The Gilbert-Howie groups H(9,4) and H(9,7) are finite v=0 | ...e extensions, by the shift of order 9, of the two Gilbert–Howie groups whose structure was left undetermined by Chinyere and Williams, and so H(9, 7) ∼ = Z 37 and H(9, 4) ∼ = Z 
+  - 2611.34596 | 2026-11-25 | Higher rewriting for strong linearly distributive coherence v=0 | ...ries 3 3. The 3-computad LD 4 4. Computads as higher rewrite systems 6 5. Convergence of LD 9 5.1. Termination 9 5.2. Confluence 10 6. Strong linearly distributive coherence 13 
+  - 2612.11946 | 2026-12-07 | Equivalence of a $(q,t)$-RSK and a $(q,t)$-Bender--Knuth involution v=0 | ...ric group. Afterwards, Littlewood and Richardson [13] introduced a formula for these polynomials in terms of semistandard Young tableaux. Since we are interested in studying the
+  - cs/0207068 | 2002-07-17 | Knuth-Bendix constraint solving is NP-complete v=0 | ...ov}@cs.man.ac.uk November 9, 2018 Abstract We show the NP-completeness of the existential theory of term algebras with the Knuth- Bendix order by giving a nondeterministic polyn
+  - 1012.3547 | 2010-12-16 | Knuth-Bendix algorithm and the conjugacy problems in monoids v=0 | ...e Chouraqui Abstract We present an algorithmic approach to the conjugacy problems in monoids, using rewriting systems. We extend the classical theory of rewriting developed by K
+  - 2611.37976 | 2026-10-10 | A mechanized counterexample to Lemma 64 of the Kahrs and Smith proof that non-$ω$-overlapping term rewriting systems have unique normal forms, and its v=0 | A mechanized counterexample to Lemma 64 of the Kahrs and Smith proof that non-ω-overlapping term rewriting systems have unique normal forms, and its implications for automated prov
+  - 1905.00129 | 2019-04-30 | Knuth-Bendix Completion Algorithm and Shuffle Algebras For Compiling NISQ Circuits v=0 | ... 2019 Abstract Compiling quantum circuits lends itself to an elegant formulation in the language of rewriting systems on non commutative polynomial alge- bras Q〈X〉. The alphabet
+### kw_theory_exploration [keyword] 'automated theory exploration' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.25214 | 2026-11-18 | Steering Automated Scientific Discovery via Audited Epistemic Exploration v=14 | Steering Automated Scientific Discovery via Audited Epistemic Exploration Fangxu Yu 1 Tao Feng 2 Xuying Ning 2 Haolin Yang 3 Jiaxuan You 2 Tianyi Zhou 3 Abstract Scientific discove
+  - 2612.38524 | 2026-12-23 | Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair v=0 | Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair Jiawen Song, Bingfei Zhang, Sai Gao, Hao Wu, Yinxia Hong, Xueyao Zhang Zhengxin Luo, Junwei Xing,
+  - 2612.19017 | 2026-12-11 | Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models v=2 | ...elf-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which re
+  - 2612.38711 | 2026-12-23 | CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration v=0 | ...vels. Action- and token-budget curves account for both gameplay and memory-related inference, while automated and human audits separately assess memory correctness and citation 
+  - 2610.37649 | 2026-10-27 | Can LLMs Uncover Hidden Physical Laws through Free Exploration? v=43 | ...ents without being told what to investigate? To evaluate this ability, we intro- duce LongChang, an automated framework that creates simulated worlds with altered physics, where
+  - 2610.32278 | 2026-10-23 | Automated Post-Exploitation Attack Chain Exploration Based on a Phase-guided Hybrid Planning-Monte Carlo Tree Search Algorithm v=2 | APEX: AUTOMATED POST-EXPLOITATION ATTACK CHAIN EXPLORATION 1 Automated Post-Exploitation Attack Chain Exploration Based on a Phase-guided Hybrid Planning-Monte Carlo Tree Search Al
+  - 2611.20311 | 2026-11-15 | Reveal: A Provenance-Aware System for Multimodal Urban Data Exploration v=0 | ...bility. Yet, analyzing such data at scale remains difficult, as manual inspection is unfeasible and automated methods struggle to interpret subjective cues and uncover relations
+  - 2609.14527 | 2026-09-13 | Equality saturation theory exploration à la carte v=2 | Equality saturation theory exploration `a la carte A N JA L I PA L University of Washington, USA (email: anjalip@cs.washington.edu) B R E T T S A I K I University of Washington, US
+### kw_abstraction_refinement_synth [keyword] 'program synthesis abstraction refinement' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.20254 | 2026-12-12 | Asymptotically Optimal Control Synthesis for Unknown Stochastic Systems via Interval Set-Valued MDP Abstraction v=0 | Asymptotically Optimal Control Synthesis for Unknown Stochastic Systems via Interval Set-Valued MDP Abstraction Ibon Gracia ✉ ibon.gracia@colorado.edu University of Colorado Boulde
+  - 2612.36505 | 2026-12-22 | SREORG: Refinement-Aware Program Specification Reorganization v=1 | SREORG: Refinement-Aware Program Specification Reorganization Yuxi Ling ∗ , Yufan Cai ∗§ Yuwei Liu † , Xinyi Wan † , Lin Huang † , Minghua Wang † , Naipeng Dong ‡ , Jin Song Dong ∗
+  - 2611.22404 | 2026-11-17 | Symbolic Abstraction Refinement v=0 | ... Gottlieb & Skovbekk This work is licensed under the Creative Commons Attribution License. Symbolic Abstraction Refinement Daniel Bryce Smart Information Flow Technologies, LLC 
+  - 2611.32821 | 2026-11-24 | PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation v=0 | PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation Meilong Xu 1∗ Ziyi Zhao 2 Bhagyashree Puranik 2 Shayda Moezzi 3 Yixiao Zhang 2 Kushan Thakkar 2 
+  - 2610.14777 | 2026-10-10 | LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement v=3 | LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement Ruichen Xia 1,2∗ , Xiao Han 1∗ , Dingyu Yang 1† , Luwei Yang 3 , Sai Wu 1 , Dongxiang Zhang 1 , Binhui Y
+  - 2610.05132 | 2026-10-04 | SpecAgent: Empowering Program Verification with Agentic Synthesis of Formal Program Specifications v=1 | SpecAgent: Empowering Program Verification with Agentic Synthesis of Formal Program Specifications LEZHI MA, Nanjing University, China HAN WANG, Nanjing University, China SHANGQING
+  - 2609.29645 | 2026-09-24 | Automated Abstraction Refinement for Information Flow Security in Embedded Systems v=1 | Automated Abstraction Refinement for Information Flow Security in Embedded Systems ⋆ Jonas Becker-Kupczok [0009−0007−9605−006X] , Lukas Ernst [0009−0002−9394−1821] , and Paula Herb
+  - 1710.07740 | 2017-10-21 | Program Synthesis using Abstraction Refinement v=0 | 1 Program Synthesis using Abstraction Refinement XINYU WANG, University of Texas at Austin, USA ISIL DILLIG, University of Texas at Austin, USA RISHABH SINGH, Microsoft Research, U
+### kw_state_abstraction [keyword] 'state abstraction MDP theory' -> 8 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.20254 | 2026-12-12 | Asymptotically Optimal Control Synthesis for Unknown Stochastic Systems via Interval Set-Valued MDP Abstraction v=0 | ...ty are guaranteed to converge to the optimal satisfaction probability of the original system as the state-space discretization is refined. In this work we generalize the SMDP cl
+  - 2612.20165 | 2026-12-12 | Inverse Reinforcement Learning under State Abstractions v=0 | Inverse Reinforcement Learning under State Abstractions Alperen Tercan Mohamad Louai Shehab Necmiye Ozay Abstract— We study inverse reinforcement learning (IRL) when the expert’s d
+  - 2609.13676 | 2026-09-12 | Windowed A-K-MDP v=0 | ...re used to support decision-making in conser- vation of biodiversity, but policies, even over small state spaces, can be difficult to interpret for conservation managers. K-MDP 
+  - 2606.25357 | 2026-06-24 | Compositional Behavioral Semantics for State Abstraction in Reinforcement Learning v=15 | Compositional Behavioral Semantics for State Abstraction in Reinforcement Learning Yivan Zhang 1 2 Ziyan "Ray" Luo 3 4 Manuel Baltieri 5 6 Abstract State abstraction plays a key ro
+  - 2611.04974 | 2026-11-03 | LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation v=11 | ...re mode of automated policy generation: executable code may still yield non-learnable policies when state, action, reward, and termination artifacts are not semantically aligned
+  - 2612.37879 | 2026-11-24 | Rethinking Abstraction in AI v=0 | ...ia. 3 University of Bamberg, Bamberg, Germany. 4 Indiana University, Bloomington, IN, USA. 5 Kansas State University, Manhattan, KS, USA. *Corresponding author(s), equal contrib
+  - 2606.00427 | 2026-05-29 | Topology-Aware State Abstraction with Tangle Cores for Markov Decision Processes v=2 | Topology-Aware State Abstraction with Tangle Cores for Markov Decision Processes Ibne Farabi Shihab ∗†1 Sanjeda Akter ∗1 Anuj Sharma 2 1 Department of Computer Science, Iowa State 
+  - 2610.28360 | 2026-10-20 | Confessions of a Masked MDP v=0 | ...nt learning, one presumes the action set to be known ahead of time, and, thus, one must know if any state-action pairs are not permissible ahead of computations. In some applica
+### emb_galois [embedding] 'foundations of abstract interpretation Galois connections and completeness' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2612.24206 | 2026-12-15 | A Note on Antitone Connections v=0
+  - 2608.09769 | 2026-08-10 | Abstract Compilation as Abstraction of Operator Semantics, applied to Cost Analysis v=0
+  - 2605.26591 | 2026-05-26 | A proof-theoretic approach to abstract interpretation v=5
+  - 2601.20370 | 2026-01-28 | The Program Logic of Abstract Interpretation v=4
+  - 2509.21564 | 2025-09-25 | Galois Connections and Preradicals in Abelian Categories v=0
+  - 2309.08822 | 2023-09-16 | A Categorical Framework for Program Semantics and Semantic Abstraction v=0
+  - 2209.13000 | 2022-09-26 | Focusing on Refinement Typing v=1
+  - 1301.2793 | 2013-01-13 | On Tarski's fixed point theorem v=1
+  - 1511.06965 | 2015-11-22 | Constructive Galois Connections: Taming the Galois Connection Framework for Mechanized Metatheory v=0
+  - 1804.10507 | 2018-04-27 | Sound up-to techniques and Complete abstract domains v=0
+### emb_modeltheory [embedding] 'model theoretic definability interpolation forgetting conservative extension' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.19540 | 2026-11-14 | Chang's Omitting Types Theorem in Lukasiewicz Logic v=0
+  - 2610.32366 | 2026-10-23 | Interpolation in the Inquisitive Hierarchy v=4
+  - 2606.15737 | 2026-06-14 | Interpolation and Query Rewriting v=3
+  - 2604.17039 | 2026-04-18 | Characterizing relative decidability in terms of model completeness v=0
+  - 2602.19056 | 2026-02-22 | Affine logic with the integration operator v=2
+  - 2601.08432 | 2026-01-13 | Forcing and interpolation in first-order hybrid logic with rigid symbols v=0
+  - 2509.06238 | 2025-09-07 | Notions of Negligibility and Approximate Classification v=2
+  - 2507.19097 | 2025-07-25 | Interpolation in model theory v=4
+  - 2506.01664 | 2025-06-02 | On Symbol Elimination and Uniform Interpolation in Theory Extensions v=1
+  - 2510.27347 | 2025-10-31 | A note on stable Kim-forking v=0
+### emb_alg_learning [embedding] 'learning algebraic structures and group operations from examples' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2610.21981 | 2026-10-15 | Deep Learning of Topological Equivalence Classes v=4
+  - 2608.22513 | 2026-08-23 | From Symmetry to Invariance: Learning Galois Equivalent Representations in Finite Fields v=0
+  - 2606.26212 | 2026-06-24 | A General Framework for Learning Algebraic Properties from Cayley Graphs using Graph Neural Networks v=1
+  - 2606.07619 | 2026-05-30 | Do Cayley Graph Features Predict Finite-Group Solvability? Evidence of Generating-Set Dependence v=1
+  - 2602.19533 | 2026-02-23 | Grokking Finite-Dimensional Algebra v=7
+  - 2601.21150 | 2026-01-29 | Can Neural Networks Learn Small Algebraic Worlds? An Investigation Into the Group-theoretic Structures Learned By Narrow Models Trained To Predict Gro v=3
+  - 2511.23152 | 2025-11-28 | Functional Compression as Occam's Razor: Algebraic Complexity from Sensitivity Minimization v=1
+  - 2510.27652 | 2025-10-31 | On three generalizations of the group concept: groupoid, generalized group and almost groupoid v=3
+  - 2512.01867 | 2025-12-01 | Uniformity in learning structures v=0
+  - 2507.04117 | 2025-07-05 | Relational inductive biases on attention mechanisms v=3
+### emb_lean_abstractions [embedding] 'automated discovery of reusable abstractions in Lean and Mathlib' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 2611.40707 | 2026-11-30 | OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents v=0
+  - 2611.29603 | 2026-11-22 | Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems v=0
+  - 2611.26272 | 2026-11-19 | Paper2Lean: Agentic Autoformalization of Mathematical Research Papers at Scale v=0
+  - 2610.40538 | 2026-10-29 | crush: Extensible Proof Automation for Lean v=10
+  - 2611.08849 | 2026-11-06 | Lea: An Agent Backbone for Mathematician-Controlled Formalization in Lean v=3
+  - 2610.22339 | 2026-10-15 | Lean Graph Search for Formal Theorem Proving v=8
+  - 2609.34960 | 2026-09-28 | ProofLoom: Proof-Obligation-Driven Theory Construction for Autoformalizing Research-Level Stochastic Optimization v=1
+  - 2605.13137 | 2026-05-13 | LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving v=11
+  - 2605.13171 | 2026-05-13 | Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics v=12
+  - 2604.26311 | 2026-04-29 | DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent v=8
+### oa_dreamcoder [openalex] 'DreamCoder bootstrapping inductive program synthesis wake-sleep library learning' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1145/3453483.3454080 | 2021-06-18 | DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning
+  - 10.1098/rsta.2022.0050 | 2023-06-05 | DreamCoder: growing generalizable, interpretable knowledge with wake–sleep Bayesian program learning
+  - 10.1145/3571234 | 2023-01-09 | Top-Down Synthesis for Library Learning
+  - 10.48550/arxiv.2110.09947 | 2021-10-19 | Using Program Synthesis and Inductive Logic Programming to solve Bongard Problems
+  - W7239452457 | 2023-07-05 | Towards Explainable Decision Making with Neural Program Synthesis and Library Learning
+  - 10.48550/arxiv.2310.19791 | 2024-05-31 | LILO: Learning Interpretable Libraries by Compressing and Documenting Code
+  - 10.1109/icra57147.2024.10611448 | 2024-05-13 | Lifelong Robot Library Learning: Bootstrapping Composable and Generalizable Skills for Embodied Control with Language Models
+  - 10.1145/3622830 | 2023-10-16 | Inductive Program Synthesis Guided by Observational Program Similarity
+  - 10.5281/zenodo.24575049 | 2026-11-27 | Sovereign-NS: A Local-First Neuro-Symbolic Agent Architecture Combining PUCT-MCTS AST Synthesis, DreamCoder Library Compression, and Traceback-Guided 
+  - 10.48550/arxiv.2306.07856 | 2024-07-08 | Bayesian Program Learning by Decompiling Amortized Knowledge
+### oa_stitch [openalex] 'Stitch fast generalized scalable library learning' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1145/3571234 | 2023-01-09 | Top-Down Synthesis for Library Learning
+  - 10.48550/arxiv.2309.13753 | 2023-12-02 | Policy Stitching: Learning Transferable Robot Policies
+  - 10.1109/tgrs.2022.3141907 | 2022-01-01 | MegaStitch: Robust Large-Scale Image Stitching
+  - 10.48550/arxiv.2106.07682 | 2021-12-06 | Revisiting Model Stitching to Compare Neural Representations
+  - 10.48550/arxiv.2211.15144 | 2023-05-01 | Offline Q-Learning on Diverse Multi-Task Data Both Scales And Generalizes
+  - 10.1007/s00521-019-04434-z | 2019-08-17 | Adversarial frontier stitching for remote neural network watermarking
+  - 10.1093/jcde/qwaf037 | 2025-03-29 | StitchingNet and deep transfer learning method for sewing stitch defect detection
+  - 10.1145/3072959.3073699 | 2017-07-20 | A deep learning approach for generalized speech animation
+  - 10.48550/arxiv.1605.08695 | 2016-05-27 | TensorFlow: A system for large-scale machine learning
+  - 10.1145/3578938 | 2023-03-02 | Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better
+### oa_absinterp [openalex] 'abstract interpretation unified lattice model static analysis' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1145/512950.512973 | 1977-01-01 | Abstract interpretation: a unified lattice model for static analysis of programs by construction or approximation of fixpoints
+  - 10.1007/978-3-540-31987-0_2 | 2005-01-01 | Trace Partitioning in Abstract Interpretation Based Static Analyzers
+  - 10.1145/2395116.2395120 | 2012-12-01 | Theories, solvers and static analysis by abstract interpretation
+  - 10.1145/1921532.1921553 | 2011-01-24 | Static analysis by abstract interpretation of embedded critical software
+  - 10.1561/2500000002 | 2015-12-15 | Static Analysis and Verification of Aerospace Software by Abstract Interpretation
+  - 10.5287/ora-xqokzbvye | 2013-01-01 | Logical abstract interpretation
+  - 10.1007/978-3-319-77935-5_14 | 2018-03-11 | Static Value Analysis of Python Programs by Abstract Interpretation
+  - 10.1016/j.entcs.2009.02.011 | 2009-02-01 | Approximating Probabilistic Behaviors of Biological Systems Using Abstract Interpretation
+  - 10.1007/3-540-47764-0_24 | 2001-07-04 | Abstract Interpretation-Based Static Analysis of Mobile Ambients
+  - 10.1109/icess.2009.80 | 2009-01-01 | Abstract Simulation: A Static Analysis of Simulink Models
+### oa_beth [openalex] 'Beth definability theorem' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1201/9780429064937-31 | 2008-12-22 | Beth's Definability Theorem
+  - 10.1007/s11225-007-9043-z | 2007-05-02 | An Institution-independent Proof of the Beth Definability Theorem
+  - W7248237025 | 1999-01-01 | Beth's definability theorem in relevant logics
+  - 10.1007/978-3-642-86718-7_15 | 1968-01-01 | Craig’s Interpolation Lemma and Beth’s Definability Theorem
+  - W2566918755 | 1995-01-01 | [Entries] 'Beth definability theorem'; 'categorical theory'; 'Craig's interpolation theorem'; 'model theory'; 'satisfiable'; 'standard model'
+  - 10.1016/j.apal.2021.102990 | 2021-05-04 | Beth definability and the Stone-Weierstrass Theorem
+  - 10.1007/bf02762675 | 1973-06-01 | Beth’s theorem in cardinality logics
+  - 10.4324/9780415249126-y021-1 | 2018-09-11 | Beth’s theorem and Craig’s theorem
+  - 10.1007/s11229-010-9778-3 | 2010-08-31 | Beth definability, interpolation and language splitting
+  - 10.1093/mind/fzp132 | 2009-10-01 | Beth's Theorem and Deflationism
+### oa_uniform_interp [openalex] 'uniform interpolation forgetting description logic' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.48550/arxiv.1104.2825 | 2011-04-14 | Foundations for Uniform Interpolation and Forgetting in Expressive Description Logics
+  - W1490659351 | 2009-07-11 | Forgetting and uniform interpolation in large-scale description logic terminologies
+  - 10.1007/s13218-020-00655-w | 2020-04-13 | LETHE: Forgetting and Uniform Interpolation for Expressive Description Logics
+  - W1527893314 | 2009-01-01 | Forgetting and Uniform Interpolation in Extensions of the Description Logic EL.
+  - W2403576844 | 2015-01-01 | Saturation-Based Forgetting in the Description Logic SIF
+  - 10.1007/978-3-319-08587-6_34 | 2014-01-01 | Count and Forget: Uniform Interpolation of $\mathcal{SHQ}$ -Ontologies
+  - 10.1007/978-3-642-10439-8_53 | 2009-01-01 | Uniform Interpolation for $\mathcal{ALC}$ Revisited
+  - 10.1007/978-3-642-45221-5_37 | 2013-01-01 | Forgetting Concept and Role Symbols in $\mathcal{ALCH}$ -Ontologies
+  - W2999608676 | 2017-12-03 | Computing ALCH -Subsumption Modules Using Uniform Interpolation
+  - 10.5334/bdg.o | 2026-11-05 | Interpolation in Knowledge Representation
+### oa_morita [openalex] 'Morita equivalence first-order theories definitional equivalence' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1017/jsl.2017.59 | 2017-12-01 | A SYNTACTIC CHARACTERIZATION OF MORITA EQUIVALENCE
+  - 10.1007/978-3-030-64187-0_18 | 2021-06-01 | Why Not Categorical Equivalence?
+  - 10.1007/s11229-022-03733-8 | 2022-05-29 | Mutual translatability, equivalence, and the structure of theories
+  - 10.1017/s1755020316000186 | 2016-07-29 | MORITA EQUIVALENCE
+  - 10.4310/jdg/1102536203 | 2004-06-01 | Momentum Maps and Morita Equivalence
+  - 10.21099/tkbjm/1496160500 | 1987-06-01 | Morita equivalence for rings withot identity
+  - 10.1017/s1446788700038489 | 1995-08-01 | Morita equivalence for semigroups
+  - 10.1016/0022-4049(74)90003-6 | 1974-08-01 | Morita equivalence for c∗-algebras and w∗-algebras
+  - 10.5281/zenodo.18801445 | 2026-02-27 | Observer Geometry I; Morita Equivalence and Classification Theory of Observer Algebras
+  - 10.1007/s002090100371 | 2002-07-01 | Morita equivalences of Ariki-Koike algebras
+### oa_coalgebra [openalex] 'universal coalgebra theory of systems bisimulation' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1016/s0304-3975(00)00056-6 | 2000-10-01 | Universal coalgebra: a theory of systems
+  - W2118219143 | 1995-01-31 | A calculus of transition systems (towards universal coalgebra)
+  - 10.1016/s1571-0661(04)80499-7 | 2002-11-01 | Towards Weak Bisimulation For Coalgebras
+  - 10.1093/logcom/exy001 | 2018-02-22 | Bisimulations for coalgebras on Stone spaces
+  - 10.1007/978-3-642-33475-7_7 | 2012-01-01 | Weak Bisimulations for Coalgebras over Ordered Functors
+  - 10.1051/ita:2001110 | 2001-01-01 | Coalgebras for Binary Methods: Properties of Bisimulations and Invariants
+  - 10.1016/j.entcs.2004.06.050 | 2005-03-01 | Weak Bisimulation for Action-Type Coalgebras
+  - 10.4230/lipics.concur.2018.37 | 2017-05-29 | (Metric) Bisimulation Games and Real-Valued Modal Logics for Coalgebras
+  - 10.2168/lmcs-11(2:14)2015 | 2015-06-25 | Weak bisimulation for coalgebras over order enriched monads
+  - 10.4230/lipics.calco.2017.6 | 2017-01-01 | On Path-Based Coalgebras and Weak Notions of Bisimulation
+### oa_homindist [openalex] 'homomorphism indistinguishability graph parameters' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.48550/arxiv.2610.07927 | 2026-10-06 | Topological and Geometric Perspectives on Homomorphism Indistinguishability
+  - 10.4230/lipics.lics.2026.75 | 2026-01-01 | Distinguishing Graphs by Counting Homomorphisms from Sparse Graphs
+  - 10.1016/j.jctb.2026.07.003 | 2026-07-24 | Oddomorphisms and homomorphism indistinguishability over graphs of bounded degree
+  - 10.46298/theoretics.24.20 | 2024-09-02 | Lasserre Hierarchy for Graph Isomorphism and Homomorphism Indistinguishability
+  - 10.18154/rwth-2024-08306 | 2023-01-01 | Lasserre Hierarchy for Graph Isomorphism and Homomorphism Indistinguishability
+  - 10.4230/lipics.icalp.2024.152 | 2024-01-01 | On Homomorphism Indistinguishability and Hypertree Depth
+  - 10.4230/lipics.mfcs.2023.82 | 2023-01-01 | Logical Equivalences, Homomorphism Indistinguishability, and Forbidden Minors
+  - 10.1016/j.ic.2024.105224 | 2024-09-10 | Logical equivalences, homomorphism indistinguishability, and forbidden minors
+  - 10.48550/arxiv.2607.07934 | 2026-07-08 | Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler--Leman and Hypertree Width
+  - 10.48550/arxiv.2005.01214 | 2020-11-21 | Graph Homomorphism Convolution
+### oa_kolmstruct [openalex] 'Kolmogorov structure function model selection sufficient statistic' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1109/tit.2004.838346 | 2004-11-30 | Kolmogorov's Structure Functions and Model Selection
+  - 10.1109/sfcs.2002.1182000 | 2002-01-01 | Kolmogorov's structure functions with an application to the foundations of model selection
+  - 10.1002/2016wr020006 | 2017-05-02 | A Kolmogorov‐Brutsaert structure function model for evaporation into a turbulent atmosphere
+  - 10.48550/arxiv.2609.40290 | 2026-09-30 | Orbits as Strong Models: Kolmogorov Structure Function under Symmetry
+  - 10.48550/arxiv.1005.2364 | 2010-05-13 | A Short Introduction to Model Selection, Kolmogorov Complexity and Minimum Description Length (MDL)
+  - 10.1257/aer.20140500 | 2016-09-30 | The Real Effects of Monetary Shocks in Sticky Price Models: A Sufficient Statistic Approach
+  - 10.48550/arxiv.cs/0410002 | 2004-10-01 | Shannon Information and Kolmogorov Complexity
+  - 10.1109/aiccsa.2007.370900 | 2007-05-01 | Knowledge Versus Information Contents
+  - 10.1007/978-3-030-66717-7_1 | 2021-01-19 | Synthesis Method of Robust Neural Network Models of Systems and Processes
+  - 10.1080/10586458.2017.1368048 | 2017-10-04 | Few Paths, Fewer Words: Model Selection With Automatic Structure Functions
+### oa_gold [openalex] 'language identification in the limit inductive inference formal languages' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.5109/13444 | 1995-03-01 | INDUCTIVE INFERENCE OF FORMAL LANGUAGES
+  - 10.1016/s0019-9958(80)90285-5 | 1980-05-01 | Inductive inference of formal languages from positive data
+  - W2528720593 | 1991-12-24 | Definite Inductive Inference as a Successful Identification Criterion
+  - 10.11501/3075487 | 1994-03-25 | INDUCTIVE INFERENCE OF RECURSIVE CONCEPTS
+  - 10.1007/3-540-56004-1_18 | 1992-01-01 | Characterization of finite identification
+  - 10.1145/322326.322334 | 1982-07-01 | Inference of Reversible Languages
+  - 10.1145/238061.238093 | 1996-01-01 | Elementary formal systems, intrinsic complexity, and procrastination
+  - 10.1006/inco.1996.2614 | 1997-01-01 | Elementary Formal Systems, Intrinsic Complexity, and Procrastination
+  - 10.18653/v1/2024.eacl-long.13 | 2024-01-01 | Language Models as Inductive Reasoners
+  - W2147152274 | 2007-12-01 | Polynomial Identification in the Limit of Substitutable Context-free Languages
+### oa_psr [openalex] 'predictive state representations dynamical systems learning' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1145/1102351.1102475 | 2005-01-01 | Learning predictive state representations in dynamical systems without reset
+  - 10.1145/1015330.1015359 | 2004-01-01 | Learning and discovery of predictive state representations in dynamical systems with reset
+  - 10.1016/j.knosys.2009.01.001 | 2009-01-21 | Discovery and learning of models with predictive state representations for dynamical systems without reset
+  - W2381134400 | 2009-01-01 | A New Algorithm for Discovery and Learning of Predictive State Representations in Dynamical Systems Without Reset
+  - W2123542217 | 2003-08-21 | Learning predictive state representations
+  - 10.1145/1015330.1015441 | 2004-01-01 | Learning low dimensional predictive representations
+  - 10.48550/arxiv.2207.05738 | 2023-05-01 | PAC Reinforcement Learning for Predictive State Representations
+  - 10.1109/iros.2015.7353855 | 2015-09-01 | Learning Predictive State Representations for planning
+  - W87192821 | 2009-01-01 | Modeling Dynamical Systems with Structured Predictive State Representations.
+  - 10.1609/aaai.v29i1.9635 | 2015-02-21 | Spectral Learning of Predictive State Representations with Insufficient Statistics
+### oa_completion [openalex] 'Knuth-Bendix completion term rewriting critical pairs' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1016/s0747-7171(88)80019-1 | 1988-08-01 | Only prime superpositions need be considered in the Knuth-Bendix completion procedure
+  - 10.1007/3-540-53904-2_112 | 1991-01-01 | Simulating Buchberger's algorithm by Knuth-Bendix completion
+  - 10.1007/3-540-54317-1_90 | 1991-01-01 | Knuth-bendix completion of horn clause programs for restricted linear resolution and paramodulation
+  - 10.2168/lmcs-8(1:31)2012 | 2012-03-28 | A Reduction-Preserving Completion for Proving Confluence of Non-Terminating Term Rewriting Systems
+  - 10.4230/lipics.rta.2013.287 | 2013-01-01 | Formalizing Knuth-Bendix Orders and Knuth-Bendix Completion
+  - 10.1145/32439.32481 | 1986-01-01 | Critical-pair criteria for the Knuth-Bendix completion procedure
+  - 10.4230/lipics.rta.2011.91 | 2011-01-01 | A Reduction-Preserving Completion for Proving Confluence of Non-Terminating Term Rewriting Systems
+  - 10.1007/3-540-56393-8_37 | 1993-01-01 | A strategy to deal with divergent rewrite systems
+  - 10.1016/0022-0000(81)90002-7 | 1981-08-01 | A complete proof of correctness of the Knuth-Bendix completion algorithm
+  - 10.1007/3-540-51081-8_136 | 1989-01-01 | Fast Knuth-Bendix completion: Summary
+### oa_theoryformation [openalex] 'automated theory formation pure mathematics Colton' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.1007/978-1-4471-0147-5 | 2002-01-01 | Automated Theory Formation in Pure Mathematics
+  - W1563537877 | 2000-01-01 | Agent Based Cooperative Theory Formation in Pure Mathematics
+  - W89400308 |  | Using model generation in automated concept formation
+  - 10.52202/085713-1298 | 2025-01-01 | Learning Interestingness in Automated Mathematical Theory Formation
+  - 10.1007/s10994-006-8259-x | 2006-05-17 | Mathematical applications of inductive logic programming
+  - 10.1006/ijhc.2000.0394 | 2000-09-01 | On the notion of interestingness in automated mathematical discovery
+  - 10.1007/s00165-012-0264-1 | 2012-10-17 | Discovery of invariants through automated theory formation
+  - 10.5281/zenodo.21435134 | 2026-07-18 | ParadigmForge: A Governed Architecture for Machine-Generated Mathematical Theory Formation
+  - 10.4204/eptcs.55.1 | 2011-06-17 | Discovery of Invariants through Automated Theory Formation
+  - 10.1016/j.jsc.2004.12.003 | 2005-03-05 | Automated conjecture making in number theory using HR, Otter and Maple
+### oa_symbolicreg [openalex] 'symbolic regression equation discovery scientific law' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.48550/arxiv.2206.10540 | 2022-06-21 | Rethinking Symbolic Regression Datasets and Benchmarks for Scientific Discovery
+  - 10.1109/ssci50451.2021.9659860 | 2021-12-05 | Symbolic regression for scientific discovery: an application to wind speed forecasting
+  - 10.1016/j.knosys.2021.107077 | 2021-04-27 | Probabilistic grammars for equation discovery
+  - 10.1007/s10462-023-10622-0 | 2024-01-02 | Interpretable scientific discovery with symbolic regression: a review
+  - 10.48550/arxiv.2401.00282 | 2023-05-01 | Deep Generative Symbolic Regression
+  - 10.3847/1538-4357/ad014c | 2023-12-01 | Deep Symbolic Regression for Physics Guided by Units Constraints: Toward the Automated Discovery of Physical Laws
+  - 10.1109/mind67540.2025.11351556 | 2025-10-31 | Physics-Preserving Evolutionary Operators for Symbolic Regression
+  - 10.1109/tnnls.2020.3017010 | 2020-08-28 | Integration of Neural Network-Based Symbolic Regression in Deep Learning for Scientific Discovery
+  - 10.5281/zenodo.22993223 | 2026-01-01 | Enhancing Scientific Discovery: A Critical Review and Extension of Physics-Guided LLM Agents for Symbolic Equation Inference
+  - 10.1109/tevc.2026.3689815 | 2026-01-01 | EvoSR-LLM: Evolutionary Symbolic Regression Guided by Large Language Models
+### oa_lean_ml [openalex] 'Lean Mathlib theorem proving premise selection retrieval' -> 10 items
+  ERR: Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+  - 10.48550/arxiv.2605.13137 | 2026-05-13 | LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving
+  - 10.1109/iisa71656.2026.11705596 | 2026-07-01 | Automated Theorem Proving in Lean 4 with Large Language Models
+  - 10.52202/075280-0944 | 2023-01-01 | LeanDojo: Theorem Proving with Retrieval-Augmented Language Models
+  - 10.48550/arxiv.2404.12534 | 2025-07-08 | Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean
+  - 10.48550/arxiv.2506.07477 | 2026-04-20 | Premise Selection for a Lean Hammer
+  - 10.48550/arxiv.2510.15940 | 2026-04-20 | Lean Finder: Semantic Search for Mathlib That Understands User Intents
+  - 10.48550/arxiv.2610.41536 | 2026-10-30 | DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving
+  - 10.48550/arxiv.2505.20613 | 2025-05-27 | REAL-Prover: Retrieval Augmented Lean Prover for Mathematical Reasoning
+  - 10.48550/arxiv.2610.30843 | 2026-10-22 | Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries
+  - 10.48550/arxiv.2610.22339 | 2026-10-15 | Lean Graph Search for Formal Theorem Proving

@@ -1,0 +1,66 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1007/s10849-022-09391-w",
+    "title": "Language Learnability in the Limit: A Generalization of Gold’s Theorem",
+    "abstract": "",
+    "publicationDate": "2022-12-21",
+    "citations": 2
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.jmp.2006.10.002",
+    "title": "‘Ideal learning’ of natural language: Positive results about learning from positive evidence",
+    "abstract": "",
+    "publicationDate": "2007-01-02",
+    "citations": 130
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/oasics.memics.2010.62",
+    "title": "On Reliability and Refutability in Nonconstructive Identification",
+    "abstract": "Identification in the limit, originally due to Gold [Gold, Information and Control, 1967], is a widely used computation model for inductive inference and human language acquisition. We consider a nonconstructive extension to Gold's model. Our current topic is the problem of applying the notions of reliability and refutability to nonconstructive identification. Four general identification situations are defined and two of them are studied. Thus some questions left open in [Kucevalovs, 2010] are now closed.",
+    "publicationDate": "2011-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/s0304-3975(96)00224-1",
+    "title": "Learning approximately regular languages with reversible languages",
+    "abstract": "",
+    "publicationDate": "1997-03-01",
+    "citations": 31
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-662-48395-4_1",
+    "title": "Gold-Style Learning Theory",
+    "abstract": "",
+    "publicationDate": "2016-05-05",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "W2147152274",
+    "title": "Polynomial Identification in the Limit of Substitutable Context-free Languages",
+    "abstract": "This paper formalises the idea of substitutability introduced by Zellig Harris in the 1950s and makes it the basis for a learning algorithm from positive data only for a subclass of context-free languages. We show that there is a polynomial characteristic set, and thus prove polynomial identification in the limit of this class. We discuss the relationship of this class of languages to other common classes discussed in grammatical inference. It transpires that it is not necessary to identify constituents in order to learn a context-free language -- it is sufficient to identify the syntactic congruence, and the operations of the syntactic monoid can be converted into a context-free grammar. We also discuss modifications to the algorithm that produces a reduction system rather than a context-free grammar, that will be much more compact. We discuss the relationship to Angluin's notion of reversibility for regular languages. We also demonstrate that an implementation of this algorithm is capable of learning a classic example of structure dependent syntax in English: this constitutes a refutation of an argument that has been used in support of nativist theories of language.",
+    "publicationDate": "2007-12-01",
+    "citations": 124
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/s0010-0277(04)00056-3",
+    "title": "Syntax or semantics? Response to Lidz et al.",
+    "abstract": "",
+    "publicationDate": "2004-04-14",
+    "citations": 26
+  },
+  {
+    "source": "openalex",
+    "id": "W7236547005",
+    "title": "Language Identification in the Limit with Computational Trace",
+    "abstract": "Training on Chain-of-Thought (CoT) traces has empirically shown to dramatically improve the capabilities of Large Language Models (LLMs), yet a formal understanding of its power remains limited. In this work, we investigate the role of training on such computational traces from the perspective of language learnability. We introduce a new learning model, identification in the limit with trace, which augments Gold's classic paradigm [Gold'67] by providing the learner not only with examples from a target language but also with computational traces from the machine that accepts them. Our results reveal that access to these traces dramatically enhances the power of the learner. We first prove that with perfect computational traces, the class of all computable languages (those recognizable by Turing Machines) becomes identifiable in the limit. This stands in sharp contrast to Gold's famous impossibility result, which holds even for the simple class of languages that are recognizable by deterministic finite automata. We then analyze the more challenging scenario where the learner has only partial information regarding the computational traces, which are also subject to adversarial corruptions. In this setting, we establish a set of trichotomic results on the amount of error that can be tolerated for the successful identification of language classes across the Chomsky hierarchy.",
+    "publicationDate": "2026-04-20",
+    "citations": 10
+  }
+]

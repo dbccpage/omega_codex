@@ -1,0 +1,28 @@
+2509.20534 | 2025-09-24 | Efficient Symbolic Computation via Hash Consing
+2603.21399 | 2026-03-22 | The Myhill-Nerode Theorem for Bounded Interaction: Canonical Abstractions via Agent-Bounde
+2612.14016 | 2026-12-08 | Short Propositions with Long Proofs, or Short Types with Long Programs in Martin-L÷f Type 
+2407.15510 | 2024-07-22 | Algebraic anti-unification
+2302.00277 | 2023-02-01 | Anti-unification and Generalization: A Survey
+2606.23959 | 2026-06-22 | Does My Embedding Reflect That $A = B$? Evaluating Mathematical Equivalence in Embedding M
+2610.21376 | 2026-10-15 | Does Compression Imply Generalization? A Minimum Description Length Perspective
+2606.07303 | 2026-06-05 | Bootstrap Theory of Representational Emergence (TBER): Explanatory Insufficiency, Transiti
+2605.26591 | 2026-05-26 | A proof-theoretic approach to abstract interpretation
+2605.14033 | 2026-05-13 | Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agen
+10.1145/512950.512973 | 1977-01-01 | Abstract interpretation: a unified lattice model for static analysis of programs by constr
+10.1007/10722167_15 | 2000-01-01 | Counterexample-Guided Abstraction Refinement
+10.1016/0022-0000(81)90002-7 | 1981-08-01 | A complete proof of correctness of the Knuth-Bendix completion algorithm
+10.1016/s0304-3975(00)00056-6 | 2000-10-01 | Universal coalgebra: a theory of systems
+10.1016/s0019-9958(67)91165-5 | NOT FOUND | 
+10.1016/s0019-9958(80)90285-5 | 1980-05-01 | Inductive inference of formal languages from positive data
+10.1016/j.entcs.2007.02.019 | 2007-04-01 | The Category Theoretic Understanding of Universal Algebra: Lawvere Theories and Monads
+10.1088/1367-2630/13/11/113036 | 2011-11-28 | The sheaf-theoretic structure of non-locality and contextuality
+10.1017/s1755020316000186 | 2016-07-29 | MORITA EQUIVALENCE
+10.1017/jsl.2017.59 | 2017-12-01 | A SYNTACTIC CHARACTERIZATION OF MORITA EQUIVALENCE
+10.1109/tit.2004.838346 | 2004-11-30 | Kolmogorov's Structure Functions and Model Selection
+10.1016/j.ic.2024.105224 | 2024-09-10 | Logical equivalences, homomorphism indistinguishability, and forbidden minors
+10.1145/3689801 | 2024-10-08 | Fast and Optimal Extraction for Sparse Equality Graphs
+10.1145/3453483.3454080 | 2021-06-18 | DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning
+10.1145/3571234 | 2023-01-09 | Top-Down Synthesis for Library Learning
+2004.03082 | 2020-04-07 | egg: Fast and Extensible Equality Saturation
+10.1145/3372885.3373824 | 2020-01-20 | The lean mathematical library
+10.1007/978-3-030-79876-5_37 | 2021-07-05 | The Lean 4 Theorem Prover and Programming Language
