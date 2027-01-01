@@ -1,0 +1,98 @@
+{
+ "round": "RW-023",
+ "selected_lift": null,
+ "alternative_lifts": [],
+ "new_terms": [
+  "paired ambient covariance of augmented presentations",
+  "single-appended-column inverse substitution failure",
+  "rank-deficient augmented determinantal-divisor audit"
+ ],
+ "claims": [
+  {
+   "id": "RW23-C1",
+   "status": "PROVED",
+   "text": "For D in Z^{m x r}, C in Z^{m x k}, and U in GL_m(Z), there is a group isomorphism Z^m/(col D + col C) -> Z^m/(col UD + col UC) induced by multiplication by U. No rank or stabilizer condition is needed."
+  },
+  {
+   "id": "RW23-C2",
+   "status": "CHECKED",
+   "text": "With D=[[1,0],[0,2],[0,0]] and U=[[1,0,0],[0,1,0],[1,0,1]], det U=1 and Ue1=(1,0,1) is not in col(D), so col(D) is not U-stable."
+  },
+  {
+   "id": "RW23-C3",
+   "status": "CHECKED",
+   "text": "For c=e1, Coker[D|c] has SNF (1,2), free rank 1, and is Z plus Z/2; Coker[D|U^{-1}c] has SNF (1,1,2), free rank 0, and is Z/2. Thus single-column replacement by U^{-1} need not preserve the cokernel."
+  },
+  {
+   "id": "RW23-C4",
+   "status": "CHECKED",
+   "text": "The base D=[[1,0],[0,2],[0,0]] has (Delta1,Delta2)=(1,2), rank 2, free cokernel rank 1, and torsion Z/2."
+  },
+  {
+   "id": "RW23-C5",
+   "status": "CHECKED",
+   "text": "Appending a=(0,0,2)^T and b=(0,2,3)^T gives (Delta1,Delta2,Delta3)=(1,1,2), SNF (1,1,2), rank 3, free rank 0, torsion Z/2."
+  },
+  {
+   "id": "RW23-C6",
+   "status": "CHECKED",
+   "text": "Appending also d=(0,1,0)^T gives (Delta1,Delta2,Delta3)=(1,1,1), SNF (1,1,1), rank 3, free rank 0, and trivial torsion."
+  },
+  {
+   "id": "RW23-C7",
+   "status": "UNRESOLVED",
+   "text": "RW-021 S1/S2 remain conditional; the historical M and its coefficient definitions remain unrecovered and have not been invented."
+  },
+  {
+   "id": "RW23-C8",
+   "status": "CHECKED",
+   "text": "The h=2 strict failure is kept separate from the occurrence-parity question; the latter remains unresolved."
+  },
+  {
+   "id": "RW23-C9",
+   "status": "UNRESOLVED",
+   "text": "Historical c1 through c8, their occurrence/sign/modulus data, and the exact seven-break E remain unresolved; no replacement table was invented."
+  },
+  {
+   "id": "RW23-C10",
+   "status": "CHECKED",
+   "text": "No 3-cell was introduced because no concrete H2/H1 fusion was witnessed."
+  },
+  {
+   "id": "RW23-C11",
+   "status": "CHECKED",
+   "text": "This round is classified as neither under R1/R2; proof, counterexample, and exact SNF certification are recorded separately from obstruction removal and structure construction."
+  }
+ ],
+ "countermodels": [
+  "Take D=[[1,0],[0,2],[0,0]], c=(1,0,0)^T, and U=[[1,0,0],[0,1,0],[1,0,1]]. Then col(D) is not U-stable, while Coker[D|c]=Z+Z/2 and Coker[D|U^{-1}c]=Z/2. This refutes unconditional replacement of appended columns alone by U^{-1}."
+ ],
+ "operads": [
+  {
+   "name": "RankDeficientAugmentedSubgroupAudit",
+   "scope": "Finite integer matrices with possible rank deficiency, finitely many appended columns, and exact cokernel computation via determinantal divisors or SNF; paired ambient coordinate changes use U in GL_m(Z).",
+   "evidence": "RW-023 exact two- and three-column augmentation of a three-row rank-two base, recovering free rank and torsion changes.",
+   "open_obligations": "More than three appended columns, arbitrary non-diagonal rank-deficient bases, exact criteria for subgroup equality versus abstract cokernel isomorphism without stabilizer, and non-unimodular presentation changes if ever needed."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "Paired-Ambient-Basis-Not-Single-Appended-Inverse",
+   "scope": "Augmented integer presentations [D|C] under U in GL_m(Z), especially when col(D) is not U-stable.",
+   "evidence": "RW-023 counterexample with D as above, c=e1, yielding Z+Z/2 versus Z/2 under U^{-1} c only, while paired [UD|Uc] preserves the cokernel.",
+   "open_obligations": "Characterize exactly when L+Zc and L+Z(U^{-1}c) generate the same subgroup or merely isomorphic cokernels, and extend the criterion to multiple appended columns."
+  }
+ ],
+ "move_class": "neither",
+ "move_class_note": "The round consists of a proof of paired covariance, a refutation of an overbroad single-column substitution, and exact deterministic SNF checks. These are certification/refutation operations, not structure construction or engine-obstruction removal.",
+ "ledger_line": "RW-023 [neither]: paired [D|C]->[UD|UC] proved; non-stable U: [D|e1]=Z+Z2 vs [D|U^-1e1]=Z2; rank-def D audit at 0/2/3 appended cols; RW-021 conditional; c1..c8/E and parity unresolved; no 3-cell.",
+ "open_obligations": [
+  "Keep RW-021 S1/S2 conditional and do not recover or invent the lost historical M or its coefficient conventions.",
+  "Keep historical c1 through c8 and the exact seven-break E unresolved; supply actual occurrence/sign/modulus data before evaluating them.",
+  "Keep the h=2 strict failure separate from the unresolved occurrence-parity condition.",
+  "Do not introduce a 3-cell without a concretely witnessed H2/H1 fusion.",
+  "Characterize exactly when replacing appended columns by U^{-1} preserves the generated subgroup or only the abstract cokernel type without U-stability of col(D), including multiple appended columns.",
+  "Extend rank-deficient augmented-SNF audits to arbitrary non-diagonal bases and more than three appended columns."
+ ],
+ "next_prompt": "ROUND RW-024: COKERNEL EQUALITY WITHOUT STABILIZER AND MORE-THAN-THREE-COLUMN AUDIT. (1) Let D be m x r, L=col_Z(D), c in Z^m, and U in GL_m(Z). Prove that L+Z c = L+Z U^{-1}c iff, in G=Z^m/L, the class [U^{-1}c] belongs to Z[c] and [c] belongs to Z[U^{-1}c]. Distinguish subgroup equality from mere abstract isomorphism of quotients; give explicit finite-rank examples of equality and inequality, and if possible an isomorphic-but-inequal pair. (2) For C with two appended columns under a non-stabilizing U, state the exact generated-subgroup equality criterion and confirm contrast with the always-valid paired covariance [D|C] -> [UD|UC]. (3) Choose an explicit 4-row non-diagonal rank-deficient integer D and append 2, 3, and 4 explicit columns cumulatively; compute exact determinantal divisors, SNF, free rank, and torsion for each stage. Test when outcomes are determined by the base SNF alone versus combined residues. (4) Keep RW-021 S1/S2 conditional; recover or invent no M; keep h=2 strict failure separate from unresolved occurrence parity. Keep historical c1..c8 and seven-break E UNRESOLVED; invent no table; introduce no 3-cell absent witnessed H2/H1 fusion. Report certification/refutation separately from R1/R2 and give move_class."
+}
