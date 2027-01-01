@@ -105,4 +105,4 @@ The eight-component table organizes CODA's mathematical and operational material
 
 ## 9. Next Test Needed
 
-Check each component package against its own claims: [FDA](../../ANA-107-CODA-FDA), [FOC](../../ANA-108-CODA-FOC), [OR](../../ANA-105-CODA-OR), [MUR](../../ANA-106-CODA-MUR), [CS](../../ANA-104-CODA-CS), [Q](../../ANA-102-CODA-Q), [CS_Q](../../ANA-103-CODA-CS-Q), [A](../../ANA-101-CODA-A), [GTLA](../../ANA-109-CODA-GTLA). Those packages were not audited for this page.
+Check each component package against its own claims: [FDA](../../ANA-100-CODA/paper.md#part-fda), [FOC](../../ANA-100-CODA/paper.md#part-foc), [OR](../../ANA-100-CODA/paper.md#part-or), [MUR](../../ANA-100-CODA/paper.md#part-mur), [CS](../../ANA-100-CODA/paper.md#part-cs), [Q](../../ANA-100-CODA/paper.md#part-q), [CS_Q](../../ANA-100-CODA/paper.md#part-csq), [A](../../ANA-100-CODA/paper.md#part-a), [GTLA](../../ANA-100-CODA/paper.md#part-gtla). Those packages were not audited for this page.
