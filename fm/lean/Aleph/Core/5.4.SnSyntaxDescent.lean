@@ -348,8 +348,7 @@ theorem old_image_base (n : Nat) (p : BasePresentation) :
 
 The retraction accepts exactly the section image in the five-shape
 `SnCarrier` model. It rejects other stages and gives a decidable image
-test. `old_image_base'` uses `decide_eq_true` to avoid the choice
-dependency of `Nat.instLawfulBEq`.
+test. `old_image_base'` is `old_image_base` under a second name.
 -/
 
 
@@ -361,21 +360,10 @@ theorem ite_false_of {α : Sort u} {c : Prop} [h : Decidable c] (hc : ¬ c) (t e
   | isTrue hp => exact absurd hp hc
   | isFalse _ => rfl
 
-/-- The old-image law of `SnTheorems.old_image_base`, proved by `decide_eq_true`
-    rather than `beq_self_eq_true`. Same statement, same model. -/
+/-- The old-image law of `SnTheorems.old_image_base`, kept under its second name. -/
 theorem old_image_base' (n : Nat) (b : BasePresentation) :
-    retractionDownMap n (sectionLift n b) = .accepted b.toPresentation := by
-  cases b with
-  | ground g =>
-    dsimp only [sectionLift, retractionDownMap, BasePresentation.toPresentation]
-    rw [ite_true_of (nat_beq_self n)]
-  | supplied s =>
-    dsimp only [sectionLift, retractionDownMap, BasePresentation.toPresentation]
-    rw [ite_true_of (nat_beq_self n)]
-  | relation r =>
-    cases r <;>
-      (dsimp only [sectionLift, retractionDownMap, BasePresentation.toPresentation];
-       rw [ite_true_of (nat_beq_self n)])
+    retractionDownMap n (sectionLift n b) = .accepted b.toPresentation :=
+  old_image_base n b
 
 /-- Main theorem (off-image refusal completeness). Every accepted outcome of
     the retraction down-map comes from a section image, and the accepted
