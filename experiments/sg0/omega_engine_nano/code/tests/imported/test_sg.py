@@ -15,7 +15,7 @@ import pytest
 from omega_engine_nano.code.imported import nse, run, verify, woland
 from .test_offline import reply
 
-SEED = run.HERE / "NSE0_SG008.yaml"
+SEED = run.HERE / "research_logs" / "NSE0_SG008.yaml"
 SYSTEM = nse.add_host_blocks(nse.load(SEED))["system_prompt"]
 LEAN_OK = ("theorem tight_ext {X : Type u} {r : X → X → Prop} (h : IsApart r) (x y z : X) :\n"
            "    ¬ r x y → ¬ r y z → ¬ r x z := by\n  intro a b c\n  rcases h.cotrans x z c y with d | d\n  · exact a d\n  · exact b d")
@@ -380,7 +380,7 @@ def test_a_correction_is_filed_and_the_entry_stays(tmp_path):
 def test_a_chain_in_the_old_format_resumes_without_an_edit(tmp_path):
     for name in ("NSE0_SG008_h1.yaml", "NSE0_SG009.yaml", "NSE0_SG010.yaml"):
         (tmp_path / name).write_bytes(SEED.with_name(name).read_bytes())
-    rows = SEED.with_name("ledger.jsonl").read_text(encoding="utf-8").splitlines(True)
+    rows = (run.HERE / "ledger.jsonl").read_text(encoding="utf-8").splitlines(True)
     (tmp_path / "ledger.jsonl").write_text("".join(r for r in rows if "SG011" not in r and '"reserve"' not in r and '"settle"' not in r), encoding="utf-8")
     old = nse.load(tmp_path / "NSE0_SG010.yaml")
     found = {"op": "refute", "claim": "apartness is transitive", "witness": "v", "checks": [{"kind": "fin", "payload": json.loads(FIN_OK)}]}

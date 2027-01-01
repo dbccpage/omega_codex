@@ -571,7 +571,7 @@ def dry_run(cfg) -> int:
 
 def config(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--seed", type=Path, default=HERE / "NSE0_SG008.yaml")
+    p.add_argument("--seed", type=Path, default=HERE / "research_logs" / "NSE0_SG008.yaml")
     p.add_argument("--out", type=Path, default=HERE, help="folder for generations and ledger.jsonl")
     p.add_argument("--rounds", type=int, default=5)
     p.add_argument("--derive-model", default=MODEL)

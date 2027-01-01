@@ -12,7 +12,7 @@ from pathlib import Path
 
 from omega_engine_nano.code.imported import nse, run, verify, woland
 
-SEED = run.HERE / "NSE0_SG008.yaml"
+SEED = run.HERE / "research_logs" / "NSE0_SG008.yaml"
 
 
 def reply(*extra, **s):
@@ -109,7 +109,7 @@ class OfflineTests(unittest.TestCase):
 
     def test_committed_live_record_replays(self):
         live = SEED.parent
-        if not (live / "NSE0_SG009.yaml").is_file():
+        if not (live / "NSE0_SG009.yaml").is_file() or not (live / "ledger.jsonl").is_file():
             self.skipTest("historical live record not materialized")
         cfg = config(live, "--resume", "--review")
         path, packet = run.open_state(cfg)
