@@ -184,7 +184,7 @@ For equilateral Euclidean face angle $\theta=\pi/3$, GR-002 (Definition 2.2; Har
   $$
 
 | Location | $k_v$ | Angle quantity | Reading |
-|---|---:|---:|---|
+| --- | ---: | ---: | --- |
 | Interior | 6 | $\varepsilon_v = 0$ | flat interior |
 | Interior | 5 | $\varepsilon_v = +\pi/3$ | positive curvature (cone) |
 | Interior | 7 | $\varepsilon_v = -\pi/3$ | negative curvature |
@@ -194,7 +194,7 @@ For equilateral Euclidean face angle $\theta=\pi/3$, GR-002 (Definition 2.2; Har
 Applying the interior $2\pi - \sum\theta$ formula at boundary vertices manufactures an extra $+\pi$ at every straight boundary vertex ($k_v = 3$). On a planar $n \times n$ equilateral rhombus wall ($\chi = 1$, interior deficit $0$, $4n$ boundary vertices):
 
 | Mesh parameter $n$ | Interior deficit | Correct total ($\sum_{\mathrm{int}}\varepsilon_v + \sum_{\partial}\tau_v$) | Spurious $2\pi$-everywhere total |
-|---:|---:|---:|---:|
+| ---: | ---: | ---: | ---: |
 | 1 | $0$ | $2\pi$ | $6\pi$ |
 | 10 | $0$ | $2\pi$ | $42\pi$ |
 | 20 | $0$ | $2\pi$ | $82\pi$ |
@@ -278,7 +278,7 @@ The wall image says the continuum coupling is an **organized infinity of such ga
 Two consistent storylines:
 
 | Story | Formula shape | Meaning |
-|---|---|---|
+| --- | --- | --- |
 | **Bare then IR** | $\alpha^{-1}_{\mathrm{bare}}=4\pi/D\approx 142.6$, then wall renormalizes $\to 137$ | Wall = RG / vacuum overhead with geometric face |
 | **α is the sum** | $\alpha=\sum g_n$ with $g_n$ built from Regge $\varepsilon$ and $D$ | No separate 142.6; 137 is the infinite sum directly |
 
@@ -288,7 +288,7 @@ The old code preferred **story 1**. Both can live as dual candidates; only one c
 **Numeric anchors:**
 
 | Quantity | Value |
-|---|---:|
+| --- | ---: |
 | $D=1-9/\pi^2$ | $0.088109347\ldots$ |
 | $\alpha_{\mathrm{bound}}^{-1}=4\pi/D$ | $142.62244598\ldots$ |
 | $\alpha_{\mathrm{QED}}^{-1}$ | $137.035999\ldots$ |
@@ -401,7 +401,7 @@ $$
 ## 8. Falsifiable checklist (so this stays science)
 
 | # | Test | Pass looks like |
-|---|---|---|
+| --- | --- | --- |
 | F1 | Flat perfect triangulation | Sum/density of $\varepsilon_v$ **cannot** alone yield α (interior 0) — forces defects, π-leak, or non-flatness |
 | F2 | No free IR length | Series $\sum g_n$ converges with weights fixed by graph geometry only |
 | F3 | EM bridge | Holonomy of a $U(1)$ phase on plaquettes couples to $\varepsilon_v$ or $D$ by a **stated** rule |
@@ -416,7 +416,7 @@ Until F2–F4 are green, status is **`[CONJECTURE, MOTIF]`**.
 ## 9. One-line dual-track status
 
 | Track | Statement |
-|---|---|
+| --- | --- |
 | **A — Climb** | $\alpha$ is the infinite Regge/π-gap total of a Planck 2-simplex wall seen by an observer |
 | **B — Kill (today)** | Perfect flat Regge interiors give $\varepsilon=0$; extensive sums diverge; $1/137$ not derived; old $142.6$ still needs an IR map; beautiful, not discharged |
 

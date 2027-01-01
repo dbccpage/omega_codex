@@ -1,6 +1,9 @@
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.TensorProduct.Basic
 import Mathlib.LinearAlgebra.FreeModule.Basic
+import Mathlib.LinearAlgebra.Trace
+import Mathlib.RingTheory.Derivation.Basic
+import Mathlib.Data.Matrix.Mul
 import Mathlib.Tactic
 
 /-!
@@ -17,6 +20,11 @@ order-dependence of comparing is `-l` times the double response.
 `pair_kills_defect`, `whole_party_obeys`, `constants_agree`: the same conclusion with no
 tensor product and no independent subsystems, from one conjugate pair. This is the form
 that applies to gauge-invariant observables of a constrained system.
+
+Section `Mixed` removes the premise that a pair obeys `l` against the other system:
+`internal_constants_agree` (pairs that do not answer each other), `FiniteResponse.constant`
+(any cross brackets, as long as answering the first pair stops after finitely many steps),
+and `tilt_defect` (why full mixed compatibility does not follow).
 -/
 
 open TensorProduct
@@ -236,6 +244,424 @@ end Party
 
 end NoComposition
 
+section Mixed
+
+/-! ## Obeying a constant internally is enough for the constant, not for compatibility
+
+Below, `u` is the unit of comparing. Nothing assumes that an observable of one system obeys
+a constant when tested against the other system. -/
+
+namespace Party
+
+variable {k C : Type*} [CommRing k] [AddCommGroup C] [Module k C] (P : Party k C)
+
+/-- The second moment of a pair with a constant bracket, in ANY party. It reads the defect at
+three places only, all built from the pair itself. -/
+theorem second_moment (l c : k) {u a b : C} (hu : ∀ x, P.cmp u x = x)
+    (hu0 : ∀ x, P.rsp u x = 0) (haa : P.rsp a a = 0) (hab : P.rsp a b = c • u) :
+    P.cmp (P.cmp a a) (P.cmp b b) - P.cmp (P.cmp a b) (P.cmp a b) + (3 * l * c ^ 2) • u
+      = P.cmp a (P.defect l a b b) + P.defect l a (P.cmp a b) b
+        - P.defect l a (P.cmp b b) a := by
+  have hxu : ∀ x, P.cmp x u = x := fun x => by rw [P.cmp_comm, hu]
+  have hba : P.rsp b a = -(c • u) := by rw [P.rsp_anti, hab]
+  have e1 : P.rsp (P.rsp a b) b = 0 := by
+    rw [hab, map_smul, LinearMap.smul_apply, hu0, smul_zero]
+  have e2 : P.rsp (P.rsp a (P.cmp b b)) a = -((2 * c ^ 2) • u) := by
+    rw [P.leibniz, hab, map_smul, map_smul, LinearMap.smul_apply, hu, hxu, map_add, map_smul,
+      LinearMap.add_apply, LinearMap.smul_apply, hba]
+    module
+  have e3 : P.rsp (P.rsp a (P.cmp a b)) b = (c ^ 2) • u := by
+    rw [P.leibniz, haa, map_zero, LinearMap.zero_apply, zero_add, hab, map_smul, hxu, map_smul,
+      LinearMap.smul_apply, hab]
+    module
+  unfold defect loop
+  rw [e1, e2, e3, P.cmp_comm (P.cmp a b) b, P.cmp_comm (P.cmp b b) a, map_add, map_sub,
+    P.cmp_comm (P.cmp b b) (P.cmp a a), smul_zero, map_zero]
+  module
+
+/-- An observable that does not answer `a` can be exchanged with `a` on every response to `a`. -/
+theorem silent_pair (h2 : ∀ x : C, (2 : k) • x = 0 → x = 0) {a n : C} (h : P.rsp a n = 0)
+    (v : C) : P.loop n a (P.rsp a v) = 0 := by
+  have e := P.exchange_internal a a v n
+  rw [h] at e
+  apply h2
+  rw [two_smul, e]
+  simp [loop]
+
+/-- One side of the count. -/
+theorem half_count (h2 : ∀ x : C, (2 : k) • x = 0 → x = 0) {l : k} {u q p Q S : C}
+    (hu : ∀ x, P.cmp u x = x) (hqp : P.rsp q p = u) (hQS : P.rsp Q S = u)
+    (c2 : P.rsp q S = 0) (c3 : P.rsp p Q = 0) (c4 : P.rsp p S = 0)
+    (hq : P.defect l (P.cmp q q) p p = 0) :
+    P.cmp (P.cmp q Q) (P.cmp p S) = P.cmp Q (P.cmp q (P.cmp p S)) - l • u := by
+  have hxu : ∀ x, P.cmp x u = x := fun x => by rw [P.cmp_comm, hu]
+  have hpq : P.rsp p q = -u := by rw [P.rsp_anti, hqp]
+  have hQp : P.rsp Q p = 0 := by rw [P.rsp_anti, c3, neg_zero]
+  -- `Q` and `p` may be exchanged on `q ∘ S`
+  have x1 : P.loop Q p (P.cmp q S) = 0 := by
+    have h := P.silent_pair h2 c3 (P.cmp (P.cmp q q) S)
+    rw [P.leibniz, c4, map_zero, add_zero, P.leibniz, hpq, map_neg, map_neg,
+      LinearMap.neg_apply, hu, hxu, ← neg_add, ← two_smul k, map_neg, map_smul,
+      LinearMap.neg_apply, LinearMap.smul_apply] at h
+    have h' : (2 : k) • P.loop Q p (P.cmp q S) = 0 := by
+      rw [← neg_eq_zero, ← h]; unfold loop; simp only [map_neg, map_smul, smul_sub]; abel
+    exact h2 _ h'
+  have x2 : P.loop (P.cmp q q) p p = -((2 * l) • u) := by
+    unfold defect at hq
+    rw [P.rsp_cmp, hqp, hxu, map_add, LinearMap.add_apply, hqp] at hq
+    rw [eq_neg_of_add_eq_zero_left hq]; module
+  have h := P.leibniz (P.cmp Q (P.cmp q q)) p (P.cmp p S)
+  simp only [P.rsp_cmp, P.leibniz, hqp, hQS, hQp, c2, hu, hxu, map_zero, zero_add,
+    add_zero, LinearMap.zero_apply, map_add, LinearMap.add_apply] at h
+  -- `q` and `p` may be exchanged on `S`
+  have x3 : P.cmp q (P.cmp p S) = P.cmp p (P.cmp q S) := by
+    have e1 := P.silent_pair h2 c2 (P.cmp p p)
+    rw [P.leibniz, hqp, hu, hxu, ← two_smul k] at e1
+    have e2 := P.silent_pair h2 c4 (P.cmp q q)
+    rw [P.leibniz, hpq, map_neg, map_neg, LinearMap.neg_apply, hu, hxu, ← neg_add,
+      ← two_smul k] at e2
+    have e1' : P.loop S q p = 0 := h2 _ (by
+      rw [← e1]; unfold loop; simp only [map_smul, smul_sub])
+    have e2' : P.loop S p q = 0 := h2 _ (by
+      rw [← neg_eq_zero, ← e2]; unfold loop; simp only [map_neg, map_smul, smul_sub]; abel)
+    rw [P.cmp_comm p S, P.cmp_comm q S, ← sub_eq_zero.mp e1', ← sub_eq_zero.mp e2',
+      P.cmp_comm p q]
+  unfold loop at x1 x2
+  have x1' := sub_eq_zero.mp x1
+  have x2' : P.cmp (P.cmp q q) (P.cmp p p) = P.cmp p (P.cmp (P.cmp q q) p) - (2 * l) • u := by
+    rw [sub_eq_iff_eq_add] at x2; rw [x2]; abel
+  rw [← x1', ← x3, x2'] at h
+  rw [P.cmp_comm q Q, ← sub_eq_zero]
+  apply h2
+  rw [← sub_eq_zero, ← neg_eq_zero] at h
+  rw [← h]
+  module
+
+/-- **Two pairs that do not answer each other share one constant.** Each pair is tested only
+against itself, at one place. No Jacobi, no tensor product, no mixed compatibility. The proof
+counts `(q ∘ Q) ∘ (p ∘ S)` from both sides. -/
+theorem internal_constants_agree (h2 : ∀ x : C, (2 : k) • x = 0 → x = 0) {l l' : k}
+    {u q p Q S : C} (hu : ∀ x, P.cmp u x = x)
+    (hqp : P.rsp q p = u) (hQS : P.rsp Q S = u)
+    (c1 : P.rsp q Q = 0) (c2 : P.rsp q S = 0) (c3 : P.rsp p Q = 0) (c4 : P.rsp p S = 0)
+    (hq : P.defect l (P.cmp q q) p p = 0) (hQ : P.defect l' (P.cmp Q Q) S S = 0) :
+    (l - l') • u = 0 := by
+  have hxu : ∀ x, P.cmp x u = x := fun x => by rw [P.cmp_comm, hu]
+  have z : ∀ {a b}, P.rsp a b = 0 → P.rsp b a = 0 := fun h => by rw [P.rsp_anti, h, neg_zero]
+  have h := P.half_count h2 hu hqp hQS c2 c3 c4 hq
+  have h' := P.half_count h2 hu hQS hqp (z c3) (z c2) (z c4) hQ
+  have x : P.loop Q q (P.cmp p S) = 0 := by
+    have e := P.silent_pair h2 c1 (P.cmp (P.cmp p p) S)
+    rw [P.leibniz, c2, map_zero, add_zero, P.leibniz, hqp, hu, hxu, ← two_smul k, map_smul,
+      LinearMap.smul_apply] at e
+    apply h2
+    rw [← e]; unfold loop; simp only [map_smul, smul_sub]
+  rw [P.cmp_comm Q q, P.cmp_comm S p, h, sub_eq_zero.mp x] at h'
+  rw [sub_smul, sub_eq_zero]
+  exact (sub_right_inj.mp h')
+
+/-- Add `τ a * τ b` copies of the unit to every comparison `a ∘ b`. If `τ` vanishes on every
+response, the result is a party with the SAME bracket. -/
+def tilt (u : C) (τ : C →ₗ[k] k) (hτ : ∀ a b, τ (P.rsp a b) = 0) (hu0 : ∀ a, P.rsp a u = 0) :
+    Party k C where
+  cmp := P.cmp + (τ.smulRight (τ.smulRight u))
+  rsp := P.rsp
+  cmp_comm a b := by
+    simp only [LinearMap.add_apply, LinearMap.smulRight_apply, LinearMap.smul_apply]
+    rw [P.cmp_comm a b, smul_comm]
+  rsp_anti := P.rsp_anti
+  leibniz a b c := by
+    simp only [LinearMap.add_apply, LinearMap.smulRight_apply, LinearMap.smul_apply, map_add,
+      map_smul, P.leibniz, hτ, hu0, smul_zero, zero_smul, add_zero]
+
+/-- Comparisons between observables that `τ` does not see are unchanged. So two subsystems on
+which `τ` vanishes keep every internal identity they had. -/
+theorem tilt_cmp_of_zero (u : C) (τ : C →ₗ[k] k) (hτ hu0) {a : C} (ha : τ a = 0) (b : C) :
+    (P.tilt u τ hτ hu0).cmp a b = P.cmp a b := by
+  simp [tilt, ha]
+
+/-- **Mixed compatibility does not follow.** If `q` obeys `l` against everything before the
+change, then afterwards its defect on `s, t` is `τ s • (τ t • q - τ (q ∘ t) • u)`. -/
+theorem tilt_defect {l : k} {u : C} (hu : ∀ x, P.cmp u x = x) (τ : C →ₗ[k] k) (hτ hu0)
+    {q : C} (hq : P.Obeys l q) (hq0 : τ q = 0) (s t : C) :
+    (P.tilt u τ hτ hu0).defect l q s t = τ s • (τ t • q - τ (P.cmp q t) • u) := by
+  have h := hq s t
+  unfold defect loop at h ⊢
+  have hr : (P.tilt u τ hτ hu0).rsp = P.rsp := rfl
+  rw [P.tilt_cmp_of_zero u τ hτ hu0 hq0, P.tilt_cmp_of_zero u τ hτ hu0 hq0, hr]
+  have hc : ∀ a b, (P.tilt u τ hτ hu0).cmp a b = P.cmp a b + τ a • τ b • u := fun a b => by
+    simp [tilt]
+  rw [hc, hc, map_add, map_smul, map_smul, P.cmp_comm q u, hu, smul_sub]
+  calc _ = (P.cmp q (P.cmp s t) - P.cmp s (P.cmp q t) + l • P.rsp (P.rsp q s) t)
+        + (τ s • τ t • q - τ s • τ (P.cmp q t) • u) := by abel
+    _ = _ := by rw [h, zero_add]
+
+section FiniteResponse
+
+variable {P}
+variable {A K : Set C} {l : k} {q p u : C}
+
+/-- What is assumed about ONE system `A`, and about the observables `K` that do not answer it.
+`surj` and `span` hold when every observable stops answering `q` and `p` after finitely many
+steps; no observable outside `A` is assumed to obey `l`. -/
+structure FiniteResponse (P : Party k C) (A K : Set C) (l : k) (q p u : C) : Prop where
+  two : ∀ x : C, (2 : k) • x = 0 → x = 0
+  unit : ∀ x, P.cmp u x = x
+  hq : q ∈ A
+  hp : p ∈ A
+  pair : P.rsp q p = u
+  rsp_mem : ∀ a ∈ A, ∀ b ∈ A, P.rsp a b ∈ A
+  inside : ∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, P.defect l a b c = 0
+  prim : ∀ a ∈ A, ∃ c ∈ A, P.rsp c p = a
+  silent : ∀ a ∈ A, ∀ n ∈ K, P.rsp a n = 0
+  surj : ∀ x, ∃ y, P.rsp q y = x
+  span : Submodule.span k {x | ∃ n ∈ K, ∃ a ∈ A, x = P.cmp n a} = ⊤
+
+theorem FiniteResponse.silent_comm (H : FiniteResponse P A K l q p u) {a n : C} (ha : a ∈ A)
+    (hn : n ∈ K) (x : C) : P.cmp n (P.cmp a x) = P.cmp a (P.cmp n x) := by
+  have key : ∀ b ∈ A, ∀ v, P.loop n b (P.rsp q v) + P.loop n q (P.rsp b v) = 0 := by
+    intro b hb v
+    have h := P.exchange_internal q b v n
+    rw [H.silent q H.hq n hn, H.silent b hb n hn] at h
+    simpa [loop] using h
+  have hq0 : ∀ v, P.loop n q v = 0 := by
+    intro v
+    obtain ⟨w, rfl⟩ := H.surj v
+    have h := key q H.hq w
+    rw [← two_smul k] at h
+    exact H.two _ h
+  obtain ⟨w, rfl⟩ := H.surj x
+  have h := key a ha w
+  rw [hq0, add_zero] at h
+  exact sub_eq_zero.mp h
+
+theorem defect_add (l : k) (x d s t : C) :
+    P.defect l x d (s + t) = P.defect l x d s + P.defect l x d t := by
+  unfold defect loop; simp only [map_add, smul_add]; abel
+
+theorem defect_smul (l r : k) (x d s : C) :
+    P.defect l x d (r • s) = r • P.defect l x d s := by
+  unfold defect loop; simp only [map_smul, smul_add, smul_sub, smul_comm l r]
+
+theorem defect_add_mid (l : k) (x s t y : C) :
+    P.defect l x (s + t) y = P.defect l x s y + P.defect l x t y := by
+  unfold defect loop; simp only [map_add, LinearMap.add_apply, smul_add]; abel
+
+theorem defect_smul_mid (l r : k) (x s y : C) :
+    P.defect l x (r • s) y = r • P.defect l x s y := by
+  unfold defect loop
+  simp only [map_smul, LinearMap.smul_apply, smul_add, smul_sub, smul_comm l r]
+
+/-- Two observables of `A` obey `l` against EVERYTHING. This is derived, not assumed. -/
+theorem FiniteResponse.reach (H : FiniteResponse P A K l q p u) {a b : C} (ha : a ∈ A)
+    (hb : b ∈ A) (x : C) : P.defect l a b x = 0 := by
+  have hx : x ∈ Submodule.span k {x | ∃ n ∈ K, ∃ a ∈ A, x = P.cmp n a} := by
+    rw [H.span]; trivial
+  induction hx using Submodule.span_induction with
+  | mem x h =>
+    obtain ⟨n, hn, c, hc, rfl⟩ := h
+    have h0 := congrArg (P.cmp n) (H.inside a ha b hb c hc)
+    unfold defect loop at h0 ⊢
+    rw [← H.silent_comm hb hn, ← H.silent_comm ha hn, ← H.silent_comm ha hn,
+      ← H.silent_comm hb hn, P.leibniz, H.silent _ (H.rsp_mem a ha b hb) n hn, map_zero,
+      LinearMap.zero_apply, zero_add]
+    rw [map_add, map_sub, map_smul, map_zero] at h0
+    exact h0
+  | zero => unfold defect loop; simp
+  | add x y _ _ hx hy => rw [defect_add, hx, hy, add_zero]
+  | smul r x _ hx => rw [defect_smul, hx, smul_zero]
+
+/-- Comparing with a product `n ∘ a` is fixed by comparing with each factor. -/
+theorem FiniteResponse.product (H : FiniteResponse P A K l q p u) {a n : C} (ha : a ∈ A)
+    (hn : n ∈ K) (y : C) :
+    P.cmp (P.cmp n a) y = P.cmp n (P.cmp a y) - l • P.rsp a (P.rsp n y) := by
+  obtain ⟨c, hc, rfl⟩ := H.prim a ha
+  have h := P.leibniz (P.cmp n c) p y
+  have hnp : P.rsp n p = 0 := by rw [P.rsp_anti, H.silent p H.hp n hn, neg_zero]
+  have hd := H.reach hc H.hp (P.rsp n y)
+  unfold defect loop at hd
+  rw [P.rsp_cmp, P.rsp_cmp, P.rsp_cmp, hnp, map_zero, zero_add, P.leibniz n, P.leibniz c, hnp,
+    map_zero, LinearMap.zero_apply, zero_add, map_add, map_add, H.silent_comm H.hp hn] at h
+  have h' : P.cmp (P.cmp n (P.rsp c p)) y = P.cmp n (P.cmp (P.rsp c p) y)
+      + (P.cmp c (P.cmp p (P.rsp n y)) - P.cmp p (P.cmp c (P.rsp n y))) := by
+    rw [← sub_eq_zero] at h ⊢
+    rw [← neg_eq_zero, ← h]; abel
+  rw [h', eq_neg_of_add_eq_zero_left hd, sub_eq_add_neg]
+
+/-- **Every observable of `A` obeys `l` against the whole party.** -/
+theorem FiniteResponse.obeys (H : FiniteResponse P A K l q p u) {m : C} (hm : m ∈ A) :
+    P.Obeys l m := by
+  intro x y
+  have hx : x ∈ Submodule.span k {x | ∃ n ∈ K, ∃ a ∈ A, x = P.cmp n a} := by
+    rw [H.span]; trivial
+  induction hx using Submodule.span_induction with
+  | mem x h =>
+    obtain ⟨n, hn, a, ha, rfl⟩ := h
+    have h0 := congrArg (P.cmp n) (H.reach hm ha y)
+    have hnm : P.rsp n m = 0 := by rw [P.rsp_anti, H.silent m hm n hn, neg_zero]
+    have e : P.rsp a m = -P.rsp m a := P.rsp_anti a m
+    unfold defect loop at h0 ⊢
+    rw [H.product ha hn, H.product ha hn, P.leibniz m n a, H.silent m hm n hn, map_zero,
+      LinearMap.zero_apply, zero_add, P.rsp_cmp, P.leibniz n m y, hnm, map_zero,
+      LinearMap.zero_apply, zero_add, P.leibniz a m, e, map_sub, map_smul,
+      ← H.silent_comm hm hn]
+    rw [map_add, map_sub, map_smul, map_zero] at h0
+    simp only [map_neg, LinearMap.neg_apply, smul_add, smul_neg]
+    rw [← h0]; abel
+  | zero => unfold defect loop; simp
+  | add x y _ _ hx hy => rw [defect_add_mid, hx, hy, add_zero]
+  | smul r x _ hx => rw [defect_smul_mid, hx, smul_zero]
+
+/-- **One internally consistent pair fixes the constant of everything that answers it finitely.**
+With Jacobi, the whole party obeys `l`. -/
+theorem FiniteResponse.whole (H : FiniteResponse P A K l q p u) (hJ : P.JacobiAt l) (z : C) :
+    P.Obeys l z :=
+  P.whole_party_obeys hJ (H.obeys H.hq) (H.obeys H.hp)
+    (fun y => ⟨y, by rw [H.pair, H.unit]⟩) z
+
+/-- So any other pair, tested only against itself, has the same constant, whatever its brackets
+with `q` and `p` are. -/
+theorem FiniteResponse.constant (H : FiniteResponse P A K l q p u) (hJ : P.JacobiAt l) {l' : k}
+    {Q S : C} (hQS : P.rsp Q S = u)
+    (hQ : P.defect l' (P.cmp Q Q) S S = 0) : (l - l') • u = 0 := by
+  have h := H.whole hJ (P.cmp Q Q) S S
+  have hb : P.rsp (P.rsp (P.cmp Q Q) S) S = (2 : k) • u := by
+    have hQu : P.cmp Q u = Q := by rw [P.cmp_comm, H.unit]
+    rw [P.rsp_cmp, hQS, hQu, map_add, LinearMap.add_apply, hQS, two_smul]
+  apply H.two
+  unfold defect at h hQ
+  rw [hb] at h hQ
+  have h3 := sub_eq_zero.mpr (h.trans hQ.symm)
+  rw [add_sub_add_left_eq_sub, ← sub_smul, smul_comm] at h3
+  exact h3
+
+end FiniteResponse
+
+end Party
+
+end Mixed
+
+section FiniteDimension
+
+namespace Party
+
+/-- **No exact conjugate pair in finite dimension.** In a nonzero finite-dimensional party over
+a field of characteristic zero, no bracket `{q, p}` is the unit of comparing. Only Leibniz is
+used: `[{q, ·}, p ∘ ·]` is the identity, and its trace would be the dimension. -/
+theorem no_finite_pair {k C : Type*} [Field k] [CharZero k] [AddCommGroup C] [Module k C]
+    [FiniteDimensional k C] [Nontrivial C] (P : Party k C) {u : C}
+    (hu : ∀ x, P.cmp u x = x) (q p : C) : P.rsp q p ≠ u := by
+  intro h
+  have e : P.rsp q * P.cmp p - P.cmp p * P.rsp q = 1 := by
+    ext x
+    simp only [LinearMap.sub_apply, Module.End.mul_apply, Module.End.one_apply]
+    rw [P.leibniz, h, hu, add_sub_cancel_right]
+  have t := congrArg (LinearMap.trace k C) e
+  rw [map_sub, LinearMap.trace_mul_comm, sub_self, LinearMap.trace_one] at t
+  exact (Nat.cast_ne_zero.mpr (Module.finrank_pos (R := k) (M := C)).ne') t.symm
+
+end Party
+
+end FiniteDimension
+
+section Universality
+
+open Finset
+
+/-- **One strength for everything that trades energy.** The energy `∑ E i` splits into shares;
+the field is sourced by `∑ κ i • E i`. If the source does not change while the shares trade
+energy, two shares joined by a chain of exchanges have the same `κ`. An exchange between `i`
+and `j` is a record `φ` in which only those two shares change. Only the bracket is used. -/
+theorem one_strength {k C ι : Type*} [Field k] [AddCommGroup C] [Module k C] [Fintype ι]
+    [DecidableEq ι] (P : Party k C) (E : ι → C) (κ : ι → k)
+    (hH : P.rsp (∑ i, E i) (∑ i, E i) = 0)
+    (hJ : P.rsp (∑ i, κ i • E i) (∑ i, E i) = 0) {i j : ι}
+    (h : Relation.EqvGen (fun a b => a ≠ b ∧ ∃ φ : C →ₗ[k] k, φ (P.rsp (E a) (∑ i, E i)) ≠ 0 ∧
+      ∀ c, c ≠ a → c ≠ b → φ (P.rsp (E c) (∑ i, E i)) = 0) i j) : κ i = κ j := by
+  induction h with
+  | refl => rfl
+  | symm _ _ _ ih => exact ih.symm
+  | trans _ _ _ _ _ ih ih' => exact ih.trans ih'
+  | rel a b hab =>
+    obtain ⟨hne, φ, ha, hc⟩ := hab
+    have pick : ∀ f : ι → k, (∀ c, c ≠ a → c ≠ b → f c = 0) → ∑ c, f c = f a + f b := by
+      intro f hf
+      rw [← Finset.sum_pair hne]
+      symm
+      apply Finset.sum_subset (Finset.subset_univ _)
+      intro c _ hc'
+      simp only [Finset.mem_insert, Finset.mem_singleton, not_or] at hc'
+      exact hf c hc'.1 hc'.2
+    have e1 : ∑ c, φ (P.rsp (E c) (∑ i, E i)) = 0 := by
+      rw [← map_sum, ← LinearMap.sum_apply, ← map_sum, hH, map_zero]
+    have e2 : ∑ c, κ c * φ (P.rsp (E c) (∑ i, E i)) = 0 := by
+      have := congrArg φ hJ
+      generalize (∑ i, E i) = T at this ⊢
+      simpa only [map_sum, map_smul, LinearMap.sum_apply, LinearMap.smul_apply, smul_eq_mul,
+        map_zero] using this
+    rw [pick _ hc] at e1
+    rw [pick _ (fun c h1 h2 => by rw [hc c h1 h2, mul_zero])] at e2
+    rw [eq_neg_of_add_eq_zero_right e1] at e2
+    have : (κ a - κ b) * φ (P.rsp (E a) (∑ i, E i)) = 0 := by rw [← e2]; ring
+    exact sub_eq_zero.mp ((mul_eq_zero.mp this).resolve_right ha)
+
+end Universality
+
+section Presentation
+
+open Finset
+
+/-- **The ordering obstruction is always a coboundary.** Constraints act by derivations `v a`
+with `[v a, v b] = ∑ c, f a b c • v c`. `s` is the failure of the strong Jacobi identity for the
+structure functions; it is zero for independent constraints linear in momenta, and a combination
+of the constraints in general. Then `∑ c, v c (f a b c)` is minus the coboundary of the trace
+`t a = ∑ c, f a c c`, up to the trace of `s`. -/
+theorem obstruction_is_coboundary {k R ι : Type*} [CommRing k] [CommRing R] [Algebra k R]
+    [Fintype ι] (v : ι → Derivation k R R) (f : ι → ι → ι → R) (s : ι → ι → ι → ι → R)
+    (anti : ∀ a b c, f a b c = -f b a c)
+    (jac : ∀ a b c d, v a (f b c d) + v b (f c a d) + v c (f a b d)
+      + ∑ e, (f b c e * f a e d + f c a e * f b e d + f a b e * f c e d) = s a b c d)
+    (a b : ι) :
+    ∑ c, v c (f a b c) = -(v a (∑ c, f b c c) - v b (∑ c, f a c c)
+      - ∑ e, f a b e * ∑ c, f e c c) + ∑ c, s a b c c := by
+  have h : ∑ c, s a b c c = ∑ c, (v a (f b c c) + v b (f c a c) + v c (f a b c)
+      + ∑ e, (f b c e * f a e c + f c a e * f b e c + f a b e * f c e c)) :=
+    Finset.sum_congr rfl fun c _ => (jac a b c c).symm
+  have h1 : ∑ c, v b (f c a c) = -∑ c, v b (f a c c) := by
+    rw [← Finset.sum_neg_distrib]
+    exact Finset.sum_congr rfl fun c _ => by rw [anti c a, map_neg]
+  have h2 : ∑ c, ∑ e, f c a e * f b e c = -∑ c, ∑ e, f b c e * f a e c := by
+    rw [Finset.sum_comm, ← Finset.sum_neg_distrib]
+    refine Finset.sum_congr rfl fun c _ => ?_
+    rw [← Finset.sum_neg_distrib]
+    exact Finset.sum_congr rfl fun e _ => by rw [anti e a]; ring
+  have h3 : ∑ c, ∑ e, f a b e * f c e c = -∑ e, f a b e * ∑ c, f e c c := by
+    rw [Finset.sum_comm, ← Finset.sum_neg_distrib]
+    refine Finset.sum_congr rfl fun e _ => ?_
+    rw [Finset.mul_sum, ← Finset.sum_neg_distrib]
+    exact Finset.sum_congr rfl fun c _ => by rw [anti c e]; ring
+  simp only [Finset.sum_add_distrib] at h
+  rw [h, h1, h2, h3, map_sum, map_sum]
+  ring
+
+/-- **Exact criterion for one strength.** Given exchange records `R` that conserve energy, the
+strengths are forced equal exactly when the only strengths compatible with every record are the
+constant ones. -/
+theorem one_strength_iff {k ι ρ : Type*} [Field k] [Fintype ι] (R : Matrix ρ ι k) :
+    (∀ κ : ι → k, R.mulVec κ = 0 → ∀ i j, κ i = κ j) ↔
+      ∀ κ : ι → k, R.mulVec κ = 0 → κ ∈ Submodule.span k {(1 : ι → k)} := by
+  constructor
+  · intro h κ hκ
+    rcases isEmpty_or_nonempty ι with hι | ⟨⟨i⟩⟩
+    · rw [Subsingleton.elim κ 0]; exact Submodule.zero_mem _
+    · exact Submodule.mem_span_singleton.mpr ⟨κ i, by ext j; simp [h κ hκ i j]⟩
+  · intro h κ hκ i j
+    obtain ⟨c, rfl⟩ := Submodule.mem_span_singleton.mp (h κ hκ)
+    simp
+
+end Presentation
+
+
 /-! ## Two subsystems with a faithful tensor product -/
 
 variable {k A B C : Type*} [Field k]
@@ -423,3 +849,13 @@ end OneConstant
 #print axioms OneConstant.Party.constants_agree
 #print axioms OneConstant.Party.classical_pair_makes_all_classical
 #print axioms OneConstant.Party.reversible_preserves_classical
+#print axioms OneConstant.Party.second_moment
+#print axioms OneConstant.Party.internal_constants_agree
+#print axioms OneConstant.Party.tilt_defect
+#print axioms OneConstant.Party.FiniteResponse.obeys
+#print axioms OneConstant.Party.FiniteResponse.constant
+#print axioms OneConstant.one_constant
+#print axioms OneConstant.Party.no_finite_pair
+#print axioms OneConstant.one_strength
+#print axioms OneConstant.obstruction_is_coboundary
+#print axioms OneConstant.one_strength_iff
