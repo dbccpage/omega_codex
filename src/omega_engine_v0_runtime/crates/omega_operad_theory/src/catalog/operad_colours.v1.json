@@ -9,7 +9,7 @@
       "colours": ["State", "Proof", "Receipt", "Audit", "Contract", "Ledger", "Code", "Paper", "Diagram", "Post"]
     },
     "oeas_port": {
-      "owner": "omega_operad_theory::applications::oeas_workflow_operad::OEAS_ADMITTED_PORT_COLOURS",
+      "owner": "omega_operad_theory::applications::workflow_operad::OEAS_ADMITTED_PORT_COLOURS",
       "colours": ["State", "Code", "AuditCandidate", "AuditFinding", "ProofCandidate", "AdmittedProof", "Post", "LedgerProposal", "LedgerSnapshot", "ReceiptPayload", "EvaluationReceipt"]
     },
     "prompt": {

@@ -2,9 +2,9 @@
 //!
 //! AuthorityEffect: None.
 
-pub mod oeas_workflow_operad;
+pub mod workflow_operad;
 
-pub use oeas_workflow_operad::{AgentCapabilitySlice, OEASWorkflowOperad, OEAS_ADMITTED_PORT_COLOURS};
+pub use workflow_operad::{AgentCapabilitySlice, OEASWorkflowOperad, OEAS_ADMITTED_PORT_COLOURS};
 
 // --- exact carrier witness ---
 #[derive(Debug, Clone, PartialEq, Eq)]
