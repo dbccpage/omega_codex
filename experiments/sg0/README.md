@@ -10,7 +10,7 @@ role texts remain unchanged. AuthorityEffect: None.
 
 From `experiments/sg0`, using Python 3.12+ and PyYAML:
 
-    python run.py --dry-run --finite-only
+    python run.py --dry-run --finite-only --resume
     python -m unittest -v test_offline.py
     python test_offline.py --demo ./offline_demo_001
     python run.py --review --finite-only --out ./offline_demo_001
@@ -27,6 +27,8 @@ versus scoped countermodel status, same-check/non-equivalence, a DDC E move,
 and schema refusals. `N` counts distinct new passing checks behind admitted rows, not proved
 semantic facts. `N_admitted` and `N_candidate` count rows separately.
 
+With the existing live SG009 and its appended lineage anchor, run
+`python run.py --review --finite-only` to recheck the live record directly.
 The historical live SG009 is separate from the offline demo. Its recorded three
 finite check payloads were all re-executed successfully in this review; no
 new live calls were made. The prior ledger includes the failed attempts and

@@ -96,6 +96,18 @@ class OfflineTests(unittest.TestCase):
         self.assertEqual(run.play(config(self.out, "--resume"), blocked)["stop"], "HUMAN_REVIEW")
         self.assertEqual(blocked.calls, 0)
 
+    def test_committed_live_record_replays(self):
+        live = SEED.parent
+        if not (live / "NSE0_SG009.yaml").is_file():
+            self.skipTest("historical live record not materialized")
+        cfg = config(live, "--resume")
+        path, packet = run.open_state(cfg)
+        self.assertEqual(path.name, "NSE0_SG009.yaml")
+        system = packet["system_prompt"]
+        self.assertEqual(len(nse.json_rows(system, "VERIFICATION RECEIPTS:")), 3)
+        self.assertEqual(nse.acquired(system, 8), 3)
+        self.assertEqual(run.review(cfg), 0)
+
     def test_demand_loss_cannot_commit_generation(self):
         text, _ = fixture(0)
         mock = Scripted([text, decision(["o1"], demand_preserved=False)])
