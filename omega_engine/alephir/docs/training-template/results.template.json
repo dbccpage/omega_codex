@@ -1,0 +1,127 @@
+{
+  "schema_version": "alephir.training-batch/v1",
+  "record_type": "results",
+  "batch_id": "next-batch",
+  "status": "not_run",
+  "selection": {
+    "unit": "seed_modules",
+    "target_count": 100,
+    "actual_seeds": null,
+    "closure_modules": null,
+    "source_revision": null,
+    "inventory_sha256": null,
+    "selection_sha256": null,
+    "selection_rule": null,
+    "split_seed": null,
+    "lean_toolchain": null,
+    "tools": [],
+    "memory_limit_bytes": null,
+    "stage_limits": null,
+    "candidate_budget": null
+  },
+  "stages": {
+    "build": "not_run",
+    "export": "not_run",
+    "replay": "not_run",
+    "review": "not_run",
+    "acquire": "not_run",
+    "dataset": "not_run"
+  },
+  "measurements": null,
+  "artifacts": [
+    {
+      "path": "selection.json",
+      "purpose": "Frozen seeds, closure, inventory and run settings",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "modules.jsonl",
+      "purpose": "One build result per dependency-closure module",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "audit/manifest.json",
+      "purpose": "Complete audit and export shard inventory with digests",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "requests.jsonl",
+      "purpose": "Frozen production and control requests",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "replay.jsonl",
+      "purpose": "Lean attempts, terminal status and proof or witness evidence",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "cases.jsonl",
+      "purpose": "One reviewed decision per request",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "changes.jsonl",
+      "purpose": "Proposed and applied changes plus compatibility receipts",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "learning.json",
+      "purpose": "Testable batch lessons, with baseline and holdout measurements when available",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    },
+    {
+      "path": "dataset/manifest.json",
+      "purpose": "Exported views with counts, exclusion reasons and split audit",
+      "status": "not_run",
+      "sha256": null,
+      "entries": null,
+      "detail": null
+    }
+  ],
+  "lessons": [
+    {
+      "status": "untested",
+      "observation": "Two positive replay rows require different decisions. The direct reference preserves the Genesis axiom budget and exceeds ReportCapacity's budget.",
+      "supporting_case_ids": [
+        "batch001-fin-pigeonhole-genesis",
+        "batch001-fin-pigeonhole-report-capacity"
+      ],
+      "old_behavior": "Comparison baseline to freeze: recommend a rewrite after a positive replay using the same owner-ranking and execution budget.",
+      "change": "Also require a per-declaration before/after axiom comparison before recommending a rewrite.",
+      "falsification": "On held-out families, reject the rule as an improvement if it still recommends any known axiom-increasing rewrite or loses a checked safe replacement versus the baseline.",
+      "baseline": null,
+      "frozen_holdout": null,
+      "baseline_metrics": null,
+      "trial_metrics": null
+    }
+  ],
+  "publication": {
+    "state": "not_run",
+    "reasons": []
+  },
+  "blockers": []
+}
