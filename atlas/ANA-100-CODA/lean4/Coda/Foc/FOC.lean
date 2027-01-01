@@ -1,4 +1,5 @@
-import Coda.Foc.Foundations
+import Coda.Base.Foundations
+import Mathlib.Data.Set.Function
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Tactic

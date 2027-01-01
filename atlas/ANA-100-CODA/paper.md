@@ -32,6 +32,22 @@ CODA stands for the Calculus of Obstruction, Descent, and Authority. It is an ex
 | 8 | **FDA** | Finite Descent Authority (what presentation may descend to evaluation and authorization) |
 | 9 | **GTLA** | Layered Authority Architecture for CODA |
 
+Versions of the papers as they were folded in (2027-01-01):
+
+| Part | Was | Version |
+| --- | --- | --- |
+| Overview | ANA-100 | 2.0.1 |
+| Primitive axiomatics | ANA-110 | 2.10.0 |
+| FOC | ANA-108 | 3.2.1 |
+| CODA-MUR | ANA-106 | 3.1.1 |
+| CODA-CS | ANA-104 | 1.2 |
+| CODA-CS-Q | ANA-103 | 3.0.1 |
+| CODA-Q | ANA-102 | 3.1.1 |
+| CODA-A | ANA-101 | 0.1.0 |
+| CODA-OR | ANA-105 | 1.0.1 |
+| CODA-FDA | ANA-107 | 0.1.1 |
+| CODA-GTLA | ANA-109 | 3.2.1 |
+
 ## Contents
 
 - [Overview](#overview)
@@ -5099,7 +5115,7 @@ Lean files in `lean4/`:
 - `Core.lean` — re-exports the files above and checks axioms;
 - `Census.lean` — complete axiom census and verification replay across all 73 declarations.
 
-The declarations and their precise scope are listed in `docs/lean_claim_map.md`. `lean4/axiom_report.txt` records the current named-declaration census, not an assertion that its results prove broader prose claims. Replay `lake build` and the entrypoint axiom queries with the pinned toolchain for the current sources. Standard kernel axioms such as `propext` and `Quot.sound` are distinguished from unproved custom axioms.
+The declarations and their precise scope are listed in the claim ledger. `lean4/axiom_report.txt` records the current named-declaration census, not an assertion that its results prove broader prose claims. Replay `lake build` and the entrypoint axiom queries with the pinned toolchain for the current sources. Standard kernel axioms such as `propext` and `Quot.sound` are distinguished from unproved custom axioms.
 
 Adversarial tests include: leftover $(0,4)$ on the running projection; a nilpotent correction whose leftover is not killed; a commuting scale and a non-commuting swap; two vectors with the same leftover class and two with different classes; float rejection; and cochain condition $d_1 d_0 = 0$ validation.
 
@@ -6375,7 +6391,7 @@ the standing branch on leftover zero without the licence flag, or routing
 a closed leftover to the standing branch, is a fault the tests are
 written to kill.
 
-The Lean is one file, `lean4/Coda/Gtla/`, with no imports beyond the
+The Lean is the modules in `lean4/Coda/Gtla/` and `lean4/Coda/Shared/`, with no imports beyond the
 prelude. In order it holds:
 
 - the reconstruction foundations and the vendored `Coda.A` residual algebra,

@@ -1,0 +1,656 @@
+Coda.A.D01D02Records	CodaA.AuthEvidence	no axioms
+Coda.A.D01D02Records	CodaA.GtlaObject	no axioms
+Coda.A.D01D02Records	CodaA.HasResidual	no axioms
+Coda.A.D01D02Records	CodaA.IsAnomalon	propext
+Coda.A.D01D02Records	CodaA.IsAuth	no axioms
+Coda.A.D01D02Records	CodaA.ObjAuth	no axioms
+Coda.A.D01D02Records	CodaA.ResidualTerminal	no axioms
+Coda.A.D01D02Records	CodaA.Terminal	no axioms
+Coda.A.D01D02Records	CodaA.anomalonToy	no axioms
+Coda.A.D01D02Records	CodaA.anomalonToy_hasResidual	no axioms
+Coda.A.D01D02Records	CodaA.anomalonToy_no_auth	no axioms
+Coda.A.D01D02Records	CodaA.coCarrying_representable	no axioms
+Coda.A.D01D02Records	CodaA.residualTerminal	no axioms
+Coda.A.D01D02Records	CodaA.residual_not_auth	no axioms
+Coda.A.T01AnomalonTerminal	CodaA.InitialityStatus	no axioms
+Coda.A.T01AnomalonTerminal	CodaA.ToyDiscreteHom	no axioms
+Coda.A.T01AnomalonTerminal	CodaA.anomalonInitiality	no axioms
+Coda.A.T01AnomalonTerminal	CodaA.anomalon_initiality_not_shown	no axioms
+Coda.A.T01AnomalonTerminal	CodaA.anomalon_initiality_not_shown_negative	no axioms
+Coda.A.T01AnomalonTerminal	CodaA.closedResidual_is_anomalon	propext
+Coda.A.T01AnomalonTerminal	CodaA.closureAbsorbed_is_not_anomalon	propext
+Coda.A.T01AnomalonTerminal	CodaA.liftRequired_is_not_anomalon	propext
+Coda.A.T01AnomalonTerminal	CodaA.openResidual_is_not_anomalon	propext
+Coda.A.T01AnomalonTerminal	CodaA.refusedClosure_is_not_anomalon	propext
+Coda.A.T01AnomalonTerminal	CodaA.toy_discrete_hom_no_anomalon_to_open	no axioms
+Coda.A.T01AnomalonTerminal	CodaA.toy_discrete_hom_not_initial	no axioms
+Coda.A.T02ResidualNonCreation	CodaA.AuthExtractor	no axioms
+Coda.A.T02ResidualNonCreation	CodaA.authExtractor_empty	no axioms
+Coda.A.T02ResidualNonCreation	CodaA.authority_only_via_evidence	no axioms
+Coda.A.T02ResidualNonCreation	CodaA.nat_residual_auth_empty	no axioms
+Coda.A.T03ToyAnomalonWitness	CodaA.firewall_from_toy_anomalon	no axioms
+Coda.A.T03ToyAnomalonWitness	CodaA.toy_anomalon_exists	no axioms
+Coda.Base.Boundaries	Coda.Standing	no axioms
+Coda.Base.Boundaries	Coda.constant_map_not_injective	no axioms
+Coda.Base.Boundaries	Coda.evidence_does_not_supply_grant	no axioms
+Coda.Base.Boundaries	Coda.standing_requires_grant	no axioms
+Coda.Base.Boundaries	Coda.transport_factor	no axioms
+Coda.Base.Boundaries	Coda.triangle_each_edge_satisfiable	no axioms
+Coda.Base.Boundaries	Coda.triangle_no_global_section	no axioms
+Coda.Base.Discipline	CodaDiscipline.ComparisonSpan	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.FiniteGroupoid	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.Presentation	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.Trace	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.compSpan	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.compSpan_cost_subadditive	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.compTrace	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.diagSpan	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.diagSpan_cost_zero	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.embedding_comp_cost	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.embedding_id_cost	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.embedding_inverse_ext_cost_zero	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.embedding_inverse_trace_cost_nonneg	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.eraseTrace	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.extCost	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.groupoidArrowSpan	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.groupoidArrowTrace	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.idTrace	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.pointPresentation	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.traceCost	Classical.choice, Quot.sound, propext
+Coda.Base.Discipline	CodaDiscipline.trace_erasure_correct	Classical.choice, Quot.sound, propext
+Coda.Base.Foundations	Coda.Exhausted	no axioms
+Coda.Base.Foundations	Coda.Image	no axioms
+Coda.Base.Foundations	Coda.WitnessedDifference	no axioms
+Coda.Base.Foundations	Coda.augmentation_must_separate	no axioms
+Coda.Base.Foundations	Coda.coarsening_preserves_collision	no axioms
+Coda.Base.Foundations	Coda.detector_pair_distinct	no axioms
+Coda.Base.Foundations	Coda.exhausted_submenu	no axioms
+Coda.Base.Foundations	Coda.imageFactor	Classical.choice
+Coda.Base.Foundations	Coda.imagePoint	no axioms
+Coda.Base.Foundations	Coda.image_factor_iff	Classical.choice
+Coda.Base.Foundations	Coda.image_factor_spec	Classical.choice
+Coda.Base.Foundations	Coda.image_factor_unique	Quot.sound
+Coda.Base.Foundations	Coda.observation_equivalence	no axioms
+Coda.Base.Foundations	Coda.tied_minima	no axioms
+Coda.Base.Foundations	Coda.truncated_search_countermodel	no axioms
+Coda.Base.Foundations	Coda.witness_refutes_exhaustion	no axioms
+Coda.Base.Foundations	Coda.witnessed_distinct	no axioms
+Coda.Cs.Algebra	Coda.CS.family_observation	Quot.sound
+Coda.Cs.Algebra	Coda.CS.finite_shadow_collision	no axioms
+Coda.Cs.Algebra	Coda.CS.refinement_preserves_descent	no axioms
+Coda.Cs.Algebra	Coda.CS.refinement_strict_countermodel	no axioms
+Coda.Cs.D01D02Records	CodaCs.BridgeAdmissible8	no axioms
+Coda.Cs.D01D02Records	CodaCs.BridgeAdmissible8.isAllAdmissible	no axioms
+Coda.Cs.D01D02Records	CodaCs.ContinuumQuery	no axioms
+Coda.Cs.D01D02Records	CodaCs.ContinuumSignal	no axioms
+Coda.Cs.D01D02Records	CodaCs.FactorsThrough	no axioms
+Coda.Cs.D01D02Records	CodaCs.FiberConstancy	no axioms
+Coda.Cs.D01D02Records	CodaCs.HasQueryAuthority	no axioms
+Coda.Cs.D01D02Records	CodaCs.ProfileMap	no axioms
+Coda.Cs.D01D02Records	CodaCs.ShadowSlice	no axioms
+Coda.Cs.D01D02Records	CodaCs.ShadowTower	no axioms
+Coda.Cs.D01D02Records	CodaCs.ShadowTower.allSlicesAuthorized	no axioms
+Coda.Cs.D01D02Records	CodaCs.authorized_singleton_shadow_tower	no axioms
+Coda.Cs.D01D02Records	CodaCs.empty_shadow_tower_not_authorized	no axioms
+Coda.Cs.D01D02Records	CodaCs.unauthorized_singleton_shadow_tower	no axioms
+Coda.Cs.L01ContinuumNonCreation	CodaCs.continuum_limit_does_not_create_authority	no axioms
+Coda.Cs.L01ContinuumNonCreation	CodaCs.query_authority_not_universally_inhabited	no axioms
+Coda.Cs.L01ContinuumNonCreation	CodaCs.terminalizer_absence_blocks_query_authority	no axioms
+Coda.Cs.L01ContinuumNonCreation	CodaCs.unadmitted_bridge_packet	no axioms
+Coda.Cs.L01ContinuumNonCreation	CodaCs.unbounded_degree_blocks_query_authority	no axioms
+Coda.Cs.L02QueryAuthority	CodaCs.cofinality_necessity	no axioms
+Coda.Cs.L02QueryAuthority	CodaCs.query_authority_implies_all_admissible	no axioms
+Coda.Cs.L02QueryAuthority	CodaCs.shadow_slice_necessity	no axioms
+Coda.Cs.T01FiberConstancy	CodaCs.factorization_implies_fiber_constancy	no axioms
+Coda.Cs.T01FiberConstancy	CodaCs.non_fiber_constant_precludes_factorization	no axioms
+Coda.Cs.T02BridgeAdmissibility	CodaCs.bridge_admissible_iff_all_steps	no axioms
+Coda.Cs.T02BridgeAdmissibility	CodaCs.factorable_failure_refutes_admissibility	no axioms
+Coda.Cs.T02BridgeAdmissibility	CodaCs.fiber_constancy_failure_refutes_admissibility	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.Dist	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.ImageFactor	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.ImagePoint	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.IndiscretePseudoMetric	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.MetricSpace	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.Point3	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.PseudoMetricSpace	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.approximate_collision_bound	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.endpoint_profile	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.exact_on_image	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.imagePointOf	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.image_factor_unique	Quot.sound
+Coda.CsQ.Algebra	Coda.CSQ.lipschitz_access	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.metric_zero_error_implies_equality	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.midpoint_query	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.pseudometric_zero_error_does_not_imply_equality	no axioms
+Coda.CsQ.Algebra	Coda.CSQ.samples_not_query	propext
+Coda.CsQ.Algebra	Coda.CSQ.total_factor_of_inhabited	Classical.choice, Quot.sound, propext
+Coda.CsQ.Algebra	Coda.CSQ.whole_codomain_needs_extension	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.ActionCompositionSemigroup	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.BridgeAdmissible8	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.BridgeAdmissible8.holds	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.BridgePacket14	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.BridgePacket14.field_count	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.CompletionWitness	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.CompletionWitness.holds	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.FinitePacketValidity	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.FinitePacketValidity.holds	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.ImagePoint	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.NamedTerminalizers	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.QHeldDebts	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.QHeldDebts.paid	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.ReflectionDescent	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.ReflectionDescent.holds	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.RouteIndependence	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.RouteIndependence.holds	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.SchemaSlot	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.TerminalAgreement	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.TerminalAgreement.holds	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.TowerCoherence	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.TowerCoherence.holds	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.TranslationSemigroup	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.fiber_constant	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.imagePoint_of	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.image_profile_factorization	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.profile_factorization	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.profile_map	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.q_bar_on_image	no axioms
+Coda.CsQ.D01D02Records	CodaCsQ.terminalizers_agree	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.factorization_from_pointwise_section	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.factorization_iff_fiber_constancy_on_image	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.factorization_implies_fiber_constancy	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.fiber_constancy_implies_image_factorization	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.fiber_constancy_implies_image_profile_factorization	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.image_factorization_implies_fiber_constancy	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.q_bar_on_image_well_defined	no axioms
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.query_family_factorization	propext
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.query_family_factorization_implies_fiber_constant	propext
+Coda.CsQ.T01FactorizationFiberConstancy	CodaCsQ.total_factorization_implies_image_factorization	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.BridgePacket14.field_count_eq_fourteen	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_all_eight	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_completion	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_finite_packet_validity	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_profile_factorization	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_q_held	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_reflection_descent	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_route_independent	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_terminal_agreement	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.admissible_implies_tower_coherent	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.bridge_admissible8_implies_fiber_constancy	no axioms
+Coda.CsQ.T02BridgeAdmissibility	CodaCsQ.q_held_paid_implies_five_debts	no axioms
+Coda.CsQ.T03NamedTerminalizers	CodaCsQ.admissible_profile_fact_discharges_query_step8	no axioms
+Coda.CsQ.T03NamedTerminalizers	CodaCsQ.disagreeing_bool_terminals	no axioms
+Coda.CsQ.T03NamedTerminalizers	CodaCsQ.factorization_discharges_named_query_step8	no axioms
+Coda.CsQ.T03NamedTerminalizers	CodaCsQ.factorization_implies_named_terminalizers_agree	no axioms
+Coda.CsQ.T03NamedTerminalizers	CodaCsQ.query_via_qbar_prof_terminals	no axioms
+Coda.CsQ.T03NamedTerminalizers	CodaCsQ.terminalizers_disagree_despite_true_flags	no axioms
+Coda.CsQ.T03NamedTerminalizers	CodaCsQ.terminalizers_not_automatic_from_flags	no axioms
+Coda.Fda.FDA	Coda.FDA.Pipeline	no axioms
+Coda.Fda.FDA	Coda.FDA.Pipeline.run	no axioms
+Coda.Fda.FDA	Coda.FDA.Regime	no axioms
+Coda.Fda.FDA	Coda.FDA.Standing	no axioms
+Coda.Fda.FDA	Coda.FDA.authority_not_observation	no axioms
+Coda.Fda.FDA	Coda.FDA.replay_standing	no axioms
+Coda.Fda.FDA	Coda.FDA.routing_refusal_persists	propext
+Coda.Fda.FDA	Coda.FDA.standing_sound	no axioms
+Coda.Fda.FDA	Coda.FDA.terminal_has_history	propext
+Coda.Fda.FDA	Coda.FDA.untrusted_verifier_countermodel	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.Authority	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.DeclaredTraceProjection	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.DescentPacket	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.GeneratedCandidate	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.HaltGuards	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.IsAuth	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.SealedPipeline	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.SuppliedAuthority	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.authority_non_construction	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.authority_non_generation	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.emptyCarrierPacket	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.failed_guard_non_creation	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.missing_supplied_packet_non_creation	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.packet_type_nonempty	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.refusal_non_creation	no axioms
+Coda.Fda.GtfdaAuthorityCore	GTFDA.uniform_non_creation	no axioms
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.LocalProbe	no axioms
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.MinimalTrace	no axioms
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.globalVerdict	no axioms
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.invariant_family_iff	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.joint_local_global_factor_exists_iff	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.localDashboardDifference	no axioms
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.localVerdict	no axioms
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.local_factor_does_not_force_global_factor	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.local_family_factor_exists_iff	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.local_family_global_obstruction_of_witness	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.minimal_global_verdict_no_factor	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.minimal_joint_local_global_no_factor	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.minimal_local_family_factors	Quot.sound
+Coda.Foc.EpkPrimitiveDifference	FOC.EPK.minimal_traces_are_locally_zero_related	no axioms
+Coda.Foc.FOC	Coda.FOC.RepairEquivalent	Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.diagonal_minimum	Classical.choice, Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.diagonal_zero_iff	Classical.choice, Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.exact_closed	Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.repair_distance_transport	Classical.choice, Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.repair_refl	Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.repair_symm	Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.repair_trans	Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.separator_exists	Classical.choice, Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.separator_obstructs	Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.transport_bound	Classical.choice, Quot.sound, propext
+Coda.Foc.FOC	Coda.FOC.weighted_diagonal_lower	Classical.choice, Quot.sound, propext
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.coherent_residual_iff	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.d1bar	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.gamma2	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.gamma_cannot_separate_exact_coherent_residual	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.inH1	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.nonclosed_of_gamma_pos	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.phi1	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.phi_cannot_separate_coherent_residual_nonclosed	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.FOCSep.phi_zero_imp_gamma_zero	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.Witness.Q3	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.Witness.d1bar	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.Witness.gamma2	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.Witness.inH1	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.Witness.phi1	no axioms
+Coda.Foc.L20AKernel	FOC.L20A.Witness.witness	propext
+Coda.Foc.PrimitiveDifference	OmegaCore.DifferenceKernel	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PointedPrimitiveDifference	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PointedPrimitiveDifference.IsZeroClass	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PointedPrimitiveDifference.zeroClass	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.DeltaCongruent	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.DeltaCongruentMod	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.InvariantCongruent	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.InvariantCongruentMod	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.ResidualQuotient	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.ZeroRel	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.boolAllZeroNonconstant	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_classifier_not_invariantCongruent	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_no_factorization	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_no_invariant_factorization	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_not_deltaCongruent	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.classOf	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.classOf_eq_iff_zeroRel	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.classOf_eq_of_zero	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.contextFingerprintPD	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.contextFingerprint_invariant	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.contextGlobal	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.contextLocal	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.context_global_differs	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.context_witness_zero_related	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaCongruentMod_of_setoid_imp	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactor	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactorMod	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactorMod_classOf_classOf	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactorMod_exists_iff_deltaCongruentMod	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactorMod_exists_of_setoid_imp	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactorMod_no_factor_of_not_deltaCongruentMod	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactorMod_no_factor_of_zeroRel_not_rel	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactorMod_requires_congruence	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactor_classOf_classOf	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactor_exists_iff_deltaCongruent	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactor_no_factor_of_not_deltaCongruent	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactor_no_factor_of_zeroRel_ne	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactor_requires_congruence	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.deltaFactor_unique	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantCongruentMod_of_setoid_imp	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantCongruentMod_pair_iff	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantCongruent_pair_iff	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_classOf	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_exists_iff_invariantCongruentMod	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_exists_of_setoid_imp	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_no_factor_of_not_invariantCongruentMod	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_no_factor_of_zeroRel_not_rel	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff_component_factors	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactorMod_requires_congruence	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_classOf	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_no_factor_of_not_invariant	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_no_factor_of_zeroRel_ne	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_pair_exists_iff	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_pair_exists_iff_component_factors	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_requires_congruence	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantFactor_unique	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantPairMod_no_factor_of_left_not_invariantCongruentMod	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantPairMod_no_factor_of_right_not_invariantCongruentMod	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantPair_no_factor_of_left_not_invariant	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.invariantPair_no_factor_of_right_not_invariant	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.localGreenGlobalRed_context_obstruction_of_witness	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_mod_obstruction	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_mod_obstruction_of_witness	Quot.sound, propext
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_obstruction	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_obstruction_of_witness	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_witness_and_obstruction	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.not_invariantCongruent_of_zeroRel_ne	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.productSetoid	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp_mk	Quot.sound
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.zeroRel_equivalence	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.zeroRel_refl	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.zeroRel_symm	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.zeroRel_trans	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.PrimitiveDifference.zeroSetoid	no axioms
+Coda.Foc.PrimitiveDifference	OmegaCore.QuotientCompatiblePrimitiveDifference	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.CoherentResidual	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.Exact	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.InImage	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.NonclosedDefect	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.Terminal	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.classify_unique	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.coherent_residual_excludes_nonclosed_defect	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.exact_excludes_coherent_residual	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.exact_excludes_nonclosed	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.exact_excludes_nonclosed_defect	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.exact_implies_closed	no axioms
+Coda.Foc.TerminalCompleteness	FOC.TerminalCompleteness.native_trichotomy_total_decidable	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.ComparisonSpan	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.IsAnomalon	propext
+Coda.Gtla.D01D02Records	CodaGtla.IsAuth	propext
+Coda.Gtla.D01D02Records	CodaGtla.IsRefused	propext
+Coda.Gtla.D01D02Records	CodaGtla.Presentation	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.TerminalOutcome	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.Trace	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.compSpan	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.compTrace	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.diagSpan	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.eraseTrace	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.extCost	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.idTrace	no axioms
+Coda.Gtla.D01D02Records	CodaGtla.traceCost	no axioms
+Coda.Gtla.T01SpanPullback	CodaGtla.compSpan_cost_subadditive	no axioms
+Coda.Gtla.T01SpanPullback	CodaGtla.diagSpan_cost_zero	no axioms
+Coda.Gtla.T01SpanPullback	CodaGtla.eraseTrace_comp	no axioms
+Coda.Gtla.T01SpanPullback	CodaGtla.eraseTrace_id	no axioms
+Coda.Gtla.T01SpanPullback	CodaGtla.idTrace_work_zero	no axioms
+Coda.Gtla.T02MasterNormalForm	CodaGtla.PipelineInput	no axioms
+Coda.Gtla.T02MasterNormalForm	CodaGtla.evaluatePipeline	no axioms
+Coda.Gtla.T02MasterNormalForm	CodaGtla.pipeline_closed_residual_anomalon	propext
+Coda.Gtla.T02MasterNormalForm	CodaGtla.pipeline_empty_sieve_refused	propext
+Coda.Gtla.T02MasterNormalForm	CodaGtla.pipeline_licensed_exact_authorized	propext
+Coda.Gtla.T03AuthorityFirewall	CodaGtla.anomalon_disjoint_refused	propext
+Coda.Gtla.T03AuthorityFirewall	CodaGtla.auth_disjoint_anomalon	propext
+Coda.Gtla.T03AuthorityFirewall	CodaGtla.auth_disjoint_refused	propext
+Coda.Gtla.T03AuthorityFirewall	CodaGtla.non_promotion_firewall	propext
+Coda.Gtla.T03AuthorityFirewall	CodaGtla.observation_collision_distinct_authority	propext
+Coda.Mur.Algebra	Coda.MUR.Transport	no axioms
+Coda.Mur.Algebra	Coda.MUR.Transport.comp	propext
+Coda.Mur.Algebra	Coda.MUR.collision_transports	no axioms
+Coda.Mur.Algebra	Coda.MUR.composite_commutes	no axioms
+Coda.Mur.Algebra	Coda.MUR.loss_is_not_recoverable	no axioms
+Coda.Mur.Algebra	Coda.MUR.postprocess_preserves_collision	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.CertifiedMorphismRecord	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.DescentSquareCertificate	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.LossLedger	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.LossLedger.empty	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.LossLedger.sum	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.LossRequired	propext
+Coda.Mur.D01D02D03Records	CODA_MUR.MorphismKind	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.RepresentationTransportCertificate	no axioms
+Coda.Mur.D01D02D03Records	CODA_MUR.quotient_loss_required	propext
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.DescentFiberInvariant	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.FiniteCoreAction	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.FiniteCoreAction.comp	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.FiniteCoreAction.fiber_invariant	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.FiniteCoreAction.liveMap	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.FiniteCoreAction.target_total	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.LiveCore	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.TargetPacketTotal	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.chosenLiveRep	Classical.choice
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.chosenLiveRep_spec	Classical.choice
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.finiteCoreAction_exists_iff_total_and_fiberInvariant	Classical.choice
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.finiteCoreAction_fiber_mismatch_blocks	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.finiteCoreAction_functoriality	Quot.sound
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.finiteCoreAction_refusal_blocks	no axioms
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.finiteCoreAction_unique	Quot.sound
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.inducedCoreValue	Classical.choice
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.inducedCoreValue_spec	Classical.choice
+Coda.Mur.L01FiniteCoreAction	CODA_MUR.inducedFiniteCoreAction	Classical.choice
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.TargetAuthority	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.TerminalRegime	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.chi_alone_does_not_imply_target_authority	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.concrete_commuting_square_uninhabited_standing	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.noTerminalRegime	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.noTerminalRegime_no_authority	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.targetAuthority_implies_isAuth	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.targetAuthority_implies_terminalized	no axioms
+Coda.Mur.L02TerminalNonBypass	CODA_MUR.targetAuthority_unfolds	no axioms
+Coda.Mur.T01CertificatePasting	CODA_MUR.PastedCertificate	no axioms
+Coda.Mur.T01CertificatePasting	CODA_MUR.certificate_pasting_agrees_with_composite_action	Quot.sound
+Coda.Mur.T01CertificatePasting	CODA_MUR.certificate_pasting_from_induced_actions	no axioms
+Coda.Mur.T01CertificatePasting	CODA_MUR.descentSquareCertificate_paste	no axioms
+Coda.Mur.T02T07Instances	CODA_MUR.RegChiCarrier	no axioms
+Coda.Mur.T02T07Kernel	CODA_MUR.TransportTwoCell	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.AuthorityPreserving	propext
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.LossAccountingAdmissible	propext
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.NoCreationContext	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.PushDistributes	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.PushPreservesEmpty	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.TransportEvidence	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.authority_by_collapse_refused	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.bool_false_or	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.bool_or_assoc	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.bool_or_false	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.composeLoss	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_accounting_admissible_necessity	propext
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_chain_assoc	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_composition_formula	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_identity_left	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_ledger_necessity	propext
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_sum_assoc	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_sum_left_unit	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.loss_sum_right_unit	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.lossy_no_creation	no axioms
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.quotient_without_ledger_not_authority_preserving	propext
+Coda.Mur.T03T04T05LossNoCreation	CODA_MUR.quotient_without_ledger_not_loss_accounting_admissible	propext
+Coda.Mur.T04LossAlgebra	CODA_MUR.GenericPushDistributes	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.GenericPushPreservesEmpty	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.LossAlgebra	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.booleanLossAlgebra	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.genericComposeLoss	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.generic_loss_chain_assoc	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.generic_loss_composition_formula	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.generic_loss_identity_left	no axioms
+Coda.Mur.T04LossAlgebra	CODA_MUR.generic_loss_identity_right	no axioms
+Coda.Or.Algebra	Coda.OR.Compatible	no axioms
+Coda.Or.Algebra	Coda.OR.gluing_requires_overlap	no axioms
+Coda.Or.Algebra	Coda.OR.incompatible_countermodel	no axioms
+Coda.Or.Algebra	Coda.OR.pair_gluing	no axioms
+Coda.Or.D01D02Records	CodaOr.AuthorityRecord	no axioms
+Coda.Or.D01D02Records	CodaOr.ComparisonObject	no axioms
+Coda.Or.D01D02Records	CodaOr.ComparisonObject.sieveTargetBound	no axioms
+Coda.Or.D01D02Records	CodaOr.EnrichedComplex	no axioms
+Coda.Or.D01D02Records	CodaOr.HasAuthority	no axioms
+Coda.Or.D01D02Records	CodaOr.RepresentationRegime	no axioms
+Coda.Or.D01D02Records	CodaOr.SquareStatus	no axioms
+Coda.Or.D01D02Records	CodaOr.SupportArrow	no axioms
+Coda.Or.D01D02Records	CodaOr.SupportArrow.is_auth_supporting	no axioms
+Coda.Or.D01D02Records	CodaOr.SupportArrow.is_auth_supporting_for	no axioms
+Coda.Or.D01D02Records	CodaOr.SupportSieve	no axioms
+Coda.Or.D01D02Records	CodaOr.SupportSieve.isEmpty	no axioms
+Coda.Or.D01D02Records	CodaOr.SupportSieve.targetBound	no axioms
+Coda.Or.D01D02Records	CodaOr.WeightClass	no axioms
+Coda.Or.L01NonCreation	CodaOr.completion_membership_not_implies_authority	no axioms
+Coda.Or.L01NonCreation	CodaOr.completion_reflector_does_not_create_authority	no axioms
+Coda.Or.L01NonCreation	CodaOr.descent_absence_blocks_authority	no axioms
+Coda.Or.L01NonCreation	CodaOr.terminalizer_absence_blocks_authority	no axioms
+Coda.Or.L01NonCreation	CodaOr.uncredentialed_comparison_object	no axioms
+Coda.Or.L02SupportSieve	CodaOr.authority_arrow_targets_object	no axioms
+Coda.Or.L02SupportSieve	CodaOr.authority_requires_non_empty_support	no axioms
+Coda.Or.L02SupportSieve	CodaOr.authority_requires_target_binding	no axioms
+Coda.Or.L02SupportSieve	CodaOr.boundTargetExample	no axioms
+Coda.Or.L02SupportSieve	CodaOr.bound_target_example_has_authority	Quot.sound, propext
+Coda.Or.L02SupportSieve	CodaOr.empty_arrow_list_sieve_is_empty	no axioms
+Coda.Or.L02SupportSieve	CodaOr.empty_support_sieve_implies_zero_authority	no axioms
+Coda.Or.L02SupportSieve	CodaOr.mismatchedTargetExample	no axioms
+Coda.Or.L02SupportSieve	CodaOr.mismatched_targets_have_no_authority	no axioms
+Coda.Or.L02SupportSieve	CodaOr.old_flags_admit_mismatched_targets	Quot.sound, propext
+Coda.Or.L02SupportSieve	CodaOr.target_mismatch_blocks_authority	no axioms
+Coda.Or.L02SupportSieve	CodaOr.uncertified_arrow_not_auth_supporting	no axioms
+Coda.Or.L02SupportSieve	CodaOr.uncredentialed_source_not_auth_supporting	no axioms
+Coda.Or.T01SquareClassification	CodaOr.HasSquareStatus	no axioms
+Coda.Or.T01SquareClassification	CodaOr.IsClosedDefect	no axioms
+Coda.Or.T01SquareClassification	CodaOr.IsExactDefect	no axioms
+Coda.Or.T01SquareClassification	CodaOr.exact_implies_closed	no axioms
+Coda.Or.T01SquareClassification	CodaOr.exact_repair_is_closed	no axioms
+Coda.Or.T01SquareClassification	CodaOr.open_obstruction_not_exact	no axioms
+Coda.Or.T01SquareClassification	CodaOr.strict_commute_is_closed	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.ConeLeg	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.ConeLeg.isValid	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.GlobalOmniversalObjectAssumed	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.LimitCandidate	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.LimitCandidate.hasLimitAuthority	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.limit_invalid_leg_lacks_authority	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.limit_missing_terminalizer_lacks_authority	no axioms
+Coda.Or.T02LimitAuthority	CodaOr.omniversal_not_assumed	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ClosureRatioBound.closure_ratio_bound	propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.ConfluentIncrement	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.CongSystem	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.ContextWitness	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.HomEq	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.RawSystem	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.SystemHom	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.confluent_increment_initiality	Classical.choice, Quot.sound
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.confluent_system_hom_factorization	Classical.choice, Quot.sound
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ConstructorIncrement.unconstrained_initiality_fails	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ExactSequence.kernel_range_exact_by_construction	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ExactSequence.l000_Kernel	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ExactSequence.l000_Range	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ExactSequence.l000_kappa_to_range	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ExactSequence.l000_kernel_inclusion	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.fin_pred_above	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.fin_pred_above_inj	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.fin_pred_val	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.fin_pred_val_inj	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.grammar_bound	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.grammar_no_injective_visible_count_if_over_capacity	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.not_injective_fin_of_lt	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.GrammarBound.pigeonhole_resolution_limit	Classical.choice, Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.KappaWellDefined.kappa_well_defined	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.l000_KernelLe	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.l000_Observer	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.l000_SameKernel	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.observer_kernel_preorder	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.observer_same_kernel_equivalence	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.ObserverPassivity.observer_passivity	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_closure	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_01	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_02	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_12	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_l1_residual	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_phi_dot	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual02	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual12	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_d1_d0_eq_zero	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_d1_delta_eq_two	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_defect_lower_bound	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_dual_pairing_eq_two	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_dual_witness_divergence_free	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_dual_witness_linf_eq_one	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_dual_witness_linf_le_one	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_gamma2_eq_two	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_l1_dominates_closure	propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_primal_witness_l1_eq_two	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_rcl_eq_one	no axioms
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_replay_certificate	Quot.sound, propext
+Coda.Prim.Axiomatics	Aleph.Models.CodaAxiomatics.TriangleReplay.triangle_replay_closure_constant	Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.completion_complete	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.completion_dense	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.completion_isometry	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.enclosure_error	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.extension_agrees	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.extension_uniformly_continuous	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.extension_unique	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.rationalCompletionToReal	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.rational_completion_bijective	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.rational_completion_coe	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.rational_completion_isometry	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.rational_completion_surjective	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.sqrtStep	Classical.choice, Quot.sound, propext
+Coda.Q.Algebra	Coda.Q.sqrt_step_enclosure	Classical.choice, Quot.sound, propext
+Coda.Q.D01D02Records	CodaQ.AuthorityTerminal	no axioms
+Coda.Q.D01D02Records	CodaQ.ClaimMachineOrAuthority	no axioms
+Coda.Q.D01D02Records	CodaQ.ClaimMachineStatus	no axioms
+Coda.Q.D01D02Records	CodaQ.CompleteAdmissionDebt	no axioms
+Coda.Q.D01D02Records	CodaQ.DescentPacket	no axioms
+Coda.Q.D01D02Records	CodaQ.HaltGuards	no axioms
+Coda.Q.D01D02Records	CodaQ.HaltGuards.is_auth	no axioms
+Coda.Q.D01D02Records	CodaQ.QAdmissionEvidence	no axioms
+Coda.Q.D01D02Records	CodaQ.QHeldAdmissible	no axioms
+Coda.Q.D01D02Records	CodaQ.QOrAuthority	no axioms
+Coda.Q.D01D02Records	CodaQ.QuarantineStatus	no axioms
+Coda.Q.D01D02Records	CodaQ.TerminalWithinScopeAdmissible	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.DescentMode	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.ModeBeing	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.ModeRefines	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.PrimitiveDescent	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.claim_machine_status_not_authority_terminal	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.halt_guards_is_auth_iff_all_seven	propext
+Coda.Q.T01ModeDescentFirewall	CodaQ.mode_being_pushes_forward_along_mode_refinement	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.mode_being_requires_primitive_descent	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.mode_being_unpacks_to_descent_and_terminalization	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.mode_descent_pushes_forward	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.no_claim_machine_status_equals_authority_terminal	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.no_q_status_equals_authority_terminal	no axioms
+Coda.Q.T01ModeDescentFirewall	CodaQ.q_terminal_not_authority_terminal	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.missing_convergence_certificate_route_blocks_qheld	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.missing_declared_topology_blocks_qheld	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.missing_descent_trigger_blocks_qheld	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.missing_finite_shadow_blocks_qheld	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.missing_refinement_relation_blocks_qheld	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.qheld_admissible_iff_complete_admission_debt	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.terminal_within_scope_admissible_iff_qheld_and_witness	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.terminal_within_scope_requires_qheld_admission	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.terminal_within_scope_requires_witness_support	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.terminal_within_scope_without_qheld_admission_blocked	no axioms
+Coda.Q.T02AdmissionDebt	CodaQ.terminal_within_scope_without_witness_blocked	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.ObservedProfileDeterminesTarget	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.PrimitiveImpossibility	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.TargetInvariantOnProfileFibers	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.fiber_respecting_profile_cannot_repair_primitive_impossibility	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.observed_profile_determines_target_iff_profile_fiber_invariance	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.primitive_impossibility_blocks_profile_factorization	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.primitive_impossibility_blocks_profile_fiber_invariance	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.repaired_permission_separates_primitive_impossibility_witness	no axioms
+Coda.Q.T03ProfileCollision	CodaQ.target_factorization_implies_profile_fiber_invariance	no axioms
+Coda.Shared.A	Coda.A.AddCommGroup	no axioms
+Coda.Shared.A	Coda.A.LinearMap	no axioms
+Coda.Shared.A	Coda.A.Quotient	no axioms
+Coda.Shared.A	Coda.A.QuotientRel	no axioms
+Coda.Shared.A	Coda.A.Submodule	no axioms
+Coda.Shared.A	Coda.A.add_left_cancel	no axioms
+Coda.Shared.A	Coda.A.add_right_cancel	no axioms
+Coda.Shared.A	Coda.A.add_right_neg	no axioms
+Coda.Shared.A	Coda.A.add_sub_cancel	no axioms
+Coda.Shared.A	Coda.A.decomposition	no axioms
+Coda.Shared.A	Coda.A.direct_sum_decomposition	no axioms
+Coda.Shared.A	Coda.A.direct_sum_unique	no axioms
+Coda.Shared.A	Coda.A.imageSubmodule	no axioms
+Coda.Shared.A	Coda.A.map_neg	no axioms
+Coda.Shared.A	Coda.A.map_sub	no axioms
+Coda.Shared.A	Coda.A.map_zero	no axioms
+Coda.Shared.A	Coda.A.neg_add	no axioms
+Coda.Shared.A	Coda.A.neg_neg	no axioms
+Coda.Shared.A	Coda.A.neg_zero	no axioms
+Coda.Shared.A	Coda.A.quotientMap	no axioms
+Coda.Shared.A	Coda.A.quotient_residual_iff	no axioms
+Coda.Shared.A	Coda.A.quotient_section	Quot.sound
+Coda.Shared.A	Coda.A.quotient_universal	Quot.sound
+Coda.Shared.A	Coda.A.range_fixed_iff	no axioms
+Coda.Shared.A	Coda.A.residual	no axioms
+Coda.Shared.A	Coda.A.residual_idempotent	no axioms
+Coda.Shared.A	Coda.A.residual_in_kernel	no axioms
+Coda.Shared.A	Coda.A.residual_transport	no axioms
+Coda.Shared.A	Coda.A.residual_zero_iff	propext
+Coda.Shared.A	Coda.A.sub_add_cancel	no axioms
+Coda.Shared.A	Coda.A.sub_diff_eq_diff_sub	no axioms
+Coda.Shared.A	Coda.A.sub_eq_zero_iff	no axioms
+Coda.Shared.A	Coda.A.sub_self	no axioms
+Coda.Shared.A	Coda.A.sub_zero	no axioms
+Coda.Shared.A	Coda.A.zero_sub	no axioms
+Coda.Shared.Foundations	Coda.Factors	no axioms
+Coda.Shared.Foundations	Coda.FiberConstant	no axioms
+Coda.Shared.Foundations	Coda.collision_obstructs_factor	no axioms
+Coda.Shared.Foundations	Coda.factor_implies_constant	no axioms

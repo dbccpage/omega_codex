@@ -1,19 +1,12 @@
-# 695 authored declarations, 20 duplicate groups, 24 redundant copies
+# 656 authored declarations, 13 duplicate groups, 17 redundant copies
 inductive	Coda.A.T01AnomalonTerminal:CodaA.InitialityStatus	Coda.CsQ.Algebra:Coda.CSQ.Point3	Coda.Foc.L20AKernel:FOC.L20A.Witness.Q3	Coda.Foc.TerminalCompleteness:FOC.TerminalCompleteness.Terminal
 inductive	Coda.CsQ.D01D02Records:CodaCsQ.CompletionWitness	Coda.CsQ.D01D02Records:CodaCsQ.ReflectionDescent	Coda.CsQ.D01D02Records:CodaCsQ.RouteIndependence
 def	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_01	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_02	Coda.Prim.Axiomatics:Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_12
 inductive	Coda.A.D01D02Records:CodaA.AuthEvidence	Coda.Mur.T02T07Kernel:CODA_MUR.TransportTwoCell
 inductive	Coda.A.D01D02Records:CodaA.ResidualTerminal	Coda.Mur.D01D02D03Records:CODA_MUR.MorphismKind
-inductive	Coda.Base.Foundations:Coda.WitnessedDifference	Coda.Foc.Foundations:Coda.WitnessedDifference
-theorem	Coda.Base.Foundations:Coda.observation_equivalence	Coda.Foc.Foundations:Coda.observation_equivalence
-theorem	Coda.Base.Foundations:Coda.witnessed_distinct	Coda.Foc.Foundations:Coda.witnessed_distinct
 inductive	Coda.Cs.D01D02Records:CodaCs.ContinuumSignal	Coda.CsQ.D01D02Records:CodaCsQ.SchemaSlot
 inductive	Coda.CsQ.D01D02Records:CodaCsQ.FinitePacketValidity	Coda.CsQ.D01D02Records:CodaCsQ.TowerCoherence
 inductive	Coda.Foc.EpkPrimitiveDifference:FOC.EPK.LocalProbe	Coda.Foc.EpkPrimitiveDifference:FOC.EPK.MinimalTrace
-def	Coda.Foc.Foundations:Coda.Factors	Coda.Shared.Foundations:Coda.Factors
-def	Coda.Foc.Foundations:Coda.FiberConstant	Coda.Shared.Foundations:Coda.FiberConstant
-theorem	Coda.Foc.Foundations:Coda.collision_obstructs_factor	Coda.Shared.Foundations:Coda.collision_obstructs_factor
-theorem	Coda.Foc.Foundations:Coda.factor_implies_constant	Coda.Shared.Foundations:Coda.factor_implies_constant
 def	Coda.Foc.PrimitiveDifference:OmegaCore.PrimitiveDifference.contextGlobal	Coda.Foc.PrimitiveDifference:OmegaCore.PrimitiveDifference.contextLocal
 inductive	Coda.Mur.D01D02D03Records:CODA_MUR.RepresentationTransportCertificate	Coda.Or.D01D02Records:CodaOr.SupportArrow
 inductive	Coda.Or.D01D02Records:CodaOr.RepresentationRegime	Coda.Or.D01D02Records:CodaOr.WeightClass
