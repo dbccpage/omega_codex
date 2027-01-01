@@ -10,7 +10,7 @@ operations, evidence, costs and grants explicit. Define the rest locally. The ta
 smallest useful instances here. Each row is an interpretation unless marked otherwise.
 
 | Word and decision | Meaning and minimum input | Limit or test case |
-|---|---|---|
+| --- | --- | --- |
 | Presence, retain outside the calculus | Occurrence as acknowledged | A token can record it. A singleton establishes neither occurrence nor persistence. |
 | Sensation, retain outside | Felt quality, with attribution left open | Recording a bit does not establish feeling. Whether a subject is indispensable is a further philosophical question. |
 | Awareness, retain outside | Availability to experience, possibly without an identified object | Access to a register proves nothing about awareness. |
@@ -259,7 +259,7 @@ sets and to choose repairs by maximizing those sets. The following tests delimit
 claims in C–E.
 
 | Inference under attack | Finite counterexample and consequence |
-|---|---|
+| --- | --- |
 | An assertion supplies a witness, or incidence supplies difference | True holds over the empty type with no point. A loop on one point has incidence. An empty relation on two points is irreflexive and exhibits no edge. |
 | A witnessed irreflexive edge gives symmetry or an orientation of time | The sole edge 0→1 is asymmetric. Add its reverse and exchange preserves the unpointed pair. Pointing both ends forbids that exchange. Irreflexivity does imply unequal endpoints by substitution. |
 | Symmetry plus irreflexivity gives apartness, or apartness gives identity | On three points connect only 0 and 1 both ways. The bystander defeats cotransitivity. The empty apartness on two points fails tightness. With cotransitivity, negated apartness is transitive by applying it to the middle point. |
@@ -284,7 +284,7 @@ result from its interpretation. The checked Aleph files are under [fm/lean/Aleph
 The separate `WitnessedDifference` import root uses files in that directory.
 
 | Source | Result and boundary |
-|---|---|
+| --- | --- |
 | MinusOne, Mark, Relation, MarkReports, PointedRelations, PointedInitiality | `singleWitness_coherent_not_total`, `pi_erases_occasion`, `irrefl_witness_ne`, `swap_is_S2_automorphism`, `d2_initial` concern different terms. The last uses pointed relation-preserving maps. These roots do not form a compulsory sequence. |
 | BooleanDifference, Apartness, ApartFirst, ApartnessSchemaPrices | `edge3Sym_not_cotrans`, `cotransitive_pair_can_fail_tightness`, `cotrans_schema_iff_wlem`, `stability_schema_iff_dne`. The last two are unrestricted schemas for the specified observations. Decidable zero tests avoid the uniform logical price. |
 | FiberObstruction, DiscreteDescent, [AnomalonTransfer](../lean4/AnomalonTransfer.lean) | `realized_fiber_decode_iff`, `empty_source_no_factors`, `obstructionO_iff_d0_nonzero`, `g3Loop_H1_nonzero`, `g3Filled_defect_not_cocycle`, `uniform_iff_common`, `pairwise`, `no_uniform`. The relative calculation in C is by hand. |
@@ -331,7 +331,7 @@ already supports a bound verified separating counterexample. Failed promotion su
 existing records and checker. Woland can use the same test when choosing what to recheck.
 
 | Step | Input, output and obligation | Failure and price |
-|---|---|---|
+| --- | --- | --- |
 | Validate scope | Match the exact judgment, declaration contents, universe alignment, imports, environment, checker, policy and freshness against bound evidence. | On change, revocation or missing provenance return open. Charge hashing and dependency validation. |
 | Settle | For a fixed equivalence, return a checked path, a correctly scoped separating witness transported along checked paths, or open. Preserve the original evidence and mark derived results. | Stale or conflicting evidence requires review. Indexing a validated graph costs O(vertices + edges) with adjacency lists. Component lookup is constant after labelling. Charge path retrieval and checking separately. |
 | Select | Skip a replay only when the requested artifact permits derived evidence. Otherwise use the existing verifier and record its outcome. | A new receipt, nonce or independent check may require fresh replay. A timeout stays open. Budget each verifier run and index update. |
@@ -369,7 +369,7 @@ doubtful ones were tried on small cases. One agent did this reading, with no sec
 than the theorem or left out a condition. All are corrected in the [ledger](../paper_claim_ledger.md).
 
 | File | Claims | What the reading found |
-|---|---|---|
+| --- | --- | --- |
 | [CircularContracts](../lean4/CircularContracts.lean) | ANM-134 to 141 | ANM-134, 135 and 137 hold as written. ANM-138 needs a value for every variable. ANM-139 to 141 left out conditions: safety promises, nonempty promises, a nonempty alphabet. A rate in ANM-140 is reached only if its bounds are. |
 | [InvariantLanguageCompleteness](../lean4/InvariantLanguageCompleteness.lean) | ANM-142, 143 | ANM-143 was false for arbitrary clopen bases. It holds for languages closed under complement and intersection. “Certify nothing” was too strong: only incompleteness is proved. The search in ANM-142 needs a finite carrier. |
 | [AlternationDepthOfGoals](../lean4/AlternationDepthOfGoals.lean) | ANM-144, 145 | The bound on negation in ANM-144 is “at most one”. The cost in ANM-145 is a natural number. |
@@ -398,7 +398,7 @@ by file and declaration name only, and the outside literature by a few searches,
 158 tests, and 204 test files fail to load:
 
 | Missing | Files | What was found |
-|---|---|---|
+| --- | --- | --- |
 | `omega_engine_governance` | 165 | Woland and its tests import 32 of its modules. 13 have a namesake in `omega_engine_government/_contracts`. 19 do not. |
 | `omega_engine_operating_system` | 30 | Removed in commit `11bdf6d127` on 19 December. Its parent commit still has it. |
 | `omega_engine_epistemic_immune_system` | 4 | Renamed `omega_engine_eis`. 53 of 54 imports match. |
@@ -444,32 +444,32 @@ that removal is safe. Its lemma-reuse experiment ended unclear. This is why item
 
 ### Woland, the operating system and Moscow
 
-8. **Resuming after a crash.** Prove that a resumed run ends like an uninterrupted one exactly when each step is recorded together with
+1. **Resuming after a crash.** Prove that a resumed run ends like an uninterrupted one exactly when each step is recorded together with
    its effect or gives the same state when repeated from every state a crash can leave. *Trap:* appending a line, then crashing before
    the record, writes it twice. *Unlocks* resuming a run without starting over.
-9. **Loops that must answer.** Add a rule for eventual promises to [ANM-134](../paper_claim_ledger.md#anm-134): each component's
+2. **Loops that must answer.** Add a rule for eventual promises to [ANM-134](../paper_claim_ledger.md#anm-134): each component's
    answer may wait only on answers of lower rank. Find when such a rank exists. *Trap:* two components each wait for the other,
    and every safety promise holds. *Unlocks* a proof that the repair loop does not hang.
-10. **Retrying when the state is hidden.** Decide when retries succeed with probability one, and how much memory they need.
+3. **Retrying when the state is hidden.** Decide when retries succeed with probability one, and how much memory they need.
     **Answered** on 31 December as target 038 ([ANM-174](../paper_claim_ledger.md#anm-174) to [ANM-181](../paper_claim_ledger.md#anm-181)), beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
     and the two cases look the same.
-11. **The earliest safe verdict.** Seats report in any order. Deciding early is safe exactly when every completion gives the same
+4. **The earliest safe verdict.** Seats report in any order. Deciding early is safe exactly when every completion gives the same
     verdict. Prove it, then find the fewest reports that can force one and the cost of late corrections. *Trap:* “the first two that agree”
     gives different verdicts when two seats say A and two say B. *Nearest:* `forced_iff_settled` in
     [SettledDemands](../lean4/SettledDemands.lean). *Unlocks* fewer paid calls per run.
 
 ### Operads, the immune system and Anomalon
 
-12. **What single-slot contracts lose.** Count how many contracts with one condition per input a composite needs, given the numbers for its parts.
+ 1. **What single-slot contracts lose.** Count how many contracts with one condition per input a composite needs, given the numbers for its parts.
     This is target 036. *Trap:* equality of two n-bit inputs needs 2ⁿ. *Unlocks* a size bound for packet formats.
-13. **Inserting one workflow into another.** Define an operad with typed slots in Lean, prove the laws of insertion, and show that trees give the
+ 2. **Inserting one workflow into another.** Define an operad with typed slots in Lean, prove the laws of insertion, and show that trees give the
     free one. These are gaps G1, G3 and G4 of [ANA-005](../../ANA-005-OPERADS/paper.md). *Trap:* after the first insertion the
     later slots are renumbered, and the law is false if this is forgotten.
-14. **Quorums of dependent detectors.** *By hand:* if n detectors each raise a false alarm with chance at most p, then k of them do so together with
+ 3. **Quorums of dependent detectors.** *By hand:* if n detectors each raise a false alarm with chance at most p, then k of them do so together with
     chance at most min(1, np/k), and some dependence reaches this. Prove it, then find what a measured bound on overlap improves, with
     misses counted as well. *Trap:* two detectors that always fire together give p, not p². *Nearest:*
     [ANM-030](../paper_claim_ledger.md#anm-030) and [ANM-045](../paper_claim_ledger.md#anm-045). *Unlocks* an honest false-alarm rate for the immune system.
-15. **Carrying a learned law to a new problem.** Give the exact condition on a map between problems for a law learned from failures on one to
+ 4. **Carrying a learned law to a new problem.** Give the exact condition on a map between problems for a law learned from failures on one to
     be sound and still weakest on the other. This continues target 039 toward [ANM-112](../paper_claim_ledger.md#anm-112), the project's main question.
     *Trap:* a map can keep every success and still hide a failure ([ANM-036](../paper_claim_ledger.md#anm-036)).
 
@@ -486,7 +486,7 @@ above depends on them.
 with its statements by its author only.
 
 | Question | Answer | Row |
-|---|---|---|
+| --- | --- | --- |
 | Does almost sure success depend only on which probabilities are zero? | Yes, for finitely many actions. A fixed strategy with finite memory keeps it, a fixed strategy with infinite memory does not. | ANM-175, ANM-180 |
 | Finite system with a fixed point | The singleton of the start is in the greatest fixed point of an operator on families of sets of possible states. Both directions. | ANM-175 |
 | Strategy from the current set of possible states | False. A model with 3 states needs 2 memory states. A set with one subset of it, 3^N memory states, always suffices. | ANM-177 |
@@ -507,7 +507,7 @@ and [CycleDistanceFormula.lean](../lean4/CycleDistanceFormula.lean), measure how
 [ANM-182](../paper_claim_ledger.md#anm-182) to [ANM-190](../paper_claim_ledger.md#anm-190), compared with their statements by their authors only.
 
 | Question | Answer | Row |
-|---|---|---|
+| --- | --- | --- |
 | Is it enough to check cycles? | For all consistent two-valued tables exactly when the graph has no K₄ minor; for balanced ones exactly when it has no K₅ minor. | ANM-183, ANM-187 |
 | How far is a table on a cycle from an account? | Two values: a formula over sign choices. Any finite set of values: (1 − c)/n, with c from a linear program and a certificate that is checked by adding. | ANM-182, ANM-189 |
 | Is one demand per edge enough to show the distance? | Not in general: on one four-cycle it shows at most 1/24 where the distance is 1/16. | ANM-190 |
