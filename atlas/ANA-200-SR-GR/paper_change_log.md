@@ -2,6 +2,24 @@
 
 **Companion files:** [paper.md](paper.md), [paper_claim_ledger.md](paper_claim_ledger.md), [dag/derivations.json](dag/derivations.json)
 
+## 1 January 2027 — Two Ships D1 integration
+
+### Paper
+
+- D1 row updated: the declared leg-split class case is recorded as closed on its stated finite terms (TRC-S09); the general D1 separation remains open and is kept distinct from the finite case. The preferred-next-result paragraph now lists TRC-S09 among the finite witnesses already supplied.
+
+### Claim ledger
+
+- Added TRC-S09: D1 finite case on the declared leg-split class, CLOSED ON FINITE WITNESS (declared class only). TRC-S08 amended to scope the still-open general D1 separation beyond the TRC-S09 finite case. OP-07 / OP-10 rows unchanged; TS-C-05 / TS-C-07 unchanged and kept distinct.
+
+### Code and layout
+
+- The D1-specific content of `experiments/sg0/two_ships_d1/D1Separation.lean` (PR #1981) is integrated into `fm/lean/Aleph/TwoRulesConsolidation.lean` over the canonical predicates: the experiment's local `Obstructed` / `FactorsThrough` are subsumed by `Aleph.Obstruction.ExistsPair` / `Factors` and are not restated; the no-factorization step is the owner's `Aleph.Obstruction.O_blocks_factors`. The experiment directory is unchanged and remains the evidence record. No new Aleph module was created and `fm/lean/Aleph.lean` is unchanged (the consolidation module was already imported in the header block).
+
+### Verification
+
+- Targeted only: `TwoRulesConsolidation.lean` and its direct import closure compiled module-by-module with Lean 4.35.0, exit 0. Axiom audit: `d1_obstructed`, `d1_no_factorization`, `d1_refined_descent`, `d1_sign_separates_pair`, `d1_positive_bit_separates_pair`, `d1_sign_does_not_determine`, `d1_no_one_bit_factorization` depend on no axioms; `d1_equal_split_determines` depends on [propext, Quot.sound] — identical to the experiment receipt's profile. `python3 check_d1.py` re-run against the experiment record: exit 0, 12/12 checks PASS (99 splits at totals (10,8); δ1 attains every integer in [−8,10]). No repository-wide build was run.
+
 ## 1 January 2027
 
 ### Paper
