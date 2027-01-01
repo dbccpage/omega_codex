@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.16, interface modes added from Lean source.
+**AuthorityEffect:** None. **Version:** 1.17 (2026-12-31), target 038 answered (ANM-174 to ANM-181) after the interface modes of 1.16.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
@@ -53,6 +53,15 @@ require every action to have an outcome ([ANM-071](paper_claim_ledger.md#anm-071
 state needs a plan over possible states ([ANM-015](paper_claim_ledger.md#anm-015), [ANM-044](paper_claim_ledger.md#anm-044)). Asking adaptively can
 save exponentially many tests on one family ([ANM-076](paper_claim_ledger.md#anm-076)). Exact OR still needs
 every bit on the all-zero input ([ANM-032](paper_claim_ledger.md#anm-032)).
+
+**Success with probability one when the state is hidden.** Retrying a step that fails half the time succeeds with probability one and not surely
+([ANM-179](paper_claim_ledger.md#anm-179)). Probability one is a limit of finite sums ([ANM-174](paper_claim_ledger.md#anm-174)). Whether it is reached from a start state is decided
+by a fixed point on sets of possible states, in both directions, and the answer depends only on which probabilities are zero
+([ANM-175](paper_claim_ledger.md#anm-175)). A set of states can have no common strategy though each state wins alone ([ANM-176](paper_claim_ledger.md#anm-176)). Acting on the current set
+of possible states alone is not enough, two memory states are, and a set with one subset of it always is; on one family memory 2ⁿ is
+needed ([ANM-177](paper_claim_ledger.md#anm-177), [ANM-178](paper_claim_ledger.md#anm-178)). Limit sure success is strictly weaker than almost sure success, already with 4 states, and it does depend on the numbers
+([ANM-179](paper_claim_ledger.md#anm-179), [ANM-180](paper_claim_ledger.md#anm-180)). A procedure decides the first and returns the strategy ([ANM-181](paper_claim_ledger.md#anm-181)). Decidability of almost sure reaching under partial observation is known in the
+literature; what is new here is the Lean proof, and no novelty is claimed for the results themselves. Strategies are deterministic. Deciding limit sure success is not treated.
 
 **Certificates from a fixed language.** Failure to reach is always certified by a set from a fixed language that the
 steps never leave exactly when every such failure is seen by a finite abstraction whose readings lie in the language
@@ -257,9 +266,9 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 171 |
+| Claims | 179 |
 | Backed by Lean core code | 127 |
-| Backed by Lean with Mathlib v4.35.0 | 33 |
+| Backed by Lean with Mathlib v4.35.0 | 41 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
 | Lean source, not independently built for this update | 7 |
