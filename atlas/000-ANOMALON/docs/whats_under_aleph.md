@@ -499,3 +499,15 @@ is a question about supports, so the exact numbers are not needed, and the memor
 states it might be in. This does not give a bound on how fast retries succeed; the exact rate is a separate question. The
 procedure of [ANM-181](../paper_claim_ledger.md#anm-181) is finite but its time is not analyzed. Decidability of almost sure
 reaching under partial observation is in the literature, and only the Lean proof is new.
+
+## M. Separate reports and one common account (target 043)
+
+Three files, [DistanceToACommonAccount.lean](../lean4/DistanceToACommonAccount.lean), [BalancedTablesWithoutK5.lean](../lean4/BalancedTablesWithoutK5.lean)
+and [CycleDistanceFormula.lean](../lean4/CycleDistanceFormula.lean), measure how far reports on pairs are from one joint distribution. The rows are
+[ANM-182](../paper_claim_ledger.md#anm-182) to [ANM-190](../paper_claim_ledger.md#anm-190), compared with their statements by their authors only.
+
+| Question | Answer | Row |
+|---|---|---|
+| Is it enough to check cycles? | For all consistent two-valued tables exactly when the graph has no K₄ minor; for balanced ones exactly when it has no K₅ minor. | ANM-183, ANM-187 |
+| How far is a table on a cycle from an account? | Two values: a formula over sign choices. Any finite set of values: (1 − c)/n, with c from a linear program and a certificate that is checked by adding. | ANM-182, ANM-189 |
+| Is one demand per edge enough to show the distance? | Not in general: on one four-cycle it shows at most 1/24 where the distance is 1/16. | ANM-190 |
