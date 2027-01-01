@@ -289,7 +289,7 @@ The separate `WitnessedDifference` import root uses files in that directory.
 | BooleanDifference, Apartness, ApartFirst, ApartnessSchemaPrices | `edge3Sym_not_cotrans`, `cotransitive_pair_can_fail_tightness`, `cotrans_schema_iff_wlem`, `stability_schema_iff_dne`. The last two are unrestricted schemas for the specified observations. Decidable zero tests avoid the uniform logical price. |
 | FiberObstruction, DiscreteDescent, [AnomalonTransfer](../lean4/AnomalonTransfer.lean) | `realized_fiber_decode_iff`, `empty_source_no_factors`, `obstructionO_iff_d0_nonzero`, `g3Loop_H1_nonzero`, `g3Filled_defect_not_cocycle`, `uniform_iff_common`, `pairwise`, `no_uniform`. The relative calculation in C is by hand. |
 | [Apeiron](../../000-APEIRON/lean4/Apeiron.lean), [symbol game](../../ANA-004-SYMBOLGAME/lean/FutureFaithfulness.lean), [operads](../../ANA-005-OPERADS/lean/Crosswalk.lean) | `Words.product_iff` gains the explicit suffix counterexample. `finite_fixed` and Aleph `quotient_refinement_from_one` already use finite stabilization. `check_graft_none_of_mismatch` is a typed composition test. |
-| [Projection](../../ANA-021-PROJ-OBS/000_projection_obstruction/lean4/ProjectionFactor.lean), [LGGR](../../ANA-090-LGGR/lean4/LGGR/DescentAndTransport.lean), Aleph AuthorityFirewall | `leftover_with_still_picture`, `local_green_global_red`, `binary_defect_cancellation`. Aleph's `asserted_guards_not_evidence` pairs green flags with 1 ≠ 2. `no_guard_truth_decoder` quantifies over unconstrained truth bits. Neither certifies an execution. |
+| [Projection](../../ANA-021-PROJ-OBS/000_projection_obstruction/lean4/ProjectionFactor.lean), [LGGR](../../ANA-012-LGGR/lean4/LGGR/DescentAndTransport.lean), Aleph AuthorityFirewall | `leftover_with_still_picture`, `local_green_global_red`, `binary_defect_cancellation`. Aleph's `asserted_guards_not_evidence` pairs green flags with 1 ≠ 2. `no_guard_truth_decoder` quantifies over unconstrained truth bits. Neither certifies an execution. |
 | [CertifiedLearning](../lean4/CertifiedLearning.lean) and ANM-126–128 | `finite_learning_bound` counts increases in classified bits. `known_add_gap` identifies the unclassified count with G using redundancy at lo and nonredundancy at hi. `interval_learning_bound` applies that earlier theorem. Endpoint sufficiency, split call counts, transcript lower bound, active confirmation bound and repair accounting are the additional statements here. |
 
 **CHECKED.** Mark's `representation` evaluates a natural reader at the identity. Its
@@ -315,7 +315,7 @@ on Čech cohomology, and Chvátal (1979) on weighted set cover. No priority clai
 `lake env lean AxiomAudit.lean` succeeded. Among the 46 printed SettledDemands declarations
 the only dependencies reported were subsets of `propext`, `Classical.choice` and `Quot.sound`.
 `forced_iff_settled` and `jointly_enough` use none. Apeiron `Words.suffixAB` uses `propext`.
-The standalone [CODA file](../../ANA-100-CODA/lean4/Coda.lean) failed, including a mid-file
+The standalone [CODA file](../../ANA-013-CODA/lean4/Coda.lean) failed, including a mid-file
 import at line 48. Its text distinguishes grants from evidence, but this run cannot verify
 its package claims. No full Mathlib or repository-wide census is implied.
 

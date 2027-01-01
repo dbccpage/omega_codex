@@ -145,7 +145,7 @@ The final system name is the **Anhypostatic Calculus** — no underlying substan
 
 ### 2.10 CODA — ANA-100 … ANA-110
 
-[verified in-repo] Eleven atlas folders: ANA-100-CODA and the lettered/derived parts A, Q, CS-Q, CS, OR, MUR, FDA, FOC, GTLA, and PRIM-AXIOMATICS. Each carries a claim ledger (6,700–38,059 B) and a paper or monograph (14,982–50,808 B; ANA-110's `paper.md` is 146,112 B; ANA-109-GTLA carries `coda_gtla_monograph.md`, 30,660 B, in place of a `paper.md`). Parts ANA-102 through ANA-109 carry a deposit apparatus: LICENSE / LICENSE-CODE, `MANIFEST.sha256`, `SHA256SUMS`, `verify_deposit.py`, and `zenodo_metadata.json`. ANA-100's `lean4/` counts 8 `.lean` files by code search; `lean4/` is present in ANA-100–109 and absent in ANA-110 (code/ and docs/ only).
+[verified in-repo] Eleven atlas folders: ANA-013-CODA and the lettered/derived parts A, Q, CS-Q, CS, OR, MUR, FDA, FOC, GTLA, and PRIM-AXIOMATICS. Each carries a claim ledger (6,700–38,059 B) and a paper or monograph (14,982–50,808 B; ANA-110's `paper.md` is 146,112 B; ANA-109-GTLA carries `coda_gtla_monograph.md`, 30,660 B, in place of a `paper.md`). Parts ANA-102 through ANA-109 carry a deposit apparatus: LICENSE / LICENSE-CODE, `MANIFEST.sha256`, `SHA256SUMS`, `verify_deposit.py`, and `zenodo_metadata.json`. ANA-100's `lean4/` counts 8 `.lean` files by code search; `lean4/` is present in ANA-100–109 and absent in ANA-110 (code/ and docs/ only).
 
 **What CODA does not yet establish** (in this census): per-part build status, axiom posture, and deposit verification were not audited — [UNVERIFIED]. This consolidation read the CODA folders' structure, not their claims.
 

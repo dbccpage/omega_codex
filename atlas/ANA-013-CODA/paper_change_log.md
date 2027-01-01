@@ -1,3 +1,10 @@
+## Rename, 2027-01-01
+
+This package was renamed from `atlas/ANA-100-CODA` to `atlas/ANA-013-CODA`
+on 2027-01-01, and references to the folder were updated across the
+repository. The paper, its claim ledger, and the consolidated contents
+(ANA-101 to ANA-110, folded in below) are unchanged.
+
 ## Consolidation, 2027-01-01
 
 ANA-101 to ANA-110 were folded into ANA-100: one paper, one claim ledger, one change log, one Lean package (`lean4/`) and one code folder (`code/`). Duplicate Lean declarations, shared Python modules, the repeated architecture section and the GTLA monograph copy were removed. The older entries follow.

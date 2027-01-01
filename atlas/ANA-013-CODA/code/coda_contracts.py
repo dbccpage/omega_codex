@@ -1,7 +1,7 @@
 """Every CODA contract and rule specification, as Pydantic v2 models.
 
 This one module replaces the YAML contracts, their generated Python twins and the
-``coda_*_rules.yaml`` files that used to sit in ``ANA-100-CODA/docs``. Edit the
+``coda_*_rules.yaml`` files that used to sit in ``ANA-013-CODA/docs``. Edit the
 data here; there is no second copy to keep in step.
 
 AuthorityEffect: None. These records are descriptive. Nothing here enforces a

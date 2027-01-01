@@ -4,7 +4,7 @@ The [evaluated path kernels](../lean4/LGGR/EvaluatedPathKernels.lean),
 [contingency tables](../lean4/LGGR/Contingency.lean) and
 [numbered claims](../lean4/LGGR/NumberedClaims.lean) are available through
 `import LGGR.NumberedClaims`. See the [corpus guide](../lean4/README.md)
-for the current build and axiom audit. The [historical declaration audit](https://github.com/dbccpage/omega_codex/blob/f946fb1043/atlas/ANA-090-LGGR/docs/lean_axioms.txt)
+for the current build and axiom audit. The [historical declaration audit](https://github.com/dbccpage/omega_codex/blob/f946fb1043/atlas/ANA-012-LGGR/docs/lean_axioms.txt)
 covers the original Volume I source.
 
 The kernels sum integer contributions with multiplicity. Counts become

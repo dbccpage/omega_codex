@@ -19,7 +19,7 @@
 
 ## 2026-12-31 — v0.2.0
 
-- The engine now finds certificates (§7, SG-09), recovered from `ANA-090-LGGR`.
+- The engine now finds certificates (§7, SG-09), recovered from `ANA-012-LGGR`.
 - The Lean host model can be run and is compared with the Rust host on whole games (§9).
   New theorems: `Host.stepE_eq_step`, `Host.status_sound`, `Host.refused_move_is_inert`,
   `Host.run_append`. SG-04 is now proved for the model.

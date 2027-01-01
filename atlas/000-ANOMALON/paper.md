@@ -580,8 +580,8 @@ only this paper's specific consequences.
   the same carrier; the extension to changes of carrier, legal
   operations, acceptance criteria,
   coverage and evidence version is this consolidation's custody
-  convention, ANA-100-CODA TRC-C02, not a theorem; antibody FAB-11, demand substitution).
+  convention, ANA-013-CODA TRC-C02, not a theorem; antibody FAB-11, demand substitution).
 - Memory and witnesses: an obstruction witness belongs to its
   original `(X, p, d)` terms. A witness not yet observed is not a
   witness refuted (TR-008/TR-016); a certificate issued under
-  changed terms does not transfer silently (see ANA-100-CODA TRC).
+  changed terms does not transfer silently (see ANA-013-CODA TRC).

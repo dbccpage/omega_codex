@@ -1,8 +1,17 @@
 # Local Green, Global Red change log
 
+## Rename, 2027-01-01
+
+This package was renamed from `atlas/ANA-090-LGGR` to `atlas/ANA-012-LGGR`
+on 2027-01-01, and references to the folder were updated across the
+repository. The monograph, its claim ledger, and the volume structure are
+unchanged. Historical volume identifiers (ANA-090 through ANA-098, and
+forms such as ANA-090-LGGR-I in custody records) are provenance and were
+not renumbered.
+
 ## Monograph consolidation
 
-The nine manuscripts, claim ledgers, and change logs at [`ff5fd61b51`](https://github.com/dbccpage/omega_codex/tree/ff5fd61b51c6ed8a4c85af52ab462b1a58a73b23/atlas/ANA-090-LGGR) are now collected in the [monograph](paper.md), the [claim ledger](paper_claim_ledger.md), and this log. Volume numbering, original releases, and publication identifiers are retained. The standalone Lean corpus is documented in the [corpus guide](lean4/README.md).
+The nine manuscripts, claim ledgers, and change logs at [`ff5fd61b51`](https://github.com/dbccpage/omega_codex/tree/ff5fd61b51c6ed8a4c85af52ab462b1a58a73b23/atlas/ANA-012-LGGR) are now collected in the [monograph](paper.md), the [claim ledger](paper_claim_ledger.md), and this log. Volume numbering, original releases, and publication identifiers are retained. The standalone Lean corpus is documented in the [corpus guide](lean4/README.md).
 
 ### Contents
 
