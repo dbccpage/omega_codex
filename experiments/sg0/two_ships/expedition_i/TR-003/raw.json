@@ -1,0 +1,135 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"type\":\"json_object\"}",
+          "reasoning": null,
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798799149,
+    "id": "gen-1798799149-lu1sqvQrLZFZg87ftRds",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "PrimaLabs",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 7,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "cost": 3.04e-05,
+      "cost_details": {
+        "upstream_inference_completions_cost": 1.33e-06,
+        "upstream_inference_cost": 3.04e-05,
+        "upstream_inference_prompt_cost": 2.907e-05
+      },
+      "is_byok": false,
+      "prompt_tokens": 969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 976
+    }
+  },
+  "reservation": {
+    "basin": "operad",
+    "call": 3,
+    "campaign": "63872de7df92706a7dd6413ae573482189edda28503b62559cd450b825c4f7af",
+    "event": 5,
+    "hold_usd": "0",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "3efc48701d9345b7dbe89fa9817dd933ca6a3d2fd24fe7c36ba8c71438c995a1",
+    "request": {
+      "max_cost_usd": null,
+      "max_output_tokens": 393216,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"Distinguish classical correlation, quantum correlation, and information lost by projection.\",\"basin\":\"operad\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed counterexample or closure conditions.\",\"findings\":[{\"host_check\":\"{\\\"detail\\\":\\\"malformed structure: True is not a point of 0..7\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"When you say 'identical separate reports', do you mean equal P/D marginals, equal pointwise p and d on the same domain, or equality of a coarsened summary, and which exact acceptan\",\"statement\":\"Aleph and Aperion do not survive unchanged: identical p- and d-marginals can coexist with no witnessed obstruction in one model and a witnessed obstruction in the other, so 'remove obstruction; otherwise, build structure' is not a two-rule decision unless the joint pairing, domain, demand, witness status, and acceptance terms are fixed.\",\"status\":\"answered\",\"step\":1},{\"host_check\":\"{\\\"detail\\\":\\\"formula lists hold at most 12 entries\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"Will you require pointwise joint pairing J and witness-search status in the acceptance record, or name the coarsening rule that makes marginal equality a faithful substitute for th\",\"statement\":\"Within scope S\\u2014fixed finite domain X, pointwise report p and demand d on X, and acceptance defined by existence of a pair with p(x)=p(y) and d(x)\\u2260d(y)\\u2014equal p- and d-marginals plus a produced-witness verdict do not determine acceptance; the joint pairing and witness-search status are necessary, so 'remove obstruction; otherwise, build structure' is not two primitive rules and Aleph and Aperion do not survive unchange\",\"status\":\"answered\",\"step\":2}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"Can Aleph and Aperion survive a replacement of witnessed difference and a two-rule world?\",\"repetition_warning\":null,\"role\":\"Koroviev: demand typed inputs, outputs, and shared middle terms. Exhibit a failed graft or lost observation.\",\"step\":3,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "c6502f0480f2bb133f8025f7b2afc69811e7391ff8831dc1ab3bcbfbaa9df2f5",
+    "sha256": "c170606257a3d03f41cd25a8a60dde19bd8487ced06991c52386939e46ab601c",
+    "step": 3,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 3,
+    "cost_usd": null,
+    "event": 6,
+    "input_tokens": 969,
+    "output_tokens": 7,
+    "parent": "c170606257a3d03f41cd25a8a60dde19bd8487ced06991c52386939e46ab601c",
+    "proposal": null,
+    "provider_receipt": {
+      "latency_s": 1.0764209310000297,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\"type\":\"json_object\"}",
+              "reasoning": null,
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798799149,
+        "id": "gen-1798799149-lu1sqvQrLZFZg87ftRds",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "PrimaLabs",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 7,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 3.04e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 1.33e-06,
+            "upstream_inference_cost": 3.04e-05,
+            "upstream_inference_prompt_cost": 2.907e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 969,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 976
+        }
+      }
+    },
+    "response": "{\"type\":\"json_object\"}",
+    "response_sha256": "376bde7986cc2f8fd182f04e745c607933760bea7c306ea6e8e992b7f70be25a",
+    "sha256": "8e7dfe2a28a168ba2b19a15f6cc8c6388cc97799a7b851f65045fd6651e09e52",
+    "status": "malformed",
+    "type": "settle",
+    "verification": null
+  }
+}
