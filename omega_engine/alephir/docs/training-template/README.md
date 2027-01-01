@@ -25,7 +25,7 @@ Use **100 seed modules** as the batch unit. Count the dependency closure, declar
 
 ## What the model sees and what the reviewer sees
 
-Each [case record](cases.example.jsonl) gives the model the `input`: the task, terms, source declarations and signatures, what could be reused, and constraints such as preserving an existing axiom budget. For an evidence-review task, also provide only the observations the model would have received at that step. For a check-selection task, hold back later observations so the model has to choose the check. Keep `target`, final checks, later patches, and dataset disposition out of the prompt.
+Each [case record](cases.example.jsonl) gives the model the `input`: the task, terms, source declarations and signatures, what could be reused, and constraints such as preserving an existing axiom budget. For an evidence-review task, use the allowlist in `decision_prompt(record)` in [validate_template.py](validate_template.py). Mark each observation with its visibility at the decision point. The Genesis before/after audit is reviewer-only. For a check-selection task, hold back later observations so the model has to choose the check. Keep `target`, final checks, later patches, and dataset disposition out of the prompt.
 
 The supervised answer has a requested action, a short evidence-based justification, a patch or exact next check, and the scope of the claim. Save the executable check and the reviewer decision in the evidence record. Do not train on an unconstrained explanation of why two names look alike.
 

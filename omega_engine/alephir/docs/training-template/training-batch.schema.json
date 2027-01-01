@@ -218,6 +218,12 @@
         "observed": {
           "type": "string",
           "minLength": 1
+        },
+        "visibility": {
+          "enum": [
+            "available_at_decision",
+            "review_only"
+          ]
         }
       },
       "required": [
@@ -226,7 +232,8 @@
         "outcome",
         "command_or_check",
         "evidence",
-        "observed"
+        "observed",
+        "visibility"
       ],
       "additionalProperties": false
     },

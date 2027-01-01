@@ -3,7 +3,7 @@ import unittest
 
 from jsonschema import ValidationError
 
-from validate_template import Draft202012Validator, HERE, SCHEMA, VALIDATOR, validate_batch
+from validate_template import Draft202012Validator, HERE, SCHEMA, VALIDATOR, decision_prompt, validate_batch
 
 
 class TemplateTests(unittest.TestCase):
@@ -16,6 +16,11 @@ class TemplateTests(unittest.TestCase):
         validate_batch(self.blank, [])
         for record in self.examples:
             VALIDATOR.validate(record)
+
+    def test_prompt_excludes_post_decision_evidence(self):
+        prompt = decision_prompt(self.examples[0])
+        self.assertEqual(set(prompt), {"input", "observations"})
+        self.assertEqual([c["name"] for c in prompt["observations"]], ["archived Lean replay"])
 
     def test_empty_run_cannot_be_approved(self):
         self.blank["publication"]["state"] = "approved"

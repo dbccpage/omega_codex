@@ -16,6 +16,14 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def decision_prompt(record):
+    """Project only inputs and contemporaneous observations for evidence review."""
+    return {"input": record["input"], "observations": [
+        {"name": check["name"], "outcome": check["outcome"], "observed": check["observed"]}
+        for check in record["observations"] if check["visibility"] == "available_at_decision"
+    ]}
+
+
 def validate_batch(result, cases):
     VALIDATOR.validate(result)
     require(result["record_type"] == "results", "expected a results record")
