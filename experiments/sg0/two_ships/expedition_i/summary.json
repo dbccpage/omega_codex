@@ -1,6 +1,14 @@
 {
   "authority_effect": "None",
   "calls": 20,
+  "host_checked_outcomes": {
+    "fail": 2,
+    "fail_rounds": [
+      "TR-011",
+      "TR-015"
+    ],
+    "pass": 9
+  },
   "host_statuses": {
     "checked": 11,
     "not_run": 1,
@@ -10,9 +18,14 @@
   "known_completion_tokens": 162758,
   "known_cost_usd": "0.0331748502",
   "known_prompt_tokens": 21263,
-  "limitations": [],
+  "limitations": [
+    "No separate frontier model ID was supplied: every call records model_requested and model_served as deepseek/deepseek-v4.1-flash-1214 via openrouter (usage.json), so cross-examination rounds are independent in demand and prompt only, not in provider or model identity.",
+    "TR-003 returned a malformed response ({\"type\":\"json_object\"}); it has no check payload, no host verification, and its cost is unknown (recorded null, not zero).",
+    "A host status of 'checked' covers only the finite check payload and scope recorded in that round's record.json; the prose statement beside it is not checked. Of the 11 checked rounds, 9 passed and 2 failed (TR-011, TR-015).",
+    "Host statuses are the run's recorded verification fields; the finite payloads are replayable with the pre-existing checker experiments/sg0/verify.py (run_check), which is not part of this change."
+  ],
   "missing_cost_records": 1,
-  "protocol_note": "All 20 calls used deepseek/deepseek-v4.1-flash-1214 because no separate frontier model ID was supplied; rounds TS-005, TS-010, TS-015, TS-020 retain their independent cross-examination assignments.",
+  "protocol_note": "All 20 calls used deepseek/deepseek-v4.1-flash-1214 because no separate frontier model ID was supplied; the five cross-examination rounds TR-004, TR-008, TR-012, TR-016 and TR-020 retain their independent cross-examination assignments, independent in demand and prompt only.",
   "rounds": [
     {
       "basin": "symbol_game",
