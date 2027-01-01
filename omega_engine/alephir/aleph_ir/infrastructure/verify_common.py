@@ -93,7 +93,16 @@ _KEYWORDS = frozenset({
 })
 
 
-_IDENT = r"[A-Za-z_][A-Za-z0-9_']*"
+# Lean 4.35 `isLetterLike` and `isSubScriptAlnum` (Init/Meta/Defs.lean).
+# λ, Π and Σ are notation, not letters, and stay excluded.
+_LETTERLIKE = (r"\u03b1-\u03ba\u03bc-\u03c9\u0391-\u039f\u03a1-\u03a2\u03a4-\u03a9"
+               r"\u03ca-\u03fb\u1f00-\u1ffe\u2100-\u214f\U0001d49c-\U0001d59f"
+               r"\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u017f")
+_SUBSCRIPT = r"\u2080-\u2089\u2090-\u209c\u1d62-\u1d6a\u2c7c"
+
+
+_IDENT = (rf"[A-Za-z_{_LETTERLIKE}]"
+          rf"[A-Za-z0-9_'!?{_LETTERLIKE}{_SUBSCRIPT}]*")
 
 
 _QUOTED = r"«[^»\s#;]+»"

@@ -1,0 +1,2495 @@
+{
+  "batch_id": "001",
+  "kind": "repair-run",
+  "memory_cap": {
+    "limit_bytes": 2147483648,
+    "cgroup": "/sys/fs/cgroup/memory/aleph_campaign"
+  },
+  "build": {
+    "status": "partial",
+    "built": 100,
+    "files": 102,
+    "modules": {
+      "AdmitCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 775274496
+      },
+      "AdmitImport": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 775454720
+      },
+      "AdmitInterpret": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 775655424
+      },
+      "AdmitReflect": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 775225344
+      },
+      "FrontierFiveQubitPerfectTensor": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 775376896
+      },
+      "AdsFiveQubitPerfectTensorTarget": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 775806976
+      },
+      "FrontierHappyMincut": {
+        "status": "OVER_2GB",
+        "exit": 1,
+        "oom_kills": 1,
+        "cgroup_peak_bytes": 2147483648,
+        "output_tail": "✖ [2/2] Building FrontierHappyMincut (30s)\ntrace: .> LEAN_PATH=/tmp/aleph_campaign_batch_001/.lake/build/lib/lean /tmp/lean-install/lean-4.35.0-linux/bin/lean /tmp/aleph_campaign_batch_001/FrontierHappyMincut.lean -o /tmp/aleph_campaign_batch_001/.lake/build/lib/lean/FrontierHappyMincut.olean -i /tmp/aleph_campaign_batch_001/.lake/build/lib/lean/FrontierHappyMincut.ilean -c /tmp/aleph_campaign_batch_001/.lake/build/ir/FrontierHappyMincut.c --setup /tmp/aleph_campaign_batch_001/.lake/build/ir/FrontierHappyMincut.setup.json --json\nerror: Lean exited with code 137\nSome required targets logged failures:\n- FrontierHappyMincut\nerror: build failed\n"
+      },
+      "AdsHappyEntropyMincutTarget": {
+        "status": "BLOCKED_DEPENDENCY",
+        "blocked_by": [
+          "FrontierHappyMincut"
+        ]
+      },
+      "FrontierLogicalReconstruction": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21442560
+      },
+      "AdsLogicalReconstructionTarget": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21348352
+      },
+      "Aleph.ContextualCongruence": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21495808
+      },
+      "Aleph.Contraction": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21401600
+      },
+      "Aleph.ExtremalQuotient": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21561344
+      },
+      "Aleph.SemanticQuotient": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21458944
+      },
+      "Aleph.LiftReceipt": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23339008
+      },
+      "Aleph.NormalForm": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21352448
+      },
+      "Aleph.PortGluing": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21512192
+      },
+      "Aleph.Spectrum": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21454848
+      },
+      "Aleph.Transport": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21303296
+      },
+      "Aleph.Counterexamples": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 25640960
+      },
+      "Aleph.TwoShipMemory": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21590016
+      },
+      "Aleph.WitnessRelation": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21475328
+      },
+      "Aleph.IRSource": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 29999104
+      },
+      "Aleph.AxiomAudit": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 30355456
+      },
+      "Aleph.Core.«1.0.Core»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21516288
+      },
+      "Aleph.Core.AlephCheckMain": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23789568
+      },
+      "Aleph.«0.0.0.0.0.MinusOne»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21630976
+      },
+      "Aleph.«0.3.3.2.2.CoupledBoundary»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21659648
+      },
+      "Aleph.Core.HistoricalMinusOne": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 25812992
+      },
+      "Aleph.Core.«0.1.PreGenesisBridge»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21880832
+      },
+      "Aleph.Core.«1.1.Aleph»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23867392
+      },
+      "Aleph.Core.«0.10.AlignmentObstruction»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 26116096
+      },
+      "Aleph.«0.0.0.0.1.Mark»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21749760
+      },
+      "Aleph.«0.0.0.0.2.Relation»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24272896
+      },
+      "Aleph.«0.0.0.0.3.MarkReports»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24145920
+      },
+      "Aleph.«0.0.0.0.4.FiberObstruction»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 26046464
+      },
+      "Aleph.«0.0.0.0.5.Refinement»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 27975680
+      },
+      "Aleph.«0.0.1.1.0.BooleanDifference»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23801856
+      },
+      "Aleph.«0.0.2.1.0.PrimitiveDifference»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23941120
+      },
+      "Aleph.«0.0.2.1.1.ZeroEquivalence»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 26124288
+      },
+      "Aleph.«0.4.4.0.2.AuthIncompleteness»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21700608
+      },
+      "AlephIR.KernelCongruence": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21594112
+      },
+      "Aleph.Core.«0.2.FoundationalEquivalences»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 30343168
+      },
+      "Aleph.Core.«0.3.TwoRulesObstructionAlgebra»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21979136
+      },
+      "Aleph.Core.«0.4.RepairMinimality»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22138880
+      },
+      "Aleph.Core.«0.5.LiftForgetUnderdetermination»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22061056
+      },
+      "Aleph.Core.«0.6.CutLawsAndResiduals»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 21884928
+      },
+      "Aleph.Core.«0.7.OperadAndLocalBounds»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22011904
+      },
+      "Aleph.Core.«0.8.ExecutableObstructionSearch»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24281088
+      },
+      "Aleph.Core.«0.9.HostBoundaryControls»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22274048
+      },
+      "Aleph.Core.«1.2.AlephIR»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24014848
+      },
+      "Aleph.Core.«1.3.ComponentBoundary»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22016000
+      },
+      "Aleph.Core.«1.4.Consolidation»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24494080
+      },
+      "Aleph.Core.«2.0.LocalCuts»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 26202112
+      },
+      "Aleph.Core.«1.5.FaithfulNormalization»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 28639232
+      },
+      "Aleph.Core.«1.6.DemandRelativeElimination»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22286336
+      },
+      "Aleph.Core.«1.7.ListedRecon»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24154112
+      },
+      "Aleph.Core.«1.8.CapacityGenerator»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 26656768
+      },
+      "Aleph.Core.«1.9.ErasureLedger»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 26488832
+      },
+      "Aleph.Core.«2.1.ContextualBounds»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24469504
+      },
+      "Aleph.Core.«2.2.Transport»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24346624
+      },
+      "Aleph.Core.«2.3.DefectCoupling»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 26640384
+      },
+      "Aleph.Core.«3.0.RepairBoundaries»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24313856
+      },
+      "Aleph.Core.«3.1.NormalFormCountermodels»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 28614656
+      },
+      "Aleph.Core.«3.2.RegressionControls»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 30785536
+      },
+      "Aleph.Core.«4.0.ConstructiveSynthesis»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24551424
+      },
+      "Aleph.Core.«5.4.SnSyntaxDescent»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24420352
+      },
+      "Aleph.Core.«5.5.CarrierAndMirror»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22446080
+      },
+      "Aleph.Core.«6.0.MssnAlgebraAndQuantum»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22626304
+      },
+      "Aleph.Core.«6.1.MssnTopologyAndSyntax»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22515712
+      },
+      "Aleph.Core.«7.0.GenesisGroundAndFibers»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22360064
+      },
+      "Aleph.«0.1.5.0.0.ReportCapacity»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24850432
+      },
+      "Aleph.«0.1.5.5.0.LiftSchedules»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 28856320
+      },
+      "Aleph.Core.«7.1.GenesisCapacityAndHorizon»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 33333248
+      },
+      "Aleph.Core.«7.2.GenesisGluingAndBell»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 24715264
+      },
+      "Aleph.Core.«7.3.GenesisAuthAndWdp»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 30855168
+      },
+      "Aleph.Core.«7.4.GenesisPrimitives»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22769664
+      },
+      "Aleph.Core.«8.1.CodaPrimitiveAxiomatics»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22958080
+      },
+      "Aleph.Discovery.Core": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22745088
+      },
+      "Aleph.Discovery.LpCochains": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22626304
+      },
+      "Aleph.Discovery.PrimitiveDifference": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22790144
+      },
+      "Aleph.Discovery.ProjectionObstruction.AuthorizationBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22728704
+      },
+      "Aleph.Discovery.ProjectionObstruction.CAQD.Core": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22581248
+      },
+      "Aleph.Discovery.ProjectionObstruction.Core": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22974464
+      },
+      "Aleph.Discovery.ProjectionObstruction.CurvedDerivation": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22614016
+      },
+      "Aleph.Discovery.ProjectionObstruction.CycleQuotient": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22945792
+      },
+      "Aleph.Discovery.ProjectionObstruction.DiscreteCoordinateL1": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22818816
+      },
+      "Aleph.Discovery.ProjectionObstruction.DiscreteLinearSystem": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22814720
+      },
+      "Aleph.Discovery.ProjectionObstruction.EvalAuthFactor": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22880256
+      },
+      "Aleph.«1.2.0.0.20.EmpiricalRepair»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22732800
+      },
+      "Aleph.Discovery.ProjectionObstruction.LinearCertificates": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22872064
+      },
+      "Aleph.Discovery.ProjectionObstruction.PrimeTriadRouter": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23273472
+      },
+      "Aleph.Discovery.ProjectionObstruction.ProjectionFactor": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22929408
+      },
+      "Aleph.Discovery.ProjectionObstruction.ProjectionFactor.Fibers.Core": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23044096
+      },
+      "Aleph.Discovery.ProjectionObstruction.ReggeBianchi": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22937600
+      },
+      "Aleph.Discovery.ProjectionObstruction.SU2Curvature": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23019520
+      },
+      "Aleph.Discovery.ProjectionObstruction.SchattenOrthogonal": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22949888
+      },
+      "Aleph.Discovery.ProjectionObstruction.SheafContextuality": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 22843392
+      },
+      "Aleph.Discovery.ProjectionObstruction.ShortTimeJets": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23056384
+      },
+      "Aleph.Discovery.ProjectionObstruction.StrictCompletion": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23101440
+      },
+      "Aleph.Discovery.ProjectionObstruction.TwoComplexes": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23027712
+      },
+      "Aleph.Discovery.ProjectionObstruction.TwoMarkCoboundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 23162880
+      }
+    }
+  },
+  "export": {
+    "status": "ran",
+    "exit": 0,
+    "oom_kills": 0,
+    "cgroup_peak_bytes": 2147483648,
+    "declarations": 15644,
+    "clusters_total": 1146,
+    "corpus_whole": false
+  },
+  "replay": {
+    "status": "ran",
+    "mode": "standalone",
+    "exit": 0,
+    "oom_kills": 0,
+    "cgroup_peak_bytes": 1558102016,
+    "imports": [
+      "AdmitCore",
+      "AdmitInterpret",
+      "AdsFiveQubitPerfectTensorTarget",
+      "AdsLogicalReconstructionTarget",
+      "Aleph.ContextualCongruence",
+      "Aleph.Contraction",
+      "Aleph.Core.HistoricalMinusOne",
+      "Aleph.Core.«0.1.PreGenesisBridge»",
+      "Aleph.Core.«0.10.AlignmentObstruction»",
+      "Aleph.Core.«0.2.FoundationalEquivalences»",
+      "Aleph.Core.«0.4.RepairMinimality»",
+      "Aleph.Core.«1.0.Core»",
+      "Aleph.Core.«1.1.Aleph»",
+      "Aleph.Core.«1.2.AlephIR»",
+      "Aleph.Core.«1.4.Consolidation»",
+      "Aleph.Core.«1.5.FaithfulNormalization»",
+      "Aleph.Core.«1.6.DemandRelativeElimination»",
+      "Aleph.Core.«1.7.ListedRecon»",
+      "Aleph.Core.«1.9.ErasureLedger»",
+      "Aleph.Core.«2.1.ContextualBounds»",
+      "Aleph.Core.«2.2.Transport»",
+      "Aleph.Core.«3.0.RepairBoundaries»",
+      "Aleph.Core.«3.1.NormalFormCountermodels»",
+      "Aleph.Core.«3.2.RegressionControls»",
+      "Aleph.Core.«4.0.ConstructiveSynthesis»",
+      "Aleph.Core.«5.4.SnSyntaxDescent»",
+      "Aleph.Core.«5.5.CarrierAndMirror»",
+      "Aleph.Core.«7.0.GenesisGroundAndFibers»",
+      "Aleph.Core.«7.1.GenesisCapacityAndHorizon»",
+      "Aleph.Core.«7.2.GenesisGluingAndBell»",
+      "Aleph.Core.«7.3.GenesisAuthAndWdp»",
+      "Aleph.Core.«7.4.GenesisPrimitives»",
+      "Aleph.Core.«8.1.CodaPrimitiveAxiomatics»",
+      "Aleph.Counterexamples",
+      "Aleph.Discovery.PrimitiveDifference",
+      "Aleph.Discovery.ProjectionObstruction.AuthorizationBoundary",
+      "Aleph.Discovery.ProjectionObstruction.CurvedDerivation",
+      "Aleph.Discovery.ProjectionObstruction.DiscreteCoordinateL1",
+      "Aleph.Discovery.ProjectionObstruction.SchattenOrthogonal",
+      "Aleph.Discovery.ProjectionObstruction.ShortTimeJets",
+      "Aleph.Discovery.ProjectionObstruction.StrictCompletion",
+      "Aleph.NormalForm",
+      "Aleph.PortGluing",
+      "Aleph.WitnessRelation",
+      "Aleph.«0.0.0.0.0.MinusOne»",
+      "Aleph.«0.0.0.0.1.Mark»",
+      "Aleph.«0.0.0.0.2.Relation»",
+      "Aleph.«0.0.0.0.3.MarkReports»",
+      "Aleph.«0.0.0.0.4.FiberObstruction»",
+      "Aleph.«0.0.1.1.0.BooleanDifference»",
+      "Aleph.«0.0.2.1.0.PrimitiveDifference»",
+      "Aleph.«0.0.2.1.1.ZeroEquivalence»",
+      "Aleph.«0.1.5.0.0.ReportCapacity»",
+      "Aleph.«0.1.5.5.0.LiftSchedules»",
+      "FrontierFiveQubitPerfectTensor",
+      "FrontierLogicalReconstruction"
+    ],
+    "engine_attempt": "unavailable: replay verifier group reached 2049 MiB resident and pushed the run past its 2048 MiB cap; it was killed. Raise the cap with --max-memory or ALEPH_IR_MAX_MEMORY, or lower --jobs"
+  },
+  "verification": {
+    "status": "complete",
+    "candidates": 206,
+    "checked": 206,
+    "promoted": 44,
+    "classes": {
+      "kernel-definitional": 37,
+      "unresolved": 162,
+      "exact-structural": 7
+    },
+    "outcomes": [
+      {
+        "request_id": "3ec8d8f2944489ebca67088dbaafb1819c0867966358ea6e153e574f9f6dbcdf",
+        "left": "Aleph.Capacity.fin_pigeonhole",
+        "right": "Aleph.Models.Genesis.Ch03.fin_pigeonhole",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "d1a899c95cbc13c7fb97a39c3c0ebc2f0b9819621d441e2aae57e8c97de3de9f",
+        "left": "Aleph.Capacity.fin_pigeonhole",
+        "right": "Aleph.ReportCapacity.fin_pigeonhole",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "5a2d2dd795018261830014fad04034d0630b778c343765b2936bde523a8273a1",
+        "left": "Aleph.Capacity.fin_pigeonhole",
+        "right": "MinusOneToTOE.Aleph.fin_pigeonhole",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "594a1d6404d684ee2992035dba669de92dbaa101a23d72b0a79df6d3a8491194",
+        "left": "Aleph.Models.CodaAxiomatics.GrammarBound.fin_collision_of_lt",
+        "right": "AlephCore.AlignmentObstruction.fin_pigeonhole_lt",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "aea58b496d1e4d0a73d0d2dc4e93ed4252bfc40852c4bcba180913faf9504534",
+        "left": "Aleph.Models.CodaAxiomatics.GrammarBound.fin_collision_of_lt",
+        "right": "Aleph.Models.CodaAxiomatics.GrammarBound.fin_pigeonhole_collision",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "a88f3bb5b7e92be7cb69edabfffeba1fd5793d3f706873c89ec5d3f09a06cfc0",
+        "left": "Aleph.Models.CodaAxiomatics.GrammarBound.fin_collision_of_lt",
+        "right": "Aleph.Models.CodaAxiomatics.GrammarBound.pigeonhole_resolution_limit",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "e8be9cbd2ccdb7e99bd35b94e01406d4e5f01cd93d08a14d1700f260a7a4eca6",
+        "left": "AlephCore.DifferentialAudit.legal_clause_necessary",
+        "right": "ClosureControls.legal_clause_alone_insufficient",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "a301fa8662bbedbf77a74b72434562422f362116638fd23644d8465955f30e83",
+        "left": "ProjectionObstruction.OperatorNorm.SpectralProfile.foldr_scale",
+        "right": "ProjectionObstruction.GaugeRigidity.list_weighted_sum_uniform",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "a7291ac142715c91cab4bd7e1da430bb6f755b0a77a09d75c1ff243c3d506e08",
+        "left": "AlephCore.Dual.Words.loss",
+        "right": "MinusOneToTOE.LiftForgetAndCohomology.lf_loss",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "7108393a1aa2b5f8dd5e3fef843160ce32e31c92388f4b09ec4524893009f553",
+        "left": "AlephCore.FaithfulNormalization.mergeable_empty_family_not_total",
+        "right": "ClosureControls.empty_family_not_total",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "c4396de27f9b2e5a5b9f2a80cceee38318dc415ce79b182f255d00b9b9e2e4f4",
+        "left": "FrontierLogicalReconstruction.two_qubit_erasure_detectable_all_105",
+        "right": "contract.ads_logical_reconstruction_target.«FrontierLogicalReconstruction.two_qubit_erasure_detectable_all_105»",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "a15e3b51f456533c5ba33cb6375631e99324ca53efd7e13dd0ecbebf279c7f04",
+        "left": "FrontierLogicalReconstruction.no_pair_supports_any_nontrivial_logical_class",
+        "right": "contract.ads_logical_reconstruction_target.«FrontierLogicalReconstruction.no_pair_supports_any_nontrivial_logical_class»",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "65e3b54e19fff1d6d353d84e26900562f9ec52ce3840a23004bb8b47f9f3035a",
+        "left": "FrontierFiveQubitPerfectTensor.all_twenty_3_3_bipartitions_maximal_entropy",
+        "right": "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.all_twenty_3_3_bipartitions_maximal_entropy»",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "7a7154bb08592d102e9138a829d56d349fe6a18d810f599ea3e899cc2ad26561",
+        "left": "Aleph.Models.Genesis.Ch02.no_decoder_of_collision",
+        "right": "AlephCore.Kernel.twoReports",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "e95e4663b9fd2d184f1a115041510836ef82c59e9188712e711e57f9f968df8e",
+        "left": "Aleph.CarrierCut.no_witness_on_subsingleton",
+        "right": "Aleph.Models.Boundaries.CarrierBoundary.no_witness_on_subsingleton",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "b47dd62bb067f423e88be2c4418a43ba14e7eb67d7ce2f4d24c49b74e8585db5",
+        "left": "Aleph.Foundation.local_records_do_not_determine_incidence",
+        "right": "Aleph.Counterexamples.c01_local_records_not_composition",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "75fafacb6ebce114be4f9046044b2a622f865b8212885148b54b2d28aa059fc6",
+        "left": "FrontierFiveQubitPerfectTensor.five_qubit_logical_minimum_weight_3",
+        "right": "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.five_qubit_logical_minimum_weight_3»",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "516ac9ac548a8f4b280a8025ef58d01fc5509c040b2f1b2733070fa9129990af",
+        "left": "Aleph.CarrierCut.irrefl_witness_ne",
+        "right": "Aleph.Models.Boundaries.CarrierBoundary.irrefl_witness_ne",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "bd40b362f4544ded12c82f9364b6adee5e399151c1efb2db7b2b448a0a7adcc4",
+        "left": "FrontierFiveQubitPerfectTensor.choi_perfect_tensor_weight_distribution",
+        "right": "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.choi_perfect_tensor_weight_distribution»",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "f9db4f74c7118281d4f39a34d380640db8f51d63ed684032bb3df6f3bb9b0d86",
+        "left": "Aleph.Models.Genesis.Ch01.selfdiff_consistent",
+        "right": "MinusOneToTOE.PrimitiveDifference.selfdiff_consistent",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "be559e3e326bc0c6eb607b22f2011522bf1832a25e06a1a115efb00cda394a83",
+        "left": "FrontierLogicalReconstruction.every_triple_reconstructs_all_three_logical_classes",
+        "right": "contract.ads_logical_reconstruction_target.«FrontierLogicalReconstruction.every_triple_reconstructs_all_three_logical_classes»",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "e73a25108d28eb4e1d8ac41830f3b0443e0deb97e789c3f58647392fdf5fe532",
+        "left": "AlephCore.Dual.Cycle.ir1_does_not_determine_ir2",
+        "right": "AlephCore.IR.ir1_strictly_weaker_than_ir2",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "8b5bdb3385e8951a90e2a8887c09d6fabf77ede0ae27c13fde76fb5fcf132c03",
+        "left": "FrontierFiveQubitPerfectTensor.choi_generators_commute_and_group_order_64",
+        "right": "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.choi_generators_commute_and_group_order_64»",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "d85fd5428c94208866563dcd39ee2346dee04bf7a0be65290b272710ec30951c",
+        "left": "Aleph.CarrierCut.swap_invariant_classifier_agrees",
+        "right": "Aleph.Models.Boundaries.CarrierBoundary.swapInvariant_classifier_cannot_separate",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "67ae78aecbf2eedff5bc9bba5f1b0d01dd368fc4c68da130de0eef8777f4ea32",
+        "left": "Aleph.BooleanDifference.difference_correct",
+        "right": "Aleph.BooleanDifference.rung_distinguishability",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "ca54db05b680c621c4ff595a50603825dd61a244202e0d117c3f26a8a41d986d",
+        "left": "ProjectionObstruction.Presheaf.StrictCompletion.chain_law",
+        "right": "ProjectionObstruction.Presheaf.StrictCompletion.comp_law",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "48822f302243dc0deb77bebb9aee232b8b9edea6d276b85752b58816796fcbd4",
+        "left": "ProjectionObstruction.Presheaf.StrictCompletion.id_law",
+        "right": "ProjectionObstruction.Presheaf.StrictCompletion.identity",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "a7ec9de13e5a3e67d0b3e3162074272511fc2fc008ab95a14f0008b65b2dc7f5",
+        "left": "Aleph.LiftSchedules.eliminate_floor",
+        "right": "Aleph.LiftSchedules.cost0_cannot_win",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "90b8cdaf0214ab90f06b44e44128ad4529a4afda0247dd9dff71f230a3a871fa",
+        "left": "Aleph.Models.SnPresentation.old_image_base'",
+        "right": "Aleph.Models.SnPresentation.old_image_base",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "99a9bb5f8e2cbca7070749ad5efcf928935c2ccf3a601db37c2e16bdc953512e",
+        "left": "AlephCore.DifferentialAudit.Gate.sound",
+        "right": "AlephCore.DifferentialAudit.gate_no_false_acceptance",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "28f0fd77b573eb63108e787fe9f838898f9e8706a6a939af6d2524578d8bb98b",
+        "left": "Aleph.Models.CodaAxiomatics.GrammarBound.grammar_bound",
+        "right": "Aleph.Models.CodaAxiomatics.GrammarBound.grammar_cardinality_bound",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "e800c5505831eead9d127c7c214da327917ddbf245c602bf24fc440f5da1e5d1",
+        "left": "Aleph.Obstruction.recoverable_iff_fiberConstant",
+        "right": "Aleph.Obstruction.recoverable_iff_fiber_constant",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "57011c79ba660adecd62505ec9a960166a61bb8b33d3ac3acb9fa5202158d96e",
+        "left": "Aleph.Algebra.V",
+        "right": "Aleph.IR.Pred",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "9eeadc7bb3379e9aa46980c8544c6256a0e34bb935d090e42750b1c1d1b81b6e",
+        "left": "Aleph.Algebra.V",
+        "right": "Aleph.Comparison.Walk",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "c489d0f38a343d3e4292c262151864dd9f2e87b6a5a0a2d644091a2f4ecad60e",
+        "left": "Aleph.Algebra.V",
+        "right": "Aleph.Erasure.AntiAdmission.Ledger",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b5be0686ec05c48338df869dd0d46e15d0147379107bb4813ebe5e5c121944aa",
+        "left": "Aleph.Algebra.V",
+        "right": "Aleph.Erasure.AntiAdmission.Spec",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e26fdab3d7f5957f49593965cce89d613ff666cb931799198647018d8c2fb88a",
+        "left": "Aleph.Algebra.V",
+        "right": "Aleph.Erasure.AntiAdmission.Event",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "da6c03eff6dea77a55f13a4222b9c5706d2e38cfc9381418f00d40707e70678a",
+        "left": "Aleph.Algebra.V",
+        "right": "Aleph.Erasure.AntiAdmission.Outcome",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "a95f348ae0bd142e4e30d385f813c3b66c38c6f0207a40fb7f75dbd540d41891",
+        "left": "Aleph.Algebra.V",
+        "right": "Historical.MissingPrimitive.Port",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "6fddc96e542887d751e3254693f15f409a81dce090bd460dfd1bab2e3cf7a37a",
+        "left": "Aleph.Algebra.V",
+        "right": "AlephCore.Dual.Words.Term",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "23531cc401297a936d0b0f4e2db68fbf0f171c8cf9ca1e87279b64b429980673",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.number",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "140abd2d9b14818d449debb40ba3e6ec3ae9d99c10eefccabdcc1f8b5eee0714",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.category",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "9fb0188db351662e288126bafc3d7ad2eb08e4f1ba30d0978e4911aa69ba6a8c",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.container",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "bea2c53bf663187a92dc08b4eec930326ff75bfb5248797afb93afbe893d3fe4",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.difference",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "2fa2dedaf79d3c315cb6891044973dbcf3a08e4ba73e5cb82af34e490e8d119b",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.identity",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "f4747136b0946a62c877684b15c01f4928ae068fd24565351d7444fe19e75489",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.object",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "266f9dce32c554258803b8e55ee98cbadc41bed2392b0d21b963a8fddac8809e",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.relation",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "86173650fa3cbdb3dfb77e0dad6b120f2f477d1524b57dc0c264c6637b45414a",
+        "left": "AlephCore.Fence.Refused.name",
+        "right": "AlephCore.Fence.Refused.set",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "dc92374472d9d0d9d5237b7e33cf2b0006b1bdce9dd0d393854ce20ce6363290",
+        "left": "Aleph.Foundation.Glue",
+        "right": "Aleph.Models.Genesis.Ch05.Arrow",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "ba2614923b13e65ec0ba1ccec9503fbf13f88578b8a3f5f36848a1dadfea9c40",
+        "left": "Aleph.Foundation.Glue",
+        "right": "Aleph.Erasure.Rules",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "3e4a8b1ae19bd91227fa90305941cf978dcb238ec3f1b0c9098c7c94ecd75244",
+        "left": "Aleph.Foundation.Glue",
+        "right": "Aleph.Models.CodaAxiomatics.ConstructorIncrement.RawSystem",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "d3d1139cea8827659779dc9bb1f308d59a06a205545e918a69fd012cbd79a264",
+        "left": "Aleph.Foundation.Glue",
+        "right": "Aleph.Foundation.Rec",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b91553a00b63761318ee787fcf9b0862d2fb065c2bafb9240f9bd4a4e6a9e5bf",
+        "left": "Aleph.Foundation.Glue",
+        "right": "MinusOneToTOE.Aleph.Rules",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "668c19fa4fcf8fe8f34303f5aa88a19e4c1bbda39ca96d55cd3488a130a1db73",
+        "left": "Aleph.Foundation.Glue",
+        "right": "Aleph.Foundation.Port",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "0a6edc2808fe03f4e8d7c3ac9187eca14670e2dc12a3a13172add74dc28e11e8",
+        "left": "Aleph.Foundation.Glue",
+        "right": "MinusOneToTOE.PrimitiveDifference.DiffObs",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "69feb9aafd97fe510bdcbe26ac3384e0f35ad28933fd523af569a2d5a8e7d75b",
+        "left": "Aleph.Foundation.Glue",
+        "right": "Aleph.Models.Woland.DepthReport",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "74b9b763f3aad9a8e2f83c32e0d4d3cf9a8b3e48e34ebaeff55aa4e4b9c6e2c5",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "Aleph.Finite.fact",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b5e2c8b2f781ede7423f40fd83fbe9a621dd5980da8a2c6b8131cd0d09f9f790",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "ProjectionObstruction.Factorization.secondOrderCommutatorFactor",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "54b036555f48f85bef4bd828334755bb2eab4ba63b4aa1c995e40e6b4816573c",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "ProjectionObstruction.Factorization.firstOrderCommutatorFactor",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "1462d4c3dd91eeb285cbceacf5fbafcd150eedb05f0d81357f14e42d6e58e390",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "ProjectionObstruction.Factorization.remainderFactor",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "2a800e2b9f44cc7b1a4478b99b8aa3946d2c44aa13e75d9aa7a4d56e95be5bba",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "ProjectionObstruction.Factorization.factorial",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "c0dcd7bbd5f857585861a0b36f780a1789efefe5f36b436da69514c5c6f41010",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "Aleph.Models.Genesis.Ch03.carrierCard",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "c3f8dc0519a20035863861273aed455ac40ad19484386f5b4a67f12926d6a5f8",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "Aleph.LiftSchedules.UofS",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "5932a04b468ec9369522082af1f07e6af861a125330f8b0a076be4872fff5dcd",
+        "left": "Aleph.LiftSchedules.pow2",
+        "right": "Aleph.Models.Genesis.Ch03.baseCard",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "316a925dd843cd7ade89470ac7525d96f0f1ae0ae84d786db74cf3c26ff111e3",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "Aleph.Symmetry.Directed",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e646664946bb7ea8d243e2574e8854f90c9e9aa2f3c04f42c26a8e8990ab42ae",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "Aleph.Symmetry.Apart",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "ba54fe050319634c10f199007fdc1ac741794f0cfc53f785ad197e7f3d4b9258",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "Aleph.CarrierCut.D2",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "63e4d3f926bd767299e738cd5736f41303de55d0194c8dc6dd0699aacfe2ddf8",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "Aleph.CarrierCut.S2",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "9a92af8d6fc5191ebd604d7958598f6bf63c872dd76ad45d70ab85891e507e07",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "Aleph.BooleanDifference.S2",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "fa43e6d0a3de8d1eede5c8fefb4ff6731338e43dbd48a78890989461eee2de74",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "Aleph.Relation.directed",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e1b1b446b6358daad5ccc6dd6de80d459f1ef88644d5389df7654ca36b6c48b0",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "Aleph.Models.Genesis.Ch01.D2",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b9a33b7cfb2860fab8c893dba7f235d4ea0cbb379d66f0431d6655968b9b5768",
+        "left": "OmegaCodex.PrimitiveDifference.S2",
+        "right": "AlephCore.DifferentialAudit.edgeDir",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "ccc04723c114a9a26c7d9279d777c7d4a694d8d62fc6ba067bc1a6a331539413",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "Aleph.BooleanDifference.counterpart",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "bfdd85210271bd8b39f01888bd11cc8b89dca8bb96f385854e6eaf8bb68134bf",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "AlephCore.RepairMinimality.identityDemand",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b51fba500a4491ca55019ef97f6e8a6b3557582da0ced932c793510d72848b1c",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "ProjectionObstruction.Factorization.validNeg",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "6759a40415e833db061f3aa16bd37016faa089ca760f68813348a5ea82e15765",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "Aleph.Models.Cosmos.silentReport",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "f9b7676a048bc04c16f899d4d9998e21a4026764e65b2721e41c103df4fef202",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "AlephCore.RepairMinimality.collapsed",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "4e86e95d5bd39874f694928286e26ce23ef5519b3aa00303c9024ff636781e3e",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "ProjectionObstruction.Factorization.pPos",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "be781ecc0ff98e0e03afc13d770ec97b65e56af12cc2f93b8f8c88adabf3becc",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "ProjectionObstruction.Factorization.validPos",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e297190b76f3057f3fb2a5076a1359d83522b98764c515d161379da2926ff138",
+        "left": "OmegaCodex.PrimitiveDifference.counterpart",
+        "right": "AlephCore.FoundationalEquivalences.finiteCollapsedReport",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "0c8419c6b878f8ae2b10e1dd242918fe11d8caaefcddd26035584952aee34ba3",
+        "left": "Aleph.Relation.On",
+        "right": "AlephCore.Kernel.On",
+        "class": "exact-structural",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "b3d968ef3e166aecc35f48e07132ca21ca48f14847553e63f8a0f3b3de5ca95a",
+        "left": "Aleph.Relation.On",
+        "right": "Aleph.Ground.ZeroRelation",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "d89c8c1e5eacd225bad3837f7a1189cd4cf2a2f558c8e5708893d5ac0e3199bb",
+        "left": "Aleph.Relation.On",
+        "right": "Aleph.MinusOne.Port",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "94408be3dc942553594bd0fa72ec7755e8271945c125b340bbb3b7940b4b118d",
+        "left": "Aleph.Relation.On",
+        "right": "MinusOneToTOE.MinusOne.Port",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "53918845eae48f2b7905f4a88b2daf637668d4be52258796b6d7f693ab26ba8c",
+        "left": "Aleph.Relation.On",
+        "right": "MinusOneToTOE.MinusOne.PartialIncidence",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "c5f0727ee86c08c8cd6d1c7b3fca9d4393e117dce5293a427cf8e4b3c8c4f983",
+        "left": "Aleph.Relation.On",
+        "right": "Aleph.MinusOne.BitTok",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "a3b4fe1b03dc990969e9e3808bac3241b0926dd601a57153ee6572431db98d69",
+        "left": "Aleph.Relation.On",
+        "right": "ProjectionObstruction.Curvature.QuadRestrictionOpCore",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "a380bd90cedef26674ec2acbdd4ff7e871313e09f8ad4e0b83cdd4e666c8c05f",
+        "left": "Aleph.Relation.On",
+        "right": "AlephCore.Kernel.Witnessed",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "bac9019409d23c1e5f10d32f4fb311cbf01d8726843146fc6bb26d0f83079436",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "AlephCore.Kernel.IsApart",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "11be16e7a9b0d00dd7e518774e4b2a0bae5cbbc86ea196f8934a07923fb7da08",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "AlephCore.PreGenesis.Irrefl",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "f901c33a2cedd102c61c3c26df00bd9bdad3ff5f4848bc905f4fbd778e506118",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "MinusOneToTOE.PrimitiveDifference.Cotrans",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "eeda4d9c7394cad8556d161e3d4feb260d16ca3dccfaf8de0953a6cd97257975",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "AlephCore.DifferentialAudit.Cotrans",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "92f8500259fceebe019c36c1f7df0e19da5be5c41dce96364bc638e78a26e9b1",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "MinusOneToTOE.PrimitiveDifference.Irrefl",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "c9f1e488c95172c10bda16127f88f82579254902b9f34329b6d9de66ca8b8a18",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "Aleph.Foundation.Confluent",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "36b5d8c0f3a97482913e5e3c9de7a1cca11f7809af50e0134f7c14ffa340ab40",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "Aleph.Models.Genesis.Ch01.Irrefl",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b378cb1fef745382e17d37c416dadc9a53c7fe905fa78118209400d15d8754d6",
+        "left": "Aleph.Models.GenesisPrimitives.Apartness.IsApart",
+        "right": "Aleph.Foundation.LocallyConfluent",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "1b135b566c79938b46685a6c48310d718bf833684f8041bbc97af73b92fe035d",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "AlephCore.Kernel.Report",
+        "class": "exact-structural",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "4910dcaee513902676ce2d511d39ab81a67bf901f99fcb431340d72a2bb64f76",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "Aleph.Report.Report",
+        "class": "kernel-definitional",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "b7615b315a145f260e77e2b963c6977128ffc6d311cb2c21c3f48ace616a5136",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "Aleph.Report.Demand",
+        "class": "exact-structural",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "0e54dda37983ce2de6c88bfae6ccba43f35f8b5b77323d435446867e0d173377",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "Aleph.Ground.Difference",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b3a6a68274e12c26ce5465602f9838441611ca709db29ff053401dfac76698b8",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "Aleph.Report.Admission",
+        "class": "exact-structural",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "8478150371d1e9fa2378b18a7b03857062a3a308c5b967f8af8da4d2a69f2cae",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "ObstructionCore.DifferenceKernel",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "5c5403da56b218304fb3b5c308d21b89098e78b6c450de5ade716fae2f4c0098",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "ObstructionCore.PrimitiveDifference",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b6c882a915d4688e85589596cca26fe1ee51b2e60cc604bfab581f033fe31499",
+        "left": "AlephCore.Kernel.Demand",
+        "right": "Aleph.ZeroEquivalence.Kernel",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b99fb449f36a204eb190466e8f07b4405a188dc02230af47d83f2e402051d0f5",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO02",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "7e45701cc19f3a3b127b88d9d3c664a9fc02511bdc4f1189baa0ad04320a7f19",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO03",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "3ba3eb58532f8ba7ef59ea746b34319d56fe35bfba2225655b66c4798fca23f9",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO04",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "bd236299065674a6c60e46d2736e0f9bc7ae19fde6d06a9404c11097efa68b5e",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO05",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "b4629ddb52d7e42fa38245fb44c29f166e8f34f50a4687633bccd86f102770e5",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.glyphSpellingBridge",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "2ab51bd979943fd2d0e7f460713ebf3f1332a54a28a13cbe2e4320580c5afe35",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.owe05",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "6b5866e6bc5f8389962e8cd494104b832c99812154c16278df799572aa9071cd",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.owe06Window",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "fbaa51a556291acb9c27bc88ca57a5fd556037c496629c4fec1efe0f55d85486",
+        "left": "Aleph.Models.Genesis.Ch08.FrontierId.genWdpO01",
+        "right": "Aleph.Models.Genesis.Ch08.FrontierId.owe350",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "0a14a9a3f16330b7badd3642c4385a388e38304e45ff8e4ad41271171b736b08",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.totality",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "036fc10dc2ce81d0f341cb1b712f8379893d0b76fa1f6e2eccee3922adcea3aa",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.alephMark",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "82f8bc6ca23f79f45473bb24963558df6ab32d7f1725bb31fafbb1638c264bb9",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.directedOnBool",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "6081d0584324b7e7a94465fa0d3790802fb61581c36002244989d133c4c33cfd",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.emptyCarrier",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "4c019735adfe8cc2570c031f920f5c3ff5833602d8245f8de3ea644022905f63",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.fieldlessCarrier",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e7726631fce7ab79049c932d97eb582150a04787dceac08339eef52a0fe25af1",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.singleton",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "7d3b4dca75b0bb5cb2155938db15b7fbec248d136aae5e069d501b2a9f3e50a8",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.state",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e77ecb865953b844eaa21f170caf8c85b1ea913bc2a92cba784e286f747d3016",
+        "left": "AlephCore.Fence.Encoding.numeralOne",
+        "right": "AlephCore.Fence.Encoding.substance",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "3acd5a615aae78fea8b47495fbe05f524b3c986f70089be892f929e5fd4a9774",
+        "left": "Aleph.Algebra.cap",
+        "right": "ProjectionObstruction.Factorization.rising",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "3c6fc92e19dc55833e2aa57e62ea1eddf0ab978be5cf761773cafccdbb2dadc9",
+        "left": "Aleph.Algebra.cap",
+        "right": "Aleph.Chains.lengthCode",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "2d8dbad4e442bdd0ed8b93d87c42ebb69115ee5a127a590de0a1cd5e740338fc",
+        "left": "Aleph.Algebra.cap",
+        "right": "Aleph.Chains.badTable",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "1b6a0cfd854d9982efb50947b516930f9e8ceb7538830f90ca31924b042e81db",
+        "left": "Aleph.Algebra.cap",
+        "right": "Aleph.Chains.right",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "09b32c991a0ad623231a0473b8a0791ed1459559b0a1a84cd331645acbca56c6",
+        "left": "Aleph.Algebra.cap",
+        "right": "Aleph.Chains.width",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "6b89eb106a9674ece142c0ab93a249e43e70dc7128d8f95434f9a8fb9e678c62",
+        "left": "Aleph.Algebra.cap",
+        "right": "FrontierFiveQubitPerfectTensor.popCount",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e73b9a4b351180599874041a0384a36a23cf73d041540283cf014458a0f1d573",
+        "left": "Aleph.Algebra.cap",
+        "right": "Aleph.Models.CodaAxiomatics.GrammarBound.fin_pred_val",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "ccab65c5e8d7493368ca860d6f76078a300a84ff9315f763871721a4a6bda159",
+        "left": "Aleph.Algebra.cap",
+        "right": "Aleph.Models.Genesis.Ch08.chooseNat",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "4cb78d6ce4fb464dcde0f1c9ef8b0166ff91c5c64eef86993a01792e7bd6331d",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.assertedWit",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "ac046cc1c6b13bdca28fb4fde549f4f8df072b369e16fd1867f32b2c852c4f44",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.budgetMove",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "917099ef50d2d23f7aafa99b2f613254021b93be89997c67c1e39a6782182b61",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.colOk",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "c7b85d3528f2de5439b3dd97fb96ac71d915669caf9ab8abd10881bd2d3a5392",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.freshOcc",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "d2fa567d871f7357c47526ada42ab9ad756a58b9cc161a46d18cdf7df3a0e9ce",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.licenseMove",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "9139d64917faacf21036065c5ee40ddfaf4ee390306cc38b96ebd95bc59edc7a",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.obstRefuse",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "3b2a07e69a4ac856b16c236917446e05872e987993bbcfb8a25d242bfc194cc2",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.preObservational",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "f79509b469bea5a84e04d4ec8662676cb8868cf53d905ea8c6c5b3ad13b3fbb9",
+        "left": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.activeHalt",
+        "right": "Aleph.Models.GenesisPrimitives.TransitionAndTrace.GuardKind.refineOk",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "a926c9987da9b8af795396f853074d1dee2963b7ed5a84d3de10825c28e69e5a",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.dependencyMissing",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "77f3630d19a69e3092a96729f54121030637d12b802dcc834dbdbfc986c343e4",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.mustWithdrawFirst",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "891f87b8d6810d85a889905e4651cd58c14dbbb6bd4c4b2752d7c40a1682ec3e",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.notWithdrawn",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "1d83d30539e3b2ad5a3a06fac0f7d31b2c649cf69904ed043dba508e499ba732",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.alreadyProhibited",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "f7ec5f7c93022abb6c1d071019d19b24791defca8ad603d3a33d82665ff7a17f",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.dependentStillAdmitted",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "119455ca9412b9cfe87e6f7d4c1a1b6e02e02b6b7c7b1c207c7ef82f585e5952",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.notAbsent",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "41f4657f1d87f960f4518f533f36d9ac25f45ceb4ac26c3cf40225d6e64e1681",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.notAdmitted",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "61cecb4ac280db2aae14d16d022f18e3f67d91d8ae31521749bbcc45aa6ccc17",
+        "left": "Aleph.Erasure.AntiAdmission.Refusal.prohibitedGlyph",
+        "right": "Aleph.Erasure.AntiAdmission.Refusal.protectedGlyph",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "5cf0d18a0f978b68424804da5f3394426da73091c463427ee0561512c7016faf",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.refineCol",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "4c3f7fc4848391b3249dd73ac33450751761dbd262024607aea13a82790bf732",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.setBudget",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "03126934bd49c9238d98a0118023522c1dbe6e71ee5ba242b177e2503857661f",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.admitOcc",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "69c269b7046f8a91a3ab6331dd004d1531692e190c4a6b85818852434fe92b9d",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.admitWit",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "22b5af18f084a9023104709d30810c371090fd8e9f5613c21ba33b9a0f0fd919",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.declareObs",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "7c7b990df1f41929f2c6a69f91658e0f6bb24c3aff0507d655139a72ad947c31",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.halt",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "bb61f80e1061935fa33162cea4e3424e53c17a0cda469e2f140351b490f1d9f5",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.protect",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "9050e6d0ea0ef4592c48cff67a684e2ddf277dde87830ffbcf652dcee4e05ba2",
+        "left": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.addCol",
+        "right": "Aleph.Models.GenesisPrimitives.ControllerCategory.KindDesc.refuse",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "f175d2cb2664f8f196a7013fc16fef91cbdaf1af037ff7e4f31100a673db033e",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual02",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "624cd652055e3db0ecb9777e9ec7b63dc9119161320d27b16e18d5fb759bc9ce",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual12",
+        "class": "exact-structural",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "cae66ff4373cab3b39cf148861323ffdf4f2acfd90795a83f1374ca870ac0429",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_01",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "4488d73dde7331e5c0cac5696b50a39160aeb5c0631603705e59e87232792e8a",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_02",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "2bef21294fae4e2becfa9e32a553e1868643f6def42759b483ddf71ac72999df",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_d0_12",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "238f71dacc7f464022bbdde831b6ea702ede83d122f71e64fe0a044058cbc947",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "AlephCore.Transport.ordinary",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "3a71ebf8dd2127b51e4c3f3e711fecc97cfff6d85f403e162a1b5771bb94d04d",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "AlephCore.ContextualBounds.skew",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "5636fc7452aedd69607f7137c28f8773199226b590833071a3bf113f9d82d638",
+        "left": "Aleph.Models.CodaAxiomatics.TriangleReplay.l000_triangle_residual01",
+        "right": "AlephCore.Transport.signed",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "1e1e34d3c2bb9134981c1e8eed36a8a8fdd6d959643e48281acbab30248d229b",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.closure",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "1337a8b333a9c6cee338bc0169c87089bfe7847aac18de3004d09e6c0453d3f8",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.defect",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "f59a47752226886566590f5d0af5f77f8da2725267cbb60d339cb5a2f58f1e40",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.local_state",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "afd71af3c768ebad56023844eb9d8eb2ca0279350d782f0a2fe765551dad5c34",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.maps",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "0981ea1f4ceb448ca2fe8e66d962166ffb383b076a0e489fa1c553ef9c73ae88",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.residual",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "41348e969492675b8491ffac717bc9c6adaabac263dbf3bfa8dbbd76183d20cd",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.reversal",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "6847e5c65adf75595dc29dc1119e95d162c6ee0d14caaab1d216c48f170ccf67",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.support",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "ca1bccb4ac779d21e6d3f4485cbdd544f3a1f79c8987e2492247bf9787cedc8f",
+        "left": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.carrier",
+        "right": "Aleph.Models.GenesisPrimitives.ObserverInventory.ObserverSlot.terminal",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "2530ced9c178bceec544691fdb6aad548a7dd5e3e6629967364da57d9c688f9a",
+        "left": "Aleph.PreMark.Read",
+        "right": "MinusOneToTOE.SubMinusOne.Read",
+        "class": "exact-structural",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "9c28e45fcc9b6ef05b9e4df65496d6bdb19ad04a49bbd91a11cbecfa7f7cbb66",
+        "left": "Aleph.PreMark.Read",
+        "right": "AlephCore.DifferentialAudit.Read",
+        "class": "exact-structural",
+        "checked": true,
+        "edge_promoted": true
+      },
+      {
+        "request_id": "45e52bfd1eeb95229293fdfc1031e17370361b5458c32ca88513116415103761",
+        "left": "Aleph.PreMark.Read",
+        "right": "Aleph.IR.Demand",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "5de0586be21ea9686072bec56de37f3e7ec0d7bef29ea040f5d2866fd270c7b2",
+        "left": "Aleph.PreMark.Read",
+        "right": "AlephCore.FaithfulNormalization.HetDemands",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "56399cff734f52d1a22135cd7da8f17c9f7fb038b8e48a6c1238e1ff97b1e967",
+        "left": "Aleph.PreMark.Read",
+        "right": "Aleph.PreMark.NatReader",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e63bb535b1be3021c1da3075f063619157f6561c2fe855f3aa96065279fab542",
+        "left": "Aleph.PreMark.Read",
+        "right": "Aleph.Models.CodaAxiomatics.ObserverFamilyPoset.l000_Observer",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "5136bbd16cd487366dacb4ed3f86431cd5efb62b0ec41adea6fcb80f09b9be40",
+        "left": "Aleph.PreMark.Read",
+        "right": "MinusOneToTOE.Aleph.Stage",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "3d6ddadb3ba105c9826c00257ed9ce3ec0e49c65c73ac2722e5422266b0988ff",
+        "left": "Aleph.PreMark.Read",
+        "right": "Aleph.PreMark.YonedaReaderEquivSlot",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "7536611b2eeb31463c0ba60d656c49c4a01231e64b3d6256c70a68f726577ed3",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitCore.regime3",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "bb5b14854ac72af57cf716f61677988c99c2c518e5dc4cf4f05a978617256fc5",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitInterpret.twoPoint",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "50c2d15f2d660bba122b73d73164359ea839d1cad4ab1734bb54e06478ebf59b",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitCore.regime1",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "2191ca41457f6a74316a1a77ffd069ecbad95ec80a684fc2f89fa7a253c29506",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitInterpret.tp1",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "8620f430ec045e2642a822dd553d7ba4c7ba9db704b2119c6897d03eee92f05f",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitCore.nullary",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e84aec78c521e01cd48c95677aae588246b637834f1b6d3112a9e1c60f7740fc",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitCore.regime2",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "ca354971bca3d4f140b303c9144214f4a0b0ee2f667b8fac95482874714eeea3",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitCore.forwardCut",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "4410895abb936d89e6c1d0f91e6ecfcdbf8a6ec9a4c5de74751aebd6c6fe246b",
+        "left": "AdmitCore.Regime.empty",
+        "right": "AdmitCore.twoData",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "48fa933b309b7c1e2c8378a5ca1667102d5fcfbbfc946ac3a19b4ffe5b1160f8",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.RefusedReach",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "84c59900ff1797c57a84a819ef554f5c9a058cf57f0d62b241144f9c8204453e",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.RewriteStep",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "1c2c080cdf24e16eff9f0cee2317d52ad328f10c2591404c1f0893a87312a396",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.RefusedStep",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "786de942fc0d725bd808398a2ba549638a2cedab02d7e3bab7ce704dd73c8463",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.PersistenceClauses",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "c935b451ec7e2eaaa28183ae430d154027547adfae475bcc9ffd011857001ad4",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.NoRemoveStep",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "284499a6f7b98efe86ee5f5269e4312de6d575ea8b414ac2f61c41950475e9f3",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.NoAddAtomStep",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "267ce0c7aeb4524fd5c555263352cf83f5f46f72578abb5de790792423d49708",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.NoAddTermStep",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "25a241042587abdbd5e408de9b5b69080c691df31cd7f9205b5e2e6b78ac4350",
+        "left": "AlephCore.DifferentialAudit.RewriteReach",
+        "right": "AlephCore.DifferentialAudit.NoIdentifyStep",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e64842eb0df768517ae9c0681945bac0cc3b3242c5746fa30d972f0a8951489b",
+        "left": "DRE.BoolTerms.T.x",
+        "right": "DRE.BoolTerms.T.y",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "49feeee846b0318e2b5c19024afd76a1e497543bd5e49eddc2577ecf063bd1ef",
+        "left": "DRE.BoolTerms.T.x",
+        "right": "DRE.BoolTerms.T.zero",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "bd43dfc90438ca05041d03177c7a2d2fa6af8a9f9ee858d3fce7e26f6af5ee0d",
+        "left": "DRE.BoolTerms.T.x",
+        "right": "DRE.BoolTerms.T.one",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "e6a39a8b9500a2fc60e590e54f4082846e3ee7f1e3cdba080078a09fc5a1f4f0",
+        "left": "DRE.BoolTerms.T.x",
+        "right": "DRE.BoolTerms.zero₂",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "40fffc80ea3a5d065b57d079ac00dc34d68bc11086ae8fbb258aae51f43992ac",
+        "left": "DRE.BoolTerms.T.x",
+        "right": "DRE.BoolTerms.zero₃",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "174fd7d082b651619781a19d6695040eb459b1b11edbe3dd28972c98eb35f54c",
+        "left": "DRE.BoolTerms.T.x",
+        "right": "DRE.BoolTerms.zero₄",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "8c6d420e4d5332ba28d33368c57b8ee16a48e7b8614873aaa57aafe9246fd13f",
+        "left": "DRE.BoolTerms.T.x",
+        "right": "DRE.BoolTerms.zero₁",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "46e32d138ffc9253c1d9bd7e67ba91c0d0dd8502598534df524543e54070059a",
+        "left": "ProjectionObstruction.OperatorNorm.Mat2.m11",
+        "right": "ProjectionObstruction.OperatorNorm.Mat2.m00",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "cc84f24d45176fb8bc03a798735db22d605a18b1e80fa2e1cf74b790c2f2e1a7",
+        "left": "ProjectionObstruction.OperatorNorm.Mat2.m11",
+        "right": "ProjectionObstruction.OperatorNorm.Mat2.m01",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "60b458cac43cf49ed6c7af661afeb55390b467eb6a845b62b5644c8aca5e4d35",
+        "left": "ProjectionObstruction.OperatorNorm.Mat2.m11",
+        "right": "ProjectionObstruction.OperatorNorm.Mat2.m10",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "99eaeeeb08f058dc16554e6d9a9ef39b61945466b325de0141263823edcc3aa5",
+        "left": "ProjectionObstruction.OperatorNorm.Mat2.m11",
+        "right": "ProjectionObstruction.OperatorNorm.Mat2.diagSchatten1",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "dbd6830cf371112a16e07949343d497e728f4aa0e91bf931daf8fd8002b0adcc",
+        "left": "ProjectionObstruction.OperatorNorm.Mat2.m11",
+        "right": "ProjectionObstruction.OperatorNorm.Mat2.diagSchatten2Sq",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "8d0cb37d32f9fe856954b13d6dd375e62147fa6694c42f5c2450ea4c47b3f61e",
+        "left": "ProjectionObstruction.OperatorNorm.Mat2.m11",
+        "right": "ProjectionObstruction.OperatorNorm.Mat2.diagSchattenInf",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      },
+      {
+        "request_id": "ffb8950074b4f09d4a069e7adecea1810f523b1020672371bdf285d089adb33a",
+        "left": "ProjectionObstruction.OperatorNorm.Mat2.m11",
+        "right": "ProjectionObstruction.OperatorNorm.Mat2.ctorIdx",
+        "class": "unresolved",
+        "checked": true,
+        "edge_promoted": false
+      }
+    ]
+  },
+  "binding": {
+    "git_head": "8b5494c317f191b9652104bb6f87caec8f8c6f88",
+    "manifest_sha256": "7b90ae71ddbf8af1a9ff685dc5ab2b02b8faae2685608c9ec9ad90da999bdf4b",
+    "source_sha256": {
+      "Aleph/SciencesTFQMPaper/AdmitCore.lean": "c8e46cf7f11884572047e863c8d3b8bc1328f73a9bb4ea04f9e001f91abc61d9",
+      "Aleph/SciencesTFQMPaper/AdmitImport.lean": "e8b43805382555f07138ebc27593005be95d7349b6295b6c57c3d0e716565489",
+      "Aleph/SciencesTFQMPaper/AdmitInterpret.lean": "b40793e4a299dc276eee22ea206d47d0efdf522a5de256996f644e3e4e70b56f",
+      "Aleph/SciencesTFQMPaper/AdmitReflect.lean": "cae58872087525d97409cf1d08a26956f8517855f5873c11c940655f83974997",
+      "Aleph/SciencesTFQMPaper/AdsFiveQubitPerfectTensorTarget.lean": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056",
+      "Aleph/SciencesTFQMPaper/AdsHappyEntropyMincutTarget.lean": "9bd8a72e779649a01c0d9e5ad6f6ca14dafaa9787f99fdbe56b7e92a644e80f8",
+      "Aleph/SciencesTFQMPaper/AdsLogicalReconstructionTarget.lean": "ddc77d9e26d9155b3165df501661b09a2b301a8b79ecbb4076ff5ebcb58797cf",
+      "Aleph/AxiomAudit.lean": "b12db8d66381e331c87feac9ceedea98a664d60bd0116c623e40309da77b3bf5",
+      "Aleph/ContextualCongruence.lean": "f0b2801229c59e5426f0a015079a9f810eb4a0044653778c2c5cf66b087f63bf",
+      "Aleph/Contraction.lean": "b1476eb124520ff50c9a9f65946d3b160d25801d2296d20ee6e73faad48fe9a5",
+      "Aleph/Core/AlephCheckMain.lean": "8447889eee506b8fc2650acfbb209dbaa1e98148ec2bedfb9d45ff7184df9217",
+      "Aleph/Core/HistoricalMinusOne.lean": "9129f50f1ecbfc7ebdfab0afc53c5009c7250af00871b7701c6469badfddaaa4",
+      "Aleph/Core/0.1.PreGenesisBridge.lean": "9ad534a02541b0547f3d03d1ef6ab2ed79bd69072a0c4ff97e325f032ec4bcf6",
+      "Aleph/Core/0.10.AlignmentObstruction.lean": "5aa99db6c73f5d473855fc6c6d894bd41ad13f5e44a670172faf49a5193773bd",
+      "Aleph/Core/0.2.FoundationalEquivalences.lean": "a6f61c7ec97e8f7a385cb27c68d0f20f32eb23f88b4d157048886c46d82e6608",
+      "Aleph/Core/0.3.TwoRulesObstructionAlgebra.lean": "bfeb3ea4924889f8c72c49a15d298baa017dcd0d4b3866a1813ceb4cbbd0a506",
+      "Aleph/Core/0.4.RepairMinimality.lean": "2eee2b70aa98d95f2e4f6eb553531724da5854373b2b205b1cb64269e6db9a36",
+      "Aleph/Core/0.5.LiftForgetUnderdetermination.lean": "f2d4cf0e0a2d6fdc16d5cc2e268bbcc0947e5d37d61b39a287333fda4a61d1b7",
+      "Aleph/Core/0.6.CutLawsAndResiduals.lean": "cb9f0eb93eb23ab72116a660bb16a15bee1abac31e4da5fb1cd84412e535102f",
+      "Aleph/Core/0.7.OperadAndLocalBounds.lean": "1c04ec5f46adbc16b30a05df027a11bc439e6129e447d8ceb222b7037aed4d9f",
+      "Aleph/Core/0.8.ExecutableObstructionSearch.lean": "eeeb1976461c006cd86938a341f3c4d028420f9ea895e3c8ec021fa0d408364b",
+      "Aleph/Core/0.9.HostBoundaryControls.lean": "02e4515917d09e66763921de31fbd2be585a849bdcfa1c29b5f5a6de2ac6fba5",
+      "Aleph/Core/1.0.Core.lean": "662f281d96a7500e6d272c1f737b624995dca1532e7a153102aaade42952e7e4",
+      "Aleph/Core/1.1.Aleph.lean": "ae41bb06eb408c8405f06af72373ae312a3d0cc574bfcb674024a54fbe1d695e",
+      "Aleph/Core/1.2.AlephIR.lean": "e03ffa829db8fcbf12e16a7276fe64e9e1bc80dc683952afb68422ffa8e95fdd",
+      "Aleph/Core/1.3.ComponentBoundary.lean": "4362a66ea5265cc003bb43594a0db7c75a445fcad53d567c1cc6d28ff4c67122",
+      "Aleph/Core/1.4.Consolidation.lean": "9b52852e89c91cd294080b522dc5f6b6f0cbd1c917c292397f9c6a469b55d77c",
+      "Aleph/Core/1.5.FaithfulNormalization.lean": "98e7bde30382a5fdf6458a4f177db498e4c965e63134342bd3452fe90670e22e",
+      "Aleph/Core/1.6.DemandRelativeElimination.lean": "0ea6a075d76c8b02d194c060e52766ff970d53d3473a3c0c00c56ea64471937f",
+      "Aleph/Core/1.7.ListedRecon.lean": "0e7dd3e587b455829603a7961e1d62c285abbc7d81d9f15863b427c949761a51",
+      "Aleph/Core/1.8.CapacityGenerator.lean": "a6b1b4ce792139c702a85bcf16328ea1c7182290aa7952379ffdbbcce3406106",
+      "Aleph/Core/1.9.ErasureLedger.lean": "2eab3b4783237b62866c48efb30e8064a019b6ce00851abddc912d636c5f6885",
+      "Aleph/Core/2.0.LocalCuts.lean": "cd75e85c3c72dd37c6a676ccdb27c7806bcf5a6e44ac97ad861f44844b0192d9",
+      "Aleph/Core/2.1.ContextualBounds.lean": "199d3718a9c1455edc8b14a685db5740240635945e5fc617b2855810544411e4",
+      "Aleph/Core/2.2.Transport.lean": "6e84a80d1d45bd8c76d9c9a44a34721c93388b6dd72ebee4605ab50be17b1ed3",
+      "Aleph/Core/2.3.DefectCoupling.lean": "b0bf5cd41d10b84334ab9f4e8fd1966ea4863b78dafd05012d76f9c1c2751086",
+      "Aleph/Core/3.0.RepairBoundaries.lean": "ac14bceb7a6cf386d92be4660c438a9d846eeb189643ebb94ecf167b1bb1de0e",
+      "Aleph/Core/3.1.NormalFormCountermodels.lean": "8de0c82777a24f10e34157c9f5b0ec5d997b95e7b4303e9dac18f188c7ad54d7",
+      "Aleph/Core/3.2.RegressionControls.lean": "e6982dcfd3e0999826f664d9088fd0fa85137a84c84c69a9c12a0407da45f61d",
+      "Aleph/Core/4.0.ConstructiveSynthesis.lean": "6981c05b9264fc18a3fc0f4e582d84f4dd6ad51e3a5cfd2d3c0b77f5b85d151a",
+      "Aleph/Core/5.4.SnSyntaxDescent.lean": "b3b625416282c74095bc9810c9f6a8823c345350c81840df3e25cf96b74173b4",
+      "Aleph/Core/5.5.CarrierAndMirror.lean": "4d745315a7e23f7d5a94e53e42b343c0ac7851d511059cd9e78e3ea879700f05",
+      "Aleph/Core/6.0.MssnAlgebraAndQuantum.lean": "63dc3f7d3bce6f25a5d8833712c466e3d338410e82824f17ed128dd7694da909",
+      "Aleph/Core/6.1.MssnTopologyAndSyntax.lean": "e88552b061a36afbbd5a64e7df961352f6bc566b07766b0c716c267827631a14",
+      "Aleph/Core/7.0.GenesisGroundAndFibers.lean": "6dc20fe916eba6c25229211a1b48316bf74490362739b91b4f27c87011a6e922",
+      "Aleph/Core/7.1.GenesisCapacityAndHorizon.lean": "3126fea3a1f48865361fd47f58f5769625ddbb42004966a4df331fb78fcd5970",
+      "Aleph/Core/7.2.GenesisGluingAndBell.lean": "86dcec8368ab124ed24a8adbe374c7491fa88ac13b4f3afd201d4beeb6caf939",
+      "Aleph/Core/7.3.GenesisAuthAndWdp.lean": "ec820a5338317e6c7375c7f2deec47b9e09f6d4218b8fb2795b07ef7212ab38a",
+      "Aleph/Core/7.4.GenesisPrimitives.lean": "3cd9e7d2a47cbf1d2deeb10ca220878c8711861a2cf4c37ae31263ebd8ab2604",
+      "Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean": "3006a0a56dfc4e7093741169f3bc24e5e146bbad086c1de8f76053469a13d8da",
+      "Aleph/Counterexamples.lean": "99f47aec988ea2af301581724aa3ceecdf0548db66b39d7dbd48890e568a1d8e",
+      "Aleph/Discovery/Core.lean": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd",
+      "Aleph/Discovery/LpCochains.lean": "f427a59ab5210a9c67144b5dc12bc249c46f1513715369014003a1708777b7f9",
+      "Aleph/Discovery/PrimitiveDifference.lean": "57f8e1ebf19651ea582e230c4be3f245ac0e202fc30576c68557d32190c27b0f",
+      "Aleph/Discovery/ProjectionObstruction/AuthorizationBoundary.lean": "a4acbe3b6174807b8ca5ac186852a0a62f1679b6a137359e7a956413ccf9c872",
+      "Aleph/Discovery/ProjectionObstruction/CAQD/Core.lean": "369c36c00bf5970acd9ab67ee03b073b75d9c95b781823bd123532c4e5490f96",
+      "Aleph/Discovery/ProjectionObstruction/Core.lean": "c11bec912d9119fa5df15d96159249d1b9fb403885b69a396cf9a02caff5daf4",
+      "Aleph/Discovery/ProjectionObstruction/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e",
+      "Aleph/Discovery/ProjectionObstruction/CycleQuotient.lean": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991",
+      "Aleph/Discovery/ProjectionObstruction/DiscreteCoordinateL1.lean": "dd8a50e44dd046d8962ee242b9f4a1b2f95c77eeefec5b4fb01164c4e39e868d",
+      "Aleph/Discovery/ProjectionObstruction/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
+      "Aleph/Discovery/ProjectionObstruction/EvalAuthFactor.lean": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf",
+      "Aleph/Discovery/ProjectionObstruction/LinearCertificates.lean": "66e4fe5303efe7824eb3a1ded5f13248b885a94abbaecd22ee4cf6d3bfeb6488",
+      "Aleph/Discovery/ProjectionObstruction/PrimeTriadRouter.lean": "91b5f4f41f7d37f511843c2225001128fd5717432a0fac608556e5d67a57defd",
+      "Aleph/Discovery/ProjectionObstruction/ProjectionFactor.lean": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+      "Aleph/Discovery/ProjectionObstruction/ProjectionFactor/Fibers/Core.lean": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
+      "Aleph/Discovery/ProjectionObstruction/ReggeBianchi.lean": "36e3d49bf73c14792c33530a4a7562c4b02a2706f562fe76bf677cf33ee3db1c",
+      "Aleph/Discovery/ProjectionObstruction/SU2Curvature.lean": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+      "Aleph/Discovery/ProjectionObstruction/SchattenOrthogonal.lean": "b251e896e5e4e492f841b9f82f76754694e74599b08603d094a27e28f1084bbe",
+      "Aleph/Discovery/ProjectionObstruction/SheafContextuality.lean": "f0fefb6ed1ff0720d0392af906d7611dcd3a6ee51fbe2a6994b7f757be727e5e",
+      "Aleph/Discovery/ProjectionObstruction/ShortTimeJets.lean": "7103ca1b3e1ea01c31d11a03c5ab533f79eb875826f0b2060b060793fc157d6e",
+      "Aleph/Discovery/ProjectionObstruction/StrictCompletion.lean": "50b4215a20e7b70a11b4c121adbc35100361b32d7203f7a125a8a28d07a1d6f1",
+      "Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean": "fab5ba8bcf2f450486ea9412108f9ff6c6fa9d0960d9358ead3d266f0cce8ff3",
+      "Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean": "b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25",
+      "Aleph/ExtremalQuotient.lean": "03ace58fb8049a3607793da44855744b09bed77b556118bd4fd2d33a572f46a2",
+      "Aleph/IRSource.lean": "dc94997e3ab53a42256474906a5f15df2230b6cd2a0de9ae16883b7b5aadb5b8",
+      "Aleph/LiftReceipt.lean": "f1642bfc648d5d0d3678bc6fc786cfffc5723a3e407e02def11a403c2096d556",
+      "Aleph/NormalForm.lean": "f9b31a68c2be59297b133f40391fa3e39270745f60d2cffdc7268651117ed42c",
+      "Aleph/PortGluing.lean": "59001960d066ad67501ce4cc16d8f6ddaf4c04f1a6feb091bda48a85b5dcbedc",
+      "Aleph/SemanticQuotient.lean": "fb886958a32418fe93d02eca81063ab7b63e54eed0e9a09753e8f28f94dfecad",
+      "Aleph/Spectrum.lean": "84771331366be63dafdfe82d8e400827f7ab632631a68dea1137b81e73a91381",
+      "Aleph/Transport.lean": "7eef0a60f62b809df49ced3669950b52b0654fa3a7960e618d922968686fd638",
+      "Aleph/TwoShipMemory.lean": "18f5a2ddf9924c07f83c8e6195c790f4b90ef30ff6a34eec749bfd7ae725ca1f",
+      "Aleph/WitnessRelation.lean": "088f21d22d8373be2a2fc655d05c581ea8b234ed8d5eb0444810a91b9267feff",
+      "Aleph/0.0.0.0.0.MinusOne.lean": "fbb6de42a8d9b69e454d13549b3445e5adc72ff7458069b4f229b5762687310a",
+      "Aleph/0.0.0.0.1.Mark.lean": "b153ae1ece931bcfcaf7563a2ccf2b60dbd519ea93c0e417a3e2336e299a73a8",
+      "Aleph/0.0.0.0.2.Relation.lean": "37c36cddcc1929078bfe7f20a1973d974e20e6e1cf75a206580104309e3cf58a",
+      "Aleph/0.0.0.0.3.MarkReports.lean": "a171f3e7b63e9308f43eaf0dfb74c848926cb78c34b2fe0c629f07718398a92a",
+      "Aleph/0.0.0.0.4.FiberObstruction.lean": "2c88e506b775dd9cb0b9792411ffff3183790f05d98f85bd762a8911336d0b64",
+      "Aleph/0.0.0.0.5.Refinement.lean": "0956dbaa455dc26b83fcc3cb36c7e4f714e1e1f2cf9dc5ef697850fe88092629",
+      "Aleph/0.0.1.1.0.BooleanDifference.lean": "034924d70c05cac54d93290184e2461ddf8db1cf763950f9f680713295c3022f",
+      "Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccbafe1e7cd8e415a6ff8335f023f2cb1f074d055bda82691e1a01c7228e29ae",
+      "Aleph/0.0.2.1.1.ZeroEquivalence.lean": "1efb1257f2a3dfdb29d455cec0ad578c2a7840ab1aae61e43044b8cb96cbf6bb",
+      "Aleph/0.1.5.0.0.ReportCapacity.lean": "6baa0afe98dbb963c18a1d9f20485c547fba832c20d604c566849b5ac1e866e3",
+      "Aleph/0.1.5.5.0.LiftSchedules.lean": "35e150e7c414b8cef6c64326c651a6d21f60d3f55c54e29c3e86d4013878053f",
+      "Aleph/0.3.3.2.2.CoupledBoundary.lean": "99b0a21d26d408c7fd75f3c99234c0b99197bf5706bd22601b098d52214c0974",
+      "Aleph/0.4.4.0.2.AuthIncompleteness.lean": "7e8b65ffa6ed438ad150284a1a4d293cf0d7c8e25237d4c7c6ec4258099534e1",
+      "Aleph/1.2.0.0.20.EmpiricalRepair.lean": "1cebf83d931d53a3133cf4d7a5feba8bb25dd3548a5cd9d5bfa3e51f699e082a",
+      "AlephIR/KernelCongruence.lean": "a612944ccf33d6c88278dd8f4aaafc42343d43832f6f30c5b5d7b3743e9e80cf",
+      "Aleph/SciencesTFQMPaper/FrontierFiveQubitPerfectTensor.lean": "129bfdeb6503169d4a5cfc277cf71628909dd4abef168722b2f79f60567b152a",
+      "Aleph/SciencesTFQMPaper/FrontierHappyMincut.lean": "6f58261a079f7be32a18dcc1e0b2a7bceb0c823270e474b89ebbdc33d292a5be",
+      "Aleph/SciencesTFQMPaper/FrontierLogicalReconstruction.lean": "d6f5ed40800a8c76ebdd20cd96d7bafedcbd379de3b7abdd9a8821b744e9f76c"
+    },
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "sha256": {
+      "omega_engine/alephir/experiments/campaign_batch_001/build_batch.py": "4e5690369bad587ea691d5ef0083e9f8da64c9a468294c3453a1bcd24695b182",
+      "src/alephir/target/release/aleph-ir": "8b42c98e54cf647650e8fec4fd308dbe1573f9c0118dd19e35a17408d114b9d0",
+      "fm/lean/.lake/build/bin/aleph-export-ir": "8f71db7d411f2b953feba09d99dfca4d9c5af3bcebb9684185604f2d421017da",
+      "omega_engine/alephir/aleph_ir/infrastructure/verify_common.py": "d2cf8c976d2cb27e906e98ce6b78d4eb256e7ed2d93c558b3a6f31d34bb15605",
+      "omega_engine/alephir/aleph_ir/infrastructure/verify_replay.py": "439945c92ef7e64afb72e7ec66e6a868a74d1b067c34f775a77d95c716721db4",
+      "omega_engine/alephir/aleph_ir/infrastructure/verify_names.py": "71c9c25c0315b6d6f16b773ea14ed89cd1035c04e57aff1962e79a2bb5c3e339"
+    }
+  },
+  "evidence": [
+    {
+      "file": "audit.json.gz",
+      "sha256_uncompressed": "80df63c70dd42e6f93bedf7009df645ab1315a1cd9786555da90ed724febbc8e"
+    },
+    {
+      "file": "candidates.json.gz",
+      "sha256_uncompressed": "652eea0f139844b612845b738eed24617f34979d5cf1cfe86a16a63f0dda7251"
+    },
+    {
+      "file": "rows.json.gz",
+      "sha256_uncompressed": "cb1c821b571069d2f21586dbee7b1558b32c1ac15ae281c8636ba9725ebee206"
+    }
+  ]
+}
