@@ -89,7 +89,7 @@ be checked against the source model. Partition equality does not imply
 history, cost, observable or future-transition equality.
 
 The existing source
-[CODA-CS-Q paper](../../../ANA-103-CODA-CS-Q/paper.md)
+[CODA-CS-Q paper](../../../ANA-100-CODA/paper.md#part-csq)
 proves factorization on the actual profile image, and
 [CODA-CS](../03_deletion_and_archive/source_archive/coda_component_packages/cs/paper.md)
 distinguishes refinement from a limit claim. These interfaces fit the WDP

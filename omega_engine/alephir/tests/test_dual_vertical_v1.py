@@ -668,17 +668,10 @@ class TestDualVerticalV1(unittest.TestCase):
         )
         self.assertTrue(canonical_core.is_file(), f"missing {canonical_core}")
         self.assertNotIn("sorry", canonical_core.read_text(encoding="utf-8"))
-        # The AlephCore tree moved to fm/lean/Aleph/Core (one lakefile for fm).
-        core_dir = REPO_ROOT / "fm" / "lean" / "Aleph" / "Core"
-        targets = (
-            ("8.1.CodaPrimitiveAxiomatics", core_dir / "8.1.CodaPrimitiveAxiomatics.lean"),
-        )
-        lakefile = (REPO_ROOT / "fm" / "lean" / "lakefile.toml").read_text(encoding="utf-8")
-        for mod_name, path in targets:
-            self.assertTrue(path.is_file(), f"missing {path}")
-            text = path.read_text(encoding="utf-8")
-            self.assertNotIn("sorry", text, f"unexpected sorry in {path}")
-            self.assertIn(mod_name, lakefile, f"{mod_name} missing from lakefile.toml")
+        # CODA's Lean is one package in atlas/ANA-100-CODA/lean4.
+        path = REPO_ROOT / "atlas" / "ANA-100-CODA" / "lean4" / "Coda" / "Prim" / "Axiomatics.lean"
+        self.assertTrue(path.is_file(), f"missing {path}")
+        self.assertNotIn("sorry", path.read_text(encoding="utf-8"), f"unexpected sorry in {path}")
 
     def test_dv_r09_existing_sig_missing_deps_refuses(self) -> None:
         row = {

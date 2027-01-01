@@ -2,6 +2,10 @@
 
 [TFQM source edition](#tfqm-edition) · [Omega Codex Eschaton archive consolidation](#omega-codex-eschaton)
 
+## CODA consolidation into one package, 2027-01-01
+
+`atlas/ANA-101-CODA-A` to `atlas/ANA-110-CODA-PRIM-AXIOMATICS` are folded into [`atlas/ANA-100-CODA`](../ANA-100-CODA/paper.md): one paper, one claim ledger, one change log, one Lean package and one code folder. Duplicate Lean declarations and shared Python modules were removed. [Old and new paths](coda_consolidation.tsv). No node, edge or claim status changed.
+
 ## Local edges and the missing junction in OWE-05
 
 [DER-9167](atlas_claim_ledger.md#der-9167) joins the Floor. Seven Lean theorems distinguish two local positions, an interpretation in world occupants, and a junction across occurrences. The three-occupant path and four-occupant disjoint model give the same local answers. OWE-05 remains open. [Derivation and replay](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md)
