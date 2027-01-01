@@ -1,0 +1,97 @@
+{
+  "accepted_limits": {
+    "work_units": {
+      "declared": "8",
+      "max": null
+    }
+  },
+  "authority_effect": "None",
+  "evidence": {
+    "attestation_sha256": "sha256:56b2af0d07a47ea7fd44724614a047b8a82e25d3b7072823c44b2958041839ba",
+    "executable_sha256": "sha256:756c7a0266346ebd238562ad37799df43938be79165dd1ec6ade8d0c9b5f9c51",
+    "manifest_sha256": "sha256:8582ae00bc727b681c39a144fd25aeb5f28a936033497cd33fa484529292b74d",
+    "status": "BOUND"
+  },
+  "input_sha256": "25fdfd9bcd69cb5c862f79d43744917024d5c3945e4c6e751d06a5a8b88f4007",
+  "instance_canon": "omega.canon.py-sortkeys.v1",
+  "instance_sha256": "c5be35173b5e8ba015c4e1defc0dfa6041df5e84f145d1b8ebcc8e39147c474d",
+  "operation": "observation-cost/solve",
+  "operator": "2bd806c97f0e00af1a1fc3328fa763a9269723c8db8fac4f93af71db186d6e90",
+  "outcome": {
+    "kind": "resolved",
+    "result": {
+      "adaptive_value": "3/2",
+      "certificate": {
+        "adaptive": {
+          "table": [
+            {
+              "choice": null,
+              "mask": 0,
+              "value": "0"
+            },
+            {
+              "choice": null,
+              "mask": 1,
+              "value": "0"
+            },
+            {
+              "choice": null,
+              "mask": 2,
+              "value": "0"
+            },
+            {
+              "choice": 1,
+              "mask": 3,
+              "value": "3/2"
+            }
+          ],
+          "value": "3/2"
+        },
+        "authority_effect": "None",
+        "fixed": {
+          "suite_mask": 2,
+          "table": [
+            {
+              "cost": "0",
+              "mask": 0,
+              "sufficient": false
+            },
+            {
+              "cost": "1",
+              "mask": 1,
+              "sufficient": false
+            },
+            {
+              "cost": "3/2",
+              "mask": 2,
+              "sufficient": true
+            },
+            {
+              "cost": "5/2",
+              "mask": 3,
+              "sufficient": true
+            }
+          ],
+          "value": "3/2"
+        },
+        "infeasible_pair": null,
+        "instance_sha256": "c5be35173b5e8ba015c4e1defc0dfa6041df5e84f145d1b8ebcc8e39147c474d",
+        "schema_version": 1
+      },
+      "fixed_value": "3/2",
+      "status": "feasible"
+    }
+  },
+  "record_ref": {
+    "log": {
+      "head": "32a6babb119628607dd3145b8eaf94e42204fc1ac2a61c18d4552c527b8a20c5",
+      "len": 1,
+      "run": "host-log",
+      "segment": 0
+    },
+    "record_custody": "sha256:1ca7cced7b69306d139e35efcb745ba44c966450edcaea588aacb914ae5a8ca6",
+    "record_semantic": "omegaCanonJcsUtf16v1_sha256:5ccd9eaac360e3f62d9bdad28e70c786334cc3ebccc98e7013609b22fe60d94d",
+    "run_id": "run-7dd37882472a626a29bec71d"
+  },
+  "schema": "omega.context.response.v1"
+}

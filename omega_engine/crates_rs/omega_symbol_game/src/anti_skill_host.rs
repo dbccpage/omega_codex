@@ -51,9 +51,9 @@ const STAGES: [&str; 4] = [
     "PRE_SEAL",
 ];
 const SOURCES: [(&str, &[u8]); 3] = [
-    ("truth-bounded-as-unrestricted", include_bytes!("../../../../omega_engine_epistemic_immune_system/antiskills/ooutwire/truth_boundary_v2/truth-bounded-as-unrestricted.spec.json")),
-    ("truth-model-self-certification", include_bytes!("../../../../omega_engine_epistemic_immune_system/antiskills/ooutwire/truth_boundary_v2/truth-model-self-certification.spec.json")),
-    ("truth-proposal-authority-collapse", include_bytes!("../../../../omega_engine_epistemic_immune_system/antiskills/ooutwire/truth_boundary_v2/truth-proposal-authority-collapse.spec.json")),
+    ("truth-bounded-as-unrestricted", include_bytes!("../../../../omega_engine_eis/antiskills/ooutwire/truth_boundary_v2/truth-bounded-as-unrestricted.spec.json")),
+    ("truth-model-self-certification", include_bytes!("../../../../omega_engine_eis/antiskills/ooutwire/truth_boundary_v2/truth-model-self-certification.spec.json")),
+    ("truth-proposal-authority-collapse", include_bytes!("../../../../omega_engine_eis/antiskills/ooutwire/truth_boundary_v2/truth-proposal-authority-collapse.spec.json")),
 ];
 fn invalid(message: impl std::fmt::Display) -> String {
     format!("ANTI_SKILL_NATIVE_REFUSED: {message}")
@@ -425,7 +425,7 @@ mod tests {
     use super::*;
     #[test]
     fn six_historical_cases_replay_actual_compiled_predicates_without_live_scope_claim() {
-        let bank: Value = crate::protocol::strict_json(include_bytes!("../../../../omega_engine_epistemic_immune_system/antiskills/ooutwire/truth_boundary_v2/truth-boundary.fixture-bank.json")).unwrap();
+        let bank: Value = crate::protocol::strict_json(include_bytes!("../../../../omega_engine_eis/antiskills/ooutwire/truth_boundary_v2/truth-boundary.fixture-bank.json")).unwrap();
         let cases = bank["cases"].as_array().unwrap();
         assert_eq!(cases.len(), 6);
         for case in cases {
