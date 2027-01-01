@@ -20,6 +20,8 @@ Each sprint's output is a plan that refines the one before. No sprint here migra
 
 Execution starts after a person accepts Plan v4. Size it then.
 
+Five sprints accepted by ooutwire on 2027-01-01.
+
 Why five: evidence links (1) must be understood before meaning is changed (2); the object contract must exist before a paper can be generated from it (3); packages (4) need all three. Sprints 2 and 3 could merge to save tokens, at the risk of designing objects that cannot produce a paper.
 
 ## Working direction (to be tested, not decided)
@@ -50,6 +52,5 @@ New mathematics, research runs, Rust cleanup under `src/`, and building Woland o
 
 ## Decisions for review
 
-1. Is five the right number of sprints, or should 2 and 3 merge?
-2. Pilot paper: recommended `atlas/ANA-021-PROJ-OBS/000_projection_obstruction`, since it is the example the goal names.
-3. Stale and missing evidence (relocate, replay, or record as STALE): decide at the end of Sprint 1, with counts in hand.
+1. Pilot paper: recommended `atlas/ANA-021-PROJ-OBS/000_projection_obstruction`, since it is the example the goal names.
+2. Stale and missing evidence (relocate, replay, or record as STALE): decide at the end of Sprint 1, with counts in hand.

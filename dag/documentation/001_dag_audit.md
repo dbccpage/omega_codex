@@ -27,7 +27,7 @@
 ## What this means
 
 1. **The graph is well formed. Its links to evidence are not.** There is no cycle or broken edge, but much of what nodes point to has moved or gone.
-2. **The validator cannot run from this tree.** `dag/v2/README.md` and `AGENTS.md` use `code/rust`, which is absent. The last commit touching that path is `a23389c7c7` (2026-12-29, "rust code consolidation"). The v2 Python tooling directory named in the README is also absent.
+2. **The validator cannot run from this tree.** `dag/v2/README.md` and `AGENTS.md` use `code/rust`, which is absent. Rust moved to the root `src/` (the last commit touching `code/rust` is `a23389c7c7`, 2026-12-29, "rust code consolidation"). The v2 Python tooling directory named in the README is also absent.
 3. **Edge terms are a stated rule with no data.** The README requires an approved terms document on deductive edges. None exists; every edge is tagged as legacy.
 4. **Papers cannot yet be projected from the DAG.** Most do not cite it, and nodes hold a title and statement, not the prose, order or figures of a paper.
 5. **59 DERIVED nodes sit below an open proof obligation** along deductive edges. The README lists 24 conditional ids. The difference may come from how `extends_to` is counted; Sprint 1 should settle it.
@@ -44,7 +44,9 @@
 
 - `dag/v2/` receipt paths are bound by hashes. Do not rename or move them.
 - Lean lives in `fm/lean`, which also holds a very large imported `Math/` tree. Any Lean inventory must separate project proofs from imported ones.
-- Rust is spread under the root `src/`. Deferred.
+- All Rust is to live under the root `src/`, which is a mess now. Cleanup is deferred.
+- A last known copy of most Rust from the Anomalon repository is in `omega_engine/crates_rs` (`b25aee1379`), placed to roughly match its old location. It is a source for recovery, not the final home. Its workspace lists two members that are not there (`omega_economics`, `omega_mub`), so Cargo cannot load it.
+- Of the 688 Rust check paths named by nodes, 58 have a file of the same name somewhere in the tree (a name match only, not a content match). Older copies are in git history: the one path checked, `test_power_chart_selector.rs`, exists at `bf3e2750ec`.
 
 ## Open (not looked at)
 
