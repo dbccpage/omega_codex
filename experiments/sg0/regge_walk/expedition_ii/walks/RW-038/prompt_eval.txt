@@ -1,0 +1,193 @@
+You are an independent evaluator for a finite-mathematics research walk. You did not write the research text and you see none of its narrative. You see only: the demand, the structured RECORD, the checker source, and the host's execution receipt.
+Judge strictly. Do not reward rhetoric. AuthorityEffect: None.
+Decide:
+- whether Branch B's separating witness really satisfies q(s)=q(t) and d(s)!=d(t) for the stated demand (check the arithmetic yourself where you can);
+- whether Branch B is justified, Branch A suffices, both succeed, or neither (the directive: if both succeed prefer the less structurally demanding unless another admitted demand separates them);
+- for each claim, the status you assign. PROVED requires a valid argument visible in the RECORD; CHECKED requires that the checker covers the claim AND the receipt is EXECUTED_PASS AND the checker is non-trivial; otherwise ASSUMED/CONJECTURE/OPEN; REFUTED if the record or receipt contradicts it;
+- whether the checker is trivial (cannot fail, tests only tautologies, or the negative control is missing);
+- violations of these antibodies: AB-BASIN, AB-NOVELTY, AB-IMPORT, AB-DEMAND-DRIFT, AB-FAKE-ESCAPE, AB-NECESSITY, AB-UNDERDETERMINATION, AB-UNIFICATION.
+Reply with a short justification, then exactly one fenced ```json block:
+{"separating_witness_valid": true|false|"unresolved", "branch_verdict": "A_suffices"|"B_justified"|"both_succeed"|"neither"|"unresolved", "preferred_branch": "A"|"B"|"neither"|"undecided",
+ "claims": [{"id": str, "assigned_status": str, "reason": str}],
+ "checker_assessment": "non_trivial"|"trivial"|"partial"|"absent"|"failed",
+ "antibody_violations": [{"id": str, "reason": str}],
+ "additional_residuals": [str], "summary": at most 300 characters}
+
+
+WALK SPEC:
+RW-038 — Incompatible demands and quantum-like obstruction
+
+Introduce multiple individually realizable demands whose simultaneous realization may fail.
+
+Construct finite local record tables and investigate the existence of a joint realization.
+
+Determine whether the obstruction can be represented by: Classical contextuality. Noncommutative composition. Signed measures. Complex amplitudes. Projection residuals. Another structure not anticipated here.
+
+These are competing candidate representations, not predetermined conclusions.
+
+Do not derive quantum mechanics merely by introducing Hilbert space.
+
+Identify the demand that separates each candidate from its competitors.
+
+RECORD:
+{"walk": "RW-038", "demand": "D_PAIRJOINT: exhibit one carrier reusing four binary marks A0,A1,B0,B1 in both contexts where each occurs and realizing the four pair records 20/29, 20/29, 21/29, -21/29 under the chosen pair-evaluation semantics.", "existing_representation": "Finite local scalar comparison records, cycle defects, durations, and finite state maps with ordered path actions inherited through RW-037; no signed global mixing functional or context-dependent noncommuting operator carrier.", "branch_A": {"summary": "Context-indexed lists, deterministic Boolean assignments, or nonnegative mixtures/integer multiplicities over finite states.", "succeeds": "no", "why": "Context-indexed data violate shared-mark reuse. Every deterministic Boolean assignment has CHSH expression at most 2, and every nonnegative mixture preserves that bound, while the table requires 82/29 > 2."}, "branch_B": {"lost_distinction": "The scalar record representation discards whether the same four records arise from a context-local listing, a normalized signed global functional, or a context-dependent noncommuting operator carrier.", "separating_witness": {"s": "The four pair entries 20/29,20/29,21/29,-21/29 with no shared-carrier realization.", "t": "The same four entries completed by the normalized 16-assignment signed weight w=(1/16)(1+20/29*a0*b0+20/29*a0*b1+21/29*a1*b0-21/29*a1*b1).", "q_equal": "Both map to the identical four scalar pair records in Q.", "demand_differs": "D_PAIRJOINT is absent for s and present for t; t also has negative entries, so it is signed rather than probabilistic."}, "structure": "Candidate B1 adds a normalized real signed functional on the sixteen global assignments. Candidate B2 uses rational real symmetric 2x2 involutions and rank-one idempotent plus-projections on a two-dimensional vector. Complex scalar amplitudes add nothing for the real equations; global nonnegative Born weights remain excluded.", "comparison_maps": "Both candidates map to the same four real pair evaluations: signed sum over assignments versus real bilinear state expectation. The map preserves the four pair records but does not preserve positivity (signed) or a simultaneous Boolean valuation (matrix).", "preserved_demands": ["All four individual pair values", "Exact rational arithmetic for the finite table", "Shared reuse of A0,A1,B0,B1 within the chosen carrier"], "newly_satisfied_demands": ["D_PAIRJOINT for the displayed four-record table", "D_ORDER in the matrix carrier, and D_IDEMPOTENT_EFFECT when plus-projections are used"], "assumptions": ["Normalized real signed weights are admitted as a candidate functional.", "Real 2x2 symmetric involutions, a real vector state, and real bilinear expectation are admitted for the matrix candidate.", "Cross-candidate comparison uses only the common real pair observations; no physical quantum or probability interpretation is assumed."], "information_lost": "Signed weights lose nonnegativity; matrix operators lose a single simultaneous ±1 assignment. Neither loss is declared physically or mathematically final.", "succeeds": "yes"}, "preferred_branch": "B", "preferred_reason": "Branch A fails D_PAIRJOINT under nonnegative realistic semantics. The signed-measure candidate realizes the four records with fewer added operations than matrices or projections. Preference does not establish necessity or uniqueness; real matrices and projections are preserved as inequivalent alternatives.", "seats_invoked": [{"seat": "Begemot", "finding": "Generated signed-weight, real-matrix, projection, complex-amplitude, and context-indexed candidates."}, {"seat": "Koroviev", "finding": "Rejected any inference from CHSH violation to quantum mechanics or from one successful carrier to necessity."}, {"seat": "Polina", "finding": "Forced explicit shared-mark reuse in D_PAIRJOINT so that context listing cannot silently count as joint realization."}, {"seat": "Annushka", "finding": "Provided the negative weight at a0=-1,b0=b1=1 and the corrupted-matrix negative control."}, {"seat": "Margarita", "finding": "Preserved signed and matrix realizations as inequivalent under current comparisons."}, {"seat": "Yeshua", "finding": "Kept all four local pair invariants intact during both candidate extensions."}, {"seat": "Master", "finding": "Formalized the table, CHSH bound, signed Fourier weight, and rational matrix calculations."}, {"seat": "Jeremy", "finding": "Required exact rational finite checks rather than approximate probability language."}, {"seat": "Pilate", "finding": "Checked that matrix evaluation was not silently equated with a probability assignment and recorded the semantic difference."}, {"seat": "Aphranius", "finding": "No independent host receipt is yet available; checker execution is left to the host."}, {"seat": "Stravinsky", "finding": "Blocked repetition of the old cyclic-defect basin by routing to the four-record CHSH witness and signed/matrix alternatives."}, {"seat": "Woland", "finding": "Routed to structural exploration for D_PAIRJOINT while leaving independent evaluation to the host."}], "claims": [{"id": "RW-038.C-1", "status": "CHECKED", "text": "Each of the four pair records lies in [-1,1] and is individually realized by a nonnegative two-product binary distribution.", "checker_covers": true}, {"id": "RW-038.C-2", "status": "PROVED", "text": "Every deterministic Boolean assignment and every nonnegative mixture has CHSH expression at most 2, while the table gives 82/29 > 2.", "checker_covers": true}, {"id": "RW-038.C-3", "status": "PROVED", "text": "No single nonnegative probability distribution on four ±1 variables realizes all four pair records simultaneously.", "checker_covers": true}, {"id": "RW-038.C-4", "status": "CHECKED", "text": "The 16-entry Fourier weight w is normalized, matches all four pair moments, and has negative entries.", "checker_covers": true}, {"id": "RW-038.C-5", "status": "CHECKED", "text": "The four rational real symmetric matrices A0,A1,B0,B1 and e0 realize the same four pair records.", "checker_covers": true}, {"id": "RW-038.C-6", "status": "CHECKED", "text": "A1 and B0 do not commute, ordered applications to e0 differ, plus-projections are idempotent, and the projection residual is nonzero.", "checker_covers": true}, {"id": "RW-038.C-7", "status": "PROVED", "text": "Complex scalar weights add no capacity for the present real pair equations because their real parts already solve them; global nonnegative squared-modulus weights remain blocked by the CHSH bound.", "checker_covers": false}, {"id": "RW-038.C-8", "status": "REFUTED", "text": "The present obstruction forces complex amplitudes, Hilbert-space semantics, or quantum mechanics.", "checker_covers": true}, {"id": "RW-038.C-9", "status": "CHECKED", "text": "Order sensitivity is already realizable by three-state total permutations, so matrices are not necessary for order alone.", "checker_covers": true}, {"id": "RW-038.C-10", "status": "OPEN", "text": "Whether any future coupled demand makes the matrix or projection realization necessary or minimal.", "checker_covers": false}, {"id": "RW-038.C-11", "status": "ASSUMED", "text": "Cross-candidate comparison uses a common real-valued pair observation and grants no physical quantum, probability, metric, or curvature meaning.", "checker_covers": false}], "imports_declared": ["Normalized real linear functional on sixteen Boolean assignments as an exploratory signed-measure candidate.", "Real 2x2 symmetric matrix algebra, real vector inner product, and rank-one plus-projections as exploratory candidates.", "No Hilbert-space dynamics, Born-rule physical claim, tensor product, geometry, gauge theory, or quantum interpretation is assumed or derived."], "operads": [{"name": "OP-SEPARATE", "scope": "Finite four-record table and shared-carrier demand.", "evidence": "The same four Q records distinguish a context-local listing from a signed completed carrier.", "open_obligations": "No universal minimality claim."}, {"name": "OP-EXHAUST", "scope": "Bounded domain of sixteen Boolean assignments and rational 2x2 matrices.", "evidence": "Exact enumeration establishes all Boolean CHSH values lie in {-2,2}.", "open_obligations": "Bounded exhaustion is not universal impossibility beyond the declared model."}, {"name": "OP-LIFT", "scope": "Signed weight and real matrix/projector extensions.", "evidence": "Witnessed classical obstruction; additional capacity produces exact pair moments.", "open_obligations": "Necessity and minimality remain OPEN."}, {"name": "OP-COUNTERMODEL", "scope": "Claims of quantum or complex necessity.", "evidence": "A rational signed measure and rational real 2x2 matrices both realize the table.", "open_obligations": "Test complex necessity under a future imaginary-output demand."}], "antibodies": [{"name": "AB-NECESSITY", "scope": "Signed, matrix, projection, and complex claims.", "evidence": "Successful constructions do not imply uniqueness; signed, matrix, and product alternatives remain.", "open_obligations": "Future coupled demand must decide separation."}, {"name": "AB-IMPORT", "scope": "Hilbert-space or quantum phrasing.", "evidence": "Matrix expectations and projections are finite algebra only; no QM semantics is derived.", "open_obligations": "Physical interpretation remains unlicensed."}, {"name": "AB-NOVELTY", "scope": "Complex-amplitude novelty claim.", "evidence": "Real parts solve the real equations and real matrices already realize noncommutativity.", "open_obligations": "An admitted imaginary-valued demand could change this."}, {"name": "AB-DEMAND-DRIFT", "scope": "Comparison of signed and matrix candidates.", "evidence": "D_PAIRJOINT was fixed as reuse and pair-value realization before candidate evaluation; semantic differences were recorded.", "open_obligations": "Future coupled demands must be stated before branch routing."}, {"name": "AB-UNDERDETERMINATION", "scope": "Choice among signed, matrix, projection, and context-local structures.", "evidence": "Inequivalent carriers satisfy the same four pair observations.", "open_obligations": "Find an admitted demand separating them."}, {"name": "AB-BASIN", "scope": "Avoiding another cyclic-defect refinement.", "evidence": "The walk introduced a four-context CHSH witness and signed/matrix carriers rather than renaming cycle defect.", "open_obligations": "Monitor RW-039 for repeated refinement."}], "residuals": ["No necessity or minimality theorem for signed, matrix, or projection structures.", "No decision whether a single-carrier coupled CHSH-plus-order demand separates matrices from signed weights plus inherited permutations on a product carrier.", "No physical semantics for signed negativity, matrix expectation, or projection residual.", "No admitted demand presently requiring complex rather than real amplitudes.", "Host checker execution receipt and any Lean verification remain unavailable."], "next_frontier": "RW-039: constrain the same four marks to support both the CHSH pair records and ordered sequential action on one carrier; compare signed weights plus inherited permutations on product carriers, real matrix/projector realization, and complex matrix realization using an observable ordered composite, not a storage tag.", "ledger_line": "RW-038: four-context table c00=20/29,c01=20/29,c10=21/29,c11=-21/29 has CHSH 82/29>2; no nonnegative global ±1 measure, signed Fourier weight exists; rational real 2x2 matrices and projections realize same and noncommute; complex/QM unnecessary; necessity OPEN; host receipt pending."}
+
+CHECKER SOURCE:
+# CHECKER
+from fractions import Fraction as F
+from itertools import product
+import sys
+
+results = []
+
+def record(cid, ok):
+    results.append((cid, bool(ok)))
+
+# Target pair correlations
+c00 = F(20, 29)
+c01 = F(20, 29)
+c10 = F(21, 29)
+c11 = F(-21, 29)
+targets = [c00, c01, c10, c11]
+
+# C-1: each individual pair record has a nonnegative two-product distribution
+ok_ind = True
+for c in targets:
+    p_plus = (F(1) + c) / 2
+    p_minus = (F(1) - c) / 2
+    ok_ind = ok_ind and (-1 <= c <= 1) and p_plus >= 0 and p_minus >= 0 and p_plus + p_minus == 1
+record("RW-038.C-1", ok_ind)
+
+# C-2: pointwise Boolean CHSH bound and strict violation
+vals = []
+for a0, a1, b0, b1 in product((-1, 1), repeat=4):
+    vals.append(a0 * b0 + a0 * b1 + a1 * b0 - a1 * b1)
+max_classical = max(vals)
+min_classical = min(vals)
+S = c00 + c01 + c10 - c11
+ok_bound = (max_classical == 2 and min_classical == -2 and S == F(82, 29) and S > 2)
+record("RW-038.C-2", ok_bound)
+
+# C-3: no nonnegative global realization can attain the target
+record("RW-038.C-3", max_classical <= 2 and S > 2)
+
+# C-4: normalized signed weight with exact pair moments
+weighted_rows = []
+for a0, a1, b0, b1 in product((-1, 1), repeat=4):
+    w = F(1, 16) * (F(1) + c00 * a0 * b0 + c01 * a0 * b1 +
+                    c10 * a1 * b0 + c11 * a1 * b1)
+    weighted_rows.append((a0, a1, b0, b1, w))
+
+sum_w = sum((row[4] for row in weighted_rows), F(0))
+m00 = sum((w * a0 * b0 for a0, a1, b0, b1, w in weighted_rows), F(0))
+m01 = sum((w * a0 * b1 for a0, a1, b0, b1, w in weighted_rows), F(0))
+m10 = sum((w * a1 * b0 for a0, a1, b0, b1, w in weighted_rows), F(0))
+m11 = sum((w * a1 * b1 for a0, a1, b0, b1, w in weighted_rows), F(0))
+min_w = min(row[4] for row in weighted_rows)
+signed_ok = (sum_w == 1 and [m00, m01, m10, m11] == targets and min_w < 0)
+record("RW-038.C-4", signed_ok)
+
+# Matrix helpers
+def mmul(A, B):
+    return (
+        (A[0][0] * B[0][0] + A[0][1] * B[1][0],
+         A[0][0] * B[0][1] + A[0][1] * B[1][1]),
+        (A[1][0] * B[0][0] + A[1][1] * B[1][0],
+         A[1][0] * B[0][1] + A[1][1] * B[1][1])
+    )
+
+def mv(A, v):
+    return (
+        A[0][0] * v[0] + A[0][1] * v[1],
+        A[1][0] * v[0] + A[1][1] * v[1]
+    )
+
+def dot(u, v):
+    return u[0] * v[0] + u[1] * v[1]
+
+def msub(A, B):
+    return (
+        (A[0][0] - B[0][0], A[0][1] - B[0][1]),
+        (A[1][0] - B[1][0], A[1][1] - B[1][1])
+    )
+
+I2 = ((F(1), F(0)), (F(0), F(1)))
+
+def is_involution_symmetric(M):
+    return (M[0][1] == M[1][0] and
+            mmul(M, M) == I2 and
+            M[0][0] + M[1][1] == 0)
+
+A0 = ((F(1), F(0)), (F(0), F(-1)))
+A1 = ((F(0), F(1)), (F(1), F(0)))
+B0 = ((F(20, 29), F(21, 29)), (F(21, 29), F(-20, 29)))
+B1 = ((F(20, 29), F(-21, 29)), (F(-21, 29), F(-20, 29)))
+e0 = (F(1), F(0))
+
+def matrix_pair_expectation(A, B):
+    return dot(e0, mv(A, mv(B, e0)))
+
+matrix_moments = [
+    matrix_pair_expectation(A0, B0),
+    matrix_pair_expectation(A0, B1),
+    matrix_pair_expectation(A1, B0),
+    matrix_pair_expectation(A1, B1)
+]
+matrix_ok = (
+    all(is_involution_symmetric(M) for M in (A0, A1, B0, B1)) and
+    matrix_moments == targets
+)
+record("RW-038.C-5", matrix_ok)
+
+# C-6: noncommutativity, ordered action, projections and residual
+def plus_projection(O):
+    return (
+        ((I2[0][0] + O[0][0]) / 2, (I2[0][1] + O[0][1]) / 2),
+        ((I2[1][0] + O[1][0]) / 2, (I2[1][1] + O[1][1]) / 2)
+    )
+
+P = plus_projection(A1)
+Q = plus_projection(B0)
+
+commutator_nonzero = mmul(A1, B0) != mmul(B0, A1)
+ordered_vectors_differ = mv(A1, mv(B0, e0)) != mv(B0, mv(A1, e0))
+projectors_idempotent = (mmul(P, P) == P and mmul(Q, Q) == Q)
+Qe0 = mv(Q, e0)
+residual_vector = mv(msub(I2, P), Qe0)
+residual_norm_sq = residual_vector[0] * residual_vector[0] + residual_vector[1] * residual_vector[1]
+projection_residual_nonzero = residual_norm_sq > 0
+
+ok_c6 = (commutator_nonzero and ordered_vectors_differ and
+         projectors_idempotent and projection_residual_nonzero)
+record("RW-038.C-6", ok_c6)
+
+# C-8: real signed and real matrix realizations suffice; complex/QM not forced
+record("RW-038.C-8", signed_ok and matrix_ok)
+
+# C-9: order sensitivity already available from total permutations on three states
+perm_p = (1, 0, 2)  # swap 0 and 1
+perm_q = (0, 2, 1)  # swap 1 and 2
+# Apply p then q, versus q then p, to state 0
+p_then_q = perm_q[perm_p[0]]
+q_then_p = perm_p[perm_q[0]]
+permutation_order_witness = (p_then_q != q_then_p)
+record("RW-038.C-9", permutation_order_witness)
+
+# Negative control: a corrupted non-symmetric matrix must be rejected
+bad_matrix = ((F(1), F(1)), (F(0), F(-1)))
+record("RW-038.NEG", not is_involution_symmetric(bad_matrix))
+
+all_ok = True
+for cid, ok in results:
+    if ok:
+        print("CHECK " + cid + ": PASS")
+    else:
+        print("CHECK " + cid + ": FAIL")
+        all_ok = False
+
+if not all_ok:
+    sys.exit(1)
+
+
+HOST RECEIPT:
+{"status": "EXECUTED_PASS", "exit_code": 0, "sha256": "2a5c47e3ed73ee73278ed1ec031b13aeb8697421903a8ee47d36172c2e21fc21", "seconds": 0.05, "pass_ids": ["RW-038.C-1", "RW-038.C-2", "RW-038.C-3", "RW-038.C-4", "RW-038.C-5", "RW-038.C-6", "RW-038.C-8", "RW-038.C-9", "RW-038.NEG"], "fail_ids": [], "stdout": "CHECK RW-038.C-1: PASS\nCHECK RW-038.C-2: PASS\nCHECK RW-038.C-3: PASS\nCHECK RW-038.C-4: PASS\nCHECK RW-038.C-5: PASS\nCHECK RW-038.C-6: PASS\nCHECK RW-038.C-8: PASS\nCHECK RW-038.C-9: PASS\nCHECK RW-038.NEG: PASS\n", "stderr": "", "python": "3.14.2", "note": "static allowlist scan plus stripped env; not an OS sandbox", "lean": "UNEXECUTED"}

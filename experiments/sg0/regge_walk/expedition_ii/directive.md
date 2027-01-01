@@ -269,3 +269,4 @@ If a result breaks the proposed schedule, follow the obstruction. If a foundatio
 Do not remain in a comfortable mathematical basin simply because it continues to produce correct theorems.
 
 Find the boundary. Cross it if licensed. Otherwise, characterize it.
+

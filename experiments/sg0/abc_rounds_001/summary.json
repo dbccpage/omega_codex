@@ -1,4 +1,46 @@
 {
+  "test_set": "abc_cycle_001",
+  "replay": {
+    "rows": 1,
+    "replay_failures": []
+  },
+  "summary": {
+    "A": {
+      "calls": 1,
+      "verified": 0,
+      "failed": 1,
+      "statuses": {
+        "MALFORMED": 1
+      },
+      "median_latency_s": 18.79,
+      "mean_tokens_out": 14.0,
+      "mean_tokens_in": 69.0
+    }
+  }
+}
+
+{
+  "test_set": "abc_cycle_002",
+  "replay": {
+    "rows": 1,
+    "replay_failures": []
+  },
+  "summary": {
+    "A": {
+      "calls": 1,
+      "verified": 1,
+      "failed": 0,
+      "statuses": {
+        "VERIFIED": 1
+      },
+      "median_latency_s": 0.66,
+      "mean_tokens_out": 14.0,
+      "mean_tokens_in": 69.0
+    }
+  }
+}
+{
+ "test_set": "abc_rounds_001", 
   "replay": {
     "rows": 15,
     "replay_failures": []

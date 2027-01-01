@@ -1,0 +1,23 @@
+{
+ "status": "EXECUTED_PASS",
+ "exit_code": 0,
+ "sha256": "2a5c47e3ed73ee73278ed1ec031b13aeb8697421903a8ee47d36172c2e21fc21",
+ "seconds": 0.05,
+ "pass_ids": [
+  "RW-038.C-1",
+  "RW-038.C-2",
+  "RW-038.C-3",
+  "RW-038.C-4",
+  "RW-038.C-5",
+  "RW-038.C-6",
+  "RW-038.C-8",
+  "RW-038.C-9",
+  "RW-038.NEG"
+ ],
+ "fail_ids": [],
+ "stdout": "CHECK RW-038.C-1: PASS\nCHECK RW-038.C-2: PASS\nCHECK RW-038.C-3: PASS\nCHECK RW-038.C-4: PASS\nCHECK RW-038.C-5: PASS\nCHECK RW-038.C-6: PASS\nCHECK RW-038.C-8: PASS\nCHECK RW-038.C-9: PASS\nCHECK RW-038.NEG: PASS\n",
+ "stderr": "",
+ "python": "3.14.2",
+ "note": "static allowlist scan plus stripped env; not an OS sandbox",
+ "lean": "UNEXECUTED"
+}
