@@ -519,3 +519,46 @@ No substantive error was found in pass II. Every pass II count and statement tha
 Pass-I items (28 rows): REPAIRED — by evidence 17 (C-1(2), C-1(3), C-1(4), C-2(1) with one sub-item open, C-2(2), C-2(3), C-3(2), C-4(1), C-4(2), C-4(3), C-4(4), C-5(1), C-5(3), C-6(3), C-6(4), W-4(1), W-4(2)); REPAIRED — by narrowing 8 (C-3(1), C-3(3), C-3(4), C-5(2), C-6(1), C-6(2), W-4(3), W-4(4)); CONCEDED — reverted 0; STILL OPEN 3 (C-1(1) deposit identity, C-1(5) seventeen-source custody, C-5(4) version-compatibility map), plus the C-2(1) sub-item (ANA-666 One unverified at this pin).
 
 Decisions II-1–II-14: every REASONS AGAINST item carries a disposition above. Still open after this pass: II-2(b) (= C-1(5)); II-6(b) (independent analytic replay of Q-T4/T5); II-10 D8(d) in part (a mechanized numerical LP theorem and the general raw-to-repaired bridge — the build part of that item is repaired: both full Mathlib builds completed and both censuses matched); II-13 (W-1, withheld); II-14 (W-2, withheld); and the new ANA-110 item (its cited Lean modules are missing from this repository). Nothing was conceded or reverted in this pass: no foundation claim was withdrawn, and the paper corrections repair demonstrated wording errors in the sources rather than withdrawing claims.
+
+---
+
+## CODA merge note — 2027-01-01 (after pass III, before pass IV)
+
+**Revision checked** `178db83ee52e86618f3c6253d657997559bdfe4c` (PR #1958), compared with main `41809f6f4b` and with the separate Lean modules at `1d0e65e2c290f07be8da4b872a1b142a57fa2b97`. ANA-101 to ANA-110 were merged into `atlas/ANA-100-CODA`. This note records what moved, what was rechecked, and which open items it touches. It is not a new reading of the papers, and no ledger status changed. **AuthorityEffect: None.**
+
+### Evidence from this check
+
+| Check | Result |
+|---|---|
+| Papers, ledgers, change logs | A line-by-line comparison, with file paths normalized, found every claim row, status and proof line in the merged files. What was left out: part title blocks (including the part version numbers), repeated descriptions of the layer table, and the GTLA monograph's list of Lean files. |
+| Lean declarations | 664 distinct names before, 654 after. Ten repeated declarations were removed; none is cited in a paper or ledger. Nine more were restated, by renaming bound variables or by using the shared `Factors` definition. |
+| Lean build | The merged package, on Lean 4.35.0 with Mathlib `v4.35.0`: `lake build` exit 0, 70 modules, no `sorryAx`. This replaces the separate 4.33.0 and 4.34.0-rc1 pins. |
+| Axiom census | The ten stored `axiom_report.txt` files hold 522 entries. 517 came out the same on 4.35.0. The other 5 are removed duplicates. |
+| Python, per part | Base 111 passed, 33 failed, 4 errors; prim 81 passed; FOC 51; FDA 107; MUR 91 passed, 3 failed; OR 56 passed, 3 failed; CS 53; CS-Q 102 passed, 1 failed; Q 35; A 91; GTLA 178 passed, 1 failed. Each part matches its separate package on main, except MUR (two more pass) and A (one more passes). Python 3.13, with numpy, matplotlib and PyMuPDF installed. |
+
+The `.lean` files that stood in ANA-100 to ANA-109 on main just before the merge were joined copies with altered namespaces, so most names cited in the ledgers did not resolve in them. The merged package starts from the separate modules at `1d0e65e2c2`, which are the ones passes II and III built.
+
+### Decisions on the foundation text
+
+**M-1 — ADOPTED: a table saying where each row's material is now.** **REASON FOR** — The folders behind D1–D10 are gone, and a reader following current main would not find them. **REASONS AGAINST** — (1) Two sets of links can drift apart. The old links stay as the record of what passes I–III read, and the new ones are pinned to one commit. (2) A new location could be read as a new check of the row. The text says the quoted statuses are unchanged.
+
+**M-2 — ADOPTED: D10 and the owed list, Lean now present.** **REASON FOR** — D10 said the Lean modules "are absent from this repository". Lean in the eight cited namespaces was added on 2026-12-30 (`a04c8d2630`, PR #1853), in `fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean`, and is now `lean4/Coda/Prim/Axiomatics.lean`. **REASONS AGAINST** — (1) A matching name does not show that the text matches the sealed derivation `3100c4e`; the row says this is unchecked. (2) The ledger's own table says several of these declarations cover less than the claim they sit under, for example E7. No claim label in D10 was raised.
+
+Before (D10): "are absent from this repository — the package has no `lean4/` directory — so their stated compile status is UNVERIFIED here; the claim map anchors them to the external sealed derivation `3100c4e`."
+
+Before (owed list): "remains a conditional conjecture, and the Lean modules its ledger cites are not in this repository."
+
+**M-3 — ADOPTED: two sentences on the 4.35.0 rebuild in the verification paragraph.** **REASON FOR** — The toolchain behind the current files changed. **REASONS AGAINST** — The rebuild checks the same statements on a newer version and adds no evidence for any prose claim. The pass II and III receipts stay as written.
+
+### Open items this touches
+
+| Item | State after the merge |
+|---|---|
+| ANA-110 Lean modules (pass III, new item) | Narrowed. The Lean is present and compiles. STILL OPEN: comparing it with `dbccpage/19L57G1` at `3100c4e`. |
+| C-1(1) deposit identity | STILL OPEN. The manifests and `zenodo_metadata.json` files left the tree in `eefbdcc1db` (2026-12-28). Read them at its parent, `1d0e65e2c2`. |
+| C-1(5) seventeen-source custody | STILL OPEN, unchanged. `source_manifest.json` is still missing, and the base Python failures include tests that need it. |
+| C-2(1) sub-item, ANA-666 One | STILL OPEN. The link in ANA-100 is still broken. ANA-100 now has a change log to record the repair in. |
+| C-5(4) version map | STILL OPEN. The merged paper at this revision no longer prints the part versions (Q 3.1.1, CS 1.2, CS-Q 3.0.1); they are in the separate papers at `771b2ebc`. |
+| Repeated declarations in the merged Lean | New. 38 names are still declared twice across four modules (`Base/Discipline`, `Base/DisciplineCore`, `Base/Foundations`, `Foc/Foundations`) and `Shared/Foundations`, so those modules cannot all be imported together. Reported to the merge work. |
+
+II-6(b), II-10 D8(d), W-1, W-2 and W-3 are not affected.
