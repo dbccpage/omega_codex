@@ -1,0 +1,9 @@
+sha256: 166a2a599d7a9d5fdf359d85de245b18b3a7ddb577f1484bc9bdb11a3352619f
+prompt_sha256: "c20c5247525dc112c485b2b945ab6cc61910b9e5307916d9f622fb879410dbba"
+prompt_file: "reggewalk_prompt_short-j4.yaml"
+step: "screen short spin 4 trial 1"
+source: "screen/short-4-1.json"
+finish: "stop"
+checks: {"status": "pass", "W": [true, true, true, true, true, true, true, true, true], "W_length_ok": true, "T": [true, true, true, true, true, true, true, true, true], "T_length_ok": true, "left": true, "right": true}
+response: |2-
+  [[ "1/9","-1/18","-23/1386","73/1386","-467/18018","-83/2574","103/2574","56/1287","14/1287"],["1/729","1/1944","-60835/2662500456","-389017/380357208","-101847563/649945944648","571787/1550361384","1092727/1311844248","-878080/710582301","46648/2131746903"],"218089/324648324","218089/324648324"]

@@ -27,11 +27,11 @@ def slug(text, used):
     return candidate
 
 
-def yaml_text(digest, meta, prompt):
+def yaml_text(digest, meta, text, key="prompt"):
     head = f"sha256: {digest}\n" + "".join(f"{k}: {json.dumps(v)}\n" for k, v in meta.items())
-    keep = "+" if prompt.endswith("\n\n") else "" if prompt.endswith("\n") else "-"
-    body = "".join(f"  {line}\n" if line else "\n" for line in prompt.removesuffix("\n").split("\n"))
-    return f"{head}prompt: |2{keep}\n{body}"
+    keep = "+" if text.endswith("\n\n") else "" if text.endswith("\n") else "-"
+    body = "".join(f"  {line}\n" if line else "\n" for line in text.removesuffix("\n").split("\n"))
+    return f"{head}{key}: |2{keep}\n{body}"
 
 
 def title_of(step, kind, text):
@@ -65,6 +65,30 @@ def prompts():
     return by_step
 
 
+def responses(by_step):
+    """One golden response file per recorded reply, linked to the prompt that elicited it."""
+    used = set()
+    for folder in sorted(WALK.glob("expedition_*/RW-*")):
+        step = folder.name
+        for name, kind in (("response.md", ""), ("response_main.md", "main"), ("response_eval.md", "eval")):
+            source = folder / name
+            if not source.exists():
+                continue
+            raw = source.read_bytes()
+            text, digest = raw.decode("utf-8"), hashlib.sha256(raw).hexdigest()
+            prompt_digest, prompt_file, _ = by_step[(step, kind)]
+            stem = step.lower().replace("-", "")
+            label = " ".join(filter(None, [stem, kind, "response"]))
+            target = OUT / "responses" / f"reggewalk_response_{slug(label, used)}.yaml"
+            meta = {"prompt_sha256": prompt_digest, "prompt_file": prompt_file,
+                    "step": step, "role": kind or "research", "source": str(source.relative_to(WALK))}
+            target.write_text(yaml_text(digest, meta, text, key="response"), encoding="utf-8", newline="")
+            loaded = yaml.safe_load(target.read_bytes())
+            assert loaded["response"] == text, target
+            assert hashlib.sha256(loaded["response"].encode()).hexdigest() == loaded["sha256"], target
+            assert loaded["prompt_sha256"] == prompt_digest and loaded["prompt_file"] == prompt_file, target
+
+
 def emit(kind, used, name, fields):
     label = re.sub(r"^(AB|OP)-(REVIEW: |RW2: |RW2-SCREEN: )?", "", name)
     target = OUT / kind / f"reggewalk_{KINDS[kind]}_{slug(label, used[kind])}.json"
@@ -82,10 +106,11 @@ def sections(markdown, prefix):
 
 
 def main():
-    for folder in ("prompts", *KINDS):
+    for folder in ("prompts", "responses", *KINDS):
         shutil.rmtree(OUT / folder, ignore_errors=True)
         (OUT / folder).mkdir()
     by_step = prompts()
+    responses(by_step)
     used = {kind: set() for kind in KINDS}
 
     # 1. Items each walk step reported in its own record.

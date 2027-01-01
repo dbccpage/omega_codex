@@ -20,8 +20,8 @@ class Walk:
     def __init__(self, folder, prefix):
         self.root, self.prefix = HERE / folder, prefix
         self.out = self.root / "extracted"
-        self.used = {kind: set() for kind in ("prompt", "antibody", "operad")}
-        for name in ("prompts", "antibodies", "operads"):  # keeps README.md
+        self.used = {kind: set() for kind in ("prompt", "antibody", "operad", "response")}
+        for name in ("prompts", "responses", "antibodies", "operads"):  # keeps README.md
             shutil.rmtree(self.out / name, ignore_errors=True)
         (self.out / "prompts").mkdir(parents=True)
 
@@ -34,6 +34,19 @@ class Walk:
         assert loaded["prompt"] == text and loaded["sha256"] == digest, target
         return digest, target.name
 
+    def response(self, label, prompt, text, meta):
+        """Write one golden response file, linked to the prompt that elicited it."""
+        digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+        folder = self.out / "responses"
+        folder.mkdir(exist_ok=True)
+        target = folder / f"{self.prefix}_response_{slug(label, self.used['response'])}.yaml"
+        full_meta = {"prompt_sha256": prompt[0], "prompt_file": prompt[1], **meta}
+        target.write_text(yaml_text(digest, full_meta, text, key="response"), encoding="utf-8", newline="")
+        loaded = yaml.safe_load(target.read_bytes())
+        assert loaded["response"] == text and loaded["sha256"] == digest, target
+        assert loaded["prompt_sha256"] == prompt[0] and loaded["prompt_file"] == prompt[1], target
+        return digest, target.name
+
     def item(self, kind, label, prompt, basis, **fields):
         folder = self.out / {"antibody": "antibodies", "operad": "operads"}[kind]
         folder.mkdir(exist_ok=True)
@@ -43,7 +56,8 @@ class Walk:
 
 
 def qm_gr():
-    """Every call has a receipt; repeated trials send the same text, so one file per text."""
+    """Every call has a receipt; repeated trials send the same text, so one prompt file per text.
+    Each receipt still gets its own response file: trials can return different replies."""
     walk, calls = Walk("regge_walk_qm_gr", "reggewalk"), {}
     for screen in ("screen", "bound_screen", "next_screen"):
         for receipt in sorted((walk.root / screen).glob("*.json")):
@@ -54,8 +68,15 @@ def qm_gr():
         screen, data, _ = uses[0]
         name = {"screen": "screen", "bound_screen": "bound", "next_screen": "next"}[screen]
         spin = f"j{data['spin']}" if screen == "screen" else ""
-        walk.prompt(f"{name} {data['level']} {spin}".removeprefix("screen "), text,
-                    {"step": f"{screen} {data['level']} spin {data['spin']}", "sources": [u[2] for u in uses]})
+        prompt = walk.prompt(f"{name} {data['level']} {spin}".removeprefix("screen "), text,
+                              {"step": f"{screen} {data['level']} spin {data['spin']}",
+                               "sources": [u[2] for u in uses]})
+        for screen, data, relpath in uses:
+            name = {"screen": "screen", "bound_screen": "bound", "next_screen": "next"}[screen]
+            walk.response(f"{name} {data['level']} {data['spin']} t{data['trial']}", prompt,
+                          data.get("raw_response", ""),
+                          {"step": f"{screen} {data['level']} spin {data['spin']} trial {data['trial']}",
+                           "source": relpath, "finish": data.get("finish"), "checks": data.get("checks")})
 
 
 def section(text, start, end):
@@ -101,6 +122,13 @@ def research_logs():
         walk.item(kind, name, by_name[stem][0], "reported in the response to this prompt",
                   name=name, definition=definition, source=source)
 
+    # One golden response file per recorded reply. NSE0_SG007-010 have no response.md:
+    # their replies were folded into the next prompt's accumulated state, not kept verbatim.
+    for stem in ("rw_001", "sg_meta_001", "sg_meta_002"):
+        source = f"{stem}_response.md"
+        walk.response(f"{stem} response", by_name[stem][0],
+                      (walk.root / source).read_text(encoding="utf-8"), {"step": stem, "source": source})
+
 
 def two_rules():
     walk = Walk("the_two_rules", "tworules")
@@ -112,6 +140,11 @@ def two_rules():
                                     (folder / "prompt.txt").read_bytes().decode("utf-8"),
                                     {"step": step, "basin": record["basin"],
                                      "source": str((folder / "prompt.txt").relative_to(walk.root))})
+        response_source = folder / "response.md"
+        walk.response(f"{step.replace('-', '')} {record['basin']} response", prompts[step],
+                      response_source.read_bytes().decode("utf-8"),
+                      {"step": step, "basin": record["basin"],
+                       "source": str(response_source.relative_to(walk.root))})
     # Only TR-006 was asked for, and returned, an antibody. No reply defines an operad.
     source = "expedition_i/TR-006/response.md"
     reply = json.loads((walk.root / source).read_text(encoding="utf-8"))

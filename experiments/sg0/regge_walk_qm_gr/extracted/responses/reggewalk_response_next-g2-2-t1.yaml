@@ -1,0 +1,30 @@
+sha256: e7c4e576c4bb90c6da753407b4104ffd1df6bbaed96330cbc96ed61733e01057
+prompt_sha256: "e139458f6ba9ae181c1cff7526ede5b66b201b29d2a600b2fc2b924bfabbfcaf"
+prompt_file: "reggewalk_prompt_next-g2.yaml"
+step: "next_screen g2 spin 2 trial 1"
+source: "next_screen/g2-2-1.json"
+finish: "stop"
+checks: {"status": "format", "W": [false, false, false, false, false], "W_length_ok": false, "T": [false, false, false, false, false], "T_length_ok": false, "left": false, "right": false}
+response: |2-
+  {
+    "model": "Ponzano-Regge regular tetrahedron",
+    "spins": [2, 2, 2, 2, 2, 2],
+    "j": 2,
+    "index": "w = z - 6",
+    "prefactor": "1/396900",
+    "signed_summands": [
+      {"w": 0, "value": 630},
+      {"w": 1, "value": -40320},
+      {"w": 2, "value": 22680},
+      {"w": 3, "value": 0},
+      {"w": 4, "value": 0}
+    ],
+    "weighted_summands": [
+      "1/630",
+      "-32/315",
+      "2/35",
+      "0",
+      "0"
+    ],
+    "sum": "-3/70"
+  }

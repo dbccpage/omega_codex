@@ -1,0 +1,14 @@
+sha256: 01bcab74acd94408fb21efccaafe0cdd59f4ebece349384b73facd681e770c84
+prompt_sha256: "279d1ff0b02b020e4d80db4bf50734065535cc9a54fd9d33ca4bea99c2dc73c9"
+prompt_file: "reggewalk_prompt_full-j2.yaml"
+step: "screen full spin 2 trial 2"
+source: "screen/full-2-2.json"
+finish: "stop"
+checks: {"status": "pass", "W": [true, true, true, true, true], "W_length_ok": true, "T": [true, true, true, true, true], "T_length_ok": true, "left": true, "right": true}
+response: |2-
+  [
+    ["1/5", "-1/10", "-3/70", "4/35", "2/35"],
+    ["1/125", "3/1000", "-27/68600", "-64/6125", "72/42875"],
+    "9/4900",
+    "9/4900"
+  ]
