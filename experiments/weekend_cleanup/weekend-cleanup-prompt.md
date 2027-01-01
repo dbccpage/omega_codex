@@ -50,10 +50,6 @@ Work from PR #1914's branch, `claude/project-thread-lqwmcf`. Leave that PR unmer
 | `simplicial_entropy_schedule.rs` | TFQM `SimplicialAreaLawPageCurve` | Already has Lean; stay in QM |
 | `simplicial_grav.rs` | None checked | Runner code; probably no Lean |
 
-## Known breakage, do not fix here
-
-`src/physics/quantum_physics` does not build: its `Cargo.toml` points to `code/rust/...`, which is not in the repo. Report it and move on.
-
 ## Done when
 
 - Both MUB6 maps parse as YAML, cover all 30 claims, and every path in them exists (check with a script).
