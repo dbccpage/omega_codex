@@ -1,0 +1,28 @@
+[package]
+name = "algebraic_fields"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+description = "Exact algebraic fields: rational matrix algebra, cyclotomic towers, Gaussian identities and U1 phase completion (AuthorityEffect None)"
+
+# Moved 2027-01-01 from code/rust/math/algebraic_fields (restored from
+# a23389c7c^, the last tree before the code/ consolidation deleted it) into
+# src/omega_engine_v0_runtime/crates/omega_algebraic_fields, alongside the
+# other math crates moved on 2027-01-01. Package name kept as
+# `algebraic_fields`, following the omega_linear_algebra precedent.
+# The governance build hook (build.rs + [build-dependencies] governance)
+# was dropped: the governance crate did not move into src/, and none of
+# the other moved crates carry a build.rs.
+
+[dependencies]
+blake3 = "1.5"
+omega_number_theory = { path = "../omega_number_theory" }
+linear_algebra = { path = "../omega_linear_algebra" }
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-integer = "0.1"
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+thiserror = "2"

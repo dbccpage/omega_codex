@@ -28,7 +28,7 @@ engine_combinatorics = { path = "../../../code/rust/math/combinatorics" }
 engine_category_theory = { path = "../../../code/rust/math/category_theory" }
 engine_lie_theory = { path = "../../../code/rust/math/lie_theory" }
 engine_majorana = { path = "majorana" }
-algebraic_fields = { path = "../../../code/rust/math/algebraic_fields" }
+algebraic_fields = { path = "../../omega_engine_v0_runtime/crates/omega_algebraic_fields" }
 constants = { path = "../../../code/rust/core/constants" }
 num-rational = { version = "0.4", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }
