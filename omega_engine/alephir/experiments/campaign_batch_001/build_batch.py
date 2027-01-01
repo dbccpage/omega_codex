@@ -244,7 +244,7 @@ def main(argv: list[str]) -> int:
     code, output, oom, peak = capped(
         [str(ALEPH_IR), "audit", "--out", str(out_dir), "--project", str(work),
          "--olean-root", str(work / ".lake" / "build" / "lib" / "lean"),
-         "--exporter", str(EXPORT_IR), "--jobs", "1", "--verify-top", "50"], 3600)
+         "--exporter", str(EXPORT_IR), "--jobs", "1", "--verify-top", os.environ.get("ALEPH_VERIFY_TOP", "50")], 3600)
 
     receipt = {
         "batch_id": batch_id,

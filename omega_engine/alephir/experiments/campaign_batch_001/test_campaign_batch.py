@@ -93,3 +93,14 @@ class TestAccounting(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFinishReplay(unittest.TestCase):
+    def test_only_rows_without_a_generated_check_are_left(self) -> None:
+        import finish_replay
+        cands = [{"request_id": i} for i in "abcd"]
+        rows = [{"request_id": "a", "attempts": [{"status": "proved"}]},
+                {"request_id": "b", "attempts": []},
+                {"request_id": "c", "attempts": [{"status": "not-generated"}]},
+                {"request_id": "d", "invalid_candidate": True, "attempts": [{"status": "failed"}]}]
+        self.assertEqual([c["request_id"] for c in finish_replay.unchecked(cands, rows)], ["b", "c", "d"])
