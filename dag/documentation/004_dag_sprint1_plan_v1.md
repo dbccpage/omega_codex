@@ -74,6 +74,14 @@ The one uniform scope (claim ledgers, 1 shape in 17) proves the estate can hold 
 
 **Decision B — node object form and taxonomic address (Sprint 2 contract input).** The census gives Sprint 2 everything it needs: the 20-field universal inventory above is the proposed content of a uniform markdown header/front-matter for a per-node file, and the address question is open in a specific way — a unique code already exists per node, so the decision is whether the Dewey-like address is (1) a new hierarchical classification assigned per node (with the spine's 1,401 unaddressed nodes and B-INTAKE's 2,473-node pile-up as the known defects to repair), (2) derived mechanically from existing fields (layer + subjects + code), or (3) not per-node at all, keeping spine classification and dropping the address idea. This plan recommends (1) designed in Sprint 2 against the census, with (2) as the fallback if assignment cost is too high — but the choice is Jeremy's, and no template is settled here.
 
+## 4a. Decisions recorded (2027-01-01, owner)
+
+**Decision A — Freeze.** The stale-evidence policy is *freeze*: pinned hashes and receipts are never rewritten; stale remains a permanent finding class. Rebind is rejected (it would destroy the record of what changed). Dual-record is not adopted now; it may be added in a later sprint on top of the frozen originals if a current-bytes field is ever wanted. Freeze forecloses nothing.
+
+**Decision B — New hierarchical address, stored.** Sprint 2's contract will design a Dewey-like hierarchical address assigned per node and stored as its own field on the node object (stability is the point: an address must not move when classifications are re-derived). Existing fields (layer, subjects, spine, code) may be used as the *initial assignment heuristic* only; the stored address, once assigned, is the address. Dropping the address idea was considered and rejected. The known defects the design must repair: 1,401 spine-unaddressed nodes and the B-INTAKE pile-up (2,473 nodes under one classification value).
+
+Neither decision authorizes Sprint 2 work; it remains a separate commission.
+
 ## 5. Prioritized repair recommendations (for Sprint 2/4 packaging, not authorized here)
 
 1. **Validator custody (small, high value):** re-point or retire the README's `dag_v2_gate` and v2-tools commands; until then the audit script is the only gate and docs should say so.
