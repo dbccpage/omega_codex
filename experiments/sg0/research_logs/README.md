@@ -25,3 +25,7 @@ further rounds exist beyond RW-001.
 No repository code, Lean sources, or verification rules were changed by
 any of these calls. Claims in the responses are unverified mathematics
 from a single model pass, not host-verified receipts.
+
+## Regge Walk (regge_walk/)
+
+A 30-call walk was run with egge_walk/run_walk.py. It stopped after 7 calls (RW-007 hit the 32k token cap on hidden reasoning, no retries), total about USD 0.048. See egge_walk/REPORT.md. The earlier statement that the walk stopped before any call is superseded.

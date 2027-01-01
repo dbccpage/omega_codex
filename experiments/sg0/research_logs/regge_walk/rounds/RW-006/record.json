@@ -1,0 +1,92 @@
+{
+ "round": "RW-006",
+ "selected_lift": null,
+ "alternative_lifts": [],
+ "new_terms": [
+  "multi-generator cycle lattice",
+  "primitive face-defect subgroup",
+  "exactness-cocycle separation modulo composite m",
+  "split-intermediate path potential",
+  "rank-insufficiency countermodel"
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "status": "CHECKED",
+   "text": "For the specified five-edge graph, ker(partial_1)=Z gamma_1 + Z gamma_2 and partial_1 partial_2=0 for D1-D4."
+  },
+  {
+   "id": "C2",
+   "status": "CHECKED",
+   "text": "The restricted partial_2 Smith forms are (1,6), (1,4), (1,1,0), and diag(3,0) plus zeros for D1-D4 respectively."
+  },
+  {
+   "id": "C3",
+   "status": "CHECKED",
+   "text": "H1 is Z/6, Z/4, 0, Z/3+Z for D1-D4; H2 is 0,0,Z,Z^3. D1-D3 are full rank, D4 has saturation Z gamma_1 and torsion index 3."
+  },
+  {
+   "id": "C4",
+   "status": "CHECKED",
+   "text": "Raw face-defect generated subgroups are 6Z,2Z,2Z,18Z; primitive ones are 3Z,Z,Z,9Z."
+  },
+  {
+   "id": "C5",
+   "status": "CHECKED",
+   "text": "Raw phi modulo 2 is exact, while primitive phi/2 modulo 2 is not exact; cocycle status and exactness differ, e.g. both are cocycles but not exact modulo 3 in D1 and D4."
+  },
+  {
+   "id": "C6",
+   "status": "CHECKED",
+   "text": "Reversing one edge occurrence breaks partial_1 partial_2=0 in every tested face; reversing a cycle constituent or whole multiple preserves closure, while whole-face reversal preserves divisibility/cocycle status but reverses sign."
+  },
+  {
+   "id": "C7",
+   "status": "CHECKED",
+   "text": "Splitting s into three integer parts (2,-4,2) preserves all cycle, SNF, torsion, saturation and defect invariants but changes intermediate local potentials (0,2,-2,0)."
+  },
+  {
+   "id": "C8",
+   "status": "CHECKED",
+   "text": "Rank-two face images can yield distinct H1 (Z/6, Z/4, 0), so rank alone is insufficient; raw mod-2 reduction hides the nontrivial primitive cycle class."
+  },
+  {
+   "id": "C9",
+   "status": "UNRESOLVED",
+   "text": "Whether certification and refusal can be reanalyzed as discharges of higher-order obligations without changing the R1/R2 taxonomy remains unresolved."
+  }
+ ],
+ "countermodels": [
+  "D1, D2 and D3 all have partial_2 rank 2 but H1 = Z/6, Z/4 and 0 respectively.",
+  "Raw phi has all edge values even and is exact mod 2, whereas primitive phi/2 has cycle values (3,5) and is not exact mod 2.",
+  "A single edge-occurrence reversal breaks cycle closure, whereas reversing a whole cycle occurrence preserves closure but changes its exact evaluation.",
+  "Four identical D4 faces leave the image 3Z gamma_1 unchanged while producing H2 = Z^3."
+ ],
+ "operads": [
+  {
+   "name": "MultiGeneratorFaceLattice",
+   "scope": "Finite connected directed graphs with abelian Z-valued 1-cochains and formal 2-cell attachments whose boundaries lie in ker partial_1; computes cycle-basis matrices, Smith data, saturation, H1/H2, raw and primitive defect subgroups, and exactness versus cocycle status modulo m.",
+   "evidence": "RW-006 D1-D4: rank-two shared-edge graph, multiple face generators, redundant faces, composite moduli 2,3,4,5, reversals and sum-preserving subdivision.",
+   "open_obligations": "Test cycle rank above two, higher composite Smith interactions, arbitrary torsion products, compensating multi-edge reversals, and subdivisions of several shared edges; extend beyond abelian composition only if a concrete failure requires it."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "Rank-Alone-Does-Not-Determine-Quotient",
+   "scope": "Finite integer matrices mapping into a free lattice, especially face-boundary maps into ker partial_1 with possible non-saturated images.",
+   "evidence": "RW-006: D1, D2 and D3 all have rank 2 but quotients Z/6, Z/4 and 0; D4 has rank 1 and free-plus-torsion quotient Z/3+Z.",
+   "open_obligations": "Pair with explicit Smith or determinantal-divisor certification; classify when additional columns change only torsion versus also saturation or kernel."
+  }
+ ],
+ "move_class": "neither",
+ "move_class_note": "Lattice/face/normalization steps are variously R1, R2, or ambiguous, but certification, refusal of rank-only/raw-reduction quotients, and negative reversal probes are clear neither operations because they change no object and resolve no object-level obstruction. Hence the aggregate contains a genuine neither class; no collapse of R1/R2 is forced.",
+ "ledger_line": "RW-006 [neither]: D1-D4 SNF (1,6)/(1,4)/(1,1)/(3); H1=Z6/Z4/0/Z3+Z; H2=0/0/Z/Z3; raw mod2 exact vs primitive not; edge flip breaks closure, cycle/face flips preserve closure; refusal/certification outside R1/R2.",
+ "open_obligations": [
+  "Test rank-three cycle lattices and matrices with several interacting composite Smith invariants.",
+  "Classify compensated multi-edge reversals that preserve both closure and selected modular cycle evaluations.",
+  "Determine general invariance of primitive integral normalization under signed subdivisions of edges shared by several faces.",
+  "Distinguish changes in image, saturation and kernel when faces are duplicated or removed.",
+  "Resolve whether certification and refusal are permanently additional move classes or discharges of higher-order obligations."
+ ],
+ "next_prompt": "RW-007: THREE-CYCLE COMPOSITE LATTICE AND COMPENSATED SIGNS. Work only with finite directed cells and Z-valued additive comparisons; introduce no geometry, metric, connection or physical interpretation. Use a connected rank-three graph with cycles gamma1,gamma2,gamma3 and a Z-cochain phi with cycle evaluations (12,18,30), presented so a primitive integer normalization exists. Compare D1 generated by (2 gamma1, 3 gamma2, 5 gamma3); D2 generated by (2 gamma1, gamma1+2 gamma2, 2 gamma2+3 gamma3); D3 generated by those plus (6 gamma1+6 gamma2+15 gamma3) and a duplicate face; and D4 generated by four distinct composite relations chosen to mix the three coordinates. For each compute exact partial_1 partial_2, Smith normal form, determinantal divisors, H1, H2, image saturation, and raw and primitive face defects. Test exactness versus cocycle status modulo 4,6,8,9,12. Probe single-edge reversal, compensated two-edge reversals that may restore closure, constituent-cycle reversal, whole-face reversal, and reversal of whole multiple-cycle terms; report closure and exact/modular evaluation effects separately. Subdivide an edge occurring in at least two faces using two independent signed integer sum-preserving splits and separate invariant Smith/defect data from intermediate potentials. Explicitly test R1/R2 on lattice construction, face attachment, primitive normalization, certification and refusal, and reversal probes; report clear neither operations without forcing them into R1/R2. Return exact certificates, at most one operad and one antibody, and a self-contained next prompt."
+}
