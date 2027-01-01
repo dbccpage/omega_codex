@@ -1,0 +1,244 @@
+{
+  "authority_effect": "None",
+  "calls": 20,
+  "host_statuses": {
+    "checked": 9,
+    "not_run": 8,
+    "refused": 3
+  },
+  "known_completion_tokens": 166689,
+  "known_cost_usd": "0.0325416054",
+  "known_prompt_tokens": 19110,
+  "limitations": [
+    "provider envelopes, exact provider IDs, finish reasons, reasoning tokens and latency were not retained"
+  ],
+  "missing_cost_records": 1,
+  "rounds": [
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 8300,
+      "host_status": "checked",
+      "known_cost_usd": "0.00089798",
+      "prompt_tokens": 618,
+      "response_sha256": "67ba6665f82f9834f23496d1ad951efcafb26077b8a09572d1de27f4621ef71e",
+      "round": "TR-001",
+      "statement": "Aleph and Aperion cannot claim a two-rule world from 'remove obstruction; otherwise build structure': the minimal two-point collision p(a)=p(b), d(a)!=d(b) is removed by p'=d, which is simultaneously repair and structure-building, while unrevised 'remove obstruction' can also be satisfied by deleting a case or changing the demand unless a same-task preservation rule is added.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 6069,
+      "host_status": null,
+      "known_cost_usd": "0.000890778",
+      "prompt_tokens": 854,
+      "response_sha256": "8b20655f31a3752e7290357aecb80904a13d773840c86bbaf1880f0396de2677",
+      "round": "TR-002",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 4392,
+      "host_status": "refused",
+      "known_cost_usd": "0.00142056",
+      "prompt_tokens": 858,
+      "response_sha256": "030bafe8ea63e1778d76e0f74234eb8b973102f5cdef23488145eeb0ca8d9cfa",
+      "round": "TR-003",
+      "statement": "The two-rule account does not survive the minimal two-point case without an extra same-task preservation rule: replacing p by the demand d removes the witnessed collision in one step, while weakening d or deleting a case also removes it without any report refinement, so 'remove obstruction; otherwise build structure' cannot by itself distinguish repair from abandonment or prove that its two branches are primitive rules.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 6611,
+      "host_status": "refused",
+      "known_cost_usd": "0.000939327",
+      "prompt_tokens": 635,
+      "response_sha256": "628217bcc0c3cd306a78862fbec30cdf4ed5ec313929766b5ca1b681c162383a",
+      "round": "TR-004",
+      "statement": "Absence of an observed obstruction on the finite observed set S licenses the structure-building branch.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 5568,
+      "host_status": null,
+      "known_cost_usd": "0.000829056",
+      "prompt_tokens": 896,
+      "response_sha256": "c5d572e075c9c22d001deed349f3144b8765b7dcf9365c8e4d31869f9cae4e62",
+      "round": "TR-005",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 6316,
+      "host_status": null,
+      "known_cost_usd": "0.000939132",
+      "prompt_tokens": 1004,
+      "response_sha256": "c5c41fc42e8045748fdf1bad698fa142a3f54b4d6de54278bc07f3c6b9c53144",
+      "round": "TR-006",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 5805,
+      "host_status": "checked",
+      "known_cost_usd": "0.001928799",
+      "prompt_tokens": 665,
+      "response_sha256": "0e03a429180611ebb618d6894bcfaed420d5d719c683f0a4f888ec06c5857150",
+      "round": "TR-007",
+      "statement": "Under the stated terms, 'remove obstruction; otherwise build' is not a primitive two-rule split: the otherwise branch requires either a hidden absence-certificate/search rule or it turns unavailable-witness status into build, and refinement-based composition loses the original witness unless the middle is typed by (X,p,d,witness-status).",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 8398,
+      "host_status": "checked",
+      "known_cost_usd": "0.001533946",
+      "prompt_tokens": 893,
+      "response_sha256": "22e96728c47bdbdfe69b2661c500eafbb84ccd4a2b20bfc5d8f034d2850ade68",
+      "round": "TR-008",
+      "statement": "No interpretation of \u201cremove obstruction; otherwise build\u201d saves a pure two-rule account: either \u201cotherwise\u201d uses unavailable-witness status and build is unsound, or it hides a third witness/certificate dispatch-and-stop primitive, while preservation of the original (X,p,d,witness) remains a necessary invariant.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 13357,
+      "host_status": null,
+      "known_cost_usd": "0.001895949",
+      "prompt_tokens": 1265,
+      "response_sha256": "931ddcaad818df5d7a508829ab54d517739348569efd031130e87ee0dde328f2",
+      "round": "TR-009",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 11493,
+      "host_status": "refused",
+      "known_cost_usd": "0.001608321",
+      "prompt_tokens": 869,
+      "response_sha256": "ad1250f86e306885c13e46fc3fdc800c2d3ede87ced59fca2d90c5fd5dfa2246",
+      "round": "TR-010",
+      "statement": "The n=2 fin checker accepts F (no triple pairwise P-and-D obstruction) and rejects T (a demonstrated three-element obstruction) on the same stated domain, so acceptance certifies only bounded coverage and rejection here is a completeness/coverage failure, not evidence against the original two-rule task.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 15469,
+      "host_status": "checked",
+      "known_cost_usd": "0.002790739",
+      "prompt_tokens": 1162,
+      "response_sha256": "90d91f0b07c509bb4f5777f504c71635980611da51fd3b0ad25436f69ad9daaf",
+      "round": "TR-011",
+      "statement": "R1 repairs do not commute under the untyped two-rule account: an n=3 report-only, demand-preserving pair-keyed witness gives different terminal partitions with a retained obstruction in one order, while allowing demand changes gives an n=2 witness; under strict same-task preservation plus retargeting all report refinements commute, so commutation is determined by a hidden witness-availability/retargeting rule rather than by 'remove obstruction; otherwise build structure'.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 2312,
+      "host_status": null,
+      "known_cost_usd": "0.00080532",
+      "prompt_tokens": 931,
+      "response_sha256": "e6c72b7c39abfcdb51ee9e15d567183ce627b9ee6b01457419415a4fb5485f02",
+      "round": "TR-012",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 5534,
+      "host_status": null,
+      "known_cost_usd": "0.000853548",
+      "prompt_tokens": 1172,
+      "response_sha256": "cc4f515a0f64471e3c1dcbe88559f09b1d2eefef45c0881196d972bd1f20e206",
+      "round": "TR-013",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 6923,
+      "host_status": "checked",
+      "known_cost_usd": "0.00076413",
+      "prompt_tokens": 653,
+      "response_sha256": "71ea9e9fd1d8b64c21c9b74a145214d5318ac02699282202d39c739ca1073718",
+      "round": "TR-014",
+      "statement": "Aleph and Aperion do not survive a two-rule reading of 'remove obstruction; otherwise, build structure' when witness replacement is allowed: without an explicit UNKNOWN status, a fixed demand version, and an atomic commit boundary, the host can infer absence from an unavailable witness and can both repair and build in one refinement, so the two rules are neither safe nor mutually exclusive.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 12755,
+      "host_status": "checked",
+      "known_cost_usd": "0.00142906",
+      "prompt_tokens": 1396,
+      "response_sha256": "5d2cac689ce977500d8c96b92a1f16ec1b26021d88aad3a15714eafd368ddb0c",
+      "round": "TR-015",
+      "statement": "Within the stated finite fixed-domain, fixed-demand scope, Aleph/Aperion can survive a two-trigger account of 'remove obstruction; otherwise build' without a hidden UNKNOWN status or third primitive rule: a total typed readout (X,p,d) makes W decidably nonempty or empty, and witness-splitting refinement preserves the old witness and the task. The n=1 countermodel is vacuous, and the two-point replacement p'=d is a legitimate refinement when d refines p rather than abandonment. This contradicts the prior claim that no two-rule reading survives and leaves any claimed operad necessity unsupported.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 11164,
+      "host_status": "checked",
+      "known_cost_usd": "0.00407484",
+      "prompt_tokens": 620,
+      "response_sha256": "3c9f30efc04c3f9507c0737d540e966eb7fdb026963153fb86ce6e6a105d151e",
+      "round": "TR-016",
+      "statement": "A two-rule account of Aleph and Aperion is untenable: at minimum it needs three decision statuses, W, U, and A, plus versioned transitions that distinguish a legitimate report refinement from a hidden loss of witness caused by changed coverage, demand, domain, or acceptance terms.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 11403,
+      "host_status": "checked",
+      "known_cost_usd": "0.0037447704",
+      "prompt_tokens": 980,
+      "response_sha256": "e664eae0e778abf84289debc33813df7337656a7414887fab2d6029c9f2a57c6",
+      "round": "TR-017",
+      "statement": "Unrestricted survival of a two-rule 'remove obstruction; otherwise build' account under replacement is false: in the two-point total model, the original witness (0,1) disappears both when demand is changed (D to E) and when report is replaced by the original demand (P to Q), so an unversioned otherwise branch can fire on a changed record. The same counterexample does not establish a third U status in the unchanged total scope; it establishes only that p, d, coverage, and acceptance terms must be protected or versioned, and that step 15's claim that witness-splitting preserves the old witness requires a historical witness that is no longer present in the current readout.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 9524,
+      "host_status": "checked",
+      "known_cost_usd": "0.00351729",
+      "prompt_tokens": 985,
+      "response_sha256": "7e1a6434225a15dac89f050a72d21a74e7a9a42100d1d96f965a36a8ec76f15c",
+      "round": "TR-018",
+      "statement": "Step 16's claim that three decision statuses W, U, and A are universally minimal is false: on a total, unchanged comparison domain, every pair is decidable as W or demonstrated absence A, U has empty extension, and W/A suffice; U becomes necessary only when Q_t is non-total or the comparison terms have changed.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 15289,
+      "host_status": null,
+      "known_cost_usd": "0.00167806",
+      "prompt_tokens": 1356,
+      "response_sha256": "8119277de8ef9ef293fe456dd5ab59579903c42fcd4a0d5feef9be63b3794385",
+      "round": "TR-019",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 7,
+      "host_status": null,
+      "known_cost_usd": null,
+      "prompt_tokens": 1298,
+      "response_sha256": "376bde7986cc2f8fd182f04e745c607933760bea7c306ea6e8e992b7f70be25a",
+      "round": "TR-020",
+      "statement": null,
+      "status": "malformed"
+    }
+  ],
+  "settled_calls": 20,
+  "source_ledger_sha256": "2fc9d9993e3fb1fd2b39e8b5f8d5a8f0c3247aee89994906555c8b6f85097d6b",
+  "statuses": {
+    "answered": 12,
+    "malformed": 8
+  }
+}

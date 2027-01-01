@@ -1,8 +1,11 @@
+import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
 from omega_engine_nano.code.engine import NanoEngine, RunConfig, replay
+from omega_engine_nano.code.export_walk import export_walk
 from omega_engine_nano.code.prompts import Step
 from omega_engine_nano.code.providers import ModelReply, ScriptedProvider
 from omega_engine_nano.code.records import Basin
@@ -34,3 +37,35 @@ class EngineTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "rotate basin"):
                 engine.call(step)
             self.assertEqual(len(replay(path)), 3)
+
+    def test_walk_export_preserves_evidence_and_nulls(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            ledger = root / "ledger.jsonl"
+            config = RunConfig("Test evidence.")
+            NanoEngine(ScriptedProvider(), ledger, config).call(
+                Step(1, Basin.SYMBOL_GAME, "Find a collision.", "Return a finite table."))
+            # Use the same model ID, but a malformed result in the second round.
+            NanoEngine(MalformedProvider(), ledger, config).call(
+                Step(2, Basin.ANTIBODY, "Attack.", "Return a trigger and control."))
+            before = ledger.read_bytes()
+            out = root / "expedition_i"
+            summary = export_walk(ledger, out)
+            self.assertEqual(summary["source_ledger_sha256"], hashlib.sha256(before).hexdigest())
+            self.assertEqual(summary["statuses"], {"answered": 1, "malformed": 1})
+            self.assertEqual(summary["missing_cost_records"], 1)
+            for reservation, settlement in replay(ledger):
+                round_dir = out / f"TR-{reservation['step']:03d}"
+                self.assertEqual({p.name for p in round_dir.iterdir()},
+                                 {"prompt.txt", "response.md", "raw.json", "record.json", "usage.json"})
+                self.assertEqual((round_dir / "response.md").read_text(), settlement["response"])
+                raw = json.loads((round_dir / "raw.json").read_text())
+                self.assertEqual(raw["reservation"], reservation)
+                self.assertEqual(raw["settlement"], settlement)
+                self.assertIsNone(raw["provider_response"])
+                usage = json.loads((round_dir / "usage.json").read_text())
+                self.assertIsNone(usage["finish"])
+                self.assertIsNone(usage["latency_s"])
+            self.assertEqual(ledger.read_bytes(), before)
+            with self.assertRaisesRegex(ValueError, "already exists"):
+                export_walk(ledger, out)

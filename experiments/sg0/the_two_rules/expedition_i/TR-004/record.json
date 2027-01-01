@@ -1,0 +1,53 @@
+{
+  "authority_effect": "None",
+  "basin": "cross_examination",
+  "parse_diagnostic": null,
+  "proposal": {
+    "assumptions": [
+      "comparison domain D",
+      "finite observed set S",
+      "report p",
+      "demand d",
+      "observed compatibility Obs(S,p,d)",
+      "witnessed obstruction pair",
+      "open status U",
+      "exhaustive-absence status A",
+      "report refinement",
+      "status-indexed update policy",
+      "acceptance condition"
+    ],
+    "check": {
+      "kind": "fin",
+      "payload": {
+        "fail": [
+          "all x. all y. (SameP(x,y) -> SameD(x,y))"
+        ],
+        "hold": [
+          "(ex x. S(x)) and (ex y. ex z. (y != z and not S(y) and not S(z) and SameP(y,z) and not SameD(y,z))) and (all x. all y. ((S(x) and S(y) and SameP(x,y)) -> SameD(x,y)))"
+        ],
+        "n": 3,
+        "rel": {
+          "S": 1,
+          "SameD": 2,
+          "SameP": 2
+        }
+      }
+    },
+    "evidence": "Replacement formulation: fix D, S subset D, p, d. Define Obs(S,p,d) as all x,y in S with p(x)=p(y) imply d(x)=d(y). Use three statuses: W exists when a witnessed obstruction occurs in S; U exists when W is absent and S != D; A exists when W is absent and S = D or exhaustive proof covers D. Policies are status-indexed: under W, either refine p or record a demand/domain edit with its cost; under U, gather observations or state an assumption, not build; under A, add structure. This is not a two-rule world: refinement can both repair an obstruction and build a partition. Finite observation is only Obs(S). The inference Obs(S) -> Obs(D) is invalid unless S = D or an exhaustive theorem is supplied. The proposed action must name the status it uses. Countermodel: D={a,b,c}, S={a}, with b,c unobserved, p(b)=p(c), d(b)!=d(c), and no observed obstruction in S. Obs(S) holds, W is absent, U holds, but Obs(D) fails. Changing d to make d(b)=d(c), deleting b or c, or weakening acceptance to no obstruction in S makes the failure vanish without solving the original task; treating U as A is a hidden rule. The first claim that fails under the rewrite is: absence of an observed obstruction on S licenses the structure-building branch. It fails in U because absence of a witness is not demonstrated global absence. Strongest rival account: a status-indexed revision system with recorded edits and witness-retention costs, not two primitive rules.",
+    "kind": "counterexample",
+    "next_attack": "What recorded evidence distinguishes open status U from exhaustive absence A, and who bears the cost when a demand change, case deletion, or weakened acceptance erases an old obstruction?",
+    "statement": "Absence of an observed obstruction on the finite observed set S licenses the structure-building branch."
+  },
+  "rejected_response_json": null,
+  "request_sha256": "8f2cb4fc26f950a2c075fdf785d6d36e1a754876ac5a6faf9d24601489d452fc",
+  "reservation_sha256": "80132ca8c39ea96f6f1ad24c8ebab8ed87bb4da85adc3d59fa00e7594603de09",
+  "response_sha256": "628217bcc0c3cd306a78862fbec30cdf4ed5ec313929766b5ca1b681c162383a",
+  "round": "TR-004",
+  "settlement_sha256": "1560baa159c1aa3ab6a4b1663c9a64b59ee4cf2e7657831c9a40dc1159e28d37",
+  "status": "answered",
+  "step": 4,
+  "verification": {
+    "detail": "malformed structure: 'int' object is not iterable",
+    "status": "refused"
+  }
+}

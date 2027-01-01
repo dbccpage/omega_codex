@@ -1,0 +1,131 @@
+"""Read-only ledger replay and Regge expedition-style evidence export.
+
+No provider calls. raw.json is the recorded Nano event pair, NOT a recovered
+provider response. The original provider envelope was not retained.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from collections import Counter
+from decimal import Decimal
+from pathlib import Path
+
+from .engine import replay
+from .records import Proposal
+
+
+def _json(value: object) -> str:
+    return json.dumps(value, indent=2, ensure_ascii=True, sort_keys=True, allow_nan=False) + "\n"
+
+
+def _diagnostic(response: str | None) -> tuple[str | None, object]:
+    if response is None:
+        return "response unavailable", None
+    try:
+        value = json.loads(response)
+    except ValueError as exc:
+        return f"invalid JSON: {exc}", None
+    try:
+        Proposal.from_json(value)
+    except (ValueError, KeyError, RecursionError, TypeError) as exc:
+        return f"proposal schema rejected: {exc}", value
+    return None, None
+
+
+def export_walk(ledger: Path, out: Path) -> dict:
+    calls = replay(ledger)
+    if out.resolve().exists():
+        raise ValueError("export destination already exists; preserve historical evidence")
+    if any(r["step"] != i for i, (r, _) in enumerate(calls, 1)):
+        raise ValueError("nonconsecutive campaign steps")
+    out.mkdir(parents=True)
+    costs, rows = [], []
+    for reservation, settlement in calls:
+        n = reservation["step"]
+        name = f"TR-{n:03d}"
+        folder = out / name
+        folder.mkdir()
+        request = reservation["request"]
+        result = settlement or {}
+        response = result.get("response")
+        status = result.get("status", "outcome_unknown")
+        verification = result.get("verification")
+        diagnostic, rejected = _diagnostic(response) if status == "malformed" else (None, None)
+        raw = {
+            "schema": "nano.recorded-event-pair/v1",
+            "provider_response": None,
+            "provenance": "Exact recorded Nano ledger events; provider HTTP response was not retained.",
+            "reservation": reservation,
+            "settlement": settlement,
+        }
+        prompt = "SYSTEM\n\n" + request["system"] + "\n\nUSER\n\n" + request["prompt"]
+        # No invented response text; an absent response is distinct in record/raw/usage.
+        (folder / "prompt.txt").write_text(prompt, encoding="utf-8", newline="\n")
+        (folder / "response.md").write_text(response if response is not None else "", encoding="utf-8", newline="\n")
+        (folder / "raw.json").write_text(_json(raw), encoding="utf-8", newline="\n")
+        record = {
+            "round": name,
+            "step": n,
+            "basin": reservation["basin"],
+            "status": status,
+            "authority_effect": "None",
+            "proposal": result.get("proposal"),
+            "verification": verification,
+            "parse_diagnostic": diagnostic,
+            "rejected_response_json": rejected,
+            "request_sha256": reservation["request_sha256"],
+            "response_sha256": result.get("response_sha256"),
+            "reservation_sha256": reservation["sha256"],
+            "settlement_sha256": result.get("sha256"),
+        }
+        (folder / "record.json").write_text(_json(record), encoding="utf-8", newline="\n")
+        cost = result.get("cost_usd")
+        if cost is not None:
+            costs.append(Decimal(cost))
+        usage = {
+            "round": name, "model_requested": reservation["model"],
+            "prompt_tokens": result.get("input_tokens"), "completion_tokens": result.get("output_tokens"),
+            "cost_usd": cost, "record_parsed": result.get("proposal") is not None,
+            "finish": None, "reasoning_tokens": None, "latency_s": None, "provider": None,
+            "generation_id": None, "model_served": None,
+            "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        }
+        (folder / "usage.json").write_text(_json(usage), encoding="utf-8", newline="\n")
+        rows.append({
+            "round": name, "basin": reservation["basin"], "status": status,
+            "host_status": (verification or {}).get("status"),
+            "known_cost_usd": cost, "prompt_tokens": usage["prompt_tokens"],
+            "completion_tokens": usage["completion_tokens"],
+            "response_sha256": record["response_sha256"],
+            "statement": (record["proposal"] or {}).get("statement"),
+        })
+    summary = {
+        "authority_effect": "None",
+        "source_ledger_sha256": hashlib.sha256(ledger.read_bytes()).hexdigest(),
+        "calls": len(rows), "settled_calls": sum(s is not None for _, s in calls),
+        "statuses": dict(Counter(row["status"] for row in rows)),
+        "host_statuses": dict(Counter(row["host_status"] or "not_run" for row in rows)),
+        "known_cost_usd": format(sum(costs, Decimal(0)), "f"),
+        "missing_cost_records": len(rows) - len(costs),
+        "known_prompt_tokens": sum(row["prompt_tokens"] or 0 for row in rows),
+        "known_completion_tokens": sum(row["completion_tokens"] or 0 for row in rows),
+        "rounds": rows,
+        "limitations": ["provider envelopes, exact provider IDs, finish reasons, reasoning tokens and latency were not retained"],
+    }
+    (out / "summary.json").write_text(_json(summary), encoding="utf-8", newline="\n")
+    return summary
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("ledger", type=Path)
+    parser.add_argument("out", type=Path)
+    args = parser.parse_args()
+    summary = export_walk(args.ledger, args.out)
+    print(_json({k: v for k, v in summary.items() if k != "rounds"}), end="")
+
+
+if __name__ == "__main__":
+    main()

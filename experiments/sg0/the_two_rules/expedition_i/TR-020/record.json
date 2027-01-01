@@ -1,0 +1,17 @@
+{
+  "authority_effect": "None",
+  "basin": "cross_examination",
+  "parse_diagnostic": "proposal schema rejected: expected a proposal with the declared fields",
+  "proposal": null,
+  "rejected_response_json": {
+    "type": "json_object"
+  },
+  "request_sha256": "7b58c0b0a92016585205f7f0ae1a3817d449d732ab033c91e3d76ff599be55b2",
+  "reservation_sha256": "48324ec4cad4f51ff823b369e8b7f4b4cde74cc4b7a5ea35eb149ba632721c6e",
+  "response_sha256": "376bde7986cc2f8fd182f04e745c607933760bea7c306ea6e8e992b7f70be25a",
+  "round": "TR-020",
+  "settlement_sha256": "1b8a36e97a8d9bd38c948d422e9b9761ce0e8f9b22ef885955977f75b28071a9",
+  "status": "malformed",
+  "step": 20,
+  "verification": null
+}

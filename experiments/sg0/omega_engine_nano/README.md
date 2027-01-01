@@ -12,17 +12,22 @@ From `experiments/sg0` on Linux with Python 3.10 or newer:
     python -m omega_engine_nano.code.cli offline --steps 20 --ledger /tmp/two-rules-offline.jsonl
     python -m omega_engine_nano.code.cli replay --ledger /tmp/two-rules-offline.jsonl
 
-Use a fresh ledger for each independent run. Preview shows the requests without prior findings. Offline mode exercises the whole schedule using a known fixture and zero cost. Use replay for the parsed replies and finite check results. The plan and source notes describe how to interpret a real run. [The Two Rules plan](../the_two_rules/plan.md) · [Run results](../the_two_rules/results.md) · [Source consolidation](MIGRATION.md)
+Use a fresh ledger for each independent run. Preview shows the requests without prior findings. Offline mode exercises the whole schedule using a known fixture and zero cost. Use replay for the parsed replies and finite check results. For human-readable expedition evidence, export a settled ledger without calling the provider:
+
+    python -m omega_engine_nano.code.export_walk the_two_rules/live-ledger.jsonl /tmp/two-rules-expedition-replay
+
+The committed [Expedition I](../the_two_rules/expedition_i/) uses the same five-file round layout as the Regge Walk. The plan and source notes describe how to interpret a real run. [The Two Rules plan](../the_two_rules/plan.md) · [Run results](../the_two_rules/results.md) · [Source consolidation](MIGRATION.md)
 
 ## Native relay contract
 
-The `openrouter` command calls OpenRouter directly with `OPENROUTER_API_KEY`. The `relay` command remains available for an operator configured native relay. Both routes record the effective model, usage, response, finite check, and receipt chain.
+The `openrouter` command calls OpenRouter directly with `OPENROUTER_API_KEY`. The `relay` command remains available for an operator configured native relay. Both routes check the effective model against the configured model and record the requested model, available usage, visible response, finite check, and receipt chain. The initial direct OpenRouter adapter does not preserve the full provider response or all returned metadata.
 
     python -m omega_engine_nano.code.cli openrouter \
       --model deepseek/deepseek-v4.1-flash-1214 --max-output-tokens 393216 \
-      --steps 20 --ledger ../the_two_rules/live-ledger.jsonl
+      --steps 20 --max-usd 0.10 --max-call-usd 0.005 \
+      --ledger /tmp/two-rules-new-run.jsonl
 
-OpenRouter advertised a 1,048,576 token context and 393,216 max completion tokens for the selected model when checked. Nano requested the full completion limit. Leave both USD cap flags unset to run without an application level spending cap.
+OpenRouter advertised a 1,048,576 token context and 393,216 max completion tokens for the selected model when checked. Nano requested the full completion limit. Only start a new paid run with operator authorization and an appropriate provider/account spending limit. The application reserves the configured per-call amount and checks reported cost after each call; the direct OpenRouter adapter does not enforce that amount at the provider before the request. Neither this example nor the expedition export authorizes another paid run.
 
 ## Historical experiments
 
