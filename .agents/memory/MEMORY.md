@@ -23,3 +23,6 @@ Say "terms", never "admission" in new text. Never claim certainty, knowledge, ax
 
 ## Work
 One claim or module per session. Start from `python _kits/muse/packet.py <ID>`. Smallest check that covers the change (`lake build <Target>`, `cargo test -p <crate>`), one heavy build at a time.
+
+## Muse kit
+Push, merge and opening PRs are a person's, never the agent's. A session that reports itself blocked or unclear has produced a valid result: stop, do not retry it into a change. Changing a Lean declaration header needs an explicit task flag (`allow_statement_change`), not a quiet edit.

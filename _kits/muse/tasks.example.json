@@ -4,6 +4,6 @@
     "goal": "Write dag/documentation/004_link_classes.py (stdlib only) that sorts every evidence path named by dag/v2 nodes into present, moved with same bytes, changed, or deleted, and prints the counts. Reuse the logic in _kits/muse/packet.py locate().",
     "nodes": ["DER-36"],
     "allow": ["dag/documentation/004_link_classes.py"],
-    "check": "python -I dag/documentation/004_link_classes.py"
+    "check": "python3 -I dag/documentation/004_link_classes.py"
   }
 ]
