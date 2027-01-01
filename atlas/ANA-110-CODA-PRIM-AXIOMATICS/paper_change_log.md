@@ -1,3 +1,11 @@
+## 2026-12-28 — CODA pass III return audit record
+
+AuthorityEffect: None. No paper, ledger, or code text was changed by this entry; it records audit findings against the current tree.
+
+- The Lean modules cited as package-local in `docs/lean_claim_map.md` and in this package's ledger (`lean4/TriangleReplay.lean`, `KappaWellDefined.lean`, `ExactSequence.lean`, `ClosureRatioBound.lean`, `ObserverPassivity.lean`, `ObserverFamilyPoset.lean`, `GrammarBound.lean`, `ConstructorIncrement.lean`, `Core.lean`) are absent from this repository tree: the package has no `lean4/` directory and no `.lean` file exists anywhere in it. The claim map's statement that they "compile under Lake with zero errors" is therefore UNVERIFIED in this repository. The map's anchor is the external sealed derivation `sealed-derivation-v1` (`3100c4e`, 2026-08-17); locating and verifying the modules there, or correcting the citations, remains open.
+- Version skew: `paper.md` is v2.10.0 Pre-Print, while the claim ledger's passes are recorded against v2.5.1/v2.5.2 and entry W3 refers to a v2.8 quarantine. The ledger has not been re-issued against v2.10.0.
+- Python receipts from the audit (system Python 3.12.3; augmented environment with numpy for collection): `code/test_l000_replay.py` 81 passed; `code/search_s6_countermodel.py` reproduces its recorded status (216 systems, 192 witnesses, 0 valid increments, INCONCLUSIVE). S6 / PL-000-1 remains open, as the ledger states.
+
 ## 2026-12-15 — Aleph alignment fence
 
 AuthorityEffect: None.
@@ -143,7 +151,3 @@ Remediation addressing the Red Team Republication Review findings:
 * **PA-RP-016 (Pauli Phase Sign):** Corrected phase convention to $U(xz) = i \sigma_x \sigma_z = \sigma_y$.
 * **PA-RP-017 (Notebook Mojibake & Fixture):** Fixed UTF-8 mojibake and fixture potential `[0, 1, 1]` in notebook.
 * **Policy Compliance:** Strictly eliminated all `AuthorityEffect: None.` occurrences across all documents. Verified 81/81 Python tests pass with 99% branch coverage.
-
-## 2026-12-30 — `docs/` reconciled into the claim ledger
-
-`docs/claim_code_map.yaml`, `docs/claim_ir.yaml`, `docs/lean_claim_map.md` and `docs/nonclaims.md` are removed. The ledger now carries the formalization and replay map and the boundary fences, and points at the Lean in `fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean`. Where the removed files disagreed with the ledger (stale declaration and test names in `claim_ir.yaml`; a pre-§2.2 quantum quarantine in `nonclaims.md`), the ledger stands. Claim types are unchanged.

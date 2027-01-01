@@ -16,9 +16,9 @@
 
 ## CODA Architecture & Layers
 
-CODA stands for the Calculus of Obstruction, Descent, and Authorization. It is an exact, finite mathematical apparatus that enforces strict claim discipline by separating linear repairs, transport certificates, and finite descent from ungrounded authority claims. The system comprises eight operational layers governed by a single overarching authority architecture (GTLA).
+CODA stands for the Calculus of Obstruction, Descent, and Authority. It is an exact, finite mathematical apparatus that enforces strict claim discipline by separating linear repairs, transport certificates, and finite descent from ungrounded authority claims. The system comprises eight operational layers governed by a single overarching authority architecture (GTLA).
 
-| Layer | Abbreviation | Layer / Component Name & Scope |
+| Runtime stage | Abbreviation | Component or architecture |
 | :---: | :--- | :--- |
 | 1 | **FOC** | Finite Obstruction Calculus |
 | 2 | **MUR** | Meta & Universal Re-Presentation (what presentations exist) |
@@ -38,7 +38,7 @@ A linear correction $C$ applied to a vector $x$ leaves $\mathrm{residual}(C,x)=x
 
 It is easy to treat a leftover as a verdict. You apply a correction, something remains, and you talk as if the remainder decided the original claim, or as if it explained where the difference came from. The remainder is a vector. This paper computes that vector.
 
-Within the discrete cochain classification setting of this apparatus (Layer 9), "Anomalon" is a project-specific name strictly denoting the `ClosedResidual` terminal state ($d_1 x = 0$ with positive quotient distance against the declared repair subspace). It is not a synonym for every vector $x - Cx$, nor for every nonzero residual of an endomorphism or projection. This terminology makes no claim about the historical nuclear-physics use of "anomalon" or about particle physics.
+Within the discrete cochain classification setting of this apparatus (runtime stage 9, the GTLA architecture), "Anomalon" is a project-specific name strictly denoting the `ClosedResidual` terminal state ($d_1 x = 0$ with positive quotient distance against the declared repair subspace). It is not a synonym for every vector $x - Cx$, nor for every nonzero residual of an endomorphism or projection. This terminology makes no claim about the historical nuclear-physics use of "anomalon" or about particle physics.
 
 A picture. Work in the plane, with coordinates written as columns. Let $C$ keep the first coordinate and kill the second:
 

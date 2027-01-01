@@ -1,7 +1,7 @@
 # Claim Ledger — CODA-OR: Omniversal Re-Presentation — Re-Presentations Transport Rules
 
 **Paper Key:** `000_coda/or/000_coda_or`  
-**Paper Identity:** `CODA-OR` (`paper.md`, canonical version: `v1.0 Pre-Print`, status: `first public preprint`)  
+**Paper Identity:** `CODA-OR` (`paper.md`, canonical version: `v1.0.1 Pre-Print`, status: `first public preprint`)  
 **Authority:** None.
 
 This ledger catalogs every definition, theorem, and scope fence in the canonical CODA-OR preprint (`paper.md`). Claims are organized around the actual manuscript statements (Definitions **OR-D1–OR-D4** and Theorems **OR-T1–OR-T8**). A historical mapping appendix preserves legacy GTOR identifiers and documents out-of-scope research obligations.

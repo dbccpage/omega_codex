@@ -1,3 +1,15 @@
+## 2026-12-28 — CODA pass III return audit corrections
+
+AuthorityEffect: None.
+
+Three wording corrections, each restoring a form the package or the series already fixes:
+
+- `paper.md` head sentence: the CODA expansion read "Calculus of Obstruction, Descent, and Authorization"; corrected to "Authority". ANA-100 CODA-19 fixes the expansion as Authority and records the Authorization expansion as withdrawn.
+- `paper.md` architecture table: the header "| Layer | Abbreviation | Layer / Component Name & Scope |" numbered GTLA as row 9 under a "Layer" header while the text states eight operational layers; header corrected to "| Runtime stage | Abbreviation | Component or architecture |", the form used in ANA-102, ANA-103, ANA-107 and ANA-108. No row content changed.
+- `paper_claim_ledger.md` Paper Identity line: canonical version read "v1.0 Pre-Print"; corrected to "v1.0.1 Pre-Print", matching `paper.md` and this log's 2026-09-28 release candidate 1.0.1 entry.
+
+Deposited PDF, TeX, and checksum manifests were not regenerated.
+
 ## 2026-12-15 — Aleph alignment fence
 
 AuthorityEffect: None.

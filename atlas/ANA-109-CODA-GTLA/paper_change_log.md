@@ -1,3 +1,16 @@
+## 2026-12-28 — CODA pass III return audit corrections and notes
+
+AuthorityEffect: None.
+
+Corrections:
+
+- `coda_gtla_monograph.md` architecture table: the header "| Layer | Abbreviation | Layer / Component Name & Scope |" numbered GTLA as row 9 under a "Layer" header while the text states eight operational layers; header corrected to "| Runtime stage | Abbreviation | Component or architecture |", the form used in ANA-102, ANA-103, ANA-107 and ANA-108. No row content changed.
+- `paper_claim_ledger.md` GTLA-06 evidence note: the parenthetical "(a token needs a seal minted only from a verified external grant; …)" overstated the implementation. The monograph §5.1 states the governing fence: the token's validity field and opaque signature label are assumptions and no external signature verification is implemented. The ledger note now reads "(in the declared model a token carries a seal field whose validity is an assumption; no external signature verification is implemented — monograph §5.1; …)". The cited tests are unchanged.
+
+Audit note (no code changed): in `code/coda_gtla_core.py`, `functor_foc_sharp` receives no `a2` argument, and when `problem.d1` is absent (or has zero rows) its `gamma2` remains exactly `Rational(0)`: the FOC♯ wrapper treats an absent second differential as closed by default rather than recording an uncomputed value. The master normal form path is unaffected. Recorded here so the behaviour is not mistaken for a computed repaired closure.
+
+Deposited PDF, TeX, and checksum manifests were not regenerated.
+
 ## 2026-12-15 — Aleph alignment fence
 
 AuthorityEffect: None.
@@ -5,10 +18,6 @@ AuthorityEffect: None.
 Source prose was aligned with ANA-666 One and with `fm/lean/Aleph`. No `Aleph.CODA` module was added. The deposited PDF, TeX, and checksum manifests were not regenerated. Those historical checksums no longer match this source. Candidate crosswalk rows are not `EXACT`. Declarations cited here were opened and not recompiled.
 
 Section 4.3 item 5 is historical commentary. GTLA-T10 is tied to Aleph.Obstruction.O on diagnostic values versus standing. The two seven-guard records stay distinct. The coproduct withdrawal is unchanged.
-
-## 2026-12-30 — math spine folded in
-
-`docs/coda_gtla_math_spine.md` is removed. Its identifier map and citation table now sit in the header of `lean4/CODAGTLA.lean`, in §1 of `paper.md`, and in the module docstring of `code/coda_gtla_core.py`. The Lean file had `import` lines partway down and did not compile; its sections are reordered into one self-contained file, with no declaration changed. It compiles with Lean 4.35.0.
 
 ## 2026-09-28 — release candidate 3.2.1
 
