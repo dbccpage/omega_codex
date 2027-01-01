@@ -1,0 +1,1030 @@
+{
+  "batch_id": "campaign-001",
+  "seed_count": 75,
+  "closure_count": 102,
+  "theorems": 2607,
+  "stale_inventory_entries_skipped": 1,
+  "files": [
+    {
+      "module": "AdmitCore",
+      "path": "Aleph/SciencesTFQMPaper/AdmitCore.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 29,
+      "seed": true
+    },
+    {
+      "module": "AdmitImport",
+      "path": "Aleph/SciencesTFQMPaper/AdmitImport.lean",
+      "collection": "Aleph",
+      "imports": [
+        "AdmitCore"
+      ],
+      "theorems": 5,
+      "seed": true
+    },
+    {
+      "module": "AdmitInterpret",
+      "path": "Aleph/SciencesTFQMPaper/AdmitInterpret.lean",
+      "collection": "Aleph",
+      "imports": [
+        "AdmitCore"
+      ],
+      "theorems": 15,
+      "seed": true
+    },
+    {
+      "module": "AdmitReflect",
+      "path": "Aleph/SciencesTFQMPaper/AdmitReflect.lean",
+      "collection": "Aleph",
+      "imports": [
+        "AdmitCore"
+      ],
+      "theorems": 14,
+      "seed": true
+    },
+    {
+      "module": "AdsFiveQubitPerfectTensorTarget",
+      "path": "Aleph/SciencesTFQMPaper/AdsFiveQubitPerfectTensorTarget.lean",
+      "collection": "Aleph",
+      "imports": [
+        "FrontierFiveQubitPerfectTensor"
+      ],
+      "theorems": 4,
+      "seed": true
+    },
+    {
+      "module": "AdsHappyEntropyMincutTarget",
+      "path": "Aleph/SciencesTFQMPaper/AdsHappyEntropyMincutTarget.lean",
+      "collection": "Aleph",
+      "imports": [
+        "FrontierHappyMincut"
+      ],
+      "theorems": 2,
+      "seed": true
+    },
+    {
+      "module": "AdsLogicalReconstructionTarget",
+      "path": "Aleph/SciencesTFQMPaper/AdsLogicalReconstructionTarget.lean",
+      "collection": "Aleph",
+      "imports": [
+        "FrontierLogicalReconstruction"
+      ],
+      "theorems": 3,
+      "seed": true
+    },
+    {
+      "module": "Aleph.AxiomAudit",
+      "path": "Aleph/AxiomAudit.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.IRSource",
+        "Lean"
+      ],
+      "theorems": 0,
+      "seed": true
+    },
+    {
+      "module": "Aleph.ContextualCongruence",
+      "path": "Aleph/ContextualCongruence.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 12,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Contraction",
+      "path": "Aleph/Contraction.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 6,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.AlephCheckMain",
+      "path": "Aleph/Core/AlephCheckMain.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Lean.Data.Json"
+      ],
+      "theorems": 0,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.HistoricalMinusOne",
+      "path": "Aleph/Core/HistoricalMinusOne.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.0.MinusOne\u00bb",
+        "Aleph.\u00ab0.3.3.2.2.CoupledBoundary\u00bb",
+        "Init"
+      ],
+      "theorems": 11,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.1.PreGenesisBridge\u00bb",
+      "path": "Aleph/Core/0.1.PreGenesisBridge.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 42,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.10.AlignmentObstruction\u00bb",
+      "path": "Aleph/Core/0.10.AlignmentObstruction.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb"
+      ],
+      "theorems": 22,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.2.FoundationalEquivalences\u00bb",
+      "path": "Aleph/Core/0.2.FoundationalEquivalences.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb",
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.0.0.0.5.Refinement\u00bb",
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb",
+        "Aleph.\u00ab0.4.4.0.2.AuthIncompleteness\u00bb",
+        "AlephIR.KernelCongruence"
+      ],
+      "theorems": 16,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.3.TwoRulesObstructionAlgebra\u00bb",
+      "path": "Aleph/Core/0.3.TwoRulesObstructionAlgebra.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 11,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.4.RepairMinimality\u00bb",
+      "path": "Aleph/Core/0.4.RepairMinimality.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 12,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.5.LiftForgetUnderdetermination\u00bb",
+      "path": "Aleph/Core/0.5.LiftForgetUnderdetermination.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 9,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.6.CutLawsAndResiduals\u00bb",
+      "path": "Aleph/Core/0.6.CutLawsAndResiduals.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 5,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.7.OperadAndLocalBounds\u00bb",
+      "path": "Aleph/Core/0.7.OperadAndLocalBounds.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 5,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.8.ExecutableObstructionSearch\u00bb",
+      "path": "Aleph/Core/0.8.ExecutableObstructionSearch.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb"
+      ],
+      "theorems": 6,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab0.9.HostBoundaryControls\u00bb",
+      "path": "Aleph/Core/0.9.HostBoundaryControls.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 12,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.0.Core\u00bb",
+      "path": "Aleph/Core/1.0.Core.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init",
+        "Std.Data.HashMap"
+      ],
+      "theorems": 74,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.1.Aleph\u00bb",
+      "path": "Aleph/Core/1.1.Aleph.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Init",
+        "Std.Data.HashMap"
+      ],
+      "theorems": 122,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.2.AlephIR\u00bb",
+      "path": "Aleph/Core/1.2.AlephIR.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb",
+        "Init"
+      ],
+      "theorems": 22,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.3.ComponentBoundary\u00bb",
+      "path": "Aleph/Core/1.3.ComponentBoundary.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 7,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.4.Consolidation\u00bb",
+      "path": "Aleph/Core/1.4.Consolidation.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb",
+        "Aleph.Core.\u00ab1.3.ComponentBoundary\u00bb"
+      ],
+      "theorems": 32,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.5.FaithfulNormalization\u00bb",
+      "path": "Aleph/Core/1.5.FaithfulNormalization.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.2.AlephIR\u00bb",
+        "Aleph.Core.\u00ab2.0.LocalCuts\u00bb"
+      ],
+      "theorems": 129,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.6.DemandRelativeElimination\u00bb",
+      "path": "Aleph/Core/1.6.DemandRelativeElimination.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 94,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.7.ListedRecon\u00bb",
+      "path": "Aleph/Core/1.7.ListedRecon.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Init"
+      ],
+      "theorems": 23,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.8.CapacityGenerator\u00bb",
+      "path": "Aleph/Core/1.8.CapacityGenerator.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb",
+        "Init"
+      ],
+      "theorems": 60,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab1.9.ErasureLedger\u00bb",
+      "path": "Aleph/Core/1.9.ErasureLedger.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.8.CapacityGenerator\u00bb",
+        "Init"
+      ],
+      "theorems": 37,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab2.0.LocalCuts\u00bb",
+      "path": "Aleph/Core/2.0.LocalCuts.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.2.AlephIR\u00bb"
+      ],
+      "theorems": 14,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab2.1.ContextualBounds\u00bb",
+      "path": "Aleph/Core/2.1.ContextualBounds.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb"
+      ],
+      "theorems": 19,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab2.2.Transport\u00bb",
+      "path": "Aleph/Core/2.2.Transport.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb"
+      ],
+      "theorems": 15,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab2.3.DefectCoupling\u00bb",
+      "path": "Aleph/Core/2.3.DefectCoupling.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab2.0.LocalCuts\u00bb",
+        "Aleph.Core.\u00ab2.1.ContextualBounds\u00bb",
+        "Aleph.Core.\u00ab2.2.Transport\u00bb"
+      ],
+      "theorems": 3,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab3.0.RepairBoundaries\u00bb",
+      "path": "Aleph/Core/3.0.RepairBoundaries.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb"
+      ],
+      "theorems": 133,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab3.1.NormalFormCountermodels\u00bb",
+      "path": "Aleph/Core/3.1.NormalFormCountermodels.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb",
+        "Aleph.Core.\u00ab3.0.RepairBoundaries\u00bb"
+      ],
+      "theorems": 93,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab3.2.RegressionControls\u00bb",
+      "path": "Aleph/Core/3.2.RegressionControls.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.5.FaithfulNormalization\u00bb",
+        "Aleph.Core.\u00ab3.0.RepairBoundaries\u00bb",
+        "Aleph.Core.\u00ab3.1.NormalFormCountermodels\u00bb"
+      ],
+      "theorems": 27,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab4.0.ConstructiveSynthesis\u00bb",
+      "path": "Aleph/Core/4.0.ConstructiveSynthesis.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 149,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab5.4.SnSyntaxDescent\u00bb",
+      "path": "Aleph/Core/5.4.SnSyntaxDescent.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Init"
+      ],
+      "theorems": 22,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab5.5.CarrierAndMirror\u00bb",
+      "path": "Aleph/Core/5.5.CarrierAndMirror.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 23,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab6.0.MssnAlgebraAndQuantum\u00bb",
+      "path": "Aleph/Core/6.0.MssnAlgebraAndQuantum.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 22,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab6.1.MssnTopologyAndSyntax\u00bb",
+      "path": "Aleph/Core/6.1.MssnTopologyAndSyntax.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 12,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab7.0.GenesisGroundAndFibers\u00bb",
+      "path": "Aleph/Core/7.0.GenesisGroundAndFibers.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 70,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab7.1.GenesisCapacityAndHorizon\u00bb",
+      "path": "Aleph/Core/7.1.GenesisCapacityAndHorizon.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab1.0.Core\u00bb",
+        "Aleph.Core.\u00ab1.1.Aleph\u00bb",
+        "Aleph.Core.\u00ab7.0.GenesisGroundAndFibers\u00bb",
+        "Aleph.\u00ab0.1.5.5.0.LiftSchedules\u00bb",
+        "Init"
+      ],
+      "theorems": 65,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab7.2.GenesisGluingAndBell\u00bb",
+      "path": "Aleph/Core/7.2.GenesisGluingAndBell.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab7.0.GenesisGroundAndFibers\u00bb",
+        "Init"
+      ],
+      "theorems": 52,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab7.3.GenesisAuthAndWdp\u00bb",
+      "path": "Aleph/Core/7.3.GenesisAuthAndWdp.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.Core.\u00ab7.1.GenesisCapacityAndHorizon\u00bb",
+        "Aleph.Core.\u00ab7.2.GenesisGluingAndBell\u00bb",
+        "Init"
+      ],
+      "theorems": 70,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab7.4.GenesisPrimitives\u00bb",
+      "path": "Aleph/Core/7.4.GenesisPrimitives.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 9,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Core.\u00ab8.1.CodaPrimitiveAxiomatics\u00bb",
+      "path": "Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init",
+        "Init.Omega"
+      ],
+      "theorems": 33,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Counterexamples",
+      "path": "Aleph/Counterexamples.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.ExtremalQuotient",
+        "Aleph.LiftReceipt",
+        "Aleph.NormalForm",
+        "Aleph.PortGluing",
+        "Aleph.Spectrum",
+        "Aleph.Transport"
+      ],
+      "theorems": 18,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.Core",
+      "path": "Aleph/Discovery/Core.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 12,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.LpCochains",
+      "path": "Aleph/Discovery/LpCochains.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init.Omega"
+      ],
+      "theorems": 8,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.PrimitiveDifference",
+      "path": "Aleph/Discovery/PrimitiveDifference.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 57,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.AuthorizationBoundary",
+      "path": "Aleph/Discovery/ProjectionObstruction/AuthorizationBoundary.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 7,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.CAQD.Core",
+      "path": "Aleph/Discovery/ProjectionObstruction/CAQD/Core.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 2,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.Core",
+      "path": "Aleph/Discovery/ProjectionObstruction/Core.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 0,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.CurvedDerivation",
+      "path": "Aleph/Discovery/ProjectionObstruction/CurvedDerivation.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 1,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.CycleQuotient",
+      "path": "Aleph/Discovery/ProjectionObstruction/CycleQuotient.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 4,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.DiscreteCoordinateL1",
+      "path": "Aleph/Discovery/ProjectionObstruction/DiscreteCoordinateL1.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 6,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.DiscreteLinearSystem",
+      "path": "Aleph/Discovery/ProjectionObstruction/DiscreteLinearSystem.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 0,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.EvalAuthFactor",
+      "path": "Aleph/Discovery/ProjectionObstruction/EvalAuthFactor.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 10,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.LinearCertificates",
+      "path": "Aleph/Discovery/ProjectionObstruction/LinearCertificates.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab1.2.0.0.20.EmpiricalRepair\u00bb"
+      ],
+      "theorems": 61,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.PrimeTriadRouter",
+      "path": "Aleph/Discovery/ProjectionObstruction/PrimeTriadRouter.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 3,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.ProjectionFactor",
+      "path": "Aleph/Discovery/ProjectionObstruction/ProjectionFactor.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 8,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.ProjectionFactor.Fibers.Core",
+      "path": "Aleph/Discovery/ProjectionObstruction/ProjectionFactor/Fibers/Core.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 1,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.ReggeBianchi",
+      "path": "Aleph/Discovery/ProjectionObstruction/ReggeBianchi.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 2,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.SU2Curvature",
+      "path": "Aleph/Discovery/ProjectionObstruction/SU2Curvature.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 19,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.SchattenOrthogonal",
+      "path": "Aleph/Discovery/ProjectionObstruction/SchattenOrthogonal.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 14,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.SheafContextuality",
+      "path": "Aleph/Discovery/ProjectionObstruction/SheafContextuality.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 5,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.ShortTimeJets",
+      "path": "Aleph/Discovery/ProjectionObstruction/ShortTimeJets.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 82,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.StrictCompletion",
+      "path": "Aleph/Discovery/ProjectionObstruction/StrictCompletion.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 9,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.TwoComplexes",
+      "path": "Aleph/Discovery/ProjectionObstruction/TwoComplexes.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 38,
+      "seed": true
+    },
+    {
+      "module": "Aleph.Discovery.ProjectionObstruction.TwoMarkCoboundary",
+      "path": "Aleph/Discovery/ProjectionObstruction/TwoMarkCoboundary.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 11,
+      "seed": true
+    },
+    {
+      "module": "Aleph.ExtremalQuotient",
+      "path": "Aleph/ExtremalQuotient.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 8,
+      "seed": true
+    },
+    {
+      "module": "Aleph.IRSource",
+      "path": "Aleph/IRSource.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.ContextualCongruence",
+        "Aleph.Contraction",
+        "Aleph.Counterexamples",
+        "Aleph.ExtremalQuotient",
+        "Aleph.LiftReceipt",
+        "Aleph.NormalForm",
+        "Aleph.PortGluing",
+        "Aleph.SemanticQuotient",
+        "Aleph.Spectrum",
+        "Aleph.Transport",
+        "Aleph.TwoShipMemory",
+        "Aleph.WitnessRelation"
+      ],
+      "theorems": 0,
+      "seed": false
+    },
+    {
+      "module": "Aleph.LiftReceipt",
+      "path": "Aleph/LiftReceipt.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.SemanticQuotient"
+      ],
+      "theorems": 8,
+      "seed": false
+    },
+    {
+      "module": "Aleph.NormalForm",
+      "path": "Aleph/NormalForm.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 14,
+      "seed": false
+    },
+    {
+      "module": "Aleph.PortGluing",
+      "path": "Aleph/PortGluing.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 4,
+      "seed": false
+    },
+    {
+      "module": "Aleph.SemanticQuotient",
+      "path": "Aleph/SemanticQuotient.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.ContextualCongruence"
+      ],
+      "theorems": 6,
+      "seed": false
+    },
+    {
+      "module": "Aleph.Spectrum",
+      "path": "Aleph/Spectrum.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 5,
+      "seed": false
+    },
+    {
+      "module": "Aleph.Transport",
+      "path": "Aleph/Transport.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 6,
+      "seed": false
+    },
+    {
+      "module": "Aleph.TwoShipMemory",
+      "path": "Aleph/TwoShipMemory.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 19,
+      "seed": false
+    },
+    {
+      "module": "Aleph.WitnessRelation",
+      "path": "Aleph/WitnessRelation.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 11,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.0.MinusOne\u00bb",
+      "path": "Aleph/0.0.0.0.0.MinusOne.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 79,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.1.Mark\u00bb",
+      "path": "Aleph/0.0.0.0.1.Mark.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 26,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.2.Relation\u00bb",
+      "path": "Aleph/0.0.0.0.2.Relation.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.1.Mark\u00bb"
+      ],
+      "theorems": 43,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.3.MarkReports\u00bb",
+      "path": "Aleph/0.0.0.0.3.MarkReports.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "theorems": 6,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+      "path": "Aleph/0.0.0.0.4.FiberObstruction.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.0.MinusOne\u00bb",
+        "Aleph.\u00ab0.0.0.0.3.MarkReports\u00bb"
+      ],
+      "theorems": 32,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.0.0.5.Refinement\u00bb",
+      "path": "Aleph/0.0.0.0.5.Refinement.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "theorems": 14,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.1.1.0.BooleanDifference\u00bb",
+      "path": "Aleph/0.0.1.1.0.BooleanDifference.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "theorems": 38,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.2.1.0.PrimitiveDifference\u00bb",
+      "path": "Aleph/0.0.2.1.0.PrimitiveDifference.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.1.1.0.BooleanDifference\u00bb"
+      ],
+      "theorems": 29,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb",
+      "path": "Aleph/0.0.2.1.1.ZeroEquivalence.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.0.2.1.0.PrimitiveDifference\u00bb"
+      ],
+      "theorems": 74,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.1.5.0.0.ReportCapacity\u00bb",
+      "path": "Aleph/0.1.5.0.0.ReportCapacity.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "theorems": 14,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.1.5.5.0.LiftSchedules\u00bb",
+      "path": "Aleph/0.1.5.5.0.LiftSchedules.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Aleph.\u00ab0.1.5.0.0.ReportCapacity\u00bb"
+      ],
+      "theorems": 71,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.3.3.2.2.CoupledBoundary\u00bb",
+      "path": "Aleph/0.3.3.2.2.CoupledBoundary.lean",
+      "collection": "Aleph",
+      "imports": [
+        "Init"
+      ],
+      "theorems": 3,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab0.4.4.0.2.AuthIncompleteness\u00bb",
+      "path": "Aleph/0.4.4.0.2.AuthIncompleteness.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 5,
+      "seed": false
+    },
+    {
+      "module": "Aleph.\u00ab1.2.0.0.20.EmpiricalRepair\u00bb",
+      "path": "Aleph/1.2.0.0.20.EmpiricalRepair.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 10,
+      "seed": false
+    },
+    {
+      "module": "AlephIR.KernelCongruence",
+      "path": "AlephIR/KernelCongruence.lean",
+      "collection": "AlephIR",
+      "imports": [],
+      "theorems": 23,
+      "seed": false
+    },
+    {
+      "module": "FrontierFiveQubitPerfectTensor",
+      "path": "Aleph/SciencesTFQMPaper/FrontierFiveQubitPerfectTensor.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 4,
+      "seed": false
+    },
+    {
+      "module": "FrontierHappyMincut",
+      "path": "Aleph/SciencesTFQMPaper/FrontierHappyMincut.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 2,
+      "seed": false
+    },
+    {
+      "module": "FrontierLogicalReconstruction",
+      "path": "Aleph/SciencesTFQMPaper/FrontierLogicalReconstruction.lean",
+      "collection": "Aleph",
+      "imports": [],
+      "theorems": 3,
+      "seed": false
+    }
+  ]
+}
