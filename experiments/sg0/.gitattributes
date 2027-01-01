@@ -1,0 +1,4 @@
+NSE0_SG*.yaml text eol=lf
+*.py text eol=lf
+ledger.jsonl text eol=lf
+checkpoint_SG*.json text eol=lf
