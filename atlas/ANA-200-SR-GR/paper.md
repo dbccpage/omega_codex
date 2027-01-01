@@ -1368,9 +1368,12 @@ provenance block; built by the `Monograph` lib globs
 - DER-11301 (corner-frame holonomy; DERIVED_CONDITIONALLY at source) as
   `lean4/WitnessedDifference/CornerHolonomy.lean`.
 - TFQ-0682 (discrete Regge Bianchi identity) as
-  `lean4/Reasoning/ReggeBianchi.lean`, with TFQ-0608 (relational spacetime,
-  witness holonomy) as `lean4/Reasoning/CurvedDerivation.lean` and DER-120
-  (coboundary curvature cochain) as `lean4/Reasoning/CurvatureCochain.lean`
+  `lean4/Reasoning/ReggeBianchi.lean`, with TFQ-0608 as
+  `lean4/Reasoning/CurvedDerivation.lean` — at that node's qualified
+  scope: its one checked theorem assumes `h_cancel`, its own goal after
+  unfolding, so it carries no identity on its own (ledger §15.1, P33) —
+  and DER-120 (coboundary curvature cochain, the node that carries the
+  additive identity) as `lean4/Reasoning/CurvatureCochain.lean`
   (its two local imports rewritten to the Reasoning copies).
 - DER-16570 (encounter clocks) as `lean4/Reasoning/EncounterClocks.lean`
   (import rewritten to the atlas `Reasoning.WalkHolonomy`).
@@ -1393,6 +1396,14 @@ REPORTED status — model-reported, host-unverified, none recomputed in this
 pass, none mechanized in Lean here. The walk's own fences stand:
 holonomy is not curvature, and no walk claim derives GR, Lorentz
 invariance, or a continuum limit.
+
+**The second Regge walk.** `experiments/sg0/regge_walk_qm_gr/` (Regge
+Walk 2, 31 recorded trials) was reviewed in the same pass and
+dispositioned in ledger §15.4: it is a controlled-compression screen on
+the Ponzano–Regge spin-2 formula — recall and prompt-compression
+measurements, no transfer test, no discovery claimed by its own
+report — so it registers no claim here; its process-level yield is in
+the kept antibodies file, Part D.
 
 **Two ships.** The combined-record question of the planning file (clock
 readings, transported spin, Bell outcomes in one record) is taken up as a

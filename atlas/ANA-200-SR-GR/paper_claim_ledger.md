@@ -1019,7 +1019,7 @@ status is exactly their DAG status at source.
 | **P30** | DER-53: tetrahedral Bianchi identity; cochain curvature vs Regge deficit split; combinatorial discrete Gauss–Bonnet; lattice light-cone calibration. | **IMPORTED.** DAG status LEAN4_AND_RUST_VERIFIED at source. Lean copy `lean4/WitnessedDifference/DiscreteGaussBonnet.lean` (glob-built by Monograph; not compiled in this pass). | Source `fm/lean/Aleph/WitnessedDifference/DiscreteGaussBonnet.lean`, sha256 in the copy's provenance block. Finite simplicial statements only; no continuum GR claim. |
 | **P31** | DER-11301: curvature as a frame that comes back turned — cube-corner holonomy, trivial fold holonomy, non-commuting hinges. | **IMPORTED.** DAG status DERIVED_CONDITIONALLY at source — weaker than P30; the conditionality is the node's own. Lean copy `lean4/WitnessedDifference/CornerHolonomy.lean` (not compiled in this pass). | Source `fm/lean/Aleph/WitnessedDifference/CornerHolonomy.lean`. Holonomy is not curvature (standing fence, §11/§14); this row does not promote it. |
 | **P32** | TFQ-0682: discrete Regge Bianchi identity and flat system. | **IMPORTED.** DAG status LEAN4_AND_RUST_VERIFIED at source. Lean copy `lean4/Reasoning/ReggeBianchi.lean` (not compiled in this pass). | Source `fm/lean/Math/ProjectionObstruction/Curvature/ReggeBianchi.lean`. Finite identity on the stated complex only. |
-| **P33** | TFQ-0608: zero-container relational spacetime and witness holonomy. | **IMPORTED.** DAG status LEAN4_AND_RUST_VERIFIED at source. Lean copy `lean4/Reasoning/CurvedDerivation.lean` (not compiled in this pass). | Source `fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean`. No container, no ambient spacetime is supplied or derived. |
+| **P33** | TFQ-0608: relational-spacetime framing node (zero container, witness holonomy) — **with the source DAG's own qualification restored**: the node's one checked theorem, `delta2_delta1_eq_commutator_core`, assumes `h_cancel`, which is its own goal after unfolding (`exact h_cancel`), so on its own it carries no identity. | **IMPORTED, at the node's qualified scope.** DAG status LEAN4_AND_RUST_VERIFIED at source, with the scope note above stated in the node's statement. Lean copy `lean4/Reasoning/CurvedDerivation.lean` (not compiled in this pass). | Source `fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean`. The additive identity itself is carried by DER-120 (P34), not by this node; and per the source DAG, that identity is not a statement about a Regge deficit, and no deficit angle or spacetime reading is derived here. No container, no ambient spacetime is supplied or derived. |
 | **P34** | DER-120: coboundary curvature d1 d0 = K and Δ2 Δ1 = commutator, from additivity. | **IMPORTED.** DAG status LEAN4_AND_RUST_VERIFIED at source. Lean copy `lean4/Reasoning/CurvatureCochain.lean`, imports rewritten to the Reasoning copies of P32/P33 (not compiled in this pass). | Source `fm/lean/Math/ProjectionObstruction/Curvature/CurvatureCochain.lean`. Cochain identity; not a metric curvature claim. |
 | **P35** | DER-16570: shared passage-clock calibration and finite reunion rates. | **IMPORTED.** DAG status LEAN4_VERIFIED at source. Lean copy `lean4/Reasoning/EncounterClocks.lean`, import rewritten to `Reasoning.WalkHolonomy` (not compiled in this pass). | Source `fm/lean/Math/Reasoning/EncounterClocks.lean`. Calibration is a supplied term (cf. OWE-11003); no twin-paradox physics is derived. |
 
@@ -1038,7 +1038,9 @@ host-unverified, not recomputed in this pass, not mechanized. Expedition I
 rows carry the walk's own "none is checked by code" fence; Expedition II
 rows carry a recorded checker EXECUTED_PASS with evaluator caveats and
 mostly pending host receipts (see the review antibodies in
-`experiments/sg0/regge_walk/antibodies_and_operads.md`).
+`experiments/sg0/regge_walk/antibodies_and_operads.md`). The second Regge
+walk, `experiments/sg0/regge_walk_qm_gr/` (Regge Walk 2), is dispositioned
+in §15.4 below; it registers no row here.
 
 | ID | Walk result (walk's wording, abridged) | Source |
 |---|---|---|
@@ -1049,4 +1051,26 @@ mostly pending host receipts (see the review antibodies in
 | **P43** | Characteristic-subgroup exceptions, searched only to p² ≤ 64, p³ ≤ 81; primewise filtered profiles | RW-025–RW-030 |
 | **P44** | CHSH signed-Fourier-weight table attaining 82/29 in the walk's finite model | RW-038 |
 | **P45** | Face-word curvature residual; quasi-pseudometric (duration) underdetermination; internal-vs-geometric non-identifiability witness; tagged product and D_COND frontier | RW-034, RW-036, RW-037, RW-039/040 |
+
+### 15.4 The second Regge walk (`regge_walk_qm_gr/`) — disposition
+
+Reviewed in this pass (31 recorded trials). Regge Walk 2 is a
+controlled-compression screen on the Ponzano–Regge spin-2 (6j) formula,
+not a derivation walk: SCREEN (20 calls, USD 0.0196 of a 0.08 cap — all
+four prompt inscriptions passed the spin-2 recall trials; generalisation
+8/8 on held-out spins at one trial per prompt), BOUND_SCREEN (5 calls —
+one malformed-JSON failure, an extra bracket, recorded as an observation
+and not a repaired pass; the scrambled control correctly refused), and
+NEXT_SCREEN (6 calls, USD 0.0099 of a 0.05 cap — all three Gamma38
+inscriptions failed the fixed JSON scorer on format/length; the
+plain-English control exhausted its 32,000 completion tokens with no
+visible answer). Its own SCREEN.md states the fences: no transfer test
+ran, and no discovery is claimed. **Disposition: nothing to register in
+this ledger.** The 6j / Ponzano–Regge subject is already P23; the
+screens measure prompt compression and recall, not mathematics, and
+their reusable yield is process-level (format fragility under
+compression; scorer-format failure is not mathematical failure; token
+exhaustion as a failure mode), recorded in Part D of
+`experiments/sg0/regge_walk/antibodies_and_operads.md`. Its
+`PonzanoRegge.lean` / `PonzanoRegge.py` are its own artifacts, untouched.
 

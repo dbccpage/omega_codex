@@ -93,17 +93,31 @@ not a theorem.
   over the combined record, stated as a demand list, finite and
   explicit. Apply the walk's own criterion form: a decoder on realized
   report values exists iff ker(q) ⊆ ≡_D. State q and D for this walk.
-- **TS-012.** Search for the witness pair: two combined records with
-  the same report under both standing explanations and different
-  demanded readouts. Exhaustive on the smallest finite class that could
-  carry one; the class and its size are stated in the RECORD. A found
-  pair is CHECKED, with the exact enumeration as its evidence.
-- **TS-013.** If a witness pair exists: minimize it. Remove fields,
-  trials, and settings until removing anything else kills the
-  separation. The minimal pair, its report, and its separating readout
-  are the walk's central object; everything after this step is about
-  it. If none exists in the class, state the class boundary as the
-  result and enlarge exactly once, with the enlargement priced.
+- **TS-012.** First define, explicitly and finitely, the set of joint
+  records each competing explanation permits on the walk's terms:
+  Permitted(flat), Permitted(circuit), Permitted(classical carrier) —
+  each as a decidable predicate over combined records, stated in the
+  RECORD. Then search for the witness: a combined record that (i) falls
+  outside **each** of the three permitted sets, and (ii) shares its
+  report with a second record from which a demanded readout separates
+  it. A same-report pair alone is **not** a separation: both records of
+  such a pair may still lie inside every permitted set, in which case
+  each explanation reproduces both and nothing has been separated. The
+  search is exhaustive on the smallest finite class that could carry
+  such a witness; the class and its size are stated in the RECORD. A
+  found witness is CHECKED, with the exact enumeration — including the
+  permitted-set membership tests — as its evidence. This permitted-set
+  test is the walk's reproducibility test for the separation: any later
+  step (and any reader) re-runs the same three membership tests on the
+  closing witness.
+- **TS-013.** If a TS-012 witness exists: minimize it. Remove fields,
+  trials, and settings until removing anything else either lets it back
+  into one of the three permitted sets or kills the separating readout.
+  The minimal witness, its report, its separating readout, and its
+  three permitted-set failures are the walk's central object;
+  everything after this step is about it. If none exists in the class,
+  state the class boundary as the result and enlarge exactly once,
+  with the enlargement priced.
 - **TS-014.** Transport the witness: does the separation survive the
   spin-transport class of TS-003 being varied over its stated family?
   Does it survive retimestamping and reordering of either ship's log
@@ -194,12 +208,15 @@ not a theorem.
   the walk actually exercised, in the format of
   `../regge_walk/antibodies_and_operads.md`, each with scope and open
   obligations. No operad is universal; scope is part of the entry.
-- **TS-030.** Closing RECORD, exactly one of: (a) the separating
-  combined record — minimal witness pair, report, separating readout,
-  terms, boundary check, and what it does not establish; (b) the
-  no-separation result — the proof or exhaustive check, its finite
-  class, and the exact terms on which flat + circuit + classical
-  accounts jointly suffice; or (c) an honest UNRESOLVED, naming the
-  single step where the walk got stuck and the smallest next demand
-  that would unstick it. A closing RECORD that claims (a) or (b)
-  without its TS-026/TS-028 audits passing is refused by the host.
+- **TS-030.** Closing RECORD, declaring `closing_outcome`, exactly
+  one of: (a) `separating_record` — the minimal witness, its report,
+  its separating readout, **and its three permitted-set failures from
+  TS-012 re-run on the final witness**, plus terms, boundary check,
+  and what it does not establish; (b) `no_separation` — the proof or
+  exhaustive check, its finite class, and the exact terms on which
+  flat + circuit + classical accounts jointly suffice; or (c)
+  `unresolved` — naming the single step where the walk got stuck and
+  the smallest next demand that would unstick it. The host validates
+  the closing record against the stored TS-026 and TS-028 audit
+  records before accepting any outcome; a closing RECORD without both
+  audits is refused by the host and the walk stands UNRESOLVED.

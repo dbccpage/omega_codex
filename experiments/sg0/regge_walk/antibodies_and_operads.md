@@ -591,3 +591,54 @@ File `regge_walk/antibody_abx_ledger_group_notation_v1.md` (status: CANDIDATE + 
 - 40 RW steps exist (30 + 10), all with parsed records; Expedition I is host-unverified throughout, Expedition II carries EXECUTED_PASS checker fields with evaluator caveats and mostly pending host receipts.
 - The reusable yield is: 45 + 8 prescribed + 10 review antibodies (§2), 34 + 8 prescribed + 9 distilled operads (§3), and 17 novelty items against ANA-200 (§4.2–4.3), every one of them finite-checkable at least on its stated examples/bounds — which makes the natural next step the consolidated report's own next test 1: independently recompute a sample (RW-007, RW-013, RW-026 named there) with an exact SNF routine before any of N1–N17 is cited as established.
 - The walk's most consequential negative findings are about the *process*, not the mathematics: ledger compression loses data (§2.5 Ledger-Compression), self-grading cannot test R1/R2 (§2.5 Self-Graded), and refinement without a new demand drifts (§2.5 Basin-Drift).
+
+---
+
+# Part D — The second Regge walk (`regge_walk_qm_gr/`, Regge Walk 2): disposition
+
+Reviewed 2027-01-01 under the same commission. This walk is a
+controlled-compression screen on the Ponzano–Regge spin-2 (6j) formula —
+a different format from the step-folder walks (screens of recorded trial
+JSON, `screen.py` / `bound_screen.py` / `next_screen.py`, plus its own
+`PonzanoRegge.lean` / `PonzanoRegge.py`, untouched by this review).
+
+**Recorded trials (31).** SCREEN: 20 calls, USD 0.0196 of a USD 0.08
+cap; all four inscriptions (Full 344, Compact 196, Glyph 154, Short 112
+code points) passed all spin-2 recall trials; generalisation 8/8 exact
+on held-out spins, one trial per prompt. BOUND_SCREEN: 5 calls; one
+malformed-JSON failure (an extra opening bracket — its own report
+records this as an observation, not a repaired pass); the unbound
+scrambled control returned the correct typed refusal. NEXT_SCREEN: 6
+calls, USD 0.0099 of a USD 0.05 cap; all three strict Gamma38
+inscriptions failed the fixed JSON scorer (format, format, length); the
+named shorthand passed its single trial; the plain-English control
+exhausted 32,000 completion tokens with no visible answer.
+
+**Its own fences (SCREEN.md, verbatim substance):** recall gives no
+reliability guarantee; changing j alone tests the same identity, so no
+transfer test ran; discovery requires an independently checked new
+result — none claimed.
+
+**Disposition.** Nothing here is novel against ANA-200: the 6j /
+Ponzano–Regge subject is already P23, and the screens measure prompt
+compression and recall, not mathematics. No claim from this walk is
+registered in the ANA-200 ledger. Its reusable yield is process-level,
+and is the reason this Part exists:
+
+- **AB-RW2-SCREEN: Compression-Fragility-Is-Format-First.** Under
+  compression, the first failures are format failures (extra bracket,
+  scorer-format mismatch, token exhaustion), not wrong mathematics.
+  A screen that scores only the fixed format cannot distinguish the
+  two; its failures must be dispositioned one by one before any of
+  them is read as a capability result.
+- **AB-RW2-SCREEN: Scorer-Format-Is-Not-The-Claim.** A correct typed
+  refusal scored as `format` (the unbound control) and a numerically
+  correct answer scored as malformed (the two-layer bound inscription)
+  are scorer artefacts. Repairing either after the fact converts a
+  recorded failure into a pass the record does not contain — refused.
+- **AB-RW2-SCREEN: Recall-Is-Not-Transfer.** Passing recall and
+  held-out-spin generalisation on the same identity establishes
+  compression quality for that identity only. No transfer, no
+  discovery, and no reliability guarantee follows, per the walk's own
+  report.
+

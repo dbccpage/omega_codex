@@ -10,6 +10,14 @@ STATUS: NOT RUN. Live transport for sg0 is deliberately unavailable and
 no spend was authorized when this scaffold was landed (2027-01-01).
 Running it is an operator decision: set a budget, then run from this
 folder with `python run_two_ships_walk.py`.
+
+Review fixes (PR #1972 review, 2027-01-01): the budget is enforced
+BEFORE dispatch against a conservative per-call cost bound; `.env` is
+read from the checkout root (HERE.parents[2]); the scheduled task from
+walk_spec.md is included in every prompt and a model's next_prompt is
+only a subordinate refinement, never a replacement; and the host
+validates the TS-030 closing record against the stored TS-026 and
+TS-028 audit records before accepting any closing outcome.
 """
 import json
 import re
@@ -18,7 +26,7 @@ import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[3]
+ROOT = HERE.parents[2]
 ROUNDS = HERE / "expedition_i"
 SPEC = HERE / "walk_spec.md"
 MODEL = "deepseek/deepseek-v4.1-flash-1214"
@@ -58,9 +66,14 @@ exactly one fenced ```json block (the RECORD) with keys:
  "move_class_note": str,
  "ledger_line": one line, at most 300 characters,
  "open_obligations": [str],
- "next_prompt": next step's task text, at most 2500 characters. Where
-   it conflicts with the phase goal in walk_spec.md, the phase goal
-   governs and the conflict is recorded as an antibody instance.
+ "next_prompt": a suggested refinement of the next step's scheduled
+   task, at most 2500 characters. It never replaces the scheduled task:
+   the host sends the scheduled task from walk_spec.md first and this
+   text only as a subordinate refinement. Where it conflicts with the
+   phase goal in walk_spec.md, the phase goal governs and the conflict
+   is recorded as an antibody instance,
+ "closing_outcome": TS-030 only, one of "separating_record",
+   "no_separation", "unresolved"; absent in every other round.
 """
 
 
@@ -112,15 +125,36 @@ def main():
     key = load_key()
     ROUNDS.mkdir(exist_ok=True)
     ledger, spent, rounds = [], 0.0, []
-    carried_prompt = None
+    refinement = None
+    closing_valid = None
     for n in range(1, MAX_CALLS + 1):
         rid = f"TS-{n:03d}"
-        task = carried_prompt or tasks[rid]
+        # The scheduled task always governs. A model's next_prompt is a
+        # subordinate refinement of it, never a replacement (review P1).
+        task = tasks[rid]
+        if refinement:
+            task += ("\n\nMODEL-SUGGESTED REFINEMENT (subordinate to the "
+                     "scheduled task above; where they conflict, the "
+                     "scheduled task governs):\n" + refinement)
+            refinement = None
         carried = ("COMPACT LEDGER (full records preserved on disk, "
                    "not resent):\n" + "\n".join(ledger))[-LEDGER_CAP:]
         if n == 1:
             carried = "COMPACT LEDGER: (empty: first round)"
         prompt = f"{HEADER}\n---\n{carried}\n---\nROUND {rid}\n\n{task}"
+        # Budget enforced BEFORE dispatch (review P1): a conservative
+        # upper bound on this call's cost is prompt characters (at most
+        # one token each) plus the full completion cap, at the upper
+        # price. If spent + bound exceeds the budget, stop without
+        # calling. Post-call accounting below is a check, not the gate.
+        bound = (len(prompt) + MAX_TOKENS) * PRICE_PER_TOKEN_UPPER
+        if spent + bound > BUDGET_USD:
+            rounds.append({"round": rid, "finish": "not_dispatched",
+                           "reason": "pre-dispatch budget bound",
+                           "spent_usd_upper": spent,
+                           "next_call_bound_usd": bound,
+                           "budget_usd": BUDGET_USD})
+            break
         out_dir = ROUNDS / rid
         out_dir.mkdir(exist_ok=True)
         (out_dir / "prompt.txt").write_text(prompt)
@@ -146,7 +180,7 @@ def main():
                 (out_dir / "record.json").write_text(
                     json.dumps(record, indent=1, ensure_ascii=False))
                 ledger.append(record.get("ledger_line", "")[:300])
-                carried_prompt = record.get("next_prompt")
+                refinement = record.get("next_prompt")
             except json.JSONDecodeError:
                 record = None
         row = {"round": rid,
@@ -163,10 +197,32 @@ def main():
         (out_dir / "usage.json").write_text(
             json.dumps(row, indent=1, ensure_ascii=False))
         rounds.append(row)
-        if spent > BUDGET_USD or row["finish"] != "stop" or record is None:
+        if row["finish"] != "stop" or record is None:
             break
+        if rid == "TS-030":
+            # Closing validation (review P1): a closing outcome is
+            # accepted only if the TS-026 hallucination audit and the
+            # TS-028 countermodel sweep records exist and parsed, and
+            # the closing record declares its outcome. Otherwise the
+            # host refuses the closing claim and records why.
+            audits = {}
+            for aid in ("TS-026", "TS-028"):
+                rp = ROUNDS / aid / "record.json"
+                audits[aid] = rp.exists() and bool(
+                    json.loads(rp.read_text()).get("claims"))
+            outcome = record.get("closing_outcome")
+            closing_valid = bool(all(audits.values()) and outcome in
+                                 ("separating_record", "no_separation",
+                                  "unresolved"))
+            if not closing_valid:
+                (out_dir / "closing_refused.txt").write_text(
+                    "Closing outcome refused by host: audits "
+                    f"{audits}, closing_outcome={outcome!r}. "
+                    "The walk is UNRESOLVED until both audit records "
+                    "exist and the closing record declares its outcome.")
     (HERE / "summary.json").write_text(json.dumps(
-        {"model": MODEL, "spent_usd_upper": spent, "rounds": rounds},
+        {"model": MODEL, "spent_usd_upper": spent, "rounds": rounds,
+         "closing_valid": closing_valid},
         indent=1, ensure_ascii=False))
 
 

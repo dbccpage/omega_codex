@@ -55,9 +55,18 @@ say so.
 
 This folder is the complete walk specification: `walk_spec.md` carries
 the 30 step tasks (TS-001…TS-030) in the Expedition I format of
-`../regge_walk/` (fixed HEADER, compact ledger, RECORD schema,
-`next_prompt` chaining), and `run_two_ships_walk.py` is the runner
-modelled on `../regge_walk/run_walk.py`. No step has been executed:
+`../regge_walk/` (fixed HEADER, compact ledger, RECORD schema), and
+`run_two_ships_walk.py` is the runner modelled on
+`../regge_walk/run_walk.py`, with the PR #1972 review fixes: the
+budget is enforced before dispatch against a conservative per-call
+bound, the scheduled task is sent in every prompt (a model's
+`next_prompt` is only a subordinate refinement, never a replacement),
+and the host validates the TS-030 closing record against the stored
+TS-026/TS-028 audit records before accepting any closing outcome.
+Separation itself is defined by the TS-012 permitted-set test: a
+witness must fall outside the joint records each of the flat, circuit,
+and classical-carrier explanations permits — a same-report pair alone
+separates nothing. No step has been executed:
 sg0's live transport is deliberately unavailable (see `../README.md`),
 the earlier walks were stopped on token budget by the operator, and no
 spend was authorized for this pass. `summary.json` records the not-run
