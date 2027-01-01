@@ -91,10 +91,6 @@ class TestAccounting(unittest.TestCase):
         self.assertEqual([o["class"] for o in result["outcomes"]], ["unresolved", "unresolved", "no-row"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class TestFinishReplay(unittest.TestCase):
     def test_only_rows_without_a_generated_check_are_left(self) -> None:
         import finish_replay
@@ -104,3 +100,29 @@ class TestFinishReplay(unittest.TestCase):
                 {"request_id": "c", "attempts": [{"status": "not-generated"}]},
                 {"request_id": "d", "invalid_candidate": True, "attempts": [{"status": "failed"}]}]
         self.assertEqual([c["request_id"] for c in finish_replay.unchecked(cands, rows)], ["b", "c", "d"])
+
+    def test_refused_parent_preserves_archived_rows(self):
+        import finish_replay
+        import json
+
+        with tempfile.TemporaryDirectory() as tmp:
+            run = Path(tmp)
+            audit = run / "audit"
+            replay = audit / "replay"
+            replay.mkdir(parents=True)
+            evidence = []
+            for path, value in [(audit / "audit.json", {"replay": {"status": "refused"}}),
+                                (replay / "candidates.json", []), (replay / "rows.json", [])]:
+                path.write_text(json.dumps(value))
+                evidence.append({"file": path.name + ".gz", "sha256_uncompressed": build_batch.sha256(path)})
+            parent = run / "batch_003_repair_receipt.json"
+            parent.write_text(json.dumps({"batch_id": "003", "evidence": evidence}))
+            before = parent.read_bytes()
+            with self.assertRaises(SystemExit):
+                finish_replay.main(["003", str(audit)])
+            self.assertEqual(before, parent.read_bytes())
+            self.assertEqual(list(replay.glob("finish*")), [])
+
+
+if __name__ == "__main__":
+    unittest.main()
