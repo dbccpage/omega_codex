@@ -525,7 +525,32 @@
         "entries",
         "detail"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "present"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sha256": {
+                "type": "string"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "sha256": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
     },
     "case": {
       "type": "object",
@@ -996,6 +1021,20 @@
                   },
                   "patch": {
                     "$ref": "#/$defs/patch"
+                  },
+                  "axiom_comparison": {
+                    "type": "object",
+                    "properties": {
+                      "existing": {
+                        "type": "array"
+                      },
+                      "proposed_owner": {
+                        "type": "array"
+                      },
+                      "replacement_increase": {
+                        "maxItems": 0
+                      }
+                    }
                   }
                 }
               }
@@ -1037,6 +1076,26 @@
                     "minLength": 1
                   }
                 }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "dataset": {
+                "properties": {
+                  "disposition": {
+                    "const": "quarantined"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "split": {
+                "const": "unassigned"
               }
             }
           }
@@ -1139,17 +1198,6 @@
                 }
               ]
             },
-            "split_seed": {
-              "anyOf": [
-                {
-                  "type": "string",
-                  "minLength": 1
-                },
-                {
-                  "type": "null"
-                }
-              ]
-            },
             "lean_toolchain": {
               "anyOf": [
                 {
@@ -1216,6 +1264,17 @@
                   "type": "null"
                 }
               ]
+            },
+            "split_seed_commitment_sha256": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
             }
           },
           "required": [
@@ -1227,7 +1286,7 @@
             "inventory_sha256",
             "selection_sha256",
             "selection_rule",
-            "split_seed",
+            "split_seed_commitment_sha256",
             "lean_toolchain",
             "tools",
             "memory_limit_bytes",
@@ -1535,7 +1594,7 @@
           "items": {
             "$ref": "#/$defs/learning"
           },
-          "minItems": 1,
+          "minItems": 0,
           "uniqueItems": false
         },
         "publication": {
@@ -1587,7 +1646,195 @@
         "publication",
         "blockers"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "not_run"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "measurements": {
+                "type": "null"
+              },
+              "stages": {
+                "patternProperties": {
+                  ".*": {
+                    "const": "not_run"
+                  }
+                }
+              },
+              "publication": {
+                "properties": {
+                  "state": {
+                    "const": "not_run"
+                  }
+                }
+              },
+              "artifacts": {
+                "items": {
+                  "properties": {
+                    "status": {
+                      "const": "not_run"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "complete"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "selection": {
+                "properties": {
+                  "actual_seeds": {
+                    "const": 100
+                  },
+                  "closure_modules": {
+                    "type": "integer",
+                    "minimum": 100
+                  }
+                }
+              },
+              "measurements": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publication": {
+                "properties": {
+                  "state": {
+                    "const": "approved"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "status": {
+                "const": "complete"
+              },
+              "stages": {
+                "patternProperties": {
+                  ".*": {
+                    "const": "complete"
+                  }
+                }
+              },
+              "blockers": {
+                "maxItems": 0
+              },
+              "publication": {
+                "properties": {
+                  "reasons": {
+                    "maxItems": 0
+                  }
+                }
+              },
+              "selection": {
+                "properties": {
+                  "source_revision": {
+                    "type": "string"
+                  },
+                  "inventory_sha256": {
+                    "type": "string"
+                  },
+                  "selection_sha256": {
+                    "type": "string"
+                  },
+                  "split_seed_commitment_sha256": {
+                    "type": "string"
+                  },
+                  "lean_toolchain": {
+                    "type": "string"
+                  },
+                  "selection_rule": {
+                    "type": "string"
+                  },
+                  "stage_limits": {
+                    "type": "string"
+                  },
+                  "tools": {
+                    "minItems": 1
+                  },
+                  "memory_limit_bytes": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "candidate_budget": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "measurements": {
+                "properties": {
+                  "controls": {
+                    "properties": {
+                      "passed": {
+                        "minimum": 1
+                      },
+                      "failed": {
+                        "const": 0
+                      },
+                      "unchecked": {
+                        "const": 0
+                      }
+                    }
+                  },
+                  "dataset": {
+                    "properties": {
+                      "known_family_collisions": {
+                        "const": 0
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publication": {
+                "properties": {
+                  "state": {
+                    "const": "blocked"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "publication": {
+                "properties": {
+                  "reasons": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }

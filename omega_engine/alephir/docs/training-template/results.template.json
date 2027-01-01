@@ -12,12 +12,12 @@
     "inventory_sha256": null,
     "selection_sha256": null,
     "selection_rule": null,
-    "split_seed": null,
     "lean_toolchain": null,
     "tools": [],
     "memory_limit_bytes": null,
     "stage_limits": null,
-    "candidate_budget": null
+    "candidate_budget": null,
+    "split_seed_commitment_sha256": null
   },
   "stages": {
     "build": "not_run",
@@ -102,23 +102,7 @@
       "detail": null
     }
   ],
-  "lessons": [
-    {
-      "status": "untested",
-      "observation": "Two positive replay rows require different decisions. The direct reference preserves the Genesis axiom budget and exceeds ReportCapacity's budget.",
-      "supporting_case_ids": [
-        "batch001-fin-pigeonhole-genesis",
-        "batch001-fin-pigeonhole-report-capacity"
-      ],
-      "old_behavior": "Comparison baseline to freeze: recommend a rewrite after a positive replay using the same owner-ranking and execution budget.",
-      "change": "Also require a per-declaration before/after axiom comparison before recommending a rewrite.",
-      "falsification": "On held-out families, reject the rule as an improvement if it still recommends any known axiom-increasing rewrite or loses a checked safe replacement versus the baseline.",
-      "baseline": null,
-      "frozen_holdout": null,
-      "baseline_metrics": null,
-      "trial_metrics": null
-    }
-  ],
+  "lessons": [],
   "publication": {
     "state": "not_run",
     "reasons": []
