@@ -14,8 +14,10 @@
 | Lean file set | `lean4/` (one Lake package, `Coda/<Part>/*.lean`) |
 | Code folder | `code/` (`<part>/`, `shared/`, `tests/<part>/`) |
 
-Parts, in merge order: `foc` (108), `a` (101), `q` (102), `csq` (103), `cs` (104),
-`or` (105), `mur` (106), `fda` (107), `gtla` (109), `prim` (110).
+Parts, in merge order: `prim` (110), `foc` (108), `fda` (107), `mur` (106), `or` (105),
+`cs` (104), `csq` (103), `q` (102), `a` (101), `gtla` (109). This follows the layer
+numbers of the `images/detail_*` figures in ANA-100, with the primitives first and
+GTLA last.
 
 ## What is there now (sampled on main at `41809f6f4b`, 2027-01-01)
 
@@ -73,10 +75,12 @@ downgraded in the ledger by a separate builder task and noted in the change log.
    edits. This saves tokens and stops silent rewrites.
 3. **Claim IDs, Lean declaration names and statuses do not change.** New prose says
    "terms" where it would have said "admission" (`CLAUDE.md`); existing names stay.
-4. Do not touch `dag/v2/`. Do not copy from outside the repo or from `src/_archive*`.
-5. Each check is `python3 -I atlas/ANA-100-CODA/code/consolidation/check.py <what> <part>`
+4. Keep the layer names fixed by `RULE_CODA_NOMENCLATURE_CANONICAL_001`. For example,
+   CODA-Q is "the continuum", never "quantum".
+5. Do not touch `dag/v2/`. Do not copy from outside the repo or from `src/_archive*`.
+6. Each check is `python3 -I atlas/ANA-100-CODA/code/consolidation/check.py <what> <part>`
    plus, where named, `pytest` or `lake build`.
-6. A blocked session replies `MUSE-KIT-BLOCKED: <what>` and changes nothing.
+7. A blocked session replies `MUSE-KIT-BLOCKED: <what>` and changes nothing.
 
 ## Steps
 
