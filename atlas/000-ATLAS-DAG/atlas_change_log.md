@@ -4,7 +4,7 @@
 
 ## CODA consolidation into one package, 2027-01-01
 
-`atlas/ANA-101-CODA-A` to `atlas/ANA-110-CODA-PRIM-AXIOMATICS` are folded into [`atlas/ANA-100-CODA`](../ANA-100-CODA/paper.md): one paper, one claim ledger, one change log, one Lean package and one code folder. Duplicate Lean declarations and shared Python modules were removed. [Old and new paths](coda_consolidation.tsv). No node, edge or claim status changed.
+`atlas/ANA-101-CODA-A` to `atlas/ANA-110-CODA-PRIM-AXIOMATICS` are folded into [`atlas/ANA-013-CODA`](../ANA-013-CODA/paper.md): one paper, one claim ledger, one change log, one Lean package and one code folder. Duplicate Lean declarations and shared Python modules were removed. [Old and new paths](coda_consolidation.tsv). No node, edge or claim status changed.
 
 ## Local edges and the missing junction in OWE-05
 

@@ -668,8 +668,8 @@ class TestDualVerticalV1(unittest.TestCase):
         )
         self.assertTrue(canonical_core.is_file(), f"missing {canonical_core}")
         self.assertNotIn("sorry", canonical_core.read_text(encoding="utf-8"))
-        # CODA's Lean is one package in atlas/ANA-100-CODA/lean4.
-        path = REPO_ROOT / "atlas" / "ANA-100-CODA" / "lean4" / "Coda" / "Prim" / "Axiomatics.lean"
+        # CODA's Lean is one package in atlas/ANA-013-CODA/lean4.
+        path = REPO_ROOT / "atlas" / "ANA-013-CODA" / "lean4" / "Coda" / "Prim" / "Axiomatics.lean"
         self.assertTrue(path.is_file(), f"missing {path}")
         self.assertNotIn("sorry", path.read_text(encoding="utf-8"), f"unexpected sorry in {path}")
 

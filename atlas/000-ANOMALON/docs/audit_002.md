@@ -122,7 +122,7 @@ Each note says near its top what is proved.
 
 ## Seen outside this folder, not changed
 
-- `atlas/ANA-100-CODA/lean4` holds one file, `Coda.lean`, with no build target. Its ledger marks CODA-01 to 04, 07 and 08
+- `atlas/ANA-013-CODA/lean4` holds one file, `Coda.lean`, with no build target. Its ledger marks CODA-01 to 04, 07 and 08
   as `PROVED_LOCAL` and CODA-11 as `DECLARED_POLICY`, and links the proofs of all seven to files that are not there. The proofs in this folder cover those seven.
 - In the CODA paper, the theorem cited for Policy 8.3 states much less than the sentence. Its ledger and Policy 8.7 disagree on CODA-25.
 - Four CODA diagrams disagree with the corrected notes: `coda_03` (over the rationals), `coda_04` (no floating point numbers), `coda_06` (4 local) and

@@ -1,7 +1,7 @@
 //! A deterministic search for vertex values and a dual that certifies them.
 //! Exact integers only. It proposes; [`super::game::check_dual`] decides.
 //!
-//! Recovered from `atlas/ANA-090-LGGR/code/rust/lggr/graph_repair.rs`. Changes:
+//! Recovered from `atlas/ANA-012-LGGR/code/rust/lggr/graph_repair.rs`. Changes:
 //! integers over one denominator replace rationals, the weighted median replaces
 //! trying every breakpoint (it picks the same one), claims are read a few bits at
 //! a time, and running out of steps returns the values reached, not an error.

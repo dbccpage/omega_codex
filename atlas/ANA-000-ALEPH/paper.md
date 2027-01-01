@@ -3952,7 +3952,7 @@ Notation: `X` a declared comparison domain, `p : X -> R` a report,
    distinction to changes of carrier, legal operations,
    acceptance criteria, observation coverage and evidence
    version is a **custody convention** of this consolidation
-   (ANA-100-CODA TRC-C02, a CORRECTION row, not a theorem): a
+   (ANA-013-CODA TRC-C02, a CORRECTION row, not a theorem): a
    declared change may be legitimate, but its evidence is
    recorded against the new terms and does not discharge the
    old obligation.

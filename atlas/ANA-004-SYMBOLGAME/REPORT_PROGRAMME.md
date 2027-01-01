@@ -17,7 +17,7 @@ The commit that adds this record follows that head and changes only this file.
 ## 2. Changes in the completion pass
 
 - **Certificate finder.** `code/src/domain/finder.rs`, recovered from
-  `atlas/ANA-090-LGGR/code/rust/lggr/graph_repair.rs` and changed as its header says. The
+  `atlas/ANA-012-LGGR/code/rust/lggr/graph_repair.rs` and changed as its header says. The
   command is `complete`. Problem domain and assumptions: `code/README.md`.
   Not used: `src/solvers` network simplex (128-bit integers overflow on allowed input, and
   its crate is absent); the other candidates only check certificates.
@@ -41,7 +41,7 @@ The commit that adds this record follows that head and changes only this file.
 
 | Component | Found in | Decision |
 | --- | --- | --- |
-| Certificate construction | `ANA-090-LGGR/.../graph_repair.rs` | ported |
+| Certificate construction | `ANA-012-LGGR/.../graph_repair.rs` | ported |
 | Critical peaks | `symbol_game_runtime/rewriting/peak.rs` | not ported: two replays and two reachable sets give the same verdicts (`a_critical_peak_is_decided_by_replay_and_reachability`). Its pinning of presentations is unique and stays there |
 | Proposal and host-result packets | `symbol_game_runtime/packets.rs` | already present as `Proposal`, `Verdict`, `Event`. Its frontier and budgets belong to Woland |
 | Prompt representation | `prompt_artifact.rs`, `prompt_turn.rs`, `immune_fence.rs` | already present as `sg.prompt.move/v1`. Prompt lineage and fences belong to Woland |
