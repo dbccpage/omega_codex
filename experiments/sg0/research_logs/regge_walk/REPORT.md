@@ -55,3 +55,4 @@ Holonomy-Is-Not-Curvature; Holonomy-Filling-Quotient-Not-Curvature; RawReduction
   2. Rerun with `max_tokens` of about 128k, as the earlier RW-001 run used, so reasoning does not truncate the RECORD, and continue rounds 7 to 30.
   3. Have an independent check of the `neither` classification, because here the model graded itself.
   4. Force a round that asks for the first non-cochain demand (for example transport between different marks) to leave the homology loop.
+
