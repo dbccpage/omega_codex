@@ -24,20 +24,20 @@ sha2 = "0.10"
 
 [[test]]
 name = "finite_report_gluing"
-path = "../tests/omega_sheaf_theory/finite_report_gluing.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_sheaf_theory/finite_report_gluing.rs"
 
 [[test]]
 name = "review_regressions"
-path = "../tests/omega_sheaf_theory/review_regressions.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_sheaf_theory/review_regressions.rs"
 
 [[test]]
 name = "test_sheaf_governance_contracts"
-path = "../tests/omega_sheaf_theory/test_sheaf_governance_contracts.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_sheaf_theory/test_sheaf_governance_contracts.rs"
 
 [[test]]
 name = "empirical_presheaf"
-path = "../tests/omega_sheaf_theory/empirical_presheaf.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_sheaf_theory/empirical_presheaf.rs"
 
 [[test]]
 name = "epistemic_observer"
-path = "../tests/omega_sheaf_theory/epistemic_observer.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_sheaf_theory/epistemic_observer.rs"

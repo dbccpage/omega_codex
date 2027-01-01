@@ -9,10 +9,10 @@ description = "Lift licenses and lift-forget fixed point types from §7, §14 of
 [dependencies]
 omega_policy = { path = "../omega_policy" }
 serde = { version = "1.0", features = ["derive"] }
-omega_functional = { path = "../omega_functional" }
-omega_category_theory = { path = "../omega_category_theory" }
+omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
+omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
 omega_types = { path = "../omega_types" }
-omega_solvers = { path = "../omega_solvers" }
+omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
 omega_wdp = { path = "../omega_wdp" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }

@@ -16,4 +16,4 @@ hex = "0.4"
 
 [[test]]
 name = "presentation_difference_tests"
-path = "../tests/omega_homotopy_type_theory/presentation_difference_tests.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_homotopy_type_theory/presentation_difference_tests.rs"

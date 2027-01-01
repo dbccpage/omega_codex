@@ -29,7 +29,7 @@ thiserror = "2.0"
 anyhow = "1.0"
 
 # Tier 0 substrate: validated observer identity
-omega_kernel = { path = "../omega_kernel" }
+omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
 
 [dev-dependencies]
 approx = "0.5"
@@ -45,28 +45,28 @@ quote = "1"
 
 [[test]]
 name = "circle_piecewise_linear"
-path = "../tests/omega_functional/circle_piecewise_linear.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_functional/circle_piecewise_linear.rs"
 
 [[test]]
 name = "dependency_boundary"
-path = "../tests/omega_functional/dependency_boundary.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_functional/dependency_boundary.rs"
 
 [[test]]
 name = "loss_curvature"
-path = "../tests/omega_functional/loss_curvature.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_functional/loss_curvature.rs"
 
 [[test]]
 name = "mub_feasibility_wall_evidence_api"
-path = "../tests/omega_functional/mub_feasibility_wall_evidence_api.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_functional/mub_feasibility_wall_evidence_api.rs"
 
 [[test]]
 name = "observer_transport"
-path = "../tests/omega_functional/observer_transport.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_functional/observer_transport.rs"
 
 [[test]]
 name = "ownership_boundary"
-path = "../tests/omega_functional/ownership_boundary.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_functional/ownership_boundary.rs"
 
 [[test]]
 name = "projection_leakage"
-path = "../tests/omega_functional/projection_leakage.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_functional/projection_leakage.rs"

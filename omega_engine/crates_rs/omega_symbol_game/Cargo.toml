@@ -11,24 +11,24 @@ build = "build.rs"
 [dependencies]
 omega_policy = { path = "../omega_policy" }
 omega_contracts = { path = "../omega_contracts" }
-omega_engines = { path = "../omega_engines" }
+omega_engines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_engines" }
 omega_kernel = { path = "../omega_kernel" }
-omega_solvers = { path = "../omega_solvers" }
+omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
 omega_wdp = { path = "../omega_wdp" }
-omega_functional = { path = "../omega_functional" }
-omega_quantum_physics = { path = "../omega_quantum_physics" }
-omega_category_theory = { path = "../omega_category_theory" }
+omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
+omega_quantum_physics = { path = "../../../src/omega_engine_v0_runtime/crates/omega_quantum_physics" }
+omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
 omega_pipelines = { path = "../omega_pipelines" }
 omega_types = { path = "../omega_types" }
 omega_epk = { path = "../omega_local_green_global_red_lggr" }
-linear_algebra = { path = "../omega_linear_algebra" }
-omega_homology = { path = "../omega_homology" }
-omega_holonomy = { path = "../omega_holonomy" }
+linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
+omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
+omega_holonomy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_holonomy" }
 omega_intelligence = { path = "../omega_intelligence" }
-omega_number_theory = { path = "../omega_number_theory" }
+omega_number_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_number_theory" }
 omega_symbol_game_runtime = { path = "../omega_symbol_game_runtime" }
 omega_task_harness = { path = "../omega_task_harness" }
-omega_prompt_civilization = { path = "../omega_prompt_civilization" }
+omega_prompt_civilization = { path = "../../../src/omega_engine_v0_runtime/crates/omega_prompt_civilization" }
 omega_certifiers = { path = "../omega_certifiers" }
 omega_replay = { path = "../omega_replay" }
 omega_sandbox = { path = "../omega_sandbox" }
@@ -50,7 +50,7 @@ blake3 = "1.8"
 tempfile = "3"
 tiny_http = "0.12"
 getrandom = "0.2"
-omega_prompt_workbench = { path = "../omega_prompt_workbench" }
+omega_prompt_workbench = { path = "../../../src/omega_engine_v0_runtime/crates/omega_prompt_workbench" }
 
 [[bin]]
 name = "omega_symbol_game"

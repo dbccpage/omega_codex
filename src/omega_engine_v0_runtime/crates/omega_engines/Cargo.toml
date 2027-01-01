@@ -20,12 +20,12 @@ strict_invariants = []
 
 [dependencies]
 omega_functional = { path = "../omega_functional" }
-constants = { path = "../constants" }
+constants = { path = "../../../../omega_engine/crates_rs/constants" }
 linear_algebra = { path = "../omega_linear_algebra" }
-omega_types = { path = "../omega_types", features = ["linalg"] }
+omega_types = { path = "../../../../omega_engine/crates_rs/omega_types", features = ["linalg"] }
 omega_homology = { path = "../omega_homology" }
-omega_wdp = { path = "../omega_wdp" }
-omega_policy = { path = "../omega_policy" }
+omega_wdp = { path = "../../../../omega_engine/crates_rs/omega_wdp" }
+omega_policy = { path = "../../../../omega_engine/crates_rs/omega_policy" }
 sha2 = "0.10"
 
 
@@ -42,35 +42,35 @@ rayon = "1.8"
 
 [[test]]
 name = "multipath_iterator"
-path = "../tests/omega_engines/multipath_iterator.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/multipath_iterator.rs"
 
 [[test]]
 name = "semantic_geometry_1024_test"
-path = "../tests/omega_engines/semantic_geometry_1024_test.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/semantic_geometry_1024_test.rs"
 
 [[test]]
 name = "prompt_density"
-path = "../tests/omega_engines/prompt_density.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/prompt_density.rs"
 
 [[test]]
 name = "su2_holonomy_multipath"
-path = "../tests/omega_engines/su2_holonomy_multipath.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/su2_holonomy_multipath.rs"
 
 [[test]]
 name = "test_dda_orbit_state_solver"
-path = "../tests/omega_engines/test_dda_orbit_state_solver.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/test_dda_orbit_state_solver.rs"
 
 [[test]]
 name = "test_eqcm_deliberation_engine"
-path = "../tests/omega_engines/test_eqcm_deliberation_engine.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/test_eqcm_deliberation_engine.rs"
 
 [[test]]
 name = "test_reasoning_density_full"
-path = "../tests/omega_engines/test_reasoning_density_full.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/test_reasoning_density_full.rs"
 
 [[test]]
 name = "test_uhlmann_fidelity_integration"
-path = "../tests/omega_engines/test_uhlmann_fidelity_integration.rs"
+path = "../../../../omega_engine/crates_rs/tests/omega_engines/test_uhlmann_fidelity_integration.rs"
 # Example programs remain package-owned source under `src/examples`.
 [[example]]
 name = "benchmarks"
