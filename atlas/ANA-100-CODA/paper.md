@@ -6518,25 +6518,16 @@ jobs.
 
 Source evidence: the 20-round Symbol Game experiment, frozen at
 `22e3409a931efa6075da462b3f92f74f60acf1c1`
-(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
-20 settled rounds, 12 parsed responses, 9 executed finite checks,
-3 refused checks, 8 rounds without an executed check.
-`AuthorityEffect: None` throughout. The experiment did **not**
-establish exhaustiveness of the two rules, a third primitive rule,
-or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
-**OPEN**.
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970).
+`AuthorityEffect: None` throughout; the experiment did **not**
+establish exhaustiveness of the two rules, a third primitive
+rule, or the emergence of GR or QM — exhaustiveness of R1/R2
+remains **OPEN** (full evidence record in ANA-000-ALEPH).
 
-Canonical owner of the shared mathematics consolidated here:
-`fm/lean/Aleph/TwoRulesConsolidation.lean`
-(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
-pre-existing owners it references and does not restate:
-`Aleph.Obstruction` (descent to the realized-report quotient),
-`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
-`factors_trans`), `AlephCore.RepairMinimality`
-(`demand_change_ne_obstruction_removal`),
-`AlephCore.ExecutableObstructionSearch`, and
-`FutureFaithfulCompression` (future faithfulness for partial
-tables).
+The shared mathematics is owned by ANA-000-ALEPH (its TRC
+section and `fm/lean/Aleph/TwoRulesConsolidation.lean`, with
+the pre-existing owners named there). This section records
+only this paper's specific consequences.
 
 ### When has an obstruction actually been removed?
 
@@ -6544,14 +6535,20 @@ An obstruction `O(p, d)` is removed only by a repair of the report
 (or of the carrier, under declared transport) that preserves the
 demand `d`: the TR-017 separation, owned by ANA-000-ALEPH
 (`TwoRulesConsolidation.tr017_*`,
-`demand_change_keeps_original_obstruction`; Bool instance
+`weakened_descent_does_not_discharge`; Bool instance
 `AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`).
+The arbitrary-carrier
+`demand_change_keeps_original_obstruction` is a tautology
+(conclusion = first hypothesis) retained only as a scope fence;
+it is not cited as a theorem anywhere in this consolidation.
 Consequences for this paper's existing machinery:
 
-- **Typed residuals.** A residual produced under a changed demand,
+- **Typed residuals (custody convention, TRC-C02).** A residual produced under a changed demand,
   evaluator, carrier, legal-operation set, acceptance criterion,
   coverage or evidence version is a residual *of the new terms*.
-  It does not close the old obligation.
+  It does not close the old obligation. (A CORRECTION /
+  custody rule, not a mechanized theorem; the mechanized
+  separation is the same-carrier demand-change case, TR-017.)
 - **Demand preservation** is a hypothesis to be checked, not a
   default: descent is `ker(p) subset ker(d)` on the declared terms
   (TRC-A01).

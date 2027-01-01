@@ -1074,6 +1074,19 @@ exhaustion as a failure mode), recorded in Part D of
 `experiments/sg0/regge_walk/antibodies_and_operads.md`. Its
 `PonzanoRegge.lean` / `PonzanoRegge.py` are its own artifacts, untouched.
 
+### 15.5 Verification of the copies (2027-01-01, follow-up pass)
+
+The "(not compiled in this pass)" notes in §15.1 are superseded for
+P30–P35: in a fresh clone of PR #1972's branch at head `9ee0388d`,
+`lake build` in `atlas/ANA-200-SR-GR/lean4` (Lean 4.35.0) completed
+successfully — 75 jobs, Monograph library included — so the six copies
+compile in this package as placed. In ANA-300, `lake build
+GrQmDagImports` completed successfully (4 jobs); the only warnings are
+four pre-existing `dif_pos` / `dif_neg` deprecations in the DER-16579
+source file, which this pass did not edit. Compilation changes no
+claim's evidence class: P30–P35 and TFQM-89/90 still stand at their DAG
+status at source, and the §15.2 fences are unchanged.
+
 
 ---
 
@@ -1083,8 +1096,9 @@ exhaustion as a failure mode), recorded in Part D of
 |---|---|---|---|
 | TRC-S01 | Two Ships reconstruction question is an obstruction question: p(x)=p(y), d(x)!=d(y) on a declared model class | ALREADY ESTABLISHED (framing made explicit) | `Aleph.Obstruction`; `TwoShipMemory`; this section |
 | TRC-S02 | D0 reunion mismatch is a loop period, not curvature; D0 does not force a gravitational carrier | ALREADY ESTABLISHED | TS-V-05, TS-V-10 |
-| TRC-S03 | D1, D2 separation witnesses | REFUSED / UNRESOLVED (OPEN; none constructed) | owed, cf. TS-V-12 |
+| TRC-S03 | D2 bearing separation witness: identical scalar comparison records, distinct inertial/twirled paths, one bearing measurement distinguishes them | ALREADY ESTABLISHED (finite case; do not rediscover) | OP-07 (ledger §14.2; Lean `op07_bearing_distinguishes`, Rust `op07_s602_one_bearing_separates_the_twirl`) |
 | TRC-S04 | D3 holonomy established as additive closed-walk record; holonomy is not necessarily curvature | ALREADY ESTABLISHED | `RelayGauge`, `CyclePeriod` |
 | TRC-S05 | D4 metric reconstruction / curvature derivation | REFUSED / UNRESOLVED (NOT DERIVED) | A-30 |
-| TRC-S06 | D5/D6: tested scores do not distinguish gravitational coupling from fixed-background/feedback rivals | ALREADY ESTABLISHED (negative controls) | TS-C-05, TS-C-07, TS-C-10 |
+| TRC-S06 | D5/D6: tested scores do not distinguish gravitational coupling from the fixed-background entangling rival (TS-C-07, reproduces the tested states and the `2√2` clock scores); classical feedback (TS-C-05) is a strictly weaker rival — separable bound `S ≤ √2`, attained — and does not reproduce the `2√2` scores | ALREADY ESTABLISHED (negative controls, rivals kept distinct) | TS-C-05, TS-C-07, TS-C-10 |
 | TRC-S07 | GR, QM or their unification derived from the Two Rules experiment | REFUSED / UNRESOLVED (not claimed anywhere in this consolidation) | — |
+| TRC-S08 | General D1 separation, and D2/D1 separation beyond the OP-07 / OP-10 finite cases (OP-10: joint transport-and-phase separation against fixed flat and flat+drift rivals, not adjustable flat transport) | REFUSED / UNRESOLVED (OPEN; not constructed) | owed, cf. TS-V-12 |

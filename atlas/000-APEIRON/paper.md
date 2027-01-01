@@ -288,25 +288,16 @@ The [Lean file](lean4/Apeiron.lean) imports three Aleph modules and proves R1–
 
 Source evidence: the 20-round Symbol Game experiment, frozen at
 `22e3409a931efa6075da462b3f92f74f60acf1c1`
-(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
-20 settled rounds, 12 parsed responses, 9 executed finite checks,
-3 refused checks, 8 rounds without an executed check.
-`AuthorityEffect: None` throughout. The experiment did **not**
-establish exhaustiveness of the two rules, a third primitive rule,
-or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
-**OPEN**.
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970).
+`AuthorityEffect: None` throughout; the experiment did **not**
+establish exhaustiveness of the two rules, a third primitive
+rule, or the emergence of GR or QM — exhaustiveness of R1/R2
+remains **OPEN** (full evidence record in ANA-000-ALEPH).
 
-Canonical owner of the shared mathematics consolidated here:
-`fm/lean/Aleph/TwoRulesConsolidation.lean`
-(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
-pre-existing owners it references and does not restate:
-`Aleph.Obstruction` (descent to the realized-report quotient),
-`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
-`factors_trans`), `AlephCore.RepairMinimality`
-(`demand_change_ne_obstruction_removal`),
-`AlephCore.ExecutableObstructionSearch`, and
-`FutureFaithfulCompression` (future faithfulness for partial
-tables).
+The shared mathematics is owned by ANA-000-ALEPH (its TRC
+section and `fm/lean/Aleph/TwoRulesConsolidation.lean`, with
+the pre-existing owners named there). This section records
+only this paper's specific consequences.
 
 ### Consequences for comparison without an assumed direction
 
@@ -316,8 +307,11 @@ tables).
   witness; only the second licenses "no obstruction"; the third
   licenses neither.
 - A representation adequate for today's comparisons may fail
-  tomorrow's: the E/R counterexamples in
-  `TwoRulesConsolidation` show a demand-preserving quotient can
+  tomorrow's: the E countermodel owned by
+  `FutureFaithfulCompression` (`enablement_not_faithful`) and
+  the R countermodel in `TwoRulesConsolidation`
+  (`label_preserving_not_result_preserving`, three states) show
+  a demand-preserving quotient can
   lose enabledness or the resulting class of a future move. This
   is the finite shadow of this paper's behavioral quotient
   (`AP-01`) and contextual congruence (`AP-02`) results: future

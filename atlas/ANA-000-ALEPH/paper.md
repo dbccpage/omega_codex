@@ -3920,51 +3920,86 @@ Notation: `X` a declared comparison domain, `p : X -> R` a report,
    adequacy, universal property and leastness already proved there.
    Existence of `(p, d)` is distinct from operational acquisition
    of the missing distinction and from its cost: `Joint` does not
-   compute an unknown `d`, and replacing `p` by `d` is not a
-   refinement. See the ORACLE-REFINEMENT crosswalk entry in
+   compute an unknown `d`. Replacing `p` by `d` is a refinement
+   exactly under a kernel condition: `d` refines `p` iff
+   `ker(d) subset ker(p)`, i.e. iff `p` is fiber-constant along
+   `d`. Replacement is therefore **not necessarily** a
+   refinement. The condition can hold — in TR-017 itself it
+   holds, since the repairing report there is `q = d = [0,1]`
+   against `p = [0,0]` — and it can fail: on three states,
+   `p = [0,1,0]`, `d = [0,0,1]` has `d(0) = d(1)` but
+   `p(0) != p(1)`, so `ker(d)` is not contained in `ker(p)`
+   (checked, exact integer tables). See the ORACLE-REFINEMENT crosswalk entry in
    `operads_and_antibodies.md` (this consolidation).
-3. **Repair is not demand change (CORRECTION of scope + NEW
-   general statement + CHECKED FINITE EXAMPLE, TR-017).**
+3. **Repair is not demand change (CORRECTION of scope +
+   CHECKED FINITE EXAMPLE, TR-017).**
    The Bool instance was already owned by
    `AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`
-   (AB34). This consolidation adds the arbitrary-carrier statement
-   `TwoRulesConsolidation.demand_change_keeps_original_obstruction`
-   and the separation
+   (AB34). This consolidation adds the separation
    `weakened_descent_does_not_discharge`, mechanized on the checked
    TR-017 table (states `0,1`; `p=[0,0]`, `d=[0,1]`, `q=[0,1]`,
    `e=[0,0]`): `O(p,d) != empty`, `O(q,d) = empty` (repair),
    `O(p,e) = empty` (demand change)
    (`tr017_original_obstructed`, `tr017_original_not_descends`,
    `tr017_repair_descends`, `tr017_demand_change_descends`).
-   The same distinction applies to changes of carrier, legal
-   operations, acceptance criteria, observation coverage and
-   evidence version: a declared demand change may be legitimate,
-   but its evidence does not discharge the old obligation.
+   The arbitrary-carrier statement
+   `TwoRulesConsolidation.demand_change_keeps_original_obstruction`
+   is retained in the Lean file only as an explicit scope fence:
+   its conclusion is its own first hypothesis, so it is a
+   tautology; it establishes no transport of evidence or of
+   obstructions across carriers, demands, or legal-operation
+   sets, and it is not a new theorem. The extension of the
+   distinction to changes of carrier, legal operations,
+   acceptance criteria, observation coverage and evidence
+   version is a **custody convention** of this consolidation
+   (ANA-100-CODA TRC-C02, a CORRECTION row, not a theorem): a
+   declared change may be legitimate, but its evidence is
+   recorded against the new terms and does not discharge the
+   old obligation.
 4. **Coverage status W / A / U (NEW, epistemic only).**
    `TwoRulesConsolidation.ObstructionStatus` separates witnessed
    obstruction (W), certified absence (A) and unresolved status
    (U). U is an epistemic reporting status, **not** a third
-   primitive transformation and not a third rule. TR-018:
-   on complete, decidable finite tables only W and A occur
-   (`complete_table_two_statuses`). TR-008/TR-016: a partial check
-   that found nothing certifies nothing
-   (`partial_clear_is_not_certified`); partial coverage does not
-   prohibit certification by an independent proof.
-   TR-016 is mechanized as `tr016_hidden_obstruction` (comparison
+   primitive transformation and not a third rule. The statuses
+   are computed from the canonical executable search
+   (`AlephCore.ExecutableObstructionSearch.findObstructionList`),
+   never from unchecked flags: `statusOfSearch` reports W when
+   the search returns a pair (backed by
+   `findObstructionList_some_sound`) and U when it does not, and
+   it has no path to A (`statusOfSearch_ne_certifiedAbsent`).
+   A is reported only by `statusOfCoveringSearch`, whose inputs
+   include a proof that the searched list covers the carrier,
+   and whose A output is backed by actual descent
+   (`statusOfCoveringSearch_certified`, via
+   `findObstructionList_none_complete`). TR-018: a covering
+   search never reports U (`covering_search_never_unresolved`),
+   so on complete, decidable finite tables only W and A occur.
+   TR-008/TR-016: a partial check that found nothing certifies
+   nothing; partial coverage does not prohibit certification by
+   an independent proof. TR-016 is mechanized as
+   `tr016_hidden_obstruction` (comparison
    1 obstructed and unobserved; comparison 2 observed).
-5. **Future faithfulness: E and R are separate (NEW finite
-   counterexamples; general theory ALREADY ESTABLISHED in
-   `FutureFaithfulCompression`).** A demand-preserving quotient
-   need not preserve enabledness (E) of a partial move
-   (`demand_preserving_not_enabled_preserving`) nor the resulting
-   quotient class (R) (`demand_preserving_not_result_preserving`).
+5. **Future faithfulness: E and R are separate (general theory
+   ALREADY ESTABLISHED in `FutureFaithfulCompression`).** A
+   demand-preserving quotient need not preserve enabledness (E)
+   of a partial move — owned by `FutureFaithfulCompression`
+   itself (`Aleph.Discovery.Pfp.enablement_not_faithful`, on
+   `Fin 3`) — nor the resulting successor class (R):
+   `TwoRulesConsolidation.label_preserving_not_result_preserving`
+   is a three-state countermodel in the owner's vocabulary
+   (`resultTable`: label = demand = `currentReport` = `[0,0,1]`,
+   total step `m = [0,2,2]`, inert cost; the label is preserved
+   and the step is total, the successor class is not). Three
+   states are necessary for the R separation: no two-state
+   table separates it (exhaustive enumeration, exact integer
+   check).
 6. **Composition (CORRECTION of an over-reading of TR-007).**
    TR-007's composite used distinctions absent from the reported
    data; it does **not** refute composition of two genuinely
    demand-preserving maps. Decoders compose:
-   `TwoRulesConsolidation.factors_through_trans`,
-   `decoder_composition` (same mathematics as
-   `Aleph.Refinement.factors_trans`). Adaptive-repair
+   `Aleph.Refinement.factors_trans` is the canonical owner of
+   that statement, and this consolidation keeps no local copy
+   of it. Adaptive-repair
    noncommutativity is not generalized to all partition
    refinements.
 

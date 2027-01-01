@@ -147,3 +147,7 @@ The repository's `sync-dag --revision HEAD --dry-run` rejects the base edition b
 ## 2027-01-01 — Two Rules consolidation (TRC)
 
 - TRC consolidation (2027-01-01): appended W/A/U, future-faithfulness E/R consequences, and the AP-01/AP-02 vs Two Rules naming fence to `paper.md`; TRC rows to `paper_claim_ledger.md`. No existing claim changed or removed.
+
+## 2027-01-01 — TRC repair (PR #1979 review)
+
+- TRC repair (2027-01-01, PR #1979 review): E/R attribution corrected — E countermodel is owned by `FutureFaithfulCompression` (`enablement_not_faithful`), R countermodel is the three-state `label_preserving_not_result_preserving`; TRC-P02 owner cell corrected. Repeated TRC header block compressed to a pointer to ANA-000-ALEPH.

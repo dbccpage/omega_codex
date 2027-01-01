@@ -104,7 +104,7 @@ deduplicated against the canonical registers above. **No new
 | DEMAND-DESCENT | Existing: `FOP-06` Establish factorization (+ `FOP-01`/`FOP-02`); Lean owners `Aleph.Obstruction.realized_fiber_decode_iff`, `FiniteControlDescent.canDecodeAll_iff_sound`. No new identity. |
 | FAITHFUL-REFINEMENT | Existing: `FOP-05` Refine representation; Lean owner `Aleph.Refinement.Joint` / `joint_adequate` / `joint_least`. No new identity. |
 | OBSTRUCTION-WITNESS | Existing: `FOP-01` Detect obstruction + `FOP-02` Construct witness. No new identity. |
-| COVERAGE-CERTIFICATION | No existing FOP identity; recorded here as an *epistemic host disposition*, not a mathematical operation: `TwoRulesConsolidation.ObstructionStatus` / `statusFor`. Not promoted to an FOP. |
+| COVERAGE-CERTIFICATION | No existing FOP identity; recorded here as an *epistemic host disposition*, not a mathematical operation: `TwoRulesConsolidation.ObstructionStatus` / `statusOfSearch` / `statusOfCoveringSearch`, bound to `AlephCore.ExecutableObstructionSearch.findObstructionList` (soundness/completeness). Not promoted to an FOP. |
 | CONTEXTUAL-QUOTIENT | Existing owners: `SemanticQuotient`, `BehavioralQuotient`, `ContextualCongruence` (`equivD`). No new identity. |
 | ADMISSIBLE-LIFT | Existing: `FiniteControlDescent.liftKernel` / `stableLiftKernel`; CODA licensed lift contracts. No new identity. |
 
@@ -114,9 +114,9 @@ deduplicated against the canonical registers above. **No new
 |---|---|
 | DEMAND-DRIFT | Existing mechanism: `FAB-11` Demand substitution (AB34). The literal string occurs only in `experiments/sg0/regge_walk/` prompts; no second canonical identity created. |
 | FALSE-GREEN | Existing: LGGR Vol V §3 false-green theorem; `bell_local_green_global_red`; `CyclePeriod.globallyGreen_iff_exact`. Pervasive term, no new FAB minted. Kept distinct in its two forms (coverage defect vs gluing defect) per ANA-090 TRC-L01. |
-| UNOBSERVED-IS-NOT-ABSENT | Existing mechanism: `FAB-12` Witness laundering (failed search != exhaustion); Lean `TwoRulesConsolidation.tr016_hidden_obstruction`, `partial_clear_is_not_certified`. No new FAB minted. |
+| UNOBSERVED-IS-NOT-ABSENT | Existing mechanism: `FAB-12` Witness laundering (failed search != exhaustion); Lean `TwoRulesConsolidation.tr016_hidden_obstruction`, `statusOfSearch_ne_certifiedAbsent`. No new FAB minted. |
 | ORACLE-REFINEMENT | **New named fence, recorded here only (no FAB number):** treating the abstract repair `(p, d)` as if it computed the unknown demand `d`. Existence of `Joint` is not acquisition. Anchor: `Aleph.Refinement` (existence) vs any claimed acquisition procedure, which must be supplied and costed separately. |
-| FUTURE-DISTINCTION-LOSS | Existing mechanisms: `FiniteControlDescent.q8_rotation_unsound`, `cycle_period_loss_unsound`, `TwoShipMemory.Q8.sign_loss`; new finite E/R countermodels `TwoRulesConsolidation.demand_preserving_not_*`. No new FAB minted. |
+| FUTURE-DISTINCTION-LOSS | Existing mechanisms: `FiniteControlDescent.q8_rotation_unsound`, `cycle_period_loss_unsound`, `TwoShipMemory.Q8.sign_loss`; E countermodel `Aleph.Discovery.Pfp.enablement_not_faithful` (owner), new finite R countermodel `TwoRulesConsolidation.label_preserving_not_result_preserving` (three states). No new FAB minted. |
 | STALE-CERTIFICATE | Existing only as a lowercase AlephIR refusal reason (`stale-certificate`); custody rule recorded at ANA-100 TRC-C02: a certificate belongs to its original terms. No new FAB minted. |
 | HIDDEN-EVENT-IDENTIFICATION | **New named fence, recorded here only (no FAB number):** silently identifying events across ships/records without an explicitly witnessed correspondence. Anchor: ANA-200 D1 status (TRC-S03, OPEN). |
 | HOLONOMY-IS-NOT-NECESSARILY-CURVATURE | Existing fence, three in-tree statements: TwoShipsVideos section heading, two_ships_walk standing fence, ANA-200 `CR-18`. No new FAB minted. |

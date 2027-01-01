@@ -698,5 +698,5 @@ The spine stays [LGGR_MATHEMATICAL_CORE.md](https://github.com/dbccpage/omega_co
 | ID | Claim | Classification | Owner |
 |---|---|---|---|
 | TRC-L01 | Unobserved-conflict local green (coverage defect) is distinct from complete-coverage local green with global non-realization (gluing defect) | CORRECTION (scope separation) | this paper Vol V §3; `TwoRulesConsolidation.tr016_hidden_obstruction` |
-| TRC-L02 | TR-016 three-status minimum holds only as epistemic coverage reporting; on complete tables U is empty (TR-018) | CORRECTION | `TwoRulesConsolidation.complete_table_two_statuses` |
+| TRC-L02 | TR-016 three-status minimum holds only as epistemic coverage reporting; on complete (covering) tables U is empty (TR-018) | CORRECTION | `TwoRulesConsolidation.covering_search_never_unresolved`, `statusOfCoveringSearch` |
 | TRC-L03 | Partial coverage prohibits certification | REFUSED / UNRESOLVED (false as stated: independent proof can certify) | TRC-A05 fence |

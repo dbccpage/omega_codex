@@ -1332,3 +1332,7 @@ They are filed assets, not figures in a paper.
 ## 2027-01-01 — Two Rules consolidation (TRC)
 
 - TRC consolidation (2027-01-01): appended demand-preservation / certificate-custody strengthening to `paper.md`; TRC rows to `paper_claim_ledger.md`. No existing claim changed or removed.
+
+## 2027-01-01 — TRC repair (PR #1979 review)
+
+- TRC repair (2027-01-01, PR #1979 review): TRC-C01 downgraded — the TR-017 separation is a checked finite example plus a scope fence; `demand_change_keeps_original_obstruction` is a tautology and is no longer cited as a general theorem; the typed-residuals rule is marked as the TRC-C02 custody convention (CORRECTION), not a mechanized theorem.

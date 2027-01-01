@@ -7,104 +7,81 @@
   AuthorityEffect: None.
 
   Canonical owners NOT restated here:
-  - Descent to the realized-report quotient and `O_blocks_factors`:
-    `fm/lean/Aleph/0.0.0.0.4.FiberObstruction.lean` (`Aleph.Obstruction`).
+  - The obstruction predicate `O`, its existence form `ExistsPair`,
+    fiber constancy `FiberConstant`, and decoding `Factors`:
+    `fm/lean/Aleph/0.0.0.0.4.FiberObstruction.lean`
+    (`Aleph.Obstruction`). This file uses those predicates; it
+    defines no parallel copy of them. Descent to the
+    realized-report quotient is `realized_fiber_decode_iff` there;
+    the classifier form of the descent/obstruction iff is
+    `Aleph.Discovery.FiberDescent.descent_classifier`
+    (`fm/lean/Aleph/0.2.3.1.10.FiberDescentClassifier.lean`).
   - Faithful repair `Joint p d = (p, d)` and
-    `joint_kernel_iff_inter` (ker(p*) = ker(p) ∩ ker(d)):
-    `fm/lean/Aleph/0.0.0.0.5.Refinement.lean` (`Aleph.Refinement`),
-    including `factors_trans` (decoder composition).
+    `joint_kernel_iff_inter` (ker(p*) = ker(p) ∩ ker(d)), and
+    decoder composition `factors_trans`:
+    `fm/lean/Aleph/0.0.0.0.5.Refinement.lean` (`Aleph.Refinement`).
+    The TR-007 scope fence is exactly `factors_trans`; no local
+    composition theorem is kept here.
   - Bool demand-change countermodel (AB34):
-    `fm/lean/Aleph/Core/0.4.RepairMinimality.lean`.
-  - Executable finite obstruction search (sound/complete over the
-    supplied lists): `fm/lean/Aleph/Core/0.8.ExecutableObstructionSearch.lean`.
-  - Future faithfulness for partial tables with exact rational cost:
-    `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`.
+    `fm/lean/Aleph/Core/0.4.RepairMinimality.lean`
+    (`AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`).
+  - Executable finite obstruction search, sound and list-relative
+    complete: `fm/lean/Aleph/Core/0.8.ExecutableObstructionSearch.lean`
+    (`AlephCore.ExecutableObstructionSearch.findObstructionList`,
+    `findObstructionList_some_sound`,
+    `findObstructionList_none_complete`). The coverage status
+    below is read off that search; no second search is built here.
+  - Future faithfulness for partial tables with exact rational
+    cost, including the enablement separation
+    `enablement_not_faithful`:
+    `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`
+    (`Aleph.Discovery.Pfp`). Its vocabulary (`FutureTable`,
+    `Stable`, `stable_successor`, `stable_enablement`) is used
+    as-is; this file adds only the result-class countermodel in
+    that vocabulary.
 
   This file adds only what those owners do not state:
-  1. The general-type separation between repairing a report and
-     weakening the demand (TR-017), mechanized on its checked
-     two-state table.
+  1. TR-017 mechanized on its checked two-state table, over the
+     canonical predicates: the original pair is obstructed, the
+     refined report repairs it, and a weakened demand also
+     descends without discharging the original obstruction.
   2. The epistemic coverage status W / A / U (witnessed /
-     certified-absent / unresolved), the TR-016 hidden-obstruction
-     finite example, and the TR-018 statement that a complete table
-     never needs U. U is an epistemic reporting status, NOT a third
-     primitive mathematical transformation, and NOT a third rule.
-  3. Finite counterexamples showing a demand-preserving quotient
-     need not preserve enabledness (E) or the resulting quotient
-     class (R) of a partial move.
-  4. A composition statement for genuinely demand-preserving
-     factorings, scoping TR-007: TR-007 does not refute composition
-     of two genuinely demand-preserving maps.
+     certified-absent / unresolved), bound to the canonical
+     executable search: `statusOfSearch` never certifies, and
+     `certifiedAbsent` is produced only by
+     `statusOfCoveringSearch`, whose inputs include a proof that
+     the searched list covers the carrier. U is an epistemic
+     reporting status, NOT a third primitive mathematical
+     transformation, and NOT a third rule.
+  3. The TR-016 hidden-obstruction finite example.
+  4. The result-class (R) finite countermodel in
+     `FutureFaithfulCompression` vocabulary: a three-state table
+     whose label the quotient preserves and whose step is total,
+     while the successor class is not preserved. (The enablement
+     (E) separation is owned by
+     `Aleph.Discovery.Pfp.enablement_not_faithful` and is not
+     restated.)
 
-  Pure Lean core (`import Init` only). Zero `sorry`, zero `admit`,
-  zero custom axioms, zero Mathlib. Exact finite carriers only.
+  Pure Lean core plus the in-tree owners above. Zero `sorry`,
+  zero `admit`, zero custom axioms, zero Mathlib. Exact finite
+  carriers only.
+
+  Repair note (2027-01-01, PR #1979 review): an earlier revision
+  of this file defined local copies of the obstruction, descent
+  and factoring predicates, a Boolean-flag status function whose
+  `certifiedAbsent` output was bound to no evidence, local
+  composition theorems duplicating `factors_trans`, and a
+  four-state `Bool × Bool` result countermodel. Those are
+  removed; the claim ledgers of ANA-000-ALEPH carry the
+  corrected rows.
 -/
 
-import Init
+import Aleph.«0.0.0.0.4.FiberObstruction»
+import Aleph.Core.«0.8.ExecutableObstructionSearch»
+import Aleph.«0.2.3.1.5.FutureFaithfulCompression»
 
 namespace Aleph
 namespace TwoRulesConsolidation
-
-/-- A same-report, different-demand pair exists. This is the
-    pair form of `O(p, d) ≠ ∅` for the local predicates of this
-    file; the canonical obstruction predicate is
-    `Aleph.Obstruction.O` in `FiberObstruction`. -/
-def Obstructed {X R Q : Type} (p : X → R) (d : X → Q) : Prop :=
-  ∃ a b, p a = p b ∧ d a ≠ d b
-
-/-- The demand is constant on report fibres: ker(p) ⊆ ker(d). -/
-def Descends {X R Q : Type} (p : X → R) (d : X → Q) : Prop :=
-  ∀ a b, p a = p b → d a = d b
-
-/-- Descent is exactly the absence of an obstruction pair, at the
-    level of these pair predicates. (Descent to the realized-report
-    quotient, with a decoder, is owned by
-    `Aleph.Obstruction.realized_fiber_decode_iff`; extending a
-    decoder to all of `R` needs the priced section/lookup hypotheses
-    recorded there and is not claimed here.) -/
-theorem descends_iff_not_obstructed {X R Q : Type} (p : X → R) (d : X → Q) :
-    Descends p d ↔ ¬ Obstructed p d := by
-  constructor
-  · intro h hobs
-    obtain ⟨a, b, hp, hd⟩ := hobs
-    exact hd (h a b hp)
-  · intro h a b hp
-    apply Classical.byContradiction
-    intro hd
-    exact h ⟨a, b, hp, hd⟩
-
-/-- A demand factors through a report: some decoder on the whole
-    report type recovers the demand. Local glue predicate; the
-    canonical `Factors` is `Aleph.Obstruction.Factors`. -/
-def FactorsThrough {X R Q : Type} (p : X → R) (d : X → Q) : Prop :=
-  ∃ f : R → Q, ∀ a, f (p a) = d a
-
-/-- TR-007 scoping: composition of two genuinely demand-preserving
-    factorings is again a factoring, because decoders compose.
-    Adaptive-repair noncommutativity (owned by
-    `TwoRulesObstructionAlgebra` / `RepairMinimality`) is a
-    different claim and is not generalized here. This is the same
-    mathematics as `Aleph.Refinement.factors_trans`, stated for the
-    local glue predicate so the TR-007 scope fence is mechanized
-    in one place. -/
-theorem factors_through_trans {X R S Q : Type}
-    {p : X → R} {mid : X → S} {d : X → Q}
-    (h1 : FactorsThrough p mid) (h2 : FactorsThrough mid d) :
-    FactorsThrough p d := by
-  obtain ⟨f, hf⟩ := h1
-  obtain ⟨g, hg⟩ := h2
-  exact ⟨g ∘ f, fun a => by show g (f (p a)) = d a; rw [hf a]; exact hg a⟩
-
-/-- The usable composition form on points: decoders compose. -/
-theorem decoder_composition {X R S Q : Type}
-    (p : X → R) (mid : X → S) (d : X → Q)
-    (f : R → S) (g : S → Q)
-    (hf : ∀ a, f (p a) = mid a) (hg : ∀ a, g (mid a) = d a) :
-    ∀ a, (g ∘ f) (p a) = d a := by
-  intro a
-  show g (f (p a)) = d a
-  rw [hf a]
-  exact hg a
 
 /-! ## TR-017: repair is not demand change
 
@@ -113,6 +90,23 @@ theorem decoder_composition {X R S Q : Type}
     O(p, d) ≠ ∅, O(q, d) = ∅ (repair), O(p, e) = ∅ (demand change).
     The last two are different operations; the demand change does
     not discharge the original obstruction. -/
+
+/-- Descent (fiber constancy) is exactly the absence of an
+    obstruction pair, over the canonical predicates of
+    `Aleph.Obstruction`. The classifier form of this iff, with
+    realized/subtype/recoverable decoding, is
+    `Aleph.Discovery.FiberDescent.descent_classifier`. -/
+theorem descends_iff_not_obstructed {X R Q : Type} (p : X → R) (d : X → Q) :
+    Aleph.Obstruction.FiberConstant p d ↔
+      ¬ Aleph.Obstruction.ExistsPair p d := by
+  constructor
+  · intro h hobs
+    obtain ⟨a, b, hp, hd⟩ := hobs
+    exact hd (h a b hp)
+  · intro h a b hp
+    by_cases hd : d a = d b
+    · exact hd
+    · exact absurd ⟨a, b, hp, hd⟩ h
 
 /-- Original report of TR-017: both states report `0`. -/
 def tr017p : Fin 2 → Fin 2 := fun _ => 0
@@ -128,111 +122,245 @@ def tr017e : Fin 2 → Fin 2 := fun _ => 0
 
 /-- TR-017, checked finite example: the original pair is
     obstructed. -/
-theorem tr017_original_obstructed : Obstructed tr017p tr017d :=
+theorem tr017_original_obstructed :
+    Aleph.Obstruction.ExistsPair tr017p tr017d :=
   ⟨0, 1, rfl, by decide⟩
 
 /-- TR-017, checked finite example: the original demand does not
     descend along the original report. -/
-theorem tr017_original_not_descends : ¬ Descends tr017p tr017d := by
+theorem tr017_original_not_descends :
+    ¬ Aleph.Obstruction.FiberConstant tr017p tr017d := by
   intro h
   have h01 := h 0 1 rfl
   exact (by decide : (0 : Fin 2) ≠ 1) h01
 
 /-- TR-017, checked finite example: the refined report genuinely
     repairs the original demand. -/
-theorem tr017_repair_descends : Descends tr017q tr017d := by
-  intro a b hab
-  exact hab
+theorem tr017_repair_descends :
+    Aleph.Obstruction.FiberConstant tr017q tr017d :=
+  fun _a _b hab => hab
 
 /-- TR-017, checked finite example: the weakened demand also
     "descends" along the original report — by changing the
     question, not by repairing the report. -/
-theorem tr017_demand_change_descends : Descends tr017p tr017e := by
-  intro a b _
-  rfl
+theorem tr017_demand_change_descends :
+    Aleph.Obstruction.FiberConstant tr017p tr017e :=
+  fun _ _ _ => rfl
 
 /-- TR-017, general separation: descent of a weakened demand along
     a report does not imply descent of the original demand along
     that report. Mechanized by the two-state instance above:
-    there exist p, d, e with `Descends p e` and `Obstructed p d`. -/
+    there exist p, d, e with `FiberConstant p e` and
+    `ExistsPair p d`. (The Bool instance is owned by
+    `AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`.) -/
 theorem weakened_descent_does_not_discharge :
-    ∃ p d e : Fin 2 → Fin 2, Descends p e ∧ Obstructed p d :=
+    ∃ p d e : Fin 2 → Fin 2,
+      Aleph.Obstruction.FiberConstant p e ∧
+        Aleph.Obstruction.ExistsPair p d :=
   ⟨tr017p, tr017d, tr017e, tr017_demand_change_descends,
     tr017_original_obstructed⟩
 
-/-- General form, arbitrary types: an obstructed pair stays
-    obstructed whatever other demand happens to descend. A changed
-    demand's evidence cannot silently discharge the old
-    obligation. (The Bool instance is owned by
-    `AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`;
-    this is the same separation stated for arbitrary carriers.) -/
+/-- Scope fence, retained as an explicit reminder and NOT a
+    theorem with content: the conclusion below is the first
+    hypothesis itself (`hobs`); the hypothesis about the changed
+    demand is unused. It establishes no transport of evidence or
+    of obstructions across carriers, demands, or legal-operation
+    sets, and it must not be cited as a general demand-change
+    theorem. The substantive separations are
+    `weakened_descent_does_not_discharge` above and
+    `AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`. -/
 theorem demand_change_keeps_original_obstruction {X R Q Q' : Type}
     {p : X → R} {d : X → Q} {e : X → Q'}
-    (hobs : Obstructed p d) (_hweak : Descends p e) :
-    Obstructed p d :=
+    (hobs : Aleph.Obstruction.ExistsPair p d)
+    (_hweak : Aleph.Obstruction.FiberConstant p e) :
+    Aleph.Obstruction.ExistsPair p d :=
   hobs
 
 /-! ## Coverage status: W / A / U (TR-008, TR-016, TR-018)
 
     Epistemic reporting statuses for obstruction status under a
     declared observation coverage. These are host/epistemic
-    dispositions, not mathematical moves and not a third rule. -/
+    dispositions, not mathematical moves and not a third rule.
+
+    The statuses are computed from the canonical executable
+    search `AlephCore.ExecutableObstructionSearch.findObstructionList`.
+    Its soundness theorem turns a returned pair into an actual
+    obstruction; its completeness theorem is relative to the two
+    supplied lists. Certification of absence therefore requires,
+    as data, a proof that the searched list covers the carrier.
+    An unchecked Boolean flag certifies nothing and appears
+    nowhere in this section. -/
 
 /-- Epistemic obstruction status under partial observation. -/
 inductive ObstructionStatus where
   /-- A same-report, different-demand pair has been witnessed. -/
   | witnessed
-  /-- Absence of obstruction has been certified (complete check or
-      independent proof). -/
+  /-- Absence of obstruction has been certified by a covering
+      search (or an independent proof, supplied separately). -/
   | certifiedAbsent
   /-- Neither witnessed nor certified: coverage is incomplete and
       no independent certificate exists. -/
   | unresolved
   deriving DecidableEq, Repr
 
-/-- Status from a finite check: a found witness decides
-    `witnessed`; otherwise a complete check certifies absence;
-    otherwise the status is honestly `unresolved`. -/
-def statusFor (complete found : Bool) : ObstructionStatus :=
-  if found then ObstructionStatus.witnessed
-  else if complete then ObstructionStatus.certifiedAbsent
-  else ObstructionStatus.unresolved
+/-- Status read off an actual run of the canonical executable
+    search over the supplied candidate and search lists. A
+    found pair reports `witnessed`; a search that found nothing
+    reports `unresolved`. This entry point has no path to
+    `certifiedAbsent`: the search's completeness is
+    list-relative, so a clear partial search certifies nothing. -/
+def statusOfSearch {X R Q : Type} [DecidableEq R] [DecidableEq Q]
+    (p : X → R) (d : X → Q) (candidates all : List X) :
+    ObstructionStatus :=
+  match AlephCore.ExecutableObstructionSearch.findObstructionList
+      p d candidates all with
+  | some _ => ObstructionStatus.witnessed
+  | none => ObstructionStatus.unresolved
 
-theorem statusFor_found (complete : Bool) :
-    statusFor complete true = ObstructionStatus.witnessed := by
-  simp [statusFor]
+/-- A `witnessed` status from `statusOfSearch` is backed by an
+    actual obstruction pair: the search's soundness theorem
+    (`findObstructionList_some_sound`) applied to the run. -/
+theorem statusOfSearch_witnessed {X R Q : Type}
+    [DecidableEq R] [DecidableEq Q]
+    {p : X → R} {d : X → Q} {candidates all : List X}
+    (h : statusOfSearch p d candidates all =
+      ObstructionStatus.witnessed) :
+    Aleph.Obstruction.ExistsPair p d := by
+  cases hres : AlephCore.ExecutableObstructionSearch.findObstructionList
+      p d candidates all with
+  | none =>
+    have hcon : statusOfSearch p d candidates all =
+        ObstructionStatus.unresolved := by
+      simp only [statusOfSearch, hres]
+    rw [hcon] at h
+    cases h
+  | some pr =>
+    have hs := AlephCore.ExecutableObstructionSearch.findObstructionList_some_sound
+      p d candidates all hres
+    exact ⟨pr.1, pr.2, hs⟩
 
-theorem statusFor_complete_clear :
-    statusFor true false = ObstructionStatus.certifiedAbsent := by
+/-- TR-008 / TR-016 fence: a search that was not supplied with
+    covering evidence never certifies absence, whatever it
+    found. Absence of an observed witness is not a certification
+    of absence. -/
+theorem statusOfSearch_ne_certifiedAbsent {X R Q : Type}
+    [DecidableEq R] [DecidableEq Q]
+    (p : X → R) (d : X → Q) (candidates all : List X) :
+    statusOfSearch p d candidates all ≠
+      ObstructionStatus.certifiedAbsent := by
+  cases hres : AlephCore.ExecutableObstructionSearch.findObstructionList
+      p d candidates all <;>
+    simp only [statusOfSearch, hres] <;> decide
+
+/-- Status read off an actual run of the canonical executable
+    search over a list supplied together with a proof that the
+    list covers the whole carrier. Only this entry point can
+    report `certifiedAbsent`, and only when the search found
+    nothing: the certificate is the search's list-relative
+    completeness theorem composed with the coverage proof. The
+    coverage proof is an input, not a flag. -/
+def statusOfCoveringSearch {X R Q : Type} [DecidableEq R] [DecidableEq Q]
+    (p : X → R) (d : X → Q) (l : List X) (_hcover : ∀ x, x ∈ l) :
+    ObstructionStatus :=
+  match AlephCore.ExecutableObstructionSearch.findObstructionList
+      p d l l with
+  | some _ => ObstructionStatus.witnessed
+  | none => ObstructionStatus.certifiedAbsent
+
+/-- A `witnessed` status from `statusOfCoveringSearch` is backed
+    by an actual obstruction pair (search soundness). -/
+theorem statusOfCoveringSearch_witnessed {X R Q : Type}
+    [DecidableEq R] [DecidableEq Q]
+    {p : X → R} {d : X → Q} {l : List X} {hcover : ∀ x, x ∈ l}
+    (h : statusOfCoveringSearch p d l hcover =
+      ObstructionStatus.witnessed) :
+    Aleph.Obstruction.ExistsPair p d := by
+  cases hres : AlephCore.ExecutableObstructionSearch.findObstructionList
+      p d l l with
+  | none =>
+    have hcon : statusOfCoveringSearch p d l hcover =
+        ObstructionStatus.certifiedAbsent := by
+      simp only [statusOfCoveringSearch, hres]
+    rw [hcon] at h
+    cases h
+  | some pr =>
+    have hs := AlephCore.ExecutableObstructionSearch.findObstructionList_some_sound
+      p d l l hres
+    exact ⟨pr.1, pr.2, hs⟩
+
+/-- A `certifiedAbsent` status from `statusOfCoveringSearch` is
+    backed by actual descent: the search's list-relative
+    completeness theorem (`findObstructionList_none_complete`)
+    composed with the coverage proof. No covering proof, no
+    certificate: this theorem has no analogue for
+    `statusOfSearch`. -/
+theorem statusOfCoveringSearch_certified {X R Q : Type}
+    [DecidableEq R] [DecidableEq Q]
+    {p : X → R} {d : X → Q} {l : List X} {hcover : ∀ x, x ∈ l}
+    (h : statusOfCoveringSearch p d l hcover =
+      ObstructionStatus.certifiedAbsent) :
+    Aleph.Obstruction.FiberConstant p d := by
+  cases hres : AlephCore.ExecutableObstructionSearch.findObstructionList
+      p d l l with
+  | some pr =>
+    have hcon : statusOfCoveringSearch p d l hcover =
+        ObstructionStatus.witnessed := by
+      simp only [statusOfCoveringSearch, hres]
+    rw [hcon] at h
+    cases h
+  | none =>
+    have hc := AlephCore.ExecutableObstructionSearch.findObstructionList_none_complete
+      p d l l hres
+    intro a b hab
+    by_cases hd : d a = d b
+    · exact hd
+    · exact (hc a (hcover a) b (hcover b) ⟨hab, hd⟩).elim
+
+/-- TR-018: a covering search never reports `unresolved`. On a
+    complete table only W and A occur. -/
+theorem covering_search_never_unresolved {X R Q : Type}
+    [DecidableEq R] [DecidableEq Q]
+    {p : X → R} {d : X → Q} {l : List X} (hcover : ∀ x, x ∈ l) :
+    statusOfCoveringSearch p d l hcover ≠
+      ObstructionStatus.unresolved := by
+  cases hres : AlephCore.ExecutableObstructionSearch.findObstructionList
+      p d l l <;>
+    simp only [statusOfCoveringSearch, hres] <;> decide
+
+/-- Checked: the search over the full two-state list witnesses
+    the TR-017 obstruction. -/
+theorem tr017_status_witnessed :
+    statusOfSearch tr017p tr017d [0, 1] [0, 1] =
+      ObstructionStatus.witnessed := by
   decide
 
-theorem statusFor_partial_clear :
-    statusFor false false = ObstructionStatus.unresolved := by
-  decide
-
-/-- TR-018: on a complete table, no status is `unresolved`.
-    Complete, decidable finite comparison tables need only the two
-    statuses W and A. -/
-theorem complete_table_two_statuses (found : Bool) :
-    statusFor true found ≠ ObstructionStatus.unresolved := by
-  cases found <;> decide
-
-/-- TR-008 / TR-016 form: an incomplete check that found nothing
-    certifies nothing — its status is `unresolved`, not
-    `certifiedAbsent`. Absence of an observed witness is not a
-    certification of absence. (Partial coverage does not prohibit
-    certification by an independent proof; such a proof is a
-    separate input and is not manufactured here.) -/
-theorem partial_clear_is_not_certified :
-    statusFor false false ≠ ObstructionStatus.certifiedAbsent := by
+/-- Checked: the covering search certifies the TR-017 repair —
+    over the full two-state list the refined report has no
+    obstruction pair. -/
+theorem tr017_covering_status_certified :
+    statusOfCoveringSearch tr017q tr017d [0, 1]
+      (by
+        intro x
+        have h2 := x.2
+        have hx : x.1 = 0 ∨ x.1 = 1 := by omega
+        cases hx with
+        | inl h0 =>
+          have hxx : x = 0 := Fin.ext h0
+          simp [hxx]
+        | inr h1 =>
+          have hxx : x = 1 := Fin.ext h1
+          simp [hxx]) =
+      ObstructionStatus.certifiedAbsent := by
   decide
 
 /-! ## TR-016: the unobserved obstruction
 
     Three candidate comparisons (indices 0, 1, 2). Comparison 2 is
     observed and resolved; comparison 1 carries an obstruction
-    (old report equal, new report equal in the checked record's
-    terms, demand different) but was not observed. -/
+    but was not observed. An observed record over a partial
+    coverage therefore cannot certify absence over the declared
+    domain — the finite content behind
+    `statusOfSearch_ne_certifiedAbsent`. -/
 
 /-- Whether candidate comparison `i : Fin 3` was observed. -/
 def tr016Observed : Fin 3 → Bool := fun i => i = 2
@@ -253,57 +381,63 @@ theorem tr016_hidden_obstruction :
     have h1 := hall 1
     exact (by decide : tr016Observed 1 ≠ true) h1
 
-/-! ## Future faithfulness: E and R are separate conditions
+/-! ## Future faithfulness: the R separation in the owner's vocabulary
 
-    A quotient can preserve today's demand while failing to
-    preserve the enabledness (E) of a partial move, or the
-    resulting quotient class (R) of a move. Full future-faithful
-    compression for partial tables is owned by
-    `FutureFaithfulCompression`; these are the minimal finite
-    counterexamples separating the three conditions. -/
+    `Aleph.Discovery.Pfp.Stable` bundles label preservation,
+    successor-class preservation (which includes enablement,
+    since `Option.map` preserves `none`/`some`) and enabled cost.
+    The enablement separation is owned there
+    (`enablement_not_faithful`). What that owner does not isolate
+    is the successor-class (result) component on its own: a
+    quotient that preserves the label and keeps every move
+    enabled, yet sends two identified states to successors in
+    different classes. -/
 
-/-- The quotient preserves the stated demand. -/
-def DemandPreserving {X Z Q : Type} (q : X → Z) (d : X → Q) : Prop :=
-  ∀ x y, q x = q y → d x = d y
+/-- The three-state result-class table: label `= currentReport`
+    (`[0, 0, 1]`), one action with total step `m = [0, 2, 2]`,
+    inert cost. This is the checked table
+    q = d = [0,0,1], m = [0,2,2]. -/
+def resultTable : Aleph.Discovery.Pfp.FutureTable (Fin 3) Unit Nat where
+  label := Aleph.Discovery.Pfp.currentReport
+  step := fun _ x => some (if x = 0 then 0 else 2)
+  cost := fun _ _ => 0
 
-/-- E: the quotient preserves enabledness of a partial move. -/
-def EnabledPreserving {X Z : Type} (q : X → Z) (m : X → Option X) : Prop :=
-  ∀ x y, q x = q y → (m x).isSome = (m y).isSome
+/-- The quotient `currentReport` preserves the table's label
+    (the demand): the label is `currentReport` itself. -/
+theorem resultTable_label_preserved :
+    ∀ x y, Aleph.Discovery.Pfp.currentReport x =
+        Aleph.Discovery.Pfp.currentReport y →
+      resultTable.label x = resultTable.label y :=
+  fun _ _ h => h
 
-/-- R: the quotient preserves the resulting quotient class of a
-    move, whenever both moves are enabled. -/
-def ResultPreserving {X Z : Type} (q : X → Z) (m : X → Option X) : Prop :=
-  ∀ x y mx my, q x = q y → m x = some mx → m y = some my → q mx = q my
+/-- The table's step is total: enabledness is preserved
+    trivially, since the move is enabled at every state. -/
+theorem resultTable_step_total (a : Unit) (x : Fin 3) :
+    (resultTable.step a x).isSome = true :=
+  rfl
 
-/-- E counterexample: the constant quotient preserves the constant
-    demand, but the move enabled only at `true` separates the two
-    states the quotient identifies. -/
-theorem demand_preserving_not_enabled_preserving :
-    ∃ (q : Bool → Bool) (d : Bool → Bool) (m : Bool → Option Bool),
-      DemandPreserving q d ∧ ¬ EnabledPreserving q m := by
-  refine ⟨fun _ => false, fun _ => false,
-    fun x => if x then some true else none, ?_, ?_⟩
-  · intro x y _
-    rfl
-  · intro hE
-    have h := hE true false rfl
-    simp at h
-
-/-- R counterexample: projection to the first coordinate preserves
-    the first-coordinate demand, but the swap move sends two
-    states with the same projection to results with different
-    projections. -/
-theorem demand_preserving_not_result_preserving :
-    ∃ (q : Bool × Bool → Bool) (d : Bool × Bool → Bool)
-      (m : (Bool × Bool) → Option (Bool × Bool)),
-      DemandPreserving q d ∧ ¬ ResultPreserving q m := by
-  refine ⟨Prod.fst, Prod.fst, fun x => some (x.2, x.1), ?_, ?_⟩
-  · intro x y hxy
-    exact hxy
-  · intro hR
-    have h := hR (false, false) (false, true) (false, false) (true, false)
-      rfl rfl rfl
-    exact (by decide : (false : Bool) ≠ true) h
+/-- R separation: `currentReport` is not `Stable` for
+    `resultTable`, because the identified states `0` and `1`
+    step to successors in different classes (`0 ↦ 0`, class `0`;
+    `1 ↦ 2`, class `1`) — while the label is preserved
+    (`resultTable_label_preserved`) and the step is total
+    (`resultTable_step_total`). Three states are necessary for
+    this separation: on two states a label-preserving quotient
+    either identifies the two states — and then every total
+    step's successor classes agree — or it does not, and the
+    hypothesis is empty (exhaustive enumeration of the two-state
+    tables, exact integer check). -/
+theorem label_preserving_not_result_preserving :
+    ¬ Aleph.Discovery.Pfp.Stable resultTable
+      Aleph.Discovery.Pfp.currentReport := by
+  intro h
+  have hs := Aleph.Discovery.Pfp.stable_successor resultTable
+    Aleph.Discovery.Pfp.currentReport h
+    (x := (0 : Fin 3)) (y := (1 : Fin 3)) rfl ()
+  have h0 : resultTable.step () (0 : Fin 3) = some 0 := rfl
+  have h1 : resultTable.step () (1 : Fin 3) = some 2 := rfl
+  rw [h0, h1] at hs
+  exact absurd hs (by decide)
 
 end TwoRulesConsolidation
 end Aleph
@@ -311,7 +445,9 @@ end Aleph
 #print axioms Aleph.TwoRulesConsolidation.descends_iff_not_obstructed
 #print axioms Aleph.TwoRulesConsolidation.tr017_original_obstructed
 #print axioms Aleph.TwoRulesConsolidation.weakened_descent_does_not_discharge
+#print axioms Aleph.TwoRulesConsolidation.statusOfSearch_witnessed
+#print axioms Aleph.TwoRulesConsolidation.statusOfSearch_ne_certifiedAbsent
+#print axioms Aleph.TwoRulesConsolidation.statusOfCoveringSearch_certified
+#print axioms Aleph.TwoRulesConsolidation.covering_search_never_unresolved
 #print axioms Aleph.TwoRulesConsolidation.tr016_hidden_obstruction
-#print axioms Aleph.TwoRulesConsolidation.complete_table_two_statuses
-#print axioms Aleph.TwoRulesConsolidation.demand_preserving_not_enabled_preserving
-#print axioms Aleph.TwoRulesConsolidation.demand_preserving_not_result_preserving
+#print axioms Aleph.TwoRulesConsolidation.label_preserving_not_result_preserving

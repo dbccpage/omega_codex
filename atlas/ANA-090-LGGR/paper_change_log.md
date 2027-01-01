@@ -940,3 +940,7 @@ purging either:
 ## 2027-01-01 — Two Rules consolidation (TRC)
 
 - TRC consolidation (2027-01-01): appended coverage-vs-gluing separation (TR-008/TR-016/TR-018) to `paper.md`; TRC rows to `paper_claim_ledger.md`. No existing claim changed or removed.
+
+## 2027-01-01 — TRC repair (PR #1979 review)
+
+- TRC repair (2027-01-01, PR #1979 review): TRC-L02 now cites the evidence-bound status interface (`covering_search_never_unresolved`, `statusOfCoveringSearch`) replacing the removed Boolean-flag `statusFor` theorems; repeated TRC header block compressed to a pointer to ANA-000-ALEPH.

@@ -1415,6 +1415,13 @@ flat-space/fixed-circuit explanations already in §14 (TS-V-10: NOT DERIVED
 — a flat realization exists on the §7 terms) nor a classical-carrier
 account reproduces, or a proof that the stated terms force no such record.
 
+**Verification (follow-up pass, 2027-01-01).** Both builds owed by the
+first pass were run in a fresh clone of PR #1972's branch at head
+`9ee0388d`, Lean 4.35.0: `lake build` in this package completed
+successfully (75 jobs, including the Monograph library with the six
+copies), and `lake build GrQmDagImports` in ANA-300 completed
+successfully (4 jobs). The copies compile in their atlas packages;
+their claim status remains exactly their DAG status at source.
 
 ---
 
@@ -1422,25 +1429,16 @@ account reproduces, or a proof that the stated terms force no such record.
 
 Source evidence: the 20-round Symbol Game experiment, frozen at
 `22e3409a931efa6075da462b3f92f74f60acf1c1`
-(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
-20 settled rounds, 12 parsed responses, 9 executed finite checks,
-3 refused checks, 8 rounds without an executed check.
-`AuthorityEffect: None` throughout. The experiment did **not**
-establish exhaustiveness of the two rules, a third primitive rule,
-or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
-**OPEN**.
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970).
+`AuthorityEffect: None` throughout; the experiment did **not**
+establish exhaustiveness of the two rules, a third primitive
+rule, or the emergence of GR or QM — exhaustiveness of R1/R2
+remains **OPEN** (full evidence record in ANA-000-ALEPH).
 
-Canonical owner of the shared mathematics consolidated here:
-`fm/lean/Aleph/TwoRulesConsolidation.lean`
-(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
-pre-existing owners it references and does not restate:
-`Aleph.Obstruction` (descent to the realized-report quotient),
-`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
-`factors_trans`), `AlephCore.RepairMinimality`
-(`demand_change_ne_obstruction_removal`),
-`AlephCore.ExecutableObstructionSearch`, and
-`FutureFaithfulCompression` (future faithfulness for partial
-tables).
+The shared mathematics is owned by ANA-000-ALEPH (its TRC
+section and `fm/lean/Aleph/TwoRulesConsolidation.lean`, with
+the pre-existing owners named there). This section records
+only this paper's specific consequences.
 
 ### Two Ships: the demands D0–D6 as research demands
 
@@ -1464,16 +1462,20 @@ Nothing here derives GR, QM, or their unification.
 | Demand | Status after this consolidation |
 |---|---|
 | D0 Elapsed counts and reunion comparisons | ALREADY ESTABLISHED as insufficient for curvature: unequal reunion counts are permitted by SR; the tick mismatch is a loop period, not curvature (`tick_cochain_not_exact`, TS-V-05/TS-V-10). |
-| D1 Event correspondence and scalar clock transport | OPEN: correspondence must be explicitly witnessed; no separation witness yet constructed on declared terms. Negative controls retained (below). |
-| D2 Bearing and oriented frame transport | OPEN: no checked finite separation witness in-tree. |
-| D3 Closed-loop composition and holonomy | PARTIAL: gauge-compatible closed-walk sums and nonzero period blocking exact gluing are established (`RelayGauge`, `CyclePeriod`); a nonzero loop period alone does not establish curvature. |
-| D4 Metric reconstruction and curvature | OPEN / NOT DERIVED (`A-30`, `TS-V-12` owed discriminating experiments). |
+| D1 Event correspondence and scalar clock transport | OPEN (general): correspondence must be explicitly witnessed. A finite joint transport-and-phase separation is already established (OP-10, against fixed flat and flat+drift rivals; not against adjustable flat transport), but no general D1 separation witness on declared terms has been constructed. Negative controls retained (below). |
+| D2 Bearing and oriented frame transport | ESTABLISHED (finite case): a checked finite bearing-separation witness already exists — OP-07: inertial and twirled paths share identical scalar comparison records `(r, tau, F_12, F_21)`, and a single bearing measurement distinguishes them (Lean `op07_bearing_distinguishes`, `op07_twirl_accelerates`; Rust `op07_s602_one_bearing_separates_the_twirl`). The general D2 reconstruction question remains open (see D4); the finite separation is established and is not to be rediscovered. |
+| D3 Closed-loop composition and holonomy | PARTIAL: gauge-compatible closed-walk sums and nonzero period blocking exact gluing are established (`RelayGauge`, `CyclePeriod`); additive loop periods and oriented holonomy are distinct records and are kept distinct in this paper; a nonzero loop period alone does not establish curvature. |
+| D4 Metric reconstruction and curvature | OPEN / NOT DERIVED (`A-30`, `TS-V-12` owed discriminating experiments). The general derivation remains open; the bounded metric and transport results already established in this paper (the OP-07 and OP-10 finite cases and the §7/§14 records) are retained and are not reopened by this consolidation. |
 | D5 Joint quantum readout and phase-sensitive comparison | PARTIAL as obstruction theory (Bell positive extension, `TS-C-*`); the flat quantum reunion realization remains a decisive negative control on its stated terms (TS-V-10). |
-| D6 Gravitational coupling vs competing fixed-background quantum mechanisms | OPEN: fixed-background entangling circuit and classical feedback rival reproduce the tested scores (`TS-C-05`, `TS-C-07`); scores certify coherence, they do not name the carrier. Battery null control `TS-C-10` retained. |
+| D6 Gravitational coupling vs competing fixed-background quantum mechanisms | OPEN: the rivals are distinct and must not be conflated. Classical feedback reaches only the trusted-analyzer bound: separable states give `S ≤ √2` and feedback attains `√2` (TS-C-05). The fixed-background entangling circuit reproduces the tested quantum states (TS-C-07) and reaches the clock-experiment scores `2√2`, which classical feedback does not reproduce. Scores certify coherence, they do not name the carrier. Battery null control `TS-C-10` retained. |
 
 **Preferred next result (unchanged in kind, now precisely
-scoped):** one exact finite separation witness — two inequivalent
-relational reconstructions on declared D1/D2 terms reproducing
+scoped):** the remaining general separation. OP-07 (bearing, D2)
+and OP-10 (joint transport-and-phase) already supply exact
+finite separation witnesses against their stated rivals; what
+is still owed is a separation on the general declared D1/D2
+terms beyond those finite cases — two inequivalent
+relational reconstructions reproducing
 all supplied records, plus the smallest additional comparison
 that distinguishes them — or one precise proof that a proposed
 observation cannot distinguish the competing reconstructions.

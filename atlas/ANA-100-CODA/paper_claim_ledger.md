@@ -1313,6 +1313,6 @@ The cycle-quotient Python examples have no corresponding local Lean spectral-seq
 
 | ID | Claim | Classification | Owner |
 |---|---|---|---|
-| TRC-C01 | Obstruction removal requires demand preservation on the original terms; demand change creates a new obligation | NEW THEOREM (general form) | `TwoRulesConsolidation.demand_change_keeps_original_obstruction` |
+| TRC-C01 | Obstruction removal requires demand preservation on the original terms; a same-carrier demand change creates a new obligation and does not discharge the old one. The arbitrary-carrier `demand_change_keeps_original_obstruction` is a tautology (conclusion = first hypothesis), retained only as a scope fence; no evidence transport across carriers, demands, or legal-operation sets is established | CHECKED FINITE EXAMPLE (TR-017) + scope fence (tautology downgraded, 2027-01-01 review) | `TwoRulesConsolidation.weakened_descent_does_not_discharge`; fence `demand_change_keeps_original_obstruction` |
 | TRC-C02 | A certificate/residual does not silently transfer across demand, evaluator, carrier, coverage or evidence version | CORRECTION (custody scope made explicit) | TRC-C01; MUR descent-square machinery (existing) |
 | TRC-C03 | Existence of the abstract repair `(p,d)` is not a cost receipt for acquiring the missing distinction | ALREADY ESTABLISHED | `Aleph.Refinement` header fence; this entry |

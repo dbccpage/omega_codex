@@ -199,6 +199,6 @@ O1–O6 in [paper §8](paper.md#8-unresolved-questions). The handover task, rete
 | ID | Claim | Classification | Owner |
 |---|---|---|---|
 | TRC-P01 | W/A/U distinction applies to undirected comparison; unobserved is not absent | NEW THEOREM (application of TRC-A05) | `TwoRulesConsolidation.ObstructionStatus` |
-| TRC-P02 | Demand-preserving quotient can fail future enabledness/result preservation | NEW THEOREM (finite countermodels) | `TwoRulesConsolidation.demand_preserving_not_*` |
+| TRC-P02 | Demand-preserving quotient can fail future enabledness/result preservation | NEW THEOREM (finite countermodels) | `Aleph.Discovery.Pfp.enablement_not_faithful` (E, owner `FutureFaithfulCompression`); `TwoRulesConsolidation.label_preserving_not_result_preserving` (R, three states) |
 | TRC-P03 | Apeiron `AP-01/AP-02` labels "R1/R2" are not Aleph's Two Rules | CORRECTION (naming fence) | this ledger entry |
 | TRC-P04 | Future-faithfulness implies emergence of orientation | REFUSED / UNRESOLVED (not claimed) | — |

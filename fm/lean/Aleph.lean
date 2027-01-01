@@ -479,6 +479,7 @@ import Aleph.«1.2.0.1.0.LooseFileAxioms»
 import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 import Aleph.«1.1.0.0.198.FiniteDistinction»
 import Aleph.Sciences
+import Aleph.TwoRulesConsolidation
 
 /-!
 # Aleph
@@ -567,4 +568,3 @@ Some of those modules stay on disk and are not imported here.
 Their pfp `Derivation` imports declare the same `Derivation` names as
 Aleph.«0.1.3.0.1.DerivationBasic», or another import is not a lake root.
 -/
-import Aleph.TwoRulesConsolidation

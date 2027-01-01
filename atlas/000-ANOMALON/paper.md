@@ -543,25 +543,16 @@ and [ANA-000-ALEPH](../ANA-000-ALEPH/paper.md).
 
 Source evidence: the 20-round Symbol Game experiment, frozen at
 `22e3409a931efa6075da462b3f92f74f60acf1c1`
-(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
-20 settled rounds, 12 parsed responses, 9 executed finite checks,
-3 refused checks, 8 rounds without an executed check.
-`AuthorityEffect: None` throughout. The experiment did **not**
-establish exhaustiveness of the two rules, a third primitive rule,
-or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
-**OPEN**.
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970).
+`AuthorityEffect: None` throughout; the experiment did **not**
+establish exhaustiveness of the two rules, a third primitive
+rule, or the emergence of GR or QM — exhaustiveness of R1/R2
+remains **OPEN** (full evidence record in ANA-000-ALEPH).
 
-Canonical owner of the shared mathematics consolidated here:
-`fm/lean/Aleph/TwoRulesConsolidation.lean`
-(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
-pre-existing owners it references and does not restate:
-`Aleph.Obstruction` (descent to the realized-report quotient),
-`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
-`factors_trans`), `AlephCore.RepairMinimality`
-(`demand_change_ne_obstruction_removal`),
-`AlephCore.ExecutableObstructionSearch`, and
-`FutureFaithfulCompression` (future faithfulness for partial
-tables).
+The shared mathematics is owned by ANA-000-ALEPH (its TRC
+section and `fm/lean/Aleph/TwoRulesConsolidation.lean`, with
+the pre-existing owners named there). This section records
+only this paper's specific consequences.
 
 ### What changes in the overarching account
 
@@ -577,9 +568,12 @@ tables).
   form of that distinction. U is not a third rule.
 - Admissible lifts and repairs are demand-preserving by
   definition of admissibility here: a repair that changes the
-  demand (carrier, legal operations, acceptance criteria,
-  coverage, evidence version) is a new obligation, not a discharge
-  of the old one (TR-017; antibody FAB-11, demand substitution).
+  demand is a new obligation, not a discharge
+  of the old one (TR-017, mechanized for a changed demand on
+  the same carrier; the extension to changes of carrier, legal
+  operations, acceptance criteria,
+  coverage and evidence version is this consolidation's custody
+  convention, ANA-100-CODA TRC-C02, not a theorem; antibody FAB-11, demand substitution).
 - Memory and witnesses: an obstruction witness belongs to its
   original `(X, p, d)` terms. A witness not yet observed is not a
   witness refuted (TR-008/TR-016); a certificate issued under
