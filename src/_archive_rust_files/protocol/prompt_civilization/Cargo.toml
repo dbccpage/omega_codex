@@ -5,8 +5,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Anti-skill pharmacy: typed detector operations over candidate packets, with detection separated from repair"
 authors = ["Anomalon Contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [features]
 default = ["eis"]
 eis = ["dep:omega_epistemic_immune_system"]

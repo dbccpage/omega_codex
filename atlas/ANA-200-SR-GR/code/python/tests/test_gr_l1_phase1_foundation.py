@@ -35,7 +35,7 @@ FORBIDDEN_DOMAIN_ROOTS = frozenset(
 
 
 def test_gr_l1_domain_has_zero_outer_dependencies() -> None:
-    domain_root = Path(__file__).resolve().parents[3] / "src" / "gr_l1" / "domain"
+    domain_root = Path(__file__).resolve().parents[1] / "domain"
     py_files = sorted(domain_root.rglob("*.py"))
     assert len(py_files) >= 3
 

@@ -12,13 +12,12 @@ from types import MappingProxyType
 from typing import Any, Optional
 
 import numpy as np
-from scipy.optimize import linprog
-
 from gr_l1.domain.geometry.higher_simplex_assembly import (
     SimplexComplex,
     assemble_from_network,
     boundary_matrix,
 )
+from scipy.optimize import linprog
 
 
 @dataclass

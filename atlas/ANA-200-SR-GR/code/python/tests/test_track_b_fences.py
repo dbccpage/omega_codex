@@ -7,7 +7,6 @@ import math
 
 import numpy as np
 import pytest
-
 from gr_l1.domain.fences.barbero_immirzi import (
     THETA_4D,
     action_density,

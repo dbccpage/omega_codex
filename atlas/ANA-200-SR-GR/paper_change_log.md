@@ -1,0 +1,33 @@
+# Change log for *What a Repair Must Preserve*
+
+**Companion files:** [paper.md](paper.md), [paper_claim_ledger.md](paper_claim_ledger.md), [dag/derivations.json](dag/derivations.json)
+
+## 31 December 2026
+
+### Paper
+
+- The section "Two ships and the limits of reconstruction" now points to the Two Ships text in [papers and derivations](docs/papers_and_derivations.md), to ledger §14, and to the current Lean and Rust files.
+- Added one paragraph that reads the video reunion and the clock reunion side by side. It states what each leaves open. It adds no claim.
+- Links were repointed: moved files to their new paths, and files that left the tree to the commit in git history that last held them.
+
+### Claim ledger
+
+- Added §14 with the Two Ships rows (A-01 to A-30, OP-3.5, OP-06 to OP-10, S6-01 to S6-05, CR, RN, TS-V, TS-C), moved from `docs/two_ships/paper_claim_ledger.md`.
+- The check columns for A, OP and S6 rows named a crate and a Lean module that were not in the repository. They now name `code/rust/tests/ship_claims.rs` and `fm/lean/Aleph/TwoShipsClaims.lean`.
+- Repointed Lean line anchors and code paths.
+- No claim status changed.
+
+### Code and layout
+
+- All Rust is one crate at `code/rust`. The former `linear_algebra` and `null_cone_replay` crates and the `two_ships` and `two_ships_videos` crates are modules in `code/rust/src`.
+- Removed `code/higgs_pure_linear_certificate.json`, `code/latest_ddc_trace.json`, and the Python comparison and mutation scripts of the former replay crate.
+- Restored `pyproject.toml` so that `code/python` imports as `gr_l1`.
+- Added `dag/derivations.json`.
+- `lake build` in `lean4` now succeeds, Monograph included. `TwoShips.lean` moved to its own package `lean4/two_ships`, because the Aleph modules it needs carry the same names as local `WitnessedDifference` modules.
+- Repointed tests to moved files and sorted Python imports.
+- Removed 61 tests that needed documents or scripts no longer in the tree. One test keeps its source scan and drops its check of a removed document.
+
+### Not replayed
+
+- The standalone runner `scripts/verify_monograph.py` is no longer in the tree, so ledger §6.3 cannot be run as written.
+- Two end-to-end tests still fail: a type check that cannot resolve `gr_l1`, and a missing phrase in the null-cone review documents.

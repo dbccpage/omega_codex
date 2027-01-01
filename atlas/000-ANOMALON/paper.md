@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.16 (2026-12-31), target 038 answered (ANM-167 to ANM-174).
+**AuthorityEffect:** None. **Version:** 1.17 (2026-12-31), target 038 answered (ANM-174 to ANM-181) after the interface modes of 1.16.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
@@ -55,12 +55,12 @@ save exponentially many tests on one family ([ANM-076](paper_claim_ledger.md#anm
 every bit on the all-zero input ([ANM-032](paper_claim_ledger.md#anm-032)).
 
 **Success with probability one when the state is hidden.** Retrying a step that fails half the time succeeds with probability one and not surely
-([ANM-172](paper_claim_ledger.md#anm-172)). Probability one is a limit of finite sums ([ANM-167](paper_claim_ledger.md#anm-167)). Whether it is reached from a start state is decided
+([ANM-179](paper_claim_ledger.md#anm-179)). Probability one is a limit of finite sums ([ANM-174](paper_claim_ledger.md#anm-174)). Whether it is reached from a start state is decided
 by a fixed point on sets of possible states, in both directions, and the answer depends only on which probabilities are zero
-([ANM-168](paper_claim_ledger.md#anm-168)). A set of states can have no common strategy though each state wins alone ([ANM-169](paper_claim_ledger.md#anm-169)). Acting on the current set
+([ANM-175](paper_claim_ledger.md#anm-175)). A set of states can have no common strategy though each state wins alone ([ANM-176](paper_claim_ledger.md#anm-176)). Acting on the current set
 of possible states alone is not enough, two memory states are, and a set with one subset of it always is; on one family memory 2ⁿ is
-needed ([ANM-170](paper_claim_ledger.md#anm-170), [ANM-171](paper_claim_ledger.md#anm-171)). Limit sure success is strictly weaker than almost sure success, already with 4 states, and it does depend on the numbers
-([ANM-172](paper_claim_ledger.md#anm-172), [ANM-173](paper_claim_ledger.md#anm-173)). A procedure decides the first and returns the strategy ([ANM-174](paper_claim_ledger.md#anm-174)). Decidability of almost sure reaching under partial observation is known in the
+needed ([ANM-177](paper_claim_ledger.md#anm-177), [ANM-178](paper_claim_ledger.md#anm-178)). Limit sure success is strictly weaker than almost sure success, already with 4 states, and it does depend on the numbers
+([ANM-179](paper_claim_ledger.md#anm-179), [ANM-180](paper_claim_ledger.md#anm-180)). A procedure decides the first and returns the strategy ([ANM-181](paper_claim_ledger.md#anm-181)). Decidability of almost sure reaching under partial observation is known in the
 literature; what is new here is the Lean proof, and no novelty is claimed for the results themselves. Strategies are deterministic. Deciding limit sure success is not treated.
 
 **Certificates from a fixed language.** Failure to reach is always certified by a set from a fixed language that the
@@ -87,6 +87,33 @@ next state, the coarsest report that predicts every future is the future equival
 refinement ([ANM-019](paper_claim_ledger.md#anm-019), [ANM-021](paper_claim_ledger.md#anm-021), [ANM-082](paper_claim_ledger.md#anm-082), [ANM-083](paper_claim_ledger.md#anm-083)). The price of an insufficient report is
 the number of extra labels its worst fibre needs ([ANM-085](paper_claim_ledger.md#anm-085), [ANM-087](paper_claim_ledger.md#anm-087), [ANM-088](paper_claim_ledger.md#anm-088)). Joining
 two computations needs a specific interface summary ([ANM-022](paper_claim_ledger.md#anm-022), [ANM-084](paper_claim_ledger.md#anm-084)).
+
+**Interface modes.** Fix input slots and a demand on their joint values. A mode is a
+product of per-slot predicates, all of whose combinations meet the demand; the cost is the
+number of modes in a cover. On finite inputs a least cover exists. The least cover has zero modes exactly
+when the demand is empty. For two slots a nonempty demand has one mode exactly when mixing
+the first coordinate of any accepted pair with the second of another always stays accepted
+([ANM-167](paper_claim_ledger.md#anm-167)). This is a cost for the stated product interface,
+not a universal measure of difficulty.
+
+Pairwise incompatible accepted inputs give a lower bound on the number of modes; equality
+of two n-bit inputs needs exactly 2ⁿ modes. Such a witness need not be sharp: on four values,
+inequality needs four modes but no pairwise witness has more than three
+([ANM-168](paper_claim_ledger.md#anm-168)). Requiring modes to be disjoint can cost more:
+one finite relation needs two overlapping modes and three disjoint ones
+([ANM-169](paper_claim_ledger.md#anm-169)).
+
+For a composite, expanding a cover of the outer demand by covers of the induced inner
+demands gives a cover of the whole. Its size is an upper bound, not automatically the
+minimum: even optimal local covers can expand to two modes when one suffices globally
+([ANM-170](paper_claim_ledger.md#anm-170)). A forest of n operations has at most mⁿ modes
+when every gate supports every output predicate with at most m modes; this bound is attained
+for suitable examples. Bounds on unrelated demands do not imply this hypothesis
+([ANM-171](paper_claim_ledger.md#anm-171)). The same development treats partial operations
+by requiring an actual output: undefined inputs fail the demand
+([ANM-172](paper_claim_ledger.md#anm-172)). For finite enumerated inputs and a complete finite
+encoding of modes, exhaustive search returns a least cover and can certify that shorter ones
+fail; no running-time bound is claimed ([ANM-173](paper_claim_ledger.md#anm-173)).
 
 ## 6. Local pieces and the whole
 
@@ -239,13 +266,16 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 172 |
+| Claims | 179 |
 | Backed by Lean core code | 127 |
 | Backed by Lean with Mathlib v4.35.0 | 41 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
+| Lean source, not independently built for this update | 7 |
 
-Lean 4.35.0 builds all cited files from source. No declaration in either package uses `sorry` or an
+The previous 164 claims retain the recorded build status. The seven interface-mode claims are readings of
+`InterfaceModes.lean`, which was not independently built for this update. Lean 4.35.0 built the earlier cited
+files from source. No declaration in either of those packages uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
 sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more, and a [third](docs/whats_under_aleph.md#j-review-of-the-files-added-on-30-and-31-december) covered ANM-134 to ANM-153. Six files in
 [lean4](lean4/README.md#not-built) are fragments whose definitions are lost. No claim uses them.

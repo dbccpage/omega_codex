@@ -16,7 +16,6 @@ from math import isqrt
 from typing import Any, Dict, List, Literal, Mapping, Sequence, Set, Tuple, cast
 
 import numpy as np
-
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 

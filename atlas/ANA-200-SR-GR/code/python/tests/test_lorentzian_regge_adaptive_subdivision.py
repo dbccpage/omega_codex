@@ -19,7 +19,6 @@ from __future__ import annotations
 
 import numpy as np
 import pytest
-
 from gr_l1.application.solvers.degree2_dual_witness import (
     Degree2DualCertifiedL1Solver,
     compute_degree2_l1_quotient_with_dual_witness,

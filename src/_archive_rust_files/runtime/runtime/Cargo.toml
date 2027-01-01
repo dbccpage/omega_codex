@@ -6,8 +6,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Computation engines for omega_core: quantum systems, operator algebras, and prompt processing"
 authors = ["Engine contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [features]
 default = []
 paper070-test-clock = []

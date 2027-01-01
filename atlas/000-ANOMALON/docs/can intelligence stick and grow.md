@@ -1,6 +1,7 @@
 # Can intelligence stick and grow?
 
 Research programme, 2026-11-01; dependency crosswalk reviewed 2026-10-31.
+Updated 2026-12-31 from the [ANA-011-COGOPS index](../../ANA-011-COGOPS/README.md). AuthorityEffect: None.
 
 Section index: [research core](research_core.md) (canonical finite manuscript) ·
 [claim ledger](claims.md) · [sources and prior art](sources.md) ·
@@ -12,6 +13,18 @@ experiments: [economics](../experiments/economics.md), [longitudinal](../experim
 The central question is how actors and institutions accumulate, retain and improve
 their ability to answer relevant questions—and how that process stalls, degrades
 or is disrupted. More stored claims or more computation alone are not evidence of growth.
+
+## Where the manuscripts now stand (ANA-011-COGOPS, 2026-12-31)
+
+The [ANA-011 index](../../ANA-011-COGOPS/README.md) groups the later manuscripts. Each result holds only on its manuscript's stated terms and comparison class. None is a measured fact about people or institutions.
+
+**Claim-mining correction, 2026-12-31.** The six bullets this section previously gave for manuscripts 011-036 were lifted from the ANA-011-COGOPS README's table, not checked against any paper text, as the PR that added them disclosed. Checking them now: manuscripts 011-036 do not exist anywhere in the current repository. They were folded into merged files (`mergedjson.json`, `mergedlean.lean`, `mergedmarkdown.md`, `mergedpython.py`, `mergedtext.txt`) by commit `c0829c04f4` ("consolidation of cogops papers", 2026-12-24), and those merged files were themselves removed by later housecleaning commits. A full-text search of the live tree for each bullet's distinctive phrases ("rotating desks", "serial desks", "independent vetoes per remedy", "interchangeable labels", "eight-case register", "store-local replacement") finds no match anywhere except the stale README table itself. The README's own links to manuscripts 011-036, and its lower "Paper 004/005/007/008" links, are also dangling (missing targets), confirming it is a stale index the PR should not have treated as a source. So:
+
+- **Memory and handoff, locating faults, stopping and remedies, shared referents, warrant-and-mandate manuscripts 020/021/032/033, and custody-and-counts manuscripts 021/025-031** (i.e. manuscripts 011, 012, 013, 014, 015, 016, 018, 019, 020, 021, 022, 025-033): no longer in the repository; their specific numeric claims (retained-bit counts, diagnosis costs, regret values, veto counts, custody-register cases, etc.) cannot currently be checked against any paper and should not be cited as repository claims until the papers are restored or the claims are re-derived from the merged files in git history (pre-`c0829c04f4`, commit `8d471997a8^` or earlier).
+- **Intelligence claims** (005, now `atlas/ANA-011-COGOPS/005_what_a_claim_about_intelligence_has_to_carry/`): confirmed against the paper and its own claim ledger — it is the surviving-sections reading of George Hotz and his sources, and the paper's own `REPORT.md`/`paper_claim_ledger.md` (ledger row M6) confirm the original P-numbered claim ledger is missing from the repository, matching this file's caveat.
+- **Papers 000-008**: the live folders are `000_relational_reasoning_and_rsi_impossibility`, `001_contextual_prediction_and_self_certification`, `002_institutions_that_can_know`, `003_bell_positive_extensions_and_projection_residuals`, `004_carrier_relative_first_contact`, `005_what_a_claim_about_intelligence_has_to_carry`, `006_actors_intuition_institutions_and_witnessed_decisions`, `007_institutional_vs_actor_perception_divergence`, `008_cognitive_warfare_exploit_matrix`. The previous line's topic-to-number mapping (institutional knowledge at 004, cognitive warfare at 005, observer limits at 006) was the README's old numbering and does not match these live folders; corrected here.
+
+Caveats. The ANA-011 claim ledgers for papers 000-008 have not been audited against the papers and DAG, so treat each claim as unverified until checked; manuscripts 011-036 are additionally unverifiable because they are absent from the repository (see correction above). Where this file says "admitted", read "on terms": the word "admission" is retired in favour of "terms" (Jeremy, 2026-11-17). The sections below keep their 2026-11-01 wording until a rename pass.
 
 ## The conceptual spine
 

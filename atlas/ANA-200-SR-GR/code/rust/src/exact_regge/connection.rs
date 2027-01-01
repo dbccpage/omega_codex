@@ -36,7 +36,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_0ad187cc<T> for std::result::Res
     }
 }
 use super::manifold::ManifoldError;
-use linear_algebra::regge_exact::{q_ratio, So4};
+use crate::regge_exact::{q_ratio, So4};
 use num_rational::BigRational;
 
 pub fn identity_transition() -> So4 {

@@ -549,7 +549,7 @@ def test_f6_t2_domain_fences_package_has_init_and_zero_import_errors(
     e2e: Any, exp_root: Path
 ) -> None:
     """``gr_l1.domain.fences`` is an explicit package with ``__init__.py``."""
-    init_py = exp_root / "src" / "gr_l1" / "domain" / "fences" / "__init__.py"
+    init_py = exp_root / "code" / "python" / "domain" / "fences" / "__init__.py"
     assert init_py.is_file(), f"Missing package initializer: {init_py}"
     mod = e2e.require_public_api("gr_l1.domain.fences", ["__name__"])
     assert mod == "gr_l1.domain.fences"

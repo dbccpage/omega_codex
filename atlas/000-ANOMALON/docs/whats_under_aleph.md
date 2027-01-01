@@ -117,6 +117,22 @@ values only up to component constants. Linearization constructs a new language a
 compress it. An arbitrary homomorphism already has a cokernel in abelian groups. Neither a
 chain complex nor a comparison of reports is required to define it.
 
+**SOURCE READING.** [Interface modes](../lean4/InterfaceModes.lean) add a cost to a
+specified product interface. A mode is a product of slot predicates contained in a demand;
+a cover collects such modes, and its cost is their number. The zero and one criteria, the
+pairwise clash lower bound, and the finite search are stated in
+[ANM-167–173](../paper_claim_ledger.md#anm-167). Equality of n-bit inputs costs 2ⁿ modes,
+while four-value inequality shows that pairwise clashes do not always certify the minimum.
+A disjoint cover may cost more than an overlapping one. A composite cover comes from the
+outer demand and the inner demands it induces, but optimal local covers can still give a
+nonminimal global cover. The finite search needs an enumerated carrier and a complete codec;
+no efficiency bound follows. This source was not independently built in this update.
+
+**INTERPRETATION.** A new interface or operation may change the mode cost of a named demand;
+that cost alone does not establish acquisition, transfer, intelligence or a benefit on other
+tasks. Compare the same demand and account for the permitted slots and operations before
+calling a change a saving. For partial maps, an undefined result does not satisfy the demand.
+
 ## D. Compression, obstruction and fertility
 
 **PROVED.** The coarsest report preserving a family of total demands has the intersection of
@@ -435,7 +451,7 @@ that removal is safe. Its lemma-reuse experiment ended unclear. This is why item
    answer may wait only on answers of lower rank. Find when such a rank exists. *Trap:* two components each wait for the other,
    and every safety promise holds. *Unlocks* a proof that the repair loop does not hang.
 10. **Retrying when the state is hidden.** Decide when retries succeed with probability one, and how much memory they need.
-    **Answered** on 31 December as target 038 ([ANM-167](../paper_claim_ledger.md#anm-167) to [ANM-174](../paper_claim_ledger.md#anm-174)), beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
+    **Answered** on 31 December as target 038 ([ANM-174](../paper_claim_ledger.md#anm-174) to [ANM-181](../paper_claim_ledger.md#anm-181)), beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
     and the two cases look the same.
 11. **The earliest safe verdict.** Seats report in any order. Deciding early is safe exactly when every completion gives the same
     verdict. Prove it, then find the fewest reports that can force one and the cost of late corrections. *Trap:* “the first two that agree”
@@ -466,20 +482,20 @@ above depends on them.
 ## L. Retrying when the state is hidden (target 038)
 
 [AlmostSureSuccessUnseenState.lean](../lean4/AlmostSureSuccessUnseenState.lean) answers item 10 of section K. The rows are
-[ANM-167](../paper_claim_ledger.md#anm-167) to [ANM-174](../paper_claim_ledger.md#anm-174). It was written in one pass and compared
+[ANM-174](../paper_claim_ledger.md#anm-174) to [ANM-181](../paper_claim_ledger.md#anm-181). It was written in one pass and compared
 with its statements by its author only.
 
 | Question | Answer | Row |
 |---|---|---|
-| Does almost sure success depend only on which probabilities are zero? | Yes, for finitely many actions. A fixed strategy with finite memory keeps it, a fixed strategy with infinite memory does not. | ANM-168, ANM-173 |
-| Finite system with a fixed point | The singleton of the start is in the greatest fixed point of an operator on families of sets of possible states. Both directions. | ANM-168 |
-| Strategy from the current set of possible states | False. A model with 3 states needs 2 memory states. A set with one subset of it, 3^N memory states, always suffices. | ANM-170 |
-| Exponential memory | A family with 8n + 4 states needs 2ⁿ. | ANM-171 |
-| Almost sure and limit sure differ | 4 states, 2 actions, 1 observation. Success within k shakes has probability exactly 1 − (1/2)^k. No smaller model does it. | ANM-172 |
-| Does limit sure success depend only on the zeros? | No. In one family it holds exactly when p > 1/2. | ANM-173 |
+| Does almost sure success depend only on which probabilities are zero? | Yes, for finitely many actions. A fixed strategy with finite memory keeps it, a fixed strategy with infinite memory does not. | ANM-175, ANM-180 |
+| Finite system with a fixed point | The singleton of the start is in the greatest fixed point of an operator on families of sets of possible states. Both directions. | ANM-175 |
+| Strategy from the current set of possible states | False. A model with 3 states needs 2 memory states. A set with one subset of it, 3^N memory states, always suffices. | ANM-177 |
+| Exponential memory | A family with 8n + 4 states needs 2ⁿ. | ANM-178 |
+| Almost sure and limit sure differ | 4 states, 2 actions, 1 observation. Success within k shakes has probability exactly 1 − (1/2)^k. No smaller model does it. | ANM-179 |
+| Does limit sure success depend only on the zeros? | No. In one family it holds exactly when p > 1/2. | ANM-180 |
 
 **What this changes above.** Retry plans can now be checked with probabilities: success with probability one from a start state
 is a question about supports, so the exact numbers are not needed, and the memory a retry plan needs is more than the set of
 states it might be in. This does not give a bound on how fast retries succeed; the exact rate is a separate question. The
-procedure of [ANM-174](../paper_claim_ledger.md#anm-174) is finite but its time is not analyzed. Decidability of almost sure
+procedure of [ANM-181](../paper_claim_ledger.md#anm-181) is finite but its time is not analyzed. Decidability of almost sure
 reaching under partial observation is in the literature, and only the Lean proof is new.

@@ -12,7 +12,6 @@ from typing import Any, Dict, List, Optional, Sequence
 
 import numpy as np
 import scipy.optimize as opt
-
 from gr_l1.infrastructure.legacy_quarantine.solver import (
     BaseSolver,
     SolverCertificate,

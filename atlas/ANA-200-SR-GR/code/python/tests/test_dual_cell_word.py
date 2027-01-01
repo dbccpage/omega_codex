@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import sympy as sp
-
 from gr_l1.domain.regge.dual_cell_word import edge_derived_dual_cell_word
 from gr_l1.domain.regge.freudenthal_bianchi import four_torus_linearized_scalar_bianchi
 

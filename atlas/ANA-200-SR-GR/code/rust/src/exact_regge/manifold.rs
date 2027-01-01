@@ -7,7 +7,7 @@
 
 #![forbid(unsafe_code)]
 
-use linear_algebra::regge_exact::{cayley_menger, q_i64, signed_volume_4};
+use crate::regge_exact::{cayley_menger, q_i64, signed_volume_4};
 use num_rational::BigRational;
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -332,7 +332,7 @@ fn squared_distance(p: &[BigRational; 4], q: &[BigRational; 4]) -> BigRational {
 #[cfg(test)]
 mod tests {
     use super::{ManifoldError, PentatopeChart, SimplicialManifold4D};
-    use linear_algebra::regge_exact::q_i64;
+    use crate::regge_exact::q_i64;
     use num_rational::BigRational;
 
     fn q4(x: i64, y: i64, z: i64, w: i64) -> [BigRational; 4] {

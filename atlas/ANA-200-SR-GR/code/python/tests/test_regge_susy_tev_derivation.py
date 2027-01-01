@@ -15,7 +15,6 @@ from __future__ import annotations
 import math
 
 import numpy as np
-
 from gr_l1.infrastructure.legacy_quarantine.regge_susy_saturation_solver import (
     compute_4d_regge_immirzi_action_and_deficit,
     compute_primitive_difference_quotient,

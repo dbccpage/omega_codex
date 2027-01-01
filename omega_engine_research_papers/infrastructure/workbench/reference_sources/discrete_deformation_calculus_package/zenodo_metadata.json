@@ -6,8 +6,8 @@
   "version": "1.0.3",
   "language": "eng",
   "access_right": "open",
-  "license": "other-open",
-  "custom_license": "Text, figures and documentation: CC-BY-4.0; Code, Lean and tooling: PolyForm-Noncommercial-1.0.0",
+  "license": "apache-2.0",
+  "custom_license": "Apache License 2.0.",
   "rights": [
     {
       "id": "cc-by-4.0",
@@ -37,5 +37,5 @@
     "Lean 4",
     "reproducible research"
   ],
-  "notes": "DOI pending (reserve draft DOI in Zenodo before final freeze). Dual-licensed deposit: CC BY 4.0 (text, figures, documentation) and PolyForm Noncommercial 1.0.0 (source code, Lean formalization, notebooks, tooling). In the Zenodo web record, specify both licenses under Rights/Licenses. Version 1.0.3 hardens exact finite-ledger and Xi inputs, distinguishes representative norm from quotient distance, and adds a study guide and proof quiz. The dated review receipt records host-blocked Lean and notebook-kernel gates; a fresh --full pass remains outstanding. Run verify_deposit.py; --full adds Lean, notebook replay, artifact comparison and bounded mutation checks."
+  "notes": "DOI pending (reserve draft DOI in Zenodo before final freeze). Licensed under the Apache License 2.0. In the Zenodo web record, specify Apache-2.0 under Rights/Licenses. Version 1.0.3 hardens exact finite-ledger and Xi inputs, distinguishes representative norm from quotient distance, and adds a study guide and proof quiz. The dated review receipt records host-blocked Lean and notebook-kernel gates; a fresh --full pass remains outstanding. Run verify_deposit.py; --full adds Lean, notebook replay, artifact comparison and bounded mutation checks."
 }

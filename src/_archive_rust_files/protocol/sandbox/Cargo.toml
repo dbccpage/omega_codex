@@ -5,8 +5,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Fail-closed process isolation seam for the Symbol Game (refuses execution until OS security isolation is implemented)"
 authors = ["Anomalon Contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [[bin]]
 name = "omega-sandbox-run"
 path = "main.rs"

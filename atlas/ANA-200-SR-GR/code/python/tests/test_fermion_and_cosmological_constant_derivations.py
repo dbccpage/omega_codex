@@ -6,7 +6,6 @@ AuthorityEffect: None.
 """
 
 import pytest
-
 from gr_l1.application.fences.l1_topological_defects import (
     derive_cosmological_constant_residual,
     derive_fermion_mass_spectrum_lggr,

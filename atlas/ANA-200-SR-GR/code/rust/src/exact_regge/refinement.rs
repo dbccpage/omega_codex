@@ -16,7 +16,7 @@
 
 use super::manifold::ManifoldError;
 use super::permute::lex_permutations_4;
-use linear_algebra::regge_exact::{q_i64, signed_volume_4};
+use crate::regge_exact::{q_i64, signed_volume_4};
 use num_rational::BigRational;
 use num_traits::{Signed, Zero};
 

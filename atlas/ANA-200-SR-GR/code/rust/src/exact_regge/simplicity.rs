@@ -9,7 +9,7 @@
 #![forbid(unsafe_code)]
 
 use super::manifold::{ManifoldError, SimplicialManifold4D};
-use linear_algebra::regge_exact::Bivector4;
+use crate::regge_exact::Bivector4;
 use num_rational::BigRational;
 
 pub fn hinge_bivector_in_pentatope(

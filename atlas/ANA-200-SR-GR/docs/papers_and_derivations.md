@@ -7196,6 +7196,433 @@ compression, and "everything" is itself undefined without a carrier
 decision); assume the complete demand list (that is the supplied-description
 case the problem explicitly removes). No result is claimed for this item.
 
+# 7. Video comparison of comparisons TS-V-01–TS-V-12 (2026-12-31)
+
+**AuthorityEffect:** None. This section runs the EXP-08 + EXP-12 story as one
+finite exact experiment. Two ships part and reunite, each films the other, each
+runs its half of a Bell trial, and the two films are then compared with each
+other. The test asked whether comparing the two comparisons forces anything
+gravitational or quantum-gravitational beyond special-relativistic kinematics.
+Status labels follow §0. Revised the same day after review (P1: frame closure,
+trial-ID join, film sampling; P2: checked arithmetic, hour calibration).
+
+**Terms (`holds_on`).** Integer or rational own ticks. Reciprocal collinear
+Doppler legs `(k, τ)` move `(Δu, Δv) = (kτ, τ/k)` in null coordinates
+`u = t + x`, `v = t − x` (the convention of II.4). Light rays are straight: light
+from the traveller to home keeps `u`, and light from home to the traveller keeps
+`v`. Bell records are joined by a trial ID carried with each carrier (EXP-12).
+The outcome statistics are supplied (EXP-12, `η = 3/5`), with the quantum
+realization of TS-V-11. These are the II.2/II.4 terms. No curvature, lapse or
+tidal record is among them.
+
+**Owners.** Lean `fm/lean/Aleph/TwoShipsVideos.lean` (library
+`TwoShipsVideosSource`): Lean 4.35.0, core only, 29 theorems, axioms at most
+`[propext, Quot.sound]`. Rust `src/physics/relativity/two_ships_videos`: std only,
+exact checked `i128` rationals, no floats; `cargo test --offline` gives 12
+passed, 0 failed. The tick-cochain result reuses
+`Aleph.CyclePeriod.exact_iff_period_zero`.
+
+## 7.1 The scene
+
+Ship `A` stays home. Ship `B` goes out at Doppler factor `k` for `kj` of its own
+ticks and comes back at `1/k` for `kj` more. The legs are `(k²j, j)` and
+`(j, k²j)`. Home's leg is `((k²+1)j, (k²+1)j)`.
+
+| Quantity | Value | Owner |
+|---|---|---|
+| Traveller ticks | `2kj` | `travTicks` |
+| Home ticks | `(k²+1)j` | `homeTicks` |
+| Reunion mismatch | `(k−1)²j` | `home_minus_traveller`, `mismatch_pos` |
+| One hour against a year | `k = 17532`, `j = 1`: `35064` against `307371025` ticks | `hour_and_year`, Rust `hour_and_year_with_exact_calibration` |
+
+At `3600/35064` s per tick the traveller's elapsed time is exactly one hour. Home's
+is `307371025/35064` hours, between `8766` and `8766.0001` hours, which is one
+Julian year to five digits. The traveller's film of home shows `1` home tick on
+the way out and `307371024` on the way back. At `k = 2`, `j = 2` the counts are
+`10` against `8`, the twin totals of the Chalmers review's GR-02
+(`atlas/ANA-669-CHALMERS/paper_claim_ledger.md`, `twin_supplied_rate`). There, as
+here, the counts are fixed only once the Lorentzian product `u·v` is among the
+terms.
+
+## 7.2 TS-V-01..TS-V-04: what the two films agree on
+
+**TS-V-01 (PROVED).** Each film holds exactly the other ship's own tick count:
+`j + k²j = (k²+1)j` home frames on the traveller's film, and `kj + kj` traveller
+frames on home's film, all arriving by reunion (`videos_count_the_other_clock`;
+Rust checks every frame and its arrival order). The two comparisons agree on who
+aged and by how much.
+
+**TS-V-02 (PROVED).** Both films show the same two rates, `1/k` on the way out
+and `k` on the way back (`same_doppler_pair`; Rust measures the rates from the
+frames). Each film, taken alone, is a slow stretch followed by a fast stretch.
+
+**TS-V-03 (PROVED for the trajectory; CHECKED for the films under a sampling
+condition).** In the continuous two-leg model the traveller sees the rate switch
+at `1/2` of its own time on the symmetric trip and home sees it at `k²/(k²+1)`
+(`turner_sees_switch_first`, `switch_fractions_equal_without_motion`). For every
+two-leg reunion with outbound `k > 1` and return `k < 1`, the traveller's
+fraction is smaller than home's (`turner_first_two_leg`, general, Lean). The ship
+whose switch comes earlier in its own record is the one that turned.
+
+Reading this from the films alone needs more, because the films sample integer
+sender ticks. `decode_switch` reads the switch from a film's frame list as the
+arrival of the frame where the interval between arrivals changes.
+`sampling_condition` requires that the turn fall on an integer tick of the
+traveller and on an integer emission tick of home (`v` at the turn), with at least
+one full frame interval on each side. Under that condition both films contain a
+frame emitted exactly at the switch, and the film-only fractions equal the
+trajectory fractions. This holds on every symmetric trip `k = 2..5`, `j = 1..3`,
+and on every trip in the asymmetric census that meets the condition (at least 20
+of more than 100; Rust
+`films_alone_decode_the_switch_under_the_sampling_condition`). Without the
+condition the films can fix nothing. The accepted trip with factors `2` and `1/2`
+and `1/4` tick per leg has trajectory fractions `1/2` and `4/5`, while both films
+hold only the tick-zero frame, and the decoder returns no switch. Where the
+condition fails, an explicit switch marker in the film would be a further term.
+
+The film-only fractions divide by an explicit reunion timestamp on each ship's own
+clock, not by the last received frame, and `switch_fractions_from_films` refuses
+any trip that fails the condition. The second revision of this section did
+neither. On the trip `(3/2, 3), (1/2, 5/3)` both switches are visible in the
+films, but reunion falls after the last sampled frames, and that version returned
+`(2/3, 9/10)` against the trajectory's `(9/14, 27/32)`. The condition also fails
+when the two legs share one Doppler factor, the stationary `k = 1` trip among
+them, since there is no switch to decode. Both cases are regression tests in the
+same Rust test.
+
+**TS-V-04 (PROVED).** Reverse triangle: a corner path `(a,b)`, `(b,a)` with
+`t² = ab` per leg is shorter than the straight path by `(a−b)²` in squared ticks
+(`reverse_triangle_sq`). The straight ship ages more.
+
+## 7.3 TS-V-05..TS-V-07: the mismatch is a holonomy, and it is flat
+
+**TS-V-05 (PROVED).** On the triangle parting → turn → reunion → parting, the
+elapsed-tick cochain `(kj, kj, −(k²+1)j)` has period `−(k−1)²j`. So for `k > 1` it
+is not exact, and no single tick potential on the events gives both ships' counts
+(`tick_period`, `tick_cochain_not_exact`). The mismatch is a holonomy in the
+cochain sense of `Aleph.CyclePeriod` and III.8: a nonzero loop period. Keep it
+apart from the clock-origin cycle sums of I.4 and the main paper's Two Ships
+summary. Those change by a coboundary under recalibration. This cochain records
+elapsed ticks along two histories.
+
+**TS-V-06 (PROVED; corrected).** Two closures are distinct, and both hold.
+
+- *Displacement closure (reunion).* The legs' null displacements sum to home's
+  (`loop_closes`).
+- *Frame closure (flatness).* At each corner the frame changes by
+  `k_next / k_prev`. Composing these changes from home's frame, through every leg
+  and back into home's frame, gives `1` for every list of legs
+  (`frame_changes_telescope`, `frame_loop_closes`; Rust `Trip::frame_loop` on the
+  whole census).
+
+The product of the leg Doppler factors is not a frame test, and the first version
+of this section used it wrongly. The trip `(k, τ) = (2, 16), (1/3, 9)` moves
+`(32, 8)` then `(3, 27)`, reunites at `(35, 35)`, has leg product `2/3`, and has
+frame loop `1` (`frame_loop_not_leg_product`; Rust
+`frame_closure_is_not_the_leg_doppler_product`, which also runs a three-leg trip
+with leg product `2/3`). The implication runs one way. The supplied Minkowski
+construction of II.2/II.4 places the whole record in one flat inertial frame, and
+the product of frame ratios then telescopes to `1` because every leg frame is
+expressed against that same reference. Frame closure is a consequence of the
+flat terms, not evidence that selects them. ANA-200's metric-induced loop test
+(`metric_induced_loop_sep`) differs: there the transports are supplied by the
+metric and the gluing data, not by one common reference, and their composition
+around a loop can fail to close. The holonomy of TS-V-05 is present in the flat
+construction with no frame defect. It is the kinematic path dependence of II.5, not a curvature
+witness. III.2 likewise separates clock-rate differences and acceleration from
+curvature.
+
+**TS-V-07 (PROVED).** No area law. Scaling the trip by `l` scales the mismatch by
+`l` and the enclosed null-coordinate area by `l²`
+(`mismatch_linear_area_quadratic`). So `mismatch = c·area` fails
+(`no_area_law_witness`: mismatch `1, 2` against twice-area `15, 60`). A stronger
+witness: two reunions with Doppler legs `(4/3, 10), (2/3, 7)` and
+`(3/2, 9), (1/4, 2)` enclose the same area (twice-area `105`, or `3780` after
+scaling the coordinates by `6`) and differ by `1` and `3` ticks
+(`equal_area_unequal_mismatch`, Rust `no_area_law`). The mismatch is not any
+function of the enclosed area.
+
+## 7.4 TS-V-08..TS-V-11: Bell statistics through the comparison
+
+**Schedule and join.** A source on the home ship prepares pair `i` at home tick
+`t_i = i·T_home/n`, inside the trip. Home measures its half at once. The partner
+half travels on the light ray that keeps `v`, and the traveller measures it on
+arrival, at the tick its film of home assigns to `t_i`. Each carrier brings its
+trial ID. Each ship keeps a local log of rows `(id, own tick, setting, outcome)`.
+The table is computed after reunion by joining the logs on the ID (Rust
+`schedule`, `join`; duplicate or unmatched IDs are refused).
+
+**Scope of the schedule.** Home's measurement of pair `i` and the traveller's
+measurement of its partner lie on one light ray, so the two events are
+null-separated by construction. What §7.4 establishes is therefore a flat quantum
+realization of the joined table under a supplied channel (the light-ray carrier).
+It is not a Bell-locality test. A locality reading needs an independently
+established spacelike-separation record, which EXP-12 lists among the shared
+records and which this schedule does not supply.
+
+**TS-V-08 (PROVED; restated).** With the trial-ID join fixed, the table survives
+any reordering of either local log and any change of timestamps
+(`chsh_table_perm_invariant`, `chsh_table_retimestamp`; Rust reorders both logs
+independently and retimestamps one, 50 times). With the `η = 3/5` sample of EXP-12,
+ten trials `(4,1,1,4)` per setting pair, `S = 12/5 > 2` (`eta_table_chsh`).
+
+The join is part of the record. Swapping Bob's outcomes between one `(0,0,0,0)`
+trial and one `(0,0,1,1)` trial leaves Alice's log unchanged row by row and every
+count in Bob's log unchanged, and drops `S` from `12/5` to `2` (`join_matters`;
+Rust in `bell_tables_with_a_fixed_trial_id_join`). The first version of this
+claim said "any re-pairing", which was wrong. Re-pairing the two logs is not a
+reordering of the joined rows.
+
+**TS-V-09 (PROVED; corrected witness).** The table cannot see who aged. On the
+trip `k = 2`, `j = 40` home counts `200` ticks and the traveller `160`. Home runs
+trial `i` at tick `5i` and the traveller at tick `4i`, all inside the trip. The
+joined trials and `10S = 24` agree, and the clock records differ
+(`chsh_blind_to_aging`). Two verification scopes are distinct here. The Lean
+`5i`/`4i` tags are an in-bounds retagging witness: they show the joined table is
+blind to which in-trip ticks are written, and they are not the light-ray
+schedule. Rust schedules the same table on an aging trip
+(`k = 2`, mismatch `8`) and a non-aging one (`k = 1`), using the light-ray
+schedule above, and gets equal tables with unequal tick logs
+(`bell_table_cannot_see_who_aged`). Time dilation changes when each half is
+measured and how many trials fit into a history. It does not change what the
+joined table says. This sharpens VI.1 on a finite witness.
+
+**TS-V-11 (PROVED). A rational quantum realization of the table.** The table is a
+quantum table with rational entries and no `√2`. Take
+`ρ = 7/8 |Φ⁺⟩⟨Φ⁺| + 1/8 |Φ⁻⟩⟨Φ⁻|`. Alice measures `Z` or `X`; Bob measures
+`(3Z + 4X)/5` or `(3Z − 4X)/5`. Then `E₀₀ = E₀₁ = E₁₀ = 3/5`, `E₁₁ = −3/5`, every
+marginal is `1/2`, and `p(a,b|x,y)` is `2/5` or `1/10` in exactly the cells of the
+`(4,1,1,4)` table (`eta_table_is_quantum`, with `rho_is_mixture_of_projectors`
+and `measurements_are_projective`; Rust
+`eta_table_has_a_rational_quantum_realization`). The Werner realization of
+§2.4, "Exact CHSH classification", reaches the same table with `v = 3√2/5`. The
+rational one keeps the whole joint record inside `ℚ`. ANA-300 TFQM-23 gives the
+rational `S = 14/5` point, and TFQM-24 the flat-triangulation scope fence. The
+contribution here is the reunion record, the trial-ID join and the effect of
+forgetting clock tags.
+
+## 7.5 TS-V-10, TS-V-12: verdict and what would be needed
+
+**TS-V-10 (decisive negative within these terms).** Every record of this
+experiment is realized by one flat model: the supplied Minkowski construction,
+in which every leg frame is expressed against one inertial reference and frame
+closure follows (TS-V-06), the two films, the reunion counts, the switch
+fractions, the tick holonomy, and the joined Bell table produced by a rational
+quantum state (TS-V-11). So the comparison of comparisons cannot force curvature,
+a gravitational constant, or any coupling between the Bell table and the clock
+records. It does force kinematic results: a nonzero loop period of elapsed ticks
+(TS-V-05) that scales with trip length and follows no area law (TS-V-07), an
+ordering of the switch fractions that identifies the turner and is readable from
+films under the sampling condition (TS-V-03), and a joined table that passes
+through unchanged and blind to aging (TS-V-08, TS-V-09).
+
+**TS-V-12 (owed, each a term of its own).** These are the experiments that could
+discriminate, in the atlas's own sharper forms.
+
+1. *A contractible loop with metric-induced transport.* The closest finite
+   statement is `metric_induced_loop_sep`
+   (`atlas/ANA-200-SR-GR/lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean`).
+   A flat loop and a curved loop agree after the metric hinges are erased. Their
+   induced holonomies are the identity and a non-identity element, stable under
+   vertex-frame regauging, and no function of the coarse view recovers either.
+   No arrangement of ships in the present terms produces the curved side.
+   Alternatively, use the controlled initially comoving tidal test of EXP-09 and
+   A-16: second difference `−3` on `(4,4,1)`, which rejects the flat inertial
+   model but not every flat force or clock model.
+2. *A joint transport-and-phase record.* OP-10 already shows its limit. The
+   metric record `(Rot90, π/4)` differs from fixed flat `(I, 0)` and from flat
+   with drift `(I, π/4)`, but a flat model with adjustable transport reproduces
+   it. A joint record must therefore fix the transport class before it can rule
+   out flat models.
+3. *A quantum–clock cross record.* RN-026 (§6.2, CONDITIONAL on the semiclassical
+   propagator factorization) puts the mismatch into a reunion phase
+   `e^{−imc²ΔT/ħ}`, times a spin-transport factor `Ξ(W₁, W₂)`, when one quantum
+   system is split across the two histories. That record carries `ħ` and `m` but
+   no `G`. A per-ship Bell table does not carry it (TS-V-09).
+4. *The VI.5 residual `M₁`.* Repeat coherent paired trials under at least two
+   independently changed tidal preparations, holding channels, relative-motion
+   calibration and phase corrections fixed. Look for a residual after motion,
+   frame and channel controls. The present terms contain no tidal preparation.
+
+**Does not establish.** Anything about curved backgrounds. That no other
+experiment forces quantum gravity. Film-only switch reading without the sampling
+condition or a switch marker. A continuum limit.
+
+---
+
+# 8. Two gravitating clocks TS-C-01–TS-C-12 (2026-12-31)
+
+The experiment owed as TS-V-12 item 3 now has a model with `G` in it. Two clocks
+each carry one energy bit with gap `ε`. One ship makes a detour that costs half a
+tick. The ships then dwell at separation `R`, separate, measure, and compare signs
+by trial ID. The idea that two clocks entangle through their mass–energy is due to
+Castro Ruiz, Giacomini and Brukner ([arXiv:1507.01955](https://arxiv.org/abs/1507.01955)).
+The benchmark here adds the aging sign, the bolted analyzers, the rivals and a
+Regge action.
+
+**Terms.** Fine hands start in `|+⟩|+⟩` with shared classical calibration and no
+shared entanglement. The detour gives the traveller's hand a net `π`. The analyzers
+stay with the named ships: `A₀ = −X`, `A₁ = Z`, `B₀ = (Z+X)/√2`, `B₁ = (Z−X)/√2`,
+and `S = E₀₀ + E₀₁ + E₁₀ − E₁₁`. The joint phase `χ` acts on `|11⟩`. **Supplied, not
+derived:** each branch of a superposed source acquires the phase of its own
+gravitational action. That term is what makes the gravity quantum here.
+
+**Owners.** Rust `src/physics/relativity/two_ships` (exact over `ℚ(√2, i)`, no
+floats). Lean `fm/lean/Aleph/TwoShipsClocks.lean` (core only, 32 theorems).
+
+## 8.1 The circuit
+
+**TS-C-01 (PROVED).** The mixed difference `χ = φ₁₁ − φ₁₀ − φ₀₁ + φ₀₀` is unchanged by
+any reset on either ship, and it vanishes exactly when the four phases split into a
+part for Alice plus a part for Bob (`mixed_reset`, `mixed_zero_iff`,
+`mixed_reset_mod`). The retained logs and the energy photograph (`1/4` each) are
+identical at `χ = 0` and `χ = π` (Rust
+`retained_records_do_not_see_the_joint_phase`).
+
+**TS-C-02 (PROVED).** `√2·S = 2(−XZ + ZX)` as an operator (`score_operator`). With
+`u = (1 − cos χ)/2`:
+
+| Protocol | `S` | at `χ = π` |
+|---|---|---|
+| Alice travels | `2√2 u` | `2√2` |
+| Bob travels | `−2√2 u` | `−2√2` |
+| Nobody travels, any `χ` | `0` | `0` |
+| No interaction | `0` | — |
+| Alice travels, then a quarter turn on her analyzer | — | `√2` |
+| Alice travels, half the dwell (`χ = π/2`) | `√2` | — |
+
+The last two rows share a score and differ in their correlators: `(XZ, ZX) = (0, 1)`
+against `(−1/2, 1/2)` (`half_scores_differ`).
+
+**TS-C-03 (PROVED; corrects the design note).** The score cannot see the sign of `χ`. One
+extra setting can: `⟨YZ⟩ = +sin χ/2` when Alice travels. The design note had `−sin χ/2`,
+which is the value when nobody travels (`yz_alice`, `yz_no_aging`; convention
+`Y|0⟩ = i|1⟩`). The half turn of aging flips it.
+
+**TS-C-04 (PROVED). A link with no coupling in it.** On the Alice itinerary, either
+ship's own fringe visibility and the reunion score satisfy
+`V² + S/(2√2) = 1` at every `χ` (`visibility_score_link`; Rust
+`visibility_and_score_are_linked_without_a_coupling`). It is the known pure-state
+relation `V² + C² = 1` at zero predictability
+([Jakob–Bergou](https://arxiv.org/abs/quant-ph/0302075)) with `C² = u`. Local phase
+repairs change neither `V` nor `C`. The score itself needs the calibrated analyzers.
+
+## 8.2 The rivals
+
+**TS-C-05 (PROVED).** With these analyzers trusted, every separable state obeys
+`S ≤ √2`, not only `S ≤ 2` (`product_bound`, `mixture_bound`). This is the known
+stronger bound for locally orthogonal settings
+([Uffink–Seevinck](https://arxiv.org/abs/quant-ph/0604145)). Measure-and-feedback
+reaches it (`feedback_attains`).
+
+| Rival | Alice, Bob, quarter turn | `V² + S/(2√2)` on the Alice run |
+|---|---|---|
+| Independent clocks | `0, 0, 0` | `1` (nothing happened) |
+| Measure Alice's energy, flip Bob | `√2, −√2, √2` | `1/2` |
+| Hidden entangling bus | `2√2, −2√2, √2` | `1` |
+
+Consequences for the design. The aging sign is reproduced by a classical rival. The
+quarter-turn score `√2` is also reproduced by it, so the third number in the
+inscription separates nothing. The same holds for the half dwell. The evidence is in
+the magnitude of the first two numbers. A score above `√2` certifies entanglement if
+the analyzers are trusted. A score above `2` is needed if they are not.
+
+**TS-C-06 (CHECKED).** If a pointer leaks which branch the hand took, the coherences
+`v_A, v_B` give `S = √2(v_A + v_B)` at `χ = π`. Equal coherences must exceed `1/2` for the
+trusted test and `1/√2` for the Bell test. Failed trials stay in the record with
+preassigned outcomes `+1, +1`.
+
+**TS-C-07 (CHECKED, algebraic identity).** The hidden-bus circuit produces the same state on
+every protocol and phase, so nothing done at the two clock ports separates it from the
+gravitational account (Rust `rivals`).
+
+## 8.3 The Regge backend
+
+**TS-C-08 (CHECKED as a polynomial identity).** Take the 4D Regge action on the
+Freudenthal lattice (24 four-simplices per cube) to second order about flat space.
+Areas and angles are irrational, but every product `∂A·∂ε` is rational, so the
+15×15 kernel `H` is exact. Three identities hold for all wave vectors: `H` is
+Hermitian, moving a vertex costs nothing, and the static weak-field metric
+`δs_b = (2|b|_space − 2 b_time) φ` satisfies
+
+$$H\,\delta s = (-\Delta_{\rm lattice}\,\phi)\; e_{\rm time}.$$
+
+So the static response to rest masses is the lattice Laplacian exactly, at every
+spacing. With the standard `−(1/8πG) Σ Aε + Σ mℓ` the energy of two masses is
+`−4πG m m' G_lattice(R)`. No coefficient is fitted. The step to `−G m m'/R` uses the
+standard large-distance limit `G_lattice → 1/(4πR)` and is imported. For one wave the
+lattice-to-continuum ratio is bracketed exactly and closes quadratically in the
+spacing. Weak-field Regge calculus on this lattice is established
+([Hamber–Williams](https://arxiv.org/abs/hep-th/9406163)). We did not find this exact
+static form stated, and novelty is not established.
+
+**TS-C-09 (CHECKED, with a PROVED core).** The backend computes four total branch
+energies including supports, on a periodic box with the uniform mode removed. Their
+mixed difference is `−4πG ε_A ε_B G_lattice(R)`: rest masses, self-energies and
+balanced supports change every total and cancel
+(`mixed_of_quadratic_energy`; Rust
+`four_branch_actions_reduce_to_the_lattice_newton_energy`). Both source–probe shifts
+equal the same number (`source_probe_reciprocal`). Sign: `χ = −(mixed energy)·T/ħ`,
+positive for attraction. A strut with nothing to push against is refused as an
+unbalanced source. A rate frozen from a source–probe run then predicts the held-out
+scores for other dwells and gaps.
+
+**TS-C-10 (PROVED; the battery objection is decisive).** If one ship's battery sits
+beside its clock, that ship's total source is the same in both branches and `χ = 0`
+exactly (`battery_beside_clock`; Rust `a_battery_beside_the_clock_removes_the_effect`).
+One local battery is enough to kill the effect. With both batteries moved away, the
+rate is the four-point combination of clock–clock, clock–battery and
+battery–battery terms.
+
+**TS-C-11 (CHECKED in SI).** `T_π = hRc⁴/(2Gε²)`. Two strontium optical clocks one
+millimetre apart need about `5.0×10⁴⁴ s`, some `10²⁷` ages of the universe. To reach
+`χ = π` in one year at one millimetre, each clock needs a coherent gap of about
+`1.13 J`, the mass-energy of `1.3×10⁻¹⁷ kg`. For one second it is about `6.3 kJ`. The
+experiment is a consistency test of the terms. It is not a proposal for present
+clocks.
+
+## 8.4 TS-C-12: is the archived triangle the same operation?
+
+The archived script (`code/python/42_alpha_from_topology.py`) sets `a = 3/π`, takes
+`D = 1 − a²` and spreads it over `4π`.
+
+**One operation: yes, in form.** Both cases average a unit phase over what the record
+leaves out, square the modulus and subtract from one: `D[μ] = 1 − |∫e^{iθ}dμ|²`. For
+the clocks `μ` is the partner's unread energy bit, `D = (1 − cos χ)/2`, and
+`S = 2√2 D`. For a uniform arc of angle `2π/n` the amplitude is `sin(π/n)/(π/n)`.
+
+**The amplitude is not forced.** `3/π` is the `n = 6` arc. The script speaks of a
+stable 3-cycle, whose arc gives `3√3/(2π)`. The spreading is not forced either: the
+text names a four-dimensional hypersphere, whose surface is `2π²`, and uses `4π`.
+
+| Choice | `spread / D` |
+|---|---|
+| sixth of a turn, `4π` (the script) | `142.622…` |
+| third of a turn, `4π` | `39.757…` |
+| sixth of a turn, `2π²` | `224.030…` |
+
+The operation takes `μ` as an input in both places. In Two Ships the input is measured
+by the source–probe run. In the archive nothing supplies it. The nearby value
+`4π³ + π² + π` comes from a separate expression and is not reached by this operation.
+
+**One intervention, two linked readings.** Give each clock a charge gap as well, and
+reverse one of them. The half-sum of the two phases is gravitational and the
+half-difference is `α` times known charges, times `cT/R`. This is an honest
+electromagnetic readout of `α` beside a gravitational phase shift. It measures `α`; it
+does not predict it. Two freely chosen couplings fit every pair of readings
+(`couplings_fit_any_pair`), so the pair cannot tie one constant to the other. The
+further operation that separates a shared coupling from pair-by-pair fitting is a
+change of partners among four clocks at equal separations: one shared coupling
+requires `χ_AB χ_CD = χ_AC χ_BD` (`shared_coupling_factorizes`).
+
+**Verdict.** The result that survives every local phase repair is TS-C-04. It relates a
+one-ship reading to a reunion reading and certifies coherence. It does not name the
+carrier of the interaction, and it contains neither `G` nor `α`.
+
+**Does not establish.** That gravity acts coherently on superposed sources. Any value
+of `α`. Anything beyond the static linear order: no retardation, recoil or support
+dynamics. A physical design whose reservoirs meet TS-C-10.
+
 ---
 
 ## GR in the Chalmers Program: current and historical prose review

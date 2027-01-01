@@ -5,7 +5,6 @@ AuthorityEffect: None.
 
 import numpy as np
 import pytest
-
 from gr_l1.domain.fences.linear_energy_obstruction import (
     coboundary_d0_c3,
     pure_l1_energy,

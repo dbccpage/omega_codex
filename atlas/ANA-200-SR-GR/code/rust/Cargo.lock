@@ -90,15 +90,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
-name = "linear_algebra"
-version = "0.1.0"
-dependencies = [
- "num-bigint",
- "num-rational",
- "num-traits",
-]
-
-[[package]]
 name = "matrixmultiply"
 version = "0.3.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -127,20 +118,6 @@ dependencies = [
  "num-traits",
  "simba",
  "typenum",
-]
-
-[[package]]
-name = "null-cone-replay"
-version = "0.2.3"
-dependencies = [
- "nalgebra",
- "num-bigint",
- "num-complex",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2",
 ]
 
 [[package]]
@@ -195,11 +172,14 @@ dependencies = [
 name = "omega_general_relativity"
 version = "0.1.0"
 dependencies = [
- "linear_algebra",
+ "nalgebra",
  "num-bigint",
+ "num-complex",
  "num-rational",
  "num-traits",
+ "serde",
  "serde_json",
+ "sha2",
 ]
 
 [[package]]

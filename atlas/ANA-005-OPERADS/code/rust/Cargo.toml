@@ -2,7 +2,7 @@
 name = "ana054_operads"
 version = "0.1.0"
 edition = "2021"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 description = "ANA-054 foundational operads Rust layer: closed C_10 colour canon, DDC alphabet binding, subcolour schemas, OP-18 subcolour refinement, and the planar composition search. AuthorityEffect: None."
 
 [dependencies]

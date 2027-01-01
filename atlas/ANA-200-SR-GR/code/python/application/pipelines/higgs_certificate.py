@@ -15,7 +15,6 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 from gr_l1.domain.solvers.exact_lp import (
     exact_rational_l1_quotient,

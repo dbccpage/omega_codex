@@ -17,7 +17,7 @@ name = "anomalon_core"
 version = "0.1.0"
 description = "Rust-accelerated categorical computation kernel (PyO3 bridge) — functors, sheaves, arrows"
 authors = [{name = "Anomalon Contributors"}]
-license = {text = "MIT"}
+license = { text = "Apache-2.0" }
 requires-python = ">=3.11"
 keywords = ["category-theory", "functors", "quantum", "pyo3"]
 

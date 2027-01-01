@@ -11,7 +11,6 @@ from dataclasses import dataclass
 from fractions import Fraction
 
 import numpy as np
-
 from gr_l1.domain.geometry.simplex import (
     cayley_menger_volume_sq,
     compute_simplex_dihedral_angles,

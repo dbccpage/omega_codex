@@ -7,7 +7,7 @@ name = "omega-paper-013-operator-lifts"
 version = "2.1.1"
 description = "Operator Lifts Trace Metrics and Representation Limits"
 readme = "README.md"
-license = { text = "Apache-2.0 OR MIT" }
+license = { text = "Apache-2.0" }
 requires-python = ">=3.12"
 dependencies = [
     "numpy>=1.26.0",

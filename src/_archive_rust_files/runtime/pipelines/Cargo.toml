@@ -7,8 +7,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Composer for the Pi_S^# authority pipeline: o_K Kleisli composition over the refusal monad, the five-stage terminalizer, the GTLANF idempotent normalizer (ADR-107-001), and the omega_certifier_loop diagnostic improver (Sprint omega_certifier_loop, 2026-06-21)"
 authors = ["Engine contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 # Upstream unit tests and examples are not built here; code/rust only links the library.
 [lib]
 path = "lib.rs"

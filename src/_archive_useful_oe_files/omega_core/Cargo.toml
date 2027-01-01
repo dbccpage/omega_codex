@@ -22,7 +22,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Categorical computation kernel — functors, sheaves, and arrows over typed domains"
 authors = ["Anomalon Contributors"]
-license = "MIT"
+license = "Apache-2.0"
 repository = "https://github.com/anomalon/anomalon"
 keywords = ["category-theory", "functors", "quantum", "pyo3"]
 

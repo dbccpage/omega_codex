@@ -4,7 +4,7 @@ autobins = false
 autotests = false
 name = "engine_lifts"
 version = "0.1.0"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 edition = "2021"
 description = "Lift licenses and lift-forget fixed point types from §7, §14 of the finite obstruction calculus"
 

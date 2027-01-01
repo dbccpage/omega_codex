@@ -22,7 +22,7 @@ version = "0.1.0"
 edition = "2021"
 description = "AutoP compiler — typed structural contract/proof language (.atp) lowering pipeline"
 authors = ["Anomalon Contributors"]
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 publish = false
 
 [lib]

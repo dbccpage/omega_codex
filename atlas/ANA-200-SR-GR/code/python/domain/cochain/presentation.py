@@ -10,10 +10,9 @@ from fractions import Fraction
 from itertools import combinations, product
 from typing import Any, Sequence
 
+from gr_l1.domain.result import DomainError, Err, Ok, Result
 from sympy import Abs, Matrix, Rational, simplify
 from sympy.matrices.matrixbase import MatrixBase
-
-from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
 def exact_equal(left: MatrixBase, right: MatrixBase) -> bool:

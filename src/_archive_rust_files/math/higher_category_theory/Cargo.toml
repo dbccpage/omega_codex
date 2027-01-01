@@ -6,8 +6,7 @@ name = "engine_higher_category_theory"
 version = "0.1.0"
 edition = "2021"
 description = "Strict 2-categories, bicategories, exchange laws, and Mac Lane coherence for the Omega Engine"
-license = "PolyForm-Noncommercial-1.0.0"
-
+license = "Apache-2.0"
 [lib]
 doctest = false
 path = "lib.rs"

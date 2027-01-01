@@ -2,9 +2,9 @@
 
 **AuthorityEffect:** None.
 
-## 1.16 (2026-12-31)
+## 1.17 (2026-12-31)
 
-**Proved.** ANM-167 to ANM-174 answer target 038 from [AlmostSureSuccessUnseenState.lean](lean4/AlmostSureSuccessUnseenState.lean)
+**Proved.** ANM-174 to ANM-181 answer target 038 from [AlmostSureSuccessUnseenState.lean](lean4/AlmostSureSuccessUnseenState.lean)
 (3,000 lines, Mathlib v4.35.0), moved from `docs/responses/038_almost_sure_success_unseen_state.lean`
 ([PR 1939](https://github.com/dbccpage/omega_codex/pull/1939)) and now a root of the Mathlib package. It compiles with Lean 4.35.0
 in about 20 seconds with no warnings. Every cited declaration has at most `propext`, `Classical.choice` and
@@ -12,15 +12,29 @@ in about 20 seconds with no warnings. Every cited declaration has at most `prope
 was not run as a package; the file was compiled alone with the Mathlib revision the package pins.
 
 **Answers.** Almost sure success depends only on which probabilities are zero, and is decided by a fixed point on sets of possible
-states (ANM-168). The current set of possible states is not enough memory, a set with one subset of it is, and one family needs 2ⁿ
-memory states (ANM-170, ANM-171). Limit sure success is strictly weaker than almost sure success and depends on the numbers
-(ANM-172, ANM-173). The safety version and a procedure that returns the strategy are included (ANM-168, ANM-174).
+states (ANM-175). The current set of possible states is not enough memory, a set with one subset of it is, and one family needs 2ⁿ
+memory states (ANM-177, ANM-178). Limit sure success is strictly weaker than almost sure success and depends on the numbers
+(ANM-179, ANM-180). The safety version and a procedure that returns the strategy are included (ANM-175, ANM-181).
 
 **Limits stated in the rows.** Strategies are deterministic. The least memory in general is only bounded between two exponentials.
 The threshold 1/2 for limit sure success is for one family; limit sure success is not decided in general.
 No second reader has compared the rows with the statements.
 
 **Not claimed.** Novelty: decidability of almost sure reaching under partial observation is known. What is added is the Lean proof.
+
+## 1.16 — Interface modes
+
+**Added.** The paper's section 5 and ledger ANM-167–173 describe product-mode covers,
+lower bounds, disjoint covers, substitution, forests, partial maps and finite search in
+[InterfaceModes.lean](lean4/InterfaceModes.lean), at main commit
+[`79ac38c7251dfd2722c2469190904f4c055648ab`](https://github.com/dbccpage/omega_codex/blob/79ac38c7251dfd2722c2469190904f4c055648ab/atlas/000-ANOMALON/lean4/InterfaceModes.lean).
+The Aleph note distinguishes the formal interface cost from an interpretation of acquisition.
+ANM-159–166 are used on main; they are not reassigned here.
+
+**Verification boundary.** The declarations were read against the source, but Lean and the
+printed axiom dependencies were not independently run for this update. The seven additions
+are marked `LEAN_SOURCE`; previous build and audit receipts are not extended to them. No
+complexity or empirical claim is made.
 
 ## 1.15 (2026-12-31)
 

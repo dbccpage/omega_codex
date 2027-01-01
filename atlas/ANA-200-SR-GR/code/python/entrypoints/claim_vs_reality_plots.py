@@ -9,7 +9,6 @@ from collections.abc import Mapping, Sequence
 from typing import Any, cast
 
 import numpy as np
-
 from gr_l1.application.pipelines.higgs_certificate import compute_higgs_certificate_data
 from gr_l1.application.pipelines.pure_diagnostics import main as run_pure_diagnostics
 from gr_l1.domain.fences.high_energy import (

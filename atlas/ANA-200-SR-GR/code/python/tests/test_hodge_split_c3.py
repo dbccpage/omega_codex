@@ -17,7 +17,6 @@ import math
 
 import numpy as np
 import pytest
-
 from gr_l1.domain.fences.hodge_split_c3 import (
     compute_split_inflation,
     compute_split_inflation_cn,

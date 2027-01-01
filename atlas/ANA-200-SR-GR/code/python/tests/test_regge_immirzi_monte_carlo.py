@@ -11,7 +11,6 @@ Verifies:
 from __future__ import annotations
 
 import pytest
-
 from gr_l1.domain.regge.monte_carlo import (
     ReggeMonteCarloSolverAdapter,
     SolverInput,

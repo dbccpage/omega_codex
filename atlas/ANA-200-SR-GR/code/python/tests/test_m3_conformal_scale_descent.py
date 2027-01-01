@@ -8,7 +8,6 @@ from __future__ import annotations
 from fractions import Fraction
 
 import pytest
-
 from gr_l1.domain.regge.conformal_descent import (
     ActiveObstruction,
     CausalCharacter,

@@ -11,7 +11,6 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-
 from gr_l1.application.solvers.degree2_dual_witness import Degree2DualCertifiedL1Solver
 from gr_l1.domain.regge.cauchy_sandwich import (
     CauchySandwich4Complex,

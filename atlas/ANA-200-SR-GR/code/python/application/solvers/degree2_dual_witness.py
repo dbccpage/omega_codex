@@ -10,14 +10,13 @@ from dataclasses import dataclass
 from typing import Any
 
 import numpy as np
-from numpy.typing import NDArray
-
 from gr_l1.application.solvers._dual_witness_core import (
     arr_key,
     freeze_f64,
     solve_certified_l1_core,
     verify_primal_dual_witness_core,
 )
+from numpy.typing import NDArray
 
 
 @dataclass(frozen=True)

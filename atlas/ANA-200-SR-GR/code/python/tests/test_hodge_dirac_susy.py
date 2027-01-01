@@ -6,7 +6,6 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import numpy as np
-
 from gr_l1.domain.fences.hodge_dirac_susy import (
     build_dirac_operator,
     build_operators_glued_triangles,

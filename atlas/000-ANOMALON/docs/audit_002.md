@@ -16,7 +16,7 @@ No tool here compares an English sentence with a theorem.
 ## Outcome of each open item
 
 | Item in audit 001 | Now | Evidence |
-|---|---|---|
+| --- | --- | --- |
 | AUD-026, four pairs matched by reading | Closed for the theorems named in the bridges, with limits below | [ANM-154](../paper_claim_ledger.md#anm-154) to [ANM-157](../paper_claim_ledger.md#anm-157) |
 | AUD-031, start word in Aleph | Closed by another route. The original statement stays open | [ANM-158](../paper_claim_ledger.md#anm-158) |
 | AUD-030, Aleph's default target | Closed. It builds | `lake build` in `fm/lean`, 145 jobs |
@@ -57,7 +57,7 @@ their CODA claims have Lean proofs; 08 and 09 are `source_scoped`, because most 
 Each note says near its top what is proved.
 
 | Note | Was | Now |
-|---|---|---|
+| --- | --- | --- |
 | 02 | A tie in cost shares the minimum, and this gives "tie-breaking" | Both moves must be on the menu. No rule for ties is given |
 | 03 | Rational coefficients | Real coefficients. Rational attainment is not proved |
 | 04 | A table of examples without the system it came from | The system is stated and the rows are proved |
@@ -72,7 +72,7 @@ Each note says near its top what is proved.
 ## Errors in the ledger and paper that audit 001 had passed
 
 | Place | Was | Now |
-|---|---|---|
+| --- | --- | --- |
 | ANM-010 | Joint answers are checked in ANM-106 | In ANM-059 |
 | ANM-011 | A target is reachable exactly when a certificate exists | It is *not* reachable exactly when one exists, from a protected start |
 | ANM-014 | All states | Protected states |
@@ -139,7 +139,7 @@ Each note says near its top what is proved.
 Lean 4.35.0, Mathlib v4.35.0, Linux x86-64.
 
 | Command | Folder | Result |
-|---|---|---|
+| --- | --- | --- |
 | `lake build` | `atlas/000-ANOMALON/lean4` | exit 0, 63 jobs |
 | `lake build` | `atlas/000-ANOMALON/lean4/mathlib` | exit 0, 9089 jobs |
 | `lake build` | `fm/lean` | exit 0, 145 jobs |
