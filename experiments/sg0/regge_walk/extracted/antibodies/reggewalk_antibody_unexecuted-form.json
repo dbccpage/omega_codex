@@ -1,0 +1,14 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-031": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+    "RW-036": "51563144d496ee63fea4aaa7f4b2c18cba63fc1888254e7f5fd7881831059282",
+    "RW-038": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+    "RW-040": "cfe065e936e493dec66d5d8faf1059cd10fcd7913ac5151b223f59386da5634e"
+  },
+  "name": "AB-REVIEW: Unexecuted-Formalization-Beside-Executed-Checker",
+  "definition": "- pattern: A step ships an `unexecuted.lean` file next to an EXECUTED_PASS checker receipt; the Lean file was never run and must not be cited as formalization evidence (directive §VIII: 'Never label an unexecuted Lean file CHECKED').\n- citations: RW-036 (unexecuted.lean, verdict A_suffices), RW-038 (unexecuted.lean, verdict B_justified). Rule: Lean status for RW-031–RW-040 is UNEXECUTED unless a host Lean receipt exists; none is recorded in summary.json.",
+  "source": "antibodies_and_operads.md"
+}

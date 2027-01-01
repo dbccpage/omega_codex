@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8e1a9fb44094a5baa3bae16ae4b6486f2e3ad08e9504bf7fb9f85fb7773c2108",
+  "prompt_file": "reggewalk_prompt_rw007-three-cyc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-007",
+  "source": "expedition_i/RW-007/record.json",
+  "name": "FaceDefectGcd-Not-Saturation-Or-SNF",
+  "scope": "Integer face complexes with a Z-cochain and raw or primitive face defects; prevents inference of image index, saturation, or homology from the gcd of face defects.",
+  "evidence": "D1 versus D2 share raw defect gcd 6 but have indices 30 and 12; D4 has raw defect gcd 12 but saturation index 2 and free H1 summand.",
+  "open_obligations": "Determine additional invariants needed to reconstruct image saturation and test composite-modulus face defects without relying on defect gcd."
+}

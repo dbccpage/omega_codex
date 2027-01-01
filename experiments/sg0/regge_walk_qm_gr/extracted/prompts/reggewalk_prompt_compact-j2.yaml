@@ -1,0 +1,6 @@
+sha256: ac242ecb86bd5ba51416ed30407547495ae4f3bad882b904a9ebab9b1edaad55
+step: "screen compact spin 2"
+sources: ["screen/compact-2-1.json", "screen/compact-2-2.json", "screen/compact-2-3.json"]
+prompt: |2-
+  j=2, x=0..2j. W(x)=Wigner6j(j,j,x,j,j,j). T(x)=(-1)^(3j+x)(2x+1)W(x)^3. Find W,T,W(j)^2,sum(T).
+  JSON only [ [W₀,…,W₂ⱼ], [T₀,…,T₂ⱼ], Wⱼ², ΣₓTₓ ]. Each number a quoted exact integer or fraction p/q.

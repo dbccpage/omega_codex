@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "1867b594120ae573c2eb06afc54a593f6170bb1c841784babed8594a33916f15",
+  "prompt_file": "reggewalk_prompt_rw016-seven-bre.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-016",
+  "source": "expedition_i/RW-016/record.json",
+  "name": "CancelPair-Retains-Proper-GCD",
+  "scope": "Records where two breaks reverse both paired edge occurrences of the same face and axis.",
+  "evidence": "Their net D-contribution is zero, so deleting both gives a proper subset with the same gcd h; they can alter E or the face orientation but cannot establish strict gcd avoidance.",
+  "open_obligations": "Check whether cancellation pairs can affect higher-cell relations or H2 multiplicities without altering H1/gcd invariants."
+}

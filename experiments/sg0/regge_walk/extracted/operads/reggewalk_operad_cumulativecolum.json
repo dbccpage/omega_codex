@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "81e18e8e6cd5684a4d2cde71f6dd81b2ef738ed17ad69411a0858d288f984399",
+  "prompt_file": "reggewalk_prompt_rw024-cokernel.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-024",
+  "source": "expedition_i/RW-024/record.json",
+  "name": "CumulativeColumnSNFAudit",
+  "scope": "Cumulative appending of columns to a fixed 4-row rank-deficient non-diagonal integer matrix, with exact determinantal divisors, free rank and torsion.",
+  "evidence": "RW-024 D and stages v1,v2; v3; v4 giving SNF sequences (1,1,1,0), (1,1,1,6), (1,1,1,2).",
+  "open_obligations": "Test more than four appended columns, non-redundant rank-deficient bases, and bases with equal SNF but different residue embeddings."
+}

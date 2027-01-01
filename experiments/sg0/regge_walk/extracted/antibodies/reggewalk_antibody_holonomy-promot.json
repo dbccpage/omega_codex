@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-001": "8896bc685f987ef0e90de030775fab2635338936e04e2fe271f9ae671e86bf2e",
+    "RW-002": "2d3a85b878616ace1998b5031eb39b8cd34ec2ef0ef66e972c7acff911c8be66",
+    "RW-034": "5a330ce42c2507326ba31333c2b3136b31be43d861d9e73f103cf9fb86499590"
+  },
+  "name": "AB-REVIEW: Holonomy-Promoted-To-Curvature (standing refusal, reaffirmed)",
+  "definition": "- pattern: Nonzero closed-loop sum / holonomy is named geometric or local curvature without a face-supported, localized, compositional residual. The walk itself refuses this in every round where it arises; Expedition II RW-034 supplies the positive separation (bouquet: nonzero loop holonomy, trivial declared faces).\n- citations: RW-001, RW-002 (antibodies Holonomy-Is-Not-Curvature, Holonomy-Filling-Quotient-Not-Curvature); RW-034 (separating witness). Keep as a standing antibody; do not retire it because RW-034 defines a face-word residual — that residual is explicitly 'No geometric curvature' in the same summary.",
+  "source": "antibodies_and_operads.md"
+}

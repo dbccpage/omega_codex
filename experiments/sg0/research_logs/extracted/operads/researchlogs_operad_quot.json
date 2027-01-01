@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "adf8a4faa9e9ce1b4ebb766e910a415e84bf91357263e6943d5f1cf47f23469e",
+  "prompt_file": "researchlogs_prompt_sg-meta-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "QUOT",
+  "definition": "- **O2 `QUOT`**\n  - in: finite set \\(X\\) and equivalence relation \\(\\sim\\)\n  - out: \\((X/{\\sim},q:X\\to X/{\\sim})\\)\n  - applicability: \\(\\sim\\) reflexive, symmetric, transitive\n  - transformation: canonical representative \\(\\min\\) of class\n  - verification: \\(q(x)=q(y)\\iff x\\sim y\\), and \\(q\\) surjective.",
+  "source": "sg_meta_001_response.md"
+}

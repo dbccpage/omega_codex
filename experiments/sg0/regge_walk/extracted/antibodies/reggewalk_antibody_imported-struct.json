@@ -1,0 +1,14 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-035": "d109d8531b0adfef6ca807d8c2291f51024026923e7e74b408400559368ceab4",
+    "RW-036": "51563144d496ee63fea4aaa7f4b2c18cba63fc1888254e7f5fd7881831059282",
+    "RW-037": "b26d4dc434d1557734b9f28833aac77500d8008a1a6d81f4041dbc46cd291d99",
+    "RW-038": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4"
+  },
+  "name": "AB-REVIEW: Imported-Structure-Named-As-Derived (standing refusal, reaffirmed)",
+  "definition": "- pattern: A group action is called a derived gauge theory, a graph distance a physical metric, a signed measure or complex representation quantum mechanics, a named structure a derivation. Expedition II was designed around this refusal and its positive results stay negative on exactly these points.\n- citations: RW-035 (no physical gauge derived), RW-036 (bilinear/signature/connection/tensor 'not licensed'), RW-037 (no geometry/gauge), RW-038 (complex/QM 'unnecessary' — a non-necessity result, not a QM derivation).",
+  "source": "antibodies_and_operads.md"
+}

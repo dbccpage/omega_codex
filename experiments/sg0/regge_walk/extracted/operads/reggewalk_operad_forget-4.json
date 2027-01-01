@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "5a330ce42c2507326ba31333c2b3136b31be43d861d9e73f103cf9fb86499590",
+  "prompt_file": "reggewalk_prompt_rw034-main-curv.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-034",
+  "source": "expedition_ii/RW-034/record.json",
+  "name": "OP-FORGET",
+  "scope": "Determine information discarded by conjugacy-class projection and by Q forgetting.",
+  "evidence": "Exact based permutation versus conjugacy class distinction.",
+  "open_obligations": "Exact forgetting map for general semigroups."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "23ee71613b1dc17dc9b1a65b15e6cd9de2ffef9a76db413ef8df6c1f9eae2e72",
+  "prompt_file": "reggewalk_prompt_rw028-complete.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-028",
+  "source": "expedition_i/RW-028/record.json",
+  "name": "SameTypeVocabularyAmbiguity",
+  "scope": "Discussions comparing characteristic subgroups or quotient types.",
+  "evidence": "Equal order is distinct from equal abstract isomorphism type and from equal ambient partition type.",
+  "open_obligations": "Always state which of the three equalities is intended."
+}

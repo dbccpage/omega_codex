@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8896bc685f987ef0e90de030775fab2635338936e04e2fe271f9ae671e86bf2e",
+  "prompt_file": "reggewalk_prompt_rw001-from-comp.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-001",
+  "source": "expedition_i/RW-001/record.json",
+  "name": "LoopDefect",
+  "scope": "Finite connected directed graphs with abelian comparison values, reversal and concatenation, tested for exact potential representation.",
+  "evidence": "The three-edge triangle has cycle rank one, exact defect 3, and a complete null-vector certificate.",
+  "open_obligations": "Generalize to multiple independent cycles, torsion-valued comparisons, and nonabelian composition only if such composition is later introduced."
+}

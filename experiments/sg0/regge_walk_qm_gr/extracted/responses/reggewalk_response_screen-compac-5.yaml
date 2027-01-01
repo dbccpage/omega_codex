@@ -1,0 +1,34 @@
+sha256: 790d8d1e859c964ce15df47910002b66836b36e8b9c69b199b1fa1571fea6039
+prompt_sha256: "489059f2a16a12cba13c40b6a4a98f70af766225efcbdd7a770027a5a70e70ec"
+prompt_file: "reggewalk_prompt_compact-j4.yaml"
+step: "screen compact spin 4 trial 1"
+source: "screen/compact-4-1.json"
+finish: "stop"
+checks: {"status": "pass", "W": [true, true, true, true, true, true, true, true, true], "W_length_ok": true, "T": [true, true, true, true, true, true, true, true, true], "T_length_ok": true, "left": true, "right": true}
+response: |2-
+  [
+    [
+      "1/9",
+      "-1/18",
+      "-23/1386",
+      "73/1386",
+      "-467/18018",
+      "-83/2574",
+      "103/2574",
+      "56/1287",
+      "14/1287"
+    ],
+    [
+      "1/729",
+      "1/1944",
+      "-60835/2662500456",
+      "-389017/380357208",
+      "-101847563/649945944648",
+      "571787/1550361384",
+      "1092727/1311844248",
+      "-878080/710582301",
+      "46648/2131746903"
+    ],
+    "218089/324648324",
+    "218089/324648324"
+  ]

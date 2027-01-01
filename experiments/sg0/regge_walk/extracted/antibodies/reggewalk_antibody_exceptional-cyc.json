@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60",
+  "prompt_file": "reggewalk_prompt_rw030-stress-te.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-030",
+  "source": "expedition_i/RW-030/record.json",
+  "name": "Exceptional-Cyclic-H-Closure-Check",
+  "scope": "Types (7,1), (5,3), (4,2,1,1) only.",
+  "evidence": "Generator and intersection calculations over Z/2^k showed no new nonregular characteristic subgroup from sums/intersections.",
+  "open_obligations": "Prove a general classification for larger exceptional types rather than extrapolating from these three."
+}

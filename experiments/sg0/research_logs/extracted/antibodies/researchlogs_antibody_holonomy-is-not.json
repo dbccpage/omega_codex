@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "2bbd1f77d31a63856a48a20afa76813cfb4dc5191bd7d9864705adc79d47d4c2",
+  "prompt_file": "researchlogs_prompt_rw-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "Holonomy-Is-Not-Geometric-Curvature",
+  "definition": "## 9. At most one new antibody\n\n**Antibody “Holonomy \\(\\neq\\) Geometric Curvature.”**\n\nReject any inference of the form:\n\n\\[\n\\text{nonzero loop comparison}\\;\\Longrightarrow\\;\\text{geometric curvature}\n\\]\n\nunless a declared local face/boundary relation, a declared transport/comparison law, and an explicit geometric-coherence structure have all been supplied and verified.",
+  "source": "rw_001_response.md"
+}

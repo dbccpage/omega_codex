@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "92975638d04ba84194733bad5e1037a2e9ad5f5ffc17a86b9013d09909e5b89f",
+  "prompt_file": "reggewalk_prompt_rw005-non-satur.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-005",
+  "source": "expedition_i/RW-005/record.json",
+  "name": "RawMod-m-Exactness-Can-Hide-PrimitiveClass",
+  "scope": "Finite graphs with additive integer cochain values whose loop image is dZ and whose reduction modulus shares a factor with d, compared against formal face boundaries that are multiples of cycles.",
+  "evidence": "Raw phi mod 2 is exact in A,B,C while primitive L mod 2 is a nontrivial cocycle in B,C; suppressing the primitive distinction loses the H1 torsion signal.",
+  "open_obligations": "Composite moduli and partial gcd factors, zero loop image, and interaction with multiple independent face boundaries."
+}

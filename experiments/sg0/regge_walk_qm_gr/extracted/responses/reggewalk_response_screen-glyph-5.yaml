@@ -1,0 +1,14 @@
+sha256: 069dec3f0d20c4426f7fcf100e3382e350a2423711aa2bcf5008ea923698586c
+prompt_sha256: "02026a201026d03951c915f1c767c2182f0fbae2fc20e5ec994752e10e2c89da"
+prompt_file: "reggewalk_prompt_glyph-j3.yaml"
+step: "screen glyph spin 3 trial 1"
+source: "screen/glyph-3-1.json"
+finish: "stop"
+checks: {"status": "pass", "W": [true, true, true, true, true, true, true], "W_length_ok": true, "T": [true, true, true, true, true, true, true], "T_length_ok": true, "left": true, "right": true}
+response: |2-
+  [
+    ["-1/7","1/14","1/42","-1/14","1/42","1/14","1/42"],
+    ["1/343","3/2744","-5/74088","-1/392","-1/8232","11/2744","-13/74088"],
+    "1/196",
+    "1/196"
+  ]

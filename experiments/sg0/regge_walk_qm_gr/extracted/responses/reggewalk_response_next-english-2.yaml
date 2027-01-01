@@ -1,0 +1,9 @@
+sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+prompt_sha256: "b4ef4f0e9daff49adcc4692ccf4d11e76b6121f3e4f30a89467b8014fd544f74"
+prompt_file: "reggewalk_prompt_next-english.yaml"
+step: "next_screen english spin 2 trial 1"
+source: "next_screen/english-2-1.json"
+finish: "length"
+checks: {"status": "format", "W": [false, false, false, false, false], "W_length_ok": false, "T": [false, false, false, false, false], "T_length_ok": false, "left": false, "right": false}
+response: |2-
+

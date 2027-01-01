@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "from the second walk (regge_walk_qm_gr), which has no prompt in this folder",
+  "name": "AB-RW2-SCREEN: Recall-Is-Not-Transfer",
+  "definition": "Passing recall and held-out-spin generalisation on the same identity establishes compression quality for that identity only. No transfer, no discovery, and no reliability guarantee follows, per the walk's own report.",
+  "source": "antibodies_and_operads.md"
+}

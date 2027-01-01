@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "46d9713022fcb433f46d0b79a5ef9bcb553c08ad5a7536573244d3bee5c97171",
+  "prompt_file": "reggewalk_prompt_rw021-noncyclic.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-021",
+  "source": "expedition_i/RW-021/record.json",
+  "name": "AugmentedDiagonalCokernel",
+  "scope": "Finite free abelian presentations with full-rank diagonal relation matrix D and finitely many appended integer relator columns, including cyclic and noncyclic finite cokernels.",
+  "evidence": "Exact minor calculations for diag(2,4) and diag(1,2,6) with two and three appended columns; residue-subgroup characterization.",
+  "open_obligations": "Account explicitly for unimodular basis changes, rank-deficient presentations, free parts, and arbitrary rank if such a case is witnessed."
+}

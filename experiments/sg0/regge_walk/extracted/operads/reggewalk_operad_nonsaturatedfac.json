@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "92975638d04ba84194733bad5e1037a2e9ad5f5ffc17a86b9013d09909e5b89f",
+  "prompt_file": "reggewalk_prompt_rw005-non-satur.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-005",
+  "source": "expedition_i/RW-005/record.json",
+  "name": "NonSaturatedFaceDefect",
+  "scope": "Finite connected directed formal 2-complexes with Z-valued additive 1-cochains and face boundaries that are integer multiples of cycles; tracks image saturation, integral H1 torsion, formal 2-cycles, face defects, primitive normalization, and cohomological status modulo integers.",
+  "evidence": "Exact A/B/C calculations: A image is saturated in ker partial_1 while B,C images 2Z gamma1 yield Z/2 in H1; C redundant faces yield a formal H2 generator without changing defects or H1.",
+  "open_obligations": "Multiple independent cycles and face relations, higher-index sublattices, composite moduli, compensating edge-orientation changes, and zero cycle images; nonabelian data only after a concrete failure."
+}

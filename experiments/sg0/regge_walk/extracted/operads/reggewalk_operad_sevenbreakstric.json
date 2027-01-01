@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "1867b594120ae573c2eb06afc54a593f6170bb1c841784babed8594a33916f15",
+  "prompt_file": "reggewalk_prompt_rw016-seven-bre.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-016",
+  "source": "expedition_i/RW-016/record.json",
+  "name": "SevenBreakStrictGcdAvoidance",
+  "scope": "Finite six-edge split rank-3 bouquet records with single-occurrence break magnitudes in {2,4,6,8}, coordinate-sum defects D, and comparison of full gcd against proper restricted subset sums and generator gcds.",
+  "evidence": "RW-016 exhaustive case classification: strict two-axis class D=(30,-20,0), h=10; no strict all-three-nonzero-axis class; h=2,4,6,8 and h>=12 obstructions exhibited.",
+  "open_obligations": "Map the magnitude multiset to explicit c1..c8 occurrences and compute exact E; extend the classification to larger coefficients, more axes, and repeated occurrences."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "45e1b8752bd6bc3caf6fe551eccfaea9b40b103cba91c0e5ff36725cf8f06ff8",
+  "prompt_file": "reggewalk_prompt_rw019-strictnes.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-019",
+  "source": "expedition_i/RW-019/record.json",
+  "name": "Bare-Base-SNF-Does-Not-Fix-Augmented-Quotient",
+  "scope": "Adding columns to an integer presentation when only the SNF of the base matrix is retained; includes cyclic cokernel cases.",
+  "evidence": "A1 and A2 both have SNF(1,6) yet yield augmented quotients 0 and Z2 under identical appended columns.",
+  "open_obligations": "Determine and record the minimal additional invariant (left-unimodular class data or augmented SNF) needed, and test noncyclic cases only when required."
+}

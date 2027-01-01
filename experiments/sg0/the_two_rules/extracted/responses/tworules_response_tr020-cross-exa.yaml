@@ -1,0 +1,8 @@
+sha256: 376bde7986cc2f8fd182f04e745c607933760bea7c306ea6e8e992b7f70be25a
+prompt_sha256: "38e349d30430f4d67b86ed18be554f0a543f6945251eb9ff1ced1a27478cc75a"
+prompt_file: "tworules_prompt_tr020-cross-exa.yaml"
+step: "TR-020"
+basin: "cross_examination"
+source: "expedition_i/TR-020/response.md"
+response: |2-
+  {"type":"json_object"}

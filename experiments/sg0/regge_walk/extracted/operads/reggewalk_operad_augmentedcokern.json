@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "e157d0d762a9516fed173c0f834852d9e7aff03258971b067b02e95043f1c13c",
+  "prompt_file": "reggewalk_prompt_rw022-invarianc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-022",
+  "source": "expedition_i/RW-022/record.json",
+  "name": "AugmentedCokernelPresentationInvariance",
+  "scope": "Finite-rank free abelian presentations [D|C] with finitely many appended columns, compared by left GL_m(Z), right generator changes of D, and ambient automorphisms stabilizing col(D); invariant factors obtained from determinantal divisors or SNF.",
+  "evidence": "RW-022: U1 stabilizes col(diag(1,2,6)) and both [D|C] and [D|U1^{-1}C] have determinantal divisors (1,1,2); explicit U0,V0 transform diag(2,3,6) to diag(1,6,6), with augmented cokernels Z_6 and Z_2 confirmed in both presentations.",
+  "open_obligations": "Test general non-stabilizing left changes in the paired form [UD|UC], rank-deficient bases and free parts, non-diagonal bases, and more than three appended columns."
+}

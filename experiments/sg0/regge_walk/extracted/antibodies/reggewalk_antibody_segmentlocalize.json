@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "3f5f27693b1975cfaeb89445ecd2a43e2fcfbd25365979da9f7e610cf97be495",
+  "prompt_file": "reggewalk_prompt_rw015-six-break.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-015",
+  "source": "expedition_i/RW-015/record.json",
+  "name": "SegmentLocalizedReversal-Is-Not-WholePath-Evaluation",
+  "scope": "Broken edges or paths subdivided into integral segments where a reversal may occur on one segment.",
+  "evidence": "Equal d=2 and d=3 give E_local=-90 and -130 while the full-path evaluation is 30; all remain congruent modulo 4 but differ as raw integers.",
+  "open_obligations": "Determine whether positivity bounds ever restrict the full residue orbit modulo m beyond the quotient by gcd(h,m)."
+}

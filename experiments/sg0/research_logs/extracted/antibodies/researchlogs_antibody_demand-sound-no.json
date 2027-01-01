@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "80192a98aabf637c60cbc40885ce576ab5f0e52062fc618d913a78287a8cf977",
+  "prompt_file": "researchlogs_prompt_sg-meta-002.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "DEMAND-SOUND-NOT-CONGRUENT",
+  "definition": "## 5. Antibody delta\n\n**Antibody — PROVED/CHECKED.**  \n`DEMAND-SOUND ≠ LEGAL-DESCENDING ≠ RESULT-CONGRUENT ≠ FUTURE-CONGRUENT`.\n\nIn particular:\n\n1. preserving demanded observations does not preserve enabledness;\n2. preserving enabledness does not preserve move results;\n3. compatibility with every currently present move does not imply compatibility with a future move.\n\nA candidate quotient may be refused by a single finite fiber witness; refusal does not authorize rewriting the evaluator.",
+  "source": "sg_meta_002_response.md"
+}

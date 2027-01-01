@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "82f9dd6dbd9fdcae3dadf50d6a25acac898a29126dc411a05cf384ff73b04a37",
+  "prompt_file": "reggewalk_prompt_rw029-independe.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-029",
+  "source": "expedition_i/RW-029/record.json",
+  "name": "Characteristic-Subgroup-Type-Does-Not-Fix-Embedding",
+  "scope": "Finite 2-primary abelian groups with nonregular characteristic subgroups.",
+  "evidence": "Two distinct characteristic C4 subgroups in type (3,1) with different quotients.",
+  "open_obligations": "Record embedded characteristic pairs rather than subgroup types alone."
+}

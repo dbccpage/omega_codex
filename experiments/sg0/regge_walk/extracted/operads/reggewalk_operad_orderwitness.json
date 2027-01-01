@@ -1,0 +1,12 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-031": "d4017c8bc5d7cc26ea94e8b954088c9170ed5ed1d60b65e6d7443a3ceecc5846",
+    "RW-032": "28349bd916120d0b4cc785287b3ebd7377f7481b6cffeb0d13a08986a3048586"
+  },
+  "name": "OP-RW2: OrderWitness",
+  "definition": "- in: two comparison sequences with identical abelianized/multiset data (AB vs BA). out: smallest separating composition system. findings: two-mark constant-0 and swap maps separate (1 vs 0); reversible minimum claimed 3 marks; invertible group not needed — irreversibility suffices. citation: RW-032 (reuses RW-031's 3-token witness).",
+  "source": "antibodies_and_operads.md"
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+  "prompt_file": "reggewalk_prompt_rw025-multi-col.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-025",
+  "source": "expedition_i/RW-025/record.json",
+  "name": "AugmentedResidueSubgroupMembership",
+  "scope": "Integer matrices D and C, quotient G=Z^m/col(D), and left GL_m matrices U; exact generated-lattice equality via subgroup equality in G and integer membership witnesses.",
+  "evidence": "RW25-C1, RW25-C2, RW25-C3.",
+  "open_obligations": "Characterize minimal witnesses for nonstable U; extend audits to arbitrary rank and arbitrary numbers of columns; nonabelian variants only if later composition is introduced."
+}

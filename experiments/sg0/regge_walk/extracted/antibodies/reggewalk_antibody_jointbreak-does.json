@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "52a146298f738419fac5a0ca50e705bcb676a6e034ad1e5d6ba565bc1814895e",
+  "prompt_file": "reggewalk_prompt_rw011-multi-fac.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-011",
+  "source": "expedition_i/RW-011/record.json",
+  "name": "JointBreak-Does-Not-Factor-Into-PerFace-Data",
+  "scope": "Simultaneous broken faces in an additive chain/cochain framework where one graph coboundary acts on the summed chain.",
+  "evidence": "Full cancellation produced joint closure with neither face closed; additive breaks on a1 produced joint subgroup 12Z whereas the individual subgroups were 4Z and 8Z.",
+  "open_obligations": "Determine a general composition rule only if simultaneous breaks of three or more faces expose further non-factorable cases; do not generalize beyond additive Z-valued records."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "faf0a1f213372ed4f8f6b3a56e681ec652bc62ee21916f93778d1436a146c2e5",
+  "prompt_file": "researchlogs_prompt_nse0-sg009.yaml",
+  "fk_basis": "defined in the text of this prompt",
+  "also_in_prompt_sha256": [
+    "375dfddab69680b1e8e8330df2c6fdfb2af9bb2fdf512bdab752d6dfe6169d70"
+  ],
+  "name": "ab049",
+  "rule": "Ir⇒E equivalence | local (A,#) | claim | v1,v2 | v008.1,v008.2 | F3 | admitted",
+  "source": "NSE0_SG009.yaml"
+}

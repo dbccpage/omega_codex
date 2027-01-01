@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "7b4154500f6fc898caeca08f7391eff5aed1b65028c4878c395d22bbc783c5b6",
+  "prompt_file": "reggewalk_prompt_rw017-resolve-t.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-017",
+  "source": "expedition_i/RW-017/record.json",
+  "name": "EightBreakThreeAxis-NeedsAtLeastNineTerms",
+  "scope": "Strict subset-gcd-avoiding classes with eight single-occurrence breaks, h>1, all three D-coordinates nonzero, and |m_i|<=8.",
+  "evidence": "Pairwise-gcd prime-pattern bound forces scaled totals at least (6,10,15), hence coordinate magnitudes (12,20,30) and at least nine bounded terms.",
+  "open_obligations": "Cases with h=1, with relaxations of subset-gcd avoidance, with removable cancellations admitted, or with recorded coefficients exceeding magnitude 8."
+}

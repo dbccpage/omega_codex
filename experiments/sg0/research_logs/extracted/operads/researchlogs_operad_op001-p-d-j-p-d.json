@@ -1,0 +1,14 @@
+{
+  "prompt_sha256": "538bb1a8bc7ccbe3346c2ef006cd770ce148355fd66220615d6cecfe82d0874b",
+  "prompt_file": "researchlogs_prompt_nse0-sg007.yaml",
+  "fk_basis": "defined in the text of this prompt",
+  "also_in_prompt_sha256": [
+    "da2f935a7370ee71e4a0149b39050ad15188bd03648184d348defbfd3a34251c",
+    "84367bb0d5aa2fd4ccf75ada8a6e1b16aa206d264dbefb15306848d3c31a1f5c",
+    "faf0a1f213372ed4f8f6b3a56e681ec652bc62ee21916f93778d1436a146c2e5",
+    "375dfddab69680b1e8e8330df2c6fdfb2af9bb2fdf512bdab752d6dfe6169d70"
+  ],
+  "name": "op001",
+  "rule": "p,d -> j=(p,d); joint refinement preserves both reports.",
+  "source": "NSE0_SG007.yaml"
+}

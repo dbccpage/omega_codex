@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+  "prompt_file": "reggewalk_prompt_rw025-multi-col.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-025",
+  "source": "expedition_i/RW-025/record.json",
+  "name": "Characteristic-Alone-Not-Enough",
+  "scope": "Finite abelian groups and appended subgroups guaranteed only to be Aut(G)-invariant.",
+  "evidence": "Z/4+Z/2 with 2G and G[2].",
+  "open_obligations": "Classify cases where size/type of a characteristic subgroup does force the quotient type."
+}

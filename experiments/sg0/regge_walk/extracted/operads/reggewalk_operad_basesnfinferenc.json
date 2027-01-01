@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+  "prompt_file": "reggewalk_prompt_rw025-multi-col.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-025",
+  "source": "expedition_i/RW-025/record.json",
+  "name": "BaseSNFInferenceAudit",
+  "scope": "Finite or finitely generated abelian base cokernels together with constraints on appended subgroup position, order, characteristicity, or triviality.",
+  "evidence": "RW25-C4, RW25-C5, RW25-C6, RW25-C7, RW25-C9.",
+  "open_obligations": "Classify Aut(G)-invariant subgroups with order/type data for general finite abelian groups; extend systematically to free parts; decide when order plus exponent data suffices."
+}

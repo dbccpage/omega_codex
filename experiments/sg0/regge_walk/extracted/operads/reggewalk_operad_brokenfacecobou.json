@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8e4e87231392d31b652eb79e6db27214fc87bed88b805195e100c82e5e6c366e",
+  "prompt_file": "reggewalk_prompt_rw009-gauge-orb.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-009",
+  "source": "expedition_i/RW-009/record.json",
+  "name": "BrokenFaceCoboundaryOrbit",
+  "scope": "Finite connected directed graphs with Z-valued additive 1-cochains, formal faces whose lifted boundaries may fail closure, and evaluation modulo m under all integer vertex coboundaries.",
+  "evidence": "RW-009 exact formula E+2uZ, invariant modulus gcd(2u,m), closure criterion m|2u, and complete residue table for u in {1,2,4}.",
+  "open_obligations": "Multiple broken coefficients on distinct edges, simultaneous vertex boundaries, composite moduli beyond the tested list, torsion-valued comparisons, and refinement/face-deletion compatibility."
+}

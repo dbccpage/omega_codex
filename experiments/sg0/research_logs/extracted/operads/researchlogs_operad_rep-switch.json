@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "adf8a4faa9e9ce1b4ebb766e910a415e84bf91357263e6943d5f1cf47f23469e",
+  "prompt_file": "researchlogs_prompt_sg-meta-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "REP-SWITCH",
+  "definition": "- **O3 `REP-SWITCH`**\n  - in: packet \\(P\\), adapter \\(A:\\rho\\to\\rho'\\)\n  - out: packet \\(P'\\) with \\(\\rho'\\) and conjugated moves\n  - applicability: \\(A\\) preserves declared demand \\(D\\) on finite carrier\n  - transformation: \\(M'=\\{A\\circ m\\circ A^{-1}\\}\\), transport \\(R\\)\n  - verification: finite enumeration of \\(C\\) and moves; host status.",
+  "source": "sg_meta_001_response.md"
+}
