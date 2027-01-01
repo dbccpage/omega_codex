@@ -12,6 +12,31 @@ members = [
 # Values are the archive pins from omega_engine/crates_rs at b25aee137:
 # version 0.1.0, license PolyForm-Noncommercial-1.0.0. The two v0 crates
 # declare their own version and Apache-2.0 license and do not inherit these.
+# Moved in from omega_engine/crates_rs on 2027-01-01 (Jeremy's commission).
+# Not yet workspace members: each is promoted into members above as its
+# path dependencies and build are repaired. Excluded so the workspace
+# metadata and the member gates stay valid in the meantime.
+exclude = [
+    "omega_engine_v0_runtime/crates/omega_category_theory",
+    "omega_engine_v0_runtime/crates/omega_combinatorics",
+    "omega_engine_v0_runtime/crates/omega_finite_probability",
+    "omega_engine_v0_runtime/crates/omega_functional",
+    "omega_engine_v0_runtime/crates/omega_engines",
+    "omega_engine_v0_runtime/crates/omega_higher_category_theory",
+    "omega_engine_v0_runtime/crates/omega_fusion_categories",
+    "omega_engine_v0_runtime/crates/omega_holonomy",
+    "omega_engine_v0_runtime/crates/omega_homology",
+    "omega_engine_v0_runtime/crates/omega_homotopy_type_theory",
+    "omega_engine_v0_runtime/crates/omega_lie_theory",
+    "omega_engine_v0_runtime/crates/omega_linear_algebra",
+    "omega_engine_v0_runtime/crates/omega_number_theory",
+    "omega_engine_v0_runtime/crates/omega_prompt_civilization",
+    "omega_engine_v0_runtime/crates/omega_prompt_workbench",
+    "omega_engine_v0_runtime/crates/omega_sheaf_theory",
+    "omega_engine_v0_runtime/crates/omega_search",
+    "omega_engine_v0_runtime/crates/omega_quantum_physics",
+    "omega_engine_v0_runtime/crates/omega_solvers",
+]
 [workspace.package]
 version = "0.1.0"
 license = "PolyForm-Noncommercial-1.0.0"
