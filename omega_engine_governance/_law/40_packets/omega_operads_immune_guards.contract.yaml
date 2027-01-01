@@ -1,0 +1,30 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_operads:immune_guards:v1.0.0
+title: Guard application through workflow-owned ports; no immune domain import.
+kind: rust_file_contract
+status: active
+crate: omega_operads
+file: crates_rs/omega_operads/src/immune_guards.rs
+module: immune_guards
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_operads
+  module: immune_guards
+  file: crates_rs/omega_operads/src/immune_guards.rs
+symbols:
+- DangerScreenRequest
+- immune_guarded_substitute
+- allosteric_consensus_substitute
+- validate_workflow_immune_guard
+owns:
+- danger_screen_request
+- immune_guarded_substitute
+- allosteric_consensus_substitute
+- validate_workflow_immune_guard
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

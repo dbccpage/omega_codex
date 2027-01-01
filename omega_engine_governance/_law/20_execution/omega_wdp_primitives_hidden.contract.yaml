@@ -1,0 +1,33 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_hidden:v1.0.0
+title: 'Primitive — the **hidden-input countermodels**: seven ways an engine leaves
+  the replay semantics, each kept as code t...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/hidden.rs
+module: primitives::hidden
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::hidden
+  file: crates_rs/omega_wdp/src/primitives/hidden.rs
+symbols:
+- step_sched
+- step_gensym
+- step_oracle
+- overwrite_instances
+- valid_by_first_imposed
+owns:
+- step_sched
+- step_gensym
+- step_oracle
+- overwrite_instances
+- valid_by_first_imposed
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

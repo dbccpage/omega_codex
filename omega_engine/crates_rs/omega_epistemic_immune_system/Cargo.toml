@@ -1,0 +1,98 @@
+[package]
+autotests = false
+name = "omega_epistemic_immune_system"
+version.workspace = true
+edition = "2021"
+description = "Sovereign Rust Epistemic Immune System (EIS): anti-skill motifs, central tolerance thymus gate, two-signal danger gating, and formulary admission fences"
+authors = ["Anomalon Contributors"]
+license.workspace = true
+
+[dependencies]
+omega_types = { path = "../omega_types" }
+omega_kernel = { path = "../omega_kernel" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+thiserror = "2"
+sha2 = "0.10"
+hex = "0.4"
+regex = "1.10"
+unicode-normalization = "0.1"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+ed25519-dalek = "=3.0.0"
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/omega_epistemic_immune_system`.
+
+[[test]]
+name = "activation_parity"
+path = "../tests/omega_epistemic_immune_system/activation_parity.rs"
+
+[[test]]
+name = "activation_independence_witness"
+path = "../tests/omega_epistemic_immune_system/activation_independence_witness.rs"
+
+[[test]]
+name = "pharmacy_search"
+path = "../tests/omega_epistemic_immune_system/pharmacy_search.rs"
+
+[[test]]
+name = "activation_use_case_parity"
+path = "../tests/omega_epistemic_immune_system/activation_use_case_parity.rs"
+
+[[test]]
+name = "admission_support"
+path = "../tests/omega_epistemic_immune_system/admission_support.rs"
+
+[[test]]
+name = "authenticated_custody"
+path = "../tests/omega_epistemic_immune_system/authenticated_custody.rs"
+
+[[test]]
+name = "host_checks_parity"
+path = "../tests/omega_epistemic_immune_system/host_checks_parity.rs"
+
+[[test]]
+name = "independence_parity"
+path = "../tests/omega_epistemic_immune_system/independence_parity.rs"
+
+[[test]]
+name = "legacy_state_fences"
+path = "../tests/omega_epistemic_immune_system/legacy_state_fences.rs"
+
+[[test]]
+name = "regulation_exact_boundaries"
+path = "../tests/omega_epistemic_immune_system/regulation_exact_boundaries.rs"
+
+[[test]]
+name = "signal_gate_parity"
+path = "../tests/omega_epistemic_immune_system/signal_gate_parity.rs"
+
+[[test]]
+name = "learning_regulation_composition"
+path = "../tests/omega_epistemic_immune_system/learning_regulation_composition.rs"
+
+[[test]]
+name = "authorization_envelope"
+path = "../tests/omega_epistemic_immune_system/authorization_envelope.rs"
+
+[[test]]
+name = "capability_registry"
+path = "../tests/omega_epistemic_immune_system/capability_registry.rs"
+
+[[bin]]
+name = "sign_capability_registry"
+path = "src/bin/sign_capability_registry.rs"
+
+[[test]]
+name = "registry_signing_cli"
+path = "../tests/omega_epistemic_immune_system/registry_signing_cli.rs"
+
+[[test]]
+name = "normalization_parity"
+path = "../tests/omega_epistemic_immune_system/normalization_parity.rs"
+
+[[test]]
+name = "support_falsifiers_parity"
+path = "../tests/omega_epistemic_immune_system/support_falsifiers_parity.rs"
+

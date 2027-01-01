@@ -1,0 +1,50 @@
+[package]
+autotests = false
+name = "omega_pipelines"
+version.workspace = true
+edition = "2021"
+description = "Composer for the Pi_S^# authority pipeline: o_K Kleisli composition over the refusal monad, the five-stage terminalizer, the GTLANF idempotent normalizer (ADR-107-001), and the omega_certifier_loop diagnostic improver (Sprint omega_certifier_loop, 2026-06-21)"
+authors = ["Anomalon Contributors"]
+license.workspace = true
+
+[dependencies]
+omega_policy = { path = "../omega_policy" }
+omega_types = { path = "../omega_types" }
+omega_homotopy_type_theory = { path = "../omega_homotopy_type_theory" }
+omega_functional = { path = "../omega_functional" }
+omega_wdp = { path = "../omega_wdp" }
+omega_certifiers = { path = "../omega_certifiers" }
+omega_epk = { path = "../omega_local_green_global_red_lggr" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+num-rational = "0.4"
+num-bigint = "0.4"
+num-traits = "0.2"
+blake3 = "1.5"
+thiserror = "2"
+
+[dev-dependencies]
+serde_yaml = "0.9"
+proptest = "1.5"
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/omega_pipelines`.
+
+[[test]]
+name = "coda_gtlanf_parity"
+path = "../tests/omega_pipelines/coda_gtlanf_parity.rs"
+
+[[test]]
+name = "exact_rewrite_scheduler"
+path = "../tests/omega_pipelines/exact_rewrite_scheduler.rs"
+
+[[test]]
+name = "finite_lambda_adapter"
+path = "../tests/omega_pipelines/finite_lambda_adapter.rs"
+
+[[test]]
+name = "loop_step_terminalize"
+path = "../tests/omega_pipelines/loop_step_terminalize.rs"
+
+[[test]]
+name = "omega_runtime"
+path = "../tests/omega_pipelines/omega_runtime.rs"

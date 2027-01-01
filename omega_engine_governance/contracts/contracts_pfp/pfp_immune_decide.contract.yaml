@@ -1,0 +1,66 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:pfp_immune:decide:v1.0.0
+title: Shared exact PFP immune decide
+kind: execution_contract
+status: active
+layer: 06_execution
+role: Pipeline
+descriptor:
+  authority_effect: none
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+  capabilities:
+    forbidden:
+    - CertificateSigning
+    - RuntimeMutation
+    required: []
+rust_binding:
+  crate: pfp_immune
+  module: lib
+  symbols:
+  - Outcome
+  - WireRational
+  - DecideInput
+  - DecideOutput
+  - handle_decide
+  - decide
+  required_tests:
+  - typed_and_json_decide_preserve_each_exact_disposition
+  - public_cli_runs_the_shared_decision_on_actual_input
+definition:
+  owner: pfp_immune
+  source: omega_engine/crates_rs/pfp_immune/src/lib.rs
+  scope: Existing exact two-signal decide owner shared by typed input, JSON and the CLI.
+  local_statuses:
+  - PASS
+  - DIAGNOSTIC_OR_NORMALIZE
+  - HOLD_OR_REPAIR
+  zero_denominator: Both danger and threshold denominators must be nonzero before BigRational construction.
+  non_role:
+  - This descriptor does not add a registered terminal or grant authorization.
+  - Naming a Rust binding is not required-test execution evidence.
+  - The remaining legacy main.rs file keeps its existing uncovered status.
+laws:
+- The typed and JSON entry points call the same decide owner.
+- Danger is present exactly when its rational score is strictly greater than its rational threshold.
+- No rule match and no host danger returns PASS.
+- A rule match without host danger returns DIAGNOSTIC_OR_NORMALIZE.
+- Host danger returns HOLD_OR_REPAIR, retaining the distinct two-signal disposition when a rule also matches.
+- A zero denominator returns the existing error before any rational construction.
+- Returned local statuses and errors have AuthorityEffect none.
+negative_tests:
+- The zero-denominator cases must retain their existing refusal.
+- A comparison rounded through binary floating point cannot discharge exact parity.
+- A local disposition cannot be interpreted as authorization.

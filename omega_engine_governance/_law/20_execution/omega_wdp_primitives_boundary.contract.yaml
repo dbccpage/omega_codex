@@ -1,0 +1,52 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_boundary:v1.0.0
+title: The twelfth sort — a **boundary with two sides**, the one admitted primitive
+  of the second blind derivation, carried ...
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/boundary.rs
+module: primitives::boundary
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::boundary
+  file: crates_rs/omega_wdp/src/primitives/boundary.rs
+symbols:
+- Reading
+- BRegime
+- BEvent
+- BError
+- genesis
+- n_marks
+- step
+- replay
+- reflect
+- rename_marks
+- serialize
+- permitted_images
+- canonical
+- automorphisms
+- marks_internally_separable
+- fixed_up_to_mark_renaming
+- side_profile
+- sides_collapsed
+- CensusRow
+- reflection_census
+- side_free_automorphisms
+owns:
+- reading
+- b_regime
+- b_event
+- b_error
+- genesis
+- n_marks
+- step
+- replay
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

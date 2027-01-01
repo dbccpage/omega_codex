@@ -1,0 +1,31 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_separability:v1.0.0
+title: 'Primitive — **internal separability**: two data are separable exactly when
+  their profiles differ.  Crate boundary: co...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/separability.rs
+module: primitives::separability
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::separability
+  file: crates_rs/omega_wdp/src/primitives/separability.rs
+symbols:
+- separable
+- witness
+- collapsed_pairs
+- satisfies
+owns:
+- separable
+- witness
+- collapsed_pairs
+- satisfies
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims
