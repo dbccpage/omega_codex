@@ -70,7 +70,7 @@ class TestClosure(unittest.TestCase):
 class TestAccounting(unittest.TestCase):
     def test_every_candidate_gets_an_outcome(self) -> None:
         candidates = [{"request_id": i, "left": "a", "right": "b"} for i in ("1", "2", "3")]
-        rows = [{"request_id": "1", "class": "unresolved", "attempts": [{}]},
+        rows = [{"request_id": "1", "class": "unresolved", "attempts": [{"status": "failed"}]},
                 {"request_id": "2", "class": "unresolved", "invalid_candidate": True}]
         result = build_batch.verification(candidates, rows)
         self.assertEqual((result["status"], result["checked"]), ("incomplete", 1))

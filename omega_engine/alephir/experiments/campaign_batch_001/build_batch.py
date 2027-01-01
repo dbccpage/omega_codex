@@ -170,7 +170,8 @@ def verification(candidates: list[dict], rows: list[dict]) -> dict:
     outcomes, unchecked = [], []
     for c in candidates:
         row = by_id.get(c["request_id"])
-        checked = bool(row) and not row.get("invalid_candidate") and bool(row.get("attempts"))
+        checked = bool(row) and not row.get("invalid_candidate") and any(
+            a.get("status") != "not-generated" for a in row.get("attempts") or [])
         outcomes.append({"request_id": c["request_id"], "left": c["left"], "right": c["right"],
                          "class": row["class"] if row else "no-row", "checked": checked,
                          "edge_promoted": bool(row and row.get("edge_promoted"))})
