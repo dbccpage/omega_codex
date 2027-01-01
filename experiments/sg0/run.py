@@ -248,9 +248,10 @@ def rebuild(packet, delta, ruling, gen, metrics):
     n = f"{gen + 1:03d}"
     demand = re.sub(r"^(\s*q\d+\s*:\s*)+", "", nse.clean(ruling["next_demand"]).strip())  # the host numbers demands
     user = (f"<<sg><{n}>><<m><0><1><3>><<q><{n}>>\nq{n}: {demand}\n"
-            f"EXECUTION: delta only, under UPDATE CONTRACT and HOST INTERFACE h1. Reuse ledger entries by ID. Parent demand q{gen:03d}; "
-            "its open parts are in UNRESOLVED OBLIGATIONS. Give a check for every w, o, op and ab row that a check can settle; "
-            "general claims need lean. To settle an open candidate, restate it with a lean check. 800 tokens + essential proof.\n")
+            f"EXECUTION: delta only, under UPDATE CONTRACT and HOST INTERFACE h1, h2. Reuse ledger entries by ID. Parent demand q{gen:03d}; "
+            "its open parts are in UNRESOLVED OBLIGATIONS. Put a check in every move that a check can settle; "
+            "general claims need lean. 800 tokens + essential proof.\n"
+            f"OPEN TARGETS: {', '.join(nse.open_targets(system)) or 'none'}\n{nse.REPLY_LINE}\n")
     new = nse.check_packet({"system_prompt": nse.clean(system), "user_prompt": user})
     nse.guard(packet["system_prompt"], new["system_prompt"])
     return new
@@ -264,7 +265,7 @@ def score(gen, packet, response, ruling, delta, receipts, counters, calls, verif
     levels = {}
     for e in fresh:
         levels[e["level"][:2]] = levels.get(e["level"][:2], 0) + 1
-    per = {k: {s: tally((k,), s) for s in ("admitted", "candidate", "unresolved", "rejected", "duplicate", "correction") if tally((k,), s)}
+    per = {k: {s: tally((k,), s) for s in ("admitted", "candidate", "unresolved", "rejected", "duplicate") if tally((k,), s)}
            for k in ("w", "o", "op", "ab")}
     derive, judge = calls
     added = sum(len("\n".join(delta[k]).encode()) for k in ("op", "ab", "w", "o", "a", "t", "eq", "cr", "u", "v"))
@@ -285,17 +286,18 @@ def score(gen, packet, response, ruling, delta, receipts, counters, calls, verif
         "repairs": {"format": len(derive) + len(judge) - 2, "ddc_exact_lawful": sum("lawful" == s.rsplit(": ", 1)[-1] for s in fixes),
                     "ddc_exact_refused": sum("refused" in s.rsplit(" | ", 1)[-1] for s in fixes)},
         "checks": {r: sum(x["result"] == r for x in [*receipts.values(), *counters.values()]) for r in ("pass", "fail", "error")},
+        "moves": {"played": sum(len(response[k]) for k in ("a", "w", "o", "op", "ab", "t", "u", "cr")), "refused": response["refused"]},
         "demand_preserved": ruling["demand_preserved"], "reject_all": ruling["reject_all"], "cumulative_usd": round(spent, 8),
     }
 
 
 def play_round(path: Path, packet: dict, caller: Caller, cfg) -> tuple[Path, dict, dict]:
     gen = nse.generation(packet)
-    response, text, derive = caller.typed(f"q{gen:03d}.derive", cfg.derive_model, packet["system_prompt"], packet["user_prompt"],
-                                          nse.parse_response)
+    response, _, derive = caller.typed(f"q{gen:03d}.derive", cfg.derive_model, packet["system_prompt"], packet["user_prompt"],
+                                       lambda t: nse.parse_moves(t, packet["system_prompt"]), True)
     known = nse.ledger_ids(packet["system_prompt"])
     ruling, _, judge = caller.typed(f"q{gen:03d}.adjudicate", cfg.adjudicate_model, woland.system_prompt(),
-                                    woland.user_prompt(packet, text), lambda t: woland.parse(t, response, known), True)
+                                    woland.user_prompt(packet, woland.render(response)), lambda t: woland.parse(t, response, known), True)
     start = time.perf_counter()
     receipts, counters = run_checks(response, ruling)
     seconds = time.perf_counter() - start
@@ -338,7 +340,7 @@ def open_state(cfg) -> tuple[Path, dict]:
     if later:
         path, packet = later[-1][1], nse.load(later[-1][1])
     if not nse.host_ready(packet["system_prompt"]):
-        ready = cfg.out / f"{path.stem}_h1.yaml"
+        ready = cfg.out / f"{path.stem}_h2.yaml"
         new = nse.add_host_blocks(packet)
         if ready.is_file():
             if nse.load(ready) != nse.check_packet({k: nse.clean(v) for k, v in new.items()}):
@@ -421,9 +423,8 @@ def reconstruct(cfg, caller, packet, block) -> dict:
     if target is None:
         return {"status": "nothing was acquired, so there is nothing to reconstruct"}
     gen = int(target["demand"][1:])
-    source = cfg.out / f"NSE0_SG{gen:03d}.yaml"
-    source = source if source.is_file() and nse.host_ready(nse.load(source)["system_prompt"]) else cfg.out / f"NSE0_SG{gen:03d}_h1.yaml"
-    then = nse.load(source)
+    source = next(p for p in (cfg.out / f"NSE0_SG{gen:03d}{end}.yaml" for end in ("_h2", "_h1", "")) if p.is_file())
+    then = nse.add_host_blocks(nse.load(source))  # both arms answer in the same format
     wanted = set(target["new_ids"])
     rows = [l.strip() for l in packet["system_prompt"].split("\n") if l.strip().split(" | ")[0] in wanted]
     receipts = [f"{i} | {json.dumps(r)}" for i, r in nse.json_rows(packet["system_prompt"], "VERIFICATION RECEIPTS:") if i.startswith(f"v{gen:03d}.")]
@@ -432,12 +433,14 @@ def reconstruct(cfg, caller, packet, block) -> dict:
     texts = {}
     for arm, system in (("independent", then["system_prompt"]), ("assisted", packet["system_prompt"])):
         try:
-            response, texts[arm], calls = caller.typed(f"recon.{arm}", cfg.recon_model, system, then["user_prompt"], nse.parse_response)
+            response, _, calls = caller.typed(f"recon.{arm}", cfg.recon_model, system, then["user_prompt"],
+                                              lambda t: nse.parse_moves(t, system), True)
         except Stop as e:
             if e.code != "MALFORMED":
                 raise
             out["arms"][arm] = {"status": "malformed", "detail": e.detail}
             continue
+        texts[arm] = woland.render(response)
         checks, _ = run_checks(response, None)
         out["arms"][arm] = {"status": "answered", "B": totals(calls), "seconds": sum(c["seconds"] for c in calls),
                             "checks": {k: {r: sum(c["kind"] == k and c["result"] == r for c in checks.values()) for r in ("pass", "fail", "error")}

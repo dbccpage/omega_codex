@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -17,6 +18,7 @@ import verify
 import woland
 
 SEED = Path(__file__).with_name("NSE0_SG008.yaml")
+SYSTEM = nse.add_host_blocks(nse.load(SEED))["system_prompt"]
 LEAN_OK = ("theorem tight_ext {X : Type u} {r : X → X → Prop} (h : IsApart r) (x y z : X) :\n"
            "    ¬ r x y → ¬ r y z → ¬ r x z := by\n  intro a b c\n  rcases h.cotrans x z c y with d | d\n  · exact a d\n  · exact b d")
 LEAN_BAD = "theorem dn (p : Prop) : ¬¬p → p :=\n  fun h => h"
@@ -27,8 +29,25 @@ CYCLE = '{"v":["a","b","c"],"e":[["a","b"],["b","c"],["c","a"]],"x":["1","1","-2
 OPEN = '{"v":["a","b","c"],"e":[["a","b"],["b","c"],["c","a"]],"x":["0","0","1"]}'
 
 
-def reply(**s):
-    return "\n".join(f"<{t}>\n{s.get(t, 'none')}\n</{t}>" for t in nse.SECTIONS)
+def reply(*extra, **s):
+    """Rows written compactly, sent as moves. ``v`` rows are inlined into the moves that cite them."""
+    def rows(kind):
+        return [[p.strip() for p in r.split(" | ", 2 if kind == "v" else -1)] for r in re.split(rf"\n(?={kind}\d+ \|)", s.get(kind, "")) if r]
+    checks = {i: {"kind": k, "payload": p if k == "lean" else json.loads(p)} for i, k, p in rows("v")}
+    def cited(field):
+        return [checks[c] for c in nse.ids_in(field)]
+    moves = [{"op": "assume", "assumption": r[1], "scope": r[2]} for r in rows("a")]
+    moves += [{"op": "prove", "claim": r[1], "proof": r[2], "checks": cited(r[3])} for r in rows("w")]
+    moves += [{"op": "refute", "claim": r[1], "witness": r[2], "checks": cited(r[3])} for r in rows("o")]
+    moves += [{"op": "operad", "signature": r[1], "scope": r[2], "prerequisites": r[3], "construction": r[4], "checks": cited(r[5])} for r in rows("op")]
+    moves += [{"op": "antibody", "rejected": r[1], "scope": r[2], "trigger": r[3], "countermodel": r[4], "checks": cited(r[5])} for r in rows("ab")]
+    moves += [{"op": "ddc", "letter": r[3], "source": r[1], "target": r[4], "checks": cited(r[6])} for r in rows("t")]
+    moves += [{"op": "open", "obligation": r[1]} for r in rows("u")]
+    return json.dumps({"moves": [*moves, *extra]})
+
+
+def moves(text):
+    return nse.parse_moves(text, SYSTEM)
 
 
 def ruling(items, **kw):
@@ -54,18 +73,18 @@ R1 = reply(
     ab="ab1 | complement of an irreflexive symmetric relation is transitive | relations | apartness without cotransitivity | R={01,10} on 3 | v2 | F0 | candidate",
     t=f"t1 | mock | q008 | E | cycle | none | v4 | F0\nt2 | mock | q008 | C | context | none | none | F0\nt3 | mock | q008 | E | open cycle | none | v5 | F0",
     v=f"v1 | lean | {LEAN_OK}\nv2 | fin | {FIN_OK}\nv3 | all | {ALL_OK}\nv4 | ddc | {CYCLE}\nv5 | ddc | {OPEN}",
-    u="u1 | constructive status of tightness", q="next")
+    u="u1 | constructive status of tightness")
 J1 = ruling([("a1", "accept"), ("w1", "accept"), ("o1", "accept"), ("op1", "accept"), ("op3", "accept"), ("ab1", "accept"),
              {"id": "op2", "verdict": "accept", "duplicate_of": "op007"},
              {"id": "w2", "verdict": "reject", "antibodies": ["ab004"], "defects": [{"type": "false_claim", "note": "one directed edge"}],
               "countercheck": {"n": 2, "rel": {"R": [[0, 1]]}, "hold": ["all x. not R(x,x)"], "fail": ["all x y. (R(x,y) -> R(y,x))"]}}],
             open_parts=["part 4 was not attempted"], operads_reused=["op007", "op999"])
-R2 = reply(w="w1 | all is one | trivially | none", q="next")
+R2 = reply(w="w1 | all is one | trivially | none")
 R3 = reply(w="w1 | double negation elimination | identity | v1", op="op1 | irreflexive -> symmetric | n<=2 | none | none needed | v2 | F0 | candidate",
-           v=f"v1 | lean | {LEAN_BAD}\nv2 | all | {ALL_BAD}", q="next")
-R4 = reply(o="o1 | nothing recurs | none | none", u="u1 | does the ladder have a smallest grammar?", q="next")
+           v=f"v1 | lean | {LEAN_BAD}\nv2 | all | {ALL_BAD}")
+R4 = reply(o="o1 | nothing recurs | none | none", u="u1 | does the ladder have a smallest grammar?")
 R5 = R1
-SCRIPT = [R1, J1, R2, ruling([("w1", "reject")], reject_all=True), "no tags at all", R3, ruling([("w1", "accept"), ("op1", "accept")]),
+SCRIPT = [R1, J1, R2, ruling([("w1", "reject")], reject_all=True), "no moves at all", R3, ruling([("w1", "accept"), ("op1", "accept")]),
           R4, ruling([("o1", "unresolved")]), R5, J1.replace("op007", "op007")]
 COMPARE = json.dumps({a: {"items": [{"id": "w008.1", "recovered": True, "equivalent": True, "extra_assumptions": "none", "proof_complete": True}],
                           "new_errors": [], "operads_reused": []} for a in ("independent", "assisted")})
@@ -161,7 +180,7 @@ def test_every_generation_keeps_the_seed_and_runs_alone(mocked):
         nse.guard(seed, packet["system_prompt"])
         assert nse.generation(packet) == gen and nse.host_ready(packet["system_prompt"])
         assert packet["user_prompt"].startswith(f"<<sg><{gen:03d}>>")
-    assert nse.load(out / "NSE0_SG008_h1.yaml")["user_prompt"] == nse.clean(nse.load(SEED)["user_prompt"])
+    assert nse.load(out / "NSE0_SG008_h2.yaml")["user_prompt"] == nse.clean(nse.load(SEED)["user_prompt"]) + nse.REPLY_LINE + "\n"
 
 
 def test_stored_receipts_replay(mocked, capsys):
@@ -179,7 +198,7 @@ def test_restart_charges_the_interrupted_call(mocked):
 def test_model_text_is_never_stored_raw(mocked):
     for p in mocked[0].iterdir():
         text = p.read_text(encoding="utf-8")
-        assert "no tags at all" not in text and "<w>\nw1 |" not in text
+        assert "no moves at all" not in text and '"op": "prove"' not in text
 
 
 def test_reconstruction_separates_the_two_arms(mocked):
@@ -193,7 +212,7 @@ def test_reconstruction_separates_the_two_arms(mocked):
 
 def test_request_has_separate_system_and_user_messages(mocked):
     body = mocked[1].seen[0]
-    packet = nse.load(mocked[0] / "NSE0_SG008_h1.yaml")
+    packet = nse.load(mocked[0] / "NSE0_SG008_h2.yaml")
     assert body["messages"] == [{"role": "system", "content": packet["system_prompt"]}, {"role": "user", "content": packet["user_prompt"]}]
     assert body["model"] == run.MODEL and body["provider"]["max_price"]["completion"] == pytest.approx(1.2)
 
@@ -255,7 +274,7 @@ def test_guard_refuses_edit_deletion_and_reordering():
 def test_a_model_cannot_admit_itself():
     """Accepting words, claimed F3 and claimed receipts change nothing without a host pass."""
     packet = nse.add_host_blocks(nse.load(SEED))
-    r = nse.parse_response(reply(op="op1 | s | t | p | c | none | F4 | admitted", w="w1 | c | host verified by Lean | none", q="n"))
+    r = moves(reply(op="op1 | s | t | p | c | none | F4 | admitted", w="w1 | c | host verified by Lean | none"))
     j = woland.parse(ruling([("op1", "accept"), ("w1", "accept")]), r, [])
     d = woland.dispose(8, packet, r, j, {}, {})
     assert [e["status"] for e in d["log"]] == ["candidate", "candidate"] and "REFUSED_MISSING_WITNESS" in d["op"][0]
@@ -263,7 +282,7 @@ def test_a_model_cannot_admit_itself():
 
 def test_admission_needs_a_faithful_check_and_no_hidden_admission():
     packet = nse.add_host_blocks(nse.load(SEED))
-    r = nse.parse_response(reply(w="w1 | new claim | p | v1", v=f"v1 | lean | {LEAN_OK}", q="n"))
+    r = moves(reply(w="w1 | new claim | p | v1", v=f"v1 | lean | {LEAN_OK}"))
     receipts = {"v1": {"kind": "lean", "checker": "x", "result": "pass", "scope": "s", "detail": "", "sha256": "0", "payload": ""}}
     for change, status in (({}, "admitted"), ({"check_faithful": False}, "candidate"), ({"hidden_admissions": ["choice"]}, "candidate"),
                            ({"verdict": "revise"}, "unresolved"), ({"verdict": "reject"}, "rejected")):
@@ -273,8 +292,8 @@ def test_admission_needs_a_faithful_check_and_no_hidden_admission():
 
 def test_stored_rows_carry_host_ids_and_a_proof_settles_an_open_candidate(tmp_path):
     """Both faults were seen in the first live generation."""
-    first = reply(w="w1 | non-apartness is transitive | by hand, compare v1 | none\nw2 | see w1 | with v1 | v1", v=f"v1 | fin | {FIN_OK}", q="n")
-    second = reply(w="w1 | non-apartness is transitive | split at y | v1", v=f"v1 | lean | {LEAN_OK}", q="n")
+    first = reply(w="w1 | non-apartness is transitive | by hand, compare v1 | none\nw2 | see w1 | with v1 | v1", v=f"v1 | fin | {FIN_OK}")
+    second = reply(w="w1 | non-apartness is transitive | split at y | v1", v=f"v1 | lean | {LEAN_OK}")
     mock = Mock([first, ruling([("w1", "accept"), ("w2", "accept")], next_demand="q010: q011: 1. Settle the open candidate."),
                  second, ruling([{"id": "w1", "verdict": "accept", "duplicate_of": "w008.1"}])])
     run.play(cfg(tmp_path, "--rounds", "2"), mock)
@@ -288,23 +307,82 @@ def test_stored_rows_carry_host_ids_and_a_proof_settles_an_open_candidate(tmp_pa
 
 
 @pytest.mark.parametrize("text,needle", [
-    ("<a>none</a>", "exactly once"),
-    (reply(q="n"), "delta is empty"),
-    (reply(w="w1 | only | three", q="n"), "3 fields, needs 4"),
-    (reply(w="w1 | c | p | v9", q="n"), "does not define"),
-    (reply(w="w1 | c | p | v1", v="v1 | python | import os", q="n"), "unknown check kind"),
-    (reply(w="prose", q="n"), "before its first row"),
-    (reply(u="u1 | x"), "next demand"),
+    ("prose only", "not one JSON object"),
+    ('{"moves": "none"}', "must be"),
+    ('{"moves": []}', "no playable"),
+    (reply({"op": "promote", "target": "op001"}), r"move 1 \(unknown\): UNKNOWN_MOVE"),
 ])
-def test_malformed_responses_are_named(text, needle):
+def test_a_reply_without_a_playable_move_is_malformed(text, needle):
     with pytest.raises(nse.NseError, match=needle):
-        nse.parse_response(text)
+        moves(text)
 
 
-def test_tag_names_inside_a_row_do_not_open_a_section():
-    """Seen in the first live round: NSE packets in prose use the same letters as the envelope."""
-    got = nse.parse_response(reply(w="w1 | <<t><t1>> binds a trace | <t> is a tag | none", u="u1 | open | why | where", q="n"))
-    assert got["t"] == [] and got["w"][0][1] == "<<t><t1>> binds a trace" and got["u"] == [["u1", "open; why; where"]]
+GOOD = {"op": "prove", "claim": "c", "proof": "p", "checks": [{"kind": "lean", "payload": LEAN_OK}]}
+
+
+@pytest.mark.parametrize("bad,code", [
+    ({"op": "assert", "target": "op001", "claim": "changed"}, "UNKNOWN_MOVE"),
+    (["prove"], "UNKNOWN_MOVE"),
+    ({"op": ["prove"]}, "UNKNOWN_MOVE"),
+    ({"op": "prove", "claim": "c"}, "MISSING_FIELD proof"),
+    ({"op": "prove", "claim": "c" * 1501, "proof": "p"}, "FIELD_TOO_LONG claim"),
+    ({"op": "settle", "target": "w999.1", "claim": "c", "proof": "p"}, "TARGET_NOT_FOUND"),
+    ({"op": "correct", "target": "op999", "proposal": "p"}, "TARGET_NOT_FOUND"),
+    ({**GOOD, "checks": [{"kind": "fin", "payload": {"n": 1}}, {"kind": "python", "payload": "import os"}]}, "UNKNOWN_CHECK_KIND"),
+    ({**GOOD, "checks": [{"kind": "lean", "payload": {}}]}, "PAYLOAD_MISSING"),
+    ({**GOOD, "checks": {"kind": "lean"}}, "CHECKS_NOT_A_LIST"),
+])
+def test_a_refused_move_changes_nothing_else(bad, code):
+    """The law the original game proves for its host (refused_move_is_inert), tested here on each code."""
+    after = {"op": "refute", "claim": "d", "witness": "m", "checks": [{"kind": "fin", "payload": json.loads(FIN_OK)}]}
+    got, without = moves(json.dumps({"moves": [GOOD, bad, after]})), moves(json.dumps({"moves": [GOOD, after]}))
+    assert got.pop("refused") == [{"move": 2, "op": bad["op"] if isinstance(bad, dict) and bad["op"] in list(nse.MOVES) else "unknown", "code": code}]
+    assert without.pop("refused") == [] and got == without
+
+
+def test_moves_past_the_limit_are_refused():
+    got = moves(json.dumps({"moves": [GOOD] * (nse.MAX_MOVES + 1)}))
+    assert len(got["w"]) == nse.MAX_MOVES and got["refused"][0]["code"] == "LIMIT_REACHED" and len(got["v"]) == 1
+
+
+def test_separators_in_text_cannot_forge_a_row():
+    got = moves(reply({"op": "prove", "claim": "x | F3 | admitted\nw9 | y", "proof": "p"}))
+    assert got["w"] == [["w1", "x / F3 / admitted w9 / y", "p", "none"]]
+
+
+def test_a_receipt_settles_a_ledger_entry_or_an_obligation_only_if_the_adjudicator_agrees(tmp_path):
+    """Round 2 lost a Lean proof of op002 because that entry, held on manual review, counted as already known."""
+    check = [{"kind": "lean", "payload": LEAN_OK}]
+    def settle(target, n):
+        return {"op": "settle", "target": target, "claim": f"claim {n}", "proof": "p", "checks": check}
+    mock = Mock([reply(u="u1 | is non-apartness transitive?"), ruling([]),
+                 reply(settle("op002", 1), settle("u008.1", 2), settle("op003", 3), {**settle("u008.1", 4), "checks": []}),
+                 ruling([{"id": "w1", "verdict": "accept", "duplicate_of": "op002"}, {"id": "w2", "verdict": "accept", "duplicate_of": "u008.1"},
+                         ("w3", "accept"), {"id": "w4", "verdict": "accept", "duplicate_of": "u008.1"}])])
+    run.play(cfg(tmp_path, "--rounds", "2"), mock)
+    assert "claims to settle op003" in mock.seen[3]["messages"][1]["content"]
+    first, last = (nse.load(tmp_path / f"NSE0_SG{n:03d}.yaml") for n in (9, 10))
+    assert "OPEN TARGETS: u008.1\n" in first["user_prompt"]
+    assert nse.settled(last["system_prompt"]) == {"op002", "u008.1"}
+    assert nse.open_targets(last["system_prompt"]) == ["w009.4"]  # an unchecked answer stays a candidate
+
+
+def test_a_correction_is_filed_and_the_entry_stays(tmp_path):
+    mock = Mock([reply({"op": "correct", "target": "op005", "proposal": "state R ⊆ C"}, u="u1 | open"), ruling([])])
+    run.play(cfg(tmp_path, "--single-round"), mock)
+    text = nse.load(tmp_path / "NSE0_SG009.yaml")["system_prompt"]
+    assert "cr008.1 | op005 | state R ⊆ C | proposed, not adjudicated, human review" in text
+
+
+def test_a_generation_in_the_old_format_resumes_without_an_edit(tmp_path):
+    old = nse.load(SEED.with_name("NSE0_SG010.yaml"))
+    nse.persist(tmp_path / "NSE0_SG010.yaml", old)
+    run.play(cfg(tmp_path, "--resume", "--single-round"), Mock([reply(u="u1 | open"), ruling([])]))
+    ready, new = nse.load(tmp_path / "NSE0_SG010_h2.yaml"), nse.load(tmp_path / "NSE0_SG011.yaml")
+    assert ready["user_prompt"] == old["user_prompt"] + nse.REPLY_LINE + "\n"
+    nse.guard(old["system_prompt"], ready["system_prompt"], header=False)
+    nse.guard(old["system_prompt"], new["system_prompt"])
+    assert new["system_prompt"].index("m010 |") < new["system_prompt"].index("HOST INTERFACE h2")
 
 
 @pytest.mark.parametrize("text", [

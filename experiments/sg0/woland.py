@@ -38,9 +38,12 @@ Method, Koroviev: {_excerpt("koroviev", "### Executable Techniques", "---")}
 
 You receive the PROMPT a model was given and its RESPONSE. Attack the response. You may reject all of it.
 You are not a proof oracle: accept only what you re-derived yourself step by step; say unresolved when you cannot.
-For every row in <w>, <o>, <op>, <ab>, <a>: look for {", ".join(FUNCTIONS)}.
+The RESPONSE lists the moves the host could play, one row each: id | fields | check ids. w=result, o=countermodel, op=operad, ab=antibody,
+a=assumption, u=obligation, t=DDC move, v=check. The host wrote the ids and the check references, so do not count them as defects.
+For every w, o, op, ab and a row: look for {", ".join(FUNCTIONS)}.
 Compare each row with the ledger in PROMPT. Restating an existing entry is a duplicate, however it is worded.
-If the entry it restates is only a candidate or unresolved, still set duplicate_of: a passing lean proof then settles that entry.
+If the entry it restates is a candidate, unresolved, or has no receipt, still set duplicate_of: a passing check then settles that entry.
+A row marked "claims to settle X" settles X only if you set duplicate_of to X. Do so only when the row states X in full, or answers obligation X in full.
 Judge whether each cited check formalizes its row (check_faithful). A check of something weaker, trivial or different is not faithful.
 An antibody in the ledger that matches marks a candidate defect only; name it and say why its scope applies.
 When you think a claim is false, give one finite countercheck of kind fin in the format of HOST INTERFACE h1. The host runs it.
@@ -54,7 +57,17 @@ Return one JSON object and nothing else:
    "hidden_admissions": ["..."], "duplicate_of": null, "antibodies": [], "check_faithful": true, "countercheck": null}}],
  "demand_preserved": true, "demand_note": "...", "open_parts": ["..."], "operads_reused": ["op001"],
  "reusable_constructions": ["..."], "reusable_rejections": ["..."], "next_demand": "..."}}
-items must cover every row id of <a>, <w>, <o>, <op>, <ab> exactly once. Notes at most 300 characters each."""
+items must cover every a, w, o, op and ab row id exactly once. Notes at most 300 characters each."""
+
+
+def render(response: dict) -> str:
+    """The played moves as rows. Refused moves are left out: they changed nothing."""
+    out = []
+    for kind in ("a", "w", "o", "op", "ab", "u", "t", "v"):
+        for row in response[kind]:
+            claims = f" | claims to settle {response['targets'][row[0]]}" if row[0] in response["targets"] else ""
+            out.append(" | ".join(row[:6] if kind in ("op", "ab") else row) + claims)
+    return "\n".join(out)
 
 
 def user_prompt(packet: dict, response: str) -> str:
@@ -140,7 +153,10 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
     d = {k: [] for k in ("op", "ab", "w", "o", "a", "t", "eq", "cr", "u", "v", "log")}
     vid = {ref: f"v{tag}.{n}" for n, ref in enumerate(receipts, 1)}
     cid = {item: f"v{tag}.c{n}" for n, item in enumerate(counters, 1)}
-    status_of, rename = nse.row_status(system), dict(vid)
+    done = nse.settled(system)
+    # An entry can be settled while it is open, or while it stands on manual review with no receipt.
+    unsettled = {i for i in nse.entry_ids(system) if nse.row_status(system).get(i) not in ("admitted", "rejected")} - done
+    rename = dict(vid)
     used, count = set(), {}
 
     def globalize(field):
@@ -171,13 +187,14 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                     artifact_id=lid, locus_id=demand_id, problem_family="symbol game", primitive_difference_proposal=row[1],
                     carrier_proposal=row[1], zero_rel_proposal="", observer_proposal="sg0/verify.py", witness_available=witness)))
             strong = [m for m in mine if m["result"] == "pass" and m["kind"] in (("lean", "fin") if kind in ("o", "ab") else ("lean",))]
-            settles = rule["duplicate_of"] if status_of.get(rule["duplicate_of"]) in ("candidate", "unresolved") and strong else None
-            dup = (not settles and rule["duplicate_of"]) or (known_body(row, kind, body) and "exact ledger text")
+            same = rule["duplicate_of"]
+            settles = same if same in unsettled and strong else None
+            if same and not settles and same.startswith("u"):
+                same = None  # an obligation is a question, so an unfinished answer to it is not a copy of it
+            dup = (not settles and same) or (known_body(row, kind, body) and "exact ledger text")
             if not dup and mine and all(m["sha256"] in old_shas for m in mine):
                 dup = old_shas[mine[0]["sha256"]] + " (same checks)"
-            if lid in known:
-                status, why = "correction", "proposed change to an existing entry"
-            elif dup:
+            if dup:
                 status, why = "duplicate", str(dup)
             elif ruling["reject_all"] or rule["verdict"] == "reject":
                 status, why = "rejected", notes or ruling["reason"][:400] or "adjudicator"
@@ -198,10 +215,7 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                 level += "+F3[" + "; ".join(sorted({m["scope"] for m in mine if m["result"] == "pass"})) + "]"
             shown = [vid[r] for r in refs] + ([cid[lid]] if counter else [])
             rcpt = ",".join(shown) or "none"
-            if status == "correction":
-                d["cr"].append(f"{number('cr')} | {lid} | {' ; '.join(row[1:5])} | proposed, {rule['verdict']} by adjudicator, human review")
-                target = d["cr"][-1].split(" | ")[0]
-            elif status == "duplicate":
+            if status == "duplicate":
                 d["eq"].append(f"{number('eq')} | {row[1][:200]} | {why} | {'host text or digest match' if not rule['duplicate_of'] else 'adjudicator-judged'}")
                 target = d["eq"][-1].split(" | ")[0]
             else:
@@ -240,6 +254,8 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                       "no rational cochain supplied" if not refs else "h1 supplies one carrier; this letter needs another state")
             d["t"].append(" | ".join([number("t"), row[1], demand_id, letter, row[4], row[5], "none", f"F0 untyped, not accepted: {reason}"]))
 
+    for _, target, proposal in response["cr"]:
+        d["cr"].append(f"{number('cr')} | {target} | {proposal} | proposed, not adjudicated, human review")
     for row in response["a"]:
         rule = ruled[row[0]]
         d["a"].append(f"{number('a')} | {row[1]} | {row[2]} | supplied, {rule['verdict']} by adjudicator")
