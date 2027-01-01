@@ -926,7 +926,7 @@ turn the model into an empirical certification procedure.
 #### 4.1 Pairwise intersection is not a global repair
 
 The opened owner of pairwise-versus-global obstruction is
-`experiments/ana_000_to_cog_war_asi/lean4/PairwiseGlobalObstruction.lean`.
+`experiments/002_cognitive_warfare_and_asi/lean4/PairwiseGlobalObstruction.lean`.
 Its theorems `pairs_satisfiable`, `singleton_projections_full`, and
 `no_global_assignment` concern Boolean constraints \(a=b\), \(b=c\), and
 \(c\neq a\): each pair has a satisfying assignment, and no assignment

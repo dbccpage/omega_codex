@@ -561,3 +561,193 @@ Before (owed list): "remains a conditional conjecture, and the Lean modules its 
 | C-5(4) version map | STILL OPEN. The merged paper lists the part versions (Q 3.1.1, CS 1.2, CS-Q 3.0.1) in one table. That records them; it does not check that they are compatible. |
 
 II-6(b), II-10 D8(d), W-1, W-2 and W-3 are not affected.
+
+---
+
+## Pass IV — the LGGR papers (ANA-090 through ANA-098, merged as atlas/ANA-090-LGGR) — 2027-01-01
+
+**Revision checked:** `cfd7a26fcd4b3867f1334e9eefdf41f464832a76` (main at the start of the pass; the LGGR, CODA, foundation and Aleph trees are identical at `3357147e695b6b11069b28c0ab037ae223048be0`, the head when the pass was commissioned). The nine LGGR volumes were merged into `atlas/ANA-090-LGGR` on 2027-01-01 (the CODA merge note above records the renumbering). The package was read at that path. `fm/lean/Aleph` was read as cited evidence and not modified.
+
+**What pass IV was asked.** Run the LGGR pass in full: census the merged package per volume; read all nine volumes (paper, ledger, change log); inspect the implementations behind every claim carried, at Lean declaration level and Python test level; write bounded foundation rows L1–L9 in the papers' own status vocabularies; disposition the ten open CODA debts where LGGR evidence bears on them and carry the rest forward verbatim as STILL OPEN; correct demonstrated errors in the LGGR papers minimally, with dated change-log entries; and replace the handoff prompt. A separate, unapproved pass proposes renaming `atlas/ANA-090-LGGR` to `ANA-012-LGGR` and `atlas/ANA-100-CODA` to `ANA-013-CODA`; it has made no edits, and this pass used the current names. If that rename lands later, the L1–L9 links and this section's paths will need re-pointing.
+
+### Census (Task 2.1), at the revision checked
+
+`atlas/ANA-090-LGGR` holds 176 files: `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, two empty reference-map files (`paper_lean_reference_map.yaml` and `paper_rust_reference_map.yaml`, 0 bytes each), `docs/lean_claim_map.md`, `lean4/` (22 files) and `code/` (148 files). The package's own `code/code_inventory.json` records `file_count: 165` and covers `code/` plus `lean4/` only; the difference from 176 is the three top-level documents, the two empty maps, the docs file and the inventory itself. Recorded as a scoping discrepancy, not corrected (O-IV-11).
+
+| Volume | Atlas ID | Paper version | Ledger version | Principal implementations |
+|---|---|---|---|---|
+| I | ANA-090 | 1.2.5 (2026-10-15) | 1.2.5 | Lean `EvaluatedPathKernels`, `Contingency`, `NumberedClaims`; Python `epk_core.py` |
+| II | ANA-091 | 1.3.2 (2026-10-15) | 1.3.2 | Lean `JointCarriers`; Python `organizational_gluing_core.py` |
+| III | ANA-092 | 1.5.3 (2026-10-15) | 1.5.3 | Lean `DescentAndTransport`, `PhoneFixtures`; Python `epk_gtla_overlay_core.py`, `byte_order_transport.py` |
+| IV | ANA-093 | 0.2.0 (2026-10-15; repair 2026-12-15) | 0.2.0 | Lean `FiniteStages`; Python `lggr_iv_core.py` |
+| V | ANA-094 | 1.3.2 (2026-10-15) | 1.3.2 | Lean `ObserverVisibility`, `RationalProjections`; Python `lgr_replay.py` and the `code_*.py` numerical harness |
+| VI | ANA-095 | 0.1.1 (2026-10-15) | 0.1.1 | Lean `GramProbes`, `MathlibBridge`; Python `lggr_vi_core.py` |
+| VII | ANA-096 | 0.1.0 (2026-10-23) | 0.1.0 | Lean `FiberBounds`; Python `lggr_vii_core.py` |
+| VIII | ANA-097 | 0.1.0 (2026-10-24) | 0.1.0 | Lean `Streaming`; Python `lggr_viii_core.py` |
+| IX | ANA-098 | none (Paper ID ANA-098-LGGR-IX; editorial deposit 2026-12-15) | none | Lean `ChordSquare`, `CheckChordSquare`; Rust `code/rust/chord_square_census.rs` |
+
+Paper and ledger versions agree in every volume that carries both. Volume I's DOI (10.5281/zenodo.22881911) records v1.2.4 while the text is v1.2.5 — the paper states this itself; it is not an error found by this pass. Volume III's change log records that its frozen PDF remains at v1.5.2 bytes; the PDF is not in the merged package (below).
+
+**Toolchain.** One Lean package, `lean4/lean-toolchain` = `leanprover/lean4:v4.35.0`, Mathlib pinned at `v4.35.0` in `lean4/lakefile.toml`. There are no per-volume pins; the volumes' historical per-package pins (4.10.0 for the chord-square development, 4.33.0 for Volume VII) survive only as statements inside the texts.
+
+**Deposit verifier.** There is none to run. The merged package contains no `MANIFEST.sha256`, no `SHA256SUMS`, no `zenodo_metadata.json`, no PDF, no TeX, and no `verify_deposit.py`. The Volume V deposit tooling (`verify_deposit.py`, `scripts/`) and Volume VIII's `receipts/` folder did not survive the merge into the atlas package. This is demonstrated by the test failures below, not inferred: four test files import or load the missing verifier and error at collection, one test expects `scripts/build_deposit_zip.py`, and four Volume VIII tests fail on the missing receipt file. Nothing was regenerated; frozen deposits stay frozen, and there is nothing here to regenerate them from.
+
+**The ANA-098 spine-link question.** The pass was commissioned on the census observation that ANA-098's spine links pointed at `../ANA-005-LGGR/`, a package that does not exist under that name. At the revision checked, in the merged package, that defect does not exist in that form: Volume IX contains no relative `../ANA-005-LGGR/` links. Its ANA-005 references are absolute GitHub URLs pinned at `5eb6fab6adefea30ec142e2a336baf157911a226`, which resolve at their pin, and its working links into the current tree are relative links to `../../fm/lean/Aleph/…` and `../../dag/derivations/…`, whose targets this pass verified to exist (DER-338, DER-339, DER-340 and DER-342 all present). The premise was accurate for the pre-merge package and is stale after the merge; it is recorded here plainly rather than repaired, because there is nothing in the merged package to repair. A real residue remains: the pinned URLs name Aleph files under path numbers (`0.0.0.0.1.Relation`, `0.0.0.0.3.Obstruction`, `0.0.0.0.4.Refinement`, `0.1.3.2.0.ContextualRepair`) that have since been renumbered on the current tree (now `0.0.0.0.2.Relation`, `0.0.0.0.4.FiberObstruction`, `0.0.0.0.5.Refinement`, `0.2.5.0.15.ContextualRepair`). The pins still resolve; re-pointing them is the author's call (O-IV-12).
+
+### Evidence obtained in this pass
+
+All runs are this pass's own. Nothing below is inherited from a stored receipt.
+
+| Check | Environment | Result |
+|---|---|---|
+| `lake build` of the core-only LGGR modules (Report, ResidualQuotient, Contingency, ChordSquare, EvaluatedPathKernels, FiberBounds, FiniteStages, GramProbes, JointCarriers, NumberedClaims, PhoneFixtures, RationalProjections, Streaming, CheckChordSquare, DescentAndTransport) | Lean `leanprover/lean4:v4.35.0`, package pin | Completed successfully, 16 jobs. No `sorry`/`admit` occurs in the package's Lean sources outside doc comments (grep, this pass). |
+| `tests/test_lean_claims.py` (builds `LGGR.DescentAndTransport`, `#check`s every documented `LGGR3.*` handle with `-DwarningAsError=true`) | Lean 4.35.0 via the test itself; augmented Python (below) | 2 passed. |
+| Chord-square replay: `rustc --edition=2021 -D warnings code/rust/chord_square_census.rs`, run; `lake env lean --run LGGR/CheckChordSquare.lean`; diff of the two row files | rustc from `~/.cargo/bin`; Lean 4.35.0 | Rust printed repair census `[256, 512, 120, 136]` and hidden-chord pairs `[144, 248, 104, 16]`, matching DER-342's record; Lean rows and Rust rows byte-identical, 1,024 rows. |
+| Full Python suite, `code/python/tests` (27 files) | **Augmented**: Python 3.12.3, pytest 9.2.0, sympy 1.14.0, numpy 2.6.0, scipy 1.18.1, matplotlib 3.11.2 (disposable venv) | 425 passed, 10 failed, 4 files errored at collection, 49 subtests passed. Failures are itemized below; none is a mathematical failure. |
+| `lgr_replay.py` and `tests/test_lgr_replay.py` under the system interpreter (stdlib only) | **Pristine**: system Python 3.12.3, no pytest | Replay receipt line reproduces the paper's values (`I=6`, `phi=2`, coupled forced); 18 tests, OK. |
+| Aleph declarations cited by LGGR, checked at source | Text inspection at the revision checked | `intThread_injective` (line 185), `not_isIntegerThread_thirdThread` (217), `dyadic_nonattainment` (247) in `1.2.0.0.17.DyadicThreadTopologyPrices.lean`; `pairs_satisfiable` (12), `singleton_projections_full` (18), `no_global_assignment` (28) in `0.4.1.13.9.PairwiseGlobalObstruction.lean`; `least_distinguishing_not_cheapest` (415) in `0.6.4.0.1.PricedRefinement.lean`; `universal_zero_defect_factors` (203), `singleton_factors_despite_defect` (209) in `1.1.0.0.21.EvaluatorGluingDefect.lean`; the same three pairwise theorems at lines 14, 20, 30 of `experiments/002_cognitive_warfare_and_asi/lean4/PairwiseGlobalObstruction.lean`. Proofs were not read; presence and statement location only. |
+| `lake build LGGR.ObserverVisibility LGGR.MathlibBridge` and `LGGR.Audit` | Lean 4.35.0, Mathlib v4.35.0 | **Not completed in this pass.** `lake exe cache get` for the twenty Mathlib modules the README lists downloaded 897 of 2,238 cache files before the run's approval timed out and the run was stopped; lake then compiled Mathlib modules from source across three further windows (the last interrupted by a service restart and resumed from the banked oleans), reaching job 1066 of 1090 in the build graph — the Analysis capstones and the three LGGR targets themselves still unbuilt when the pass closed the attempt rather than loop. The modules' stored claims, and the README's stored audit claim (1,373 theorem declarations; axioms within `propext`, `Quot.sound`, `Classical.choice`), are therefore **UNVERIFIED** by this pass. Settling check: complete `lake exe cache get`, then `lake build LGGR` in `atlas/ANA-090-LGGR/lean4` (O-IV-2). |
+
+Python failures, verbatim, all in the augmented run. Collection errors (4 files, all `ModuleNotFoundError: No module named 'verify_deposit'`, except the last, which loads the missing file directly): `tests/test_cli.py`, `tests/test_release_contract.py`, `tests/test_release_contracts.py`, `tests/test_release_verification.py`. Failures (10): `tests/test_archive_prefix.py::test_archive_prefix_is_publication_id` (`FileNotFoundError: …/atlas/ANA-090-LGGR/scripts/build_deposit_zip.py`); `tests/test_epk_core.py::TestFigureGeneration::test_generate_figures_runs`, `::test_generate_figures_default_output`, `::test_generate_figures_module_entrypoint_accepts_output_dir` (`ImportError: cannot import name 'generate_all_figures' from 'generate_figures'`); `tests/test_organizational_gluing_core.py::test_generate_figures` (`AttributeError: module 'generate_figures' has no attribute 'ensure_export_dir'`); `tests/test_lggr_viii_core.py::TestLggrVIIICore::test_empirical_ngd_pgd_rates`, `::test_first_collision_is_preserved_on_replay`, `::test_online_discovery_replay_tests_1_to_4`, `::test_receipt_classification_is_not_trusted` (all `AssertionError: Missing receipt: …/atlas/ANA-090-LGGR/receipts/empirical_ngd_benchmark.json`). The merged `code/python/generate_figures.py` defines only `generate_fig1`; the Volume I tests expect `generate_all_figures` and the Volume II test expects `ensure_export_dir` — two per-volume modules were merged into one file and each volume's tests lost the other volume's functions. The receipt the Volume VIII tests want does exist in the repository at `dag/derivations/lggr/08_recorded_receipts/live_benchmarks/empirical_ngd_benchmark.json` (verified present); the tests address it at the package path, where the merge did not put it. `tests/test_lean_claims.py` also fails without `lake` on `PATH`; with the toolchain on `PATH` it passes (above) — an environment fact, not a package defect.
+
+Per-suite Python counts (augmented run): `test_epk_core` 62 passed / 3 failed; `test_epk_gtla_overlay_core` 75 passed; `test_organizational_gluing_core` 46 / 1; `test_lggr_vi_core` 36; `test_quotient_solver` 31; `test_invasive_injections` 21; `test_lgr_replay` 18 (+49 subtests); `test_lggr_viii_core` 17 / 4; `test_lggr_iv_core` 15; `test_theorems` 15; `test_exact_obstruction` 13; `test_core` 12; `test_finite_theorem_witnesses` 12; `test_blind_spots` 10; `test_derived_limits` 9; `test_rational_duality` 8; `test_lggr_vii_core` 7; `test_epk_v121_regressions` 6; `test_carrier_kernel_census` 5; `test_witnesses` 4; `test_finite_chain_and_overlap` 2; `test_lean_claims` 2 (with `lake` on `PATH`).
+
+### Decisions
+
+**IV-1 — Adopt foundation row L1 (Volume I: the defect $\Delta E$ and the NGD/PGD/ZDR split).**
+REASON FOR: the ledger's statuses are explicit and were verified where checkable — the finite theorems sit in modules rebuilt this pass (`EvaluatedPathKernels`, `Contingency`, `NumberedClaims`), and the empirical row F1 records the §9 protocol as not executed, in the paper's own words.
+REASONS AGAINST: (a) The composition theorem is conditional on G1–G3 and factorization on G4, hypotheses the paper states rather than derives — the row carries them as *Conditional theorem*, the ledger's own status, and asserts nothing stronger. (b) The real exponential instance is not Lean — the row says so. No reason against survives as a bar; both are recorded in the row.
+OUTCOME: **ADOPTED.**
+
+**IV-2 — Adopt foundation row L2 (Volume II: weak representation is not factorization; governance flags are supplied).**
+REASON FOR: M2/M3/M6/M7/M8 are ledger-marked LEAN, checked, and `JointCarriers` was rebuilt this pass; the paper itself fences the flags as supplied assertions.
+REASONS AGAINST: (a) The action-set example J1 could be misread as the pairwise-global obstruction theorem — the row names the Aleph owner and the fence explicitly, following the volume's own §4.1. (b) D3's "implemented" status is a Python Boolean field — the row says so. Neither bars adoption.
+OUTCOME: **ADOPTED.**
+
+**IV-3 — Adopt foundation row L3 (Volume III: quotient descent iff, byte-order transport, open obligations PL-025-6…9).**
+REASON FOR: strongest verification in the series this pass — the module was rebuilt and every documented `LGGR3.*` handle `#check`ed under `-DwarningAsError=true` by the package's own test (2 passed).
+REASONS AGAINST: (a) PL-025-8 (the real exponential kernel) is open — the row carries it as open, in the ledger's own list. (b) The Python overlay's `schema_validated` label can be set without trace evidence — the row names the pattern, as the paper itself does. Neither bars adoption.
+OUTCOME: **ADOPTED.**
+
+**IV-4 — Adopt foundation row L4 (Volume IV: finite stage / original carrier / completion), narrowed to the finite claims as Lean-checked and the completion claims as cited prose.**
+REASON FOR: `FiniteStages` was rebuilt this pass; the ledger's own rule P1 (a completion solution is never counted on the original carrier) is exactly the boundary the foundation exists to record; the Aleph dyadic declarations Remark 4.4 cites were verified present at the lines above.
+REASONS AGAINST: (a) M6 is classical prose on Stacks 086J/07KV and $\mathbb{Z}_2$ is not constructed in Lean — the narrowing records it as citation, not mechanization. (b) M5 (`reflection_descent_criterion`) is `rfl` — the row names it a supplied-definition pattern, as the ledger's own fence does.
+OUTCOME: **ADOPTED (narrowed).**
+
+**IV-5 — Adopt foundation row L5 (Volume V: soundness as a kernel condition; full coverage does not imply soundness), narrowed so Theorem 3's graph realization is carried as prose plus exact Python replay, not as mechanized.**
+REASON FOR: the exact replay was rerun this pass under the pristine interpreter (18 tests, OK; receipt values match the paper), and the ledger itself separates PROVEN-MECHANIZED from PROVED IN PROSE.
+REASONS AGAINST: (a) `ObserverVisibility` was not rebuilt this pass (see the evidence table), so the PROVEN-MECHANIZED edge-level claims are carried on the ledger's status, not on a pass IV build — the row and this register both say so. (b) LGR-T5B is prose only and LGR-T6 is conditional on `hnorm_zero` — both stated in the row.
+OUTCOME: **ADOPTED (narrowed).**
+
+**IV-6 — Adopt foundation row L6 (Volume VI: postprocessing cannot recover the kernel; Gram completeness over $\mathbb{Q}$).**
+REASON FOR: `GramProbes` is Lean-core only and was rebuilt this pass; the Python mirror ran (36 passed); the ledger's `[PROVED]`/`[CLASSICAL]` split is the paper's own.
+REASONS AGAINST: (a) C-03 is `[CLASSICAL]`, not mechanized, and its float helper is fenced by the paper itself — the row keeps both facts. (b) `MathlibBridge` was not rebuilt this pass — recorded; the row's claims do not rest on it.
+OUTCOME: **ADOPTED.**
+
+**IV-7 — Adopt foundation row L7 (Volume VII: report collision blocks factorization; prefix strictly stronger than endpoint), narrowed at C-13/C-14 to arithmetic over supplied optima.**
+REASON FOR: `FiberBounds` was rebuilt this pass; the Python core ran (7 passed); the ledger's own integration correction (2026-12-15) already narrowed C-13/C-14 to what the Lean declarations assume, and the row follows the author's narrowing rather than inventing one.
+REASONS AGAINST: (a) Optimality for C-13/C-14 is owned by `fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean`, outside this package and not rebuilt this pass (O-IV-10) — the row names the owner and the limit. (b) The ledger status "Verified" is the volume's word for a mixed evidence base — the row keeps the word and itemizes the base.
+OUTCOME: **ADOPTED (narrowed).**
+
+**IV-8 — Adopt foundation row L8 (Volume VIII: monotonicity of collision and prefix violation online), narrowed to the mathematical claims; C-13/C-14 carried as historical receipts, unverified in this pass.**
+REASON FOR: `Streaming` was rebuilt this pass; C-01…C-12 are LEAN4_PROOF in the ledger and sit in that module.
+REASONS AGAINST: (a) The C-13/C-14 replay could not be rerun — the merged package has no `receipts/` folder and the four receipt tests fail on the missing file (verbatim names in the evidence table). The narrowing carries the rows as BENCHMARK_RECEIPT, the ledger's own tag, with the replay failure recorded. (b) The paper's own 2026-12-15 correction already refuses the stronger reading (the receipt does not resolve Volume I §9) — the row adopts the author's correction.
+OUTCOME: **ADOPTED (narrowed).**
+
+**IV-9 — Adopt foundation row L9 (Volume IX: the eight-question tower over `Aleph.Obstruction.O`; the chord-square restatement), narrowed to the DER citations plus the fresh executable replay.**
+REASON FOR: the volume claims nothing new, and the one executable check it records as not rerun was rerun this pass — Lean and Rust rows byte-identical over 1,024 rows, histograms matching DER-342's record; the Aleph owners for Questions 4, 5 and 8 were verified to contain the named declarations.
+REASONS AGAINST: (a) ANA005-ACT is `open` in the volume's own ledger, so Question 2's candidate is not carried as an identification — the row says so. (b) DER-133, DER-342's named parent, was not found as a file in the volume's pass and was not found by this pass either (the four DER files checked are 338/339/340/342) — carried as a gap, not closed. (c) DER-340's 99 theorems were not recounted — the row says so.
+OUTCOME: **ADOPTED (narrowed).**
+
+**IV-10 — Treat the merged LGGR package as a deposit: run or rebuild a deposit verifier, or regenerate manifests.**
+REASON FOR: four test files and five further tests fail for want of the deposit tooling, and restoring it would make the suite collectible end to end.
+REASONS AGAINST: (a) Demonstrated: the merged package contains no deposit structure at all (census above) — there is no deposit identity to verify, and a verifier written in this pass would be a new artifact certifying a structure the author did not deposit in this form. (b) Standing rule: frozen deposits, PDFs, TeX and manifests are never regenerated; the per-volume deposits live in their own frozen form outside this package. (c) The failure is a merge-custody finding, recorded as open items O-IV-3…O-IV-6 with settling checks; repairing package code is a separate commission (IV-12).
+OUTCOME: **WITHHELD.**
+
+**IV-11 — Correct Volume II §4.1's stale owner path in `atlas/ANA-090-LGGR/paper.md`, with a dated change-log entry.**
+REASON FOR: demonstrated at source — `experiments/ana_000_to_cog_war_asi/lean4/PairwiseGlobalObstruction.lean` does not exist in the current tree (the experiments folders were renamed), and the file carrying exactly the three theorems the section names is `experiments/002_cognitive_warfare_and_asi/lean4/PairwiseGlobalObstruction.lean` (theorems at lines 14, 20, 30). The sentence is present-tense prose in the paper, the same class pass III repaired in ANA-100.
+REASONS AGAINST: (a) The path was correct when written — answered by keeping the change log's historical v1.3.2 entry untouched and recording the rename in the new dated entry; only the paper's present-tense sentence was corrected. (b) The correction could instead have been left as a register note — rejected: a reader following the paper today reaches a path that does not exist, which is the demonstrated-error standard the return-audit rule sets.
+OUTCOME: **ADOPTED.** Correction made; before/after in the corrections list below.
+
+**IV-12 — Repair the merged package's Python in this pass: restore `verify_deposit.py` and `scripts/`, supply Volume VIII's `receipts/`, and reunite the two `generate_figures` modules.**
+REASON FOR: the failures are demonstrated (evidence table) and the repairs are mechanical.
+REASONS AGAINST: (a) The commission for this pass is the foundation rows, the register, the handoff and minimal *paper* corrections; package code repair is a different slice with its own review, and `verify_deposit.py` in particular cannot be "restored" from anything in this package — it would have to be recovered from the frozen Volume V deposit or rewritten, and rewriting a verifier is exactly IV-10's withheld step. (b) The figure-module reunion requires deciding which volume's module owns the shared name — an author decision, not an audit finding. The defects are recorded as open items O-IV-3…O-IV-6 with settling checks.
+OUTCOME: **WITHHELD.**
+
+**IV-13 — Draw a definition of "anomalon" from the LGGR papers (Task 1, item 8; would feed decision II-13 / W-1).**
+REASON FOR: the task asked for a census of LGGR's uses, and a series this central might have carried a use the CODA census missed.
+REASONS AGAINST: demonstrated by census — the word occurs in the LGGR paper only inside the path name `000_anomalon_cosmos` and in two dated section headings ("Anomalon evidence boundary (2026-12-15)" in Volume VII and "Anomalon integration evidence correction (2026-12-15)" in Volume VIII), both of which are evidence-boundary notes about other packages, not definitions or uses of an object. There is nothing to adopt; the count from pass III stands at four distinct local uses, and LGGR adds none.
+OUTCOME: **WITHHELD** (no LGGR evidence; W-1's disposition is unchanged).
+
+**IV-14 — Record the cross-checks LGGR↔CODA and LGGR↔Aleph as verified, including CODA's citation of LGGR.**
+REASON FOR: checked at source this pass — CODA's OR section cites `pairs_satisfiable` and `no_global_assignment` in the Aleph owner (both present, lines 12 and 28), and the ANA-105 change log's sentence "The pairwise Boolean obstruction and the LGGR series are cited" is accurate; LGGR Volume II §4.1 and Volume IX §5 treat the same obstruction, and Volume IX's identifications land on Aleph files whose named declarations are present.
+REASONS AGAINST: (a) One CODA sentence overstates the range: ANA-105's prose says "The same local-to-global split is the subject of the LGGR series, ANA-005 and ANA-090 through ANA-093" — the series as merged runs ANA-090 through ANA-098, so the sentence names only Volumes I–IV. Whether it is a scoped reference (the volumes nearest the OR material) or an error is not demonstrated by anything in either package, so it is recorded as an open item (O-IV-1), not corrected and not silently endorsed. The verified part of the cross-check is adopted with that sentence fenced out.
+OUTCOME: **ADOPTED (narrowed).**
+
+### Task 1 — the ten open CODA debts, dispositioned against LGGR evidence
+
+Carried forward verbatim where LGGR evidence does not bear. Wording of the open items is pass III's.
+
+1. **C-1(1) deposit identity for ANA-102 through ANA-109** — STILL OPEN. LGGR evidence bears on the shape of the problem, not on the item: the merged LGGR package carries no deposit structure whatsoever (census above), so LGGR supplies no deposit-identity precedent either way. Carried forward verbatim: the merged deposit's files still match none of its three frozen manifests, and the deposit identity question is not settled by anything in the LGGR papers.
+2. **C-1(5) custody of ANA-100's seventeen sources** — STILL OPEN. No LGGR evidence bears on it.
+3. **C-2(1) sub-item, the ANA-666 One link** — STILL OPEN. No LGGR evidence bears on it. (The analogous LGGR defect the pass expected to find — ANA-098's spine links — does not exist in the merged package; see the census. The one stale path this pass did demonstrate, in LGGR Volume II §4.1, was corrected under IV-11.)
+4. **C-5(4) version-compatibility map (Q 3.1.1 / CS 1.2 / CS-Q 3.0.1)** — STILL OPEN. LGGR evidence bears negatively and is recorded: the LGGR paper, ledger and change log contain no occurrence of "CODA" at all (grep, this pass), and the LGGR package declares no dependency on any CODA paper or version. LGGR therefore contributes no entries to the map; the map itself remains unbuilt and the item is not settled.
+5. **II-6(b), independent analytic replay of ANA-102's Q-T4/T5** — STILL OPEN. No LGGR evidence bears on it; LGGR's continuum material (Volume VI, C-03) is a different theorem in a different package and replays nothing of Q.
+6. **II-10 D8(d), a mechanized numerical LP theorem for ANA-108 and the raw-to-repaired bridge** — STILL OPEN. LGGR evidence does not bear: Volume VII's C-09 is an integer ℓ¹ primal/dual equality on one filled triangle and Volume V's constants are observer-norm arguments; neither is the FOC LP theorem and neither bridges raw to repaired closure.
+7. **ANA-110's Lean origin (merged package vs the external sealed derivation `dbccpage/19L57G1` at `3100c4e`; ledger v2.5.1/2.5.2 vs paper v2.10.0)** — STILL OPEN. No LGGR evidence bears on it.
+8. **II-13 / W-1, a definition of "anomalon"** — STILL OPEN (withheld). LGGR census completed under IV-13: LGGR adds no use of the word as a term — only the path name `000_anomalon_cosmos` and two dated evidence-boundary headings. The count stands at pass III's four distinct local uses; the withholding stands, now with the LGGR census behind it.
+9. **II-14 / W-2, CODA-21 through CODA-26 as Retinue constraints on either SevenHaltGuards implementation** — STILL OPEN. LGGR evidence bears negatively and is recorded: the LGGR papers and package contain no reference to either implementation and no dependency on them; nothing in LGGR settles the disposition, which remains the author's, with both implementations untouched.
+10. **W-3, ANA-100 §2.0's ownership table** — STILL OPEN. No LGGR evidence bears on it; the withholding stands and nothing was imported.
+
+### Per-paper findings
+
+**Volume I (ANA-090, v1.2.5).** The ledger's status vocabulary (Definition / Finite theorem / Conditional theorem / Computed fixture / Model consequence / Empirical hypothesis / Positioning / Scope) is the most explicit in the series, and its open empirical row (F1) is stated in the ledger itself. The paper's §9 protocol is a settling check the author wrote and has not run; this pass does not run it either — it is a log study, not a test suite. Census note: the volume's Python is the largest in the package (`epk_core.py`, 62 passing tests in its main suite this pass).
+
+**Volume II (ANA-091, v1.3.2).** One demonstrated error, corrected (IV-11): §4.1's owner path. The volume is also the series' clearest statement of the supplied-assertion pattern, and it states the fence itself ("supplied assertions, not derived facts"), which the foundation row quotes rather than paraphrases.
+
+**Volume III (ANA-092, v1.5.3).** The only volume whose documented Lean handles were `#check`ed exhaustively this pass, via its own test. Its ledger is the only one that carries an explicit open-obligations list (PL-025-6…9) in the merged ledger; the obligations survive the merge intact. The change log records the frozen PDF at v1.5.2 bytes against paper v1.5.3 — a deposit fact about a deposit that is not in this package.
+
+**Volume IV (ANA-093, v0.2.0).** The ledger's P1 binding rule is the author's own anti-laundering rule and predates this pass's vocabulary for the same idea; the foundation row follows it. The volume's repair history (the 2026-12-15 M7 repair) is recorded in its own change log with the false start kept, which this pass verified as internally consistent (the repaired statement is the one the current paper and ledger carry).
+
+**Volume V (ANA-094, v1.3.2).** The deposit volume: its release machinery (`verify_deposit.py`, `scripts/`, release-contract tests) is the part of the series the merge dropped most completely — four test files in the merged package belong to this volume's release process and none of them can be collected. The mathematics is unaffected: the exact replay is stdlib-only and reran clean under the pristine interpreter. The numerical harness (`code_*.py`) is a floating-point cross-check and was run only as part of the full augmented suite; no exact claim in the foundation row rests on it.
+
+**Volume VI (ANA-095, v0.1.1).** The ledger's `[CLASSICAL]` tag on C-03 is the honest centre of the volume: the cylinder bound is admitted mathematics, and the paper fences its own float helper. The mechanized half (GramProbes) is Lean-core only — unusually for this series, no Mathlib — and rebuilt clean. The unmechanized half's Lean surface is `MathlibBridge`, unbuilt this pass (O-IV-2).
+
+**Volume VII (ANA-096, v0.1.0).** The ledger's "Verified" status is a package-level word over a mixed base (Lean proofs, Lean arithmetic over supplied values, Python certificates, and five rows whose Python bindings are retired). The foundation row itemizes the base instead of repeating the word. Its C-13/C-14 dependence on an owner outside the package (`fm/lean/Math/…`) is declared in the paper's own 2026-12-15 integration correction.
+
+**Volume VIII (ANA-097, v0.1.0).** The mathematical module rebuilt clean. The volume's receipt rows are its weak point after the merge: the receipts live in the DAG tree, not in the package, so the package's own tests cannot replay them (O-IV-4). The 2026-12-15 correction narrowing Test 4's label is the author's and is adopted in the row.
+
+**Volume IX (ANA-098, no version).** An editorial deposit whose ledger is unusually candid about its own limits (four `open` rows, one `not_checked` row, DER citations "not re-run in this editorial pass"). This pass reran the one executable item and it matched exactly. The volume's relative links into `fm/lean/Aleph` land on current files; its pinned links land on the ANA-005 revision and name since-renumbered paths (O-IV-12). Its claim that the eight questions share one Aleph predicate was checked at the level of the named declarations' presence, not their proofs.
+
+**Cross-volume.** The word "defect" names at least four different objects across the series (Volume I's integer, Volume III's transported integer, Volume V's defect-space vector, Volume VII's telescope) — the foundation section carries the warning in the CODA section's form. The word "obstruction" is used more carefully: Volume IX identifies the report collision with `Aleph.Obstruction.O` explicitly, and no volume defines a rival obstruction calculus. The word "CODA" occurs nowhere in the LGGR paper, ledger or change log.
+
+### Corrections made in this pass
+
+1. `atlas/ANA-090-LGGR/paper.md`, Volume II §4.1: "`experiments/ana_000_to_cog_war_asi/lean4/PairwiseGlobalObstruction.lean`" → "`experiments/002_cognitive_warfare_and_asi/lean4/PairwiseGlobalObstruction.lean`". Dated entry added at the end of the Volume II section of `atlas/ANA-090-LGGR/paper_change_log.md` (2027-01-01, foundation pass IV return-audit correction). The change log's historical v1.3.2 entry keeps the old path, as written at the time. No other LGGR paper text was changed; no demonstrated error beyond this one was found in the nine volumes. Suspected-but-undemonstrated items were not corrected; they are the open items below.
+
+### Where passes I–III, or the pass IV commission itself, were wrong
+
+- The pass IV commission's census premise — that ANA-098's spine links point at `../ANA-005-LGGR/` — describes the pre-merge package. In the merged package those relative links do not exist. The commission was written before the merge and not updated; the merged package is not in error here. (The commission's other premises checked out: the CODA package is on 4.35.0, the nine volumes are the merged package's contents, and PR #1954 is merged.)
+- The commission's Task 2.1 assumes each package may carry a deposit verifier whose status can be reported. For LGGR the finding is stronger than a status: the merged package has no deposit structure at all. Passes I–III made no claim about LGGR, so nothing in sections I–III is withdrawn; the gap was in the commission's template, and the handoff prompt for pass V is written against the merged atlas as it now stands.
+- Nothing in passes I–III was found wrong about CODA by way of LGGR. The two cross-references from CODA into LGGR territory (the OR citation and the ANA-105 change-log sentence) were checked at source and are accurate; the one range overstatement (ANA-090 through ANA-093) is in CODA's prose, is not demonstrated to be an error rather than a scoped reference, and is carried as O-IV-1 rather than charged to pass III, which did not quote that sentence.
+
+### Open items left by this pass
+
+- **O-IV-1.** CODA (ANA-105 section) names the LGGR series as "ANA-090 through ANA-093"; the series runs to ANA-098. Settling check: the author confirms the scoped reading or corrects the range in a CODA pass. Not corrected here (CODA is out of this pass's correction scope, and the error is not demonstrated).
+- **O-IV-2.** `LGGR.ObserverVisibility`, `LGGR.MathlibBridge` and `LGGR.Audit` unbuilt; the stored audit claim (1,373 declarations) unverified. Settling check: complete `lake exe cache get`, then `lake build LGGR` in `atlas/ANA-090-LGGR/lean4`, and compare the audit's printed count against 1,373.
+- **O-IV-3.** `verify_deposit.py` absent; `tests/test_cli.py`, `test_release_contract.py`, `test_release_contracts.py`, `test_release_verification.py` uncollectable. Settling check: recover the verifier from the frozen Volume V deposit (do not rewrite it in an audit pass) and rerun the four files.
+- **O-IV-4.** Volume VIII's `receipts/` absent from the package; four receipt tests fail. The receipt file exists at `dag/derivations/lggr/08_recorded_receipts/live_benchmarks/empirical_ngd_benchmark.json`. Settling check: the author decides the receipts' home (package or DAG) and the tests are pointed at it once.
+- **O-IV-5.** `generate_figures.py` merge collision: Volume I's `generate_all_figures` and Volume II's `ensure_export_dir` are both absent from the merged module. Settling check: the author names the owning module per volume; rerun `test_epk_core.py::TestFigureGeneration` and `test_organizational_gluing_core.py::test_generate_figures`.
+- **O-IV-6.** `tests/test_archive_prefix.py` expects `scripts/build_deposit_zip.py`, absent with the rest of the deposit tooling. Settling check: same recovery decision as O-IV-3.
+- **O-IV-7.** Volume I §9 falsification protocol unexecuted (the paper's own open row F1). Settling check: the protocol as written in §9, over real evaluator logs.
+- **O-IV-8.** Volume III obligations PL-025-6…9 open, including the real exponential kernel (PL-025-8). Settling check: the ledger's own settling conditions per row.
+- **O-IV-9.** Volume IX ledger rows ANA005-ACT, ANA005-VI, ANA005-MUSE, ANA005-CRATES open; DER-133 (DER-342's parent) not found as a file. Settling check: for ANA005-ACT, a Lean statement and proof of the action-set claim or its withdrawal; for DER-133, production of the file or a corrected parent reference in DER-342.
+- **O-IV-10.** `fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean` (owner of Volume VII C-13/C-14 optimality) not rebuilt this pass. Settling check: build that file's package on its pin and `#print axioms` on the named fixtures.
+- **O-IV-11.** `code/code_inventory.json` counts 165 files against the folder's 176, and both reference-map YAMLs are empty. Settling check: the author regenerates the inventory with its scope stated, or scopes the count in the file.
+- **O-IV-12.** Volume IX's pinned Aleph paths are renumbered on the current tree. Settling check: authorial re-pointing of the Vol IX §4 table to current path numbers, or an explicit decision to keep the historical pins.
+
+### Counts
+
+Pass-III items (10 rows): REPAIRED — by evidence 0; REPAIRED — by narrowing 0; CONCEDED — reverted 0; STILL OPEN 10 (C-1(1), C-1(5), C-2(1) sub-item, C-5(4), II-6(b), II-10 D8(d), the ANA-110 item, II-13/W-1, II-14/W-2, W-3). Two of the ten gained recorded evidence this pass without changing status: C-5(4) (LGGR declares no CODA dependency) and II-13/W-1 (the LGGR "anomalon" census adds no use). One gained context: C-1(1) (the merged LGGR package has no deposit structure at all, so LGGR sets no deposit-identity precedent).
+
+Decisions IV-1–IV-14: ADOPTED 5 (IV-1, IV-2, IV-3, IV-6, IV-11); ADOPTED (narrowed) 6 (IV-4, IV-5, IV-7, IV-8, IV-9, IV-14); WITHHELD 3 (IV-10, IV-12, IV-13). Every REASONS AGAINST item carries a disposition above. Source corrections made: 1 (Volume II §4.1, IV-11), with its change-log entry. New open items: O-IV-1 through O-IV-12. Nothing was conceded or reverted in this pass: no foundation claim was withdrawn, and the one paper correction repairs a demonstrated stale path rather than withdrawing a claim.
