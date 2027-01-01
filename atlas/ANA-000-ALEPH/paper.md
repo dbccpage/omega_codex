@@ -3872,3 +3872,109 @@ recorded with their mechanical prefix mapping — are in
 `migration_ledger.md` §5. Part X's path references to
 `atlas/ANA-004-WDP/…` stand as the record of their revision; for
 current custody location this section supersedes them.
+
+---
+
+## Two Rules consolidation — 2027-01-01 (TRC)
+
+Source evidence: the 20-round Symbol Game experiment, frozen at
+`22e3409a931efa6075da462b3f92f74f60acf1c1`
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
+20 settled rounds, 12 parsed responses, 9 executed finite checks,
+3 refused checks, 8 rounds without an executed check.
+`AuthorityEffect: None` throughout. The experiment did **not**
+establish exhaustiveness of the two rules, a third primitive rule,
+or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
+**OPEN**.
+
+Canonical owner of the shared mathematics consolidated here:
+`fm/lean/Aleph/TwoRulesConsolidation.lean`
+(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
+pre-existing owners it references and does not restate:
+`Aleph.Obstruction` (descent to the realized-report quotient),
+`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
+`factors_trans`), `AlephCore.RepairMinimality`
+(`demand_change_ne_obstruction_removal`),
+`AlephCore.ExecutableObstructionSearch`, and
+`FutureFaithfulCompression` (future faithfulness for partial
+tables).
+
+### Consolidated results (this paper is the owner)
+
+Notation: `X` a declared comparison domain, `p : X -> R` a report,
+`d : X -> Q` a demand, `O(p,d) = {(x,y) | p(x) = p(y), d(x) != d(y)}`.
+
+1. **Descent (ALREADY ESTABLISHED, restated with its exact scope).**
+   A demand descends to the *realized report image* iff
+   `ker(p) subset ker(d)` iff no obstruction pair exists:
+   `Aleph.Obstruction.realized_fiber_decode_iff`,
+   `recoverable_iff_fiberConstant`, `O_blocks_factors`.
+   Extending a decoder to all of `R` is **not** automatic; it needs
+   the priced section/lookup hypotheses recorded in
+   `FiberObstruction` (cf. `empty_source_no_factors`). The pair-level
+   iff is mechanized as
+   `TwoRulesConsolidation.descends_iff_not_obstructed`.
+2. **Faithful repair (ALREADY ESTABLISHED).** `p* = (p, d)` is the
+   abstract coarsest common refinement, `ker(p*) = ker(p) cap ker(d)`
+   (`Aleph.Refinement.Joint`, `joint_kernel_iff_inter`), with
+   adequacy, universal property and leastness already proved there.
+   Existence of `(p, d)` is distinct from operational acquisition
+   of the missing distinction and from its cost: `Joint` does not
+   compute an unknown `d`, and replacing `p` by `d` is not a
+   refinement. See the ORACLE-REFINEMENT crosswalk entry in
+   `operads_and_antibodies.md` (this consolidation).
+3. **Repair is not demand change (CORRECTION of scope + NEW
+   general statement + CHECKED FINITE EXAMPLE, TR-017).**
+   The Bool instance was already owned by
+   `AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`
+   (AB34). This consolidation adds the arbitrary-carrier statement
+   `TwoRulesConsolidation.demand_change_keeps_original_obstruction`
+   and the separation
+   `weakened_descent_does_not_discharge`, mechanized on the checked
+   TR-017 table (states `0,1`; `p=[0,0]`, `d=[0,1]`, `q=[0,1]`,
+   `e=[0,0]`): `O(p,d) != empty`, `O(q,d) = empty` (repair),
+   `O(p,e) = empty` (demand change)
+   (`tr017_original_obstructed`, `tr017_original_not_descends`,
+   `tr017_repair_descends`, `tr017_demand_change_descends`).
+   The same distinction applies to changes of carrier, legal
+   operations, acceptance criteria, observation coverage and
+   evidence version: a declared demand change may be legitimate,
+   but its evidence does not discharge the old obligation.
+4. **Coverage status W / A / U (NEW, epistemic only).**
+   `TwoRulesConsolidation.ObstructionStatus` separates witnessed
+   obstruction (W), certified absence (A) and unresolved status
+   (U). U is an epistemic reporting status, **not** a third
+   primitive transformation and not a third rule. TR-018:
+   on complete, decidable finite tables only W and A occur
+   (`complete_table_two_statuses`). TR-008/TR-016: a partial check
+   that found nothing certifies nothing
+   (`partial_clear_is_not_certified`); partial coverage does not
+   prohibit certification by an independent proof.
+   TR-016 is mechanized as `tr016_hidden_obstruction` (comparison
+   1 obstructed and unobserved; comparison 2 observed).
+5. **Future faithfulness: E and R are separate (NEW finite
+   counterexamples; general theory ALREADY ESTABLISHED in
+   `FutureFaithfulCompression`).** A demand-preserving quotient
+   need not preserve enabledness (E) of a partial move
+   (`demand_preserving_not_enabled_preserving`) nor the resulting
+   quotient class (R) (`demand_preserving_not_result_preserving`).
+6. **Composition (CORRECTION of an over-reading of TR-007).**
+   TR-007's composite used distinctions absent from the reported
+   data; it does **not** refute composition of two genuinely
+   demand-preserving maps. Decoders compose:
+   `TwoRulesConsolidation.factors_through_trans`,
+   `decoder_composition` (same mathematics as
+   `Aleph.Refinement.factors_trans`). Adaptive-repair
+   noncommutativity is not generalized to all partition
+   refinements.
+
+### Two Rules reassessment
+
+No modification of R1 (remove an obstruction) or R2 (otherwise,
+build structure) is forced by the experiment. What the rounds do
+force is a guard on *licensing*: certification, refusal, suspension
+and evidence requests are host/epistemic dispositions about whether
+a move is licensed, not mathematical moves themselves
+(repair, lift, construct, extend, refine). Universal
+exhaustiveness of R1/R2 stays **OPEN / REFUSED-UNRESOLVED** as a
+theorem.

@@ -50,3 +50,8 @@
 
 - The standalone runner `scripts/verify_monograph.py` is no longer in the tree, so ledger §6.3 cannot be run as written.
 - Two end-to-end tests still fail: a type check that cannot resolve `gr_l1`, and a missing phrase in the null-cone review documents.
+
+
+## 2027-01-01 — Two Rules consolidation (TRC)
+
+- TRC consolidation (2027-01-01): appended Two Ships D0–D6 research-demand status table to `paper.md`; TRC rows to `paper_claim_ledger.md`. Negative controls TS-V-10, TS-C-05/07/10 retained; no GR/QM derivation claimed. No existing claim changed or removed.

@@ -935,3 +935,8 @@ purging either:
 - Adapted the consolidated ANA-005-LGGR manuscript and inherited its claim ledger from `5eb6fab6adefea30ec142e2a336baf157911a226`.
 - Assigned the Volume IX paper ID and updated local links to the original mathematical spine, ownership map, and chord notes.
 - Preserved the original source, historical claim IDs, open obligations, and verification limitations. No mathematical claim was promoted and no fresh compiler or replay receipt was produced.
+
+
+## 2027-01-01 — Two Rules consolidation (TRC)
+
+- TRC consolidation (2027-01-01): appended coverage-vs-gluing separation (TR-008/TR-016/TR-018) to `paper.md`; TRC rows to `paper_claim_ledger.md`. No existing claim changed or removed.

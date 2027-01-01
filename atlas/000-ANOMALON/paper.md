@@ -536,3 +536,51 @@ The [coverage ledger](https://github.com/dbccpage/omega_codex/blob/d00f6a4d38/at
 
 Related: the wider [project status paper](../ANA-003-WOLAND/paper_foundation.md)
 and [ANA-000-ALEPH](../ANA-000-ALEPH/paper.md).
+
+---
+
+## Two Rules consolidation — 2027-01-01 (TRC)
+
+Source evidence: the 20-round Symbol Game experiment, frozen at
+`22e3409a931efa6075da462b3f92f74f60acf1c1`
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
+20 settled rounds, 12 parsed responses, 9 executed finite checks,
+3 refused checks, 8 rounds without an executed check.
+`AuthorityEffect: None` throughout. The experiment did **not**
+establish exhaustiveness of the two rules, a third primitive rule,
+or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
+**OPEN**.
+
+Canonical owner of the shared mathematics consolidated here:
+`fm/lean/Aleph/TwoRulesConsolidation.lean`
+(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
+pre-existing owners it references and does not restate:
+`Aleph.Obstruction` (descent to the realized-report quotient),
+`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
+`factors_trans`), `AlephCore.RepairMinimality`
+(`demand_change_ne_obstruction_removal`),
+`AlephCore.ExecutableObstructionSearch`, and
+`FutureFaithfulCompression` (future faithfulness for partial
+tables).
+
+### What changes in the overarching account
+
+- The mathematical game (R1: remove an obstruction; R2: otherwise
+  build structure) is unchanged. No experimental observation is
+  elevated to an ontological axiom.
+- The *system evaluating the game* is now distinguished explicitly
+  from the game: certify / refuse / suspend / request-evidence are
+  host dispositions that license or withhold a move; they are not
+  moves. The coverage status W/A/U (witnessed / certified-absent /
+  unresolved), owned by ANA-000-ALEPH
+  (`TwoRulesConsolidation.ObstructionStatus`), is the reporting
+  form of that distinction. U is not a third rule.
+- Admissible lifts and repairs are demand-preserving by
+  definition of admissibility here: a repair that changes the
+  demand (carrier, legal operations, acceptance criteria,
+  coverage, evidence version) is a new obligation, not a discharge
+  of the old one (TR-017; antibody FAB-11, demand substitution).
+- Memory and witnesses: an obstruction witness belongs to its
+  original `(X, p, d)` terms. A witness not yet observed is not a
+  witness refuted (TR-008/TR-016); a certificate issued under
+  changed terms does not transfer silently (see ANA-100-CODA TRC).

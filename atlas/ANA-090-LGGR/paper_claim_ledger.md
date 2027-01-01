@@ -690,3 +690,13 @@ The spine stays [LGGR_MATHEMATICAL_CORE.md](https://github.com/dbccpage/omega_co
 | `ANA005-MUSE` | MUSE open obligations in [LGGR_OPEN_QUESTIONS.md](https://github.com/dbccpage/omega_codex/blob/5eb6fab6adefea30ec142e2a336baf157911a226/atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/LGGR_ALEPH/LGGR_OPEN_QUESTIONS.md). | open | No receipt in this pass discharges them. The historical receipt does not either. |
 | `ANA005-DER133` | A standalone DER-133 file under `dag/derivations/`. | open | DER-342 names DER-133 as a parent. No matching derivation file was found. The link is unresolved. |
 | `ANA005-CRATES` | Historical `omega_engine/crates_rs/omega_epk`, `omega_wdp`, and `omega_category_theory` paths. | open | Unresolved. The confirmed crates are `src/omega_engine/local_green_global_red_lggr`, `src/omega_engine/wdp`, and `src/omega_engine/category_theory`. Presence is not a call-site proof. |
+
+---
+
+## TRC — Two Rules consolidation (2027-01-01)
+
+| ID | Claim | Classification | Owner |
+|---|---|---|---|
+| TRC-L01 | Unobserved-conflict local green (coverage defect) is distinct from complete-coverage local green with global non-realization (gluing defect) | CORRECTION (scope separation) | this paper Vol V §3; `TwoRulesConsolidation.tr016_hidden_obstruction` |
+| TRC-L02 | TR-016 three-status minimum holds only as epistemic coverage reporting; on complete tables U is empty (TR-018) | CORRECTION | `TwoRulesConsolidation.complete_table_two_statuses` |
+| TRC-L03 | Partial coverage prohibits certification | REFUSED / UNRESOLVED (false as stated: independent proof can certify) | TRC-A05 fence |

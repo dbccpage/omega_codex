@@ -861,3 +861,25 @@ held at
 to its last `atlas/ANA-004-WDP/` revision. Full accounting:
 `docs/ana004_wdp_consolidation_2026_12_27.md`; migration record:
 `migration_ledger.md` §5. `AuthorityEffect: None.`
+
+---
+
+## TRC — Two Rules consolidation (2027-01-01)
+
+Owner: `fm/lean/Aleph/TwoRulesConsolidation.lean` unless an existing
+owner is named. Evidence: PR #1970, frozen
+`22e3409a931efa6075da462b3f92f74f60acf1c1`. `AuthorityEffect: None`.
+
+| ID | Claim | Classification | Owner / Lean |
+|---|---|---|---|
+| TRC-A01 | Descent to the realized report image iff ker(p) subset ker(d) iff no obstruction pair; full-codomain decoder needs priced section/lookup hypotheses | ALREADY ESTABLISHED | `Aleph.Obstruction.realized_fiber_decode_iff`; pair form `TwoRulesConsolidation.descends_iff_not_obstructed` |
+| TRC-A02 | Faithful repair `p*=(p,d)`, ker(p*) = ker(p) cap ker(d), adequacy/universal/least | ALREADY ESTABLISHED | `Aleph.Refinement.Joint`, `joint_kernel_iff_inter` |
+| TRC-A03 | TR-017 two-state table: O(p,d) nonempty, O(q,d) empty, O(p,e) empty, and the last two are different operations | CHECKED FINITE EXAMPLE | `TwoRulesConsolidation.tr017_*` |
+| TRC-A04 | Descent of a changed demand does not discharge an existing obstruction of the original demand (arbitrary carriers) | NEW THEOREM | `TwoRulesConsolidation.demand_change_keeps_original_obstruction`, `weakened_descent_does_not_discharge` |
+| TRC-A05 | Coverage status W/A/U; complete decidable finite tables need only W/A (TR-018); partial clear is not certified (TR-008/TR-016) | NEW THEOREM (epistemic status only) | `TwoRulesConsolidation.ObstructionStatus`, `statusFor`, `complete_table_two_statuses`, `partial_clear_is_not_certified` |
+| TRC-A06 | TR-016 three-comparison example: obstruction at comparison 1 unobserved | CHECKED FINITE EXAMPLE | `TwoRulesConsolidation.tr016_hidden_obstruction` |
+| TRC-A07 | Demand-preserving quotient need not preserve enabledness E | NEW THEOREM (finite countermodel) | `TwoRulesConsolidation.demand_preserving_not_enabled_preserving` |
+| TRC-A08 | Demand-preserving quotient need not preserve resulting quotient class R | NEW THEOREM (finite countermodel) | `TwoRulesConsolidation.demand_preserving_not_result_preserving` |
+| TRC-A09 | Composition of genuinely demand-preserving factorings holds; TR-007 does not refute it | CORRECTION | `TwoRulesConsolidation.factors_through_trans`; cf. `Aleph.Refinement.factors_trans` |
+| TRC-A10 | R1/R2 universal exhaustiveness | REFUSED / UNRESOLVED (stays OPEN) | no owner; no claim made |
+| TRC-A11 | U (unresolved) is a third primitive mathematical rule | REFUSED / UNRESOLVED (rejected as stated) | TR-017/TR-018 records; `ObstructionStatus` is epistemic only |

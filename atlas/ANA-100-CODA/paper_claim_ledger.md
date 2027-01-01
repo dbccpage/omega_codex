@@ -1306,3 +1306,13 @@ The cycle-quotient Python examples have no corresponding local Lean spectral-seq
 | CD-12 | Regular action of a supplied validated finite groupoid on its incoming arrows; identities, composition and injection are checked | `test_review_regressions.py::test_regular_action_handles_noncyclic_groups_and_arrow_renaming` | No local Lean faithful-functor theorem |
 | MUR-03 | Finite relation comparisons under reassociation and relabeling | `test_hott_higher_category_adversarial.py` | No Lean bicategory or HoTT theorem; finite examples do not prove general coherence |
 | MUR-04 | Section 5.2's bounded two-row E2 cycle quotient, with valid representative changes and one nonzero example | `test_spectral_sequence_nerve.py::test_nonzero_d2_uses_cycle_quotient_while_total_class_is_zero` | No general spectral-sequence implementation or Lean theorem; the former positive canonical-triangle claim is withdrawn |
+
+---
+
+## TRC — Two Rules consolidation (2027-01-01)
+
+| ID | Claim | Classification | Owner |
+|---|---|---|---|
+| TRC-C01 | Obstruction removal requires demand preservation on the original terms; demand change creates a new obligation | NEW THEOREM (general form) | `TwoRulesConsolidation.demand_change_keeps_original_obstruction` |
+| TRC-C02 | A certificate/residual does not silently transfer across demand, evaluator, carrier, coverage or evidence version | CORRECTION (custody scope made explicit) | TRC-C01; MUR descent-square machinery (existing) |
+| TRC-C03 | Existence of the abstract repair `(p,d)` is not a cost receipt for acquiring the missing distinction | ALREADY ESTABLISHED | `Aleph.Refinement` header fence; this entry |

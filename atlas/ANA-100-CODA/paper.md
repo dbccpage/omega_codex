@@ -6511,3 +6511,63 @@ jobs.
    Springer, 1998. <https://doi.org/10.1007/978-1-4757-4721-8>
 10. S. Axler, *Linear Algebra Done Right*, 3rd ed., Springer, 2015.
     <https://doi.org/10.1007/978-3-319-11080-6>
+
+---
+
+## Two Rules consolidation — 2027-01-01 (TRC)
+
+Source evidence: the 20-round Symbol Game experiment, frozen at
+`22e3409a931efa6075da462b3f92f74f60acf1c1`
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
+20 settled rounds, 12 parsed responses, 9 executed finite checks,
+3 refused checks, 8 rounds without an executed check.
+`AuthorityEffect: None` throughout. The experiment did **not**
+establish exhaustiveness of the two rules, a third primitive rule,
+or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
+**OPEN**.
+
+Canonical owner of the shared mathematics consolidated here:
+`fm/lean/Aleph/TwoRulesConsolidation.lean`
+(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
+pre-existing owners it references and does not restate:
+`Aleph.Obstruction` (descent to the realized-report quotient),
+`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
+`factors_trans`), `AlephCore.RepairMinimality`
+(`demand_change_ne_obstruction_removal`),
+`AlephCore.ExecutableObstructionSearch`, and
+`FutureFaithfulCompression` (future faithfulness for partial
+tables).
+
+### When has an obstruction actually been removed?
+
+An obstruction `O(p, d)` is removed only by a repair of the report
+(or of the carrier, under declared transport) that preserves the
+demand `d`: the TR-017 separation, owned by ANA-000-ALEPH
+(`TwoRulesConsolidation.tr017_*`,
+`demand_change_keeps_original_obstruction`; Bool instance
+`AlephCore.RepairMinimality.demand_change_ne_obstruction_removal`).
+Consequences for this paper's existing machinery:
+
+- **Typed residuals.** A residual produced under a changed demand,
+  evaluator, carrier, legal-operation set, acceptance criterion,
+  coverage or evidence version is a residual *of the new terms*.
+  It does not close the old obligation.
+- **Demand preservation** is a hypothesis to be checked, not a
+  default: descent is `ker(p) subset ker(d)` on the declared terms
+  (TRC-A01).
+- **Representation transport.** A certificate belongs to its
+  original terms. Transport to different terms needs its own
+  descent/transport evidence (cf. MUR descent squares); silent
+  transfer is the STALE-CERTIFICATE failure mode (crosswalk in
+  ANA-000 `operads_and_antibodies.md`).
+- **Repair costs.** The abstract faithful repair `(p, d)` exists
+  independently of the cost of acquiring the missing distinction;
+  neither existence nor a changed-demand success is a cost receipt
+  for the original repair.
+- **Refusal and unresolved obligations.** Refusal and U status are
+  host dispositions (TRC-N02): they keep an obligation open and
+  honestly labelled; they neither discharge it nor negate the
+  existence of a repair.
+- **Evidence vs authority.** Nothing here changes
+  `AuthorityEffect: None`. A checked finite example is evidence
+  about its finite table, not authority over a universal claim.

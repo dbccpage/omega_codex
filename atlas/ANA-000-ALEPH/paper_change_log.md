@@ -554,3 +554,8 @@ section in `paper.md` ("AlephIR silo consolidation — architecture and
 custody status (2026-12-25)") states the current canonical homes and the
 bounded verification state. Full ledger:
 `omega_engine/alephir/cleanup_ledger_2026_12_25.md`.
+
+
+## 2027-01-01 — Two Rules consolidation (TRC)
+
+- TRC consolidation (2027-01-01): principal-owner consolidation appended to `paper.md` (§ Two Rules consolidation), TRC-A01..A11 rows to `paper_claim_ledger.md`, candidate operad/antibody crosswalk appended to `operads_and_antibodies.md` (no new FOP/FAB numbers), and new Lean file `fm/lean/Aleph/TwoRulesConsolidation.lean` (TR-017 general separation + finite example, W/A/U status, TR-016 example, TR-018 two-status theorem, E/R countermodels, decoder composition). No existing claim changed or removed.

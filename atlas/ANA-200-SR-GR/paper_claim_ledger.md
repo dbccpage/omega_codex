@@ -1074,3 +1074,17 @@ exhaustion as a failure mode), recorded in Part D of
 `experiments/sg0/regge_walk/antibodies_and_operads.md`. Its
 `PonzanoRegge.lean` / `PonzanoRegge.py` are its own artifacts, untouched.
 
+
+---
+
+## TRC — Two Rules consolidation (2027-01-01)
+
+| ID | Claim | Classification | Owner |
+|---|---|---|---|
+| TRC-S01 | Two Ships reconstruction question is an obstruction question: p(x)=p(y), d(x)!=d(y) on a declared model class | ALREADY ESTABLISHED (framing made explicit) | `Aleph.Obstruction`; `TwoShipMemory`; this section |
+| TRC-S02 | D0 reunion mismatch is a loop period, not curvature; D0 does not force a gravitational carrier | ALREADY ESTABLISHED | TS-V-05, TS-V-10 |
+| TRC-S03 | D1, D2 separation witnesses | REFUSED / UNRESOLVED (OPEN; none constructed) | owed, cf. TS-V-12 |
+| TRC-S04 | D3 holonomy established as additive closed-walk record; holonomy is not necessarily curvature | ALREADY ESTABLISHED | `RelayGauge`, `CyclePeriod` |
+| TRC-S05 | D4 metric reconstruction / curvature derivation | REFUSED / UNRESOLVED (NOT DERIVED) | A-30 |
+| TRC-S06 | D5/D6: tested scores do not distinguish gravitational coupling from fixed-background/feedback rivals | ALREADY ESTABLISHED (negative controls) | TS-C-05, TS-C-07, TS-C-10 |
+| TRC-S07 | GR, QM or their unification derived from the Two Rules experiment | REFUSED / UNRESOLVED (not claimed anywhere in this consolidation) | — |

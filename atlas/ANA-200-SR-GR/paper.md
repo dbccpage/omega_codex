@@ -1415,3 +1415,67 @@ flat-space/fixed-circuit explanations already in §14 (TS-V-10: NOT DERIVED
 — a flat realization exists on the §7 terms) nor a classical-carrier
 account reproduces, or a proof that the stated terms force no such record.
 
+
+---
+
+## Two Rules consolidation — 2027-01-01 (TRC)
+
+Source evidence: the 20-round Symbol Game experiment, frozen at
+`22e3409a931efa6075da462b3f92f74f60acf1c1`
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
+20 settled rounds, 12 parsed responses, 9 executed finite checks,
+3 refused checks, 8 rounds without an executed check.
+`AuthorityEffect: None` throughout. The experiment did **not**
+establish exhaustiveness of the two rules, a third primitive rule,
+or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
+**OPEN**.
+
+Canonical owner of the shared mathematics consolidated here:
+`fm/lean/Aleph/TwoRulesConsolidation.lean`
+(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
+pre-existing owners it references and does not restate:
+`Aleph.Obstruction` (descent to the realized-report quotient),
+`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
+`factors_trans`), `AlephCore.RepairMinimality`
+(`demand_change_ne_obstruction_removal`),
+`AlephCore.ExecutableObstructionSearch`, and
+`FutureFaithfulCompression` (future faithfulness for partial
+tables).
+
+### Two Ships: the demands D0–D6 as research demands
+
+The research question is unchanged and is now stated in the shared
+calculus: let `X` be admissible candidate reconstructions under
+explicitly declared terms, `p` the available observations (local
+clock counts, local video records, transmitted/received events,
+explicitly witnessed event correspondences, comparisons of
+comparisons, trial-joined quantum measurements where applicable),
+and `d` a requested physical distinction. A pair `x, y` with
+`p(x) = p(y)` and `d(x) != d(y)` is a witnessed obstruction: the
+current observations do not determine `d` within the declared
+model class. No absolute clock, privileged observer, ambient
+geometry or universal event identification is introduced silently
+(HIDDEN-EVENT-IDENTIFICATION; crosswalk in ANA-000
+`operads_and_antibodies.md`).
+
+The demands below are **research demands, not a derivation tower**.
+Nothing here derives GR, QM, or their unification.
+
+| Demand | Status after this consolidation |
+|---|---|
+| D0 Elapsed counts and reunion comparisons | ALREADY ESTABLISHED as insufficient for curvature: unequal reunion counts are permitted by SR; the tick mismatch is a loop period, not curvature (`tick_cochain_not_exact`, TS-V-05/TS-V-10). |
+| D1 Event correspondence and scalar clock transport | OPEN: correspondence must be explicitly witnessed; no separation witness yet constructed on declared terms. Negative controls retained (below). |
+| D2 Bearing and oriented frame transport | OPEN: no checked finite separation witness in-tree. |
+| D3 Closed-loop composition and holonomy | PARTIAL: gauge-compatible closed-walk sums and nonzero period blocking exact gluing are established (`RelayGauge`, `CyclePeriod`); a nonzero loop period alone does not establish curvature. |
+| D4 Metric reconstruction and curvature | OPEN / NOT DERIVED (`A-30`, `TS-V-12` owed discriminating experiments). |
+| D5 Joint quantum readout and phase-sensitive comparison | PARTIAL as obstruction theory (Bell positive extension, `TS-C-*`); the flat quantum reunion realization remains a decisive negative control on its stated terms (TS-V-10). |
+| D6 Gravitational coupling vs competing fixed-background quantum mechanisms | OPEN: fixed-background entangling circuit and classical feedback rival reproduce the tested scores (`TS-C-05`, `TS-C-07`); scores certify coherence, they do not name the carrier. Battery null control `TS-C-10` retained. |
+
+**Preferred next result (unchanged in kind, now precisely
+scoped):** one exact finite separation witness — two inequivalent
+relational reconstructions on declared D1/D2 terms reproducing
+all supplied records, plus the smallest additional comparison
+that distinguishes them — or one precise proof that a proposed
+observation cannot distinguish the competing reconstructions.
+The flat-quantum-reunion and competing clock-coupling realizations
+remain explicit negative controls for any such attempt.

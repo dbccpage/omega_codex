@@ -281,3 +281,54 @@ Aleph studies what is preserved once the demands are supplied. AlephIR searches 
 ### Formal and computational record
 
 The [Lean file](lean4/Apeiron.lean) imports three Aleph modules and proves R1–R8. The [Rust experiment](code/rust/src/main.rs) enumerates small predictors and native words, and is unchanged. The [claim ledger](paper_claim_ledger.md) gives the status of every claim. The [change log](paper_change_log.md) gives commands, toolchains, results and hashes. A Lean proof here establishes a statement about stated instruments. It does not establish any of the philosophical readings in Section 5.
+
+---
+
+## Two Rules consolidation — 2027-01-01 (TRC)
+
+Source evidence: the 20-round Symbol Game experiment, frozen at
+`22e3409a931efa6075da462b3f92f74f60acf1c1`
+(`experiments/sg0/the_two_rules/expedition_i/`, PR #1970):
+20 settled rounds, 12 parsed responses, 9 executed finite checks,
+3 refused checks, 8 rounds without an executed check.
+`AuthorityEffect: None` throughout. The experiment did **not**
+establish exhaustiveness of the two rules, a third primitive rule,
+or the emergence of GR or QM. Exhaustiveness of R1/R2 remains
+**OPEN**.
+
+Canonical owner of the shared mathematics consolidated here:
+`fm/lean/Aleph/TwoRulesConsolidation.lean`
+(`Aleph.TwoRulesConsolidation`, Lean core only), together with the
+pre-existing owners it references and does not restate:
+`Aleph.Obstruction` (descent to the realized-report quotient),
+`Aleph.Refinement` (`Joint`, `joint_kernel_iff_inter`,
+`factors_trans`), `AlephCore.RepairMinimality`
+(`demand_change_ne_obstruction_removal`),
+`AlephCore.ExecutableObstructionSearch`, and
+`FutureFaithfulCompression` (future faithfulness for partial
+tables).
+
+### Consequences for comparison without an assumed direction
+
+- Witnessed difference, certified absence and incomplete
+  observation are three different epistemic states of a comparison
+  (W/A/U, owned by ANA-000-ALEPH). Only the first is a mathematical
+  witness; only the second licenses "no obstruction"; the third
+  licenses neither.
+- A representation adequate for today's comparisons may fail
+  tomorrow's: the E/R counterexamples in
+  `TwoRulesConsolidation` show a demand-preserving quotient can
+  lose enabledness or the resulting class of a future move. This
+  is the finite shadow of this paper's behavioral quotient
+  (`AP-01`) and contextual congruence (`AP-02`) results: future
+  comparison demands are exactly what those congruences quantify
+  over.
+- Naming fence: this paper's ledger labels `AP-01 (R1)` and
+  `AP-02 (R2)` are local result labels for forgetting/revision
+  results. They are **not** Aleph's Two Rules R1/R2 (remove
+  obstruction / otherwise build structure), and no claim in this
+  consolidation identifies them.
+- Information retention is not orientation: retaining enough
+  distinctions to answer future comparisons (future faithfulness)
+  does not by itself produce a direction, an orientation, or a
+  privileged comparison order. No such emergence is claimed.

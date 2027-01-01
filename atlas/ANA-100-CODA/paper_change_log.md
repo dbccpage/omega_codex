@@ -1327,3 +1327,8 @@ They are filed assets, not figures in a paper.
 * Notebooks: `000_six_jobs_not_one_machine`,
   `001_a_leftover_is_not_a_yes`, `002_when_the_layers_disagree`.
   Removed `001_reviewer_coda_gtla`.
+
+
+## 2027-01-01 — Two Rules consolidation (TRC)
+
+- TRC consolidation (2027-01-01): appended demand-preservation / certificate-custody strengthening to `paper.md`; TRC rows to `paper_claim_ledger.md`. No existing claim changed or removed.
