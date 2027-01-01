@@ -32,7 +32,7 @@ the staged file header catalogue and `COVERAGE_LEDGER.md`.
 **Rest of ANA-053 `lean/`:** `SymbolGame.lean`, `Supplement.lean`,
 `PFP.lean`, `OmegaEngine.lean`, `DiscreteCochainRetractionAndInvolutions.lean`,
 `PFP016FutureFaithfulness.lean`, `PFP016Replay.lean`, `PFPCompressionReview.md`,
-`pfp/` (merged envelope artifacts incl. 2.1 MB `mergedlean.lean`),
+`pfp/` (merged envelope artifacts incl. 2.1 MB `mergedlean.lean`; folder deleted 2027-01-01 on owner decision — no build dependency, blobs retained in git history at `9a75d93d`),
 `prompts/` (templates). Repo search: no `PFP.Rewriting` namespace, no
 `SemiThue`, no Newman/confluence declarations outside `GrammarRewriting.lean`
 (`newman` hits only the spec docs and the top-level `rewriting/README.md`).
