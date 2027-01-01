@@ -20,8 +20,8 @@
     },
     {
       "path": "obl04_record.json",
-      "source": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
-      "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+      "source": "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json",
+      "sha256": "57b3b649e91e167fafdbadcc756119a4fde7a6ffdde364b852a9b16210672fc5"
     },
     {
       "path": "recorded/seed.json",
