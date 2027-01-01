@@ -19,7 +19,7 @@
 
 ### Not replayed
 
-- No `lake build` was run in this pass. The copies' verification status is their DAG status at source, stated per row in ledger §15. A Monograph build of the six copies is the owed check.
+- In the first pass no `lake build` was run; the copies' verification status was their DAG status at source, stated per row in ledger §15. **Follow-up pass (same day):** `lake build` in a fresh clone of PR #1972's branch at head `9ee0388d`, Lean 4.35.0 — completed successfully, 75 jobs, Monograph library with the six copies included. `lake build GrQmDagImports` in ANA-300 likewise completed successfully (4 jobs; only pre-existing `dif_pos`/`dif_neg` deprecation warnings in the DER-16579 source). See ledger §15.5.
 
 ## 31 December 2026
 

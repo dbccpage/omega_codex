@@ -1074,3 +1074,16 @@ exhaustion as a failure mode), recorded in Part D of
 `experiments/sg0/regge_walk/antibodies_and_operads.md`. Its
 `PonzanoRegge.lean` / `PonzanoRegge.py` are its own artifacts, untouched.
 
+### 15.5 Verification of the copies (2027-01-01, follow-up pass)
+
+The "(not compiled in this pass)" notes in §15.1 are superseded for
+P30–P35: in a fresh clone of PR #1972's branch at head `9ee0388d`,
+`lake build` in `atlas/ANA-200-SR-GR/lean4` (Lean 4.35.0) completed
+successfully — 75 jobs, Monograph library included — so the six copies
+compile in this package as placed. In ANA-300, `lake build
+GrQmDagImports` completed successfully (4 jobs); the only warnings are
+four pre-existing `dif_pos` / `dif_neg` deprecations in the DER-16579
+source file, which this pass did not edit. Compilation changes no
+claim's evidence class: P30–P35 and TFQM-89/90 still stand at their DAG
+status at source, and the §15.2 fences are unchanged.
+

@@ -1415,3 +1415,10 @@ flat-space/fixed-circuit explanations already in §14 (TS-V-10: NOT DERIVED
 — a flat realization exists on the §7 terms) nor a classical-carrier
 account reproduces, or a proof that the stated terms force no such record.
 
+**Verification (follow-up pass, 2027-01-01).** Both builds owed by the
+first pass were run in a fresh clone of PR #1972's branch at head
+`9ee0388d`, Lean 4.35.0: `lake build` in this package completed
+successfully (75 jobs, including the Monograph library with the six
+copies), and `lake build GrQmDagImports` in ANA-300 completed
+successfully (4 jobs). The copies compile in their atlas packages;
+their claim status remains exactly their DAG status at source.
