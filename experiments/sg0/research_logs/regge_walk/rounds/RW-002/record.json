@@ -1,0 +1,127 @@
+{
+ "round": "RW-002",
+ "selected_lift": {
+  "name": "FormalFace-MinimalTransport",
+  "obstruction": "Without a 2-cell there is no face-supported quantity, so nonzero loop holonomy cannot be separated from a formal curvature defect; the term curvature has no incidence support.",
+  "structure": "Retain the directed triangle and additive Z-valued 1-cochain c(e_i)=1; define edge transports by addition and reversal by negation; adjoin one formal oriented 2-cell F with boundary partial F=A->B+B->C+C->A and face defect (delta c)(F)=3.",
+  "retained": "Exact defect 3; orientation; non-existence of an integer base potential; distinction between closed 1-cycle and boundary; no metric, manifold, or geometric connection.",
+  "obligation": "Verify partial F=gamma, (delta c)(F)=3, gauge invariance under c->c+delta h, subdivision invariance when split values sum to the original, and restrict curvature language to formal discrete face defect.",
+  "cost": "One additional 2-cell generator, one boundary incidence, and explicit additive transport rules; finite.",
+  "assumptions": [
+   "Additive Z-valued comparisons, already present from RW-001.",
+   "Formal oriented cell incidence partial F=gamma.",
+   "Face evaluation defined by cochains: (delta c)(F)=c(partial F).",
+   "No metric, geometric curvature, or physical interpretation asserted."
+  ]
+ },
+ "alternative_lifts": [
+  {
+   "name": "CoverOnly",
+   "why_not_selected": "It supplies local single-valued lifted potentials and preserves winding, but creates no 2-cell and therefore cannot support a face-supported curvature test."
+  },
+  {
+   "name": "Modulo3CoefficientQuotient",
+   "why_not_selected": "It gives an exact base potential only after mapping 3 to 0, deleting the exact defect and unbounded distinctions; unsuitable when exact preservation is demanded."
+  },
+  {
+   "name": "MetricOrHigher2TransportLift",
+   "why_not_selected": "A metric or separate 2-transport is unnecessary for recording a combinatorial face defect and would introduce unsupported geometric assumptions."
+  }
+ ],
+ "new_terms": [
+  "closed 1-cycle",
+  "filled 2-cell incidence",
+  "formal face defect",
+  "minimal additive transport",
+  "sum-preserving subdivision refinement",
+  "coefficient quotient",
+  "normalized deck-loop character",
+  "certification operation"
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "status": "PROVED",
+   "text": "For the triangle with all edge comparisons 1, partial of gamma is 0 while sum c(e_i)=3; no integer potential exists because the three potential equations sum to 0=3."
+  },
+  {
+   "id": "C2",
+   "status": "CHECKED",
+   "text": "The Z-cover A_n->B_n, B_n->C_n, C_n->A_{n+1} with p=(3n,3n+1,3n+2) realizes every edge difference as 1; the base loop has sheet shift +1 and p-change +3."
+  },
+  {
+   "id": "C3",
+   "status": "PROVED",
+   "text": "Attaching F with partial F=gamma makes gamma a boundary but not zero-valued: (delta c)(F)=3. Boundary membership and flatness are distinct."
+  },
+  {
+   "id": "C4",
+   "status": "PROVED",
+   "text": "Additive path transport is preserved under subdivision exactly when the two split edge values sum to the original edge value; it is gauge-invariant on closed loops under c->c+delta h."
+  },
+  {
+   "id": "C5",
+   "status": "PROVED",
+   "text": "Reducing c modulo 3 yields an exact cochain with potential (0,1,2) modulo 3, because q_3(3)=0; this deletes exact information."
+  },
+  {
+   "id": "C6",
+   "status": "PROVED",
+   "text": "Normalizing the cover monodromy gives mu(gamma)=1; reducing mu modulo 3 gives a nontrivial character gamma->1 in Z/3Z, distinct from reducing c modulo 3."
+  },
+  {
+   "id": "C7",
+   "status": "PROVED",
+   "text": "Characters of the cyclic loop group to complex phases are chi_t(gamma^n)=exp(2*pi*i*n*t); characters factoring through order 3 have values 1, exp(2*pi*i/3), exp(4*pi*i/3)."
+  },
+  {
+   "id": "C8",
+   "status": "ASSUMED",
+   "text": "The selected face and additive transport are formal symbolic structures introduced for the stated demand; they are not derived geometric objects."
+  },
+  {
+   "id": "C9",
+   "status": "UNRESOLVED",
+   "text": "Under the strict operational definition of obstruction, subdivision-invariance certification is neither obstruction removal nor structure construction and may justify a third rule R3."
+  },
+  {
+   "id": "C10",
+   "status": "CHECKED",
+   "text": "The record contains a nonzero-holonomy model with no face and a face-defect model with no metric; neither warrants a geometric curvature claim."
+  }
+ ],
+ "countermodels": [
+  "Original triangle with c(e_i)=1 and no 2-cells: holonomy 3 is nonzero but no face or curvature exists.",
+  "Triangle plus F with partial F=gamma and (delta c)(F)=3: a face defect exists with no metric, and filling does not force flatness.",
+  "Modulo-3 coefficient reduction maps the defect 3 to 0 and admits a potential, whereas the original integer record has no potential.",
+  "Adding F with partial F=gamma changes homology without changing c(gamma)=3, so topological filling cannot be treated as flatness.",
+  "Connected mod-3 cover obtained from normalized monodromy differs from the trivial loop character obtained by reducing raw edge values modulo 3."
+ ],
+ "operads": [
+  {
+   "name": "TransportBoundaryDefect",
+   "scope": "Finite directed graphs with additive abelian 1-cochains, formal reversal, concatenation, sum-preserving subdivision, and optional oriented 2-cell boundary incidences; separates unfilled-loop holonomy from face coboundary evaluation.",
+   "evidence": "Triangle RW-002 with exact defect 3, cover normalization, formal face (delta c)(F)=3, and modulo-3 comparison.",
+   "open_obligations": "Extend to multiple independent cycles and faces, shared boundaries, torsion coefficients, gcd normalization of loop values, and nonabelian composition only if later introduced."
+  }
+ ],
+ "antibodies": [
+  {
+   "name": "Holonomy-Filling-Quotient-Not-Curvature",
+   "scope": "Comparison records with closed cycles, optional formal faces, gauge-like vertex shifts, subdivision refinements, and coefficient quotients, but no metric or geometric structure.",
+   "evidence": "RW-001 holonomy-only antibody extended in RW-002 by face model without metric, nonzero face defect, and separation of raw coefficient quotient from normalized loop character.",
+   "open_obligations": "Check multi-face shared-edge cases, formalize when a separate 2-transport is required, and prevent physical-gauge interpretations of finite characters."
+  }
+ ],
+ "move_class": "ambiguous",
+ "move_class_note": "The selected face-plus-transport lift is structure_construction (R2). The coefficient quotient is ambiguous/lossy retargeting, while subdivision-invariance certification is neither under the strict obstruction criterion and is a candidate R3. The round therefore aggregates as ambiguous; R1/R2 do not collapse, and R3 remains scope-limited and unresolved.",
+ "ledger_line": "RW-002: cycle defect 3 is closed-1-cycle holonomy, not a face; added minimal formal face with (delta c)(F)=3 and additive transport. Mod-3 raw coefficient quotient gives potential, while normalized deck monodromy gives distinct nontrivial mod-3 character; no metric/geometry derived.",
+ "open_obligations": [
+  "Generalize TransportBoundaryDefect to multiple cycles and multiple faces, including shared edges and two-dimensional cohomology.",
+  "Determine when division of loop values by their gcd defines a canonical deck normalization.",
+  "Formalize which transformations are gauge, presentation refinement, or coefficient quotient.",
+  "Test whether certification/verification is an independent third operation once obstruction is defined operationally.",
+  "Introduce nonabelian composition only if a concrete failure of additive comparisons demands it."
+ ],
+ "next_prompt": "RW-003: MULTI-CYCLE, FACE-DEPENDENCE, AND NORMALIZATION TEST. Keep only finite symbolic data; do not assume geometry, metric, manifold, dimension, or physical gauge groups. Build a connected directed graph with two independent cycles and assign exact abelian comparisons in Z so that the subgroup of loop evaluations has gcd d>1, for example defects 2 and 3 on independent cycles. 1) Compute the loop evaluation homomorphism, the abelianized cycle lattice, and the Z-cover or covers; determine when division by d yields a well-defined normalized deck character and when no such division is canonical. 2) Compare raw coefficient reduction mod m with reduction of normalized monodromy; test m=2,3,5 and record kernel loss and potential existence. 3) Attach two formal oriented 2-cells with specified boundaries and one shared edge; compute all face defects and test whether cochain potentials, gauge shifts c->c+delta h, and face attachments commute with subdivision. 4) Separate again closed 1-cycles, fillings, holonomy, and face defects; explicitly construct one nonzero-holonomy/no-face model and one multi-face/no-metric model. 5) Continue the R1/R2 counterexample search by classifying every operation, especially proof certification, invariant normalization, quotienting, and rejection of a lift. Return strongest exact certificate, lift menu if a new demand arises, at most one operad and one antibody, and a self-contained next prompt. Do not name target symmetry groups or infer physics."
+}
