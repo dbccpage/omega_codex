@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "cd7d439126092c9c9ae1a28d92a131a479e761a015376f92cf0232fcf689afe4",
+  "prompt_file": "reggewalk_prompt_rw038-main-inco.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-038",
+  "source": "expedition_ii/RW-038/record.json",
+  "name": "AB-NOVELTY",
+  "scope": "Complex-amplitude novelty claim.",
+  "evidence": "Real parts solve the real equations and real matrices already realize noncommutativity.",
+  "open_obligations": "An admitted imaginary-valued demand could change this."
+}

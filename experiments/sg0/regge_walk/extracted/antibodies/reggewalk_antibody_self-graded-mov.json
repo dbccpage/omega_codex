@@ -1,0 +1,16 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-001": "8896bc685f987ef0e90de030775fab2635338936e04e2fe271f9ae671e86bf2e",
+    "RW-003": "396bf88847c7dd31605c9efda6b492ee82da00982d89e7941e137806e7af0753",
+    "RW-013": "132ca42a11c593d7891f9f7786be4cd7c003cb511fdb5d5a5d1da61081c5bd4f",
+    "RW-017": "7b4154500f6fc898caeca08f7391eff5aed1b65028c4878c395d22bbc783c5b6",
+    "RW-027": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+    "RW-030": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60"
+  },
+  "name": "AB-REVIEW: Self-Graded-Move-Class",
+  "definition": "- pattern: The model assigns its own R1/R2 move-class labels under a definition it chose; the resulting 18 ambiguous / 12 neither split is then at risk of being read as a test of R1/R2 exhaustiveness. It is not an independent test (consolidated report, R1/R2 section).\n- citations: RW-001–RW-030 throughout; explicitly unresolved at RW-003, RW-013, RW-017, RW-027. Rule: move-class labels are model self-reports; an exhaustiveness claim requires an independent grading definition.",
+  "source": "antibodies_and_operads.md"
+}

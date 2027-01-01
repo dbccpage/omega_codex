@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "81e18e8e6cd5684a4d2cde71f6dd81b2ef738ed17ad69411a0858d288f984399",
+  "prompt_file": "reggewalk_prompt_rw024-cokernel.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-024",
+  "source": "expedition_i/RW-024/record.json",
+  "name": "AbstractCokernelIsomorphism-Is-Not-Ambient-Subgroup-Equality",
+  "scope": "Quotients of Z^m by embedded subgroups generated after fixing D and appending one or more columns.",
+  "evidence": "RW-024 diag(2,2) example where distinct L+Zc and L+Zd yield isomorphic Z2 quotients.",
+  "open_obligations": "Classify embedded subgroups with isomorphic cokernels in higher rank and with torsion; do not conflate equality with isomorphism in later rounds."
+}

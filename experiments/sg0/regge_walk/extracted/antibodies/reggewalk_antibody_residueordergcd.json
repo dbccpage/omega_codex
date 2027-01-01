@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "54052333eefdd1b4b462393eee608c81e352b70cda3b572d21bdf1d360cb7e70",
+  "prompt_file": "reggewalk_prompt_rw026-character.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-026",
+  "source": "expedition_i/RW-026/record.json",
+  "name": "ResidueOrderGcd-Not-Quotient-Data",
+  "scope": "Appended column sets C in a finite presentation [D|C], with residue orders in coker(D).",
+  "evidence": "The 4x4 rank-three D example with equal one-column residue order 2 but different SNF cokernels.",
+  "open_obligations": "Test whether equal column-count and residue-order moments of higher order can still separate quotient types."
+}

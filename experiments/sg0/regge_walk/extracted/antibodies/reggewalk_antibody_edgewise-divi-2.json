@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8e4e87231392d31b652eb79e6db27214fc87bed88b805195e100c82e5e6c366e",
+  "prompt_file": "reggewalk_prompt_rw009-gauge-orb.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-009",
+  "source": "expedition_i/RW-009/record.json",
+  "name": "Edgewise-Divisibility-Is-Lift-Dependent",
+  "scope": "Connected directed graphs with additive Z-comparisons whose cycle sums are divisible by d, especially after signed subdivision and vertex-coboundary changes.",
+  "evidence": "RW-009 exhibits (5,7,0) versus (6,6,0) after subdivision of a 12-valued edge when d=6: chosen-lift edge divisibility differs while cycle-functional division by 6 remains integral and the two splits are coboundary-equivalent.",
+  "open_obligations": "Specify when a canonical tree/lift is intended, distinguish chosen-lift from orbit-existence claims, and test broken faces where coboundary shifts do not cancel."
+}

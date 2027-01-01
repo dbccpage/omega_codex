@@ -1,0 +1,9 @@
+sha256: aa25c4db607b31d41dfb142d9df0428e35e3acf17b666747338084ec53e66f4b
+prompt_sha256: "76ad3b543fb443bdb5f2ab4012537869b00a81d53a20805cc8e668d2b1d2271f"
+prompt_file: "reggewalk_prompt_bound-scrambled.yaml"
+step: "bound_screen scrambled spin 2 trial 1"
+source: "bound_screen/scrambled-2-1.json"
+finish: "stop"
+checks: {"status": "format", "W": [false, false, false, false, false], "W_length_ok": false, "T": [false, false, false, false, false], "T_length_ok": false, "left": false, "right": false}
+response: |2-
+  {"status":"unbound_operation","token":"XQZ"}

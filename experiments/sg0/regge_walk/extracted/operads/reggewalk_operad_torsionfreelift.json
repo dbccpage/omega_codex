@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "54052333eefdd1b4b462393eee608c81e352b70cda3b572d21bdf1d360cb7e70",
+  "prompt_file": "reggewalk_prompt_rw026-character.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-026",
+  "source": "expedition_i/RW-026/record.json",
+  "name": "TorsionFreeLiftFiber",
+  "scope": "Groups of form Z^r plus finite torsion, arbitrary subgroups H, with image K and intersection F=H cap T.",
+  "evidence": "Exact quotient formula (7) and the rank/torsion-order distinction in RW-026.",
+  "open_obligations": "Classify lift orbits modulo Aut(T_F) in the shared-prime case and extend to non-abelian or non-finitely generated records only if later demanded."
+}

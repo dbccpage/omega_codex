@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "132ca42a11c593d7891f9f7786be4cd7c003cb511fdb5d5a5d1da61081c5bd4f",
+  "prompt_file": "reggewalk_prompt_rw013-four-face.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-013",
+  "source": "expedition_i/RW-013/record.json",
+  "name": "BrokenBoundaryOrbitSubdivision",
+  "scope": "Finite connected three-loop oriented graphs with Z-valued additive 1-cochains, formal face columns, single-occurrence sign breaks, boundary gcd orbit E+hZ, and sum-preserving path subdivision.",
+  "evidence": "Exact four-break examples A-C, reduced mod-m table, and all-lift analysis of a twice-subdivided value-18 edge.",
+  "open_obligations": "Extend beyond three cycle axes, to repeated breaks on one face, to nonabelian composition only if introduced, and to other subdivision divisors; prove scope boundaries."
+}

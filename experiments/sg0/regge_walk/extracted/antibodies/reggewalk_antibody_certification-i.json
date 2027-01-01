@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+  "prompt_file": "reggewalk_prompt_rw027-extend-th.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-027",
+  "source": "expedition_i/RW-027/record.json",
+  "name": "Certification-Is-Meta-Check",
+  "scope": "Audits of already declared claims and finite symbolic records.",
+  "evidence": "RW-027 operational trigger criterion; no genuine third-rule counterexample found.",
+  "open_obligations": "Test whether any future certification operation requires an object not expressible by R1/R2; keep unresolved refutations separate from moves."
+}

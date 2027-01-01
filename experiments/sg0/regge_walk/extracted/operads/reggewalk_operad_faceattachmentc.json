@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "96caae1f43637bcb056ce5a7bb0d83bb085e499cf93653a89a175b7849c2989f",
+  "prompt_file": "reggewalk_prompt_rw008-non-satur.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-008",
+  "source": "expedition_i/RW-008/record.json",
+  "name": "FaceAttachmentCohomologyAudit",
+  "scope": "Finite connected directed graphs with Z-valued additive 1-cochains and formal directed 2-cell boundaries expressed in a cycle basis; ordered face attachments, duplicates, signed face reversals, and single-edge subdivisions included.",
+  "evidence": "RW-008 five-stage ladder, exact SNF/determinantal divisors, kernel bases, raw/primitive defect vectors, and separate modular closure/cocycle/exactness tests.",
+  "open_obligations": "Higher cells, torsion-valued coefficients, multiple subdivisions, non-saturated images after selective face deletion, and nonabelian composition only if later required."
+}

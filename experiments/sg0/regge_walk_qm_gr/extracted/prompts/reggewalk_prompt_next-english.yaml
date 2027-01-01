@@ -1,0 +1,5 @@
+sha256: b4ef4f0e9daff49adcc4692ccf4d11e76b6121f3e4f30a89467b8014fd544f74
+step: "next_screen english spin 2"
+sources: ["next_screen/english-2-1.json"]
+prompt: |2-
+  For ordinary spin j=2, evaluate the Ponzano-Regge 2-3 identity in the equal-spin case. Return the five Wigner 6j values W(x)={2 2 x;2 2 2} and the five signed summands T(x) for x=0 through 4, and the two sides of the identity. JSON only [[W0,...,W4],[T0,...,T4],W2 squared,sum T] quoted exact fractions.

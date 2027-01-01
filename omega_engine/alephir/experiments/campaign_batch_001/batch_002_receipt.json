@@ -1,0 +1,1160 @@
+{
+  "batch_id": "002",
+  "kind": "batch-run",
+  "verify_top_clusters": 2000,
+  "memory_cap": {
+    "limit_bytes": 2147483648,
+    "cgroup": "/sys/fs/cgroup/memory/aleph_campaign"
+  },
+  "build": {
+    "status": "partial",
+    "built": 157,
+    "files": 158,
+    "modules": {
+      "Aleph.ContextualCongruence": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 595488768
+      },
+      "Aleph.Contraction": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 596258816
+      },
+      "Aleph.ExtremalQuotient": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 603987968
+      },
+      "Aleph.SemanticQuotient": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 600322048
+      },
+      "Aleph.LiftReceipt": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 616439808
+      },
+      "Aleph.NormalForm": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 603553792
+      },
+      "Aleph.PortGluing": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 603717632
+      },
+      "Aleph.Spectrum": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 599388160
+      },
+      "Aleph.Transport": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 611205120
+      },
+      "Aleph.Counterexamples": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 644882432
+      },
+      "Aleph.TwoShipMemory": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 654307328
+      },
+      "Aleph.«0.0.0.0.0.MinusOne»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 662642688
+      },
+      "Aleph.«0.0.0.0.1.Mark»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 615890944
+      },
+      "Aleph.«0.0.0.0.2.Relation»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 620527616
+      },
+      "Aleph.«0.0.0.0.3.MarkReports»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 607576064
+      },
+      "Aleph.«0.0.0.0.4.FiberObstruction»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 623640576
+      },
+      "Aleph.«0.4.0.0.0.CyclePeriod»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 615329792
+      },
+      "Aleph.«1.2.0.0.46.SummarySufficiency»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 611229696
+      },
+      "Aleph.FiniteControlDescent": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 647790592
+      },
+      "Aleph.«0.2.3.1.1.TransformationDescent»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 627990528
+      },
+      "Aleph.«1.1.0.0.198.FiniteDistinction»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 657604608
+      },
+      "Aleph.FiniteDistinctionAlephCheck": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 611799040
+      },
+      "Aleph.HadamardGate": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 607490048
+      },
+      "Aleph.HamiltonJacobi": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 646242304
+      },
+      "Aleph.WitnessRelation": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 618409984
+      },
+      "Aleph.IRSource": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 611057664
+      },
+      "Aleph.IrLedgerCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 664805376
+      },
+      "Aleph.IrLedgerCounterexamples": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 662282240
+      },
+      "Aleph.LGGRPrimitiveDifference": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 645480448
+      },
+      "Aleph.Sciences.AmplitudeBridge": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 689459200
+      },
+      "Aleph.Sciences.BfLinkedFluxBraiding": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 620154880
+      },
+      "HWKernel": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 653164544
+      },
+      "FreeLinearization": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 624029696
+      },
+      "InnerProductAdmission": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 629039104
+      },
+      "HilbertWalkPhaseBlindPresentation": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 624201728
+      },
+      "Aleph.Sciences.BornPairingBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 631078912
+      },
+      "Aleph.Sciences.BoxReggeAction": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 665800704
+      },
+      "Aleph.Sciences.BoxSubdivision": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 634699776
+      },
+      "Aleph.Sciences.BuildabilitySetS": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 624586752
+      },
+      "Aleph.Sciences.CabelloVertexData": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 766001152
+      },
+      "Aleph.Sciences.ChiralSuperconductorCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 639246336
+      },
+      "ClassicalActionWave": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 682807296
+      },
+      "Aleph.Sciences.ClassicalActionCounterexamples": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 678182912
+      },
+      "Aleph.Sciences.ComponentQuantum": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 679956480
+      },
+      "Aleph.Sciences.ContextualityThresholds": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 641212416
+      },
+      "Aleph.Sciences.ContinuousTimeLocalityLimit": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 641581056
+      },
+      "Aleph.Sciences.ContinuumLiftBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 648581120
+      },
+      "Aleph.Sciences.Core": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 662687744
+      },
+      "Aleph.Sciences.CosmologicalCouplingReplay": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 685514752
+      },
+      "Aleph.Sciences.CptpChannelsStinespring": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 652046336
+      },
+      "Aleph.Sciences.DerivationDagQMClosure": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 945324032
+      },
+      "Aleph.Sciences.DiscreteDynamicsStone": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 660725760
+      },
+      "Aleph.Sciences.DynamicsDichotomy": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 654163968
+      },
+      "Aleph.Sciences.EmbeddingRelativity": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 656588800
+      },
+      "Aleph.Sciences.EntropyDefs": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 657502208
+      },
+      "Aleph.Sciences.ExactWitnesses": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 694550528
+      },
+      "Aleph.Sciences.FermionGinCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 658731008
+      },
+      "Aleph.Sciences.FermionSignCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 652414976
+      },
+      "Aleph.Sciences.FermionSignOrbits": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 659595264
+      },
+      "Aleph.Sciences.FermionSignThetaTermComplexWeight": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 654893056
+      },
+      "Aleph.Sciences.FieldEquationConstraintReplay": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 668450816
+      },
+      "Aleph.Sciences.FiniteOperationalClosureContract": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 660041728
+      },
+      "Aleph.Sciences.FiniteQFTAndGravity": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 787918848
+      },
+      "Aleph.Sciences.FiniteQM": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 886169600
+      },
+      "Aleph.Sciences.GaugeAuthorForcingCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 677433344
+      },
+      "Aleph.Sciences.GinAndKitaev": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 678572032
+      },
+      "Aleph.Sciences.GleasonRationalPlane": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 685387776
+      },
+      "Aleph.Sciences.GroupParameter": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 677048320
+      },
+      "Core": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 670703616
+      },
+      "ProjectionFiberPrimitiveDifference": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 668778496
+      },
+      "FiberQuotientEquivalence": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 669126656
+      },
+      "FinitePresentedCarrier": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 673533952
+      },
+      "PhaseFiber": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 669429760
+      },
+      "InterferenceNonDescent": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 673980416
+      },
+      "FiberDynamicsCongruence": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 671969280
+      },
+      "LiteralInvariance": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 671903744
+      },
+      "ProjectionEscapeResidual": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 667992064
+      },
+      "SelectedProjectedMap": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 667848704
+      },
+      "UniqueDescendedDynamics": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 675119104
+      },
+      "DescentFailureWithoutEscape": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 672751616
+      },
+      "ReportDynamics": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 672976896
+      },
+      "TensorCompositionBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 668917760
+      },
+      "Aleph.Sciences.HWCarrierThread": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 680062976
+      },
+      "ReversibilityGate": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 671494144
+      },
+      "PermutationUnitary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 678490112
+      },
+      "Aleph.Sciences.HWThread": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 671391744
+      },
+      "Aleph.Sciences.HappyMincut": {
+        "status": "OVER_2GB",
+        "exit": 1,
+        "oom_kills": 1,
+        "cgroup_peak_bytes": 2147483648,
+        "output_tail": "✖ [2/2] Building Aleph.Sciences.HappyMincut (78s)\ntrace: .> LEAN_PATH=/tmp/aleph_campaign_batch_002/.lake/build/lib/lean /tmp/lean-install/lean-4.35.0-linux/bin/lean /tmp/aleph_campaign_batch_002/Aleph/Sciences/HappyMincut.lean -o /tmp/aleph_campaign_batch_002/.lake/build/lib/lean/Aleph/Sciences/HappyMincut.olean -i /tmp/aleph_campaign_batch_002/.lake/build/lib/lean/Aleph/Sciences/HappyMincut.ilean -c /tmp/aleph_campaign_batch_002/.lake/build/ir/Aleph/Sciences/HappyMincut.c --setup /tmp/aleph_campaign_batch_002/.lake/build/ir/Aleph/Sciences/HappyMincut.setup.json --json\nerror: Lean exited with code 137\nSome required targets logged failures:\n- Aleph.Sciences.HappyMincut\nerror: build failed\n"
+      },
+      "Aleph.Sciences.HeisenbergRepresentationUniqueness": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 622964736
+      },
+      "Aleph.Sciences.HigherDimConductorBounds": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 593682432
+      },
+      "Aleph.Sciences.KitaevSectorBlock": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 919666688
+      },
+      "Aleph.Sciences.L1ResidualSectorWeights": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 888496128
+      },
+      "Aleph.Sciences.LatticeGaugeManybodyBenchmark": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 902250496
+      },
+      "Aleph.Sciences.LaughlinRootAmbiguity": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 918294528
+      },
+      "Aleph.Sciences.LossLedgerAssociativity": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 922722304
+      },
+      "Aleph.Sciences.MeronCharacter": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 898928640
+      },
+      "Aleph.Sciences.MeronClusterInvolution": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 901705728
+      },
+      "Aleph.Sciences.NoSignallingCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 919515136
+      },
+      "Aleph.Sciences.OperationalAxiomSelection": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 900227072
+      },
+      "Aleph.Sciences.PrimToQmSelection": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 895463424
+      },
+      "Aleph.Sciences.QcLimitsSchedules": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 904777728
+      },
+      "Aleph.Sciences.RaveraDfmFiniteToContinuum": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 996155392
+      },
+      "Aleph.Sciences.ReadoutControls": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 902590464
+      },
+      "Aleph.Sciences.ReadoutObstructions": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 1108267008
+      },
+      "Aleph.Sciences.RefinementSubsystemTower": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 908394496
+      },
+      "Aleph.Sciences.ReggeWdwCore": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 930840576
+      },
+      "Aleph.Sciences.TensorCommutingCorrelationFrontier": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 909766656
+      },
+      "Aleph.Sciences.TerminalPriceList": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 912490496
+      },
+      "Aleph.Sciences.TorusDistance": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 1114742784
+      },
+      "Aleph.Sciences.TowerTopologicalCompletion": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 911429632
+      },
+      "Aleph.Sciences.U1SelectorBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 911106048
+      },
+      "Aleph.Sciences.VarietyGraphLean": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 922480640
+      },
+      "Aleph.Sciences.WeylCcrResidual": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 947601408
+      },
+      "Aleph.Sciences.WorldCovariantWignerYanase": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 931561472
+      },
+      "Aleph.Sciences.WorldRebitHiddenDirection": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 938622976
+      },
+      "PrimitiveDifference": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 941326336
+      },
+      "WorldPresentation": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 919937024
+      },
+      "WorldFiniteReconstruction": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 929464320
+      },
+      "Aleph.Sciences.WorldReconstructionRetraction": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 934993920
+      },
+      "Aleph.Sciences2.BornPairingBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 908759040
+      },
+      "BornPairingBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 924225536
+      },
+      "ContinuousDynamicsFork": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 933171200
+      },
+      "IrreversibleFork": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 918306816
+      },
+      "Aleph.Sciences2.FiniteHilbertBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 939024384
+      },
+      "Aleph.Sciences2.HWCarrierThread": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 918319104
+      },
+      "HWCarrierThread": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 929763328
+      },
+      "HWThread": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 920887296
+      },
+      "OperatorAlgebraShadow": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 920584192
+      },
+      "ProbabilitySimplex": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 923144192
+      },
+      "Aleph.Sciences2.HWFullThread": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 930402304
+      },
+      "Aleph.Sciences2.HWThread": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 919003136
+      },
+      "U1SelectorBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 926056448
+      },
+      "Aleph.Sciences2.HilbertWalkCircle": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 926420992
+      },
+      "HilbertWalkSameContract": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 928641024
+      },
+      "Aleph.Sciences2.HilbertWalkGleason": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 922202112
+      },
+      "Complexification": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 924520448
+      },
+      "HilbertWalkCircle": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 927158272
+      },
+      "HilbertWalkGleason": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 922583040
+      },
+      "MatrixFiniteRecovery": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 938315776
+      },
+      "HilbertWalkGleasonFin": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 939085824
+      },
+      "BilinearProduct": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 936923136
+      },
+      "HilbertWalkInterface": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 946528256
+      },
+      "Aleph.Sciences2.HilbertWalkGleasonExtras": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 945078272
+      },
+      "HilbertWalkGleasonExtras": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 947462144
+      },
+      "Aleph.Sciences2.HilbertWalkGleasonExtrasDropOne": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 937410560
+      },
+      "DilationCount": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 935051264
+      },
+      "HilbertWalkGleasonExtrasDropOne": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 939933696
+      },
+      "Aleph.Sciences2.HilbertWalkGleasonFinish": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 938156032
+      },
+      "Aleph.Sciences2.U1SelectorBoundary": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 920272896
+      },
+      "Aleph.Sciences2.WorldReconstructionRetraction": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 917798912
+      },
+      "Aleph.UniqueMarkQuery": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 924995584
+      },
+      "Aleph.UnorderedPairs": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 922525696
+      },
+      "Aleph.«1.1.0.0.13.DyadicPresentation»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 932044800
+      },
+      "Aleph.WitnessedDifference.ActionPhaseRefinement": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 925380608
+      },
+      "Aleph.«1.1.0.0.141.ProposalAdmissionBridge»": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 930201600
+      },
+      "Aleph.WitnessedDifference.ActionSufficiency": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 961908736
+      },
+      "Aleph.WitnessedDifference.AdaptiveQueryBudget": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 945442816
+      },
+      "Aleph.WitnessedDifference.AdjointProbing": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 974880768
+      },
+      "Aleph.WitnessedDifference.AnonymousWitnessStep": {
+        "status": "BUILT",
+        "exit": 0,
+        "oom_kills": 0,
+        "cgroup_peak_bytes": 928989184
+      }
+    }
+  },
+  "export": {
+    "status": "ran",
+    "exit": 0,
+    "oom_kills": 0,
+    "cgroup_peak_bytes": 2147483648,
+    "declarations": 10199,
+    "clusters_total": 972,
+    "corpus_whole": false
+  },
+  "replay": {
+    "status": "unavailable",
+    "detail": "refused:replay-binding-mismatch"
+  },
+  "verification": {
+    "status": "incomplete"
+  },
+  "binding": {
+    "git_head": "74a7dbf44ec474f44834f8e469ae3b8a4684dc7d",
+    "manifest_sha256": "9f36ed58ddb96ff9cbfcbb35f54a19f27c335c9aac751c949d4f9d7401b58b52",
+    "source_sha256": {
+      "Aleph/ContextualCongruence.lean": "f0b2801229c59e5426f0a015079a9f810eb4a0044653778c2c5cf66b087f63bf",
+      "Aleph/Contraction.lean": "b1476eb124520ff50c9a9f65946d3b160d25801d2296d20ee6e73faad48fe9a5",
+      "Aleph/Counterexamples.lean": "99f47aec988ea2af301581724aa3ceecdf0548db66b39d7dbd48890e568a1d8e",
+      "Aleph/ExtremalQuotient.lean": "03ace58fb8049a3607793da44855744b09bed77b556118bd4fd2d33a572f46a2",
+      "Aleph/FiniteControlDescent.lean": "e3e7b1fb6e7542d3fad062d45765a2af22af5a448a6103e8b9babfba89b7a43d",
+      "Aleph/FiniteDistinctionAlephCheck.lean": "3adef12ff157923b4f127013ba09117269a3446f493764a85503ab31e0091632",
+      "Aleph/HadamardGate.lean": "2c4161d4204a187240f301ac64729ebdb79a61b52c23892c55cd93cd4df42098",
+      "Aleph/HamiltonJacobi.lean": "b966971f985b16fd6da2246fe93a0440edc4f81905b0f1f7ede7c4b69e2eeaec",
+      "Aleph/IRSource.lean": "dc94997e3ab53a42256474906a5f15df2230b6cd2a0de9ae16883b7b5aadb5b8",
+      "Aleph/IrLedgerCore.lean": "e0f3a76fd895c370a847db79beb81abaa8a6d4c322a531016fc1c20028e51af0",
+      "Aleph/IrLedgerCounterexamples.lean": "3c8df14e1a71ad76b7c23abd8a4c4ddf661e30dacb08500c78e042c2828d720d",
+      "Aleph/LGGRPrimitiveDifference.lean": "dc98060c949b4910677f9b53726dd7a08a8774c5837030436288cd9e0a5bafb9",
+      "Aleph/LiftReceipt.lean": "f1642bfc648d5d0d3678bc6fc786cfffc5723a3e407e02def11a403c2096d556",
+      "Aleph/NormalForm.lean": "f9b31a68c2be59297b133f40391fa3e39270745f60d2cffdc7268651117ed42c",
+      "Aleph/PortGluing.lean": "59001960d066ad67501ce4cc16d8f6ddaf4c04f1a6feb091bda48a85b5dcbedc",
+      "Aleph/Sciences/AmplitudeBridge.lean": "886654b3b9b0b44f511136e188b889b90130842c3fec5f095a50b8affe0856bb",
+      "Aleph/Sciences/BfLinkedFluxBraiding.lean": "23a7a202572778b614eb868d6f7a9106906dec8dca46e74dda43ae941773ffed",
+      "Aleph/Sciences/BornPairingBoundary.lean": "bd4e9d4aa5a40b052a7242a0ba22792fecc33b564c0a0e82adfadbe0aa2e1da6",
+      "Aleph/Sciences/BoxReggeAction.lean": "7a9492ff3a31f3365c2e245c22cb0c1c915900ddc295eac50285b40dcd2b7c51",
+      "Aleph/Sciences/BoxSubdivision.lean": "82048b08974877c64128b723fe84102ec0eb274b5689a59a82594fe57c816587",
+      "Aleph/Sciences/BuildabilitySetS.lean": "f69465a9e85f09e2f883281a830c7c3f2723944b57ff19dd78a1533550246bf0",
+      "Aleph/Sciences/CabelloVertexData.lean": "d797ec55f41a9f7f5306bc1ab0eb9e4662c4a5d3cc60ef6f00a995b816e3f7fe",
+      "Aleph/Sciences/ChiralSuperconductorCore.lean": "db6ea9e1c9c6f3fa28797420bfef20cce4a1c85a2eb0dc7068ee1fbb8a6c5f49",
+      "Aleph/Sciences/ClassicalActionCounterexamples.lean": "2db8226a51d01957906bf86131b0b035eb677988e4e4c7ce188f581389dcfe6c",
+      "Aleph/Sciences/ComponentQuantum.lean": "d4afdc5f11fb503d0a7bebd56a9a2001a36b4b17a5f81501c1cb241038b64fe3",
+      "Aleph/Sciences/ContextualityThresholds.lean": "17f626a538d65a7e8eb617fa0e59528e0e978dbad4afc5d8079ac5b898f28d11",
+      "Aleph/Sciences/ContinuousTimeLocalityLimit.lean": "c49a28c89f164bf5ccb78c35b1750860b4966beca8edf959c311ed1f2226cca2",
+      "Aleph/Sciences/ContinuumLiftBoundary.lean": "eeabdc00732b8733cb4d4f68b617293b83476fbb30de5fe687019a7b049a3f32",
+      "Aleph/Sciences/Core.lean": "4af69d56e93e520132b4615574fd5d86f46b9c6a404d88d8397ffc622cce337c",
+      "Aleph/Sciences/CosmologicalCouplingReplay.lean": "f3940fe713968612f4c61dc9507099e467abc5ca758232c1f544177424c1ebe4",
+      "Aleph/Sciences/CptpChannelsStinespring.lean": "3cd88e9eb36de6c3b97bd041160937cdfae787c41bcdafb0c0a2eb25cf0f1b4a",
+      "Aleph/Sciences/DerivationDagQMClosure.lean": "f30b25080df4db12bae22d9a9606e86de88139164c6b344c30d07348a108b09d",
+      "Aleph/Sciences/DiscreteDynamicsStone.lean": "5300cd8b6228711a931bfd3decbfea4ff1274e8114c54e98fc9a09a44a4b2429",
+      "Aleph/Sciences/DynamicsDichotomy.lean": "c1b32df463553a0eab0784aef3c277efdf43b798f7e138aabc60cd261cc1b7dc",
+      "Aleph/Sciences/EmbeddingRelativity.lean": "e2591a90e7992518ba758c2c203c04cc2b7033a3ff9f47220baaf30eae928691",
+      "Aleph/Sciences/EntropyDefs.lean": "d6f1791338327c064788fff5520aa01f97c05aa9cec1e8bf98924380f1218f6f",
+      "Aleph/Sciences/ExactWitnesses.lean": "c66b2686de8285a9ec1510ecf4b38b87a003569cb4bb7832da191a34a69915ab",
+      "Aleph/Sciences/FermionGinCore.lean": "92724e6337035d449e79589a24ef4dd25a58e19130f1e0b1ea42bbe78cbfbc50",
+      "Aleph/Sciences/FermionSignCore.lean": "9e2c72566620ab9d1981e20bbfac6ac250f8a351736d6160170ba434c7f6bb99",
+      "Aleph/Sciences/FermionSignOrbits.lean": "5aba532360fce7757d5db791f087e0a50bf4a544907a832bdc9ead99b51f88af",
+      "Aleph/Sciences/FermionSignThetaTermComplexWeight.lean": "0c5b529e46ce6a12d1a765a3c590ef760dee405fc5ff99095e207c1c8ab481a2",
+      "Aleph/Sciences/FieldEquationConstraintReplay.lean": "68074a8cc7ad3e5f4432573ad56f28f88fa15ab63299a4c3a7c4f5437a8195a6",
+      "Aleph/Sciences/FiniteOperationalClosureContract.lean": "8434bf1ab98c89fd171dc8ac793c3fc4107074f1c0b9b2ea1c7d462eb48fdc0f",
+      "Aleph/Sciences/FiniteQFTAndGravity.lean": "166abd2a80cdc87913e31219b5199dae9c13d3b6fd941d3ad46738a840efb253",
+      "Aleph/Sciences/FiniteQM.lean": "0720aa77c77ffeeedc1304e6e51a8f626d0ad94ebdf47ce9e6785fc7b30992e6",
+      "Aleph/Sciences/GaugeAuthorForcingCore.lean": "2818fba3d25f4ddcc5956e8139c78718813f8f389aaa19291e67f570de9f4a4f",
+      "Aleph/Sciences/GinAndKitaev.lean": "ec49096e275926cbf106894d7c6a5bd62e00b8da04277761796343096e942ecc",
+      "Aleph/Sciences/GleasonRationalPlane.lean": "3d62f278d1753d10d6ea2397382c6791445dae030a3c71b9b9068b85c677109f",
+      "Aleph/Sciences/GroupParameter.lean": "e56b05815d89577bf66d6398e33d13dbbdac97f3ea67385ab2e3ce8735558ee2",
+      "Aleph/Sciences/HWCarrierThread.lean": "d1faf22b3eec92dade60823fea345c9ed196bd0b7627959bdcb871467dbec68a",
+      "Aleph/Sciences/HWThread.lean": "7974b1c78770e636bf2d4adc6dd1f3f2e465f652f8652900a7799d9148b20163",
+      "Aleph/Sciences/HappyMincut.lean": "bba499cd3583c20357e7ab63c6682f300f1d5b2eabeab39dd2eed573826e68fc",
+      "Aleph/Sciences/HeisenbergRepresentationUniqueness.lean": "5db64dc7733b28d163134bd1b5e8e05caff1e04b3b33b613f483a4c48b3aa11e",
+      "Aleph/Sciences/HigherDimConductorBounds.lean": "93398f07905c6de841db9bdf08a7e144caca27a8562fe5f4e06c400cf82eb75b",
+      "Aleph/Sciences/KitaevSectorBlock.lean": "d440e663b520702584fe3c9ef5c0a857c6fbe00f1602d8bb96dbecaaaf531b0d",
+      "Aleph/Sciences/L1ResidualSectorWeights.lean": "3db6ba790277febc7668d374a74ebf0a8e16433684f7dfe2ddfc656db00d3908",
+      "Aleph/Sciences/LatticeGaugeManybodyBenchmark.lean": "d0f6025b5754b9f173c8065d0784e857575c308a9c690c8005deecf264018e05",
+      "Aleph/Sciences/LaughlinRootAmbiguity.lean": "2d597f04b4a43a9237e3adca9dbd91c61bf4c4ab5eb60476d031b14abf73df09",
+      "Aleph/Sciences/LossLedgerAssociativity.lean": "6fdd211186f9bf786976a78ce27f7b209fd93bf587b55946751b2728079e1549",
+      "Aleph/Sciences/MeronCharacter.lean": "8300f839c0d7dfba742391b23a1bad163f8d4b726f374dfeee3f1d7fac957107",
+      "Aleph/Sciences/MeronClusterInvolution.lean": "abed06436f85e74cd681777cd8f6c584699bf35228eeddb69b4f5c77c11fda1f",
+      "Aleph/Sciences/NoSignallingCore.lean": "4e47703d75d5163dcad419f83acf9775ac32d665b4350b111adfa6491a81313e",
+      "Aleph/Sciences/OperationalAxiomSelection.lean": "d0ba11936a3a09f38ec51eec226cf79dbcf5460ecc725fbdce8ae3470900ff9b",
+      "Aleph/Sciences/PrimToQmSelection.lean": "0cfda6b1b2e7fb1c69cdf2b2d5db2270e0a1f3967b4e6ef18f8a57ebf7072173",
+      "Aleph/Sciences/QcLimitsSchedules.lean": "42e8364c9c568e9ba04aa8d70e1b92e99c2794c12316e28e5f5bd5d606a4d4bb",
+      "Aleph/Sciences/RaveraDfmFiniteToContinuum.lean": "d357012b7ae1ff28e31ef567f7dbd7f71ac5a2d0edcfd80d939b00dbf8235f2b",
+      "Aleph/Sciences/ReadoutControls.lean": "6b05d4baa397cb178da6c5586ed33dc194308068c456debad67acdd0ce7b8749",
+      "Aleph/Sciences/ReadoutObstructions.lean": "6f57ac4c4fcf4ecc20c65e00c84982fe16986a344093933e4853af3dcc6a500d",
+      "Aleph/Sciences/RefinementSubsystemTower.lean": "56405807692b178eca08d14d68312976afb56656308d33576f50b059414b1427",
+      "Aleph/Sciences/ReggeWdwCore.lean": "dc573577ed3704fb60b858e79e7faf8ed6a4f9232889507655fb2b2684eb2462",
+      "Aleph/Sciences/TensorCommutingCorrelationFrontier.lean": "46040bfc1483af811320d8a713429c75349c99cbbe2a678ad305c6c876962f98",
+      "Aleph/Sciences/TerminalPriceList.lean": "18c37304537d499811e532eb759a56c5810a1c5ad37ab64b56c8e2e9c45b6d28",
+      "Aleph/Sciences/TorusDistance.lean": "6929b6d722d326a8e4c36d1d060debc3962eb9be16c0b080c55e045d946fca15",
+      "Aleph/Sciences/TowerTopologicalCompletion.lean": "7b4954d2f2be82ac145abeb0d21105e5578499795710ac36ae226d7974361350",
+      "Aleph/Sciences/U1SelectorBoundary.lean": "8157a6d36ffec72cf385fff4529259c21d25c609cd8426b31bc0ada85ab5c331",
+      "Aleph/Sciences/VarietyGraphLean.lean": "97163d3a000068c66211a40359181919f2f8339a702d60a77b51d0e08e0e2dd0",
+      "Aleph/Sciences/WeylCcrResidual.lean": "1fb122208bfb6d8d0accc9326ff7c34ac97ffdf087807f890e9ffac6421e8f73",
+      "Aleph/Sciences/WorldCovariantWignerYanase.lean": "d839a69458fde254f4c5cffedcadee53f28299450a46dbf2834f4c48d6c5efcc",
+      "Aleph/Sciences/WorldRebitHiddenDirection.lean": "44a34d29a51b05a5306d7349d8470797e5162410d40b55bce6533887eedc3afa",
+      "Aleph/Sciences/WorldReconstructionRetraction.lean": "5983fef9a0b751e0fb4bcc791221719ae03bb6db6136284c31cae1fe9148d0fc",
+      "Aleph/Sciences2/BornPairingBoundary.lean": "94aa96683c1fffadc42911ea413227a3a9df8e55f53d0b747792fd617f65a477",
+      "Aleph/Sciences2/FiniteHilbertBoundary.lean": "1b1b4d1524dfbd66dc8b509f589469ba4ca6529b579e62935fb25f09187597b5",
+      "Aleph/Sciences2/HWCarrierThread.lean": "8e3117c0f898919f61f75721585c1a66dcd608391f082f8752e144421bee0303",
+      "Aleph/Sciences2/HWFullThread.lean": "909b6437ebc315181a9d1c0bc7a3ea77c584e8f9de35237517fa7cce0ab79b89",
+      "Aleph/Sciences2/HWThread.lean": "0c27ce877878887ef08b9dc53d19bb508b72560e19c9ff4a9c86c50f2baa8767",
+      "Aleph/Sciences2/HilbertWalkCircle.lean": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa",
+      "Aleph/Sciences2/HilbertWalkGleason.lean": "42c9d771c0f1c717bcf7673918fe0ee69046418ca70c1f6fd8ee9972977f9d30",
+      "Aleph/Sciences2/HilbertWalkGleasonExtras.lean": "cceaa5fef1ac1b4a880ca5a91f675de5ead5c3850d2bc22dcc0dd296630334b4",
+      "Aleph/Sciences2/HilbertWalkGleasonExtrasDropOne.lean": "1775f5c8d4c99a99d01cc3465fa8e0abaa7c66f0c1f546da02be6a54d911d11d",
+      "Aleph/Sciences2/HilbertWalkGleasonFinish.lean": "d17eada69f37e9abb28ebc93122facd32716683618eed2c8e19e2b952b84daeb",
+      "Aleph/Sciences2/U1SelectorBoundary.lean": "ef8c1410ff977f0acde7826ea3029843e93d82209b16e708303a3b0591b48702",
+      "Aleph/Sciences2/WorldReconstructionRetraction.lean": "3f02c17492d41cc1c356904591b5c30e21039d29004448cd1dc8b151bea8a5ba",
+      "Aleph/SemanticQuotient.lean": "fb886958a32418fe93d02eca81063ab7b63e54eed0e9a09753e8f28f94dfecad",
+      "Aleph/Spectrum.lean": "84771331366be63dafdfe82d8e400827f7ab632631a68dea1137b81e73a91381",
+      "Aleph/Transport.lean": "7eef0a60f62b809df49ced3669950b52b0654fa3a7960e618d922968686fd638",
+      "Aleph/TwoShipMemory.lean": "18f5a2ddf9924c07f83c8e6195c790f4b90ef30ff6a34eec749bfd7ae725ca1f",
+      "Aleph/UniqueMarkQuery.lean": "bd65b2c3a4de21408c2d6f934946ae27599bd209f9ccfa42957c6b0f90205637",
+      "Aleph/UnorderedPairs.lean": "3c55b537e26954485c5fda21109187b0b3e387de4600931d34cb07f0d50b321f",
+      "Aleph/WitnessRelation.lean": "088f21d22d8373be2a2fc655d05c581ea8b234ed8d5eb0444810a91b9267feff",
+      "Aleph/WitnessedDifference/ActionPhaseRefinement.lean": "2697d5885ea4f4fa2e300e476285544c3f095a3983f791993c153610a0eeabcf",
+      "Aleph/WitnessedDifference/ActionSufficiency.lean": "81fb879308c34052ada2fc4ff7241d23aa9d1a0ff18ef4e64ef9b9a300da2235",
+      "Aleph/WitnessedDifference/AdaptiveQueryBudget.lean": "702bff4645863e9d99c92a0be71379497d96a2640cad1d40f96802d2990cedb4",
+      "Aleph/WitnessedDifference/AdjointProbing.lean": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc",
+      "Aleph/WitnessedDifference/AnonymousWitnessStep.lean": "9408aa0f5161f0f0b52a5b2a453f0924343602455b7a4c374e82e333033006ee",
+      "Aleph/0.0.0.0.0.MinusOne.lean": "fbb6de42a8d9b69e454d13549b3445e5adc72ff7458069b4f229b5762687310a",
+      "Aleph/0.0.0.0.1.Mark.lean": "b153ae1ece931bcfcaf7563a2ccf2b60dbd519ea93c0e417a3e2336e299a73a8",
+      "Aleph/0.0.0.0.2.Relation.lean": "37c36cddcc1929078bfe7f20a1973d974e20e6e1cf75a206580104309e3cf58a",
+      "Aleph/0.0.0.0.3.MarkReports.lean": "a171f3e7b63e9308f43eaf0dfb74c848926cb78c34b2fe0c629f07718398a92a",
+      "Aleph/0.0.0.0.4.FiberObstruction.lean": "2c88e506b775dd9cb0b9792411ffff3183790f05d98f85bd762a8911336d0b64",
+      "Aleph/0.2.3.1.1.TransformationDescent.lean": "e34bb11cba9a3a686106eb53a3d6a8e35bc20ec157cb7d55119a13f2ee31f540",
+      "Aleph/0.4.0.0.0.CyclePeriod.lean": "5a7976685c6d164917f3f7be20729b41b4e4f5509b88cf6c2b76994f861bb16c",
+      "Aleph/1.1.0.0.13.DyadicPresentation.lean": "223c41543745b28c94249eabadd2b307cee4b1287a2504d051ab8e261c20921c",
+      "Aleph/1.1.0.0.141.ProposalAdmissionBridge.lean": "9c401ee8e410dea80131094650654219719319126b39a40bdf2dd1192cb49a0a",
+      "Aleph/1.1.0.0.198.FiniteDistinction.lean": "3243419adb1ddb9c578abdc9db9df74a68be0635cf6382e96b88698311ecad36",
+      "Aleph/1.2.0.0.46.SummarySufficiency.lean": "5dffc7673740784d85359c5aafec618684ff058b99c7e31c893a565e6970f925",
+      "Aleph/SciencesTFQMPaper/BilinearProduct.lean": "4f8a0b0fa545b236994c9500ea184e2e9dc5b23432a2052bc55af8fa1313e194",
+      "Aleph/SciencesTFQMPaper/BornPairingBoundary.lean": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
+      "Aleph/SciencesTFQMPaper/ClassicalActionWave.lean": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+      "Aleph/SciencesTFQMPaper/Complexification.lean": "c975faaac47ea63dbbbfb40959b5af8c0cee04edb5a5c91f39f912fae741f6cf",
+      "Aleph/SciencesTFQMPaper/ContinuousDynamicsFork.lean": "135a00f4b383fbdc849d9acd1cd61ee738bfd656be50fe2b490db89041c8e36b",
+      "Aleph/SciencesTFQMPaper/Core.lean": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
+      "Aleph/SciencesTFQMPaper/DescentFailureWithoutEscape.lean": "c5b387d199feb989e4d449d42eac89e72e6f9f3c506391392e412e2039fa0e7c",
+      "Aleph/SciencesTFQMPaper/DilationCount.lean": "198084a957db9760359e0116a20bd53cf31db0a5a0db833632efe71a48d5349d",
+      "Aleph/SciencesTFQMPaper/FiberDynamicsCongruence.lean": "c63957a24ee34bc2a75d47449b6594a5a22345785701cd083ee995d839fcecdd",
+      "Aleph/SciencesTFQMPaper/FiberQuotientEquivalence.lean": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f",
+      "Aleph/SciencesTFQMPaper/FinitePresentedCarrier.lean": "46dfe8222b1ac7917a4176730bfbf73908bf4a26a99e7c19b613a48f78ced9c6",
+      "Aleph/SciencesTFQMPaper/FreeLinearization.lean": "df797ac754faae1dd75b73b4f1447a7cb7ec5b0e74db3ca805fecd98a34dc03e",
+      "Aleph/SciencesTFQMPaper/HWCarrierThread.lean": "2ee43704c6ae9e888a0a04a55ed0df2a35a426c08d539f37463e73ec3a631b65",
+      "Aleph/SciencesTFQMPaper/HWKernel.lean": "de495ad4e6a259383fb7932d8877a6962feca321c0f1f1211ae51b56de24e04b",
+      "Aleph/SciencesTFQMPaper/HWThread.lean": "097d6b36a19c152fd61a0cba079a4ab00d6ab848b703f5ac32f4b01637eb6eca",
+      "Aleph/SciencesTFQMPaper/HilbertWalkCircle.lean": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa",
+      "Aleph/SciencesTFQMPaper/HilbertWalkGleason.lean": "42c9d771c0f1c717bcf7673918fe0ee69046418ca70c1f6fd8ee9972977f9d30",
+      "Aleph/SciencesTFQMPaper/HilbertWalkGleasonExtras.lean": "cceaa5fef1ac1b4a880ca5a91f675de5ead5c3850d2bc22dcc0dd296630334b4",
+      "Aleph/SciencesTFQMPaper/HilbertWalkGleasonExtrasDropOne.lean": "1775f5c8d4c99a99d01cc3465fa8e0abaa7c66f0c1f546da02be6a54d911d11d",
+      "Aleph/SciencesTFQMPaper/HilbertWalkGleasonFin.lean": "a33c2aa3109d5a5c9cf79e8e032720afc39d76841c9ee781eedaddb13c98b0d9",
+      "Aleph/SciencesTFQMPaper/HilbertWalkInterface.lean": "7c3e814fb15d303798bd5e66baddec08ede2033a7471e83f03bb178e7a2eb9c5",
+      "Aleph/SciencesTFQMPaper/HilbertWalkPhaseBlindPresentation.lean": "e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04",
+      "Aleph/SciencesTFQMPaper/HilbertWalkSameContract.lean": "2eb51f295c76c23187d8f9edb6f0282199b1d867abe698b1cae2fe5a5d519d09",
+      "Aleph/SciencesTFQMPaper/InnerProductAdmission.lean": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
+      "Aleph/SciencesTFQMPaper/InterferenceNonDescent.lean": "a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94",
+      "Aleph/SciencesTFQMPaper/IrreversibleFork.lean": "de5e5f49b8a7331c5b47332a17f271d9de19b7cd4364e7efe319b53aff075f12",
+      "Aleph/SciencesTFQMPaper/LiteralInvariance.lean": "89e65e9e624c33c37bbcffea5c3e57a18a0cfe505fedeaf043ea6f0761bdc063",
+      "Aleph/SciencesTFQMPaper/MatrixFiniteRecovery.lean": "f39c5115b87c8ba91855ccc49a50b6fafc088822dac36416feacf972fc592e91",
+      "Aleph/SciencesTFQMPaper/OperatorAlgebraShadow.lean": "de5afdd4f30362f888b675aec2108d2c5829d3b672f9cf16ead20ee3ace415cc",
+      "Aleph/SciencesTFQMPaper/PermutationUnitary.lean": "7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263",
+      "Aleph/SciencesTFQMPaper/PhaseFiber.lean": "ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300",
+      "Aleph/SciencesTFQMPaper/PrimitiveDifference.lean": "f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4",
+      "Aleph/SciencesTFQMPaper/ProbabilitySimplex.lean": "94547b50c80b02dfef733d5adb798e338d8a6feeebe02e82dade7f5ebe9f7f8a",
+      "Aleph/SciencesTFQMPaper/ProjectionEscapeResidual.lean": "afec9199ee01673964d5c80d0a59f749dee4b9c12d95684e15ee5ca27b2883b8",
+      "Aleph/SciencesTFQMPaper/ProjectionFiberPrimitiveDifference.lean": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee",
+      "Aleph/SciencesTFQMPaper/ReportDynamics.lean": "096ef213b04f42c07613168c7e40163e6d18f3221b21f3c85dd56354ba747516",
+      "Aleph/SciencesTFQMPaper/ReversibilityGate.lean": "2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677",
+      "Aleph/SciencesTFQMPaper/SelectedProjectedMap.lean": "b736eaf34038ec68735c0acff5aec42f87e612dff50d0c6e952ee277e4f436f9",
+      "Aleph/SciencesTFQMPaper/TensorCompositionBoundary.lean": "b2b24902375274d46ea58020d2f83ffad245f5b3eefa5a152d1366ac9f47b9e4",
+      "Aleph/SciencesTFQMPaper/U1SelectorBoundary.lean": "003d1730941ba102f39cdd82a0f647131050d93ef99d3e532c49e2a873a2376a",
+      "Aleph/SciencesTFQMPaper/UniqueDescendedDynamics.lean": "5b0a08f80cdc3733bc9f7512e97203fe19ca93652ed2c4a20adcb963af2f3c96",
+      "Aleph/SciencesTFQMPaper/WorldFiniteReconstruction.lean": "53a52dd6db5fc2aacbad49512297ba91101bcc68d82d12e87b67635cb0b5c688",
+      "Aleph/SciencesTFQMPaper/WorldPresentation.lean": "6f5d34a5fe461dd17116b49900aadc6dbe132d9ad76443a9265bab2baa1afdd7"
+    },
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "sha256": {
+      "omega_engine/alephir/experiments/campaign_batch_001/build_batch.py": "200427431f8872e795407cf8eecde3c3dd5a7facd425eb540e770c64ac3a53c5",
+      "src/alephir/target/release/aleph-ir": "8b42c98e54cf647650e8fec4fd308dbe1573f9c0118dd19e35a17408d114b9d0",
+      "fm/lean/.lake/build/bin/aleph-export-ir": "8f71db7d411f2b953feba09d99dfca4d9c5af3bcebb9684185604f2d421017da",
+      "omega_engine/alephir/aleph_ir/infrastructure/verify_common.py": "d2cf8c976d2cb27e906e98ce6b78d4eb256e7ed2d93c558b3a6f31d34bb15605",
+      "omega_engine/alephir/aleph_ir/infrastructure/verify_replay.py": "439945c92ef7e64afb72e7ec66e6a868a74d1b067c34f775a77d95c716721db4",
+      "omega_engine/alephir/aleph_ir/infrastructure/verify_names.py": "71c9c25c0315b6d6f16b773ea14ed89cd1035c04e57aff1962e79a2bb5c3e339"
+    }
+  },
+  "evidence": [
+    {
+      "file": "audit.json.gz",
+      "sha256_uncompressed": "f1d1ed3ea4ece5d04fd1005307961c60191135ebcc8b27a413d6188722e6253c"
+    }
+  ]
+}

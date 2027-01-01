@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "2d3a85b878616ace1998b5031eb39b8cd34ec2ef0ef66e972c7acff911c8be66",
+  "prompt_file": "reggewalk_prompt_rw002-boundary.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-002",
+  "source": "expedition_i/RW-002/record.json",
+  "name": "Holonomy-Filling-Quotient-Not-Curvature",
+  "scope": "Comparison records with closed cycles, optional formal faces, gauge-like vertex shifts, subdivision refinements, and coefficient quotients, but no metric or geometric structure.",
+  "evidence": "RW-001 holonomy-only antibody extended in RW-002 by face model without metric, nonzero face defect, and separation of raw coefficient quotient from normalized loop character.",
+  "open_obligations": "Check multi-face shared-edge cases, formalize when a separate 2-transport is required, and prevent physical-gauge interpretations of finite characters."
+}

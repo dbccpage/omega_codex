@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "cb075de2edbcb06662624ba65fd6f441e8d41bb3e30f136206020cb2e02af93a",
+  "prompt_file": "reggewalk_prompt_rw014-five-brea.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-014",
+  "source": "expedition_i/RW-014/record.json",
+  "name": "RepeatedEqualSixthSplit-NotIntegral",
+  "scope": "Broken integer-valued edges with values 12 or 18 under two successive equal six-way subdivisions.",
+  "evidence": "First equal split gives 2 and 3; second equal split would require 1/3 and 1/2, while arbitrary sum-preserving integral lifts exist and preserve D,E,h and reduced cosets.",
+  "open_obligations": "Classify arbitrary divisors d, uneven repeated subdivisions, simultaneous subdivision of three or more edges, and any positivity or divisibility constraints."
+}

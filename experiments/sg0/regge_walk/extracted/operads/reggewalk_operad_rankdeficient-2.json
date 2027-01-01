@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+  "prompt_file": "reggewalk_prompt_rw025-multi-col.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-025",
+  "source": "expedition_i/RW-025/record.json",
+  "name": "RankDeficientAugmentedSmithAudit",
+  "scope": "Four-row rank-deficient integer bases with cumulative appended columns, tracking all determinantal divisors, SNF, free rank, and torsion.",
+  "evidence": "RW25-C8, RW25-C9.",
+  "open_obligations": "Generalize beyond diagonal-equivalent examples and the present five-column sequence; compare non-saturated bases with equal SNF and equal residue-side constraints."
+}

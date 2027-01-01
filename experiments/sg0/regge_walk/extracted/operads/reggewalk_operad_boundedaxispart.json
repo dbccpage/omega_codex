@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "3813f378bd67cc2ff94e6cc7269250ce74e682d28550df4c35abdcb7f28c5182",
+  "prompt_file": "reggewalk_prompt_rw020-strict-pr.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-020",
+  "source": "expedition_i/RW-020/record.json",
+  "name": "BoundedAxisPartitionAndAugmentedSNFAudit",
+  "scope": "Finite three-axis integer-sum realizations with per-term bound B<h and finite free-abelian presentation matrices whose base is in Smith diagonal form with at most two appended columns, tested in ranks two and three.",
+  "evidence": "RW-020 derives exact N=8/9 criteria for q=(1,2,2),(1,1,2),(1,2,3), reproduces the seven-term D=(30,-20,0) at B=9, and computes exact SNFs for diag(2,2) and diag(1,2,2).",
+  "open_obligations": "Generalize to non-diagonal original bases, higher rank, more than two columns, noncyclic torsion beyond exponent two, and multi-axis coefficient occurrences; keep the unavailable historical occurrence table unresolved."
+}

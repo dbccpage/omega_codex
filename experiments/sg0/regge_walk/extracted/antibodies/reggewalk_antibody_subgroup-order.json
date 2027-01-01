@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+  "prompt_file": "reggewalk_prompt_rw025-multi-col.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-025",
+  "source": "expedition_i/RW-025/record.json",
+  "name": "Subgroup-Order-Alone-Not-Enough",
+  "scope": "Non-elementary finite abelian groups and noncyclic free parts.",
+  "evidence": "Z/4^2 equal order-4 subgroups with different quotients.",
+  "open_obligations": "Give exact order-plus-type criteria across all finite abelian p-groups."
+}

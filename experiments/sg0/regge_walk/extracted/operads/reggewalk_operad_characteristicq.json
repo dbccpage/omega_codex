@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "54052333eefdd1b4b462393eee608c81e352b70cda3b572d21bdf1d360cb7e70",
+  "prompt_file": "reggewalk_prompt_rw026-character.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-026",
+  "source": "expedition_i/RW-026/record.json",
+  "name": "CharacteristicQuotientFiber",
+  "scope": "Finite abelian 2- and 3-primary groups in the audited orders, with Aut-invariant subgroups and quotient comparison.",
+  "evidence": "Exact partition enumeration, exceptional p=2 subgroups, and quotient separation in RW-026.",
+  "open_obligations": "Extend beyond orders 64 and 81, classify p=2 exceptions in all ranks, and prove or refute the universal characteristic-subgroup theorem."
+}

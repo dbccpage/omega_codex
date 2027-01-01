@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "396bf88847c7dd31605c9efda6b492ee82da00982d89e7941e137806e7af0753",
+  "prompt_file": "reggewalk_prompt_rw003-multi-cyc.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-003",
+  "source": "expedition_i/RW-003/record.json",
+  "name": "RawReduction-May-Erase-PrimitiveHolonomy",
+  "scope": "Finite directed graphs with additive Z-comparisons whose nonzero loop image is dZ and whose reduction modulus m shares a factor with d.",
+  "evidence": "W24 at m=2: raw reduction gives a potential while primitive normalized reduction has holonomy 1 in Z/2Z.",
+  "open_obligations": "Classify all gcd(d,m)>1 cases, test composite moduli, and state behavior when the image is zero."
+}

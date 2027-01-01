@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": "adf8a4faa9e9ce1b4ebb766e910a415e84bf91357263e6943d5f1cf47f23469e",
+  "prompt_file": "researchlogs_prompt_sg-meta-001.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "name": "FUTURE-QUOTIENT",
+  "definition": "- **A1 `FUTURE-QUOTIENT`**\n  - rejected inference: \\(D(s)=D(t)\\Rightarrow D(m(s))=D(m(t))\\) for all legal \\(m\\)\n  - trigger: quotient not congruent under move set\n  - minimal counterexample: \\(s=00,t=01,D_0=x,m=\\mathrm{swap}\\)\n  - refusal: if \\(\\exists m\\) legal with \\(D(m(s))\\ne D(m(t))\\), refuse as future-faithful.",
+  "source": "sg_meta_001_response.md"
+}

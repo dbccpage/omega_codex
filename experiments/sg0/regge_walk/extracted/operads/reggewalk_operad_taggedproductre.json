@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-039": "1816f89203544f4afbef330a8f00ad37d2a0606f74a9b13efa93d29147aaff01"
+  },
+  "name": "OP-RW2: TaggedProductRepresentation",
+  "definition": "- in: the accumulated demand family. out: one tagged product carrier simultaneously carrying scalar, duration, token, face and signed-context components; total action maps compose associatively, need not invert; partial/mixed certificates need support/intersection rules. citation: RW-039 (both branches succeed; tagged product preferred; minimality OPEN).",
+  "source": "antibodies_and_operads.md"
+}

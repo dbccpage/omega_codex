@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "28349bd916120d0b4cc785287b3ebd7377f7481b6cffeb0d13a08986a3048586",
+  "prompt_file": "reggewalk_prompt_rw032-main-orde.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-032",
+  "source": "expedition_ii/RW-032/record.json",
+  "name": "AB-NECESSITY",
+  "scope": "Prevent promoting success of the two-state carrier into universal necessity.",
+  "evidence": "Claim C-RW032-8 is retained OPEN.",
+  "open_obligations": "Investigate lookup and other non-compositional encodings."
+}

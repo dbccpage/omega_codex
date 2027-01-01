@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "2d3a85b878616ace1998b5031eb39b8cd34ec2ef0ef66e972c7acff911c8be66",
+  "prompt_file": "reggewalk_prompt_rw002-boundary.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-002",
+  "source": "expedition_i/RW-002/record.json",
+  "name": "TransportBoundaryDefect",
+  "scope": "Finite directed graphs with additive abelian 1-cochains, formal reversal, concatenation, sum-preserving subdivision, and optional oriented 2-cell boundary incidences; separates unfilled-loop holonomy from face coboundary evaluation.",
+  "evidence": "Triangle RW-002 with exact defect 3, cover normalization, formal face (delta c)(F)=3, and modulo-3 comparison.",
+  "open_obligations": "Extend to multiple independent cycles and faces, shared boundaries, torsion coefficients, gcd normalization of loop values, and nonabelian composition only if later introduced."
+}

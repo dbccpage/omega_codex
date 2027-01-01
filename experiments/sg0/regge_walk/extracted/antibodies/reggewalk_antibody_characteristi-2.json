@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+  "prompt_file": "reggewalk_prompt_rw027-extend-th.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-027",
+  "source": "expedition_i/RW-027/record.json",
+  "name": "Characteristic-Type-Not-Unique-p2",
+  "scope": "Finite abelian 2-groups containing the proved diagonal family H_c=<2^c e1+2^{b-1}e2> with b<=c<=a-2, and the verified (4,2,1) family.",
+  "evidence": "RW-027 symbolic automorphism calculation and checks for (6,1),(5,2),(4,3),(5,1,1),(4,2,1).",
+  "open_obligations": "Complete classification beyond the inspected types; determine whether noncyclic same-type characteristic pairs occur."
+}

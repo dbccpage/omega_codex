@@ -1,0 +1,8 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "from the second walk (regge_walk_qm_gr), which has no prompt in this folder",
+  "name": "AB-RW2-SCREEN: Scorer-Format-Is-Not-The-Claim",
+  "definition": "A correct typed refusal scored as `format` (the unbound control) and a numerically correct answer scored as malformed (the two-layer bound inscription) are scorer artefacts. Repairing either after the fact converts a recorded failure into a pass the record does not contain — refused.",
+  "source": "antibodies_and_operads.md"
+}

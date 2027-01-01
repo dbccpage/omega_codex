@@ -1,0 +1,23 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-006": "30c5ddff5688fcfa90dee45c81c07e2e515497abb695c3c5b82d5d1c09fced43",
+    "RW-007": "8e1a9fb44094a5baa3bae16ae4b6486f2e3ad08e9504bf7fb9f85fb7773c2108",
+    "RW-018": "72b044d401e7af51eaccd89ee246b0dc9d0d806e95b7805ffa279532b3f7ad78",
+    "RW-019": "45e1b8752bd6bc3caf6fe551eccfaea9b40b103cba91c0e5ff36725cf8f06ff8",
+    "RW-020": "3813f378bd67cc2ff94e6cc7269250ce74e682d28550df4c35abdcb7f28c5182",
+    "RW-021": "46d9713022fcb433f46d0b79a5ef9bcb553c08ad5a7536573244d3bee5c97171",
+    "RW-024": "81e18e8e6cd5684a4d2cde71f6dd81b2ef738ed17ad69411a0858d288f984399",
+    "RW-025": "ebd51ff3dfdad9340a70419e27366254b389e439be641bc843b993fcabf8f1e6",
+    "RW-026": "54052333eefdd1b4b462393eee608c81e352b70cda3b572d21bdf1d360cb7e70",
+    "RW-027": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+    "RW-028": "23ee71613b1dc17dc9b1a65b15e6cd9de2ffef9a76db413ef8df6c1f9eae2e72",
+    "RW-029": "82f9dd6dbd9fdcae3dadf50d6a25acac898a29126dc411a05cf384ff73b04a37",
+    "RW-030": "3f52a0ff1b849ec0d2520e776c3d3094869c939bd192fa5a73e825dc2d2dcc60"
+  },
+  "name": "AB-REVIEW: Scalar-Summary-Substitution (meta-pattern)",
+  "definition": "- pattern: A scalar summary of a presentation (SNF of the base alone, gcd of defects, coordinate sum, entry gcd, residue orders/gcd, subgroup order, exponent, abstract type) is treated as if it determined an augmented/embedded/quotient object. This single basin generates at least 15 of the 45 Expedition I antibodies.\n- citations: RW-006 (Rank-Alone), RW-007 (FaceDefectGcd), RW-018 (SmithForm-Does-Not-Determine-Augmented-Torsion), RW-019 (Bare-Base-SNF), RW-020 (Scalar-Gcd), RW-021 (CoordinateSum-And-EntryGcd), RW-024 (BaseSNFAlone; Same-Cokernel-Type), RW-025 (Characteristic-Alone; Subgroup-Order-Alone), RW-026 (Order-Exponent-Type; ResidueOrderGcd), RW-027 (ResidueOrder-GCD), RW-028 (ScalarOrderGcd), RW-029 (Individual-Profile-Addition), RW-030 (TorsionOnlyProfile). Rule: refuse any claim of the form 'scalar X determines object Y' unless X is the full residue subgroup / augmented SNF / determinantal-divisor data.",
+  "source": "antibodies_and_operads.md"
+}

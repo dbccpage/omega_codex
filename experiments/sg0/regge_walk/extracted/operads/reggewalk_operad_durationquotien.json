@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": null,
+  "prompt_file": null,
+  "fk_basis": "written by the later review across several steps; no single prompt",
+  "cited_prompt_sha256": {
+    "RW-036": "51563144d496ee63fea4aaa7f4b2c18cba63fc1888254e7f5fd7881831059282"
+  },
+  "name": "OP-RW2: DurationQuotient",
+  "definition": "- in: finite nonnegative duration records Q. out: path sums, path-vs-path order, route-min delta. finding: delta is a directed quasi-pseudometric; symmetry, separation and metric status are NOT forced; equal records admit inequivalent completions (d=0 vs d=1, asymmetric vs symmetric). citation: RW-036.",
+  "source": "antibodies_and_operads.md"
+}

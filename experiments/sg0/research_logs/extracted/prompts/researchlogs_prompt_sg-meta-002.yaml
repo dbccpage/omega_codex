@@ -1,0 +1,23 @@
+sha256: 80192a98aabf637c60cbc40885ce576ab5f0e52062fc618d913a78287a8cf977
+step: "sg_meta_002"
+source: "sg_meta_002_prompt.txt"
+prompt: |2
+  EXPERIMENT: SG-META-002
+  TITLE: Compression of Games and the Obstruction to Rewriting Them
+
+  Context: Continue the Anomalon Symbol Game research program. Objects may be games, representations, strategies, rewriting rules and packets. Work with finite examples, exact mathematics and small Python checkers. Do not build infrastructure. Do not compile Lean. Classify each claim as PROVED, CHECKED, ASSUMED, CONJECTURE or UNRESOLVED. Any proposed game rewrite is a candidate; the evaluation rules cannot be rewritten to make a candidate succeed.
+
+  Previous acquisitions: COMP (graph -> component partition); QUOT (equivalence -> quotient); REP-SWITCH (change representation preserving demanded distinctions); FUTURE-QUOTIENT (current observational equality does not imply future equality); UNDIRECTED-REACH (components forget directed reachability); FINITE-UNIVERSAL (bounded enumeration is not a universal proof).
+  Corrections: REP-SWITCH must not assume a lossy adapter has an inverse. 64 -> 15 is a quotient of state spaces, not a runtime complexity result. A representation preserving a demand may fail to preserve the legal moves.
+
+  TASK 1 THE DESCENT OF A MOVE. Given a finite game with states X, partial moves m and representation q: X -> Q, does q(x)=q(y) imply m is enabled at both or neither? When both are enabled, does it imply q(m(x))=q(m(y))? Give necessary and sufficient conditions for a well-defined induced partial move m_bar: Q -> Q. Do not assume q is invertible. Distinguish exact representation change, quotient, partial descent, and refusal.
+
+  TASK 2 THE SMALLEST OBSTRUCTION. Minimal finite examples of: A. a compression preserving the current demand but forgetting whether a move is legal; B. a compression preserving the demand and legality but forgetting the result of the move; C. a compression surviving every existing move but failing after a new move is introduced. Give exact state tables and a small Python checker.
+
+  TASK 3 REWRITING THE GAME. G and G' are finite games. A meta-move changes G into G' by altering a representation, a move, a rewrite rule, or a strategy. Express this as a symbolic packet with its own explicit verification obligation. Can the obstruction to compressing a game be treated by existing DDC operations? Do not introduce another calculus unless necessary.
+
+  TASK 4 REFINE ONLY WHAT IS NECESSARY. When a quotient fails to preserve a legal move, introduce the smallest extra distinction that repairs it. Investigate: demand partition -> detected obstruction -> refined partition -> replay -> stable partition or bounded refusal. Compare with Future Faithfulness and Projection Obstruction. Is there a result beyond those?
+
+  TASK 5 MINE THE RESULT. At most: ONE new or corrected operad; ONE new or corrected antibody; ONE exact finite Python checker (max 40 lines); ONE consequential unresolved obstruction; ONE next-generation research demand. If nothing new, return a duplication receipt naming the existing result.
+
+  OUTPUT: 1. Mathematical result. 2. Finite countermodels. 3. Python checker (max 40 lines). 4. Operad delta. 5. Antibody delta. 6. Next demand.

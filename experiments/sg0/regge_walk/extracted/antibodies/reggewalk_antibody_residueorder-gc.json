@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+  "prompt_file": "reggewalk_prompt_rw027-extend-th.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-027",
+  "source": "expedition_i/RW-027/record.json",
+  "name": "ResidueOrder-GCD-Not-Quotient-Type",
+  "scope": "Diagonal D and column residues in Z^s/D where column counts, individual residue orders, gcd, or generated subgroup order agree.",
+  "evidence": "RW-027 D=diag(4,2) examples with quotients Z/4 and Z/2+Z/2.",
+  "open_obligations": "Determine minimal complete residue-subgroup data; extend to rank-deficient D and mixed-prime saturation."
+}

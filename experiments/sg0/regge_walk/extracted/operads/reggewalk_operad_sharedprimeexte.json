@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "a51863bd183edcf790de8a4f17b32f290b9e81f9861039b6081b52167b5b4418",
+  "prompt_file": "reggewalk_prompt_rw027-extend-th.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "RW-027",
+  "source": "expedition_i/RW-027/record.json",
+  "name": "SharedPrimeExtensionPresentation",
+  "scope": "Finitely generated abelian G=Z^r plus finite T quotiented by finitely many columns, with Smith-reduced free projection and prime-by-prime torsion extension classes.",
+  "evidence": "RW-027 exact sequence, block presentation, determinantal-divisor criterion, and one-column formula.",
+  "open_obligations": "Extend orbit classification beyond small s<=3 and arbitrary m; separate extension-orbit equivalence from middle-group isomorphism in larger cases; test nonabelian extensions only if later introduced."
+}
