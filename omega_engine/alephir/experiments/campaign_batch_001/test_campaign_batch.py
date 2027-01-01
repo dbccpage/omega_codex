@@ -5,7 +5,9 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import hashlib
+import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -33,6 +35,18 @@ class TestClassification(unittest.TestCase):
         results = build_batch.build_modules(files, run_one)
         self.assertEqual(tried, ["A"])
         self.assertEqual(results["B"]["status"], "BLOCKED_DEPENDENCY")
+
+
+class TestTimeout(unittest.TestCase):
+    def test_timeout_kills_grandchildren(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            marker = Path(td) / "survived"
+            child = f"import time, pathlib; time.sleep(3); pathlib.Path({str(marker)!r}).touch()"
+            parent = f"import subprocess, sys, time; subprocess.Popen([sys.executable, '-c', {child!r}]); time.sleep(30)"
+            code, _ = build_batch.run_group([sys.executable, "-c", parent], 1)
+            self.assertIsNone(code)
+            time.sleep(3.5)
+            self.assertFalse(marker.exists())
 
 
 class TestClosure(unittest.TestCase):

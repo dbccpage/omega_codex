@@ -56,3 +56,29 @@ python3 omega_engine/alephir/experiments/campaign_batch_001/build_batch.py 001
 ```
 
 Evidence is in `repair/`: `audit.json.gz`, `candidates.json.gz`, `rows.json.gz`.
+
+## Applied (after the run above)
+
+Asked for on 2027-01-01, after the repair. The receipt and evidence above
+describe the sources before these edits, so `select_batch.py --check 001` now
+also reports the edited files.
+
+Five repeated proofs are now references to one original, with names unchanged:
+
+- `Genesis.Ch03.fin_pigeonhole` to `Capacity.fin_pigeonhole`; its private
+  helpers went with it.
+- `SnPresentation.old_image_base'` to `old_image_base`.
+- `CarrierBoundary.irrefl_witness_ne`, `no_witness_on_subsingleton` and
+  `swapInvariant_classifier_cannot_separate` to `CarrierCut` (one new import).
+
+The 43 affected modules have the same build result before and after (42 built;
+`TaskBoundReplay` fails both times), the edited declarations have the same types
+and axioms, and the import boundary report is unchanged.
+
+Left in place:
+
+- `ReportCapacity` and `ConstructiveSynthesis` copies of `fin_pigeonhole`: they
+  use fewer axioms than the original, so a reference would add some.
+- `foldr_scale`: DAG receipts pin its file hash.
+- One-line proofs, existing references, generated `contract.*` files, structure
+  fields and distinct short names: no proof text to save.

@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import re
+import signal
 import subprocess
 import sys
 import time
@@ -93,6 +94,18 @@ def classify(returncode: int | None, output: str, oom_kills: int) -> str:
     if COMPILE_ERROR_RE.search(output):
         return "COMPILE_ERROR"
     return "UNKNOWN"
+
+
+def run_group(cmd: list[str], timeout: int, **popen) -> tuple[int | None, str]:
+    """Run ``cmd``; on timeout kill its whole process group, not just ``cmd``."""
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                            text=True, start_new_session=True, **popen)
+    try:
+        out = proc.communicate(timeout=timeout)[0]
+        return proc.returncode, out
+    except subprocess.TimeoutExpired:
+        os.killpg(proc.pid, signal.SIGKILL)
+        return None, proc.communicate()[0]
 
 
 def build_order(files: list[dict]) -> list[dict]:
@@ -211,12 +224,7 @@ def main(argv: list[str]) -> int:
     def capped(cmd: list[str], timeout: int):
         before = group.oom_kills()
         group.reset_peak()
-        try:
-            res = subprocess.run(cmd, cwd=work, env=env, preexec_fn=group.join, timeout=timeout,
-                                 capture_output=True, text=True, check=False)
-            code, out = res.returncode, res.stdout + res.stderr
-        except subprocess.TimeoutExpired:
-            code, out = None, ""
+        code, out = run_group(cmd, timeout, cwd=work, env=env, preexec_fn=group.join)
         return code, out, group.oom_kills() - before, group.peak()
 
     modules = build_modules(files, lambda m: capped(["lake", "build", "+" + m], MODULE_TIMEOUT_S))
@@ -254,7 +262,8 @@ def main(argv: list[str]) -> int:
     audit_path = out_dir / "audit.json"
     if code == 0 and audit_path.is_file():
         audit = json.loads(audit_path.read_text(encoding="utf-8"))
-        evidence = HERE / "repair"
+        # Batch 001 keeps its recorded path; later batches must not overwrite it.
+        evidence = HERE / ("repair" if batch_id == "001" else f"repair_{batch_id}")
         evidence.mkdir(exist_ok=True)
         receipt["export"].update(status="ran", declarations=audit.get("declarations"),
                                  clusters_total=audit.get("clusters_total"),

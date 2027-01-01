@@ -124,6 +124,9 @@ def select(batch_id: str, mods: dict, resolve, used: set, size: int = BATCH_SIZE
 
 
 def main(argv: list[str]) -> int:
+    if len(argv) != (2 if argv[:1] == ["--check"] else 1):
+        print("usage: select_batch.py <batch id> | --check <batch id>")
+        return 2
     mods = load_mods()
     resolve = resolver(mods, LEAN_ROOT)
     if argv[:1] == ["--check"]:
