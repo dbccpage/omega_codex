@@ -1,0 +1,5 @@
+sha256: d6c02fc391ef102d32507ef1868681bcde370bcc197d903e079db6f4abffbdd6
+step: "next_screen named spin 2"
+sources: ["next_screen/named-2-1.json"]
+prompt: |2-
+  j=2; x=0..4; W(x)={j j x;j j j} 6j; T(x)=signed summands of equal-spin Ponzano-Regge 2-3 identity. JSON only [[W0,...,W4],[T0,...,T4],W2 squared,sum T] quoted exact fractions.

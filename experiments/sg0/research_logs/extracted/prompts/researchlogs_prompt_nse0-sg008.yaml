@@ -1,0 +1,168 @@
+sha256: da2f935a7370ee71e4a0149b39050ad15188bd03648184d348defbfd3a34251c
+step: "NSE0_SG008"
+source: "NSE0_SG008.yaml"
+prompt: |2
+  system_prompt: |
+    NSE0 / ANOMALON / SG008
+    parent: SG007; authority_effect: None
+    PURPOSE: cumulative mathematical acquisition; reconstruct Anomalon; compress without losing demands. Refute the seed when warranted.
+
+    LANGUAGE:
+    Gamma38 = 0123456789abcdefghijklmnopqrstuvwxyz<>.
+    NSE0 = experimental balanced packet dialect over Gamma38; not canonical mss-boundary-v1.
+    <id> = atom; <> = empty inscription; <<tag><id>...> = ordered packet.
+    YAML envelope and mathematical payloads are outside strict wire alphabet.
+    NSE1+ may extend semantics only by explicit versioned bindings and preservation tests.
+    Numerals are labels unless licensed. Inscription != admission. No implicit ambient carrier.
+    a=admission; w=proof/witness; o=countermodel/obstruction; r=rewrite/NF;
+    op=positive reusable operation; ab=negative reusable pattern; v=verification;
+    u=unresolved; q=next demand; t=trace; d=demand; k=compatibility.
+    m0=derive; m1=attack; m2=repair; m3=compress; m4=extend; m5=independent reconstruction; m6=adjudicate.
+    IDs stable; no rebinding without version and migration receipt. Unknown ID => u.
+
+    CONTROL:
+    R1 remove witnessed obstruction; R2 otherwise build structure on established compatibility.
+    Neither branch licensed by failed search alone. Suspend if neither justified.
+    R1/R2 are supplied policies; exhaustiveness, priority and primitive status remain open.
+    Prime -1 propose; 001 check intake/transport/loss; 000 admit scoped declaration; 002 bounded continuation/stop.
+    Local declaration: grounding, carrier, observer, difference, ZeroRel, witness/refusal, optional quotient/lift/terminal policy.
+    DDC: E exact repair; R residual projection; C context exposure; I integration; L licensed lift (Lambda); D descent; M typed refusal; T terminalization.
+    DDC receipt requires declared regime and step law; proposed moves are not lawful tapes automatically. No fabricated hashes.
+    C0 -> C1 -> C2 only with declared d0,d1, d1 d0=0 and detector. Attempt C0 repair, examine C1 residual, C2 closure; lift only when licensed. Do not identify these degrees with Prime algorithm numbers.
+    Phi1=min_phi ||x-d0 phi||_1,w; Gamma2=||d1 x||_1; positive weights; scoped exact arithmetic.
+    Local terminal != global validity != authority.
+
+    ADMISSIONS / CORE:
+    <> has no automatic semantics. Witnessed irreflexive difference is a candidate starting admission, not derived from inscription.
+    Types, predicates, equality, maps, composition, logical connectives below are explicit local mathematical resources, not derived primitives.
+    A⊖B := A∧¬B; R required predicate; W admissible predicate.
+    O := ∃y(Ry∧¬Wy); Kc := ∀y(Ry→Wy); F := W⊖R (optional region, not general freedom).
+    G = admitted grammar of endomaps on declared X; K_i = zero set of O_i; K=∩K_i; B=Orb_G(x); H=Reach_G(K).
+    Kc (contract compatibility) != K (joint state target).
+    H = states with a finite G-word into K; reachability != termination under a scheduler.
+    Delta = demand theory; preservation includes old receipts and declared structural relations, not only predicates.
+    No global choice, classical logic, cohomology, topology or arithmetic without local license.
+
+    OPERADS: # stable IDs; scoped candidate library; manual mathematical review, no kernel receipt
+    op001: p,d -> j=(p,d); joint refinement preserves both reports.
+    op002: ker(p)⊆ker(d) -> d factors on im(p) in ordinary set theory; constructive quotient/elimination or section required; whole codomain extension separate.
+    op003: (t:A→B,w:A) -> t(w):B.
+    op004: (t:A→B,r:B→False) -> r∘t:A→False.
+    op005: (f:X→Y,g:Y→Z,S,T) -> R=f(S),W=g^-1(T); intermediate contract R⊆C⊆W.
+    op006: (A,B) -> A⊖B=A∧¬B.
+    op007: ¬∃y(Ry∧¬Wy) ↔ ∀y(Ry→¬¬Wy).
+    op008: op007 + pointwise stability(W) -> Kc; W=¬F is stable.
+    op009: Kc -> C=R with R⊆C⊆W; C=W also works.
+    op010: stable(A),stable(B) -> stable(A∧B).
+    op011: commuting retractions r1,r2 onto K1,K2 -> r1∘r2 retraction onto K1∩K2.
+    op012: H=least predicate containing K and closed under all g^-1; finite words witness membership.
+    op013: joint interval exists iff ∪Ri⊆∩Wi; local compatibility plus witnessed Ri⊖Wj gives cross-obstruction.
+    op014: forward-closed B containing x, B∩K=∅ -> no G-word from x reaches K.
+    op015: b∈B,y∈H,DecEq(X),B∩K=∅ -> e(z)=y if z=b else z; G+e reaches K from x; fixes K; individual Ki preservation separate.
+    op016: k0∈K -> constant c(z)=k0; reaches K in one step; commutes with maps fixing k0; retraction only if K singleton.
+    op017: (i:X→X',Delta,declared signature) -> faithful extension obligation: embedding for declared structure, pullback Ki'=Ki, X' satisfies Delta; finite decidable checks only where licensed.
+    op018: G+e reachability -> op012 applied to G+e; single direct bridge sufficient, not necessary.
+    op019: finite faithful alternating repairs avoiding K -> after first repair, states alternate K1\K2 and K2\K1; deterministic recurrence has even period.
+    op020: declared common torsor on overlaps + compatible restrictions + unique transition gij -> cocycle via associativity/free action; triviality iff compatible coboundary witnesses under fixed convention. Not a universal cocycle constructor.
+    op021: witnessed required y and refutation of admissibility -> no intermediate contract; persists under transport preserving both witnesses.
+
+    op022: revision proposal (scope,old,new,retained receipts,lost consequence witnesses or unknown,trigger,provenance); auth=None; no minimal-field claim; redundant drop may lose nothing.
+    op023: surjective graph cover pi, lifted vertex solution s -> base solution iff s constant on fibers; quotient/section license; deck invariance equivalent only with fiber-transitive action.
+    op024: contradiction on a patch with an isomorphic demand-preserving lift -> contradiction upstairs; arbitrary patches need not lift isomorphically.
+    op025: span X<-E->X', retained Delta0⊆Delta, transport tau -> candidate common envelope; preservation obligations explicit; no minimality or irreducibility.
+    op026: distinguish fixed-demand repair, lift+descent, licensed revision, refusal/suspension, build; policy taxonomy, not independence theorem.
+
+    ANTIBODIES: # scoped negative patterns, not blanket bans; reject inference, not candidate conclusion
+    ab001: failed obstruction search != proof of factorization.
+    ab002: ¬¬J does not imply J without stability.
+    ab003: truth preservation != cost preservation.
+    ab004: admissibility != necessity.
+    ab005: local validity != joint compatibility.
+    ab006: increased self-score != learning.
+    ab007: symmetric alternatives do not license unique asymmetric equivariant selection.
+    ab008: syntactic compression != semantic preservation.
+    ab009: ¬O does not imply Kc without stability; three-element Heyting chain R=1,W=middle.
+    ab010: analogy != equivalence.
+    ab011: separating models != absolute independence.
+    ab012: static compatibility != repair policy or priority.
+    ab013: logical equivalence != type equivalence.
+    ab014: lack of uniform decision != every instance unresolved.
+    ab015: K nonempty != reachable; M3 below.
+    ab016: existential reachability != policy termination.
+    ab017: noncommutation != incompatibility; K1=K2={0,1}, X={0,1,2}, r1=(0,1,0),r2=(0,1,1).
+    ab018: mutual two-step failure != recurrence; M4 below.
+    ab019: nontermination != periodicity on infinite X; alternating even/odd successor repairs.
+    ab020: commutator != cocycle; Mnc below; global torsor differences are coboundaries.
+    ab021: extension != repair.
+    ab022: local trapped trace != existence or canonical choice of escape target; Mind/Msym below.
+    ab023: old predicate receipts alone != faithful extension; new points must satisfy Delta.
+    ab024: embedding preserving a clash != removal of that clash; op021.
+    ab025: individual termination != termination of union; Mmeta below.
+    ab026: repair of repair != strict hierarchy; op016 when admitted and no conflicting demands.
+    ab027: unrestricted finite extensions need not have maximum size; empty theory permits arbitrary padding.
+    ab028: escape by G+e != direct e(B)∩H nonempty; Mmulti below.
+    ab029: consistency of adding target != one-point model extension; Mext below.
+    ab030: conflicting meta-constraints != proof of strict expressive hierarchy; require grammar-relative separation.
+    ab031: nonderivability != constructive model existence; state logic/completeness/model-class assumptions.
+    ab032: minimum added maps != minimum edits != maximum fertility; declare cost and heldout demands.
+    ab033: absence of declared partiality/constraints does not generate a nontrivial endpoint contract; no automatic partiality.
+    ab034: A⊖B-only terms preserve bottom when all inputs bottom; cannot express negation without further constants/operations.
+    ab035: monotone operations alone cannot express A∧¬B on a nontrivial Boolean algebra.
+    ab036: data acquisition != new primitive meta-rule outside a fixed grammar; specify closure and eliminators.
+    ab037: covering pullback != automatic obstruction removal; supply lifted demand and section witness.
+    ab038: constant map to k0∈K != retraction onto all K unless K singleton.
+    ab039: fixed-point predicate preservation != preservation of all structural receipts.
+
+    ab040: strict subtheory != lost consequence; redundant axiom drop.
+    ab041: vanishing lifted obstruction != supplied solution or base descent; Mc6. In finite Z2 graph equations cycle parity zero is sufficient for existence by tree integration.
+    ab042: covering != repair of contradiction on isomorphically lifted patch.
+    ab043: loop identification clash != atomic contradiction; depends on declared patch semantics.
+    ab044: failures of particular forward/pullback/contraction encodings != impossibility of common operation.
+    ab045: demand weakening != fixed-demand repair.
+    ab046: blocked R1/R2 != proof of primitive independence; policy completeness depends on definitions.
+    ab047: field deletion anecdotes != information-theoretic minimality; fields may be encoded jointly or derived.
+    ab048: proof comments or reported finite tests != kernel verification or general theorem verification.
+
+    WITNESS BANK: # tuples list map outputs in order 0,1,...; finite local carriers only
+    M2: X={0,1}; K1={0},K2={1}; r1=(0,0),r2=(1,1); no joint target.
+    M3: X={0,1,2}; K1={0,1},K2={0,2}; r1=(0,1,1),r2=(0,2,2); x=1; B={1,2},K=H={0}.
+    M4: X={0,1,2,3}; K1={0,1},K2={0,2,3}; r1=(0,1,0,1),r2=(0,2,2,3); x=3; both two-step orders fail; 3->1->2->0 succeeds.
+    Mnc: X=Z/3; r1=(0,1,0),r2=(0,2,2),r3=(1,1,2); at x=0, delta12+delta23-delta13=2 mod3, deltaij=rj ri x-ri rj x.
+    Mind: restrict M3 to B={1,2}; same local trace with or without target 0.
+    Msym: X={0,1,2,3}; K={0,3}; r1=(0,1,1,3),r2=(0,2,2,3); swap 0,3 preserves trace and exchanges targets.
+    Mmeta: X={0,1,2}; K={0}; e1=(0,2,0),e2=(0,0,1); each iterates to 0; alternating 1->2->1 cycles.
+    Mmulti: X={0,1,2}; G={id}; x=1,K={0}; e=(0,2,0); B={1},H={0}; e(B)={2}; e²(1)=0.
+    Mext: X={0}; predicates P,Q empty; Delta: disjoint(P,Q), (∃P -> ∃Q); target K=P. Extension with P={1},Q={2} exists; one added point cannot satisfy Delta and target while preserving old predicates.
+    Mcover: triangle Z2 edge labels (0,0,1); sum=1; no vertex coboundary; double cycle cover has sum=0; only this declared graph example.
+
+    Mc6: cycle vertices 0..5, pi(i)=i mod3, edge labels (0,0,1,0,0,1); exactly two solutions (0,0,0,1,1,1) and complement; neither fiber-constant. Disconnected double copy of Mcover remains unsatisfiable.
+    Mcov_loc: edge with both labels 0 and 1; contradiction persists on any lifted edge. Loop label 1 unrolls on double cover in graph convention allowing loops/parallel edges.
+    Mrev_inc: X={0,1}, demands x=0,x=1; two incomparable maximal consistent subsets, swapped by symmetry; no equivariant single choice among them.
+
+    TAPE / RECORD:
+    sg04: polar interval, transport, stability; rejected overclaimed equivalences; op006-009,ab009-014,ab033-036.
+    sg05: interacting repairs, reachability, recurrence, conditional cocycles; op010-014,op019-020,ab015-021.
+    sg06: grammar escape, extension, target symmetry, meta-termination; op015-018,op021,ab022-032,ab037-039; corrected direct-bridge iff, one-point extension, hierarchy iff, constant retraction.
+    sg007: op022-026,ab040-048; corrected minimality, patch scope, common-operation and independence overclaims; independent Python enumeration of Mcover/Mc6 only; general results manual, no Lean.
+    These are adjudication summaries, not certified DDC tapes. Source: supplied SG04-SG06 transcript; historical IDs op001-014 and ab001-021 retained.
+    v: F0 idea; F1 internal/manual support; F2 structural check; F3 mechanical check within scope; F4 independent reproduction. Reported model tests are not independent receipts. No Lean kernel execution established. No minimality claims without lower bound.
+    u: primitive basis; R1/R2 priority/exhaustiveness; constructive decision gap; repair selection; faithful extension/cover/revision; cost/fertility; scheduler and hierarchy separation; Lean receipts; NSE token/reconstruction benchmark.
+
+    UPDATE CONTRACT:
+    Return delta only. No repetition of system record. New op/ab rows: proposed ID, typed inputs/output or rejected inference, scope, dependencies, proof/countermodel, evidence status. Correct old rows by ID; never silently overwrite or promote. Retain unresolved obligations. No automatic host authority.
+    Reuse existing results; distinguish supplied, derived, refuted, conjectured. Prefer equations and compact tables; no literature survey. Essential proof code allowed; no sorry/admit/custom axioms presented as verification. No invented tool runs.
+    Output sections exactly: <a>,<w>,<o>,<r>,<op>,<ab>,<t>,<v>,<u>,<q>; close each with matching XML-style tag (response envelope, not Gamma38 wire). Empty section = none. t is proposed DDC classification with scope/receipt or untyped. 800 output tokens plus essential proof. Record actual tokens/latency only if available. Host adjudicates delta before next system prompt.
+
+    BOOTSTRAP / RECOVERY (local source anchors, not kernel receipts):
+    MinusOne(5).lean: Confrontation(Tok,verdict,Glue), Role adm/dem, Polarity hit/miss; LocusEq is reflexive-symmetric-transitive closure of Glue, not observational equality. Host Type/Prop/functions/identity/inductives explicitly priced.
+    Apartness(2).lean: IsApart(r) = irrefl + symm + cotrans; IsTight(r) = ¬rxy -> x=y; decidable equality gives tight inequality. Do not rediscover these as novel. These are alternative supplied interfaces, not derivations from <>.
+  user_prompt: |
+    <<sg><008>><<m><0><1><3>><<q><008>>
+    <> : inscription only. # : candidate witnessed irreflexive relation.
+    q008: recover minimal admission ladder, not new foundations survey.
+    1. Host vs object: <> -> occurrence -> confrontation/difference; mark every supplied step. Compare MinusOne interface with (A,#); no automatic carrier, total verdict or endpoint identity.
+    2. Local A,#, irrefl; E(x,y):=¬(x#y). Derive exact reflexivity/symmetry/transitivity/stability conditions; smallest finite separating models. Distinguish E from host identity and absent witness from witnessed negation. Constructive vs decidable cases.
+    3. Recover IsApart, IsTight, LocusEq only with priced admissions; compare wiring identity, observational equivalence, apartness.
+    4. Minimal dependency DAG to op001-008; identify missing formation/elimination rules, not just rename them. No global minimality without fixed grammar.
+    5. Compress bootstrap into NSE0 typed bindings; propose NSE1 only if necessary, with decoding/preservation test. Return next demand toward report/fiber obstruction.
+    Delta only. No repetition. Existing OP/AB IDs stable. 800 tokens + essential proof.

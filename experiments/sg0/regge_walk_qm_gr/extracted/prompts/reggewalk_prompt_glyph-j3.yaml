@@ -1,0 +1,6 @@
+sha256: 02026a201026d03951c915f1c767c2182f0fbae2fc20e5ec994752e10e2c89da
+step: "screen glyph spin 3"
+sources: ["screen/glyph-3-1.json"]
+prompt: |2-
+  j=3;x=0…2j;Wₓ={j j x;j j j}₆ⱼ;Tₓ=(−1)^(3j+x)(2x+1)Wₓ³
+  JSON only [ [W₀,…,W₂ⱼ], [T₀,…,T₂ⱼ], Wⱼ², ΣₓTₓ ]. Each number a quoted exact integer or fraction p/q.

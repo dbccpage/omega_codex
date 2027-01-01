@@ -1,0 +1,7 @@
+sha256: ae5c984c34502ce9be43f11588690c23a1ac98238f905a98d3bf650187272e16
+step: "bound_screen g2 spin 2"
+sources: ["bound_screen/g2-2-1.json"]
+prompt: |2-
+  Bindings: PR23 means the equal-spin Ponzano-Regge 2-3 identity; J2 means ordinary spin j=2; WT means compute W(x)={j j x;j j j} and the signed summands T(x) of that identity for x=0 through 2j, plus W(j)^2 and the sum of T(x). The named inscription denotes the same bindings. In a single tag read PR23 J2 WT as consecutive tokens. The order and angle brackets group tokens and do not change their meanings. No other operation token is bound.
+  Return JSON only. If every operation is bound, return [[W0,...,W4],[T0,...,T4],W2_squared,sum_T], with every number a quoted exact integer or fraction p/q. If an operation is unbound, return exactly {"status":"unbound_operation","token":"TOKEN"} with TOKEN replaced by the unbound operation. Do not guess its meaning.
+  Inscription: <<PR23><J2><WT>>
