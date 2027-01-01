@@ -4,7 +4,7 @@ AuthorityEffect: None. Census only; this script reads the repository at the
 pinned HEAD revision and writes one machine-readable census JSON. It does not
 modify any DAG record, schema, receipt or source file.
 
-Run from the repository root:
+Run from the root of a clean checkout at the revision to census:
     python3 -I dag/documentation/sprint1_census.py
         [--output dag/documentation/sprint1_census.json]
 Writes the main census JSON plus three record files beside it
@@ -15,8 +15,9 @@ Synthetic positive-detection controls:
     python3 -I dag/documentation/sprint1_census.py --self-test
 
 Method notes:
-- All counts are recomputed from the committed tree at HEAD (git ls-tree),
-  never copied from prior reports. Observed SHA-256 values for locator
+- Input paths are taken from the committed tree at HEAD (git ls-tree).
+  The DAG and paper inputs must be checked out and clean for the audit
+  and the document census. Observed SHA-256 values for locator
   targets are computed from committed Git blob bytes via
   `git cat-file --batch`, for blobs already present in the local object
   store only. This clone is a blob:none partial clone; per-blob promisor
@@ -42,13 +43,15 @@ Method notes:
                         be read; the reason is recorded per instance
 - Relocation candidates are recorded separately from classifications and
   never change a classification. An exact-byte candidate is established by
-  (a) SHA-256 equality with the expected hash, or (b) Git blob identity
-  (SHA-1) between the last historical blob of the missing path and a blob
-  in the current tree. Basename-only candidates are name matches only.
+  (a) SHA-256 equality with the expected hash among basename candidates,
+  or (b) Git blob identity between a deletion reachable from the scanned
+  revision and a current blob. Historical identity can differ from the
+  recorded locator hash. Basename-only candidates are name matches only.
 - Exit code is nonzero if reconciliation totals fail to sum, if the audit
   subprocess cannot be run, or if any self-test case fails (fail-closed).
 """
 
+import argparse
 import collections
 import hashlib
 import io
@@ -56,17 +59,17 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
-ROOT = Path.cwd()
 OUT_DEFAULT = "dag/documentation/sprint1_census.json"
 HASH_KEYS = ("source_sha256", "bound_sha256", "content_sha256", "sha256")
 EXTERNAL_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*://")
 
 
-def git_bytes(*args, input_bytes=None):
-    return subprocess.run(["git", *args], input=input_bytes,
+def git_bytes(*args, input_bytes=None, cwd=None):
+    return subprocess.run(["git", *args], input=input_bytes, cwd=cwd,
                           stdout=subprocess.PIPE, check=True).stdout
 
 
@@ -74,9 +77,9 @@ def git_text(*args):
     return git_bytes(*args).decode("utf-8", "replace")
 
 
-def tree_index(rev):
+def tree_index(rev, *, cwd=None):
     """path -> (type, blob_sha1) for every entry of the committed tree."""
-    raw = git_bytes("ls-tree", "-r", "-z", rev)
+    raw = git_bytes("ls-tree", "-r", "-z", rev, cwd=cwd)
     index = {}
     for entry in raw.decode("utf-8", "surrogateescape").split("\0"):
         if not entry:
@@ -87,7 +90,7 @@ def tree_index(rev):
     return index
 
 
-def local_blob_ids():
+def local_blob_ids(*, cwd=None):
     """Blob ids present in local packs, without any promisor fetch.
 
     `--batch-all-objects` iterates local object stores only. In this
@@ -97,7 +100,8 @@ def local_blob_ids():
     (uncheckable) instead of fetched. This is a deliberate Sprint 1
     boundary: the census measures what the local estate can verify.
     """
-    out = git_bytes("cat-file", "--batch-check", "--batch-all-objects")
+    out = git_bytes("cat-file", "--batch-check", "--batch-all-objects",
+                    "--unordered", cwd=cwd)
     ids = set()
     for line in out.decode("ascii", "replace").splitlines():
         parts = line.split(" ")
@@ -106,10 +110,7 @@ def local_blob_ids():
     return ids
 
 
-_LOCAL_BLOBS = None
-
-
-def blob_sha256_map(blob_ids):
+def blob_sha256_map(blob_ids, local_blobs, *, normalize_crlf=False, cwd=None):
     """SHA-256 of each requested blob's bytes, via one cat-file --batch run.
 
     Uses communicate() so stdin/stdout cannot deadlock on pipe buffers.
@@ -117,80 +118,26 @@ def blob_sha256_map(blob_ids):
     any other requested id maps to None. Returns {blob_sha1: sha256_hex
     or None}; callers must classify from that, not assume bytes.
     """
-    global _LOCAL_BLOBS
-    if _LOCAL_BLOBS is None:
-        _LOCAL_BLOBS = local_blob_ids()
-    result = {}
-    ids = sorted(set(blob_ids))
+    requested = set(blob_ids)
+    result = dict.fromkeys(requested - local_blobs)
+    ids = sorted(requested & local_blobs)
     if not ids:
         return result
-    for i in ids:
-        if i not in _LOCAL_BLOBS:
-            result[i] = None
-    ids = [i for i in ids if i in _LOCAL_BLOBS]
-    if not ids:
-        return result
-    proc = subprocess.Popen(["git", "cat-file", "--batch"],
-                            stdin=subprocess.PIPE, stdout=subprocess.PIPE)
-    out, _ = proc.communicate(("\n".join(ids) + "\n").encode())
+    out = git_bytes("cat-file", "--batch",
+                    input_bytes=("\n".join(ids) + "\n").encode(), cwd=cwd)
     stream = io.BytesIO(out)
-    for _ in ids:
-        header = stream.readline().decode("ascii", "replace").split()
-        if len(header) < 3 or header[1] == "missing":
-            if header:
-                result[header[0]] = None
-            continue
+    for blob_id in ids:
+        header = stream.readline().decode("ascii").split()
+        if len(header) != 3 or header[:2] != [blob_id, "blob"]:
+            raise ValueError(f"Invalid cat-file header for {blob_id}: {header}")
         size = int(header[2])
         data = stream.read(size)
-        stream.read(1)  # trailing newline
-        result[header[0]] = hashlib.sha256(data).hexdigest()
+        if len(data) != size or stream.read(1) != b"\n":
+            raise ValueError(f"Incomplete cat-file response for {blob_id}")
+        if normalize_crlf:
+            data = data.replace(b"\r\n", b"\n")
+        result[blob_id] = hashlib.sha256(data).hexdigest()
     return result
-
-
-def blob_norm_sha256_map(blob_ids):
-    """CRLF-normalized SHA-256 of each requested blob, one --batch pass.
-
-    Same streaming pattern as blob_sha256_map; each distinct blob is read
-    exactly once. Used only for the line-ending-delta comparison, which a
-    per-path `cat-file blob` loop re-read thousands of times in practice.
-    Local blobs only, exactly as in blob_sha256_map.
-    """
-    global _LOCAL_BLOBS
-    if _LOCAL_BLOBS is None:
-        _LOCAL_BLOBS = local_blob_ids()
-    result = {}
-    ids = sorted(set(blob_ids))
-    if not ids:
-        return result
-    for i in ids:
-        if i not in _LOCAL_BLOBS:
-            result[i] = None
-    ids = [i for i in ids if i in _LOCAL_BLOBS]
-    if not ids:
-        return result
-    proc = subprocess.Popen(["git", "cat-file", "--batch"],
-                            stdin=subprocess.PIPE, stdout=subprocess.PIPE)
-    out, _ = proc.communicate(("\n".join(ids) + "\n").encode())
-    stream = io.BytesIO(out)
-    for _ in ids:
-        header = stream.readline().decode("ascii", "replace").split()
-        if len(header) < 3 or header[1] == "missing":
-            if header:
-                result[header[0]] = None
-            continue
-        size = int(header[2])
-        data = stream.read(size)
-        stream.read(1)  # trailing newline
-        result[header[0]] = hashlib.sha256(
-            data.replace(b"\r\n", b"\n")).hexdigest()
-    return result
-
-
-def blob_bytes(blob_id):
-    try:
-        return git_bytes("cat-file", "blob", blob_id)
-    except subprocess.CalledProcessError:
-        return None
 
 
 def classify(kind, path, expected, observed, in_tree):
@@ -199,7 +146,7 @@ def classify(kind, path, expected, observed, in_tree):
         return "external-unverified", "external_reference_not_in_git_tree"
     if not path:
         return "uncheckable", "no_path_recorded"
-    if path.startswith("/") or path.startswith("../") or "/../" in path:
+    if path.startswith("/") or ".." in path.split("/"):
         return "uncheckable", "path_escapes_repository_root"
     if not in_tree:
         return "missing", "path_not_in_committed_tree_at_pinned_rev"
@@ -212,15 +159,16 @@ def classify(kind, path, expected, observed, in_tree):
     return "stale", "sha256_differs_on_committed_bytes"
 
 
-def load_nodes_edges():
-    nodes, edges = [], []
-    for p in sorted(Path("dag/v2/nodes").rglob("*.json")):
-        nodes.append(json.loads(p.read_text(encoding="utf-8")))
-    for p in sorted(Path("dag/v2/edges").rglob("*.json")):
-        edges.append(json.loads(p.read_text(encoding="utf-8")))
+def load_nodes_edges(index):
+    node_files = {p: json.loads(Path(p).read_text(encoding="utf-8"))
+                  for p in index
+                  if p.startswith("dag/v2/nodes/") and p.endswith(".json")}
+    nodes = list(node_files.values())
+    edges = [json.loads(Path(p).read_text(encoding="utf-8")) for p in index
+             if p.startswith("dag/v2/edges/") and p.endswith(".json")]
     nodes.sort(key=lambda n: n["id"])
     edges.sort(key=lambda e: e["edge_id"])
-    return nodes, edges
+    return nodes, edges, node_files
 
 
 # --------------------------------------------------------------------------
@@ -253,13 +201,13 @@ def collect_locators(nodes, manifest):
     return out
 
 
-def run_locator_census(nodes, manifest, index):
+def run_locator_census(nodes, manifest, index, local_blobs):
     locators = collect_locators(nodes, manifest)
     need_blobs = []
     for (_, _, _, _, _, path, _, _) in locators:
         if path in index and index[path][0] == "blob":
             need_blobs.append(index[path][1])
-    sha = blob_sha256_map(need_blobs)
+    sha = blob_sha256_map(need_blobs, local_blobs)
     records, totals = [], collections.Counter()
     by_kind = collections.defaultdict(collections.Counter)
     for (group, node_id, idx, kind, role, path, expected, hkey) in locators:
@@ -296,7 +244,35 @@ def run_locator_census(nodes, manifest, index):
 # Relocation candidates for missing paths (separate from classifications)
 # --------------------------------------------------------------------------
 
-def relocation_census(records, index, expected_by_path):
+DELETION_LOG = (
+    "--literal-pathspecs", "log", "--full-history", "--topo-order",
+    "--diff-merges=first-parent", "--no-renames", "--diff-filter=D",
+    "--no-abbrev", "--format=%x00commit %H", "--raw", "-z",
+)
+
+
+def deletion_history(revision, paths, *, cwd=None):
+    """Latest deletion found in the selected history for each literal path."""
+    deletions = {}
+    requested = set(paths)
+    chunk_size = 512
+    for start in range(0, len(paths), chunk_size):
+        chunk = paths[start:start + chunk_size]
+        fields = iter(git_bytes(*DELETION_LOG, revision, "--", *chunk,
+                                cwd=cwd).split(b"\0"))
+        for field in fields:
+            if field.startswith(b"commit "):
+                commit = field.split()[1].decode("ascii")
+            elif field.startswith((b"\n:", b":")):
+                old_blob = field.split()[2].decode("ascii")
+                path = next(fields).decode("utf-8", "surrogateescape")
+                if path in requested:
+                    deletions.setdefault(path, (commit, old_blob))
+    return deletions
+
+
+def relocation_census(records, index, expected_by_path, revision, local_blobs,
+                      *, cwd=None):
     missing_paths = sorted({r["path"] for r in records
                             if r["classification"] == "missing" and r["path"]})
     by_basename = collections.defaultdict(list)
@@ -306,55 +282,31 @@ def relocation_census(records, index, expected_by_path):
             by_basename[p.rsplit("/", 1)[-1]].append(p)
             blob_to_paths[sha].append(p)
 
-    # Deletion evidence + historical blob ids in one pass: chunked
-    # `git log --diff-filter=D --raw`. The raw line for a deletion carries
-    # the deleted blob's id directly (":<oldmode> <newmode> <oldsha>
-    # <newsha> D\t<path>"), which is exactly the blob at the deletion
-    # commit's parent — no per-commit tree lookups are needed.
-    deletion_commit = {}
-    hist_blob = {}
-    CH = 200
-    for s in range(0, len(missing_paths), CH):
-        chunk = missing_paths[s:s + CH]
-        out = git_text("log", "--all", "--diff-filter=D", "--no-abbrev",
-                       "--format=COMMIT %H", "--raw", "--", *chunk)
-        cur = None
-        for line in out.splitlines():
-            if line.startswith("COMMIT "):
-                cur = line.split(" ", 1)[1]
-            elif line.startswith(":") and "\t" in line and cur:
-                meta, path = line.split("\t", 1)
-                parts = meta[1:].split(" ")
-                if len(parts) >= 5 and parts[4].startswith("D"):
-                    path = path.strip().strip('"')
-                    deletion_commit.setdefault(path, cur)
-                    hist_blob.setdefault(path, parts[2])
-
-    # (Historical blob ids were captured from the --raw deletion pass
-    # above; no separate tree lookup is performed.)
+    deletions = deletion_history(revision, missing_paths, cwd=cwd)
 
     # SHA-256 of basename candidates of missing paths.
     cand_blobs = []
     for p in missing_paths:
         for c in by_basename.get(p.rsplit("/", 1)[-1], []):
             cand_blobs.append(index[c][1])
-    sha_cand = blob_sha256_map(cand_blobs)
+    sha_cand = blob_sha256_map(cand_blobs, local_blobs, cwd=cwd)
 
     # CRLF-normalized hashes for every distinct blob the line-ending check
     # can touch (historical blobs + basename-candidate blobs), read once.
-    norm_ids = list(hist_blob.values()) + cand_blobs
-    norm_sha = blob_norm_sha256_map(norm_ids)
+    norm_ids = [blob for _, blob in deletions.values()] + cand_blobs
+    norm_sha = blob_sha256_map(norm_ids, local_blobs, normalize_crlf=True,
+                              cwd=cwd)
 
     per_path, counts = {}, collections.Counter()
     for p in missing_paths:
         base = p.rsplit("/", 1)[-1]
         cands = sorted(by_basename.get(base, []))
-        expected = expected_by_path.get(p)
+        expected_hashes = sorted(expected_by_path.get(p, ()))
         exact_sha, exact_blob = [], []
-        if expected:
+        if expected_hashes:
             exact_sha = [c for c in cands
-                         if sha_cand.get(index[c][1]) == expected]
-        hb = hist_blob.get(p)
+                         if sha_cand.get(index[c][1]) in expected_hashes]
+        deletion_commit, hb = deletions.get(p, (None, None))
         if hb:
             exact_blob = sorted(blob_to_paths.get(hb, []))
         exact = sorted(set(exact_sha) | set(exact_blob))
@@ -367,7 +319,7 @@ def relocation_census(records, index, expected_by_path):
             kinds.append("basename_only")
         if len(cands) > 1 and not exact:
             kinds.append("ambiguous_basename")
-        if p in deletion_commit:
+        if deletion_commit:
             kinds.append("history_deletion_evidence")
         if not kinds:
             kinds.append("no_candidate_found")
@@ -381,29 +333,34 @@ def relocation_census(records, index, expected_by_path):
             hnorm = norm_sha.get(hb)
             if hnorm is not None:
                 for c in cands:
-                    if c in exact:
+                    if index[c][1] == hb:
                         continue
                     if norm_sha.get(index[c][1]) == hnorm:
                         le_delta.append(c)
         if le_delta:
             counts["line_ending_only_delta"] += 1
         per_path[p] = {
-            "expected_sha256": expected,
+            "expected_sha256": (expected_hashes[0]
+                                if len(expected_hashes) == 1 else None),
+            "expected_sha256_values": expected_hashes,
             "basename_candidates": cands,
             "exact_byte_candidates": exact,
             "exact_byte_basis": (
-                "sha256" if exact_sha else
+                "sha256_and_git_blob_identity" if exact_sha and exact_blob
+                else "sha256" if exact_sha else
                 "git_blob_identity" if exact_blob else None),
+            "expected_hash_matches": exact_sha,
+            "historical_blob_matches": exact_blob,
             "line_ending_only_delta_candidates": le_delta,
-            "deletion_commit": deletion_commit.get(p),
+            "deletion_commit": deletion_commit,
             "historical_blob_sha1": hb,
             "candidate_kinds": kinds,
         }
     return per_path, {
         "distinct_missing_paths": len(missing_paths),
         "counts_by_kind": dict(sorted(counts.items())),
-        "with_deletion_evidence": len(deletion_commit),
-        "with_historical_blob": len(hist_blob),
+        "with_deletion_evidence": len(deletions),
+        "with_historical_blob": len(deletions),
     }
 
 
@@ -436,7 +393,7 @@ def taxonomy_census(nodes, index):
             subjects_systems[s.get("system")] += 1
     tsv_rows, tsv_ids = 0, set()
     tsv_path = Path("dag/taxonomy/dag_subjects.tsv")
-    if tsv_path.exists():
+    if str(tsv_path) in index:
         lines = tsv_path.read_text(encoding="utf-8").splitlines()
         tsv_rows = max(0, len(lines) - 1)
         for line in lines[1:]:
@@ -492,7 +449,7 @@ def taxonomy_census(nodes, index):
 # Node object form: field inventory
 # --------------------------------------------------------------------------
 
-def node_form_census(nodes, edges, index):
+def node_form_census(nodes, edges, index, node_files):
     field_pop = collections.Counter()
     art_kind_pop = collections.Counter()
     art_key_pop = collections.defaultdict(collections.Counter)
@@ -513,10 +470,9 @@ def node_form_census(nodes, edges, index):
         p for p in index if p.endswith(".md")
         and p.rsplit("/", 1)[-1].rsplit(".", 1)[0].lower() in id_forms)
     shard_ok = 0
-    for p in Path("dag/v2/nodes").rglob("*.json"):
-        data = json.loads(p.read_text(encoding="utf-8"))
+    for p, data in node_files.items():
         want = hashlib.sha256(data["id"].encode()).hexdigest()[:2]
-        if p.parent.name == want:
+        if Path(p).parent.name == want:
             shard_ok += 1
     return {
         "storage_form": "one JSON file per node under dag/v2/nodes/<hh>/, "
@@ -546,10 +502,7 @@ FIELD_LABELS = ("AuthorityEffect", "Status", "Scope", "Authority", "Date",
 
 
 def header_shape(path):
-    try:
-        lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
-    except OSError:
-        return None, None
+    lines = Path(path).read_text(encoding="utf-8", errors="replace").splitlines()
     first = next((l for l in lines if l.strip()), "")
     head = lines[:15]
     fm = bool(lines and lines[0].strip() == "---")
@@ -617,10 +570,7 @@ def document_form_census(index):
                            (p.startswith("atlas/") and p.endswith("/paper.md"))))
     for p in md_paths:
         kind = doc_kind(p)
-        shape, first = header_shape(ROOT / p)
-        if shape is None:
-            shapes[kind]["(unreadable)"] += 1
-            continue
+        shape, first = header_shape(p)
         key = json.dumps([shape[0], list(shape[1]), list(shape[2])])
         shapes[kind][key] += 1
         examples[kind].setdefault(key, {"path": p, "first_line": first})
@@ -655,7 +605,7 @@ def document_form_census(index):
 # Step 3 inventory and capability matrix
 # --------------------------------------------------------------------------
 
-def inventory_census(nodes, edges, index):
+def inventory_census(nodes, edges, index, revision):
     paths = sorted(index)
 
     def has(pat):
@@ -665,11 +615,9 @@ def inventory_census(nodes, edges, index):
     spine = json.loads(Path("dag/codex_spine.json").read_text(encoding="utf-8"))
     terms_catalog = json.loads(
         Path("dag/v2/indexes/terms_catalog.json").read_text(encoding="utf-8"))
-    crates_toml = ""
-    try:
-        crates_toml = git_text("show", "HEAD:omega_engine/crates_rs/Cargo.toml")
-    except subprocess.CalledProcessError:
-        pass
+    crates_path = "omega_engine/crates_rs/Cargo.toml"
+    crates_toml = (git_text("show", f"{revision}:{crates_path}")
+                   if crates_path in index else "")
     members = re.findall(r'"([a-z0-9_]+)"', crates_toml.split("members")[1]
                          .split("]")[0]) if "members" in crates_toml else []
     crates_dirs = sorted({p.split("/")[2] for p in paths
@@ -683,7 +631,7 @@ def inventory_census(nodes, edges, index):
     related_nodes = [n["id"] for n in nodes if n.get("related_results")]
     return {
         "claim_ledgers": {
-            "dag_claim_ledger_md_files": len(has(r"claim_ledger\.md$")),
+            "dag_claim_ledger_md_files": len(has(r"^dag/.*claim_ledger\.md$")),
             "paper_claim_ledger_files": len(has(r"paper_claim_ledger")),
             "example": "dag/derivations/01_pregenesis/claim_ledger.md",
         },
@@ -703,7 +651,8 @@ def inventory_census(nodes, edges, index):
                 1 for n in nodes if not n.get("holds_on")),
             "edges_with_terms_docs": sum(
                 1 for e in edges if e.get("edge_terms_docs")),
-            "terms_docs_directory_present": Path("dag/v2/terms_docs").exists(),
+            "terms_docs_directory_present": any(
+                p.startswith("dag/v2/terms_docs/") for p in paths),
         },
         "provenance_and_receipts": {
             "v2_receipt_files": len(has(r"^dag/v2/receipts/")),
@@ -727,7 +676,9 @@ def inventory_census(nodes, edges, index):
         "premise_groups": {
             "schema_field": "premise_group_ids (dag/v2/schemas/"
                             "dag_v2.schema.json)",
-            "populated_instances": 0,
+            "populated_instances": sum(
+                bool(record.get("premise_group_ids"))
+                for records in (nodes, edges) for record in records),
         },
         "taxonomy_and_spine": {
             "spine_file": "dag/codex_spine.json",
@@ -806,9 +757,12 @@ def inventory_census(nodes, edges, index):
             "fm_lean_total_lean_files": sum(lean_by_top.values()),
             "by_top_level": dict(sorted(lean_by_top.items())),
             "imported_math_tree_files": lean_by_top.get("Math", 0),
-            "note": "fm/lean/Math is the imported Mathlib-shaped tree; "
-                    "project Lean is the remainder (Aleph, AlephIR, "
-                    "Derivations, NormalForms, OmegaEngine, ...)",
+            "other_imported_tree_files": lean_by_top.get("External", 0),
+            "project_tree_files": sum(count for name, count in lean_by_top.items()
+                                      if name not in ("Math", "External")),
+            "note": "Imported files are counted in fm/lean/Math and "
+                    "fm/lean/External. Project files are counted by "
+                    "excluding those two directory trees.",
         },
         "capability_matrix": {
             "DAG": "exists: dag/v2 sharded store + dag/derivation_dag.json v1",
@@ -846,6 +800,9 @@ def run_audit():
     result = None
     if full.returncode == 0:
         result = json.loads(full.stdout.decode("utf-8"))
+    self_test_stderr = selft.stderr.decode("utf-8", "replace")
+    self_test_stderr = re.sub(r"(?m)^(Ran \d+ tests?) in \d+(?:\.\d+)?s$",
+                              r"\1", self_test_stderr)
     return {
         "full_run": {
             "command": "python3 -I dag/documentation/001_dag_audit.py",
@@ -857,7 +814,7 @@ def run_audit():
             "command": "python3 -I dag/documentation/001_dag_audit.py "
                        "--self-test",
             "exit_code": selft.returncode,
-            "stderr_tail": selft.stderr.decode("utf-8", "replace")[-500:],
+            "stderr_tail": self_test_stderr[-500:],
         },
     }
 
@@ -914,15 +871,18 @@ SCHEMA_DESCRIPTION = {
                         "validator availability summary",
         "open_ancestor_reconciliation": "audit 59-ID candidate set vs the "
                         "README 24 conditional IDs vs status_detail census",
-        "locators.records": "one record per locator instance: group, "
+        "record_files": "entry counts, byte lengths and SHA-256 digests of "
+                        "the sibling locator and relocation files",
+        "locator record files": "one record per locator instance: group, "
                         "node_id, locator_index, kind, role, path, "
                         "expected_sha256 (+ which record key carried it), "
                         "observed_sha256 (committed Git bytes), "
                         "classification, reason",
         "locators.totals": "counts by classification; by_classification "
                         "values sum to total_instances (reconciled=true)",
-        "relocation.per_path": "per distinct missing path: basename "
-                        "candidates, exact-byte candidates (+basis), "
+        "relocation record file": "per distinct missing path: basename "
+                         "candidates, exact-byte candidates with expected "
+                         "hash and historical blob matches listed separately, "
                         "line-ending-only-delta candidates, deletion "
                         "commit, historical blob id. Candidates never "
                         "change classifications.",
@@ -944,23 +904,42 @@ SCHEMA_DESCRIPTION = {
 }
 
 
+def require_clean_checkout():
+    if git_text("rev-parse", "--show-prefix").strip():
+        raise SystemExit("Run the census from the repository root")
+    if git_bytes("status", "--porcelain", "--untracked-files=no", "--",
+                 "dag", "atlas"):
+        raise SystemExit("Tracked DAG or atlas changes: run at a clean revision")
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--output", type=Path, default=Path(OUT_DEFAULT))
+    args = parser.parse_args()
+    require_clean_checkout()
     rev = git_text("rev-parse", "HEAD").strip()
     index = tree_index(rev)
-    nodes, edges = load_nodes_edges()
+    nodes, edges, node_files = load_nodes_edges(index)
     manifest = json.loads(Path("dag/v2/manifest.json").read_text(
         encoding="utf-8"))
 
     audit = run_audit()
     if audit["full_run"]["result"] is None:
         raise SystemExit("001_dag_audit.py full run failed; census "
-                         "fail-closed, no output written")
-    records, loc_totals = run_locator_census(nodes, manifest, index)
-    expected_by_path = {}
+                         f"stopped: {audit['full_run']['stderr_tail']}")
+    if audit["self_test"]["exit_code"] != 0:
+        raise SystemExit("001_dag_audit.py self-test failed; census "
+                         f"stopped: {audit['self_test']['stderr_tail']}")
+    if audit["full_run"]["result"]["revision"] != rev:
+        raise SystemExit("Audit and census revisions differ")
+    local_blobs = local_blob_ids()
+    records, loc_totals = run_locator_census(nodes, manifest, index, local_blobs)
+    expected_by_path = collections.defaultdict(set)
     for r in records:
         if r["path"] and r["expected_sha256"]:
-            expected_by_path.setdefault(r["path"], r["expected_sha256"])
-    per_path, rel_totals = relocation_census(records, index, expected_by_path)
+            expected_by_path[r["path"]].add(r["expected_sha256"])
+    per_path, rel_totals = relocation_census(
+        records, index, expected_by_path, rev, local_blobs)
 
     note_bad = 0
     for e in edges:
@@ -969,7 +948,7 @@ def main():
             note_bad += 1
     schema_defs = []
     schema_path = Path("dag/v2/schemas/dag_v2.schema.json")
-    if schema_path.exists():
+    if str(schema_path) in index:
         schema_defs = sorted(json.loads(schema_path.read_text(
             encoding="utf-8")).get("$defs", {}))
     graph_checks = {
@@ -981,7 +960,8 @@ def main():
             "migrated_from_v1_sha256"),
         "edge_note_sha256_mismatches": note_bad,
         "edges_total": len(edges),
-        "terms_docs_directory_present": Path("dag/v2/terms_docs").exists(),
+        "terms_docs_directory_present": any(
+            p.startswith("dag/v2/terms_docs/") for p in index),
         "validator_availability_summary": "see inventory.validators; "
             "code/rust absent (0 tracked files), v2 Python tooling home "
             "absent, dag_v2_gate not present under src/",
@@ -999,7 +979,7 @@ def main():
                 "python3 -I dag/documentation/001_dag_audit.py --self-test",
                 "python3 -I dag/documentation/sprint1_census.py",
                 "git cat-file --batch (committed blob bytes for SHA-256)",
-                "git log --all --diff-filter=D --no-abbrev --raw "
+                "git " + " ".join(DELETION_LOG) + " <rev> -- <paths> "
                 "(chunked, missing paths only; raw lines carry the "
                 "deleted blob ids)",
             ],
@@ -1013,9 +993,9 @@ def main():
         "locators": {"totals": loc_totals, "records": records},
         "relocation": {"totals": rel_totals, "per_path": per_path},
         "taxonomy": taxonomy_census(nodes, index),
-        "node_object_form": node_form_census(nodes, edges, index),
+        "node_object_form": node_form_census(nodes, edges, index, node_files),
         "document_form": document_form_census(index),
-        "inventory": inventory_census(nodes, edges, index),
+        "inventory": inventory_census(nodes, edges, index, rev),
         "historical_comparison": {
             "supplied_figures": {
                 "sprint0_census_at_98da71b0a4": {
@@ -1062,9 +1042,10 @@ def main():
                 if "no_candidate_found" in v["candidate_kinds"]),
         },
     }
-    out = OUT_DEFAULT
-    if "--output" in sys.argv:
-        out = sys.argv[sys.argv.index("--output") + 1]
+    require_clean_checkout()
+    if git_text("rev-parse", "HEAD").strip() != rev:
+        raise SystemExit("HEAD changed during the census")
+    out = args.output
     # The full census is ~11 MB, above the per-file push limit of the
     # connector used to deliver this PR, so the two large record
     # collections are written as sibling files and the main census
@@ -1079,7 +1060,9 @@ def main():
         "sprint1_relocation_per_path.json": per_path,
     }
     part_meta = {}
-    out_dir = Path(out).parent
+    out_dir = out.parent
+    if out.name in parts:
+        parser.error("--output must differ from the sibling record filenames")
     for name, payload in parts.items():
         text = json.dumps(payload, separators=(",", ":"),
                           sort_keys=True) + "\n"
@@ -1090,7 +1073,7 @@ def main():
             "entries": len(payload),
         }
     census["record_files"] = part_meta
-    Path(out).write_text(json.dumps(census, separators=(",", ":"),
+    out.write_text(json.dumps(census, separators=(",", ":"),
                                     sort_keys=True) + "\n", encoding="utf-8")
     print(f"wrote {out}: {loc_totals['total_instances']} locator instances, "
           f"classes={loc_totals['by_classification']}; "
@@ -1140,15 +1123,53 @@ class CensusTests(unittest.TestCase):
             "uncheckable")
 
     def test_ambiguous_relocation_detection(self):
-        # Two current files with the same basename as a missing path must
-        # surface as an ambiguous basename candidate set, not a match.
-        index = {"x/dup.md": ("blob", "1" * 40),
-                 "y/dup.md": ("blob", "2" * 40)}
-        by_basename = collections.defaultdict(list)
-        for p in index:
-            by_basename[p.rsplit("/", 1)[-1]].append(p)
-        cands = sorted(by_basename["dup.md"])
-        self.assertEqual(len(cands), 2)
+        name = "example [1] é.md"
+        missing = f"old/{name}"
+        historical = f"x/{name}"
+        expected = f"y/{name}"
+        expected_bytes = b"pinned locator bytes"
+        expected_hash = hashlib.sha256(expected_bytes).hexdigest()
+        with tempfile.TemporaryDirectory(dir=".") as temp:
+            temp = Path(temp)
+
+            def git(*args):
+                return git_bytes("-c", "user.name=Census test",
+                                 "-c", "user.email=census@example.invalid",
+                                 "-c", "commit.gpgSign=false", *args, cwd=temp)
+
+            git("init", "-q")
+            for path, content in ((missing, b"deleted bytes"),
+                                  (historical, b"deleted bytes"),
+                                  (expected, expected_bytes)):
+                target = temp / path
+                target.parent.mkdir()
+                target.write_bytes(content)
+            git("add", ".")
+            git("commit", "-qm", "Add original and candidate files")
+            git("rm", "-q", "--", missing)
+            git("commit", "-qm", "Delete the original path")
+            revision = git("rev-parse", "HEAD").decode().strip()
+
+            git("checkout", "-qb", "later")
+            (temp / missing).parent.mkdir(exist_ok=True)
+            (temp / missing).write_bytes(b"unrelated future bytes")
+            git("add", ".")
+            git("commit", "-qm", "Recreate the path")
+            git("rm", "-q", "--", missing)
+            git("commit", "-qm", "Delete the future path")
+
+            records = [{"path": missing, "classification": "missing"}]
+            index = tree_index(revision, cwd=temp)
+            paths, totals = relocation_census(
+                records, index, {missing: {expected_hash}}, revision,
+                local_blob_ids(cwd=temp), cwd=temp)
+            candidate = paths[missing]
+            self.assertEqual(candidate["deletion_commit"], revision)
+            self.assertEqual(candidate["expected_hash_matches"], [expected])
+            self.assertEqual(candidate["historical_blob_matches"], [historical])
+            self.assertEqual(candidate["exact_byte_candidates"],
+                             [historical, expected])
+            self.assertEqual(totals["counts_by_kind"]["ambiguous_exact_match"], 1)
 
 
 if __name__ == "__main__":
