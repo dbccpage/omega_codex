@@ -2,6 +2,8 @@
 
 **AuthorityEffect:** None.
 
+**Location:** `omega_engine/moscow/operads/encyclopedia/patterns`. Moved from `omega_engine_operads/patterns`; legacy host paths and frontmatter below are historical conventions, not evidence of current mirrors, executed checks, or contractivity. See the [master dictionary](../../../../../atlas/ANA-005-OPERADS/docs/operads_master_dictionary.md) for evidence limits.
+
 This directory tracks code anti-patterns and healthy patterns as operations within a coloured planar multicategory (colored operad).
 
 ## 1. Operad Architecture & Pattern Duality
@@ -27,7 +29,7 @@ In the Omega Engine operad architecture, code analysis, defect detection, and re
 ## 2. Directory Layout
 
 ```text
-.agents/patterns/
+omega_engine/moscow/operads/encyclopedia/patterns/
 ├── README.md               # This architectural specification
 ├── anti/                   # Anti-patterns (AP_* morphisms into Witness)
 │   ├── autop/              # OEAUTOP slot (CATALOG_EMPTY.txt)
