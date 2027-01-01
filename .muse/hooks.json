@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "shell|exec_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 _kits/muse/guard.py",
+            "commandWindows": "py -3 _kits/muse/guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

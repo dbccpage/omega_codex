@@ -1,0 +1,15 @@
+# Search-only exclusions (ripgrep and agents). Git still tracks these. Search them with: rg --no-ignore
+fm/lean/External/
+fm/lean/Math/Gln/
+fm/lean/Math/NumberTheory/*/
+fm/lean/Math/Analysis/*/
+fm/lean/Math/AlgebraicGeometry/*/
+fm/lean/Math/Combinatorics/*/
+fm/lean/Math/Computability/*/
+fm/lean/Math/Geometry/*/
+fm/lean/Math/Probability/*/
+fm/lean/Math/Hierarchy/*/
+fm/lean/Math/MathematicalPhysics/*/
+OaiMub_*
+src/_archive*/
+omega_engine_pfp/tests/demo_004/
