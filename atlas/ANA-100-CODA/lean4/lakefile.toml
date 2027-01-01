@@ -1,0 +1,6 @@
+name = "coda"
+defaultTargets = ["Coda"]
+
+[[lean_lib]]
+name = "Coda"
+globs = ["Coda.+"]
