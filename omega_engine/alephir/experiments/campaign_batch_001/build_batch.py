@@ -263,7 +263,29 @@ def main(argv: list[str]) -> int:
         receipt["replay"] = {"status": "ran" if replay == "ran" else "unavailable", "detail": replay[-2000:]}
         candidates_path = out_dir / "replay" / "candidates.json"
         rows_path = out_dir / "replay" / "rows.json"
-        if replay == "ran" and rows_path.is_file():
+        trial = out_dir / "replay" / "lean" / "Trial.lean"
+        if replay != "ran" and candidates_path.is_file() and trial.is_file():
+            # The engine holds about 1 GB while its verifier runs, so the two
+            # together can pass the cap. Replay the same candidates with the
+            # same imports, without the engine resident. The engine's request
+            # binding is not applied to rows produced this way.
+            imports = [line.split(" ", 1)[1] for line in trial.read_text(encoding="utf-8").splitlines()
+                       if line.startswith("import ")]
+            rows_path = out_dir / "standalone" / "rows.json"
+            rows_path.parent.mkdir()
+            cmd = [sys.executable, "-m", "aleph_ir.entrypoints.verify_replay_cli", str(candidates_path),
+                   "--workdir", str(rows_path.parent), "--out", str(rows_path),
+                   "--lean", os.path.expanduser("~/.elan/bin/lean"),
+                   "--lean-path", str(work / ".lake" / "build" / "lib" / "lean")]
+            cmd += [arg for module in imports for arg in ("--import", module)]
+            env["PYTHONPATH"] = str(REPO / "omega_engine" / "alephir")
+            code, output, oom, peak = capped(cmd, 3600)
+            receipt["replay"] = {"status": "ran" if code == 0 else "unavailable", "mode": "standalone",
+                                 "exit": code, "oom_kills": oom, "cgroup_peak_bytes": peak,
+                                 "imports": imports, "engine_attempt": replay[-600:]}
+            if code != 0:
+                receipt["replay"]["output_tail"] = output[-2000:]
+        if receipt["replay"]["status"] == "ran" and rows_path.is_file():
             receipt["evidence"] += [keep(candidates_path, evidence / "candidates.json.gz"),
                                     keep(rows_path, evidence / "rows.json.gz")]
             receipt["verification"] = verification(
