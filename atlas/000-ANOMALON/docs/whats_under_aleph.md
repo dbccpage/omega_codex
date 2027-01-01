@@ -451,7 +451,7 @@ that removal is safe. Its lemma-reuse experiment ended unclear. This is why item
    answer may wait only on answers of lower rank. Find when such a rank exists. *Trap:* two components each wait for the other,
    and every safety promise holds. *Unlocks* a proof that the repair loop does not hang.
 10. **Retrying when the state is hidden.** Decide when retries succeed with probability one, and how much memory they need.
-    This is target 038, already being worked on, beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
+    **Answered** on 31 December as target 038 ([ANM-174](../paper_claim_ledger.md#anm-174) to [ANM-181](../paper_claim_ledger.md#anm-181)), beside [ANM-044](../paper_claim_ledger.md#anm-044). *Trap:* a wrong first try locks the door for good,
     and the two cases look the same.
 11. **The earliest safe verdict.** Seats report in any order. Deciding early is safe exactly when every completion gives the same
     verdict. Prove it, then find the fewest reports that can force one and the cost of late corrections. *Trap:* “the first two that agree”
@@ -478,3 +478,36 @@ that removal is safe. Its lemma-reuse experiment ended unclear. This is why item
 Repair Woland's imports first, since items 8 to 11 cannot be tried on it until it loads. For derivations, start with 1 and 2 for AlephIR and 8 for
 Woland. All three are finite and small. Items 6, 10 and 15 are the hardest. Targets 034, 042 and 043 can wait, since nothing
 above depends on them.
+
+## L. Retrying when the state is hidden (target 038)
+
+[AlmostSureSuccessUnseenState.lean](../lean4/AlmostSureSuccessUnseenState.lean) answers item 10 of section K. The rows are
+[ANM-174](../paper_claim_ledger.md#anm-174) to [ANM-181](../paper_claim_ledger.md#anm-181). It was written in one pass and compared
+with its statements by its author only.
+
+| Question | Answer | Row |
+|---|---|---|
+| Does almost sure success depend only on which probabilities are zero? | Yes, for finitely many actions. A fixed strategy with finite memory keeps it, a fixed strategy with infinite memory does not. | ANM-175, ANM-180 |
+| Finite system with a fixed point | The singleton of the start is in the greatest fixed point of an operator on families of sets of possible states. Both directions. | ANM-175 |
+| Strategy from the current set of possible states | False. A model with 3 states needs 2 memory states. A set with one subset of it, 3^N memory states, always suffices. | ANM-177 |
+| Exponential memory | A family with 8n + 4 states needs 2ⁿ. | ANM-178 |
+| Almost sure and limit sure differ | 4 states, 2 actions, 1 observation. Success within k shakes has probability exactly 1 − (1/2)^k. No smaller model does it. | ANM-179 |
+| Does limit sure success depend only on the zeros? | No. In one family it holds exactly when p > 1/2. | ANM-180 |
+
+**What this changes above.** Retry plans can now be checked with probabilities: success with probability one from a start state
+is a question about supports, so the exact numbers are not needed, and the memory a retry plan needs is more than the set of
+states it might be in. This does not give a bound on how fast retries succeed; the exact rate is a separate question. The
+procedure of [ANM-181](../paper_claim_ledger.md#anm-181) is finite but its time is not analyzed. Decidability of almost sure
+reaching under partial observation is in the literature, and only the Lean proof is new.
+
+## M. Separate reports and one common account (target 043)
+
+Three files, [DistanceToACommonAccount.lean](../lean4/DistanceToACommonAccount.lean), [BalancedTablesWithoutK5.lean](../lean4/BalancedTablesWithoutK5.lean)
+and [CycleDistanceFormula.lean](../lean4/CycleDistanceFormula.lean), measure how far reports on pairs are from one joint distribution. The rows are
+[ANM-182](../paper_claim_ledger.md#anm-182) to [ANM-190](../paper_claim_ledger.md#anm-190), compared with their statements by their authors only.
+
+| Question | Answer | Row |
+|---|---|---|
+| Is it enough to check cycles? | For all consistent two-valued tables exactly when the graph has no K₄ minor; for balanced ones exactly when it has no K₅ minor. | ANM-183, ANM-187 |
+| How far is a table on a cycle from an account? | Two values: a formula over sign choices. Any finite set of values: (1 − c)/n, with c from a linear program and a certificate that is checked by adding. | ANM-182, ANM-189 |
+| Is one demand per edge enough to show the distance? | Not in general: on one four-cycle it shows at most 1/24 where the distance is 1/16. | ANM-190 |

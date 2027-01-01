@@ -95,3 +95,13 @@ Delete atlas\ANA-310-MUB6\code and point it to the YAML file pointing to the Rus
 
 Do we really need this shit: atlas\ANA-310-MUB6\archive?
 
+## Anomalon Audits
+
+Update atlas\000-ANOMALON\docs\audit_001_correspondence.jsonl to reflect the correspondence with the paper
+
+Update atlas\000-ANOMALON\docs\audit_001.md and atlas\000-ANOMALON\docs\audit_002.md. 
+
+Create audit_03.md and review audit_001.md and audit_002.md for missing claims or false claims, math and logic errors,
+and broken links and missing claims. Ensure that paper.md and its claim ledger have the full list of paper.md claims
+and that the audit reviews them and every lean file we have. I want to know what the hell is in lean. We will run omega_engine\alephir
+against this lean tomorrow, so it must build.
