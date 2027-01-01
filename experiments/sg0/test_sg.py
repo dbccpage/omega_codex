@@ -67,7 +67,7 @@ R4 = reply(o="o1 | nothing recurs | none | none", u="u1 | does the ladder have a
 R5 = R1
 SCRIPT = [R1, J1, R2, ruling([("w1", "reject")], reject_all=True), "no tags at all", R3, ruling([("w1", "accept"), ("op1", "accept")]),
           R4, ruling([("o1", "unresolved")]), R5, J1.replace("op007", "op007")]
-COMPARE = json.dumps({a: {"items": [{"id": "w008.1", "recovered": True, "equivalent": True, "extra_assumptions": "none", "proof_complete": True}],
+COMPARE = json.dumps({a: {"items": [{"id": i, "recovered": True, "equivalent": True, "extra_assumptions": "none", "proof_complete": True} for i in ("w008.1", "o008.1", "op027", "op028", "ab049")],
                           "new_errors": [], "operads_reused": []} for a in ("independent", "assisted")})
 
 
@@ -92,8 +92,8 @@ class Mock:
                 "choices": [{"finish_reason": self.finish, "message": {"content": text}}]}
 
 
-def cfg(out, *extra, cap="1"):
-    c = run.config(["--out", str(out), "--max-cost", cap, "--max-output-tokens", "1000", *extra])
+def cfg(out, *extra, cap="1", require_lean=False):
+    c = run.config(["--out", str(out), "--max-cost", cap, "--max-output-tokens", "1000", *( [] if require_lean else ["--finite-only"]), *extra])
     c.backoff = 0
     return c
 
@@ -102,13 +102,15 @@ def five_rounds(out):
     """Acquisition, rejection, malformed output, a crash with restart, deduplication, then the checkpoint."""
     first = Mock(SCRIPT[:7] + [KeyboardInterrupt()])
     with pytest.raises(KeyboardInterrupt):
-        run.play(cfg(out), first)
+        run.play(cfg(out, require_lean=True), first)
     second = Mock(SCRIPT[7:] + [R1, R1, COMPARE])
-    return first, second, run.play(cfg(out, "--resume"), second)
+    return first, second, run.play(cfg(out, "--resume", require_lean=True), second)
 
 
 @pytest.fixture(scope="module")
 def mocked(tmp_path_factory):
+    if verify.self_test():
+        pytest.skip("full integration requires pinned Lean in working bubblewrap isolation")
     out = tmp_path_factory.mktemp("five")
     return out, *five_rounds(out)
 
@@ -132,10 +134,10 @@ def test_first_round_acquires_rejects_and_deduplicates(mocked):
     assert "rejected: false_claim" in row["w008.2"]
     assert "op007" in row["eq008.1"]
     assert "F3 automaton: lawful" in row["t008.1"] or any("F3 automaton: lawful" in l for l in row.values())
-    assert any("untyped, not accepted" in l and " | C | " in l for l in row.values())
     assert any("refused by automaton: ExactRepairFromNonExactClass" in l for l in row.values())
+    assert any("untyped, not accepted" in l and " | C | " in l for l in row.values())
     m = dict(nse.json_rows(text, "ROUND METRICS:"))["m008"]
-    assert m["N"] == 2 and len(m["admitted_ids"]) == 4  # two checks, written up four ways
+    assert m["N"] == 2 and len(m["admitted_ids"]) == 4
     assert m["operads_reused"] == ["op007"]
     assert m["antibodies_triggered"] == m["antibodies_confirmed"] == ["ab004"]
     assert m["rows"]["op"] == {"admitted": 1, "candidate": 1, "duplicate": 1}
@@ -165,7 +167,7 @@ def test_every_generation_keeps_the_seed_and_runs_alone(mocked):
 
 
 def test_stored_receipts_replay(mocked, capsys):
-    assert run.review(cfg(mocked[0])) == 0
+    assert run.review(cfg(mocked[0], require_lean=True)) == 0
     assert "0 differ" in capsys.readouterr().out
 
 
@@ -272,12 +274,14 @@ def test_admission_needs_a_faithful_check_and_no_hidden_admission():
 
 
 def test_stored_rows_carry_host_ids_and_a_proof_settles_an_open_candidate(tmp_path):
-    """Both faults were seen in the first live generation."""
+    """Preserve Claude's first-live-round regression; requires isolated Lean."""
+    if verify.self_test():
+        pytest.skip("isolated Lean required")
     first = reply(w="w1 | non-apartness is transitive | by hand, compare v1 | none\nw2 | see w1 | with v1 | v1", v=f"v1 | fin | {FIN_OK}", q="n")
     second = reply(w="w1 | non-apartness is transitive | split at y | v1", v=f"v1 | lean | {LEAN_OK}", q="n")
     mock = Mock([first, ruling([("w1", "accept"), ("w2", "accept")], next_demand="q010: q011: 1. Settle the open candidate."),
                  second, ruling([{"id": "w1", "verdict": "accept", "duplicate_of": "w008.1"}])])
-    run.play(cfg(tmp_path, "--rounds", "2"), mock)
+    run.play(cfg(tmp_path, "--rounds", "2", require_lean=True), mock)
     packet = nse.load(tmp_path / "NSE0_SG009.yaml")
     assert "| see w008.1 | with v008.1 | v008.1 |" in packet["system_prompt"]
     assert "\nq009: 1. Settle" in packet["user_prompt"]
@@ -285,6 +289,11 @@ def test_stored_rows_carry_host_ids_and_a_proof_settles_an_open_candidate(tmp_pa
     status = nse.row_status(later)
     assert status["w008.1"] == "candidate" and status["w009.1"] == "admitted" and "w009.1 settles it" in later
     assert nse.acquired(later, 8) == 0 and nse.acquired(later, 9) == 1
+
+
+def test_tag_names_inside_a_row_do_not_open_a_section():
+    got = nse.parse_response(reply(w="w1 | <<t><t1>> binds a trace | <t> is a tag | none", u="u1 | open | why | where", q="n"))
+    assert got["t"] == [] and got["w"][0][1] == "<<t><t1>> binds a trace" and got["u"] == [["u1", "open; why; where"]]
 
 
 @pytest.mark.parametrize("text,needle", [
@@ -301,12 +310,6 @@ def test_malformed_responses_are_named(text, needle):
         nse.parse_response(text)
 
 
-def test_tag_names_inside_a_row_do_not_open_a_section():
-    """Seen in the first live round: NSE packets in prose use the same letters as the envelope."""
-    got = nse.parse_response(reply(w="w1 | <<t><t1>> binds a trace | <t> is a tag | none", u="u1 | open | why | where", q="n"))
-    assert got["t"] == [] and got["w"][0][1] == "<<t><t1>> binds a trace" and got["u"] == [["u1", "open; why; where"]]
-
-
 @pytest.mark.parametrize("text", [
     "#eval IO.println 1", "theorem t : True := by\n  run_tac pure ()", "import Lean\ntheorem t : True := trivial",
     "axiom a : False\ntheorem t : False := a", "theorem t : False := sorry", "theorem t : True := by native_decide",
@@ -318,7 +321,7 @@ def test_lean_filter_refuses_text_that_could_run_code(text):
 
 
 def test_checkers_tell_pass_fail_and_error_apart():
-    assert verify.self_test() == []
+    assert verify.self_test(require_lean=False) == []
     assert verify.run_check("fin", '{"n":2,"hold":["all x. Q(x)"]}')["result"] == "error"
     assert verify.run_check("fin", "__import__('os')")["result"] == "error"
     assert verify.run_check("all", '{"n":2,"rel":["R"],"hyp":["ex x. x != x"],"goal":"all x. R(x,x)"}')["detail"].startswith("vacuous")
@@ -341,3 +344,4 @@ if __name__ == "__main__":
     target.mkdir(parents=True, exist_ok=False)
     sys.stdout.reconfigure(encoding="utf-8")
     print(json.dumps(five_rounds(target)[2], indent=1, ensure_ascii=False))
+

@@ -17,7 +17,7 @@ ARITY = {"a": 3, "w": 4, "o": 4, "op": 8, "ab": 8, "t": 8, "v": 3, "u": 2}
 MAX_FIELD, MAX_PAYLOAD, MAX_ROWS = 1500, 6000, 14
 ROW_ID = re.compile(r"^\s*([a-z]{1,3}[+.]?\d+(?:\.\d+)?)\s\|\s")
 HEADER = re.compile(r"[A-Z]{3,}[A-Z /]*(:| h1)")
-LEDGER_ID = re.compile(r"^\s*((?:op|ab)\d{3})\b", re.M)
+LEDGER_ID = re.compile(r"^\s*((?:op|ab)\d{3,}|(?:w|o|a|t|eq|cr|u|v|m)\d{3,}(?:\.c?\d+)?)\s*(?:\||:)", re.M)
 
 HOST_INTERFACE = """\
 HOST INTERFACE h1 (additive; earlier meanings unchanged; host executes checks, you never claim to have run them):
@@ -192,12 +192,12 @@ def _rows(tag, body, arity, bad):
                 [" ".join(p.split()) for p in re.split(r"\s\|\s", chunk)]
         if tag == "v" and len(parts) == 3:
             parts[2] = re.sub(r"^```\w*\n|\n?```$", "", chunk.split(" | ", 2)[2].strip("\n ")).rstrip()
-        if tag == "u" and len(parts) > arity:  # extra notes on an obligation lose nothing when joined
+        if tag == "u" and len(parts) > arity:
             parts = [parts[0], "; ".join(parts[1:])]
         if len(parts) != arity:
             bad.append(f"<{tag}> row {parts[0]!r} has {len(parts)} fields, needs {arity}: {shape}")
             continue
-        if not parts[0].startswith(tag):
+        if not re.fullmatch(rf"{tag}\d+(?:\.\d+)?", parts[0]):
             bad.append(f"<{tag}> row id {parts[0]!r} must start with {tag}")
         if parts[0] in seen:
             bad.append(f"duplicate row id {parts[0]}")
@@ -274,23 +274,23 @@ def block_rows(system: str, header: str) -> list[list[str]]:
 
 
 def row_status(system: str) -> dict[str, str]:
-    """Host row id -> status word, for every piped w, o, op and ab row."""
+    """Status of each historical claim row, never edited in place."""
     out = {}
     for line in system.split("\n"):
         parts = line.strip().split(" | ")
-        if len(parts) >= 6 and re.fullmatch(r"(op|ab)\d{3}|[wo]\d{3}\.\d+", parts[0]):
+        if len(parts) >= 6 and re.fullmatch(r"(op|ab)\d{3,}|[wo]\d{3,}\.\d+", parts[0]):
             out[parts[0]] = parts[-1].split(":")[0]
     return out
 
 
 def acquired(system: str, gen: int) -> int:
-    """N: distinct checks, first seen in round ``gen``, that stand behind admitted rows.
+    """Distinct passing receipt digests first seen in gen behind admitted rows.
 
-    Rows are not counted: one fact written as a result, a countermodel and an antibody is one fact.
+    This counts formal checks, not the number of semantically distinct facts.
     """
     sha = {rid: r["sha256"] for rid, r in json_rows(system, "VERIFICATION RECEIPTS:") if r["result"] == "pass"}
     tag = f"v{gen:03d}."
-    before = {s for rid, s in sha.items() if int(rid[1:4]) < gen}
+    before = {digest for rid, digest in sha.items() if int(rid[1:].split(".")[0]) < gen}
     cited = set()
     for line in system.split("\n"):
         parts = line.strip().split(" | ")
@@ -301,3 +301,4 @@ def acquired(system: str, gen: int) -> int:
 
 def json_rows(system: str, header: str) -> list[tuple[str, dict]]:
     return [(rid, json.loads(body)) for rid, body in block_rows(system, header)]
+

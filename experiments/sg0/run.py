@@ -1,8 +1,8 @@
 """Symbol Game runner: derive, validate, adjudicate, verify, acquire, rebuild, persist.
 
-    python run.py --dry-run                         sizes and worst-case cost; no network
-    python run.py --max-cost 1.00 --single-round    one live round
-    python run.py --max-cost 1.00 --resume          up to the next five-round checkpoint
+    python run.py --dry-run                         request sizes and verifier self-test; no network
+    python -m unittest -v test_offline.py          offline end-to-end and regression tests
+    python run.py --dry-run --finite-only           check without Lean isolation
     python run.py --review                          replay every stored receipt and print the scores
 
 Generations (NSE0_SGnnn.yaml) are the record. ledger.jsonl holds call metrics, never model text.
@@ -13,11 +13,11 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
+import os
 import re
 import sys
 import time
-import urllib.error
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -27,7 +27,6 @@ import woland
 from woland import prime
 
 HERE = Path(__file__).resolve().parent
-API = "https://openrouter.ai/api/v1"
 MODEL = "deepseek/deepseek-v4.1-flash-1214"
 CHECKPOINT = 5
 TRANSPORT_RETRIES, FORMAT_REPAIRS, MALFORMED_LIMIT, IDLE_LIMIT = 2, 2, 2, 2
@@ -50,55 +49,17 @@ class CallFailed(Exception):
 # --- transport ------------------------------------------------------------------------------
 
 class OpenRouter:
-    """The one network boundary.
+    """Live dispatch is deliberately unavailable until the canonical provider
+    relay and a liability contract for the selected model are working.
 
-    omega_engine_woland/infrastructure/providers owns OpenRouter calls for this repository, but it
-    imports omega_engine_governance, which is absent, so it cannot load. Replace this class with it
-    once that package is back.
+    In particular, do not restore a direct Python HTTP fallback here. The
+    scripted transport is the supported offline interface.
     """
 
     def __init__(self, env_file: Path):
-        key = ""
-        for line in env_file.read_text(encoding="utf-8-sig").splitlines() if env_file.is_file() else []:
-            m = re.match(r"\s*(?:export\s+)?OPENROUTER_API_KEY\s*=\s*(.+?)\s*$", line)
-            if m:
-                key = m.group(1).strip("\"'")
-        if not key:
-            raise Stop("NO_CREDENTIAL", f"OPENROUTER_API_KEY not found in {env_file}")
-        self._key = key
-
-    def _open(self, path, body, timeout):
-        headers = {"Content-Type": "application/json"}
-        if body is not None:
-            headers["Authorization"] = f"Bearer {self._key}"
-        req = urllib.request.Request(API + path, None if body is None else json.dumps(body).encode(), headers)
-        end, chunks = time.monotonic() + timeout, []
-        try:
-            with urllib.request.urlopen(req, timeout=min(timeout, 90)) as r:
-                while chunk := r.read1(65536):
-                    chunks.append(chunk)
-                    if time.monotonic() > end or sum(map(len, chunks)) > 20_000_000:
-                        raise CallFailed("TIMEOUT", True, True)
-        except urllib.error.HTTPError as e:
-            raise CallFailed(f"HTTP_{e.code}", e.code in (408, 429, 500, 502, 503), False) from None
-        except (urllib.error.URLError, OSError) as e:
-            raise CallFailed(f"TRANSPORT_{type(e).__name__}", True, True) from None
-        try:
-            return json.loads(b"".join(chunks))
-        except ValueError:
-            raise CallFailed("REPLY_NOT_JSON", True, True) from None
-
-    def models(self) -> dict:
-        """id -> canonical slug and the highest listed price per token, overrides included."""
-        out = {}
-        for m in self._open("/models", None, 60)["data"]:
-            p = [m["pricing"], *m["pricing"].get("overrides", [])]
-            out[m["id"]] = {"slug": m.get("canonical_slug"), "prompt": max(float(x["prompt"]) for x in p),
-                            "completion": max(float(x["completion"]) for x in p)}
-        return out
-
-    def chat(self, body, timeout) -> dict:
-        return self._open("/chat/completions", body, timeout)
+        raise Stop("LIVE_TRANSPORT_UNAVAILABLE",
+                   "Restore the canonical Woland provider relay and a verified model liability contract; "
+                   "use the offline demo meanwhile.")
 
 
 # --- accounting -------------------------------------------------------------------------------
@@ -109,31 +70,53 @@ class Ledger:
     def __init__(self, path: Path, cap: float | None):
         self.path, self.cap, self.rows = path, cap, []
         if path.is_file():
-            self.rows = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
+            try:
+                self.rows = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
+                if any(not isinstance(r, dict) or not isinstance(r.get("event"), str) for r in self.rows):
+                    raise ValueError("invalid row")
+                self.spent()
+            except (ValueError, TypeError, KeyError, OverflowError, UnicodeError, Stop):
+                raise Stop("LEDGER_INVALID", "corrupt ledger; inspect before running") from None
 
     def write(self, **row):
         row = {"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), **row}
         with open(self.path, "a", encoding="utf-8", newline="\n") as f:
-            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            f.write(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n")
             f.flush()
+            os.fsync(f.fileno())
         self.rows.append(row)
 
     def spent(self) -> float:
-        open_calls, total = {}, 0.0
+        open_calls, total, seen = {}, 0.0, set()
         for r in self.rows:
             if r["event"] == "reserve":
-                open_calls[r["call"]] = r["usd"]
+                amount = r["usd"]
+                if not valid_cost(amount) or r["call"] in seen:
+                    raise Stop("LEDGER_INVALID", "invalid or duplicate reservation")
+                seen.add(r["call"])
+                open_calls[r["call"]] = amount
             elif r["event"] == "settle":
-                open_calls.pop(r["call"], None)
-                total += r["charged_usd"]
+                amount = r["charged_usd"]
+                if r["call"] not in open_calls or not valid_cost(amount):
+                    raise Stop("LEDGER_INVALID", "invalid or unmatched settlement")
+                open_calls.pop(r["call"])
+                total += amount
         return total + sum(open_calls.values())
 
     def reserve(self, stage, usd) -> int:
-        if self.cap is None or self.spent() + usd > self.cap:
+        if not valid_cost(usd) or not math.isfinite(usd * 100_000_000):
+            raise Stop("PRICING_INVALID", "reservation must be finite and nonnegative")
+        # Round UP at the recorded precision; never under-reserve on restart.
+        usd = math.ceil(usd * 100_000_000) / 100_000_000
+        if not valid_cost(self.cap) or self.spent() + usd > self.cap:
             raise Stop("BUDGET_EXHAUSTED", f"spent {self.spent():.6f}, next call could cost {usd:.6f}, cap {self.cap}")
         call = 1 + sum(r["event"] == "reserve" for r in self.rows)
         self.write(event="reserve", call=call, stage=stage, usd=round(usd, 8))
         return call
+
+
+def valid_cost(value):
+    return type(value) in (int, float) and math.isfinite(value) and value >= 0
 
 
 class Caller:
@@ -143,6 +126,8 @@ class Caller:
         for model in {cfg.derive_model, cfg.adjudicate_model, cfg.recon_model}:
             if model not in listed:
                 raise Stop("MODEL_UNAVAILABLE", f"{model} is not listed by OpenRouter; no substitute is used")
+            if any(not valid_cost(listed[model].get(k)) for k in ("prompt", "completion")):
+                raise Stop("PRICING_INVALID", f"invalid price for {model}")
         self.listed = listed
 
     def ask(self, stage, model, messages, want_json=False) -> dict:
@@ -154,7 +139,8 @@ class Caller:
                              "max_price": {"prompt": price["prompt"] * 1e6, "completion": price["completion"] * 1e6}}}
         if want_json:
             body["response_format"] = {"type": "json_object"}
-        # A token is at least one byte, so bytes bound prompt tokens. This is a bound, not a token count.
+        # Offline fixture reservation estimate only. Real provider liability
+        # requires the canonical bounded contract (context, prices, extra fees).
         worst = (sum(len(m["content"].encode()) for m in messages) + 64) * price["prompt"] + cfg.max_output_tokens * price["completion"]
         for attempt in range(TRANSPORT_RETRIES + 1):
             call = self.ledger.reserve(stage, worst)
@@ -163,7 +149,7 @@ class Caller:
                 reply = self.transport.chat(body, cfg.timeout)
             except CallFailed as e:
                 self.ledger.write(event="settle", call=call, stage=stage, model=model, error=e.code,
-                                  charged_usd=round(worst, 8) if e.billed else 0.0, cost_reported=None,
+                                  charged_usd=math.ceil(worst * 1e8) / 1e8 if e.billed else 0.0, cost_reported=None,
                                   seconds=round(time.perf_counter() - start, 2))
                 if not e.retry or attempt == TRANSPORT_RETRIES:
                     raise Stop("TRANSPORT_FAILED", e.code) from None
@@ -171,7 +157,8 @@ class Caller:
                 continue
             usage, choice = reply.get("usage") or {}, (reply.get("choices") or [{}])[0]
             cost = usage.get("cost")
-            cost = float(cost) if isinstance(cost, (int, float)) and not isinstance(cost, bool) else None
+            cost_invalid = cost is not None and not valid_cost(cost)
+            cost = float(cost) if valid_cost(cost) else None
             got = {"text": (choice.get("message") or {}).get("content") or "", "finish": choice.get("finish_reason"),
                    "model": reply.get("model"), "seconds": round(time.perf_counter() - start, 2), "cost": cost,
                    "in": usage.get("prompt_tokens"), "out": usage.get("completion_tokens"),
@@ -179,8 +166,10 @@ class Caller:
                    "cached": (usage.get("prompt_tokens_details") or {}).get("cached_tokens")}
             self.ledger.write(event="settle", call=call, stage=stage, model=got["model"], provider=reply.get("provider"),
                               finish=got["finish"], tokens_in=got["in"], tokens_out=got["out"], tokens_reasoning=got["reasoning"],
-                              tokens_cached=got["cached"], cost_reported=cost, charged_usd=round(worst, 8) if cost is None else cost,
+                              tokens_cached=got["cached"], cost_reported=cost, charged_usd=math.ceil(worst * 1e8) / 1e8 if cost is None else cost,
                               seconds=got["seconds"], reply_sha256=hashlib.sha256(got["text"].encode()).hexdigest())
+            if cost_invalid:
+                raise Stop("BILL_INVALID", "provider reported an invalid cost; reservation charged")
             if got["model"] not in (model, price["slug"]):
                 raise Stop("MODEL_SUBSTITUTED", f"asked {model}, answered {got['model']}")
             if cost is not None and cost > worst:
@@ -212,7 +201,7 @@ class Caller:
 
 # --- one round ------------------------------------------------------------------------------------
 
-def run_checks(response, ruling):
+def run_checks(response, ruling, *, finite_only=False):
     jobs = [("r", v[0], v[1], v[2]) for v in response["v"]]
     for item in ruling["items"] if ruling else []:
         c = item["countercheck"]
@@ -220,7 +209,7 @@ def run_checks(response, ruling):
             c = c if isinstance(c, str) else json.dumps({k: v for k, v in c.items() if k != "kind"} if isinstance(c, dict) else c)
             jobs.append(("c", item["id"], "fin", c[:nse.MAX_PAYLOAD]))
     with ThreadPoolExecutor(3) as pool:
-        done = list(pool.map(lambda j: verify.run_check(j[2], j[3]), jobs))
+        done = list(pool.map(lambda j: verify.run_check(j[2], j[3], allow_lean=not finite_only), jobs))
     receipts = {j[1]: r for j, r in zip(jobs, done) if j[0] == "r"}
     counters = {j[1]: r for j, r in zip(jobs, done) if j[0] == "c"}
     return receipts, counters
@@ -246,11 +235,12 @@ def rebuild(packet, delta, ruling, gen, metrics):
         system = nse.append_rows(system, header.strip(), delta[key])
     system = nse.append_rows(system, "ROUND METRICS:", [f"m{gen:03d} | {json.dumps(metrics, ensure_ascii=False)}"])
     n = f"{gen + 1:03d}"
-    demand = re.sub(r"^(\s*q\d+\s*:\s*)+", "", nse.clean(ruling["next_demand"]).strip())  # the host numbers demands
+    demand = re.sub(r"^(\s*q\d+\s*:\s*)+", "", nse.clean(ruling["next_demand"]).strip())
     user = (f"<<sg><{n}>><<m><0><1><3>><<q><{n}>>\nq{n}: {demand}\n"
             f"EXECUTION: delta only, under UPDATE CONTRACT and HOST INTERFACE h1. Reuse ledger entries by ID. Parent demand q{gen:03d}; "
             "its open parts are in UNRESOLVED OBLIGATIONS. Give a check for every w, o, op and ab row that a check can settle; "
-            "general claims need lean. To settle an open candidate, restate it with a lean check. 800 tokens + essential proof.\n")
+            "general claims need lean. To settle an open candidate, restate it with a faithful passing check. "
+            "Finite countermodels must contain a false formula. Candidates/rejections are records, not premises. 800 tokens + essential proof.\n")
     new = nse.check_packet({"system_prompt": nse.clean(system), "user_prompt": user})
     nse.guard(packet["system_prompt"], new["system_prompt"])
     return new
@@ -271,7 +261,8 @@ def score(gen, packet, response, ruling, delta, receipts, counters, calls, verif
     nid = [e["id"] for e in fresh]
     fixes = [s for s in delta["t"] if s.split(" | ")[3] == "E"]
     return {
-        "V": levels, "N": None, "N_rule": "distinct new checks behind admitted rows",
+        "V": levels, "N": None, "N_rule": "distinct new checks behind admitted rows", "N_admitted": sum(e["status"] == "admitted" for e in fresh),
+        "N_candidate": sum(e["status"] == "candidate" for e in fresh),
         "C": {"prompt_bytes": len((packet["system_prompt"] + packet["user_prompt"]).encode()), "prompt_tokens": derive[0]["in"],
               "delta_bytes": added, "duplicates_collapsed": len(delta["eq"]), "round_trip": True},
         "O": {"new_obligations": len(delta["u"]), "unresolved_rows": sum(e["status"] == "unresolved" for e in log),
@@ -279,7 +270,7 @@ def score(gen, packet, response, ruling, delta, receipts, counters, calls, verif
         "L": {"derive_s": round(sum(c["seconds"] for c in derive), 2), "adjudicate_s": round(sum(c["seconds"] for c in judge), 2),
               "verify_s": round(verify_seconds, 2)},
         "B": totals(derive + judge), "demand": f"q{gen:03d}", "models": [derive[-1]["model"], judge[-1]["model"]],
-        "rows": per, "new_ids": nid, "admitted_ids": [e["id"] for e in log if e["status"] == "admitted"], "operads_reused": [o for o in ruling["operads_reused"] if o in nse.ledger_ids(packet["system_prompt"])],
+        "rows": per, "new_ids": nid, "admitted_ids": [e["id"] for e in fresh if e["status"] == "admitted"], "operads_reused": [o for o in ruling["operads_reused"] if o in nse.ledger_ids(packet["system_prompt"])],
         "antibodies_triggered": sorted({a for e in log for a in e["antibodies"]}),
         "antibodies_confirmed": sorted({a for e in log if e["confirmed"] and e["status"] == "rejected" for a in e["antibodies"]}),
         "repairs": {"format": len(derive) + len(judge) - 2, "ddc_exact_lawful": sum("lawful" == s.rsplit(": ", 1)[-1] for s in fixes),
@@ -296,17 +287,19 @@ def play_round(path: Path, packet: dict, caller: Caller, cfg) -> tuple[Path, dic
     known = nse.ledger_ids(packet["system_prompt"])
     ruling, _, judge = caller.typed(f"q{gen:03d}.adjudicate", cfg.adjudicate_model, woland.system_prompt(),
                                     woland.user_prompt(packet, text), lambda t: woland.parse(t, response, known), True)
+    if not ruling["demand_preserved"]:
+        caller.ledger.write(event="refused_round", demand=f"q{gen:03d}", reason="demand fidelity lost")
+        raise Stop("DEMAND_FIDELITY_LOST", f"adjudicator: the reply to q{gen:03d} did not keep its demand")
     start = time.perf_counter()
-    receipts, counters = run_checks(response, ruling)
+    receipts, counters = run_checks(response, ruling, finite_only=cfg.finite_only)
     seconds = time.perf_counter() - start
     delta = woland.dispose(gen, packet, response, ruling, receipts, counters)
     metrics = score(gen, packet, response, ruling, delta, receipts, counters, (derive, judge), seconds, cfg, caller.ledger.spent())
-    # N is read off the rebuilt text, so a reader of the YAML can recompute it.
     metrics["N"] = nse.acquired(rebuild(packet, delta, ruling, gen, metrics)["system_prompt"], gen)
-    old = {k: nse.acquired(packet["system_prompt"], int(k[1:])) for k, m in nse.json_rows(packet["system_prompt"], "ROUND METRICS:")
-           if "N_rule" not in m}
+    old = {k: nse.acquired(packet["system_prompt"], int(k[1:]))
+           for k, m in nse.json_rows(packet["system_prompt"], "ROUND METRICS:") if "N_rule" not in m}
     if old:
-        metrics["N_restated"] = old  # rounds written when N still counted rows
+        metrics["N_restated"] = old
     new = rebuild(packet, delta, ruling, gen, metrics)
     # Prime 001: every stable ID and demand must survive transport into the next generation.
     old_ids = tuple(dict.fromkeys(known))
@@ -316,7 +309,7 @@ def play_round(path: Path, packet: dict, caller: Caller, cfg) -> tuple[Path, dic
     if not sound:
         raise Stop("UNLICENSED_CHANGE", "; ".join(losses[:3]))
     out = nse.persist(cfg.out / f"NSE0_SG{gen + 1:03d}.yaml", new)
-    caller.ledger.write(event="round", demand=f"q{gen:03d}", parent=path.name, child=out.name,
+    caller.ledger.write(event="round", demand=f"q{gen:03d}", parent=path.name, parent_sha256=hashlib.sha256(path.read_bytes()).hexdigest(), child=out.name,
                         child_sha256=hashlib.sha256(out.read_bytes()).hexdigest())
     return out, nse.load(out), metrics
 
@@ -324,43 +317,109 @@ def play_round(path: Path, packet: dict, caller: Caller, cfg) -> tuple[Path, dic
 # --- the loop ------------------------------------------------------------------------------------------
 
 def generations(out: Path) -> list[tuple[int, Path]]:
-    found = [(int(m.group(1)), p) for p in out.glob("NSE*_SG*.yaml") if (m := re.fullmatch(r"NSE\d+_SG(\d+)\.yaml", p.name))]
+    found = [(int(m.group(1)), p) for p in out.glob("NSE0_SG*.yaml")
+             if (m := re.fullmatch(r"NSE0_SG(\d+)\.yaml", p.name))]
     return sorted(found)
 
 
+def validate_history(cfg, seed, later):
+    """Check lineage BEFORE any dispatch, including exact ledger hashes."""
+    ledger = Ledger(cfg.out / "ledger.jsonl", cfg.max_cost)
+    rows = [r for r in ledger.rows if r.get("event") == "round"]
+    parent = seed
+    seed_packet = nse.load(seed)
+    base_gen = nse.generation(seed_packet)
+    for gen, path in later:
+        if gen != nse.generation(nse.load(parent)) + 1:
+            raise Stop("UNLICENSED_CHANGE", "generation gap")
+        packet = nse.load(path)
+        if nse.generation(packet) != gen or not nse.host_ready(packet["system_prompt"]):
+            raise Stop("UNLICENSED_CHANGE", f"bad generation header in {path.name}")
+        if not packet["system_prompt"].splitlines()[1].startswith(f"parent: SG{gen - 1:03d};"):
+            raise Stop("UNLICENSED_CHANGE", f"bad parent header in {path.name}")
+        nse.guard(nse.load(parent)["system_prompt"], packet["system_prompt"])
+        history = nse.json_rows(packet["system_prompt"], "ROUND METRICS:")
+        if len(history) != gen - base_gen + len(nse.json_rows(seed_packet["system_prompt"], "ROUND METRICS:")):
+            raise Stop("UNLICENSED_CHANGE", f"round metrics do not match lineage in {path.name}")
+        match = [r for r in rows if r.get("child") == path.name]
+        expected = hashlib.sha256(path.read_bytes()).hexdigest()
+        # A crash after creating a child but before recording its receipt is
+        # fail-closed; the operator must inspect that orphan, never auto-adopt it.
+        if len(match) != 1 or match[0].get("parent") != parent.name or match[0].get("child_sha256") != expected:
+            raise Stop("UNLICENSED_CHANGE", f"missing or mismatched round receipt for {path.name}")
+        parent_sha = hashlib.sha256(parent.read_bytes()).hexdigest()
+        # An explicit post-hoc anchor can certify an already recorded generation
+        # from before parent digests were logged; it does not rewrite history.
+        anchors = [r for r in ledger.rows if r.get("event") == "lineage_anchor"
+                   and r.get("parent") == parent.name and r.get("child") == path.name
+                   and r.get("parent_sha256") == parent_sha and r.get("child_sha256") == expected]
+        if match[0].get("parent_sha256") != parent_sha and not (
+                "parent_sha256" not in match[0] and len(anchors) == 1):
+            raise Stop("UNLICENSED_CHANGE", f"parent digest mismatch for {path.name}")
+        parent = path
+    return parent, nse.load(parent)
+
+
 def open_state(cfg) -> tuple[Path, dict]:
-    """The seed, or with --resume the newest generation descended from it."""
+    """The seed, or with --resume a verified contiguous chain from the seed."""
     path, packet = cfg.seed, nse.load(cfg.seed)
     gen = nse.generation(packet)
     later = [(g, p) for g, p in generations(cfg.out) if g > gen]
     if later and not cfg.resume:
         raise Stop("GENERATIONS_EXIST", f"{later[-1][1].name} exists; pass --resume")
-    if later:
-        path, packet = later[-1][1], nse.load(later[-1][1])
     if not nse.host_ready(packet["system_prompt"]):
         ready = cfg.out / f"{path.stem}_h1.yaml"
         new = nse.add_host_blocks(packet)
         if ready.is_file():
             if nse.load(ready) != nse.check_packet({k: nse.clean(v) for k, v in new.items()}):
                 raise Stop("UNLICENSED_CHANGE", f"{ready.name} differs from the seed plus the host interface")
+        elif later:
+            raise Stop("UNLICENSED_CHANGE", "missing host-interface parent")
         elif not cfg.dry_run:
             nse.persist(ready, new)
         path, packet = ready, new
+    if later:
+        return validate_history(cfg, path, later)
     return path, packet
 
 
 def play(cfg, transport=None) -> dict:
+    """Single writer per output directory; a crash leaves a reviewable lock."""
+    cfg.out.mkdir(parents=True, exist_ok=True)
+    lock = cfg.out / ".sg0.lock"
+    try:
+        fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        return {"rounds": [], "stop": "OUTPUT_LOCKED", "detail": "another run or stale crash lock; inspect before removing"}
+    try:
+        with os.fdopen(fd, "w") as f:
+            f.write(str(os.getpid()))
+        return _play(cfg, transport)
+    finally:
+        lock.unlink()
+
+
+def _play(cfg, transport=None) -> dict:
     """Up to ``cfg.rounds`` rounds, never past a five-round checkpoint. Returns a report, never raises Stop."""
     report = {"rounds": [], "stop": None}
-    ledger = Ledger(cfg.out / "ledger.jsonl", cfg.max_cost)
+    cfg.out.mkdir(parents=True, exist_ok=True)
     try:
-        broken = verify.self_test()
+        ledger = Ledger(cfg.out / "ledger.jsonl", cfg.max_cost)
+        ledger.spent()
+    except Stop as e:
+        return {"rounds": [], "stop": e.code, "detail": e.detail}
+    try:
+        broken = verify.self_test(require_lean=not cfg.finite_only)
         if broken:
             raise Stop("VERIFIER_DEFECT", "; ".join(broken))
         path, packet = open_state(cfg)
         history = [m for _, m in nse.json_rows(packet["system_prompt"], "ROUND METRICS:")]
         if history and len(history) % CHECKPOINT == 0 and not cfg.reviewed:
             raise Stop("HUMAN_REVIEW", f"{path.name} is a checkpoint; pass --reviewed after review")
+        if len(history) >= IDLE_LIMIT and len(history) % CHECKPOINT and not any(m["N"] or m.get("new_ids") for m in history[-IDLE_LIMIT:]):
+            raise Stop("NO_ACQUISITION", "prior rounds acquired nothing; inspect before continuing")
+        if history and not all(m.get("demand_preserved") is True for m in history):
+            raise Stop("DEMAND_FIDELITY_LOST", "history contains a lost-demand round")
         caller = Caller(cfg, transport or OpenRouter(cfg.env_file), ledger)
         malformed, left = 0, min(1 if cfg.single_round else cfg.rounds, CHECKPOINT - len(history) % CHECKPOINT)
         while left:
@@ -380,7 +439,7 @@ def play(cfg, transport=None) -> dict:
             print(f"{path.name}: V={metrics['V']} N={metrics['N']} O={metrics['O']} B={metrics['B']}", flush=True)
             if not metrics["demand_preserved"]:
                 raise Stop("DEMAND_FIDELITY_LOST", f"adjudicator: the reply to {metrics['demand']} did not keep its demand")
-            if left and len(history) >= IDLE_LIMIT and not any(m["N"] or m["new_ids"] for m in history[-IDLE_LIMIT:]):
+            if len(history) % CHECKPOINT and len(history) >= IDLE_LIMIT and not any(m["N"] or m.get("new_ids") for m in history[-IDLE_LIMIT:]):
                 raise Stop("NO_ACQUISITION", f"{IDLE_LIMIT} rounds in a row acquired nothing")
             # Prime 002. No lift or carrier change is made here, so minimal_lift holds vacuously.
             if left and not prime.PrimeTriadEngine(budget=1, delta_control=1).can_continue(
@@ -404,25 +463,38 @@ def play(cfg, transport=None) -> dict:
 
 # --- reconstruction -----------------------------------------------------------------------------------------
 
-def _compare(text):
+def _compare(text, wanted):
     try:
         d = json.loads(text)
         arms = {a: [{k: i[k] for k in ("id", "recovered", "equivalent", "extra_assumptions", "proof_complete")} for i in d[a]["items"]]
                 for a in ("independent", "assisted")}
-        return {a: {"items": arms[a], "new_errors": [str(x)[:300] for x in d[a]["new_errors"]],
-                    "operads_reused": [str(x) for x in d[a]["operads_reused"]]} for a in arms}
+        for arm, items in arms.items():
+            if sorted(i["id"] for i in items) != sorted(wanted):
+                raise ValueError(f"{arm}: comparison must cover all target ids exactly once")
+            if any(type(i[k]) is not bool for i in items for k in ("recovered", "equivalent", "proof_complete")):
+                raise ValueError(f"{arm}: comparison flags must be Boolean")
+            if any(not isinstance(i["extra_assumptions"], str) for i in items):
+                raise ValueError(f"{arm}: extra_assumptions must be text")
+            for key in ("new_errors", "operads_reused"):
+                if not isinstance(d[arm][key], list) or any(not isinstance(x, str) for x in d[arm][key]):
+                    raise ValueError(f"{arm}: {key} must be a list of strings")
+        return {a: {"items": arms[a], "new_errors": [x[:300] for x in d[a]["new_errors"]],
+                    "operads_reused": d[a]["operads_reused"]} for a in arms}
     except (ValueError, KeyError, TypeError) as e:
         raise nse.NseError(f"comparison malformed: {type(e).__name__} {e}") from None
 
 
 def reconstruct(cfg, caller, packet, block) -> dict:
     """Ask one earlier demand again, without and with what was acquired since, and compare."""
-    target = next((m for m in block if "F3" in m["V"]), None) or next((m for m in block if m["new_ids"]), None)
+    target = next((m for m in block if "F3" in m["V"]), None) or next((m for m in block if m.get("new_ids")), None)
     if target is None:
         return {"status": "nothing was acquired, so there is nothing to reconstruct"}
     gen = int(target["demand"][1:])
     source = cfg.out / f"NSE0_SG{gen:03d}.yaml"
-    source = source if source.is_file() and nse.host_ready(nse.load(source)["system_prompt"]) else cfg.out / f"NSE0_SG{gen:03d}_h1.yaml"
+    if nse.generation(nse.load(cfg.seed)) == gen and nse.host_ready(nse.load(cfg.seed)["system_prompt"]):
+        source = cfg.seed
+    elif not source.is_file() or not nse.host_ready(nse.load(source)["system_prompt"]):
+        source = cfg.out / f"NSE0_SG{gen:03d}_h1.yaml"
     then = nse.load(source)
     wanted = set(target["new_ids"])
     rows = [l.strip() for l in packet["system_prompt"].split("\n") if l.strip().split(" | ")[0] in wanted]
@@ -438,7 +510,7 @@ def reconstruct(cfg, caller, packet, block) -> dict:
                 raise
             out["arms"][arm] = {"status": "malformed", "detail": e.detail}
             continue
-        checks, _ = run_checks(response, None)
+        checks, _ = run_checks(response, None, finite_only=cfg.finite_only)
         out["arms"][arm] = {"status": "answered", "B": totals(calls), "seconds": sum(c["seconds"] for c in calls),
                             "checks": {k: {r: sum(c["kind"] == k and c["result"] == r for c in checks.values()) for r in ("pass", "fail", "error")}
                                        for k in sorted({c["kind"] for c in checks.values()})}}
@@ -449,7 +521,7 @@ def reconstruct(cfg, caller, packet, block) -> dict:
                   '"new_errors": [], "operads_reused": []}, "assisted": {same shape}}. One item per target row in each arm.')
         user = ("TARGET ROWS:\n" + "\n".join(rows) + "\nTARGET RECEIPTS:\n" + "\n".join(receipts) +
                 f"\nINDEPENDENT REPLY:\n{texts['independent']}\nASSISTED REPLY:\n{texts['assisted']}\n")
-        out["comparison"], _, calls = caller.typed("recon.compare", cfg.adjudicate_model, system, user, _compare, True)
+        out["comparison"], _, calls = caller.typed("recon.compare", cfg.adjudicate_model, system, user, lambda t: _compare(t, wanted), True)
         out["comparison_basis"] = "model-judged; the check counts above are host-run"
         out["comparison_B"] = totals(calls)
     path = cfg.out / f"checkpoint_SG{nse.generation(packet):03d}.json"
@@ -460,12 +532,16 @@ def reconstruct(cfg, caller, packet, block) -> dict:
 
 def review(cfg) -> int:
     """Re-run every stored receipt of the newest generation and print the score vectors."""
-    path = generations(cfg.out)[-1][1]
-    system = nse.load(path)["system_prompt"]
+    cfg.resume = True
+    if not generations(cfg.out):
+        print("No stored generations to review")
+        return 1
+    path, packet = open_state(cfg)
+    system = packet["system_prompt"]
     rows = nse.json_rows(system, "VERIFICATION RECEIPTS:")
     with ThreadPoolExecutor(3) as pool:
-        again = list(pool.map(lambda r: verify.run_check(r[1]["kind"], r[1]["payload"]), rows))
-    wrong = [i for (i, r), a in zip(rows, again) if (a["result"], a["sha256"]) != (r["result"], r["sha256"])]
+        again = list(pool.map(lambda r: verify.run_check(r[1]["kind"], r[1]["payload"], allow_lean=not cfg.finite_only), rows))
+    wrong = [i for (i, r), a in zip(rows, again) if any(a.get(k) != r.get(k) for k in ("result", "sha256", "scope", "detail", "counterexample") if k in r)]
     print(f"{path.name}: {len(rows)} receipts re-run, {len(wrong)} differ {wrong}")
     for rid, m in nse.json_rows(system, "ROUND METRICS:"):
         print(rid, json.dumps({k: m[k] for k in "VNCOLB"}), "ids", m["new_ids"])
@@ -478,8 +554,9 @@ def dry_run(cfg) -> int:
     size = len((packet["system_prompt"] + packet["user_prompt"]).encode())
     judge = len((woland.system_prompt() + woland.user_prompt(packet, "")).encode())
     print(f"next request from {path.name}: derive {size} bytes, adjudicate {judge} bytes plus the reply; output cap {cfg.max_output_tokens} tokens each")
-    print("verifier self-test:", verify.self_test() or "pass")
-    return 0
+    broken = verify.self_test(require_lean=not cfg.finite_only)
+    print("verifier self-test:", broken or ("pass (finite mode)" if cfg.finite_only else "pass"))
+    return 1 if broken else 0
 
 
 def config(argv=None):
@@ -495,13 +572,13 @@ def config(argv=None):
     p.add_argument("--max-output-tokens", type=int, default=32000)
     p.add_argument("--effort", choices=("none", "low", "high", "max"), default="high")
     p.add_argument("--env-file", type=Path, default=verify.REPO / ".env")
-    for flag in ("dry-run", "resume", "single-round", "review", "reviewed", "no-reconstruction"):
+    for flag in ("dry-run", "resume", "single-round", "review", "reviewed", "no-reconstruction", "finite-only"):
         p.add_argument(f"--{flag}", action="store_true")
     cfg = p.parse_args(argv)
     cfg.backoff = 5
-    if cfg.rounds < 1 or cfg.max_output_tokens < 1 or cfg.timeout <= 0:
+    if cfg.rounds < 1 or cfg.max_output_tokens < 1 or not math.isfinite(cfg.timeout) or cfg.timeout <= 0:
         p.error("rounds, max-output-tokens and timeout must be positive")
-    if not (cfg.dry_run or cfg.review) and (cfg.max_cost is None or cfg.max_cost <= 0):
+    if not (cfg.dry_run or cfg.review) and (not valid_cost(cfg.max_cost) or cfg.max_cost <= 0):
         p.error("--max-cost is required for live calls")
     return cfg
 
@@ -520,3 +597,4 @@ def main(argv=None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

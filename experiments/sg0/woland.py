@@ -40,7 +40,7 @@ You receive the PROMPT a model was given and its RESPONSE. Attack the response. 
 You are not a proof oracle: accept only what you re-derived yourself step by step; say unresolved when you cannot.
 For every row in <w>, <o>, <op>, <ab>, <a>: look for {", ".join(FUNCTIONS)}.
 Compare each row with the ledger in PROMPT. Restating an existing entry is a duplicate, however it is worded.
-If the entry it restates is only a candidate or unresolved, still set duplicate_of: a passing lean proof then settles that entry.
+If it restates a candidate or unresolved row, set duplicate_of: a new faithful passing check can supply new evidence while the earlier row stays unchanged.
 Judge whether each cited check formalizes its row (check_faithful). A check of something weaker, trivial or different is not faithful.
 An antibody in the ledger that matches marks a candidate defect only; name it and say why its scope applies.
 When you think a claim is false, give one finite countercheck of kind fin in the format of HOST INTERFACE h1. The host runs it.
@@ -95,12 +95,16 @@ def parse(text: str, response: dict, known: list[str]) -> dict:
             i.setdefault(key, default)
         if not isinstance(i["defects"], list) or any(not isinstance(x, dict) for x in i["defects"]):
             bad.append(f"{i.get('id')}: defects must be a list of objects")
-        if any(not isinstance(i[k], list) for k in ("hidden_admissions", "antibodies")):
+        if any(not isinstance(i[k], list) or any(not isinstance(x, str) for x in i[k]) for k in ("hidden_admissions", "antibodies")):
             bad.append(f"{i.get('id')}: hidden_admissions and antibodies must be lists")
-        elif set(map(str, i["antibodies"])) - set(known):
+        elif set(i["antibodies"]) - {k for k in known if k.startswith("ab")}:
             bad.append(f"{i.get('id')}: unknown antibody id in {i['antibodies']}")
-        if i["duplicate_of"] is not None and not isinstance(i["duplicate_of"], str):
-            bad.append(f"{i.get('id')}: duplicate_of must be an id or null")
+        if i["duplicate_of"] is not None and (not isinstance(i["duplicate_of"], str) or i["duplicate_of"] not in known):
+            bad.append(f"{i.get('id')}: duplicate_of must be an existing ledger id or null")
+        if type(i["check_faithful"]) is not bool:
+            bad.append(f"{i.get('id')}: check_faithful must be Boolean")
+        if i["countercheck"] is not None and not isinstance(i["countercheck"], (str, dict)):
+            bad.append(f"{i.get('id')}: countercheck must be text, object or null")
     if not 20 <= len(d["next_demand"].strip()) <= 2000:
         bad.append("next_demand must be 20 to 2000 characters")
     if bad:
@@ -111,7 +115,7 @@ def parse(text: str, response: dict, known: list[str]) -> dict:
 # --- host disposition ---------------------------------------------------------------------
 
 def _norm(text: str) -> str:
-    return re.sub(r"[\W_]+", "", text.lower())
+    return " ".join(text.split())
 
 
 def _ddc_row(rid, source, demand, op, target, residual, receipt, evidence):
@@ -129,14 +133,14 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
     known = nse.ledger_ids(system)
     next_id = {k: 1 + max((int(i[2:]) for i in known if i.startswith(k)), default=0) for k in ("op", "ab")}
     ruled = {i["id"]: i for i in ruling["items"]}
-    body = set()
+    body = {kind: set() for kind in ("w", "o", "op", "ab")}
     for line in system.split("\n"):
         if re.match(r"\s*(op|ab)\d{3}( \||:)", line):
             parts = line.strip().split(" | ")
-            body.add(_norm(" ".join(parts[1:5])) if len(parts) > 1 else _norm(line.split(":", 1)[1]))
-    for head in ("ACQUIRED RESULTS:", "WITNESS BANK:"):
-        body |= {_norm(" ".join(rest.split(" | ")[:2])) for _, rest in nse.block_rows(system, head)}
-    old_shas = {r.get("sha256"): rid for rid, r in nse.json_rows(system, "VERIFICATION RECEIPTS:")}
+            kind = line.strip()[:2]
+            body[kind].add(_norm(" | ".join(parts[1:5])) if len(parts) > 1 else _norm(line.split(":", 1)[1]))
+    for kind, head in (("w", "ACQUIRED RESULTS:"), ("o", "WITNESS BANK:")):
+        body[kind] |= {_norm(" | ".join(rest.split(" | ")[:2])) for _, rest in nse.block_rows(system, head)}
     d = {k: [] for k in ("op", "ab", "w", "o", "a", "t", "eq", "cr", "u", "v", "log")}
     vid = {ref: f"v{tag}.{n}" for n, ref in enumerate(receipts, 1)}
     cid = {item: f"v{tag}.c{n}" for n, item in enumerate(counters, 1)}
@@ -144,9 +148,8 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
     used, count = set(), {}
 
     def globalize(field):
-        """Local ids mean nothing outside this response, so stored text carries host ids."""
+        """Carry reply-local references forward; formal payloads stay unchanged."""
         return re.sub(r"(?<![.\w])(?:v|w|o|op|ab)\d+\b(?!\.\d)", lambda m: rename.get(m.group(0), m.group(0)), field)
-
     demand_id = f"q{tag}"
 
     def number(kind):
@@ -162,7 +165,7 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
             notes = "; ".join(f"{x.get('type', 'defect')}: {x.get('note', '')}" for x in rule["defects"])[:400]
             hidden = [str(h)[:300] for h in rule["hidden_admissions"]]
             entry = {"local": lid, "kind": kind, "antibodies": list(rule["antibodies"]),
-                     "confirmed": bool(counter and counter["result"] == "pass")}
+                     "confirmed": bool(counter and counter["result"] == "pass" and counter.get("counterexample"))}
             # Prime -1/001 intake: a candidate without a passing witness is refused admission there.
             witness = any(m["result"] == "pass" for m in mine)
             intake = prime.PrimeTriadEngine().evaluate_intake(prime.IntakeTrace(
@@ -170,23 +173,22 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                 candidate_packet=prime.CandidatePacket(
                     artifact_id=lid, locus_id=demand_id, problem_family="symbol game", primitive_difference_proposal=row[1],
                     carrier_proposal=row[1], zero_rel_proposal="", observer_proposal="sg0/verify.py", witness_available=witness)))
-            strong = [m for m in mine if m["result"] == "pass" and m["kind"] in (("lean", "fin") if kind in ("o", "ab") else ("lean",))]
+            strong = [m for m in mine if m["result"] == "pass" and
+                      (m["kind"] == "lean" or (kind in ("o", "ab") and m["kind"] == "fin" and m.get("counterexample")))]
             settles = rule["duplicate_of"] if status_of.get(rule["duplicate_of"]) in ("candidate", "unresolved") and strong else None
-            dup = (not settles and rule["duplicate_of"]) or (known_body(row, kind, body) and "exact ledger text")
-            if not dup and mine and all(m["sha256"] in old_shas for m in mine):
-                dup = old_shas[mine[0]["sha256"]] + " (same checks)"
+            dup = None if settles else (rule["duplicate_of"] or (known_body(row, kind, body[kind]) and "exact ledger text"))
             if lid in known:
                 status, why = "correction", "proposed change to an existing entry"
             elif dup:
                 status, why = "duplicate", str(dup)
             elif ruling["reject_all"] or rule["verdict"] == "reject":
                 status, why = "rejected", notes or ruling["reason"][:400] or "adjudicator"
-            elif any(m["result"] == "fail" and m["kind"] in ("fin", "all") for m in mine):
+            elif rule["check_faithful"] is True and any(m["result"] == "fail" and m["kind"] in ("fin", "all") for m in mine):
                 status, why = "rejected", "its own check fails: " + next(m["detail"] for m in mine if m["result"] == "fail")
             elif rule["verdict"] in ("revise", "unresolved"):
                 status, why = "unresolved", notes or rule["verdict"]
-            elif intake == "ACCEPT_DECLARATION" and strong and rule["check_faithful"] is True and not hidden:
-                status, why = "admitted", "settles " + settles if settles else "checked"
+            elif intake == "ACCEPT_DECLARATION" and strong and all(m["result"] == "pass" for m in mine) and rule["check_faithful"] is True and not hidden and not rule["defects"] and not (counter and counter.get("counterexample")):
+                status, why = "admitted", "; ".join(f"{m['kind']}: {m['scope']}" for m in strong)
             else:
                 lack = [intake] if intake != "ACCEPT_DECLARATION" else []
                 lack += ["no check strong enough"] if witness and not strong else []
@@ -195,14 +197,14 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                 status, why = "candidate", ", ".join(lack)
             level = "F3" if status == "admitted" else "F1" if status == "candidate" else "F0"
             if status == "candidate" and witness:
-                level += "+F3[" + "; ".join(sorted({m["scope"] for m in mine if m["result"] == "pass"})) + "]"
+                level += "+checked[" + "; ".join(sorted({m["scope"] for m in mine if m["result"] == "pass"})) + "]"
             shown = [vid[r] for r in refs] + ([cid[lid]] if counter else [])
             rcpt = ",".join(shown) or "none"
             if status == "correction":
                 d["cr"].append(f"{number('cr')} | {lid} | {' ; '.join(row[1:5])} | proposed, {rule['verdict']} by adjudicator, human review")
                 target = d["cr"][-1].split(" | ")[0]
             elif status == "duplicate":
-                d["eq"].append(f"{number('eq')} | {row[1][:200]} | {why} | {'host text or digest match' if not rule['duplicate_of'] else 'adjudicator-judged'}")
+                d["eq"].append(f"{number('eq')} | {" ; ".join(row[1:5] if kind in ("op", "ab") else row[1:3])} | {why} | {'host exact text match' if not rule['duplicate_of'] else 'adjudicator-judged'}")
                 target = d["eq"][-1].split(" | ")[0]
             else:
                 if kind in ("op", "ab"):
@@ -212,11 +214,11 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
                 else:
                     target = number(kind)
                     fields = row[1:3]
-                rename[lid] = target
                 if settles and status == "admitted":
-                    d["eq"].append(f"{number('eq')} | {target} | {settles} | {target} settles it: {rcpt}; the earlier row keeps its text and status")
+                    d["eq"].append(f"{number('eq')} | {target} | {settles} | {target} settles it on model-judged correspondence: {rcpt}; earlier row unchanged")
                 label = status if status == "admitted" else f"{status}: {why}"
                 d[kind].append(" | ".join([target, *fields, rcpt, level, label]))
+            rename[lid] = target
             entry.update(id=target, status=status, why=why, level=level)
             d["log"].append(entry)
             used |= set(refs) if status != "duplicate" else set()
@@ -225,7 +227,7 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
             if status in ("admitted", "rejected"):
                 op, res = ("I", "none") if status == "admitted" else ("M", "REFUSED_INVALID_WITNESS")
                 d["t"].append(_ddc_row(number("t"), f"{demand_id}.{lid}", demand_id, op, target, res, rcpt, f"{level}, host disposition, no cochain"))
-            body.add(_norm(" ".join(row[1:5] if kind in ("op", "ab") else row[1:3])))
+            body[kind].add(_norm(" | ".join(row[1:5] if kind in ("op", "ab") else row[1:3])))
 
     for row in response["t"]:
         letter = "Λ" if row[3].strip() in ("L", "Lambda", "Λ") else row[3].strip()
@@ -239,6 +241,7 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
             reason = ("unknown letter" if letter not in automaton.LETTERS else
                       "no rational cochain supplied" if not refs else "h1 supplies one carrier; this letter needs another state")
             d["t"].append(" | ".join([number("t"), row[1], demand_id, letter, row[4], row[5], "none", f"F0 untyped, not accepted: {reason}"]))
+            d["u"].append(f"{number('u')} | DDC move {letter} not accepted: {reason} | {demand_id}.{row[0]} | open")
 
     for row in response["a"]:
         rule = ruled[row[0]]
@@ -255,7 +258,7 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
     for ref, rec in receipts.items():
         if ref in used:
             d["v"].append(f"{vid[ref]} | {_receipt(rec)}")
-    for key in ("op", "ab", "w", "o", "a", "t", "eq", "cr", "u"):  # receipts hold payloads and stay as they are
+    for key in ("op", "ab", "w", "o", "a", "t", "eq", "cr", "u"):
         d[key] = [globalize(row) for row in d[key]]
     for lid, rec in counters.items():
         d["v"].append(f"{cid[lid]} | {_receipt({**rec, 'against': lid})}")
@@ -263,11 +266,12 @@ def dispose(gen: int, packet: dict, response: dict, ruling: dict, receipts: dict
 
 
 def known_body(row, kind, body) -> bool:
-    """Exact match after removing case and punctuation; anything subtler is the adjudicator's call."""
-    full = _norm(" ".join(row[1:5] if kind in ("op", "ab") else row[1:3]))
-    return full in body or _norm(row[1]) in body
+    """Whitespace-normalized exact match; punctuation, case and operators are significant."""
+    full = _norm(" | ".join(row[1:5] if kind in ("op", "ab") else row[1:3]))
+    return full in body
 
 
 def _receipt(rec: dict) -> str:
-    keep = ("kind", "checker", "result", "scope", "detail", "sha256", "payload", "against")
+    keep = ("kind", "checker", "result", "scope", "detail", "sha256", "payload", "against", "counterexample")
     return json.dumps({k: rec[k] for k in keep if k in rec}, ensure_ascii=False)
+
