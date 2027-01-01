@@ -2,6 +2,25 @@
 
 **Companion files:** [paper.md](paper.md), [paper_claim_ledger.md](paper_claim_ledger.md), [dag/derivations.json](dag/derivations.json)
 
+## 1 January 2027
+
+### Paper
+
+- Added §13, a bounded addendum: DAG Regge/GR import pass, Regge Walk review disposition, and the two_ships_walk scaffold. No P01–P29 claim changed.
+
+### Claim ledger
+
+- Added §15: P30–P35 IMPORTED (DAG derivations copied into `lean4/`), P36–P38 located-not-copied fences, P39–P45 REPORTED (Regge Walk results not in P01–P29; model-reported, host-unverified, not recomputed).
+
+### Code and layout
+
+- Copied six Lean files from their `fm/lean` owners into `lean4/WitnessedDifference/` (DiscreteGaussBonnet, CornerHolonomy) and `lean4/Reasoning/` (ReggeBianchi, CurvedDerivation, CurvatureCochain, EncounterClocks), each with a provenance block carrying the source sha256; two files had local import lines rewritten to the atlas copies. Both folders are glob-built by the Monograph lib.
+- The planning file `experiments/weekend_cleanup/two_ships.md` that commissioned this pass is deleted by the same PR.
+
+### Not replayed
+
+- No `lake build` was run in this pass. The copies' verification status is their DAG status at source, stated per row in ledger §15. A Monograph build of the six copies is the owed check.
+
 ## 31 December 2026
 
 ### Paper

@@ -1343,3 +1343,75 @@ The **exact, demand-relative criterion** for a decoder on each *realized* report
 A witnessed same-report pair separated by a readout after some word is a complete obstruction to that decoder. Conversely, when the inclusion holds, representative choice constructs each decoder on the realized report image; the construction makes no assertion about unrealized report values. The Core Lean candidate and its finite countermodels are in [FiniteControlDescent](../../fm/lean/Aleph/FiniteControlDescent.lean); the existing canonical general result is [SemanticQuotient](../../fm/lean/Aleph/SemanticQuotient.lean). These are **operational conditions on supplied controls and demands**, not a reconstruction of the physical controls.
 
 For **SR bearings**, the report must preserve every transported bearing in the declared comparison schedule; neither a common inertial frame nor Lorentz dynamics follows from the criterion. For **GR holonomy**, gauge-compatible closed-walk sums survive a common-origin shift ([RelayGauge](../../fm/lean/Aleph/0.4.1.12.6.RelayGauge.lean)), but identifying that additive record with metric curvature or Einstein dynamics needs additional terms. A nonzero cycle period blocks exact gluing ([CyclePeriod](../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean)). **Bell positive extension** asks for more than consistent local report fibers: the full-support finite obstruction lives in the [BellPositiveExtension owner](../../fm/lean/Aleph/1.1.0.0.206.BellPositiveExtension.lean) and is not repaired by merely adding a deterministic decoder. The Q8 sign-loss and H₂ intensity-loss cases are documented in the [joint TFQM bridge](../ANA-300-TFQM/docs/aleph_physics.md). **TOE unification: OPEN.**
+
+## 13. Addendum (2027-01-01): DAG Regge/GR imports and the Regge Walk review
+
+This addendum records a bounded import pass, commissioned by the planning
+file `experiments/weekend_cleanup/two_ships.md` (PR #1966) and executed the
+same day; the planning file is deleted by the same PR that lands this
+addendum. AuthorityEffect: None.
+
+**DAG search.** `dag/derivation_dag.json` (4,802 nodes) was searched with a
+strict Regge / GR / GR-QM pass: 64 candidates — 31 DERIVED, 32 OWED,
+1 IMAGINED. The OWED and IMAGINED nodes are obligations and planned stages,
+not results; none is copied here as a claim. Six DERIVED nodes were already
+in this package (DER-12700, DER-12710, DER-16574, DER-15011, DER-13003,
+DER-12703) and DER-12800 was already registered at P13; they are not
+duplicated.
+
+**Copied into `lean4/`** (source bytes hash-pinned in each file's
+provenance block; built by the `Monograph` lib globs
+`WitnessedDifference.+` / `Reasoning.+`):
+
+- DER-53 (discrete Gauss–Bonnet, cochain curvature vs Regge deficit split)
+  as `lean4/WitnessedDifference/DiscreteGaussBonnet.lean`.
+- DER-11301 (corner-frame holonomy; DERIVED_CONDITIONALLY at source) as
+  `lean4/WitnessedDifference/CornerHolonomy.lean`.
+- TFQ-0682 (discrete Regge Bianchi identity) as
+  `lean4/Reasoning/ReggeBianchi.lean`, with TFQ-0608 as
+  `lean4/Reasoning/CurvedDerivation.lean` — at that node's qualified
+  scope: its one checked theorem assumes `h_cancel`, its own goal after
+  unfolding, so it carries no identity on its own (ledger §15.1, P33) —
+  and DER-120 (coboundary curvature cochain, the node that carries the
+  additive identity) as `lean4/Reasoning/CurvatureCochain.lean`
+  (its two local imports rewritten to the Reasoning copies).
+- DER-16570 (encounter clocks) as `lean4/Reasoning/EncounterClocks.lean`
+  (import rewritten to the atlas `Reasoning.WalkHolonomy`).
+
+**Located, not copied (fences).** DER-9708 and DER-14700 sit on the import
+chain ConeIntervalCalibration → ConeDilation → RationalBoostGroup →
+RationalLorentzBoost → `Aleph` FiniteHermitianization, which this
+core-only package does not carry; DER-16578 imports six `Aleph` modules;
+DER-16729 / DER-16745 exist only inside the aggregate
+`fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean`. DER-12702 is Rust-only. None of
+these is claimed here beyond its DAG status at source.
+
+**Regge Walk review.** All 40 recorded steps of
+`experiments/sg0/regge_walk/` (Expedition I RW-001–RW-030, Expedition II
+RW-031–RW-040) were reviewed. The mined antibodies and operads, plus ten
+new cross-step review antibodies, are kept in
+`experiments/sg0/regge_walk/antibodies_and_operads.md`. Seventeen walk
+results are not in P01–P29; they are registered in the claim ledger §15 at
+REPORTED status — model-reported, host-unverified, none recomputed in this
+pass, none mechanized in Lean here. The walk's own fences stand:
+holonomy is not curvature, and no walk claim derives GR, Lorentz
+invariance, or a continuum limit.
+
+**The second Regge walk.** `experiments/sg0/regge_walk_qm_gr/` (Regge
+Walk 2, 31 recorded trials) was reviewed in the same pass and
+dispositioned in ledger §15.4: it is a controlled-compression screen on
+the Ponzano–Regge spin-2 formula — recall and prompt-compression
+measurements, no transfer test, no discovery claimed by its own
+report — so it registers no claim here; its process-level yield is in
+the kept antibodies file, Part D.
+
+**Two ships.** The combined-record question of the planning file (clock
+readings, transported spin, Bell outcomes in one record) is taken up as a
+new 30-step Symbol Game Nano scaffold,
+`experiments/sg0/two_ships_walk/` — specified, not run: sg0 live transport
+is unavailable by design and no spend was authorized for this pass. The
+scaffold states the demand exactly: one combined record that neither the
+flat-space/fixed-circuit explanations already in §14 (TS-V-10: NOT DERIVED
+— a flat realization exists on the §7 terms) nor a classical-carrier
+account reproduces, or a proof that the stated terms force no such record.
+
