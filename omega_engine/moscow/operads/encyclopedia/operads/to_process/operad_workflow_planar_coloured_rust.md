@@ -1,9 +1,9 @@
-# OEAS workflow operad
+# Workflow operad
 
 - **Kind:** application implementation
 - **Type:** planar, coloured, workflow
 - **Source:** [omega_engine/crates_rs/omega_operad_theory/src/applications/workflow_operad.rs](../../../../crates_rs/omega_operad_theory/src/applications/workflow_operad.rs)
-- **Source symbol:** `OEASWorkflowOperad, AgentCapabilitySlice`
+- **Source symbol:** `WorkflowOperad, AgentCapabilitySlice`
 - **Source revision:** `98bdcff2dfb60feee1f19d8123b7212e8b6c5ee9` (working tree inspected; see repository for subsequent changes)
 - **AuthorityEffect:** None
 - **Evidence:** source inspection; no build or proof replay in this catalog pass

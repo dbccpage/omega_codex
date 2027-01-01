@@ -33,4 +33,4 @@ Shared relationships and classification vocabulary are in the [master dictionary
 | [Lean symmetric operad specification](operad_symmetric_lean_specification.md) | formal specification | symmetric, abstract, single-sorted |
 | [Classical single-coloured symmetric operad](operad_symmetric_single_coloured_classical.md) | mathematical classification | single-coloured, symmetric |
 | [Topological or simplicial operad](operad_topological_simplicial_abstract.md) | mathematical classification | topological or simplicial |
-| [OEAS workflow operad](operad_workflow_planar_coloured_rust.md) | application implementation | planar, coloured, workflow |
+| [Workflow operad](operad_workflow_planar_coloured_rust.md) | application implementation | planar, coloured, workflow |
