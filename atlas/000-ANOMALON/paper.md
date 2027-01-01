@@ -1,9 +1,9 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.19 (2027-01-01), ANM-191 to ANM-209 added: when greedy acquisition is optimal
+**AuthorityEffect:** None. **Version:** 1.20 (2027-01-01), ANM-191 to ANM-209 added: when greedy acquisition is optimal
 (`GreedyAcquisition.lean`) and quantitative duality for rule systems (`QuantitativeDuality.lean`), both read from
-source at main `cfd7a26fcd4b3867f1334e9eefdf41f464832a76` and not built for this update. ANM-209 is stated in its
-file but not proved there; see the fence in the ledger.
+source at main `cfd7a26fcd4b3867f1334e9eefdf41f464832a76` and not built for this update. ANM-209's proof was completed on 2027-01-01
+(PR #1994, merged); see the verification fence in the ledger.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md) · [third audit](docs/audit_003.md)
 
 ## The question
@@ -116,9 +116,12 @@ function admits no rational advantage: every rational packing is dominated by a 
 The boundary is a triangle: in the countermodel system whose rules are three tokens with no premises and
 three pair rules concluding the target, a set of rules is enough exactly when it contains one pair rule and
 both of its tokens; the least cost is 3 under unit costs and 2 under a cost that charges the tokens and not
-the pair rules ([ANM-208](paper_claim_ledger.md#anm-208)). One statement of that section is not proved in its file: the claimed natural
-packing on the triangle system. Its proof text contains a `sorry`, so it is recorded as open, not as a
-result ([ANM-209](paper_claim_ledger.md#anm-209) ‡). This is a different file from `DirectedQuantitativeDuality.lean`, whose
+the pair rules ([ANM-208](paper_claim_ledger.md#anm-208)). The claimed natural
+packing on the triangle system ([ANM-209](paper_claim_ledger.md#anm-209)) was recorded as open when this
+section was added, because its proof text contained a `sorry`; the proof was completed on 2027-01-01
+(PR #1994, merged) and verified in a standalone harness, so the row now stands as a result at
+`LEAN_SOURCE` — a completed whole-file build of the Mathlib package is still owed, and no stronger
+status is claimed for it. This is a different file from `DirectedQuantitativeDuality.lean`, whose
 directed-path duality is [ANM-069](paper_claim_ledger.md#anm-069); no claim is carried over from that file to this one.
 
 ## 4. New operations
@@ -334,19 +337,22 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 | Backed by Lean core code | 134 |
 | Backed by Lean with Mathlib v4.35.0 | 50 |
 | Lean with a Python test | 1 |
-| Draft or open | 4 |
-| Lean source, not independently built for this update | 18 |
+| Draft or open | 3 |
+| Lean source, not independently built for this update | 19 |
 
 The previous 164 claims retain the recorded build status. The seven interface-mode claims are readings of
 `InterfaceModes.lean`; [audit 003](docs/audit_003.md) compiled the file, made it a root of the core
-package and raised those claims to the core count above. The eighteen claims ANM-191 to
-ANM-208 are readings of `GreedyAcquisition.lean` and `QuantitativeDuality.lean` at main
+package and raised those claims to the core count above. The nineteen claims ANM-191 to
+ANM-209 are readings of `GreedyAcquisition.lean` and `QuantitativeDuality.lean` at main
 `cfd7a26fcd4b3867f1334e9eefdf41f464832a76`, which were likewise not built for this update; both files import
 Mathlib, so no core-only status is claimed for them. A text scan of `GreedyAcquisition.lean` finds no
 `sorry`, `admit` or declared axiom, and the file ends with 22 `#print axioms` lines whose output was not
-run or checked here. A text scan of `QuantitativeDuality.lean` finds one `sorry`, inside the proof of
-`KUnitNatPacking_isPacking`; that statement is ANM-209, marked open, and no claim in this paper rests on
-it. The file has no `#print axioms` lines. Lean 4.35.0 built the earlier cited
+run or checked here. A text scan of `QuantitativeDuality.lean` at the 1.19 pin found one `sorry`, inside the proof of
+`KUnitNatPacking_isPacking` (ANM-209); that proof was completed on 2027-01-01 (PR #1994, merged), the
+merged file's text scan finds no `sorry`, `admit` or placeholder tactic, and the completed proof block
+was verified in a standalone harness (axioms `propext`, `Classical.choice`, `Quot.sound` only, no
+`sorryAx`). A completed whole-file build of the Mathlib package is still owed. The file has no
+`#print axioms` lines. Lean 4.35.0 built the earlier cited
 files from source. No declaration in either of those packages uses `sorry` or an
 axiom outside `propext`, `Classical.choice` and `Quot.sound`. The [audit](docs/audit_001.md) compared each
 sentence up to ANM-125 with the types it cites and corrected 23 of them or their terms. A [second reading](docs/audit_002.md) corrected more, and a [third](docs/whats_under_aleph.md#j-review-of-the-files-added-on-30-and-31-december) covered ANM-134 to ANM-153. Six files in

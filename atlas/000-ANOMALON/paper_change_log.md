@@ -2,6 +2,23 @@
 
 **AuthorityEffect:** None.
 
+## 1.20 (2027-01-01)
+
+**ANM-209 promoted.** The proof of `KUnitNatPacking_isPacking` in
+[QuantitativeDuality.lean](lean4/QuantitativeDuality.lean) was completed by PR #1994 (merged
+2027-01-01): the placeholder tactic and `sorry` in its second component are replaced by a proof by
+cases on the six rules of the triangle system, collapsing each per-rule sum to the unique supporting
+set. The completed proof block was verified in a standalone harness (Lean 4.35.0, Mathlib v4.35.0
+oleans from cache, exit 0, no sorry warnings; `#print axioms` [propext, choice, Quot.sound], no
+`sorryAx`), and the merged file's text scan finds no `sorry`, `admit` or placeholder tactic.
+ANM-209 therefore moves from `DRAFT` to `LEAN_SOURCE` (counts: `DRAFT` 4 to 3, `LEAN_SOURCE` 18 to
+19), the ‡ marker is removed, and the stale "not proved / open" wording is corrected in the paper
+(header, section 3, and "What is checked"), in ANM-203 and ANM-208, and in this ledger's header and
+section S notes. It is not `LEAN_MATHLIB`: a completed whole-file `lake build` of the Mathlib
+package has still not been seen by any pass (audit 003's build stopped at 9,056 of 9,101 jobs with
+the two new files among those not recompiled), and that build remains owed. No declaration in the
+file computes this packing's total, so equality at unit cost as a stated total is not claimed.
+
 ## Audit 003 (2027-01-01)
 
 **Audited.** The whole folder at main `4c3c7a5193e103c7817c23dcd93c54cb422a3c5f`, in
