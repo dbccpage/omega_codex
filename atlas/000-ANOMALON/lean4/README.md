@@ -6,7 +6,7 @@ All Anomalon Lean files, flat. Two Lake packages build them with Lean 4.35.0, ex
   [AuditRepairs.lean](AuditRepairs.lean), [LevelClaims.lean](LevelClaims.lean),
   [LearningLawsFromRefutations.lean](LearningLawsFromRefutations.lean) and [Recovery.lean](Recovery.lean)
   with the modules they import. No Mathlib.
-- `lake exe cache get && lake build` in [mathlib](mathlib) builds the files that need Mathlib v4.35.0: 29 developments,
+- `lake exe cache get && lake build` in [mathlib](mathlib) builds the files that need Mathlib v4.35.0: 32 developments,
   [LevelClaimsMathlib.lean](LevelClaimsMathlib.lean), the six `Core*Bridge.lean` files below with the core modules they
   use, and four files of [Aleph](../../../fm/lean/Aleph/SciencesTFQMPaper) that ANM-158 rests on.
 

@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.17 (2026-12-31), target 038 answered (ANM-174 to ANM-181) after the interface modes of 1.16.
+**AuthorityEffect:** None. **Version:** 1.18 (2026-12-31), target 043 answered (ANM-182 to ANM-190): how far a table of pairs is from one common account.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md) · [audit](docs/audit_001.md) and [repairs](docs/audit_002.md)
 
 ## The question
@@ -121,12 +121,24 @@ Consistent local answers glue on trees, and compatible ones under running inters
 ([ANM-037](paper_claim_ledger.md#anm-037), [ANM-046](paper_claim_ledger.md#anm-046), [ANM-092](paper_claim_ledger.md#anm-092), [ANM-093](paper_claim_ledger.md#anm-093), [ANM-097](paper_claim_ledger.md#anm-097)). A map can hide an incompatibility that was
 there before it ([ANM-094](paper_claim_ledger.md#anm-094)). A fixed table of correlations can have no local
 account at all ([ANM-099](paper_claim_ledger.md#anm-099)), and for balanced tables whose four CHSH winning probabilities sum
-to at least 3 its distance to the nearest local one is known exactly ([ANM-124](paper_claim_ledger.md#anm-124)). For constraints that each read finitely many variables over finite domains, every
+to at least 3 its distance to the nearest local one is known exactly ([ANM-124](paper_claim_ledger.md#anm-124)); the general case is below. For constraints that each read finitely many variables over finite domains, every
 finite part solvable is enough ([ANM-121](paper_claim_ledger.md#anm-121)).
 How many pieces must agree before all do depends only on the hypergraph. This number is at most 2 when the hypergraph is built
 by adding ears, does not grow under gluing along a shared edge ([ANM-148](paper_claim_ledger.md#anm-148)), equals the number of edges on a cycle,
 and is not fixed by which edges meet ([ANM-149](paper_claim_ledger.md#anm-149)). A verdict that ignores relabeling sees only orbits
 ([ANM-101](paper_claim_ledger.md#anm-101), [ANM-031](paper_claim_ledger.md#anm-031)).
+
+**How far from one account.** On a cycle of two-valued variables the distance from a consistent table to the nearest
+account has an exact formula: the worst violation of a cycle condition, spread evenly over the edges. The nearest account and
+a certificate for the bound are computed ([ANM-182](paper_claim_ledger.md#anm-182)). On a general graph the cycles decide the distance for every consistent
+table exactly when the graph has no K₄ minor. Already on four variables, all cycles can be at zero while the table is
+1/12 away from every account ([ANM-183](paper_claim_ledger.md#anm-183)). Balanced tables need five variables for this ([ANM-184](paper_claim_ledger.md#anm-184)),
+and for them the exact condition is that the graph has no K₅ minor ([ANM-187](paper_claim_ledger.md#anm-187), [ANM-188](paper_claim_ledger.md#anm-188)).
+Without consistency the cycle conditions say nothing ([ANM-185](paper_claim_ledger.md#anm-185)). With more values per variable, a cycle of
+length n is never more than 1/n away, and this is reached ([ANM-186](paper_claim_ledger.md#anm-186)). The exact distance is (1 − c)/n, where c is the most
+weight on assignments that fits under the table on every edge. A cover of equal cost certifies it ([ANM-189](paper_claim_ledger.md#anm-189)). Finding c is a
+linear program, and weights of zero and one alone do not solve it ([ANM-190](paper_claim_ledger.md#anm-190)). The two-valued results are
+close to known work on cyclic systems and cut polytopes.
 
 **Contracts that assume each other.** Components that each rely on the promises of the others may be combined
 when every promise is a nonempty safety property, reaches one step further than what it relies on, and the
@@ -266,9 +278,9 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 179 |
+| Claims | 188 |
 | Backed by Lean core code | 127 |
-| Backed by Lean with Mathlib v4.35.0 | 41 |
+| Backed by Lean with Mathlib v4.35.0 | 50 |
 | Lean with a Python test | 1 |
 | Draft or open | 3 |
 | Lean source, not independently built for this update | 7 |
@@ -284,7 +296,8 @@ Six files with Mathlib repeat results of core files. For each pair the theorems 
 
 ## Open work
 
-- [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133). Target 035 is answered by [ANM-134](paper_claim_ledger.md#anm-134) to [ANM-141](paper_claim_ledger.md#anm-141). Targets 029, 030, 031, 033, 037 and 040 are answered by [ANM-142](paper_claim_ledger.md#anm-142) to [ANM-153](paper_claim_ledger.md#anm-153). Target 039 is answered by [ANM-159](paper_claim_ledger.md#anm-159) to [ANM-166](paper_claim_ledger.md#anm-166). Prompts 034, 036, 038, 041 and 042 remain in [docs/prompts](docs/prompts).
+- [Fifteen further problems](https://github.com/dbccpage/omega_codex/blob/7912deb208/atlas/000-ANOMALON/docs/prompts/campaign_029_043.md) that the audit found unanswered, written as independent prompts. Target 032 is answered by [ANM-129](paper_claim_ledger.md#anm-129) to [ANM-133](paper_claim_ledger.md#anm-133). Target 035 is answered by [ANM-134](paper_claim_ledger.md#anm-134) to [ANM-141](paper_claim_ledger.md#anm-141). Targets 029, 030, 031, 033, 037 and 040 are answered by [ANM-142](paper_claim_ledger.md#anm-142) to [ANM-153](paper_claim_ledger.md#anm-153). Target 039 is answered by [ANM-159](paper_claim_ledger.md#anm-159) to [ANM-166](paper_claim_ledger.md#anm-166). Target 043 is answered by [ANM-182](paper_claim_ledger.md#anm-182) to [ANM-190](paper_claim_ledger.md#anm-190). Prompts 034, 036, 038, 041 and 042 remain in [docs/prompts](docs/prompts).
+- An expression without an optimization for the cycle distance with three or more values ([ANM-189](paper_claim_ledger.md#anm-189) gives a linear program), and whether zero-one covers suffice on three-cycles ([ANM-190](paper_claim_ledger.md#anm-190) is a four-cycle).
 - Recover or retire the six fragments, each marked at its top as not compiled, listed in [lean4](lean4/README.md#not-built).
 - [Fifteen next derivations](docs/whats_under_aleph.md#k-the-next-fifteen-derivations) for AlephIR, Woland and the parts around them.
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
