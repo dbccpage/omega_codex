@@ -2,7 +2,10 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
+import urllib.error
+import urllib.request
 from dataclasses import dataclass
 from decimal import Decimal
 
@@ -79,3 +82,42 @@ class RelayProvider:
             reply["text"], reply["model"], reply.get("input_tokens"),
             reply.get("output_tokens"), str(cost) if cost is not None else None,
         )
+
+
+class OpenRouterProvider:
+    """Direct OpenRouter calls using the configured task secret."""
+
+    def __init__(self, model: str):
+        self.model = model
+        self.api_key = os.environ.get("OPENROUTER_API_KEY")
+        if not self.api_key:
+            raise RuntimeError("OPENROUTER_API_KEY is not configured")
+
+    def complete(self, request: dict) -> ModelReply:
+        body = json.dumps({"model": self.model, "messages": [
+            {"role": "system", "content": request["system"]},
+            {"role": "user", "content": request["prompt"]}],
+            "max_tokens": request["max_output_tokens"], "usage": {"include": True},
+            "provider": {"require_parameters": True},
+            "response_format": {"type": "json_object"}}).encode()
+        call = urllib.request.Request(
+            "https://openrouter.ai/api/v1/chat/completions", data=body,
+            headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"}, method="POST")
+        try:
+            with urllib.request.urlopen(call, timeout=600) as response:
+                result = json.load(response)
+        except urllib.error.HTTPError as error:
+            detail = error.read(300).decode("utf-8", "replace")
+            raise RuntimeError(f"OpenRouter HTTP {error.code}: {detail}") from error
+        except (urllib.error.URLError, TimeoutError) as error:
+            raise RuntimeError(f"OpenRouter request failed: {error}") from error
+        choices = result.get("choices") or []
+        if not choices:
+            raise ValueError("OpenRouter response has no choices")
+        text = choices[0].get("message", {}).get("content")
+        if not isinstance(text, str):
+            raise ValueError("OpenRouter response has no text content")
+        usage = result.get("usage") or {}
+        cost = usage.get("cost", usage.get("total_cost"))
+        return ModelReply(text, result.get("model", ""), usage.get("prompt_tokens"),
+                          usage.get("completion_tokens"), str(cost) if cost is not None else None)

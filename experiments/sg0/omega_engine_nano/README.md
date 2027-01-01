@@ -12,17 +12,17 @@ From `experiments/sg0` on Linux with Python 3.10 or newer:
     python -m omega_engine_nano.code.cli offline --steps 20 --ledger /tmp/two-rules-offline.jsonl
     python -m omega_engine_nano.code.cli replay --ledger /tmp/two-rules-offline.jsonl
 
-Use a fresh ledger for each independent run. Preview shows the requests without prior findings. Offline mode exercises the whole schedule using a known fixture and zero cost. Use replay for the parsed replies and finite check results. The plan and source notes describe how to interpret a real run. [The Two Rules plan](../the_two_rules/plan.md) · [Source consolidation](MIGRATION.md)
+Use a fresh ledger for each independent run. Preview shows the requests without prior findings. Offline mode exercises the whole schedule using a known fixture and zero cost. Use replay for the parsed replies and finite check results. The plan and source notes describe how to interpret a real run. [The Two Rules plan](../the_two_rules/plan.md) · [Run results](../the_two_rules/results.md) · [Source consolidation](MIGRATION.md)
 
 ## Native relay contract
 
-Nano accepts an operator configured native relay executable. It receives one stdin JSON object containing the exact `model`, `system`, `prompt`, `max_output_tokens`, and `max_cost_usd` per request. Its stdout must be one JSON object with `model`, `text`, `input_tokens`, `output_tokens` and `cost_usd`. The relay must enforce the exact model and its full price and output contract before contacting the provider. Credentials belong to the relay's configuration.
+The `openrouter` command calls OpenRouter directly with `OPENROUTER_API_KEY`. The `relay` command remains available for an operator configured native relay. Both routes record the effective model, usage, response, finite check, and receipt chain.
 
-    python -m omega_engine_nano.code.cli relay --relay /path/to/configured-relay \
-      --model PROVIDER/MODEL --max-usd 1.00 --max-call-usd 0.05 \
-      --steps 1 --ledger /tmp/two-rules-live.jsonl
+    python -m omega_engine_nano.code.cli openrouter \
+      --model deepseek/deepseek-v4.1-flash-1214 --max-output-tokens 393216 \
+      --steps 20 --ledger ../the_two_rules/live-ledger.jsonl
 
-A call reserves its maximum liability before dispatch. Missing cost or outcome leaves the reservation charged against Nano's budget. A reported cost overrun, model substitution, or output overrun stops the run after recording the result. The relay remains responsible for enforcing the provider's actual spending limit. The repository's pinned sg0 revision has no working live native relay.
+OpenRouter advertised a 1,048,576 token context and 393,216 max completion tokens for the selected model when checked. Nano requested the full completion limit. Leave both USD cap flags unset to run without an application level spending cap.
 
 ## Historical experiments
 

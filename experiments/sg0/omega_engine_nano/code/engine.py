@@ -54,8 +54,8 @@ class NanoEngine:
         self.config = config
         if min(config.max_calls, config.max_tokens_per_call, config.max_context_chars) < 1:
             raise ValueError("run limits must be positive")
-        self.cap = dollars(config.max_total_cost_usd)
-        self.hold = dollars(config.max_call_cost_usd)
+        self.cap = dollars(config.max_total_cost_usd) if config.max_total_cost_usd else None
+        self.hold = dollars(config.max_call_cost_usd) if config.max_call_cost_usd else None
 
     def call(self, step: Step, campaign: str | None = None) -> Receipt:
         with locked_ledger(self.ledger_path) as stream:
@@ -80,20 +80,20 @@ class NanoEngine:
                         else result["cost_usd"])
                 for row, result in calls
             )
-            if held_or_spent + self.hold > self.cap:
+            if self.hold is not None and self.cap is not None and held_or_spent + self.hold > self.cap:
                 raise ValueError("run cost budget would be exceeded")
             findings = [dict(result or {}, step=row["step"]) for row, result in calls]
             prompt = build_prompt(self.config.question, step, findings, self.config.max_context_chars)
             request = {
                 "model": self.provider.model, "system": SYSTEM, "prompt": prompt,
                 "max_output_tokens": self.config.max_tokens_per_call,
-                "max_cost_usd": format(self.hold, "f"),
+                "max_cost_usd": format(self.hold, "f") if self.hold is not None else None,
             }
             number = len(calls) + 1
             append_event(
                 stream, events, type="reserve", call=number, step=step.number,
                 basin=step.basin.value, campaign=campaign, model=self.provider.model,
-                hold_usd=format(self.hold, "f"), request=request,
+                hold_usd=format(self.hold, "f") if self.hold is not None else "0", request=request,
                 request_sha256=sha256_text(canonical(request)),
             )
             receipt = self._dispatch(number, request)
@@ -109,8 +109,8 @@ class NanoEngine:
             cost = dollars(reply.cost_usd) if reply.cost_usd is not None else None
         except (TypeError, ValueError):
             cost = None
-        bounded = len(reply.text) <= 32000
-        if cost is not None and cost > self.hold:
+        bounded = len(reply.text) <= 8_000_000
+        if cost is not None and self.hold is not None and cost > self.hold:
             status = "cost_overrun"
         elif reply.model != self.provider.model:
             status = "model_mismatch"

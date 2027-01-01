@@ -8,7 +8,7 @@ from pathlib import Path
 from .engine import NanoEngine, RunConfig, replay
 from .ledger import canonical, sha256_text
 from .prompts import build_prompt, load_plan
-from .providers import RelayProvider, ScriptedProvider
+from .providers import OpenRouterProvider, RelayProvider, ScriptedProvider
 
 DEFAULT_PLAN = Path(__file__).resolve().parents[2] / "the_two_rules" / "plan.md"
 DEFAULT_QUESTION = "Can Aleph and Aperion survive a replacement of witnessed difference and a two-rule world?"
@@ -16,7 +16,7 @@ DEFAULT_QUESTION = "Can Aleph and Aperion survive a replacement of witnessed dif
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("preview", "offline", "relay", "replay"))
+    parser.add_argument("action", choices=("preview", "offline", "relay", "openrouter", "replay"))
     parser.add_argument("--plan", type=Path, default=DEFAULT_PLAN)
     parser.add_argument("--ledger", type=Path)
     parser.add_argument("--question", default=DEFAULT_QUESTION)
@@ -24,8 +24,11 @@ def main() -> None:
     parser.add_argument("--model", help="exact relay model ID")
     parser.add_argument("--max-usd")
     parser.add_argument("--max-call-usd")
+    parser.add_argument("--max-output-tokens", type=int, default=393216)
     parser.add_argument("--steps", type=int, default=1, help="number of upcoming steps to attempt")
     args = parser.parse_args()
+    if args.max_output_tokens < 1:
+        parser.error("--max-output-tokens must be positive")
     if args.steps < 1:
         parser.error("--steps must be positive")
     if args.action != "preview" and args.ledger is None:
@@ -45,10 +48,19 @@ def main() -> None:
             for step in steps[:args.steps]:
                 print(build_prompt(args.question, step, [], 10000))
             return
-        is_relay = args.action == "relay"
-        provider = RelayProvider(args.relay, args.model) if is_relay else ScriptedProvider()
-        config = RunConfig(args.question, max_total_cost_usd=args.max_usd or "0",
-                           max_call_cost_usd=args.max_call_usd or "0")
+        if args.action == "openrouter":
+            provider = OpenRouterProvider(args.model or "deepseek/deepseek-v4.1-flash-1214")
+            config = RunConfig(args.question, max_total_cost_usd=args.max_usd,
+                               max_call_cost_usd=args.max_call_usd,
+                               max_tokens_per_call=args.max_output_tokens)
+        elif args.action == "relay":
+            provider = RelayProvider(args.relay, args.model)
+            config = RunConfig(args.question, max_total_cost_usd=args.max_usd,
+                               max_call_cost_usd=args.max_call_usd,
+                               max_tokens_per_call=args.max_output_tokens)
+        else:
+            provider = ScriptedProvider()
+            config = RunConfig(args.question, max_total_cost_usd="1", max_call_cost_usd="0.05")
         campaign = sha256_text(canonical([args.plan.read_text(encoding="utf-8"), vars(config)]))
         previous = replay(args.ledger) if args.ledger.exists() else []
         pending = steps[len(previous):len(previous) + args.steps]
