@@ -20,6 +20,10 @@ The campaign used `deepseek/deepseek-v4.1-flash-1214` for all rounds, including 
 
 The raw hash-linked ledger and one directory per round are the authoritative evidence. Each round contains `prompt.txt`, `response.md`, `raw.json`, `record.json`, and `usage.json`. The missing cost is preserved as unknown rather than treated as zero.
 
-The first pass already produced the intended warning: separate report summaries do not determine a joint pairing. The model repeatedly returned to domain choice, witness availability, and acceptance terms as hidden obligations. Several proposed finite payloads were refused because their claimed coordinates or formulas did not satisfy the host contract. Those refusals are experimental findings about the interface, not proofs about the physics.
+The model proposed a warning about joint pairing: separate report summaries need not determine a joint pairing. The model repeatedly returned to domain choice, witness availability, and acceptance terms as hidden obligations. Several proposed finite payloads were refused because their claimed coordinates or formulas did not satisfy the host contract. Those refusals are experimental findings about the interface, not proofs about the physics.
+
+## Scope of the executed walk
+
+The archived plan is the intended Two Ships protocol, not a description of all executed prompts. In particular, rounds TR-006–TR-020 continued the general Aleph/Apeiron two-rule obstruction inquiry rather than discharging the scheduled quantum-mechanical and gravitational comparison demands. The same model supplied the cross-examinations; these are not independent-model replications. The receipts are useful for presentation and obstruction tests, not evidence of a completed physics derivation. See [the review receipt](review_receipt.md) for the replay and evidence boundaries. AuthorityEffect: None.
 
 This walk does not establish a gravitational coupling, a quantum-gravitational unification, or a common carrier. It establishes a readable adversarial baseline for the next comparison: presentation loss, compatibility, and dynamical response must be tested separately.
