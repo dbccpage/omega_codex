@@ -231,6 +231,7 @@ __marimo__/
 !/.agents/NOTICE
 !/.agents/hooks/
 !/.agents/locks/
+!/.agents/memory/
 !/.agents/patterns/
 !/.agents/registry/
 !/.agents/rules/
