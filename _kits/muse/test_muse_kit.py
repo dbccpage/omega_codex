@@ -8,6 +8,7 @@ import gate
 import guard
 import packet
 import run
+import skills
 
 
 @pytest.fixture
@@ -72,3 +73,13 @@ def test_guard():
 def test_packet_on_a_real_node():
     text = packet.build(["DER-36"])
     assert "DER-36" in text and "Depends on:" in text and len(text) < packet.BUDGET + 100
+
+
+def test_slim_prompt_carries_memory():
+    assert "Omega Codex invariants" in run.prompt_for(TASK, slim=True)
+    assert "Omega Codex invariants" not in run.prompt_for(TASK)
+
+
+def test_skill_targets_skip_kept_and_bundled():
+    listed = [{"id": i, "scope": s, "activation": "on"} for i, s in (("a", "project"), ("b", "project"), ("c", "bundled"))]
+    assert skills.targets(listed, "off", {"b"}) == ["a"]

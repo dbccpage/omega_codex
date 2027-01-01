@@ -10,16 +10,17 @@ task list -> fresh Muse session + packet -> gate (paths, rules, build) -> commit
 
 ## Once
 
-1. Install Muse Code, run `muse` in the repo, sign in and trust the folder (project hooks and `AGENTS.md` load only then).
+1. Install Muse Code, run `muse` **at the repo root**, sign in and trust the folder (project hooks and `AGENTS.md` load only then).
 2. Check the memory loaded: ask "What words replace admission?" It should say "terms" without opening a file.
-3. Check the hook: ask it to run `git push --dry-run`. It should be refused. If it is not, the hook is not loading; the gate still applies.
+3. Check the hook: ask it to run `git push --dry-run`. It should say `blocked by hook`. The gate applies either way.
+4. `python _kits/muse/skills.py off` (under a minute, once). Keep any you use: `skills.py off lean4-axiom-audit`.
 
 ## Each task
 
 ```sh
 python _kits/muse/packet.py DER-36                       # what the model will see about a claim
 python _kits/muse/run.py _kits/muse/tasks.example.json --dry-run
-python _kits/muse/run.py tasks.json -- --max-model-steps 40
+python _kits/muse/run.py tasks.json --slim -- --max-model-steps 40
 ```
 
 A task is `id`, `goal`, `allow` (paths it may change), `check` (a command that must exit 0) and optional `nodes` (DAG ids for the packet). Keep the task file outside the repo or commit it first: `run.py` wants a clean tree. It commits each passing task on the current branch and never pushes. `python` must be on PATH for the example check.
@@ -37,14 +38,26 @@ Write checks that can fail. `lake build <Target>` only proves something if the t
 | Unattended loop | `run.py` | one long chat |
 | Command backstop | `guard.py`, `.muse/hooks.json` | rules in prose |
 
-Layers ("Spaces"): start `muse` for one claim or crate at a time. Muse reads the `AGENTS.md` files between the folder you start in and the repo root.
+Layers ("Spaces"): one session per claim or crate, always started at the repo root. Started from `fm/lean`, Muse loaded neither the memory nor the push block.
 
-## Settings worth changing
+## Request size
 
-- **Skills.** Muse also scans `.agents/skills`, `.claude/skills` and `.codex/skills` here (about 227 skills each), and their descriptions cost context. Run `muse skills list`, then disable what you do not use.
-- **Model tier.** The Contributor tier is roughly 12 to 20 times cheaper than Standard per token, and Meta trains on what it sees. This repo is already public. Do not use that tier on private or hidden test data.
+Measured on Muse Code 1.5.5 as characters sent before the model does anything (roughly 4 per token), against a stand-in server. It is sent again on every step.
 
-## Not verified
+| Setup | Characters |
+| --- | --- |
+| Default | 187,000 |
+| `--preset miniswe` | 62,000 |
+| `--preset miniswe` and project skills off | 47,000 |
 
-Nothing here has run against a real Muse install. The gate, loop, packet and guard are tested locally (`python -m pytest _kits/muse -q`). The hook file format, tool names and `muse exec` flags come from these pages:
-[extending](https://dev.meta.ai/docs/muse-code/extending), [configuration](https://dev.meta.ai/docs/muse-code/configuration), [hook payload report](https://github.com/Dicklesworthstone/destructive_command_guard/issues/572), [tier prices](https://codersera.com/blog/muse-code-complete-guide-2026/).
+`miniswe` gives the model one shell tool and a one-line system prompt. How well it does on this repo is untested: try both on the same task. `--slim` adds the memory to the prompt, which the preset leaves out.
+
+## Model tier
+
+The Contributor tier is roughly 12 to 20 times cheaper than Standard per token, and Meta trains on what it sees. This repo is already public. Do not use that tier on private or hidden test data.
+
+## Checked and not checked
+
+Checked on Muse Code 1.5.5 on Linux with a stand-in model server: project memory and `AGENTS.md` load, the hook blocks `git push` (also under `miniswe`), and `run.py` drives `muse exec` through a task to a commit. By default Muse found 262 skills and dropped 121 of them from its catalog to fit its 32 KB limit.
+
+Not checked: a real Meta model, Windows, and task success. Local tests: `python -m pytest _kits/muse -q`. Tier prices are from [this guide](https://codersera.com/blog/muse-code-complete-guide-2026/).
