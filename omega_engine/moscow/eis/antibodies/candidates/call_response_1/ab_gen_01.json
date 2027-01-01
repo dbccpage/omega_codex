@@ -1,0 +1,50 @@
+{
+  "code": "AB",
+  "name": "ab_gen_01",
+  "title": "Projection Blind-Spot & Codomain Fallacy Guard",
+  "text": "Treating formal consistency, formal clearance, or absence of a representation as evidence of completeness, empirical adequacy, or justice; assuming richer output labels fix domain collisions.",
+  "trigger": "Clear output without ScopeCertificate. or claim that adding outcome labels eliminates ker(p) collisions",
+  "check": "Paired witness collision test (OP-GEN-01)",
+  "scope": "generic",
+  "antibody_id": "AB-GEN-01",
+  "aliases": [
+    "AB-CON-004",
+    "AB-CON-005"
+  ],
+  "pharmacy_status": "candidate",
+  "authority_effect": "None",
+  "verification_status": "review_specification",
+  "counterexamples": "CM-6, CM-7 (R3: 0/9 3-valued checkers distinguish coerced vs consented signed forms)",
+  "rejection_or_repair": "Reject finality claim; attach ScopeCertificate and open external adequacy challenge.",
+  "related_operads": [
+    "OP-GEN-01"
+  ],
+  "related_theorems": [
+    "THM-01"
+  ],
+  "source": {
+    "repository": "dbccpage/omega_codex",
+    "revision": "bef863e584d1188799d279076178c6a3b5969386",
+    "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+    "lines": [
+      4866,
+      4875
+    ],
+    "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L4866-L4875"
+  },
+  "earlier_checks": [
+    {
+      "check": "Require stated uncertainty bounds and keep formal clearance separate from justice.",
+      "source": {
+        "repository": "dbccpage/omega_codex",
+        "revision": "bef863e584d1188799d279076178c6a3b5969386",
+        "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+        "lines": [
+          3850,
+          3850
+        ],
+        "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L3850-L3850"
+      }
+    }
+  ]
+}

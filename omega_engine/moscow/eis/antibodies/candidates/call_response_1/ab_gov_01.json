@@ -1,0 +1,63 @@
+{
+  "code": "AB",
+  "name": "ab_gov_01",
+  "title": "Witness Erasure & Stability-as-Legitimacy Guard",
+  "text": "Treating witness removal as obstruction resolution; equating institutional fixed points or self-amendment with legitimacy or invariant destruction.",
+  "trigger": "Action clearing formal check by removing blocking witness; claiming stability implies legitimacy",
+  "check": "Compare underlying warrant/obstruction state before and after witness-state transition.",
+  "scope": "governance",
+  "antibody_id": "AB-GOV-01",
+  "aliases": [
+    "AB-CON-002",
+    "AB-CON-003"
+  ],
+  "pharmacy_status": "candidate",
+  "authority_effect": "None",
+  "verification_status": "review_specification",
+  "counterexamples": "CM-4, CM-8 (R3)",
+  "rejection_or_repair": "Block witness suppression; require direct resolution of underlying warrant/boundary obstruction.",
+  "related_operads": [
+    "OP-GOV-02"
+  ],
+  "related_theorems": [
+    "THM-10"
+  ],
+  "source": {
+    "repository": "dbccpage/omega_codex",
+    "revision": "bef863e584d1188799d279076178c6a3b5969386",
+    "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+    "lines": [
+      4924,
+      4933
+    ],
+    "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L4924-L4933"
+  },
+  "earlier_checks": [
+    {
+      "check": "Compare input dossiers and decision records for lost adverse or minority witnesses.",
+      "source": {
+        "repository": "dbccpage/omega_codex",
+        "revision": "bef863e584d1188799d279076178c6a3b5969386",
+        "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+        "lines": [
+          3849,
+          3849
+        ],
+        "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L3849-L3849"
+      }
+    },
+    {
+      "check": "Flag an enactment that bypasses an active adequacy or consequence residual.",
+      "source": {
+        "repository": "dbccpage/omega_codex",
+        "revision": "bef863e584d1188799d279076178c6a3b5969386",
+        "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+        "lines": [
+          3851,
+          3851
+        ],
+        "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L3851-L3851"
+      }
+    }
+  ]
+}

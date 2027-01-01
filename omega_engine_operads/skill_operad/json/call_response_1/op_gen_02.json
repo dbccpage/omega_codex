@@ -1,0 +1,50 @@
+{
+  "operad_id": "OP-GEN-02",
+  "aliases": [
+    "OP-CON-010",
+    "OP-CON-011"
+  ],
+  "name": "Provenance-Tracked Parallel Composition",
+  "applicability": "Generic (IC, Omega Engine, Scientific Verification)",
+  "input_types": [
+    "Channel p: W -> P with Anc(p)",
+    "Channel s: W -> S with Anc(s)",
+    "Overlap maps c1",
+    "c2"
+  ],
+  "output_types": [
+    "Composite (p, s)",
+    "JointAncestry Anc(p) U Anc(s)",
+    "GluingStatus | WitnessedResidual"
+  ],
+  "construction": "Form parallel pair (p, s), union recorded root sets, check c1(p(w))=c2(s(w)), report recorded source-disjointness without claiming causal independence.",
+  "verification": "Check ker(p,s) = ker(p) cap ker(s) and pullback membership.",
+  "failure_conditions": [
+    "Stripped ancestry",
+    "hidden common cause mistaken for independence"
+  ],
+  "composition_requirements": [
+    "Preserve full provenance DAG under serial transformations"
+  ],
+  "related_theorems": [
+    "THM-02",
+    "THM-07"
+  ],
+  "preconditions": [
+    "Authorized acquisition of s",
+    "explicit overlap comparison M"
+  ],
+  "status": "proposed_procedure",
+  "authority_effect": "None",
+  "scope_limit": "The overlap result establishes agreement only on the compared overlap. Disjoint recorded roots do not establish causal independence or truth.",
+  "source": {
+    "repository": "dbccpage/omega_codex",
+    "revision": "bef863e584d1188799d279076178c6a3b5969386",
+    "path": "omega_engine/moscow/cogops/planning/call_response_1.md",
+    "lines": [
+      4796,
+      4807
+    ],
+    "url": "https://github.com/dbccpage/omega_codex/blob/bef863e584d1188799d279076178c6a3b5969386/omega_engine/moscow/cogops/planning/call_response_1.md#L4796-L4807"
+  }
+}
