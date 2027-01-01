@@ -73,7 +73,7 @@ Use **host-checked** only for an actual deterministic checker result. Use **Lean
 
 ## Reading anchors
 
-The finite Symbol Game and protocol boundary draw on ANA-004 Lean sources: SymbolGame.lean, Rewriting.lean, HostFixtures.lean, Replay.lean, and AxiomLedger.lean. The wider formal surface includes OmegaEngine.lean, Protocol.lean, Supplement.lean, DiscreteCochainRetractionAndInvolutions.lean, and FutureFaithfulness.lean. pfp/mergedlean.lean is treated as a large research amalgam, not a clean Nano dependency.
+The finite Symbol Game and protocol boundary draw on ANA-004 Lean sources: SymbolGame.lean, Rewriting.lean, HostFixtures.lean, Replay.lean, and AxiomLedger.lean. The wider formal surface includes OmegaEngine.lean, Protocol.lean, Supplement.lean, DiscreteCochainRetractionAndInvolutions.lean, and FutureFaithfulness.lean. pfp/mergedlean.lean is treated as a large research amalgam, not a clean Nano dependency. (Folder deleted 2027-01-01; blob `3073db0a` retained in git history at `9a75d93d`.)
 
 Reusable guardrails include exact parse/replay contracts, finite countermodels, explicit status and refusal, non-authoritative receipts, and an honest separation of proved results from obligations. Woland configs inform role separation and staged review; v0 runtime informs explicit state, budget, typed inputs, and deterministic host checks. Nano keeps those ideas small enough to inspect.
 
