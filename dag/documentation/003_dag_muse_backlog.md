@@ -27,4 +27,4 @@
 
 - **Objective:** ordered work packages Muse can run one at a time.
 - **Each package states:** objective, reuse, files, dependencies, non-goals, changes, acceptance tests, verification, rollback, done condition.
-- **Done when:** the first package needs no knowledge of the rest of the repository.
+- **Done when:** the first package can be run without reading the rest of the repository.
