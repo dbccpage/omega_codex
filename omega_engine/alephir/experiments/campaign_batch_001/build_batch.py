@@ -1,229 +1,289 @@
-"""Build and audit AlephIR campaign batch 001 as an isolated Lake project.
+"""Build, audit and replay a recorded AlephIR campaign batch under a checked cap.
 
 AuthorityEffect: None.
 
-Reads batch_001_manifest.json (from select_batch.py), copies just those files
-into a throwaway Lake project under /tmp (never under git; large/working data
-stays outside the repo per the campaign rules), builds it, then runs
-`aleph-ir audit` against it. Wraps the build in a cgroup v1 memory cap when
-one is available (this sandbox has no systemd, so `systemd-run` cannot be
-used; record whether the cap was actually enforced in the receipt).
+Modules are built one at a time in dependency order, inside a Linux memory
+cgroup whose limit is read back before anything runs (no cgroup, no run). The
+cap's size syntax and environment variable are AlephIR's own
+(``aleph_ir.infrastructure.memory_cap``), which does not bound a child tree by
+itself. The Lake project stays under /tmp and is reused between runs.
+
+Exit: 0 every candidate was replayed; 2 usage; 3 no enforceable cap;
+4 verification incomplete; 5 replay unavailable.
 """
 from __future__ import annotations
 
+import gzip
+import hashlib
 import json
 import os
 import re
-import resource
-import shutil
 import subprocess
 import sys
 import time
+from pathlib import Path
 
-REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
-HERE = os.path.dirname(__file__)
-WORK = "/tmp/aleph_campaign_batch_001"
-FM_LEAN = os.path.join(REPO, "fm", "lean")
-ALEPH_IR = os.path.join(REPO, "src", "alephir", "target", "release", "aleph-ir")
-EXPORT_IR = os.path.join(FM_LEAN, ".lake", "build", "bin", "aleph-export-ir")
-CGROUP = "/sys/fs/cgroup/memory/aleph_batch"
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[3]
+sys.path.insert(0, str(REPO / "omega_engine" / "alephir"))
+from aleph_ir.infrastructure import memory_cap  # noqa: E402
+
+FM_LEAN = REPO / "fm" / "lean"
+ALEPH_IR = REPO / "src" / "alephir" / "target" / "release" / "aleph-ir"
+EXPORT_IR = FM_LEAN / ".lake" / "build" / "bin" / "aleph-export-ir"
+MODULE_TIMEOUT_S = 900
+COMPILE_ERROR_RE = re.compile(r"^error: \S.*\.lean:\d+:\d+", re.MULTILINE)
+CORE = {"Init", "Std", "Lean", "Lake"}
+
+
+class CapUnavailable(RuntimeError):
+    pass
+
+
+class Cgroup:
+    """One memory cgroup (v2 or v1) holding every build and audit process."""
+
+    def __init__(self, name: str, cap: int) -> None:
+        v2 = Path("/sys/fs/cgroup/cgroup.controllers").is_file()
+        self.path = Path("/sys/fs/cgroup" if v2 else "/sys/fs/cgroup/memory") / name
+        self.limit_file, self.peak_file, self.events_file = (
+            ("memory.max", "memory.peak", "memory.events") if v2 else
+            ("memory.limit_in_bytes", "memory.max_usage_in_bytes", "memory.oom_control"))
+        try:
+            self.path.mkdir(exist_ok=True)
+            (self.path / self.limit_file).write_text(str(cap))
+            self.limit = int((self.path / self.limit_file).read_text())
+            member = subprocess.run(["cat", "/proc/self/cgroup"], preexec_fn=self.join,
+                                    capture_output=True, text=True, check=True).stdout
+            self.oom_kills()
+        except (OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
+            raise CapUnavailable(f"{self.path}: {exc}") from exc
+        if self.limit > cap or f"/{name}" not in member:
+            raise CapUnavailable(f"effective limit {self.limit}, membership {member!r}")
+
+    def join(self) -> None:
+        (self.path / "cgroup.procs").write_text("0")
+
+    def oom_kills(self) -> int:
+        pairs = (line.split() for line in (self.path / self.events_file).read_text().splitlines())
+        return int(dict(pairs)["oom_kill"])
+
+    def reset_peak(self) -> None:
+        try:
+            (self.path / self.peak_file).write_text("0")
+        except OSError:
+            pass  # v2 memory.peak is not resettable on older kernels
+
+    def peak(self) -> int | None:
+        try:
+            return int((self.path / self.peak_file).read_text())
+        except (OSError, ValueError):
+            return None
+
+
+def classify(returncode: int | None, output: str, oom_kills: int) -> str:
+    """``returncode`` None means the time limit ran out. OVER_2GB needs the
+    kernel's own kill count to rise; an exit code or a failed target is not enough."""
+    if returncode is None:
+        return "TIMEOUT"
+    if returncode == 0:
+        return "BUILT"
+    if oom_kills > 0:
+        return "OVER_2GB"
+    if COMPILE_ERROR_RE.search(output):
+        return "COMPILE_ERROR"
+    return "UNKNOWN"
+
+
+def build_order(files: list[dict]) -> list[dict]:
+    by_name = {f["module"]: f for f in files}
+    seen, order = set(), []
+
+    def visit(name: str) -> None:
+        if name in seen or name not in by_name:
+            return
+        seen.add(name)
+        for imp in by_name[name]["imports"]:
+            visit(imp)
+        order.append(by_name[name])
+
+    for name in sorted(by_name):
+        visit(name)
+    return order
+
+
+def build_modules(files: list[dict], run_one) -> dict:
+    """``run_one(module) -> (returncode, output, oom_kills, peak)``."""
+    results: dict[str, dict] = {}
+    for entry in build_order(files):
+        blockers = [imp for imp in entry["imports"] if imp.split(".")[0] not in CORE
+                    and results.get(imp, {}).get("status") != "BUILT"]
+        if blockers:
+            results[entry["module"]] = {"status": "BLOCKED_DEPENDENCY", "blocked_by": blockers}
+            continue
+        returncode, output, oom, peak = run_one(entry["module"])
+        status = classify(returncode, output, oom)
+        results[entry["module"]] = {"status": status, "exit": returncode, "oom_kills": oom,
+                                    "cgroup_peak_bytes": peak}
+        if status != "BUILT":
+            results[entry["module"]]["output_tail"] = output[-2000:]
+    return results
 
 
 def module_rel_path(module: str) -> str:
-    """Module names may contain «...»-quoted components holding literal dots
-    (e.g. `Aleph.Core.«1.2.AlephIR»`); split only on top-level dots."""
-    parts, buf, depth = [], [], 0
-    for ch in module:
-        if ch == "\u00ab":
-            depth += 1
-            continue
-        if ch == "\u00bb":
-            depth -= 1
-            continue
-        if ch == "." and depth == 0:
-            parts.append("".join(buf))
-            buf = []
-            continue
-        buf.append(ch)
-    parts.append("".join(buf))
-    return os.path.join(*parts) + ".lean"
+    """Split on dots outside «...»."""
+    parts = re.findall(r"«([^»]*)»|([^.«»]+)", module)
+    return os.path.join(*[quoted or plain for quoted, plain in parts]) + ".lean"
 
 
-def failed_targets(stdout: str) -> list[str]:
-    lines = stdout.splitlines()
-    for i, line in enumerate(lines):
-        if line.strip() == "Some required targets logged failures:":
-            return [m.group(1) for m in (re.match(r"-\s*(.+)$", x.strip()) for x in lines[i + 1:]) if m]
-    return []
-
-
-def write_lakefile(roots: list[str]) -> None:
-    lines = [
-        'name = "CampaignBatch001"',
-        'defaultTargets = ["CampaignBatch001"]',
-        "",
-        "[[lean_lib]]",
-        'name = "CampaignBatch001"',
-        'srcDir = "."',
-        "roots = [",
-    ]
-    lines += [f'  "{m}",' for m in roots]
-    lines += ["]", ""]
-    with open(os.path.join(WORK, "lakefile.toml"), "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
-
-
-def main() -> int:
-    manifest = json.load(open(os.path.join(HERE, "batch_001_manifest.json"), encoding="utf-8"))
-    files = manifest["files"]
-
-    shutil.rmtree(WORK, ignore_errors=True)
-    os.makedirs(WORK, exist_ok=True)
+def prepare_project(files: list[dict], work: Path) -> dict[str, str]:
+    """Copy sources (only when changed, so Lake can reuse artifacts); return hashes."""
+    hashes = {}
     for entry in files:
-        src = os.path.join(FM_LEAN, entry["path"])
-        dst = os.path.join(WORK, module_rel_path(entry["module"]))
-        os.makedirs(os.path.dirname(dst), exist_ok=True)
-        shutil.copyfile(src, dst)
+        data = (FM_LEAN / entry["path"]).read_bytes()
+        hashes[entry["path"]] = hashlib.sha256(data).hexdigest()
+        target = work / module_rel_path(entry["module"])
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if not target.is_file() or target.read_bytes() != data:
+            target.write_bytes(data)
+    (work / "lean-toolchain").write_text("leanprover/lean4:v4.35.0\n", encoding="utf-8")
+    roots = "".join(f'  "{f["module"]}",\n' for f in files)
+    (work / "lakefile.toml").write_text(
+        'name = "CampaignBatch"\ndefaultTargets = ["CampaignBatch"]\n\n[[lean_lib]]\n'
+        f'name = "CampaignBatch"\nsrcDir = "."\nroots = [\n{roots}]\n', encoding="utf-8")
+    return hashes
 
-    with open(os.path.join(WORK, "lean-toolchain"), "w", encoding="utf-8") as fh:
-        fh.write("leanprover/lean4:v4.35.0\n")
-    all_modules = [f["module"] for f in files]
-    write_lakefile(all_modules)
 
-    cgroup_active = False
-    if os.path.isdir(CGROUP):
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def keep(source: Path, target: Path) -> dict:
+    data = source.read_bytes()
+    target.write_bytes(gzip.compress(data, mtime=0))
+    return {"file": target.name, "sha256_uncompressed": hashlib.sha256(data).hexdigest()}
+
+
+def verification(candidates: list[dict], rows: list[dict]) -> dict:
+    """Account for every candidate. A row counts as checked only if Lean saw it."""
+    by_id = {r.get("request_id"): r for r in rows}
+    outcomes, unchecked = [], []
+    for c in candidates:
+        row = by_id.get(c["request_id"])
+        checked = bool(row) and not row.get("invalid_candidate") and bool(row.get("attempts"))
+        outcomes.append({"request_id": c["request_id"], "left": c["left"], "right": c["right"],
+                         "class": row["class"] if row else "no-row", "checked": checked,
+                         "edge_promoted": bool(row and row.get("edge_promoted"))})
+        if not checked:
+            unchecked.append(c["request_id"])
+    classes: dict[str, int] = {}
+    for o in outcomes:
+        classes[o["class"]] = classes.get(o["class"], 0) + 1
+    return {"status": "complete" if candidates and not unchecked else "incomplete",
+            "candidates": len(candidates), "checked": len(candidates) - len(unchecked),
+            "promoted": sum(o["edge_promoted"] for o in outcomes), "classes": classes,
+            "outcomes": outcomes}
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) != 1:
+        print("usage: build_batch.py <batch id>")
+        return 2
+    batch_id = argv[0]
+    manifest_path = HERE / f"batch_{batch_id}_manifest.json"
+    files = json.loads(manifest_path.read_text(encoding="utf-8"))["files"]
+    cap = memory_cap.parse_size(os.environ.get(memory_cap.ENV_VAR) or "2G")
+    if cap is None or cap > memory_cap.DEFAULT_MAX_MEMORY_BYTES:
+        print("the campaign cap is at most 2G")
+        return 2
+    try:
+        group = Cgroup("aleph_campaign", cap)
+    except CapUnavailable as exc:
+        print(f"refused: no enforceable memory cap ({exc})")
+        return 3
+
+    work = Path(f"/tmp/aleph_campaign_batch_{batch_id}")
+    hashes = prepare_project(files, work)
+    env = dict(os.environ, PATH=os.path.expanduser("~/.elan/bin") + ":" + os.environ["PATH"])
+    env[memory_cap.ENV_VAR] = f"{cap >> 10}K"
+
+    def capped(cmd: list[str], timeout: int):
+        before = group.oom_kills()
+        group.reset_peak()
         try:
-            with open(os.path.join(CGROUP, "tasks"), "w", encoding="utf-8") as fh:
-                fh.write(str(os.getpid()))
-            with open(os.path.join(CGROUP, "memory.max_usage_in_bytes"), "w", encoding="utf-8") as fh:
-                fh.write("0")
-            cgroup_active = True
-        except OSError:
-            cgroup_active = False
+            res = subprocess.run(cmd, cwd=work, env=env, preexec_fn=group.join, timeout=timeout,
+                                 capture_output=True, text=True, check=False)
+            code, out = res.returncode, res.stdout + res.stderr
+        except subprocess.TimeoutExpired:
+            code, out = None, ""
+        return code, out, group.oom_kills() - before, group.peak()
 
-    def cgroup_peak_bytes():
-        if not cgroup_active:
-            return None
-        try:
-            return int(open(os.path.join(CGROUP, "memory.max_usage_in_bytes"), encoding="utf-8").read().strip())
-        except OSError:
-            return None
+    modules = build_modules(files, lambda m: capped(["lake", "build", "+" + m], MODULE_TIMEOUT_S))
+    built = sum(r["status"] == "BUILT" for r in modules.values())
 
-    receipt: dict = {
-        "batch_id": "campaign-001",
-        "files_taken": len(files),
-        "seed_files": manifest["seed_count"],
-        "theorems_by_source_scan": manifest["theorems"],
-        "memory_cap_requested_bytes": 2 * 1024 ** 3,
-        "memory_cap_enforced_by_os": cgroup_active,
-        "memory_cap_mechanism": "cgroup-v1 (no systemd in this sandbox; systemd-run unavailable)",
-        "steps": {},
+    out_dir = work / f"audit-{int(time.time())}"
+    code, output, oom, peak = capped(
+        [str(ALEPH_IR), "audit", "--out", str(out_dir), "--project", str(work),
+         "--olean-root", str(work / ".lake" / "build" / "lib" / "lean"),
+         "--exporter", str(EXPORT_IR), "--jobs", "1", "--verify-top", "50"], 3600)
+
+    receipt = {
+        "batch_id": batch_id,
+        "kind": "repair-run",
+        "memory_cap": {"limit_bytes": group.limit, "cgroup": str(group.path)},
+        "build": {"status": "complete" if built == len(files) else "partial" if built else "failed",
+                  "built": built, "files": len(files), "modules": modules},
+        "export": {"status": "failed", "exit": code, "oom_kills": oom, "cgroup_peak_bytes": peak},
+        "replay": {"status": "not-run"},
+        "verification": {"status": "incomplete"},
+        "binding": {
+            "git_head": subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO, check=True,
+                                       capture_output=True, text=True).stdout.strip(),
+            "manifest_sha256": sha256(manifest_path),
+            "source_sha256": hashes,
+            "lean_version": subprocess.run(["lean", "--version"], cwd=work, env=env, check=True,
+                                           capture_output=True, text=True).stdout.strip(),
+            "sha256": {str(p.relative_to(REPO)): sha256(p) for p in [
+                Path(__file__).resolve(), ALEPH_IR, EXPORT_IR,
+                *(REPO / "omega_engine/alephir/aleph_ir/infrastructure" / n for n in
+                  ("verify_common.py", "verify_replay.py", "verify_names.py"))]},
+        },
     }
 
-    def run(name: str, cmd: list[str], cwd: str | None = None, timeout: int = 1800,
-            env: dict | None = None) -> subprocess.CompletedProcess:
-        start = time.monotonic()
-        res = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout, check=False, env=env)
-        elapsed = time.monotonic() - start
-        receipt["steps"][name] = {
-            "command": cmd,
-            "exit": res.returncode,
-            "seconds": round(elapsed, 2),
-            "stdout_tail": res.stdout[-4000:],
-            "stderr_tail": res.stderr[-4000:],
-        }
-        return res
+    audit_path = out_dir / "audit.json"
+    if code == 0 and audit_path.is_file():
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        evidence = HERE / "repair"
+        evidence.mkdir(exist_ok=True)
+        receipt["export"].update(status="ran", declarations=audit.get("declarations"),
+                                 clusters_total=audit.get("clusters_total"),
+                                 corpus_whole=audit.get("corpus_whole"))
+        receipt["evidence"] = [keep(audit_path, evidence / "audit.json.gz")]
+        replay = str(audit.get("replay", {}).get("status", ""))
+        receipt["replay"] = {"status": "ran" if replay == "ran" else "unavailable", "detail": replay[-2000:]}
+        candidates_path = out_dir / "replay" / "candidates.json"
+        rows_path = out_dir / "replay" / "rows.json"
+        if replay == "ran" and rows_path.is_file():
+            receipt["evidence"] += [keep(candidates_path, evidence / "candidates.json.gz"),
+                                    keep(rows_path, evidence / "rows.json.gz")]
+            receipt["verification"] = verification(
+                json.loads(candidates_path.read_text(encoding="utf-8")),
+                json.loads(rows_path.read_text(encoding="utf-8")))
+    else:
+        receipt["export"]["output_tail"] = output[-2000:]
 
-    elan_bin = os.path.expanduser("~/.elan/bin")
-    env = dict(os.environ)
-    env["PATH"] = elan_bin + ":" + env.get("PATH", "")
-
-    # This lake build has no --jobs flag; pin to one CPU so its internal
-    # scheduler (which sizes itself from sched_getaffinity) runs one lean
-    # process at a time, per the campaign's "one heavy process" rule. A file
-    # whose build alone still exceeds the cap gets OOM-killed (exit 137 from
-    # the cgroup); the campaign rule is to park it (OVER_2GB) and continue,
-    # not to fail the whole batch, so retry without each parked root in turn.
-    over_2gb: list[str] = []
-    live_roots = list(all_modules)
-    attempts = []
-    for _attempt in range(len(all_modules) + 1):
-        if cgroup_active:
-            with open(os.path.join(CGROUP, "memory.max_usage_in_bytes"), "w", encoding="utf-8") as fh:
-                fh.write("0")
-        build = subprocess.run(["taskset", "-c", "0", "lake", "build"], cwd=WORK, capture_output=True,
-                                text=True, env=env, timeout=1800)
-        peak = cgroup_peak_bytes()
-        attempts.append({"exit": build.returncode, "roots_remaining": len(live_roots), "cgroup_peak_bytes": peak})
-        if build.returncode == 0:
-            break
-        failing = failed_targets(build.stdout)
-        newly_over = [t for t in failing if t in live_roots]
-        if not newly_over:
-            break  # a real (non-memory) failure with no parkable root; stop retrying
-        over_2gb.extend(newly_over)
-        live_roots = [m for m in live_roots if m not in newly_over]
-        write_lakefile(live_roots)
-
-    rself = resource.getrusage(resource.RUSAGE_CHILDREN)
-    receipt["steps"]["lake_build"] = {
-        "command": ["lake", "build"],
-        "attempts": attempts,
-        "final_exit": build.returncode,
-        "stdout_tail": build.stdout[-6000:],
-        "stderr_tail": build.stderr[-4000:],
-        "peak_rss_kb_children": rself.ru_maxrss,
-        "over_2gb_parked": over_2gb,
-        "built_root_count": len(live_roots),
-    }
-    if build.returncode != 0:
-        json.dump(receipt, open(os.path.join(HERE, "batch_001_receipt.json"), "w"), indent=2)
-        print("lake build FAILED (non-memory); see batch_001_receipt.json")
-        return build.returncode
-
-    if cgroup_active:
-        try:
-            with open(os.path.join(CGROUP, "memory.max_usage_in_bytes"), "w", encoding="utf-8") as fh:
-                fh.write("0")
-        except OSError:
-            pass
-    out_dir = os.path.join(WORK, "audit")
-    audit_res = run(
-        "aleph_ir_audit",
-        [
-            "taskset", "-c", "0", ALEPH_IR, "audit",
-            "--out", out_dir,
-            "--project", WORK,
-            "--olean-root", os.path.join(WORK, ".lake", "build", "lib", "lean"),
-            "--exporter", EXPORT_IR,
-            "--jobs", "1",
-            "--verify-top", "50",
-        ],
-        cwd=WORK,
-        timeout=1800,
-        env=env,
-    )
-    rself = resource.getrusage(resource.RUSAGE_CHILDREN)
-    receipt["steps"]["aleph_ir_audit"]["peak_rss_kb_children"] = rself.ru_maxrss
-    receipt["steps"]["aleph_ir_audit"]["cgroup_peak_bytes"] = cgroup_peak_bytes()
-
-    if audit_res.returncode == 0:
-        try:
-            audit_json = json.load(open(os.path.join(out_dir, "audit.json"), encoding="utf-8"))
-            receipt["audit_summary"] = {
-                "corpus_whole": audit_json.get("corpus_whole"),
-                "clusters": len(audit_json.get("clusters", [])),
-                "removable_duplicates": len(audit_json.get("trim", {}).get("removable_duplicates", [])),
-                "flagged_axioms": len(audit_json.get("axiom_census", {}).get("flagged", [])),
-                "replay_status": audit_json.get("replay", {}).get("status"),
-            }
-        except (OSError, json.JSONDecodeError) as exc:
-            receipt["audit_summary_error"] = str(exc)
-
-    json.dump(receipt, open(os.path.join(HERE, "batch_001_receipt.json"), "w"), indent=2)
-    print(f"audit exit {audit_res.returncode}; receipt at {os.path.join(HERE, 'batch_001_receipt.json')}")
-    return audit_res.returncode
+    (HERE / f"batch_{batch_id}_repair_receipt.json").write_text(
+        json.dumps(receipt, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    summary = {k: receipt["build"][k] for k in ("status", "built", "files")}
+    print(json.dumps({"build": summary, "export": receipt["export"]["status"],
+                      "replay": receipt["replay"]["status"],
+                      "verification": {k: v for k, v in receipt["verification"].items() if k != "outcomes"},
+                      "not_built": {m: r["status"] for m, r in modules.items() if r["status"] != "BUILT"}},
+                     indent=2, ensure_ascii=False))
+    if receipt["replay"]["status"] != "ran":
+        return 5
+    return 0 if receipt["verification"]["status"] == "complete" else 4
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

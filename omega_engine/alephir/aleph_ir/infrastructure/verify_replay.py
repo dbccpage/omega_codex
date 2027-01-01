@@ -943,16 +943,55 @@ def _recover_chunk(pairs, env, workdir, state):
     return result
 
 
+def _split_invalid(pairs):
+    """(valid pairs, their positions, {position: unresolved row})."""
+    valid, positions, refused = [], [], {}
+    for index, raw in enumerate(pairs):
+        try:
+            pair = raw if isinstance(raw, CandidatePair) \
+                else CandidatePair.from_dict(raw)
+            _validate_pair(pair)
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            get = raw.get if isinstance(raw, dict) \
+                else lambda key: getattr(raw, key, None)
+            shown = CandidatePair(left=str(get("left")), right=str(get("right")),
+                                  request_id=get("request_id"))
+            row = _unresolved_failure_rows(
+                [shown], note=f"invalid candidate: {exc}",
+                toolchain="", env_digest="")[0]
+            row["invalid_candidate"] = True
+            refused[index] = row
+        else:
+            valid.append(pair)
+            positions.append(index)
+    return valid, positions, refused
+
+
 def verify_pairs(pairs, env=None, out_path=None, *, batch_size=None,
-                 recovery_budget=8):
+                 recovery_budget=8, isolate_invalid=False):
     """Replay pairs in bounded batches and keep successful siblings.
 
     One successful chunk still writes ``Trial.lean`` and ``Checked.lean``
     in ``env.workdir``. Splits and extra batches use their own directories.
     ``recovery_budget`` is the number of replay calls. Budget exhaustion
     leaves the remaining pairs unresolved.
+
+    With ``isolate_invalid`` a malformed candidate becomes its own unresolved
+    row, in place, and the rest are still checked; without it, it raises.
     """
     env = env or LeanEnv()
+    if isolate_invalid:
+        pairs = list(pairs)
+        valid, positions, refused = _split_invalid(pairs)
+        if refused:
+            result = verify_pairs(valid, env=env, batch_size=batch_size,
+                                  recovery_budget=recovery_budget)
+            checked = dict(zip(positions, result.rows))
+            result.rows = [refused.get(i) or checked[i]
+                           for i in range(len(pairs))]
+            if out_path is not None:
+                Path(out_path).write_text(result.to_json())
+            return result
     pairs = [p if isinstance(p, CandidatePair) else CandidatePair.from_dict(p)
              for p in pairs]
     for pair in pairs:
@@ -1028,7 +1067,8 @@ def main(argv=None):
                   lean_path=tuple(args.lean_path), workdir=args.workdir)
     result = verify_pairs(pairs, env=env, out_path=args.out,
                           batch_size=args.batch_size,
-                          recovery_budget=args.recovery_budget)
+                          recovery_budget=args.recovery_budget,
+                          isolate_invalid=True)
     if args.env_manifest_out:
         Path(args.env_manifest_out).write_text(
             json.dumps(result.env_manifest, indent=2, ensure_ascii=False)
