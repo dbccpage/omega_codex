@@ -22,6 +22,8 @@ Test matrix:
 
 from __future__ import annotations
 
+from dataclasses import FrozenInstanceError
+
 import pytest
 from cochain_presentation import (
     ExactnessCertificate,
@@ -184,7 +186,7 @@ class TestE05VerificationBoundaryTamper:
     def test_post_construction_float_mutation(self) -> None:
         """Mutating certificate witness to Float after construction must cause verify()=False.
 
-        ExactnessCertificate is not frozen, so fields can be mutated.
+        ExactnessCertificate is frozen; forcing a field past that still must not verify.
         The verify() method must re-check types on every call.
         """
         honest_cert = ExactnessCertificate(
@@ -197,7 +199,9 @@ class TestE05VerificationBoundaryTamper:
         )
         assert honest_cert.verify() is True, "Honest certificate must verify"
 
-        honest_cert.witness = Matrix([[Float(5, 15)]])
+        with pytest.raises(FrozenInstanceError):
+            honest_cert.witness = Matrix([[Float(5, 15)]])
+        object.__setattr__(honest_cert, "witness", Matrix([[Float(5, 15)]]))
         assert honest_cert.verify() is False, (
             "Post-mutation Float witness must be rejected at re-verification"
         )

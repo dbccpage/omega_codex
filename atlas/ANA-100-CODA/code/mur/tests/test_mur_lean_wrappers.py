@@ -4,10 +4,10 @@ from __future__ import annotations
 
 from pathlib import Path
 
-LEAN = Path(__file__).resolve().parents[2] / "lean4"
+LEAN = Path(__file__).resolve().parents[3] / "lean4" / "Coda" / "Mur"
 SOUNDNESS = LEAN / "L03P01T06Soundness.lean"
 WRAPPER = LEAN / "Core.lean"
-LAKE = LEAN / "lakefile.lean"
+LAKE = LEAN.parents[1] / "lakefile.toml"
 L02 = LEAN / "L02TerminalNonBypass.lean"
 
 

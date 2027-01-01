@@ -538,14 +538,15 @@ def test_b3_classifier_and_residual_outcome_validation_invariants() -> None:
 
 def test_release_contract_and_forbidden_stale_tokens() -> None:
     """Verify release contract hygiene: canonical title present and forbidden tokens absent."""
-    pkg_dir = Path(__file__).resolve().parents[2]
+    pkg_dir = Path(__file__).resolve().parents[3]
+    lean_dir = pkg_dir / "lean4" / "Coda" / "A"
 
     # Assert obsolete declared axiom file is gone
-    old_axiom_file = pkg_dir / "lean4" / "coda_a_t03_declared_anomalon_axiom.lean"
+    old_axiom_file = lean_dir / "coda_a_t03_declared_anomalon_axiom.lean"
     assert not old_axiom_file.exists(), "coda_a_t03_declared_anomalon_axiom.lean must not exist"
 
     # Assert new toy witness file is present
-    toy_witness_file = pkg_dir / "lean4" / "T03ToyAnomalonWitness.lean"
+    toy_witness_file = lean_dir / "T03ToyAnomalonWitness.lean"
     assert toy_witness_file.is_file()
 
     # Check ledger content

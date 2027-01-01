@@ -70,6 +70,22 @@ def _is_exact_rational_scalar(val: Any) -> bool:
     return False
 
 
+def _assert_exact_certificate_fields(*matrices_and_scalars: Any) -> None:
+    """Reject any float/Float/bool entry in certificate fields before arithmetic.
+
+    This closes the independent verification boundary against precision-loss
+    forgery: a Float(2**60, 15) witness can round away sub-unit differences,
+    causing verify() to accept a mathematically false claim.
+    """
+    for item in matrices_and_scalars:
+        if item is None:
+            continue
+        if isinstance(item, MatrixBase):
+            exact_matrix_from_matrix(item)
+        else:
+            _as_exact_rational(item)
+
+
 @dataclass(frozen=True)
 class ExactnessCertificate:
     """Exact membership or non-membership witness for omega in im(d0)."""
