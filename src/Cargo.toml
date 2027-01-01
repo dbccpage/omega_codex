@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "omega_engine_v0",
+    "omega_engine_v0_runtime",
+    "omega_engine_v0_runtime/crates/omega_operad_theory",
+    "omega_engine_v0_runtime/crates/omega_operad_canon",
+]
+
+# Inherited by the restored archive crates (omega_operad_theory,
+# omega_operad_canon, ...), which use version.workspace / license.workspace.
+# Values are the archive pins from omega_engine/crates_rs at b25aee137:
+# version 0.1.0, license PolyForm-Noncommercial-1.0.0. The two v0 crates
+# declare their own version and Apache-2.0 license and do not inherit these.
+[workspace.package]
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
