@@ -248,6 +248,7 @@ I have not solved the ADM constraint-ideal problem or compiled the new Lean file
 
 That is exactly the possibility you have been insisting we investigate.
 
+opus:
 When the quantum obstruction is only presentation
 Jan 1, 2027 · @ooutwire
 Answer. With finitely many independent constraints, the ordering obstruction is always a matter of presentation. One formula removes it, and states move between presentations by a fixed rule. With infinitely many, the cancellation behind that formula can fail. In one space dimension the failure is a finite number, and removing it forces exactly 26 matter fields. Whether it can be removed for gravity in three dimensions is UNRESOLVED.
