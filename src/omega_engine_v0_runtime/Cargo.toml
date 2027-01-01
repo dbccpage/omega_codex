@@ -1,5 +1,3 @@
-[workspace]
-
 [package]
 name = "omega_engine_v0_runtime"
 version = "0.1.0"
