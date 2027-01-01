@@ -3,12 +3,6 @@
 version = 4
 
 [[package]]
-name = "adler2"
-version = "2.0.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
-
-[[package]]
 name = "aho-corasick"
 version = "1.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -319,15 +313,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "crc32fast"
-version = "1.5.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "01a7799fd6b852db0e61728dde9a204c423b44d689dbd432522543614b490e78"
-dependencies = [
- "cfg-if",
-]
-
-[[package]]
 name = "crossbeam-deque"
 version = "0.8.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -502,17 +487,6 @@ name = "find-msvc-tools"
 version = "0.1.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3e0f1c7c3a72c66fd80abe965175f7523475c0489a87d3ff9d6e8c87d87a9d2d"
-
-[[package]]
-name = "flate2"
-version = "1.1.10"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6e634e2e0ebac1ee034020da1ca582e17ffe4e0f5e985823721e168928136dcb"
-dependencies = [
- "crc32fast",
- "miniz_oxide",
- "zlib-rs",
-]
 
 [[package]]
 name = "fnv"
@@ -1009,16 +983,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
-name = "miniz_oxide"
-version = "0.9.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c"
-dependencies = [
- "adler2",
- "simd-adler32",
-]
-
-[[package]]
 name = "mio"
 version = "1.2.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1162,13 +1126,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "omega_biology"
-version = "0.1.0"
-dependencies = [
- "omega_chemistry",
-]
-
-[[package]]
 name = "omega_category_theory"
 version = "0.1.0"
 dependencies = [
@@ -1197,14 +1154,6 @@ dependencies = [
  "sha2 0.10.9",
  "syn 2.0.119",
  "thiserror 2.0.20",
-]
-
-[[package]]
-name = "omega_chemistry"
-version = "0.1.0"
-dependencies = [
- "nalgebra",
- "omega_homology",
 ]
 
 [[package]]
@@ -1255,10 +1204,6 @@ dependencies = [
  "syn 2.0.119",
  "thiserror 2.0.20",
 ]
-
-[[package]]
-name = "omega_economics"
-version = "0.1.0"
 
 [[package]]
 name = "omega_engine_tests"
@@ -1540,10 +1485,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "omega_machine_learning"
-version = "0.1.0"
-
-[[package]]
 name = "omega_mcp_client"
 version = "0.1.0"
 dependencies = [
@@ -1566,40 +1507,6 @@ dependencies = [
  "omega_types",
  "serde",
  "serde_json",
-]
-
-[[package]]
-name = "omega_mub"
-version = "0.1.0"
-dependencies = [
- "flate2",
- "linear_algebra",
- "nalgebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "omega_certifiers",
- "omega_contracts",
- "omega_functional",
- "omega_homotopy_type_theory",
- "omega_kernel",
- "omega_number_theory",
- "omega_pipelines",
- "omega_policy",
- "omega_quantum_physics",
- "omega_solvers",
- "omega_state",
- "omega_symbol_game_runtime",
- "omega_types",
- "omega_wdp",
- "proc-macro2",
- "pyo3",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "syn 2.0.119",
- "thiserror 2.0.20",
 ]
 
 [[package]]
@@ -2702,12 +2609,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "simd-adler32"
-version = "0.3.10"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea"
-
-[[package]]
 name = "slab"
 version = "0.4.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3365,12 +3266,6 @@ dependencies = [
  "quote",
  "syn 3.0.5",
 ]
-
-[[package]]
-name = "zlib-rs"
-version = "0.6.8"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112"
 
 [[package]]
 name = "zmij"
