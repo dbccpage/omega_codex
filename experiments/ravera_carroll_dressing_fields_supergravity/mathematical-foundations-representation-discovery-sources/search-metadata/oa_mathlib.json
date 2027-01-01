@@ -1,0 +1,66 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1145/3372885.3373824",
+    "title": "The lean mathematical library",
+    "abstract": "This paper describes mathlib, a community-driven effort to build a unified library of mathematics formalized in the Lean proof assistant. Among proof assistant libraries, it is distinguished by its dependently typed foundations, focus on classical mathematics, extensive hierarchy of structures, use of large- and small-scale automation, and distributed organization. We explain the architecture and design decisions of the library and the social organization that has led to its development.",
+    "publicationDate": "2020-01-20",
+    "citations": 2762
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2510.04070",
+    "title": "Markov kernels in Mathlib's probability library",
+    "abstract": "The probability folder of Mathlib, Lean's mathematical library, makes a heavy use of Markov kernels. We present their definition and properties and describe the formalization of the disintegration theorem for Markov kernels. That theorem is used to define conditional probability distributions of random variables as well as posterior distributions. We then explain how Markov kernels are used in a more unusual way to get a common definition of independence and conditional independence and, following the same principles, to define sub-Gaussian random variables. Finally, we also discuss the role of kernels in our formalization of entropy and Kullback-Leibler divergence.",
+    "publicationDate": "2025-10-05",
+    "citations": 7
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2604.24797",
+    "title": "The Network Structure of Mathlib",
+    "abstract": "The ongoing development of Lean 4's Mathlib has produced a macroscopic structural complexity that interweaves logical, mathematical, and infrastructural dependencies. We present a network analysis of this library, extracting its dependency structure into a multilayer graph of 308,129 declarations, 8.4 million edges, and 7,563 modules. By introducing graph decompositions that isolate explicit edges from those synthesized by the compiler or driven by proofs, we quantify the structural properties of formalized mathematics. Our analysis reveals three findings. First, taxonomies designed by humans diverge from logical structures, exhibiting a 50.9% coupling across namespaces. Second, developers utilize a median of 1.6% of the imported scope. Third, formalization compresses semantic hierarchies, with network centrality capturing language infrastructure rather than mathematical relevance.",
+    "publicationDate": "2026-04-26",
+    "citations": 29
+  },
+  {
+    "source": "openalex",
+    "id": "10.5281/zenodo.20710920",
+    "title": "The Axiom Profile of Mathlib",
+    "abstract": "Every theorem in a proof library rests on a measurable set of axioms, and a library’s distribution of those sets — its axiom profile — is a fact about the mathematics, not an opinion about it. This paper measures the profile of the entire Mathlib library: 707,053 declarations at a pinned commit, each declaration’s transitive axiom closure computed from a content-addressed archive of the elaborated terms, certified against the Lean kernel by full replay. The findings: 25.09% of Mathlib (177,395 declarations) depends on no axioms at all; only 23 distinct axiom profiles occur in the whole corpus, and 99.96% of declarations lie on the Boolean cube over three axioms — propositional extensionality, quotient soundness, and choice; the library contains zero incomplete proofs. Choice reaches half the corpus (50.84%), but its entry structure is extraordinarily narrow: every choice-dependent declaration reaches the axiom through a frontier of just 206 declarations that use it directly, and a structural counterfactual over the dependency graph shows 55.4% of all choice-dependence flowing through three generic classical-instance gateways jointly. The measurement separates two things the per-declaration view conflates: mathematics that needs choice, and mathematics that inherits choice from shared infrastructure. Every figure is recomputable from the query outputs deposited with this paper.",
+    "publicationDate": "2026-06-16",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2101.00127",
+    "title": "Formalizing Hall's Marriage Theorem in Lean",
+    "abstract": "We formalize Hall's Marriage Theorem in the Lean theorem prover for inclusion in mathlib, which is a community-driven effort to build a unified mathematics library for Lean. One goal of the mathlib project is to contain all of the topics of a complete undergraduate mathematics education. We provide three presentations of the main theorem statement: in terms of indexed families of finite sets, of relations on types, and of matchings in bipartite graphs. We also formalize a version of Kőnig's lemma (in terms of inverse limits) to boost the theorem to the case of countably infinite index sets. We give a description of the design of the recent mathlib library for simple graphs, and we also give a necessary and sufficient condition for a simple graph to carry a function.",
+    "publicationDate": "2021-01-01",
+    "citations": 13
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s10817-023-09668-0",
+    "title": "Engel’s Theorem in Mathlib",
+    "abstract": "We discuss the theory of Lie algebras in Lean’s Mathlib library. Using nilpotency as the theme, we outline a computer formalisation of Engel’s theorem and an application to root space theory. We emphasise that all arguments work with coefficients in any commutative ring.",
+    "publicationDate": "2023-05-13",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3779031.3779102",
+    "title": "Higher Order Differential Calculus in Mathlib",
+    "abstract": "We report on the higher-order differential calculus library developed inside the Lean mathematical library Mathlib. To support a broad range of applications, we depart in several ways from standard textbook definitions: we allow arbitrary fields of scalars, we work with functions defined on domains rather than full spaces, and we integrate analytic functions in the broader scale of smooth functions. These generalizations introduce significant challenges, which we address from both the mathematical and the formalization perspectives.",
+    "publicationDate": "2026-01-08",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-030-53518-6_16",
+    "title": "Maintaining a Library of Formal Mathematics",
+    "abstract": "",
+    "publicationDate": "2020-07-17",
+    "citations": 50
+  }
+]

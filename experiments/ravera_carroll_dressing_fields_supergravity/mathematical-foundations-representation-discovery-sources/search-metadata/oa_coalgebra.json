@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1016/s0304-3975(00)00056-6",
+    "title": "Universal coalgebra: a theory of systems",
+    "abstract": "",
+    "publicationDate": "2000-10-01",
+    "citations": 1617
+  },
+  {
+    "source": "openalex",
+    "id": "W2118219143",
+    "title": "A calculus of transition systems (towards universal coalgebra)",
+    "abstract": "By representing transition systems as coalgebras, the three main ingredients of their theory: coalgebra, homomorphism, and bisimulation, can be seen to be in a precise correspondence to the basic notions of universal algebra: \\Sigma-algebra, homomorphism, and substitutive relation (or congruence). In this paper, some standard results from universal algebra (such as the three isomorphism theorems and facts on the lattices of subalgebras and congruences) are reformulated (using the afore mentioned correspondence) and proved for transition systems. AMS Subject Classification (1991): 68Q10, 68Q55 CR Subject Classification (1991): D.3.1, F.1.2, F.3.2 Keywords & Phrases: Transition system, bisimulation, universal coalgebra, universal algebra, congruence, homomorphism. Note: This paper will appear in `Modal Logic and Process Algebra', edited by Ponse, De Rijke and Venema [PRV95]. 2 Table of Contents 1 Introduction : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : ...",
+    "publicationDate": "1995-01-31",
+    "citations": 45
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/s1571-0661(04)80499-7",
+    "title": "Towards Weak Bisimulation For Coalgebras",
+    "abstract": "This paper contains a novel approach to observational equivalence for coalgebras. We describe how to define weak homomorphisms, weak bisimulation, and investigate the connection between them as well as the relation to the known theory of bisimulation for coalgebras. The ultimate result of the paper is the correctness-proof for a weak coinduction proof principle.",
+    "publicationDate": "2002-11-01",
+    "citations": 26
+  },
+  {
+    "source": "openalex",
+    "id": "10.1093/logcom/exy001",
+    "title": "Bisimulations for coalgebras on Stone spaces",
+    "abstract": "We introduce and study bisimulations for coalgebras on Stone spaces (Kupke et al., 2004, Theoretical Computer Science, 327, 109–134), motivated by previous work on ultrafilter extensions for coalgebras (Kupke et al., 2005, Algebra and Coalgebra in Computer Science, 263–277), bisimulations for the Vietoris functor (Bezhanishvili et al., 2010, Journal of Logic and Computation, 20, 1017–1040) and building on an idea of Gorín and Schröder (2013, Algebra and Coalgebra in Computer Science, 8089, 253–266). We provide a condition under which our notion of bisimulation gives a sound and complete proof method for behavioural equivalence, and show that it generalizes Vietoris bisimulations. Our main technical result proves that the topological closure of any bisimulation between Stone coalgebras in our sense is still a bisimulation. This answers a question raised in Bezhanishvili et al. (2010, Journal of Logic and Computation, 20, 1017–1040), and also leads to a simpler proof of the main theorem in that paper, that the topological closure of a Kripke bisimulation is a Vietoris bisimulation. As a second application of our general bisimulation concept, we study neighbourhood bisimulations on descriptive frames for monotone modal logic as they were introduced in Hansen et al. (2009, Logical Methods in Computer Science, 5, 1–38). From our general results we derive that these are sound and complete for behavioural equivalence and that the topological closure of a neighbourhood bisimulation is still a neighbourhood bisimulation, in analogy with the main result in Bezhanishvili et al. (2010, Journal of Logic and Computation, 20, 1017–1040). Finally, we apply our result to bisimulations for Stone companions of set functors as defined in Kupke et al. (2004, Theoretical Computer Science, 327, 109–134).",
+    "publicationDate": "2018-02-22",
+    "citations": 8
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-642-33475-7_7",
+    "title": "Weak Bisimulations for Coalgebras over Ordered Functors",
+    "abstract": "",
+    "publicationDate": "2012-01-01",
+    "citations": 6
+  },
+  {
+    "source": "openalex",
+    "id": "10.1051/ita:2001110",
+    "title": "Coalgebras for Binary Methods: Properties of Bisimulations and Invariants",
+    "abstract": "Coalgebras for endofunctors can be used to model classes of object-oriented languages. However, binary methods do not fit directly into this approach. This paper proposes an extension of the coalgebraic framework, namely the use of extended polynomial functors . This extension allows the incorporation of binary methods into coalgebraic class specifications. The paper also discusses how to define bisimulation and invariants for coalgebras of extended polynomial functors and proves many standard results.",
+    "publicationDate": "2001-01-01",
+    "citations": 8
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.entcs.2004.06.050",
+    "title": "Weak Bisimulation for Action-Type Coalgebras",
+    "abstract": "We propose a coalgebraic definition of weak bisimulation for a class of coalgebras obtained from bifunctors over the category Set. Weak bisimilarity for a system is obtained as strong bisimilarity of a transformed system. The transformation consists of two steps: First, the behaviour on actions is expanded to behaviour on finite words. Second, the behaviour on finite words is taken modulo the hiding of invisible actions, yielding behaviour on equivalence classes of words closed under silent steps. The coalgebraic definition is justified by two correspondence results, one for the classical notion of weak bisimulation of Milner and another for the notion of weak bisimulation for generative probabilistic transition systems as advocated by Baier and Hermanns.",
+    "publicationDate": "2005-03-01",
+    "citations": 14
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.concur.2018.37",
+    "title": "(Metric) Bisimulation Games and Real-Valued Modal Logics for Coalgebras",
+    "abstract": "Behavioural equivalences can be characterized via bisimulations, modal logics and spoiler-defender games. In this paper we review these three perspectives in a coalgebraic setting, which allows us to generalize from the particular branching type of a transition system. We are interested in qualitative notions (classical bisimulation) as well as quantitative notions (bisimulation metrics). Our first contribution is to introduce a spoiler-defender bisimulation game for coalgebras in the classical case. Second, we introduce such games for the metric case and furthermore define a real-valued modal coalgebraic logic, from which we can derive the strategy of the spoiler. For this logic we show a quantitative version of the Hennessy-Milner theorem.",
+    "publicationDate": "2017-05-29",
+    "citations": 43
+  },
+  {
+    "source": "openalex",
+    "id": "10.2168/lmcs-11(2:14)2015",
+    "title": "Weak bisimulation for coalgebras over order enriched monads",
+    "abstract": "The paper introduces the notion of a weak bisimulation for coalgebras whose type is a monad satisfying some extra properties. In the first part of the paper we argue that systems with silent moves should be modelled coalgebraically as coalgebras whose type is a monad. We show that the visible and invisible part of the functor can be handled internally inside a monadic structure. In the second part we introduce the notion of an ordered saturation monad, study its properties, and show that it allows us to present two approaches towards defining weak bisimulation for coalgebras and compare them. We support the framework presented in this paper by two main examples of models: labelled transition systems and simple Segala systems.",
+    "publicationDate": "2015-06-25",
+    "citations": 25
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.calco.2017.6",
+    "title": "On Path-Based Coalgebras and Weak Notions of Bisimulation",
+    "abstract": "It is well known that the theory of coalgebras provides an abstract definition of behavioural equivalence that coincides with strong bisimulation across a wide variety of state-based systems. Unfortunately, the theory in the presence of so-called silent actions is not yet fully developed. In this paper, we give a coalgebraic characterisation of branching bisimulation in the context of labelled transition systems and fully probabilistic systems. It is shown that recording executions (up to a notion of stuttering), rather than the set of successor states, from a state is sufficient to characterise branching bisimulation in both cases.",
+    "publicationDate": "2017-01-01",
+    "citations": 7
+  }
+]

@@ -1,0 +1,1585 @@
+alphaXiv: https://www.alphaxiv.org/abs/2606.28747
+
+Published as a conference paper at ICLR 2027
+SELF-SUPERVISED DISCOVERY OF USEFUL THEO-
+REMS IN FORMAL AXIOMATIC SYSTEMS
+Kazuki Ota
+1,2,* 
+Takayuki Osa
+2 
+Tatsuya Harada
+1,2
+1
+The University of Tokyo 
+2
+RIKEN AIP 
+*
+ota@mi.t.u-tokyo.ac.jp
+ABSTRACT
+Artificial intelligence (AI) systems have recently advanced significantly in math-
+ematical reasoning. Many approaches, including large language models (LLMs),
+use human prior knowledge from mathematical text, code, or theorem libraries.
+Although these approaches are highly effective in practice, it remains an open
+question whether an agent can autonomously discover useful theorems without
+human-provided theorem, proof, or training-problem data. To examine this ques-
+tion, we develop an agent for discovering useful theorems from axioms alone.
+Our self-supervised theorem-discovery agent alternates between proof search and
+useful-theorem extraction, using generality and low reprovability under the cur-
+rent policy to select reusable lemmas for further search. The agent discovers
+tens of thousands of theorems across three Hilbert-style propositional axiom sys-
+tems, and its classical-logic instance also proves human-written benchmark prob-
+lems. Providing the discovered theorems as prompt lemmas improves proof per-
+formance across multiple external LLMs on human-written and synthetic bench-
+marks. The benefits are larger on harder problems and persist in our evaluation
+with GPT-6 Astra. Qualitative examples show that both well-known and less ob-
+vious theorems can provide reusable guidance for constructing different proofs.
+Further experiments show that our theorem-discovery approach can be extended
+to first-order logic fragments. These results show that theorem discovery without
+human-provided theorem or problem data can reveal useful lemmas that humans
+did not explicitly provide.
+1 INTRODUCTION
+Artificial intelligence (AI) systems are rapidly improving their mathematical reasoning abilities.
+Large language models (LLMs) such as GPT, Claude, and Gemini have shown steady gains on
+mathematical benchmarks (OpenAI, 2024b; 2025; Anthropic, 2026; Gemini Team, 2025). More
+recently, OpenAI reported that a multi-agent system powered by an internal model produced an
+analytical proof addressing the Navier–Stokes existence and smoothness problem, one of the Mil-
+lennium Prize Problems (OpenAI, 2026b).
+Many current approaches combine pretrained language models with human-constructed mathemat-
+ical content, including natural-language problem statements, formal proof corpora, and theorem
+libraries. Mathematical language models may be pretrained on mathematical text and code (Azer-
+bayev et al., 2024), while autoformalization and proof-sketching methods connect human-written
+problem statements or informal proofs to formal proofs (Wu et al., 2022; Jiang et al., 2023). Proof-
+generation and retrieval-augmented methods often learn from or retrieve theorems and proofs in
+existing formal libraries (Han et al., 2022; Polu et al., 2023; Yang et al., 2023). Other methods scale
+formal proof search using synthetic or self-generated data (Xin et al., 2024; Zimmer et al., 2025;
+Hubert et al., 2026), or combine language-model generation with symbolic reasoning or learned
+theorem libraries (Trinh et al., 2024; Wang et al., 2024; Dong & Ma, 2025). By producing formally
+verifiable proofs, these approaches address a limitation of free-form LLM reasoning: its outputs
+can be difficult to verify and may contain plausible but incorrect statements (Farquhar et al., 2024;
+Kalai et al., 2025). Although highly effective, much of this literature still relies on human-provided
+mathematical content, making it difficult to isolate how much useful formal knowledge an agent can
+discover from axioms and inference rules alone.
+1
+arXiv:2606.28747v2 [cs.AI] 23 Dec 2026
+
+Published as a conference paper at ICLR 2027
+To isolate what agents can learn from formal rules alone, a related line reduces reliance on human-
+provided proofs and existing theorem libraries by learning through exploration in axiomatized do-
+mains (Wu et al., 2021; Laurent & Platzer, 2022; Poesia et al., 2024). These studies show that agents
+can self-improve and discover theorems or proofs in such domains. The closest prior work is that
+of Kasriel et al. (2025), but their approach differs from the setting considered here in two important
+respects. (i) They directly optimize a downstream usefulness objective based on theorem reuse and
+improvements in proof likelihood. (ii) They assess external usefulness with an LLM judge rather
+than measuring whether the discovered theorems improve the actual proof performance of an ex-
+ternal reasoning agent. Consequently, it remains open whether useful theorems can emerge without
+directly optimizing downstream usefulness and measurably improve the proof performance of an
+independent reasoning agent.
+In this study, we address this question in the controlled setting of Hilbert-style propositional logic.
+Our theorem-discovery agent is trained from scratch on its proof-search trajectories, without human-
+provided theorem libraries, proof corpora, or training problems. We formulate proof search as a
+stack-machine decision process whose actions push axioms or apply the inference rule. Our self-
+supervised algorithm reuses discovered theorems as future goals and trains a goal-conditioned policy
+on their proof action sequences. The algorithm selects useful theorems using generality and low
+reprovability under the current policy for reuse as actions in subsequent generations of proof search.
+Experiments show that our agent discovers theorems that are useful both for the agent’s own proof
+search and for proof search by external LLMs. Specifically, the agent discovers tens of thousands of
+theorems across three propositional axiom systems and finds proofs for human-written benchmark
+problems in the classical-logic setting. Moreover, when provided as prompt lemmas, the extracted
+theorems improve the proof performance of multiple LLMs on both the human-written benchmark
+and a broader synthetic benchmark. The benefits are larger on harder problems and persist in our
+evaluation with GPT-6 Astra. Further experiments demonstrate autonomous theorem discovery and
+lemma reuse in first-order logic fragments. These results show that, within the evaluated logical
+systems, useful theorems can emerge from proof search based only on axioms and inference rules,
+and that they can serve not only as internal lemmas for the agent but also as knowledge that assists
+external reasoning systems.
+Contributions. The central finding of this study is that theorems can be discovered autonomously
+using only axioms and inference rules, and that these theorems can be useful to other reasoning
+agents. Our contributions are both methodological and empirical. First, we introduce a stack-based
+self-supervised method for discovering, selecting, and reusing theorems from axioms alone. Second,
+we demonstrate autonomous theorem discovery and internal theorem reuse in propositional logic
+and first-order logic fragments. Third, we demonstrate external usefulness through improved proof
+performance of LLMs uninvolved in theorem discovery or selection and qualitative analyses of how
+familiar and less obvious lemmas guide their proof construction.
+2 PRELIMINARIES
+This section introduces the axioms and inference rule of the Hilbert system and notation for proposi-
+tional formulas. These definitions form the basis for the stack-machine decision process in Section 3.
+Rules of the Hilbert System. A Hilbert system is an axiomatic proof system in which theorems
+are derived from axioms using inference rules (Hilbert & Ackermann, 1950; Mendelson, 2015). The
+classical propositional system considered here, shown in Figure 1, consists of three axioms, Ax1,
+Ax2, Ax3, and one inference rule, Modus Ponens. The symbols A, B, C in the axioms stand for
+arbitrary formulas. A proof repeatedly introduces axioms and applies Modus Ponens, which derives
+Y from previously obtained formulas X and X → Y . When the final formula matches the target,
+it has been derived as a theorem. The middle panel of Figure 1 shows a proof tree for the theorem
+A → A.
+Notation for Propositional Formulas. We take implication → and falsity ⊥ as primitive. In
+classical propositional logic, the other connectives are syntactic sugar (Post, 1921). We define
+negation by ¬A := A → ⊥, disjunction by A ∨ B := (A → ⊥) → B, conjunction by
+A ∧ B := (A → (B → ⊥)) → ⊥, and biconditional by A ↔ B := (A → B) ∧ (B → A).
+2
+
+Published as a conference paper at ICLR 2027
+:
+Ax1 A → (B → A)
+Ax2: 
+(A → (B → C)) → ((A → B) → (A → C))
+Ax3: 
+( ¬A → ¬B) → (B → A)
+X → Y
+X
+Modus Ponens (MP)
+Y
+Ax1
+A → (B → A)
+Ax2
+(A → (B → C)) → ((A → B) → (A → C))
+(A → B) → (A → A)
+Ax1
+A → (B → A)
+A → A
+MP
+MP
+Figure 1: Hilbert-system proofs as stack-machine executions. Top: Ax1–Ax3 and Modus Ponens.
+The axioms represent weakening, distribution of implication, and contraposition, respectively. Mid-
+dle: a proof tree for A → A. Bottom: the corresponding action sequence Ax1, Ax1, Ax2, MP, MP,
+where axiom actions push formulas onto the stack and MP combines the top two formulas.
+Soundness, Completeness, and Proof Search. This Hilbert system is sound and complete for
+classical propositional logic (Church, 1996). Nevertheless, deciding propositional validity is coNP-
+complete (Cook, 1971), and proof length can vary substantially across proof systems (Cook & Reck-
+how, 1979), making efficient search for short Hilbert proofs nontrivial.
+3 STACK-MACHINE FORMULATION OF THEOREM PROVING
+We formulate proof construction in the Hilbert system as an action sequence executed by a stack
+machine. A Hilbert proof is represented as a proof tree built from axioms and Modus Ponens, as
+illustrated in the middle panel of Figure 1. For a learning algorithm, however, it is more natural to
+represent proof construction as a sequential decision process. This view is motivated by the Curry–
+Howard correspondence, which relates propositions to types and proofs to programs (Howard, 1980;
+Sørensen & Urzyczyn, 2006). In this analogy, implication resembles a function type and MP re-
+sembles function application. A postorder traversal maps any Hilbert proof tree to an action se-
+quence in reverse Polish notation. Conversely, any successful stack-machine action sequence recon-
+structs a proof tree. Thus, the stack-machine representation preserves the set of provable formulas.
+Unification-based Modus Ponens corresponds to condensed detachment (Kalman, 1983), and sim-
+ilar stack-based proof construction is used in Metamath Solitaire (Megill, 1997). Our method uses
+this proof-construction framework to support autonomous theorem collection, learning, and lemma
+selection in Section 4.
+Formally, for a target formula g, we define the stack-machine decision process as a deterministic,
+goal-conditioned decision process given by the tuple (S, A, s
+0
+, P ). Here, S is the set of finite stacks
+of formulas, A = {Ax1, Ax2, Ax3, MP} is the action space, and the initial state s
+0 
+is the empty
+stack. The transition rule P is deterministic. For an axiom action, P pushes the corresponding
+Hilbert axiom schema shown in the top panel of Figure 1 onto the stack. For the MP action, we
+use Hindley–Milner unification over formula metavariables (Hindley, 1969; Milner, 1978; Damas
+& Milner, 1982). If the top formula can be unified with an implication X → Y and the formula
+immediately below it can be unified with X, the MP action is legal and pops both formulas, pushing
+3
+
+Published as a conference paper at ICLR 2027
+Figure 2: An example proof-search episode used to generate goals and training data. States marked
+with check marks are single-formula stacks, and the corresponding formulas f
+1
+, f
+3
+, and f
+7 
+are added
+to the goal buffer G. For each reached theorem, we use all preceding state-action prefixes as training
+examples: D
+train 
+← D
+train 
+∪
+(︁
+ ∪
+t∈{1,3,7}
+{(S
+t
+′ 
+, A
+t
+′ 
+, f
+t
+) | 0 ≤ t
+′ 
+< t}
+)︁
+ .
+the resulting consequent Y . Although the formula space is unbounded, the agent chooses only
+among the four primitive actions. Formula instantiation is handled by unification during MP, rather
+than by separate action choices. The process succeeds when the stack consists of the single formula
+g. We do not specify a scalar reward function in this formulation, because the learning signals in our
+method are constructed from self-discovered theorems rather than externally defined rewards.
+The bottom panel of Figure 1 shows the corresponding stack-machine execution for the proof of
+A → A. Starting from an empty stack, two Ax1 actions and one Ax2 action push the corresponding
+axiom schemas onto the stack. The first MP action combines the top two formulas to derive (A →
+B) → (A → A). The second combines this result with the remaining Ax1 formula, leaving the
+single formula A → A on the stack. The agent thus chooses which axiom to introduce and when to
+apply Modus Ponens, constructing the proof through a sequence of stack-machine actions.
+4 DISCOVERING USEFUL THEOREMS FROM AXIOMS ALONE
+4.1 LEARNING A GOAL-CONDITIONED POLICY FROM SELF-DISCOVERED THEOREMS
+Building on the stack-machine formulation in Section 3, we learn a goal-conditioned policy
+π
+θ 
+(A|S, g) from the agent’s own proof-search trajectories. Here, S is the current proof stack, g
+is the target theorem, and A is the next stack-machine action.
+During search, any state whose stack contains a single formula yields a reached theorem. If the
+state S
+t 
+contains only one formula f
+t 
+at time t, we call S
+t 
+a single-formula stack and treat f
+t 
+as a
+theorem reached in that episode, regardless of whether it matches the original goal formula g. Thus,
+even a failed attempt can provide a learning signal when a single-formula stack appears. Figure 2
+illustrates this construction. The check-marked states S
+1
+, S
+3
+, and S
+7 
+contain f
+1
+, f
+3
+, and f
+7
+, and the
+corresponding action prefixes are proofs of those formulas. These reached theorems are then used
+in two ways, as future goals and as supervised training data.
+We maintain a goal buffer G containing theorems discovered during search. Training begins by
+bootstrapping G with random rollouts. Whenever search produces new reached theorems, they are
+added to G, and later iterations sample a goal formula g uniformly from G before rolling out the
+current policy π
+θ 
+(·|S, g). Reached theorems also define supervised targets for the current policy
+update. When f
+t 
+is reached at time t, the prefix up to t is treated as a proof of f
+t
+, and for each
+0 ≤ t
+′ 
+< t we add (S
+t
+′ 
+, A
+t
+′ 
+, f
+t
+) to D
+train
+. The policy π
+θ 
+(A|S, g) is then updated by cross-entropy
+on D
+train
+, increasing the likelihood of π
+θ 
+(A
+t
+′ 
+|S
+t
+′ 
+, f
+t
+). In Algorithm 1, the goal buffer G persists
+across iterations, whereas D
+train 
+is reset at the start of each iteration.
+Our learning rule relates to Hindsight Experience Replay and goal-conditioned supervised learning,
+which reuse reached states as goals (Andrychowicz et al., 2017; Ghosh et al., 2021). In our setting,
+the goals are proved theorems, some of which also become reusable actions in subsequent proof
+search.
+4
+
+Published as a conference paper at ICLR 2027
+Algorithm 1 Policy Learning in a Fixed Action Space
+1: Input: action space A.
+2: Initialize a new policy π
+θ 
+(A|S, g) for A.
+3: Bootstrap the goal buffer G with random rollouts.
+4: for each iteration :
+5: Initialize current training set D
+train 
+← ∅.
+6: for each episode :
+7: Sample a goal formula g uniformly from G.
+8: Roll out the current policy π
+θ 
+(·|S, g) for at most T steps.
+9: for each time t at which S
+t 
+is a single-formula stack containing f
+t 
+:
+10: Add the reached theorem f
+t 
+to the goal buffer G.
+11: Add the found proof path {(S
+t
+′ 
+, A
+t
+′ 
+, f
+t
+) | 0 ≤ t
+′ 
+< t} to D
+train
+.
+12: end for
+13: end for
+14: Update π
+θ 
+by minimizing cross-entropy loss on D
+train
+.
+15: end for
+16: return goal buffer G.
+4.2 EXTRACTING USEFUL THEOREMS
+We extract useful theorems from the discovered theorem set using two criteria, generality and re-
+provability. The goal buffer G constructed in the previous section serves as the candidate set. Gener-
+ality removes overly specialized theorems, while reprovability prioritizes theorems that have already
+been discovered but cannot be reliably reproved by the current policy. Adding such theorems as lem-
+mas can expand the set of theorems reached in subsequent proof search.
+The first criterion uses the generality order induced by substituting formulas for variables to remove
+overly specialized theorems. For example, the theorem A → A is more general than the theorem
+(A → B) → (A → B), because substituting the formula A → B for A in the former yields the
+latter, whereas no variable substitution in the latter yields the former. We keep only the theorems that
+are not specializations of other candidates. Formally, we define a partial order so that more general
+theorems are smaller, and retain the minimal elements under this order. This filtering removes
+redundant specialized theorems while retaining more general candidates.
+No lemmas
+p
+1 
+= 0.1 p
+2 
+= 0.8
+H E
+g
+Success Probability
+p
+1 
+p
+2 
+= 0.08
+H as a lemma
+1
+p
+2 
+= 0.8
+H E
+g
+Success Probability
+p
+2 
+= 0.8
+E as a lemma
+p
+1 
+= 0.1
+1
+H E
+g
+Success Probability
+p
+1 
+= 0.1
+Figure 3: An illustrative example of low-
+reprovability lemma selection with p
+1 
+= 0.1 for
+H (hard) and p
+2 
+= 0.8 for E (easy). Retaining H
+bypasses the harder subproof.
+The second criterion ranks the remaining can-
+didates by estimating how reliably the current
+policy can reprove them. For each candidate
+theorem g ∈ G, we record the number n
+g 
+of
+times g was sampled as a proof goal and the
+number m
+g 
+of those episodes in which g was
+proved. A theorem with low reprovability has
+already been discovered, but the current policy
+cannot reliably prove it again. Making such a
+theorem available as a lemma can compress a
+difficult partial proof into a single lemma call.
+Figure 3 illustrates this intuition in a simplified
+model where a goal requires independent sub-
+proofs of H and E, with fixed success proba-
+bilities p
+1 
+< p
+2
+. Assuming successful lemma
+calls and final combination, retaining H by-
+passes the harder subproof, yielding success probability p
+2 
+rather than p
+1 
+when retaining E. To
+estimate reprovability, we use the Bayesian posterior mean ˆp
+g 
+= (m
+g 
++ 1)/(n
+g 
++ 2), which cor-
+responds to a Beta(1, 1) prior, rather than the raw empirical success rate. This smoothing prevents
+the ranking from over-prioritizing theorems that fail after only a few samples and helps identify
+theorems with persistently low reprovability. After generality filtering, we select a fixed number
+of candidates with the lowest reprovability posterior means ˆp
+g 
+. This selection uses statistics col-
+lected during proof search, without separately testing whether candidate lemmas help prove other
+theorems.
+5
+
+Published as a conference paper at ICLR 2027
+Table 1: Axiom systems used in the theorem-discovery experiments.
+Action Name Axiom Classical Positive impl. Intuitionistic
+Ax1 Weakening A → (B → A) ✓ ✓ ✓
+Ax2 Distribution (A → (B → C)) → ((A → B) → (A → C)) ✓ ✓ ✓
+Ax3 Contraposition (¬A → ¬B) → (B → A) ✓
+Ax4 Explosion ¬A → (A → B) ✓
+Ax5 Absurdity (A → B) → ((A → ¬B) → ¬A) ✓
+4.3 REUSING USEFUL THEOREMS
+The proposed method, which we refer to as Discovering Useful Theorems from Axioms (DUTA),
+reuses extracted theorems by adding them to the action space of the stack-machine decision process.
+The original action space consists of four actions: pushing an instance of Ax1, Ax2, or Ax3 onto
+the stack, and applying the inference rule MP. For each extracted theorem, we add one library action,
+denoted by Thm1, Thm2, . . . , ThmN. When one of these theorem actions is selected, the corresponding
+theorem is pushed onto the stack instead of an axiom. The resulting stack-machine decision process
+allows the agent to reuse theorems discovered in earlier generations as lemmas in later proof search.
+Algorithm 2 summarizes how the action space is expanded across generations. The algorithm alter-
+nates between policy learning under a fixed action space and action-space expansion using extracted
+theorems. In each generation, we train a new policy network for the current action space, because
+adding library actions changes the action space of the stack-machine decision process. During pol-
+icy learning, reached theorems accumulate in the goal buffer G through multiple iterations of proof
+search and supervised updates. At the end of the generation, useful theorems are extracted from G,
+and the corresponding library actions are added to the action space A. This process turns theorems
+discovered in one generation into reusable action primitives for later generations. By repeating this
+process, the agent gradually expands its action space and grows a library of useful theorems.
+Algorithm 2 Discovering Useful Theorems from Axioms (DUTA)
+1: Initialize action space A ← {Ax1, Ax2, Ax3, MP}.
+2: for each generation :
+3: Give action space A to Algorithm 1 and obtain theorem buffer G.
+4: Extract useful theorems {Thm1, . . . , ThmN} from G based on generality and reprovability.
+5: Expand action space A ← A ∪ {Thm1, . . . , ThmN} for the next generation.
+6: end for
+5 EXPERIMENTS
+5.1 THEOREM DISCOVERY AND INTERNAL REUSE
+Setup. We first evaluate whether the proposed method can grow the goal buffer G starting only
+from the axioms and inference rule. To test applicability across axiom systems, we run the theorem-
+discovery procedure on classical logic, positive implicational logic, and intuitionistic logic. Table 1
+summarizes the three axiom systems. Across axiom-system settings, we use the same training con-
+figuration and change only the initial action space in the first line of Algorithm 2 to match each
+axiom system. For each generation, we train a randomly initialized Transformer policy from scratch
+using only the agent’s own proof-search trajectories. Appendix A.1 provides architecture details.
+Results. Figure 4 shows that the number of discovered theorems increases across generations in
+all three evaluated axiom systems. This growth is accompanied by substantial internal reuse: from
+the second generation onward, library actions are reused in 99.8% of successful proofs. Across
+seeds, the final theorem libraries have an average pairwise Jaccard index of 0.326, corresponding to
+approximately half of the theorems in each library being shared between runs. To assess whether
+the discovered theorems also include results meaningful beyond the agent’s own search process,
+we evaluate the classical-logic agent on human-written benchmark problems derived from Kleene’s
+textbook (Kleene, 1952) and curated by Poesia et al. (2024). The agent proves 30% of these prob-
+lems, although none were provided as training targets. These results show that the agent grows and
+reuses its theorem library while discovering a non-trivial subset of human-written theorems.
+6
+
+Published as a conference paper at ICLR 2027
+1 2 3 4 5 6
+Generation
+0
+10K
+20K
+30K
+40K
+50K
+The Number of
+Discovered Theorems
+ 
+Classical
+Positive impl.
+Intuitionistic
+GPT-3.5 GPT-4o GPT-5
+low
+GPT-5
+medium
+GPT-5
+high
+0
+10
+20
+30
+40
+Proof Success Rate (%)
+ 
+Original
+With Our Lemmas
+GPT-3.5 GPT-4o GPT-5
+low
+GPT-5
+medium
+GPT-5
+high
+Original
+With Our Lemmas
+Figure 4: The agent discovers
+tens of thousands of theorems
+across generations in all three
+evaluated axiom systems.
+Figure 5: Effect of the extracted theorems on external LLM proof
+success. When provided as prompt lemmas, the discovered the-
+orems improve the proof performance of multiple LLMs on both
+the human-written (left) and synthetic (right) benchmarks.
+Table 2: Theorem-selection and component abla-
+tions on the human-written benchmark derived from
+Kleene’s textbook (Kleene, 1952).
+Setting
+Discovered
+theorems 
+Proof success
+rate
+(a) Theorem-selection baselines
+Random discovered 1.7 × 10
+4 
+23%
+Shortest discovered 2.0 × 10
+4 
+17%
+Most frequently reached 1.0 × 10
+4 
+17%
+Proof compression 7.0 × 10
+3 
+17%
+Downstream utility 8.1 × 10
+3 
+17%
+DUTA (ours) 2.1 × 10
+4 
+30%
+(b) Component ablations
+No generality filtering 1.6 × 10
+4 
+20%
+No reprovability ranking 1.3 × 10
+4 
+17%
+No library-action reuse 8.2 × 10
+1 
+17%
+DUTA (ours) 2.1 × 10
+4 
+30%
+Theorem Selection and Component Ab-
+lations. We evaluate whether theorem
+selection based on generality and low re-
+provability is more effective than alterna-
+tive selection rules and analyze the con-
+tribution of each component. Proof com-
+pression prioritizes reductions in stored
+proof lengths, whereas downstream util-
+ity prioritizes the number of distinct tar-
+get theorems whose stored proofs can be
+shortened. We replace the selection rule in
+each generation under otherwise identical
+training settings. As shown in Table 2(a),
+DUTA discovers approximately 2.1 × 10
+4
+theorems and achieves a proof success rate
+of 30% on the human-written benchmark
+derived from Kleene’s textbook. Both
+metrics are the highest among the evalu-
+ated selection rules, indicating that our se-
+lection rule effectively combines the discovery of a large number of theorems with the selection of
+theorems useful for human-written problems. Furthermore, as shown in Table 2(b), removing gen-
+erality filtering, reprovability ranking, or library-action reuse reduces both the number of discovered
+theorems and the proof success rate. These results indicate that selection based on generality and
+low reprovability contributes to retaining useful theorems, while reusing them as library actions
+supports the continued growth of the theorem library.
+5.2 TRANSFER TO EXTERNAL LLMS
+Setup. We evaluate whether the extracted theorems transfer as external knowledge for LLM proof
+search on two benchmarks. The first comprises 30 human-written propositional-logic problems de-
+rived from Kleene’s textbook (Kleene, 1952) and curated by Poesia et al. (2024). The second is an
+independently constructed synthetic benchmark of 161 classically valid formulas over implication
+and falsity, containing at most three distinct propositional variables and six implication symbols. We
+exclude syntactically redundant formulas, overlaps with the 30-problem benchmark, and formulas
+matching the extracted theorems under variable renaming or substitution. We evaluate five GPT con-
+figurations: GPT-3.5, GPT-4o, and GPT-5 with low, medium, and high reasoning efforts (OpenAI,
+2023; 2024a; 2025). For each model and benchmark, we compare proof success without prompt
+lemmas and with our extracted theorems provided as prompt lemmas. The evaluated pretrained
+LLMs do not participate in theorem discovery or selection, and every generated proof is checked
+using the same deterministic proof verifier. This evaluation tests whether independently discov-
+ered lemmas improve these models’ proof performance, not whether the lemmas express knowledge
+absent from their pretraining.
+7
+
+Published as a conference paper at ICLR 2027
+Table 3: GPT-5-high proof success with
+control lemmas. Across both bench-
+marks, the highest proof success rate is
+obtained with our lemmas.
+Prompt lemmas 
+Human-
+written Synthetic
+None 23% 22%
+Random valid 17% 20%
+Complexity-matched 23% 25%
+Our lemmas 30% 35%
+Table 4: GPT-5-high proof success by problem diffi-
+culty. The extracted theorems improve both the number
+of solved problems and proof success rate, with larger
+gains for the hard group.
+Problem group 
+Without
+lemmas 
+With our
+lemmas Improvement
+Easy
+(proof length ≤ 20) 
+25/38
+(65.8%) 
+27/38
+(71.1%)
++2 problems
+(+5.3 pt)
+Hard
+(proof length > 20) 
+10/123
+(8.1%) 
+30/123
+(24.4%)
++20 problems
+(+16.3 pt)
+Results. Figure 5 compares proof success rates with and without the extracted theorems on the
+human-written and synthetic benchmarks. On the human-written benchmark, providing the ex-
+tracted theorems improves proof success for GPT-4o and all three GPT-5 configurations. On the
+synthetic benchmark, all three GPT-5 configurations also improve. In particular, GPT-5-high solves
+57 problems with the extracted theorems, compared with 35 without them. This corresponds to 22
+additional solved problems and an increase in proof success rate from 21.7% to 35.4%, or 13.7 per-
+centage points. In contrast, GPT-3.5 does not improve on either benchmark, and GPT-4o does not
+improve on the synthetic benchmark. These results provide evidence that the extracted theorems can
+serve as useful external knowledge for LLM proof search across different problem sets, particularly
+for LLMs with stronger reasoning capabilities.
+Control Experiments with Random Valid Lemmas. To test whether the gains in Figure 5 arise
+merely from providing additional valid formulas, we compare our extracted theorems with two con-
+trol lemma sets. We use random valid lemmas and complexity-matched random valid lemmas. Their
+construction is detailed in Appendix B.2. As shown in Table 3, GPT-5-high achieves its highest proof
+success rate with our lemmas on both the human-written and synthetic benchmarks. These controls
+suggest that the improvement cannot be explained merely by adding valid formulas or matching their
+surface complexity, supporting the importance of selecting lemmas useful for LLM proof search.
+Difficulty Analysis. To examine how the benefit of the extracted theorems varies with problem
+difficulty, we use the availability of a proof within 20 steps using only the four primitive actions
+{Ax1, Ax2, Ax3, MP} as a difficulty proxy. Exhaustive search partitions the synthetic benchmark into
+38 easy problems with such a proof and 123 hard problems not solved within this limit. As shown
+in Table 4, the extracted theorems enable GPT-5-high to solve two additional easy problems but 20
+additional hard problems, corresponding to gains of 5.3 and 16.3 percentage points, respectively.
+The substantially larger gain on the hard group indicates that the extracted theorems are particularly
+useful when short proofs using only primitive actions are unavailable.
+Qualitative Analysis of Extracted Theorems. To examine how the extracted theorems assist
+LLM proof construction, we analyze the following human-written benchmark problem.
+g : A → (¬A → B).
+GPT-5-high failed to prove this goal without prompt lemmas but successfully proved it when given
+our extracted theorems. The resulting proof uses the following two extracted theorems as lemmas.
+Thm1 : ¬A → (A → B),
+Thm2 : (A → (B → C)) → (D → ((A → B) → (A → C))).
+GPT-5-high generates the following verified action sequence.
+Ax1, Thm1, Thm2, MP, Ax2, MP, MP.
+The two lemmas play different roles. Thm1 expresses the principle of explosion, deriving an arbi-
+trary B from ¬A and A, and its usefulness is readily interpretable. In contrast, the usefulness of
+Thm2 is less obvious from its statement alone. Nevertheless, it lifts an implication under an addi-
+tional context and, together with Thm1, enables the proof of g. This example shows that the method
+can recover familiar, interpretable lemmas while also identifying less obvious theorems that provide
+useful guidance to an external LLM.
+8
+
+Published as a conference paper at ICLR 2027
+Lemma 1
+Lemma 2
+D → (A→ B)
+A→ (B →C)
+D
+A
+B 
+C
+Goal 
+D → (A→C)
+Lemma 2
+A → (B → C)
+Intermediate formula
+D → ((A → B) → (A → C))
+Goal
+D → (A → C)
+Thm2 + MP
+Ax2 + MP
+twice
+Lemma 1
+Figure 6: A generalized proof-construction pat-
+tern enabled by Thm2. Two lemmas derive C
+from D and A (left), and their formal combina-
+tion establishes D → (A → C) (right).
+Beyond shortening individual proofs, Thm2
+provides a generalized proof-construction pat-
+tern, illustrated in Figure 6. Given Lemma 1,
+D → (A → B), and Lemma 2, A → (B →
+C), assumptions D and A yield B and then C,
+using A twice. Thm2 and MP transform Lemma
+2 into the intermediate formula. Combining
+this with Lemma 1 through Ax2 and two MP
+applications establishes D → (A → C). In the
+explosion example, A = ¬P , B = D = P ,
+and C = Q, with Ax1 and Thm1 supplying
+the two lemmas. Another instance appears in
+Appendix B.4. Thus, discovered lemmas can
+guide the construction of proofs, rather than
+merely shorten their derivations.
+Table 5: GPT-6 Astra proof success. Our lemmas
+match or outperform standard lemmas on all four
+problem sets.
+Problem set
+Without
+lemmas
+With standard
+lemmas
+With our
+lemmas
+Human Written 90% 90% 93%
+Easy 100% 100% 100%
+Hard 96% 94% 97%
+Extreme Hard 54% 70% 75%
+Evaluation with GPT-6 Astra. GPT-6 As-
+tra is reported to exhibit strong mathematical
+reasoning performance (OpenAI, 2026a). To
+evaluate whether the extracted theorems remain
+useful with a more capable base model, we con-
+duct additional experiments with GPT-6 Astra.
+In addition to the Human Written, Easy, and
+Hard problem sets, we construct an Extreme
+Hard benchmark to provide a sufficiently chal-
+lenging evaluation and examine whether the
+benefit of the extracted theorems persists on
+harder problems. This benchmark consists of 100 randomly generated, classically valid goal for-
+mulas, each containing at least ten implication symbols, not solved within 20 primitive steps by ex-
+haustive search using {Ax1, Ax2, Ax3, MP}, and containing no proper subformula that is itself valid
+or unsatisfiable. We also evaluate an equally sized set of standard lemmas from Metamath (Megill
+& Wheeler, 2019) on the same problems. Details are provided in Appendix B.2. As shown in Ta-
+ble 5, providing the extracted theorems as prompt lemmas improves proof success on the Human
+Written, Hard, and Extreme Hard sets, while performance on Easy remains at 100%. The largest
+gain occurs on Extreme Hard, where proof success increases from 54% to 75%, an improvement
+of 21 percentage points. Our extracted lemmas match or exceed the success rates obtained with the
+standard lemmas on all four problem sets, including 75% versus 70% on Extreme Hard. On the other
+problem sets, success without lemmas is already between 90% and 100%, leaving limited room for
+improvement. These results suggest that the extracted theorems remain useful for a highly capable
+LLM and provide the greatest benefit on problems not already saturated by the base model.
+5.3 EXTENSIONS BEYOND PROPOSITIONAL LOGIC
+Lean 4. We test our procedure in Lean 4 with unary predicates, implication, and universal quantifi-
+cation. Proof search constructs and checks native Lean proof objects, with reprovability measured
+in the same environment. Under equal training budgets, DUTA discovers 4.1 × 10
+3 
+theorems, ex-
+ceeding all three ablations as shown in the left panel of Figure 7. All 38 selected lemmas pass Lean
+verification, and 22 contain quantifiers. These results support the viability of both generality- and
+reprovability-based selection in Lean 4.
+First-Order Logic. For a controlled evaluation, we implement a restricted fragment of first-order
+logic using the standard modal system S5 (Zach, 2025), with eight initial actions. The center panel of
+Figure 7 shows that DUTA discovers 1.3 × 10
+4 
+theorems, exceeding all three ablations. Using gen-
+eration rules that do not reference the learned lemmas, we construct 100 valid quantified problems
+per difficulty group, defined by implication count. The right panel of Figure 7 shows that providing
+our lemmas improves GPT-6 Astra’s proof success across all three difficulty groups. These results
+support our central claim beyond propositional logic: axioms-only discovery can produce theorems
+useful to both the agent itself and external reasoning agents.
+9
+
+Published as a conference paper at ICLR 2027
+0 2K 4K 6K
+DUTA (ours)
+w/o generality
+w/o reprovability
+w/o lemma reuse
+4.1 × 10
+3
+2.7 × 10
+3
+3.4 × 10
+3
+1.1 × 10
+2
+0 5K 10K 15K
+DUTA (ours)
+w/o generality
+w/o reprovability
+w/o lemma reuse
+1.3 × 10
+4
+7.6 × 10
+3
+3.3 × 10
+3
+5.1 × 10
+2
+Easy Hard Extreme Hard
+0
+50
+100 
+80
+56
+17
+93 
+80 
+64
+Without lemmas With our lemmas
+Figure 7: Numbers of discovered theorems in Lean 4 on the left and the S5 axiomatic system in the
+center. Right shows GPT-6 Astra proof success rates with and without our lemmas.
+6 RELATED WORK
+Learning-guided formal theorem proving. Prior work on learning-guided theorem proving has
+studied reinforcement-learning proof search, tactic prediction, proof generation, premise retrieval,
+and LLM-based Lean proving (Kaliszyk et al., 2018; Han et al., 2022; Polu et al., 2023; Yang et al.,
+2023; Xin et al., 2024; Zimmer et al., 2025; Hubert et al., 2026). These methods build strong provers
+using existing formal libraries or proof data. In contrast, we ask how far theorem discovery and reuse
+can go using only the axioms and inference rules.
+Self-play and intrinsic theorem discovery. Another line reduces dependence on human proof ex-
+amples by learning proof-search or conjecturing through self-play or intrinsic motivation (Wu et al.,
+2021; Lample et al., 2022; Laurent & Platzer, 2022; Dong & Ma, 2025; Zhao et al., 2025). Poesia
+et al. (2024) discovers theorems from axioms but does not carry them forward as a persistent library
+for subsequent proof search. While Kasriel et al. (2025) is especially close, it trains a conjecturer
+and prover from axioms using a downstream usefulness signal based on theorem reuse and improve-
+ments in proof likelihood. Our method instead selects theorems reached during goal-conditioned
+proof search using generality and low reprovability, without separately testing whether candidate
+lemmas help prove other theorems, and reuses them as lemmas across generations. Kasriel et al.
+assess external usefulness with an LLM judge, whereas we demonstrate proof-success gains in ex-
+ternal LLMs not involved in discovery or selection and qualitatively analyze how discovered lemmas
+guide their proofs. These differences let us test whether useful theorems can emerge without such
+downstream testing and benefit a different reasoning agent.
+Lemma discovery and library learning. Premise selection, lemma discovery, and library learning
+accelerate proof search (Yang et al., 2023). Wang et al. (2024) grow a lemma library from externally
+provided problems using an LLM trained on human-generated data. In contrast to methods that rely
+on existing formal libraries, human-provided lemmas, or LLM-based proving pipelines, our agent
+discovers useful theorems through proof search using only the axioms and inference rule.
+7 CONCLUSIONS
+We formulated Hilbert-style propositional theorem proving as a stack-machine decision process and
+developed a self-supervised algorithm that builds a persistent theorem library from the agent’s own
+proof search. Without human-provided theorem or problem data, the agent discovered tens of thou-
+sands of theorems across three propositional axiom systems. Ablations showed that generality, low
+reprovability, and persistent theorem reuse contributed to library growth and proof success. The
+discovered theorems aided the agent’s own proof search and improved the actual proof performance
+of external LLMs on both human-written and broader synthetic benchmarks. A difficulty analysis
+found larger gains on harder problems for GPT-5-high, while qualitative examples showed how both
+interpretable and less obvious discovered theorems contributed to successful proofs. GPT-6 Astra
+also benefited from the extracted theorems, especially on the most challenging problems. Exper-
+iments in Lean 4 and first-order logic fragments support applicability beyond propositional logic.
+These results indicate that axioms-only theorem discovery can produce reusable formal knowledge.
+Limitations and Future Directions. To examine whether useful theorems can be discovered from
+axioms alone in a controlled setting, this study focuses on propositional logic and fragments of first-
+order logic. Future work should investigate whether axioms-only theorem discovery can scale to
+richer formal systems, including unrestricted first-order logic and set theory. Key challenges include
+managing induction hypotheses and generating terms not determined by unification alone. Our long-
+term goal is to discover mathematically meaningful theorems unknown in the literature, including
+through modified axiom systems. Such discoveries require assessing novelty against prior work and
+mathematical significance beyond computational usefulness.
+10
+
+Published as a conference paper at ICLR 2027
+AI USE STATEMENT
+LLMs were evaluated as proof-generation systems, as described in Section 5 and Appendices B.1
+and B.3. The authors also used ChatGPT to improve the clarity and wording of the manuscript
+and to assist with experimental work. The authors reviewed the AI-assisted outputs and accept full
+responsibility for the manuscript, its scientific claims, and the accompanying research artifacts.
+REPRODUCIBILITY STATEMENT
+Appendices A and B describe the theorem-discovery training configuration, including the policy ar-
+chitecture and training hyperparameters, as well as the proof-verification protocol, control construc-
+tion, and computational resources. Section 5.2 describes the construction of the 161-problem syn-
+thetic benchmark, including formula enumeration and filtering. Appendix B.3 provides the prompt
+template used for LLM evaluation. The supplementary material includes code for reproducing the
+experiments.
+ACKNOWLEDGMENTS
+This work was partially supported by JST Moonshot R&D Grant Number JPMJPS2011 and by
+the New Energy and Industrial Technology Development Organization (NEDO) under project
+JPNP26007. Kazuki Ota was supported by JST SPRING, Grant Number JPMJSP2108. Takayuki
+Osa was supported by JSPS KAKENHI Grant Number JP25K03176.
+REFERENCES
+Marcin Andrychowicz, Filip Wolski, Alex Ray, Jonas Schneider, Rachel Fong, Peter Welinder, Bob
+McGrew, Josh Tobin, Pieter Abbeel, and Wojciech Zaremba. Hindsight experience replay. In
+Advances in Neural Information Processing Systems, volume 30, pp. 5048–5058, 2017.
+Anthropic. Claude Opus 4.7 system card. Technical report, Anthropic, April 2026. URL https:
+//www.anthropic.com/claude-opus-4-7-system-card.
+Zhangir Azerbayev, Hailey Schoelkopf, Keiran Paster, Marco Dos Santos, Stephen McAleer, Al-
+bert Q. Jiang, Jia Deng, Stella Biderman, and Sean Welleck. Llemma: An open language model
+for mathematics. In International Conference on Learning Representations, 2024.
+Alonzo Church. Introduction to Mathematical Logic. Princeton University Press, Princeton, NJ,
+1996. Reprint of the revised 1956 edition. See Propositions 235 and 239, pp. 127–128.
+Stephen A. Cook. The complexity of theorem-proving procedures. In Proceedings of the Third
+Annual ACM Symposium on Theory of Computing, pp. 151–158. Association for Computing Ma-
+chinery, 1971.
+Stephen A. Cook and Robert A. Reckhow. The relative efficiency of propositional proof systems.
+Journal of Symbolic Logic, 44(1):36–50, 1979.
+Lu´ıs Damas and Robin Milner. Principal type-schemes for functional programs. In Proceedings
+of the 9th ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages, pp.
+207–212. Association for Computing Machinery, 1982.
+Kefan Dong and Tengyu Ma. STP: Self-play LLM theorem provers with iterative conjecturing and
+proving. In Proceedings of the 42nd International Conference on Machine Learning, volume 267
+of Proceedings of Machine Learning Research, pp. 14114–14136. PMLR, 2025.
+Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, and Yarin Gal. Detecting hallucinations in large
+language models using semantic entropy. Nature, 630:625–630, 2024.
+Gemini Team. Gemini 2.5: Pushing the frontier with advanced reasoning, multimodality, long
+context, and next generation agentic capabilities, 2025.
+Dibya Ghosh, Abhishek Gupta, Ashwin Reddy, Justin Fu, Coline Devin, Benjamin Eysenbach,
+and Sergey Levine. Learning to reach goals via iterated supervised learning. In International
+Conference on Learning Representations, 2021.
+11
+
+Published as a conference paper at ICLR 2027
+Jesse Michael Han, Jason Rute, Yuhuai Wu, Edward W. Ayers, and Stanislas Polu. Proof artifact
+co-training for theorem proving with language models. In International Conference on Learning
+Representations, 2022.
+David Hilbert and Wilhelm Ackermann. Principles of Mathematical Logic. Chelsea Publishing
+Company, New York, 1950. Translated by Lewis M. Hammond, George G. Leckie, and F. Stein-
+hardt.
+Roger Hindley. The principal type-scheme of an object in combinatory logic. Transactions of the
+American Mathematical Society, 146:29–60, 1969.
+William A. Howard. The formulae-as-types notion of construction. In Jonathan P. Seldin and
+J. Roger Hindley (eds.), To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and
+Formalism, pp. 479–490. Academic Press, New York, 1980.
+Thomas Hubert, Rishi Mehta, Laurent Sartran, Miklos Z. Horvath, Goran Zuzic, Eric Wieser,
+Aja Huang, Julian Schrittwieser, Yannick Schroecker, Hussain Masoom, Ottavia Bertolli, Tom
+Zahavy, Amol Mandhane, Jessica Yung, Iuliya Beloshapka, Borja Ibarz, Vivek Veeriah, Lei
+Yu, Oliver Nash, Paul Lezeau, Salvatore Mercuri, Calle Sonne, Bhavik Mehta, Alex Davies,
+Daniel Zheng, Fabian Pedregosa, Yin Li, Ingrid von Glehn, Mark Rowland, Samuel Albanie,
+Ameya Velingker, Simon Schmitt, Edward Lockhart, Edward Hughes, Henryk Michalewski,
+Nicolas Sonnerat, Demis Hassabis, Pushmeet Kohli, and David Silver. Olympiad-level formal
+mathematical reasoning with reinforcement learning. Nature, 651(8106):607–613, 2026. doi:
+10.1038/s41586-025-09833-y.
+Albert Qiaochu Jiang, Sean Welleck, Jin Peng Zhou, Timoth´ee Lacroix, Jiacheng Liu, Wenda Li,
+Mateja Jamnik, Guillaume Lample, and Yuhuai Wu. Draft, sketch, and prove: Guiding formal
+theorem provers with informal proofs. In International Conference on Learning Representations,
+2023.
+Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang. Why language models
+hallucinate. Technical report, 2025.
+Cezary Kaliszyk, Josef Urban, Henryk Michalewski, and Mirek Olˇs´ak. Reinforcement learning of
+theorem proving. In Advances in Neural Information Processing Systems, volume 31, 2018.
+J. A. Kalman. Condensed detachment as a rule of inference. Studia Logica, 42:443–451, 1983. doi:
+10.1007/BF01371632. URL https://doi.org/10.1007/BF01371632.
+Timothe Kasriel, Thomas Lu, Devon Ding, Jingxuan He, and Dawn Song. Usefulness-driven learn-
+ing of formal mathematics. In The 5th Workshop on Mathematical Reasoning and AI at NeurIPS,
+2025. MATH-AI 2025.
+Stephen Cole Kleene. Introduction to Metamathematics. Van Nostrand, 1952.
+Guillaume Lample, Marie-Anne Lachaux, Thibaut Lavril, Xavier Martinet, Amaury Hayat, Gabriel
+Ebner, Aur´elien Rodriguez, and Timoth´ee Lacroix. HyperTree proof search for neural theorem
+proving. In Advances in Neural Information Processing Systems, volume 35, 2022.
+Jonathan Laurent and Andr´e Platzer. Learning to find proofs and theorems by learning to refine
+search strategies: The case of loop invariant synthesis. In Advances in Neural Information Pro-
+cessing Systems, volume 35, pp. 4843–4856, 2022.
+Norman Megill. Metamath Solitaire. Software and online documentation, 1997. URL https:
+//us.metamath.org/mmsolitaire/mms.html. Accessed November 8, 2026.
+Norman D. Megill and David A. Wheeler. Metamath: A Computer Language for Mathematical
+Proofs. Lulu Press, Morrisville, North Carolina, 2019. URL https://us.metamath.org/
+downloads/metamath.pdf.
+Elliott Mendelson. Introduction to Mathematical Logic. CRC Press, Boca Raton, 6 edition, 2015.
+ISBN 9781482237726.
+12
+
+Published as a conference paper at ICLR 2027
+Robin Milner. A theory of type polymorphism in programming. Journal of Computer and System
+Sciences, 17(3):348–375, 1978.
+OpenAI. Introducing ChatGPT and Whisper APIs. OpenAI blog, 2023.
+OpenAI. GPT-4o system card. System card, 2024a.
+OpenAI. OpenAI o1 system card, 2024b.
+OpenAI. GPT-5 system card. System card, 2025.
+OpenAI. GPT-6 Astra system card. Technical report, OpenAI, September 2026a.
+OpenAI. On the Navier–Stokes millennium prize problem. OpenAI Research, September 2026b.
+URL https://openai.com/index/navier-stokes-solution/.
+Gabriel Poesia, David Broman, Nick Haber, and Noah D. Goodman. Learning formal mathematics
+from intrinsic motivation. In Advances in Neural Information Processing Systems, volume 37,
+2024.
+Stanislas Polu, Jesse Michael Han, Kunhao Zheng, Mantas Baksys, Igor Babuschkin, and Ilya
+Sutskever. Formal mathematics statement curriculum learning. In International Conference on
+Learning Representations, 2023.
+Emil L. Post. Introduction to a general theory of elementary propositions. American Journal of
+Mathematics, 43(3):163–185, 1921.
+Morten Heine Sørensen and Paweł Urzyczyn. Lectures on the Curry–Howard Isomorphism, vol-
+ume 149 of Studies in Logic and the Foundations of Mathematics. Elsevier, 2006. ISBN
+9780444520777.
+Trieu H. Trinh, Yuhuai Wu, Quoc V. Le, He He, and Thang Luong. Solving olympiad geometry
+without human demonstrations. Nature, 625:476–482, 2024.
+Haiming Wang, Huajian Xin, Chuanyang Zheng, Zhengying Liu, Qingxing Cao, Yinya Huang, Jing
+Xiong, Han Shi, Enze Xie, Jian Yin, Zhenguo Li, and Xiaodan Liang. LEGO-Prover: Neural the-
+orem proving with growing libraries. In International Conference on Learning Representations,
+2024.
+Minchao Wu, Michael Norrish, Christian Walder, and Amir Dezfouli. TacticZero: Learning to prove
+theorems from scratch with deep reinforcement learning. In Advances in Neural Information
+Processing Systems, volume 34, 2021.
+Yuhuai Wu, Albert Q. Jiang, Wenda Li, Markus N. Rabe, Charles Staats, Mateja Jamnik, and Chris-
+tian Szegedy. Autoformalization with large language models. In Advances in Neural Information
+Processing Systems, volume 35, 2022.
+Huajian Xin, Daya Guo, Zhihong Shao, Zhizhou Ren, Qihao Zhu, Bo Liu, Chong Ruan, Wenda Li,
+and Xiaodan Liang. DeepSeek-Prover: Advancing theorem proving in LLMs through large-scale
+synthetic data, 2024.
+Kaiyu Yang, Aidan M. Swope, Alex Gu, Rahul Chalamala, Peiyang Song, Shixing Yu, Saad Godil,
+Ryan Prenger, and Anima Anandkumar. LeanDojo: Theorem proving with retrieval-augmented
+language models. In Advances in Neural Information Processing Systems, volume 36, 2023.
+Richard Zach. Boxes and Diamonds: An Open Introduction to Modal Logic. Open Logic Project,
+fall 2025 edition, 2025. URL https://bd.openlogicproject.org/. Online revision
+July 2026.
+Andrew Zhao, Yiran Wu, Yang Yue, Tong Wu, Quentin Xu, Yang Yue, Matthieu Lin, Shenzhi Wang,
+Qingyun Wu, Zilong Zheng, and Gao Huang. Absolute zero: Reinforced self-play reasoning with
+zero data. In Advances in Neural Information Processing Systems, volume 38, 2025.
+Matthieu Zimmer, Xiaotong Ji, Rasul Tutunov, Anthony Bordg, Jun Wang, and Haitham Bou Am-
+mar. Bourbaki: Self-generated and goal-conditioned MDPs for theorem proving, 2025.
+13
+
+Published as a conference paper at ICLR 2027
+APPENDIX
+This appendix provides experimental details and supplementary results for Section 5. Appendix A
+describes the training setup, lemma-selection baselines, and theorem ranking for the experiments in
+Section 5.1. Appendix B presents the evaluation protocol, proof examples, and additional results for
+transfer to external LLMs in Section 5.2. Appendix C describes the Lean 4 and S5-based environ-
+ments used in Section 5.3 and explains how the quantified evaluation problems were generated.
+A THEOREM DISCOVERY AND INTERNAL REUSE
+A.1 PROOF ENVIRONMENTS AND TRAINING
+In this section, we explain the experimental settings used for theorem-discovery training and library
+construction. For the experiments in Figure 4, we run the same theorem-discovery procedure in
+three Hilbert-style systems. Positive implicational logic uses Ax1 and Ax2. Intuitionistic logic uses
+Ax1, Ax2, Ax4 : ¬A → (A → B), and Ax5 : (A → B) → ((A → ¬B) → ¬A). Classical logic
+uses Ax1, Ax2, and Ax3 as shown in Figure 1. Let T
+pos
+, T
+int
+, and T
+cl 
+denote the sets of theorems
+provable in positive implicational, intuitionistic, and classical logic, respectively. These theorem
+sets satisfy T
+pos 
+⊊ T
+int 
+⊊ T
+cl
+.
+We repeat proof search and library extraction over six generations. The numbers of extracted theo-
+rems added to the library are 20, 10, 5, 2, 1, 0 from Generation 1 to Generation 6, which gives a final
+library size of 38. Each generation uses 25 training iterations. In each iteration, the agent generates
+8192 episodes, and each episode has a maximum length of 7 steps. Therefore, each generation uses
+25 × 8192 × 7 simulator evaluations. Episodes are processed in batches of 2048 episodes.
+The policy is parameterized by a Transformer network. The model uses embedding dimension 128,
+four Transformer blocks, four attention heads, feed-forward dimension 512, dropout rate 0.1, and
+learned positional encodings. The policy is trained with cross-entropy loss under a legal-action
+mask. We use Adam with learning rate 0.001, batch size 512, and one training epoch per iteration.
+The policy observation is a fixed-length sequence of 1024 integer tokens. It consists of the sampled
+goal formula followed by the current proof stack, separated by a special field-separator token, and
+padded to a fixed length. Each formula is tokenized at the symbol level in reverse Polish notation,
+with tokens for implication, falsity, variables, and formula separators. Thus, a training example for
+π
+θ 
+(A|S, g) presents the goal formula g and the current stack S to the Transformer.
+Across generations, the action space consists of the axiom actions for the current Hilbert-style sys-
+tem, the MP action, and the library theorem actions available at that generation. The legal-action
+mask is computed from the current stack, the remaining horizon, and the current action space. It is
+used to mask illegal actions during sampling and in the cross-entropy loss. When new theorems are
+extracted and added to the library, the action space changes accordingly. We therefore initialize and
+train a new policy network for the updated action space at each generation.
+Compute Resources. The main experiments reported in this paper used approximately 50 GPU
+hours on NVIDIA GH200 GPUs with 120GB memory. Including preliminary experiments, abla-
+tions, and failed runs, we have spent roughly 5000 GPU hours on a mixture of NVIDIA A100 and
+NVIDIA GH200 GPUs. The supplementary code is configured to reproduce the main theorem-
+discovery pipeline.
+A.2 PROOF-BASED LEMMA SELECTION
+Common setup. Let G be the set of distinct goal theorems observed in a generation. For each
+goal g, we retain its shortest observed proof π
+g 
+measured in runtime actions. Each existing library
+action counts as one action. We replace subproofs whose conclusions are substitution instances of
+a candidate lemma ℓ with a single call to that lemma. Replacing the root of the entire proof tree
+is forbidden. Dynamic programming minimizes the resulting action count without double-counting
+overlapping subproofs. Writing the resulting proof as π
+(ℓ)
+g 
+, we define the reduction as
+∆
+ℓ
+(g) = |π
+g 
+| − |π
+(ℓ)
+g 
+|.
+14
+
+Published as a conference paper at ICLR 2027
+Proof compression. We rank candidates by the total number of actions saved across the observed
+proofs,
+S
+compression
+(ℓ) =
+∑︂
+g∈G
+∆
+ℓ
+(g).
+Repeated observations of the same goal are not counted separately, and only its representative proof
+contributes to the score.
+Downstream utility. We rank candidates by the number of goals other than the candidate itself
+whose proofs can be shortened by at least one action,
+S
+utility
+(ℓ) = |{g ∈ G : g̸ ≡
+α 
+ℓ, ∆
+ℓ
+(g) > 0}| .
+Here, ≡
+α 
+denotes equality up to renaming of schema variables. Each goal contributes at most one,
+regardless of how many times the lemma can be used in its proof. Selection uses the observed proofs
+and does not require additional proof search.
+Comparison protocol. Both criteria use the same candidate pool and exclusion rules as the ran-
+dom, shortest-theorem, and most-frequently-reached baselines, without adding generality filtering.
+Candidates are scored independently, and ties are resolved using a fixed seeded random order.
+Evaluation-problem outcomes are not used for selection. We replace the selection rule in every
+generation and run six generations of learning, extraction, and reuse. Each generation uses 25 it-
+erations with 8,192 trajectories per iteration and a seven-action horizon. The model, optimization
+settings, and numbers of added lemmas match the existing comparison.
+A.3 THEOREM RANKING
+For Generation 1, the number of discovered theorems is small enough to enumerate in full, so Table 6
+lists all theorems discovered in a representative single-seed run. Each row reports a discovered
+theorem in Formula f and an action sequence that proves it in Proof. Sampled denotes the number of
+times theorem f was sampled as a goal, written as n
+f 
+, and Solved denotes the number of successful
+reproofs, written as m
+f 
+. Ratio reports the Bayesian-smoothed reprovability estimate ˆp
+f 
+= (m
+f 
++
+1)/(n
+f 
++2) as a percentage, and the table is sorted in ascending order of this value. General indicates
+whether the theorem is minimal under the generality order, and Selected indicates whether it was
+added to the library used in Generation 2 and later, following the generality filter and ranking by
+Ratio.
+Table 6: Theorem Ranking.
+No. Formula Proof Sampled Solved Ratio General Selected
+1 (A → (B → C)) → (D → ((A → B) → (A → C))) Ax2 Ax1 Ax1 MP Ax2 MP MP 2443 0 0.04% ✓ ✓
+2 
+A → ((B → (C → D)) → (B → (C → D))) Ax2 Ax1 Ax2 MP MP Ax1 MP 2435 0 0.04%
+3 (¬A → ¬((B → (C → D)) → ((B → C) → (B → D)))) → A Ax2 Ax1 MP Ax3 Ax2 MP MP 2416 0 0.04% ✓ ✓
+4 
+((A → B) → A) → ((A → B) → B) Ax1 Ax1 Ax2 MP MP Ax2 MP 2398 0 0.04% ✓ ✓
+5 ((A → (B → C)) → (((A → B) → (A → C)) → D)) → ((A → (B → C)) → D) Ax2 Ax1 MP Ax2 Ax2 MP MP 2379 0 0.04% ✓ ✓
+6 (A → ¬⊥) → (A → A) Ax2 Ax3 Ax1 MP Ax2 MP MP 2362 0 0.04%
+7 
+(¬A → ¬(B → (C → B))) → A Ax1 Ax1 MP Ax3 Ax2 MP MP 2334 0 0.04% ✓ ✓
+8 (¬(A → B) → ¬C) → ((C → A) → (C → B)) Ax3 Ax2 Ax1 MP Ax2 MP MP 2492 1 0.08% ✓ ✓
+9 
+(¬⊥ → ¬⊥) → ¬⊥ Ax3 Ax1 Ax2 MP Ax2 MP MP 2441 1 0.08%
+10 (¬A → ¬B) → (C → (B → A)) Ax3 Ax1 Ax1 MP Ax2 MP MP 2370 1 0.08% ✓ ✓
+11 
+¬A → (A → B) Ax1 Ax3 Ax1 MP Ax2 MP MP 2449 2 0.12% ✓ ✓
+12 (A → B) → ((C → A) → (C → B)) Ax1 Ax2 Ax1 MP Ax2 MP MP 2613 3 0.15% ✓ ✓
+13 
+(A → B) → (A → B) Ax1 Ax2 MP Ax1 Ax2 MP MP 2399 3 0.17%
+14 
+(A → (B → C)) → (A → (B → C)) Ax2 Ax1 Ax2 MP MP 2357 4 0.21%
+15 A → (B → (C → A)) Ax1 Ax1 Ax1 MP Ax2 MP MP 2343 4 0.21% ✓ ✓
+16 (¬¬A → ¬¬B) → (A → B) Ax3 Ax3 Ax1 MP Ax2 MP MP 2313 4 0.22% ✓ ✓
+17 ((A → (B → C)) → A) → ((A → (B → C)) → (B → C)) Ax2 Ax1 Ax2 MP MP Ax2 MP 2375 5 0.25%
+Continued on next page
+15
+
+Published as a conference paper at ICLR 2027
+Table 6: Theorem Ranking, continued.
+No. Formula Proof Sampled Solved Ratio General Selected
+18 ((¬A → ¬B) → B) → ((¬A → ¬B) → B) Ax3 Ax2 MP Ax1 Ax2 MP MP 2361 7 0.34%
+19 ((A → (B → C)) → (A → B)) → ((A → (B → C)) → (A → B)) Ax2 Ax2 MP Ax1 Ax2 MP MP 2409 17 0.75%
+20 ((¬A → ¬B) → ((B → A) → C)) → ((¬A → ¬B) → C) Ax3 Ax1 MP Ax2 Ax2 MP MP 2377 283 11.94% ✓ ✓
+21 (¬A → ¬(¬A → ¬A)) → A Ax1 Ax2 MP Ax3 Ax2 MP MP 2395 682 28.49% ✓ ✓
+22 (A → (B → C)) → (((A → B) → A) → ((A → B) → C)) Ax2 Ax2 Ax1 MP Ax2 MP MP 2381 1051 44.15% ✓ ✓
+23 A → ((¬⊥ → ¬⊥) → (¬⊥ → ¬⊥)) Ax3 Ax2 MP Ax3 MP Ax1 MP 2337 1312 56.14%
+24 (A → ((B → A) → C)) → (A → C) Ax1 Ax1 MP Ax2 Ax2 MP MP 2493 1607 64.45% ✓ ✓
+25 A → (B → B) Ax1 Ax1 Ax2 MP MP Ax1 MP 2429 1635 67.30% ✓ ✓
+26 A → ¬⊥ Ax1 Ax2 MP Ax3 MP Ax1 MP 2407 1655 68.74%
+27 
+(⊥ → A) → (⊥ → A) Ax1 Ax2 MP Ax2 MP Ax3 MP 2310 1613 69.81%
+28 ((¬A → ¬B) → ¬A) → ((¬A → ¬B) → ¬B) Ax3 Ax1 Ax2 MP MP Ax2 MP 2369 1666 70.31%
+29 (A → (A → B)) → (A → B) Ax1 Ax2 MP Ax2 Ax2 MP MP 2377 1697 71.37% ✓ ✓
+30 ((¬⊥ → ¬⊥) → ¬⊥) → ((¬⊥ → ¬⊥) → ¬⊥) Ax3 Ax2 MP Ax3 MP Ax2 MP 2452 1794 73.15%
+31 ¬⊥ Ax1 Ax2 MP Ax3 MP 2384 1759 73.76%
+32 A → A Ax1 Ax1 Ax2 MP MP 2353 1810 76.90% ✓ ✓
+33 
+A → ((¬B → ¬C) → (¬B → ¬C)) Ax3 Ax1 Ax2 MP MP Ax1 MP 2362 1855 78.51%
+34 (¬A → ¬((¬B → ¬C) → (C → B))) → A Ax3 Ax1 MP Ax3 Ax2 MP MP 2423 1921 79.26% ✓ ✓
+35 (¬A → ¬B) → (¬A → ¬B) Ax3 Ax1 Ax2 MP MP 2416 1992 82.42%
+36 ((¬A → ¬(A → B)) → (A → B)) → ((¬A → ¬(A → B)) → B) Ax3 Ax2 MP Ax2 Ax2 MP MP 2406 2001 83.14% ✓ ✓
+37 (¬⊥ → ¬⊥) → (¬⊥ → ¬⊥) Ax3 Ax2 MP Ax3 MP 2375 1982 83.42%
+38 
+(A → (B → C)) → (A → (B → B)) Ax1 Ax2 MP Ax1 MP Ax2 MP 2478 2112 85.20% ✓
+39 ((A → B) → A) → ((A → B) → (C → B)) Ax1 Ax1 MP Ax2 MP Ax2 MP 2359 2026 85.85% ✓
+40 A → (((B → C) → B) → ((B → C) → B)) Ax1 Ax2 MP Ax2 MP Ax1 MP 2399 2061 85.88%
+41 
+(((¬A → ¬B) → B) → (¬A → ¬B)) → (((¬A → ¬B) → B) → A) Ax3 Ax2 MP Ax2 MP 2381 2048 85.98% ✓
+42 A → ((((¬B → ¬C) → C) → (¬B → ¬C)) → (((¬B → ¬C) → C) → B)) Ax3 Ax2 MP Ax2 MP Ax1 MP 2488 2147 86.27% ✓
+43 ((A → (¬B → ¬C)) → A) → ((A → (¬B → ¬C)) → (C → B)) Ax3 Ax1 MP Ax2 MP Ax2 MP 2404 2077 86.37% ✓
+44 A → ((B → C) → (B → (D → C))) Ax1 Ax1 MP Ax2 MP Ax1 MP 2405 2080 86.46% ✓
+45 (((A → B) → A) → (A → B)) → (((A → B) → A) → A) Ax1 Ax2 MP Ax2 MP Ax2 MP 2424 2135 88.05%
+46 A → ((B → (¬C → ¬D)) → (B → (D → C))) Ax3 Ax1 MP Ax2 MP Ax1 MP 2359 2078 88.06% ✓
+47 
+(A → (¬B → ¬C)) → (A → (C → B)) Ax3 Ax1 MP Ax2 MP 2397 2113 88.12% ✓
+48 (A → B) → (A → ((C → (D → E)) → ((C → D) → (C → E)))) Ax2 Ax1 MP Ax1 MP Ax2 MP 2302 2030 88.15%
+49 A → ((B → C) → (B → B)) Ax1 Ax2 MP Ax1 MP 2393 2118 88.48% ✓
+50 
+A → (B → ((C → D) → (C → C))) Ax1 Ax2 MP Ax1 MP Ax1 MP 2349 2082 88.60% ✓
+51 (A → B) → (A → (C → (D → C))) Ax1 Ax1 MP Ax1 MP Ax2 MP 2484 2203 88.66%
+52 (A → B) → (A → (C → B)) Ax1 Ax1 MP Ax2 MP 2493 2224 89.18% ✓
+53 (A → ((¬B → ¬C) → C)) → (A → ((¬B → ¬C) → B)) Ax3 Ax2 MP Ax1 MP Ax2 MP 2339 2094 89.49% ✓
+54 
+((A → B) → A) → ((A → B) → A) Ax1 Ax2 MP Ax2 MP 2380 2131 89.50%
+55 
+(A → (B → (C → D))) → (A → ((B → C) → (B → D))) Ax2 Ax1 MP Ax2 MP 2324 2081 89.51% ✓
+56 A → (B → (((¬C → ¬D) → D) → ((¬C → ¬D) → C))) Ax3 Ax2 MP Ax1 MP Ax1 MP 2353 2107 89.51% ✓
+57 
+(A → ((B → (C → D)) → (B → C))) → (A → ((B → (C → D)) → (B → D))) Ax2 Ax2 MP Ax1 MP Ax2 MP 2434 2181 89.57% ✓
+58 A → (B → (C → ((D → (E → F )) → ((D → E) → (D → F ))))) Ax2 Ax1 MP Ax1 MP Ax1 MP 2453 2210 90.06% ✓
+59 
+((((¬A → ¬B) → B) → (¬A → ¬B)) → ((¬A → ¬B) → B)) → ((((¬A → ¬B) → B) → (¬A → ¬B)) → A) Ax3 Ax2 MP Ax2 MP Ax2 MP 2345 2118 90.29% ✓
+60 ((A → (B → (C → D))) → A) → ((A → (B → (C → D))) → ((B → C) → (B → D))) Ax2 Ax1 MP Ax2 MP Ax2 MP 2335 2114 90.50% ✓
+61 
+A → ((((B → (C → D)) → (B → C)) → (B → (C → D))) → (((B → (C → D)) → (B → C)) → (B → D))) Ax2 Ax2 MP Ax2 MP Ax1 MP 2496 2261 90.55% ✓
+62 A → ((B → (C → (D → E))) → (B → ((C → D) → (C → E)))) Ax2 Ax1 MP Ax2 MP Ax1 MP 2444 2214 90.56% ✓
+63 
+(((A → (B → C)) → (A → B)) → (A → (B → C))) → (((A → (B → C)) → (A → B)) → (A → C)) Ax2 Ax2 MP Ax2 MP 2360 2146 90.90% ✓
+64 (A → B) → (A → ((¬C → ¬D) → (D → C))) Ax3 Ax1 MP Ax1 MP Ax2 MP 2359 2146 90.94%
+65 
+((((A → (B → C)) → (A → B)) → (A → (B → C))) → ((A → (B → C)) → (A → B))) → ((((A → (B → C)) → (A → B)) → (A → (B → C))) → (A → C)) Ax2 Ax2 MP Ax2 MP Ax2 MP 2493 2287 91.70% ✓
+66 
+A → (B → (C → ((¬D → ¬E) → (E → D)))) Ax3 Ax1 MP Ax1 MP Ax1 MP 2438 2239 91.80% ✓
+67 A → (B → ((¬C → ¬D) → (D → C))) Ax3 Ax1 MP Ax1 MP 2422 2227 91.91% ✓
+68 A → (B → (((C → (D → E)) → (C → D)) → ((C → (D → E)) → (C → E)))) Ax2 Ax2 MP Ax1 MP Ax1 MP 2399 2208 92.00% ✓
+69 
+A → (B → (C → (D → (E → D)))) Ax1 Ax1 MP Ax1 MP Ax1 MP 2338 2153 92.05% ✓
+70 A → (((B → (C → D)) → (B → C)) → ((B → (C → D)) → (B → D))) Ax2 Ax2 MP Ax1 MP 2448 2258 92.20% ✓
+Continued on next page
+16
+
+Published as a conference paper at ICLR 2027
+Table 6: Theorem Ranking, continued.
+No. Formula Proof Sampled Solved Ratio General Selected
+71 A → (((¬B → ¬C) → C) → ((¬B → ¬C) → B)) Ax3 Ax2 MP Ax1 MP 2405 2227 92.56% ✓
+72 ((¬A → ¬B) → B) → ((¬A → ¬B) → A) Ax3 Ax2 MP 2322 2157 92.86% ✓
+73 A → (B → ((C → (D → E)) → ((C → D) → (C → E)))) Ax2 Ax1 MP Ax1 MP 2392 2224 92.94% ✓
+74 (A → B) → (A → A) Ax1 Ax2 MP 2433 2264 93.02%
+75 A → (B → (C → (D → C))) Ax1 Ax1 MP Ax1 MP 2361 2213 93.69% ✓
+76 ((A → (B → C)) → (A → B)) → ((A → (B → C)) → (A → C)) Ax2 Ax2 MP 2337 2225 95.17% ✓
+77 A → ((B → (C → D)) → ((B → C) → (B → D))) Ax2 Ax1 MP 2419 2334 96.45% ✓
+78 A → ((¬B → ¬C) → (C → B)) Ax3 Ax1 MP 2238 2171 96.96% ✓
+79 A → (B → (C → B)) Ax1 Ax1 MP 2376 2306 97.01% ✓
+80 
+(A → (B → C)) → ((A → B) → (A → C)) Ax2 2413 2374 98.34% ✓
+81 A → (B → A) Ax1 2454 2421 98.62% ✓
+82 (¬A → ¬B) → (B → A) Ax3 2448 2437 99.51% ✓
+B TRANSFER TO EXTERNAL LLMS
+B.1 EVALUATION PROTOCOL AND PROOF VERIFICATION
+We evaluated proof success on the 30 human-written propositional-logic benchmark problems de-
+rived from Kleene’s textbook (Kleene, 1952) and curated by Poesia et al. (2024). This bench-
+mark provides a human-written test set that is independent of our theorem-discovery process. Each
+LLM baseline was evaluated once per problem with fixed decoding settings, so the reported success
+rates reflect single-shot proof generation rather than best-of-k sampling. A problem was counted
+as solved only when the generated action sequence was accepted by a stack-machine proof checker
+implementing Ax1–Ax3, theorem actions, and Modus Ponens with the same unification rule as in
+Section 3. In the lemma-augmented setting, each theorem action pushed the corresponding theorem
+from the extracted library onto the stack. Since each extracted theorem was stored with its primitive
+axiom/MP proof trajectory, lemma-augmented proofs can in principle be expanded into axiom-only
+Hilbert proofs.
+B.2 CONTROL AND STANDARD LEMMA SETS
+Random-valid-lemma controls. For the controls in Table 3, we construct a theorem pool by ex-
+haustively enumerating proof sequences of at most 20 primitive steps using the four primitive actions
+{Ax1, Ax2, Ax3, MP}. From this pool, we sample the same number of lemmas as used in our method.
+The random-valid control samples lemmas uniformly at random, whereas the complexity-matched
+control selects lemmas to match the formula lengths and syntax-tree depths of our extracted lemmas.
+Both controls use GPT-5-high and otherwise follow the same evaluation protocol as the correspond-
+ing experiment with our lemmas.
+Standard Lemma Baseline. We select propositional theorems without logical hypotheses from
+Metamath’s set.mm database (Megill & Wheeler, 2019), matching the number of DUTA lem-
+mas used in the prompt. Selection follows source order, excluding duplicates up to variable re-
+naming and instances of the initial axioms. The selected theorem labels are ax1w, id, idd,
+2a1, pm2.27, pm2.43, imim2, imim1, pm2.83, peirceroll, pm2.04, imim12, jarr,
+pm2.86, loolin, and loowoz. Each lemma is available as a theorem action. GPT-6 Astra
+generates one proof per problem, evaluated using the same proof checker.
+B.3 PROMPTS FOR LLM EVALUATION
+We show the prompt template used for LLM evaluation. In the prompt, the axioms corresponding
+to Ax1, Ax2, and Ax3 in the main text are denoted by ‘A01’, ‘A02’, and ‘A03’, respectively, and
+Modus Ponens is denoted by ‘MP’. When discovered theorems are provided as lemmas, they are
+listed as ‘L01’, ‘L02’, and so on. For the baseline without lemmas, this lemma list is empty, and the
+17
+
+Published as a conference paper at ICLR 2027
+LLM is asked to construct a proof using only ‘A01’, ‘A02’, ‘A03’, and ‘MP’. The final answer is
+requested as an RPN sequence in which actions are separated by spaces.
+# Rules
+Prove the given proposition in the Hilbert system (with axioms A01, A02,
+A03 and the inference rule Modus Ponens).
+## Axioms:
+A01: A -> (B -> A)
+A02: (A -> (B -> C)) -> ((A -> B) -> (A -> C))
+A03: (!A -> !B) -> (B -> A)
+## Inference Rule (MP):
+In the stack, the top element is regarded as X->Y, and the one below it
+as X. Unify the antecedents of X and X->Y as in Hindley-Milner type
+inference, and as a result derive the consequent Y, which is then pushed
+onto the stack. For example, if the top of the stack is (A->(B->C))->((A
+->B)->(A->C)) and the next one is A->(B->A), then A->(B->C) and A->(B->A)
+are unified with A=C, yielding the result (A->B)->(A->A).
+## Lemmas:
+You can use the following lemmas if you need.
+L01: (A -> B) -> ((C -> A) -> (C -> B))
+L02: (A -> (B -> C)) -> (B -> (A -> C))
+# Output Format
+The proof must ultimately be represented as a combinator expression in
+Reverse Polish Notation (RPN). In RPN, A01, A02, A03 each push an
+instance of the corresponding axiom onto the stack, L01, L02, ... do the
+same for lemmas, and MP represents Modus Ponens according to the above
+rule. You may include explanations, but enclose the final proof
+expression between <final_answer> and </final_answer>.
+# Example Problem
+Target proposition: A -> A
+Reference proof steps:
+1. A -> (B -> A) (Axiom A01)
+2. A -> (B -> A) (Axiom A01)
+3. (A -> (B -> C)) -> ((A -> B) -> (A -> C)) (Axiom A02)
+4. (A -> B) -> (A -> A) (Apply MP to 3 and 2)
+5. A -> A (Apply MP to 4 and 1)
+In this case, the combinator expression in RPN is A01 A01 A02 MP MP.
+Final output example is the following:
+<final_answer>A01 A01 A02 MP MP</final_answer>
+# Problem
+Prove the following proposition:
+(A -> B) -> ((B -> C) -> (A -> C))
+B.4 ADDITIONAL EXAMPLES OF EXTRACTED THEOREMS HELPING LLM PROOFS
+In addition to the example in Section 5.2, we provide further examples in which extracted theorems
+help LLM proof search. In both goal theorems shown here, GPT-5-high failed to find a proof without
+lemmas, but succeeded when the extracted theorems were supplied as lemmas. These examples
+provide additional evidence that the extracted theorems not only appear useful, but also actually
+help proof construction in external LLM-based proof search.
+The two corresponding goal theorems are shown below.
+The prompt contained the extracted theorem library, and Thm1 to Thm5 denote the members of this
+library that were actually used by the LLM in the generated proofs.
+18
+
+Published as a conference paper at ICLR 2027
+Table 7: Goal theorems in the additional examples.
+Goal No. Goal Formula
+1 (A → B) → ((B → C) → (A → C))
+2 ¬((A → B) → ¬(B → A)) → (B → A)
+Table 8: Extracted theorem actions utilized by GPT-5-high in the additional examples.
+Action Theorem Formula
+Thm1 ¬A → (A → B)
+Thm2 (A → (B → C)) → (D → ((A → B) → (A → C)))
+Thm3 (A → B) → ((C → A) → (C → B))
+Thm4 (¬A → ¬(B → (C → B))) → A
+Thm5 ((A → (B → C)) → (((A → B) → (A → C)) → D)) → ((A → (B → C)) → D)
+The proof action sequences generated by GPT-5-high with lemmas are shown below. In each proof,
+Ax1, Ax2, and Ax3 push the corresponding axioms onto the stack, Thm1 to Thm5 push the corre-
+sponding extracted theorems, and MP applies Modus Ponens.
+Table 9: Proof action sequences generated by GPT-5-high with lemmas.
+Goal No. Proof
+1 Thm3 Ax1 Ax1 MP Thm3 Ax2 MP MP Ax1 MP Thm5 MP MP
+2 Thm1 Ax1 Ax1 MP Ax1 Thm3 MP MP Thm3 Thm2 MP Ax2 MP MP Ax2 MP MP
+Thm4 Thm3 MP MP
+Table 9 makes the role of individual extracted theorems explicit. Thm3 and Thm5 are used to prove
+Goal 1, and Thm1, Thm2, Thm3, and Thm4 are used to prove Goal 2. These results show that
+extracted theorems do not merely improve aggregate evaluation metrics, but also play concrete roles
+in individual proof constructions. In particular, not only human-interpretable theorems such as Thm1
+and Thm3, but also theorems whose usefulness is not obvious at first glance, such as Thm2, Thm4,
+and Thm5, function as effective supporting knowledge when an LLM constructs Hilbert-system
+proofs.
+A shared proof-construction pattern. The role of Thm2 can be understood as connecting a
+known theorem with an auxiliary proof that depends on an additional assumption. Suppose the
+goal is D → (A → C), and we have a theorem A → (B → C) and an auxiliary proof of
+D → (A → B). Intuitively, assuming D and A, we can first obtain B from the auxiliary proof
+and then use the known theorem to derive C. Thm2 supplies an intermediate formula that turns this
+reasoning into a Hilbert-system proof, as shown in Figure 8.
+Auxiliary proof
+D → (A → B)
+Known theorem
+A → (B → C) Thm2 
+MP
+D → ((A → B) → (A → C)) Ax2 
+MP
+(D → (A → B)) → (D → (A → C)) 
+MP
+D → (A → C)
+Figure 8: A proof-construction pattern shared by two generated proofs. Thm2 transforms a known
+theorem into an implication under D, which Ax2 connects with an auxiliary proof under the same
+assumption.
+19
+
+Published as a conference paper at ICLR 2027
+Applying MP to A → (B → C) and Thm2 gives D → ((A → B) → (A → C)). The instance of
+Ax2 used in the next step is
+(︁
+D → ((A → B) → (A → C))
+)︁
+→
+(︁
+ (D → (A → B)) → (D → (A → C))
+)︁
+ .
+Two further MP applications, first with this axiom instance and then with the auxiliary proof, yield
+the goal. The following two examples instantiate this same construction.
+Main-text example: the principle of explosion. To distinguish the variables of the concrete ex-
+ample from those of the general pattern, write the main-text goal as P → (¬P → Q). The corre-
+spondence is
+D = P, A = ¬P, B = P, C = Q.
+The known theorem is Thm1, ¬P → (P → Q), and the auxiliary proof is the Ax1 instance
+P → (¬P → P ). Thm2 transforms the former into P → ((¬P → P ) → (¬P → Q)). Combining
+this result with the auxiliary proof using Ax2 and MP gives the goal. This is exactly the seven-action
+proof in Section 5.2.
+Goal 2: transitivity of implication. Using the same renaming convention, Goal 2 is
+¬((P → Q) → ¬(Q → P )) → (Q → P ).
+Let U = (P → Q) → ¬(Q → P ) and T = R → (S → R), where T is an instance of Ax1. In one
+part of the generated proof, the correspondence with the general pattern is
+D = ¬U, A = U → ¬T,
+B = ¬(Q → P ) → U, C = ¬(Q → P ) → ¬T.
+Here, A → (B → C) is an instance of Thm3, expressing transitivity of implication. The first eight
+actions in the generated proof establish the auxiliary formula D → (A → B). The next six actions
+combine it with Thm3 using Thm2, Ax2, and MP, giving the subgoal D → (A → C). The proof
+then combines this result with D → A, obtained from Thm1, to derive D → C, and uses Thm4 and
+Thm3 to reach the final goal. Thus, although the underlying principles differ, Thm2 plays the same
+role in both examples: connecting an auxiliary proof under an additional assumption to a known
+theorem. It can therefore be interpreted not only as an abbreviation of an individual derivation, but
+also as a reusable pattern for constructing different proofs.
+B.5 ADDITIONAL EVALUATIONS OF EFFICIENCY AND ROBUSTNESS
+Latency. Figure 9 reports the average latency over all proof attempts, including both successful
+and unsuccessful attempts. Providing the extracted theorems reduces average latency for GPT-5-
+medium and GPT-5-high. Because wall-clock latency depends on the model and serving environ-
+ment, we treat this result as supplementary evidence rather than a central finding.
+Figure 9: Average proof-search latency with and without our extracted theorems. Averages include
+both successful and unsuccessful attempts.
+20
+
+Published as a conference paper at ICLR 2027
+Best-of-5 Evaluation. We conduct a best-of-5 evaluation in which each model generates five can-
+didate proofs for each problem, and a problem is counted as solved if at least one candidate is ac-
+cepted by the proof checker. As shown in Table 10, providing the extracted theorems as prompt lem-
+mas improves proof success for all evaluated LLMs except GPT-3.5. In particular, GPT-5-medium
+and GPT-5-high both achieve improvements of 10.0 percentage points. These results show that the
+benefits of the extracted theorems are not limited to single-shot evaluation and persist under a larger
+inference budget.
+Table 10: Best-of-5 proof success rates on the human-written benchmark.
+Model Without lemmas With our lemmas Improvement
+GPT-3.5 2/30 (6.7%) 2/30 (6.7%) ±0.0 pt
+GPT-4o 3/30 (10.0%) 4/30 (13.3%) +3.3 pt
+GPT-5-low 5/30 (16.7%) 6/30 (20.0%) +3.3 pt
+GPT-5-medium 5/30 (16.7%) 8/30 (26.7%) +10.0 pt
+GPT-5-high 8/30 (26.7%) 11/30 (36.7%) +10.0 pt
+Evaluation with Tool Use. We allow GPT-5-high to use either a proof checker or a Python inter-
+preter. The proof checker is identical to the one used for the final correctness evaluation. It executes
+a candidate proof sequence and returns the derived formula together with whether the proof suc-
+ceeded. In the Python-interpreter setting, the model can freely define and execute functions. As
+shown in Table 11, the extracted theorems improve proof success in the prompt-only, proof-checker,
+and Python-interpreter settings. However, tool use itself does not improve performance over the
+prompt-only setting in these experiments. We do not claim that these tool interfaces are optimal.
+Rather, the results show that the extracted theorems can provide complementary knowledge even
+when the LLM has access to external computational tools.
+Table 11: GPT-5-high proof success rates with tool use on the human-written benchmark.
+Setting Without lemmas With our lemmas
+Prompt only 7/30 (23.3%) 9/30 (30.0%)
+With proof checker 7/30 (23.3%) 8/30 (26.7%)
+With Python interpreter 5/30 (16.7%) 8/30 (26.7%)
+C DETAILS OF EXTENSIONS BEYOND PROPOSITIONAL LOGIC
+C.1 EXPERIMENTAL SETTINGS IN LEAN 4
+Proof environment and actions. We construct a Lean 4 environment supporting unary predicates,
+proposition parameters, implication, and universal quantification. There is a single individual type,
+and bound variables use native Lean representations. We do not assume that the individual domain
+is nonempty. The 11 initial actions comprise five schema-push actions for K, S, two forms of uni-
+versal elimination, and distribution of universal quantification over implication, together with MP
+in two stack orientations, universal introduction under three different numbers of premises, and spe-
+cialization. These operations are defined over a restricted formula grammar. The state contains a
+stack of proved formulas and proof objects, the goal formula, the remaining horizon, and the avail-
+able lemmas. Each action checks type and binder consistency and constructs and verifies a Lean
+proof object. Unification and legal-action checks depend on the stack and the action’s applicability
+conditions, without inspecting the goal formula.
+Learning and lemma selection. We run six generations with 25 iterations per generation, 512
+trajectories per iteration, and a seven-action horizon. The policy is randomly initialized in each
+generation, and goals and supervised examples are constructed from reached single-formula stacks.
+The numbers of lemmas added across generations are 20, 10, 5, 2, 1, 0. Generality is determined by
+type-preserving, capture-avoiding one-way substitution. Let n
+g 
+be the number of attempts targeting
+21
+
+Published as a conference paper at ICLR 2027
+theorem g and s
+g 
+the number of successful attempts. Reprovability is estimated as
+ˆ︁p 
+g 
+= 
+s
+g 
++ 1
+n
+g 
++ 2 
+.
+The conditions without generality filtering, without reprovability ranking, and without lemma reuse
+are compared under the same training budget.
+C.2 FIRST-ORDER LOGIC ENVIRONMENT AND INTERNAL EVALUATION
+Axiomatic system and actions. We represent one-variable monadic classical first-order logic over
+nonempty individual domains using S5 syntax. We use the standard S5 axiomatization (Zach, 2025),
+interpreting propositional atoms as unary predicates and the modal operators □ and ♢ as ∀x and ∃x,
+respectively. The eight initial actions comprise pushes of the following six axiom schemas, MP, and
+universal generalization. Negation is defined as ¬A := A → ⊥.
+Table 12: Axiom schemas in the S5-based environment.
+Axiom Schema
+Ax1 A → (B → A)
+Ax2 (A → (B → C)) → ((A → B) → (A → C))
+Ax3 (¬A → ¬B) → (B → A)
+K ∀x(A → B) → ((∀xA) → ∀xB)
+T (∀xA) → A
+5 ¬∀xA → ∀x¬∀xA
+MP standardizes the schema variables of the top two formulas apart, unifies them, and returns the
+consequent to the stack. Universal generalization replaces the proved formula A at the top of the
+stack with ∀xA. The stack contains no unproved assumptions.
+Learning. We run six generations with 25 iterations per generation, 8,192 trajectories per itera-
+tion, and a seven-action horizon. The policy and goal buffer are reinitialized in each generation,
+while selected lemmas are retained for subsequent generations. The numbers of added lemmas are
+20, 10, 5, 2, 1, 0.
+C.3 GENERATION OF THE 300 QUANTIFIED PROBLEMS
+We use the same generator as for the original Extreme Hard problem set. First, we uniformly sample
+a binary-tree shape with 20 implications and independently assign each leaf a uniformly sampled
+symbol from A, B, C, ⊥. For valid formulas, we repeatedly generalize while preserving validity by
+replacing some or all occurrences of an identical subformula with a fresh variable. Candidates are
+considered in increasing order of the reduction in implication count, with ties broken by canoni-
+cal reverse Polish notation. The main selection conditions require that a formula is absent from a
+fixed theorem pool with recorded proofs of at most 19 actions and contains no proper compound
+subformula that is valid or unsatisfiable. We construct quantified problems from the resulting propo-
+sitional formulas and divide them into three groups according to the number of implications before
+quantification. Each group contains 100 problems, giving 300 problems in total.
+Table 13: Difficulty groups for quantified problems.
+Problem set Implications before quantification Problems
+Easy 7–9 100
+Hard 10–12 100
+Extreme Hard 13–20 100
+22
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

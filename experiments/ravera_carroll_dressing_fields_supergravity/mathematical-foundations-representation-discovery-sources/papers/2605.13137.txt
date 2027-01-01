@@ -1,0 +1,141 @@
+alphaXiv: https://www.alphaxiv.org/abs/2605.13137
+GitHub: https://github.com/frenzymath/LeanSearch-v2
+
+## Detailed Report: LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving
+
+### 1. Authors and Institution(s)
+
+The research was conducted by a team of eight authors:
+*   Guoxiong Gao: School of Mathematical Sciences, Peking University; IQuest Research
+*   Zeming Sun: School of Mathematical Sciences, Peking University; Research Institute for Mathematical Sciences, Kyoto University
+*   Jiedong Jiang: Westlake Institute for Advanced Study, Westlake University
+*   Yutong Wang: School of Mathematical Sciences, Peking University; IQuest Research
+*   Jingda Xu: IQuest Research
+*   Peihao Wu: IQuest Research
+*   Bryan Dai: IQuest Research (Corresponding Author)
+*   Bin Dong: Beijing International Center for Mathematical Research and the New Cornerstone Science Laboratory, Peking University; Center for Machine Learning Research, Peking University; Center for Intelligent Computing, Great Bay Institute for Advanced Study, Great Bay University; Zhongguancun Academy (Corresponding Author)
+
+### 2. How This Work Fits into the Broader Research Landscape
+
+The work on LeanSearch v2 is positioned within the expanding field of automated theorem proving and formal verification, specifically focusing on the Lean 4 proof assistant and its core library, Mathlib. The landscape is characterized by increasing acceptance of formalization in mathematics and advancements in AI systems for generating formal proofs. A critical challenge within this ecosystem is the efficient retrieval of existing library lemmas, which can significantly shorten proof derivations and align with community coding standards that prioritize generality and discourage duplication.
+
+The paper identifies two existing research lines that address adjacent problems but do not fully encompass the scope of "global premise retrieval":
+1.  **Semantic Search Engines:** Tools like Moogle, Loogle, LeanSearch (v1), LeanExplore, and Lean Finder aim to find individual declarations based on a natural-language query. These systems typically return a ranked list of single, relevant items.
+2.  **Premise Selection Systems:** Approaches such as ReProver, LeanStateSearch, and LeanPremise retrieve premises conditioned on a local proof state. These systems operate at a tactic-level granularity, predicting useful lemmas for a single intermediate step in a proof, rather than considering the requirements of an entire theorem.
+3.  **Reasoning Retrieval:** Catalyzed by benchmarks like BRIGHT, this line advances retrieval for queries requiring multi-step inference through reasoning-aware encoders, multi-stage pipelines, and LLM-based reranking. However, existing benchmarks in this area often evaluate document relevance independently and have not specifically addressed scenarios involving multiple, disparate premises required for a coherent formal proof, nor the specificities of formal languages like Lean.
+
+LeanSearch v2 addresses a gap by developing a system specifically designed for "global premise retrieval"—the task of identifying a logically coherent *set* of library lemmas, potentially dispersed across different mathematical areas, that are necessary for an entire theorem's proof, considering the overall proof strategy rather than isolated tactic steps or individual keyword matches. This distinct problem formulation seeks to bridge the gap between single-declaration search and local premise selection, integrating reasoning-intensive retrieval techniques into the formal mathematics domain.
+
+### 3. Key Objectives and Motivation
+
+The primary objective of this research is to formulate and address the problem of **global premise retrieval** within the Lean 4 theorem proving environment. This task is defined as identifying a scattered set of library lemmas whose joint application enables a concise proof for an entire theorem, rather than just matching a query or simplifying a single tactic step.
+
+The motivation for this objective stems from several factors:
+*   **Mathlib's Scale and Complexity:** Mathlib, with over a hundred thousand verified declarations spanning diverse mathematical fields, presents a challenge for users and automated provers to locate relevant lemmas. Its growth necessitates effective retrieval mechanisms.
+*   **Limitations of Existing Tools:** Current semantic search engines primarily find individual declarations, which is insufficient when a proof relies on multiple, interconnected lemmas from different modules. Premise-selection systems, while useful for tactic-level proving, do not provide the overarching set of premises required for an entire theorem's logical architecture. Neither category is designed to recover a coherent set of premises linked by an internal proof strategy.
+*   **Nature of Mathematical Proofs:** Advanced mathematical proofs frequently depend on a handful of supporting results that are not lexically related to the problem statement but are connected by the logical structure of the proof strategy. An example provided in the paper illustrates proving the irreducibility of a cyclotomic polynomial, which requires lemmas about geometric sums and cyclotomic polynomials, none of which share vocabulary with the problem statement.
+*   **Efficiency in Automated Proving:** Without effective global premise retrieval, AI systems may repeatedly re-prove local versions of existing library lemmas, leading to computational waste and increased proof difficulty. Effective retrieval ensures that AI systems can leverage the full power of the library, aligning with Mathlib's community standards that prioritize reuse and generality.
+*   **Bridging Proof Compilation and Idiomatic Proofs:** While advanced AI agents can sometimes compensate for weaker retrievers or prove lemmas locally, identifying and utilizing existing results remains crucial for generating efficient and idiomatic proofs that adhere to community practices and leverage established mathematical knowledge.
+
+To achieve this primary objective, the paper sets out to:
+*   Develop **LeanSearch v2**, a two-mode retrieval system capable of addressing both single-query search and global premise retrieval.
+*   Construct novel, expert-curated benchmarks, **MathlibQR** for single-query search and **MathlibMPR** for set-valued premise retrieval, to facilitate rigorous evaluation.
+*   Demonstrate that the system's retrieval quality translates into improved success rates in downstream proof generation tasks.
+
+### 4. Methodology and Approach
+
+LeanSearch v2 operates in two distinct but interconnected modes: Standard mode and Reasoning mode.
+
+#### 4.1 Standard Mode
+
+Standard mode functions as a standalone search engine for individual Mathlib declarations and serves as the underlying retrieval substrate for Reasoning mode. It consists of two main components:
+
+1.  **Informalized Corpus Preparation:**
+    *   **Declaration Extraction:** Mathlib v4.28.0-rc1 declarations (definitions, theorems, type classes, instances, etc.) are extracted using Jixia, an open-source static analysis tool for Lean 4. Jixia was extended to extract hidden compiler-generated declarations, recover declarations from elaborated terms, and support customized Lean runtime options for accurate representation.
+    *   **Bottom-up Hierarchy Informalization:** The extracted declarations form a directed acyclic graph (DAG) based on their dependencies. This graph is topologically sorted, and declarations are informalized bottom-up. This means that when a declaration is informalized, the already-informalized descriptions of its dependencies are provided as context. This strategy aims to produce more grounded natural-language descriptions by leveraging mathematical concepts rather than formal identifiers.
+    *   **Informalization Process:** Informalization is performed using Qwen3-32B, a large language model (LLM), with task-specific prompts. Gemini 2.5 Pro serves as a fallback for cases where Qwen3-32B fails. Each corpus item stores comprehensive metadata including declaration kind, fully qualified name, type signature, value (for definitions, classes, instances), source location, dependencies, and the generated informalized description.
+
+2.  **Embedding and Reranker Retrieval Pipeline:**
+    *   **Embedding Model:** Each corpus item is converted into a fixed-dimensional vector using Qwen3-Embedding-8B, a general-purpose embedding model. A structured passage is composed for each item, combining a task instruction with formatted formal and informal information (declaration kind, type signature, informalized description, and value for certain kinds). These passages are then embedded and indexed for cosine-similarity retrieval.
+    *   **Reranker Model:** The top-50 candidates from the embedding retrieval are then reranked by Qwen3-Reranker-8B. This model scores each query-candidate pair by predicting a binary relevance token, using the probability of "yes" as the score. The reranker also receives a kind-aware instruction, particularly for definition-type declarations, to address previously observed retrieval difficulties for these items.
+    *   **No Task-Specific Fine-tuning:** Crucially, neither the embedder nor the reranker is fine-tuned on Mathlib-specific data. Domain knowledge is integrated through the informalization process and kind-aware prompting, aiming for maintainability and transferability to other formal libraries.
+
+#### 4.2 Reasoning Mode
+
+Reasoning mode builds upon Standard mode to address global premise retrieval through an iterative "sketch-retrieve-reflect" loop:
+
+1.  **Sketch Generation and Revision:**
+    *   Given a formal theorem statement and an informal description, a **sketch generator** (Claude Sonnet 4.5) proposes a step-by-step proof outline. Each step includes a natural-language description of the mathematical move, any auxiliary context, and a retrieval query formatted for Standard mode. The generator focuses on committing to a proof strategy and identifying the *type* of results needed, without specifying exact Mathlib lemmas.
+    *   A **sketch reviser** (Claude Sonnet 4.5), when invoked, consumes a previously rejected sketch and structured feedback from the judge to produce a revised proof outline.
+
+2.  **Document Filter:**
+    *   For each sub-query generated by a sketch step, Standard mode returns a ranked list of candidate declarations. A **filter LLM** (Kimi K2 Instruct) inspects each candidate's metadata (kind, type signature, value, informalized statement) alongside the query. It independently labels each candidate as relevant or irrelevant, with the critical capability of returning an empty set if no genuinely useful candidates are found for a given step. This "empty signal" allows the judge to differentiate between "support found" and "no support found."
+
+3.  **Feasibility Judge and Reflection Loop:**
+    *   After all filtered outputs for a sketch are collected, a **feasibility judge** (Claude Sonnet 4.5) inspects the complete filtered map. It decides if the sketch is supported by the retrieved library premises.
+    *   If accepted, the loop terminates. The per-query filtered lists are then pooled using an nDCG-style rank discount (sum of 1/log₂(rank+2) contributions for each declaration across all lists it appears in) to form reasoning mode's final output.
+    *   If the sketch is deemed unsupportable, the judge generates structured feedback, detailing which steps failed and why (e.g., missing premise, alternative proof route suggested, unsatisfiable type constraint). This feedback is routed to the sketch reviser, initiating another iteration.
+    *   The loop is capped at three rounds of revision beyond the initial sketch. If no sketch is accepted within this limit, the latest filtered output is taken.
+
+Standard mode is treated as a black-box retrieval service by reasoning mode, meaning reasoning mode only issues natural-language queries and processes ranked results, without directly interacting with the embedder or reranker components. This modularity allows independent improvement of each mode.
+
+### 5. Main Findings and Results
+
+The research evaluates LeanSearch v2 across three tasks using two newly developed benchmarks: MathlibQR (200 declarations, 946 queries) for single-query search, and MathlibMPR (69 theorems with expert-annotated premise groups) for global premise retrieval.
+
+#### 5.1 Search Task (MathlibQR)
+
+This task evaluates the performance of LeanSearch v2's Standard mode as a Mathlib search engine, comparing it against LeanExplore, LeanFinder, and a retriever-only ablation of LeanSearch v2. The evaluation focuses on a fair subset of 810 query rows whose ground-truth declarations exist in all compared systems' Mathlib snapshots. Metrics include nDCG@k, Recall@k, and an LLM-as-judge mean rank.
+
+*   **Quantitative Performance:** LeanSearch v2 (rerank) achieved an **nDCG@10 of 0.623**, surpassing the next-best system (LeanFinder) which recorded 0.533. For Recall@10, LeanSearch v2 (rerank) obtained **0.780** compared to LeanFinder's 0.698.
+*   **LLM Judge Evaluation:** In a blinded evaluation where Claude Sonnet 4.5 ranked the top-5 returns of each system, LeanSearch v2 (rerank) achieved a **mean rank of 1.63**, indicating superior perceived relevance compared to the next-best system (LeanSearch v2 retriever-only) at 2.18, and LeanFinder at 2.87.
+*   **Reranker Contribution:** The reranker component in Standard mode provided a significant improvement, accounting for approximately +10 nDCG/Recall points at k ≤ 10. Kind-aware prompting further contributed +2–3 points.
+
+#### 5.2 Global Premise Retrieval Task (MathlibMPR)
+
+This task evaluates LeanSearch v2's Reasoning mode in retrieving the full set of library lemmas required for an entire theorem's proof, comparing it against reasoning-intensive retrievers (INF-X, ReasonIR, DIVER) and Lean-side premise-selection systems (ReProver, LeanPremise, LeanStateSearch). Metrics include Recall (group)@k (fraction of ground-truth premise groups hit) and Covered@k (whether a complete proof routing has all premise groups hit).
+
+*   **Superior Group Recall:** LeanSearch v2 (reasoning mode) recovered **46.1% of ground-truth premise groups within 10 retrieved candidates (Recall@10 (group))**, which was higher than the DIVER full pipeline (38.0%), the strongest reasoning baseline.
+*   **Higher Proof Coverage:** For the Covered@10 metric, Reasoning mode achieved **30.4%**, indicating that for 30.4% of queries, a complete proof routing had all its premise groups hit within the top-10 retrieved candidates. This was also higher than the DIVER full pipeline (24.6%).
+*   **Outperformance over Baselines:** Reasoning mode consistently led across all reported k values and metrics compared to both reasoning retrievers and premise-selection baselines. Premise-selection systems demonstrated proportionally lower recall (e.g., LeanStateSearch at 9.3% Recall@10 (group)), which the authors attribute to a scope mismatch as these systems focus on local proof states rather than global premise sets.
+*   **Reasoning Mode Loop Effectiveness:** The iterative sketch-retrieve-reflect loop showed that 66.7% of queries resulted in an accepted sketch, with nearly two-thirds of these accepted on the initial sketch without revision. The judge's feedback and revision mechanism contributed to improving retrieval quality.
+
+#### 5.3 Prove Task (FATE-H and MathlibMPR-Prop)
+
+This downstream evaluation assesses whether the observed retrieval quality translates into improved end-to-end proof success when various retrievers are integrated into a fixed proof-generation workflow (a simple reflection loop). The task uses FATE-H (100 algebra problems) and MathlibMPR-Prop (50 problems, a subset of MathlibMPR).
+
+*   **Highest Proof Success Rate:** LeanSearch v2 (reasoning mode) achieved the highest proof success on both datasets:
+    *   **20.0%** on FATE-H, compared to 16.0% for INF-X-Retriever (next-best retriever) and 4.0% for the no-retrieval baseline.
+    *   **14.0%** on MathlibMPR-Prop, compared to 10.0% for LeanFinder and INF-X-Retriever (next-best retrievers) and 4.0% for no retrieval.
+*   **Correlation with Retrieval Quality:** The relative ordering of retrieval systems in the proof task corresponded to their performance in the global premise retrieval task, indicating that retrieval quality propagates to end-to-end proof success without being attenuated by the prover loop. The Lean-side semantic search engines, queried only during reflection, positioned between the no-retrieval baseline and the retrievers that processed the full theorem statement upfront.
+*   **Ablation Study (Reflection Rounds):** An ablation showed that the full reflection loop in reasoning mode (with up to 3 revisions) added 4 percentage points of solved problems on FATE-H (20% vs 16% for a no-reflection variant), confirming the value of the judge-driven revision step.
+
+### 6. Significance and Potential Impact
+
+This research contributes to the field of automated theorem proving and formal mathematics by addressing a defined challenge: global premise retrieval.
+
+**Significance:**
+*   **Problem Formulation:** The work formally defines "global premise retrieval," distinguishing it from existing semantic search and premise selection tasks. This formulation highlights a critical need in leveraging large formal libraries like Mathlib for complete proof strategies.
+*   **Novel Benchmarks:** The introduction of MathlibQR and MathlibMPR provides new, expert-curated evaluation resources. MathlibQR supports single-query search, while MathlibMPR is specifically designed for set-valued premise retrieval, featuring structured premise groups and alternative proof routings. These benchmarks facilitate standardized evaluation and comparison of systems for reasoning-intensive retrieval in formal mathematics.
+*   **System Development (LeanSearch v2):** The proposed LeanSearch v2 system, with its two-mode architecture, demonstrates an effective approach to this problem.
+    *   Its Standard mode achieves high performance in general Mathlib search without domain-specific fine-tuning, leveraging a hierarchy-informalized corpus and an embedding-reranker pipeline. This suggests a transferable approach for rapidly evolving formal libraries.
+    *   Its Reasoning mode integrates LLM-based reasoning (sketching, filtering, judging, reflecting) with the retrieval substrate to iteratively identify a coherent set of lemmas for an entire proof, a capability not previously demonstrated in this domain.
+*   **Performance Advancement:** LeanSearch v2 consistently achieved higher scores on the newly introduced benchmarks compared to various baselines, including advanced reasoning-intensive retrievers and premise-selection systems. This indicates a measurable improvement in the ability to identify relevant premise sets for complex proofs.
+*   **Downstream Impact on Proof Generation:** The controlled downstream evaluation confirms that the improved retrieval quality directly contributes to higher end-to-end proof success rates. This establishes retrieval as a distinct and impactful axis of progress for formal mathematics, complementing advancements in tactic generation and proof planning.
+*   **Integration of Reasoning Retrieval Techniques:** This work represents an application of reasoning-retrieval techniques, which originated in informal text corpora, to the specific challenges of formal premise retrieval in Lean, thereby extending the utility and scope of these methods.
+
+**Potential Impact:**
+*   **Enhanced Formalization Efficiency:** By streamlining the process of finding necessary lemmas, LeanSearch v2 could significantly reduce the manual effort and cognitive load for human formalizers, making formal mathematics more accessible and efficient.
+*   **Improved Automated Provers:** The system offers a more capable retrieval component for AI-driven theorem provers, enabling them to construct more efficient, idiomatic, and robust proofs by effectively leveraging existing library content. This could lead to a reduction in redundant proof efforts and improved proof generation capabilities for complex mathematical problems.
+*   **Standardization of Retrieval Evaluation:** The introduced benchmarks and task formulations could help establish common ground for future research in retrieval for formal mathematics, fostering comparative studies and targeted advancements.
+*   **Transferability:** The methodology's language-agnostic design principles, particularly the lack of domain-specific fine-tuning for core models and the reliance on informalized descriptions, suggest potential for adaptation and transfer to other proof assistants (e.g., Coq, Isabelle) and their respective libraries, contributing to broader advancements in AI for formal verification.
+
+**Limitations:**
+*   The evaluation is exclusively on Lean 4/Mathlib, and empirical transferability to other provers needs further demonstration.
+*   The downstream experiment uses a minimal reflection loop. The system's behavior within more complex agent systems that integrate retrieval with planning and tactic generation for repository-level formalization remains unexplored.
+*   The focus is on retrieval for proof construction, not other retrieval-intensive Lean tasks like locating definitions or navigating type-class hierarchies.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

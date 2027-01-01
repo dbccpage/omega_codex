@@ -1,0 +1,98 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2611.shared-representations-scientific-discovery",
+    "title": "By Their Own Making: Shared Representations, Emergent Capabilities, and the Discovery Regime in Science",
+    "abstract": "Science advances by inventing languages: numerals made quantity portable, mathematics stated laws, and computation made nonlinear equations tractable. We propose that learned multimodal representations constitute a fourth, self-composing language of science, moving AI from compressing existing knowledge to expanding the representations and instruments of discovery. Three information-theoretic propositions link cross-modal compression, emergent composition, and epistemic limits of static archives. Across 14 foundation models (7.5M–32.8B), scaling shifts from syntactic to scientific-content compression as physical reasoning accuracy reaches 96.7%. Whereas passive scaling fails on unmeasured processes, coupling Qwen3-4B to atomistic simulations cuts unseen-alloy stress error from 7.93 to 0.95 GPa while preserving equilibrium physics (𝑅² = 0.93). Self-organizing swarms of up to 256 agents invent structural descriptors and executable constitutive laws, reaching 𝑅² = 0.80 and 0.98 GPa error on unseen crystals while developing distinct weight-space specializations. Across physical domains, 256 Gemma-4 agents compose categorical string diagrams verified in Lean 4 and multiphysics simulators, yielding 4.61-fold as many successful formal verifications as frozen retrieval and revealing an exploration–consolidation trade-off. These findings establish an architecture where AI systems construct representations, compose mechanisms, and expand scientific capabilities through verified consequences of their own making.",
+    "publicationDate": "2026-11-28T00:00:00.000Z",
+    "votes": 59
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.31380",
+    "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+    "abstract": "Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems, growth degree and the number of possible answers predict sample complexity poorly; among nilpotent groups, higher nilpotency class generally requires more data in models with 0.8M to 85M parameters. (3) In UT_4, a model trained to predict the lower-weight coordinates learns the highest-weight coordinate more reliably, even when it predicts that coordinate first; given them as input instead, it needs eight times as many examples at L=8. (4) In a synthetic corpus calibrated on Mathlib's dependency graph, training on intermediate statements lowers the negative log-likelihood of novel compositions by up to 36%; at 25M parameters the gain is less consistent. Stating reusable intermediate results in training data may therefore help models learn mathematics.",
+    "publicationDate": "2026-12-18T00:17:21.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.04596",
+    "title": "Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement",
+    "abstract": "Continual learning becomes a single mathematical problem when a learning system is treated as a causal process that must keep its future-relevant relations usable while incorporating new interaction. We introduce Generalized Residual Closure (GRC), whose primitive is a contract-relative residual between a predicted joint continuation and the continuation returned by the world. A recursive semi-closed system maintains a callable relation kernel, an active expansion ring, a compressed closure memory, a recurrent state, and a representation language. Its memory stores closure-continuation kernels that preserve outputs, effects, successors, feedback, and the next update. The update is one minimal lawful closure operation. It transforms an existing relation, carries the system to a finer representation, or performs both. Task boundaries are optional metadata, and training, inference, memory, control, and architecture change are instances of one process. We give GRC-Continual, an implementation that wraps gradient, replay, retrieval, Bayesian, energy, diffusion, reinforcement-learning, and control solvers inside the same residual-routing and authorization loop. Existing methods arise as restricted coordinate, scale, or memory sectors of this kernel. The resulting theory supplies a direct contract-relative foundation for persistent learning, certified causal transport, and recursive self-improvement across model classes and system scales.",
+    "publicationDate": "2026-12-02T20:16:02.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.20922",
+    "title": "Defining and Generating Compositional Structure",
+    "abstract": "Compositional structure is pervasive in nature and across scales: atoms combine into molecules, molecules into cells, and cells into organisms, while further compositional hierarchies appear within each level. More broadly, compositionality, the reuse and recombination of parts into novel structures, is a fundamental source of interesting complexity in both natural and artificial systems. Yet despite its importance, and despite our apparent ease in recognizing it, mathematical accounts capturing what we intuitively mean by compositional structure remain limited. Here, we fill this gap by formalizing a simple idea: compositional structure emerges when parts, considered together, reveal shared structure that is not captured when those parts are modeled separately. We express this idea using algorithmic information theory, the mathematics of information and compression, which provides a natural way to identify structure in arbitrary data without specifying in advance what that structure must look like. Applied across scales, our definition informs where and how compositional structure emerges within an object. Using tractable approximations, we then invert the framework to generate compositional objects: we specify the desired form of their compositional structure without prescribing their particular content, and optimize directly over strings and images. The resulting objects exhibit readily recognizable hierarchical reuse and part-whole organization, suggesting that the definition captures compositional structure rather than merely complexity, regularity, or shared information. Finally, we discuss implications for machine learning, including a new perspective on depth in neural architectures and principles for constructing compositional data curricula capable of supporting open-ended learning.",
+    "publicationDate": "2026-10-14T20:52:33.000Z",
+    "votes": 17
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.16535",
+    "title": "Learning, Compression, and Meta-Complexity",
+    "abstract": "The idea that learning is closely tied to compression has long served as both a powerful principle and, at times, an informal analogy across machine learning and learning theory. Here we focus on settings in which that intuition can be made mathematically precise, surveying formal connections among learning algorithms, data compression, and computational complexity theory, with an emphasis on recent progress and current frontiers. We describe how techniques from complexity theory can guide the design of both supervised and unsupervised learning algorithms with provable guarantees, and conversely, how learning algorithms can yield new insights and results in complexity theory. A central theme is the role of data compression as a bridge between learning and complexity, especially through an area called meta-complexity, which studies the computational difficulty of compression problems and time-bounded variants of Kolmogorov complexity.",
+    "publicationDate": "2026-10-12T10:23:04.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.06304",
+    "title": "Teaching a Minimalist Machine to Discover Recursive Programs for Arithmetic",
+    "abstract": "Humans can often acquire and synthesize complex, recursive concepts from minimal experience. Leveraging cognitive insights, we propose the Minimalist Machine, a framework for inductive program synthesis designed to model such conceptual learning. The system uses a compact relational subset of Prolog: Programs are searched within a fixed schema of body-free facts and two-body conjunctive Horn clauses. Recursion is not defined by a dedicated metarule. Instead, it emerges when a target predicate is reused inside the body of a learned clause. Inspired by a primary school curriculum, the model is taught through a human-curated, sequential introduction of new concepts in arithmetic. Starting from initially empty knowledge base, it first acquires simple structural predicates, then successor-based state transformations, and finally recursive programs for addition, subtraction, multiplication, and division. Ultimately, this approach yields the fully transparent, inductive reasoning trace necessary for human-like conceptual learning.",
+    "publicationDate": "2026-10-05T13:28:28.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.33708",
+    "title": "A Spectral Theory of Compositional Learning",
+    "abstract": "How does compositional reasoning emerge during learning? We address this question by mathematically analyzing the learning dynamics of deep linear networks. We train these networks in structured synthetic environments and derive a theory linking the structure of experience to compositional learning. Our theory predicts when compositional inferences emerge, whether they are identifiable from the available evidence, and how new linking evidence can rapidly unlock previously unavailable inferences. These results provide a qualitative explanation for several phenomena observed in human cognition. They account for why a composition can fail despite knowing its premises, why similar compositions can emerge at different times, and how a single linking fact can suddenly enable many new inferences. Taken together, these findings establish a mathematical link between the statistical structure of experience and the development of compositional reasoning.",
+    "publicationDate": "2026-09-27T16:12:28.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.15386",
+    "title": "A Compositional Framework for Open-ended Intelligence",
+    "abstract": "Open-ended intelligence is the capacity to adapt to novel problems and environments that are substantially different from those in training. A mathematics of open-ended intelligence requires two pillars: first, a minimal set of representational primitives (e.g., states, actions) and algorithmic primitives (e.g., nearest neighbor); and second, an acquired compositional grammar for selection, recursion, and branching that produces sequences of operations and recurring motifs. We formalize open-ended intelligence in terms of the compositional closure induced by a finite primitive set $P$ and a set of composition operators $C$. We characterize properties of the induced closure $\\mathcal{L}(P,C)$ that support unbounded compositional generation across families of tasks and worlds. The closure of the two pillars yields infinite adaptive responses across a wide range of settings. The mathematics supports complementary research agendas, including evaluation metrics for explanation and interpretability, and novel architectures where compositional generalization is native. We propose next primitive prediction (NPP) as a novel architectural objective, where training encourages the acquisition of reusable algorithmic primitives and their compositional grammar, such that new solutions are generated through recombination. Given such an objective, curriculum learning and self-play can enable lifelong learning, expanding the closure by discovering reusable primitives and transition motifs across settings. We ground the framework through case studies in physics, evolution, and neuroscience.",
+    "publicationDate": "2026-06-13T16:30:32.000Z",
+    "votes": 16
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.09985",
+    "title": "Prospective Compression in Human Abstraction Learning",
+    "abstract": "A core challenge in program synthesis is online library learning: the incremental acquisition of reusable abstractions under uncertainty about future task demands. Existing algorithms treat library learning as retrospective compression over a static task distribution, where the learned library is determined by the corpus of past tasks. However, real-world learning domains are often non-stationary, with tasks arising from a generative process that evolves over time. We propose and test the hypothesis that in non-stationary domains human library learning selects abstractions prospectively: targeting compression of future tasks. We study this question using the Pattern Builder Task, a visual program synthesis paradigm in which participants construct increasingly complex geometric patterns from a small set of primitives, transformations, and custom helpers that carry forward across trials. Using this task, we conduct two experiments with complementary latent curricula, designed to dissociate between behaviors consistent with prospective compression, and alternative library learning accounts. Using six computational models spanning online library learning strategies, we show that human abstraction behavior reflects sensitivity to latent, non-stationary structure in the task-generating process. This behavior is consistent with prospective compression, and cannot be captured by existing retrospective compression-based algorithms, or inductive biases modeled by LLM-based program synthesis.",
+    "publicationDate": "2026-05-11T04:54:23.000Z",
+    "votes": 5
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.17289",
+    "title": "Nothing from Something: Can a Language Model Discover 0?",
+    "abstract": "AI systems based on artificial neural networks are being developed with aspirations of pushing the boundary of human mathematical knowledge. A key question for these systems is how much they can reach beyond their training data. Mathematical discovery requires a strong form of out of distribution generalization; the ability to hypothesize genuinely new - and potentially logically more powerful - mathematical structures. It has been hypothesized that language abilities support such generalizations in human cognition. In this work, we use simple arithmetic as a case study for examining how modern AI models could expand their mathematical horizons, evaluating whether these models can independently discover the concept of \"zero\". We show that (1) language models of a GPT-2 size are unable to perform this generalization at test time regardless of language pretraining, but (2) models can improve substantially after training on tens or hundreds of examples of zero. Additionally, we find that language pretraining reduces the number of required examples by approximately $50\\%$, showing that language abilities can scaffold mathematical discovery in neural models.",
+    "publicationDate": "2026-06-15T20:54:04.000Z",
+    "votes": 7
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2601.21150",
+    "title": "Can Neural Networks Learn Small Algebraic Worlds? An Investigation Into the Group-theoretic Structures Learned By Narrow Models Trained To Predict Group Operations",
+    "abstract": "While a real-world research program in mathematics may be guided by a motivating question, the process of mathematical discovery is typically open-ended. Ideally, exploration needed to answer the original question will reveal new structures, patterns, and insights that are valuable in their own right. This contrasts with the exam-style paradigm in which the machine learning community typically applies AI to math. To maximize progress in mathematics using AI, we will need to go beyond simple question answering. With this in mind, we explore the extent to which narrow models trained to solve a fixed mathematical task learn broader mathematical structure that can be extracted by a researcher or other AI system. As a basic test case for this, we use the task of training a neural network to predict a group operation (for example, performing modular arithmetic or composition of permutations). We describe a suite of tests designed to assess whether the model captures significant group-theoretic notions such as the identity element, commutativity, or subgroups. Through extensive experimentation we find evidence that models learn representations capable of capturing abstract algebraic properties. For example, we find hints that models capture the commutativity of modular arithmetic. We are also able to train linear classifiers that reliably distinguish between elements of certain subgroups (even though no labels for these subgroups are included in the data). On the other hand, we are unable to extract notions such as the concept of the identity element. Together, our results suggest that in some cases the representations of even small neural networks can be used to distill interesting abstract structure from new mathematical objects.",
+    "publicationDate": "2026-01-29T01:18:22.000Z",
+    "votes": 3
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2511.07932",
+    "title": "Computational Blueprints: Generating Isomorphic Mathematics Problems with Large Language Models",
+    "abstract": "Personalized mathematics education is growing rapidly, creating a strong demand for large sets of similar practice problems. Yet existing studies on mathematics problem generation have focused on data augmentation for training neural language models rather than on direct educational deployment. To bridge this gap, we define a new task, Isomorphic Math Problem Generation (IMPG), designed to produce structurally consistent variants of source problems. Subsequently, we explored LLM-based frameworks for automatic IMPG through successive refinements, and established Computational Blueprints for Isomorphic Twins (CBIT). With meta-level generation and template-based selective variation, CBIT achieves high mathematical correctness and structural consistency while reducing the cost of generation. Empirical results across refinements demonstrate that CBIT is superior on generation accuracy and cost-effectiveness at scale. Most importantly, CBIT-generated problems exhibited an error rate 17.8% lower than expert-authored items, with deployment to 6,732 learners on a commercial education platform yielding 186,870 interactions.",
+    "publicationDate": "2025-11-11T07:29:50.000Z",
+    "votes": 0
+  }
+]

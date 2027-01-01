@@ -1,0 +1,182 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2608.14322",
+    "title": "Solving QBF with Counterexample Guided Refinement",
+    "abstract": "We propose two novel approaches for using Counterexample-Guided Abstraction Refinement (CEGAR) in Quantified Boolean Formula (QBF) solvers. The first approach develops a recursive algorithm whose search is driven by CEGAR (rather than by DPLL). The second approach employs CEGAR as an additional learning technique in an existing DPLL-based QBF solver. Experimental evaluation of the implemented prototypes shows that the CEGAR-driven solver outperforms existing solvers on a number of families in the QBF-LIB and that the DPLL solver benefits from the additional type of learning. Thus this article opens two promising avenues in QBF: CEGAR-driven solvers as an alternative to existing approaches and a novel type of learning in DPLL.",
+    "publicationDate": "2026-08-14T14:07:20.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...Carnegie Mellon University, Pittsburgh, PA, USA\nAbstract. We propose two novel approaches for using Counterexample-Guided Abstraction Refine-\nment (CEGAR) in Quantified Boolean Formula (QBF) solvers. ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...sity, Pittsburgh, PA, USA\nAbstract. We propose two novel approaches for using Counterexample-Guided Abstraction Refine-\nment (CEGAR) in Quantified Boolean Formula (QBF) solvers. The first approach dev..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.22404",
+    "title": "Symbolic Abstraction Refinement",
+    "abstract": "Autonomous systems choose actions whose outcomes are uncertain and are subject to time constraints. Probabilistic timed automata (PTAs) model exactly this, and verifying one answers a question about the system's decision-making: the maximum probability of reaching a goal, or the minimum probability of reaching a hazard, that a controller can guarantee. Verification normally works over symbolic states, each pairing a discrete location with a region of clock values, and its difficulty is that the best behavior generally varies within such a region. The PRISM verifier's most capable PTA method responds by splitting regions until each is uniform, rebuilding the transitions that reach them and propagating the split backward through the state graph of a stochastic game, a cascade of graph reconstruction that partitions regions the property never depends on. We present SYMAR, which instead makes the value function symbolic: each symbolic state carries a function from sub-regions of its clock region to probability bounds, so refinement is the appearance of new sub-regions in that function, and previously generated states are never split nor their incoming transitions reconstructed. Both sources of PTA nondeterminism, the timing and the choice of actions, are captured implicitly by the preimage computation that produces those sub-regions. Heuristic forward search then bounds how much refinement is done at all, expanding an And-Or graph from the initial state along the most promising behaviors so that effort is confined to the property-relevant fragment, guided by bounds and preferred actions from a single unrefined run of the existing method; a partial-refinement backup keeps the otherwise combinatorial sub-region count lean, and every stored interval provably contains the true probability. On the PRISM PTA benchmarks, whose subproblems recur in autonomous systems (distributed agreement under contention, leader election, and self-configuration without central coordination), SYMAR is up to 108x faster, solves an instance on which the existing method exhausts the time limit, and is markedly less sensitive to the deadline constant, resolving one instance in a 37-node search graph, unchanged as the deadline triples, where the existing method needs 86,380 abstract states and 73 refinement rounds.",
+    "publicationDate": "2026-11-17T08:45:57.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... Gottlieb & Skovbekk\nThis work is licensed under the\nCreative Commons Attribution License.\nSymbolic Abstraction Refinement\nDaniel Bryce\nSmart Information Flow Technologies, LLC\nMinneapolis MN 55401, U..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...Skovbekk\nThis work is licensed under the\nCreative Commons Attribution License.\nSymbolic Abstraction Refinement\nDaniel Bryce\nSmart Information Flow Technologies, LLC\nMinneapolis MN 55401, USA\ndbryce@si..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.17304",
+    "title": "NeuroAbs: A Neuro-Symbolic RTL Abstraction Framework for Property Checking Acceleration",
+    "abstract": "Formal verification is a crucial technique for ensuring the functional correctness of hardware designs. In the context of property checking, a key challenge is how to efficiently prove a user-specified property in the face of increasingly complex RTL designs. To address this challenge, abstraction techniques are often employed to reduce system complexity and accelerate the verification process. However, prior RTL abstraction methods either require significant manual effort or rely on rule-based techniques that lack flexibility. This paper introduces NeuroAbs, a neuro-symbolic framework for RTL abstraction. NeuroAbs first uses LLM-assisted RTL analysis to identify signals suitable for abstraction. It then combines LLM-based abstraction with an AST-based symbolic RTL representation to better align the generated abstraction with the intended transformation. The soundness of each abstraction is checked using satisfiability modulo theories (SMT) solving. If the abstraction is too coarse for a successful proof, NeuroAbs applies counterexample-guided abstraction refinement (CEGAR) to iteratively refine the model. Experimental results show that NeuroAbs significantly improves the efficiency of hardware property checking across a range of verification tasks.",
+    "publicationDate": "2026-08-18T02:58:05.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...theories (SMT) solving. If the abstraction is too coarse for a success-\nful proof, NeuroAbs applies counterexample-guided abstraction\nrefinement (CEGAR) to iteratively refine the model. Experimental\nr..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "NeuroAbs: A Neuro-Symbolic RTL Abstraction Framework for\nProperty Checking Acceleration\nZhiyuan Yan\n1\n, Xiaofeng Zhou\n2\n, Ziyue Zheng\n1\n, Ziyi Yang\n1\n, Wenbin Che\n1\n,\nWei Zhang\n2\n, Yangdi Lyu\n1\n, and ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.22523",
+    "title": "Path Abstraction for Markov Reward Models: An Isabelle Formalisation in a Free Monoid View",
+    "abstract": "The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. In this paper, we first extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to work with Isabelle's standard HOL-Analysis library. We mechanise the path abstraction algorithm and its key correctness properties of well-definedness and monotonic absorption, establishing the preservation of reachability probabilities and expected rewards. Proving the convergence of these quantities on relevant path sets is aided by our use of the lightweight free monoid semantics in place of the standard measure-theoretic one used in established Isabelle formalisations of Markov models. We obtain a verified abstract implementation of path abstraction in Isabelle/HOL, providing a foundation for refinement to efficient executable code and integration with probabilistic model checkers.",
+    "publicationDate": "2026-11-17T10:16:55.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Path Abstraction for Markov Reward Models:\nAn Isabelle Formalisation in a Free Monoid View\nArnd Hartmanns \nand Robert Modderman \n( )\nUniversity of Twente, Enschede, The Netherlands · r.modderman@utwen..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...lities. An alternative, proposed in the\ncontext of path abstraction in probabilistic counterexample refinement,\nis to view them as a transition kernel on the free monoid on the state\nspace, mapping pa..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.37990",
+    "title": "CoopRefine: Point-Guided Box Refinement for Communication-Efficient Cooperative Perception",
+    "abstract": "Cooperative perception shares complementary observations across viewpoints to mitigate occlusions and blind spots. However, feature extraction and fusion can obscure fine-grained geometric details in point clouds, leaving the positions, dimensions, and orientations of initial bounding boxes imprecise. To address this problem, we propose CoopRefine, a communication-efficient cooperative perception framework that transmits compressed cooperative point clouds and uses the same ego and cooperative point clouds for scene-level initial detection and subsequent object-level box refinement at the receiver. In the first stage, Ego-Guided Spatiotemporal Evidence Enhancement (EG-SEE) combines historical feature fusion with ego-guided residual enhancement to improve the bird's-eye view (BEV) features shared by initial detection and refinement. In the second stage, our core module, Source-Aware Cross-Level Box Refinement (SCBR), uses receiver-generated initial boxes to guide separate re-encoding of local ego and cooperative points. It combines the resulting fine-grained local geometric features with the enhanced BEV features and explicit geometric descriptors to refine box localization without additional communication. Experiments on OPV2V, DAIR-V2X, and V2XSet demonstrate that CoopRefine achieves state-of-the-art BEV AP@0.7 and a superior accuracy--communication trade-off.",
+    "publicationDate": "2026-12-22T22:13:56.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "CoopRefine: Point-Guided Box Refinement for Communication-Efficient\nCooperative Perception\nJunhao Wang\n1 \nEnshu Wang\n1 \nHongfei Xue\n2 \nYi Zhu\n3\nYunnan Yu\n4 \nJingxiang Hao\n1 \nPu Wang\n2 \nLibing Wu\n1\n1\nW..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "Ego points\nCooperative\npoints\nScene-level\ninitial detection\nInitial box\nObject-level\nbox refinement\nRefined box\nCached points\nFigure 1. CoopRefine uses the same point clouds for scene-level\ninitial de..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.24253",
+    "title": "Boundary and Fixture Guided Floorplan Refinement for 3D Indoor Reconstruction",
+    "abstract": "Reconstructing compact and editable 3D indoor models from multi-view RGB images remains challenging because noisy and incomplete scene geometry often leads to missing rooms and incorrectly merged regions. This paper presents a floorplan-mediated reconstruction framework that refines an initial vectorized layout using architectural openings and interior fixtures as complementary structural evidence. Fixture-guided room proposal uses the spatial extents of furnishings outside the predicted layout to recover omitted rooms, while opening-guided region partitioning introduces wall separators to divide incorrectly merged regions. The resulting floorplan explicitly represents architectural structures and fixtures, enabling direct conversion into a compact and editable 3D model. Experiments on the HouseLayout3D benchmark demonstrate improved 3D structural accuracy over representative baselines using only RGB observations. Further evaluation shows that the refinement mitigates the degradation caused by RGB-derived geometry. Component-wise ablations confirm that both refinement stages independently improve floorplan accuracy, with their combination achieving the highest F1 scores.",
+    "publicationDate": "2026-12-15T11:18:12.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Boundary and Fixture Guided Floorplan Refinement\nfor 3D Indoor Reconstruction\nSeunghan Paek\n* \nSung Rok Kwon\n∗ \nJuyong Jeong\n∗ \nJong-Il Park\n†\nHanyang University\n{hameli, ksr9458, tap47492, jipark}@ha..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...GB-derived\ngeometry. Component-wise ablations further validate the\nindividual contributions of both refinement stages. Our con-\ntributions are summarized as follows:\n• We formulate floorplan recovery ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.29645",
+    "title": "Automated Abstraction Refinement for Information Flow Security in Embedded Systems",
+    "abstract": "Information flow analysis (IFA) is a powerful technique for verifying confidentiality and integrity and is therefore highly desirable for security-sensitive embedded systems. However, as these systems are inherently concurrent and time-dependent, existing IFA for embedded systems tend to be either imprecise or expensive. In this paper, we propose an approach to tackle this problem using automatic abstraction refinement. The key idea is to heuristically choose abstraction levels based on information about dependencies between states and detected potential information leakage. Our approach builds on previous work, where we leverage symbolic execution to precisely capture data, control, timing, and event dependencies between processes within an IFA. To capture values symbolically, this analysis uses abstract interpretation. While the existing approach requires manual definition of abstraction levels, our novel contribution in this paper is using carefully designed heuristics to select these levels automatically. The aim is to keep analysis times acceptable while also retaining enough information to decide whether or not illegal information flow is possible. We have implemented our approach for the system design language SystemC and demonstrate its feasibility with experimental results on several shared bus architectures.",
+    "publicationDate": "2026-09-24T12:37:21.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Automated Abstraction Refinement for\nInformation Flow Security in Embedded Systems\n⋆\nJonas Becker-Kupczok\n[0009−0007−9605−006X]\n, Lukas Ernst\n[0009−0002−9394−1821]\n,\nand Paula Herber\n[0000−0002−5349−1..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Automated Abstraction Refinement for\nInformation Flow Security in Embedded Systems\n⋆\nJonas Becker-Kupczok\n[0009−0007−9605−006X]\n, Lukas Ernst\n[0009−0002−9394−1821]\n,\nand Paula Herber\n[0000−0002−5349−1..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.05606",
+    "title": "TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation",
+    "abstract": "Recent advances in 3D generation have enabled the direct mesh generation with explicit vertices and faces, but their outputs may still lack fine details or contain unintended surface gaps. These defects can stem from misplaced or insufficient local vertices and may persist despite connectivity changes. We introduce TopoRefine, a geometry-guided mesh refinement framework that addresses these errors by jointly refining vertex positions and local vertex counts before reconstructing connectivity. Specifically, we encode the input vertices into a shared latent shape representation, from which local vertex allocation is predicted to guide coordinate reconstruction. This couples the number and placement of reconstructed vertices within a common geometric context, keeping local corrections consistent with the overall shape. A vertex-to-face module then reconstructs mesh faces from the refined vertices, incorporating these geometric corrections into the final mesh. Extensive experiments demonstrate state-of-the-art mesh refinement performance, improving geometric accuracy and connectivity quality on outputs from leading mesh generators.",
+    "publicationDate": "2026-12-03T12:49:43.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation\nDongfang Sun\n1,2,∗ \nXianze Fang\n2,∗ \nJingnan Gao\n1,∗,† \nQiyuan Feng\n3,2 \nJiayin Zhu\n4,2\nYunuo Chen\n1 \nJiangjing Lyu\n2,† \nYichao..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...ivity from the refined vertex set.\n• We demonstrate that TopoRefine achieves state-of-the-\nart mesh refinement performance, improving geomet-\nric accuracy and connectivity quality on outputs from\nlead..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.37879",
+    "title": "Rethinking Abstraction in AI",
+    "abstract": "As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of modeling and evaluation: the levels at which abstraction operates, the purpose that selects among them, the ambiguity that keeps alternative interpretations open, and the interaction through which abstractions are revised. We view abstraction as a process of representational reorganization in which levels are constructed and invoked in context. Its purposes range from generalization and problem solving to explanation, communication, and creative exploration, and each goal shapes what an abstraction must preserve. Ambiguity plays a productive role, signaling where an abstraction can be further reified or contextualized. Finally, abstraction is abductive: it proposes, tests, and revises hypotheses about what matters, and interaction with others supplies the surprises and challenges that drive this revision. These observations point to a vision for AI that abstracts, requiring taxonomies of abstraction levels, new evaluation approaches, and methods that abstract productively in human-AI collaboration.",
+    "publicationDate": "2026-11-24T15:58:06.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Rethinking Abstraction in AI\nFilip Ilievski\n1*\n, Zeynep G. Saribatur\n2*\n, Claus-Christian Carbon\n3\n,\nRobert L. Goldstone\n4\n, Pascal Hitzler\n5\n1\nVrije Universiteit Amsterdam, Amsterdam, The Netherlands..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "Contents\n1 Introduction 3\n2 Abstraction as a process 5\n3 Purpose is central 6\n4 Ambiguity as a vehicle 9\n5 Abstraction and interaction 11\n6 Emerging directions 13\n2"
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.04997",
+    "title": "GNN-Guided Ordered-Statistics Decoding with MCTS-Based MRB Refinement",
+    "abstract": "We propose a policy-guided ordered-statistics decoding (Policy-OSD) framework that combines supervised graph neural network (GNN)-guided test error pattern (TEP) traversal with offline Monte Carlo tree search (MCTS)-guided most reliable basis (MRB) refinement to reduce decoding complexity. The framework organizes feasible TEPs into a deterministic tree and replaces conventional Hamming-weight enumeration with policy-guided depth-first traversal. The GNN policy exploits the \\gray{}systematic generator matrix and learns branch decisions from reference root-to-target paths. Separately, offline MCTS explores up to two exchanges between MRB and non-MRB positions, using a reward that prioritizes reference-codeword recovery and favors fewer checked TEPs. The exchanges recorded by MCTS are then distilled into a lightweight online MRB selector. The two components are trained independently offline. Experiments on short linear block codes show substantial reductions in checked TEPs with comparable observed block error rate over the evaluated signal-to-noise ratio (SNR) ranges. \\gray{}\\blue{Decoding-time comparisons, accounting for neural-inference overhead, demonstrate considerable gains in the low-to-medium SNR region.",
+    "publicationDate": "2026-12-03T05:02:22.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "GNN-Guided Ordered-Statistics Decoding with\nMCTS-Based MRB Refinement\nYuan Tian, Chentao Yue, Peng Cheng, Yijie Gao, Gaoyang Pang,\nBranka Vucetic, Life Fellow, IEEE, and Yonghui Li, Fellow, IEEE\nAbstr..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...into\na bit-level score and uses it for both MRB selection and\ncodeword-candidate scoring [26]. Such refinement, however,\nrequires a source prior that is unavailable for general payloads.\nIn this paper..."
+      }
+    ]
+  }
+]

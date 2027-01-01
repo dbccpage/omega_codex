@@ -1,0 +1,158 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2607.12655",
+    "title": "Anti-Unification Completeness Analysis in PVS",
+    "abstract": "In syntactic anti-unification, one is concerned with finding the commonalities between terms, while (uniformly) abstracting their differences. The original goal of anti-unification development in the seventies was to automate inductive reasoning. Recent applications of anti-unification techniques include efficiently transforming sequential code into parallel code, detecting code clones, and preventing software failures. Previous work addressed the elements required to verify, in the Prototype Verification System (PVS), termination and soundness of a functional algorithm based on inference rules for syntactic anti-unification. This paper dissects all aspects required to formally establish the completeness of the rule-based algorithm, highlighting the significant differences in the formalizations of anti-unification and unification.",
+    "publicationDate": "2026-07-14T11:37:57.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...48.3\n© M. Ayala-Rincón et al.\nThis work is licensed under the\nCreative Commons Attribution License.\nAnti-Unification Completeness Analysis in PVS\nMauricio Ayala-Rincón\nUniversidade de Brasília and Uni..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...aliza-\ntions of anti-unification and unification.\nKeywords: Equational Reasoning, Anti-unification, Generalization, Computational Verification, Inter-\nactive Theorem Proving, PVS.\n1 Introduction\nMotiv..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.39429",
+    "title": "A generalization of Kadison's anti-lattice theorem",
+    "abstract": "Kadison's anti-lattice theorem asserts that a von Neumann algebra $\\mathcal{M}$ is a factor if and only if its self-adjoint part $\\mathcal{M}_{sa}$ is an anti-lattice, that is, two elements in $\\mathcal{M}_{sa}$ admit an infimum only when they are comparable. We generalize this theorem in several directions. First, to the setting of JB-algebras: a JB-algebra is prime if and only if it is an anti-lattice. Second, we show that non-trivial infima of finite subsets of a prime JB-algebra do not exist. Third, we show that prime JB-algebras are joint-disjointness-free. For this purpose, we give a functional representation of the Riesz completion of approximate order unit spaces in terms of pure states. Moreover, we prove that unital JB-algebras have sufficiently many inner automorphisms in the sense of Alfsen--Andersen. Finally, we describe the order centre of a (non-unital) JB-algebra, and show it agrees with the ideal centre, the multiplier centre and the bounded continuous functions on its spectrum.",
+    "publicationDate": "2026-12-23T16:12:04.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A generalization of Kadison’s\nanti-lattice theorem\nMark Roelands\n∗\nMathematical Institute, Leiden University, 2300 RA Leiden, The Netherlands\nSamuel Tiersma\n†\nMathematical Institute, Leiden University..."
+      },
+      {
+        "pageNumber": 31,
+        "snippet": "...seen to be a weak*-closed split face of S(A).\nThus the lattices in (i) and (i’) are isomorphic.\n5 A generalization of Kadison’s anti-lattice theorem\nIn this section, we will prove the equivalences in ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.10939",
+    "title": "Higher-Order Pattern Unification Using Scope Graphs",
+    "abstract": "Scope graphs provide an explicit representation of name binding and name resolution that accounts for both lexical and non-lexical scoping, such as modules, imports, qualified references, and forward references. Dependently typed languages add a further challenge as inferring implicit arguments can require higher-order unification, where a solution may depend on variables introduced by surrounding binders.\nThis paper investigates how higher-order pattern unification can be combined with scope-graph-based name binding in Statix, the constraint language of the Spoofax language workbench, whose solver provides only first-order unification. We implement a small dependently typed language whose type checker uses scope graph information to determine which bound variables may occur in a solution and to construct well-scoped higher-order solutions. The implementation covers the pattern cases considered here, but not dynamic pattern unification, since constraints cannot be postponed.\nWe also implement the core of the language in Elpi using Higher-Order Abstract Syntax, where lexical binding and higher-order unification are provided by the meta-language. The comparison shows that HOAS is convenient for lexical binders and higher-order inference, while scope graphs directly represent more general name resolution relations. This suggests that native support for higher-order unification could improve scope-graph-based language implementations without replacing their explicit representation of binding.",
+    "publicationDate": "2026-12-07T12:22:37.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2302.00277",
+    "title": "Anti-unification and Generalization: A Survey",
+    "abstract": "Anti-unification (AU) is a fundamental operation for generalization computation used for inductive inference. It is the dual operation to unification, an operation at the foundation of automated theorem proving. Interest in AU from the AI and related communities is growing, but without a systematic study of the concept nor surveys of existing work, investigations often resort to developing application-specific methods that existing approaches may cover. We provide the first survey of AU research and its applications and a general framework for categorizing existing and future developments.",
+    "publicationDate": "2023-02-01T06:48:40.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:2302.00277v5 [cs.LO] 3 Jun 2023\nAnti-unification and Generalization: A Survey\nDavid M. Cerna\n1∗ \n, Temur Kutsia\n2\n1\nCzech Academy of Sciences Institute of Computer Science (CAS ICS), Prague, Cze..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:2302.00277v5 [cs.LO] 3 Jun 2023\nAnti-unification and Generalization: A Survey\nDavid M. Cerna\n1∗ \n, Temur Kutsia\n2\n1\nCzech Academy of Sciences Institute of Computer Science (CAS ICS), Prague, Cze..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2504.21097",
+    "title": "Nominal anti-unification",
+    "abstract": "We study nominal anti-unification, which is concerned with computing least\ngeneral generalizations for given terms-in-context. In general, the problem\ndoes not have a least general solution, but if the set of atoms permitted in\ngeneralizations is finite, then there exists a least general generalization\nwhich is unique modulo variable renaming and $\\alpha$-equivalence. We present\nan algorithm that computes it. The algorithm relies on a subalgorithm that\nconstructively decides equivariance between two terms-in-context. We prove\nsoundness and completeness properties of both algorithms and analyze their\ncomplexity. Nominal anti-unification can be applied to problems were\ngeneralization of first-order terms is needed (inductive learning, clone\ndetection, etc.), but bindings are involved.",
+    "publicationDate": "2025-04-29T18:12:43.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:2504.21097v1 [cs.LO] 29 Apr 2025\nNominal Anti-Unification\nAlexander Baumgartner\n1\n, Temur Kutsia\n1\n, Jordi Levy\n2\n, and Mateu Villaret\n3\n1 \nResearch Institute for Symbolic Computation\nJohannes K..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...dg.edu\nAbstract. We study nominal anti-unification, which is concerned with\ncomputing least general generalizations for given terms-in-context. In\ngeneral, the problem does not have a least general so..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.18455",
+    "title": "Extended Abstract: From Pattern Unification Towards Pattern Matching Unification",
+    "abstract": "We revisit the role of higher-order unification in dependently typed languages and identify a fundamental limitation of existing pattern-based fragments: their inability to synthesize functions defined by case analysis. Even simple and ubiquitous constraints arising from type inference, particularly from use of induction principles, fall outside the expressive power of Miller patterns and their modern extensions. We observe that such constraints naturally correspond to definitions by dependent pattern matching. Motivated by this correspondence, we propose integrating dependent pattern matching into the unification process. We present a prototype implementation of a small dependently typed language that collects delayed unification constraints and resolves them via a pattern matching compiler. Our approach successfully infers solutions that are rejected by current systems such as Rocq and Lean, suggesting a new direction for unification that unifies type inference and pattern matching compilation.",
+    "publicationDate": "2026-07-20T19:07:47.000Z",
+    "votes": 6
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2407.15510",
+    "title": "Algebraic anti-unification",
+    "abstract": "Abstraction is key to human and artificial intelligence as it allows one to identify common structure in otherwise distinct objects or situations. Anti-unification (or generalization) is the branch of theoretical computer science and artificial intelligence that studies abstraction and has found applications in areas such as inductive logic programming, program synthesis, and analogy-making. To date, anti-unification has been studied almost exclusively from a syntactic perspective. In this paper, we initiate an algebraic (i.e.\\ semantic) theory of anti-unification in the general setting of universal algebra, thereby extending anti-unification from term-based representations to arbitrary algebras and beyond equational theories. In particular, we introduce the notions of algebraic generalization ordering and minimally general generalization, establish basic structural properties, prove compatibility with homomorphisms and isomorphisms, and investigate computability in finite unary algebras and finite algebras via automata-theoretic methods.",
+    "publicationDate": "2024-07-22T09:49:46.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:2407.15510v2 [cs.AI] 1 Jun 2026\nALGEBRAIC ANTI-UNIFICATION\nCHRISTIAN ANTI \n´\nC\nchristian.antic@icloud.com\nVienna University of Technology\nVienna, Austria\nAbstract. Abstraction is key to human an..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "... one to identify common structure in\notherwise distinct objects or situations. Anti-unification (or generalization) is the branch of theoretical computer science\nand artificial intelligence that studi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2512.07595",
+    "title": "Specializing anti-unification for interaction models composition via gate connections",
+    "abstract": "Interaction models describe distributed systems as algebraic terms, with gates marking interaction points between local views. Composing local models into a coherent global one requires aligning these gates while respecting the algebraic laws of interaction operators. We specialize anti-unification (or generalization) via a special constant-preserving variant, which preserves designated constants while generalizing the remaining structure. We develop a dedicated rule-based procedure for computing these generalizations, prove its termination, soundness, and completeness, extend it modulo equational theories, and integrate it into a standard anti-unification framework. A prototype tool demonstrates the approach's ability to recompose global interactions from partial views.",
+    "publicationDate": "2025-12-08T14:40:53.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "1\nSpecializing anti-unification for interaction\nmodels composition via gate connections\nJoel Nguetoum\n12 \n, Boutheina Bannour\n1\n, Pascale Le Gall\n2\n, and Erwan Mahe\n1\n1 \nUniversit´e Paris-Saclay, CEA,..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...es while respecting the algebraic laws of interaction operators. We\nspecialize anti-unification (or generalization) via a special constant-\npreserving variant, which preserves designated constants whi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.23905",
+    "title": "Efficient Rational Unification for miniKanren",
+    "abstract": "We present an efficient algorithm for rational term unification in persistent settings which demonstrates a comparable performance w.r.t. the conventional miniKanren unification with triangular substitution for Herbrand terms. Our algorithm is based on existing Martelli-Rossi approach and uses some adjustments to make the implementation more conventional. We provide certified proofs of principal algorithm properties in the Rocq proof assistant and showcase the results of a comprehensive performance evaluation.",
+    "publicationDate": "2026-07-27T00:36:51.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 2,
+        "snippet": "...” relation “⪯” is defined as follows: 𝜎\n1 \n⪯ 𝜎\n2 \n⇐⇒ ∃𝜎, 𝜎\n2 \n= 𝜎 ⋄ 𝜎\n1\n.\nAlso, we consider a generalization of the most general unifier (MGU) property named “the\nminimal unifying extension”. We..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2310.11136",
+    "title": "Equational Anti-Unification over Absorption Theories",
+    "abstract": "Interest in anti-unification, the dual problem of unification, is on the rise\ndue to applications within the field of software analysis and related areas.\nFor example, anti-unification-based techniques have found uses within clone\ndetection and automatic program repair methods. While syntactic forms of\nanti-unification are enough for many applications, some aspects of software\nanalysis methods are more appropriately modeled by reasoning modulo an\nequational theory. Thus, extending existing anti-unification methods to deal\nwith important equational theories is the natural step forward. This paper\nconsiders anti-unification modulo pure absorption theories, i.e., some\noperators are associated with a special constant satisfying the axiom\n$f(x,\\varepsilon_f) \\approx f(\\varepsilon_f,x) \\approx \\varepsilon_f$. We\nprovide a sound and complete rule-based algorithm for such theories.\nFurthermore, we show that anti-unification modulo absorption is infinitary.\nDespite this, our algorithm terminates and produces a finitary algorithmic\nrepresentation of the minimal complete set of solutions. We also show that the\nlinear variant is finitary.",
+    "publicationDate": "2023-10-17T10:38:06.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "arXiv:2310.11136v1 [cs.LO] 17 Oct 2023\nEquational Anti-Unification over Absorption\nTheories\nMauricio Ayala-Rinc´on\n1\n, David Cerna\n2\n, Andr´es Felipe Gonz´alez Barrag´an\n1\n,\nand Temur Kutsia\n3\n1 \nUniv..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...nd related communities gained attraction.\nThis recent tendency is mainly due to the significance of generalization opera-\ntions within frameworks crucial for software analysis and related areas [15]. ..."
+      }
+    ]
+  }
+]

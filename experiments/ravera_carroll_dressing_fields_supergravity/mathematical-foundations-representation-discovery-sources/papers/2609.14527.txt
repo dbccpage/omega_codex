@@ -1,0 +1,2440 @@
+alphaXiv: https://www.alphaxiv.org/abs/2609.14527
+
+Equality saturation theory exploration `a la carte
+A N JA L I PA L
+University of Washington, USA
+(email: anjalip@cs.washington.edu)
+B R E T T S A I K I
+University of Washington, USA
+(email: bsaiki@cs.washington.edu)
+RYA N T J OA
+University of Washington, USA
+(email: rtjoa@cs.washington.edu)
+C Y N T H I A R I C H E Y
+University of Pennsylvania, USA
+(email: lapwing@seas.upenn.edu)
+A M Y Z H U
+University of Washington, USA
+(email: amyzhu@cs.washington.edu)
+O L I V E R F L AT T
+University of Washington, USA
+(email: oflatt@cs.washington.edu)
+M A X W I L L S E Y
+University of California, Berkeley, USA
+(email: mwillsey@berkeley.edu)
+Z AC H A RY TAT L O C K
+University of Washington, USA
+(email: ztatlock@cs.washington.edu)
+C H A N D R A K A N A N A N D I
+Certora Inc., USA
+(email: chandra@certora.com)
+Abstract
+Rewrite rules are critical in equality saturation, an increasingly popular technique in optimizing
+compilers, synthesizers, and verifiers. Unfortunately, developing high-quality rulesets is difficult and
+error-prone. Recent work to automatically infer rewrite rules does not scale to large terms or grammars.
+Users struggle to guide inference and incrementally construct rulesets because existing rule inference
+tools are monolithic and opaque. As a result, most equality saturation users still manually develop and
+maintain rulesets.
+This paper proposes Enumo, a new domain-specific language for programmable theory exploration.
+Enumo provides a small set of core operators that enable users to strategically guide rule inference
+and incrementally build rulesets. Short Enumo programs easily replicate results from state-of-the-art
+tools like Ruler, but Enumo programs can also scale to infer deeper rules from larger grammars than
+prior approaches. Enumo’s composable operators even facilitate developing new strategies for ruleset
+© 2026 Copyright held by the owner/author(s).
+This work is licensed under a Creative Commons Attribution 4.0 International License.
+DRAFT PAPER UNDER REVIEW
+arXiv:2609.14527v2 [cs.PL] 18 Sep 2026
+
+2 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+inference. We introduce a new fast-forwarding strategy which does not require evaluating terms in the
+target language, and thus supports domains that were out of scope for prior work. Enumo is also easy to
+extend: two new operators suffice to incorporate large language models into rule inference, where they
+complement guided search.
+We evaluate Enumo and fast-forwarding across a variety of domains. Compared to state-of-the-art
+techniques, Enumo can synthesize better rulesets over a diverse set of domains, in some cases matching
+the effects of manually developed rulesets in systems driven by equality saturation.
+1 Introduction
+Equational theories in the form of rewrites (ℓ ⇝ 𝑟) have long been used in term rewriting
+systems. Equality saturation engines in particular, which have seen a recent resurgence, lever-
+age these theories to power systems in a wide variety of domains like program synthesis (Cao
+et al. 2023; McClurg et al. 2021; Nandi et al. 2020; Panchekha et al. 2015; Wang et al. 2020),
+formal verification (Coq 2022; Coward et al. 2022, 2023; De Moura and Bjørner 2008;
+Grannan et al. 2022; N¨otzli et al. 2019), and optimizing compilers (Fu et al. 2023; Joshi
+et al. 2002; Koehler et al. 2021; Singh 2022; Tate et al. 2009; Wang et al. 2022; Yang et al.
+2021). A principal challenge in building these systems is writing the rewrites themselves:
+too few rewrites can lead to missed optimizations; too many can make implementation and
+maintenance difficult. Furthermore, even one incorrect rewrite can compromise the soundness
+of the entire system.
+Theory explorers automatically generate equational theories (Claessen et al. 2013, 2010;
+Johansson et al. 2011, 2014; Nandi et al. 2021; N¨otzli et al. 2019; Singher and Itzhaky 2021).
+These tools generally follow a three-stage approach:
+(1) Enumerate terms from a given grammar, typically in a bottom-up, exhaustive
+manner (Barrett et al. 2011; Nandi et al. 2021).
+(2) Generate candidate rewrite rules from the enumerated terms. Naively, any pair of
+enumerated terms may be a candidate rewrite rule. Prior work has used techniques
+like finger-printing, fuzzing, and symbolic execution to identify “likely sound”
+candidates (Bansal and Aiken 2006; Nandi et al. 2021; N¨otzli et al. 2019; Singher
+and Itzhaky 2021).
+(3) Using the candidates, select a set of rewrite rules that are both sound and useful.
+Typically, this is done via a process that verifies the candidates and removes redundant
+ones. Nandi et al. (2021) call this process “minimization,” under the assumption that
+a smaller set of rules is more likely to be effective.
+Despite recent innovations, theory explorers are still not widely used. We posit that their
+monolithic implementations make them too inflexible. They are designed for idealized “one-
+shot” use cases: the user provides a grammar, interpreter, and verifier, presses a button, and
+out comes a ruleset (set of rewrites) ready for use in a rewriting or equality saturation-based
+system. In reality, tools based on equational theories are not developed or maintained in this
+manner. Instead, engineers and domain experts build, maintain, measure, debug, and compare
+rulesets both iteratively over time and incrementally as new features and requirements are
+added. In addition, automated theory explorers are often intended to replace or augment
+existing (handwritten) rulesets, but their rigid, one-shot approach leaves developers with little
+recourse when the output is not 100% satisfactory.
+
+Equality saturation theory exploration `a la carte 3
+Fig. 1. (Top) Typical theory explorer workflow: the user provides a grammar, interpreter, and rule
+validator and gets a ruleset. Such theory explorers are rigid and opaque; there is no mechanism for
+users to intervene or apply domain expertise to guide inference. (Bottom) In contrast, the Enumo DSL
+enables the user to guide theory exploration. Users provide the same three inputs as well as a short
+Enumo program. Enumo’s modular and composable operators make it easy to implement existing
+inference strategies, add domain-specific tweaks, or even implement new strategies.
+Existing theory explorers do not scale to the needs of real systems. For example, 𝑥 + 𝑦 ⇝
+𝑥
+2 
+−𝑦
+2
+𝑥−𝑦 
+is useful for factoring in numerical applications. However, discovering it via exhaustive
+enumeration, as used in recent approaches (Nandi et al. 2021; N¨otzli et al. 2019), is infeasible
+within even a moderately sized grammar. Instead, users should be able to help guide the
+theory explorer to discover such rules.
+We present a new paradigm: theory exploration 
+`
+a la carte, which breaks theory explorers
+down into a set of modular operators. Users can programmatically compose these operators
+to easily build a theory explorer suited to their needs. We developed Enumo, an embedded
+domain-specific language (DSL) in which term enumeration strategies and rulesets are first-
+class values. Simple Enumo programs can generate useful rulesets that prior work (Nandi et al.
+2021) cannot. Enumo’s abstractions also inspired “fast-forwarding,” a new theory exploration
+algorithm that supports domains where equality is undecidable (e.g., real arithmetic).
+We demonstrate that Enumo programs can synthesize better rulesets compared to state-
+of-the-art tools, while also scaling to much larger grammars. In a case study inspired by
+Halide’s large grammar (Ragan-Kelley et al. 2013), an Enumo program synthesized a
+ruleset that derives 90% of Halide’s handwritten rules. Compared to prior work in theory
+exploration, fast-forwarding enabled Herbie (Panchekha et al. 2015) to achieve 35% higher
+accuracy when improving floating-point rounding error (Section 6.2) and allowed us to find
+alternate implementations of trigonometric functions in Megalibm, another floating-point
+synthesis tool (Briggs and Panchekha 2022). Finally, in the domain of constructive solid
+geometry, Enumo’s synthesized rules for CAD identities allow Szalinski (Nandi et al. 2020)
+to shrink benchmarks by 87% on average, closely matching the 90% reduction achieved by
+expert-written rules.
+In summary, this paper makes the following contributions:
+
+4 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+1 def equality_saturation(𝑡, 𝑅):
+2 egraph = empty_egraph()
+3 𝑐
+root 
+= egraph.add(𝑡)
+4 saturated = False
+5 until saturated or timeout():
+6 saturated = True
+7 for ℓ ⇝ 𝑟 in 𝑅:
+8 for (𝜎, 𝑐
+ℓ 
+) in egraph.search(ℓ):
+9 𝑐
+𝑟 
+= egraph.add(𝜎 (𝑟 ))
+10 if not egraph.same_eclass(𝑐
+ℓ 
+, 𝑐
+𝑟 
+):
+11 egraph.union(𝑐
+ℓ 
+, 𝑐
+𝑟 
+)
+12 saturated = False
+13 return egraph.extract_best(𝑐
+root
+)
+x
+*
+2
+x
+*
+2
+<<
+1
+(× 𝑎 2) ⇝ (≪ 𝑎 1)
+Fig. 2. (Left) The equality saturation algorithm (Nandi et al. 2021; Tate et al. 2009; Willsey et al. 2021).
+Initially, a new e-graph is created that represents the input term 𝑡. Sound rewrite rules are applied
+until saturation or some resource bound (like iteration limit or timeout) is reached. A cost function
+is used to extract the “best” program from the e-graph. (Right) Examples of two e-graphs before and
+after applying the rewrite (× 𝑎 2) ⇝ (≪ 𝑎 1). The dotted boxes represent e-classes and the solid
+boxes represent e-nodes. The e-graph on top represents the AST (abstract syntax tree) of the input term,
+(× 𝑥 2), and the e-graph below shows that the e-classes that represent the terms (× 𝑥 2) and (≪ 𝑥 1)
+are merged after the rule is applied.
+• 
+A DSL, Enumo, that offers operators for generating custom workloads, composing
+theory exploration strategies, and manipulating rulesets (Section 4).
+• 
+A new algorithm for “fast-forwarding” rules to infer rulesets in domains where
+providing an interpreter is infeasible (Section 5).
+• An extensive evaluation showing that, compared to a state-of-the-art theory explorer,
+custom workloads and ruleset composition lead to better rulesets (Section 6).
+• A set of end-to-end case studies demonstrating that Enumo’s synthesized rulesets are
+comparable to handwritten rulesets across a variety of domains (Section 6).
+• A case study extending Enumo with two operators that incorporate large language
+models (LLMs) into rule and workload synthesis, showing that the new operators
+compose with Enumo’s existing pipeline and that LLM-based and guided-search
+rules are complementary (Section 6.3).
+• 
+A detailed account of the developer experience of incrementally building rulesets
+with Enumo (Section 7).
+This paper extends our earlier conference version (Pal et al. 2023) with an expanded
+treatment of derivability and proving power (Section 4, Section 6), a complete presentation
+of fast-forwarding together with a trigonometric case study (Section 5, Section 7), and a new
+case study extending Enumo with operators that incorporate LLMs (Section 6.3).
+2 Background on equality saturation
+This paper investigates strategic theory exploration powered by the equality saturation
+technique and the e-graph data structure. Here we provide a brief background on both topics.
+
+Equality saturation theory exploration `a la carte 5
+2.1 E-graphs
+An e-graph (Kozen 1977; Nelson 1980) is a data structure to efficiently represent an
+equivalence relation over terms. An e-graph is a set of e-classes, and each e-class is a set of
+equivalent e-nodes. An e-node 𝑓 (𝑐
+1
+, 𝑐
+2
+, ...) is a function 𝑓 with children e-classes 𝑐
+𝑖 
+.
+An e-graph is said to represent a term 𝑡 if any of its e-classes represents 𝑡; an e-class
+represents 𝑡 if any e-node in the e-class represents it. An e-node 𝑓 (𝑐
+1
+, . . . , 𝑐
+𝑛
+) represents a
+term 𝑓 (𝑡
+1
+, . . . , 𝑡
+𝑛
+) if each 𝑐
+𝑖 
+represents 𝑡
+𝑖 
+. Two terms represented by the same e-class are
+considered equivalent. We additionally define some operators over e-graphs that are useful
+later in the paper.
+• add(𝑡) adds term 𝑡 to the e-graph, and returns the e-class representing 𝑡.
+• lookup(𝑡) returns the e-class that represents a term 𝑡 if such an e-class exists.
+• merge(𝑐
+1
+, 𝑐
+2
+) takes two e-class ids and combines them into a single e-class.
+Willsey et al. (2021) give the semantics of these operators in more detail. E-graphs were
+developed for automated theorem proving and are today used in SMT solvers (Barrett et al.
+2011; De Moura and Bjørner 2008). More recently, e-graphs have been used for a program
+optimization technique called equality saturation (Tate et al. 2009; Willsey et al. 2021).
+2.2 Equality saturation
+Consider a term 𝑡 and a set of rewrite rules 𝑅. A rewrite rule, ℓ ⇝ 𝑟, is a pair of patterns. A
+traditional term rewriting system applies a rewrite by finding substitutions 𝜎 such that 𝜎(ℓ)
+is a subterm of 𝑡, and then replacing the subterm with 𝜎(𝑟). In this paradigm, the final output
+term can vary greatly depending on the order in which rewrites are applied.
+Equality saturation (Tate et al. 2009; Willsey et al. 2021) is an alternative to conventional
+term rewriting that uses an e-graph to non-destructively apply rewrites. In equality saturation,
+matched subterms are not replaced; instead they are merged into the same e-class.
+The core algorithm is shown in Figure 2, alongside an example of an e-graph before and
+after a rewrite rule is applied. The equality saturation algorithm takes as input a term 𝑡, a set
+of rewrite rules 𝑅, and some resource limits (e.g., timeout, iteration limit, e-graph size in
+terms of number of e-nodes), and outputs a term 𝑡
+′ 
+that is equivalent to 𝑡. First, a new e-graph
+representing 𝑡 (line 3) is created. Equality saturation then applies each rewrite rule in 𝑅 to the
+e-graph. Rule application happens in three stages:
+(1) Line 8: an algorithm called e-matching (de Moura and Bjørner 2007; Detlefs et al.
+2005) finds all terms in the e-graph that match the pattern ℓ. E-matching returns a
+list of tuples (𝜎, 𝑒𝑐
+ℓ 
+) where 𝜎 is the substitution and 𝑒𝑐
+ℓ 
+is an e-class that represents
+the term 𝜎(ℓ).
+(2) Line 9: for each tuple (𝜎, 𝑒𝑐
+ℓ 
+), equality saturation applies 𝜎 to 𝑟 to get a term 𝜎(𝑟).
+If 𝜎(𝑟) is not already represented by the e-graph, it is added in a new e-class.
+(3) Line 11: the e-class representing 𝜎(ℓ) and the e-class representing 𝜎(𝑟) are merged.
+Ideally, rewrites are applied until the e-graph saturates—i.e., no new e-nodes are added to
+the e-graph. In practice, saturation is rare, and resource bounds like iteration or e-node limits
+are necessary to control the size of the e-graph. Following rule application, a cost function is
+used to extract the “best” expression equivalent to 𝑡 from the e-graph.
+Many tools have used equality saturation for driving program transformations, program
+synthesis, and equivalence checking (Nandi et al. 2020; Panchekha et al. 2015; Premtoon
+
+6 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+et al. 2020; Tate et al. 2009; VanHattum et al. 2021; Wang et al. 2020). Recently, equality
+saturation has been used to find rulesets for other equality saturation-based systems (Nandi
+et al. 2021; Singher and Itzhaky 2021).
+2.3 Equational theory inference
+Theory exploration tools infer a set of axioms for a given domain. For the purposes of this
+paper, we will only focus on equational axioms, which most of these tools emit.
+As described in Section 1, equational theory inference typically follows a three-step
+process: (1) term enumeration, (2) candidate generation, (3) rule filtering. In existing theory
+exploration tools, these steps are embedded in the core synthesis algorithm, making it difficult
+or impossible for users to guide or customize the tools according to their use case. This paper
+presents the Enumo DSL, which makes theory exploration modular by offering a small set of
+composable operators.
+3 Enumo by example
+Enumo is a DSL that provides the operators needed to build a theory explorer for equality
+saturation, driven by equality saturation, 
+`
+a la carte. Users define their own term enumeration
+strategies and customize how the resulting rules are processed and combined.
+To introduce the basics of using Enumo, we will walk through a simple example learning
+rules over the domain of rational arithmetic. Section 3.1 recreates prior work on theory
+exploration (Nandi et al. 2021) in a few lines of Enumo code. Section 3.2 goes beyond the
+capabilities of existing tools by employing Enumo’s workload construction operators to
+guide term enumeration. Section 3.3 demonstrates Enumo’s ruleset manipulation primitives,
+including a new way to learn rules without an interpreter.
+3.1 Enumo basics: Learning rules for rational arithmetic
+Consider the task of learning rules for the domain of rational arithmetic (a grammar with
+operators +, -, ×, /, abs, ∼) for which we assume the user can provide a concrete
+evaluator (a standard recursive interpreter). As with any theory exploration tool, the first
+step is to enumerate terms from the domain. This is typically accomplished by giving a
+grammar to the theory explorer, which then exhaustively enumerates terms up to some depth.
+In Enumo, however, it is up to the user to construct a workload that enumerates terms by
+composing various workload primitives and combinators. The simplest workload is a set of
+s-expressions:
+1 leaves = { a b c -1 0 1 }
+2 grammar = {
+3 EXPR
+4 (- EXPR)
+5 (abs EXPR)
+6 (+ EXPR EXPR)
+7 (- EXPR EXPR)
+8 (* EXPR EXPR)
+9 (/ EXPR EXPR)
+10 }
+
+Equality saturation theory exploration `a la carte 7
+Above, the leaves workload is a set of six atomic s-expressions that represent the atoms
+of the domain: symbols a, b, c, and constants -1, 0, and 1. The grammar workload is a set of
+s-expressions that represent the grammar of the domain. The EXPR symbol is intended as a
+placeholder but has no special meaning to Enumo. By convention, we fully capitalize these
+placeholder symbols to differentiate them from symbols and operators in the domain.
+The plug operator allows the user to compose two workloads W
+1 
+and W
+2 
+by replacing
+occurrences of a given symbol 𝑥 in W
+1 
+with s-expressions from W
+2
+. Using plug, the user
+can construct a workload that exhaustively enumerates terms up to a particular depth:
+11 rationals_depth1 = grammar.plug("EXPR", leaves)
+12 rationals_depth2 = grammar.plug("EXPR", rationals_depth1)
+Note that W
+1
+.plug("x", W
+2
+) yields all possible combinations of replacing symbol "x"
+in W
+1 
+with an s-expression from W
+2 
+(see Section 4 for detailed semantics). Because the
+grammar on line 3 includes EXPR, grammar.plug("EXPR", W) will include all s-expressions in W.
+Lines 11 and 12 will enumerate all terms up to depth 1 and 2, respectively.
+With a workload in hand that represents enumerated terms from the domain, we can
+proceed with writing an Enumo program to learn rules. Initially, we will learn rules following
+the conventional approach of Nandi et al. (2021) and N¨otzli et al. (2019); in later subsections,
+we will show a more advanced Enumo program. First, we learn rules of depth 1 (D1):
+13 candidates1 = rationals_depth1
+14 .to_egraph()
+15 .find_candidates()
+16 (valid1, _) = candidates1.partition(|c| c.is_valid())
+17 rules1 = valid1.minimize([])
+Line 14 converts the D1 workload to an e-graph by evaluating the workload (according to
+the semantics in Section 4) and adding the resulting s-expressions to the e-graph. Unlike the
+untyped s-expressions in the workload, the e-graph is typed according to the domain 𝐿 (in
+this case, rational arithmetic).
+1 
+Once the e-graph is constructed, we use find candidates to
+generate rule candidates (line 15). This method uses the characteristic vector (cvec) matching
+approach from Nandi et al. (2021), evaluating the terms in the e-graph with the user-provided
+interpreter on a sampling of constants. Terms that evaluate identically on all inputs are likely
+to be equivalent, and are thus candidates for rules. Candidates are not necessarily sound, so
+we must validate them on line 16 using a user-provided verifier (over the rationals, we use
+Z3 (De Moura and Bjørner 2008)).
+Finally, on line 17, we minimize the candidates to eliminate redundant rules. The minimize
+operator in Enumo is parameterized over a scheduling Strategy. With a Strategy, a user can
+control how much redundancy is permissible in the ruleset, measured via “derivability”, as
+defined in Section 4.3. Minimize works as follows: rules from valid1 are added one by one to
+a new, initially empty ruleset rules1. A given rule 𝑟 ∈ valid1 is added to rules1 if the rules
+currently in rules1 cannot derive 𝑟 within a given number of equality saturation iterations.
+At this point, this small Enumo program has emulated the behavior of Nandi et al. (2021)’s
+Ruler tool to learn D1 rules. We can now learn rules of depth 2 (D2) by repeating the process:
+1
+An exception occurs if s-expressions cannot be parsed into the syntax for domain 𝐿.
+
+8 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+18 candidates2 = rationals_depth2 # from line 12
+19 .to_egraph()
+20 .compress(rules1)
+21 .find_candidates()
+22 rules2 = candidates2.minimize(rules1)
+23 all_rules = rules2.union(rules1)
+Again following Nandi et al. (2021), learning the D2 rules benefits from the D1 rules in
+two ways. First, on line 20, we compress the D2 e-graph prior to finding candidates. This
+not only shrinks the e-graph and makes finding candidates more efficient, but also prevents
+learning candidates that are implied by the D1 rules. Similarly, we pass the D1 rules to the
+minimize operator to minimize candidates not only with respect to each other, but also with
+respect to the D1 rules. Finally, we compose rules2 and rules1 into all rules.
+3.2 Guided enumeration to find “deeper” rules
+Notice that we have just implemented the entire Ruler tool in about twenty lines of Enumo.
+Enumo workload operators can easily express exhaustive term enumeration, and the candidate
+generation and selection techniques used in Ruler are also supported in Enumo. However,
+while Ruler can only perform a few iterations before getting stuck due to the exponential
+growth of enumerated terms, Enumo programs can express subsets of the entire term space,
+making it easy to scale beyond what is possible with exhaustive enumeration.
+In the previous example (Section 3.1), we learned rules over the rational domain, which is
+complicated by rewrites involving division (/) that are only conditionally true—for example,
+the rule (/ a a) ⇝ 1 holds only when a is nonzero. To address this problem, we implemented
+a version of the rational domain in Enumo that supports conditional statements.
+Suppose we want to find the rule (/ a a) ⇝ (if a 1 (/ a a)), which is a version of the
+rule (/ a a) ⇝ 1 that inserts a condition so that the term simplifies to 1 only when the
+denominator is nonzero. The right-hand side of this rule is a large term, so exhaustively
+enumerating all terms from the domain up to its size will result in an e-graph with over 3
+million terms, far too many to be feasible for rule inference. In Ruler, there is no simple
+mechanism by which a domain expert can narrow the search space in order to learn deeper
+rules; however, Enumo enables users to leverage their domain expertise to find better, deeper
+rules than is possible with exhaustive term enumeration.
+Our key goal in this section is to learn conditional versions of unsound rules, so let’s first
+find the unsound rule candidates from Section 3.1:
+1 # rule candidates over terms up to depth 2
+2 all_candidates = candidates1.union(candidates2)
+3 # partition rule candidates using domain-provided rule validator
+4 (sound, unsound) = all_candidates.partition(|rule| rule.is_valid())
+Now, we can construct a workload that adds a check for division by zero:
+
+Equality saturation theory exploration `a la carte 9
+5 guard_wkld = Workload.new()
+6 guard_pattern = { (if GUARD THEN ELSE) }
+7 for rule in unsound:
+8 # domain-specific function that returns a workload consisting of terms that
+9 # appear as the second argument to division
+10 denominators = rule.denominators()
+11 # construct terms that match the unsound rule candidate, but with a check
+12 # for division by zero
+13 guard_wkld = guard_wkld.union(
+14 guard_pattern
+15 .plug("GUARD", denominators)
+16 .plug("THEN", rule.rhs)
+17 .plug("ELSE", rule.lhs)
+18 )
+Above, guard pattern (line 6) is a workload consisting of a single s-expression, which
+will serve as a pattern for the workload we are constructing. Note that because Enumo is an
+embedded DSL, it is possible to encode domain-specific extensions simply by writing custom
+functions. For example, on line 10 above, we use a domain-specific function to construct a
+workload. We loop over the unsound rules, incrementally building the workload by using the
+plug operator to make a guarded version of each unsound rule. With this workload in hand,
+we are ready to learn rules:
+20 candidates = guard_wkld.to_egraph().compress(rules2).find_candidates()
+21 guard_rules = candidates.minimize(rules2)
+This step closely mirrors the process of learning D2 rules in the previous subsection: we
+convert the workload to an e-graph, compress the e-graph using the rules we’ve already learned,
+and find candidates. Finally, we minimize the candidates again using the existing rules. The
+final ruleset contains the rules (/ a a) ⇝ (if a 1 (/ a a)) and (/ 0 a) ⇝ (if a 0 (/ 0 a)),
+both of which are useful, sound rewrite rules that avoid unsoundness when the denominator
+could be zero. Importantly, we find these rules without enumerating all depth-3 terms.
+3.3 Learning refined rules with ruleset manipulation
+Now, let’s consider an alternate approach to candidate generation. Suppose we want to
+learn rules for transcendental functions (e.g., trigonometric operators). For the examples in
+Section 3.1 and Section 3.2, we used cvec matching, which requires the user to implement
+an interpreter for the domain. For transcendental functions, equality is undecidable (Boehm
+2020), so cvec matching is not possible. However, these functions can be represented in
+terms of other functions over rational and complex domains
+2
+, for which there exist various
+identities. For example, the functions sine and cosine can be represented mathematically by
+sin(𝑥) = 
+cis( 𝑥) −cis(−𝑥)
+2𝑖 
+and cos(𝑥) = 
+cis( 𝑥)+cis(−𝑥)
+2 
+where cis(𝑥) is 𝑒
+𝑖𝑥 
+.
+Leveraging the compositional nature of Enumo operators, we can first synthesize rewrite
+rules over rationals and then use them to learn rules for trigonometric functions without
+needing to evaluate trigonometric terms directly. We begin with a set of rewrite rules over
+rationals synthesized previously using an Enumo program.
+2
+https://en.wikipedia.org/wiki/Cis (mathematics)
+
+10 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+1 initial_rules = Ruleset.from_file("initial.rules")
+Next, we define exploratory rules (Section 5) that express the trigonometric operators in
+terms of the rational and complex operators. These rules are typically handwritten:
+2 explore = [
+3 "(sin a) ==> (/ (- (cis a) (cis (- a))) (* 2 I))",
+4 "(cos a) ==> (/ (+ (cis a) (cis (- a))) 2)",
+5 "(tan a) ==> (* I (/ (- (cis (- a)) (cis a)) (+ (cis (- a)) (cis a))))"
+6 ]
+Now, we construct a workload representing trigonometric terms:
+7 consts = { 0 (/ PI 6) (/ PI 4) (/ PI 3) (/ PI 2) PI (* PI 2) }
+8 wkld = { (OP VAL) }.plug("OP", { sin cos tan }).plug("VAL", consts)
+9 .filter(Filter.Not(Filter.Contains("(tan (/ PI 2))")))
+This workload represents terms that have a single trigonometric operator applied to a constant
+value; notice that we can easily filter out (tan (/ PI 2)), which is undefined. Finally, we run
+the fast-forwarding algorithm on this workload to discover new rules from our initial and
+exploratory rules.
+The fast-forwarding algorithm is explained in detail in Section 5, but at a high level, it
+identifies candidates by running known rewrite rules and considering merged e-classes as rule
+candidates. By definition, all rules found using this algorithm are derivable from the starting
+ruleset, but the rulesets generated can still be valuable in practice. In this case, fast-forwarding
+allows us to find rules over the trigonometric operators directly, rather than needing to rewrite
+through large complex terms.
+4 Enumo: A DSL for strategic theory exploration
+This section presents the core of the Enumo DSL for guided term enumeration and incremental
+rewrite rule inference. Enumo programs primarily manipulate two kinds of values: workloads
+representing sets of terms and rulesets, which are sets of pairs of patterns. Both terms within
+workloads and patterns within rewrite rules are represented as (untyped) s-expressions.
+At a high level, Enumo programs typically iterate the following steps:
+(1) Construct a workload W representing a search space with terms of interest.
+(2) Convert W to an e-graph and use the current ruleset to merge equivalent e-classes.
+(3) Search this compressed e-graph to find candidate rewrite rules, i.e., unmerged pairs
+of e-classes of terms that fuzzing or other techniques suggest may be equivalent.
+(4) Minimize the candidates: remove rules that are redundant given the current ruleset.
+(5) Add the set of minimized candidates to the current ruleset.
+Enumo provides a number of operators for constructing and manipulating both workloads
+and rulesets, including plugging and iterating workloads to build up sets of terms, forcing to
+materialize and insert a workload of terms into an e-graph, searching e-graphs built from
+workloads for candidate rewrite rules, and minimizing rulesets to remove redundant rules.
+Enumo programs then are just a sequence of bindings from variables to workload and ruleset
+expressions embedded in a host language, e.g., a simple lambda calculus.
+
+Equality saturation theory exploration `a la carte 11
+⟨workload⟩ ::= Set ⟨s-exp⟩*
+| Union ⟨workload⟩*
+| Filter ⟨filter⟩ ⟨workload⟩
+| Plug ⟨workload⟩ ⟨string⟩ ⟨workload⟩
+⟨s-exp⟩ ::= Atom ⟨string⟩
+| List ⟨s-exp⟩+
+⟨filter⟩ ::= MetricLt ⟨metric⟩ ⟨N⟩
+| MetricEq ⟨metric⟩ ⟨N⟩
+| Contains ⟨pattern⟩
+| Canon ⟨string⟩+
+| And ⟨filter⟩+ | Or ⟨filter⟩+ | Not ⟨filter⟩
+⟨metric⟩ ::= Atoms | List | Depth
+(a) Enumo workload abstract syntax.
+J
+Set 𝑡𝑠
+K 
+= 𝑡𝑠 
+J
+Filter filter W
+K 
+= 
+{
+𝑡 ∈ 
+J
+W
+K 
+| 
+J
+filter
+K 
+(𝑡) = 𝑡𝑟𝑢𝑒 
+}
+J
+Union W
+1 
+W
+2
+K 
+= 
+J
+W
+1
+K 
+∪ 
+J
+W
+2
+K J
+Plug W
+1 
+tgt W
+2
+K 
+=
+Ø
+𝑒∈
+J
+W
+1
+K
+J
+plug 
+sexp 𝑒 tgt W
+2
+K
+J
+plug 
+sexp ( 𝐴𝑡𝑜𝑚 𝑠) s W
+K 
+= 
+J
+W
+K
+J
+plug sexp ( 𝐴𝑡𝑜𝑚 𝑠) tgt W
+K 
+= {𝐴𝑡𝑜𝑚 𝑠} when 𝑠 ≠ tgt
+J
+plug sexp (𝐿𝑖𝑠𝑡 𝑠
+1 
+. . . 𝑠
+𝑛
+) tgt W
+K 
+= 
+{
+𝐿𝑖𝑠𝑡 𝑡
+1 
+. . . 𝑡
+𝑛 
+| 
+𝑡
+𝑖 
+∈ 
+J
+plug sexp 𝑠
+𝑖 
+tgt W
+K 
+}
+(b) Enumo workload semantics.
+J
+MetricLt 𝑀 𝑛
+K 
+(𝑡) = 
+J
+𝑀
+K 
+(𝑡) < 𝑛 
+J
+Contains 𝑝
+K 
+(𝑡) = ∃𝜎, 𝜎( 𝑝) ∈ subterms(𝑡)
+J
+MetricEq 𝑀 𝑛
+K 
+(𝑡) = 
+J
+𝑀
+K 
+(𝑡) = 𝑛 
+J
+Canon ®𝑎 
+K 
+(𝑡) = 𝑐𝑎𝑛𝑜𝑛( ®𝑎, 𝑡) == 𝑡
+(c) Enumo filter semantics. Metric filters test various measures of term size (number of atoms, number
+of lists, or depth), e.g., (+ a b) has 3 atoms, 1 list, and depth 2. The Contains filter tests whether any
+subterm of 𝑡 matches a pattern 𝑝. The Canon filter tests whether 𝑡 is canonical with respect to a vector
+of atoms ®𝑎, e.g., Canon [𝑎, 𝑏, 𝑐] (+ a b c) is true while Canon [𝑎, 𝑏, 𝑐] (+ b a c) is false.
+Fig. 3. Syntax and semantics for the workload fragment of the Enumo DSL.
+4.1 Workloads
+Figure 3 shows the syntax and semantics of workloads in Enumo. Workloads have four
+constructors: Set represents a literal set of s-expressions, Union represents unions of workloads,
+Filter represents a subset of terms in a workload, and Plug represents substituting one workload
+into another. Note that workloads only represent sets of terms: force can be applied to
+a workload to materialize the set of untyped s-expressions (i.e., terms) it represents. This
+laziness is a key design decision that allows Enumo programs to efficiently represent and
+manipulate large sets of terms.
+Set and Union have straightforward semantics (Figure 3b). Filter takes a workload W and
+a filter predicate 𝑃, and represents the set of terms from W that satisfy 𝑃. Figure 3a shows
+the syntax of filter predicates, some of which use term metrics. Metrics count the number of
+atoms, lists, and depth of a term. The semantics for filters is given in Figure 3c. The MetricEq
+and MetricLt filters measure a metric of a term and compare it to a given value. The Contains
+filter checks whether the given pattern occurs in a term. The Canon filter checks that a given
+term is canonical with respect to a given list of variables. The Not, Or, and And filters are
+simply the usual logical connectives.
+Plug allows the user to substitute all combinations of terms from one workload in for
+a given variable in another workload. As the semantics in Figure 3b show, Plug provides
+
+12 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+a special kind of substitution that performs a Cartesian product: Plug W
+1 
+𝑠 W
+2 
+returns
+a workload that denotes a set of 
+Í
+𝑒∈
+J
+W
+1
+K 
+| 
+J
+W
+2
+K 
+|
+𝑘
+𝑒 
+terms
+3
+, where 𝑘
+𝑒 
+is the number of
+occurrences of 𝑠 in the term 𝑒. The following Enumo snippet demonstrates the semantics of
+Plug:
+1 w1 = { X (foo X X) }
+2 w2 = { 1 y }
+3 plugged = w1.plug("X", w2) # { 1 y (foo 1 1) (foo 1 y) (foo y 1) (foo y y)}
+Enumo’s operators can be composed into useful, reusable strategies beyond the concise
+reimplementation of past work. As an example, iter metric, defined in the following
+Enumo snippet, can be used to create size-parameterized workloads: iter metric(W, tgt,
+Atoms, n) produces all terms from the workload with at most 𝑛 atoms, and iter metric(W,
+tgt, Depth, n) produces all terms from the workload up to depth 𝑛. iter metric can
+be used to generate workloads with successively larger terms and thus guide the exploration
+of successively deeper rules across domains (Section 6).
+1 def iter_plug(W, tgt, n):
+2 if n <= 0: return W
+3 return W.plug(tgt, iter_plug(W, tgt, n - 1))
+4
+5 def iter_metric(W, tgt, metric, n):
+6 return iter_plug(W, tgt, n).filter(metric <= n)
+Optimizing workloads. Plug is the key workload combinator for representing search spaces
+by enumerating terms from a grammar. Plug typically represents combinatorially many
+more terms than its arguments, but the result of a Plug is often Filtered to target a more
+specific subset of the represented terms. We introduce an essential optimization to speed up
+workload evaluation (forcing) that avoids unnecessary work during combinatorial substitution
+by pushing some Filters through Plugs according to the following equation:
+J
+Filter filter (Plug W
+1 
+𝑠 W
+2
+)
+K 
+= 
+J
+Filter filter (Plug W
+1 
+𝑠 (Filter filter W
+2
+))
+K
+when filter is monotonic. A filter 𝑓 is monotonic if, for every term 𝑡 satisfying 𝑓 , every subterm
+𝑠 ∈ 𝑡 also satisfies 𝑓 . Note that the outer Filter remains in place even after the optimization, as
+removing it entirely would not preserve semantics. This still yields an exponential reduction
+in the number of terms that must be materialized and filtered. All of the Enumo programs in
+our evaluation depend heavily on this optimization.
+In the current Enumo implementation, And and MetricLt filters (among others) are pushed
+through Plugs. This optimization and its monotonicity constraint are inspired by the classic
+relational algebra optimization of pushing certain selections through joins (Abiteboul et al.
+1995); Plug’s combinatorial behavior, in some ways, resembles a relational join.
+4.2 E-graphs and rulesets
+In addition to novel, programmable term enumeration, Enumo also provides primitives to
+create and manipulate e-graphs and rulesets. Figure 4 shows these operators and their types.
+Many mirror parts of earlier monolithic theory explorers; Enumo’s key insight lies in turning
+3
+Duplicate terms are removed, so this is an upper bound on the number of terms in the resulting workload.
+
+Equality saturation theory exploration `a la carte 13
+E-graph Generating Operators
+to egraph: workload → egraph
+eqsat : egraph → ruleset → egraph
+compress : egraph → ruleset → egraph
+Rule Testing Operators
+is 
+saturating : rule → bool
+is valid : rule → bool
+can 
+derive : ruleset → rule → bool
+Ruleset Generating Operators
+find 
+candidates : egraph → ruleset
+partition : ruleset → (rule → bool) → ruleset ∗ ruleset
+minimize : ruleset → ruleset → ruleset
+union : ruleset → ruleset → ruleset
+candidates by diff : egraph → egraph → ruleset
+Fig. 4. Enumo’s operators over rulesets and e-graphs.
+such tools “inside out” to provide their components as composable operators in a DSL that
+allows users to strategically guide the search for rewrites and incrementally build rulesets.
+E-graph operators. For the purposes of the Enumo language definition, an e-graph is an
+abstract data type that provides the operations described in Section 2.1. A typical Enumo
+program (Section 3) converts a workload into an e-graph using the to egraph operator before
+proceeding to candidate generation. The resulting e-graph represents every term in the set
+denoted by the workload.
+The eqsat and compress operators both run equality saturation on the given e-graph with
+the given ruleset. The former allows the e-graph to grow while the latter only applies merges
+over existing terms in the e-graph. From Enumo’s perspective, compress’s main purpose
+is to remove redundancy from the e-graph implied by a ruleset of already-learned rewrites.
+Because we build on the egg library, eqsat in our implementation is also parameterized
+over a strategy that determines how a ruleset is applied to the e-graph (Section 5.1).
+Ruleset operators. A ruleset is a set of rewrite rules, where each rule is a pair of patterns.
+Rulesets can be read from or written to a file, manipulated using the ruleset operators in
+Figure 4, and used to perform equality saturation on e-graphs using the eqsat operator
+described above.
+In a typical Enumo program, the find candidates operator is used to infer a ruleset
+from an e-graph. find candidates is parameterized on a user-provided interpreter which
+is used to identify likely sound rule candidates by evaluating the terms over a set of inputs
+(fuzzing); terms that disagree are certainly not equivalent, but those that agree may be (Bansal
+and Aiken 2006; Nandi et al. 2021). To define find candidates formally, let repr(𝑒)
+denote a representative term from e-class 𝑒 and let eval(𝑡) denote the result of evaluating 𝑡
+over a set of input values. Then find 
+candidates on e-graph 𝐸 returns a set of rules:
+{
+repr(𝑒
+𝑙 
+) ⇝ repr(𝑒
+𝑟 
+) |
+ 
+𝑒
+𝑙 
+, 𝑒
+𝑟 
+∈ 𝐸. eval(repr(𝑒
+𝑙 
+)) = eval(repr(𝑒
+𝑟 
+)) }
+The partition operator takes a ruleset 𝑅 and a predicate 𝑃 over rules and returns
+(𝑅
+1
+, 𝑅
+2
+) such that 𝑅 = 𝑅
+1 
+∪ 𝑅
+2
+, 𝑟 ∈ 𝑅
+1 
+→ 𝑃(𝑟), and 𝑟 ∈ 𝑅
+2 
+→ ¬𝑃(𝑟). Figure 4 contains
+two such predicates, is valid and is saturating. The is valid predicate checks
+
+14 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+whether a rule ℓ ⇝ 𝑟 is valid for all inputs, using a user-provided verifier for the domain.
+Depending on the domain, the verifier may use SMT, model checking, or other techniques
+like fuzzing. The built-in is saturating predicate checks whether a rule is saturating,
+i.e., applying the rule to an e-graph will not increase the size of the e-graph, measured as
+the number of e-classes. At a high level, saturating rules are those whose right-hand side
+pattern only contains subterms that appear in the left-hand side, except potentially for the
+root operator. For example, 𝑥 + 𝑦 ⇝ 𝑦 + 𝑥 is saturating since all non-root subterms in the
+right-hand side (𝑥 and 𝑦) also occur in the left-hand side but 𝑥 + (𝑦 + 𝑧) ⇝ (𝑥 + 𝑦) + 𝑧 is
+not since the right-hand side contains a non-root subterm 𝑥 + 𝑦 that does not appear in the
+left-hand side. Applying only saturating rules to an e-graph is guaranteed to reach a fixpoint
+past which further application of the rules will no longer change the e-graph.
+The can derive operator tests whether a ruleset 𝑅 can derive a rule ℓ ⇝ 𝑟, discussed
+below in Section 4.3. The minimize operator takes a ruleset 𝑅 and prior rules 𝑃 and
+minimizes 𝑅 with respect to 𝑃, guaranteeing that minimize(𝑅, 𝑃) = 𝑅
+′ 
+=⇒ ∀𝑟 ∈
+𝑅 \ 𝑅
+′
+, can derive(𝑃 ∪ 𝑅
+′
+, 𝑟). Conceptually, this filters 𝑅 to a small subset 𝑅
+′ 
+of rules such
+that 𝑟 ∈ 𝑅
+′ 
+→ ¬can derive(𝑃, 𝑟). However, Enumo’s minimize operator provides an
+optimization that batches these checks to simultaneously eliminate redundant rules, initially
+described in Nandi et al. (2021).
+The final core operator is candidates by diff, which takes two e-graphs 𝑒
+1 
+and 𝑒
+2
+and returns an inferred ruleset. candidates by diff infers candidate rewrite rules from
+e-classes which merged during an equality saturation run, i.e., terms which a given ruleset
+could prove equivalent. Typically, 𝑒
+2 
+is the result of running equality saturation on 𝑒
+1 
+with
+ruleset 𝑅. If, by application of 𝑅, the equivalence between terms 𝑡 and 𝑡
+′ 
+is discovered, then
+candidates by diff will learn a rule candidate by extracting the best expression from the
+e-classes representing 𝑡 and 𝑡
+′ 
+in 𝑒
+1
+. candidates by diff enables rule synthesis for new
+domains which prior work could not support. This utility is briefly exemplified in Section 3.3,
+and formally presented in Section 5.
+4.3 Discussion on derivability
+Given two rulesets, how do we know which is better? While it may be tempting to use
+ruleset size as a proxy for ruleset quality, more rules are not necessarily better because overly
+redundant rules lead to slower performance of equality saturation systems. A small set of
+simple rules is often easier to maintain and debug than a large set of complicated rules. On
+the other hand, a ruleset with too few rules is less useful because fewer equivalences will be
+found, especially since resource limits restrict the number of iterations of equality saturation.
+Since saturation is rare in practice, it is often helpful to have some redundancy in the rulesets
+to get better results under given resource limits (see Section 5). A ruleset’s proving power
+under given resource limits is subtle and difficult to estimate. In this section, we define ruleset
+derivability, a metric for measuring proving power that we use for comparing rulesets.
+Derivability. Prior work has not established a standard definition of derivability in the context
+of equality saturation. In this paper, we formalize two “obvious” definitions of derivability:
+LHS-RHS and LHS. To test whether a ruleset 𝑅 can derive a rule ℓ ⇝ 𝑟 under given resource
+limits, we use the equality saturation procedure (Figure 2). The function timeout determines
+when to stop the equality saturation loop based on available resources (e.g., node count,
+iteration, or time bounds). If running equality saturation using ruleset 𝑅 causes e-classes
+
+Equality saturation theory exploration `a la carte 15
+representing ℓ and 𝑟 to merge, we say ℓ ⇝ 𝑟 is derivable from 𝑅 under given resource bounds.
+The LHS-RHS derivability metric measures whether the equivalence between ℓ and 𝑟 can be
+recovered by applying the rules in 𝑅 to an e-graph initialized with both ℓ and 𝑟. In contrast,
+the stronger LHS definition for derivability states that ℓ ⇝ 𝑟 can be recovered given only ℓ.
+Prior work used LHS-RHS derivability (Nandi et al. 2021).
+In the context of equality saturation, the initial state of the e-graph interacts with resource
+limits in subtle ways because it changes what terms are available during e-matching. Rules in
+𝑅 must find concrete terms in the e-graph that match the left side of the rule in order to add
+the right side and merge the two e-classes. Changing the initialization of the e-graph changes
+what rule matches are possible.
+To illustrate the difference between LHS and LHS-RHS derivability, consider the rule 𝑎 ⇝ 𝑏
+(where 𝑎 and 𝑏 are arbitrary patterns) and a ruleset containing the rule 𝑏 ⇝ 𝑎. In an e-graph
+initialized with both 𝑎 and 𝑏 (LHS-RHS), the rule 𝑏 ⇝ 𝑎 will fire and the e-classes will
+merge, so the rule 𝑎 ⇝ 𝑏 will be considered derivable. In an e-graph initialized with just
+𝑎 (LHS), 𝑏 ⇝ 𝑎 will not fire, so the rule 𝑎 ⇝ 𝑏 will not be considered derivable. LHS and
+LHS-RHS derivabilities may also require different resource limits. For example, consider
+using 𝑅 = {𝑎 ⇝ 𝑏, 𝑏 ⇝ 𝑐, 𝑐 ⇝ 𝑏} to derive the rule 𝑎 ⇝ 𝑐. Under LHS-RHS, the e-classes
+representing 𝑎 and 𝑐 will merge within a single iteration of equality saturation. In contrast,
+using LHS derivability, recovering the equality between 𝑎 and 𝑐 will take two iterations of
+equality saturation. First, the rule 𝑎 ⇝ 𝑏 will fire, creating an e-class for 𝑏 and merging it
+with 𝑎’s e-class. In the second iteration, the rule 𝑏 ⇝ 𝑐 will fire, creating an e-class for 𝑐 and
+merging it with the e-class that represents 𝑎 and 𝑏, thus recovering the equivalence between
+𝑎 and 𝑐. This example shows that LHS-RHS derivability may be able to derive equivalences in
+fewer iterations (i.e., using fewer resources) than LHS because it can match on the left-hand
+and right-hand sides simultaneously.
+In general, LHS derivability is more conservative. Anecdotally, we find that it is preferable
+when the user is interested in optimization-based equality saturation applications where an
+e-graph is initialized with a single term 𝑡, and equality saturation is used to find a better,
+equivalent version of 𝑡. In contrast, LHS-RHS derivability is looser, but may be appropriate in
+equivalence-checking equality saturation applications where two terms 𝑡
+1 
+and 𝑡
+2 
+are added to
+an e-graph and equality saturation is used only to determine whether their e-classes merge.
+5 A fast-forwarding theory explorer
+This section presents a new fast-forwarding theory exploration algorithm, which has two key
+applications. First, as Section 3.3 showed, it enables rewrite rule inference for domains where
+writing an interpreter is prohibitively difficult. Second, it mitigates performance problems
+that arise when resource limits interact poorly with the kinds of rules in a ruleset.
+The kinds of rules that comprise a ruleset significantly affect performance, even in efficient
+equality saturation-driven systems. Since reaching saturation in an e-graph is rare in practice,
+iteration and/or node limits are used to ensure termination. As a result, two rulesets can have
+vastly different performance even if they are equivalent under derivability.
+The key motivation behind the fast-forwarding algorithm is that the “right” set of rules
+can help fast-forward equality saturation by skipping intermediate derivations. Skipping
+intermediate derivations has two benefits: first, it requires fewer iterations to prove a target
+equivalence; second, it often reduces the number of intermediate terms in the e-graph,
+
+16 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+1 def fast_forward_naive(W, R):
+2 G = W.to_egraph() # convert workload to e-graph
+3 G
+′ 
+= G.compress(R) # run equality saturation with all rules
+4 # any two terms from the unions are potential candidates:
+5 candidates = candidates_by_diff(G, G
+′
+)
+6 return candidates.minimize(R) # minimize candidates
+Fig. 5. A naive algorithm for fast-forwarding theory exploration which applies equality saturation to
+terms represented by W using compress.
+reducing unhelpful rewriting on these terms. Determining the “right” rules requires domain
+knowledge and depends on the application. To that end, we assume that the user can provide
+a set of allowed (A) and forbidden (F ) operators. We then say that if a pattern 𝑝 contains
+any operator 𝑜 ∈ F , then 𝑝 is forbidden. If all operators in 𝑝 are allowed, then the pattern is
+allowed. Since a rule is simply a pair of patterns, these definitions extend to rules.
+For example, in the case of the trigonometric rule synthesis task in Section 3.3, the allowed
+operators are sin, cos, tan, PI, +, -, ×, etc., and the forbidden operators are cis and I
+because we wanted Enumo to synthesize rewrite rules over the trigonometric domain only.
+Recall that this task also required an additional set of exploratory (E) rewrite rules that
+relate terms with allowed operators to terms with other operators. Crucially, these “other”
+operators can be either allowed or forbidden. The intuition behind E is that it helps explore
+new equivalences between allowed terms in the e-graph by applying a known set of rewrites
+over terms containing the other operators (shown by explore in Section 3.3).
+Figure 5 shows a naive implementation of fast-forwarding using the set of core Enumo
+operators from Section 4. The process consists of applying eqsat to a workload representing
+allowed terms using a ruleset, R, which contains both allowed and forbidden rules. First, it
+creates an egraph from the terms obtained by evaluating the workload. Then, it shrinks the
+e-graph using the compress operator. compress is an equality saturation strategy (Figure 4)
+that prevents the e-graph from getting intractably large. It applies the rewrites on a duplicate
+of the original e-graph and only copies the equivalences back. It adds no new e-nodes or
+e-classes to the original e-graph. The next step in the algorithm extracts candidates from
+G based on the equalities discovered in G
+′ 
+using a cost function that penalizes forbidden
+operators. Finally, it minimizes the resulting ruleset as explained in Section 4. Notice that
+this naive algorithm simply performs a single phase of compress with all the rules.
+A practical algorithm. Unfortunately, the naive algorithm in Figure 5 does not find useful
+rules in practice for two reasons. First, it does not scale: for large workloads, the e-graph
+blows up and resource limits (e.g., timeout, iterations) are exhausted before useful equiv-
+alences emerge. Second, exploring in a breadth-first manner prevents finding interesting
+fast-forwarding opportunities, which only occur after several rounds of equality saturation.
+Instead, we propose a more practical, approximate algorithm that applies equality saturation
+in a more strategic way by leveraging a user’s domain knowledge in the form of E, F , and
+A. The algorithm in Figure 6 selectively grows and compresses the e-graph using the rules
+provided by the user. The algorithm first creates an egraph from the terms represented by W,
+then compresses the e-graph with allowed rules (lines 3–4). This step shrinks the e-graph
+with known equivalences. In the next step, the algorithm grows the e-graph with E (line
+
+Equality saturation theory exploration `a la carte 17
+1 def fast_forward(W, R, E):
+2 G = W.to_egraph() # convert workload to egraph
+3 allowed = {𝑟 ∈ R | ∀ 𝑜 ∈ (𝑜 𝑝𝑠 (𝑟 .𝑙ℎ𝑠) ∪ 𝑜 𝑝𝑠 (𝑟 .𝑟 ℎ𝑠) ), 𝑜 ∈ A }
+4 G
+′ 
+= G.compress(allowed) # compress the egraph with allowed rules
+5 G
+′′ 
+= G
+′
+.eqsat(E) # grow the egraph with exploratory rules
+6 G
+′′′ 
+= G
+′′
+.compress(R) # compress to find equalities with all of R
+7 candidates = candidates_by_diff(G
+′
+, G
+′′′
+) # extract learned rules with no ops in F
+8 return candidates.minimize(allowed) # minimize candidates
+Fig. 6. A practical fast-forwarding theory exploration algorithm that approximates the naive version.
+ops is a helper function that returns all the operators in a term.
+5). Crucially, this step does not use compress; it performs simple eqsat that introduces
+new terms and equivalences in the e-graph. The final equality saturation step applies another
+round of compression using all the rules in R, discovering new fast-forwarded rules. The
+minimization step in this algorithm uses the allowed rules instead of the entire ruleset in
+order to avoid forbidden operators in the minimized ruleset. The rest of the algorithm is
+similar to Figure 5.
+5.1 Comparing different scheduling strategies
+The key idea in our fast-forwarding algorithm is to perform equality saturation in phases,
+using subsets of R to selectively grow and compress the e-graph. To understand how this
+affects performance, we ran an experiment to evaluate and compare the difference between
+using eqsat and compress in Figure 6. We used a workload of 287 terms from the domain
+of trigonometric operators (sin, cos, tan, 𝜋, 𝜋/2, etc.). Table 1 shows the results of the
+comparison. The first two rows, which use eqsat in all three phases, do not terminate within 20
+minutes. These treatments demonstrate the importance of compress, which does not allow the
+e-graph to grow. The next two rows use compress in all three phases. The third row does not
+split up the rules in R and simply runs compress(R) three times. The fourth row compresses
+with the allowed rules (A) in Phase 1, the exploratory rules (E) in Phase 2, and all rules (R)
+in Phase 3. Both of these treatments finish within seconds, but do not find any new rules. The
+approach in the last row, which corresponds to the actual fast-forwarding algorithm described
+in Figure 6, finds 4 useful trigonometric identities in about 3 minutes. This experiment
+demonstrates the importance of using eqsat and compress together to strategically grow and
+compress the e-graph.
+Phase 1 Phase 2 Phase 3 Time (s) # Rules with Trig Operators
+eqsat (R) eqsat (R) eqsat (R) Timeout -
+eqsat (A) eqsat (E) eqsat (R) Timeout -
+compress (R) compress (R) compress (R) 18.66 0
+compress (A) compress (E) compress (R) 9.42 0
+compress (A) eqsat (E) compress (R) 175.78 4
+Table 1. Comparing compress and eqsat with different subsets of R for the three phases of Figure 6.
+A is the allowed rules of R and E is the exploratory rules of R. The last row corresponds to Figure 6; it
+is the only treatment that finds any trigonometric rules.
+
+18 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+6 Evaluation and case studies
+Implementation. Enumo is an embedded DSL, implemented as a Rust library. The entire
+implementation is 3095 LOC, including unit tests but excluding the implementations of the
+various domains. The domains together add another 4430 LOC, which comprises a grammar,
+evaluator, and validator for each basic domain, and a grammar and fast-forwarding rules for
+each domain employing fast-forwarding. The various Enumo programs add up to 718 LOC.
+Our Enumo implementation, the domain implementations, and all the Enumo programs are
+publicly available.
+To evaluate our contributions, this section answers the following research questions.
+(1) How does guided enumeration in Enumo compare to prior work on rewrite rule
+synthesis? (Section 6.1)
+(2) Can Enumo scale to larger grammars than existing tools can handle? (Section 6.1)
+(3) Can Enumo’s fast-forwarding algorithm enable rule inference for new domains that
+prior work could not support? (Section 6.2)
+(4) How does fast-forwarding impact client applications in terms of performance and
+results? (Section 6.2)
+(5) Can Enumo be extended with new synthesis techniques, and do the new operators
+compose with existing ones? (Section 6.3)
+(6) Do the abstractions in Enumo enable cross-domain rule synthesis? (Section 6.4)
+6.1 Guided search with Enumo
+To evaluate Enumo’s guided search, we conducted the following experiments on a 64-bit
+Linux machine with 32 GB RAM, running Ubuntu 22.04.2 LTS.
+Domain Enumo LOC # Enumo (Time) # Ruler (Time) Enumo → Ruler (Time) Ruler → Enumo (Time)
+bool 41 64 (0.35) 51 (0.05) 100% (0.01), 100% (0.01) 87.5% (5.29), 96.9% (0.01)
+bv4 19 180 (7.13) 84 (0.96) 100% (0.17), 100% (0.03) 38.3% (3.67), 41.1% (4.32)
+bv32 18 120 (48.78) 78 (13.1) 100% (0.15), 100% (0.01) 58.3% (1.41), 60.0% (2.08)
+rational 57 123 (6.34) 113 (97.9) 97.3% (0.73), 100% (0.09) 52.0% (18.66), 58.5% (22.24)
+Table 2. Results comparing Enumo to Ruler. 𝑅
+1 
+→ 𝑅
+2 
+indicates using 𝑅
+1 
+to derive 𝑅
+2 
+rules. We report
+both LHS and LHS-RHS derivability (in that order), separated by commas. The numbers in parentheses
+are times in seconds.
+6.1.1 Comparing rulesets with prior work
+Ruler (Nandi et al. 2021) is a state-of-the-art tool for automatically synthesizing rewrite
+rules targeted towards equality saturation-driven systems. We compare the rules generated by
+Enumo against those generated by Ruler
+4
+, finding that rulesets from small Enumo programs
+outperform those from Ruler, which uses a hard-coded rule-finding strategy. We wrote Enumo
+programs for each of the domains showcased in Ruler: bool, bv4, bv32, and rational.
+These programs call recursive rules, an Enumo-provided utility function (Figure 7).
+From a user-provided grammar G that specifies literal terms, unary operators, and binary
+operators, recursive rules builds workloads of increasing size, then finds and validates
+rules from the workloads, using rules it finds along the way to avoid redundancy in the final
+4
+bool, bv4, and bv32 rules are taken from the Ruler artifact. The artifact did not contain rational rules, so those were
+generated following the instructions in the Ruler repository on GitHub.
+
+Equality saturation theory exploration `a la carte 19
+1 lang = { LIT (UOP EXPR) (BOP EXPR EXPR) }
+2 def recursive_rules(G, metric, n):
+3 if n == 0: return []
+4 rec_rules = recursive_rules(G, metric, n - 1)
+5 workload = iter_metric(lang, "EXPR", metric, n)
+6 .plug("LIT", G.lits).plug("UOP", G.uops).plug("BOP", G.bops)
+7 rules_n = workload
+8 .to_egraph()
+9 .compress(rec_rules)
+10 .find_candidates()
+11 .minimize(rec_rules)
+12 return rec_rules.union(rules_n)
+Fig. 7. The recursive rules function. G is a struct that specifies a grammar, containing workloads
+for literal expressions, unary operators, and binary operators. metric is the Enumo metric used to
+define an upper bound on terms, and n is the size limit. recursive rules incrementally builds a
+ruleset by learning rules over terms from the domain of increasing size up to the specified limit.
+ruleset. This algorithm replicates Ruler’s core loop in just a few lines of Enumo code, and
+could easily be written by an Enumo user, highlighting the flexibility and power of the tool.
+After running our Enumo programs, we compared the derivability of the generated rulesets
+to those produced by Ruler, using the same grammar and interpreter. We found that for
+rational arithmetic, Ruler learns rules over division by assuming that the denominator is
+not zero
+5
+. We removed this unsound assumption from Ruler and re-synthesized its rational
+arithmetic rules for our comparison. We also found that for bool, bv4, and bv32, Ruler’s
+hard-coded term enumeration loop does not enumerate any constant values. As a result, Ruler
+fails to learn simple identities like (& ?a ( ?a)) ⇝ false and (<< ?a 0) ↭ ?a. Failure to
+enumerate these constants explains why Ruler is unable to derive many of Enumo’s rules for
+these domains. We adapted the Enumo programs to not enumerate constants, and we find that
+Ruler can derive 100% of the bool rules, 90.7% of the bv4 rules, and 87.8% of the bv32 rules
+6
+.
+We found that Enumo rulesets were able to derive all of Ruler’s rules using Ruler’s own
+LHS-RHS derivability metric (Section 4.3, Table 2). The reverse is not true. Using the more
+conservative LHS metric, Enumo rulesets derive a higher percentage of Ruler’s rules than
+Ruler’s rules can derive of Enumo’s. Both measures suggest that Enumo rulesets have
+greater proving power than their Ruler counterparts. This result demonstrates that small (< 60
+LOC), simple Enumo programs outperform Ruler while also providing users with increased
+flexibility and transparency.
+6.1.2 Scaling to large grammars: A Halide case study
+Halide (Ragan-Kelley et al. 2013) is a programming language for high-performance image
+processing. A major component of the Halide compiler is a traditional term rewriting
+system (Newcomb et al. 2020) that performs optimizing program transformations using a
+set of handwritten rules. Halide has a large grammar, totaling 17 operators, which include
+5
+To mitigate the resulting unsoundness, Ruler used a custom rule application strategy from the egg (Willsey et al.
+2021) library.
+6
+Both LHS and LHS-RHS derivability result in these percentages.
+
+20 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+boolean, arithmetic, and comparison operators. Halide does not use an equality saturation
+engine for applying the rewrite rules. Nevertheless, inspired by the domain, particularly due
+to the size of its grammar, we developed an Enumo program to evaluate the scalability of
+Enumo’s workload-guided strategy.
+Halide’s handwritten ruleset was collected by scraping source files from the latest commit
+in the Halide repository
+7 
+and removing rules that we could not parse as Enumo rules. These
+included rules with side conditions, rules with unsupported operators, and rules with unbound
+variables on the right-hand side of the rule. After this process, we were left with 725 rules.
+To see how prior work (Nandi et al. 2021) would perform on a large domain, we implemented
+the Halide grammar in Ruler. Ruler’s implementation was able to run for just one iteration
+(further iterations did not terminate), synthesizing a total of 90 rules in about 3 seconds. This
+ruleset was able to derive only 18 of the 725 original rules (2.5%) using both derivability
+metrics (LHS, LHS-RHS).
+Without leveraging guided search, Enumo scales similarly to Ruler for exhaustive expo-
+nential searches. A simple Enumo program that exhaustively enumerates Halide terms up
+to size 5 is able to derive 327 of Halide’s 725 rules. The exhaustive Enumo program only
+outperforms Ruler because Ruler enumerates by depth, which grows much faster than size.
+An Enumo program that enumerates by depth times out after depth 2 and learns rules that
+can only derive 13 of Halide’s rules, which is similar to Ruler’s behavior.
+However, the key benefit of Enumo’s guided enumeration is decoupling the grammar
+and the workload size. In Ruler, terms are enumerated exhaustively from the grammar up
+to a certain size, so with a larger grammar, Ruler hits resource limits faster. In contrast,
+term enumeration in Enumo is separate from the grammar itself, allowing users to define
+workloads that represent different subsets of the search space. With Enumo’s operators, it is
+easy to compose workloads together, enabling a piecewise rather than total approach to term
+enumeration. This composability makes it possible to synthesize rulesets that are larger and
+deeper than would be possible with a one-shot theory exploration tool like Ruler.
+To evaluate whether Enumo’s guided search would help to find deeper, more complex
+Halide rules, we wrote a 141-line Enumo program leveraging both exhaustive and custom
+enumeration. First, we exhaustively enumerated terms over subsets of Halide’s operators—
+boolean, arithmetic, comparison
+8
+—up to 5 atoms, beyond which point this strategy is
+computationally infeasible. We then enumerated terms with all of Halide’s operators up
+to 4 atoms in size. Finally, we created custom workloads guided by domain knowledge,
+selectively generating terms too large to be found using the exhaustive approach, such as
+(select a (min b c) (max d c)). These workloads leverage Enumo features such as canoni-
+calization (Section 4), which eliminates many duplicate terms, reducing one workload from
+52,491 to 9,233 terms—an 82% decrease
+9
+. Ultimately, our Enumo program produced a
+ruleset of 840 rules capable of deriving 84.0% and 90.9% of the handwritten ruleset using
+the LHS and LHS-RHS derivability metrics, respectively.
+As mentioned in Section 4.3, larger rulesets are not necessarily better than smaller rulesets.
+In this case study, however, the smaller ruleset (from one iteration of Ruler) has measurably
+7
+https://github.com/halide/Halide/commit/e7f78600e10956b44e8f214c686f310211b0d836
+8
+For both Ruler and Enumo, we enumerated terms over 15 of the 17 operators, skipping / and =⇒ since most of
+those rules had side conditions.
+9
+More details on how the Halide programs were written are available in Section 7.2.
+
+Equality saturation theory exploration `a la carte 21
+less proving power than the larger ruleset (from the Enumo program), so the additional rules
+are justified. Synthesizing rulesets for large grammars is not feasible with tools that rely on
+exhaustive term enumeration, but with Enumo, it is possible to build rulesets incrementally,
+so grammar size is not a limiting factor. This section shows that a small program using
+Enumo’s novel guided search finds better rules than the state of the art can.
+6.2 Fast-forwarding
+In this section, we evaluate our new fast-forwarding algorithm (Section 5) in two new domains
+to learn rewrite rules that other state-of-the-art tools do not support. We also show that
+synthesized rules from Enumo can be easily integrated with existing equality saturation-based
+synthesis tools.
+Domain Enumo LOC # Enumo (Time) # Herbie Enumo → Herbie (Time) Herbie → Enumo (Time)
+Exponential 186 40 (3.58) 82 39.0% (1.03), 43.9% (1.25) 100% (0.24), 100% (0.01)
+Rational 82 129 (276.16) 87 70.1% (54.77), 73.6% (55.19) -, -
+Trigonometric 160 56 (631.94) 45 33.3% (4.20), 35.6% (7.36) 46.4% (0.84), 46.4% (2.27)
+Table 3. Derivability comparison between rules from Enumo and Herbie. As in Table 2, 𝑅
+1 
+→ 𝑅
+2
+indicates using 𝑅
+1 
+to derive 𝑅
+2 
+rules. For Exponential and Trigonometric, we include the trusted
+arithmetic rules defined below (RAT, and R without its division rules) when computing the derivability.
+We report both LHS and LHS-RHS derivability (in that order), separated by commas. The numbers in
+parentheses are times in seconds. “-” indicates that the derivability test could not be completed due to
+Herbie’s unsound rules (Section 6.2.1). We integrate these rules for end-to-end runs of Herbie (Panchekha
+et al. 2015) and Megalibm (Briggs and Panchekha 2022) (Section 6.2.1).
+6.2.1 Numeric domain
+We used the fast-forwarding algorithm together with guided enumeration to infer rewrite
+rules for the domain of transcendental functions. To evaluate the quality of the rulesets, we
+integrated the rules into two existing rewrite-rule-based synthesis tools, Herbie (Panchekha
+et al. 2015) and Megalibm (Briggs and Panchekha 2022).
+Trigonometric and exponential representation. Recall that sine and cosine have represen-
+tations in terms of the complex exponential cis(𝑥) (Section 3.3). The trusted rules for the
+Trigonometric domain fall into three groups, which we refer to throughout the evaluation:
+• R: 57 automatically generated arithmetic rules, including 13 rules involving division
+that are sound only when their divisors are nonzero
+10
+.
+• C
+: 15 handwritten rules about the complex exponential, including rules like cis(𝑎 +
+𝑏) ↭ cis(𝑎) · cis(𝑏), cis(0) ↭ 1, and 𝑖 · 𝑖 ↭ −1.
+• E: 18 exploratory rules (Section 5), which give the definitions of sin, cos, and tan in
+terms of cis, 𝑖, and 𝜋.
+Similarly, the logarithmic, power, square root, and cube root functions are all defined in
+terms of 𝑒
+𝑥 
+, the real exponential function: 𝑒
+log( 𝑥) 
+↭ 𝑥, 𝑎
+𝑏 
+↭ 𝑒
+𝑏·log(𝑎) 
+, 
+√
+𝑎 ↭ 𝑒
+1/2·log(𝑎) 
+,
+and 
+3
+√
+𝑎 ↭ 𝑒
+1/3·log(𝑎) 
+. In the exponential domain, we have two trusted rulesets:
+10
+In our Enumo programs for this domain, we are careful to exclude undefined terms from the e-graph, so the
+potentially unsound rules are harmless. Herbie uses unsound rules in its equality saturation runs, but with extra
+checks to detect unsound merges and recover from them.
+
+22 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+Herbie Enumo Enumo-Ru Enumo-FF Enumo-R Ruler
+Rules used
+0
+500
+1000
+1500
+2000
+2500
+3000
+Average bits of error improved
+Herbie Enumo Enumo-Ru Enumo-FF Enumo-R Ruler
+Rules used
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+Time (s)
+Fig. 8. Comparison of different rules on Herbie’s end-to-end performance for six different configurations:
+Herbie’s default rules (Herbie), Enumo’s rules (Enumo), Enumo’s rules with its rational rules replaced
+by Ruler’s rational rules (Enumo-Ru), Enumo’s rules without fast-forwarded rules (Enumo-FF), Enumo’s
+rational rules (Enumo-R), and Ruler’s rules (Ruler). The two plots show (left) Herbie’s metric for
+measuring accuracy (higher is better); and (right) Herbie’s running time (lower is better). Each boxplot
+represents the results from 30 seeds, where each data point is obtained by summing the values (average
+error, time) over the 170 benchmarks that finish within the time limit. Enumo’s rules allow Herbie to
+improve error significantly more than Ruler’s rules.
+• RAT: 141 automatically generated arithmetic rules
+• EXP
+: 13 handwritten rules involving the real exponential function, which include rules
+that define log, powers, and roots in terms of 𝑒
+𝑥 
+, to bootstrap fast-forwarding.
+For both the exponential and trigonometric domains, the set of known arithmetic rules can be
+produced by Enumo via methods described in previous sections.
+Herbie. Herbie (Panchekha et al. 2015) is a widely used, open-source tool for improving the
+accuracy of floating-point expressions. Given a mathematical expression over real numbers,
+it synthesizes a more accurate floating-point implementation using a variety of techniques
+including equality saturation. Herbie’s equality saturation-based optimization pass uses a set
+of 358 expert-written rewrite rules to explore many programs that are equivalent over the
+reals, keeping only those that have lower floating-point error. Herbie’s rewrite rules include
+many algebraic identities about rational arithmetic, trigonometry, and exponents.
+Results. First, we wrote Enumo programs to synthesize boolean, rational, trigonometric (fast-
+forwarded), and exponential (fast-forwarded) rules for Herbie. The summary of these results
+is in Table 3. Note that Enumo’s rules derive only about a third of Herbie’s trigonometric
+ruleset: Herbie’s handwritten rules include forms beyond the scope of our workloads and,
+as discussed below, some unsound rules that no sound ruleset can derive. Then, based
+on suggestions from Herbie’s developers, we filtered the Herbie benchmark suite to 176
+representative benchmarks, taken from a variety of domains, including graphics, mathematics,
+and numerical analysis. In addition, we disabled polynomial approximation to isolate the
+effects of equality saturation within Herbie. We ran Herbie on the benchmarks under six
+different configurations:
+• Herbie: Herbie’s default configuration.
+
+Equality saturation theory exploration `a la carte 23
+• Enumo: Enumo’s rules, including boolean, rational, trigonometric, and exponential.
+• Enumo-Ru: Enumo’s rules with its rational rules replaced by Ruler’s rational rules. This
+includes Enumo’s boolean, trigonometric, and exponential rules, and also Ruler’s
+rational rules.
+• Enumo-FF: Enumo’s rules without fast-forwarded rules.
+• Enumo-R: Enumo’s rules, including only boolean and rational rules.
+• Ruler
+: We compare against Ruler’s rules (Nandi et al. 2021) for the rational and
+boolean domains. Ruler does not support the trigonometric and exponential domains.
+We used the default node limit of 8000 nodes in Herbie’s underlying equality saturation
+engine, i.e., upon hitting the limit, the engine stops applying the simplification rules. On
+6 benchmarks, Herbie does not finish within 300 seconds; we discard these. For all six
+configurations, we ran Herbie on 30 seeds.
+Figure 8 shows the results of running Herbie with one boxplot for each ruleset configuration.
+The left plot shows the improvement in accuracy achieved by Herbie, measured in Herbie’s
+“bits of error” metric: the number of “incorrect” bits in the binary representation of the
+floating-point result against a high-precision oracle (higher improvement is better). The right
+plot shows the average running time of Herbie; Enumo’s rules consistently yield faster runs
+than Ruler’s rules. Herbie’s handwritten ruleset (Herbie) finds the most accurate programs,
+followed by Enumo’s rules. This experiment offers two key takeaways: (1) fast-forwarding
+is valuable in practice, and (2) fast-forwarding and guided search combined lead to better
+rulesets than exhaustive synthesis alone.
+Disabling trigonometric and exponential rules (Enumo-FF), but leaving the rules needed
+to bootstrap fast-forwarding, results in a significant drop in accuracy, demonstrating that
+fast-forwarding is necessary in the face of resource limits. By definition, the rulesets from
+both Enumo and Enumo-FF have equal proving power, but Figure 8 demonstrates a significant
+advantage for Enumo over Enumo-FF in practice. Using only the rational rules (Enumo-R)
+also results in lower accuracy, showing that trigonometric and exponential rewrite rules are
+important for Herbie.
+To our surprise, Ruler’s rational rules (Ruler) outperformed those from Enumo (Enumo-R).
+However, we show that when combined with the rest of Enumo’s ruleset (Enumo), Enumo
+finds more accurate programs faster than Ruler. Replacing Enumo’s rational rules with Ruler’s
+(Enumo-Ru) results in a significantly worse ruleset. The reason is that the combination of
+Enumo’s rational ruleset and Enumo’s trigonometric and exponential rules allows Herbie to
+fix a wider range of floating-point errors. We suspect that Enumo’s rational rules (Enumo-R)
+explore a larger space than Ruler’s (causing Herbie to exceed resource limits faster) without
+any benefit, leading to a slight accuracy loss compared to Ruler’s rational rules.
+An example of where rules from Enumo excel over rules from Ruler is Herbie’s “2cos”
+11
+benchmark, cos(𝑥 + 𝜀) − cos 𝑥, which suffers from error when 𝜀 is relatively small. With
+Enumo’s ruleset, Herbie uses the essential rewrite (cos (+ b a)) ⇝
+(- (* (cos b) (cos a)) (* (sin b) (sin a))) to decompose cos(𝑥 + 𝜀), and then eliminates
+cancellation using associative rules. The full rewrite is cos(𝑥 + 𝜀) − cos 𝑥 ⇝ cos 𝑥 · (cos 𝜀 +
+−1) + sin 𝑥 · (− sin 𝜀).
+11
+https://github.com/herbie-fp/herbie/blob/d35c6a3cc7ab/bench/hamming/trigonometry.fpcore
+
+24 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+However, Herbie still finds more accurate programs with its handwritten ruleset. One
+significant reason for this difference is that Herbie often relies on unsound division, trigonom-
+etry, and exponentiation rules in order to eliminate sources of errors such as cancella-
+tion without checking if such transformations are correct for all arguments. For example,
+for the benchmark “2sin”
+12
+, Herbie rewrites sin 
+(
+𝑥 + 𝜀
+) −
+ sin 𝑥 to cos 𝑥 · sin 𝜀 + (sin 𝜀
+2 
+·
+sin 𝑥)/(−
+1 − cos 𝜀) using a series of rewrites including the unsound factoring rule (+ a b)
+⇝ (/ (- (* a a) (* b b)) (- a b)), which is invalid when a equals b. In contrast, Enumo
+generates a conditional factoring rule with the side condition (−𝑎𝑏) ≠ 0. Unfortunately,
+Herbie is not designed to leverage conditional rules. With Enumo, however, we can instead
+reify the guard syntactically within the rewrite itself. Herbie can directly apply such rules, e.g.,
+(+ a b) ⇝ (if (- a b) (/ (- (* a a) (* b b)) (- a b)) (+ a b)), relying on other rules to
+simplify the condition syntactically. Herbie’s use of unsound rules and its lack of support for
+conditional rules pose a significant challenge in closing the gap between its handwritten rules
+and Enumo’s generated rules.
+Megalibm. Next, we show how the ruleset inferred using Enumo for Herbie is also useful
+for Megalibm (Briggs and Panchekha 2022), another equality saturation tool that relies on
+numeric rewrites. Given a transcendental operator, e.g., cos, Megalibm synthesizes a set of
+low-level implementations that make different speed vs. accuracy tradeoffs. A core phase in
+Megalibm is using equality saturation to discover various identities over such operators.
+Using sound rules from rational, trig, and exponential Enumo programs (Table 3), we
+ran the Megalibm benchmarks for sin, cos, and tan. Compared to Megalibm’s manually
+developed ruleset, Enumo’s rules would ideally discover at least as many unique identities,
+in turn hopefully yielding as many or more unique implementations across the speed vs.
+accuracy tradeoff space.
+We detail the results for cos where the Megalibm baseline found the following identities:
+cos(𝑥) = cos(𝑥 + 4𝜋), cos(𝑥) = cos(𝑥 + 𝜋 + 𝜋), cos(𝑥) = 2 · 2 · cos(−𝑥) / 4, and cos(𝑥) =
+(𝜋 + 𝜋) − ((𝜋 + 𝜋) − cos(−𝑥)). The third and fourth identities are equivalent: both can be
+simplified to cos(𝑥) = cos(−𝑥). Similarly, the first identity is just two applications of the
+second. Thus, the baseline only yielded 2 unique identities, from which Megalibm generated
+4 implementations with differing speed and accuracy. With Enumo-generated rewrite rules,
+Megalibm produces the following identities: cos(𝑥) = cos(𝑥+(𝜋+𝜋)), cos(𝑥) = cos(−𝑥)·2/2,
+cos(𝑥) = cos(𝜋 − 𝑥) − (cos(𝜋 − 𝑥) · 2), cos(𝑥) = cos(𝜋 − 𝑥) · (−(cos(𝜋 − 𝑥))
+0
+), and
+cos(𝑥) = − cos(𝜋 − 𝑥). Here, the third, fourth, and fifth identities are equivalent, yielding
+3 unique identities, which Megalibm used to find 5 unique implementations. For tan, Megalibm
+was able to use Enumo-generated rules to find new identities of tan where the baseline ruleset
+did not derive any.
+Figure 9 shows Megalibm’s estimates of the speed vs. accuracy tradeoffs for implementations
+of cos generated by the Enumo-generated and manually developed baseline rulesets. The
+table summarizes how, across sin, cos, and tan, rules from Enumo always produced more
+unique identities, which typically also led to more unique implementations—except sin,
+where the baseline yielded two extra implementations. Enumo’s rulesets can be applied
+across different tools in related domains and perform similarly to or better than manually
+developed expert rulesets.
+12
+https://github.com/herbie-fp/herbie/blob/d35c6a3cc7ab/bench/hamming/trigonometry.fpcore
+
+Equality saturation theory exploration `a la carte 25
+Fn 
+Megalibm Enumo
+Unique Impls Unique Ids Unique Impls Unique Ids
+sin 7 2 5 3
+cos 4 2 5 3
+tan 0 0 3 1
+Fig. 9. Megalibm analysis. (Left) The Pareto curve shows the implementations Megalibm found for
+cosine over the interval [-32.0, 32.0], with results normalized to the GNU libm implementations. Points
+up and to the right are better (faster and less error). Uniqueness is judged by clusters of performance.
+(Right) The number of unique identities and implementations generated with Megalibm’s original rules
+and Enumo-synthesized rules. Notably, Megalibm found no identities or implementations for tan, but
+Enumo did.
+6.2.2 Geometric domain
+Szalinski (Nandi et al. 2020) is an equality saturation-driven tool that shrinks 3D CAD
+(Computer-Aided Design) programs by performing rewrites over a language called Caddy.
+Caddy expresses CAD programs with primitives for constructive solid geometry (e.g., Cube,
+Scale, Union), basic rational arithmetic, various list constructors, and inverse transformations.
+Szalinski shrinks Caddy programs using two rulesets: a set of CAD identities and a set of
+custom procedural rewrite rules which discover opportunities to use inverse transformations.
+We focus on synthesizing the CAD identities, which help Szalinski expose hidden structure
+in its input programs. Synthesizing these identities using traditional rule inference algorithms
+requires a full CAD interpreter, which is difficult to implement and too slow for use in rule
+synthesis. Instead, we leverage Enumo’s fast-forwarding approach.
+Synthesizing CAD identities. Solid geometry can be represented mathematically via
+a function representation (F-Rep). An F-Rep is a function 𝑓 (𝑥, 𝑦, 𝑧) which interprets an
+arithmetic expression over 𝑥, 𝑦, and 𝑧 as the geometric solid defined where 𝑓 is positive (Pasko
+et al. 1995). For example, the unit sphere can be represented by 1 − 𝑥
+2 
+− 𝑦
+2 
+− 𝑧
+2
+.
+We use Enumo to synthesize a set of CAD identities by fast-forwarding from a small set of
+5 translational rules from CAD to F-Rep combined with 15 rules over the F-Rep domain. Our
+prior rules for F-Rep included 6 rules over rationals and 9 substitution rules over operators
+that allowed it to express Caddy transformations. Here are two examples of these rules:
+Sphere(𝑟) ⇝ 1−
+ 
+𝑥
+𝑟
+
+2
+−
+ 
+𝑦
+𝑟
+
+2
+−
+ 
+𝑧
+𝑟
+
+2
+Scale([𝑤, ℎ, 𝑙], 𝑒) ⇝ 𝑒
+h
+𝑥 ↦ → 
+𝑥
+𝑤
+i h
+𝑦 ↦ → 
+𝑦
+ℎ
+i h
+𝑧 ↦ → 
+𝑧
+𝑙
+i
+Using Enumo’s guided search and fast-forwarding, we synthesized a set of 10 large bidirec-
+tional CAD identities of up to 13 atoms:
+(1) (Trans (Vec3 0 0 0) a) ↭ a
+(2) (Scale (Vec3 1 1 1) a) ↭ a
+(3) (Cylinder (Vec3 b b b) a true) ↭
+(Scale (Vec3 b b b) (Cylinder (Vec3 1 1 1) a true))
+(4) (Sphere b a) ↭ (Scale (Vec3 b b b) (Sphere 1 a))
+
+26 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+1 def iter_szalinski(n):
+2 lang = { (AFFINE VEC SOLID) (Cube VEC) (Cylinder VEC) (Sphere SCALAR) }
+3 return iter_metric(lang, "SOLID", Depth, n)
+4 .plug("VEC", { (Vec3 0 0 0) (Vec3 1 1 1) (Vec3 a a a) (Vec3 a b c)
+5 (Vec3 d e f) (Vec3 (BOP a d) (BOP b e) (BOP c f)) })
+6 .plug("AFFINE", { Scale Trans })
+7 .plug("SCALAR", { a 1 })
+8 .plug("BOP", { + * / })
+9
+10 cad_idents = []
+11 for i in [2, 3]:
+12 wkld = iter_szalinski(i)
+13 chosen = fast_forward(wkld, frep_rules, cad_idents)
+14 cad_idents.extend(chosen)
+Fig. 10. An Enumo program for learning CAD identities. iter szalinski is a function that constructs
+workloads for Caddy expressions.
+(5) (Scale (Vec3 f e d) (Cube (Vec3 c b a) false)) ↭
+(Scale (Vec3 (* f c) (* e b) (* d a)) (Cube (Vec3 1 1 1) false))
+(6) (Cube (Vec3 (* f e) (* d c) (* b a)) false) ↭
+(Scale (Vec3 f d b) (Cube (Vec3 e c a) false))
+(7) (Trans (Vec3 g f e) (Scale (Vec3 d c b) a)) ↭
+(Scale (Vec3 d c b) (Trans (Vec3 (/ g d) (/ f c) (/ e b)) a))
+(8) (Scale (Vec3 g f e) (Trans (Vec3 d c b) a)) ↭
+(Trans (Vec3 (* d g) (* c f) (* b e)) (Scale (Vec3 g f e) a))
+(9) (Scale (Vec3 g f e) (Scale (Vec3 d c b) a)) ↭
+(Scale (Vec3 (* g d) (* f c) (* e b)) a)
+(10) (Trans (Vec3 (+ g f) (+ e d) (+ c b)) a) ↭
+(Trans (Vec3 g e c) (Trans (Vec3 f d b) a))
+The workload we used is shown in Figure 10.
+Results. We evaluate Szalinski’s performance on a set of benchmarks taken from the paper
+(Table 2 of Nandi et al. 2020)
+13
+. The results are shown in Table 4. Using Enumo’s synthesized
+rules for CAD identities, Szalinski is able to shrink input benchmarks by 87% on average,
+while the original, handwritten rules shrink input benchmarks by 90% on average. Upon closer
+inspection, we found that a subset of the Enumo-synthesized rules matches the performance
+of Szalinski’s handwritten CAD identities. There are some rules in the Enumo ruleset that
+cannot be derived from Szalinski’s CAD identities. However, we posit that these additional
+rules are not very useful for the Szalinski benchmark tests, so their presence in the Enumo
+ruleset leads to worse performance at low node limits.
+Table 4 shows that Enumo’s CAD identities are able to closely match the performance
+of the handwritten CAD identities. Fast-forwarding is effective at synthesizing rules for
+constructive geometry, which is a domain containing rewrite rules with term sizes that cannot
+13
+Nandi et al. (2020) states that these benchmarks were decompiled using the Reincarnate (Nandi et al. 2018) mesh
+decompiler.
+
+Equality saturation theory exploration `a la carte 27
+Program Id No Identities Szalinski’s Identities Enumo’s Identities
+TackleBox 79% (60) 91% (26) 85% (41)
+SDCardRack 72% (57) 87% (26) 86% (28)
+SingleRowHolder 84% (31) 92% (16) 92% (16)
+CircleCell 61% (31) 80% (16) 80% (16)
+CNCBitCase 88% (27) 93% (15) 93% (16)
+CassetteStorage 81% (27) 89% (15) 89% (15)
+RaspberryPiCover 90% (27) 96% (12) 96% (12)
+ChargingStation 81% (27) 89% (15) 82% (25)
+CardFramer 52% (83) 76% (42) 76% (42)
+HexWrenchHolder 90% (31) 95% (16) 84% (52)
+Average 80% (40.1) 90% (19.9) 87% (26.3)
+Table 4. End-to-end evaluation of Szalinski (Table 2 of Nandi et al. 2020) using CAD identities from
+Enumo. The inputs are flat CAD programs from Reincarnate (Nandi et al. 2018). For each set of
+identities, we show the percentages by which the initial program’s AST sizes decreased (higher is
+better), and in parentheses, the output AST sizes (lower is better). No Identities, Szalinski’s
+Identities, and Enumo’s Identities show the results of running Szalinski without CAD identities,
+with all identities enabled, and with Enumo’s synthesized CAD identities in place of the original ones,
+respectively. Enumo’s CAD identities exactly matched the performance of Szalinski’s on 5 of 10 inputs.
+be exhaustively enumerated, for which writing an interpreter is challenging, and which prior
+work did not support.
+6.3 Extensibility offered by Enumo
+We have demonstrated that Enumo’s core operators enable more flexible and incremental rule
+inference strategies than prior work. In this section, we show how to customize and extend
+the Enumo DSL to support entirely new techniques for rule synthesis. Given the increasing
+popularity of large language models (LLMs) for synthesis tasks (Barke et al. 2024a,b; Mugnier
+et al. 2025; M¨undler et al. 2025; Nagy et al. 2026; Park et al. 2024; Yang et al. 2025), we
+extend Enumo to support rule inference using LLMs. For equality saturation applications,
+rule soundness is paramount: even a single unsound rule can propagate merges through the
+e-graph. As such, LLM-generated rulesets must be treated as untrusted and should not be
+used directly without processing to eliminate unsound rules. Since Enumo already includes
+operators for processing untrusted rule candidates (minimize and is valid), we find it to be a
+natural fit for working with untrusted LLM-generated rulesets. Concretely, we added two new
+operators to Enumo: workload from llm and ruleset from llm. The input to each operator is
+a natural-language prompt string
+14 
+and the output is a Workload or Ruleset, respectively. We
+measure how easily LLMs can be incorporated into Enumo and how the resulting operators
+compose with the existing ones. Comparing the results from different LLMs is beyond the
+scope of this work, as is comparing LLM performance with different prompts for the same
+task. To reduce variance of LLM performance, we use several models
+15
+, querying each model
+14
+The prompts sent to the models are under jfp/ at tag jfp2026 of the repository (https://github.com/uwplse/ruler/
+tree/jfp2026).
+15
+Gemini 3.6 Flash, GPT 5.6 Luna, and Claude Sonnet 5
+
+28 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+twice, and aggregating all of the responses together. These two extensions to Enumo required
+only 249 lines of Rust code to implement
+16
+, including only minimal changes to existing code.
+6.3.1 Ruleset synthesis
+In the first case study, we use LLMs for end-to-end ruleset synthesis in three domains: Halide,
+Trigonometric, and Exponential. In each case, our prompt explained the task of rule inference
+at a high level and specified the valid values and operators in the domain (the domain
+descriptions in Table 5). The prompt also included example rules and listed classes of rules
+to cover: for example, commutativity, associativity, and distributivity for Halide; angle-sum
+and double-angle identities for Trigonometric; and product, quotient, and power laws for
+Exponential. Finally, it stressed that every rule must be sound wherever both sides are defined
+and asked for plain text, one rule per line, with no commentary. We parse rules out of the
+LLM response, discarding any malformed rules, and treat the resulting ruleset as untrusted
+rule candidates, which we verify as explained below. Since we aggregate responses from
+several models and queries, there are many redundant rules generated, which we eliminate
+using Enumo’s minimize operator.
+Verifying LLM-generated rule candidates. For Halide, we validate the LLM-generated
+rule candidates using Enumo’s is valid operator, which checks the rule by encoding it as an
+SMT query. Empirically, we find that unsound rules from LLMs are a genuine problem: in
+the Halide domain, 36 of the 977 LLM-generated rule candidates were found to be unsound.
+While this is a relatively small percentage of the rules, in equality saturation settings, the
+presence of a single unsound rule can invalidate all of the equalities represented in the
+e-graph. For Trigonometric and Exponential, validity is undecidable in general (Gao et al.
+2012), so SMT-based validation does not apply. Instead, we reuse an existing Enumo operator,
+can derive, to check soundness by derivability, following the same intuition as our fast-
+forwarding algorithm (Section 5). Specifically, we attempt to derive each LLM-synthesized
+rule candidate using the known rules for each domain: R
+17 
++ C + E for Trigonometric and
+RAT + EXP for Exponential (Section 5). Assuming soundness of these trusted rules, if a rule
+candidate can be derived from them, then the rule candidate is sound. If a rule candidate
+cannot be derived, it is filtered out, even though it may be sound.
+Eliminating redundant LLM-generated rules. Once we have filtered out potentially
+unsound rule candidates, we address the problem of redundant rules. We use Enumo’s
+minimize operator (Section 4.2), which reduces a ruleset with respect to a set of prior rules. For
+Halide, we consider three sets of prior rules: None (the empty ruleset), A5 (rules synthesized
+by exhaustively enumerating terms up to size 5), and ENUMO (rules synthesized using a custom
+Enumo program, Section 6.1.2). For Trigonometric, we use the arithmetic rules R without the
+division rules (as in Table 3) as prior rules for minimization; for Exponential, the rational
+rules RAT alone.
+In this experiment, we use LLMs in an iterative manner to incrementally construct rulesets.
+After generating rules, we prompt the LLMs again in order to find missing rules. The second
+prompt restates the domain, lists the rules already in the ruleset (the prompt rules in Table 5),
+16
+The LLM client module plus the two operators’ constructors and the workload’s term filter, at the tag cited above.
+17
+While unsound rules were acceptable in Section 5 where we could ensure that no undefined terms were represented
+in the e-graph, in this setting, we exclude the 13 arithmetic rules involving division that are unsound at zero.
+
+Equality saturation theory exploration `a la carte 29
+Ruleset Name Domain Domain Description Prompt Rules Validation Prior Rules
+LLM-1
+Halide
+Values: integers
+Unary Operators: -, !
+Binary Operators: <, <=, ==, !=, &&, ||, ˆ, +, -, *, min, max
+Ternary Operators: select
+-
+SMT
+-
+LLM-2 LLM-1 LLM-1
+LLM-A5-1 - A5
+LLM-A5-2 LLM-A5-1 A5 + LLM-A5-1
+LLM-ENUMO-1 - ENUMO
+LLM-ENUMO-2 LLM-ENUMO-1 ENUMO + LLM-ENUMO-1
+LLM-1
+Trigonometric
+Values: real numbers, PI
+Unary operators: -, sin, cos, tan, sqr
+Binary operators: +, -, *, /
+- 
+Derivability from
+R + C + E
+R
+LLM-2 LLM-1 R + LLM-1
+LLM-1
+Exponential
+Values: real numbers
+Unary operators: -, exp, log, sqrt, cbrt
+Binary operators: +, -, *, /, pow
+- 
+Derivability from
+RAT + EXP
+RAT
+LLM-2 LLM-1 RAT + LLM-1
+Table 5. Description of how each ruleset is generated using LLMs.
+and asks for sound rules missing from that list, excluding trivial variants such as renamed
+variables or swapped arguments of commutative operators. This results in a new set of rule
+candidates, which we validate and minimize again for each domain. For this second round of
+minimization, the rules generated in the first round are also included as prior rules. Table 5
+summarizes the rulesets generated for this case study.
+For each ruleset, we measured the LHS-RHS derivability compared to two baselines: ENUMO,
+the rules synthesized using Enumo programs as outlined in Section 6.1.2 and Section 6.2,
+and HALIDE (for Halide) or HERBIE (for Exponential and Trigonometric). As in Table 3, every
+deriving ruleset in the Trigonometric and Exponential matrices is extended with R or RAT,
+respectively; the LLM rulesets were minimized against these rules and are not meaningful
+without them. For the Halide domain, we also compare to A5 as a third baseline. The full
+results are shown in Table 6.
+As expected, we find that LLMs are powerful tools for ruleset synthesis. Measured against
+the expert-written HALIDE and HERBIE baselines, the best LLM-synthesized ruleset outperforms
+guided search in the Halide and Exponential domains. However, in the Trigonometric domain,
+the LLM-synthesized ruleset underperforms compared to ENUMO. In all domains, neither
+technique subsumes the other: ENUMO rulesets contain rules not derivable from the LLM
+rulesets, and vice versa, indicating that they find substantively different rules.
+We also find that LLMs compose well with traditional rule inference techniques. For
+example, LLM-A5-1 outperforms both A5 and LLM-1 against the ENUMO baseline, suggesting that
+composing traditional rule inference methods with LLMs can lead to better rulesets than using
+either technique alone. Further, re-prompting shows that the new operators compose with
+themselves and with the rest of the pipeline: the minimized first-round ruleset is embedded in
+the second prompt, and the second round’s candidates are validated and minimized against
+the first round’s rules.
+6.3.2 Workload synthesis
+The second case study explores the use of LLMs for term enumeration. Rather than prompting
+the model for complete rulesets, we prompt the model to enumerate terms from the domain
+to make an Enumo workload. For this case study, we focus on the Halide domain. The
+prompt specifies the constants, variables, and operators that terms may use and gives several
+example terms. It also explains that rules will be inferred from pairs of equivalent terms in
+the workload, so the terms should come in clusters that are likely to be equivalent, vary in
+size and nesting depth, and should cover all of the operators and their combinations. The
+Enumo workload from llm operator then constructs an Enumo Workload from the valid terms
+
+30 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+Ruleset Synthesis Time (s) HALIDE A5 ENUMO LLM-1 LLM-2 LLM-A5-1 LLM-A5-2 LLM-ENUMO-1 LLM-ENUMO-2
+A5 15.7 45.1% (10.6) - 69.3% (26.5) 53.0% (8.1) 53.8% (8.0) 4.4% (4.5) 16.5% (5.5) 14.9% (3.5) 23.8% (4.4)
+ENUMO 49.2 90.9% (22.1) 88.3% (56.6) - 74.5% (32.6) 74.9% (34.6) 44.4% (15.5) 48.5% (18.7) 17.9% (21.2) 31.2% (18.7)
+LLM-1 1043.7 93.5% (5.6) 64.0% (19.8) 65.0% (38.7)
+LLM-2 326.8
++ 
+94.3% (4.7) 67.7% (19.9) 68.7% (39.5)
+LLM-A5-1 1043.5 90.1% (38.1) - 81.2% (25.3)
+LLM-A5-2 586.2
++ 
+89.4% (36.5) - 81.3% (17.2)
+LLM-ENUMO-1 1043.5 91.2% (24.6) 91.5% (11.8) -
+LLM-ENUMO-2 734.7
++ 
+94.2% (22.9) 90.8% (12.9) -
+Ruleset Synthesis Time (s) HERBIE ENUMO LLM-1 LLM-2
+ENUMO 4.6 43.9% (2.7) - 89.3% (1.0) 90.6% (1.0)
+LLM-1 516.0 52.4% (1.7) 65.0% (0.5)
+LLM-2 399.3
++ 
+53.7% (1.5) 70.0% (0.5)
+Ruleset Synthesis Time (s) HERBIE ENUMO LLM-1 LLM-2
+ENUMO 692.4 35.6% (14.0) - 72.7% (1.4) 75.0% (1.4)
+LLM-1 464.3 13.3% (1.5) 44.6% (1.1)
+LLM-2 770.0
++ 
+13.3% (1.7) 44.6% (1.1)
+Table 6. Derivability matrices for our LLM rule synthesis case study. Halide (Top), Exponential (Left),
+and Trigonometric (Right). Derivability times in seconds are shown in parentheses. Reprompted rulesets
+show only the second round synthesis times (marked with 
++
+) and do not include the first round’s
+synthesis time. Cell values show the LHS-RHS derivability results of using the row ruleset to derive the
+column ruleset. For Exponential and Trigonometric, the row ruleset is extended with RAT or R before
+deriving, as in Table 3. A dash marks cells where the column ruleset is contained in the row ruleset, so
+derivability holds by construction. Derivability between LLM rulesets is not included because the goal
+is not to compare LLM-synthesized rulesets against each other.
+in the LLM response, skipping any malformed s-expressions or invalid terms. We also filter
+out any terms that use variables other than those specified in order to keep the cvec size
+manageable
+18
+.
+For the Halide domain, our prompt tells each model to generate at least 1000 terms. Across
+two queries per model, the responses contained 3407 (Gemini 3.6 Flash), 3195 (GPT 5.6
+Luna), and 2111 (Claude Sonnet 5) terms, which aggregated to 5952 unique terms, 5878 of
+them valid. In total, generating this workload took 973.3 seconds.
+To synthesize rules from the workload, we follow the typical Enumo pipeline: convert
+the workload to an e-graph, compress the e-graph using prior rules, find rule candidates
+using cvec matching, and minimize the rule candidates to eliminate redundant and unsound
+rules. The LLM-synthesized workload composes seamlessly into the rest of the rule inference
+pipeline, enabling entirely new strategies for rule inference without modifying any of Enumo’s
+other operators.
+We consider four sets of prior rules: None, A5, ENUMO as in the first case study, and also LLM-2,
+which is the LLM-generated ruleset from the first case study for Halide. For each ruleset, we
+measured the LHS-RHS derivability compared to three baselines: HALIDE, A5, and ENUMO. The
+full results are shown in Table 7.
+As in the first case study, we find that incorporating LLMs can lead to more powerful
+rulesets than using either technique alone. Inferring rules directly from the LLM-generated
+workload yields 2181 rules, but is quite slow (roughly 1.5 hours), with the majority of the
+time spent minimizing nearly 200,000 rule candidates. Furthermore, the resulting ruleset is
+quite weak, deriving only 28.1% of the HALIDE baseline. However, it is fast and easy to use
+Enumo to generate a set of rules by exhaustively enumerating terms up to size 5 (A5). If we
+use these rules as a starting point for rule inference using LLM-W, we drastically reduce the
+number of candidates under consideration to only 7195, and minimization finishes in under a
+minute, resulting in 369 rules. Perhaps surprisingly, these rules are also much more powerful
+than the directly-synthesized ruleset, deriving 69.7% of HALIDE’s. This suggests a promising
+18
+cvec length grows exponentially with the number of variables in the Workload.
+
+Equality saturation theory exploration `a la carte 31
+strategy for workload-driven rule inference: use traditional techniques for small rules, where
+exhaustive and guided search are fast and reliable, then use LLMs to sample terms that are
+harder to find using search.
+Notably, LLM-W-LLM-2, which was entirely synthesized by LLMs, with no domain expert
+guidance, outperforms ENUMO against the HALIDE baseline, suggesting that incorporating LLMs
+into rule inference pipelines could lower the barrier to producing high-quality rulesets.
+Ruleset # Prior Rules # New Rules Rule Synthesis Time (s) HALIDE A5 ENUMO
+A5 0 480 15.7 45.1% (10.6) - 69.3% (26.5)
+ENUMO 0 840 49.2 90.9% (22.1) 88.3% (56.6) -
+LLM-2 0 370 1370.4 94.3% (4.7) 67.7% (19.9) 68.7% (39.5)
+LLM-W 0 2181 5510.8
++ 
+28.1% (3291.6) 35.8% (2359.6) 25.4% (6965.6)
+LLM-W-A5 480 369 49.1
++ 
+69.7% (1006.6) - 74.4% (214.8)
+LLM-W-ENUMO 840 332 74.9
++ 
+91.6% (783.1) 90.4% (608.7) -
+LLM-W-LLM-2 370 200 27.9
++ 
+93.1% (40.9) 78.1% (48.4) 73.9% (99.8)
+Table 7. Derivability comparison between rulesets synthesized from an LLM-generated workload. Cell
+values show the LHS-RHS derivability results of using the row ruleset to derive the column ruleset.
+Each row ruleset consists of its prior rules together with the new rules synthesized on top of them, and
+derivability is measured using both. Derivability times in seconds are shown in parentheses. Dashes
+indicate cells where the column ruleset is contained within the row ruleset, and derivability is guaranteed
+by construction. The time to synthesize LLM-2 includes the LLM query time. The synthesis times for
+the LLM-W rulesets (marked with 
++
+) do not include the time to generate the workload from the LLMs,
+which was 973.3s.
+These two case studies show the extensibility of Enumo as new rule inference techniques
+emerge. Adding support for LLMs to the Enumo implementation was straightforward,
+requiring minimal changes to existing code. The new operators compose correctly with
+existing Enumo operators, as shown in Section 6.3.2, where we use the new workload from llm
+operator to construct a workload, leaving the rest of the rule inference pipeline unchanged. The
+operators can also be composed with existing operators in novel ways, as in the Trigonometric
+and Exponential case studies, where we use Enumo’s can derive operator to determine
+validity of the LLM-generated rule candidates.
+Threats to validity. Our claims concern the ease of extending Enumo and the composability
+of the resulting operators, not the performance of LLMs relative to guided search, which
+varied widely across domains (Table 6). In these case studies, we did not attempt to compare
+performance between LLM models, nor did we rigorously explore how prompt engineering
+impacts the resulting rulesets. Both are interesting directions of future work. Due to the
+nondeterministic nature of LLMs, the specific rules and terms generated differ from run to
+run.
+6.4 Ruleset manipulation with Enumo
+In this section, we show a case study in leveraging Enumo’s operators for ruleset manipulation.
+Here, we are interested in synthesizing rewrite rules over 4-bit bitvectors (BV4), and
+transforming those rules into a usable ruleset over larger bitvectors. Synthesizing rules for
+small bitvectors is very fast because there are relatively few possible values in the domain.
+Rules that work for small bitvectors are likely, but not guaranteed, to be valid for large
+bitvectors as well. In this case study, we start by synthesizing BV4 rules using the same
+
+32 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+Domain Generated Rules (Time) Valid BV4 Rules (Time) Validated → Generated
+BV8 230 (32.78) 230 (3.19) (100%, 100%)
+BV16 236 (85.50) 224 (8.36) (97%, 97%)
+BV32 232 (191.74) 224 (10.81) (98%, 99%)
+BV64 250 (43.70) 220 (16.97) (93%, 93%)
+BV128 190 (1784.14) 210 (38.68) (90%, 91%)
+Table 8. Comparison of rule synthesis for different widths of bitvectors. Shown for each bitvector width
+are (i) the number of rules generated from an Enumo program (time in seconds) for that domain, (ii) the
+number of Enumo-synthesized BV4 rules that are valid in that domain (time in seconds), and (iii) the
+percentage of the generated rules that are derivable from the validated BV4 rules ( LHS and LHS-RHS
+derivability, in that order).
+Enumo program as described in Section 6.1. Then we use Enumo operators to translate the
+rules into the domain of larger bitvectors (BV8, BV16, BV32, BV64, and BV128). Finally, we
+validate the rules in the new domain to find the subset of sound BV4 rules that are still sound
+for larger bitvectors. We compare these rules against rules that were synthesized directly in
+the larger bitvector domains using the same Enumo program as we used to synthesize BV4
+rules. The results are shown in Table 8. Validating BV4 rules is much faster than synthesizing
+rules from scratch (38 seconds vs. 29 minutes for BV128) and still yields good results. Across
+all bitvector sizes, the validated BV4 rules retained at least 90% of the proving power of the
+directly generated rules, and in the case of 8-bit bitvectors, the validated BV4 rules had equal
+proving power.
+7 Developer experience with Enumo
+In this section, we report on the developer experience of using Enumo to generate rulesets for
+the trigonometric domain used in Section 6.2.1 and the Halide domain used in Section 6.1.2.
+7.1 Developing custom workloads for trigonometry
+We describe the process of developing, in Enumo, the workloads we used in Section 6.2.1. The
+goal is to synthesize a set of rewrite rules that will perform well in Herbie, a rewrite-based tool
+for improving the accuracy of floating-point expressions. We take an incremental approach,
+composing together the results of many invocations of the fast-forwarding algorithm. At each
+step, rules learned in prior steps are used to shrink the e-graph during candidate generation
+and rule minimization.
+7.1.1 Constants
+First we enumerate terms that apply trigonometric functions to a set of constants. Section 3.3
+briefly describes this workload. We explain the process in more detail here. Specifically,
+we are interested in (possibly fractional) multiples of 𝜋. The goal is to find identities
+like (cos 0) ↭ (sin (/ PI 2)). We are careful to filter out terms that are undefined like
+(tan (/ PI 2)): this term is equivalent to (/ 1 0) since (sin (/ PI 2)) is 1 and (cos (/ PI 2))
+is 0. Having undefined terms in the e-graph can cause other rules over rationals to discover
+unsound equivalences
+19
+.
+19
+For example, we include the rule (/ x x) ⇝ 1, which is not sound if x is 0, but it is very useful when x is
+nonzero. To avoid unsoundness from this rule, it is important to prevent undefined terms from being represented in
+the e-graph at any point.
+
+Equality saturation theory exploration `a la carte 33
+The benefit of learning these first is that they can help with additional constant folding.
+Since these terms have no free variables but represent non-trivial identities, it is useful to
+discover them first in a separate phase.
+The concrete workload contains 22 terms and is described by this Enumo program:
+10 app = { (OP VAL) }
+11 ops = { sin cos tan }
+12 consts = { 0 (/ PI 6) (/ PI 4) (/ PI 3) (/ PI 2) PI (* PI 2) }
+13 W1 = app
+14 .plug("OP", ops)
+15 .plug("VAL", consts)
+16 .filter(Filter.Not(Filter.Contains("(tan (/ PI 2))")))
+17 .union({0 1})
+The set of rewrite rules we find using fast-forwarding from this workload is:
+1 (cos (/ PI 4)) ↭ (sin (/ PI 4))
+2 1 ↭ (tan (/ PI 4))
+3 1 ↭ (sin (/ PI 2))
+4 1 ↭ (cos (* PI 2))
+5 1 ↭ (cos 0)
+6 (tan PI) ↭ (cos (/ PI 2))
+7 (sin PI) ↭ (sin (* PI 2))
+8 (tan PI) ↭ (tan (* PI 2))
+9 (sin 0) ↭ (sin PI)
+10 (tan 0) ↭ (tan PI)
+11 0 ↭ (tan PI)
+12 (sin PI) ↭ (tan PI)
+7.1.2 Even/odd symmetry and periodicity
+Next, we create a workload to enumerate trigonometric functions whose arguments are
+transformed by (1) negation, (2) translation by ±𝜋, or (3) doubling. The goal is to learn
+axioms like evenness: f (- x) ↭ f (x), oddness: f (- x) ↭ -f (x), and anti-periodicity:
+f (+ x P) ↭ -f (x). Evenness and oddness are useful for techniques like range reduc-
+tion when constructing math libraries, where an even (or odd) function only needs to be
+implemented for half the range and the input (or output) can be transformed accordingly.
+Conveniently, anti-periodicity axioms lead to periodicity identities: f (+ x (* 2 P)) ⇝ f (x).
+Learning these axioms early is ideal. Not only are they important properties of trigonometric
+functions, they serve as simplifying rewrites in later workloads, eliminating unnecessary
+negations and translations.
+The concrete workload contains 50 terms and is described by this Enumo program:
+1 simple_terms = app
+2 .plug("OP", ops)
+3 .plug("VAL", {a (- a) (+ PI a) (- PI a) (+ a a)})
+4 neg_terms = {(- X)}.plug("X", simple_terms)
+5 W2 = W1.union(simple_terms).union(neg_terms)
+The set of rewrite rules we obtain from this workload is:
+1 (- (cos a)) ↭ (cos (+ PI a))
+2 (sin a) ↭ (sin (- PI a))
+
+34 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+3 (tan a) ↭ (tan (+ PI a))
+4 (- (tan a)) ↭ (tan (- a))
+5 (- (sin a)) ↭ (sin (- a))
+6 (cos (- a)) ↭ (cos a)
+7.1.3 Sum-of-squares
+With this workload, we introduce sum-of-squares terms which have the form:
+(+ (* (f x) (f x)) (* (g y) (g y))).
+A number of trigonometric identities contain the square of a trigonometric function. At
+this point, the full set of terms is too large, so we prune away terms of the form (f (+ x x)).
+With this workload, we learn the Pythagorean identity.
+The concrete workload contains 116 terms and is described by this Enumo program:
+1 no_trig_2x_filter = Filter.Not(Filter.Or(
+2 Filter.Contains("(sin (+ x x))")
+3 Filter.Contains("(cos (+ x x))")
+4 Filter.Contains("(tan (+ x x))")))
+5 squares = { (sqr X) }.plug("X", app).plug("OP", ops).plug("VAL", {a b})
+6 add = {(+ E E) (- E E)}
+7 sum_of_squares = add.plug("E", squares)
+8 W3 = W2.filter(no_trig_2x_filter).union(sum_of_squares)
+The set of rewrite rules Enumo finds from this workload is:
+1 (+ (* (sin a) (sin a)) (* (cos a) (cos a))) ⇝ 1
+2 (- (* (cos b) (cos b)) (* (cos a) (cos a))) ↭ (- (* (sin a) (sin a)) (* (sin b) (sin b)))
+3 (- (* (sin b) (sin b)) (* (cos a) (cos a))) ↭ (- (* (sin a) (sin a)) (* (cos b) (cos b)))
+7.1.4 Coangles
+With this workload, we try to prove coangle identities. Similar to the (anti-)periodicity
+identities, these identities allow us to eliminate translations by a quarter period. Unlike in
+previous workloads where we simply added terms to the previous workload, here we start
+with a fresh set of more targeted terms to learn the identities quickly. The concrete workload
+contains 13 terms and is described by this Enumo program:
+1 nums = { -2 -1 0 1 2 }
+2 sin_cos = { sin cos }
+3 base = { a (+ (/ PI 2) a) (- (/ PI 2) a) (* 2 a) }
+4 simple = app.plug("OP", sin_cos).plug("VAL", base)
+5 W4 = simple.union(nums)
+The rewrite rule Enumo finds from this workload is:
+1 (cos (- (/ PI 2) a)) ↭ (sin a)
+7.1.5 Power reduction
+With this workload, we try to learn power reduction identities, which rewrite trigonometric
+functions raised to a power into terms with smaller powers. For example, the following
+identity is a power reduction identity: (* (sin x) (sin x)) ⇝ (/ (- 1 (cos (* 2 x))) 2).
+The concrete workload contains 57 terms and is described by this Enumo program:
+
+Equality saturation theory exploration `a la carte 35
+1 shift = { X (- 1 X) (+ 1 X) }
+2 scale_down = { X (/ X 2) }
+3 shifted_simple = shift.plug("X", simple)
+4 trivial_squares = { (sqr X) }.plug("X", app).plug("OP", sin_cos).plug("VAL", { a })
+5 shifted_simple_sqrs = shifted_simple.union(trivial_squares)
+6 scaled_shifted_sqrs = scale_down.plug("X", shifted_simple_sqrs)
+7 W5 = scaled_shifted_sqrs.union(nums)
+The set of rewrite rules Enumo finds from this workload is:
+1 (/ (- 1 (cos (* 2 a))) 2) ↭ (* (sin a) (sin a))
+2 (/ (+ 1 (cos (* 2 a))) 2) ↭ (* (cos a) (cos a))
+3 (- a a) ↭ (- (- a a)) # minimization failed to eliminate this identity
+Note that the last rule shows a limitation of Enumo’s minimization approach: this identity
+should ideally have been eliminated, but due to the incomplete nature of minimization, it
+ends up in the final ruleset.
+7.1.6 Product-to-sum
+Similar to the previous workload, this workload explores identities with products of trigono-
+metric functions such as (* (sin x) (sin y)).
+To avoid enumerating terms from the previous workload, we filter out any squared terms.
+These axioms are more general than the ones from the previous workload but are harder
+to learn, so we learn them separately. While the more general versions together with other
+rewrites can in theory be used to derive the ones in the previous section, due to practical
+limitations like resource bounds, real-world equality saturation applications can benefit from
+both sets of rules.
+The concrete workload contains 373 terms and is described by this Enumo program:
+1 non_square_filter = Filter.Not(Filter.Or(
+2 Filter.Contains("(* (sin x) (sin x))")
+3 Filter.Contains("(* (cos x) (cos x))")))
+4 two_var = app
+5 .plug("OP", sin_cos)
+6 .plug("VAL", { a b (+ a b) (- a b) })
+7 sum_two_vars = { (+ X Y) (- X Y) }
+8 .plug("X", two_var)
+9 .plug("Y", two_var)
+10 prod_two_vars = { (* X Y) }
+11 .plug("X", two_var)
+12 .plug("Y", two_var)
+13 .filter(non_square_filter)
+14 sum_and_prod = sum_two_vars.union(prod_two_vars)
+15 scaled_sum_prod = scale_down.plug("X", sum_and_prod)
+16 W6 = scaled_sum_prod.union(nums)
+The set of axioms Enumo learns from this workload is:
+1 (* (sin b) (sin a)) ↭ (/ (- (cos (- b a)) (cos (+ b a))) 2)
+2 (* (cos b) (cos a)) ↭ (/ (+ (cos (+ b a)) (cos (- b a))) 2)
+3 (+ b a) ⇝ (+ a b) # minimization failed to eliminate this identity
+
+36 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+7.1.7 Sums
+Finally, we find identities involving trigonometric functions with sums as their arguments,
+such as (sin (+ x y)).
+These are related to the product-to-sum workload since products of trigonometric functions
+rewrite into trigonometric functions of sums and vice versa. This workload enumerates
+many terms, so we impose a number of filters, including removing double-angle terms, e.g.,
+(sin (+ x x)), and squared terms, e.g., (sin (* x x)), to keep the search tractable.
+The concrete workload contains 287 terms and is described by this Enumo program:
+1 trig_no_sub_filter = Filter.Not(Filter.Or(
+2 Filter.Contains("(cos (- a b))")
+3 Filter.Contains("(sin (- a b))")))
+4 two_x_filter = Filter.Not(Filter.Contains("(+ x x)"))
+5 two_var_no_sub = two_var.filter(trig_no_sub_filter)
+6 sum_of_prod = { (+ X Y) (- X Y) }
+7 .plug("X", prod_two_vars)
+8 .plug("Y", prod_two_vars)
+9 .filter(two_x_filter)
+10 .filter(non_square_filter)
+11 W7 = two_var_no_sub.union(sum_of_prod).union(nums)
+The set of axioms Enumo learns from this workload is:
+1 (- (* (cos b) (cos a)) (* (sin b) (sin a))) ↭ (cos (+ b a))
+2 (sin (+ b a)) ↭ (+ (* (sin b) (cos a)) (* (sin a) (cos b)))
+Note that the incremental approach to rule inference is crucial. Rules learned at each
+step are used as prior rules in subsequent steps. It is possible to run fast-forwarding with
+a single workload composed of all of the terms from each of the 7 workloads described
+above, but the rules synthesized contain more duplicates and overly complicated rules (e.g.,
+(- (- b a) (- b a)) ⇝ (sin PI) instead of 0 ⇝ (sin PI)). With Enumo, it is easy to design
+small workloads and compose rulesets incrementally.
+7.2 Developing custom workloads for a Halide-inspired domain
+It is possible to overfit an Enumo workload by only enumerating terms that correspond to
+the left- and right-hand sides of a desired rule. For example, creating a workload consisting
+only of the terms (- (* x y) (* z y)) and (* (- x z) y) in order to synthesize the rule
+(- (* x y) (* z y)) ↭ (* (- x z) y) is possible, but requires that the desired rule is known
+beforehand. However, the real value of Enumo is its ability to discover useful rewrite rules
+without the domain expert needing to already know what rules they are looking for. Enumo
+allows domain experts to guide the term enumeration, enabling Enumo to scale past tools that
+rely on exhaustive term enumeration. While it is possible to use guided term enumeration to
+find specific desired rules, as described above, it is more useful to use Enumo workloads to
+encode general insights about the domain of interest. To see how Enumo enables users to
+encode broad, rather than specific, domain knowledge, consider the Enumo program for the
+Halide-inspired grammar (Section 6.1.2). Here, we do not guide the enumeration towards
+specific rules we want to synthesize, but rather we encode intuition about which parts of the
+search space are worth exploring.
+
+Equality saturation theory exploration `a la carte 37
+First, we group the operators in the domain into semantic categories: boolean operators,
+arithmetic operators, and predicate operators. Then, we compute an Enumo workload
+corresponding to exhaustive enumeration using each subset of operators, and synthesize rules
+using each workload separately. The intuition guiding this strategy is that useful rules are
+more likely to be found within each category of operators than between categories. Of course,
+there are also useful rewrite rules that use operators from multiple categories, so we also
+create a workload that enumerates over all of the operators. However, we are able to use all of
+the rules we learned previously to shrink the e-graph and make rule inference more tractable.
+Finally, we enumerate workloads with larger terms, but apply the Enumo Canon filter to
+remove terms whose variables do not appear in canonical order, again making the search
+space smaller and more tractable. Since we have already learned rules that enable reordering
+and re-associating terms, variable order within a term should not matter as much.
+The domain expertise we utilize to develop this Enumo program is quite general, not overly
+specific to the rules we intend to synthesize. However, it is still valuable to guide the search
+space in broad ways, which is not feasible with one-shot theory explorers like Ruler. By
+separating the rule inference problem into smaller searches over subsets of the enumeration
+space, we are able to synthesize a more powerful ruleset than prior work.
+8 Discussion, limitations, and future work
+Equality saturation engines mitigate the effects of rule ordering by non-destructively applying
+all the rules in the ruleset in each iteration of the algorithm. However, in practical applications
+where saturation is unlikely, the engine completes only a bounded number of iterations
+before resource limits force termination. Deciding which rules to run when becomes critical—
+splitting rules into batches can drastically alter the results. Based on preliminary experiments,
+we find that certain strategies can dramatically improve the results of equality saturation tools.
+One such strategy is a saturating scheduler, which iteratively (1) applies saturating rules
+(is saturating in Figure 4) until they reach saturation, then (2) applies the other rules for
+a single iteration; another is the use of operators like compress.
+These observations call for a more systematic investigation of scheduling techniques than
+this paper provides, but we are excited to further explore rule scheduling in the context of
+equality saturation. We have also only partially explored conditional rule inference in Enumo.
+To use Enumo for inferring state-of-the-art rules in more complex domains like LLVM IR,
+robust conditional rule inference as well as program analyses to satisfy side conditions will
+be necessary.
+While in this paper we used Enumo to synthesize rewrite rules for and by equality
+saturation, the DSL itself is generic and not restricted to applications in equality saturation.
+Enumo lays the groundwork for future applications in bounded model checking and sketch-
+guided synthesis. For example, Enumo could be useful in axiom synthesis tools such as
+LAS (Krogmeier et al. 2022), where the enumeration order has a large impact on the quality
+of results.
+9 Related work
+Several tools use e-graphs for rule inference (Nandi et al. 2021; N¨otzli et al. 2019). N¨otzli et al.
+(2019) use enumerative synthesis to infer axioms for the CVC4 theorem prover. Ruler (Nandi
+
+38 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+et al. 2021) outperformed N¨otzli et al. (2019) in various domains. In this paper, we show that
+we can outperform Ruler in terms of both scalability and generality of domains (Section 6).
+Similarly, theory exploration is a well-studied topic focusing on eagerly synthesizing
+lemmas that may be useful for verification tasks. A recent tool in this space is TheSy (Singher
+and Itzhaky 2021), which performs inductive theory exploration using equality saturation
+and symbolic values to efficiently filter candidate conjectures. TheSy’s key insight is to
+leverage congruence closure to implement an induction prover within the equality saturation
+framework. Other, similar tools for theory exploration use random testing to find potential
+candidates (Claessen et al. 2013, 2010). IsaCoSy (Johansson et al. 2011) synthesizes inductive
+theorems for the Isabelle theorem prover (Paulson 1986). To keep the search space of terms
+tractable, IsaCoSy selectively enumerates only terms that are not reducible from existing rules.
+A similar technique is used by Ta et al. (2017) in lemma synthesis for proving entailments
+with separation logic. We believe the abstractions provided by Enumo for guided search and
+ruleset manipulation can be used to scale lemma synthesis in these tools. In future work, we
+would like to express the inductive prover from TheSy in Enumo.
+Many custom tools have been proposed for synthesizing rewrite rules in specific domains.
+Xu et al. (2023) proposed a tool that synthesizes rewrite rules for quantum circuit optimization.
+Jia et al. (2019) developed a tool synthesizing graph substitutions for deep neural networks.
+RuleSy (Butler 2019) uses a combination of synthesis and specification mining to find
+proof rules representing the mined specification. Wang et al. (2022) presented a tool for
+discovering and verifying query rewrite rules. In contrast, Enumo’s DSL-based approach
+is not specialized to any particular domain; our evaluation in Section 6 shows that Enumo
+works across diverse domains. Prior work has used machine learning to assist in rewrite
+rule inference (Krogmeier et al. 2022; Singh and Solar-Lezama 2016); in particular, Singh
+and Solar-Lezama (2016) supports some forms of conditional rules. More recently, large
+language models have shown promise for synthesis tasks (Barke et al. 2024a,b; Park et al.
+2024); in Section 6.3, we show that Enumo’s operators make it easy to incorporate LLMs
+into theory exploration, where they complement guided search. This paper shows that using
+Enumo’s novel term enumeration primitives, rule inference scales to support grammars that
+have conditional operators; however, full support for conditional rule inference is left for
+future work.
+Finally, several tools have focused on automatically inferring peephole optimizations (Bansal
+and Aiken 2006; Buchwald 2015; Davidson and Fraser 2004; Menendez and Nagarakatte
+2017), and instruction selection (Buchwald et al. 2018). Two major challenges with these
+optimizations are the presence of side conditions and their large grammars. This paper
+shows that with Enumo’s guided enumeration strategy, it is possible to find rewrite rules
+with side conditions. We also show that it is possible to scale to large grammars, like that
+of Halide (Ragan-Kelley et al. 2013). We will continue to explore better support for more
+general conditional rewrite rule inference, and we are excited to use Enumo to infer more
+optimizations for frameworks like LLVM.
+The Enumo DSL is designed to facilitate efficient term enumeration given a grammar.
+Effective enumeration has been explored in many other contexts like relational algebra,
+sorting algorithms, testing, and generating well-typed lambda terms (Abiteboul et al. 1995;
+Christiansen et al. 2016; Dureg˚ard et al. 2012; Flajolet and Salvy 1995; Rodriguez Yakushev
+and Jeuring 2010). In the most closely related work, Dureg˚ard et al. (2012) propose Feat,
+
+Equality saturation theory exploration `a la carte 39
+a Haskell library for composing enumerations. They use a lazy mechanism (functional
+enumeration) to scale enumeration and leverage memoization to efficiently index into a
+stream of enumerated terms. In a previous prototype of Enumo, we explored a similar
+mechanism, but we found that in the context of rewrite rule inference, enumeration time is
+never the bottleneck—working with a large e-graph is. Therefore, in our final prototype, we
+use a simpler method for materializing a workload into a concrete set of terms. A similarity
+between the Enumo DSL and the Feat library is the idea of composable workloads. Dureg˚ard
+et al. (2012) define a set of combinators that allow them to compose smaller enumerations
+effectively. As Section 4 showed, Enumo workloads can be composed using a set of operators
+(Plug, Filter, Union), some of which are similar to Feat’s (e.g., unioning two workloads or
+enumerations). A key feature of Enumo is that it only evaluates a workload when converting
+it to an e-graph (as shown in Section 4)—this allows Enumo to leverage a unique set of
+operators like plug and filter to optimize a workload before it is evaluated and converted to
+an e-graph.
+10 Conclusion
+This paper presents Enumo, a new domain-specific language for rewrite rule inference
+using equality saturation. Enumo offers novel term enumeration primitives and exposes
+useful ruleset operators that enable incremental, composable, workload-guided rewrite rule
+inference. We also introduce a new fast-forwarding algorithm for generating rewrite rules;
+fast-forwarding finds rewrite rules for domains not supported by prior tools. Enumo also
+subsumes the capabilities of state-of-the-art tools for rule inference (Nandi et al. 2021; N¨otzli
+et al. 2019) in terms of ruleset quality and scalability. Several case studies demonstrate that
+small, modular Enumo programs generate useful rulesets that can be plugged into existing
+equality saturation tools or composed to quickly find rulesets across diverse domains. Enumo
+is also simple to extend: adding two operators sufficed to incorporate large language models
+into theory exploration, where they complement Enumo’s guided search. Enumo enables
+users to strategically guide the rule inference process at a high level, and to incrementally
+build effective rulesets.
+Acknowledgments
+We thank the anonymous reviewers for their thoughtful feedback. We are grateful to Ian
+Briggs and Pavel Panchekha for helping us run Herbie and Megalibm using Enumo’s rules.
+This material is based upon work supported by the National Science Foundation under
+Grant Nos. 2232339 and 2312195, and by the NSF Graduate Research Fellowship Program
+under Grant No. DGE-2140004. Any opinions, findings, and conclusions or recommendations
+expressed in this material are those of the author(s) and do not necessarily reflect the views
+of the National Science Foundation.
+Data availability statement
+The code and benchmarks for this paper’s original evaluation are archived as the OOPSLA
+2023 artifact on Zenodo (https://doi.org/10.5281/zenodo.8140951). Enumo is developed
+openly on GitHub (https://github.com/uwplse/ruler). The code and results for the new case
+study extending Enumo with LLM-based operators (Section 6.3), and the code behind Table 3’s
+baselines, are at tag jfp2026 of that repository (https://github.com/uwplse/ruler/tree/jfp2026).
+
+40 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+References
+Serge Abiteboul, Richard Hull, and Victor Vianu. 1995. Foundations of Databases. Addison-Wesley. http:
+//webdam.inria.fr/Alice/
+Sorav Bansal and Alex Aiken. 2006. Automatic Generation of Peephole Superoptimizers. In Proceedings of the 12th
+International Conference on Architectural Support for Programming Languages and Operating Systems (San
+Jose, California, USA) (ASPLOS XII). Association for Computing Machinery, New York, NY, USA, 394–403.
+doi:10.1145/1168857.1168906
+Shraddha Barke, Emmanuel Anaya Gonzalez, Saketh Ram Kasibatla, Taylor Berg-Kirkpatrick, and Nadia Polikarpova.
+2024a. HYSYNTH: Context-Free LLM Approximation for Guiding Program Synthesis. arXiv:2405.15880 [cs.PL]
+https://arxiv.org/abs/2405.15880
+Shraddha Barke, Christian Poelitz, Carina Suzana Negreanu, Benjamin Zorn, Jos´e Cambronero, Andrew D.
+Gordon, Vu Le, Elnaz Nouri, Nadia Polikarpova, Advait Sarkar, Brian Slininger, Neil Toronto, and Jack
+Williams. 2024b. Solving Data-centric Tasks using Large Language Models. arXiv:2402.11734 [cs.PL]
+https://arxiv.org/abs/2402.11734
+Clark Barrett, Christopher L. Conway, Morgan Deters, Liana Hadarean, Dejan Jovanovi´c, Tim King, Andrew
+Reynolds, and Cesare Tinelli. 2011. CVC4. In Proceedings of the 23rd International Conference on Computer
+Aided Verification (Snowbird, UT) (CAV’11). Springer-Verlag, Berlin, Heidelberg, 171–177.
+Hans-J. Boehm. 2020. Towards an API for the Real Numbers. In Proceedings of the 41st ACM SIGPLAN Conference
+on Programming Language Design and Implementation (London, UK) (PLDI 2020). Association for Computing
+Machinery, New York, NY, USA, 562–576. doi:10.1145/3385412.3386037
+Ian Briggs and Pavel Panchekha. 2022. Synthesizing Mathematical Identities with E-Graphs. In Proceedings of the
+1st ACM SIGPLAN International Symposium on E-Graph Research, Applications, Practices, and Human-Factors
+(San Diego, CA, USA) (EGRAPHS 2022). Association for Computing Machinery, New York, NY, USA, 1–6.
+doi:10.1145/3520308.3534506
+Sebastian Buchwald. 2015. Optgen: A Generator for Local Optimizations. In Compiler Construction, Bj¨orn Franke
+(Ed.). Springer Berlin Heidelberg, Berlin, Heidelberg, 171–189.
+Sebastian Buchwald, Andreas Fried, and Sebastian Hack. 2018. Synthesizing an Instruction Selection Rule Library
+from Semantic Specifications. In Proceedings of the 2018 International Symposium on Code Generation and
+Optimization (Vienna, Austria) (CGO 2018). Association for Computing Machinery, New York, NY, USA,
+300–313. doi:10.1145/3168821
+Eric Butler. 2019. Automatic Generation of Procedural Knowledge Using Program Synthesis. Ph. D. Dissertation.
+University of Washington, USA. https://hdl.handle.net/1773/43656
+David Cao, Rose Kunkel, Chandrakana Nandi, Max Willsey, Zachary Tatlock, and Nadia Polikarpova. 2023. Babble:
+Learning Better Abstractions with E-Graphs and Anti-Unification. Proc. ACM Program. Lang. 7, POPL, Article
+14 (jan 2023), 29 pages. doi:10.1145/3571207
+Jan Christiansen, Nikita Danilenko, and Sandra Dylus. 2016. All Sorts of Permutations (Functional Pearl). SIGPLAN
+Not. 51, 9 (sep 2016), 168–179. doi:10.1145/3022670.2951949
+Koen Claessen, Moa Johansson, Dan Ros´en, and Nicholas Smallbone. 2013. Automating Inductive Proofs Using
+Theory Exploration. In Automated Deduction – CADE-24, Maria Paola Bonacina (Ed.). Springer Berlin Heidelberg,
+Berlin, Heidelberg, 392–406.
+Koen Claessen, Nicholas Smallbone, and John Hughes. 2010. QuickSpec: Guessing Formal Specifications Using
+Testing. In Tests and Proofs, Gordon Fraser and Angelo Gargantini (Eds.). Springer Berlin Heidelberg, Berlin,
+Heidelberg, 6–21.
+Coq. 2022. Library Coq.PArith.BinPos. https://coq.inria.fr/library/Coq.PArith.BinPos.html.
+Samuel Coward, George A. Constantinides, and Theo Drane. 2022. Abstract Interpretation on E-Graphs.
+arXiv:2203.09191 [cs.LO]
+Samuel Coward, George A. Constantinides, and Theo Drane. 2023. Automating Constraint-Aware Datapath
+Optimization using E-Graphs. arXiv:2303.01839 [cs.AR]
+Jack W. Davidson and Christopher W. Fraser. 2004. Automatic Generation of Peephole Optimizations. SIGPLAN
+Not. 39, 4 (apr 2004), 104–111. doi:10.1145/989393.989407
+Leonardo De Moura and Nikolaj Bjørner. 2008. Z3: An Efficient SMT Solver. In Proceedings of the Theory
+and Practice of Software, 14th International Conference on Tools and Algorithms for the Construction and
+Analysis of Systems (Budapest, Hungary) (TACAS’08/ETAPS’08). Springer-Verlag, Berlin, Heidelberg, 337–340.
+http://dl.acm.org/citation.cfm?id=1792734.1792766
+
+Equality saturation theory exploration `a la carte 41
+Leonardo Mendonc¸a de Moura and Nikolaj S. Bjørner. 2007. Efficient E-Matching for SMT Solvers. In CADE.
+David Detlefs, Greg Nelson, and James B. Saxe. 2005. Simplify: A Theorem Prover for Program Checking. J. ACM
+52, 3 (May 2005), 365–473. doi:10.1145/1066100.1066102
+Jonas Dureg˚ard, Patrik Jansson, and Meng Wang. 2012. Feat: Functional Enumeration of Algebraic Types. In
+Proceedings of the 2012 Haskell Symposium (Copenhagen, Denmark) (Haskell ’12). Association for Computing
+Machinery, New York, NY, USA, 61–72. doi:10.1145/2364506.2364515
+Philippe Flajolet and Bruno Salvy. 1995. Computer Algebra Libraries for Combinatorial Structures. J. Symb.
+Comput. 20, 5–6 (nov 1995), 653–671. doi:10.1006/jsco.1995.1070
+Cheng Fu, Hanxian Huang, Bram Wasti, Chris Cummins, Riyadh Baghdadi, Kim Hazelwood, Yuandong Tian,
+Jishen Zhao, and Hugh Leather. 2023. Q-Gym: An Equality Saturation Framework for DNN Inference Exploiting
+Weight Repetition. In Proceedings of the International Conference on Parallel Architectures and Compilation
+Techniques (Chicago, Illinois) (PACT ’22). Association for Computing Machinery, New York, NY, USA, 291–303.
+doi:10.1145/3559009.3569673
+Sicun Gao, Jeremy Avigad, and Edmund Clarke. 2012. Delta-Complete Decision Procedures for Satisfiability over
+the Reals. arXiv:1204.3513 [cs.LO] https://arxiv.org/abs/1204.3513
+Zachary Grannan, Niki Vazou, Eva Darulova, and Alexander J. Summers. 2022. REST: Integrating Term Rewriting
+with Program Verification. In 36th European Conference on Object-Oriented Programming (ECOOP 2022)
+(Leibniz International Proceedings in Informatics (LIPIcs), Vol. 222), Karim Ali and Jan Vitek (Eds.). Schloss
+Dagstuhl – Leibniz-Zentrum f¨ur Informatik, Dagstuhl, Germany, 13:1–13:29. doi:10.4230/LIPIcs.ECOOP.2022.
+13
+Zhihao Jia, Oded Padon, James Thomas, Todd Warszawski, Matei Zaharia, and Alex Aiken. 2019. TASO: Optimizing
+Deep Learning Computation with Automatic Generation of Graph Substitutions. In Proceedings of the 27th
+ACM Symposium on Operating Systems Principles (Huntsville, Ontario, Canada) (SOSP ’19). Association for
+Computing Machinery, New York, NY, USA, 47–62. doi:10.1145/3341301.3359630
+Moa Johansson, L. Dixon, and A. Bundy. 2011. Conjecture Synthesis for Inductive Theories. Journal of Automated
+Reasoning 47 (2011), 251–289.
+Moa Johansson, Dan Ros´en, Nicholas Smallbone, and Koen Claessen. 2014. Hipster: Integrating Theory Exploration
+in a Proof Assistant. In Intelligent Computer Mathematics, Stephen M. Watt, James H. Davenport, Alan P. Sexton,
+Petr Sojka, and Josef Urban (Eds.). Springer International Publishing, Cham, 108–122.
+Rajeev Joshi, Greg Nelson, and Keith Randall. 2002. Denali: A Goal-directed Superoptimizer. SIGPLAN Not. 37, 5
+(May 2002), 304–314. doi:10.1145/543552.512566
+Thomas Koehler, Philip W. Trinder, and Michel Steuwer. 2021. Sketch-Guided Equality Saturation: Scaling Equality
+Saturation to Complex Optimizations in Languages with Bindings. ArXiv abs/2111.13040 (2021).
+Dexter Kozen. 1977. Complexity of Finitely Presented Algebras. In Proceedings of the Ninth Annual ACM Symposium
+on Theory of Computing (Boulder, Colorado, USA) (STOC ’77). Association for Computing Machinery, New
+York, NY, USA, 164–177. doi:10.1145/800105.803406
+Paul Krogmeier, Zhengyao Lin, Adithya Murali, and P. Madhusudan. 2022. Synthesizing Axiomatizations Using
+Logic Learning. Proc. ACM Program. Lang. 6, OOPSLA2, Article 185 (oct 2022), 29 pages. doi:10.1145/3563348
+Jedidiah McClurg, Miles Claver, Jackson Garner, Jake Vossen, Jordan Schmerge, and Mehmet E. Belviranli. 2021.
+Optimizing Regular Expressions via Rewrite-Guided Synthesis. doi:10.48550/ARXIV.2104.12039
+David Menendez and Santosh Nagarakatte. 2017. Alive-Infer: Data-Driven Precondition Inference for Peephole
+Optimizations in LLVM. SIGPLAN Not. 52, 6 (jun 2017), 49–63. doi:10.1145/3140587.3062372
+Eric Mugnier, Emmanuel Anaya Gonzalez, Nadia Polikarpova, Ranjit Jhala, and Yuanyuan Zhou. 2025. Laurel:
+Unblocking automated verification with large language models. Proceedings of the ACM on Programming
+Languages 9, OOPSLA1 (2025), 1519–1545. doi:10.1145/3720499
+Niels M¨undler, Jingxuan He, Hao Wang, Koushik Sen, Dawn Song, and Martin Vechev. 2025. Type-Constrained
+Code Generation with Language Models. Proc. ACM Program. Lang. 9, PLDI, Article 171 (June 2025), 26 pages.
+doi:10.1145/3729274
+Shaan Nagy, Timothy Zhou, Nadia Polikarpova, and Loris D’Antoni. 2026. ChopChop: A Programmable Framework
+for Semantically Constraining the Output of Language Models. Proc. ACM Program. Lang. 10, POPL, Article
+66 (Jan. 2026), 28 pages. doi:10.1145/3776708
+Chandrakana Nandi, James R. Wilcox, Pavel Panchekha, Taylor Blau, Dan Grossman, and Zachary Tatlock. 2018.
+Functional Programming for Compiling and Decompiling Computer-Aided Design. Proc. ACM Program. Lang.
+2, ICFP, Article 99 (jul 2018), 31 pages. doi:10.1145/3236794
+
+42 A. Pal, B. Saiki, R. Tjoa, C. Richey, A. Zhu, O. Flatt, M. Willsey, Z. Tatlock, C. Nandi
+Chandrakana Nandi, Max Willsey, Adam Anderson, James R. Wilcox, Eva Darulova, Dan Grossman, and Zachary
+Tatlock. 2020. Synthesizing Structured CAD Models with Equality Saturation and Inverse Transformations. In
+Proceedings of the 41st ACM SIGPLAN Conference on Programming Language Design and Implementation
+(London, UK) (PLDI 2020). Association for Computing Machinery, New York, NY, USA, 31–44. doi:10.1145/
+3385412.3386012
+Chandrakana Nandi, Max Willsey, Amy Zhu, Yisu Remy Wang, Brett Saiki, Adam Anderson, Adriana Schulz, Dan
+Grossman, and Zachary Tatlock. 2021. Rewrite Rule Inference Using Equality Saturation. Proc. ACM Program.
+Lang. 5, OOPSLA, Article 119 (oct 2021), 28 pages. doi:10.1145/3485496
+Charles Gregory Nelson. 1980. Techniques for Program Verification. Ph. D. Dissertation. Stanford University,
+Stanford, CA, USA. AAI8011683.
+Julie L. Newcomb, Andrew Adams, Steven Johnson, Rastislav Bod´ık, and Shoaib Kamil. 2020. Verifying and
+Improving Halide’s Term Rewriting System with Program Synthesis. Proc. ACM Program. Lang. 4, OOPSLA,
+Article 166 (2020), 28 pages. doi:10.1145/3428234
+Andres N¨otzli, Andrew Reynolds, Haniel Barbosa, Aina Niemetz, Mathias Preiner, Clark Barrett, and Cesare Tinelli.
+2019. Syntax-Guided Rewrite Rule Enumeration for SMT Solvers. In Theory and Applications of Satisfiability
+Testing – SAT 2019, Mikol´aˇs Janota and Inˆes Lynce (Eds.). Springer International Publishing, Cham, 279–297.
+Anjali Pal, Brett Saiki, Ryan Tjoa, Cynthia Richey, Amy Zhu, Oliver Flatt, Max Willsey, Zachary Tatlock, and
+Chandrakana Nandi. 2023. Equality Saturation Theory Exploration `a la Carte. Proc. ACM Program. Lang. 7,
+OOPSLA2, Article 258 (oct 2023), 29 pages. doi:10.1145/3622834
+Pavel Panchekha, Alex Sanchez-Stern, James R. Wilcox, and Zachary Tatlock. 2015. Automatically Improving
+Accuracy for Floating Point Expressions. SIGPLAN Not. 50, 6 (June 2015), 1–11. doi:10.1145/2813885.2737959
+Kanghee Park, Jiayu Wang, Taylor Berg-Kirkpatrick, Nadia Polikarpova, and Loris D’Antoni. 2024. Grammar-Aligned
+Decoding. arXiv:2405.21047 [cs.AI] https://arxiv.org/abs/2405.21047
+Alexander Pasko, Valery Adzhiev, Alexei Sourin, and Vladimir Savchenko. 1995. Function representation in
+geometric modeling: concepts, implementation and applications. The visual computer 11 (1995), 429–446.
+L C Paulson. 1986. Natural Deduction as Higher-Order Resolution. J. Log. Program. 3, 3 (oct 1986), 237–258.
+doi:10.1016/0743-1066(86)90015-4
+Varot Premtoon, James Koppel, and Armando Solar-Lezama. 2020. Semantic Code Search via Equational
+Reasoning. In Proceedings of the 41st ACM SIGPLAN Conference on Programming Language Design and
+Implementation (London, UK) (PLDI 2020). Association for Computing Machinery, New York, NY, USA,
+1066–1082. doi:10.1145/3385412.3386001
+Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Fr´edo Durand, and Saman Amarasinghe.
+2013. Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image
+Processing Pipelines. In Proceedings of the 34th ACM SIGPLAN Conference on Programming Language Design
+and Implementation (Seattle, Washington, USA) (PLDI ’13). Association for Computing Machinery, New York,
+NY, USA, 519–530. doi:10.1145/2491956.2462176
+Alexey Rodriguez Yakushev and Johan Jeuring. 2010. Enumerating Well-Typed Terms Generically. In Approaches
+and Applications of Inductive Programming, Ute Schmid, Emanuel Kitzelmann, and Rinus Plasmeijer (Eds.).
+Springer Berlin Heidelberg, Berlin, Heidelberg, 93–116.
+Rohit Singh and Armando Solar-Lezama. 2016. Swapper: A Framework for Automatic Generation of Formula
+Simplifiers Based on Conditional Rewrite Rules. In Proceedings of the 16th Conference on Formal Methods in
+Computer-Aided Design (Mountain View, California) (FMCAD ’16). FMCAD Inc, Austin, Texas, 185–192.
+Zak Singh. 2022. Deep Reinforcement Learning for Equality Saturation. University of Cambridge (2022).
+https://www.cl.cam.ac.uk/
+∼
+ey204/pubs/MPHIL P3/2022 Zak.pdf.
+Eytan Singher and Shachar Itzhaky. 2021. Theory Exploration Powered by Deductive Synthesis. In Computer Aided
+Verification, Alexandra Silva and K. Rustan M. Leino (Eds.). Springer International Publishing, Cham, 125–148.
+Quang-Trung Ta, Ton Chanh Le, Siau-Cheng Khoo, and Wei-Ngan Chin. 2017. Automated Lemma Synthesis
+in Symbolic-Heap Separation Logic. Proc. ACM Program. Lang. 2, POPL, Article 9 (dec 2017), 29 pages.
+doi:10.1145/3158097
+Ross Tate, Michael Stepp, Zachary Tatlock, and Sorin Lerner. 2009. Equality Saturation: A New Approach
+to Optimization. In Proceedings of the 36th Annual ACM SIGPLAN-SIGACT Symposium on Principles
+of Programming Languages (Savannah, GA, USA) (POPL ’09). ACM, New York, NY, USA, 264–276.
+doi:10.1145/1480881.1480915
+
+Equality saturation theory exploration `a la carte 43
+Alexa VanHattum, Rachit Nigam, Vincent T. Lee, James Bornholt, and Adrian Sampson. 2021. Vectorization for
+Digital Signal Processors via Equality Saturation. In Proceedings of the 26th ACM International Conference
+on Architectural Support for Programming Languages and Operating Systems (Virtual, USA) (ASPLOS 2021).
+Association for Computing Machinery, New York, NY, USA, 874–886. doi:10.1145/3445814.3446707
+Yisu Remy Wang, Shana Hutchison, Jonathan Leang, Bill Howe, and Dan Suciu. 2020. SPORES: Sum-Product
+Optimization via Relational Equality Saturation for Large Scale Linear Algebra. Proceedings of the VLDB
+Endowment (2020).
+Zhaoguo Wang, Zhou Zhou, Yicun Yang, Haoran Ding, Gansen Hu, Ding Ding, Chuzhe Tang, Haibo Chen, and
+Jinyang Li. 2022. WeTune: Automatic Discovery and Verification of Query Rewrite Rules. In Proceedings of the
+2022 International Conference on Management of Data (Philadelphia, PA, USA) (SIGMOD ’22). Association for
+Computing Machinery, New York, NY, USA, 94–107. doi:10.1145/3514221.3526125
+Max Willsey, Chandrakana Nandi, Yisu Remy Wang, Oliver Flatt, Zachary Tatlock, and Pavel Panchekha. 2021.
+egg: Fast and Extensible Equality Saturation. Proc. ACM Program. Lang. 5, POPL, Article 23 (2021), 29 pages.
+doi:10.1145/3434304
+Amanda Xu, Abtin Molavi, Lauren Pick, Swamit Tannu, and Aws Albarghouthi. 2023. Synthesizing Quantum-Circuit
+Optimizers. Proc. ACM Program. Lang. 7, PLDI, Article 140 (2023), 25 pages. doi:10.1145/3591254
+Chenyuan Yang, Xuheng Li, Md Rakib Hossain Misu, Jianan Yao, Weidong Cui, Yeyun Gong, Chris Hawblitzel,
+Shuvendu Lahiri, Jacob R. Lorch, Shuai Lu, Fan Yang, Ziqiao Zhou, and Shan Lu. 2025. AutoVerus: Automated
+Proof Generation for Rust Code. Proc. ACM Program. Lang. 9, OOPSLA2, Article 396 (Oct. 2025), 29 pages.
+doi:10.1145/3763174
+Yichen Yang, Phitchaya Mangpo Phothilimthana, Yisu Remy Wang, Max Willsey, Sudip Roy, and Jacques Pienaar.
+2021. Equality Saturation for Tensor Graph Superoptimization. In Proceedings of Machine Learning and Systems.
+arXiv:2101.01332
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

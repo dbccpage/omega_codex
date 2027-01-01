@@ -1,0 +1,136 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2611.34043",
+    "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+    "abstract": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control. During wake, GPTDAgger monitors disagreement among actions sampled by a diffusion policy. When disagreement crosses a threshold, a frozen GPT controller uses retrieved experience to continue the episode. During sleep, Conflict-Aware Experience Reweighting (CAER) compares visually matched successful trajectories and downweights conflicting action windows with more steps remaining to success. The policy imitates the reweighted successes and learns from both successes and failures through offline advantage-guided RL before collecting the next round. After final online PPO refinement, the autonomous policy succeeded in 100% evaluations on each of six LIBERO tasks and 100% trials on each of two real-robot tasks.",
+    "publicationDate": "2026-11-25T09:22:42.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "WISER-RL: A Wake–Sleep Learning Mechanism for Robot\nReinforcement Learning from One Demonstration\nKwunhang Wong\n1,∗ \nYang Bai\n2,3,∗ \nQingyang Bao\n1 \nLiudi Yang\n4 \nChenzhi Liu\n1 \nJiehong Lin\n1\nWei Huan..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...still learn from the out-\ncomes of both trajectories. Our contributions are threefold:\n1. Composite learning through WISER-RL. We intro-\nduce an offline recurring wake–sleep mechanism that\nconnects co..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "10.64898/2026.11.22.768422",
+    "title": "Local sleep in wake is widespread across the rat cortex and tracks sleep need",
+    "abstract": "During non-rapid eye movement (NREM) sleep, cortical neurons alternate between ON periods of firing and OFF periods of silence, the latter accounting for the slow waves of the EEG. Converging evidence indicates that OFF periods can also occur locally during extended wake (\"local sleep\"), at a behavioral cost, but whether this phenomenon is ubiquitous across the cortex, whether some areas are more resilient than others, and whether it can also provide any benefit, remain open questions. Here we recorded from 11 cortical areas (and claustrum) in 15 rats using high-density Neuropixels probes and detected OFF periods with a novel method that captures spatially restricted and irregularly shaped events mischaracterized or missed by traditional methods. We found OFF periods during extended wake in every region tested, with no evidence that any area is spared. Over the course of sleep deprivation, OFF periods became more frequent, longer, larger, and quieter, and their features correlated with delta power on a per-event basis in both wake and NREM sleep, consistent with the notion that they reflect accumulating sleep need. The extent to which OFF periods overlapped across areas also increased across sleep deprivation. Finally, the rate of medium and large OFF periods during sleep deprivation was negatively correlated with their rebound in subsequent recovery sleep, consistent with the possibility that local sleep in wake partially discharges sleep need before the animal falls asleep.",
+    "publicationDate": "2026-11-27T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 3,
+        "snippet": "...othalamic system, pyramidal neurons tend to be persistently active during wake, even\nmore so during learning [1, 2]. During non-rapid eye movement (NREM) sleep instead, neurons\nalternate every half a ..."
+      },
+      {
+        "pageNumber": 33,
+        "snippet": "...2014). Reactivation of emergent\ntask-related ensembles during slow-wave sleep after neuroprosthetic learning. Nature\nneuroscience. 17, 1107–1113. https://doi.org/10.1038/nn.3759.\n2. Costa, R. M., Cohe..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2006.08381",
+    "title": "DreamCoder: Growing generalizable, interpretable knowledge with\n  wake-sleep Bayesian program learning",
+    "abstract": "Expert problem-solving is driven by powerful languages for thinking about\nproblems and their solutions. Acquiring expertise means learning these\nlanguages -- systems of concepts, alongside the skills to use them. We present\nDreamCoder, a system that learns to solve problems by writing programs. It\nbuilds expertise by creating programming languages for expressing domain\nconcepts, together with neural networks to guide the search for programs within\nthese languages. A ``wake-sleep'' learning algorithm alternately extends the\nlanguage with new symbolic abstractions and trains the neural network on\nimagined and replayed problems. DreamCoder solves both classic inductive\nprogramming tasks and creative tasks such as drawing pictures and building\nscenes. It rediscovers the basics of modern functional programming, vector\nalgebra and classical physics, including Newton's and Coulomb's laws. Concepts\nare built compositionally from those learned earlier, yielding multi-layered\nsymbolic representations that are interpretable and transferrable to new tasks,\nwhile still growing scalably and flexibly with experience.",
+    "publicationDate": "2020-06-15T13:06:29.000Z",
+    "votes": 37,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "DreamCoder: Growing generalizable, interpretable\nknowledge with wake-sleep Bayesian program learning\nKevin Ellis,\n1,4,5 \nCatherine Wong,\n1,4,5 \nMaxwell Nye,\n1,4,5\nMathias Sabl´e-Meyer,\n1,3 \nLuc Cary,\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "DreamCoder: Growing generalizable, interpretable\nknowledge with wake-sleep Bayesian program learning\nKevin Ellis,\n1,4,5 \nCatherine Wong,\n1,4,5 \nMaxwell Nye,\n1,4,5\nMathias Sabl´e-Meyer,\n1,3 \nLuc Cary,\n..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.17451",
+    "title": "On Sleep-Wake Disorder Identification from Polysomnographic Representations",
+    "abstract": "Self-supervised polysomnography foundation models (PSG FMs) aim to capture clinically useful information beyond sleep staging, yet are rarely compared with sleep-staging encoders pretrained at comparable scale and modality coverage. Using a common whole-night, missingness-aware state-space downstream modeling framework, we compared frozen representations from prominent large-scale, multi-cohort sleep-stage-supervised encoders and self-supervised PSG FMs for multilabel identification of six sleep-wake and circadian disorder groups in 7,906 PSGs from an unseen registry. Although PSG FMs outperformed an EEG-only, single-cohort supervised baseline, this ordering reversed when supervised pretraining approached comparable scale and modality coverage. Transfer learning from neural sleep scorers achieved higher overall performance while exhibiting greater downstream data efficiency. These findings underscore the need for scale- and modality-matched pretrained supervised baselines when assessing PSG FMs' downstream potential.",
+    "publicationDate": "2026-10-12T22:09:32.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ng reversed when supervised pretraining approached\ncomparable scale and modality coverage. Transfer learning from neural sleep scor-\ners achieved higher overall performance while exhibiting greater do..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...me-,\nfrequency-, and nonlinear-domain features combined with conventional classifiers [9, 24]. Deep\nlearning progressively shifted the field toward end-to-end representation learning from raw signals\n..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "10.64898/2026.10.19.759695",
+    "title": "Partial lesions of hypocretin neurons of the rat lateral hypothalamus affect wake and sleep regulation under increased sleep pressure",
+    "abstract": "Hypocretin (orexin)-producing neurons in the lateral hypothalamic area are important for sleep and wake regulation in mammals and their damage in humans manifests clinically as narcolepsy. While in previous studies experimentally induced massive loss of these neurons revealed their physiological importance, small lesions and their manifestations can uncover more subtle features of sleep regulation and help understand the delicate processes in early stages of pathogenesis of narcolepsy. We studied the effects of partial lesions (approximately 30%) of hypocretin-producing neurons in the lateral hypothalamus on sleep patterns and EEG in rats. The lesions did not change the normal sleep and wake pattern in undisturbed rats. The effects of lesions manifested under increased sleep pressure after six hours of sleep deprivation, when they led to accelerated dynamics of compensatory slow wave sleep. The lesions also led to a slight decrease in theta frequency in wakefulness and in REM sleep, which we observed during undisturbed sleep and wake behavior as well as after sleep deprivation. \\textbf{Highlights:} Partial lesions to 30% of hypocretin-producing neurons in the lateral hypothalamus did not cause detectable change to the normal undisturbed sleep and wake pattern in rats. Under increased sleep pressure after six hours of sleep deprivation, the effects of the lesions manifested by earlier occurrence of compensatory slow wave sleep. In the EEG of the lesioned animals, a slight shift to lower theta frequencies was observed during wakefulness and REM sleep.",
+    "publicationDate": "2026-10-24T00:00:00.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.01215",
+    "title": "REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs",
+    "abstract": "Most vision-language-action (VLA) models -- OpenVLA, $\\pi_0$, RT-2, RDT-1B -- are monolithic: they emit raw motor commands or short action chunks without organizing behavior into reusable abstractions, so they degrade on long-horizon tasks and resist interpretation. Existing skill-discovery methods sidestep the core question of when two action sequences are behaviorally equivalent, either clustering contrastive embeddings or delegating the judgment to a language model uncalibrated to the robot's dynamics. We introduce REFACTOR-VLA, a wake/sleep system for learning reusable skills. Its sleep phase clusters motor-program fragments under a Behavioral-Equivalence Kernel (BEK) computed from rollouts of a learned latent world model $M_\\phi$; its wake phase emits typed lambda terms over a Hindley--Milner-inspired vocabulary, consumed by a library-conditioned rectified-flow action decoder. Abstractions are admitted only if they pass Minimum Description Length and return-preservation gates. On LIBERO we report two findings. First, enlarging the world model from 188M to 430M parameters worsened performance on 4 of 4 suites, so capacity alone does not help. Second, the training objective matters far more: adding an auxiliary supervised contrastive (InfoNCE) loss during world-model warmup substantially improves sleep-phase clustering, giving Normalized Mutual Information at $n=3$ seeds of $0.462 \\pm 0.021$ (object), $0.867 \\pm 0.025$ (spatial), $0.915 \\pm 0.013$ (goal) and $0.754 \\pm 0.010$ (LIBERO-10), and beating the strongest published baseline on all 4 suites by a mean $\\Delta = +0.184$. Across providers ($n=12$) the 95% bootstrap confidence interval for mean pairwise NMI is $[0.683, 0.729]$ (mean $0.705$). The sleep phase also yields the first real-LIBERO task-language library: the decoder uses 2 of 3 admitted abstractions and rewrites all 256 sampled demonstrations.",
+    "publicationDate": "2026-09-01T13:19:05.000Z",
+    "votes": 8,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "REFACTOR-VLA: Unsupervised Library Learning of\nTyped Motor Programs\nRiyaaz Shaik Chandru Venkataraman\nApple\nriyaazs@apple.com\nAbstract\nMost current vision-language-action (VLA) models—such as OpenVLA,..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "REFACTOR-VLA: Unsupervised Library Learning of\nTyped Motor Programs\nRiyaaz Shaik Chandru Venkataraman\nApple\nriyaazs@apple.com\nAbstract\nMost current vision-language-action (VLA) models—such as OpenVLA,..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.29163",
+    "title": "Edge AI on Constrained Devices for Binary Sleep-Wake Classification in Dynamic Environments",
+    "abstract": "This paper presents an Edge AI-based system for detecting sleep and wake states in non-stationary mobile environments using resource-constrained embedded hardware. Conventional approaches relying on accelerometer-based activity metrics are highly susceptible to motion and vibration artifacts and are limited by strict compute and energy budgets of wearable and IoT devices. To address these challenges, a multimodal pipeline is designed and implemented on an ESP32-S3 microcontroller.\nThe system combines inertial sensing for head movement analysis and visual pose classification. A dual-core architecture with FreeRTOS enables parallel execution of real-time data acquisition and on-device inference. Sleep detection follows a two-stage strategy: low-movement detection over a temporal window, followed by visual validation of poses.\nExperimental results show accuracies of 96.5% for motion-based detection and 89% for pose classification, yielding robust binary sleep-wake classification. Field tests confirmed feasibility in representative mobile scenarios. The results demonstrate that privacy-preserving, local sleep detection is achievable on edge hardware through careful co-design, while highlighting limitations in sensing intrusiveness, dataset scale, and system integration.",
+    "publicationDate": "2026-09-24T07:36:20.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...tions in sensing intrusiveness, dataset scale, and system\nintegration.\nIndex Terms—edge ai, machine learning, embedded systems,\nmicrocontroller, sleep detection\nI. INTRODUCTION\nSleep-wake state detect..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...oencephalography (EEG)\nor electrocardiogram (ECG) are impractical [5], [6].\n3) TinyML and On-Device Learning: A key enabler of\nEdge AI on embedded hardware is tiny machine learning\n(TinyML), which foc..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "10.64898/2026.12.09.772604",
+    "title": "Human brain organoids display sleep-like slow-wave activity modulated by cholinergic stimulation",
+    "abstract": "Studying the network dynamics of human sleep and wake requires a model that retains the cellular and regional heterogeneity of the human brain. Whether such dynamics can be elicited and controlled in a human \\textit{in vitro} model remains unexplored. Here, we show that human whole-brain organoids spontaneously exhibit a Delta-dominated, sleep-like default state, and that acute cholinergic stimulation with Carbachol shifts network state toward a hyperactive, wake-like regime, with a transition between discrete Delta states detected in a subset of recording sites. Repeated weekly administration over six weeks was compatible with the functional maturation of the networks, supporting the feasibility of longitudinal studies. Together, these findings provide a methodological and experimental framework for studying sleep-wake and wake-like network stares in human whole-brain organoids, with potential applications in the physiopathology of sleep disorders.",
+    "publicationDate": "2026-12-11T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 26,
+        "snippet": "6. Huber, R., Felice Ghilardi, M., Massimini, M., Tononi, G.: Local sleep and learning.681\nNature. 430, 78–81 (2004). https://doi.org/10.1038/nature02663682\n7. Krueger, J.M., Rector, D.M., Roy, S., Va..."
+      },
+      {
+        "pageNumber": 27,
+        "snippet": "....: Human neural organoid740\nmicrophysiological systems show the building blocks necessary for basic learning741\nand memory. Commun. Biol. 8, 1237 (2025). https://doi.org/10.1038/s42003-025-742\n08632-5..."
+      }
+    ]
+  }
+]
