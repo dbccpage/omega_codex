@@ -16,9 +16,9 @@
 
 ## CODA Architecture & Layers
 
-CODA stands for the Calculus of Obstruction, Descent, and Authorization. It is an exact, finite mathematical apparatus that enforces strict claim discipline by separating linear repairs, transport certificates, and finite descent from ungrounded authority claims. The system comprises eight operational layers governed by a single overarching authority architecture (GTLA).
+CODA stands for the Calculus of Obstruction, Descent, and Authority. It is an exact, finite mathematical apparatus that enforces strict claim discipline by separating linear repairs, transport certificates, and finite descent from ungrounded authority claims. The system comprises eight operational layers governed by a single overarching authority architecture (GTLA).
 
-| Layer | Abbreviation | Layer / Component Name & Scope |
+| Runtime stage | Abbreviation | Component or architecture |
 | :---: | :--- | :--- |
 | 1 | **FOC** | Finite Obstruction Calculus |
 | 2 | **MUR** | Meta & Universal Re-Presentation (what presentations exist) |

@@ -1,3 +1,14 @@
+## 2026-12-28 — CODA pass III return audit corrections
+
+AuthorityEffect: None.
+
+Two wording corrections, both restoring the author's own fixed forms recorded in ANA-100 (CODA-19 and the runtime-stage architecture table):
+
+- `paper.md` head sentence: the CODA expansion read "Calculus of Obstruction, Descent, and Authorization"; corrected to "Authority". ANA-100 CODA-19 fixes the expansion as Authority and records the Authorization expansion as withdrawn.
+- `paper.md` architecture table: the header "| Layer | Abbreviation | Layer / Component Name & Scope |" numbered GTLA as row 9 under a "Layer" header while the text states eight operational layers; header corrected to "| Runtime stage | Abbreviation | Component or architecture |", the form used in ANA-102, ANA-103, ANA-107 and ANA-108. The one prose reference "(Layer 9)" now reads "(runtime stage 9, the GTLA architecture)". No row content changed.
+
+Deposited PDF, TeX, and checksum manifests were not regenerated.
+
 ## 2026-12-15 — Aleph alignment fence
 
 AuthorityEffect: None.
