@@ -283,4 +283,16 @@
       "host_status": "checked",
       "known_cost_usd": "0.0016676424",
       "prompt_tokens": 4732,
-      
+      "response_sha256": "d1661646484c4e87f97b4446c9d9118ec6f250639bf70ef1ca9cdfc8c4c0484a",
+      "round": "TR-025",
+      "statement": "Repair: the only surviving synthesis is a conditional typed-admission spec, not a unification theorem: on one fixed (D,p,d), no readout-name pass, |curl|=0 observation, budget placement, or associator check may be promoted to demonstrated absence or to 'build structure' unless the same record retains x,y with d(x)\u2260d(y), witness status, original-pair flag, and an exhaustive/non-reducible or monoidal rejection certificate; any failure vanishing through removed cases, changed d, or weakened acceptance is invalid, and the three workflows remain unverified until a common (X,p,d) and those tuples are recorded.",
+      "status": "answered"
+    }
+  ],
+  "settled_calls": 25,
+  "source_ledger_sha256": "801525d732dac7d0340a783d4a5b0e38dedada89cc891adae4f672d465b216f9",
+  "statuses": {
+    "answered": 24,
+    "malformed": 1
+  }
+}
