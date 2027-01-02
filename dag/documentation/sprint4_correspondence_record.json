@@ -1,0 +1,43 @@
+{
+ "entries": [
+  {
+   "claim": "Q-DUAL",
+   "claim_span_sha256": "39040574e105bf2fa23d540b1568ca4a79c73428613b8c8b82c7d66ce190aee8",
+   "node": "DER-45001",
+   "node_revision": 2,
+   "node_statement_sha256": "c3f5efbeee8d4b310bdb28833ca084ab862b054e738c8b03b81fcc2e9243887c",
+   "outcome": "CORRESPONDENCE_ACCEPTED",
+   "reviewed_scope": "statement-level correspondence between the paper claim and the node statement, per 010 sections 1-2 and 7"
+  },
+  {
+   "claim": "Q-WITNESS",
+   "claim_span_sha256": "927f4d4ce5a2126aa166d57a9a197613e9f413ddc9a9bbc8f2332c066c117a3d",
+   "node": "DER-45002",
+   "node_revision": 1,
+   "node_statement_sha256": "7fee3e1e7ef3a2793b8d5a507f894694611ebf05be6aa2003889ee1e14291bfc",
+   "outcome": "CORRESPONDENCE_ACCEPTED",
+   "reviewed_scope": "statement-level correspondence between the paper claim and the node statement, per 010 sections 1-2 and 7"
+  },
+  {
+   "claim": "Q-SAT",
+   "claim_span_sha256": "85369be2afc1b366568f18a7414a5b666f8ebe540fac26bd3f91829d3ae999c0",
+   "node": "DER-45003",
+   "node_revision": 3,
+   "node_statement_sha256": "6f5e64fea61f0ad00f934c1eb29700f375f0468269f6d3bd1b2e263680012cc3",
+   "outcome": "CORRESPONDENCE_ACCEPTED",
+   "reviewed_scope": "statement-level correspondence between the paper claim and the node statement, per 010 sections 1-2 and 7"
+  },
+  {
+   "claim": "Q-PATH",
+   "claim_span_sha256": "c586af70093e89bb605bebaf0c0fd4f25a34c8ae3fb497195ae258654b205ceb",
+   "node": "DER-45004",
+   "node_revision": 1,
+   "node_statement_sha256": "49ebf145a2f46033bfca1632b1a853e237a476c88b603874a40d2fb95770743d",
+   "outcome": "CORRESPONDENCE_ACCEPTED",
+   "reviewed_scope": "statement-level correspondence between the paper claim and the node statement, per 010 sections 1-2 and 7"
+  }
+ ],
+ "record": "Sprint 4 semantic correspondence record (pilot)",
+ "review_document": "dag/documentation/010_dag_sprint4_s43_completion.md",
+ "review_document_sha256": "011a81e398c26c842a443a8e6229ffc8f9f4e8837cf87404eb4a70034ac8c679"
+}

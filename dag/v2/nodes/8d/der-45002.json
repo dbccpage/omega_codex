@@ -1,7 +1,7 @@
 {
  "artifacts": [
   {
-   "content_sha256": "80e7765632468d39f69cfab9b93a8f138ab75c00c4b113416b39e64e681a85e0",
+   "content_sha256": "091b13386f2565014451dfcf6d6c4807338790f096447316ab8ace467adf643e",
    "kind": "local_disk",
    "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
    "role": "document_reference"
