@@ -20,14 +20,14 @@ The committed [Expedition I](../the_two_rules/expedition_i/) uses the same five-
 
 ## Native relay contract
 
-The `openrouter` command calls OpenRouter directly with `OPENROUTER_API_KEY`. The `relay` command remains available for an operator configured native relay. Both routes check the effective model against the configured model and record the requested model, available usage, visible response, finite check, and receipt chain. The initial direct OpenRouter adapter does not preserve the full provider response or all returned metadata.
+The `openrouter` command calls OpenRouter directly with `OPENROUTER_API_KEY`. The `relay` command remains available for a configured native relay. Both routes record the requested and effective models, available usage, response, finite check and receipt chain.
 
     python -m omega_engine_nano.code.cli openrouter \
-      --model deepseek/deepseek-v4.1-flash-1214 --max-output-tokens 393216 \
+      --model deepseek/deepseek-v4.1-flash-1214 \
       --steps 20 --max-usd 0.10 --max-call-usd 0.005 \
       --ledger /tmp/two-rules-new-run.jsonl
 
-OpenRouter advertised a 1,048,576 token context and 393,216 max completion tokens for the selected model when checked. Nano requested the full completion limit. Only start a new paid run with operator authorization and an appropriate provider/account spending limit. The application reserves the configured per-call amount and checks reported cost after each call; the direct OpenRouter adapter does not enforce that amount at the provider before the request. Neither this example nor the expedition export authorizes another paid run.
+For a new OpenRouter run with both spend limits, Nano starts with the largest completion any compatible endpoint advertises and can fit within its context, the per-call cap and the remaining walk cap. It uses the highest published token rates for that endpoint and reserves the full calculated cost before dispatch. Set `--max-output-tokens` to request a smaller ceiling. Nano sends the selected endpoint and its rate ceilings, disables fallback, reconciles reported usage, and retains the reservation when billing is unknown. If no positive output allocation fits, Nano stops before dispatch. Existing ledgers resume with their original run mode.
 
 ## Historical experiments
 
@@ -36,4 +36,4 @@ The baseline Python has a consolidated, package-relative home under `code/import
     python -m omega_engine_nano.code.imported.run --dry-run --finite-only --resume
     python -m unittest omega_engine_nano.code.tests.imported.test_offline
 
-Future runs write five evidence files per call under `<ledger stem>_expedition/TR-NNN/` immediately after settlement, plus a summary. Successful OpenRouter responses retain the complete provider envelope and measured latency in the hash-linked ledger and `raw.json`; missing metadata remains null. Re-export historical ledgers with `python -m omega_engine_nano.code.export_walk LEDGER OUTPUT`. Repetition warnings compare claim wording as a heuristic and ask for a different objection; they cannot prove mathematical equivalence or guarantee a new idea. OpenRouter cost limits remain retrospective, not a hard per-call spending ceiling.
+Future runs write five evidence files per call under `<ledger stem>_expedition/TR-NNN/` immediately after settlement, plus a summary. Successful OpenRouter responses retain the complete provider envelope and measured latency in the hash-linked ledger and `raw.json`; missing metadata remains null. Re-export historical ledgers with `python -m omega_engine_nano.code.export_walk LEDGER OUTPUT`. Repetition warnings compare claim wording as a heuristic and ask for a different objection; they cannot prove mathematical equivalence or guarantee a new idea. OpenRouter billing depends on the endpoint honoring its limits and the input fitting Nano’s conservative token allowance.

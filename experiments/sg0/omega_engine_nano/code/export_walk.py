@@ -1,13 +1,14 @@
 """Read-only ledger replay and Regge expedition-style evidence export.
 
-No provider calls. raw.json is the recorded Nano event pair, NOT a recovered
-provider response. The original provider envelope was not retained.
+No provider calls. raw.json includes the recorded Nano event pair and any retained provider response.
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
+import os
+from tempfile import NamedTemporaryFile
 from collections import Counter
 from decimal import Decimal
 from pathlib import Path
@@ -18,6 +19,22 @@ from .records import Proposal
 
 def _json(value: object) -> str:
     return json.dumps(value, indent=2, ensure_ascii=True, sort_keys=True, allow_nan=False) + "\n"
+
+
+def write_checkpoint(path: Path, value: str) -> None:
+    """Publish a complete checkpoint file after the ledger has settled."""
+    if path.exists() and path.read_text(encoding="utf-8") == value:
+        return
+    with NamedTemporaryFile(mode="w", encoding="utf-8", newline="\n", dir=path.parent, delete=False) as stream:
+        pending = Path(stream.name)
+        try:
+            stream.write(value)
+            stream.flush()
+            os.fsync(stream.fileno())
+            stream.close()
+            pending.replace(path)
+        finally:
+            pending.unlink(missing_ok=True)
 
 
 def _diagnostic(response: str | None) -> tuple[str | None, object]:
@@ -50,7 +67,10 @@ def export_walk(ledger: Path, out: Path, *, update: bool = False) -> dict:
         response = result.get("response")
         status = result.get("status", "outcome_unknown")
         verification = result.get("verification")
-        diagnostic, rejected = _diagnostic(response) if status == "malformed" else (None, None)
+        contract = request.get("record_contract")
+        diagnostic, rejected = (None, None)
+        if status == "malformed":
+            diagnostic, rejected = ("campaign record rejected", None) if contract else _diagnostic(response)
         provider_receipt = result.get("provider_receipt") or {}
         provider_response = provider_receipt.get("response")
         raw = {
@@ -62,9 +82,9 @@ def export_walk(ledger: Path, out: Path, *, update: bool = False) -> dict:
         }
         prompt = "SYSTEM\n\n" + request["system"] + "\n\nUSER\n\n" + request["prompt"]
         # No invented response text; an absent response is distinct in record/raw/usage.
-        (folder / "prompt.txt").write_text(prompt, encoding="utf-8", newline="\n")
-        (folder / "response.md").write_text(response if response is not None else "", encoding="utf-8", newline="\n")
-        (folder / "raw.json").write_text(_json(raw), encoding="utf-8", newline="\n")
+        write_checkpoint(folder / "prompt.txt", prompt)
+        write_checkpoint(folder / "response.md", response if response is not None else "")
+        write_checkpoint(folder / "raw.json", _json(raw))
         record = {
             "round": name,
             "step": n,
@@ -80,7 +100,10 @@ def export_walk(ledger: Path, out: Path, *, update: bool = False) -> dict:
             "reservation_sha256": reservation["sha256"],
             "settlement_sha256": result.get("sha256"),
         }
-        (folder / "record.json").write_text(_json(record), encoding="utf-8", newline="\n")
+        if contract:
+            record["campaign_record"] = result.get("record")
+            record["scheduled_step"] = request.get("scheduled_step")
+        write_checkpoint(folder / "record.json", _json(record))
         cost = result.get("cost_usd")
         if cost is not None:
             costs.append(Decimal(cost))
@@ -89,21 +112,22 @@ def export_walk(ledger: Path, out: Path, *, update: bool = False) -> dict:
         usage = {
             "round": name, "model_requested": reservation["model"],
             "prompt_tokens": result.get("input_tokens"), "completion_tokens": result.get("output_tokens"),
-            "cost_usd": cost, "record_parsed": result.get("proposal") is not None,
+            "cost_usd": cost, "record_parsed": (result.get("proposal") is not None or result.get("record") is not None),
             "finish": choices[0].get("finish_reason") if choices else None,
             "reasoning_tokens": (provider_usage.get("completion_tokens_details") or {}).get("reasoning_tokens"),
             "latency_s": provider_receipt.get("latency_s"), "provider": provider_receipt.get("provider"),
             "generation_id": (provider_response or {}).get("id"), "model_served": (provider_response or {}).get("model"),
             "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
         }
-        (folder / "usage.json").write_text(_json(usage), encoding="utf-8", newline="\n")
+        write_checkpoint(folder / "usage.json", _json(usage))
         rows.append({
             "round": name, "basin": reservation["basin"], "status": status,
             "host_status": (verification or {}).get("status"),
             "known_cost_usd": cost, "prompt_tokens": usage["prompt_tokens"],
             "completion_tokens": usage["completion_tokens"],
             "response_sha256": record["response_sha256"],
-            "statement": (record["proposal"] or {}).get("statement"),
+            "statement": ((record.get("campaign_record") or {}).get("claim") or
+                          record["proposal"] or {}).get("statement"),
         })
     summary = {
         "authority_effect": "None",
@@ -118,7 +142,7 @@ def export_walk(ledger: Path, out: Path, *, update: bool = False) -> dict:
         "rounds": rows,
         "limitations": ["Provider metadata is unavailable for calls whose receipts were not retained."] if any(not (s or {}).get("provider_receipt") for _, s in calls) else [],
     }
-    (out / "summary.json").write_text(_json(summary), encoding="utf-8", newline="\n")
+    write_checkpoint(out / "summary.json", _json(summary))
     return summary
 
 
