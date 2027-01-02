@@ -1,0 +1,10 @@
+{
+  "authority_effect": "None",
+  "run_id": "aa_w1_1294bf20170f",
+  "prefix": "aa_w1",
+  "calls": 25,
+  "artifacts": 16,
+  "ddc_steps": 114,
+  "uts_entries": 25,
+  "lean_scaffold": true
+}

@@ -1,0 +1,1004 @@
+{
+  "schema": "nano.plan/v1",
+  "question": "What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?",
+  "steps": [
+    {
+      "number": 1,
+      "basin": "Symbol Game",
+      "assignment": "[AA-001 | Bottom assault | CONSTRUCT] Offer a candidate primitive below the current root antichain; derive a first usable difference and a first comparison, explicitly pricing all host machinery. (Source cards: MARK, MINUS, CORE, ALEPH-FOUND, AP-FOUND, DAG)",
+      "deliverable": "Typed JSON response for AA-001 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": []
+    },
+    {
+      "number": 2,
+      "basin": "Antibody",
+      "assignment": "[AA-002 | Bottom assault | ATTACK] Attack the candidate with no-carrier, no-evaluator and renaming countermodels. Distinguish lack of witness from witnessed nullity. (Source cards: MARK, MINUS, CORE, ALEPH-FOUND, AP-FOUND, DAG)",
+      "deliverable": "Typed JSON response for AA-002 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        1
+      ]
+    },
+    {
+      "number": 3,
+      "basin": "Operad",
+      "assignment": "[AA-003 | Bottom assault | ASCEND] Jump to a backward derivation from the strongest desired endpoint: a comparison/continuation calculus with an exact move basis. Name the missing bridges and choose the highest reachable target. (Source cards: MARK, MINUS, CORE, ALEPH-FOUND, AP-FOUND, DAG)",
+      "deliverable": "Typed JSON response for AA-003 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        2
+      ]
+    },
+    {
+      "number": 4,
+      "basin": "Symbol Game",
+      "assignment": "[AA-004 | Primitive witness | CONSTRUCT] Compare actual Mark/PreMark, MinusOne and witnessed irreflexivity: minimal interfaces, inputs and outputs. (Source cards: MARK, MINUS, PD, PRIM, CORE)",
+      "deliverable": "Typed JSON response for AA-004 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        3
+      ]
+    },
+    {
+      "number": 5,
+      "basin": "Antibody",
+      "assignment": "[AA-005 | Primitive witness | ATTACK] Build finite models separating bare assertion, witnessed irreflexivity, absence, nullity and identity; test whether any claimed reduction is circular. (Source cards: MARK, MINUS, PD, PRIM, CORE)",
+      "deliverable": "Typed JSON response for AA-005 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        4
+      ]
+    },
+    {
+      "number": 6,
+      "basin": "Operad",
+      "assignment": "[AA-006 | Primitive witness | ASCEND] Propose the smallest conditional bridge across root presentations or a precise independence theorem; prioritize what must be added rather than merely named. (Source cards: MARK, MINUS, PD, PRIM, CORE)",
+      "deliverable": "Typed JSON response for AA-006 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        5
+      ]
+    },
+    {
+      "number": 7,
+      "basin": "Symbol Game",
+      "assignment": "[AA-007 | Presentation and recognition | CONSTRUCT] Separate representation, recognition, correspondence and persistence; construct an independence table. (Source cards: HOST, ALIGN, ENCOUNTER, JOINT)",
+      "deliverable": "Typed JSON response for AA-007 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        6
+      ]
+    },
+    {
+      "number": 8,
+      "basin": "Antibody",
+      "assignment": "[AA-008 | Presentation and recognition | ATTACK] Challenge all arrows by independent renaming, twin witnesses and an unobservable matching. (Source cards: HOST, ALIGN, ENCOUNTER, JOINT)",
+      "deliverable": "Typed JSON response for AA-008 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        7
+      ]
+    },
+    {
+      "number": 9,
+      "basin": "Operad",
+      "assignment": "[AA-009 | Presentation and recognition | ASCEND] Lift to a minimal joint comparison protocol with explicitly paid alignment information and a nontrivial adequacy witness. (Source cards: HOST, ALIGN, ENCOUNTER, JOINT)",
+      "deliverable": "Typed JSON response for AA-009 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        8
+      ]
+    },
+    {
+      "number": 10,
+      "basin": "Symbol Game",
+      "assignment": "[AA-010 | Confrontation before evaluation | CONSTRUCT] Reconstruct the actual confrontation-to-evaluation conditions, pricing decidibility and totality. (Source cards: MINUS, BRIDGE, EQ, MARK)",
+      "deliverable": "Typed JSON response for AA-010 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        9
+      ]
+    },
+    {
+      "number": 11,
+      "basin": "Antibody",
+      "assignment": "[AA-011 | Confrontation before evaluation | ATTACK] Find finite non-Boolean or nondeterministic countermodels to total single-valued evaluation; test the smallest failing premise. (Source cards: MINUS, BRIDGE, EQ, MARK)",
+      "deliverable": "Typed JSON response for AA-011 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        10
+      ]
+    },
+    {
+      "number": 12,
+      "basin": "Operad",
+      "assignment": "[AA-012 | Confrontation before evaluation | ASCEND] Find the lowest non-Boolean generalization or refuse it with an exact obstruction; do not presume Boolean answers are primitive. (Source cards: MINUS, BRIDGE, EQ, MARK)",
+      "deliverable": "Typed JSON response for AA-012 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        11
+      ]
+    },
+    {
+      "number": 13,
+      "basin": "Symbol Game",
+      "assignment": "[AA-013 | Co-arising without a universal container | CONSTRUCT] Construct two local presentations with no assumed common identity map; specify what a joint comparison demands. (Source cards: ALIGN, ENCOUNTER, JOINT, LOCALGLOBAL)",
+      "deliverable": "Typed JSON response for AA-013 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        12
+      ]
+    },
+    {
+      "number": 14,
+      "basin": "Antibody",
+      "assignment": "[AA-014 | Co-arising without a universal container | ATTACK] Remove shared names, global carriers and implicit correspondence. Exhibit a case with equally valid matchings but unequal results. (Source cards: ALIGN, ENCOUNTER, JOINT, LOCALGLOBAL)",
+      "deliverable": "Typed JSON response for AA-014 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        13
+      ]
+    },
+    {
+      "number": 15,
+      "basin": "Operad",
+      "assignment": "[AA-015 | Co-arising without a universal container | ASCEND] Jump to three presentations: compute a gluing obstruction and a sufficient additional witness, separating compatibility from ontology. (Source cards: ALIGN, ENCOUNTER, JOINT, LOCALGLOBAL)",
+      "deliverable": "Typed JSON response for AA-015 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        14
+      ]
+    },
+    {
+      "number": 16,
+      "basin": "Symbol Game",
+      "assignment": "[AA-016 | Diagonal boundary | CONSTRUCT] Reconstruct missing-image vs fiber collision and the scoped diagonal result. (Source cards: SG-DIAG, SG-ESCAPE, SG-ORACLE, LIFT, FUTURE)",
+      "deliverable": "Typed JSON response for AA-016 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        15
+      ]
+    },
+    {
+      "number": 17,
+      "basin": "Antibody",
+      "assignment": "[AA-017 | Diagonal boundary | ATTACK] Test a finite evaluator, restricted questions, and alternative presentations; identify exactly which hypotheses produce diagonal failure. (Source cards: SG-DIAG, SG-ESCAPE, SG-ORACLE, LIFT, FUTURE)",
+      "deliverable": "Typed JSON response for AA-017 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        16
+      ]
+    },
+    {
+      "number": 18,
+      "basin": "Operad",
+      "assignment": "[AA-018 | Diagonal boundary | ASCEND] Find an admissible response, extension, changed question or typed refusal without claiming universal escape. Characterize what escapes cannot preserve. (Source cards: SG-DIAG, SG-ESCAPE, SG-ORACLE, LIFT, FUTURE)",
+      "deliverable": "Typed JSON response for AA-018 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        17
+      ]
+    },
+    {
+      "number": 19,
+      "basin": "Symbol Game",
+      "assignment": "[AA-019 | Rules vs tasks | CONSTRUCT] State strict independent R1/R2 contracts using source Move and an immutable demand, including the two meanings of 'otherwise'. (Source cards: RULES, TRC, AP-FOUND, SG-STEP, ALEPH-TRC)",
+      "deliverable": "Typed JSON response for AA-019 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        18
+      ]
+    },
+    {
+      "number": 20,
+      "basin": "Antibody",
+      "assignment": "[AA-020 | Rules vs tasks | ATTACK] Test neutral isomorphism, forget, composition, new demand, certification and refusal against them; one actual typed counterexample beats many verbal labels. (Source cards: RULES, TRC, AP-FOUND, SG-STEP, ALEPH-TRC)",
+      "deliverable": "Typed JSON response for AA-020 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        19
+      ]
+    },
+    {
+      "number": 21,
+      "basin": "Operad",
+      "assignment": "[AA-021 | Rules vs tasks | ASCEND] Find a non-tautological alternative basis with a scoped equivalence proof or explicit failure; jump straight to possible exhaustiveness theorem. (Source cards: RULES, TRC, AP-FOUND, SG-STEP, ALEPH-TRC)",
+      "deliverable": "Typed JSON response for AA-021 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        20
+      ]
+    },
+    {
+      "number": 22,
+      "basin": "Symbol Game",
+      "assignment": "[AA-022 | Rank and closure | CONSTRUCT] Derive what lexicographic termination actually guarantees under bounded extension capacity. (Source cards: RULES, TRC, SEARCH, MINIMAL, SG-ORACLE)",
+      "deliverable": "Typed JSON response for AA-022 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        21
+      ]
+    },
+    {
+      "number": 23,
+      "basin": "Antibody",
+      "assignment": "[AA-023 | Rank and closure | ATTACK] Find dead ends, branching nonconfluence and reversible cycles; show failure of termination proof upon allowing unpriced moves. (Source cards: RULES, TRC, SEARCH, MINIMAL, SG-ORACLE)",
+      "deliverable": "Typed JSON response for AA-023 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        22
+      ]
+    },
+    {
+      "number": 24,
+      "basin": "Operad",
+      "assignment": "[AA-024 | Rank and closure | ASCEND] Replace endless repair with a closure/exhaustion witness, distinguish W/A/U and show when an extension is actually licensed. (Source cards: RULES, TRC, SEARCH, MINIMAL, SG-ORACLE)",
+      "deliverable": "Typed JSON response for AA-024 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        23
+      ]
+    },
+    {
+      "number": 25,
+      "basin": "Symbol Game",
+      "assignment": "[AA-025 | Finite move census | CONSTRUCT] Fix a small carrier universe, demand family, legal state maps, shared context and independent legal transformation set T; enumerate its arrows. (Source cards: COUNT, FIBER, JOINT, FUTURE, SG-CENSUS)",
+      "deliverable": "Typed JSON response for AA-025 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        24
+      ]
+    },
+    {
+      "number": 26,
+      "basin": "Antibody",
+      "assignment": "[AA-026 | Finite move census | ATTACK] Audit missing arrows, closure under typing and nontrivial observation equivalence, including enabledness and refusal; reproduce counts exactly. (Source cards: COUNT, FIBER, JOINT, FUTURE, SG-CENSUS)",
+      "deliverable": "Typed JSON response for AA-026 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        25
+      ]
+    },
+    {
+      "number": 27,
+      "basin": "Operad",
+      "assignment": "[AA-027 | Finite move census | ASCEND] Solve exact finite generator minimization; publish count, witnesses and lower certificate for this scope, not a universal rule count. (Source cards: COUNT, FIBER, JOINT, FUTURE, SG-CENSUS)",
+      "deliverable": "Typed JSON response for AA-027 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        26
+      ]
+    },
+    {
+      "number": 28,
+      "basin": "Symbol Game",
+      "assignment": "[AA-028 | Minimum basis contour | CONSTRUCT] Compare candidate subsets of generators with declared free identities, composites, contexts and bounded costs. (Source cards: COUNT, OPERAD, SG-REPR, SG-CENSUS, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-028 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        27
+      ]
+    },
+    {
+      "number": 29,
+      "basin": "Antibody",
+      "assignment": "[AA-029 | Minimum basis contour | ATTACK] Produce two incomparable bases or a lower-bound invariant; test sensitivity to changing one free operation or demand. (Source cards: COUNT, OPERAD, SG-REPR, SG-CENSUS, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-029 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        28
+      ]
+    },
+    {
+      "number": 30,
+      "basin": "Operad",
+      "assignment": "[AA-030 | Minimum basis contour | ASCEND] Compute a contour across carrier size, grammar, future family and cost budget. Separate schemas, instances, arities and role requirements. (Source cards: COUNT, OPERAD, SG-REPR, SG-CENSUS, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-030 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        29
+      ]
+    },
+    {
+      "number": 31,
+      "basin": "Symbol Game",
+      "assignment": "[AA-031 | Minimal lifts | CONSTRUCT] Construct a finite repair by refining the current partition; derive a lower bound and a minimal improvement. (Source cards: MINIMAL, JOINT, SEARCH, FUTURE, LIFT)",
+      "deliverable": "Typed JSON response for AA-031 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        30
+      ]
+    },
+    {
+      "number": 32,
+      "basin": "Antibody",
+      "assignment": "[AA-032 | Minimal lifts | ATTACK] Find incomparable admissible lifts or a minimality result that fails when future actions are admitted. (Source cards: MINIMAL, JOINT, SEARCH, FUTURE, LIFT)",
+      "deliverable": "Typed JSON response for AA-032 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        31
+      ]
+    },
+    {
+      "number": 33,
+      "basin": "Operad",
+      "assignment": "[AA-033 | Minimal lifts | ASCEND] Select maximal useful stride by backchaining from the target and prove a tight finite lower/upper bound on a lift path. (Source cards: MINIMAL, JOINT, SEARCH, FUTURE, LIFT)",
+      "deliverable": "Typed JSON response for AA-033 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        32
+      ]
+    },
+    {
+      "number": 34,
+      "basin": "Symbol Game",
+      "assignment": "[AA-034 | Lift, forget, transport | CONSTRUCT] Study lift/forget/realized decoders and lossless presentation changes as distinct typed operations. (Source cards: LIFT, FUTURE, BEHAV, SG-OBS, SG-STEP)",
+      "deliverable": "Typed JSON response for AA-034 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        33
+      ]
+    },
+    {
+      "number": 35,
+      "basin": "Antibody",
+      "assignment": "[AA-035 | Lift, forget, transport | ATTACK] Use future-move descent, enablement and result compatibility to find the smallest lossy compression obstruction. (Source cards: LIFT, FUTURE, BEHAV, SG-OBS, SG-STEP)",
+      "deliverable": "Typed JSON response for AA-035 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        34
+      ]
+    },
+    {
+      "number": 36,
+      "basin": "Operad",
+      "assignment": "[AA-036 | Lift, forget, transport | ASCEND] Determine which of these transformations are generated by R1/R2 under the declared equivalence and which require independent generators. (Source cards: LIFT, FUTURE, BEHAV, SG-OBS, SG-STEP)",
+      "deliverable": "Typed JSON response for AA-036 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        35
+      ]
+    },
+    {
+      "number": 37,
+      "basin": "Symbol Game",
+      "assignment": "[AA-037 | Composition and operads | CONSTRUCT] Extract typed composition, identities, substitution and cut operations; define input/output colors and guards. (Source cards: OPERAD, CUT, OPINT, SG-PACKET, SG-WIRE)",
+      "deliverable": "Typed JSON response for AA-037 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        36
+      ]
+    },
+    {
+      "number": 38,
+      "basin": "Antibody",
+      "assignment": "[AA-038 | Composition and operads | ATTACK] Challenge composition with mismatched binding, failed guards, refusal and incompatible contexts. Do not call every catalog item an operad. (Source cards: OPERAD, CUT, OPINT, SG-PACKET, SG-WIRE)",
+      "deliverable": "Typed JSON response for AA-038 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        37
+      ]
+    },
+    {
+      "number": 39,
+      "basin": "Operad",
+      "assignment": "[AA-039 | Composition and operads | ASCEND] Produce a smallest useful colored composition grammar, or identify exactly where partiality or higher composition is needed. (Source cards: OPERAD, CUT, OPINT, SG-PACKET, SG-WIRE)",
+      "deliverable": "Typed JSON response for AA-039 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        38
+      ]
+    },
+    {
+      "number": 40,
+      "basin": "Symbol Game",
+      "assignment": "[AA-040 | Primitive language families | CONSTRUCT] Reconstruct what the finite operator census actually counts and choose an independent bounded grammar to enumerate. (Source cards: SG-CENSUS, SG-REPR, COUNT, OPERAD)",
+      "deliverable": "Typed JSON response for AA-040 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        39
+      ]
+    },
+    {
+      "number": 41,
+      "basin": "Antibody",
+      "assignment": "[AA-041 | Primitive language families | ATTACK] Find a missing family or non-constructible operation using the SymbolGame parity witness; do not infer nonexistence from absence in census. (Source cards: SG-CENSUS, SG-REPR, COUNT, OPERAD)",
+      "deliverable": "Typed JSON response for AA-041 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        40
+      ]
+    },
+    {
+      "number": 42,
+      "basin": "Operad",
+      "assignment": "[AA-042 | Primitive language families | ASCEND] Derive a generator count bound by grammar depth/arity and show one genuine family compression preserving a fixed demand. (Source cards: SG-CENSUS, SG-REPR, COUNT, OPERAD)",
+      "deliverable": "Typed JSON response for AA-042 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        41
+      ]
+    },
+    {
+      "number": 43,
+      "basin": "Symbol Game",
+      "assignment": "[AA-043 | Demand creation | CONSTRUCT] Operationalize Apeiron's changing demands, additional probes and new letters; separate learned from supplied. (Source cards: AP-FOUND, AP-HYP, LEARN, PRICE, BEHAV, AP-LEAN)",
+      "deliverable": "Typed JSON response for AA-043 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        42
+      ]
+    },
+    {
+      "number": 44,
+      "basin": "Antibody",
+      "assignment": "[AA-044 | Demand creation | ATTACK] Construct two learners tied on all current observations but separated by an admissible next probe; test demand revision against protected old demands. (Source cards: AP-FOUND, AP-HYP, LEARN, PRICE, BEHAV, AP-LEAN)",
+      "deliverable": "Typed JSON response for AA-044 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        43
+      ]
+    },
+    {
+      "number": 45,
+      "basin": "Operad",
+      "assignment": "[AA-045 | Demand creation | ASCEND] Create a typed rule for admitting a novel comparison with a witness, or precisely identify the unsupplied teacher/oracle. (Source cards: AP-FOUND, AP-HYP, LEARN, PRICE, BEHAV, AP-LEAN)",
+      "deliverable": "Typed JSON response for AA-045 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        44
+      ]
+    },
+    {
+      "number": 46,
+      "basin": "Symbol Game",
+      "assignment": "[AA-046 | Future-faithful compression | CONSTRUCT] Compute the coarsest stable refinement under a finite future move family and current demands. (Source cards: FUTURE, BEHAV, CONTEXT, SG-OBS, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-046 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        45
+      ]
+    },
+    {
+      "number": 47,
+      "basin": "Antibody",
+      "assignment": "[AA-047 | Future-faithful compression | ATTACK] Add a move that separates two previously equivalent states; detect forgotten enabledness, outcomes or witness cost. (Source cards: FUTURE, BEHAV, CONTEXT, SG-OBS, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-047 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        46
+      ]
+    },
+    {
+      "number": 48,
+      "basin": "Operad",
+      "assignment": "[AA-048 | Future-faithful compression | ASCEND] Design a verified minimal representation for a declared future horizon, returning the least counterexample when compression fails. (Source cards: FUTURE, BEHAV, CONTEXT, SG-OBS, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-048 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        47
+      ]
+    },
+    {
+      "number": 49,
+      "basin": "Symbol Game",
+      "assignment": "[AA-049 | Learner-relative price | CONSTRUCT] Compare state count, description length, probe count, and compute budget on concrete Apeiron examples. (Source cards: AP-FOUND, LEARN, PRICE, HORIZON, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-049 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        48
+      ]
+    },
+    {
+      "number": 50,
+      "basin": "Antibody",
+      "assignment": "[AA-050 | Learner-relative price | ATTACK] Construct opposite orderings of representations by different learners/cost functions, including a short program with long distinguishing horizon. (Source cards: AP-FOUND, LEARN, PRICE, HORIZON, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-050 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        49
+      ]
+    },
+    {
+      "number": 51,
+      "basin": "Operad",
+      "assignment": "[AA-051 | Learner-relative price | ASCEND] Derive a useful Pareto frontier and a transferable demand-specific representation selector without pretending a unique absolute compression. (Source cards: AP-FOUND, LEARN, PRICE, HORIZON, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-051 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        50
+      ]
+    },
+    {
+      "number": 52,
+      "basin": "Symbol Game",
+      "assignment": "[AA-052 | Nine-dot expansion | CONSTRUCT] Set a finite 9-dot geometry, endpoints and grammar. Demonstrate a valid four-segment witness and price the assumption that endpoints must stay in the box. (Source cards: POTENTIAL, SG-ESCAPE, CONTEXT, LIFT)",
+      "deliverable": "Typed JSON response for AA-052 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        51
+      ]
+    },
+    {
+      "number": 53,
+      "basin": "Antibody",
+      "assignment": "[AA-053 | Nine-dot expansion | ATTACK] Independently exhaust a declared finite in-box grammar; distinguish actual bound from unsound generalization to continuous space. (Source cards: POTENTIAL, SG-ESCAPE, CONTEXT, LIFT)",
+      "deliverable": "Typed JSON response for AA-053 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        52
+      ]
+    },
+    {
+      "number": 54,
+      "basin": "Operad",
+      "assignment": "[AA-054 | Nine-dot expansion | ASCEND] Create an isomorphic but differently presented held-out boundary-escape task, and define a verifiable demand-preserving grammar lift. (Source cards: POTENTIAL, SG-ESCAPE, CONTEXT, LIFT)",
+      "deliverable": "Typed JSON response for AA-054 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        53
+      ]
+    },
+    {
+      "number": 55,
+      "basin": "Symbol Game",
+      "assignment": "[AA-055 | Coordination basin | CONSTRUCT] Recompute the existing two-agent potential example Φ(ff)=2, Φ(ft)=Φ(tf)=4, Φ(tt)=0 and its legal unilateral edges. (Source cards: POTENTIAL, CYCLE, SCHEDULE, LOCALGLOBAL)",
+      "deliverable": "Typed JSON response for AA-055 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        54
+      ]
+    },
+    {
+      "number": 56,
+      "basin": "Antibody",
+      "assignment": "[AA-056 | Coordination basin | ATTACK] Audit local equilibrium versus global optimum; test alternative update rules and a case where coordinated motion cannot help. (Source cards: POTENTIAL, CYCLE, SCHEDULE, LOCALGLOBAL)",
+      "deliverable": "Typed JSON response for AA-056 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        55
+      ]
+    },
+    {
+      "number": 57,
+      "basin": "Operad",
+      "assignment": "[AA-057 | Coordination basin | ASCEND] Design a simultaneous macro move or properly licensed temporary barrier crossing and quantify exact cost/benefit. (Source cards: POTENTIAL, CYCLE, SCHEDULE, LOCALGLOBAL)",
+      "deliverable": "Typed JSON response for AA-057 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        56
+      ]
+    },
+    {
+      "number": 58,
+      "basin": "Symbol Game",
+      "assignment": "[AA-058 | High-dimensional landscapes | CONSTRUCT] Build a small Hamming hypercube/CSP landscape and define local/global optima, plateaus and admissible neighborhoods. (Source cards: POTENTIAL, HORIZON, SEARCH, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-058 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        57
+      ]
+    },
+    {
+      "number": 59,
+      "basin": "Antibody",
+      "assignment": "[AA-059 | High-dimensional landscapes | ATTACK] Compare greedy, restarts, beam, macro edges and bidirectional reachability against exact global search; include deceptive parity and controls. (Source cards: POTENTIAL, HORIZON, SEARCH, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-059 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        58
+      ]
+    },
+    {
+      "number": 60,
+      "basin": "Operad",
+      "assignment": "[AA-060 | High-dimensional landscapes | ASCEND] Extract a basin diagnostic robust across representations, with measured neighborhood dependence and no invented claim about hidden LLM geometry. (Source cards: POTENTIAL, HORIZON, SEARCH, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-060 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        59
+      ]
+    },
+    {
+      "number": 61,
+      "basin": "Symbol Game",
+      "assignment": "[AA-061 | Global obstruction vs trap | CONSTRUCT] Compute the minimax barrier to any better feasible state, or certify no path in a declared finite graph. (Source cards: SEARCH, HORIZON, DRE, SG-DIAG, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-061 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        60
+      ]
+    },
+    {
+      "number": 62,
+      "basin": "Antibody",
+      "assignment": "[AA-062 | Global obstruction vs trap | ATTACK] Separate hidden grammar restrictions, hard constraints, budgets, inaccessible states and genuinely global infeasibility; attack dual certificates. (Source cards: SEARCH, HORIZON, DRE, SG-DIAG, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-062 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        61
+      ]
+    },
+    {
+      "number": 63,
+      "basin": "Operad",
+      "assignment": "[AA-063 | Global obstruction vs trap | ASCEND] Develop a dual forward/backward solver that proposes the lowest-cost admissible boundary change, not a random new ladder. (Source cards: SEARCH, HORIZON, DRE, SG-DIAG, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-063 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        62
+      ]
+    },
+    {
+      "number": 64,
+      "basin": "Symbol Game",
+      "assignment": "[AA-064 | Stride and interruption | CONSTRUCT] Define a stride certificate listing skipped obligations, witnesses, dependencies, uncertainty and re-entry points. (Source cards: SCHEDULE, HORIZON, TRC, POTENTIAL, WOLAND)",
+      "deliverable": "Typed JSON response for AA-064 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        63
+      ]
+    },
+    {
+      "number": 65,
+      "basin": "Antibody",
+      "assignment": "[AA-065 | Stride and interruption | ATTACK] Simulate bounded walks with repetitive refinements and a case where a tempting jump fails; detect plateau without punishing necessary proof work. (Source cards: SCHEDULE, HORIZON, TRC, POTENTIAL, WOLAND)",
+      "deliverable": "Typed JSON response for AA-065 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        64
+      ]
+    },
+    {
+      "number": 66,
+      "basin": "Operad",
+      "assignment": "[AA-066 | Stride and interruption | ASCEND] Choose a target-driven adaptive stride and compute when to escalate, branch, backtrack or stop; freeze an independently scorable baseline. (Source cards: SCHEDULE, HORIZON, TRC, POTENTIAL, WOLAND)",
+      "deliverable": "Typed JSON response for AA-066 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        65
+      ]
+    },
+    {
+      "number": 67,
+      "basin": "Symbol Game",
+      "assignment": "[AA-067 | Gamma38 grammar | CONSTRUCT] Reconstruct the pinned raw alphabet and flat parser, separately from dialect/typed packet language. (Source cards: SG-G38, SG-PACKET, SG-WIRE, SG-OBS)",
+      "deliverable": "Typed JSON response for AA-067 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        66
+      ]
+    },
+    {
+      "number": 68,
+      "basin": "Antibody",
+      "assignment": "[AA-068 | Gamma38 grammar | ATTACK] Use malformed brackets, empty payload, lower-case dialect and an unbound symbol; test parser success ≠ meaning ≠ validity. (Source cards: SG-G38, SG-PACKET, SG-WIRE, SG-OBS)",
+      "deliverable": "Typed JSON response for AA-068 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        67
+      ]
+    },
+    {
+      "number": 69,
+      "basin": "Operad",
+      "assignment": "[AA-069 | Gamma38 grammar | ASCEND] Compress a verified task into a bound inscription and an explicit codebook; identify exact expressivity boundary. (Source cards: SG-G38, SG-PACKET, SG-WIRE, SG-OBS)",
+      "deliverable": "Typed JSON response for AA-069 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        68
+      ]
+    },
+    {
+      "number": 70,
+      "basin": "Symbol Game",
+      "assignment": "[AA-070 | Symbolic comms experiment | CONSTRUCT] Design matched natural-language, named and Gamma38 prompts with identical demand, binding and output schema. (Source cards: SG-G38, SG-WIRE, SG-REPR, PRICE)",
+      "deliverable": "Typed JSON response for AA-070 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        69
+      ]
+    },
+    {
+      "number": 71,
+      "basin": "Antibody",
+      "assignment": "[AA-071 | Symbolic comms experiment | ATTACK] Add randomized codebooks, scrambled/unbound operations, response format control and held-out isomorphic tasks; score exact intermediate results. (Source cards: SG-G38, SG-WIRE, SG-REPR, PRICE)",
+      "deliverable": "Typed JSON response for AA-071 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        70
+      ]
+    },
+    {
+      "number": 72,
+      "basin": "Operad",
+      "assignment": "[AA-072 | Symbolic comms experiment | ASCEND] Specify smallest statistically interpretable screen and separate input length, dictionary amortization, expected cost and actual correctness. (Source cards: SG-G38, SG-WIRE, SG-REPR, PRICE)",
+      "deliverable": "Typed JSON response for AA-072 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        71
+      ]
+    },
+    {
+      "number": 73,
+      "basin": "Symbol Game",
+      "assignment": "[AA-073 | Nested packets and prompt families | CONSTRUCT] Build 1/2/3-layer equivalent packet variants with explicit semantic bindings, protected answer and equivalent context. (Source cards: SG-FAMILY, SG-PACKET, SG-WIRE, SG-OBS, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-073 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        72
+      ]
+    },
+    {
+      "number": 74,
+      "basin": "Antibody",
+      "assignment": "[AA-074 | Nested packets and prompt families | ATTACK] Attack ambiguity, cross-layer binding, false parses, template leakage and unsupported claims of a universal three-layer limit. (Source cards: SG-FAMILY, SG-PACKET, SG-WIRE, SG-OBS, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-074 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        73
+      ]
+    },
+    {
+      "number": 75,
+      "basin": "Operad",
+      "assignment": "[AA-075 | Nested packets and prompt families | ASCEND] Infer a conditional useful nesting frontier from replayable data; distinguish grammar limits and LLM behavior; design retrieval fallback. (Source cards: SG-FAMILY, SG-PACKET, SG-WIRE, SG-OBS, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-075 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        74
+      ]
+    },
+    {
+      "number": 76,
+      "basin": "Symbol Game",
+      "assignment": "[AA-076 | Discovering operators | CONSTRUCT] Choose a held-out task not in the frozen catalog; propose a minimal new operation with independently checkable spec. (Source cards: SG-CENSUS, SG-REPR, OPERAD, OPINT, WOLAND)",
+      "deliverable": "Typed JSON response for AA-076 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        75
+      ]
+    },
+    {
+      "number": 77,
+      "basin": "Antibody",
+      "assignment": "[AA-077 | Discovering operators | ATTACK] Check equivalence with existing operators, false novelty and unbound primitives; reject unverified additions from entering the canon. (Source cards: SG-CENSUS, SG-REPR, OPERAD, OPINT, WOLAND)",
+      "deliverable": "Typed JSON response for AA-077 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        76
+      ]
+    },
+    {
+      "number": 78,
+      "basin": "Operad",
+      "assignment": "[AA-078 | Discovering operators | ASCEND] Test whether one new generator reduces measured search across multiple tasks; attach candidate skill/rule/pattern and antibody records. (Source cards: SG-CENSUS, SG-REPR, OPERAD, OPINT, WOLAND)",
+      "deliverable": "Typed JSON response for AA-078 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        77
+      ]
+    },
+    {
+      "number": 79,
+      "basin": "Symbol Game",
+      "assignment": "[AA-079 | Transfer beyond one domain | CONSTRUCT] Apply the same calculus to a finite non-physics task and a mathematics task with different presentations, frozen answers. (Source cards: AP-HYP, LOCALGLOBAL, ALIGN, FUTURE, SG-OBS)",
+      "deliverable": "Typed JSON response for AA-079 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        78
+      ]
+    },
+    {
+      "number": 80,
+      "basin": "Antibody",
+      "assignment": "[AA-080 | Transfer beyond one domain | ATTACK] Construct local-green/global-red and demand-change failures; test whether the same apparent shape actually transports. (Source cards: AP-HYP, LOCALGLOBAL, ALIGN, FUTURE, SG-OBS)",
+      "deliverable": "Typed JSON response for AA-080 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        79
+      ]
+    },
+    {
+      "number": 81,
+      "basin": "Operad",
+      "assignment": "[AA-081 | Transfer beyond one domain | ASCEND] Create a conditional cross-domain adapter and explicit refusal region; do not infer an ontology or universal generator from examples. (Source cards: AP-HYP, LOCALGLOBAL, ALIGN, FUTURE, SG-OBS)",
+      "deliverable": "Typed JSON response for AA-081 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        80
+      ]
+    },
+    {
+      "number": 82,
+      "basin": "Symbol Game",
+      "assignment": "[AA-082 | Retinue functional census | CONSTRUCT] Inventory existing Woland seats from the repo and derive independently required capabilities from observed tasks, not fictional names. (Source cards: WOLAND, WOLAND-README, SCHEDULE, OPINT, RULES)",
+      "deliverable": "Typed JSON response for AA-082 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        81
+      ]
+    },
+    {
+      "number": 83,
+      "basin": "Antibody",
+      "assignment": "[AA-083 | Retinue functional census | ATTACK] Check overlaps, missing abilities, independence and conflicts of interest; distinguish mathematical move from policy/check/scheduler. (Source cards: WOLAND, WOLAND-README, SCHEDULE, OPINT, RULES)",
+      "deliverable": "Typed JSON response for AA-083 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        82
+      ]
+    },
+    {
+      "number": 84,
+      "basin": "Operad",
+      "assignment": "[AA-084 | Retinue functional census | ASCEND] Compute bounded role-cover alternatives with costs; map functions onto existing seats and propose only evidence-backed additions or merges. (Source cards: WOLAND, WOLAND-README, SCHEDULE, OPINT, RULES)",
+      "deliverable": "Typed JSON response for AA-084 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        83
+      ]
+    },
+    {
+      "number": 85,
+      "basin": "Symbol Game",
+      "assignment": "[AA-085 | Nonlinear routing | CONSTRUCT] Define routing on typed obstruction/authority states using existing seats, with a concrete example including verification and interruption. (Source cards: WOLAND, SCHEDULE, LOCALGLOBAL, TRC)",
+      "deliverable": "Typed JSON response for AA-085 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        84
+      ]
+    },
+    {
+      "number": 86,
+      "basin": "Antibody",
+      "assignment": "[AA-086 | Nonlinear routing | ATTACK] Break a linear pipeline through stale evidence, conflicting seats, failed witness, missing context and budget exhaustion. (Source cards: WOLAND, SCHEDULE, LOCALGLOBAL, TRC)",
+      "deliverable": "Typed JSON response for AA-086 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        85
+      ]
+    },
+    {
+      "number": 87,
+      "basin": "Operad",
+      "assignment": "[AA-087 | Nonlinear routing | ASCEND] Design a small non-linear policy using escalation, branch, merge and revisit; preserve host authority and compare to the linear baseline. (Source cards: WOLAND, SCHEDULE, LOCALGLOBAL, TRC)",
+      "deliverable": "Typed JSON response for AA-087 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        86
+      ]
+    },
+    {
+      "number": 88,
+      "basin": "Symbol Game",
+      "assignment": "[AA-088 | Independent evaluation | CONSTRUCT] Define separate domain reasoning, adversarial countermodel, checker and final authority duties; use cheap verification before expensive calls. (Source cards: WOLAND, WOLAND-README, TRC, SG-ORACLE)",
+      "deliverable": "Typed JSON response for AA-088 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        87
+      ]
+    },
+    {
+      "number": 89,
+      "basin": "Antibody",
+      "assignment": "[AA-089 | Independent evaluation | ATTACK] Challenge correlated models, proposer self-judgment, shared wrong assumptions and self-serving metrics. A different model name does not prove independence. (Source cards: WOLAND, WOLAND-README, TRC, SG-ORACLE)",
+      "deliverable": "Typed JSON response for AA-089 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        88
+      ]
+    },
+    {
+      "number": 90,
+      "basin": "Operad",
+      "assignment": "[AA-090 | Independent evaluation | ASCEND] Specify minimal independent evidence required at each gate, and role substitution/ablation tests rather than ornamental seat proliferation. (Source cards: WOLAND, WOLAND-README, TRC, SG-ORACLE)",
+      "deliverable": "Typed JSON response for AA-090 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        89
+      ]
+    },
+    {
+      "number": 91,
+      "basin": "Symbol Game",
+      "assignment": "[AA-091 | Aleph IR and recursive replay | CONSTRUCT] Define typed structural normal forms, source provenance, prompt-family identity and reusable verified results without conflating hashes and semantics. (Source cards: ALEPH-FOUND, BEHAV, FUTURE, SG-FAMILY, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-091 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        90
+      ]
+    },
+    {
+      "number": 92,
+      "basin": "Antibody",
+      "assignment": "[AA-092 | Aleph IR and recursive replay | ATTACK] Find same-hash/normal-form scope mistakes, equivalent differently represented tasks, and stale-demand retrieval. Treat source as untrusted data. (Source cards: ALEPH-FOUND, BEHAV, FUTURE, SG-FAMILY, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-092 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        91
+      ]
+    },
+    {
+      "number": 93,
+      "basin": "Operad",
+      "assignment": "[AA-093 | Aleph IR and recursive replay | ASCEND] Build a conceptual LFIR retrieval→verify→execute/reconstruct→receipt loop with exact invariants; replay a prior walk record through it. (Source cards: ALEPH-FOUND, BEHAV, FUTURE, SG-FAMILY, SG-REPR)",
+      "deliverable": "Typed JSON response for AA-093 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        92
+      ]
+    },
+    {
+      "number": 94,
+      "basin": "Symbol Game",
+      "assignment": "[AA-094 | End-to-end experimental acceptance | CONSTRUCT] Freeze greedy/two-rule/extended-rule/retinue baselines, source packet budgets and held-out tasks; design offline exact checkers. (Source cards: RULES, POTENTIAL, SCHEDULE, WOLAND, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-094 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        93
+      ]
+    },
+    {
+      "number": 95,
+      "basin": "Antibody",
+      "assignment": "[AA-095 | End-to-end experimental acceptance | ATTACK] Run or explicitly specify paired ablations for anti-basin scheduling, representation, candidate generators and evaluator independence; separate checked from proposed. (Source cards: RULES, POTENTIAL, SCHEDULE, WOLAND, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-095 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        94
+      ]
+    },
+    {
+      "number": 96,
+      "basin": "Operad",
+      "assignment": "[AA-096 | End-to-end experimental acceptance | ASCEND] Produce minimal Omega Engine V0 insertion spec, test matrix and cost estimates with no duplicate runtime or automatic canonical promotion. (Source cards: RULES, POTENTIAL, SCHEDULE, WOLAND, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-096 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        95
+      ]
+    },
+    {
+      "number": 97,
+      "basin": "Symbol Game",
+      "assignment": "[AA-097 | Final foundational assault | CONSTRUCT] Start from the strongest result and reason backward to the primitive interface; propose a concrete below-Lean abstract grammar with explicit external encoding. (Source cards: MARK, MINUS, BRIDGE, CORE, AP-HYP, RULES, SG-DIAG)",
+      "deliverable": "Typed JSON response for AA-097 (CONSTRUCT) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        96
+      ]
+    },
+    {
+      "number": 98,
+      "basin": "Antibody",
+      "assignment": "[AA-098 | Final foundational assault | ATTACK] Attempt to refute the bottom claim and the two-rule completeness claim using the strongest accumulated countermodels and lower bounds. (Source cards: MARK, MINUS, BRIDGE, CORE, AP-HYP, RULES, SG-DIAG)",
+      "deliverable": "Typed JSON response for AA-098 (ATTACK) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        97
+      ]
+    },
+    {
+      "number": 99,
+      "basin": "Operad",
+      "assignment": "[AA-099 | Final foundational assault | ASCEND] Return the highest supported summit, missing bridges, minimum extra assumptions and a next decisive experiment; distinguish irreducibility within a grammar from absolute primitiveness. (Source cards: MARK, MINUS, BRIDGE, CORE, AP-HYP, RULES, SG-DIAG)",
+      "deliverable": "Typed JSON response for AA-099 (ASCEND) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        98
+      ]
+    },
+    {
+      "number": 100,
+      "basin": "Cross-examination",
+      "assignment": "[AA-100 | Synthesis | SYNTHESIZE] Deliver exact scoped rule counts and contour, proof/countermodel ledger, ranked foundational gaps, anti-basin benchmark and minimal Woland seat/routing recommendations with sources and open obligations. State what failed. (Source cards: AP-HYP, ALEPH-FOUND, RULES, WOLAND, SG-CENSUS, SG-ESCAPE)",
+      "deliverable": "Typed JSON response for AA-100 (SYNTHESIZE) respecting AuthorityEffect=None.",
+      "blind": false,
+      "dependencies": [
+        99
+      ]
+    }
+  ]
+}
