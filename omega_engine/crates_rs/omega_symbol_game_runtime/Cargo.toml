@@ -10,7 +10,7 @@ license.workspace = true
 [dependencies]
 linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_kernel = { path = "../omega_kernel" }
-omega_operad_theory = { path = "../omega_operad_theory" }
+omega_operad_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_operad_theory" }
 omega_prompt_civilization = { path = "../../../src/omega_engine_v0_runtime/crates/omega_prompt_civilization" }
 omega_wdp = { path = "../omega_wdp" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
