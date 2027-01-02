@@ -1,12 +1,12 @@
 {
   "authority_effect": "None",
-  "calls": 19,
+  "calls": 24,
   "host_statuses": {
-    "unverified": 19
+    "unverified": 24
   },
-  "known_completion_tokens": 373973,
-  "known_cost_usd": "0.1560722570",
-  "known_prompt_tokens": 268939,
+  "known_completion_tokens": 482482,
+  "known_cost_usd": "0.2149352015",
+  "known_prompt_tokens": 342664,
   "limitations": [],
   "missing_cost_records": 0,
   "rounds": [
@@ -218,11 +218,66 @@
       "round": "TR-019",
       "statement": "Exact common-scalar theorem in comparison-algebra scope. Suppose two parameter witnesses (\u03bb,n,m) and (\u03bb',n',m') satisfy the source-reported exact OneConstant hypotheses, including JacobiAt and the two indicated surjectivities. Then, conditional on the reported constants_agree declaration, (\u03bb\u2212\u03bb')\u00b7R(R(a,b),c)=0 for all a,b,c. Hence if W := span_k{R(R(a,b),c) : a,b,c\u2208V} is nonzero, then \u03bb=\u03bb', and any two exact witness pairs satisfying these hypotheses have the same parameter. Nonvanishing of W is invariant under stationary comparison-response isomorphisms. The alternative exact-unit branch gives (\u03bb\u2212\u03bb')u=0 and hence \u03bb=\u03bb' when V\u22600, but in finite-dimensional characteristic zero that branch is empty: R(q,p)=u with C(u,x)=x implies [R(q,\u00b7),C(p,\u00b7)]=Id, contradicting trace cyclicity. Without surjectivity/W\u22600, uniqueness fails: the commutative product presentation with R=0 obeys every scalar \u03bb.",
       "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 26527,
+      "host_status": "unverified",
+      "known_cost_usd": "0.0391713925",
+      "prompt_tokens": 14387,
+      "response_sha256": "a380d6964f004c1d965f104e0e7c1cbe73866874e6f2a9cf0bc6ce303a43345c",
+      "round": "TR-020",
+      "statement": "ATTACK result: the finite trace obstruction excludes only the exact central comparison-unit branch, not noncentral pair-surjectivity in finite characteristic-zero Jordan-preserving Parties. In V=M_3(Q), C=(ab+ba)/2, Rkappa=kappa[a,b], no Rkappa(q,p)=I exists, yet C(Rkappa(n,p),.) can be surjective for an explicit noncentral commutator A=[n,p] with L_A invertible. At fixed kappa the global defect/Obeys law selects lambda=-1/(4kappa^2); the invariant dimensionless condition is lambda kappa^2=-1/4, not lambda alone. Removing pair-surjectivity gives the R=0 commutative Jordan boundary where every lambda obeys and W_R=0; removing mixed legality/Obeys leaves pair-surjectivity and W_R nonzero but does not license constants_agree for arbitrary lambda. Therefore finite Jordan-preserving rivals survive under exactly priced response-normalization and record-readout resources; common lambda is not a mediator, Hamiltonian, or physical interpretation selector.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 20769,
+      "host_status": "unverified",
+      "known_cost_usd": "0.006784589",
+      "prompt_tokens": 13550,
+      "response_sha256": "f10681e76bbb727d49241a8d195b536a8c6eb8e3a220ef2d83d057469e1846d2",
+      "round": "TR-021",
+      "statement": "Finite operational replacement for the impossible exact central CCR. For every N>=3, kappa in C^\u00d7, and shifted rank-one boundary projector P_r, the truncated oscillator gives noncentral witnesses q_{N,r},p_{N,r} in M_N(C) with [q_{N,r},p_{N,r}]=I-NP_r. In the Party C(a,b)=(ab+ba)/2, R_kappa(a,b)=kappa(ab-ba), writing D_q=R_kappa(q,.) and L_p=C(p,.), [D_q,L_p]x-kappa x = -kappa(N/2)(P_r x+xP_r). Thus exact CCR action holds on every probe x with zero r-th row and column, and relative error is at most |kappa|N delta_{P_r}(x)/(2||x||). The same finite-dimensional trace obstruction forbids exact global CCR action and forbids any nonzero finite common invariant subspace on which [D,L]=kappa Id. For N>=3, C(R_kappa(q,p),.) is invertible, so these are noncentral pair-surjective witnesses, not an exact central comparison unit.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 26150,
+      "host_status": "unverified",
+      "known_cost_usd": "0.004026994",
+      "prompt_tokens": 15003,
+      "response_sha256": "6b41ca0b45bf3b81a89800861ae1e6134ceab8db7c530a9f75294278ba9c1b98",
+      "round": "TR-022",
+      "statement": "Factorization-free word-reachability test. In the M_3(C) truncated-oscillator Party, let P=E_22, D=kappa[q,-], L=C(p,-), and Delta(X)=[D,L]X-kappa X. Then Delta(X)=-(3*kappa/2)(P X+X P). Hence Delta(X)=0 exactly when the bottom row and right column of X vanish; this is the 4-dimensional subspace S_0={X:PX=0=XP}. For X=E_00, D X=(kappa/sqrt(2))Y and L X=(1/(2*sqrt(2)))Y where Y=E_10-E_01 in S_0, so every word of D,L applied to X of length at most one satisfies Delta=0. At depth two, D Y=kappa(sqrt(2)E_00-sqrt(2)E_11+E_20+E_02) and L Y=-(1/sqrt(2))(E_00+E_11)+(1/2)(E_20+E_02), both outside S_0; consequently Delta(DY) and Delta(LY) are nonzero. More generally, for arbitrary finite-dimensional characteristic-zero V and linear D,L, if a nonzero X satisfies [D,L]w(D,L)X=kappa w(D,L)X for every finite word w, then Reach(X)=span{w(D,L)X} is a nonzero (D,L)-invariant subspace on which [D,L]=kappa I; cyclicity of trace forces kappa*dim(Reach(X))=0, hence kappa=0. Thus no nonzero finite reachable exact subsystem with kappa!=0 exists, while single probes and the order-difference combination D L X-L D X=kappa X can pass exactly because the boundary leakage cancels.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 19388,
+      "host_status": "unverified",
+      "known_cost_usd": "0.003405134",
+      "prompt_tokens": 15497,
+      "response_sha256": "b00b7aca90a65482237f91d82bf8cf1f780e6881c53f432dc804d958b072accd",
+      "round": "TR-023",
+      "statement": "The infinite-dimensional formal Poisson Party A=k[[q,p]], C(f,g)=fg, R(f,g)=partial_q f partial_p g - partial_p f partial_q g, is Jordan-preserving and has an exact comparison pair C(R(q,p),X)=X and [D,L]=Id on all of A. It is therefore an infinite-dimensional countermodel to any global promotion of the Step 22 finite trace obstruction. Moreover D(exp(p))=exp(p), so repeated response remains fixed rather than nilpotent, refuting any inference from a small amplitude parameter to local nilpotence. The finite-dimensional result is not refuted, and the reported tilted non-Jordan comparison is not a countermodel against Jordan-preserving Parties.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 15675,
+      "host_status": "unverified",
+      "known_cost_usd": "0.005474835",
+      "prompt_tokens": 15288,
+      "response_sha256": "cbfa43539b80bcede3ce55c77bd4c29c3559887a0261f95aeeade8bc65280524",
+      "round": "TR-024",
+      "statement": "Topological continuity must be typed. There exists a continuous exact Fr\u00e9chet Party on E=C-infinity(R^2) with C(f,g)=fg, R(f,g)=(partial_q f)(partial_p g)-(partial_p f)(partial_q g), q and p the coordinate functions, D=R(q,-)=partial_p, L=C(p,-)=p multiplication, C(R(q,p),X)=X, [D,L]=Id on all of E, and D(exp(p))=exp(p), so repeated response is nonnilpotent. Conversely, no bounded normed/Banach realization of an exact central comparison pair [D,L]=lambda Id with lambda nonzero exists: for bounded D,L on a normed space, [D,L]=lambda Id implies the elementary Wintner norm contradiction from [A,L^n]=nL^(n-1), namely factorial lower growth of ||L^n|| against exponential upper growth. Hence the finite trace obstruction is not globally valid, but formal/Fr\u00e9chet exactness cannot be upgraded to bounded Banach continuity.",
+      "status": "answered"
     }
   ],
-  "settled_calls": 19,
-  "source_ledger_sha256": "b96a87eb033f11ddd6829f76d875e032a4035c958c3aec88d42e5f1df23fa2f1",
+  "settled_calls": 24,
+  "source_ledger_sha256": "8456c397483957ec08fc077270b0580fa8c7756091eb6780e7b155c46255f73d",
   "statuses": {
-    "answered": 19
+    "answered": 24
   }
 }
