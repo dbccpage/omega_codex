@@ -36,9 +36,22 @@ use std::io::Read;
 use std::path::{Path, PathBuf};
 
 pub const MANIFEST: &str =
-    "omega_engine_governance/contracts/documentation/omega_contracts.v1.json";
-pub const CORPUS: &str = "omega_engine_governance/contracts/contract_canonical_definitions/";
-const GOVERNANCE: &str = "omega_engine_governance/contracts/";
+    "omega_engine/moscow/govt/contracts/documentation/omega_contracts.v1.json";
+pub const CORPUS: &str = "omega_engine/moscow/govt/contracts/contract_canonical_definitions/";
+const GOVERNANCE: &str = "omega_engine/moscow/govt/contracts/";
+/// The governance tree's pre-decomposition address. The reviewed
+/// manifest still names its sources and projections by that address;
+/// those strings are the registry's historical statements and are not
+/// rewritten in the document. `current_locator` translates them to
+/// the tree's current address at resolution time.
+const LEGACY_GOVERNANCE: &str = "omega_engine_governance/";
+
+fn current_locator(path: &str) -> String {
+    match path.strip_prefix(LEGACY_GOVERNANCE) {
+        Some(rest) => format!("omega_engine/moscow/govt/{rest}"),
+        None => path.to_owned(),
+    }
+}
 const MAX_BYTES: usize = 4 * 1024 * 1024;
 
 #[derive(Debug, thiserror::Error)]
@@ -161,8 +174,17 @@ pub fn parse_manifest(raw: &[u8]) -> Result<ProjectionManifest, ProjectionError>
     }
     let text =
         std::str::from_utf8(raw).map_err(|e| error("PROJECTION_MANIFEST_INVALID", MANIFEST, e))?;
-    let manifest: ProjectionManifest = serde_json::from_str(text)
+    let mut manifest: ProjectionManifest = serde_json::from_str(text)
         .map_err(|e| error("PROJECTION_MANIFEST_INVALID", MANIFEST, e))?;
+    // The manifest document is a reviewed record and stays byte-exact;
+    // its entry paths are resolved through the current-locator layer.
+    for entry in &mut manifest.entries {
+        entry.source = current_locator(&entry.source);
+        entry.projection = current_locator(&entry.projection);
+    }
+    for entry in &mut manifest.unreconciled {
+        entry.projection = current_locator(&entry.projection);
+    }
     if manifest.schema != "omega.contract-projections.v1" || manifest.authority_effect != "None" {
         return Err(error(
             "PROJECTION_MANIFEST_IDENTITY",
