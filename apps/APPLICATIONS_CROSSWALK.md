@@ -5,6 +5,7 @@ Date: 2027-01-01 (America/New_York)
 Branch: `arlo/oe-side-quest`
 Base pin: `2125cb2783e562b991592b7f721e6e21c87db5fc` (main, "DAG Sprint 3: Plan v3 — projection (#2028)")
 Merge order: this PR merges **after** the crates_rs exhaustion PR (`arlo/oe-crates-rs-exhaust` @ `d47707aec`).
+Update (corrective pass, §7): the exhaustion PR has merged (PR #2033, squash `3d9a42fd2`), and this branch now carries a merge of main @ `3e09b193f` on top of the `2125cb27` base; the correction commits described in §7 sit between the original six commits and that merge.
 
 This is a living record of tonight's Side Quest moves, connections, and residuals — not a completion certificate.
 
@@ -180,7 +181,7 @@ Note: the crates sentence in §5 is written against the **exhaustion end state**
 
 ## 6. Residual checklist — what must land before the estate reads green
 
-- [ ] **Exhaustion PR merges first**: Jeremy re-runs the bundle push for `arlo/oe-crates-rs-exhaust` @ `d47707aec` (the first push did not land; the branch is not on the remote), Arlo opens the PR, Jeremy merges. Until then: the §5 crates sentence is ahead of the tree, and `omega_types` still sits in crates_rs on main.
+- [x] **Exhaustion PR merges first**: PR #2033 merged (squash `3d9a42fd2`); the §5 crates sentence now describes the real tree, and this branch has merged main @ `3e09b193f` (§7).
 - [ ] **This PR merges after it** (branch `arlo/oe-side-quest`, delivered by bundle; merge is Jeremy's).
 - [ ] crates_rs residual after exhaustion: shared `tests` package + two shared root sources remain in `omega_engine/crates_rs/` by design (obligations item 8) — retirement decision is Jeremy's.
 - [ ] Runtime execution seam: no call site yet connects the v0 runtime to the four operads crates (obligations item 1) — design decision owed, no glue invented.
@@ -193,6 +194,59 @@ Note: the crates sentence in §5 is written against the **exhaustion end state**
 - [ ] Inside `omega_engine/moscow/` itself, the moved trees still carry old-name self-references (e.g. 1,151 files referencing `omega_engine_woland` inside moscow) — untouched by this run, D-pass debt.
 - [ ] Pre-existing breakage observed, not caused by tonight's moves and not repaired: `omega_engine_operations/tests/packaging/test_wdp_kernel_installed_boundary.py` projects a wheel from a repo-root `pyproject.toml` and `omega_engine/__init__.py`, neither of which exists on the base.
 - [ ] Root `AGENTS.md` and `CLAUDE.md` divergence from the host-instructions source (§5) needs an owner ruling: re-sync, or accept them as host-specific documents.
+
+---
+
+## 7. Corrective pass — historical custody restoration (2027-01-01, later)
+
+An external review of this PR returned AMBER with one P0 custody defect class: the §4 repointing pass had rewritten constants and records that are **bound to pinned historical revisions, hashes, or byte headers**. A relocation does not retroactively change historical Git objects, so a historical path paired with its historical revision/hash must keep its historical value; current-tree resolution belongs in separate, clearly named locators. Correction commit `14f4f7b5a` (on top of the original six commits, under the `2125cb27` base), followed by a clean merge of main @ `3e09b193f` (merge commit `bdd17cb53`, zero conflicts). AuthorityEffect: None. No builds or tests run.
+
+### 7.1 Restored
+
+| File | What was restored | Basis |
+|---|---|---|
+| `omega_engine_operations/use_cases/verification/woland_forward_custody.py` | `OLD_SOURCE`, `NEW_SOURCE`, `_OLD_HEADER`, `_NEW_HEADER` to the `omega_engine_woland/…` forms | Bound to `SOURCE_REVISION` `bce7bfbe…` / `SUCCESSOR_REVISION` `bd3fbdb9…` (P0) |
+| `omega_engine_operations/use_cases/verification/woland_consolidation.py` | All four `destination()` return forms to `omega_engine_woland/…` | `destination()` is a "total mapping over the pinned old tree" (`BASE` `ccbe11fc…`) replayed against the pinned 20260906 consolidation manifest; the module's separate `forward_targets` mechanism remains the current-resolution path |
+| `omega_engine_operations/tests/unit/test_woland_forward_custody.py` | `BEFORE` byte-header fixture to `file_location: omega_engine_woland/domain/research` | Fixture replicating the historical file's bytes; `AFTER` derives from it |
+| `omega_engine_operations/use_cases/verification/system_red_team/publish.py` | `affected_source_anchors` + `owning_component` in the RT-WOLAND-001, RT-INTEGRATION-001, and source-binding findings | Recorded observations of previously run attacks/audits, with line-pinned anchors (`act_helpers.py:323; :426; :446`) and a pinned-Windows-main audit prerequisite |
+| `omega_engine_operations/use_cases/verification/system_red_team/publish_contracts.py` | `affected_source_anchors` + `owning_component` in the contract-packet finding; all five python-baseline findings' anchors and one quoted `actual_behavior` | Pinned Git-object census record; baseline findings quote a specific past run ("The Python baseline reported 733 canonical files where the gate expected 728…") with line-pinned anchors |
+| `src/omega_engine_v0_runtime/crates/omega_prompt_workbench/src/catalog/workbench_ops.v1.json` | All five `source` fields to `omega_engine_applications/prompt_workbench/catalog/…` | Historical attribution prose ("…, proposed 2026-11-06 from mission Part III operation N"); the `source` field is a free-text provenance string, not a resolved path. **Discrepancy recorded:** the repointed destination `apps/prompt_workbench/catalog/workbench_ops.v1.json` does not exist — no `prompt_workbench/` or `catalog/` exists under `apps/` (the moved folder is `apps/prompt_workbench_bench/`, which has no `catalog/`), and the original path did not exist at base either; it is a citation, not a locator |
+| `atlas/000_SRC_CLASSIFICATION_AUDIT.json` | `external_exact_duplicates` in 8 rows to the `omega_engine_applications/…` values (whole file byte-identical to base again) | Frozen census rows binding each file to its `git_object_id`; the duplicate locations were observations at audit time. Current locations of those duplicates are the `apps/anomalon_web/…` paths per §1 |
+| `omega_engine_operations/documentation/oeoperations/_design_docs/README.md` | The Symbol Game note's link texts to `omega_engine_pfp/` forms | The note's URLs are pinned to another repo's commit (`anomalon@911abc920…`), where the folder is `omega_engine_pfp/`; rewritten text contradicted its own pinned URLs. This supersedes the §4 "link text updated" disposition for this file |
+
+### 7.2 Split — historical restored, separate current locator added
+
+| File | Historical (restored) | Current locator (added) |
+|---|---|---|
+| `woland_forward_custody.py` | `OLD_SOURCE` / `NEW_SOURCE` (capsule binding only) | `CURRENT_OLD_SOURCE` / `CURRENT_NEW_SOURCE` (`omega_engine/moscow/woland/…`), used solely by `_require_current_forward_paths`. Verified on the current tree: the new-source file exists as a regular file; the old-source path is absent |
+| `omega_engine_operations/tests/unit/test_born_native_migration.py` | `binding_path` = `omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json`, used only for the `git cat-file blob a477befe…:<path>` lookup at the pinned source commit | `current_binding_path` = `omega_engine/moscow/govt/contracts/contracts_oe/omega_contracts/reviewed_source_bindings.v1.json` for the current-tree read. **Discrepancy recorded:** the mechanically repointed form (`…/contracts_omega_engine_crates/…` under moscow/govt) does not exist; the verified current file is under `contracts_oe/` (decomposition-depth debt of the §4 class). The bindings file itself was not modified by this branch |
+
+### 7.3 Kept rewrites (judged functional / current, with reasons)
+
+- `system_red_team/publish_contracts.py`: `_contract_packet_surface()` path classifier, `_external_woland_reference_hits()` exclusion set, the `_read_tracked_text()` reads and `source_path(s)` fields in `woland_topology_summary()`, the `tracked_canonical_woland_files` prefix count, and `_python_failure_component()` prefixes — all resolve against the **current** tree at scan time. The `woland_topology_findings()` anchors were also kept rewritten: they mirror the live topology scan's own `source_paths`, so restoring them would make the finding disagree with the evidence gathered in the same run. Recorded here as a judged ambiguity, resolved toward current-scan consistency.
+- `system_red_team/publish.py`: `owner_for_case()` RT-OEWAS return value — a routing label for newly published findings, not a record.
+- `omega_engine_operations/use_cases/cicd/challenge_harness_reviewed.py`: path/sha256 tuples in `REVIEWED_NONEXECUTING_CONTEXTS` kept rewritten — the binding is path↔**content** hash, and the moves were content-preserving. Re-verified in this pass: every tuple the branch rewrote still hashes to its recorded sha256 at the new path. Two tuples the branch did **not** touch are already stale at base and are left alone: `omega_engine/moscow/operads/tests/unit/test_typed_workflow_wire.py` (recorded `604ec1e6…`, actual `cd3a3674…` at base and at HEAD) and `omega_engine_epistemic_immune_system/domain/pharmacy_templates.py` (absent at base).
+
+### 7.4 Verification of the restored custody constants (item: pinned-object check)
+
+The two pinned revisions are **not reachable in this clone**: neither commit object is present locally, and the origin remote answers `upload-pack: not our ref` for `bce7bfbe…` (the capsule design is deliberately repository-independent — replay works from the shipped event's embedded objects). Verification was therefore performed against the shipped capsule event `omega_engine_operations/receipts/historical_evidence_20261011/omega_campaign/woland_live_residual_forward_custody_20260906.json` (untouched by this branch), whose embedded objects are the pinned revisions' own objects:
+
+- All 19 capsule objects re-hash to their stated Git object IDs.
+- Successor commit's parent is exactly `bce7bfbe…` (B.parent == A).
+- `OLD_SOURCE` resolves at A to blob `612bbc74b7ca598a6cc33bda23a44f6850ef8e3a`, sha256 `33d64506cc2c60914d1d172670bc828ea88830c7a5c6952779631983509269ff` — matches the event record.
+- `NEW_SOURCE` resolves at B to blob `a92245548faeb2e8ad5d3b23b75a28be79008a34`, sha256 `79e5a8376ddbc1c96012ac285c2d96f6f6d5bf63b2eb61f12a02fe5ea214d061` — matches the event record.
+- Neither path exists at the other revision; modes identical (`100644`); `_OLD_HEADER` occurs exactly once in the predecessor blob; successor bytes == predecessor bytes with the single `_OLD_HEADER` → `_NEW_HEADER` swap.
+- The event record itself carries the restored (original) path values — the branch's rewrite had made the verifier inconsistent with its own shipped event.
+
+### 7.5 Same-class sweep (diff-scoped, this branch only)
+
+Method: over `git diff 2125cb27..8fbd58218` — 650 content-changed files; 127 carry custody signals (40/64-hex constants, `SOURCE_REVISION`-style names, `sha256`, `pinned`, `file_location`, `git_blob`) in current content. Line-level triage (hex or header signal on a changed line) flagged 5 files; a hunk-context pass (hex constant sharing a hunk with a path change) flagged 2 more; the two custody-adjacent files from §7.1 were judged on their merits. Outcomes: restores/splits in §7.1–7.2; `challenge_harness_reviewed.py` verified sound (§7.3); this crosswalk itself (its only hex is the base pin it quotes) cleared; the remaining 119 signal-carrying files cleared (path-only rewrites, no hex on any changed line, no hex in any path-change hunk). Whole-diff value check: **no hex constant value was altered anywhere in the branch** — the only removed hex values are inside the intentionally deleted `.agents/patterns/` files (§2), and the only added one is this crosswalk quoting its base pin.
+
+### 7.6 Post-merge verification (Git-object comparisons, final HEAD)
+
+- `.agents/rules/` tree object identical at base and final HEAD: `9dbd8003d508aaa95483ed0f4e48444694ecb9de` (57 entries) — untouched, as instructed.
+- Applications relocation: 1,327 files under `omega_engine_applications/` at base; the move commit `24267f8d4` carries exactly 1,327 rename lines; `apps/` at final HEAD holds 1,329 files = 1,327 moved + pre-existing `README.md` + this crosswalk; `omega_engine_applications/` is empty at final HEAD. (A cumulative multi-commit `git diff --summary` shows 1,316 rename lines — a pairing artifact for files both renamed and later edited on the branch; the tree censuses above are the authoritative counts.)
+- `.agents/patterns/` and `.agents/memory/` absent at final HEAD (deletions stand; not restored by this pass).
 
 ---
 
