@@ -55,8 +55,8 @@ A nine-volume series on one phenomenon in successive mathematical settings: loca
 
 CODA is an exact, finite apparatus enforcing claim discipline by separating linear repairs, transport certificates and finite descent from ungrounded authority claims. Its eight research components are A, Q, CS, CS_Q, OR, MUR, FDA, FOC, under one overarching authority architecture, GTLA. Folders ANA-102–108 carry full Zenodo deposit apparatus (LICENSE, SHA256SUMS/MANIFEST, verify_deposit.py, zenodo_metadata.json, public_export/).
 
-- [ANA-100-CODA](ANA-100-CODA/): The one CODA package (consolidated 2027-01-01 from ANA-100 to ANA-110): one paper with a contents list, one claim ledger, one change log, one Lean package (`lean4/`) and one code folder (`code/`). Covers primitive axiomatics, FOC, MUR, CS, CS-Q, Q, A, OR, FDA and GTLA.
-- [ANA-100-SMPLX](ANA-100-SMPLX/): A second folder numbered 100 — simplex work, not CODA: two subfolders (000_simplex_autop, 001_simplex_cosmos) behind a 560 B README. Number collision with ANA-100-CODA; no paper.md at folder level.
+- [ANA-013-CODA](ANA-013-CODA/): The one CODA package (consolidated 2027-01-01 from ANA-100 to ANA-110): one paper with a contents list, one claim ledger, one change log, one Lean package (`lean4/`) and one code folder (`code/`). Covers primitive axiomatics, FOC, MUR, CS, CS-Q, Q, A, OR, FDA and GTLA.
+- [ANA-100-SMPLX](ANA-100-SMPLX/): A second folder numbered 100 — simplex work, not CODA: two subfolders (000_simplex_autop, 001_simplex_cosmos) behind a 560 B README. Number collision with ANA-013-CODA; no paper.md at folder level.
 
 ## Physics — relativity, finite QM, and quantum-computation limits
 

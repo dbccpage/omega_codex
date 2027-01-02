@@ -34,6 +34,6 @@ Nano's finite checker in `code/finite.py` is lifted from sg0's verifier and shar
 | OmegaEngine.lean | Candidate generation, independent replay and bounded progress. Nano accounts for calls even when they produce no result. |
 | Protocol.lean | Protocol and carrier fixtures plus incomplete extensions. The campaign challenges rules that were hidden in the protocol. |
 | Supplement.lean | Lesson packet identity, replay substitution and bounded sessions. The campaign binds calls to a plan and visible role. |
-| pfp/mergedlean.lean | Research amalgam spanning distinction, observation, transport, fidelity, custody and operads. Its passages and embedded obligations supply attack prompts. |
+| pfp/mergedlean.lean (deleted 2027-01-01; blob `3073db0a` in git history at `9a75d93d`) | Research amalgam spanning distinction, observation, transport, fidelity, custody and operads. Its passages and embedded obligations supply attack prompts. |
 
 The source review does not compile these files. A finite host check establishes an outcome for the submitted payload. Whether that payload captures the model's prose remains a research judgment.

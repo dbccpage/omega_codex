@@ -1,6 +1,6 @@
 # Next AI prompt — foundation pass V (family to be named by the author; see Task 2)
 
-You are continuing a multi-pass audit of one author's research programme. Four passes are complete. Pass I audited the Aleph spine papers (experiments/009 through experiments/014) and the COGOPS papers. Pass II audited the eight CODA papers in their pre-merge packages. Pass III (2026-12-29) re-audited the merged CODA package (`atlas/ANA-100-CODA`, PR #1954, merged) and wrote foundation rows D0–D10. Pass IV (2027-01-01) audited the nine LGGR volumes in the merged package `atlas/ANA-090-LGGR` and wrote foundation rows L1–L9. The durable records are the foundation document and the change register in `experiments/.0_project_anomalon_codename_woland/`. Read both in full before doing anything else; this prompt assumes them and does not repeat their contents except where a standing rule or an open item must be carried verbatim.
+You are continuing a multi-pass audit of one author's research programme. Four passes are complete. Pass I audited the Aleph spine papers (experiments/009 through experiments/014) and the COGOPS papers. Pass II audited the eight CODA papers in their pre-merge packages. Pass III (2026-12-29) re-audited the merged CODA package (`atlas/ANA-013-CODA`, PR #1954, merged) and wrote foundation rows D0–D10. Pass IV (2027-01-01) audited the nine LGGR volumes in the merged package `atlas/ANA-012-LGGR` and wrote foundation rows L1–L9. The durable records are the foundation document and the change register in `experiments/.0_project_anomalon_codename_woland/`. Read both in full before doing anything else; this prompt assumes them and does not repeat their contents except where a standing rule or an open item must be carried verbatim.
 
 **Read this whole prompt before starting. Where it gives you a rule, the rule binds. Where it asks a question, the question is the author's, not yours to answer by assumption.**
 
@@ -34,7 +34,7 @@ You are continuing a multi-pass audit of one author's research programme. Four p
 
 13. **Repository rules.** The repo's `AGENTS.md` binds: work in small reviewable slices; "terms" replaces "admission" in new prose (existing names stay); do not delete repository files or run cleanup sweeps; keep historical evidence and manifests unchanged; check for active builds across chats before starting Cargo or Lake and reuse a matching passing result; at most one heavy local build at a time; keep large dependency downloads outside routine verification — if a build needs one, say so and record what it stopped at rather than looping.
 
-14. **A known rename is pending.** A separate, unapproved pass proposes renaming `atlas/ANA-090-LGGR` → `atlas/ANA-012-LGGR` and `atlas/ANA-100-CODA` → `atlas/ANA-013-CODA`. It had made no edits as of pass IV. If it has landed by pass V, re-point references as part of the census and record the re-pointing in the register; do not treat the rename itself as a pass V task.
+14. **A known rename is pending.** A separate, unapproved pass proposes renaming `atlas/ANA-012-LGGR` → `atlas/ANA-012-LGGR` and `atlas/ANA-013-CODA` → `atlas/ANA-013-CODA`. It had made no edits as of pass IV. If it has landed by pass V, re-point references as part of the census and record the re-pointing in the register; do not treat the rename itself as a pass V task.
 
 ---
 
@@ -50,7 +50,7 @@ You are continuing a multi-pass audit of one author's research programme. Four p
 
 ## 3. Corrections and findings pass IV leaves on the record
 
-- **One source correction:** LGGR Volume II §4.1's owner path, `experiments/ana_000_to_cog_war_asi/…` → `experiments/002_cognitive_warfare_and_asi/lean4/PairwiseGlobalObstruction.lean`, with a dated entry in `atlas/ANA-090-LGGR/paper_change_log.md` (2027-01-01). The change log's historical v1.3.2 entry keeps the old path.
+- **One source correction:** LGGR Volume II §4.1's owner path, `experiments/ana_000_to_cog_war_asi/…` → `experiments/002_cognitive_warfare_and_asi/lean4/PairwiseGlobalObstruction.lean`, with a dated entry in `atlas/ANA-012-LGGR/paper_change_log.md` (2027-01-01). The change log's historical v1.3.2 entry keeps the old path.
 - **The ANA-098 spine-link premise was stale.** The merged package has no relative `../ANA-005-LGGR/` links; Volume IX uses pinned absolute URLs (resolving at `5eb6fab6…`) and working relative links into `fm/lean/Aleph` and `dag/derivations`. Do not re-open this as a defect. The live residue is O-IV-12 (renumbered Aleph paths under the pins).
 - **The merged LGGR package has no deposit structure** — no manifest, no verifier, no PDF/TeX, no `receipts/`. This is a merge-custody finding (O-IV-3…O-IV-6), not a defect in any volume's mathematics, and not a licence to build a deposit (register IV-10, WITHHELD).
 - **CODA's one unchecked range:** ANA-105 calls the LGGR series "ANA-090 through ANA-093"; it runs to ANA-098 (O-IV-1). Undemonstrated as error; uncorrected.
@@ -65,7 +65,7 @@ The rule from passes III and IV stands: an item moves only on evidence that bear
 
 1. **C-1(1)** — deposit identity for ANA-102 through ANA-109. Settling check: a deposit identity the author adopts, checked against the merged deposit's files. (Pass IV context: the merged LGGR package has no deposit structure at all; LGGR sets no precedent.)
 2. **C-1(5)** (= II-2(b)) — custody of ANA-100's seventeen sources; `source_manifest.json` still missing. Settling check: production of the manifest or an authorial custody statement per source.
-3. **C-2(1) sub-item** — the ANA-666 One link in ANA-100 is still broken; ANA-100 now has a change log to record the repair in. Settling check: repair the link, record it in `atlas/ANA-100-CODA/paper_change_log.md`, and verify the target at the pin.
+3. **C-2(1) sub-item** — the ANA-666 One link in ANA-100 is still broken; ANA-100 now has a change log to record the repair in. Settling check: repair the link, record it in `atlas/ANA-013-CODA/paper_change_log.md`, and verify the target at the pin.
 4. **C-5(4)** — version-compatibility map for Q 3.1.1 / CS 1.2 / CS-Q 3.0.1. The merged paper records the versions in one table; compatibility is unchecked. (Pass IV added: LGGR declares no CODA dependency, so LGGR contributes no entries.)
 5. **II-6(b)** — independent analytic replay of ANA-102's Q-T4/T5. Settling check: a replay independent of the paper's own derivation, in exact arithmetic where the claims are finite.
 6. **II-10 D8(d), in part** — a mechanized numerical LP theorem for ANA-108 (FOC) and the general raw-to-repaired bridge. (The build part is repaired; this part is not.)
@@ -82,7 +82,7 @@ The rule from passes III and IV stands: an item moves only on evidence that bear
 
 ## 5. Task 2 — the next family (the author names it; this prompt does not)
 
-Pass IV's atlas census (at `cfd7a26f…`) establishes what exists. Foundation rows already cover: the Aleph spine, ANA-011-COGOPS (as COGOPS), ANA-100-CODA and ANA-090-LGGR. The atlas also holds, without foundation rows: ANA-000-ALEPH, ANA-001-OEOS, ANA-002-MOSCOW, ANA-003-WOLAND, ANA-004-SYMBOLGAME, ANA-005-OPERADS, ANA-006-EIS, ANA-007-PCIV, ANA-008-DDC, ANA-009-PRIME-ALGOS, ANA-010-NORMAL-FORMS, ANA-020-FIN-OBS-CALC, ANA-021-PROJ-OBS, ANA-030-SMPLX, ANA-200-SR-GR, ANA-300-TFQM, ANA-301-QM-FROM-CLASSICAL-ACTION, ANA-302-QM-COMPUTATION, ANA-303-QUIP-SBE-QM-TEXT, ANA-310-MUB6, ANA-311-MAJORANA, ANA-320-FSP, ANA-669-CHALMERS, ANA-670-MARK-TO-COMPUTATION, ANA-999-FRONTIER, and the 000-ANOMALON / 000-APEIRON folders.
+Pass IV's atlas census (at `cfd7a26f…`) establishes what exists. Foundation rows already cover: the Aleph spine, ANA-011-COGOPS (as COGOPS), ANA-013-CODA and ANA-012-LGGR. The atlas also holds, without foundation rows: ANA-000-ALEPH, ANA-001-OEOS, ANA-002-MOSCOW, ANA-003-WOLAND, ANA-004-SYMBOLGAME, ANA-005-OPERADS, ANA-006-EIS, ANA-007-PCIV, ANA-008-DDC, ANA-009-PRIME-ALGOS, ANA-010-NORMAL-FORMS, ANA-020-FIN-OBS-CALC, ANA-021-PROJ-OBS, ANA-030-SMPLX, ANA-200-SR-GR, ANA-300-TFQM, ANA-301-QM-FROM-CLASSICAL-ACTION, ANA-302-QM-COMPUTATION, ANA-303-QUIP-SBE-QM-TEXT, ANA-310-MUB6, ANA-311-MAJORANA, ANA-320-FSP, ANA-669-CHALMERS, ANA-670-MARK-TO-COMPUTATION, ANA-999-FRONTIER, and the 000-ANOMALON / 000-APEIRON folders.
 
 Several orders are defensible, and the choice is the author's:
 

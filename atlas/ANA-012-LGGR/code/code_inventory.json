@@ -1,0 +1,935 @@
+{
+  "folder": "atlas/ANA-012-LGGR",
+  "file_count": 165,
+  "files": [
+    {
+      "file_name": "byte_order_transport.py",
+      "location": "atlas/ANA-012-LGGR/code/python/byte_order_transport.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/byte_order_transport.py",
+      "description": "Exhaustive check on 16-bit integers for Volume III. A producer writes big-endian bytes and a consumer reads them little-endian. The module compares the direct reading with the reading after a byte swap and counts fixed points of each over the whole domain. The swap is treated as a transport between two representations, not a second encoder. Standard library only."
+    },
+    {
+      "file_name": "carrier_kernel_census.py",
+      "location": "atlas/ANA-012-LGGR/code/python/carrier_kernel_census.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/carrier_kernel_census.py",
+      "description": "Finite Boolean checks for Volume I ledger rows I1 to I7. It builds two-stage traces, a joint carrier that forgets part of each stage, and evaluators that read only the carrier. Functions return a trace where a carrier-bounded evaluator misses the target, a negative-defect trace, a strict pass gap, and whether a value factors through carrier classes. section_i_census runs all rows on one collapsing-carrier demo. It evaluates the named instances and does not replay arbitrary carriers."
+    },
+    {
+      "file_name": "code_blind_spots.py",
+      "location": "atlas/ANA-012-LGGR/code/python/code_blind_spots.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/code_blind_spots.py",
+      "description": "Volume V numerical linear algebra for evaluator blind spots. Computes a scale-aware rank cutoff and an SVD nullspace basis, then the blind spot of an interface as the intersection of the kernels of the evaluators that watch it. Also tests whether a defect lies in a blind spot, whether every interface is watched, and whether all blind spots are trivial at the chosen cutoff. Results are floating-point diagnostics, not exact rank certificates. Uses NumPy and code_core."
+    },
+    {
+      "file_name": "code_cli.py",
+      "location": "atlas/ANA-012-LGGR/code/python/code_cli.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/code_cli.py",
+      "description": "Command-line runner for the Volume V demonstrations. Replays the six-site construction from the paper and calls the theorem checks in code_theorems on the three-patch and coupled systems, printing results. Uses NumPy, code_core, code_theorems and code_witnesses."
+    },
+    {
+      "file_name": "code_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/code_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/code_core.py",
+      "description": "Volume V object model: sites with state spaces and norms, directed interfaces with translation maps, assignments, evaluators that measure interface defects through lossy linear maps, evaluator families, and a complete system. Computes interface defects, the global inconsistency (sum of defect norms), evaluator scores and the all-green verdict. Matrices are copied into immutable float64 snapshots, and norms are scaled to avoid underflow and overflow. Base module for the other code_*.py files."
+    },
+    {
+      "file_name": "code_exact_obstruction.py",
+      "location": "atlas/ANA-012-LGGR/code/python/code_exact_obstruction.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/code_exact_obstruction.py",
+      "description": "Exact rational solver for finite cochain obstructions, using fractions.Fraction only. Builds a three-term complex C0 to C1 to C2, checks that the coboundaries compose to zero, classifies a supplied 1-cochain, solves for an exact repair by Gaussian elimination, and hashes the full computation with SHA-256. Rejects floats and booleans as scalars. Ported from two omega_engine solver files into a standalone module."
+    },
+    {
+      "file_name": "code_quotient_solver.py",
+      "location": "atlas/ANA-012-LGGR/code/python/code_quotient_solver.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/code_quotient_solver.py",
+      "description": "Numerical solver for the distance from a cochain to the image of a repair operator under the L1, L2 and L-infinity norms. L1 and L-infinity use SciPy linear programming and L2 uses SVD. Each result carries a primal repair and a dual witness, and verify_certificate rechecks them within tolerance, reporting unresolved cases instead of claiming success. An exact pivot fallback handles nearly dependent columns."
+    },
+    {
+      "file_name": "code_theorems.py",
+      "location": "atlas/ANA-012-LGGR/code/python/code_theorems.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/code_theorems.py",
+      "description": "Volume V regression harness for Theorems 1 to 6 and the repair remark. Checks pointwise passivity, the all-green and blind-spot equivalence, the three-patch false-green example, the failure of any recovery modulus, the sufficient condition, the coupled example showing that condition is not necessary, and recovery constants. These are numerical replays on supplied systems, not proofs. Uses NumPy, code_core, code_blind_spots, code_witnesses and code_quotient_solver."
+    },
+    {
+      "file_name": "code_witnesses.py",
+      "location": "atlas/ANA-012-LGGR/code/python/code_witnesses.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/code_witnesses.py",
+      "description": "Explicit finite systems used by the Volume V theorems: the three-patch system that is all green with nonzero inconsistency, the same system with identity measurements and no blind spots, the coupled two-edge system, and the scalar quotient example whose L1 repair distance is 2. Uses NumPy and code_core."
+    },
+    {
+      "file_name": "deposit_paths.py",
+      "location": "atlas/ANA-012-LGGR/code/python/deposit_paths.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/deposit_paths.py",
+      "description": "File-safety helpers for building and checking a paper deposit. Rejects path escapes, symlinks and case collisions, walks the public files, hashes them with SHA-256 and reads the manifest. Standard library only. In this folder only test_release_verification.py uses it, and that test cannot start because verify_deposit.py is missing."
+    },
+    {
+      "file_name": "epk_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/epk_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/epk_core.py",
+      "description": "Reference implementation for Volume I, evaluated path kernels. Defines states, trajectory segments, composed trajectories, boundary slices and binary verdict triples, then computes the defect (global verdict minus the product of local verdicts), LPR, GPR, NGD, PGD and EGD metrics and their identities. Computes action, proposal-weighted and hybrid kernels with their composition residuals, product-of-experts and mixture-of-experts models, activation density, and warnings for degenerate evaluators. Includes the five-trace phone example (LPR 0.60, GPR 0.20). Uses NumPy. The main production module of the Python set."
+    },
+    {
+      "file_name": "epk_gtla_overlay_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/epk_gtla_overlay_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/epk_gtla_overlay_core.py",
+      "description": "Reference implementation for Volume III. Classifies binary verdict defects, audits finite samples, checks from path data that composites biject with compatible segment pairs, and audits one kernel entry for conditions G1 to G4 while keeping structural failures apart from floating-point status. Also builds evaluators on quotient classes or reports the mixed classes that block them, attaches the six role labels as context only, and checks transport of defects. Refuses overflow, underflow and non-binary verdicts."
+    },
+    {
+      "file_name": "generate_figures.py",
+      "location": "atlas/ANA-012-LGGR/code/python/generate_figures.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/generate_figures.py",
+      "description": "Draws one schematic bar chart, fig1_overview.png, into the paper's public_export folder, labelled as a schematic and not evidence. AUDIT FINDING: this is a generic stub. Tests for Volume I expect generate_all_figures and tests for Volume II expect ensure_export_dir, generate_figure_1 and generate_figure_2; none of them exist here, so four figure tests fail. The volume-specific versions appear to have been lost when the volumes were merged under one filename."
+    },
+    {
+      "file_name": "lggr_iv_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/lggr_iv_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr_iv_core.py",
+      "description": "Exact arithmetic for Volume IV. Works through 3x + 1 = 0 modulo powers of two: each finite stage has a solution, the solutions are compatible, no integer solves every stage, and -1/3 solves it in the 2-adic completion. Classifies repairs as original-carrier or completion-only, finds moving-witness collisions, and gives minimum repair costs. A second part builds finite Heisenberg groups, branching extension ladders, a compatible-lift search and exact rational overlap certificates. Image contraction is not presented as a Mittag-Leffler failure."
+    },
+    {
+      "file_name": "lggr_vi_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/lggr_vi_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr_vi_core.py",
+      "description": "Volume VI finite observation model. ObservationSystem holds a real matrix and gives its Gram operator, kernel and visible subspaces, and distance to the kernel. Other functions check that deterministic postprocessing cannot separate equal observations, estimate the adjoint signal with two-query and sign probes, run power iteration, and break then restore a hidden vector. The exact_* functions repeat the key identities over rationals. Uses NumPy."
+    },
+    {
+      "file_name": "lggr_vii_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/lggr_vii_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr_vii_core.py",
+      "description": "Exact rational checks for Volume VII. Computes observer-fiber error floors and the midpoint predictor, the negative-mass and contextual-fraction formulas for the CHSH and Mermin families, and a 64-entry three-party no-signalling table with contextual fraction 19/64 and minimum negative mass 25/256. Verifies supplied primal and dual certificates for those values and builds a packing from a signed extension. Standard library only."
+    },
+    {
+      "file_name": "lggr_viii_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/lggr_viii_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr_viii_core.py",
+      "description": "Online monitors for Volume VIII: report-fiber collisions, signed drift with endpoint and every-prefix budgets, incremental cycle closure with exact L1 repair on a chain or directed triangle, and stepwise evaluator defects. BenchmarkReplayVerifier recomputes metrics from stored benchmark receipts. AUDIT FINDING: the receipts folder those checks read is not in this paper folder, so four receipt tests fail."
+    },
+    {
+      "file_name": "lgr_replay.py",
+      "location": "atlas/ANA-012-LGGR/code/python/lgr_replay.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/lgr_replay.py",
+      "description": "Exact finite replays for Volume V with fractions.Fraction and no tolerances. Recomputes the three-patch example (inconsistency 6 with all scores zero), its scaling family, the coupled two-edge system, the minimum repair mass 2, and closed forms for repair distances on a diagonal and a skew line. It checks named instances only; the general statements are the Lean proofs. The docstring cites an old Lean filename; the proofs are now in ObserverVisibility.lean and RationalProjections.lean."
+    },
+    {
+      "file_name": "organizational_gluing_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/organizational_gluing_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/organizational_gluing_core.py",
+      "description": "Volume II model of organizational evaluator gluing. Defines boundary cuts, functional units, local validators, boundary owners and the evaluator gluing defect. Checks closure conditions, shows that adding channel defects can leave the valid range, gives a Shapley attribution, and flags aligned or copied validators that hide failures. Includes joint-carrier censuses, a pairwise-but-not-global intersection example, and named Boolean case examples (Pear, Northvolt, Boeing) that illustrate the model and are not evidence about those companies."
+    },
+    {
+      "file_name": "test_archive_prefix.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_archive_prefix.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_archive_prefix.py",
+      "description": "Checks that the Volume IV deposit zip uses the publication id ANA-093-LGGR-IV as its prefix. Fails before and after the reorganization because scripts/build_deposit_zip.py is not in this folder."
+    },
+    {
+      "file_name": "test_blind_spots.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_blind_spots.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_blind_spots.py",
+      "description": "Tests code_blind_spots.py: nullspace bases, watched and unwatched interfaces, coverage and triviality, scale-aware rank, and rejection of bad tolerances and inputs. All pass."
+    },
+    {
+      "file_name": "test_carrier_kernel_census.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_carrier_kernel_census.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_carrier_kernel_census.py",
+      "description": "Tests the I1 to I7 census in carrier_kernel_census.py, including refusals and an evaluator that reads outside its declared packet. All pass."
+    },
+    {
+      "file_name": "test_cli.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_cli.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_cli.py",
+      "description": "Tests the code_cli.py demo and failure path, and parts of a deposit verifier. The whole file fails to import because verify_deposit.py is missing, so the demo tests do not run either."
+    },
+    {
+      "file_name": "test_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_core.py",
+      "description": "Tests the code_core.py objects: norms, sites, interfaces, assignments, evaluators, systems, input validation and immutable matrix snapshots. All pass, with one expected overflow warning."
+    },
+    {
+      "file_name": "test_derived_limits.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_derived_limits.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_derived_limits.py",
+      "description": "Tests the Volume IV group constructions: Heisenberg group laws, the semidirect extension, ladders with a compatible lift, an obstructed branching diagram, and image sizes 512, 32, 4, 1. All pass."
+    },
+    {
+      "file_name": "test_epk_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_epk_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_epk_core.py",
+      "description": "Main test suite for epk_core.py: data structures, defects, the five-trace example, kernel composition under G1 to G4, metric identities, expert models, activation density, detector warnings and earlier counterexamples. Three figure tests fail because generate_figures.py is a stub without the expected functions; the rest pass."
+    },
+    {
+      "file_name": "test_epk_gtla_overlay_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_epk_gtla_overlay_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_epk_gtla_overlay_core.py",
+      "description": "Tests epk_gtla_overlay_core.py and the byte-order transport: all binary triples, sample identities, boundary bijection, G2 and G4 discrepancies, overflow and underflow refusal, quotient descent, and exhaustive small controls. All pass."
+    },
+    {
+      "file_name": "test_epk_v121_regressions.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_epk_v121_regressions.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_epk_v121_regressions.py",
+      "description": "Regression tests for the Volume I version 1.2.1 fixes: residuals independent of proposal mass, residual modes, invalid mode refusal and undeclared segment pairs. All pass."
+    },
+    {
+      "file_name": "test_exact_obstruction.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_exact_obstruction.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_exact_obstruction.py",
+      "description": "Tests the exact cochain solver: scalar and matrix coercion, elimination edge cases, cochain verdicts, nearly dependent repairs and empty dimensions. All pass."
+    },
+    {
+      "file_name": "test_finite_chain_and_overlap.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_finite_chain_and_overlap.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_finite_chain_and_overlap.py",
+      "description": "Two tests for Volume IV: pulling a finite chain back to a compatible thread, and the integer overlap certificate. Both pass."
+    },
+    {
+      "file_name": "test_finite_theorem_witnesses.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_finite_theorem_witnesses.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_finite_theorem_witnesses.py",
+      "description": "Small counterexample tests tied to Volume I ledger rows E3 to E18, each calling epk_core.py or carrier_kernel_census.py. All pass."
+    },
+    {
+      "file_name": "test_invasive_injections.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_invasive_injections.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_invasive_injections.py",
+      "description": "Break-and-recover tests for epk_core.py. Each injects a fault such as a vacuous evaluator, missing boundary pair, non-binary verdict, negative cost or tampered metric, checks that it is caught, then reruns the corrected case. All pass. This suite carries the content of the deleted mutation_audit.md."
+    },
+    {
+      "file_name": "test_lean_claims.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_lean_claims.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_lean_claims.py",
+      "description": "Checks that every LGGR3 name cited in the paper and ledger exists in DescentAndTransport.lean, then builds the module with Lake. A second test checks that old omnibus code is not imported, and passes. The first needs Lake and Mathlib and failed here because Lake is not installed."
+    },
+    {
+      "file_name": "test_lggr_iv_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_lggr_iv_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_lggr_iv_core.py",
+      "description": "Tests the Volume IV arithmetic: finite-stage identities, compatibility, integer failure stages, 2-adic valuation, repair classification, moving witnesses and input guards. All pass."
+    },
+    {
+      "file_name": "test_lggr_vi_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_lggr_vi_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_lggr_vi_core.py",
+      "description": "Tests the Volume VI observation model: kernel decomposition, aggregation rules, probes, power iteration, break and restore, and the exact rational checks. All pass."
+    },
+    {
+      "file_name": "test_lggr_vii_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_lggr_vii_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_lggr_vii_core.py",
+      "description": "unittest suite for Volume VII: observer minimax, CHSH and Mermin families, the three-party table, the packing bound, and rejection of altered certificates. All pass."
+    },
+    {
+      "file_name": "test_lggr_viii_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_lggr_viii_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_lggr_viii_core.py",
+      "description": "unittest suite for Volume VIII monitors. The algorithm tests pass. Four tests fail because the benchmark and replay JSON files under receipts/ are missing from this folder."
+    },
+    {
+      "file_name": "test_lgr_replay.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_lgr_replay.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_lgr_replay.py",
+      "description": "Exact-equality tests for lgr_replay.py covering the three-patch, scaling, coupled, Minkowski repair and repair-mass examples. All pass under pytest with code/python on PYTHONPATH."
+    },
+    {
+      "file_name": "test_organizational_gluing_core.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_organizational_gluing_core.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_organizational_gluing_core.py",
+      "description": "Tests organizational_gluing_core.py: boundary cuts, owners, defects, closure conditions, Shapley attribution, weak sufficiency, detector adequacy, case examples and finite censuses. One figure test fails because generate_figures.py lacks the Volume II functions; the rest pass."
+    },
+    {
+      "file_name": "test_quotient_solver.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_quotient_solver.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_quotient_solver.py",
+      "description": "Tests the quotient distance solver: known distances in all three norms, tampered certificates, basis changes, near-dependent columns, tolerance handling, underflow and overflow. All pass, with one expected overflow warning."
+    },
+    {
+      "file_name": "test_rational_duality.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_rational_duality.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_rational_duality.py",
+      "description": "Tests the Volume IV rational overlap certificate: group algebra operations, zero defect when branch sets meet, a positive bound when they do not, and bad branch sets. All pass."
+    },
+    {
+      "file_name": "test_release_contract.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_release_contract.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_release_contract.py",
+      "description": "Release checks for manifests, coverage floors, metadata and the deposit zip. Cannot import because verify_deposit.py is missing, so no test in it runs. It also reads the deleted docs/descriptions.md, so it needs revision or removal if the release tooling returns."
+    },
+    {
+      "file_name": "test_release_contracts.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_release_contracts.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_release_contracts.py",
+      "description": "Volume III release checks for claims, identity, provenance and twelve paired mutations. Cannot import because verify_deposit.py is missing. It also reads the deleted docs/claim_ir.yaml and docs/claim_code_map.yaml; before deletion its expected claim count already did not match the Volume I files in docs."
+    },
+    {
+      "file_name": "test_release_verification.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_release_verification.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_release_verification.py",
+      "description": "Tests a deposit verifier: test routing, Lean version pinning, metadata drift, rebuild dates and payload tampering. Stops at import because verify_deposit.py is missing, so no test in it runs."
+    },
+    {
+      "file_name": "test_theorems.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_theorems.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_theorems.py",
+      "description": "Tests the code_theorems.py checks for Theorems 1 to 6, the repair remark, recovery constants and norm conversions. All pass."
+    },
+    {
+      "file_name": "test_witnesses.py",
+      "location": "atlas/ANA-012-LGGR/code/python/tests/test_witnesses.py",
+      "previous_location": "atlas/ANA-012-LGGR/code/tests/test_witnesses.py",
+      "description": "Tests the explicit systems in code_witnesses.py: three-patch, trivial-kernel, coupled and scalar quotient. All pass."
+    },
+    {
+      "file_name": "Cargo.toml",
+      "location": "atlas/ANA-012-LGGR/code/rust/Cargo.toml",
+      "description": "Manifest for the older flat crate local_green_global_red_lggr. Cargo cannot load it: it inherits version and license from a workspace root that is not here, its path dependencies (kernel, policy, holonomy and others) are absent, and its ten test targets point to files that are not here."
+    },
+    {
+      "file_name": "adequacy.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/adequacy.rs",
+      "description": "Classifies whether an evaluator detector can be trusted on a finite corpus. Detects undeclared, constant or degenerate detectors, counts failure partitions, checks carrier closure, and tests numerical capacity evidence. No verdict says 'adequate'; green stays weaker than a certificate. The largest Rust file. Near-duplicate of lggr/evaluation/adequacy.rs (token similarity 0.85)."
+    },
+    {
+      "file_name": "bound_measurement.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/bound_measurement.rs",
+      "description": "BoundEpkMeasurement keeps one corpus together with its metrics, ledger, adequacy verdict and digest, so evidence from one corpus cannot be paired with a defect from another. Private fields and digest checks enforce this. Near-duplicate of lggr/evaluation/bound_measurement.rs (token similarity 0.96)."
+    },
+    {
+      "file_name": "chord_square_census.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/chord_square_census.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/chord_square_census.rs",
+      "description": "Standalone Volume IX program, standard library only. For a square with a chord it enumerates vertex labelings and finds the fewest edge flips that repair each of 32 edge labelings under each of 32 allowed-edge masks. With --rows it prints 1,024 rows for comparison with CheckChordSquare.lean. Compiles without warnings; after the move its rows matched the Lean output byte for byte."
+    },
+    {
+      "file_name": "descent.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/descent.rs",
+      "description": "Checks whether a report determines a query on a finite JSON table, returning either a decoder or a colliding pair of rows. Keeps typed values distinct, so true and 1 differ. A different implementation from lggr/descent.rs. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "finite_cases.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/finite_cases.rs",
+      "description": "Two-point refinement floors: the largest target spread in an observation fiber before and after refining the report. A small extract of lggr/finite_cases.rs. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "finite_geometry.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/finite_geometry.rs",
+      "description": "Checks that two rational matrices form a chain complex (their product is zero) and rejects ragged or mismatched shapes. Much smaller than lggr/finite_geometry.rs, which also has soundness, Hodge and Gram checks. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "history.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/history.rs",
+      "description": "Signed and unsigned step reports and the every-prefix displacement check for integer histories. A small counterpart to lggr/history.rs, which also audits full witness documents. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "ledger.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/ledger.rs",
+      "description": "Wraps evaluated-path metrics in a residual ledger that always reports no authority and maps to a refusal, whatever its values. Can register a stabilized residual family. Near-duplicate of lggr/evaluation/ledger.rs (token similarity 0.91)."
+    },
+    {
+      "file_name": "Cargo.toml",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/Cargo.toml",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/Cargo.toml",
+      "description": "Manifest for lggr_derivations: one library, four binaries and thirteen tests. Its test paths now point to code/rust/tests. Declares its own workspace, because the flat crate above it cannot be loaded. The crate does not build here because its path dependencies (number_theory, functional, linear_algebra and those of the evaluation crate) are absent at the relative paths it uses."
+    },
+    {
+      "file_name": "bell.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/bell.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/bell.rs",
+      "description": "Exhaustive checks of the CHSH local bound and PR box value, odd parity cycles, and the Mermin-Peres square. Plain integer enumeration with no quantum simulation."
+    },
+    {
+      "file_name": "lean_census.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/bin/lean_census.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/bin/lean_census.rs",
+      "description": "Command-line tool that generates Lean axiom and statement queries for theorems cited in the derivation DAG, then checks the output against the allowed axioms and pinned statements."
+    },
+    {
+      "file_name": "lggr_derive.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/bin/lggr_derive.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/bin/lggr_derive.rs",
+      "description": "Command-line tool that re-derives verdicts for the layer fixtures and prints one JSON object."
+    },
+    {
+      "file_name": "practitioner.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/bin/practitioner.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/bin/practitioner.rs",
+      "description": "Runs the four examples in practitioner.rs and prints the results."
+    },
+    {
+      "file_name": "volume_i_audit.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/bin/volume_i_audit.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/bin/volume_i_audit.rs",
+      "description": "Replays pinned Volume I Lean proofs in a separate scratch directory and records types, axioms and hashes. Never overwrites an existing replay artifact. Its repository-root path is relative to the old layout, so it needs correction before use."
+    },
+    {
+      "file_name": "canon.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/canon.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/canon.rs",
+      "description": "Writes canonical JSON (sorted keys, no spaces, ASCII) and its SHA-256 digest so recorded policy digests can be replayed."
+    },
+    {
+      "file_name": "chain.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/chain.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/chain.rs",
+      "description": "Verifies hash-chained JSON event logs and returns the first broken record. Also parses JSON lines."
+    },
+    {
+      "file_name": "descent.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/descent.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/descent.rs",
+      "description": "For a finite table of states, returns either a decoder from report to query or a colliding pair. Also gives the Boolean evaluator defect and its name."
+    },
+    {
+      "file_name": "Cargo.toml",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/Cargo.toml",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/Cargo.toml",
+      "description": "Manifest for the lggr_evaluation crate. The lggr_allocation test now has an explicit path in code/rust/tests. Does not build here because the engine crates it names are absent."
+    },
+    {
+      "file_name": "adequacy.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/adequacy.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/adequacy.rs",
+      "description": "Classifies whether a detector can be trusted on a finite corpus, rejecting undeclared, constant and degenerate detectors. No verdict says 'adequate'. Newer-crate counterpart of code/rust/adequacy.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "bound_measurement.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/bound_measurement.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/bound_measurement.rs",
+      "description": "Keeps one corpus with its metrics, ledger, adequacy verdict and digest so evidence from different corpora cannot be mixed. Newer-crate counterpart of code/rust/bound_measurement.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "build.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/build.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/build.rs",
+      "description": "Build script that calls the repository's contract-governance check. Its governance crate is absent at the expected path."
+    },
+    {
+      "file_name": "ledger.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/ledger.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/ledger.rs",
+      "description": "Residual ledger that reports path-kernel metrics with no authority and always maps to a refusal. Newer-crate counterpart of code/rust/ledger.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "lggr_engine.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/lggr_engine.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/lggr_engine.rs",
+      "description": "Exact rational engine for path composition, defects, pass-rate metrics and residual kernel error. Newer-crate counterpart of code/rust/lggr_engine.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "lggr_iv.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/lggr_iv.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/lggr_iv.rs",
+      "description": "Volume IV finite tower check separating a compatible thread from an original source witness. Newer-crate counterpart of code/rust/lggr_iv.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "lggr_overlay.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/lggr_overlay.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/lggr_overlay.rs",
+      "description": "Volume II organizational gates and the Volume III role overlay, with a counterexample to weak-gate sufficiency. Newer-crate counterpart of code/rust/lggr_overlay.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "lggr_v.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/lggr_v.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/lggr_v.rs",
+      "description": "Volume V exact rank test for observer soundness, with a witness vector when a realizable defect is invisible. Newer-crate counterpart of code/rust/lggr_v.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "lggr_vi.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/lggr_vi.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/lggr_vi.rs",
+      "description": "Volume VI exact rank checks for postprocessing, Gram matrices and target-query recovery. Newer-crate counterpart of code/rust/lggr_vi.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "lib.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/lib.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/lib.rs",
+      "description": "Root of lggr_evaluation, the newer packaging of the path-kernel evaluator. Declares the evaluation modules and keeps old module paths through re-exports."
+    },
+    {
+      "file_name": "matrix_path_kernel.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/matrix_path_kernel.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/matrix_path_kernel.rs",
+      "description": "Exact 2 by 2 matrix path products showing local green with a red cycle, using the shared holonomy and homology crates. Newer-crate counterpart of code/rust/matrix_path_kernel.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "prime_seam.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/prime_seam.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/prime_seam.rs",
+      "description": "Trait-based connection from path-kernel observations to Prime intake, descent and continuation. Newer-crate counterpart of code/rust/prime_seam.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "mod.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/residual_families/mod.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/residual_families/mod.rs",
+      "description": "Module root and merge check for the residual-class registry. Newer-crate counterpart of code/rust/residual_families/mod.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "record.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/residual_families/record.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/residual_families/record.rs",
+      "description": "Local class ids and records, plus a ledger of class hits. Newer-crate counterpart of code/rust/residual_families/record.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "recurrence.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/residual_families/recurrence.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/residual_families/recurrence.rs",
+      "description": "Counts registry keys hit once and more than once. Newer-crate counterpart of code/rust/residual_families/recurrence.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "registry.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/residual_families/registry.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/residual_families/registry.rs",
+      "description": "In-memory table from shape signatures to residual classes. Newer-crate counterpart of code/rust/residual_families/registry.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "signature.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/residual_families/signature.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/residual_families/signature.rs",
+      "description": "BLAKE3 key built from cochain and quotient shapes, without raw payloads. Newer-crate counterpart of code/rust/residual_families/signature.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "wire.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/residual_families/wire.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/residual_families/wire.rs",
+      "description": "Derives class ids from Phi1 and Gamma2 results and resolves them in the registry. Newer-crate counterpart of code/rust/residual_families/wire.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "verdict.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/verdict.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/verdict.rs",
+      "description": "Asymmetric verdict rule: red is a sound detection and green is never a certificate. Newer-crate counterpart of code/rust/verdict.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "verified_continuation_context_v2.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/verified_continuation_context_v2.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/verified_continuation_context_v2.rs",
+      "description": "Root evidence object for continuing a run, created only after admission, replay and refusal checks. Newer-crate counterpart of code/rust/verified_continuation_context_v2.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "verified_continuation_context_v2_refusal_store.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/verified_continuation_context_v2_refusal_store.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/verified_continuation_context_v2_refusal_store.rs",
+      "description": "Append-only disk store of refusals, with a pin that detects truncation. Newer-crate counterpart of code/rust/verified_continuation_context_v2_refusal_store.rs; it imports the engine_* crates instead of the older crate names."
+    },
+    {
+      "file_name": "witnesses.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/evaluation/witnesses.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/witnesses.rs",
+      "description": "Replays budget traces and reports endpoint status. Identical to code/rust/witnesses.rs apart from whitespace and line endings."
+    },
+    {
+      "file_name": "finite_cases.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/finite_cases.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/finite_cases.rs",
+      "description": "Small claim examples kept from retired teaching and merge-guard code: handoff rows, defect panels, prefix budgets, threshold excursions, host selection and refinement floors, tied to claim ids."
+    },
+    {
+      "file_name": "finite_geometry.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/finite_geometry.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/finite_geometry.rs",
+      "description": "Exact rational nullspaces, realizable-defect soundness, Hodge decomposition and Gram energies. Extends finite checks, not the scope of the Lean proofs."
+    },
+    {
+      "file_name": "graph_repair.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/graph_repair.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/graph_repair.rs",
+      "description": "Finds an exact weighted L1 repair on a graph by iterative descent with a flow-based dual search, and returns it only after checking primal and dual values. The number of steps is capped, and hitting the cap is an error, not an answer."
+    },
+    {
+      "file_name": "history.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/history.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/history.rs",
+      "description": "Telescoping, local, endpoint and every-prefix budget checks, signed and unsigned reports, and a full audit of a supplied witness document with prioritized findings."
+    },
+    {
+      "file_name": "lib.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/lib.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/lib.rs",
+      "description": "Root of the lggr_derivations crate, the exact kernels that re-derive ledger claims. Declares the modules, re-exports the evaluation crate, and parses exact rationals from JSON while rejecting floats and booleans."
+    },
+    {
+      "file_name": "linear.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/linear.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/linear.rs",
+      "description": "Exact rational matrix operations, rank and solving, weighted L1 certificate checking, and 1-cochain classification. Most other modules in this crate use it."
+    },
+    {
+      "file_name": "minimax.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/minimax.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/minimax.rs",
+      "description": "Computes the error floor for a predictor that sees only an observation: half the target spread on each fiber, kept doubled so it stays in integers. The midpoint attains it."
+    },
+    {
+      "file_name": "practitioner.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/practitioner.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/practitioner.rs",
+      "description": "Four worked examples replacing old Python cookbooks: online fiber monitoring, a streaming budget audit, a cycle repair and a runtime guard."
+    },
+    {
+      "file_name": "cochains.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/cochains.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/cochains.rs",
+      "description": "Integer formulas for triangle repair cost, chord circulation, open-chain residuals and two-point fiber costs."
+    },
+    {
+      "file_name": "completion.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/completion.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/completion.rs",
+      "description": "Finite-stage formula for the 3x + 1 example with divisibility checks. Not a 2-adic completion."
+    },
+    {
+      "file_name": "finite.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/finite.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/finite.rs",
+      "description": "Assorted integer checks: two-player Shapley values, a quorum example, the phone totals, the finite-stage formula, L1 costs and a small automaton."
+    },
+    {
+      "file_name": "histories.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/histories.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/histories.rs",
+      "description": "Overflow-aware telescoping and step reports, prefix and endpoint bounds, and a splice that breaks a budget."
+    },
+    {
+      "file_name": "holonomy.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/holonomy.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/holonomy.rs",
+      "description": "Integer coboundary and closed-walk sums with tolerance checks. Does not settle a rational-valued claim."
+    },
+    {
+      "file_name": "host.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/host.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/host.rs",
+      "description": "Finite hypothesis elimination: accept only if every surviving hypothesis passes, reject only if every one fails, defer on a mix, and report a model mismatch if none survive. Also selects affordable checks by cost."
+    },
+    {
+      "file_name": "mod.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/mod.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/mod.rs",
+      "description": "Declares the seven batch 01 modules."
+    },
+    {
+      "file_name": "reports.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/batch01/reports.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/batch01/reports.rs",
+      "description": "Boolean defect functions and phone-sample totals as integers."
+    },
+    {
+      "file_name": "mod.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/recovery/mod.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/recovery/mod.rs",
+      "description": "Module root for the recovery batch of exact integer checks."
+    },
+    {
+      "file_name": "repo.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/repo.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/repo.rs",
+      "description": "Maps original LGGR repository paths to their Omega Codex locations and back. AUDIT FINDING: it finds the checkout root three levels above the crate and maps tests to code/rust/tests/lggr, which matched a layout at the repository root. In this folder those paths do not resolve, before or after this move."
+    },
+    {
+      "file_name": "selectors.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/selectors.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/selectors.rs",
+      "description": "One-line re-export of the hypothesis space and decision types from recovery/batch01/host.rs."
+    },
+    {
+      "file_name": "stopped_tree.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/stopped_tree.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/stopped_tree.rs",
+      "description": "Computes exact expectations on a finite stopped tree to compare conservation with loss. Does not widen the cited Lean theorem."
+    },
+    {
+      "file_name": "streaming.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/streaming.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/streaming.rs",
+      "description": "Online monitors for report-fiber collisions, prefix budget excursions and incremental cycle closure with an exact weighted L1 certificate."
+    },
+    {
+      "file_name": "transport.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/transport.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/transport.rs",
+      "description": "Checks commuting squares of finite rational maps and, when a left inverse is supplied, whether failure to repair reflects back to the source. Bad shapes are reported as invalid, never as evidence."
+    },
+    {
+      "file_name": "volume_i.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr/volume_i.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/volume_i.rs",
+      "description": "Independent finite oracle for Volume I Boolean and count claims. Encodes verdict triples, enumerates samples and writes a CSV for comparison with Lean."
+    },
+    {
+      "file_name": "lggr_engine.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr_engine.rs",
+      "description": "Exact rational path-kernel engine for Volumes I to III: traces, boundary slices, formal weights, kernel composition, defects, pass-rate metrics and residual kernel error. No floating point or numerical exponentials. Near-duplicate of lggr/evaluation/lggr_engine.rs (token similarity 0.94)."
+    },
+    {
+      "file_name": "lggr_iv.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr_iv.rs",
+      "description": "Volume IV finite inverse tower. Validates stage maps and separates a compatible thread in the tower from one that lifts to an original source element. Near-duplicate of lggr/evaluation/lggr_iv.rs (token similarity 0.98)."
+    },
+    {
+      "file_name": "lggr_l1.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr_l1.rs",
+      "description": "Verifies a supplied weighted L1 primal and dual certificate with the exact matrix kernel. Does not search for a solution and requires nonempty matrices and positive weights. AUDIT FINDING: lib.rs does not declare this module, so nothing compiles or uses it. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "lggr_overlay.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr_overlay.rs",
+      "description": "Volume II organizational gates and Volume III role overlay. Records that the weak representation gate does not force factorization, checks boundary ownership, and lists six role labels, all with no authority. Near-duplicate of lggr/evaluation/lggr_overlay.rs (token similarity 0.91)."
+    },
+    {
+      "file_name": "lggr_v.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr_v.rs",
+      "description": "Volume V soundness check: exact rank comparison of QD and D decides whether a nonzero realizable defect is invisible to the observer, with a witness when unsound. Enforces a matrix size budget. Near-duplicate of lggr/evaluation/lggr_v.rs (token similarity 0.69). The two differ substantially, so compare them before removing either."
+    },
+    {
+      "file_name": "lggr_vi.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lggr_vi.rs",
+      "description": "Volume VI exact rank checks: postprocessing cannot raise rank, the Gram matrix has the rank of Q, and recovering a target query is separate from recovering the full state. Near-duplicate of lggr/evaluation/lggr_vi.rs (token similarity 0.98)."
+    },
+    {
+      "file_name": "lib.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/lib.rs",
+      "description": "Root of the flat crate. Declares the kernel, ledger, adequacy, overlay, Volume IV to VI and continuation modules, keeps old module paths through re-exports, and adds a bounded-capacity record check. lggr_l1.rs is not declared, so it is never compiled. Near-duplicate of lggr/evaluation/lib.rs (token similarity 0.68)."
+    },
+    {
+      "file_name": "linear.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/linear.rs",
+      "description": "Checks supplied weighted L1 primal and dual certificates and classifies a 1-cochain as non-closed, exact or closed but not exact, over rationals. A different implementation from lggr/linear.rs. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "matrix_path_kernel.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/matrix_path_kernel.rs",
+      "description": "Exact 2 by 2 rational matrix products along graph paths. Shows locally green edges with a globally red cycle and measures deviation from identity and overlap defects. Near-duplicate of lggr/evaluation/matrix_path_kernel.rs (token similarity 0.76)."
+    },
+    {
+      "file_name": "prime_seam.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/prime_seam.rs",
+      "description": "Connects path-kernel observations to the Prime algorithm intake, descent and continuation interfaces through traits, avoiding a dependency cycle. Projects detector adequacy into continuation decisions. Near-duplicate of lggr/evaluation/prime_seam.rs (token similarity 0.94)."
+    },
+    {
+      "file_name": "mod.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/residual_families/mod.rs",
+      "description": "Module root for the residual-class registry. Declares the submodules and the family merge check. A diagnostic lookup only. Near-duplicate of lggr/evaluation/residual_families/mod.rs (token similarity 0.94)."
+    },
+    {
+      "file_name": "record.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/residual_families/record.rs",
+      "description": "Local class id types and the residual class record they form. Ids carry no authority. Near-duplicate of lggr/evaluation/residual_families/record.rs (token similarity 0.94). The other copy adds a hit ledger."
+    },
+    {
+      "file_name": "recurrence.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/residual_families/recurrence.rs",
+      "description": "Counts registry shape keys seen at least twice and splits them from keys seen once, with overflow checks. Near-duplicate of lggr/evaluation/residual_families/recurrence.rs (token similarity 0.9)."
+    },
+    {
+      "file_name": "registry.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/residual_families/registry.rs",
+      "description": "In-memory table from shape signature to residual class record, with lookup, consult and record operations and explicit write outcomes. Near-duplicate of lggr/evaluation/residual_families/registry.rs (token similarity 0.79)."
+    },
+    {
+      "file_name": "signature.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/residual_families/signature.rs",
+      "description": "Builds a BLAKE3 key from cochain dimensions, matrix shapes, coefficient domain and quotient class. Raw payload data is left out of the key. Near-duplicate of lggr/evaluation/residual_families/signature.rs (token similarity 0.94)."
+    },
+    {
+      "file_name": "wire.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/residual_families/wire.rs",
+      "description": "Derives local class ids from Phi1 and Gamma2 results, hashing only shape-bearing values, and resolves them against the registry. Near-duplicate of lggr/evaluation/residual_families/wire.rs (token similarity 0.91)."
+    },
+    {
+      "file_name": "streaming.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/streaming.rs",
+      "description": "Online monitors for report fibers, prefix budgets, one cochain cycle, event replay order and threshold votes. The last two are not in lggr/streaming.rs, so this file has unique code. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "archive_review.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/archive_review.rs",
+      "description": "Checks that archived papers keep their bytes and paths, that each source assertion is indexed once, and that comparisons cite pinned evidence. Preservation test, not a replay of the mathematics."
+    },
+    {
+      "file_name": "boundary.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/boundary.rs",
+      "description": "Checks that malformed dimensions, wrong lengths and non-injective maps are rejected instead of truncated."
+    },
+    {
+      "file_name": "dag.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/dag.rs",
+      "description": "Checks the derivation DAG: unique ids, resolved edges, no cycles, evidence for each status, existing Lean theorems and Rust tests, and agreement with the ledger."
+    },
+    {
+      "file_name": "derivations.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/derivations.rs",
+      "description": "One test for each Rust-checked claim, C01 to C34, named so the DAG and ledger can cite it. The main claim test for lggr_derivations."
+    },
+    {
+      "file_name": "evidence_relocation.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/evidence_relocation.rs",
+      "description": "Checks that relocated receipts kept their bytes and that the DAG still points to them."
+    },
+    {
+      "file_name": "examples.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/examples.rs",
+      "description": "Re-derives verdicts for layer fixtures, recorded receipts and cookbook examples, and verifies workflow event chains."
+    },
+    {
+      "file_name": "finite_cases.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/finite_cases.rs",
+      "description": "Tests the retained cases in lggr/finite_cases.rs and their DAG and ledger bindings."
+    },
+    {
+      "file_name": "lggr_allocation.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/lggr_allocation.rs",
+      "previous_location": "atlas/ANA-012-LGGR/code/lggr/evaluation/tests/lggr_allocation.rs",
+      "description": "Tests lggr_evaluation with a counting allocator to confirm that oversized matrices are refused before large memory is allocated. Moved from the evaluation crate's own tests folder."
+    },
+    {
+      "file_name": "python_retirement.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/python_retirement.rs",
+      "description": "Compares Rust graph repair, Hodge, blind-spot and Gram results with recorded Python output and checks certificates independently. Its include_str path to the oracle does not resolve from this folder."
+    },
+    {
+      "file_name": "retained_boundaries.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/retained_boundaries.rs",
+      "description": "Edge cases kept from the retired Python suite: typed equality, L1 certificates, elimination, parallel edges and self-loops."
+    },
+    {
+      "file_name": "rounding_witness.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/rounding_witness.rs",
+      "description": "Exact checks for an unproved rounding proposal on 300 seeded trees and 50 negative controls. Its include_str path to the fixtures does not resolve from this folder."
+    },
+    {
+      "file_name": "stopped_tree.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/stopped_tree.rs",
+      "description": "Compares stopped-tree expectations with enumeration of all four paths and separates applicability, conservation and loss."
+    },
+    {
+      "file_name": "volume_i.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/volume_i.rs",
+      "description": "Exhaustive finite checks of Volume I: normal forms, count identities, five-trace rates, cancellation, class counts and carrier mixing."
+    },
+    {
+      "file_name": "volume_i_review.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/tests/volume_i_review.rs",
+      "description": "Checks that Volume I claims, Lean declarations, axioms and replay receipts match their pinned inputs, and that the migration record keeps publication closed."
+    },
+    {
+      "file_name": "transport.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/transport.rs",
+      "description": "Checks commuting squares and chain retractions for finite rational maps and returns a certificate or shape error. A different implementation from lggr/transport.rs. Older flat-crate version; it cannot be built here because the crate manifest needs a workspace root and sibling crates that are not in this folder."
+    },
+    {
+      "file_name": "verdict.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/verdict.rs",
+      "description": "Enforces the asymmetric reading of a defect: a negative defect is a sound detection, while zero defect is never a certificate. Collects the reasons that a green verdict is unsound. Near-duplicate of lggr/evaluation/verdict.rs (token similarity 0.99)."
+    },
+    {
+      "file_name": "verified_continuation_context_v2.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/verified_continuation_context_v2.rs",
+      "description": "Single root evidence object for deciding whether a run may continue. Raw packets can be forged; only verification through admission, replay and refusal-store interfaces creates the checked context. Replaces a version 1 marked unsound. Near-duplicate of lggr/evaluation/verified_continuation_context_v2.rs (token similarity 0.9)."
+    },
+    {
+      "file_name": "verified_continuation_context_v2_refusal_store.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/verified_continuation_context_v2_refusal_store.rs",
+      "description": "Append-only file store of prior refusals, rebuilt from disk on open. A saved pin with count and head hash detects tail truncation; opening without a pin cannot. Near-duplicate of lggr/evaluation/verified_continuation_context_v2_refusal_store.rs (token similarity 0.995)."
+    },
+    {
+      "file_name": "witnesses.rs",
+      "location": "atlas/ANA-012-LGGR/code/rust/witnesses.rs",
+      "description": "Audits supplied budget traces: replays each step and the endpoint and reports whether the endpoint stays within a finite budget. Identical to lggr/evaluation/witnesses.rs apart from whitespace and line endings, so one copy can go once a crate is chosen."
+    },
+    {
+      "file_name": "Audit.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/Audit.lean",
+      "description": "Imports the corpus, prints axioms for selected results, then checks every theorem under LGGR against propext, Quot.sound and Classical.choice. Fails if the package declares an axiom. Replaces the deleted static lean_axioms.txt. It does not import CheckChordSquare."
+    },
+    {
+      "file_name": "CheckChordSquare.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/CheckChordSquare.lean",
+      "previous_location": "atlas/ANA-012-LGGR/lean4/CheckChordSquare.lean",
+      "description": "Executable Volume IX check. Enumerates edge edits on the chord-square using the two face parities and prints the minimum cost for 32 labelings and 32 masks. Moved from lean4/. The LGGR.+ glob now includes it in the library build. It compiled with Lean 4.35.0 and matched the Rust census on all 1,024 rows."
+    },
+    {
+      "file_name": "ChordSquare.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/ChordSquare.lean",
+      "description": "Volume IX proofs on a square with a shared chord: separate repairs can fail together, a repair can pass through a broken face, equal minimum cost can use different edits, and a cheapest read attains the priced worst-case bound. Six theorems."
+    },
+    {
+      "file_name": "Contingency.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/Contingency.lean",
+      "description": "Volume I two-by-two count tables. Proves sharp bounds for negative defects and total disagreement from fixed pass counts, with parity and the 100, 80, 80 example. Seven theorems."
+    },
+    {
+      "file_name": "DescentAndTransport.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/DescentAndTransport.lean",
+      "description": "Volume III proofs: signed defects, cancellation, integer kernel reindexing, evaluator descent to quotients, transport between reports, radix encodings and byte-order counts. Namespace LGGR3, 41 theorems."
+    },
+    {
+      "file_name": "EvaluatedPathKernels.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/EvaluatedPathKernels.lean",
+      "description": "Main Volume I development: quotient constructions, finite integer path sums, defect counts, dashboard limits, carrier collisions, detector guards and activation examples. Works with integers, not real exponentials. The largest Lean file, with 236 theorems."
+    },
+    {
+      "file_name": "FiberBounds.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/FiberBounds.lean",
+      "description": "Volume VII proofs: collision and factorization, telescoping, triangle L1 duality, retraction, two-point minimax and integer radius, plus contextual-fraction arithmetic on supplied values. Namespace LggrVII, 18 theorems."
+    },
+    {
+      "file_name": "FiniteStages.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/FiniteStages.lean",
+      "description": "Volume IV proofs: finite descent and collision, the 3x + 1 congruences and absence of an integer solution, repair cost, reflection, finite-chain threads and overlap duality. Namespace LggrIV, 21 theorems."
+    },
+    {
+      "file_name": "GramProbes.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/GramProbes.lean",
+      "description": "Volume VI proofs over finite rational matrices: postprocessing, equal kernels of Q and its Gram matrix, exact centered probes and sign-cube averaging. Namespace LGGRVI, 49 theorems."
+    },
+    {
+      "file_name": "JointCarriers.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/JointCarriers.lean",
+      "description": "Volume II proofs: organizational verdicts, product recovery, joint-report quotients, mixed fibers, copied validators and a pairwise-but-not-global repair example. 51 theorems."
+    },
+    {
+      "file_name": "MathlibBridge.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/MathlibBridge.lean",
+      "description": "Connects LGGR definitions to Mathlib kernels, sums, matrix products and Gram matrices, and proves a weighted L1 lower bound. Nine theorems."
+    },
+    {
+      "file_name": "NumberedClaims.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/NumberedClaims.lean",
+      "description": "Volume I entry points named by ledger id, such as B1 and E9, each restating a result from EvaluatedPathKernels. 43 theorems."
+    },
+    {
+      "file_name": "ObserverVisibility.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/ObserverVisibility.lean",
+      "description": "Volume V proofs: observer kernels, all-green criteria, three-patch and coupled examples, recovery failure, norm comparisons, nonlinear bounds, cycle and holonomy blind spots, and redundancy. 89 theorems."
+    },
+    {
+      "file_name": "PhoneFixtures.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/PhoneFixtures.lean",
+      "description": "Two five-record phone samples from Volumes I and III and a proof that their totals agree."
+    },
+    {
+      "file_name": "RationalProjections.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/RationalProjections.lean",
+      "description": "Volume V rational repair calculations for diagonal and skew lines in L1, squared L2 and L-infinity, including where each minimum is attained. Namespace MinkowskiRepair, 63 theorems."
+    },
+    {
+      "file_name": "Report.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/Report.lean",
+      "description": "Shared definitions of report collision, decoders and signed Boolean defect, with proofs that a collision blocks a decoder and that a joint repair pulls back. Two theorems."
+    },
+    {
+      "file_name": "ResidualQuotient.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/ResidualQuotient.lean",
+      "description": "Shared quotient by a declared zero relation on a residual operation, with equivalence and class equality. Five theorems."
+    },
+    {
+      "file_name": "Streaming.lean",
+      "location": "atlas/ANA-012-LGGR/lean4/LGGR/Streaming.lean",
+      "description": "Volume VIII proofs: collision and prefix violations persist, streaming telescopes, chain and cycle obstruction, boundary gluing, transport, observer floors and multi-stage composition. Namespace LggrVIII, 32 theorems."
+    },
+    {
+      "file_name": "lakefile.toml",
+      "location": "atlas/ANA-012-LGGR/lean4/lakefile.toml",
+      "description": "Lake configuration for the standalone LGGR library. Pins Mathlib v4.35.0 and builds every module below LGGR/."
+    }
+  ]
+}

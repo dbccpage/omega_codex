@@ -2656,7 +2656,7 @@ remain the publication owners.
 | `coda_component_packages/a/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/a/paper_change_log.md.txt) |
 | `coda_component_packages/a/paper_claim_ledger.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/a/paper_claim_ledger.md.txt) |
 | `coda_component_packages/coda/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/coda/paper_change_log.md.txt) |
-| `coda_component_packages/coda/paper_claim_ledger.md` | [Retained text](../../../ANA-100-CODA/paper_claim_ledger.md) |
+| `coda_component_packages/coda/paper_claim_ledger.md` | [Retained text](../../../ANA-013-CODA/paper_claim_ledger.md) |
 | `coda_component_packages/coda_gtla/paper_change_log.md` | [Retained text](../../../ANA-109-CODA-GTLA/paper_change_log.md) |
 | `coda_component_packages/coda_gtla/paper_claim_ledger.md` | [Retained text](../../../ANA-109-CODA-GTLA/paper_claim_ledger.md) |
 | `coda_component_packages/coda_gtla/coda_gtla_monograph.md` | [Retained text](../../../ANA-109-CODA-GTLA/coda_gtla_monograph.md) |

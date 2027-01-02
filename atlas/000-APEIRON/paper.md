@@ -189,7 +189,7 @@ Each hypothesis gets three passes. The researcher builds the strongest version, 
 - "No global section when comparisons are performable only in contexts": **ESTABLISHED** (Abramsky–Brandenburger; Aleph's Boolean instance).
 - "Minimum length does not uniquely identify a translation": **PROVED** (R7). This shows the set of minimizers has at least two elements. It does not show that the set is empty, or that no translation is optimal across several demands.
 - Whether a canonical encoding, generative language or universally optimal representation exists, even where the common quotient does: **OPEN**.
-- What licenses *requiring* a global presentation? A common quotient is free when all comparisons can be performed jointly on one carrier, and is an extra term otherwise. Whether joint performance is the *only* route to it in this setting is **OPEN**. This is narrower than rediscovering [LGGR](../ANA-090-LGGR/paper.md), [CODA](../ANA-100-CODA/paper.md) or the [projection obstruction](../ANA-021-PROJ-OBS/README.md) programmes, and it points at them.
+- What licenses *requiring* a global presentation? A common quotient is free when all comparisons can be performed jointly on one carrier, and is an extra term otherwise. Whether joint performance is the *only* route to it in this setting is **OPEN**. This is narrower than rediscovering [LGGR](../ANA-012-LGGR/paper.md), [CODA](../ANA-013-CODA/paper.md) or the [projection obstruction](../ANA-021-PROJ-OBS/README.md) programmes, and it points at them.
 
 ### Hypothesis V · Mathematics begins when substitution fails
 

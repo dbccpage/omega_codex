@@ -317,7 +317,7 @@ this log. Links now point at `docs/` or at Git history.
 (ANM-050). The content is unchanged.
 
 **Removed.** `hidden_chord_square.md`, a redirect note. Its material is in
-[ANA-090-LGGR](../ANA-090-LGGR/paper.md), Volume IX, Stages A to D.
+[ANA-012-LGGR](../ANA-012-LGGR/paper.md), Volume IX, Stages A to D.
 
 ## 1.3 (2026-12-30)
 
