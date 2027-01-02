@@ -16,7 +16,7 @@ firewall from the government contracts is adopted as this package's naming law.
 ## Contents
 
 | File | What it is |
-|---|---|
+| --- | --- |
 | `paper.md` | The paper: definition landscape with conflicts presented, the §3 convention ruling, per-source contributions, gaps as obligations |
 | `paper_claim_ledger.md` | Every paper claim (`ANA054-C01`…`ANA054-C36`) mapped to evidence with its evidence class and a does-not-establish line |
 | `paper_change_log.md` | Change log, ANA-057 model |
