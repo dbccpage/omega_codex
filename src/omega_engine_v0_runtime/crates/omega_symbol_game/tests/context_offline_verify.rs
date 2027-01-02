@@ -6,7 +6,7 @@
 
 mod common;
 #[cfg(windows)]
-#[path = "../../../../../../omega_engine/crates_rs/tests/common/process_fixture.rs"]
+#[path = "../../../../../omega_engine/crates_rs/tests/common/process_fixture.rs"]
 mod process_fixture;
 use common::*;
 use ed25519_dalek::SigningKey;

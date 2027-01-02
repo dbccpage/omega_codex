@@ -1,4 +1,4 @@
-#[path = "../../../../../omega_engine/crates_rs/omega_wdp/src/action_observation.rs"]
+#[path = "../../omega_wdp/src/action_observation.rs"]
 mod action_observation;
 use serde::Deserialize;
 use sha2::{Digest, Sha256};

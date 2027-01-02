@@ -1,7 +1,7 @@
 use super::*;
 
 // Run the runtime owner's contract in the consuming host's feature graph too.
-#[path = "../../../../../../omega_engine/crates_rs/tests/omega_symbol_game_runtime/engine_turn_driver.rs"]
+#[path = "../../../omega_symbol_game_runtime/tests/engine_turn_driver.rs"]
 mod turn_driver_contract;
 
 #[test]
