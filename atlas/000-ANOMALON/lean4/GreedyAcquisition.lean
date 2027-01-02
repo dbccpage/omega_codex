@@ -143,11 +143,21 @@ instance instDecidableIsGreedoid (L : Finset (Finset U)) :
 
 instance instDecidableStrongExchange [Fintype U] (L : Finset (Finset U)) :
     Decidable (StrongExchange L) := by
-  unfold StrongExchange IsLocallyMaximal IsComplete; infer_instance
+  unfold StrongExchange
+  haveI : Decidable (∀ X ∈ L, IsLocallyMaximal L X → IsComplete L X) := inferInstance
+  haveI : Decidable (∀ B₁ ∈ L, ∀ B₂ ∈ L, IsComplete L B₁ → IsComplete L B₂ → B₁.card = B₂.card) :=
+    inferInstance
+  haveI : Decidable (∀ A ∈ L, ∀ B ∈ L, IsComplete L B → A ⊆ B → ∀ x : U, x ∉ B → insert x A ∈ L →
+      ∃ y ∈ B \ A, insert y A ∈ L ∧ insert x (B.erase y) ∈ L) := inferInstance
+  infer_instance
 
 instance instDecidableBottleneckAugmentation [Fintype U] (L : Finset (Finset U)) :
     Decidable (BottleneckAugmentation L) := by
-  unfold BottleneckAugmentation IsLocallyMaximal IsComplete; infer_instance
+  unfold BottleneckAugmentation
+  haveI : Decidable (∀ X ∈ L, IsLocallyMaximal L X → IsComplete L X) := inferInstance
+  haveI : Decidable (∀ A ∈ L, ¬ IsComplete L A → ∀ B ∈ L, IsComplete L B →
+      ∃ x ∈ B \ A, insert x A ∈ L) := inferInstance
+  infer_instance
 
 end CoreDefinitions
 
@@ -3060,4 +3070,9 @@ end GreedyAcquisition
 #print axioms GreedyAcquisition.not_bottleneckAugmentation_unbounded_ratio
 #print axioms GreedyAcquisition.findCounterexampleWeight_eq_none_iff_strongExchange
 #print axioms GreedyAcquisition.findCounterexampleWeight_sound
-#print axioms GreedyAcquisition.findCounterexample
+#print axioms GreedyAcquisition.findCounterexampleWeight_counterexample
+#print axioms GreedyAcquisition.countermodel_bottleneck_not_sum
+#print axioms GreedyAcquisition.countermodel_prerequisite_order_fails
+#print axioms GreedyAcquisition.L_nongreedoid_SE_props
+#print axioms GreedyAcquisition.degenerate_inacc_opt_not_SE
+#print axioms GreedyAcquisition.compute_verification_instances
