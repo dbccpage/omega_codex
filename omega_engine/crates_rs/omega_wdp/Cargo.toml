@@ -8,7 +8,7 @@ edition = "2021"
 description = "Witnessed Difference Programme foundational mathematics: Finite Obstruction Calculus, exact rational dual-certified cochains, Moore behavioral quotients, presheaves, and connections to HoTT, Homology, Higher Categories, and Quantum Mechanics."
 
 [dependencies]
-omega_policy = { path = "../omega_policy" }
+omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_certifiers = { path = "../omega_certifiers" }
 nalgebra = "0.33"
@@ -28,7 +28,7 @@ omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_f
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
 linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_holonomy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_holonomy" }
-omega_kernel = { path = "../omega_kernel" }
+omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 omega_combinatorics = { path = "../../../src/omega_engine_v0_runtime/crates/omega_combinatorics" }
 omega_quantum_physics = { path = "../../../src/omega_engine_v0_runtime/crates/omega_quantum_physics" }
 omega_finite_probability = { path = "../../../src/omega_engine_v0_runtime/crates/omega_finite_probability" }

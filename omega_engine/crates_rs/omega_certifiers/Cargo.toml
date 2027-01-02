@@ -6,8 +6,8 @@ license.workspace = true
 edition = "2021"
 
 [dependencies]
-omega_kernel = { path = "../omega_kernel" }
-omega_policy = { path = "../omega_policy" }
+omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
+omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
 serde = { version = "1.0", features = ["derive"] }
 thiserror = "2"
 nalgebra = "0.33"

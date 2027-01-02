@@ -12,7 +12,7 @@ path = "src/lib.rs"
 [dependencies]
 constants = { path = "../../../../omega_engine/crates_rs/constants" }
 omega_category_theory = { path = "../omega_category_theory" }
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 serde = { version = "1.0", features = ["derive"] }
 thiserror = "2"
 sha2 = "0.10"

@@ -8,9 +8,9 @@ authors = ["Anomalon Contributors"]
 license.workspace = true
 
 [dependencies]
-omega_kernel = { path = "../omega_kernel" }
+omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 blake3 = "1.8"
-omega_policy = { path = "../omega_policy" }
+omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
 omega_holonomy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_holonomy" }
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
 num-bigint = { version = "0.4", features = ["serde"] }

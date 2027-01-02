@@ -24,12 +24,12 @@ ed25519-dalek = "=3.0.0"
 
 [[test]]
 name = "digest_domain_contract"
-path = "../tests/omega_kernel/digest_domain_contract.rs"
+path = "tests/digest_domain_contract.rs"
 
 [[test]]
 name = "exact_enclosures"
-path = "../tests/omega_kernel/exact_enclosures.rs"
+path = "tests/exact_enclosures.rs"
 
 [[test]]
 name = "receipt_envelope"
-path = "../tests/omega_kernel/receipt_envelope.rs"
+path = "tests/receipt_envelope.rs"

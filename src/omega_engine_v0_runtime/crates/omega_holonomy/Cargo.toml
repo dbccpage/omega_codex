@@ -10,7 +10,7 @@ license.workspace = true
 path = "src/lib.rs"
 
 [dependencies]
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 omega_homology = { path = "../omega_homology" }
 # Smith normal form of the face-boundary matrix, for the count of flat gauge classes.
 linear_algebra = { path = "../omega_linear_algebra" }

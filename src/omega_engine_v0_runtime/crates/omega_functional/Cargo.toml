@@ -29,7 +29,7 @@ thiserror = "2.0"
 anyhow = "1.0"
 
 # Tier 0 substrate: validated observer identity
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 
 [dev-dependencies]
 approx = "0.5"

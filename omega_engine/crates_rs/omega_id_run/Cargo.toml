@@ -6,7 +6,7 @@ edition = "2021"
 description = "ID-Calculus end-to-end run: seed -> invariant-defect discovery -> generator tape -> exact obstruction-wall certificate -> citation-ready deposit."
 
 [dependencies]
-omega_policy = { path = "../omega_policy" }
+omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
 linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 # Rung A — exact Φ₁ solver + dual witness, the sealed exact classifier, and the

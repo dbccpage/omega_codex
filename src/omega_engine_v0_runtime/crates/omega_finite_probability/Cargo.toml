@@ -14,7 +14,7 @@ omega_number_theory = { path = "../omega_number_theory" }
 # linear solves and use them rather than a private elimination.
 linear_algebra = { path = "../omega_linear_algebra" }
 # Tier 0: the exact rational `Interval` returned by certified enclosures.
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 num-rational = "0.4"
 num-bigint = "0.4"
 num-traits = "0.2"

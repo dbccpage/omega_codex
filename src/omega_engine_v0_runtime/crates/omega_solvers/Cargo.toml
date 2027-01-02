@@ -8,13 +8,13 @@ description = "Canonical solver/certifier set for the Omega Engine"
 
 [dependencies]
 omega_category_theory = { path = "../omega_category_theory" }
-omega_policy = { path = "../../../../omega_engine/crates_rs/omega_policy" }
+omega_policy = { path = "../omega_policy" }
 
 omega_types = { path = "../omega_types" }
 linear_algebra = { path = "../omega_linear_algebra" }
 omega_homology = { path = "../omega_homology" }
 omega_functional = { path = "../omega_functional" }
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 omega_combinatorics = { path = "../omega_combinatorics" }
 omega_holonomy = { path = "../omega_holonomy" }
 omega_number_theory = { path = "../omega_number_theory" }

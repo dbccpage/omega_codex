@@ -6,7 +6,7 @@ license.workspace = true
 edition = "2021"
 
 [dependencies]
-omega_kernel = { path = "../omega_kernel" }
+omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 # Numerical types
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }

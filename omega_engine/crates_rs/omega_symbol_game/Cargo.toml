@@ -9,10 +9,10 @@ license.workspace = true
 build = "build.rs"
 
 [dependencies]
-omega_policy = { path = "../omega_policy" }
+omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
 omega_contracts = { path = "../omega_contracts" }
 omega_engines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_engines" }
-omega_kernel = { path = "../omega_kernel" }
+omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
 omega_wdp = { path = "../omega_wdp" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }

@@ -8,6 +8,8 @@ members = [
     "omega_engine_v0_runtime/crates/omega_operads",
     "omega_engine_v0_runtime/crates/pfp_operads",
     "omega_engine_v0_runtime/crates/omega_types",
+    "omega_engine_v0_runtime/crates/omega_policy",
+    "omega_engine_v0_runtime/crates/omega_kernel",
 ]
 
 # Inherited by the restored archive crates (omega_operad_theory,

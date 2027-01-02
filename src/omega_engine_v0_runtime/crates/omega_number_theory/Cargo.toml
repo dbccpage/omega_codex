@@ -12,7 +12,7 @@ license.workspace = true
 # algorithms apply to it.
 linear_algebra = { path = "../omega_linear_algebra" }
 # Tier 0: the exact rational `Interval` used for isolating intervals and enclosures.
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 omega_combinatorics = { path = "../omega_combinatorics" }
 num-rational = { version = "0.4", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }

@@ -8,7 +8,7 @@ authors = ["Anomalon Contributors"]
 license.workspace = true
 
 [dependencies]
-omega_kernel = { path = "../omega_kernel" }
+omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 num-rational = { version = "0.4", features = ["serde"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"

@@ -7,7 +7,7 @@ edition = "2021"
 description = "Lift licenses and lift-forget fixed point types from §7, §14 of the finite obstruction calculus"
 
 [dependencies]
-omega_policy = { path = "../omega_policy" }
+omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
 serde = { version = "1.0", features = ["derive"] }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }

@@ -7,7 +7,7 @@ description = "Exact finite quantum physics: states, operators, channels, measur
 license.workspace = true
 
 [dependencies]
-omega_policy = { path = "../../../../omega_engine/crates_rs/omega_policy" }
+omega_policy = { path = "../omega_policy" }
 omega_certifiers = { path = "../../../../omega_engine/crates_rs/omega_certifiers" }
 omega_holonomy = { path = "../omega_holonomy" }
 linear_algebra = { path = "../omega_linear_algebra" }
@@ -17,7 +17,7 @@ omega_solvers = { path = "../omega_solvers" }
 omega_number_theory = { path = "../omega_number_theory" }
 omega_finite_probability = { path = "../omega_finite_probability" }
 omega_fusion_categories = { path = "../omega_fusion_categories" }
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 # Combined from src/physics/quantum_physics on 2027-01-01: the source crate's
 # general-relativity dependency, used by regge_walk / simplicial_grav.
 omega_general_relativity = { path = "../../../physics/relativity/general_relativity" }

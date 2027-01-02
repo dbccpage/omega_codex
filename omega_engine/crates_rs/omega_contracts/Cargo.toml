@@ -44,8 +44,8 @@ thiserror = "2"
 [dev-dependencies]
 linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
-omega_policy = { path = "../omega_policy" }
-omega_kernel = { path = "../omega_kernel" }
+omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
+omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 # Parse declared module items; comments/strings are not Rust bindings.
 # This already-locked parser is used offline, not installed as a tool.
