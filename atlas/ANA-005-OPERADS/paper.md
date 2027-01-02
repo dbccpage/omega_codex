@@ -406,23 +406,31 @@ ledger, and no coverage is claimed for them here.
 
 A 20-folder review of the assembled workflow run sets (full census and
 fences in `docs/operads_workflows_skeleton_digest.md`) extracted two
-process skeletons actually run. **Census fence:** the assembled folder
-lives in Jeremy's Windows workspace and is not on GitHub main; this
-census was run over the canonical source trees the folders were
-assembled from (`experiments/omega_engine/operads/` for Track A, 166
-files; `omega_engine_operads/receipts/` for Track B), and the assembled
+broad process families actually run — **not an exhaustive execution
+semantics**: direct arms with no host check, multi-call self-critique,
+deterministic-replay vs live planning arms, and a pre-dispatch refusal
+all occur as variants. **Census fence:** the assembled folder lives in
+Jeremy's Windows workspace and is not on GitHub main; this census was
+run over the canonical source trees the folders were assembled from
+(`experiments/omega_engine/operads/` for Track A, 166 files;
+`omega_engine_operads/receipts/` for Track B), and the assembled
 folder's stated total of 465 files was not directly recounted.
 
-- **Track A — Pilot / Host-Checked Loop** (`observed` / `finite check`).
-  `request -> response -> host_check -> sqlite ledger -> run.json +
-  run.sha256`, over 23 `run.json` records. The terminal status is a
-  typed outcome: `completed` ×15, `representation_refused` ×3,
-  `artifact_validation_failure` ×3, `certificate_refused` ×1,
+- **Track A — Pilot / Host-Checked Loop** (`observed` / `finite
+  check`). `request -> response -> host_check -> sqlite ledger ->
+  run.json + run.sha256`, over 23 `run.json` records. The terminal
+  status is a typed outcome: `completed` ×15, `representation_refused`
+  ×3, `artifact_validation_failure` ×3, `certificate_refused` ×1,
   `admission_failure` ×1; every record's `accuracy_status` is
-  `unscored_no_evaluator_feedback`. Refusals are recorded, hashed runs,
-  distinct from each other, from absence, and from completion; the
+  `unscored_no_evaluator_feedback`. Refusals are recorded, hashed
+  runs, distinct from each other, from absence, and from completion —
+  with one custody exception: the pre-dispatch `admission_failure`
+  run has no ledger of calls, because no call was dispatched. The
   checked arms are where the refusals occur, against ungated/direct
-  control arms that completed.
+  arms that completed; since all records are unscored, this shows in
+  this model only that the checked arms exhibited different terminal
+  behaviour. It does not show correct discrimination or improved
+  accuracy: true/false acceptance and refusal were not measured.
 - **Track B — Mutation-Gated Contract Loop** (`observed` / `finite
   check`). `Red -> Minimal Green -> Guard / Mutation Kill -> Restored
   Green -> Final Green`. The guards with a recorded mutation kill are:
@@ -430,33 +438,59 @@ folder's stated total of 465 files was not directly recounted.
   `unguarded_operation_lookup`, `body_byte_binding_guard`,
   `external_digest_guard`, `nested_colour_key_equality`,
   `array_recursion`, `duplicate_guard`, `single_hit_bound`,
-  `task_subject_guard` (and further kills listed in the digest). Each
-  kill record carries the mutated span, the selector test, the expected
-  failure, and the restored bytes.
-- **Lean formalization** (`lean/WorkflowSkeleton.lean`, new). Track A
-  is formalized as a fail-closed outcome algebra (`RefusalKind`,
-  `WorkflowOutcome.seq`, with `seq_refused_left`, `seq_refused_right`,
-  `seq_never_promotes_unknown_to_absence`, `seq_assoc`); Track B as a
-  guarded graft over `PlanarGraftSystem` (`guardedGraft`,
-  `guardedGraft_none_of_guard_false`, `guardedGraft_output`,
-  instantiated on `moscowPlanarGraftSystem`). Verification, stated
-  exactly: the four Track A theorems were checked in isolation in this
-  model on Lean 4.35.0 (exit 0; `#print axioms` = `[propext]` for each,
-  on a copy of the file without the `PlanarGraftSystem` import and
-  without Track B). The delivered file as a whole, including Track B,
-  was **not** kernel-checked: `Ana054Operads.PlanarGraftSystem` is not
-  on this environment's `LEAN_PATH` and no olean for its Moscow closure
-  exists here, so no `kernel-checked Lean` claim is made for
-  `WorkflowSkeleton.lean` as delivered.
+  `task_subject_guard` (and further kills listed in the digest). A
+  guard claiming *mutation-tested* status must have such a kill, with
+  a named mutation, selector test, expected failure and restoration
+  evidence; guard validity can also rest on other evidence classes
+  (proof, exhaustive finite check, independent comparison), and a
+  kill shows sensitivity of one suite to one mutation, not guard
+  correctness in general.
+- **Lean formalization, repaired** (`lean/WorkflowSkeleton.lean`).
+  The v1 single operation `seq` was withdrawn as a general
+  sequencing: it satisfied `seq witnessed unknown = witnessed`,
+  losing an unresolved obligation. The repaired file distinguishes
+  three operations with explicit contracts — `WorkflowOutcome.agg`
+  (evidence aggregation; lossy; must not authorize completion),
+  `WorkflowOutcome.obl` (required-obligation composition; a
+  composite is discharged only if every component is,
+  `obl_discharged`), and `WorkflowOutcome.seqExec` (sequential
+  execution) — and indexes outcomes by demand (`DemandOutcome`,
+  `summarize`), with the unindexed algebra demoted to a lossy
+  summary of a stated demand list (`summarize_omits_demand`,
+  `counterexample_two_demands`). Finite counterexamples are theorems
+  (`counterexample_witnessed_candidate_unknown_verification`,
+  `counterexample_two_refusals`,
+  `counterexample_local_success_global_unresolved`).
+  `guardedGraft` over `PlanarGraftSystem` is a guarded composition
+  **primitive**, not a formalization of mutation testing; mutation
+  evidence has its own contract (`MutationKill`,
+  `MutationKill.sensitive`, finite instance
+  `mutationKill_guard_removed`). Digest items D1–D7 (unit laws,
+  guard conjunction, the mutation-kill contract, a finite host-check
+  model, the receipt-binding shape, a planning-pipeline instance, a
+  key-uniqueness check) are implemented as finite models/contracts
+  with their fences in digest §4. Verification: the delivered file
+  and the updated `AxiomAudit.lean` were built in an assembled
+  closure of the exact import closure (Moscow Operads from main;
+  `Ana054Operads.*` in the module layout PR #2014 establishes) with
+  Lean 4.35.0 — `lake build Ana054Operads.WorkflowSkeleton
+  Ana054Operads.AxiomAudit`, exit 0; `#print axioms` for all 35 new
+  theorems is `[propext]` or no axioms, zero `sorryAx`. An exhaustive
+  Python truth-table check (`docs/workflow_outcome_truth_table_check.py`,
+  exit 0) includes a negative control: the v1 operation fails the
+  `obl` contract with exactly the two unknown-promotion failures.
 
 **Does not establish:** observed logs do not show general operad
 soundness or correctness of any workflow system beyond the recorded
-runs; a recorded mutation kill shows one named test went red under one
-named mutation on the recorded bytes, not that a guard is correct or
-complete; finite guards do not replace full semantic proofs; Track A
-host checks certify only what their checkers check (the charpoly host
-check itself records `final_answer_certified: false` on the refused
-run). These are ledger claims `ANA054-C37`–`ANA054-C40`.
+runs; a recorded mutation kill shows one named test went red under
+one named mutation on the recorded bytes, not that a guard is
+correct or complete; the finite D4/D5 models do not establish the
+real host checkers' correctness or SHA-256 custody; the
+assembled-closure build is not a build of the repo's registered
+`fm/lean` environment — that run belongs after the PR #2014 rebase
+(digest §6). These are ledger claims `ANA005-WF01`–`ANA005-WF06`
+(renumbered from v1's `ANA054-C37`–`C40`: PR #2014's ledger already
+allocates `ANA005-C37`–`C49`).
 
 ## 11. Open obligations and gaps (not claims)
 
@@ -469,11 +503,14 @@ named classical examples in Lean (G6); cooperads/Koszul/bar–cobar in Lean
 binding (G9); ∞-operad fence (G11); declaration-count hygiene (G12 — the 332
 convention is used throughout); and the 24 `needed` Lean obligations of
 Trees 5–6 (CON-L0…L3, GEN-L0…L5, META-L0…L13). Added by the
-`operads_workflows` review (§10.1): a full kernel check of
-`lean/WorkflowSkeleton.lean` as delivered, including Track B (ledger
-`ANA054-C40`), a census of the assembled `docs/operads_workflows/`
-folder on Jeremy's box against its stated 465-file total, and the
-deferred Lean candidates D1–D7 in the skeleton digest §4.
+`operads_workflows` review (§10.1), as repaired: re-running the
+`WorkflowSkeleton` build in the repo's registered `fm/lean`
+environment after the PR #2014 rebase (the assembled-closure check in
+§10.1 does not discharge this), a census of the assembled
+`docs/operads_workflows/` folder on Jeremy's box against its stated
+465-file total, and correctness of the real Track A host checkers /
+Track B suites, which have no Lean owners (the D4/D5 finite models do
+not discharge this).
 
 ## 12. Provenance and credit, in the sources' own terms
 

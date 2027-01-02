@@ -149,8 +149,11 @@ discipline (every kind hard-codes `admission: "Unadmitted"`,
 
 The 20-folder workflow review (full census, skeletons, and fences in
 [`operads_workflows_skeleton_digest.md`](operads_workflows_skeleton_digest.md))
-found exactly two process shapes actually run, and this specification
-adopts both as the empirical reference for the receipt behaviour above:
+found two broad process families actually run (not an exhaustive
+execution semantics — direct arms, multi-call self-critique,
+pre-dispatch refusal and deterministic-replay arms all occur as
+variants), and this specification adopts both as the empirical
+reference for the receipt behaviour above:
 
 - **Track A — Pilot / Host-Checked Loop** (`observed`): `request ->
   response -> host_check (matrix / charpoly / artifact validation) ->
@@ -158,7 +161,9 @@ adopts both as the empirical reference for the receipt behaviour above:
   typed outcome — `completed`, `certificate_refused`,
   `representation_refused`, `admission_failure`,
   `artifact_validation_failure` — and a refusal is a recorded, hashed
-  run, never an absence and never a completion. Checked and ungated
+  run, never an absence and never a completion (the pre-dispatch
+  `admission_failure` run is the one observed exception to the ledger
+  stage: no call was dispatched, so it has no call ledger). Checked and ungated
   arms run side by side as controls. All 23 Track A `run.json` records
   carry `accuracy_status: unscored_no_evaluator_feedback`.
 - **Track B — Mutation-Gated Contract Loop** (`observed` / finite
@@ -176,7 +181,9 @@ control" rule above — are: `nonzero_slot_shift`, `inventory_type_guard`,
 `raw_digest`, `schema_digest`, `executor_digest`,
 `wire_unknown_field_guard`, `suppress_actual_finding`, and the
 typed-workflow entry-boundary / negative-verdict / source-pin
-controls). A guard with no kill record is an untested claim. These are
+controls). A guard claiming mutation-tested status must have a corresponding
+  recorded kill; guard validity can also rest on other evidence
+  classes (proof, exhaustive finite check, independent comparison). These are
 observed run records and finite checks on the recorded bytes; they do
 not establish general operad soundness.
 

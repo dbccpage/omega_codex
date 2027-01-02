@@ -57,20 +57,6 @@ open Ana054Operads
 -- The instantiated planar graft system.
 #print axioms moscowPlanarGraftSystem
 
--- Workflow skeletons (operads_workflows review; see
--- `docs/operads_workflows_skeleton_digest.md`). Track A was verified in
--- isolation on this VM (Lean 4.35.0, exit 0, axioms `[propext]` for all
--- four theorems, in a copy of the file without the PlanarGraftSystem
--- import and without Track B); the full file, including Track B, was
--- NOT kernel-checked here — `Ana054Operads.PlanarGraftSystem` is not on
--- this VM's `LEAN_PATH`. Do not read these lines as a completed audit.
-#print axioms WorkflowOutcome.seq_refused_left
-#print axioms WorkflowOutcome.seq_refused_right
-#print axioms WorkflowOutcome.seq_never_promotes_unknown_to_absence
-#print axioms WorkflowOutcome.seq_assoc
-#print axioms guardedGraft_none_of_guard_false
-#print axioms guardedGraft_output
-
 -- Owner theorems underneath (reference; also censused by the owners' own
 -- `OmegaEngine.Moscow.Operads.AxiomAudit`, 148 `#print axioms` commands).
 #print axioms OmegaEngine.Moscow.Operads.graftAt_seq_assoc
@@ -79,3 +65,40 @@ open Ana054Operads
 #print axioms OmegaEngine.Moscow.Operads.normalize_graftAt_right_unit
 #print axioms OmegaEngine.Moscow.Operads.Subcolours.eraseTree_preserves_graftAt
 #print axioms OmegaEngine.Moscow.Operads.WolandSwarm.graftReindexed_equivariant_and_wellTyped
+
+-- Workflow skeletons (PR #2020, repaired).
+#print axioms WorkflowOutcome.agg_refused_left
+#print axioms WorkflowOutcome.obl_refused_left
+#print axioms WorkflowOutcome.obl_refused_right
+#print axioms WorkflowOutcome.obl_discharged
+#print axioms WorkflowOutcome.obl_never_promotes_unknown_to_absence
+#print axioms WorkflowOutcome.obl_unit_left
+#print axioms WorkflowOutcome.obl_unit_right
+#print axioms WorkflowOutcome.agg_unit_left
+#print axioms WorkflowOutcome.seqExec_unit_left
+#print axioms WorkflowOutcome.obl_assoc
+#print axioms WorkflowOutcome.agg_assoc
+#print axioms WorkflowOutcome.seqExec_assoc
+#print axioms WorkflowOutcome.seqExec_refused_left
+#print axioms WorkflowOutcome.seqExec_unknown_left
+#print axioms WorkflowOutcome.seqExec_of_discharged
+#print axioms counterexample_witnessed_candidate_unknown_verification
+#print axioms counterexample_two_refusals
+#print axioms counterexample_local_success_global_unresolved
+#print axioms summarize_omits_demand
+#print axioms counterexample_two_demands
+#print axioms summarize_two_demands_absence
+#print axioms guardedGraft_none_of_guard_false
+#print axioms guardedGraft_output
+#print axioms guardedGraft_and
+#print axioms MutationKill.sensitive
+#print axioms mutationKill_guard_removed
+#print axioms hostCheck_sound
+#print axioms hostCheck_refuses_wrong_det
+#print axioms receiptBinding_of_recompute
+#print axioms no_binding_of_digest_mismatch
+#print axioms planning_pipeline_unresolved_verification
+#print axioms summarize_deterministic
+#print axioms keysUnique_accepts_distinct
+#print axioms keysUnique_refuses_duplicate
+#print axioms keysUnique_iff
