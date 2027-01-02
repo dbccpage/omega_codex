@@ -509,6 +509,16 @@ fn main() {
             let max_ops: u64 = arg_val(&args, "--max-ops")
                 .and_then(|v| v.parse().ok())
                 .unwrap_or(10_000);
+            // --corpus: comma-separated ExportIR JSONL files ingested
+            // into the persistent AlephIR database in the store.
+            let corpus_files: Vec<PathBuf> = arg_val(&args, "--corpus")
+                .map(|v| {
+                    v.split(',')
+                        .map(|p| PathBuf::from(p.trim()))
+                        .filter(|p| !p.as_os_str().is_empty())
+                        .collect()
+                })
+                .unwrap_or_default();
             let Some(demands_path) = demands_path else {
                 eprintln!("error: ops requires --demands FILE");
                 std::process::exit(1);
@@ -526,23 +536,43 @@ fn main() {
                 aleph_ir_bin,
                 repo_root: repo_root(),
                 max_ops,
+                corpus_files,
             };
-            let receipts = _v0::ops::run_demands(&cfg, &demands_text);
+            let receipts = match _v0::ops::run_demands(&cfg, &demands_text) {
+                Ok(r) => r,
+                Err(e) => {
+                    // E.g. a corrupt or unreadable receipt store: the
+                    // run refuses rather than treating evidence as
+                    // an empty store.
+                    eprintln!("error: ops run refused: {e}");
+                    std::process::exit(1);
+                }
+            };
+            let mut persistence_failed = false;
             let mut log = String::new();
             for r in &receipts {
                 println!("{}", r.to_json());
+                if r.persistence.starts_with("FAILED") {
+                    persistence_failed = true;
+                    eprintln!(
+                        "error: receipt {} was NOT persisted: {}",
+                        r.id, r.persistence
+                    );
+                }
                 log.push_str(&format!(
-                    "- {} [{}] {} — verification: {} | woland: {} ({}) | llm_calls={} tokens={} cost_microusd={} elapsed_ms={}\n",
+                    "- {} [{}] {} — verification: {} | admission: {} | woland: {} ({}) | llm_calls={} tokens={} cost_microusd={} elapsed_ms={} persistence={}\n",
                     r.id,
                     r.kind,
                     r.disposition.label(),
                     r.verification,
+                    r.woland_admission,
                     r.woland_terminal,
                     r.woland_reason,
                     r.llm_calls,
                     r.tokens,
                     r.cost_microusd,
                     r.elapsed_ms,
+                    r.persistence,
                 ));
             }
             let log_path = store_dir.join("ops_log.md");
@@ -555,10 +585,16 @@ fn main() {
                 eprintln!("error: write ops log: {e}");
                 std::process::exit(1);
             }
+            if persistence_failed {
+                eprintln!(
+                    "error: at least one receipt failed to persist; its result is NOT durable evidence"
+                );
+                std::process::exit(1);
+            }
         }
         _ => {
             println!(
-                "omega-v0 roster | quip-pilot | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000] | ops --demands FILE [--store DIR] [--bridge PATH] [--aleph-ir-bin PATH] [--max-ops N]"
+                "omega-v0 roster | quip-pilot | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000] | ops --demands FILE [--store DIR] [--bridge PATH] [--aleph-ir-bin PATH] [--max-ops N] [--corpus FILE[,FILE...]]"
             );
         }
     }

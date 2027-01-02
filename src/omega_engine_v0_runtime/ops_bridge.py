@@ -49,6 +49,21 @@ def _s(x):
     return str(x.numerator) if x.denominator == 1 else f"{x.numerator}/{x.denominator}"
 
 
+def _cert_dict(cert):
+    """The full LinearCertificate as exact strings, so the engine can
+    store it on the receipt and a later demand can verify the
+    certificate itself without re-running the packet solver."""
+    return {
+        "state": [_s(v) for v in cert.state],
+        "repair": _s(cert.repair),
+        "residual": [_s(v) for v in cert.residual],
+        "dual": [_s(y) for y in cert.dual],
+        "phi": _s(cert.phi),
+        "gamma": _s(cert.gamma),
+        "grade": cert.grade,
+    }
+
+
 def op_coda_packet(payload):
     coda = _load("coda_core", "atlas/ANA-013-CODA/code/coda_core.py")
     values = [_frac(v) for v in payload["values"]]
@@ -70,6 +85,37 @@ def op_coda_packet(payload):
         "gamma": _s(cert.gamma),
         "dual": [_s(y) for y in cert.dual],
         "grade": cert.grade,
+        "certificate": _cert_dict(cert),
+    }
+
+
+def op_coda_verify_cert(payload):
+    """Certificate reuse path: rebuild the LinearCertificate from the
+    stored certificate fields and run ONLY the independent verifier.
+    `coordinate_packet` (the solver) is never called here — that is
+    precisely the computation a reuse demand avoids."""
+    coda = _load("coda_core", "atlas/ANA-013-CODA/code/coda_core.py")
+    cert = coda.LinearCertificate(
+        state=tuple(_frac(v) for v in payload["state"]),
+        repair=_frac(payload["repair"]),
+        residual=tuple(_frac(v) for v in payload["residual"]),
+        dual=tuple(_frac(y) for y in payload["dual"]),
+        phi=_frac(payload["phi"]),
+        gamma=_frac(payload["gamma"]),
+        grade=str(payload["grade"]),
+    )
+    verified = coda.verify_coordinate_certificate(cert)
+    return {
+        "verified": bool(verified),
+        "operad": "CODA verify_coordinate_certificate on a stored certificate (ANA-013); solver not invoked",
+        "obstruction": (
+            f"stored certificate grade {cert.grade}: phi={_s(cert.phi)}, gamma={_s(cert.gamma)}"
+        ),
+        "action": "certificate verified as stored; no recomputation",
+        "detail": (
+            "verify_coordinate_certificate rechecked feasibility and the "
+            f"matching dual bound (norm == bound == phi) on the stored fields: {verified}"
+        ),
     }
 
 
@@ -233,6 +279,7 @@ def op_can_continue(payload):
 
 OPS = {
     "coda_packet": op_coda_packet,
+    "coda_verify_cert": op_coda_verify_cert,
     "prime_analyze": op_prime_analyze,
     "prime_repair": op_prime_repair,
     "ddc_descent": op_ddc_descent,

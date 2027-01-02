@@ -1,6 +1,20 @@
-//! Operational engine slice: demand -> retrieval -> Woland decision ->
-//! execution on existing implementations -> independent verification ->
+//! Operational engine slice: demand -> retrieval -> Woland ADMISSION
+//! (pre-execution) -> execution on existing implementations ->
+//! independent verification -> Woland terminal gate -> digest-bound
 //! receipt -> reuse.
+//!
+//! Corrective pass (AMBER review of PR #2037) repairs, on the record:
+//! receipt persistence failures are surfaced, never swallowed; the
+//! receipt digest binds every material field (canonical v2); bridge
+//! verification is typed JSON schema validation, never string
+//! matching; repair-loop budgets are capped by the GLOBAL accountant
+//! (effective = min(local, global remaining), all charges global);
+//! Prime 002 CanContinue receives only witnessed predicates; Woland
+//! decides twice — admission before any mathematics executes, and the
+//! terminal gate after verification; AlephIR retrieval runs over a
+//! PERSISTENT corpus database in the store directory and its
+//! structured results determine dispatch for corpus demands; CODA
+//! reuse verifies the stored certificate without reconstructing it.
 //!
 //! This module is glue over owners that already exist in this crate and in
 //! the atlas packages. It implements no new mathematics of its own:
@@ -17,9 +31,15 @@
 //!   with a separate union-find written in this module.
 //! - The Woland terminal decision is `domain::gate::gate` fed by the
 //!   verification verdict, the open-obligation flag, and
-//!   `domain::budget::BudgetAccountant` exhaustion. Continuation for
-//!   repair loops additionally consults Prime 002 `CanContinue` through
-//!   the Python bridge (atlas/ANA-009-PRIME-ALGOS).
+//!   `domain::budget::BudgetAccountant` exhaustion. A distinct
+//!   pre-execution ADMISSION decision (same gate functional) runs
+//!   after retrieval: it names the candidate operads the retrieval
+//!   actually produced and can refuse a demand before any mathematics
+//!   executes. Continuation for repair loops additionally consults
+//!   Prime 002 `CanContinue` through the Python bridge
+//!   (atlas/ANA-009-PRIME-ALGOS), fed only with predicates witnessed
+//!   in the run — unwitnessed predicates are sent as false, never
+//!   asserted.
 //! - CODA dual certificates, Prime obstruction analysis / repair, and
 //!   DDC descent run through the Python bridge
 //!   (`src/omega_engine_v0_runtime/ops_bridge.py`), which imports the
@@ -29,11 +49,19 @@
 //!   re-derives the CODA dual bound from the returned certificate fields.
 //! - Retrieval is over (a) this engine's receipt store (JSONL, SHA-256
 //!   digests; a hash is an index, not a proof — retrieved results are
-//!   re-verified before reuse) and (b) an AlephIR declaration corpus
-//!   (`aleph-ir ingest` / `aleph-ir query`) when the `aleph-ir` binary is
-//!   configured. When it is not, the receipt records that fact; retrieval
-//!   coverage is the store plus the seed knowledge base below, and no
-//!   wider coverage is claimed.
+//!   re-verified before reuse; for CODA demands the re-verification is
+//!   of the stored certificate itself, by the CODA verifier, without
+//!   re-running the packet solver) and (b) an AlephIR declaration
+//!   corpus (`aleph-ir ingest` / `aleph-ir query` / `aleph-ir
+//!   inspect`) persisted as a SQLite database in the store directory,
+//!   ingesting the seed knowledge base, the corpus knowledge base,
+//!   stored receipts, any `--corpus` ExportIR JSONL files, and the
+//!   committed ExportIR sample, when the `aleph-ir` binary is
+//!   configured. Query results are consumed as typed declaration
+//!   summaries; a `corpus_identity` demand carries no statement at
+//!   all — the statement it executes is the one AlephIR retrieval
+//!   returns. When the binary is not configured, the receipt records
+//!   that fact and no wider coverage is claimed.
 //! - LLM calls are residual only. This slice makes none: an unresolved
 //!   demand records a bounded-assistance request in its receipt and
 //!   terminates as a residual. `llm_calls`, `tokens`, `cost_microusd`
@@ -74,6 +102,10 @@ pub struct OpsConfig {
     pub repo_root: PathBuf,
     /// Operation budget across the whole run (BudgetAccountant units).
     pub max_ops: u64,
+    /// Extra ExportIR JSONL corpus files ingested into the persistent
+    /// AlephIR database (in addition to the committed ExportIR sample
+    /// under `omega_engine/alephir/tests/fixtures/`, when present).
+    pub corpus_files: Vec<PathBuf>,
 }
 
 /// Terminal disposition of one demand, as decided by the Woland gate.
@@ -117,6 +149,16 @@ pub struct OpsReceipt {
     pub obstruction: String,
     pub repair_or_lift: String,
     pub verification: String,
+    /// Woland PRE-EXECUTION admission decision (distinct from the
+    /// terminal gate below): candidates named, admitted or refused.
+    pub woland_admission: String,
+    /// Candidate operads admission considered, from retrieval.
+    pub candidates: Vec<String>,
+    /// Serialized certificate produced by the execution (e.g. the CODA
+    /// LinearCertificate fields), stored so a later demand can verify
+    /// the certificate itself without reconstructing it. Empty when
+    /// the execution produced no reusable certificate.
+    pub certificate: String,
     pub woland_terminal: String,
     pub woland_reason: String,
     pub can_continue: String,
@@ -127,27 +169,49 @@ pub struct OpsReceipt {
     pub disposition: OpsDisposition,
     pub obligations: Vec<String>,
     pub digest: String,
+    /// Persistence outcome for THIS receipt, filled in by
+    /// `run_demands` after the store append. Deliberately NOT
+    /// digest-bound (like `elapsed_ms`): it is a fact about the run's
+    /// storage, recorded after the digest is computed. A receipt whose
+    /// persistence failed is never presented as durable evidence.
+    pub persistence: String,
 }
 
 impl OpsReceipt {
     fn canonical(&self) -> String {
-        // Elapsed time is deliberately NOT digest-bound: it is a
-        // measurement of the run, not part of the result's identity,
-        // and binding it would make every stored receipt unverifiable.
+        // Canonical v2 binds EVERY material field: identity, demand,
+        // retrieval record, candidate operads, executed operads,
+        // antibodies, obstruction, repair/lift, verification, BOTH
+        // Woland decisions (admission and terminal), the continuation
+        // result, the certificate, the disposition, the obligations,
+        // and the expenditure triple. Elapsed time and persistence are
+        // deliberately NOT bound: they are facts about the run's
+        // measurement/storage, not part of the result's identity, and
+        // binding them would make every stored receipt unverifiable.
         format!(
-            "ops-receipt-v1|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}",
+            "ops-receipt-v2|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}",
             self.id,
             self.kind,
             self.demand,
             self.demand_key,
             self.retrieved.join(";"),
+            self.candidates.join(";"),
             self.operads.join(";"),
+            self.antibodies.join(";"),
             self.obstruction,
             self.repair_or_lift,
             self.verification,
+            self.woland_admission,
             self.woland_terminal,
+            self.woland_reason,
+            self.can_continue,
+            self.certificate,
             self.disposition.label(),
             self.obligations.join(";"),
+            format!(
+                "{}/{}/{}",
+                self.llm_calls, self.tokens, self.cost_microusd
+            ),
         )
     }
 
@@ -159,20 +223,23 @@ impl OpsReceipt {
                 .join(",")
         };
         format!(
-            "{{\"id\":{},\"kind\":{},\"demand\":{},\"demand_key\":{},\"retrieved\":[{}],\"operads\":[{}],\"antibodies\":[{}],\"obstruction\":{},\"repair_or_lift\":{},\"verification\":{},\"woland_terminal\":{},\"woland_reason\":{},\"can_continue\":{},\"llm_calls\":{},\"tokens\":{},\"cost_microusd\":{},\"elapsed_ms\":{},\"disposition\":{},\"obligations\":[{}],\"digest\":{},\"authority_effect\":null}}",
+            "{{\"id\":{},\"kind\":{},\"demand\":{},\"demand_key\":{},\"retrieved\":[{}],\"candidates\":[{}],\"operads\":[{}],\"antibodies\":[{}],\"obstruction\":{},\"repair_or_lift\":{},\"verification\":{},\"woland_admission\":{},\"woland_terminal\":{},\"woland_reason\":{},\"can_continue\":{},\"certificate\":{},\"llm_calls\":{},\"tokens\":{},\"cost_microusd\":{},\"elapsed_ms\":{},\"disposition\":{},\"obligations\":[{}],\"digest\":{},\"persistence\":{},\"authority_effect\":null}}",
             json_escape(&self.id),
             json_escape(&self.kind),
             json_escape(&self.demand),
             json_escape(&self.demand_key),
             arr(&self.retrieved),
+            arr(&self.candidates),
             arr(&self.operads),
             arr(&self.antibodies),
             json_escape(&self.obstruction),
             json_escape(&self.repair_or_lift),
             json_escape(&self.verification),
+            json_escape(&self.woland_admission),
             json_escape(&self.woland_terminal),
             json_escape(&self.woland_reason),
             json_escape(&self.can_continue),
+            json_escape(&self.certificate),
             self.llm_calls,
             self.tokens,
             self.cost_microusd,
@@ -180,6 +247,7 @@ impl OpsReceipt {
             json_escape(self.disposition.label()),
             arr(&self.obligations),
             json_escape(&self.digest),
+            json_escape(&self.persistence),
         )
     }
 }
@@ -194,42 +262,100 @@ const SEED_KNOWLEDGE: &[(&str, &str)] = &[
     ("seed_square_sum_shift", "(x+2)**2 == x**2 + 4*x + 4"),
 ];
 
+/// Corpus knowledge base: further rational identities the engine can
+/// retrieve through the persistent AlephIR corpus and execute on the
+/// RationalIdentityChecker. Same admission discipline as the seeds:
+/// an entry is used only after the checker passes on it in this run.
+/// These are engine knowledge-base declarations (module OpsCorpus),
+/// NOT Lean-corpus declarations; the receipt and the run record say
+/// so. A `corpus_identity` demand names one of these declarations
+/// (or any other statement-carrying declaration the corpus holds)
+/// and carries no statement of its own.
+const CORPUS_KNOWLEDGE: &[(&str, &str)] = &[
+    ("corpus_binomial_four", "(x+1)**4 == x**4 + 4*x**3 + 6*x**2 + 4*x + 1"),
+    ("corpus_binomial_five", "(x+1)**5 == x**5 + 5*x**4 + 10*x**3 + 10*x**2 + 5*x + 1"),
+    ("corpus_diff_cubes", "(x-y)*(x**2 + x*y + y**2) == x**3 - y**3"),
+    ("corpus_sum_cubes", "(x+y)*(x**2 - x*y + y**2) == x**3 + y**3"),
+    ("corpus_sq_sum", "(x+y)**2 == x**2 + 2*x*y + y**2"),
+    ("corpus_sq_diff", "(x-y)**2 == x**2 - 2*x*y + y**2"),
+    ("corpus_cube_sum_shift", "(x+2)**3 == x**3 + 6*x**2 + 12*x + 8"),
+    ("corpus_triple_product", "(x+1)*(x+2) == x**2 + 3*x + 2"),
+];
+
 struct Store {
     lines: Vec<String>,
     by_key: BTreeMap<String, String>,
 }
 
 impl Store {
-    fn load(dir: &PathBuf) -> Store {
+    /// Load the receipt store. Three cases are kept strictly apart:
+    /// (a) no store file yet — a legitimately empty store; (b) a store
+    /// file that cannot be read — an ERROR, never an empty store;
+    /// (c) a store line whose digest does not verify — an ERROR
+    /// naming the line: existing evidence is never silently dropped
+    /// or treated as absent.
+    fn load(dir: &PathBuf) -> Result<Store, String> {
         let path = dir.join("receipts.jsonl");
+        let text = match std::fs::read_to_string(&path) {
+            Ok(t) => t,
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => {
+                return Ok(Store {
+                    lines: Vec::new(),
+                    by_key: BTreeMap::new(),
+                })
+            }
+            Err(e) => {
+                return Err(format!(
+                    "receipt store unreadable at {}: {e} — refusing to treat existing evidence as an empty store",
+                    path.display()
+                ))
+            }
+        };
         let mut by_key = BTreeMap::new();
         let mut lines = Vec::new();
-        if let Ok(text) = std::fs::read_to_string(&path) {
-            for line in text.lines() {
-                if line.trim().is_empty() {
-                    continue;
-                }
-                if let (Some(k), Some(d)) = (extract(line, "demand_key"), extract(line, "digest")) {
-                    if receipt_digest_ok(line, &d) {
-                        by_key.insert(k, line.to_string());
-                    }
-                }
-                lines.push(line.to_string());
+        for (idx, line) in text.lines().enumerate() {
+            if line.trim().is_empty() {
+                continue;
             }
+            let digest = extract(line, "digest")
+                .ok_or_else(|| format!("receipt store corrupt: line {} has no digest field", idx + 1))?;
+            if !receipt_digest_ok(line, &digest) {
+                return Err(format!(
+                    "receipt store corrupt: line {} fails digest verification — refusing to run against damaged evidence",
+                    idx + 1
+                ));
+            }
+            if let Some(k) = extract(line, "demand_key") {
+                by_key.insert(k, line.to_string());
+            }
+            lines.push(line.to_string());
         }
-        Store { lines, by_key }
+        Ok(Store { lines, by_key })
     }
 
+    /// Append one receipt. The existing file is re-read (a read
+    /// failure is an error, never an empty store), the new content is
+    /// written to a sibling temp file and renamed over the store, so
+    /// a failed append cannot truncate existing evidence. Any failure
+    /// is returned to the caller, which surfaces it on the receipt
+    /// itself and to the operator.
     fn append(&mut self, dir: &PathBuf, receipt: &OpsReceipt) -> Result<(), String> {
         std::fs::create_dir_all(dir).map_err(|e| format!("store mkdir: {e}"))?;
-        let line = receipt.to_json();
-        let mut text = std::fs::read_to_string(dir.join("receipts.jsonl")).unwrap_or_default();
+        let path = dir.join("receipts.jsonl");
+        let mut text = match std::fs::read_to_string(&path) {
+            Ok(t) => t,
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => String::new(),
+            Err(e) => return Err(format!("store re-read before append failed: {e}")),
+        };
         if !text.is_empty() && !text.ends_with('\n') {
             text.push('\n');
         }
+        let line = receipt.to_json();
         text.push_str(&line);
         text.push('\n');
-        std::fs::write(dir.join("receipts.jsonl"), text).map_err(|e| format!("store write: {e}"))?;
+        let tmp = dir.join("receipts.jsonl.tmp");
+        std::fs::write(&tmp, &text).map_err(|e| format!("store temp write: {e}"))?;
+        std::fs::rename(&tmp, &path).map_err(|e| format!("store rename: {e}"))?;
         self.lines.push(line.clone());
         self.by_key.insert(receipt.demand_key.clone(), line);
         Ok(())
@@ -268,9 +394,29 @@ fn receipt_digest_ok(line: &str, digest: &str) -> bool {
     verify_receipt_line(line).map(|d| d == digest).unwrap_or(false)
 }
 
+/// Extract a bare (unquoted) non-negative integer field from a JSON
+/// line written by this module (`"llm_calls":0`).
+fn extract_num(line: &str, key: &str) -> Option<String> {
+    let pat = format!("\"{key}\":");
+    let start = line.find(&pat)? + pat.len();
+    let rest = &line[start..];
+    let digits: String = rest.chars().take_while(|c| c.is_ascii_digit()).collect();
+    if digits.is_empty() {
+        None
+    } else {
+        Some(digits)
+    }
+}
+
 /// Recompute a stored receipt's digest from its own fields. Returns the
 /// recomputed digest; a tampered line recomputes to a different value
 /// than the stored `digest` field (or fails to parse).
+///
+/// Two canonical versions exist. v2 (any line carrying a
+/// `woland_admission` field) binds every material field. v1 is the
+/// run-001 format, kept verifiable so the historical receipts remain
+/// checkable evidence; it binds fewer fields, which is exactly the
+/// defect the corrective pass repaired for new receipts.
 pub fn verify_receipt_line(line: &str) -> Option<String> {
     let id = extract(line, "id")?;
     let kind = extract(line, "kind")?;
@@ -284,6 +430,43 @@ pub fn verify_receipt_line(line: &str) -> Option<String> {
     let retrieved = extract_arr(line, "retrieved");
     let operads = extract_arr(line, "operads");
     let obligations = extract_arr(line, "obligations");
+    if line.contains("\"woland_admission\":") {
+        let woland_admission = extract(line, "woland_admission")?;
+        let woland_reason = extract(line, "woland_reason")?;
+        let can_continue = extract(line, "can_continue")?;
+        let certificate = extract(line, "certificate")?;
+        let candidates = extract_arr(line, "candidates");
+        let antibodies = extract_arr(line, "antibodies");
+        let expenditure = format!(
+            "{}/{}/{}",
+            extract_num(line, "llm_calls")?,
+            extract_num(line, "tokens")?,
+            extract_num(line, "cost_microusd")?
+        );
+        let canon = format!(
+            "ops-receipt-v2|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}",
+            id,
+            kind,
+            demand,
+            demand_key,
+            retrieved.join(";"),
+            candidates.join(";"),
+            operads.join(";"),
+            antibodies.join(";"),
+            obstruction,
+            repair_or_lift,
+            verification,
+            woland_admission,
+            woland_terminal,
+            woland_reason,
+            can_continue,
+            certificate,
+            disposition,
+            obligations.join(";"),
+            expenditure,
+        );
+        return Some(crate::sha256_hex(canon.as_bytes()));
+    }
     let canon = format!(
         "ops-receipt-v1|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}",
         id,
@@ -323,6 +506,225 @@ fn extract_arr(line: &str, key: &str) -> Vec<String> {
         .split("\",\"")
         .map(|s| s.trim().trim_matches('"').to_string())
         .collect()
+}
+
+/// Minimal strict JSON parser (this crate has no serde dependency).
+/// It exists so verification decisions are made on TYPED values —
+/// a boolean field that is actually a JSON `true` at the top level of
+/// the response object — never on substring matching, which a nested
+/// field, a mistyped value, or an unrelated string can fake.
+#[derive(Clone, Debug, PartialEq)]
+enum Json {
+    Null,
+    Bool(bool),
+    Num(String),
+    Str(String),
+    Arr(Vec<Json>),
+    Obj(Vec<(String, Json)>),
+}
+
+impl Json {
+    fn get(&self, key: &str) -> Option<&Json> {
+        match self {
+            Json::Obj(pairs) => pairs.iter().find(|(k, _)| k == key).map(|(_, v)| v),
+            _ => None,
+        }
+    }
+    fn as_bool(&self) -> Option<bool> {
+        match self {
+            Json::Bool(b) => Some(*b),
+            _ => None,
+        }
+    }
+    fn as_str(&self) -> Option<&str> {
+        match self {
+            Json::Str(s) => Some(s),
+            _ => None,
+        }
+    }
+    fn as_arr(&self) -> Option<&[Json]> {
+        match self {
+            Json::Arr(a) => Some(a),
+            _ => None,
+        }
+    }
+}
+
+fn parse_json(text: &str) -> Result<Json, String> {
+    let bytes = text.as_bytes();
+    let mut pos = 0usize;
+    let v = parse_value(bytes, &mut pos)?;
+    skip_ws(bytes, &mut pos);
+    if pos != bytes.len() {
+        return Err(format!("trailing input at byte {pos}"));
+    }
+    Ok(v)
+}
+
+fn skip_ws(b: &[u8], pos: &mut usize) {
+    while *pos < b.len() && matches!(b[*pos], b' ' | b'\t' | b'\n' | b'\r') {
+        *pos += 1;
+    }
+}
+
+fn parse_value(b: &[u8], pos: &mut usize) -> Result<Json, String> {
+    skip_ws(b, pos);
+    if *pos >= b.len() {
+        return Err("unexpected end of input".to_string());
+    }
+    match b[*pos] {
+        b'{' => {
+            *pos += 1;
+            let mut pairs = Vec::new();
+            skip_ws(b, pos);
+            if *pos < b.len() && b[*pos] == b'}' {
+                *pos += 1;
+                return Ok(Json::Obj(pairs));
+            }
+            loop {
+                let key = match parse_value(b, pos)? {
+                    Json::Str(s) => s,
+                    _ => return Err("object key is not a string".to_string()),
+                };
+                skip_ws(b, pos);
+                if *pos >= b.len() || b[*pos] != b':' {
+                    return Err("expected ':' in object".to_string());
+                }
+                *pos += 1;
+                let val = parse_value(b, pos)?;
+                pairs.push((key, val));
+                skip_ws(b, pos);
+                match b.get(*pos) {
+                    Some(b',') => *pos += 1,
+                    Some(b'}') => {
+                        *pos += 1;
+                        return Ok(Json::Obj(pairs));
+                    }
+                    _ => return Err("expected ',' or '}' in object".to_string()),
+                }
+            }
+        }
+        b'[' => {
+            *pos += 1;
+            let mut items = Vec::new();
+            skip_ws(b, pos);
+            if *pos < b.len() && b[*pos] == b']' {
+                *pos += 1;
+                return Ok(Json::Arr(items));
+            }
+            loop {
+                items.push(parse_value(b, pos)?);
+                skip_ws(b, pos);
+                match b.get(*pos) {
+                    Some(b',') => *pos += 1,
+                    Some(b']') => {
+                        *pos += 1;
+                        return Ok(Json::Arr(items));
+                    }
+                    _ => return Err("expected ',' or ']' in array".to_string()),
+                }
+            }
+        }
+        b'"' => Ok(Json::Str(parse_json_string(b, pos)?)),
+        b't' => {
+            if b[*pos..].starts_with(b"true") {
+                *pos += 4;
+                Ok(Json::Bool(true))
+            } else {
+                Err("invalid literal".to_string())
+            }
+        }
+        b'f' => {
+            if b[*pos..].starts_with(b"false") {
+                *pos += 5;
+                Ok(Json::Bool(false))
+            } else {
+                Err("invalid literal".to_string())
+            }
+        }
+        b'n' => {
+            if b[*pos..].starts_with(b"null") {
+                *pos += 4;
+                Ok(Json::Null)
+            } else {
+                Err("invalid literal".to_string())
+            }
+        }
+        b'-' | b'0'..=b'9' => {
+            let start = *pos;
+            while *pos < b.len()
+                && matches!(b[*pos], b'-' | b'+' | b'.' | b'e' | b'E' | b'0'..=b'9')
+            {
+                *pos += 1;
+            }
+            Ok(Json::Num(b[start..*pos].iter().map(|c| *c as char).collect()))
+        }
+        other => Err(format!("unexpected byte {other} at {pos}", pos = *pos)),
+    }
+}
+
+fn parse_json_string(b: &[u8], pos: &mut usize) -> Result<String, String> {
+    // b[*pos] == '"'
+    *pos += 1;
+    let mut out = String::new();
+    loop {
+        if *pos >= b.len() {
+            return Err("unterminated string".to_string());
+        }
+        match b[*pos] {
+            b'"' => {
+                *pos += 1;
+                return Ok(out);
+            }
+            b'\\' => {
+                *pos += 1;
+                match b.get(*pos) {
+                    Some(b'n') => out.push('\n'),
+                    Some(b't') => out.push('\t'),
+                    Some(b'r') => out.push('\r'),
+                    Some(b'b') => out.push('\u{0008}'),
+                    Some(b'f') => out.push('\u{000C}'),
+                    Some(b'/') => out.push('/'),
+                    Some(b'\\') => out.push('\\'),
+                    Some(b'"') => out.push('"'),
+                    Some(b'u') => {
+                        let hex = b
+                            .get(*pos + 1..*pos + 5)
+                            .ok_or("short \\u escape")?;
+                        let hex = std::str::from_utf8(hex).map_err(|_| "bad \\u escape")?;
+                        let cp = u32::from_str_radix(hex, 16).map_err(|_| "bad \\u escape")?;
+                        out.push(char::from_u32(cp).unwrap_or('\u{FFFD}'));
+                        *pos += 4;
+                    }
+                    _ => return Err("bad escape".to_string()),
+                }
+                *pos += 1;
+            }
+            _ => {
+                // Copy one UTF-8 encoded char verbatim.
+                let s = std::str::from_utf8(&b[*pos..]).map_err(|_| "invalid utf-8")?;
+                let ch = s.chars().next().ok_or("empty char")?;
+                out.push(ch);
+                *pos += ch.len_utf8();
+            }
+        }
+    }
+}
+
+/// Typed bridge verification: the response must parse as a JSON
+/// object whose TOP-LEVEL `verified` field is the boolean `true`.
+/// A `verified` that is nested, a string, a number, or merely
+/// mentioned inside another field's text does NOT verify.
+fn bridge_verified(out: &str) -> Result<(bool, Json), String> {
+    let parsed = parse_json(out).map_err(|e| format!("bridge response is not valid JSON: {e}"))?;
+    if !matches!(parsed, Json::Obj(_)) {
+        return Err("bridge response is not a JSON object".to_string());
+    }
+    match parsed.get("verified") {
+        Some(Json::Bool(b)) => Ok((*b, parsed)),
+        Some(_) => Err("bridge response field 'verified' has the wrong type (expected boolean)".to_string()),
+        None => Err("bridge response has no 'verified' field".to_string()),
+    }
 }
 
 fn demand_key(demand_line: &str) -> String {
@@ -421,24 +823,66 @@ fn bridge_call(cfg: &OpsConfig, op: &str, payload: &str) -> Result<String, Strin
     }
 }
 
-/// AlephIR retrieval: ingest the seed+store corpus and query it.
-/// Returns a human-readable record of what actually happened.
-fn alephir_retrieve(cfg: &OpsConfig, store: &Store, needle: &str) -> String {
-    let Some(bin) = &cfg.aleph_ir_bin else {
-        return "alephir: not configured (no aleph-ir binary); retrieval = receipt store + seed knowledge base only".to_string();
-    };
+/// One AlephIR declaration summary, consumed as typed data (never as
+/// recorded text): name/module/kind/head constant from the query
+/// envelope's payload.
+#[derive(Clone, Debug)]
+struct DeclHit {
+    name: String,
+    module: String,
+    kind: String,
+}
+
+/// State of the persistent AlephIR corpus for one run.
+struct CorpusInfo {
+    /// Human-readable ingest record, written into receipts.
+    record: String,
+    /// Whether the aleph-ir binary and its database are usable.
+    available: bool,
+    /// Path of the persistent database (inside the store directory).
+    db: PathBuf,
+}
+
+/// Build (once per run) the PERSISTENT AlephIR corpus database in
+/// `<store>/alephir/corpus.db`. The database survives across runs;
+/// ingest is resumable, so re-ingesting the same records counts them
+/// as duplicates rather than rebuilding anything. Corpus sources, all
+/// existing repo data: the seed knowledge base, the corpus knowledge
+/// base, stored receipts, the committed ExportIR sample
+/// (`omega_engine/alephir/tests/fixtures/dag_parity_sample.jsonl`),
+/// and any `--corpus` ExportIR JSONL files. The full fm/lean
+/// declaration corpus is NOT in this database: producing it requires
+/// the oleans exporter machinery (`corpus_export.py`), which does not
+/// run in this environment; that ingest remains a named residual.
+fn alephir_ensure_corpus(cfg: &OpsConfig, store: &Store) -> CorpusInfo {
     let dir = cfg.store_dir.join("alephir");
+    let db = dir.join("corpus.db");
+    let unavailable = |record: String| CorpusInfo {
+        record,
+        available: false,
+        db: db.clone(),
+    };
+    let Some(bin) = &cfg.aleph_ir_bin else {
+        return unavailable(
+            "alephir: not configured (no aleph-ir binary); retrieval = receipt store + seed/corpus knowledge bases only".to_string(),
+        );
+    };
     if std::fs::create_dir_all(&dir).is_err() {
-        return "alephir: store dir unavailable".to_string();
+        return unavailable("alephir: store dir unavailable".to_string());
     }
-    // Corpus: one declaration record per seed entry and per stored
-    // verified receipt, statement carried in the type tree constant.
     let mut corpus = String::new();
-    for (name, stmt) in SEED_KNOWLEDGE {
-        corpus.push_str(&format!(
-            "{{\"module\":\"OpsEngine\",\"name\":\"OpsEngine.{name}\",\"kind\":\"theorem\",\"level_params\":[],\"type_tree\":[\"c\",[null,\"{}\"],[]],\"body_tree\":null}}\n",
-            stmt.replace('"', "'")
-        ));
+    let mut n_generated = 0usize;
+    for (module, table) in [
+        ("OpsEngine", SEED_KNOWLEDGE),
+        ("OpsCorpus", CORPUS_KNOWLEDGE),
+    ] {
+        for (name, stmt) in table {
+            corpus.push_str(&format!(
+                "{{\"module\":\"{module}\",\"name\":\"{module}.{name}\",\"kind\":\"theorem\",\"level_params\":[],\"type_tree\":[\"c\",[null,\"{}\"],[]],\"body_tree\":null}}\n",
+                stmt.replace('"', "'")
+            ));
+            n_generated += 1;
+        }
     }
     for line in &store.lines {
         if let (Some(id), Some(demand)) = (extract(line, "id"), extract(line, "demand")) {
@@ -446,60 +890,212 @@ fn alephir_retrieve(cfg: &OpsConfig, store: &Store, needle: &str) -> String {
                 "{{\"module\":\"OpsEngine.Receipts\",\"name\":\"OpsEngine.Receipts.{id}\",\"kind\":\"theorem\",\"level_params\":[],\"type_tree\":[\"c\",[null,\"{}\"],[]],\"body_tree\":null}}\n",
                 demand.replace('"', "'").replace('|', "/")
             ));
+            n_generated += 1;
         }
     }
     let corpus_path = dir.join("corpus.jsonl");
     if std::fs::write(&corpus_path, &corpus).is_err() {
-        return "alephir: corpus write failed".to_string();
+        return unavailable("alephir: corpus write failed".to_string());
     }
-    let db = dir.join("corpus.db");
-    let ingest = Command::new(bin)
-        .args([
-            "ingest",
-            "--db",
-            &db.to_string_lossy(),
-            "--input",
-            &corpus_path.to_string_lossy(),
-            "--compiler",
-            "ops-engine",
-            "--package",
-            "OpsEngine",
-        ])
-        .output();
-    match ingest {
-        Ok(o) if o.status.success() => {}
-        Ok(o) => {
-            return format!(
-                "alephir: ingest failed exit {:?}: {} {}",
-                o.status.code(),
-                String::from_utf8_lossy(&o.stdout).trim(),
-                String::from_utf8_lossy(&o.stderr).trim()
-            )
+    // Ingest inputs: the generated records plus every ExportIR file.
+    let mut inputs: Vec<PathBuf> = vec![corpus_path];
+    let sample = cfg
+        .repo_root
+        .join("omega_engine/alephir/tests/fixtures/dag_parity_sample.jsonl");
+    if sample.exists() {
+        inputs.push(sample);
+    }
+    for f in &cfg.corpus_files {
+        inputs.push(f.clone());
+    }
+    let mut reports: Vec<String> = Vec::new();
+    let mut total_seen = 0usize;
+    for input in &inputs {
+        let out = Command::new(bin)
+            .args([
+                "ingest",
+                "--db",
+                &db.to_string_lossy(),
+                "--input",
+                &input.to_string_lossy(),
+                "--compiler",
+                "ops-engine",
+                "--package",
+                "OpsEngine",
+            ])
+            .output();
+        match out {
+            Ok(o) if o.status.success() => {
+                let text = String::from_utf8_lossy(&o.stdout).trim().to_string();
+                match parse_json(&text)
+                    .ok()
+                    .and_then(|j| alephir_ingest_counts(&j))
+                {
+                    Some((seen, inserted, dup)) => {
+                        total_seen += seen;
+                        reports.push(format!(
+                            "{}: seen {seen}, inserted {inserted}, duplicate {dup}",
+                            input.file_name().unwrap_or_default().to_string_lossy()
+                        ));
+                    }
+                    None => reports.push(format!(
+                        "{}: ingest ok but report unparsable",
+                        input.file_name().unwrap_or_default().to_string_lossy()
+                    )),
+                }
+            }
+            Ok(o) => {
+                return unavailable(format!(
+                    "alephir: ingest of {} failed exit {:?}: {}",
+                    input.display(),
+                    o.status.code(),
+                    String::from_utf8_lossy(&o.stderr).trim()
+                ))
+            }
+            Err(e) => return unavailable(format!("alephir: spawn failed: {e}")),
         }
-        Err(e) => return format!("alephir: spawn failed: {e}"),
     }
-    let query = Command::new(bin)
+    CorpusInfo {
+        record: format!(
+            "alephir persistent corpus at {} (ingest: {}); generated records {n_generated}, total declarations seen this run {total_seen}",
+            db.display(),
+            reports.join("; ")
+        ),
+        available: true,
+        db,
+    }
+}
+
+/// (seen, inserted, duplicate) from a typed ingest envelope.
+fn alephir_ingest_counts(j: &Json) -> Option<(usize, usize, usize)> {
+    let payload = j.get("payload")?;
+    let num = |k: &str| -> Option<usize> {
+        match payload.get(k) {
+            Some(Json::Num(n)) => n.parse().ok(),
+            _ => None,
+        }
+    };
+    Some((
+        num("declarations_seen")?,
+        num("declarations_inserted")?,
+        num("declarations_duplicate")?,
+    ))
+}
+
+/// Structured AlephIR query. `by_name` selects `--name` (exact)
+/// instead of `--contains`. Returns typed declaration summaries.
+fn alephir_query(cfg: &OpsConfig, corpus: &CorpusInfo, needle: &str, by_name: bool) -> Result<Vec<DeclHit>, String> {
+    if !corpus.available {
+        return Err("alephir unavailable".to_string());
+    }
+    let bin = cfg.aleph_ir_bin.as_ref().expect("available implies binary");
+    let flag = if by_name { "--name" } else { "--contains" };
+    let out = Command::new(bin)
         .args([
             "query",
             "--db",
-            &db.to_string_lossy(),
-            "--contains",
+            &corpus.db.to_string_lossy(),
+            flag,
             needle,
             "--limit",
-            "5",
+            "10",
         ])
-        .output();
-    match query {
-        Ok(o) if o.status.success() => {
-            let text = String::from_utf8_lossy(&o.stdout).trim().to_string();
-            format!("alephir: ingest ok; query --contains {needle:?} -> {text}")
+        .output()
+        .map_err(|e| format!("alephir query spawn: {e}"))?;
+    if !out.status.success() {
+        return Err(format!(
+            "alephir query exit {:?}: {}",
+            out.status.code(),
+            String::from_utf8_lossy(&out.stderr).trim()
+        ));
+    }
+    let text = String::from_utf8_lossy(&out.stdout).trim().to_string();
+    let parsed = parse_json(&text).map_err(|e| format!("alephir query response unparsable: {e}"))?;
+    if parsed.get("outcome").and_then(|o| o.as_str()) != Some("accepted") {
+        return Err(format!(
+            "alephir query not accepted: {}",
+            parsed
+                .get("outcome")
+                .map(|o| format!("{o:?}"))
+                .unwrap_or_else(|| "no outcome field".to_string())
+        ));
+    }
+    let payload = parsed
+        .get("payload")
+        .and_then(|p| p.as_arr())
+        .ok_or("alephir query payload is not an array")?;
+    let mut hits = Vec::new();
+    for item in payload {
+        let name = item.get("name").and_then(|v| v.as_str()).unwrap_or_default().to_string();
+        let module = item.get("module").and_then(|v| v.as_str()).unwrap_or_default().to_string();
+        let kind = item.get("kind").and_then(|v| v.as_str()).unwrap_or_default().to_string();
+        if !name.is_empty() {
+            hits.push(DeclHit { name, module, kind });
         }
-        Ok(o) => format!(
-            "alephir: query failed exit {:?}: {}",
-            o.status.code(),
-            String::from_utf8_lossy(&o.stderr).trim()
+    }
+    Ok(hits)
+}
+
+/// Inspect one declaration and extract the statement constant carried
+/// in its type tree (the OpsEngine/OpsCorpus record shape). Returns
+/// None when the declaration carries no rational-identity statement.
+fn alephir_inspect_statement(cfg: &OpsConfig, corpus: &CorpusInfo, hit: &DeclHit) -> Option<String> {
+    if !corpus.available {
+        return None;
+    }
+    let bin = cfg.aleph_ir_bin.as_ref()?;
+    let out = Command::new(bin)
+        .args([
+            "inspect",
+            "--db",
+            &corpus.db.to_string_lossy(),
+            "--name",
+            &hit.name,
+            "--module",
+            &hit.module,
+        ])
+        .output()
+        .ok()?;
+    if !out.status.success() {
+        return None;
+    }
+    let text = String::from_utf8_lossy(&out.stdout).trim().to_string();
+    let parsed = parse_json(&text).ok()?;
+    let tree = parsed.get("payload")?.get("type_tree")?;
+    find_statement_constant(tree)
+}
+
+/// Walk a type tree looking for a string constant that is a rational
+/// identity statement (contains " == ").
+fn find_statement_constant(j: &Json) -> Option<String> {
+    match j {
+        Json::Str(s) if s.contains(" == ") => Some(s.clone()),
+        Json::Arr(items) => items.iter().find_map(find_statement_constant),
+        Json::Obj(pairs) => pairs.iter().find_map(|(_, v)| find_statement_constant(v)),
+        _ => None,
+    }
+}
+
+/// Serialize a parsed JSON value compactly (used to store the CODA
+/// certificate object on the receipt).
+fn json_to_compact(j: &Json) -> String {
+    match j {
+        Json::Null => "null".to_string(),
+        Json::Bool(b) => b.to_string(),
+        Json::Num(n) => n.clone(),
+        Json::Str(s) => json_escape(s),
+        Json::Arr(items) => format!(
+            "[{}]",
+            items.iter().map(json_to_compact).collect::<Vec<_>>().join(",")
         ),
-        Err(e) => format!("alephir: query spawn failed: {e}"),
+        Json::Obj(pairs) => format!(
+            "{{{}}}",
+            pairs
+                .iter()
+                .map(|(k, v)| format!("{}:{}", json_escape(k), json_to_compact(v)))
+                .collect::<Vec<_>>()
+                .join(",")
+        ),
     }
 }
 
@@ -523,18 +1119,33 @@ fn identity_check(id: &str, stmt: &str) -> (bool, String) {
 
 /// Execute every demand in `demands_text`, appending receipts to the
 /// store. Returns the receipts in order.
-pub fn run_demands(cfg: &OpsConfig, demands_text: &str) -> Vec<OpsReceipt> {
-    let mut store = Store::load(&cfg.store_dir);
+///
+/// A store that cannot be loaded (unreadable, or a line failing
+/// digest verification) aborts the run with an error BEFORE any
+/// demand executes — damaged evidence is never treated as an empty
+/// store. A per-receipt append failure does not abort the run, but
+/// it is surfaced on that receipt's (digest-unbound) `persistence`
+/// field and the caller is expected to fail the command: a verified
+/// result whose receipt could not be persisted is not durable
+/// evidence and must never be reported as such.
+pub fn run_demands(cfg: &OpsConfig, demands_text: &str) -> Result<Vec<OpsReceipt>, String> {
+    let mut store = Store::load(&cfg.store_dir)?;
+    let corpus = alephir_ensure_corpus(cfg, &store);
     let mut accountant = BudgetAccountant::new(cfg.max_ops, cfg.max_ops, cfg.max_ops);
     let demands = parse_demands(demands_text);
     let mut receipts = Vec::new();
     for demand in &demands {
         let started = Instant::now();
-        let receipt = execute_one(cfg, &mut store, &mut accountant, demand, started);
-        let _ = store.append(&cfg.store_dir, &receipt);
+        let mut receipt = execute_one(cfg, &mut store, &mut accountant, &corpus, demand, started);
+        match store.append(&cfg.store_dir, &receipt) {
+            Ok(()) => receipt.persistence = "persisted".to_string(),
+            Err(e) => {
+                receipt.persistence = format!("FAILED: {e}");
+            }
+        }
         receipts.push(receipt);
     }
-    receipts
+    Ok(receipts)
 }
 
 fn base_receipt(demand: &Demand) -> OpsReceipt {
@@ -553,6 +1164,9 @@ fn base_receipt(demand: &Demand) -> OpsReceipt {
         demand: demand.canonical.clone(),
         demand_key: demand_key(&format!("{}|{}", demand.kind, field_part)),
         retrieved: Vec::new(),
+        woland_admission: String::new(),
+        candidates: Vec::new(),
+        certificate: String::new(),
         operads: Vec::new(),
         antibodies: Vec::new(),
         obstruction: String::new(),
@@ -568,6 +1182,7 @@ fn base_receipt(demand: &Demand) -> OpsReceipt {
         disposition: OpsDisposition::Residual,
         obligations: Vec::new(),
         digest: String::new(),
+        persistence: "persisted".to_string(),
     }
 }
 
@@ -600,18 +1215,175 @@ fn finish(
     r
 }
 
+/// Woland's PRE-EXECUTION admission decision. Inputs are only what
+/// retrieval actually produced in this run: the store hit, the
+/// AlephIR hits, the demand's own parseable shape, and the global
+/// budget state. The output names the candidate operads and can
+/// refuse the demand before any mathematics executes. The terminal
+/// gate in `finish` remains the post-execution decision; this is a
+/// distinct, earlier one, and both are recorded on the receipt.
+struct Admission {
+    admitted: bool,
+    candidates: Vec<String>,
+    obstruction: String,
+    text: String,
+}
+
+fn admission(
+    cfg: &OpsConfig,
+    demand: &Demand,
+    corpus_stmt: &Option<(DeclHit, String)>,
+    accountant: &BudgetAccountant,
+) -> Admission {
+    let mut candidates: Vec<String> = Vec::new();
+    let mut obstruction = String::new();
+    match demand.kind.as_str() {
+        "identity" => {
+            let stmt = demand.fields.get("stmt").cloned().unwrap_or_default();
+            if !stmt.contains(" == ") {
+                obstruction = format!(
+                    "malformed identity demand: statement {stmt:?} has no ' == ' — no checker can be admitted for it"
+                );
+            } else {
+                for (table, label) in [
+                    (SEED_KNOWLEDGE, "seed knowledge base"),
+                    (CORPUS_KNOWLEDGE, "corpus knowledge base"),
+                ] {
+                    if let Some((name, _)) = table
+                        .iter()
+                        .find(|(_, known)| norm_stmt(known) == norm_stmt(&stmt))
+                    {
+                        candidates.push(format!(
+                            "RationalIdentityChecker via {label} record {name}"
+                        ));
+                    }
+                }
+                candidates.push(
+                    "RationalIdentityChecker (domain::verification)".to_string(),
+                );
+            }
+        }
+        "corpus_identity" => match corpus_stmt {
+            Some((hit, _)) => {
+                candidates.push(format!(
+                    "RationalIdentityChecker via AlephIR declaration {} ({})",
+                    hit.name, hit.module
+                ));
+            }
+            None => {
+                obstruction = if cfg.aleph_ir_bin.is_none() {
+                    "corpus demand but no aleph-ir binary configured: nothing can be retrieved, so nothing can be admitted".to_string()
+                } else {
+                    format!(
+                        "no statement-carrying AlephIR declaration retrieved for name {:?}",
+                        demand.fields.get("name").cloned().unwrap_or_default()
+                    )
+                };
+            }
+        },
+        "coda_packet" | "prime_analyze" | "prime_repair" | "ddc_descent" => {
+            let payload = demand.fields.get("payload").cloned().unwrap_or_default();
+            match parse_json(&payload) {
+                Ok(Json::Obj(_)) => {
+                    candidates.push(match demand.kind.as_str() {
+                        "coda_packet" => "CODA coordinate_packet + verify_coordinate_certificate (bridge, ANA-013)".to_string(),
+                        "prime_analyze" => "Prime ObstructionCalculus.analyze_1cochain (bridge, ANA-009)".to_string(),
+                        "prime_repair" => "Prime ObstructionCalculus.repair_to_closed_l2 (bridge, ANA-009)".to_string(),
+                        _ => "DDC DescentProjector + tape.validate_tape (bridge, ANA-008)".to_string(),
+                    });
+                }
+                _ => {
+                    obstruction = "bridge demand payload is not a JSON object — no bridge operad admitted".to_string();
+                }
+            }
+        }
+        "signed_repair" | "signed_lift" | "signed_report" | "cycle_sign_check" => {
+            let spec = demand.fields.get("graph").cloned().unwrap_or_default();
+            let protected = parse_usize_list(
+                &demand.fields.get("protected").cloned().unwrap_or_default(),
+            );
+            match parse_graph(&spec).and_then(|(n, edges, _)| {
+                SignedGraph::try_new(n, &edges)
+                    .map(|_| (n, edges))
+                    .map_err(|e| format!("graph refused: {e:?}"))
+            }) {
+                Ok(_) => {
+                    let _ = protected;
+                    candidates.push(match demand.kind.as_str() {
+                        "signed_repair" => "signed::identify + signed::stacked_cycle_repair, audited by SignedGraphChecker".to_string(),
+                        "signed_lift" => "signed::admit_lambda, audited by fresh signed::identify".to_string(),
+                        "signed_report" => "signed::identify + signed::simple_cycle_signs (defect report)".to_string(),
+                        _ => "signed::cycle_sign (exact GF(2) recomputation)".to_string(),
+                    });
+                }
+                Err(e) => obstruction = e,
+            }
+        }
+        "quotient_kan" => {
+            candidates.push(
+                "kan::left_kan coend quotient (fixture scope: arrow-category collapse, audited by independent union-find; NOT the general Symbol Game MSS-N descent criterion)".to_string(),
+            );
+        }
+        _ => {
+            obstruction =
+                "no retrieval hit and no executable owner for this demand kind".to_string();
+        }
+    }
+    let budget_exhausted = accountant.exhausted();
+    let admitted = !candidates.is_empty() && !budget_exhausted;
+    let out = gate(GateInput {
+        harness_verdict: if candidates.is_empty() {
+            HarnessVerdict::Inconclusive
+        } else {
+            HarnessVerdict::Pass
+        },
+        effective_reject: false,
+        open_obligation: candidates.is_empty(),
+        budget_exhausted,
+        stalled: false,
+    });
+    let text = format!(
+        "{} [{:?}/{}]: candidates [{}]{}",
+        if admitted { "ADMITTED" } else { "REFUSED" },
+        out.terminal,
+        out.reason,
+        candidates.join("; "),
+        if obstruction.is_empty() {
+            String::new()
+        } else {
+            format!("; obstruction: {obstruction}")
+        }
+    );
+    Admission {
+        admitted,
+        candidates,
+        obstruction,
+        text,
+    }
+}
+
 fn execute_one(
     cfg: &OpsConfig,
     store: &mut Store,
     accountant: &mut BudgetAccountant,
+    corpus: &CorpusInfo,
     demand: &Demand,
     started: Instant,
 ) -> OpsReceipt {
     let mut r = base_receipt(demand);
     let key = r.demand_key.clone();
+    r.retrieved.push(corpus.record.clone());
 
-    // OE-011 path: tamper check against a stored receipt line.
+    // OE-011 path: tamper check against a stored receipt line. This
+    // is a store-integrity demand: admission is the target lookup,
+    // the only candidate is digest recomputation, and no mathematical
+    // operad executes.
     if demand.kind == "tamper_check" {
+        r.candidates = vec![
+            "receipt digest recomputation (SHA-256 over canonical fields)".to_string(),
+        ];
+        r.woland_admission =
+            "ADMITTED [store-integrity]: candidate = receipt digest recomputation".to_string();
         let target = demand.fields.get("receipt_id").cloned().unwrap_or_default();
         let field = demand.fields.get("field").cloned().unwrap_or_default();
         let value = demand.fields.get("value").cloned().unwrap_or_default();
@@ -645,36 +1417,102 @@ fn execute_one(
         }
     }
 
-    // Retrieval: receipt store first (exact demand key), then AlephIR.
-    if let Some(prev) = store.by_key.get(&key).cloned() {
-        let prev_disp = extract(&prev, "disposition").unwrap_or_default();
+    // ---- Retrieval -------------------------------------------------
+    let store_hit = store.by_key.get(&key).cloned();
+    if let Some(prev) = &store_hit {
         r.retrieved.push(format!(
             "receipt-store hit: {} ({})",
-            extract(&prev, "id").unwrap_or_default(),
-            prev_disp
+            extract(prev, "id").unwrap_or_default(),
+            extract(prev, "disposition").unwrap_or_default()
         ));
-        // Reuse is only lawful after re-verification of the underlying
-        // result; per-kind re-verification happens in the kind handlers
-        // via `reused` flag.
-        return execute_kind(cfg, store, accountant, demand, r, true, started);
     }
-    // AlephIR's query --contains matches declaration names and head
-    // constants, so the needle is the seed name when the statement
-    // matches a seed entry, else the demand id (receipt declarations
-    // are named after demand ids).
-    let needle = demand
-        .fields
-        .get("stmt")
-        .and_then(|s| {
-            SEED_KNOWLEDGE
-                .iter()
-                .find(|(_, known)| norm_stmt(known) == norm_stmt(s))
-                .map(|(name, _)| name.to_string())
-        })
-        .unwrap_or_else(|| demand.id.clone());
-    let aleph = alephir_retrieve(cfg, store, &needle);
-    r.retrieved.push(aleph);
-    execute_kind(cfg, store, accountant, demand, r, false, started)
+    // AlephIR structured retrieval. For `corpus_identity` the demand
+    // names a declaration and carries no statement: what retrieval
+    // returns (via inspect) IS the statement that will execute.
+    let mut corpus_stmt: Option<(DeclHit, String)> = None;
+    if demand.kind == "corpus_identity" {
+        let name = demand.fields.get("name").cloned().unwrap_or_default();
+        match alephir_query(cfg, corpus, &name, false) {
+            Ok(hits) => {
+                for h in &hits {
+                    r.retrieved.push(format!(
+                        "alephir hit: {} (module {}, kind {})",
+                        h.name, h.module, h.kind
+                    ));
+                }
+                let pick = hits
+                    .into_iter()
+                    .find(|h| h.name == name || h.name.ends_with(&format!(".{name}")));
+                if let Some(hit) = pick {
+                    if let Some(stmt) = alephir_inspect_statement(cfg, corpus, &hit) {
+                        r.retrieved.push(format!(
+                            "alephir inspect {}: statement retrieved: {stmt}",
+                            hit.name
+                        ));
+                        corpus_stmt = Some((hit, stmt));
+                    }
+                }
+            }
+            Err(e) => r.retrieved.push(format!("alephir query failed: {e}")),
+        }
+    } else if demand.kind == "identity" {
+        // Query by the seed/corpus record name when the statement is
+        // a known record, else by demand id (receipt declarations).
+        let needle = demand
+            .fields
+            .get("stmt")
+            .and_then(|s| {
+                SEED_KNOWLEDGE
+                    .iter()
+                    .chain(CORPUS_KNOWLEDGE.iter())
+                    .find(|(_, known)| norm_stmt(known) == norm_stmt(s))
+                    .map(|(name, _)| name.to_string())
+            })
+            .unwrap_or_else(|| demand.id.clone());
+        match alephir_query(cfg, corpus, &needle, false) {
+            Ok(hits) => {
+                for h in &hits {
+                    r.retrieved.push(format!(
+                        "alephir hit: {} (module {}, kind {})",
+                        h.name, h.module, h.kind
+                    ));
+                }
+            }
+            Err(e) => r.retrieved.push(format!("alephir query: {e}")),
+        }
+    }
+
+    // ---- Woland admission (pre-execution) --------------------------
+    let adm = admission(cfg, demand, &corpus_stmt, accountant);
+    r.candidates = adm.candidates.clone();
+    r.woland_admission = adm.text.clone();
+    if !adm.admitted {
+        r.obstruction = adm.obstruction.clone();
+        if adm.obstruction.starts_with("no retrieval hit") {
+            // Unowned demand kinds keep the run-001 residual shape:
+            // a bounded-assistance request, recorded, nothing spent.
+            r.obligations.push(format!(
+                "bounded assistance request: one bounded LLM proposal for demand kind '{}' with max_calls=1, max_tokens=2000; proposal would return as an unverified candidate requiring host-checker verification before any verified status",
+                demand.kind
+            ));
+        }
+        r.verification =
+            "none run: Woland admission refused this demand before any mathematics executed"
+                .to_string();
+        r.disposition = OpsDisposition::Residual;
+        return finish(cfg, store, accountant, r, HarnessVerdict::Inconclusive, true, started);
+    }
+
+    execute_kind(
+        cfg,
+        store,
+        accountant,
+        demand,
+        r,
+        store_hit.is_some(),
+        corpus_stmt,
+        started,
+    )
 }
 
 fn tamper_line(line: &str, field: &str, value: &str) -> String {
@@ -697,11 +1535,59 @@ fn execute_kind(
     demand: &Demand,
     mut r: OpsReceipt,
     reused: bool,
+    corpus_stmt: Option<(DeclHit, String)>,
     started: Instant,
 ) -> OpsReceipt {
     match demand.kind.as_str() {
-        "identity" => {
-            let stmt = demand.fields.get("stmt").cloned().unwrap_or_default();
+        "identity" | "corpus_identity" => {
+            // For corpus_identity the executed statement is the one
+            // AlephIR retrieval returned. If the demand ALSO claims a
+            // statement and it differs from the retrieved one, the
+            // claimed statement is the actual ask: it executes (and
+            // fails on its own merits), and the mismatch is recorded.
+            let mut stmt = demand.fields.get("stmt").cloned().unwrap_or_default();
+            if demand.kind == "corpus_identity" {
+                let retrieved_stmt = corpus_stmt
+                    .as_ref()
+                    .map(|(_, s)| s.clone())
+                    .unwrap_or_default();
+                if stmt.is_empty() {
+                    stmt = retrieved_stmt.clone();
+                } else if norm_stmt(&stmt) != norm_stmt(&retrieved_stmt) {
+                    r.obstruction = format!(
+                        "claimed statement differs from the retrieved AlephIR statement: retrieved {retrieved_stmt:?}, claimed {stmt:?} — executing the claimed statement"
+                    );
+                }
+                // Certificate reuse: a prior verified receipt for this
+                // demand key carries a certificate binding the
+                // statement to the checker's config hash. Verifying
+                // the certificate (digest already enforced at store
+                // load + config binding + statement equality with the
+                // freshly retrieved statement) does NOT re-run the
+                // checker: that is the computation avoided.
+                if reused && stmt == retrieved_stmt {
+                    if let Some(prev) = store.by_key.get(&r.demand_key).cloned() {
+                        let cert = extract(&prev, "certificate").unwrap_or_default();
+                        if let Ok(parsed) = parse_json(&cert) {
+                            let cert_stmt = parsed.get("statement").and_then(|v| v.as_str()).unwrap_or_default();
+                            let cert_hash = parsed.get("config_hash").and_then(|v| v.as_str()).unwrap_or_default();
+                            if cert_stmt == retrieved_stmt
+                                && cert_hash == RationalIdentityChecker.config_hash()
+                            {
+                                r.operads.push(
+                                    "certificate verification (RationalIdentityChecker config binding); checker NOT re-executed".to_string(),
+                                );
+                                r.verification = format!(
+                                    "certificate reuse: stored certificate for {:?} verified against the current checker config hash and the freshly retrieved statement; reuse categories demonstrated: retrieval + certificate + computational (checker skipped)",
+                                    demand.fields.get("name").cloned().unwrap_or_default()
+                                );
+                                r.disposition = OpsDisposition::Reused;
+                                return finish(cfg, store, accountant, r, HarnessVerdict::Pass, false, started);
+                            }
+                        }
+                    }
+                }
+            }
             // Structural retrieval over the seed knowledge base:
             // normalized-statement equality, then normal-form equality
             // is decided by the checker itself at verification time.
@@ -753,6 +1639,11 @@ fn execute_kind(
             let (pass, verdict) = identity_check(&demand.id, &stmt);
             r.operads.push("RationalIdentityChecker (domain::verification)".to_string());
             if pass {
+                r.certificate = format!(
+                    "{{\"statement\":{},\"checker\":\"rational_identity\",\"config_hash\":{}}}",
+                    json_escape(&stmt),
+                    json_escape(&RationalIdentityChecker.config_hash())
+                );
                 r.verification = format!(
                     "rational_identity checker verdict {verdict}: polynomial normal forms equal over Q^n (exact)"
                 );
@@ -856,42 +1747,53 @@ fn execute_kind(
                 let mut last_note = String::new();
                 let mut healed = false;
                 let mut certificate = None;
-                // A demand may carry its own operation budget; the
-                // loop's guard is that budget (falling back to the
-                // run-wide accountant). A repair that keeps refusing
-                // is retried by the loop — the nonterminating shape —
-                // and the guard, not the producer, ends it.
+                let mut step_succeeded = false;
+                // Budget discipline (corrective pass): a demand may
+                // carry a LOCAL budget, but it can only ever CONSTRAIN
+                // the run-wide budget, never replace it. The effective
+                // cap is min(local, global remaining) and EVERY
+                // attempt is charged to the GLOBAL accountant.
                 let local_budget: Option<u64> = demand
                     .fields
                     .get("budget")
                     .and_then(|v| v.parse().ok());
-                let mut local_accountant =
-                    local_budget.map(|b| BudgetAccountant::new(b, b, b));
+                let snap = accountant.snapshot();
+                let global_remaining = snap.max_calls.saturating_sub(snap.spent_calls);
+                let effective_cap = local_budget
+                    .map(|b| b.min(global_remaining))
+                    .unwrap_or(global_remaining);
+                let mut attempts_made: u64 = 0;
                 for attempt in 0..attempts {
-                    let guard_exhausted = match &mut local_accountant {
-                        Some(la) => {
-                            let _ = la.reserve(1, 1, 1, "repair-attempt");
-                            la.exhausted()
-                        }
-                        None => {
-                            let _ = accountant.reserve(1, 1, 1, "repair-attempt");
-                            accountant.exhausted()
-                        }
-                    };
-                    if guard_exhausted && attempt + 1 < attempts {
-                        // The guard, not the attempt count, ends the
-                        // sequence: more attempts were requested than
-                        // the budget allows.
+                    if attempts_made >= effective_cap {
+                        // The effective budget (not the attempt
+                        // count) ends the sequence: more attempts
+                        // were requested than min(local, global
+                        // remaining) allows.
                         last_note = format!(
-                            "{last_note}; continuation budget exhausted at attempt {} of {} requested",
-                            attempt + 1,
-                            attempts
+                            "{last_note}; effective continuation budget exhausted at attempt {} of {} requested (cap = min(local {}, global remaining {}))",
+                            attempts_made,
+                            attempts,
+                            local_budget.map(|b| b.to_string()).unwrap_or_else(|| "none".to_string()),
+                            global_remaining
                         );
                         r.disposition = OpsDisposition::Stalled;
                         break;
                     }
+                    match accountant.reserve(1, 1, 1, "repair-attempt") {
+                        Ok(_) => attempts_made += 1,
+                        Err(_) => {
+                            last_note = format!(
+                                "{last_note}; global budget refused attempt {} of {} requested",
+                                attempts_made + 1,
+                                attempts
+                            );
+                            r.disposition = OpsDisposition::Stalled;
+                            break;
+                        }
+                    }
                     match stacked_cycle_repair(&current, &protected) {
                         Ok(rep) => {
+                            step_succeeded = true;
                             if certificate.is_none() {
                                 certificate = Some(rep.certificate.clone());
                             }
@@ -923,6 +1825,7 @@ fn execute_kind(
                     if attempts > 1 {
                         match heal_once(&current, &protected) {
                             Ok(h) => {
+                                step_succeeded = true;
                                 current = h.graph.clone();
                                 if h.after.phi.floor == 0 {
                                     healed = true;
@@ -934,24 +1837,11 @@ fn execute_kind(
                         }
                     }
                 }
-                if attempts > 1 {
-                    let budget_remains = local_accountant
-                        .as_ref()
-                        .map(|la| !la.exhausted())
-                        .unwrap_or(!accountant.exhausted());
-                    let payload = format!(
-                        "{{\"has_obligation\":{},\"has_witness\":true,\"next_carrier_declared\":true,\"adapter_sound\":true,\"detector_adequate\":true,\"minimal_lift\":true,\"skeleton_preserved\":true,\"budget_remains\":{}}}",
-                        !healed,
-                        budget_remains
-                    );
-                    match bridge_call(cfg, "can_continue", &payload) {
-                        Ok(out) => r.can_continue = format!("Prime 002 CanContinue: {out}"),
-                        Err(e) => r.can_continue = format!("Prime 002 CanContinue unavailable: {e}"),
-                    }
-                }
-                r.repair_or_lift = last_note;
-                // Independent verification: SignedGraphChecker audits
-                // the repair certificate against the ORIGINAL graph
+                r.repair_or_lift = last_note.clone();
+                // Independent verification FIRST (Prime 002's
+                // witnessed predicates below are derived from these
+                // results): SignedGraphChecker audits the repair
+                // certificate against the ORIGINAL graph
                 // (audit_stacked_certificate), plus a fresh identify()
                 // on the repaired graph.
                 let cert_verdict = match &certificate {
@@ -974,8 +1864,78 @@ fn execute_kind(
                 };
                 let re = identify(&current, &protected);
                 let re_ok = re
+                    .as_ref()
                     .map(|i| i.phi.floor == 0 && i.protected_sign == before.protected_sign)
                     .unwrap_or(false);
+                if attempts > 1 {
+                    // Prime 002 CanContinue on WITNESSED predicates
+                    // only (corrective pass). Every value below is
+                    // derived from something this run actually
+                    // produced or checked; a predicate that cannot be
+                    // witnessed is sent false, never asserted:
+                    // - has_obligation: the obstruction is unhealed.
+                    // - has_witness: a repair certificate exists.
+                    // - next_carrier_declared: at least one repair
+                    //   step succeeded, so a next carrier (the
+                    //   current graph) was actually constructed.
+                    // - adapter_sound: the host checker passed on
+                    //   the produced certificate.
+                    // - detector_adequate: the fresh identify() on
+                    //   the current graph ran successfully.
+                    // - minimal_lift: NOT witnessed by this loop —
+                    //   nothing here measures minimality of a lift,
+                    //   so it is false, and CanContinue responds
+                    //   accordingly.
+                    // - skeleton_preserved: witnessed by the fresh
+                    //   identify(): protected sign and h1 dimension
+                    //   unchanged from the original graph.
+                    // - budget_remains: attempts remain under the
+                    //   effective cap AND the global accountant is
+                    //   not exhausted.
+                    let skeleton_preserved = re
+                        .as_ref()
+                        .map(|i| {
+                            i.protected_sign == before.protected_sign
+                                && i.h1_dimension == before.h1_dimension
+                        })
+                        .unwrap_or(false);
+                    let budget_remains =
+                        attempts_made < effective_cap && !accountant.exhausted();
+                    let payload = format!(
+                        "{{\"has_obligation\":{},\"has_witness\":{},\"next_carrier_declared\":{},\"adapter_sound\":{},\"detector_adequate\":{},\"minimal_lift\":false,\"skeleton_preserved\":{},\"budget_remains\":{}}}",
+                        !healed,
+                        certificate.is_some(),
+                        step_succeeded,
+                        cert_verdict == "Pass",
+                        re.is_ok(),
+                        skeleton_preserved,
+                        budget_remains
+                    );
+                    match bridge_call(cfg, "can_continue", &payload) {
+                        Ok(out) => {
+                            let cc = match bridge_verified(&out) {
+                                Ok((_, parsed)) => parsed
+                                    .get("can_continue")
+                                    .and_then(|v| v.as_bool())
+                                    .map(|b| b.to_string())
+                                    .unwrap_or_else(|| "unparsable".to_string()),
+                                Err(e) => format!("response rejected: {e}"),
+                            };
+                            r.can_continue = format!(
+                                "Prime 002 CanContinue = {cc} on witnessed predicates [has_obligation={}, has_witness={}, next_carrier_declared={}, adapter_sound={}, detector_adequate={}, minimal_lift=false (unwitnessed), skeleton_preserved={}, budget_remains={}]",
+                                !healed,
+                                certificate.is_some(),
+                                step_succeeded,
+                                cert_verdict == "Pass",
+                                re.is_ok(),
+                                skeleton_preserved,
+                                budget_remains
+                            );
+                        }
+                        Err(e) => r.can_continue = format!("Prime 002 CanContinue unavailable: {e}"),
+                    }
+                }
+                r.repair_or_lift = last_note;
                 r.verification = format!(
                     "signed_graph checker verdict {cert_verdict} on the repair certificate against the original graph; fresh identify() on repaired graph: protected sign preserved and floor 0 = {re_ok}"
                 );
@@ -1043,26 +2003,89 @@ fn execute_kind(
                 "prime_repair" => "prime_repair",
                 _ => "ddc_descent",
             };
+            // CERTIFICATE REUSE (OE-010, run 002): a prior verified
+            // receipt for this CODA demand carries the certificate
+            // itself. Verify THAT — via the CODA verifier over the
+            // bridge — without re-running `coordinate_packet`. The
+            // solver is not invoked on this path at all.
+            if reused && op == "coda_packet" {
+                if let Some(prev) = store.by_key.get(&r.demand_key).cloned() {
+                    let cert = extract(&prev, "certificate").unwrap_or_default();
+                    if !cert.is_empty() {
+                        match bridge_call(cfg, "coda_verify_cert", &cert) {
+                            Ok(out) => match bridge_verified(&out) {
+                                Ok((true, _)) => {
+                                    r.operads.push(
+                                        "CODA verify_coordinate_certificate on the STORED certificate (bridge, ANA-013); coordinate_packet NOT re-executed".to_string(),
+                                    );
+                                    r.verification = format!(
+                                        "certificate reuse: the stored CODA certificate from {} was verified by verify_coordinate_certificate without reconstructing it; reuse categories demonstrated: retrieval + certificate + computational (packet solver skipped)",
+                                        extract(&prev, "id").unwrap_or_default()
+                                    );
+                                    r.certificate = cert;
+                                    r.disposition = OpsDisposition::Reused;
+                                    return finish(cfg, store, accountant, r, HarnessVerdict::Pass, false, started);
+                                }
+                                Ok((false, _)) => {
+                                    r.retrieved.push(
+                                        "stored certificate FAILED verification; falling back to full execution".to_string(),
+                                    );
+                                }
+                                Err(e) => {
+                                    r.retrieved.push(format!(
+                                        "stored certificate response unusable ({e}); falling back to full execution"
+                                    ));
+                                }
+                            },
+                            Err(e) => {
+                                r.retrieved.push(format!(
+                                    "certificate verification bridge call failed ({e}); falling back to full execution"
+                                ));
+                            }
+                        }
+                    }
+                }
+            }
             match bridge_call(cfg, op, &payload) {
                 Ok(out) => {
                     r.operads.push(format!("bridge:{op} (canonical atlas implementation)"));
-                    apply_bridge_result(&mut r, &out);
-                    let verified = out.contains("\"verified\":true") || out.contains("\"verified\": true");
-                    if verified {
-                        if r.disposition == OpsDisposition::Residual {
-                            r.disposition = if reused {
-                                OpsDisposition::Reused
-                            } else if op == "prime_repair" {
-                                OpsDisposition::Repaired
-                            } else if op == "ddc_descent" {
-                                OpsDisposition::Lifted
+                    // Typed verification boundary: the response must
+                    // parse and its top-level `verified` must be the
+                    // boolean true. Anything else — unparsable,
+                    // mistyped, nested — does not verify.
+                    match bridge_verified(&out) {
+                        Ok((verified, parsed)) => {
+                            apply_bridge_result(&mut r, &parsed);
+                            if op == "coda_packet" {
+                                if let Some(cert) = parsed.get("certificate") {
+                                    r.certificate = json_to_compact(cert);
+                                }
+                            }
+                            if verified {
+                                if r.disposition == OpsDisposition::Residual {
+                                    r.disposition = if reused {
+                                        OpsDisposition::Reused
+                                    } else if op == "prime_repair" {
+                                        OpsDisposition::Repaired
+                                    } else if op == "ddc_descent" {
+                                        OpsDisposition::Lifted
+                                    } else {
+                                        OpsDisposition::Verified
+                                    };
+                                }
+                                finish(cfg, store, accountant, r, HarnessVerdict::Pass, false, started)
                             } else {
-                                OpsDisposition::Verified
-                            };
+                                finish(cfg, store, accountant, r, HarnessVerdict::Inconclusive, true, started)
+                            }
                         }
-                        finish(cfg, store, accountant, r, HarnessVerdict::Pass, false, started)
-                    } else {
-                        finish(cfg, store, accountant, r, HarnessVerdict::Inconclusive, true, started)
+                        Err(e) => {
+                            r.obstruction = format!("bridge response failed typed verification: {e}");
+                            r.verification = format!(
+                                "bridge response rejected at the typed verification boundary: {e}; raw response: {out}"
+                            );
+                            r.obligations.push("bridge response could not be typed-verified".to_string());
+                            finish(cfg, store, accountant, r, HarnessVerdict::Inconclusive, true, started)
+                        }
                     }
                 }
                 Err(e) => {
@@ -1137,16 +2160,11 @@ fn execute_kind(
     }
 }
 
-/// Fold a bridge JSON result into the receipt. The bridge returns one
-/// JSON object per call with string/bool fields; we read the fields we
-/// rely on and keep the raw line in `verification` when unverified.
-fn apply_bridge_result(r: &mut OpsReceipt, out: &str) {
+/// Fold a bridge JSON result into the receipt, from the TYPED parse:
+/// only fields that are actually JSON strings are read.
+fn apply_bridge_result(r: &mut OpsReceipt, parsed: &Json) {
     let get = |k: &str| -> Option<String> {
-        let pat = format!("\"{k}\": \"");
-        let start = out.find(&pat)? + pat.len();
-        let rest = &out[start..];
-        let end = rest.find('"')?;
-        Some(rest[..end].to_string())
+        parsed.get(k).and_then(|v| v.as_str()).map(|s| s.to_string())
     };
     if let Some(o) = get("obstruction") {
         r.obstruction = o;
@@ -1263,6 +2281,7 @@ mod tests {
             aleph_ir_bin: None,
             repo_root: PathBuf::from("."),
             max_ops: 10_000,
+            corpus_files: Vec::new(),
         }
     }
 
@@ -1270,7 +2289,7 @@ mod tests {
     fn receipt_digest_roundtrip_and_tamper() {
         let dir = std::env::temp_dir().join("ops_test_receipts");
         let c = cfg(&dir);
-        let receipts = run_demands(&c, "T-1 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1\n");
+        let receipts = run_demands(&c, "T-1 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1\n").expect("run");
         assert_eq!(receipts.len(), 1);
         let line = receipts[0].to_json();
         let recomputed = verify_receipt_line(&line).expect("digest recomputes");
@@ -1285,7 +2304,7 @@ mod tests {
         let dir = std::env::temp_dir().join("ops_test_reuse");
         let c = cfg(&dir);
         let text = "A-1 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1\nA-2 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1\n";
-        let receipts = run_demands(&c, text);
+        let receipts = run_demands(&c, text).expect("run");
         assert_eq!(receipts[0].demand_key, receipts[1].demand_key);
         assert_eq!(receipts[1].disposition, OpsDisposition::Reused);
         let _ = std::fs::remove_dir_all(&dir);
@@ -1295,9 +2314,140 @@ mod tests {
     fn false_identity_rejected_with_counterexample() {
         let dir = std::env::temp_dir().join("ops_test_false");
         let c = cfg(&dir);
-        let receipts = run_demands(&c, "F-1 | identity | stmt=(x+1)**2 == x**2 + 1\n");
+        let receipts = run_demands(&c, "F-1 | identity | stmt=(x+1)**2 == x**2 + 1\n").expect("run");
         assert_eq!(receipts[0].disposition, OpsDisposition::Rejected);
         assert!(receipts[0].verification.contains("counterexample"));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Corrective pass: EVERY material field of a v2 receipt is
+    /// digest-bound. Mutating any one of them must break verification
+    /// (the run-001 OE-011 check covered a single field).
+    #[test]
+    fn digest_binds_every_material_field() {
+        let dir = std::env::temp_dir().join("ops_test_bind_all");
+        let c = cfg(&dir);
+        let receipts = run_demands(&c, "B-1 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1\n").expect("run");
+        let line = receipts[0].to_json();
+        let digest = receipts[0].digest.clone();
+        assert_eq!(verify_receipt_line(&line).unwrap(), digest);
+        for (field, forged) in [
+            ("verification", "forged-pass"),
+            ("disposition", "REJECTED"),
+            ("obstruction", "none"),
+            ("repair_or_lift", "forged-repair"),
+            ("woland_admission", "ADMITTED forged"),
+            ("woland_terminal", "ForgedTerminal"),
+            ("woland_reason", "forged"),
+            ("can_continue", "forged"),
+            ("demand", "B-1 | identity | stmt=x == x"),
+            ("kind", "coda_packet"),
+        ] {
+            let tampered = tamper_line(&line, field, forged);
+            assert_ne!(
+                verify_receipt_line(&tampered).unwrap_or_default(),
+                digest,
+                "mutating field {field} must break the digest"
+            );
+        }
+        // Expenditure is bound too.
+        let tampered = line.replace("\"llm_calls\":0", "\"llm_calls\":7");
+        assert_ne!(verify_receipt_line(&tampered).unwrap_or_default(), digest);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Corrective pass: bridge verification is typed. Nested,
+    /// mistyped, or string-embedded `verified` must NOT verify.
+    #[test]
+    fn bridge_verification_is_typed() {
+        assert_eq!(
+            bridge_verified("{\"verified\":true}").unwrap().0,
+            true
+        );
+        assert_eq!(
+            bridge_verified("{\"verified\":false}").unwrap().0,
+            false
+        );
+        assert!(bridge_verified("{\"detail\":{\"verified\":true}}").is_err());
+        assert!(bridge_verified("{\"verified\":\"true\"}").is_err());
+        assert!(bridge_verified("{\"verified\":1}").is_err());
+        assert!(bridge_verified("{\"detail\":\"\\\"verified\\\":true\"}").is_err());
+        assert!(bridge_verified("not json").is_err());
+        assert!(bridge_verified("[{\"verified\":true}]").is_err());
+    }
+
+    /// Corrective pass: a demand-provided local budget larger than
+    /// the global remaining budget cannot buy extra operations.
+    /// Global max_ops is 4 here (each demand also charges the
+    /// terminal reserve in `finish`), the demand asks for 8 attempts
+    /// with a local budget of 1000 — the loop must stall on the
+    /// GLOBAL budget, and the receipt must say the cap was the min.
+    #[test]
+    fn local_budget_cannot_bypass_global() {
+        let dir = std::env::temp_dir().join("ops_test_budget");
+        let mut c = cfg(&dir);
+        c.max_ops = 4;
+        let text = "K-1 | signed_repair | graph=4;0,1,0;0,2,1;0,3,0;1,2,0;1,3,0;2,3,0 | protected=0,2,3 | attempts=8 | budget=1000\n";
+        let receipts = run_demands(&c, text).expect("run");
+        assert_eq!(receipts[0].disposition, OpsDisposition::Stalled);
+        assert!(
+            receipts[0].repair_or_lift.contains("cap = min(local 1000, global remaining"),
+            "repair note must record the effective cap, got: {}",
+            receipts[0].repair_or_lift
+        );
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Corrective pass: persistence failures are surfaced, and a
+    /// corrupt store aborts the run instead of being read as empty.
+    #[test]
+    fn persistence_failure_and_corrupt_store_are_surfaced() {
+        // Append failure with a loadable store: the store dir exists
+        // and holds no receipts.jsonl (load = empty store), but the
+        // append temp path is a directory, so the temp write fails.
+        let dir = std::env::temp_dir().join("ops_test_persist_fail");
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(dir.join("receipts.jsonl.tmp")).unwrap();
+        let c = cfg(&dir);
+        let receipts = run_demands(&c, "P-1 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1\n")
+            .expect("run completes; persistence failure is per-receipt");
+        assert!(
+            receipts[0].persistence.starts_with("FAILED"),
+            "persistence must be surfaced, got: {}",
+            receipts[0].persistence
+        );
+        let _ = std::fs::remove_dir_all(&dir);
+
+        // Corrupt store: a line whose digest does not verify.
+        let dir = std::env::temp_dir().join("ops_test_corrupt");
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(
+            dir.join("receipts.jsonl"),
+            "{\"id\":\"X\",\"kind\":\"identity\",\"demand\":\"d\",\"demand_key\":\"k\",\"digest\":\"deadbeef\"}\n",
+        )
+        .unwrap();
+        let c2 = cfg(&dir);
+        let err = run_demands(&c2, "P-2 | identity | stmt=x == x\n")
+            .expect_err("corrupt store must abort the run");
+        assert!(err.contains("corrupt"), "error must name corruption: {err}");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Corrective pass: Woland admission can refuse a demand BEFORE
+    /// any mathematics executes (negative control), and the refusal
+    /// is recorded distinctly from the terminal gate.
+    #[test]
+    fn admission_refuses_malformed_demand_before_execution() {
+        let dir = std::env::temp_dir().join("ops_test_admission");
+        let c = cfg(&dir);
+        let receipts = run_demands(&c, "N-1 | identity | stmt=(x+1)**2\n").expect("run");
+        assert_eq!(receipts[0].disposition, OpsDisposition::Residual);
+        assert!(receipts[0].woland_admission.contains("REFUSED"));
+        assert!(receipts[0]
+            .verification
+            .contains("admission refused"));
+        assert!(receipts[0].operads.is_empty());
         let _ = std::fs::remove_dir_all(&dir);
     }
 }
