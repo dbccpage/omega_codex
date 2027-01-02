@@ -37,6 +37,7 @@ class RunConfig:
     max_call_cost_usd: str = "0.05"
     max_tokens_per_call: int = 1400
     max_context_chars: int = 10000
+    carried_cost_usd: str = "0"
 
 
 def inspect_reply(text: str) -> tuple[str, Proposal | None, dict | None]:
@@ -95,6 +96,7 @@ class NanoEngine:
         self.routed = routed
         if min(config.max_calls, config.max_tokens_per_call, config.max_context_chars) < 1:
             raise ValueError("run limits must be positive")
+        self.carried_cost = dollars(config.carried_cost_usd)
         self.cap = dollars(config.max_total_cost_usd) if config.max_total_cost_usd else None
         self.hold = dollars(config.max_call_cost_usd) if config.max_call_cost_usd else None
 
@@ -122,7 +124,7 @@ class NanoEngine:
                 dollars(row["hold_usd"] if result is None or result["cost_usd"] is None
                         else result["cost_usd"])
                 for row, result in calls
-            )
+            ) + self.carried_cost
             if request_fields is None:
                 findings = [dict(result or {}, step=row["step"]) for row, result in calls]
                 prompt = build_prompt(self.config.question, step, findings, self.config.max_context_chars)

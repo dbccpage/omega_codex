@@ -16,7 +16,9 @@ python -m walks.two_ships_frontier.run openrouter --ledger /tmp/frontier-live.js
 python -m walks.two_ships_frontier.run report --ledger /tmp/frontier-live.jsonl
 ```
 
-Use a persistent ledger path for a live campaign. Reuse the same path and output limit to resume. Use `--steps` for a limited batch. Ctrl-C stops the operator process. An interrupted dispatch remains in the ledger with its cost reservation, and resume advances to the next scheduled move. A transport error suspends the batch. Reusing a ledger with different frozen inputs is refused.
+Use a persistent ledger path for a live campaign. Reuse the same path and output limit to resume. Use `--steps` for a limited batch. Ctrl-C stops the operator process. An interrupted dispatch remains in the ledger with its cost reservation, and resume advances to the next scheduled move. A transport error suspends the batch. Reusing a ledger with different frozen inputs is refused. For a fresh attempt after a settled
+pilot, pass the pilot file to `--carry-ledger` to charge its reported spend and any unknown
+charge reservations to the same $1.50 walk cap. The new ledger records the pilot hash.
 
 The live runner resolves `OPENROUTER_API_KEY` through the Woland credential resolver. It accepts a Cloud HTTP secret for `openrouter.ai`, the environment variable, or a local credential file. Use `--env-file` for an explicit path. The default checks the checkout's `.ENV` and lets the resolver discover `.env`.
 
@@ -32,7 +34,7 @@ Routing uses the one-based scheduled ID. The first matching rule in this order w
 | 8 | `upstage/solar-mini-4-5` |
 | Otherwise | `deepseek/deepseek-v4.1-flash-1214` |
 
-Nano reserves cost before POST using OpenRouter's configured unit-price ceilings, the input byte count plus framing allowance, and the full completion-token limit. The ceilings are $0.25 per call and $1.50 for the walk. OpenRouter receives the price ceilings and the completion limit with fallbacks disabled. Nano reconciles reported charges and usage against each reservation. Unknown charges keep their reservation. The cost bound depends on provider compliance with routing, token limits and billing, and on the conservative input allowance. OpenRouter's per-request price filter is a unit-price filter.
+Nano reserves cost before POST using OpenRouter's configured unit-price ceilings, the input byte count plus framing allowance, and the full completion-token limit. The ceilings are $0.25 per call and $1.50 for the walk. OpenRouter receives the price ceilings and the completion limit with fallbacks disabled. The live campaign disables dedicated reasoning tokens to leave the completion allowance for the visible research record. Nano reconciles reported charges and usage against each reservation. Unknown charges keep their reservation. The cost bound depends on provider compliance with routing, token limits and billing, and on the conservative input allowance. OpenRouter's per-request price filter is a unit-price filter.
 
 ## Evidence
 

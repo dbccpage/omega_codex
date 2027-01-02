@@ -107,12 +107,14 @@ class OpenRouterProvider:
     def __init__(
         self, model: str, *, api_key: str | None = None, timeout: float = 600,
         rates: tuple[str, str] | None = None, canonical_id: str | None = None,
+        reasoning_effort: str = "low",
     ):
         self.model = model
         self.api_key = api_key or os.environ.get("OPENROUTER_API_KEY")
         if not self.api_key:
             raise RuntimeError("OPENROUTER_API_KEY is not configured")
         self.timeout = timeout
+        self.reasoning_effort = reasoning_effort
         self.served_ids = [model, canonical_id] if canonical_id and canonical_id != model else [model]
         self.rates = tuple(map(Decimal, rates)) if rates is not None else None
         if self.rates is not None and not all(rate.is_finite() and rate > 0 for rate in self.rates):
@@ -128,6 +130,7 @@ class OpenRouterProvider:
         cost = (input_bound * prompt_rate + request["max_output_tokens"] * completion_rate) / 1_000_000
         return {
             "max_input_tokens": input_bound, "served_model_ids": self.served_ids,
+            "reasoning": {"effort": self.reasoning_effort, "exclude": True},
             "cost_usd": format(cost.quantize(Decimal("0.000000000001"), rounding=ROUND_CEILING), "f"),
             "max_price": {"prompt": str(prompt_rate), "completion": str(completion_rate), "request": "0"},
         }
@@ -143,7 +146,7 @@ class OpenRouterProvider:
                 allow_fallbacks=False, sort="latency",
                 max_price={key: float(value) for key, value in quote["max_price"].items()},
             )
-            parameters.update(transforms=[], reasoning={"effort": "low"})
+            parameters.update(transforms=[], reasoning=quote["reasoning"])
         body = json.dumps({
             "model": self.model, "messages": [
                 {"role": "system", "content": request["system"]},

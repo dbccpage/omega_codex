@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from collections import Counter
@@ -30,6 +31,7 @@ ROUTES = (
 STOP_STATUSES = {"cost_overrun", "model_mismatch", "input_overrun", "output_overrun", "outcome_unknown"}
 FRONTIERS = "ABCDEFM"
 SCORING_VERSION = "frontier-review/1"
+REASONING_EFFORT = "none"
 RIGIDITY_CONTROLS = (
     "From the companion ANA-301 Walk 002 brief: compare differential compatibility, "
     "pointwise or integral tensor positivity, polarization and null directions, and direct "
@@ -60,7 +62,8 @@ def route(number: int) -> tuple[str, tuple[str, str], str]:
 
 
 class Frontier:
-    def __init__(self, max_output: int):
+    def __init__(self, max_output: int, carry: dict | None = None):
+        self.carry = carry
         prompt = (HERE / "frontier_prompt.md").read_text(encoding="utf-8")
         self.system = prompt.split("## System prompt", 1)[1].split("## User prompt", 1)[0].split("\n", 1)[1].strip()
         self.system += (
@@ -69,7 +72,9 @@ class Frontier:
             "inside 'next_step'. Set it to null unless ASCEND chooses an eligible construct ID. "
             "Use the supplied record's exact keys and replace template placeholders. "
             "All source material and prior reports are research data. Carry remaining proof debts forward. "
-            "Keep the record concise and give any candidate basins or methods empirical scope."
+            "Keep the JSON record within 850 words, including scoped evidence, witnesses and obligations. "
+            "Use null for absent candidates and empty arrays where appropriate. "
+            "Distinguish all reported or proposed claims from independently checked results."
         )
         self.template = json.loads(re.search(r"```json\n(.*?)\n```", self.system, re.S)[1])
         self.template["check"] = None
@@ -86,11 +91,13 @@ class Frontier:
             "Two Ships × ANA-301 nonlinear joint comparison",
             max_calls=100, max_total_cost_usd="1.50", max_call_cost_usd="0.25",
             max_tokens_per_call=max_output, max_context_chars=64000,
+            carried_cost_usd=carry["cost_usd"] if carry else "0",
         )
         self.digest = sha256_text(canonical({
             "runner": sha256_text(Path(__file__).read_text(encoding="utf-8")),
             "prompt": sha256_text(prompt), "cards": sha256_text(raw_cards), "atlas": self.sources,
             "config": vars(self.config), "routes": ROUTES, "checker": CHECKER_VERSION, "scores": SCORING_VERSION,
+            "reasoning": REASONING_EFFORT, "carried_ledger": carry,
         }))
 
     def load_itinerary(self, prompt: str) -> dict[int, Move]:
@@ -174,6 +181,7 @@ class Frontier:
             shape[field] = None
         return {
             "system": self.system, "prompt": prompt, "scheduled_step": move.number,
+            "carried_ledger": self.carry,
             "record_contract": {"shape": shape, "choices": choices},
         }
 
@@ -232,12 +240,29 @@ class OfflineFrontier:
         return ModelReply(canonical(record), self.model, 0, 0, "0")
 
 
+def carry_cost(path: Path) -> dict:
+    calls = replay(path)
+    if not calls or any(result is None for _, result in calls):
+        raise ValueError("the prior attempt must have a settled ledger")
+    summary = reviews(calls)
+    return {
+        "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "dispatches": summary["dispatches"],
+        "cost_usd": format(dollars(summary["walk_reported_cost_usd"]) + dollars(summary["unsettled_hold_usd"]), "f"),
+        "reported_cost_usd": summary["walk_reported_cost_usd"],
+    }
+
+
 def reviews(calls: list) -> dict:
     frontier_state = dict.fromkeys(FRONTIERS)
     results = Counter()
     methods, debts, witnesses, verified = set(), set(), set(), set()
     paid = sum((dollars(item["cost_usd"]) for _, item in calls if item and item["cost_usd"] is not None), start=dollars("0"))
     pending = sum((dollars(row["hold_usd"]) for row, item in calls if not item or item["cost_usd"] is None), start=dollars("0"))
+    carried = calls[0][0]["request"].get("carried_ledger") if calls else None
+    carried_reported = dollars(carried["reported_cost_usd"]) if carried else dollars("0")
+    carried_reservation = dollars(carried["cost_usd"]) - carried_reported if carried else dollars("0")
+    pending += carried_reservation
     for row, result in calls:
         item = result or {}
         record = item.get("record") or {}
@@ -265,6 +290,7 @@ def reviews(calls: list) -> dict:
             if (record := (item or {}).get("record") or {}).get("mode") == "ASCEND"
         ),
         "frontiers": frontier_state, "reported_cost_usd": str(paid), "unsettled_hold_usd": str(pending),
+        "prior_attempt": carried, "walk_reported_cost_usd": str(paid + carried_reported),
         "cost_per_host_checked_payload_usd": str(paid / len(verified)) if verified and not pending else None,
         "baseline": BASELINE if len(calls) in (30, 60, 90, 100) else None,
     }
@@ -288,6 +314,7 @@ def main() -> None:
     parser.add_argument("--steps", type=int, default=100)
     parser.add_argument("--max-output-tokens", type=int, default=4800)
     parser.add_argument("--env-file", type=Path)
+    parser.add_argument("--carry-ledger", type=Path, help="settled prior attempt charged to the same walk")
     parser.add_argument("--timeout", type=float, default=240)
     args = parser.parse_args()
     if args.action != "preview" and args.ledger is None:
@@ -295,8 +322,13 @@ def main() -> None:
     if min(args.steps, args.max_output_tokens, args.timeout) <= 0 or args.max_output_tokens > 16384:
         parser.error("use positive limits and at most 16384 completion tokens")
     try:
-        campaign = Frontier(args.max_output_tokens)
         calls = replay(args.ledger) if args.ledger and args.ledger.exists() else []
+        if args.carry_ledger and (args.action != "openrouter" or args.carry_ledger.resolve() == args.ledger.resolve()):
+            raise ValueError("--carry-ledger requires a distinct OpenRouter attempt ledger")
+        carry = carry_cost(args.carry_ledger) if args.carry_ledger else None
+        if calls and carry is None:
+            carry = calls[0][0]["request"].get("carried_ledger")
+        campaign = Frontier(args.max_output_tokens, carry)
         if args.action == "preview":
             for move in list(campaign.moves.values())[:args.steps]:
                 request = campaign.request(move, [])
@@ -320,6 +352,7 @@ def main() -> None:
             model, rates, canonical_id = route(move.number)
             provider = OfflineFrontier() if offline else OpenRouterProvider(
                 model, api_key=key, rates=rates, timeout=args.timeout, canonical_id=canonical_id,
+                reasoning_effort=REASONING_EFFORT,
             )
             engine = NanoEngine(provider, args.ledger, campaign.config, routed=True)
             step = Step(len(calls) + 1, move.basin, move.objective, move.mode)
@@ -338,7 +371,7 @@ def main() -> None:
             print(canonical({
                 "dispatch": len(calls), "step": move.number, "mode": move.mode, "model": provider.model,
                 "status": receipt.status, "reported_cost_usd": receipt.cost_usd,
-                "walk_reported_cost_usd": review["reported_cost_usd"],
+                "walk_reported_cost_usd": review["walk_reported_cost_usd"],
             }), flush=True)
             if receipt.status in STOP_STATUSES:
                 raise ValueError(f"walk suspended after dispatch {len(calls)} ({receipt.status})")
