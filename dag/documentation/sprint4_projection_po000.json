@@ -50,17 +50,27 @@
   }
  ],
  "dag_files": [
-  "dag/v2/nodes/36/der-45001.json",
-  "dag/v2/nodes/8d/der-45002.json",
-  "dag/v2/nodes/f2/der-45003.json",
-  "dag/v2/nodes/39/der-45004.json",
+  "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py",
+  "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
+  "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md",
+  "dag/v2/edges/09/edge__der-45003__derives__der-45004.json",
   "dag/v2/edges/2c/edge__der-45001__derives__der-45002.json",
-  "dag/v2/edges/fc/edge__der-45002__derives__der-45003.json",
   "dag/v2/edges/4d/edge__der-45002__derives__der-45004.json",
-  "dag/v2/edges/09/edge__der-45003__derives__der-45004.json"
+  "dag/v2/edges/fc/edge__der-45002__derives__der-45003.json",
+  "dag/v2/nodes/36/der-45001.json",
+  "dag/v2/nodes/39/der-45004.json",
+  "dag/v2/nodes/8d/der-45002.json",
+  "dag/v2/nodes/f2/der-45003.json"
  ],
- "dag_pin": "dd11a4608644d10bb5129b2f03b934afa435d4451480e4c85f7a34950851813e",
- "generator_sha256": "7addf6c9c2e6411227235802fbda78c1425e419e7b528f2b617a623fe6bc50ce",
+ "inputs": {
+  "correspondence_record_sha256": "d34488ef434f52794489319316e2fed6f69e016530dcbac6bdd2d1c01d68661a",
+  "dag_pin": "d32a441ab2c16d666501d5e1d90d2eaca4fb225663fe068a34820e6851de9073",
+  "generator_sha256": "eb64c68a9b99d4b259707fe4eeb764a52bbf62ba10fc8388ca0e9a5bf6aa712e",
+  "md_ledger_sha256": "ab7acae6ef09531df22afe0522d0ae0f8aeb5f42e13ac3822d71a15c87a6fc33",
+  "paper_sha256": "091b13386f2565014451dfcf6d6c4807338790f096447316ab8ace467adf643e",
+  "parser_sha256": "19117b038db6733bc2b80aae6d9101709c0e015cdb537cf77dd843107704b700",
+  "yaml_ledger_sha256": "d61d8b545e04bceb42f337be0ba92832246b08615b11627191d33f738d267935"
+ },
  "legacy_parity": [
   {
    "claim": "A1",
@@ -753,13 +763,6 @@
    ]
   },
   {
-   "claim": "Requirement",
-   "disposition": "CARRIED_UNRESOLVED",
-   "in_ledgers": [
-    "md"
-   ]
-  },
-  {
    "claim": "V65-CUMULANT",
    "disposition": "CARRIED_UNRESOLVED",
    "in_ledgers": [
@@ -945,6 +948,5 @@
   }
  ],
  "paper": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
- "paper_sha256": "091b13386f2565014451dfcf6d6c4807338790f096447316ab8ace467adf643e",
  "spec_version": "006-v3.2/1"
 }

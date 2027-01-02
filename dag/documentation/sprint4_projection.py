@@ -60,6 +60,8 @@ def load_edges(root):
         edges[e['edge_id']] = e
     return edges
 
+ATTESTED_EDGE_STATUSES = {'ATTESTED', 'APPROVED'}
+
 def route_validity(node_id, nodes, edges):
     by_to = {}
     for e in edges.values():
@@ -74,7 +76,7 @@ def route_validity(node_id, nodes, edges):
             return 'UNRESOLVED'
         for e in by_to.get(cur, []):
             edge_count[0] += 1
-            if e.get('gate_status') == 'LEGACY_UNATTESTED':
+            if e.get('gate_status') not in ATTESTED_EDGE_STATUSES:
                 unattested[0] = True
             frm = e['from_id']
             if color.get(frm) == 1:
@@ -94,30 +96,57 @@ def route_validity(node_id, nodes, edges):
 
 def legacy_ids(md_path, yaml_path):
     ids = {}
+    for p in (md_path, yaml_path):
+        if p and not os.path.exists(p):
+            raise FileNotFoundError(f'required legacy ledger missing: {p}')
     if md_path and os.path.exists(md_path):
-        for ln in open(md_path, encoding='utf-8'):
+        md_lines = open(md_path, encoding='utf-8').read().split('\n')
+        for i, ln in enumerate(md_lines):
+            if i + 1 < len(md_lines) and re.match(r'\|[\s\|:\-]+\|', md_lines[i + 1]):
+                continue  # a table header row, not a claim row
             m = re.match(r'\|\s*([A-Za-z0-9][A-Za-z0-9_\-]*)\s*\|', ln)
-            if m and m.group(1) not in ('Claim', 'ID', 'claim_id') and not set(m.group(1)) <= {'-'}:
+            if m and not set(m.group(1)) <= {'-'}:
                 ids.setdefault(m.group(1), set()).add('md')
     if yaml_path and os.path.exists(yaml_path):
         for m in re.finditer(r'claim_id:\s*"?([A-Za-z0-9\-]+)"?', open(yaml_path, encoding='utf-8').read()):
             ids.setdefault(m.group(1), set()).add('yaml')
     return ids
 
-def reviewed_claims(root):
-    """Claims whose semantic correspondence has a written review record.
-    Pilot: the four Q-cluster claims, reviewed in 010 sections 1-2 and 7."""
-    doc = os.path.join(root, 'dag/documentation/010_dag_sprint4_s43_completion.md')
-    if os.path.exists(doc):
-        return {('Q-DUAL', 'DER-45001'), ('Q-WITNESS', 'DER-45002'),
-                ('Q-SAT', 'DER-45003'), ('Q-PATH', 'DER-45004')}
-    return set()
+CORRESPONDENCE_RECORD = 'dag/documentation/sprint4_correspondence_record.json'
+
+def reviewed_pairs(root, report, nodes):
+    """Semantic correspondence is REVIEWED only when a structured
+    record entry binds the claim's current span hash, the node's
+    current statement hash and revision, and the review document's
+    current digest. Any drift - edited statement, bumped revision,
+    emptied or edited review - returns the pair to UNREVIEWED until
+    it is re-reviewed. A missing record reviews nothing."""
+    path = os.path.join(root, CORRESPONDENCE_RECORD)
+    if not os.path.exists(path):
+        return set()
+    record = json.load(open(path))
+    doc = os.path.join(root, record.get('review_document', ''))
+    if not os.path.exists(doc) or file_hash(doc) != record.get('review_document_sha256'):
+        return set()
+    out = set()
+    for e in record.get('entries', []):
+        if e.get('outcome') != 'CORRESPONDENCE_ACCEPTED':
+            continue
+        claim = report['claims'].get(e['claim'])
+        node = nodes.get(e['node'])
+        if claim is None or node is None:
+            continue
+        if (claim['span_hash'] == e['claim_span_sha256']
+                and node.get('statement_sha256') == e['node_statement_sha256']
+                and int(node.get('revision', -1)) == int(e['node_revision'])):
+            out.add((e['claim'], e['node']))
+    return out
 
 def project(root, paper, md_ledger, yaml_ledger):
     nodes = load_nodes(root)
     edges = load_edges(root)
     report = parse_paper(os.path.join(root, paper) if not os.path.isabs(paper) else paper, nodes)
-    reviewed = reviewed_claims(root)
+    reviewed = reviewed_pairs(root, report, nodes)
     involved = set()
     claims = []
     for cid in sorted(report['claims']):
@@ -154,8 +183,17 @@ def project(root, paper, md_ledger, yaml_ledger):
                                              'MISSING' if 'MISSING' in stats else
                                              'VERIFIED' if stats else 'NO_ARTIFACTS')
                 rec['mathematical_verification'] = VERIFICATION_MAP.get(node.get('status_detail'), 'UNCLASSIFIED')
-                kinds = {a.get('kind') for a in node.get('artifacts', [])}
-                rec['mechanized_authority'] = 'LEAN_CORE' if 'lean_decl' in kinds else 'NONE'
+                rec['mechanized_authority'] = 'NONE'
+                for a in node.get('artifacts', []):
+                    if a.get('kind') != 'lean_decl':
+                        continue
+                    ap = os.path.join(root, a.get('file') or a.get('path', ''))
+                    digest = a.get('source_sha256') or a.get('content_sha256')
+                    receipt = a.get('receipt_path')
+                    if (os.path.exists(ap) and digest and file_hash(ap) == digest
+                            and a.get('theorems') and receipt
+                            and os.path.exists(os.path.join(root, receipt))):
+                        rec['mechanized_authority'] = 'LEAN_CORE'
                 rec['route_validity'] = route_validity(b['node'], nodes, edges)
         claims.append(rec)
     legacy = legacy_ids(os.path.join(root, md_ledger) if md_ledger else None,
@@ -178,17 +216,62 @@ def project(root, paper, md_ledger, yaml_ledger):
             p = os.path.join(root, 'dag/v2/edges', d, fn)
             if os.path.exists(p):
                 dag_files.append((f'dag/v2/edges/{d}/{fn}', file_hash(p)))
-    dag_pin = hashlib.sha256(json.dumps(dag_files, sort_keys=True).encode()).hexdigest()
-    return {'spec_version': SPEC_VERSION,
-            'generator_sha256': file_hash(os.path.abspath(__file__)),
-            'paper': paper, 'paper_sha256': file_hash(os.path.join(root, paper)),
-            'dag_pin': dag_pin, 'dag_files': [p for p, _ in dag_files],
+    # extend the DAG pin over the complete traversed closure: every
+    # node visited by any route traversal, every edge traversed, and
+    # every artifact file of those nodes.
+    closure_nodes = set(involved)
+    by_to_all = {}
+    for e in edges.values():
+        if e.get('is_deductive'):
+            by_to_all.setdefault(e['to_id'], []).append(e)
+    stack = list(involved)
+    traversed_edges = set()
+    while stack:
+        cur = stack.pop()
+        for e in by_to_all.get(cur, []):
+            traversed_edges.add(e['edge_id'])
+            if e['from_id'] not in closure_nodes:
+                closure_nodes.add(e['from_id'])
+                stack.append(e['from_id'])
+    pin_files = {}
+    for nid in sorted(closure_nodes):
+        d = hashlib.sha256(nid.encode()).hexdigest()[:2]
+        rel = f'dag/v2/nodes/{d}/{nid.lower()}.json'
+        p = os.path.join(root, rel)
+        if os.path.exists(p):
+            pin_files[rel] = file_hash(p)
+        node = nodes.get(nid)
+        if node:
+            for a in node.get('artifacts', []):
+                arel = a.get('path') or a.get('file')
+                ap = os.path.join(root, arel) if arel else None
+                if arel and os.path.exists(ap):
+                    pin_files[arel] = file_hash(ap)
+    for eid in sorted(traversed_edges):
+        e = edges[eid]
+        d = hashlib.sha256(eid.encode()).hexdigest()[:2]
+        rel = f"dag/v2/edges/{d}/edge__{e['from_id'].lower()}__{e['kind']}__{e['to_id'].lower()}.json"
+        p = os.path.join(root, rel)
+        if os.path.exists(p):
+            pin_files[rel] = file_hash(p)
+    dag_pin = hashlib.sha256(json.dumps(sorted(pin_files.items()), sort_keys=True).encode()).hexdigest()
+    parser_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sprint4_binding_parser.py')
+    record_path = os.path.join(root, CORRESPONDENCE_RECORD)
+    inputs = {'paper_sha256': file_hash(os.path.join(root, paper)),
+              'generator_sha256': file_hash(os.path.abspath(__file__)),
+              'parser_sha256': file_hash(parser_path),
+              'md_ledger_sha256': file_hash(os.path.join(root, md_ledger)),
+              'yaml_ledger_sha256': file_hash(os.path.join(root, yaml_ledger)),
+              'correspondence_record_sha256': file_hash(record_path) if os.path.exists(record_path) else None,
+              'dag_pin': dag_pin}
+    return {'spec_version': SPEC_VERSION, 'inputs': inputs,
+            'paper': paper, 'dag_files': sorted(pin_files),
             'claims': claims, 'legacy_parity': parity}
 
 def render_md(proj):
     lines = ['# Generated projection — PO-000 (Sprint 4 S4.4 pilot)', '',
-             f"Spec: {proj['spec_version']} · Generator: {proj['generator_sha256'][:16]}… · "
-             f"Paper: {proj['paper_sha256'][:16]}… · DAG pin: {proj['dag_pin'][:16]}…", '',
+             f"Spec: {proj['spec_version']} · Generator: {proj['inputs']['generator_sha256'][:16]}… · "
+             f"Paper: {proj['inputs']['paper_sha256'][:16]}… · DAG pin: {proj['inputs']['dag_pin'][:16]}…", '',
              'Dimensions are independent by contract; no flattened verdict is computed.', '',
              '| Claim | Node | Integrity | Evidence ref | Evidence integrity | Correspondence | Verification | Mechanized authority | Route |',
              '| --- | --- | --- | --- | --- | --- | --- | --- | --- |']

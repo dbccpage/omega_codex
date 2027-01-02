@@ -31,7 +31,8 @@ def edge_rel(eid):
 
 def build(root):
     tmp = tempfile.mkdtemp()
-    for rel in [PAPER, MDL, YML, TESTF, 'dag/documentation/010_dag_sprint4_s43_completion.md'] + \
+    for rel in [PAPER, MDL, YML, TESTF, 'dag/documentation/010_dag_sprint4_s43_completion.md',
+                'dag/documentation/sprint4_correspondence_record.json'] + \
                [node_rel(n) for n in NODES] + [edge_rel(e) for e in EDGES]:
         dst = os.path.join(tmp, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -150,6 +151,54 @@ def main():
     a = json.dumps(P.project(root, PAPER, MDL, YML), indent=1, sort_keys=True)
     b = json.dumps(P.project(root, PAPER, MDL, YML), indent=1, sort_keys=True)
     R['T16_byte_identical_replay'] = a == b
+    # --- corrective pass controls (L4 review of PR #2058) ---
+    # T17 edge with gate_status removed cannot certify a route
+    t = build(root)
+    ep = os.path.join(t, edge_rel('EDGE::DER-45002::derives::DER-45003'))
+    e = json.load(open(ep)); del e['gate_status']; json.dump(e, open(ep, 'w'), indent=1, sort_keys=True)
+    R['T17_missing_gate_status_fails_closed'] = claim(proj(t), 'Q-SAT')['route_validity'] == 'UNATTESTED'
+    # T18 edge with an unknown gate_status cannot certify
+    t = build(root)
+    e = json.load(open(ep)); e['gate_status'] = 'SOME_FUTURE_VALUE'; json.dump(e, open(ep, 'w'), indent=1, sort_keys=True)
+    R['T18_unknown_gate_status_fails_closed'] = claim(proj(t), 'Q-SAT')['route_validity'] == 'UNATTESTED'
+    # T19 fabricated lean_decl artifact (nonexistent file) confers nothing
+    t = build(root)
+    def fake_lean(x):
+        x['artifacts'].append({'kind': 'lean_decl', 'file': 'fm/lean/DoesNotExist.lean',
+                               'source_sha256': 'a' * 64, 'theorems': ['fake'], 'receipt_path': 'dag/nope.json'})
+    edit_node(t, 'DER-45002', fake_lean)
+    R['T19_fake_lean_artifact_no_authority'] = claim(proj(t), 'Q-WITNESS')['mechanized_authority'] == 'NONE'
+    # T20 the paper itself designated an unpinned lean_decl confers nothing
+    t = build(root)
+    def paper_lean(x):
+        x['artifacts'].append({'kind': 'lean_decl', 'file': PAPER, 'theorems': ['fake']})
+    edit_node(t, 'DER-45002', paper_lean)
+    R['T20_unpinned_lean_designation_no_authority'] = claim(proj(t), 'Q-WITNESS')['mechanized_authority'] == 'NONE'
+    # T21 stale review: node statement revised after review -> correspondence lapses
+    t = build(root)
+    def revise2(x):
+        x['statement'] = x['statement'] + ' Revised after review.'
+        x['statement_sha256'] = hashlib.sha256(x['statement'].encode()).hexdigest()
+        x['revision'] += 1
+    edit_node(t, 'DER-45001', revise2)
+    R['T21_stale_review_lapses'] = claim(proj(t), 'Q-DUAL')['semantic_correspondence'] == 'UNREVIEWED'
+    # T22 emptying the review document lapses every correspondence and changes the output
+    t = build(root)
+    open(os.path.join(t, 'dag/documentation/010_dag_sprint4_s43_completion.md'), 'w').write('')
+    c = claim(proj(t), 'Q-DUAL')
+    R['T22_emptied_review_doc_lapses'] = c['semantic_correspondence'] == 'UNREVIEWED'
+    # T23 a missing YAML ledger is loud, not silent
+    t = build(root)
+    os.remove(os.path.join(t, YML))
+    try:
+        proj(t); R['T23_missing_ledger_is_loud'] = False
+    except FileNotFoundError:
+        R['T23_missing_ledger_is_loud'] = True
+    # T24 transitive closure is pinned: mutating an ancestor node's file changes the DAG pin
+    t = build(root)
+    base_pin = proj(t)['inputs']['dag_pin']
+    edit_node(t, 'DER-45001', lambda x: x.update(title=x['title'] + ' (mutated)'))
+    R['T24_transitive_closure_pinned'] = proj(t)['inputs']['dag_pin'] != base_pin
     for k, v in R.items():
         print(f'  {k}: {"PASS" if v else "FAIL"}')
     ok = all(R.values())
