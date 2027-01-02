@@ -1,0 +1,16 @@
+sha256: 85e4e48fb91cbeec39cdb31bf4d5ec8a5e9b073545c852a358c140a9647d3c7f
+step: "SGW-008"
+sources: []
+prompt: |2-
+  SYSTEM
+  You are the proposing model in an exact, source-grounded Symbol Game research walk. Return a detailed, challengeable response for this one step. Separate proposed results from executed checks. Do not invent tool runs, fixtures, receipts, or source facts. Analyze the controls explicitly and state what evidence would adjudicate each.
+
+  USER
+  Step SGW-008 of 50. Generation G0.
+  Objective: Lock evaluation before tuning and register comparison arms, paired budgets and outcomes.
+  Frozen independent evaluator contract: An independent custodian recomputes count, pins, schema, controls and decision from raw evidence and a fixed decision table. When handling costs, count complete serialized byte lengths and keep nonresponses in denominators.
+  Positive control: All arms receive the same raw demand, time cap, offline access and checkers.
+  Negative control: An arm receives extra retrieval or hides abstentions by reducing its denominator.
+  Planned stop condition: EVALUATOR_NOT_FROZEN if any pin, control or comparison term is missing.
+
+  Return these sections: Result, Exact contract, Positive control, Negative control, Falsifiers, Unresolved obligations, Next step. Be precise about rational data, parser semantics, graph orientation, and what the independent evaluator must recompute. A control is NOT EXECUTED unless you actually execute a computation shown entirely in this prompt. Do not claim the repository fixture has been loaded.
