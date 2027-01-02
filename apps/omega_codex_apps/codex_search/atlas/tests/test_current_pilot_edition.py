@@ -5,14 +5,14 @@ import json
 import subprocess
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
+from apps.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 
 ROOT = Path(__file__).resolve().parents[5]
 
 
 def test_original_and_current_manifests_bind_their_own_git_editions():
-    original_bytes = (ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_source_manifest.json").read_bytes()
-    current = json.loads((ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_current_manifest.json").read_bytes())
+    original_bytes = (ROOT / "apps/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_source_manifest.json").read_bytes()
+    current = json.loads((ROOT / "apps/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_current_manifest.json").read_bytes())
     assert current["historical_manifest"]["sha256"] == hashlib.sha256(original_bytes).hexdigest()
     for manifest in (json.loads(original_bytes), current):
         assert {page["claim_id"] for page in manifest["pages"]} == {"DER-49", "DER-52", "OWE-3665"}
@@ -27,7 +27,7 @@ def test_original_and_current_manifests_bind_their_own_git_editions():
 def test_current_pilot_is_fresh_without_promoting_the_two_open_interpretations(tmp_path):
     bundle = RenderPilotPagesUseCase().execute(
         workspace_root=ROOT,
-        manifest_path=ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_current_manifest.json",
+        manifest_path=ROOT / "apps/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_current_manifest.json",
         out_root=tmp_path / "exports",
         edition_label="current-repaired-pilot",
     ).unwrap()

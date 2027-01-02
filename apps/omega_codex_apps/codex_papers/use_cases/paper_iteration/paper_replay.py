@@ -234,7 +234,7 @@ PAYLOAD = r"""
 
 def main() -> int:
     try:
-        from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_iteration.paper_replay import load_and_assert_payload
+        from apps.omega_codex_apps.codex_papers.use_cases.paper_iteration.paper_replay import load_and_assert_payload
     except ImportError:
         from omega_engine_operations.use_cases.paper_iteration.paper_replay import load_and_assert_payload
 

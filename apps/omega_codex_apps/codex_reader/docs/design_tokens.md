@@ -1,6 +1,6 @@
 # Omega Codex Reader — Self-Contained Design Tokens
 
-This file owns all visual tokens for `omega_engine_applications/omega_codex_apps/codex_reader/web` so the application never depends on external repositories.
+This file owns all visual tokens for `apps/omega_codex_apps/codex_reader/web` so the application never depends on external repositories.
 
 ## Typography
 

@@ -6,8 +6,8 @@ the established finite-game model/checker. No search or construct() import.
 
 from fractions import Fraction
 
-from omega_engine_applications.wdp_products.reference.certified_progress.model import compile_model
-from omega_engine_applications.wdp_products.reference.certified_progress.observation import refine_observation
+from apps.wdp_products.reference.certified_progress.model import compile_model
+from apps.wdp_products.reference.certified_progress.observation import refine_observation
 
 
 def check_construction(instance, built):

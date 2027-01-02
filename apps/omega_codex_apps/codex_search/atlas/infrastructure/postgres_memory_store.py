@@ -9,8 +9,8 @@ from collections.abc import Callable, Iterable, Sequence
 from contextlib import AbstractContextManager
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import ExportSummary, SnapshotRevision
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.models import ExportSummary, SnapshotRevision
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 from .postgres_dag_queries import PostgresDagQueries
 

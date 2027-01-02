@@ -13,8 +13,8 @@ import shutil
 from typing import Any, Mapping
 import uuid
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.pilot_pages_renderer import (
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.services.pilot_pages_renderer import (
     PilotBundleRenderResult,
     render_three_page_pilot_bundle,
 )

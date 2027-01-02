@@ -4,13 +4,13 @@ from __future__ import annotations
 
 from typing import Protocol
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models import (
     KwikNodeView,
     KwioNodeDeficit,
     SchemaInvariantReport,
     StageRollupRow,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import Refusal, Result
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import Refusal, Result
 
 
 class StudioSchemaAuditPort(Protocol):

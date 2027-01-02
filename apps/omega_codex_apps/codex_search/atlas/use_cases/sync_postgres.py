@@ -5,14 +5,14 @@ from __future__ import annotations
 import json
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import (
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import (
     EmbeddingProviderPort,
     ExportBundleReaderPort,
     PostgresMemorySyncPort,
     ValidatedExportBundle,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     CLAIM_EMBEDDING_DIM,
     compute_claim_content_sha256,
     format_claim_embedding_text,

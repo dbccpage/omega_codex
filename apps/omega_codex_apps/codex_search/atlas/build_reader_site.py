@@ -13,25 +13,25 @@ import tarfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     ATLAS_HOMES,
     render_thin_heatmap_html,
     select_atlas_files,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.pinned_sources import pilot_reader_links
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
+from apps.omega_codex_apps.codex_search.atlas.pinned_sources import pilot_reader_links
+from apps.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
     BuildDagV2ThinReaderUseCase,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
+from apps.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 
-PILOT_MANIFEST = "omega_engine_applications/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_current_manifest.json"
+PILOT_MANIFEST = "apps/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_current_manifest.json"
 PILOT_MANIFEST_CANDIDATES = (
     PILOT_MANIFEST,
-    "omega_engine_applications/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_source_manifest.json",
+    "apps/omega_codex_apps/codex_search/atlas/pilot_manifests/pilot_source_manifest.json",
     "plans/dag_v2/pilot_current_manifest.json",
     "plans/dag_v2/pilot_source_manifest.json",
 )
-READING_GUIDES = "omega_engine_applications/omega_codex_apps/codex_search/atlas/reading_guides"
+READING_GUIDES = "apps/omega_codex_apps/codex_search/atlas/reading_guides"
 
 
 def _git(repo: Path, *args: str) -> bytes:

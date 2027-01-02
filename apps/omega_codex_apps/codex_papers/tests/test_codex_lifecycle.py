@@ -11,9 +11,9 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from omega_engine_applications.omega_codex_apps.codex_papers.controllers.codex_cli import main
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host import HOST_VARIABLE
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_review.stages.models import StageResult
+from apps.omega_codex_apps.codex_papers.controllers.codex_cli import main
+from apps.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host import HOST_VARIABLE
+from apps.omega_codex_apps.codex_papers.use_cases.paper_review.stages.models import StageResult
 
 
 class EditionLifecycleTests(unittest.TestCase):
@@ -54,9 +54,9 @@ class EditionLifecycleTests(unittest.TestCase):
     def test_passing_rebuild_and_gate_prepare_local_author_receipt(self):
         receipt = self.root / "author.json"
         with (
-            patch("omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition.cli.rebuild_package",
+            patch("apps.omega_codex_apps.codex_papers.use_cases.paper_edition.cli.rebuild_package",
                   return_value={"success": True}),
-            patch("omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_review.stages.stages_4_to_gate.run_republication_gate",
+            patch("apps.omega_codex_apps.codex_papers.use_cases.paper_review.stages.stages_4_to_gate.run_republication_gate",
                   return_value=StageResult(99, "republication_gate", "PASS")),
         ):
             status, _, errors = self.cli("publish", "--output", receipt)
@@ -89,7 +89,7 @@ class EditionLifecycleTests(unittest.TestCase):
         (package / "__main__.py").touch()
         out = self.root / "woland.json"
         result = {"status": "DIALETHEIC_TENSION", "unresolved_objections": ["example"]}
-        with patch("omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition.cli.subprocess.run") as run:
+        with patch("apps.omega_codex_apps.codex_papers.use_cases.paper_edition.cli.subprocess.run") as run:
             run.return_value = subprocess.CompletedProcess([], 0, json.dumps(result).encode("utf-8"))
             status, _, _ = self.cli(
                 "swarm-review", "--runtime-root", runtime, "--runtime-python", sys.executable, "--output", out,

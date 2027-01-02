@@ -16,9 +16,9 @@ import unittest
 from unittest.mock import patch
 import urllib.error
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers.cli_memory import build_memory_parser
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers.container import AtlasContainer
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import (
+from apps.omega_codex_apps.codex_search.atlas.controllers.cli_memory import build_memory_parser
+from apps.omega_codex_apps.codex_search.atlas.controllers.container import AtlasContainer
+from apps.omega_codex_apps.codex_search.atlas.domain.models import (
     HEAD_EXCERPT_BYTES,
     MAX_INLINE_BLOB_BYTES,
     DagNodeId,
@@ -33,30 +33,30 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models
     VectorStoreLocator,
     parse_artifact_locator,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     evaluate_locator_health,
     parse_subject_taxonomy,
     truncate_oversized_blob,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.export_bundle_fs import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.export_bundle_fs import (
     FileSystemExportBundleReader,
     FileSystemExportBundleWriter,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.graph_store_adapter import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.graph_store_adapter import (
     PostgresGraphStoreAdapter,
     ShardedDagV2GraphAdapter,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.openai_adapter import UrllibOpenAIVectorStoreAdapter
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_store import PostgresResearchMemoryStore
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.sqlite_memory_store import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.openai_adapter import UrllibOpenAIVectorStoreAdapter
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_store import PostgresResearchMemoryStore
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.sqlite_memory_store import (
     SqliteResearchMemoryStore,
     init_db,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.vector_store_sync_adapter import VectorStoreSyncAdapter
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.build_memory_db import BuildMemoryDbUseCase
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.export_snapshot import ExportSnapshotUseCase
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.sync_vector_store import SyncVectorStoreUseCase
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.vector_store_sync_adapter import VectorStoreSyncAdapter
+from apps.omega_codex_apps.codex_search.atlas.use_cases.build_memory_db import BuildMemoryDbUseCase
+from apps.omega_codex_apps.codex_search.atlas.use_cases.export_snapshot import ExportSnapshotUseCase
+from apps.omega_codex_apps.codex_search.atlas.use_cases.sync_vector_store import SyncVectorStoreUseCase
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
 SCHEMA_SQL = Path(__file__).resolve().parents[1] / "supabase_research_memory_schema.sql"
@@ -65,7 +65,7 @@ VECTOR_WORKFLOW_PY = REPO_ROOT / "apps" / "codex_search" / "vector_store_workflo
 
 class _FakeMemStoreForSync:
     def get_active_embedding_hashes(self, previous: str, current: str | None = None):
-        from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import Ok
+        from apps.omega_codex_apps.codex_search.atlas.domain.rop import Ok
 
         return Ok(
             (

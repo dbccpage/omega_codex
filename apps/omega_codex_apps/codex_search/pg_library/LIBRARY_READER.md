@@ -38,23 +38,23 @@ Run from the repository root.
 
 ```powershell
 # Packet of passages for a question (start here)
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader packet "sheaf cohomology as the obstruction to gluing local sections" --token-budget 3000
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.library_reader packet "sheaf cohomology as the obstruction to gluing local sections" --token-budget 3000
 
 # Restrict to library floors (repeatable), e.g. 02 higher category theory, 04 sheaf theory
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader packet "Segal conditions for operads" --floor 02
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.library_reader packet "Segal conditions for operads" --floor 02
 
 # Ranked cards without text
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader search "Page Wootters clock" --limit 8
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.library_reader search "Page Wootters clock" --limit 8
 
 # Exact stored text of a span plus one neighbouring span on each side
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader read 17537:174 --neighbors 1
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.library_reader read 17537:174 --neighbors 1
 
 # Nearest spans in other works, from the span's stored vector (no query embedding)
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader related 17537:174
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.library_reader related 17537:174
 
 # Catalog card by book number, LIB id, arXiv id, or filename; corpus census
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader work LIB-000002
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader census
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.library_reader work LIB-000002
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.library_reader census
 ```
 
 A refused input prints `{"status": "REFUSED", "reason": ...}` and exits 2.
@@ -70,7 +70,7 @@ A refused input prints `{"status": "REFUSED", "reason": ...}` and exits 2.
   "mcpServers": {
     "omega-library": {
       "command": "py",
-      "args": ["-3.12", "-m", "omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_mcp"],
+      "args": ["-3.12", "-m", "apps.omega_codex_apps.codex_search.pg_library.library_mcp"],
       "cwd": "C:/Users/a343o/source/repos/omega_codex_1"
     }
   }
@@ -89,8 +89,8 @@ It makes no database writes. Receipts from 2026-12-08 at git `605af36fd5` are in
 [benchmarks/](benchmarks/).
 
 ```powershell
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.token_cost_benchmark --out omega_engine_applications/omega_codex_apps/codex_search/pg_library/benchmarks/token_cost_receipt.json
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.token_cost_benchmark --skip-library --chunk-words 96 --overlap-words 16 --k 8 --out omega_engine_applications/omega_codex_apps/codex_search/pg_library/benchmarks/token_cost_receipt_code_w96_k8.json
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.token_cost_benchmark --out apps/omega_codex_apps/codex_search/pg_library/benchmarks/token_cost_receipt.json
+py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.token_cost_benchmark --skip-library --chunk-words 96 --overlap-words 16 --k 8 --out apps/omega_codex_apps/codex_search/pg_library/benchmarks/token_cost_receipt_code_w96_k8.json
 ```
 
 Cost measure for both parts: input tokens of the text handed to a model,
@@ -157,7 +157,7 @@ and `derivation`.
 ## Tests
 
 ```powershell
-py -3.12 -m pytest omega_engine_applications/omega_codex_apps/codex_search/pg_library/test_library_reader.py -q -p no:cacheprovider
+py -3.12 -m pytest apps/omega_codex_apps/codex_search/pg_library/test_library_reader.py -q -p no:cacheprovider
 ```
 
 The pure tests (RRF fusion, budget filling, truncation, omissions, input

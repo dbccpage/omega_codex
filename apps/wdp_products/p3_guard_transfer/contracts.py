@@ -11,8 +11,8 @@ from typing import Literal, Protocol
 
 from pydantic import Field, field_validator, model_validator
 
-from omega_engine_applications.wdp_products.base import FrozenModel
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal, is_rational_text
+from apps.wdp_products.base import FrozenModel
+from apps.wdp_products.kernel.contracts import TypedRefusal, is_rational_text
 
 
 class GuardRule(FrozenModel):

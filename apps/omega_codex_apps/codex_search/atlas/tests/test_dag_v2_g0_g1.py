@@ -9,7 +9,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     ATLAS_25_MANIFEST,
     CorrespondenceStatus,
     ObligationEvidenceRecord,
@@ -26,7 +26,7 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.servic
     validate_pilot_source_manifest,
     verify_atlas_25_inventory,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
+from apps.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
     BuildDagV2ThinReaderUseCase,
     VerifyAtlas25CustodyUseCase,
     resolve_atlas_25_dir,

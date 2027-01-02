@@ -29,7 +29,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.host_verifier import (
+from apps.omega_codex_apps.codex_search.discovery.host_verifier import (
     compute_dependency_environment_hash,
     make_verification_fields,
 )

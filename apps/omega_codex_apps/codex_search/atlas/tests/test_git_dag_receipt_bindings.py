@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.git_dag_projection import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.git_dag_projection import (
     GitDagProjection,
     _f2_manifest_paths,
     canonical_bytes,

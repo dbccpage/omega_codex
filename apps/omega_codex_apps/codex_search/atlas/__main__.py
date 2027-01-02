@@ -1,4 +1,4 @@
-"""Unified `python -m omega_engine_applications.omega_codex_apps.codex_search.atlas` CLI entry point."""
+"""Unified `python -m apps.omega_codex_apps.codex_search.atlas` CLI entry point."""
 
 from __future__ import annotations
 
@@ -34,7 +34,7 @@ DISPATCH = {
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="python -m omega_engine_applications.omega_codex_apps.codex_search.atlas", description="Omega Codex Atlas unified CLI.")
+    parser = argparse.ArgumentParser(prog="python -m apps.omega_codex_apps.codex_search.atlas", description="Omega Codex Atlas unified CLI.")
     parser.add_argument("command", choices=sorted(DISPATCH), help="Atlas command to invoke")
     parser.add_argument("args", nargs=argparse.REMAINDER, help="Arguments forwarded to the subcommand")
     ns = parser.parse_args(list(argv) if argv is not None else None)

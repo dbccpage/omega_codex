@@ -6,7 +6,7 @@ import hashlib
 import json
 from collections.abc import Mapping, Sequence
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models import (
     AtlasFileDescriptor,
     BucketCode,
     ClosureInput,
@@ -26,14 +26,14 @@ from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.mode
     StageKey,
     StatusDetail,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
     Ok,
     Refusal,
     Result,
     StudioErrorCode,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services.closure_hasher import (
+from apps.omega_codex_apps.codex_studio.backend.domain.services.closure_hasher import (
     compute_transitive_closures,
 )
 

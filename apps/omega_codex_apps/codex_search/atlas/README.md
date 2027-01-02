@@ -5,8 +5,8 @@ settings and keeps multiple committed editions. Git retains the source and
 evidence bytes. Run these commands at the repository root after committing:
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py build-packet "OWE-51 DER-52" --token-budget 3000
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py build-packet "OWE-51 DER-52" --token-budget 3000
 ```
 
 The refresh reads committed Git blobs and streams bounded PostgreSQL COPY
@@ -37,8 +37,8 @@ queues, card checks and source fetches work without new embeddings.
 SQLite remains an explicitly selected offline cache for existing bundles:
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py --backend sqlite --db LOCAL_CACHE.sqlite3 build-db --export-dir EXISTING_BUNDLE
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py --db LOCAL_CACHE.sqlite3 get-result DER-52
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py --backend sqlite --db LOCAL_CACHE.sqlite3 build-db --export-dir EXISTING_BUNDLE
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py --db LOCAL_CACHE.sqlite3 get-result DER-52
 ```
 
 There is no automatic fallback to SQLite when PostgreSQL is unavailable.
@@ -52,16 +52,16 @@ Use the packet as the initial research prompt. Read its terms, evidence state, s
 To read a source, use the packet’s snapshot revision, repository path, and both endpoints of its line span. Use the values from the selected passage or card. A canonical card or asserted prose section is preferred. A `dag_statement` span points directly to the claim’s statement in the committed DAG. A `registered_mention` identifies a source line that names the claim.
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py fetch-source PATH --revision COMMIT --start-line FIRST --end-line LAST
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py fetch-source PATH --revision COMMIT --start-line FIRST --end-line LAST
 ```
 
 ## Choose a slice
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py work-queue --limit 0
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py work-queue --queue Q4 --subject 68Q45 --limit 10
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py search "quotient" --subject 68Q45 --limit 8
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py get-dependencies DER-52 --depth 2 --term-cluster
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py work-queue --limit 0
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py work-queue --queue Q4 --subject 68Q45 --limit 10
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py search "quotient" --subject 68Q45 --limit 8
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py get-dependencies DER-52 --depth 2 --term-cluster
 ```
 
 Result cards and bounded packets include the reviewed subject classifications from [dag/taxonomy/dag_subjects.tsv](../../../../dag/taxonomy/dag_subjects.tsv) (`MSC2020`, `PhySH`, `PhilPapers` codes, claim role, and descriptive slug). Pass `--subject` with a controlled code (such as `68Q45` or `03B`), vocabulary key (`quantum-channels`), or subject label to scope `search` or `work-queue`, or look up a claim by its descriptive slug with `get-result`.
@@ -92,8 +92,8 @@ Record a failed approach where it belongs. Write one sentence beginning with `co
 After committing the slice, run the direct PostgreSQL refresh above. Check the edited heading and compare the indexed revisions.
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md
-python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot PREVIOUS_COMMIT --snapshot CURRENT_COMMIT --limit 25
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md
+python apps/omega_codex_apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot PREVIOUS_COMMIT --snapshot CURRENT_COMMIT --limit 25
 ```
 
 The delta groups active section and chunk texts by `embedding_text_sha256`. It reports the counts of new, reused, and retired text hashes, with one indexed record ID per displayed new hash. Increase the limit to the reported new count to enumerate every changed text. Line numbers, section ordinals, and Git revisions stay in the source records. An insertion above an unchanged section updates its citation while preserving its embedding text. To compare with an index made by the older location-based exporter, export both revisions with the current format first. Existing vectors can be reused wherever their original text hash still matches. All six steps run locally.
@@ -103,7 +103,7 @@ The delta groups active section and chunk texts by `embedding_text_sha256`. It r
 Before enabling or updating hosted PostgreSQL / Supabase sync (`supabase_research_memory_schema.sql`), verify upgrading a populated pre-taxonomy database and re-applying the schema a second time (plus negative-control schema mutations):
 
 ```sh
-uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python omega_engine_applications/omega_codex_apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
+uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python apps/omega_codex_apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
 ```
 
 For the multi-store Gemini workflow across PostgreSQL, FTS, vector stores, `atlas/papers/`, indexed Lean/Rust sources, and Anomalon's Omega Engine, see [GEMINI_RESEARCH_MEMORY_WORKFLOW.md](../GEMINI_RESEARCH_MEMORY_WORKFLOW.md).

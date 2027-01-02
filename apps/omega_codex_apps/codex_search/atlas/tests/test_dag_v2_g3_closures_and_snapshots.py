@@ -12,10 +12,10 @@ import subprocess
 import sys
 
 
-from omega_engine_applications.omega_codex_apps.codex_reader.chat_api.domain.v2_models import ContextPacketRequest, estimate_tokens
-from omega_engine_applications.omega_codex_apps.codex_reader.chat_api.infrastructure.dag_v2_store_adapter import ShardedDagV2ReadAdapter
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import TokenBudget, packet_wire_size
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_reader.chat_api.domain.v2_models import ContextPacketRequest, estimate_tokens
+from apps.omega_codex_apps.codex_reader.chat_api.infrastructure.dag_v2_store_adapter import ShardedDagV2ReadAdapter
+from apps.omega_codex_apps.codex_search.atlas.domain.models import TokenBudget, packet_wire_size
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     GraphPatchDelta,
     OmissionManifestRegistry,
     ProposalPatch,
@@ -29,7 +29,7 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.servic
     validate_snapshot_full,
     validate_snapshot_incremental,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.atomic_snapshot_store import AtomicSnapshotStore
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.atomic_snapshot_store import AtomicSnapshotStore
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
 
@@ -524,7 +524,7 @@ def test_g3_t10_cross_process_lockfile_prevents_concurrent_write_corruption(tmp_
     holder_script = (
         "from pathlib import Path\n"
         "import time\n"
-        "from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.atomic_snapshot_store import _cross_process_file_lock\n"
+        "from apps.omega_codex_apps.codex_search.atlas.infrastructure.atomic_snapshot_store import _cross_process_file_lock\n"
         f"lock_path = Path({str(store_root / '.snapshot_store.lock')!r})\n"
         f"ready = Path({str(ready_file)!r})\n"
         f"release = Path({str(release_file)!r})\n"
@@ -581,8 +581,8 @@ def test_g3_t10_cross_process_lockfile_prevents_concurrent_write_corruption(tmp_
     racer_script = (
         "import json, sys\n"
         "from pathlib import Path\n"
-        "from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import ProposalPatch\n"
-        "from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.atomic_snapshot_store import AtomicSnapshotStore\n"
+        "from apps.omega_codex_apps.codex_search.atlas.domain.services import ProposalPatch\n"
+        "from apps.omega_codex_apps.codex_search.atlas.infrastructure.atomic_snapshot_store import AtomicSnapshotStore\n"
         "root, pid, etag = Path(sys.argv[1]), sys.argv[2], sys.argv[3]\n"
         "st = AtomicSnapshotStore(root, lock_timeout_seconds=10.0)\n"
         "patch = ProposalPatch(\n"

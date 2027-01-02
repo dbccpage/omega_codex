@@ -6,8 +6,8 @@ This adapter does not import the paper package. AuthorityEffect: None.
 
 from __future__ import annotations
 
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
-from omega_engine_applications.wdp_products.p3_guard_transfer.contracts import (
+from apps.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.p3_guard_transfer.contracts import (
     BreakEven,
     GuardRule,
     GuardTransferChecker,

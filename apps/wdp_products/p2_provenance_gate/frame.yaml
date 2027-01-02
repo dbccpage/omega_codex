@@ -31,7 +31,7 @@ reference_code:
 - path: witnessed_difference/receipts.py
   symbol: make_receipt
   role: binding the emitted output
-contracts_module: omega_engine_applications.wdp_products.p2_provenance_gate.contracts
+contracts_module: apps.wdp_products.p2_provenance_gate.contracts
 buyer:
 - Teams publishing model-generated figures, citations or measurements
 - Audit functions that need a per-claim provenance chain

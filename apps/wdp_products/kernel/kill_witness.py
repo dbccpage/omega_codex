@@ -3,11 +3,11 @@
 from __future__ import annotations
 
 import copy
-from omega_engine_applications.wdp_products.kernel.adapter import (
+from apps.wdp_products.kernel.adapter import (
     evaluate_pilot_kernel_kill_conditions,
     pilot_agent_loop_certificate,
 )
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.kernel.contracts import TypedRefusal
 
 
 def witness() -> dict[str, object]:

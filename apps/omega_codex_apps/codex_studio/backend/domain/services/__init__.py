@@ -1,9 +1,9 @@
 """Pure domain services."""
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services.closure_hasher import (
+from apps.omega_codex_apps.codex_studio.backend.domain.services.closure_hasher import (
     compute_transitive_closures,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services.corpus_mapper import (
+from apps.omega_codex_apps.codex_studio.backend.domain.services.corpus_mapper import (
     build_corpus_snapshot,
 )
 

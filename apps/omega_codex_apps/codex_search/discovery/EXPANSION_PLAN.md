@@ -37,5 +37,5 @@ Full-estate embedding (`4,071,291` Math declarations) at `6.6 vecs/s` on single-
 ## 4. PostgreSQL Integration Policy
 
 - Do **not** alter or re-embed existing `omega_library` literature works (`work.kind IN ('paper', 'lean', 'derivation')`).
-- Keep `omega_engine_applications/omega_codex_apps/codex_search/state/pilot_embeddings_cache.npz` and `lean_source_inventory.jsonl.gz` in local gitignored state until a schema additive migration for declaration-level `omega_library` rows (carrying Git revision, `declaration_identity`, and `embedding_text_hash`) is explicitly approved and tested against live `postgresql-x64-19`.
+- Keep `apps/omega_codex_apps/codex_search/state/pilot_embeddings_cache.npz` and `lean_source_inventory.jsonl.gz` in local gitignored state until a schema additive migration for declaration-level `omega_library` rows (carrying Git revision, `declaration_identity`, and `embedding_text_hash`) is explicitly approved and tested against live `postgresql-x64-19`.
 

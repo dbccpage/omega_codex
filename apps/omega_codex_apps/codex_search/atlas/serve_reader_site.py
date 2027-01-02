@@ -9,7 +9,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.pinned_sources import pinned_github_blob_url
+from apps.omega_codex_apps.codex_search.atlas.pinned_sources import pinned_github_blob_url
 
 
 class ReaderSiteHandler(SimpleHTTPRequestHandler):

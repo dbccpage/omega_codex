@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Repeatable local Research Memory & Markdown/Source Exporter for Omega Codex.
 
-Thin backward-compatible facade delegating to the Clean Architecture layers under `omega_engine_applications.omega_codex_apps.codex_search.atlas`.
+Thin backward-compatible facade delegating to the Clean Architecture layers under `apps.omega_codex_apps.codex_search.atlas`.
 """
 from __future__ import annotations
 
@@ -15,9 +15,9 @@ _REPO_ROOT = str(Path(__file__).resolve().parents[4])
 if _REPO_ROOT not in sys.path:
     sys.path.insert(0, _REPO_ROOT)
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import run_exporter_cli, unwrap_or_value_error
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers.container import AtlasContainer
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.controllers import run_exporter_cli, unwrap_or_value_error
+from apps.omega_codex_apps.codex_search.atlas.controllers.container import AtlasContainer
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     CARD_FIELD,
     CARD_FIELDS,
     CARD_HEADING,
@@ -38,7 +38,7 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.servic
     split_markdown_sections as _split_markdown_sections,
     split_section_into_bounded_chunks as _split_section_into_bounded_chunks,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure import SubprocessGitRepository, file_sha256
+from apps.omega_codex_apps.codex_search.atlas.infrastructure import SubprocessGitRepository, file_sha256
 
 
 def resolve_evidence_state(

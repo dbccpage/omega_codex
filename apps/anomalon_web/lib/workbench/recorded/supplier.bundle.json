@@ -1505,7 +1505,7 @@
           "The request names at least two options, each with an integer USD unit price and an integer delivery time in days, and a quantity."
         ],
         "purpose": "Make the model start from the quantity, prices and delivery times the host read out of the request, instead of re-reading prose.",
-        "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 1. No entry for this operation exists in omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
+        "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 1. No entry for this operation exists in omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
         "status": "PROPOSED",
         "system_clause": null,
         "user_clause": "Copy the quantity, each quoted unit price and each quoted delivery time from 'Supplied facts' into your options unchanged."
@@ -1531,7 +1531,7 @@
           "A quantity and an integer unit price for each option."
         ],
         "purpose": "Ask for each quoted subtotal as quantity times unit price in whole US dollars, so the host can recompute it.",
-        "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 2. The closest existing entry, review.check.arithmetic in omega_engine_pfp/engine_rs/catalog/review_checks.v1.json, is a paper-review check and is not reused.",
+        "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 2. The closest existing entry, review.check.arithmetic in omega_engine_pfp/engine_rs/catalog/review_checks.v1.json, is a paper-review check and is not reused.",
         "status": "PROPOSED",
         "system_clause": null,
         "user_clause": "Compute the quoted subtotal for each supplier as quantity times unit price, in whole US dollars written as integers."
@@ -1557,7 +1557,7 @@
           "A deadline in days and a budget ceiling in whole US dollars. When one of them is missing from the request, its field is null and nothing is tested for it."
         ],
         "purpose": "Keep the deadline test and the budget test as two separate yes/no fields per option.",
-        "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 3. No entry exists in the prompt catalogue; HP_PROMPT_001 (split opposed constraints) is a tangent, not a reuse.",
+        "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 3. No entry exists in the prompt catalogue; HP_PROMPT_001 (split opposed constraints) is a tangent, not a reuse.",
         "status": "PROPOSED",
         "system_clause": null,
         "user_clause": "Test each quoted delivery time against the deadline and each quoted subtotal against the budget ceiling as two separate boolean fields (null when the request gives no deadline or no budget), without pretending the subtotals include unknown charges."
@@ -1583,7 +1583,7 @@
           "None. Applies to every task family."
         ],
         "purpose": "Keep an answer a proposal: the reply may not claim verification, approval or permission to act.",
-        "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 4. Tangents in the existing catalogues: AP_PROMPT_005 / HP_PROMPT_005 (self-certification). No generic entry exists.",
+        "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 4. Tangents in the existing catalogues: AP_PROMPT_005 / HP_PROMPT_005 (self-certification). No generic entry exists.",
         "status": "PROPOSED",
         "system_clause": "Do not add a verified, approved or certified status. The host evaluates the response separately. Do not take actions outside this response.",
         "user_clause": "State the best-supported conditional answer and treat it as a proposal only: it grants no permission to buy, approve or act."
@@ -1613,7 +1613,7 @@
           "None. For the procurement family the host also declares the unknowns it expects to see acknowledged."
         ],
         "purpose": "Ask for one typed JSON result that lists what the model could not establish, so unknowns stay visible.",
-        "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 5; composes HP_PROMPT_008 (one_schema_for_the_reply) and HP_PROMPT_009 (add_refusal_path) from omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
+        "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 5; composes HP_PROMPT_008 (one_schema_for_the_reply) and HP_PROMPT_009 (add_refusal_path) from omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
         "status": "PROPOSED",
         "system_clause": "Return the typed JSON result described above. Put anything you could not establish in unresolved instead of guessing.",
         "user_clause": "List every material unknown in unresolved, each with an id, a question and a consequence, and acknowledge every id listed under 'Host-declared unresolved items'."

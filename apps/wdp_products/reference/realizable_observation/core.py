@@ -11,8 +11,8 @@ from collections import defaultdict
 from fractions import Fraction
 from itertools import combinations, product
 
-from omega_engine_applications.wdp_products.reference.certified_progress.model import compile_model, graph_model
-from omega_engine_applications.wdp_products.reference.certified_progress.observation import refine_observation
+from apps.wdp_products.reference.certified_progress.model import compile_model, graph_model
+from apps.wdp_products.reference.certified_progress.observation import refine_observation
 
 
 def future_model():

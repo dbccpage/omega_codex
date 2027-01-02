@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from fractions import Fraction as F
 from itertools import combinations, product
 
-from omega_engine_applications.wdp_products.reference.witnessed_difference.native_functionals import representative_mass, polyhedral_gauge, dual_bound
+from apps.wdp_products.reference.witnessed_difference.native_functionals import representative_mass, polyhedral_gauge, dual_bound
 
 
 def require(condition, message):

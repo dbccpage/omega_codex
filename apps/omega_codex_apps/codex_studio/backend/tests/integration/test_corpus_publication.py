@@ -21,13 +21,13 @@ from sqlalchemy.dialects.postgresql import Range
 from sqlalchemy.engine import make_url
 from sqlalchemy.exc import IntegrityError
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import StudioErrorCode
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import StudioErrorCode
+from apps.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
     PostgresCorpusIngestRepository,
     create_session_factory,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence.orm_models import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence.orm_models import (
     NodeStageRow,
     NodeStatementRow,
 )
@@ -229,7 +229,7 @@ def test_empty_downgrade_and_upgrade_preserve_edge_constraints(clean_corpus_engi
 
 
 def _alembic_config(engine: Engine) -> Config:
-    cfg = Config("omega_engine_applications/omega_codex_apps/codex_studio/alembic.ini")
+    cfg = Config("apps/omega_codex_apps/codex_studio/alembic.ini")
     cfg.set_main_option("sqlalchemy.url", engine.url.render_as_string(hide_password=False))
     return cfg
 
@@ -391,7 +391,7 @@ def test_offline_upgrade_sql_applies_to_an_empty_database(pg_database_url: str) 
     try:
         with admin.connect() as conn:
             conn.execute(text(f"CREATE DATABASE {name}"))
-        cfg = Config("omega_engine_applications/omega_codex_apps/codex_studio/alembic.ini")
+        cfg = Config("apps/omega_codex_apps/codex_studio/alembic.ini")
         cfg.set_main_option("sqlalchemy.url", empty_url)
         buffer = StringIO()
         with contextlib.redirect_stdout(buffer):

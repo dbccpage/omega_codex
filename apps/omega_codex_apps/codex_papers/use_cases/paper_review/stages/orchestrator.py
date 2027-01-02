@@ -76,7 +76,7 @@ def run_all(
             if verbose:
                 print(f"[omega-paper-review-swarm] Round {round_index} encountered {blocked_count} blocked/failed stage(s). Initiating harmonization pass...")
             try:
-                from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition.rebuild import (
+                from apps.omega_codex_apps.codex_papers.use_cases.paper_edition.rebuild import (
                     rebuild_package,
                 )
                 rebuild_res = rebuild_package(paper_dir, verbose=verbose)
@@ -105,7 +105,7 @@ def run_all(
             "total_errors": total_errors,
             "total_warnings": total_warnings,
             "rounds_executed": round_index,
-            "remediation_route": f"python -m omega_engine_applications.omega_codex_apps.codex_papers edition rebuild --paper-path {paper_dir}",
+            "remediation_route": f"python -m apps.omega_codex_apps.codex_papers edition rebuild --paper-path {paper_dir}",
             "obstruction_report": {
                 "status": "TERMINAL_OBSTRUCTION",
                 "blocked_stages": [f"Stage {s.stage_index} ({s.stage_name})" for s in receipt.stages if s.status not in ("PASS", "NOT_APPLICABLE")],
@@ -127,7 +127,7 @@ def run_all(
             "total_errors": 0,
             "total_warnings": total_warnings,
             "rounds_executed": round_index,
-            "remediation_route": f"python -m omega_engine_applications.omega_codex_apps.codex_papers edition rebuild --paper-path {paper_dir}",
+            "remediation_route": f"python -m apps.omega_codex_apps.codex_papers edition rebuild --paper-path {paper_dir}",
         }
 
     if output_path:

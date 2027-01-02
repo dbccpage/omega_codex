@@ -9,7 +9,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import MagicMock, patch
 
-from omega_engine_applications.omega_codex_apps.codex_search import vector_store_workflow as vsw
+from apps.omega_codex_apps.codex_search import vector_store_workflow as vsw
 
 
 class VectorStoreDiscoveryAndCatalogTests(unittest.TestCase):

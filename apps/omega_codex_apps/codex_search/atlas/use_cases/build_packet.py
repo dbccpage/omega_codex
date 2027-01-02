@@ -5,10 +5,10 @@ from __future__ import annotations
 import re
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import EvidencePacket, TokenBudget
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import ResearchMemoryStorePort
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import Err, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import assemble_evidence_packet
+from apps.omega_codex_apps.codex_search.atlas.domain.models import EvidencePacket, TokenBudget
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import ResearchMemoryStorePort
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import Err, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.services import assemble_evidence_packet
 
 
 class BuildPacketUseCase:

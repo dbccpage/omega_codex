@@ -1177,7 +1177,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--preview-dir",
         type=Path,
-        default=repo_root / "omega_engine_applications/omega_codex_apps/codex_reader/web/public/preview",
+        default=repo_root / "apps/omega_codex_apps/codex_reader/web/public/preview",
     )
     parser.add_argument("--dotenv", type=Path, default=repo_root / ".env")
     parser.add_argument("--v2-root", type=Path, default=repo_root / "dag/v2")

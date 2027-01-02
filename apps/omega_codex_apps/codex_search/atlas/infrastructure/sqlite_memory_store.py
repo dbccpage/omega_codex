@@ -9,14 +9,14 @@ import re
 import sqlite3
 from typing import Any, Callable, Iterable
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models import (
     ExportSummary,
     ResultCard,
     SnapshotRevision,
     SubjectClassification,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import sanitize_fts_query
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.services import sanitize_fts_query
 
 
 def _card_subjects_fts_text(c: dict[str, Any]) -> str:

@@ -18,7 +18,7 @@ import yaml
 
 CATALOG_VERSION = "omega.paper-republication-checklist.v1"
 CATALOG_ORIGIN = "canonical A-I obligations from omega-paper-review-swarm"
-DEFAULT_SOURCE = "omega_engine_applications/omega_codex_apps/codex_papers/domain/models/republication_checklist.yaml"
+DEFAULT_SOURCE = "apps/omega_codex_apps/codex_papers/domain/models/republication_checklist.yaml"
 
 
 class CheckMethod(str, Enum):

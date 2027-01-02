@@ -6,7 +6,7 @@ import json
 import sys
 from typing import Any, NoReturn, TypeVar
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import Refusal, Result
 
 T = TypeVar("T")
 

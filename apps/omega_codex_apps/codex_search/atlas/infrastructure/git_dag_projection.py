@@ -18,7 +18,7 @@ from functools import lru_cache
 from pathlib import Path, PurePosixPath
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     CARD_FIELDS,
     build_result_cards,
     canonical_claim,
@@ -29,7 +29,7 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.servic
     resolve_evidence_state,
     split_markdown_sections,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepository
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepository
 
 PROJECTION_VERSION = "omega_codex.direct_git_dag/1"
 INPUT_SCOPE = (
@@ -276,14 +276,14 @@ class GitDagProjection:
             Path(__file__).with_name("postgres_git_dag_sync.py"),
             Path(__file__).parents[1] / "postgres_dag_sync_schema.sql",
             Path(__file__).with_name("git_adapter.py"),
-            project_root / "omega_engine_applications/omega_codex_apps/codex_studio/backend/infrastructure/filesystem/corpus_reader.py",
-            project_root / "omega_engine_applications/omega_codex_apps/codex_studio/backend/infrastructure/persistence/ingest_repository.py",
+            project_root / "apps/omega_codex_apps/codex_studio/backend/infrastructure/filesystem/corpus_reader.py",
+            project_root / "apps/omega_codex_apps/codex_studio/backend/infrastructure/persistence/ingest_repository.py",
         }
         # Bind the row-producing domain/model closure, including chunk, taxonomy,
         # claim-content hashing and Studio temporal relvar definitions.
         for directory in (
             Path(__file__).parents[1] / "domain",
-            project_root / "omega_engine_applications/omega_codex_apps/codex_studio/backend/domain",
+            project_root / "apps/omega_codex_apps/codex_studio/backend/domain",
         ):
             source_files.update(directory.rglob("*.py"))
         source_files = sorted(source_files, key=lambda p: p.relative_to(project_root).as_posix())

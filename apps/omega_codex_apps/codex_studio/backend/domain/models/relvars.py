@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass
 from enum import StrEnum
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
     Ok,
     Refusal,

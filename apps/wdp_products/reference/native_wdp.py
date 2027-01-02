@@ -23,11 +23,11 @@ from fractions import Fraction
 from pathlib import Path
 from typing import Mapping, Optional, Sequence, Tuple
 
-from omega_engine_applications.wdp_products.reference.witnessed_difference.obstruction import MatrixQuotientCertificate, verify_matrix_certificate
-from omega_engine_applications.wdp_products.reference.witnessed_difference.native_functionals import decode, FunctionalEvaluationError, _unique_fields
-from omega_engine_applications.wdp_products.reference.witnessed_difference.outcomes import Refused
-from omega_engine_applications.wdp_products.reference.witnessed_difference.ports import GenesisDescentResult, WdpObstructionSolution
-from omega_engine_applications.wdp_products.reference.witnessed_difference.rop import Err, Ok, Refusal, Result
+from apps.wdp_products.reference.witnessed_difference.obstruction import MatrixQuotientCertificate, verify_matrix_certificate
+from apps.wdp_products.reference.witnessed_difference.native_functionals import decode, FunctionalEvaluationError, _unique_fields
+from apps.wdp_products.reference.witnessed_difference.outcomes import Refused
+from apps.wdp_products.reference.witnessed_difference.ports import GenesisDescentResult, WdpObstructionSolution
+from apps.wdp_products.reference.witnessed_difference.rop import Err, Ok, Refusal, Result
 
 RUST_DIR = Path(__file__).resolve().parents[3] / "omega_engine" / "crates_rs" / "omega_wdp"
 NATIVE_TIMEOUT_SECONDS = 30
@@ -284,7 +284,7 @@ def solve_native_genesis_descent(
     search. This constructs a finite map/collision; it evaluates no Phi or
     Gamma functional. Functional evaluation has no Python fallback.
     """
-    from omega_engine_applications.wdp_products.reference.original_genesis_observer import HistoryMemory, WordTransducer
+    from apps.wdp_products.reference.original_genesis_observer import HistoryMemory, WordTransducer
     try:
         mem = HistoryMemory(memory_transitions, memory_initial)
         trans = WordTransducer(transducer_transitions, transducer_emit, transducer_initial, prefix_words, final_words)
@@ -297,7 +297,7 @@ def solve_native_genesis_descent(
     if binary is None:
         if require_native:
             raise NativeWdpUnavailable("solve_genesis_observer binary not found and require_native=True")
-        from omega_engine_applications.wdp_products.reference.original_genesis_observer import HistoryMemory, WordTransducer
+        from apps.wdp_products.reference.original_genesis_observer import HistoryMemory, WordTransducer
         mem = HistoryMemory(memory_transitions, memory_initial)
         trans = WordTransducer(
             transducer_transitions,

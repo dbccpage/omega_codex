@@ -12,8 +12,8 @@ from typing import Literal, Protocol
 
 from pydantic import Field, model_validator
 
-from omega_engine_applications.wdp_products.base import FrozenModel
-from omega_engine_applications.wdp_products.kernel.contracts import ReceiptRecord, TypedRefusal
+from apps.wdp_products.base import FrozenModel
+from apps.wdp_products.kernel.contracts import ReceiptRecord, TypedRefusal
 
 
 class G5Step(str, Enum):

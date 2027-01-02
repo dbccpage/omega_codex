@@ -9,7 +9,7 @@ import tempfile
 from typing import Any
 import zipfile
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 class LocalFileSystemAdapter:
@@ -126,7 +126,7 @@ class ZipArchiveWriterAdapter:
 
 
 class SubprocessScriptRunnerAdapter:
-    """Runs sibling scripts under omega_engine_applications/omega_codex_apps/codex_search/atlas with -B."""
+    """Runs sibling scripts under apps/omega_codex_apps/codex_search/atlas with -B."""
 
     def __init__(self, atlas_ops_dir: Path, repo_root: Path) -> None:
         self._ops_dir = Path(atlas_ops_dir)

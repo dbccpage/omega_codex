@@ -18,7 +18,7 @@ from omega_engine_pfp.infrastructure.finite_cochain_protocol import valid_residu
 from omega_engine_pfp.infrastructure.finite_cochain_study_config import study as study_config
 from omega_engine_pfp.infrastructure.finite_cochain_study_run import ARMS, POLICIES, save_pair, verify_freeze
 from omega_engine_pfp.infrastructure.finite_cochain_study_tasks import independent_answer_check, validate_oracle_case
-from omega_engine_applications.prompt_workbench_bench.score import exact_mcnemar
+from apps.prompt_workbench_bench.score import exact_mcnemar
 from omega_engine_woland.domain.providers.types import CandidateRequest, DecodingParamsV1
 from omega_engine_woland.use_cases.providers.completion import request_digest
 

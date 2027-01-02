@@ -452,13 +452,13 @@ def select_tests(
 
 
 WDP_TESTS = (
-    "omega_engine_applications/tests/test_wdp_reference_relocation.py",
-    "omega_engine_applications/tests/test_wdp_product_frames.py",
-    "omega_engine_applications/tests/wdp_kernel/test_kernel_kill_availability.py",
+    "apps/tests/test_wdp_reference_relocation.py",
+    "apps/tests/test_wdp_product_frames.py",
+    "apps/tests/wdp_kernel/test_kernel_kill_availability.py",
 )
 NATIVE_TEST_PREFIXES = (
     "omega_engine/moscow/woland/", "omega_engine/moscow/symbol_game/",
-    "omega_engine/os/", "omega_engine_applications/",
+    "omega_engine/os/", "apps/",
     "omega_engine_prompt_civilization/",
 )
 
@@ -483,7 +483,7 @@ def development_plan(root: Path, base: str) -> dict:
                  or ".github/workflows/provider-contracts.yml" in files
                  or "omega_engine/crates_rs/Cargo.lock" in files
                  or any(provider_owned_test(p) for p in selected))
-    wdp = (any(p.startswith(("omega_engine_applications/",
+    wdp = (any(p.startswith(("apps/",
                             "omega_engine_operations/research_workbench/")) for p in files
                # anomalon_web is not a WDP consumer; the web lane (P1) carries it.
                if not p.startswith(web_gate.WEB_ROOT + "/"))

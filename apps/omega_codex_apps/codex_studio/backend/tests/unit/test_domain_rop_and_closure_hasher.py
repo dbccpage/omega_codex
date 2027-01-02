@@ -6,8 +6,8 @@ import hashlib
 
 import pytest
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.application import VerifySchemaInvariantsUseCase
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
+from apps.omega_codex_apps.codex_studio.backend.application import VerifySchemaInvariantsUseCase
+from apps.omega_codex_apps.codex_studio.backend.domain.models import (
     ClosureDigest,
     ClosureInput,
     DagId,
@@ -17,7 +17,7 @@ from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.mode
     Sha256Digest,
     StageKey,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
     Ok,
     Refusal,
@@ -26,7 +26,7 @@ from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop 
     sequence,
     traverse,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services import compute_transitive_closures
+from apps.omega_codex_apps.codex_studio.backend.domain.services import compute_transitive_closures
 
 
 def _hex(seed: str) -> str:

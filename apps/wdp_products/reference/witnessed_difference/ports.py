@@ -15,7 +15,7 @@ from types import MappingProxyType
 from typing import Any, Mapping, Optional, Protocol, Tuple, runtime_checkable
 from typing import Sequence as Sequence
 
-from omega_engine_applications.wdp_products.reference.witnessed_difference.rop import (
+from apps.wdp_products.reference.witnessed_difference.rop import (
     Refusal,
     Result,
 )

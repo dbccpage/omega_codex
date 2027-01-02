@@ -9,10 +9,10 @@ import hashlib
 import json
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
+from apps.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
+from apps.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
 
 
 def _sha256_bytes(data: bytes) -> str:
@@ -428,8 +428,8 @@ def test_t2_compiler_discharged_terms_and_alternative_premise_groups(tmp_path: P
 
 def test_t1_t2_computational_check_classification_and_premise_group_isolation(tmp_path: Path) -> None:
     """Verify LEAN_ANCHORED_COMPUTATIONAL_CHECK classification and non-contaminating premise groups."""
-    from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.claim_ledger import ClaimStatus
-    from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.dag_compile import CompiledClaimCard
+    from apps.omega_codex_apps.codex_papers.domain.models.claim_ledger import ClaimStatus
+    from apps.omega_codex_apps.codex_papers.domain.models.dag_compile import CompiledClaimCard
 
     ws = tmp_path / "ws_groups"
     _build_g1_workspace(ws)

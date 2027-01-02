@@ -6,11 +6,11 @@ import json
 from copy import deepcopy
 from typing import Any, Self
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_dag_queries import (
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_dag_queries import (
     PostgresDagQueries,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.build_packet import BuildPacketUseCase
+from apps.omega_codex_apps.codex_search.atlas.use_cases.build_packet import BuildPacketUseCase
 
 OLD, CURRENT, DRAFT = "a" * 40, "b" * 40, "c" * 40
 

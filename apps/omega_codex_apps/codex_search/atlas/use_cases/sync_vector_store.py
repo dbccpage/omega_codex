@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from typing import Any, Sequence
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import VectorStoreLocator
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import ResearchMemoryStorePort, VectorStoreSyncPort
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.models import VectorStoreLocator
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import ResearchMemoryStorePort, VectorStoreSyncPort
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import Ok, Refusal, Result
 
 
 class SyncVectorStoreUseCase:

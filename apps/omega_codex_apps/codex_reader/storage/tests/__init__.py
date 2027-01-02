@@ -1,1 +1,1 @@
-"""Tests for omega_engine_applications/omega_codex_apps/codex_reader/storage."""
+"""Tests for apps/omega_codex_apps/codex_reader/storage."""

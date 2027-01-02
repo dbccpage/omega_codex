@@ -2,7 +2,7 @@
 
 import unittest
 
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_v2 import _text, spans_for_text
+from apps.omega_codex_apps.codex_search.pg_library.library_v2 import _text, spans_for_text
 
 
 class SpanWindowTests(unittest.TestCase):

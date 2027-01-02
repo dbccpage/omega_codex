@@ -36,7 +36,7 @@ must reproduce the reference behaviour, checked by a parity test.
 ## Checks
 
 ```
-py -3.12 -m pytest omega_engine_applications/tests/test_wdp_product_frames.py -q
+py -3.12 -m pytest apps/tests/test_wdp_product_frames.py -q
 ```
 
 The tests fail when any WDP identifier a frame cites, in a mechanism, fence,

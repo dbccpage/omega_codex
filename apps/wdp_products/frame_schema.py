@@ -12,11 +12,11 @@ from typing import Literal, get_args
 import yaml
 from pydantic import Field
 
-from omega_engine_applications.wdp_products.base import FrozenModel
+from apps.wdp_products.base import FrozenModel
 
 FRAME_SCHEMA_ID = "omega.wdp_products.frame.v1"
 
-WDP_REFERENCE = Path("omega_engine_applications/wdp_products/reference")
+WDP_REFERENCE = Path("apps/wdp_products/reference")
 WDP_SOURCE_EXCERPTS = WDP_REFERENCE / "source_excerpts.md"
 
 

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from typing import Any, Mapping, NoReturn
 
-from omega_engine_applications.wdp_products.p3_guard_transfer.adapter import (
+from apps.wdp_products.p3_guard_transfer.adapter import (
     GUARD_TRANSFER_OWNER,
 )
 from omega_engine_epistemic_immune_system.use_cases.transferable_guard_library import (

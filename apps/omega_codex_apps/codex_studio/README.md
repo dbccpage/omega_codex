@@ -1,6 +1,6 @@
 # Codex Studio (Slice 1: 6NF + Zero-NULL PostgreSQL Core)
 
-Unified Clean Architecture application consolidating the derivation reader, search/memory engine, and paper verification workflows while leaving legacy `omega_engine_applications/omega_codex_apps/codex_reader`, `omega_engine_applications/omega_codex_apps/codex_search`, `omega_engine_applications/omega_codex_apps/codex_papers`, and `omega_engine_applications/omega_codex_apps/codex_omega_one` untouched.
+Unified Clean Architecture application consolidating the derivation reader, search/memory engine, and paper verification workflows while leaving legacy `apps/omega_codex_apps/codex_reader`, `apps/omega_codex_apps/codex_search`, `apps/omega_codex_apps/codex_papers`, and `apps/omega_codex_apps/codex_omega_one` untouched.
 
 ## Slice 1 Scope
 
@@ -16,14 +16,14 @@ Unified Clean Architecture application consolidating the derivation reader, sear
 
 - Deterministic corpus validation and mapping (`build_corpus_snapshot`) ingesting all 4,802 nodes, 11,231 edges, 120 `terms_catalog` entries, `holds_on` / `supplies_terms` links, proof anchors, open obligations, and all 25 top-level `atlas/` documents (including `external_lean_sources.md`).
 - Alembic migration `0002_codex_studio_corpus_and_atlas` adding closed catalogs (`source_bucket_catalog`, `status_detail_catalog`), 6NF temporal relvars (`node_title`, `node_code`, `node_source_layer`, `node_status_detail`, `node_source_bucket`, `atlas_document`), and `v_corpus_parity_summary`.
-- Idempotent PostgreSQL `COPY` + set-based SCD Type 2 diff engine (`PostgresCorpusIngestRepository`) + CLI (`py -3.12 -m omega_engine_applications.omega_codex_apps.codex_studio.backend.entrypoints.ingest_cli`).
+- Idempotent PostgreSQL `COPY` + set-based SCD Type 2 diff engine (`PostgresCorpusIngestRepository`) + CLI (`py -3.12 -m apps.omega_codex_apps.codex_studio.backend.entrypoints.ingest_cli`).
 
 ## Local Verification (Windows + Localhost PostgreSQL 19)
 
 ```powershell
 $env:PYTHONPATH = "$PWD"
-uvx ruff@0.17.6 check omega_engine_applications/omega_codex_apps/codex_studio
-py -3.12 -m pytest --basetemp=.tmp_verify omega_engine_applications/omega_codex_apps/codex_studio/backend/tests -v
+uvx ruff@0.17.6 check apps/omega_codex_apps/codex_studio
+py -3.12 -m pytest --basetemp=.tmp_verify apps/omega_codex_apps/codex_studio/backend/tests -v
 ```
 
 

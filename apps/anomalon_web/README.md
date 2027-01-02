@@ -7,7 +7,7 @@ Next.js App Router + Clerk frontend for anomalon.com.
 - Env: `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY`;
   engine: `PFP_ENGINE_URL`, `PFP_ENGINE_TOKEN`; saved user keys: `ANOMALON_KEY_SECRET`
   (32 random bytes, base64; without it `/app/settings` says key storage is not set up)
-- Deploy: Vercel project `anomalon`, Root Directory `omega_engine_applications/anomalon_web`;
+- Deploy: Vercel project `anomalon`, Root Directory `apps/anomalon_web`;
   `vercel.json` skips builds when this folder is unchanged.
 
 ## Hub pages

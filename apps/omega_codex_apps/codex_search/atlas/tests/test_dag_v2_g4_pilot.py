@@ -15,14 +15,14 @@ import shutil
 import pymupdf
 import yaml
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     ATLAS_25_MANIFEST,
     audit_t7_cor_invalidation,
     build_thin_heatmap_model,
     render_thin_heatmap_html,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import VerifyAtlas25CustodyUseCase, resolve_atlas_25_dir
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
+from apps.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import VerifyAtlas25CustodyUseCase, resolve_atlas_25_dir
+from apps.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
 

@@ -55,7 +55,7 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
     p_build.add_argument(
         "--export-dir",
         default=str(default_export),
-        help="Directory containing export_summary.json and JSONL files (defaults to <repo_root>/omega_engine_applications/omega_codex_apps/codex_search)",
+        help="Directory containing export_summary.json and JSONL files (defaults to <repo_root>/apps/omega_codex_apps/codex_search)",
     )
 
     for direct in (
@@ -262,7 +262,7 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
     p_pg.add_argument(
         "--export-dir",
         default=str(default_export),
-        help="Directory containing export_summary.json and JSONL files (defaults to <repo_root>/omega_engine_applications/omega_codex_apps/codex_search)",
+        help="Directory containing export_summary.json and JSONL files (defaults to <repo_root>/apps/omega_codex_apps/codex_search)",
     )
     p_pg.add_argument(
         "--postgres-uri",

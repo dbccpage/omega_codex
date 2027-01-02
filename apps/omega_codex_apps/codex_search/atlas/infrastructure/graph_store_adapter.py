@@ -8,8 +8,8 @@ import json
 from pathlib import Path
 from typing import Any, Sequence
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import EdgeTermsDoc, EdgeTransitionV2, GraphDbLocator
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.models import EdgeTermsDoc, EdgeTransitionV2, GraphDbLocator
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 def _shard_dir(base: Path, raw_id: str) -> Path:

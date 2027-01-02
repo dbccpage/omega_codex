@@ -35,7 +35,7 @@ reference_code:
 - path: observer_completion/distinct_image.py
   symbol: check_shelf
   role: priced shelf check for raw, quotient or both
-contracts_module: omega_engine_applications.wdp_products.p4_observation_budget.contracts
+contracts_module: apps.wdp_products.p4_observation_budget.contracts
 buyer:
 - Teams that pay per probe, sensor, test or model call to resolve a question
 wedge: Price observation before running it, and prove a cheaper suite cannot do the job.

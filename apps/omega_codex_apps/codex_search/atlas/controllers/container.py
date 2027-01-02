@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOME
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure import (
+from apps.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOME
+from apps.omega_codex_apps.codex_search.atlas.infrastructure import (
     FastEmbedProvider,
     FileSystemExportBundleReader,
     FileSystemExportBundleWriter,
@@ -23,7 +23,7 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructur
     VectorStoreSyncAdapter,
     ZipArchiveWriterAdapter,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases import (
+from apps.omega_codex_apps.codex_search.atlas.use_cases import (
     BuildDagFileIndexUseCase,
     BuildMemoryDbUseCase,
     BuildPacketUseCase,
@@ -75,10 +75,10 @@ class AtlasContainer:
         self.git = SubprocessGitRepository(self.repo_root)
         selected = backend or ("sqlite" if db_path is not None else "postgres")
         if selected == "postgres":
-            from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.local_postgres import (
+            from apps.omega_codex_apps.codex_search.atlas.infrastructure.local_postgres import (
                 local_postgres_dsn,
             )
-            from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_store import (
+            from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_store import (
                 PostgresResearchMemoryStore,
             )
 
@@ -108,7 +108,7 @@ class AtlasContainer:
     ) -> dict:
         if self.backend != "postgres":
             raise ValueError("Direct DAG refresh requires the PostgreSQL backend")
-        from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import (
+        from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import (
             PostgresGitDagSync,
         )
 

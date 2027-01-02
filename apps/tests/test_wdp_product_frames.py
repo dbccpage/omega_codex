@@ -17,23 +17,23 @@ import pytest
 import yaml
 from pydantic import ValidationError
 
-from omega_engine_applications.wdp_products import frame_schema
-from omega_engine_applications.wdp_products.frame_schema import ProductFrame
-from omega_engine_applications.wdp_products.kernel.contracts import CheckReceipt, ReceiptRecord
-from omega_engine_applications.wdp_products.p1_abstention_governor.contracts import (
+from apps.wdp_products import frame_schema
+from apps.wdp_products.frame_schema import ProductFrame
+from apps.wdp_products.kernel.contracts import CheckReceipt, ReceiptRecord
+from apps.wdp_products.p1_abstention_governor.contracts import (
     D03_TABLE_LABELS,
     GovernorReport,
     TerminationLabel,
     derive_label,
 )
-from omega_engine_applications.wdp_products.p2_provenance_gate.contracts import (
+from apps.wdp_products.p2_provenance_gate.contracts import (
     G5Step,
     ValidationFailure,
     ValidationReport,
 )
-from omega_engine_applications.wdp_products.p3_guard_transfer.contracts import BreakEven
-from omega_engine_applications.wdp_products.p4_observation_budget.contracts import SuiteVerdict
-from omega_engine_applications.wdp_products.p5_claim_certification.contracts import (
+from apps.wdp_products.p3_guard_transfer.contracts import BreakEven
+from apps.wdp_products.p4_observation_budget.contracts import SuiteVerdict
+from apps.wdp_products.p5_claim_certification.contracts import (
     EvidencePointers,
     Status,
 )
@@ -203,7 +203,7 @@ def test_reference_code_symbols_exist(pid: str, frames: dict[str, ProductFrame])
 def test_contracts_module_is_the_folder_module(pid: str, frames: dict[str, ProductFrame]) -> None:
     folder = frame_schema.PRODUCT_FOLDERS[pid]
     assert (
-        frames[pid].contracts_module == f"omega_engine_applications.wdp_products.{folder}.contracts"
+        frames[pid].contracts_module == f"apps.wdp_products.{folder}.contracts"
     )
 
 

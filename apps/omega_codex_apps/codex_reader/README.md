@@ -5,7 +5,7 @@ A private, Clean Architecture web application and snapshot ingestion pipeline fo
 ## Bounded-Context Layout
 
 ```text
-omega_engine_applications/omega_codex_apps/codex_reader/
+apps/omega_codex_apps/codex_reader/
 ├── docs/                  # Architecture ADRs, self-contained design tokens, hosting guide
 ├── sql/migrations/        # PostgreSQL / Supabase schema, RPC functions, table & Storage RLS
 ├── ingest/                # Python 3.12 Clean Architecture snapshot builder & loader
@@ -17,21 +17,21 @@ omega_engine_applications/omega_codex_apps/codex_reader/
 ### 1. Run Ingest Unit, Mutation, and Architecture Fitness Tests
 
 ```powershell
-py -3.12 -m pytest omega_engine_applications/omega_codex_apps/codex_reader/ingest/tests -v
+py -3.12 -m pytest apps/omega_codex_apps/codex_reader/ingest/tests -v
 ```
 
 ### 2. Inspect / Build a Committed Snapshot (Read-Only from Git)
 
 ```powershell
-$env:PYTHONPATH = "omega_engine_applications/omega_codex_apps/codex_reader"
+$env:PYTHONPATH = "apps/omega_codex_apps/codex_reader"
 py -3.12 -m ingest.entrypoints.cli verify-parity --revision e742ac52d0a478788805d49b0b3acea889173d3c
-py -3.12 -m ingest.entrypoints.cli export-preview --revision e742ac52d0a478788805d49b0b3acea889173d3c --out omega_engine_applications/omega_codex_apps/codex_reader/web/public/preview
+py -3.12 -m ingest.entrypoints.cli export-preview --revision e742ac52d0a478788805d49b0b3acea889173d3c --out apps/omega_codex_apps/codex_reader/web/public/preview
 ```
 
 ### 3. Publish a Snapshot to Supabase Postgres + Storage
 
 ```powershell
-$env:PYTHONPATH = "omega_engine_applications/omega_codex_apps/codex_reader"
+$env:PYTHONPATH = "apps/omega_codex_apps/codex_reader"
 $env:DATABASE_URL = "postgresql://..."
 $env:SUPABASE_URL = "https://<project>.supabase.co"
 $env:SUPABASE_SERVICE_ROLE_KEY = "<service-role-key>"
@@ -41,7 +41,7 @@ py -3.12 -m ingest.entrypoints.cli publish --revision e742ac52d0a478788805d49b0b
 ### 4. Run the Frontend Locally
 
 ```powershell
-cd omega_engine_applications/omega_codex_apps/codex_reader/web
+cd apps/omega_codex_apps/codex_reader/web
 npm install
 npm run lint
 npm run test

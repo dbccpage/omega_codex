@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import SchemaInvariantReport
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.ports import StudioSchemaAuditPort
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models import SchemaInvariantReport
+from apps.omega_codex_apps.codex_studio.backend.domain.ports import StudioSchemaAuditPort
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
     Ok,
     Refusal,

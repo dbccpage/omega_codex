@@ -20,7 +20,7 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 
 import yaml
 
-import omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
+import apps.omega_codex_apps.codex_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
 
 from ...domain.models.dag_compile import compute_dag_gate_receipt_sha256
 from ...domain.models.republication_checklist import (

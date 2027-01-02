@@ -8,7 +8,7 @@ _REPO_ROOT = str(Path(__file__).resolve().parents[4])
 if _REPO_ROOT not in sys.path:
     sys.path.insert(0, _REPO_ROOT)
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import run_build_dag_file_index
+from apps.omega_codex_apps.codex_search.atlas.controllers import run_build_dag_file_index
 
 
 def main() -> None:

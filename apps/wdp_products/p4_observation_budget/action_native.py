@@ -8,7 +8,7 @@ import os
 import subprocess
 from pathlib import Path
 
-from omega_engine_applications.wdp_products.kernel.contracts import CheckReceipt, TypedRefusal
+from apps.wdp_products.kernel.contracts import CheckReceipt, TypedRefusal
 
 
 def decode_reply(text):
@@ -134,7 +134,7 @@ class NativeActionHost:
         if isinstance(checked, TypedRefusal):
             return checked
         # Reuse the engine custody issuer; its receipt does not grant action authority.
-        from omega_engine_applications.wdp_products.kernel.adapter import WdpReceiptIssuer
+        from apps.wdp_products.kernel.adapter import WdpReceiptIssuer
 
         issuer = WdpReceiptIssuer("institution-witness-decision/v2")
         receipt = issuer.issue("action_observation", request, certificate, ("WDP-ACTION-OPTIMUM",))

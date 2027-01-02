@@ -11,8 +11,8 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models.identifiers import packet_wire_size
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library import library_reader as lr
+from apps.omega_codex_apps.codex_search.atlas.domain.models.identifiers import packet_wire_size
+from apps.omega_codex_apps.codex_search.pg_library import library_reader as lr
 
 
 def _hit(span_id: str, book: int, **lanes: float) -> lr.Hit:

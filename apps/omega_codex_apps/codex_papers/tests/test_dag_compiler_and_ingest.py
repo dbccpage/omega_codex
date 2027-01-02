@@ -7,19 +7,19 @@ import hashlib
 import json
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.external_ingest import (
+from apps.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest
+from apps.omega_codex_apps.codex_papers.domain.models.external_ingest import (
     BLOB_HEAD_EXCERPT_BYTES,
     BLOB_TRUNCATION_THRESHOLD_BYTES,
     IngestSourceRequest,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.verification_52_gate import Verification52Gate
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
+from apps.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
+from apps.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
+from apps.omega_codex_apps.codex_papers.use_cases.verification_52_gate import Verification52Gate
 
 
 def _sha256_bytes(data: bytes) -> str:
@@ -361,7 +361,7 @@ def test_ingest_source_cas_dedup_e6_truncation_and_quarantine(tmp_path: Path) ->
 
     # Oversized >256 KB E6 truncation (with explicit OPEN_LICENSE prose rights so body is stored & truncated)
     big = ("A" * (BLOB_TRUNCATION_THRESHOLD_BYTES + 200)).encode("utf-8")
-    from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.external_ingest import ModalityRightsStatus, RightsPolicy
+    from apps.omega_codex_apps.codex_papers.domain.models.external_ingest import ModalityRightsStatus, RightsPolicy
 
     r_big = pipeline.ingest(
         IngestSourceRequest(

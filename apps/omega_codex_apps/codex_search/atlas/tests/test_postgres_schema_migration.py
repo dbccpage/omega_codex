@@ -12,15 +12,15 @@ import unittest
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import build_memory_parser
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import SnapshotRevision
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.verify_postgres_schema_migration import (
+from apps.omega_codex_apps.codex_search.atlas.controllers import build_memory_parser
+from apps.omega_codex_apps.codex_search.atlas.domain.models import SnapshotRevision
+from apps.omega_codex_apps.codex_search.atlas.verify_postgres_schema_migration import (
     CURRENT_SCHEMA_PATH,
     PRE_TAXONOMY_SCHEMA_PATH,
     run_migration_verification_on_uri,
     run_negative_control_mutations_on_uri,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.verify_postgres_schema_migration import (
+from apps.omega_codex_apps.codex_search.atlas.verify_postgres_schema_migration import (
     main as verifier_cli_main,
 )
 
@@ -87,7 +87,7 @@ class PostgresSchemaMigrationTests(unittest.TestCase):
         - `GEMINI_RESEARCH_MEMORY_WORKFLOW.md` must never pass `--snapshot HEAD` to `omega_memory.py`.
         - Its documented `embedding-delta` command must parse cleanly with valid hex `--from-snapshot`.
         - It must cite Apache License 2.0 (`../../LICENSE`) for `omega_codex` separately from `anomalon`'s
-          `PolyForm-Noncommercial-1.0.0`, and every relative Markdown link in `omega_engine_applications/omega_codex_apps/codex_search` docs must resolve.
+          `PolyForm-Noncommercial-1.0.0`, and every relative Markdown link in `apps/omega_codex_apps/codex_search` docs must resolve.
         - It must document four negative-control schema mutations matching the verifier's mutation suite.
         """
         doc = WORKFLOW_DOC.read_text(encoding="utf-8")
@@ -161,7 +161,7 @@ class PostgresSchemaMigrationTests(unittest.TestCase):
                         self.assertEqual(sentinel_rows, [("do_not_erase",)])
 
                     # Also verify direct mode on an empty DB cleans up `omega_memory` after negative-control mutations
-                    from omega_engine_applications.omega_codex_apps.codex_search.atlas.verify_postgres_schema_migration import (
+                    from apps.omega_codex_apps.codex_search.atlas.verify_postgres_schema_migration import (
                         _create_temp_database,
                         _drop_temp_database,
                     )
@@ -199,7 +199,7 @@ class PostgresSchemaMigrationTests(unittest.TestCase):
                 "python",
                 "-m",
                 "unittest",
-                "omega_engine_applications.omega_codex_apps.codex_search.atlas.tests.test_postgres_schema_migration",
+                "apps.omega_codex_apps.codex_search.atlas.tests.test_postgres_schema_migration",
                 "-v",
             ]
             proc = subprocess.run(cmd, cwd=REPO_ROOT, capture_output=True, text=True, check=False)

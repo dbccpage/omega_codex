@@ -28,20 +28,20 @@ from typing import Any
 import numpy as np
 import yaml
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.fingerprints import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
+from apps.omega_codex_apps.codex_search.discovery.fingerprints import (
     compute_fingerprints,
     normalize_whitespace,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.host_verifier import make_verification_fields
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.lean_extract import (
+from apps.omega_codex_apps.codex_search.discovery.host_verifier import make_verification_fields
+from apps.omega_codex_apps.codex_search.discovery.lean_extract import (
     _extract_docstring_above,
     _split_signature_and_body,
     compute_source_occurrence_id,
     parse_declarations_with_namespaces,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader import PINNED_MODEL
+from apps.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
+from apps.omega_codex_apps.codex_search.pg_library.library_reader import PINNED_MODEL
 from fm.lean.Aleph.Education.build_aleph_dag import blank_noncode
 
 REPO_ROOT = Path(__file__).resolve().parents[4]

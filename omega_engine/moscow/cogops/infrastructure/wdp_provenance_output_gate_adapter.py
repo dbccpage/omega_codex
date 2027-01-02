@@ -7,8 +7,8 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
-from omega_engine_applications.wdp_products.p2_provenance_gate.adapter import (
+from apps.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.p2_provenance_gate.adapter import (
     MEASUREMENT_PACKET_OWNER,
     WdpOutputGate,
 )

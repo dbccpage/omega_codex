@@ -1,6 +1,6 @@
 """Pure domain value objects and closed-domain relvar DTOs."""
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models.corpus import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models.corpus import (
     AtlasFileDescriptor,
     CorpusArtifactRecord,
     CorpusEdgeRecord,
@@ -13,7 +13,7 @@ from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.mode
     CorpusTermRecord,
     IngestReceipt,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models.relvars import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models.relvars import (
     BucketCode,
     ClosureDigest,
     ClosureInput,

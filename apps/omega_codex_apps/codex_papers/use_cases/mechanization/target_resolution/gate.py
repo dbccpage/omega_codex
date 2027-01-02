@@ -5,18 +5,18 @@ from __future__ import annotations
 from collections.abc import Mapping
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop import Ok, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.mechanization.target_resolution_models import (
+from apps.omega_codex_apps.codex_papers.domain.rop import Ok, Refusal, Result
+from apps.omega_codex_apps.codex_papers.domain.mechanization.target_resolution_models import (
     BaselineComparison,
     LeanWorkspacePort,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.baseline import (
+from apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.baseline import (
     BaselineManager,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.parser import (
+from apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.parser import (
     LakefileParser,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.resolver import (
+from apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.resolver import (
     TargetResolver,
 )
 

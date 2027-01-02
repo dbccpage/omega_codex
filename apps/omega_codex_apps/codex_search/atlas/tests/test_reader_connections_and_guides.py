@@ -14,12 +14,12 @@ from pathlib import Path
 import pytest
 from playwright.sync_api import expect, sync_playwright
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.build_reader_site import _load_reading_guides
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.build_reader_site import _load_reading_guides
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     build_thin_heatmap_model,
     render_thin_heatmap_html,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import Atlas25CustodyReport
+from apps.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import Atlas25CustodyReport
 
 
 GUIDED_STATEMENT = "No Boolean assignment satisfies a = b, b = c, and c ≠ a."
@@ -51,7 +51,7 @@ def _guide_repo(
     source.write_bytes(before)
     historical = _commit(repo)
     source.write_bytes(before if after is None else after)
-    guide_dir = repo / "omega_engine_applications/omega_codex_apps/codex_search/atlas/reading_guides"
+    guide_dir = repo / "apps/omega_codex_apps/codex_search/atlas/reading_guides"
     guide_dir.mkdir(parents=True)
     guide = {
         "claim_id": "DER-52", "statement_sha256": GUIDED_HASH,

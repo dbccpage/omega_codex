@@ -6,7 +6,7 @@ from pathlib import Path
 import shutil
 import tempfile
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 class PlaywrightBrowserExportAdapter:

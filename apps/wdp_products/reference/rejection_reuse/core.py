@@ -5,7 +5,7 @@ import json
 from fractions import Fraction as Q
 from itertools import product
 
-from omega_engine_applications.wdp_products.reference.certified_progress.model import graph_model
+from apps.wdp_products.reference.certified_progress.model import graph_model
 
 TASKS = (-1, 0, 1, 2)
 X0 = tuple(product((-1, 0, 1), repeat=2))

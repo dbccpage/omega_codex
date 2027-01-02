@@ -9,8 +9,8 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_applications.wdp_products.kernel import adapter
-from omega_engine_applications.wdp_products.kernel.contracts import ReceiptRecord, TypedRefusal
+from apps.wdp_products.kernel import adapter
+from apps.wdp_products.kernel.contracts import ReceiptRecord, TypedRefusal
 from omega_engine_operations.domain.rop.result import Err, Ok, Refusal
 
 
@@ -102,7 +102,7 @@ def test_a_known_custody_kill_dominates_even_when_native_check_is_unknown(monkey
 
 @pytest.fixture
 def kill_witness():
-    from omega_engine_applications.wdp_products.kernel import kill_witness
+    from apps.wdp_products.kernel import kill_witness
     return kill_witness
 
 

@@ -7,12 +7,12 @@ import json
 from collections import deque
 from collections.abc import Mapping
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models import (
     ClosureDigest,
     ClosureInput,
     Sha256Digest,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
     Ok,
     Refusal,

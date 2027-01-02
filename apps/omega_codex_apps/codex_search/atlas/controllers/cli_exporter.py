@@ -16,12 +16,12 @@ def build_exporter_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--output-dir",
         default=None,
-        help="Output directory outside derivation source tree (defaults to <repo_root>/omega_engine_applications/omega_codex_apps/codex_search)",
+        help="Output directory outside derivation source tree (defaults to <repo_root>/apps/omega_codex_apps/codex_search)",
     )
     parser.add_argument(
         "--repo-root",
         default=None,
-        help="Optional explicit Git repository root (defaults to parent of omega_engine_applications/omega_codex_apps/codex_search/atlas/ or current working directory)",
+        help="Optional explicit Git repository root (defaults to parent of apps/omega_codex_apps/codex_search/atlas/ or current working directory)",
     )
     parser.add_argument(
         "--max-chunk-words",

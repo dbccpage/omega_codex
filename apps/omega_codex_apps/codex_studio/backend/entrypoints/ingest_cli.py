@@ -9,10 +9,10 @@ import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.application import IngestCorpusSnapshotUseCase
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import Err
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.filesystem import LocalRepoCorpusSource
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
+from apps.omega_codex_apps.codex_studio.backend.application import IngestCorpusSnapshotUseCase
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import Err
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.filesystem import LocalRepoCorpusSource
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
     PersistenceConfig,
     PostgresCorpusIngestRepository,
     create_session_factory,

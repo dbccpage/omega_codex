@@ -1,12 +1,12 @@
-"""Infrastructure adapter bridging chat_api to omega_engine_applications.omega_codex_apps.codex_papers F5 & F6 pipelines."""
+"""Infrastructure adapter bridging chat_api to apps.omega_codex_apps.codex_papers F5 & F6 pipelines."""
 
 from __future__ import annotations
 
 from pathlib import Path
 import tempfile
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest as PapersCompileReq
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.external_ingest import (
+from apps.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest as PapersCompileReq
+from apps.omega_codex_apps.codex_papers.domain.models.external_ingest import (
     DisclosureTerms,
     ExternalEdition,
     ExternalResult,
@@ -15,12 +15,12 @@ from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.exter
     ModalityRightsStatus,
     RightsPolicy,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
+from apps.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
+from apps.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
 
 from ..domain.v2_models import (
     ApiError,
@@ -44,7 +44,7 @@ def _map_error_code(http_status: int, code: str) -> ApiErrorCode:
 
 
 class CodexPapersAdapter:
-    """Implements PaperCompilerPort and ExternalIngestPort via omega_engine_applications.omega_codex_apps.codex_papers."""
+    """Implements PaperCompilerPort and ExternalIngestPort via apps.omega_codex_apps.codex_papers."""
 
     def __init__(
         self,

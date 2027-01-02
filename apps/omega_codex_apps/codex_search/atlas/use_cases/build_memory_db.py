@@ -5,14 +5,14 @@ from __future__ import annotations
 import json
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import EdgeTermsDoc, EdgeTransitionV2
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models import EdgeTermsDoc, EdgeTransitionV2
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import (
     ExportBundleReaderPort,
     GraphStorePort,
     ResearchMemoryStorePort,
     ValidatedExportBundle,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Refusal, Result
 
 
 def _load_jsonl_records(
@@ -124,7 +124,7 @@ class BuildMemoryDbUseCase:
                 )
             payload = dict(res.unwrap())
             payload["dag_v2_indexed"] = v2_res.unwrap()
-            from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import Ok
+            from apps.omega_codex_apps.codex_search.atlas.domain.rop import Ok
             return Ok(payload)
 
         return res

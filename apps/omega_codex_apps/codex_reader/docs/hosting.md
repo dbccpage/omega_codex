@@ -13,8 +13,8 @@ rebuild the same edition.
 From the repository root:
 
 ```powershell
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.atlas.build_reader_site --revision HEAD --out .reader-site
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.atlas.serve_reader_site --directory <printed-edition-directory>
+py -3.12 -m apps.omega_codex_apps.codex_search.atlas.build_reader_site --revision HEAD --out .reader-site
+py -3.12 -m apps.omega_codex_apps.codex_search.atlas.serve_reader_site --directory <printed-edition-directory>
 ```
 
 Open the commit directory printed by the build. A claim deep link appends
@@ -50,11 +50,11 @@ all generated files is through the project's Vercel Authentication.
    - Open [Authentication -> Users](https://supabase.com/dashboard/project/kywihvntpgkxmrinanxh/auth/users) and invite/create your first admin account.
    - Open [Authentication -> Sign In / Providers](https://supabase.com/dashboard/project/kywihvntpgkxmrinanxh/auth/providers) -> **User Signups** -> disable **Allow new users to sign up**.
 3. **Copy credentials into local gitignored `.env` files (never commit):**
-   - Copy [omega_engine_applications/omega_codex_apps/codex_reader/.env.example](../.env.example) to `omega_engine_applications/omega_codex_apps/codex_reader/.env` (or add the 3 keys to repo-root `.env`):
+   - Copy [apps/omega_codex_apps/codex_reader/.env.example](../.env.example) to `apps/omega_codex_apps/codex_reader/.env` (or add the 3 keys to repo-root `.env`):
      - `SUPABASE_URL=https://kywihvntpgkxmrinanxh.supabase.co`
      - `SUPABASE_SERVICE_ROLE_KEY=<service_role secret>` (from API Settings)
      - `DATABASE_URL=<Transaction/Session Pooler URI with ?sslmode=require>` (from Database Settings -> Connect)
-   - Copy [omega_engine_applications/omega_codex_apps/codex_reader/web/.env.example](../web/.env.example) to `omega_engine_applications/omega_codex_apps/codex_reader/web/.env.local`:
+   - Copy [apps/omega_codex_apps/codex_reader/web/.env.example](../web/.env.example) to `apps/omega_codex_apps/codex_reader/web/.env.local`:
      - `VITE_SUPABASE_URL=https://kywihvntpgkxmrinanxh.supabase.co`
      - `VITE_SUPABASE_ANON_KEY=<anon public key>` (from API Settings)
 
@@ -63,7 +63,7 @@ all generated files is through the project's Vercel Authentication.
 From the repository root:
 
 ```powershell
-$env:PYTHONPATH = "omega_engine_applications/omega_codex_apps/codex_reader"
+$env:PYTHONPATH = "apps/omega_codex_apps/codex_reader"
 
 # Apply SQL migrations (0001..0003) and create private Storage bucket `codex-reader`
 py -3.12 -m ingest.entrypoints.cli bootstrap-supabase
@@ -74,7 +74,7 @@ py -3.12 -m ingest.entrypoints.cli publish --revision e742ac52d0a478788805d49b0b
 
 ## 3. Deploy Static Frontend (Vercel or Render Static Site)
 
-- **Root directory:** `omega_engine_applications/omega_codex_apps/codex_reader/web`
+- **Root directory:** `apps/omega_codex_apps/codex_reader/web`
 - **Build command:** `npm ci && npm run build`
 - **Output directory:** `dist`
 - **SPA fallback:** Rewrite all routes to `/index.html`.

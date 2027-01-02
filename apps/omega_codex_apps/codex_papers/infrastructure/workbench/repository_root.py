@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
 
 
 def locate_repository_root(start: Path | None = None) -> Result[Path, Refusal]:

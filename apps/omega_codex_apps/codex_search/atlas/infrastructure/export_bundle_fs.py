@@ -9,9 +9,9 @@ import json
 from pathlib import Path
 from typing import Any, Iterator
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import V2_EXPORT_KINDS, ExportSummary
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import ValidatedExportBundle
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.models import V2_EXPORT_KINDS, ExportSummary
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import ValidatedExportBundle
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 def file_sha256(path: Path) -> str:

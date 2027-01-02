@@ -9,11 +9,11 @@ import hashlib
 import json
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.route_term_evaluation import verify_claim_correspondence
+from apps.omega_codex_apps.codex_papers.domain.models.dag_compile import PaperCompileRequest
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
+from apps.omega_codex_apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
+from apps.omega_codex_apps.codex_papers.use_cases.paper_from_dag_compiler import PaperFromDagCompiler
+from apps.omega_codex_apps.codex_papers.use_cases.route_term_evaluation import verify_claim_correspondence
 
 
 def _sha256_bytes(data: bytes) -> str:
@@ -169,7 +169,7 @@ def _build_g1_workspace(ws: Path) -> None:
 
 def test_t5_distinct_external_results_same_sha256_unplaced_rights_and_consumers(tmp_path: Path) -> None:
     """G2/T5: Two results by two authors sharing one source_sha256, unplaced intake, metadata-only rights, attribution, and consumer lookup."""
-    from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.external_ingest import (
+    from apps.omega_codex_apps.codex_papers.domain.models.external_ingest import (
         DisclosureTerms,
         ExternalEdition,
         ExternalResult,
@@ -179,9 +179,9 @@ def test_t5_distinct_external_results_same_sha256_unplaced_rights_and_consumers(
         ModalityRightsStatus,
         RightsPolicy,
     )
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
-    from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import (
+    from apps.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
+    from apps.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
+    from apps.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import (
         ExternalIngestionPipeline,
         find_external_result_consumers,
     )
@@ -379,16 +379,16 @@ def test_t5_distinct_external_results_same_sha256_unplaced_rights_and_consumers(
 
 def test_t5_rights_data_modality_default_unknown_and_private_disclosure(tmp_path: Path) -> None:
     """T5 hardening: DATA modality checked, omitted rights on ExternalWork defaults to metadata-only, PRIVATE_IDEA redacted."""
-    from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.external_ingest import (
+    from apps.omega_codex_apps.codex_papers.domain.models.external_ingest import (
         DisclosureTerms,
         ExternalWork,
         IngestSourceRequest,
         ModalityRightsStatus,
         RightsPolicy,
     )
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
-    from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
+    from apps.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
+    from apps.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
+    from apps.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
 
     # 1. DATA modality must respect data_rights independently of prose_rights
     rp_data_unknown = RightsPolicy(
@@ -485,14 +485,14 @@ def test_t5_rights_data_modality_default_unknown_and_private_disclosure(tmp_path
 
 def test_p1_5_ingest_csv_python_unknown_and_conflict_never_fall_back_to_prose(tmp_path: Path) -> None:
     """P1 #5: Open prose_rights never allows .csv, .py, unknown binary, or conflicting formats to copy raw bodies."""
-    from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.external_ingest import (
+    from apps.omega_codex_apps.codex_papers.domain.models.external_ingest import (
         IngestSourceRequest,
         ModalityRightsStatus,
         RightsPolicy,
     )
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
-    from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
+    from apps.omega_codex_apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
+    from apps.omega_codex_apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
+    from apps.omega_codex_apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
 
     ws = tmp_path / "ws_mod_p1_5"
     _build_g1_workspace(ws)

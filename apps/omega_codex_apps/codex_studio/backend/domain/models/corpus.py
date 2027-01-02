@@ -6,7 +6,7 @@ import hashlib
 import json
 from dataclasses import asdict, dataclass, field, fields
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models.relvars import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models.relvars import (
     BucketCode,
     EdgeKind,
     ReadinessColor,

@@ -1,6 +1,6 @@
 # WDP shared reference code
 
-This application-owned package preserves the finite algorithms consumed by the PFP abstention governor and the independent controls used by the WDP product tests. Import modules through `omega_engine_applications.wdp_products.reference`; no paper directory or `sys.path` modification is needed.
+This application-owned package preserves the finite algorithms consumed by the PFP abstention governor and the independent controls used by the WDP product tests. Import modules through `apps.wdp_products.reference`; no paper directory or `sys.path` modification is needed.
 
 The operational kernel and P1 certificate checker retain their existing Rust owner. Reference implementations do not replace an unavailable native check. Products P2 through P5 retain their withdrawn status.
 

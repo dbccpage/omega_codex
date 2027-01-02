@@ -16,7 +16,7 @@ from typing import Any, Iterable
 import yaml
 from dotenv import load_dotenv
 
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import (
+from apps.omega_codex_apps.codex_search.pg_library.ingest import (
     _format_halfvec,
     embed_texts_with_provider,
     normalize_pg_uri,

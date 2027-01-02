@@ -104,7 +104,7 @@ def prepare(root, mirror, binary, repository, build_receipt, legacy_binary):
     write_both(root, mirror, 'build.provenance.json', build_body)
     tasks = generate_fresh()
     rows = bridge(binary, [dict(id=t['id'], seed_text=t['seed_text']) for t in tasks])
-    legacy_root = repository/'omega_engine_applications/prompt_workbench_bench/evidence/v5'
+    legacy_root = repository/'apps/prompt_workbench_bench/evidence/v5'
     assert sha(regular_bytes(legacy_root/'manifest.json')) == 'e28ab57d6e8df4b5348d2bd2bcea7bb112b3c92857ad38012082009867eb4d90'
     legacy_manifest = json.loads(regular_bytes(legacy_root/'manifest.json'))
     assert sha(regular_bytes(legacy_binary)) == legacy_manifest['binary_sha256']

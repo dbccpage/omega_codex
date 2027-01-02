@@ -8,8 +8,8 @@ import math
 from pathlib import Path
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import ExportSummary, SubjectClassification
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.models import ExportSummary, SubjectClassification
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 DEFAULT_PG_SCHEMA_PATH = Path(__file__).resolve().parents[1] / "supabase_research_memory_schema.sql"
 

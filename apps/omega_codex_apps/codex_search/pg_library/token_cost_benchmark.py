@@ -22,7 +22,7 @@ Two measurements, both read-only:
 
 Usage::
 
-    py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.token_cost_benchmark --out receipt.json
+    py -3.12 -m apps.omega_codex_apps.codex_search.pg_library.token_cost_benchmark --out receipt.json
 """
 
 from __future__ import annotations
@@ -38,9 +38,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Sequence
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models.identifiers import TOKEN_ESTIMATE_METHOD, estimate_tokens
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library import library_reader as lr
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_v2 import CHUNK_WORDS, OVERLAP_WORDS, spans_for_text
+from apps.omega_codex_apps.codex_search.atlas.domain.models.identifiers import TOKEN_ESTIMATE_METHOD, estimate_tokens
+from apps.omega_codex_apps.codex_search.pg_library import library_reader as lr
+from apps.omega_codex_apps.codex_search.pg_library.library_v2 import CHUNK_WORDS, OVERLAP_WORDS, spans_for_text
 
 ROOT = Path(__file__).resolve().parents[4]
 CODE_DIRS = (
@@ -196,7 +196,7 @@ def run_repo_code(
 ) -> dict[str, Any]:
     import numpy as np
 
-    from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
+    from apps.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
 
     files = load_code_corpus()
     by_path = {f["path"]: f for f in files}

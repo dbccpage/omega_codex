@@ -18,8 +18,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import normalize_pg_uri
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader import (
+from apps.omega_codex_apps.codex_search.pg_library.ingest import normalize_pg_uri
+from apps.omega_codex_apps.codex_search.pg_library.library_reader import (
     PINNED_MODEL,
     connect_read_only,
     resolve_uri,
@@ -325,8 +325,8 @@ def collect_live_census(*, uri: str | None = None) -> dict[str, Any]:
                 "omega_memory": None,
                 "rerun_instructions": (
                     "Start local PostgreSQL service (`Start-Service postgresql-x64-19` as Administrator) "
-                    "and re-run: py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.census "
-                    "--out omega_engine_applications/omega_codex_apps/codex_search/discovery/receipts/baseline_census_receipt.json"
+                    "and re-run: py -3.12 -m apps.omega_codex_apps.codex_search.discovery.census "
+                    "--out apps/omega_codex_apps/codex_search/discovery/receipts/baseline_census_receipt.json"
                 ),
             }
         )

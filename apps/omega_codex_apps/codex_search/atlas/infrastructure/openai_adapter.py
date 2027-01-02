@@ -9,7 +9,7 @@ import urllib.error
 import urllib.request
 import uuid
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 def _mime_type_for_filename(filename: str) -> str:

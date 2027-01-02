@@ -9,7 +9,7 @@ from pathlib import Path
 from dotenv import dotenv_values
 from psycopg.conninfo import conninfo_to_dict, make_conninfo
 
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import normalize_pg_uri
+from apps.omega_codex_apps.codex_search.pg_library.ingest import normalize_pg_uri
 
 
 def local_postgres_dsn(repo_root: Path, explicit: str | None = None) -> str:

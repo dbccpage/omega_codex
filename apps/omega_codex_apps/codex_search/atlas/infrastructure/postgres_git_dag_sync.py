@@ -18,13 +18,13 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import NullPool
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import EdgeTransitionV2
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models import EdgeTransitionV2
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     compute_claim_content_sha256,
     select_atlas_files,
     split_section_into_bounded_chunks,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.git_dag_projection import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.git_dag_projection import (
     INPUT_SCOPE,
     PROJECTION_VERSION,
     canonical_bytes,
@@ -32,15 +32,15 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructur
     locator_binding,
     sha256,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models.corpus import AtlasFileDescriptor
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models.relvars import Sha256Digest
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services.corpus_mapper import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models.corpus import AtlasFileDescriptor
+from apps.omega_codex_apps.codex_studio.backend.domain.models.relvars import Sha256Digest
+from apps.omega_codex_apps.codex_studio.backend.domain.services.corpus_mapper import (
     build_corpus_snapshot,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.filesystem.corpus_reader import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.filesystem.corpus_reader import (
     _EXT_TO_MEDIA,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence.ingest_repository import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence.ingest_repository import (
     PostgresCorpusIngestRepository,
 )
 
@@ -518,7 +518,7 @@ def _studio_snapshot(projection: Any) -> Any:
 
 
 def _edge_documents(projection: Any) -> Iterable[dict]:
-    from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import EdgeTermsDoc
+    from apps.omega_codex_apps.codex_search.atlas.domain.models import EdgeTermsDoc
 
     docs = {d["doc_id"]: d for d in projection.records("dag/v2/terms_docs/")}
     attached = set()

@@ -89,7 +89,7 @@ def run_lifecycle(args: argparse.Namespace) -> int:
     except ModuleNotFoundError as error:
         if error.name != "yaml":
             raise
-        raise ValueError("Paper review requires PyYAML. Install omega_engine_applications/omega_codex_apps/codex_papers/requirements.txt.") from error
+        raise ValueError("Paper review requires PyYAML. Install apps/omega_codex_apps/codex_papers/requirements.txt.") from error
     except PaperRulesUnavailableError as error:
         _write_receipt({"status": "BLOCKED", "errors": [str(error)], "authority_effect": "None"}, output)
         return 1

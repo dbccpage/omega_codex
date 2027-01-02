@@ -12,12 +12,12 @@ from sqlalchemy import Connection, Engine, text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session, sessionmaker
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models import (
     CorpusParitySummary,
     CorpusSnapshot,
     IngestReceipt,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
     Ok,
     Refusal,

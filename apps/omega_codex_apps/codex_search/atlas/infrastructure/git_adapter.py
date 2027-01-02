@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 from typing import Callable, Iterator, Tuple
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 class SubprocessGitRepository:

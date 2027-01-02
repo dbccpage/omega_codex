@@ -1,6 +1,6 @@
 import json
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.edition_rules import build_dag_inventory_rows
+from apps.omega_codex_apps.codex_search.atlas.domain.services.edition_rules import build_dag_inventory_rows
 
 
 def test_shared_lean_home_keeps_both_origins_and_the_native_owner():

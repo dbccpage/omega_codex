@@ -1,15 +1,15 @@
 """PostgreSQL 6NF persistence adapter package."""
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence.config import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence.config import (
     PersistenceConfig,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence.ingest_repository import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence.ingest_repository import (
     PostgresCorpusIngestRepository,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence.repository import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence.repository import (
     PostgresStudioRepository,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence.session import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence.session import (
     create_session_factory,
     create_studio_engine,
 )

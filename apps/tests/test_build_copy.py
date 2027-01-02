@@ -12,12 +12,12 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from omega_engine_applications.omega_codex_apps.codex_papers.controllers.codex_cli import main
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules.ports import PaperRulesUnavailableError
+from apps.omega_codex_apps.codex_papers.controllers.codex_cli import main
+from apps.omega_codex_apps.codex_papers.domain.rules.ports import PaperRulesUnavailableError
 
 RELEASE_TOOL = Path(__file__).resolve().parents[1] / "omega_codex_apps/codex_papers/kits/paper_template/tools/rebuild_release.py"
-RUN = "omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition.rebuild._run"
-REBUILD = "omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition.build_copy.rebuild_package"
+RUN = "apps.omega_codex_apps.codex_papers.use_cases.paper_edition.rebuild._run"
+REBUILD = "apps.omega_codex_apps.codex_papers.use_cases.paper_edition.build_copy.rebuild_package"
 
 
 class BuildCopyTests(unittest.TestCase):
@@ -61,7 +61,7 @@ class BuildCopyTests(unittest.TestCase):
             self.assertEqual(cmd[0], sys.executable)
             return real_run(cmd, cwd, timeout or 60)
 
-        from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition import rebuild
+        from apps.omega_codex_apps.codex_papers.use_cases.paper_edition import rebuild
         real_run = rebuild._run
         return patch(RUN, side_effect=run)
 

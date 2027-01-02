@@ -1,4 +1,4 @@
-"""VectorStoreSyncPort adapter reading `omega_engine_applications/omega_codex_apps/codex_search/stores_config.json` with embedding_text_sha256 delta reuse."""
+"""VectorStoreSyncPort adapter reading `apps/omega_codex_apps/codex_search/stores_config.json` with embedding_text_sha256 delta reuse."""
 
 from __future__ import annotations
 
@@ -8,9 +8,9 @@ import os
 from pathlib import Path
 from typing import Any, Sequence
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import VectorStoreLocator
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import OpenAIVectorStorePort
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.models import VectorStoreLocator
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import OpenAIVectorStorePort
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 class VectorStoreSyncAdapter:

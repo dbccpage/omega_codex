@@ -10,14 +10,14 @@ from __future__ import annotations
 import json
 from fractions import Fraction
 
-from omega_engine_applications.wdp_products.kernel.adapter import (
+from apps.wdp_products.kernel.adapter import (
     WdpCertificateChecker,
 )
-from omega_engine_applications.wdp_products.kernel.contracts import (
+from apps.wdp_products.kernel.contracts import (
     TypedRefusal,
     is_rational_text,
 )
-from omega_engine_applications.wdp_products.p1_abstention_governor.contracts import (
+from apps.wdp_products.p1_abstention_governor.contracts import (
     AbstentionGovernor,
     GovernorReport,
     TerminationLabel,
@@ -149,7 +149,7 @@ def evaluate_pilot_p1_kill_conditions(
     (``decided`` is False, the replay-dependent fields are ``None``); it is never a
     claim that a kill condition holds or fails. AuthorityEffect: None.
     """
-    from omega_engine_applications.wdp_products.kernel.adapter import (
+    from apps.wdp_products.kernel.adapter import (
         PILOT_ARENA_USABLE_BUDGET,
         declare_pilot_agent_loop_arena,
         pilot_agent_loop_certificate,

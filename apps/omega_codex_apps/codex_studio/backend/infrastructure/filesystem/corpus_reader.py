@@ -7,9 +7,9 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOMES, ATLAS_MAINTENANCE_FILES
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import AtlasFileDescriptor, Sha256Digest
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
+from apps.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOMES, ATLAS_MAINTENANCE_FILES
+from apps.omega_codex_apps.codex_studio.backend.domain.models import AtlasFileDescriptor, Sha256Digest
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
     Ok,
     Refusal,

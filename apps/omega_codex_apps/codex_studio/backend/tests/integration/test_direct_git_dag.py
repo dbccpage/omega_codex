@@ -10,17 +10,17 @@ from pathlib import Path
 import psycopg
 import pytest
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers.container import AtlasContainer
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.git_dag_projection import committed_dag
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import (
+from apps.omega_codex_apps.codex_search.atlas.controllers.container import AtlasContainer
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.git_dag_projection import committed_dag
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import (
     PostgresGitDagSync,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_store import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_store import (
     PostgresResearchMemoryStore,
 )
 
 ROOT = Path(__file__).resolve().parents[6]
-BASE_SCHEMA = ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql"
+BASE_SCHEMA = ROOT / "apps/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql"
 
 
 def _write(repo: Path, name: str, value) -> bytes:
@@ -321,7 +321,7 @@ def test_delayed_old_precheck_cannot_rewind_newer_studio_tip(direct_store, tmp_p
 
 
 def test_self_consistent_v2_kind_change_cannot_disagree_with_v1(direct_store, tmp_path):
-    from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import _edge_rows
+    from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import _edge_rows
 
     _, writer = direct_store
     repo, _ = _source(tmp_path)
@@ -361,7 +361,7 @@ def test_self_consistent_v2_kind_change_cannot_disagree_with_v1(direct_store, tm
 
 
 def test_multiline_statement_chunk_citations_stay_on_physical_json_line(tmp_path):
-    from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import _chunk_rows
+    from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import _chunk_rows
 
     repo, _ = _source(tmp_path)
     revision = _change_statement(
@@ -448,7 +448,7 @@ def test_inline_edge_terms_and_witnesses_survive_without_document_directory(
 
 
 def test_missing_edge_document_is_rejected_even_without_document_directory(tmp_path):
-    from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import (
+    from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import (
         _document_rows,
     )
 

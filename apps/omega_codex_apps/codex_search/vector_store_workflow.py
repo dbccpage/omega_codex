@@ -1284,7 +1284,7 @@ def cmd_catalog(_args: argparse.Namespace) -> int:
         "",
         f"- **Inventory Snapshot:** `{inv.get('generated_at', '')}`",
         f"- **Total Indexed Documents:** `{len(rows)}`",
-        "- **Tab-Separated Catalog:** `omega_engine_applications/omega_codex_apps/codex_search/state/vector_store_documents.tsv`",
+        "- **Tab-Separated Catalog:** `apps/omega_codex_apps/codex_search/state/vector_store_documents.tsv`",
         "",
         "## Summary Counts",
         "",
@@ -1644,7 +1644,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Omega Codex OpenAI Vector Store manager")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    sub.add_parser("build-md", help="Render omega_codex/tfqm sources to omega_engine_applications/omega_codex_apps/codex_search/generated_md/")
+    sub.add_parser("build-md", help="Render omega_codex/tfqm sources to apps/omega_codex_apps/codex_search/generated_md/")
     p_sync = sub.add_parser("sync", help="Render sources and sync all corpora to OpenAI vector stores")
     p_sync.add_argument("--refresh-changed", action="store_true", help="Diff local SHA-256 against stored ledger and refresh modified files")
     sub.add_parser("status", help="Retrieve status and file counts for all configured vector stores")

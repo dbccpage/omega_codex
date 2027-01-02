@@ -8,10 +8,10 @@ import json
 from pathlib import Path
 import unittest
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import AtlasContainer, build_exporter_parser, build_memory_parser
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import ResultCard
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases import (
+from apps.omega_codex_apps.codex_search.atlas.controllers import AtlasContainer, build_exporter_parser, build_memory_parser
+from apps.omega_codex_apps.codex_search.atlas.domain.models import ResultCard
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal
+from apps.omega_codex_apps.codex_search.atlas.use_cases import (
     BuildPacketUseCase,
     CheckCardUseCase,
     FetchSourceUseCase,

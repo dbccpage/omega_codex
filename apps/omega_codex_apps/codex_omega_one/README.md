@@ -29,7 +29,7 @@ The object language has three claims. Each input contains two sheets. The finite
 Run from the repository root. The command accepts a reversed handoff. Appending a third name to either roster makes `whole` refuse while `edge` still accepts. Removing both edge fields leaves only `mark` available.
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_omega_one/omegaone.py <<'JSON'
+python apps/omega_codex_apps/codex_omega_one/omegaone.py <<'JSON'
 {"claim":"whole","sheets":[{"scope":7,"frame":[60,62],"edge":[3,8],"roster":[3,8]},{"scope":7,"frame":[60,62],"edge":[8,3],"roster":[8,3]}]}
 JSON
 ```
@@ -47,12 +47,12 @@ The practical case for OmegaOne is a small rulebook two parties can replay witho
 With the registered Lean modules built, the following commands replay all checks. Run the Agda commands from a temporary copy if the generated interface files should stay outside the checkout.
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_omega_one/replay.py
-python omega_engine_applications/omega_codex_apps/codex_omega_one/replay_paths.py
-python omega_engine_applications/omega_codex_apps/codex_omega_one/replay_subst.py
-(cd omega_engine_applications/omega_codex_apps/codex_omega_one && agda --no-libraries --safe --without-K OmegaOne.agda)
-(cd omega_engine_applications/omega_codex_apps/codex_omega_one && agda --no-libraries --safe --cubical TruncatedEdge.agda)
-z3 omega_engine_applications/omega_codex_apps/codex_omega_one/support.smt2
+python apps/omega_codex_apps/codex_omega_one/replay.py
+python apps/omega_codex_apps/codex_omega_one/replay_paths.py
+python apps/omega_codex_apps/codex_omega_one/replay_subst.py
+(cd apps/omega_codex_apps/codex_omega_one && agda --no-libraries --safe --without-K OmegaOne.agda)
+(cd apps/omega_codex_apps/codex_omega_one && agda --no-libraries --safe --cubical TruncatedEdge.agda)
+z3 apps/omega_codex_apps/codex_omega_one/support.smt2
 ```
 
 ## Path equality and the two-sided inverse criterion (`OmegaPaths`)
@@ -69,7 +69,7 @@ Starting from the local endpoint judgment $a : \mathrm{End}(e)$ (`IsEnd p n`), t
 - **Executable checker & differential replay ([omega_paths.py](omega_paths.py), [replay_paths.lean](replay_paths.lean), [replay_paths.py](replay_paths.py)).** Live Lean and Python agree entry-for-entry across `146,410` mixed inputs (`48` equal, `16` different, `146,346` refused) and `4,360` valid parallel paths (`2,312` equal, `2,048` different, `0` refused), plus `15` named controls, matching [replay_paths.sha256](replay_paths.sha256) (`8e46590045fa2243aad5713353fae82209b7883fd52d50471be638f9463c31bf`).
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_omega_one/omega_paths.py < omega_engine_applications/omega_codex_apps/codex_omega_one/roundtrip.json
+python apps/omega_codex_apps/codex_omega_one/omega_paths.py < apps/omega_codex_apps/codex_omega_one/roundtrip.json
 ```
 
 ## Substitution along a witnessed renaming (`OmegaSubstitution`)
@@ -84,8 +84,8 @@ The next kernel milestone transports derivations between presentations along an 
 - **Executable checker & differential replay ([omega_subst.py](omega_subst.py), [replay_subst.lean](replay_subst.lean), [replay_subst.py](replay_subst.py)).** `omega_subst.py` reports per-judgment statuses and `first_failed_judgment`. Live Lean and Python agree entry-for-entry across `10,890` cases over `30` panels (both verdict and exact failure code), plus `14` named controls (including string targets `"a","b"` and `"a","a"` and singleton-path isolation `[3]` vs `[3]`), matching [replay_subst.sha256](replay_subst.sha256) (`77480ec0cfd09962fd3edbf7c7a83fb18103c270ad4bfa6ece436290217b3ed0`).
 
 ```sh
-python omega_engine_applications/omega_codex_apps/codex_omega_one/omega_subst.py < omega_engine_applications/omega_codex_apps/codex_omega_one/subst_valid.json
-python omega_engine_applications/omega_codex_apps/codex_omega_one/omega_subst.py < omega_engine_applications/omega_codex_apps/codex_omega_one/subst_merge.json
+python apps/omega_codex_apps/codex_omega_one/omega_subst.py < apps/omega_codex_apps/codex_omega_one/subst_valid.json
+python apps/omega_codex_apps/codex_omega_one/omega_subst.py < apps/omega_codex_apps/codex_omega_one/subst_merge.json
 ```
 
 ### Correspondence and term-ablation framing

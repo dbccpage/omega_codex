@@ -12,23 +12,23 @@ from pathlib import Path
 from typing import Any
 from unittest.mock import MagicMock, patch
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import build_memory_parser
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Ok
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.controllers import build_memory_parser
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Ok
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     CLAIM_EMBEDDING_DIM,
     build_result_cards,
     compute_claim_content_sha256,
     format_claim_embedding_text,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.export_bundle_fs import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.export_bundle_fs import (
     FileSystemExportBundleReader,
     file_sha256,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_sync import (
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.postgres_memory_sync import (
     PsycopgPostgresMemorySync,
     _extract_term_rows,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases import SyncPostgresUseCase
+from apps.omega_codex_apps.codex_search.atlas.use_cases import SyncPostgresUseCase
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
 
@@ -536,7 +536,7 @@ class PostgresMemorySyncTests(unittest.TestCase):
                 "python",
                 "-m",
                 "unittest",
-                "omega_engine_applications.omega_codex_apps.codex_search.atlas.tests.test_postgres_memory_sync",
+                "apps.omega_codex_apps.codex_search.atlas.tests.test_postgres_memory_sync",
                 "-v",
             ]
             proc = subprocess.run(cmd, cwd=REPO_ROOT, capture_output=True, text=True, check=False)
@@ -801,7 +801,7 @@ class PostgresMemorySyncTests(unittest.TestCase):
                     return compute_claim_content_sha256({**card, "statement": f"{card.get('statement', '')}\n[v2]"})
 
                 with patch(
-                    "omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.sync_postgres.compute_claim_content_sha256",
+                    "apps.omega_codex_apps.codex_search.atlas.use_cases.sync_postgres.compute_claim_content_sha256",
                     side_effect=_bumped_hash,
                 ):
                     cleared_res = uc_no_emb.execute(bundle1, apply_schema=False, include_chunks=False)

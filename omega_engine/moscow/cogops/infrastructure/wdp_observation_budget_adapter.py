@@ -10,12 +10,12 @@ from __future__ import annotations
 
 from collections.abc import Mapping
 
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
-from omega_engine_applications.wdp_products.p4_observation_budget.adapter import (
+from apps.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.p4_observation_budget.adapter import (
     OBSERVATION_COST_SOLVE_OWNER,
     WdpObservationPlanner,
 )
-from omega_engine_applications.wdp_products.p4_observation_budget.contracts import (
+from apps.wdp_products.p4_observation_budget.contracts import (
     CompletionTarget,
     Instrument,
 )

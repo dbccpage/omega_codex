@@ -8,8 +8,8 @@ import json
 from pathlib import Path, PurePosixPath
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import EditionBuildSummary, RelocationVerificationReport
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models import EditionBuildSummary, RelocationVerificationReport
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import (
     ArchiveWriterPort,
     BrowserExportPort,
     FileSystemPort,
@@ -18,9 +18,9 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports 
     SvgToPdfPort,
     YamlParserPort,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOME, atlas_paths_at
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOME, atlas_paths_at
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     build_dag_inventory_rows,
     build_edition_html,
     build_information_svg,

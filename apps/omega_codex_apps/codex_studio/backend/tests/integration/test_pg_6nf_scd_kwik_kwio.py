@@ -9,14 +9,14 @@ import pytest
 from sqlalchemy import Engine, text
 from sqlalchemy.exc import IntegrityError
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.application import VerifySchemaInvariantsUseCase
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
+from apps.omega_codex_apps.codex_studio.backend.application import VerifySchemaInvariantsUseCase
+from apps.omega_codex_apps.codex_studio.backend.domain.models import (
     ClosureInput,
     ReadinessColor,
     Sha256Digest,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services import compute_transitive_closures
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
+from apps.omega_codex_apps.codex_studio.backend.domain.services import compute_transitive_closures
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
     PostgresStudioRepository,
 )
 

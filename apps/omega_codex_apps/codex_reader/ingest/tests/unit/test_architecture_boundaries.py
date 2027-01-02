@@ -1,4 +1,4 @@
-"""Executable Clean Architecture fitness gate for omega_engine_applications/omega_codex_apps/codex_reader/{ingest,chat_api}."""
+"""Executable Clean Architecture fitness gate for apps/omega_codex_apps/codex_reader/{ingest,chat_api}."""
 
 from __future__ import annotations
 

@@ -8,12 +8,12 @@ from collections.abc import Mapping, Sequence, Set
 from pathlib import Path
 from types import MappingProxyType
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop import Err, Ok, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.mechanization.target_resolution_models import (
+from apps.omega_codex_apps.codex_papers.domain.rop import Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_papers.domain.mechanization.target_resolution_models import (
     BaselineComparison,
     LeanWorkspacePort,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.io_result import io_result
+from apps.omega_codex_apps.codex_papers.use_cases.mechanization.io_result import io_result
 
 
 class BaselineManager:

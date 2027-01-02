@@ -6,7 +6,7 @@ Register with a host that speaks the Model Context Protocol, for example::
       "mcpServers": {
         "omega-library": {
           "command": "py",
-          "args": ["-3.12", "-m", "omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_mcp"],
+          "args": ["-3.12", "-m", "apps.omega_codex_apps.codex_search.pg_library.library_mcp"],
           "cwd": "<repository root>"
         }
       }
@@ -24,7 +24,7 @@ from typing import Any
 
 from mcp.server.fastmcp import FastMCP
 
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library import library_reader as lr
+from apps.omega_codex_apps.codex_search.pg_library import library_reader as lr
 
 SERVER_INSTRUCTIONS = (
     "Read-only search over the omega_library research-paper corpus in local PostgreSQL "

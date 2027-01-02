@@ -10,7 +10,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.workbench.boundary import PaperFolderFacts
+from apps.omega_codex_apps.codex_papers.domain.workbench.boundary import PaperFolderFacts
 
 _IGNORED_DIRECTORY_NAMES = frozenset(
     {

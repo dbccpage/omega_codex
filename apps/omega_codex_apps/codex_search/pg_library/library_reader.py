@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Iterable, Sequence
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models.identifiers import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models.identifiers import (
     TOKEN_ESTIMATE_METHOD,
     estimate_tokens,
     packet_wire_size,
@@ -96,7 +96,7 @@ def connect_read_only(uri: str | None = None) -> Any:
     """Autocommit connection whose every transaction is read-only."""
     import psycopg
 
-    from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import normalize_pg_uri
+    from apps.omega_codex_apps.codex_search.pg_library.ingest import normalize_pg_uri
 
     conn = psycopg.connect(normalize_pg_uri(resolve_uri(uri)), autocommit=True, connect_timeout=15)
     conn.execute("SET default_transaction_read_only = on")
@@ -114,7 +114,7 @@ _EMBEDDER: Any = None
 def embed_query(text: str) -> list[float]:
     """384-d query vector from the pinned model, matching how the stored rows were embedded."""
     global _EMBEDDER
-    from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
+    from apps.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
 
     vecs, _EMBEDDER = embed_texts_with_provider(
         [text],
@@ -347,7 +347,7 @@ def _row_hit(row: Sequence[Any], lane_key: str) -> Hit:
 def semantic_hits(
     conn: Any, qvec: Sequence[float], *, pool: int, floors: list[str] | None = None
 ) -> list[Hit]:
-    from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import _format_halfvec
+    from apps.omega_codex_apps.codex_search.pg_library.ingest import _format_halfvec
 
     _check_model(conn)
     qlit = _format_halfvec(list(qvec))
@@ -650,7 +650,7 @@ def _jsonable(value: Any) -> Any:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="python -m omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader",
+        prog="python -m apps.omega_codex_apps.codex_search.pg_library.library_reader",
         description="Read-only, token-budgeted omega_library search for agents",
     )
     parser.add_argument("--postgres-uri", default=None)

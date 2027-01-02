@@ -25,7 +25,7 @@ reference_code:
 - path: witnessed_difference/relative_status.py
   symbol: route_claim
   role: status routing under a profile
-contracts_module: omega_engine_applications.wdp_products.p5_claim_certification.contracts
+contracts_module: apps.wdp_products.p5_claim_certification.contracts
 buyer:
 - Research groups and vendors maintaining a public claim ledger
 - Release managers who must show which claims a change affected

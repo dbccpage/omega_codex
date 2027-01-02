@@ -14,7 +14,7 @@ from alembic import command
 from alembic.config import Config as AlembicConfig
 from sqlalchemy import Engine, create_engine, text
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
     PersistenceConfig,
     PostgresCorpusIngestRepository,
     PostgresStudioRepository,

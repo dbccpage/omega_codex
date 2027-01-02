@@ -11,14 +11,14 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Optional, Protocol, runtime_checkable
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop.result import Refusal, Result
+from apps.omega_codex_apps.codex_papers.domain.rop.result import Refusal, Result
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.workbench.boundary import (
+from apps.omega_codex_apps.codex_papers.domain.workbench.boundary import (
     PaperFolderFacts,
     SourceLoad,
     VerifierExecution,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.workbench.models import DemoRun, SourceDescriptor
+from apps.omega_codex_apps.codex_papers.domain.workbench.models import DemoRun, SourceDescriptor
 
 
 @runtime_checkable

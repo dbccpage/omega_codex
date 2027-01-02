@@ -11,8 +11,8 @@ from __future__ import annotations
 from fractions import Fraction
 from typing import Mapping
 
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
-from omega_engine_applications.wdp_products.p4_observation_budget.contracts import (
+from apps.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.p4_observation_budget.contracts import (
     CompletionTarget,
     Instrument,
     ObservationPlanner,

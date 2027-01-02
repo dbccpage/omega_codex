@@ -30,7 +30,7 @@ reference_code:
 - path: certified_progress/producer.py
   symbol: solve_progress
   role: certificate producer (never called by the checker)
-contracts_module: omega_engine_applications.wdp_products.p1_abstention_governor.contracts
+contracts_module: apps.wdp_products.p1_abstention_governor.contracts
 buyer:
 - Operators of autonomous agents billed per step
 - Safety and compliance owners who must show why an agent stopped

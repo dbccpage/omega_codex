@@ -24,11 +24,11 @@ FORBIDDEN_DOMAIN_ROOTS = frozenset(
     }
 )
 FORBIDDEN_DOMAIN_INTERNAL = (
-    "omega_engine_applications.omega_codex_apps.codex_studio.backend.application",
-    "omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure",
+    "apps.omega_codex_apps.codex_studio.backend.application",
+    "apps.omega_codex_apps.codex_studio.backend.infrastructure",
 )
 FORBIDDEN_APP_ROOTS = frozenset({"alembic", "fastapi", "psycopg", "psycopg2", "sqlalchemy"})
-FORBIDDEN_APP_INTERNAL = ("omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure",)
+FORBIDDEN_APP_INTERNAL = ("apps.omega_codex_apps.codex_studio.backend.infrastructure",)
 
 
 def _collect_imports(source: str) -> list[str]:
@@ -58,10 +58,10 @@ def _find_violations(
 
 def test_ast_checker_catches_synthetic_boundary_violation() -> None:
     """Negative self-test ensuring AST boundary detector fails when a leak exists."""
-    leaky_source = "import sqlalchemy\nfrom omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence import config\n"
+    leaky_source = "import sqlalchemy\nfrom apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence import config\n"
     violations = _find_violations(leaky_source, FORBIDDEN_DOMAIN_ROOTS, FORBIDDEN_DOMAIN_INTERNAL)
     assert "sqlalchemy" in violations
-    assert "omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence" in violations
+    assert "apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence" in violations
 
 
 def test_domain_layer_is_a_pure_inward_sink() -> None:

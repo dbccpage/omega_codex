@@ -15,11 +15,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlsplit
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import render_thin_heatmap_html
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.pinned_sources import pilot_reader_links, pinned_github_blob_url
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.serve_reader_site import make_handler
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import resolve_atlas_25_dir
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
+from apps.omega_codex_apps.codex_search.atlas.domain.services import render_thin_heatmap_html
+from apps.omega_codex_apps.codex_search.atlas.pinned_sources import pilot_reader_links, pinned_github_blob_url
+from apps.omega_codex_apps.codex_search.atlas.serve_reader_site import make_handler
+from apps.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import resolve_atlas_25_dir
+from apps.omega_codex_apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 from http.server import ThreadingHTTPServer
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
@@ -97,7 +97,7 @@ def test_pinned_source_urls_match_the_vercel_helper() -> None:
             "--input-type=module",
             "-e",
             (
-                "import { pinnedSourceLocation } from './omega_engine_applications/omega_codex_apps/codex_search/atlas/pinned_source_location.mjs';"
+                "import { pinnedSourceLocation } from './apps/omega_codex_apps/codex_search/atlas/pinned_source_location.mjs';"
                 "const commit = process.env.PIN_COMMIT;"
                 "const cases = JSON.parse(process.env.PIN_CASES);"
                 "console.log(JSON.stringify(cases.map((item) => pinnedSourceLocation(commit, item))));"

@@ -59,7 +59,7 @@ def paper_rules_port() -> PaperRulesPort:
         raise PaperRulesUnavailableError(
             "PAPER_RULES_ADAPTER_UNBOUND",
             "no paper-rules adapter is registered; import "
-            "omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules",
+            "apps.omega_codex_apps.codex_papers.infrastructure.rules",
         )
     return _PORT
 

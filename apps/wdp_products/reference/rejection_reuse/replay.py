@@ -11,8 +11,8 @@ import json
 from fractions import Fraction as Q
 from pathlib import Path
 
-from omega_engine_applications.wdp_products.reference.certified_progress.checker import check_certificate
-from omega_engine_applications.wdp_products.reference.certified_progress.producer import solve_progress
+from apps.wdp_products.reference.certified_progress.checker import check_certificate
+from apps.wdp_products.reference.certified_progress.producer import solve_progress
 from .core import (CARRIERS, TASKS, X0, X1, X2, decode, f01, f12, g10, g21,
                    bundle_matches, ledger, named_arena, packet_digest, parent_packet,
                    rejects, scan_arena, valid)

@@ -9,13 +9,13 @@ from pathlib import Path
 
 from sqlalchemy import Engine, text
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.application import (
+from apps.omega_codex_apps.codex_studio.backend.application import (
     IngestCorpusSnapshotUseCase,
     VerifySchemaInvariantsUseCase,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.filesystem import LocalRepoCorpusSource
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
+from apps.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.filesystem import LocalRepoCorpusSource
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence import (
     PostgresCorpusIngestRepository,
     PostgresStudioRepository,
 )

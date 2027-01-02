@@ -19,9 +19,9 @@ from unittest.mock import MagicMock, patch
 
 from dotenv import load_dotenv
 
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library import cli as pg_cli
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library import ingest as pg_lib
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library import openai_import as pg_oai
+from apps.omega_codex_apps.codex_search.pg_library import cli as pg_cli
+from apps.omega_codex_apps.codex_search.pg_library import ingest as pg_lib
+from apps.omega_codex_apps.codex_search.pg_library import openai_import as pg_oai
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 
@@ -521,7 +521,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 "python",
                 "-m",
                 "unittest",
-                "omega_engine_applications.omega_codex_apps.codex_search.pg_library.test_pg_library",
+                "apps.omega_codex_apps.codex_search.pg_library.test_pg_library",
                 "-v",
             ]
             proc = subprocess.run(cmd, cwd=REPO_ROOT, capture_output=True, text=True, check=True)

@@ -11,19 +11,19 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Optional
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.workbench.models import PaperRecord, SourceDescriptor
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.workbench.ports import PaperInventoryPort, RepositoryRootPort
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory import (
+from apps.omega_codex_apps.codex_papers.domain.workbench.models import PaperRecord, SourceDescriptor
+from apps.omega_codex_apps.codex_papers.domain.workbench.ports import PaperInventoryPort, RepositoryRootPort
+from apps.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory import (
     count_source_suffixes,
     inspect_paper_folder,
     verifier_present,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.repository_root import locate_repository_root
+from apps.omega_codex_apps.codex_papers.infrastructure.workbench.repository_root import locate_repository_root
 
 REFERENCE_SOURCES = Path(
-    "omega_engine_applications/omega_codex_apps/codex_papers/infrastructure/workbench/reference_sources"
+    "apps/omega_codex_apps/codex_papers/infrastructure/workbench/reference_sources"
 )
 PRIME_ALGOS_RELATIVE_PATH = REFERENCE_SOURCES / "prime_algorithm_package"
 DDC_RELATIVE_PATH = REFERENCE_SOURCES / "discrete_deformation_calculus_package"

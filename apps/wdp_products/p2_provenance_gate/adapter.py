@@ -7,8 +7,8 @@ not import the paper package and does not call a host action. AuthorityEffect: N
 
 from __future__ import annotations
 
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
-from omega_engine_applications.wdp_products.p2_provenance_gate.contracts import OutputGate
+from apps.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.p2_provenance_gate.contracts import OutputGate
 
 MEASUREMENT_PACKET_OWNER = "omega_wdp::measurement_packet::evaluate_quantum_measurement"
 

@@ -16,12 +16,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.host_verifier import execute_host_lean_verifier
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.woland_packet import (
+from apps.omega_codex_apps.codex_search.discovery.host_verifier import execute_host_lean_verifier
+from apps.omega_codex_apps.codex_search.discovery.woland_packet import (
     build_worker_packet,
     record_verifier_outcome,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader import LibraryReaderError
+from apps.omega_codex_apps.codex_search.pg_library.library_reader import LibraryReaderError
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 TRIAGE_PATH = REPO_ROOT / "apps" / "codex_search" / "state" / "source_triage_registry.jsonl"
@@ -57,7 +57,7 @@ def _try_pg_library_queries() -> dict[str, Any]:
         "Markov chain lumpability coarse graining",
     ]
     try:
-        from omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader import build_packet
+        from apps.omega_codex_apps.codex_search.pg_library.library_reader import build_packet
 
         packets = []
         for q in queries:

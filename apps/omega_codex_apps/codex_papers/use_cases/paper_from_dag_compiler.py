@@ -1079,7 +1079,7 @@ class PaperFromDagCompiler:
             f"- EADC: `{eadc.as_str()}`\n\n"
             "## Verification\n\n"
             "```bash\n"
-            "py -3.12 -m omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli republication-gate --paper-path .\n"
+            "py -3.12 -m apps.omega_codex_apps.codex_papers.controllers.cli republication-gate --paper-path .\n"
             "```\n\n"
             "Run `verify_deposit` or `republication-gate` to audit checksums and package invariants.\n"
         )

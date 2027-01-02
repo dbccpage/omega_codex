@@ -69,7 +69,7 @@ from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
-WEB_ROOT = "omega_engine_applications/anomalon_web"
+WEB_ROOT = "apps/anomalon_web"
 MANIFEST = f"{WEB_ROOT}/web_dependencies.json"
 MANIFEST_SCHEMA = "anomalon_web.dependencies.v1"
 GENERATOR = "python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --write-web-deps"

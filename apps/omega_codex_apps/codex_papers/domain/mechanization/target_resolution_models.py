@@ -14,7 +14,7 @@ from pathlib import Path
 from types import MappingProxyType
 from typing import Protocol
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop import Refusal, Result
+from apps.omega_codex_apps.codex_papers.domain.rop import Refusal, Result
 
 EXTERNAL_ROOTS: frozenset[str] = frozenset(
     {

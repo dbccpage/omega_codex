@@ -34,7 +34,7 @@ reference_code:
 - path: certified_progress/checker.py
   symbol: check_certificate
   role: independent certificate check
-contracts_module: omega_engine_applications.wdp_products.kernel.contracts
+contracts_module: apps.wdp_products.kernel.contracts
 buyer:
 - Teams deploying LLM agents into regulated or high-cost workflows
 - Platform teams that need replayable evidence for each agent output

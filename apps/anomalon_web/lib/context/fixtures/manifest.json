@@ -4,7 +4,7 @@
   "generator": "scripts/sync-engine-fixtures.mjs",
   "recorder": {
     "test": "omega_engine/crates_rs/tests/omega_symbol_game/context_offline_verify.rs::record_anomalon_web_pilot_fixtures",
-    "command": "cd omega_engine/crates_rs && ANOMALON_WEB_FIXTURE_DIR=$PWD/../../omega_engine_applications/anomalon_web/lib/context/fixtures/recorded cargo test -p omega_symbol_game --test context_offline_verify record_anomalon_web_pilot_fixtures -- --ignored",
+    "command": "cd omega_engine/crates_rs && ANOMALON_WEB_FIXTURE_DIR=$PWD/../../apps/anomalon_web/lib/context/fixtures/recorded cargo test -p omega_symbol_game --test context_offline_verify record_anomalon_web_pilot_fixtures -- --ignored",
     "note": "a debug build attested beside the pilot manifest by the test rig, signed with the test-only/host-records key; HISTORICAL replay of the same binary"
   },
   "files": [

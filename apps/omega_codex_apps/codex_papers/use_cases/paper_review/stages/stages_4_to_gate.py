@@ -14,8 +14,8 @@ import sys
 import tempfile
 from typing import Any, Dict, List, Optional, Tuple
 
-import omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules.pandoc_build_rules import (
+import apps.omega_codex_apps.codex_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
+from apps.omega_codex_apps.codex_papers.domain.rules.pandoc_build_rules import (
     describe_missing_glyphs,
     parse_missing_glyphs,
 )

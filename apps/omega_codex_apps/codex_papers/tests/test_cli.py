@@ -16,7 +16,7 @@ def test_cli_generate_and_audit(isolated_temp_dir: Path) -> None:
     cmd_gen = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "generate",
         "--id", "P001",
         "--title", "Exact Discrete Monograph",
@@ -31,7 +31,7 @@ def test_cli_generate_and_audit(isolated_temp_dir: Path) -> None:
     cmd_audit = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "audit-claims",
         "--file", str(paper_dir / "monograph.md"),
     ]
@@ -47,7 +47,7 @@ def test_cli_red_team_pass(isolated_temp_dir: Path) -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "red-team",
         "--file", str(clean_file),
     ]
@@ -60,7 +60,7 @@ def test_cli_anti_skills() -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "anti-skills",
         "--id",
         "ANTI-NOTEBOOK-OUTPUT-DRIFT",
@@ -74,7 +74,7 @@ def test_cli_republication_gate_blocked(isolated_temp_dir: Path) -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "republication-gate",
         "--paper-path",
         str(isolated_temp_dir),
@@ -92,7 +92,7 @@ def test_cli_reconcile_status() -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "reconcile",
         "status",
     ]
@@ -110,7 +110,7 @@ def test_cli_reconcile_asset() -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "reconcile",
         "asset",
         "000_projection_obstruction",
@@ -129,7 +129,7 @@ def test_cli_reconcile_next() -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "reconcile",
         "next",
     ]
@@ -146,7 +146,7 @@ def test_cli_verify_channel_e(isolated_temp_dir: Path) -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "verify-channel-e",
         "--paper-path",
         str(paper_dir),
@@ -172,7 +172,7 @@ def test_cli_research_swarm_audit_coda(tmp_path: Path) -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
+        "apps.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
         "--repo-root", str(tmp_path),
         "audit-coda",
         "--vector", "2", "3", "0",
@@ -190,7 +190,7 @@ def test_cli_research_swarm_run_seals_an_envelope_under_the_root(tmp_path: Path)
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
+        "apps.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
         "--repo-root", str(tmp_path),
         "run",
         "--objective", "Verify bounded cochain",
@@ -206,7 +206,7 @@ def test_cli_research_swarm_run_seals_an_envelope_under_the_root(tmp_path: Path)
 
 def test_cli_research_swarm_refuses_when_woland_absent(tmp_path: Path) -> None:
     help_res = subprocess.run(
-        [sys.executable, "-m", "omega_engine_applications.omega_codex_apps.codex_papers.controllers.research_swarm_cli", "--help"],
+        [sys.executable, "-m", "apps.omega_codex_apps.codex_papers.controllers.research_swarm_cli", "--help"],
         capture_output=True,
         text=True,
         check=False,
@@ -217,7 +217,7 @@ def test_cli_research_swarm_refuses_when_woland_absent(tmp_path: Path) -> None:
             [
                 sys.executable,
                 "-m",
-                "omega_engine_applications.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
+                "apps.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
                 "--repo-root", str(tmp_path),
                 "audit-coda",
                 "--vector", "2", "3", "0",
@@ -236,7 +236,7 @@ def test_cli_gates_help() -> None:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_applications.omega_codex_apps.codex_papers.controllers.cli",
+        "apps.omega_codex_apps.codex_papers.controllers.cli",
         "gates",
         "--help",
     ]

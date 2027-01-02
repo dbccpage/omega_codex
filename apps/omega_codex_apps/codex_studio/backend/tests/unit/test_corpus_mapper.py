@@ -8,16 +8,16 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_MAINTENANCE_FILES
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
+from apps.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_MAINTENANCE_FILES
+from apps.omega_codex_apps.codex_studio.backend.domain.models import (
     AtlasFileDescriptor,
     DagId,
     Sha256Digest,
     StageKey,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import StudioErrorCode
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.filesystem import LocalRepoCorpusSource
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import StudioErrorCode
+from apps.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.filesystem import LocalRepoCorpusSource
 
 REPO_ROOT = Path(__file__).resolve().parents[6]
 TOOLCHAIN_SHA = hashlib.sha256(b"slice2-unit-toolchain").hexdigest()

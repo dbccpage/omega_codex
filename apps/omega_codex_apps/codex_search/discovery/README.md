@@ -26,23 +26,23 @@
 
 ```powershell
 # 1. Live PostgreSQL census (re-run after starting postgresql-x64-19)
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.census --out omega_engine_applications/omega_codex_apps/codex_search/discovery/receipts/baseline_census_receipt.json
+py -3.12 -m apps.omega_codex_apps.codex_search.discovery.census --out apps/omega_codex_apps/codex_search/discovery/receipts/baseline_census_receipt.json
 
 # 2. Full tracked Lean source inventory
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.inventory
+py -3.12 -m apps.omega_codex_apps.codex_search.discovery.inventory
 
 # 3. Aleph declaration extraction + extended DAG + fingerprints
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.lean_extract
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.dag_ext
+py -3.12 -m apps.omega_codex_apps.codex_search.discovery.lean_extract
+py -3.12 -m apps.omega_codex_apps.codex_search.discovery.dag_ext
 
 # 4. Declaration-aware local embedding pilot & frozen hybrid benchmark
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.embed_pilot
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.benchmark
+py -3.12 -m apps.omega_codex_apps.codex_search.discovery.embed_pilot
+py -3.12 -m apps.omega_codex_apps.codex_search.discovery.benchmark
 
 # 5. Campaigns, IR families, scientific bridges, and Woland sample packets
-py -3.12 -m omega_engine_applications.omega_codex_apps.codex_search.discovery.campaigns
+py -3.12 -m apps.omega_codex_apps.codex_search.discovery.campaigns
 
 # 6. Targeted unit & receipt tests
-py -3.12 -m pytest omega_engine_applications/omega_codex_apps/codex_search/discovery/test_discovery.py -q -p no:cacheprovider
+py -3.12 -m pytest apps/omega_codex_apps/codex_search/discovery/test_discovery.py -q -p no:cacheprovider
 ```
 

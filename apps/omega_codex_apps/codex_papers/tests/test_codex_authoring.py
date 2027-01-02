@@ -14,8 +14,8 @@ import zipfile
 from pathlib import Path
 from unittest.mock import patch
 
-from omega_engine_applications.omega_codex_apps.codex_papers.controllers.codex_cli import main
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host import HOST_VARIABLE, OUTCOME_SCHEMA
+from apps.omega_codex_apps.codex_papers.controllers.codex_cli import main
+from apps.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host import HOST_VARIABLE, OUTCOME_SCHEMA
 
 REFERENCE = (
     Path(__file__).resolve().parents[1]
@@ -114,7 +114,7 @@ class PaperAuthoringTests(unittest.TestCase):
         }
         with (
             patch.dict(os.environ, {HOST_VARIABLE: sys.executable}),
-            patch("omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host.subprocess.run") as run,
+            patch("apps.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host.subprocess.run") as run,
         ):
             run.return_value = subprocess.CompletedProcess([], 0, json.dumps(response).encode())
             status, output = self.cli("preflight", "--paper-path", self.root)

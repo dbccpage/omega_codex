@@ -10,9 +10,9 @@ import sys
 from pathlib import Path
 from typing import Optional
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.workbench.boundary import VerifierExecution
+from apps.omega_codex_apps.codex_papers.domain.workbench.boundary import VerifierExecution
 
 
 def run_verifier(

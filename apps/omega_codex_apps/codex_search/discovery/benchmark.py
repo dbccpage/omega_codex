@@ -26,11 +26,11 @@ from typing import Any
 
 import numpy as np
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.embed_pilot import load_shard_cache
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.fingerprints import extract_structural_tags, structural_skeleton
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
-from omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_reader import PINNED_MODEL, RRF_K
+from apps.omega_codex_apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
+from apps.omega_codex_apps.codex_search.discovery.embed_pilot import load_shard_cache
+from apps.omega_codex_apps.codex_search.discovery.fingerprints import extract_structural_tags, structural_skeleton
+from apps.omega_codex_apps.codex_search.pg_library.ingest import embed_texts_with_provider
+from apps.omega_codex_apps.codex_search.pg_library.library_reader import PINNED_MODEL, RRF_K
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 CORPUS_PATH = REPO_ROOT / "apps" / "codex_search" / "state" / "pilot_corpus.jsonl"

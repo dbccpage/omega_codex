@@ -5,7 +5,7 @@ from __future__ import annotations
 import math
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
 
 def _validate_vector(raw_vec: Any, expected_dim: int) -> list[float]:

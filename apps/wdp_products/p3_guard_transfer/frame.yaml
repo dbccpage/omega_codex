@@ -33,7 +33,7 @@ reference_code:
 - path: antibody_transfer/checker.py
   symbol: verify
   role: independent replay
-contracts_module: omega_engine_applications.wdp_products.p3_guard_transfer.contracts
+contracts_module: apps.wdp_products.p3_guard_transfer.contracts
 buyer:
 - Teams running large candidate-generation pipelines with an expensive verifier
 wedge: Say in exact arithmetic when a guard pays for itself on a declared workload, and refuse transfer

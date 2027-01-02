@@ -13,7 +13,7 @@ from typing import Literal, Protocol
 
 from pydantic import Field, field_validator, model_validator
 
-from omega_engine_applications.wdp_products.base import FrozenModel
+from apps.wdp_products.base import FrozenModel
 
 SHA256_HEX = re.compile(r"^[0-9a-f]{64}$")
 RATIONAL = re.compile(r"^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$")

@@ -18,12 +18,12 @@ from datetime import datetime, timezone
 from fractions import Fraction
 from pathlib import Path
 
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop.result import Err, Refusal
+from apps.omega_codex_apps.codex_papers.domain.rop.result import Err, Refusal
 
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        prog="python -m omega_engine_applications.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
+        prog="python -m apps.omega_codex_apps.codex_papers.controllers.research_swarm_cli",
         description="Single Point of Entry (SPOE) for the Omega Engine Research Swarm.",
     )
     parser.add_argument(

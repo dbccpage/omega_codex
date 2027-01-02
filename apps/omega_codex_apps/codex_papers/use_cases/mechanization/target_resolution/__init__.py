@@ -6,18 +6,18 @@ import importlib
 from typing import TYPE_CHECKING, Any
 
 if TYPE_CHECKING:
-    from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.baseline import BaselineManager
-    from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.gate import LeanTargetResolutionGate
-    from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.parser import LakefileParser
-    from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.resolver import TargetResolver
+    from apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.baseline import BaselineManager
+    from apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.gate import LeanTargetResolutionGate
+    from apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.parser import LakefileParser
+    from apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.resolver import TargetResolver
 
 __all__ = ['BaselineManager', 'LakefileParser', 'LeanTargetResolutionGate', 'TargetResolver']
 
 _LAZY_IMPORTS: dict[str, tuple[str, str]] = {
-    'BaselineManager': ('omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.baseline', 'BaselineManager'),
-    'LeanTargetResolutionGate': ('omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.gate', 'LeanTargetResolutionGate'),
-    'LakefileParser': ('omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.parser', 'LakefileParser'),
-    'TargetResolver': ('omega_engine_applications.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.resolver', 'TargetResolver'),
+    'BaselineManager': ('apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.baseline', 'BaselineManager'),
+    'LeanTargetResolutionGate': ('apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.gate', 'LeanTargetResolutionGate'),
+    'LakefileParser': ('apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.parser', 'LakefileParser'),
+    'TargetResolver': ('apps.omega_codex_apps.codex_papers.use_cases.mechanization.target_resolution.resolver', 'TargetResolver'),
 }
 
 

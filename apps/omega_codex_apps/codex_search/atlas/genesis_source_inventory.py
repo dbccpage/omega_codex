@@ -12,8 +12,8 @@ import sys
 if __package__ in {"", None}:
     sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import Err
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepository
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import Err
+from apps.omega_codex_apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepository
 from anomalon.omega_engine.operations.operations.dag.derivation_layout import MANIFEST, ROOT, TYPES, verify_revision
 
 ATLAS = "atlas/papers/000_genesis/"

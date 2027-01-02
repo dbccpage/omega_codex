@@ -1,7 +1,7 @@
 """Compact Woland worker retrieval packets and verifier-bound outcome logging.
 
 Each worker packet targets 1,000-2,000 estimated tokens (using ``estimate_tokens``
-from ``omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models.identifiers``) and enforces that
+from ``apps.omega_codex_apps.codex_search.atlas.domain.models.identifiers``) and enforces that
 Woland never self-promotes conjectures or manufactures verification receipts:
 ``record_verifier_outcome`` accepts only a host-executed ``VerificationReceipt``
 validated by ``verify_receipt_binding``.
@@ -14,8 +14,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.host_verifier import verify_receipt_binding
+from apps.omega_codex_apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
+from apps.omega_codex_apps.codex_search.discovery.host_verifier import verify_receipt_binding
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 OUTCOME_LOG_DEFAULT = REPO_ROOT / "apps" / "codex_search" / "state" / "woland_verifier_outcomes.jsonl"

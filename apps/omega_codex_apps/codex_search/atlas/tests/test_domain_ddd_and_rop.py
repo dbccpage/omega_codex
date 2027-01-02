@@ -5,7 +5,7 @@ from __future__ import annotations
 import hashlib
 import unittest
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models import (
     ClaimId,
     ExportSummary,
     LineSpan,
@@ -16,8 +16,8 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models
     Terms,
     TokenBudget,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result, sequence, traverse
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result, sequence, traverse
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     parse_atlas_relocations_tsv,
     parse_subject_taxonomy,
     resolve_evidence_state,

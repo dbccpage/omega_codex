@@ -54,7 +54,7 @@ Verifies:
        `search --limit 2` still returns the `active_codex` chunk (`len(chunk_hits) >= 1`).
    - Finding #6 (PostgreSQL / Supabase schema multi-snapshot keys, foreign keys, term bindings, and RLS):
      - Verified via an in-memory SQLite relational schema parity check AND DDL structural assertions on
-       `omega_engine_applications/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql`.
+       `apps/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql`.
    - Finding #7 (Code chunk line & indentation preservation):
      - An oversized fenced Python `if/else` block split across chunks preserves newlines, 4-space indentation,
        balanced opening/closing code fences on each chunk, `is_continuation`, and `word_count <= max_chunk_words`.
@@ -72,13 +72,13 @@ from pathlib import Path
 from unittest.mock import patch
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
-EXPORTER_SCRIPT = REPO_ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas/export_vertex_ai_markdown.py"
-MEMORY_SCRIPT = REPO_ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py"
-SCHEMA_SQL_PATH = REPO_ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql"
+EXPORTER_SCRIPT = REPO_ROOT / "apps/omega_codex_apps/codex_search/atlas/export_vertex_ai_markdown.py"
+MEMORY_SCRIPT = REPO_ROOT / "apps/omega_codex_apps/codex_search/atlas/omega_memory.py"
+SCHEMA_SQL_PATH = REPO_ROOT / "apps/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql"
 
 import sys
 
-sys.path.insert(0, str(REPO_ROOT / "omega_engine_applications/omega_codex_apps/codex_search/atlas"))
+sys.path.insert(0, str(REPO_ROOT / "apps/omega_codex_apps/codex_search/atlas"))
 import export_vertex_ai_markdown as exporter_mod
 import omega_memory as memory_mod
 
@@ -623,7 +623,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
 
     def test_finding_6_supabase_schema_multi_snapshot_keys_foreign_keys_and_rls(self):
         """Review Finding #6:
-        Verify that `omega_engine_applications/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql` defines:
+        Verify that `apps/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql` defines:
         - Dedicated `omega_memory` schema with `ENABLE ROW LEVEL SECURITY` and `REVOKE ALL ... FROM PUBLIC`
         - Composite primary key `PRIMARY KEY (step_id, conclusion_version)` on `inference_steps`
         - Foreign key from `step_premises (premise_claim_id, premise_version)` to `claim_versions (claim_id, claim_version)`
@@ -746,7 +746,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         """Self-contained end-to-end test in a temporary Git repository covering:
         - Items B, C, D, E, F, G
         - All 8 Slice 2 benchmark conditions against the freshly built SQLite + FTS5 database
-          (so `python3 -m unittest omega_engine_applications/omega_codex_apps/codex_search/atlas/test_omega_memory.py` runs 100% self-contained on any clean checkout).
+          (so `python3 -m unittest apps/omega_codex_apps/codex_search/atlas/test_omega_memory.py` runs 100% self-contained on any clean checkout).
         """
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp = Path(tmpdir)
@@ -1134,7 +1134,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         2. `dag/taxonomy/dag_subjects.tsv`, `vocabulary.json`, and `atlas_relocations.tsv` integrate into `ResultCard`,
            `claim_subjects`, `fts_cards`, `get-result` (by descriptive slug), `search --subject`, `work-queue --subject`,
            and bounded `build-packet` (`packet_wire_size == estimated_tokens_used <= token_budget`).
-        3. Default export and explicitly selected offline DB paths resolve under `<repo_root>/omega_engine_applications/omega_codex_apps/codex_search` and never create `<repo_root>/build`.
+        3. Default export and explicitly selected offline DB paths resolve under `<repo_root>/apps/omega_codex_apps/codex_search` and never create `<repo_root>/build`.
         """
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp = Path(tmpdir)
@@ -1142,8 +1142,8 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             subprocess.run(["git", "config", "user.email", "test@example.com"], cwd=tmp, check=True)
             subprocess.run(["git", "config", "user.name", "Test"], cwd=tmp, check=True)
 
-            # 1. Seed a legacy 8-column fts_cards SQLite database at the default location `<tmp>/omega_engine_applications/omega_codex_apps/codex_search/omega_memory.sqlite3`
-            default_dir = tmp / "omega_engine_applications/omega_codex_apps/codex_search"
+            # 1. Seed a legacy 8-column fts_cards SQLite database at the default location `<tmp>/apps/omega_codex_apps/codex_search/omega_memory.sqlite3`
+            default_dir = tmp / "apps/omega_codex_apps/codex_search"
             default_dir.mkdir(parents=True)
             db_path = default_dir / "omega_memory.sqlite3"
             legacy_snap = "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640"
@@ -1351,7 +1351,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             import io
             from contextlib import redirect_stdout
 
-            from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import run_memory_cli
+            from apps.omega_codex_apps.codex_search.atlas.controllers import run_memory_cli
 
             buf = io.StringIO()
             with redirect_stdout(buf):
@@ -1544,8 +1544,8 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         resolve `existing_doc_refs`, emit `reported_by_source`, assign document ownership, or attach an
         `asserted_section` source pointer on `dag/derivations/unrelated.md`.
         """
-        from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure import FileSystemExportBundleWriter
-        from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases import ExportSnapshotUseCase
+        from apps.omega_codex_apps.codex_search.atlas.infrastructure import FileSystemExportBundleWriter
+        from apps.omega_codex_apps.codex_search.atlas.use_cases import ExportSnapshotUseCase
 
         class DummyGit:
             pass

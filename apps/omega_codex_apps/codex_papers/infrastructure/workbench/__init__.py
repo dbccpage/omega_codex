@@ -9,23 +9,23 @@ import importlib
 from typing import TYPE_CHECKING, Any
 
 if TYPE_CHECKING:
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory import count_source_suffixes, inspect_paper_folder, verifier_present
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.receipt_store import FilesystemReceiptStore
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.repository_root import locate_repository_root
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.source_loader import load_source, require_source
-    from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.verifier_runner import run_verifier
+    from apps.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory import count_source_suffixes, inspect_paper_folder, verifier_present
+    from apps.omega_codex_apps.codex_papers.infrastructure.workbench.receipt_store import FilesystemReceiptStore
+    from apps.omega_codex_apps.codex_papers.infrastructure.workbench.repository_root import locate_repository_root
+    from apps.omega_codex_apps.codex_papers.infrastructure.workbench.source_loader import load_source, require_source
+    from apps.omega_codex_apps.codex_papers.infrastructure.workbench.verifier_runner import run_verifier
 
 __all__ = ['FilesystemReceiptStore', 'count_source_suffixes', 'inspect_paper_folder', 'load_source', 'locate_repository_root', 'require_source', 'run_verifier', 'verifier_present']
 
 _LAZY_IMPORTS: dict[str, tuple[str, str]] = {
-    'count_source_suffixes': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory', 'count_source_suffixes'),
-    'inspect_paper_folder': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory', 'inspect_paper_folder'),
-    'verifier_present': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory', 'verifier_present'),
-    'FilesystemReceiptStore': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.receipt_store', 'FilesystemReceiptStore'),
-    'locate_repository_root': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.repository_root', 'locate_repository_root'),
-    'load_source': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.source_loader', 'load_source'),
-    'require_source': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.source_loader', 'require_source'),
-    'run_verifier': ('omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.workbench.verifier_runner', 'run_verifier'),
+    'count_source_suffixes': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory', 'count_source_suffixes'),
+    'inspect_paper_folder': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory', 'inspect_paper_folder'),
+    'verifier_present': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.paper_inventory', 'verifier_present'),
+    'FilesystemReceiptStore': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.receipt_store', 'FilesystemReceiptStore'),
+    'locate_repository_root': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.repository_root', 'locate_repository_root'),
+    'load_source': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.source_loader', 'load_source'),
+    'require_source': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.source_loader', 'require_source'),
+    'run_verifier': ('apps.omega_codex_apps.codex_papers.infrastructure.workbench.verifier_runner', 'run_verifier'),
 }
 
 

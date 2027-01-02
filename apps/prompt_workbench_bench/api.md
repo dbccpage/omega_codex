@@ -50,8 +50,8 @@ unmeasured. The modification does not change the quantum reading's scope.
 
 Status: FINAL 1 (matches the code as built; "Changes since draft" lists what moved).
 AuthorityEffect: None. Package `omega_prompt_workbench`, library crate, own `[workspace]`, no HTTP, no clock, no env reads, no provider call.
-Build: `CARGO_TARGET_DIR=/home/claude/the_symbol_game/omega_engine_pfp/engine_rs/target cargo test --offline --manifest-path omega_engine_applications/prompt_workbench/Cargo.toml`.
-Engine dependency line: `omega_prompt_workbench = { path = "../../omega_engine_applications/prompt_workbench" }`.
+Build: `CARGO_TARGET_DIR=/home/claude/the_symbol_game/omega_engine_pfp/engine_rs/target cargo test --offline --manifest-path apps/prompt_workbench/Cargo.toml`.
+Engine dependency line: `omega_prompt_workbench = { path = "../../apps/prompt_workbench" }`.
 
 ## Design in one paragraph
 

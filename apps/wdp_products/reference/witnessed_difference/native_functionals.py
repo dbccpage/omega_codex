@@ -60,7 +60,7 @@ def _unique_fields(pairs):
 
 
 def evaluate(request: dict, *, tick: Callable[[], None] | None = None) -> dict:
-    from omega_engine_applications.wdp_products.reference.native_wdp import find_binary, NativeWdpUnavailable
+    from apps.wdp_products.reference.native_wdp import find_binary, NativeWdpUnavailable
 
     try:
         binary = find_binary("evaluate_wdp_functionals", "WDP_FUNCTIONALS_BIN")

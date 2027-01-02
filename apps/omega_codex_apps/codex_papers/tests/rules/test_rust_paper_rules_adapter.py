@@ -8,17 +8,17 @@ from __future__ import annotations
 import os
 import pytest
 
-import omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules  # noqa: F401
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules import ports
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules.base_rule import PaperContext
-from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules.packaging_rules import ManifestBijectionRule
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules.rust_paper_rules import (
+import apps.omega_codex_apps.codex_papers.infrastructure.rules  # noqa: F401
+from apps.omega_codex_apps.codex_papers.domain.rop.result import Err, Ok, Refusal
+from apps.omega_codex_apps.codex_papers.domain.rules import ports
+from apps.omega_codex_apps.codex_papers.domain.rules.base_rule import PaperContext
+from apps.omega_codex_apps.codex_papers.domain.rules.packaging_rules import ManifestBijectionRule
+from apps.omega_codex_apps.codex_papers.infrastructure.rules.rust_paper_rules import (
     RustPaperRules,
     package_wire,
     python_syntax_facts,
 )
-from omega_engine_applications.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host import HOST_VARIABLE
+from apps.omega_codex_apps.codex_papers.infrastructure.rules.symbol_game_host import HOST_VARIABLE
 
 
 class _Host:

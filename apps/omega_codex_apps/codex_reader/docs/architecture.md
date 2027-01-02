@@ -2,9 +2,9 @@
 
 ## 1. Dependency Rule
 
-Both subsystems inside `omega_engine_applications/omega_codex_apps/codex_reader/` enforce strict inward dependencies:
+Both subsystems inside `apps/omega_codex_apps/codex_reader/` enforce strict inward dependencies:
 
-- **Ingest (`omega_engine_applications/omega_codex_apps/codex_reader/ingest/`):**
+- **Ingest (`apps/omega_codex_apps/codex_reader/ingest/`):**
   `entrypoints -> use_cases -> domain <- infrastructure`
   - `domain/` uses Python standard library primitives only (`dataclasses`, `typing`, `enum`). Zero imports from `infrastructure`, `entrypoints`, `psycopg`, `yaml`, or `subprocess`.
   - `use_cases/` orchestrates domain services and repository/source ports only.
@@ -13,7 +13,7 @@ Both subsystems inside `omega_engine_applications/omega_codex_apps/codex_reader/
   - All domain and use-case operations return `Result[T, ReaderError]` (`Ok` / `Err`); no exception-driven business control flow.
   - Enforced by executable AST fitness test: `ingest/tests/unit/test_architecture_boundaries.py`.
 
-- **Web (`omega_engine_applications/omega_codex_apps/codex_reader/web/src/`):**
+- **Web (`apps/omega_codex_apps/codex_reader/web/src/`):**
   `app -> presentation -> application -> domain <- infrastructure`
   - `src/domain/` contains pure TypeScript models, `ObligationStatusPolicy`, `Result<T, AppError>`, and read-model ports (`CatalogQueryPort`, `SourceBlobPort`, `AuthPort`, `PreferencesPort`). Zero imports from React, Supabase, ECharts, or `infrastructure`.
   - `src/application/` contains thin query use cases depending only on `src/domain/`.
@@ -31,22 +31,22 @@ Both subsystems inside `omega_engine_applications/omega_codex_apps/codex_reader/
 
 ## 3. Recommended `anomalon/omega_engine/operations/operations/cicd/gates.toml` Registration
 
-When landing `omega_engine_applications/omega_codex_apps/codex_reader/` onto `main`, register these path-scoped gates in `anomalon/omega_engine/operations/operations/cicd/gates.toml`:
+When landing `apps/omega_codex_apps/codex_reader/` onto `main`, register these path-scoped gates in `anomalon/omega_engine/operations/operations/cicd/gates.toml`:
 
 ```toml
 [[gate]]
 id = "codex_reader_ingest"
 disposition = "REQUIRED"
-run = ["py", "-3.12", "-m", "pytest", "omega_engine_applications/omega_codex_apps/codex_reader/ingest/tests", "-q"]
-paths = ["omega_engine_applications/omega_codex_apps/codex_reader/ingest/**", "omega_engine_applications/omega_codex_apps/codex_reader/sql/**"]
+run = ["py", "-3.12", "-m", "pytest", "apps/omega_codex_apps/codex_reader/ingest/tests", "-q"]
+paths = ["apps/omega_codex_apps/codex_reader/ingest/**", "apps/omega_codex_apps/codex_reader/sql/**"]
 timeout = 300
 why = "Verify Clean Architecture inward boundaries, ACL parsers for all 15 DAG artifact keys, obligation status classification, and mutation controls."
 
 [[gate]]
 id = "codex_reader_web"
 disposition = "REQUIRED"
-run = ["npm", "--prefix", "omega_engine_applications/omega_codex_apps/codex_reader/web", "run", "verify"]
-paths = ["omega_engine_applications/omega_codex_apps/codex_reader/web/**"]
+run = ["npm", "--prefix", "apps/omega_codex_apps/codex_reader/web", "run", "verify"]
+paths = ["apps/omega_codex_apps/codex_reader/web/**"]
 timeout = 300
 why = "Enforce ESLint Clean Architecture layer fences, TypeScript strict checking, Vitest unit tests, and production Vite bundle build."
 ```

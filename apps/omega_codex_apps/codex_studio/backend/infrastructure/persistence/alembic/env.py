@@ -8,7 +8,7 @@ from logging.config import fileConfig
 from alembic import context
 from sqlalchemy import engine_from_config, pool
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.infrastructure.persistence.orm_models import StudioBase
+from apps.omega_codex_apps.codex_studio.backend.infrastructure.persistence.orm_models import StudioBase
 
 config = context.config
 

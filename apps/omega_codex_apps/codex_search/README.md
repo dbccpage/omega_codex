@@ -1,6 +1,6 @@
 # Agent Guide: PostgreSQL DAG Memory and Source Retrieval
 
-- **Location:** `omega_engine_applications/omega_codex_apps/codex_search/` (also aliased via `code/python/` junction)
+- **Location:** `apps/omega_codex_apps/codex_search/` (also aliased via `code/python/` junction)
 - **Target Audience:** Autonomous Agents, Swarms, and Human Researchers
 - **Historical hosted-store inventory:** `18,306` indexed documents | `2.36 GB` indexed data | `0` attachment failures
 - **Epistemic Rule (`AuthorityEffect: None`):** Vector search results, retrieved Markdown snapshots, and `gpt-6.2-astra` syntheses serve strictly as candidate pointers. Every result holds only on declared `Terms` (`holds_on` / `supplies_terms`) and requires a passing host `Receipt` from Lean `4.33.0` (`lake build`) or Rust (`cargo test --offline`).
@@ -36,16 +36,16 @@ flowchart TD
 
 | Tier | Operation | Cost | Command | Best Used For |
 | --- | --- | ---: | --- | --- |
-| **Tier 0** | **Standing Shelf** | `0` tokens | `python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py triage list` | Checking if paper/code was already reviewed or contains known traps |
-| **Tier 1** | **Passage Search** | `0` LLM tokens | `python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py search --query "..."` | Semantic search for ranked chunks and `(store_id, file_id)` pointers |
-| **Tier 2** | **File Read** | `0` LLM tokens | `python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py read --file-id <FID>` | Reading exact indexed text of a single document into working memory |
-| **Tier 3** | **Astra Synthesis** | `~42k` tokens | `python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py astra --balanced ...` | Cross-corpus synthesis between `omega_codex`, `tfqm`, and external literature |
+| **Tier 0** | **Standing Shelf** | `0` tokens | `python apps/omega_codex_apps/codex_search/vector_store_workflow.py triage list` | Checking if paper/code was already reviewed or contains known traps |
+| **Tier 1** | **Passage Search** | `0` LLM tokens | `python apps/omega_codex_apps/codex_search/vector_store_workflow.py search --query "..."` | Semantic search for ranked chunks and `(store_id, file_id)` pointers |
+| **Tier 2** | **File Read** | `0` LLM tokens | `python apps/omega_codex_apps/codex_search/vector_store_workflow.py read --file-id <FID>` | Reading exact indexed text of a single document into working memory |
+| **Tier 3** | **Astra Synthesis** | `~42k` tokens | `python apps/omega_codex_apps/codex_search/vector_store_workflow.py astra --balanced ...` | Cross-corpus synthesis between `omega_codex`, `tfqm`, and external literature |
 
 ---
 
 ## 2. Active Vector Store Coordinates
 
-Store IDs and capacities are managed in `omega_engine_applications/omega_codex_apps/codex_search/stores_config.json`:
+Store IDs and capacities are managed in `apps/omega_codex_apps/codex_search/stores_config.json`:
 
 | Store Name | Vector Store ID | Completed Files | Allocation / Purpose |
 | --- | --- | ---: | --- |
@@ -73,17 +73,17 @@ Before reading any paper or embarking on literature search, inspect the Standing
 
 ```powershell
 # View all banked papers, dispositions, and host defect notes
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py triage list
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py triage list
 
 # Bank a newly triaged paper (dispositions: PROMOTE_TO_SLICE, CONTEXT_ONLY, DEFECT_NOTE, SKIP)
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py triage add `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py triage add `
   --file-id file-B3wNimjBXcmFAao6t4ADjZ `
   --source-name "LIB-020889" `
   --disposition PROMOTE_TO_SLICE `
   --note "Lean 4 transitive Classical.choice dependency-stratification reference for OWE-8032"
 
 # Bank a paper with a host-reproduced defect/trap
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py triage add `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py triage add `
   --file-id file-NYc6ZxKBSDg9c3miChfK4B `
   --source-name "LIB-001079 (Carù 2017)" `
   --disposition DEFECT_NOTE `
@@ -97,33 +97,33 @@ Search across the entire `18,306`-document corpus without paying for model gener
 
 ```powershell
 # 1. Search all external scientific literature
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py search `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py search `
   --corpus literature `
   --query "Page Wootters clock state relational time" `
   --max-results 5
 
 # 2. Search omega_codex Lean 4 modules
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py search `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py search `
   --corpus omega_codex `
   --section lean4 `
   --query "AdmissionReplay PricedObservation" `
   --max-results 5
 
 # 3. Search omega_codex Rust implementations
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py search `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py search `
   --corpus omega_codex `
   --section code `
   --query "evaluator defect trichotomy" `
   --max-results 5
 
 # 4. Search Theory of Finite Quantum Mechanics (tfqm)
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py search `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py search `
   --corpus tfqm `
   --query "CHSH norm terms projector" `
   --max-results 5
 
 # 5. Search specific newly added relational corpus
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py search `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py search `
   --store-id vs_6aff20e304608191aae6483eab1d590b `
   --query "Barbour Smolin extremal variety action" `
   --max-results 3
@@ -134,7 +134,7 @@ python omega_engine_applications/omega_codex_apps/codex_search/vector_store_work
 Once a candidate `file-id` is identified from Tier 1 search, inspect its exact text without polluting agent context with surrounding document noise:
 
 ```powershell
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py read `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py read `
   --file-id file-H6SdXrwSsNS2YQC2Dj2oVx `
   --max-chars 4000
 ```
@@ -145,9 +145,9 @@ Execute `gpt-6.2-astra` with tool-call auditing to cross-reference repository so
 
 ```powershell
 # Cross-corpus synthesis: audits turnXfileY citations to file_search_call.results
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py astra `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py astra `
   --balanced `
-  --audit-out omega_engine_applications/omega_codex_apps/codex_search/state/last_astra_audit.json `
+  --audit-out apps/omega_codex_apps/codex_search/state/last_astra_audit.json `
   --input "Compare omega_codex fm/lean/ProofChecks/CognitiveWarfare/Source/UnitCatalogue.lean against external literature on institutional knowledge correction."
 ```
 
@@ -155,19 +155,19 @@ python omega_engine_applications/omega_codex_apps/codex_search/vector_store_work
 
 ```powershell
 # Check live status and file counts across all configured stores
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py status
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py status
 
 # Ingest an external directory of PDFs or Markdown directly into the store
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py upload-dir `
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py upload-dir `
   --dir "path/to/papers" `
   --corpus literature `
   --section "external_series_name"
 
 # Refresh local repository changes (SHA-256 diff sync: only re-uploads modified files)
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py sync --refresh-changed
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py sync --refresh-changed
 
 # Backfill attributes on legacy Store 1 files (zero re-upload / zero re-embedding)
-python omega_engine_applications/omega_codex_apps/codex_search/vector_store_workflow.py backfill-attributes
+python apps/omega_codex_apps/codex_search/vector_store_workflow.py backfill-attributes
 ```
 
 ---
@@ -178,7 +178,7 @@ python omega_engine_applications/omega_codex_apps/codex_search/vector_store_work
    - Never translate a claim or theorem from an external vector-store paper directly into a Lean proof or Rust kernel without running a fast deterministic host probe first.
    - External papers and headers frequently contain silent typos, subscript slips, or omitted boundary cases (e.g. `LIB-001079` Table 1 vs Section 4).
 2. **Never Re-Read Settled Documents:**
-   - Always check `omega_engine_applications/omega_codex_apps/codex_search/state/source_triage_registry.jsonl` first. If a paper has already been assigned `PROMOTE_TO_SLICE`, `CONTEXT_ONLY`, or `DEFECT_NOTE`, adopt the pinned verdict immediately.
+   - Always check `apps/omega_codex_apps/codex_search/state/source_triage_registry.jsonl` first. If a paper has already been assigned `PROMOTE_TO_SLICE`, `CONTEXT_ONLY`, or `DEFECT_NOTE`, adopt the pinned verdict immediately.
 3. **Keep Mathematical Invariants Exact:**
    - Vector store text is derived from Markdown conversions or OCR extractions.
    - When matrix signs, denominators, or subscripts are critical, verify directly against the primary PDF or raw JSON test fixtures (`dag/derivations/cw_migration/source/`).

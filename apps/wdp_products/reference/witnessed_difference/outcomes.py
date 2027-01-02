@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from enum import Enum
 from typing import Generic, NoReturn, TypeVar
 
-from omega_engine_applications.wdp_products.reference.witnessed_difference.rop import Err, Ok, Refusal, Result
+from apps.wdp_products.reference.witnessed_difference.rop import Err, Ok, Refusal, Result
 
 T = TypeVar("T")
 

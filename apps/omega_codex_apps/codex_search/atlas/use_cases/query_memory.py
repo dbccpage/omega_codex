@@ -6,13 +6,13 @@ import hashlib
 import json
 from typing import Any
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import LineSpan, ResultCard
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports import (
+from apps.omega_codex_apps.codex_search.atlas.domain.models import LineSpan, ResultCard
+from apps.omega_codex_apps.codex_search.atlas.domain.ports import (
     GitRepositoryPort,
     ResearchMemoryStorePort,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+from apps.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from apps.omega_codex_apps.codex_search.atlas.domain.services import (
     CARD_FIELDS,
     canonical_claim,
     card_fields,

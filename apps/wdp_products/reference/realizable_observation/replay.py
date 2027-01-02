@@ -9,9 +9,9 @@ import json
 from pathlib import Path
 from fractions import Fraction
 
-from omega_engine_applications.wdp_products.reference.certified_progress.checker import check_certificate
-from omega_engine_applications.wdp_products.reference.certified_progress.model import digest
-from omega_engine_applications.wdp_products.reference.certified_progress.producer import solve_progress
+from apps.wdp_products.reference.certified_progress.checker import check_certificate
+from apps.wdp_products.reference.certified_progress.model import digest
+from apps.wdp_products.reference.certified_progress.producer import solve_progress
 from .core import construct, coordinate_example, example, fixed_suite_cost
 from .checker import check_construction
 

@@ -4,13 +4,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import IngestReceipt
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.ports import (
+from apps.omega_codex_apps.codex_studio.backend.domain.models import IngestReceipt
+from apps.omega_codex_apps.codex_studio.backend.domain.ports import (
     CorpusIngestRepositoryPort,
     CorpusSourcePort,
 )
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import Err, Refusal, Result
-from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
+from apps.omega_codex_apps.codex_studio.backend.domain.rop import Err, Refusal, Result
+from apps.omega_codex_apps.codex_studio.backend.domain.services import build_corpus_snapshot
 
 
 @dataclass(frozen=True, slots=True)

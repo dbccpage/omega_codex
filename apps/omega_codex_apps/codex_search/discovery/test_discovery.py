@@ -1,4 +1,4 @@
-"""Unit, adversarial firewall, and receipt verification tests for omega_engine_applications.omega_codex_apps.codex_search.discovery."""
+"""Unit, adversarial firewall, and receipt verification tests for apps.omega_codex_apps.codex_search.discovery."""
 
 from __future__ import annotations
 
@@ -9,14 +9,14 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.benchmark import (
+from apps.omega_codex_apps.codex_search.discovery.benchmark import (
     _build_bm25_index,
     _matches_target,
     rank_hybrid_rrf_abstaining,
     rank_lexical,
     rank_structural,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.dag_ext import (
+from apps.omega_codex_apps.codex_search.discovery.dag_ext import (
     EDGE_KINDS,
     GRAPH_VIEWS,
     _make_edge,
@@ -25,31 +25,31 @@ from omega_engine_applications.omega_codex_apps.codex_search.discovery.dag_ext i
     filter_graph_view,
     validate_edge,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.embed_pilot import (
+from apps.omega_codex_apps.codex_search.discovery.embed_pilot import (
     CORE_ALEPH_PREFIXES,
     append_shard,
     compute_vector_id,
     load_shard_cache,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.fingerprints import (
+from apps.omega_codex_apps.codex_search.discovery.fingerprints import (
     FINGERPRINT_SCHEMA_VERSION,
     alpha_normalize_signature,
     build_retrieval_text,
     compute_fingerprints,
     find_comparison_obligations,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.host_verifier import (
+from apps.omega_codex_apps.codex_search.discovery.host_verifier import (
     make_verification_fields,
     parse_print_axioms_output,
     verify_receipt_binding,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.inventory import module_name_for_path
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.lean_extract import (
+from apps.omega_codex_apps.codex_search.discovery.inventory import module_name_for_path
+from apps.omega_codex_apps.codex_search.discovery.lean_extract import (
     compute_elaborated_decl_id,
     compute_source_occurrence_id,
     parse_declarations_with_namespaces,
 )
-from omega_engine_applications.omega_codex_apps.codex_search.discovery.woland_packet import build_worker_packet, record_verifier_outcome
+from apps.omega_codex_apps.codex_search.discovery.woland_packet import build_worker_packet, record_verifier_outcome
 
 DISCOVERY_DIR = Path(__file__).resolve().parent
 RECEIPTS_DIR = DISCOVERY_DIR / "receipts"

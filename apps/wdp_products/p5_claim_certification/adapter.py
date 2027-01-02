@@ -8,8 +8,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
-from omega_engine_applications.wdp_products.p5_claim_certification.contracts import (
+from apps.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.p5_claim_certification.contracts import (
     CertificationService,
     ClaimNode,
     Status,

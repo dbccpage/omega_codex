@@ -1,4 +1,4 @@
-"""AST Clean Architecture inward-dependency and layer-purity tests for omega_engine_applications/omega_codex_apps/codex_search/atlas."""
+"""AST Clean Architecture inward-dependency and layer-purity tests for apps/omega_codex_apps/codex_search/atlas."""
 
 from __future__ import annotations
 

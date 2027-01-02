@@ -6,10 +6,10 @@ from pathlib import Path
 import subprocess
 import sys
 
-from omega_engine_applications.wdp_products.reference.certified_progress.checker import check_certificate
+from apps.wdp_products.reference.certified_progress.checker import check_certificate
 
 ROOT = Path(__file__).resolve().parents[2]
-REFERENCE = ROOT / "omega_engine_applications/wdp_products/reference"
+REFERENCE = ROOT / "apps/wdp_products/reference"
 
 
 def test_pfp_import_works_from_an_unrelated_directory_without_path_mutation(tmp_path):
@@ -19,7 +19,7 @@ from pathlib import Path
 sys.path.insert(0, sys.argv[1])
 before = tuple(sys.path)
 from omega_engine_pfp.infrastructure.wdp_abstention_governor_adapter import WdpAbstentionGovernorAdapter
-from omega_engine_applications.wdp_products.reference.certified_progress import model, producer, checker
+from apps.wdp_products.reference.certified_progress import model, producer, checker
 assert tuple(sys.path) == before
 assert 'certified_progress' not in sys.modules
 assert Path(model.__file__).is_relative_to(Path(sys.argv[1]) / 'omega_engine_applications')

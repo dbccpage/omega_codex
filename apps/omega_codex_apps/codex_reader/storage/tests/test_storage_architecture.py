@@ -1,4 +1,4 @@
-"""Executable Clean Architecture AST boundary gate for omega_engine_applications/omega_codex_apps/codex_reader/storage."""
+"""Executable Clean Architecture AST boundary gate for apps/omega_codex_apps/codex_reader/storage."""
 
 from __future__ import annotations
 

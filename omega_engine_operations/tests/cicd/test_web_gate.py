@@ -297,7 +297,7 @@ def test_css_only_web_change_selects_web_not_engine_or_wdp(monkeypatch, tmp_path
 
 
 def test_other_applications_still_select_wdp(monkeypatch, tmp_path):
-    monkeypatch.setattr(pr_fast_gate, "affected_paths", lambda root, base: ["omega_engine_applications/wdp_kernel/x.py"])
+    monkeypatch.setattr(pr_fast_gate, "affected_paths", lambda root, base: ["apps/wdp_kernel/x.py"])
     monkeypatch.setattr(pr_fast_gate, "select_tests", lambda root, paths: ([], set()))
     monkeypatch.setattr(pr_fast_gate, "_git", lambda *args: "a" * 40)
     assert pr_fast_gate.development_plan(tmp_path, "base")["wdp"]

@@ -19,7 +19,7 @@ from __future__ import annotations
 from fractions import Fraction as F
 from itertools import combinations
 
-from omega_engine_applications.wdp_products.reference.observer_completion.observer_completion import (
+from apps.wdp_products.reference.observer_completion.observer_completion import (
     M,
     basis,
     eye,
