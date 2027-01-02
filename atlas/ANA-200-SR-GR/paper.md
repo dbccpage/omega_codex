@@ -1482,3 +1482,247 @@ that distinguishes them — or one precise proof that a proposed
 observation cannot distinguish the competing reconstructions.
 The flat-quantum-reunion and competing clock-coupling realizations
 remain explicit negative controls for any such attempt.
+
+---
+
+## TS-IV — Two Ships Walk IV: Lemma 2.2 and the frame-transport obstruction (2027-01-01)
+
+Source evidence: `experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/`
+(original expedition, 10 calls, source ledger SHA-256
+`e3056cc5e1e437f66a1ad13b12c401e28cc201246503f5bb5ec99cd565b90623`;
+HY4 expedition, 2 calls, both malformed, source ledger SHA-256
+`d7ada4c4cb92fea2f2ffce803c75cfd49ffa7b85cb1debc3eafa8668c81658b6`).
+`AuthorityEffect: None` throughout. The walk was commissioned by
+PR #2004 (`prompt.md`, from PR #1990 review finding R-13) to prove
+Lemma 2.2 directly in one chart, with no quotient-manifold assumption.
+This section is the consolidation. The canonical home of the result is
+here; ANA-300 (`TFQM-93`) and ANA-301 (dependency audit) reference it
+and do not restate it.
+
+### TS-IV.1 The t-definition audit — verdict
+
+Lemma 2.2 is stated in the estate in exactly one place: the walk's
+`prompt.md` (PR #2004). It defines, in both frames,
+
+- \(t_a := \sum_c f_{ac}{}^c\), the trace of the frame's own structure
+  functions (\([v_a,v_b]=\sum_c f_{ab}{}^c v_c\));
+- \(D_a := v_a + \tfrac12(\operatorname{div} v_a + t_a)\), with
+  \(\operatorname{div}\) against a fixed local volume form;
+- \(v'_a := \sum_b \Lambda_a{}^b v_b\) for an arbitrary smooth
+  \(\Lambda : U \to GL(m,\mathbb R)\), with \(f', t'\) the structure
+  functions and trace **of the primed frame**.
+
+**Verdict: the transformation law \(t' = \Lambda t - \mathfrak O\)
+FOLLOWS from that definition. It is not additional structure.**
+Contracting the frame-change bracket formula (TS-IV.2) gives
+\(t'_a = \sum_b \Lambda_a{}^b t_b + J_a - R_a\) identically, where
+\(R_a, J_a\) are as in TS-IV.2. The walk's own TR-001 record contains
+this contraction and the correct value \(t'_1 = 2\) on its witness.
+What the walk's counterexamples actually test is a *different* primed
+operator: every refuting round imposes \(t' = 0\) (or \(t' = \Lambda t\))
+in the primed frame, contradicting the definition — for the shear,
+the defined value is \(t'_1 = -1\), not \(0\). The consolidation
+therefore **reinstates Lemma 2.2 as stated**, with one clarifying
+hypothesis made explicit wherever it is cited: *\(t\) is the
+structure-function trace in both frames.* The review verdict
+"the proposed identity is not established by its stated hypotheses"
+is **refuted for the lemma as stated in `prompt.md`**; it is correct
+only for the ordinary lift (TS-IV.3), which is not the lemma's
+operator.
+
+### TS-IV.2 Corrected Lemma 2.2 and the obstruction
+
+Definitions. With \(v'_a = \sum_b \Lambda_a{}^b v_b\),
+
+\[
+R_a(\Lambda,v) := \sum_b v_b(\Lambda_a{}^b), \qquad
+J_a(\Lambda,v) := v'_a \log|\det\Lambda|
+= \sum_{b,c} (\Lambda^{-1})_c{}^b\, v'_a(\Lambda_b{}^c)
+\quad\text{(Jacobi)},
+\]
+\[
+\boxed{\ \mathfrak O_a(\Lambda,v) := R_a(\Lambda,v) - J_a(\Lambda,v).\ }
+\]
+
+Frame-change brackets (all derivative-of-\(\Lambda\) terms displayed):
+
+\[
+f'_{ab}{}^c = \sum_{d,e,g} \Lambda_a{}^d \Lambda_b{}^e f_{de}{}^g
+(\Lambda^{-1})_g{}^c
++ \sum_{g,d} (\Lambda^{-1})_g{}^c\, v'_a(\Lambda_b{}^g)
+- \sum_{g,e} (\Lambda^{-1})_g{}^c\, v'_b(\Lambda_a{}^g),
+\]
+
+and \(\operatorname{div} v'_a = \sum_b \Lambda_a{}^b
+\operatorname{div} v_b + R_a\).
+
+**Lemma 2.2 (reinstated, PROVED as a written proof; CHECKED exactly,
+see TS-IV.6).** With \(t, t'\) the structure traces of the two frames,
+
+\[
+t'_a = \sum_b \Lambda_a{}^b t_b - \mathfrak O_a, \qquad
+\operatorname{div} v'_a + t'_a
+= \sum_b \Lambda_a{}^b (\operatorname{div} v_b + t_b)
++ v'_a \log|\det\Lambda|,
+\]
+\[
+D'_a\bigl(|\det\Lambda|^{-1/2}\psi\bigr)
+= |\det\Lambda|^{-1/2} \sum_b \Lambda_a{}^b D_b\psi
+\quad\text{for every smooth } \psi.
+\]
+
+Scope: one coordinate chart; \(\Lambda = \Lambda(q)\) smooth and
+invertible; Schrödinger / half-density presentation; \(|\det\Lambda|\)
+(the signed factor \((\det\Lambda)^{-1/2}\) is not a real half-density
+when \(\det\Lambda < 0\) — Mutation 1, TS-IV.6). **Not** claimed:
+\(\Lambda(q,p)\) or general star products (that is Lemma 2.3, OPEN);
+all-orders-in-\(\hbar\) statements; any global or quotient-manifold
+statement. Attribution: Ferraro–Henneaux–Puchin (1993), Props. 5 & 7,
+for the \(\Lambda(q)\) Schrödinger case; Hájíček–Kuchař is not a
+source for this law. No derivation of QM, GR, or spacetime is claimed
+from this result.
+
+### TS-IV.3 The ordinary lift: exact defect (the walk's true negative result)
+
+For the ordinary lift \(D_a = v_a + \tfrac12 \operatorname{div} v_a\)
+(\(t \equiv 0\) in **both** frames) and \(s = |\det\Lambda|^{-1/2}\),
+
+\[
+\boxed{\ D'_a(s\psi) - s \sum_b \Lambda_a{}^b D_b\psi
+= \tfrac{s}{2}\, \mathfrak O_a(\Lambda,v)\, \psi.\ }
+\]
+
+(PROVED by the product rule; CHECKED exactly.) Hence ordinary
+intertwining for every \(\psi\) holds **iff** \(\mathfrak O_a = 0\).
+Consequences, each PROVED/CHECKED: constant \(\Lambda\) intertwines
+(\(\mathfrak O = 0\)); determinant-one \(\Lambda\) need not — the
+shear \(\Lambda = \bigl(\begin{smallmatrix}1 & y\\ 0 &
+1\end{smallmatrix}\bigr)\), \(v_1 = \partial_x\), \(v_2 = \partial_y\)
+has \(\det\Lambda = 1\), \(\mathfrak O_1 = 1\), and ordinary defect
+exactly \(\tfrac12\) at \(\psi = 1\). This counterexample is retained
+as a permanent antibody (`SG-W4-01`): it refutes covariance of the
+**ordinary** lift only; it does not refute the corrected (structure-
+trace) construction of TS-IV.2, for which the same shear has
+\(t'_1 = -1\) and intertwines exactly.
+
+For a corrected lift with a *prescribed* \(t̃'\) the residual is
+\(\tfrac{s}{2}\bigl[\mathfrak O_a + t̃'_a - \sum_b \Lambda_a{}^b
+t_b\bigr]\psi\); hence \(t̃' = \Lambda t - \mathfrak O\) is necessary
+and sufficient for intertwining — and by TS-IV.1 that prescribed law
+is the one the definition already induces.
+
+### TS-IV.4 Composition law
+
+For successive frame changes \(v \xrightarrow{\Lambda} v'
+\xrightarrow{M} v''\),
+
+\[
+\boxed{\ \mathfrak O(M\Lambda;\,v)
+= \mathfrak O(M;\,\Lambda v) + M\,\mathfrak O(\Lambda;\,v),\ }
+\qquad
+T_M \circ T_\Lambda = T_{M\Lambda},
+\]
+
+where \(T_\Lambda(t) = \Lambda t - \mathfrak O(\Lambda;v)\).
+(PROVED algebraically from the product rule for \(R\) and determinant
+multiplicativity for \(J\); CHECKED exactly on successive noncommuting
+frame changes; the finite algebraic core is drafted in Lean,
+`lean4/FrameTransport.lean` — build owed, see TS-IV.6.) The repair is
+therefore composition-compatible: the obstruction of a composite
+comparison is the transported obstruction of the first plus the
+obstruction of the second.
+
+### TS-IV.5 Frame change is not coordinate change
+
+Four notions the papers must not conflate: a **coordinate change**
+(induced by a local diffeomorphism; its Jacobian satisfies the
+mixed-partial integrability conditions), a **frame change** (an
+arbitrary invertible change of local generators \(\Lambda(q)\); no
+integrability), a **constraint re-presentation** (a change of
+generators of the same constraint system — the present case), and a
+**density transformation** (the action on half-densities via
+\(|\det\Lambda|^{-1/2}\)). Example (CHECKED): \(\Lambda =
+\operatorname{diag}(1, 1+xy)\) cannot be a coordinate Jacobian on any
+open set meeting \(y \ne 0\): a putative \(F_2\) would need
+\(\partial_x F_2 = 0\) and \(\partial_y F_2 = 1+xy\), whose mixed
+partials are \(0\) and \(y\). Lemma 2.2 needs no integrability: it is
+a frame-change statement, and importing coordinate geometry into it
+is antibody `SG-W4-02`.
+
+### TS-IV.6 Evidence and receipts
+
+- **Checker (delivered, run):** `code/python/frame_transport_check.py`
+  — exact SymPy only, no floats; generic \(\psi\) as an unspecified
+  symbolic function. **48/48 checks pass, exit 0**, Python 3.12.3,
+  SymPy 1.12. Coverage: constant / shear (det 1) / off-diagonal
+  (det \(>0\) and det \(<0\)) / diagonal regression / reflection
+  (det \(-1\)) frame changes on a noncommuting base frame; the shear
+  numbers (\(\mathfrak O_1 = 1\), defect \(\tfrac12\), defined
+  \(t'_1 = -1\)); the TR-001 witness replay (\(t_1 = 1\), defined
+  \(t'_1 = 2\), ordinary defect \(-\tfrac12\) at \((0,0)\)); the
+  TR-006 numbers replay (imposed-\(t'\) residual \(-2\) at \((1,0)\)
+  confirmed, and repaired by the defined \(t'_1 = 2\)); composition
+  and affine-repair composition; the nonintegrable diagonal;
+  Mutation 1 (signed determinant, caught by the squared test of
+  TR-007) and Mutation 2 (dropped frame-derivative term, caught).
+- **Walk's own checkers:** none were delivered as runnable files.
+  The walk's host checks were JSON payload evaluations recorded in
+  the rounds' `record.json` files (6 checked, 2 refused, 1 unverified,
+  1 not run in the original expedition; both HY4 rounds not run and
+  malformed). Their numerical claims were replayed independently in
+  the consolidation checker, as itemized above; no authority is
+  carried from the payloads themselves.
+- **Lean:** `lean4/FrameTransport.lean` — finite algebraic core
+  (obstruction composition and affine-repair composition from the two
+  named product-rule inputs as explicit hypotheses; shear and TR-001
+  rational instances), Lean core only, no `sorry`/`axiom`/`admit`, no
+  Mathlib import, not wired into the lakefile. **BUILD OWED — not
+  run** (this consolidation was executed on the connector-only route;
+  no build receipt exists and none is claimed). Compile
+  module-by-module before citing any declaration as Lean-checked.
+- **HY4:** both rounds malformed (schema-invalid); their raw
+  responses were read. They contain no mathematics beyond the
+  original expedition's rounds and repeat the imposed-\(t' = 0\)
+  reading; **no authority** is taken from them.
+
+### TS-IV.7 Round disposition (compressed)
+
+| Round | Disposition |
+|---|---|
+| TR-001 | KEEP — contains the correct \(f'\) formula, the contraction \(t' = \Lambda t + J - R\), and the \(t'_1 = 2\) witness; its "hidden mutation" framing is superseded by TS-IV.1 (the \(t\)-term was in `prompt.md`'s definition of \(D_a\) from the start) |
+| TR-002 | KEEP as the ordinary-lift separation \(R_a \ne J_a\) in general (TS-IV.3); its "unstated rule" conclusion is superseded by TS-IV.1 |
+| TR-003 | KEEP mathematics (shear + sign fence); host check was refused — replayed in the consolidation checker |
+| TR-004 | CONSOLIDATE with TR-002 — its equivalence "\(t' = \Lambda t + J - R\)" is exactly the defined law; the "tautological" charge fails because \(t'\) is defined by \(f'\), not freely assigned |
+| TR-005 | KEEP — diagonal regression + nonintegrability (TS-IV.5); its "must appear in \(t'_1\)" term is the defined trace at work |
+| TR-006 | KEEP as definition-consistency antibody (`SG-W4-06`): it uses a third reading \(D_a = v_a + t_a\) (no \(\operatorname{div}\), no \(\tfrac12\)), incompatible with both other readings; its arithmetic is confirmed and repaired by the defined \(t'\) |
+| TR-007 | KEEP — Mutation 1 regression test (signed determinant) |
+| TR-008 | KEEP — Mutation 2 (dropped frame-derivative term); independently implemented in the consolidation checker |
+| TR-009 | ARCHIVE — fences and a proposed ledger row only; no authority. Its fences are adopted in TS-IV.2 |
+| TR-010 | KEEP as audit — its varying-determinant example tests the plain-derivative reading (no half-density correction at all); the frame/Jacobian distinction it raises is TS-IV.5 |
+| HY4-001, HY4-002 | ARCHIVE — malformed; read, no authority (TS-IV.6) |
+
+### TS-IV.8 Downstream dependency audit
+
+- **ANA-200 (this paper):** no pre-existing claim stated Lemma 2.2 or
+  depended on the frame-transport law; the PR #1990 finding R-13 was
+  a review finding, not a ledger row. TS-IV is the first registration.
+- **ANA-300-TFQM:** no claim depends on Lemma 2.2. Its frame changes
+  (e.g. `TFQM-86`) are finite, algebraic transports on finite records,
+  a different transformation class from the smooth \(\Lambda(q)\) of
+  TS-IV; registered as `TFQM-93` in its ledger (cross-reference only).
+  The matching one-bullet cross-reference in ANA-300's `paper.md`
+  §6.2 is **owed, not in this pass**: open PR #2031 edits that exact
+  bullet, and this pass does not push over parallel work.
+- **ANA-301:** audited (paper and both ledgers searched for Lemma
+  2.2, half-density transport, and frame-change dependence): **no
+  dependency found**; CAW-01–CAW-22C are unaffected. The review's
+  "audit any dependency on Lemma 2.2" item is discharged with a
+  negative result, recorded in ANA-301's ledger.
+- **ANA-021-PROJ-OBS** (the review's "ANA-008-PROJ-OBS"; no
+  `ANA-008-PROJ-OBS` folder exists in the current tree): the general
+  defect/composition content is registered here (TS-IV.3, TS-IV.4);
+  a cross-reference row in PO-000's own ledger is **owed, not done** —
+  that ledger is under the DAG Sprint 4 census regime and was not
+  edited in this pass.
+- **Lemma 2.3** (\(\Lambda(q,p)\), general star product): OPEN,
+  untouched by this consolidation.
