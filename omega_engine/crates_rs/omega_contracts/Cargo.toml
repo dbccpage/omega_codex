@@ -11,7 +11,7 @@ build = "build.rs"
 
 [dependencies]
 syn = { version = "2.0.119", features = ["full"] }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 # NOTE (SG-LAYER-001 / PO-LAYER): omega_contracts MUST NOT depend on
 # omega_replay. Contracts are governance law; replay is verification machinery.
 # Shared trace vocabulary (TraceArtifact, VoidTrace) lives in the foundation
@@ -33,7 +33,7 @@ omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/om
 [build-dependencies]
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
 syn = { version = "2.0.119", features = ["full"] }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 serde = { version = "1.0", features = ["derive"] }
 serde_yaml = "0.9"
 serde_json = "1.0"

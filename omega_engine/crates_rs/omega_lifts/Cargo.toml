@@ -11,7 +11,7 @@ omega_policy = { path = "../omega_policy" }
 serde = { version = "1.0", features = ["derive"] }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
 omega_wdp = { path = "../omega_wdp" }
 num-bigint = { version = "0.4", features = ["serde"] }

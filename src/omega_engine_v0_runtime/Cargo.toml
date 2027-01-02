@@ -9,6 +9,11 @@ description = "Thin live adapter, .env secret boundary, multi-provider OpenRoute
 [dependencies]
 _v0 = { path = "../omega_engine_v0" }
 
+omega_operad_canon = { path = "crates/omega_operad_canon" }
+omega_operad_theory = { path = "crates/omega_operad_theory" }
+omega_operads = { path = "crates/omega_operads" }
+pfp_operads = { path = "crates/pfp_operads" }
+
 [[bin]]
 name = "omega-v0"
 path = "src/main.rs"

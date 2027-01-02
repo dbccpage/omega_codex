@@ -19,7 +19,7 @@ omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_f
 omega_quantum_physics = { path = "../../../src/omega_engine_v0_runtime/crates/omega_quantum_physics" }
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
 omega_pipelines = { path = "../omega_pipelines" }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_epk = { path = "../omega_local_green_global_red_lggr" }
 linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }

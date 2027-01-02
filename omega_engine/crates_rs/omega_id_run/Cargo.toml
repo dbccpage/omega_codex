@@ -15,7 +15,7 @@ omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solv
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_engines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_engines" }
 omega_contracts = { path = "../omega_contracts" }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_lifts = { path = "../omega_lifts" }
 omega_certifiers = { path = "../omega_certifiers" }
 num-bigint = "0.4"

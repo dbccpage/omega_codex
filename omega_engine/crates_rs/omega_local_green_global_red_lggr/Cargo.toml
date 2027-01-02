@@ -20,7 +20,7 @@ serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 sha2 = "0.10"
 thiserror = "2"
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_replay = { path = "../omega_replay" }
 omega_linear_algebra = { package = "linear_algebra", path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }

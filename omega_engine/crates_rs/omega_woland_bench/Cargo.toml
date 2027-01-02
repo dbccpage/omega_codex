@@ -33,7 +33,7 @@ num-rational = "0.4"
 omega_woland = { path = "../omega_woland" }
 omega_replay = { path = "../omega_replay" }
 omega_wdp = { path = "../omega_wdp" }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system" }
 omega_prompt_civilization = { path = "../../../src/omega_engine_v0_runtime/crates/omega_prompt_civilization" }
 regex = "1.10"

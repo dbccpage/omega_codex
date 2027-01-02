@@ -7,7 +7,7 @@ edition = "2021"
 description = "Validated workflow and skill domain slices over sovereign operad kernels"
 
 [dependencies]
-omega_types = { path = "../../../../omega_engine/crates_rs/omega_types" }
+omega_types = { path = "../omega_types" }
 omega_operad_theory = { path = "../omega_operad_theory" }
 omega_operad_canon = { path = "../omega_operad_canon" }
 serde = { version = "1", features = ["derive"] }

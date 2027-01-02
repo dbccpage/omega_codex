@@ -13,7 +13,7 @@ thiserror = "2"
 nalgebra = "0.33"
 omega_contracts = { path = "../omega_contracts" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
