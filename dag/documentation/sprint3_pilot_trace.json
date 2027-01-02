@@ -60,8 +60,62 @@
    "V6914-TRACE",
    "V6914-CENTER"
   ],
-  "note": "v1 of this trace reported 98 rows / 53 table rows: both were artifacts of a strict 4-column regex. Corrected census: 110 table claim rows + 2 bullet records = 112 md records. The yaml ledger holds 147 claims under a different ID scheme. CHECKED: counts and schemes differ. UNPROVED: the extent of semantic disagreement (granularity, decomposition, aliases, scope, historical coverage) \u2014 reconciliation is a Sprint 4 migration duty under the lossless invariant, not a conclusion available from counts.",
-  "format_breakdown_note": "Column-count breakdown is over all 116 parsed table rows including the 6 header/meta rows; claim rows = 110."
+  "note": "v1 of this trace reported 98 rows / 53 table rows: both were artifacts of a strict 4-column regex. Corrected census: 110 table claim rows + 2 bullet records = 112 md record occurrences carrying 110 unique identifiers (the two V6926 bullet identifiers recur as table rows). The yaml ledger holds 91 claim entries; the earlier figure of 147 was a count of claim_id: mentions (91 entries + 56 depends_on references), not of claims - corrected in v3.2 with the computed evidence recorded in plan section 2. The md and yaml identifier schemes are NOT disjoint: their computed intersection is 90 of the 91 yaml identifiers (yaml-only: NUM1; md-only: 32). CHECKED: counts, occurrences and identifier overlap as stated. UNPROVED: the extent of semantic disagreement (granularity, decomposition, aliases, scope, historical coverage) - identifier equality does not establish semantic equivalence, and no semantic-claim count is asserted; reconciliation is a Sprint 4 migration duty under the lossless invariant, not a conclusion available from counts.",
+  "format_breakdown_note": "Column-count breakdown is over all 116 parsed table rows including the 6 header/meta rows; claim rows = 110.",
+  "parsed_table_rows_total": 116,
+  "record_occurrences": 112,
+  "unique_identifiers": 110,
+  "semantic_claims": "not computable from identifiers - identifier equality does not establish semantic equivalence; the semantic accounting is owed to the section 4.3 reconciliation",
+  "duplicate_occurrences": [
+   {
+    "id": "V6926-SIGNED-CYCLE-ONSET",
+    "occurrences": [
+     {
+      "form": "bullet record",
+      "ledger_lines": "38-39"
+     },
+     {
+      "form": "table claim row",
+      "ledger_lines": "222-223",
+      "ncols": 7,
+      "refs": [
+       "6.6.1"
+      ]
+     }
+    ],
+    "treatment": "both occurrences and their evidence preserved; neither silently collapsed"
+   },
+   {
+    "id": "V6926-EXACT-RING-CONTROLS",
+    "occurrences": [
+     {
+      "form": "bullet record",
+      "ledger_lines": "38-39"
+     },
+     {
+      "form": "table claim row",
+      "ledger_lines": "222-223",
+      "ncols": 7,
+      "refs": [
+       "6.6.1"
+      ]
+     }
+    ],
+    "treatment": "both occurrences and their evidence preserved; neither silently collapsed"
+   }
+  ],
+  "md_yaml_identifier_intersection": {
+   "count": 90,
+   "of_yaml_identifiers": 91,
+   "yaml_only": [
+    "NUM1"
+   ],
+   "yaml_only_note": "NUM1 appears in the md ledger only as a section heading, not a table row",
+   "md_only_count": 32,
+   "conclusion": "the two ledgers' local ID schemes are NOT disjoint; they overlap on 90 identifiers"
+  },
+  "full_file_scope_note": "Full-file parse of the md ledger finds 122 table first-cells; the 12 beyond trace scope are the Requirements R1-R10 synthesis-mapping table (11 rows) and a PO-000 meta row, excluded by this trace's stated scope - a scope difference, not a discrepancy.",
+  "census_procedure": "Parse the md ledger at the pinned blob (ledger_md_blob) counting every table row by column format (116 parsed = 6 header/meta + 110 claim rows) plus bullet records; parse the yaml ledger with a YAML parser counting claim entries (not claim_id: string mentions, which also count depends_on references); compute the md/yaml identifier intersection set-wise."
  },
  "binding_apparatus_census": {
   "paper_claim_ledger.md": {
@@ -69,9 +123,12 @@
    "dag_ids_found": 0
   },
   "paper_claim_ledger.yaml": {
-   "claim_ids": 147,
-   "id_scheme": "A1-style local ids",
-   "dag_ids_found": 0
+   "claim_ids": 91,
+   "id_scheme": "A1-style local ids, overlapping the md ledger's scheme (identifier intersection 90 of 91) - not disjoint",
+   "dag_ids_found": 0,
+   "claim_entries": 91,
+   "claim_id_mentions_including_depends_on": 147,
+   "claim_id_mentions_note": "147 = 91 claim entries + 56 depends_on references; v3.1 reported 147 as the claim count - a counting artifact, corrected in v3.2"
   },
   "paper_lean_reference_map.yaml": {
    "dag_ids_found": 0
@@ -919,5 +976,6 @@
    ],
    "cross_pkg": false
   }
- ]
+ ],
+ "trace_version_note": "v3.2 census correction (P4): occurrences / unique identifiers / semantic claims separated; yaml claim count corrected 147 -> 91 entries; md-yaml identifier intersection computed (90). See plan 006 section 2, correction record."
 }
