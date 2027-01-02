@@ -1,11 +1,5 @@
 # Regge Walk antibodies and operads — kept file (AuthorityEffect: None)
 
-Compiled 2027-01-01 by review of every recorded response in
-`experiments/sg0/regge_walk/` (Expedition I RW-001–RW-030 and Expedition II
-RW-031–RW-040) and `experiments/sg0/research_logs/`, under the commission
-in `experiments/weekend_cleanup/two_ships.md` (PR #1966; the planning file
-is deleted by the PR that lands this file).
-
 **Status fence.** Nothing in this file is host-verified mathematics.
 Expedition I is host-unverified throughout (the walk's consolidated report
 states none of its claims is checked by code). Expedition II carries a
@@ -365,16 +359,6 @@ File `regge_walk/antibody_abx_ledger_group_notation_v1.md` (status: CANDIDATE + 
 ## AB-REVIEW: Vocabulary-Collision-On-'Same-Type'
 - pattern: 'Same type' is used for three different equalities (abstract isomorphism type, Aut-orbit, embedded subgroup equality) and conclusions silently switch between them.
 - citations: Named by the walk itself at RW-028 (SameTypeVocabularyAmbiguity: 'Always state which of the three equalities is intended'); instances RW-024, RW-025, RW-027, RW-029. Rule: every comparison claim must name its equality: type / orbit / embedded.
-
-```
-
----
-
-# Part B — Operads
-
-# Operads mined by Regge Walk Expedition I (RW-001–RW-030) — AuthorityEffect: None
-
-# Source: experiments/sg0/regge_walk/summary.json `operads`. Scope-limited; none universal
 
 ## OP-RW: LoopDefect
 
