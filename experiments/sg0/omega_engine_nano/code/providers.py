@@ -8,7 +8,7 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
-from decimal import ROUND_CEILING, Decimal, InvalidOperation
+from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal, InvalidOperation
 
 from .ledger import canonical
 
@@ -101,13 +101,56 @@ class RelayProvider:
         )
 
 
+@dataclass(frozen=True)
+class OpenRouterEndpoint:
+    tag: str
+    context: int
+    max_output: int
+    prompt: Decimal
+    completion: Decimal
+
+
+def openrouter_endpoints(model: str) -> tuple[OpenRouterEndpoint, ...]:
+    """Read advertised text limits and worst published tariff for one exact model."""
+    query = f"https://openrouter.ai/api/v1/models/{model}/endpoints"
+    with urllib.request.urlopen(query, timeout=20) as response:
+        data = json.load(response)["data"]
+    if data.get("id") != model:
+        raise ValueError(f"OpenRouter returned endpoint metadata for a different model than {model}")
+    endpoints = []
+    accepted_billing = {"prompt", "completion", "input_cache_read", "discount", "overrides"}
+    for item in data["endpoints"]:
+        price = item.get("pricing") or {}
+        tag = item.get("tag")
+        context = item.get("context_length")
+        max_output = item.get("max_completion_tokens")
+        if not isinstance(tag, str) or type(context) is not int or type(max_output) is not int:
+            continue
+        if not {"max_tokens", "response_format", "reasoning"} <= set(item.get("supported_parameters") or []):
+            continue
+        if set(price) - accepted_billing:
+            continue
+        overrides = price.get("overrides") or []
+        try:
+            prompt = max(Decimal(tier.get("prompt", price["prompt"])) for tier in [price, *overrides])
+            completion = max(Decimal(tier.get("completion", price["completion"])) for tier in [price, *overrides])
+            cache_read = max(Decimal(tier.get("input_cache_read", "0")) for tier in [price, *overrides])
+        except (KeyError, TypeError, InvalidOperation):
+            continue
+        if all(value.is_finite() for value in (prompt, completion, cache_read)) and prompt > 0 and completion > 0:
+            endpoints.append(OpenRouterEndpoint(tag, context, max_output, max(prompt, cache_read), completion))
+    if not endpoints:
+        raise ValueError(f"OpenRouter supplies no compatible priced endpoint for {model}")
+    return tuple(endpoints)
+
+
 class OpenRouterProvider:
     """Direct OpenRouter adapter, with optional pre-dispatch price ceilings."""
 
     def __init__(
         self, model: str, *, api_key: str | None = None, timeout: float = 600,
         rates: tuple[str, str] | None = None, canonical_id: str | None = None,
-        reasoning_effort: str = "low",
+        reasoning_effort: str = "high", endpoints: tuple[OpenRouterEndpoint, ...] = (),
     ):
         self.model = model
         self.api_key = api_key or os.environ.get("OPENROUTER_API_KEY")
@@ -115,37 +158,65 @@ class OpenRouterProvider:
             raise RuntimeError("OPENROUTER_API_KEY is not configured")
         self.timeout = timeout
         self.reasoning_effort = reasoning_effort
+        self.endpoints = endpoints
         self.served_ids = [model, canonical_id] if canonical_id and canonical_id != model else [model]
         self.rates = tuple(map(Decimal, rates)) if rates is not None else None
         if self.rates is not None and not all(rate.is_finite() and rate > 0 for rate in self.rates):
             raise ValueError("price ceilings must be positive and finite")
 
-    def prepare(self, request: dict) -> dict | None:
-        if self.rates is None:
+    def prepare(self, request: dict, *, available_usd: Decimal | None = None) -> dict | None:
+        if self.rates is None and not self.endpoints:
             return None
-        # Budget text pessimistically at a token per UTF-8 byte plus template
-        # overhead. Charge the full output allowance, including reasoning.
+        # Budget text at a token per UTF-8 byte plus chat-template overhead.
         input_bound = sum(len(request[key].encode("utf-8")) for key in ("system", "prompt")) + 1024
-        prompt_rate, completion_rate = self.rates
-        cost = (input_bound * prompt_rate + request["max_output_tokens"] * completion_rate) / 1_000_000
+        limit = request["max_output_tokens"]
+        if self.endpoints:
+            if available_usd is None:
+                raise ValueError("maximum completion requires call and walk spend limits")
+            candidates = []
+            for endpoint in self.endpoints:
+                remaining = available_usd - input_bound * endpoint.prompt
+                affordable = int((remaining / endpoint.completion).to_integral_value(rounding=ROUND_FLOOR))
+                tokens = min(limit, endpoint.max_output, endpoint.context - input_bound, affordable)
+                if tokens > 0:
+                    cost = input_bound * endpoint.prompt + tokens * endpoint.completion
+                    candidates.append((-tokens, cost, endpoint.tag, endpoint))
+            if not candidates:
+                raise ValueError("remaining walk budget cannot cover the next priced request")
+            negative_tokens, cost, tag, endpoint = min(candidates, key=lambda entry: entry[:3])
+            return self._quote(input_bound, -negative_tokens, cost, endpoint.prompt, endpoint.completion, tag)
+        prompt_rate, completion_rate = (rate / 1_000_000 for rate in self.rates)
+        cost = input_bound * prompt_rate + limit * completion_rate
+        return self._quote(input_bound, limit, cost, prompt_rate, completion_rate, None)
+
+    def _quote(
+        self, input_bound: int, output: int, cost: Decimal, prompt: Decimal, completion: Decimal, tag: str | None,
+    ) -> dict:
         return {
-            "max_input_tokens": input_bound, "served_model_ids": self.served_ids,
+            "max_input_tokens": input_bound, "max_output_tokens": output,
+            "served_model_ids": self.served_ids, "endpoint": tag,
             "reasoning": {"effort": self.reasoning_effort, "exclude": True},
             "cost_usd": format(cost.quantize(Decimal("0.000000000001"), rounding=ROUND_CEILING), "f"),
-            "max_price": {"prompt": str(prompt_rate), "completion": str(completion_rate), "request": "0"},
+            "max_price": {
+                "prompt": str(prompt * 1_000_000), "completion": str(completion * 1_000_000), "request": "0",
+            },
         }
 
     def complete(self, request: dict) -> ModelReply:
         routing = {"require_parameters": True}
         parameters = {}
-        if self.rates is not None:
+        if self.rates is not None or self.endpoints:
             quote = request.get("budget_quote")
-            if quote is None or quote != self.prepare(request):
+            if quote is None or quote != self.prepare(request, available_usd=Decimal(quote["cost_usd"])):
                 raise ValueError("bounded OpenRouter request requires its reserved price quote")
             routing.update(
-                allow_fallbacks=False, sort="latency",
+                allow_fallbacks=False,
                 max_price={key: float(value) for key, value in quote["max_price"].items()},
             )
+            if quote["endpoint"]:
+                routing["only"] = [quote["endpoint"]]
+            else:
+                routing["sort"] = "latency"
             parameters.update(transforms=[], reasoning=quote["reasoning"])
         body = json.dumps({
             "model": self.model, "messages": [

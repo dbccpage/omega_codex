@@ -3,12 +3,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 from .engine import NanoEngine, RunConfig, replay
 from .ledger import canonical, sha256_text
 from .prompts import build_prompt_package, load_plan, load_plan_metadata
-from .providers import OpenRouterProvider, RelayProvider, ScriptedProvider
+from .providers import OpenRouterProvider, RelayProvider, ScriptedProvider, openrouter_endpoints
 
 DEFAULT_PLAN = Path(__file__).resolve().parents[2] / "the_two_rules" / "plan.md"
 DEFAULT_QUESTION = "Can Aleph and Aperion survive a replacement of witnessed difference and a two-rule world?"
@@ -37,11 +38,11 @@ def main() -> None:
     parser.add_argument("--model", help="exact relay model ID")
     parser.add_argument("--max-usd")
     parser.add_argument("--max-call-usd")
-    parser.add_argument("--max-output-tokens", type=int, default=393216)
+    parser.add_argument("--max-output-tokens", type=int, help="optional completion ceiling")
     parser.add_argument("--max-context-chars", type=int, default=None)
     parser.add_argument("--steps", type=int, default=1, help="number of upcoming steps to attempt")
     args = parser.parse_args()
-    if args.max_output_tokens < 1:
+    if args.max_output_tokens is not None and args.max_output_tokens < 1:
         parser.error("--max-output-tokens must be positive")
     if args.max_context_chars is not None and args.max_context_chars < 1:
         parser.error("--max-context-chars must be positive")
@@ -104,19 +105,28 @@ def main() -> None:
                     "prompt": pkg.prompt,
                 }))
             return
+        previous = replay(args.ledger) if args.ledger.exists() else []
+        output_limit = args.max_output_tokens or 393216
         if args.action == "openrouter":
-            provider = OpenRouterProvider(args.model or "deepseek/deepseek-v4.1-flash-1214")
+            model = args.model or "deepseek/deepseek-v4.1-flash-1214"
+            previous_request = previous[0][0]["request"] if previous else {}
+            bounded = bool(args.max_usd and args.max_call_usd)
+            use_endpoint_limits = bounded and (not previous or "budget_quote" in previous_request)
+            if use_endpoint_limits:
+                output_limit = args.max_output_tokens or sys.maxsize
+            endpoints = openrouter_endpoints(model) if use_endpoint_limits else ()
+            provider = OpenRouterProvider(model, endpoints=endpoints)
             config = RunConfig(question, max_calls=len(steps),
                                max_total_cost_usd=args.max_usd,
                                max_call_cost_usd=args.max_call_usd,
-                               max_tokens_per_call=args.max_output_tokens,
+                               max_tokens_per_call=output_limit,
                                max_context_chars=context_limit)
         elif args.action == "relay":
             provider = RelayProvider(args.relay, args.model)
             config = RunConfig(question, max_calls=len(steps),
                                max_total_cost_usd=args.max_usd,
                                max_call_cost_usd=args.max_call_usd,
-                               max_tokens_per_call=args.max_output_tokens,
+                               max_tokens_per_call=output_limit,
                                max_context_chars=context_limit)
         else:
             provider = ScriptedProvider()
@@ -124,7 +134,6 @@ def main() -> None:
                                max_total_cost_usd="1", max_call_cost_usd="0.05",
                                max_context_chars=context_limit)
         campaign = _campaign_id(args.plan, config, metadata)
-        previous = replay(args.ledger) if args.ledger.exists() else []
         pending = steps[len(previous):len(previous) + args.steps]
         if not pending:
             print("Campaign has no remaining steps.")

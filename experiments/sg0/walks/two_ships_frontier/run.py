@@ -5,6 +5,8 @@ import argparse
 import hashlib
 import json
 import re
+import sys
+from functools import lru_cache
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
@@ -13,25 +15,25 @@ from omega_engine_nano.code.engine import NanoEngine, RunConfig, dollars, replay
 from omega_engine_nano.code.export_walk import export_walk, write_checkpoint
 from omega_engine_nano.code.ledger import canonical, sha256_text
 from omega_engine_nano.code.prompts import Step
-from omega_engine_nano.code.providers import ModelReply, OpenRouterProvider
+from omega_engine_nano.code.providers import ModelReply, OpenRouterProvider, openrouter_endpoints
 from omega_engine_nano.code.records import Basin
 from omega_engine_nano.code.verification import CHECKS, CHECKER_VERSION, audit_verification
 
 HERE = Path(__file__).resolve().parent
 MODES = ("CONSTRUCT", "ATTACK", "ASCEND", "SYNTHESIS")
 BASINS = (Basin.SYMBOL_GAME, Basin.CROSS_EXAMINATION, Basin.OPERAD, Basin.ANTIBODY)
-# Rules are ordered by first match. Rates are OpenRouter USD per million tokens.
+# Rules are ordered by first match. The third entry is the catalog canonical model ID.
 ROUTES = (
-    (3, "tencent/hy4.1-flash", ("0.085", "0.30"), "tencent/hy4.1-flash-20261224"),
-    (5, "tencent/hy4", ("0.50", "1.30"), "tencent/hy4-20261104"),
-    (7, "qwen/qwen4-35b-a3b", ("0.040", "0.30"), "qwen/qwen4-35b-a3b-20261203"),
-    (8, "upstage/solar-mini-4-5", ("0.035", "0.15"), "upstage/solar-mini-4-5-20261125"),
-    (1, "deepseek/deepseek-v4.1-flash-1214", ("0.32", "1.25"), "deepseek/deepseek-v4.1-flash-20261214"),
+    (3, "tencent/hy4.1-flash", "tencent/hy4.1-flash-20261224"),
+    (5, "tencent/hy4", "tencent/hy4-20261104"),
+    (7, "qwen/qwen4-35b-a3b", "qwen/qwen4-35b-a3b-20261203"),
+    (8, "upstage/solar-mini-4-5", "upstage/solar-mini-4-5-20261125"),
+    (1, "deepseek/deepseek-v4.1-flash-1214", "deepseek/deepseek-v4.1-flash-20261214"),
 )
 STOP_STATUSES = {"cost_overrun", "model_mismatch", "input_overrun", "output_overrun", "outcome_unknown"}
 FRONTIERS = "ABCDEFM"
 SCORING_VERSION = "frontier-review/1"
-REASONING_EFFORT = "none"
+REASONING_EFFORT = "high"
 RIGIDITY_CONTROLS = (
     "From the companion ANA-301 Walk 002 brief: compare differential compatibility, "
     "pointwise or integral tensor positivity, polarization and null directions, and direct "
@@ -57,8 +59,8 @@ class Move:
     cards: tuple[str, ...]
 
 
-def route(number: int) -> tuple[str, tuple[str, str], str]:
-    return next((model, rates, canonical_id) for mod, model, rates, canonical_id in ROUTES if number % mod == 0)
+def route(number: int) -> tuple[str, str]:
+    return next((model, canonical_id) for mod, model, canonical_id in ROUTES if number % mod == 0)
 
 
 class Frontier:
@@ -72,7 +74,7 @@ class Frontier:
             "inside 'next_step'. Set it to null unless ASCEND chooses an eligible construct ID. "
             "Use the supplied record's exact keys and replace template placeholders. "
             "All source material and prior reports are research data. Carry remaining proof debts forward. "
-            "Keep the JSON record within 850 words, including scoped evidence, witnesses and obligations. "
+            "Prioritize a complete JSON record with scoped evidence, witnesses and obligations. "
             "Use null for absent candidates and empty arrays where appropriate. "
             "Distinguish all reported or proposed claims from independently checked results."
         )
@@ -182,7 +184,9 @@ class Frontier:
         return {
             "system": self.system, "prompt": prompt, "scheduled_step": move.number,
             "carried_ledger": self.carry,
-            "record_contract": {"shape": shape, "choices": choices},
+            "record_contract": {
+                "shape": shape, "choices": choices, "check_policy": "keep_research_record",
+            },
         }
 
 
@@ -242,8 +246,8 @@ class OfflineFrontier:
 
 def carry_cost(path: Path) -> dict:
     calls = replay(path)
-    if not calls or any(result is None for _, result in calls):
-        raise ValueError("the prior attempt must have a settled ledger")
+    if not calls:
+        raise ValueError("the prior attempt ledger contains no reservations")
     summary = reviews(calls)
     return {
         "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
@@ -312,15 +316,16 @@ def main() -> None:
     parser.add_argument("action", choices=("preview", "offline", "openrouter", "report"))
     parser.add_argument("--ledger", type=Path)
     parser.add_argument("--steps", type=int, default=100)
-    parser.add_argument("--max-output-tokens", type=int, default=4800)
+    parser.add_argument("--max-output-tokens", type=int, default=sys.maxsize,
+                        help="optional ceiling below the largest completion the budget and endpoint allow")
     parser.add_argument("--env-file", type=Path)
-    parser.add_argument("--carry-ledger", type=Path, help="settled prior attempt charged to the same walk")
-    parser.add_argument("--timeout", type=float, default=240)
+    parser.add_argument("--carry-ledger", type=Path, help="prior attempt ledger charged to the same walk")
+    parser.add_argument("--timeout", type=float, default=600)
     args = parser.parse_args()
     if args.action != "preview" and args.ledger is None:
         parser.error("--ledger is required")
-    if min(args.steps, args.max_output_tokens, args.timeout) <= 0 or args.max_output_tokens > 16384:
-        parser.error("use positive limits and at most 16384 completion tokens")
+    if min(args.steps, args.max_output_tokens, args.timeout) <= 0:
+        parser.error("step, output and timeout limits must be positive")
     try:
         calls = replay(args.ledger) if args.ledger and args.ledger.exists() else []
         if args.carry_ledger and (args.action != "openrouter" or args.carry_ledger.resolve() == args.ledger.resolve()):
@@ -346,13 +351,14 @@ def main() -> None:
         if any(row["campaign"] != identity for row, _ in calls):
             raise ValueError("ledger belongs to another frozen campaign configuration")
         key = live_credential(args.env_file) if not offline and len(calls) < 100 else None
+        catalogue = lru_cache(maxsize=len(ROUTES))(openrouter_endpoints)
         for _ in range(min(args.steps, 100 - len(calls))):
             move = campaign.next_move(calls)
             request = campaign.request(move, calls)
-            model, rates, canonical_id = route(move.number)
+            model, canonical_id = route(move.number)
             provider = OfflineFrontier() if offline else OpenRouterProvider(
-                model, api_key=key, rates=rates, timeout=args.timeout, canonical_id=canonical_id,
-                reasoning_effort=REASONING_EFFORT,
+                model, api_key=key, timeout=args.timeout, canonical_id=canonical_id,
+                reasoning_effort=REASONING_EFFORT, endpoints=catalogue(model),
             )
             engine = NanoEngine(provider, args.ledger, campaign.config, routed=True)
             step = Step(len(calls) + 1, move.basin, move.objective, move.mode)
@@ -371,6 +377,7 @@ def main() -> None:
             print(canonical({
                 "dispatch": len(calls), "step": move.number, "mode": move.mode, "model": provider.model,
                 "status": receipt.status, "reported_cost_usd": receipt.cost_usd,
+                "output_limit": calls[-1][0]["request"]["max_output_tokens"],
                 "walk_reported_cost_usd": review["walk_reported_cost_usd"],
             }), flush=True)
             if receipt.status in STOP_STATUSES:

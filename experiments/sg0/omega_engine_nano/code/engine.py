@@ -65,9 +65,14 @@ def inspect_record(text: str, contract: dict) -> tuple[str, dict | None, dict | 
                 raise ValueError(f"unexpected value in {path}")
         check = record.get("check")
         if check is not None:
-            validate_shape(check, {"kind": "", "payload": None})
-            if not isinstance(check["payload"], dict):
-                raise ValueError("check payload must be an object")
+            try:
+                validate_shape(check, {"kind": "", "payload": None})
+                if not isinstance(check["payload"], dict):
+                    raise ValueError("check payload must be an object")
+            except ValueError:
+                if contract.get("check_policy") != "keep_research_record":
+                    raise
+                return "answered", record, {"status": "unverified", "reason": "unsupported check payload shape"}
         return "answered", record, check_payload(check)
     except (TypeError, ValueError, KeyError, RecursionError):
         return "malformed", None, None
@@ -137,11 +142,13 @@ class NanoEngine:
             reserve = self.hold
             prepare = getattr(self.provider, "prepare", None)
             if prepare is not None:
-                quote = prepare(request)
+                available = min(self.hold, self.cap - held_or_spent) if self.hold is not None and self.cap is not None else None
+                quote = prepare(request, available_usd=available)
                 if quote is not None:
                     reserve = dollars(quote["cost_usd"])
                     if self.hold is None or self.cap is None or reserve > self.hold:
                         raise ValueError("priced dispatch would exceed the call cap or is missing a spend limit")
+                    request["max_output_tokens"] = quote["max_output_tokens"]
                     request["budget_quote"] = quote
             if reserve is not None and self.cap is not None and held_or_spent + reserve > self.cap:
                 raise ValueError("run cost budget would be exceeded")

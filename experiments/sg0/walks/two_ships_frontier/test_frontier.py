@@ -2,12 +2,13 @@ import io
 import json
 import tempfile
 import unittest
+from decimal import Decimal
 from pathlib import Path
 from unittest.mock import patch
 
 from omega_engine_nano.code.engine import NanoEngine, RunConfig, replay
 from omega_engine_nano.code.prompts import Step
-from omega_engine_nano.code.providers import OpenRouterProvider
+from omega_engine_nano.code.providers import OpenRouterEndpoint, OpenRouterProvider
 from omega_engine_nano.code.records import Basin
 
 from walks.two_ships_frontier.run import Frontier, OfflineFrontier, route
@@ -33,6 +34,28 @@ class FrontierTests(unittest.TestCase):
             reservation, settlement = replay(ledger)[0]
             self.assertEqual(reservation["request"]["scheduled_step"], 1)
             self.assertEqual(settlement["verification"]["status"], "checked")
+
+    def test_maximum_fits_remaining_cap_and_pins_endpoint(self):
+        faster = OpenRouterEndpoint("faster", 10000, 7000, Decimal("0.000001"), Decimal("0.00001"))
+        larger = OpenRouterEndpoint("larger", 20000, 10000, Decimal("0.000001"), Decimal("0.000001"))
+        provider = OpenRouterProvider("model/alias", api_key="fixture", endpoints=(faster, larger))
+        fields = {"system": "a", "prompt": "b"}
+        reply = {
+            "model": "model/alias", "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}],
+            "usage": {"prompt_tokens": 2, "completion_tokens": 2, "cost": 0.000004},
+        }
+        with tempfile.TemporaryDirectory() as folder:
+            ledger = Path(folder) / "walk.jsonl"
+            config = RunConfig("Test", max_total_cost_usd="1.50", max_call_cost_usd="0.25",
+                               carried_cost_usd="1.495", max_tokens_per_call=1000000)
+            with patch("urllib.request.urlopen", return_value=io.BytesIO(json.dumps(reply).encode())) as urlopen:
+                step = Step(1, Basin.SYMBOL_GAME, "Construct.", "Return a record.")
+                NanoEngine(provider, ledger, config).call(step, request_fields=fields)
+                body = json.loads(urlopen.call_args.args[0].data)
+            quote = replay(ledger)[0][0]["request"]["budget_quote"]
+            self.assertEqual(body["max_tokens"], 3974)
+            self.assertEqual(body["provider"]["only"], ["larger"])
+            self.assertEqual(Decimal(quote["cost_usd"]), Decimal("0.005"))
 
     def test_carried_cost_counts_before_any_new_dispatch(self):
         with tempfile.TemporaryDirectory() as folder:
