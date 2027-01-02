@@ -1,0 +1,3505 @@
+schema_version: 1.0.0
+authority_effect: None
+execution_status: PLANNED_NOT_EXECUTED
+generated_date: '2027-01-01'
+authoritative_source_of_truth: true
+companion_markdown: 003_next_50.md
+generator_script: validate_and_render_next_50.py
+base_origin_main_sha: bb57ce990d13198a747097c7842af6e44b833442
+mission: Anomalon-wide 50-step research expedition using Two Ships as an experimental demand to test primitive difference,
+  presentation, comparison, continuation, obstruction, structural lifting, memory, local/global compatibility, geometry,
+  quantum mechanics, computation, operational knowledge, and the Omega Engine itself.
+principal_research_question: What is the least structure necessary to preserve witnessed distinctions under comparison,
+  composition and continuation?
+standing_fences:
+- No silent ambient space.
+- No silent universal time or global iteration index.
+- No silent privileged observer or third-party referee.
+- No silent global carrier or fixed event identification.
+- No silent probability space, Hilbert space, geometry, or quantum amplitudes.
+- No predetermined physical law or predetermined positive unification.
+- Exact rationals / symbolic arithmetic for finite checks; zero silent floats in certificates.
+- No people or qualia in the Two Ships experimental stations.
+- No claim promotion of conjectures, unexecuted prompts, or prose-only notes to theorems.
+- Do not confuse elimination of a mathematical container with proof that the physical entity does not exist.
+debt_taxonomy:
+  A: Missing mathematical proof
+  B: Missing operational distinction
+  C: Missing physical observation
+  D: Insufficient representation
+  E: Unnecessarily strong mathematical assumption
+  F: Unresolved equivalence between presentations
+  G: Genuine consistency obstruction
+  H: Unverified implementation
+  I: Computational resource problem
+  J: Demand that cannot be answered on currently supplied terms
+adaptive_stride_contract:
+  notation: Frontier S_n -> anticipated frontier S_(n+k)
+  max_unqualified_stride_k: 3
+  required_separate_records:
+  - discharged_lifts
+  - anticipated_lifts
+  - omitted_routine_derivations
+  - outstanding_proof_obligations
+  - unverified_conjectures
+  rule: Conditional leaps (k > 1) are permitted when guided by obstruction density or dual certificates, provided
+    no result depending on an unresolved conjecture is promoted to an unconditional theorem.
+basin_escape_contract:
+  trigger: Two consecutive steps refining the same mathematical representation without discharging a previously
+    outstanding parent demand.
+  escape_options:
+  - Adopt a different representation.
+  - Formulate a different operational demand serving the same parent objective.
+  - Construct backward from the anticipated endpoint.
+  - Exhibit a dual obstruction certificate eliminating the family.
+  - Attempt a more general family-level repair.
+  - Build a countermodel to the current research trajectory.
+  hard_rule: Do not alter the ultimate parent demand solely to manufacture success.
+milestone_audit_contract:
+  audit_steps:
+  - TS-NEXT-005
+  - TS-NEXT-010
+  - TS-NEXT-015
+  - TS-NEXT-020
+  - TS-NEXT-025
+  - TS-NEXT-030
+  - TS-NEXT-035
+  - TS-NEXT-040
+  - TS-NEXT-045
+  - TS-NEXT-050
+  independent_dimensions:
+  - Correctness
+  - Novelty
+  - Relevance
+  - Progress
+  - Reusability
+  - Resource cost
+  rule: Do not award research progress solely for generating additional theorems, operads, or antibodies without
+    discharging or sharply bounding a parent demand.
+woland_seat_policy:
+  canonical_roster_source: omega_engine_woland/the_master_and_margarita/wolands_retinue.yaml
+  canonical_22_seats:
+  - Hella
+  - Azazello
+  - Natasha
+  - Yaroslava
+  - Begemot
+  - Jeremy
+  - Koroviev
+  - Annushka
+  - Polina
+  - Georges Bengalsky
+  - Dr. Stravinsky
+  - Liudmila
+  - Levy Matvei
+  - Aphranius
+  - Pontius Pilate
+  - Centurion Mark Ratslayer
+  - Yeshua Ha-Nozri
+  - Margarita
+  - Abadonna
+  - The Master
+  - Woland
+  - Ivan Bezdomny
+  non_seat_excluded:
+  - Berlioz
+  - Nikanor Bosoy
+  - Aloisy Mogarych
+  dispatch_rule: Invoke the smallest sufficient subset per step (default 2-4 seats). Escalate only when an identifiable
+    unresolved obligation requires it. Never invent new characters.
+sg0_runner_compatibility:
+  nano_runner: experiments/sg0/omega_engine_nano/code/cli.py
+  expedition_i_runner: experiments/sg0/walks/code/run_walk.py
+  nano_plan_note: Each step carries nano_projection (basin in {Symbol Game, Antibody, Operad, Cross-examination},
+    max consecutive streak <= 3, deliverable, check_kind, blind) so this YAML projects cleanly onto Nano's 4-column
+    Markdown table without adding a new runner.
+  execution_budget_plan:
+    spent_in_this_consolidation_usd: 0
+    proposed_per_block_cap_usd: To be set explicitly by Jeremy prior to dispatch (default 0 until authorized).
+    recommended_first_authorized_slice: Block 1 + Block 2 (TS-NEXT-001 through TS-NEXT-010) with manual review at
+      TS-NEXT-005 and TS-NEXT-010.
+    blind_steps:
+    - TS-NEXT-004
+    - TS-NEXT-013
+    - TS-NEXT-028
+    - TS-NEXT-044
+    - TS-NEXT-048
+blocks:
+- block: 1
+  steps: TS-NEXT-001..005
+  title: Recover and challenge the starting point
+- block: 2
+  steps: TS-NEXT-006..010
+  title: Obstruction diagnosis and selection of lifts
+- block: 3
+  steps: TS-NEXT-011..015
+  title: Emergence of quantum capabilities
+- block: 4
+  steps: TS-NEXT-016..020
+  title: Quantum composition and finite quantum structures
+- block: 5
+  steps: TS-NEXT-021..025
+  title: Emergence of relativistic geometry
+- block: 6
+  steps: TS-NEXT-026..030
+  title: The joint quantum-relativistic obstruction
+- block: 7
+  steps: TS-NEXT-031..035
+  title: Continuation, constraint and dynamical selection
+- block: 8
+  steps: TS-NEXT-036..040
+  title: Finite-to-continuum transport and reconstruction
+- block: 9
+  steps: TS-NEXT-041..045
+  title: Reflexive application to the Omega Engine
+- block: 10
+  steps: TS-NEXT-046..050
+  title: Frontier and radical convergence
+steps:
+- id: TS-NEXT-001
+  step_number: 1
+  block: 1
+  title: Minimal primitive-difference ledger for Two Ships
+  parent_demand: 'PD-B1: Verify which distinctions are supplied vs derived at genesis.'
+  current_frontier: Narrative Two Ships setup with implicit ambient containers.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/ANA-000-ALEPH
+  prerequisite_claims:
+  - TS-ACQ-01
+  - ANM-049
+  - LGGR-P029-C1
+  depends_on_steps: []
+  stride_k: 1
+  supplied_terms:
+  - witnessed_irreflexive_difference
+  - local_record
+  - declared_comparison_domain
+  forcing_demand: Strip every narrative ship/clock container and exhibit the smallest finite domain X carrying a
+    non-trivial distinction.
+  principal_research_question: Which exact rows of the Two Ships starting setup are supplied terms versus derived
+    consequences of witnessed difference?
+  expected_information_gain: Eliminates silent container imports across all 49 subsequent steps.
+  reuse_results:
+  - TS-ACQ-01
+  - TwoShipsD1.*
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-CARRIER-PRIVILEGE
+  - GENERATOR-IMPORT-AUDIT
+  expected_obstruction: Hidden assumption of distinct ships, global clock, or fixed event pairing.
+  competing_approaches:
+  - Finite pair relation W subseteq X x X
+  - Two-party sheet alignment (Terms)
+  evidence_required: Finite table separating supplied vs derived rows plus exact non-triviality check.
+  admissible_lifts:
+  - Explicit Terms extension adding a named local record field
+  success_criterion: Every starting term is tagged supplied or derived with a zero-ambiguity finite check on X.
+  failure_criterion: Any ship/space/time label remains unpriced in the derived column.
+  basin_exit: Switch to a minimal two-party comparison sheet without ship labels.
+  continuation: Proceed to TS-NEXT-002 with the priced starting Terms table.
+  verification_scope: exact finite factorization check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/d1_spec.md
+  woland_seats:
+  - Hella
+  - Levy Matvei
+  - Koroviev
+  debt_types:
+  - B
+  - E
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-001: Minimal primitive-difference ledger for Two Ships — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-002
+  step_number: 2
+  block: 1
+  title: Generalize D1 leg-split obstruction beyond Nat^4 (TRC-S08)
+  parent_demand: 'PD-B1: Determine what clock-comparison distinctions require beyond reunion totals.'
+  current_frontier: Checked finite k=2 D1 witness (TRC-S09); general TRC-S08 open.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-000-ALEPH
+  prerequisite_claims:
+  - TS-ACQ-25
+  - TRC-S09
+  - TRC-S08
+  depends_on_steps:
+  - TS-NEXT-001
+  stride_k: 2
+  supplied_terms:
+  - fixed_intermediate_correspondence_E
+  - monotone_tick_counts
+  forcing_demand: Test whether the finite D1 bound (1 bit separates a pair, fails on the class) lifts to arbitrary
+    k-leg voyages and partial-order correspondences.
+  principal_research_question: What exact information-theoretic lower bound governs reconstructing intermediate
+    clock differences from departure-reunion totals as leg count k grows?
+  expected_information_gain: Closes the gap between finite k=2 witness and general voyage class.
+  reuse_results:
+  - D1Separation.lean
+  - check_d1.py
+  proposed_operads:
+  - TraceCont
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  expected_obstruction: Equal-split or constant-rate assumptions accidentally removing the obstruction.
+  competing_approaches:
+  - Combinatorial pigeonhole on Nat^{2k}
+  - Linear kernel dimension of difference map
+  evidence_required: Parametric theorem statement for k legs + exact Python check for k=2,3,4.
+  admissible_lifts:
+  - Add witnessed intermediate tick count or explicit rate-discipline term
+  success_criterion: Exact dimension formula for ker(report)/ker(demand) verified for k=2,3,4 with negative control.
+  failure_criterion: Only repeats the already-checked k=2 witness (99 splits) without generalizing.
+  basin_exit: Formulate the dual linear constraint matrix rather than enumerating splits.
+  continuation: Feeds minimal witness structure into TS-NEXT-003.
+  verification_scope: exact integer linear algebra check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/D1Separation.lean
+  - experiments/sg0/walks/two_ships_walks/check_d1.py
+  woland_seats:
+  - Begemot
+  - Jeremy
+  - Woland
+  debt_types:
+  - A
+  - B
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-002: Generalize D1 leg-split obstruction beyond Nat^4 (TRC-S08) — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: all
+    blind: false
+- id: TS-NEXT-003
+  step_number: 3
+  block: 1
+  title: Combined trial-ID record unifying D1, OP-07, and OP-10
+  parent_demand: 'PD-B1: Fold two_ships_walks_ii TS-001..005 into one typed finite record without carrier import.'
+  current_frontier: Separate D1, OP-07, OP-10 witnesses without unified trial-ID join.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-021-PROJ-OBS
+  prerequisite_claims:
+  - TS-ACQ-02
+  - TS-ACQ-03
+  - TS-ACQ-25
+  - OP-07
+  - OP-10
+  - TS-V-05
+  depends_on_steps:
+  - TS-NEXT-001
+  - TS-NEXT-002
+  stride_k: 2
+  supplied_terms:
+  - trial_id_join
+  - declared_report_map
+  - exact_rational_entries
+  forcing_demand: Construct one finite joined record containing clock legs, transported bearing/spin, and Bell scores
+    without smuggling an external join oracle.
+  principal_research_question: What is the smallest exact finite record joining D1 clock splits, OP-07 bearing,
+    OP-10 loop phase, and CHSH scores, and where does breaking the join shift observables?
+  expected_information_gain: Establishes the single experimental demand object from two_ships_walks_ii.
+  reuse_results:
+  - TS-ACQ-02
+  - TS-ACQ-03
+  - TS-ACQ-25
+  proposed_operads:
+  - OpComp
+  - Resp_dress
+  relevant_antibodies:
+  - A_PL
+  - AB-CARRIER-PRIVILEGE
+  expected_obstruction: Join artefact mimicking separation (as TS-V-08 shifted S from 12/5 to 2).
+  competing_approaches:
+  - Strict trial-ID schema
+  - Marginal-only non-joined baseline
+  evidence_required: Exact JSON/Python schema + join-break control showing exact rational shift.
+  admissible_lifts:
+  - Add explicit synchronization/join-custody term priced in Terms
+  success_criterion: Joined record reproduces D1, OP-07, OP-10, and CHSH baselines with explicit join-break negative
+    control.
+  failure_criterion: Missing field pricing or silent assumption of a global trial-ID clock.
+  basin_exit: Factor the record into local sheets + explicit handover map.
+  continuation: Sets the canonical record type reused in Blocks 3, 5, and 6.
+  verification_scope: exact rational record-schema check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  - atlas/ANA-200-SR-GR/paper_claim_ledger.md
+  woland_seats:
+  - Yaroslava
+  - Koroviev
+  - Jeremy
+  debt_types:
+  - B
+  - F
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-003: Combined trial-ID record unifying D1, OP-07, and OP-10 — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: wire
+    blind: false
+- id: TS-NEXT-004
+  step_number: 4
+  block: 1
+  title: Audit behavioral quotient vs finite memory sufficiency (RN-029)
+  parent_demand: 'PD-B1: Test whether memoryless local records suffice or whether future-faithful retention is forced.'
+  current_frontier: Model II executed; Models I & III unexecuted in historical transcript.
+  atlas_references:
+  - atlas/ANA-000-ALEPH
+  - atlas/000-ANOMALON
+  prerequisite_claims:
+  - TS-ACQ-05
+  - TS-ACQ-06
+  - RN-029
+  - ANM-087
+  depends_on_steps:
+  - TS-NEXT-003
+  stride_k: 1
+  supplied_terms:
+  - declared_futures
+  - enabledness_relation
+  - finite_operator_space
+  forcing_demand: Execute the unexecuted Models I & III O_B^+ closure checks and compare against the minimal behavioral
+    quotient.
+  principal_research_question: When does a future-faithful behavioral quotient strictly require retaining past comparisons
+    beyond static current (p,d) incidence?
+  expected_information_gain: Resolves Debt H on TS-ACQ-05 and sharpens RN-029.
+  reuse_results:
+  - TS-ACQ-05
+  - TS-ACQ-06
+  proposed_operads:
+  - TraceCont
+  relevant_antibodies:
+  - AB-FUTURE-EXHAUSTION
+  expected_obstruction: Conflating fixed-demand exhaustion with all-future exhaustion.
+  competing_approaches:
+  - Q-rank closure V(k+1)=V(k)+sum_j T_j(V(k))
+  - Myhill-Nerode state minimization
+  evidence_required: Exact Q-rank execution for Models I & III plus one finite blind countermodel.
+  admissible_lifts:
+  - Add bounded history-retention register with exact dimension price
+  success_criterion: Models I & III stabilize with verified k* <= D^2 - dim V_0 and clear separation from memoryless
+    quotient.
+  failure_criterion: Unverified prose table or repeating Model II without new Models I/III runs.
+  basin_exit: Switch to a 4-state automaton with minimal distinguishing suffix.
+  continuation: Feeds finite retention bounds into Block 2 obstruction diagnosis.
+  verification_scope: exact Q-rank Gaussian elimination
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/two_ship_qmgr.md
+  woland_seats:
+  - Aphranius
+  - Koroviev
+  - Begemot
+  debt_types:
+  - A
+  - H
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-004: Audit behavioral quotient vs finite memory sufficiency (RN-029) — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: true
+- id: TS-NEXT-005
+  step_number: 5
+  block: 1
+  title: 'Block 1 milestone audit: challenge starting sufficiency'
+  parent_demand: 'PD-B1: Audit Blocks 1 outputs against Correctness, Novelty, Relevance, Progress, Reusability,
+    Resource cost.'
+  current_frontier: Block 1 deliverables TS-NEXT-001..004 complete.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - TS-ACQ-01
+  - TS-ACQ-02
+  - TS-ACQ-06
+  - TS-ACQ-25
+  depends_on_steps:
+  - TS-NEXT-001
+  - TS-NEXT-002
+  - TS-NEXT-003
+  - TS-NEXT-004
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_1_receipts
+  forcing_demand: Attack the Block 1 starting Terms table to uncover any hidden global carrier, clock, or probability
+    space before entering Block 2.
+  principal_research_question: Does primitive difference + local record + comparison + continuation suffice to pose
+    the full Two Ships demand, or is an extra starting term missing?
+  expected_information_gain: Prevents carrying hidden containers into the next 45 steps.
+  reuse_results:
+  - TS-ACQ-01
+  - TS-ACQ-25
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-CARRIER-PRIVILEGE
+  - AB-GLOBAL-TICK
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Silent smuggling of global iteration n or external join authority.
+  competing_approaches:
+  - Six-axis rubric audit
+  - Hostile countermodel stripping one term at a time
+  evidence_required: Scored milestone table + explicit list of any surviving hidden terms.
+  admissible_lifts:
+  - Only priced Terms admitted forward to Block 2
+  success_criterion: Zero unpriced starting assumptions; explicit go/pivot decision for Block 2.
+  failure_criterion: Rubber-stamping Block 1 without testing term removal.
+  basin_exit: Trigger basin-escape review if two consecutive steps refined the same Nat^4 table.
+  continuation: Opens Block 2 (obstruction diagnosis and lift selection).
+  verification_scope: cross-examination rubric + finite check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Levy Matvei
+  debt_types:
+  - B
+  - E
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-005: Block 1 milestone audit: challenge starting sufficiency — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-006
+  step_number: 6
+  block: 2
+  title: Map Phi_1, Gamma_2, and Xi functionals onto Two Ships obstructions
+  parent_demand: 'PD-B2: Connect original Omega functionals and primal-dual machinery to the Two Ships obstruction
+    landscape.'
+  current_frontier: Unconnected prose references to Omega functionals (ANA003-SOLVER-GAP).
+  atlas_references:
+  - atlas/ANA-013-CODA
+  - atlas/ANA-020-FIN-OBS-CALC
+  - atlas/ANA-009-PRIME-ALGOS
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - CODA-05
+  - OE003-04
+  - OE003-06
+  - P03
+  - ANA003-SOLVER-GAP
+  depends_on_steps:
+  - TS-NEXT-005
+  stride_k: 2
+  supplied_terms:
+  - weighted_l1_objective
+  - declared_cochain_complex
+  - exact_rational_entries
+  forcing_demand: Evaluate Phi_1 (quotient residual), Gamma_2 (closure charge), and Xi (dual witness) on D1, OP-07,
+    OP-10, and the separable 4D witness.
+  principal_research_question: Do (Phi_1, Gamma_2, Xi) cleanly separate removable defects, closed non-image residuals,
+    intrinsic obstructions, and unperformed comparisons on Two Ships witnesses?
+  expected_information_gain: Directly tests the core hypothesis of the Next-50 reordering.
+  reuse_results:
+  - P03
+  - CODA-05
+  - TS-ACQ-02
+  - TS-ACQ-25
+  proposed_operads:
+  - Resp_dress
+  relevant_antibodies:
+  - A_PL
+  - AB-FINITE-UNIVERSALITY
+  expected_obstruction: Confusing zero residual with exact descent when a comparison has not been performed.
+  competing_approaches:
+  - Primal-dual weighted L1 LP (P03/CODA-05)
+  - 3-way trichotomy Exact / ClosedResidual / Open
+  evidence_required: Exact rational table of (Phi_1, Gamma_2, Xi) values across 4 concrete witnesses.
+  admissible_lifts:
+  - Rational dual certificate witnessing nonzero gap
+  success_criterion: Each witness receives a unique certified classification matching its known Lean/Python status.
+  failure_criterion: Prose analogy to Phi_1/Gamma_2/Xi without computing exact values on actual witnesses.
+  basin_exit: Restrict to the smallest finite matrix instance where dual gap is rational.
+  continuation: Provides the diagnostic metric for family-level lift elimination (TS-NEXT-007).
+  verification_scope: exact rational primal-dual witness check
+  source_packet:
+  - atlas/ANA-013-CODA/paper_claim_ledger.md
+  - atlas/ANA-020-FIN-OBS-CALC/README.md
+  - atlas/ANA-009-PRIME-ALGOS/paper.md
+  woland_seats:
+  - Jeremy
+  - Begemot
+  - Polina
+  debt_types:
+  - A
+  - B
+  - H
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-006: Map Phi_1, Gamma_2, and Xi functionals onto Two Ships obstructions — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-007
+  step_number: 7
+  block: 2
+  title: Separate removable defects, residuals, intrinsic obstructions, and unperformed comparisons
+  parent_demand: 'PD-B2: Formalize the 4-way obstruction taxonomy so solvers do not conflate debt types A-J.'
+  current_frontier: Moscow TR-006/010/011/014/015/019 partially checked; 3 refused.
+  atlas_references:
+  - atlas/ANA-013-CODA
+  - atlas/ANA-021-PROJ-OBS
+  - atlas/ANA-001-OEOS
+  prerequisite_claims:
+  - TS-ACQ-03
+  - TS-ACQ-21
+  - TS-ACQ-23
+  - CODA-23
+  depends_on_steps:
+  - TS-NEXT-006
+  stride_k: 1
+  supplied_terms:
+  - exact_sequence_presentation
+  - search_coverage_status
+  forcing_demand: Exhibit one finite witness for each of the four classes (removable defect, closed residual, intrinsic
+    obstruction, unperformed comparison) sharing identical univariate marginals.
+  principal_research_question: What exact minimal diagnostic tuple distinguishes a removable presentation defect
+    from an intrinsic inconsistency or an unperformed comparison?
+  expected_information_gain: Unifies EIS, CODA, and Two Ships refusal diagnostics.
+  reuse_results:
+  - MOSCOW-AB-TR006
+  - MOSCOW-OPD-TR019
+  - TS-ACQ-21
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-FUTURE-EXHAUSTION
+  - MOSCOW-AB-TR002
+  - MOSCOW-AB-TR010
+  expected_obstruction: Treating 'no witness produced' as demonstrated absence (Moscow TR-019).
+  competing_approaches:
+  - 4-class witness matrix with joint (p,d) incidence
+  - Coverage-certified search status
+  evidence_required: Four minimal finite witnesses + negative control showing marginal collapse confuses all four.
+  admissible_lifts:
+  - Attach explicit search_coverage and coboundary-status tag to every report
+  success_criterion: Exact Python decision rule classifies all four classes correctly and refuses ambiguous marginals.
+  failure_criterion: Collapsing unperformed comparison into Exact or removable defect.
+  basin_exit: Use Moscow TR-006/TR-011/TR-019 finite countermodels directly.
+  continuation: Feeds directly into family-level lift pruning (TS-NEXT-008).
+  verification_scope: exact finite classification check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  - omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr019-counterex.json
+  woland_seats:
+  - Koroviev
+  - Polina
+  - Hella
+  debt_types:
+  - B
+  - F
+  - G
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-007: Separate removable defects, residuals, intrinsic obstructions, and unperformed comparisons
+      — exact witness, countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: false
+- id: TS-NEXT-008
+  step_number: 8
+  block: 2
+  title: Family-level lift elimination via dual obstruction certificates
+  parent_demand: 'PD-B2: Eliminate entire classes of doomed lifts without enumerating members.'
+  current_frontier: Ad-hoc individual counterexamples scattered across transcripts.
+  atlas_references:
+  - atlas/000-ATLAS-DAG
+  - atlas/ANA-013-CODA
+  - atlas/ANA-004-SYMBOLGAME
+  prerequisite_claims:
+  - TS-ACQ-04
+  - TS-ACQ-18
+  - LGGR-C14
+  - SG-01
+  - SG-02
+  depends_on_steps:
+  - TS-NEXT-006
+  - TS-NEXT-007
+  stride_k: 3
+  supplied_terms:
+  - parametric_lift_family
+  - linear_or_rank_obstruction
+  forcing_demand: Construct dual certificates that kill whole families of lifts at once (e.g., all 1-bit D1 supplements,
+    all rank < n-1 exchange graphs, all local noncontextual L1 maps).
+  principal_research_question: Which structural invariant yields a single certificate refuting an entire infinite
+    family of candidate lifts simultaneously?
+  expected_information_gain: Core anti-enumeration leap needed to avoid 30-round search blowup.
+  reuse_results:
+  - TS-ACQ-25
+  - TS-ACQ-18
+  - LGGR-C14
+  proposed_operads:
+  - ASSOCIATIVITY-DETECTOR
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - AB-CLASSICAL-OVERREACH
+  expected_obstruction: Enumerating finite examples instead of exhibiting a universal dual functional.
+  competing_approaches:
+  - Weak LP duality certificate
+  - Rank/kernel invariance proof
+  - Commutant invariance proof
+  evidence_required: At least three family-level elimination certificates expressed uniformly as dual functionals.
+  admissible_lifts:
+  - Dual certificate functor mapping lift family -> separating witness
+  success_criterion: Three distinct lift families eliminated by one-line dual certificates verified on boundary
+    controls.
+  failure_criterion: Member-by-member case listing that cannot exclude an infinite family.
+  basin_exit: 'Invert the primal search: ask what linear functional vanishes on the entire lift family.'
+  continuation: Provides the pruning engine for adaptive stride selection in TS-NEXT-010.
+  verification_scope: exact dual witness + boundary control
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - atlas/000-ATLAS-DAG/atlas_claim_ledger.md
+  woland_seats:
+  - Begemot
+  - Jeremy
+  - Polina
+  debt_types:
+  - A
+  - I
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-008: Family-level lift elimination via dual obstruction certificates — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: compose
+    blind: false
+- id: TS-NEXT-009
+  step_number: 9
+  block: 2
+  title: Dissolve Obstruction Zeno's Paradox (Refinement Basin detection)
+  parent_demand: 'PD-B2: Prevent infinite refinement of a representation that never discharges its parent demand.'
+  current_frontier: Narrative warning in ANA-003-WOLAND paper.md:L73 without executable detector.
+  atlas_references:
+  - atlas/ANA-003-WOLAND
+  - atlas/ANA-002-MOSCOW
+  - atlas/ANA-009-PRIME-ALGOS
+  prerequisite_claims:
+  - TS-ACQ-05
+  - TS-ACQ-06
+  - OE003-04
+  - ANA998-RN014
+  depends_on_steps:
+  - TS-NEXT-007
+  - TS-NEXT-008
+  stride_k: 2
+  supplied_terms:
+  - parent_demand_predicate
+  - monotone_charge_pair
+  - step_history_window
+  forcing_demand: Define a computable basin-entry detector using (Delta Gamma_2, Delta Phi_1, parent_discharged)
+    and test it retrospectively on TS-R001..TS-R005 and Regge Walk I.
+  principal_research_question: What exact computable rule separates productive intermediate refinement from Zeno
+    stagnation without prematurely killing valid multi-step proofs?
+  expected_information_gain: Operationalizes the primary lesson from Two Ships I and Regge Walk I.
+  reuse_results:
+  - TS-ACQ-05
+  - OE003-04
+  proposed_operads:
+  - TraceCont
+  relevant_antibodies:
+  - AB-RESOURCE-NECESSITY
+  - A_tower
+  expected_obstruction: False positives aborting valid multi-step lifts or false negatives allowing 30-round loops.
+  competing_approaches:
+  - Lexicographic (Gamma_2, Phi_1, defect) descent
+  - Windowed parent-discharge check (k=2)
+  evidence_required: Retrospective replay trace scoring TS-R001..R005 vs the GC III-VI OneConstant arc.
+  admissible_lifts:
+  - Automatic escalation to 6-option basin-escape menu
+  success_criterion: Detector flags TS-R003..R005 finite-circuit basin while sparing the OneConstant descent arc.
+  failure_criterion: Heuristic prose advice with no falsifiable trigger or negative control.
+  basin_exit: Replace metric with pure discrete novelty count on discharged parent obligations.
+  continuation: Governs live basin-escape checks for all remaining blocks (011-050).
+  verification_scope: exact retrospective replay check
+  source_packet:
+  - atlas/ANA-003-WOLAND/paper.md
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  woland_seats:
+  - Dr. Stravinsky
+  - Koroviev
+  - Woland
+  - Levy Matvei
+  debt_types:
+  - B
+  - D
+  - H
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-009: Dissolve Obstruction Zeno''s Paradox (Refinement Basin detection) — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: false
+- id: TS-NEXT-010
+  step_number: 10
+  block: 2
+  title: 'Block 2 milestone: obstruction-density adaptive stride policy'
+  parent_demand: 'PD-B2: Combine dual pruning and basin detection into an executable stride rule S_n -> S_{n+k}.'
+  current_frontier: Block 2 steps TS-NEXT-006..009.
+  atlas_references:
+  - atlas/ANA-003-WOLAND
+  - atlas/ANA-009-PRIME-ALGOS
+  - atlas/ANA-005-OPERADS
+  prerequisite_claims:
+  - TS-ACQ-03
+  - TS-ACQ-05
+  - OE003-06
+  depends_on_steps:
+  - TS-NEXT-006
+  - TS-NEXT-007
+  - TS-NEXT-008
+  - TS-NEXT-009
+  stride_k: 1
+  supplied_terms:
+  - obstruction_density_estimate
+  - milestone_six_axis_rubric
+  forcing_demand: Test whether choosing stride k by obstruction density and dual certificate availability outperforms
+    fixed k=1 stepping on a toy DAG of 12 demands.
+  principal_research_question: How should stride k scale with obstruction density, known dual certificates, and
+    residual novelty — and when must the engine fall back to k=1?
+  expected_information_gain: Directly tests whether Omega functionals can steer expedition pacing.
+  reuse_results:
+  - TS-ACQ-05
+  - OE003-06
+  proposed_operads:
+  - OpComp
+  - Resp_dress
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Over-ambitious stride skipping an essential hidden obstruction (silent conjecture promotion).
+  competing_approaches:
+  - Fixed k=1 baseline
+  - Obstruction-density adaptive stride with explicit conjecture fencing
+  evidence_required: Exact comparison table on a 12-demand synthetic DAG + Block 2 six-axis milestone audit.
+  admissible_lifts:
+  - Conditional-leap tag segregating unverified conjectures from discharged lifts
+  success_criterion: Policy explicitly specifies when to jump (k>1) vs step (k=1) with zero silent conjecture promotion.
+  failure_criterion: Unfenced leap promoting an unresolved conjecture as a theorem.
+  basin_exit: Constrain maximum stride to k <= 3 unless an exact dual certificate covers skipped steps.
+  continuation: Completes Block 2; unlocks quantum and geometric blocks under active anti-basin control.
+  verification_scope: synthetic DAG comparison + 6-axis audit
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - atlas/ANA-009-PRIME-ALGOS/paper.md
+  woland_seats:
+  - Woland
+  - Yaroslava
+  - Georges Bengalsky
+  - Pontius Pilate
+  debt_types:
+  - B
+  - I
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-010: Block 2 milestone: obstruction-density adaptive stride policy — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-011
+  step_number: 11
+  block: 3
+  title: Minimal departure from additive L1 representations
+  parent_demand: 'PD-B3: Pinpoint the exact operational demand where additive L1 bookkeeping fails.'
+  current_frontier: TFQM-05..07 and REF-09 correction.
+  atlas_references:
+  - atlas/ANA-300-TFQM
+  - atlas/000-ATLAS-DAG
+  prerequisite_claims:
+  - TS-ACQ-12
+  - TFQM-05
+  - TFQM-06
+  - TFQM-07
+  - LGGR-C14
+  depends_on_steps:
+  - TS-NEXT-008
+  - TS-NEXT-010
+  stride_k: 2
+  supplied_terms:
+  - finite_effect_table
+  - nonnegative_l1_weights
+  forcing_demand: Compare additive L1 epistemic models against Sorkin I_3 != 0 and CHSH > 2 using the exact 7-property
+    conjunction from REF-09.
+  principal_research_question: Which single demand in a finite Two Ships experiment first makes additive L1 weights
+    insufficient, and which L1 models still survive when one of the 7 properties is dropped?
+  expected_information_gain: Eliminates ambiguity about what actually forces leaving L1.
+  reuse_results:
+  - TS-ACQ-12
+  - TFQM-05
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-CLASSICAL-OVERREACH
+  - A_tower
+  expected_obstruction: Claiming incompatibility kills all L1 models without naming the violated conjunction.
+  competing_approaches:
+  - L1 cochain repair (TFQM-05..07)
+  - Noncontextual/local hidden-variable polytope
+  evidence_required: Exact rational LP feasibility check demonstrating failure of the 7-property polytope and survival
+    when 1 property is relaxed.
+  admissible_lifts:
+  - Drop a named L1 property OR lift to signed/quadratic readout
+  success_criterion: Exact separating hyperplane (dual witness) + explicit survival countermodel for relaxed L1.
+  failure_criterion: Overbroad claim that L1 is globally excluded without listing the 7 conditions.
+  basin_exit: Construct an explicit classical L1 model reproducing the observation with communication or contextuality.
+  continuation: Passes the exact L1 failure boundary into TS-NEXT-012 (L1-to-L2 lift).
+  verification_scope: exact rational LP separation check
+  source_packet:
+  - atlas/ANA-300-TFQM/paper_claim_ledger.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Begemot
+  - Koroviev
+  - Jeremy
+  debt_types:
+  - A
+  - B
+  - E
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-011: Minimal departure from additive L1 representations — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-012
+  step_number: 12
+  block: 3
+  title: Price the 7 named terms of the L1-to-L2 Parseval Phase Bridge (TFQ-0006)
+  parent_demand: 'PD-B3: Separate forced capabilities (interference, quadratic readout, phase) from Hilbert-space
+    conventions.'
+  current_frontier: TFQ-0006 lists 7 priced terms; individual necessity not yet ablated against Two Ships.
+  atlas_references:
+  - atlas/ANA-300-TFQM
+  - atlas/000-ATLAS-DAG
+  prerequisite_claims:
+  - TS-ACQ-12
+  - TFQM-09
+  - TFQM-12
+  - TFQ-0006
+  - IMG-03
+  depends_on_steps:
+  - TS-NEXT-011
+  stride_k: 2
+  supplied_terms:
+  - l1_failure_witness
+  - priced_term_list_TFQ0006
+  forcing_demand: Test removing each of the 7 named terms in TFQ-0006 one at a time and exhibit a non-L2 survivor
+    when each term is absent.
+  principal_research_question: Which of the 7 terms in TFQ-0006 are independently forced by Two Ships interference/readout
+    demands, and which only select the familiar Hilbert-space presentation?
+  expected_information_gain: Disentangles operational necessity from Hilbert-space familiarity.
+  reuse_results:
+  - TFQ-0006
+  - TFQM-57
+  - TS-ACQ-12
+  proposed_operads:
+  - JORDAN-LIE-LIFT
+  relevant_antibodies:
+  - A_tower
+  - A_ctrl_C
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Assuming Hilbert space or complex amplitudes as default before pricing the 7 terms.
+  competing_approaches:
+  - Conditional L1-to-L2 Parseval bridge
+  - Non-Hilbert GPT / real L2 rivals
+  evidence_required: 7-row ablation table naming an exact survivor model or proof for each dropped term.
+  admissible_lifts:
+  - Retain only terms with explicit forcing witnesses; tag remaining as presentation choices
+  success_criterion: Every TFQ-0006 term classified as forced, alternative-selecting, or redundant with finite check.
+  failure_criterion: Importing complex inner products without pricing the term.
+  basin_exit: Construct a real Q^4 or Boxworld survivor matching the ablated term set.
+  continuation: Feeds forced readout/phase structure into TS-NEXT-013.
+  verification_scope: exact ablation table + finite survivor checks
+  source_packet:
+  - atlas/ANA-300-TFQM/paper.md
+  - atlas/000-ATLAS-DAG/atlas_claim_ledger.md
+  woland_seats:
+  - Polina
+  - Begemot
+  - Jeremy
+  debt_types:
+  - A
+  - D
+  - E
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-012: Price the 7 named terms of the L1-to-L2 Parseval Phase Bridge (TFQ-0006) — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: all
+    blind: false
+- id: TS-NEXT-013
+  step_number: 13
+  block: 3
+  title: 'CHSH forcing test: 2 vs 2*sqrt(2) vs 4 without Hilbert import'
+  parent_demand: 'PD-B3: Execute the core forcing demand inherited from two_ships_walks_ii (TS-017..019).'
+  current_frontier: convergence_check.py checks S^2 eigenvalues 0 and 8 at lambda=1; TS-017..019 unexecuted.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-300-TFQM
+  prerequisite_claims:
+  - TS-ACQ-12
+  - TS-C-05
+  - TS-C-07
+  depends_on_steps:
+  - TS-NEXT-011
+  - TS-NEXT-012
+  stride_k: 2
+  supplied_terms:
+  - dichotomic_observables
+  - no_hilbert_import
+  - exact_rational_scores
+  forcing_demand: Identify the strongest Bell-type bound forced by presentation + demand alone, the single demand
+    whose removal drops it to 2, and the missing demand excluding PR-box value 4.
+  principal_research_question: In pure presentation + demand terms, what exact constraint pushes CHSH above 2 while
+    capping it at 2*sqrt(2) rather than 4?
+  expected_information_gain: Directly tests whether presentation+demand has falsifiable content (two_ships_walks_ii
+    fence).
+  reuse_results:
+  - convergence_check.py
+  - TS-C-05
+  proposed_operads:
+  - ASSOCIATIVITY-DETECTOR
+  relevant_antibodies:
+  - AB-CLASSICAL-OVERREACH
+  - A_ctrl_C
+  expected_obstruction: Finding that presentation + demand forces either 2 (too weak) or 4 (fails to exclude PR
+    boxes), or smuggling Hilbert positivity.
+  competing_approaches:
+  - Bell operator S^2 = 4 + 4*lambda*{A0,A1} x {B0,B1}
+  - Information causality / macroscopic locality GPT bounds
+  evidence_required: Exact rational boundary table (convergence_check.py lambda=0 vs lambda>0 + PR-box control).
+  admissible_lifts:
+  - Explicit positivity/response-bound term excluding lambda->infty and PR boxes
+  success_criterion: Either an explicit non-Hilbert constraint yields 2*sqrt(2) OR honest verdict 'forces 4 / forces
+    2' recorded.
+  failure_criterion: Using Tsirelson's Hilbert-space theorem as an unpriced premise.
+  basin_exit: Pivot to characterizing the exact gap between S_Bell^2 <= 8 and PR-box S=4.
+  continuation: Sets the exact correlation ceiling for Block 4 and Block 6.
+  verification_scope: exact rational algebraic bound check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/convergence_check.py
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  woland_seats:
+  - Koroviev
+  - Polina
+  - Begemot
+  - Jeremy
+  debt_types:
+  - B
+  - D
+  - E
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-013: CHSH forcing test: 2 vs 2*sqrt(2) vs 4 without Hilbert import — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: true
+- id: TS-NEXT-014
+  step_number: 14
+  block: 3
+  title: 'Branching capability partial order: Epistemic L1, Boxworld, R-L2, C-L2'
+  parent_demand: 'PD-B3: Map which operational demands separate C-L2 from real quantum mechanics and Boxworld.'
+  current_frontier: REF-12 (pure real Q^4/Q^16 signatures) and branching observation in two_ship_qmgr.md.
+  atlas_references:
+  - atlas/000-ATLAS-DAG
+  - atlas/ANA-020-FIN-OBS-CALC
+  - atlas/ANA-300-TFQM
+  prerequisite_claims:
+  - TS-ACQ-12
+  - TS-ACQ-14
+  depends_on_steps:
+  - TS-NEXT-012
+  - TS-NEXT-013
+  stride_k: 1
+  supplied_terms:
+  - finite_gpt_cones
+  - local_tomography_option
+  forcing_demand: Replace any linear-tower diagram with an exact Hasse diagram over tested demands (CHSH>2, Sorkin
+    I_3, local tomography, Y x Y, phase composition).
+  principal_research_question: Is local tomography + real-L2 failure sufficient to single out C-QM among finite
+    GPTs, or do incomparable exotic GPT branches survive?
+  expected_information_gain: Prevents premature claims that quantum signatures force complex Hilbert space.
+  reuse_results:
+  - TS-ACQ-12
+  - REF-12
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - A_tower
+  - A_ctrl_C
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Real Q^4 achieves CHSH = 14/5 and Boxworld achieves CHSH = 4, breaking any linear hierarchy.
+  competing_approaches:
+  - GPT effect-cone comparison
+  - Real-vs-complex tomography count (9 vs 10 on 2-rebit)
+  evidence_required: Exact finite Hasse diagram + counterexample pair for every non-implication edge.
+  admissible_lifts:
+  - Add named compositional demand (e.g., local tomography or purification)
+  success_criterion: Verified partial order with concrete witnesses for every incomparability pair.
+  failure_criterion: Drawing a single linear chain L1 -> R-L2 -> C-L2.
+  basin_exit: Isolate the exact pair (Boxworld, R-L2) and compare on entanglement swapping / purification.
+  continuation: Connects directly to finite quantum structures in Block 4.
+  verification_scope: exact rational witness matrix
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  - experiments/sg0/walks/two_ships_walks/two_ship_qmgr.md
+  woland_seats:
+  - Begemot
+  - Polina
+  - Levy Matvei
+  debt_types:
+  - D
+  - F
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-014: Branching capability partial order: Epistemic L1, Boxworld, R-L2, C-L2 — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-015
+  step_number: 15
+  block: 3
+  title: 'Block 3 milestone: verify forced quantum capability nucleus'
+  parent_demand: 'PD-B3: Six-axis audit of what Block 3 actually forced vs assumed.'
+  current_frontier: Block 3 deliverables TS-NEXT-011..014 complete.
+  atlas_references:
+  - atlas/ANA-300-TFQM
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - TS-ACQ-12
+  - TFQ-0006
+  depends_on_steps:
+  - TS-NEXT-011
+  - TS-NEXT-012
+  - TS-NEXT-013
+  - TS-NEXT-014
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_3_receipts
+  forcing_demand: Stress-test whether interference, phase, and Bell bounds require Hilbert space as a container
+    or only as one faithful representation.
+  principal_research_question: What is the smallest defensible set of forced non-L1 capabilities surviving Block
+    3 adversarial review?
+  expected_information_gain: Fixes the quantum capability baseline before cross-program composition.
+  reuse_results:
+  - TS-ACQ-12
+  proposed_operads:
+  - JORDAN-LIE-LIFT
+  relevant_antibodies:
+  - A_tower
+  - AB-CLASSICAL-OVERREACH
+  - A_ctrl_C
+  expected_obstruction: Overstating conditional TFQ-0006 lifts as unconditional derivations.
+  competing_approaches:
+  - Six-axis audit
+  - Countermodel check against Boxworld and R-L2
+  evidence_required: Scored milestone report separating forced capabilities from presentation choices.
+  admissible_lifts:
+  - Carry only forced capabilities + explicit priced assumptions into Block 4
+  success_criterion: Clean handoff table with zero unpriced Hilbert-space imports.
+  failure_criterion: Smuggling complex amplitudes or Born rule without a priced term.
+  basin_exit: Escalate to Polina gauge-break if Block 3 repeats standard textbook QM without obstruction witnesses.
+  continuation: Opens Block 4 (TFQM, MUB6, Majorana, FSP, QM computation).
+  verification_scope: cross-examination audit
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Margarita
+  debt_types:
+  - B
+  - E
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-015: Block 3 milestone: verify forced quantum capability nucleus — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-016
+  step_number: 16
+  block: 4
+  title: 'Compare obstruction shapes: TFQM vs Majorana GF(2) residuals'
+  parent_demand: 'PD-B4: Test whether TFQM cochain repair and Majorana GF(2) residuals share an exact obstruction
+    morphism, not mere analogy.'
+  current_frontier: Independent ledgers in ANA-300-TFQM and ANA-311-MAJORANA.
+  atlas_references:
+  - atlas/ANA-300-TFQM
+  - atlas/ANA-311-MAJORANA
+  prerequisite_claims:
+  - TFQM-05
+  - MAJ-C2
+  - MAJ-C3
+  - MAJ-C9
+  depends_on_steps:
+  - TS-NEXT-015
+  stride_k: 2
+  supplied_terms:
+  - declared_cochain_complex
+  - gf2_vs_q_coefficients
+  forcing_demand: Exhibit an explicit functor/map (or prove non-existence) between TFQM's 3-way partition and Majorana's
+    GF(2) `image / closed non-image / open` partition.
+  principal_research_question: Do TFQM and Majorana share the same underlying cohomological obstruction shape modulo
+    coefficient ring (Q/R vs GF(2)), or do Pfaffian signs introduce a genuinely new obstruction?
+  expected_information_gain: Tests whether finite quantum subprograms share one obstruction calculus.
+  reuse_results:
+  - MAJ-C2
+  - TFQM-05
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: 2-torsion / sign-cancellation effects vanishing or exploding when changing ring from Q to
+    GF(2).
+  competing_approaches:
+  - Exact ring-change cochain map
+  - Finite Pfaffian sign counterexample
+  evidence_required: Explicit map + one exact finite test case where Q and GF(2) partitions agree and one where
+    they diverge.
+  admissible_lifts:
+  - Ring-change lift tracking sign/torsion explicitly
+  success_criterion: Exact verdict (isomorphic shape / partial quotient / distinct obstruction) backed by finite
+    witness.
+  failure_criterion: Verbal analogy claiming both use 'residuals' without exhibiting a map.
+  basin_exit: Test directly on n=4 Majorana modes with explicit parity cochain.
+  continuation: Feeds into MUB6 and FSP shape comparisons (TS-NEXT-017, 018).
+  verification_scope: exact finite matrix/GF(2) check
+  source_packet:
+  - atlas/ANA-311-MAJORANA/paper_claim_ledger.md
+  - atlas/ANA-300-TFQM/paper_claim_ledger.md
+  woland_seats:
+  - Begemot
+  - Jeremy
+  - Koroviev
+  debt_types:
+  - A
+  - F
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-016: Compare obstruction shapes: TFQM vs Majorana GF(2) residuals — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: compose
+    blind: false
+- id: TS-NEXT-017
+  step_number: 17
+  block: 4
+  title: Connect MUB6 non-existence obstruction to compositional incompatibility
+  parent_demand: 'PD-B4: Test whether MUB(6) obstruction arises from the same compositional incompatibility as Two
+    Ships clocks/POVM.'
+  current_frontier: ANA-310-MUB6 conditional N(6)=3; REF-05 closed clock threshold gcd(d,6)=1.
+  atlas_references:
+  - atlas/ANA-310-MUB6
+  - atlas/ANA-000-ALEPH
+  - atlas/ANA-009-PRIME-ALGOS
+  prerequisite_claims:
+  - TS-ACQ-03
+  - TS-ACQ-12
+  - R6
+  depends_on_steps:
+  - TS-NEXT-015
+  - TS-NEXT-016
+  stride_k: 2
+  supplied_terms:
+  - dim_6_finite_frame
+  - exponent_2_unit_group_check
+  forcing_demand: Compare the ring-theoretic clock POVM obstruction at d=6 (`gcd(6,6)=6 != 1`) against the MUB(6)
+    complex Hadamard obstruction (`N(6)=3` conditional).
+  principal_research_question: Is the MUB(6) barrier an accidental coincidence at d=6 with cyclic-clock failure,
+    or is there an exact structural link between `(Z/6Z)*` and mutually unbiased frames in C^6?
+  expected_information_gain: Prevents analogical contamination between number theory and MUB geometry.
+  reuse_results:
+  - TS-ACQ-02
+  - R6
+  proposed_operads:
+  - Fam_EP
+  relevant_antibodies:
+  - A_oracle
+  - AB-FINITE-UNIVERSALITY
+  expected_obstruction: Spurious numerology conflating d=6 ring arithmetic with C^6 unitary geometry (REF-05 fence).
+  competing_approaches:
+  - Exact character-table comparison
+  - Disjointness counterexample at d=8 or d=12
+  evidence_required: Side-by-side comparison + exact test at d=4, 6, 8, 9, 10, 12 distinguishing the two obstructions.
+  admissible_lifts:
+  - Keep distinct unless an exact shared functor is exhibited
+  success_criterion: Explicit proof/witness establishing either an exact link or sharp separation (preventing false
+    analogy).
+  failure_criterion: Hand-waving '6 = 2*3' without a verified map between the two structures.
+  basin_exit: Evaluate both obstructions at d=10 (where ANA-310-MUB6 also has results) and d=8.
+  continuation: Clarifies what d=6 teaches ANA-302-QM-COMPUTATION (`QC-ROOT-01`).
+  verification_scope: exact finite algebraic check
+  source_packet:
+  - atlas/ANA-310-MUB6/README.md
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  woland_seats:
+  - Polina
+  - Koroviev
+  - Jeremy
+  debt_types:
+  - B
+  - F
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-017: Connect MUB6 non-existence obstruction to compositional incompatibility — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-018
+  step_number: 18
+  block: 4
+  title: Fermion sign problem (FSP) vs L1-to-L2 phase obstruction
+  parent_demand: 'PD-B4: Test whether FSP sign cancellation matches the exact dual-gap structure of TFQM and OneConstant.'
+  current_frontier: MSP-21 (Meron-to-cochain map) and FSP-SWITCHING-NORMAL-FORM open.
+  atlas_references:
+  - atlas/ANA-320-FSP
+  - atlas/ANA-300-TFQM
+  prerequisite_claims:
+  - MSP-01
+  - MSP-21
+  - NF-003
+  - GIN-C6
+  - TS-ACQ-12
+  depends_on_steps:
+  - TS-NEXT-011
+  - TS-NEXT-016
+  stride_k: 2
+  supplied_terms:
+  - finite_fermion_lattice
+  - primal_dual_l1_solver
+  forcing_demand: Map a minimal Hubbard/Meron sign-cancellation instance into the Two Ships weighted-L1 primal-dual
+    framework (`NF-003` vs `Phi_1/Gamma_2/Xi`).
+  principal_research_question: Is the fermion sign problem a computational-complexity face of the same L1-to-L2
+    obstruction (non-positive weights), or does it involve an independent hardness barrier?
+  expected_information_gain: Directly links ANA-320-FSP to the core obstruction calculus.
+  reuse_results:
+  - NF-003
+  - GIN-C6
+  - TFQM-09
+  proposed_operads:
+  - Resp_dress
+  relevant_antibodies:
+  - AB-CLASSICAL-OVERREACH
+  - AB-RESOURCE-NECESSITY
+  expected_obstruction: Conflating algebraic sign negativity with NP-hardness of computing the partition function.
+  competing_approaches:
+  - Meron-to-cochain map (MSP-21)
+  - Banach quotient sign cancellation (GIN-C6)
+  evidence_required: Explicit small-lattice mapping + exact dual gap check distinguishing positivity loss from sampling
+    cost.
+  admissible_lifts:
+  - Separate algebraic sign obstruction from computational sampling complexity
+  success_criterion: Concrete map on a tiny lattice showing exact relationship (or separation) between FSP gap and
+    L1-to-L2 gap.
+  failure_criterion: Asserting FSP = L1-to-L2 solely because both contain minus signs.
+  basin_exit: Inspect whether basis rotation cures the sign on the tiny lattice while leaving L1-to-L2 intact.
+  continuation: Feeds into quantum-computation limit analysis (TS-NEXT-019).
+  verification_scope: exact rational small-lattice check
+  source_packet:
+  - atlas/ANA-320-FSP/paper_claim_ledger.md
+  - atlas/ANA-010-NORMAL-FORMS/paper_claim_ledger.md
+  woland_seats:
+  - Jeremy
+  - Begemot
+  - Polina
+  debt_types:
+  - A
+  - D
+  - I
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-018: Fermion sign problem (FSP) vs L1-to-L2 phase obstruction — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-019
+  step_number: 19
+  block: 4
+  title: Quantum computation limits under composition (ANA-302-QM-COMPUTATION)
+  parent_demand: 'PD-B4: Check open/refused obligations in ANA-302 (`QC-ROOT-01`, `QC-H1-03-slots`) against Two
+    Ships fan-in/depth/phase bounds.'
+  current_frontier: QC-ROOT-01 refused; 3 M-R6 slots open in ANA-302-QM-COMPUTATION.
+  atlas_references:
+  - atlas/ANA-302-QM-COMPUTATION
+  - atlas/ANA-310-MUB6
+  - atlas/ANA-311-MAJORANA
+  prerequisite_claims:
+  - TS-ACQ-07
+  - TS-ACQ-08
+  - QC-ROOT-01
+  depends_on_steps:
+  - TS-NEXT-017
+  - TS-NEXT-018
+  stride_k: 2
+  supplied_terms:
+  - declared_gate_set
+  - bounded_fan_in_or_depth
+  forcing_demand: Apply Two Ships' fan-in/depth/ancilla tradeoff and controlled-phase conjugation test (`XZ.X` vs
+    `ZX.X`) to finite quantum-circuit composition.
+  principal_research_question: Which compositional distinctions become unavoidable in finite quantum computation
+    (beyond single-system incompatibility), and do they resolve or sharpen the open slots in `ANA-302`?
+  expected_information_gain: Connects Two Ships resource tradeoffs directly to quantum computation.
+  reuse_results:
+  - TS-ACQ-07
+  - TS-ACQ-08
+  - QC-ROOT-01
+  proposed_operads:
+  - DynProp
+  - TraceCont
+  relevant_antibodies:
+  - AB-RESOURCE-NECESSITY
+  - A_ctrl_C
+  expected_obstruction: Re-proposing the refused `3` in `QC-ROOT-01` without derivation.
+  competing_approaches:
+  - Resource-preserving circuit translation
+  - Controlled-composite sign detection
+  evidence_required: Exact table mapping `QC-ROOT-01` and `QC-H1-03-slots` onto verified/unverified compositional
+    witnesses.
+  admissible_lifts:
+  - Keep refused slots explicitly OPEN unless a derivation witness closes them
+  success_criterion: Every cited ANA-302 slot cleanly separated into derived, open, or refused with finite witness.
+  failure_criterion: Claiming MUB sub-check value `3` is derived without proof.
+  basin_exit: Audit strictly what single-qubit vs controlled-composite gates separate.
+  continuation: Sets up the Block 4 milestone audit and bridges toward Block 9 (Mark-to-Computation).
+  verification_scope: exact finite gate-composition check
+  source_packet:
+  - atlas/ANA-302-QM-COMPUTATION/paper_claim_ledger.md
+  - experiments/sg0/walks/two_ships_walks/convergence_check.py
+  woland_seats:
+  - Aphranius
+  - Koroviev
+  - Jeremy
+  debt_types:
+  - A
+  - B
+  - I
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-019: Quantum computation limits under composition (ANA-302-QM-COMPUTATION) — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: compose
+    blind: false
+- id: TS-NEXT-020
+  step_number: 20
+  block: 4
+  title: 'Block 4 milestone: unified vs distinct finite quantum obstructions'
+  parent_demand: 'PD-B4: Six-axis audit deciding which cross-program links in Block 4 are exact morphisms vs rejected
+    analogies.'
+  current_frontier: Block 4 steps TS-NEXT-016..019 complete.
+  atlas_references:
+  - atlas/ANA-300-TFQM
+  - atlas/ANA-310-MUB6
+  - atlas/ANA-311-MAJORANA
+  - atlas/ANA-320-FSP
+  - atlas/ANA-302-QM-COMPUTATION
+  prerequisite_claims:
+  - TS-ACQ-12
+  - MAJ-C2
+  - NF-003
+  depends_on_steps:
+  - TS-NEXT-016
+  - TS-NEXT-017
+  - TS-NEXT-018
+  - TS-NEXT-019
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_4_receipts
+  forcing_demand: Score each Block 4 connection as EXACT_MORPHISM, PARTIAL_QUOTIENT, or DISTINCT_OBSTRUCTION and
+    retire any analogy that failed verification.
+  principal_research_question: How many distinct obstruction shapes exist across TFQM, MUB6, Majorana, FSP, and
+    QM computation?
+  expected_information_gain: Ensures Block 10 compresses only real mathematical equivalences.
+  reuse_results:
+  - TS-ACQ-12
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Inflating partial similarity into false unification.
+  competing_approaches:
+  - Six-axis audit
+  - Counterexample check against ring-change divergences
+  evidence_required: Summary matrix of exact morphisms vs sharp separations across the 5 programs.
+  admissible_lifts:
+  - Admit only verified morphisms to Block 10 convergence nucleus
+  success_criterion: Explicit count and witness-backed classification of distinct obstruction shapes.
+  failure_criterion: Collapsing all 5 programs into one slogan without witnesses.
+  basin_exit: If two consecutive steps argued by analogy only, mark them DISTINCT_OBSTRUCTION and move on.
+  continuation: Closes the quantum-composition arc; pivots to relational geometry in Block 5.
+  verification_scope: cross-examination rubric + matrix check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Levy Matvei
+  debt_types:
+  - B
+  - F
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-020: Block 4 milestone: unified vs distinct finite quantum obstructions — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-021
+  step_number: 21
+  block: 5
+  title: Relative duration and event correspondence without ambient time
+  parent_demand: 'PD-B5: Return to local clock records and ask what weakest structure supports relative duration.'
+  current_frontier: TS-V-05 proved; REF-11 refuted U_tick^n as relational.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  prerequisite_claims:
+  - TS-ACQ-07
+  - TS-ACQ-25
+  - TS-V-05
+  depends_on_steps:
+  - TS-NEXT-002
+  - TS-NEXT-005
+  stride_k: 2
+  supplied_terms:
+  - local_clock_tick_sequences
+  - witnessed_handover_events
+  forcing_demand: Replace synchronous global step index n with asynchronous local event posets and price every added
+    event-correspondence rule.
+  principal_research_question: What is the weakest relation between two ships' tick records that yields a non-trivial
+    cochain period `-(k-1)^2 j` (TS-V-05) without assuming universal time?
+  expected_information_gain: Grounds Block 5 geometry strictly in local records.
+  reuse_results:
+  - TS-ACQ-07
+  - TS-V-05
+  proposed_operads:
+  - TraceCont
+  relevant_antibodies:
+  - AB-GLOBAL-TICK
+  - AB-CARRIER-PRIVILEGE
+  expected_obstruction: Sneaking global iteration `U_tick^n` back in as a disguised universal clock (REF-11).
+  competing_approaches:
+  - 4-event asynchronous poset
+  - Recomputed TS-V-05 cochain period
+  evidence_required: Exact rational recomputation of TS-V-05 on an asynchronous event poset with global-tick negative
+    control.
+  admissible_lifts:
+  - Explicit pairwise handover correspondence map (no global slice)
+  success_criterion: Exact period reproduced purely from local counts and pairwise events; no global index used.
+  failure_criterion: Reintroducing a synchronous step counter n.
+  basin_exit: Break synchronicity by inserting an unshared local tick on ship A only.
+  continuation: Feeds event correspondence into transport/holonomy (TS-NEXT-022).
+  verification_scope: exact rational cochain-period check
+  source_packet:
+  - atlas/ANA-200-SR-GR/paper_claim_ledger.md
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  woland_seats:
+  - Begemot
+  - Jeremy
+  - Koroviev
+  debt_types:
+  - B
+  - E
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-021: Relative duration and event correspondence without ambient time — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-022
+  step_number: 22
+  block: 5
+  title: Observational trace equivalence vs Mazurkiewicz commutation
+  parent_demand: 'PD-B5: Characterize ordered composition when observational equivalence is strictly weaker than
+    operator commutation.'
+  current_frontier: convergence_check.py checks XZ != ZX yet identical conjugation.
+  atlas_references:
+  - atlas/ANA-010-NORMAL-FORMS
+  - atlas/ANA-200-SR-GR
+  prerequisite_claims:
+  - TS-ACQ-07
+  depends_on_steps:
+  - TS-NEXT-021
+  stride_k: 1
+  supplied_terms:
+  - finite_event_alphabet
+  - declared_readout_class
+  forcing_demand: Construct the minimal observational trace quotient for `XZ` vs `ZX` (identical on single-qubit
+    observables, separated by controlled composite `XZ.X` vs `ZX.X`).
+  principal_research_question: When does ordered comparison genuinely force non-trivial transport / path dependence
+    rather than only reflecting an unreduced trace presentation?
+  expected_information_gain: Sharpens the bridge from ordered events to geometric transport.
+  reuse_results:
+  - TS-ACQ-07
+  - convergence_check.py
+  proposed_operads:
+  - TraceCont
+  - OpComp
+  relevant_antibodies:
+  - AB-GLOBAL-TICK
+  - AB-RESOURCE-NECESSITY
+  expected_obstruction: 'Claiming Mazurkiewicz traces are strictly minimal (refuted #L4401-L4410).'
+  competing_approaches:
+  - Mazurkiewicz trace monoid
+  - Readout-indexed observational congruence
+  evidence_required: Exact check comparing trace-monoid quotient size vs observational quotient size on 2 gate sets.
+  admissible_lifts:
+  - Upgrade from passive single-system readouts to controlled-composite readouts
+  success_criterion: Exact separation between commuting-equivalence and observational-equivalence quotients.
+  failure_criterion: Equating operator noncommutativity directly with observable path dependence.
+  basin_exit: Check single-system conjugation table directly (`convergence_check.py#L194-L202`).
+  continuation: Sets the exact transport criterion for TS-NEXT-023.
+  verification_scope: exact finite algebraic check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/convergence_check.py
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  woland_seats:
+  - Polina
+  - Begemot
+  - Yaroslava
+  debt_types:
+  - B
+  - F
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-022: Observational trace equivalence vs Mazurkiewicz commutation — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: compose
+    blind: false
+- id: TS-NEXT-023
+  step_number: 23
+  block: 5
+  title: 'Holonomy vs curvature: price adjustable flat transport (OP-10)'
+  parent_demand: 'PD-B5: Separate non-trivial loop holonomy from intrinsic curvature and price flat transport rivals.'
+  current_frontier: OP-10 closed only against fixed flat and flat+drift, not adjustable flat transport.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  prerequisite_claims:
+  - TS-ACQ-03
+  - TS-ACQ-04
+  - OP-10
+  - P18
+  depends_on_steps:
+  - TS-NEXT-021
+  - TS-NEXT-022
+  stride_k: 2
+  supplied_terms:
+  - one_loop_joint_record
+  - declared_transport_class
+  forcing_demand: Test Thomas–Wigner rational boost loop (`cos=77/85, sin=36/85`) and OP-10 `(Rot90, pi/4)` against
+    adjustable flat transport inside one common comparison class.
+  principal_research_question: What additional demand beyond a single closed loop `(K_ab, Delta phi)` is necessary
+    to distinguish intrinsic curvature from adjustable flat transport or flat+drift?
+  expected_information_gain: Closes the main caveat left open by OP-10.
+  reuse_results:
+  - OP-10
+  - convergence_check.py
+  proposed_operads:
+  - Fam_EP
+  - Resp_dress
+  relevant_antibodies:
+  - A_PL
+  - AB-DELAY-SPACE
+  - AB-CARRIER-PRIVILEGE
+  expected_obstruction: Conflating loop holonomy with spacetime curvature (forbidden by two_ships_walks_ii fence).
+  competing_approaches:
+  - OP-10 discrete kinematic loop
+  - Adjustable flat connection rival
+  - Multi-loop Bianchi consistency
+  evidence_required: Exact rational comparison showing single-loop match vs multi-loop / geodesic-deviation separation.
+  admissible_lifts:
+  - Add a second non-homotopic loop or multi-observer comparison family
+  success_criterion: Exact witness where adjustable flat transport fails multi-loop demand (or honest proof it still
+    matches).
+  failure_criterion: Claiming holonomy = curvature from a single loop.
+  basin_exit: Use `convergence_check.py` rational boost matrices directly without floats.
+  continuation: Connects directly to Lorentzian signature discrimination (TS-NEXT-024).
+  verification_scope: exact rational matrix-loop check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/convergence_check.py
+  - atlas/ANA-200-SR-GR/paper_claim_ledger.md
+  woland_seats:
+  - Koroviev
+  - Jeremy
+  - Begemot
+  debt_types:
+  - A
+  - B
+  - E
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-023: Holonomy vs curvature: price adjustable flat transport (OP-10) — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: false
+- id: TS-NEXT-024
+  step_number: 24
+  block: 5
+  title: Lorentzian discrimination and dynamical propagation vs internal memory
+  parent_demand: 'PD-B5: Separate Lorentzian causal delay from internal memory and test Killing-form signature.'
+  current_frontier: REF-06 refuted delay=>space; convergence_check.py checks diag(-1,1,1).
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-670-MARK-TO-COMPUTATION
+  prerequisite_claims:
+  - TS-ACQ-08
+  - TS-ACQ-12
+  - BB-C16
+  depends_on_steps:
+  - TS-NEXT-023
+  stride_k: 2
+  supplied_terms:
+  - finite_response_brackets
+  - abort_intercept_protocol_option
+  forcing_demand: Combine `convergence_check.py`'s 2+1 Lorentz Killing form `diag(-1,1,1)` and finite-matrix sign
+    obstruction `tr(x{k,{k,x}}) < 0` with the 6D internal-memory vs 32D propagation nonidentifiability.
+  principal_research_question: What operational demand simultaneously forces indefinite (Lorentzian) signature AND
+    separates spatial propagation from a 6D internal-memory rival?
+  expected_information_gain: Links Lorentzian signature directly to operational interventions.
+  reuse_results:
+  - TS-ACQ-08
+  - convergence_check.py
+  proposed_operads:
+  - DynProp
+  - Caus_cons
+  relevant_antibodies:
+  - AB-DELAY-SPACE
+  - AB-RESOURCE-NECESSITY
+  expected_obstruction: Assuming delay alone implies spatial mediator register M (REF-06).
+  competing_approaches:
+  - 6D internal-memory model
+  - 32D dynamical-propagation model
+  - Abort/intercept intervention
+  evidence_required: Exact rational proof/check of Killing signature + abort/intercept separation between 6D and
+    32D models.
+  admissible_lifts:
+  - Admit abort/intercept intervention term priced in Terms
+  success_criterion: Exact separation table showing which interventions break 6D-vs-32D equivalence and why finite
+    matrices block boosts.
+  failure_criterion: Inferring metric space from propagation delay without an intercept test.
+  basin_exit: Compare fan-in/depth/ancilla cost of emulating the abort test in both models.
+  continuation: Feeds Lorentzian/non-geometric rivals directly into Block 5 audit and Block 6.
+  verification_scope: exact rational matrix/signature check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/convergence_check.py
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  woland_seats:
+  - Jeremy
+  - Polina
+  - Koroviev
+  debt_types:
+  - B
+  - D
+  - F
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-024: Lorentzian discrimination and dynamical propagation vs internal memory — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-025
+  step_number: 25
+  block: 5
+  title: 'Block 5 milestone: retain flat and nongeometric rivals explicitly'
+  parent_demand: 'PD-B5: Six-axis audit checking whether any step silently imported a continuum manifold or privileged
+    metric.'
+  current_frontier: Block 5 deliverables TS-NEXT-021..024 complete.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - TS-ACQ-04
+  - TS-ACQ-08
+  - TS-V-10
+  depends_on_steps:
+  - TS-NEXT-021
+  - TS-NEXT-022
+  - TS-NEXT-023
+  - TS-NEXT-024
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_5_receipts
+  forcing_demand: Compile the surviving nongeometric, flat-space, and internal-memory rivals that still match Block
+    5's clock and transport demands.
+  principal_research_question: What exact geometric distinctions are forced by Block 5 alone, and which flat/nongeometric
+    presentations remain viable rivals entering Block 6?
+  expected_information_gain: Keeps Block 6 honest against TS-V-10 (flat realization exists).
+  reuse_results:
+  - TS-V-10
+  - TS-ACQ-04
+  proposed_operads:
+  - Fam_EP
+  - DynProp
+  relevant_antibodies:
+  - AB-CARRIER-PRIVILEGE
+  - AB-DELAY-SPACE
+  - AB-GLOBAL-TICK
+  expected_obstruction: Prematurely declaring spacetime metric emergence (`BB-C16` remains open).
+  competing_approaches:
+  - Six-axis audit
+  - Rival-retention checklist
+  evidence_required: Milestone matrix listing forced geometric invariants alongside every surviving flat/nongeometric
+    rival.
+  admissible_lifts:
+  - Carry surviving rivals into Block 6 joint-demand test
+  success_criterion: Every surviving rival explicitly named and carried forward to TS-NEXT-029/030.
+  failure_criterion: Dropping flat/internal-memory rivals without a separating witness.
+  basin_exit: Escalate to Polina if two steps refined geometry without testing against a rival.
+  continuation: Opens Block 6 (the genuinely joint quantum-relativistic obstruction).
+  verification_scope: cross-examination audit
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Margarita
+  debt_types:
+  - B
+  - E
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-025: Block 5 milestone: retain flat and nongeometric rivals explicitly — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-026
+  step_number: 26
+  block: 6
+  title: Action Bridge & Schwinger-Keldysh 4-cycle obstruction C_square
+  parent_demand: 'PD-B6: Recover and sharpen the linearized joint action-phase demand without double-counting or
+    ghost artefacts.'
+  current_frontier: 'two_ship_qmgr.md#L5120-L5421, #L6535-L6545; TS-C-08..10.'
+  atlas_references:
+  - atlas/ANA-301-QM-FROM-CLASSICAL-ACTION
+  - atlas/ANA-200-SR-GR
+  prerequisite_claims:
+  - TS-ACQ-09
+  - TS-ACQ-11
+  - CAW-06
+  - CAW-12
+  - TS-C-08
+  - TS-C-09
+  depends_on_steps:
+  - TS-NEXT-015
+  - TS-NEXT-025
+  stride_k: 2
+  supplied_terms:
+  - linearized_action_bridge
+  - conserved_apparatus_stress_energy
+  - schwinger_keldysh_ctp
+  forcing_demand: Check exact Keldysh contour derivatives `d^2 Re Psi_SK / (dJ_{Delta,B} dJ_{c,A})` for the 4-history
+    Delta S and verify all three antibodies (A_DC, A_ghost, A_1way) plus the battery control (TS-C-10).
+  principal_research_question: What minimal joint observable in the linearized Action Bridge requires two-way reciprocity
+    (`Phi_{A->B} != 0` and `Phi_{B->A} != 0`) while surviving the battery control (`chi = 0`)?
+  expected_information_gain: Anchors Block 6 in a verified joint calculation rather than juxtaposition.
+  reuse_results:
+  - TS-ACQ-11
+  - TS-C-10
+  proposed_operads:
+  - InfluenceCocycle_4Hist
+  relevant_antibodies:
+  - A_DC
+  - A_ghost
+  - A_1way
+  expected_obstruction: O(G^2) diffeomorphism-invariant branch identification and UV non-renormalizability.
+  competing_approaches:
+  - Schwinger-Keldysh CTP influence functional
+  - No-carrier classical-feedback baseline (TS-C-05/07)
+  - Battery control (TS-C-10)
+  evidence_required: Exact rational/symbolic check of Delta S, on-shell cancellation, apparatus-conservation ghost
+    test, and chi=0 battery control.
+  admissible_lifts:
+  - Explicit branch-identification term for O(G^2) extension
+  success_criterion: All three antibodies fire on mutated inputs; battery control produces zero residual.
+  failure_criterion: Reverting to refuted scalar 'antisymmetric second variation' phrasing.
+  basin_exit: Compute the exact 4-history truth table on a 2-branch linearized source.
+  continuation: Feeds joint action invariant into quartic reconstruction (TS-NEXT-027).
+  verification_scope: exact rational/symbolic check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/two_ship_qmgr.md
+  woland_seats:
+  - Jeremy
+  - Begemot
+  - Koroviev
+  debt_types:
+  - A
+  - C
+  - G
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-026: Action Bridge & Schwinger-Keldysh 4-cycle obstruction C_square — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-027
+  step_number: 27
+  block: 6
+  title: Extract and check quartic associator reconstruction (G(a,b)) in standalone scope
+  parent_demand: 'PD-B6: Close Debt H on TS-ACQ-13 by turning the inline non-central G(a,b) theorem into a clean
+    executable check and Lean extraction spec.'
+  current_frontier: 'Inline Lean prose in two_ship_qmgr.md#L6011-L6128, #L6730-L6785; gravity_check.py 17/17.'
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/ANA-300-TFQM
+  prerequisite_claims:
+  - TS-ACQ-13
+  - TS-ACQ-14
+  depends_on_steps:
+  - TS-NEXT-026
+  stride_k: 2
+  supplied_terms:
+  - unital_commutative_algebra
+  - invertible_2_and_3
+  forcing_demand: Verify the repaired non-central formula `G(A,B) = -lambda(3C^2 + 2A o {C,B} - 2B o {C,A})` on
+    Pauli (X,Y), Heisenberg (q,p), and the sharpened dim (2,3,7) countermodels.
+  principal_research_question: Does quartic reconstruction hold uniformly across dressed gravitating clock observables
+    `O_A(t_1), O_B(t_2)` without dropping non-central terms or requiring subsystem factorization?
+  expected_information_gain: Turns a major prose acquisition into an audit-ready package.
+  reuse_results:
+  - TS-ACQ-13
+  - gravity_check.py
+  proposed_operads:
+  - QUARTIC-RECONSTRUCTION
+  - ASSOCIATIVITY-DETECTOR
+  relevant_antibodies:
+  - NONCENTRAL-GRAM-CORRECTION
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Dropping non-central terms (refuted on Pauli (X,Y), REF-14) or assuming 2,3 invertible silently.
+  competing_approaches:
+  - Non-central polarization identity
+  - Dim (2,3,7) sharpness countermodels
+  evidence_required: Exact Python script spec + verification against `gravity_check.py`'s `-3 lambda kappa^2 (t1-t2)^2`.
+  admissible_lifts:
+  - Extract inline Lean 4 prose snippet into standalone checkable module (future Lean sprint)
+  success_criterion: Exact zero residual on Pauli, Heisenberg, and dressed clocks; all 3 sharpness countermodels
+    (dim 2,3,7) verified.
+  failure_criterion: Claiming G = -3*lambda*{A,B}^2 holds in general.
+  basin_exit: Test strictly on 2x2 Pauli and 3-generator truncated polynomials first.
+  continuation: Feeds into mixed-compatibility Jordan algebra test (TS-NEXT-028).
+  verification_scope: exact rational polynomial check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/gravity_check.py
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Jeremy
+  - The Master
+  - Polina
+  debt_types:
+  - A
+  - H
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-027: Extract and check quartic associator reconstruction (G(a,b)) in standalone scope
+      — exact witness, countermodel, or scoped obstruction receipt.'
+    check_kind: all
+    blind: false
+- id: TS-NEXT-028
+  step_number: 28
+  block: 6
+  title: Resolve mixed compatibility inside Jordan algebras & non-FiniteResponse dressing
+  parent_demand: 'PD-B6: Attack the two open review defects on OneConstant (REF-17 and REF-18).'
+  current_frontier: OneConstant.lean tilt_defect & mixed_check.py 19/19; REF-17 & REF-18 open.
+  atlas_references:
+  - atlas/ANA-300-TFQM
+  - atlas/ANA-200-SR-GR
+  prerequisite_claims:
+  - TS-ACQ-14
+  - TS-ACQ-15
+  - TS-ACQ-16
+  depends_on_steps:
+  - TS-NEXT-026
+  - TS-NEXT-027
+  stride_k: 3
+  supplied_terms:
+  - jordan_identity
+  - no_square_zero
+  - dressed_observable_algebra
+  forcing_demand: Search for a Jordan-preserving `Party` countermodel where two internally consistent pairs carry
+    distinct constants `lambda_1 != lambda_2`, and test whether nonlinear GR dressing obeys any weakened `FiniteResponse`.
+  principal_research_question: Once the Jordan identity is enforced (ruling out `Party.tilt`), does mixed compatibility
+    become forced — and can `x = kappa*exp(p)` be handled via analytic/completion terms instead of `FiniteResponse`?
+  expected_information_gain: Addresses the sharpest open theoretical vulnerability in the OneConstant arc.
+  reuse_results:
+  - OneConstant.lean
+  - mixed_check.py
+  - TS-ACQ-16
+  proposed_operads:
+  - JORDAN-LIE-LIFT
+  relevant_antibodies:
+  - CLASSICAL-RESPONSE-OBSTRUCTION
+  - RESPONSE-SCALE-AMBIGUITY
+  expected_obstruction: Either a Jordan-preserving countermodel exists (breaking `OneConstant` under weak dressing)
+    or proving forced mixed compatibility requires infinite-series closure.
+  competing_approaches:
+  - Subsystem-free `OneConstant.NoComposition`
+  - Bounded finite-dimensional Jordan search
+  - Power-series truncation of exp(p)
+  evidence_required: Exact Python search/countermodel check over Jordan-valid perturbations + explicit verdict on
+    `kappa*exp(p)`.
+  admissible_lifts:
+  - Weaken `FiniteResponse` to topological/nilpotent-graded convergence with priced term
+  success_criterion: Either an explicit Jordan-preserving countermodel OR exact proof fragment closing the tilted-algebra
+    loophole.
+  failure_criterion: Re-citing `Party.tilt` as if it satisfied the Jordan identity.
+  basin_exit: Restrict first to simple Euclidean Jordan algebras of rank 2-3 plus central extensions.
+  continuation: Connects directly to the joint separating-record test (TS-NEXT-029).
+  verification_scope: exact rational Jordan-identity check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/OneConstant.lean
+  - experiments/sg0/walks/two_ships_walks/mixed_check.py
+  woland_seats:
+  - Begemot
+  - Koroviev
+  - Jeremy
+  - Polina
+  debt_types:
+  - A
+  - E
+  - G
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-028: Resolve mixed compatibility inside Jordan algebras & non-FiniteResponse dressing
+      — exact witness, countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: true
+- id: TS-NEXT-029
+  step_number: 29
+  block: 6
+  title: 'Joint separation test: Permitted(flat) union Permitted(circuit) union Permitted(classical)'
+  parent_demand: 'PD-B6: Execute the decisive two_ships_walks_ii separation test (TS-011..015) on the consolidated
+    combined record.'
+  current_frontier: two_ships_walks_ii TS-012 unexecuted; TS-V-10 NOT DERIVED.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-300-TFQM
+  - atlas/ANA-301-QM-FROM-CLASSICAL-ACTION
+  prerequisite_claims:
+  - TS-ACQ-04
+  - TS-ACQ-11
+  - TS-ACQ-15
+  - TS-V-10
+  - TS-C-05
+  - TS-C-07
+  depends_on_steps:
+  - TS-NEXT-003
+  - TS-NEXT-023
+  - TS-NEXT-026
+  - TS-NEXT-028
+  stride_k: 3
+  supplied_terms:
+  - combined_trial_id_record
+  - decidable_permitted_sets
+  - priced_transport_class
+  forcing_demand: Search for a single combined record of clock legs + transported spin + Bell outcomes + dressed
+    `G(O_A, O_B)` invariant falling outside all three permitted sets simultaneously.
+  principal_research_question: Does a genuinely joint demand exist that neither a flat realization, a fixed-background
+    circuit (without oracle cheat), nor a classical-carrier model can reproduce on stated terms?
+  expected_information_gain: The single sharpest experimental question inherited from both historical walks.
+  reuse_results:
+  - TS-ACQ-04
+  - TS-ACQ-11
+  - TS-V-10
+  proposed_operads:
+  - InfluenceCocycle_4Hist
+  - Resp_dress
+  relevant_antibodies:
+  - A_CP
+  - A_oracle
+  - A_1way
+  - AB-CARRIER-PRIVILEGE
+  expected_obstruction: Unrestricted index oracle simulating any finite family (REF-02 / TS-R003), forcing honest
+    `no_separation` on unconstrained terms.
+  competing_approaches:
+  - Decidable finite `Permitted(flat)`, `Permitted(circuit)`, `Permitted(classical)`
+  - Dual separation witness
+  evidence_required: Exact Python membership check on all three permitted sets + explicit transport/retimestamp/reorder
+    invariance tests.
+  admissible_lifts:
+  - Price oracle/circuit gate-locality restriction explicitly as a Term
+  success_criterion: 'Produces one of: minimized `separating_record` outside all 3 sets, proved `no_separation`,
+    or exact sticking term.'
+  failure_criterion: Comparing separate QM and GR calculations without a single joined record.
+  basin_exit: If `Permitted(circuit)` swallows the witness via index oracle, explicitly price gate locality/fan-in
+    and record both verdicts.
+  continuation: Determines the closing verdict for Block 6 (TS-NEXT-030).
+  verification_scope: exact finite permitted-set search
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Jeremy
+  - Koroviev
+  - Begemot
+  - Woland
+  debt_types:
+  - B
+  - C
+  - F
+  - J
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-029: Joint separation test: Permitted(flat) union Permitted(circuit) union Permitted(classical)
+      — exact witness, countermodel, or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-030
+  step_number: 30
+  block: 6
+  title: 'Block 6 milestone: joint QM-GR verdict & Two Ships reconciliation'
+  parent_demand: 'PD-B6: Six-axis audit and explicit comparison of `OneConstant` vs `atlas/ANA-300-TFQM/lean4/OneConstantResponse.lean`.'
+  current_frontier: Block 6 steps TS-NEXT-026..029 complete.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-300-TFQM
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - TS-ACQ-11
+  - TS-ACQ-15
+  - TS-ACQ-16
+  depends_on_steps:
+  - TS-NEXT-026
+  - TS-NEXT-027
+  - TS-NEXT-028
+  - TS-NEXT-029
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_6_receipts
+  forcing_demand: Record an honest trichotomy (`separating_record | no_separation | unresolved`) for the joint demand
+    and flag exact drift between the two Lean files.
+  principal_research_question: Does the joint quantum-relativistic demand force new structure beyond Block 3 + Block
+    5 separately, and where does `OneConstant.lean` diverge from `OneConstantResponse.lean`?
+  expected_information_gain: Closes the reconciliation debt on OneConstant and delivers the honest joint verdict.
+  reuse_results:
+  - TS-ACQ-15
+  - OneConstant.lean
+  proposed_operads:
+  - InfluenceCocycle_4Hist
+  - QUARTIC-RECONSTRUCTION
+  relevant_antibodies:
+  - A_DC
+  - A_ghost
+  - A_1way
+  - CLASSICAL-RESPONSE-OBSTRUCTION
+  expected_obstruction: Conflating algebraic incompatibility in `Party` with an empirical quantum-gravity theorem.
+  competing_approaches:
+  - Six-axis audit
+  - Read-only Lean declaration diff
+  evidence_required: Scored milestone report + declaration diff table between `OneConstant.lean` and `OneConstantResponse.lean`.
+  admissible_lifts:
+  - Advance explicit open obligations (O(G^2), dynamical selection) to Block 7
+  success_criterion: Honest trichotomy verdict backed by TS-NEXT-026..029 receipts; zero overclaiming.
+  failure_criterion: Declaring 'quantum gravity unified' from linearized or subsystem-free algebra.
+  basin_exit: Audit strictly against `TS-V-10` and `REF-02`/`REF-17`/`REF-18`.
+  continuation: Opens Block 7 (continuation, constraint, and dynamical selection).
+  verification_scope: cross-examination audit + declaration diff
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/OneConstant.lean
+  - atlas/ANA-300-TFQM/lean4/OneConstantResponse.lean
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Levy Matvei
+  debt_types:
+  - B
+  - E
+  - H
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-030: Block 6 milestone: joint QM-GR verdict & Two Ships reconciliation — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-031
+  step_number: 31
+  block: 7
+  title: 'Static algebra vs dynamical drift: what forces a Hamiltonian H?'
+  parent_demand: 'PD-B7: Separate recovering the algebra of admissible continuations from selecting the actual continuation.'
+  current_frontier: TS-ACQ-17 proved in prose without standalone Python witness.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-669-CHALMERS
+  prerequisite_claims:
+  - TS-ACQ-17
+  - A-30
+  - TRC-S05
+  depends_on_steps:
+  - TS-NEXT-030
+  stride_k: 1
+  supplied_terms:
+  - static_algebra_invariants
+  - candidate_derivation_L
+  forcing_demand: Extend the `H_1=0` vs `H_2=p^2/2` and 3-level `diag(0,1,g)` underdetermination witnesses to pinpoint
+    minimal witnessed drift data `L in Der(A, o)`.
+  principal_research_question: What exact witnessed rate data uniquely pins down a generator H (modulo time-unit
+    rescaling), and which parts remain unselectable from static algebra alone?
+  expected_information_gain: Sharpens the kinematic-vs-dynamic fence ('grammar cannot choose the sentence').
+  reuse_results:
+  - TS-ACQ-17
+  - OneConstant.lean
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - RESPONSE-SCALE-AMBIGUITY
+  - GENERATOR-IMPORT-AUDIT
+  expected_obstruction: Conflating time-unit rescaling (`sigma_z` vs `2*sigma_z`) with distinct physical dynamics.
+  competing_approaches:
+  - Static algebraic reconstruction
+  - Witnessed derivation L in Der(A, o)
+  - Relational constraint C=0 / modular flow
+  evidence_required: Exact rational/symbolic reconstruction check on 3-level clock ratios + negative control on
+    static invariants.
+  admissible_lifts:
+  - Price witnessed drift rates explicitly as supplied empirical input
+  success_criterion: Exact minimal drift-data specification separating kinematics from dynamics.
+  failure_criterion: Claiming the static algebra determines H without drift observations.
+  basin_exit: Use `no_finite_pair` to avoid the invalid qubit `G = -3*lambda` example.
+  continuation: Connects to universal coupling and ADM closure (TS-NEXT-032).
+  verification_scope: exact finite algebraic check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/OneConstant.lean
+  woland_seats:
+  - Begemot
+  - Koroviev
+  - Jeremy
+  debt_types:
+  - B
+  - C
+  - J
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-031: Static algebra vs dynamical drift: what forces a Hamiltonian H? — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-032
+  step_number: 32
+  block: 7
+  title: Exchange-rank universality & curved ADM constraint closure (C != 0)
+  parent_demand: 'PD-B7: Test how far conservation + closure push toward unique gravitational coupling and dynamics.'
+  current_frontier: self_coupling_check.py 6/6 (flat metric only); one_strength_iff in OneConstant.lean.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-013-CODA
+  prerequisite_claims:
+  - TS-ACQ-18
+  - TS-ACQ-19
+  - A-30
+  - P21
+  - TS-C-12
+  depends_on_steps:
+  - TS-NEXT-031
+  stride_k: 2
+  supplied_terms:
+  - conserved_exchange_matrix
+  - local_quadratic_momentum
+  - C_nonzero
+  forcing_demand: Extend `self_coupling_check.py`'s flat-metric `B = -A/(d-1)` check to a curved-metric perturbation
+    and test whether `one_strength_iff` survives nonlinear backreaction without assuming `R*kappa = 0`.
+  principal_research_question: Beyond linearized flat-metric gravity, where do `rank R = n - 1` and `C != 0` stop
+    forcing universal coupling and ADM-like constraint closure?
+  expected_information_gain: Directly tests the exact assumptions behind classical gravity closure.
+  reuse_results:
+  - TS-ACQ-18
+  - TS-ACQ-19
+  - self_coupling_check.py
+  proposed_operads:
+  - Caus_cons
+  relevant_antibodies:
+  - MINIMALITY-REQUIRES-PROOF
+  - GENERATOR-IMPORT-AUDIT
+  expected_obstruction: Ultralocal `C = 0` escape (REF-20) or disconnected exchange graph `rank R < n-1` (REF-19).
+  competing_approaches:
+  - Exact curved-metric perturbation check
+  - Nonlinear exchange counterexample
+  - Discrete Regge Bianchi P21 comparison
+  evidence_required: Exact rational/symbolic test extending flat-metric closure + explicit nonlinear counterexample
+    or proof.
+  admissible_lifts:
+  - Explicitly price `C != 0` and `R*kappa = 0` (or replace with nonlinear invariant)
+  success_criterion: Verified curved-metric closure check (or exact discrepancy) + explicit rank-loss boundary.
+  failure_criterion: Omitting `C != 0` or rediscovering standard GR/Hojman-Kuchar-Teitelboim as novel.
+  basin_exit: Start directly from `self_coupling_check.py` 3-site lattice and add metric perturbation.
+  continuation: Sets the classical closure baseline before quantum constraint transport (TS-NEXT-033).
+  verification_scope: exact rational/symbolic perturbation check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/self_coupling_check.py
+  - experiments/sg0/walks/two_ships_walks/two_ship_qmgr_2.md
+  woland_seats:
+  - Jeremy
+  - Begemot
+  - Polina
+  debt_types:
+  - A
+  - E
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-032: Exchange-rank universality & curved ADM constraint closure (C != 0) — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: all
+    blind: false
+- id: TS-NEXT-033
+  step_number: 33
+  block: 7
+  title: Execute Lemma 2.2 handoff (off-diagonal half-density transport) & scope Lemma 2.3
+  parent_demand: 'PD-B7: Link the untouched newer origin/main prompt `two_ships_walks_iv/prompt.md` into the constraint-presentation
+    arc.'
+  current_frontier: two_ships_walks_iv/prompt.md (PROMPT ONLY, untouched); presentation_check.py 10/10.
+  atlas_references:
+  - atlas/ANA-013-CODA
+  - atlas/ANA-021-PROJ-OBS
+  prerequisite_claims:
+  - TS-ACQ-20
+  - TS-ACQ-21
+  - TS-ACQ-22
+  - TS-ACQ-26
+  depends_on_steps:
+  - TS-NEXT-032
+  stride_k: 2
+  supplied_terms:
+  - local_chart
+  - smooth_GL_m_R_frame_change
+  - momentum_linear
+  forcing_demand: Verify the exact derivative-of-Lambda cancellation for arbitrary off-diagonal `Lambda(q)` (both
+    `det > 0` and `det < 0`) with mutation controls, and sharply scope where Lemma 2.3 (`Lambda(q,p)`) breaks.
+  principal_research_question: How does quotient-free local half-density transport (`|det Lambda|^{-1/2}`) extend
+    from diagonal rescalings to general `GL(m,R)` frame changes — and what specific obstruction blocks phase-space
+    `Lambda(q,p)`?
+  expected_information_gain: 'Closes the PR #1990 R-13 gap without duplicating or modifying two_ships_walks_iv/.'
+  reuse_results:
+  - TS-ACQ-22
+  - TS-ACQ-26
+  - presentation_check.py
+  proposed_operads:
+  - Resp_dress
+  relevant_antibodies:
+  - A_PL
+  - GENERATOR-IMPORT-AUDIT
+  expected_obstruction: Non-real `(det Lambda)^{-1/2}` when `det Lambda < 0`; undefined `det Lambda` for noncommuting
+    `Lambda(q,p)`.
+  competing_approaches:
+  - Ferraro-Henneaux-Puchin (1993) quotient-based law
+  - Quotient-free direct local proof (two_ships_walks_iv/prompt.md)
+  evidence_required: Design specification & symbolic check plan matching the two mutations in `two_ships_walks_iv/prompt.md`
+    (no edit to `two_ships_walks_iv/`).
+  admissible_lifts:
+  - Restrict Lemma 2.2 to local chart + `Lambda(q)`; keep Lemma 2.3 as separate star-product obligation
+  success_criterion: All derivative-of-`Lambda` terms explicitly displayed, both mutations caught, FHP 1993 attribution
+    preserved.
+  failure_criterion: Claiming Hajicek-Kuchar attribution or claiming Lemma 2.3 from Lemma 2.2.
+  basin_exit: Test concrete 2x2 `[[1+xy, x], [0, 1+x^2]]` and transposition matrix (`det = -1`).
+  continuation: Feeds presentation-transport status into removable vs intrinsic anomaly analysis (TS-NEXT-034).
+  verification_scope: exact symbolic identity + 2 mutation controls
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/prompt.md
+  - experiments/sg0/walks/two_ships_walks/presentation_check.py
+  woland_seats:
+  - The Master
+  - Jeremy
+  - Koroviev
+  debt_types:
+  - A
+  - F
+  - H
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-033: Execute Lemma 2.2 handoff (off-diagonal half-density transport) & scope Lemma 2.3
+      — exact witness, countermodel, or scoped obstruction receipt.'
+    check_kind: compose
+    blind: false
+- id: TS-NEXT-034
+  step_number: 34
+  block: 7
+  title: Removable trace defects vs intrinsic anomalies in nonlinear/infinite constraints
+  parent_demand: 'PD-B7: Separate repairable `hbar`-torsion from unremovable anomalies (1D Virasoro D=26 vs 3D gravity).'
+  current_frontier: presentation_check.py Virasoro 2/2; self_coupling_check.py quartic control.
+  atlas_references:
+  - atlas/000-APEIRON
+  - atlas/ANA-013-CODA
+  prerequisite_claims:
+  - TS-ACQ-20
+  - TS-ACQ-21
+  - TS-ACQ-23
+  depends_on_steps:
+  - TS-NEXT-033
+  stride_k: 2
+  supplied_terms:
+  - momentum_quartic_or_infinite_constraints
+  - explicit_regulator_choice
+  forcing_demand: Compare `self_coupling_check.py`'s quartic `O(lambda)` Moyal correction and `presentation_check.py`'s
+    Virasoro `D=26` cancellation against the divergent 3D gravity obstruction `int V_i d_j g^{ij}`.
+  principal_research_question: What structural condition predicts when an ordering obstruction is a coboundary (repairable
+    by trace shift) versus an intrinsic anomaly requiring new matter content or a regulator?
+  expected_information_gain: Prepares the exact finite-to-infinite hinge before Block 8.
+  reuse_results:
+  - TS-ACQ-23
+  - presentation_check.py
+  - self_coupling_check.py
+  proposed_operads:
+  - InfluenceCocycle_4Hist
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - A_ghost
+  expected_obstruction: Applying the finite-dimensional torsion-free left-ideal criterion to infinite-dimensional
+    algebras (REF-21).
+  competing_approaches:
+  - Finite coboundary `obstruction_is_coboundary`
+  - Central-extension cancellation (`matter + trace = 0`)
+  evidence_required: Exact comparison table across finite linear, lattice quartic, 1D Virasoro, and 3D gravity.
+  admissible_lifts:
+  - Price regulator and matter-sector cancellation explicitly as separate Terms
+  success_criterion: Clear boundary theorem/criterion separating removable defects from intrinsic anomalies; 3D
+    gravity marked UNRESOLVED where uncomputed.
+  failure_criterion: Claiming 3D gravity anomaly cancellation without an explicit regulator.
+  basin_exit: Test on a truncated finite-mode Virasoro cutoff to see exact failure of `tr(AB)=tr(BA)`.
+  continuation: Bridges directly into Block 8 (finite-to-continuum transport).
+  verification_scope: exact symbolic/rational comparison
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/two_ship_qmgr_2.md
+  - experiments/sg0/walks/two_ships_walks/presentation_check.py
+  woland_seats:
+  - Polina
+  - Begemot
+  - Koroviev
+  debt_types:
+  - A
+  - G
+  - I
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-034: Removable trace defects vs intrinsic anomalies in nonlinear/infinite constraints
+      — exact witness, countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: false
+- id: TS-NEXT-035
+  step_number: 35
+  block: 7
+  title: 'Block 7 milestone: forced laws vs supplied empirical constants (alpha)'
+  parent_demand: 'PD-B7: Six-axis audit explicitly fencing what dynamical laws and constants remain unforced (`alpha`,
+    `H`).'
+  current_frontier: Block 7 deliverables TS-NEXT-031..034 complete; REF-22 intact.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - TS-ACQ-17
+  - TS-ACQ-24
+  - TS-C-12
+  depends_on_steps:
+  - TS-NEXT-031
+  - TS-NEXT-032
+  - TS-NEXT-033
+  - TS-NEXT-034
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_7_receipts
+  forcing_demand: Test whether any new consistency constraint from TS-NEXT-031..034 excludes the `H_g = g/r` counterexample
+    (`alpha_g = g/(2*c*sqrt(lambda))`).
+  principal_research_question: After adding closure, trace repair, and anomaly cancellation, which physical laws/constants
+    are constrained vs permanently supplied empirical inputs?
+  expected_information_gain: Enforces epistemic honesty on empirical constants.
+  reuse_results:
+  - TS-ACQ-24
+  - TS-C-12
+  proposed_operads:
+  - Caus_cons
+  relevant_antibodies:
+  - RESPONSE-SCALE-AMBIGUITY
+  - GENERATOR-IMPORT-AUDIT
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Debt J disguised as Debt A (trying to derive an empirical constant from pure algebra).
+  competing_approaches:
+  - Six-axis audit
+  - Explicit Debt-J refusal check against `H_g = g/r`
+  evidence_required: Milestone matrix classifying every dynamical ingredient as forced, constrained-ratio, or supplied
+    empirical input.
+  admissible_lifts:
+  - Admit Debt-J refusal cleanly rather than inventing a derivation of alpha
+  success_criterion: Explicitly separates forced constraint structure from supplied `alpha` and `H`; zero fake derivations.
+  failure_criterion: Claiming to derive `1/137.036` from algebraic axioms.
+  basin_exit: Test `H_g = g/r` directly against every Block 7 constraint.
+  continuation: Opens Block 8 (finite-to-continuum transport and reconstruction).
+  verification_scope: cross-examination audit + counterexample check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/mixed_check.py
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Yeshua Ha-Nozri
+  debt_types:
+  - C
+  - J
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-035: Block 7 milestone: forced laws vs supplied empirical constants (alpha) — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-036
+  step_number: 36
+  block: 8
+  title: 'Classify finite-only failures: no_finite_pair and trace-cyclicity loss'
+  parent_demand: 'PD-B8: Audit every result in Two Ships that strictly requires infinite dimension.'
+  current_frontier: OneConstant.lean#L551-L561; two_ship_qmgr_2.md#L261-L282.
+  atlas_references:
+  - atlas/000-APEIRON
+  - atlas/ANA-020-FIN-OBS-CALC
+  prerequisite_claims:
+  - TS-ACQ-15
+  - TS-ACQ-23
+  - TS-ACQ-16
+  depends_on_steps:
+  - TS-NEXT-034
+  - TS-NEXT-035
+  stride_k: 2
+  supplied_terms:
+  - explicit_finite_vs_infinite_split
+  - no_silent_continuum_import
+  forcing_demand: Inventory exact theorems breaking in finite dimension (`tr[T,H]=0` / `no_finite_pair`, Virasoro
+    `tr(AB)!=tr(BA)`, non-compact `kappa*exp(p)`) vs theorems surviving finitely.
+  principal_research_question: Where does the continuum enter Two Ships as a genuinely new obstruction source rather
+    than a convenient approximation?
+  expected_information_gain: Makes Apeiron's finite-to-infinite transition precise inside Two Ships.
+  reuse_results:
+  - TS-ACQ-15
+  - TS-ACQ-23
+  - OneConstant.lean
+  proposed_operads:
+  - Fam_EP
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - GENERATOR-IMPORT-AUDIT
+  expected_obstruction: Silently assuming bounded finite-dimensional trace identities hold in the continuum (or
+    vice versa).
+  competing_approaches:
+  - Exact finite-dim matrix algebra
+  - Formal infinite-mode algebra
+  evidence_required: Two-column finite-vs-infinite survival matrix with one concrete counterexample per breaking
+    row.
+  admissible_lifts:
+  - 'Tag each continuum step as: forced lift / presentation / approximation / proof device / new distinction'
+  success_criterion: Every Two Ships theorem assigned a verified finite/infinite status with zero silent continuum
+    imports.
+  failure_criterion: Treating continuum `[q,p]=i*hbar` as available inside finite matrix spaces.
+  basin_exit: Test `no_finite_pair` on `n=2,3,4` matrix algebras and compare against truncated Heisenberg matrices.
+  continuation: Sets the exact agenda for refinement and limit testing (TS-NEXT-037..039).
+  verification_scope: exact finite-matrix trace check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/OneConstant.lean
+  - atlas/000-APEIRON/paper_claim_ledger.md
+  woland_seats:
+  - Begemot
+  - Jeremy
+  - Koroviev
+  debt_types:
+  - A
+  - D
+  - G
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-036: Classify finite-only failures: no_finite_pair and trace-cyclicity loss — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: all
+    blind: false
+- id: TS-NEXT-037
+  step_number: 37
+  block: 8
+  title: 'Refinement-limit compatibility: discrete Regge/lattice vs continuum closure'
+  parent_demand: 'PD-B8: Test whether discrete refinement sequences preserve ADM/constraint closure and `O_B^+`
+    stabilization.'
+  current_frontier: self_coupling_check.py checks N=3 only; P16/P27 open in ANA-200.
+  atlas_references:
+  - atlas/ANA-200-SR-GR
+  - atlas/000-APEIRON
+  prerequisite_claims:
+  - TS-ACQ-05
+  - TS-ACQ-19
+  - P16
+  - P27
+  - TS-C-08
+  depends_on_steps:
+  - TS-NEXT-036
+  stride_k: 2
+  supplied_terms:
+  - indexed_refinement_family_N
+  - explicit_error_bound
+  forcing_demand: Check on a finite refinement sequence `N=3, 5, 7` (lattice `self_coupling_check.py`) whether constraint
+    closure, `k* <= D^2 - dim V_0`, and isotropic error converge or develop new defects.
+  principal_research_question: As lattice/mode cutoff N increases, which finite Two Ships acquisitions stabilize
+    uniformly and which drift or blow up?
+  expected_information_gain: Tests finite-to-continuum transport constructively without importing analysis blindly.
+  reuse_results:
+  - TS-ACQ-19
+  - P16
+  - P27
+  proposed_operads:
+  - DynProp
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - AB-RESOURCE-NECESSITY
+  expected_obstruction: Non-uniform convergence or boundary modes creating spurious residuals (cf. `P16`/`P27`).
+  competing_approaches:
+  - Exact N-indexed lattice sequence
+  - Isotropic convergence baseline (P27/O04)
+  evidence_required: Exact rational scaling table across `N=3,5,7` tracking constraint residual and stabilization
+    depth.
+  admissible_lifts:
+  - Explicit error-tolerance and cutoff Term
+  success_criterion: Quantitative scaling table distinguishing convergent, divergent, and non-uniform quantities.
+  failure_criterion: Extrapolating a single N=3 check to the continuum limit without scaling data.
+  basin_exit: Drop to 1D periodic lattice with exact Fourier modes if 3D/4D grows too large.
+  continuation: Feeds into descent-under-limit check (TS-NEXT-038).
+  verification_scope: exact rational scaling sequence
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/self_coupling_check.py
+  - atlas/ANA-200-SR-GR/paper_claim_ledger.md
+  woland_seats:
+  - Jeremy
+  - Yaroslava
+  - Koroviev
+  debt_types:
+  - A
+  - I
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-037: Refinement-limit compatibility: discrete Regge/lattice vs continuum closure — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-038
+  step_number: 38
+  block: 8
+  title: Descent compatibility under coarse-graining and continuum closure
+  parent_demand: 'PD-B8: Test whether behavioral quotients and half-density intertwiners commute with refinement/limit
+    maps.'
+  current_frontier: Behavioral Quotient Theorem (TS-ACQ-06) proved per fixed scale only.
+  atlas_references:
+  - atlas/ANA-000-ALEPH
+  - atlas/ANA-013-CODA
+  - atlas/ANA-021-PROJ-OBS
+  prerequisite_claims:
+  - TS-ACQ-03
+  - TS-ACQ-06
+  - TS-ACQ-22
+  depends_on_steps:
+  - TS-NEXT-036
+  - TS-NEXT-037
+  stride_k: 2
+  supplied_terms:
+  - commuting_square_candidate
+  - refinement_and_quotient_maps
+  forcing_demand: Build one finite commuting-square test comparing (refine then quotient) vs (quotient then refine)
+    on D1/clock-split and constraint-presentation records.
+  principal_research_question: Does taking a future-faithful quotient (or trace repair) commute with refining to
+    a denser model, or can coarse-graining destroy descent?
+  expected_information_gain: Tests whether Anomalon quotients survive continuum reconstruction.
+  reuse_results:
+  - TS-ACQ-06
+  - TS-ACQ-25
+  proposed_operads:
+  - TraceCont
+  - OpComp
+  relevant_antibodies:
+  - A_PL
+  - AB-FUTURE-EXHAUSTION
+  expected_obstruction: Non-commuting square where a distinction invisible at coarse scale re-emerges under refinement.
+  competing_approaches:
+  - Direct limit of quotients
+  - Quotient of direct limit
+  evidence_required: Explicit finite square test exhibiting commutativity on one subclass and a concrete failure
+    witness on another.
+  admissible_lifts:
+  - Explicit descent-compatibility Term required before passing to a limit
+  success_criterion: Verified commuting-square witness AND verified non-commuting counterexample.
+  failure_criterion: Assuming `lim (S_N / equiv) = (lim S_N) / equiv` without checking.
+  basin_exit: Test directly on `Nat^4` D1 splits refined to `Nat^8` 4-leg splits.
+  continuation: Informs the 5-way continuum classification in TS-NEXT-039.
+  verification_scope: exact finite commuting-square check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/d1_spec.md
+  woland_seats:
+  - Polina
+  - Begemot
+  - Jeremy
+  debt_types:
+  - A
+  - F
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-038: Descent compatibility under coarse-graining and continuum closure — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: compose
+    blind: false
+- id: TS-NEXT-039
+  step_number: 39
+  block: 8
+  title: Five-way classification of continuum mathematics in Two Ships
+  parent_demand: 'PD-B8: Classify each continuum tool used in the transcripts as necessary lift, presentation, approximation,
+    proof device, or new-distinction source.'
+  current_frontier: TS-NEXT-036..038 complete.
+  atlas_references:
+  - atlas/000-APEIRON
+  - atlas/ANA-001-OEOS
+  prerequisite_claims:
+  - TS-ACQ-15
+  - TS-ACQ-23
+  - TS-ACQ-24
+  depends_on_steps:
+  - TS-NEXT-036
+  - TS-NEXT-037
+  - TS-NEXT-038
+  stride_k: 1
+  supplied_terms:
+  - continuum_tool_inventory
+  - five_way_classification_rubric
+  forcing_demand: 'Audit five concrete continuum objects: (1) smooth charts `Q`, (2) `[q,p]=i*hbar`, (3) `exp(p)`
+    dressing, (4) Schwinger–Keldysh path integral, (5) Virasoro mode algebra.'
+  principal_research_question: Which of these five continuum objects are strictly indispensable versus replaceable
+    by finite algebraic or formal-power-series presentations?
+  expected_information_gain: Directly answers Section 8 Block 8's central continuum question.
+  reuse_results:
+  - TS-ACQ-15
+  - TS-ACQ-23
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - GENERATOR-IMPORT-AUDIT
+  - A_tower
+  expected_obstruction: Conflating proof convenience with ontological necessity of the continuum.
+  competing_approaches:
+  - Formal power-series / algebraic replacement
+  - Genuine infinite-dim necessity proof
+  evidence_required: 5-row classification table citing exact witness/obstruction for each object.
+  admissible_lifts:
+  - Retain continuum only where marked necessary lift or new-distinction source
+  success_criterion: Every one of the 5 objects carries an evidence-backed label and finite replacement (or impossibility
+    witness).
+  failure_criterion: Blanket pro-continuum or blanket finitist dogma.
+  basin_exit: Check specifically whether `mixed_check.py`'s polynomial algebra already replaces smooth charts for
+    `G(a,b)`.
+  continuation: Feeds into Block 8 milestone audit (TS-NEXT-040).
+  verification_scope: structured audit + replacement check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/mixed_check.py
+  woland_seats:
+  - Koroviev
+  - Polina
+  - Dr. Stravinsky
+  debt_types:
+  - D
+  - E
+  - F
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-039: Five-way classification of continuum mathematics in Two Ships — exact witness, countermodel,
+      or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: false
+- id: TS-NEXT-040
+  step_number: 40
+  block: 8
+  title: 'Block 8 milestone: finite-to-continuum boundary & open Apeiron obligations'
+  parent_demand: 'PD-B8: Six-axis audit summarizing what survives transport from finite models to continuum descriptions.'
+  current_frontier: Block 8 deliverables TS-NEXT-036..039 complete.
+  atlas_references:
+  - atlas/000-APEIRON
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - TS-ACQ-23
+  - TS-ACQ-15
+  depends_on_steps:
+  - TS-NEXT-036
+  - TS-NEXT-037
+  - TS-NEXT-038
+  - TS-NEXT-039
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_8_receipts
+  forcing_demand: Audit the finite-to-continuum boundary and log any Apeiron-level debt that blocks Block 9 or Block
+    10.
+  principal_research_question: Can Two Ships' core findings survive purely in finite/formal-algebraic form, and
+    which exact findings strictly require an Apeiron infinite lift?
+  expected_information_gain: Completes the physics/continuum arc before turning the lens on Omega Engine.
+  reuse_results:
+  - TS-ACQ-15
+  - TS-ACQ-23
+  proposed_operads:
+  - Fam_EP
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Silent extrapolation across the finite/infinite divide.
+  competing_approaches:
+  - Six-axis audit
+  - Apeiron boundary checklist
+  evidence_required: Milestone summary separating finite-closed claims from Apeiron-dependent claims.
+  admissible_lifts:
+  - Carry explicit finite/infinite scope tags into Blocks 9 and 10
+  success_criterion: Clean handoff table with zero unflagged infinite-dimensional dependencies.
+  failure_criterion: Blurring finite matrix theorems with unbounded operator theorems.
+  basin_exit: Check every theorem cited from `OneConstant.lean` for `FiniteDimension` dependencies.
+  continuation: Opens Block 9 (reflexive application to the Omega Engine itself).
+  verification_scope: cross-examination audit
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Levy Matvei
+  debt_types:
+  - B
+  - E
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-040: Block 8 milestone: finite-to-continuum boundary & open Apeiron obligations — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-041
+  step_number: 41
+  block: 9
+  title: Model Symbol Game & Aleph IR inside the Two Ships obstruction calculus
+  parent_demand: 'PD-B9: Test whether the exact same difference/comparison/continuation calculus governs Symbol
+    Game rewrites and Aleph IR.'
+  current_frontier: Independent specs in ANA-004-SYMBOLGAME and Two Ships transcripts.
+  atlas_references:
+  - atlas/ANA-000-ALEPH
+  - atlas/ANA-004-SYMBOLGAME
+  - atlas/ANA-670-MARK-TO-COMPUTATION
+  prerequisite_claims:
+  - TS-ACQ-01
+  - TS-ACQ-06
+  - SG-01
+  - SG-02
+  - SG-04
+  - CMP-007
+  depends_on_steps:
+  - TS-NEXT-010
+  - TS-NEXT-040
+  stride_k: 2
+  supplied_terms:
+  - finite_rewrite_system
+  - declared_proposal_schema
+  forcing_demand: Map Symbol Game's `Proposal` + host `check` + inert `REFUSE` loop directly onto `(report, demand,
+    O(p,d), repair quotient, Terms)` and test for a genuine structural discrepancy.
+  principal_research_question: Does the Two Ships obstruction calculus faithfully describe Symbol Game rewrites
+    and Aleph IR — or do self-hosting/meta-level edits break a hypothesis like `NoSquareZero` or `Responsive`?
+  expected_information_gain: Tests the core reflexive claim of the entire Anomalon program.
+  reuse_results:
+  - SG-02
+  - SG-04
+  - TS-ACQ-01
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - GENERATOR-IMPORT-AUDIT
+  - AB-CARRIER-PRIVILEGE
+  expected_obstruction: Confusing recursive metaphor with an actual structure-preserving map (warned in prompt Section
+    8 Block 9).
+  competing_approaches:
+  - Exact morphism from Nano `Proposal`/`Receipt` to `(p,d,O)`
+  - Discrepancy counterexample where SG breaks a Two Ships law
+  evidence_required: Explicit field-by-field map + one concrete Nano transcript check verifying where `O(p,d)` holds
+    and where it fails.
+  admissible_lifts:
+  - Explicitly separate object-level rewrites from host-level Terms changes
+  success_criterion: Exact verified map AND at least one explicit disanalogy/failure mode documented.
+  failure_criterion: Hand-waving 'Symbol Game is just Two Ships' with zero formal mapping.
+  basin_exit: Inspect `experiments/sg0/omega_engine_nano/code/records.py` and `verification.py` directly.
+  continuation: Feeds into normal-form and operad self-application (TS-NEXT-042).
+  verification_scope: exact schema/morphism check
+  source_packet:
+  - experiments/sg0/omega_engine_nano/code/records.py
+  - atlas/ANA-004-SYMBOLGAME/paper_claim_ledger.md
+  woland_seats:
+  - Begemot
+  - Jeremy
+  - Koroviev
+  debt_types:
+  - B
+  - F
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-041: Model Symbol Game & Aleph IR inside the Two Ships obstruction calculus — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: wire
+    blind: false
+- id: TS-NEXT-042
+  step_number: 42
+  block: 9
+  title: Normal forms, operad composition & antibody formation as presentation repair
+  parent_demand: 'PD-B9: Test whether Two Ships'' trace repair / half-density transport generalizes to normal-form
+    routing and antibody admission.'
+  current_frontier: 20 candidate antibodies, 10 candidate operads, 6 checked / 3 refused Moscow JSONs.
+  atlas_references:
+  - atlas/ANA-005-OPERADS
+  - atlas/ANA-006-EIS
+  - atlas/ANA-010-NORMAL-FORMS
+  - atlas/ANA-013-CODA
+  prerequisite_claims:
+  - TS-ACQ-03
+  - TS-ACQ-21
+  - ANA054-C01
+  - NF-13
+  - NF-22
+  depends_on_steps:
+  - TS-NEXT-007
+  - TS-NEXT-041
+  stride_k: 2
+  supplied_terms:
+  - finite_operad_grafting
+  - antibody_trigger_and_control
+  forcing_demand: Apply the 4-way obstruction test (TS-NEXT-007) to the 10 Two Ships operads and 20 antibodies (+
+    9 Moscow `twoships_*` records, keeping the 3 refused distinct).
+  principal_research_question: Can antibody formation be formalized strictly as a dual-obstruction certificate (like
+    `obstruction_is_coboundary`), and why did 3 of 9 Moscow records fail syntax/structure gates?
+  expected_information_gain: Turns Two Ships prose antibodies into testable EIS artifacts.
+  reuse_results:
+  - TS-ACQ-21
+  - MOSCOW-AB-TR006
+  - MOSCOW-AB-TR018
+  proposed_operads:
+  - QUARTIC-RECONSTRUCTION
+  relevant_antibodies:
+  - A_PL
+  - AB-FINITE-UNIVERSALITY
+  - MOSCOW-AB-TR002
+  expected_obstruction: Treating refused or prose-only antibodies as active executable gates.
+  competing_approaches:
+  - Executable `antibody` trigger/control verification
+  - Operad `graftAt` composition check
+  evidence_required: Exact table showing which Two Ships antibodies admit a finite `(trigger, control)` certificate
+    and which fail formalization.
+  admissible_lifts:
+  - Admit only antibodies passing executable `(trigger, control)` verification
+  success_criterion: Deduplicated executable readiness score for all 20 antibodies and 10 operads; 3 refused Moscow
+    items diagnosed.
+  failure_criterion: Promoting prose-only antibody names as verified immune gates.
+  basin_exit: Test strictly 3 concrete antibodies (`AB-DELAY-SPACE`, `A_CP`, `A_DC`) in Nano's `(trigger, control)`
+    format.
+  continuation: Feeds verified operads/antibodies into Woland's retinue routing (TS-NEXT-043).
+  verification_scope: exact antibody trigger/control check
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  - atlas/ANA-005-OPERADS/paper_claim_ledger.md
+  woland_seats:
+  - Yaroslava
+  - Aphranius
+  - Koroviev
+  debt_types:
+  - A
+  - F
+  - H
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-042: Normal forms, operad composition & antibody formation as presentation repair — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: false
+- id: TS-NEXT-043
+  step_number: 43
+  block: 9
+  title: Woland's nonlinear retinue & prompt-family reuse as adaptive dispatch
+  parent_demand: 'PD-B9: Test whether minimal selective seat dispatch outperforms fixed 22-seat or linear sweeps.'
+  current_frontier: 22-role canonical roster in `wolands_retinue.yaml`; Debt A-J taxonomy in `002_claim_ledger.json`.
+  atlas_references:
+  - atlas/ANA-003-WOLAND
+  - atlas/ANA-007-PCIV
+  - atlas/ANA-002-MOSCOW
+  prerequisite_claims:
+  - TS-ACQ-05
+  - TS-ACQ-06
+  - OE003-06
+  depends_on_steps:
+  - TS-NEXT-009
+  - TS-NEXT-042
+  stride_k: 2
+  supplied_terms:
+  - canonical_22_seat_roster
+  - debt_type_routing_table
+  forcing_demand: Map the 10 debt types (`A`-`J`) to minimal subsets of the canonical 22 Woland seats (never inventing
+    new characters) and test whether prompt-family reuse preserves blind-check integrity.
+  principal_research_question: Which minimal seat circuits cover each of the 10 debt types, and when does reusing
+    a prior prompt family cause silent evidence borrowing or basin lock-in?
+  expected_information_gain: Operationalizes Section 11's selective-retinue design constraint.
+  reuse_results:
+  - TS-ACQ-05
+  - OE003-06
+  proposed_operads:
+  - Resp_dress
+  relevant_antibodies:
+  - AB-FUTURE-EXHAUSTION
+  - AB-RESOURCE-NECESSITY
+  expected_obstruction: Invoking all 22 seats wastefully OR reusing a cached prompt that leaks the expected witness
+    into a blind check.
+  competing_approaches:
+  - Full 22-seat sequential sweep
+  - Debt-indexed minimal seat routing + blind-step separation
+  evidence_required: Routing matrix (`A`-`J` -> minimal canonical seats) + one blind-leakage test case.
+  admissible_lifts:
+  - Explicit escalation rule only on identifiable unresolved obligation
+  success_criterion: Every debt type mapped to 2-4 real seats with clear escalation trigger and blind-step hygiene
+    check.
+  failure_criterion: Inventing new characters or running 22 seats unconditionally.
+  basin_exit: Audit strictly against `wolands_retinue.yaml` (exclude non-seats Berlioz, Nikanor Bosoy, Aloisy Mogarych).
+  continuation: Feeds into Algorithm Prime & epistemic-authority check (TS-NEXT-044).
+  verification_scope: schema & routing-completeness check
+  source_packet:
+  - omega_engine_woland/the_master_and_margarita/wolands_retinue.yaml
+  - atlas/ANA-003-WOLAND/docs/002_operating_calculus.md
+  woland_seats:
+  - Hella
+  - Azazello
+  - Woland
+  - Levy Matvei
+  debt_types:
+  - B
+  - I
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-043: Woland''s nonlinear retinue & prompt-family reuse as adaptive dispatch — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-044
+  step_number: 44
+  block: 9
+  title: Algorithm Prime, epistemic authority & unresolved obligations (CODA-18/23)
+  parent_demand: 'PD-B9: Test self-hosting, authority separation, and honesty of unresolved obligations without
+    confusing recursion with improvement.'
+  current_frontier: CODA-18 (self-hosting) open; ANA-001-OEOS & ANA-009-PRIME-ALGOS specs.
+  atlas_references:
+  - atlas/ANA-009-PRIME-ALGOS
+  - atlas/ANA-013-CODA
+  - atlas/ANA-001-OEOS
+  - atlas/ANA-669-CHALMERS
+  prerequisite_claims:
+  - TS-ACQ-01
+  - CODA-18
+  - CODA-23
+  - OE001-02
+  - OE003-04
+  - CH-12
+  depends_on_steps:
+  - TS-NEXT-041
+  - TS-NEXT-042
+  - TS-NEXT-043
+  stride_k: 2
+  supplied_terms:
+  - authority_effect_none_fence
+  - strict_descent_measure
+  forcing_demand: Test whether Algorithm Prime's 7-step packet (`OE001-02`) and `(Gamma_2, Phi_1, defect)` descent
+    prevent a self-referential research loop from self-certifying its own claims.
+  principal_research_question: What exact boundary keeps the engine's own obstruction calculus from smuggling epistemic
+    authority (`AuthorityEffect != None`) or treating recursion as proven progress?
+  expected_information_gain: 'Directly tests the prompt''s warning: do not confuse recursion with proven improvement.'
+  reuse_results:
+  - CODA-18
+  - CODA-23
+  - OE003-04
+  proposed_operads:
+  - TraceCont
+  relevant_antibodies:
+  - AB-GLOBAL-TICK
+  - AB-CARRIER-PRIVILEGE
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Self-certification loop where the proposer and terminal gate share the same unverified assumption.
+  competing_approaches:
+  - Single-agent reflexive loop
+  - Host-separated Proposer vs Verifier vs Authority gate (CODA-23)
+  evidence_required: Finite adversarial self-certification countermodel demonstrating why host-separated verification
+    is required.
+  admissible_lifts:
+  - External/host-verified Receipt required before status promotion
+  success_criterion: Countermodel kills self-certifying loop; separated gate catches it cleanly and preserves `OPEN_RESIDUAL`.
+  failure_criterion: Equating self-reference or iteration depth with epistemic improvement.
+  basin_exit: Build a 2-state self-approving agent fixture and verify host-side refusal.
+  continuation: Prepares the Block 9 reflexive verdict (TS-NEXT-045).
+  verification_scope: exact finite adversarial fixture
+  source_packet:
+  - atlas/ANA-013-CODA/paper_claim_ledger.md
+  - atlas/ANA-009-PRIME-ALGOS/paper.md
+  woland_seats:
+  - Pontius Pilate
+  - Woland
+  - Yeshua Ha-Nozri
+  - Ivan Bezdomny
+  debt_types:
+  - B
+  - G
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-044: Algorithm Prime, epistemic authority & unresolved obligations (CODA-18/23) — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: true
+- id: TS-NEXT-045
+  step_number: 45
+  block: 9
+  title: 'Block 9 milestone: does one calculus cover subject and process?'
+  parent_demand: 'PD-B9: Six-axis audit answering Section 7''s reflexive Omega Engine question with explicit limits.'
+  current_frontier: Block 9 deliverables TS-NEXT-041..044 complete.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/ANA-003-WOLAND
+  - atlas/ANA-004-SYMBOLGAME
+  prerequisite_claims:
+  - TS-ACQ-01
+  - TS-ACQ-06
+  - CODA-23
+  depends_on_steps:
+  - TS-NEXT-041
+  - TS-NEXT-042
+  - TS-NEXT-043
+  - TS-NEXT-044
+  stride_k: 1
+  supplied_terms:
+  - milestone_six_axis_rubric
+  - block_9_receipts
+  forcing_demand: Score exactly which parts of the obstruction/continuation calculus carry over faithfully to Omega
+    Engine and which parts are strictly domain-specific or fail self-application.
+  principal_research_question: Where does the Two Ships calculus genuinely unify the physics experiment and the
+    research engine — and where do they split?
+  expected_information_gain: Prevents inflated reflexive claims before the final 5-step convergence block.
+  reuse_results:
+  - TS-ACQ-01
+  - CODA-23
+  proposed_operads:
+  - OpComp
+  - Resp_dress
+  relevant_antibodies:
+  - A_tower
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Forcing a grand recursive identity where only a shared finite quotient exists.
+  competing_approaches:
+  - Six-axis audit
+  - Overlap-vs-split Venn table
+  evidence_required: Milestone matrix classifying every calculus primitive as SHARED_EXACT, SHARED_ANALOGY, or DOMAIN_SPECIFIC.
+  admissible_lifts:
+  - Carry only SHARED_EXACT primitives into Block 10 nucleus compression
+  success_criterion: Honest overlap-vs-split verdict grounded in TS-NEXT-041..044 receipts.
+  failure_criterion: Declaring Omega Engine = physics without naming the failed self-application cases.
+  basin_exit: Separate object-level algebra from host-level refusal/authority semantics.
+  continuation: Opens Block 10 (frontier and radical foundational convergence).
+  verification_scope: cross-examination audit
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Georges Bengalsky
+  - Pontius Pilate
+  - Woland
+  - Levy Matvei
+  debt_types:
+  - B
+  - F
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-045: Block 9 milestone: does one calculus cover subject and process? — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-046
+  step_number: 46
+  block: 10
+  title: Compress surviving structure into smallest defensible generative nucleus
+  parent_demand: 'PD-B10: Attempt radical compression without dropping any surviving obstruction or counterexample.'
+  current_frontier: All Block 1-9 verified findings and counterexamples.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/000-ATLAS-DAG
+  - atlas/ANA-000-ALEPH
+  prerequisite_claims:
+  - TS-ACQ-01
+  - TS-ACQ-06
+  - TS-ACQ-15
+  - TS-ACQ-25
+  depends_on_steps:
+  - TS-NEXT-015
+  - TS-NEXT-020
+  - TS-NEXT-025
+  - TS-NEXT-030
+  - TS-NEXT-035
+  - TS-NEXT-040
+  - TS-NEXT-045
+  stride_k: 2
+  supplied_terms:
+  - block_1_to_9_receipts
+  - zero_loss_witness_preservation
+  forcing_demand: Compress the surviving results into the smallest tuple of primitives (e.g., Contextual Quotient
+    Effect-Trace Nucleus) and check every retained witness (`REF-01..22`, `TS-ACQ-01..26`) survives.
+  principal_research_question: What is the minimal set of primitives from which all surviving Two Ships findings
+    (across difference, comparison, quantum, geometry, constraint, and engine) are recovered without silent loss?
+  expected_information_gain: Tests the program's principal research question directly.
+  reuse_results:
+  - TS-ACQ-01
+  - TS-ACQ-15
+  - TS-ACQ-25
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-FINITE-UNIVERSALITY
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Over-compressing away a distinction needed by `OneConstant`, `D1`, `Virasoro`, or `CODA-23`.
+  competing_approaches:
+  - Contextual Quotient Effect-Trace Nucleus
+  - 10-word operational nucleus
+  - Two-primitive minimal core
+  evidence_required: Drop-one ablation table testing every surviving primitive against all 26 acquisitions and 22
+    counterexamples.
+  admissible_lifts:
+  - Keep only primitives whose removal causes a documented loss of a verified witness
+  success_criterion: Every primitive justified by an explicit ablation witness; zero lost counterexamples.
+  failure_criterion: A slogan nucleus that cannot regenerate D1, OP-07, OP-10, or `tilt_defect`.
+  basin_exit: If two candidates tie on witness retention, report both as non-unique presentations.
+  continuation: Feeds candidate nucleus into six-way convergence classification (TS-NEXT-047).
+  verification_scope: exact ablation-coverage matrix
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Begemot
+  - Jeremy
+  - Polina
+  - Ivan Bezdomny
+  debt_types:
+  - B
+  - D
+  - F
+  nano_projection:
+    basin: Operad
+    deliverable: 'TS-NEXT-046: Compress surviving structure into smallest defensible generative nucleus — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: factorization
+    blind: false
+- id: TS-NEXT-047
+  step_number: 47
+  block: 10
+  title: Six-way foundational classification (A through F) of QM, GR, and Computation
+  parent_demand: 'PD-B10: Evaluate the six competing outcomes A-F without predetermined positive unification.'
+  current_frontier: TS-NEXT-046 candidate nucleus and all Block 1-9 verdicts.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/ANA-200-SR-GR
+  - atlas/ANA-300-TFQM
+  - atlas/ANA-670-MARK-TO-COMPUTATION
+  prerequisite_claims:
+  - TS-ACQ-04
+  - TS-ACQ-11
+  - TS-ACQ-15
+  - TS-ACQ-23
+  - TS-ACQ-24
+  depends_on_steps:
+  - TS-NEXT-046
+  stride_k: 1
+  supplied_terms:
+  - candidate_nucleus_TS046
+  - outcomes_A_through_F
+  forcing_demand: Test each of outcomes A (faithful presentations), B (individually adequate, jointly incomplete),
+    C (presentation artefact), D (new lift required), E (underdetermined), F (rigorous impossibility) against collected
+    evidence.
+  principal_research_question: Which of outcomes A-F is best supported by the evidence gathered across Blocks 1-9,
+    and what concrete counterevidence rules out or weakens each competing outcome?
+  expected_information_gain: Prevents premature positive unification (Section 8 Block 10 requirement).
+  reuse_results:
+  - TS-ACQ-04
+  - TS-ACQ-11
+  - TS-ACQ-24
+  proposed_operads:
+  - Fam_EP
+  - InfluenceCocycle_4Hist
+  relevant_antibodies:
+  - A_tower
+  - AB-CLASSICAL-OVERREACH
+  - GENERATOR-IMPORT-AUDIT
+  expected_obstruction: Confirmation bias selecting A ('unified!') when E (underdetermined) or B (jointly incomplete)
+    matches the actual witnesses.
+  competing_approaches:
+  - 'Outcome A: faithful presentations'
+  - 'Outcome B: jointly incomplete'
+  - 'Outcome C: presentation choice'
+  - 'Outcome D: new lift'
+  - 'Outcome E: non-unique'
+  - 'Outcome F: impossibility boundary'
+  evidence_required: 6-row evidence scorecard citing exact supporting AND refuting witnesses for every outcome A-F.
+  admissible_lifts:
+  - Allow mixed verdicts across distinct sub-problems (no forced single label)
+  success_criterion: Evidence-scored A-F table with explicit falsifier that would flip the leading verdict.
+  failure_criterion: Declaring a single unified outcome without weighing supporting and refuting evidence for all
+    6.
+  basin_exit: Force explicit comparison between Outcome A and Outcome E (non-uniqueness).
+  continuation: Sets up the radical frontier probe (TS-NEXT-048) and self-challenge (TS-NEXT-049).
+  verification_scope: structured six-way evidence matrix
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  woland_seats:
+  - Koroviev
+  - Polina
+  - Georges Bengalsky
+  - Woland
+  debt_types:
+  - B
+  - E
+  - F
+  nano_projection:
+    basin: Symbol Game
+    deliverable: 'TS-NEXT-047: Six-way foundational classification (A through F) of QM, GR, and Computation — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-048
+  step_number: 48
+  block: 10
+  title: 'Uncharted frontier probe: alternative non-Anomalon generative container'
+  parent_demand: 'PD-B10: Permit genuinely uncharted investigation outside familiar Anomalon, Hilbert, and manifold
+    containers.'
+  current_frontier: TS-NEXT-046..047; ANA-999-FRONTIER.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/ANA-999-FRONTIER
+  - atlas/ANA-669-CHALMERS
+  prerequisite_claims:
+  - TS-ACQ-12
+  - TS-ACQ-16
+  - TS-ACQ-23
+  - CH-11
+  depends_on_steps:
+  - TS-NEXT-046
+  - TS-NEXT-047
+  stride_k: 3
+  supplied_terms:
+  - minimal_demand_set_only
+  - zero_container_loyalty
+  forcing_demand: Construct one radical alternative presentation that discards at least one standard Anomalon habit
+    (e.g., cochain/quotient framing, Terms-as-sheets, or discrete-first bias) and test whether it explains more
+    with less.
+  principal_research_question: Could a radically different mathematical container (e.g., non-associative Jordan-first,
+    process-first, order-theoretic, or continuous-first) dissolve an obstruction that Anomalon's quotient framing
+    keeps hitting?
+  expected_information_gain: Breaks out of Anomalon's own framing basin deliberately.
+  reuse_results:
+  - TS-ACQ-16
+  - TS-ACQ-25
+  - OP-10
+  proposed_operads:
+  - JORDAN-LIE-LIFT
+  relevant_antibodies:
+  - A_tower
+  - GENERATOR-IMPORT-AUDIT
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Echo-chamber convergence renaming quotient obstructions in new jargon.
+  competing_approaches:
+  - Jordan-first presentation
+  - Process/cobordism presentation
+  - Non-quotient relational presentation
+  evidence_required: Concrete toy comparison testing the radical alternative against at least 3 Two Ships witnesses
+    (`D1`, `tilt_defect`, `Virasoro` or `OP-10`).
+  admissible_lifts:
+  - Adopt alternative presentation if it strictly lowers priced Terms without losing witnesses
+  success_criterion: Either a genuinely lower-cost alternative presentation OR a concrete obstruction showing why
+    it fails a witness.
+  failure_criterion: Producing renamed jargon that fails to beat or lose to the baseline on a concrete witness.
+  basin_exit: Test strictly on the 3 hardest witnesses (`D1`, `tilt_defect`, `OP-10`).
+  continuation: Feeds directly into the foundational self-challenge (TS-NEXT-049).
+  verification_scope: concrete 3-witness comparison
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - atlas/ANA-669-CHALMERS/paper_claim_ledger.md
+  woland_seats:
+  - Begemot
+  - Polina
+  - Margarita
+  - Yeshua Ha-Nozri
+  debt_types:
+  - D
+  - E
+  - F
+  nano_projection:
+    basin: Antibody
+    deliverable: 'TS-NEXT-048: Uncharted frontier probe: alternative non-Anomalon generative container — exact witness,
+      countermodel, or scoped obstruction receipt.'
+    check_kind: antibody
+    blind: true
+- id: TS-NEXT-049
+  step_number: 49
+  block: 10
+  title: Adversarial challenge to the Anomalon program's foundational assumptions
+  parent_demand: 'PD-B10: Mandatory step attacking Anomalon itself (no invented unification, no protected dogma).'
+  current_frontier: All Blocks 1-9 + TS-NEXT-046..048.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/000-APEIRON
+  - atlas/ANA-000-ALEPH
+  prerequisite_claims:
+  - TS-ACQ-01
+  - TS-ACQ-04
+  - TS-ACQ-17
+  - TS-ACQ-24
+  - CH-12
+  depends_on_steps:
+  - TS-NEXT-047
+  - TS-NEXT-048
+  stride_k: 1
+  supplied_terms:
+  - full_anomalon_terms_list
+  - hostile_external_critic_posture
+  forcing_demand: 'Mount the strongest rigorous attack against three core Anomalon premises: (1) primitive difference
+    precedes space/time/matter, (2) obstruction removal drives structure emergence, (3) shared Terms can be established
+    without an external viewer.'
+  principal_research_question: Which core Anomalon premise is most vulnerable to a concrete countermodel, circularity,
+    or empirical unanswerability (Debt J) — and what would falsify the Anomalon research program itself?
+  expected_information_gain: Satisfies Section 8 Block 10's mandatory Anomalon self-challenge.
+  reuse_results:
+  - TS-ACQ-01
+  - TS-ACQ-24
+  - CH-12
+  proposed_operads:
+  - OpComp
+  relevant_antibodies:
+  - AB-CARRIER-PRIVILEGE
+  - AB-FINITE-UNIVERSALITY
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Defensive apologetics softening the attack instead of building the sharpest possible countermodel.
+  competing_approaches:
+  - Hostile external empiricist critique
+  - Circularity critique on Terms alignment
+  - Underdetermination critique (Debt J)
+  evidence_required: Three concrete falsification scenarios + exact surviving defense or concession for each premise.
+  admissible_lifts:
+  - Concede or narrow any Anomalon premise lacking an answer to the countermodel
+  success_criterion: Three steelmanned attacks with concrete falsifiers and unhedged concessions where owed.
+  failure_criterion: Straw-man critiques or declaring Anomalon unfalsifiable/immune.
+  basin_exit: Check specifically whether 'two parties agree on Terms' hides a third-party referee (cf. `CH-12` /
+    `CODA-23`).
+  continuation: Feeds unhedged limits into the final synthesis (TS-NEXT-050).
+  verification_scope: hostile cross-examination + falsifiers
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - atlas/000-ANOMALON/paper_claim_ledger.md
+  woland_seats:
+  - Koroviev
+  - Pontius Pilate
+  - Polina
+  - Abadonna
+  - Woland
+  debt_types:
+  - B
+  - C
+  - G
+  - J
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-049: Adversarial challenge to the Anomalon program''s foundational assumptions — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
+- id: TS-NEXT-050
+  step_number: 50
+  block: 10
+  title: Final synthesis, impossibility boundaries, and Atlas integration dispatch
+  parent_demand: 'PD-B10: Close the 50-step expedition with an auditable ledger of discharged lifts, open debts,
+    and exact Atlas owner handoffs.'
+  current_frontier: All steps TS-NEXT-001..049 complete.
+  atlas_references:
+  - atlas/000-ANOMALON
+  - atlas/000-ATLAS-DAG
+  - atlas/ANA-003-WOLAND
+  prerequisite_claims:
+  - TS-ACQ-01
+  - TS-ACQ-15
+  - TS-ACQ-24
+  - TS-ACQ-25
+  - TS-ACQ-26
+  depends_on_steps:
+  - TS-NEXT-046
+  - TS-NEXT-047
+  - TS-NEXT-048
+  - TS-NEXT-049
+  stride_k: 1
+  supplied_terms:
+  - all_50_step_receipts
+  - milestone_audits_1_to_9
+  - claim_hygiene_rule
+  forcing_demand: Produce the closing RECORD separating (a) discharged lifts, (b) anticipated/unexecuted lifts,
+    (c) rigorous impossibility/Debt-J boundaries, (d) surviving rival presentations, and (e) scoped update briefs
+    for each Atlas owner.
+  principal_research_question: At the end of 50 steps, what is the narrowest defensible statement of what Two Ships
+    establishes for Anomalon, and what exact next test (theorem, Lean proof, or physical experiment) is owed?
+  expected_information_gain: Delivers a reusable, falsifiable handoff for the entire Anomalon estate.
+  reuse_results:
+  - TS-ACQ-01
+  - TS-ACQ-15
+  - TS-ACQ-25
+  - TS-ACQ-26
+  proposed_operads:
+  - OpComp
+  - Resp_dress
+  - InfluenceCocycle_4Hist
+  relevant_antibodies:
+  - A_tower
+  - AB-FINITE-UNIVERSALITY
+  - MINIMALITY-REQUIRES-PROOF
+  expected_obstruction: Closing hype overclaiming unification or hiding unresolved Debt-A/C/G/J items.
+  competing_approaches:
+  - Consolidated closing RECORD
+  - Host-validated receipt audit
+  evidence_required: Final 6-axis milestone audit, full A-J remaining debt ledger, and owner-grouped Atlas crosswalk
+    deltas.
+  admissible_lifts:
+  - Explicit next-sprint tickets routed only to canonical Atlas owners
+  success_criterion: Host-verified closing RECORD matching TS-NEXT-047/049 verdicts; zero unverified claims promoted.
+  failure_criterion: Invented positive unification or omitted countermodels/failures.
+  basin_exit: Re-check every closing claim against the 4-part Claim Hygiene template before sealing.
+  continuation: End of planned 50-step expedition; awaits human review before any follow-up execution.
+  verification_scope: full ledger consistency + 6-axis final audit
+  source_packet:
+  - experiments/sg0/walks/two_ships_walks/001_research_record.md
+  - experiments/sg0/walks/two_ships_walks/002_claim_ledger.json
+  - experiments/sg0/walks/two_ships_walks/005_source_consolidation.json
+  woland_seats:
+  - Woland
+  - Levy Matvei
+  - Georges Bengalsky
+  - Ivan Bezdomny
+  - The Master
+  debt_types:
+  - A
+  - B
+  - C
+  - H
+  - J
+  nano_projection:
+    basin: Cross-examination
+    deliverable: 'TS-NEXT-050: Final synthesis, impossibility boundaries, and Atlas integration dispatch — exact
+      witness, countermodel, or scoped obstruction receipt.'
+    check_kind: fin
+    blind: false
