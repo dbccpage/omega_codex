@@ -192,9 +192,14 @@ Census (every `include!`/reference to either copy, repo-wide):
 - Build consumers of the crates_rs copy, all via the identical line
   `include!("../../../../../omega_engine/crates_rs/jcs_subset.rs");`:
   `omega_kernel`, `omega_woland`, `omega_symbol_game`,
-  `omega_policy` (each `crates/<crate>/src/jcs.rs` under
-  `src/omega_engine_v0_runtime/crates/` for kernel/policy; under
-  `omega_engine/crates_rs/` for woland/symbol_game).
+  `omega_policy` — all four at
+  `src/omega_engine_v0_runtime/crates/<crate>/src/jcs.rs`.
+  (Correction, same pass: the first push of this pass briefly
+  placed the woland/symbol_game rewires at non-existent
+  `omega_engine/crates_rs/...` paths; the error was caught on
+  read-back, the two spurious files were deleted, and the rewires
+  were re-pushed at the real paths above, verified byte-identical
+  to main except the include line.)
 - Sole build consumer of the runtime copy: `omega_types`
   (`include!("../../jcs_subset.rs");`). As of this pass, `_v0::ops`
   is a second consumer of the runtime copy (the v3 canonical form).
