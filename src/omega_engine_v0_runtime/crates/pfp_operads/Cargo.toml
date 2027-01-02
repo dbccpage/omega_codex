@@ -6,7 +6,7 @@ edition = "2021"
 description = "The operad host for PFP workflows: typed terms over the canon, a law battery, the failure ledger and the records the host writes for it, the seed a run loads from it, stored workflow turns judged into ledger records, the reply checks of the full-slot and pre-mining workflows, candidates the host runs itself, bounded repair of a supplied patch on a working copy, and the host side of the workflow families (prompts, sealed-value guard, exact checks over rationals, permutations, graphs, edge cochains and the registered exact domains, bounded repair loops, verdict)"
 
 [dependencies]
-core_operad_canon = { package = "omega_operad_canon", path = "../../../src/omega_engine_v0_runtime/crates/omega_operad_canon" }
+core_operad_canon = { package = "omega_operad_canon", path = "../omega_operad_canon" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = { version = "1.0", features = ["raw_value"] }
 num-bigint = "0.4"

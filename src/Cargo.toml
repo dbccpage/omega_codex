@@ -5,6 +5,8 @@ members = [
     "omega_engine_v0_runtime",
     "omega_engine_v0_runtime/crates/omega_operad_theory",
     "omega_engine_v0_runtime/crates/omega_operad_canon",
+    "omega_engine_v0_runtime/crates/omega_operads",
+    "omega_engine_v0_runtime/crates/pfp_operads",
 ]
 
 # Inherited by the restored archive crates (omega_operad_theory,
