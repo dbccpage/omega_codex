@@ -1,0 +1,30 @@
+{
+  "authority_effect": "None",
+  "calls": 1,
+  "host_statuses": {
+    "not_run": 1
+  },
+  "known_completion_tokens": 39173,
+  "known_cost_usd": "0.098603011",
+  "known_prompt_tokens": 757,
+  "limitations": [],
+  "missing_cost_records": 0,
+  "rounds": [
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 39173,
+      "host_status": null,
+      "known_cost_usd": "0.098603011",
+      "prompt_tokens": 757,
+      "response_sha256": "4c2ea3989c1119077bccf384a1d25c843996989fb6846eff567f7c45eda7cafa",
+      "round": "TR-001",
+      "statement": null,
+      "status": "malformed"
+    }
+  ],
+  "settled_calls": 1,
+  "source_ledger_sha256": "1d10116c280f1833319f532763cdff137b4ef980d41f0d3540182659e7b6ebc2",
+  "statuses": {
+    "malformed": 1
+  }
+}

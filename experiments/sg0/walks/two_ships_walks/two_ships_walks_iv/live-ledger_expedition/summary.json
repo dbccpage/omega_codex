@@ -1,0 +1,133 @@
+{
+  "authority_effect": "None",
+  "calls": 10,
+  "host_statuses": {
+    "checked": 6,
+    "not_run": 1,
+    "refused": 2,
+    "unverified": 1
+  },
+  "known_completion_tokens": 119812,
+  "known_cost_usd": "0.0267880344",
+  "known_prompt_tokens": 11459,
+  "limitations": [],
+  "missing_cost_records": 0,
+  "rounds": [
+    {
+      "basin": "operad",
+      "completion_tokens": 17018,
+      "host_status": "checked",
+      "known_cost_usd": "0.002853529",
+      "prompt_tokens": 773,
+      "response_sha256": "8572f9d452462f0b5a0c769e69f085803a5bb908aed69df77bcb76aff05749bd",
+      "round": "TR-001",
+      "statement": "As stated, the half-density identity is not determined by the displayed data: the ordinary lift D_a\u03c8=v_a\u03c8+(1/2)div(v_a)\u03c8 has the finite counterexample (-1/2\u22600) at (0,0), and the identity holds only after the hidden mutation D_a\u03c8=v_a\u03c8+(1/2)(div v_a+t_a)\u03c8 is imposed.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 11848,
+      "host_status": "checked",
+      "known_cost_usd": "0.0038854764",
+      "prompt_tokens": 978,
+      "response_sha256": "869f9ee3e5138d30fce47617215e0c0cff57c9349e9f572c33b1366e30a30a50",
+      "round": "TR-002",
+      "statement": "For arbitrary smooth invertible Lambda, the separated derivative term R_a=sum_b v_b(Lambda_a^b) cannot be replaced by v'_a(ln|det Lambda|); hence the displayed divergence-plus-t and half-density identities require an unstated t/D rule and are false under the ordinary lift.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 12314,
+      "host_status": "refused",
+      "known_cost_usd": "0.002537698",
+      "prompt_tokens": 1206,
+      "response_sha256": "7f51870809c648dd27459af14b8b106c576237e39fd48ba177e722d95c887ccc",
+      "round": "TR-003",
+      "statement": "Under the displayed hypotheses without a stated t/D rule, the half-density identity is false for the ordinary lift: Lambda=[[1,y],[0,1]], v_1=\u2202x, v_2=\u2202y, psi=1 at q=(0,0) gives a +1/2 psi residual (or -1/2 in reverse subtraction) despite det Lambda=+1, so the lemma holds only after adding an unstated Div+t hypothesis; independently, replacing |det Lambda| by det Lambda fails already at the constant transposition because (-1)^{-1/2} is not a real half-density.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 10781,
+      "host_status": "unverified",
+      "known_cost_usd": "0.003305736",
+      "prompt_tokens": 1389,
+      "response_sha256": "38a2087fe5fad1b983fab1af1e51548eaf2967b78363f6abea6487c5a672b20a",
+      "round": "TR-004",
+      "statement": "As stated, Step 4 is false: for arbitrary smooth invertible \u039b, the off-diagonal derivative term \u03a3_b v_b(\u039b_a^b) need not cancel against v'_a(ln|det\u039b|). At q=(0,0) with \u039b=[[1,y],[0,1]], v_1=\u2202_x, v_2=\u2202_y, and t=t'=0, div(v'_1)+t'_1=1 while \u03a3_b \u039b_1^b(div(v_b)+t_b)+v'_1(ln|det\u039b|)=0, and the half-density identity gives 1/2 versus 0. A proof requires an unstated t-to-t' rule and D definition, or restriction of \u039b; defining t' to absorb the discrepancy is not explicit cancellation.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 11980,
+      "host_status": "checked",
+      "known_cost_usd": "0.00438273",
+      "prompt_tokens": 777,
+      "response_sha256": "9406e8556857cd91c987c3be52a37f6143a388e8d765e7def354f60d14c156a3",
+      "round": "TR-005",
+      "statement": "The diagonal regression confirms only the pointwise specialization C'_1=p_x, C'_2=(1+xy)p_y and factor (1+xy)^(-1/2); it does not validate any quotient-manifold step, and Lambda=diag(1,1+xy) is nonintegrable as a Jacobian wherever y!=0, while an arbitrary-Lambda frame claim is valid only if t'_a is allowed to absorb the non-determinant derivative term and the a=1 term v'_1(ln det Lambda).",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 13406,
+      "host_status": "refused",
+      "known_cost_usd": "0.0017007",
+      "prompt_tokens": 1314,
+      "response_sha256": "aa76ba6ff5363794639a4eb611f1143e7936d6be9225f7371c314b465eb1a509",
+      "round": "TR-006",
+      "statement": "The proposed Step 6 check cannot prove Lemma 2.2 under the question's stated data. On the stated one-chart reading D_a = v_a + t_a, with scalar smooth t_a and t'_a independent of \u03c8, the two demanded identities are mutually incompatible for \u039b=[[1+xy,x],[0,1+x^2]]: generic \u03c8 forces t'_a = \u03a3_b \u039b_a^b t_b + (1/2)v'_a ln|det\u039b| from half-density intertwining, while the divergence identity then requires \u03a3_b v_b(\u039b_a^b) = (1/2)v'_a ln|det\u039b|. At q=(1,0), the left side is 0 and the right side is 1. With the permitted choice t=t'=0 the divergence residual is -2 and the generic-\u03c8 half-density residual is -2^{-1/2}\u03c8(1,0).",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 9906,
+      "host_status": "checked",
+      "known_cost_usd": "0.002114576",
+      "prompt_tokens": 1445,
+      "response_sha256": "12b045d71cee7c7b75ede879a6d706996933ae2fb14ca5d3a0222dbbd40ec757",
+      "round": "TR-007",
+      "statement": "Mutation 1 is the checker substitution |det Lambda|^{-1/2} -> (det Lambda)^{-1/2}; it is caught exactly only by an assertion admitting det Lambda<0 and requiring rejection at Lambda_minus=diag(-1,1), where the mutated factor is unequal to the reference factor 1 (branch-independent squared test: (det Lambda)^{-1}=-1 vs |det Lambda|^{-1}=1), while the det>0 control Lambda_plus=diag(4,1) yields 1/2 in both forms and must be accepted.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 8410,
+      "host_status": "checked",
+      "known_cost_usd": "0.00265062",
+      "prompt_tokens": 1418,
+      "response_sha256": "0db8d45a9c38a053e9af221b39bcf174c59505d8f249a664d3839feff1099c72",
+      "round": "TR-008",
+      "statement": "Mutation 2 deletes the named derivative-of-Lambda cross summand C^c_{ab}=sum_r(partial_a Lambda^c_r)(Lambda^{-1})^r_b from Step 1's f'^c_{ab}; the symbolic assertion all q.(C(q)!=0 -> M(q)=Ref(q)) catches exactly that deletion wherever C is nonzero and necessarily spares constant-Lambda controls, but catches no other mutation and does not establish Lemma 2.2.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 4850,
+      "host_status": null,
+      "known_cost_usd": "0.000989149",
+      "prompt_tokens": 1417,
+      "response_sha256": "6d11d01aba24c3f77d281049c89a86ee65cfe0624aeee078ac52e7eb009554f7",
+      "round": "TR-009",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 19299,
+      "host_status": "checked",
+      "known_cost_usd": "0.00236782",
+      "prompt_tokens": 742,
+      "response_sha256": "92cad6258f9b45954ad4a007ff9484f46aa20980245cfd674985d43408c05f8c",
+      "round": "TR-010",
+      "statement": "Under the stated GL(m,R) and one-chart hypotheses alone, Lemma 2.2 is not established: on the literal derivative/divergence reading the half-density identity already fails for a genuine varying-determinant chart, and arbitrary smooth \u039b include non-Jacobian fields, so an unstated density connection or integrability clause is hidden.",
+      "status": "answered"
+    }
+  ],
+  "settled_calls": 10,
+  "source_ledger_sha256": "e3056cc5e1e437f66a1ad13b12c401e28cc201246503f5bb5ec99cd565b90623",
+  "statuses": {
+    "answered": 9,
+    "malformed": 1
+  }
+}

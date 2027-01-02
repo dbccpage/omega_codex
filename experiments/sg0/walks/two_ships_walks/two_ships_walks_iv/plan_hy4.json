@@ -1,0 +1,26 @@
+{
+  "schema": "nano.plan/v1",
+  "id": "two-ships-walks-iv-lemma-2-2-hy4",
+  "question": "Prove Lemma 2.2 directly in one coordinate chart without a quotient-manifold assumption: for arbitrary smooth invertible Lambda(q) in GL(m, R), show div(v'_a) + t'_a = sum_b Lambda_a^b (div v_b + t_b) + v'_a(ln |det Lambda|) and the half-density intertwining identity D'_a(|det Lambda|^{-1/2} psi) = |det Lambda|^{-1/2} sum_b Lambda_a^b (D_b psi), with exact symbolic controls and mutations.",
+  "max_context_chars": 40000,
+  "blind_policy": "Declared dependencies on blind steps are preserved for audit provenance only; no prior findings or repetition warnings are injected into blind prompts.",
+  "source_markdown": "prompt.md",
+  "steps": [
+    {
+      "number": 1,
+      "basin": "Cross-examination",
+      "blind": true,
+      "dependencies": [],
+      "assignment": "Step 5 (Basin-break audit & diagonal regression): Independently audit Steps 1-4 for any hidden quotient-manifold assumption, missing hypothesis, or absorbed derivative term. Specialize to Lambda = diag(1, 1 + xy) on 1 + xy > 0 and confirm exact match with C_1 = p_x, C_2 = (1 + xy) p_y and factor (1 + xy)^{-1/2}.",
+      "deliverable": "Independent audit verdict + diagonal regression check"
+    },
+    {
+      "number": 2,
+      "basin": "Cross-examination",
+      "blind": true,
+      "dependencies": [1],
+      "assignment": "Step 10 (Final adversarial synthesis): Stress-test the entire derivation, controls, mutations, and fences against Lemma 2.2's stated hypotheses. Flag any remaining gap or unstated assumption.",
+      "deliverable": "Final adversarial verdict and scope summary"
+    }
+  ]
+}
