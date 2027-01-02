@@ -58,18 +58,18 @@ theorem eval_lap (p : Poly2) (x y : Rat) :
   eval_append _ _ x y
 
 /-- The `(i, j)` second derivative evaluated at `(x, y)`, `i j ∈ {0, 1}` (`0 = x`, `1 = y`). -/
-def d2 (p : Poly2) (i j : Nat) (x y : Rat) : Rat :=
+def d2 (p : Poly2) (i j : Fin 2) (x y : Rat) : Rat :=
   let px := if i = 0 then derivX p else derivY p
   eval (if j = 0 then derivX px else derivY px) x y
 
 /-- A third derivative evaluated at `(x, y)`, indices in `{0, 1}`. -/
-def d3 (p : Poly2) (i j k : Nat) (x y : Rat) : Rat :=
+def d3 (p : Poly2) (i j k : Fin 2) (x y : Rat) : Rat :=
   let px := if i = 0 then derivX p else derivY p
   let pxy := if j = 0 then derivX px else derivY px
   eval (if k = 0 then derivX pxy else derivY pxy) x y
 
 /-- First derivative of `Δ p` evaluated, index in `{0, 1}`. -/
-def dLap (p : Poly2) (i : Nat) (x y : Rat) : Rat :=
+def dLap (p : Poly2) (i : Fin 2) (x y : Rat) : Rat :=
   eval (if i = 0 then derivX (lap p) else derivY (lap p)) x y
 
 /-- `I24b = ⟨D²V, D²(ΔV)⟩` at `(x, y)`. -/

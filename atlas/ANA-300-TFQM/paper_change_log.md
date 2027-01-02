@@ -1,3 +1,10 @@
+## Multidimensional obstruction update (PR #2022 review pass) — 2027-01-01
+
+- `paper.md` §6.2 bullet and **TFQM-91** updated: polynomial rigidity now has two proofs (ball integration; Laplacian recurrence), the recurrence proof is mechanized at ANA-301 in `lean4/MultidimRigidity.lean` (the three rigidity theorems in formal-hypothesis form, ANA-301 CAW-20/21/23), and the polynomial-Laplacian corollary is included.
+- **TFQM-92** updated: the 2D classification now rests on two independent written derivations agreeing on all parameters, and $V_{G1}$ is verified in Family B ($A=6$, $B=-\sqrt6$); the sixth-order closure remains **reported, not verified**; $d\ge3$ local rigidity **open**. No TFQM-nn row other than TFQM-91/TFQM-92 changed and no DAG node is closed by this entry.
+
+---
+
 ## Multidimensional obstruction imports from ANA-301 — 2027-01-01
 
 - `paper.md` §6.2 gained a bullet registering the multidimensional obstruction hierarchy (ANA-301 §3.3): general coefficients $\mathcal O_2=\Delta^2V/(40m)$ and the indefinite reduced $\mathcal O_4$; rigidity for harmonic and polynomial classes in every dimension; the $V_{G1}$ counterexample to two-coefficient local rigidity in $d\ge2$; the reported 2D classification / sixth-order closure fenced as **reported, not verified**; $d\ge3$ local rigidity **open**.
