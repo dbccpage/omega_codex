@@ -112,7 +112,7 @@ Audit of the SG0 walks (`experiments/sg0/`, `regge_walks/`, `two_ships_walks/`, 
 
 ## 6. SG0 Walk Findings (Mined from Retired `experiments/sg0/walks/` Sources)
 
-**AuthorityEffect:** `None`. Extracted from deduplicated walk records (`plan_and_results.md`, `live-{ledger,replay,run}.jsonl`, `regge_walk_expedition_i/ii`, `two_rules_walks_i`, `run_two_ships_walk.py`). Machine-readable Two Rules trace rows live in [`atlas/ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl`](../../ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl).
+**AuthorityEffect:** `None`. Extracted from deduplicated walk records (`plan_and_results.md`, `live-{ledger,replay,run}.jsonl`, `regge_walk_expedition_i/ii`, `two_rules_walks_i`, `run_two_ships_walk.py`). Machine-readable Two Rules trace rows live in [`atlas/ANA-002-MOSCOW/.codex/trace/historical/sg0_walks_trace.jsonl`](../../ANA-002-MOSCOW/.codex/trace/historical/sg0_walks_trace.jsonl).
 
 - **Action / Guard / Preservation Triad (`TR-015`, `TR-018` — finite host-checked):** Separate (1) object-level actions (`R1` repair / `R2` construct), (2) guard status (`witnessed obstruction` / `exhaustive absence` / `unresolved` — total finite comparison under unchanged terms decides existence or absence; partial search does not), and (3) preservation contract (repairs must not silently weaken demand, carrier, coverage, or acceptance terms).
 - **Basin-Escape Confirmation (`regge_walk_expedition_i` -> `ii`):** In Expedition I, `move_class` tallied `36 ambiguous`, `24 neither`, and `0` pure escapes out of the abelian/SNF refinement basin. Expedition II explicitly separated Branch A vs Branch B against an identical ordering-sensitive demand `D` (`OP-SEPARATE`, `OP-COMPARE`, `AB-FAKE-ESCAPE`).

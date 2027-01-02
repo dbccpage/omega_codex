@@ -1,0 +1,14 @@
+name: prompt_golden
+artifact_id: symbol_game.prompt.golden_v0
+kind: prompt
+owner: symbol_game
+version: v0
+authority_effect: None
+step: "TEMPLATE-TR-001"
+sha256: "<64-hex sha256 of exact UTF-8 LF prompt body, no trailing newline>"
+sources:
+  - "<repo-relative source path or ledger ref>"
+note: "A prompt is a particular demand presented to a participant. Its sha256 is a provenance key in trace/artifact_occurrence, not the identity of any operad, antibody, or skill."
+prompt: |-
+  <Exact frozen demand text (UTF-8, LF line endings, no trailing newline).>
+

@@ -1,0 +1,24 @@
+{
+  "name": "routing_decision_golden",
+  "artifact_id": "woland.routing_decision.golden_v0",
+  "kind": "routing_decision",
+  "owner": "woland",
+  "revision": 1,
+  "authority_effect": "None",
+  "demand_ref": "<symbol_game prompt_hash or subproblem id>",
+  "aleph_ir_candidates": [],
+  "selected_artifact": {
+    "artifact_id": "operad.sg.frame_defect",
+    "revision_digest": "sha256:<64-hex>"
+  },
+  "applicability_check": {
+    "typed": false,
+    "guard": false,
+    "compatible": false,
+    "applicable": false
+  },
+  "eis_and_govt_gates_passed": false,
+  "disposition": "REFUSED_UNASSESSED",
+  "note": "Woland's selection is a routing decision based on Applicable(o,s,d) = Typed(o,s) && Guard(o,s) && Compatible(o,d). It does not by itself establish that a selected theorem applies."
+}
+

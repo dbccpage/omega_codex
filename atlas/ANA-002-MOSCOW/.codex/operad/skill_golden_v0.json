@@ -1,0 +1,26 @@
+{
+  "name": "skill_golden",
+  "artifact_id": "operad.skill.golden_v0",
+  "kind": "skill",
+  "owner": "operad",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "dual_kind": "antiskill",
+  "purpose": "Golden template for a reusable method composing one or more typed operads.",
+  "signature": {
+    "inputs": ["demand", "declared_context"],
+    "output": "checked_artifact_or_refusal"
+  },
+  "scope": {
+    "requires": ["pinned_inputs", "declared_tool_availability"],
+    "preserves": ["authority_ceiling_none"],
+    "exclusions": ["no_hidden_prompt_family_binding"]
+  },
+  "composes_operads": ["operad.sg.frame_defect"],
+  "dual_ref": "eis.antiskill.accept_refutation_without_definition_check",
+  "implementation_ref": null,
+  "verification_refs": [],
+  "open_obligations": "Attach executable entrypoint and exact-revision test receipt before admission."
+}
+

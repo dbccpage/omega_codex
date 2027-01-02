@@ -1,0 +1,29 @@
+{
+  "name": "operad_golden",
+  "artifact_id": "operad.sg.frame_defect",
+  "kind": "operad",
+  "owner": "operad",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "purpose": "Golden template for a typed reusable operadic operation decoupled from its discovery prompt.",
+  "signature": {
+    "inputs": ["frame", "comparison"],
+    "output": "defect"
+  },
+  "scope": {
+    "requires": ["explicit_frame_definition", "compatible_comparison_domain"],
+    "preserves": ["type_compatibility"],
+    "exclusions": ["unverified_cross_domain_transfer_without_signature_check"]
+  },
+  "relations": [
+    { "kind": "verified_by", "target_ref": "operad.skill.first_principles_sympy_frame_replay" },
+    { "kind": "constrained_by", "target_ref": "govt.rule.verify_defined_compensator" },
+    { "kind": "challenged_by", "target_ref": "eis.antibody.det_one_covariance" }
+  ],
+  "implementation_ref": null,
+  "verification_refs": [],
+  "open_obligations": "Bind to concrete implementation and exact-revision verification receipt before promotion beyond candidate.",
+  "provenance_note": "Origin walk/round/prompt_hash/response_hash belong in trace/artifact_occurrence records, not here."
+}
+

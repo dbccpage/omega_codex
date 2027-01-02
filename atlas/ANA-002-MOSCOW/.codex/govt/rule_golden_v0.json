@@ -1,0 +1,21 @@
+{
+  "name": "rule_golden",
+  "artifact_id": "govt.rule.golden_v0",
+  "kind": "rule",
+  "owner": "govt",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "dual_kind": "antirule",
+  "dual_ref": "govt.antirule.golden_v0",
+  "constraint": "Positive admissibility constraint specifying what definition, operator convention, or integrability condition must hold before an inference or transition is allowed.",
+  "scope": {
+    "requires": ["explicit_definition_check"],
+    "preserves": ["admissibility_boundary"],
+    "exclusions": ["prose_rule_is_not_executable_gate"]
+  },
+  "example_id": "govt.rule.verify_defined_compensator",
+  "implementation_ref": null,
+  "verification_refs": []
+}
+

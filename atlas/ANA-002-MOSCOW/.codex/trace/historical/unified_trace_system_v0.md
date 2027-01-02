@@ -153,7 +153,7 @@ The trace feeds the motif mining system, which identifies recurring failure patt
 
 ## Companion Trace: `sg0_walks_trace.jsonl`
 
-**Location:** `atlas/ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl`
+**Location:** `atlas/ANA-002-MOSCOW/.codex/trace/historical/sg0_walks_trace.jsonl`
 **Entries:** 20 joined step records (from historical `experiments/sg0/walks/live-ledger.jsonl` [40 reserve/settle events], `live-replay.jsonl` [20 rows], and `live-run.jsonl` [20 rows])
 **AuthorityEffect:** `None`
 

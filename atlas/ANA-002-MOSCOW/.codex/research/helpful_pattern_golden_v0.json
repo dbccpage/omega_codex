@@ -1,0 +1,16 @@
+{
+  "name": "helpful_pattern_golden",
+  "artifact_id": "research.helpful_pattern.golden_v0",
+  "kind": "pattern_helpful",
+  "owner": "research",
+  "revision": 1,
+  "lifecycle_status": "observed",
+  "authority_effect": "None",
+  "dual_kind": "pattern_anti",
+  "dual_ref": "research.anti_pattern.golden_v0",
+  "pattern_summary": "Reusable pattern suggested by successful observations (not an admitted theorem or executable gate).",
+  "example_id": "research.hp.signed_det_and_deriv_mutations",
+  "occurrence_refs": [],
+  "open_obligations": "Promote to typed operad/skill only after signature, scope, and independent verification are recorded."
+}
+

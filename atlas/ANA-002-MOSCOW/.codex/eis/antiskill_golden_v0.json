@@ -1,0 +1,30 @@
+{
+  "name": "antiskill_golden",
+  "artifact_id": "eis.antiskill.golden_v0",
+  "kind": "antiskill",
+  "owner": "eis",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "dual_kind": "skill",
+  "purpose": "Golden template for EIS anti-skills recognizing defective reasoning procedures. Inert candidate until held-out evaluation and explicit admission per omega_engine/moscow/eis/antiskills/PROVENANCE.md.",
+  "signature": {
+    "inputs": ["reasoning_procedure"],
+    "output": "audit_witness"
+  },
+  "scope": {
+    "requires": ["declared_procedure_or_trace"],
+    "preserves": ["provenance_separation"],
+    "exclusions": ["does_not_confer_runtime_admission"]
+  },
+  "example_entry": {
+    "artifact_id": "eis.antiskill.accept_refutation_without_definition_check",
+    "kind": "antiskill",
+    "dual_ref": "operad.skill.first_principles_sympy_frame_replay",
+    "trigger": "Refutation accepted without checking the target compensator or symbol definitions.",
+    "evidence_refs": [],
+    "open_obligations": "Inspect source artifact definitions and run held-out evaluation before admission."
+  },
+  "provenance_note": "Attach prompt_hash and response_hash via trace artifact_occurrence events rather than embedding genealogy inside the definition."
+}
+
