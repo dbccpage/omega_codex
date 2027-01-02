@@ -41,12 +41,12 @@
 use std::collections::{BTreeMap, BTreeSet};
 use std::fmt;
 
+use omega_operad_canon::OperadColour;
 use omega_symbol_game_runtime::jcs;
 use omega_symbol_game_runtime::operand::{
     select_operands_for_injection_checked, OperandFilterRefusal, SkillOperandV1,
 };
 use omega_types::ddc_op::DdcOp;
-use omega_operad_canon::OperadColour;
 use pfp_operads::families::immune_port::{
     ImmuneScreenDisposition, ImmuneScreenPort, ImmuneScreenRequestV1,
 };
