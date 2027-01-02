@@ -1,0 +1,3 @@
+# Budget-control seed — one ordinary identity demand executed with
+# the default budget so store_budget holds a verified receipt.
+B-0 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1

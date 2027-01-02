@@ -65,6 +65,7 @@ pub mod scoring_ports;
 pub mod skill_run;
 pub mod soundness;
 pub mod specialization;
+pub mod woland_swarm_operad;
 pub mod stage;
 pub mod supplied_time;
 pub mod teamwork;
