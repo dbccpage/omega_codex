@@ -60,7 +60,7 @@
   "DER-9131",
   "DER-9132"
  ],
- "derived_unbound_ids": [
+ "derived_unreferenced_ids": [
   "DER-10608",
   "DER-10609",
   "DER-11515",
@@ -919,7 +919,7 @@
   "DER-36410",
   "DER-36987"
  ],
- "per_paper_claim_occurrences": {
+ "per_paper_claim_table_rows": {
   "atlas/000-ANOMALON/paper_claim_ledger.md": 25,
   "atlas/000-APEIRON/paper_claim_ledger.md": 43,
   "atlas/ANA-000-ALEPH/paper_claim_ledger.md": 38,
@@ -962,6 +962,19 @@
   "atlas/ANA-669-CHALMERS/paper_claim_ledger.md": 1,
   "atlas/ANA-670-MARK-TO-COMPUTATION/paper_claim_ledger.md": 0,
   "atlas/ANA-999-FRONTIER/009_the_problem_of_dr_victoria_p/paper_claim_ledger.md": 0
+ },
+ "receipt": {
+  "failures": {
+   "dangling_edge_endpoints": [],
+   "duplicate_node_ids": [],
+   "malformed_edges": [],
+   "malformed_nodes": [],
+   "unreadable_files": [],
+   "unsupported_records": []
+  },
+  "instrument_sha256": "b97ec7202af5a2806fd990f57347fbfbb3eaff6abe136d760bb476e5cc13a5a5",
+  "source_revision": "180a330183ad01d2d9bca14b40e8d1a78ff63b7b",
+  "working_tree_clean_for_scanned_paths": false
  },
  "referenced_by": {
   "DER-01": [
@@ -18408,16 +18421,18 @@
   ]
  },
  "summary": {
+  "binding_status": "UNVERIFIED_PENDING_S4_2",
   "challenged_nodes": [
    "TFQ-0571"
   ],
   "conditional_nodes": 59,
   "deductive_edges": 8394,
+  "deductive_route_participants": 4791,
   "derivation_folders_cited": 22,
   "derivation_folders_total": 45,
   "derived_total": 2096,
-  "derived_unbound": 857,
-  "derived_unbound_by_layer": {
+  "derived_unreferenced": 857,
+  "derived_unreferenced_by_layer": {
    "1_MINIMAL_CHAIN_CORE": 2,
    "1_PRE_SEAL_MARK_AND_TORSOR": 7,
    "2_SEAL_AND_ZERO_EQUIVALENCE": 1,
@@ -18431,7 +18446,7 @@
    "9_COMPUTATION_AND_COMPLEXITY": 1,
    "9_INFORMATION_EVALUATOR_DEFECTS": 1
   },
-  "derived_unbound_by_spine": {
+  "derived_unreferenced_by_spine": {
    "B-GEO": 4,
    "B-PHYS": 3,
    "R1": 1,
@@ -18471,10 +18486,14 @@
    "tfqm"
   ],
   "paper_claim_ledger_files": 42,
-  "paper_claim_occurrences_estate_wide": 1223,
-  "paper_claims_bound": 0,
+  "paper_claim_table_row_occurrences": 1223,
+  "paper_claims_bound": null,
+  "preliminary_marker_scan": {
+   "bind_markers": 0,
+   "claim_declaration_markers": 0,
+   "note": "Counts of the section 3 HTML-comment markers in atlas Markdown. A preliminary scan only; the S4.2 parser establishes binding status formally."
+  },
   "referenced_nodes": 3945,
-  "unbound_nodes": 857,
-  "used_as_evidence_nodes": 4791
+  "unreferenced_nodes": 857
  }
 }
