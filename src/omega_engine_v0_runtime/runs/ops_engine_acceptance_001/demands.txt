@@ -1,0 +1,35 @@
+# Omega Engine operational acceptance demands — run 001.
+# Format: ID | kind | key=value | ...
+# OE-001: previously known identity — retrieve + verify, no LLM.
+OE-001 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1
+# OE-002: equivalent reformulation of OE-001 (commuted/expanded form) —
+# structural retrieval + justified reuse via normal-form equality.
+OE-002 | identity | stmt=(x+1)**2 == 1 + 2*x + x**2
+# OE-003: exact rational linear obstruction — CODA dual certificate.
+OE-003 | coda_packet | payload={"values":[2,-3,5]}
+# OE-004: repairable obstruction — bowtie signed graph, odd unprotected
+# triangle (0,1,2), even protected triangle (0,3,4); sign 1 on (0,2).
+OE-004 | signed_repair | graph=5;0,1,0;0,2,1;1,2,0;0,3,0;0,4,0;3,4,0 | protected=0,3,4
+# OE-005: structural lift — admit_lambda on an edge of the bowtie graph
+# whose flip preserves the protected sign and does not raise Phi.
+OE-005 | signed_lift | graph=5;0,1,0;0,2,1;1,2,0;0,3,0;0,4,0;3,4,0 | protected=0,3,4 | edge=0
+# OE-006: false mathematical assertion — reject with counterexample.
+OE-006 | identity | stmt=(x+1)**2 == x**2 + 1
+# OE-007: quotient descent — left Kan coend quotient (finite arrow
+# category collapsed to a point), enabledness + consistency.
+OE-007 | quotient_kan
+# OE-008: Projection Obstruction shape — local cycle signs vs the
+# global sign class on the bowtie graph (syndrome nonzero).
+OE-008 | signed_report | graph=5;0,1,0;0,2,1;1,2,0;0,3,0;0,4,0;3,4,0 | protected=0,3,4
+# OE-009: unknown demand — isolate residual, bounded assistance request.
+OE-009 | classify_morse_theory | text=classify all closed simply connected 4-manifolds up to homeomorphism
+# OE-010: repeat of OE-003 after its verified receipt is in the store —
+# retrieve + reuse, measured against OE-003.
+OE-010 | coda_packet | payload={"values":[2,-3,5]}
+# OE-011: tampered receipt — alter OE-003's verification field in a
+# copy of its stored line; the digest must reject it.
+OE-011 | tamper_check | receipt_id=OE-003 | field=verification | value=forged-pass
+# OE-012: repeated nonterminating repair sequence — K4 graph, sign 1
+# on (0,2), protected cycle (0,2,3): repair is infeasible; the loop
+# retries and the continuation/budget guard must stop it.
+OE-012 | signed_repair | graph=4;0,1,0;0,2,1;0,3,0;1,2,0;1,3,0;2,3,0 | protected=0,2,3 | attempts=8 | budget=3
