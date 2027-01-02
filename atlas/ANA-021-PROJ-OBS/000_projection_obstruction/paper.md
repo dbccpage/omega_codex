@@ -1260,7 +1260,7 @@ $$
 for every Hermitian $n$ on the edge. Then $A_e(\tau)$ is the expectation of $\tau_\tau(O)$ in that spectator state. Both partial traces of $n_e(s)$ vanish, so every $B\otimes I+I\otimes C$ drops out of the pairing.
 
 <!-- claim: Q-DUAL sha256=39040574e105bf2fa23d540b1568ca4a79c73428613b8c8b82c7d66ce190aee8 -->
-<!-- bind: Q-DUAL DER-45001 sha256=c3f5efbeee8d4b310bdb28833ca084ab862b054e738c8b03b81fcc2e9243887c rev=2 role=direct evidence=dag/documentation/010_dag_sprint4_s43_completion.md -->
+<!-- bind: Q-DUAL DER-45001 sha256=c3f5efbeee8d4b310bdb28833ca084ab862b054e738c8b03b81fcc2e9243887c rev=2 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md -->
 **Theorem 5.10.C (Optimal coefficient).** Let $\mathcal H_u$ and $\mathcal H_w$ be finite-dimensional complex Hilbert spaces, and let $A$ be Hermitian on their tensor product. Define
 $$
 q_{uw}(A)=\inf\bigl\{\lVert A-B\otimes I_w-I_u\otimes C\rVert_\infty:B=B^\dagger,\ C=C^\dagger\bigr\}.
