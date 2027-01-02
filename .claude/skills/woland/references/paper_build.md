@@ -66,6 +66,6 @@ those gaps closed first. Do not report a paper as built unless the receipt says 
   `omega_symbol_game` program named by `OMEGA_SYMBOL_GAME_HOST`.
 - Nothing is uploaded. Publication stays with the author.
 
-`omega_engine_research_papers/` and `_kits/` at the repository root are the
+`omega_engine/papers/` and `_kits/` at the repository root are the
 restored originals of this builder and its templates. They are kept for
 reference. The command above uses the maintained copies in `codex_papers`.
