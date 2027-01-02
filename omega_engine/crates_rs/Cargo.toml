@@ -1,13 +1,6 @@
 [workspace]
 resolver = "2"
 members = [
-    "omega_task_harness",
-    "omega_state",
-    "omega_terminalizers",
-    "omega_woland_bench",
-    "pfp_immune",
-    "omega_symbol_game",
-    "omega_wdp_action_host",
     "tests",
 ]
 

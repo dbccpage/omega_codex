@@ -1,4 +1,4 @@
-include!("../contract_shapes_build.rs");
+include!("../../../../omega_engine/crates_rs/contract_shapes_build.rs");
 
 use std::process::Command;
 

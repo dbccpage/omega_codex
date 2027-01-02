@@ -2,7 +2,7 @@
 //! The context seam admits request bodies through `admit` (ticket EC-09a).
 //! AuthorityEffect: None.
 
-include!("../../jcs_subset.rs");
+include!("../../../../../omega_engine/crates_rs/jcs_subset.rs");
 
 /// Limits for a computation-context request body. A verify request carries a
 /// full certificate: at the reference caps that is 2^12 fixed rows and 2^10

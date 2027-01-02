@@ -240,7 +240,7 @@ fn row_disposition_matches(row: &PaperAgreementRowV1) -> bool {
 // Mutation Accounting: no source-bound mutation campaign run for this repair; ratio=null.
 
 #[cfg(test)]
-#[path = "../../tests/omega_state/support/upstream_history.rs"]
+#[path = "../tests/support/upstream_history.rs"]
 mod historical_test_custody;
 
 #[cfg(test)]
