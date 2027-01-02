@@ -1,6 +1,6 @@
 """Layer 5 families: arm controls, staged guards, authority and gate audits, commit-reveal.
 
-All six are checked by the Rust host (``omega_engine/crates_rs/pfp_operads/src/families``).
+All six are checked by the Rust host (``src/omega_engine_v0_runtime/crates/pfp_operads/src/families``).
 This module holds their registry entries and offline fixtures, and decides nothing.
 """
 from __future__ import annotations

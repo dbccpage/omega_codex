@@ -705,558 +705,558 @@
   },
   "pfp_kernel_crates": [
     {
-      "anomalon_crate": "omega_engine/crates_rs/pfp_operads",
+      "anomalon_crate": "src/omega_engine_v0_runtime/crates/pfp_operads",
       "anomalon_files": [
         {
-          "path": "omega_engine/crates_rs/pfp_operads/Cargo.toml",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/Cargo.toml",
           "sha256": "4e894e37003d75f14b2075a8913b271f4a47cbfc694b2ef7d219f56bd9911d27"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/check.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/check.json",
           "sha256": "3a101ef9323de5c7c2244f4ee5d42e797405c9febf5ae2b15ceb281feb857315"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/envelope.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/envelope.json",
           "sha256": "badca08cf1ef2c04eafa59c2b08245f0b38f9aa73fd4c62eff56b6a410700db1"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/failure.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/failure.json",
           "sha256": "a11c84105863ff9680b5c7b8c6a232559a0949144bb060790418be039f8c3d6f"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/family_judge.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/family_judge.json",
           "sha256": "c75fb4594022e59848dcc7832fb7629061bde8add66163d1fff432d30a8a0d61"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/family_next.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/family_next.json",
           "sha256": "68106f2b2fee2fd976b7d33c598764c3fe077d2e019ec8b806d57af82a4515dd"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/grounding.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/grounding.json",
           "sha256": "65853fd38a840bacbb2952c05959e2584d4cd1de4fa6caa03f38970010955570"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/judge.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/judge.json",
           "sha256": "1e051aadfd769a594636191703ff4188c414a53e1c56280e445993accb637469"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/laws.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/laws.json",
           "sha256": "0be9a8415cae8e6fe426fe7b34e2cbbe5cfeb05b5cf8db84d0039c6ee7a22413"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/load.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/load.json",
           "sha256": "2f52f0945d716ccb7956d42c24e3f9930bb3a4ece06f6084e33f00569ba43820"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/loaded.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/loaded.json",
           "sha256": "3307d066b61f87772a88264765810acb768d33b26cc4920b8dd748d8afdbd3a4"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/mining.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/mining.json",
           "sha256": "68a187d59601aa945954e7aa16c02fb05f7324b154a0f61bd1c85f0fefdff670"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/repair/request.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/repair/request.json",
           "sha256": "227ac168c19e5556c64ef7b44859fd20b7aaf4e72b378d54ec21c173c22ae175"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/repair/source/answer.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/repair/source/answer.json",
           "sha256": "ff1d6d05919a3816a80230e829ff7d66b917c3ddb4273b499a3d8fe17c10c2d8"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/repair/source/control.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/repair/source/control.json",
           "sha256": "0d9e3b11672e11a67d16e1d65f2956327b7594be68b4c87dd2910b1fa5febfe3"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/run.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/run.json",
           "sha256": "c811749eb094696622403f7430c147e315226b9205169aeb0fa7ea0ccb1a98d9"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/trial.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/trial.json",
           "sha256": "afcf93501b2b88dcbb9a8cfdb976c6a83d9eb49c6ec2f4582ad1a4df5ba8229c"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/witness.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/witness.json",
           "sha256": "1dc62ad933d337472dfd606a79ebf1cced1c92042584001e95a86fe433c68831"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/examples/witness_turn.json",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/examples/witness_turn.json",
           "sha256": "1b7fcf182d864c06388a128cfa7c8a73dbb0a2be0edd977bacdaad1130360dee"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/bin/pfp_operad.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/bin/pfp_operad.rs",
           "sha256": "ba01e68c6282a16bb63601a4a4a58f1cf842b879a2bf76e633f294dd0fdcc487"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/datum.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/datum.rs",
           "sha256": "18f6f6d1fe2691e6de78820ff8932daf8760bb88b22225032e628f3cb6839733"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/envelope.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/envelope.rs",
           "sha256": "1087860135b5c3cda5946fa8fe0d33b060423b938f858734274ee2b26f367b09"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/exact.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/exact.rs",
           "sha256": "7f85ea9b6fb4dda8bf66d50ceea60a3e634a960fa20a4d653bcc6bde3d068abf"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/attempts.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/attempts.rs",
           "sha256": "a0ab5ac70356a6809da3537826cfc7b81dafa74549ec2d7df0f1209637330ae3"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/cochain.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/cochain.rs",
           "sha256": "0fb8e2763fd4db48ef38dc9d760b0bb225014ada5fadac89dc67ed3b07c3b265"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/domains.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/domains.rs",
           "sha256": "d78413186c2d8710e33f3b62c2bfeade79092bc376650f54a62ae267d113e2ce"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/layer4.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/layer4.rs",
           "sha256": "819d5b4a4131536b792c349f0a0ba46e34fecfffe1d3fffcabc028aa283c5812"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/layer5.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/layer5.rs",
           "sha256": "9348e1bf3f8ccfdd9820279899e5434c12bb8add5bd1af1e9ba9eeacbf86f61d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/layer678.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/layer678.rs",
           "sha256": "9edc1c87acb6fc73778ac2f04571866f22945199e7898f222b845ed5d9331fca"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/monic.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/monic.rs",
           "sha256": "5921199ebad65aa2f4c09d5c9e6653035125e7a93bc67b586907b3a770cb498c"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/sealed.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/sealed.rs",
           "sha256": "543b5cdbea5508a63e58f19907fbd0712a2241b55f16c0dcf90ef726af95a871"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf06.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf06.rs",
           "sha256": "93552cf105894874bd4a9e411be648618e5c292ef2899461443b5bd306579ff7"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf07.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf07.rs",
           "sha256": "5f08c4fc4115597f1b90ce4f5dda791b32307ea7b878b2542f6e048b591b7a93"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf08.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf08.rs",
           "sha256": "7bdf8ef12daf1ece86e88213ffa4e228a05207c59268d22b177ff5a783a5e2ee"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf09.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf09.rs",
           "sha256": "b3816fa173272e99631e6ed63023fde0980f6ea1cda9348b9d1222db17e80015"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf10.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf10.rs",
           "sha256": "c2a1bdd18bd2811b457bdeda8750f03b48aac9cafafdab581baab972eba613c7"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf11.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf11.rs",
           "sha256": "088bedda29edf5d1afb220e6b70897acd83e7e9c637c5e3b83fe440556780381"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf12.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf12.rs",
           "sha256": "03f5585d179ed54b1864f839f0f0bcfd1b607b76c17230f7984629a7f061a30d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf13.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf13.rs",
           "sha256": "be265fbea36d404035d35d2d842ddeee6a51d6dc05d5d7d3846511486b0c55cf"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf15.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf15.rs",
           "sha256": "6f6d3cba495813b7dba7907f980afb3ced3ab609675ad7c453cd544fac651ceb"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf16.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf16.rs",
           "sha256": "3f87747f282c75287b7e64e305ae708d3acd730c4e327879c8f2c92e11fe4ba4"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf17.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf17.rs",
           "sha256": "2a1d6b6cf4cba06597ec08abb7cdf7a6ae6a6701ee5dccd1382821d1b9209796"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf18.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf18.rs",
           "sha256": "7cc244f736a931429c77c1e45aee3d5d88a32337f25a138b9ee50eee5dc1281e"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf20.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf20.rs",
           "sha256": "5c86158b7a3ad4afb5b72e985ec0adc2e499bfae669e05790cb87b3929208ce9"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf21.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf21.rs",
           "sha256": "ae824131100762a11f1c624efb6ea18486ea2ef16687c7d47b39b189071a0af0"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf22.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf22.rs",
           "sha256": "a21d3bde8557571d8dce880b3bd1624dffc3242539c0200be49a7c882a16d28d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf23.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf23.rs",
           "sha256": "0b5518bd64843bdb4f09b644cfa59f167c02253f40298abe51924ee32e1985b3"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf24.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf24.rs",
           "sha256": "0e65a41e75bea7898b88c30f42d752938d003c9ae3ab2d35a9c7b4972f668527"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf25.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf25.rs",
           "sha256": "3461420360d2e770342697f77d04234795e3f8fad930c4b39721147b42fe0d28"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf26.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf26.rs",
           "sha256": "3cd721c13eb8c5d22415b5e97d2fdb06867bb5edb514675993a4f2478bb30463"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf27.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf27.rs",
           "sha256": "492045ee781bd343a1ab38a102ec01069ebf4194d4685525688dc447960b359d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf28.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf28.rs",
           "sha256": "9a856716f57038b8e4a3ea88f2cb036d504d13a3439a60caa587666d570abf11"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf29.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf29.rs",
           "sha256": "ab68ec54b0aff9e5d1fa01d112d8c1a6143aadabad7d73388587a47cbccfbc4c"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf30.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf30.rs",
           "sha256": "1e5fef4194f342cdc809a155f8a27a4e1a6942fe30e46aa97a4bdfba108529b4"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf31.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf31.rs",
           "sha256": "5e37cbb08c9f9f55f4aef412f7f6be8468aa2f44b42f43de0527f3b46e915147"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf32.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf32.rs",
           "sha256": "c3e8fa6759fd6a701ff03128d0f11f8d0266066eb813a2b300f37bd1c82fe5c9"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf33.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf33.rs",
           "sha256": "f0cb785a0ca25ef6220bfbdc2e232cde1e8ac8fa110d92c5793edc05d926f600"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf34.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf34.rs",
           "sha256": "669736ae7406ddaf8ad1c2917021d51d213eb6148f3862df2953a1b5b3ce083e"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf35.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf35.rs",
           "sha256": "a09d3354ad914ee72ad3f7d7358e0b71470b9748facd8461cd8cc4eed21cc267"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf36.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf36.rs",
           "sha256": "e3e67dc56030015147fd7a0ba5b6df8a7ee55b740810386d99efdcd547579fc1"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf37.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf37.rs",
           "sha256": "622082f64d01c9ef384dfd0dde31c1a31a4d731c4fb1359ad829e1c46194c36a"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf38.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf38.rs",
           "sha256": "bb81984c71f6950ea7e79153f5ff7eaa1d5a8685bc2dc34ac8c4bc17eb9f984d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf39.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf39.rs",
           "sha256": "6014a0cbcd01f620b85316663b4d6ba45a2d1da391ff3d3d8ed43ccdecb57b6f"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf40.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf40.rs",
           "sha256": "33ebc83d285cf95ef9fbebfac745fa068b002162a406102a327f2347167588d4"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf42.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf42.rs",
           "sha256": "3c4656b1598feac87a03f1ec313dc40700228653c4f8d383097cc1ed611d23c2"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf43.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf43.rs",
           "sha256": "023ef5b987b69edd41c466c2b0388dc7fdf0259153a4834a6ff950da8132968b"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf44.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf44.rs",
           "sha256": "ad8c6c19a640af74e98236b9e3cff27a8de2951dfbceb6cd9a4d7a1b517a89a8"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf45.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf45.rs",
           "sha256": "0ff7e0284633cf8b4bca6654b6e3b2575467a5fe2cc6b77dc931bce3aa796d0d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf46.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf46.rs",
           "sha256": "a52c7f8304595528431834f42e67b69aa1cbff07fb30550f2da4fc8967dafb84"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf47.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf47.rs",
           "sha256": "45d1ab3e4e28248d718ebac2b4828fd3a3d85359506b4d34172e7bfb09c86d2d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf48.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf48.rs",
           "sha256": "d01e2d162d442d4fff9867869caf5334df89c20258c502f67894cddf2ba1e479"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/wf49.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/wf49.rs",
           "sha256": "53d2b8519ecc86640172ab152e9d0d822da41f344016404c6fae811a8f391f0e"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families/xor.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families/xor.rs",
           "sha256": "d0cbdf75b8f2458ca2759ec7b4b519ff80a2690c3db3dd99d9c7f9fbb2137c4d"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/families.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/families.rs",
           "sha256": "0e3d9f091a23ff44aef3065f60db27102a88323aec663227591f0085db8e3046"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/graph.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/graph.rs",
           "sha256": "5d225f2e320a950acc545e695f5f1c283aed347cd55851f07d5159264a996cd6"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/grounding.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/grounding.rs",
           "sha256": "1d9f489e07c09c5e29514f6070febd3c32f67b893380d14749d3c1689a1574ef"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/host.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/host.rs",
           "sha256": "fdc0459bfee857bb01f1f8bf4644edcde6372aad1d6bed9e6a90b6e2e4e9e2fa"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/judge.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/judge.rs",
           "sha256": "8cf17fa1f2d96492d10f61a9500ba64cf5ee677c027cc1278de6b01f37377792"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/laws.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/laws.rs",
           "sha256": "5fbf7dfd00ec8ef5a9b744e8998c1b2e8f8427c79532dfb6806d097f9c1164b5"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/learning.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/learning.rs",
           "sha256": "90f906a1ee74b200483719f18b338d77314cd668495591637f1d35dc146e5c9f"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/ledger.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/ledger.rs",
           "sha256": "a22cab695260ee7041a3c77cb815e9fba98757bd022680c548cb9d51e7770092"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/lib.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/lib.rs",
           "sha256": "ce3363ffac6243cc53d9ca6d306d70b66d58ac9a04a65631a780b1c52385102c"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/loading.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/loading.rs",
           "sha256": "6f0dc70df42e07330ee94baf6472353cdfc544573fda17a295f2bbee80d0f4de"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/mining.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/mining.rs",
           "sha256": "f778bfc72515490f0a36a4cd72e3fe4c20ff7098bed1b8b56d4e3f6aa29eae4c"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/patch.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/patch.rs",
           "sha256": "c6e55b469fe769d93f2968feb36aa1ff76fd405a00188f9aab3d0b8981c5a756"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/perm.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/perm.rs",
           "sha256": "07eaeba48bead051a4835c36c70b56743dce1511e22f1fd71e5476d7cfe3a3b7"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/repair.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/repair.rs",
           "sha256": "2f07a802c15b5e5271db5eaaefccf636b01958ec584323aaeeaecd59afe11ce2"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/running.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/running.rs",
           "sha256": "e187091a7625c2361c5e3feb2a12ca3781c4112b705413f7822207c443bd7364"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/term.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/term.rs",
           "sha256": "804916f1e6f756845be91538cfeeb3836bee1a1161616095ca6f00e8a6095458"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/turns.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/turns.rs",
           "sha256": "1ca9bd4de1b75eae8d6fdd7d8bbe7a9dfddce13c5ee61bd82132c320659542e1"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/src/workshop.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/src/workshop.rs",
           "sha256": "3f65566c295e2222f943fa1cdb390a68b37b3d4f84ed71b95af0480a2365a7e2"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/attempts.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/attempts.rs",
           "sha256": "8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/cochain.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/cochain.rs",
           "sha256": "c9351ab63a2eca3aa350ac24e3bcdc45f0a1689cc61436df552f446cb4fed404"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/datum.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/datum.rs",
           "sha256": "8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/domains.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/domains.rs",
           "sha256": "b97184db61186332f05852d02192e7191247bde0f89720d7b0826fc5102e1774"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/envelope.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/envelope.rs",
           "sha256": "ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/exact.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/exact.rs",
           "sha256": "2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/families.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/families.rs",
           "sha256": "cca0256f5f75c1229781f2c35b18195ff9451e1223bafcf14a0cef9a4c5ecd35"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/graph.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/graph.rs",
           "sha256": "1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/grounding.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/grounding.rs",
           "sha256": "62597facd05d5ddd6febc50f7a230766cca70839c88b80b8ec54ec363b57f617"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/host.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/host.rs",
           "sha256": "4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/judge.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/judge.rs",
           "sha256": "74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/laws.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/laws.rs",
           "sha256": "feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/layer4.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/layer4.rs",
           "sha256": "2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/layer5.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/layer5.rs",
           "sha256": "9364737590ea85b7173f5e8345035e03c129639c2b56787fd629b868c75e535e"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/layers678.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/layers678.rs",
           "sha256": "4c15ef8c44ece218f382dd02f8df0597e37a3810be80a18c00499c714ab554ef"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/learning.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/learning.rs",
           "sha256": "6a7cb6457b4812db8cd071061c72c7899589cae8c4bd395a69743db164c44c21"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/ledger.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/ledger.rs",
           "sha256": "6e2d853e48a27d00a36228edd6e118234f94505a217039b3de0f2e0baf556636"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/loading.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/loading.rs",
           "sha256": "23326e0e0e1cd199b137370274d6d92e87e01adf5029b243f7036a8183a793da"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/mining.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/mining.rs",
           "sha256": "c1e73375e78d6d0acadddf8d9d56e2f6931a7cee7944acaab2f6bab958755a69"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/monic.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/monic.rs",
           "sha256": "c7987ddeafa0647b476459a1a247adbbb31860dce0cabdd2a1000a001eff6434"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/patch.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/patch.rs",
           "sha256": "0b94f40d4748938f1a79e28401ffbbaa87bb8babcbb1a60d41a351c831de53b6"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/perm.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/perm.rs",
           "sha256": "e207e4ad1513191f242f7e460b205a6e898e07b3f4a55fcd5cd80eb6f3e63917"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/repair.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/repair.rs",
           "sha256": "6fb5af153a72bd8c434a01e39767d78d2f23ecdedc26d6acc83afd02a8a0565c"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/running.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/running.rs",
           "sha256": "10f9a4f796daf282a81adb49870b1ff000f2b9a0a7cf15d760a6997f01b27e78"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/sealed.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/sealed.rs",
           "sha256": "a353adffdcec942e79b0875a1662fd1b92f4c7c657683c41be468663a3068635"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/turns.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/turns.rs",
           "sha256": "5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf07.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf07.rs",
           "sha256": "6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf09.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf09.rs",
           "sha256": "5fae0dd0d22bdf33053d1972123f16aca6b7a735e5c915590dea07cb3d24973f"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf10.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf10.rs",
           "sha256": "4edf339be8cfdb2f74a3263707687b1a9f50a1cd10068c9e403a4754d05d2796"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf11.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf11.rs",
           "sha256": "e6bd1f32b663ef47a588396fd86798ed600b1663ca96b14236b4fc4da7de011b"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf13.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf13.rs",
           "sha256": "a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf20.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf20.rs",
           "sha256": "a364fc248831438f6ae93bd63a203acdf6a3fd2d701b298dea5cbcdaf80048cf"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf24.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf24.rs",
           "sha256": "03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf25.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf25.rs",
           "sha256": "522f7f27b0142c3c166a9d2342d36d1a9d2bb5e65f1e27be63637e2ef74833b6"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf26.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf26.rs",
           "sha256": "f92cd4ea4f3c6a5749fd78a32cdcd7fece06db392c75ba620fe1ee3d3df97214"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf27.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf27.rs",
           "sha256": "06103abd06fcc51f71826ba0bee3c33847c6759d007baba0d53e0a127b8bb7b4"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf30.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf30.rs",
           "sha256": "b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf31.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf31.rs",
           "sha256": "376fafd13e4a81f0b9b20e81b6fa107a54fd8fe39a0ba5518fec30bd90a3e499"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf32.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf32.rs",
           "sha256": "33ed07226ab0134ad60cf3bc39e67a56446bbd4b9451e003b13d00a792e1db77"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf33.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf33.rs",
           "sha256": "935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf38.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf38.rs",
           "sha256": "c3debce3829a6fafcd1fb9108af9f6932a907c033f5583845d39487ca98f85d4"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf40.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf40.rs",
           "sha256": "c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf45.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf45.rs",
           "sha256": "484c6007ed5c42d324b4adfbfbe0863476f08693201328405fc61901121a4c7a"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf46.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf46.rs",
           "sha256": "2398abea5ed3bd972f3b98115ccd53931a85020817928d5d34717d1c0b691835"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/wf47.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/wf47.rs",
           "sha256": "92143576d9612c548b5785a2f7089773e03c9a785a6d13d7c59a649c207b62db"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/workshop.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/workshop.rs",
           "sha256": "061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530"
         },
         {
-          "path": "omega_engine/crates_rs/pfp_operads/tests/xor.rs",
+          "path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/xor.rs",
           "sha256": "3516ef08b6030158541a65f67296cfef272a84454951c84a5b05b5d7fa6a3d69"
         }
       ],

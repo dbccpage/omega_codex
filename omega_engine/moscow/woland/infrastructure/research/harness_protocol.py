@@ -72,7 +72,7 @@ PLAN = {
 
 SOURCE_DIRS = (
     "omega_engine/crates_rs/omega_woland",
-    "omega_engine/crates_rs/omega_operads",
+    "src/omega_engine_v0_runtime/crates/omega_operads",
     "omega_engine/crates_rs/omega_functional",
     "omega_engine/crates_rs/omega_symbol_game",
     "omega_engine_governance/domain",

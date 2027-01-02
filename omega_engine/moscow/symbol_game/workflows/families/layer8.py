@@ -1,6 +1,6 @@
 """Layer 8 families: derivation loops, audit dialogues, compression, harness evolution, query campaigns.
 
-All five are checked by the Rust host (``omega_engine/crates_rs/pfp_operads/src/families``).
+All five are checked by the Rust host (``src/omega_engine_v0_runtime/crates/pfp_operads/src/families``).
 This module holds their registry entries and offline fixtures, and decides nothing.
 """
 from __future__ import annotations

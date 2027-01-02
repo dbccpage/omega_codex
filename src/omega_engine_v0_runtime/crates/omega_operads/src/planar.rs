@@ -269,7 +269,7 @@ pub fn admissible_substitutions(operations: &[OperadOperation]) -> Vec<(String, 
     result
 }
 
-// Origin: omega_engine/crates_rs/omega_operads/src/planar.rs
+// Origin: src/omega_engine_v0_runtime/crates/omega_operads/src/planar.rs
 // Claim: urn:omega:crates_rs:omega-operads:planar:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

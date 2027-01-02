@@ -1,6 +1,6 @@
 """Layer 4 families: dialects, staged packets, crosswalks, witnesses, rewriting, custody, checkers, presets.
 
-All eight are checked by the Rust host (``omega_engine/crates_rs/pfp_operads/src/families``).
+All eight are checked by the Rust host (``src/omega_engine_v0_runtime/crates/pfp_operads/src/families``).
 This module holds their registry entries and offline fixtures, and decides nothing.
 """
 from __future__ import annotations

@@ -223,7 +223,7 @@ def _host_layer4(text: str) -> str:
     chunks = [
         '"""Layer 4 families: dialects, staged packets, crosswalks, witnesses, rewriting, custody, checkers, presets.\n'
         "\n"
-        "All eight are checked by the Rust host (``omega_engine/crates_rs/pfp_operads/src/families``).\n"
+        "All eight are checked by the Rust host (``src/omega_engine_v0_runtime/crates/pfp_operads/src/families``).\n"
         "This module holds their registry entries and offline fixtures, and decides nothing.\n"
         '"""\n'
         "from __future__ import annotations\n\n"
@@ -264,7 +264,7 @@ def _host_layer5(text: str) -> str:
     chunks = [
         '"""Layer 5 families: arm controls, staged guards, authority and gate audits, commit-reveal.\n'
         "\n"
-        "All six are checked by the Rust host (``omega_engine/crates_rs/pfp_operads/src/families``).\n"
+        "All six are checked by the Rust host (``src/omega_engine_v0_runtime/crates/pfp_operads/src/families``).\n"
         "This module holds their registry entries and offline fixtures, and decides nothing.\n"
         '"""\n'
         "from __future__ import annotations\n\n"
@@ -398,7 +398,7 @@ def _host_layer8(text: str) -> str:
     chunks = [
         '"""Layer 8 families: derivation loops, audit dialogues, compression, harness evolution, query campaigns.\n'
         "\n"
-        "All five are checked by the Rust host (``omega_engine/crates_rs/pfp_operads/src/families``).\n"
+        "All five are checked by the Rust host (``src/omega_engine_v0_runtime/crates/pfp_operads/src/families``).\n"
         "This module holds their registry entries and offline fixtures, and decides nothing.\n"
         '"""\n'
         "from __future__ import annotations\n\n"
@@ -1084,7 +1084,7 @@ def operads_rust_files() -> dict[str, str]:
         "tests/wf48.rs",
     ]
     return {
-        f"code/rust/pfp_operads/{f}": f"omega_engine/crates_rs/pfp_operads/{f}"
+        f"code/rust/pfp_operads/{f}": f"src/omega_engine_v0_runtime/crates/pfp_operads/{f}"
         for f in files
     }
 

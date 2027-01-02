@@ -130,7 +130,7 @@ TFQM_AXIOM_RECEIPT_PATHS: tuple[str, ...] = (
 )
 
 SYNCED_KERNEL_CRATES: tuple[tuple[str, str], ...] = (
-    ("omega_engine/crates_rs/pfp_operads", "code/rust/pfp_operads"),
+    ("src/omega_engine_v0_runtime/crates/pfp_operads", "code/rust/pfp_operads"),
     ("omega_engine/crates_rs/omega_operad_canon", "code/rust/core_operad_canon"),
     ("omega_engine/crates_rs/omega_epistemic_immune_system", "code/rust/core_epistemic_immune_system"),
     ("omega_engine/crates_rs/omega_prompt_civilization", "code/rust/core_prompt_civilization"),

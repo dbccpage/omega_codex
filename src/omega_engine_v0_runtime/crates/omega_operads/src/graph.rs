@@ -622,7 +622,7 @@ pub fn execute(payload: &Value) -> Result<Value, Refusal> {
         .map_err(|e| Refusal::new("WORKFLOW_GRAPH_OUTPUT_INVALID", e.to_string()))
 }
 
-// Origin: omega_engine/crates_rs/omega_operads/src/graph.rs
+// Origin: src/omega_engine_v0_runtime/crates/omega_operads/src/graph.rs
 // Claim: urn:omega:crates_rs:omega-operads:graph:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

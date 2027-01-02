@@ -299,7 +299,7 @@ pub fn unknown_operations(reports: &[WorkflowReport]) -> Vec<String> {
         .collect()
 }
 
-// Origin: omega_engine/crates_rs/omega_operads/src/workflow.rs
+// Origin: src/omega_engine_v0_runtime/crates/omega_operads/src/workflow.rs
 // Claim: urn:omega:crates_rs:omega-operads:workflow:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

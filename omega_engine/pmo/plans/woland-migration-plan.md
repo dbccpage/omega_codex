@@ -215,7 +215,7 @@ The first implementation PR should establish `src/Cargo.toml` around the two exi
 [v0http]: https://github.com/dbccpage/omega_codex/blob/9a524760ad6dafffac0c998e4b9eccb83277ca97/src/omega_engine_v0_runtime/src/openrouter.rs
 [rustwoland]: https://github.com/dbccpage/omega_codex/tree/b25aee13799603923b25694b3aef32afb823c2ed/omega_engine/crates_rs/omega_woland
 [rsg]: https://github.com/dbccpage/omega_codex/blob/b25aee13799603923b25694b3aef32afb823c2ed/omega_engine/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs
-[pfpop]: https://github.com/dbccpage/omega_codex/tree/9a524760ad6dafffac0c998e4b9eccb83277ca97/omega_engine/crates_rs/pfp_operads
+[pfpop]: https://github.com/dbccpage/omega_codex/tree/9a524760ad6dafffac0c998e4b9eccb83277ca97/src/omega_engine_v0_runtime/crates/pfp_operads
 [eisrust]: https://github.com/dbccpage/omega_codex/tree/9a524760ad6dafffac0c998e4b9eccb83277ca97/omega_engine/crates_rs/omega_epistemic_immune_system
 [pfpimmune]: https://github.com/dbccpage/omega_codex/tree/9a524760ad6dafffac0c998e4b9eccb83277ca97/omega_engine/crates_rs/pfp_immune
 [alephout]: https://github.com/dbccpage/omega_codex/blob/9a524760ad6dafffac0c998e4b9eccb83277ca97/src/alephir/src/outcome.rs
@@ -227,4 +227,4 @@ The first implementation PR should establish `src/Cargo.toml` around the two exi
 [wolandbenchcargo]: https://github.com/dbccpage/omega_codex/blob/b25aee13799603923b25694b3aef32afb823c2ed/omega_engine/crates_rs/omega_woland_bench/Cargo.toml
 [operadtheorycargo]: https://github.com/dbccpage/omega_codex/blob/b25aee13799603923b25694b3aef32afb823c2ed/omega_engine/crates_rs/omega_operad_theory/Cargo.toml
 [operadcanoncargo]: https://github.com/dbccpage/omega_codex/blob/b25aee13799603923b25694b3aef32afb823c2ed/omega_engine/crates_rs/omega_operad_canon/Cargo.toml
-[operadscargo]: https://github.com/dbccpage/omega_codex/blob/b25aee13799603923b25694b3aef32afb823c2ed/omega_engine/crates_rs/omega_operads/Cargo.toml
+[operadscargo]: https://github.com/dbccpage/omega_codex/blob/b25aee13799603923b25694b3aef32afb823c2ed/src/omega_engine_v0_runtime/crates/omega_operads/Cargo.toml

@@ -528,7 +528,7 @@ pub fn execute_composition(payload: &Value) -> Result<Value, Refusal> {
     Ok(serde_json::json!({"is_valid": valid, "authority_effect": "None"}))
 }
 
-// Origin: omega_engine/crates_rs/omega_operads/src/estate.rs
+// Origin: src/omega_engine_v0_runtime/crates/omega_operads/src/estate.rs
 // Claim: urn:omega:crates_rs:omega-operads:estate:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

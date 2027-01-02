@@ -316,7 +316,7 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
     )
 }
 
-// Origin: omega_engine/crates_rs/omega_operads/src/skill_garden.rs
+// Origin: src/omega_engine_v0_runtime/crates/omega_operads/src/skill_garden.rs
 // Claim: urn:omega:crates_rs:omega-operads:skill-garden:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
