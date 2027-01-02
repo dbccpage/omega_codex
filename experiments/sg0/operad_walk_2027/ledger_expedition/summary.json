@@ -1,0 +1,166 @@
+{
+  "authority_effect": "None",
+  "calls": 13,
+  "host_statuses": {
+    "checked": 5,
+    "not_run": 1,
+    "refused": 2,
+    "unverified": 5
+  },
+  "known_completion_tokens": 68314,
+  "known_cost_usd": "0.0181446586",
+  "known_prompt_tokens": 13013,
+  "limitations": [],
+  "missing_cost_records": 0,
+  "rounds": [
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 3844,
+      "host_status": "refused",
+      "known_cost_usd": "0.000705761",
+      "prompt_tokens": 591,
+      "response_sha256": "91dc2be7a0679b136c38c01ce2a3028988712a744acb8828cb3a535dc3f2885b",
+      "round": "TR-001",
+      "statement": "The colour trichotomy for Q1 is not justified: Glyph is not shown to be a colour, Inscription is not shown to be a derived list colour, and the wire can present Demand/Report/Result sorts only if it retains witness status; 'remove obstruction; otherwise, build structure' is not established as two primitive rules because deleting a case or losing a witness can make the failure vanish without solving the original task on D.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 10105,
+      "host_status": "checked",
+      "known_cost_usd": "0.00370782",
+      "prompt_tokens": 778,
+      "response_sha256": "f1c59560afb365bfa2b617fe98abaf69c66fec8f7fe35fb73402a84a96658c30",
+      "round": "TR-002",
+      "statement": "A name-only colour merge of Glyph and E3 is unsound and must be refused unless E3 preserves the demand relation on the original D and supplies explicit witness status: sigma swaps two amber names, passes every colour-name test, yet erases a witnessed obstruction by changing d and cannot be distinguished from legitimate renaming by colour labels alone.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 3990,
+      "host_status": "checked",
+      "known_cost_usd": "0.00050295",
+      "prompt_tokens": 945,
+      "response_sha256": "aaf349c46b790c0fb754a284924a5c600e53cc445b46e9c652c5626b15c9ad9e",
+      "round": "TR-003",
+      "statement": "The five-field schema cannot express forge, sieve, and DemandRewrite.compose as one operation law if composition checks only that readout tables share a middle name: the failed graft x->m<-y with p(x)=p(y) and d(x)!=d(y) passes the compose check while destroying the witness, and the schema has no field that distinguishes this from legitimate renaming or a changed demand d'.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 4845,
+      "host_status": "checked",
+      "known_cost_usd": "0.000964465",
+      "prompt_tokens": 637,
+      "response_sha256": "4a95aacf89d4820b3e91b2e4330fe9900891f46a4414e1e8a3e9b2b9b36ec3b4",
+      "round": "TR-004",
+      "statement": "'Remove obstruction; otherwise, build structure' is not a two-primitive-rule basis: its 'otherwise' branch hides a domain/acceptance rule that conflates unavailability of a witness with demonstrated absence of obstruction, and the nullary/arity-5 schema stress provides no verifier or red-team type that discharges that rule.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 3846,
+      "host_status": "checked",
+      "known_cost_usd": "0.001230075",
+      "prompt_tokens": 1017,
+      "response_sha256": "44708264979bbaacb24761f03ecfd306ffa587ee1a8acaafed5179a429eb64c5",
+      "round": "TR-005",
+      "statement": "Port-level middle agreement alone is not an adequate admissibility rule: the finite compose payload above passes shared-middle agreement while erasing the original witnessed pair and its demand distinction, so a core admissibility rule must add a typed witness-status and original-pair record at the middle port rather than treating a surviving middle name as preservation.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 2604,
+      "host_status": "unverified",
+      "known_cost_usd": "0.000882975",
+      "prompt_tokens": 1357,
+      "response_sha256": "7978385a8045785326c8afce614222e8a5cc8c3b7358fc575f8710e1debbb3cc",
+      "round": "TR-006",
+      "statement": "On a fixed comparison domain D with report p and demand d, |curl| is not a second obstruction species: it is a scalar residual attached to middle-port compatibility; absent a retained witnessed pair x,y on original D with p(x)=p(y), d(x)!=d(y) and a non-reducible typed certificate, nonzero |curl| is unresolved middle mismatch and zero |curl| is at most unavailability of a witness at the tested probes, not demonstrated absence.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 6342,
+      "host_status": null,
+      "known_cost_usd": "0.0021406356",
+      "prompt_tokens": 974,
+      "response_sha256": "0146cea3d0dcfa6fdfd475a3ad0f8a9f364e5bc6025a73d2bac4bd8e660f320b",
+      "round": "TR-007",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 3295,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00125775",
+      "prompt_tokens": 795,
+      "response_sha256": "6be879b6f02a80ad3d12de70415811e43ce5df5d9d35d1c5382fbe5ad862a5a4",
+      "round": "TR-008",
+      "statement": "No smallest supported slot-shift associativity triple exists yet in the supplied record: there is neither a retained witnessed obstruction (x,y,certificate) on original D with p(x)=p(y), d(x)!=d(y), nor the before/middle/after readouts and sharing-middle maps needed for compose, and |curl|=0 at finite probes certifies at most unavailability unless an exhaustion or non-reducible certificate rule is recorded.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 3675,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00049433",
+      "prompt_tokens": 1153,
+      "response_sha256": "5399af287b37ffe69888fe07ec13c5cb17ec5bb0b2ffe75d555358a97d904706",
+      "round": "TR-009",
+      "statement": "Repair: classify every cited guard exactly once. The Q1 claims 'Glyph is a colour' and 'Inscription is a derived list colour' are unverified type/operation premises, not established admission guards; 'wire may present Demand/Report/Result sorts only if it retains witness status' is an admission precondition; shared-middle name equality is a port-field guard; preserving the original witnessed pair and typed witness status at the middle port is an admission precondition whose record is a port field; and accepting |curl|=0 as absence is an admission precondition requiring an exhaustion or non-reducible certificate. The reusable failure signature is port-field-only acceptance: a surviving middle name passes a finite compose while the original witness/demand record is erased, so deletion, demand change, or weakened acceptance makes the failure vanish without solving the original task. It should spare only a case carrying the typed tuple (d-value, witness status, original-pair flag) plus a non-reducible certificate, or one making no preservation/absence claim.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 6463,
+      "host_status": "refused",
+      "known_cost_usd": "0.00132429",
+      "prompt_tokens": 1110,
+      "response_sha256": "106b3f32256af49f847001bc22d5a0f837b19aa09ffaadcb92cacd58b7f51315",
+      "round": "TR-010",
+      "statement": "On a fixed D,p,d, |curl|=0 at a shared middle port cannot certify two independent guards or demonstrated absence unless a retained witnessed original pair x,y with p(x)=p(y), d(x)!=d(y), unchanged demand, and a typed non-reducible certificate is shown to traverse the middle and be refused downstream; without that tuple, zero residual is observationally compatible with one guard plus an unrehearsed accident.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 7094,
+      "host_status": "checked",
+      "known_cost_usd": "0.001330588",
+      "prompt_tokens": 1282,
+      "response_sha256": "ac2d4907e0e7738752f806e5ac50546bd2bbe6d82cbd21f0d8b93a1aaecf3ac3",
+      "round": "TR-011",
+      "statement": "Without a recorded readout-string grammar or typed witness/d fields, the claim that the five-field receipt schema cannot express witness-preserving compose is unproven: a p-only graft passes, but a full-tuple string encoding can be an admissible countermodel that rejects it, so the finite pass establishes only lost observation under an under-specified encoding.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 7001,
+      "host_status": "unverified",
+      "known_cost_usd": "0.001261519",
+      "prompt_tokens": 914,
+      "response_sha256": "df8d7dff68f45fca5aab33f45a8bb6a6efd6f16b104ff0269cd78b4a1e5cf42f",
+      "round": "TR-012",
+      "statement": "For fixed D,p,d, zero |curl| is only a finite negative observation; it cannot discharge the obligation to distinguish demonstrated absence from lost-witness replay, but Step 10 is also false insofar as it demands a witnessed obstruction pair for demonstrated absence: exhaustive coverage can prove no such pair exists, while a refused retained pair certifies only that pair, so under unchanged demand and non-exhaustive coverage the obligation remains permanent rather than being satisfied by narrative erasure or by an unstated typed-certificate rule.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 5210,
+      "host_status": "unverified",
+      "known_cost_usd": "0.0023415",
+      "prompt_tokens": 1460,
+      "response_sha256": "3560fcd137bbfcd0c78245377f2f9f3ea89391512195c09e6f07c81ecf9e5e07",
+      "round": "TR-013",
+      "statement": "Q13 cannot locate budget in the Woland seat from the stated terms: a relabeling that swaps Woland and Koroviev while preserving every readout string and every witness status is a countermodel to any name-specific budget assertion. The demand has also changed from obstruction on fixed (D,p,d) to an untyped colored-operad unification; without an explicit resource port or budget invariant, assigning budget to Woland is a hidden rule and can make a failure vanish by lost witness or case relabeling rather than by removing the obstruction or demonstrating structure.",
+      "status": "answered"
+    }
+  ],
+  "settled_calls": 13,
+  "source_ledger_sha256": "f08e785477d7c072c28c4112c0f3f703fe95c1c0707b275edadafb2c56c04640",
+  "statuses": {
+    "answered": 12,
+    "malformed": 1
+  }
+}

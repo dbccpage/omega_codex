@@ -49,21 +49,41 @@ PLAN_NAMES = {
     "Operad": Basin.OPERAD,
     "Cross-examination": Basin.CROSS_EXAMINATION,
 }
-DEPENDENCIES = {6: (1, 2), 9: (1, 5), 10: (6, 9), 11: (3, 8), 13: (1, 4, 9),
-                15: (3, 7, 11), 17: (9, 16), 18: (12, 16, 17),
-                19: (11, 15, 18), 20: (4, 8, 12, 16, 18, 19)}
+DEPENDENCIES = {
+    6: (1, 2), 9: (1, 5), 10: (6, 9), 11: (3, 8), 13: (1, 4, 9),
+    15: (3, 7, 11), 17: (9, 16), 18: (12, 16, 17),
+    19: (11, 15, 18), 20: (4, 8, 12, 16, 18, 19),
+    21: (7, 8), 22: (21,), 23: (3, 13), 24: (23, 18),
+    25: tuple(range(1, 25)),
+}
 
 
-def load_plan(path: Path) -> list[Step]:
-    steps = []
+def load_plan(
+    path: Path,
+    expected_steps: int | None = None,
+    blind_steps: tuple[int, ...] | None = None,
+    dependencies: dict[int, tuple[int, ...]] | None = None,
+) -> list[Step]:
+    import re
+
+    rows = []
     for line in path.read_text(encoding="utf-8").splitlines():
-        if not line.startswith("| ") or not line.split("|")[1].strip().isdigit():
+        if not line.startswith("| "):
             continue
-        number, basin, task, deliverable = (field.strip() for field in line.split("|")[1:-1])
-        n = int(number)
-        steps.append(Step(n, PLAN_NAMES[basin], task, deliverable, n in (4, 16), DEPENDENCIES.get(n, ())))
-    if [step.number for step in steps] != list(range(1, 21)):
-        raise ValueError("campaign requires exactly the 20 numbered steps in order")
+        fields = [field.replace("\\|", "|").strip() for field in re.split(r"(?<!\\)\|", line)[1:-1]]
+        if not fields or not fields[0].isdigit():
+            continue
+        number, basin, task, deliverable = fields
+        rows.append((int(number), basin, task, deliverable))
+    target_steps = expected_steps if expected_steps is not None else len(rows)
+    if target_steps < 1 or [r[0] for r in rows] != list(range(1, target_steps + 1)):
+        raise ValueError(f"campaign requires exactly {target_steps} numbered steps in order")
+    blind = blind_steps if blind_steps is not None else ((4, 16, 24) if target_steps >= 24 else (4, 16))
+    deps = dependencies if dependencies is not None else DEPENDENCIES
+    steps = [
+        Step(n, PLAN_NAMES[basin], task, deliverable, n in blind, deps.get(n, ()))
+        for n, basin, task, deliverable in rows
+    ]
     history = []
     for step in steps:
         validate_basin_streak(history, step.basin)

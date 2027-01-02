@@ -48,19 +48,26 @@ def main() -> None:
             for step in steps[:args.steps]:
                 print(build_prompt(args.question, step, [], 10000))
             return
+        context_limit = max(10000, len(steps) * 1500)
         if args.action == "openrouter":
             provider = OpenRouterProvider(args.model or "deepseek/deepseek-v4.1-flash-1214")
-            config = RunConfig(args.question, max_total_cost_usd=args.max_usd,
+            config = RunConfig(args.question, max_calls=len(steps),
+                               max_total_cost_usd=args.max_usd,
                                max_call_cost_usd=args.max_call_usd,
-                               max_tokens_per_call=args.max_output_tokens)
+                               max_tokens_per_call=args.max_output_tokens,
+                               max_context_chars=context_limit)
         elif args.action == "relay":
             provider = RelayProvider(args.relay, args.model)
-            config = RunConfig(args.question, max_total_cost_usd=args.max_usd,
+            config = RunConfig(args.question, max_calls=len(steps),
+                               max_total_cost_usd=args.max_usd,
                                max_call_cost_usd=args.max_call_usd,
-                               max_tokens_per_call=args.max_output_tokens)
+                               max_tokens_per_call=args.max_output_tokens,
+                               max_context_chars=context_limit)
         else:
             provider = ScriptedProvider()
-            config = RunConfig(args.question, max_total_cost_usd="1", max_call_cost_usd="0.05")
+            config = RunConfig(args.question, max_calls=len(steps),
+                               max_total_cost_usd="1", max_call_cost_usd="0.05",
+                               max_context_chars=context_limit)
         campaign = sha256_text(canonical([args.plan.read_text(encoding="utf-8"), vars(config)]))
         previous = replay(args.ledger) if args.ledger.exists() else []
         pending = steps[len(previous):len(previous) + args.steps]
