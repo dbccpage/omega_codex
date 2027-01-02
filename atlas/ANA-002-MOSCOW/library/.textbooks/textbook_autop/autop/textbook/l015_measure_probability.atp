@@ -1,0 +1,41 @@
+// L015: Measure-Theoretic Probability
+// Domain: Advanced Math — Lebesgue integral, Radon-Nikodym, conditional expectation
+// Dependency: None (Foundational for integration, connects to L011)
+//
+// Mapping:
+//   sheaf MeasureSpace          -> measurable sets with non-negative measure
+//   morphism lebesgue_integral  -> integrates measurable functions
+//   operator conditional_exp    -> projects onto sub-sigma-algebras
+//   category ProbabilitySpaces  -> spaces where total measure is 1
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Measure Space
+// ////////////////////////////////////////////////////////////////////////////
+sheaf MeasureSpace(SigmaAlgebra) where
+  section measurable_set : MeasureSpace(SigmaAlgebra)
+  proof countable_additivity : forall disjoint_A_i, mu_union_equals_sum_mu
+  proof empty_set : mu_empty_equals_zero
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Lebesgue Integration Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism lebesgue_integral : MeasureSpace(SigmaAlgebra) -> Real where
+  lebesgue_integral(f) = int_f_dmu
+  proof monotone_convergence : forall sequence0_to_f, limit_int_equals_int_limit
+  proof dominated_convergence : forall f_n g, bounded_by_g_implies_limit_commutes
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Conditional Expectation Operator
+// ////////////////////////////////////////////////////////////////////////////
+operator conditional_exp : MeasureSpace(SigmaAlgebra) -> MeasureSpace(SigmaAlgebra) where
+  conditional_exp(X) = E_X_given_G
+  proof radon_nikodym_deriv : forall A, partial_integral_matches
+  proof tower_property : forall H_subset_G, iterated_expectation_resolves_to_smaller
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Probability Spaces Category
+// ////////////////////////////////////////////////////////////////////////////
+category ProbabilitySpaces where
+  object StandardProbability
+  object ConditionalProbability
+  proof total_measure_one : forall P in ProbabilitySpaces, P_Omega_equals_one

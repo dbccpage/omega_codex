@@ -1,0 +1,41 @@
+// L014: Optimization
+// Domain: Advanced Math — Gradient descent, Newton method, KKT conditions
+// Dependency: L011, L013
+//
+// Mapping:
+//   manifold ObjectiveSpace     -> functional landscape to be minimized
+//   operator gradient_descent   -> discrete steps down the landscape
+//   morphism kkt_conditions     -> necessary conditions for constrained optima
+//   category ConvexProblems     -> problems with global optima guarantees
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Objective Landscape
+// ////////////////////////////////////////////////////////////////////////////
+manifold ObjectiveSpace : Dim(100) where
+  section cost_function : ObjectiveSpace
+  section feasible_set : ObjectiveSpace
+  proof lower_bounded : forall x_in_feasible_set, finite_lower_bound
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Gradient Descent Operator
+// ////////////////////////////////////////////////////////////////////////////
+operator gradient_descent : ObjectiveSpace -> ObjectiveSpace where
+  gradient_descent(x_t) = x_t_plus_1
+  proof step_update : forall t, update_step_gradient_reduction
+  proof convergence : forall f convex, limit_x_t_equals_x_star
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. KKT Conditions Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism kkt_conditions : ObjectiveSpace -> Real where
+  kkt_conditions(x) = lagrangian_gradient
+  proof necessary_conditions : forall x_opt, grad_L_zero_and_complementary_slackness
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Convex Problems Category
+// ////////////////////////////////////////////////////////////////////////////
+category ConvexProblems where
+  object LinearProgram
+  object QuadraticProgram
+  object SemidefiniteProgram
+  proof global_optimality : forall x local_min, x_is_global_min

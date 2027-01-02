@@ -1,0 +1,46 @@
+// L071: Topos Theory
+// Domain: Category Theory / Logic — Subobject classifier, Heyting algebra, Lawvere-Tierney
+// Dependency: L060 (Category Theory), L033 (Logic)
+//
+// Mapping:
+//   topos ElementaryTopos       -> category with Ω, pullbacks, exponentials
+//   operator subobject_classifier -> Ω: truth value object
+//   morphism heyting_implies     -> A ⇒ B = χ_{A∩B} in Sub(X)
+//   sheaf InternalLogic          -> internal language of the topos
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Elementary Topos
+// ////////////////////////////////////////////////////////////////////////////
+topos ElementaryTopos where
+  subobject_classifier Omega
+  proof terminal : exists 1, forall X, unique_morphism_X_to_1
+  proof pullbacks : forall f g, pullback_exists
+  proof exponentials : forall A B, exponential_B_A_exists
+  proof classifier : forall mono_m, unique_chi_with_pullback_square
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Subobject Classifier — Truth Values
+// ////////////////////////////////////////////////////////////////////////////
+operator subobject_classifier : ElementaryTopos -> ElementaryTopos where
+  subobject_classifier(X) = Sub_X
+  proof heyting_algebra : forall X, Sub_X_forms_Heyting_algebra
+  proof true_false : exists true_1_to_Omega, mono_classified_by_chi
+  proof negation : forall A, not_A_eq_A_implies_false
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Heyting Implication — Internal Logic
+// ////////////////////////////////////////////////////////////////////////////
+morphism heyting_implies : ElementaryTopos -> ElementaryTopos where
+  heyting_implies(A, B) = A_implies_B
+  proof residuation : forall A B C, A_meet_B_leq_C_iff_A_leq_B_implies_C
+  proof modus_ponens : forall A A_implies_B, B_holds
+  proof currying : forall A B C, A_and_B_implies_C_iff_A_implies_B_implies_C
+  proof distributive : forall a b c, a_meet_b_join_c_eq_ab_join_ac
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Internal Logic
+// ////////////////////////////////////////////////////////////////////////////
+sheaf InternalLogic(ElementaryTopos) where
+  section mitchell_benabou : InternalLogic(ElementaryTopos)
+  proof intuitionistic : remark_excluded_middle_not_generally_valid
+  proof kripke_semantics : forall forcing, compatible_with_Heyting_valuation

@@ -136,6 +136,53 @@ class WalkBundleTests(unittest.TestCase):
                 self.assertNotIn(forbidden, body_only)
             self.assertIn("ObligationStatus.unproved", obl_text)
 
+    def test_cli_offline_with_opt_in_bundle_dir(self) -> None:
+        import os
+        import subprocess
+        import sys
+        with TemporaryDirectory() as tmp:
+            plan_path = Path(tmp) / "plan.json"
+            plan_path.write_text(
+                json.dumps({
+                    "schema": "nano.plan/v1",
+                    "question": "CLI bundle smoke test",
+                    "steps": [
+                        {
+                            "number": 1,
+                            "basin": "Operad",
+                            "assignment": "Emit one test record.",
+                            "deliverable": "One typed JSON record.",
+                            "blind": False,
+                            "dependencies": [],
+                        }
+                    ],
+                }),
+                encoding="utf-8",
+            )
+            ledger = Path(tmp) / "nano.jsonl"
+            bundle = Path(tmp) / "out_bundle"
+            env = dict(os.environ)
+            env["PYTHONPATH"] = "experiments/sg0"
+            proc = subprocess.run(
+                [
+                    sys.executable, "-m", "omega_engine_nano.code.cli",
+                    "offline", "--plan", str(plan_path),
+                    "--ledger", str(ledger), "--steps", "1",
+                    "--bundle-dir", str(bundle), "--bundle-prefix", "clitest",
+                    "--lean-package", "CliTestObligations",
+                ],
+                capture_output=True, text=True, check=False, env=env,
+            )
+            self.assertEqual(proc.returncode, 0, msg=proc.stderr or proc.stdout)
+            self.assertTrue((bundle / "ddc.jsonl").is_file())
+            self.assertTrue((bundle / "uts.jsonl").is_file())
+            self.assertTrue((bundle / "uns.md").is_file())
+            self.assertTrue((bundle / "lean4" / "lakefile.toml").is_file())
+            self.assertTrue((bundle / "walk_catalog_summary.json").is_file())
+            summary = json.loads((bundle / "walk_catalog_summary.json").read_text(encoding="utf-8"))
+            self.assertEqual(summary["prefix"], "clitest")
+            self.assertEqual(summary["calls"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

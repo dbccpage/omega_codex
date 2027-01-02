@@ -1,0 +1,46 @@
+// L043: Module Theory (Tier 4)
+// Domain: Abstract Algebra — R-modules, free modules, homomorphisms, rank
+// Dependency: L042 (Ring Theory)
+//
+// Mapping:
+//   category ModuleStructures  -> abelian groups with ring action
+//   operator module_rank       -> dimension of free module
+//   morphism module_hom        -> R-linear maps between modules
+//   manifold FreeModule        -> R^n as prototypical module
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Module Structures — Axioms
+// ////////////////////////////////////////////////////////////////////////////
+category ModuleStructures where
+  object FreeModule
+  object ProjectiveModule
+  object TorsionModule
+  proof abelian_group : forall M, addition_forms_abelian_group
+  proof scalar_action : forall r s m, r_times_s_times_m_eq_rs_times_m
+  proof distributivity : forall r m n, r_times_m_plus_n_eq_rm_plus_rn
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Module Rank — Free Module Dimension
+// ////////////////////////////////////////////////////////////////////////////
+operator module_rank : FreeModule -> Real where
+  module_rank(M) = rank_M
+  proof invariant_basis_number : forall comm_R, R_m_iso_R_n_implies_m_eq_n
+  proof torsion_free : forall free_M, no_torsion_elements
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Module Homomorphism — R-Linear Maps
+// ////////////////////////////////////////////////////////////////////////////
+morphism module_hom : ModuleStructures -> ModuleStructures where
+  module_hom(M) = N
+  proof r_linear : forall r m, phi_rm_eq_r_phi_m
+  proof kernel_submodule : forall phi, ker_phi_is_submodule
+  proof first_isomorphism : forall phi, M_mod_ker_iso_image
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Free Module — R^n
+// ////////////////////////////////////////////////////////////////////////////
+manifold FreeModule : Dim(100) where
+  section basis_element : FreeModule
+  section coordinate : FreeModule
+  proof universal_property : forall set_map_S_to_M, unique_extension_to_module_hom
+  proof direct_sum : forall M N, M_oplus_N_is_module

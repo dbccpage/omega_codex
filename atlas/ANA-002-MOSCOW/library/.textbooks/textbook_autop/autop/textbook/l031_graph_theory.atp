@@ -1,0 +1,45 @@
+// L031: Graph Theory (Tier 3)
+// Domain: Discrete Mathematics — Graphs, adjacency, spectral graph theory
+// Dependency: L020 (Category Basics), L013 (Linear Algebra)
+//
+// Mapping:
+//   manifold GraphSpace        -> finite graphs (V, E)
+//   operator adjacency_matrix  -> A_{ij} = 1 if (i,j) ∈ E
+//   morphism graph_coloring    -> proper k-coloring
+//   category GraphInvariants   -> chromatic number, clique number, independence number
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Graph Space — Vertices and Edges
+// ////////////////////////////////////////////////////////////////////////////
+manifold GraphSpace : Dim(1) where
+  section vertex_set : GraphSpace
+  section edge_set : GraphSpace
+  proof handshaking : forall G, sum_degrees_eq_2_times_edges
+  proof euler_formula : forall planar_G, V_minus_E_plus_F_eq_2
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Adjacency Matrix — Algebraic Representation
+// ////////////////////////////////////////////////////////////////////////////
+operator adjacency_matrix : GraphSpace -> GraphSpace where
+  adjacency_matrix(G) = A
+  proof symmetric : forall undirected_G, A_eq_A_transpose
+  proof eigenvalue_bound : forall G, max_eigenvalue_leq_max_degree
+  proof spectral_gap : forall connected_G, second_eigenvalue_measures_expansion
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Graph Coloring — Chromatic Map
+// ////////////////////////////////////////////////////////////////////////////
+morphism graph_coloring : GraphSpace -> Real where
+  graph_coloring(G) = chi_G
+  proof greedy_bound : forall G, chi_leq_max_degree_plus_1
+  proof brooks : forall connected_not_complete_not_odd_cycle, chi_leq_max_degree
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Graph Invariants
+// ////////////////////////////////////////////////////////////////////////////
+category GraphInvariants where
+  object ChromaticNumber
+  object CliqueNumber
+  object IndependenceNumber
+  proof ramsey : forall r s, exists_N_such_that_any_2_coloring_has_K_r_or_K_s
+  proof tree_characterization : forall T, connected_acyclic_iff_n_minus_1_edges

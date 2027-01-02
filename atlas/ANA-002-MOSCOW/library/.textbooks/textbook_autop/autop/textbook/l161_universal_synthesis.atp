@@ -1,0 +1,20 @@
+// L161: Universal Synthesis
+// Domain: Mathematics — Higher Category Theory & Universal Synthesis
+// Tier: 15 (Structural Meta-Reasoning)
+//
+// At the limit of the system, reasoning defects act as a nilpotent boundary map
+// over a cohomology. Proper logical synthesis exists when d^2 = 0 is stabilized across
+// all presheaf embeddings into the global Master Registry.
+
+topos AbstractSyntaxTree where
+  object ASTNode
+  morphism parse : ASTNode -> ASTNode
+  proof subobject_closure : forall p, ASTNode = ASTNode
+
+presheaf GlobalRegistry(T) where
+  section artifact : GlobalRegistry(T)
+  proof local_to_global : forall l, exists g, l = g
+
+cohomology VerificationDefect : CohainMatrix -> CohainMatrix where
+  d(d(x)) = 0
+  proof single_obstruction : forall err, exists repair, err = d(repair)

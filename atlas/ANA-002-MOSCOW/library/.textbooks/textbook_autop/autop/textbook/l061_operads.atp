@@ -1,0 +1,45 @@
+// L061: Operads & Multicategories
+// Domain: Higher Algebra — n-ary operations, associative/commutative operads, arity calculus
+// Dependency: L060 (Category Theory), L041 (Group Theory)
+//
+// Mapping:
+//   operad AssocOperad          -> Ass: free operad on one binary operation, associativity
+//   operad CommOperad           -> Com: Ass quotiented by symmetry (S_n equivariance)
+//   morphism operad_composition -> γ: O(k) ⊗ O(n_1) ⊗ ... ⊗ O(n_k) -> O(n_1+...+n_k)
+//   category Multicategory      -> colored operad = multicategory
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Associative Operad — Free Binary Composition
+// ////////////////////////////////////////////////////////////////////////////
+operad AssocOperad : Arity -> Arity where
+  AssocOperad(n) = planar_trees_with_n_leaves
+  proof associativity : forall a b c, compose_a_compose_b_c_eq_compose_compose_a_b_c
+  proof unit : exists id, compose_id_f_eq_f_eq_compose_f_id
+  proof catalan_count : forall n, dim_Ass_n_eq_catalan_number_n_minus_1
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Commutative Operad — Symmetric Quotient
+// ////////////////////////////////////////////////////////////////////////////
+operad CommOperad : Arity -> Arity where
+  CommOperad(n) = one_dimensional_for_all_n
+  proof equivariance : forall sigma in_S_n f, sigma_dot_f_eq_f
+  proof dim_one : forall n, dim_Com_n_eq_1
+  proof quotient_map : forall Ass, Com_eq_Ass_mod_S_n
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Operad Composition — Substitution
+// ////////////////////////////////////////////////////////////////////////////
+morphism operad_composition : Arity * Arity -> Arity where
+  operad_composition(f, g_1, g_k) = f_circ_g
+  proof parallel_axiom : forall f g h, sequential_associativity_holds
+  proof equivariance : forall sigma, composition_respects_S_n_action
+  proof arity_additive : forall f_arity_k g_arities, result_arity_eq_sum_g_arities
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Multicategory — Colored Operads
+// ////////////////////////////////////////////////////////////////////////////
+category Multicategory where
+  object Color
+  object MultiMorphism
+  proof identity : forall c, exists id_c, compose_id_f_eq_f
+  proof associativity : forall f g h, multicategorical_composition_associative

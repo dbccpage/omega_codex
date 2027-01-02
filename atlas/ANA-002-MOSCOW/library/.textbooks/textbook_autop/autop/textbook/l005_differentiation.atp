@@ -1,0 +1,43 @@
+// L005: Differentiation
+// Domain: Series Analysis / Calculus — term-by-term differentiation, Taylor coefficients
+// Dependency: L001 (Power Series)
+//
+// Mapping:
+//   manifold DifferentiableDomain -> local open set where function is smooth
+//   operator derivative          -> local linear maps approximating functions
+//   morphism term_by_term        -> differentiates power series inside the radius of convergence
+//   topos SmoothFunctions        -> classifying space of smooth maps
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Local Domain Manifold
+// ////////////////////////////////////////////////////////////////////////////
+manifold DifferentiableDomain : Dim(1) where
+  section open_interval : DifferentiableDomain
+  proof continuity_required : forall f, f is_differentiable implies f is_continuous
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Derivative Operator
+// ////////////////////////////////////////////////////////////////////////////
+operator derivative : DifferentiableDomain -> DifferentiableDomain where
+  derivative(f) = f_prime
+  proof linearity : forall f g a b, derivative(a*f + b*g) = a*derivative(f) + b*derivative(g)
+  proof chain_rule : forall f g, derivative(f compose g) = (derivative(f) compose g) * derivative(g)
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Term-by-Term Morphism for Power Series
+// ////////////////////////////////////////////////////////////////////////////
+morphism term_by_term : DifferentiableDomain -> DifferentiableDomain where
+  term_by_term(series) = diff_series
+  proof radius_preserved : forall f, radius(f) = radius(term_by_term(f))
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Smooth Functions Topos
+// ////////////////////////////////////////////////////////////////////////////
+topos SmoothFunctions where
+  object SmoothMaps
+  object DiffOperators
+  proof closure_properties : forall f in SmoothMaps, derivative(f) in SmoothMaps
+
+morphism apply_diff_operator : DiffOperators -> SmoothMaps where
+  apply_diff_operator(D) = D
+  proof operator_application : forall D f, D(f) in SmoothMaps

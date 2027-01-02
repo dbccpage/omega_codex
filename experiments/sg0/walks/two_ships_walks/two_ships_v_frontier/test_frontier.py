@@ -1,5 +1,6 @@
 import io
 import json
+import sys
 import tempfile
 import unittest
 from decimal import Decimal
@@ -11,7 +12,14 @@ from omega_engine_nano.code.prompts import Step
 from omega_engine_nano.code.providers import OpenRouterEndpoint, OpenRouterProvider
 from omega_engine_nano.code.records import Basin
 
-from walks.two_ships_frontier.run import Frontier, OfflineFrontier, route
+from walks.two_ships_walks.two_ships_v_frontier.run import (
+    DEFAULT_MODEL,
+    FALLBACK_MODEL,
+    FREE_MODEL,
+    Frontier,
+    OfflineFrontier,
+    route,
+)
 
 
 class FrontierTests(unittest.TestCase):
@@ -49,8 +57,8 @@ class FrontierTests(unittest.TestCase):
         }
         with tempfile.TemporaryDirectory() as folder:
             ledger = Path(folder) / "walk.jsonl"
-            config = RunConfig("Test", max_total_cost_usd="1.50", max_call_cost_usd="0.25",
-                               carried_cost_usd="1.495", max_tokens_per_call=1000000)
+            config = RunConfig("Test", max_total_cost_usd="1.00", max_call_cost_usd="0.10",
+                               carried_cost_usd="0.995", max_tokens_per_call=1000000)
             with patch("urllib.request.urlopen", return_value=io.BytesIO(json.dumps(reply).encode())) as urlopen:
                 step = Step(1, Basin.SYMBOL_GAME, "Construct.", "Return a record.")
                 NanoEngine(provider, ledger, config).call(step, request_fields=fields)
@@ -64,8 +72,8 @@ class FrontierTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             ledger = Path(folder) / "walk.jsonl"
             provider = OpenRouterProvider("model/alias", api_key="fixture", rates=("1", "1"))
-            config = RunConfig("Test", max_total_cost_usd="1.50", max_call_cost_usd="0.25",
-                               carried_cost_usd="1.499", max_tokens_per_call=1000)
+            config = RunConfig("Test", max_total_cost_usd="1.00", max_call_cost_usd="0.10",
+                               carried_cost_usd="0.999", max_tokens_per_call=1000)
             fields = {"system": "Instructions.", "prompt": "Question."}
             step = Step(1, Basin.SYMBOL_GAME, "Construct.", "Return a record.")
             with patch("urllib.request.urlopen") as urlopen:
@@ -85,14 +93,14 @@ class FrontierTests(unittest.TestCase):
             ledger = Path(folder) / "walk.jsonl"
             provider = OpenRouterProvider("model/alias", api_key="fixture", rates=("1", "1"),
                                           canonical_id="model/canonical")
-            too_low = RunConfig("Test", max_total_cost_usd="0.001", max_call_cost_usd="0.25",
+            too_low = RunConfig("Test", max_total_cost_usd="0.001", max_call_cost_usd="0.10",
                                 max_tokens_per_call=1000)
             with patch("urllib.request.urlopen") as urlopen:
                 with self.assertRaisesRegex(ValueError, "walk|run cost budget"):
                     NanoEngine(provider, ledger, too_low).call(step, request_fields=fields)
                 urlopen.assert_not_called()
             self.assertEqual(replay(ledger), [])
-            config = RunConfig("Test", max_total_cost_usd="1.50", max_call_cost_usd="0.25",
+            config = RunConfig("Test", max_total_cost_usd="1.00", max_call_cost_usd="0.10",
                                max_tokens_per_call=1000)
             with patch("urllib.request.urlopen", return_value=io.BytesIO(json.dumps(reply).encode())) as urlopen:
                 receipt = NanoEngine(provider, ledger, config).call(step, request_fields=fields)
@@ -101,6 +109,22 @@ class FrontierTests(unittest.TestCase):
             self.assertFalse(body["provider"]["allow_fallbacks"])
             self.assertEqual(receipt.status, "truncated")
             self.assertEqual(replay(ledger)[0][1]["provider_receipt"]["response"], reply)
+
+    def test_campaign_151_defaults_and_caps(self):
+        plan = Frontier()
+        self.assertEqual(len(plan.moves), 151)
+        self.assertEqual(plan.config.max_calls, 151)
+        self.assertEqual(plan.config.max_total_cost_usd, "1.00")
+        self.assertEqual(plan.config.max_call_cost_usd, "0.10")
+        self.assertEqual(plan.config.max_tokens_per_call, sys.maxsize)
+        self.assertEqual(DEFAULT_MODEL, "deepseek/deepseek-v4.1-flash-1214")
+        self.assertEqual(FALLBACK_MODEL, "tencent/hy4.1-flash")
+        self.assertEqual(FREE_MODEL, "nvidia/nemotron-3.5-super-vl:free")
+        self.assertEqual(plan.moves[100].mode, "CONSTRUCT")
+        self.assertIn("TS-NEXT-001", plan.moves[100].objective)
+        self.assertEqual(plan.moves[150].mode, "ASCEND")
+        self.assertEqual(plan.moves[151].mode, "SYNTHESIS")
+        self.assertEqual(route(151)[0], DEFAULT_MODEL)
 
 
 if __name__ == "__main__":

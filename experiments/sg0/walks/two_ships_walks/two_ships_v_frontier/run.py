@@ -23,12 +23,15 @@ HERE = Path(__file__).resolve().parent
 MODES = ("CONSTRUCT", "ATTACK", "ASCEND", "SYNTHESIS")
 BASINS = (Basin.SYMBOL_GAME, Basin.CROSS_EXAMINATION, Basin.OPERAD, Basin.ANTIBODY)
 # Rules are ordered by first match. The third entry is the catalog canonical model ID.
+DEFAULT_MODEL = "deepseek/deepseek-v4.1-flash-1214"
+FALLBACK_MODEL = "tencent/hy4.1-flash"
+FREE_MODEL = "nvidia/nemotron-3.5-super-vl:free"
 ROUTES = (
     (3, "tencent/hy4.1-flash", "tencent/hy4.1-flash-20261224"),
     (5, "tencent/hy4", "tencent/hy4-20261104"),
     (7, "qwen/qwen4-35b-a3b", "qwen/qwen4-35b-a3b-20261203"),
     (8, "upstage/solar-mini-4-5", "upstage/solar-mini-4-5-20261125"),
-    (1, "deepseek/deepseek-v4.1-flash-1214", "deepseek/deepseek-v4.1-flash-20261214"),
+    (1, DEFAULT_MODEL, "deepseek/deepseek-v4.1-flash-20261214"),
 )
 STOP_STATUSES = {"cost_overrun", "model_mismatch", "input_overrun", "output_overrun", "outcome_unknown"}
 FRONTIERS = "ABCDEFM"
@@ -43,7 +46,7 @@ RIGIDITY_CONTROLS = (
     "the identities on an open set. State separately whether a finite rigidity depth exists."
 )
 BASELINE = {
-    "path": "experiments/sg0/walks/two_ships_walks/001_research_record.md",
+    "path": "experiments/sg0/walks/two_ships_walks/two_ships_v_frontier/next_50_merge_map.md",
     "git_sha": "f34c1f5f5e8bc807e31e95cabaf4255ff8702820",
     "comparison": "The prior overnight walk recorded six local replay scripts and a finite D1 "
                   "underdetermination witness. It also identified a 30-round finite-circuit refinement basin.",
@@ -65,7 +68,7 @@ def route(number: int) -> tuple[str, str]:
 
 
 class Frontier:
-    def __init__(self, max_output: int, carry: dict | None = None):
+    def __init__(self, max_output: int = sys.maxsize, carry: dict | None = None):
         self.carry = carry
         prompt = (HERE / "frontier_prompt.md").read_text(encoding="utf-8")
         self.system = prompt.split("## System prompt", 1)[1].split("## User prompt", 1)[0].split("\n", 1)[1].strip()
@@ -92,14 +95,16 @@ class Frontier:
         self.moves = self.load_itinerary(prompt)
         self.config = RunConfig(
             "Two Ships × ANA-301 nonlinear joint comparison",
-            max_calls=100, max_total_cost_usd="1.50", max_call_cost_usd="0.25",
+            max_calls=151, max_total_cost_usd="1.00", max_call_cost_usd="0.10",
             max_tokens_per_call=max_output, max_context_chars=64000,
             carried_cost_usd=carry["cost_usd"] if carry else "0",
         )
         fingerprint = {
             "runner": sha256_text(Path(__file__).read_text(encoding="utf-8")),
             "prompt": sha256_text(prompt), "cards": sha256_text(raw_cards), "atlas": self.sources,
-            "config": vars(self.config), "routes": ROUTES, "checker": CHECKER_VERSION, "scores": SCORING_VERSION,
+            "config": vars(self.config), "routes": ROUTES,
+            "default_model": DEFAULT_MODEL, "fallback_model": FALLBACK_MODEL, "free_model": FREE_MODEL,
+            "checker": CHECKER_VERSION, "scores": SCORING_VERSION,
             "reasoning": REASONING_EFFORT, "carried_ledger": carry,
         }
         self.digest = sha256_text(canonical(fingerprint))
@@ -117,15 +122,15 @@ class Frontier:
             start = int(span[:3])
             if start != len(moves) + 1:
                 raise ValueError(f"out-of-order itinerary row {span}")
-            if span == "100":
-                moves[100] = Move(100, MODES[3], BASINS[3], construct, selected)
+            if span == "151":
+                moves[151] = Move(151, MODES[3], BASINS[3], construct, selected)
             else:
                 if int(span[4:]) != start + 2 or (start - 1) % 3:
                     raise ValueError(f"invalid triplet {span}")
                 for phase, objective in enumerate((construct, attack, ascend)):
                     moves[start + phase] = Move(start + phase, MODES[phase], BASINS[phase], objective, selected)
-        if list(moves) != list(range(1, 101)):
-            raise ValueError("expected 33 complete triplets and synthesis")
+        if list(moves) != list(range(1, 152)):
+            raise ValueError("expected 50 complete triplets and synthesis")
         return moves
 
     def campaign_id(self, offline: bool, *, prior: bool = False) -> str:
@@ -141,7 +146,7 @@ class Frontier:
         if last_id % 3:
             return self.moves[last_id + 1]
         choice = ((result or {}).get("record") or {}).get("next_step", {}).get("next_triplet")
-        if type(choice) is int and last_id < choice <= 97 and choice % 3 == 1 and choice not in used:
+        if type(choice) is int and last_id < choice <= 148 and choice % 3 == 1 and choice not in used:
             return self.moves[choice]
         return self.moves[min(set(self.moves) - used)]
 
@@ -154,9 +159,9 @@ class Frontier:
             "cards": {card: {"text": self.cards[card], "sha256": sha256_text(self.cards[card])} for card in move.cards},
             "atlas_sources": [item for item in self.sources if item["card"] in move.cards],
             "rigidity_controls": RIGIDITY_CONTROLS if 28 <= move.number <= 33 else None,
-            "historical_baseline": BASELINE if len(calls) + 1 in (30, 60, 90, 100) else None,
+            "historical_baseline": BASELINE if len(calls) + 1 in (30, 60, 90, 120, 151) else None,
             "next_triplets": {
-                str(n): self.moves[n].objective for n in range(1, 98, 3) if n not in used and n > move.number
+                str(n): self.moves[n].objective for n in range(1, 149, 3) if n not in used and n > move.number
             } if move.mode == "ASCEND" else {},
             "checker_version": CHECKER_VERSION, "supported_host_checks": CHECKS,
             "prior_records": context_ledger(calls),
@@ -313,7 +318,7 @@ def reviews(calls: list) -> dict:
         "frontiers": frontier_state, "reported_cost_usd": str(paid), "unsettled_hold_usd": str(pending),
         "prior_attempt": carried, "walk_reported_cost_usd": str(paid + carried_reported),
         "cost_per_host_checked_payload_usd": str(paid / len(verified)) if verified and not pending else None,
-        "baseline": BASELINE if len(calls) in (30, 60, 90, 100) else None,
+        "baseline": BASELINE if len(calls) in (30, 60, 90, 120, 151) else None,
     }
 
 
@@ -332,7 +337,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("preview", "offline", "openrouter", "report"))
     parser.add_argument("--ledger", type=Path)
-    parser.add_argument("--steps", type=int, default=100)
+    parser.add_argument("--steps", type=int, default=151)
     parser.add_argument("--max-output-tokens", type=int, default=sys.maxsize,
                         help="optional ceiling below the largest completion the budget and endpoint allow")
     parser.add_argument("--env-file", type=Path)
@@ -369,9 +374,9 @@ def main() -> None:
             identity = calls[0][0]["campaign"]
         if any(row["campaign"] != identity for row, _ in calls):
             raise ValueError("ledger belongs to another frozen campaign configuration")
-        key = live_credential(args.env_file) if not offline and len(calls) < 100 else None
+        key = live_credential(args.env_file) if not offline and len(calls) < 151 else None
         catalogue = lru_cache(maxsize=len(ROUTES))(openrouter_endpoints)
-        for _ in range(min(args.steps, 100 - len(calls))):
+        for _ in range(min(args.steps, 151 - len(calls))):
             move = campaign.next_move(calls)
             request = campaign.request(move, calls)
             model, canonical_id = route(move.number)
@@ -385,9 +390,9 @@ def main() -> None:
             calls = replay(args.ledger)
             review = reviews(calls)
             record = receipt.record or {}
-            if len(calls) % 3 == 0 or len(calls) == 100 or receipt.status in STOP_STATUSES:
+            if len(calls) % 3 == 0 or len(calls) == 151 or receipt.status in STOP_STATUSES:
                 write_checkpoint(out / f"review-{len(calls):03d}.json", canonical(review) + "\n")
-            if len(calls) == 100 and receipt.record:
+            if len(calls) == 151 and receipt.record:
                 write_checkpoint(out / "synthesis.json", canonical({
                     "authority_effect": "None", "record": record,
                     "evidence_scope": audit_verification(record["check"], receipt.verification, claim_statement=record["claim"]["statement"]),
