@@ -1,0 +1,167 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"A local presentation is a typed tuple (X,p_X,d_X); p_X and d_X are local readouts and no cross-presentation equality or identity map is assumed.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X\u00d7X with p_X(x)=p_X(y) and d_X(x)\u2260d_X(y).\",\n    \"Unavailability of a witness and demonstrated absence of obstruction are distinct statuses; demonstrated absence requires exhaustive closure over a declared finite comparison domain.\",\n    \"Report refinement changes p and may both build and repair; it is a presentation change that must be declared, not a free repair.\",\n    \"Removing a case, changing d, or weakening acceptance changes the task and cannot count as solving the original task.\",\n    \"AuthorityEffect=None.\"\n  ],\n  \"check\": null,\n  \"evidence\": \"Finite observation: Presentation A has A_dom={a0,a1}, p_A(a0)=p_A(a1)=0, d_A(a0)=0, d_A(a1)=1; the exact witness is (a0,a1), so A has a demonstrated obstruction. Presentation B has B_dom={b0,b1}, p_B(b0)=p_B(b1)=0, d_B(b0)=d_B(b1)=0; because B_dom is finite and exhaustively checked, no ordered pair has equal p and unequal d, so B has demonstrated absence, not mere unavailability. A and B are disjoint and no alignment map A\u2192B is supplied. Mathematical inference: writing p_A(x)=p_B(y), or treating local label 0 as a common object, is a hidden identity/translation rule; the cross pair (a0,b0) is not a typed witness pair. Without an explicit comparison domain C\u2286A\u00d7B or common typed domain with maps \u03c6_A,\u03c6_B, only the two local statuses can be reported separately. A joint comparison must declare that domain/alignment, the compatibility conditions on p and d, whether the required quantifier is existential or universal over aligned pairs, and whether A-witnesses must map to B-witnesses. Proposed action: first fix the selection semantics for set-valued p,d, then supply the comparison tuple; do not report a global absence by changing d, removing the failing pair, refining p without declaring the change, or treating one failed selection as universal non-obstruction. Prior Step 10/11 two-point record cannot be promoted to a joint cross-local countermodel until the witness selection and alignment are fixed; Step 10's sigma=0 requires demonstrated universal absence over selections, while a witnessed obstruction is a positive pair and is not its negation.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which quantifier and selection reading of p and d is licensed for the joint comparison\u2014single-valued functions, universal over all selections, or witnessed obstruction by some selection\u2014and can you provide the exact comparison-domain tuple or retract the joint 'no obstruction' verdict?\",\n  \"statement\": \"A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880408,
+    "id": "gen-1798880408-WuhVymHrIZdTv8K1gc6x",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 5464,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 4770
+      },
+      "cost": 0.00065937,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0005464,
+        "upstream_inference_cost": 0.00065937,
+        "upstream_inference_prompt_cost": 0.00011297
+      },
+      "is_byok": false,
+      "prompt_tokens": 1027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 6491
+    }
+  },
+  "reservation": {
+    "basin": "symbol_game",
+    "call": 13,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 25,
+    "hold_usd": "0.094968000000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "d612a7c5d23453331c6538d5b97194a4d6d25c95198f5ca6d46db2ee4cd6b71e",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094968000000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5420,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-013 | Co-arising without a universal container | CONSTRUCT] Construct two local presentations with no assumed common identity map; specify what a joint comparison demands. (Source cards: ALIGN, ENCOUNTER, JOINT, LOCALGLOBAL)\",\"basin\":\"symbol_game\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-013 (CONSTRUCT) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"counterexample\\\":false,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=2\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"For set-valued p and d, which reading is licensed by the stated terms\\u2014every pair of selections must obstruct, some selection may obstruct, or equality of the sets of possible value\",\"statement\":\"Step 10's sigma is total and single-valued only under the unstated premise that p and d are total single-valued functions with classical equality and that W has definite orientation or symmetry; in the finite two-point nondeterministic model with W={(0,1)} and both report/demand relations allowing {0,1} at each point, the same record satisfies both obstruction and non-obstruction clauses under natural selection readi\",\"status\":\"answered\",\"step\":11},{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=2\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Is 'no obstruction' the universal negation of a witnessed obstruction, or a separate positive non-obstruction witness; if the latter, give its typed tuple and prove that retaining \",\"statement\":\"Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make th\",\"status\":\"answered\",\"step\":12}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Hella and Koroviev: examine the wire, protected readout, and exact witness.\",\"step\":13,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "7a6fe68667db315bf9c8650b297f6b889ecb67b991e0cdf0cc089b571c27a772",
+    "sha256": "e328490aa1a3036ec2f6515da5bfdfbba2d269ce48b3e0ff1eb7a329af1a82cb",
+    "step": 13,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 13,
+    "cost_usd": "0.00065937",
+    "event": 26,
+    "input_tokens": 1027,
+    "output_tokens": 5464,
+    "parent": "e328490aa1a3036ec2f6515da5bfdfbba2d269ce48b3e0ff1eb7a329af1a82cb",
+    "proposal": {
+      "assumptions": [
+        "A local presentation is a typed tuple (X,p_X,d_X); p_X and d_X are local readouts and no cross-presentation equality or identity map is assumed.",
+        "A witnessed obstruction is an ordered pair (x,y) in X\u00d7X with p_X(x)=p_X(y) and d_X(x)\u2260d_X(y).",
+        "Unavailability of a witness and demonstrated absence of obstruction are distinct statuses; demonstrated absence requires exhaustive closure over a declared finite comparison domain.",
+        "Report refinement changes p and may both build and repair; it is a presentation change that must be declared, not a free repair.",
+        "Removing a case, changing d, or weakening acceptance changes the task and cannot count as solving the original task.",
+        "AuthorityEffect=None."
+      ],
+      "check": null,
+      "evidence": "Finite observation: Presentation A has A_dom={a0,a1}, p_A(a0)=p_A(a1)=0, d_A(a0)=0, d_A(a1)=1; the exact witness is (a0,a1), so A has a demonstrated obstruction. Presentation B has B_dom={b0,b1}, p_B(b0)=p_B(b1)=0, d_B(b0)=d_B(b1)=0; because B_dom is finite and exhaustively checked, no ordered pair has equal p and unequal d, so B has demonstrated absence, not mere unavailability. A and B are disjoint and no alignment map A\u2192B is supplied. Mathematical inference: writing p_A(x)=p_B(y), or treating local label 0 as a common object, is a hidden identity/translation rule; the cross pair (a0,b0) is not a typed witness pair. Without an explicit comparison domain C\u2286A\u00d7B or common typed domain with maps \u03c6_A,\u03c6_B, only the two local statuses can be reported separately. A joint comparison must declare that domain/alignment, the compatibility conditions on p and d, whether the required quantifier is existential or universal over aligned pairs, and whether A-witnesses must map to B-witnesses. Proposed action: first fix the selection semantics for set-valued p,d, then supply the comparison tuple; do not report a global absence by changing d, removing the failing pair, refining p without declaring the change, or treating one failed selection as universal non-obstruction. Prior Step 10/11 two-point record cannot be promoted to a joint cross-local countermodel until the witness selection and alignment are fixed; Step 10's sigma=0 requires demonstrated universal absence over selections, while a witnessed obstruction is a positive pair and is not its negation.",
+      "kind": "counterexample",
+      "next_attack": "Which quantifier and selection reading of p and d is licensed for the joint comparison\u2014single-valued functions, universal over all selections, or witnessed obstruction by some selection\u2014and can you provide the exact comparison-domain tuple or retract the joint 'no obstruction' verdict?",
+      "statement": "A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence."
+    },
+    "provider_receipt": {
+      "latency_s": 20.937999999849126,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"A local presentation is a typed tuple (X,p_X,d_X); p_X and d_X are local readouts and no cross-presentation equality or identity map is assumed.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X\u00d7X with p_X(x)=p_X(y) and d_X(x)\u2260d_X(y).\",\n    \"Unavailability of a witness and demonstrated absence of obstruction are distinct statuses; demonstrated absence requires exhaustive closure over a declared finite comparison domain.\",\n    \"Report refinement changes p and may both build and repair; it is a presentation change that must be declared, not a free repair.\",\n    \"Removing a case, changing d, or weakening acceptance changes the task and cannot count as solving the original task.\",\n    \"AuthorityEffect=None.\"\n  ],\n  \"check\": null,\n  \"evidence\": \"Finite observation: Presentation A has A_dom={a0,a1}, p_A(a0)=p_A(a1)=0, d_A(a0)=0, d_A(a1)=1; the exact witness is (a0,a1), so A has a demonstrated obstruction. Presentation B has B_dom={b0,b1}, p_B(b0)=p_B(b1)=0, d_B(b0)=d_B(b1)=0; because B_dom is finite and exhaustively checked, no ordered pair has equal p and unequal d, so B has demonstrated absence, not mere unavailability. A and B are disjoint and no alignment map A\u2192B is supplied. Mathematical inference: writing p_A(x)=p_B(y), or treating local label 0 as a common object, is a hidden identity/translation rule; the cross pair (a0,b0) is not a typed witness pair. Without an explicit comparison domain C\u2286A\u00d7B or common typed domain with maps \u03c6_A,\u03c6_B, only the two local statuses can be reported separately. A joint comparison must declare that domain/alignment, the compatibility conditions on p and d, whether the required quantifier is existential or universal over aligned pairs, and whether A-witnesses must map to B-witnesses. Proposed action: first fix the selection semantics for set-valued p,d, then supply the comparison tuple; do not report a global absence by changing d, removing the failing pair, refining p without declaring the change, or treating one failed selection as universal non-obstruction. Prior Step 10/11 two-point record cannot be promoted to a joint cross-local countermodel until the witness selection and alignment are fixed; Step 10's sigma=0 requires demonstrated universal absence over selections, while a witnessed obstruction is a positive pair and is not its negation.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which quantifier and selection reading of p and d is licensed for the joint comparison\u2014single-valued functions, universal over all selections, or witnessed obstruction by some selection\u2014and can you provide the exact comparison-domain tuple or retract the joint 'no obstruction' verdict?\",\n  \"statement\": \"A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880408,
+        "id": "gen-1798880408-WuhVymHrIZdTv8K1gc6x",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 5464,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 4770
+          },
+          "cost": 0.00065937,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0005464,
+            "upstream_inference_cost": 0.00065937,
+            "upstream_inference_prompt_cost": 0.00011297
+          },
+          "is_byok": false,
+          "prompt_tokens": 1027,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 6491
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"A local presentation is a typed tuple (X,p_X,d_X); p_X and d_X are local readouts and no cross-presentation equality or identity map is assumed.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X\u00d7X with p_X(x)=p_X(y) and d_X(x)\u2260d_X(y).\",\n    \"Unavailability of a witness and demonstrated absence of obstruction are distinct statuses; demonstrated absence requires exhaustive closure over a declared finite comparison domain.\",\n    \"Report refinement changes p and may both build and repair; it is a presentation change that must be declared, not a free repair.\",\n    \"Removing a case, changing d, or weakening acceptance changes the task and cannot count as solving the original task.\",\n    \"AuthorityEffect=None.\"\n  ],\n  \"check\": null,\n  \"evidence\": \"Finite observation: Presentation A has A_dom={a0,a1}, p_A(a0)=p_A(a1)=0, d_A(a0)=0, d_A(a1)=1; the exact witness is (a0,a1), so A has a demonstrated obstruction. Presentation B has B_dom={b0,b1}, p_B(b0)=p_B(b1)=0, d_B(b0)=d_B(b1)=0; because B_dom is finite and exhaustively checked, no ordered pair has equal p and unequal d, so B has demonstrated absence, not mere unavailability. A and B are disjoint and no alignment map A\u2192B is supplied. Mathematical inference: writing p_A(x)=p_B(y), or treating local label 0 as a common object, is a hidden identity/translation rule; the cross pair (a0,b0) is not a typed witness pair. Without an explicit comparison domain C\u2286A\u00d7B or common typed domain with maps \u03c6_A,\u03c6_B, only the two local statuses can be reported separately. A joint comparison must declare that domain/alignment, the compatibility conditions on p and d, whether the required quantifier is existential or universal over aligned pairs, and whether A-witnesses must map to B-witnesses. Proposed action: first fix the selection semantics for set-valued p,d, then supply the comparison tuple; do not report a global absence by changing d, removing the failing pair, refining p without declaring the change, or treating one failed selection as universal non-obstruction. Prior Step 10/11 two-point record cannot be promoted to a joint cross-local countermodel until the witness selection and alignment are fixed; Step 10's sigma=0 requires demonstrated universal absence over selections, while a witnessed obstruction is a positive pair and is not its negation.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which quantifier and selection reading of p and d is licensed for the joint comparison\u2014single-valued functions, universal over all selections, or witnessed obstruction by some selection\u2014and can you provide the exact comparison-domain tuple or retract the joint 'no obstruction' verdict?\",\n  \"statement\": \"A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence.\"\n}",
+    "response_sha256": "b7c1ff73459e758a9af537cdfbf9f609e5bac3f1ffeecad2dee55c165ed813b3",
+    "sha256": "bf766f8ac86b52225828b4a99eb22ab8dd3ad8c60445bab5cda8192b30193e50",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "status": "unverified"
+    }
+  }
+}

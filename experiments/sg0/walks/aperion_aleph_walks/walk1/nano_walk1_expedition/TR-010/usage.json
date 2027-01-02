@@ -1,0 +1,15 @@
+{
+  "completion_tokens": 9877,
+  "cost_usd": "0.00109627",
+  "finish": "stop",
+  "generation_id": "gen-1798880253-8UVxK2UoGbLgYxjaf6uA",
+  "latency_s": 37.34399999980815,
+  "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+  "model_requested": "deepseek/deepseek-v4.1-flash-1214",
+  "model_served": "deepseek/deepseek-v4.1-flash-1214",
+  "prompt_tokens": 987,
+  "provider": "openrouter",
+  "reasoning_tokens": 9073,
+  "record_parsed": true,
+  "round": "TR-010"
+}

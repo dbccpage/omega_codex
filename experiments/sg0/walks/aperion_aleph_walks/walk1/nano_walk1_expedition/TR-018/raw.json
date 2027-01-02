@@ -1,0 +1,196 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"Scope is the finite checker model n=3 only: A=B=C={0,1,2}, with B fixed independently of range(p); p=[0,0,1] and d=[0,1,0].\",\n    \"An obstruction witness is a pair (x,y) with p(x)=p(y) and d(x)!=d(y); a missing-image point is y_B in B with no x satisfying p(x)=y_B.\",\n    \"A build is a typed map g:B->C with g o p = d, so B is the shared middle. Deleting cases, changing d, refining p, or replacing B is a changed input rather than a factor of the original (p,d).\",\n    \"AuthorityEffect=None; the model is only finite evidence and does not establish a global impossibility beyond the stated conditions.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 3,\n      \"rel\": {},\n      \"pred\": {},\n      \"map\": {\n        \"p\": [0, 0, 1],\n        \"d\": [0, 1, 0]\n      },\n      \"const\": {},\n      \"hold\": [\n        \"ex x. ex y. (p(x) = p(y) and d(x) != d(y))\",\n        \"ex y. all x. (p(x) != y)\"\n      ],\n      \"fail\": [\n        \"all x. all y. (p(x) = p(y) -> d(x) = d(y))\"\n      ]\n    }\n  },\n  \"statement\": \"On this fixed-B finite instance, 'remove obstruction; otherwise build' is not a closed typed operation preserving the original input: obstruction removal cannot simultaneously keep the original p, d, B, both witness coordinates, and the obstruction status, while a no-obstruction branch does not determine the factor on a missing-image point without an explicit selection rule.\",\n  \"evidence\": \"Finite observation: the checked structure has an obstruction witness at (0,1), since p(0)=p(1)=0 and d(0)=0!=1=d(1), and it has a missing-image point y=2, since range(p)={0,1}. Mathematical inference: no g:B->C satisfies g o p=d, because g(0)=d(0)=0 and g(0)=d(1)=1. Proposed action: deleting coordinate 1 loses the witness (0,1); editing d(1) to 0 changes the demand; refining p to separate 0 and 1 destroys the original equality p(0)=p(1) and changes the report; replacing B with range(p) removes the missing-image point and hides the fixed-B padding distinction. After any such obstruction-free edit, g(2) remains unconstrained and is non-unique because the demand codomain has more than one available value; choosing g(2) requires a hidden rule or an explicit continuation selection. Thus an escape from this instance can retain only a proper part of (original p, original d, fixed B, witness pair, missing-image witness), not all of them.\",\n  \"next_attack\": \"Which primitive, if any, preserves the original collision witness (x,y) as a labeled observation when p is refined, retains the missing-image witness y_B, and explicitly marks the refinement as a changed report rather than a factor of the original demand?\",\n  \"kind\": \"counterexample\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880591,
+    "id": "gen-1798880591-UcKudUsioOpbBw20OHuK",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 13001,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 12267
+      },
+      "cost": 0.00142396,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0013001,
+        "upstream_inference_cost": 0.00142396,
+        "upstream_inference_prompt_cost": 0.00012386
+      },
+      "is_byok": false,
+      "prompt_tokens": 1126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 14127
+    }
+  },
+  "reservation": {
+    "basin": "operad",
+    "call": 18,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 35,
+    "hold_usd": "0.094985050000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "3bdd0e854a710be166a2405b7e21cbcfd089dde95c79c20c40ac43d64242cb63",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094985050000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5575,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-018 | Diagonal boundary | ASCEND] Find an admissible response, extension, changed question or typed refusal without claiming universal escape. Characterize what escapes cannot preserve. (Source cards: SG-DIAG, SG-ESCAPE, SG-ORACLE, LIFT, FUTURE)\",\"basin\":\"operad\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-018 (ASCEND) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=5\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Which primitive rule selects the matching when more than one is admissible, and does it retain both the collision pair (x,y) and the missing-image witness y through a refinement or\",\"statement\":\"Fix a total report p:A\\u2192B and demand d:A\\u2192C on a stated comparison domain. A fiber collision is a witnessed pair (x,y) with p(x)=p(y) and d(x)\\u2260d(y); a missing-image point is an element y\\u2208B with \\u00ac\\u2203x\\u2208A (p(x)=y). These are separate statuses. The scoped diagonal result for a chosen p yields only a missing-image point, or non-surjectivity of that p, not a collision witness; absence of a collision licenses only unique factor\",\"status\":\"answered\",\"step\":16},{\"host_check\":\"{\\\"detail\\\":\\\"countermodel {\\\\\\\"n\\\\\\\": 2, \\\\\\\"rel\\\\\\\": {}, \\\\\\\"pred\\\\\\\": {}, \\\\\\\"map\\\\\\\": {\\\\\\\"p\\\\\\\": [0, 0], \\\\\\\"d\\\\\\\": [0, 0]}, \\\\\\\"const\\\\\\\": {}}\\\",\\\"pass\\\":false,\\\"scope\\\":\\\"sizes 1..2\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Which primitive records whether B was fixed in advance or merely supplied as the padded target of p, and can it retain a missing-image witness y alongside any fiber pair x,y when B\",\"statement\":\"Under the stated finite setup, a no-obstruction observation does not determine diagonal behavior unless B is fixed independently of range(p): the same assignment table with no witnessed obstruction can be presented as exhaustive over range(p) or as having a missing-image point. Therefore 'otherwise build' may be executed only under the retained-witness and fixed-B condition; when B=range(p), or when |C|=1 for the uni\",\"status\":\"answered\",\"step\":17}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Koroviev: demand typed inputs, outputs, and shared middle terms. Exhibit a failed graft or lost observation.\",\"step\":18,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "597f8dbbd2870fdb71c09adb03441b33dd8af2d89ebf6c9ed5e5a41834e19eae",
+    "sha256": "30357666397ac894fb3ed76f356af46a85f20cea42955bb294e8e3ea8b93ddfc",
+    "step": 18,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 18,
+    "cost_usd": "0.00142396",
+    "event": 36,
+    "input_tokens": 1126,
+    "output_tokens": 13001,
+    "parent": "30357666397ac894fb3ed76f356af46a85f20cea42955bb294e8e3ea8b93ddfc",
+    "proposal": {
+      "assumptions": [
+        "Scope is the finite checker model n=3 only: A=B=C={0,1,2}, with B fixed independently of range(p); p=[0,0,1] and d=[0,1,0].",
+        "An obstruction witness is a pair (x,y) with p(x)=p(y) and d(x)!=d(y); a missing-image point is y_B in B with no x satisfying p(x)=y_B.",
+        "A build is a typed map g:B->C with g o p = d, so B is the shared middle. Deleting cases, changing d, refining p, or replacing B is a changed input rather than a factor of the original (p,d).",
+        "AuthorityEffect=None; the model is only finite evidence and does not establish a global impossibility beyond the stated conditions."
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "const": {},
+          "fail": [
+            "all x. all y. (p(x) = p(y) -> d(x) = d(y))"
+          ],
+          "hold": [
+            "ex x. ex y. (p(x) = p(y) and d(x) != d(y))",
+            "ex y. all x. (p(x) != y)"
+          ],
+          "map": {
+            "d": [
+              0,
+              1,
+              0
+            ],
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          "n": 3,
+          "pred": {},
+          "rel": {}
+        }
+      },
+      "evidence": "Finite observation: the checked structure has an obstruction witness at (0,1), since p(0)=p(1)=0 and d(0)=0!=1=d(1), and it has a missing-image point y=2, since range(p)={0,1}. Mathematical inference: no g:B->C satisfies g o p=d, because g(0)=d(0)=0 and g(0)=d(1)=1. Proposed action: deleting coordinate 1 loses the witness (0,1); editing d(1) to 0 changes the demand; refining p to separate 0 and 1 destroys the original equality p(0)=p(1) and changes the report; replacing B with range(p) removes the missing-image point and hides the fixed-B padding distinction. After any such obstruction-free edit, g(2) remains unconstrained and is non-unique because the demand codomain has more than one available value; choosing g(2) requires a hidden rule or an explicit continuation selection. Thus an escape from this instance can retain only a proper part of (original p, original d, fixed B, witness pair, missing-image witness), not all of them.",
+      "kind": "counterexample",
+      "next_attack": "Which primitive, if any, preserves the original collision witness (x,y) as a labeled observation when p is refined, retains the missing-image witness y_B, and explicitly marks the refinement as a changed report rather than a factor of the original demand?",
+      "statement": "On this fixed-B finite instance, 'remove obstruction; otherwise build' is not a closed typed operation preserving the original input: obstruction removal cannot simultaneously keep the original p, d, B, both witness coordinates, and the obstruction status, while a no-obstruction branch does not determine the factor on a missing-image point without an explicit selection rule."
+    },
+    "provider_receipt": {
+      "latency_s": 48.688000000081956,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"Scope is the finite checker model n=3 only: A=B=C={0,1,2}, with B fixed independently of range(p); p=[0,0,1] and d=[0,1,0].\",\n    \"An obstruction witness is a pair (x,y) with p(x)=p(y) and d(x)!=d(y); a missing-image point is y_B in B with no x satisfying p(x)=y_B.\",\n    \"A build is a typed map g:B->C with g o p = d, so B is the shared middle. Deleting cases, changing d, refining p, or replacing B is a changed input rather than a factor of the original (p,d).\",\n    \"AuthorityEffect=None; the model is only finite evidence and does not establish a global impossibility beyond the stated conditions.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 3,\n      \"rel\": {},\n      \"pred\": {},\n      \"map\": {\n        \"p\": [0, 0, 1],\n        \"d\": [0, 1, 0]\n      },\n      \"const\": {},\n      \"hold\": [\n        \"ex x. ex y. (p(x) = p(y) and d(x) != d(y))\",\n        \"ex y. all x. (p(x) != y)\"\n      ],\n      \"fail\": [\n        \"all x. all y. (p(x) = p(y) -> d(x) = d(y))\"\n      ]\n    }\n  },\n  \"statement\": \"On this fixed-B finite instance, 'remove obstruction; otherwise build' is not a closed typed operation preserving the original input: obstruction removal cannot simultaneously keep the original p, d, B, both witness coordinates, and the obstruction status, while a no-obstruction branch does not determine the factor on a missing-image point without an explicit selection rule.\",\n  \"evidence\": \"Finite observation: the checked structure has an obstruction witness at (0,1), since p(0)=p(1)=0 and d(0)=0!=1=d(1), and it has a missing-image point y=2, since range(p)={0,1}. Mathematical inference: no g:B->C satisfies g o p=d, because g(0)=d(0)=0 and g(0)=d(1)=1. Proposed action: deleting coordinate 1 loses the witness (0,1); editing d(1) to 0 changes the demand; refining p to separate 0 and 1 destroys the original equality p(0)=p(1) and changes the report; replacing B with range(p) removes the missing-image point and hides the fixed-B padding distinction. After any such obstruction-free edit, g(2) remains unconstrained and is non-unique because the demand codomain has more than one available value; choosing g(2) requires a hidden rule or an explicit continuation selection. Thus an escape from this instance can retain only a proper part of (original p, original d, fixed B, witness pair, missing-image witness), not all of them.\",\n  \"next_attack\": \"Which primitive, if any, preserves the original collision witness (x,y) as a labeled observation when p is refined, retains the missing-image witness y_B, and explicitly marks the refinement as a changed report rather than a factor of the original demand?\",\n  \"kind\": \"counterexample\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880591,
+        "id": "gen-1798880591-UcKudUsioOpbBw20OHuK",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 13001,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 12267
+          },
+          "cost": 0.00142396,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0013001,
+            "upstream_inference_cost": 0.00142396,
+            "upstream_inference_prompt_cost": 0.00012386
+          },
+          "is_byok": false,
+          "prompt_tokens": 1126,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 14127
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"Scope is the finite checker model n=3 only: A=B=C={0,1,2}, with B fixed independently of range(p); p=[0,0,1] and d=[0,1,0].\",\n    \"An obstruction witness is a pair (x,y) with p(x)=p(y) and d(x)!=d(y); a missing-image point is y_B in B with no x satisfying p(x)=y_B.\",\n    \"A build is a typed map g:B->C with g o p = d, so B is the shared middle. Deleting cases, changing d, refining p, or replacing B is a changed input rather than a factor of the original (p,d).\",\n    \"AuthorityEffect=None; the model is only finite evidence and does not establish a global impossibility beyond the stated conditions.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 3,\n      \"rel\": {},\n      \"pred\": {},\n      \"map\": {\n        \"p\": [0, 0, 1],\n        \"d\": [0, 1, 0]\n      },\n      \"const\": {},\n      \"hold\": [\n        \"ex x. ex y. (p(x) = p(y) and d(x) != d(y))\",\n        \"ex y. all x. (p(x) != y)\"\n      ],\n      \"fail\": [\n        \"all x. all y. (p(x) = p(y) -> d(x) = d(y))\"\n      ]\n    }\n  },\n  \"statement\": \"On this fixed-B finite instance, 'remove obstruction; otherwise build' is not a closed typed operation preserving the original input: obstruction removal cannot simultaneously keep the original p, d, B, both witness coordinates, and the obstruction status, while a no-obstruction branch does not determine the factor on a missing-image point without an explicit selection rule.\",\n  \"evidence\": \"Finite observation: the checked structure has an obstruction witness at (0,1), since p(0)=p(1)=0 and d(0)=0!=1=d(1), and it has a missing-image point y=2, since range(p)={0,1}. Mathematical inference: no g:B->C satisfies g o p=d, because g(0)=d(0)=0 and g(0)=d(1)=1. Proposed action: deleting coordinate 1 loses the witness (0,1); editing d(1) to 0 changes the demand; refining p to separate 0 and 1 destroys the original equality p(0)=p(1) and changes the report; replacing B with range(p) removes the missing-image point and hides the fixed-B padding distinction. After any such obstruction-free edit, g(2) remains unconstrained and is non-unique because the demand codomain has more than one available value; choosing g(2) requires a hidden rule or an explicit continuation selection. Thus an escape from this instance can retain only a proper part of (original p, original d, fixed B, witness pair, missing-image witness), not all of them.\",\n  \"next_attack\": \"Which primitive, if any, preserves the original collision witness (x,y) as a labeled observation when p is refined, retains the missing-image witness y_B, and explicitly marks the refinement as a changed report rather than a factor of the original demand?\",\n  \"kind\": \"counterexample\"\n}",
+    "response_sha256": "c21ba93a7e1622f389f6492953baae81a961eec0edc2f57e04f5b4fe507730a0",
+    "sha256": "0abd16e993b16b0eec98def00e7806ba96b6a47742921ccbca5dcd9edf46593a",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=3",
+      "status": "checked"
+    }
+  }
+}

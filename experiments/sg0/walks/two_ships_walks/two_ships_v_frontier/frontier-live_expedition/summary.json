@@ -1,0 +1,228 @@
+{
+  "authority_effect": "None",
+  "calls": 19,
+  "host_statuses": {
+    "unverified": 19
+  },
+  "known_completion_tokens": 373973,
+  "known_cost_usd": "0.1560722570",
+  "known_prompt_tokens": 268939,
+  "limitations": [],
+  "missing_cost_records": 0,
+  "rounds": [
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 30898,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00455027",
+      "prompt_tokens": 13277,
+      "response_sha256": "10985a6576e46bdc704ad4f90e512140c7130f428845ff29c1a6fb67bd13a6ba",
+      "round": "TR-001",
+      "statement": "In the stated finite four-history model there is a normalized, Hermitian, positive-semidefinite kernel with a rephasing-invariant nonzero O(g\u00b2) Bargmann phase and a branch-dependent causal response. Through O(g\u00b2) it realizes the K-card form with Phi_s=Phi_a=-g\u00b2+O(g\u2074), Gamma_A=Gamma_B=g\u00b2/2+O(g\u2074), and Gamma_AB=O(g\u2074). Consequently its phase cannot be a pure action phase: O(g\u00b2) decoherence is mandatory. More generally, any normalized PSD kernel with all off-diagonal moduli equal to one and a nonzero cycle phase is impossible.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 31417,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00483075",
+      "prompt_tokens": 15355,
+      "response_sha256": "d1a049e24520850789fc8190188f9b5d171b3f3d3305dbef3370122428f15ae0",
+      "round": "TR-002",
+      "statement": "The exact finite two-level Gram kernel is not an exact instance of the Card-K form. The first failure is at O(g\u2074): the Card-K four-cycle compatibility condition requires phi=2theta, while the exact toy has phi-2theta = -2 g^4 + O(g^6); its B-shift moduli also differ at O(g\u2074). Thus only the O(g\u00b2) truncation agrees. The Gram data also do not establish retarded causality or environmental decoherence.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 13305,
+      "host_status": "unverified",
+      "known_cost_usd": "0.004903645",
+      "prompt_tokens": 16642,
+      "response_sha256": "163ef0b3778852cf725c602a3e87cb198d0fcef45f4f5a45784e70f96b2c7646",
+      "round": "TR-003",
+      "statement": "Conjectural route selection, not a summit theorem: the shortest non-foundational route from the summit back to current knowledge is backward construction from the conserved-source weak-field spin-2 influence benchmark plus explicit relational branch transport, then controlled O(G^2) EFT back-reaction and quantum Gram/composition repair; two shorter algebraic routes are retained as rivals but are insufficient alone.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 9950,
+      "host_status": "unverified",
+      "known_cost_usd": "0.002115384",
+      "prompt_tokens": 12352,
+      "response_sha256": "0e1385b1849843ebe0d738a080f3b47923b4347670ae3c3d3fc3ef847edd32e5",
+      "round": "TR-004",
+      "statement": "Let q:X->Q and let m:D_m->X be a partial move. There exists a partial map \\bar m on Q0=q(X) descending m through q, with exact domain, if and only if: (E) D_m is q-saturated, D_m=q^{-1}(q(D_m)); and (O) q(m(x))=q(m(x')) whenever x,x' in D_m and q(x)=q(x'). Under these conditions \\bar m is unique, has domain q(D_m), and is given by \\bar m(q(x))=q(m(x)). Consequently the failure certificate is a pair x,x' with q(x)=q(x') for which either exactly one is in D_m, or both are in D_m and q(m(x)) != q(m(x')). Also, if m and n each descend, then their partial composition descends to the corresponding composition.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 22913,
+      "host_status": "unverified",
+      "known_cost_usd": "0.0337863935",
+      "prompt_tokens": 12311,
+      "response_sha256": "53e99f02855ca557a66524df773a05178d54d7f2dc1717c1e8c1dea1176270f1",
+      "round": "TR-005",
+      "statement": "Under exact deterministic partial-map descent, TS-FRONTIER-004 remains unrefuted. However current-demand sufficiency plus the quotient q does not operationally force future enabledness or future result once intervention resources are changed: there are finite same-q, same-d rivals with different hidden enabledness, different descendant output maps, and a valid q-level stochastic kernel despite failure of the deterministic (E)/(O) pair certificate. For finite stochastic kernels, q-level descent is controlled by the affine span of declared hidden preparations M_Q: independence of Pbar_mu(C)=sum_x mu_x r_x(C) over M_Q is necessary and sufficient; point-mass preparations recover (E)/(O), while fixed mixtures permit hidden-variable rivals. Composition requires an additional reset/re-preparation condition or hidden-memory tracking.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 18337,
+      "host_status": "unverified",
+      "known_cost_usd": "0.006152577",
+      "prompt_tokens": 14284,
+      "response_sha256": "c3f3792c5b49d45ef5e5fb1513f1605936f706273b2ec63c789d6934213b4f85",
+      "round": "TR-006",
+      "statement": "PROVED finite family-level coarsest future-faithful quotient theorem. For the declared finite stochastic/deterministic family M and point-mass hidden starts, the partition-refinement iteration starting at P_0=ker(d) and splitting by the exact stochastic signatures sigma_{P,alpha}(x)=(e_alpha(x),(e_alpha(x)p_alpha(C|x))_{C in P}) reaches in at most |X|-|P_0| strict refinements a partition P_infty. P_infty is the coarsest quotient refining d whose one-step kernels descend for every alpha, hence whose no-reset finite block-output trace probabilities are independent of the hidden start inside each quotient block. Any other future-faithful quotient q refining d refines P_infty; if q factors d but does not refine P_infty, there is an explicit one-step q-output record separating a q-fiber pair.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 7118,
+      "host_status": "unverified",
+      "known_cost_usd": "0.002834736",
+      "prompt_tokens": 16349,
+      "response_sha256": "881c7f6357b9df1d507e866cbdc3e484fbf0bbd5e765161d9300738bec75063e",
+      "round": "TR-007",
+      "statement": "For the finite declared family, the TS-FRONTIER-006 partition P_infty is terminal for obstruction-removal lifts: any finer quotient preserves all finite block-output trace records, and every coarser quotient that factors d has an explicit one-step separating record. Conversely, any operation that changes d or M, changes hidden preparation/reset/composition resources, or imports physical/quantum/gravitational/regulator structure is a structure-extension lift and cannot be certified by terminality of P_infty. The explicit lift cost is the vector C=(I,O,K,R,V): physical imports added, new proof obligations added, existing separating certificates removed, trace records preserved, and surviving rivals or continuation risks.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 15946,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00236736",
+      "prompt_tokens": 15128,
+      "response_sha256": "24cf2f3cf0d6de9619006e1a1ee3b3ca4edcf8dbbf09be984bf38b1a9d545c9a",
+      "round": "TR-008",
+      "statement": "The finite-to-infinite termination extension is refuted by an explicit infinite refinement family; separately, the naive weighted-l1 functionals Phi1 and Gamma2 are not presentation-independent without a declared U-invariant norm or transport, and Xi remains unbound.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 15477,
+      "host_status": "unverified",
+      "known_cost_usd": "0.005367537",
+      "prompt_tokens": 14550,
+      "response_sha256": "b348b4e3754e6d78df177ed7fa3e38d6cfb861e4bc5d08f10c01ecd8c0179af5",
+      "round": "TR-009",
+      "statement": "PROVED method-level: for any finite-dimensional linear-record presentation, invariance of the finitely generated response span V_N under all declared T_j is equivalent to closure under all finite response words; non-invariance yields a one-step linear non-descent certificate. Relative to the explicit summit clauses, privileged debts are transport, composition/refinement plus positivity, weak-field conserved-source benchmark, nonlinear shared-history backreaction, constraint/observable algebra with regulator, and ANA-301 scope plus Fisher-selection-or-failure criteria; nonprivileged method debts include currently unbound Phi_1/Gamma_2/Xi, finite or infinite quotient terminality, and unique Hamiltonian or mediator selection from a common phase or observable algebra. The full summit construction/impossibility is not claimed.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 34281,
+      "host_status": "unverified",
+      "known_cost_usd": "0.0479799765",
+      "prompt_tokens": 12258,
+      "response_sha256": "780e1349b14cdca07e68566721fe46cd9d95f690ada69de7b3eabf0f9914a2cb",
+      "round": "TR-010",
+      "statement": "On the finite four-history local-rephasing complex, the phase quotient is completely classified by fundamental cycle holonomies plus, only under G_arm, the cross-difference invariant. For the card-K reduced kernel, \u03a6_a is the full-gauge cycle curvature and \u03a6_s is a pure coboundary under G_full but equals the G_arm-invariant action cross-difference \u0394S/\u0127. With \u0393_AB=0, the exact normalized Gram/PSD conditions are d3\u22650 and F\u22650 below; pure-phase action reduction requires \u03a6_a\u22610 mod 2\u03c0 and then K=vv\u2020, \u03c1=K/4 rank one. Restriction and rank-one refinement preserve the declared records. No continuum gravitational, nonlinear, constraint-algebra or dynamical-selection summit obligation is discharged.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 25197,
+      "host_status": "unverified",
+      "known_cost_usd": "0.003816744",
+      "prompt_tokens": 13958,
+      "response_sha256": "63699573791333d1d0604c35e831440075eb115a8ad26b87b0be07ec7445bda5",
+      "round": "TR-011",
+      "statement": "The Gamma_AB=0 normalized Gram/PSD criterion does not extend to Gamma_AB != 0. In the declared real-phase four-history family there is an exact rational K with all pair rates nonnegative, all 1x1, 2x2, and 3x3 principal minors strictly positive, yet full determinant negative, so K is not PSD. The previously proved Gamma_AB=0 theorem and its modulo-2pi phase quotient are not refuted.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 13020,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00467964",
+      "prompt_tokens": 14586,
+      "response_sha256": "ae329725485463fee2ab01a26a81ecfb4c2052b5a58d40fe8256172e11406a85",
+      "round": "TR-012",
+      "statement": "PROVED finite structural representation theorem: if each intervention record family is generated by vectors V_s(h) in a finite-dimensional complex inner-product space E_s with K_s(h,h')=<V_s(h),V_s(h')>, then K_s is normalized positive semidefinite by construction. If every refinement pi:t->s has transports L_{pi,h} on fibers with V_s(h)=L_{pi,h}((V_t(j))_{j in pi^{-1}(h)}), then K_s is the transported marginal of K_t; if transports obey the composition cocycle L_{pi\u2218sigma,h}=L_{pi,h}\u2218(\u2295_{j in pi^{-1}(h)} L_{sigma,j}), refinement composition is compatible. The rank-one phase-scalar model is only the special case dim E_s=1, so it is not a universal positive composable record calculus. The step-11 rational Gamma_AB!=0 pair-rate kernel is refuted as a Gram kernel under its fixed rates, and an explicit rank-2 normalized K4 Gram witness is positive, intervention-dependent, and non-phase-scalar.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 20841,
+      "host_status": "unverified",
+      "known_cost_usd": "0.003432404",
+      "prompt_tokens": 14424,
+      "response_sha256": "c851efadbe96ca00ddfe5e7bd6a6f67e7c6bca680aa36adbcb2b3091cda88edf",
+      "round": "TR-013",
+      "statement": "Finite comparison-presentation theorem. (1) Coarse positive probabilities on declared alternatives do not determine any off-diagonal Gram data or interference contrast. (2) A signed real scalar measure on the same atom algebra is first-order additive and, without an auxiliary phase-space frame, does not supply the second-order coherent cross term ||v+w||^2-||v||^2-||w||^2=2 Re<v,w>; it is therefore not equivalent to a real or complex amplitude presentation. (3) Real amplitude records are exactly real symmetric positive-semidefinite Gram kernels K; complex records are complex Hermitian positive-semidefinite Gram kernels. The cycle invariant B(K)=K_12 K_23 K_31 is invariant under diagonal rephasing. If B is nonreal no diagonal rephasing makes K real, so no real-scalar Gram presentation matches all phase-sensitive records. The normalized positive-definite K3 matrix K=[[1,1/2,1/2],[1/2,1,i/2],[1/2,-i/2,1]] has B=i/8 and implements the separation: the phase-sensitive combination c=(1,1,e^{i*pi/4}) gives norm-squared 4, whereas any real amplitude matching the same real-part data can give only 1, 3, or 5 under relative signs +/-1. (4) Real-part observations alone do not separate real from complex amplitude presentations: if K is Hermitian PSD then Re(K) is real symmetric PSD, so a real Gram realization always exists for the real-part data. (5) None of these presentations selects a Hamiltonian, mediator, metric, conserved source, or gravitational dynamics. The separations are conditional on the declared interventions and bounded latent resources; an unrestricted signed phase-space oracle can fit finite expectation tables and is not excluded.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 32134,
+      "host_status": "unverified",
+      "known_cost_usd": "0.009986016",
+      "prompt_tokens": 15238,
+      "response_sha256": "cb63faa2ebd7b4bd81f5c77a07cc004f0f022f5db0da7a44c0b84b94d661e644",
+      "round": "TR-014",
+      "statement": "ATTACK result: the Step-13 real-versus-complex discriminant is REFUTED as a separation between physical theories and RETAINED, with narrowed scope, as a separation between two declared recombination calculi. (1) CHSH violation does not force complex amplitudes: an explicitly real model on R^4 with real symmetric observables attains the Tsirelson-maximal value S=2*sqrt(2), S^2=8>4, with all four correlators real (1/sqrt2,1/sqrt2,1/sqrt2,-1/sqrt2). (2) Realification equivalence: for any complex Hilbert space, the realification with J (multiplication by i) is a real inner-product space in which every phase multiplication e^{i*phi} is a real orthogonal operator R_phi=cos(phi)I+sin(phi)J; hence any phase-sensitive coherent recombination is exactly reproduced by real vectors, real scalar coefficients, and one licensed real operator. Applied to the Step-13 K3 witness, the discriminating value 4+sqrt(2) (direct convention) or 4 (bra-side convention of Step 13) is produced by w_1+w_2+R_{pi/4}w_3 in R^6 using only real scalars. (3) Therefore the separation holds only against real presentations whose admissible recombinations are restricted to real scalars on the same alternatives with no licensed J; it is a compositional-declaration separation, not an empirical or theoretical one. (4) Certificate-function independence: CHSH values, Bell inequalities, noncontextuality inequalities, and Boxworld membership are functions of outcome-probability tables only, hence are blind to the rephasing-invariant cycle B=K_12K_23K_31; conversely B is invisible to any probability table. Boxworld is the control: a maximally contextual, maximally nonlocal box (PR vertex, S=4 exactly) has zero complex structure. (5) Consequence for the summit: demand 2 (interference plus noncommuting response) cannot be certified by the Bell/contextuality toolchain; certifying it requires licensing a global phase-reference composition rule, which is itself a structural import of the same kind as an absolute clock.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 13238,
+      "host_status": "unverified",
+      "known_cost_usd": "0.004718148",
+      "prompt_tokens": 14261,
+      "response_sha256": "8642910f2112a34c7906843106fecd24d6298ed94c7076671532167d414f7c3a",
+      "round": "TR-015",
+      "statement": "ASCEND result (finite method-level theorem, not a physical ToE theorem): the summit cannot be climbed by a single linear hierarchy of finite Gram/certificate refinements; it must be organized as a partial order of record-preserving capabilities with an explicit import ledger. In the finite generated subposet from supplied certificates: (1) complex Gram recombinations Q_C are record-equivalent to real vectors plus one globally licensed complex structure J (R_J), so no declared finite record separates them; (2) outcome-probability tests do not certify J, because real Tsirelson attains S=2*sqrt(2), Boxworld PR attains S=4 with zero complex structure, and the K3 rephasing cycle B=K_12 K_23 K_31 is invisible to probability tables; (3) K3 separates only real-scalar-only recombinations R_0 from Q_C/R_J, hence it is a declaration-level separation, not a theory separation; (4) D1 fiber-factorization/future-descent failure and the finite-dimensional char-zero trace obstruction to an exact central comparison unit are incomparable with the amplitude-grammar witnesses; therefore the minimal selection demand in this finite certificate setting is an antichain of at least four discriminators: phase-reference/recombination, no-signalling/probability-table strength, quotient future-faithfulness, and clock domain/exactness. No monotone record-preserving linear tower can dominate all four without adding a new structural import and thereby changing the problem.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 10540,
+      "host_status": "unverified",
+      "known_cost_usd": "0.0016905",
+      "prompt_tokens": 14190,
+      "response_sha256": "86b01c2df7196a40fff5f155f568bc4d7c1be55763edd3f3d163e88efca044ae",
+      "round": "TR-016",
+      "statement": "Partial conditional reconstruction attempt: in a finite char-0 comparison algebra restricted to a reduced associative subalgebra closed under response, with global W=0, 2 invertible, \u03bb\u22600, noncentral C, and (for the freeze claim only) no square-zero elements, quartic records G(A,B) of the reported corrected form can at most determine the noncentral symmetrized associator contribution modulo central/frozen terms. The central-only formula G=-3\u03bbC\u00b2 is not sufficient for noncentral C. Full associator reconstruction, exact \u2218 convention, and elimination of central/frozen terms are not obtained.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 21411,
+      "host_status": "unverified",
+      "known_cost_usd": "0.003252134",
+      "prompt_tokens": 12267,
+      "response_sha256": "8620d1f12185875f7faee9a5eb3675f03eee4734079fe13312e242ad33aed9db",
+      "round": "TR-017",
+      "statement": "Step 16's concrete Pauli witness is not a valid instantiation of C={A,B}: it set C=X+Y, whereas under the response/commutator interpretation {A,B}=rsp(A,B) gives C=[X,Y]=2iZ, and under an anticommutator interpretation it gives C=0. In the Jordan-commutator Party model on M_2(C), the response convention gives C^2=-4I, not 2I; the reported corrected identity then yields G=-4*lambda*I against central-only 12*lambda*I, so the central-only formula still fails for noncentral C but by a central term, not by a noncentral Y-X term. A genuinely noncentral correction can be produced by A=I+X, B=Y, giving G=-lambda(4I+8X), subject to the still-unbound W=0 condition. Separately, the 2-invertible hypothesis alone is insufficient for quartic polarization: over F_3 a nonzero symmetric 4-linear form has identically zero diagonal. Finally, restriction to a unital finite-dimensional associative subalgebra does not evade the exact-unit commutator-trace obstruction in characteristic zero.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 19468,
+      "host_status": "unverified",
+      "known_cost_usd": "0.006342568",
+      "prompt_tokens": 12458,
+      "response_sha256": "c7e5ed5bac32753bd163f03f440c6cc698f63d3b0cb97b3722b7f44bf3f505ee",
+      "round": "TR-018",
+      "statement": "Intrinsic derivation-valued response theorem in finite algebraic scope: infinitesimal automorphisms of a comparison operation C are exactly derivations Der_C(A); if a source-linear response assignment \u03c1:A\u2192Der_C(A) is supplied, then rsp(a,b):=\u03c1(a)b automatically satisfies bilinearity and the Party Leibniz rule with respect to C, without assuming rsp as primitive. Antisymmetry rsp(a,b)=-rsp(b,a) is equivalent to the extra action-reaction law \u03c1(a)b+\u03c1(b)a=0 and is not forced by comparison preservation. A finite-dimensional characteristic-zero comparison algebra with comparison unit C(u,x)=x cannot realize a derivation-sourced exact unit \u03c1(q)p=u. Stationary comparison isomorphisms conjugate \u03c1 and preserve all proved identities, while source-independent time-dependent gauge drift breaks source-linearity/action-reaction unless anchored to zero.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 18482,
+      "host_status": "unverified",
+      "known_cost_usd": "0.003265474",
+      "prompt_tokens": 15051,
+      "response_sha256": "73be7c9b108304e0b812487a97e9c101d36fb244e5cd779ae905ae5f5ed1f6ce",
+      "round": "TR-019",
+      "statement": "Exact common-scalar theorem in comparison-algebra scope. Suppose two parameter witnesses (\u03bb,n,m) and (\u03bb',n',m') satisfy the source-reported exact OneConstant hypotheses, including JacobiAt and the two indicated surjectivities. Then, conditional on the reported constants_agree declaration, (\u03bb\u2212\u03bb')\u00b7R(R(a,b),c)=0 for all a,b,c. Hence if W := span_k{R(R(a,b),c) : a,b,c\u2208V} is nonzero, then \u03bb=\u03bb', and any two exact witness pairs satisfying these hypotheses have the same parameter. Nonvanishing of W is invariant under stationary comparison-response isomorphisms. The alternative exact-unit branch gives (\u03bb\u2212\u03bb')u=0 and hence \u03bb=\u03bb' when V\u22600, but in finite-dimensional characteristic zero that branch is empty: R(q,p)=u with C(u,x)=x implies [R(q,\u00b7),C(p,\u00b7)]=Id, contradicting trace cyclicity. Without surjectivity/W\u22600, uniqueness fails: the commutative product presentation with R=0 obeys every scalar \u03bb.",
+      "status": "answered"
+    }
+  ],
+  "settled_calls": 19,
+  "source_ledger_sha256": "b96a87eb033f11ddd6829f76d875e032a4035c958c3aec88d42e5f1df23fa2f1",
+  "statuses": {
+    "answered": 19
+  }
+}

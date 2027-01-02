@@ -1,0 +1,179 @@
+{
+  "authority_effect": "None",
+  "basin": "cross_examination",
+  "campaign_record": {
+    "antibody_candidate": {
+      "candidate": true,
+      "counterexample": "On X={0,1,2}, q(0)=q(1)=A,q(2)=B,d=q,S={0,2}: m_E/m_F show same records with different hidden enabledness; m_H/m_F show same records and enabledness with different results; m_H with fixed mu_A=(1/2,1/2),mu_B=(1) gives q-kernel Pbar(A,A)=Pbar(A,B)=1/2,Pbar(B,B)=1 despite no deterministic descended partial map.",
+      "scope": "Finite set-level quotient and stochastic-kernel presentations under declared intervention resources; not a countermodel to exact deterministic descent under its own premises.",
+      "trigger": "A current demand d factors through q and one infers continuation-safe exact deterministic descent or unique future result."
+    },
+    "anticipated_lifts": [
+      "L1: ASCEND to a finite greatest-bisimulation/coarsest-quotient theorem for a declared family of deterministic/stochastic moves and preparation sets M_Q, including composition/refinement/restriction; proof debt: no infinite/global guarantee.",
+      "L2: Prove kernel-level composition with hidden memory or exact reset conditions and identify when a Markov q-kernel is insufficient; proof debt: structured domains open.",
+      "L3: Bind REPORTED Phi_1/Gamma_2 formulas to a finite comparison complex, locate Xi, and evaluate whether projection obstruction is invariant under allowed preparation changes.",
+      "L4: Transport the finite quotient criteria to measurable/topological/operator/Hilbert-positivity settings with declared domains and adjoints.",
+      "L5: Later reconnect to relational branch q, weak-field Keldysh conserved-source benchmark, O(G^2) EFT response, constraint algebra, regulator/counterterms, and ANA-301/Fisher repair."
+    ],
+    "basin_break": {
+      "new": "ATTACK representation with declared intervention resources: reachable S, fixed/preparable hidden mixtures M_Q, finite stochastic Markov kernels with disabled sink, and hidden-memory composition as a separate condition; same current d=q.",
+      "old": "Step-4 exact deterministic single-q quotient descent with exact domain equality over all X and pair certificate (E),(O), treating all fiber elements as operationally present.",
+      "reason": "To test whether exact enabledness/output constancy is forced by the demand or is an artifact of deterministic/full-fiber intervention resources; this changes the attack basis without asserting a physical model."
+    },
+    "bindings_missing": [
+      "d0,d1,w and the weighted 1-norm for Phi_1/Gamma_2 on an actual physical comparison complex",
+      "Xi definition and representative complex; Xi remains UNBOUND",
+      "physical quotient q for relational histories, gauge orbits, or branch-dependent metrics",
+      "allowed intervention/preparation family M_Q and reachable subset S for actual histories",
+      "structured transport maps for measurable, topological, smooth, or operator-domain versions",
+      "stress tensor, conservation law, regulator, counterterms and O(G^2) scheme for weak-field/EFT obligations"
+    ],
+    "check": null,
+    "claim": {
+      "evidence": "Direct finite tables enumerated in witness_or_certificate plus a finite linear-affine argument for kernel descent. No computation receipt is claimed; no Lean or host check executed.",
+      "scope": "Finite set-level deterministic partial maps and finite stochastic quotient kernels with declared hidden preparations/interventions. It proves no physical, gravitational, quantum, topological, measurable, or universal family result. It does not refute the exact deterministic theorem under its stated premises.",
+      "statement": "Under exact deterministic partial-map descent, TS-FRONTIER-004 remains unrefuted. However current-demand sufficiency plus the quotient q does not operationally force future enabledness or future result once intervention resources are changed: there are finite same-q, same-d rivals with different hidden enabledness, different descendant output maps, and a valid q-level stochastic kernel despite failure of the deterministic (E)/(O) pair certificate. For finite stochastic kernels, q-level descent is controlled by the affine span of declared hidden preparations M_Q: independence of Pbar_mu(C)=sum_x mu_x r_x(C) over M_Q is necessary and sufficient; point-mass preparations recover (E)/(O), while fixed mixtures permit hidden-variable rivals. Composition requires an additional reset/re-preparation condition or hidden-memory tracking.",
+      "status": "PROVED"
+    },
+    "countermodel_or_test": "Test against TS-FRONTIER-004: if exact domain descent is applied with all fiber elements in scope and deterministic output required, no counterexample is found; the theorem's proof remains valid. If the theorem is exported to reachable-only interventions or fixed-mixture/stochastic quotient records, it fails as a necessity claim: m_E has a reachable descendant map although (E) fails, m_H has a fixed-preparation q-kernel although (O) fails, and m_F/m_H show same current demand with different quotient results. Strongest bounded rival: a hidden-variable stochastic channel with finite X,Q,q,d; preparations limited to mu_A,mu_B; interventions unable to resolve the q-fiber member; locality/composition enforced by resetting hidden preparation after each q-output when Markov composition is claimed; no unrestricted oracle is excluded by renaming. The rival is excluded only by declaring point-mass or variable hidden preparations, hidden-state-resolving interventions, exact full-fiber enabledness, or no-reset hidden-memory records in scope.",
+    "discharged_lifts": [
+      "Built minimal finite same-demand/different-enabledness countermodels m_E versus m_F.",
+      "Built minimal finite same-demand/different-result countermodels m_H versus m_F, including different descended maps on reachable S.",
+      "Showed a declared reachable subset can evade full-fiber domain saturation while retaining q-records on preparable histories.",
+      "Proved the finite stochastic prepared-fiber descent criterion by affine-span independence and recovered (E),(O) under point-mass preparations.",
+      "Exhibited a hidden-memory failure witness showing that the stochastic q-kernel is not automatically composable.",
+      "Bounded the hidden-variable rival by explicit resources, preparations, interventions, locality/reset and composition constraints; no unrestricted oracle was excluded by label."
+    ],
+    "domain_candidate": null,
+    "frontier": "A",
+    "lfir_signature": {
+      "required_bindings": [
+        "q",
+        "d",
+        "D_m",
+        "m",
+        "e_x",
+        "p_x",
+        "M_Q",
+        "S",
+        "reset/hidden-memory composition law",
+        "d0",
+        "d1",
+        "w",
+        "weighted 1-norm",
+        "Xi",
+        "physical comparison complex"
+      ],
+      "shape": "Set-level q:X->Q with d=q; finite partial deterministic moves and finite Markov kernels with sink; descent certificate equals affine-span independence of r_x(C). REPORTED obstruction formulas: Phi_1([x]) = min_h ||x-d0 h||_{1,w}, Gamma_2([x])=||d1 x||_1, d1(x-d0 h)=d1 x; Xi UNBOUND.",
+      "types_hash_pending": true
+    },
+    "method_candidate": {
+      "candidate": true,
+      "failure_witness": "With m_H, mu_A=(1/2,1/2), no reset: Pbar(A,A)=1/2 but pathwise after first output A the next A probability is 1; Pbar^2(A,A)=1/4 while no-reset hidden final A probability is 1/2.",
+      "input": "Finite q:X->Q, demand d, enabled probabilities e_x, finite output kernels p_x, disabled sink, declared preparation sets M_Q, and optional reachable S.",
+      "name": "Prepared-fiber kernel descent certificate",
+      "output": "Either a q-level kernel Pbar independent of allowed preparations, or an explicit affine-span obstruction pair mu,nu,C with (mu-nu) dot r(C) != 0; point-mass M_Q reduces to deterministic (E),(O).",
+      "preconditions": [
+        "finite sets and finite Markov kernels",
+        "declared hidden preparation/intervention family",
+        "disabled sink or exact enabledness convention",
+        "Markov composition only with reset/re-preparation or hidden-memory enrichment"
+      ]
+    },
+    "mode": "ATTACK",
+    "next_step": {
+      "chosen": "Prepare step 6 to ASCEND-A while retaining B/C as rivals; exact missing bridge is from finite prepared-fiber kernel descent to structured/relational physical histories.",
+      "context_cards": [
+        "R"
+      ],
+      "demand": "ASCEND by moving to a different representation or stronger operational demand serving the parent target: classify declared-intervention quotient kernels and hidden-memory composition, or bind the obstruction functional; choose one viable option and record exact missing bridge.",
+      "next_triplet": null,
+      "options": [
+        "ASCEND-A: prove a finite greatest-bisimulation/coarsest-quotient theorem for a declared family of partial deterministic/stochastic moves and preparation sets M_Q, including composition/refinement/restriction; output a family-level dual certificate.",
+        "ASCEND-B: change to the Keldysh/weak-field spin-2 influence presentation with explicit relational branch transport and conserved-source benchmark, leaving the kernel quotient branch open.",
+        "ASCEND-C: bind the REPORTED Phi_1/Gamma_2 formulas to a finite comparison complex and seek Xi, then test whether projection obstruction is presentation-independent under changed M_Q."
+      ],
+      "reason": "The attack shows exact deterministic descent depends on declared intervention resources; a family-level quotient/kernel certificate can eliminate many hidden-preparation refinements at once before paying gravitational/Keldysh imports."
+    },
+    "obstruction_after": [
+      "Same current demand d=q and identical q-records can coexist with different hidden enabledness and different descendant output maps; (E),(O) are resource-relative rather than consequences of current-demand sufficiency.",
+      "Under finite stochastic prepared-fiber presentation, q-level kernel descent is controlled by affine span of allowed hidden preparations; point masses recover deterministic (E),(O), fixed mixtures do not.",
+      "Exact deterministic step-4 theorem remains unrefuted within its stated premises; failure is of extrapolating it to reachable, fixed-mixture, or stochastic intervention resources.",
+      "Markov composition of the prepared-fiber q-kernel requires reset/re-preparation or hidden-memory tracking; otherwise kernel-level descent is not a continuation-safe algebra.",
+      "Old finite-toy, weak-field Keldysh, O(G^2) EFT, constraint/observable algebra, regulator, ANA-301/Fisher, physical branch transport, and bound-Xi obstructions persist.",
+      "Phi_1/Gamma_2/Xi vector still not evaluated; reported formulas are not independently checked."
+    ],
+    "obstruction_before": [
+      "Step-4 exact deterministic theorem characterized descent by (E) domain saturation and (O) fiber-constant output, but current-demand factorization was independent of future-move descent.",
+      "No physical q, universal future intervention family, topology/measurable/operator/quantum positivity, gauge transport, or finite closure for that family.",
+      "Old finite rank-2 Card-K obstructions persist: exact phi-2theta=-2g^4+O(g^6), unequal B-shift moduli at O(g^4); no retarded causality, gravitational self-coupling, stress conservation, Ward/Bianchi identity, regulator, continuum domain, or relational clock/radar map.",
+      "Phi_1/Gamma_2/Xi vector UNBOUND on a physical comparison complex; only REPORTED Phi_1([x]) = min_h ||x-d0 h||_{1,w}, Gamma_2([x])=||d1 x||_1, d1(x-d0 h)=d1 x; Xi absent."
+    ],
+    "parent_demand": "Construct, or prove impossible under stated premises, a presentation-independent dynamical comparison calculus recovering relational clock comparisons/causal ordering/gravitational response with self-coupling, quantum interference/probabilities/noncommuting comparison-response, classical action plus quantum repair, compatible quantum/relativistic predictions for the same nonlinear shared histories, and the forced/free/empirical/incompatibility distinction.",
+    "premises": [
+      "Finite sets X,Q; q:X->Q; current demand d=q, so d factors through q. Q0=q(X).",
+      "Deterministic partial move m=(D_m,m) as in TS-FRONTIER-004; stochastic finite partial move allows enabled probability e_x in [0,1], a finite Markov kernel p_x(y), and a disabled sink class.",
+      "Cost of imports: finite sets, maps, partial maps, finite Markov kernels, declared hidden preparations M_Q and a declared reachable/preparable subset S; no ambient physical container, Hilbert space, Born rule, metric, gauge, phase, clock, regulator, or continuum is imported.",
+      "Projection/compression, parameter limit, approximation, intervention, and invertible re-presentation are kept distinct; a fixed hidden mixture is a many-to-one stochastic compression under declared interventions, not a parameter limit or invertible presentation map.",
+      "Source card R is contextual reported evidence; no Lean compilation, Nano host check, or independent code replay was performed in this step; check=null.",
+      "REPORTED extracted formulas are noted but not independently reproduced: Phi_1([x]) = min_h ||x-d0 h||_{1,w}; Gamma_2([x])=||d1 x||_1; d1(x-d0 h)=d1 x; Xi is absent from supplied extracts."
+    ],
+    "presentation_map": {
+      "forgets": [
+        "hidden fiber element",
+        "enabledness of unprepared hidden states",
+        "hidden-memory correlations after each move",
+        "point-mass intervention alternatives not in M_Q",
+        "all Hilbert, metric, gauge, causal, clock, phase, regulator and continuum structure, which is absent"
+      ],
+      "kind": "Many-to-one quotient/compression under declared interventions; not invertible, not a parameter limit, not an approximation, and not an exact presentation equivalence. Intervention restrictions are recorded separately from projection and re-presentation.",
+      "preserves": [
+        "current q and d=q records",
+        "q-class of enabled output when fiber-constant or S-reachable",
+        "prepared-fiber output probabilities for fixed M_Q",
+        "finite Markov row normalization under declared reset composition"
+      ],
+      "source": "Finite hidden set X with q,d, partial deterministic moves or finite stochastic kernels, reachable S, hidden preparations M_Q, and disabled sink.",
+      "target": "q-level current records and either reachable deterministic mbar_S on Q0 or prepared-fiber Markov kernel Pbar on Q plus sink."
+    },
+    "proof_debt": [
+      "No Nano/host computation executed in this step; check=null and finite witness is hand-checkable only.",
+      "No Lean compilation or independent code replay; all source-card material is REPORTED/contextual.",
+      "No physical comparison complex with bound d0,d1,w,norm; Xi remains UNBOUND and Phi_1/Gamma_2 not independently reproduced.",
+      "No greatest quotient/coarsest bisimulation theorem for arbitrary or declared infinite move families; a finite plateau is not a universal future guarantee.",
+      "No measurable, Borel, smooth, operator-domain, adjoint, trace-cyclicity, gauge, or quantum-positivity version of the quotient theorem.",
+      "No physical q for relational histories, gauge orbits, diffeo-invariant transport, or branch-dependent metrics; no explicit relational clock/rod/radar map.",
+      "No stochastic hidden-memory composition theorem without reset; no refinement/restriction theorem for structured interventions.",
+      "No presentation-independent transport between histories with different metrics or relational anchors.",
+      "No checked weak-field spin-2 radiation/causal-asymmetry derivation with apparatus in this walk.",
+      "No exact cycle positivity, composition/refinement, or restriction theorem for the nonlinear kernel.",
+      "No O(G^2) nonlinear branch-dependent metric/causal response coefficient.",
+      "No regulator, counterterm, renormalization, or EFT-versus-UV-completion distinction supplied.",
+      "No derivation selecting Fisher-type repair uniquely; ANA-301 continuum variation/higher-dimensional rigidity unresolved.",
+      "No constraint/observable algebra with ordering, structure functions, gauge transformations, and regulator.",
+      "No relation of exact Card-K O(g^4) mismatch to a gravitational counterterm or physical observable; no higher-rank or environment-assisted model excluded.",
+      "No retarded commutator, light-cone condition, source conservation, radiation, stress-tensor conservation, Ward/Bianchi identity, continuum domain, irreversible decoherence, or gravitational self-coupling present in finite toy models.",
+      "Bounded rival classification remains incomplete; unrestricted oracle is outside scope by resource/intervention declaration, not by terminology."
+    ],
+    "source_cards_used": [
+      "R"
+    ],
+    "step": "TS-FRONTIER-005",
+    "verdict": "advance",
+    "witness_or_certificate": "Finite base: X={0,1,2}, Q={A,B}, q(0)=q(1)=A, q(2)=B, d=q, reachable/preparable S={0,2}; disabled states are represented by sink. Enabledness counterexample: m_E has D={0,2}, m_E(0)=2, m_E(2)=0; m_F has D=X, m_F(0)=2, m_F(1)=2, m_F(2)=0. Same q,d,S; on S both give q(m(0))=B, q(m(2))=A and reachable mbar_S(A)=B, mbar_S(B)=A. Full (E) fails for m_E because 0 in D and 1 not in D while q(0)=q(1); full (E),(O) hold for m_F. Thus hidden enabledness of state 1 is invisible to current q-records and to S interventions. Result counterexample: m_H has D=X, m_H(0)=0, m_H(1)=2, m_H(2)=2; q(m_H(0))=A, q(m_H(1))=B, q(m_H(2))=B. It has the same q,d and same full enabledness X as m_F, but (O) fails on fiber A. On S it descends to mbar_S(A)=A, mbar_S(B)=B, whereas m_F descends to mbar(A)=B, mbar(B)=A; current demand cannot select the continuation result. Stochastic rival: use m_H as deterministic Markov kernel p_0(A)=1, p_1(B)=1, p_2(B)=1 with fixed hidden preparations mu_A=(1/2,1/2) on q^{-1}(A), mu_B=(1) on q^{-1}(B). The prepared-fiber q-kernel is Pbar(A,A)=1/2, Pbar(A,B)=1/2, Pbar(B,B)=1, rows summing to 1. There is no descended deterministic partial map because q(m_H(0))=A != B=q(m_H(1)) on one fiber, yet the q-level stochastic record exists for declared mu and hidden-state-resolving interventions are not allowed. Kernel criterion: for each Q let M_Q be allowed hidden preparations; define r_x(C)=e_x p_x(C)+(1-e_x) 1_{C=sink}, where C ranges over Q plus sink and p_x(C) is the enabled output mass in fiber C. A q-level row independent of hidden preparation iff (mu-nu) dot r(C)=0 for all mu,nu in M_Q and all C. If M_Q contains all point masses, r_x(C) is constant across the fiber; for deterministic e_x in {0,1} and p_x=delta_{q(m(x))} this is exactly (E) domain saturation plus (O) fiber-constant output. If M_Q={mu_A=(1/2,1/2),mu_B=(1)}, only the average is constrained; different hidden r_x give the same Pbar. Composition of Pbar as a Markov kernel additionally requires re-preparation/reset to mu_Q after each q-output; otherwise hidden memory falsifies Markov composition. In this rival, after first output A from mu_A the hidden state is certainly 0, so the next output A has pathwise probability 1 while Pbar(A,A)=1/2; Pbar^2(A,A)=1/4 while the no-reset hidden evolution from mu_A gives final A probability 1/2."
+  },
+  "parse_diagnostic": null,
+  "proposal": null,
+  "rejected_response_json": null,
+  "request_sha256": "2a9587d87f27606f2cd5380a3cc1397c9cca8bf9bf18c6a3763f03f857284d5b",
+  "reservation_sha256": "9e56a5e0db42a46c68a4207aa12e0478516edca901a81d596fa9814700ef4dfe",
+  "response_sha256": "53e99f02855ca557a66524df773a05178d54d7f2dc1717c1e8c1dea1176270f1",
+  "round": "TR-005",
+  "scheduled_step": 5,
+  "settlement_sha256": "92e4e7e5e4e259bcde80c6a0a77272285bf50ffd450cd14aad1bc89dccb472bc",
+  "status": "answered",
+  "step": 5,
+  "verification": {
+    "status": "unverified"
+  }
+}

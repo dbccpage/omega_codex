@@ -323,14 +323,28 @@ def reviews(calls: list) -> dict:
 
 
 def live_credential(explicit_file: Path | None) -> str:
-    from omega_engine_woland.infrastructure.providers.credential_source import resolve_credential
-
-    root = HERE.parents[3]
-    path = explicit_file or root / ".ENV"
-    result = resolve_credential(("OPENROUTER_API_KEY",), explicit_file=path, start=root)
-    if result.is_err:
-        raise ValueError("OPENROUTER_API_KEY is unavailable. Set the Cloud HTTP secret or use --env-file.")
-    return result.value.value
+    import os
+    try:
+        from omega_engine.moscow.woland.infrastructure.providers.credential_source import resolve_credential
+        root = HERE.parents[5]
+        path = explicit_file or root / ".ENV"
+        result = resolve_credential(("OPENROUTER_API_KEY",), explicit_file=path, start=root)
+        if not result.is_err:
+            return result.value.value
+    except ImportError:
+        pass
+    if os.environ.get("OPENROUTER_API_KEY"):
+        return os.environ["OPENROUTER_API_KEY"]
+    root = HERE.parents[5]
+    for candidate in ([explicit_file] if explicit_file else [root / ".ENV", root / ".env"]):
+        if candidate and candidate.is_file():
+            for line in candidate.read_text(encoding="utf-8").splitlines():
+                line = line.strip()
+                if line.startswith("OPENROUTER_API_KEY="):
+                    val = line.split("=", 1)[1].strip().strip('"').strip("'")
+                    if val:
+                        return val
+    raise ValueError("OPENROUTER_API_KEY is unavailable. Set the Cloud HTTP secret or use --env-file.")
 
 
 def main() -> None:

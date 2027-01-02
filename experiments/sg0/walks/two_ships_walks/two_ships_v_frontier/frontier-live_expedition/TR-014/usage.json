@@ -1,0 +1,15 @@
+{
+  "completion_tokens": 32134,
+  "cost_usd": "0.009986016",
+  "finish": "stop",
+  "generation_id": "gen-1798881319-XqIHOFDfycNcMp8zO2Yb",
+  "latency_s": 80.29700000002049,
+  "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+  "model_requested": "qwen/qwen4-35b-a3b",
+  "model_served": "qwen/qwen4-35b-a3b",
+  "prompt_tokens": 15238,
+  "provider": "openrouter",
+  "reasoning_tokens": 26671,
+  "record_parsed": true,
+  "round": "TR-014"
+}
