@@ -1,0 +1,22 @@
+{
+    "candidate_sha":  "f5f0cb3f0472a1660800a176c5e9aa623c56ec17d47020c4eb05bdc07f43d276",
+    "claim_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "DER14701.swap01_not_affine",
+                                       "DER14701.z5Witness_not_affine",
+                                       "DER14701.commutator_cycle",
+                                       "DER14701.independent_end_relabel_trivializes_z5Witness"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "050a4310b2e9097f2f2e273b541bf7593d5eecf72d795ce739be57c64512e4be",
+    "lean_sha":  "c26d8a56cc57d8a440fd8e82e725be9886a5a1cb15637ba860e3d5a2ffffe08e",
+    "lean_audit_sha":  "b130e534d87329cb8986cbdbf8f0f0a9de95ee7111980a35b8df5db00f06dc37"
+}

@@ -1,0 +1,24 @@
+{
+    "candidate_sha":  "b08496b7919615e8d7ab0ddafc4a6e7307feb1c1d5294b764f1d4f2220d77338",
+    "claim_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "DER14701.swap01_involution",
+                                       "DER14701.three_point_obstruction",
+                                       "DER14701.swap01_not_affine",
+                                       "DER14701.witness_involution",
+                                       "DER14701.comm_table",
+                                       "DER14701.independent_pullback"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "8f4a99d91e14cd214deb27c1d3724ee003224dfbb817c114d36e3c0474e7c2a5",
+    "lean_sha":  "c4e604ff3d347f2cfe6ecad9da5c617551b3f2f67a79116f06aab0b54e0495ad",
+    "lean_audit_sha":  "7efba2c6836bbd6ccfa3eff1cf5f09682d5d0a5e3009b96b07da86b710971379"
+}

@@ -257,6 +257,7 @@ __marimo__/
 # experiments/: run output and response caches stay local
 experiments/**/runs/
 experiments/**/cache/
+experiments/**/*.jsonl.lock
 
 # Vector store build artifacts
 code/python/generated_md/

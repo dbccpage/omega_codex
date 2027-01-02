@@ -1,0 +1,33 @@
+{
+    "candidate_sha":  "30950423579e5d5ae02561a8cc1a1f0a151089136134f80c90f16042df809c59",
+    "claim_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "HC3.coherent_form",
+                                       "HC3.coherent_iff_form",
+                                       "HC3.form_injective",
+                                       "HC3.triangle_iff_form",
+                                       "HC3.triangleForm_injective",
+                                       "HC3.normalized_coherent_iff_form",
+                                       "HC3.cob_eq_form",
+                                       "HC3.coboundary_iff_form",
+                                       "HC3.form_readout",
+                                       "HC3.readout_rebracket_eq",
+                                       "HC3.strictifiable_iff_coboundary",
+                                       "HC3.xyz_coherent_and_triangle",
+                                       "HC3.strictifiable_readout",
+                                       "HC3.xyz_not_strictifiable",
+                                       "HC3.strictification_must_change_readout"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "ae0cb81478b45fe3002da46eebb5a874e6789b29e5c02c0e641b8d8c6070fc64",
+    "lean_sha":  "2e11a6acf05c4dbd2306202b7728b8416f8e2159771985bf6f4ec513521d4762",
+    "lean_audit_sha":  "27ebb9900bb037093ef7f2b948623afff64143a60f72a2d3fa17363a6f67947f"
+}

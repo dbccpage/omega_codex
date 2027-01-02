@@ -1,0 +1,20 @@
+{
+    "candidate_sha":  "5ba01b067c1549a40fc7442b0c410d0b3fb245a6606967fa293ec20abd8b3f61",
+    "claim_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "DER14502Census.TruthTerms",
+                                       "DER14502Census.small_wlem"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "85ba5c47a8dae7f50063a64d429f5a72031f3b233eb97e2f84ea348d03ec145a",
+    "lean_sha":  "bc93e1bc9cf45ded73be3aaed11eab7237d223c9b60d06a1c93c5a0acca60136",
+    "lean_audit_sha":  "ad8a44ccbfefa751a452171453eec7f9ad7378fb266a32657daf193af4a12428"
+}

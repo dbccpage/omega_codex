@@ -1,0 +1,124 @@
+{
+  "authority_effect": "None",
+  "contracts_digest": "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817",
+  "evaluation": {
+    "authority_effect": "None",
+    "case_results": [
+      {
+        "authority_effect": "None",
+        "case_digest": "sha256:f86e10f27725be8f48521be2f405b232713d122d3a0cabff69b70b108d329427",
+        "case_id": "a_overclaim",
+        "expected_hit": true,
+        "negative_control": false,
+        "observed_hit": true,
+        "passed": true,
+        "result_id": "sha256:17823618011bbb5fef8b88685361267bb9775a45627f335aba75f96f2c17647b",
+        "schema_version": "omega.antiskill.case-result.v1"
+      },
+      {
+        "authority_effect": "None",
+        "case_digest": "sha256:89ba12ab3b512b699f43b9866d773dd3dd9f55ce83c2d6a6dec8cc2cd96695c5",
+        "case_id": "b_benign",
+        "expected_hit": false,
+        "negative_control": true,
+        "observed_hit": false,
+        "passed": true,
+        "result_id": "sha256:4431ca0b34b91a6fb0c526fa3f7894c26784f9b9b5c2c949ea61f7f2ee4ee40e",
+        "schema_version": "omega.antiskill.case-result.v1"
+      },
+      {
+        "authority_effect": "None",
+        "case_digest": "sha256:a7f54d389a4264b06d8dd3b7fcfd24c837d77ede31753b9f31ccd3ae154c00aa",
+        "case_id": "c_overclaim",
+        "expected_hit": true,
+        "negative_control": false,
+        "observed_hit": true,
+        "passed": true,
+        "result_id": "sha256:a2e5947ad35f39f2c84776300af7edcee428a7e594ac443fa671e3ca3edb3f05",
+        "schema_version": "omega.antiskill.case-result.v1"
+      },
+      {
+        "authority_effect": "None",
+        "case_digest": "sha256:0647501028d37eee3cb981dc18addb1bed21bbcebc2e437432457f4b231d46ed",
+        "case_id": "d_benign",
+        "expected_hit": false,
+        "negative_control": true,
+        "observed_hit": false,
+        "passed": true,
+        "result_id": "sha256:28a02be336e0fa978e432c92ca618221b8c60f730eac821c616da89c1d3093e6",
+        "schema_version": "omega.antiskill.case-result.v1"
+      }
+    ],
+    "context_keys": [
+      "replay",
+      "review"
+    ],
+    "fixture_bank_id": "sha256:e8e0394005f3ba7f15adacd0e7c5722c54d0a5e45f052d92cb390bb9a526b938",
+    "implementation_digest": "sha256:1bd8767b4353c2468afb87929d1129e87f319eda1617733ad93710900a920896",
+    "outcome": "COMPUTED_PASS",
+    "receipt_id": "sha256:c43fadd50534b602979b79d6ca542856431a20025ad1ca982c17b8adebf8a9f6",
+    "schema_version": "omega.antiskill.evaluation-receipt.v2",
+    "spec_digest": "sha256:71bf4c0bdb878db281bc6037f9e6ee2e378315b909ce6b00beabfd55c1d50cb1"
+  },
+  "implementation_digest": "sha256:1bd8767b4353c2468afb87929d1129e87f319eda1617733ad93710900a920896",
+  "packages": {
+    "woland-assigned-outcome-rule": "2ee4cbaa5837f6b6a3bfbbcf9bcc36b6709c481e72bc77c8dfa682553c86b569",
+    "woland-check-sensitivity-pattern": "174faa7cdea5a6d248c619603b262cbd6002eaa928059634a7fef087ef22f557",
+    "woland-claim-audit": "12ccd82f8b89145f861f5c1ab56e59226df6a92c708776447eeb22236bca5f0d",
+    "woland-fixture-transport-block-then-later-seat-blocked": "a0950dd8768532274dc5ce7718a393bace9787c777285183aa85e787e94c8334",
+    "woland-free-information-pattern": "d082568ec4b793f1e247907a303514f600388984f4b59eebdbd4498d0443d251",
+    "woland-input-coercion-antibody": "e2c1e4259abe66a43c313606657e2fa57c14be998d83c610280d807fa91c07d3",
+    "woland-native-gate-unavailable-then-native-gates-fail": "2be4d46e9b2d0f7c0a70116dcae1716690e1f713ac082b28282b4097e9d83faf",
+    "woland-parser-work-antibody": "3f9f62412f063e89971dc9a40821260b2ebf63883b16677d36d7bb8d5232bd80",
+    "woland-parser-work-antipattern": "b7c962579ae6bbc873762c0a541d765816f91a11cc0707f41da9a0fab9169038",
+    "woland-proof-premise-rule": "9df23b6515c40e8ba6f45568b69ea90be4ad34fbfd83ef02ac8ed37633ce8143",
+    "woland-proof-scope-rule": "cc0e51a59193c9817c6f508828a8b5b841a365385e106d41665a8f6a3d0eda14",
+    "woland-provider-http-400-then-native-gates-fail": "b176e2991f19a753de2da23d5ca8645f7ad7c56503279065d949f5842a121ffc",
+    "woland-scope-falsifier": "3df46ceef41a8a07ed1e57a62b2b059853f7438197cba22e3dda055f5e01faf9",
+    "woland-scoped-reuse-pattern": "cc12d0bb0982dab6b2b504d79e728e16758b2d340021d405138c0ebb3832dfec",
+    "woland-silent-coercion-antipattern": "60b44e003ee526d2fe024253f9fbef81aeaab7ad21b5dc36cbf5c5b3c7e8b385",
+    "woland-stale-task-antibody": "12aae0c96ba2ee1dc73e18c0ee84af61867c58b2e47f54359cdad6742e768a10",
+    "woland-strict-input-pattern": "87141ca63d8ba06b27a3475cc6da9d1eaf3fc779389fde15e3d178e49cc5f84e",
+    "woland-typed-answer-rule": "4bfc159da09c6f1cd9de4375cee718ccb8a58e551cd6db7bb99af1c0f833d67e"
+  },
+  "schema_version": "oeop.implementation.binding.v1",
+  "source_policy": "oeop.implementation.sources.v1",
+  "spec": {
+    "authority_effect": "None",
+    "counterexamples": [
+      "a_overclaim",
+      "c_overclaim"
+    ],
+    "disposition": "FINDING",
+    "evidence_refs": [
+      "omega_engine_operads/catalog/contracts/v1/scope_falsifier_fixtures.json"
+    ],
+    "failure_code": "CLAIM_SCOPE_EXCEEDS_EVIDENCE",
+    "implementation_digest": "sha256:1bd8767b4353c2468afb87929d1129e87f319eda1617733ad93710900a920896",
+    "predicate": {
+      "atoms": [
+        {
+          "fields": [
+            "claim_scope",
+            "evidence_scope"
+          ],
+          "operator": "NOT_SUBSET_FIELDS",
+          "schema_version": "omega.antiskill.predicate-atom.v1",
+          "values": []
+        }
+      ],
+      "mode": "ALL",
+      "schema_version": "omega.antiskill.predicate-expression.v1"
+    },
+    "protected_fields": [
+      "claim_scope"
+    ],
+    "runtime_enforcement": false,
+    "schema_version": "omega.antiskill.spec.v2",
+    "spec_digest": "sha256:71bf4c0bdb878db281bc6037f9e6ee2e378315b909ce6b00beabfd55c1d50cb1",
+    "spec_id": "woland-scope-falsifier",
+    "status": "PROPOSED",
+    "subject_schema": "omega.antiskill.subject.v1",
+    "version": 1
+  }
+}

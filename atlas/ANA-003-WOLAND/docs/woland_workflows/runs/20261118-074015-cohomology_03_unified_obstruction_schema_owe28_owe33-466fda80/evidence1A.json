@@ -1,0 +1,29 @@
+{
+    "candidate_sha":  "616ccca50e33597156770600c1fac97d95a7cf88a4aa794e2638d832671c8438",
+    "claim_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "DER14502Finite.chain3_wlem",
+                                       "DER14502Finite.chain4_wlem",
+                                       "DER14502Finite.diamond4_wlem",
+                                       "DER14502Finite.fork5_wlem_fails",
+                                       "DER14502Sign.pairOf_first",
+                                       "DER14502Sign.natural_walk",
+                                       "DER14502Sign.loop_transport",
+                                       "DER14502Sign.signPropFamily_localLoopPairs",
+                                       "DER14502Sign.unrestrictedGluing_on_signFamilies_iff_wlem",
+                                       "DER14502Sign.sign_loop_obstruction_absurd",
+                                       "DER14502Sign.sign_loop_completeness_implies_wlem"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "b061f56fcac3824ab9e9541f0b30ef4cad55c122cc11f3b30e3998eab688acc9",
+    "lean_sha":  "5808f6be18946eba0b9a8a8b89ed582c6ef83fc268ccab1c32170221f11ab476",
+    "lean_audit_sha":  "15ad85f58a81e366160906832ac0e04dd3bc684b87b87740128d84dcb1778e87"
+}

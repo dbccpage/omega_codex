@@ -1,0 +1,65 @@
+{
+  "authority_effect": "None",
+  "basin": "cross_examination",
+  "parse_diagnostic": null,
+  "proposal": {
+    "assumptions": [
+      "Fix a report p and demand d on a stated comparison domain.",
+      "A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\u2260d(y).",
+      "A report refinement can both build and repair.",
+      "Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task.",
+      "Unavailability of a witness and a demonstrated absence of obstruction are different statuses.",
+      "Only the stated terms are in scope; the seat-operad signature, typing judgment, composition rule, acceptance predicate, Begemot candidate, and direct/composed route relation are not stated."
+    ],
+    "check": {
+      "kind": "compose",
+      "payload": {
+        "after": {
+          "z": "p=0;d=0"
+        },
+        "before": {
+          "x": "p=0",
+          "y": "p=0"
+        },
+        "first": {
+          "x": "m",
+          "y": "m"
+        },
+        "middle": {
+          "m": "p=0"
+        },
+        "second": {
+          "m": "z"
+        }
+      }
+    },
+    "evidence": "Finite observation: the compose payload has before readouts p(x)=p(y)=0, a shared middle m with p=0, and both x and y compose to the same after readout z with p=0 and d=0. This demonstrates absence of an obstruction only for that observed composed readout; it does not demonstrate absence on the original direct route. A direct route can instead assign x to p=0;d=0 and y to p=0;d=1, yielding a witnessed obstruction pair (x,y) with p(x)=p(y) and d(x)\u2260d(y). Collapsing x and y through the shared middle m removes the witness without establishing that the demand was met. Mathematical inference: no stated operad signature, typing judgment, or composition rule preserves demand labels under the shared-middle collapse, so identical before/middle/after strings are compatible with both a typed and an untyped candidate. Proposed action: certifying that the seat operad 'still typechecks' or that report refinement built structure is not licensed; the missing witness may be lost-witness replay rather than demonstrated absence, and the demand or acceptance terms may have been changed by the collapse.",
+    "kind": "counterexample",
+    "next_attack": "Provide the explicit seat-operad signature, typing judgment, composition rule, and acceptance predicate, or provide a finite countermodel with direct and composed routes having identical before/middle/after readouts but opposite typecheck verdicts.",
+    "statement": "For fixed p and d, one Begemot candidate cannot establish that the seat operad still typechecks: a direct route with witnessed obstruction (x,y) can be collapsed through a shared middle readout so the composed readout shows no obstruction, while no stated typing or composition rule distinguishes that candidate from an arbitrary full-tuple string."
+  },
+  "rejected_response_json": null,
+  "request_sha256": "255b2e0ccea37645051ebf0b974c83740163ab20d847617cd9f16c1a5434c4d7",
+  "reservation_sha256": "3b8bfab62fd2080fdccaa001c95ae34302423c2ba5a82a662d0019788f5d4496",
+  "response_sha256": "68382494d55ec90fa03a1d78b0edc1f774019e579d250bd162b9247ac9ccbd08",
+  "round": "TR-014",
+  "settlement_sha256": "3a0408f8196e4d9e60cd59ebc2e2699010f26fb6d991e1886963420b8094b043",
+  "status": "answered",
+  "step": 14,
+  "verification": {
+    "composite": {
+      "failed_input": "x",
+      "preserves": false
+    },
+    "first": {
+      "failed_input": null,
+      "preserves": true
+    },
+    "scope": "two finite rewrites and their composite",
+    "second": {
+      "failed_input": "m",
+      "preserves": false
+    },
+    "status": "checked"
+  }
+}

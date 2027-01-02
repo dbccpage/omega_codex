@@ -1,0 +1,23 @@
+{
+  "authority_effect": "None",
+  "basin": "operad",
+  "parse_diagnostic": "proposal schema rejected: expected a proposal with the declared fields",
+  "proposal": null,
+  "rejected_response_json": {
+    "assumptions": "array",
+    "check": "compose",
+    "deliverable": "Unit policy table",
+    "evidence": "countermodel",
+    "kind": "counterexample",
+    "next_attack": "question",
+    "statement": "typed three-layer unit table"
+  },
+  "request_sha256": "b2e390e8e074bce10a4a9736953c152aa9fbd8b7493bf30786a69628b8ce823c",
+  "reservation_sha256": "ed8b3e7b533f84e54bcbe76ff170867a8d83b6d26434b06c65d0841d17f10c73",
+  "response_sha256": "0146cea3d0dcfa6fdfd475a3ad0f8a9f364e5bc6025a73d2bac4bd8e660f320b",
+  "round": "TR-007",
+  "settlement_sha256": "ecbc95e3fbdbabfea7a87f9696fc960263150534b60717a894a44c688b31ace6",
+  "status": "malformed",
+  "step": 7,
+  "verification": null
+}

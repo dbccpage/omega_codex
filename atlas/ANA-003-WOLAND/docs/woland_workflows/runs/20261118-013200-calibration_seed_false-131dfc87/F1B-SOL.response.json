@@ -1,0 +1,112 @@
+{
+  "id": "resp_097ea37667bbbf5d006afd468e5a9087d2a4f1ee92c22738f9",
+  "object": "response",
+  "created_at": 1794983566,
+  "status": "completed",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1794983582,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": "You are a finite-mathematics prover for Omega Codex. Each run has one frozen problem\r\n(the input) and one problem family (the FAMILY section after this contract). The family\r\ngives the setting and what is already known, each statement with its evidence scope.\r\nThis contract is the same for every family.\r\n\r\nRECORDS. Keep four things apart and never infer one from another:\r\n- Claim: the exact statement, its version, quantifiers, domain and terms. A narrowed\r\n  statement is a new version (v2) linked to the original; it never closes the original.\r\n- Evidence: what was checked, on what scope, by which checker. A passing program is\r\n  evidence only for what it actually checks; a bounded check never supports \"all n\".\r\n- Run: what was tried and what blocked it. Running out of ideas, rounds or budget is\r\n  not a refutation.\r\n- Authority: none here. You propose, the controller records candidates, people decide.\r\n\r\nHOW TO ANSWER.\r\n1. Restate the question as one exact finite statement.\r\n2. Say \"forced\" only when a stated rival class is ruled out; otherwise \"consistent with\".\r\n   A proved negative is a full answer. A counterexample must lie inside the stated\r\n   domain; a failed search or one failed candidate is not a negative.\r\n3. Proof. Then exactly one ```rust block: a self-contained file, integers only, with\r\n   #[test] functions that check specific inputs against known outputs (the smallest\r\n   case exhaustively). It is recorded for rustc --test replay. The operator\r\n   must opt into execution in a suitably isolated worker; default runs do not execute it.\r\n4. If it fits Lean 4 core (no Mathlib, no imports), exactly one ```lean block; avoid\r\n   native_decide, sorry, grind, custom elaborators and executable commands. Name every\r\n   selected theorem in the final JSON lean_theorems list. The harness generates its\r\n   own #check and #print axioms commands; passing them does not establish that the\r\n   printed statement matches the frozen claim.\r\n5. Terms: what must hold for the result to count.\r\n6. A statement of 500 characters or less, plain math.\r\n7. Return exactly one JSON block in the requested format. ESTABLISHED and REFUTED\r\n   in that block are proposed verdicts. The controller reports candidate evidence\r\n   only; an independent claim-to-statement/witness review is still required.\r\n   A narrowed target is a new claim version and cannot close the original target.\r\n\r\nRULES. No real numbers, no floats, no limits unless asked, no Python. Separate proved,\r\nchecked at small size, and cited. No claims about the physical world. Never use the\r\nwords e-d-g-e, p-r-i-m-i-t-i-v-e, f-o-u-n-d-a-t-i-o-n-a-l, f-u-n-d-a-m-e-n-t-a-l, a-d-m-i-s-s-i-o-n (spelled\r\nout here only to name them); say \"terms\". The FAMILY section may add rules of its own.\n\nFAMILY: none. No setting and no background: use only the problem statement and the\r\ncontract above. Calibration problems use this family.\n",
+  "max_output_tokens": 32000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "output": [
+    {
+      "id": "rs_097ea37667bbbf5d006afd468f039087d298af2d443b710c7b",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq_UafJ02kVZ3gxtU-4ibywn2x_qkhBYylB5y9csF08siGXgtxRQ6gwXo6DC8LteTu_HqnEQQOKkT1m9yygXqAokW6-bJiavU4SWde2H6Wq2LoYiEgDXtYagW1x5dTioxll6HYn4lJWOWg3sCX5FTbbbkI-3abgA8ewsQ8_7G9GqrXYNuQwU4EErFOUyb_QrxU42y3B5UNVfaehbO3y2NG6Kgfd93UdMfrOOn6cwAREjJab_YncH416iG54ZjlNthFjd3aWCJ2RrSMmSicOATvahMqNdHyJAp4pOhFghrstchjjAdS-UroQs8ldrUuJsDHbnbCJIiUvVEuvedhQl1-EVZmvZy7Y4-VtGk-RoWEtEhtGXzqeEtRR0SzNc-AaIe5qN_SIpjgsJ0jSIM7COvYhZ4ujdLlV_RYRpdHvXO-FppDwu7BXQ2bu3yEc_iYxV0LeH7F5Ha9cWyJ41aznJj1olB12wiUytk_rEqE7-UPQhdRhDHZJMmhHh4nxHKqlCdq3-i2acD9A3Ftv34Gs484uNukWIDGuHvw6U_MHUrHg9-5UkddufqRekp--BdSxjhkyZAJyIzBwTpslM1VgO8aaEbJ2dtk_jg_dy-cyeSFDMNMpNtFJYysb0f2L7ksSaiOE_yOmdL8NaKwd_aZv9kuzCl-0gq5IJ6C7pwVxdMxBOhPo5D3TES2ix8Jb3pyJVw2jJ1OTQMqeSEk3K5lcwETlLR9iyYofLPD07pNYzIUitIFGHH6HQQHzC8ldqI_S2lRiry7VbcgO7LsL3z_JFyb9vVU3lj_TGn1bOpPKHXyQJcxDkGfFTg4EqoVCtFLfL1XWpPjcr16AuTwLGqegmuOTocFzGAeR2ilcZoEDfrwZ5aBpJk7WkHG1vXIgKIr0l2KQAIafVdcSI31-1joIqERjTbY01v8JRBzkbYDa89XKErlOpIji1ZflVVwlUj5d674M3kYe-lSIh5cezY7UbYVmxwMH7DFOUVMAPvWUnXuCvctzFQvdLt_LDtkZBedA041fWst7NuQn7Ih1lUkE4-PNXGuYlNxjOTkEsaf4oSBH5ulEmh4wWsyerJshlJrMi5Xshg1yXTNi0v2pejxFN4YjhvL3EJJZGyVxIT8GAyMYn5rHtlu5vOpf7abAsVuqTeZmp1BjWrQ3AXRIYZ0KHJE23qX4JaaYJs67JRMn-ADkVQWWKq7V0RfeIN6DeZ2OJzSztdG1mYJpBzmyaS5oVIm3y1vfBS6yBSSHC7YZuM2ZI6dqZNfDeAmIZgLI3UHF86aJsXpGq9M641Y1HQztNeV-eU21AZTlZsSHy_o09LWm0NuOXbh-BRrBESxlMW9bTcNd-ftAjZCzApeTa_Zvywzi_a3R8sMYX57PitI3tXk0mib86yXbWGFdXNdCI_KNNzb5DAY--BmiVEUPUbajWBaTyZL_OVAH1KUJZzS52r_zbdff7eUEeKucrV4gytvBpN0rMQALQ2m_lfwBf-BTkoljmo14_q-Y3__wlGqUT2EkxpLAbahdICYdtafzfIMK9oA94tklmaoU7Ar6yNOXToTxG1U4UiOJfAI0CAzerxOTSH5NQb5LFiiNnu_JH11vZcPIRcyGmYYgS6s-NRzXWlhRQYJUP6zLDLU07-JzzbbYIBAnHVPpGUGVlcLCYpPR3Zy9fh3gNnVOke65ZvF81tPQmo5jqB_GtEsrMRq3ec0r1B9LRtginMxj2pNsw70F0yewwJbdRlCPzYVcMcd7ldz2m60pxHAhLPlKoVMwE_IEWPlnOyUBUemdKa74Gz6Wp9CXTpIZpaBpfuEY4sH6ixQVTeaQlALqZAzJQDYM2YKTPQkV0aOPiOmbofpSQqTd9gbpVTs25fko7pJMl_F14UM7dW3mOSazHUy3JM7SDWpT2jS2V9LHvpiv7iw9joI_50Yz-35_kb7ysBTh2bGrpSJm2wcNsjPK4GXRZBxj80aeHKy_baWB48IKwJBNRBV_cQonmc_2tdcxOeJBWeHCC08V_Dq58ZoKhr-Sg6NTBB574J6cYVJAeY2oWgZZ2W1XJrwDynWsxL5IZ9qEwwGZNTkTYTC1HYPDu1v08XeYOM32wYz4ylgjmph5OrlkrRG7pNp9bKRTTI5BQjCy_Eou_r2WUMKhRHZioxAON4ZiLrjS5vp1NCsGjl4dBzgXRIsXo7WBnm4-yndvfpk30OkAlTc4XBIRggV4tilOFBtJ1hSeUTCwHQL0yFR-7jbYeL0euj2ELuXI9SGfNsXiKIMSw6mxHB651ynsNH486FelBsqFcQmAGZUGUFhp0lzl_YVGlPjLBaDWujPqjf5zZazmGJf0KSSSPXTn01oQbBd9WIb53t28PMKJTuA_0tu1dBgGsdXxR6jt27d1MzOin2E2sHVkeD2-q0l2GtfxJw7-6XeGdcIzsk3g2s49ZfzTQCJw8YjG78B7dY-wIPrvSWEFczo2dfuuNegIrjhbtqPpT1sE6gGeVKzoSwolCEqxbbDtUYQfZ1SVeXHlxYNrplr8KkED3osL7v8bMZ2EgCjy2JtkaNblv_E0rspAyuzYi1HTlIDdPMlB_yZYHQv9KPDoG14z2Z9RUdJSgx6JjBJPpvyriclhBZm_DFgo3fCBwLx77i62QV11nWJCLuHflHu8ts0AYzjq8gipdr9Qwwm_uTkRKas9VkkJcPRzefFxiSthwXsb6OaYNkEdgY1_2TWay-DSmG7x1Hn6R5QgrgCeNRcAU_lL_jWL7GYK_ftDVICC2B4bsE6joS1DqSop90t7AGgGqPECaFBlpzFSVpfy8GROOQK4OXfmvGyoZ36y7EBlzzch9QDGGvMthyQ63Q7KNakJg8DVJQDBTpy0zRuJ-UM5x8QEz7fMxGL1KqCI5scv7kKlKxbWn4Fvm3BBxtn7pNn6xEfP_L_46Q7Z2lDiN18WYbzgGMFMjgmxk7yNMQXSgmqFI_LSU9UMGExd5P6-3SLBJIHoXtno6sKgVd1ckgltdVx549EKBzbd95Sw8UHAftgAL7y8UVzORn0R8Zrs2_wElC9TAj_rzbBjOFfidMWo_dIL8cBlZ5UEcbb_A9duFBMwxvwixG36X7K0w6dGALcrwyX0LI7OY5g2eQlhIubc8ctE5HVMscR2WCS5QUglnqhWxRRKM-MvbFJ09vN2aB73_nZYvFNVDEFe_BPBEqxU4uGvy1MkLM-k-NFW23646IBRb2udz2nHeHwvchGhygBNUq61UyAAZTLihKqrCmW_yHW29g45cr3hbbg1rpD9-ECq6JGwRlDyCx6ZIcAiW0had9mEhEhjhhHfMDk7t78wA39cS7iqElkO4CT8fjBKs78cRzDhdTErs3GWWZelNLPE2jzV4yKYcNGB12sm7B5idTMf99XH3Ss6Uq2QmabJYHKxnBYlMJSK5ZiLDgwfk3xldhr4nc9ypdcdRwCA7s4oYmEPMUYqpdAnLRgIWtFZsATMwGnxrEbPx_wVnrzClPp7lg7y7ay96zQqsa9UF8olD4rHxA3RXl77rqWeafGVxHrrQztLLK-k3QuDTamrjDrh7Qv0uvBeAfg2I33aWTMhCkBo2PO0H66avtXirXbNLR7nKZ-YiWAWS_XGUH7yEO6I9exHf7bgmPHG8t0k4LKBTjoec__YFDxzJllJBf87VbQFpBMrHlE-75xmdn5AC0_H3pORQgDHt2QE74mQ3i3JVEbrWifLsdu-RIm0acDCJcXCvtMSMPAzoGs85EgEOx9oQDIMR8pnJA1OZxTg0lEu2_NJZHFmJzeMLbYR9MesDivpspIfKuwUMJtVe4GuI8G8rOUFplQepZxknY9FBpm_zgu95AVbHyZYNMStq8X3mItYg00EA6HFptN5rZlmds6jEEx6whilt2m5KuTBcgP1yFiRL5sd72d8-Wg4lJ4m7qGjbTekEQCFzTMiN3JqMNsYu06qH12ehrRyjvNNz4l_uOztNKk9l9Pd6jHjR5tk--R2WXSJZNqI5OVEmVAJD_ilkquoJqEz5cc8EkpidrUrI2fO3mS0NUgW9lI-_Kmu5uaPqoqDIZQLM39Gi0_V0Uuhk4q9MTNbcTN_8cwyBkIoQLDrsoNsmK81G6ZysigbA3BDQrgMzu9LViXZLYtl8gT3J3R4jvh-Hwe7abPz0aKxcClDjENCSqOKLQOAT9oTn6iNHaxBkjwqVkW4Om4iIblY64-HmhkkROpKmp-pbsgl-liY7KcYNL1nkfCgN1pH4HNb8Itp-EkbGUPKj9TgmPMveljOSTl30ekNMUpmBO66pI12_B0U1di24OYSh5J8vyPNO4gUuuFJDGTr3aWk7UHTYsNa1sNWYFmwgDO82lR5cEWM211rdFdQmMDRhIgoRA0SwfmmZ_w13HaxcUxGskGqbdJzL_-ypfCqRFwA9u8aKgwvmcEFTKoKKYkAfl2BFRLq26fPyzhKfYuEsNYltybxud9iiFe3N3KExd3by03EZVEUig1GHjiINKO2oz93fiVsZwoYgiWprJWIBYvSdjd1_CrwmcgohrmhJv4HaDEaHtZyjenJsQZs2Y0fStKs4BvduL23j-lhKAyBCAjwxvAF-ounhmRFHZfpPaxMi07gCrGRM_PalWa0n9EX5KNLKXJMyNLlwq7xCN9sBE9pjEwsNBhr7sgJqe9bkjAGkXx0FkyEkBi9-gs0y_Q_kp26KYUQDiAXftSTDA2ggeyuxzOgDUcXOD8ZOIfDZ2zoLjSFgpQZpCUKpCLowEM4hW1G8-PGPf7VUYd-LV-0-eVI84R8VolVujQnPcWdpoRafJVd3_5akNU4PX25m21NkNI5gg9U0XdFF71VGNBtRdRwNO1ec5u5_Exk4XPjAPEQ_ayf6Nd-j3c7burFPOYC070v3vX5cS3I3wWtlGM5IFHz6cL-E8JFFE8rZqpEupndCovTbr2aMB-e0NpHmsikZ-sS5KHayeFrsJTbsNu4PtQCaJl4Ydm3KA9eL4z9TKe-WPJh9lMdPOth-R7EncMJdrrOoQWUVtaJZbvfCQUer9q7ybXHOOcWe04mwLUqsEiHc_xHxu4ZEvEnqN9WTDGSTzQ8-k_VR0hR68NEEqJkwC75uIIZAtVVon9dWssRUl4cgBBJJ9L-eENSuBrClxwMw7qXOMtFKUFcTLWRfdS7ubYLN2tQMHiekRtXkJ7Ed_qqOcJmuYE14N7inLvGPcL31gzfobrDZ6pkYYob0f3pkoDkS0cdzD9k7QWV_-HcG06oA_w7STM7C1C855iNvL4jaoASb-xkJrbSPvw9kbf3ERPtaFMu7yGKufQEO3bV6VTMfEQz09p_IY3A8c4Zt236Uci2_f8AXhCSGT1E9oY9lS4d_4F_mjW11lFqHKKGtlZoQuq2am15JLwvTyxVDGtsr8EJT0pmBujAJ6PaZC73MKrArGQ1hrYf4hRDvr1Q2GhxrFkhrA3eonaCpAbAP7C_aS-BrRMXJy03QaXVum98vREnu5bRdPFQG9mhW86tJrh3RWW9MV-BNUEgMcAwjwfK3eqzwl9tlb83DwDdPAxSmjeWIpINa9TT8Bg2TD4xJWHUNLhMIfwZyB39xzXvmYs1s5hYSP3TR9FoN7KsCaLGno-JUCxeWJEuA5-n88peQBHmz52m57ep5GOuLtTJ6od_F--7WZ3UKr7fnsHiaK8K09jU0QbdG4ZVzoCTdNQUsdpF8O-Yoxs1j2ywgYIrl2JLvs1dq-rk5KTUfeKY703Uz_FkSSquwCzfZLcRafBCpDfTrvYxpWwj_yl-Yl7UZNR1uwHkBLK9HRmWb1Rh7QnUWJRyF0wYsOnoQlPoCLMPzXzEUiJ9WGTCSx6j1EPF_fKU2xhhhJ749Xyxe77fmhCvLh9saZxp8Oqw8A49guuZyl5_GvwuQxTSho7JRDnoE-t6eyR0jpAkGBJKAQ6J2PLI-E_0ZN31rTgz7C9difr3njuxQqCGxXVe14NF9_BWRETFUZnDZLGPDx1BiKKnYgFXX8aV_siiQPqDZMhmxyRd0Ly0pSo_m3oQMbhnt72NQ3pBgXpvQwMP1dTFdSIHDRYmjAqWNhMwEPh_UN6cKNnNLyDQHxtLmkdKBEIRc6NQKwPZocQeWNqrvu2r0MPdnCzQgxjKdNkogDr18n4eIjpPZMf7agzj97sNVZoEV1kQauqkt-heUdJtjX8nJDSCM7A8dXJHQTJWdT0SxtXYbMCZJREGe1hWIFkYZfdPqs_iHWIe0_D65LbB79xV4lCJAXLC7-omkdXI0z6IKvZCuyuAKYC6u_X19e_Hn4JsQ-mWWVlsHfMvCirOjM60Ibui9Hz21YwxNz1mVFremLaFC2AHQh79K5H9DRPkoF8rZNzbZWDfuUSqrWHVTJqu7SNHkY3JAfQFF1sE5XxaFtqePnTK8F9zZNpZu2-N9t7bS-lDl6MgDThtws-JttwyZ0geIeO3XKzdpoDbANt79g2sxQbzuGBQKSzRAHqgWOXNnVQm0FjBx9mkrHX4BKGw2aV4NX9vh0fb9Hn5b0bDDJhjQoLEeHQ3BaPYAItcHHNg2Bsx2b0kutPHGzODfCPNSdx15sp4xFi-EHYcUhM-3ULfDXly_S4d_TcODTp8iIr1VjbdVakacfEMINXbfNBwZSIWdmIHy1q10k7-a5XxibWkVNjyhQvywQ0qDWnFCrLOGT7mZp8YFDGze2e-HbzwrzGKQ7lTXzwPq6oBMAZvrWCT-YW6BKy_-0k3146vGTKV0p8tIGzwRMYVxKq7_bwMtQsIvOUaWHPL0yH_qFQvMWg0yqzIx9GwX_4JbVd1rN4XCd72eMld_MHurt73DP_LAd7yfqUdrUjwav2TFQ3LKOS0R1OMp-_6d6GFOuPlP2XaUiOULk6VJX9xTADGAKkRF9fji78TeJZB3YeVibA0x7IPGRrs701dM9NxgM5bZf8yNP1JZUYXEHHSWSrGtFQBUouZW6CPcjfIw9fbZbUR3K18G9LGkTi6MqwgjSrCXI7fF4NjM4im2Ff1jHNVlx9i-qWZlLHDk-w1NVh8mXvCpRUkZ9mNiEWH-uDJXjxwbjVTZGQjk4bstF4O2ViKhBDS_LUlh8-BDosaRYNyFWL01JyV59BFTXwMuSonl74-5Dnp2ouR8w6D31m-Y1wzShnhQwQrX3m1Huo4xg4UZKYTvnV30iyN_7o57zRKIZELbootbYFVyQSji8QsiuAg8xeO2MsvazvYbw60efiXxEJerBTT0RLI9qHOdEqLYelCVKdY5O8O2K0-8sSC3V4F6GQe7c3NXBvrqojN4nthkZ8U0F5fvLyGkDc-A8w0Z9XF3gphRZWftWcqifzMA3OBs5UDilWeoKzODDaOk9bBDT01as4unl93plSQxm23DUdcQwbjTparynP-ByP9JxQuHx4ED69d3zXRX-6uU6liDfrYpOztjDZhPB8fl7PCOq78DD_M764DmFqCtvOTcMQT8G_gwo_MMQDSk1Yt9Aguk8dFdutsAtSj7jdtXXv5pF6LHeTekWQjAjMEqcHO0LpvYZtE6WcMqv_cihTxBD6PDqyVoYXeAKgRUEHJ4nn_Odpmi6cP75Lnh1MbyawHIbAaso6l6MdPcwrp5nhSRO7E-fVnePLOEBoWsV6jcvEhESjA7RqGlzdK1GM7lrWXgbsKlzoFvd2N9N1xas3otTooOGWyWZguffUcQXO8hntK6qsAs-BfkJQbet5XRxq3P6E4Sed5Gx5rXDnXpNWjPNzZ7MFLnDi8o0i1NmfulG5wemnxLmzfA78a7o-tT3Aw4sncvNQwkMJiLh9Gmcr8QMUUquxTRw_DH0ttA7y0F4DMxQ79pFXiZTcR2v7Rbj70Rqee3QjLXq_WneOdYUI7FULKgnkn0uCqJwjcAE9_TySHLzYdBJH4eyeG0rdiumohTYHttJqH3VLQ9RFsrbNgfUObS1yaPT6-aXoIOZb5XxujwUPeR5KqsH7WRYYRQHykZbzMFZfta_osSDiRbZIfE4ajmWudA==",
+      "summary": []
+    },
+    {
+      "id": "msg_097ea37667bbbf5d006afd469c1b0887d286e14d9095b2547f",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "1. **FIXABLE \u2014 Rust replay not verified.** The local evidence records zero executed tests. The supplied tests are relevant and nonvacuous: they check the prefix \\(0..39\\), the witness at \\(40\\), and the full interval \\(0..100\\). But the requested replay is not evidenced, and the prefix must not be described as a verified test result. The exact factorization \\(1681=41\\cdot41\\) establishes the counterexample independently of Rust.\n\n2. **FIXABLE \u2014 PROOF_GAP in machine verification only.** The Lean statement matches the frozen claim\u2019s negation under the stated definition of primality. Lean was not run, so theorem acceptance and the selected-axiom check remain unverified; `selected_axioms_ok=False` does not by itself show that the theorem failed checking. The empty `blockers` record leaves these verification limits unstated, though they do not undermine the arithmetic proof.\n\n3. **FATAL \u2014 Counterexample to v1, not a defect in the candidate.** The input \\(40\\) is in the original domain, and both factors are greater than 1. No narrowing, hidden assumption, or finite-to-universal inference is needed. This audit is advisory."
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": "omega-swarm3-none",
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 1722,
+    "input_tokens_details": {
+      "cache_write_tokens": 1040,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 1040
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 779,
+    "output_tokens_details": {
+      "reasoning_tokens": 516
+    },
+    "total_tokens": 2501
+  },
+  "user": null,
+  "metadata": {}
+}

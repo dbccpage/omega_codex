@@ -7,7 +7,11 @@ import os
 from contextlib import contextmanager
 from pathlib import Path
 
-import fcntl
+try:
+    import fcntl
+except ImportError:  # Windows
+    fcntl = None
+    import msvcrt
 
 
 def sha256_text(value: str) -> str:
@@ -20,11 +24,31 @@ def canonical(value: object) -> str:
 
 @contextmanager
 def locked_ledger(path: Path):
-    """Hold the writer lock through dispatch and settlement."""
+    """Hold the writer lock on a sidecar file across dispatch and settlement.
+
+    Both POSIX (fcntl.flock) and Windows (msvcrt.locking) lock the same
+    ``<ledger>.lock`` sidecar so readers and replay() are never blocked by
+    mandatory byte-range locks on the ledger file itself.
+    """
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("a+", encoding="utf-8") as stream:
-        fcntl.flock(stream, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        yield stream
+    lock_path = path.with_suffix(path.suffix + ".lock")
+    with lock_path.open("a+b") as lock_stream:
+        if fcntl is not None:
+            fcntl.flock(lock_stream, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            try:
+                with path.open("a+", encoding="utf-8") as stream:
+                    yield stream
+            finally:
+                fcntl.flock(lock_stream, fcntl.LOCK_UN)
+        else:
+            lock_stream.seek(0)
+            msvcrt.locking(lock_stream.fileno(), msvcrt.LK_NBLCK, 1)
+            try:
+                with path.open("a+", encoding="utf-8") as stream:
+                    yield stream
+            finally:
+                lock_stream.seek(0)
+                msvcrt.locking(lock_stream.fileno(), msvcrt.LK_UNLCK, 1)
 
 
 def read_events(stream) -> list[dict]:

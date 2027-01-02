@@ -1,0 +1,1 @@
+{"schema_version":"oeop.claim-hygiene-operation.v1","operation_id":"glossa.propose_replacements","inputs":["hits"],"output":"suggestions","instruction":"Turn each hit into a bounded replacement diff.","guards":[]}

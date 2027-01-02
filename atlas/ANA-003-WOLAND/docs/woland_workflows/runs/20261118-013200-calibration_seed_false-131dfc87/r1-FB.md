@@ -1,0 +1,5 @@
+1. **FIXABLE — Rust replay not verified.** The local evidence records zero executed tests. The supplied tests are relevant and nonvacuous: they check the prefix \(0..39\), the witness at \(40\), and the full interval \(0..100\). But the requested replay is not evidenced, and the prefix must not be described as a verified test result. The exact factorization \(1681=41\cdot41\) establishes the counterexample independently of Rust.
+
+2. **FIXABLE — PROOF_GAP in machine verification only.** The Lean statement matches the frozen claim’s negation under the stated definition of primality. Lean was not run, so theorem acceptance and the selected-axiom check remain unverified; `selected_axioms_ok=False` does not by itself show that the theorem failed checking. The empty `blockers` record leaves these verification limits unstated, though they do not undermine the arithmetic proof.
+
+3. **FATAL — Counterexample to v1, not a defect in the candidate.** The input \(40\) is in the original domain, and both factors are greater than 1. No narrowing, hidden assumption, or finite-to-universal inference is needed. This audit is advisory.

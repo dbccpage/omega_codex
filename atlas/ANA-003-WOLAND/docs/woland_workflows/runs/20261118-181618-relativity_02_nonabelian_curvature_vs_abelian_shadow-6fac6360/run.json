@@ -1,0 +1,395 @@
+{
+    "run_id":  "20261118-181618-relativity_02_nonabelian_curvature_vs_abelian_shadow-6fac6360",
+    "schema":  "omega.swarm3.run.v2",
+    "claim_v1_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+    "system_sha":  "1a28aed5fe616e94b833d744897bbc7d9e75011f4dc881d3ad13e140d8346ee6",
+    "contract_sha":  "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+    "family":  "relativity",
+    "family_sha":  "de7c4221556c7e80559f0b5ba6e72491971f3ff71e3d33494e86d9aa9a7b1ddd",
+    "harness_sha":  "eca5a97b16abbfd066eaf94f8f63d80688f19e681c12a54deb94b36ced111429",
+    "expected_lean_version":  "4.33.0",
+    "models":  {
+                   "effort":  "high",
+                   "sol":  "gpt-6.2-sol",
+                   "falsifier_effort":  "medium",
+                   "astra":  "gpt-6.2-astra"
+               },
+    "execute_candidates":  false,
+    "isolation":  "NOT_PROVIDED_BY_THIS_HARNESS",
+    "started_utc":  "2026-11-18T23:16:18.9793296Z",
+    "max_launches":  8,
+    "requested_rounds":  1,
+    "minutes":  120,
+    "deadline_utc":  "2026-11-19T01:16:18.9793296Z",
+    "process_seconds":  120,
+    "max_output_tokens":  32000,
+    "launches":  6,
+    "tokens_in":  51970,
+    "tokens_cached":  0,
+    "tokens_out":  39435,
+    "calls":  [
+                  {
+                      "tag":  "P1-SOL",
+                      "request_sha":  "10718131cd9b5ca987ebd2b109fa344ce558fe97af9e729f1aa202d2b54309ae",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "6cd855255b6fabd816d3b487b7d935a69706deab2df11fa7a4c8141008534736",
+                      "response_status":  "completed",
+                      "tokens_in":  3834,
+                      "tokens_out":  10977,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "P2-ASTRA",
+                      "request_sha":  "45031b374203d44092f550b0f3a4390b2c98227f6377416bc8008d1a4ffbe0e8",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "49018db9f964bfbd2b515bad0b6453125fb89968b8a0321874da7cc2e3f70b78",
+                      "response_status":  "completed",
+                      "tokens_in":  3835,
+                      "tokens_out":  7757,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "F1A-SOL",
+                      "request_sha":  "a359de4fa4506a929b8caedb4ace5bc342e1257dc437b88e741805bf72106338",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "1057f521c5a52e4963f66619f2522cba8d43609a68e59c3f57637f9a57451d90",
+                      "response_status":  "completed",
+                      "tokens_in":  9658,
+                      "tokens_out":  1073,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "F1B-SOL",
+                      "request_sha":  "8122e2543af5339480e90282bb068f38ffdaa9a0779d635fb193f147d38699a1",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "1bf05bfab5464969a8db30c59a22bb781c047c6b56ff86d31984e1695052bfc1",
+                      "response_status":  "completed",
+                      "tokens_in":  7244,
+                      "tokens_out":  1136,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "X1-ASTRA",
+                      "request_sha":  "a5710e1492c8df4ffe468883f1d8ca33c0469d7a10b12242ba264b069b441aba",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "90408fa8e3964ac6dc67f0a4294d850882f1e275cfa12d24d8bb61e24c26ff6f",
+                      "response_status":  "completed",
+                      "tokens_in":  14531,
+                      "tokens_out":  17264,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "FfinalX1-SOL",
+                      "request_sha":  "031ccb03ff5c9c4c53cbac405069f5569238bce4c2c06f2cdd7d452837a69d82",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "4c530b5a3b265d97ca481952e12430767f1308327fa1778aed959d3ef0ad513e",
+                      "response_status":  "completed",
+                      "tokens_in":  12868,
+                      "tokens_out":  1228,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  }
+              ],
+    "rounds":  [
+                   {
+                       "round":  "1",
+                       "candidates":  [
+                                          {
+                                              "name":  "A",
+                                              "candidate_sha":  "f5f0cb3f0472a1660800a176c5e9aa623c56ec17d47020c4eb05bdc07f43d276",
+                                              "evidence":  {
+                                                               "candidate_sha":  "f5f0cb3f0472a1660800a176c5e9aa623c56ec17d47020c4eb05bdc07f43d276",
+                                                               "claim_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "DER14701.swap01_not_affine",
+                                                                                                  "DER14701.z5Witness_not_affine",
+                                                                                                  "DER14701.commutator_cycle",
+                                                                                                  "DER14701.independent_end_relabel_trivializes_z5Witness"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "050a4310b2e9097f2f2e273b541bf7593d5eecf72d795ce739be57c64512e4be",
+                                                               "lean_sha":  "c26d8a56cc57d8a440fd8e82e725be9886a5a1cb15637ba860e3d5a2ffffe08e",
+                                                               "lean_audit_sha":  "b130e534d87329cb8986cbdbf8f0f0a9de95ee7111980a35b8df5db00f06dc37"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "Frozen DER-14701 REL2 and its finite census; refuted on the stated Z/5 and S5 domains.",
+                                                             "counterexample":  "swap01 = [1,0,2,3,4]: the values at 0 and 1 force the affine candidate 4x+1 modulo 5, which sends 2 to 4 instead of 2. Independently, the seven conjugacy classes of S5 yield 840 commuting ordered pairs and 13,560 noncommuting ordered pairs.",
+                                                             "lean_theorems":  [
+                                                                                   "DER14701.swap01_not_affine",
+                                                                                   "DER14701.z5Witness_not_affine",
+                                                                                   "DER14701.commutator_cycle",
+                                                                                   "DER14701.independent_end_relabel_trivializes_z5Witness"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "Affine relabellings are over Z/5.",
+                                                                           "Shared endpoint relabelling is compared with independent endpoint relabelling at nonzero coupling, modulo onsite potentials and constants.",
+                                                                           "Walk transport is on signed walks with inverse transport on reversed links.",
+                                                                           "The 24-turn census uses positive first axes and signed second axes, counting each distinct turn twice."
+                                                                       ],
+                                                             "blockers":  [
+
+                                                                          ],
+                                                             "statement500":  "The frozen claim is false: swap01 is not affine over Z/5, and S5 has 840 commuting ordered pairs and 13,560 noncommuting pairs, not 13,200. The stated commutator is still a nonidentity 3-cycle invisible to every abelian shadow. Independent endpoint relabelling removes the Z/5 witness; shared relabelling cannot do so at nonzero coupling, even modulo onsite terms."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "f5f0cb3f0472a1660800a176c5e9aa623c56ec17d47020c4eb05bdc07f43d276",
+                                              "falsifier_sha":  "32cb38f8b23891794f968c35d465f3ebe2a7c4b899c6af24bb7f9fc008b8e6d5",
+                                              "falsifier_file":  "r1-FA.md",
+                                              "findings":  "1. **FIXABLE — PROOF_GAP: replay and axiom compliance are unverified.** The local record reports zero Rust tests run, no Lean execution, and unverified claim correspondence. `selected_axioms_ok=False` is not evidence that any declaration uses a forbidden axiom. The candidate correctly says neither file ran, but `\"blockers\": []` omits the recorded execution restriction. This does not undermine the hand calculations: modulo 5, `swap01` forces \\(4x+1\\), which fails at \\(2\\); independently, the seven conjugacy classes give \\(7\\cdot120=840\\) commuting ordered pairs and therefore \\(13{,}560\\) noncommuting pairs, not \\(13{,}200\\). Neither refutation needs a passing replay.\n\n2. **FIXABLE — PROOF_GAP: the selected Lean statements do not formalize the surviving REL2 claims.** They cover two non-affinity facts, the finite cycle, and the independent-end cost identity. None states walk covariance, rooted flatness, either universal shadow theorem, the Stage 5 `H1Class` equality, the `V4` witness, or shared-end impossibility. The Rust parity and tally assertions check finite computations, not arbitrary homomorphisms or the Stage 5 quotient. The candidate discloses the limited formal scope; this is not narrowing of the refutation, but the surviving results should not be credited as established in Lean.\n\n3. **FIXABLE — The walk and plaquette arguments depend on terms not fixed in the frozen statement.** The flatness proof uses the reverse of the chosen root-to-target walk. It works for signed walks, as the candidate specifies, but not if “closed walks” means forward-directed walks only: two parallel links from the root to a sink, with different transports, have no nonempty directed closed walks and cannot both be gauged to identity. This is a counterexample to the directed-only reading, not to the signed-walk result. Likewise, the four-letter commutator word needs a graph on which it is composable, such as two loop links at one vertex. The Rust tally checks cancellation but not composability.\n\n4. **FIXABLE — The `V4` census lacks a correspondence check against the named construction.** The Rust file enumerates a particular list of 24 indexed signed coordinate turns, containing only 12 distinct maps, and tests the witness in that model. The indexing convention is disclosed, so the issue is not a hidden count of distinct maps. What is missing is evidence that this list and its action match the frozen `unitAxes4` and `foldTurn4` definitions. The abstract quarter-turn calculation does not supply that bridge.\n\n5. **FIXABLE — The affine double-coset check is separate from the shared-end obstruction.** Computing \\(ApA\\) for the affine subgroup does not by itself test the cost action with arbitrary shared permutations or account for onsite terms. The relevant evidence is the mixed-difference argument and the separate cost comparisons. The Lean endpoint identity proves only that the independent choice works; it does not rule out a shared choice. The latter conclusion is scoped to nonzero coupling and the stated rival class, not to a general retirement of `OWE-10707`.\n\nThese findings are advisory. They distinguish the two direct objections to the frozen conjunction from gaps in replay and in the formal coverage of its surviving parts."
+                                          },
+                                          {
+                                              "name":  "B",
+                                              "candidate_sha":  "b08496b7919615e8d7ab0ddafc4a6e7307feb1c1d5294b764f1d4f2220d77338",
+                                              "evidence":  {
+                                                               "candidate_sha":  "b08496b7919615e8d7ab0ddafc4a6e7307feb1c1d5294b764f1d4f2220d77338",
+                                                               "claim_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "DER14701.swap01_involution",
+                                                                                                  "DER14701.three_point_obstruction",
+                                                                                                  "DER14701.swap01_not_affine",
+                                                                                                  "DER14701.witness_involution",
+                                                                                                  "DER14701.comm_table",
+                                                                                                  "DER14701.independent_pullback"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "8f4a99d91e14cd214deb27c1d3724ee003224dfbb817c114d36e3c0474e7c2a5",
+                                                               "lean_sha":  "c4e604ff3d347f2cfe6ecad9da5c617551b3f2f67a79116f06aab0b54e0495ad",
+                                                               "lean_audit_sha":  "7efba2c6836bbd6ccfa3eff1cf5f09682d5d0a5e3009b96b07da86b710971379"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "REL2 v1 as a conjunction; the specified Fin 5 affine assertion and ordered S5 pair count each fail.",
+                                                             "counterexample":  "swap01 = [1,0,2,3,4]: its first two values require a=4 and b=1 modulo 5, but 4*2+1 is 4 modulo 5 and swap01(2)=2.",
+                                                             "lean_theorems":  [
+                                                                                   "DER14701.swap01_involution",
+                                                                                   "DER14701.three_point_obstruction",
+                                                                                   "DER14701.swap01_not_affine",
+                                                                                   "DER14701.witness_involution",
+                                                                                   "DER14701.comm_table",
+                                                                                   "DER14701.independent_pullback"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "Affine means x maps to a*x+b in Z/5.",
+                                                                           "swap01 exchanges 0 and 1 and fixes 2, 3, 4.",
+                                                                           "The S5 census uses all 14400 ordered pairs with multiplicity."
+                                                                       ],
+                                                             "blockers":  [
+
+                                                                          ],
+                                                             "statement500":  "On Z/5, matching swap01 at 0 and 1 requires the affine map 4x+1, which fails at 2. In S5, seven cycle types give 840 commuting ordered pairs, hence 13,560 nonidentity commutators counted with multiplicity, not 13,200. Both facts contradict REL2 v1."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "b08496b7919615e8d7ab0ddafc4a6e7307feb1c1d5294b764f1d4f2220d77338",
+                                              "falsifier_sha":  "04d11d608043f9b3f26128d43a35c6f02c98bd72034a60161419d5ee9ba6a154",
+                                              "falsifier_file":  "r1-FB.md",
+                                              "findings":  "1. **FATAL — Frozen affine assertion.** The candidate’s counterexample uses the specified `swap01` in the stated \\(\\mathbb Z/5\\) coordinates. Its values at \\(0\\) and \\(1\\) force \\(b=1\\) and \\(a=4\\); that affine map takes \\(2\\) to \\(4\\), while `swap01` fixes \\(2\\). This contradicts the affine conjunct, not the claimed commutator cycle.\n\n2. **FATAL — Frozen census count.** For each conjugacy class of \\(S_5\\), the class size times the centralizer size is \\(120\\), so each class contributes \\(120\\) ordered commuting pairs. The seven cycle types give \\(840\\) commuting pairs and therefore \\(13{,}560\\) nonidentity commutators counted with multiplicity, not \\(13{,}200\\). This is a second contradiction independent of any Rust output.\n\n3. **FIXABLE — PROOF_GAP: replay and theorem correspondence.** Neither file ran, and the local record does not verify the selected Lean declarations or their axiom dependencies. `selected_axioms_ok=False` on this run is not evidence that a forbidden axiom was used. The Lean text targets the affine obstruction and nearby five-point identities, not the census count or the full REL2 theorem list. The two hand arguments stand on their own; the empty `blockers` field should not be read as verified replay.\n\n4. **FIXABLE — PROOF_GAP: graph and tally correspondence.** The signed-coordinate Rust test checks concrete maps on 24 labels, with repeated maps; it does not establish that these labels are exactly the intended `unitAxes4` census or that `turn` realizes `foldTurn4`. It also does not construct a graph walk or check `H1Class`. For that claim, the commutator word must be a well-typed walk, with the endpoints and reverse steps specified, and its zero signed link tally must be connected to Stage 5’s `zeroClass`. The finite tests do not establish the general walk, gauge, or rooted-flatness results either.\n\n5. **FIXABLE — PROOF_GAP: what the relabelling check prices.** `independent_pullback` proves cancellation of the witness with itself for any cost. It does not rule out a shared relabelling. The Rust tests check two different rival classes: an affine double coset and a unit-coefficient cost comparison over all permutations. The latter restriction is labelled, but neither check alone establishes necessity under the full `ruler_presentation_terms`. The admissible relabellings and cost equivalence matter: affine-only independent relabellings cannot erase this non-affine witness, and at \\(k=0\\) the cost comparison is vacuous.\n\n6. **FIXABLE — Parity is not a test of every shadow.** The sign check concerns one homomorphism on \\(S_5\\). The candidate correctly gives a separate algebraic argument for every stated `Int` or `Z/2` homomorphism; that universal conclusion comes from the homomorphism law, not the census."
+                                          }
+                                      ]
+                   },
+                   {
+                       "round":  "final",
+                       "candidates":  [
+                                          {
+                                              "name":  "X1",
+                                              "candidate_sha":  "8ad59154f053620e503cdb0b3cdd4880f84cc7da85e3ec4f024a373d231d50db",
+                                              "evidence":  {
+                                                               "candidate_sha":  "8ad59154f053620e503cdb0b3cdd4880f84cc7da85e3ec4f024a373d231d50db",
+                                                               "claim_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "DER14701.walkBij_append",
+                                                                                                  "DER14701.walkBij_reverse",
+                                                                                                  "DER14701.walkBij_gauge_covariant",
+                                                                                                  "DER14701.flat_iff_closed_loops_id",
+                                                                                                  "DER14701.abelianShadow_vanishes_on_commutator",
+                                                                                                  "DER14701.abelianShadowMod2_vanishes_on_commutator",
+                                                                                                  "DER14701.commutator_plaquette_zero_tally",
+                                                                                                  "DER14701.commutator_plaquette_class_map",
+                                                                                                  "DER14701.swap01_not_affine",
+                                                                                                  "DER14701.z5Witness_not_affine",
+                                                                                                  "DER14701.commutator_cycle",
+                                                                                                  "DER14701.coord_commutator_moves",
+                                                                                                  "DER14701.independent_end_relabel_trivializes_z5Witness",
+                                                                                                  "DER14701.shared_mixed_obstruction"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "22ec2fdd6f480b84bcdbab017907ec373ba96e99eb673af8d1611e68234b3b13",
+                                                               "lean_sha":  "2764e31afd419e92533d217f5a34014b94feca5e3ed4b2d1862f0fa5ac434dc4",
+                                                               "lean_audit_sha":  "2b6175333b4d410ecb17de71cd352b276a0401fe174f607967d63b84673945cd"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "Frozen DER-14701 REL2 and census as a conjunction, refuted on the specified Fin 5 permutation and independently on the full ordered S5 x S5 domain.",
+                                                             "counterexample":  "swap01=[1,0,2,3,4] cannot be affine: matching 0 and 1 requires 4x+1 mod 5, with value 4 rather than 2 at 2. Independently the exact noncommuting ordered-pair count is 13560.",
+                                                             "lean_theorems":  [
+                                                                                   "DER14701.walkBij_append",
+                                                                                   "DER14701.walkBij_reverse",
+                                                                                   "DER14701.walkBij_gauge_covariant",
+                                                                                   "DER14701.flat_iff_closed_loops_id",
+                                                                                   "DER14701.abelianShadow_vanishes_on_commutator",
+                                                                                   "DER14701.abelianShadowMod2_vanishes_on_commutator",
+                                                                                   "DER14701.commutator_plaquette_zero_tally",
+                                                                                   "DER14701.commutator_plaquette_class_map",
+                                                                                   "DER14701.swap01_not_affine",
+                                                                                   "DER14701.z5Witness_not_affine",
+                                                                                   "DER14701.commutator_cycle",
+                                                                                   "DER14701.coord_commutator_moves",
+                                                                                   "DER14701.independent_end_relabel_trivializes_z5Witness",
+                                                                                   "DER14701.shared_mixed_obstruction"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "Affine means x maps to a*x+b in Z/5; swap01 exchanges 0 and 1 only.",
+                                                                           "Count ordered input pairs with multiplicity; nonidentity commutator is equivalent to noncommuting inputs.",
+                                                                           "Supporting walk results use signed traversals and inverse transport; the tally word uses two loops at one vertex.",
+                                                                           "The class-map statement requires the zero cochain to map to zeroClass.",
+                                                                           "The coordinate model turns a to b and b to -a and fixes the complementary coordinates; its 24 labels count 12 maps twice each.",
+                                                                           "Independent ends allow arbitrary permutations. The shared obstruction compares mixed differences with nonzero target coefficient in Z/5."
+                                                                       ],
+                                                             "blockers":  [
+                                                                              "Execution disabled: no Rust test run or Lean 4.33.0 replay for these files; dependencies of the selected declarations have not been audited.",
+                                                                              "Independent claim correspondence is unverified, including the repository H1Class specialization and the foldTurn4 and unitAxes4 action and label correspondence. These are not premises of either hand refutation."
+                                                                          ],
+                                                             "statement500":  "On Z/5, swap01 at 0 and 1 forces the affine candidate 4x+1, which fails at 2. In S5, seven conjugacy classes give 840 commuting ordered pairs, hence 13,560 nonidentity commutators counted with multiplicity, not 13,200. Each contradiction refutes v1; neither disputes cancellation under every abelian shadow."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "8ad59154f053620e503cdb0b3cdd4880f84cc7da85e3ec4f024a373d231d50db",
+                                              "falsifier_sha":  "ee1e8989ded241d5f6a2ea5709f31cfa428041acaf945c469ccef713a2909683",
+                                              "falsifier_file":  "rfinal-FX1.md",
+                                              "findings":  "1. **FATAL to claim v1 — the specified `swap01` is not affine.** Its values at \\(0\\) and \\(1\\) force \\(x\\mapsto 4x+1\\) in \\(\\mathbb Z/5\\). That map sends \\(2\\) to \\(4\\), but `swap01` fixes \\(2\\). The candidate tests the frozen permutation, not a narrowed substitute.\n\n2. **FATAL to claim v1 — the ordered-pair census requires the wrong count.** Each conjugacy class of \\(S_5\\) contributes exactly \\(120\\) commuting ordered pairs. The seven cycle types therefore give \\(840\\) commuting pairs and \\(13{,}560\\) pairs with nonidentity commutator, not \\(13{,}200\\). This is a hand-count contradiction, not a failed test or a count of distinct outputs.\n\n3. **FIXABLE — PROOF_GAP in the supporting Lean coverage.** `commutator_plaquette_class_map` proves a conditional result for an arbitrary map that sends the zero tally to `zeroClass`; it does not instantiate the Stage 5 `H1Class` construction. The Lean file also lacks the general signed-walk shadow evaluation theorem described in the prose. The local cancellation results do not fill either gap.\n\n4. **FIXABLE — PROOF_GAP in the turn identification.** The coordinate formulas and the \\(24\\)-label Rust enumeration concern a local model. No supplied evidence identifies those formulas with `foldTurn4` or matches the labels, with multiplicity, to `unitAxes4`. The candidate labels this limitation; it is not a counterexample to the repository claims.\n\n5. **FIXABLE — the relabelling result is narrower than the obligation-level conclusion.** The inverse-substitution theorem works for any bijection and does not by itself show why shared relabelling is necessary. The separate mixed-difference obstruction supplies that distinction for the stated nonzero target coefficient and cost comparison. Its correspondence to the full `ruler_presentation_terms` remains unverified. The affine double-coset test is a separate computation, not a substitute for that correspondence.\n\n6. **FIXABLE — replay and axiom checks are unverified.** The supplied record reports zero Rust tests run and no Lean replay. `selected_axioms_ok=False` does not identify a forbidden dependency in an unexecuted check. Likewise, an even-parity census would not itself prove vanishing for every homomorphism; the candidate correctly uses algebraic cancellation for that quantifier. None of these evidence gaps undermines the two hand contradictions.\n\nThis assessment is advisory; it does not certify either replay or change the status of `OWE-10707`."
+                                          }
+                                      ]
+                   }
+               ],
+    "pending":  [
+
+                ],
+    "final":  {
+                  "name":  "X1",
+                  "candidate_sha":  "8ad59154f053620e503cdb0b3cdd4880f84cc7da85e3ec4f024a373d231d50db",
+                  "evidence":  {
+                                   "candidate_sha":  "8ad59154f053620e503cdb0b3cdd4880f84cc7da85e3ec4f024a373d231d50db",
+                                   "claim_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+                                   "claim_correspondence":  "UNVERIFIED",
+                                   "rust":  "not_run_execution_disabled",
+                                   "rust_tests":  0,
+                                   "lean":  "not_run_execution_disabled",
+                                   "lean_axioms_ok":  false,
+                                   "selected_lean_declarations":  [
+                                                                      "DER14701.walkBij_append",
+                                                                      "DER14701.walkBij_reverse",
+                                                                      "DER14701.walkBij_gauge_covariant",
+                                                                      "DER14701.flat_iff_closed_loops_id",
+                                                                      "DER14701.abelianShadow_vanishes_on_commutator",
+                                                                      "DER14701.abelianShadowMod2_vanishes_on_commutator",
+                                                                      "DER14701.commutator_plaquette_zero_tally",
+                                                                      "DER14701.commutator_plaquette_class_map",
+                                                                      "DER14701.swap01_not_affine",
+                                                                      "DER14701.z5Witness_not_affine",
+                                                                      "DER14701.commutator_cycle",
+                                                                      "DER14701.coord_commutator_moves",
+                                                                      "DER14701.independent_end_relabel_trivializes_z5Witness",
+                                                                      "DER14701.shared_mixed_obstruction"
+                                                                  ],
+                                   "processes":  [
+
+                                                 ],
+                                   "log":  "",
+                                   "rust_sha":  "22ec2fdd6f480b84bcdbab017907ec373ba96e99eb673af8d1611e68234b3b13",
+                                   "lean_sha":  "2764e31afd419e92533d217f5a34014b94feca5e3ed4b2d1862f0fa5ac434dc4",
+                                   "lean_audit_sha":  "2b6175333b4d410ecb17de71cd352b276a0401fe174f607967d63b84673945cd"
+                               },
+                  "record":  {
+                                 "verdict":  "REFUTED",
+                                 "claim_version":  "v1",
+                                 "narrowing":  null,
+                                 "scope":  "Frozen DER-14701 REL2 and census as a conjunction, refuted on the specified Fin 5 permutation and independently on the full ordered S5 x S5 domain.",
+                                 "counterexample":  "swap01=[1,0,2,3,4] cannot be affine: matching 0 and 1 requires 4x+1 mod 5, with value 4 rather than 2 at 2. Independently the exact noncommuting ordered-pair count is 13560.",
+                                 "lean_theorems":  [
+                                                       "DER14701.walkBij_append",
+                                                       "DER14701.walkBij_reverse",
+                                                       "DER14701.walkBij_gauge_covariant",
+                                                       "DER14701.flat_iff_closed_loops_id",
+                                                       "DER14701.abelianShadow_vanishes_on_commutator",
+                                                       "DER14701.abelianShadowMod2_vanishes_on_commutator",
+                                                       "DER14701.commutator_plaquette_zero_tally",
+                                                       "DER14701.commutator_plaquette_class_map",
+                                                       "DER14701.swap01_not_affine",
+                                                       "DER14701.z5Witness_not_affine",
+                                                       "DER14701.commutator_cycle",
+                                                       "DER14701.coord_commutator_moves",
+                                                       "DER14701.independent_end_relabel_trivializes_z5Witness",
+                                                       "DER14701.shared_mixed_obstruction"
+                                                   ],
+                                 "terms":  [
+                                               "Affine means x maps to a*x+b in Z/5; swap01 exchanges 0 and 1 only.",
+                                               "Count ordered input pairs with multiplicity; nonidentity commutator is equivalent to noncommuting inputs.",
+                                               "Supporting walk results use signed traversals and inverse transport; the tally word uses two loops at one vertex.",
+                                               "The class-map statement requires the zero cochain to map to zeroClass.",
+                                               "The coordinate model turns a to b and b to -a and fixes the complementary coordinates; its 24 labels count 12 maps twice each.",
+                                               "Independent ends allow arbitrary permutations. The shared obstruction compares mixed differences with nonzero target coefficient in Z/5."
+                                           ],
+                                 "blockers":  [
+                                                  "Execution disabled: no Rust test run or Lean 4.33.0 replay for these files; dependencies of the selected declarations have not been audited.",
+                                                  "Independent claim correspondence is unverified, including the repository H1Class specialization and the foldTurn4 and unitAxes4 action and label correspondence. These are not premises of either hand refutation."
+                                              ],
+                                 "statement500":  "On Z/5, swap01 at 0 and 1 forces the affine candidate 4x+1, which fails at 2. In S5, seven conjugacy classes give 840 commuting ordered pairs, hence 13,560 nonidentity commutators counted with multiplicity, not 13,200. Each contradiction refutes v1; neither disputes cancellation under every abelian shadow."
+                             },
+                  "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                  "falsifier_status":  "completed_advisory",
+                  "falsifier_candidate_sha":  "8ad59154f053620e503cdb0b3cdd4880f84cc7da85e3ec4f024a373d231d50db",
+                  "falsifier_sha":  "ee1e8989ded241d5f6a2ea5709f31cfa428041acaf945c469ccef713a2909683",
+                  "falsifier_file":  "rfinal-FX1.md",
+                  "findings":  "1. **FATAL to claim v1 — the specified `swap01` is not affine.** Its values at \\(0\\) and \\(1\\) force \\(x\\mapsto 4x+1\\) in \\(\\mathbb Z/5\\). That map sends \\(2\\) to \\(4\\), but `swap01` fixes \\(2\\). The candidate tests the frozen permutation, not a narrowed substitute.\n\n2. **FATAL to claim v1 — the ordered-pair census requires the wrong count.** Each conjugacy class of \\(S_5\\) contributes exactly \\(120\\) commuting ordered pairs. The seven cycle types therefore give \\(840\\) commuting pairs and \\(13{,}560\\) pairs with nonidentity commutator, not \\(13{,}200\\). This is a hand-count contradiction, not a failed test or a count of distinct outputs.\n\n3. **FIXABLE — PROOF_GAP in the supporting Lean coverage.** `commutator_plaquette_class_map` proves a conditional result for an arbitrary map that sends the zero tally to `zeroClass`; it does not instantiate the Stage 5 `H1Class` construction. The Lean file also lacks the general signed-walk shadow evaluation theorem described in the prose. The local cancellation results do not fill either gap.\n\n4. **FIXABLE — PROOF_GAP in the turn identification.** The coordinate formulas and the \\(24\\)-label Rust enumeration concern a local model. No supplied evidence identifies those formulas with `foldTurn4` or matches the labels, with multiplicity, to `unitAxes4`. The candidate labels this limitation; it is not a counterexample to the repository claims.\n\n5. **FIXABLE — the relabelling result is narrower than the obligation-level conclusion.** The inverse-substitution theorem works for any bijection and does not by itself show why shared relabelling is necessary. The separate mixed-difference obstruction supplies that distinction for the stated nonzero target coefficient and cost comparison. Its correspondence to the full `ruler_presentation_terms` remains unverified. The affine double-coset test is a separate computation, not a substitute for that correspondence.\n\n6. **FIXABLE — replay and axiom checks are unverified.** The supplied record reports zero Rust tests run and no Lean replay. `selected_axioms_ok=False` does not identify a forbidden dependency in an unexecuted check. Likewise, an even-parity census would not itself prove vanishing for every homomorphism; the candidate correctly uses algebraic cancellation for that quantifier. None of these evidence gaps undermines the two hand contradictions.\n\nThis assessment is advisory; it does not certify either replay or change the status of `OWE-10707`."
+              },
+    "stop":  "ROUND_LIMIT"
+}

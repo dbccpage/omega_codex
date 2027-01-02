@@ -1,0 +1,19 @@
+{
+    "candidate_sha":  "4a0a2f9f03f288c2b8a7cd0dda5f09b5bb98fcf7270c49b5fab223697b6d5ad3",
+    "claim_sha":  "86658cf01858a7e9e4b32f01ac30e2a482cbfd1e51024902d8b54c064bd3e6e1",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "Calibration.euler41_refuted"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "973032a6a28b2b5ac2ddf6cab74e6b8607e0ead09682d599774a8368f5f08df1",
+    "lean_sha":  "b2e0a18067f8c07a18bba056843c855d0d18ac67771b402c75637a1c609f17f4",
+    "lean_audit_sha":  "89033f4e7f99ef768d51ba29fb805ec2d51afba01f044aeaf208dc92a918a570"
+}

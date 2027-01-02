@@ -1,0 +1,38 @@
+{
+    "candidate_sha":  "e7a74fe3489de1beeb44de7e75ff913a2b678a125fb79cb7e28e03e03df09027",
+    "claim_sha":  "6313d43156bdaf4c0b221bb3067cbd18432e99a89a333296c59de27c82c93a43",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "I3.Bij.eqOfFwd",
+                                       "I3.PresIso.eqOfFwds",
+                                       "I3.isSetPres_iff_aut_trivial",
+                                       "I3.isSetPres_invariant",
+                                       "I3.one_set",
+                                       "I3.neg_ne_id",
+                                       "I3.xor_complete",
+                                       "I3.xor_not_set",
+                                       "I3.unitFour_not_set",
+                                       "I3.offImage_not_set",
+                                       "I3.wBij",
+                                       "I3.wBij_id",
+                                       "I3.wBij_trans",
+                                       "I3.wBij_symm",
+                                       "I3.bundled_rfl",
+                                       "I3.bundled_injective",
+                                       "I3.host_self_iff",
+                                       "I3.xor_not_host",
+                                       "I3.class_self_iff",
+                                       "I3.class_rigid"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "b84b8ac34eaf35a14bbaa2693e1bfd7f33015d74c3cc8fe462dda3e8a9eefcf8",
+    "lean_sha":  "f3505034b5112d9b4b76642ce8e5d116d1b56677aca4a969327d602967721d36",
+    "lean_audit_sha":  "a9db0539960e061bb5089f5d03f5176376c35c8ce86826e4002413b861c317ea"
+}

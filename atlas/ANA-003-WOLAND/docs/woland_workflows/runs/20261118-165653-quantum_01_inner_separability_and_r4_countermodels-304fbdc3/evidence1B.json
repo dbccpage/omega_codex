@@ -1,0 +1,37 @@
+{
+    "candidate_sha":  "38c1609ad3c1d67fc6c04947d40475b26f0c0474e533075659f94b2ced75b1ab",
+    "claim_sha":  "001ab83523a69fae061bc9b3371c00cf70613a92678c21d8fa10946140ed64f4",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "QM1.four_mul_qCoupled_sq_sum",
+                                       "QM1.qCoupled_nonneg",
+                                       "QM1.qCoupled_eq_zero_iff",
+                                       "QM1.qCoupled_inner_mix",
+                                       "QM1.rCoupled_outer_disjoint_add",
+                                       "QM1.rCoupled_outer_swap",
+                                       "QM1.rCoupled_outer_mix",
+                                       "QM1.qCoupled_unit_atom",
+                                       "QM1.qCoupled_coprimeCount",
+                                       "QM1.not_split_qCoupled",
+                                       "QM1.qCoupled_not_isotropic_square",
+                                       "QM1.slotDisjointAdd_iff",
+                                       "QM1.witnessCount_dup",
+                                       "QM1.readOnce_spec",
+                                       "QM1.countOnce_counterexample",
+                                       "QM1.l1PairComparison",
+                                       "QM1.not_l1Pair_capacityConservation",
+                                       "QM1.l1Pair_forward",
+                                       "QM1.not_l1Pair_reciprocity"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "02e1aa3c8de6a2e503e56b03af0e8edbaf0bb044ea526f3aa87e2f2b7e56584b",
+    "lean_sha":  "919352019b588b5ca72b5128fe7bc75af4e700dbb749a8ff4a214ff75251fbbd",
+    "lean_audit_sha":  "957e4342bdd5fb1b041f7196f5d1e30ada289bb07eef321a6a1f8735fc91c757"
+}

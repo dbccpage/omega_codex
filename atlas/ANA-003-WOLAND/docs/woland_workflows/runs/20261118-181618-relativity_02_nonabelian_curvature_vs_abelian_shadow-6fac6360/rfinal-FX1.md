@@ -1,0 +1,13 @@
+1. **FATAL to claim v1 — the specified `swap01` is not affine.** Its values at \(0\) and \(1\) force \(x\mapsto 4x+1\) in \(\mathbb Z/5\). That map sends \(2\) to \(4\), but `swap01` fixes \(2\). The candidate tests the frozen permutation, not a narrowed substitute.
+
+2. **FATAL to claim v1 — the ordered-pair census requires the wrong count.** Each conjugacy class of \(S_5\) contributes exactly \(120\) commuting ordered pairs. The seven cycle types therefore give \(840\) commuting pairs and \(13{,}560\) pairs with nonidentity commutator, not \(13{,}200\). This is a hand-count contradiction, not a failed test or a count of distinct outputs.
+
+3. **FIXABLE — PROOF_GAP in the supporting Lean coverage.** `commutator_plaquette_class_map` proves a conditional result for an arbitrary map that sends the zero tally to `zeroClass`; it does not instantiate the Stage 5 `H1Class` construction. The Lean file also lacks the general signed-walk shadow evaluation theorem described in the prose. The local cancellation results do not fill either gap.
+
+4. **FIXABLE — PROOF_GAP in the turn identification.** The coordinate formulas and the \(24\)-label Rust enumeration concern a local model. No supplied evidence identifies those formulas with `foldTurn4` or matches the labels, with multiplicity, to `unitAxes4`. The candidate labels this limitation; it is not a counterexample to the repository claims.
+
+5. **FIXABLE — the relabelling result is narrower than the obligation-level conclusion.** The inverse-substitution theorem works for any bijection and does not by itself show why shared relabelling is necessary. The separate mixed-difference obstruction supplies that distinction for the stated nonzero target coefficient and cost comparison. Its correspondence to the full `ruler_presentation_terms` remains unverified. The affine double-coset test is a separate computation, not a substitute for that correspondence.
+
+6. **FIXABLE — replay and axiom checks are unverified.** The supplied record reports zero Rust tests run and no Lean replay. `selected_axioms_ok=False` does not identify a forbidden dependency in an unexecuted check. Likewise, an even-parity census would not itself prove vanishing for every homomorphism; the candidate correctly uses algebraic cancellation for that quantifier. None of these evidence gaps undermines the two hand contradictions.
+
+This assessment is advisory; it does not certify either replay or change the status of `OWE-10707`.

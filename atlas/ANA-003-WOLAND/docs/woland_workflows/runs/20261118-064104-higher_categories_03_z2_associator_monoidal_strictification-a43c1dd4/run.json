@@ -1,0 +1,434 @@
+{
+    "run_id":  "20261118-064104-higher_categories_03_z2_associator_monoidal_strictification-a43c1dd4",
+    "schema":  "omega.swarm3.run.v2",
+    "claim_v1_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+    "system_sha":  "db5b3c52271b124e089f01955fd21f3584e964583a70d5fd2844976e759ef07b",
+    "contract_sha":  "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+    "family":  "higher_categories",
+    "family_sha":  "48f6b4f1330d504540d82c6d3024aff6801077068bd2b911f771e6b6f838c220",
+    "harness_sha":  "eca5a97b16abbfd066eaf94f8f63d80688f19e681c12a54deb94b36ced111429",
+    "expected_lean_version":  "4.33.0",
+    "models":  {
+                   "effort":  "high",
+                   "sol":  "gpt-6.2-sol",
+                   "falsifier_effort":  "medium",
+                   "astra":  "gpt-6.2-astra"
+               },
+    "execute_candidates":  false,
+    "isolation":  "NOT_PROVIDED_BY_THIS_HARNESS",
+    "started_utc":  "2026-11-18T11:41:04.8253192Z",
+    "max_launches":  8,
+    "requested_rounds":  1,
+    "minutes":  120,
+    "deadline_utc":  "2026-11-18T13:41:04.8253192Z",
+    "process_seconds":  120,
+    "max_output_tokens":  32000,
+    "launches":  6,
+    "tokens_in":  51722,
+    "tokens_cached":  0,
+    "tokens_out":  42177,
+    "calls":  [
+                  {
+                      "tag":  "P1-SOL",
+                      "request_sha":  "8189ea31544638183dc18a7d442583f51bf9d6ed9632ccc1a939f4eac49766d2",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "a9f0b1e5b1b84d9083f6bd4e9dd7eeecf2dac05de96f0605ced1ebb4e0d15c4f",
+                      "response_status":  "completed",
+                      "tokens_in":  3773,
+                      "tokens_out":  14400,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "P2-ASTRA",
+                      "request_sha":  "339cbc2110dc544690ca83a20238458287b7c7e4de3b9255ebbd0a6440dde2db",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "4ad3db6233974512ac4daf7d45d6a5440895da63189d4ab75dda8613669d1aba",
+                      "response_status":  "completed",
+                      "tokens_in":  3774,
+                      "tokens_out":  11758,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "F1A-SOL",
+                      "request_sha":  "12ba6833ccc2840f796948d1c9c5eb48a8c5195bedd89255e2f92c45627239d0",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "fbeeb5d861ba78546a58c214c9ed69ff0d379c4d31c41ffc999ee0c6bb5e3101",
+                      "response_status":  "completed",
+                      "tokens_in":  9782,
+                      "tokens_out":  901,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "F1B-SOL",
+                      "request_sha":  "55cddd2f4cafeb805d23c3c6ab5184231f5e3e72cd6ae0e490c66efe3a270bfd",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "89b93bab0084b64a6e53eefc414193d3df455bc8258039a01fd5c55956609a23",
+                      "response_status":  "completed",
+                      "tokens_in":  7783,
+                      "tokens_out":  787,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "X1-ASTRA",
+                      "request_sha":  "f2acdec349ad312740d8eb257dbe5d8dbcce7971a4d10c6c336d751a7d33ae8c",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "5393d25004db4a74f4d3e5f80a735a8774a7fdc7669009bee4231c27e2ed917b",
+                      "response_status":  "completed",
+                      "tokens_in":  14942,
+                      "tokens_out":  13377,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "FfinalX1-SOL",
+                      "request_sha":  "353c558f81ed7574f8cce988fce10a0845e5381ae685486b1686508650d0f4fc",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "681751a3fdb62a408f786bb21264f4384a12f48fc61c95b1b6dc8e3ba6a4adfd",
+                      "response_status":  "completed",
+                      "tokens_in":  11668,
+                      "tokens_out":  954,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  }
+              ],
+    "rounds":  [
+                   {
+                       "round":  "1",
+                       "candidates":  [
+                                          {
+                                              "name":  "A",
+                                              "candidate_sha":  "30950423579e5d5ae02561a8cc1a1f0a151089136134f80c90f16042df809c59",
+                                              "evidence":  {
+                                                               "candidate_sha":  "30950423579e5d5ae02561a8cc1a1f0a151089136134f80c90f16042df809c59",
+                                                               "claim_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "HC3.coherent_form",
+                                                                                                  "HC3.coherent_iff_form",
+                                                                                                  "HC3.form_injective",
+                                                                                                  "HC3.triangle_iff_form",
+                                                                                                  "HC3.triangleForm_injective",
+                                                                                                  "HC3.normalized_coherent_iff_form",
+                                                                                                  "HC3.cob_eq_form",
+                                                                                                  "HC3.coboundary_iff_form",
+                                                                                                  "HC3.form_readout",
+                                                                                                  "HC3.readout_rebracket_eq",
+                                                                                                  "HC3.strictifiable_iff_coboundary",
+                                                                                                  "HC3.xyz_coherent_and_triangle",
+                                                                                                  "HC3.strictifiable_readout",
+                                                                                                  "HC3.xyz_not_strictifiable",
+                                                                                                  "HC3.strictification_must_change_readout"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "ae0cb81478b45fe3002da46eebb5a874e6789b29e5c02c0e641b8d8c6070fc64",
+                                                               "lean_sha":  "2e11a6acf05c4dbd2306202b7728b8416f8e2159771985bf6f4ec513521d4762",
+                                                               "lean_audit_sha":  "27ebb9900bb037093ef7f2b948623afff64143a60f72a2d3fa17363a6f67947f"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "Frozen HC3 over Bool with xor and xorPres fibers: all 256 associators and all 16 self-path comparison tables. The census conjunct fails; the readout obstruction holds in the stated comparison class.",
+                                                             "counterexample":  "The exact coherent masks are 0, 42, 90, 112, 128, 170, 218, 240, indexed by triples 000 through 111 from least to most significant bit. There are 16 triangle tables, and only masks 0 and 128 satisfy both laws.",
+                                                             "lean_theorems":  [
+                                                                                   "HC3.coherent_form",
+                                                                                   "HC3.coherent_iff_form",
+                                                                                   "HC3.form_injective",
+                                                                                   "HC3.triangle_iff_form",
+                                                                                   "HC3.triangleForm_injective",
+                                                                                   "HC3.normalized_coherent_iff_form",
+                                                                                   "HC3.cob_eq_form",
+                                                                                   "HC3.coboundary_iff_form",
+                                                                                   "HC3.form_readout",
+                                                                                   "HC3.readout_rebracket_eq",
+                                                                                   "HC3.strictifiable_iff_coboundary",
+                                                                                   "HC3.xyz_coherent_and_triangle",
+                                                                                   "HC3.strictifiable_readout",
+                                                                                   "HC3.xyz_not_strictifiable",
+                                                                                   "HC3.strictification_must_change_readout"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "Bool xor grading and xorPres fibers",
+                                                                           "Identity unitors and the stated middle-unit triangle",
+                                                                           "All two-table comparisons by self-paths",
+                                                                           "Equality of witnessed 1-paths, or equivalently existence of the stated 2-path"
+                                                                       ],
+                                                             "blockers":  [
+
+                                                                          ],
+                                                             "statement500":  "The frozen census is false. The pentagon tables are exactly (0,b,0,b,c,b xor c,c,t), with b,c,t independent bits, so there are 8, split 4/4 by parity. The triangle alone leaves 16 tables; the two laws together leave 2, split 1/1. Rebracketing preserves parity, so xyz still cannot be strictified in the stated comparison class."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "30950423579e5d5ae02561a8cc1a1f0a151089136134f80c90f16042df809c59",
+                                              "falsifier_sha":  "36aa3afa200285319a7a18567bf9798a3170f79fe6330115d8a8cb4e6db487de",
+                                              "falsifier_file":  "r1-FA.md",
+                                              "findings":  "1. **FATAL — The frozen census conflicts with the stated triangle law.** The law fixes four distinct entries, `000`, `001`, `100`, and `101`, to `false`. Under the stated two-element self-path classification, the other four entries are free, so there are \\(2^4=16\\) triangle tables, not 64. This discrepancy does not depend on the pentagon, the rebracketing definition, or either program running. The candidate’s pentagon parameterization also checks out algebraically: it gives 8 coherent tables, and imposing the triangle leaves the 2 tables with \\(b=c=0\\). These are findings against the frozen census, not against the strictification obstruction.\n\n2. **FATAL — PROOF_GAP for the requested Lean correspondence.** The selected `HC3.*` declarations concern locally defined Boolean tables. They do not establish the claimed Lean theorems about `WPath xorPres xorPres`, composition and inversion, the `WPath2` formulation, or correspondence with the actual `Z2Associator` declarations. The candidate explicitly acknowledges the prose-only transport, so this is not an undisclosed restriction in the mathematical argument. But the JSON’s empty `blockers` list fails to record that limitation. The gap prevents crediting the block as the requested HC3 formalization; it is not a counterexample to the path-level results.\n\n3. **FIXABLE — The local evidence records no execution or axiom audit.** Rust ran zero tests, Lean did not run, and correspondence is `UNVERIFIED`. In this run, `selected_axioms_ok=False` does not identify a forbidden axiom. The Rust tests are relevant to the bit census and are not vacuous, but they are proposed checks, not observed results. They enumerate the entire finite bit domain; extending their conclusions to the witnessed paths requires the coding and operation correspondence, not a larger enumeration.\n\n4. **FIXABLE — Distinguish arbitrary table comparisons from unit-preserving comparisons.** The candidate’s own `g = 2` control sends the strict normalized table to mask `170`, which fails the triangle. Thus the full 16-element comparison action does not preserve the triangle subspace. This does not contradict the frozen all-\\(g\\) readout-invariance claim or the obstruction within that comparison class. It does mean that the comparison classes should be read as ambient orbits intersected with the normalized tables, not as an action by all 16 comparisons on normalized monoidal data.\n\nThese findings are advisory; they do not certify either artifact or adjudicate the full claim."
+                                          },
+                                          {
+                                              "name":  "B",
+                                              "candidate_sha":  "e186e8dbb833ea969dcb53c9ec488b54827de1746b1098661736e6cf79c9c773",
+                                              "evidence":  {
+                                                               "candidate_sha":  "e186e8dbb833ea969dcb53c9ec488b54827de1746b1098661736e6cf79c9c773",
+                                                               "claim_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "HC3Audit.pack_unpack",
+                                                                                                  "HC3Audit.unpack_pack",
+                                                                                                  "HC3Audit.triangle_census",
+                                                                                                  "HC3Audit.pentagon_shape"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "6709a4001cc6662c53e418927cbcb6233fb614e1940494a571df81ff376ff4a5",
+                                                               "lean_sha":  "59a124200aa07de2367c1e39e40c062f90e75848d6f30e20477a4a71476fedca",
+                                                               "lean_audit_sha":  "15b080a14a42c9bc7be58a0d95dd9803375373826f666cc236bfaaeb2982346f"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "The conjunction HC3 plus its finite census on all Bool^3 -\u003e Aut(xorPres) families with all Bool^2 -\u003e Aut(xorPres) comparisons.",
+                                                             "counterexample":  "On the specified fiber, restriction to y=true bijects TriangleXor families with four-bit rows. The exact count is 16, contradicting 64. The pentagon and joint counts are also 8 and 2 rather than 16 and 4.",
+                                                             "lean_theorems":  [
+                                                                                   "HC3Audit.pack_unpack",
+                                                                                   "HC3Audit.unpack_pack",
+                                                                                   "HC3Audit.triangle_census",
+                                                                                   "HC3Audit.pentagon_shape"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "The inverse bit-coordinate laws and isoOfBit false = idPath from part 1",
+                                                                           "Pointwise middle-unit equality for all x,z",
+                                                                           "All total three-tables counted before comparison",
+                                                                           "The displayed xor pentagon and unrestricted two-table comparisons"
+                                                                       ],
+                                                             "blockers":  [
+
+                                                                          ],
+                                                             "statement500":  "The middle-unit triangle fixes four of eight independent path bits, so exactly 16 tables pass, not 64. The pentagon allows 8 tables, split 4 and 4 by parity. Exactly 2 pass both laws: zero and xyz. All 16 comparisons preserve parity, so the obstruction survives but the frozen census does not."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "e186e8dbb833ea969dcb53c9ec488b54827de1746b1098661736e6cf79c9c773",
+                                              "falsifier_sha":  "57012301eadb67f020908952f2ceb9c67106e7862faf5efab12cddac09eada79",
+                                              "falsifier_file":  "r1-FB.md",
+                                              "findings":  "1. **FATAL — Frozen census mismatch.** For the exact finite question—whether HC3 and its census both hold for all path-valued three-tables and all 16 comparisons—part 1 and the claimed triangle count cannot both hold. Part 1 gives exactly two paths in the fiber. The triangle fixes the four entries with middle input `false` to the identity and leaves the other four independent. Thus the count is \\(2^4=16\\), not \\(64\\). This finding is against the frozen conjunction, not against the candidate’s argument; it needs neither a pentagon convention nor a program run.\n\n2. **FATAL — The other census totals also disagree with the displayed equations.** In bit coordinates, the pentagon leaves \\(B,E,H\\) free and determines the other five entries, giving 8 coherent tables. The displayed coboundary formula realizes exactly the 4 with \\(H=F\\); the other 4 have readout one. The triangle further sets \\(B=E=0\\), leaving 2 tables, one in each class. These are algebraic countercounts to the frozen totals of 16 and 4, not reported test results.\n\n3. **FIXABLE — PROOF_GAP in formal correspondence and replay.** `HC3Audit.triangle_census` is a generic theorem conditional on a `Codec`; `HC3Audit.pentagon_shape` concerns Boolean tables. The submitted Lean block does not instantiate the codec for `WPath xorPres xorPres` or link its predicates and comparisons to the frozen Lean declarations. The Rust tests directly exercise the relevant bit formulas, but do not check that link. Neither block ran, so elaboration, test success, and the allowed axiom set remain unverified. The empty `blockers` field is not evidence to the contrary. This gap does not undo the contradiction obtained by granting part 1 of the conjunction.\n\n4. **FIXABLE — Keep comparison invariance distinct from triangle preservation.** The candidate’s own control sends the strict table to `0xaa`, which passes the pentagon but fails the triangle. Thus all 16 comparisons act on the ambient tables, not on the triangle-satisfying subset. The candidate labels the unrestricted scope, so this is not unlabelled narrowing or a counterexample to parity invariance. The joint census counts normalized tables by their **ambient** comparison classes.\n\nThis assessment is advisory; it does not certify a replay or settle the individual HC3 theorems."
+                                          }
+                                      ]
+                   },
+                   {
+                       "round":  "final",
+                       "candidates":  [
+                                          {
+                                              "name":  "X1",
+                                              "candidate_sha":  "5cec65a75da9f6b7f6d9b54eb2318a0219a817430f96166d0bf59b4c0723186c",
+                                              "evidence":  {
+                                                               "candidate_sha":  "5cec65a75da9f6b7f6d9b54eb2318a0219a817430f96166d0bf59b4c0723186c",
+                                                               "claim_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "HC3.wpath2_nonempty_iff_eq",
+                                                                                                  "HC3.isoOfBit_false",
+                                                                                                  "HC3.isoOfBit_xor",
+                                                                                                  "HC3.isoOfBit_inv",
+                                                                                                  "HC3.bitOfIso_isoOfBit",
+                                                                                                  "HC3.isoOfBit_injective",
+                                                                                                  "HC3.every_wpath_xorPres_eq_isoOfBit",
+                                                                                                  "HC3.family_rep",
+                                                                                                  "HC3.pentagon2_iff",
+                                                                                                  "HC3.pentagonXor_isoAssociator_iff",
+                                                                                                  "HC3.triangleXor_isoAssociator_iff",
+                                                                                                  "HC3.xyzAssociator_pentagon_and_triangle",
+                                                                                                  "HC3.rebracket_iso",
+                                                                                                  "HC3.strictifiable_iff_coboundary",
+                                                                                                  "HC3.monoidalParityReadout_rebracket_eq",
+                                                                                                  "HC3.strict_readout",
+                                                                                                  "HC3.xyz_readout",
+                                                                                                  "HC3.xyzAssociator_not_strictifiable",
+                                                                                                  "HC3.strictification_must_change_readout",
+                                                                                                  "HC3.triangle_census"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "30ec6e8a7047cda38ac50b688079fe41859559c6a113fd7157738b41bb6177b7",
+                                                               "lean_sha":  "d00e53d077ac613a5c861e1c25f8bbafde62c21eadbb8d67bc7c880139c9e47f",
+                                                               "lean_audit_sha":  "b147f377706982f9e9545701e073bdba6692ad2e8fa05d79516d601a4cc361b1"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "Frozen HC3 together with its census, on all Bool^3 -\u003e WPath xorPres xorPres families with xor grading, identity unitors, and all Bool^2 -\u003e WPath xorPres xorPres comparisons.",
+                                                             "counterexample":  "Part 1 gives exactly two self-paths including the identity. Restricting a triangle family to y=true bijects such families with four-bit rows, since its y=false slice must be all identities. This gives exactly 16, contradicting the required 64. The pentagon count is 8 and the joint count is 2.",
+                                                             "lean_theorems":  [
+                                                                                   "HC3.wpath2_nonempty_iff_eq",
+                                                                                   "HC3.isoOfBit_false",
+                                                                                   "HC3.isoOfBit_xor",
+                                                                                   "HC3.isoOfBit_inv",
+                                                                                   "HC3.bitOfIso_isoOfBit",
+                                                                                   "HC3.isoOfBit_injective",
+                                                                                   "HC3.every_wpath_xorPres_eq_isoOfBit",
+                                                                                   "HC3.family_rep",
+                                                                                   "HC3.pentagon2_iff",
+                                                                                   "HC3.pentagonXor_isoAssociator_iff",
+                                                                                   "HC3.triangleXor_isoAssociator_iff",
+                                                                                   "HC3.xyzAssociator_pentagon_and_triangle",
+                                                                                   "HC3.rebracket_iso",
+                                                                                   "HC3.strictifiable_iff_coboundary",
+                                                                                   "HC3.monoidalParityReadout_rebracket_eq",
+                                                                                   "HC3.strict_readout",
+                                                                                   "HC3.xyz_readout",
+                                                                                   "HC3.xyzAssociator_not_strictifiable",
+                                                                                   "HC3.strictification_must_change_readout",
+                                                                                   "HC3.triangle_census"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "Counts are of total functions before comparison.",
+                                                                           "The triangle fixes the entire middle-false slice.",
+                                                                           "Class counts for normalized tables are intersections with ambient comparison orbits.",
+                                                                           "Readout is the xor of the two specified carrier actions at false."
+                                                                       ],
+                                                             "blockers":  [
+                                                                              "Revised Rust and Lean files were not executed; no elaboration or selected-declaration axiom audit is reported.",
+                                                                              "The standalone Lean file reconstructs the path structures and Z2Associator formulas locally. Its correspondence to the actual repository declarations has not been machine-checked or independently audited."
+                                                                          ],
+                                                             "statement500":  "The triangle fixes four of eight path bits, leaving 16 tables, not 64. The pentagon leaves three free bits, giving 8 tables split 4/4 by parity. Only strict and xyz satisfy both laws. Every comparison preserves parity on the ambient tables, though not every comparison preserves the triangle. The strictification obstruction survives; the frozen census does not."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "5cec65a75da9f6b7f6d9b54eb2318a0219a817430f96166d0bf59b4c0723186c",
+                                              "falsifier_sha":  "c036e039b0563195d066c7758ea19877bcac28b943136aa63a74058db9cf093a",
+                                              "falsifier_file":  "rfinal-FX1.md",
+                                              "findings":  "1. **FATAL — Frozen census contradicts HC3.1.** The claimed path parameterization gives exactly two self-paths, with `isoOfBit false` the identity. The triangle law fixes the four distinct entries with middle input `false` and leaves the other four independent. Thus exactly \\(2^4=16\\) families satisfy the triangle, not \\(64\\). This is an incompatibility between two conjuncts of `claim_v1`, not a proof gap or an inference from program output.\n\n2. **FATAL — The pentagon and joint census are also inconsistent with the displayed laws.** In bit coordinates, the candidate’s five pentagon substitutions impose \\(A=C=0,\\ D=B,\\ G=E,\\ F=B\\oplus E\\). So there are **at most 8** coherent tables, already excluding the frozen count of 16. The triangle further sets \\(B=E=0\\), leaving **at most 2** joint tables, excluding the frozen count of 4. These bounds alone suffice; neither a replay nor the sufficiency argument is needed to detect the mismatch.\n\n3. **FIXABLE — PROOF_GAP: the Lean declarations are for a local reconstruction, not the named repository objects.** In particular, `HC3.WPath` and `HC3.Z2Associator.Coherent` are locally defined. Even successful elaboration would not by itself establish correspondence with the repository’s `PresIso`-based paths and DER-206 predicates. The candidate discloses this limitation. Execution was disabled, so compilation and axiom compliance are unverified; `selected_axioms_ok=False` is not evidence that a forbidden axiom was found.\n\n4. **FIXABLE — The Rust tests are relevant, but only at the bit-table level.** They exercise the displayed predicates, reachability, and parity over the full finite encoding, with controls that distinguish the predicates. They do not check that the repository paths and operations are represented by that encoding, and no test execution was observed. There is no finite-to-universal overreach *within* the frozen Bool domain once the representation is established; the missing link is the representation itself.\n\n5. **FIXABLE — Keep ambient comparisons distinct from triangle-preserving comparisons.** The candidate explicitly counts intersections with ambient orbits and exhibits a comparison taking the strict table outside the triangle locus. That is not unlabelled narrowing. It does mean that the readout result should not be taken as a proof that every two-table comparison is a unit-compatible monoidal equivalence. The obstruction is for the declared comparison class, not for an unspecified broader notion of strictification.\n\nThis assessment is advisory: the census contradictions are separate from the unverified formal deliverables and do not disprove the readout obstruction."
+                                          }
+                                      ]
+                   }
+               ],
+    "pending":  [
+
+                ],
+    "final":  {
+                  "name":  "X1",
+                  "candidate_sha":  "5cec65a75da9f6b7f6d9b54eb2318a0219a817430f96166d0bf59b4c0723186c",
+                  "evidence":  {
+                                   "candidate_sha":  "5cec65a75da9f6b7f6d9b54eb2318a0219a817430f96166d0bf59b4c0723186c",
+                                   "claim_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+                                   "claim_correspondence":  "UNVERIFIED",
+                                   "rust":  "not_run_execution_disabled",
+                                   "rust_tests":  0,
+                                   "lean":  "not_run_execution_disabled",
+                                   "lean_axioms_ok":  false,
+                                   "selected_lean_declarations":  [
+                                                                      "HC3.wpath2_nonempty_iff_eq",
+                                                                      "HC3.isoOfBit_false",
+                                                                      "HC3.isoOfBit_xor",
+                                                                      "HC3.isoOfBit_inv",
+                                                                      "HC3.bitOfIso_isoOfBit",
+                                                                      "HC3.isoOfBit_injective",
+                                                                      "HC3.every_wpath_xorPres_eq_isoOfBit",
+                                                                      "HC3.family_rep",
+                                                                      "HC3.pentagon2_iff",
+                                                                      "HC3.pentagonXor_isoAssociator_iff",
+                                                                      "HC3.triangleXor_isoAssociator_iff",
+                                                                      "HC3.xyzAssociator_pentagon_and_triangle",
+                                                                      "HC3.rebracket_iso",
+                                                                      "HC3.strictifiable_iff_coboundary",
+                                                                      "HC3.monoidalParityReadout_rebracket_eq",
+                                                                      "HC3.strict_readout",
+                                                                      "HC3.xyz_readout",
+                                                                      "HC3.xyzAssociator_not_strictifiable",
+                                                                      "HC3.strictification_must_change_readout",
+                                                                      "HC3.triangle_census"
+                                                                  ],
+                                   "processes":  [
+
+                                                 ],
+                                   "log":  "",
+                                   "rust_sha":  "30ec6e8a7047cda38ac50b688079fe41859559c6a113fd7157738b41bb6177b7",
+                                   "lean_sha":  "d00e53d077ac613a5c861e1c25f8bbafde62c21eadbb8d67bc7c880139c9e47f",
+                                   "lean_audit_sha":  "b147f377706982f9e9545701e073bdba6692ad2e8fa05d79516d601a4cc361b1"
+                               },
+                  "record":  {
+                                 "verdict":  "REFUTED",
+                                 "claim_version":  "v1",
+                                 "narrowing":  null,
+                                 "scope":  "Frozen HC3 together with its census, on all Bool^3 -\u003e WPath xorPres xorPres families with xor grading, identity unitors, and all Bool^2 -\u003e WPath xorPres xorPres comparisons.",
+                                 "counterexample":  "Part 1 gives exactly two self-paths including the identity. Restricting a triangle family to y=true bijects such families with four-bit rows, since its y=false slice must be all identities. This gives exactly 16, contradicting the required 64. The pentagon count is 8 and the joint count is 2.",
+                                 "lean_theorems":  [
+                                                       "HC3.wpath2_nonempty_iff_eq",
+                                                       "HC3.isoOfBit_false",
+                                                       "HC3.isoOfBit_xor",
+                                                       "HC3.isoOfBit_inv",
+                                                       "HC3.bitOfIso_isoOfBit",
+                                                       "HC3.isoOfBit_injective",
+                                                       "HC3.every_wpath_xorPres_eq_isoOfBit",
+                                                       "HC3.family_rep",
+                                                       "HC3.pentagon2_iff",
+                                                       "HC3.pentagonXor_isoAssociator_iff",
+                                                       "HC3.triangleXor_isoAssociator_iff",
+                                                       "HC3.xyzAssociator_pentagon_and_triangle",
+                                                       "HC3.rebracket_iso",
+                                                       "HC3.strictifiable_iff_coboundary",
+                                                       "HC3.monoidalParityReadout_rebracket_eq",
+                                                       "HC3.strict_readout",
+                                                       "HC3.xyz_readout",
+                                                       "HC3.xyzAssociator_not_strictifiable",
+                                                       "HC3.strictification_must_change_readout",
+                                                       "HC3.triangle_census"
+                                                   ],
+                                 "terms":  [
+                                               "Counts are of total functions before comparison.",
+                                               "The triangle fixes the entire middle-false slice.",
+                                               "Class counts for normalized tables are intersections with ambient comparison orbits.",
+                                               "Readout is the xor of the two specified carrier actions at false."
+                                           ],
+                                 "blockers":  [
+                                                  "Revised Rust and Lean files were not executed; no elaboration or selected-declaration axiom audit is reported.",
+                                                  "The standalone Lean file reconstructs the path structures and Z2Associator formulas locally. Its correspondence to the actual repository declarations has not been machine-checked or independently audited."
+                                              ],
+                                 "statement500":  "The triangle fixes four of eight path bits, leaving 16 tables, not 64. The pentagon leaves three free bits, giving 8 tables split 4/4 by parity. Only strict and xyz satisfy both laws. Every comparison preserves parity on the ambient tables, though not every comparison preserves the triangle. The strictification obstruction survives; the frozen census does not."
+                             },
+                  "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                  "falsifier_status":  "completed_advisory",
+                  "falsifier_candidate_sha":  "5cec65a75da9f6b7f6d9b54eb2318a0219a817430f96166d0bf59b4c0723186c",
+                  "falsifier_sha":  "c036e039b0563195d066c7758ea19877bcac28b943136aa63a74058db9cf093a",
+                  "falsifier_file":  "rfinal-FX1.md",
+                  "findings":  "1. **FATAL — Frozen census contradicts HC3.1.** The claimed path parameterization gives exactly two self-paths, with `isoOfBit false` the identity. The triangle law fixes the four distinct entries with middle input `false` and leaves the other four independent. Thus exactly \\(2^4=16\\) families satisfy the triangle, not \\(64\\). This is an incompatibility between two conjuncts of `claim_v1`, not a proof gap or an inference from program output.\n\n2. **FATAL — The pentagon and joint census are also inconsistent with the displayed laws.** In bit coordinates, the candidate’s five pentagon substitutions impose \\(A=C=0,\\ D=B,\\ G=E,\\ F=B\\oplus E\\). So there are **at most 8** coherent tables, already excluding the frozen count of 16. The triangle further sets \\(B=E=0\\), leaving **at most 2** joint tables, excluding the frozen count of 4. These bounds alone suffice; neither a replay nor the sufficiency argument is needed to detect the mismatch.\n\n3. **FIXABLE — PROOF_GAP: the Lean declarations are for a local reconstruction, not the named repository objects.** In particular, `HC3.WPath` and `HC3.Z2Associator.Coherent` are locally defined. Even successful elaboration would not by itself establish correspondence with the repository’s `PresIso`-based paths and DER-206 predicates. The candidate discloses this limitation. Execution was disabled, so compilation and axiom compliance are unverified; `selected_axioms_ok=False` is not evidence that a forbidden axiom was found.\n\n4. **FIXABLE — The Rust tests are relevant, but only at the bit-table level.** They exercise the displayed predicates, reachability, and parity over the full finite encoding, with controls that distinguish the predicates. They do not check that the repository paths and operations are represented by that encoding, and no test execution was observed. There is no finite-to-universal overreach *within* the frozen Bool domain once the representation is established; the missing link is the representation itself.\n\n5. **FIXABLE — Keep ambient comparisons distinct from triangle-preserving comparisons.** The candidate explicitly counts intersections with ambient orbits and exhibits a comparison taking the strict table outside the triangle locus. That is not unlabelled narrowing. It does mean that the readout result should not be taken as a proof that every two-table comparison is a unit-compatible monoidal equivalence. The obstruction is for the declared comparison class, not for an unspecified broader notion of strictification.\n\nThis assessment is advisory: the census contradictions are separate from the unverified formal deliverables and do not disprove the readout obstruction."
+              },
+    "stop":  "ROUND_LIMIT"
+}
