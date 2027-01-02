@@ -20,76 +20,76 @@ num-traits = "0.2"
 
 [[test]]
 name = "bounded_counter"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/bounded_counter.rs"
+path = "tests/bounded_counter.rs"
 
 [[test]]
 name = "context_reflection"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/context_reflection.rs"
+path = "tests/context_reflection.rs"
 
 [[test]]
 name = "finite_continuation"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_continuation.rs"
+path = "tests/finite_continuation.rs"
 
 [[test]]
 name = "finite_fd_decomposition"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_fd_decomposition.rs"
+path = "tests/finite_fd_decomposition.rs"
 
 [[test]]
 name = "finite_functional_classification"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_functional_classification.rs"
+path = "tests/finite_functional_classification.rs"
 
 [[test]]
 name = "finite_history_context"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_history_context.rs"
+path = "tests/finite_history_context.rs"
 
 [[test]]
 name = "finite_independence"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_independence.rs"
+path = "tests/finite_independence.rs"
 
 [[test]]
 name = "finite_joint_carrier"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_joint_carrier.rs"
+path = "tests/finite_joint_carrier.rs"
 
 [[test]]
 name = "finite_joint_dynamics"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_joint_dynamics.rs"
+path = "tests/finite_joint_dynamics.rs"
 
 [[test]]
 name = "finite_nerve"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_nerve.rs"
+path = "tests/finite_nerve.rs"
 
 [[test]]
 name = "finite_path"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_path.rs"
+path = "tests/finite_path.rs"
 
 [[test]]
 name = "finite_preorder"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_preorder.rs"
+path = "tests/finite_preorder.rs"
 
 [[test]]
 name = "finite_question_family"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_question_family.rs"
+path = "tests/finite_question_family.rs"
 
 [[test]]
 name = "finite_report_query"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_report_query.rs"
+path = "tests/finite_report_query.rs"
 
 [[test]]
 name = "finite_report_repair"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_report_repair.rs"
+path = "tests/finite_report_repair.rs"
 
 [[test]]
 name = "finite_section_separation"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_section_separation.rs"
+path = "tests/finite_section_separation.rs"
 
 [[test]]
 name = "finite_self_reference"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_self_reference.rs"
+path = "tests/finite_self_reference.rs"
 
 [[test]]
 name = "finite_simulation"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_simulation.rs"
+path = "tests/finite_simulation.rs"
 
 [[test]]
 name = "finite_trace"
-path = "../../../../omega_engine/crates_rs/tests/omega_category_theory/finite_trace.rs"
+path = "tests/finite_trace.rs"

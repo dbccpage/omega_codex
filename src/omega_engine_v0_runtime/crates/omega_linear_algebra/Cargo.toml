@@ -27,68 +27,68 @@ serde_json = "1"
 
 [[test]]
 name = "adr001_exact_row_reduction_generic"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/adr001_exact_row_reduction_generic.rs"
+path = "tests/adr001_exact_row_reduction_generic.rs"
 
 [[test]]
 name = "basic_matrix_serialization"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/basic_matrix_serialization.rs"
+path = "tests/basic_matrix_serialization.rs"
 
 [[test]]
 name = "contract_cases_basic_matrix"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/contract_cases_basic_matrix.rs"
+path = "tests/contract_cases_basic_matrix.rs"
 
 [[test]]
 name = "decorated_pair_orbits"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/decorated_pair_orbits.rs"
+path = "tests/decorated_pair_orbits.rs"
 
 [[test]]
 name = "exact_field_cross_validation"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/exact_field_cross_validation.rs"
+path = "tests/exact_field_cross_validation.rs"
 
 [[test]]
 name = "exact_ldlt"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/exact_ldlt.rs"
+path = "tests/exact_ldlt.rs"
 
 [[test]]
 name = "exact_pfaffian"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/exact_pfaffian.rs"
+path = "tests/exact_pfaffian.rs"
 
 [[test]]
 name = "finite_cochain_map"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/finite_cochain_map.rs"
+path = "tests/finite_cochain_map.rs"
 
 [[test]]
 name = "gauge_pair_table"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/gauge_pair_table.rs"
+path = "tests/gauge_pair_table.rs"
 
 [[test]]
 name = "gauge_pair_transport"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/gauge_pair_transport.rs"
+path = "tests/gauge_pair_transport.rs"
 
 [[test]]
 name = "linear_observer_presentation"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/linear_observer_presentation.rs"
+path = "tests/linear_observer_presentation.rs"
 
 [[test]]
 name = "pair_table_canonical"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/pair_table_canonical.rs"
+path = "tests/pair_table_canonical.rs"
 
 [[test]]
 name = "pair_table_transport"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/pair_table_transport.rs"
+path = "tests/pair_table_transport.rs"
 
 [[test]]
 name = "principal_minors_boundary"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/principal_minors_boundary.rs"
+path = "tests/principal_minors_boundary.rs"
 
 [[test]]
 name = "qm_complex_regression"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/qm_complex_regression.rs"
+path = "tests/qm_complex_regression.rs"
 
 [[test]]
 name = "row_constraint_implication"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/row_constraint_implication.rs"
+path = "tests/row_constraint_implication.rs"
 
 [[test]]
 name = "second_order_jet"
-path = "../../../../omega_engine/crates_rs/tests/omega_linear_algebra/second_order_jet.rs"
+path = "tests/second_order_jet.rs"

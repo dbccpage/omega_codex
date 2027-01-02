@@ -23,74 +23,74 @@ nalgebra = "0.33"
 sha2 = "0.10"
 
 [dev-dependencies]
-omega_contracts = { path = "../../../../omega_engine/crates_rs/omega_contracts" }
+omega_contracts = { path = "../omega_contracts" }
 
 # Shared integration-test targets. Sources and fixtures live in `../tests/omega_homology`.
 
 [[test]]
 name = "cell_grammar_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/cell_grammar_tests.rs"
+path = "tests/cell_grammar_tests.rs"
 
 [[test]]
 name = "cycle_basis"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/cycle_basis.rs"
+path = "tests/cycle_basis.rs"
 
 [[test]]
 name = "declared_incidence"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/declared_incidence.rs"
+path = "tests/declared_incidence.rs"
 
 [[test]]
 name = "f2_cohomology_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/f2_cohomology_tests.rs"
+path = "tests/f2_cohomology_tests.rs"
 
 [[test]]
 name = "finite_poset_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/finite_poset_tests.rs"
+path = "tests/finite_poset_tests.rs"
 
 [[test]]
 name = "finite_rational_homology"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/finite_rational_homology.rs"
+path = "tests/finite_rational_homology.rs"
 
 [[test]]
 name = "gf2_cross_crate_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/gf2_cross_crate_tests.rs"
+path = "tests/gf2_cross_crate_tests.rs"
 
 [[test]]
 name = "golden_carrier_manifest_v2"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/golden_carrier_manifest_v2.rs"
+path = "tests/golden_carrier_manifest_v2.rs"
 
 [[test]]
 name = "homology_grammar_unit"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/homology_grammar_unit.rs"
+path = "tests/homology_grammar_unit.rs"
 
 [[test]]
 name = "homological_perturbation"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/homological_perturbation.rs"
+path = "tests/homological_perturbation.rs"
 
 [[test]]
 name = "integral_chain_equivalence"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/integral_chain_equivalence.rs"
+path = "tests/integral_chain_equivalence.rs"
 
 [[test]]
 name = "minimum_sweep_contraction"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/minimum_sweep_contraction.rs"
+path = "tests/minimum_sweep_contraction.rs"
 
 [[test]]
 name = "observed_incidence"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/observed_incidence.rs"
+path = "tests/observed_incidence.rs"
 
 [[test]]
 name = "permutohedral_contraction"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/permutohedral_contraction.rs"
+path = "tests/permutohedral_contraction.rs"
 
 [[test]]
 name = "restriction_dga"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/restriction_dga.rs"
+path = "tests/restriction_dga.rs"
 
 [[test]]
 name = "tree_cochain_goldens"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/tree_cochain_goldens.rs"
+path = "tests/tree_cochain_goldens.rs"
 
 [[test]]
 name = "square_lattice_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_homology/square_lattice_tests.rs"
+path = "tests/square_lattice_tests.rs"

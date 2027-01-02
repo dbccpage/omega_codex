@@ -9,7 +9,7 @@ license.workspace = true
 
 [dependencies]
 num-traits = "0.2"
-omega_policy = { path = "../../../../omega_engine/crates_rs/omega_policy" }
+omega_policy = { path = "../omega_policy" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 serde = { version = "1.0", features = ["derive"] }
@@ -18,7 +18,7 @@ sha2 = "0.10"
 thiserror = "2"
 uuid = { version = "1", features = ["v4"] }
 omega_functional = { path = "../omega_functional" }
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 
 [features]
@@ -29,36 +29,36 @@ linalg = []
 
 [[test]]
 name = "context_outcome"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/context_outcome.rs"
+path = "tests/context_outcome.rs"
 
 [[test]]
 name = "authority_run_composition"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/authority_run_composition.rs"
+path = "tests/authority_run_composition.rs"
 
 [[test]]
 name = "python_alnum_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/python_alnum_parity.rs"
+path = "tests/python_alnum_parity.rs"
 
 [[test]]
 name = "python_case_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/python_case_parity.rs"
+path = "tests/python_case_parity.rs"
 
 [[test]]
 name = "python_repr_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/python_repr_parity.rs"
+path = "tests/python_repr_parity.rs"
 
 [[test]]
 name = "python_unicode_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/python_unicode_parity.rs"
+path = "tests/python_unicode_parity.rs"
 
 [[test]]
 name = "refinement_tower_receipts"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/refinement_tower_receipts.rs"
+path = "tests/refinement_tower_receipts.rs"
 
 [[test]]
 name = "labeled"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/labeled.rs"
+path = "tests/labeled.rs"
 
 [[test]]
 name = "verdict_encoding"
-path = "../../../../omega_engine/crates_rs/tests/omega_types/verdict_encoding.rs"
+path = "tests/verdict_encoding.rs"
