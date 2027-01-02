@@ -301,11 +301,14 @@ claims:
     evidence:
       - kind: written_proof
         pointer: "paper.md#the-two-coefficients-in-several-dimensions"
-        scope: "Top-degree homogeneous part plus ball integration; key integral identity stated in the paper."
+        scope: "Two proofs: (i) top-degree homogeneous part plus ball integration, key integral identity stated in the paper; (ii) the Laplacian recurrence closed form at k = N-3 with descent."
       - kind: exact_computation
         pointer: "code/verify_multidim_obstruction.py"
-        scope: "Ball-integration identity checked on quartic instances in d=2."
-    limit: "Conditional on CAW-17. The general analytic proof is written, not mechanized; entire non-polynomial rigidity in d>=3 is not claimed (see CAW-22C). The ball-integration certificate is restricted-class: homogeneous biharmonic top-degree part, Q = Delta P, boundary identities on B_1; not a generic positivity claim."
+        scope: "Ball-integration identity checked on quartic instances in d=2 (group 8); recurrence in d=1..4 on random biharmonic polynomials of degree <= 6 plus the rigidity step (group 10)."
+      - kind: lean_proof
+        pointer: "lean4/MultidimRigidity.lean"
+        scope: "polynomial_rigidity: monomial-list form under formal coefficient hypotheses (formal Delta^2 and obstruction combination coefficientwise zero, degree bound); Lean 4.35.0 core, axioms within {propext, Classical.choice, Quot.sound}, no sorryAx."
+    limit: "Conditional on CAW-17. The bridge from the analytic hypotheses to the formal coefficient hypotheses is the polynomial identity theorem, written and not mechanized; the Lean model is bivariate (d=2 lists) while the written recurrence argument is dimension-uniform; entire non-polynomial rigidity in d>=3 is not claimed (see CAW-22C). The ball-integration certificate is restricted-class: homogeneous biharmonic top-degree part, Q = Delta P, boundary identities on B_1; not a generic positivity claim."
   - claim_id: CAW-21
     statement: "Harmonic rigidity in arbitrary dimension: Delta V = 0 and O4 = 0 on a connected open set imply D3V = 0."
     terms: "V in C^4(U), U connected open in R^d, Delta V identically zero."
@@ -322,21 +325,27 @@ claims:
       - kind: recorded_lean
         pointer: "lean4/MultidimObstruction.lean"
         scope: "Reduction instances on the two harmonic test potentials."
-    limit: "Conditional on CAW-17. Restricted to the harmonic class; says nothing about general biharmonic potentials. Closure depth: nu(d,U,harmonic;O) = 2 for d>=2, but nu(1,U,harmonic;O) = 1 since V'' = 0 already forces V affine in dimension 1."
+      - kind: lean_proof
+        pointer: "lean4/MultidimRigidity.lean"
+        scope: "harmonic_rigidity: polynomial case under formal coefficient hypotheses (formal Delta and obstruction combination coefficientwise zero); same axiom envelope, no sorryAx."
+    limit: "Conditional on CAW-17. Restricted to the harmonic class; says nothing about general biharmonic potentials. Closure depth: nu(d,U,harmonic;O) = 2 for d>=2, but nu(1,U,harmonic;O) = 1 since V'' = 0 already forces V affine in dimension 1. The Lean theorem covers the polynomial case; the general C^4 statement is the written proof via CAW-17, with the same unmechanized identity-theorem bridge as CAW-20."
   - claim_id: CAW-22A
     statement: "Complete local 2D classification at depth two: exactly two non-quadratic families solve O2 = O4 = 0 identically on U properly contained in R^2."
     terms: "Local C^4 potentials on U properly contained in R^2; kernels defined by identically vanishing on the open domain U."
-    status: REPORTED
+    status: DERIVED_TWO_WRITTEN_DERIVATIONS
     paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
     depends_on: [CAW-17, CAW-19]
     evidence:
       - kind: written_derivation
         pointer: "paper.md#the-two-coefficients-in-several-dimensions"
-        scope: "Supplied derivation (Research Walk 001, Gemini): Goursat representation, M5 signature (3,2), isotropic-span bound via holomorphic polarization. NOT independently verified."
+        scope: "Supplied derivation (Research Walk 001, Gemini): Goursat representation, M5 signature (3,2), isotropic-span bound via holomorphic polarization, two local families."
+      - kind: written_derivation
+        pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+        scope: "Independent reconstruction (PR #2022 review, Derivation II): M5 isotropy and finite-parameter reduction re-derived; both families and all parameter identifications agree with the supplied derivation."
       - kind: exact_computation
         pointer: "code/verify_multidim_obstruction.py"
-        scope: "Checked pieces only: M5 congruence, Family-1 resultant 18242154, Goursat identity at a generic point for a random rational biharmonic polynomial."
-    limit: "Classification completeness remains reported, not proved; no Lean evidence. Polarization is valid only in the holomorphic Goursat setting (methods antibody A6)."
+        scope: "Checked pieces: M5 congruence, Family-1 resultant 18242154, Goursat identity at one fixed rational evaluation point (3/2, -5/3) for a random rational biharmonic polynomial; family cross-validation and G1 in Family B with A = 6, B = -sqrt(6), |B|^2 = |A|^2/6 (group 11)."
+    limit: "The classification rests on two independent written derivations, cross-checked by exact computation; it is not mechanized and no part is Lean-proved. Polarization is valid only in the holomorphic Goursat setting (methods antibody A6). The global C^4(R^2) rigidity at depth two follows from this classification by the singularity argument of paper.md section 3.3 and inherits this evidence level."
   - claim_id: CAW-22B
     statement: "Sixth-order elimination: O6 eliminates both surviving depth-two families, so K_3 = Q_2 locally in 2D (closure depth 3, reported minimal)."
     terms: "Local C^4 potentials on U properly contained in R^2."
@@ -356,3 +365,17 @@ claims:
     depends_on: [CAW-17, CAW-19]
     evidence: []
     limit: "Open. Depth two is refuted in every d>=2 by the cylindrical extension of V_G1 (CAW-19); no higher-depth result is claimed."
+  - claim_id: CAW-23
+    statement: "Polynomial-Laplacian rigidity: if Delta V is a polynomial of any degree M, Delta^2 V = 0 and O4 = 0, then V is quadratic; V itself is not assumed polynomial."
+    terms: "Delta V polynomial; both obstructions vanishing identically (O2 = 0 is Delta^2 V = 0)."
+    status: PROVED_UNDER_TERMS
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-17, CAW-20]
+    evidence:
+      - kind: written_proof
+        pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+        scope: "Recurrence closed form at k+1 > deg Delta V kills the T and W terms, leaving U_{k+3} = 0 at every large degree; then CAW-20 descent."
+      - kind: lean_proof
+        pointer: "lean4/MultidimRigidity.lean"
+        scope: "laplacian_polynomial_rigidity: monomial-list form under formal coefficient hypotheses; same axiom envelope, no sorryAx."
+    limit: "Conditional on CAW-17 via CAW-20. Same unmechanized identity-theorem bridge as CAW-20; the Lean model is bivariate."
