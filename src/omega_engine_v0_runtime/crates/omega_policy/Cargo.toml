@@ -23,7 +23,7 @@ unicode-normalization = "0.1"
 [dev-dependencies]
 serde_yaml = "0.9"
 num-bigint = "0.4"
-omega_contracts = { path = "../../../../omega_engine/crates_rs/omega_contracts" }
+omega_contracts = { path = "../omega_contracts" }
 tempfile = "3"
 
 [[bin]]

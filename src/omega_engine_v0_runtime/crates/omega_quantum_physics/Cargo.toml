@@ -8,7 +8,7 @@ license.workspace = true
 
 [dependencies]
 omega_policy = { path = "../omega_policy" }
-omega_certifiers = { path = "../../../../omega_engine/crates_rs/omega_certifiers" }
+omega_certifiers = { path = "../omega_certifiers" }
 omega_holonomy = { path = "../omega_holonomy" }
 linear_algebra = { path = "../omega_linear_algebra" }
 omega_homology = { path = "../omega_homology" }

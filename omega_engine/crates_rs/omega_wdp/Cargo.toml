@@ -10,10 +10,10 @@ description = "Witnessed Difference Programme foundational mathematics: Finite O
 [dependencies]
 omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
-omega_certifiers = { path = "../omega_certifiers" }
+omega_certifiers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_certifiers" }
 nalgebra = "0.33"
-omega_epk = { path = "../omega_local_green_global_red_lggr" }
-omega_measurement = { path = "../omega_measurement" }
+omega_epk = { path = "../../../src/omega_engine_v0_runtime/crates/omega_local_green_global_red_lggr" }
+omega_measurement = { path = "../../../src/omega_engine_v0_runtime/crates/omega_measurement" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -36,7 +36,7 @@ omega_number_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omeg
 omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
 
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
-omega_replay = { path = "../omega_replay" }
+omega_replay = { path = "../../../src/omega_engine_v0_runtime/crates/omega_replay" }
 
 [dev-dependencies]
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }

@@ -6,7 +6,7 @@ license.workspace = true
 edition = "2021"
 
 [dependencies]
-omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 # Numerical types
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
@@ -16,7 +16,7 @@ num-traits = "0.2"
 serde = { version = "1.0", features = ["derive"] }
 
 # Internal dependencies
-omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
+omega_types = { path = "../omega_types" }
 
 [dev-dependencies]
 serde_json = "1.0"
@@ -26,8 +26,8 @@ serde_json = "1.0"
 
 [[test]]
 name = "finite_response"
-path = "../tests/omega_measurement/finite_response.rs"
+path = "tests/finite_response.rs"
 
 [[test]]
 name = "raw_evidence_boundary"
-path = "../tests/omega_measurement/raw_evidence_boundary.rs"
+path = "tests/raw_evidence_boundary.rs"

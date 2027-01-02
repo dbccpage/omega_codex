@@ -31,7 +31,7 @@ thiserror = "2"
 num-bigint = "0.4"
 num-rational = "0.4"
 omega_woland = { path = "../omega_woland" }
-omega_replay = { path = "../omega_replay" }
+omega_replay = { path = "../../../src/omega_engine_v0_runtime/crates/omega_replay" }
 omega_wdp = { path = "../omega_wdp" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system" }

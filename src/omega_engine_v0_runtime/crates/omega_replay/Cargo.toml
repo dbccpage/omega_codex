@@ -8,9 +8,9 @@ authors = ["Anomalon Contributors"]
 license.workspace = true
 
 [dependencies]
-omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
-linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
-omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
+omega_functional = { path = "../omega_functional" }
+linear_algebra = { path = "../omega_linear_algebra" }
+omega_types = { path = "../omega_types" }
 blake3 = { version = "1.8", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
@@ -31,32 +31,32 @@ tempfile = "3"
 
 [[test]]
 name = "dual_trace_memory"
-path = "../tests/omega_replay/dual_trace_memory.rs"
+path = "tests/dual_trace_memory.rs"
 
 [[test]]
 name = "retention_security_test"
-path = "../tests/omega_replay/retention_security_test.rs"
+path = "tests/retention_security_test.rs"
 
 [[test]]
 name = "run_folder_v1"
-path = "../tests/omega_replay/run_folder_v1.rs"
+path = "tests/run_folder_v1.rs"
 
 [[test]]
 name = "trace_writer_roundtrip"
-path = "../tests/omega_replay/trace_writer_roundtrip.rs"
+path = "tests/trace_writer_roundtrip.rs"
 
 [[test]]
 name = "t3_exact_admission"
-path = "../tests/omega_replay/t3_exact_admission.rs"
+path = "tests/t3_exact_admission.rs"
 
 [[test]]
 name = "record_log"
-path = "../tests/omega_replay/record_log.rs"
+path = "tests/record_log.rs"
 
 [[test]]
 name = "subtree_cache"
-path = "../tests/omega_replay/subtree_cache.rs"
+path = "tests/subtree_cache.rs"
 
 [[test]]
 name = "otlp_projection"
-path = "../tests/omega_replay/otlp_projection.rs"
+path = "tests/otlp_projection.rs"

@@ -10,7 +10,7 @@ build = "build.rs"
 
 [dependencies]
 omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
-omega_contracts = { path = "../omega_contracts" }
+omega_contracts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_contracts" }
 omega_engines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_engines" }
 omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
@@ -20,7 +20,7 @@ omega_quantum_physics = { path = "../../../src/omega_engine_v0_runtime/crates/om
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
 omega_pipelines = { path = "../omega_pipelines" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
-omega_epk = { path = "../omega_local_green_global_red_lggr" }
+omega_epk = { path = "../../../src/omega_engine_v0_runtime/crates/omega_local_green_global_red_lggr" }
 linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
 omega_holonomy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_holonomy" }
@@ -29,8 +29,8 @@ omega_number_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omeg
 omega_symbol_game_runtime = { path = "../omega_symbol_game_runtime" }
 omega_task_harness = { path = "../omega_task_harness" }
 omega_prompt_civilization = { path = "../../../src/omega_engine_v0_runtime/crates/omega_prompt_civilization" }
-omega_certifiers = { path = "../omega_certifiers" }
-omega_replay = { path = "../omega_replay" }
+omega_certifiers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_certifiers" }
+omega_replay = { path = "../../../src/omega_engine_v0_runtime/crates/omega_replay" }
 omega_sandbox = { path = "../omega_sandbox" }
 omega_woland = { path = "../omega_woland" }
 omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system" }

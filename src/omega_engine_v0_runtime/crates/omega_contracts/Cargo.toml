@@ -11,7 +11,7 @@ build = "build.rs"
 
 [dependencies]
 syn = { version = "2.0.119", features = ["full"] }
-omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
+omega_types = { path = "../omega_types" }
 # NOTE (SG-LAYER-001 / PO-LAYER): omega_contracts MUST NOT depend on
 # omega_replay. Contracts are governance law; replay is verification machinery.
 # Shared trace vocabulary (TraceArtifact, VoidTrace) lives in the foundation
@@ -28,12 +28,12 @@ thiserror = "2"
 num-rational = "0.4"
 num-bigint = "0.4"
 # Finite FD kernel shared with auto_p's BCNF compiler; no omega_contracts edge, so no cycle.
-omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
+omega_category_theory = { path = "../omega_category_theory" }
 
 [build-dependencies]
-omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
+omega_category_theory = { path = "../omega_category_theory" }
 syn = { version = "2.0.119", features = ["full"] }
-omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
+omega_types = { path = "../omega_types" }
 serde = { version = "1.0", features = ["derive"] }
 serde_yaml = "0.9"
 serde_json = "1.0"
@@ -42,11 +42,11 @@ thiserror = "2"
 
 
 [dev-dependencies]
-linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
-omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
-omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
-omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
-omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
+linear_algebra = { path = "../omega_linear_algebra" }
+omega_solvers = { path = "../omega_solvers" }
+omega_policy = { path = "../omega_policy" }
+omega_kernel = { path = "../omega_kernel" }
+omega_functional = { path = "../omega_functional" }
 # Parse declared module items; comments/strings are not Rust bindings.
 # This already-locked parser is used offline, not installed as a tool.
 syn = { version = "2.0.119", features = ["full"] }
@@ -71,104 +71,104 @@ path = "src/validate_architecture.rs"
 
 [[test]]
 name = "artifact_policy"
-path = "../tests/omega_contracts/artifact_policy.rs"
+path = "tests/artifact_policy.rs"
 
 [[test]]
 name = "binding_audit"
-path = "../tests/omega_contracts/binding_audit.rs"
+path = "tests/binding_audit.rs"
 
 [[test]]
 name = "certificate_promotion_firewall"
-path = "../tests/omega_contracts/certificate_promotion_firewall.rs"
+path = "tests/certificate_promotion_firewall.rs"
 
 [[test]]
 name = "corpus_ids"
-path = "../tests/omega_contracts/corpus_ids.rs"
+path = "tests/corpus_ids.rs"
 
 [[test]]
 name = "council_canon"
-path = "../tests/omega_contracts/council_canon.rs"
+path = "tests/council_canon.rs"
 
 [[test]]
 name = "council_standard_decision_parity"
-path = "../tests/omega_contracts/council_standard_decision_parity.rs"
+path = "tests/council_standard_decision_parity.rs"
 
 [[test]]
 name = "contract_projections"
-path = "../tests/omega_contracts/contract_projections.rs"
+path = "tests/contract_projections.rs"
 
 [[test]]
 name = "ddc_file_contract_gate"
-path = "../tests/omega_contracts/ddc_file_contract_gate.rs"
+path = "tests/ddc_file_contract_gate.rs"
 
 [[test]]
 name = "ddc_v1_12_subset_of_v1_13"
-path = "../tests/omega_contracts/ddc_v1_12_subset_of_v1_13.rs"
+path = "tests/ddc_v1_12_subset_of_v1_13.rs"
 
 [[test]]
 name = "evidence_gate"
-path = "../tests/omega_contracts/evidence_gate.rs"
+path = "tests/evidence_gate.rs"
 
 [[test]]
 name = "functional_boundary"
-path = "../tests/omega_contracts/functional_boundary.rs"
+path = "tests/functional_boundary.rs"
 
 [[test]]
 name = "governance_math_corpus"
-path = "../tests/omega_contracts/governance_math_corpus.rs"
+path = "tests/governance_math_corpus.rs"
 
 [[test]]
 name = "governance_validator"
-path = "../tests/omega_contracts/governance_validator.rs"
+path = "tests/governance_validator.rs"
 
 [[test]]
 name = "invariant_atlas_schema_gate"
-path = "../tests/omega_contracts/invariant_atlas_schema_gate.rs"
+path = "tests/invariant_atlas_schema_gate.rs"
 
 [[test]]
 name = "math_contract_gate"
-path = "../tests/omega_contracts/math_contract_gate.rs"
+path = "tests/math_contract_gate.rs"
 
 [[test]]
 name = "authority_gates"
-path = "../tests/omega_contracts/authority_gates.rs"
+path = "tests/authority_gates.rs"
 
 [[test]]
 name = "rust_file_contract_gate"
-path = "../tests/omega_contracts/rust_file_contract_gate.rs"
+path = "tests/rust_file_contract_gate.rs"
 
 [[test]]
 name = "source_binding_command"
-path = "../tests/omega_contracts/source_binding_command.rs"
+path = "tests/source_binding_command.rs"
 
 [[test]]
 name = "source_bindings"
-path = "../tests/omega_contracts/source_bindings.rs"
+path = "tests/source_bindings.rs"
 
 [[test]]
 name = "v1_contract_firewalls"
-path = "../tests/omega_contracts/v1_contract_firewalls.rs"
+path = "tests/v1_contract_firewalls.rs"
 
 [[test]]
 name = "v1_core_layers"
-path = "../tests/omega_contracts/v1_core_layers.rs"
+path = "tests/v1_core_layers.rs"
 
 [[test]]
 name = "v1_corpus_gate"
-path = "../tests/omega_contracts/v1_corpus_gate.rs"
+path = "tests/v1_corpus_gate.rs"
 
 [[test]]
 name = "v1_fixtures"
-path = "../tests/omega_contracts/v1_fixtures.rs"
+path = "tests/v1_fixtures.rs"
 
 [[test]]
 name = "v1_image_descriptor_conformance"
-path = "../tests/omega_contracts/v1_image_descriptor_conformance.rs"
+path = "tests/v1_image_descriptor_conformance.rs"
 
 [[test]]
 name = "v1_math_recent"
-path = "../tests/omega_contracts/v1_math_recent.rs"
+path = "tests/v1_math_recent.rs"
 
 [[test]]
 name = "v1_rust_binding_conformance"
-path = "../tests/omega_contracts/v1_rust_binding_conformance.rs"
+path = "tests/v1_rust_binding_conformance.rs"

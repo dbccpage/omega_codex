@@ -2,18 +2,13 @@
 resolver = "2"
 members = [
     "constants",
-    "omega_certifiers",
-    "omega_contracts",
     "omega_epistemic_immune_system",
-    "omega_local_green_global_red_lggr",
     "omega_id_run",
     "omega_intelligence",
     "omega_language_census",
     "omega_task_harness",
     "omega_lifts",
-    "omega_measurement",
     "omega_pipelines",
-    "omega_replay",
     "omega_mcp_client",
     "omega_context_verify",
     "omega_state",

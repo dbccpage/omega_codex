@@ -21,7 +21,7 @@ omega_number_theory = { path = "../omega_number_theory" }
 omega_homotopy_type_theory = { path = "../omega_homotopy_type_theory" }
 # hodge_global_evaluator implements omega_epk::v2::GlobalEvaluatorReplay in the lib
 # target. omega_epk must never depend on omega_solvers (that WOULD cycle).
-omega_epk = { path = "../../../../omega_engine/crates_rs/omega_local_green_global_red_lggr" }
+omega_epk = { path = "../omega_local_green_global_red_lggr" }
 nalgebra = "0.33"
 num-bigint = "0.4"
 num-rational = "0.4"
@@ -38,7 +38,7 @@ rand_distr = "=0.6.0"
 hex = "0.4"
 
 [dev-dependencies]
-omega_replay = { path = "../../../../omega_engine/crates_rs/omega_replay" }
+omega_replay = { path = "../omega_replay" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 

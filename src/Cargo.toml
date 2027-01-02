@@ -8,6 +8,11 @@ members = [
     "omega_engine_v0_runtime/crates/omega_operads",
     "omega_engine_v0_runtime/crates/pfp_operads",
     "omega_engine_v0_runtime/crates/omega_types",
+    "omega_engine_v0_runtime/crates/omega_measurement",
+    "omega_engine_v0_runtime/crates/omega_local_green_global_red_lggr",
+    "omega_engine_v0_runtime/crates/omega_replay",
+    "omega_engine_v0_runtime/crates/omega_certifiers",
+    "omega_engine_v0_runtime/crates/omega_contracts",
     "omega_engine_v0_runtime/crates/omega_policy",
     "omega_engine_v0_runtime/crates/omega_kernel",
 ]

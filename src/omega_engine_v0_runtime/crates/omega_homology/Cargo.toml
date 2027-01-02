@@ -23,7 +23,7 @@ nalgebra = "0.33"
 sha2 = "0.10"
 
 [dev-dependencies]
-omega_contracts = { path = "../../../../omega_engine/crates_rs/omega_contracts" }
+omega_contracts = { path = "../omega_contracts" }
 
 # Shared integration-test targets. Sources and fixtures live in `../tests/omega_homology`.
 

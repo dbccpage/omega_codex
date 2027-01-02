@@ -10,10 +10,10 @@ license.workspace = true
 # Not on omega_symbol_game: the implementation is run as the binary a record
 # names, never linked.
 [dependencies]
-omega_contracts = { path = "../omega_contracts" }
+omega_contracts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_contracts" }
 omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system" }
 omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
-omega_replay = { path = "../omega_replay" }
+omega_replay = { path = "../../../src/omega_engine_v0_runtime/crates/omega_replay" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_wdp = { path = "../omega_wdp" }
 ed25519-dalek = "=3.0.0"

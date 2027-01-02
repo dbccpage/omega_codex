@@ -14,10 +14,10 @@ linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_lin
 omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_engines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_engines" }
-omega_contracts = { path = "../omega_contracts" }
+omega_contracts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_contracts" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_lifts = { path = "../omega_lifts" }
-omega_certifiers = { path = "../omega_certifiers" }
+omega_certifiers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_certifiers" }
 num-bigint = "0.4"
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"

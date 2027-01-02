@@ -6,14 +6,14 @@ license.workspace = true
 edition = "2021"
 
 [dependencies]
-omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
-omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
+omega_kernel = { path = "../omega_kernel" }
+omega_policy = { path = "../omega_policy" }
 serde = { version = "1.0", features = ["derive"] }
 thiserror = "2"
 nalgebra = "0.33"
 omega_contracts = { path = "../omega_contracts" }
-omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
-omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
+omega_functional = { path = "../omega_functional" }
+omega_types = { path = "../omega_types" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -28,16 +28,16 @@ syn = { version = "2", features = ["full", "visit"] }
 
 [[test]]
 name = "negative_tests"
-path = "../tests/omega_certifiers/negative_tests.rs"
+path = "tests/negative_tests.rs"
 
 [[test]]
 name = "paper_claim_traceability"
-path = "../tests/omega_certifiers/paper_claim_traceability.rs"
+path = "tests/paper_claim_traceability.rs"
 
 [[test]]
 name = "phi1_conformance"
-path = "../tests/omega_certifiers/phi1_conformance.rs"
+path = "tests/phi1_conformance.rs"
 
 [[test]]
 name = "phi1_form_lean_parity"
-path = "../tests/omega_certifiers/phi1_form_lean_parity.rs"
+path = "tests/phi1_form_lean_parity.rs"
