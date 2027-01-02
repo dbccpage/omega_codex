@@ -1,183 +1,120 @@
-# ANA-003-WOLAND: Woland Retinue — The Finished W-RUN Record
+# ANA-003-WOLAND: Woland and the Retinue Inside Omega Engine V0
 
 - **Level ID:** `ANA-003` (integrated from `ANA-998-WOLAND-RETINUE`; historical claim IDs `ANA998-*` preserved)
-- **Status:** `W-RUN` is not a committed-source certificate. The next `wave_id` stays closed. For the broader Project Anomalon status and engine census, see [`paper_foundation.md`](paper_foundation.md) and [`integration_plan.md`](integration_plan.md).
-- **Reading order:** This paper follows the Moscow distillation runner. Reading order is not a proof dependency.
-- **Canonical owner:** [`fm/lean/OmegaEngine/Moscow/Woland`](../../fm/lean/OmegaEngine/Moscow/Woland/README.md). This paper explains. It does not own a second engine.
-- **Shipped runner (historical paths):** `experiments/anomalon/omega_engine_moscow/analyze_routine/matryoshka_distill.py` at `RUNNER_VERSION = "v1.3"`, and `experiments/anomalon/omega_engine_moscow/analyze_routine/woland_live_suite.py` (no longer present at those paths in the current tree).
-- **Schedule (historical paths):** `experiments/anomalon/omega_engine_moscow/analyze_routine/WOLAND_RETINUE_DONE.md`; invariants in `experiments/anomalon/omega_engine_moscow/analyze_routine/MATRYOSHKA_PLAN.md` (historical paths, no longer present at those paths in the current tree).
-- **AuthorityEffect:** None.
-
-The executable check is [`code/check_retinue_run.py`](code/check_retinue_run.py). It calls the shipped functions. The Lean file [`RetinueRun.lean`](../../fm/lean/OmegaEngine/Moscow/Woland/RetinueRun.lean) records the same decisions on strings.
+- **Status:** Active research program specification and historical closure record. `W-RUN` stays closed (`w_run_certificate = false`; no archive moves or live waves authorized by offline tests).
+- **Consolidated Docs:** [`docs/001_retinue.md`](docs/001_retinue.md) (Retinue & cognitive roles), [`docs/002_operating_calculus.md`](docs/002_operating_calculus.md) (Obstruction geometry, duals, operads, EIS, SG0 lessons), [`docs/003_research_and_implementation_backlog.md`](docs/003_research_and_implementation_backlog.md) (Omega Engine V0 P0–P3 backlog), [`docs/004_source_consolidation_ledger.json`](docs/004_source_consolidation_ledger.json) (92-file source disposition ledger).
+- **Canonical Code Owners:** [`src/omega_engine_v0`](../../src/omega_engine_v0/src/lib.rs), [`src/omega_engine_v0_runtime`](../../src/omega_engine_v0_runtime/src/main.rs), [`omega_engine/crates_rs/omega_woland`](../../omega_engine/crates_rs/omega_woland), [`fm/lean/OmegaEngine/Moscow/Woland`](../../fm/lean/OmegaEngine/Moscow/Woland/README.md).
+- **AuthorityEffect:** `None` (`certified_implies_authorized: false`).
 
 ---
 
-## 1. What W-RUN built
+## 1. Woland's Purpose
 
-`W-RUN` exercises the distillation runner offline. The ledger records `required_tests_complete = true` and `offline_scope_complete = true` because the registered offline commands passed. That record is not a committed-source W-RUN certificate. The allowed-archive cell for `W-RUN` is `none`. Live mode and archive moves stay unauthorized. Those permissions are not part of offline completion.
+Woland is the epistemic coordination, adversarial opposition, and obstruction-guided repair architecture for Omega Engine V0. Rather than treating model generation as a single monolithic prompt or an unchecked vote across identical personas, Woland organizes specialized reasoning, verification, custody, and termination roles around explicit `Terms`: what observers agree can be distinguished, checked, and handed across boundaries.
 
-The Rust receipt at `src/omega_engine/woland/receipts/w-run-closure.json` records the clean checkout and keeps `w_run_certificate` false. That record is not a committed-source W-RUN certificate. `T-W-RUN-023` stays `blocked` because live mode is not run. `--mode live` returns 2 and does not call a provider. Held-out `woland/002_first_consolidation.md` and `woland/003_kwik_kwio_and_matryoshka_design.md` are not Wave 0 extraction inputs when they are presented. A path that is not presented stays not encountered.
+This consolidated paper replaces the fragmented historical notes previously scattered across `experiments/omega_engine/woland/` and `omega_engine_woland/documentation/`. Historical software scaffolds are retired; what remains are the surviving mathematical ideas, operational fences, finite test witnesses (`RN-011`–`RN-022`), and a prioritized handoff into `src/omega_engine_v0`. Nothing in this paper opens a second engine or grants verification verdicts any operational authority (`AuthorityEffect: None`).
 
-```text
-archiveAdmitted completeness stopAfter :=
-  completeness = "FULL" ∧ stopAfter = "l4"
+## 2. Relationship to the Two Rules and Projection Obstruction
 
-liveModeAuthorized mode :=
-  mode = "offline"
-```
+Project Anomalon's core problem asks how a system learns from failure which distinctions a demand forces versus which artifacts its own representation imposed ([`paper_foundation.md`](paper_foundation.md), [`ANA-012-LGGR`](../ANA-012-LGGR/paper.md), [`ANA-013-CODA`](../ANA-013-CODA/paper.md)):
 
-A trailing space on either archive field is a refusal before the authorization message. Exact `FULL` and `l4` still does not authorize a move: the refusal contains `Complete is not Authorized`. A non-empty fallback, including a single space, is a refusal under the same rule as Lean `fallback != ""`. The comparison does not strip the string. An empty `FUGU_BASE_URL` raises `fugu-ultra-v2.0: FUGU_BASE_URL is not set in .env` before a socket. An offline mock bout records HTTP calls as 0.
+- **Two Rules & LGGR (Local Green, Global Red):** Local checks often pass (`local green`) while pairwise overlaps or global invariants contradict (`global red`), as demonstrated finitely by the 4-vertex star counterexample (`RN-018`).
+- **Projection Obstruction (`RN-011`–`RN-013`):** Re-refining data on an already coarsened carrier cannot recover distinctions erased by a projection (`forget` vs `refine_by_retained` vs `lift`). Recovering missing distinctions requires an explicit representation enlargement (`lift`) supplied from declared `Terms`.
+- **Two Structural Invariants (`ACCOUNT.md`):**
+  1. Never conflate `Phi` (cochain/repair defect), `floor` (dual lower bound), `residual` (`Gamma_2`), `epsilon` (declared tolerance), and `C` (resource cost).
+  2. *"Woland cannot remove `Phi`"*—compaction, routing, or narrative summarization must never mask an undischarged defect or unresolved obligation (`RN-015`).
 
-## 2. Family split
+## 3. The Retinue and Cognitive Diversity
 
-Python `model_family` is the stripped, lowercased prefix before the first `/`. On the recorded free-model list, `meta/muse-ember-1.1:free` and `nvidia/nemotron-3.5-super-vl:free` differ. A pool whose ids are `meta/muse-ember-1.1:free` and `meta/other` has no other family.
+Woland is not solely an adversarial reviewer, and a Retinue specification is **never** a prescription for 22 mandatory sequential LLM calls. Each of the 22 canonical employees (`omega_engine_woland/the_master_and_margarita/wolands_retinue.yaml`, `src/omega_engine_v0/src/domain/retinue.rs`) plus the 3 target antipatterns (`Berlioz`, `Nikanor Bosoy`, `Aloisy Mogarych`) represents a distinct cognitive capability invoked only when demanded (`001_retinue.md` §3). Crucially:
 
-Lean `modelFamily` classifies those recorded ids, and `meta/other`, by whole-string equality. It returns `""` for every other id. It does not decode a general UTF-8 prefix. The general split stays in the shipped Python function.
+- **Demand criticism** (`Hella`, intake geometry, `no_llm`) precedes generation (`entryway.rs`).
+- **Candidate construction** (`Begemot`, `E_surprise`, "wild first, precision later") is kept separate from **structural opposition** (`Koroviev`, `E_nocebo`, LGGR defects).
+- **Evidence custody** (`Levy Matvei`, `Aphranius`, `Bengalsky`) audits bytes, async job reality, and rhetorical hype separately from candidate plausibility.
+- **Whole-representation criticism** (`Polina`, `E_polina_gauge_breaker`) punctures circular frames and refinement basins rather than nibbling at local typos.
+- **Duality & honest disagreement** (`Margarita`) refuses to wash out incompatible witnesses (`Gamma_2 > 0`).
+- **Relevance & termination** (`Woland`, `Jeremy`, `Azazello`, `Abadonna`) keep work bounded and anchored to the actual task.
 
-## 3. Kernels on disk that W-RUN does not run
+Model configurations (`ModelAssignment` with `primary` and optional explicit `alternative`) are strictly decoupled from employee identity; every V0 turn logs the actual answering `provider`, `slug`, and `endpoint`. Human boundaries—care, compassion, cooperation, forgiveness, independent judgment (`Yeshua`, `Liudmila`, `Jeremy`)—stay outside numerical utility maximization, and legacy persuasion/manipulation fragments remain quarantined as defensive recognition fences only.
 
-These modules are imported by the Aleph aggregate. Their theorems are not `W-RUN` results.
+## 4. Nonlinear Teamwork and Coalition Selection
 
-| Module | What it states | What it does not state |
-| --- | --- | --- |
-| `AdditiveRepair.lean` | Integer replacement changes the aggregate by `fresh - old` when `old` occurs. | A rounded floating-point repair. |
-| `ProjectionCertificate.lean` | A supplied certificate implies the idempotent, image, and class laws it already stores. | Existence of a projection, a basis, a norm, or a canonical map. `certificateCorrect_is_not_existence_claim` restates its hypothesis. |
-| `DirectedSystem.lean` | A finite directed index with compatible report and demand maps can carry an obstruction section. | That such a section exists for a Moscow archive. |
-| `GradedFactorization.lean` | One depth-indexed obstruction blocks a factor through that report. | An iterated `Joint` across changing codomains. |
+Sequential chain-of-thought propagation induces reviewer herding. Historical investigations (`shared_teamwork.md`, `seat_cover_correspondence.md`, `retinue_schedules.yaml`) establish four nonlinear orchestration mechanisms (`001_retinue.md` §4, `002_operating_calculus.md` §2.2):
 
-## 4. What this paper does not claim
+1. **Selective Activation & Schedules:** Default execution uses compact subsets (`FORGE_ORDER = ["hella", "begemot", "koroviev", "woland"]` -> `the_master`; or `core`: `Hella`, `Azazello`, `Jeremy`, `Koroviev`, `Woland`, `Bezdomny`), activating extra reviewers only `on_findings` or until `quorum3_blind` clean checks.
+2. **Blind Review & Targeted Repair:** Under `all_once_blind` and `quorum3_blind`, reviewers inspect the intake and candidate without reading sibling critiques; after repair, `repair_cohort: always_and_finders` re-runs only always-on seats and those seats that raised findings.
+3. **Seat-Cover Correspondence (`WSC-01`–`WSC-18`):** Local seat verdicts glue globally iff overlap gauge differences form an exact coboundary (`gauge_glues_iff_overlap_coboundary`). Because acyclic covers still harbor global incompatibilities (`RN-018`), smallest-cover selection cannot rely on pairwise checks alone without holonomy auditing.
+4. **Team <-> Operad Compression & Decompression:** Stable verified coalitions may compress into reusable `TypedWolandOperad` workflows (`checked_ddc_reuse.py`), while any unexpected obstruction or `CHECKED_OCCURRENCE_REJECTED` event triggers decompression back into a diagnostic coalition.
 
-- It does not claim that `W-000` or any later wave passed.
-- It does not claim that `_archive/live_remainder_20261213` is a distillation. That custody record says `NOT_A_DISTILLATION`.
-- It does not claim that `woland_v013` implements every historical behavior.
-- It does not authorize an archive move. `wRunAllowedArchive` is the empty list.
-- It does not assign a version after v013.
+## 5. Mathematical Obstruction Diagnosis and Dual Family Elimination
 
-The near miss is the string `FULL ` beside the string `FULL`, with stop `l4` in both cases. The first is refused. The second is admitted. That comparison is equality of strings. It is not a theorem about the files inside an archive.
+In `src/omega_engine_v0`, Forge repairs currently execute over `GF(2)` constraint systems (`experiments.rs`). Historical Woland work (`merged_final.md` Wave 0/1) paired with sibling runtime crates (`src/omega_engine_v0_runtime/crates/{omega_solvers,omega_functional}`) defines the richer exact rational machinery (`002_operating_calculus.md` §1):
+
+- **Trichotomy:** Classify candidates under exact rational arithmetic into `Exact` (`Phi_1 = 0, Gamma_2 = 0`), `ClosedResidual` (`Phi_1 > 0, Gamma_2 = 0`, basis insufficient), or `ActiveClosureFailure` (`Gamma_2 > 0`, conflicting witnesses blocking `Terminalize`).
+- **Dual Certificate Family Elimination (`PFP-06-MARGARITA`):** A feasible dual cocycle (`d_0^* y = 0, |y_e| <= w_e`) with `b^T y > 0` establishes `Phi_1 >= b^T y > 0` for the *entire candidate family* sharing `(d_0, w, b)`, refuting infinitely many parameter tweaks in one exact check without LLM enumeration (`solver_cohomology_simplicial_l1`, `solver_lp_phi1_quotient`).
+- **Hodge Decomposition & Distribution Bounds:** `cert_hodge_decomp` separates locally exact gradients from harmonic obstructions, while `cert_phi1_distribution` bounds `Phi_1` against `chi`/cochain distributions.
+
+Wiring `omega_solvers` into `src/omega_engine_v0/src/app/forge.rs` is priority `P0-1` / `P0-2` (`003_research_and_implementation_backlog.md`).
+
+## 6. Operads, Checked Occurrences, and the Epistemic Immune System
+
+- **Operads (`formal_operad_contract.md`, `MOSCOW_OPERADS_DETERMINATION.md`):** An operation qualifies as an operad only with typed input/output sorts, preconditions, deterministic transformation, and verification obligations (`TypedWolandOperad`). `InvocationSnapshot` freezes pre-call JSON operands and SHA-256 digests; `NativeGateOccurrenceChecker` rejects byte drift or declared gate failures (`02 Koroviev`, `06 Margarita`, `10 Annushka`, `14 Natasha`, expanded in `native_model_correspondence.md`) with `CHECKED_OCCURRENCE_REJECTED` and a v4 `NullTree`. Note that `src/omega_engine_v0` itself does not yet own a generic coloured-operad algebra.
+- **Prompt Geometry & Empirics:** `PromptGeometryV2` (`ordered-sha256-density-v1`) cleanly partitions `Measured`, `Heuristic`, and `Unmeasured` diagnostics. Empirical gates (`EMP001`–`EMP003`, using optional `Egglog 14.0.0`) enforce syntactic preservation and guard against symbolic-packing traps such as the `14.30x` `COPP-v2-COMPACT` regression.
+- **Epistemic Immune System (`domain/antibody.rs`, `Woland v001`):** Rejections require concrete falsifying evidence, scope bounds, and two-step screening (fast structural triage before semantic/oracle confirmation). Deterministic five-rule admission and `Rule-of-N` recurrence govern `AntibodyLedger`, while autonomous loops are blocked from minting `PROMOTED` antibodies without human review.
+
+## 7. Aleph IR Integration and Checked-Task Reuse
+
+Repeatedly re-deriving finite lemmas wastes search budget and risks introducing inconsistent assumptions (`checked_task_reuse.md`, `omega_engine/alephir/ARCHITECTURE.md`). Prior to invoking LLM construction cohorts in Forge, `entryway.rs` (`Hella`) should normalize incoming `Terms` against Aleph IR and checked `checked_ddc_reuse` receipts, discharging matched sub-demands with zero LLM calls while routing only the uncancelled residual to Begemot/Koroviev (`P0-3`). Prompt reuse must enforce strict `Terms` and byte-order equality (`missing != PASS`).
+
+## 8. Research Direction and Refinement-Basin Avoidance
+
+SG0 experimental walks (`experiments/sg0/`) exposed six design requirements (`002_operating_calculus.md` §5):
+
+- **Refinement Basins & Zeno Stagnation:** In `Regge Walk I` (`RW-001..030`), 30 valid rounds refined homology inside a stagnant basin without advancing the target 4D gravitational demand (forcing Branch A/B in `RW-031..040`). V0 must separate mathematical correctness from target progress (`P0-5`) and deploy `Polina` (gauge break) or `Margarita` dual walls to exit Zeno loops.
+- **Audacity & Macro-Lift Debt:** Bold `Lambda` leaps must be permitted as *explicit speculation* with intermediate skipped steps tracked in an `OutstandingDebt` list until discharged (`P1-5`).
+- **Independent Evaluation Axes (`RN-021`, `RN-022`):** Keep *Correctness*, *Novelty*, *Relevance/Progress*, *Reusability*, *Cost*, and *Preserved Distinctions* independent, paired with mandatory negative controls (`WF52`, `WF53`, `R2-R4` `-0.001` prompt vs `+0.268` host delta).
 
 ---
 
-## 5. RN-011..RN-022 integration (2026-12-25)
+## 9. Verification and Preserved Historical Evidence
 
-Twelve research nuggets (RN-011..RN-022) were integrated in this
-pass. Their evidence lives in the Rust crate `src/omega_engine_v0`
-(finite constructions checked exhaustively by unit tests) and in
-`src/omega_engine_v0_runtime` (template audit). No Lean was added;
-the Lean owner named at the head of this paper is unchanged. Each
-row of the claim ledger names the backing test. Statuses below are
-the earned classes, not the nuggets' original labels.
+### 9.1 Historical `W-RUN` Closure Record (`ANA998-ARCHIVE`–`ANA998-LOCAL`)
 
-- **RN-011 — obstruction is not repair (finite form, CHECKED).**
-  On the carrier Bool x Bool with a constant report and the
-  second-bit demand, the pair (0, 1) is an obstruction certificate.
-  The minimal repairs separating that pair are exactly four
-  2-class partitions; two of them are incomparable and disagree on
-  the uncertified pair (0, 2). Detection is sound — every minimal
-  repair separates the certified pair — and does not determine a
-  repair. No estate owner stating this separation was located
-  (search scope: `DdcOp`, `repair_vs_erasure`, obstruction/repair
-  certificate phrases, 2026-12-25); this finite witness is the
-  proof of record for the finite form. It does not establish the
-  separation for arbitrary carriers or repair notions.
-- **RN-012 — reduced is not adequate (finite form, CHECKED).**
-  The first-bit representation of Bool x Bool is internally
-  reduced: its only strictly coarser partition is the constant
-  one, which fails the internal (first-bit) demand. It is
-  externally inadequate for the second-bit demand. Internal
-  reducedness is a property relative to an internal demand only.
-- **RN-013 — Forget, Refine, Lift are separate operations
-  (IMPLEMENTED).** `domain::witness` provides three operations
-  with different signatures: `forget` merges classes on a fixed
-  carrier, `refine_by_retained` splits classes by a key that is a
-  function of the retained class only, and `lift` grows the
-  carrier. The control enumerates every refinement key on the
-  retained carrier of the Bool x Bool instance: no refinement
-  re-separates a pair a forget merged. Refining an equivalence on
-  an available carrier is not reconstructing destroyed
-  information, in exactly this finite sense.
-- **RN-014 — result exposure (IMPLEMENTED).**
-  `VerificationResult` already carried verified content (claim,
-  verdict, status) and provenance (a private provenance marker
-  plus checker identity). It carried no dependencies field, no
-  unresolved-obligations field, and its failures were a single
-  detail string. `ResultExposure` (in `domain::verification`)
-  closes that gap: an exposure is built from a result plus
-  explicit dependency and unresolved-obligation lists, derives
-  provenance from the result's own marker, always carries the
-  result's own failure as a localized failure, and renders all
-  five sections even when a list is empty (`(none recorded)`).
-- **RN-015 — no concealed obligations (IMPLEMENTED).** The
-  terminal gate (`domain::gate`) takes an `open_obligation`
-  input. Precedence is: effective obstruction, then unresolved
-  obligation, then budget exhaustion, then stall, then verdict.
-  A host PASS with an open obligation terminates
-  `ObligationOpen` with disposition Reject; the decision table
-  is exhaustive over the 64-combination input domain. The
-  Python gate copies named in the gate module header do not
-  have this input; reconciliation there is owed when the shell
-  thins, as with the rest of that gate.
-- **RN-016 — composition must keep shared bindings (CHECKED).**
-  On relations R(x, y) = {(0,0), (0,1)} and S(y, z) = {(0,0),
-  (1,0)}, the natural join has two bindings over the shared
-  variable y; endpoint composition collapses both to the single
-  pair (0, 0). A third relation U(z, y) = {(0,1)} forces y = 1 in
-  the full join, while the composed record alone is still
-  consistent with the y = 0 binding. Endpoint composition erased
-  exactly the binding the repeated occurrence needed.
-- **RN-017 — W composes by natural join (DEFINITION, with
-  finite-checked laws).** In `domain::witness`, `W` of a
-  composite is *defined* as the natural join of the component
-  witness relations over their shared support variables. As a
-  definition it is not a theorem and is not recorded as
-  established mathematics. What is checked: the natural join is
-  commutative on all relations over a 2-element carrier with a
-  2-variable scheme (256 pairs) and associative on all triples
-  over the schemes (x,y), (y,z), (x,z) (4096 triples), and it
-  differs from endpoint composition on the RN-016 instance.
-- **RN-018 — global incompatibility on a tree (CHECKED).** The
-  four-vertex star (centre plus three leaves) with leaf supports
-  {0,1}, {1,2}, {2,0} over centre states {0,1,2} is pairwise
-  compatible, has cycle rank 0 and no simple cycle, and has no
-  global state. This refutes the claim that pairwise
-  compatibility plus the absence of cycle obstructions implies
-  global compatibility: a test that inspects only closed walks
-  or the cycle space finds nothing here. Positive controls: the
-  same checker finds the global state after changing the third
-  support to {1,2}, and finds rank 1 and one simple cycle on a
-  triangle. The witness text is preserved in
-  `experiments/research_nuggets.md` until that file's final
-  deletion pass.
-- **RN-019 — witness memory growth (QUALIFIED).** For the
-  family of k independent binary comparison variables, the
-  joint witness relation has exactly 2^k rows, checked by
-  enumeration for k = 1..=6, and a code dropping one bit has
-  2^(k-1) classes and admits no decoder for the joint
-  comparison. The general step is the counting argument (the
-  joint relation over k independent binary variables has
-  exactly 2^k rows for every k, by construction); it is
-  recorded as a qualified claim, not a kernel result. The
-  correspondence with CSP consistency hierarchies is an open
-  investigation. Novelty is unresolved and unclaimed.
-- **RN-020 — template audit (IMPLEMENTED).** Two homes, one
-  rule: `TemplateAudit` in `domain::template` refuses any
-  record missing one of the six fields (operation, input,
-  output, preserved distinctions, erased distinctions,
-  verification demand); and every runtime seat template in
-  `src/omega_engine_v0_runtime/templates/` has a complete
-  six-field section in that directory's `TEMPLATE_AUDIT.md`,
-  enforced by the runtime test `template_audit.rs`, which also
-  refuses audit sections naming templates that do not exist.
-- **RN-021 / RN-022 — evaluation ledger (IMPLEMENTED).**
-  `domain::evaluation` provides `EvaluationRecord` with
-  validity and novelty as independent fields (all four
-  quadrants representable; neither axis is derived from the
-  other) and a four-class provenance field (imported,
-  represented, independently reconstructed, independently
-  verified). The verified class is assignable only with a
-  checker-run reference; a checker-run reference on any other
-  class is refused as decoration. The first rows of the
-  ledger kept in this folder are in
-  [`evaluation_ledger.md`](evaluation_ledger.md): the twelve
-  nuggets of this section, classified by the evidence this
-  pass actually produced.
+`W-RUN` exercised the retired Moscow distillation runner (`matryoshka_distill.py` v1.3, `woland_live_suite.py`; historical paths now absent) strictly offline. Its executable check remains [`code/check_retinue_run.py`](code/check_retinue_run.py), matching string decisions in [`RetinueRun.lean`](../../fm/lean/OmegaEngine/Moscow/Woland/RetinueRun.lean):
 
+- `required_tests_complete = true` and `offline_scope_complete = true` hold *only* for registered offline tests; `w_run_certificate` stays `false`, `w_run_allowed_archive` stays empty (`none`), `T-W-RUN-023` stays `blocked`, `--mode live` returns `2` with `0` socket calls, and held-out `woland/002_first_consolidation.md` and `woland/003_kwik_kwio_and_matryoshka_design.md` stay excluded from `wave0Paths`.
+- Near-miss boundary checks (`FULL ` with trailing space refused before `Complete is not Authorized`; single-space fallback rejected via Lean `fallback != ""`; missing `FUGU_BASE_URL` errors before opening a socket) remain string-equality checks, not archive theorems.
+- Four Lean kernels in `fm/lean/OmegaEngine/Moscow/Woland/`—`AdditiveRepair.lean`, `ProjectionCertificate.lean`, `DirectedSystem.lean`, and `GradedFactorization.lean`—remain `ON_DISK` / imported by Aleph and were not executed by `W-RUN`.
+
+### 9.2 Finite Rust Evidence (`RN-011`–`RN-022`, `src/omega_engine_v0`)
+
+Twelve research nuggets (`RN-011`–`RN-022`) are backed by finite exhaustive unit tests in `src/omega_engine_v0` (crate `_v0`) and `src/omega_engine_v0_runtime`:
+
+- **`RN-011` (`CHECKED`):** On `Bool x Bool` with constant report and second-bit demand, obstruction `(0, 1)` admits four minimal 2-class repairs (two incomparable on `(0, 2)`): detection does not determine repair (`domain::witness`).
+- **`RN-012` (`CHECKED`):** First-bit representation of `Bool x Bool` is internally reduced yet externally inadequate for second-bit demand (`domain::witness`).
+- **`RN-013` (`CHECKED` / `IMPLEMENTED`):** `forget`, `refine_by_retained`, and `lift` have distinct signatures; all 9 refinement keys on the retained carrier fail to re-separate merged pairs (`domain::witness`).
+- **`RN-014` (`IMPLEMENTED`):** `ResultExposure` attaches dependencies, unresolved obligations, derived provenance, and localized failures with all five sections rendered (`domain::verification`).
+- **`RN-015` (`IMPLEMENTED`):** Terminal gate (`domain::gate`) checks `open_obligation` ahead of budget, stall, and verdict across all 64 combinations; `PASS` + open obligation yields `ObligationOpen` (`Reject`).
+- **`RN-016` & `RN-017` (`CHECKED` / `DEFINITION`):** Witness composition `W` is *defined* as natural join over shared support variables (commutative over 256 2-element pairs, associative over 4,096 triples), preserving intermediate bindings erased by endpoint composition (`domain::witness`).
+- **`RN-018` (`CHECKED`):** Four-vertex star with supports `{0,1}`, `{1,2}`, `{2,0}` over `{0,1,2}` has cycle rank `0` and pairwise compatibility yet zero global states (`domain::witness`), refuting cycle-only global compatibility checks.
+- **`RN-019` (`QUALIFIED`):** Joint witness rows over `k` independent binary variables total `2^k` (enumerated `k = 1..=6`; counting step general); bit-dropping codes lack decoders; CSP hierarchy correspondence remains open.
+- **`RN-020` (`IMPLEMENTED`):** `TemplateAudit` (`domain::template`) and `tests/template_audit.rs` enforce six-field coverage across all runtime seat templates (`TEMPLATE_AUDIT.md`).
+- **`RN-021` & `RN-022` (`IMPLEMENTED`):** `EvaluationRecord` (`domain::evaluation`) separates validity and novelty into independent axes and enforces four provenance classes (`verified` requires a real checker-run reference), recorded in [`evaluation_ledger.md`](evaluation_ledger.md).
+
+---
+
+## 10. Current Implementation Status Summary
+
+As audited against live repository roots (`001_retinue.md` §1, `003_research_and_implementation_backlog.md`):
+
+- **Implemented in `src/omega_engine_v0`:** 22-seat closed roster & Forge cast, 6-stage White Barn workflow, 64-combo terminal gate, `BudgetAccountant`, `AntibodyLedger` Rule-of-N, `PromptGeometryV2`, `Witness` finite operations, `EvaluationRecord`, `TemplateAudit`, and `GF(2)` repair (`experiments.rs`).
+- **Implemented in Sibling Crates (not yet wired into `_v0`):** Rational `(Phi_1, Gamma_2)`, Hodge decomposition, and L1 simplicial dual solvers (`src/omega_engine_v0_runtime/crates/{omega_solvers,omega_functional}`); 22+10+3 diagnostic predicates (`omega_engine/crates_rs/omega_woland`); Aleph IR (`src/alephir/`).
+- **Prototype / Specified:** Nonlinear blind schedules (`retinue_schedules.yaml`), `checked_ddc_reuse.py`, and four test/crate-pinned blocker fixtures remaining in `omega_engine_woland/documentation/` (`P1-3`).
+
+## 11. Remaining Mathematical and Engineering Obligations
+
+1. **P0 Wiring (`003`):** Connect `omega_solvers` + dual-certificate family pruning + Aleph IR checked reuse + blind coalition scheduling + 6-axis progress/basin alarms into `src/omega_engine_v0`.
+2. **WSC-17 (`P3-1`):** Runtime execution traces vs abstract cohomological seat-cover gluing remains open.
+3. **Graph-Changing Cochain BQNF & Unrestricted DPO (`P3-2`):** `ConcreteHintDPO.lean` covers only fixed full-source pushouts with root identity complement; unrestricted DPO confluence is unproved.
+4. **Rust/JSON/Python Interpreter Equivalence (`P3-3`):** Checked dynamically per case (`NativeModelBridge.lean`), unproved in general.
+5. **Cross-Domain Transfer (`P3-4`):** Using an obstruction learned in one mathematical domain to accelerate reconstruction in another remains Project Anomalon's foundational open problem.

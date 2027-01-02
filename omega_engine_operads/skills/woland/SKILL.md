@@ -47,7 +47,7 @@ For substantive work, `/woland` and Python use the same coordinator in
 `omega_engine_woland.use_cases.teamwork`. The skill supplies the current IDE
 session's tools and judgment; it does not reimplement the stage sequence.
 
-1. Write the brief first ([brief guide](../../../omega_engine_woland/documentation/shared_teamwork.md#writing-the-brief-carried-over-from-teamwork-preview)):
+1. Write the brief first ([brief guide](../../../atlas/ANA-003-WOLAND/docs/001_retinue.md)):
    what, not how; every `--acceptance` checked; ask only on consequential ambiguity;
    say the expected outcome. Start with `python -m omega_engine_woland.entrypoints.cli
    teamwork start --objective "<request>" [--deliverable/--constraint/--acceptance]
@@ -125,7 +125,7 @@ Native usage consumes host allowances; unknown dollar cost is not zero cost.
 Use `teamwork run --executor openrouter|anthropic` with an explicit model,
 new output/state paths and financial policy. The provider proposes text; Python
 writes only the designated file. It does not execute model-supplied shell commands.
-See the [shared workflow guide](../../../omega_engine_woland/documentation/shared_teamwork.md)
+See the [shared workflow guide](../../../atlas/ANA-003-WOLAND/docs/001_retinue.md)
 for runnable examples. Routed runs need durable accounting and a run-wide
 ceiling (OpenRouter $0.05, Anthropic $4 rated); unknown cost stops dispatch.
 Estimated admission is not a vendor-enforced maximum bill. IDE billing is
@@ -162,7 +162,7 @@ the weighted native certificate and independent exact check. Never copy native
 repair values into participant briefs. See the runbook for full-session commands.
 
 For Pilot 035 use `pilot035 start/next/submit/replay` and the
-[immune-fence runbook](../../../omega_engine_woland/documentation/pilot035_immune_fence.md).
+[immune-fence runbook](../../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md).
 It requires scoped admission, actual IDE replies and the full Retinue. The pinned
 checker covers only the explicit Tao table; no paid fallback is available.
 Resume with `pilot035 resume --state <parent.json> --output <child.json> --reason "<why>"`.
@@ -182,7 +182,7 @@ Read the actual resulting digestion report with `teamwork digest --state
 original-task check, including affected descendants. Preserve all ancestor
 reports; do not overwrite them. An unavailable check, coverage gap or exhausted
 repair allowance stays open. An unused candidate or archive move is not closure.
-Follow the [report context and Python examples](../../../omega_engine_woland/documentation/shared_teamwork.md).
+Follow the [report context and Python examples](../../../atlas/ANA-003-WOLAND/docs/001_retinue.md).
 Continue a stopped IDE task with `teamwork resume --state <stopped.json>
 --output <new-state.json> --reason "<what changed>"`. Keep the exact parent file.
 Resume preserves every failure, the original task/mode/checker and spent work.
@@ -245,7 +245,7 @@ and captured replies with the Rust density observer (default 128 dimensions).
 Select `--density-dimension 28..1024` and `--forge-organization off` for explicit
 comparisons. Preserve seed bytes, typed requirements, permissions and immune guidance.
 Geometry is diagnostic: entropy/purity never admit a candidate or establish meaning.
-See the [geometry runbook](../../../omega_engine_woland/documentation/prompt_geometry.md).
+See the [geometry runbook](../../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md).
 
 Checkpoints write UNS `uns.md`, UTS `uts.jsonl` and the single DDA tape `ddc.jsonl`
 beside state in `<state-stem>.reports/`. Terminal bundles under `_ic/woland/` add
@@ -268,7 +268,7 @@ acts, scenes, gates, signed admission and independent checks. Actual raw replies
 bind task/attempt/candidate context; shape alone is `UNVERIFIED`. Existing
 accounting reserves before sending, settles cost, retains spend and stops on
 uncertainty. Duplicate Python seat executors remain retired. Use the current
-build and fresh signed deployment in the [native guide](../../../omega_engine_woland/documentation/live_cli.md).
+build and fresh signed deployment in the [native guide](../../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md).
 This specialized suboperation runs inside the full Retinue; it does not prove
 22 independent workers. Ordinary IDE/OpenRouter work needs native DDC storage
 but no signed deployment. Fixture/schema/finite checks retain their limits.
