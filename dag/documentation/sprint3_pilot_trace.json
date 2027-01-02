@@ -1,0 +1,505 @@
+{
+ "base_revision": "63bf4c312ac4ecd2c93c265f04f9c1abd212234a",
+ "pilot": {
+  "paper_key": "PO-000",
+  "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction",
+  "canonical_version": "v6.9.26",
+  "paper_md_blob": "d7f78ab6ce35899fb400093eab3893f650acd31c",
+  "ledger_md_blob": "d49ee1a080872d4569ca819f329cda0f7b34d753",
+  "release_identity_status": "republication candidate; not deposited"
+ },
+ "binding_apparatus_census": {
+  "paper_claim_ledger.md": {
+   "claim_rows_total_regex": 98,
+   "table_rows_parsed": 53,
+   "dag_ids_found": 0
+  },
+  "paper_claim_ledger.yaml": {
+   "claim_ids": 147,
+   "id_scheme": "A1-style local ids",
+   "dag_ids_found": 0
+  },
+  "paper_lean_reference_map.yaml": {
+   "dag_ids_found": 0
+  },
+  "paper_rust_reference_map.yaml": {
+   "dag_ids_found": 0
+  },
+  "paper.md": {
+   "dag_ids_found": 0
+  },
+  "note": "Two ledgers for one paper disagree in claim count (98 md rows vs 147 yaml claims) and use different local ID schemes. No binding document of the pilot references a DAG node ID."
+ },
+ "section_trace": {
+  "Abstract": [],
+  "1. Introduction": [
+   "P001-L1",
+   "P001-S1"
+  ],
+  "Mechanism inventory": [],
+  "2. Structural Framework": [
+   "B1",
+   "B2"
+  ],
+  "3. Affine-Chart Criterion for Projected Vector Fields": [
+   "C2",
+   "C3"
+  ],
+  "4. Conditional Additive $\\ell^1$ Diagnostic": [
+   "A7",
+   "D1"
+  ],
+  "5. Exact Short-Time Density Production": [
+   "E-LIMITS",
+   "E6",
+   "Q-DUAL",
+   "V65-CUMULANT",
+   "V65-DENSITY",
+   "V65-METRIC",
+   "V65-PURE",
+   "V65-SUPPORT",
+   "V66-APPLICATIONS",
+   "V66-ONSET",
+   "V68-CANCELLATION",
+   "V68-LOCAL-ZERO"
+  ],
+  "6. Worked Examples": [
+   "F1",
+   "F2",
+   "F3",
+   "V6925-COSINE-TAYLOR-WINDOW",
+   "V6925-CUT-ENTROPY",
+   "V6926-EXACT-RING-CONTROLS",
+   "V6926-SIGNED-CYCLE-ONSET"
+  ],
+  "7. Observer Visibility and the Local Green / Global Red Gap": [
+   "H1",
+   "H2",
+   "V65-OBSERVABILITY",
+   "V65-PHASE",
+   "V65-PREDICTION",
+   "V68-PHYSICAL",
+   "V6924-SCALED-CLIFFORD-LGGR"
+  ],
+  "Appendix A: Modular Architecture & Sibling Directory": [],
+  "Appendix B: Exact Constant Ledger for Theorem 5.1": [],
+  "Appendix C: Extension Map": [],
+  "Data and Code Availability": [],
+  "Acknowledgments": [],
+  "References": [],
+  "Supplemental formalization: uncertainty and correction (23 October 2026)": []
+ },
+ "claims_without_section_ref": [
+  "Q-WITNESS",
+  "Q-SAT",
+  "Q-PATH",
+  "Q-CYCLE",
+  "Q-K23",
+  "Q-LEAN",
+  "EP-ALG",
+  "EP-MIN",
+  "EP-ROW",
+  "EP-XX",
+  "EP-LOC",
+  "EP-LINDBLAD",
+  "EP-DEFER",
+  "A4",
+  "V65-EXTENSION",
+  "PO-000"
+ ],
+ "claims_detail": [
+  {
+   "id": "Q-DUAL",
+   "status": "PROVED",
+   "section_refs": [
+    "5.10.5"
+   ],
+   "evidence_first": "Written argument in \u00a75.10.5. Not mechanized. The Python witness below is not this proof."
+  },
+  {
+   "id": "Q-WITNESS",
+   "status": "CHECKED",
+   "section_refs": [],
+   "evidence_first": "`code/tests/test_optimal_observable.py`. The sign is read from the spectral conjugation. E"
+  },
+  {
+   "id": "Q-SAT",
+   "status": "CHECKED",
+   "section_refs": [],
+   "evidence_first": "Same test. It integrates $a\\sin(a\\tau)$ for $a>0$ and integrates the absolute integrand at"
+  },
+  {
+   "id": "Q-PATH",
+   "status": "CHECKED",
+   "section_refs": [],
+   "evidence_first": "Same test, by exact diagonalization. At $J=1$, $t=\\pi$ the absolute integral is $4$ and th"
+  },
+  {
+   "id": "Q-CYCLE",
+   "status": "PROVED",
+   "section_refs": [],
+   "evidence_first": "Written argument in `docs/physical_review_a/manuscript.md`, \u00a7VI. Section II gives purity a"
+  },
+  {
+   "id": "Q-K23",
+   "status": "CHECKED",
+   "section_refs": [],
+   "evidence_first": "Exact five-spin enumeration in the same test. The square columns match `ring_purity_at_pi_"
+  },
+  {
+   "id": "Q-LEAN",
+   "status": "PROVED",
+   "section_refs": [],
+   "evidence_first": "`SignedCutCycle.signProduct_pair_cancels`. Lean 4.35.0, `propext` only. Not a graph theore"
+  },
+  {
+   "id": "EP-ALG",
+   "status": "PROVED",
+   "section_refs": [],
+   "evidence_first": "`lean4/EndpointVisibility.lean`, `pairing_both_endpoints`. Lean 4.35.0, exit 0. No partial"
+  },
+  {
+   "id": "EP-MIN",
+   "status": "PROVED",
+   "section_refs": [],
+   "evidence_first": "`strengthened_le`, `far_ge_near` in the same file. Not a light-cone bound."
+  },
+  {
+   "id": "EP-ROW",
+   "status": "PROVED",
+   "section_refs": [],
+   "evidence_first": "`lean4/IncidentNormBridge.lean`. Lean 4.35.0, exit 0. The walk series is not reproved."
+  },
+  {
+   "id": "EP-XX",
+   "status": "EXACTLY CHECKED",
+   "section_refs": [],
+   "evidence_first": "`code/tests/test_endpoint_visibility.py`, 2 tests, exit 0. Not an operator-norm certificat"
+  },
+  {
+   "id": "EP-LOC",
+   "status": "NOT COMPILED",
+   "section_refs": [],
+   "evidence_first": "`lean4/LocalityLeanEdge.lean`. LocalityLean has no Lake pin here and depends on Mathlib an"
+  },
+  {
+   "id": "EP-LINDBLAD",
+   "status": "ASSUMED",
+   "section_refs": [],
+   "evidence_first": "`LindbladFamily.contraction` in the vendored library. The one-term dephasing proof was not"
+  },
+  {
+   "id": "EP-DEFER",
+   "status": "OPEN",
+   "section_refs": [],
+   "evidence_first": "Not attempted."
+  },
+  {
+   "id": "A4",
+   "status": "POLICY RULE",
+   "section_refs": [],
+   "evidence_first": "None | Front matter | None | None"
+  },
+  {
+   "id": "A7",
+   "status": "EVIDENCE CEILING",
+   "section_refs": [
+    "4.6"
+   ],
+   "evidence_first": "Exact finite/symbolic instances, enumerated finite domains, or numerical tolerances must b"
+  },
+  {
+   "id": "B1",
+   "status": "DEFINITION",
+   "section_refs": [
+    "2.1",
+    "2.2"
+   ],
+   "evidence_first": "Finite edge index set | \u00a72.1-\u00a72.2 | Python finite fixtures (`test_po000_core.py::test_2cel"
+  },
+  {
+   "id": "B2",
+   "status": "DEFINITION",
+   "section_refs": [
+    "2.2"
+   ],
+   "evidence_first": "Coboundary map $d_0$ | \u00a72.2 | Python finite fixtures (`test_po000_core.py::test_as_rationa"
+  },
+  {
+   "id": "C2",
+   "status": "STANDARD",
+   "section_refs": [
+    "3.2"
+   ],
+   "evidence_first": "Torsion-free flat affine connection | \u00a73.2 | Prose-proved | None"
+  },
+  {
+   "id": "C3",
+   "status": "SCOPE FENCE",
+   "section_refs": [
+    "3.4"
+   ],
+   "evidence_first": "Explicit in \u00a73.4 | \u00a73.4 | None | None"
+  },
+  {
+   "id": "D1",
+   "status": "DECLARED AXIOMS",
+   "section_refs": [
+    "4.1"
+   ],
+   "evidence_first": "Not derived from graph structure alone | \u00a74.1 | Full RE1--RE5 family not mechanized; the L"
+  },
+  {
+   "id": "E6",
+   "status": "SUPERSEDED",
+   "section_refs": [
+    "5.4"
+   ],
+   "evidence_first": "Not used by Theorem 5.1 | \u00a75.4 | None | None"
+  },
+  {
+   "id": "F1",
+   "status": "PROVEN COMPUTATION",
+   "section_refs": [
+    "6.1"
+   ],
+   "evidence_first": "Replay computation; $J\\ne0$ | \u00a76.1 | Inline numerical replay; no external certificate clai"
+  },
+  {
+   "id": "F2",
+   "status": "PROVEN COMPUTATION",
+   "section_refs": [
+    "6.2"
+   ],
+   "evidence_first": "Replay computation | \u00a76.2 | Inline numerical replay; no external certificate claimed | Non"
+  },
+  {
+   "id": "F3",
+   "status": "PROVEN NORM COUNT",
+   "section_refs": [
+    "6.2"
+   ],
+   "evidence_first": "Lemma 5.3, \u00a76.2 | \u00a76.2 | None | None"
+  },
+  {
+   "id": "H1",
+   "status": "DEFINITION",
+   "section_refs": [
+    "7.4.1"
+   ],
+   "evidence_first": "Finite nonempty index set $A$; contractive linear observation maps | \u00a77.4.1 | Python finit"
+  },
+  {
+   "id": "H2",
+   "status": "DEFINITION",
+   "section_refs": [
+    "7.4.2"
+   ],
+   "evidence_first": "H1, including $A\\ne\\varnothing$ | \u00a77.4.2 | Python finite tally and decomposition fixtures "
+  },
+  {
+   "id": "E-LIMITS",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.10"
+   ],
+   "evidence_first": "Compatible one-/two-local interactions on a fixed locally finite graph with uniform finite"
+  },
+  {
+   "id": "V65-METRIC",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.11"
+   ],
+   "evidence_first": "Full-rank product for the tangent equality; explicit rational mixed-state family. | \u00a75.11 "
+  },
+  {
+   "id": "V65-PURE",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.12"
+   ],
+   "evidence_first": "Pure product and one-/two-local dynamics; w_e=nu_e^2/4 is a declared normalization, distin"
+  },
+  {
+   "id": "V65-SUPPORT",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.14"
+   ],
+   "evidence_first": "Declared reference marginals and tensor placements. | \u00a75.14 | No new general Lean result; "
+  },
+  {
+   "id": "V65-CUMULANT",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.14"
+   ],
+   "evidence_first": "Product initial data and one-/two-local bounded interactions. | \u00a75.14 | No new general Lea"
+  },
+  {
+   "id": "V65-DENSITY",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.15"
+   ],
+   "evidence_first": "Compatible bounded interactions; translation invariance, lattice cubes, finite fixed shape"
+  },
+  {
+   "id": "V65-PHASE",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "7.5"
+   ],
+   "evidence_first": "Declared full complex phase fibers; scalar predictions; finite sign hosts are different. |"
+  },
+  {
+   "id": "V65-PREDICTION",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "7.6"
+   ],
+   "evidence_first": "Specified dynamics, observation span and full density carrier where claimed. | \u00a77.6 | No n"
+  },
+  {
+   "id": "V65-OBSERVABILITY",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "7.7"
+   ],
+   "evidence_first": "Finite-dimensional complex; injective retained report; constants are model-specific. | \u00a77."
+  },
+  {
+   "id": "V65-EXTENSION",
+   "status": "WRITTEN PROOF",
+   "section_refs": [],
+   "evidence_first": "External extension premise E_K; saturated Hilbert quotient and finite isometric group wher"
+  },
+  {
+   "id": "V66-ONSET",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.16"
+   ],
+   "evidence_first": "Finite-dimensional real/complex linear flow, polynomial readout, f(m)=0; kappa is the lift"
+  },
+  {
+   "id": "V66-APPLICATIONS",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.16"
+   ],
+   "evidence_first": "Fixed finite quantum system; product initial state; one-/two-locality for the Steiner lowe"
+  },
+  {
+   "id": "V68-CANCELLATION",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.17"
+   ],
+   "evidence_first": "Fixed finite quantum system, product initial state, bounded local interactions. | \u00a75.17 | "
+  },
+  {
+   "id": "V68-LOCAL-ZERO",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "5.17"
+   ],
+   "evidence_first": "Region R containing S, invariant operator space A_R under i[H_R, .] commuting with boundar"
+  },
+  {
+   "id": "V68-PHYSICAL",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "7.8"
+   ],
+   "evidence_first": "Ising ring $H_n = J \\sum Z_j Z_{j+1}$, $n \\ge 5$, initial $\\lvert+\\rangle^{\\otimes n}$, de"
+  },
+  {
+   "id": "V69-JORDAN",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "13.8"
+   ],
+   "evidence_first": "Standard base axioms B1--B4, formally real Jordan algebras with reversible Lie derivations"
+  },
+  {
+   "id": "V69-SELECTOR",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "13.8"
+   ],
+   "evidence_first": "Full B1--B4 base plus P; availability of stated ancillary systems and processes. | finite_"
+  },
+  {
+   "id": "V6914-CENTER",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "13.8"
+   ],
+   "evidence_first": "Full density states of finite complex direct sums, standard block tensor; sufficiently lar"
+  },
+  {
+   "id": "V6924-SCALED-CLIFFORD-LGGR",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "7.8.3"
+   ],
+   "evidence_first": "Specified degree-four bipartite family, matching schedule, depolarizing channels and symme"
+  },
+  {
+   "id": "V6925-COSINE-TAYLOR-WINDOW",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "6.4"
+   ],
+   "evidence_first": "$H/J=ZZ+(XI+IX)/\\sqrt2$, $\\psi(0)=(\\cos(\\pi/12)\\lvert0\\rangle+\\sin(\\pi/12)\\lvert1\\rangle)^"
+  },
+  {
+   "id": "V6925-CUT-ENTROPY",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "6.6"
+   ],
+   "evidence_first": "Finite simple graph, commuting uniform ZZ couplings, X-positive product initial state. | \u00a7"
+  },
+  {
+   "id": "V6926-SIGNED-CYCLE-ONSET",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "6.6.1"
+   ],
+   "evidence_first": "Fixed positive magnitudes, two signings, finite simple cut graph, X-positive product initi"
+  },
+  {
+   "id": "V6926-EXACT-RING-CONTROLS",
+   "status": "WRITTEN PROOF",
+   "section_refs": [
+    "6.6.1"
+   ],
+   "evidence_first": "Unit magnitudes, all-positive versus one-negative signing. | \u00a76.6.1 | Independent exact sq"
+  },
+  {
+   "id": "PO-000",
+   "status": "OPEN",
+   "section_refs": [],
+   "evidence_first": "packaging"
+  },
+  {
+   "id": "P001-L1",
+   "status": "STANDARD",
+   "section_refs": [
+    "1.1"
+   ],
+   "evidence_first": "Aliased to C2"
+  },
+  {
+   "id": "P001-S1",
+   "status": "SCOPE FENCE",
+   "section_refs": [
+    "1.1"
+   ],
+   "evidence_first": "Aliased to C3"
+  }
+ ]
+}
