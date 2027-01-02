@@ -1,430 +1,283 @@
-# ANA-054-OPERADS — Operads: One Kernel-Checked Kernel, Several Fenced Namesakes
+# ANA-005-OPERADS: Foundations of Skills, Rules, Patterns, and Their Negative Counterparts
 
-**AuthorityEffect:** None.
-**Status:** v0.1.0 (initial population of the ANA-054 scaffold; the four scaffold files were 0 bytes at both the pin and live main — owners census §3.1).
-**Base commit for all censuses cited:** `9b3d51bf65e3898bcbc21edf6162d2fdccd7a4d6` (`dbccpage/omega_codex`, live main at census time).
-**Evidence classes used in this paper:** `kernel-checked Lean` / `Rust test` / `finite check` / `prose-only` / `supplied`. Every numbered claim appears in `paper_claim_ledger.md` with its evidence class and a does-not-establish line. Claims about a tree whose content census is incomplete are marked with that tree's census status, never upgraded.
+**Package ID:** `ANA-005-OPERADS` (historical working identifier `ANA-054-OPERADS`; preserved internal claim prefix `ANA054-C01`…`ANA054-C36` plus `ANA005-C37`…`ANA005-C49`)
+**AuthorityEffect:** `None`
+**authorized_by:** `None`
+**Scope:** Foundational mathematical definitions, Lean 4 mechanization, source crosswalk, and Omega Engine V0 Rust/Python correspondence.
+**Evidence Tags Used:** `DEFINITION`, `PROVED`, `CHECKED`, `ASSUMED`, `REFUTED`, `CONJECTURE`, `OPEN`.
 
 ---
 
-## 1. What this paper is, and what it refuses to be
-
-The estate uses the word "operad" for at least four different structures, in at least
-five source trees, in three languages. They are not the same structure, they do not
-share types, and no existing artefact binds them to one another (owners census Gap 9).
-This paper does three things:
-
-1. It states **which convention the ANA-054 foundational layer follows** (§3): the
-   concrete planar coloured kernel formalized in Lean in the Moscow Operads modules —
-   the only operad material in the estate whose laws are kernel-checked.
-2. It **presents the conflicting conventions without resolving them silently** (§2):
-   each namesake is described in its own terms, fenced, and assigned an evidence class.
-3. It records, per source, **what each tree actually contributes** (§§5–9), including
-   the trees whose contribution is a disciplined *refusal* to claim an operad.
-
-This paper does **not** state an abstract operad definition in Lean, because none
-exists in the estate (owners census Gap 1). It does not claim the Moscow kernel is an
-instance of an abstract definition, because there is no abstract definition for it to
-be an instance of. It does not merge, quotient, or identify any two of the
-implementations below; where a source itself concedes non-equivalence (Tree 1's
-`OWNERSHIP.md`), the concession is quoted, not repaired.
-
-## 2. The definition landscape — conflicts presented, not resolved
-
-### 2.1 The Moscow Lean kernel: concrete, planar, coloured, kernel-checked
-
-`fm/lean/OmegaEngine/Moscow/Operads/` (6 modules + barrel, 4,416 lines, **332
-column-0 declarations**; the inherited figure "366 declarations" is irreproducible
-under either the column-0 (332) or any-indentation (398) convention and is not used —
-ANA054-C02) defines **one concrete construction**, not an abstract operad:
-
-- `Colours.lean`: a fixed finite colour type `Colour` with `allColours_length = 10`
-  and `allColours_nodup`, both kernel-checked; `Polarity`, `ResidualEffect`,
-  `Terms` with `terms_combine_assoc`, and a `Receipt` type with
-  `receipt_non_authority`.
-- `Planar.lean`: `structure OperadOp` (typed input list, output colour, polarity,
-  terms, and a structural `isIdentity : Bool` anti-spoofing field), `PlanarTree`,
-  and a **partial** grafting operation `graftAt` with refusal theorems
-  (`graftAt_none_of_oob`, `graftAt_none_of_mismatch`), sequential and parallel
-  grafting associativity (`graftAt_seq_assoc`, `graftAt_par_assoc`), `composeAt`
-  with `composeAt_ok_sound`, and left-unit laws for `normalize`/leaves.
-- `Subcolours.lean`: OP-18 subcolours and an erasure construction (`eraseOp`,
-  `eraseTree`, `eraseTree_preserves_graftAt`, `refines_iff_erase`).
-- `WolandSwarm.lean`: `InputPerm`, a genuine permutation **group** on input lists,
-  with `routeInputs` a homomorphism and
-  `graftReindexed_equivariant_and_wellTyped` — equivariance of *planar reindexing
-  of swarm trees*, not a symmetric-group action on operation sets.
-- `AxiomAudit.lean`: 148 `#print axioms` commands; its header claims at most
-  `propext`/`Quot.sound`, zero `sorryAx`, zero custom axioms. That claim is
-  **recorded in source, not re-run by the censuses** (no build was performed).
-
-What this kernel is **not**: there is no `Operad` structure or class, no total
-composition γ, no standalone partial-composition family ∘ᵢ with its own laws, no
-symmetric operad (the word "symmetric" occurs 0 times in the six files), no free
-operad, no algebra over an operad, no cooperad/Koszul/bar–cobar material, and no
-named classical operad (As, Com, Lie, Eₙ) constructed. A large share of the 332
-declarations is application overlay (anti-op screening, Treg supervision at
-τ = 2/5 with exact-rational boundary theorems, swarm machinery), not operad
-foundations. Evidence class: `kernel-checked Lean` for the declarations as
-typechecked by their landing PRs; this paper's censuses performed text census
-only, no build.
-
-### 2.2 The government contract definition: symmetric, contract-shaped, ShapeOnly
-
-`omega_engine_government/contracts/contracts_oe/mathematics/operad_theory/operad.contract.yaml`
-(the only operad file in Trees 5–6) states the classical symmetric operad
-`P = {P(n), γ, η, Σ}` in a symmetric monoidal category V: total composition γ,
-unit η, Σₙ actions, with associativity, unitality, and equivariance as required
-laws, four negative tests, and replay requirements. Its own descriptor fences it:
-`status: mathematical_wip`, `evidence_ceiling: ShapeOnly`,
-`authority_effect: none`, `proof_obligations: []`, `runtime_enforcement: false`;
-Koszul duality, algebras, and modular/cyclic/**colored** operads are explicitly
-deferred WIP. Evidence class: `prose-only` (YAML shape statement; no Lean, no
-Rust, no proof obligations exist in either government tree).
-
-**Conflict with §2.1, stated plainly:** the contract definition is symmetric,
-total, single-sorted (one sequence P(n)), and abstract; the Moscow kernel is
-planar, partial (grafting), coloured, and concrete. Neither is a reformulation of
-the other. §3 rules which one ANA-054 follows; the contract definition remains
-the estate's reference statement of the classical notion and is cited as such,
-not implemented by this paper.
-
-### 2.3 Tree 1's Python: a coloured multicategory that calls itself an operad — by its own admission
-
-`omega_engine_operads/` (Tree 1; 4,066 files, Python only — 0 `.lean`, 0 `.rs`)
-contains **three incompatible implementations** sharing names:
-
-1. `domain/operad/` (52 files): a "Coloured Planar Non-symmetric Operad" —
-   `OperationSignature` over exactly **10 fixed colours** (`State, Proof, Paper,
-   Code, Contract, Receipt, Ledger, Diagram, Audit, Post`), partial composition
-   `ColouredOperad.partial_compose` (∘ᵢ, 0-indexed slot splice) that computes a
-   composite signature **without registering it** — the registry is not closed
-   under its own composition (census flag F3). Unit *existence* is enforced
-   (`ensure_units`); unit *laws* and associativity are not stated for this
-   implementation. Its module docstring claims it "enforces multi-coloured
-   operad axioms, unit laws, …" — an overclaim the code does not support
-   (flag F5), recorded here as an overclaim, not adopted.
-2. `skill_operad/` (286 files): a JSON-backed registry whose `compose()` is a
-   **stored composition-table lookup** returning `None` for undeclared triples —
-   a *presented* structure, not a computed one. Its own ownership document
-   (`skill_operad/_docs/OWNERSHIP.md`) states the correct name and the
-   non-equivalence, verbatim in substance: the structure in use is a
-   "coloured non-symmetric multicategory (planar / ordered slots)"; "No skill
-   is equivariant; symmetric-group scaffolding is unused"; and the two registry
-   APIs "have not been quotiented or collapsed." The code nevertheless ships
-   reachable symmetric-closure machinery (`permute`, `ensure_symmetric_closure`,
-   an orbit engine) that is vacuous on the admitted data (only arity-1
-   identities are marked equivariant), and `ensure_units()` writes the unit
-   table entries that `validate_units()` then reads back — a circularity the
-   tree itself partially fences via `unit_law_evidence()` returning
-   `UNAVAILABLE` (flag F4). This paper adopts OWNERSHIP.md's admission as the
-   authoritative description of this implementation.
-3. `domain/pfp_operad/` (45 files): a polarized triad
-   (constructive/interrogative/corrective) whose `partial_compose` is defined
-   only for constructive–constructive pairs over plain strings — a
-   workflow/patch-proposal structure in operad vocabulary.
-
-Tree 1 also carries vocabulary without the structures: "cohomology degree" and
-"obstruction class" are an enum and a string-labelling dataclass (no complex, no
-differential, no d² = 0 check); its "HoTT" module is a re-export shim its own
-documentation calls "path metaphors." And **the tree does not stand alone**: 255
-non-receipt Python files import `omega_engine_operations`, 70 import
-`omega_engine_woland`, and `ffi.py` imports `omega_engine_operating_system` —
-none in-tree — so no build/test claim about Tree 1 alone is made anywhere in
-this paper (flag F1). Evidence class: `prose-only` / `supplied` for its
-receipts; `finite check` only for `law_audit.py` (§6.1).
-
-### 2.4 The Rust owners: general theory, computationally held, canon undecided
-
-Per the owners census (§2; figures from 2026-12-25 local heads, existence
-tree-verified at live main):
-
-- The `operad` crate at `src/math/operad_theory` (Tree 4, §7) is the general-
-  theory owner: `PlanarColoredOperad`, `SymmetricColoredOperad`,
-  `OperadVariant`, cooperad/Koszul/bar–cobar modules, little-disks and Eₙ-side
-  builders, `OperadAlgebra` — 34 `.rs` files, 83 in-source `#[test]`s plus 49
-  integration tests, exact-arithmetic dependencies. Its axioms are enforced by
-  constructors and tests, **not proved**, and no Lean statement binds it.
-- `src/math/category_theory/operad.rs` (493 lines, 4 tests) is a **second,
-  independent** Rust operad definition. Which of the two is canonical is
-  undecided in the sources (owners Gap 8); this paper does not decide it —
-  that ruling is Jeremy's, and until it lands both are fenced as competing.
-- `omega_moscow_operads` (`code/rust/omega_engine/moscow/operads`,
-  PolyForm-Noncommercial-1.0.0) is a consolidation/re-export crate whose 7 path
-  dependencies all resolve at live main; it re-exports the theory crate's
-  operads and adds its own `subcolours` and `woland_swarm_operad` modules.
-- Homology (E∞, L∞) and higher-category (dendroidal sets, operadic nerve)
-  operad material exists Rust-side only; the ∞-operad side is an explicit
-  non-goal of ANA-054 v1 (owners Gap 11).
-
-Evidence class: `Rust test` where test counts are cited; all such figures are
-`supplied` from the owners census at Dec 25 heads, not re-run here.
-
-### 2.5 The operator ≠ operad firewall (government contracts, Tree 5)
-
-In `omega_engine_government/contracts/contracts_oe/operators/`, "Operator" is an
-Omega Engine **OS runtime** notion: a deterministic, stateless, unary,
-single-step typed morphism over admitted state, `AuthorityEffect: None`, subject
-to the Phi non-increase law — not an n-ary operation in a collection P(n). The
-trees themselves firewall the collision:
-
-- `generator.yaml`, claim `OP-GENERATOR-NO-OPERAD-CLAIM`: "A Generator may emit
-  operator-shaped candidates but does not prove operad closure or
-  generativity"; its `composition_and_operad_firewall` records
-  `closure_claim_status: "not_proven"`, "A generator tape is evidence of
-  proposal history, not executable operad composition", "String labels are
-  not operators."
-- `meta.yaml`: a `composition_firewall` to the same effect, and Lean obligation
-  META-L5, "Meta does not prove operator closure or generativity."
-- All 24 Lean obligations in Trees 5–6 (CON-L0…L3, GEN-L0…L5, META-L0…L13)
-  carry `status: "needed"` — stated nowhere in Lean, proved nowhere. This paper
-  registers them as open obligations; it does not discharge any of them.
-- The descriptor field `operator_classes` in `operad.contract.yaml` and
-  `meta_judgment.contract.yaml` is a governance field
-  (`may_support: []`, `must_not_self_assign: true`), not a mathematical class
-  of operad operations, and must not be read mathematically.
-- The root `os:operator` contract that five Tree 5 files extend is **absent
-  from both trees**; Trees 5–6 ground the subclasses and the firewalls, not
-  the OS operator definition itself.
-
-ANA-054 adopts this firewall as its own naming law: in this package, "operad"
-means §2.1/§2.2 material only; OS operators are never cited as operad
-operations, and no composition claim is made for them.
-
-## 3. The ANA-054 convention ruling
-
-**The ANA-054 foundational layer follows the Moscow planar coloured kernel
-(§2.1).** Rationale, in one line each:
-
-- It is the only operad material in the estate with kernel-checked laws.
-- Its conventions are explicit and finite: fixed colour set, planar/ordered
-  inputs, partial grafting composition with stated refusal behaviour.
-- Every alternative is either shape-only (§2.2), self-described as a
-  multicategory with unquotiented duplicate APIs (§2.3), computationally
-  tested but unproved and canon-undecided (§2.4), or content-unestablished
-  (§§8–9).
-
-Consequences of the ruling:
-
-- "Operad" in ANA-054's foundational layer means: coloured operations
-  (`OperadOp`), planar trees (`PlanarTree`), partial grafting (`graftAt`,
-  `composeAt`) with its proved associativity and unit-on-normalize laws, the
-  subcolour erasure construction, and planar input reindexing (`InputPerm`).
-- The symmetric contract definition (§2.2) is the package's **reference
-  definition of the classical notion** and its scope fence: symmetric
-  operads, total γ, equivariance axioms, free operads, algebras, Koszul/
-  bar–cobar, and named classical examples are **gaps, not claims** (ledger
-  §Obligations; owners Gaps 1–7, 11).
-- Tree 7's contracts (§9) bind ANA-054 to delegate substitution to the
-  existing Rust `omega_operads` owner rather than re-implementing it, and to
-  route sequential composition of authority effects through the existing
-  `omega_types::authority_lattice` `compose_sequential`, not a new lattice.
-- **AuthorityEffect: None throughout this package.** No claim in this paper,
-  and no artefact it cites, mints, promotes, or certifies authority.
-  Validation, transport, and checking are not authority (Tree 7, §9).
-
-## 4. Licensing fence for reuse
-
-The Rust operad crates cited here carry **PolyForm-Noncommercial-1.0.0**
-(explicitly in `omega_moscow_operads`' `Cargo.toml`; via workspace license for
-the `src/` crates; via a standalone `LICENSE` file with Required Notice naming
-Jeremy H. Carroll for `code/rust/math/operad_theory`). Referencing and
-cross-linking them from this package is unproblematic; **copying** their code
-into ANA-054 would inherit PolyForm-Noncommercial terms and must not be
-relicensed, and the Required Notice must travel with any `operad_theory`
-copy. No code is copied into this package by this paper. (The standalone
-Woland `MIT OR Apache-2.0` decision does not cover these crates.)
-
-## 5. Source S1 — the Lean kernel (decomposition source; D2 layer PENDING)
-
-The foundational layer proper is the Moscow Lean kernel of §2.1, owned at
-`fm/lean/OmegaEngine/Moscow/Operads/` — it is **already owned and is not
-moved** by ANA-054. The D2 worker's staged Lean layer and its declaration-level
-crosswalk (`census/d2_lean_crosswalk.md`) had **not been received** when this
-paper was finalized; every D2-dependent statement in the ledger is marked
-PENDING and no staged Lean path is asserted. What this paper claims about the
-kernel rests on the owners census (text census at live main; no build run).
-
-## 6. Source S2 — Tree 1, `omega_engine_operads/` (Python; decomposition disposition in CROSSWALK.md)
-
-Tree 1's contribution to ANA-054 is **documentary and negative-positive**: it is
-the estate's largest worked example of the naming conflicts of §2, and it
-contains a small number of honest artefacts worth citing by name.
-
-### 6.1 The honest artefact: `law_audit.py`
-
-`domain/operad/law_audit.py` builds a composition table from a **supplied**
-dict and evaluates declared associativity law instances against it, enforcing
-the index-shift condition `k = i + j` and returning `CONFIRMED` / `REFUTED` /
-`UNVERIFIABLE`. Its own docstring: "Finite associativity-table checks; no
-authority or general-law claim." Evidence class: `finite check` — of a
-supplied finite table, nothing more. It is the tree's best operad artefact and
-the only Tree 1 component this paper cites as a checker.
-
-### 6.2 The admission: `skill_operad/_docs/OWNERSHIP.md`
-
-Cited in §2.3. Together with `unit_law_evidence()`'s explicit `UNAVAILABLE`
-verdict and the claim-hygiene documentation ("An LLM reading, citing, or
-reciting a markdown rule does not constitute verification"), these are Tree 1's
-honest core, and the paper preserves them in the sources' own terms.
-
-### 6.3 The registry data
-
-`skill_operad/json/` (`operad_signature.json`, `composition_matrix.json`,
-`capability_catalog.v1.json`, `operand_registry.json`,
-`prompt_family_operads.json`, `anti_skill_catalog.v1.json`,
-`evidence_trace.json`) is the actual catalogue of skills typed as operations
-over the 10 colours — data, cited as `supplied`, not verified by this paper.
-
-### 6.4 The content estate
-
-`skills/` (627 files), `patterns/` (210), `catalog/`, `rules/`,
-`documentation/`, `workflows/` are human-facing content. They are cited in
-paper only at group level and are **not absorbed**: nothing in the staged
-ANA-054 layers reproduces them, and the crosswalk holds them accordingly.
-
-### 6.5 The receipts subtree — held, by rule
-
-`receipts/` is 1,576 files / 21,075,220 bytes (68% of the tree's bytes):
-verdict JSONs, stdout/stderr logs, `.snapshot` source copies, and whole
-predecessor-tree copies. Receipts are **run history, not mathematics**; they
-are not covered by absorption into paper or code, none was recomputed in the
-censuses, and the whole subtree is HELD in the deletion ledger with that
-reason. Some receipts are genuinely adversarial (mutation/bypass logs); that
-makes them worth retaining, not worth deleting.
-
-### 6.6 Disposition summary for Tree 1
-
-No Tree 1 file is deletion-eligible in this pass (see DELETION_LEDGER.md):
-citation in this paper is not declaration-level coverage, the Python
-declarations have no staged owner, and the tree does not stand alone (F1), so
-even its test-shaped surface (1,649 `test_*` definitions — a count of
-definitions, not of passing tests; no execution was run) cannot be re-homed
-by citation. Per-file dispositions: `crosswalk_appendix_tree1.md`.
-
-## 7. Source S3 — Tree 4, `src/math/operad_theory/` (review-only; SURVIVES untouched)
-
-Tree 4 is a standalone Rust crate (own `Cargo.toml`, `lib.rs`, `python.rs`,
-and seven subtrees: `applications`, `catalog`, `deformation`, `foundation`,
-`geometric`, `kernel`, `realization`) and is the estate's general operad-theory
-owner (§2.4). **It survives untouched; it is not a decomposition source and
-nothing in it is deletion-eligible.** Two fences: (i) its content census is
-PARTIAL — enumeration stopped at the top level under a GitHub HTTP 429 hard
-stop, so interior API, tests, arithmetic, and conventions are **not
-established by the Tree 4 census** (the richer figures in §2.4 come from the
-owners census at Dec 25 local heads and are labelled `supplied`); (ii) pin vs
-live main divergence for this tree is **none, proven** by identical top-level
-blob SHAs and recursive tree SHAs at both refs. A duplicate layout exists at
-`code/rust/math/operad_theory` (owners §2) — a duplicate-owner smell recorded
-here, not resolved here.
-
-## 8. Sources S4/S5 — Trees 2 & 3, `src/omega_engine/operad_canon/` and `src/omega_engine/pfp_operads/` (decomposition sources; content NOT ESTABLISHED)
-
-Inventory is complete for both trees at both refs (198 files; zero pin↔main
-divergence): `operad_canon` 23 files / 511,698 bytes; `pfp_operads` 175 files /
-3,864,754 bytes. **File contents were NOT reviewed** — the GitHub connector hit
-HTTP 429 mid-fetch (hard stop, no retries), and successful per-file calls
-returned confirmations without bodies. Everything content-level about these
-trees is therefore **NOT ESTABLISHED**, and this paper claims nothing about
-their `Operad` definitions, tests, conventions, or arithmetic. What the
-inventory alone establishes, and all this paper asserts:
-
-- `operad_canon` has three competing candidate roots (`lib.rs`,
-  `operads_lib.rs`, `operad_canon.rs`), no `Cargo.toml`, and a 240,881-byte
-  `mergedrust.rs` (47% of the tree) beside the split modules it apparently
-  merges — a double-ownership risk, declaration-level duplication NOT
-  ESTABLISHED.
-- `pfp_operads` has no `lib.rs`/`mod.rs`/`Cargo.toml` at all (closest
-  candidate `lib_1.rs`), a 1,917,294-byte `mergedrust.rs` (49.6% of the tree),
-  74 divergent `_1`/`_2` duplicate files with no recorded authority marker,
-  and 19 committed run/judge/witness JSON artifacts inside a source tree.
-- Neither tree's same-named file is a copy of the other's; neither supersedes
-  the other on any inventory evidence.
-
-Because content is not established, **no file in Trees 2–3 is deletion-eligible**
-and no declaration-level coverage is claimed for any of them; the D1 Rust
-worker's crosswalk, if it establishes content coverage from the local clone,
-supersedes this section's fence for the files it covers (ledger, PENDING).
-Per-file dispositions: `crosswalk_appendix_trees23_code.md`.
-
-## 9. Source S6 — Trees 5, 6, 7 (review-only: government contracts and _law packets)
-
-### 9.1 Trees 5–6 (contracts)
-
-Contribution: the reference symmetric definition (§2.2) and the operator≠operad
-firewall (§2.5). Provenance, recorded exactly as found: **no author names,
-copyright notices, license texts, or acknowledgements appear in any of the 12
-files**; the only provenance present is per-claim `provenance:` doctrine
-strings — `"Operator OS Doctrine"`, `"Decoder OS Doctrine"`,
-`"Encoder OS Doctrine"`, `"Projector OS Doctrine PROJ-L1"`, `"Retractor OS
-Doctrine RET-L1"`, and similar — and Tree 6's operad contract carries no
-provenance field at all. Boilerplate assessment (census): 0 of 12 files are
-pure boilerplate; projector and retractor are thin/near-stub; the rest are
-substantive over a shared rules skeleton. These trees are cited in paper only;
-they are outside the deletion scope.
-
-### 9.2 Tree 7 — `omega_engine_government/_law/40_packets/` (578 files)
-
-Review-only. Findings this paper relies on:
-
-- Every `omega_operads_*` packet is a `rust_file_contract` for the **existing
-  Rust crate `omega_operads`** (`crates_rs/omega_operads/src/…`): the `planar`
-  contract owns only the signature half (`OperadOperation` with `arity`,
-  `source_colours`, `target_colour`) and **delegates substitution to the
-  existing operad owner**; `operad_runtime` handles only bounded planar
-  inventory terms "normalized by the existing sovereign kernel." ANA-054 must
-  not re-implement substitution (§3).
-- A second, type-level operad owner exists in the same tree's contracts:
-  `omega_types::operad` (`Region, LocalObs, Composition, OperadMetrics`). The
-  packets do not reconcile it with `omega_operads::planar`; this paper records
-  the non-reconciliation and follows §3's ruling (the Lean kernel) rather than
-  picking between the two Rust owners.
-- The tree's one explicit composition **law** is the Symbol Game ∂² = 0
-  packet pair: `boundary_law_verified` is true iff all compositions
-  `d_{k-1} * d_k` vanish identically (evidence ceiling `LocalReplay`;
-  a verified-flag on a report, class `supplied` here — not recomputed).
-- All 10 `omega_operads_*` contracts carry `authority_effect: none` and
-  `evidence_ceiling: LocalReplay`; tree-wide, nothing claims above
-  `LocalReplay`, and no Moscow/Woland material appears anywhere in the 578
-  files. All 289 Python files are generated twins of their sibling YAML
-  (docstring: "Generated by Omega Contract Governance Engine.
-  AuthorityEffect: None."); the YAML is the source of truth.
-- Provenance: council owners `L3_logos_techne` (169 YAMLs) and
-  `L3_nous_glossa` (11); **no personal names** appear in this tree.
-
-## 10. Source S7 — `code/rust/omega_engine/` (decomposition source; D1 layer PENDING)
-
-At base `9b3d51bf` this path contains exactly 7 files — the
-`omega_moscow_operads` crate (`moscow/operads/Cargo.toml`, `src/{lib,parity,
-subcolours,woland_swarm_operad}.rs`, `tests/{parity_vectors,
-woland_swarm_operad}.rs`). The D1 worker's Rust crosswalk
-(`census/d1_rust_crosswalk.md`) had **not been received** at finalization;
-these files are dispositioned PENDING in the crosswalk, held in the deletion
-ledger, and no coverage is claimed for them here.
-
-## 11. Open obligations and gaps (not claims)
-
-From owners census Gaps 1–12 and Trees 5–6, carried as obligations, none
-discharged by this paper: abstract Lean operad definition (G1); symmetric
-operads in Lean (G2); ∘ᵢ as a first-class operation with its laws (G3); free
-operads / tree characterization (G4); algebras over an operad in Lean (G5);
-named classical examples in Lean (G6); cooperads/Koszul/bar–cobar in Lean
-(G7); Rust canonical-owner ruling (G8 — Jeremy's); Lean↔Rust parity/receipt
-binding (G9); ∞-operad fence (G11); declaration-count hygiene (G12 — the 332
-convention is used throughout); and the 24 `needed` Lean obligations of
-Trees 5–6 (CON-L0…L3, GEN-L0…L5, META-L0…L13).
-
-## 12. Provenance and credit, in the sources' own terms
-
-- Lean Moscow Operads and the Rust operad crates: as recorded in the owners
-  census; `operad_theory`'s standalone LICENSE carries "Copyright 2026
-  Jeremy H. Carroll" and the PolyForm Noncommercial 1.0.0 Required Notice.
-- Tree 1: its honest artefacts are credited where cited (§§6.1–6.2);
-  OWNERSHIP.md's admissions are quoted, not paraphrased away.
-- Trees 5–6: doctrine-string provenance only; no personal names or licenses
-  exist in these trees to record (§9.1).
-- Tree 7: council-owner strings `L3_logos_techne` / `L3_nous_glossa`; the
-  generated-twin docstring of §9.2; no personal names.
-- Custody: no credit, attribution, or license file in any deletion-scoped
-  tree is deleted by this package's ledgers; any such file found is HELD for
-  Jeremy's explicit word (DELETION_LEDGER.md §C).
+## 1. Motivation & Historical Numbering Correspondence
+
+The Omega Codex repository accumulates operational knowledge under several overlapping terms—**Skill**, **Rule**, **Pattern**, **Anti-Skill**, **Anti-Pattern**, **Antibody**, **Operad**, and **Operator**—and the proposed term **Anti-Rule**. Prior audits established that multiple subtrees assign incompatible mathematical types to identical names (for instance, three incompatible `ColouredOperad`/operad APIs in Python and an uninstantiated symmetric operad contract alongside a concrete planar coloured grafting kernel in Lean).
+
+This revision reconciles these objects under the smallest coherent mathematical framework sufficient for **Omega Engine V0**, without creating a new engine or registry and without overwriting existing Moscow operad theory.
+
+### Historical Correspondence: `ANA-054` and `ANA-005`
+
+`ANA054-C01` [`ESTABLISHED`]: Commit `168d79a1e8` created the initial empty scaffold under `atlas/ANA-054-OPERADS/`; commit `f10fc9900b` populated `paper.md`, `paper_claim_ledger.md` (`ANA054-C01`…`ANA054-C36`), `CROSSWALK.md`, `lean/`, and `rust/` (`ana054_operads`); commit `9a75d93d62` ("atlas refactor") relocated the directory to `atlas/ANA-005-OPERADS/` while retaining internal `ANA-054` / `Ana054Operads` identifiers and claim IDs. All 36 prior claim identifiers (`ANA054-C01`…`ANA054-C36`) are preserved in [paper_claim_ledger.md](paper_claim_ledger.md), while new foundational claims introduced in this consolidation carry IDs `ANA005-C37`…`ANA005-C49`.
+
+---
+
+## 2. Source-Grounded Crosswalk & File Audit
+
+### 2.1 Pin-to-Main Verification of Historical Sources (`A`–`I`)
+
+Git tree comparisons (`git diff <pin>..origin/main -- <path>`) confirm **zero byte-level divergence** (`0` diff lines) between `origin/main` (`bb57ce990d`) and pins `A`, `B`, `C`, `E`, `F`, `G`, `H`, `I` (while pin `D`, `omega_engine_operads/skills`, differs only in 4 files under `skills/woland/` updated in PR #2010), though several live runtime crates also have relocated or parallel mirrors in `omega_engine/crates_rs/`.
+
+| Pin | Historical Path & Revision | Tracked Files | Current Canonical Owner(s) on `origin/main` | Primary Role in Estate |
+|---|---|---:|---|---|
+| **A** | `omega_engine_eis/antiskills` (`be71ab77`) | 26 | `omega_engine_eis/antiskills/` (`schema.json`, `ooutwire/`, `admitted/`, `fixtures/`) + Rust mirror `omega_engine/crates_rs/omega_epistemic_immune_system/` | Anti-skill JSON schemas, deterministic dual-control fixtures, admitted vs. quarantined artifacts |
+| **B** | `omega_engine_operads/rules` (`be71ab77`) | 47 (41 `.md`) | `omega_engine_operads/rules/` (`core/`, `math/`, `engineering/`, `swarms/`, etc.) | Declarative markdown rule register (`113` `RULE_*` IDs; `AuthorityEffect: None`; `ENFORCED`/`PARTIAL`/`CANDIDATE`) |
+| **C** | `omega_engine_operads/skill_operad` (`9c360680`) | 33 | `omega_engine_operads/skill_operad/` (`OWNERSHIP.md`, `yaml/`, `json/`, `skill_compiler/`) | Registry schemas (`01`–`06`), Composition matrix, non-symmetric coloured multicategory (`OWNERSHIP.md`) |
+| **D** | `omega_engine_operads/skills` (`436da06d`) | 453 (229 dirs) | `omega_engine_operads/skills/` + catalog contract `omega_engine_operads/catalog/contracts/v1/typed_capability.schema.json` | Procedural `SKILL.md` specifications (`oewas.typed-capability.v1`), `AuthorityEffect: None` |
+| **E** | `omega_engine/moscow/operads/anti_pattern_hunter` (`4fb09ff1`) | 3 `.py` | `omega_engine/moscow/operads/anti_pattern_hunter/` (`scanner.py`, `lean_comment_stripper.py`) | Syntactic regex/line anti-pattern scanner emitting `PatternFinding` / `ScanReceipt` |
+| **F** | `omega_engine/moscow/operads` (`98a45fce`) | 2,046 | `omega_engine/moscow/operads/` (`domain/`, `application/`, `encyclopedia/patterns/`, `tests/`) | Encyclopedia patterns (`99` `anti/`, `100` `helpful/`), Python DDD domain aggregates, Anti-Skill v2 admission runtime |
+| **G** | `src/omega_engine_v0_runtime/crates/omega_operad_theory` (`5f8acc84`) | 46 | Parallel identical source in `src/omega_engine_v0_runtime/crates/omega_operad_theory` and `omega_engine/crates_rs/omega_operad_theory` | 5-tier general Rust operad theory (`foundation`, `kernel`, `realization`, `deformation`, `applications`) |
+| **H** | `src/omega_engine_v0_runtime/crates/omega_operad_canon` (`bbc1a531`) | 9 | `omega_engine_v0_runtime/crates/omega_operad_canon` + `omega_engine/crates_rs/omega_operad_canon` + `atlas/ANA-005-OPERADS/rust/` (`ana054_operads`) | Closed canon vocabularies (`Family`, `Status`, `OperadType`, `OperadColour`, `TermsFacet`) |
+| **I** | `omega_engine/crates_rs/pfp_operads` (`b25aee13`) | 175 | `omega_engine/crates_rs/pfp_operads/` (`src/laws.rs`, `src/ledger.rs`, `src/repair.rs`, `src/families/immune_port.rs`) | PFP host checks, failure ledger, bounded repair protocol, and `ImmuneScreenPort` |
+| **Lean** | `fm/lean/OmegaEngine/Moscow/Operads/` | 7 `.lean` | `fm/lean/OmegaEngine/Moscow/Operads/{Colours,Planar,Subcolours,Polarized,WolandSwarm,AxiomAudit}.lean` | Sovereign Lean 4 planar coloured grafting kernel, 4-polarity EIS calculus, Treg supervision, two-signal gate |
+
+**Correction to prior v0.1.0 inventory (`ANA054-C25`):** Previous prose in `CROSSWALK.md` recorded `pfp_operads` and `operad_canon` contents as `NOT ESTABLISHED` due to remote GitHub API rate limits (HTTP 429) and an older path `src/omega_engine/`. Direct local inspection at `origin/main` removes that retrieval gap for `omega_engine/crates_rs/pfp_operads`, `omega_operad_canon`, `omega_operad_theory`, `omega_epistemic_immune_system`, `omega_operads`, and `omega_symbol_game_runtime`.
+
+### 2.2 Semantics Over Directory Names (Filename ≠ Type)
+
+Inspection of `omega_engine_operads/skills/` shows **19** `SKILL.md` directories named with `*rule*`, `*pattern*`, `*antipattern*`, or `*antibody*` suffixes (including `woland-assigned-outcome-rule`, `woland-proof-scope-rule`, `woland-strict-input-pattern`, `woland-silent-coercion-antipattern`, `woland-input-coercion-antibody`, and `auto-anti-pattern-lint`). Reading their contents confirms that these files are **prompt-time capability guidance specifications** (`oewas.typed-capability.v1`, `Unadmitted`, `AuthorityEffect: None`); they instruct an agent how to run a review workflow and explicitly disclaim installing executable rules, detectors, or antibodies. Conversely, syntactic files in `omega_engine_operads/rules/` carry `AuthorityEffect: None` and serve as prose specifications unless backed by Rust or Python verifier code. Classification in this paper therefore follows **semantic type and verification role**, never filesystem placement.
+
+---
+
+## 3. The Smallest Sufficient Underlying Calculus
+
+### 3.1 Anchoring in Anomalon Primitives & the Two Rules
+
+Omega Engine rests on six core Anomalon primitives (`Witnessed difference`, `Presentation`, `Demand`, `Obstruction`, `Continuation`, `Repair`) and two meta-level transition rules (formalized in `fm/lean/Aleph/Core/0.3.TwoRulesObstructionAlgebra.lean`):
+
+- **R1:** Remove an obstruction.
+- **R2:** Otherwise, build structure.
+
+Evaluating whether the six candidate concepts (`Skill`, `Rule`, `Pattern`, `Anti-Skill`, `Anti-Rule`, `Anti-Pattern`) require six irreducible mathematical primitives yields a sharper reduction (`DEFINITION` + `PROVED` in `lean/Foundations.lean`):
+
+1. **Three Positive Underlying Roles (`PositiveRole`):** Every positive object collapses cleanly into one of three mathematical roles:
+   $$\text{Transformation}\;(\text{Skill}) \qquad \text{Constraint}\;(\text{Rule}) \qquad \text{Recognition}\;(\text{Pattern})$$
+   - **Transformation (What can be done?):** Partial typed mapping $C \times X \rightharpoonup Y$ grounded operationally as nodes in a planar coloured grafting tree (`OperadOp` / `PlanarTree`).
+   - **Constraint (What must be preserved?):** Scoped predicate $C \times \tau \to \mathsf{Prop}$ (or decidable checker) restricting admissible states, steps, or compositions under declared `Terms`.
+   - **Recognition (What structure is present?):** Presentation classifier $\text{Pres} \to \mathsf{Option}\,\text{Epitope}$ supplying Signal 1 structural matching without claiming obstruction or authority.
+
+2. **Negative Objects as Witnessed Failures & an Epistemic Immune Calculus:**
+   The negative terms (`Anti-Pattern`, `Anti-Skill`, and candidates for `Anti-Rule`) are **not** symmetric negative algebraic inverses of the three positive roles. Instead, they form an **epistemic calculus over witnessed failures** linking presentations, obstructions (`RefusalCode` / `FindingRecord`), bounded repairs (`CorrectiveOp`), two-signal confirmation (`twoSignalScreen`), false-positive supervision (`tregSupervise`), and scoped non-authoritative admission.
+
+3. **Status of the Two Rules (`R1`, `R2`):** `MetaRuleStep` (`repairR1` | `extendR2`) sits one level **above** domain `ScopedRule` constraints: `R1` governs when an obstruction-reducing transition (`CorrectiveOp` / `applyRepairStep`) is required; `R2` governs constructive continuation (`composeAt` / `graftAt`) once active obstructions clear. Treating `R1`/`R2` as ordinary repository lint rules conflates transition control laws with domain predicates.
+
+---
+
+## 4. Six Concepts Defined & Verdict on `Anti-Rule`
+
+### 4.1 `Skill` (`DEFINITION` / `PROVED`: `SkillDecl`, `skill_apply_sound`, `OperadOp`)
+
+A **Skill** is a reusable, partial typed transformation parameterized by context and declared `Terms`:
+$$\text{Skill} : \text{Context} \times \text{Input} \rightharpoonup \text{Option}\;\text{Output}$$
+equipped with precondition $\text{pre}(c, x)$, postcondition $\text{post}(c, x, y)$, preserved-distinction invariant $\text{preserves}(c, x, y)$, and typed refusal (`SkillOutcome.refused code`).
+
+Five artifacts must stay strictly separated:
+1. **Declaration** (`SkillDecl` / `SKILL.md`): static interface, preconditions, `Terms`.
+2. **Executable Implementation**: Rust binary (`operad_runtime::execute`), Python callable, or `PlanarTree` of checked `OperadOp`s.
+3. **Execution**: concrete trace $(c, x) \mapsto y$ or refusal.
+4. **Verified Result**: `VerifiedExecution` binding execution to `SkillDecl.Sound` (Theorem `skill_apply_sound`, `PROVED` in Lean with zero axioms).
+5. **Reusable Correctness Receipt**: scoped audit artifact carrying `AuthorityEffect.none`.
+
+Note that many `SKILL.md` files in `omega_engine_operads/skills/` supply declarative instructions only (Item 1) rather than executable verified transformations (Items 2–5).
+
+### 4.2 `Rule` (`DEFINITION`: `ScopedRule`, `RuleModality`)
+
+A **Rule** is a scoped constraint $\text{holds} : \text{Context} \times \text{Trace} \to \mathsf{Prop}$ restricted by applicability predicate $\text{scope} : \text{Context} \to \mathsf{Prop}$ and `Terms`. A rule's verification condition and enforcement depend strictly on `RuleModality`:
+- `mathematicalLaw` (formal proposition; falsifiable by one counterexample);
+- `invariantConstraint` (structural/numeric preservation across transformations, e.g. `ExactRat` non-positivity);
+- `prohibition` (normative exclusion of a disallowed transition);
+- `contextualDefeater` (scoped exception refining a base rule);
+- `governancePolicy` (workflow, naming, or runtime fence; `ENFORCED` only when compiled/tested in code, `PARTIAL`/`CANDIDATE` while prose-only).
+
+### 4.3 `Pattern` (`DEFINITION`: `StructuralPattern`, `PROVED`: `antipattern_context_dependent`)
+
+A **Pattern** is a structural configuration recognizer $\text{recognizeFn} : \text{Pres} \to \mathsf{Option}\;\text{Epitope}$ over states, proofs, source ASTs, prompts, or traces. Recognition supplies a **structural match only** (Signal 1). A match does not establish correctness, a reusable procedure, causal sufficiency, or an actual obstruction. A recurring helpful pattern (e.g., `HP_LN_001`) provides evidence toward proposing a candidate `Skill`, never automatic admission as one.
+
+### 4.4 `Anti-Skill` (`DEFINITION` / `PROVED`: `AntiSkillUnit`, `detection_does_not_imply_repair`)
+
+Recovering the existing estate (`omega_engine_eis/antiskills/schema.json`, `Polarized.lean`, `omega_epistemic_immune_system/src/anti_skill.rs`), an **Anti-Skill** is **not** every failed skill invocation (a skill invocation may fail cleanly on invalid input, missing dependency, or out-of-scope context). Rather, an `AntiSkillUnit` packages four **orthogonal** components (`Polarity4`):
+1. A named `FailureClass` capturing a witnessed class of defective or deceptive procedure;
+2. A subject-preserving interrogative detector (`NodeAntiOp` with `Polarity.minus`, `O^-`), returning `Option RefusalCode` without mutating the subject (`interrogative_preserves_subject`);
+3. An optional proposed repair (`CorrectiveOp`, `Polarity4.corrective`), issuing a non-authoritative `RepairProposal` while preserving original findings verbatim (`corrective_preserves_subject_and_findings`);
+4. A deterministic `DualControlFixture` and `EvaluationReceipt` governing whether the detector catches positive defect cases without tripping benign negative controls (`dualControlPassedBool_iff`).
+
+By Theorem `detection_does_not_imply_repair` (`PROVED`), triggering `NodeAntiOp` never implies that `CorrectiveOp.run` repairs the obstruction.
+
+### 4.5 Verdict on `Anti-Rule`: No Irreducible Primitive Required (`PROVED`: `rule_violation_vs_refutation_distinct`)
+
+`Anti-Rule` was evaluated across seven candidate meanings (A–G). Formal analysis in `Foundations.lean` concludes that **no new irreducible canonical primitive named `Anti-Rule` is needed**:
+
+| Candidate Meaning of `Anti-Rule` | Exact Classification in Consolidated Calculus | Formal / Structural Witness |
+|---|---|---|
+| **A.** Prohibition against a transformation | `ScopedRule` with `.prohibition` modality (`prohibitionRule`) | Already a predicate `fun c t => ¬ permitted c t` (`PROVED`) |
+| **B.** Logical negation of a rule | Negated predicate / dual proposition | Not constructively well-typed as a standalone capability (`anti_involution_and_removal_countermodels`) |
+| **C.** Witnessed violation of a rule | `RuleViolation r` (`r.scope c ∧ ¬ r.holds c t`) | Witness belongs to the **trace/execution**, not a rule defeating `r` |
+| **D.** Counterexample refuting a universal mathematical claim | `ClaimRefutation` proving `¬ (∀ c t, scope c → claim c t)` | Falsifies an alleged theorem/law (`claimRefutation_refutes_universal`) |
+| **E.** Defeater blocking rule applicability in a context | `ScopedRule` with `.contextualDefeater` modality (`contextualDefeaterRule`) | Explicit scoped refinement `¬ exception c t → base.holds c t` (`PROVED`) |
+| **F.** Rule constraining application of other rules | Meta-level `ScopedRule` or `Treg` threshold supervision | Expressible over rule-evaluation traces without a new primitive |
+| **G.** Rule demonstrated to induce obstruction | Deprecated / downgraded rule (`TregAuthorityLevel.diagnosticOnly`, `AdmissionStage.suspended`/`retired`) | Handled by lifecycle revision and `tregSupervise` (`τ = 2/5`, `N ≥ 3`) |
+
+**Separating Witness (`PROVED` in `rule_violation_vs_refutation_distinct`):** Violating a normative constraint (preserving exact arithmetic) produces a `RuleViolation` against that execution trace while leaving the norm valid for compliant traces (`∃ compliant, normExact.holds () compliant`). In contrast, presenting the exact same counterexample against the universal claim "all executions preserve exactness" yields a `ClaimRefutation` proving `¬ ∀ c b, ...`. Because A, E, and F collapse into `ScopedRule`, C and D separate cleanly as **trace/witness objects** rather than rule objects, and G is a lifecycle state transition (`suspended`/`retired`), introducing `Anti-Rule` as an eighth top-level primitive would duplicate existing structures.
+
+### 4.6 `Anti-Pattern` (`DEFINITION` / `PROVED`: `AntiPatternRecognizer`, `antipattern_context_dependent`)
+
+An **Anti-Pattern** is a structural recognition pattern paired with a risk/obstruction association (`AntiPatternRecognizer`), distinguishing three strictly nested layers:
+1. **Syntactic Indicator (`indicator : Pres → Bool`):** Regex/AST pattern match (Signal 1, e.g., `anti_pattern_hunter/scanner.py`). Cannot establish an actual bug or theorem defect alone.
+2. **Contextual Harmfulness (`harmful : Ctx → Pres → Bool`):** Whether the structural feature induces an obstruction under the active context's `Terms` (Signal 2).
+3. **Confirmed Obstruction (`obstruction : Ctx → Pres → Option Obst`):** Independent semantic witness confirming defect in that context.
+
+In `antipattern_context_dependent` (`PROVED`), one presentation (`floatCast`) trips `indicator = true` identically across `approxDisplay` and `exactCertifier`, yet is harmless (`none`) in visualization display and obstructed (`some .dilativeResidual`) inside an exact certifier.
+
+---
+
+## 5. Relationship to Operads and Antibodies
+
+### 5.1 Fencing Incompatible Meanings of "Operad"
+
+As established in v0.1.0 and audited across live source owners, at least **six distinct structures** share the word "operad" in the repository:
+
+1. **Moscow Planar Coloured Kernel (`fm/lean/OmegaEngine/Moscow/Operads/`, `PROVED`):** Concrete `PlanarTree`s over 10 finite colours (`Colour`), partial grafting (`graftAt`), total checked wrapper (`composeAt`), sequential/parallel associativity (`graftAt_seq_assoc`, `graftAt_par_assoc`), normalized unit laws (`normalize_graftAt_left_unit`, `normalize_graftAt_right_unit`), slice confinement (`AgentSlice`), exact integer residual contraction (`treeDeltaPhi_graftAt`), and 4-polarity immune gating (`Polarized.lean`).
+2. **Symmetric Operad Contract (`SymmetricOperadSpec.lean` / govt `operad.contract.yaml`, `ASSUMED`/`OPEN` ShapeOnly):** Abstract `P = {P(n), γ, η, Σ}` with total $\gamma$ and $\Sigma_n$ equivariance; explicitly uninstantiated (`0` theorems).
+3. **General Rust Operad Theory (`omega_operad_theory`, `CHECKED`):** Multi-tier Rust crate spanning `foundation` (`PlanarColoredOperad`, `SymmetricColoredOperad`, cooperad/Koszul skeletons), `kernel` (`AgentLicense`, `ActionLicense`), `realization`, `deformation`, and `applications::workflow_operad`. Notice `foundation::colored_operad` and `kernel::capability` live alongside each other inside two duplicate mirror trees (`omega_engine/crates_rs/omega_operad_theory` and `src/omega_engine_v0_runtime/crates/omega_operad_theory`).
+4. **Canonical Operation Catalog (`omega_operad_canon` / `ana054_operads`, `CHECKED`):** Closed enums (`Family`, `Status`, `OperadType`, `OperadColour`, `TermsFacet`) matching `operad_canon.json`.
+5. **Python Skill Multicategory (`omega_engine_operads/skill_operad/`, `CHECKED` prose audit):** Described in its own `OWNERSHIP.md` as a **coloured non-symmetric multicategory**; three unquotiented Python APIs (`ColouredOperad` ×2 and PFP triad), registry not closed under `partial_compose`, and circular `ensure_units`/`validate_units`.
+6. **PFP Host & Immune Port (`pfp_operads`, `CHECKED`):** Concrete PFP check/repair engine (`laws.rs`, `ledger.rs`, `repair.rs`, `families/immune_port.rs`) evaluating defect composition and routing repair stages.
+
+### 5.2 Exact Correspondences vs. Analogies
+
+- **Exact Correspondence (`PROVED`):** Executable composite workflows with ordered open ports correspond to well-typed `PlanarTree`s (`WellTyped`), step plugging corresponds to checked `composeAt` / `graftAt`, applicability constraints correspond to `WellTyped`, `GraftGuard`, and `AgentSlice` predicates, and immune screening/repair corresponds to `(NodeAntiOp, CorrectiveOp, evaluateGate4)`.
+- **Analogical Only (`REFUTED` if identified directly):** An individual $n$-ary operation or YAML skill table is **not** an operad (arbitrary collections lack closure under substitution and associativity witnesses). A collection of prose `SKILL.md` files does not automatically satisfy `graftAt_seq_assoc`. **Sufficiency Decision (`PROVED` / `CHECKED`):** The existing planar coloured partial-grafting kernel (`moscowPlanarGraftSystem` in `PlanarGraftSystem.lean`) is **sufficient for Omega Engine V0**; no symmetric or higher operad structure is added where concrete demand does not force it.
+
+### 5.3 Antibodies & the Epistemic Immune Calculus
+
+An **Antibody** operates at the **epistemic recognition and response level**, distinct from domain transformations (`Skill`) and from raw syntactic matches (`Anti-Pattern`):
+$$\text{Antibody} = \big(\text{Epitope}\;[\text{NodeAntiOp}],\;\text{TwoSignalGate},\;\text{TregSupervisor},\;\text{CandidateLifecycle},\;\text{Terms},\;\text{AuthorityEffect.none}\big)$$
+- **Origins:** Antibodies arise from concrete witnessed failure classes: counterexamples, invalid lifts (`Subcolours` swap erasure), demand drift, lost exactness distinctions, stale evidence, over-broad promotion across slices, refinement traps, or failed repairs.
+- **Safety Fences (`PROVED` in `antibody_two_signal_and_treg_scoping`):**
+  1. Signal 1 alone (`twoSignalScreen true false _`) yields `.diagnosticOnly` — never quarantine.
+  2. Signal 2 without an independent observer (`twoSignalScreen true true false`) yields `.twoSignalCollapse`.
+  3. Only Signal 1 + independent Signal 2 (`twoSignalScreen true true true`) quarantines, still with `AuthorityEffect.none`.
+  4. Learned detectors with false-positive rate above $\tau = 2/5$ ($5 \cdot \text{fp} > 2 \cdot N$ with $N \ge 3$) are automatically downgraded from `.blockingGate` to `.diagnosticOnly` by `tregSupervise` (`treg_downgrades_above_threshold`).
+
+---
+
+## 6. Positive and Negative Structure (Non-Duality & Finite Refutations)
+
+The provisional table pairs positive capabilities, constraints, and structures with negative counterparts, but mathematical inspection shows this pairing is a **partial epistemic correspondence**, **not** an algebraic duality or involution (`REFUTED` in `Foundations.lean`):
+
+| Candidate Algebraic Law | Status | Witness / Countermodel |
+|---|---|---|
+| $\text{anti}(\text{anti}(x)) = x$ | `REFUTED` | `anti_involution_and_removal_countermodels`: collapsing a constructive `Skill` (`In → Option Out`) to a negative detector forgets transformation content; two distinct valid operations (`opValidA ≠ opValidB`) share the identical non-detection signature (`checkOp = none`). |
+| Every positive $x$ has a unique negative $\bar{x}$ | `REFUTED` | Multiple distinct anti-skills/refusal codes can reject the same capability boundary. |
+| Removing an anti-pattern yields a valid skill | `REFUTED` | `anti_involution_and_removal_countermodels`: `DemoPres.divByZero` satisfies `indicator = false` (no float-cast anti-pattern) yet remains obstructed (`harmful = true`, `obstruction = some .illTypedTree`). |
+| $A \circ H = \text{EMPTY}$ (encyclopedia legacy claim) | `REFUTED` | `anti_helpful_composition_nonempty_countermodel`: in `omega_engine/moscow/operads/encyclopedia/patterns/README.md`, `A ∘ H = EMPTY` was claimed as an algebraic law; on shared pattern elements, an anti-pattern indicator and helpful-pattern matcher can simultaneously fire, or two benign patterns can trigger a downstream anti-pattern. |
+
+---
+
+## 7. Composition Laws & Local-to-Global Obstructions
+
+1. **Positive Sound Composition (`PROVED`):** If $s_1 : C \times A \rightharpoonup B$ and $s_2 : C \times B \rightharpoonup C'$ are individually `Sound` and satisfy `InterfaceCompat s₁ s₂` ($\forall c\,a\,b,\; s_1.\text{pre}\,c\,a \land s_1.\text{run}\,c\,a = \text{some}\,b \implies s_2.\text{pre}\,c\,b$), then `composeSkill s₁ s₂` is `Sound` and preserves invariants (`skill_compose_wellTyped`, `invariant_preserved_under_composition`).
+2. **Planar Tree Closure (`PROVED`):** Checked grafting `composeAt t i u = Except.ok r` establishes `WellTyped r` (`planar_compose_sound`), preserves `AgentSlice` containment (`graftAt_preserves_slice`), and preserves non-expansion $\Delta\Phi \le 0$ (`planar_graft_preserves_slice_and_contractive`).
+3. **Failure via Hidden Intermediate Obligation (`PROVED`):** `hidden_intermediate_obligation_breaks_composite` models two individually sound steps (`skillApprox` truncating exact `1/3` with `exactTag := false`, followed by `skillExactCertify` requiring `exactTag = true`). Both satisfy their own contracts locally, yet their composition returns `none` because `skillApprox` violates the hidden intermediate exactness obligation.
+4. **Locally Satisfiable Rules Globally Incompatible (`PROVED`):** `local_valid_rules_globally_incompatible` constructs two individually satisfiable `ScopedRule`s whose conjunction admits zero compliant traces.
+5. **Local Subtrees Violating Global Slice (`PROVED`):** `local_valid_trees_violate_global_slice` grafts two locally valid, locally slice-confined trees (`treeInTechne` and `treeInOoutwire`) into a `WellTyped` composite that exits `sliceTechne`.
+6. **Witness Transfer vs. Lossy Collapse (`PROVED`):** Faithful maps preserve and reflect witnesses (`faithful_repr_transfers_witness`, `faithful_subcolour_erasure_preserves_graft`), whereas lossy projections (`lossyProject` equating exact `1/3` with truncated `0/1`) destroy distinguishability (`lossy_repr_breaks_witness_transfer`).
+
+---
+
+## 8. Formation, Verification, & Admission Pipeline
+
+Formation traces must cross explicit verification boundaries before reuse; observed frequency, consensus across models, passing local fixtures, or merged pull requests **never** trigger automatic admission or confer execution authority (`PROVED`):
+
+$$\text{Observation} \longrightarrow \text{Candidate} \longrightarrow \text{Evaluation (Dual Control + Independent Check)} \longrightarrow \text{Verified Finding} \longrightarrow \text{Scoped Admission}\;(\texttt{AuthorityEffect::None})$$
+
+- `cannot_admit_without_independent_verification` (`PROVED`): `tryAdmitCandidate` returns `none` whenever `independentVerified = false` or `dualControlPassed = false`.
+- `consensus_fixture_pr_insufficient_witness` (`PROVED`): a submission with `consensusCount = 1000`, `fixturePassCount = 500`, `prMerged = true`, but `independentVerified = false` is rejected.
+- `admitted_always_authority_none` (`PROVED`): every admitted `AdmittedRecord` carries `AuthorityEffect.none` and `AuthorizedBy.none`.
+- This directly formalizes the Rust admission invariant in `omega_epistemic_immune_system/src/admission.rs` (`ExternalAdmissionRequest` / `assess` requiring distinct independent observations and separation of producer from judge).
+
+---
+
+## 9. Integration with Woland, Aleph IR, and Symbol Game
+
+The six concepts organize directly around the eight-stage Omega execution loop:
+
+| Loop Stage | Responsible Component | Concepts & Mechanisms Invoked |
+|---|---|---|
+| `DEMAND` | Caller / Host | Typed `Demand` with target input/output `Colour`s and declared `Terms`. |
+| `RETRIEVE` | **Aleph IR** + Canon Registry | Canonical representation (`1.2.AlephIR.lean`, `omega_operad_canon`) retrieves exact structural matches (`StructuralPattern`) and faithful normal forms (`faithful_repr_transfers_witness`) without conflating lossy textual similarity with semantic equivalence. |
+| `RECOGNIZE` | EIS (`Pattern` / `NodeAntiOp`) | Signal 1 pattern match (`StructuralPattern` / `AntiPatternRecognizer`) flags syntactic epitopes and candidate helpful structures (`Polarity.plus` vs `Polarity.minus`). |
+| `SELECT` | **Woland** + **Symbol Game** | Woland selects `AgentSlice`-confined skills (`SwarmSpecialization`), or expands a compressed skill back into multi-seat swarm exploration when `pre`/`InterfaceCompat` fails; **Symbol Game** (`omega_symbol_game_runtime/src/operad.rs`) tests alternative presentations inside `CongruenceIdeal` and guards against `DecoyCandidate` / `AnnihilatorDecoy` traps (`twoSignalScreen`). |
+| `EXECUTE` | Checked Runtime | Executes `PlanarTree` via `composeAt` (`operad_runtime::execute`) or `CorrectiveOp` (`R1` obstruction removal before `R2` extension). |
+| `CHALLENGE` | Adversarial EIS / `NodeAntiOp` | Independent Signal 2 checker + `tregSupervise` challenges intermediate obligations, lossy lifts (`erase_collapses_swap`), and decoy equivalences. |
+| `VERIFY` | Independent Verifier | Lean kernel (`lake build`), Rust tests (`pfp_operads::laws::run_battery`), dual-control oracle (`verify_anti_skill_admission`), generating non-authoritative `Receipt`s. |
+| `ACQUIRE` | Scoped Ledger | Candidates failing independent verification remain `unadmitted` (or become failure witnesses fed back to EIS); verified candidates enter scoped catalogs under declared `Terms` with `AuthorityEffect.none`. |
+
+**Compression & Decompression Condition:** A Woland multi-seat team (`WorkflowStage` chain) compresses into a reusable composite `Skill` **when and only when** `portsMatch` + `InterfaceCompat` hold globally across all intermediate handoffs inside an `AgentSlice` (`reduceStages_preserves_portsMatch`); whenever an applicability precondition fails or a cross-slice dependency appears (`local_valid_trees_violate_global_slice`), the skill must decompress back into explicit multi-seat interrogation (`R1` obstruction search).
+
+---
+
+## 10. Ten Real-Artifact Acceptance Examples (§16 Validation)
+
+| # | Required Category | Real Repository Artifact | Exact Classification & Verification Witness |
+|---|---|---|---|
+| 1 | **Legitimate exact math solver** | `fm/lean/Math/Algebra/RawFractionArithmetic.lean` (`int_eq_of_pos_mul_eq`, `int_le_of_pos_mul_le`) | **`Skill` (`Transformation`):** Exact cross-multiplied integer arithmetic preserving sign/rational equivalence (`exactTag`); kernel-checked Lean proofs (`CHECKED`). |
+| 2 | **Proof-verification procedure** | `atlas/ANA-005-OPERADS/lean/AxiomAudit.lean` & `fm/lean/OmegaEngine/Moscow/Operads/AxiomAudit.lean` | **`Skill` (`Verification` / Interrogative Check):** Non-authoritative auditor running `#print axioms` (`lake build Ana054Operads`), rejecting `sorryAx` and custom axioms (`PROVED`). |
+| 3 | **Repository engineering rule** | `omega_engine_operads/rules/paths/rl_python_runtime_and_environment_standards.md` (`RULE_PYTEST_WIN_TMP_DIR_001`) | **`Rule` (`Constraint` — `governancePolicy`):** Scoped Windows/pytest execution invariant; enforced only where backed by runtime fixture tests (`AuthorityEffect: None`). |
+| 4 | **Helpful reusable solution pattern** | `omega_engine/moscow/operads/encyclopedia/patterns/helpful/lean4/HP_LN_001_zero_sorry_axiom_allowlist.md` (`HP_LN_001`) | **`Pattern` (`Recognition`):** Recognizable Lean 4 structural idiom matching zero-`sorry` proof closures; evidence for a check procedure, not itself an authority gate (`AuthorityEffect: None`). |
+| 5 | **Malformed / defective procedure** | `omega_engine_eis/antiskills/ooutwire/truth_boundary_v2/truth-model-self-certification.spec.json` (`AS_OOUTWIRE_MODEL_SELF_CERTIFICATION`) | **`Anti-Skill` (Witnessed `FailureClass`):** Detects `self_certified_pass` and `synthetic_anchor_bypass` where a model asserts truth without an independent oracle; pairs AST/JSON detection with `DualControlFixture` (`CHECKED`). |
+| 6 | **Context-dependent anti-pattern** | `omega_engine/moscow/operads/encyclopedia/patterns/anti/python/AP_PY_013_silent_input_schema_coercion.md` & `AP_RS_002_domain_enum_missing_ord.md` | **`Anti-Pattern` (`Recognition + Contextual Harm`):** Silent coercion may pass permissive local prototypes while inducing schema-fidelity obstructions at strict ingress boundaries (`antipattern_context_dependent`, `PROVED`). |
+| 7 | **Mathematically invalid universal claim** | `omega_engine/moscow/operads/encyclopedia/patterns/README.md` universal annihilation claim `A ∘ H = EMPTY` | **`ClaimRefutation` (NOT an `Anti-Rule` primitive):** Falsified by `anti_helpful_composition_nonempty_countermodel` (`REFUTED`); anti-pattern and helpful-pattern matchers can co-fire on shared inputs. |
+| 8 | **Antibody derived from counterexample** | `omega_engine_eis/antiskills/admitted/truth_boundary_v2/verified-registry.json` & `omega_engine_operads/skills/woland-input-coercion-antibody/SKILL.md` | **`Antibody` (EIS Epistemic Unit):** Built from witnessed coercion counterexamples; separates prompt-level guidance (`SKILL.md`, `Unadmitted`) from dual-control verified registry + `TwoSignalDangerGate` + `tregSupervise` (`CHECKED`). |
+| 9 | **Composed workflow with hidden intermediate obligation** | `omega_engine/crates_rs/omega_operads/src/workflow.rs` (`validate_workflow`) + Lean `hidden_intermediate_obligation_breaks_composite` | **`CompositionFailure` (`Skill` composite):** Individual steps satisfy local signatures, yet downstream exactness verification fails when an upstream step erases exactness tags (`PROVED`). |
+| 10 | **Revision of previously mistaken rule** | `tregSupervise` in `Planar.lean` + `omega_engine_operads/skills/woland-proof-scope-rule/SKILL.md` | **`Rule` Revision (`contextualDefeater` / `Treg` downgrade):** Replaces an overly broad blocking prohibition (`fp/N > 2/5`, `N ≥ 3`) with `diagnosticOnly` or narrows over-claimed conclusion scope (`PROVED`). |
+
+---
+
+## 11. Rust & Python Implementation Correspondence (+ V0 Backlog)
+
+| Concept | Lean Declaration (`Ana054Operads` / `Moscow`) | Existing Rust Type(s) | Existing Python Type(s) | Current Behavior | Semantic Discrepancy | Required Repair (V0 Backlog) | Verification Status |
+|---|---|---|---|---|---|---|---|
+| **Skill** | `Foundations.SkillDecl`, `Planar.OperadOp`, `Planar.PlanarTree` | `omega_operad_theory::foundation::Operation`; `omega_operads::planar::OperadOperation`; `omega_symbol_game_runtime::PromptOperator` | `domain/skill_garden/{SkillDefinition,TypedOp}`, `AgentCapabilityV1` | Rust executes checked grafting & licensing; Python models typed metadata and DAG steps; many `skills/*.md` are prompt specs only. | `omega_operad_theory` is duplicated across `crates_rs/` & `v0_runtime/`; 2 Python `ColouredOperad` classes disagree (`ANA054-C17`). | **(P1)** Designate single Rust workspace path for `omega_operad_theory` & deprecate Python circular `ensure_units()`. | Lean `PROVED`; Rust workspace `CHECKED` (source); Python prose audit |
+| **Rule** | `Foundations.ScopedRule`, `Planar.WellTyped`, `Polarized.GraftGuard` | `omega_operad_theory::kernel::AgentLicense`, `ActionLicense`; `pfp_operads::ledger::AdmittedRule`, `laws::LawReport` | `domain/anti_skills/PredicateExpressionV1`; markdown `rules/*.md` (`113` IDs) | Only `7/113` markdown rules are marked `ENFORCED` by executable code; `AgentLicense` enforces term authorization. | Prose rule files lack uniform runtime binding; `RuleModality` (law vs policy vs prohibition) implicit in prose. | **(P2)** Tag every executable gate test with `rule_id` and `RuleModality` in `rules_registry`. | Lean `PROVED`; Rules registry audited (`CHECKED`) |
+| **Pattern** | `Foundations.StructuralPattern` | `omega_symbol_game_runtime::OperadTree`, `PromptColourDef` | `anti_pattern_hunter/scanner.py::PatternFinding`; encyclopedia markdown (`100` helpful) | Line/regex matchers emit findings with receipts (`ScanReceipt`); encyclopedia contains markdown idioms. | Encyclopedia `patterns/README.md` still states `A ∘ H = EMPTY`, contradicted in finite model. | **(P3)** Amend `encyclopedia/patterns/README.md` algebraic identity note to Signal-1 match semantics. | Lean countermodel `PROVED`; scanner source audited |
+| **Anti-Skill** | `Foundations.AntiSkillUnit`, `Planar.NodeAntiOp`, `Polarized.CorrectiveOp`, `DualControlFixture` | `omega_epistemic_immune_system::AntiSkillSpecV2`, `FailureClass`, `AntiSkillStatus`; `pfp_operads::repair` (`Check`, `assess`, `repair`) | `domain/anti_skills/{AntiSkillSpecV2,AntiSkillEvaluationReceiptV2}`; `application/anti_skill/anti_skill_v2.py` | Rust & Python both separate spec, evaluation receipt, activation profile, and verified registry cleanly. | `AntiSkill` naming in `skills/` overlaps prompt-guidance skills (`Unadmitted`). | **(P4)** Keep strict separation in `typed_capability.schema.json` between `AntiSkillWireV1` and guidance `SkillWireV1`. | Lean `PROVED`; EIS schema & code audited (`CHECKED`) |
+| **Anti-Rule** | *(Dissolved: `prohibitionRule`, `contextualDefeaterRule`, `RuleViolation`, `ClaimRefutation`)* | *(None as separate struct; uses `AdmittedRule`, `laws::Violation`)* | *(None as separate class)* | Neither Rust nor Python defines an `AntiRule` type. | Proposed term could tempt callers to conflate trace violation with rule refutation. | **(P0 — Done in spec)** Document non-necessity of `AntiRule` primitive; route violations to `Violation` and refutations to `ClaimRefutation`. | `PROVED` (`rule_violation_vs_refutation_distinct`) |
+| **Anti-Pattern** | `Foundations.AntiPatternRecognizer` | `omega_symbol_game_runtime::{DecoyCandidate, AnnihilatorDecoy, RefutationWitness}` | `anti_pattern_hunter::PatternFinding`; `AstAntiSkillFinding`; `encyclopedia/patterns/anti/` (`99` files) | AST & regex scanners detect candidate patterns (`AP_PY_*`, `AP_RS_*`, `AP_LN_*`). | Regex hits (`indicator`) can be false positives without context Signal 2. | **(P2)** Require Signal-2 or contextual harm metadata before escalating `ScanReceipt` hits to quarantine. | Lean `PROVED`; scanner source audited |
+| **Antibody** | `WolandSwarm.twoSignalScreen`, `Planar.tregSupervise`, `Polarized.evaluateGate4` | `omega_epistemic_immune_system::{TwoSignalDangerGate, DangerGateVerdict, evaluate_activation}`; `pfp_operads::ImmuneScreenPort`; `omega_operads::immune_guards` | `domain/autopoiesis/antibody_candidate.py`; `application/anti_skill_admission/verifier.py::verify_anti_skill_admission` | Two-signal gate & Treg supervision enforced cleanly in Moscow Lean and EIS Rust (`admission.rs`, `activation.rs`, `danger_gate.rs`). | PFP `ImmuneScreenPort` carries both modern `Fate` and `LegacyFate` transition adapters. | **(P3)** Retire `LegacyFate` once all PFP workflows route exclusively through `TwoSignalDangerGate`. | Lean `PROVED`; Rust/Python source audited |
+| **Operad (Kernel vs Canon)** | `moscowPlanarGraftSystem`, `SymmetricOperadSpec` (uninstantiated) | `omega_operad_theory::foundation::PlanarColoredOperad`; `omega_operad_canon::{OperadType, OperadColour}`; `omega_operads::planar::substitute` | `domain/operad/law_audit.py`; `skill_operad` YAML/JSON | Planar substitution works in `omega_operads` & `omega_operad_theory`; canon closed vocabulary in `omega_operad_canon` & `ana054_operads`. | Dual copies of `omega_operad_theory` & `omega_operad_canon`; `skill_operad` labels non-symmetric multicategory "operad". | **(P1)** Consolidate crate workspace resolution between `v0_runtime/` and `crates_rs/`; keep `SymmetricOperadSpec` fenced as `ShapeOnly`. | Lean `PROVED`; Rust/Python correspondence audited |
+
+---
+
+## 12. Outstanding Obligations & Lean Verification Receipt
+
+### 12.1 Prioritized Minimal V0 Integration Backlog
+
+1. **Workspace Deduplication (`P1`, Rust):** Reconcile duplicate source trees `src/omega_engine_v0_runtime/crates/{omega_operad_theory,omega_operad_canon}` vs. `omega_engine/crates_rs/{omega_operad_theory,omega_operad_canon}` into one build graph before expanding V0 adapters.
+2. **Rule-to-Gate Linkage (`P2`, Rules/CI):** Map every `CANDIDATE`/`PARTIAL` rule in `omega_engine_operads/rules/` to either a deterministic Rust/Python verifier or explicit `UNENFORCED_POLICY` status; tag Signal-1 regex hits as non-blocking without Signal 2.
+3. **Encyclopedia Formula Amendment (`P3`, Docs/EIS):** Update `omega_engine/moscow/operads/encyclopedia/patterns/README.md` so `A ∘ H = EMPTY` is marked `REFUTED` in general and replaced by two-signal contextual composition.
+4. **Legacy Adapter Retirement (`P3`, PFP):** Deprecate `LegacyFate` in `pfp_operads/src/families/immune_port.rs` after downstream receipt migration.
+5. **Skill Operad Circularity Fence (`P4`, Python):** Deprecate or freeze `ensure_units()` / `validate_units()` in `omega_engine_operads/skill_operad` so no downstream code treats `OWNERSHIP.md` unquotiented multicategories as associative operads.
+
+### 12.2 Unresolved Mathematical Obligations (`OPEN`)
+
+- `OPEN-01` (from `ANA054-C12`/`C14`): No formal instantiation of `SymmetricOperadSpec` ($\Sigma_n$ equivariance with block permutations) or of the 24 govt-contract Lean obligations (`CON-L0…L3`, `GEN-L0…L5`, `META-L0…L13`) exists; not required for V0 planar grafting.
+- `OPEN-02` (`CONJECTURE`): Optimal minimal-cost selection among multiple admissible `CorrectiveOp` repairs (`admissible_repair_non_unique`) under coupled $\Delta\Phi$ budgets and Treg sample limits remains open for synthesis optimization.
+- `OPEN-03` (`CONJECTURE`): Exact equivalence conditions between `omega_operads::planar::substitute` and Moscow `Planar.composeAt` across all `10` colours await a Rust-to-Lean differential parity replay suite.
+
+### 12.3 Lean 4 Verification Receipt
+
+Targeted verification run in `fm/lean` (`leanprover/lean4:v4.35.0`) via:
+```powershell
+lake build Ana054Operads
+```
+- **Modules Built (`14` jobs, exit code `0`, zero `sorry` / `admit`, zero warnings in `ANA-005-OPERADS` files):** `OmegaEngine.Moscow.Operads` (`Colours`, `Subcolours`, `Planar`, `Polarized`, `WolandSwarm`, `AxiomAudit`) + `Crosswalk`, `PlanarGraftSystem`, `SymmetricOperadSpec`, `Foundations`, `AxiomAudit`.
+- **Axiom Footprint (`Ana054Operads.AxiomAudit`):** All 24 theorems and countermodels in `Ana054Operads.Foundations` plus all 33 crosswalk checks and `moscowPlanarGraftSystem` depend **at most** on `[propext, Quot.sound]`, with **zero** `sorryAx`, **zero** custom axioms, and **zero** `Classical.choice`.

@@ -118,7 +118,12 @@ Per-file list: `crosswalk_appendix_trees23_code.md`.
 
 | Group | Disposition |
 |---|---|
-| `fm/lean/OmegaEngine/Moscow/Operads/` (6 modules + barrel, 332 col-0 decls) | **already-owned-by** the Moscow Operads Lean owner — it is ANA-054's foundational layer (paper §3 ruling) and is **not moved**. The D2 staged-layer crosswalk (which declarations the staged ANA-054 Lean layer covers) is **PENDING**: `census/d2_lean_crosswalk.md` not received at finalization. Note: during finalization the D2 worker staged four files under this package's `lean/` (`Crosswalk.lean`, `PlanarGraftSystem.lean`, `SymmetricOperadSpec.lean`, `AxiomAudit.lean`); without its crosswalk, no declaration-level coverage is asserted for them anywhere in this package |
+| `fm/lean/OmegaEngine/Moscow/Operads/` (6 modules + barrel, 332 col-0 decls) | **already-owned-by** the Moscow Operads Lean owner — it is ANA-005's foundational layer (`paper.md` §5 ruling) and is **not moved**. The staged package layer (`Crosswalk.lean`, `PlanarGraftSystem.lean`, `SymmetricOperadSpec.lean`, `Foundations.lean`, `AxiomAudit.lean`) is wired in `fm/lean/lakefile.toml` (`Ana054Operads`) and verified via `lake build Ana054Operads` (14 jobs, exit 0) |
+
+## 9a. v0.2.0 Local Verification Updates (`origin/main` = `bb57ce990d`)
+
+- **Historical Pins A–I Verified:** `git diff <pin>..origin/main` confirms zero byte divergence on `omega_engine_eis/antiskills`, `omega_engine_operads/{rules,skill_operad}`, `omega_engine/moscow/operads{,/anti_pattern_hunter}`, `src/omega_engine_v0_runtime/crates/{omega_operad_theory,omega_operad_canon}`, and `omega_engine/crates_rs/pfp_operads`; `omega_engine_operads/skills/` changed only in 4 `skills/woland/` files (PR #2010).
+- **Rust Owners Inspected Directly (superseding Tree 2–3 HTTP-429 note):** `pfp_operads` (`laws.rs`, `ledger.rs`, `repair.rs`, `families/immune_port.rs`), `omega_operad_canon`, `omega_operad_theory`, `omega_epistemic_immune_system` (`anti_skill.rs`, `danger_gate.rs`, `admission.rs`, `activation.rs`), `omega_operads`, and `omega_symbol_game_runtime/src/operad.rs` are audited at declaration level in `paper.md` §11 and `paper_rust_reference_map.yaml`. No files are deleted in this consolidation.
 
 ## 10. Summary counts
 
