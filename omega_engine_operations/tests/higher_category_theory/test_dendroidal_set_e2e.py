@@ -26,7 +26,7 @@ from typing import Any
 import pytest
 import yaml
 
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CONTRACTS_DIR = (
@@ -223,7 +223,7 @@ class TestTier4WolandDendroidalSetQuadBundle:
 
     @pytest.fixture(scope="class")
     def run_dir(self, tmp_path_factory: pytest.TempPathFactory) -> Path:
-        from omega_engine_woland.use_cases.hct_dendroidal_set_run import (
+        from omega_engine.moscow.woland.use_cases.hct_dendroidal_set_run import (
             execute_hct_dendroidal_set_gatekeeper_run,
         )
         tmp_dir = tmp_path_factory.mktemp("woland_hct_dendroidal_set")
@@ -253,7 +253,7 @@ class TestTier4WolandDendroidalSetQuadBundle:
         assert receipt_data["summary_sha256"] == hashlib.sha256(summary_bytes).hexdigest()
 
     def test_content_addressed_receipt_id_recomputation(self, run_dir: Path):
-        from omega_engine_woland.use_cases.persistence import recompute_receipt_id
+        from omega_engine.moscow.woland.use_cases.persistence import recompute_receipt_id
 
         receipt_data = json.loads((run_dir / "receipt.json").read_text(encoding="utf-8"))
         receipt_id = receipt_data["receipt_id"]

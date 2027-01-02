@@ -9,18 +9,18 @@ import pytest
 from omega_engine_operations.use_cases.cicd import challenge_harness_lints as lints
 
 ROWS = (
-    ("omega_engine_pfp/domain/services/canonical.py", 7),
+    ("omega_engine/moscow/symbol_game/domain/services/canonical.py", 7),
     ("SCORING.md", 1),
     ("tests/e2e_symbol_game_suite/test_tier4_real_world_application.py", 1),
     ("omega_engine/crates_rs/" + "j" + "cs_subset.rs", 1),
     ("omega_engine/crates_rs/omega_symbol_game/src/invoke/wire.rs", 2),
     ("omega_engine/crates_rs/omega_symbol_game_runtime/src/" + "j" + "cs.rs", 1),
-    ("omega_engine_pfp/infrastructure/serialization/" + "rfc" + "8785.py", 2),
-    ("omega_engine_pfp/domain/shared_kernel/canonical.py", 1),
-    ("omega_engine_pfp/tests/test_canonical_claims.py", 4),
-    ("omega_engine_pfp/tests/test_" + "rfc" + "8785_parity.py", 6),
-    ("omega_engine_pfp/tests/test_pfp_r51_05_encoder_shared_subset.py", 2),
-    ("omega_engine_pfp/tests/test_omega_canonical_v1_packet_sealer.py", 2),
+    ("omega_engine/moscow/symbol_game/infrastructure/serialization/" + "rfc" + "8785.py", 2),
+    ("omega_engine/moscow/symbol_game/domain/shared_kernel/canonical.py", 1),
+    ("omega_engine/moscow/symbol_game/tests/test_canonical_claims.py", 4),
+    ("omega_engine/moscow/symbol_game/tests/test_" + "rfc" + "8785_parity.py", 6),
+    ("omega_engine/moscow/symbol_game/tests/test_pfp_r51_05_encoder_shared_subset.py", 2),
+    ("omega_engine/moscow/symbol_game/tests/test_omega_canonical_v1_packet_sealer.py", 2),
     ("omega_engine_operations/domain/claim_hygiene/enums.py", 1),
     ("omega_engine_operations/use_cases/claim_hygiene/lint_documents.py", 2),
     ("omega_engine_operations/tests/claim_hygiene/test_readme_linter.py", 3),
@@ -32,8 +32,8 @@ ROWS = (
 W01_COMPATIBILITY = (
     ("omega_engine/crates_rs/omega_symbol_game/src/context/admission.rs", 1, 18),
     ("omega_engine/crates_rs/omega_woland/src/abstention_receipt.rs", 24, 92),
-    ("omega_engine_woland/domain/debate/hella.py", 17, 79),
-    ("omega_engine_woland/tests/test_test4_descent_gate.py", 2, 143),
+    ("omega_engine/moscow/woland/domain/debate/hella.py", 17, 79),
+    ("omega_engine/moscow/woland/tests/test_test4_descent_gate.py", 2, 143),
 )
 
 
@@ -50,7 +50,7 @@ RETIRED_CONTEXTS = (
     "omega_engine_education/documentation/026_state_of_documentaion.md",
     "omega_engine/moscow/operads/domain/anti_skills/research_papers.py",
     "omega_engine/moscow/operads/structurebench/evaluator.py",
-    "omega_engine_pfp/domain/canonical.py",
+    "omega_engine/moscow/symbol_game/domain/canonical.py",
 )
 
 

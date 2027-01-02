@@ -7,11 +7,11 @@ omega_engine.crates.functional (Phi1 and Gamma2 kernels).
 """
 
 import pytest
-from omega_engine_pfp.domain.ast_cochain.ast_cochain_extractor import (
+from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_cochain_extractor import (
     ASTCochainExtractor,
 )
-from omega_engine_pfp.functional_boundary import RustFunctionalRequired
-import omega_engine_pfp.infrastructure.adapters.rust_pfp_math  # noqa: F401  (binds PfpMathPort)
+from omega_engine.moscow.symbol_game.functional_boundary import RustFunctionalRequired
+import omega_engine.moscow.symbol_game.infrastructure.adapters.rust_pfp_math  # noqa: F401  (binds PfpMathPort)
 
 
 def test_ast_extractor_clean_code():

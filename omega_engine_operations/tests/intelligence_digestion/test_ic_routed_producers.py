@@ -20,7 +20,7 @@ from omega_engine.moscow.operads.infrastructure.autopoiesis.file_harvest_vault i
 from omega_engine.moscow.operads.infrastructure.fs.governance_corpus_adapter import (
     FsGovernanceCorpusAdapter,
 )
-from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+from omega_engine.os.adapters.intelligence_custody.ic_routing import (
     intelligence_path,
     json_bytes,
 )
@@ -28,13 +28,13 @@ from omega_engine_operations.domain.rop.result import Err, Refusal
 from omega_engine_operations.infrastructure.intelligence_digestion.collection import (
     DurableIntelligenceCollector,
 )
-from omega_engine_pfp.domain.ports.run_recorder import RunStream, RunTrigger
-from omega_engine_pfp.infrastructure.persistence.file_run_recorder import (
+from omega_engine.moscow.symbol_game.domain.ports.run_recorder import RunStream, RunTrigger
+from omega_engine.moscow.symbol_game.infrastructure.persistence.file_run_recorder import (
     FileRunRecorder,
 )
-from omega_engine_woland.infrastructure import native_bout
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
-from omega_engine_woland.use_cases.intelligence_digestion.digestion_service import (
+from omega_engine.moscow.woland.infrastructure import native_bout
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.digestion_service import (
     DigestionReceipt,
     IntelligenceDigestionService,
 )

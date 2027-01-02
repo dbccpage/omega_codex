@@ -6,7 +6,7 @@ Hosts (repo-relative):
   .claude/skills   — Claude Code
   .codex/skills    — Codex
 
-Canonical source defaults to omega_engine_operads/skills. Runtime Python modules for CODA
+Canonical source defaults to omega_engine/moscow/operads/skills. Runtime Python modules for CODA
 live under omega_engine_py/ (not duplicated per host). This script only mirrors
 skill packages (SKILL.md + references + optional skill-local scripts/tests).
 
@@ -82,7 +82,7 @@ HOST_SKILL_ROOTS = (
     ".codex/skills",
 )
 
-CANONICAL_SKILL_ROOT = "omega_engine_operads/skills"
+CANONICAL_SKILL_ROOT = "omega_engine/moscow/operads/skills"
 DEFAULT_SOURCE_HOST = CANONICAL_SKILL_ROOT
 
 DEFAULT_SKILLS = (
@@ -884,7 +884,7 @@ def main(
         "--source-host",
         default=DEFAULT_SOURCE_HOST,
         choices=[CANONICAL_SKILL_ROOT, *HOST_SKILL_ROOTS],
-        help="skill source root (default: omega_engine_operads/skills)",
+        help="skill source root (default: omega_engine/moscow/operads/skills)",
     )
     parser.add_argument(
         "--skills",

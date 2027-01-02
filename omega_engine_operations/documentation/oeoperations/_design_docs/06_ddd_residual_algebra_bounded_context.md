@@ -9,7 +9,7 @@
 
 ## 1. Domain Overview & Purpose
 
-The **Residual Algebra** bounded context (`omega_engine_woland/domain/residual_algebra`) evaluates directional residuals, loss-of-invariance transpositions, and coboundary residual mass minimization across candidate optimization trajectories.
+The **Residual Algebra** bounded context (`omega_engine/moscow/woland/domain/residual_algebra`) evaluates directional residuals, loss-of-invariance transpositions, and coboundary residual mass minimization across candidate optimization trajectories.
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐

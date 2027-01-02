@@ -38,7 +38,7 @@ def test_dual_declaration_restoration_preserves_exact_history_and_nonclaims():
 
 def test_exact_dual_native_file_has_scoped_binding_and_real_refusal_tests():
     migration = read()
-    bindings = json.loads((ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
+    bindings = json.loads((ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
     rows = [row for row in bindings if row["source"] == migration["source"]]
     assert len(rows) == 1
     row = rows[0]

@@ -112,7 +112,7 @@ crate, redirect every import; never leave the old tree beside the new one. A
 crate `X` may not coexist with `X_theory`, and no two modules under
 `omega_engine/crates` may share a normalized body. Every mathematics crate
 carries the `_theory` suffix; a bare-named math crate is the stale copy.
-**Gate**: `python omega_engine_operations/domain/module_shadow_scan.py --repo-root .`
+**Gate**: `python omega_engine_operations/domain/cicd/module_shadow_scan.py --repo-root .`
 **Applies to**: Any skill that renames, moves, or prefixes modules.
 
 ### IDENTIFIER_SAFE_MODULE_NAMES
@@ -124,7 +124,7 @@ hyphen — makes it unimportable *by construction*: `from pkg.lambda.x import y`
 is a `SyntaxError` the parser raises before any import resolves, so no import
 repair can reach it. Check the name with `str.isidentifier()` and
 `keyword.iskeyword()` before renaming, not after.
-**Gate**: `python omega_engine_operations/domain/module_shadow_scan.py --repo-root .`
+**Gate**: `python omega_engine_operations/domain/cicd/module_shadow_scan.py --repo-root .`
 (`NON_IDENTIFIER_MODULE`)
 **Applies to**: Any skill that renames, moves, or prefixes modules or packages.
 
@@ -146,7 +146,7 @@ four hosts. Edit canon in `.agents/skills/`, run
 Never commit a canon edit alone: the next parity check inherits the drift, and
 the host that reads the stale copy behaves differently from the one that reads
 canon.
-**Check**: `python omega_engine_operations/use_cases/sync_cross_host_skills.py --check`
+**Check**: `python omega_engine_operations/use_cases/packaging/sync_cross_host_skills.py --check`
 **Applies to**: Every skill that writes under `.agents/skills/`.
 
 ### VERIFY_PEER_CLAIMS

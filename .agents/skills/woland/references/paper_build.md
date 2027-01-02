@@ -7,7 +7,7 @@ TeX, PDF, plain text, checksum manifests and deterministic ZIP. The host runs
 one command from the repository root with Python 3.12:
 
 ```sh
-python -m omega_engine_applications.omega_codex_apps.codex_papers edition build-copy \
+python -m apps.omega_codex_apps.codex_papers edition build-copy \
   --paper-path "<paper directory>" --build-dir "<new directory outside it>"
 ```
 
@@ -29,7 +29,7 @@ The source package keeps its bytes, including historical manifests:
 ## Needs
 
 - `pandoc`, `xelatex` and Poppler's `pdftotext` on PATH, and the packages in
-  `omega_engine_applications/omega_codex_apps/codex_papers/requirements.txt`.
+  `apps/omega_codex_apps/codex_papers/requirements.txt`.
 - The paper's pinned Lean toolchain, with `lake` on PATH, when it has a Lake file.
 - One root manuscript with its TeX, or the kit's canonical spine. For a new
   paper use `edition scaffold`, then run its `scripts/paper_spine.py init` once.

@@ -143,7 +143,7 @@ def _read_json(path: Path) -> dict[str, Any]:
 
 
 def load_operad(repo_root: Path) -> tuple[set[str], dict[str, set[str]]]:
-    sig_path = repo_root / "omega_engine_operads/skill_operad/json/operad_signature.json"
+    sig_path = repo_root / "omega_engine/moscow/operads/skill_operad/json/operad_signature.json"
     signature = _read_json(sig_path)
     colours = set(signature.get("colours", {}))
     operations: dict[str, set[str]] = {}
@@ -333,7 +333,7 @@ def _unique_nonempty_strings(value: object) -> bool:
 
 
 def _capability_slice_path(repo_root: Path) -> Path:
-    return repo_root / "omega_engine_operads/skill_operad/json/agent_capability_slices.json"
+    return repo_root / "omega_engine/moscow/operads/skill_operad/json/agent_capability_slices.json"
 
 
 def _note_agent_shape(data: dict[str, Any], path: Path, locus: str, findings: list[Finding]) -> None:
@@ -437,7 +437,7 @@ def _append_orphan_slices(findings: list[Finding], slices: object, agent_paths: 
     extra_slices = sorted(set(slices) - {path.stem for path in agent_paths})
     for name in extra_slices:
         findings.append(
-            Finding("ERROR", "omega_engine_operads/skill_operad/json/agent_capability_slices.json", "ORPHAN_SLICE", name)
+            Finding("ERROR", "omega_engine/moscow/operads/skill_operad/json/agent_capability_slices.json", "ORPHAN_SLICE", name)
         )
 
 
@@ -445,7 +445,7 @@ def audit_agents(repo_root: Path) -> tuple[list[Finding], dict[str, int]]:
     colours, operations = load_operad(repo_root)
     slice_path = _capability_slice_path(repo_root)
     slices = _read_json(slice_path).get("agents", {})
-    roles_path = repo_root / "omega_engine_operads/registry/roles.yaml"
+    roles_path = repo_root / "omega_engine/moscow/operads/registry/roles.yaml"
     if roles_path.exists():
         return _audit_role_registry(repo_root, roles_path, colours, operations, slices)
     findings: list[Finding] = []
@@ -509,7 +509,7 @@ def _audit_role_registry(repo_root, path, colours, operations, slices):
         roles = _read_role_licences(path)
         scopes = {}
         for skill_id in operations:
-            source = repo_root / "omega_engine_operads/skills" / skill_id / "SKILL.md"
+            source = repo_root / "omega_engine/moscow/operads/skills" / skill_id / "SKILL.md"
             # Other fields may contain folded prose outside the flat parser's grammar.
             lines = source.read_text(encoding="utf-8").splitlines()
             if not lines or lines[0] != "---" or "---" not in lines[1:]:

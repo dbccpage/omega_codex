@@ -153,7 +153,7 @@ def test_review_parser_is_bounded_and_not_an_execution_path(raw, code):
 def test_old_prose_aliases_are_classified_but_not_operationally_validated():
     document = gate._document(RAW + b"first: &names [a, b]\nsecond: *names\n", "fixture.yaml")
     assert document["first"] == document["second"] == ["a", "b"]
-    from omega_engine_governance.contracts.contract_corpus import corpus_item_from_bytes
+    from omega_engine.moscow.govt.contracts.contract_corpus import corpus_item_from_bytes
     strict = corpus_item_from_bytes(Path("fixture.yaml"), RAW + b"first: &names [a, b]\nsecond: *names\n", display_root=Path("."))
     assert "YAML_ALIAS_ANCHOR_OR_TAG_REFUSED" in strict.parse_error
 

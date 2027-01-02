@@ -63,7 +63,7 @@ def test_gemini_is_not_on_the_roster():
 
 def test_operads_is_the_canonical_source():
     """The editable source is distinct from every interactive host projection."""
-    assert sync.DEFAULT_SOURCE_HOST == "omega_engine_operads/skills"
+    assert sync.DEFAULT_SOURCE_HOST == "omega_engine/moscow/operads/skills"
     assert sync.DEFAULT_SOURCE_HOST not in sync.HOST_SKILL_ROOTS
 
 

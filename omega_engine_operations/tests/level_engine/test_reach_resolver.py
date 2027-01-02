@@ -2,12 +2,12 @@
 from pathlib import Path
 import subprocess
 
-from omega_engine_pfp.infrastructure.reach.pins import GitResolver
-from omega_engine_pfp.infrastructure.level_engine import EvidenceRefusal
+from omega_engine.moscow.symbol_game.infrastructure.reach.pins import GitResolver
+from omega_engine.moscow.symbol_game.infrastructure.level_engine import EvidenceRefusal
 
 
 def test_git_resolver_uses_v1_and_preserves_clone_then_host_fallback(tmp_path, monkeypatch):
-    from omega_engine_pfp.infrastructure.reach import pins
+    from omega_engine.moscow.symbol_game.infrastructure.reach import pins
     calls = []
     class Reader:
         def __init__(self, repository):

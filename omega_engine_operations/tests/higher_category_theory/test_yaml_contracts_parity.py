@@ -8,10 +8,10 @@ from typing import Any
 import pytest
 import yaml
 
-from omega_engine_governance.contracts.contract_corpus import validate_contract_corpus
+from omega_engine.moscow.govt.contracts.contract_corpus import validate_contract_corpus
 
 ROOT = Path(__file__).resolve().parents[3]
-CONTRACTS = ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/higher_category_theory"
+CONTRACTS = ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/mathematics/higher_category_theory"
 LEAN_NAMES = (
     "bicategory", "two_category", "braided_monoidal_category", "ribbon_category",
     "higher_functor", "higher_natural_transformation",

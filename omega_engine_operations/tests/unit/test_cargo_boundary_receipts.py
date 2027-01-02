@@ -115,7 +115,7 @@ def test_full_input_audit_preserves_unbound_population_and_scoped_nonclaims():
     raw = (DATA / "boundary/bindings/audit/native.stdout.log").read_bytes()
     assert sha(raw) == receipt["stdout_sha256"]
     result = json.loads(raw)
-    path = "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
+    path = "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
     bindings = json.loads(subprocess.check_output(["git", "cat-file", "blob", SOURCES["boundary"][0] + ":" + path], cwd=ROOT))
     owned = {r["source"] for r in bindings} | {r["document"] for r in bindings}
     assert not [f for f in result["audit"]["findings"] if f["path"] in owned]

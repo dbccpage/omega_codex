@@ -67,7 +67,7 @@ The implemented planning check is `py -3.12 -m omega_engine_product_planning_off
 
 **Plan status:** proposed behavior tests; no implementation completion is implied. The [requested TDD skill](../../../../.agents/skills/ext-mattpocock-tdd/SKILL.md) currently contains an operadic signature and authority fence only. The concrete RED/GREEN sequence below is this plan's specification, not an invented additional skill instruction.
 
-**Existing public seam:** [run_woland_bout](../../../../omega_engine_applications/front_end/api/woland.py). The current API aliases native bout execution. Receipt presentation is a new bounded UI/DTO slice; it must not become a second terminal gate or dispatch path.
+**Existing public seam:** [run_woland_bout](../../../../apps/front_end/api/woland.py). The current API aliases native bout execution. Receipt presentation is a new bounded UI/DTO slice; it must not become a second terminal gate or dispatch path.
 
 **Bounded behavior:** Present diagnostic PASS, BLOCKED and DIVERTED receipts while preserving can_authorize false and the owning native-bout outcome.
 
@@ -79,10 +79,10 @@ The implemented planning check is `py -3.12 -m omega_engine_product_planning_off
 | 2: adversarial control | Label a diagnostic PASS as authorized or hide its unresolved native result; the presentation test must fail. | Enforce the actual missing predicate at the owning seam. Keep the valid control green and preserve the typed refusal. |
 | 3: replay and recovery | Reload the original receipt after a refused variant; displayed state must come from frozen evidence, not a stale optimistic cache. | Restore the original implementation after mutation, rerun the same controls, then refactor without changing the oracle, input bytes or claimed scope. |
 
-**Proposed test file:** `omega_engine_applications/tests/test_prior_art_diagnostic_presentation.py`. It is a future acceptance target, not an existing suite or a recorded pass. Invoke one slice/test at a time before extending this file; keep batches to at most three files/crates and Rust compilation at `-j 1`.
+**Proposed test file:** `apps/tests/test_prior_art_diagnostic_presentation.py`. It is a future acceptance target, not an existing suite or a recorded pass. Invoke one slice/test at a time before extending this file; keep batches to at most three files/crates and Rust compilation at `-j 1`.
 
 ```powershell
-py -3.12 -m pytest omega_engine_applications/tests/test_prior_art_diagnostic_presentation.py -q
+py -3.12 -m pytest apps/tests/test_prior_art_diagnostic_presentation.py -q
 ```
 
 **Decisive mutation target:** the linked existing seam is the integration target; select and record the exact predicate/function at implementation time. The mutation must remove the adversarial check above and make its behavior test fail. Source presence is verified here; execution of that mutation and RED/GREEN recovery is not claimed. A missing semantic layer remains a blocking dependency, not a passing mock substitute.

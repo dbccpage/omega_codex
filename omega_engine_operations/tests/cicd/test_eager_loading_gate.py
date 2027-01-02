@@ -105,7 +105,7 @@ def test_runtime_heavy_cascade_detection_fails_closed(tmp_path: Path) -> None:
     )
 
     violations = eager_loading_gate.check_runtime_heavy_cascades(
-        tmp_path, packages=("omega_engine_pfp.domain.solvers",)
+        tmp_path, packages=("omega_engine.moscow.symbol_game.domain.solvers",)
     )
     assert len(violations) == 1
     assert violations[0].code == "EL3_IMPORT_TIME_HEAVY_CASCADE"
@@ -115,10 +115,10 @@ def test_runtime_heavy_cascade_detection_fails_closed(tmp_path: Path) -> None:
 @pytest.mark.parametrize(
     ("path", "fires"),
     [
-        ("omega_engine_woland/domain/__init__.py", True),
-        ("omega_engine_pfp/domain/solvers/__init__.py", True),
+        ("omega_engine/moscow/woland/domain/__init__.py", True),
+        ("omega_engine/moscow/symbol_game/domain/solvers/__init__.py", True),
         ("omega_engine_operations/use_cases/cicd/eager_loading_gate.py", True),
-        ("omega_engine_woland/domain/models.py", False),
+        ("omega_engine/moscow/woland/domain/models.py", False),
         ("README.md", False),
     ],
 )
@@ -128,7 +128,7 @@ def test_pr_fast_gate_eager_loading_trigger(path: str, fires: bool) -> None:
 
 def test_pr_fast_gate_eager_loading_check_passes_on_repo() -> None:
     res = pr_fast_gate.check_eager_loading(
-        REPO_ROOT, ["omega_engine_woland/domain/__init__.py"]
+        REPO_ROOT, ["omega_engine/moscow/woland/domain/__init__.py"]
     )
     assert res.status == "PASS", res.details
     untouched = pr_fast_gate.check_eager_loading(REPO_ROOT, ["README.md"])

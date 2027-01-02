@@ -36,7 +36,7 @@ def test_committed_manifest_matches_the_tree():
 
 def test_live_tree_names_the_provider_imports():
     deps = web_gate.compute_dependencies(REPO_ROOT)
-    assert "omega_engine_woland/infrastructure/providers/openrouter_pricing.ts" in deps.build
+    assert "omega_engine/moscow/woland/infrastructure/providers/openrouter_pricing.ts" in deps.build
     assert not any(p.startswith(APP) for p in deps.build + deps.tests)
 
 
@@ -122,7 +122,7 @@ def test_hub_rebuild_must_reproduce_committed_pages(tmp_path):
 @pytest.mark.parametrize(("files", "engine"), [
     ([f"{APP}/app/page.tsx", f"{APP}/web_dependencies.json"], False),
     ([f"{APP}/hub/build.py"], True),
-    ([f"{APP}/app/page.tsx", "omega_engine_woland/infrastructure/providers/openrouter_pricing.ts"], True),
+    ([f"{APP}/app/page.tsx", "omega_engine/moscow/woland/infrastructure/providers/openrouter_pricing.ts"], True),
     ([], True),
 ])
 def test_engine_lane_is_skipped_only_for_web_only_changes(files, engine):
@@ -297,7 +297,7 @@ def test_css_only_web_change_selects_web_not_engine_or_wdp(monkeypatch, tmp_path
 
 
 def test_other_applications_still_select_wdp(monkeypatch, tmp_path):
-    monkeypatch.setattr(pr_fast_gate, "affected_paths", lambda root, base: ["omega_engine_applications/wdp_kernel/x.py"])
+    monkeypatch.setattr(pr_fast_gate, "affected_paths", lambda root, base: ["apps/wdp_kernel/x.py"])
     monkeypatch.setattr(pr_fast_gate, "select_tests", lambda root, paths: ([], set()))
     monkeypatch.setattr(pr_fast_gate, "_git", lambda *args: "a" * 40)
     assert pr_fast_gate.development_plan(tmp_path, "base")["wdp"]

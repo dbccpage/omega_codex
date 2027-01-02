@@ -113,22 +113,22 @@ def fixture_repo(tmp_path: Path) -> tuple[Path, str, dict[str, bytes]]:
     root.mkdir()
     _git(root, "init", "--initial-branch=main")
     files = {
-        "omega_engine_governance/contracts/core.json": (
+        "omega_engine/moscow/govt/contracts/core.json": (
             b'{"authority_effect":"None"}\n'
         ),
-        "omega_engine_governance/opaque.bin": b"\x00\xff\x80\r\n",
+        "omega_engine/moscow/govt/opaque.bin": b"\x00\xff\x80\r\n",
         "omega_engine/crates/legacy.rs": b"pub fn legacy() {}\n",
         "omega_engine/crates/legacy.py": b"VALUE = 1\n",
-        "omega_engine_pfp/core.py": b"from shared.helper import VALUE\n",
+        "omega_engine/moscow/symbol_game/core.py": b"from shared.helper import VALUE\n",
         "shared/helper.py": b"from shared.leaf import VALUE\n",
         "shared/leaf.py": b"VALUE = 7\n",
-        "omega_engine_woland/core.py": b"from shared.helper import VALUE\n",
-        "external/woland_caller.py": b"from omega_engine_woland.core import VALUE\n",
-        "omega_engine_woland/stage/artifact.txt": (
+        "omega_engine/moscow/woland/core.py": b"from shared.helper import VALUE\n",
+        "external/woland_caller.py": b"from omega_engine.moscow.woland.core import VALUE\n",
+        "omega_engine/moscow/woland/stage/artifact.txt": (
             b"whole root, with no reference marker\n"
         ),
-        "omega_engine_operating_system/artifact.txt": b"whole root\n",
-        "omega_engine_operads/artifact.txt": b"whole root\n",
+        "omega_engine/os/artifact.txt": b"whole root\n",
+        "omega_engine/moscow/operads/artifact.txt": b"whole root\n",
         "omega_engine_agentic_research_swarm/infrastructure/providers/gateway.py": (
             b"from host_support.helpers import READY\n"
         ),
@@ -143,7 +143,7 @@ def fixture_repo(tmp_path: Path) -> tuple[Path, str, dict[str, bytes]]:
             b"      - run: python tools/generate_contract.py\n"
         ),
         "tools/generate_contract.py": (
-            b'SOURCE = "omega_engine_governance/contracts/core.json"\n'
+            b'SOURCE = "omega_engine/moscow/govt/contracts/core.json"\n'
         ),
         "omega_engine/crates_rs/Cargo.toml": (
             b'[workspace]\nmembers = ["a", "b"]\n'
@@ -178,7 +178,7 @@ def fixture_repo(tmp_path: Path) -> tuple[Path, str, dict[str, bytes]]:
     for path, data in files.items():
         _store(root, path, data)
     _store(
-        root, "omega_engine_governance/contract-link", b"contracts/core.json",
+        root, "omega_engine/moscow/govt/contract-link", b"contracts/core.json",
         "120000",
     )
     return root, _commit(root), files
@@ -203,7 +203,7 @@ def test_whole_roots_and_static_dependencies_are_included(fixture_repo) -> None:
     } in workflow_edges
     assert {
         "kind": "generator_path",
-        "target": "omega_engine_governance/contracts/core.json",
+        "target": "omega_engine/moscow/govt/contracts/core.json",
     } in records["tools/generate_contract.py"]["dependency_edges"]
     assert {
         "kind": "rust_include",
@@ -299,12 +299,12 @@ def test_raw_blob_hash_size_and_mode_ignore_dirty_or_absent_checkout(
     dirty.write_bytes(b"VALUE = 999\r\n")
     (root / "untracked.rs").write_bytes(b"pub fn not_committed() {}\n")
     records = _records(census.build_manifest(root, commit))
-    for path in ("shared/leaf.py", "omega_engine_governance/opaque.bin"):
+    for path in ("shared/leaf.py", "omega_engine/moscow/govt/opaque.bin"):
         assert records[path]["sha256"] == hashlib.sha256(files[path]).hexdigest()
         assert records[path]["byte_count"] == len(files[path])
         expected_oid = _git(root, "rev-parse", f"{commit}:{path}")
         assert records[path]["blob_oid"] == expected_oid.decode("ascii").strip()
-    assert records["omega_engine_governance/contract-link"]["mode"] == "120000"
+    assert records["omega_engine/moscow/govt/contract-link"]["mode"] == "120000"
     assert "untracked.rs" not in records
 
 

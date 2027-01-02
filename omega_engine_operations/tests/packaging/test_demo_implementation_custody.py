@@ -6,7 +6,7 @@ from pathlib import PurePosixPath
 
 import pytest
 
-from omega_engine_pfp.infrastructure.demos import catalog
+from omega_engine.moscow.symbol_game.infrastructure.demos import catalog
 
 CURRENT_MSSN_SOURCES = (
     "domain/mssn_research/__init__.py",
@@ -68,7 +68,7 @@ def current_resources(monkeypatch):
         name = package if isinstance(package, str) else package.__name__
         assert name != "omega_engine_providers", "retired provider owner must not be probed"
         original = original_files(package)
-        if name == "omega_engine_pfp" or name.startswith("omega_engine_pfp."):
+        if name == "omega_engine_pfp" or name.startswith("omega_engine.moscow.symbol_game."):
             prefix = name.removeprefix("omega_engine_pfp").strip(".").replace(".", "/")
             return CurrentResources(original, prefix, replacements, probes)
         return original

@@ -31,8 +31,8 @@ surfaces:
     display_name: "Providers & Agentic Research Swarm"
     root_path: "omega_engine_providers"
     secondary_paths:
-      - "omega_engine_woland/entrypoints/research"
-      - "omega_engine_woland/use_cases/research"
+      - "omega_engine/moscow/woland/entrypoints/research"
+      - "omega_engine/moscow/woland/use_cases/research"
     owning_document: null
     runbook_path: null
     fixture_command: null
@@ -58,9 +58,9 @@ informational_surfaces:
     name: "SYMBOL_GAME"
     display_name: "Symbol Game Retraction Harness"
     root_path: "omega_engine_pfp"
-    owning_document: "omega_engine_pfp/README.md"
+    owning_document: "omega_engine/moscow/symbol_game/README.md"
     runbook_path: null
-    fixture_command: "python -m omega_engine_pfp.entrypoints.cli.symbol_game gate11-self"
+    fixture_command: "python -m omega_engine.moscow.symbol_game.entrypoints.cli.symbol_game gate11-self"
     receipt_verifier: "python -m omega_engine_operations.use_cases.cicd.theory_fixture_suite"
     fire_witness_ids:
       - theory_fixture_suite_v1

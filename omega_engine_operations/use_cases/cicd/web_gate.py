@@ -15,7 +15,7 @@ Supported (found and followed):
 - static ``import``/``export ... from``/``import("lit")``/``require("lit")``
   with a relative or ``@/`` specifier, followed transitively through external
   files (``lib/local-runner.ts`` reaching
-  ``omega_engine_woland/infrastructure/providers/`` is the case in point);
+  ``omega_engine/moscow/woland/infrastructure/providers/`` is the case in point);
 - CSS ``@import`` and ``url()`` with a relative path;
 - a filesystem read (``readFileSync``, ``readdirSync``, ``existsSync`` and
   the like) whose arguments contain a string literal starting ``../``;
@@ -69,7 +69,7 @@ from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
-WEB_ROOT = "omega_engine_applications/anomalon_web"
+WEB_ROOT = "apps/anomalon_web"
 MANIFEST = f"{WEB_ROOT}/web_dependencies.json"
 MANIFEST_SCHEMA = "anomalon_web.dependencies.v1"
 GENERATOR = "python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --write-web-deps"

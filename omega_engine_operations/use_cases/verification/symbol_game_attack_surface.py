@@ -261,7 +261,7 @@ def _role(path: str) -> str:
         return "test"
     if path.startswith(".github/workflows/"):
         return "workflow"
-    if path.startswith("omega_engine_governance/contracts/") or name.endswith(
+    if path.startswith("omega_engine/moscow/govt/contracts/") or name.endswith(
         ".contract.yaml"
     ):
         return "contract_or_packet"

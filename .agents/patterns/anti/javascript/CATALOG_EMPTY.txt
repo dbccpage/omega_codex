@@ -1,3 +1,0 @@
-catalog_status: empty
-authority_effect: None
-admitted_patterns: 0

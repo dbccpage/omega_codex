@@ -17,19 +17,19 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_pfp.domain.bridge.symbol_game_engine import (
+from omega_engine.moscow.symbol_game.domain.bridge.symbol_game_engine import (
     ObstructionScore,
     SymbolGamePacketCompiler,
 )
-from omega_engine_woland.entrypoints.woland_retinue_cli import main as woland_cli_main
+from omega_engine.moscow.woland.entrypoints.woland_retinue_cli import main as woland_cli_main
 from omega_engine_operations.use_cases.symbol_game_runner.symbol_game_runner_use_case import (
     SymbolGameRunnerUseCase,
 )
-from omega_engine_pfp.controllers.symbol_game_controller import (
+from omega_engine.moscow.symbol_game.controllers.symbol_game_controller import (
     SymbolGameController,
 )
-from omega_engine_pfp.domain import PacketEnvelopeV2
-from omega_engine_pfp.functional_boundary import RustFunctionalRequired
+from omega_engine.moscow.symbol_game.domain import PacketEnvelopeV2
+from omega_engine.moscow.symbol_game.functional_boundary import RustFunctionalRequired
 
 
 def test_packet_compiler_creates_valid_envelope():

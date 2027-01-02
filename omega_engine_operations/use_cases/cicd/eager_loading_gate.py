@@ -64,19 +64,19 @@ EXPLICIT_NON_BARREL_INITS: frozenset[str] = frozenset()
 
 PRIMARY_PROBE_PACKAGES: tuple[str, ...] = (
     "omega_engine_governance",
-    "omega_engine_governance.domain.swarm_control",
-    "omega_engine_governance.domain.shared_kernel.value_objects",
-    "omega_engine_pfp.domain.value_objects",
-    "omega_engine_pfp.domain.solvers",
-    "omega_engine_pfp.infrastructure.taxonomy",
-    "omega_engine_woland.domain",
-    "omega_engine_woland.use_cases.teamwork",
+    "omega_engine.moscow.govt.domain.swarm_control",
+    "omega_engine.moscow.govt.domain.shared_kernel.value_objects",
+    "omega_engine.moscow.symbol_game.domain.value_objects",
+    "omega_engine.moscow.symbol_game.domain.solvers",
+    "omega_engine.moscow.symbol_game.infrastructure.taxonomy",
+    "omega_engine.moscow.woland.domain",
+    "omega_engine.moscow.woland.use_cases.teamwork",
     "omega_engine.moscow.operads.domain",
     "omega_engine_operations.use_cases.cicd",
     "omega_engine_library.domain",
     "omega_engine_epistemic_immune_system.domain",
     "omega_engine_prompt_civilization.use_cases",
-    "omega_engine_operating_system.domain",
+    "omega_engine.os.domain",
 )
 
 

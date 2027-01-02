@@ -9,7 +9,7 @@ from omega_engine_operations.use_cases.verification.omega_contract_projections i
 
 ROOT = Path(__file__).resolve().parents[3]
 FIXTURES = ROOT / "omega_engine/crates_rs/tests/omega_functional/fixtures/conformance"
-BINDINGS = ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
+BINDINGS = ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
 
 
 def read(name):
@@ -85,6 +85,6 @@ def test_no_repaired_fixture_or_contract_reader_uses_retired_paths():
     boundary = (base / "functional_boundary.rs").read_text(encoding="utf-8")
     gamma = (base / "conformance_gamma2_trichotomy.rs").read_text(encoding="utf-8")
     assert "crates/omega_contracts" not in boundary
-    assert "omega_engine_governance/contracts/contract_canonical_definitions/math" in boundary
+    assert "omega_engine/moscow/govt/contracts/contract_canonical_definitions/math" in boundary
     assert "archive_crates" not in gamma and 'join("tests/fixtures/conformance")' in gamma
-    assert (ROOT / "omega_engine_governance/contracts/contract_canonical_definitions/math/functional_layer_boundary.contract.yaml").is_file()
+    assert (ROOT / "omega_engine/moscow/govt/contracts/contract_canonical_definitions/math/functional_layer_boundary.contract.yaml").is_file()

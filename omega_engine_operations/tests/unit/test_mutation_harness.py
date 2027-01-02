@@ -302,12 +302,12 @@ class TestARunThatDidNotFinishIsNotASurvivor:
         output = NEWLINE.join(
             [
                 "F                                                                    [100%]",
-                "FAILED omega_engine_woland/tests/test_models.py::test_request_refuses_unnormalized_objective",
+                "FAILED omega_engine/moscow/woland/tests/test_models.py::test_request_refuses_unnormalized_objective",
             ]
         )
         failures, errors = _parse("pytest", output)
         assert failures == (
-            "omega_engine_woland/tests/test_models.py::test_request_refuses_unnormalized_objective",
+            "omega_engine/moscow/woland/tests/test_models.py::test_request_refuses_unnormalized_objective",
         )
         assert errors == ()
 

@@ -22,7 +22,7 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from omega_engine_operating_system.adapters.rust_host.ffi import (  # noqa: E402
+from omega_engine.os.adapters.rust_host.ffi import (  # noqa: E402
     RustSymbolGameHost,
     locate_host_binary,
 )
@@ -121,7 +121,7 @@ def test_fire_witness_contracts_import_boundary(tmp_path: Path) -> None:
             sys.executable,
             "-B",
             "-m",
-            "omega_engine_governance.frontend.cli.import_boundary_cli",
+            "omega_engine.moscow.govt.frontend.cli.import_boundary_cli",
             "--repo-root",
             str(fake_root),
         ],

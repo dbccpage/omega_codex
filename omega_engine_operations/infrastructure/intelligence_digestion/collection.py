@@ -17,11 +17,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+from omega_engine.os.adapters.intelligence_custody.ic_routing import (
     intelligence_path,
     intelligence_source_locator,
 )
-from omega_engine_woland.domain.intelligence_digestion import (
+from omega_engine.moscow.woland.domain.intelligence_digestion import (
     IntelligenceCollectionReceipt,
 )
 

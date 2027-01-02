@@ -30,7 +30,7 @@ from typing import Any
 import pytest
 import yaml
 
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CONTRACTS_DIR = (
@@ -241,7 +241,7 @@ class TestTier4WolandStructureBenchQuadBundle:
 
     @pytest.fixture(scope="class")
     def run_dir(self, tmp_path_factory: pytest.TempPathFactory) -> Path:
-        from omega_engine_woland.use_cases.hct_swarm_phase3_run import (
+        from omega_engine.moscow.woland.use_cases.hct_swarm_phase3_run import (
             execute_hct_phase3_gatekeeper_run,
         )
         tmp_dir = tmp_path_factory.mktemp("woland_hct_phase3")
@@ -300,7 +300,7 @@ class TestTier4WolandStructureBenchQuadBundle:
         """Negative test: tampering with summary.json causes recomputed receipt ID mismatch."""
         import shutil
 
-        from omega_engine_woland.use_cases.persistence import recompute_receipt_id
+        from omega_engine.moscow.woland.use_cases.persistence import recompute_receipt_id
         tampered_dir = tmp_path / "tampered_run"
         shutil.copytree(run_dir, tampered_dir)
         summary_path = tampered_dir / "summary.json"
@@ -314,7 +314,7 @@ class TestTier4WolandStructureBenchQuadBundle:
 
     def test_negative_missing_lean_master_raises_filenotfound(self, monkeypatch: pytest.MonkeyPatch, tmp_path: Path):
         """Negative test: missing Master.lean fails closed instead of using fake hash."""
-        import omega_engine_woland.use_cases.hct_swarm_phase3_run as runner
+        import omega_engine.moscow.woland.use_cases.hct_swarm_phase3_run as runner
         fake_root = tmp_path / "fake_root"
         fake_root.mkdir()
         monkeypatch.setattr(runner, "PROJECT_ROOT", fake_root)

@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_pfp.infrastructure.level_engine import (
+from omega_engine.moscow.symbol_game.infrastructure.level_engine import (
     EvidenceRefusal,
     LevelEngineEvidenceResolver,
 )
@@ -48,7 +48,7 @@ def test_historical_bytes_survive_working_file_deletion(tmp_path, relative):
 ])
 @pytest.mark.parametrize("version", ["v1", "v2"])
 def test_noncanonical_paths_refused_before_io(tmp_path, monkeypatch, path, version):
-    from omega_engine_pfp.infrastructure.level_engine import resolver
+    from omega_engine.moscow.symbol_game.infrastructure.level_engine import resolver
 
     def unexpected_io(*args, **kwargs):
         pytest.fail("Invalid resource paths must be refused before Git or package-resource I/O")

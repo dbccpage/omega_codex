@@ -48,15 +48,15 @@ def projected_wheel(tmp_path_factory):
     files = [root / name for name in ("pyproject.toml", "README.md", "LICENSE")]
     files += [root / name for name in (
         "omega_engine/__init__.py", CHECKER_MEMBER,
-        "omega_engine_applications/__init__.py", "omega_engine_operations/__init__.py",
-        "omega_engine_operations/domain/__init__.py", "omega_engine_operating_system/__init__.py",
-        "omega_engine_operating_system/adapters/__init__.py",
-        "omega_engine_operating_system/adapters/fixtures.py",
+        "apps/__init__.py", "omega_engine_operations/__init__.py",
+        "omega_engine_operations/domain/__init__.py", "omega_engine/os/__init__.py",
+        "omega_engine/os/adapters/__init__.py",
+        "omega_engine/os/adapters/fixtures.py",
     )]
     for relative in (
-        "omega_engine_applications/wdp_products", "omega_engine_operations/domain/cicd",
-        "omega_engine_operations/domain/rop", "omega_engine_operating_system/domain",
-        "omega_engine_operating_system/application", "omega_engine_operating_system/adapters/rust_host",
+        "apps/wdp_products", "omega_engine_operations/domain/cicd",
+        "omega_engine_operations/domain/rop", "omega_engine/os/domain",
+        "omega_engine/os/application", "omega_engine/os/adapters/rust_host",
     ):
         files.extend(path for path in (root / relative).rglob("*")
                      if path.is_file() and path.suffix in {".py", ".yaml"})
@@ -76,8 +76,8 @@ def projected_wheel(tmp_path_factory):
 def test_actual_project_metadata_ships_checker_source_and_all_six_frames(projected_wheel):
     wheel, checker_hash = projected_wheel
     with zipfile.ZipFile(wheel) as archive:
-        required = {CHECKER_MEMBER, "omega_engine_applications/wdp_products/kernel/adapter.py"}
-        required.update("omega_engine_applications/wdp_products/" + name + "/frame.yaml" for name in FRAME_FOLDERS)
+        required = {CHECKER_MEMBER, "apps/wdp_products/kernel/adapter.py"}
+        required.update("apps/wdp_products/" + name + "/frame.yaml" for name in FRAME_FOLDERS)
         assert required <= set(archive.namelist()), required - set(archive.namelist())
         assert hashlib.sha256(archive.read(CHECKER_MEMBER)).hexdigest() == checker_hash
 
@@ -106,8 +106,8 @@ def installed(projected_wheel, tmp_path):
 
 CONSUMER = r'''
 import hashlib, importlib.metadata, json, pathlib, sys
-from omega_engine_applications.wdp_products import frame_schema
-from omega_engine_applications.wdp_products.kernel import adapter
+from apps.wdp_products import frame_schema
+from apps.wdp_products.kernel import adapter
 from omega_engine_operations.domain.rop.result import Ok
 
 assert importlib.metadata.version('pydantic') == '2.13.5'

@@ -38,7 +38,7 @@ class TestEmptyAndNullBoundaries:
     def test_whitespace_only_objective_rejected(self) -> None:
         """Whitespace-only objective must be refused."""
         with pytest.raises(ValueError):
-            from omega_engine_woland.domain.models import WolandBoutRequestV1
+            from omega_engine.moscow.woland.domain.models import WolandBoutRequestV1
 
             WolandBoutRequestV1(objective="   \n\t   ", task_key="task_valid")
 
@@ -168,12 +168,12 @@ class TestDataCeilingAndEncodingBoundaries:
 
     def test_text_byte_ceiling_boundary_16kib(self) -> None:
         """Payloads strictly at or below 16 KiB pass; exceeding 16 KiB is refused."""
-        from omega_engine_governance.domain.ingress.limits import (
+        from omega_engine.moscow.govt.domain.ingress.limits import (
             MAX_ADMITTED_TEXT_BYTES,
             REFUSAL_TEXT_TOO_LARGE,
             check_text_bytes,
         )
-        from omega_engine_woland.domain.models import WolandBoutRequestV1
+        from omega_engine.moscow.woland.domain.models import WolandBoutRequestV1
 
         exact_limit_text = "a" * MAX_ADMITTED_TEXT_BYTES
         req = WolandBoutRequestV1(objective=exact_limit_text, task_key="task_ceiling_pass")
@@ -189,7 +189,7 @@ class TestDataCeilingAndEncodingBoundaries:
 
     def test_rejection_of_floats_in_no_float_canonical_profile(self) -> None:
         """The canonical JSON profile omega-sorted-json-no-float-v1 strictly rejects floating point numbers."""
-        from omega_engine_operating_system.adapters.rust_host.ffi import (
+        from omega_engine.os.adapters.rust_host.ffi import (
             _reject_floats,
             canonical_request_bytes,
         )
@@ -207,7 +207,7 @@ class TestDataCeilingAndEncodingBoundaries:
 
     def test_rejection_of_duplicate_json_keys(self) -> None:
         """Native JSON parsing rejects duplicate keys to prevent smuggling attacks."""
-        from omega_engine_operating_system.adapters.rust_host.ffi import _unique_json_object
+        from omega_engine.os.adapters.rust_host.ffi import _unique_json_object
 
         pairs_with_duplicate = [("key", 1), ("key", 2)]
         with pytest.raises(ValueError, match="duplicate object key"):

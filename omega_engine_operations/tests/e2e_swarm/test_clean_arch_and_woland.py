@@ -21,8 +21,8 @@ from omega_engine_epistemic_immune_system.domain.anergy import (
     AnergyMonitorV1,
     AnergyProposalV1,
 )
-from omega_engine_woland.domain.canonical import AUTHORITY_EFFECT_NONE
-from omega_engine_woland.domain.topology import (
+from omega_engine.moscow.woland.domain.canonical import AUTHORITY_EFFECT_NONE
+from omega_engine.moscow.woland.domain.topology import (
     NodeAssignmentV1,
     SeatRequirementV1,
     SwarmCompositionV1,
@@ -98,10 +98,10 @@ class TestTier1CleanArchAndWolandCoverage:
     def test_feature_28_inward_dependency_clean_arch_ast_scan(self) -> None:
         """F28: Scan all domain modules in 5 core packages to verify zero inward violations."""
         checked_packages = [
-            "omega_engine_pfp/domain",
+            "omega_engine/moscow/symbol_game/domain",
             "omega_engine_epistemic_immune_system/domain",
             "omega_engine_operations/domain",
-            "omega_engine_woland/domain",
+            "omega_engine/moscow/woland/domain",
         ]
         forbidden_segments = {"use_cases", "infrastructure", "controllers", "entrypoints", "frontend"}
         violations: list[str] = []

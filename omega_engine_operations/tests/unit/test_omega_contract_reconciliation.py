@@ -16,8 +16,8 @@ from omega_engine_operations.use_cases.verification.symbol_game_attack_surface i
 )
 
 
-GOV = "omega_engine_governance/contracts"
-RUST = "omega_engine_governance/contracts/contract_canonical_definitions"
+GOV = "omega_engine/moscow/govt/contracts"
+RUST = "omega_engine/moscow/govt/contracts/contract_canonical_definitions"
 
 
 def _git(root: Path, *args: str, data: bytes | None = None) -> bytes:

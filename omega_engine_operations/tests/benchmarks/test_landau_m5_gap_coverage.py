@@ -28,18 +28,18 @@ from omega_engine_operations.domain.benchmarks.models import (
 from omega_engine_operations.use_cases.benchmarks.scaling_runner import (
     ScalingCurvesRunner,
 )
-from omega_engine_woland.domain.evidence import (
+from omega_engine.moscow.woland.domain.evidence import (
     CandidateCheckV1,
     CheckerVerdict,
     MeasurementStatus,
     ObstructionMeasurementV1,
     sha256_ref,
 )
-from omega_engine_woland.domain.models import (
+from omega_engine.moscow.woland.domain.models import (
     WolandBoutRequestV1,
 )
-from omega_engine_woland.runtime import build_woland_service
-from omega_engine_woland.domain.stage_contracts import (
+from omega_engine.moscow.woland.runtime import build_woland_service
+from omega_engine.moscow.woland.domain.stage_contracts import (
     CandidateProposalV1,
 )
 

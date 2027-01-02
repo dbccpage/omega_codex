@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_governance.infrastructure.swarm_control.swarm_bootstrap_document_control import (
+from omega_engine.moscow.govt.infrastructure.swarm_control.swarm_bootstrap_document_control import (
     ACTIVE_T0_ENTRYPOINTS,
     ADDENDUM_PATH,
     CANONICAL_LOCAL_CI_IMPLEMENTATION,
@@ -104,9 +104,9 @@ def _source_records() -> list[dict[str, object]]:
 
 def _t0_text(relative: str) -> bytes:
     canonical = ""
-    if relative == "omega_engine_operads/skills/techne-github/SKILL.md":
+    if relative == "omega_engine/moscow/operads/skills/techne-github/SKILL.md":
         canonical = f"{CANONICAL_LOCAL_CI_IMPLEMENTATION}\n"
-    if relative == "omega_engine_operads/skills/techne-qa-pr-reviewer/SKILL.md":
+    if relative == "omega_engine/moscow/operads/skills/techne-qa-pr-reviewer/SKILL.md":
         canonical = f"{CANONICAL_REVIEW_IMPLEMENTATION}\n"
     return (
         f"# Fixture entry point\n\n{T0_MARKER}\n\n{T0_PENDING_STATUS}\n\n"

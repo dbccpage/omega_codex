@@ -950,9 +950,9 @@ flowchart TD
   - [`omega_engine/_tests_unit/test_nomos_urn.py`](../../../../py/omega_engine/_tests_unit/test_nomos_urn.py)
   - [`omega_engine/_tests_unit/test_replay_authority_firewall.py`](../../../../py/omega_engine/_tests_unit/test_replay_authority_firewall.py)
   - [`omega_engine/_tests_unit/test_validate.py`](../../../../py/omega_engine/_tests_unit/test_validate.py)
-  - [`omega_engine_governance/contracts/kinds.py`](../../../../py/omega_engine_governance/contracts/kinds.py)
-  - [`omega_engine_governance/contracts/schema.py`](../../../../py/omega_engine_governance/contracts/schema.py)
-  - [`omega_engine_governance/contracts/sealed.py`](../../../../py/omega_engine_governance/contracts/sealed.py)
+  - [`omega_engine/moscow/govt/contracts/kinds.py`](../../../../py/omega_engine_governance/contracts/kinds.py)
+  - [`omega_engine/moscow/govt/contracts/schema.py`](../../../../py/omega_engine_governance/contracts/schema.py)
+  - [`omega_engine/moscow/govt/contracts/sealed.py`](../../../../py/omega_engine_governance/contracts/sealed.py)
 - **Folder & File Inventory**:
 
   ```text

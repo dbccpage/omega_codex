@@ -276,7 +276,7 @@ def test_a_missing_declared_entrypoint_is_a_finding(tmp_path: Path) -> None:
     (root / "orphan").mkdir(parents=True)
     findings = audit.audit_garden(
         tmp_path,
-        tracked_entrypoints=("omega_engine_operads/skills/orphan/SKILL.md",),
+        tracked_entrypoints=("omega_engine/moscow/operads/skills/orphan/SKILL.md",),
     )
     assert len(findings) == 1
     assert findings[0].package == "orphan"
