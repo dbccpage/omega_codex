@@ -66,7 +66,7 @@ The implemented planning check is `py -3.12 -m omega_engine_product_planning_off
 
 **Plan status:** proposed behavior tests; no implementation completion is implied. The [requested TDD skill](../../../../.agents/skills/ext-mattpocock-tdd/SKILL.md) currently contains an operadic signature and authority fence only. The concrete RED/GREEN sequence below is this plan's specification, not an invented additional skill instruction.
 
-**Existing public seam:** [AtlasReconciliationUseCase.reconcile_asset_record](../../../../omega_engine_research_papers/use_cases/atlas_reconciliation.py). Reuse the research-paper reconciliation owner for atlas assets. A typed assumption/adoption field is new work; existing metadata discovery does not prove scientific claims.
+**Existing public seam:** [AtlasReconciliationUseCase.reconcile_asset_record](../../../../omega_engine/papers/use_cases/atlas_reconciliation.py). Reuse the research-paper reconciliation owner for atlas assets. A typed assumption/adoption field is new work; existing metadata discovery does not prove scientific claims.
 
 **Bounded behavior:** Attach source genre, exact source bytes and a separately typed local adoption state to one atlas asset.
 
@@ -78,10 +78,10 @@ The implemented planning check is `py -3.12 -m omega_engine_product_planning_off
 | 2: adversarial control | Replace source-claim metadata with local-theorem/adopted status without a checker receipt; reconciliation must keep the obligation visible. | Enforce the actual missing predicate at the owning seam. Keep the valid control green and preserve the typed refusal. |
 | 3: replay and recovery | Reconcile changed source bytes as a new asset revision; retain the earlier source/adoption distinction. | Restore the original implementation after mutation, rerun the same controls, then refactor without changing the oracle, input bytes or claimed scope. |
 
-**Proposed test file:** `omega_engine_research_papers/tests/test_prior_art_assumption_graph.py`. It is a future acceptance target, not an existing suite or a recorded pass. Invoke one slice/test at a time before extending this file; keep batches to at most three files/crates and Rust compilation at `-j 1`.
+**Proposed test file:** `omega_engine/papers/tests/test_prior_art_assumption_graph.py`. It is a future acceptance target, not an existing suite or a recorded pass. Invoke one slice/test at a time before extending this file; keep batches to at most three files/crates and Rust compilation at `-j 1`.
 
 ```powershell
-py -3.12 -m pytest omega_engine_research_papers/tests/test_prior_art_assumption_graph.py -q
+py -3.12 -m pytest omega_engine/papers/tests/test_prior_art_assumption_graph.py -q
 ```
 
 **Decisive mutation target:** the linked existing seam is the integration target; select and record the exact predicate/function at implementation time. The mutation must remove the adversarial check above and make its behavior test fail. Source presence is verified here; execution of that mutation and RED/GREEN recovery is not claimed. A missing semantic layer remains a blocking dependency, not a passing mock substitute.
