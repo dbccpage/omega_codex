@@ -1,0 +1,60 @@
+{
+  "authority_effect": "None",
+  "basin": "cross_examination",
+  "parse_diagnostic": null,
+  "proposal": {
+    "assumptions": [
+      "comparison domain: smooth invertible \u039b(q) in GL(m,R) on one chart; m\u22652 only for the non-integrability mutation",
+      "fixed report p and demand d as stated",
+      "witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\u2260d(y)",
+      "report refinement can both build and repair",
+      "removing a case, changing the demand, and weakening acceptance terms are tracked separately",
+      "unavailability of a witness is distinct from demonstrated absence of obstruction",
+      "literal checking reading: D_a is coordinate differentiation and div is the stated coordinate divergence; any connection is a hidden rule"
+    ],
+    "check": {
+      "kind": "rewrite",
+      "payload": {
+        "after": {
+          "control_L_nf": "|det \u039b|^{-1/2}\u03a3_b \u039b_a^b \u2202_b\u03c8",
+          "control_R_nf": "|det \u039b|^{-1/2}\u03a3_b \u039b_a^b \u2202_b\u03c8",
+          "mutation_L_nf": "|det \u039b|^{-1/2}\u03a3_b \u039b_a^b\u2202_b\u03c8 \u2212 (1/2)|det \u039b|^{-1/2}\u03c8 \u03a3_b \u039b_a^b\u2202_b ln|det \u039b|",
+          "mutation_R_nf": "|det \u039b|^{-1/2}\u03a3_b \u039b_a^b\u2202_b\u03c8",
+          "nonintegrable_frame_nf": "\u2202_q1 \u039b^1_2=1 \u2260 \u2202_q2 \u039b^1_1=0; not a one-chart coordinate Jacobian, so \u2202'_a is not supplied"
+        },
+        "before": {
+          "control_L": "D'_a(|det \u039b|^{-1/2}\u03c8) with \u039b=diag(2,1), D=\u2202",
+          "control_R": "|det \u039b|^{-1/2}\u03a3_b \u039b_a^b D_b\u03c8 with \u039b=diag(2,1)",
+          "mutation_L": "D'_a(|det \u039b|^{-1/2}\u03c8) with \u039b=diag(e^{-q1},1), D=\u2202",
+          "mutation_R": "|det \u039b|^{-1/2}\u03a3_b \u039b_a^b D_b\u03c8 with \u039b=diag(e^{-q1},1)",
+          "nonintegrable_frame": "\u039b(q)=[[1,q1],[0,1]]"
+        },
+        "mapping": {
+          "control_L": "control_L_nf",
+          "control_R": "control_R_nf",
+          "mutation_L": "mutation_L_nf",
+          "mutation_R": "mutation_R_nf",
+          "nonintegrable_frame": "nonintegrable_frame_nf"
+        }
+      }
+    },
+    "evidence": "Finite observation: the constant-determinant control \u039b=diag(2,1) passes because the extra log-determinant derivative vanishes; a finite rewrite there cannot establish the universal claim. Mathematical inference: take the genuine chart q'^1=e^{q1}, q'^2=q2, so \u039b_a^b=\u2202q^b/\u2202q'^a has det \u039b=e^{-q1} and D'_a=\u039b_a^b\u2202_b. With \u03c8=1, D'_1(|det \u039b|^{-1/2}\u03c8)=\u2202_{q'^1}(q'^1)^{1/2}=1/(2\u221aq'^1)\u22600, while |det \u039b|^{-1/2}\u03a3_b \u039b_1^b\u2202_b\u03c8=0. Symbolically the omitted term is \u2212(1/2)|det \u039b|^{-1/2}\u03c8 \u03a3_b \u039b_a^b\u2202_b ln|det \u039b|. Hence the varying-det chart and constant-det control form a witnessed obstruction pair whenever demand d is the literal identity. If D is instead a density-covariant connection, its definition and connection term are missing; adding them is a hidden rule and can turn the identity into a definition or changed demand, not a proof of the literal formula. Independently, \u039b=[[1,q1],[0,1]] is smooth and invertible but violates the coordinate-Jacobian symmetry \u2202_q1\u039b^1_2=\u2202_q2\u039b^1_1, so no one-chart primed derivative exists without an added connection or integrability hypothesis; that is merely an unavailable witness, not demonstrated absence of obstruction. Finally, div(v'_a)+t'_a has an a-indexed covector right side while ordinary divergence is scalar, and the \u039b orientation needed by the two identities is never fixed. Proposed action: restrict to constant determinant/integrable Jacobians or add a specified connection; both remove cases or change acceptance and therefore do not establish the original demand.",
+    "kind": "counterexample",
+    "next_attack": "What exact local definition and GL-transform law do D_a, D'_a, and div have, and which term cancels \u2212(1/2)|det \u039b|^{-1/2}\u03c8 \u03a3_b \u039b_a^b\u2202_b ln|det \u039b| and the curvature obstruction for the non-Jacobian field \u039b(q)=[[1,q1],[0,1]]?",
+    "statement": "Under the stated GL(m,R) and one-chart hypotheses alone, Lemma 2.2 is not established: on the literal derivative/divergence reading the half-density identity already fails for a genuine varying-determinant chart, and arbitrary smooth \u039b include non-Jacobian fields, so an unstated density connection or integrability clause is hidden."
+  },
+  "rejected_response_json": null,
+  "request_sha256": "20307c7952c6e50f39ee545d1c65ace4cbc55467825b053353389d8b7d40b045",
+  "reservation_sha256": "228eaa3d62f613fc592b6168657c005eb25c312067c2fe2e635a5774690ce3bd",
+  "response_sha256": "92cad6258f9b45954ad4a007ff9484f46aa20980245cfd674985d43408c05f8c",
+  "round": "TR-010",
+  "settlement_sha256": "271a2755e1c7c442dd91117f40bec802d12b7a5636263ec6bcc8f02edee903d0",
+  "status": "answered",
+  "step": 10,
+  "verification": {
+    "failed_input": "control_L",
+    "preserves": false,
+    "scope": "protected readout on the supplied input table",
+    "status": "checked"
+  }
+}

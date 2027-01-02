@@ -1,0 +1,1598 @@
+{
+  "schema": "apeiron-aleph-walk/v1",
+  "steps": [
+    {
+      "step": 1,
+      "id": "AA-001",
+      "theme": "Bottom assault",
+      "mode": "CONSTRUCT",
+      "demand": "Offer a candidate primitive below the current root antichain; derive a first usable difference and a first comparison, explicitly pricing all host machinery.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "CORE",
+        "ALEPH-FOUND",
+        "AP-FOUND",
+        "DAG"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 2,
+      "id": "AA-002",
+      "theme": "Bottom assault",
+      "mode": "ATTACK",
+      "demand": "Attack the candidate with no-carrier, no-evaluator and renaming countermodels. Distinguish lack of witness from witnessed nullity.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "CORE",
+        "ALEPH-FOUND",
+        "AP-FOUND",
+        "DAG"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 3,
+      "id": "AA-003",
+      "theme": "Bottom assault",
+      "mode": "ASCEND",
+      "demand": "Jump to a backward derivation from the strongest desired endpoint: a comparison/continuation calculus with an exact move basis. Name the missing bridges and choose the highest reachable target.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "CORE",
+        "ALEPH-FOUND",
+        "AP-FOUND",
+        "DAG"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 4,
+      "id": "AA-004",
+      "theme": "Primitive witness",
+      "mode": "CONSTRUCT",
+      "demand": "Compare actual Mark/PreMark, MinusOne and witnessed irreflexivity: minimal interfaces, inputs and outputs.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "PD",
+        "PRIM",
+        "CORE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 5,
+      "id": "AA-005",
+      "theme": "Primitive witness",
+      "mode": "ATTACK",
+      "demand": "Build finite models separating bare assertion, witnessed irreflexivity, absence, nullity and identity; test whether any claimed reduction is circular.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "PD",
+        "PRIM",
+        "CORE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 6,
+      "id": "AA-006",
+      "theme": "Primitive witness",
+      "mode": "ASCEND",
+      "demand": "Propose the smallest conditional bridge across root presentations or a precise independence theorem; prioritize what must be added rather than merely named.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "PD",
+        "PRIM",
+        "CORE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 7,
+      "id": "AA-007",
+      "theme": "Presentation and recognition",
+      "mode": "CONSTRUCT",
+      "demand": "Separate representation, recognition, correspondence and persistence; construct an independence table.",
+      "source_cards": [
+        "HOST",
+        "ALIGN",
+        "ENCOUNTER",
+        "JOINT"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 8,
+      "id": "AA-008",
+      "theme": "Presentation and recognition",
+      "mode": "ATTACK",
+      "demand": "Challenge all arrows by independent renaming, twin witnesses and an unobservable matching.",
+      "source_cards": [
+        "HOST",
+        "ALIGN",
+        "ENCOUNTER",
+        "JOINT"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 9,
+      "id": "AA-009",
+      "theme": "Presentation and recognition",
+      "mode": "ASCEND",
+      "demand": "Lift to a minimal joint comparison protocol with explicitly paid alignment information and a nontrivial adequacy witness.",
+      "source_cards": [
+        "HOST",
+        "ALIGN",
+        "ENCOUNTER",
+        "JOINT"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 10,
+      "id": "AA-010",
+      "theme": "Confrontation before evaluation",
+      "mode": "CONSTRUCT",
+      "demand": "Reconstruct the actual confrontation-to-evaluation conditions, pricing decidibility and totality.",
+      "source_cards": [
+        "MINUS",
+        "BRIDGE",
+        "EQ",
+        "MARK"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 11,
+      "id": "AA-011",
+      "theme": "Confrontation before evaluation",
+      "mode": "ATTACK",
+      "demand": "Find finite non-Boolean or nondeterministic countermodels to total single-valued evaluation; test the smallest failing premise.",
+      "source_cards": [
+        "MINUS",
+        "BRIDGE",
+        "EQ",
+        "MARK"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 12,
+      "id": "AA-012",
+      "theme": "Confrontation before evaluation",
+      "mode": "ASCEND",
+      "demand": "Find the lowest non-Boolean generalization or refuse it with an exact obstruction; do not presume Boolean answers are primitive.",
+      "source_cards": [
+        "MINUS",
+        "BRIDGE",
+        "EQ",
+        "MARK"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 13,
+      "id": "AA-013",
+      "theme": "Co-arising without a universal container",
+      "mode": "CONSTRUCT",
+      "demand": "Construct two local presentations with no assumed common identity map; specify what a joint comparison demands.",
+      "source_cards": [
+        "ALIGN",
+        "ENCOUNTER",
+        "JOINT",
+        "LOCALGLOBAL"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 14,
+      "id": "AA-014",
+      "theme": "Co-arising without a universal container",
+      "mode": "ATTACK",
+      "demand": "Remove shared names, global carriers and implicit correspondence. Exhibit a case with equally valid matchings but unequal results.",
+      "source_cards": [
+        "ALIGN",
+        "ENCOUNTER",
+        "JOINT",
+        "LOCALGLOBAL"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 15,
+      "id": "AA-015",
+      "theme": "Co-arising without a universal container",
+      "mode": "ASCEND",
+      "demand": "Jump to three presentations: compute a gluing obstruction and a sufficient additional witness, separating compatibility from ontology.",
+      "source_cards": [
+        "ALIGN",
+        "ENCOUNTER",
+        "JOINT",
+        "LOCALGLOBAL"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 16,
+      "id": "AA-016",
+      "theme": "Diagonal boundary",
+      "mode": "CONSTRUCT",
+      "demand": "Reconstruct missing-image vs fiber collision and the scoped diagonal result.",
+      "source_cards": [
+        "SG-DIAG",
+        "SG-ESCAPE",
+        "SG-ORACLE",
+        "LIFT",
+        "FUTURE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 17,
+      "id": "AA-017",
+      "theme": "Diagonal boundary",
+      "mode": "ATTACK",
+      "demand": "Test a finite evaluator, restricted questions, and alternative presentations; identify exactly which hypotheses produce diagonal failure.",
+      "source_cards": [
+        "SG-DIAG",
+        "SG-ESCAPE",
+        "SG-ORACLE",
+        "LIFT",
+        "FUTURE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 18,
+      "id": "AA-018",
+      "theme": "Diagonal boundary",
+      "mode": "ASCEND",
+      "demand": "Find an admissible response, extension, changed question or typed refusal without claiming universal escape. Characterize what escapes cannot preserve.",
+      "source_cards": [
+        "SG-DIAG",
+        "SG-ESCAPE",
+        "SG-ORACLE",
+        "LIFT",
+        "FUTURE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 19,
+      "id": "AA-019",
+      "theme": "Rules vs tasks",
+      "mode": "CONSTRUCT",
+      "demand": "State strict independent R1/R2 contracts using source Move and an immutable demand, including the two meanings of 'otherwise'.",
+      "source_cards": [
+        "RULES",
+        "TRC",
+        "AP-FOUND",
+        "SG-STEP",
+        "ALEPH-TRC"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 20,
+      "id": "AA-020",
+      "theme": "Rules vs tasks",
+      "mode": "ATTACK",
+      "demand": "Test neutral isomorphism, forget, composition, new demand, certification and refusal against them; one actual typed counterexample beats many verbal labels.",
+      "source_cards": [
+        "RULES",
+        "TRC",
+        "AP-FOUND",
+        "SG-STEP",
+        "ALEPH-TRC"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 21,
+      "id": "AA-021",
+      "theme": "Rules vs tasks",
+      "mode": "ASCEND",
+      "demand": "Find a non-tautological alternative basis with a scoped equivalence proof or explicit failure; jump straight to possible exhaustiveness theorem.",
+      "source_cards": [
+        "RULES",
+        "TRC",
+        "AP-FOUND",
+        "SG-STEP",
+        "ALEPH-TRC"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 22,
+      "id": "AA-022",
+      "theme": "Rank and closure",
+      "mode": "CONSTRUCT",
+      "demand": "Derive what lexicographic termination actually guarantees under bounded extension capacity.",
+      "source_cards": [
+        "RULES",
+        "TRC",
+        "SEARCH",
+        "MINIMAL",
+        "SG-ORACLE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 23,
+      "id": "AA-023",
+      "theme": "Rank and closure",
+      "mode": "ATTACK",
+      "demand": "Find dead ends, branching nonconfluence and reversible cycles; show failure of termination proof upon allowing unpriced moves.",
+      "source_cards": [
+        "RULES",
+        "TRC",
+        "SEARCH",
+        "MINIMAL",
+        "SG-ORACLE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 24,
+      "id": "AA-024",
+      "theme": "Rank and closure",
+      "mode": "ASCEND",
+      "demand": "Replace endless repair with a closure/exhaustion witness, distinguish W/A/U and show when an extension is actually licensed.",
+      "source_cards": [
+        "RULES",
+        "TRC",
+        "SEARCH",
+        "MINIMAL",
+        "SG-ORACLE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 25,
+      "id": "AA-025",
+      "theme": "Finite move census",
+      "mode": "CONSTRUCT",
+      "demand": "Fix a small carrier universe, demand family, legal state maps, shared context and independent legal transformation set T; enumerate its arrows.",
+      "source_cards": [
+        "COUNT",
+        "FIBER",
+        "JOINT",
+        "FUTURE",
+        "SG-CENSUS"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 26,
+      "id": "AA-026",
+      "theme": "Finite move census",
+      "mode": "ATTACK",
+      "demand": "Audit missing arrows, closure under typing and nontrivial observation equivalence, including enabledness and refusal; reproduce counts exactly.",
+      "source_cards": [
+        "COUNT",
+        "FIBER",
+        "JOINT",
+        "FUTURE",
+        "SG-CENSUS"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 27,
+      "id": "AA-027",
+      "theme": "Finite move census",
+      "mode": "ASCEND",
+      "demand": "Solve exact finite generator minimization; publish count, witnesses and lower certificate for this scope, not a universal rule count.",
+      "source_cards": [
+        "COUNT",
+        "FIBER",
+        "JOINT",
+        "FUTURE",
+        "SG-CENSUS"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 28,
+      "id": "AA-028",
+      "theme": "Minimum basis contour",
+      "mode": "CONSTRUCT",
+      "demand": "Compare candidate subsets of generators with declared free identities, composites, contexts and bounded costs.",
+      "source_cards": [
+        "COUNT",
+        "OPERAD",
+        "SG-REPR",
+        "SG-CENSUS",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 29,
+      "id": "AA-029",
+      "theme": "Minimum basis contour",
+      "mode": "ATTACK",
+      "demand": "Produce two incomparable bases or a lower-bound invariant; test sensitivity to changing one free operation or demand.",
+      "source_cards": [
+        "COUNT",
+        "OPERAD",
+        "SG-REPR",
+        "SG-CENSUS",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 30,
+      "id": "AA-030",
+      "theme": "Minimum basis contour",
+      "mode": "ASCEND",
+      "demand": "Compute a contour across carrier size, grammar, future family and cost budget. Separate schemas, instances, arities and role requirements.",
+      "source_cards": [
+        "COUNT",
+        "OPERAD",
+        "SG-REPR",
+        "SG-CENSUS",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 31,
+      "id": "AA-031",
+      "theme": "Minimal lifts",
+      "mode": "CONSTRUCT",
+      "demand": "Construct a finite repair by refining the current partition; derive a lower bound and a minimal improvement.",
+      "source_cards": [
+        "MINIMAL",
+        "JOINT",
+        "SEARCH",
+        "FUTURE",
+        "LIFT"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 32,
+      "id": "AA-032",
+      "theme": "Minimal lifts",
+      "mode": "ATTACK",
+      "demand": "Find incomparable admissible lifts or a minimality result that fails when future actions are admitted.",
+      "source_cards": [
+        "MINIMAL",
+        "JOINT",
+        "SEARCH",
+        "FUTURE",
+        "LIFT"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 33,
+      "id": "AA-033",
+      "theme": "Minimal lifts",
+      "mode": "ASCEND",
+      "demand": "Select maximal useful stride by backchaining from the target and prove a tight finite lower/upper bound on a lift path.",
+      "source_cards": [
+        "MINIMAL",
+        "JOINT",
+        "SEARCH",
+        "FUTURE",
+        "LIFT"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 34,
+      "id": "AA-034",
+      "theme": "Lift, forget, transport",
+      "mode": "CONSTRUCT",
+      "demand": "Study lift/forget/realized decoders and lossless presentation changes as distinct typed operations.",
+      "source_cards": [
+        "LIFT",
+        "FUTURE",
+        "BEHAV",
+        "SG-OBS",
+        "SG-STEP"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 35,
+      "id": "AA-035",
+      "theme": "Lift, forget, transport",
+      "mode": "ATTACK",
+      "demand": "Use future-move descent, enablement and result compatibility to find the smallest lossy compression obstruction.",
+      "source_cards": [
+        "LIFT",
+        "FUTURE",
+        "BEHAV",
+        "SG-OBS",
+        "SG-STEP"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 36,
+      "id": "AA-036",
+      "theme": "Lift, forget, transport",
+      "mode": "ASCEND",
+      "demand": "Determine which of these transformations are generated by R1/R2 under the declared equivalence and which require independent generators.",
+      "source_cards": [
+        "LIFT",
+        "FUTURE",
+        "BEHAV",
+        "SG-OBS",
+        "SG-STEP"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 37,
+      "id": "AA-037",
+      "theme": "Composition and operads",
+      "mode": "CONSTRUCT",
+      "demand": "Extract typed composition, identities, substitution and cut operations; define input/output colors and guards.",
+      "source_cards": [
+        "OPERAD",
+        "CUT",
+        "OPINT",
+        "SG-PACKET",
+        "SG-WIRE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 38,
+      "id": "AA-038",
+      "theme": "Composition and operads",
+      "mode": "ATTACK",
+      "demand": "Challenge composition with mismatched binding, failed guards, refusal and incompatible contexts. Do not call every catalog item an operad.",
+      "source_cards": [
+        "OPERAD",
+        "CUT",
+        "OPINT",
+        "SG-PACKET",
+        "SG-WIRE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 39,
+      "id": "AA-039",
+      "theme": "Composition and operads",
+      "mode": "ASCEND",
+      "demand": "Produce a smallest useful colored composition grammar, or identify exactly where partiality or higher composition is needed.",
+      "source_cards": [
+        "OPERAD",
+        "CUT",
+        "OPINT",
+        "SG-PACKET",
+        "SG-WIRE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 40,
+      "id": "AA-040",
+      "theme": "Primitive language families",
+      "mode": "CONSTRUCT",
+      "demand": "Reconstruct what the finite operator census actually counts and choose an independent bounded grammar to enumerate.",
+      "source_cards": [
+        "SG-CENSUS",
+        "SG-REPR",
+        "COUNT",
+        "OPERAD"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 41,
+      "id": "AA-041",
+      "theme": "Primitive language families",
+      "mode": "ATTACK",
+      "demand": "Find a missing family or non-constructible operation using the SymbolGame parity witness; do not infer nonexistence from absence in census.",
+      "source_cards": [
+        "SG-CENSUS",
+        "SG-REPR",
+        "COUNT",
+        "OPERAD"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 42,
+      "id": "AA-042",
+      "theme": "Primitive language families",
+      "mode": "ASCEND",
+      "demand": "Derive a generator count bound by grammar depth/arity and show one genuine family compression preserving a fixed demand.",
+      "source_cards": [
+        "SG-CENSUS",
+        "SG-REPR",
+        "COUNT",
+        "OPERAD"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 43,
+      "id": "AA-043",
+      "theme": "Demand creation",
+      "mode": "CONSTRUCT",
+      "demand": "Operationalize Apeiron's changing demands, additional probes and new letters; separate learned from supplied.",
+      "source_cards": [
+        "AP-FOUND",
+        "AP-HYP",
+        "LEARN",
+        "PRICE",
+        "BEHAV",
+        "AP-LEAN"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 44,
+      "id": "AA-044",
+      "theme": "Demand creation",
+      "mode": "ATTACK",
+      "demand": "Construct two learners tied on all current observations but separated by an admissible next probe; test demand revision against protected old demands.",
+      "source_cards": [
+        "AP-FOUND",
+        "AP-HYP",
+        "LEARN",
+        "PRICE",
+        "BEHAV",
+        "AP-LEAN"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 45,
+      "id": "AA-045",
+      "theme": "Demand creation",
+      "mode": "ASCEND",
+      "demand": "Create a typed rule for admitting a novel comparison with a witness, or precisely identify the unsupplied teacher/oracle.",
+      "source_cards": [
+        "AP-FOUND",
+        "AP-HYP",
+        "LEARN",
+        "PRICE",
+        "BEHAV",
+        "AP-LEAN"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 46,
+      "id": "AA-046",
+      "theme": "Future-faithful compression",
+      "mode": "CONSTRUCT",
+      "demand": "Compute the coarsest stable refinement under a finite future move family and current demands.",
+      "source_cards": [
+        "FUTURE",
+        "BEHAV",
+        "CONTEXT",
+        "SG-OBS",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 47,
+      "id": "AA-047",
+      "theme": "Future-faithful compression",
+      "mode": "ATTACK",
+      "demand": "Add a move that separates two previously equivalent states; detect forgotten enabledness, outcomes or witness cost.",
+      "source_cards": [
+        "FUTURE",
+        "BEHAV",
+        "CONTEXT",
+        "SG-OBS",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 48,
+      "id": "AA-048",
+      "theme": "Future-faithful compression",
+      "mode": "ASCEND",
+      "demand": "Design a verified minimal representation for a declared future horizon, returning the least counterexample when compression fails.",
+      "source_cards": [
+        "FUTURE",
+        "BEHAV",
+        "CONTEXT",
+        "SG-OBS",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 49,
+      "id": "AA-049",
+      "theme": "Learner-relative price",
+      "mode": "CONSTRUCT",
+      "demand": "Compare state count, description length, probe count, and compute budget on concrete Apeiron examples.",
+      "source_cards": [
+        "AP-FOUND",
+        "LEARN",
+        "PRICE",
+        "HORIZON",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 50,
+      "id": "AA-050",
+      "theme": "Learner-relative price",
+      "mode": "ATTACK",
+      "demand": "Construct opposite orderings of representations by different learners/cost functions, including a short program with long distinguishing horizon.",
+      "source_cards": [
+        "AP-FOUND",
+        "LEARN",
+        "PRICE",
+        "HORIZON",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 51,
+      "id": "AA-051",
+      "theme": "Learner-relative price",
+      "mode": "ASCEND",
+      "demand": "Derive a useful Pareto frontier and a transferable demand-specific representation selector without pretending a unique absolute compression.",
+      "source_cards": [
+        "AP-FOUND",
+        "LEARN",
+        "PRICE",
+        "HORIZON",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 52,
+      "id": "AA-052",
+      "theme": "Nine-dot expansion",
+      "mode": "CONSTRUCT",
+      "demand": "Set a finite 9-dot geometry, endpoints and grammar. Demonstrate a valid four-segment witness and price the assumption that endpoints must stay in the box.",
+      "source_cards": [
+        "POTENTIAL",
+        "SG-ESCAPE",
+        "CONTEXT",
+        "LIFT"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 53,
+      "id": "AA-053",
+      "theme": "Nine-dot expansion",
+      "mode": "ATTACK",
+      "demand": "Independently exhaust a declared finite in-box grammar; distinguish actual bound from unsound generalization to continuous space.",
+      "source_cards": [
+        "POTENTIAL",
+        "SG-ESCAPE",
+        "CONTEXT",
+        "LIFT"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 54,
+      "id": "AA-054",
+      "theme": "Nine-dot expansion",
+      "mode": "ASCEND",
+      "demand": "Create an isomorphic but differently presented held-out boundary-escape task, and define a verifiable demand-preserving grammar lift.",
+      "source_cards": [
+        "POTENTIAL",
+        "SG-ESCAPE",
+        "CONTEXT",
+        "LIFT"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 55,
+      "id": "AA-055",
+      "theme": "Coordination basin",
+      "mode": "CONSTRUCT",
+      "demand": "Recompute the existing two-agent potential example Φ(ff)=2, Φ(ft)=Φ(tf)=4, Φ(tt)=0 and its legal unilateral edges.",
+      "source_cards": [
+        "POTENTIAL",
+        "CYCLE",
+        "SCHEDULE",
+        "LOCALGLOBAL"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 56,
+      "id": "AA-056",
+      "theme": "Coordination basin",
+      "mode": "ATTACK",
+      "demand": "Audit local equilibrium versus global optimum; test alternative update rules and a case where coordinated motion cannot help.",
+      "source_cards": [
+        "POTENTIAL",
+        "CYCLE",
+        "SCHEDULE",
+        "LOCALGLOBAL"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 57,
+      "id": "AA-057",
+      "theme": "Coordination basin",
+      "mode": "ASCEND",
+      "demand": "Design a simultaneous macro move or properly licensed temporary barrier crossing and quantify exact cost/benefit.",
+      "source_cards": [
+        "POTENTIAL",
+        "CYCLE",
+        "SCHEDULE",
+        "LOCALGLOBAL"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 58,
+      "id": "AA-058",
+      "theme": "High-dimensional landscapes",
+      "mode": "CONSTRUCT",
+      "demand": "Build a small Hamming hypercube/CSP landscape and define local/global optima, plateaus and admissible neighborhoods.",
+      "source_cards": [
+        "POTENTIAL",
+        "HORIZON",
+        "SEARCH",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 59,
+      "id": "AA-059",
+      "theme": "High-dimensional landscapes",
+      "mode": "ATTACK",
+      "demand": "Compare greedy, restarts, beam, macro edges and bidirectional reachability against exact global search; include deceptive parity and controls.",
+      "source_cards": [
+        "POTENTIAL",
+        "HORIZON",
+        "SEARCH",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 60,
+      "id": "AA-060",
+      "theme": "High-dimensional landscapes",
+      "mode": "ASCEND",
+      "demand": "Extract a basin diagnostic robust across representations, with measured neighborhood dependence and no invented claim about hidden LLM geometry.",
+      "source_cards": [
+        "POTENTIAL",
+        "HORIZON",
+        "SEARCH",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 61,
+      "id": "AA-061",
+      "theme": "Global obstruction vs trap",
+      "mode": "CONSTRUCT",
+      "demand": "Compute the minimax barrier to any better feasible state, or certify no path in a declared finite graph.",
+      "source_cards": [
+        "SEARCH",
+        "HORIZON",
+        "DRE",
+        "SG-DIAG",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 62,
+      "id": "AA-062",
+      "theme": "Global obstruction vs trap",
+      "mode": "ATTACK",
+      "demand": "Separate hidden grammar restrictions, hard constraints, budgets, inaccessible states and genuinely global infeasibility; attack dual certificates.",
+      "source_cards": [
+        "SEARCH",
+        "HORIZON",
+        "DRE",
+        "SG-DIAG",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 63,
+      "id": "AA-063",
+      "theme": "Global obstruction vs trap",
+      "mode": "ASCEND",
+      "demand": "Develop a dual forward/backward solver that proposes the lowest-cost admissible boundary change, not a random new ladder.",
+      "source_cards": [
+        "SEARCH",
+        "HORIZON",
+        "DRE",
+        "SG-DIAG",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 64,
+      "id": "AA-064",
+      "theme": "Stride and interruption",
+      "mode": "CONSTRUCT",
+      "demand": "Define a stride certificate listing skipped obligations, witnesses, dependencies, uncertainty and re-entry points.",
+      "source_cards": [
+        "SCHEDULE",
+        "HORIZON",
+        "TRC",
+        "POTENTIAL",
+        "WOLAND"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 65,
+      "id": "AA-065",
+      "theme": "Stride and interruption",
+      "mode": "ATTACK",
+      "demand": "Simulate bounded walks with repetitive refinements and a case where a tempting jump fails; detect plateau without punishing necessary proof work.",
+      "source_cards": [
+        "SCHEDULE",
+        "HORIZON",
+        "TRC",
+        "POTENTIAL",
+        "WOLAND"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 66,
+      "id": "AA-066",
+      "theme": "Stride and interruption",
+      "mode": "ASCEND",
+      "demand": "Choose a target-driven adaptive stride and compute when to escalate, branch, backtrack or stop; freeze an independently scorable baseline.",
+      "source_cards": [
+        "SCHEDULE",
+        "HORIZON",
+        "TRC",
+        "POTENTIAL",
+        "WOLAND"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 67,
+      "id": "AA-067",
+      "theme": "Gamma38 grammar",
+      "mode": "CONSTRUCT",
+      "demand": "Reconstruct the pinned raw alphabet and flat parser, separately from dialect/typed packet language.",
+      "source_cards": [
+        "SG-G38",
+        "SG-PACKET",
+        "SG-WIRE",
+        "SG-OBS"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 68,
+      "id": "AA-068",
+      "theme": "Gamma38 grammar",
+      "mode": "ATTACK",
+      "demand": "Use malformed brackets, empty payload, lower-case dialect and an unbound symbol; test parser success ≠ meaning ≠ validity.",
+      "source_cards": [
+        "SG-G38",
+        "SG-PACKET",
+        "SG-WIRE",
+        "SG-OBS"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 69,
+      "id": "AA-069",
+      "theme": "Gamma38 grammar",
+      "mode": "ASCEND",
+      "demand": "Compress a verified task into a bound inscription and an explicit codebook; identify exact expressivity boundary.",
+      "source_cards": [
+        "SG-G38",
+        "SG-PACKET",
+        "SG-WIRE",
+        "SG-OBS"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 70,
+      "id": "AA-070",
+      "theme": "Symbolic comms experiment",
+      "mode": "CONSTRUCT",
+      "demand": "Design matched natural-language, named and Gamma38 prompts with identical demand, binding and output schema.",
+      "source_cards": [
+        "SG-G38",
+        "SG-WIRE",
+        "SG-REPR",
+        "PRICE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 71,
+      "id": "AA-071",
+      "theme": "Symbolic comms experiment",
+      "mode": "ATTACK",
+      "demand": "Add randomized codebooks, scrambled/unbound operations, response format control and held-out isomorphic tasks; score exact intermediate results.",
+      "source_cards": [
+        "SG-G38",
+        "SG-WIRE",
+        "SG-REPR",
+        "PRICE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 72,
+      "id": "AA-072",
+      "theme": "Symbolic comms experiment",
+      "mode": "ASCEND",
+      "demand": "Specify smallest statistically interpretable screen and separate input length, dictionary amortization, expected cost and actual correctness.",
+      "source_cards": [
+        "SG-G38",
+        "SG-WIRE",
+        "SG-REPR",
+        "PRICE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 73,
+      "id": "AA-073",
+      "theme": "Nested packets and prompt families",
+      "mode": "CONSTRUCT",
+      "demand": "Build 1/2/3-layer equivalent packet variants with explicit semantic bindings, protected answer and equivalent context.",
+      "source_cards": [
+        "SG-FAMILY",
+        "SG-PACKET",
+        "SG-WIRE",
+        "SG-OBS",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 74,
+      "id": "AA-074",
+      "theme": "Nested packets and prompt families",
+      "mode": "ATTACK",
+      "demand": "Attack ambiguity, cross-layer binding, false parses, template leakage and unsupported claims of a universal three-layer limit.",
+      "source_cards": [
+        "SG-FAMILY",
+        "SG-PACKET",
+        "SG-WIRE",
+        "SG-OBS",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 75,
+      "id": "AA-075",
+      "theme": "Nested packets and prompt families",
+      "mode": "ASCEND",
+      "demand": "Infer a conditional useful nesting frontier from replayable data; distinguish grammar limits and LLM behavior; design retrieval fallback.",
+      "source_cards": [
+        "SG-FAMILY",
+        "SG-PACKET",
+        "SG-WIRE",
+        "SG-OBS",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 76,
+      "id": "AA-076",
+      "theme": "Discovering operators",
+      "mode": "CONSTRUCT",
+      "demand": "Choose a held-out task not in the frozen catalog; propose a minimal new operation with independently checkable spec.",
+      "source_cards": [
+        "SG-CENSUS",
+        "SG-REPR",
+        "OPERAD",
+        "OPINT",
+        "WOLAND"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 77,
+      "id": "AA-077",
+      "theme": "Discovering operators",
+      "mode": "ATTACK",
+      "demand": "Check equivalence with existing operators, false novelty and unbound primitives; reject unverified additions from entering the canon.",
+      "source_cards": [
+        "SG-CENSUS",
+        "SG-REPR",
+        "OPERAD",
+        "OPINT",
+        "WOLAND"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 78,
+      "id": "AA-078",
+      "theme": "Discovering operators",
+      "mode": "ASCEND",
+      "demand": "Test whether one new generator reduces measured search across multiple tasks; attach candidate skill/rule/pattern and antibody records.",
+      "source_cards": [
+        "SG-CENSUS",
+        "SG-REPR",
+        "OPERAD",
+        "OPINT",
+        "WOLAND"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 79,
+      "id": "AA-079",
+      "theme": "Transfer beyond one domain",
+      "mode": "CONSTRUCT",
+      "demand": "Apply the same calculus to a finite non-physics task and a mathematics task with different presentations, frozen answers.",
+      "source_cards": [
+        "AP-HYP",
+        "LOCALGLOBAL",
+        "ALIGN",
+        "FUTURE",
+        "SG-OBS"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 80,
+      "id": "AA-080",
+      "theme": "Transfer beyond one domain",
+      "mode": "ATTACK",
+      "demand": "Construct local-green/global-red and demand-change failures; test whether the same apparent shape actually transports.",
+      "source_cards": [
+        "AP-HYP",
+        "LOCALGLOBAL",
+        "ALIGN",
+        "FUTURE",
+        "SG-OBS"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 81,
+      "id": "AA-081",
+      "theme": "Transfer beyond one domain",
+      "mode": "ASCEND",
+      "demand": "Create a conditional cross-domain adapter and explicit refusal region; do not infer an ontology or universal generator from examples.",
+      "source_cards": [
+        "AP-HYP",
+        "LOCALGLOBAL",
+        "ALIGN",
+        "FUTURE",
+        "SG-OBS"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 82,
+      "id": "AA-082",
+      "theme": "Retinue functional census",
+      "mode": "CONSTRUCT",
+      "demand": "Inventory existing Woland seats from the repo and derive independently required capabilities from observed tasks, not fictional names.",
+      "source_cards": [
+        "WOLAND",
+        "WOLAND-README",
+        "SCHEDULE",
+        "OPINT",
+        "RULES"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 83,
+      "id": "AA-083",
+      "theme": "Retinue functional census",
+      "mode": "ATTACK",
+      "demand": "Check overlaps, missing abilities, independence and conflicts of interest; distinguish mathematical move from policy/check/scheduler.",
+      "source_cards": [
+        "WOLAND",
+        "WOLAND-README",
+        "SCHEDULE",
+        "OPINT",
+        "RULES"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 84,
+      "id": "AA-084",
+      "theme": "Retinue functional census",
+      "mode": "ASCEND",
+      "demand": "Compute bounded role-cover alternatives with costs; map functions onto existing seats and propose only evidence-backed additions or merges.",
+      "source_cards": [
+        "WOLAND",
+        "WOLAND-README",
+        "SCHEDULE",
+        "OPINT",
+        "RULES"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 85,
+      "id": "AA-085",
+      "theme": "Nonlinear routing",
+      "mode": "CONSTRUCT",
+      "demand": "Define routing on typed obstruction/authority states using existing seats, with a concrete example including verification and interruption.",
+      "source_cards": [
+        "WOLAND",
+        "SCHEDULE",
+        "LOCALGLOBAL",
+        "TRC"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 86,
+      "id": "AA-086",
+      "theme": "Nonlinear routing",
+      "mode": "ATTACK",
+      "demand": "Break a linear pipeline through stale evidence, conflicting seats, failed witness, missing context and budget exhaustion.",
+      "source_cards": [
+        "WOLAND",
+        "SCHEDULE",
+        "LOCALGLOBAL",
+        "TRC"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 87,
+      "id": "AA-087",
+      "theme": "Nonlinear routing",
+      "mode": "ASCEND",
+      "demand": "Design a small non-linear policy using escalation, branch, merge and revisit; preserve host authority and compare to the linear baseline.",
+      "source_cards": [
+        "WOLAND",
+        "SCHEDULE",
+        "LOCALGLOBAL",
+        "TRC"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 88,
+      "id": "AA-088",
+      "theme": "Independent evaluation",
+      "mode": "CONSTRUCT",
+      "demand": "Define separate domain reasoning, adversarial countermodel, checker and final authority duties; use cheap verification before expensive calls.",
+      "source_cards": [
+        "WOLAND",
+        "WOLAND-README",
+        "TRC",
+        "SG-ORACLE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 89,
+      "id": "AA-089",
+      "theme": "Independent evaluation",
+      "mode": "ATTACK",
+      "demand": "Challenge correlated models, proposer self-judgment, shared wrong assumptions and self-serving metrics. A different model name does not prove independence.",
+      "source_cards": [
+        "WOLAND",
+        "WOLAND-README",
+        "TRC",
+        "SG-ORACLE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 90,
+      "id": "AA-090",
+      "theme": "Independent evaluation",
+      "mode": "ASCEND",
+      "demand": "Specify minimal independent evidence required at each gate, and role substitution/ablation tests rather than ornamental seat proliferation.",
+      "source_cards": [
+        "WOLAND",
+        "WOLAND-README",
+        "TRC",
+        "SG-ORACLE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 91,
+      "id": "AA-091",
+      "theme": "Aleph IR and recursive replay",
+      "mode": "CONSTRUCT",
+      "demand": "Define typed structural normal forms, source provenance, prompt-family identity and reusable verified results without conflating hashes and semantics.",
+      "source_cards": [
+        "ALEPH-FOUND",
+        "BEHAV",
+        "FUTURE",
+        "SG-FAMILY",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 92,
+      "id": "AA-092",
+      "theme": "Aleph IR and recursive replay",
+      "mode": "ATTACK",
+      "demand": "Find same-hash/normal-form scope mistakes, equivalent differently represented tasks, and stale-demand retrieval. Treat source as untrusted data.",
+      "source_cards": [
+        "ALEPH-FOUND",
+        "BEHAV",
+        "FUTURE",
+        "SG-FAMILY",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 93,
+      "id": "AA-093",
+      "theme": "Aleph IR and recursive replay",
+      "mode": "ASCEND",
+      "demand": "Build a conceptual LFIR retrieval→verify→execute/reconstruct→receipt loop with exact invariants; replay a prior walk record through it.",
+      "source_cards": [
+        "ALEPH-FOUND",
+        "BEHAV",
+        "FUTURE",
+        "SG-FAMILY",
+        "SG-REPR"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 94,
+      "id": "AA-094",
+      "theme": "End-to-end experimental acceptance",
+      "mode": "CONSTRUCT",
+      "demand": "Freeze greedy/two-rule/extended-rule/retinue baselines, source packet budgets and held-out tasks; design offline exact checkers.",
+      "source_cards": [
+        "RULES",
+        "POTENTIAL",
+        "SCHEDULE",
+        "WOLAND",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 95,
+      "id": "AA-095",
+      "theme": "End-to-end experimental acceptance",
+      "mode": "ATTACK",
+      "demand": "Run or explicitly specify paired ablations for anti-basin scheduling, representation, candidate generators and evaluator independence; separate checked from proposed.",
+      "source_cards": [
+        "RULES",
+        "POTENTIAL",
+        "SCHEDULE",
+        "WOLAND",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 96,
+      "id": "AA-096",
+      "theme": "End-to-end experimental acceptance",
+      "mode": "ASCEND",
+      "demand": "Produce minimal Omega Engine V0 insertion spec, test matrix and cost estimates with no duplicate runtime or automatic canonical promotion.",
+      "source_cards": [
+        "RULES",
+        "POTENTIAL",
+        "SCHEDULE",
+        "WOLAND",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 97,
+      "id": "AA-097",
+      "theme": "Final foundational assault",
+      "mode": "CONSTRUCT",
+      "demand": "Start from the strongest result and reason backward to the primitive interface; propose a concrete below-Lean abstract grammar with explicit external encoding.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "BRIDGE",
+        "CORE",
+        "AP-HYP",
+        "RULES",
+        "SG-DIAG"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 98,
+      "id": "AA-098",
+      "theme": "Final foundational assault",
+      "mode": "ATTACK",
+      "demand": "Attempt to refute the bottom claim and the two-rule completeness claim using the strongest accumulated countermodels and lower bounds.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "BRIDGE",
+        "CORE",
+        "AP-HYP",
+        "RULES",
+        "SG-DIAG"
+      ],
+      "mandatory_checkpoint": false,
+      "authority_effect": "None"
+    },
+    {
+      "step": 99,
+      "id": "AA-099",
+      "theme": "Final foundational assault",
+      "mode": "ASCEND",
+      "demand": "Return the highest supported summit, missing bridges, minimum extra assumptions and a next decisive experiment; distinguish irreducibility within a grammar from absolute primitiveness.",
+      "source_cards": [
+        "MARK",
+        "MINUS",
+        "BRIDGE",
+        "CORE",
+        "AP-HYP",
+        "RULES",
+        "SG-DIAG"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    },
+    {
+      "step": 100,
+      "id": "AA-100",
+      "theme": "Synthesis",
+      "mode": "SYNTHESIZE",
+      "demand": "Deliver exact scoped rule counts and contour, proof/countermodel ledger, ranked foundational gaps, anti-basin benchmark and minimal Woland seat/routing recommendations with sources and open obligations. State what failed.",
+      "source_cards": [
+        "AP-HYP",
+        "ALEPH-FOUND",
+        "RULES",
+        "WOLAND",
+        "SG-CENSUS",
+        "SG-ESCAPE"
+      ],
+      "mandatory_checkpoint": true,
+      "authority_effect": "None"
+    }
+  ],
+  "source_bundle": "APEIRON_ALEPH_source_cards.json",
+  "pins": {
+    "apeiron_aleph": "3742d87ab31604569478102c2abcf0ce9d2ce799",
+    "symbol_game": "54c21ca0cd5cac6eafa7dfe3fd8495775cc0a439"
+  },
+  "execution": {
+    "paid_calls": "not authorized by design; explicit user budget required",
+    "max_steps": 100,
+    "source_delivery": "selected exact source segments, including context and blob SHA; fetch additional definitions/imports at the pinned ref as needed",
+    "stride": "every third step change search direction, representation, neighborhood or prove need to retain it; preserve protected demands",
+    "source_access_failure": "MISSING_SOURCE; do not fabricate",
+    "ledger": "structured claim IDs, typed data, explicit bindings and evidence references; checkpoint every third step"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "authority_effect": "None",
+  "basin": "operad",
+  "parse_diagnostic": null,
+  "proposal": {
+    "assumptions": [
+      "One fixed smooth coordinate chart with coordinate divergence; no quotient-manifold structure is assumed.",
+      "\u039b is an arbitrary smooth GL(m,R)-valued matrix, not assumed constant, Jacobian, symmetric, or orthogonal.",
+      "v'_a = \u03a3_b \u039b_a^b v_b with the displayed row-index convention.",
+      "t_a and t'_a are unrestricted smooth scalar coefficients; the baseline falsifier takes t_a = t'_a = 0.",
+      "Step 4 does not specify D_a; both the ordinary lift D_a = v_a + (1/2)div(v_a) and the hidden lift D_a = v_a + (1/2)(div(v_a)+t_a) are tested.",
+      "The universal domain includes m = 2, q = (0,0), \u039b = [[1,y],[0,1]], v_1 = \u2202_x, v_2 = \u2202_y, and \u03c8 = 1.",
+      "No available checker formalizes smooth differential identities, so check is null."
+    ],
+    "check": null,
+    "evidence": "Finite observation: In one chart (x,y), take \u039b(q) = [[1,y],[0,1]], which is smooth, invertible, and has det\u039b \u2261 1; take v_1 = \u2202_x, v_2 = \u2202_y, v'_a = \u03a3_b \u039b_a^b v_b, t_a = t'_a = 0, \u03c8 = 1, and evaluate at q = (0,0). Then v'_1 = \u2202_x + y\u2202_y and v'_2 = \u2202_y; div(v_1) = div(v_2) = 0, div(v'_1) = 1, div(v'_2) = 0, and ln|det\u039b| \u2261 0. For a = 1 the claimed divergence identity gives LHS = 1 + 0 = 1 and RHS = 1\u00b70 + y\u00b70 + 0 = 0. The off-diagonal derivative term \u2202_y(\u039b_1^2) = 1 survives; v'_1(ln|det\u039b|) = 0 cannot cancel it. For the half-density identity, with either ordinary D_a = v_a + (1/2)div(v_a) or hidden D_a = v_a + (1/2)(div(v_a)+t_a), D'_1(|det\u039b|^{-1/2}\u03c8) = 1/2 while |det\u039b|^{-1/2}\u03a3_b \u039b_1^b D_b\u03c8 = 0. Mathematical inference: Because the demand quantifies over arbitrary smooth invertible \u039b, this single local observation refutes the universal identity. The first identity is equivalent to t'_a = \u03a3_b \u039b_a^b t_b + v'_a(ln|det\u039b|) \u2212 \u03a3_b v_b(\u039b_a^b). Thus t' can be defined as the absorber of the off-diagonal derivative terms, but that makes the identity tautological and supplies an unstated rule rather than an explicit cancellation; D-intertwining then depends on the hidden D definition. Witnessed obstruction: let p be the coarse report (det\u039b(q)=1, t(q)=t'(q)=0) on configurations with v_1, v_2, and \u03c8 fixed; let x be constant \u039b=I and y be the shear above. Then p(x)=p(y), while demand d = 'the Step 4 divergence identity holds at q' has d(x)=true and d(y)=false. This is a witnessed obstruction, not merely an unavailable witness. Restricting \u039b to constants, allowing a freely tuned t', or accepting the det-only control removes the failing case without proving the original arbitrary-\u039b claim; refining the report to expose \u2202_y\u039b_1^2 both detects the failure and identifies the extra t'-law that would have to be imposed. Proposed action: state the t-to-t' transformation law and the exact D_a definition explicitly and rerun the shear witness, or withdraw/restrict the universal Step 4 claim.",
+    "kind": "counterexample",
+    "next_attack": "Will you state an explicit transformation law for t'_a in terms of \u039b, v, and t plus the exact definition of D_a, and then rerun \u039b=[[1,y],[0,1]], v_1=\u2202_x, v_2=\u2202_y, \u03c8=1 at q=(0,0) with t=t'=0, or withdraw the arbitrary-\u039b Step 4 identities?",
+    "statement": "As stated, Step 4 is false: for arbitrary smooth invertible \u039b, the off-diagonal derivative term \u03a3_b v_b(\u039b_a^b) need not cancel against v'_a(ln|det\u039b|). At q=(0,0) with \u039b=[[1,y],[0,1]], v_1=\u2202_x, v_2=\u2202_y, and t=t'=0, div(v'_1)+t'_1=1 while \u03a3_b \u039b_1^b(div(v_b)+t_b)+v'_1(ln|det\u039b|)=0, and the half-density identity gives 1/2 versus 0. A proof requires an unstated t-to-t' rule and D definition, or restriction of \u039b; defining t' to absorb the discrepancy is not explicit cancellation."
+  },
+  "rejected_response_json": null,
+  "request_sha256": "611bd4e5410e024ac28e2d26ed13da4a679c5aee81c3607252f275df1f69038d",
+  "reservation_sha256": "d6541e3c4d8c58f36eb1409d63dde6425f4a8f6fb6afa71c798d637175c9fd10",
+  "response_sha256": "38a2087fe5fad1b983fab1af1e51548eaf2967b78363f6abea6487c5a672b20a",
+  "round": "TR-004",
+  "settlement_sha256": "8599943408522d5f90fd6778b40a2d46bb439a96e79a598d17469238180ad4ca",
+  "status": "answered",
+  "step": 4,
+  "verification": {
+    "status": "unverified"
+  }
+}

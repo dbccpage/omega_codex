@@ -1,0 +1,41 @@
+{
+  "authority_effect": "None",
+  "calls": 2,
+  "host_statuses": {
+    "not_run": 2
+  },
+  "known_completion_tokens": 68118,
+  "known_cost_usd": "0.171579924",
+  "known_prompt_tokens": 1459,
+  "limitations": [],
+  "missing_cost_records": 0,
+  "rounds": [
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 39173,
+      "host_status": null,
+      "known_cost_usd": "0.098603011",
+      "prompt_tokens": 757,
+      "response_sha256": "4c2ea3989c1119077bccf384a1d25c843996989fb6846eff567f7c45eda7cafa",
+      "round": "TR-001",
+      "statement": null,
+      "status": "malformed"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 28945,
+      "host_status": null,
+      "known_cost_usd": "0.072976913",
+      "prompt_tokens": 702,
+      "response_sha256": "7bc93b2dfed7f27af1320d59de17bc0f34851e85a3f24d8782bb0ec0a808da91",
+      "round": "TR-002",
+      "statement": null,
+      "status": "malformed"
+    }
+  ],
+  "settled_calls": 2,
+  "source_ledger_sha256": "d7ada4c4cb92fea2f2ffce803c75cfd49ffa7b85cb1debc3eafa8668c81658b6",
+  "statuses": {
+    "malformed": 2
+  }
+}
