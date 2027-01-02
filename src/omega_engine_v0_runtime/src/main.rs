@@ -560,7 +560,7 @@ fn main() {
                     );
                 }
                 log.push_str(&format!(
-                    "- {} [{}] {} — verification: {} | admission: {} | woland: {} ({}) | llm_calls={} tokens={} cost_microusd={} elapsed_ms={} persistence={}\n",
+                    "- {} [{}] {} — verification: {} | admission: {} | woland: {} ({}) | reuse_kind={} source_receipt={} | llm_calls={} tokens={} cost_microusd={} elapsed_ms={} persistence={}\n",
                     r.id,
                     r.kind,
                     r.disposition.label(),
@@ -568,6 +568,8 @@ fn main() {
                     r.woland_admission,
                     r.woland_terminal,
                     r.woland_reason,
+                    if r.reuse_kind.is_empty() { "none" } else { r.reuse_kind.as_str() },
+                    if r.source_receipt.is_empty() { "none" } else { r.source_receipt.as_str() },
                     r.llm_calls,
                     r.tokens,
                     r.cost_microusd,

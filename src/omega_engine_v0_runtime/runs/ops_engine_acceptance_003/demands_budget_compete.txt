@@ -1,0 +1,5 @@
+# Budget competition control — run under --max-ops 1 against a fresh
+# store (store_budget1). The first demand consumes the single unit
+# and verifies; the second is refused before execution.
+BC-1 | identity | stmt=(x+1)**2 == x**2 + 2*x + 1
+BC-2 | identity | stmt=(x+1)**3 == x**3 + 3*x**2 + 3*x + 1

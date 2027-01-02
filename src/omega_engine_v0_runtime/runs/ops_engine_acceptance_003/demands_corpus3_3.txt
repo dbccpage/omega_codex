@@ -1,0 +1,9 @@
+# Three-invocation carry-forward demonstration, invocation 3 of 3 —
+# the SAME corpus demand (corpus_diff_cubes) issued as three separate
+# omega-v0 invocations against ONE dedicated store (store_corpus3).
+# Invocation 1 executes and persists the statement record.
+# Invocation 2 must be a verified-result CACHE hit sourced from CD-1.
+# Invocation 3 must STILL find and use the reusable evidence, with
+# the original record and the source_receipt reference (CD-1, not
+# CD-2) carried forward onto its receipt.
+CD-3 | corpus_identity | name=corpus_diff_cubes

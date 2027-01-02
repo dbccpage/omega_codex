@@ -1,0 +1,5 @@
+# Ambiguity control — the bare name "cubes" suffix-matches more than
+# one corpus declaration (OpsCorpus.corpus_diff_cubes and
+# OpsCorpus.corpus_sum_cubes). Name resolution must REFUSE the demand
+# as ambiguous; it must never silently take the first suffix match.
+AMB-1 | corpus_identity | name=cubes

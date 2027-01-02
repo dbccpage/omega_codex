@@ -1,0 +1,29 @@
+# Part D demonstration demands — run 003, second invocation against
+# the SAME store as demands.txt, so the AlephIR corpus database and
+# the receipt store both persist across the two invocations.
+# A corpus_identity demand carries NO statement: the statement that
+# executes is the one AlephIR retrieval returns for the named
+# declaration. None of these declarations is one of the four seeds.
+# PD-1: fresh corpus demand — retrieve corpus_diff_cubes from the
+# persistent AlephIR corpus, admission selects the
+# RationalIdentityChecker because of the retrieved record, execute,
+# verify, persist the statement record on the receipt.
+PD-1 | corpus_identity | name=corpus_diff_cubes
+# PD-2: equivalent demand (same declaration, new demand id) —
+# VERIFIED-RESULT CACHE hit (run 003 terminology, corrected): the
+# eligible prior receipt's statement record matches the freshly
+# retrieved statement and the current checker config hash, so the
+# checker is NOT re-executed. This is caching, NOT mathematical
+# certificate verification — the identity is not re-proved here;
+# authority rests on PD-1's verified disposition plus store digest
+# integrity. The original record and the source receipt reference
+# (PD-1) are carried forward onto PD-2's receipt.
+PD-2 | corpus_identity | name=corpus_diff_cubes
+# PD-3: negative control — same declaration name, but the demand
+# claims a DIFFERENT (false) statement. Retrieval must not bless it:
+# the claimed statement executes on its own merits and is rejected
+# with a counterexample; no cached result is used.
+PD-3 | corpus_identity | name=corpus_diff_cubes | stmt=(x-y)*(x**2 + x*y + y**2) == x**3 + y**3
+# PD-4: a second fresh corpus declaration (binomial four), executed
+# end-to-end the same way as PD-1.
+PD-4 | corpus_identity | name=corpus_binomial_four
