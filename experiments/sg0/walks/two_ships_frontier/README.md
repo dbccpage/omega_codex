@@ -1,0 +1,41 @@
+# Two Ships × ANA-301 Frontier Walk
+
+Omega Engine Nano runs 33 construct, attack, and ascend triplets and a final synthesis. The first triplet starts with the nonlinear joint history-kernel demand. An ascent can pull forward an unused triplet. Its three scheduled IDs travel together, and the ledger records both the scheduled IDs and actual dispatch order.
+
+The supplied [prompt](frontier_prompt.md) and [context cards](context_cards.md) are preserved as source documents. The runner uses the prompt's research protocol and itinerary, selects cards for each step, and injects [pinned Atlas excerpts](atlas_sources.json) with line ranges, hashes and evidence status. The provider and budget come from the walk configuration. The historical 50-step plan remains in [Two Ships Walks](../two_ships_walks/001_research_record.md).
+
+## Run the walk
+
+From the repository root on Linux:
+
+```sh
+export PYTHONPATH=.:omega_engine:omega_engine/moscow:experiments/sg0
+python -m walks.two_ships_frontier.run preview --steps 1
+python -m walks.two_ships_frontier.run offline --ledger /tmp/frontier-offline.jsonl
+python -m walks.two_ships_frontier.run openrouter --ledger /tmp/frontier-live.jsonl
+python -m walks.two_ships_frontier.run report --ledger /tmp/frontier-live.jsonl
+```
+
+Use a persistent ledger path for a live campaign. Reuse the same path and output limit to resume. Use `--steps` for a limited batch. Ctrl-C stops the operator process. An interrupted dispatch remains in the ledger with its cost reservation, and resume advances to the next scheduled move. A transport error suspends the batch. Reusing a ledger with different frozen inputs is refused.
+
+The live runner resolves `OPENROUTER_API_KEY` through the Woland credential resolver. It accepts a Cloud HTTP secret for `openrouter.ai`, the environment variable, or a local credential file. Use `--env-file` for an explicit path. The default checks the checkout's `.ENV` and lets the resolver discover `.env`.
+
+## Routing and cost
+
+Routing uses the one-based scheduled ID. The first matching rule in this order wins.
+
+| Divisor | Model |
+| --- | --- |
+| 3 | `tencent/hy4.1-flash` |
+| 5 | `tencent/hy4` |
+| 7 | `qwen/qwen4-35b-a3b` |
+| 8 | `upstage/solar-mini-4-5` |
+| Otherwise | `deepseek/deepseek-v4.1-flash-1214` |
+
+Nano reserves cost before POST using OpenRouter's configured unit-price ceilings, the input byte count plus framing allowance, and the full completion-token limit. The ceilings are $0.25 per call and $1.50 for the walk. OpenRouter receives the price ceilings and the completion limit with fallbacks disabled. Nano reconciles reported charges and usage against each reservation. Unknown charges keep their reservation. The cost bound depends on provider compliance with routing, token limits and billing, and on the conservative input allowance. OpenRouter's per-request price filter is a unit-price filter.
+
+## Evidence
+
+Nano exports the exact prompt, provider envelope, response, parsed record, verification and usage after settlement. The hash-linked ledger is the source of truth. Fixed-path exports can be regenerated with the report command. Model evidence labels and host checks are retained with their own scope. Generated code is recorded as model output.
+
+Reviews at each triplet summarize evidence labels, proposed obligation discharges, representation changes, candidate countermodels, method carryover and spend. Every ninth dispatch requests a review of blocked frontiers. The 30, 60 and 90 dispatch checkpoints identify the historical comparison and available evidence. The final synthesis is exported with receipt scope and open frontier debts. The offline fixture exercises scheduling and replay at zero provider cost.

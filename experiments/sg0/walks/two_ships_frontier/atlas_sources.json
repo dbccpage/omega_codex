@@ -1,0 +1,62 @@
+[
+  {
+    "card": "R",
+    "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md",
+    "git_sha": "f34c1f5f5e8bc807e31e95cabaf4255ff8702820",
+    "lines": [
+      13,
+      16
+    ],
+    "sha256": "16b71b802a48c55731de300a554c77dd3fb3909a58812f17fad2ff404205ca79",
+    "status": "REPORTED",
+    "text": "|---|---|---|---|\n| Q-DUAL | For finite-dimensional Hilbert spaces, $q_{uw}(A)$ equals the maximum of $\\lvert\\operatorname{Tr}(A n)\\rvert$ over Hermitian $n$ with trace norm at most 1 and both partial traces zero. Both sides are attained. The cluster form requires every single-site partial trace to vanish. | PROVED | Written argument in §5.10.5. Not mechanized. The Python witness below is not this proof. |\n| Q-WITNESS | On two qubits, $q(Y\\otimes X)=1$. For $H=JX\\otimes X$, $\\tau_t(Z\\otimes I)=e^{itH}(Z\\otimes I)e^{-itH}$ equals $\\cos(2Jt)\\,Z\\otimes I+\\sin(2Jt)\\,Y\\otimes X$. With $n=(Y\\otimes X)/\\lVert Y\\otimes X\\rVert_1$, $\\operatorname{Tr}(\\tau_t(Z\\otimes I)\\,n)=\\sin(2Jt)$, so $q=\\lvert\\sin(2Jt)\\rvert$. | CHECKED | `code/tests/test_optimal_observable.py`. The sign is read from the spectral conjugation. Eigenvalue norms, not entrywise bounds. |\n| Q-SAT | For $H=JX\\otimes X$, $\\lvert 00\\rangle$, and $Z\\otimes I$, the product state is fixed, the leakage is $2\\lvert J\\rvert$, the coefficient is $\\lvert\\sin(2Jt)\\rvert$, and $1-\\cos(2Jt)=\\int_0^t 2\\lvert J\\rvert\\lvert\\sin(2J\\tau)\\rvert\\,d\\tau$ on $0\\le 2\\lvert J\\rvert t\\le\\pi/2$. The comparison bound is $2\\lvert J\\rvert t$. | CHECKED | Same test. It integrates $a\\sin(a\\tau)$ for $a>0$ and integrates the absolute integrand at $t=\\pi/8$, $\\pi/4$, and $\\pi$ with $J=1$. The last value is $4$, not the error $0$. One edge and one observable. |\n"
+  },
+  {
+    "card": "R",
+    "path": "atlas/ANA-300-TFQM/paper_math_spine.md",
+    "git_sha": "f34c1f5f5e8bc807e31e95cabaf4255ff8702820",
+    "lines": [
+      21,
+      25
+    ],
+    "sha256": "a0e2858b2641520e3f832369134f4461862aa63ec841ce47462f025c1d7ea78b",
+    "status": "REPORTED",
+    "text": "## E0003 {#f4449871-267f-5f0a-8e42-860b3ba77141}\n\n$$\n\\Phi_1([x]) = \\min_h \\|x - d_0 h\\|_{1,w}\n$$\n"
+  },
+  {
+    "card": "R",
+    "path": "atlas/ANA-300-TFQM/paper_math_spine.md",
+    "git_sha": "f34c1f5f5e8bc807e31e95cabaf4255ff8702820",
+    "lines": [
+      5228,
+      5244
+    ],
+    "sha256": "64dd26fd05b1e0e97e234c68aaeb69e755bb3b8eb8d070f2aad11095bd75b8bf",
+    "status": "REPORTED",
+    "text": "## E0869 {#ee95b736-5ff9-56f3-aabe-e2bb975fa467}\n\n$$\n\\Gamma_2([x]) = \\|d_1 x\\|_1\n$$\n\n## E0870 {#af9cb815-8dc2-5efc-a92c-7a73f7880224}\n\n$$\nH_0\n$$\n\n## E0871 {#07bbcfb8-eec9-51e5-b00d-93d63d73e8e3}\n\n$$\nd_1(x - d_0 h) = d_1 x\n$$\n"
+  },
+  {
+    "card": "A",
+    "path": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+    "git_sha": "f34c1f5f5e8bc807e31e95cabaf4255ff8702820",
+    "lines": [
+      11,
+      16
+    ],
+    "sha256": "70db95ae70ede4bdb521427ddbfa0aa76a7b5eedf0bfa3adfd0c6b921a4e8b0e",
+    "status": "REPORTED",
+    "text": "| CAW-01 | Classical transport solves Schrödinger on one branch exactly when its amplitude is harmonic. | **Proved under terms.** Smooth positive amplitude, real scalar phase, constant positive mass and Planck constant, $H=C=0$. The displayed product rule proves the real-function statement. **Reported.** DER-11514 checks the differential-algebra identities over $\\mathbb Q(i)$ with the phase derivative rule and required inverses supplied. [Paper proof](paper.md#what-one-branch-supplies) · [Lean receipt](../../../../dag/derivations/10_finite_qm_core/phase_kernels/classical_branch_residual/evidence/lean.json) |\n| CAW-02 | The normalized Gaussian ensemble at rest violates printed Lemma 3.1 on its broad initial-density reading. | **Proved under terms.** Unit integral on the real line, zero velocity, potential and phase. Transport leaves the density fixed. At the origin the residual divided by the wave is $-\\hbar^2/(4m\\sigma^2)$. **Reported.** DER-11514 also has a formal power-series witness. Its coefficients do not establish normalization of a real Gaussian. [Paper calculation](paper.md#what-one-branch-supplies) · [Original statement, pp. 5–6](https://doi.org/10.1098/rspa.2025.0413) |\n| CAW-03 | One globally harmonic amplitude in $L^2(\\mathbb R^d)$ is zero for every $d\\ge1$. | **Proved under terms.** Distributional harmonicity on the whole space, Lebesgue measure and Plancherel. The Fourier transform has support of measure zero. The implication for classical waves uses CAW-01 everywhere on the time slice. [Paper proof](paper.md#what-one-branch-supplies) |\n| CAW-04 | A point source in $\\lambda x^4$ has a regular direct branch with residual per unit wave $3\\lambda\\hbar^2t^2/(10m^2)$ on its central ray. | **Proved under terms.** $\\lambda>0$, $t>0$, real original coordinates, locally constant positive initial momentum weight and $J(t,0)=t/m$. Taylor coefficients of the classical flow determine the result exactly at $x=0$. **Checked by exact computation.** A separate Rust test takes four endpoint derivatives of the quartic part of the stationary action and integrates an exact polynomial. The ODE regularity and identification of the endpoint action are analytic steps in the paper. [Proof](paper.md#a-point-source-in-a-quartic-potential) · [Test](../../../../code/rust/src/classical_action_wave/tests/quartic_point_source.rs) |\n| CAW-05 | No fixed positive central weight smooth to second order removes the quartic direct-branch defect on a time interval. | **Proved under terms.** Transport $b(p)^2\\,dp$ with $b$ independent of time and $b(0)>0$. Cancellation requires $b''(0)/b(0)=-3\\lambda t^4/(5m^3)$ throughout the interval. Other rays and time-dependent changes of dynamics are outside this inference. [Paper proof](paper.md#a-point-source-in-a-quartic-potential) |\n| CAW-06 | A finite sum of branches solves the common linear equation exactly when their residuals sum to zero. | **Proved under terms.** Common linear operator and finite sum. The example with amplitudes $2\\pm\\cos x$ cancels. **Reported.** DER-15101 checks four additivity and equivalence statements for one spatial derivation. **Checked by exact computation.** The Rust case realizes the cancellation in its Laurent presentation. OWE-4017 is the graph’s open intake for that particular witness. [Paper](paper.md#from-a-branch-to-an-evolution-operator) · [DER-15101](../../../../dag/derivations/integration/tfqm/classical_action_wave.md) |\n"
+  },
+  {
+    "card": "A",
+    "path": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.md",
+    "git_sha": "f34c1f5f5e8bc807e31e95cabaf4255ff8702820",
+    "lines": [
+      21,
+      22
+    ],
+    "sha256": "792cd1e0f989f8e79a6c42d0ace95f5ae64618ad3c84699fe39cb06b53057552",
+    "status": "REPORTED",
+    "text": "| CAW-11 | Varying the stated density–phase action gives continuity and $H+Q=0$. The finite Fisher form gives a corresponding one-site coefficient ratio. | **Proved under terms.** Positive smooth density and compactly supported variations for the continuum. The coefficient $\\hbar^2/(8m)$ in the density gradient term is **supplied**. On a finite periodic ring $a_j>0$ gives linear coefficient ratio $-L_j/a_j$. **Reported.** DER-336 checks the finite algebra. The continuum limit of that variation remains **open**. [Paper](paper.md#what-restores-exactness-for-a-general-positive-density) · [DER-336](../../../../dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md) |\n| CAW-12 | A general sum of classical point-source branches, or the proposed fixed-energy transformation, yields the full evolution claimed in Theorem 3.2. | **Open.** The Gaussian refutes the broad single-branch reading. The quartic computation isolates a direct branch. A total kernel still needs a prescription for other rays, convergence, the source measure, operator domain, initial limit and evolution law. A fixed-energy equivalence needs its transformation, domain and measure. The authors’ restrictions and later extension are **reported**. [Paper conclusion](paper.md#conclusion) · [Reply v5](https://arxiv.org/abs/2605.20443v5) · [Follow-up v2](https://arxiv.org/abs/2609.14480v2) |\n"
+  }
+]

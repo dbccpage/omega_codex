@@ -69,5 +69,10 @@ class Receipt:
     cost_usd: str | None = None
     provider_receipt: dict[str, Any] | None = None
 
+    record: dict[str, Any] | None = None
+
     def as_json(self) -> dict[str, Any]:
-        return asdict(self)
+        value = asdict(self)
+        if self.record is None:
+            del value["record"]
+        return value
