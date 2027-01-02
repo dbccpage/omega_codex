@@ -38,7 +38,10 @@ class FrontierTests(unittest.TestCase):
     def test_maximum_fits_remaining_cap_and_pins_endpoint(self):
         faster = OpenRouterEndpoint("faster", 10000, 7000, Decimal("0.000001"), Decimal("0.00001"))
         larger = OpenRouterEndpoint("larger", 20000, 10000, Decimal("0.000001"), Decimal("0.000001"))
-        provider = OpenRouterProvider("model/alias", api_key="fixture", endpoints=(faster, larger))
+        undersized = OpenRouterEndpoint(
+            "undersized", 20000, 10000, Decimal("0.00000001"), Decimal("0.00000001"), max_prompt=1000,
+        )
+        provider = OpenRouterProvider("model/alias", api_key="fixture", endpoints=(faster, larger, undersized))
         fields = {"system": "a", "prompt": "b"}
         reply = {
             "model": "model/alias", "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}],

@@ -108,6 +108,7 @@ class OpenRouterEndpoint:
     max_output: int
     prompt: Decimal
     completion: Decimal
+    max_prompt: int | None = None
 
 
 def openrouter_endpoints(model: str) -> tuple[OpenRouterEndpoint, ...]:
@@ -124,6 +125,7 @@ def openrouter_endpoints(model: str) -> tuple[OpenRouterEndpoint, ...]:
         tag = item.get("tag")
         context = item.get("context_length")
         max_output = item.get("max_completion_tokens")
+        max_prompt = item.get("max_prompt_tokens")
         if not isinstance(tag, str) or type(context) is not int or type(max_output) is not int:
             continue
         if not {"max_tokens", "response_format", "reasoning"} <= set(item.get("supported_parameters") or []):
@@ -138,7 +140,10 @@ def openrouter_endpoints(model: str) -> tuple[OpenRouterEndpoint, ...]:
         except (KeyError, TypeError, InvalidOperation):
             continue
         if all(value.is_finite() for value in (prompt, completion, cache_read)) and prompt > 0 and completion > 0:
-            endpoints.append(OpenRouterEndpoint(tag, context, max_output, max(prompt, cache_read), completion))
+            endpoints.append(OpenRouterEndpoint(
+                tag, context, max_output, max(prompt, cache_read), completion,
+                max_prompt if type(max_prompt) is int and max_prompt > 0 else None,
+            ))
     if not endpoints:
         raise ValueError(f"OpenRouter supplies no compatible priced endpoint for {model}")
     return tuple(endpoints)
@@ -175,6 +180,8 @@ class OpenRouterProvider:
                 raise ValueError("maximum completion requires call and walk spend limits")
             candidates = []
             for endpoint in self.endpoints:
+                if endpoint.max_prompt is not None and input_bound > endpoint.max_prompt:
+                    continue
                 remaining = available_usd - input_bound * endpoint.prompt
                 affordable = int((remaining / endpoint.completion).to_integral_value(rounding=ROUND_FLOOR))
                 tokens = min(limit, endpoint.max_output, endpoint.context - input_bound, affordable)
