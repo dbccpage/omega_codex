@@ -1,3 +1,9 @@
+## 2027-01-01 · Multidimensional obstruction extension (Research Walk 001)
+
+New §3.3 and claims CAW-17–CAW-22 apply the audited results of Research Walk 001 (Gemini multidimensional rigidity walk, 2027-01-01) to this paper. The two short-time coefficients of Theorem 3.1 now have their general $d$-dimensional form (CAW-17); the second obstruction is indefinite on biharmonic potentials, two-coefficient local rigidity fails in every $d\ge2$ by the explicit rational counterexample $V_{G1}$ (CAW-19), and rigidity is proved for harmonic potentials in every dimension (CAW-21) and for polynomial potentials in every dimension by ball integration (CAW-20). The reported two-dimensional classification and its sixth-order closure are registered as **reported/open**, not proved (CAW-22); general local rigidity for $d\ge3$ is open.
+
+Evidence added with this entry: `lean4/MultidimObstruction.lean` (new Lean 4.35.0 core-only package in `lean4/`, `lake build` passes, axioms within $\{propext, Classical.choice, Quot.sound\}$) proving the finite polynomial core over $\mathbb Q$ (CAW-18, and the G2 part of CAW-19), and `code/verify_multidim_obstruction.py` (exact SymPy, all checks pass). TFQM registers the same results as TFQM-91/TFQM-92; ANA-200 was reviewed and has no applicable content. The reusable methods (EIMC operad, polarization, ball integration) and antibodies are collected in `experiments/multidim_obstruction_methods/`.
+
 # Change log for *When does classical action give an exact quantum wave?*
 
 ## 20 November 2026 · Reviewed manuscript 0.3
