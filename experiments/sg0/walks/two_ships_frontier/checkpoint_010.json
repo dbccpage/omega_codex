@@ -1,0 +1,1919 @@
+{
+  "schema": "two-ships-frontier/checkpoint-v1",
+  "authority_effect": "None",
+  "status": "paused_after_dispatch_10",
+  "ledger_sha256": "caae6ba3b25d9d26fcd47c62a9b993a6163693e89bde80fcd6d1db70912503cc",
+  "review": {
+    "scoring_version": "frontier-review/1",
+    "scope": "Host checks are bounded. Other evidence labels are model reports.",
+    "dispatches": 10,
+    "evidence_labels": {
+      "PROVED": 8,
+      "UNRESOLVED": 1
+    },
+    "claimed_obligation_discharges": 32,
+    "proposed_methods": 8,
+    "countermodel_candidates": 9,
+    "unique_host_check_payloads_with_outcomes": 0,
+    "ascents_with_basin_change_proposals": 2,
+    "frontiers": {
+      "A": {
+        "step": "TS-FRONTIER-006",
+        "verdict": "advance",
+        "proof_debt": [
+          "No full four-history dynamical K with gauge/presentation-independent transport.",
+          "No physical derivation of Phi_AB, Phi_BA, or Gamma from a conserved-source gravitational action and traced environment.",
+          "No radiative or self-gravitational O(G^2) coefficient beyond the static Schwarzschild checkpoint.",
+          "No nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+          "No separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+          "The finite controlled-history Stinespring/Gram dilation selected at TS-FRONTIER-003 remains unconstructed.",
+          "No general proof that finite deterministic congruence descent extends to multivalued, measurable, stochastic, or CPTP moves.",
+          "No guarantee that E_* under the declared finite family controls undeclared future observations.",
+          "No proof that any listed repair is exhaustive among bounded presentations.",
+          "Xi remains UNBOUND; Phi_1 and Gamma_2 are not used as universal obstruction scalars."
+        ]
+      },
+      "B": {
+        "step": "TS-FRONTIER-008",
+        "verdict": "advance",
+        "proof_debt": [
+          "Carried: no full four-history dynamical K with gauge/presentation-independent transport.",
+          "Carried: no physical derivation of Phi_AB, Phi_BA, or Gamma from a conserved-source gravitational action and traced environment.",
+          "Carried: no radiative or self-gravitational O(G^2) coefficient beyond the static Schwarzschild checkpoint.",
+          "Carried: no nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+          "Carried: no separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+          "Carried: the finite controlled-history Stinespring/Gram dilation selected earlier remains unconstructed.",
+          "Carried: no general proof that deterministic congruence descent extends to multivalued, measurable, stochastic, or CPTP moves.",
+          "Carried: no guarantee that E_* under a declared family controls undeclared future observations.",
+          "Carried: no proof that any repair is exhaustive among bounded presentations.",
+          "NEW: the complete-lattice extension is a mathematical argument, not a host-checked or Lean-checked theorem.",
+          "NEW: the cost tuple c(L) is a definition, not a theorem; completeness and subadditivity under infinite families are unproved.",
+          "NEW: the four-state ell13 latent claim is inherited REPORTED, not independently recomputed.",
+          "NEW: Phi_1/Gamma_2/Xi remain UNBOUND; no obstruction vector can be computed from them in this run."
+        ]
+      },
+      "C": {
+        "step": "TS-FRONTIER-002",
+        "verdict": "advance",
+        "proof_debt": [
+          "Only the finite four-history ansatz was tested; no general CPTP/influence-functional theorem follows.",
+          "No physical environment, mediator, or conserved-source argument was supplied for any admissible Gamma.",
+          "No causal asymmetry Phi_a is computed in a dynamical model.",
+          "No nonlinear back-reaction, radiation, observable algebra, regulator, or continuum limit is constructed.",
+          "The D1 heavy-damping diagonal-dominance example shows non-selection, not by itself a physically realizable rival dynamics."
+        ]
+      },
+      "D": {
+        "step": "TS-FRONTIER-010",
+        "verdict": "advance",
+        "proof_debt": [
+          "Carried: no full four-history dynamical K with gauge/presentation-independent physical-state transport.",
+          "Carried: no physical derivation of Phi_AB, Phi_BA, or Gamma from conserved-source gravitational action and traced environment.",
+          "Carried: no radiative or self-gravitational O(G^2) coefficient beyond static checkpoint.",
+          "Carried: no nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+          "Carried: no separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+          "Carried: finite controlled-history Stinespring/Gram dilation remains unconstructed; Gamma>0 and zero-K entries are outside the phase quotient.",
+          "Carried: no general proof that deterministic congruence descent extends to multivalued, measurable, stochastic, or CPTP moves.",
+          "Carried: no guarantee that E_* under a declared family controls undeclared future observations; no proof repairs are exhaustive among bounded presentations.",
+          "Carried: complete-lattice extension is a mathematical argument, not mechanized; cost tuple completeness/subadditivity under infinite families remains unproved.",
+          "Carried: four-state ell13 latent claim is REPORTED; Phi_1/Gamma_2/Xi remain UNBOUND.",
+          "Carried: ANA-301 Fisher coefficient and uniqueness are REPORTED/ASSUMED and not independently reproduced; the present U(1) quotient does not select the Fisher repair.",
+          "NEW: the theorem does not establish Born probabilities or PSD for K; Hermiticity/normalization of the ansatz are not enough.",
+          "NEW: all mod-2π congruences were handled by hand; no Lean, Python/SymPy, or Nano host check was executed; source Lean excerpt is REPORTED only.",
+          "NEW: no composition/refinement/restriction equivalence for intervention records has been proved for this phase quotient."
+        ]
+      },
+      "E": null,
+      "F": null,
+      "M": null
+    },
+    "reported_cost_usd": "0.193381856",
+    "unsettled_hold_usd": "0.005509035000",
+    "prior_attempt": {
+      "cost_usd": "0.022299638900",
+      "dispatches": 6,
+      "reported_cost_usd": "0.0167906039",
+      "sha256": "065d3126e98342d26c40a4c793a3762c74d944c8775423af036c5fe0efb95faa"
+    },
+    "walk_reported_cost_usd": "0.2101724599",
+    "cost_per_host_checked_payload_usd": null,
+    "baseline": null
+  },
+  "rounds": [
+    {
+      "dispatch": 1,
+      "scheduled_step": 1,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "budget_quote": {
+        "cost_usd": "0.099491970000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 46547,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214",
+          "deepseek/deepseek-v4.1-flash-20261214"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "symbol_game",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "Common isotropic label flips the O(G²) second difference; K_01,10=i with K_00,01=K_00,10=1 violates positive semidefiniteness.",
+            "scope": "Spherically symmetric static weak-field coefficient and any 4×4 unit-modulus Hermitian kernel of card-K form.",
+            "trigger": "Claiming an O(G²) cross-history kernel without branch-dependent transport or claiming PSD from Hermiticity, normalization, and pure phases."
+          },
+          "anticipated_lifts": [
+            "Construct a branch-dependent relational anchor functor acting on the gauge-invariant observable algebra, not only on one scalar radius.",
+            "Adjoint a retarded weak-field response at O(G) or O(G²) to obtain Phi_AB and Phi_BA separately and compute Phi_a.",
+            "Compute the real CTP kernel Gamma and verify diagonal normalization, Hermiticity, and PSD after tracing the declared gravitational/radiative environment.",
+            "Include a genuine radiative or self-gravitational O(G²) coefficient rather than static Schwarzschild nonlinearity.",
+            "State the constraint/observable algebra and show that ordering, structure functions, and regulator terms are included."
+          ],
+          "basin_break": {
+            "new": "Operational area-radius anchoring plus branch-dependent presentation transport, joined to a positivity test on the cross-history kernel.",
+            "old": "Matching coordinate radius r across distinct metrics and treating the resulting O(G²) coefficient as intrinsic.",
+            "reason": "The same vacuum solutions differ in sign at O(G²) under the two coordinate labels; only an explicit relational anchor and a distinct positivity/obstruction test survive transport."
+          },
+          "bindings_missing": [
+            "Xi definition is UNBOUND in the supplied cards",
+            "cross-branch gauge-orbit transport and physical state map",
+            "retarded O(G²) phase pair (Phi_AB, Phi_BA) and real kernel Gamma",
+            "full nonlinear constraint algebra and physical Hilbert space"
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Let x=Gm/(c²r0). Then dτ_r/dτ_inf=sqrt(1-2x)=1-x-x²/2+O(x³). Hence for S_ab=omega_inf*T_inf*sqrt(1-2Gm_ab/(c²r0)) and m_ab=m0+μa+νb, linear terms cancel and S00+S11-S01-S10 = -omega_inf*T_inf*G²*μ*ν/(c⁴r0²)+O(G³). In isotropic radius rho the metric coefficient is sqrt(-g_tt)=(1-M/(2rho))/(1+M/(2rho))=1-M/rho+M²/(2rho²)+O(M³), with area relation r=rho(1+M/(2rho))². Fixing a common numerical rho=sigma gives the opposite second-order sign, +omega_inf*T_inf*G²*μ*ν/(c⁴sigma²)+O(G³), whereas the branch-dependent relation r_ab=sigma_ab(1+Gm_ab/(2c²sigma_ab))² restores equality. For the K lemma, at Gamma=0 one has K_00,01=K_00,10=K_10,00=1 and K_01,10=exp(i*Phi_a). Positive semidefiniteness of a unit-diagonal Hermitian Gram matrix forces equality in Cauchy-Schwarz whenever |K_ij|=1, so K_00,01=1 and K_00,10=1 force K_01,10=1. Conversely Phi_a=0 mod 2π makes the matrix rank one with K_ij=exp(i*(ab-a'b')Phi_s), hence PSD. Local rephasings multiply triangle products by cancellation and cannot alter this test.",
+            "scope": "Static spherical Schwarzschild exterior and the finite 4×4 unit-modulus phase-kernel lemma only; no radiative GR, no full nonlinear constraint dynamics, no complete four-history cross-kernel, and no UV completion.",
+            "statement": "Under the stated static spherical premises: (i) area-anchored clock comparison gives an unambiguous O(G²) coefficient and a nonzero second-difference phase; (ii) replacing area radius by a common isotropic coordinate label changes the sign of that O(G²) coefficient, while the exact branch-dependent transformation restores agreement; (iii) a normalized unit-modulus Hermitian kernel of the card-K form is positive semidefinite iff Phi_a=0 mod 2π. Thus O(G²) coordinate matching is not gauge-invariant unless the relational transport is specified, and any nonreciprocal phase must be accompanied by a checked positive damping matrix Gamma.",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "The common-coordinate isotropic presentation is a countermodel to any claim that an O(G²) coefficient is presentation-independent before transport: it changes the sign while solving the same vacuum Einstein equations. It does not refute the anchored static redshift once the area-radius protocol is retained. Separately, on the finite Weyl data a,b∈{0,1}, choosing Phi_a=π/2 in the card-K formula makes K_01,10=i while K_00,01=K_00,10=1, violating PSD although every entry has modulus one. The static redshift record alone is also reproducible by non-GR metric models on a spherically symmetric reduced sector, so it does not select GR or a mediator.",
+          "discharged_lifts": [
+            "Known-result reproduction: static Schwarzschild clock redshift to second order in G, recorded as reproduction rather than novelty.",
+            "Exact O(G²) second-difference phase under the area-radius protocol.",
+            "Explicit branch-dependent coordinate transport between area and isotropic presentations.",
+            "Exact finite unit-modulus 4×4 PSD criterion for the card-K ansatz."
+          ],
+          "domain_candidate": {
+            "owner": "Relational clock-comparison kernel construction",
+            "result": "Static area-anchored clock phase gives a checked O(G²) second difference, and unit-modulus cross-history kernels obey a sharp PSD obstruction.",
+            "status": "PROVED under static spherical and finite-matrix hypotheses; REPORTED known Schwarzschild redshift; dynamic GR pending."
+          },
+          "frontier": "C",
+          "lfir_signature": {
+            "required_bindings": [
+              "relational anchor on gauge-invariant observables",
+              "retarded phase pair",
+              "Gamma positivity certificate",
+              "constraint/observable algebra",
+              "Xi definition"
+            ],
+            "shape": "Four-history relational kernel with branch-dependent transport, separate reciprocal/nonreciprocal phases, real CTP kernel, and finite PSD witness.",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "Area radius versus common isotropic label changes the O(G²) second-difference coefficient from - to +; Phi_a=π/2 makes the card-K triangle phase i≠1.",
+            "input": "Two presentations of the same branch family, test observable, expansion to O(G²), and proposed normalized kernel K_ij.",
+            "name": "Second-order coordinate-residual and triangle-product test",
+            "output": "Either an explicit nonzero transport residual or a rephasing-invariant triangle-product obstruction to PSD.",
+            "preconditions": [
+              "branch-dependent transport rule declared",
+              "same operational observable identified in both presentations",
+              "unit modulus or explicit damping known",
+              "small parameter region outside horizons"
+            ]
+          },
+          "mode": "CONSTRUCT",
+          "next_step": {
+            "chosen": "Combine option 1 with the conditional no-go from option 3 so that a finite computed witness is available before attempting full GR radiation.",
+            "context_cards": [
+              "K",
+              "P",
+              "R",
+              "A"
+            ],
+            "demand": "Attack the cross-branch causal piece: exhibit a concrete retarded weak-field response that yields Phi_AB≠Phi_BA, compute the required Gamma or prove its absence destroys PSD in the declared model.",
+            "next_triplet": null,
+            "options": [
+              "Use a point source coupled linearly plus a cubic field vertex as a controlled nonlinear CTP model and compute the retarded triangle phase and Gamma exactly on finite pulse histories.",
+              "Use quadrupolar gravitational radiation reaction at the first nonconservative order and test the resulting K.",
+              "Prove a conditional no-go: if an in-scope causal response gives Phi_a∉2πZ and no real Gamma is generated, no normalized Gram kernel exists."
+            ],
+            "reason": "The static reciprocal phase is PSD when Phi_a=0; the next load-bearing unknown is whether causal asymmetry is accompanied by positive damping Gamma in an explicit model."
+          },
+          "obstruction_after": [
+            "The static O(G²) sign ambiguity is isolated to a choice between fixing area radius and fixing isotropic coordinate label; exact branch-dependent transport resolves it.",
+            "The area-anchored static model supplies an explicit O(G²) coefficient but only a single-branch/local Gram kernel, not the cross-branch causal kernel.",
+            "For Gamma=0 the exact PSD criterion is Phi_a=0 mod 2π; nonreciprocal phases require Gamma and a separate positivity check.",
+            "Radiative causal asymmetry, graviton self-interaction beyond static Schwarzschild, and a nonlinear constraint/observable algebra remain unconstructed."
+          ],
+          "obstruction_before": [
+            "No branch-independent point matching exists between metrics with different mass parameters.",
+            "A pure unit-modulus phase kernel can fail positivity when reciprocal phases differ.",
+            "An O(G²) coefficient computed in one coordinate presentation had no declared transport rule."
+          ],
+          "parent_demand": "Construct or obstruct a presentation-independent four-history joint kernel at nonlinear O(G²), with explicit gauge/relational transport, normalization/positivity, causal response, and a genuine nonlinear back-reaction coefficient.",
+          "premises": [
+            "Static spherically symmetric exterior presented by Schwarzschild metric with mass parameter M=Gm/c²; source held fixed and exterior is vacuum.",
+            "Branch mass m_ab=m0+μa+νb, with a,b∈{0,1} and smallness ensuring every branch has r0>2Gm_ab/c².",
+            "The relational radius r0 is the area radius of a measured two-sphere, not a coordinate label shared across branches; asymptotic clocks are normalized by proper time at infinity.",
+            "The static clock comparison uses the ratio dτ_r/dτ_∞=sqrt(1-2Gm/(r c²)); phase is omega_inf*T_inf times this ratio.",
+            "K is a 4×4 Hermitian matrix with unit diagonal when proposed as a normalized Gram kernel; no environment or decoherence channel is assumed unless real damping Gamma is supplied.",
+            "The source K formula is that of card K: exp(i[(ab-a'b')Phi_s+(a'b-ab')Phi_a]-Gamma), with Phi_s=(Phi_AB+Phi_BA)/2 and Phi_a=(Phi_AB-Phi_BA)/2."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "a single coordinate label shared by branches with different m",
+              "first-order coordinate differences must survive as an O(G²) residual if dropped"
+            ],
+            "kind": "exact branch-dependent coordinate re-presentation, not a map between distinct histories",
+            "preserves": [
+              "sphere area r²=rho²(1+Gm/(2c²rho))^4",
+              "sqrt(-g_tt) and hence static clock ratio",
+              "causal ordering in the static exterior"
+            ],
+            "source": "Schwarzschild area-radius presentation (t,r,Ω)",
+            "target": "isotropic presentation (t,rho,Ω)"
+          },
+          "proof_debt": [
+            "Only a static spherical checkpoint; no dynamical back-reaction or radiation.",
+            "No full four-history cross-branch K, only the local phase Gram and an obstruction criterion.",
+            "Gamma is not constructed; positivity with damping is unresolved.",
+            "No nonlinear GR constraints or gauge-invariant local observable algebra are checked.",
+            "The shortcut phase argument covers only unit-modulus Hermitian kernels, not general CPTP/influence kernels."
+          ],
+          "source_cards_used": [
+            "K",
+            "P",
+            "R",
+            "A"
+          ],
+          "step": "TS-FRONTIER-001",
+          "verdict": "advance",
+          "witness_or_certificate": "O(G²) transport certificate: with area-radius anchor r0 the quadratic coefficient is -1/2 and the four-branch second difference is -omega_inf*T_inf*G²*μ*ν/(c⁴r0²); with a common isotropic label sigma it is +omega_inf*T_inf*G²*μ*ν/(c⁴sigma²). Pure-phase positivity certificate: the rephasing-invariant triangle product K_01,10*K_10,00*K_00,01 equals exp(i*Phi_a); PSD requires it to equal 1, i.e. Phi_a∈2πZ."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "9db79b4c815f9d0a91764542fc074a5f07d45a8c435d425ccd114f06e26d6665",
+        "reservation_sha256": "923c300fe4289d8f3fb2a8d78b24fff1a9c37243469bcfe9f250abe615b8e5f6",
+        "response_sha256": "68be24924f8aad5bab2544b406258a294ce7f2e398cafb70bcf4bfc5d84716fd",
+        "round": "TR-001",
+        "scheduled_step": 1,
+        "settlement_sha256": "a2ce2a888a127cf7f87230ca93bacc3768d1b07f7966c0918129a22a8223252b",
+        "status": "answered",
+        "step": 1,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 19264,
+        "cost_usd": "0.00338687",
+        "finish": "stop",
+        "generation_id": "gen-1798858274-wdcsdYQHMYelW7FGEi4T",
+        "latency_s": 95.67348412499996,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "deepseek/deepseek-v4.1-flash-1214",
+        "model_served": "deepseek/deepseek-v4.1-flash-1214",
+        "prompt_tokens": 13277,
+        "provider": "openrouter",
+        "reasoning_tokens": 16377,
+        "record_parsed": true,
+        "round": "TR-001"
+      }
+    },
+    {
+      "dispatch": 2,
+      "scheduled_step": 2,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "budget_quote": {
+        "cost_usd": "0.100442150000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 55185,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214",
+          "deepseek/deepseek-v4.1-flash-20261214"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "cross_examination",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "Gamma_A=ln 2, Gamma_B=0, Gamma_AB=ln 2, Phi_AB=Phi_BA=0 gives K_00,11=1/4 while K_00,01=1 and K_01,10=1; the 3x3 minor on {00,01,10} is -1/4.",
+            "scope": "The explicit card-K Gamma family on four binary histories; does not exclude kernels constructed directly as traced quantum channels or Gram matrices.",
+            "trigger": "A normalized Hermitian card-K kernel is declared admissible because Gamma_ij>=0 and its unit-diagonal phases are adjusted."
+          },
+          "anticipated_lifts": [
+            "Replace the Gamma ansatz by a positivity-by-construction Stinespring/ancilla reduction of a declared four-history controlled dynamics.",
+            "Give the exact PSD region for the full card-K family, including phases, via Schur complements or conditional-negative-definite criteria.",
+            "Construct a causal model yielding Phi_a separately from the static Phi_s and check its required damping.",
+            "Separate D1 same-record/different-history rivals by comparing retarded and radiative records, not static redshift alone."
+          ],
+          "basin_break": null,
+          "bindings_missing": [
+            "Phi_1, Gamma_2 and Xi are not defined in the supplied extracts: UNBOUND and unused by this finite certificate."
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "At Phi_AB=Phi_BA=0 and (Gamma_A,Gamma_B,Gamma_AB)=(ln 2,0,ln 2), every pairwise Gamma_ij is nonnegative, K is Hermitian with unit diagonal, but the principal submatrix on {00,01,10} has determinant -1/4<0.",
+            "scope": "Finite four-history card-K kernel only. This does not claim that every physically generated CTP kernel fails positivity, nor does it constrain presentations outside the stated Gamma family.",
+            "statement": "Nonnegative damping entries and the card-K Gamma formula do not ensure positive semidefiniteness, even with all phases zero. Hence adding a real Gamma to TS-FRONTIER-001's unit-modulus kernel does not by itself repair positivity; an independent conditional-negative-definite or all-minors condition is mandatory.",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "The displayed rational kernel is a reproducible countermodel to any inference from pairwise nonnegative damping and normalized Hermitian form to PSD. Separately, the D1-style insufficiency remains: static branch redshifts determine only the cycle sum amount Phi_s, not Phi_a. In a heavily damped card-K example take exp(-Gamma_A)=exp(-Gamma_B)=1/100 and Gamma_AB=0; every off-diagonal modulus is at most 1/100, so strict row diagonal dominance gives PSD for arbitrary Phi_a while the same static Phi_s is retained. This shows why static redshift records alone cannot determine the joint kernel; it is not a construction of a causal mediator and does not select GR.",
+          "discharged_lifts": [
+            "Eliminated as sufficient: normalized Hermitian card-K form plus pairwise nonnegative damping plus zero phases for PSD.",
+            "Explicit exact principal-minor certificate produced in rational entries, with Gamma parameters ln 2 and 0 only as parameter realization."
+          ],
+          "domain_candidate": null,
+          "frontier": "C",
+          "lfir_signature": {
+            "required_bindings": [
+              "card-K index convention",
+              "Gamma_ij quadratic formula",
+              "PSD principal-minor theorem"
+            ],
+            "shape": "finite 4x4 kernel positivity obstruction via a negative 3x3 principal minor",
+            "types_hash_pending": true
+          },
+          "method_candidate": null,
+          "mode": "ATTACK",
+          "next_step": {
+            "chosen": "Construct a finite Stinespring/ancilla controlled-history model and obtain K by partial trace, making normalization and PSD automatic.",
+            "context_cards": [
+              "K",
+              "R",
+              "J"
+            ],
+            "demand": "ASCEND out of the four-coefficient Gamma ansatz: obtain a positivity-by-construction four-history kernel and separately confront same-record/different-dynamics controls.",
+            "next_triplet": null,
+            "options": [
+              "Construct a finite Stinespring/ancilla controlled-history model and obtain K by partial trace, making normalization and PSD automatic.",
+              "Use Schoenberg conditional-negative-definiteness and Schur complements to characterize the exact PSD region of the card-K family with general phases.",
+              "Construct two mediator models with identical static branch redshifts but different retarded/radiative records, giving a sharp D1 twin-model control."
+            ],
+            "reason": "The damping-only repair is now refuted. Moving to a traced environment changes representation and guarantees a genuine PSD kernel before any causal or nonlinear interpretation is attempted."
+          },
+          "obstruction_after": [
+            "Pairwise nonnegative Gamma and diagonal normalization are insufficient; the exact negative minor -1/4 kills that repair route even with zero phases.",
+            "Positivity of exp(-Gamma) requires a conditional-negative-definite/scale-sensitive condition on Gamma, not just nonnegative entries.",
+            "With genuine damping, many Phi_a values can remain PSD for fixed static Phi_s, so static records do not determine the four-history kernel.",
+            "A physical CTP/Stinespring derivation of Gamma and Phi_a is still absent; nonlinear GR and constraint closure remain untouched."
+          ],
+          "obstruction_before": [
+            "TS-FRONTIER-001 gave a unit-modulus PSD criterion and noted that nonzero damping requires a separate positivity check.",
+            "No counterexample had separated mere nonnegative damping from a genuine Gram kernel.",
+            "Static phase data did not determine the causal antisymmetric phase."
+          ],
+          "parent_demand": "Construct or obstruct a presentation-independent four-history dynamical comparison calculus with normalized positive kernel, explicit causal response, nonlinear back-reaction, and lawful observable algebra.",
+          "premises": [
+            "Four histories are indexed by (a,b) in {0,1}^2; positivity is sought for the 4x4 card-K family K_ij = exp(i Phi_ij - Gamma_ij).",
+            "Normalized Gram-kernel requirements: K=K* and K_ii=1, hence K must be positive semidefinite.",
+            "The damping matrix has the card-K form Gamma_ij=(a-a')^2 Gamma_A+(b-b')^2 Gamma_B+(a-a')(b-b') Gamma_AB, with real parameters.",
+            "Local branch rephasings K_ij -> exp(i theta_i) K_ij exp(-i theta_j) leave all principal minors, and in particular their signs, invariant.",
+            "No positivity theorem is assumed from nonnegativity of pairwise damping entries alone."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "the fourth history 11",
+              "interpretation of the off-diagonal entries as propagators"
+            ],
+            "kind": "principal-submatrix restriction used as a PSD test, not a dynamical presentation map",
+            "preserves": [
+              "Hermitian entries up to local rephasing",
+              "necessary nonnegativity of principal minors for PSD"
+            ],
+            "source": "four-history candidate Gram kernel K",
+            "target": "3x3 principal submatrix on histories {00,01,10}"
+          },
+          "proof_debt": [
+            "Only the finite four-history ansatz was tested; no general CPTP/influence-functional theorem follows.",
+            "No physical environment, mediator, or conserved-source argument was supplied for any admissible Gamma.",
+            "No causal asymmetry Phi_a is computed in a dynamical model.",
+            "No nonlinear back-reaction, radiation, observable algebra, regulator, or continuum limit is constructed.",
+            "The D1 heavy-damping diagonal-dominance example shows non-selection, not by itself a physically realizable rival dynamics."
+          ],
+          "source_cards_used": [
+            "K",
+            "R"
+          ],
+          "step": "TS-FRONTIER-002",
+          "verdict": "advance",
+          "witness_or_certificate": "Setting (Gamma_A,Gamma_B,Gamma_AB)=(ln 2,0,ln 2) gives, in index order (00,01,10,11), K = [[1,1,1/2,1/4],[1,1,1,1/2],[1/2,1,1,1],[1/4,1/2,1,1]]. Every pairwise Gamma_ij is >=0. Its 3x3 principal submatrix on (00,01,10) is [[1,1,1/2],[1,1,1],[1/2,1,1]], whose determinant is 0 - 1/2 + 1/4 = -1/4<0. A positive semidefinite matrix has all principal minors nonnegative, so K is not positive semidefinite. The failure is invariant under local rephasings."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "0f3833859edd59e6f808e2c6721c58237208f5a6c8b96f8359e444b553042a4f",
+        "reservation_sha256": "28669ce0a0877df6b53bf232155045b50d696e2421822ae386fbae3ae26d8e63",
+        "response_sha256": "c8bb7e96a0728e8f3c97f74fb1806cd7ce1dd0317a0868c8a12bf52ab5a6aa88",
+        "round": "TR-002",
+        "scheduled_step": 2,
+        "settlement_sha256": "61bbda64cd689d0a5f81f356db6a280ef54f754f95aae678e7f7058e325beb1a",
+        "status": "answered",
+        "step": 2,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 23633,
+        "cost_usd": "0.0040595",
+        "finish": "stop",
+        "generation_id": "gen-1798858369-imrtJPIxiS8PzFxB4xoz",
+        "latency_s": 111.21183389299995,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "deepseek/deepseek-v4.1-flash-1214",
+        "model_served": "deepseek/deepseek-v4.1-flash-1214",
+        "prompt_tokens": 15420,
+        "provider": "openrouter",
+        "reasoning_tokens": 21674,
+        "record_parsed": true,
+        "round": "TR-002"
+      }
+    },
+    {
+      "dispatch": 3,
+      "scheduled_step": 3,
+      "model": "tencent/hy4.1-flash",
+      "budget_quote": {
+        "cost_usd": "0.249999862000",
+        "endpoint": "siliconflow/fp8",
+        "max_input_tokens": 64378,
+        "max_output_tokens": 873642,
+        "max_price": {
+          "completion": "0.281000000",
+          "prompt": "0.07000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "tencent/hy4.1-flash",
+          "tencent/hy4.1-flash-20261224"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "operad",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "Rank-one or heavily damped PSD kernels with arbitrary Phi_a reproduce static Phi_s; a direct controlled-phase channel reproduces the same static phase; Gamma=(ln 2,0,ln 2) at zero phases gives determinant -1/4 despite nonnegative pairwise damping; common isotropic coordinate matching flips the O(G^2) sign under omitted transport.",
+            "scope": "Finite four-history records lacking retarded/radiative, nonlinear back-reaction, transport and composition constraints.",
+            "trigger": "Claim that a normalized PSD finite four-history K, same static redshift, or nonnegative pairwise damping selects quantum gravity or a unique Gamma."
+          },
+          "anticipated_lifts": [
+            "V1 CONSTRUCT: finite Stinespring/ancilla controlled-history model giving K by partial trace with minimal rank and explicit composition/restriction tests; proof debt: arbitrary dilation nonunique, no relational transport or dynamics selected.",
+            "A1 CONSTRUCT: branch-dependent relational anchor and state transport functor reproducing area-anchored static O(G^2) invariance; proof debt: extension from scalar radius to apparatus, clocks and gauge-invariant observable algebra.",
+            "D1 CONSTRUCT: conserved-source weak-field CTP with cubic self-coupling yielding Phi_AB, Phi_BA and Gamma at O(G^2); proof debt: regulator, radiation, positivity after tracing environment and branch transport across histories.",
+            "B1 CONSTRUCT: classical action plus quantum repair law selecting or failing to select Fisher coefficient under explicit composition; proof debt: continuum limit, normalization uniqueness and ANA-301 scope conditions.",
+            "C1 CONSTRUCT: nonlinear constraint/observable algebra with ordering, structure functions, gauge transformations and regulator; proof debt: domains, trace cyclicity, physical Hilbert positivity and avoiding finite central commutator."
+          ],
+          "basin_break": {
+            "new": "Demand: obtain normalized PSD K by controlled-history dilation, then force compatibility with relational transport, weak-field action and nonlinear response. Representation: finite Stinespring/Gram presentation with explicit operational interventions and imported Hilbert/environment cost. Missing bridge: derive the dilation maps from nonlinear relational dynamics and composition.",
+            "old": "Demand: fit phases and Gamma in the four-coefficient card-K ansatz. Representation: 4x4 matrix parametrization. Missing bridge: physically generated damping and branch transport.",
+            "reason": "The ansatz basin is refuted as a positivity and selection route; moving to positivity-by-construction removes the Gamma-minor trap and exposes the exact dynamical obligations that static records cannot discharge."
+          },
+          "bindings_missing": [
+            "Xi UNBOUND; Phi_1 and Gamma_2 are REPORTED from atlas spans only and are not used here as universal obstruction scalars.",
+            "Current repository paths/revision not independently resolved; source cards are contextual evidence only.",
+            "No supplied branch-dependent transport functor from relational apparatus data to Hilbert/state data.",
+            "No physical CTP/Stinespring derivation of Phi_AB, Phi_BA, Gamma_A, Gamma_B, Gamma_AB.",
+            "No regulator-independent nonlinear constraint/observable algebra with domains and trace conditions."
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Prior finite certificates re-derived: at Gamma=0 the card-K unit-modulus Hermitian kernel is PSD iff Phi_a is in 2*pi*Z; at Phi_AB=Phi_BA=0 and (Gamma_A,Gamma_B,Gamma_AB)=(ln 2,0,ln 2) the 3x3 principal submatrix on {00,01,10} has determinant -1/4, refuting nonnegative-pairwise-damping repair; the static Schwarzschild area anchor gives Delta Phi_s=-omega_inf*T_inf*G^2*mu*nu/(c^4*r0^2)+O(G^3), while a common isotropic coordinate label flips the O(G^2) sign unless branch-dependent transport is supplied. Finite linear algebra gives PSD K iff K has a Gram dilation v_i with rank at most 4.",
+            "scope": "Route-selection and dependency audit for finite four-history records; not an exhaustive minimality theorem over all possible presentations and not a summit construction.",
+            "statement": "ASCEND result: abandon the four-coefficient Gamma ansatz as the main basin. The shortest currently visible non-oracle routes from the summit back to the finite checkpoint are (V) positivity-first Stinespring controlled-history dilation, (A) action-first relational EFT/CTP with branch transport and nonlinear response, and (C) algebra-first comparison/response plus constraint transport. Select route V as the cheapest next construction because it makes normalized positivity automatic while exposing, rather than hiding, the missing dynamical selection bridge.",
+            "status": "UNRESOLVED"
+          },
+          "countermodel_or_test": "Strongest same-record rival without gravitational interpretation: any finite controlled-unitary or stochastic dilation reproducing the same static Delta Phi_s and diagonal normalization, including a direct quantum controlled-phase channel or heavily damped kernel with arbitrary Phi_a. These reproduce static branch redshift but are separated only by demanding retarded and radiative causal asymmetry, branch-dependent relational transport, nonlinear O(G^2) self-coupling, composition/refinement and a lawful constraint/observable algebra. An unrestricted oracle remains outside the comparison unless bounded by these locality, intervention and composition constraints.",
+          "discharged_lifts": [
+            "Carried from TS-FRONTIER-001: exact area-anchored static O(G^2) second-difference phase and exact branch-dependent area/isotropic transport for that static model.",
+            "Carried from TS-FRONTIER-001: exact finite pure-phase PSD criterion Phi_a in 2*pi*Z at Gamma=0.",
+            "Carried from TS-FRONTIER-002: nonnegative pairwise damping plus normalized Hermitian card-K form refuted by determinant -1/4."
+          ],
+          "domain_candidate": {
+            "owner": "A/ANA-021 finite controlled-history Gram dilation",
+            "result": "For any PSD 4x4 K, spectral decomposition gives vectors v_i in C^r with r<=4 and K_ij=<v_i|v_j>; conversely any common-environment family of state preparations/isometries yields PSD K. This is finite linear algebra only, not a mediator or dynamics theorem.",
+            "status": "PROVED for finite dilation; UNRESOLVED as dynamical selection"
+          },
+          "frontier": "A",
+          "lfir_signature": {
+            "required_bindings": [
+              "Xi UNBOUND",
+              "branch-dependent relational anchor functor",
+              "controlled-history isometries or equivalent positivity construction",
+              "retarded and radiative weak-field response",
+              "O(G^2) nonlinear back-reaction coefficient with fixed expansion scheme",
+              "ANA-301 classical action residual and Fisher repair scope",
+              "constraint/observable algebra with ordering, structure functions, gauge transformations and regulator"
+            ],
+            "shape": "Hist4; RelData; BranchTransport; State; Dilation; PSDKernel4; ActionRecord; CTPResponse; ConstraintAlgebra; Regulator",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "Any finite dilation reproducing the same static Delta Phi_s without gravitational back-reaction, or any attempt to identify a PSD dilation with GR before imposing branch-dependent transport and composition.",
+            "input": "finite four-history record table, declared interventions, local rephasing quotient, static O(G^2) benchmark, explicit Hilbert/environment import cost",
+            "name": "positivity-first controlled-history dilation with transport ledger",
+            "output": "normalized PSD K by construction, minimal dilation rank, invariant cycle data, and a list of unmet transport/composition/nonlinearity obligations",
+            "preconditions": [
+              "finite-dimensional operational presentation",
+              "declared intervention scope and equivalence of records",
+              "local rephasing quotient",
+              "no claim of physical mediator without retarded/radiative and nonlinear tests"
+            ]
+          },
+          "mode": "ASCEND",
+          "next_step": {
+            "chosen": "Construct minimal finite dilation for four-history K and test composition/restriction on the finite record table.",
+            "context_cards": [
+              "K",
+              "R",
+              "J",
+              "A"
+            ],
+            "demand": "CONSTRUCT the finite Stinespring/ancilla controlled-history model from the selected route: produce K by partial trace, verify normalization, Hermiticity, PSD and rephasing invariants, and explicitly price the missing bridge to branch-dependent transport and nonlinear back-reaction.",
+            "next_triplet": null,
+            "options": [
+              "Construct minimal finite dilation for four-history K and test composition/restriction on the finite record table.",
+              "Construct conserved-source weak-field CTP with cubic vertex and compute Phi_AB, Phi_BA, Gamma at O(G^2).",
+              "Construct finite comparison/response algebra transport and test whether it can carry relational data without a finite central commutator."
+            ],
+            "reason": "It is the cheapest route to discharge positivity after the Gamma-only refutation, avoids foundational recap, and makes the dynamical selection debt explicit."
+          },
+          "obstruction_after": [
+            "A: positivity can now be manufactured by dilation, so selection and operational transport become the live obstruction.",
+            "B: Gamma ansatz and naive Fisher-type replacements remain non-unique; no law selects a repair coefficient.",
+            "C: finite PSD dilation is nonunique and cannot select a Hamiltonian or mediator.",
+            "D/E: retarded and radiative weak-field response, O(G^2) nonlinear back-reaction and branch-dependent transport are still missing.",
+            "F: strongest same-record rival is not excluded by static redshift; requires nonlinear causal/radiative and compositional tests.",
+            "M: route-minimality is a working dependency audit, not a proved universal lower bound; Xi remains UNBOUND."
+          ],
+          "obstruction_before": [
+            "C: pure-phase nonreciprocity with Gamma=0 violates PSD unless Phi_a is in 2*pi*Z.",
+            "C: nonnegative pairwise Gamma entries do not ensure PSD; exact negative minor -1/4 kills that repair route.",
+            "A/C: common isotropic coordinate matching changes the O(G^2) coefficient sign unless branch-dependent transport is specified.",
+            "D/F: static records fix Phi_s but not Phi_a; direct quantum and heavily damped rivals reproduce the same static record.",
+            "E/C: no causal asymmetric Phi_AB versus Phi_BA, no radiative damping Gamma, no nonlinear GR constraint algebra."
+          ],
+          "parent_demand": "Construct, or prove impossible under stated premises, a presentation-independent dynamical comparison calculus recovering relational clocks/causal order/self-coupled gravity, quantum interference/composition, classical action plus quantum repair, same-history nonlinear quantum-relativistic compatibility, and forced/free/empirical/incompatibility distinctions.",
+          "premises": [
+            "Four histories are indexed by a,b in {0,1} and specified by preparations, apparatus histories and recombinations, not by matching coordinate points across spacetime branches.",
+            "Local branch rephasings are quotiented out when testing cycle invariants and principal minors.",
+            "If K is proposed as a normalized quantum Gram kernel, K=K* and K_ii=1 and positive semidefiniteness are mandatory; otherwise an explicitly defined positivity notion must replace them.",
+            "Weak-field conserved-source benchmark includes k_mu T^{mu nu}=0 for spin-2 on-shell contraction; area-radius relational anchoring is used only as a static checkpoint.",
+            "Hilbert space, environment, EFT backgrounds and regulators are imported mathematical presentations with recorded cost, not assumed ontology.",
+            "The finite certificates from TS-FRONTIER-001 and TS-FRONTIER-002 are retained; no new universal theorem is claimed from finite examples."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "closed-form nonnegative damping ansatz as a physical law",
+              "matching coordinate labels across distinct branch metrics",
+              "any claim that finite PSD dilation by itself selects GR or a mediator",
+              "untracked Hilbert/environment import cost"
+            ],
+            "kind": "ASCEND by backward construction from PSD endpoint and representation change; not a parameter limit or coordinate relabeling",
+            "preserves": [
+              "normalized Hermitian PSD K only",
+              "local rephasing invariants and principal-minor tests when imposed",
+              "area-anchored static O(G^2) phase as a benchmark target"
+            ],
+            "source": "C: four-history card-K coefficient presentation (Phi_s, Phi_a, Gamma_A, Gamma_B, Gamma_AB)",
+            "target": "A/D: finite controlled-history Gram dilation with explicit operational interventions and branch-dependent transport cost"
+          },
+          "proof_debt": [
+            "No full four-history dynamical K with gauge/presentation-independent transport.",
+            "No physical derivation of Phi_AB, Phi_BA and Gamma from a conserved-source gravitational action.",
+            "No radiative or self-gravitational O(G^2) coefficient beyond static Schwarzschild nonlinearity.",
+            "No nonlinear constraint/observable algebra or regulator-independent UV completion.",
+            "No separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction.",
+            "No proof that the three listed routes are exhaustive among all bounded presentations.",
+            "Xi UNBOUND; Phi_1 and Gamma_2 REPORTED but not used as a universal scalar obstruction."
+          ],
+          "source_cards_used": [
+            "K",
+            "R",
+            "J",
+            "P",
+            "A"
+          ],
+          "step": "TS-FRONTIER-003",
+          "verdict": "advance",
+          "witness_or_certificate": "Route certificate from summit S to current checkpoint C0: S -> V: impose quantum positivity first, obtain K_ij=<V_i|V_j> from a finite controlled-history dilation, then impose static redshift and composition; missing bridge is deriving V_i from relational interventions and nonlinear back-reaction. S -> A: impose relational anchor plus conserved-source retarded EFT first, compute Phi_AB, Phi_BA, Gamma and O(G^2) self-coupling, then restrict to static C0; missing bridge is gauge/diffeomorphism-invariant transport and positivity after tracing the environment. S -> C: impose comparison/response and constraint algebra first, represent histories as states/sections; missing bridge is physical Hilbert positivity, regulator terms, domains and finite exact central commutator exclusion. Finite sub-certificates retained: determinant -1/4 for damping counterexample, Phi_a in 2*pi*Z for pure-phase PSD, and O(G^2) isotropic sign flip under omitted transport."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "18314dc6242b00c2db0959a8336c777d5a03fb777c98cd8da16e3b2dce03f8d2",
+        "reservation_sha256": "f60e14ae20592e68420b97fd67f736a62aa02711b1454d8ca32edc6f49f1a36a",
+        "response_sha256": "678e5d68e8ec6e87f3b64aa2ad2eb6b672baf6c349dade4bf59d88b90175188a",
+        "round": "TR-003",
+        "scheduled_step": 3,
+        "settlement_sha256": "f0a43f043ae644a825f4eab006e9e226fb51cf7ab53cb0a89e24f0d32b311681",
+        "status": "answered",
+        "step": 3,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 12020,
+        "cost_usd": "0.00458197",
+        "finish": "stop",
+        "generation_id": "gen-1798858481-7ITHUVjbulzZeNrQ0dsQ",
+        "latency_s": 140.99112222999997,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "tencent/hy4.1-flash",
+        "model_served": "tencent/hy4.1-flash",
+        "prompt_tokens": 17205,
+        "provider": "openrouter",
+        "reasoning_tokens": 8858,
+        "record_parsed": true,
+        "round": "TR-003"
+      }
+    },
+    {
+      "dispatch": 4,
+      "scheduled_step": 4,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "budget_quote": {
+        "cost_usd": "0.099703390000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 48469,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214",
+          "deepseek/deepseek-v4.1-flash-20261214"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "symbol_game",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "On X={0,1,2,3}, q=x mod 2: (i) m defined only at 0 with m(0)=1 fails E1 on (0,2); (ii) m defined at 0,2 with m(0)=0,m(2)=1 fails E2 on (0,2).",
+            "scope": "Deterministic set-level partial moves; it does not refute properly stated multivalued or quantum descent conditions.",
+            "trigger": "Claiming descent of a partial move from output agreement alone, or from enabledness invariance alone, or extrapolating one-move descent to future undeclared moves."
+          },
+          "anticipated_lifts": [
+            "ATTACK-READY LIFT: extend or obstruct the criterion for multivalued partial relations and conditioning on output records; determine whether equality of quotient output-class sets replaces E2 and whether composition closure survives.",
+            "QUANTUM LIFT: replace deterministic moves by instruments or CPTP channels on declared record algebras; demand well-definedness of every induced instrument and pay domain, trace-class, and decoherence premises.",
+            "DILATION LIFT: construct the still-missing finite controlled-history Stinespring dilation selected at TS-FRONTIER-003 and check its composition/restriction data.",
+            "RELATIONAL LIFT: extend branch-dependent relational anchoring from one area radius to apparatus histories, clocks, and gauge-invariant records.",
+            "DYNAMICAL LIFT: construct a conserved-source weak-field CTP model with cubic self-coupling yielding retarded asymmetry and positivity after tracing a declared environment."
+          ],
+          "basin_break": null,
+          "bindings_missing": [
+            "Xi: UNBOUND and not used by this set-level certificate."
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Necessity: if x,y have q(x)=q(y), then x∈dom(m) iff q(x)∈q(dom(m))=dom(m̄) iff y∈dom(m), proving E1; when both are enabled, q(m(x))=m̄(q(x))=m̄(q(y))=q(m(y)), proving E2. Sufficiency: define dom(m̄)=q(dom(m)) and, for s∈dom(m̄), choose x∈dom(m) with q(x)=s and set m̄(s)=q(m(x)). E1 ensures every representative in the fiber is enabled, so the definition is applicable; E2 makes the output class representative-independent. Any map satisfying the required equation has the same value on every s=q(x), and its domain must be q(dom(m)), giving uniqueness. Composition: if q(x)=q(y) and both n and m∘n are enabled at x, then n descends so y is n-enabled and q(n(x))=q(n(y)); m descends so y is (m∘n)-enabled and q(m(n(x)))=q(m(n(y))). Restriction to an E-saturated S is immediate from E1–E2.",
+            "scope": "Set-level deterministic partial maps under a single declared map q. This is a standard quotient-descent criterion, not a quantum-channel, multivalued-relation, measurable, topological, or dynamical-future theorem. It neither selects a model nor establishes descent for undeclared moves.",
+            "statement": "Let q:X→Q and let m:X⇀X be a deterministic partial map. There exists a unique partial map m̄:q(X)⇀q(X) with dom(m̄)=q(dom(m)) and m̄(q(x))=q(m(x)) for all x∈dom(m) if and only if: (E1) for all x,y∈X, q(x)=q(y) implies [x∈dom(m) iff y∈dom(m)]; and (E2) for all x,y∈dom(m), q(x)=q(y) implies q(m(x))=q(m(y)). In that case dom(m̄)=q(dom(m)), m̄(q(x))=q(m(x)), and the construction is independent of fiber representatives. If m and n both descend, then m∘n descends and (̅{m∘n})=m̄∘n̄. A saturated restriction also descends. Every failed pair (x,y) is an exact obstruction certificate, separating domain mismatch from output mismatch.",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "Necessity witnesses with X={0,1,2,3} and q(x)=x mod 2. Domain trap: let dom(m)={0} with m(0)=1; the pair (0,2) has q(0)=q(2)=0 but 0 is enabled and 2 is not, so E1 fails although the output clause among jointly enabled points is vacuous. Output trap: let dom(m)={0,2}, m(0)=0, m(2)=1; then q(0)=q(2) and both are enabled, but q(m(0))=0 while q(m(2))=1, so E2 fails. Positive control: on X=Z/4Z, q(x)=x mod 2 and m(x)=x+1 mod 4 everywhere defined; both conditions hold and the unique induced map flips the class in Z/2Z. These witnesses refute any proposal that checks only one of E1 or E2, without challenging the theorem.",
+          "discharged_lifts": [
+            "Known-result reproduction, not novelty: exact quotient criterion for a deterministic partial map on a single q-fibered set.",
+            "Exact obstruction-pair certificate separating enabledness failure from output-class failure.",
+            "Proof that individual descent is closed under composition and under restriction to saturated subsets."
+          ],
+          "domain_candidate": {
+            "owner": "A: records/operational sufficiency",
+            "result": "Partial-move quotient descent theorem with E1 domain saturation, E2 output-class constancy, unique induced map on q(X), obstruction-pair completeness, and composition/restriction closure.",
+            "status": "PROVED"
+          },
+          "frontier": "A",
+          "lfir_signature": {
+            "required_bindings": [
+              "X, Q as sets",
+              "q : X → Q",
+              "partial m : X ⇀ X with decidable or propositional domain predicate"
+            ],
+            "shape": "Descent(q,m) : Prop := (∀x y, qx=qy → (Enabled(m,x) ↔ Enabled(m,y))) ∧ (∀x y, Enabled(m,x) → Enabled(m,y) → qx=qy → q(mx)=q(my)); certificate type is ExistsPair q m of domain-mismatch or output-mismatch.",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "Any pair (x,y) with q(x)=q(y) and either enabledness mismatch or unequal q(classes of m(x)),m(y).",
+            "input": "A declared map q:X→Q and a deterministic partial move m:X⇀X.",
+            "name": "exact partial-move quotient saturation test",
+            "output": "Either the unique induced m̄:q(X)⇀q(X), or an explicit fiber pair witnessing E1 or E2 failure.",
+            "preconditions": [
+              "X and Q are sets and m is a deterministic partial map.",
+              "The quotient q is explicitly declared and is not confused with a parameter limit or approximation.",
+              "Descent is required both for enabledness and for output classes on every occupied fiber."
+            ]
+          },
+          "mode": "CONSTRUCT",
+          "next_step": {
+            "chosen": "Test a finite multivalued transition relation under quotient fibers, including output-conditioned restriction, to obtain the exact obstruction and determine whether composition closure must be weakened.",
+            "context_cards": [
+              "R"
+            ],
+            "demand": "ATTACK the construction by moving from deterministic partial maps to multivalued or record-conditioned partial moves, and test whether pointwise output-class equality is weaker than set-level fiber invariance and closed composition.",
+            "next_triplet": null,
+            "options": [
+              "Test a finite multivalued transition relation where every input has some output and outputs satisfy a weak witness rule, but the induced quotient relation is not a well-defined multivalued map after conditioning.",
+              "Attack composition closure for partial moves with interventions that are enabled only after specific nondeterministic outputs.",
+              "Retain the deterministic scope and instead attack its use in quantum records by constructing two finite instruments with identical quotient one-step transitions but different future quotient records."
+            ],
+            "reason": "The deterministic theorem is complete in its scope; the sharpest immediate vulnerability is overextending it to nondeterministic or intervention-conditioned moves, which the four-history record and apparatus recombinations actually require."
+          },
+          "obstruction_after": [
+            "Exact descent for one deterministic partial move is settled by E1–E2, with a unique induced map on q(X).",
+            "Composition closure and saturated restriction within the declared deterministic partial-map category are settled.",
+            "This does not cover multivalued transitions, conditional interventions, quantum channels, measurable spaces, or continuous evolution.",
+            "It does not ensure that a future move is constant on ker(q); future observation closure must be checked separately.",
+            "Full nonlinear dynamical, radiative, constraint, and rival-selection obligations remain open."
+          ],
+          "obstruction_before": [
+            "No exact recorded criterion was given for when a partial move descends to a declared quotient q(X); prior records used demand factorization and matrix kernels rather than partial enabledness.",
+            "No explicit domain-mismatch versus output-mismatch witness was recorded in the current walk.",
+            "Prior broad obstructions remain: no full dynamical four-history kernel, no physical derivation of Phi_AB, Phi_BA and Gamma, and no nonlinear GR constraint algebra."
+          ],
+          "parent_demand": "Construct, or prove impossible under stated premises, a presentation-independent dynamical comparison calculus recovering relational clock/causal/gravitational response, quantum interference and composition, classical action with quantum repair, compatible nonlinear back-reaction, and the forced/free/empirical/incompatibility distinction.",
+          "premises": [
+            "X and Q are sets and q:X→Q is an arbitrary map, not assumed surjective or equipped with measure, topology, or Hilbert structure.",
+            "m:X⇀X is a deterministic partial move with domain dom(m)⊆X.",
+            "m̄:q(X)⇀q(X) is required to have precisely dom(m̄)=q(dom(m)) and to satisfy m̄(q(x))=q(m(x)) for every x∈dom(m).",
+            "Exact quotient descent means enabledness and output classes are constant on q-fibers; no approximation, limit, or change of parameter is involved.",
+            "Composition is ordinary partial composition when both intermediate and final moves are defined.",
+            "All finite witnesses below are by direct exact enumeration of finite sets; no numerical or computer execution is claimed."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "all distinctions between states x,y with q(x)=q(y)",
+              "any supplemental structure on X not represented by q or dom(m)",
+              "no claim is made that finer future records factor through the same q"
+            ],
+            "kind": "fiber quotient onto the image q(X), with exact enabledness and output descent required by E1–E2",
+            "preserves": [
+              "enabled versus undefined status on every occupied q-fiber",
+              "the q-class of each enabled output",
+              "composition when each constituent descends",
+              "restriction to E-saturated subsets"
+            ],
+            "source": "X equipped with the declared partial move m",
+            "target": "q(X) equipped with the induced partial move m̄"
+          },
+          "proof_debt": [
+            "No full four-history dynamical kernel with gauge/presentation-independent transport.",
+            "No physical derivation of Phi_AB, Phi_BA, or the damping kernel from a conserved-source gravitational action and traced environment.",
+            "No radiative or self-gravitational O(G²) coefficient beyond the static Schwarzschild checkpoint.",
+            "No nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+            "No separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, and radiation.",
+            "The finite controlled-history dilation selected at TS-FRONTIER-003 has not yet been constructed.",
+            "No general proof that the quotient criterion extends to multivalued, measurable, stochastic, or CPTP moves.",
+            "No guarantee that descent for one move or even a declared family controls undeclared future observation pullbacks.",
+            "Xi remains UNBOUND; no universal obstruction scalar is used here."
+          ],
+          "source_cards_used": [
+            "R"
+          ],
+          "step": "TS-FRONTIER-004",
+          "verdict": "advance",
+          "witness_or_certificate": "The existential certificate is the pair (E1,E2), checked on each q-fiber. Equivalently, the obstruction set is {(x,y)∈X² : q(x)=q(y) and either [x∈dom(m) xor y∈dom(m)] or [x,y∈dom(m) and q(m(x))≠q(m(y))]}. m descends iff this set is empty. When nonempty, its elements are minimal reproducible witnesses."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "111c228d1118a18e903353d41d19ba8a5eae2b33ad6ce02062e90c52fe870dd9",
+        "reservation_sha256": "0fd51252fb350dc7f0122919718fcf247a604459d5c2109ef773b3a28d9432a2",
+        "response_sha256": "49ced8646f656bfd1ab223d8aac7410dc9a91b56c14063390d78122bf7abbd52",
+        "round": "TR-004",
+        "scheduled_step": 4,
+        "settlement_sha256": "b7eb85c6598973795b626dd3be606653a054c3b0c5974930863055d93cc939a3",
+        "status": "answered",
+        "step": 4,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 9716,
+        "cost_usd": "0.002015314",
+        "finish": "stop",
+        "generation_id": "gen-1798858622-ztWwRIFhc0QZTYrePOuC",
+        "latency_s": 50.47468019400003,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "deepseek/deepseek-v4.1-flash-1214",
+        "model_served": "deepseek/deepseek-v4.1-flash-1214",
+        "prompt_tokens": 11655,
+        "provider": "openrouter",
+        "reasoning_tokens": 6808,
+        "record_parsed": true,
+        "round": "TR-004"
+      }
+    },
+    {
+      "dispatch": 5,
+      "scheduled_step": 5,
+      "model": "tencent/hy4",
+      "budget_quote": {
+        "cost_usd": "0.249997882000",
+        "endpoint": "deepinfra/fp8",
+        "max_input_tokens": 48788,
+        "max_output_tokens": 83690,
+        "max_price": {
+          "completion": "2.501000000",
+          "prompt": "0.834000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "tencent/hy4",
+          "tencent/hy4-20261104"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "cross_examination",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "The E0/E1 and R0/R1 four-state tables with common d=r∘q and common C(m), separated by exact preparations x=0,2 and by hidden-swap n.",
+            "scope": "Finite deterministic set-level records with bounded hidden bit and declared interventions; not a no-go against adding all future pullbacks or refining q.",
+            "trigger": "Any claim that d factoring through q, a current-record plateau, or a set-valued one-step quotient output table proves future-move descent or operational sufficiency."
+          },
+          "anticipated_lifts": [
+            "ASCEND to a family-level congruence/bisimulation demand: q must be the coarsest equivalence making every declared intervention and output-conditioned response pullback descend; derive finite rank/dual certificates and a plateau theorem only for the full declared family.",
+            "Extend to multivalued partial relations: determine whether strong fiber-set equality of q(R(x)) plus fiberwise enabledness is necessary for lawful composition, and attack weak witness/existential quotient rules with the E/R tables.",
+            "Replace partial maps by finite CP instruments/CPTP channels on a declared record algebra; pay Hilbert, trace-class, domain, positivity, and decoherence premises; avoid any finite exact central conjugate commutator with a comparison unit.",
+            "Construct the still-missing finite Stinespring/Gram controlled-history dilation selected at TS-FRONTIER-003 and check composition/restriction on the four-history record table.",
+            "Build branch-dependent relational action/CTP transport with conserved-source linear benchmark and a nontrivial nonlinear coefficient; separate it from direct hidden-bit quantum-controller rivals under declared interventions."
+          ],
+          "basin_break": null,
+          "bindings_missing": [
+            "Xi definition: UNBOUND",
+            "full d_0,d_1,w chain data and norm weights for Phi_1/Gamma_2 not live-bound beyond REPORTED snippets",
+            "live repo path/revision for R historical home not independently resolved",
+            "D1 checker/Lean and T closure helpers not independently replayed"
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Direct exact enumeration of the four-state tables below plus the already PROVED TS-FRONTIER-004 E1/E2 descent criterion. No host finite-check, Python/SymPy, or Lean computation was run; check is null.",
+            "scope": "Finite four-state deterministic set-level partial/total maps under the fixed q-projection and stated C(m) record equivalence. This is not a quantum-instrument, multivalued-relation, measurable, stochastic, CTP, gravitational, nonlinear-GR, or UV-completion theorem; it is an exact countermodel to overextending current-demand sufficiency.",
+            "statement": "Factorization of the current demand d through q, and even equality of the coarse one-step record C(m), do not imply quotient descent or future faithfulness of future moves. There exist finite same-demand/different-enabledness and same-demand/different-result pairs of bounded deterministic partial-map models with identical C(m); the exact fiber-difference functional δ_0−δ_2 annihilates all current q-records but detects both differences. Thus a plateau of current records or a set-valued one-step quotient output table is insufficient unless all declared future response pullbacks are adjoined or q is refined.",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "Strongest same-record rival is a finite hidden-bit controller with local state (q,h), exact preparations, hidden-swap n, and finite deterministic tables; it uses no ambient container, no metric, no unbounded oracle, and no cross-branch coordinate matching. If one sets q'=(q,h), descent is restored, but q' is a strictly finer demand/presentation, not an invertible re-presentation of q; calling it a repair of q's sufficiency is a scope error. A set-valued quotient output 0↝{0,1} can reproduce C(m_R*) but cannot reproduce exact x=0 or x=2 q-output without the bounded h-dependent apparatus. The source distinction is respected: q is projection, q' is a changed presentation, n is a declared intervention, and no limit/approximation is used. These countermodels refute the inference from current d or one-step C(m) to future-faithfulness; they do not refute the deterministic E1/E2 theorem and do not construct physical gravity or quantum dynamics.",
+          "discharged_lifts": [
+            "Produced exact finite same-demand/different-enabledness countermodel pair E0,E1 with identical C(m).",
+            "Produced exact finite same-demand/different-result countermodel pair R0,R1 with identical C(m).",
+            "Exhibited a presentation-independent fiber-difference dual certificate ℓ=δ_x−δ_y that annihilates current q-records and separates bounded future rivals.",
+            "Showed that a hidden-swap intervention descending to identity on Q still changes future enabledness/output pullbacks, so one-step compressed records are not a terminal closure for the declared family.",
+            "Refuted the sufficiency of a set-valued one-step quotient output table for exact-preparation interventions without admitting an extra record."
+          ],
+          "domain_candidate": {
+            "owner": "A/finite records: q-fiber compression of deterministic partial maps",
+            "result": "The coarse record C(m)=(q(dom m), s↦{q(m(x)): q(x)=s}) is not sufficient for future faithfulness; exact no-separation witnesses are (0,2) with q=d equal and the δ_0−δ_2 dual functional.",
+            "status": "PROVED"
+          },
+          "frontier": "A",
+          "lfir_signature": {
+            "required_bindings": [
+              "q:X→Q",
+              "d=r∘q",
+              "hidden bit h",
+              "m_E0,m_E1,m_R0,m_R1",
+              "hidden-swap n",
+              "record C(m)",
+              "V0=span{1,q}",
+              "future enabledness/output pullbacks"
+            ],
+            "shape": "finite four-state q-fiber partial-map countermodel with hidden bit, coarse one-step record C(m), hidden-swap intervention n, and dual functional δ_0−δ_2",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "V0=span{1,q} has δ_0−δ_2 in its annihilator, while E0/E1 enabledness and R0/R1 q-outputs have nonzero δ_0−δ_2 values; C(m) does not separate them.",
+            "input": "finite q:X→Q, current observation span V0, declared move family M, declared interventions N, and record readouts",
+            "name": "fiber-difference future-faithfulness certificate",
+            "output": "either a fiber pair (x,y) with q(x)=q(y) violating enabledness/output descent, or a closure span V generated by all declared response pullbacks; accompanying dual functionals δ_x−δ_y",
+            "preconditions": [
+              "finite set-level states and observations",
+              "deterministic partial maps or explicitly bounded relations",
+              "declared intervention and composition constraints",
+              "no hidden unrestricted oracle beyond specified finite resources"
+            ]
+          },
+          "mode": "ATTACK",
+          "next_step": {
+            "chosen": "Family-level congruence/bisimulation ASCEND with a finite dual certificate; it attacks the present obstruction at family level rather than refining the same four tables, and can later bound the quantum-instrument and CTP lifts.",
+            "context_cards": [
+              "R",
+              "T:423-435",
+              "T:3659-3693",
+              "prior_records:3,4,5"
+            ],
+            "demand": "ASCEND out of the one-step coarse-record basin. Replace the question does this d descend? by a stronger same-parent demand: find the coarsest family-level congruence/future-observation closure under all declared interventions and output-conditioned pullbacks, with a dual certificate controlling plateau and a bounded comparison against CP/instrument and action/CTP presentations.",
+            "next_triplet": null,
+            "options": [
+              "Family-level congruence/bisimulation ASCEND: define q as future-faithful only if it is the coarsest equivalence making all declared interventions, restrictions, compositions and response pullbacks descend; use finite rank and fiber-difference dual certificates.",
+              "Quantum-instrument quotient ASCEND: formulate CP instrument covariance under q, build same-current-record/different-future-instrument rivals, and explicitly pay Hilbert, trace, domain, positivity and decoherence premises.",
+              "Backward action/CTP ASCEND: impose branch-dependent relational transport and conserved-source response first, then ask what record quotient is future-faithful under O(G²) back-reaction; keep regulator and UV-completion debts explicit."
+            ],
+            "reason": "The ATTACK shows that single-step records and a false plateau cannot eliminate many lifts. A family-level dual certificate would either restore sufficiency under declared resources or produce a stronger no-separation certificate, while preserving the ultimate summit obligations."
+          },
+          "obstruction_after": [
+            "A: current d plus coarse C(m) is now refuted as future-sufficient by exact same-record rivals; obstruction pairs are (0,2) for q=0/d=A and symmetrically (1,3) for q=1/d=B.",
+            "A/M: the no-separation dual certificate is the fiber-difference functional δ_0−δ_2; a plateau at V0=span{1,q} is false once declared enabledness/output pullbacks are admitted.",
+            "B: q'=(q,h) or added future observations are admissible repairs but are changed demands, not forced dynamics; no law selects the repair and ANA-301/Fisher-type repair scope is untouched.",
+            "C: common current records and a set-valued quotient output table do not select a Hamiltonian, mediator, comparison algebra, or physical Hilbert representation.",
+            "D/E/F: no CTP action, quantum positivity, branch-dependent transport, radiation, nonlinear O(G²) coefficient, regulator, or same-history quantum/relativistic compatibility result is obtained.",
+            "M: no universal obstruction scalar is introduced. Phi_1([x])=min_h ||x-d_0 h||_{1,w} and Gamma_2([x])=||d_1 x||_1 are REPORTED atlas snippets, not independently replayed; Xi is UNBOUND."
+          ],
+          "obstruction_before": [
+            "A: TS-FRONTIER-004 proved exact E1/E2 descent for one deterministic partial map, but warned that current demand sufficiency and future observation closure were not established.",
+            "A/M: source R records that a one-bit separating pair need not factor the whole demand and that a plateau is terminal only for the tested move family.",
+            "B/F: static records had already failed to select damping, phase asymmetry, mediator, or nonlinear response.",
+            "C/D/E: Stinespring dilation, branch transport, conserved-source CTP, O(G²) radiation/self-coupling, and constraint algebra remain open."
+          ],
+          "parent_demand": "Construct, or prove impossible under stated premises, a presentation-independent dynamical comparison calculus recovering relational clocks/causal order/self-coupled gravity, quantum interference/probabilities/noncommuting response, classical action plus quantum repair, compatible nonlinear quantum-relativistic predictions for the same relational histories, and the forced/free/empirical/incompatibility distinction; finite four-history summit test remains the live frontier.",
+          "premises": [
+            "Finite set-level models only: X={0,1,2,3}, Q={0,1}, H={0,1}, x=q+2h, q(x)=q; q is a non-invertible projection, not a parameter limit, approximation, intervention, or invertible re-presentation.",
+            "Current demand d is common to all rivals: d(0)=d(2)=A and d(1)=d(3)=B, hence d=r∘q factors uniquely through q.",
+            "Moves are deterministic partial/total maps on X with ordinary composition; no quantum channel, Born rule, physical Hilbert space, background metric, clock, regulator, or gravitational mediator is imported.",
+            "Coarse one-step record is C(m)=(q(dom m), R_q), with R_q(s)={q(m(x)): x∈dom m, q(x)=s}; equality of C(m) is the stated record equivalence for this bounded test, not full observational equivalence for all future interventions.",
+            "Declared bounded interventions: exact preparations x=0 or x=2, output readout q(m(x)), enabledness readout, and hidden-swap n(q,h)=(q,1−h), which leaves q and d unchanged. No unrestricted oracle is allowed: rivals are finite four-state controllers depending locally on one hidden bit h.",
+            "The auxiliary vector space ℝ^X and dual functionals are imported only as an exact finite linear certificate; this import has no physical Hilbert, probability, metric, or Born cost."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "hidden bit h",
+              "which q-fiber representative is enabled",
+              "which q-fiber representative yields each output class",
+              "future pullbacks of enabledness and q-output under n and exact preparations",
+              "E1/E2 fiber-failure pairs"
+            ],
+            "kind": "non-invertible q-fiber record projection/compression; not an invertible presentation map, not a limit or approximation; n is a separate intervention descending to identity on Q",
+            "preserves": [
+              "current demand d=r∘q",
+              "q(dom m)",
+              "set-valued q-output record R_q(s) for each quotient class",
+              "q and d under hidden-swap n"
+            ],
+            "source": "full four-state models X=Q×H with hidden h, hidden-dependent partial/total moves m_E0,m_E1,m_R0,m_R1, and declared intervention n",
+            "target": "Q current-record quotient with compressed one-step table C(m)"
+          },
+          "proof_debt": [
+            "No full four-history dynamical K with gauge/presentation-independent transport has been constructed.",
+            "No physical derivation of Phi_AB, Phi_BA, or Gamma from a conserved-source gravitational action and traced environment.",
+            "No radiative or self-gravitational O(G²) coefficient beyond the static Schwarzschild checkpoint.",
+            "No nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+            "No separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+            "The finite controlled-history dilation selected at TS-FRONTIER-003 has not yet been constructed.",
+            "No general proof that the quotient criterion extends to multivalued, measurable, stochastic, or CPTP moves.",
+            "No guarantee that descent for one move or a declared finite move family controls undeclared future observation pullbacks.",
+            "No proof that any listed repair is exhaustive among bounded presentations.",
+            "No exact host check was executed; all evidence here is direct finite set-level enumeration. Xi remains UNBOUND and Phi_1/Gamma_2 are not live-bound as a universal obstruction vector."
+          ],
+          "source_cards_used": [
+            "R: core demand, D1/future-observation closure notes",
+            "T:423-435: projection/limit/approximation/intervention/presentation distinctions",
+            "T:3659-3693: closure_exact excerpt",
+            "atlas/ANA-021-PROJ-OBS/Q-WITNESS,Q-SAT",
+            "atlas/ANA-300-TFQM/paper_math_spine.md:Phi1,Gamma2 snippets",
+            "prior_records:2,3,4"
+          ],
+          "step": "TS-FRONTIER-005",
+          "verdict": "advance",
+          "witness_or_certificate": "Enabledness rivals: m_E0 has dom {0,1,3}, m_E0(0)=1, m_E0(1)=0, m_E0(3)=0; m_E1 has dom {1,2,3}, m_E1(2)=1, m_E1(1)=0, m_E1(3)=0. Then C(m_E0)=C(m_E1)=({0,1}, R_q(0)={1}, R_q(1)={0}), but the fiber pair (0,2) has q=d equal while 0 is enabled and 2 disabled in E0, and the reverse in E1; enabledness-equivalence E1 fails. Result rivals: total m_R0 is 0→0, 2→1, 1→0, 3→0; total m_R1 is 0→1, 2→0, 1→0, 3→0. Then C(m_R0)=C(m_R1)=({0,1}, R_q(0)={0,1}, R_q(1)={0}), but q(m_R0(0))=0≠1=q(m_R0(2)), and m_R1 reverses these q-outputs; equal-output-class E2 fails. Exact preparation x=0 separates E0/E1 by enabledness and R0/R1 by q-output; x=2 reverses both. Hidden-swap n(q,h)=(q,1−h) satisfies q∘n=q and d∘n=d, so n descends to identity on Q, yet m_E0∘n and m_E1∘n swap the enabled q=0 representative and m_R0∘n/m_R1∘n swap the hidden output dependence. Dual certificate: in ℝ^X let V0=span{1,q} and ℓ=δ_0−δ_2. Then ℓ(V0)=0. For enabledness e_k=1_dom(m_Ek), ℓ(e_0)=1 and ℓ(e_1)=−1. For q-output r_k=q∘m_Rk, ℓ(r_0)=−1 and ℓ(r_1)=1. Therefore the current record span and C(m) cannot separate the rivals; adjoining such a declared future pullback strictly increases dimension from dim V0=2 toward dim ℝ^X=4, with at most 2 strict additions by the source finite-closure bound."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "a56ce4df3365db97247fc13a8b3042043231570b85723b50bd2151f05c63036e",
+        "reservation_sha256": "0c98738e61f54d2c7ffbe5d28bdf4b2b187ae137afc3c7edf6d466c226ff164b",
+        "response_sha256": "a9a7892d280d2adef0342eb55bd4d5c4b7aa62102c775c3b489228a439c0776a",
+        "round": "TR-005",
+        "scheduled_step": 5,
+        "settlement_sha256": "f29892add25aed94d38dad56474a33c19513d3ce22c71313ee7cb6843538a73f",
+        "status": "answered",
+        "step": 5,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 26512,
+        "cost_usd": "0.075870824",
+        "finish": "stop",
+        "generation_id": "gen-1798858672-75obcIfcy1MHHKEy467W",
+        "latency_s": 669.8070478029997,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "tencent/hy4",
+        "model_served": "tencent/hy4",
+        "prompt_tokens": 11468,
+        "provider": "openrouter",
+        "reasoning_tokens": 22479,
+        "record_parsed": true,
+        "round": "TR-005"
+      }
+    },
+    {
+      "dispatch": 6,
+      "scheduled_step": 6,
+      "model": "tencent/hy4.1-flash",
+      "budget_quote": {
+        "cost_usd": "0.249999745000",
+        "endpoint": "siliconflow/fp8",
+        "max_input_tokens": 60069,
+        "max_output_tokens": 874715,
+        "max_price": {
+          "completion": "0.281000000",
+          "prompt": "0.07000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "tencent/hy4.1-flash",
+          "tencent/hy4.1-flash-20261224"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "operad",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "Four-state hidden-bit controllers m_E0/m_E1 and m_R0/m_R1 with identical C(m), separated by ell=delta_0-delta_2; q'=(q,h) is a changed demand rather than an invertible re-presentation.",
+            "scope": "finite deterministic set-level families; does not by itself refute quantum-instrument or gravitational claims",
+            "trigger": "Treating current d, one-step C(m), a finite plateau, or q'=(q,h) as a future-faithful or free repair of the same quotient."
+          },
+          "anticipated_lifts": [
+            "ANTICIPATED A2: extend the congruence theorem to multivalued relations and output-conditioned restriction; proof debt is set-level output intersection versus existential quotient and composition closure.",
+            "ANTICIPATED C2: formulate CP-instrument covariance on a declared finite record algebra; pay Hilbert, trace-class, domain, positivity, and decoherence premises, avoiding any finite exact central conjugate commutator with a comparison unit.",
+            "ANTICIPATED D/E2: construct branch-dependent relational action/CTP transport with conserved-source weak-field benchmark and a declared O(G^2) self-coupling; proof debt is regulator, radiation, positivity after tracing, and nonlinear constraint closure.",
+            "ANTICIPATED B2: define obstruction-removal versus structure extension and explicit lift cost for ANA-301/Fisher-type repairs."
+          ],
+          "basin_break": {
+            "new": "Demand: find the unique coarsest future-faithful quotient under the full declared readout/partial-map family and certify rejected coarser quotients by finite linear duals. Representation: congruence lattice on equivalence relations plus annihilator functionals in R^X. Missing bridge: multivalued/quantum-instrument covariance and branch-dependent dynamical action/CTP transport.",
+            "old": "Demand: test whether the current demand d or coarse one-step record C(m) descends and is future-faithful. Representation: fixed q mod 2 quotient of four hidden-bit states with isolated partial-map tables. Missing bridge: a family-level quotient criterion and separating dual for declared future interventions.",
+            "reason": "The one-step coarse-record basin is refuted by same-record rivals; the family-level congruence join converts the obstruction into a coarsest lawful finite quotient while exposing exactly which remaining indistinctions are free under the declared family."
+          },
+          "bindings_missing": [
+            "Xi UNBOUND",
+            "full local Phi_1/Gamma_2 definitions not live-bound from extracted declarations; only REPORTED atlas snippets are available"
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Join theorem: equality is admissible; closure under transitive closure of union follows because along any finite chain x=x_0 E_1 x_1 ... E_k x_k=y each step preserves d/O, propagates enabledness both ways, and sends outputs to E_i-related points, hence endpoints satisfy all clauses. Thus the join of all admissible equivalences is admissible and contains every admissible one, so it is the unique coarsest quotient. Finite enumeration: d forbids cross q blocks; P_0/P_2 and m_E0 enabledness forbid 0~2; the pair 1~3 is allowed by every declared readout and move, giving E_*={0},{2},{1,3}. No host finite-check or Lean compilation was executed.",
+            "scope": "Finite deterministic set-level partial-map/readout families under explicitly declared interventions. It does not prove multivalued, stochastic, measurable, CP-instrument, CTP, gravitational, nonlinear-GR, or UV-completion results.",
+            "statement": "For any finite set X, demand d, readout family O, and deterministic partial-map family F, there is a unique coarsest future-faithful equivalence E_*, namely the join of all admissible congruences. In the TS-FRONTIER-005 hidden-bit family with n, m_E0, m_E1, m_R0, m_R1 and exact-preparation readouts P_0, P_2, the coarsest future-faithful quotient is E_*={0},{2},{1,3}, strictly finer than the current quotient q0={0,2},{1,3}; q0 is rejected by the exact dual witness delta_0-delta_2.",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "Strongest bounded same-record rival is the finite hidden-bit controller reproducing d and the coarse one-step table C(m) while depending locally on h. It is not an unrestricted oracle: resources are four states, exact preparations P_0/P_2, hidden-swap n(q,h)=(q,1-h), and the finite deterministic move tables m_E0,m_E1,m_R0,m_R1. The witness ell separates it from q0. If one instead sets q'=(q,h) without declaring the future family, that is a changed presentation/demand, not a free repair of q0.",
+          "discharged_lifts": [
+            "Family-level congruence join theorem for finite deterministic partial-map/readout families, with exact enabledness and output clauses.",
+            "Exact finite dual certificate delta_0-delta_2 rejecting q0={0,2},{1,3}.",
+            "Exact coarsest future-faithful quotient E_*={0},{2},{1,3} for the declared hidden-bit family."
+          ],
+          "domain_candidate": {
+            "owner": "A: records/operational sufficiency",
+            "result": "Unique coarsest future-faithful equivalence exists for finite deterministic partial-map/readout families; hidden-bit witness gives E_*={0},{2},{1,3}.",
+            "status": "PROVED"
+          },
+          "frontier": "A",
+          "lfir_signature": {
+            "required_bindings": [
+              "Xi UNBOUND",
+              "Phi_1/Gamma_2 full repo definitions",
+              "multivalued/CP-instrument covariance",
+              "branch-dependent transport",
+              "nonlinear CTP action and regulator"
+            ],
+            "shape": "finite set X; demand d; readout family O; deterministic partial-map family F; equivalence-lattice join; finite dual space R^X",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "If output equivalence is weakened to existential overlap or if unlabelled future readouts are admitted after the theorem, q0 can reappear as a same-record rival; the method then only certifies the smaller declared family.",
+            "input": "finite set X, demand d, declared readouts O, declared deterministic partial maps F, candidate quotient q",
+            "name": "congruence-lattice join plus dual annihilator certificate",
+            "output": "coarsest future-faithful equivalence E_*, induced quotient, and dual witnesses ell annihilating V_q but separating violated future pullbacks",
+            "preconditions": [
+              "finite set-level deterministic partial maps",
+              "readouts explicitly declared",
+              "descent clauses E1/E2 applied fiberwise",
+              "no quantum, metric, or Born import"
+            ]
+          },
+          "mode": "ASCEND",
+          "next_step": {
+            "chosen": "Define obstruction-removal versus structure extension and explicit lift cost, distinguishing q_*={0},{2},{1,3} from q'=(q,h), new readouts, CP instruments, and CTP dynamics.",
+            "context_cards": [
+              "R",
+              "T:423-435",
+              "T:3659-3693",
+              "prior_records:4,5,6"
+            ],
+            "demand": "Define obstruction-removal versus structure extension and explicit lift cost after the finite congruence ASCEND, keeping q_* refinement separate from new physical dynamics or changed empirical demand.",
+            "next_triplet": null,
+            "options": [
+              "Define obstruction-removal versus structure extension and explicit lift cost, distinguishing q_*={0},{2},{1,3} from q'=(q,h), new readouts, CP instruments, and CTP dynamics.",
+              "Extend the congruence theorem to finite multivalued transition relations and output-conditioned restrictions, testing whether strong fiber-set equality is necessary.",
+              "Construct finite CP-instrument same-current-record/different-future-record rivals and pay Hilbert, trace-class, domain, positivity, and decoherence costs."
+            ],
+            "reason": "The coarsest lawful finite quotient is now proved under declared resources, so the next bottleneck is accounting for what the refinement costs and what additional structure each further lift imports; this avoids treating a presentation repair as dynamics."
+          },
+          "obstruction_after": [
+            "A finite deterministic family-level sufficiency result is discharged: the unique coarsest future-faithful quotient exists and is E_*={0},{2},{1,3} for the declared hidden-bit family.",
+            "A remaining: undeclared future pullbacks can still refine E_*; exact preparations of states 1 and 3 would be detected by delta_1-delta_3 and force the discrete quotient.",
+            "B: obstruction-removal by refinement remains distinct from structure extension or free dynamics; no repair law is selected.",
+            "C: common current records and even the coarsest declared congruence do not select a Hamiltonian, mediator, observable algebra, or physical Hilbert representation.",
+            "D/E/F: conserved-source retarded/radiative response, branch-dependent transport, O(G^2) nonlinear back-reaction, and nonlinear constraint closure remain blocked.",
+            "M: route minimality is scoped to finite deterministic set-level families; Xi remains UNBOUND and Phi_1/Gamma_2 are not live-bound as a universal obstruction vector."
+          ],
+          "obstruction_before": [
+            "A: current demand d plus coarse one-step record C(m) is refuted as future-sufficient by exact enabledness and output rivals.",
+            "A/M: V0=span{1,q} has a false plateau under declared response pullbacks; delta_0-delta_2 separates same-record hidden-bit rivals.",
+            "B: q'=(q,h) or added future observations are admissible repairs but changed demands, not forced dynamics.",
+            "C/D/E/F: no quantum positivity, constraint algebra, conserved-source action, radiation, nonlinear O(G^2) back-reaction, regulator, or GR-vs-rival separation is established.",
+            "M: Phi_1 and Gamma_2 are REPORTED snippets only, Xi is UNBOUND, and no universal scalar obstruction is introduced."
+          ],
+          "parent_demand": "Construct, or prove impossible under stated premises, a presentation-independent dynamical comparison calculus recovering relational clocks/causal order/self-coupled gravitational response, quantum interference/probabilities and compositional noncommuting response, classical action plus quantum repair, compatible nonlinear quantum-relativistic predictions on the same relational histories, and the forced/free/empirical/incompatibility distinction.",
+          "premises": [
+            "Finite set-level models only: X={0,1,2,3}, x=q+2h, q(x)=q in {0,1}, with current demand d(0)=d(2)=A and d(1)=d(3)=B.",
+            "Declared family consists of deterministic partial maps and finite readouts; no quantum channel, Born rule, physical Hilbert space, background metric, clock, regulator, gravitational mediator, or continuum limit is imported.",
+            "A quotient equivalence E is future-faithful for a declared family F and readout family O iff d and every o in O are constant on E-classes, enabledness of every m in F is constant on E-classes, and whenever xEy with both in dom(m), m(x)Em(y).",
+            "This is partition refinement by a declared future-observation demand, not an invertible re-presentation, parameter limit, approximation, or intervention.",
+            "The finite vector-space duals are exact linear certificates over R^X; they carry no physical probability, metric, or Hilbert-space cost."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "the undeclared distinction between states 1 and 3 under the tested family",
+              "quantum positivity, mediator identity, gravitational back-reaction, regulator, and continuum UV data"
+            ],
+            "kind": "family-level partition refinement/congruence join; not an invertible re-presentation, limit, approximation, or physical dynamics",
+            "preserves": [
+              "d and all declared O records on E_* classes",
+              "descent of every declared move in F",
+              "exact fiber-difference certificates rejecting coarser quotients"
+            ],
+            "source": "q0 current-demand quotient of X={0,1,2,3} with compressed one-step record C(m) and hidden bit forgotten",
+            "target": "coarsest future-faithful congruence E_*={0},{2},{1,3} plus dual annihilator certificates in R^X"
+          },
+          "proof_debt": [
+            "No full four-history dynamical K with gauge/presentation-independent transport.",
+            "No physical derivation of Phi_AB, Phi_BA, or Gamma from a conserved-source gravitational action and traced environment.",
+            "No radiative or self-gravitational O(G^2) coefficient beyond the static Schwarzschild checkpoint.",
+            "No nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+            "No separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+            "The finite controlled-history Stinespring/Gram dilation selected at TS-FRONTIER-003 remains unconstructed.",
+            "No general proof that finite deterministic congruence descent extends to multivalued, measurable, stochastic, or CPTP moves.",
+            "No guarantee that E_* under the declared finite family controls undeclared future observations.",
+            "No proof that any listed repair is exhaustive among bounded presentations.",
+            "Xi remains UNBOUND; Phi_1 and Gamma_2 are not used as universal obstruction scalars."
+          ],
+          "source_cards_used": [
+            "R",
+            "T:423-435",
+            "T:3659-3693",
+            "prior_records:4,5"
+          ],
+          "step": "TS-FRONTIER-006",
+          "verdict": "advance",
+          "witness_or_certificate": "In R^X with vector order (0,1,2,3), V0=span{1=(1,1,1,1), q=(0,1,0,1)} and ell=delta_0-delta_2=(1,0,-1,0). ell annihilates V0 but ell(1_dom(m_E0))=ell(1,1,0,1)=1, ell(q o m_R0)=ell(0,0,1,0)=-1, ell(P_0)=1, ell(P_2)=-1. Hence q0 is not future-faithful. After refinement to E_*, quotient-constant functions have basis {P_0,P_2,(0,1,0,1)}, dimension 3; the remaining annihilator delta_1-delta_3 has zero pairing with every declared future pullback, so declaring exact preparations of states 1 and 3 would be a new demand forcing the discrete quotient."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "cbe04c39df513f5437068860c3e070d02e546f0f8d4033c59bdab66421a603a4",
+        "reservation_sha256": "ebb8db952c0514a6c11c7cb73fad7716ccfbf445ea05711a26dc3ad92b4243d0",
+        "response_sha256": "f78dfdd39ce47c0fc07e57f32c2c6fb50f4184bef2c4301556f404a444199bbd",
+        "round": "TR-006",
+        "scheduled_step": 6,
+        "settlement_sha256": "039694ac8e3b1b570f69ba9987189700d5e3b294ee87e5fe7edc674fa201b27f",
+        "status": "answered",
+        "step": 6,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 17540,
+        "cost_usd": "0.00590391",
+        "finish": "stop",
+        "generation_id": "gen-1798859342-ONQlWZygJ2MI6o48UJnh",
+        "latency_s": 212.89582773999973,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "tencent/hy4.1-flash",
+        "model_served": "tencent/hy4.1-flash",
+        "prompt_tokens": 13931,
+        "provider": "openrouter",
+        "reasoning_tokens": 14241,
+        "record_parsed": true,
+        "round": "TR-006"
+      }
+    },
+    {
+      "dispatch": 7,
+      "scheduled_step": 7,
+      "model": "qwen/qwen4-35b-a3b",
+      "budget_quote": {
+        "cost_usd": "0.249999888000",
+        "endpoint": "deepinfra/fp4",
+        "max_input_tokens": 65053,
+        "max_output_tokens": 857213,
+        "max_price": {
+          "completion": "0.288000000",
+          "prompt": "0.048000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "qwen/qwen4-35b-a3b",
+          "qwen/qwen4-35b-a3b-20261203"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "symbol_game",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "TS-FRONTIER-005 hidden-bit controller with ell=delta_0-delta_2: q'=(q,h) restores descent but strictly changes the demand; the ANA-301 Fisher lift discharges Omega only after importing hbar^2/(8m) and a new variation law, neither forced by the comparison records",
+            "scope": "all lifts classified by Theorems 1-3; the antibody fires whenever cost tuple has s>0 or e>0 but the label claims cost 0",
+            "trigger": "any proposal that calls an imported structure (e.g., q'=(q,h), a Fisher term with supplied coefficient, a hidden controller) a 'repair' or 'removal' of an obstruction within the original presentation"
+          },
+          "anticipated_lifts": [
+            "ANTICIPATED B2a: extend Theorems 1-3 to multivalued partial relations and output-conditioned restriction; expected failure point is the output clause (strong fiber-set equality vs existential witness) and possible loss of join-closure for refinements; proof debt explicitly un discharged.",
+            "ANTICIPATED B2b: price the CP-instrument/CPTP presentation: declare Hilbert space, trace-class, domain, positivity and decoherence premises as s and e imports, then restate Ad as instrument-covariance equivalences; no finite exact central conjugate commutator with a comparison unit to be used.",
+            "ANTICIPATED B2c: apply the cost accounting to the D/E CTP construction: classify the weak-field conserved-source benchmark as forced by the declared demand and any O(G^2) self-coupling term as structure extension requiring explicit coefficient binding.",
+            "ANTICIPATED B2d: attempt a selection theorem: does any declared comparison/composition law select the Fisher normalization (hbar^2/8m) among admissible repairs, or must it remain empirical input? Currently unselected (CAW-11/12)."
+          ],
+          "basin_break": null,
+          "bindings_missing": [
+            "ANA-301 Fisher-normalization selection law: UNBOUND (coefficient supplied per CAW-11)",
+            "conserved-source CTP action binding for the D/E frontier: UNBOUND",
+            "Phi_1/Gamma_2: REPORTED atlas snippets only, not live-bound as a universal obstruction vector",
+            "Xi: UNBOUND"
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Theorem 1: discrete equivalence satisfies all clauses trivially; intersection of equivalences is an equivalence, constancy and enabledness clauses pass to refinements, and the output clause passes because x (intersection) y implies m(x) E_i m(y) for every member, hence for the intersection; join admissibility is the TS-FRONTIER-006 chain-propagation argument, which applies verbatim since all clauses are pairwise. Theorem 2: refinements of a fixed equivalence q0 are closed under intersection (equivalences) and under join, because the transitive closure of a subset of a transitive relation stays inside it; nonemptiness comes from the discrete equivalence; hence R(q0) exists, is admissible, refines q0, and is coarsest among such; R(q0) is admissible so R(q0) <= E_*, with equality when q0 coarsens E_* since E_* itself is then an admissible refinement of q0. Theorem 3: every admissibility clause for P' is an admissibility clause for P plus extra clauses, so Ad(P') subset Ad(P); the join of a subset is coarser or equal, giving E_*(P') <= E_*(P). Example enumeration: X={0,1,2,3}, d(0)=d(2)=A, d(1)=d(3)=B, O={P_0,P_2}, F={m_E0: dom{0,1,3}, 0->1,1->0,3->0; m_E1: dom{1,2,3}, 2->1,1->0,3->0; m_R0: 0->0,2->1,1->0,3->0; m_R1: 0->1,2->0,1->0,3->0; n: 0<->2, 1<->3}. Readout P_0 forces 0 separated; enabledness of m_E0 forces 0,2 separated; merging 1 with 2 or 2 with 3 forces, via m_E1 outputs m(2)=1, m(1)=0 or m(2)=1, m(3)=0, a merge with 0, contradicting P_0 unless discrete. Exact enumeration of all 15 equivalences: Ad = {E_*={0},{2},{1,3}, discrete}, a two-element lattice; q0={0,2},{1,3} is inadmissible (P_0 not constant), R(q0)=E_* at cost (0,0,0,0,-1). No computation was run; this is hand exact enumeration.",
+            "scope": "PROVED for Theorems 1-3 and the corollary under the finite deterministic set-level premises above only. Not a quantum-instrument, multivalued-relation, measurable, stochastic, CPTP, gravitational, nonlinear-GR, or UV-completion result. The ANA-301 instantiation is an application of the classification with REPORTED/ASSUMED premises and claims no new quantum-mechanical result.",
+            "statement": "DEFINITIONS. (1) Lift cost: for a lift from presentation P to P', c(L)=(r,f,s,e,pi) where r = number of newly declared readouts, f = number of newly declared moves/interventions, s = number of auxiliary sets/structures imported with their declaring axioms, e = number of new empirical constants, pi = change in proof obligations; composition of lifts has cost bounded by the union of declared resources (subadditive). Classification: obstruction-removal lift = refinement of the equivalence with (d,O,F) fixed, cost (0,0,0,0,nonpositive pi); empirical input = extending (d,O,F) (r>0 or f>0); structure extension = importing auxiliary structure or constants (s>0 or e>0); invertible re-presentation = relabelling, cost 0; projection coarsens, and limit/approximation are not presentation maps. THEOREM 1 (admissibility is a complete lattice). For any P, the set Ad(P) of admissible equivalences is nonempty (the discrete equivalence is always admissible), closed under arbitrary intersections, and closed under joins; hence Ad(P) is a complete lattice with a unique coarsest element E_*(P), and every admissible E satisfies E <= E_*. THEOREM 2 (canonical obstruction-removal). For any equivalence q0, the set of admissible equivalences refining q0 is nonempty and closed under intersection and join; its join R(q0) is the unique coarsest admissible lift that removes q0's obstruction, R(q0) <= E_*(P), with equality whenever q0 coarsens E_*. Any strict refinement of R(q0) is an underdetermined free choice: no clause of P selects it. THEOREM 3 (structure-extension monotonicity). If P' extends P (more readouts, moves, or a finer demand), then Ad(P') subset Ad(P), hence E_*(P') <= E_*(P): a strict refinement of the lawful quotient can only be produced by newly declared resources. Invertible relabelling transports E_* exactly and discharges or creates no obligation; projection can only coarsen or preserve E_*; limit and approximation are not presentation maps and cannot discharge a quotient obstruction. COROLLARY (forced/free/empirical split at set level). forced structure = E_* (join-forced, unique); free dynamics = any admissible E with discrete <= E <= E_*, unselected by P; empirical input = extension of (d,O,F), the unique way to move E_*; genuine incompatibility is NOT a finite-deterministic-level phenomenon: the discrete equivalence is always admissible, so any claimed incompatibility must arise only after importing the conflicting structures and must then be proved, not assumed. ANA-301 INSTANTIATION (premises REPORTED/ASSUMED from card A, not independently reproduced): the direct-branch defect Omega with O2 = Delta^2 V/(40m) t^2 is an obstruction; obstruction-removal = restricting to D^3 V = 0 (exactness) with hypothesis cost, excluding the Gaussian ensemble (CAW-02) and meeting CAW-03's zero-harmonic L^2 obstruction; structure extension = Fisher repair with coefficient hbar^2/(8m) SUPPLIED (CAW-11), adding a variation law and importing normalization e>0. The comparison demand alone forces neither lift; selection among repairs is currently empirical input, with uniqueness open (CAW-12).",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "Internal consistency checks performed against the construction: (a) Ad(P) was tested for closure under meet and found closed (intersection argument above), so no meet-counterexample exists at deterministic level; the earlier suspicion of meet-failure is REFUTED by the two-line proof, recorded here so it is not re-derived. (b) The claim 'incompatibility is undetectable at finite deterministic level' was tested by attempting to build an inadmissible presentation; none exists because the discrete equivalence is always admissible; any counterexample must import structure first. (c) Boundary case: q0 already admissible gives R(q0)=q0, cost 0; q0 incomparable to E_* still has R(q0) well-defined (refinements of q0 form a sublattice), so the canonical lift exists even when q0 neither coarsens nor refines E_*. (d) ANA-301 test: the removal lift by restriction excludes the Gaussian (CAW-02, REPORTED), so it cannot be both exact and empirically general; the extension lift requires the supplied coefficient, so it is not forced. Neither escape is closed by the present calculus.",
+          "discharged_lifts": [
+            "Ad(P) is a complete lattice with unique coarsest element E_*(P) (Theorem 1, PROVED under finite deterministic premises).",
+            "Canonical minimal obstruction-removal lift R(q0) exists for every q0, is unique and coarsest, coincides with E_* when q0 coarsens E_*, and exists even for incomparable q0 (Theorem 2, PROVED).",
+            "Structure-extension monotonicity: extending (d,O,F) can only refine E_*; invertible re-presentation is cost-free and record-preserving; projection/limit/approximation classification made explicit and non-identity with obstruction-removal (Theorem 3, PROVED).",
+            "Explicit subadditive lift-cost tuple c(L)=(r,f,s,e,pi) with computed costs for the five example lifts on the step-006 family; exact hand enumeration Ad={E_*, discrete}, R(q0)=E_*.",
+            "Set-level no-go for incompatibility: the discrete equivalence is always admissible, so incompatibility is not definable at finite deterministic level without structure import (scoped corollary, PROVED)."
+          ],
+          "domain_candidate": {
+            "owner": "B frontier (rigidity and admissible repairs), with dependency on A frontier quotient theory and future D/E action binding",
+            "result": "Canonical obstruction-removal lattice and lift-cost taxonomy separating forced refinement from structure extension and empirical input",
+            "status": "PROVED at finite deterministic scope; multivalued/quantum/dynamical extensions unresolved"
+          },
+          "frontier": "B",
+          "lfir_signature": {
+            "required_bindings": [
+              "ANA-301 Fisher normalization selection law",
+              "conserved-source CTP action and O(G^2) coefficient",
+              "Phi_1/Gamma_2 live definitions",
+              "Xi"
+            ],
+            "shape": "obstruction_removal_lift(P,q0) -> R(q0) : Ad lattice join ; lift_cost(P,P') -> (r,f,s,e,pi) ; structure_extension_monotonicity : P' extends P => E_*(P') refines E_*(P)",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "multivalued output-conditioned moves are the expected failure point: the output clause may not be join-closed for refinements, and R(q0) may fail to be least; untested",
+            "input": "declared presentations P, P' over finite X and a quotient q0",
+            "name": "lift-cost accounting with canonical refinement lift",
+            "output": "cost tuple c(L)=(r,f,s,e,pi), classification into obstruction-removal / empirical input / structure extension / re-presentation / excluded (limit, approximation, projection-mislabel), and the unique canonical lift R(q0)",
+            "preconditions": [
+              "finite X",
+              "deterministic partial moves",
+              "explicitly declared readouts and interventions",
+              "no undeclared oracle or hidden structure"
+            ]
+          },
+          "mode": "CONSTRUCT",
+          "next_step": {
+            "chosen": "Multivalued attack",
+            "context_cards": [
+              "R",
+              "A",
+              "prior_records:4,5,6"
+            ],
+            "demand": "ATTACK Theorems 1-3 at their declared boundary: move from deterministic partial maps to multivalued partial relations with output-conditioned restriction, and test (a) whether Ad remains closed under intersection and join, (b) whether R(q0) still exists and is least, (c) whether the cost tuple survives the added nondeterminism without hidden imports.",
+            "next_triplet": null,
+            "options": [
+              "Multivalued attack: build finite relation-valued moves where constancy clauses hold but the output clause fails for joins, producing an explicit non-lattice witness or a repaired strong-equality criterion.",
+              "Cost additivity attack: construct two composable lifts whose combined declared resource union hides a third import, testing subadditivity and accounting completeness.",
+              "Quantum pricing attack: declare a two-outcome CP instrument on a finite record algebra, enumerate its structure imports s and e, and compare with the deterministic taxonomy to expose unpriced items."
+            ],
+            "reason": "The lattice theorems are the load-bearing structure for every later frontier; nondeterministic and intervention-conditioned output records are exactly what the summit's four-history recombinations require, and the output clause is the first clause expected to break join-closure. Destroying or repairing it here is cheaper than at the quantum or gravitational stage."
+          },
+          "obstruction_after": [
+            "B: obstruction-removal is now exactly the canonical lift R(q0), unique, join-forced, cost (0,0,0,0,-1)-type; every strict refinement beyond it is free and unselected; every move of E_* requires declared resources (Theorem 3). This is a proved forced/free/empirical separation at finite deterministic level.",
+            "B: genuine incompatibility is proved undetectable without structure import; incompatibility claims are reclassified as post-import proof obligations, closing the item-5 category only under declared finite resources.",
+            "B: ANA-301 repairs classified: restriction-lift = obstruction-removal with hypothesis cost; Fisher-lift = structure extension with e>0 (coefficient ASSUMED) and open uniqueness (CAW-12); selection between them is currently empirical input, not forced dynamics.",
+            "Remaining unchanged: D/E/F still blocked (no four-history K with transport, no conserved-source O(G^2) self-coupling beyond static checkpoint, no nonlinear constraint/regulator theorem); A's open debts from TS-FRONTIER-006 carried; Xi UNBOUND; Phi_1/Gamma_2 not live-bound."
+          ],
+          "obstruction_before": [
+            "B frontier had no criterion separating a forced refinement of the lawful quotient (obstruction-removal) from structure extension or free dynamics; candidate repairs (hidden-bit quotient, Fisher term) were being conflated with discharging obstructions.",
+            "No price was attached to lifting a rejected quotient; each import (readout, move, auxiliary structure, empirical constant) was undeclared and unaccounted.",
+            "ANA-301-side repairs were not classified against the quotient-obstruction analysis; the Fisher coefficient's supplied status and the restriction lift's exclusion of the Gaussian were not connected to the lift taxonomy."
+          ],
+          "parent_demand": "Construct, or prove impossible under stated premises, a presentation-independent dynamical comparison calculus recovering relational clocks/causal order/self-coupled gravitational response, quantum interference/probabilities/compositional noncommuting response, classical action plus quantum repair, compatible nonlinear quantum-relativistic predictions on the same relational histories, and the forced/free/empirical/incompatibility distinction.",
+          "premises": [
+            "Declared presentation P=(X,d,O,F): X a finite set; d:X->D a demand; O a finite family of readouts o:X->Y_o; F a finite family of deterministic partial maps X>X including declared interventions. No Hilbert space, Born rule, metric, clock, regulator, topology, or measure is imported.",
+            "An equivalence E on X is admissible for P iff (i) d and every o in O are constant on E-classes; (ii) for every m in F, enabledness of m is constant on E-classes; (iii) whenever xEy with x,y in dom(m), m(x)Em(y). This is the TS-FRONTIER-006 future-faithfulness clause set, verbatim.",
+            "Order on equivalences: E1 <= E2 iff E1 refines E2 (E1-class subsets contained in E2-classes); join is transitive closure of union, meet is intersection of relations.",
+            "A lift is a change of declared presentation or of the quotient, not a parameter limit, approximation, or unbounded oracle; the five-operation distinction (projection/limit/approximation/intervention/change of presentation) is imported from source card T lines 423-435 as a classification, not proved here.",
+            "All enumeration and duality statements are exact finite set-level reasoning; no host finite-check, Python/SymPy, or Lean execution was performed. check=null."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "any distinction not forced by the declared family (in the example, states 1 and 3)",
+              "undeclared future observations, which can only refine further",
+              "all imported structure cost, which is accounted by c(L), not hidden in the map"
+            ],
+            "kind": "family-level congruence refinement; for re-presentation it is an invertible relabelling; obstruction-removal never changes (d,O,F), and structure extension changes it by declared resources only; not a limit, approximation, or intervention on states",
+            "preserves": [
+              "d and every declared readout on classes",
+              "enabledness and output descent for every declared move",
+              "the lattice structure of Ad(P) under refinement of the presentation",
+              "E_* exactly under invertible relabelling"
+            ],
+            "source": "declared presentation P=(X,d,O,F) with equivalence q0 on X and full fiber data",
+            "target": "canonical quotient X/R(q0) (or E_*(P) when q0 coarsens E_*), with rejected coarsenings certified by finite dual functionals"
+          },
+          "proof_debt": [
+            "Carried: no full four-history dynamical kernel K with gauge/presentation-independent transport.",
+            "Carried: no physical derivation of Phi_AB, Phi_BA, or Gamma from a conserved-source gravitational action and traced environment.",
+            "Carried: no radiative or self-gravitational O(G^2) coefficient beyond the static Schwarzschild checkpoint.",
+            "Carried: no nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+            "Carried: no separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+            "Carried: the finite controlled-history Stinespring/Gram dilation selected at TS-FRONTIER-003 remains unconstructed.",
+            "Carried: no general proof that finite deterministic congruence descent extends to multivalued, measurable, stochastic, or CPTP moves.",
+            "NEW: cost tuple c(L) is a definition, not a theorem; completeness of the accounting (every import captured, no hidden import) is unproved.",
+            "NEW: Theorems 1-3 do not cover multivalued or relation-valued moves; R(q0) existence may fail there and is untested.",
+            "NEW: the incompatibility no-go is scoped to finite deterministic presentations; it says nothing about physical incompatibility, which remains to be proved after structure import.",
+            "NEW: ANA-301 instantiation relies on REPORTED (CAW-02/03/11/12) and ASSUMED (Fisher coefficient) premises not independently reproduced; no novelty claimed."
+          ],
+          "source_cards_used": [
+            "R",
+            "A",
+            "prior_records:4,5,6"
+          ],
+          "step": "TS-FRONTIER-007",
+          "verdict": "advance",
+          "witness_or_certificate": "Forced/free/empirical witnesses in the enumerated example: (L1) q0 -> E_* is obstruction-removal at cost (0,0,0,0,-1): unique coarsest lawful lift, forced by the join, no new resource. (L2) E_* -> discrete via declaring readout P_1 is empirical input at cost (1,0,0,0,0): only way to split {1,3}; P does not force the declaration. (L3) q0 -> q'=(q,h) is structure extension importing H={0,1} with a declared physical-distinguishability axiom, cost (0,0,1,0,0): it restores descent but is a changed demand, not a free repair (TS-FRONTIER-005 scope error reconfirmed). (L4) relabelling X->X' is re-presentation at cost (0,0,0,0,0), transporting E_* exactly. (L5) any 'turn gravity off vs forget observables' move is not a presentation map (card T) and is excluded. Dual certificates remain available for rejected coarsenings: ell=delta_0-delta_2 annihilates q0-constant functions but pairs +1 with P_0 and -1 with P_2."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "464abb683882ff2760ccec263fef33ea686c96c8b19b4d278672ff030ad63c07",
+        "reservation_sha256": "6974f9e1b968a5f239af3812c7368f606330956d9b6a0b3a804af06a088b2edc",
+        "response_sha256": "6f59df0ee8341b35b4a894028e649c94f5333a85b537d4c56a52af59098c6e46",
+        "round": "TR-007",
+        "scheduled_step": 7,
+        "settlement_sha256": "6ce5640f7775eba029788a1320501b4a7a896a7bb37000a2a91f9355dac22d9a",
+        "status": "answered",
+        "step": 7,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 16472,
+        "cost_usd": "0.005556432",
+        "finish": "stop",
+        "generation_id": "gen-1798859555-f6WhZoSZy7bKR0PLoHP9",
+        "latency_s": 89.7808026939997,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "qwen/qwen4-35b-a3b",
+        "model_served": "qwen/qwen4-35b-a3b",
+        "prompt_tokens": 16927,
+        "provider": "openrouter",
+        "reasoning_tokens": 11436,
+        "record_parsed": true,
+        "round": "TR-007"
+      }
+    },
+    {
+      "dispatch": 8,
+      "scheduled_step": 8,
+      "model": "upstage/solar-mini-4-5",
+      "budget_quote": {
+        "cost_usd": "0.017593680000",
+        "endpoint": "upstage/zdr",
+        "max_input_tokens": 62168,
+        "max_output_tokens": 131072,
+        "max_price": {
+          "completion": "0.12000000",
+          "prompt": "0.03000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "upstage/solar-mini-4-5",
+          "upstage/solar-mini-4-5-20261125"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "cross_examination",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "W1: X=N, d constant, O=F=empty; E_n admissible, E_* indiscrete, no finite E_n=E_*. W2: ell13 in V0^perp is nonzero but annihilates the declared pullbacks per REPORTED enumeration, so nonzero is not empirical.",
+            "scope": "infinite deterministic set-level coarsening and the finite four-state hidden-bit enumeration; not quantum, gravitational, or UV-complete",
+            "trigger": "assuming a scalar obstruction or finite stabilization from finite examples"
+          },
+          "anticipated_lifts": [
+            "ANTICIPATED A2: extend Ad(P) to multivalued partial relations with output-conditioned restriction; expected trouble is join-closure or strong fiber-set equality versus existential witnesses.",
+            "ANTICIPATED M2: bind Phi_1/Gamma_2/Xi from source and compute their exact action on V0^perp; until then they remain UNBOUND.",
+            "ANTICIPATED B2: test cost-tuple completeness and subadditivity for infinite or unbounded declared resources.",
+            "ANTICIPATED C2: price CP-instrument covariance with explicit Hilbert, trace-class, domain, positivity, and decoherence imports."
+          ],
+          "basin_break": {
+            "new": "arbitrary-set deterministic congruence basin plus active/latent obstruction-vector and functional-binding basin",
+            "old": "finite deterministic set-level congruence basin with finite enumeration",
+            "reason": "The attack did not refute the complete lattice; it weakened finiteness and exposed an infinite non-stabilizing chain and a latent-direction subtlety, so the basin is refined rather than closed."
+          },
+          "bindings_missing": [
+            "Phi_1, Gamma_2, Xi: no live definitions in the supplied extracts; manifest says UNBOUND unless bound from source.",
+            "Lift-cost tuple completeness: every hidden import captured is unproved.",
+            "Multivalued/measurable/stochastic/CPTP extension of the congruence calculus.",
+            "No full four-history K with gauge/presentation-independent transport."
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Join proof: if xJy via finite chain x=x0 R1 x1 ... Rk xk=y with Rj in union E_i, then d/O constancy follows by induction; if x in dom(m), all x_j are in dom(m) by enabledness constancy; outputs m(x_j) E_i m(x_{j+1}) follow from the output clause, and transitivity gives m(x) J m(y). Meets pass clausewise. Discrete is admissible; empty join is discrete; empty meet is E_*. W1: X=N, d constant, O=F=empty, E_n has classes {0,...,n},{n+1},{n+2},...; each E_n is admissible; join is the one-class relation; no finite E_n is indiscrete. W2: X={0,1,2,3}, d(0)=d(2)=A, d(1)=d(3)=B, q0 classes {0,2},{1,3}; V0 has basis {1,q} with q=(0,1,0,1); V0^perp has basis ell02=(1,0,-1,0) and ell13=(0,1,0,-1); ell02 pairs nontrivially with P0/P2, while ell13 annihilates the declared pullbacks in the REPORTED enumeration. Phi_1/Gamma_2/Xi are not live-bound.",
+            "scope": "PROVED for arbitrary-set deterministic partial-map/readout families under the explicit admissibility clauses; the infinite-chain and lattice arguments are mathematical sketches, not mechanized. The four-state latent ell13 claim is inherited REPORTED from prior exact enumeration. The functional audit is UNRESOLVED/UNBOUND because Phi_1/Gamma_2/Xi are not live-bound. Not a quantum, multivalued, stochastic, gravitational, or UV-completion result.",
+            "statement": "For any P=(X,d,O,F) with arbitrary X and deterministic partial maps F, Ad(P) is a complete lattice; its coarsest element E_* is the join of all admissible equivalences and is itself admissible. The finiteness hypothesis in the prior records is stronger than needed. Finite stabilization is not forced: X=N with d constant, O=F=empty, and E_n merging {0,...,n} gives admissible E_n whose join is indiscrete but no finite E_n equals it. In the four-state model q0={0,2},{1,3}, V0^perp=span{ell02,ell13}; ell02 is active because it pairs with P0/P2, while ell13 is latent under the REPORTED enumeration. Phi_1/Gamma_2/Xi remain UNBOUND; no universal scalar obstruction is established.",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "Attempt to refute Ad(P) completeness by an infinite family failed: the finite-chain join proof closes even for arbitrary X and arbitrary families. Countermodel to finite stabilization: W1. Countermodel to scalar obstruction: W2; ell13 is nonzero but has zero evaluation on declared pullbacks, so nonzero V0^perp does not imply empirical obstruction. Any scalar Phi must either be evaluation-dependent or miss the active direction. No multivalued or quantum counterexample is attempted here.",
+          "discharged_lifts": [
+            "Weakened the finiteness hypothesis of the complete-lattice theorem to arbitrary X for deterministic partial maps, with a proof argument (not mechanized).",
+            "Refuted the stronger claim that an infinite admissible coarsening family must stabilize finitely: W1.",
+            "Separated active from latent obstruction: a nonzero V0^perp direction is not empirical without evaluation on declared pullbacks."
+          ],
+          "domain_candidate": {
+            "owner": "TS-FRONTIER-006/007 finite deterministic congruence calculus",
+            "result": "Ad(P) is a complete lattice for arbitrary X with deterministic partial maps; E_* is the join of all admissible equivalences; W1 shows no finite stabilization in general.",
+            "status": "PROVED (mathematical argument; no host or Lean check)"
+          },
+          "frontier": "B",
+          "lfir_signature": {
+            "required_bindings": [
+              "Phi_1",
+              "Gamma_2",
+              "Xi",
+              "cost completeness",
+              "multivalued/output-conditioned extension"
+            ],
+            "shape": "equivalence lattice on X; Ad(P) complete lattice; obstruction vector = evaluation of declared pullbacks restricted to V0^perp; active versus latent; cost tuple c(L) is not a universal scalar",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "If pullbacks are multivalued/nonlinear or the evaluation map is unspecified, a nonzero V0^perp direction may be latent or active undetermined; unbound Phi_1/Gamma_2/Xi prevent computation.",
+            "input": "P, q0, V0^perp, and explicitly listed declared d/O/m pullbacks",
+            "name": "active/latent obstruction-vector audit via evaluation on declared pullbacks",
+            "output": "active obstruction subspace, latent kernel, and dual certificates rejecting coarser quotients",
+            "preconditions": [
+              "finite-dimensional R^X or exact linear duals",
+              "declared pullbacks explicitly listed",
+              "no nonlinear scalar summary used as a substitute"
+            ]
+          },
+          "mode": "ATTACK",
+          "next_step": {
+            "chosen": "Multivalued/output-clause extension, because the four-history summit test uses recombination records and relation-valued moves; functional binding is a prerequisite but less structurally loaded.",
+            "context_cards": [
+              "R",
+              "A",
+              "prior_records:5,6,7"
+            ],
+            "demand": "ASCEND to the multivalued/output-clause extension and functional binding: decide whether Ad(P) remains a complete lattice for relation-valued moves with output-conditioned restriction, and bind Phi_1/Gamma_2/Xi to compute active/latent evaluations.",
+            "next_triplet": null,
+            "options": [
+              "Bind Phi_1/Gamma_2/Xi from T/A source; compute exact action on V0^perp; mark UNBOUND if absent.",
+              "Extend Ad(P) to multivalued partial relations with output-conditioned restriction; seek a join-closure counterexample or a repaired strong-equality criterion.",
+              "Test infinite-family cost-completeness and subadditivity with unbounded declared resources and hidden imports."
+            ],
+            "reason": "The attack fixed the deterministic arbitrary-set lattice but left the output clause as the first expected break for nondeterminism; this is cheaper than re-entering D/E/F."
+          },
+          "obstruction_after": [
+            "The complete lattice extends to arbitrary X for deterministic partial maps; finiteness was overstrong.",
+            "The active obstruction for q0 is span{ell02}; ell13 is latent under the declared family.",
+            "No universal scalar obstruction and no live functional values are established.",
+            "Infinite families can lack finite stabilization even when the join is admissible."
+          ],
+          "obstruction_before": [
+            "q0 is rejected by ell02 against P0/P2.",
+            "Finite stabilization is not guaranteed; W1 shows an infinite admissible chain with no finite stage equal to E_*.",
+            "Phi_1/Gamma_2/Xi are unbound, so a proposed scalar obstruction cannot be computed or interpreted."
+          ],
+          "parent_demand": "Construct, or prove impossible under precisely stated premises, a presentation-independent dynamical comparison calculus recovering relational clocks/causal order/self-coupled gravity, quantum interference/probabilities/noncommuting response, classical action plus quantum repair, compatible nonlinear quantum-relativistic predictions on the same relational histories, and the forced/free/empirical/incompatibility distinction; the four-history summit test remains the live frontier.",
+          "premises": [
+            "X is an arbitrary set, possibly infinite; d:X->D and O are arbitrary readouts; F is an arbitrary family of deterministic partial maps.",
+            "An equivalence E is admissible iff d and every o in O are constant on E-classes; for every m in F, dom(m) is constant on E-classes; and if xEy with x,y in dom(m), then m(x) E m(y).",
+            "Join is the transitive closure of the union of equivalences, so xJy is witnessed by a finite chain.",
+            "The functional audit uses the four-state REPORTED enumeration from prior records; it was not independently recomputed here.",
+            "No topology, measure, Hilbert space, metric, clock, regulator, background spacetime, or quantum/gravitational structure is imported for the lattice claim."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "finiteness of X or F",
+              "any scalar summary of a subspace of obstructions",
+              "live Phi_1/Gamma_2/Xi definitions",
+              "multivalued, quantum, stochastic, gravitational, and continuum structure"
+            ],
+            "kind": "proof-scope extension and obstruction-vector audit; not an invertible re-presentation, parameter limit, approximation, or physical dynamics",
+            "preserves": [
+              "admissibility clauses",
+              "the join-complete lattice structure for deterministic partial maps",
+              "finite four-state dual certificates",
+              "the distinction between active and latent obstruction directions"
+            ],
+            "source": "finite deterministic set-level Ad(P), scalar functional suggestions, and the four-state REPORTED enumeration",
+            "target": "arbitrary-set deterministic Ad(P) plus an active/latent obstruction-vector audit with evaluation on declared pullbacks"
+          },
+          "proof_debt": [
+            "Carried: no full four-history dynamical K with gauge/presentation-independent transport.",
+            "Carried: no physical derivation of Phi_AB, Phi_BA, or Gamma from a conserved-source gravitational action and traced environment.",
+            "Carried: no radiative or self-gravitational O(G^2) coefficient beyond the static Schwarzschild checkpoint.",
+            "Carried: no nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+            "Carried: no separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+            "Carried: the finite controlled-history Stinespring/Gram dilation selected earlier remains unconstructed.",
+            "Carried: no general proof that deterministic congruence descent extends to multivalued, measurable, stochastic, or CPTP moves.",
+            "Carried: no guarantee that E_* under a declared family controls undeclared future observations.",
+            "Carried: no proof that any repair is exhaustive among bounded presentations.",
+            "NEW: the complete-lattice extension is a mathematical argument, not a host-checked or Lean-checked theorem.",
+            "NEW: the cost tuple c(L) is a definition, not a theorem; completeness and subadditivity under infinite families are unproved.",
+            "NEW: the four-state ell13 latent claim is inherited REPORTED, not independently recomputed.",
+            "NEW: Phi_1/Gamma_2/Xi remain UNBOUND; no obstruction vector can be computed from them in this run."
+          ],
+          "source_cards_used": [
+            "R",
+            "A",
+            "prior_records:5,6,7"
+          ],
+          "step": "TS-FRONTIER-008",
+          "verdict": "advance",
+          "witness_or_certificate": "W1 is an infinite coarsening family with no finite stabilization. W2 is a finite obstruction-vector certificate: q0 is rejected by ell02, while ell13 is nonzero in V0^perp but latent under the declared pullbacks. The join-closure argument above is the proof certificate for the complete-lattice extension."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "fce0a61a906118a3a35871aa98b8011952a0c091b109e4e29dfa14337d5b401b",
+        "reservation_sha256": "86677b137f4e1a8f04353a030b46227e2d62af8636bc972303c4847b94c5e5b5",
+        "response_sha256": "397a5ac27d8f77eb3167cf332e1c2f8f8815a14b427baac3b582d88970d202f1",
+        "round": "TR-008",
+        "scheduled_step": 8,
+        "settlement_sha256": "8e682046f7924b2728539f57d8ea598bb0997a25475176945dbdd34cfb9f4fb7",
+        "status": "answered",
+        "step": 8,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 18103,
+        "cost_usd": "0.00264276",
+        "finish": "stop",
+        "generation_id": "gen-1798859690-pRiOwqEDi5ba9whHi9Is",
+        "latency_s": 103.18724952399998,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "upstage/solar-mini-4-5",
+        "model_served": "upstage/solar-mini-4-5",
+        "prompt_tokens": 15680,
+        "provider": "openrouter",
+        "reasoning_tokens": 15531,
+        "record_parsed": true,
+        "round": "TR-008"
+      }
+    },
+    {
+      "dispatch": 9,
+      "scheduled_step": 9,
+      "model": "tencent/hy4.1-flash",
+      "budget_quote": {
+        "cost_usd": "0.249999889000",
+        "endpoint": "siliconflow/fp8",
+        "max_input_tokens": 63989,
+        "max_output_tokens": 873739,
+        "max_price": {
+          "completion": "0.281000000",
+          "prompt": "0.07000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "tencent/hy4.1-flash",
+          "tencent/hy4.1-flash-20261224"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "operad",
+        "campaign_record": null,
+        "parse_diagnostic": "campaign record rejected",
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "becd885495a6f174b013e3afe877ec2cbb7533e422b5dfa814777be3ce07f424",
+        "reservation_sha256": "0890adfc7a98a412e2fefd900222f8916c1a4018e8439f7ee572558c56631107",
+        "response_sha256": "f6e20b9a9e770463416e71ae2c61a321d7d4036dd4a5b7ee947175c35bc14827",
+        "round": "TR-009",
+        "scheduled_step": 9,
+        "settlement_sha256": "5ae0d60a0207a24888b50e0fd05c76f2962aeaa41ff08200ec13352fe1c2ebda",
+        "status": "malformed",
+        "step": 9,
+        "verification": null
+      },
+      "usage": {
+        "completion_tokens": 12149,
+        "cost_usd": "0.004521199",
+        "finish": "stop",
+        "generation_id": "gen-1798859793-bR0GocFVBbZE8VlEalGp",
+        "latency_s": 143.54349525999987,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "tencent/hy4.1-flash",
+        "model_served": "tencent/hy4.1-flash",
+        "prompt_tokens": 15819,
+        "provider": "openrouter",
+        "reasoning_tokens": 11271,
+        "record_parsed": false,
+        "round": "TR-009"
+      }
+    },
+    {
+      "dispatch": 10,
+      "scheduled_step": 10,
+      "model": "tencent/hy4",
+      "budget_quote": {
+        "cost_usd": "0.249999886000",
+        "endpoint": "deepinfra/fp8",
+        "max_input_tokens": 52299,
+        "max_output_tokens": 82520,
+        "max_price": {
+          "completion": "2.501000000",
+          "prompt": "0.834000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "tencent/hy4",
+          "tencent/hy4-20261104"
+        ]
+      },
+      "receipt": {
+        "authority_effect": "None",
+        "basin": "symbol_game",
+        "campaign_record": {
+          "antibody_candidate": {
+            "candidate": true,
+            "counterexample": "G_loc retains δs=Φ_s; G_hist removes the exact χ_h=abΦ_s part. For A-B=2π, the square holonomy is 0 modulo 2π but the fundamental triangle C1 has holonomy π, so square-only or literal-equality tests fail.",
+            "scope": "finite four-history U(1) phase quotient only; not a statement about GR, nonlinear response, probability, or PSD.",
+            "trigger": "Claim that ΔS/ħ or the single four-cycle Φ_AB-Φ_BA is the full presentation-independent phase invariant, or silently identify local branch rephasings with arbitrary full-history Gram rephasings."
+          },
+          "anticipated_lifts": [
+            "ANTICIPATED L10a: extend G_loc from separable U(1) phases to nontrivial apparatus/state transport and relational-clock gauge transformations across differing branch metrics; not discharged.",
+            "ANTICIPATED L10b: derive Φ_AB and Φ_BA from the conserved-source weak-field spin-2 retarded/advanced action with apparatus stress k_mu T^mu nu=0, including radiation and causal asymmetry; not discharged.",
+            "ANTICIPATED L10c: construct a Stinespring/CP or Gram dilation that yields Gamma and proves PSD/normalization/composition, then recompute phase holonomies on nonzero edges; not discharged.",
+            "ANTICIPATED L10d: add a declared EFT expansion with branch-dependent nonlinear response at O(G^2), regulator terms, and constraint-algebra structure functions; not discharged.",
+            "ANTICIPATED L10e: separate source-K gravity from the unrestricted oracle/direct controlled-phase rival by bounded interventions, retarded/radiative records, composition constraints, and nonlinear back-reaction; not discharged."
+          ],
+          "basin_break": null,
+          "bindings_missing": [
+            "Transport of relational clock/apparatus/state data across branch-dependent metrics or diffeomorphic presentations",
+            "Physical derivation of Phi_AB, Phi_BA, Gamma_A, Gamma_B, Gamma_AB from conserved-source retarded/advanced weak-field action including radiation and apparatus stress",
+            "Composition/refinement/restriction equivalence for interventions in scope",
+            "CP/Stinespring or Gram dilation of the full K and Born/PSD proof for general Gamma",
+            "O(G^2) nonlinear back-reaction coefficient, regulator, constraint/observable algebra, and UV-completion status",
+            "Locality, intervention, and composition bounds separating GR from direct quantum phase/oracle rivals",
+            "Live Phi_1/Gamma_2/Xi definitions; currently UNBOUND"
+          ],
+          "check": null,
+          "claim": {
+            "evidence": "Exact hand proof. Local quotient: δ(u_a+v_b)=0 by cancellation; conversely, if d=s-t has δd=0 modulo 2π, choose representatives with δd=2πn, set u0=0, v0=d00, v1=d01, u1=d10-d00; then u1+v1=d01+d10-d00=d11-2πn, equal to d11 in U, so d is a local branch rephasing. Hence ker δ=im B_loc and δ is complete. Full-history quotient: K4 has V=4,E=6 and one component, so dim H_1=3; exact cochains have zero cycle sums, and equal fundamental-cycle holonomies imply the difference is exact by solving χ along a spanning tree. Edge table for A=Φ_AB,B=Φ_BA,Φ_s=(A+B)/2,φa=(A-B)/2: θ(00,01)=θ(00,10)=θ(10,00)=0; θ(01,11)=-B; θ(11,00)=Φ_s; θ(10,11)=-A; θ(01,10)=φa; θ(11,10)=A. Therefore H(C1)=Φ_s-B=φa, H(C2)=Φ_s-A=-φa, H(C3)=φa, and H(C_sq)=H(C1)-H(C2)=A-B=2φa. The source square Lean theorem is consistent with this, but was not executed; no Python/SymPy/Lean/host finite-check was run.",
+            "scope": "PROVED only for the finite algebraic U(1) rephasing quotients and the REPORTED/ASSUMED source-K phase ansatz under pure-phase/no-zero premises. It is not a proof of the concrete summit test, GR derivation, quantum probability rule, nonlinear back-reaction, constraint algebra, regulator-independent UV completion, or presentation transport across differing branch metrics. The source Lean identity is REPORTED, not compiled evidence.",
+            "statement": "For H={0,1}^2 and U=R/2πZ: (1) Under the declared local branch rephasing group B_loc={(u_a+v_b)}, the quotient U^4/B_loc is one U(1) degree of freedom and δs=s00+s11-s01-s10 is a complete invariant; δs=ΔS/ħ in the source-K parameterization. Thus local branch rephasings cancel from ΔS, and δs is presentation-independent within this declared finite U(1) quotient. (2) If K is treated as a pure-phase comparison/Gram kernel with arbitrary full-history rephasings χ_h, θ transforms as a 1-cochain by θ -> θ+dχ; the quotient of all oriented edge phases on connected K4 by exact 1-cochains is U(1)^3, represented by holonomies on any cycle basis. For source-K θ with Gamma=0, choose C1=00→01→11→00, C2=00→10→11→00, C3=00→01→10→00; then H(C1)=φa, H(C2)=-φa, H(C3)=φa modulo 2π. The reported four-cycle C_sq=00→01→11→10→00=C1-C2 has H(C_sq)=Φ_AB-Φ_BA=2φa, reproducing the source square identity. The exact Φ_s phase is the full-history coboundary χ_h=abΦ_s, but it is not generally a local branch rephasing; hence Φ_s is quotiented out by G_hist yet retained by G_loc as ΔS/ħ. A single square holonomy is not complete: A-B=2π gives H(C_sq)=0 modulo 2π while H(C1)=π modulo 2π. No positive semidefiniteness, physical Hilbert representation, gravitational response, or nonlinear result is claimed.",
+            "status": "PROVED"
+          },
+          "countermodel_or_test": "Boundary tests: arbitrary full-history χ_h=abΦ_s removes the exact Φ_s part while local branch u_a+v_b cannot remove it unless Φ_s=0 modulo 2π; A-B=2π refutes square-only sufficiency. Strongest same-record rival: an unrestricted finite oracle or arbitrary controlled four-dimensional quantum phase map can output the same K phase records or set the same holonomy triple without a metric, mediator, retarded radiation, or self-coupling. Resources: arbitrary map H×H→C or arbitrary C^4 unitary/CP oracle, no locality constraint, no fixed composition law, no branch-dependent metric transport, and no radiation/back-reaction records; PSD imposed only if separately supplied. This rival is not excluded here by renaming it; future separation must declare and test bounded interventions, locality, composition, and retarded/nonlinear records.",
+          "discharged_lifts": [
+            "PROVED: local branch quotient ker δ=im B_loc, so δs=s00+s11-s01-s10=ΔS/ħ is a complete finite U(1) invariant modulo 2π.",
+            "PROVED: full-history pure-phase quotient is represented by three independent K4 cycle holonomies; for source-K θ these are φa,-φa,φa and the reported square identity is H(C1)-H(C2)=Φ_AB-Φ_BA.",
+            "REFUTED: the claim that the single four-cycle obstruction is a complete U(1) gauge invariant; witness A-B=2π gives zero square holonomy but nonzero triangle holonomy.",
+            "Separated: exact Φ_s is removable by arbitrary full-history rephasing but not by declared local branch rephasing, so no quotient group may be changed silently."
+          ],
+          "domain_candidate": null,
+          "frontier": "D",
+          "lfir_signature": {
+            "required_bindings": [
+              "A=Φ_AB",
+              "B=Φ_BA",
+              "Phi_s=(A+B)/2",
+              "phi_a=(A-B)/2",
+              "Gamma_A,Gamma_B,Gamma_AB if amplitudes are restored",
+              "arg branch modulo 2π",
+              "state/apparatus transport map for branch-dependent presentations",
+              "PSD/Born premises if K is proposed as a quantum Gram kernel",
+              "intervention and composition constraints bounding oracle rivals"
+            ],
+            "shape": "H=Z2×Z2; U=R/2πZ; V=U^4; B_loc=image(U^2×U^2) with classes u_a+v_b; oriented edge 1-cochains C^1(K4,U) (6 antisymmetric phases); B_hist=dC^0; C^1/B_hist≅U^3; source-K θ parametrized by A=Φ_AB, B=Φ_BA, with optional real Gamma amplitudes excluded from pure-phase quotient",
+            "types_hash_pending": true
+          },
+          "method_candidate": {
+            "candidate": true,
+            "failure_witness": "K entry zero or Gamma infinite makes θ undefined; A-B=2π defeats square-only testing; branch-dependent metric transport, PSD, Born probabilities, nonlinear response, and regulator effects are not represented.",
+            "input": "action phases s_ab; nonzero kernel phases θ_hh' from K; declared rephasing groups G_loc and G_hist; chosen K4 spanning tree",
+            "name": "two-level rephasing cohomology / cycle-holonomy certificate",
+            "output": "δs=s00+s11-s01-s10 modulo 2π and a complete basis H(C1),H(C2),H(C3) of full-history phase holonomies",
+            "preconditions": [
+              "finite H={0,1}^2",
+              "phases in U(1), with exact mod-2π congruences",
+              "K entries nonzero on the edges whose phases are used",
+              "explicit arg convention and orientation",
+              "optional finite Hilbert/Gram presentation if χ_h is interpreted as physical state transport"
+            ]
+          },
+          "mode": "CONSTRUCT",
+          "next_step": {
+            "chosen": "Build two bounded rival dynamics with identical δs and cycle holonomies but different retarded/radiative or composition records, while also testing the A-B=2π and Gamma/zero-edge boundary cases.",
+            "context_cards": [
+              "K",
+              "R",
+              "A",
+              "prior_records:2,6,7,8"
+            ],
+            "demand": "ATTACK the construction at its declared boundary: change the rephasing group, test mod-2π and Gamma/zero-edge boundary cases, and construct strongest same-record/different-dynamics rivals with explicit resource bounds.",
+            "next_triplet": null,
+            "options": [
+              "Build two bounded rival dynamics with identical δs and cycle holonomies but different retarded/radiative or composition records; declare locality, interventions, Hilbert/CP resources, and whether they are excluded.",
+              "Attack the phase quotient with Gamma>0, zero K entries, non-Hermitian local transports, or partial records; test whether holonomies remain observable and whether normalization/PSD can be maintained.",
+              "Attack by changing G_loc to nonseparable local phases or by requiring branch-dependent diffeomorphism/clock transport; produce a minimal witness where δs is not presentation-independent."
+            ],
+            "reason": "The quotient theorem gives a cheap presentation-independent invariant but may be dynamically non-selecting; the next attack must test whether the same four-history phase records force a mediator, Hamiltonian, causal response, or positivity at all."
+          },
+          "obstruction_after": [
+            "D/C local algebraic advance: the two inequivalent rephasing groups G_loc and G_hist are separated; δs is proved complete for local branch rephasings; a full cycle-holonomy basis is computed for the pure-phase source-K ansatz; square-only congruence failure is exhibited.",
+            "D/C remaining: the quotient uses internal U(1) phases only, not explicit transport of clocks/apparatus/physical states across branch-dependent metrics or diffeomorphisms; it does not solve composition/refinement/restriction or PSD/Born.",
+            "D/E/F remaining: no conserved-source action derivation, radiation, causal asymmetry beyond Φ_a as a parameter, O(G^2) coefficient, constraint algebra, regulator, UV completion, or separation from direct quantum rivals.",
+            "Late ninth-step blocked-frontier report replacing malformed step 9: A blocked on undeclared future pullbacks and stochastic/intervention records; B blocked on multivalued/CPTP covariance and infinite cost-accounting completeness; C blocked on full Gram/CPTP dilation, positivity, and noncommuting response; D blocked on physical CTP derivation of Phi/Gamma, branch-dependent action transport, and ANA-301/Fisher repair selection; E blocked on O(G^2), nonlinear constraints/observables, regulator/domain/continuum; F blocked on GR versus direct-interaction/oracle separation under nonlinear back-reaction; M blocked with Phi_1/Gamma_2/Xi UNBOUND and no obstruction-vector computation."
+          ],
+          "obstruction_before": [
+            "Step 9 was malformed, so no ninth-step frontier report was recorded; status carried from prior_records:2,6,7,8.",
+            "C/D/E/F: no full four-history dynamical K with gauge/presentation-independent transport; no physical derivation of Phi_AB, Phi_BA, or Gamma; no conserved-source retarded/radiative benchmark with local rephasings quotiented; no O(G^2) branch-dependent metric response; no nonlinear constraint algebra or regulator theorem.",
+            "A/B: finite deterministic congruence lattice proved, but multivalued/CPTP covariance, undeclared future pullbacks, and lift-cost completeness remain open.",
+            "M: Phi_1/Gamma_2/Xi UNBOUND; no universal scalar obstruction vector established."
+          ],
+          "parent_demand": "Construct or prove impossible, under explicit premises, a presentation-independent dynamical comparison calculus whose representations recover relational clocks/causal order/self-coupled gravitational response, quantum interference/probabilities/noncommuting comparison, classical action plus quantum repair, compatible quantum and relativistic predictions for the same relational histories under nonlinear back-reaction, and the forced/free/empirical/incompatibility split; concrete test: a four-history joint record functional K with gauge/presentation transport, composition/refinement/restriction consistency, normalization/positivity, conserved-source weak-field benchmark, nonlinear O(G^2)-type response, and lawful constraint/observable algebra.",
+          "premises": [
+            "Finite history index set H={0,1}^2 with h=(a,b), h'=(a',b'); no coordinate-point matching between different spacetime branches is assumed.",
+            "Phases are additive in U=R/2πZ. Action phases s_ab=S_ab/ħ are defined only modulo 2π; local branch rephasings are s_ab -> s_ab+u_a+v_b with u,v in U. Full history-state rephasings, when K is interpreted as a Gram/comparison kernel, are |h> -> exp(i χ_h)|h> and K_hh' -> exp(i(χ_h-χ_h'))K_hh'. The Hilbert/Gram presentation is an optional import, not a physical assumption of the summit.",
+            "For the pure-phase quotient, Gamma=0 or all relevant K entries are nonzero so θ_hh'=arg K_hh' is defined modulo 2π. If Gamma>0 and K has zeros, the phase quotient applies only on the nonzero-edge graph; this is not proved here.",
+            "Reported source-K ansatz: K[ab,a'b']=exp(i θ(h,h')-Gamma), θ(h,h')=(ab-a'b')Φ_s+(a'b-ab')φa, with numeric products ab=a·b, a'b'=a'·b', a'b=a'·b, ab'=a·b'; A=Φ_AB, B=Φ_BA, Φ_s=(A+B)/2=ΔS/ħ, φa=(A-B)/2; equivalently θ=1/2(b-b')(a+a')A+1/2(a-a')(b+b')B. This is a mathematical presentation of source card K, not a derived gravitational model.",
+            "Presentation costs paid: finite set H, U(1) phase group, oriented complete graph K4 on four histories, chosen spanning tree/cycle basis, optional finite vector space C^H with diagonal unitary transport. No background metric, clock, regulator, Born rule, probability interpretation, Hamiltonian, or positive-semidefinite Gram state is imported. Normalization K_hh=1 and ρ=K/4 have trace one in the pure-phase presentation, but PSD and probabilities are separate obligations.",
+            "The Lean excerpt in K is REPORTED source text, not compiled or independently executed here. All algebra below is exact hand algebra; check=null."
+          ],
+          "presentation_map": {
+            "forgets": [
+              "absolute local phase potentials",
+              "literal coordinate labels and coordinate-point matching between metric branches",
+              "Gamma amplitudes, decoherence, zeros of K, and any PSD/Born interpretation",
+              "mediator, background metric, radiation, nonlinear response, regulator, and physical state transport across branch-dependent metrics"
+            ],
+            "kind": "finite U(1) gauge quotient with explicit transport laws; if the optional Hilbert/Gram presentation is used, state transport is Uχ=diag(exp(iχ_h)) and K -> Uχ K Uχ†; not a parameter limit, projection, approximation, or physical intervention",
+            "preserves": [
+              "relational record labels under declared rephasings and invertible relabellings",
+              "δs=ΔS/ħ under G_loc",
+              "all cycle holonomies under G_hist",
+              "the source square obstruction H(C_sq)=Φ_AB-Φ_BA modulo 2π",
+              "diagonal K_hh=1 in the pure-phase presentation"
+            ],
+            "source": "source-K coordinate-indexed action phases s_ab and edge phases θ_hh' of the four-history complex kernel",
+            "target": "equivalence classes [s] in U^4/B_loc and [θ] in C^1(K4,U(1))/B_hist, coordinatized by δs and three cycle holonomies"
+          },
+          "proof_debt": [
+            "Carried: no full four-history dynamical K with gauge/presentation-independent physical-state transport.",
+            "Carried: no physical derivation of Phi_AB, Phi_BA, or Gamma from conserved-source gravitational action and traced environment.",
+            "Carried: no radiative or self-gravitational O(G^2) coefficient beyond static checkpoint.",
+            "Carried: no nonlinear constraint/observable algebra, regulator theorem, domain analysis, or physical Hilbert-space positivity proof.",
+            "Carried: no separation of GR from direct quantum controlled-history rivals under nonlinear back-reaction, retardation, radiation, and composition.",
+            "Carried: finite controlled-history Stinespring/Gram dilation remains unconstructed; Gamma>0 and zero-K entries are outside the phase quotient.",
+            "Carried: no general proof that deterministic congruence descent extends to multivalued, measurable, stochastic, or CPTP moves.",
+            "Carried: no guarantee that E_* under a declared family controls undeclared future observations; no proof repairs are exhaustive among bounded presentations.",
+            "Carried: complete-lattice extension is a mathematical argument, not mechanized; cost tuple completeness/subadditivity under infinite families remains unproved.",
+            "Carried: four-state ell13 latent claim is REPORTED; Phi_1/Gamma_2/Xi remain UNBOUND.",
+            "Carried: ANA-301 Fisher coefficient and uniqueness are REPORTED/ASSUMED and not independently reproduced; the present U(1) quotient does not select the Fisher repair.",
+            "NEW: the theorem does not establish Born probabilities or PSD for K; Hermiticity/normalization of the ansatz are not enough.",
+            "NEW: all mod-2π congruences were handled by hand; no Lean, Python/SymPy, or Nano host check was executed; source Lean excerpt is REPORTED only.",
+            "NEW: no composition/refinement/restriction equivalence for intervention records has been proved for this phase quotient."
+          ],
+          "source_cards_used": [
+            "K: action, phase, and the nonlinear common-generator test; includes REPORTED T 5127-5269, T 5352-5363, T 6717-6721",
+            "source_manifest:L,T,P,A,R,Y (hash/path data only; no independent retrieval)",
+            "prior_records:2,6,7,8; step 9 malformed"
+          ],
+          "step": "TS-FRONTIER-010",
+          "verdict": "advance",
+          "witness_or_certificate": "Certificate: exact sequence 0-like local quotient U^4/B_loc -> U given by δ; graph quotient C^1(K4,U(1))/B^1 ≅ U(1)^3 by H(C1),H(C2),H(C3); source square obstruction is C1-C2 with value Φ_AB-Φ_BA. Congruence witness: φa=π gives square holonomy 2π=0 modulo 2π but fundamental triangle holonomy π, so every independent cycle is needed for full-history rephasing quotients. all arithmetic is symbolic hand algebra; no computation receipt claimed."
+        },
+        "parse_diagnostic": null,
+        "proposal": null,
+        "rejected_response_json": null,
+        "request_sha256": "8033d180c7996ab5d2093e6e4932d6f3b5ac5b383a472434d941da9f9926afca",
+        "reservation_sha256": "bca0106ecf70b025b7503e1d0f3d6c1728aae734e76b39b59eb34df66ac454ae",
+        "response_sha256": "fbc19ca77883663fd747addb3c278f20d55a4ada4d682411c26e91ec728d8058",
+        "round": "TR-010",
+        "scheduled_step": 10,
+        "settlement_sha256": "915feeb16aacf79c9a1027ed34e23f9458c24c0268fcd1b25c1a2cc414ff06e1",
+        "status": "answered",
+        "step": 10,
+        "verification": {
+          "status": "unverified"
+        }
+      },
+      "usage": {
+        "completion_tokens": 30625,
+        "cost_usd": "0.084843077",
+        "finish": "stop",
+        "generation_id": "gen-1798859937-1V3w4QGQSuvw6ofA89CQ",
+        "latency_s": 703.397737757,
+        "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+        "model_requested": "tencent/hy4",
+        "model_served": "tencent/hy4",
+        "prompt_tokens": 12080,
+        "provider": "openrouter",
+        "reasoning_tokens": 25820,
+        "record_parsed": true,
+        "round": "TR-010"
+      }
+    }
+  ]
+}
