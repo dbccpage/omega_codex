@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "db8bff069f8d93c6a82dd8faf8c2ae9ff6860834f0e6ba0756268c30494faf0e",
+  "prompt_file": "aa_w1_prompt_tr-006.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-006",
+  "source": "nano_walk1.jsonl:call_006",
+  "name": "OP-006",
+  "scope": "Within finite presentations, the smallest sufficient bridge is not a pair-only rule or a bare status label but a status-versioned audit record over (p,d,h,x,y) whose transition rule keeps a retracted or version-invalidated witness R distinct from finite exhaustive absence N; any root-presentation equivalence that omits those fields or maps both zero-current outputs to the same class is false.",
+  "evidence": "Finite observation: this four-point model records a current pair (a,b) with p(a)=p(b) and d(a)=d(b), so it gives zero current obstruction, while a lost pair (c,d) has p(c)=p(d) and d(c)≠d(d), so an obstruction existed and was removed from the current presentation; the Verified/Retracted markers keep those statuses distinct. Mathematical inference: under the stated finite scope, pair-only current output cannot distinguish proven absence from a deleted or version-invalidated witness, because both project to the same zero current pair set; that is an injectivity failure of the output, not a global claim about infinite presentations. A finite exhaustive zero is evidence of absence only when p,d and the current domain are fixed and fully scanned. Proposed action: add the minimal status-versioned audit record containing (x,y,h,p-version,d-version) for R, retain W(x,y) for confrontation, and allow N only after same-version exhaustive zero; under every presentation change or report refinement h, W must become R rather than N, and R must never be coerced to N. Root presentations may be compared only through that record plus the domain map, not through zero-pair output alone; this bridge does not yet establish Aleph, Apeiron, or the Symbol Game reconstruction.",
+  "open_obligations": "Candidate only; formalize in Lean 4 before promoting."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "4d3cc04afa9f07f383ebf4a5ad5abaab4177709b14e1696637f06d705efbdda3",
+  "prompt_file": "aa_w1_prompt_tr-018.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-018",
+  "source": "nano_walk1.jsonl:call_018",
+  "name": "OP-018",
+  "scope": "On this fixed-B finite instance, 'remove obstruction; otherwise build' is not a closed typed operation preserving the original input: obstruction removal cannot simultaneously keep the original p, d, B, both witness coordinates, and the obstruction status, while a no-obstruction branch does not determine the factor on a missing-image point without an explicit selection rule.",
+  "evidence": "Finite observation: the checked structure has an obstruction witness at (0,1), since p(0)=p(1)=0 and d(0)=0!=1=d(1), and it has a missing-image point y=2, since range(p)={0,1}. Mathematical inference: no g:B->C satisfies g o p=d, because g(0)=d(0)=0 and g(0)=d(1)=1. Proposed action: deleting coordinate 1 loses the witness (0,1); editing d(1) to 0 changes the demand; refining p to separate 0 and 1 destroys the original equality p(0)=p(1) and changes the report; replacing B with range(p) removes the missing-image point and hides the fixed-B padding distinction. After any such obstruction-free edit, g(2) remains unconstrained and is non-unique because the demand codomain has more than one available value; choosing g(2) requires a hidden rule or an explicit continuation selection. Thus an escape from this instance can retain only a proper part of (original p, original d, fixed B, witness pair, missing-image witness), not all of them.",
+  "open_obligations": "Candidate only; formalize in Lean 4 before promoting."
+}

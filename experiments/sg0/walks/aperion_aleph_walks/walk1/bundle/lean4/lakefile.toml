@@ -1,0 +1,8 @@
+name = "ApeironAlephW1"
+version = "0.1.0"
+defaultTargets = ["Obligations"]
+
+[[lean_lib]]
+name = "Obligations"
+srcDir = "."
+roots = ["Obligations"]

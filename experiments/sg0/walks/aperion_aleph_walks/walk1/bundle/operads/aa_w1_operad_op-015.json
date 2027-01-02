@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "6cbfa433eef5f962082bcb6eb500acc37ef95f2e2b8cff3007da0ce98f34a72e",
+  "prompt_file": "aa_w1_prompt_tr-015.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-015",
+  "source": "nano_walk1.jsonl:call_015",
+  "name": "OP-015",
+  "scope": "The rule 'remove obstruction; otherwise build structure' is not thereby a two-rule primitive calculus: for fixed p and d, a refinement or case deletion can make the same no-obstruction predicate true while changing the comparison domain or report, so the predicate licenses the 'otherwise build' branch only after an explicit domain, selection quantifier, and witness-retention condition are fixed.",
+  "evidence": "In the two-point model, (0,1) is a witnessed obstruction: p(0)=p(1) and d(0)≠d(1). A finite observation restricted to {0} after deleting 1 contains no obstruction; refining p to separate 0 and 1 also removes it. These are different typed outputs: one deletes an observed case and the original witness, the other changes the report. Both satisfy the bare 'no obstruction' test, so that test cannot distinguish a repair of the original task from a weakened or altered task. The mathematical no-obstruction claim 'all x,y R(x,y)→D(x,y)' fails here; its failure is an existential witness, not a license to infer the 'otherwise' branch from an unobserved absence. The hidden rule is a domain change or report refinement disguised as removal; the lost middle term is the witness pair (0,1) and its report/demand classes.",
+  "open_obligations": "Candidate only; formalize in Lean 4 before promoting."
+}

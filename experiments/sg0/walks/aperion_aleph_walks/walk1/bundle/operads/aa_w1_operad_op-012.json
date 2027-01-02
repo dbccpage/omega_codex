@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ee1fa2d15253e6e54966d367a761f3882f10d6803699af7ad130539001b7cb7d",
+  "prompt_file": "aa_w1_prompt_tr-012.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-012",
+  "source": "nano_walk1.jsonl:call_012",
+  "name": "OP-012",
+  "scope": "Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make the selection tuple part of W, not to assign both 0 and 1 to one witness-free pair. Ternary status {witnessed obstruction, demonstrated absence, unavailable witness} suffices for that typed input; a fourth value is forced only if a positive non-obstruction witness is also retained as a primitive observation.",
+  "evidence": "In the n=2 model the hold formula is true: take x=0,y=1,a=b=0,c=0,d=1. The fail formula is false for that same tuple, so universal demonstrated absence fails. The record also has selected non-obstruction tuples, e.g. a=b=0,c=d=0. Thus 'both clauses hold' holds only when the 0-clause is read existentially as 'some selected non-obstruction tuple exists', not when 0 means 'demonstrated absence of obstruction', which is the universal negation required by the stated terms. If p and d are instead lifted to functions D→P(V), the same two-point record has P(0)=P(1)=Dmd(0)=Dmd(1)={0,1}; Step 10's sigma is then single-valued and returns 0, not 1. The two readings have no shared middle term: one compares sets, the other quantifies over an unrecorded selection tuple. Step 11 therefore changes the acceptance rule and loses the selection witness; it is not a countermodel to Step 10 as stated.",
+  "open_obligations": "Candidate only; formalize in Lean 4 before promoting."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ade0e2f885dc6ba37e96dc7f98dd1d4e177aa14419a45c5859b0264e921448dd",
+  "prompt_file": "aa_w1_prompt_tr-023.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-023",
+  "source": "nano_walk1.jsonl:call_023",
+  "name": "AB-023",
+  "scope": "Scope: procedures that allow an unpriced continuation U between R1/R2 steps. With R1='remove a witnessed obstruction' and R2='otherwise build', a strict R-decrease is not a termination proof for the combined process: the finite model below has an R-stratified graph, a dead-end branch, branching nonconfluence, a surviving obstruction (1,2), and a reversible U-cycle 1<->2 at constant rank. Therefore R2 cannot be used as a terminal 'otherwise build' action unless it carries both a proved_absent certificate for the current P/D profile and a well-founded measure over R union U; no such object appears in the stated R1/R2 terms. This spares a nearby procedure that forbids U inside the refutation trajectory or supplies a certificate covering every allowed transition.",
+  "evidence": "Finite observation: in the fin model, R={(0,1),(0,3),(1,4),(2,5)} strictly lowers the strata A2={0} > A1={1,2,3} > A0={4,5}; U={(1,2),(2,1)} preserves rank and gives the nonterminating trace 1,2,1,2,... . State 3 is a dead end with no R or U successor; from 0 the priced branches R(0,1) and R(0,3) are not joinable because Q(1,3) is false and 3 has no successors. P(1,2) and not D(1,2) gives a witnessed obstruction that survives at the dead end and throughout the U-cycle. Mathematical inference: because R-decrease does not constrain U, reaching a non-extendable or dead-end state does not imply absence of obstruction, and 'otherwise build' after a finite R-chain is not licensed. Proposed action: none is checked; invoking R2 requires an explicit proved_absent certificate and a measure over R union U (or an explicit U-free restriction). Nearby spared case: systems whose U steps are excluded from repair traces or are themselves covered by a well-founded order plus a global no-obstruction certificate are not refuted by this signature.",
+  "open_obligations": "Candidate only; verify counterexample and human review before admission."
+}

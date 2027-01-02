@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "69ee9d98d6436f7acfbf2af9f8a5367cef83c833d7c7b7c16a8241d8dab821eb",
+  "prompt_file": "aa_w1_prompt_tr-009.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-009",
+  "source": "nano_walk1.jsonl:call_009",
+  "name": "OP-009",
+  "scope": "The minimal sufficient paid record is (c, {x,y}, h(x), h(y), sigma) with sigma three-valued and h required only on the tracked witness points; a demand-preserving twin flip is impossible, while demanding a whole-domain element matching overpays and does not repair a hidden change of demand or acceptance version.",
+  "evidence": "Finite observation: on a two-point domain, P(0)=P(1)=1 and D(0)!=D(1) is already a non-vacuous obstruction witness. The prior Step 8 finite check was refused for exceeding the formula limit, so it is data to review, not a checked countermodel. Mathematical inference: the checker records the elementary invariance that pointwise preservation of P and D under an alignment f preserves both equality of report readouts and inequality of demand readouts. Hence a pair cannot become resolved while f remains demand-preserving and c fixed; a purported twin flip must hide a changed demand, changed acceptance version, or non-pointwise readout. Proposed action: carry (c, {x,y}, h(x), h(y), sigma), where sigma is O (witnessed obstruction), N (exhausted scan showing absence under c), or U (witness unavailable). Only the two tracked elements need explicit images for a single pair; full-domain matching is an unnecessary payment. If h changes d, record that as a separate demand-change token. Nontrivial adequacy requires x!=y, p(x)=p(y), d(x)!=d(y) for O; a vacuous or singleton domain yields U, never N.",
+  "open_obligations": "Candidate only; formalize in Lean 4 before promoting."
+}

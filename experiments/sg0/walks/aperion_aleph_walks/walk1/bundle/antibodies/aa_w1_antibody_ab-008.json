@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "9d1676d545872a12ea0f96b357ea54c8af0e427c2885124801b5062354fd7056",
+  "prompt_file": "aa_w1_prompt_tr-008.yaml",
+  "fk_basis": "extracted from settled Nano ledger proposal",
+  "step": "AA_W1-TR-008",
+  "source": "nano_walk1.jsonl:call_008",
+  "name": "AB-008",
+  "scope": "Within finite presentations with at least two twin witnessed obstructions and fixed acceptance version c, any pair-only bridge over (p,d,h,c,x,y) that does not carry an independently identified element-level matching is underdetermined: demand-preserving independent renamings h1 and h2 leave all report/demand readouts unchanged but send the same tracked pair to a resolved image under h1 and to a still-obstructed twin under h2, so a determinate R-or-obstruction answer is unsound and cannot be reported as N absent an exhaustive set-valued audit.",
+  "evidence": "Finite observation: p is constant and d=[0,1,0,1], so (a,b) and (c,d) are twin witnessed obstructions. The maps h1 and h2 are both demand-preserving bijections (all x. d(x)=d2(h1(x)) and d(x)=d2(h2(x))), yet h1 sends (a,b) to a p2-separated image while h2 sends it to the still-obstructed twin (c,d), where p2 agrees and d2 differs. Mathematical inference: keeping c fixed does not select between h1 and h2; any pair-only record over (p,d,h,c,x,y) without an independently identified element-level matching can therefore flip the tracked witness between R and a current obstruction, while the global obstruction count remains one. Proposed action: the bridge must carry both twin witnesses and the chosen matching witness, or return U; calling the h1 image N ignores the current c,d obstruction, and choosing h1 because it resolves the tracked pair is a hidden outcome-selection rule. Changed demands are excluded because d2=d; the lost witness is the swapped twin; the nearby case with a single pair or a distinguishing label does not trigger this failure.",
+  "open_obligations": "Candidate only; verify counterexample and human review before admission."
+}
