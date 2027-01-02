@@ -1,0 +1,58 @@
+{
+ "artifacts": [
+  {
+   "content_sha256": "f2fbeb5c13f62bd2514d993dba570ff00c6be0956df2ae3225b2b97c3c493292",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
+   "role": "document_reference"
+  },
+  {
+   "content_sha256": "ab7acae6ef09531df22afe0522d0ae0f8aeb5f42e13ac3822d71a15c87a6fc33",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md",
+   "role": "document_reference"
+  },
+  {
+   "content_sha256": "aab63de603571a9eb555fa1c8255aa23bda34f7856340bc166376b7023cb30e0",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py",
+   "role": "python_check"
+  }
+ ],
+ "bucket": "DERIVED",
+ "claim_role": "theorem",
+ "code": "PO000-OBSERVABLE-INTEGRAL-SATURATION",
+ "defines_terms": [],
+ "gate_status": "LEGACY_UNATTESTED",
+ "holds_on": [
+  "S0_lean_core_host"
+ ],
+ "id": "DER-45003",
+ "incoming_edge_ids": [
+  "EDGE::DER-45002::derives::DER-45003"
+ ],
+ "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+ "legacy_source_record": {
+  "paper_claim_id": "Q-SAT",
+  "paper_section": "6.1",
+  "paper_status": "CHECKED",
+  "source": "PO-000 paper and paper_claim_ledger.md; node created in Sprint 4 S4.3 completion (010) as the first paper-to-DAG registration for this claim."
+ },
+ "outgoing_edge_ids": [
+  "EDGE::DER-45003::derives::DER-45004"
+ ],
+ "research_map_refs": [],
+ "revision": 1,
+ "schema_version": "2.0.0",
+ "statement": "For H = J X(x)X, the initial state |00> and the observable Z(x)I: the product state is fixed by the dynamics, the residual leakage rate is 2|J|, the optimal coefficient is |sin(2Jt)| (DER-45002), and 1 - cos(2Jt) = integral_0^t 2|J| |sin(2J tau)| d tau on the window 0 <= 2|J| t <= pi/2, while the coefficient-one comparison bound is 2|J| t. At J = 1, t = pi the absolute integral is 4 and the error is 0, so the equality is window-bound and is not a general saturation theorem. Checked by the PO-000 package test code/tests/test_optimal_observable.py; the check is numerical.",
+ "statement_sha256": "352607e953e957bf8ff5279294458fa46d0a2a821a30dbd2d44ddeeb66b7b9f5",
+ "status_detail": "PYTHON_CHECKED",
+ "subjects": [],
+ "taxonomy_review": {
+  "rationale": "Registered from the PO-000 paper claim ledger in the S4.3 pilot completion; statement is the ledger claim with hypotheses made explicit. Subjects are left empty pending taxonomy review.",
+  "reviewed_statement_sha256": "352607e953e957bf8ff5279294458fa46d0a2a821a30dbd2d44ddeeb66b7b9f5",
+  "slug": "po000-observable-integral-saturation",
+  "status": "CURRENT"
+ },
+ "title": "The observable-specific integral equals the exact error 1 - cos(2Jt) on the stated window"
+}

@@ -1,0 +1,13 @@
+{
+ "edge_id": "EDGE::DER-45001::derives::DER-45002",
+ "edge_terms_docs": [],
+ "from_id": "DER-45001",
+ "gate_status": "LEGACY_UNATTESTED",
+ "is_deductive": true,
+ "kind": "derives",
+ "note": "Section 6.1 applies Theorem 5.10.C (DER-45001): the witness pairing attains the maximum, giving q_12 = |sin(2Jt)|.",
+ "note_sha256": "5e19d63d9208436cbe484e3be3a403b805c4d3c14d8d2ae9d4c88fc90cdaf0ef",
+ "schema_version": "2.0.0",
+ "terms_applied": [],
+ "to_id": "DER-45002"
+}

@@ -1,0 +1,59 @@
+{
+ "artifacts": [
+  {
+   "content_sha256": "f2fbeb5c13f62bd2514d993dba570ff00c6be0956df2ae3225b2b97c3c493292",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
+   "role": "document_reference"
+  },
+  {
+   "content_sha256": "ab7acae6ef09531df22afe0522d0ae0f8aeb5f42e13ac3822d71a15c87a6fc33",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md",
+   "role": "document_reference"
+  },
+  {
+   "content_sha256": "aab63de603571a9eb555fa1c8255aa23bda34f7856340bc166376b7023cb30e0",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py",
+   "role": "python_check"
+  }
+ ],
+ "bucket": "DERIVED",
+ "claim_role": "theorem",
+ "code": "PO000-TWO-QUBIT-WITNESS-ATTAINS-COEFFICIENT",
+ "defines_terms": [],
+ "gate_status": "LEGACY_UNATTESTED",
+ "holds_on": [
+  "S0_lean_core_host"
+ ],
+ "id": "DER-45002",
+ "incoming_edge_ids": [
+  "EDGE::DER-45001::derives::DER-45002"
+ ],
+ "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+ "legacy_source_record": {
+  "paper_claim_id": "Q-WITNESS",
+  "paper_section": "6.1",
+  "paper_status": "CHECKED",
+  "source": "PO-000 paper and paper_claim_ledger.md; node created in Sprint 4 S4.3 completion (010) as the first paper-to-DAG registration for this claim."
+ },
+ "outgoing_edge_ids": [
+  "EDGE::DER-45002::derives::DER-45003",
+  "EDGE::DER-45002::derives::DER-45004"
+ ],
+ "research_map_refs": [],
+ "revision": 1,
+ "schema_version": "2.0.0",
+ "statement": "On two qubits with H = J X(x)X and tau_t(Z(x)I) = e^{itH}(Z(x)I)e^{-itH} = cos(2Jt) Z(x)I + sin(2Jt) Y(x)X, the Hermitian operator n = (Y(x)X)/||Y(x)X||_1 has both partial traces zero and trace norm 1, Tr(tau_t(Z(x)I) n) = sin(2Jt), and by the duality of DER-45001 the optimal coefficient is q_12(tau_t(Z(x)I)) = |sin(2Jt)|. Checked by the PO-000 package test code/tests/test_optimal_observable.py; the check is numerical, not an exact-arithmetic certificate.",
+ "statement_sha256": "7fee3e1e7ef3a2793b8d5a507f894694611ebf05be6aa2003889ee1e14291bfc",
+ "status_detail": "PYTHON_CHECKED",
+ "subjects": [],
+ "taxonomy_review": {
+  "rationale": "Registered from the PO-000 paper claim ledger in the S4.3 pilot completion; statement is the ledger claim with hypotheses made explicit. Subjects are left empty pending taxonomy review.",
+  "reviewed_statement_sha256": "7fee3e1e7ef3a2793b8d5a507f894694611ebf05be6aa2003889ee1e14291bfc",
+  "slug": "po000-two-qubit-witness-attains-coefficient",
+  "status": "CURRENT"
+ },
+ "title": "The (Y x X) witness attains the optimal coefficient |sin(2Jt)| on two qubits"
+}

@@ -1,0 +1,102 @@
+{
+ "instrument": "manual statement-level counterpart search, S4.3 pilot (PR #2042) and completion",
+ "searched_at_revision": "branch arlo/dag-sprint4-s43 head c2d0824a (paper declarations); DAG content at main 0622674a",
+ "universe": "all 4,802 v2 node statements in dag/v2/nodes",
+ "queries": [
+  {
+   "terms": "partial trace",
+   "candidates_found": 6
+  },
+  {
+   "terms": "trace norm",
+   "candidates_found": 10
+  },
+  {
+   "terms": "sin(2",
+   "candidates_found": 0
+  },
+  {
+   "terms": "two-site",
+   "candidates_found": 12
+  },
+  {
+   "terms": "dual (substring)",
+   "candidates_found": 361
+  },
+  {
+   "terms": "sign product / signProduct",
+   "candidates_found": 0
+  },
+  {
+   "terms": "repeated edge",
+   "candidates_found": 3
+  },
+  {
+   "terms": "switching",
+   "candidates_found": 6
+  },
+  {
+   "terms": "endpoint",
+   "candidates_found": 131
+  },
+  {
+   "terms": "incident",
+   "candidates_found": 18
+  },
+  {
+   "terms": "short-time",
+   "candidates_found": 4
+  },
+  {
+   "terms": "defect bound",
+   "candidates_found": 2
+  },
+  {
+   "terms": "leakage",
+   "candidates_found": 6
+  }
+ ],
+ "candidates": [
+  {
+   "node": "DER-155",
+   "disposition": "REJECTED",
+   "reason": "Signed-graph balance and F2 triangle minimum (WitnessedDifference reconstruction). Shares vocabulary (signed graphs, cycles) with the paper's cut material but states none of the four pilot claims; no statement-level correspondence with Q-DUAL, Q-WITNESS, Q-SAT or Q-PATH."
+  },
+  {
+   "node": "DER-24709",
+   "disposition": "REJECTED",
+   "reason": "A 2x2 Hermitian half-trace-norm formula over Q(i). A trace-norm computation, not the q_uw duality of Theorem 5.10.C."
+  },
+  {
+   "node": "OWE-3472",
+   "disposition": "REJECTED",
+   "reason": "Recovered OWED claim about short-time product-defect bound premises for k sites. Adjacent subject (section 5 bounds), different statement; also an obligation record, not a derived counterpart."
+  },
+  {
+   "node": "DER-16443",
+   "disposition": "REJECTED",
+   "reason": "Two-site skew-Hermitian generator has zero squared-norm derivative. Adjacent two-site computation; not the witness/saturation statements."
+  },
+  {
+   "node": "OWE-3139",
+   "disposition": "REJECTED",
+   "reason": "ExactDensityMatrix formalism (tensor closure, partial traces). Infrastructure for density matrices, not the optimal-coefficient duality."
+  },
+  {
+   "node": "DER-263",
+   "disposition": "REJECTED",
+   "reason": "ShadowPhaseBlindDescent reconstruction mentioning partial traces in passing. Different statement."
+  },
+  {
+   "node": "OWE-3541",
+   "disposition": "REJECTED",
+   "reason": "Switching normal form for signed graphs. Adjacent to the paper's Q-CYCLE material, not to the optimal-coefficient cluster."
+  },
+  {
+   "node": "TFQ-0609",
+   "disposition": "REJECTED",
+   "reason": "Taylor remainder envelope bound mentioning partial traces. A bound with different hypotheses and conclusion."
+  }
+ ],
+ "conclusion": "No v2 node states Q-DUAL, Q-WITNESS, Q-SAT or Q-PATH. Four nodes were therefore created in the S4.3 completion (DER-45001..45004) from the paper and its ledger, and the claims bound to them. Scope: this receipt covers the pilot cluster only; it does not establish absence of alignment elsewhere in the estate."
+}

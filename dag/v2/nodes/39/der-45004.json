@@ -1,0 +1,57 @@
+{
+ "artifacts": [
+  {
+   "content_sha256": "f2fbeb5c13f62bd2514d993dba570ff00c6be0956df2ae3225b2b97c3c493292",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
+   "role": "document_reference"
+  },
+  {
+   "content_sha256": "ab7acae6ef09531df22afe0522d0ae0f8aeb5f42e13ac3822d71a15c87a6fc33",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md",
+   "role": "document_reference"
+  },
+  {
+   "content_sha256": "aab63de603571a9eb555fa1c8255aa23bda34f7856340bc166376b7023cb30e0",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py",
+   "role": "python_check"
+  }
+ ],
+ "bucket": "DERIVED",
+ "claim_role": "theorem",
+ "code": "PO000-TWO-EDGE-PATH-COEFFICIENTS",
+ "defines_terms": [],
+ "gate_status": "LEGACY_UNATTESTED",
+ "holds_on": [
+  "S0_lean_core_host"
+ ],
+ "id": "DER-45004",
+ "incoming_edge_ids": [
+  "EDGE::DER-45002::derives::DER-45004",
+  "EDGE::DER-45003::derives::DER-45004"
+ ],
+ "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+ "legacy_source_record": {
+  "paper_claim_id": "Q-PATH",
+  "paper_section": "6.1.1",
+  "paper_status": "CHECKED",
+  "source": "PO-000 paper and paper_claim_ledger.md; node created in Sprint 4 S4.3 completion (010) as the first paper-to-DAG registration for this claim."
+ },
+ "outgoing_edge_ids": [],
+ "research_map_refs": [],
+ "revision": 1,
+ "schema_version": "2.0.0",
+ "statement": "On H = J(X_1 X_2 + X_2 X_3) with initial state |000> and observable Z_1: both bond leakages are 2|J|, the optimal coefficients are |sin(2Jt)| on edge {1,2} and 0 on edge {2,3}, the Y(x)X coefficient on the first edge is +sin(2Jt), the absolute integral equals the error 1 - cos(2Jt) on 0 <= 2|J| t <= pi/2, and the coefficient-one comparison sum is 4|J| t. Equality on this path is not a general saturation theorem. Checked by the PO-000 package test code/tests/test_optimal_observable.py, by exact diagonalization as reported in the paper's ledger; the check is numerical.",
+ "statement_sha256": "49ebf145a2f46033bfca1632b1a853e237a476c88b603874a40d2fb95770743d",
+ "status_detail": "PYTHON_CHECKED",
+ "subjects": [],
+ "taxonomy_review": {
+  "rationale": "Registered from the PO-000 paper claim ledger in the S4.3 pilot completion; statement is the ledger claim with hypotheses made explicit. Subjects are left empty pending taxonomy review.",
+  "reviewed_statement_sha256": "49ebf145a2f46033bfca1632b1a853e237a476c88b603874a40d2fb95770743d",
+  "slug": "po000-two-edge-path-coefficients",
+  "status": "CURRENT"
+ },
+ "title": "Two-edge path: coefficients |sin(2Jt)| and 0, integral equals the error on the window"
+}

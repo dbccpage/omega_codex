@@ -1,0 +1,13 @@
+{
+ "edge_id": "EDGE::DER-45002::derives::DER-45003",
+ "edge_terms_docs": [],
+ "from_id": "DER-45002",
+ "gate_status": "LEGACY_UNATTESTED",
+ "is_deductive": true,
+ "kind": "derives",
+ "note": "The saturation identity integrates the leakage rate 2|J| against the optimal coefficient |sin(2J tau)| supplied by DER-45002.",
+ "note_sha256": "2174ebfac36d63c15b58bcea1cf7c0a45416b0dcec64cf5c9a3dbf85669f6cc0",
+ "schema_version": "2.0.0",
+ "terms_applied": [],
+ "to_id": "DER-45003"
+}

@@ -1,0 +1,13 @@
+{
+ "edge_id": "EDGE::DER-45003::derives::DER-45004",
+ "edge_terms_docs": [],
+ "from_id": "DER-45003",
+ "gate_status": "LEGACY_UNATTESTED",
+ "is_deductive": true,
+ "kind": "derives",
+ "note": "Section 6.1.1 extends the saturation equality of DER-45003 to the two-edge path: the resulting integral again equals the error on the same window.",
+ "note_sha256": "fada8605cc30036b0030a944b5c5215b23561edadeca63fe4933b91a78c50a5a",
+ "schema_version": "2.0.0",
+ "terms_applied": [],
+ "to_id": "DER-45004"
+}
