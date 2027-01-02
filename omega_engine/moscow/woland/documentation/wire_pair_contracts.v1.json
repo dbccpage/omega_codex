@@ -161,7 +161,8 @@
       "owner": "anomalon:pfp_operads",
       "reader_profile": "woland.wire-pair.pfp-operads.v1",
       "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
-      "producer_path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/host.rs",
+      "producer_path": "omega_engine/crates_rs/pfp_operads/tests/host.rs",
+      "current_path": "src/omega_engine_v0_runtime/crates/pfp_operads/tests/host.rs",
       "producer_sha256": "4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98",
       "producer_evidence": "SOURCE_PINNED_CONTRACT_CASES",
       "targets": [
