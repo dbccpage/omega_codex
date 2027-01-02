@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "A8-DOMAIN-DEPENDENT-CLOSURE",
+  "scope": "Reject reporting obstruction closure depth without declaring the domain U, since singularities exclude local solutions globally while local punctured domains admit them.",
+  "evidence": "Both 2D nonquadratic families (Family 1 and Family 2) are singular at z_0, yielding global C^4(R^2) rigidity at depth 2 while V_G1 survives on R^2\\{0}.",
+  "open_obligations": "Always carry (d, U, V; O) explicitly in every closure-depth statement and audit d>=3 local vs global separately."
+}

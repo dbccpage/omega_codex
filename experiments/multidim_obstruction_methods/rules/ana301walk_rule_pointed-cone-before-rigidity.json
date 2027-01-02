@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "RULE-POINTED-CONE-BEFORE-RIGIDITY",
+  "kind": "rule",
+  "dual": "ana301walk_antirule_recurrence-implies-positivity.json",
+  "scope": "Require explicit verification that the target cone C is pointed (C intersect -C = {0}) before deducing vanishing of any variable from a cone-exhaustion terminal identity.",
+  "evidence": "Separates the algebraic recurrence L(X_r)=A X_{r+1} from Euclidean positive definiteness; Lorentzian R^{1,1} witness V=(t+x)^4 satisfies Box V=0 and U_r=0 identically while D^4V=24!=0.",
+  "open_obligations": "Bind cone-pointedness check as a precondition in ConeExhaustion.lean (AW-002)."
+}

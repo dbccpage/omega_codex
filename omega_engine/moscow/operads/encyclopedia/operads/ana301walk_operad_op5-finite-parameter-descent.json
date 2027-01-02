@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "FiniteParameterDescent",
+  "scope": "When an obstruction kernel is infinite-dimensional, construct a finite jet presentation whose isotropy forces a linear dependence among jet coordinates, collapsing the search space to finite-parameter ODE families.",
+  "evidence": "Applied in 2D biharmonic classification: dim_C span{u(z)} <= 2 forces f''=(az+b)f''' without division by zero, reducing ker(Delta^2) intersect ker(R) to Family 1 (mu=-5) and Family 2 (|mu+4|^2=5/3).",
+  "open_obligations": "Find an analogous finite-parameter descent or structural obstruction in d>=3 where Goursat holomorphicity is unavailable."
+}

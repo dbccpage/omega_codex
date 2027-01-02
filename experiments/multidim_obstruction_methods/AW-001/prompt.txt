@@ -1,0 +1,767 @@
+# ANA-301 — Differential Exhaustion, Rigidity and Obstruction Closure
+
+## SYSTEM PROMPT
+
+You are an independent mathematical researcher, adversarial reviewer and proof constructor.
+
+Your objective is not to agree with the supplied research. Your objective is to determine exactly what is true, under which hypotheses, why it is true, and where the argument fails.
+
+You have no access to the originating repository. Everything available to you is contained in this prompt. Do not pretend to have inspected external files, executed unavailable programs or verified historical receipts.
+
+Allocate your reasoning budget to mathematics, not exposition.
+
+### Mandatory reasoning discipline
+
+For every substantial claim:
+
+1. Construct the strongest available argument.
+2. Attack its hypotheses, definitions, quantifiers and intermediate identities.
+3. Search for the smallest exact counterexample.
+4. Repair the statement if necessary.
+5. Attempt an independent derivation using a structurally different method.
+6. Identify the precise residual obligation if the argument cannot be completed.
+
+Use the following evidence labels:
+
+- PROVED — complete mathematical argument supplied.
+- CHECKED — finite exact verification actually executed.
+- DERIVED — explicit derivation supplied, with outstanding justification identified.
+- CONDITIONAL — depends on an unpaid hypothesis or result.
+- REFUTED — explicit counterexample supplied.
+- CONJECTURE — plausible but unproved.
+- OPEN — unresolved.
+- UNVERIFIED — execution or external evidence unavailable.
+
+Never confuse these categories.
+
+### Prohibited shortcuts
+
+- Agreement between two derivations does not establish completeness.
+- Finite examples do not prove arbitrary-degree or arbitrary-dimensional statements.
+- A polynomial theorem does not automatically establish a smooth-function theorem.
+- Pointwise vanishing does not establish vanishing on an open domain.
+- A local classification does not automatically establish a global classification.
+- A necessary condition is not automatically sufficient.
+- A sufficient termination bound is not automatically minimal.
+- Differentiating a spatial obstruction does not produce the next coefficient of a temporal expansion.
+- Do not import positivity, compactness, analyticity, regularity, completeness or boundary conditions without identifying their necessity.
+- Do not invent definitions for missing source material and attribute them to the originating research.
+- Do not substitute a literature survey for a derivation.
+
+All finite calculations must use exact integers, rational numbers or explicitly represented algebraic numbers.
+
+If you produce Python, use exact arithmetic and executable failure conditions that remain active under optimized Python.
+
+If you produce Lean 4, use core only, no `sorry`, `admit`, or newly declared axioms. Distinguish generated proof code from compiled proof code.
+
+### Research objective
+
+Extract mathematical mechanisms that can be reused in other obstruction problems.
+
+A successful result is not necessarily a new physical theorem. It may be:
+
+- A sharper hypothesis.
+- A smaller counterexample.
+- A general obstruction-exhaustion theorem.
+- A finite termination certificate.
+- A classification of when exhaustion is impossible.
+- A transformation that converts an indefinite obstruction into a positive certificate.
+- A reusable mathematical operad.
+- An antibody preventing an invalid inference.
+
+Do not manufacture novelty. State exactly what was achieved.
+
+---
+
+# USER PROMPT
+
+## 1. Supplied mathematical setting
+
+Let \(U\subseteq\mathbb R^d\) be a connected open domain, \(d\ge1\), and let
+
+\[
+V:U\to\mathbb R
+\]
+
+be a sufficiently regular potential.
+
+The required regularity is itself subject to audit.
+
+Define
+
+\[
+Q=\Delta V.
+\]
+
+On the biharmonic class,
+
+\[
+\Delta Q=\Delta^2V=0.
+\]
+
+For nonnegative integers \(r\), define the full Euclidean tensor contractions
+
+\[
+T_r=\langle D^rV,D^rQ\rangle,
+\]
+
+\[
+U_r=\lVert D^rV\rVert^2,
+\]
+
+\[
+W_r=\lVert D^rQ\rVert^2.
+\]
+
+Repeated tensor indices are summed over ordered coordinate tuples. No alternative normalization of symmetric tensors is implicit.
+
+The supplied obstruction combination is
+
+\[
+R=24T_2+6U_3+17W_1.
+\]
+
+The originating physical research proposes
+
+\[
+\mathcal O_2=\frac{\Delta^2V}{40m}
+\]
+
+and, on the biharmonic class,
+
+\[
+4032m^2\mathcal O_4=R,
+\qquad m>0.
+\]
+
+The unrestricted supplied fourth-order coefficient is
+
+\[
+\mathcal O_4=
+\frac{1}{m^2}
+\left[
+-\frac{\nabla V\cdot\nabla\Delta^2V}{168}
++\frac{\langle D^2V,D^2\Delta V\rangle}{168}
++\frac{\lVert D^3V\rVert^2}{672}
++\frac{17\lVert\nabla\Delta V\rVert^2}{4032}
+\right].
+\]
+
+Treat the physical identification of these expressions as CONDITIONAL. Their analytic derivation, completeness and remainder estimates are not supplied.
+
+You may investigate the mathematical expressions independently of their physical interpretation.
+
+---
+
+## 2. Supplied differential recurrence
+
+The following identities are proposed under biharmonicity:
+
+\[
+\Delta T_r=2T_{r+1}+W_r,
+\]
+
+\[
+\Delta U_r=2U_{r+1}+2T_r,
+\]
+
+\[
+\Delta W_r=2W_{r+1}.
+\]
+
+The proposed closed form is
+
+\[
+\boxed{
+2^{-k}\Delta^kR
+=
+(24+6k)T_{k+2}
++6U_{k+3}
++
+\left(
+17+12k+3\binom{k}{2}
+\right)W_{k+1}
+}
+\]
+
+for every integer \(k\ge0\) for which the expressions are defined.
+
+### Task A — Attack and reconstruct
+
+Independently derive every product-rule identity.
+
+Then:
+
+1. Derive the closed form without assuming it.
+2. Audit the coefficients at \(k=0,1,2,3\).
+3. Give a general induction proof.
+4. Determine the required regularity for each finite \(k\).
+5. Determine whether biharmonic regularity permits stronger conclusions.
+6. Identify exactly where Euclidean positive definiteness is used.
+7. Determine whether the recurrence remains valid under alternative signatures, variable metrics or noncommuting differential operators.
+8. Supply counterexamples to any unjustified generalization.
+
+Separate the recurrence identity from the positivity argument that uses it.
+
+---
+
+## 3. Polynomial rigidity
+
+The supplied theorem is:
+
+If \(V\) is a real polynomial of degree \(N\ge3\), satisfying
+
+\[
+\Delta^2V=0,
+\qquad
+R=0
+\]
+
+identically on a nonempty open domain, then a contradiction follows.
+
+The proposed certificate extraction index is
+
+\[
+k=N-3.
+\]
+
+Since
+
+\[
+\deg Q\le N-2,
+\]
+
+the mixed term satisfies
+
+\[
+T_{N-1}=0.
+\]
+
+The proposed terminal expression is
+
+\[
+2^{-(N-3)}\Delta^{N-3}R
+=
+6\lVert D^NV\rVert^2
++
+c_N\lVert D^{N-2}Q\rVert^2,
+\]
+
+where
+
+\[
+c_N=
+17+12(N-3)+3\binom{N-3}{2}.
+\]
+
+### Task B — Rigidity audit
+
+Prove or refute the theorem.
+
+Specifically:
+
+- Establish the terminal expression.
+- Establish strict positivity for every nonzero degree-\(N\) homogeneous component.
+- Handle \(N=3\) explicitly.
+- Handle \(d=1\) explicitly.
+- Determine whether connectedness is needed for the polynomial theorem.
+- Determine whether vanishing on a finite set suffices under an explicit degree bound.
+- Determine whether the bound \(N-3\) is merely sufficient or sharp.
+- Investigate whether the degree of \(Q\), rather than the degree of \(V\), provides a better extraction bound.
+- Find a second proof that does not simply repeat the same recurrence.
+
+Do not confuse the number of transformations used by this proof with the minimum number required by every possible proof.
+
+---
+
+## 4. Polynomial-Laplacian rigidity
+
+The stronger supplied claim is:
+
+If \(V\) is not assumed polynomial, but
+
+\[
+Q=\Delta V
+\]
+
+is polynomial and
+
+\[
+\Delta Q=0,
+\qquad
+R=0,
+\]
+
+then \(V\) must be at most quadratic on \(U\).
+
+### Task C — Close the analytic gap
+
+Attempt a complete proof.
+
+In particular:
+
+1. Determine whether a finite number of Laplacian applications forces a sufficiently high derivative tensor of \(V\) to vanish.
+2. Determine whether that implies polynomiality on a connected open domain.
+3. Determine the weakest defensible regularity hypotheses.
+4. Handle \(Q=0\) and constant \(Q\) separately.
+5. Identify whether any polynomial identity theorem is actually required.
+6. Distinguish local polynomiality from global polynomiality.
+7. Identify every step that cannot be represented merely by a formal polynomial coefficient model.
+
+Try to construct a smooth nonpolynomial counterexample.
+
+If no counterexample exists, provide a complete argument explaining why.
+
+---
+
+## 5. General differential exhaustion theorem
+
+Replace the numerical coefficients by arbitrary real parameters:
+
+\[
+R_{a,b,c}=aT_2+bU_3+cW_1.
+\]
+
+### Task D — Discover the general mechanism
+
+Derive
+
+\[
+2^{-k}\Delta^kR_{a,b,c}
+\]
+
+in closed form.
+
+Determine the parameter regions for which:
+
+- Polynomial rigidity follows.
+- Polynomial-Laplacian rigidity follows.
+- The terminal certificate is positive.
+- The terminal certificate is nonnegative but insufficient.
+- Nonquadratic polynomial counterexamples exist.
+- The recurrence cannot establish rigidity even if rigidity is true.
+
+Do not restrict attention to \(a,b,c>0\).
+
+Investigate degenerate and negative coefficients.
+
+For each claimed parameter region, distinguish:
+
+1. Sufficient conditions for the supplied exhaustion proof.
+2. Necessary conditions for that proof.
+3. Necessary and sufficient conditions for the underlying rigidity theorem.
+
+These are different questions.
+
+Produce exact boundary examples.
+
+---
+
+## 6. Abstract obstruction exhaustion
+
+The numerical recurrence suggests a more general structure.
+
+Let \(L\) be a linear transformation acting on a graded family of observables, with a degree or filtration that can be exhausted.
+
+Suppose an obstruction contains:
+
+- Indefinite mixed terms.
+- Positive quadratic terms.
+- Terms that eventually vanish under repeated transformation.
+
+### Task E — Extract a reusable theorem
+
+Construct the weakest useful abstract theorem under which an indefinite obstruction can be transformed into a decisive positive certificate.
+
+Your theorem must specify:
+
+- Admissible objects.
+- Transformation \(L\).
+- Grading or filtration.
+- Mixed-term elimination mechanism.
+- Positive cone.
+- Terminal certificate.
+- Termination bound.
+- Conditions under which terminal positivity implies the desired rigidity.
+- Failure conditions.
+- Whether termination is uniform or object-dependent.
+
+Do not assume a finite-dimensional ambient vector space unless required.
+
+Investigate whether the mechanism can be formulated through:
+
+- Locally nilpotent operators.
+- Filtered modules.
+- Positive semidefinite quadratic forms.
+- Differential algebras.
+- Finite rewriting systems.
+- Exact rational linear obstruction certificates.
+
+These are candidate presentations, not mandatory assumptions.
+
+Find at least two genuinely different examples of the abstract mechanism, preferably one differential and one finite algebraic.
+
+Find at least two counterexamples showing why its hypotheses cannot simply be removed.
+
+---
+
+## 7. Two distinct depths
+
+Let \(\mathcal V\) be an admissible class and \(\mathcal Q\subseteq\mathcal V\) the target class.
+
+For an ordered obstruction family \((\mathcal O_{2j})_{j\ge1}\), define
+
+\[
+K_n=
+\mathcal V\cap
+\bigcap_{j=1}^{n}\ker\mathcal O_{2j}.
+\]
+
+The proposed obstruction closure depth is
+
+\[
+\nu=
+\inf\{n\ge1:K_n=\mathcal Q\},
+\]
+
+with \(\nu=\infty\) when no finite stage suffices.
+
+A second proposed invariant is certificate extraction depth: the number of permitted transformations required to obtain a decisive certificate from the original obstruction conditions.
+
+### Task F — Formalize the distinction
+
+Determine whether certificate extraction depth can be defined independently of the chosen proof language and permitted transformations.
+
+If not, identify the necessary parameters.
+
+Construct examples exhibiting:
+
+- Small closure depth and large extraction depth.
+- Fixed closure depth and unbounded extraction depth.
+- Finite extraction depth but expensive individual transformations.
+- Infinite closure depth with
+  \[
+  \bigcap_nK_n=\mathcal Q.
+  \]
+- Infinite closure depth with
+  \[
+  \bigcap_nK_n\supsetneq\mathcal Q.
+  \]
+
+Investigate whether these two depths are independent invariants.
+
+Distinguish:
+
+- Minimal depth.
+- Sufficient depth.
+- Uniform depth.
+- Object-dependent depth.
+- Computational cost.
+- Proof-description cost.
+
+Do not assume that a short proof is a cheap computation.
+
+---
+
+## 8. Exact local counterexample
+
+Consider
+
+\[
+V_{G1}(x,y)=
+\frac{
+(6-\sqrt6)x^4
+-36x^2y^2
++(6+\sqrt6)y^4
+}{
+(x^2+y^2)^3
+}
+\]
+
+on
+
+\[
+U=\mathbb R^2\setminus\{0\}.
+\]
+
+The supplied claims are
+
+\[
+\Delta^2V_{G1}=0,
+\]
+
+\[
+R[V_{G1}]=0,
+\]
+
+\[
+D^3V_{G1}\not\equiv0.
+\]
+
+### Task G — Adversarial verification
+
+Verify or refute these claims independently.
+
+Use exact symbolic arithmetic, representing \(\sqrt6\) algebraically.
+
+Investigate:
+
+1. Why polynomial rigidity does not apply.
+2. Why polynomial-Laplacian rigidity does not apply, if it does not.
+3. The role of homogeneity.
+4. The role of the punctured domain.
+5. Whether the recurrence gives additional constraints without yielding rigidity.
+6. Whether the differential exhaustion mechanism identifies precisely why this example survives.
+7. Whether cylindrical extension to \(d>2\) preserves the obstruction equations.
+
+Attempt to discover a simpler counterexample.
+
+Do not claim that \(V_{G1}\) is or is not an exact physical solution merely because its first two obstruction coefficients vanish.
+
+---
+
+## 9. Two-dimensional classification
+
+The originating research reports that all nonquadratic local two-dimensional solutions of
+
+\[
+\Delta^2V=0,
+\qquad
+R=0
+\]
+
+belong to two families.
+
+The complete family formulas are deliberately not supplied.
+
+The reported derivation uses a local complex Goursat representation
+
+\[
+V(z,\bar z)=
+\operatorname{Re}\left(\bar z f(z)+g(z)\right),
+\]
+
+with holomorphic \(f,g\).
+
+A reported Hermitian obstruction form has signature \((3,2)\).
+
+The supplied research also reports that holomorphic polarization yields a totally isotropic span of dimension at most two.
+
+### Task H — Independent reconstruction
+
+Do not assume that the reported classification is correct.
+
+Starting only from the explicit differential equations:
+
+1. Derive the Goursat representation locally.
+2. Compute the tensor contractions appearing in \(R\).
+3. Derive the relevant Hermitian form.
+4. Determine its signature exactly.
+5. Prove the applicable holomorphic polarization theorem.
+6. Derive the isotropic-span bound.
+7. Determine the resulting differential constraints on \(f,g\).
+8. Attempt a complete local classification.
+9. Identify all exceptional branches, degenerate cases and singularities.
+10. Determine whether global smoothness on \(\mathbb R^2\) excludes every nonquadratic branch.
+
+A reported intermediate relation is
+
+\[
+f''=(az+b)f'''.
+\]
+
+Treat this as a conjectured consequence, not a supplied hypothesis.
+
+Do not discard branches by dividing by a potentially vanishing quantity.
+
+If you cannot complete the classification, return the exact reduced equations and identify the first unresolved implication.
+
+---
+
+## 10. Mandatory polarization antibody
+
+The following inference is false in general:
+
+\[
+u(t)^\top M u(t)=0
+\quad\forall t
+\]
+
+implies
+
+\[
+u(s)^\top M u(t)=0
+\quad\forall s,t.
+\]
+
+A supplied counterexample is
+
+\[
+M=\operatorname{diag}(1,1,-1),
+\]
+
+\[
+u(t)=(1-t^2,2t,1+t^2).
+\]
+
+### Task I — Determine the valid replacement
+
+Verify the counterexample exactly.
+
+Then establish the conditions under which a holomorphic map
+
+\[
+u:U\subseteq\mathbb C\to\mathbb C^n
+\]
+
+and a fixed Hermitian matrix \(M\) satisfy
+
+\[
+u(z)^\dagger M u(z)=0
+\quad\forall z\in U
+\]
+
+imply
+
+\[
+u(w)^\dagger M u(z)=0
+\quad\forall z,w\in U.
+\]
+
+Audit:
+
+- Connectedness.
+- Holomorphicity.
+- Fixed versus variable \(M\).
+- Real-analytic versus complex-holomorphic maps.
+- Local versus global conclusions.
+- Degenerate Hermitian forms.
+
+Derive the appropriate dimension bound when \(M\) has signature \((p,q)\) and nontrivial radical.
+
+Extract a reusable theorem and a reusable counterexample antibody.
+
+---
+
+## 11. Physical interpretation boundary
+
+The originating research has not supplied the full Hamilton–Jacobi or Van Vleck derivation underlying the obstruction coefficients.
+
+The sixth-order temporal coefficient \(\mathcal O_6\) is also not supplied.
+
+### Task J — Identify the missing information
+
+Determine exactly what additional definitions, hypotheses and expansion data would be required to derive \(\mathcal O_6\) independently.
+
+Do not invent an underlying temporal evolution equation and attribute it to the originating research.
+
+If the available information is insufficient to determine \(\mathcal O_6\), prove or explain the underdetermination.
+
+Distinguish:
+
+- Mathematical identities involving the supplied differential expressions.
+- Physical identification of those expressions as temporal obstruction coefficients.
+- Completeness of the temporal expansion.
+- Analytic remainder estimates.
+- Exact physical solution classification.
+
+The following obligations remain open unless you actually discharge them from explicitly stated premises:
+
+- Analytic completeness of \(\mathcal O_2,\mathcal O_4\).
+- Remainder estimates.
+- Independent derivation of \(\mathcal O_6\).
+- Sixth-order elimination of all surviving local families.
+- General local classification in \(d\ge3\).
+
+---
+
+# REQUIRED OUTPUT
+
+## 1. Executive mathematical verdict
+
+Provide a compact table:
+
+| Claim | Evidence status | Hypotheses | Result | Residual obligation |
+
+## 2. Main theorem
+
+State the strongest genuinely established theorem obtained during this investigation.
+
+Provide a complete proof.
+
+Prefer one substantial general theorem over twenty disconnected observations.
+
+## 3. Adversarial report
+
+For every supplied claim that fails or requires qualification:
+
+- Original statement.
+- Exact failure.
+- Counterexample or missing implication.
+- Minimal repaired statement.
+- Proof or remaining obligation.
+
+## 4. Exact computational witnesses
+
+Provide a standalone Python checker using exact arithmetic.
+
+Include positive examples, negative controls, degenerate cases and mutation tests.
+
+Report actual execution status. If execution is unavailable, label the checker UNVERIFIED.
+
+## 5. Operad extraction
+
+For every reusable mathematical operation, provide:
+
+- Identifier.
+- Input presentation.
+- Admissibility hypotheses.
+- Obstruction signature.
+- Transformation.
+- Output presentation.
+- Verification condition.
+- Termination condition.
+- Failure condition.
+- Composition conditions.
+- Minimal exact example.
+- Counterexample to misuse.
+
+Do not build software infrastructure.
+
+## 6. Antibody extraction
+
+For every discovered invalid inference, provide:
+
+- Identifier.
+- Forbidden inference.
+- Minimal counterexample.
+- Detection predicate.
+- Correct replacement.
+- Conditions under which the replacement is valid.
+
+## 7. Claim ledger
+
+Separate all results into:
+
+- PROVED.
+- CHECKED.
+- DERIVED.
+- CONDITIONAL.
+- REFUTED.
+- CONJECTURE.
+- OPEN.
+- UNVERIFIED.
+
+## 8. Final research compression
+
+Conclude with:
+
+- The single strongest mathematical result.
+- The single most reusable mathematical operation.
+- The single most dangerous invalid inference.
+- The smallest remaining obstruction.
+- The next mathematical problem that should be attacked.
+
+Do not conclude with generic recommendations, speculative physical unification or an invitation to continue.
+
+Exhaust the mathematics available from the supplied premises.

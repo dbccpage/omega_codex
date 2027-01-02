@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "A5-POLY-TO-ENTIRE-LEAKAGE",
+  "scope": "Reject promoting polynomial rigidity (CAW-20) to entire nonpolynomial rigidity in d>=3 without excluding cross-degree coupling.",
+  "evidence": "In the Almansi expansion, the cross-degree block Q_N has det Q_N<0, so infinite series in d>=3 can couple degrees even when every finite homogeneous top degree is positive under ball integration.",
+  "open_obligations": "Determine whether entire nonpolynomial biharmonic potentials in d>=3 can satisfy R[V]=0."
+}

@@ -1,0 +1,143 @@
+# Task: Produce Four Lean 4.35.0 Core Modules Upgrading ANA-301
+
+You have NO access to the originating repository. Everything you need is specified below.
+Write complete, clean, idiomatic Lean 4.35.0 code using **Lean 4 core ONLY** (no `Mathlib`, no `Batteries`, no external packages, no `sorry`, no `admit`, no newly declared `axiom`). Every theorem's `#print axioms` must stay within `{propext, Classical.choice, Quot.sound}`.
+
+**Reporting discipline:** Clearly distinguish generated Lean code from compiled code. If you do not have access to a Lean 4.35.0 compiler, state explicitly that the code is **UNCOMPILED** and flag any tactic steps that are sensitive to Lean 4.35.0 (`grind`, `omega`, `decide`, `Rat` lemmas).
+
+## Package & Toolchain
+
+- Toolchain: `leanprover/lean4:v4.35.0`
+- `lakefile.toml` currently has:
+  ```toml
+  name = "ANA301"
+  version = "0.1.0"
+  defaultTargets = ["MultidimObstruction", "MultidimRigidity"]
+
+  [[lean_lib]]
+  name = "MultidimObstruction"
+  srcDir = "."
+  roots = ["MultidimObstruction", "MultidimRigidity"]
+  ```
+- Output the updated `lakefile.toml` adding the four new modules below to both `roots` and `defaultTargets`, and keep `MultidimObstruction.lean` and `MultidimRigidity.lean` unmodified.
+
+## Exact Exported API Available for `import MultidimRigidity`
+
+From `MultidimObstruction.lean` (`namespace ANA301.MultidimObstruction`):
+- `abbrev Mono := Nat × Nat × Rat`  -- `(i, j, c)` represents `c * x^i * y^j`
+- `abbrev Poly2 := List Mono`
+- `def eval (p : Poly2) (x y : Rat) : Rat`
+- `def derivX (p : Poly2) : Poly2`
+- `def derivY (p : Poly2) : Poly2`
+- `def lap (p : Poly2) : Poly2`
+
+From `MultidimRigidity.lean` (`namespace ANA301.MultidimRigidity`, opens `ANA301.MultidimObstruction`):
+- `def coeff (p : Poly2) (i j : Nat) : Rat`
+- `def Phi (C : Nat → Nat → Rat) (i j : Nat) : Rat`
+- `def scale (c : Rat) (q : Poly2) : Poly2` (with `theorem coeff_scale (c : Rat) (q : Poly2) (i j : Nat)`)
+- `def Tlist (r : Nat) (p : Poly2) : Poly2`
+- `def Ulist (r : Nat) (p : Poly2) : Poly2`
+- `def Wlist (r : Nat) (p : Poly2) : Poly2`
+- `def Rlist (p : Poly2) : Poly2 := scale 24 (Tlist 2 p) ++ scale 6 (Ulist 3 p) ++ scale 17 (Wlist 1 p)`
+- `def twopow : Nat → Rat` (`theorem twopow_succ`, `theorem twopow_ne_zero (k : Nat) : twopow k ≠ 0`)
+- `def lapIter : Nat → Poly2 → Poly2`
+- `theorem lapIter_coeff_zero (q : Poly2) (h : ∀ i j, coeff q i j = 0) (k : Nat) : ∀ i j, coeff (lapIter k q) i j = 0`
+- `theorem coeff_lap_phi (q : Poly2) (i j : Nat) : coeff (lap q) i j = Phi (coeff q) i j`
+- `theorem Phi_linear3 (c1 c2 c3 : Rat) (F1 F2 F3 : Nat → Nat → Rat) (i j : Nat) : Phi (fun i j => c1 * F1 i j + c2 * F2 i j + c3 * F3 i j) i j = c1 * Phi F1 i j + c2 * Phi F2 i j + c3 * Phi F3 i j`
+- `theorem Phi_const_mul (c : Rat) (F : Nat → Nat → Rat) (i j : Nat) : Phi (fun i j => c * F i j) i j = c * Phi F i j`
+- `theorem Phi_Tlist (r : Nat) (p : Poly2) (hBih : ∀ i j, coeff (lap (lap p)) i j = 0) (i j : Nat) : Phi (coeff (Tlist r p)) i j = coeff (Wlist r p) i j + 2 * coeff (Tlist (r + 1) p) i j`
+- `theorem Phi_Ulist (r : Nat) (p : Poly2) (i j : Nat) : Phi (coeff (Ulist r p)) i j = 2 * coeff (Tlist r p) i j + 2 * coeff (Ulist (r + 1) p) i j`
+- `theorem Phi_Wlist (r : Nat) (p : Poly2) (hBih : ∀ i j, coeff (lap (lap p)) i j = 0) (i j : Nat) : Phi (coeff (Wlist r p)) i j = 2 * coeff (Wlist (r + 1) p) i j`
+- `theorem coeff_Tlist_zero_zero (r : Nat) (p : Poly2)`
+- `theorem coeff_Ulist_zero_zero (r : Nat) (p : Poly2)`
+- `theorem coeff_Wlist_zero_zero (r : Nat) (p : Poly2)`
+- `theorem coeff_eq_zero_of_Ulist_zero (p : Poly2) (a b : Nat) (hU : coeff (Ulist (a + b) p) 0 0 = 0) : coeff p a b = 0`
+- `theorem sq_nonneg_rat (z : Rat) : 0 ≤ z * z`
+- `theorem sum_nonneg_of_forall {l : List Rat} (hl : ∀ a ∈ l, 0 ≤ a) : 0 ≤ l.sum`
+- `theorem sum_eq_zero_of_forall {α : Type} (l : List α) (f : α → Rat) (h : ∀ a ∈ l, f a = 0) : (l.map f).sum = 0`
+
+(Do NOT assume any other lemma name from `MultidimRigidity.lean` unless you define it yourself.)
+
+## Module 1: `ConeExhaustion.lean` (`namespace ANA301.ConeExhaustion`, core only)
+
+1. Define a minimal `PointedConvexCone` structure over a real-like ordered module (parameterized over a `Type` with `zero`, `add`, `neg`, `smul : Rat → A → A`, linearity laws, `mem : A → Prop`, closed under `+`, `Rat ≥ 0` scaling, and pointed: `mem x → mem (-x) → x = 0`). Keep the interface minimal and clean (prefer `Fin p → A` and `Fin p → Fin p → Rat` rather than Mathlib `Matrix`).
+2. Prove the **Abstract Cone-Exhaustion Theorem (`OP-EXH`)**:
+   - Given linear `L : A → A`, observable sequence `X : Nat → Fin p → A`, partition `isPos : Fin p → Bool`, constant transition `Amat : Fin p → Fin p → Rat` with `L (X r i) = ∑_j Amat i j • X (r+1) j`, initial `c : Fin p → Rat` with `∑_i c i • X 0 i = 0`.
+   - Prove the transport lemma by induction on `k`: `L^k (∑_i c i • X 0 i) = ∑_i (iterTranspose Amat k c i) • X k i`.
+   - Given finite mixed-term exhaustion `∀ i, isPos i = false → X kStar i = 0` and terminal cone domination `∃ cTilde ≥ 0, (∑_{i∈P} c_kStar(i) • X kStar i - ∑_{i∈P} cTilde(i) • X kStar i) ∈ C`, prove that `X kStar i = 0` for every `i ∈ P` with `cTilde i > 0`.
+3. Instantiate with a concrete **finite-dimensional `4×4` `Rat` PSD-cone matrix example**:
+   - `S = [[0,1,0,0],[0,0,1,0],[0,0,0,1],[0,0,0,0]]`,
+   - `N0 = [[0,0,1,0],[0,0,2,0],[0,0,-1,0],[0,0,0,0]]`,
+   - `M0 = [[1,2,3,4],[0,-1,2,1],[3,0,1,-2],[1,1,0,1]]`,
+   - `L(X) = Sᵀ X S`, `M_r = M0 * S^r - r * N0 * S^r`, `N_r = N0 * S^r`, `U_r = M_rᵀ M_r`, `T_r = M_rᵀ N_r + N_rᵀ M_r`, `W_r = N_rᵀ N_r`.
+   - Prove `L(U_r) = U_{r+1} + T_{r+1} + W_{r+1}`, `L(T_r) = T_{r+1} + 2 W_{r+1}`, `L(W_r) = W_{r+1}` for `r = 0,1,2`, `T_2 = 0`, `L^2(10 T_0 + U_0 + W_0) = U_2 ≠ 0`, and exhibit an explicit vector `v : Fin 4 → Rat` with `vᵀ (10 T_0 + U_0 + W_0) v < 0` (proving indefiniteness before exhaustion).
+
+## Module 2: `ParametricExhaustion.lean` (`namespace ANA301.ParametricExhaustion`, `import MultidimRigidity`)
+
+1. Define `RlistParam (a b c : Rat) (p : Poly2) : Poly2 := scale a (Tlist 2 p) ++ scale b (Ulist 3 p) ++ scale c (Wlist 1 p)`.
+2. Define exact recurrence coefficients:
+   - `alpha (a b : Rat) (k : Nat) : Rat := a + b * k`
+   - `gamma (a b c : Rat) : Nat → Rat` by recursion (`gamma a b c 0 = c`, `gamma a b c (k+1) = gamma a b c k + (a + b * k) / 2`), and prove closed form `gamma a b c k = c + a * k / 2 + b * (k * (k - 1) / 2) / 2`.
+   - `PsiCParam (a b c : Rat) (k : Nat) (p : Poly2) (i j : Nat) : Rat`.
+3. Prove `Phi_PsiCParam`, `iter_PsiCParam`, and `PsiCParam_eq_zero` directly reusing `Phi_linear3`, `Phi_const_mul`, `Phi_Tlist`, `Phi_Ulist`, `Phi_Wlist`, `coeff_lap_phi`, `lapIter_coeff_zero`, `twopow_ne_zero`.
+4. Define the 2D Fischer constant and effective multiplier:
+   - `kappa2 (M : Nat) : Rat := ((M + 1 : Nat) : Rat) * ((M + 2 : Nat) : Rat) / (4 * M + 4)`
+   - `E2 (a b c : Rat) (k : Nat) : Rat := b * kappa2 (k + 1) + gamma a b c k`
+   - Prove `polynomial_rigidity_param` and `laplacian_polynomial_rigidity_param` for `(a b c : Rat)` under `0 < b` and `∀ k, 0 ≤ gamma a b c k` (and note the stronger `E2 > 0` threshold cleanly).
+   - Specialize to `(a, b, c) = (24, 6, 17)` verifying exact agreement with `gamma 24 6 17 k ≥ 17 > 0`.
+5. Prove exact algebraic values and boundary counterexamples (using exact `Rat` arithmetic):
+   - `E2 (-5/2) 1 (1/8) 0 = 7/8`, `E2 (-5/2) 1 (1/8) 1 = -1/8`, `E2 (-5/2) 1 (1/8) 2 = -5/8`, `E2 (-5/2) 1 (1/8) 3 = -5/8`, `E2 (-5/2) 1 (1/8) 4 = -1/8`, `E2 (-5/2) 1 (1/8) 5 = 7/8`.
+   - Counterexamples with `Δ²V = 0`, `R_{a,b,c}[V] = 0`, and nonzero degree-≥3 coefficient:
+     - `b = 0`: `V = x³ - 3xy²` (for arbitrary `a c : Rat`).
+     - `c = -3/4`: `V = (x² + y²) * x`, `b = 1` (for arbitrary `a : Rat`).
+     - `(-2, 1, 0)`: `V = x⁴ - y⁴`.
+     - `(-2, 1, -1/4)`: `V = (x⁴ - y⁴) + (1/4) * (x⁴ - 6x²y² + y⁴)` (check exact cross-term cancellation: `T2 = 288(x²+y²) + 576λ(x²-y²)`, `U3 = (576+2304λ²)(x²+y²) + 1152λ(x²-y²)`, `W1 = 576(x²+y²)`, leaving `R_{-2b,b,c} = 576(4bλ² + c)(x²+y²)`).
+   - **Exhaustion-failure vs quartic-rigidity separation** at `(-5/2, 1, 1/8)`:
+     - Prove that for ALL `ar ai br bi : Rat`, if `P4(x,y) = Re((ar + i·ai)(x - iy)(x + iy)³ + (br + i·bi)(x + iy)⁴)` satisfies `R_{-5/2,1,1/8}[P4] ≡ 0` (explicit formula: `(-72(ar²+ai²) + 2304(br²+bi²))(x²+y²) - 288·Re((ar-i·ai)(br+i·bi)(x+iy)²)`), then `ar = 0 ∧ ai = 0 ∧ br = 0 ∧ bi = 0`.
+     - Also prove `R_{-5/2,1,1/8}[x⁴ - y⁴] = -72(x² + y²)` and `Δ(R_{-5/2,1,1/8}[x⁴ - y⁴]) / 2 = -144 < 0`.
+
+## Module 3: `DepthSeparation.lean` (`namespace ANA301.DepthSeparation`, core only)
+
+1. Define a minimal `ObstructionSystem V` with `target : V → Prop` and `ker : Nat → V → Prop` (monotone decreasing: `ker (n+1) v → ker n v`).
+2. Define:
+   - `HasFiniteClosure (S : ObstructionSystem V) (n : Nat) : Prop := ∀ v, S.ker n v ↔ S.target v`
+   - `IsMinimalClosureDepth (S : ObstructionSystem V) (n : Nat) : Prop`
+   - `ExtractionSystem` parameterized by `(O_avail, T_step, IsDecisive)` (explicitly capturing language dependence of `τ`).
+3. Prove concrete abstract witnesses for:
+   - Language dependence of `τ` (same `V`, `target`, `O`, two step systems `T1`, `T2` yielding `τ1 = N - 3` and `τ2 = 1`).
+   - All five separation regimes:
+     1. Small `ν`, arbitrarily large finite `τ` (`ν = 2`, `τ = M` for any `M : Nat`).
+     2. Fixed `ν`, unbounded object-dependent `τ` (finite for each `v`, no uniform bound).
+     3. Finite `τ = 1` with unbounded per-step cost parameter.
+     4. Infinite `ν` with `∀ v, (∀ n, ker n v) ↔ target v` (`⋂ K_n = Q`).
+     5. Infinite `ν` with `∃ v, (∀ n, ker n v) ∧ ¬ target v` (`⋂ K_n ⊃neq Q`).
+   - Arbitrary large `ν = m` with `τ = 0` (confirming independence of `ν` and `τ`).
+
+## Module 4: `PolarizationAndGoursat.lean` (`namespace ANA301.PolarizationAndGoursat`, core only)
+
+1. Exact `5×5` `Rat` congruence for `M5`:
+   - `M5 = [[172,48,0,0,0],[48,12,0,0,0],[0,0,0,0,12],[0,0,0,12,0],[0,0,12,0,0]]`
+   - `P = [[1,0,0,0,0],[12/43,1,0,0,0],[0,0,1,0,1],[0,0,0,1,0],[0,0,1,0,-1]]`
+   - `D = diag(172, -60/43, 6, 12, -6)`
+   - Prove `P * D * Pᵀ = M5`, `det P = -2 ≠ 0` (or explicit inverse `P⁻¹` with `P * P⁻¹ = I` and `P⁻¹ * P = I`), and count `(#pos, #neg) = (3, 2)`.
+2. Exact algebraic verification of `R = 2 uᴴ M5 u` on a representative polynomial pair `(f, g)` over `ℚ[i]` (minimal `structure QGaussian` with `re im : Rat`).
+3. Exact `AB-POL` / `A6` counterexample:
+   - `M = diag(1, 1, -1)`, `u(t) = (1 - t², 2t, 1 + t²)`.
+   - Prove `∀ t : Rat, u(t)ᵀ M u(t) = 0` and `∀ s t : Rat, u(s)ᵀ M u(t) = -2 * (s - t)²`, plus witness `u(0)ᵀ M u(1) = -2 ≠ 0`.
+4. Exact verification of `V_G1` in `ℚ[s]/(s² - 6)` (minimal `structure QS6` with `a b : Rat` representing `a + b√6`):
+   - `V_G1(x,y) = ((6 - s)x⁴ - 36x²y² + (6 + s)y⁴) / (x² + y²)³`.
+   - Using cleared denominators (so everything stays exact in `QS6` polynomials without division), prove:
+     - `Δ² V_G1 = 0` identically (numerator vanishes as polynomial in `x, y` over `QS6`),
+     - `R[V_G1] = 0` identically (numerator vanishes),
+     - `U_3[V_G1](1, 0) ≠ 0`,
+     - `T_2[V_G1](1, 0) < 0` (using exact rational bound `2 < s < 3`).
+
+## Explicit Out-of-Scope Fence
+
+Do NOT attempt to fake or axiomatize:
+- Elliptic regularity (`C⁴ → C^ω`),
+- Holomorphic identity theorem / complex Wirtinger polarization,
+- Polynomial identity theorem (analytic open-set → formal coefficientwise),
+- Divergence–Euler ball integration over `ℝ^d`.
+
+State clearly in file header comments which parts are pure formal algebra/combinatorics and which analytic bridges remain outside Lean 4 core.

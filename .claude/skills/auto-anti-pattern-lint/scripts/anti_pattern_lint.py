@@ -35,7 +35,7 @@ REQUIRED_CATALOGS = (
 )
 
 #: New patterns go in the first root. The second holds the earlier estate.
-PATTERN_ROOTS = ("omega_engine/moscow/operads/patterns", "omega_engine_operads/patterns")
+PATTERN_ROOTS = ("omega_engine/moscow/operads/encyclopedia/patterns", "omega_engine_operads/patterns")
 
 IGNORED_DIRS: Set[str] = {
     ".git",

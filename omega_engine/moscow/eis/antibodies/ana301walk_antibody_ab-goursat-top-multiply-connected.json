@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "AB-GOURSAT-TOP",
+  "scope": "Reject assuming every biharmonic function on an open subset U of R^2 admits a global single-valued Goursat representation Re(zbar*f(z)+g(z)) on U without verifying simple connectedness.",
+  "evidence": "V(x,y)=log(x^2+y^2) is harmonic (hence biharmonic) and single-valued on U=R^2\\{0}, whereas g(z)=2log(z) is multi-valued around the origin.",
+  "open_obligations": "Apply Goursat only on simply connected open subsets U_0 subset U and analytically continue the single-valued derivative f''=(1/2)d_z(Delta V)."
+}

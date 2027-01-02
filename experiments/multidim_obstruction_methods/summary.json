@@ -1,0 +1,72 @@
+{
+  "authority_effect": "None",
+  "expedition": "ana301_multidim_obstruction_methods",
+  "calls": 1,
+  "queued": 2,
+  "host_statuses": {
+    "checked": 1,
+    "not_run": 2
+  },
+  "antibody_count": 14,
+  "operad_count": 10,
+  "canonical_copies": {
+    "prompts": "omega_engine/moscow/pciv/prompts/",
+    "responses": "omega_engine/moscow/pciv/responses/",
+    "antibodies": "omega_engine/moscow/eis/antibodies/",
+    "operads": "omega_engine/moscow/operads/encyclopedia/operads/"
+  },
+  "source_documents_preserved": [
+    "README.md"
+  ],
+  "rounds": [
+    {
+      "round": "AW-001",
+      "basin": "obstruction_exhaustion",
+      "status": "answered",
+      "host_status": "checked",
+      "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+      "response_sha256": "538622f43c09e9e6de5a94db02a06f3459637a34880269ca4a4465a671af431f",
+      "statement": "Consolidated analysis of ANA-301 remaining obligations: parametric differential exhaustion R_{a,b,c}, sharp Fischer-norm bound E(d,k;a,b,c), Abstract Cone-Exhaustion Theorem (OP-EXH), nu/tau depth separation, holomorphic polarization radical bound, and 2D local/global classification into Family 1 (mu=-5) and Family 2 (|mu+4|^2=5/3)."
+    },
+    {
+      "round": "AW-002",
+      "basin": "lean4_formalization",
+      "status": "not_run",
+      "host_status": "not_run",
+      "prompt_sha256": "0ac11ae8cde0a430ab992f1c76dd76ae39872daf85a6c0f8cc7eced74d1f1cb6",
+      "response_sha256": null,
+      "statement": "Self-contained prompt for a Lean 4.35.0 core-only model to produce the four modular upgrade files targeting the existing ANA301 Lake package."
+    },
+    {
+      "round": "AW-003",
+      "basin": "next_breakthrough",
+      "status": "not_run",
+      "host_status": "not_run",
+      "prompt_sha256": "e077b467c230bd945aa3f56bd0dce5c409ab7bac3b88785bcadfc45197038ef0",
+      "response_sha256": null,
+      "statement": "Self-contained prompt targeting the next breakthrough of ANA-301 and Research Walk 001."
+    }
+  ],
+  "deleted_duplicates": [
+    {
+      "path": "ana301_remaining_obligations_prompt.md",
+      "preserved_in": [
+        "AW-001/prompt.txt",
+        "AW-001/prompt.yaml",
+        "prompts/ana301walk_prompt_remaining-obligations.yaml"
+      ]
+    },
+    {
+      "path": "ana301_remaining_obligations_response.md",
+      "preserved_in": [
+        "AW-001/response.md",
+        "AW-001/response.yaml",
+        "responses/ana301walk_response_remaining-obligations.yaml"
+      ]
+    }
+  ],
+  "rule_count": 6,
+  "pattern_count": 4,
+  "skill_count": 2,
+  "antiskill_count": 3
+}

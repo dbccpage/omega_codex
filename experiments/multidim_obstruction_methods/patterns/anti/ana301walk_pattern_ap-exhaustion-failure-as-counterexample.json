@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "AP-EXHAUSTION-FAILURE-AS-COUNTEREXAMPLE",
+  "kind": "pattern_anti",
+  "dual": "ana301walk_pattern_hp-explicit-zero-witness.json",
+  "scope": "Anti-pattern morphism: detects treating E(d,k;a,b,c)<0 (failure of a sufficient positivity certificate) as proof that a nonquadratic counterexample exists.",
+  "evidence": "At d=2, (a,b,c)=(-5/2,1,1/8), E(2,1)=-1/8<0 yet exact SymPy expansion of P_4=Re(alpha*zbar*z^3+beta*z^4) forces alpha=beta=0 via angular-mode splitting.",
+  "open_obligations": "Check k=2,3,4 (degrees 5,6,7) at (-5/2,1,1/8) in AW-003."
+}

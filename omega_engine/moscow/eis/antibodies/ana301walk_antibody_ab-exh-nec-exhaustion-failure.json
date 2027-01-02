@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "AB-EXH-NEC",
+  "scope": "Reject inferring existence of a nonquadratic counterexample solely from failure of a sufficient exhaustion positivity certificate (E(d,k;a,b,c)<0).",
+  "evidence": "In d=2 at (a,b,c)=(-5/2,1,1/8), E(2,1)=-1/8<0 causes exhaustion to fail at k=1 (R[x^4-y^4]=-72(x^2+y^2)), yet exact SymPy expansion of P_4=Re(alpha*zbar*z^3+beta*z^4) yields (-72|alpha|^2+2304|beta|^2)(x^2+y^2)-288Re(conj(alpha)*beta*z^2), forcing alpha=beta=0.",
+  "open_obligations": "Check homogeneous degrees N=5,6,7 (k=2,3,4) at (-5/2,1,1/8) in d=2 and determine the exact rigidity threshold inside the negative-dip pocket."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "A9-FINITE-INSTANCE-NOT-PROOF",
+  "scope": "Reject treating finite symbolic checks or specific polynomial instances as proofs of arbitrary-dimensional or arbitrary-degree theorems.",
+  "evidence": "Ball-identity checks on two quartics (d=2,3) and Goursat checks at (3/2,-5/3) corroborate identities at tested instances but do not substitute for general written derivations or Lean 4 formalizations.",
+  "open_obligations": "Keep written derivations, exact executable checks, and Lean 4 formal proofs separated as distinct evidence tiers in claim ledgers."
+}

@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "SKILL-CONE-EXHAUSTION-CERTIFICATION",
+  "kind": "skill",
+  "dual": "ana301walk_antiskill_exhaustion-without-cone-check.json",
+  "scope": "Transform an indefinite linear obstruction c^T X_0=0 into a decisive pointed-cone certificate by verifying transition L(X_r)=A X_{r+1}, finite mixed-channel exhaustion k*, pointedness of C, and terminal cone domination.",
+  "evidence": "Successfully applied to parametric biharmonic exhaustion R_{a,b,c} (AW-001 Theorem 2.1 Part II) and finite Sym_4(R) PSD-cone matrix exhaustion (AW-001 Section 4).",
+  "open_obligations": "Compile ConeExhaustion.lean and ParametricExhaustion.lean (AW-002); extend with Zeno detector in AW-003."
+}

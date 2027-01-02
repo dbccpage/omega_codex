@@ -14,7 +14,7 @@ families: [techne, quality, lean4]
 **AuthorityEffect:** None
 
 Specialist skill for the Lean 4 catalogs. `AP_LN_001` to `AP_LN_004` are in `omega_engine_operads/patterns/anti/lean4/`.
-`AP_LN_005` and later are in `omega_engine/moscow/operads/patterns/anti/lean4/`. The healthy patterns are in the
+`AP_LN_005` and later are in `omega_engine/moscow/operads/encyclopedia/patterns/anti/lean4/`. The healthy patterns are in the
 `helpful/lean4/` folder beside each. OEAUTOP calls this package on every run.
 
 ## Canonical Anti-Patterns

@@ -1,0 +1,81 @@
+# Research Mission: Next Breakthrough for ANA-301 & Obstruction-Exhaustion Calculus
+
+You are an independent mathematical researcher and adversarial proof constructor. You have NO access to the originating repository; everything needed is contained below.
+
+## 1. Established Background & Exact Setting
+
+Let $U\subseteq\mathbb R^d$ ($d\ge1$) be a connected open domain and $V\in C^5(U)$ a stationary potential. Let $X(t,y,p)$ solve
+$$
+m\ddot X = -\nabla V(X), \qquad X(0,y,p)=y, \qquad \dot X(0,y,p)=p/m \qquad (m>0).
+$$
+On a regular direct branch define $J = D_p X$, $a = (\det J)^{-1/2}$, and the moving-ray obstruction observable
+$$
+\Omega_V(t,y) := \left.\frac{\Delta_x a}{a}\right|_{x=X(t,y,0)} = \mathcal O_2(y)\,t^2 + \mathcal O_4(y)\,t^4 + \mathcal O_6(y)\,t^6 + o(t^6),
+$$
+where the Laplacian $\Delta_x$ is taken in the endpoint coordinates $x$ *before* evaluating on the central ray $x=X(t,y,0)$.
+
+**Previously derived first two coefficients (treat as conditional inputs to be re-verified when computing $\mathcal O_6$):**
+$$
+\mathcal O_2(y) = \frac{\Delta^2 V(y)}{40m},
+$$
+$$
+\mathcal O_4(y) = \frac{1}{m^2}\left[
+-\frac{1}{168}\nabla V\cdot\nabla(\Delta^2 V)
++\frac{1}{168}\langle D^2 V, D^2\Delta V\rangle
++\frac{1}{672}\|D^3 V\|^2
++\frac{17}{4032}\|\nabla\Delta V\|^2
+\right].
+$$
+(At $d=1$, $1/672 + 17/4032 = 23/4032$, recovering $23(V''')^2/(4032m^2)$. Evaluating at the fixed endpoint $x=y$ instead of the moving ray drops $-\frac{1}{120}\nabla V\cdot\nabla(\Delta^2 V)$ and turns $-1/168$ into $+1/420$.)
+
+On the biharmonic class $\Delta^2 V = 0$ (which upgrades $C^4\to C^\omega$ locally), writing $Q=\Delta V$, $T_r=\langle D^rV,D^rQ\rangle$, $U_r=\|D^rV\|^2$, $W_r=\|D^rQ\|^2$, we have $R := 4032m^2\mathcal O_4 = 24T_2 + 6U_3 + 17W_1$.
+
+**What is already established (with known scope):**
+1. **Parametric differential exhaustion:** For $R_{a,b,c}=aT_2+bU_3+cW_1$ on $\ker(\Delta^2)$,
+   $$
+   2^{-k}\Delta^k R_{a,b,c} = (a+bk)T_{k+2} + bU_{k+3} + \left(c+\frac{a}{2}k+\frac{b}{2}\binom{k}{2}\right)W_{k+1}.
+   $$
+   For harmonic polynomial $Q=\Delta V$ of degree $M\ge1$, $U_{M+2}[V](x)\ge \kappa(d,M)W_M[V]$ pointwise with $\kappa(d,M)=\frac{(M+1)(M+2)}{4M+2d}$. Exhaustion is decisive for all polynomial $Q$ iff (normalizing $b>0$) $E(d,k;a,b,c):=b\kappa(d,k+1)+\gamma_k>0$ for all $k\ge0$. This gives polynomial-Laplacian rigidity for $(24,6,17)$ in all $d\ge1$.
+2. **Separation of exhaustion failure from rigidity failure:** At $d=2, (a,b,c)=(-\frac{5}{2},1,\frac{1}{8})$, $E(2,k)=\frac{2k^2-10k+7}{8}$ is negative for $k\in\{1,2,3,4\}$ ($-\frac{1}{8},-\frac{5}{8},-\frac{5}{8},-\frac{1}{8}$) and positive for $k=0$ and $k\ge5$. At $k=1$, exhaustion fails ($R[x^4-y^4]=-72(x^2+y^2)$), yet NO nonzero homogeneous biharmonic quartic $P_4=\operatorname{Re}(\alpha\bar z z^3+\beta z^4)$ satisfies $R[P_4]=0$, because $R[P_4]=(-72|\alpha|^2+2304|\beta|^2)(x^2+y^2)-288\operatorname{Re}(\bar\alpha\beta z^2)$ splits across orthogonal angular modes.
+3. **Complete local & global 2D classification of $\ker(\Delta^2)\cap\ker(R)$:** On simply connected $U_0\subseteq\mathbb R^2$, writing $V=\operatorname{Re}(\bar z f(z)+g(z))$, $R[V]=2\mathbf u^\dagger M_5\mathbf u$ where $M_5$ is Hermitian of signature $(3,2)$. Holomorphic polarization yields $\dim_{\mathbb C}\operatorname{span}\mathbf u(U_0)\le2$, forcing $f''=(az+b)f'''$ and leaving exactly two nonquadratic families (up to $c_{\mathrm{iso}}|w|^2+\text{affine}$ and translation/rotation/scaling):
+   - **Family 1 (rational, single-valued on $\mathbb R^2\setminus\{z_0\}$):** $\mu=-5$, $f''(w)=Cw^{-5}$, $g'''(w)=Aw^{-5}$ with $C\ne0$, $|A|^2=\frac{2}{3}|C|^2$, giving $V=\operatorname{Re}\!\left(\frac{C}{12}\frac{\bar w}{w^3}-\frac{A}{24}\frac{1}{w^2}\right)+c_{\mathrm{iso}}|w|^2+\text{affine}$. Contains $V_{G1}=\frac{(6-\sqrt6)x^4-36x^2y^2+(6+\sqrt6)y^4}{(x^2+y^2)^3}$ ($C=72, A=24\sqrt6$).
+   - **Family 2 (complex-power / spiral circle):** $|\mu+4|^2=\frac{5}{3}$, $f''(w)=Cw^\mu$ ($C\ne0$), $g''=g'''=0$, giving $V=\operatorname{Re}\!\left(\frac{C}{(\mu+1)(\mu+2)}\bar w w^{\mu+2}\right)+c_{\mathrm{iso}}|w|^2+\text{affine}$. Real exponents: $\mu=-4\pm\frac{\sqrt{15}}{3}$.
+   Global smoothness on $\mathbb R^2$ excludes both families (singularity at $z_0$).
+4. **Abstract Cone-Exhaustion (`OP-EXH`) & depth separation ($\nu$ vs $\tau$):** Closure depth $\nu(d,U,\mathcal V;\mathcal O)$ counts obstruction stages needed to characterize $\mathcal Q$; extraction depth $\tau(V;\mathcal O_{\le n},\mathcal T,\mathcal C_{\mathrm{dec}})$ counts admissible transformations needed to extract a decisive certificate. On $V_{G1}$, $\tau=\infty$ under $\mathcal T_\Delta=\{\Delta\}$ because $T_{k+2}<0$ persists.
+
+## 2. Three Breakthrough Targets (Prioritize A, then B, then C)
+
+### Breakthrough A — Close 2D Local Closure at Order 6 (Independent Derivation of $\mathcal O_6$)
+1. Derive the **complete $O(d)$-invariant formula for $\mathcal O_6(y)$** on $\ker(\Delta^2)$ (and note which off-shell terms vanish when $\Delta^2V=0$) from the exact definition $\Omega_V(t,y)=\left.\Delta_x a/a\right|_{x=X(t,y,0)}$ by **two structurally independent routes**:
+   - **Route 1 (Variational flow / Jacobi ODEs):** Expand $X(t,y,p)$, $J(t,y,p)=D_p X$, $J^{-1}$, and $\Delta_x a/a$ directly on the moving ray $x=X(t,y,0)$ through $O(t^6)$.
+   - **Route 2 (Hamilton–Jacobi / Van Vleck endpoint action):** Expand the endpoint action $S(t,x,y)$, $a=(\det(-\partial_x\partial_y S))^{1/2}$, and $\Delta_x a/a$ evaluated at $x=X(t,y,0)$ through $O(t^6)$.
+2. Perform a **basis-completeness audit** of all $O(d)$-invariant scalar contractions at scaling weight (degree $3$ in $V$, $8$ spatial derivatives) modulo biharmonicity $\Delta^2V=0$ — plus linear/quadratic terms of weight $(2,6)$ if any exist (check exact dimensional scaling $[V/m]=L^2t^{-2}$, $[\Omega_V]=L^{-2}$, so $[\mathcal O_6]=L^{-2}t^{-6}$: confirm exact allowed `(powers of V, #derivatives)` pairs: $(1,6)$, $(2,8)$, $(3,10)$ — do NOT assume $(3,8)$ without checking!). Verify that the linear term vanishes or equals a known multiple of $\Delta^3V=0$ on $\ker(\Delta^2)$, verify exact agreement between Route 1 and Route 2, and verify reduction to the exact 1D $t^6$ coefficient of $\Omega_V(t,y)$ at $d=1$ (compute that 1D coefficient from scratch!).
+3. **Evaluate $\mathcal O_6$ in exact algebraic arithmetic** on:
+   - **Family 1** (all ratios $A/C$ with $|A|^2=\frac{2}{3}|C|^2$, explicitly checking $V_{G1}$ and the invariance under $c_{\mathrm{iso}}|w|^2+\text{affine}$ — watch out for whether $c_{\mathrm{iso}}\ne0$ couples into $\mathcal O_6$!).
+   - **Family 2** (the **entire circle** $\mu=-4+\sqrt{\frac{5}{3}}e^{i\psi}$, not just the two real roots!), checking character-independence splitting across distinct $(r^\alpha e^{in\theta})$ modes.
+4. Settle rigorously: does $\nu(2,U,C^\infty_{\mathrm{loc}};\mathcal O)=3$, OR does some member of Family 1 or Family 2 (possibly with $c_{\mathrm{iso}}\ne0$) survive $\mathcal O_6$? If a member survives, compute $\mathcal O_8$ or identify the exact obstruction family.
+
+### Breakthrough B — Attack 3D Local Classification of $\ker(\Delta^2)\cap\ker(R)$
+In $d=3$, Goursat holomorphicity is unavailable.
+1. Determine whether there exists ANY **genuinely non-cylindrical** (not reducible to a 2D Family 1/2 solution lifted along a line + quadratic in the extra coordinate) local smooth solution of $\Delta^2V=0, R[V]=0$ on a connected open set $U\subseteq\mathbb R^3$.
+2. Test concrete candidate families first (e.g., homogeneous degree-$\alpha$ biharmonic Almansi functions $r^\alpha(Y_\ell(\theta,\phi) + c\,Y_{\ell-2}(\theta,\phi))$ with negative $\alpha$ like $\alpha=-1,-2,-3$; axisymmetric functions $V(\rho,z)$; inversion-symmetric potentials via Kelvin transform). Note that Kelvin transform maps harmonic→harmonic and biharmonic→biharmonic ($r^{4-d}V(x/r^2)$): check how $R[V]$ behaves under inversion!
+3. If no counterexample is found, attempt a structural obstruction / prolongation proof (Cartan–Kähler involutivity, spherical-harmonic coupled ODE system, or dimension-3 signature/isotropy bound) and identify the exact first unresolved implication.
+4. If a non-cylindrical counterexample IS found, verify $\Delta^2V=0$, $R[V]=0$, non-cylindricality, and evaluate $\mathcal O_6$ (from Breakthrough A) on it.
+
+### Breakthrough C — Complete the Negative-Dip Pocket & Zeno-Detection Theory for `OP-EXH`
+1. Resolve homogeneous rigidity at $k=2,3,4$ (degrees $N=5,6,7$) for $(a,b,c)=(-\frac{5}{2},1,\frac{1}{8})$ in $d=2$ using exact angular-mode splitting, and determine the exact rigidity threshold for $R_{a,b,c}$ in $d=2$ for all homogeneous biharmonic polynomials of degree $N\ge4$.
+2. Formulate a **certified Zeno-obstruction / non-exhaustion criterion** for `OP-EXH`: given $L(\mathbf X_r)=A\mathbf X_{r+1}$ over a pointed cone $\mathcal C$, supply a computable sufficient condition proving that finite-$\tau$ exhaustion will *not* terminate (capturing $V_{G1}$'s persistent $T_{k+2}<0$ scaling) — OR a stronger hybrid operad combining `OP-EXH` with character/angular-mode splitting that terminates on cases where pure cone domination fails (like $(-\frac{5}{2},1,\frac{1}{8})$).
+
+## 3. Discipline & Required Output
+
+- **Evidence labels:** Use `PROVED`, `CHECKED`, `DERIVED`, `CONDITIONAL`, `REFUTED`, `CONJECTURE`, `OPEN`, `UNVERIFIED` strictly. Do not confuse written derivations, finite SymPy checks, and formal proofs.
+- **Exact arithmetic only:** Provide a standalone Python/SymPy script using exact integers/rationals/algebraic numbers (`raise RuntimeError(...)` guards that stay active under `python -O`), including mutation tests (perturb a coefficient by $1$ and assert failure). If you cannot execute Python, mark the script `UNVERIFIED`.
+- **Forbidden shortcuts:** Do not claim basis completeness from two-route agreement alone; do not infer $\mathcal O_6$ by differentiating $\mathcal O_4$ spatially; do not drop $c_{\mathrm{iso}}|w|^2$ terms without proving invariance; do not test only on real exponents or along a symmetry ray; do not promote a local failure to a global failure or vice versa.
+- **Deliverables:**
+  1. Compact executive verdict table (Claim, Status, Hypotheses, Result, Residual Obligation).
+  2. Complete derivation & basis-completeness audit of $\mathcal O_6$ (with exact 1D reduction check).
+  3. Exact evaluation of $\mathcal O_6$ on Family 1 (all $|A|^2=\frac{2}{3}|C|^2$, with $c_{\mathrm{iso}}$) and Family 2 (entire circle $|\mu+4|^2=\frac{5}{3}$, with $c_{\mathrm{iso}}$).
+  4. 3D non-cylindrical search/prolongation results (including Kelvin-transform analysis).
+  5. Exact resolution of $k=2,3,4$ at $(-\frac{5}{2},1,\frac{1}{8})$ in $d=2$ and the upgraded `OP-EXH` + Zeno-detector / mode-splitting theorem.
+  6. Standalone exact-arithmetic Python/SymPy verification script + mutation tests + actual execution status.
+  7. Updated claim ledger and single smallest remaining obstruction.

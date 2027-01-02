@@ -1,0 +1,23 @@
+{
+  "authority_effect": "None",
+  "round": "AW-002",
+  "step": 2,
+  "status": "not_run",
+  "basin": "lean4_formalization",
+  "prompt_file": "AW-002/prompt.yaml",
+  "prompt_sha256": "0ac11ae8cde0a430ab992f1c76dd76ae39872daf85a6c0f8cc7eced74d1f1cb6",
+  "response_file": null,
+  "response_sha256": null,
+  "target_package": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/lean4/",
+  "planned_modules": [
+    "ConeExhaustion.lean",
+    "ParametricExhaustion.lean",
+    "DepthSeparation.lean",
+    "PolarizationAndGoursat.lean"
+  ],
+  "verification": {
+    "status": "not_run",
+    "lean_compiled": false
+  },
+  "statement": "Self-contained prompt for a Lean 4.35.0 core-only model to produce the four modular upgrade files targeting the existing ANA301 Lake package."
+}
