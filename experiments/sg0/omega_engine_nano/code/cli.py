@@ -7,28 +7,44 @@ from pathlib import Path
 
 from .engine import NanoEngine, RunConfig, replay
 from .ledger import canonical, sha256_text
-from .prompts import build_prompt, load_plan
+from .prompts import build_prompt_package, load_plan, load_plan_metadata
 from .providers import OpenRouterProvider, RelayProvider, ScriptedProvider
 
 DEFAULT_PLAN = Path(__file__).resolve().parents[2] / "the_two_rules" / "plan.md"
 DEFAULT_QUESTION = "Can Aleph and Aperion survive a replacement of witnessed difference and a two-rule world?"
+DEFAULT_CONTEXT_CHARS = 10000
+
+
+def _campaign_id(plan_path: Path, config: RunConfig, metadata: dict) -> str:
+    payload = [
+        plan_path.read_text(encoding="utf-8"),
+        metadata.get("schema"),
+        vars(config),
+    ]
+    return sha256_text(canonical(payload))
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("preview", "offline", "relay", "openrouter", "replay"))
+    parser.add_argument(
+        "action",
+        choices=("preview", "preview-next", "offline", "relay", "openrouter", "replay"),
+    )
     parser.add_argument("--plan", type=Path, default=DEFAULT_PLAN)
     parser.add_argument("--ledger", type=Path)
-    parser.add_argument("--question", default=DEFAULT_QUESTION)
+    parser.add_argument("--question", default=None)
     parser.add_argument("--relay", help="operator-configured native relay executable")
     parser.add_argument("--model", help="exact relay model ID")
     parser.add_argument("--max-usd")
     parser.add_argument("--max-call-usd")
     parser.add_argument("--max-output-tokens", type=int, default=393216)
+    parser.add_argument("--max-context-chars", type=int, default=None)
     parser.add_argument("--steps", type=int, default=1, help="number of upcoming steps to attempt")
     args = parser.parse_args()
     if args.max_output_tokens < 1:
         parser.error("--max-output-tokens must be positive")
+    if args.max_context_chars is not None and args.max_context_chars < 1:
+        parser.error("--max-context-chars must be positive")
     if args.steps < 1:
         parser.error("--steps must be positive")
     if args.action != "preview" and args.ledger is None:
@@ -43,32 +59,71 @@ def main() -> None:
                 print(json.dumps({"step": reservation["step"], "basin": reservation["basin"],
                                   "status": status, "host_check": verification.get("status")}))
             return
+        metadata = load_plan_metadata(args.plan)
+        question = args.question or metadata.get("question") or DEFAULT_QUESTION
+        context_limit = (
+            args.max_context_chars
+            if args.max_context_chars is not None
+            else int(metadata.get("max_context_chars", DEFAULT_CONTEXT_CHARS))
+        )
         steps = load_plan(args.plan)
         if args.action == "preview":
             for step in steps[:args.steps]:
-                print(build_prompt(args.question, step, [], 10000))
+                pkg = build_prompt_package(question, step, [], context_limit)
+                print(canonical({
+                    "mode": "static_preview",
+                    "step": step.number,
+                    "basin": step.basin.value,
+                    "blind": pkg.blind,
+                    "declared_dependencies": list(pkg.required_steps),
+                    "max_context_chars": context_limit,
+                    "prompt_chars": len(pkg.prompt),
+                    "prompt": pkg.prompt,
+                }))
             return
-        context_limit = max(10000, len(steps) * 1500)
+        if args.action == "preview-next":
+            previous = replay(args.ledger) if args.ledger.exists() else []
+            pending = steps[len(previous):len(previous) + args.steps]
+            if not pending:
+                print(canonical({"mode": "ledger_backed_preview", "pending": 0}))
+                return
+            findings = [dict(result or {}, step=row["step"]) for row, result in previous]
+            for step in pending:
+                pkg = build_prompt_package(question, step, findings, context_limit)
+                print(canonical({
+                    "mode": "ledger_backed_preview",
+                    "step": step.number,
+                    "basin": step.basin.value,
+                    "blind": pkg.blind,
+                    "declared_dependencies": list(pkg.required_steps),
+                    "included_steps": list(pkg.included_steps),
+                    "omitted_optional_steps": list(pkg.omitted_optional_steps),
+                    "omitted_required_steps": list(pkg.omitted_required_steps),
+                    "max_context_chars": context_limit,
+                    "prompt_chars": len(pkg.prompt),
+                    "prompt": pkg.prompt,
+                }))
+            return
         if args.action == "openrouter":
             provider = OpenRouterProvider(args.model or "deepseek/deepseek-v4.1-flash-1214")
-            config = RunConfig(args.question, max_calls=len(steps),
+            config = RunConfig(question, max_calls=len(steps),
                                max_total_cost_usd=args.max_usd,
                                max_call_cost_usd=args.max_call_usd,
                                max_tokens_per_call=args.max_output_tokens,
                                max_context_chars=context_limit)
         elif args.action == "relay":
             provider = RelayProvider(args.relay, args.model)
-            config = RunConfig(args.question, max_calls=len(steps),
+            config = RunConfig(question, max_calls=len(steps),
                                max_total_cost_usd=args.max_usd,
                                max_call_cost_usd=args.max_call_usd,
                                max_tokens_per_call=args.max_output_tokens,
                                max_context_chars=context_limit)
         else:
             provider = ScriptedProvider()
-            config = RunConfig(args.question, max_calls=len(steps),
+            config = RunConfig(question, max_calls=len(steps),
                                max_total_cost_usd="1", max_call_cost_usd="0.05",
                                max_context_chars=context_limit)
-        campaign = sha256_text(canonical([args.plan.read_text(encoding="utf-8"), vars(config)]))
+        campaign = _campaign_id(args.plan, config, metadata)
         previous = replay(args.ledger) if args.ledger.exists() else []
         pending = steps[len(previous):len(previous) + args.steps]
         if not pending:
