@@ -169,7 +169,7 @@ retain their original context and do not certify current builds.
 
 ### 2.0 One does not supply the signature
 
-[ANA-666 One](../ANA-666-ONE/paper.md) says that nothing further follows from the saying. In particular it does not supply a carrier \(X\), a relation \(D\), elements \(a\) and \(b\), or a witness \(w:D(a,b)\). The tuple below is separately supplied structure. It is not derived from One, and it is not `Aleph.Obstruction.O`.
+[ANA-666 One](../ANA-000-ALEPH/paper.md#part-i-core-boundary) says that nothing further follows from the saying. In particular it does not supply a carrier \(X\), a relation \(D\), elements \(a\) and \(b\), or a witness \(w:D(a,b)\). The tuple below is separately supplied structure. It is not derived from One, and it is not `Aleph.Obstruction.O`.
 
 Reusable ownership stays in `fm/lean/Aleph`. This paper does not define a second obstruction calculus. The word *obstruction* has several meanings in the series. They are related and not interchangeable.
 
