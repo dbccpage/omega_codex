@@ -1,15 +1,15 @@
 {
   "authority_effect": "None",
-  "calls": 13,
+  "calls": 25,
   "host_statuses": {
-    "checked": 5,
+    "checked": 15,
     "not_run": 1,
-    "refused": 2,
-    "unverified": 5
+    "refused": 3,
+    "unverified": 6
   },
-  "known_completion_tokens": 68314,
-  "known_cost_usd": "0.0181446586",
-  "known_prompt_tokens": 13013,
+  "known_completion_tokens": 132999,
+  "known_cost_usd": "0.0345581142",
+  "known_prompt_tokens": 29969,
   "limitations": [],
   "missing_cost_records": 0,
   "rounds": [
@@ -155,12 +155,132 @@
       "round": "TR-013",
       "statement": "Q13 cannot locate budget in the Woland seat from the stated terms: a relabeling that swaps Woland and Koroviev while preserving every readout string and every witness status is a countermodel to any name-specific budget assertion. The demand has also changed from obstruction on fixed (D,p,d) to an untyped colored-operad unification; without an explicit resource port or budget invariant, assigning budget to Woland is a hidden rule and can make a failure vanish by lost witness or case relabeling rather than by removing the obstruction or demonstrating structure.",
       "status": "answered"
-    }
-  ],
-  "settled_calls": 13,
-  "source_ledger_sha256": "f08e785477d7c072c28c4112c0f3f703fe95c1c0707b275edadafb2c56c04640",
-  "statuses": {
-    "answered": 12,
-    "malformed": 1
-  }
-}
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 4924,
+      "host_status": "checked",
+      "known_cost_usd": "0.00065661",
+      "prompt_tokens": 939,
+      "response_sha256": "68382494d55ec90fa03a1d78b0edc1f774019e579d250bd162b9247ac9ccbd08",
+      "round": "TR-014",
+      "statement": "For fixed p and d, one Begemot candidate cannot establish that the seat operad still typechecks: a direct route with witnessed obstruction (x,y) can be collapsed through a shared middle readout so the composed readout shows no obstruction, while no stated typing or composition rule distinguishes that candidate from an arbitrary full-tuple string.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 4900,
+      "host_status": "checked",
+      "known_cost_usd": "0.00159204",
+      "prompt_tokens": 1356,
+      "response_sha256": "13420b1da443befc8eb8b533ab731197a451b1906319c00a0573e333d1fff258",
+      "round": "TR-015",
+      "statement": "The compose checker's preservation of per-name readout strings is insufficient evidence for valid substitution as section composition: it can accept either an up/down slot swap or the collapse x,y->m that erases a witnessed obstruction, because the five-field compose payload contains no typed slot role and no pair-level witness status.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 5369,
+      "host_status": "refused",
+      "known_cost_usd": "0.00068782",
+      "prompt_tokens": 622,
+      "response_sha256": "e24b3247c3ee9bd461c9f79ec4648bdf0ac9628d62422d41ee3e006eeffcd583",
+      "round": "TR-016",
+      "statement": "The no-join fork does not yield two primitive rules: on a fixed comparison domain it is one substitution whose composite-section obstruction is either witnessed or not, and the 'otherwise build structure' branch is an action contingent on witness status, so the proposed unification over Omega Engine, Woland, and Symbol Game is unsupported until a common p,d,X is produced.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 7176,
+      "host_status": "unverified",
+      "known_cost_usd": "0.001336656",
+      "prompt_tokens": 1123,
+      "response_sha256": "59750665aa49a61635a9adf532b0abfeb05d250f95aac421c8d27dd1c5677a8c",
+      "round": "TR-017",
+      "statement": "The bare residual vocabulary exact/contractive/unknown cannot survive as an observation-derived policy: exact requires a non-reducible no-witness certificate under fixed X,p,d, contractive requires the retained original witness pair and a valid p-refinement, unknown is only witness-unavailable status, and any failure that vanishes through changed demand, domain, sampled cases, or acceptance terms must be labeled invalid rather than exact or contractive.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 4304,
+      "host_status": "checked",
+      "known_cost_usd": "0.0015064722",
+      "prompt_tokens": 1059,
+      "response_sha256": "a81e9b31d6e506944181e172926914b68dbea2e58558fe132a42c9f2dea0f114",
+      "round": "TR-018",
+      "statement": "'Exhausted' is neither residual zero nor a bare third state: under fixed X,p,d it is admissible only as a third certificate-bearing non-obstruction status backed by exhaustive coverage proving no witnessed obstruction pair; a mere zero count or unavailable/lost witness mandates refusal, and any vanishing obtained by changed demand, domain, sampled cases, or acceptance terms is invalid.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 7003,
+      "host_status": "checked",
+      "known_cost_usd": "0.00264114",
+      "prompt_tokens": 1334,
+      "response_sha256": "54c0e28a8487e4b264f982e22d746709e46594bf40208a5dcc87eae285d469be",
+      "round": "TR-019",
+      "statement": "[NON-CORPUS] Costs, grades, and lifecycle cannot be an orthogonal axis on the same ordinary coloured planar operad as stated: they either remain inert labels that cannot certify enriched grafts, or they gate and combine under composition and thereby require a typed V-enriched or partial operad (or refined colours) with explicit monoidal composition and rejection certificates.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 7695,
+      "host_status": "checked",
+      "known_cost_usd": "0.00104331",
+      "prompt_tokens": 1713,
+      "response_sha256": "b54ea86579af6dcaa9e78b988f4f5f3dbf0c3080511faf4c007c3ae6c8d3fbac",
+      "round": "TR-020",
+      "statement": "On the stated terms no single primitive placement of budget among guard, obligation, and colour is certified: guard-only and ordinary-colour-only are falsified by the two-dispatch reuse table, while obligation without a monoidal carrier and rejection certificate is incomplete. The defensible placement is a boundary guard plus an obligation carried on a refined/enriched colour grade, with explicit rejection certificates; the strongest rival is a refined-colour partial operad in which overspend is unrepresentable, and that rival wins only if the budget algebra and exhaustive/non-reducibility certificate are recorded.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 4957,
+      "host_status": "checked",
+      "known_cost_usd": "0.001576275",
+      "prompt_tokens": 1189,
+      "response_sha256": "d4d2143ac775d255b7d0937f2e5a7f2a0977295df41292ffe30afb8e8241dece",
+      "round": "TR-021",
+      "statement": "On the stated terms, 'associator as operation' does not certify homotopy-coherent extension unless the record retains a typed associator receipt and shared-middle tuple; a report refinement that drops d or merges same-p/different-d inputs removes the obstruction only by losing the witness and therefore is not evidence of coherence.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 3089,
+      "host_status": "checked",
+      "known_cost_usd": "0.0010104",
+      "prompt_tokens": 930,
+      "response_sha256": "69b631f39a8081ed7c56eb1b55b30ab1000c8e702cc6efe7834fc59305d09f63",
+      "round": "TR-022",
+      "statement": "On a fixed report p and demand d, coherence counts as progress only when the refinement preserves d on the compared records and retains either the original obstruction witness plus a machine-readable receipt or an exhaustive rejection certificate; a refinement that makes the d-difference vanish is loss of the witness, not dissolution of the no-join fork obstruction.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 4129,
+      "host_status": "checked",
+      "known_cost_usd": "0.00093694",
+      "prompt_tokens": 1336,
+      "response_sha256": "618e3419e9b37ab2463e420a7a9d46cbbb655f8bc37ccfee182bd14ea0115827",
+      "round": "TR-023",
+      "statement": "A coloured planar operad whose operation-record colours expose only readout strings and whose composition guard checks only a shared middle name cannot unify Omega Engine, Woland, and Symbol Game on the stated terms: it passes the graft x,y->m when p(x)=p(y) and d(x)!=d(y), so it cannot distinguish legitimate renaming from destruction of the witnessed obstruction unless d, witness status, and original-pair status are typed, guard-visible fields.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 4728,
+      "host_status": "checked",
+      "known_cost_usd": "0.00175815",
+      "prompt_tokens": 623,
+      "response_sha256": "364cfa86ffd3bcc7a784f28013b18c68b6f87e7e403eca713b22695b65ed2e71",
+      "round": "TR-024",
+      "statement": "A refusal verdict for DEF-OP-01 from the AlephIR Lift-without-Forget probe is invalid unless the probe supplies a witnessed obstruction on a comparison domain containing DEF-OP-01 and the nearby case it must spare, or explicitly refines p to separate them.",
+      "status": "answered"
+    },
+    {
+      "basin": "cross_examination",
+      "completion_tokens": 6411,
+      "host_status": "checked",
+      "known_cost_usd": "0.0016676424",
+      "prompt_tokens": 4732,
+      
