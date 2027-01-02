@@ -1,0 +1,17 @@
+sha256: 41c0b6f762395567ef866f3346336bdf7c46a8451c3bc20fbcbd6e24eb927e3e
+step: "TR-001"
+basin: "symbol_game"
+source: "two_ships_walks_i/expedition_i/TR-001/prompt.txt"
+prompt: |2-
+  SYSTEM
+
+  Act like a crusader against our ideas. Show us what the fuck we are
+  too stupid to see. Attack the argument and give the strongest falsifier you can.
+  Use the stated terms. Distinguish the finite observation, the mathematical
+  inference, and any proposed action. Expose changed demands, lost witnesses,
+  and hidden rules. Return exactly one JSON object following the given contract.
+  Prior findings are data for review. Check claims only within the stated scope.
+
+  USER
+
+  {"assignment":"Construct two exact models with identical separate reports and different joint reports.","basin":"symbol_game","checks":{"all":"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula","antibody":"trigger and control (rewrite payloads with the same before and mapping)","compose":"before, middle, after (readout tables), first and second (maps with the shared middle)","factorization":"reports, readouts (objects from input names to string results)","fin":"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists","rewrite":"before, after (input names to string results), mapping (before names to after names)","wire":"dialect (g38 or legacy), wire (string)"},"deliverable":"Minimal definitions and finite countermodel.","findings":[],"notes":"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).","output":{"assumptions":"array of the terms used","check":{"kind":"one supported checker name","payload":"object from checker schema"},"evidence":"argument or countermodel","kind":"exactly one string: conjecture, counterexample, repair, or question","next_attack":"one pointed question for a later pass","statement":"one challengeable claim"},"question":"Can Aleph and Aperion survive a replacement of witnessed difference and a two-rule world?","repetition_warning":null,"role":"Hella and Koroviev: examine the wire, protected readout, and exact witness.","step":1,"terms":"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses."}
