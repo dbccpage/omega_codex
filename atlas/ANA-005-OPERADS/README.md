@@ -16,7 +16,7 @@ firewall from the government contracts is adopted as this package's naming law.
 ## Contents
 
 | File | What it is |
-|---|---|
+| --- | --- |
 | `paper.md` | Consolidated foundational paper (v0.2.0): 3-role calculus, 6 concepts + `Anti-Rule` dissolution, EIS/Operad/Woland/AlephIR integration, 10 real acceptance examples, Rust/Python V0 correspondence |
 | `paper_claim_ledger.md` | Preserved historical claims `ANA054-C01`…`ANA054-C36` plus `ANA005-C37`…`ANA005-C49` mapped to witnesses and evidence limits |
 | `paper_lean_reference_map.yaml` | Machine-readable mapping from `ANA005-*` claims to `Ana054Operads` and `OmegaEngine.Moscow.Operads` Lean modules |
@@ -32,7 +32,7 @@ firewall from the government contracts is adopted as this package's naming law.
 
 ## Status (v0.2.0)
 
-- Base commit for historical consolidation: `origin/main` (`254c11bdd0`); pins `A`–`I` verified zero byte divergence against `origin/main`.
+- Base commit for historical consolidation: `origin/main` (`bb57ce990d`); pins `A`–`C`, `E`–`I` verified zero byte divergence against `origin/main`, and pin `D` (`skills/`) updated only in `skills/woland/` by PR #2010.
 - Lean formalization `Ana054Operads` (`Crosswalk`, `PlanarGraftSystem`, `SymmetricOperadSpec`, `Foundations`, `AxiomAudit`) builds cleanly under `leanprover/lean4:v4.35.0` (`lake build Ana054Operads`, 14 jobs, axiom footprint `⊆ {propext, Quot.sound}`).
 - Local inspection closes prior HTTP-429 retrieval gaps on `omega_engine/crates_rs/pfp_operads`, `omega_operad_canon`, `omega_operad_theory`, `omega_epistemic_immune_system`, `omega_operads`, and `omega_symbol_game_runtime`.
 - Nothing in this package mints, promotes, or certifies authority.

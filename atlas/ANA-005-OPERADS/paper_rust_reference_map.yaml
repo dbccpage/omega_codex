@@ -1,17 +1,17 @@
 package: ANA-005-OPERADS
 legacy_id: ANA-054-OPERADS
 authority_effect: None
-base_revision: origin/main (254c11bdd0)
-historical_pins_verified_identical_to_main:
-  A_antiskills: {path: omega_engine_eis/antiskills, pin: be71ab77068b2cc21a1ae38bedc0ea6c3fc7bd3b, file_count: 26}
-  B_rules: {path: omega_engine_operads/rules, pin: be71ab77068b2cc21a1ae38bedc0ea6c3fc7bd3b, file_count: 47}
-  C_skill_operad: {path: omega_engine_operads/skill_operad, pin: 9c360680f52e4e5902ffa9ac6ac25bd1267bf6a5, file_count: 33}
-  D_skills: {path: omega_engine_operads/skills, pin: 436da06d7c4d8d6a42c1999295237329674e88da, file_count: 453}
-  E_anti_pattern_hunter: {path: omega_engine/moscow/operads/anti_pattern_hunter, pin: 4fb09ff1fe8a5db58443e74fc4d57f6648d51e36, file_count: 3}
-  F_moscow_operads: {path: omega_engine/moscow/operads, pin: 98a45fce3df6b5e2fbb41d4c70dbb20d7fd567b8, file_count: 2046}
-  G_operad_theory: {path: src/omega_engine_v0_runtime/crates/omega_operad_theory, pin: 5f8acc84c9866215a716cae43b52ea194488404a, file_count: 46}
-  H_operad_canon: {path: src/omega_engine_v0_runtime/crates/omega_operad_canon, pin: bbc1a531ecf223eb21d074b0418a28611054f8bd, file_count: 9}
-  I_pfp_operads: {path: omega_engine/crates_rs/pfp_operads, pin: b25aee13799603923b25694b3aef32afb823c2ed, file_count: 175}
+base_revision: origin/main (bb57ce990d)
+historical_pins_verified_against_main:
+  A_antiskills: {path: omega_engine_eis/antiskills, pin: be71ab77068b2cc21a1ae38bedc0ea6c3fc7bd3b, file_count: 26, diff_vs_main: zero}
+  B_rules: {path: omega_engine_operads/rules, pin: be71ab77068b2cc21a1ae38bedc0ea6c3fc7bd3b, file_count: 47, diff_vs_main: zero}
+  C_skill_operad: {path: omega_engine_operads/skill_operad, pin: 9c360680f52e4e5902ffa9ac6ac25bd1267bf6a5, file_count: 33, diff_vs_main: zero}
+  D_skills: {path: omega_engine_operads/skills, pin: 436da06d7c4d8d6a42c1999295237329674e88da, file_count: 453, diff_vs_main: "4 files under skills/woland/ updated in PR #2010"}
+  E_anti_pattern_hunter: {path: omega_engine/moscow/operads/anti_pattern_hunter, pin: 4fb09ff1fe8a5db58443e74fc4d57f6648d51e36, file_count: 3, diff_vs_main: zero}
+  F_moscow_operads: {path: omega_engine/moscow/operads, pin: 98a45fce3df6b5e2fbb41d4c70dbb20d7fd567b8, file_count: 2046, diff_vs_main: zero}
+  G_operad_theory: {path: src/omega_engine_v0_runtime/crates/omega_operad_theory, pin: 5f8acc84c9866215a716cae43b52ea194488404a, file_count: 46, diff_vs_main: zero}
+  H_operad_canon: {path: src/omega_engine_v0_runtime/crates/omega_operad_canon, pin: bbc1a531ecf223eb21d074b0418a28611054f8bd, file_count: 9, diff_vs_main: zero}
+  I_pfp_operads: {path: omega_engine/crates_rs/pfp_operads, pin: b25aee13799603923b25694b3aef32afb823c2ed, file_count: 175, diff_vs_main: zero}
 
 rust_correspondence:
   - crate: omega_operad_theory

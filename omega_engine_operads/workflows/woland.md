@@ -131,7 +131,7 @@ actual recheck instead of automatically writing another packet.
 When explicit source-bound interchange or cleanup needs a machine packet, retain
 the existing typed `teamwork intake`, `learn`, `start --brief`, `recheck`, `digest`
 and `resume` commands. Their existing lesson fields, literal excerpt and binding
-checks remain compatible. The [shared guide](../../omega_engine_woland/documentation/shared_teamwork.md)
+checks remain compatible. The [shared guide](../../atlas/ANA-003-WOLAND/docs/001_retinue.md)
 documents these paths. Use the existing lifecycle/custody contract for explicitly
 authorized cleanup, preserving exact historical bytes and receipt resolution.
 
@@ -152,7 +152,7 @@ Historical `novella.md`/DDA bundles retain their readers and bytes; DDC semantic
 remain. Reporting failures retain state separately from task outcomes; retry
 `teamwork persist --state <state>`.
 Read-only replay does not create a run. See the
-[geometry runbook](../../omega_engine_woland/documentation/prompt_geometry.md).
+[geometry runbook](../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md).
 
 ## Explicit Provider and Research Modes
 
@@ -164,7 +164,7 @@ Read-only replay does not create a run. See the
   admission never promises a vendor-enforced bill ceiling. Unbounded mode is refused.
 - `/woland run-live <arguments>` uses native PFP for every live model-backed seat.
   Signed admission and independent gates still apply; use the current
-  [native guide](../../omega_engine_woland/documentation/live_cli.md).
+  [native guide](../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md).
   It is a specialized suboperation within the canonical full-retinue workflow,
   not evidence that 22 independent model workers ran.
 - `/woland research` (`python -m omega_engine_woland.entrypoints.cli research`) selects

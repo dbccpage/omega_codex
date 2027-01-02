@@ -148,3 +148,14 @@ Filter by verdict:
 ### For Motif Mining
 
 The trace feeds the motif mining system, which identifies recurring failure patterns across runs and synthesizes structural antibodies.
+
+---
+
+## Companion Trace: `sg0_walks_trace.jsonl`
+
+**Location:** `atlas/ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl`
+**Entries:** 20 joined step records (from historical `experiments/sg0/walks/live-ledger.jsonl` [40 reserve/settle events], `live-replay.jsonl` [20 rows], and `live-run.jsonl` [20 rows])
+**AuthorityEffect:** `None`
+
+Because SG0 Nano walks did not compute `perception` or 28x28 `sbe` density matrices, those two fields are stored explicitly as `null` rather than fabricated. Each row preserves the original hash-chain pointers (`reserve_sha256`, `settle_sha256`, `parent_sha256`, `request_sha256`, `response_sha256`), token counts (`input_tokens`, `output_tokens`), reported cost (`cost_usd`, with step 20 recorded as `null` rather than zero), `status` (`12 answered`, `8 malformed`), `host_check` (`9 checked`, `3 refused`, `8 null`), `verification`, and `proposal`.
+

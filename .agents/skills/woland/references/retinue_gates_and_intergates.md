@@ -25,11 +25,11 @@ The original-task checker, full roster and learning remain required. Explicitly 
 
 ## Native Gate Path
 
-Use the [engine integration map](../../../../omega_engine_woland/documentation/retinue_gate_integration.md) for the 22 primary gates, 10 intergate edges and 3 empirical gates, the executable diagnostic evaluator and its actual input contract.
+Use the [engine integration map](../../../../atlas/ANA-003-WOLAND/docs/001_retinue.md) for the 22 primary gates, 10 intergate edges and 3 empirical gates, the executable diagnostic evaluator and its actual input contract.
 
 1. At native mission intake, declare applicable primary gates, transition edges, observers, empirical suites and evidence sinks. Applicability is explicit; there is no automatic linear 22-step pipeline.
 2. Freeze candidate/source bytes and collect real observer inputs before checking an edge. Missing fields remain unmeasured obligations; never synthesize telemetry to obtain passage.
-3. For an authorized paid native bout, prepare the [signed scene plan](../../../../omega_engine_woland/documentation/live_cli.md) with canonical scene IDs, native seat IDs, explicit gate witnesses and typed skill references. Native phase transitions enter configured scenes, make fresh seat calls and evaluate the selected primary/empirical gates. Existing intergates remain phase-edge checks. Required findings block their guarded native action. Retain all findings in the existing five-file bundle.
+3. For an authorized paid native bout, prepare the [signed scene plan](../../../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md) with canonical scene IDs, native seat IDs, explicit gate witnesses and typed skill references. Native phase transitions enter configured scenes, make fresh seat calls and evaluate the selected primary/empirical gates. Existing intergates remain phase-edge checks. Required findings block their guarded native action. Retain all findings in the existing five-file bundle.
 4. BLOCKED retains the prior state. DIVERTED follows the stated recovery destination only after its admission checks, retaining the original failure and budget. Repeated edges require observed descent; no observation is not a success.
 5. Preserve minority dissent and producer/reviewer identities. Seed diversity does not establish semantic independence. Quarantine flags do not establish an exact repair certificate.
 6. IG-10 requires actual receipt bytes and candidate binding. The native terminal gate checks candidate binding, critique, carrier evidence and live-seat status. Use the exact C011 checker configuration for that finite challenge; arbitrary checker names do not establish trusted admission.

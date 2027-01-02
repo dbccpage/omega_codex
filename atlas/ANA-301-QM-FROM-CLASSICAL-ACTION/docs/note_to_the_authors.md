@@ -45,7 +45,3 @@ I would appreciate five clarifications:
 Question 3 concerns the stationary mapping described in your reply, not a substitution of position-dependent time into a time-dependent amplitude. A general exact stationary eigenfunction need not have harmonic amplitude: the oscillator ground state has $H+Q=0$ with both $H$ and $Q$ nonzero. Your kernel expansion for the oscillator is also distinct from importing an eigenfunction as initial data.
 
 I have not checked the complete relativistic or hydrogen derivations, continuous superposition, behavior at zeros of the amplitude, or the eigenvalue procedure and worked examples of the October paper. The proofs, exact computations, source references and reproduction instructions are available on request.
-
-With respect,
-
-Jeremy Carroll

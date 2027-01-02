@@ -24,7 +24,7 @@ This revision reconciles these objects under the smallest coherent mathematical 
 
 ### 2.1 Pin-to-Main Verification of Historical Sources (`A`–`I`)
 
-Git tree comparisons (`git diff <pin>..origin/main -- <path>`) confirm **zero byte-level divergence** (`0` diff lines) between the nine historical revision pins and `origin/main` (`254c11bdd0`) for every audited source tree, though several live runtime crates also have relocated or parallel mirrors in `omega_engine/crates_rs/`.
+Git tree comparisons (`git diff <pin>..origin/main -- <path>`) confirm **zero byte-level divergence** (`0` diff lines) between `origin/main` (`bb57ce990d`) and pins `A`, `B`, `C`, `E`, `F`, `G`, `H`, `I` (while pin `D`, `omega_engine_operads/skills`, differs only in 4 files under `skills/woland/` updated in PR #2010), though several live runtime crates also have relocated or parallel mirrors in `omega_engine/crates_rs/`.
 
 | Pin | Historical Path & Revision | Tracked Files | Current Canonical Owner(s) on `origin/main` | Primary Role in Estate |
 |---|---|---:|---|---|

@@ -8,6 +8,7 @@
 | `2026-12-25` | Integrated RN-011..RN-022 into `ANA-998-WOLAND-RETINUE` (`paper.md`, `paper_claim_ledger.md`, `evaluation_ledger.md`, `paper_change_log.md`). | Jeremy Carroll |
 | `2026-12-27` | Created `ANA-003-WOLAND` scaffolding and moved `paper_foundation.md`, `integration_plan.md`, and `MOVE_LEDGER.md` into `ANA-003-WOLAND`. | Jeremy Carroll |
 | `2026-12-28` | Integrated `ANA-998-WOLAND-RETINUE` (`README.md`, `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, `evaluation_ledger.md`, `code/check_retinue_run.py`) into `ANA-003-WOLAND`, updated relative links, and deleted `atlas/ANA-998-WOLAND-RETINUE/`. | Antigravity |
+| `2027-01-02` | Consolidated historical Woland trees (`experiments/omega_engine/woland` [45 files] and `omega_engine_woland/documentation` [47 files]) into `docs/001_retinue.md`, `docs/002_operating_calculus.md`, `docs/003_research_and_implementation_backlog.md`, and `docs/004_source_consolidation_ledger.json`; updated `paper.md` for Omega Engine V0; deleted 88 superseded source files while retaining 4 verified code/test blockers. | Antigravity |
 
 ## 2026-12-13
 

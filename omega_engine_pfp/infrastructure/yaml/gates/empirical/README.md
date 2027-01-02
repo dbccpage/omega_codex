@@ -32,9 +32,8 @@ Live token/injection commands require an input JSON file, explicit models,
 call/output limits and one shared estimated financial allowance. `--plan`
 makes no sends. Replay rechecks retained bytes and recomputes summaries with
 zero sends; it does not authenticate an operator-edited report. Original
-answers stay with the host oracle. See the
-[operator examples](../../../../../omega_engine_woland/documentation/retinue_gate_integration.md#empirical-gates)
-for input shapes and bounds.
+answers stay with the host oracle. The [consolidated operating calculus](../../../../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md)
+summarizes these empirical gates alongside historical input shapes and bounds.
 
 Anthropic uses the same PFP/accounting boundary with `--provider anthropic`
 and an explicit `--pricing-snapshot` file. The snapshot binds its source URL,

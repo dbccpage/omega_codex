@@ -45,3 +45,12 @@ exists.
 | `ANA998-RN021` | Validity and novelty are independent evaluation axes; all four quadrants are representable and neither is derived from the other. | `domain::evaluation::tests::rn021_validity_and_novelty_are_independent_axes` | `CHECKED` |
 | `ANA998-RN022` | Evaluation provenance has four classes; independently verified is assignable only with a checker-run reference, and a checker-run reference on another class is refused. First ledger rows: [`evaluation_ledger.md`](evaluation_ledger.md). | `domain::evaluation::tests::rn022_verified_class_requires_a_checker_run` | `CHECKED` |
 
+## Consolidated V0 & Formal Operad Scope Records (2027-01-02)
+
+| Claim ID | Claim / Boundary | Evidence / Owner | Status |
+| --- | --- | --- | --- |
+| `ANA003-V0-CORR` | The 22-seat roster, Forge order (`hella -> begemot -> koroviev -> woland -> the_master`), per-turn route logging, `BudgetAccountant`, `AntibodyLedger` Rule-of-N, and `PromptGeometryV2` exist in `src/omega_engine_v0`; generic operad algebra does not yet live in `_v0`. | `src/omega_engine_v0/src/domain/{retinue,budget,antibody,prompt_geometry_v2}.rs`, `MOSCOW_OPERADS_DETERMINATION.md` | `IMPLEMENTED` / `VERIFIED_IN_REPO` |
+| `ANA003-SOLVER-GAP` | Rational `(Phi_1, Gamma_2)` functionals, Hodge decomposition, and L1 simplicial dual solvers exist in `src/omega_engine_v0_runtime/crates/{omega_solvers,omega_functional}` but are not yet wired into `_v0::app::forge` (`experiments.rs` runs `GF(2)` repairs). | `src/omega_engine_v0_runtime/crates/{omega_solvers,omega_functional}`, `src/omega_engine_v0/src/app/forge.rs` | `OPEN_OBLIGATION` (`P0-1`, `P0-2`) |
+| `ANA003-DPO-LIMIT` | `ConcreteHintDPO.lean` constructs pushout mediators and checks uniqueness only in the fixed full-source environment with root-only complement; unrestricted DPO confluence, general Rust/JSON/Python interpreter equivalence, and HoTT deliverables are not established. | `omega_engine_woland/documentation/formal_operad_contract.md` (consolidated in [`docs/002_operating_calculus.md`](docs/002_operating_calculus.md)) | `UNRESOLVED` (`P3-2`, `P3-3`) |
+| `ANA003-WSC17` | Runtime-to-model seat-cover correspondence (`WSC-17`) and cross-domain structural transfer remain open obligations. | `docs/002_operating_calculus.md`, `paper_foundation.md` | `OPEN_OBLIGATION` (`P3-1`, `P3-4`) |
+
