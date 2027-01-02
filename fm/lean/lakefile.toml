@@ -1282,5 +1282,6 @@ roots = [
   "Ana054Operads.PlanarGraftSystem",
   "Ana054Operads.SymmetricOperadSpec",
   "Ana054Operads.Foundations",
+  "Ana054Operads.WorkflowSkeleton",
   "Ana054Operads.AxiomAudit",
 ]

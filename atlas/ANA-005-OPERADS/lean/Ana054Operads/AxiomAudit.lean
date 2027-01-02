@@ -4,6 +4,7 @@ import Ana054Operads.Crosswalk
 import Ana054Operads.PlanarGraftSystem
 import Ana054Operads.SymmetricOperadSpec
 import Ana054Operads.Foundations
+import Ana054Operads.WorkflowSkeleton
 
 /-!
 # ANA-054-OPERADS — axiom audit for the staged Lean glue
@@ -119,3 +120,40 @@ open Ana054Operads
 #print axioms Foundations.cannot_admit_identical_fixtures
 #print axioms Foundations.cannot_admit_stale_candidate
 #print axioms Foundations.provenance_admitted_always_authority_none
+
+-- Workflow skeletons (PR #2020, repaired).
+#print axioms WorkflowOutcome.agg_refused_left
+#print axioms WorkflowOutcome.obl_refused_left
+#print axioms WorkflowOutcome.obl_refused_right
+#print axioms WorkflowOutcome.obl_discharged
+#print axioms WorkflowOutcome.obl_never_promotes_unknown_to_absence
+#print axioms WorkflowOutcome.obl_unit_left
+#print axioms WorkflowOutcome.obl_unit_right
+#print axioms WorkflowOutcome.agg_unit_left
+#print axioms WorkflowOutcome.seqExec_unit_left
+#print axioms WorkflowOutcome.obl_assoc
+#print axioms WorkflowOutcome.agg_assoc
+#print axioms WorkflowOutcome.seqExec_assoc
+#print axioms WorkflowOutcome.seqExec_refused_left
+#print axioms WorkflowOutcome.seqExec_unknown_left
+#print axioms WorkflowOutcome.seqExec_of_discharged
+#print axioms counterexample_witnessed_candidate_unknown_verification
+#print axioms counterexample_two_refusals
+#print axioms counterexample_local_success_global_unresolved
+#print axioms summarize_omits_demand
+#print axioms counterexample_two_demands
+#print axioms summarize_two_demands_absence
+#print axioms guardedGraft_none_of_guard_false
+#print axioms guardedGraft_output
+#print axioms guardedGraft_and
+#print axioms MutationKill.sensitive
+#print axioms mutationKill_guard_removed
+#print axioms hostCheck_sound
+#print axioms hostCheck_refuses_wrong_det
+#print axioms receiptBinding_of_recompute
+#print axioms no_binding_of_digest_mismatch
+#print axioms planning_pipeline_unresolved_verification
+#print axioms summarize_deterministic
+#print axioms keysUnique_accepts_distinct
+#print axioms keysUnique_refuses_duplicate
+#print axioms keysUnique_iff

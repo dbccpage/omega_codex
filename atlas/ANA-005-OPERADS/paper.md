@@ -240,6 +240,87 @@ The six concepts organize directly around the eight-stage Omega execution loop:
 | 9 | **Composed workflow with hidden intermediate obligation** | `omega_engine/crates_rs/omega_operads/src/workflow.rs` (`validate_workflow`) + Lean `hidden_intermediate_obligation_breaks_composite` | **`CompositionFailure` (`Skill` composite):** Individual steps satisfy local signatures, yet downstream exactness verification fails when an upstream step erases exactness tags (`PROVED`). |
 | 10 | **Revision of previously mistaken rule** | `tregSupervise` in `Planar.lean` + `omega_engine_operads/skills/woland-proof-scope-rule/SKILL.md` | **`Rule` Revision (`contextualDefeater` / `Treg` downgrade):** Replaces an overly broad blocking prohibition (`fp/N > 2/5`, `N ≥ 3`) with `diagnosticOnly` or narrows over-claimed conclusion scope (`PROVED`). |
 
+### 10.1 Empirical workflow skeletons (`docs/operads_workflows/`)
+
+A 20-folder review of the assembled workflow run sets (full census and
+fences in `docs/operads_workflows_skeleton_digest.md`) extracted two
+broad process families actually run — **not an exhaustive execution
+semantics**: direct arms with no host check, multi-call self-critique,
+deterministic-replay vs live planning arms, and a pre-dispatch refusal
+all occur as variants. **Census fence:** the assembled folder lives in
+Jeremy's Windows workspace and is not on GitHub main; this census was
+run over the canonical source trees the folders were assembled from
+(`experiments/omega_engine/operads/` for Track A, 166 files;
+`omega_engine_operads/receipts/` for Track B), and the assembled
+folder's stated total of 465 files was not directly recounted.
+
+- **Track A — Pilot / Host-Checked Loop** (`observed` / `finite
+  check`). `request -> response -> host_check -> sqlite ledger ->
+  run.json + run.sha256`, over 23 `run.json` records. The terminal
+  status is a typed outcome: `completed` ×15, `representation_refused`
+  ×3, `artifact_validation_failure` ×3, `certificate_refused` ×1,
+  `admission_failure` ×1; every record's `accuracy_status` is
+  `unscored_no_evaluator_feedback`. Refusals are recorded, hashed
+  runs, distinct from each other, from absence, and from completion —
+  with one custody exception: the pre-dispatch `admission_failure`
+  run has no ledger of calls, because no call was dispatched. The
+  checked arms are where the refusals occur, against ungated/direct
+  arms that completed; since all records are unscored, this shows in
+  this model only that the checked arms exhibited different terminal
+  behaviour. It does not show correct discrimination or improved
+  accuracy: true/false acceptance and refusal were not measured.
+- **Track B — Mutation-Gated Contract Loop** (`observed` / `finite
+  check`). `Red -> Minimal Green -> Guard / Mutation Kill -> Restored
+  Green -> Final Green`. The guards with a recorded mutation kill are:
+  `nonzero_slot_shift`, `inventory_type_guard`, `step_guard`,
+  `unguarded_operation_lookup`, `body_byte_binding_guard`,
+  `external_digest_guard`, `nested_colour_key_equality`,
+  `array_recursion`, `duplicate_guard`, `single_hit_bound`,
+  `task_subject_guard` (and further kills listed in the digest). A
+  guard claiming *mutation-tested* status must have such a kill, with
+  a named mutation, selector test, expected failure and restoration
+  evidence; guard validity can also rest on other evidence classes
+  (proof, exhaustive finite check, independent comparison), and a
+  kill shows sensitivity of one suite to one mutation, not guard
+  correctness in general.
+- **Lean formalization, repaired** (`lean/Ana054Operads/WorkflowSkeleton.lean`).
+  The v1 single operation `seq` was withdrawn as a general
+  sequencing: it satisfied `seq witnessed unknown = witnessed`,
+  losing an unresolved obligation. The repaired file distinguishes
+  three operations with explicit contracts — `WorkflowOutcome.agg`
+  (evidence aggregation; lossy; must not authorize completion),
+  `WorkflowOutcome.obl` (required-obligation composition; a
+  composite is discharged only if every component is,
+  `obl_discharged`), and `WorkflowOutcome.seqExec` (sequential
+  execution) — and indexes outcomes by demand (`DemandOutcome`,
+  `summarize`), with the unindexed algebra demoted to a lossy
+  summary of a stated demand list (`summarize_omits_demand`,
+  `counterexample_two_demands`). Finite counterexamples are theorems
+  (`counterexample_witnessed_candidate_unknown_verification`,
+  `counterexample_two_refusals`,
+  `counterexample_local_success_global_unresolved`).
+  `guardedGraft` over `PlanarGraftSystem` is a guarded composition
+  **primitive**, not a formalization of mutation testing; mutation
+  evidence has its own contract (`MutationKill`,
+  `MutationKill.sensitive`, finite instance
+  `mutationKill_guard_removed`). Digest items D1–D7 (unit laws,
+  guard conjunction, the mutation-kill contract, a finite host-check
+  model, the receipt-binding shape, a planning-pipeline instance, a
+  key-uniqueness check) are implemented as finite models/contracts
+  with their fences in digest §4. An exhaustive Python truth-table
+  check (`docs/workflow_outcome_truth_table_check.py`, exit 0)
+  includes a negative control: the v1 operation fails the `obl`
+  contract with exactly the two unknown-promotion failures.
+
+**Does not establish:** observed logs do not show general operad
+soundness or correctness of any workflow system beyond the recorded
+runs; a recorded mutation kill shows one named test went red under
+one named mutation on the recorded bytes, not that a guard is
+correct or complete; the finite D4/D5 models do not establish the
+real host checkers' correctness or SHA-256 custody. These are ledger
+claims `ANA005-WF01`–`ANA005-WF06` (renumbered from v1's
+`ANA054-C37`–`C40`: the ledger already allocates `ANA005-C37`–`C49`).
+
 ---
 
 ## 11. Rust & Python Implementation Correspondence (+ V0 Backlog)
@@ -272,6 +353,7 @@ The six concepts organize directly around the eight-stage Omega execution loop:
 - `OPEN-01` (from `ANA054-C12`/`C14`): No formal instantiation of `SymmetricOperadSpec` ($\Sigma_n$ equivariance with block permutations) or of the 24 govt-contract Lean obligations (`CON-L0…L3`, `GEN-L0…L5`, `META-L0…L13`) exists; not required for V0 planar grafting.
 - `OPEN-02` (`CONJECTURE`): Optimal minimal-cost selection among multiple admissible `CorrectiveOp` repairs (`admissible_repair_non_unique`) under coupled $\Delta\Phi$ budgets and Treg sample limits remains open for synthesis optimization.
 - `OPEN-03` (`CONJECTURE`): Exact equivalence conditions between `omega_operads::planar::substitute` and Moscow `Planar.composeAt` across all `10` colours await a Rust-to-Lean differential parity replay suite.
+- `OPEN-04` (`operads_workflows` §10.1): A census of the assembled `docs/operads_workflows/` folder on Jeremy's box against its stated 465-file total, and correctness of the real Track A host checkers / Track B suites, which have no Lean owners (the D4/D5 finite models do not discharge this).
 
 ### 12.3 Lean 4 Verification Receipt
 
