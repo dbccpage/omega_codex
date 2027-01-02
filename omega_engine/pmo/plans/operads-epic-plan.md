@@ -191,11 +191,11 @@ Every sprint in this Epic follows **Red → Green → Refactor + Mutation Contro
   - Reconcile the 4 diffs between `omega_engine/crates_rs/omega_operad_canon/` and `src/omega_engine_v0_runtime/crates/omega_operad_canon/` (`Cargo.toml`, `src/bin/operad_canon.rs`, `src/render.rs`, `tests/canon.rs`).
   - Fold `atlas/ANA-005-OPERADS/code/rust/src/subcolours.rs` into `src/omega_engine_v0_runtime/crates/omega_operad_canon/src/subcolours.rs` (eliminating duplicate `ana054_operads` and its temporary `ddc.rs`).
 - **Green — Migrate `omega_operads`:**
-  - Move `omega_engine/crates_rs/omega_operads/` (14 `.rs` src files) and `omega_engine/crates_rs/tests/omega_operads/` (20 tests/fixtures) into `src/omega_engine_v0_runtime/crates/omega_operads/`.
+  - Move `src/omega_engine_v0_runtime/crates/omega_operads/` (14 `.rs` src files) and `omega_engine/crates_rs/tests/omega_operads/` (20 tests/fixtures) into `src/omega_engine_v0_runtime/crates/omega_operads/`.
   - Check `compose.rs` parity against `atlas/ANA-005-OPERADS/code/rust/src/compose.rs`.
   - Keep `license.workspace = true` (`PolyForm-Noncommercial-1.0.0`).
 - **Green — Migrate `pfp_operads`:**
-  - Move `omega_engine/crates_rs/pfp_operads/` (84 `.rs` src files + 70 tests) into `src/omega_engine_v0_runtime/crates/pfp_operads/`.
+  - Move `src/omega_engine_v0_runtime/crates/pfp_operads/` (84 `.rs` src files + 70 tests) into `src/omega_engine_v0_runtime/crates/pfp_operads/`.
   - No `omega_types` dependency; re-point `core_operad_canon` to `../omega_operad_canon`.
 - **Green — Migrate `omega_moscow_operads`:**
   - Move `atlas/ANA-005-OPERADS/code/{Cargo.toml,src/{lib,parity,woland_swarm_operad}.rs,tests/{parity_vectors,woland_swarm_operad}.rs}` into `src/omega_engine_v0_runtime/crates/omega_moscow_operads/`.
