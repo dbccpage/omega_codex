@@ -29,10 +29,10 @@ fn main() {
     let out_dir = PathBuf::from(std::env::var("OUT_DIR").expect("checked invariant"));
     let repo_root = manifest
         .ancestors()
-        .nth(3)
+        .nth(4)
         .expect("workspace repository root")
         .to_path_buf();
-    let corpus = repo_root.join("omega_engine_governance/contracts/contract_canonical_definitions");
+    let corpus = repo_root.join("omega_engine/moscow/govt/contracts/contract_canonical_definitions");
 
     println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-changed=src/audit.rs");
@@ -70,6 +70,21 @@ fn main() {
         .and_then(|text| serde_json::from_str(&text).ok())
         .unwrap_or_else(|| panic!("PILOT_SPEC_MISSING: {} is absent or not JSON", audit::PILOT_SPEC));
     let (pilot_contracts, pilot_sources) = audit::spec_files(&spec);
+    // The spec is a pinned evidence record; the paths it names are the
+    // estate addresses of its run and are not rewritten in the record.
+    // Translate them here, at the current-locator layer, to the
+    // addresses the exhaustion/decomposition moves gave those files.
+    let translate = |p: &str| -> String {
+        if let Some(rest) = p.strip_prefix("omega_engine_governance/") {
+            format!("omega_engine/moscow/govt/{rest}")
+        } else if let Some(rest) = p.strip_prefix("omega_engine/crates_rs/") {
+            format!("src/omega_engine_v0_runtime/crates/{rest}")
+        } else {
+            p.to_owned()
+        }
+    };
+    let pilot_contracts: Vec<String> = pilot_contracts.iter().map(|p| translate(p)).collect();
+    let pilot_sources: Vec<String> = pilot_sources.iter().map(|p| translate(p)).collect();
     for path in pilot_contracts.iter().chain(&pilot_sources) {
         println!("cargo:rerun-if-changed={}", repo_root.join(path).display());
     }
@@ -156,12 +171,18 @@ fn main() {
 
 fn check_council_canon(repo_root: &Path, out_dir: &Path) {
     let spec_path =
-        repo_root.join("omega_engine_governance/infrastructure/council/council_relations.v1.yaml");
+        repo_root.join("omega_engine/moscow/govt/infrastructure/council/council_relations.v1.yaml");
     let spec_text = std::fs::read_to_string(&spec_path)
         .unwrap_or_else(|e| panic!("COUNCIL_CANON_REFUSED: read {}: {e}", spec_path.display()));
     let spec: council_canon::Spec = serde_yaml::from_str(&spec_text)
         .unwrap_or_else(|e| panic!("COUNCIL_CANON_REFUSED: SPEC_INVALID: {e}"));
-    let canon_path = repo_root.join(&spec.canon);
+    // The spec names the canon by its pre-decomposition address;
+    // resolve that historical locator at its current address.
+    let canon_locator = match spec.canon.strip_prefix("omega_engine_governance/") {
+        Some(rest) => format!("omega_engine/moscow/govt/{rest}"),
+        None => spec.canon.clone(),
+    };
+    let canon_path = repo_root.join(&canon_locator);
     println!("cargo:rerun-if-changed={}", spec_path.display());
     println!("cargo:rerun-if-changed={}", canon_path.display());
     println!("cargo:rerun-if-changed=src/council_canon.rs");

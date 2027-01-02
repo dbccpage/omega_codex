@@ -2,7 +2,7 @@
 //! source files any contract names at all.
 //!
 //! It reads every YAML document under
-//! `omega_engine_governance/contracts/contract_canonical_definitions/` (the
+//! `omega_engine/moscow/govt/contracts/contract_canonical_definitions/` (the
 //! canonical corpus, EC-12; it read the `contracts_oe` fork before) and
 //! checks the two ways a contract points at Rust:
 //!
@@ -14,7 +14,10 @@
 //! Resolution follows the rules of the centralized
 //! `crates_rs/tests/omega_contracts/math_contract_gate.rs`,
 //! so the two cannot disagree about what "resolves" means. `crate` is a
-//! directory under `crates_rs/`. `module` is a path under that crate's `src/`,
+//! package of the src workspace estate (PR #2033 layout); contract
+//! documents still name files by their pre-exhaustion `crates_rs/`
+//! addresses, which `resolve_file_locator` translates to the current
+//! estate. `module` is a path under that crate's `src/`,
 //! where `a::b` is `src/a/b.rs` or `src/a/b/mod.rs`. A symbol is defined by a
 //! declaring keyword, or by a named, non-glob `pub use`.
 //!
@@ -31,9 +34,16 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::path::{Component, Path, PathBuf};
 
 pub const CONTRACTS_DIR: &str =
-    "omega_engine_governance/contracts/contract_canonical_definitions";
+    "omega_engine/moscow/govt/contracts/contract_canonical_definitions";
 pub const ENGINE_DIR: &str = "omega_engine";
+/// The legacy crates_rs address. Estate crates no longer live there;
+/// the shared test tree the exhaustion pass (PR #2033) left behind does.
 pub const CRATES_RS_DIR: &str = "omega_engine/crates_rs";
+/// Current estate layout (post-exhaustion, PR #2033): the workspace
+/// manifest is `src/Cargo.toml` and every former crates_rs crate lives
+/// under the runtime crates directory.
+pub const WORKSPACE_DIR: &str = "src";
+pub const RUNTIME_CRATES_DIR: &str = "src/omega_engine_v0_runtime/crates";
 
 const FILE_CONTRACT_KIND: &str = "rust_file_contract";
 const RETIRED_STATUSES: [&str; 2] = ["superseded", "retired"];
@@ -150,15 +160,32 @@ impl std::fmt::Display for AuditError {
 impl std::error::Error for AuditError {}
 
 pub fn audit(repo_root: &Path) -> Result<AuditReport, AuditError> {
-    let crates_rs = repo_root.join(CRATES_RS_DIR);
-    let engine = repo_root.join(ENGINE_DIR);
+    let workspace = repo_root.join(WORKSPACE_DIR);
     let contracts_dir = repo_root.join(CONTRACTS_DIR);
 
-    let members = workspace_members(&crates_rs)?;
+    // Estate members are the path entries of the src workspace
+    // manifest; each member's directory is workspace.join(member).
+    // Coverage is keyed by directory name (as it was by member name
+    // under crates_rs); module resolution goes through the package
+    // name each member's manifest declares.
+    let members = workspace_members(&workspace)?;
     let mut sources: BTreeMap<String, CrateSources> = BTreeMap::new();
+    let mut crate_dirs: BTreeMap<String, PathBuf> = BTreeMap::new();
     for member in &members {
-        let dir = normalize(&crates_rs.join(member));
-        sources.insert(member.clone(), crate_sources(&dir));
+        let dir = normalize(&workspace.join(member));
+        let key = member
+            .rsplit('/')
+            .next()
+            .unwrap_or(member.as_str())
+            .to_owned();
+        // Contract documents name crates by directory (the crates_rs
+        // member name); resolve those first, then the package name
+        // where it does not collide with another member's directory.
+        crate_dirs.insert(key.clone(), dir.clone());
+        if let Some(pkg) = package_name(&dir) {
+            crate_dirs.entry(pkg).or_insert_with(|| dir.clone());
+        }
+        sources.insert(key, crate_sources(&dir));
     }
 
     let mut report = AuditReport::default();
@@ -166,7 +193,7 @@ pub fn audit(repo_root: &Path) -> Result<AuditReport, AuditError> {
 
     let mut bound_files: BTreeSet<PathBuf> = BTreeSet::new();
     for binding in declared {
-        let (resolution, file) = resolve(&binding.target, &crates_rs, &engine, &sources);
+        let (resolution, file) = resolve(&binding.target, repo_root, &crate_dirs, &sources);
         if let (Some(file), Resolution::Resolved { .. }) = (file, &resolution) {
             bound_files.insert(file);
         }
@@ -197,7 +224,7 @@ pub fn audit(repo_root: &Path) -> Result<AuditReport, AuditError> {
     }
 
     report.watched.push(contracts_dir);
-    report.watched.push(crates_rs.join("Cargo.toml"));
+    report.watched.push(workspace.join("Cargo.toml"));
     report
         .watched
         .extend(sources.values().map(|s| s.dir.clone()));
@@ -254,7 +281,7 @@ pub fn warning_lines(report: &AuditReport, report_path: &str) -> Vec<String> {
 
 /// The evidence spec whose files the build refuses to leave unbound (EC-17).
 pub const PILOT_SPEC: &str =
-    "omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json";
+    "src/omega_engine_v0_runtime/crates/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json";
 
 /// Build-refusal lines for one pilot's files; empty when every pilot contract
 /// exists, binds, resolves and is compiled, and every pilot source is named by
@@ -377,7 +404,7 @@ pub fn render_summary(report: &AuditReport) -> String {
 pub fn describe(reason: &Unresolved) -> String {
     match reason {
         Unresolved::UnknownCrate { krate } => {
-            format!("crate `{krate}` is not a directory under crates_rs/")
+            format!("crate `{krate}` is not a package in the src workspace estate")
         }
         Unresolved::ModuleFileMissing { krate, module } => {
             format!("module `{krate}::{module}` has no src/ file")
@@ -404,10 +431,50 @@ struct CrateSources {
     uncompiled: BTreeSet<PathBuf>,
 }
 
+/// The package name a member directory's manifest declares, if any.
+fn package_name(dir: &Path) -> Option<String> {
+    let text = std::fs::read_to_string(dir.join("Cargo.toml")).ok()?;
+    let package = text.split("[package]").nth(1)?;
+    for line in package.lines() {
+        let line = line.trim();
+        if let Some(rest) = line.strip_prefix("name") {
+            let rest = rest.trim_start();
+            if let Some(rest) = rest.strip_prefix('=') {
+                return rest
+                    .trim()
+                    .strip_prefix('"')
+                    .and_then(|s| s.strip_suffix('"'))
+                    .map(str::to_owned);
+            }
+        }
+        if line.starts_with('[') {
+            break;
+        }
+    }
+    None
+}
+
+/// Contract documents still name files by their pre-exhaustion
+/// addresses (`crates_rs/<crate>/...`, optionally prefixed with
+/// `omega_engine/`). Those locators are the documents' historical
+/// statements; this is the current-locator layer that resolves them
+/// against the estate as it now stands. The shared test tree stayed
+/// at `omega_engine/crates_rs/tests/`, so its locators resolve there.
+fn resolve_file_locator(repo_root: &Path, file: &str) -> PathBuf {
+    let rel = file.strip_prefix("omega_engine/").unwrap_or(file);
+    if let Some(rest) = rel.strip_prefix("crates_rs/tests/") {
+        return normalize(&repo_root.join(CRATES_RS_DIR).join("tests").join(rest));
+    }
+    if let Some(rest) = rel.strip_prefix("crates_rs/") {
+        return normalize(&repo_root.join(RUNTIME_CRATES_DIR).join(rest));
+    }
+    normalize(&repo_root.join(file))
+}
+
 fn resolve(
     target: &BindingTarget,
-    crates_rs: &Path,
-    engine: &Path,
+    repo_root: &Path,
+    crate_dirs: &BTreeMap<String, PathBuf>,
     sources: &BTreeMap<String, CrateSources>,
 ) -> (Resolution, Option<PathBuf>) {
     match target {
@@ -416,15 +483,14 @@ fn resolve(
             module,
             symbols,
         } => {
-            let crate_dir = crates_rs.join(krate);
-            if !crate_dir.join("Cargo.toml").is_file() {
+            let Some(crate_dir) = crate_dirs.get(krate).cloned() else {
                 return (
                     Resolution::Unresolved(Unresolved::UnknownCrate {
                         krate: krate.clone(),
                     }),
                     None,
                 );
-            }
+            };
             let rel = module.trim_start_matches("crate::").replace("::", "/");
             let src = crate_dir.join("src");
             let Some(file) = [src.join(format!("{rel}.rs")), src.join(&rel).join("mod.rs")]
@@ -465,11 +531,7 @@ fn resolve(
             )
         }
         BindingTarget::File { file } => {
-            let path = match file.strip_prefix("omega_engine/") {
-                Some(rest) => engine.join(rest),
-                None => engine.join(file),
-            };
-            let path = normalize(&path);
+            let path = resolve_file_locator(repo_root, file);
             if !path.is_file() {
                 return (
                     Resolution::Unresolved(Unresolved::FileMissing { file: file.clone() }),
