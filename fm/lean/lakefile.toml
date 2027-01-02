@@ -1277,4 +1277,10 @@ roots = ["ThreeIsNotARationalNorm"]
 [[lean_lib]]
 name = "Ana054Operads"
 srcDir = "../../atlas/ANA-005-OPERADS/lean"
-roots = ["Crosswalk", "PlanarGraftSystem", "SymmetricOperadSpec", "Foundations", "AxiomAudit"]
+roots = [
+  "Ana054Operads.Crosswalk",
+  "Ana054Operads.PlanarGraftSystem",
+  "Ana054Operads.SymmetricOperadSpec",
+  "Ana054Operads.Foundations",
+  "Ana054Operads.AxiomAudit",
+]

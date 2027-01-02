@@ -1,6 +1,6 @@
 import Init
 import OmegaEngine.Moscow.Operads
-import Crosswalk
+import Ana054Operads.Crosswalk
 
 /-!
 # ANA-054-OPERADS — the one piece of new Lean glue: a planar graft-system interface
