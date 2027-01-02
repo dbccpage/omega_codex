@@ -1,0 +1,38 @@
+{
+    "candidate_sha":  "5cec65a75da9f6b7f6d9b54eb2318a0219a817430f96166d0bf59b4c0723186c",
+    "claim_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "HC3.wpath2_nonempty_iff_eq",
+                                       "HC3.isoOfBit_false",
+                                       "HC3.isoOfBit_xor",
+                                       "HC3.isoOfBit_inv",
+                                       "HC3.bitOfIso_isoOfBit",
+                                       "HC3.isoOfBit_injective",
+                                       "HC3.every_wpath_xorPres_eq_isoOfBit",
+                                       "HC3.family_rep",
+                                       "HC3.pentagon2_iff",
+                                       "HC3.pentagonXor_isoAssociator_iff",
+                                       "HC3.triangleXor_isoAssociator_iff",
+                                       "HC3.xyzAssociator_pentagon_and_triangle",
+                                       "HC3.rebracket_iso",
+                                       "HC3.strictifiable_iff_coboundary",
+                                       "HC3.monoidalParityReadout_rebracket_eq",
+                                       "HC3.strict_readout",
+                                       "HC3.xyz_readout",
+                                       "HC3.xyzAssociator_not_strictifiable",
+                                       "HC3.strictification_must_change_readout",
+                                       "HC3.triangle_census"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "30ec6e8a7047cda38ac50b688079fe41859559c6a113fd7157738b41bb6177b7",
+    "lean_sha":  "d00e53d077ac613a5c861e1c25f8bbafde62c21eadbb8d67bc7c880139c9e47f",
+    "lean_audit_sha":  "b147f377706982f9e9545701e073bdba6692ad2e8fa05d79516d601a4cc361b1"
+}

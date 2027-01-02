@@ -1,0 +1,28 @@
+{
+    "candidate_sha":  "576e2922a3bf6f57f91e7aac997d68086501b98edc24942d2f2fac10c52c721f",
+    "claim_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "DER14502.LocalGlobalSystem",
+                                       "DER14502.LocalFine",
+                                       "DER14502.GlobalExists",
+                                       "DER14502.CompleteLocalGlobalSystem",
+                                       "DER14502.no_global_of_obstruction",
+                                       "DER14502.global_iff_obstruction_empty",
+                                       "DER14502.TruthTerms",
+                                       "DER14502.collision4",
+                                       "DER14502.small_wlem",
+                                       "DER14502.no_frozen_countermodel"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "7ea17d602c2238fbd40a6e0a09b4f3da30536b47ebc5c6282747c253f3cc3f06",
+    "lean_sha":  "f5ecc0f0e26e88d5a2fc3ab2d177143d2f2b2e27da836beeb2944dd168ec9ae3",
+    "lean_audit_sha":  "ed48acdc9a5873ee209f256e3d5b75d324a4536823f503a09a139980aa49df47"
+}

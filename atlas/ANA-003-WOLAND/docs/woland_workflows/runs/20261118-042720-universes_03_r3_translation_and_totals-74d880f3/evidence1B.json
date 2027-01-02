@@ -1,0 +1,35 @@
+{
+    "candidate_sha":  "40ae8918d158a906a8009a79892bb1fd3ec67c0f9916232af3305a468927c2d8",
+    "claim_sha":  "0c681f28b0072233668266a3b1b3a075aae1295ffe36c8be29734a790e01d256",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "Rthree.runApp",
+                                       "Rthree.runHist",
+                                       "Rthree.endpoints",
+                                       "Rthree.uniqueTr",
+                                       "Rthree.branching",
+                                       "Rthree.occRun",
+                                       "Rthree.occInj",
+                                       "Rthree.freeEnc",
+                                       "Rthree.Records.partition",
+                                       "Rthree.Records.costs",
+                                       "Rthree.Records.cntMap",
+                                       "Rthree.Records.cntDel",
+                                       "Rthree.Records.lenDel",
+                                       "Rthree.Records.stepMap",
+                                       "Rthree.Records.runMap",
+                                       "Rthree.Records.notZero",
+                                       "Rthree.Records.strict"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "4050a58290431b5c607acab6ed5601a3c257c54dcb37e0758ab7044c73edd880",
+    "lean_sha":  "93ca38b36f18ca8611bd131554602e65c35d1ec77db273772f3b647d4cc8b76d",
+    "lean_audit_sha":  "03e29067c1a3b2087ace99951f649770c9e179d092a2f2330f9aa669311756f8"
+}

@@ -1,0 +1,5 @@
+1. **FIXABLE — Required Rust replay is unverified.** Execution was disabled and zero tests ran, so the `0..=100` scan and the counterexample replay do not yet meet v1’s replay requirement. This is not a gap in the arithmetic proof: \(n=40\) is in the original domain and gives \(1681=41^2\), with \(41\) a proper divisor. The scan is relevant and makes no universal inference from the finite range.
+
+2. **FIXABLE — The Lean theorem is proposed, not machine-verified.** On inspection, its statement negates the frozen claim using the stated natural-divisor definition of primality; there is no apparent mismatch or narrowing. Lean did not run, however, and `selected_axioms_ok=False` does not establish an axiom failure in a run with no checker execution. The empty blocker list should not be read as evidence that verification completed.
+
+**Advisory assessment:** No fatal finding in the mathematical argument; the replay and machine-verification gaps remain.

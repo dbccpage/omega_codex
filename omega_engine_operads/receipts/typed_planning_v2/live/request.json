@@ -1,1 +1,0 @@
-{"batch_size":2,"max_calls":120,"max_cases":50,"max_cost_microusd":25000000,"max_output_tokens":100000,"model":"openai/gpt-4o-mini","profile":"live","run_id":"claim-hygiene-v2-20261023","schema_version":"oeop.workflow-comparison-request.v2"}

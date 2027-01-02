@@ -1,0 +1,36 @@
+{
+    "candidate_sha":  "19c618437616f292fe003ca9b3f5beb350d139a4ab4479c66127fe7f68614bb4",
+    "claim_sha":  "d189e01fab06442778af1a93d7940f2b565b04ed89f0fa3d7c8e5ada2693106b",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "RG2.raw_iff",
+                                       "RG2.raw_count",
+                                       "RG2.extra_fixture",
+                                       "RG2.eqvSame_iff_closureEval",
+                                       "RG2.consistent_factors_cls",
+                                       "RG2.consistent_cls_of_consistent",
+                                       "RG2.fixes_implies_closureEval_acquires",
+                                       "RG2.acquires_implies_fixes",
+                                       "RG2.fixes_iff_closureEval_acquires",
+                                       "RG2.fixes_iff_exists_sharp_eval",
+                                       "RG2.chain_fixture",
+                                       "RG2.bridge_fixture",
+                                       "RG2.wfCtx_arity_one_slots",
+                                       "RG2.plugCtx_arity_one",
+                                       "RG2.unarySeparatedBool_iff_separable_of_arity_one",
+                                       "RG2.not_unarySeparatedBool_iff_collapsed_of_arity_one",
+                                       "RG2.binary_fixture",
+                                       "RG2.malformed_fixture"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "3502c88e04438dc32e8d2cf3c22bae9bf5c0ee265dba3679c192bc27ba62e519",
+    "lean_sha":  "b9013313b88b31491bca02a249a4997506be3611fdef5470ceae2731a311c6f6",
+    "lean_audit_sha":  "3c88f2306e83d7af560b90d11ed888a22787ad2d991798adf30f17395c16312d"
+}
