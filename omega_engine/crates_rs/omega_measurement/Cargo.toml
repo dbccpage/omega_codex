@@ -16,7 +16,7 @@ num-traits = "0.2"
 serde = { version = "1.0", features = ["derive"] }
 
 # Internal dependencies
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 
 [dev-dependencies]
 serde_json = "1.0"

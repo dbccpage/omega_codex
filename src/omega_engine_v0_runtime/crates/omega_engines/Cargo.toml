@@ -22,7 +22,7 @@ strict_invariants = []
 omega_functional = { path = "../omega_functional" }
 constants = { path = "../../../../omega_engine/crates_rs/constants" }
 linear_algebra = { path = "../omega_linear_algebra" }
-omega_types = { path = "../../../../omega_engine/crates_rs/omega_types", features = ["linalg"] }
+omega_types = { path = "../omega_types", features = ["linalg"] }
 omega_homology = { path = "../omega_homology" }
 omega_wdp = { path = "../../../../omega_engine/crates_rs/omega_wdp" }
 omega_policy = { path = "../../../../omega_engine/crates_rs/omega_policy" }

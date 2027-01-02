@@ -9,7 +9,7 @@ description = "Witnessed Difference Programme foundational mathematics: Finite O
 
 [dependencies]
 omega_policy = { path = "../omega_policy" }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_certifiers = { path = "../omega_certifiers" }
 nalgebra = "0.33"
 omega_epk = { path = "../omega_local_green_global_red_lggr" }

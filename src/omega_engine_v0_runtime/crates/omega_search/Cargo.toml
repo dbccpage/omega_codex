@@ -11,7 +11,7 @@ default = []
 z3 = []  # SMT solver integration (optional)
 
 [dependencies]
-omega_types = { path = "../../../../omega_engine/crates_rs/omega_types" }
+omega_types = { path = "../omega_types" }
 omega_homology = { path = "../omega_homology" }
 omega_solvers = { path = "../omega_solvers" }
 num-rational = "0.4"

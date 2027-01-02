@@ -6,10 +6,9 @@ edition = "2021"
 description = "Closed operad type vocabularies, sub-colour payload schemas, and deterministic JSON/Python renderings"
 
 [dependencies]
-# WIM-1a: no omega_types owner exists under src/ at the migration baseline;
-# the only owner is the archive crate, so the path points there until omega_types
-# is itself restored under src/ (required before Slice 7 can delete the archive).
-omega_types = { path = "../../../../omega_engine/crates_rs/omega_types" }
+# omega_types extracted from omega_engine/crates_rs to this workspace
+# (arlo/oe-omega-types-extract, 2027-01-01); it is now a sibling crate.
+omega_types = { path = "../omega_types" }
 serde = { version = "1.0", features = ["derive"] }
 
 [[bin]]

@@ -9,7 +9,7 @@ license.workspace = true
 
 [dependencies]
 omega_policy = { path = "../omega_policy" }
-omega_types = { path = "../omega_types" }
+omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_homotopy_type_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homotopy_type_theory" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_wdp = { path = "../omega_wdp" }

@@ -37,7 +37,6 @@ members = [
     "omega_solvers",
     "omega_state",
     "omega_terminalizers",
-    "omega_types",
     "omega_prompt_civilization",
     "omega_woland",
     "omega_woland_bench",
