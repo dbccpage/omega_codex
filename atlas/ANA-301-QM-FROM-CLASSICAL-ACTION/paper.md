@@ -147,6 +147,58 @@ For the pure cubic $V(x)=Bx^3/6$ launched at $y=p=0$, $X=0$ is an equilibrium. I
 
 The quantifier over sources is also necessary. For $V(x)=\lambda x^6$ with $\lambda>0$, the derivatives of orders two through four vanish on the equilibrium ray released from $y=0$. There (6) gives $J=t/m$ and $W=Z=0$, so the local residual at its endpoint is zero for every $t>0$. At any source $y\ne0$, (8) instead gives $a_{xx}/a=9\lambda y^2t^2/m+o(t^2)$. A test confined to that one equilibrium would accept a nonquadratic potential.
 
+### 3.3 The two coefficients in several dimensions
+
+The classification above is one-dimensional, and its proof does not transfer unchanged. Let now $U\subset\mathbb R^d$ be a connected open set, $d\ge1$, $V\in C^4(U)$ stationary, and $X(t,y,p)$ the flow of $m\ddot X=-\nabla V(X)$ with $X(0,y,p)=y$, $\dot X(0,y,p)=p/m$. On a regular direct branch put $J=D_pX$ and $a=(\det J)^{-1/2}$, and define, with the Laplacian taken in the endpoint coordinates before evaluation on the central ray,
+
+$$
+\Omega_V(t,y)=\left.\frac{\Delta_x a}{a}\right|_{x=X(t,y,0)} .
+$$
+
+Two independent computations — the short-time Hamilton–Jacobi endpoint-action expansion through the Van Vleck determinant, and the variational equations of the flow, whose curvature identity in dimension $d$ splits the single term $5W^2/(4J^4)$ of (5) into three distinct tensor contractions — give the same first two coefficients. The evidence for this formula is scoped precisely in CAW-17: the exact checker evaluates the two routes' *supplied* contraction expressions and verifies their rational arithmetic and mutual agreement; it does not independently establish that either expression contains every term of the analytic expansion. Completeness of the tensor-contraction basis is an explicit derivation obligation and the remainder estimates are part of the written proof; the general formula is not Lean-proved. With $I_{15}=\nabla V\cdot\nabla(\Delta^2V)$, $I_{24b}=\langle D^2V,D^2(\Delta V)\rangle$, $I_{33a}=|D^3V|^2$ and $I_{33b}=|\nabla\Delta V|^2$,
+
+$$
+\Omega_V(t,y)=\mathcal O_2(y)\,t^2+\mathcal O_4(y)\,t^4+o(t^4),\qquad
+\mathcal O_2(y)=\frac{\Delta^2V(y)}{40m},
+$$
+
+$$
+\mathcal O_4(y)=\frac{1}{m^2}\Big(-\tfrac{1}{168} I_{15}+\tfrac{1}{168} I_{24b}+\tfrac{1}{672} I_{33a}+\tfrac{17}{4032} I_{33b}\Big),
+$$
+
+the contraction $(\Delta V)(\Delta^2V)$ having coefficient exactly $0$. At $d=1$ the last two coefficients sum to $1/672+17/4032=23/4032$, recovering (9). One term deserves a warning: evaluating $\Delta_xa/a$ at the fixed endpoint $x=y$ instead of the moving ray $x=X(t,y,0)$ changes the $I_{15}$ coefficient from $-1/168$ to $+1/420$; the central-ray shift $-1/120$ is load-bearing whenever $\Delta^2V$ does not vanish identically.
+
+Imposing $\mathcal O_2\equiv0$ on $U$ forces $\Delta^2V\equiv0$, hence $V$ real-analytic by elliptic regularity. (Analyticity of the potential is the only conclusion drawn from regularity here; analyticity of the transported obstruction observable at the short-time origin, and exact vanishing from all-order coefficient vanishing, are separate steps with their own obligations — see the EIMC stage-1 fence in `experiments/multidim_obstruction_methods/`.) The second obstruction reduces to
+
+$$
+4032\,m^2\,\mathcal O_4=24\,I_{24b}+6\,I_{33a}+17\,I_{33b}.
+$$
+
+Unlike its one-dimensional shadow, this expression is **indefinite**: the $I_{24b}$ term is not killed by $\Delta^2V=0$ and can dominate the two nonnegative terms. For example $V=x^4-y^4-\frac{35}{4}(x^2-y^2)$ is biharmonic and has $\mathcal O_4=\frac{5}{m^2}(x^2+y^2-1)$, negative inside the unit disc, zero on its boundary circle and positive outside. That zero set is a circle, not an open set: membership in a kernel below always means the obstruction vanishes *identically as a function on the open domain*, $\mathcal O_{2j}[V]\equiv0$ on $U$ — never vanishing at a source point, on a symmetry ray, or on a lower-dimensional zero set such as this circle. The successive kernels are $K_n^{(d)}(U)=\{V:\mathcal O_{2j}[V]\equiv0\text{ on }U\text{ for all }j\le n\}$. Closure is measured by the candidate invariant $\nu(d,U,\mathcal V;\mathcal O)=\inf\{n\ge1:\mathcal V\cap K_n^{(d)}(U)=\mathcal V\cap\mathcal Q_d(U)\}$, taken relative to the dimension, the domain, the admissible class $\mathcal V$ (with its common regularity requirements) and the obstruction family $\mathcal O$; minimal closure depth is distinguished from a merely sufficient one. The kernels close on the quadratics $\mathcal Q_d$ at depths that depend on all four arguments:
+
+| Class | Closure | Status |
+| --- | --- | --- |
+| $d=1$, local $C^4$ | $K_2=\mathcal Q_1$ (Theorem 3.1); minimal depth $\nu=2$ | Proved |
+| $d=1$, harmonic $V$ | $V''=0$ already forces $V$ affine, so $\nu(1,U,\text{harmonic};\mathcal O)=1$ | Proved |
+| $d\ge2$, harmonic $V$ | $K_2=\mathcal Q_d$, since $\mathcal O_4=|D^3V|^2/(672m^2)$; minimal depth $\nu=2$ | Proved |
+| Any $d$, polynomial $V$ on $\mathbb R^d$ | $K_2=\mathcal Q_d$ | Proved |
+| $d=2$, global $C^4(\mathbb R^2)$ | $K_2=\mathcal Q_2$ | Proved |
+| $d=2$, local $C^4(U)$, $U\subsetneq\mathbb R^2$ | $K_2\supsetneq\mathcal Q_2$; $K_3=\mathcal Q_2$ reported | Refuted at depth 2; depth 3 reported |
+| $d\ge3$, local $C^4(U)$ | Closure depth unknown | Open |
+
+The polynomial case is proved by integration rather than pointwise sign: for a homogeneous biharmonic $P$ of degree $N\ge3$ with $Q=\Delta P$, the divergence identity $P_{ij}Q_{ij}=\partial_j(P_{ij}Q_i)-|\nabla Q|^2$ and Euler's homogeneity identity give $\int_{B_1}P_{ij}Q_{ij}=\frac{(N-3)(N-2)(2N+d-4)}{2}\int_{B_1}Q^2\ge0$, and integrating the reduced obstruction over the unit ball leaves $6\int_{B_1}|D^3P|^2+(N-2)(2N+d-4)(12N-19)\int_{B_1}Q^2$, both terms nonnegative and the second strictly positive unless $Q=0$; induction on the degree closes the argument. The hypotheses are load-bearing — homogeneity, biharmonicity, and the boundary identities on the ball: this is a restricted-class certificate (pointwise indefinite obstruction, positive integrated certificate on the class), not a generic assertion that integrating an indefinite obstruction produces positivity.
+
+The two-coefficient failure in the local two-dimensional case is explicit. On $\mathbb R^2\setminus\{0\}$,
+
+$$
+V_{G1}(x,y)=\frac{(6-\sqrt6)\,x^4-36x^2y^2+(6+\sqrt6)\,y^4}{(x^2+y^2)^3}
+$$
+
+is smooth, biharmonic and not quadratic, yet $\mathcal O_2\equiv\mathcal O_4\equiv0$ identically: the three contractions cancel pointwise. Cylindrically extended, it refutes two-coefficient local rigidity in every $d\ge2$. It eliminates only the first two obstructions: $V_{G1}$ is not thereby an exact classical-action-wave solution, and no higher-order vanishing is claimed for it. A reported two-dimensional classification — via the Goursat representation $V=\operatorname{Re}(\bar z f(z)+g(z))$, in which $504\,m^2\mathcal O_4=\mathbf u^\dagger M_5\mathbf u$ for an explicit jet vector $\mathbf u$ and a Hermitian form $M_5$ of signature $(3,2)$, so holomorphic polarization — valid here because the jet vector is holomorphic, and *not* for arbitrary algebraic or real-analytic maps (methods antibody A6) — bounds the span of $\mathbf u$ by a totally isotropic subspace of dimension at most $2$ — leaves exactly two non-quadratic families at depth $2$, and a sixth-order computation is reported to eliminate both, giving $K_3=\mathcal Q_2$ locally. The $M_5$ congruence and the Goursat identity have been checked by exact computation (the latter at a generic point, for a random rational biharmonic polynomial); the completeness of the classification and the sixth-order elimination have **not** been independently verified and are registered as reported, not proved, in the claim ledger (CAW-22A and CAW-22B respectively). General local rigidity for $d\ge3$ is open (CAW-22C).
+
+The finite polynomial core of this subsection is mechanized. `lean4/MultidimObstruction.lean` (Lean 4.35.0, core only, axioms within $\{propext, Classical.choice, Quot.sound\}$) represents a bivariate polynomial as a monomial list, differentiates it formally, and proves over $\mathbb Q$ at every source: biharmonicity of the test potentials A–F and of the family G2; the values $\mathcal O_4=23/(56m^2)$ (B), $5/(144m^2)$ (C), $3/(14m^2)$ (D), $24(x^2+y^2)/(7m^2)$ (E), $5(x^2+y^2)/m^2$ (F); the harmonic reduction $\mathcal O_4$ numerator $=6|D^3V|^2$ on D and E; the G2 formula $(35(x^2+y^2)-4a)/(7m^2)$ with its negative, zero and positive witnesses at $a=35/4$; and the coefficient identities $1/672+17/4032=23/4032$ and $1/420-1/120=-1/168$. The script `code/verify_multidim_obstruction.py` reproduces the coefficient derivations, the G1 and G2 identities, the harmonic reduction, the $M_5$ checks and the ball-integration identity in exact rational arithmetic. Neither artifact formalizes the analytic derivation of the coefficients from the flow, the classification, or the sixth-order obstruction. This material originates in Research Walk 001 (Gemini, 2027-01-01), audited and partially mechanized here; the reusable methods and failure modes are collected in `experiments/multidim_obstruction_methods/`.
+
+
 ## 4. A point source in a quartic potential
 
 **Proposition 4.1 (an exact central-ray defect).** Take $V(x)=\lambda x^4$, $\lambda>0$, and launch at $y=0$. On the regular central ray $p=0$, for flat weight,

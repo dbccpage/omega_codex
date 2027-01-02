@@ -246,3 +246,113 @@ claims:
         pointer: "docs/figures/gaussian_transport.png"
         scope: "Illustration from closed forms, with dimensionless time theta."
     limit: "The fixed-phase state-vector distance and its phase-minimized counterpart give different curves. Both predictions of the position variance are invariant under a global phase."
+
+  - claim_id: CAW-17
+    statement: "In every dimension the central-ray curvature has O2 = Delta^2 V/(40m) and O4 = (-I15/168 + I24b/168 + I33a/672 + 17 I33b/4032)/m^2, the (Delta V)(Delta^2 V) coefficient is 0, and d=1 recovers 23/4032."
+    terms: "Connected open U in R^d, stationary real V in C^4 (C^5 off the biharmonic class), flat momentum weight, regular direct branch, endpoint Laplacian on the moving central ray."
+    status: PROVED_UNDER_TERMS
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-14]
+    evidence:
+      - kind: written_proof
+        pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+        scope: "Two independent analytic derivations (Hamilton-Jacobi/Van Vleck and variational flow) with identical coefficients."
+      - kind: exact_computation
+        pointer: "code/verify_multidim_obstruction.py"
+        scope: "Rational coefficient arithmetic CHECKED and agreement of the two supplied route expressions CHECKED (check_coefficients() evaluates the supplied contraction expressions and verifies c_HJ = c_Newton). It does NOT independently establish completeness of the tensor-contraction basis: both routes could share an omitted contraction or an incorrect normalization."
+      - kind: recorded_lean
+        pointer: "lean4/MultidimObstruction.lean"
+        scope: "Coefficient identities 1/672 + 17/4032 = 23/4032 and 1/420 - 1/120 = -1/168 only; the general multidimensional formula is not Lean-proved."
+    limit: "Completeness of the tensor-contraction basis requires an explicit derivation; analytic remainder estimates are a written-proof obligation. Formal coefficients are short-time asymptotics; exactness conclusions need the open-set quantification over sources. CAW-20 and CAW-21 are conditional on this claim."
+  - claim_id: CAW-18
+    statement: "The 2D polynomial test potentials A-F are biharmonic at every source, with 4032 m^2 O4 numerators 0 (quadratic), 1656 (x^3+y^3), 140 (x^2 y), 864 (x^3-3xy^2), 13824(x^2+y^2) (harmonic quartic), 20160(x^2+y^2) (x^4-y^4); on the harmonic potentials the numerator is 6|D3V|^2."
+    terms: "Monomial-list polynomials over Q, formal partial differentiation, arbitrary rational source point."
+    status: PROVED_UNDER_TERMS
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-17]
+    evidence:
+      - kind: recorded_lean
+        pointer: "lean4/MultidimObstruction.lean"
+        scope: "All stated values proved in Lean 4.35.0 core; lake build passes; axioms within {propext, Classical.choice, Quot.sound}, no sorryAx."
+      - kind: exact_computation
+        pointer: "code/verify_multidim_obstruction.py"
+        scope: "Independent SymPy reproduction of the same values."
+    limit: "Finite polynomial instances in d=2 only; not a proof of the general obstruction formula."
+  - claim_id: CAW-19
+    statement: "Two-coefficient local rigidity fails in every d>=2: the rational biharmonic V_G1 on R^2 minus {0} has O2 = O4 = 0 identically with D3V nonzero; and O4 is indefinite on biharmonic polynomials (family x^4-y^4-a(x^2-y^2), numerator 20160(x^2+y^2)-2304a)."
+    terms: "V_G1 on the punctured plane (cylindrical extension for d>2); G2 family over Q with parameter a."
+    status: PROVED_UNDER_TERMS
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-17]
+    evidence:
+      - kind: exact_computation
+        pointer: "code/verify_multidim_obstruction.py"
+        scope: "G1 identities Delta^2 V_G1 = 0 and 24 I24b + 6 I33a + 17 I33b = 0 verified symbolically; G2 formula verified symbolically."
+      - kind: recorded_lean
+        pointer: "lean4/MultidimObstruction.lean"
+        scope: "G2 family formula and its sign witnesses at a = 35/4 proved in Lean."
+    limit: "The second reported depth-2 family (complex exponent) is reported only and is not part of this claim's evidence."
+  - claim_id: CAW-20
+    statement: "Polynomial rigidity in arbitrary dimension: a polynomial on R^d with O2 = O4 = 0 on a nonempty open set has degree at most two."
+    terms: "Polynomial potentials on R^d; both obstructions vanishing on a nonempty open set, hence identically."
+    status: PROVED_UNDER_TERMS
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-17]
+    evidence:
+      - kind: written_proof
+        pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+        scope: "Top-degree homogeneous part plus ball integration; key integral identity stated in the paper."
+      - kind: exact_computation
+        pointer: "code/verify_multidim_obstruction.py"
+        scope: "Ball-integration identity checked on quartic instances in d=2."
+    limit: "Conditional on CAW-17. The general analytic proof is written, not mechanized; entire non-polynomial rigidity in d>=3 is not claimed (see CAW-22C). The ball-integration certificate is restricted-class: homogeneous biharmonic top-degree part, Q = Delta P, boundary identities on B_1; not a generic positivity claim."
+  - claim_id: CAW-21
+    statement: "Harmonic rigidity in arbitrary dimension: Delta V = 0 and O4 = 0 on a connected open set imply D3V = 0."
+    terms: "V in C^4(U), U connected open in R^d, Delta V identically zero."
+    status: PROVED_UNDER_TERMS
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-17]
+    evidence:
+      - kind: written_proof
+        pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+        scope: "Under Delta V = 0 the reduced obstruction is |D3V|^2/(672 m^2)."
+      - kind: exact_computation
+        pointer: "code/verify_multidim_obstruction.py"
+        scope: "Reduction checked on four harmonic potentials in d=2 and d=3."
+      - kind: recorded_lean
+        pointer: "lean4/MultidimObstruction.lean"
+        scope: "Reduction instances on the two harmonic test potentials."
+    limit: "Conditional on CAW-17. Restricted to the harmonic class; says nothing about general biharmonic potentials. Closure depth: nu(d,U,harmonic;O) = 2 for d>=2, but nu(1,U,harmonic;O) = 1 since V'' = 0 already forces V affine in dimension 1."
+  - claim_id: CAW-22A
+    statement: "Complete local 2D classification at depth two: exactly two non-quadratic families solve O2 = O4 = 0 identically on U properly contained in R^2."
+    terms: "Local C^4 potentials on U properly contained in R^2; kernels defined by identically vanishing on the open domain U."
+    status: REPORTED
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-17, CAW-19]
+    evidence:
+      - kind: written_derivation
+        pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+        scope: "Supplied derivation (Research Walk 001, Gemini): Goursat representation, M5 signature (3,2), isotropic-span bound via holomorphic polarization. NOT independently verified."
+      - kind: exact_computation
+        pointer: "code/verify_multidim_obstruction.py"
+        scope: "Checked pieces only: M5 congruence, Family-1 resultant 18242154, Goursat identity at a generic point for a random rational biharmonic polynomial."
+    limit: "Classification completeness remains reported, not proved; no Lean evidence. Polarization is valid only in the holomorphic Goursat setting (methods antibody A6)."
+  - claim_id: CAW-22B
+    statement: "Sixth-order elimination: O6 eliminates both surviving depth-two families, so K_3 = Q_2 locally in 2D (closure depth 3, reported minimal)."
+    terms: "Local C^4 potentials on U properly contained in R^2."
+    status: REPORTED
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-22A]
+    evidence:
+      - kind: written_derivation
+        pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+        scope: "Supplied derivation (Research Walk 001, Gemini): sixth-order obstruction coefficients and values. NOT independently verified."
+    limit: "The sixth-order coefficients and all O6 values remain reported, not proved; no Lean evidence; not checked by the Python suite."
+  - claim_id: CAW-22C
+    statement: "General local rigidity for d>=3: some finite closure depth nu(d,U,C^4_loc;O) exists."
+    terms: "Local C^4 potentials on U properly contained in R^d, d>=3."
+    status: OPEN
+    paper_pointer: "paper.md#the-two-coefficients-in-several-dimensions"
+    depends_on: [CAW-17, CAW-19]
+    evidence: []
+    limit: "Open. Depth two is refuted in every d>=2 by the cylindrical extension of V_G1 (CAW-19); no higher-depth result is claimed."

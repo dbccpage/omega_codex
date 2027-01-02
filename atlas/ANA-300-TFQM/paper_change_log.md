@@ -1,3 +1,16 @@
+## Corrective pass on the ANA-301 imports — 2027-01-01 (AMBER review, PR #2022)
+
+- TFQM-91's limit now scopes the CAW-17 evidence by component (coefficient arithmetic and supplied-expression agreement **checked**; contraction-basis completeness a derivation obligation; general formula not Lean-proved) and records the rigidity content as conditional on CAW-17, with closure depth written $\nu(d,U,\mathcal V;\mathcal O)$ (including the $d=1$ harmonic value $1$).
+- TFQM-92 now points at the split ANA-301 subclaims CAW-22A (classification, reported) / CAW-22B (sixth-order elimination, reported) / CAW-22C ($d\ge3$, open), fences the polarization step to the holomorphic Goursat setting, and records that $V_{G1}$ eliminates only the first two obstructions. §6.2's bullet updated to match. No existing TFQM-nn row changed; no DAG node closed; ANA-200 untouched.
+
+## Multidimensional obstruction imports from ANA-301 — 2027-01-01
+
+- `paper.md` §6.2 gained a bullet registering the multidimensional obstruction hierarchy (ANA-301 §3.3): general coefficients $\mathcal O_2=\Delta^2V/(40m)$ and the indefinite reduced $\mathcal O_4$; rigidity for harmonic and polynomial classes in every dimension; the $V_{G1}$ counterexample to two-coefficient local rigidity in $d\ge2$; the reported 2D classification / sixth-order closure fenced as **reported, not verified**; $d\ge3$ local rigidity **open**.
+- `paper_claim_ledger.md` gained the section "Multidimensional obstruction imports from ANA-301 (2027-01-01)": **TFQM-91** (coefficients + restricted-class rigidity; prose + exact computation + Lean finite core at ANA-301) and **TFQM-92** (counterexample checked; classification reported/open). No existing TFQM-nn row changed and no DAG node is closed by this entry.
+- Verification at the source (ANA-301): Lean 4.35.0 `lake build` of `lean4/MultidimObstruction.lean` passes with axioms within $\{propext, Classical.choice, Quot.sound\}$; `python3 code/verify_multidim_obstruction.py` exits 0. ANA-200 was reviewed for applicability in the same pass: it contains no classical-action-wave or Fisher content, so no ANA-200 change was made.
+
+---
+
 # Change Log — Theory of Finite Quantum Mechanics (`010_theory_of_finite_quantum_mechanics`)
 
 **AuthorityEffect:** None.
