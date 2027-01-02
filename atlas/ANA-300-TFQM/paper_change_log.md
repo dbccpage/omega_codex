@@ -1,9 +1,7 @@
-## Multidimensional obstruction update (PR #2022 review pass) — 2027-01-01
+## Corrective pass on the ANA-301 imports — 2027-01-01 (AMBER review, PR #2022)
 
-- `paper.md` §6.2 bullet and **TFQM-91** updated: polynomial rigidity now has two proofs (ball integration; Laplacian recurrence), the recurrence proof is mechanized at ANA-301 in `lean4/MultidimRigidity.lean` (the three rigidity theorems in formal-hypothesis form, ANA-301 CAW-20/21/23), and the polynomial-Laplacian corollary is included.
-- **TFQM-92** updated: the 2D classification now rests on two independent written derivations agreeing on all parameters, and $V_{G1}$ is verified in Family B ($A=6$, $B=-\sqrt6$); the sixth-order closure remains **reported, not verified**; $d\ge3$ local rigidity **open**. No TFQM-nn row other than TFQM-91/TFQM-92 changed and no DAG node is closed by this entry.
-
----
+- TFQM-91's limit now scopes the CAW-17 evidence by component (coefficient arithmetic and supplied-expression agreement **checked**; contraction-basis completeness a derivation obligation; general formula not Lean-proved) and records the rigidity content as conditional on CAW-17, with closure depth written $\nu(d,U,\mathcal V;\mathcal O)$ (including the $d=1$ harmonic value $1$).
+- TFQM-92 now points at the split ANA-301 subclaims CAW-22A (classification, reported) / CAW-22B (sixth-order elimination, reported) / CAW-22C ($d\ge3$, open), fences the polarization step to the holomorphic Goursat setting, and records that $V_{G1}$ eliminates only the first two obstructions. §6.2's bullet updated to match. No existing TFQM-nn row changed; no DAG node closed; ANA-200 untouched.
 
 ## Multidimensional obstruction imports from ANA-301 — 2027-01-01
 
