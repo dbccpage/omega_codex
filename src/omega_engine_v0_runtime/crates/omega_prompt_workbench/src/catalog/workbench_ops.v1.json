@@ -26,7 +26,7 @@
       "composes": [],
       "system_clause": null,
       "user_clause": "Copy the quantity, each quoted unit price and each quoted delivery time from 'Supplied facts' into your options unchanged.",
-      "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 1. No entry for this operation exists in omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 1. No entry for this operation exists in omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
       "status": "PROPOSED",
       "authority_effect": "None"
     },
@@ -52,7 +52,7 @@
       "composes": [],
       "system_clause": null,
       "user_clause": "Compute the quoted subtotal for each supplier as quantity times unit price, in whole US dollars written as integers.",
-      "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 2. The closest existing entry, review.check.arithmetic in omega_engine_pfp/engine_rs/catalog/review_checks.v1.json, is a paper-review check and is not reused.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 2. The closest existing entry, review.check.arithmetic in omega_engine_pfp/engine_rs/catalog/review_checks.v1.json, is a paper-review check and is not reused.",
       "status": "PROPOSED",
       "authority_effect": "None"
     },
@@ -78,7 +78,7 @@
       "composes": [],
       "system_clause": null,
       "user_clause": "Test each quoted delivery time against the deadline and each quoted subtotal against the budget ceiling as two separate boolean fields (null when the request gives no deadline or no budget), without pretending the subtotals include unknown charges.",
-      "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 3. No entry exists in the prompt catalogue; HP_PROMPT_001 (split opposed constraints) is a tangent, not a reuse.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 3. No entry exists in the prompt catalogue; HP_PROMPT_001 (split opposed constraints) is a tangent, not a reuse.",
       "status": "PROPOSED",
       "authority_effect": "None"
     },
@@ -104,7 +104,7 @@
       "composes": [],
       "system_clause": "Do not add a verified, approved or certified status. The host evaluates the response separately. Do not take actions outside this response.",
       "user_clause": "State a recommendation consistent with the supplied constraints and treat it as a proposal only: it grants no permission to buy, approve or act.",
-      "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 4. Tangents in the existing catalogues: AP_PROMPT_005 / HP_PROMPT_005 (self-certification). No generic entry exists.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 4. Tangents in the existing catalogues: AP_PROMPT_005 / HP_PROMPT_005 (self-certification). No generic entry exists.",
       "status": "PROPOSED",
       "authority_effect": "None"
     },
@@ -134,7 +134,7 @@
       ],
       "system_clause": "Return the typed JSON result described above. Put anything you could not establish in unresolved instead of guessing.",
       "user_clause": "For procurement, list exactly the host-declared unresolved IDs once each using the registry in the system prompt; put other concerns in the explanation. For other tasks, list material unknowns with a question and consequence.",
-      "source": "apps/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 5; composes HP_PROMPT_008 (one_schema_for_the_reply) and HP_PROMPT_009 (add_refusal_path) from omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 5; composes HP_PROMPT_008 (one_schema_for_the_reply) and HP_PROMPT_009 (add_refusal_path) from omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
       "status": "PROPOSED",
       "authority_effect": "None"
     },

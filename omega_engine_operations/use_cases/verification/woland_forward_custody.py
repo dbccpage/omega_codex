@@ -20,8 +20,15 @@ from pathlib import Path
 
 SOURCE_REVISION = "bce7bfbe5cd37dcaf80ce4744ee7a9f7a4f435d4"
 SUCCESSOR_REVISION = "bd3fbdb97afa830ad6201129ed0b4c44aacc01f9"
-OLD_SOURCE = "omega_engine/moscow/woland/domain/research/live_residual.py"
-NEW_SOURCE = "omega_engine/moscow/woland/use_cases/research/live_residual.py"
+OLD_SOURCE = "omega_engine_woland/domain/research/live_residual.py"
+NEW_SOURCE = "omega_engine_woland/use_cases/research/live_residual.py"
+# Current-tree locators for the same relocation, after the 2027-01-01 Moscow
+# decomposition moved the woland tree. These are NOT part of the historical
+# capsule binding above: OLD_SOURCE/NEW_SOURCE name the paths as they were at
+# SOURCE_REVISION/SUCCESSOR_REVISION and must never be rewritten to match the
+# current tree. Only _require_current_forward_paths resolves through these.
+CURRENT_OLD_SOURCE = "omega_engine/moscow/woland/domain/research/live_residual.py"
+CURRENT_NEW_SOURCE = "omega_engine/moscow/woland/use_cases/research/live_residual.py"
 ORIGINAL_SOURCE = "omega_engine_agentic_research_swarm/domain/live_residual.py"
 HISTORICAL_MANIFEST = (
     "omega_engine_operations/receipts/historical_evidence_20261011/omega_campaign/woland_consolidation_20260906.json"
@@ -34,8 +41,8 @@ NONCLAIMS = (
     "Later Python edits are permitted; current source bytes are not pinned.",
     "No semantic equivalence, live-estate, execution, ACCEPT, or apply authority.",
 )
-_OLD_HEADER = b"file_location: omega_engine/moscow/woland/domain/research"
-_NEW_HEADER = b"file_location: omega_engine/moscow/woland/use_cases/research"
+_OLD_HEADER = b"file_location: omega_engine_woland/domain/research"
+_NEW_HEADER = b"file_location: omega_engine_woland/use_cases/research"
 _REGULAR_MODES = {b"100644", b"100755"}
 
 
@@ -349,7 +356,7 @@ def _require_historical_manifest(
 
 
 def _require_current_forward_paths(root: Path) -> None:
-    old_path, new_path = root / OLD_SOURCE, root / NEW_SOURCE
+    old_path, new_path = root / CURRENT_OLD_SOURCE, root / CURRENT_NEW_SOURCE
     if old_path.exists() or old_path.is_symlink():
         raise ForwardCustodyError("forward predecessor restored on disk")
     if not new_path.is_file() or new_path.is_symlink():
