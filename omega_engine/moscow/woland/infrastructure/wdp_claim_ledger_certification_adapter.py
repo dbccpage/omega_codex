@@ -11,13 +11,13 @@ from __future__ import annotations
 
 from typing import Any, Mapping, Sequence
 
-from omega_engine_applications.wdp_products.kernel.adapter import WdpReceiptIssuer
-from omega_engine_applications.wdp_products.kernel.contracts import TypedRefusal
-from omega_engine_applications.wdp_products.p5_claim_certification.adapter import (
+from apps.wdp_products.kernel.adapter import WdpReceiptIssuer
+from apps.wdp_products.kernel.contracts import TypedRefusal
+from apps.wdp_products.p5_claim_certification.adapter import (
     WdpCertificationService,
     map_claim_status,
 )
-from omega_engine_applications.wdp_products.p5_claim_certification.contracts import (
+from apps.wdp_products.p5_claim_certification.contracts import (
     ClaimNode,
     EvidencePointers,
     Status,

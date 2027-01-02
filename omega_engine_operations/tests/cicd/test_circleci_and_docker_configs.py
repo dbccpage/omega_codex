@@ -142,14 +142,14 @@ def test_dockerfiles_compose_and_ignore_security_hygiene() -> None:
         assert "HEALTHCHECK " in text, f"{rel} must define HEALTHCHECK"
 
     engine_df = (REPO_ROOT / "docker" / "Dockerfile.engine").read_text(encoding="utf-8")
-    assert "omega_engine_governance/" in engine_df
+    assert "omega_engine/moscow/govt/" in engine_df
     assert 'ENTRYPOINT ["/usr/local/bin/omega_symbol_game"]' in engine_df
     assert "pkg-config" in engine_df
     assert "libssl-dev" in engine_df
     assert "libssl3" in engine_df
 
     web_df = (REPO_ROOT / "docker" / "Dockerfile.web").read_text(encoding="utf-8")
-    assert "omega_engine_woland/infrastructure/providers/" in web_df
+    assert "omega_engine/moscow/woland/infrastructure/providers/" in web_df
 
     compose_raw = (REPO_ROOT / "docker-compose.yml").read_text(encoding="utf-8")
     compose = yaml.safe_load(compose_raw)

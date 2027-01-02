@@ -20,12 +20,12 @@ from typing import Any
 
 import pytest
 
-from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+from omega_engine.os.adapters.intelligence_custody.ic_routing import (
     intelligence_path,
     intelligence_source_locator,
     resolve_source_directory,
 )
-from omega_engine_operating_system.adapters.rust_host.ffi import RustSymbolGameHost
+from omega_engine.os.adapters.rust_host.ffi import RustSymbolGameHost
 from omega_engine_operations.infrastructure.intelligence_digestion import (
     DurableIntelligenceCollector,
     NativeIntelligenceLifecycle,
@@ -33,9 +33,9 @@ from omega_engine_operations.infrastructure.intelligence_digestion import (
 from omega_engine_operations.tests.intelligence_digestion.test_digestion_service import (
     _Lifecycle,
 )
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
-from omega_engine_woland.use_cases.intelligence_digestion import digestion_service
-from omega_engine_woland.use_cases.intelligence_digestion.digestion_service import (
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.use_cases.intelligence_digestion import digestion_service
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.digestion_service import (
     DigestionReceipt,
     IntelligenceDigestionService,
     digest_and_archive_intelligence,

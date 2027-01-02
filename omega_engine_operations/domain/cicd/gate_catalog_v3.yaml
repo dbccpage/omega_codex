@@ -32,10 +32,10 @@ gates:
     cwd: "."
     route:
       runner_kind: "PYTHON"
-      entrypoint: "omega_engine_governance/frontend/cli/import_boundary_cli.py"
+      entrypoint: "omega_engine/moscow/govt/frontend/cli/import_boundary_cli.py"
       argv:
         - "-m"
-        - "omega_engine_governance.frontend.cli.import_boundary_cli"
+        - "omega_engine.moscow.govt.frontend.cli.import_boundary_cli"
         - "--repo-root"
         - "."
 

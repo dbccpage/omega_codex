@@ -8,16 +8,16 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+from omega_engine.os.adapters.intelligence_custody.ic_routing import (
     intelligence_path,
     json_bytes,
 )
 from omega_engine_operations.infrastructure.intelligence_digestion.collection import (
     DurableIntelligenceCollector,
 )
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
-from omega_engine_woland.infrastructure.native_bout import run_native_bout
-from omega_engine_woland.use_cases.intelligence_digestion.digestion_service import (
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.infrastructure.native_bout import run_native_bout
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.digestion_service import (
     DigestionReceipt,
     IntelligenceDigestionService,
 )

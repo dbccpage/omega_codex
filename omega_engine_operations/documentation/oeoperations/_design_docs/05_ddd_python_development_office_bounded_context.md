@@ -9,7 +9,7 @@
 
 ## 1. Domain Overview & Purpose
 
-The **Python Development Office** bounded context (`omega_engine_operads/domain/python_development_office`) manages principal-grade Python engineering workflows, sprint task execution, automated antipattern detection (PY-01 through PY-08), and Clean Architecture module scaffolding.
+The **Python Development Office** bounded context (`omega_engine/moscow/operads/domain/python_development_office`) manages principal-grade Python engineering workflows, sprint task execution, automated antipattern detection (PY-01 through PY-08), and Clean Architecture module scaffolding.
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐

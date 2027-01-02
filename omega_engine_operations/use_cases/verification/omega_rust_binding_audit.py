@@ -22,7 +22,7 @@ from typing import Any
 
 import tomllib
 
-from omega_engine_governance.contracts.contract_corpus import (
+from omega_engine.moscow.govt.contracts.contract_corpus import (
     MAX_DOCUMENT_BYTES,
     corpus_item_from_bytes,
 )
@@ -35,7 +35,7 @@ from omega_engine_operations.use_cases.verification.windows_campaign_preflight i
 
 SCHEMA = "omega.git-source-binding-input.v1"
 GENERATOR_VERSION = "1.0.0"
-GOVERNANCE = "omega_engine_governance/contracts/"
+GOVERNANCE = "omega_engine/moscow/govt/contracts/"
 WORKSPACE = "omega_engine/crates_rs/"
 MAX_INPUT_BYTES = 64 * 1024 * 1024
 DEFAULT_BINDINGS = (

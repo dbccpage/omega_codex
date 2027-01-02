@@ -878,7 +878,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "--catalogue",
-        default="omega_engine_pfp.tests.mutation_catalogue",
+        default="omega_engine.moscow.symbol_game.tests.mutation_catalogue",
         help="Importable module exposing MUTANTS and DEFAULT_TESTS",
     )
     parser.add_argument("--only", help="Run a single mutant by id")

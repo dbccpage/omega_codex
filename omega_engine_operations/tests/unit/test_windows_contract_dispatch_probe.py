@@ -61,7 +61,7 @@ def test_windows_symbol_game_workflow_keeps_one_package_and_bounded_exact_test_i
     completed = subprocess.run([sys.executable, "-c", selector.group(1)], cwd=root, capture_output=True, check=True)
     actual = json.loads(completed.stdout)
     tracked = {path.decode("utf-8") for path in git(root, "ls-tree", "-r", "--name-only", "-z", "HEAD").split(b"\0") if path}
-    expected = sorted(path for path in tracked if path.startswith("omega_engine_pfp/tests/") and (
+    expected = sorted(path for path in tracked if path.startswith("omega_engine/moscow/symbol_game/tests/") and (
         fnmatch.fnmatchcase(path.rsplit("/", 1)[-1], "test_*.py")
         or fnmatch.fnmatchcase(path.rsplit("/", 1)[-1], "*_test.py")
     ))

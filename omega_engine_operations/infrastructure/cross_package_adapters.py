@@ -12,14 +12,14 @@ from typing import Any
 
 def default_native_operation_port() -> Any:
     """The Woland default native-operation port (a ``NativeOperationPort``)."""
-    from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
+    from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
 
     return DefaultNativeOperationPort()
 
 
 def sqlite_task_store() -> Any:
     """A fresh in-process operating-system task store."""
-    from omega_engine_operating_system.infrastructure import SqliteTaskStore
+    from omega_engine.os.infrastructure import SqliteTaskStore
 
     return SqliteTaskStore()
 

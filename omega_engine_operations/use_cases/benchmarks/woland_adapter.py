@@ -19,7 +19,7 @@ from omega_engine_operations.domain.benchmarks.models import (
     BenchmarkRunResult,
     BenchmarkTopology,
 )
-from omega_engine_pfp.functional_boundary import require_rust_functional
+from omega_engine.moscow.symbol_game.functional_boundary import require_rust_functional
 
 
 class WolandBenchmarkAdapter:

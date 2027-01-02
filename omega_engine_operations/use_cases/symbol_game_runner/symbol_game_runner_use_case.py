@@ -12,9 +12,9 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any, Dict, Optional, Sequence
 
-from omega_engine_pfp.domain import PacketEnvelopeV2
-from omega_engine_pfp.domain.models import ObstructionScore
-from omega_engine_pfp.functional_boundary import require_rust_functional
+from omega_engine.moscow.symbol_game.domain import PacketEnvelopeV2
+from omega_engine.moscow.symbol_game.domain.models import ObstructionScore
+from omega_engine.moscow.symbol_game.functional_boundary import require_rust_functional
 
 
 class SymbolGameRunnerUseCase:

@@ -21,6 +21,6 @@
 | --- | --- |
 | **Rust / Render** | `cargo check -j 1 --manifest-path omega_engine/crates_rs/Cargo.toml` (or `omega_engine_pfp/engine_rs/Cargo.toml`) |
 | **Python** | `python -m ruff --version && python -m pytest --version` |
-| **Web / Vercel** | `cd omega_engine_applications/anomalon_web && npm test && npx tsc --noEmit` |
+| **Web / Vercel** | `cd apps/anomalon_web && npm test && npx tsc --noEmit` |
 | **Supabase (if DB touched)** | Verify local Postgres/Supabase CLI readiness and PITR/backup status before migration work |
 | **CircleCI (if `.circleci/config.yml` active)** | Confirm config validates and invokes canonical `pr_fast_gate` / `local_ci` commands |

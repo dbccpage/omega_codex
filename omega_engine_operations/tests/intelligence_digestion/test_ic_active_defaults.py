@@ -7,24 +7,24 @@ from pathlib import Path
 from omega_engine.moscow.operads.infrastructure.ddc_execution.ddc_tape import (
     FileDdcReceiptStorage,
 )
-from omega_engine_pfp.domain.bridge.symbol_game_packet_ledger import PacketLedgerWriter
-from omega_engine_pfp.domain.bridge.unified_oe_trace import UnifiedOETraceStore
-from omega_engine_pfp.infrastructure.persistence.run_artifact_sink import (
+from omega_engine.moscow.symbol_game.domain.bridge.symbol_game_packet_ledger import PacketLedgerWriter
+from omega_engine.moscow.symbol_game.domain.bridge.unified_oe_trace import UnifiedOETraceStore
+from omega_engine.moscow.symbol_game.infrastructure.persistence.run_artifact_sink import (
     FilesystemRunArtifactSink,
 )
-from omega_engine_woland.infrastructure.researcher.run_custody_store import (
+from omega_engine.moscow.woland.infrastructure.researcher.run_custody_store import (
     FileRunCustody,
 )
-from omega_engine_woland.use_cases.intelligence_digestion.corpora_scraper import (
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.corpora_scraper import (
     CorporaScraper,
 )
-from omega_engine_woland.use_cases.intelligence_digestion.omc_dag_miner import (
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.omc_dag_miner import (
     OMCDagMiner,
 )
-from omega_engine_woland.use_cases.intelligence_digestion.paper_review_miner import (
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.paper_review_miner import (
     PaperReviewMiner,
 )
-from omega_engine_woland.use_cases.nomos_compliance_use_case import BlackrodDefectLogger
+from omega_engine.moscow.woland.use_cases.nomos_compliance_use_case import BlackrodDefectLogger
 
 
 def test_research_custody_writes_and_reads_canonical_default(tmp_path):

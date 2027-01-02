@@ -24,7 +24,7 @@ Until the first release, production CI has priority. Research lanes keep running
 | Web tests in GitHub | **none**: no workflow runs `npm test`, lint or tsc for `anomalon_web` |
 | `pr-fast.yml` | installs Rust 1.97.0 and runs a release-mode language census on every PR, so it is not a lightweight router |
 | Toolchains | Python 3.12 in most workflows, 3.14 in `release-verification.yml`; Rust pinned only in the pr-fast evidence step; the Node runtime is not pinned (`package-lock.json` pins packages, not Node) |
-| Vercel skip rule | `vercel.json` skips a build when `git diff --quiet HEAD^ HEAD -- .` finds no change in `anomalon_web/`, but the app imports code outside it (`lib/local-runner.ts` and `app/api/key/route.ts` import `omega_engine_woland/infrastructure/providers/`), so a shared-code change can leave production on a stale build |
+| Vercel skip rule | `vercel.json` skips a build when `git diff --quiet HEAD^ HEAD -- .` finds no change in `anomalon_web/`, but the app imports code outside it (`lib/local-runner.ts` and `app/api/key/route.ts` import `omega_engine/moscow/woland/infrastructure/providers/`), so a shared-code change can leave production on a stale build |
 
 ## The four production lanes
 

@@ -26,7 +26,7 @@ LINT_NAMES: tuple[str, ...] = (
 PRUNED_DIRS = frozenset(
     {".git", "_intelligence", "_ic", "node_modules", "target", ".lake", "__pycache__", ".venv", "venv", "dist", "build"}
 )
-PROVIDERS_ROOT = "omega_engine_woland/infrastructure/providers"
+PROVIDERS_ROOT = "omega_engine/moscow/woland/infrastructure/providers"
 PROMPT_SCOPE_ROOT = "omega_engine_projects/mssn_sn_symgam"
 
 CODE_SUFFIXES = frozenset({".py", ".ipynb", ".sh", ".ps1", ".js", ".ts", ".mjs"})

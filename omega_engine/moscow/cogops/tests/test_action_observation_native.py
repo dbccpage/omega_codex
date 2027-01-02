@@ -9,9 +9,9 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from omega_engine_applications.wdp_products.kernel.adapter import WdpReceiptIssuer
-from omega_engine_applications.wdp_products.kernel.contracts import ReceiptRecord, TypedRefusal
-from omega_engine_applications.wdp_products.p4_observation_budget.action_native import (
+from apps.wdp_products.kernel.adapter import WdpReceiptIssuer
+from apps.wdp_products.kernel.contracts import ReceiptRecord, TypedRefusal
+from apps.wdp_products.p4_observation_budget.action_native import (
     NativeActionHost,
 )
 from omega_engine_cognitive_operations.infrastructure.wdp_observation_budget_adapter import (

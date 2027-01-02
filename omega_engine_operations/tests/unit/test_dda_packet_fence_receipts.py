@@ -150,7 +150,7 @@ def test_setup_refusal_and_incomplete_packet_obligations_are_not_erased():
         {"code": "MISSING_FIELD", "severity": "error", "detail": "Missing required field: crate"},
         {"code": "MISSING_FIELD", "severity": "error", "detail": "Missing required field: file"},
     ]
-    packet = "omega_engine_governance/contracts/dda_packets.py"
+    packet = "omega_engine/moscow/govt/contracts/dda_packets.py"
     for row in surface["unchanged_packet_nodes"]:
         dumps = [ast.dump(next(n for n in ast.parse(blob(source, packet)).body if getattr(n, "name", None) == row["node"])) for source in (BEFORE, SOURCE)]
         assert dumps[0] == dumps[1] and sha(dumps[0].encode()) == row["ast_sha256"]

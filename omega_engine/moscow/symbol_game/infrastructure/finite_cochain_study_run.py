@@ -74,7 +74,7 @@ def source_snapshot(protocol_document="omega_engine_pfp/documentation/finite_coc
     paths.update({
         "omega_engine_pfp/infrastructure/finite_cochain_study_evidence.py",
         protocol_document,
-        "omega_engine_applications/prompt_workbench_bench/score.py",
+        "apps/prompt_workbench_bench/score.py",
         "omega_engine_pfp/infrastructure/yaml/prompts/finite_qm_operad_catalog.json",
         "omega_engine_pfp/infrastructure/yaml/prompts/finite_qm/mode.yaml",
         "omega_engine_pfp/infrastructure/yaml/prompts/finite_qm/workflow.yaml",

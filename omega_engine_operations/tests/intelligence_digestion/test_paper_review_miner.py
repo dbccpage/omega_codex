@@ -11,7 +11,7 @@ import pytest
 from pydantic import ValidationError
 import yaml
 
-from omega_engine_woland.domain.intelligence_digestion.paper_review_models import (
+from omega_engine.moscow.woland.domain.intelligence_digestion.paper_review_models import (
     AccomplishmentItem,
     AccomplishmentKind,
     FailureObstructionItem,
@@ -22,7 +22,7 @@ from omega_engine_woland.domain.intelligence_digestion.paper_review_models impor
     ReviewSummary,
     Severity,
 )
-from omega_engine_woland.use_cases.intelligence_digestion.paper_review_miner import (
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.paper_review_miner import (
     DIGEST_SCHEMA_VERSION,
     PaperReviewMiner,
 )

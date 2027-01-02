@@ -14,11 +14,11 @@ from fractions import Fraction
 from pathlib import Path
 from typing import Mapping
 
-from omega_engine_pfp.domain.ast_cochain.ast_dependency_complex import DependencyComplexBuilder
-from omega_engine_pfp.domain.ast_cochain.ast_source_parser import PythonSourceParser
+from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_dependency_complex import DependencyComplexBuilder
+from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_source_parser import PythonSourceParser
 
-from omega_engine_pfp.domain.ports.exact_ports import ExactFunctionalPort
-from omega_engine_pfp.domain.ports.pfp_math_port import PfpMathPort, get_pfp_math_port
+from omega_engine.moscow.symbol_game.domain.ports.exact_ports import ExactFunctionalPort
+from omega_engine.moscow.symbol_game.domain.ports.pfp_math_port import PfpMathPort, get_pfp_math_port
 
 
 def _bind_pfp_math_port() -> PfpMathPort:
@@ -26,7 +26,7 @@ def _bind_pfp_math_port() -> PfpMathPort:
     try:
         return get_pfp_math_port()
     except RuntimeError:
-        from omega_engine_pfp.infrastructure.adapters import rust_pfp_math  # noqa: F401
+        from omega_engine.moscow.symbol_game.infrastructure.adapters import rust_pfp_math  # noqa: F401
 
         return get_pfp_math_port()
 

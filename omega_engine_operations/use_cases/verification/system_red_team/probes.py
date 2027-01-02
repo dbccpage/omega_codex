@@ -11,7 +11,7 @@ import json
 from dataclasses import dataclass
 from unittest.mock import patch
 
-from omega_engine_woland.domain.native import NativeOperationPort
+from omega_engine.moscow.woland.domain.native import NativeOperationPort
 
 from .red_team_socket_guard import denied_network  # noqa: F401 - legacy re-export
 
@@ -39,7 +39,7 @@ def result(secure: bool, observed: dict, *, positive=True, recovery=True):
 
 
 def text_limits(root, temporary):
-    from omega_engine_governance.domain.ingress.limits import (
+    from omega_engine.moscow.govt.domain.ingress.limits import (
         MAX_ADMITTED_TEXT_BYTES,
         REFUSAL_TEXT_TOO_LARGE,
         IngressRefusal,
@@ -67,23 +67,23 @@ def text_limits(root, temporary):
 
 def _oeos_fixture():
     """Build an in-memory, provider-free OEOS kernel for boundary probes."""
-    from omega_engine_operating_system.adapters import (
+    from omega_engine.os.adapters import (
         FixedFixtureVerifier,
         FixtureCheckoutLease,
         StaticFixtureCapabilities,
     )
-    from omega_engine_operating_system.application import (
+    from omega_engine.os.application import (
         BoundedTaskQueue,
         ExecutionDispositionV1,
         ExecutionResultV1,
         TaskService,
         VerificationResultV1,
     )
-    from omega_engine_operating_system.adapters.rust_host.native_event_chain import (
+    from omega_engine.os.adapters.rust_host.native_event_chain import (
         NativeEventChainVerifier,
     )
-    from omega_engine_operating_system.domain import CapabilitySnapshotV1
-    from omega_engine_operating_system.entrypoints.api import create_app
+    from omega_engine.os.domain import CapabilitySnapshotV1
+    from omega_engine.os.entrypoints.api import create_app
     from omega_engine_operations.infrastructure.cross_package_adapters import sqlite_task_store
 
     digest_a = "sha256:" + "a" * 64
@@ -338,7 +338,7 @@ def oewas_actor_refusal(root, temporary):
 
 
 def persistence_recovery(root, temporary, *, native_support: NativeOperationPort):
-    from omega_engine_woland.use_cases.persistence import persist_bout_run_folder
+    from omega_engine.moscow.woland.use_cases.persistence import persist_bout_run_folder
 
     class FixtureReceipt:
         def to_dict(self):
@@ -348,7 +348,7 @@ def persistence_recovery(root, temporary, *, native_support: NativeOperationPort
         return persist_bout_run_folder(temporary, key, FixtureReceipt(), "fixture", [],
                                        {"authority_effect": "None"}, native_support=native_support)
     good = save("positive")
-    with patch("omega_engine_woland.use_cases.persistence.os.replace",
+    with patch("omega_engine.moscow.woland.use_cases.persistence.os.replace",
                side_effect=OSError("INJECTED_ATOMIC_RENAME_FAILURE")):
         failure = save("interrupted")
     residue = sorted(p.name for p in (temporary / "runs").iterdir())
@@ -432,8 +432,8 @@ def native_vertical_slice_gap(root, temporary):
     markers = (
         "RustSymbolGameHost",
         "OMEGA_SYMBOL_GAME_HOST",
-        "omega_engine_operating_system.adapters.rust_host",
-        "omega_engine_pfp.ffi",
+        "omega_engine.os.adapters.rust_host",
+        "omega_engine.moscow.symbol_game.ffi",
         "dispatch_runtime_request",
         "evaluate_request",
     )
@@ -466,22 +466,22 @@ def native_vertical_slice_gap(root, temporary):
 
 CASES = (
     Case("RT-INGRESS-001", "UTF-8 shared text ceiling", (
-        "omega_engine_governance/domain/ingress/limits.py",
+        "omega_engine/moscow/govt/domain/ingress/limits.py",
     ), "Refuse only inputs above the byte ceiling; subsequent bounded input works.", text_limits),
     Case("RT-INGRESS-002", "HTTP byte and encoding ceilings", (
-        "omega_engine_operating_system/entrypoints/api.py",
-        "omega_engine_governance/domain/ingress/http_boundary.py",
+        "omega_engine/os/entrypoints/api.py",
+        "omega_engine/moscow/govt/domain/ingress/http_boundary.py",
     ), "413 for oversize, 415 for encoded bodies, bounded recovery succeeds.", http_bounds),
     Case("RT-NET-001", "Legacy SBE allocation route remains removed", (
-        "omega_engine_operating_system/entrypoints/api.py",
+        "omega_engine/os/entrypoints/api.py",
     ), "Return 404 without allocation while the bounded OEOS task route remains available.", sbe_allocation),
     Case("RT-NET-002", "Request cannot choose live execution mode", (
-        "omega_engine_operating_system/entrypoints/api.py",
+        "omega_engine/os/entrypoints/api.py",
     ), "Refuse request-selected execution mode before any executor or provider dispatch.",
          unauthenticated_live_mode),
     Case("RT-NET-003", "Duplicate JSON action-limit keys", (
-        "omega_engine_operating_system/entrypoints/api.py",
-        "omega_engine_governance/domain/ingress/http_boundary.py",
+        "omega_engine/os/entrypoints/api.py",
+        "omega_engine/moscow/govt/domain/ingress/http_boundary.py",
     ), "Refuse ambiguous duplicate mutating keys before dispatch.", duplicate_json, "MEDIUM"),
     Case("RT-OEWAS-001", "OEWAS text boundary lacks early size refusal", (
         "omega_engine/moscow/operads/controllers/router.py",
@@ -492,17 +492,17 @@ CASES = (
     ), "Reject unlicensed names, with a separately demonstrated licensed positive case.",
          oewas_actor_refusal, "MEDIUM"),
     Case("RT-PERSIST-001", "Atomic persistence failure and duplicate recovery", (
-        "omega_engine_woland/use_cases/persistence.py",
+        "omega_engine/moscow/woland/use_cases/persistence.py",
     ), "Return a typed failure, remove partial output, recover, and preserve existing runs.",
          persistence_recovery, "MEDIUM"),
     Case("RT-INTEGRATION-001", "Missing Woland/OEWAS/Symbol Game native vertical slice", (
-        "omega_engine_woland/runtime.py",
-        "omega_engine_woland/use_cases/bout_service.py",
+        "omega_engine/moscow/woland/runtime.py",
+        "omega_engine/moscow/woland/use_cases/bout_service.py",
         "omega_engine_operations/use_cases/woland_bout/woland_bout_use_case.py",
         "omega_engine/moscow/operads/controllers/router.py",
         "omega_engine/moscow/operads/infrastructure/bootstrap.py",
-        "omega_engine_operating_system/adapters/rust_host/ffi.py",
-        "omega_engine_pfp/ffi.py",
+        "omega_engine/os/adapters/rust_host/ffi.py",
+        "omega_engine/moscow/symbol_game/ffi.py",
     ), "Expose an actual Bulgakov/OEOS/native Symbol Game path before claiming e2e integration.",
          native_vertical_slice_gap),
 )

@@ -156,7 +156,7 @@ def test_port_refuses_incomplete_export_before_writing(tmp_path: Path) -> None:
     result = subprocess.run(
         [
             sys.executable,
-            str(root / "omega_engine_pfp/workflows/port_from_pfp.py"),
+            str(root / "omega_engine/moscow/symbol_game/workflows/port_from_pfp.py"),
             str(source),
             str(output),
             "a" * 40,

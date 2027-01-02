@@ -14,7 +14,7 @@ from omega_engine_operations.use_cases.verification.system_red_team.publish impo
 
 
 def _contract_packet_surface(path: str) -> str:
-    if path.startswith("omega_engine_governance/"):
+    if path.startswith("omega_engine/moscow/govt/"):
         return "governance"
     if path.startswith(".agents/"):
         return ".agents"
@@ -138,10 +138,10 @@ def _external_woland_reference_hits(
     token: str,
 ) -> list[dict[str, Any]]:
     excluded = {
-        "omega_engine_woland/__init__.py",
-        "omega_engine_woland/facade.py",
-        "omega_engine_woland/profile/__init__.py",
-        "omega_engine_woland/profile/topology.py",
+        "omega_engine/moscow/woland/__init__.py",
+        "omega_engine/moscow/woland/facade.py",
+        "omega_engine/moscow/woland/profile/__init__.py",
+        "omega_engine/moscow/woland/profile/topology.py",
     }
     hits: list[dict[str, Any]] = []
     for row in rows:
@@ -163,13 +163,13 @@ def _external_woland_reference_hits(
 def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, Any]:
     rows = inventory_file_rows(report_root)
     paths = [str(row.get("path") or "") for row in rows]
-    topology = _read_tracked_text(source_root, "omega_engine_woland/profile/topology.py")
+    topology = _read_tracked_text(source_root, "omega_engine/moscow/woland/profile/topology.py")
     profile_loader = _read_tracked_text(
-        source_root, "omega_engine_woland/profile/profile_loader.py"
+        source_root, "omega_engine/moscow/woland/profile/profile_loader.py"
     )
-    runtime = _read_tracked_text(source_root, "omega_engine_woland/runtime.py")
+    runtime = _read_tracked_text(source_root, "omega_engine/moscow/woland/runtime.py")
     bout_service = _read_tracked_text(
-        source_root, "omega_engine_woland/use_cases/bout_service.py"
+        source_root, "omega_engine/moscow/woland/use_cases/bout_service.py"
     )
     facade_hits = _external_woland_reference_hits(
         source_root, rows, "validate_woland_facade_request"
@@ -184,7 +184,7 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
         "schema": "omega.system-red-team.woland-topology-summary.v1",
         "authority_effect": AUTHORITY_EFFECT,
         "tracked_canonical_woland_files": sum(
-            1 for path in paths if path.startswith("omega_engine_woland/")
+            1 for path in paths if path.startswith("omega_engine/moscow/woland/")
         ),
         "tracked_legacy_agentic_woland_files": sum(
             1 for path in paths if path.startswith("omega_engine_agentic_woland_swarm/")
@@ -195,8 +195,8 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
             "bout_service_declares_seven_scene_steps": "scene_steps=7" in bout_service
             or "scene_steps = 7" in bout_service,
             "source_paths": [
-                "omega_engine_woland/runtime.py",
-                "omega_engine_woland/use_cases/bout_service.py",
+                "omega_engine/moscow/woland/runtime.py",
+                "omega_engine/moscow/woland/use_cases/bout_service.py",
             ],
         },
         "council_profile_loader": {
@@ -207,7 +207,7 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
             if 'entry_scene_id="act1_perception"' in profile_loader
             or 'entry_scene_id = "act1_perception"' in profile_loader
             else "UNVERIFIED",
-            "source_path": "omega_engine_woland/profile/profile_loader.py",
+            "source_path": "omega_engine/moscow/woland/profile/profile_loader.py",
         },
         "engineering_scene_graph": {
             "scene_spec_occurrences": topology.count("SceneSpecV1("),
@@ -216,7 +216,7 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
             if 'entry_scene_id="patriarchs-ponds"' in topology
             or 'entry_scene_id = "patriarchs-ponds"' in topology
             else "UNVERIFIED",
-            "source_path": "omega_engine_woland/profile/topology.py",
+            "source_path": "omega_engine/moscow/woland/profile/topology.py",
         },
         "external_production_callers": {
             "validate_woland_facade_request": facade_hits,
@@ -247,7 +247,7 @@ def woland_topology_findings(summary: dict[str, Any]) -> list[dict[str, Any]]:
             "category": "integration topology",
             "severity": "medium",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_woland/runtime.py; omega_engine_woland/use_cases/bout_service.py; omega_engine_woland/facade.py; omega_engine_woland/profile/topology.py",
+            "affected_source_anchors": "omega_engine/moscow/woland/runtime.py; omega_engine/moscow/woland/use_cases/bout_service.py; omega_engine/moscow/woland/facade.py; omega_engine/moscow/woland/profile/topology.py",
             "attack_prerequisites": "Pinned tracked-file topology scan; no live provider or external service.",
             "violated_obligation": "Woland topology claims must distinguish default execution from disconnected validation/facade surfaces before integration or internet exposure.",
             "expected_behavior": "The default runtime/API path either uses the governed engineering scene graph or explicitly routes it as non-default diagnostic-only behavior with acceptance evidence.",
@@ -467,13 +467,13 @@ def test_failure_rows(python_summary: dict[str, Any], cargo_summaries: list[dict
 
 def _python_failure_component(selection: list[str]) -> str:
     joined = "\n".join(selection)
-    if "omega_engine_governance/" in joined:
+    if "omega_engine/moscow/govt/" in joined:
         return "governance"
-    if "omega_engine_pfp/" in joined:
+    if "omega_engine/moscow/symbol_game/" in joined:
         return "symbol-game"
-    if "omega_engine_operads/" in joined:
+    if "omega_engine/moscow/operads/" in joined:
         return "oewas-workflows-skills"
-    if "omega_engine_woland/" in joined:
+    if "omega_engine/moscow/woland/" in joined:
         return "woland"
     if "omega_engine_operations/" in joined:
         return "operations"

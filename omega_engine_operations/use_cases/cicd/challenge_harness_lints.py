@@ -18,7 +18,7 @@ do not add to it.
                         (``importlib.import_module``, ``__import__`` and similar)
                         and non-docstring string literals naming
                         ``reference_solver`` are findings too.
-  provider_path         Outside ``omega_engine_woland/infrastructure/providers/`` no code names the
+  provider_path         Outside ``omega_engine/moscow/woland/infrastructure/providers/`` no code names the
                         raw OpenRouter host, loads a dotenv file, or constructs
                         the OpenRouter backend directly.
   prompt_leak           Prompt builders (build_/format_/make_... *prompt*

@@ -9,10 +9,10 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_governance.infrastructure.swarm_control import (
+from omega_engine.moscow.govt.infrastructure.swarm_control import (
     swarm_bootstrap_document_control as control,
 )
-from omega_engine_governance.infrastructure.swarm_control.swarm_bootstrap_document_control import (
+from omega_engine.moscow.govt.infrastructure.swarm_control.swarm_bootstrap_document_control import (
     ACTIVE_T0_ENTRYPOINTS,
     CLAIM_REGISTRY_SCHEMA,
     MANIFEST_DOMAIN,

@@ -13,7 +13,7 @@ from dataclasses import replace
 import pytest
 from typing import Any, Mapping
 
-from omega_engine_operating_system.adapters.rust_host.ffi import (
+from omega_engine.os.adapters.rust_host.ffi import (
     verify_exact_rational_witness,
 )
 from omega_engine_operations.domain.ports.witness_port import (

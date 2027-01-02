@@ -13,7 +13,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from omega_engine_woland.domain.native import NativeOperationPort
+from omega_engine.moscow.woland.domain.native import NativeOperationPort
 
 from .compare import cases
 from .probes import CASES, denied_network, persistence_recovery

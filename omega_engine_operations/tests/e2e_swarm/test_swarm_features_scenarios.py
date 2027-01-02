@@ -39,60 +39,60 @@ from omega_engine_prompt_civilization.use_cases.intelligence_metabolism.episode 
     EpisodeSegmenter,
 )
 from omega_engine_prompt_civilization.use_cases.intelligence_metabolism.motifs import MotifMiner
-from omega_engine_woland.domain.providers.budget import (
+from omega_engine.moscow.woland.domain.providers.budget import (
     BUILTIN_OBSERVED_AT_UTC,
     BudgetController,
     PriceTable,
 )
-from omega_engine_woland.domain.providers.types import (
+from omega_engine.moscow.woland.domain.providers.types import (
     BudgetExceeded,
     DecodingParamsV1,
 )
-from omega_engine_pfp.controllers.turn_driver_controller import (
+from omega_engine.moscow.symbol_game.controllers.turn_driver_controller import (
     EngineTurnStateV1,
     PromptPolicyV1,
 )
-from omega_engine_pfp.domain.bridge.ast_cochain_extractor import (
+from omega_engine.moscow.symbol_game.domain.bridge.ast_cochain_extractor import (
     ASTCochainExtractor,
 )
-from omega_engine_pfp.domain.decoding.antimorphism import (
+from omega_engine.moscow.symbol_game.domain.decoding.antimorphism import (
     EdgeInvolution,
     ReversalMap,
 )
-from omega_engine_pfp.domain.lean_bridge.models import (
+from omega_engine.moscow.symbol_game.domain.lean_bridge.models import (
     LeanProofWitness,
 )
-from omega_engine_pfp.domain.ports.decode_control_port import (
+from omega_engine.moscow.symbol_game.domain.ports.decode_control_port import (
     ControlKind,
     DecodeControlSpec,
 )
-from omega_engine_pfp.domain.ports.process_sandbox import (
+from omega_engine.moscow.symbol_game.domain.ports.process_sandbox import (
     SandboxOutcomeKind,
 )
-from omega_engine_pfp.domain.ports.run_recorder import (
+from omega_engine.moscow.symbol_game.domain.ports.run_recorder import (
     RunId,
     RunRecorderRunner,
     RunStream,
     RunTrigger,
 )
-from omega_engine_pfp.ffi import get_default_host
-from omega_engine_pfp.infrastructure.adapters.decode_controls.vllm_decode_adapter import (
+from omega_engine.moscow.symbol_game.ffi import get_default_host
+from omega_engine.moscow.symbol_game.infrastructure.adapters.decode_controls.vllm_decode_adapter import (
     VllmDecodeAdapter,
 )
-from omega_engine_pfp.infrastructure.adapters.rust_cohomology_adapter import (
+from omega_engine.moscow.symbol_game.infrastructure.adapters.rust_cohomology_adapter import (
     RustCohomologySolverAdapter,
 )
-from omega_engine_pfp.infrastructure.adapters.stabilizer_rust_adapter import (
+from omega_engine.moscow.symbol_game.infrastructure.adapters.stabilizer_rust_adapter import (
     StabilizerRustAdapter,
 )
-from omega_engine_pfp.infrastructure.demos.catalog import (
+from omega_engine.moscow.symbol_game.infrastructure.demos.catalog import (
     catalog_data,
     scenarios,
 )
-from omega_engine_pfp.infrastructure.persistence.file_run_recorder import (
+from omega_engine.moscow.symbol_game.infrastructure.persistence.file_run_recorder import (
     FileRunRecorder,
 )
-from omega_engine_pfp.infrastructure.sandbox.local_process_sandbox import (
+from omega_engine.moscow.symbol_game.infrastructure.sandbox.local_process_sandbox import (
     LocalProcessSandbox,
 )
 
@@ -262,7 +262,7 @@ class TestTier1UpgradesAndFeaturesCoverage:
         """F10: Refuse Python functional scores until a native metric adapter is bound."""
         extractor = ASTCochainExtractor()
         sample_sources = {"domain.math_ops": "def add(a: int, b: int) -> int:\n    return a + b\n"}
-        from omega_engine_pfp.functional_boundary import RustFunctionalRequired
+        from omega_engine.moscow.symbol_game.functional_boundary import RustFunctionalRequired
 
         with pytest.raises(RustFunctionalRequired, match="RUST_FUNCTIONAL_REQUIRED"):
             extractor.extract_from_source_dict(sample_sources)

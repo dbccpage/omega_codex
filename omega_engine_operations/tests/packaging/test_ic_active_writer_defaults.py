@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from omega_engine_epistemic_immune_system.domain.pharmacy_catalog import PharmacyCatalogRepository
-from omega_engine_governance.infrastructure.intelligence.intelligence_emitter import (
+from omega_engine.moscow.govt.infrastructure.intelligence.intelligence_emitter import (
     IntelligenceEmitter,
 )
 from omega_engine_prompt_civilization.infrastructure.cas import ContentAddressedStorageV1

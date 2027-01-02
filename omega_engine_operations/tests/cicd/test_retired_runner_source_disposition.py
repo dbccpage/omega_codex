@@ -8,11 +8,11 @@ import pytest
 
 from omega_engine_operations.use_cases.cicd import challenge_harness_lints as lints
 
-PREFIX = "omega_engine_woland/tests/pilots/"
+PREFIX = "omega_engine/moscow/woland/tests/pilots/"
 CASES = (
     (
         PREFIX + "pilot_0000001/misc/retired_mode_trials_runner_v1",
-        "omega_engine_pfp/tests/pilot_0000001/misc/retired_mode_trials_runner_v1",
+        "omega_engine/moscow/symbol_game/tests/pilot_0000001/misc/retired_mode_trials_runner_v1",
         "omega_engine_education/pilots/mode_trials",
     ),
     (

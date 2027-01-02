@@ -27,8 +27,8 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 def _base(tmp_path: Path) -> Path:
     (tmp_path / ".agents/skills").mkdir(parents=True)
     (tmp_path / ".agents/agents").mkdir(parents=True)
-    (tmp_path / "omega_engine_operads/skill_operad/json").mkdir(parents=True)
-    (tmp_path / "omega_engine_operads/skill_operad/json/operad_signature.json").write_text(
+    (tmp_path / "omega_engine/moscow/operads/skill_operad/json").mkdir(parents=True)
+    (tmp_path / "omega_engine/moscow/operads/skill_operad/json/operad_signature.json").write_text(
         json.dumps(
             {
                 "colours": {"Code": "", "Audit": ""},
@@ -49,16 +49,16 @@ def _base(tmp_path: Path) -> Path:
 class ManifestAuditTests(unittest.TestCase):
     def _role_root(self, root: Path) -> Path:
         root = _base(root)
-        registry = root / "omega_engine_operads/registry"
+        registry = root / "omega_engine/moscow/operads/registry"
         registry.mkdir()
         (registry / "roles.yaml").write_text(
             "schema: omega.registry.roles.v1\nauthority_effect: None\nagents:\n"
             "  reviewer:\n    licence:\n    - Audit\n    - Code\n", encoding="utf-8",
         )
-        skill = root / "omega_engine_operads/skills/review"
+        skill = root / "omega_engine/moscow/operads/skills/review"
         skill.mkdir(parents=True)
         (skill / "SKILL.md").write_text("---\nname: review\n---\n", encoding="utf-8")
-        (root / "omega_engine_operads/skill_operad/json/agent_capability_slices.json").write_text(
+        (root / "omega_engine/moscow/operads/skill_operad/json/agent_capability_slices.json").write_text(
             json.dumps({"agents": {"reviewer": {
                 "sub_operad": ["Audit", "Code"], "licensed_skills": ["review"],
             }}}), encoding="utf-8",
@@ -75,7 +75,7 @@ class ManifestAuditTests(unittest.TestCase):
     def test_role_registry_refuses_missing_extra_and_unlicensed_slices(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             root = self._role_root(Path(td))
-            target = root / "omega_engine_operads/skill_operad/json/agent_capability_slices.json"
+            target = root / "omega_engine/moscow/operads/skill_operad/json/agent_capability_slices.json"
             for slices, code in [
                 ({}, "MISSING_CAPABILITY_SLICE"),
                 ({"ghost": {}}, "ORPHAN_SLICE"),
@@ -90,7 +90,7 @@ class ManifestAuditTests(unittest.TestCase):
     def test_role_registry_honours_skill_scope(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             root = self._role_root(Path(td))
-            (root / "omega_engine_operads/skills/review/SKILL.md").write_text(
+            (root / "omega_engine/moscow/operads/skills/review/SKILL.md").write_text(
                 '---\nname: review\nagent_scope: ["other"]\n---\n', encoding="utf-8",
             )
             findings, _ = audit_agents(root)
@@ -99,7 +99,7 @@ class ManifestAuditTests(unittest.TestCase):
     def test_role_registry_refuses_duplicate_roles_and_unknown_colours(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             root = self._role_root(Path(td))
-            registry = root / "omega_engine_operads/registry/roles.yaml"
+            registry = root / "omega_engine/moscow/operads/registry/roles.yaml"
             original = registry.read_text(encoding="utf-8")
             for suffix, code in [
                 ("  reviewer:\n    licence:\n    - Code\n", "INVALID_ROLE_REGISTRY"),
@@ -120,9 +120,9 @@ class ManifestAuditTests(unittest.TestCase):
             (host / "agent_capability_slices.json").write_text('{"agents": {}}', encoding="utf-8")
             self.assertEqual(
                 AUDIT._capability_slice_path(root),
-                root / "omega_engine_operads/skill_operad/json/agent_capability_slices.json",
+                root / "omega_engine/moscow/operads/skill_operad/json/agent_capability_slices.json",
             )
-            canonical = root / "omega_engine_operads/skill_operad/json/operad_signature.json"
+            canonical = root / "omega_engine/moscow/operads/skill_operad/json/operad_signature.json"
             canonical.write_text("not json", encoding="utf-8")
             with self.assertRaises(json.JSONDecodeError):
                 AUDIT.load_operad(root)
@@ -158,7 +158,7 @@ class ManifestAuditTests(unittest.TestCase):
     def test_agent_audit_detects_capability_escape(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             root = _base(Path(td))
-            (root / "omega_engine_operads/skill_operad/json/agent_capability_slices.json").write_text(
+            (root / "omega_engine/moscow/operads/skill_operad/json/agent_capability_slices.json").write_text(
                 json.dumps(
                     {
                         "agents": {
@@ -183,7 +183,7 @@ class ManifestAuditTests(unittest.TestCase):
     def test_agent_audit_ignores_body_license_as_authority(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             root = _base(Path(td))
-            (root / "omega_engine_operads/skill_operad/json/agent_capability_slices.json").write_text(
+            (root / "omega_engine/moscow/operads/skill_operad/json/agent_capability_slices.json").write_text(
                 json.dumps(
                     {
                         "agents": {
