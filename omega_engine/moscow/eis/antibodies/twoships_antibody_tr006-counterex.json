@@ -1,0 +1,19 @@
+{
+  "prompt_sha256": "6a9a52c22f26a984f2cb7292391f1af492850c04228cbb191f7fcf180be6b81a",
+  "prompt_file": "twoships_prompt_tr006-antibody.yaml",
+  "fk_basis": "reported in the response to this prompt",
+  "step": "TR-006",
+  "source": "two_ships_walks_i/expedition_i/TR-006/record.json",
+  "name": "TR-006 (counterexample)",
+  "scope": "Scope: finite X={0,1,2,3,4,5}, binary report p (true-set P) and binary demand d (true-set D), split into trigger world T={0,1,2} and control world C={3,4,5}; cross-world pairs are not compared.; A witnessed obstruction is exactly a pair x,y in the same world with p(x)=p(y) and d(x)≠d(y).; A marginal is a per-world count of points with p=1 or d=1; T and C both have exactly one p=1 point and one d=1 point.; The geometric comparison is the point-level incidence arrangement of the P and D true-sets, not a count or an unequal elapsed-clock total.; Operationally, T's witness search is unavailable while C's search is complete; both may therefore report 'no produced witness'.; Acceptance remains existence of a witnessed obstruction on the original domain; replacing it by marginal equality is a changed demand.; The nearby case that a removal rule should spare is control world C, not trigger world T.",
+  "evidence": "Finite observation: the fin model has T with P at 0 and D at 1, so 1 and 2 share p=false while d differs; (1,2) is a witnessed obstruction. C has P and D both at 3, with 4 and 5 false in both, so C has no obstruction. Each world has identical p- and d-marginals of one true point out of three. Mathematical inference: the joint incidence geometry is not recoverable from those equal counts; if T's search is unavailable and C's is complete, both produce the same 'no witness' report while only C merits the otherwise-build branch and T still contains the original-demand witness. Proposed action: do not authorize the two-rule presentation; record the original domain, the joint P–D incidence, whether any case was deleted, and search status (certified absence versus unavailable) before choosing removal or construction. Exposed failures: marginal equality silently changes the acceptance demand; deleting point 1 or accepting non-detection loses the exact witness and changes X; treating equal marginals or equal produced-witness reports as sufficient is a hidden coarsening rule. The control C is the nearby case that must be spared by any removal trigger.",
+  "open_obligations": "Will Aleph and Aperion publish an acceptance record containing point-level joint p–d incidence and an explicit search-completeness status over the original domain, or name the coarsening rule under which these equal-marginal trigger and control worlds are intentionally indistinguishable?",
+  "statement": "Within finite binary X={0,...,5} split into T and C, the trigger and spared control have equal p- and d-marginals (one true point of three each) and can both report 'no produced witness', yet T contains the witnessed obstruction (1,2) while C has no obstruction; therefore Aleph and Aperion cannot survive as a two-rule world keyed only on marginal counts and produced-witness reports, and must retain the joint incidence geometry plus witness-search status.",
+  "verification": {
+    "counterexample": false,
+    "detail": "all formulas as stated",
+    "pass": true,
+    "scope": "this structure, n=6",
+    "status": "checked"
+  }
+}
