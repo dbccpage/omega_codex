@@ -21,7 +21,10 @@
       "title": "D1 (foundational): Witnessed irreflexive difference and demand/report separation",
       "epistemic_status": "PROVED_IN_PROSE",
       "exact_hypotheses": "No ambient carrier, external observer, or universal clock assumed. Requires witnessed irreflexive difference (neq) and positive non-triviality witness.",
-      "holds_on": ["witnessed_difference", "local_record"],
+      "holds_on": [
+        "witnessed_difference",
+        "local_record"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L1-L72",
         "two_ship_qmgr.md#L3917-L3938",
@@ -32,17 +35,30 @@
       "lean_declarations": [],
       "python_witnesses": [],
       "corrections_in_walk": "Opening framing referenced continuum/manifold cross-sector splits; stripped down to pure witnessed difference and non-triviality witnesses (L != 0, Delta S != 0).",
-      "debt_types": ["B"],
+      "debt_types": [
+        "B"
+      ],
       "atlas_owner": "atlas/000-ANOMALON",
-      "existing_atlas_claim_ids": ["ANM-049", "LGGR-P029-C1"],
-      "outstanding_obligation": "Connect operational non-triviality witnesses uniformly to finite Lean roots."
+      "existing_atlas_claim_ids": [
+        "ANM-049",
+        "LGGR-P029-C1"
+      ],
+      "outstanding_obligation": "Connect operational non-triviality witnesses uniformly to finite Lean roots.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-01"
     },
     {
       "id": "TS-ACQ-02",
       "title": "OP-07: Bearing separation & projection/presentation obstruction O(p,d) = ker(p) \\ ker(d)",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Fixed-parameter report maps (p_G, p_Q) on finite stationary histories (d=4, g=1) or 4D reciprocal witness rho_s = (1/4)(I - Y x Y) vs rho_t = (1/4)I.",
-      "holds_on": ["fixed_parameter_report", "finite_witness"],
+      "holds_on": [
+        "fixed_parameter_report",
+        "finite_witness"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L79-L115",
         "two_ship_qmgr.md#L246-L265",
@@ -53,19 +69,35 @@
         "two_ship_qmgr.md#L5440-L5456"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["inline scripts in two_ship_qmgr.md"],
+      "python_witnesses": [
+        "inline scripts in two_ship_qmgr.md"
+      ],
       "corrections_in_walk": "Parameter limits hbar->0 and G->0 were refuted as presentation maps (#L401-L435, #L972-L979). Witness downgraded from 'gravitational obstruction' to coupled interventional information loss; 4D reciprocal witness identified as separable (#L4382-L4396).",
-      "debt_types": ["B", "F"],
+      "debt_types": [
+        "B",
+        "F"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["OP-07", "TRC-S03"],
-      "outstanding_obligation": "Distinguish separable passive-report loss from genuinely nonclassical joint obstruction."
+      "existing_atlas_claim_ids": [
+        "OP-07",
+        "TRC-S03"
+      ],
+      "outstanding_obligation": "Distinguish separable passive-report loss from genuinely nonclassical joint obstruction.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-02"
     },
     {
       "id": "TS-ACQ-03",
       "title": "OP-10: Repair quotient, faithful transport, and presentation-vs-limit separation",
       "epistemic_status": "PROVED_IN_PROSE",
       "exact_hypotheses": "Fixed domain with declared report map, transport operator F, and exact sequence 0 -> H^{k+1} -> Q_D -> im E -> 0. Reversible presentation changes distinguished from lossy compressions.",
-      "holds_on": ["declared_transport_class", "reversible_presentation"],
+      "holds_on": [
+        "declared_transport_class",
+        "reversible_presentation"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L422-L435",
         "two_ship_qmgr.md#L1155-L1168",
@@ -75,19 +107,34 @@
         "two_ship_qmgr_2.md#L1-L157"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["presentation_check.py"],
+      "python_witnesses": [
+        "presentation_check.py"
+      ],
       "corrections_in_walk": "Separated projection, limit, approximation, intervention, and change of presentation. Noted adjustable flat transport is not excluded by OP-10.",
-      "debt_types": ["E", "F"],
+      "debt_types": [
+        "E",
+        "F"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["OP-10"],
-      "outstanding_obligation": "Price adjustable flat transport in the same comparison class as metric rotation + phase."
+      "existing_atlas_claim_ids": [
+        "OP-10"
+      ],
+      "outstanding_obligation": "Price adjustable flat transport in the same comparison class as metric rotation + phase.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-03"
     },
     {
       "id": "TS-ACQ-04",
       "title": "Flat realizations and fixed-background quantum rivals",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Single-instance unitary U_rival = (V_step x V_step) CPhi_AB(+g) in U(16, Q(i)); unrestricted index-oracle U_ctrl = sum_j |j><j| x U_j.",
-      "holds_on": ["unrestricted_circuit_class", "fixed_background"],
+      "holds_on": [
+        "unrestricted_circuit_class",
+        "fixed_background"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L380-L399",
         "two_ship_qmgr.md#L506-L540",
@@ -98,19 +145,38 @@
         "two_ship_qmgr.md#L4700-L4711"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["inline scripts in two_ship_qmgr.md"],
+      "python_witnesses": [
+        "inline scripts in two_ship_qmgr.md"
+      ],
       "corrections_in_walk": "TS-R002 claim that multi-species/3-body families defeat fixed-background circuits was refuted in TS-R003 (#L1328-L1344): index oracles simulate any finite family and 2-body BCH generates 3-body terms.",
-      "debt_types": ["C", "E", "J"],
+      "debt_types": [
+        "C",
+        "E",
+        "J"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["TS-V-06", "TS-V-09", "TS-V-10", "TS-C-07"],
-      "outstanding_obligation": "Construct a joint record outside Permitted(flat) union Permitted(circuit) union Permitted(classical carrier) or confirm no_separation on declared terms."
+      "existing_atlas_claim_ids": [
+        "TS-V-06",
+        "TS-V-09",
+        "TS-V-10",
+        "TS-C-07"
+      ],
+      "outstanding_obligation": "Construct a joint record outside Permitted(flat) union Permitted(circuit) union Permitted(classical carrier) or confirm no_separation on declared terms.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-04"
     },
     {
       "id": "TS-ACQ-05",
       "title": "Interventional future-observation closure O_B^+",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Finite-dimensional operator space D^2; iteration V(k+1) = V(k) + sum_j T_j(V(k)) stabilizes in k* <= D^2 - dim V_0. Universal all-state invisibility iff U_I x I in (O_B^+)'.",
-      "holds_on": ["finite_dimension", "declared_interventions"],
+      "holds_on": [
+        "finite_dimension",
+        "declared_interventions"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L2441-L2467",
         "two_ship_qmgr.md#L2839-L2901",
@@ -119,19 +185,34 @@
         "two_ship_qmgr.md#L4426-L4434"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["inline Q-rank Gaussian elimination in two_ship_qmgr.md (Model II executed; Models I & III unexecuted by reviewer)"],
+      "python_witnesses": [
+        "inline Q-rank Gaussian elimination in two_ship_qmgr.md (Model II executed; Models I & III unexecuted by reviewer)"
+      ],
       "corrections_in_walk": "Naive claim [U_I, U_mono] = 0 => R_AB(n) = 0 was refuted by a 6D counterexample (#L2441-L2450). Fixed-demand exhaustion distinguished from all-future exhaustion.",
-      "debt_types": ["A", "H"],
+      "debt_types": [
+        "A",
+        "H"
+      ],
       "atlas_owner": "atlas/ANA-000-ALEPH",
-      "existing_atlas_claim_ids": ["ANM-087"],
-      "outstanding_obligation": "Execute closure checks for Models I & III and test infinite-dimensional/unbounded failure modes."
+      "existing_atlas_claim_ids": [
+        "ANM-087"
+      ],
+      "outstanding_obligation": "Execute closure checks for Models I & III and test infinite-dimensional/unbounded failure modes.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-05"
     },
     {
       "id": "TS-ACQ-06",
       "title": "Behavioral quotients and future-faithful compression",
       "epistemic_status": "PROVED_IN_PROSE",
       "exact_hypotheses": "Transition system with declared enabledness, future words w, and demands d: Phi(s)(w,d) = d(w(s)) induces coarsest future-faithful quotient Q = S / equiv.",
-      "holds_on": ["declared_futures", "enabledness_relation"],
+      "holds_on": [
+        "declared_futures",
+        "enabledness_relation"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L1598-L1628",
         "two_ship_qmgr.md#L4299-L4371",
@@ -139,19 +220,34 @@
         "two_ship_qmgr.md#L4647-L4696"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["reported refinement dims 130->131,133,142,248,256 (unexecuted by reviewer)"],
+      "python_witnesses": [
+        "reported refinement dims 130->131,133,142,248,256 (unexecuted by reviewer)"
+      ],
       "corrections_in_walk": "Explicitly tagged as standard Myhill-Nerode / automata minimization / contextual congruence rather than novel theorem (#L4360-L4368).",
-      "debt_types": ["H", "I"],
+      "debt_types": [
+        "H",
+        "I"
+      ],
       "atlas_owner": "atlas/ANA-000-ALEPH",
-      "existing_atlas_claim_ids": ["RN-029"],
-      "outstanding_obligation": "Address RN-029: sufficient retention without full future demand description."
+      "existing_atlas_claim_ids": [
+        "RN-029"
+      ],
+      "outstanding_obligation": "Address RN-029: sufficient retention without full future demand description.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-06"
     },
     {
       "id": "TS-ACQ-07",
       "title": "Local event order vs supplied global iteration",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "4-event poset {a_0, a_1, b_0, b_1} with commuting schedules vs noncommuting swap; also Pauli XZ vs ZX conjugation test.",
-      "holds_on": ["finite_poset", "declared_observable_algebra"],
+      "holds_on": [
+        "finite_poset",
+        "declared_observable_algebra"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L2981-L2997",
         "two_ship_qmgr.md#L3159-L3186",
@@ -160,19 +256,34 @@
         "two_ship_qmgr.md#L4399-L4410"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["convergence_check.py#L194-L202"],
+      "python_witnesses": [
+        "convergence_check.py#L194-L202"
+      ],
       "corrections_in_walk": "Time-homogeneous U_tick^n rejected as temporally relational (#L2981-L2997). Mazurkiewicz traces corrected to not be strictly minimal: observational trace equivalence uv equiv_{D,F} vu is weaker than operator commutation (#L4401-L4410).",
-      "debt_types": ["B", "F"],
+      "debt_types": [
+        "B",
+        "F"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["TS-V-05"],
-      "outstanding_obligation": "Characterize minimal observational trace quotients when controlled composites can detect sign phases (XZ.X vs ZX.X)."
+      "existing_atlas_claim_ids": [
+        "TS-V-05"
+      ],
+      "outstanding_obligation": "Characterize minimal observational trace quotients when controlled composites can detect sign phases (XZ.X vs ZX.X).",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-07"
     },
     {
       "id": "TS-ACQ-08",
       "title": "Fixed vs dynamical carrier equivalence and fan-in/depth tradeoff",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Fixed finite vertex set V; Models A (fixed union graph), B (dynamical graph), C (relational traces) with unconstrained fan-in and relay depth.",
-      "holds_on": ["finite_vertex_set", "unconstrained_depth_or_fan_in"],
+      "holds_on": [
+        "finite_vertex_set",
+        "unconstrained_depth_or_fan_in"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L2289-L2340",
         "two_ship_qmgr.md#L2525-L2636",
@@ -181,19 +292,35 @@
         "two_ship_qmgr.md#L3439-L3460"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["inline 32D dynamical propagation checks"],
+      "python_witnesses": [
+        "inline 32D dynamical propagation checks"
+      ],
       "corrections_in_walk": "TS-R004 claim that fixed-graph encoding forces high fan-in was refuted (#L2962-L2980): holding depth=1 forces fan-in >= 2+k, whereas bounding fan-in to 2 forces relay depth D >= dist(S,e).",
-      "debt_types": ["B", "F", "I"],
+      "debt_types": [
+        "B",
+        "F",
+        "I"
+      ],
       "atlas_owner": "atlas/ANA-670-MARK-TO-COMPUTATION",
-      "existing_atlas_claim_ids": ["CMP-013"],
-      "outstanding_obligation": "Price ancilla count, relay depth, and fan-in uniformly when comparing fixed vs dynamical carriers."
+      "existing_atlas_claim_ids": [
+        "CMP-013"
+      ],
+      "outstanding_obligation": "Price ancilla count, relay depth, and fan-in uniformly when comparing fixed vs dynamical carriers.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-08"
     },
     {
       "id": "TS-ACQ-09",
       "title": "Reciprocal comparison dynamics",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "16D symmetric (S_1, S_2, R_1, R_2) over Q(i) comparing U_CZ (phase kickback, Delta<H_S1>=0) vs U_rec (+24/25); linearized QG Schwinger-Keldysh model requiring two-way Phi_{A->B} != 0 and Phi_{B->A} != 0.",
-      "holds_on": ["two_way_coupling", "linearized_action_bridge"],
+      "holds_on": [
+        "two_way_coupling",
+        "linearized_action_bridge"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L3187-L3211",
         "two_ship_qmgr.md#L3368-L3404",
@@ -201,19 +328,35 @@
         "two_ship_qmgr.md#L5165-L5200"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["inline 16D & 4D checks in two_ship_qmgr.md"],
+      "python_witnesses": [
+        "inline 16D & 4D checks in two_ship_qmgr.md"
+      ],
       "corrections_in_walk": "Audit caught partial sub-energies H_{S1}+H_{R1} not conserved on 4D logical sector of GC I (#L5124-L5128).",
-      "debt_types": ["A", "B"],
+      "debt_types": [
+        "A",
+        "B"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["A-30", "TRC-S05"],
-      "outstanding_obligation": "Extend reciprocity criterion beyond linearized gravitational interaction."
+      "existing_atlas_claim_ids": [
+        "A-30",
+        "TRC-S05"
+      ],
+      "outstanding_obligation": "Extend reciprocity criterion beyond linearized gravitational interaction.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-09"
     },
     {
       "id": "TS-ACQ-10",
       "title": "Local and joint observation insufficiency",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "32D coherent vs dephased states rho_coh vs rho_mix; source marginals coincide strictly for n in {2..6}, separated at n=6 by <X_S x Z_Y> = +1 vs 0.",
-      "holds_on": ["fixed_step_window", "source_only_marginals"],
+      "holds_on": [
+        "fixed_step_window",
+        "source_only_marginals"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L981-L1035",
         "two_ship_qmgr.md#L2540-L2577",
@@ -222,19 +365,35 @@
         "two_ship_qmgr.md#L3669-L3677"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["inline 32D script in two_ship_qmgr.md"],
+      "python_witnesses": [
+        "inline 32D script in two_ship_qmgr.md"
+      ],
       "corrections_in_walk": "Loose claim that rho_coh and rho_mix are invisible to all source-only reports was refuted: X_S separates them at n=0,1 (#L2906-L2927).",
-      "debt_types": ["B"],
+      "debt_types": [
+        "B"
+      ],
       "atlas_owner": "atlas/ANA-021-PROJ-OBS",
-      "existing_atlas_claim_ids": ["PO-000", "PO-001"],
-      "outstanding_obligation": "Classify minimal joint-readout schedules closing the gap across time indices."
+      "existing_atlas_claim_ids": [
+        "PO-000",
+        "PO-001"
+      ],
+      "outstanding_obligation": "Classify minimal joint-readout schedules closing the gap across time indices.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-10"
     },
     {
       "id": "TS-ACQ-11",
       "title": "Action Bridge and mixed action Delta S",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Linearized gravitational action with on-shell cancellation S_EH^(2) = -(1/2)S_int, conserved apparatus k_mu T^{mu nu} = 0, Schwinger-Keldysh CTP influence functional Psi_SK[J_c, J_Delta].",
-      "holds_on": ["linearized_gravity", "conserved_stress_energy", "schwinger_keldysh_ctp"],
+      "holds_on": [
+        "linearized_gravity",
+        "conserved_stress_energy",
+        "schwinger_keldysh_ctp"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L5120-L5421",
         "two_ship_qmgr.md#L5605-L5636",
@@ -243,19 +402,40 @@
         "two_ship_qmgr.md#L6711-L6725"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["inline SymPy checks in two_ship_qmgr.md#L5309-L5359"],
+      "python_witnesses": [
+        "inline SymPy checks in two_ship_qmgr.md#L5309-L5359"
+      ],
       "corrections_in_walk": "Loose phrasing 'antisymmetric second variation' of a scalar functional was refuted and replaced by distinct Keldysh contour derivatives d^2 Re Psi_SK / (dJ_{Delta,B} dJ_{c,A}) (#L6535-L6545).",
-      "debt_types": ["A", "C", "D", "G"],
+      "debt_types": [
+        "A",
+        "C",
+        "D",
+        "G"
+      ],
       "atlas_owner": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION",
-      "existing_atlas_claim_ids": ["CAW-06", "CAW-12", "CAW-13", "TS-C-08", "TS-C-09"],
-      "outstanding_obligation": "First genuine obstruction: O(G^2) diffeomorphism-invariant branch identification and UV non-renormalizability."
+      "existing_atlas_claim_ids": [
+        "CAW-06",
+        "CAW-12",
+        "CAW-13",
+        "TS-C-08",
+        "TS-C-09"
+      ],
+      "outstanding_obligation": "First genuine obstruction: O(G^2) diffeomorphism-invariant branch identification and UV non-renormalizability.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-11"
     },
     {
       "id": "TS-ACQ-12",
       "title": "Coherence, entanglement, Bell distinctions, and branching capability order",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Bell operator S_Bell^2 = 4*1 + 4*lambda*{A_0,A_1} x {B_0,B_1} for dichotomic observables; pure real Q^4 model achieving CHSH = 14/5 > 2 with missing Y x Y local tomography.",
-      "holds_on": ["dichotomic_observables", "declared_capability_conjunction"],
+      "holds_on": [
+        "dichotomic_observables",
+        "declared_capability_conjunction"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L2637-L2665",
         "two_ship_qmgr.md#L2929-L2960",
@@ -265,59 +445,113 @@
         "two_ship_qmgr.md#L5707-L5731"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["convergence_check.py#L154-L192"],
+      "python_witnesses": [
+        "convergence_check.py#L154-L192"
+      ],
       "corrections_in_walk": "Blanket claim that incompatibility/entanglement excludes all classical L1 models was refuted (#L2929-L2960). Boxworld and R-L2 are incomparable (branching partial order, not linear tower). Pauli sign fixed T_{YY} = +L^2 cosh(Gamma_AB).",
-      "debt_types": ["B", "D", "E"],
+      "debt_types": [
+        "B",
+        "D",
+        "E"
+      ],
       "atlas_owner": "atlas/ANA-300-TFQM",
-      "existing_atlas_claim_ids": ["TFQM-09", "TFQM-12", "TFQM-15", "TFQ-0006", "TS-C-05"],
-      "outstanding_obligation": "Determine which minimal operational demand separates C-QM from Boxworld and R-L2 without assuming Hilbert space."
+      "existing_atlas_claim_ids": [
+        "TFQM-09",
+        "TFQM-12",
+        "TFQM-15",
+        "TFQ-0006",
+        "TS-C-05"
+      ],
+      "outstanding_obligation": "Determine which minimal operational demand separates C-QM from Boxworld and R-L2 without assuming Hilbert space.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-12"
     },
     {
       "id": "TS-ACQ-13",
       "title": "Quartic reconstruction of comparison associators",
       "epistemic_status": "PROVED_IN_PROSE",
       "exact_hypotheses": "Unital commutative bilinear algebra over a ring with 2 and 3 invertible. Defines G(a,b) = a^2 o b^2 - (a o b)^2 and recovers Lambda(a,b)c via unit-shift polarization.",
-      "holds_on": ["unital_commutative_algebra", "invertible_2_and_3"],
+      "holds_on": [
+        "unital_commutative_algebra",
+        "invertible_2_and_3"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L5982-L6128",
         "two_ship_qmgr.md#L6209-L6243",
         "two_ship_qmgr.md#L6473-L6540",
         "two_ship_qmgr.md#L6660-L6785"
       ],
-      "lean_declarations": ["inline Lean 4 prose snippet in two_ship_qmgr.md#L6011-L6128, #L6730-L6785 (not a standalone compiled file in repo)"],
-      "python_witnesses": ["inline SymPy checks in two_ship_qmgr.md#L6270-L6393"],
+      "lean_declarations": [
+        "inline Lean 4 prose snippet in two_ship_qmgr.md#L6011-L6128, #L6730-L6785 (not a standalone compiled file in repo)"
+      ],
+      "python_witnesses": [
+        "inline SymPy checks in two_ship_qmgr.md#L6270-L6393"
+      ],
       "corrections_in_walk": "General claim G(A,B) = -3*lambda*{A,B}^2 was refuted on Pauli (X,Y) (G = I != -3I) and repaired to G(A,B) = -lambda(3C^2 + 2A o {C,B} - 2B o {C,A}). Sharpness countermodels reduced from dims (4,4,8) to (2,3,7).",
-      "debt_types": ["A", "H"],
+      "debt_types": [
+        "A",
+        "H"
+      ],
       "atlas_owner": "atlas/000-ANOMALON",
       "existing_atlas_claim_ids": [],
-      "outstanding_obligation": "Extract inline Lean 4 quartic reconstruction snippet into a verified repo Lean module."
+      "outstanding_obligation": "Extract inline Lean 4 quartic reconstruction snippet into a verified repo Lean module.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-13"
     },
     {
       "id": "TS-ACQ-14",
       "title": "Jordan-Lie compatibility and Alfsen-Shultz sieve",
       "epistemic_status": "CONDITIONAL_THEOREM",
       "exact_hypotheses": "Internal Leibniz response bracket with Lambda(a,b)c = -lambda{{a,b},c} (lambda > 0) and NoSquareZero; finite-dimensional simple formally real Jordan algebras.",
-      "holds_on": ["internal_leibniz_bracket", "no_square_zero", "finite_simple_jordan"],
+      "holds_on": [
+        "internal_leibniz_bracket",
+        "no_square_zero",
+        "finite_simple_jordan"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L6132-L6207",
         "two_ship_qmgr.md#L6503-L6518",
         "two_ship_qmgr.md#L6675-L6694",
         "two_ship_qmgr.md#L6787-L6868"
       ],
-      "lean_declarations": ["inline Lean 4 snippet associative_summand_frozen in two_ship_qmgr.md#L6788-L6812"],
-      "python_witnesses": ["inline SymPy checks in two_ship_qmgr.md"],
+      "lean_declarations": [
+        "inline Lean 4 snippet associative_summand_frozen in two_ship_qmgr.md#L6788-L6812"
+      ],
+      "python_witnesses": [
+        "inline SymPy checks in two_ship_qmgr.md"
+      ],
       "corrections_in_walk": "Claim that classical associative center Z can carry a free Poisson bracket at global lambda != 0 was refuted: any NoSquareZero associative summand is frozen ({a,b} = 0). Sharpness shown by Q[x,y,z]/(x,y,z)^2.",
-      "debt_types": ["A", "E"],
+      "debt_types": [
+        "A",
+        "E"
+      ],
       "atlas_owner": "atlas/ANA-300-TFQM",
-      "existing_atlas_claim_ids": ["TFQM-57"],
-      "outstanding_obligation": "Mechanize associative_summand_frozen and test infinite-dimensional / non-simple algebras."
+      "existing_atlas_claim_ids": [
+        "TFQM-57"
+      ],
+      "outstanding_obligation": "Mechanize associative_summand_frozen and test infinite-dimensional / non-simple algebras.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-14"
     },
     {
       "id": "TS-ACQ-15",
       "title": "OneConstant and weakened subsystem-free composition hypotheses",
       "epistemic_status": "LEAN_CHECKED_REPORTED",
       "exact_hypotheses": "Party with commutative product, Leibniz antisymmetric bracket, NoSquareZero, Responsive; strengthened from faithful tensor Joint to subsystem-free pair_kills_defect / whole_party_obeys / constants_agree and further to internal_constants_agree and FiniteResponse.",
-      "holds_on": ["party_algebra", "no_square_zero", "responsive_or_finite_response"],
+      "holds_on": [
+        "party_algebra",
+        "no_square_zero",
+        "responsive_or_finite_response"
+      ],
       "source_citations": [
         "OneConstant.lean#L1-L861",
         "two_ship_qmgr.md#L4860-L5118",
@@ -339,53 +573,107 @@
         "Joint.background_frozen",
         "classical_party_is_background"
       ],
-      "python_witnesses": ["convergence_check.py (23/23)", "gravity_check.py (17/17)", "mixed_check.py (19/19)"],
+      "python_witnesses": [
+        "convergence_check.py (23/23)",
+        "gravity_check.py (17/17)",
+        "mixed_check.py (19/19)"
+      ],
       "corrections_in_walk": "background_frozen restricted to range(j) (#L4911-L4919, #L5827-L5829). Tensor product removed in NoComposition. Donnelly-Giddings dressing breaks indep at O(G) and cmpA at O(lambda G) yet subsystem-free exchange identity survives on 625 index choices.",
-      "debt_types": ["A", "E", "H"],
+      "debt_types": [
+        "A",
+        "E",
+        "H"
+      ],
       "atlas_owner": "atlas/ANA-300-TFQM",
-      "existing_atlas_claim_ids": ["TFQM-09", "TFQM-12"],
-      "outstanding_obligation": "Audit OneConstant.lean vs atlas/ANA-300-TFQM/lean4/OneConstantResponse.lean and check whether FiniteResponse holds for dressed nonlinear GR."
+      "existing_atlas_claim_ids": [
+        "TFQM-09",
+        "TFQM-12"
+      ],
+      "outstanding_obligation": "Audit OneConstant.lean vs atlas/ANA-300-TFQM/lean4/OneConstantResponse.lean and check whether FiniteResponse holds for dressed nonlinear GR.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-15"
     },
     {
       "id": "TS-ACQ-16",
       "title": "Mixed-compatibility countermodels (tilted algebra & non-FiniteResponse dressing)",
       "epistemic_status": "LEAN_CHECKED_REPORTED",
       "exact_hypotheses": "Party.tilt adds mu * tau(x) * tau(y) * 1; preserves unit, Leibniz, Jacobi, internal lambda, second moments; fails mixed compatibility on localized joint projector s. Separate counterexample x = kappa * exp(p) has non-terminating ad_q^n(x).",
-      "holds_on": ["party_without_jordan_identity", "unbounded_exponential_observable"],
+      "holds_on": [
+        "party_without_jordan_identity",
+        "unbounded_exponential_observable"
+      ],
       "source_citations": [
         "OneConstant.lean#L365-L403",
         "mixed_check.py#L64-L93",
         "two_ship_qmgr.md#L6946-L6976"
       ],
-      "lean_declarations": ["Party.tilt", "Party.tilt_cmp_of_zero", "Party.tilt_defect"],
-      "python_witnesses": ["mixed_check.py (17 exact checks including mu=2/7)"],
+      "lean_declarations": [
+        "Party.tilt",
+        "Party.tilt_cmp_of_zero",
+        "Party.tilt_defect"
+      ],
+      "python_witnesses": [
+        "mixed_check.py (17 exact checks including mu=2/7)"
+      ],
       "corrections_in_walk": "Review showed tilted algebra violates the Jordan identity (Lambda'(q+s,(q+s)^2)q = (4/7)*1 != 0), so it does NOT refute mixed compatibility inside Jordan algebras (#L6946-L6958). Perturbative dressing does not imply FiniteResponse (#L6959-L6973).",
-      "debt_types": ["A", "E", "G"],
+      "debt_types": [
+        "A",
+        "E",
+        "G"
+      ],
       "atlas_owner": "atlas/ANA-300-TFQM",
       "existing_atlas_claim_ids": [],
-      "outstanding_obligation": "Determine whether a Jordan-preserving mixed-compatibility countermodel exists with distinct internal constants."
+      "outstanding_obligation": "Determine whether a Jordan-preserving mixed-compatibility countermodel exists with distinct internal constants.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-16"
     },
     {
       "id": "TS-ACQ-17",
       "title": "Dynamical underdetermination by static algebra",
       "epistemic_status": "PROVED_IN_PROSE",
       "exact_hypotheses": "Static invariants (A, o, {.,.}, G, Lambda, lambda) cannot distinguish H_1 = 0 from H_2 = sigma_z (qubit) or H_2 = p^2/2 (Heisenberg, preserving G = -3*lambda).",
-      "holds_on": ["static_algebraic_invariants"],
-      "source_citations": ["two_ship_qmgr.md#L6996-L7123"],
-      "lean_declarations": ["Party.no_finite_pair"],
+      "holds_on": [
+        "static_algebraic_invariants"
+      ],
+      "source_citations": [
+        "two_ship_qmgr.md#L6996-L7123"
+      ],
+      "lean_declarations": [
+        "Party.no_finite_pair"
+      ],
       "python_witnesses": [],
       "corrections_in_walk": "G = -3*lambda fails on finite qubit by no_finite_pair; repaired with (q,p) example. Time-unit rescaling H = sigma_z vs 2*sigma_z distinguished from clock-independent ratios in 3-level H = diag(0,1,g).",
-      "debt_types": ["B", "C", "J"],
+      "debt_types": [
+        "B",
+        "C",
+        "J"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["A-30"],
-      "outstanding_obligation": "Specify what minimal witnessed drift data L in Der(A, o) is required alongside static algebra."
+      "existing_atlas_claim_ids": [
+        "A-30"
+      ],
+      "outstanding_obligation": "Specify what minimal witnessed drift data L in Der(A, o) is required alongside static algebra.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-17"
     },
     {
       "id": "TS-ACQ-18",
       "title": "Universal coupling as exchange-rank condition",
       "epistemic_status": "LEAN_CHECKED_REPORTED",
       "exact_hypotheses": "Energy conservation R*1 = 0 and constant gravitational source R*kappa = 0 (assumed from far field / automatic in linearized gravity).",
-      "holds_on": ["conserved_exchange_matrix", "constant_source_term"],
+      "holds_on": [
+        "conserved_exchange_matrix",
+        "constant_source_term"
+      ],
       "source_citations": [
         "OneConstant.lean#L567-L610",
         "OneConstant.lean#L650-L661",
@@ -393,111 +681,205 @@
         "two_ship_qmgr_2.md#L161-L185",
         "two_ship_qmgr_2.md#L283-L286"
       ],
-      "lean_declarations": ["one_strength", "one_strength_iff"],
-      "python_witnesses": ["presentation_check.py#L43-L45"],
+      "lean_declarations": [
+        "one_strength",
+        "one_strength_iff"
+      ],
+      "python_witnesses": [
+        "presentation_check.py#L43-L45"
+      ],
       "corrections_in_walk": "Connected pairwise-exchange sufficient condition (one_strength) generalized to exact iff rank condition ker R = span{1} iff rank R = n - 1 (one_strength_iff). Mere participation refuted by R=(1,1,-2), kappa=(1,3,2).",
-      "debt_types": ["A", "C", "E"],
+      "debt_types": [
+        "A",
+        "C",
+        "E"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["TS-C-12"],
-      "outstanding_obligation": "Test whether exchange-rank universality holds in nonlinear regimes without assuming R*kappa = 0."
+      "existing_atlas_claim_ids": [
+        "TS-C-12"
+      ],
+      "outstanding_obligation": "Test whether exchange-rank universality holds in nonlinear regimes without assuming R*kappa = 0.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-18"
     },
     {
       "id": "TS-ACQ-19",
       "title": "Classical ADM-like constraint closure under declared hypotheses",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Local, momentum-quadratic, <= 2-derivative family H = (A pi^{ij} pi_{ij} + B pi^2)/sqrt(g) + C sqrt(g) R + Lambda sqrt(g) with nondegeneracy C != 0.",
-      "holds_on": ["local_quadratic_momentum", "at_most_2_derivatives", "C_nonzero"],
+      "holds_on": [
+        "local_quadratic_momentum",
+        "at_most_2_derivatives",
+        "C_nonzero"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L7147-L7161",
         "two_ship_qmgr_2.md#L190-L195",
         "two_ship_qmgr_2.md#L286"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["self_coupling_check.py#L33-L59 (d=2,3,4 at flat metric)"],
+      "python_witnesses": [
+        "self_coupling_check.py#L33-L59 (d=2,3,4 at flat metric)"
+      ],
       "corrections_in_walk": "Reviewer caught missing nondegeneracy hypothesis C != 0 (#L193-L195, accepted #L286): ultralocal C=0 Hamiltonians evade B = -A/(d-1).",
-      "debt_types": ["A", "E"],
+      "debt_types": [
+        "A",
+        "E"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["A-30", "P21"],
-      "outstanding_obligation": "Verify curved-metric closure symbolically beyond flat-metric perturbations and connect to discrete Regge Bianchi P21."
+      "existing_atlas_claim_ids": [
+        "A-30",
+        "P21"
+      ],
+      "outstanding_obligation": "Verify curved-metric closure symbolically beyond flat-metric perturbations and connect to discrete Regge Bianchi P21.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-19"
     },
     {
       "id": "TS-ACQ-20",
       "title": "Quantum constraint presentation obstructions (hbar-torsion)",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Weyl-symmetric quantization of first-class constraints, e.g. C_1 = p_x, C_2 = (1+xy)p_y on 1+xy > 0; 3-site lattice Moyal bracket for momentum-quadratic vs quartic H(N).",
-      "holds_on": ["weyl_symmetric_ordering", "regular_chart"],
+      "holds_on": [
+        "weyl_symmetric_ordering",
+        "regular_chart"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L7162-L7176",
         "two_ship_qmgr_2.md#L1-L160"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["self_coupling_check.py#L60-L105", "presentation_check.py#L23-L30"],
+      "python_witnesses": [
+        "self_coupling_check.py#L60-L105",
+        "presentation_check.py#L23-L30"
+      ],
       "corrections_in_walk": "Clarified that momentum-quadratic H(N) has no lambda correction in its Moyal bracket on 3-site lattice; lambda enters upon reordering into left-acting constraint ideal.",
-      "debt_types": ["F", "G"],
+      "debt_types": [
+        "F",
+        "G"
+      ],
       "atlas_owner": "atlas/ANA-013-CODA",
-      "existing_atlas_claim_ids": ["CODA-17"],
-      "outstanding_obligation": "Characterize non-linear (momentum-quadratic/quartic) ordering obstructions in deformed star products."
+      "existing_atlas_claim_ids": [
+        "CODA-17"
+      ],
+      "outstanding_obligation": "Characterize non-linear (momentum-quadratic/quartic) ordering obstructions in deformed star products.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-20"
     },
     {
       "id": "TS-ACQ-21",
       "title": "Trace repair for regular momentum-linear constraints",
       "epistemic_status": "LEAN_CHECKED_REPORTED",
       "exact_hypotheses": "Finitely many independent momentum-linear constraints v_a with [v_a, v_b] = sum_c f_{ab}^c v_c and trace t_a = sum_c f_{ac}^c.",
-      "holds_on": ["finite_independent_constraints", "momentum_linear"],
+      "holds_on": [
+        "finite_independent_constraints",
+        "momentum_linear"
+      ],
       "source_citations": [
         "OneConstant.lean#L612-L645",
         "two_ship_qmgr_2.md#L219-L238"
       ],
-      "lean_declarations": ["obstruction_is_coboundary"],
-      "python_witnesses": ["presentation_check.py#L26-L39 (2D & 3D)"],
+      "lean_declarations": [
+        "obstruction_is_coboundary"
+      ],
+      "python_witnesses": [
+        "presentation_check.py#L26-L39 (2D & 3D)"
+      ],
       "corrections_in_walk": "Added missing general symmetric-term note sum_c s_{abcc} alongside trace coboundary.",
-      "debt_types": ["A", "F"],
+      "debt_types": [
+        "A",
+        "F"
+      ],
       "atlas_owner": "atlas/ANA-013-CODA",
       "existing_atlas_claim_ids": [],
-      "outstanding_obligation": "Extend beyond momentum-linear constraints (or show where trace repair fails)."
+      "outstanding_obligation": "Extend beyond momentum-linear constraints (or show where trace repair fails).",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-21"
     },
     {
       "id": "TS-ACQ-22",
       "title": "Half-density transport between constraint presentations (and S^1 global holonomy)",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Local chart, regular finite independent momentum-linear constraints, smooth invertible Lambda(q). On S^1, p + hbar*theta is locally torsion-free for all theta, periodic iff theta in Z.",
-      "holds_on": ["local_chart", "momentum_linear", "invertible_Lambda_q"],
+      "holds_on": [
+        "local_chart",
+        "momentum_linear",
+        "invertible_Lambda_q"
+      ],
       "source_citations": [
         "two_ship_qmgr_2.md#L239-L260",
         "presentation_check.py#L40-L49"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["presentation_check.py#L31-L42, #L46-L49"],
+      "python_witnesses": [
+        "presentation_check.py#L31-L42, #L46-L49"
+      ],
       "corrections_in_walk": "Attribution to Hajicek-Kuchar corrected by PR #1990 audit (see TS-ACQ-26): Schrödinger Lambda(q) case matches Ferraro-Henneaux-Puchin (1993) Props. 5 & 7, which assume smooth quotient Q/G.",
-      "debt_types": ["A", "F"],
+      "debt_types": [
+        "A",
+        "F"
+      ],
       "atlas_owner": "atlas/ANA-013-CODA",
       "existing_atlas_claim_ids": [],
-      "outstanding_obligation": "Complete quotient-free direct local proof for general off-diagonal Lambda(q) (Lemma 2.2, TS-ACQ-26) and phase-space Lambda(q,p) (Lemma 2.3)."
+      "outstanding_obligation": "Complete quotient-free direct local proof for general off-diagonal Lambda(q) (Lemma 2.2, TS-ACQ-26) and phase-space Lambda(q,p) (Lemma 2.3).",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-22"
     },
     {
       "id": "TS-ACQ-23",
       "title": "Removable defects vs intrinsic anomalies (1D Virasoro D=26 vs 3D gravity)",
       "epistemic_status": "PYTHON_EXACT_CHECKED",
       "exact_hypotheses": "Infinite-dimensional constraint algebra where tr(AB) = tr(BA) fails; 1D Virasoro L_m (m=1..8 tested exactly).",
-      "holds_on": ["infinite_dimensional_constraints", "broken_trace_cyclicity"],
+      "holds_on": [
+        "infinite_dimensional_constraints",
+        "broken_trace_cyclicity"
+      ],
       "source_citations": [
         "two_ship_qmgr_2.md#L261-L282",
         "presentation_check.py#L50-L56"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["presentation_check.py#L50-L56 (D=26, a=1)"],
+      "python_witnesses": [
+        "presentation_check.py#L50-L56 (D=26, a=1)"
+      ],
       "corrections_in_walk": "Naive torsion-free left-ideal criterion refuted for infinite-dimensional systems (#L270-L276): any D != 0 places a nonzero constant in the left ideal; replaced by matter leftover + trace leftover = 0.",
-      "debt_types": ["A", "G", "I"],
+      "debt_types": [
+        "A",
+        "G",
+        "I"
+      ],
       "atlas_owner": "atlas/000-APEIRON",
       "existing_atlas_claim_ids": [],
-      "outstanding_obligation": "3D gravity regulator and matter anomaly cancellation remain UNRESOLVED."
+      "outstanding_obligation": "3D gravity regulator and matter anomaly cancellation remain UNRESOLVED.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-23"
     },
     {
       "id": "TS-ACQ-24",
       "title": "Unresolved selection of dynamical laws and dimensionless constants (alpha)",
       "epistemic_status": "UNRESOLVED",
       "exact_hypotheses": "Operational identities linking alpha = e^2/(8*pi*eps_0*c*sqrt(lambda)) = S_EM/(2*sqrt(lambda)) = Z_0/(2*R_K) verified numerically against CODATA 2022.",
-      "holds_on": ["operational_unit_identities"],
+      "holds_on": [
+        "operational_unit_identities"
+      ],
       "source_citations": [
         "two_ship_qmgr.md#L5837-L5959",
         "two_ship_qmgr.md#L6869-L6900",
@@ -506,19 +888,34 @@
         "mixed_check.py#L105-L112"
       ],
       "lean_declarations": [],
-      "python_witnesses": ["mixed_check.py#L105-L112 (2 floating-point checks)"],
+      "python_witnesses": [
+        "mixed_check.py#L105-L112 (2 floating-point checks)"
+      ],
       "corrections_in_walk": "Counterexample H_g = g/r produces arbitrary alpha_g = g/(2*c*sqrt(lambda)) preserving all algebraic axioms, so current terms cannot derive 1/137.035999177.",
-      "debt_types": ["C", "J"],
+      "debt_types": [
+        "C",
+        "J"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["TS-C-12"],
-      "outstanding_obligation": "Determine whether any missing empirical or consistency demand restricts alpha, or record it permanently as supplied empirical input."
+      "existing_atlas_claim_ids": [
+        "TS-C-12"
+      ],
+      "outstanding_obligation": "Determine whether any missing empirical or consistency demand restricts alpha, or record it permanently as supplied empirical input.",
+      "claim_version": 1,
+      "lifecycle_state": "unresolved",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-24"
     },
     {
       "id": "TS-ACQ-25",
       "title": "D1 (finite experiment): Intermediate clock-comparison underdetermination from leg splits",
       "epistemic_status": "FINITE_EXPERIMENT",
       "exact_hypotheses": "Splits (a1, a2, b1, b2) in Nat^4; report p = (a1+a2, b1+b2, (a1+a2)-(b1+b2)); demand d = a1 - b1 in Int; unrestricted class vs equal-split control (a2=a1, b2=b1).",
-      "holds_on": ["unrestricted_nat4_splits", "fixed_intermediate_correspondence_E"],
+      "holds_on": [
+        "unrestricted_nat4_splits",
+        "fixed_intermediate_correspondence_E"
+      ],
       "source_citations": [
         "D1Separation.lean#L1-L169",
         "check_d1.py#L1-L129",
@@ -537,131 +934,933 @@
         "TwoShipsD1.no_one_bit_factorization",
         "TwoShipsD1.equal_split_determines"
       ],
-      "python_witnesses": ["check_d1.py (12/12 exact integer checks)"],
+      "python_witnesses": [
+        "check_d1.py (12/12 exact integer checks)"
+      ],
       "corrections_in_walk": "Review added explicit class impossibility theorem TwoShipsD1.no_one_bit_factorization (using z=(5,5,3,5)) and positive_bit_separates_pair, confirming 1 bit separates a single pair while failing on the whole class.",
-      "debt_types": ["A", "B"],
+      "debt_types": [
+        "A",
+        "B"
+      ],
       "atlas_owner": "atlas/ANA-200-SR-GR",
-      "existing_atlas_claim_ids": ["TRC-S09", "TRC-S08"],
-      "outstanding_obligation": "General D1 (TRC-S08) beyond the finite Nat^4 leg-split class remains OPEN."
+      "existing_atlas_claim_ids": [
+        "TRC-S09",
+        "TRC-S08"
+      ],
+      "outstanding_obligation": "General D1 (TRC-S08) beyond the finite Nat^4 leg-split class remains OPEN.",
+      "claim_version": 1,
+      "lifecycle_state": "repaired",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-25"
     },
     {
       "id": "TS-ACQ-26",
       "title": "Lemma 2.2 (PR #1990 prompt): Direct local proof of half-density transport for general Lambda(q)",
       "epistemic_status": "UNEXECUTED_PROMPT",
       "exact_hypotheses": "Local coordinate chart on smooth Q, smooth vector fields v_1..v_m with [v_a,v_b] = sum_c f_{ab}^c v_c, arbitrary smooth invertible Lambda: Q -> GL(m, R) (off-diagonal, coordinate-dependent, both det > 0 and det < 0).",
-      "holds_on": ["local_chart", "smooth_GL_m_R_frame_change"],
-      "source_citations": ["two_ships_walks_iv/prompt.md#L1-L138"],
+      "holds_on": [
+        "local_chart",
+        "smooth_GL_m_R_frame_change"
+      ],
+      "source_citations": [
+        "two_ships_walks_iv/prompt.md#L1-L138"
+      ],
       "lean_declarations": [],
       "python_witnesses": [],
       "corrections_in_walk": "Replaces Hajicek-Kuchar attribution with Ferraro-Henneaux-Puchin (1993) Props. 5 & 7, noting FHP assumes smooth quotient Q/G.",
-      "debt_types": ["A", "H"],
+      "debt_types": [
+        "A",
+        "H"
+      ],
       "atlas_owner": "atlas/ANA-013-CODA",
       "existing_atlas_claim_ids": [],
-      "outstanding_obligation": "Execute Lemma 2.2 prompt (derivation.md + symbolic transport_check.py with 2 mutations); Lemma 2.3 phase-space Lambda(q,p) remains separate."
+      "outstanding_obligation": "Execute Lemma 2.2 prompt (derivation.md + symbolic transport_check.py with 2 mutations); Lemma 2.3 phase-space Lambda(q,p) remains separate.",
+      "claim_version": 1,
+      "lifecycle_state": "unresolved",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "TS-ACQ-26"
     }
   ],
   "refuted_claims_and_counterexamples": [
-    {"id": "REF-01", "refuted_claim": "Parameter limits F_G: hbar->0 and F_Q: G->0 are presentation maps", "counterexample": "Mutate model parameters rather than projecting one fixed domain", "source": "two_ship_qmgr.md#L401-L435, #L972-L979"},
-    {"id": "REF-02", "refuted_claim": "Mixed commutator or single-instance entanglement witnesses gravity", "counterexample": "Two-qubit CZ and U_rival = U_step in U(16, Q(i))", "source": "two_ship_qmgr.md#L380-L399, #L930-L953"},
-    {"id": "REF-03", "refuted_claim": "Eliminating R leaves physical domain unchanged", "counterexample": "C_no-R = 0 implies H_B = -H_A/(1-kappa*H_A) < 0 for 0 < kappa*H_A < 1 (shrinks 2D to 1D)", "source": "two_ship_qmgr.md#L634-L664"},
-    {"id": "REF-04", "refuted_claim": "D_E(tau) has deficiency indices (0,1) on positive energies", "counterexample": "H_A, H_B >= 0 restricts u to finite interval [0, E_tot] with indices (1,1)", "source": "two_ship_qmgr.md#L1320-L1327, #L1562-L1596"},
-    {"id": "REF-05", "refuted_claim": "First-harmonic no-R noncommutativity holds for all d >= 5", "counterexample": "Fails at d=6,8,9,10,12; exact condition gcd(d,6)=1 (first harmonic) vs d not dividing 24*Delta_tau (full POVM)", "source": "two_ship_qmgr.md#L1200-L1246, #L1477-L1546"},
-    {"id": "REF-06", "refuted_claim": "Delayed response requires spatial mediator register M", "counterexample": "6D internal-memory model Q(i)^3 x Q(i)^2 matches 16D (A_in, B) statistics", "source": "two_ship_qmgr.md#L1943-L1964, #L2372-L2410"},
-    {"id": "REF-07", "refuted_claim": "[U_I, H_region] = [U_I, U_couple] = 0 implies R_AB(n) = 0 for all n", "counterexample": "6D cycling internal dynamics gives R_AB(2) = +2 != 0", "source": "two_ship_qmgr.md#L2020-L2037, #L2441-L2450"},
-    {"id": "REF-08", "refuted_claim": "rho_coh vs rho_mix invisible to all source-only reports", "counterexample": "X_S separates them at n=0,1; source marginals coincide strictly for n in {2..6}", "source": "two_ship_qmgr.md#L2906-L2927, #L3259-L3268"},
-    {"id": "REF-09", "refuted_claim": "Incompatibility/entanglement excludes all classical L1 models", "counterexample": "Excludes only declared conjunctions of 7 properties (noncontextuality, locality, independent composition, etc.)", "source": "two_ship_qmgr.md#L2929-L2960, #L3269-L3274"},
-    {"id": "REF-10", "refuted_claim": "Fixed-graph encoding necessarily forces high fan-in", "counterexample": "Fan-in trades off against relay depth and ancillas", "source": "two_ship_qmgr.md#L2962-L2980, #L3275-L3284"},
-    {"id": "REF-11", "refuted_claim": "Time-homogeneous U^n eliminates global clock", "counterexample": "Global synchronous index n still orders steps and synchronizes interventions", "source": "two_ship_qmgr.md#L2981-L2997, #L3285-L3290"},
-    {"id": "REF-12", "refuted_claim": "Complex Hilbert space forced by retarded entanglement, CHSH, or holonomy", "counterexample": "Purely real Q^16 and Q^4 O_rec reproduce all 5 tested signatures", "source": "two_ship_qmgr.md#L2647-L2650, #L4700-L4709"},
-    {"id": "REF-13", "refuted_claim": "background_frozen applies to all H in C", "counterexample": "Counterexample outside range(j); theorem restricted to range(j)", "source": "two_ship_qmgr.md#L4911-L4919, #L5827-L5829"},
-    {"id": "REF-14", "refuted_claim": "G(A,B) = -3*lambda*{A,B}^2 holds generally", "counterexample": "Pauli (X,Y) yields G = I != -3I; repaired with non-central terms", "source": "two_ship_qmgr.md#L6473-L6501, #L6660-L6673"},
-    {"id": "REF-15", "refuted_claim": "Associative classical center Z can carry free Poisson bracket at lambda != 0", "counterexample": "NoSquareZero associative summand is frozen ({a,b}=0); sharpness via Q[x,y,z]/(x,y,z)^2", "source": "two_ship_qmgr.md#L6503-L6518, #L6675-L6694"},
-    {"id": "REF-16", "refuted_claim": "Polarization countermodels minimal at dims (4,4,8)", "counterexample": "Sharpened to dims (2,3,7) over Q, F_2, F_3", "source": "two_ship_qmgr.md#L6519-L6533, #L6695-L6709"},
-    {"id": "REF-17", "refuted_claim": "Tilted algebra refutes mixed compatibility inside Jordan algebras", "counterexample": "Violates Jordan identity: Lambda'(q+s,(q+s)^2)q = (4/7)*1 != 0", "source": "two_ship_qmgr.md#L6946-L6958"},
-    {"id": "REF-18", "refuted_claim": "Perturbative gravity automatically satisfies FiniteResponse", "counterexample": "x = kappa*exp(p) has ad_q^n(x) = kappa*exp(p) for all n", "source": "two_ship_qmgr.md#L6959-L6973"},
-    {"id": "REF-19", "refuted_claim": "Participation of all shares in exchanges forces identical kappa", "counterexample": "R = (1,1,-2) allows kappa = (1,3,2) with rank R = 1", "source": "two_ship_qmgr_2.md#L171-L185"},
-    {"id": "REF-20", "refuted_claim": "ADM closure forces B = -A/(d-1) unconditionally", "counterexample": "Requires nondegeneracy C != 0 (ultralocal C=0 counterexamples)", "source": "two_ship_qmgr_2.md#L193-L195, #L286"},
-    {"id": "REF-21", "refuted_claim": "Torsion-free left ideal is the right quantum criterion for infinite constraints", "counterexample": "1D Virasoro L_m puts nonzero constant in left ideal for every D != 0, rejecting D=26", "source": "two_ship_qmgr_2.md#L270-L276, #L291"},
-    {"id": "REF-22", "refuted_claim": "Current algebraic axioms fix alpha ~ 1/137.036", "counterexample": "H_g = g/r produces arbitrary alpha_g = g/(2*c*sqrt(lambda))", "source": "two_ship_qmgr.md#L5900-L5928"}
+    {
+      "id": "REF-01",
+      "refuted_claim": "Parameter limits F_G: hbar->0 and F_Q: G->0 are presentation maps",
+      "counterexample": "Mutate model parameters rather than projecting one fixed domain",
+      "source": "two_ship_qmgr.md#L401-L435, #L972-L979",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-01"
+    },
+    {
+      "id": "REF-02",
+      "refuted_claim": "Mixed commutator or single-instance entanglement witnesses gravity",
+      "counterexample": "Two-qubit CZ and U_rival = U_step in U(16, Q(i))",
+      "source": "two_ship_qmgr.md#L380-L399, #L930-L953",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-02"
+    },
+    {
+      "id": "REF-03",
+      "refuted_claim": "Eliminating R leaves physical domain unchanged",
+      "counterexample": "C_no-R = 0 implies H_B = -H_A/(1-kappa*H_A) < 0 for 0 < kappa*H_A < 1 (shrinks 2D to 1D)",
+      "source": "two_ship_qmgr.md#L634-L664",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-03"
+    },
+    {
+      "id": "REF-04",
+      "refuted_claim": "D_E(tau) has deficiency indices (0,1) on positive energies",
+      "counterexample": "H_A, H_B >= 0 restricts u to finite interval [0, E_tot] with indices (1,1)",
+      "source": "two_ship_qmgr.md#L1320-L1327, #L1562-L1596",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-04"
+    },
+    {
+      "id": "REF-05",
+      "refuted_claim": "First-harmonic no-R noncommutativity holds for all d >= 5",
+      "counterexample": "Fails at d=6,8,9,10,12; exact condition gcd(d,6)=1 (first harmonic) vs d not dividing 24*Delta_tau (full POVM)",
+      "source": "two_ship_qmgr.md#L1200-L1246, #L1477-L1546",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-05"
+    },
+    {
+      "id": "REF-06",
+      "refuted_claim": "Delayed response requires spatial mediator register M",
+      "counterexample": "6D internal-memory model Q(i)^3 x Q(i)^2 matches 16D (A_in, B) statistics",
+      "source": "two_ship_qmgr.md#L1943-L1964, #L2372-L2410",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-06"
+    },
+    {
+      "id": "REF-07",
+      "refuted_claim": "[U_I, H_region] = [U_I, U_couple] = 0 implies R_AB(n) = 0 for all n",
+      "counterexample": "6D cycling internal dynamics gives R_AB(2) = +2 != 0",
+      "source": "two_ship_qmgr.md#L2020-L2037, #L2441-L2450",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-07"
+    },
+    {
+      "id": "REF-08",
+      "refuted_claim": "rho_coh vs rho_mix invisible to all source-only reports",
+      "counterexample": "X_S separates them at n=0,1; source marginals coincide strictly for n in {2..6}",
+      "source": "two_ship_qmgr.md#L2906-L2927, #L3259-L3268",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-08"
+    },
+    {
+      "id": "REF-09",
+      "refuted_claim": "Incompatibility/entanglement excludes all classical L1 models",
+      "counterexample": "Excludes only declared conjunctions of 7 properties (noncontextuality, locality, independent composition, etc.)",
+      "source": "two_ship_qmgr.md#L2929-L2960, #L3269-L3274",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-09"
+    },
+    {
+      "id": "REF-10",
+      "refuted_claim": "Fixed-graph encoding necessarily forces high fan-in",
+      "counterexample": "Fan-in trades off against relay depth and ancillas",
+      "source": "two_ship_qmgr.md#L2962-L2980, #L3275-L3284",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-10"
+    },
+    {
+      "id": "REF-11",
+      "refuted_claim": "Time-homogeneous U^n eliminates global clock",
+      "counterexample": "Global synchronous index n still orders steps and synchronizes interventions",
+      "source": "two_ship_qmgr.md#L2981-L2997, #L3285-L3290",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-11"
+    },
+    {
+      "id": "REF-12",
+      "refuted_claim": "Complex Hilbert space forced by retarded entanglement, CHSH, or holonomy",
+      "counterexample": "Purely real Q^16 and Q^4 O_rec reproduce all 5 tested signatures",
+      "source": "two_ship_qmgr.md#L2647-L2650, #L4700-L4709",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-12"
+    },
+    {
+      "id": "REF-13",
+      "refuted_claim": "background_frozen applies to all H in C",
+      "counterexample": "Counterexample outside range(j); theorem restricted to range(j)",
+      "source": "two_ship_qmgr.md#L4911-L4919, #L5827-L5829",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-13"
+    },
+    {
+      "id": "REF-14",
+      "refuted_claim": "G(A,B) = -3*lambda*{A,B}^2 holds generally",
+      "counterexample": "Pauli (X,Y) yields G = I != -3I; repaired with non-central terms",
+      "source": "two_ship_qmgr.md#L6473-L6501, #L6660-L6673",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-14"
+    },
+    {
+      "id": "REF-15",
+      "refuted_claim": "Associative classical center Z can carry free Poisson bracket at lambda != 0",
+      "counterexample": "NoSquareZero associative summand is frozen ({a,b}=0); sharpness via Q[x,y,z]/(x,y,z)^2",
+      "source": "two_ship_qmgr.md#L6503-L6518, #L6675-L6694",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-15"
+    },
+    {
+      "id": "REF-16",
+      "refuted_claim": "Polarization countermodels minimal at dims (4,4,8)",
+      "counterexample": "Sharpened to dims (2,3,7) over Q, F_2, F_3",
+      "source": "two_ship_qmgr.md#L6519-L6533, #L6695-L6709",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-16"
+    },
+    {
+      "id": "REF-17",
+      "refuted_claim": "Tilted algebra refutes mixed compatibility inside Jordan algebras",
+      "counterexample": "Violates Jordan identity: Lambda'(q+s,(q+s)^2)q = (4/7)*1 != 0",
+      "source": "two_ship_qmgr.md#L6946-L6958",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-17"
+    },
+    {
+      "id": "REF-18",
+      "refuted_claim": "Perturbative gravity automatically satisfies FiniteResponse",
+      "counterexample": "x = kappa*exp(p) has ad_q^n(x) = kappa*exp(p) for all n",
+      "source": "two_ship_qmgr.md#L6959-L6973",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-18"
+    },
+    {
+      "id": "REF-19",
+      "refuted_claim": "Participation of all shares in exchanges forces identical kappa",
+      "counterexample": "R = (1,1,-2) allows kappa = (1,3,2) with rank R = 1",
+      "source": "two_ship_qmgr_2.md#L171-L185",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-19"
+    },
+    {
+      "id": "REF-20",
+      "refuted_claim": "ADM closure forces B = -A/(d-1) unconditionally",
+      "counterexample": "Requires nondegeneracy C != 0 (ultralocal C=0 counterexamples)",
+      "source": "two_ship_qmgr_2.md#L193-L195, #L286",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-20"
+    },
+    {
+      "id": "REF-21",
+      "refuted_claim": "Torsion-free left ideal is the right quantum criterion for infinite constraints",
+      "counterexample": "1D Virasoro L_m puts nonzero constant in left ideal for every D != 0, rejecting D=26",
+      "source": "two_ship_qmgr_2.md#L270-L276, #L291",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-21"
+    },
+    {
+      "id": "REF-22",
+      "refuted_claim": "Current algebraic axioms fix alpha ~ 1/137.036",
+      "counterexample": "H_g = g/r produces arbitrary alpha_g = g/(2*c*sqrt(lambda))",
+      "source": "two_ship_qmgr.md#L5900-L5928",
+      "claim_version": 1,
+      "lifecycle_state": "refuted_control",
+      "supersedes": null,
+      "superseded_by": null,
+      "active_claim_ref": "REF-22"
+    }
   ],
   "operads": [
-    {"id": "OPD-TS-01", "name": "Resp_dress", "description": "Dressed Interventional Response Operad with DFM tree-change symmetry", "source": "two_ship_qmgr.md#L1142-L1147", "status": "CANDIDATE"},
-    {"id": "OPD-TS-02", "name": "Fam_EP", "description": "Multi-Geometry / Species Comparison Operad", "source": "two_ship_qmgr.md#L1148-L1152", "status": "CANDIDATE"},
-    {"id": "OPD-TS-03", "name": "Caus_cons", "description": "Closed Energy-Conserving Causal-Graph Operad", "source": "two_ship_qmgr.md#L1755-L1757", "status": "CANDIDATE"},
-    {"id": "OPD-TS-04", "name": "DynProp", "description": "Fan-In-Graded Dynamical Propagation Operad", "source": "two_ship_qmgr.md#L2790-L2791", "status": "CANDIDATE"},
-    {"id": "OPD-TS-05", "name": "OpComp", "description": "Cone-Parameterized Operational Comparison Operad", "source": "two_ship_qmgr.md#L2792-L2793", "status": "CANDIDATE"},
-    {"id": "OPD-TS-06", "name": "TraceCont", "description": "Trace-Graded Local Continuation Operad", "source": "two_ship_qmgr.md#L3760-L3761", "status": "CANDIDATE"},
-    {"id": "OPD-TS-07", "name": "InfluenceCocycle_4Hist", "description": "4-History Influence-Cocycle Pair (Phi_SK, Gamma_rad)", "source": "two_ship_qmgr.md#L5396-L5398", "status": "CANDIDATE"},
-    {"id": "OPD-TS-08", "name": "QUARTIC-RECONSTRUCTION", "description": "Reconstructs comparison associator Lambda from G(a,b) via unit-shift polarization", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "OPD-TS-09", "name": "ASSOCIATIVITY-DETECTOR", "description": "Tests non-zero G(a,b) vs restricted central-bracket linear pairs", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "OPD-TS-10", "name": "JORDAN-LIE-LIFT", "description": "Compatibility lift from commutative product + Leibniz bracket to associative star product", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "MOSCOW-OPD-TR007", "name": "twoships_operad_tr007-counterex", "description": "Prior SG0 Two Ships I record: marginal-only two-rule world fails on 6-point T/C domain", "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr007-counterex.json", "status": "MOSCOW_REFUSED_SYNTAX"},
-    {"id": "MOSCOW-OPD-TR011", "name": "twoships_operad_tr011-counterex", "description": "Prior SG0 Two Ships I record: event-trusted final record without initial (p,d) snapshot fails", "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr011-counterex.json", "status": "MOSCOW_CHECKED"},
-    {"id": "MOSCOW-OPD-TR015", "name": "twoships_operad_tr015-repair", "description": "Prior SG0 Two Ships I record: bounded repair beyond marginal-only two-rule world", "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr015-repair.json", "status": "MOSCOW_CHECKED"},
-    {"id": "MOSCOW-OPD-TR019", "name": "twoships_operad_tr019-counterex", "description": "Prior SG0 Two Ships I record: collapsing no-produced-witness into demonstrated absence fails (n=4)", "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr019-counterex.json", "status": "MOSCOW_CHECKED"}
+    {
+      "id": "OPD-TS-01",
+      "name": "Resp_dress",
+      "description": "Dressed Interventional Response Operad with DFM tree-change symmetry",
+      "source": "two_ship_qmgr.md#L1142-L1147",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-02",
+      "name": "Fam_EP",
+      "description": "Multi-Geometry / Species Comparison Operad",
+      "source": "two_ship_qmgr.md#L1148-L1152",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-03",
+      "name": "Caus_cons",
+      "description": "Closed Energy-Conserving Causal-Graph Operad",
+      "source": "two_ship_qmgr.md#L1755-L1757",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-04",
+      "name": "DynProp",
+      "description": "Fan-In-Graded Dynamical Propagation Operad",
+      "source": "two_ship_qmgr.md#L2790-L2791",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-05",
+      "name": "OpComp",
+      "description": "Cone-Parameterized Operational Comparison Operad",
+      "source": "two_ship_qmgr.md#L2792-L2793",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-06",
+      "name": "TraceCont",
+      "description": "Trace-Graded Local Continuation Operad",
+      "source": "two_ship_qmgr.md#L3760-L3761",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-07",
+      "name": "InfluenceCocycle_4Hist",
+      "description": "4-History Influence-Cocycle Pair (Phi_SK, Gamma_rad)",
+      "source": "two_ship_qmgr.md#L5396-L5398",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-08",
+      "name": "QUARTIC-RECONSTRUCTION",
+      "description": "Reconstructs comparison associator Lambda from G(a,b) via unit-shift polarization",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-09",
+      "name": "ASSOCIATIVITY-DETECTOR",
+      "description": "Tests non-zero G(a,b) vs restricted central-bracket linear pairs",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "OPD-TS-10",
+      "name": "JORDAN-LIE-LIFT",
+      "description": "Compatibility lift from commutative product + Leibniz bracket to associative star product",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "MOSCOW-OPD-TR007",
+      "name": "twoships_operad_tr007-counterex",
+      "description": "Prior SG0 Two Ships I record: marginal-only two-rule world fails on 6-point T/C domain",
+      "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr007-counterex.json",
+      "status": "MOSCOW_REFUSED_SYNTAX"
+    },
+    {
+      "id": "MOSCOW-OPD-TR011",
+      "name": "twoships_operad_tr011-counterex",
+      "description": "Prior SG0 Two Ships I record: event-trusted final record without initial (p,d) snapshot fails",
+      "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr011-counterex.json",
+      "status": "MOSCOW_CHECKED"
+    },
+    {
+      "id": "MOSCOW-OPD-TR015",
+      "name": "twoships_operad_tr015-repair",
+      "description": "Prior SG0 Two Ships I record: bounded repair beyond marginal-only two-rule world",
+      "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr015-repair.json",
+      "status": "MOSCOW_CHECKED"
+    },
+    {
+      "id": "MOSCOW-OPD-TR019",
+      "name": "twoships_operad_tr019-counterex",
+      "description": "Prior SG0 Two Ships I record: collapsing no-produced-witness into demonstrated absence fails (n=4)",
+      "source": "omega_engine/moscow/operads/encyclopedia/operads/twoships_operad_tr019-counterex.json",
+      "status": "MOSCOW_CHECKED"
+    }
   ],
   "antibodies": [
-    {"id": "AB-TS-01", "name": "A_CP", "description": "Controlled-Phase Circuit Antibody (catches CZ/single-instance gravity claims)", "source": "two_ship_qmgr.md#L1154-L1157", "status": "CANDIDATE"},
-    {"id": "AB-TS-02", "name": "A_PL", "description": "Parameter-Limit / Information-Loss Antibody", "source": "two_ship_qmgr.md#L1158-L1161", "status": "CANDIDATE"},
-    {"id": "AB-TS-03", "name": "A_oracle", "description": "Index-Oracle / Monopole-Bypass Antibody", "source": "two_ship_qmgr.md#L1758-L1760", "status": "CANDIDATE"},
-    {"id": "AB-TS-04", "name": "AB-DELAY-SPACE", "description": "Delay-to-Space / Internal-Memory Antibody (catches inferring spatial mediator from delay alone)", "source": "two_ship_qmgr.md#L2794-L2795, #L3234-L3244", "status": "CANDIDATE"},
-    {"id": "AB-TS-05", "name": "A_ctrl_C", "description": "Controlled-Circuit & Complex-Privilege Antibody", "source": "two_ship_qmgr.md#L2796-L2797", "status": "CANDIDATE"},
-    {"id": "AB-TS-06", "name": "AB-GLOBAL-TICK", "description": "Global-Schedule / Reciprocity-Inflation Antibody (A_sched)", "source": "two_ship_qmgr.md#L3236, #L3762-L3763", "status": "CANDIDATE"},
-    {"id": "AB-TS-07", "name": "AB-CARRIER-PRIVILEGE", "description": "Catches silent importation of ambient carrier", "source": "two_ship_qmgr.md#L3234-L3244", "status": "CANDIDATE"},
-    {"id": "AB-TS-08", "name": "AB-RESOURCE-NECESSITY", "description": "Catches fan-in/depth confusion ignoring resource tradeoffs", "source": "two_ship_qmgr.md#L3234-L3244", "status": "CANDIDATE"},
-    {"id": "AB-TS-09", "name": "AB-FUTURE-EXHAUSTION", "description": "Catches conflating fixed-demand exhaustion with all-future exhaustion", "source": "two_ship_qmgr.md#L3234-L3244", "status": "CANDIDATE"},
-    {"id": "AB-TS-10", "name": "AB-CLASSICAL-OVERREACH", "description": "Catches claiming incompatibility rules out all L1 models without naming the 7-property conjunction", "source": "two_ship_qmgr.md#L3234-L3244", "status": "CANDIDATE"},
-    {"id": "AB-TS-11", "name": "AB-FINITE-UNIVERSALITY", "description": "Catches extrapolating finite witness tests to universal impossibility", "source": "two_ship_qmgr.md#L3234-L3244", "status": "CANDIDATE"},
-    {"id": "AB-TS-12", "name": "A_tower", "description": "Linear-Tower / Overbroad-L1 Antibody (enforces branching partial order)", "source": "two_ship_qmgr.md#L3764-L3765", "status": "CANDIDATE"},
-    {"id": "AB-TS-13", "name": "A_DC", "description": "Double-Counting Antibody (enforces S_EH^(2) = -(1/2)S_int cancellation)", "source": "two_ship_qmgr.md#L5399-L5405", "status": "CANDIDATE"},
-    {"id": "AB-TS-14", "name": "A_ghost", "description": "Non-Conserved Apparatus-Ghost Antibody", "source": "two_ship_qmgr.md#L5399-L5405", "status": "CANDIDATE"},
-    {"id": "AB-TS-15", "name": "A_1way", "description": "One-Way Classical-Source Entanglement Antibody", "source": "two_ship_qmgr.md#L5399-L5405", "status": "CANDIDATE"},
-    {"id": "AB-TS-16", "name": "RESPONSE-SCALE-AMBIGUITY", "description": "Guards against conflating time-unit rescaling with distinct physical Hamiltonians", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "AB-TS-17", "name": "NONCENTRAL-GRAM-CORRECTION", "description": "Catches dropping non-central terms in G(A,B)", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "AB-TS-18", "name": "CLASSICAL-RESPONSE-OBSTRUCTION", "description": "Guards against positing free Poisson brackets on reduced associative centers at lambda != 0", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "AB-TS-19", "name": "MINIMALITY-REQUIRES-PROOF", "description": "Catches claiming countermodel dimension is minimal without proof", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "AB-TS-20", "name": "GENERATOR-IMPORT-AUDIT", "description": "Flags silent importation of generators, coordinates, or carriers", "source": "two_ship_qmgr.md#L6565-L6578", "status": "CANDIDATE"},
-    {"id": "MOSCOW-AB-TR002", "name": "twoships_antibody_tr002-counterex", "description": "Prior SG0 Two Ships I record: equal p/d marginals fail to determine obstruction status", "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr002-counterex.json", "status": "MOSCOW_REFUSED_LIST_LEN"},
-    {"id": "MOSCOW-AB-TR006", "name": "twoships_antibody_tr006-counterex", "description": "Prior SG0 Two Ships I record: 6-point T/C marginal collision", "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr006-counterex.json", "status": "MOSCOW_CHECKED"},
-    {"id": "MOSCOW-AB-TR010", "name": "twoships_antibody_tr010-counterex", "description": "Prior SG0 Two Ships I record: full current (p,d) incidence + no-witness search insufficient without retention", "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr010-counterex.json", "status": "MOSCOW_CHECKED"},
-    {"id": "MOSCOW-AB-TR014", "name": "twoships_antibody_tr014-counterex", "description": "Prior SG0 Two Ships I record: demand replacement breaks two-rule repair account", "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr014-counterex.json", "status": "MOSCOW_CHECKED"},
-    {"id": "MOSCOW-AB-TR018", "name": "twoships_antibody_tr018-counterex", "description": "Prior SG0 Two Ships I record: untyped marginal-only two-rule account", "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr018-counterex.json", "status": "MOSCOW_REFUSED_MALFORMED"}
+    {
+      "id": "AB-TS-01",
+      "name": "A_CP",
+      "description": "Controlled-Phase Circuit Antibody (catches CZ/single-instance gravity claims)",
+      "source": "two_ship_qmgr.md#L1154-L1157",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-02",
+      "name": "A_PL",
+      "description": "Parameter-Limit / Information-Loss Antibody",
+      "source": "two_ship_qmgr.md#L1158-L1161",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-03",
+      "name": "A_oracle",
+      "description": "Index-Oracle / Monopole-Bypass Antibody",
+      "source": "two_ship_qmgr.md#L1758-L1760",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-04",
+      "name": "AB-DELAY-SPACE",
+      "description": "Delay-to-Space / Internal-Memory Antibody (catches inferring spatial mediator from delay alone)",
+      "source": "two_ship_qmgr.md#L2794-L2795, #L3234-L3244",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-05",
+      "name": "A_ctrl_C",
+      "description": "Controlled-Circuit & Complex-Privilege Antibody",
+      "source": "two_ship_qmgr.md#L2796-L2797",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-06",
+      "name": "AB-GLOBAL-TICK",
+      "description": "Global-Schedule / Reciprocity-Inflation Antibody (A_sched)",
+      "source": "two_ship_qmgr.md#L3236, #L3762-L3763",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-07",
+      "name": "AB-CARRIER-PRIVILEGE",
+      "description": "Catches silent importation of ambient carrier",
+      "source": "two_ship_qmgr.md#L3234-L3244",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-08",
+      "name": "AB-RESOURCE-NECESSITY",
+      "description": "Catches fan-in/depth confusion ignoring resource tradeoffs",
+      "source": "two_ship_qmgr.md#L3234-L3244",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-09",
+      "name": "AB-FUTURE-EXHAUSTION",
+      "description": "Catches conflating fixed-demand exhaustion with all-future exhaustion",
+      "source": "two_ship_qmgr.md#L3234-L3244",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-10",
+      "name": "AB-CLASSICAL-OVERREACH",
+      "description": "Catches claiming incompatibility rules out all L1 models without naming the 7-property conjunction",
+      "source": "two_ship_qmgr.md#L3234-L3244",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-11",
+      "name": "AB-FINITE-UNIVERSALITY",
+      "description": "Catches extrapolating finite witness tests to universal impossibility",
+      "source": "two_ship_qmgr.md#L3234-L3244",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-12",
+      "name": "A_tower",
+      "description": "Linear-Tower / Overbroad-L1 Antibody (enforces branching partial order)",
+      "source": "two_ship_qmgr.md#L3764-L3765",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-13",
+      "name": "A_DC",
+      "description": "Double-Counting Antibody (enforces S_EH^(2) = -(1/2)S_int cancellation)",
+      "source": "two_ship_qmgr.md#L5399-L5405",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-14",
+      "name": "A_ghost",
+      "description": "Non-Conserved Apparatus-Ghost Antibody",
+      "source": "two_ship_qmgr.md#L5399-L5405",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-15",
+      "name": "A_1way",
+      "description": "One-Way Classical-Source Entanglement Antibody",
+      "source": "two_ship_qmgr.md#L5399-L5405",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-16",
+      "name": "RESPONSE-SCALE-AMBIGUITY",
+      "description": "Guards against conflating time-unit rescaling with distinct physical Hamiltonians",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-17",
+      "name": "NONCENTRAL-GRAM-CORRECTION",
+      "description": "Catches dropping non-central terms in G(A,B)",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-18",
+      "name": "CLASSICAL-RESPONSE-OBSTRUCTION",
+      "description": "Guards against positing free Poisson brackets on reduced associative centers at lambda != 0",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-19",
+      "name": "MINIMALITY-REQUIRES-PROOF",
+      "description": "Catches claiming countermodel dimension is minimal without proof",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "AB-TS-20",
+      "name": "GENERATOR-IMPORT-AUDIT",
+      "description": "Flags silent importation of generators, coordinates, or carriers",
+      "source": "two_ship_qmgr.md#L6565-L6578",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "MOSCOW-AB-TR002",
+      "name": "twoships_antibody_tr002-counterex",
+      "description": "Prior SG0 Two Ships I record: equal p/d marginals fail to determine obstruction status",
+      "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr002-counterex.json",
+      "status": "MOSCOW_REFUSED_LIST_LEN"
+    },
+    {
+      "id": "MOSCOW-AB-TR006",
+      "name": "twoships_antibody_tr006-counterex",
+      "description": "Prior SG0 Two Ships I record: 6-point T/C marginal collision",
+      "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr006-counterex.json",
+      "status": "MOSCOW_CHECKED"
+    },
+    {
+      "id": "MOSCOW-AB-TR010",
+      "name": "twoships_antibody_tr010-counterex",
+      "description": "Prior SG0 Two Ships I record: full current (p,d) incidence + no-witness search insufficient without retention",
+      "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr010-counterex.json",
+      "status": "MOSCOW_CHECKED"
+    },
+    {
+      "id": "MOSCOW-AB-TR014",
+      "name": "twoships_antibody_tr014-counterex",
+      "description": "Prior SG0 Two Ships I record: demand replacement breaks two-rule repair account",
+      "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr014-counterex.json",
+      "status": "MOSCOW_CHECKED"
+    },
+    {
+      "id": "MOSCOW-AB-TR018",
+      "name": "twoships_antibody_tr018-counterex",
+      "description": "Prior SG0 Two Ships I record: untyped marginal-only two-rule account",
+      "source": "omega_engine/moscow/eis/antibodies/twoships_antibody_tr018-counterex.json",
+      "status": "MOSCOW_REFUSED_MALFORMED"
+    },
+    {
+      "id": "AB-TS-001",
+      "name": "self_dependency_in_research_dag",
+      "description": "Self-dependency admitted into research DAG because step ID is registered before validating depends_on_steps.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-002",
+      "name": "claim_existence_from_prefix",
+      "description": "Claim existence inferred from identifier prefix regex instead of resolving against an actual ledger entry or Atlas file.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-003",
+      "name": "self_authorizing_registry",
+      "description": "Document supplies its own canonical seat/authority list instead of binding to the authoritative repository registry and hash.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-004",
+      "name": "projection_erases_obligations",
+      "description": "Execution projection (e.g. 4-column Nano table) silently drops required contract obligations before dispatch.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-005",
+      "name": "basin_name_change_as_progress",
+      "description": "Named basin change mistaken for mathematical progress without representation change or parent demand discharge.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-006",
+      "name": "declared_stride_as_witnessed_progress",
+      "description": "Declared stride_k mistaken for a witnessed sequence of research transitions without transition records.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-007",
+      "name": "incomplete_manifest_as_exhaustive_custody",
+      "description": "Historical consolidation manifest mistaken for exhaustive custody without Git-tree bijection and retired-file hash verification.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-008",
+      "name": "vocabulary_lint_as_verification",
+      "description": "Lexical forbidden-word scan mistaken for structured mathematical claim-evidence verification.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-009",
+      "name": "static_compatibility_as_dynamics",
+      "description": "Static algebraic compatibility mistaken for derivation or unique determination of a dynamical law or numerical coupling.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-010",
+      "name": "participation_as_full_exchange_rank",
+      "description": "Constant participation in exchange relations mistaken for full exchange rank (rank R = n - 1, nu(R) = 0).",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-011",
+      "name": "branching_order_collapsed_to_ladder",
+      "description": "Incomparable branching capability lifts collapsed into a single linear hierarchy.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    },
+    {
+      "id": "AB-TS-012",
+      "name": "superseded_claim_resurrection",
+      "description": "Historical claim identifier resolves to superseded content and reappears as an accepted conclusion in later synthesis.",
+      "source": "PR #2017 review (2027-01-01)",
+      "status": "CANDIDATE_NOT_ADMITTED"
+    }
   ],
   "atlas_crosswalk": [
-    {"result": "D1 finite leg-split clock comparison", "existing_owner": "atlas/ANA-200-SR-GR", "existing_claim_id": "TRC-S09 (open general: TRC-S08)", "new_contribution": "Core-only Lean 10-theorem package including no_one_bit_factorization and equal_split_determines", "lean_declaration": "TwoShipsD1.*", "executable_witness": "check_d1.py (12/12)", "outstanding_obligation": "General D1 (TRC-S08)", "future_destination": "atlas/ANA-200-SR-GR §14 + fm/lean/Aleph"},
-    {"result": "OP-07 bearing separation & separable 4D passive-report witness", "existing_owner": "atlas/ANA-200-SR-GR", "existing_claim_id": "OP-07, TRC-S03", "new_contribution": "Separates parameter limits from report maps; downgrades 4D reciprocal witness to separable coupled loss", "lean_declaration": "none", "executable_witness": "inline scripts in two_ship_qmgr.md", "outstanding_obligation": "Nonclassical joint witness", "future_destination": "atlas/ANA-200-SR-GR + atlas/ANA-021-PROJ-OBS"},
-    {"result": "OP-10 transport + phase & flat-rival fences", "existing_owner": "atlas/ANA-200-SR-GR", "existing_claim_id": "OP-10, TS-V-10, TS-C-07", "new_contribution": "Index-oracle and 2-body BCH refutation of naive multi-species circuit defeat", "lean_declaration": "none", "executable_witness": "inline U(16, Q(i)) scripts", "outstanding_obligation": "Price adjustable flat transport", "future_destination": "atlas/ANA-200-SR-GR"},
-    {"result": "Interventional future-observation closure O_B^+", "existing_owner": "atlas/ANA-000-ALEPH", "existing_claim_id": "ANM-087", "new_contribution": "Commutant invisibility criterion and terminating Q-rank closure", "lean_declaration": "none", "executable_witness": "inline Model II Q-rank script", "outstanding_obligation": "Models I & III execution; Lean mechanization", "future_destination": "atlas/ANA-000-ALEPH + atlas/ANA-003-WOLAND"},
-    {"result": "OneConstant & subsystem-free composition", "existing_owner": "atlas/ANA-300-TFQM", "existing_claim_id": "TFQM-09, TFQM-12", "new_contribution": "Subsystem-free NoComposition, Mixed/tilt_defect, FiniteResponse, no_finite_pair", "lean_declaration": "OneConstant.lean (48 theorems) / OneConstantResponse.lean", "executable_witness": "convergence_check.py (23/23), gravity_check.py (17/17), mixed_check.py (19/19)", "outstanding_obligation": "Diff against OneConstantResponse.lean; Jordan-preserving mixed countermodel test", "future_destination": "atlas/ANA-300-TFQM"},
-    {"result": "Quartic associator reconstruction & Jordan-Lie sieve", "existing_owner": "atlas/000-ANOMALON", "existing_claim_id": "new candidate", "new_contribution": "Non-central G(a,b) repair, associative_summand_frozen, dim (2,3,7) countermodels", "lean_declaration": "inline Lean prose snippets in two_ship_qmgr.md", "executable_witness": "inline SymPy checks", "outstanding_obligation": "Standalone Lean extraction & build", "future_destination": "atlas/000-ANOMALON + atlas/ANA-300-TFQM"},
-    {"result": "Action Bridge & Schwinger-Keldysh Delta S", "existing_owner": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION", "existing_claim_id": "CAW-06, CAW-12, TS-C-08, TS-C-09", "new_contribution": "Keldysh contour derivative repair; apparatus-ghost & double-counting controls", "lean_declaration": "none", "executable_witness": "inline SymPy scripts", "outstanding_obligation": "O(G^2) diffeomorphism-invariant branch identification", "future_destination": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION + atlas/ANA-200-SR-GR"},
-    {"result": "Universal coupling exchange-rank", "existing_owner": "atlas/ANA-200-SR-GR", "existing_claim_id": "TS-C-12", "new_contribution": "Exact iff rank criterion ker R = span{1} iff rank R = n - 1", "lean_declaration": "one_strength, one_strength_iff", "executable_witness": "presentation_check.py#L43-L45", "outstanding_obligation": "Nonlinear regime without R*kappa = 0", "future_destination": "atlas/ANA-200-SR-GR"},
-    {"result": "Classical ADM closure (C != 0) & Moyal ordering", "existing_owner": "atlas/ANA-200-SR-GR", "existing_claim_id": "A-30, P21", "new_contribution": "Explicit C != 0 nondegeneracy; momentum-quadratic vs quartic Moyal lambda test", "lean_declaration": "none", "executable_witness": "self_coupling_check.py (6/6)", "outstanding_obligation": "Curved metric symbolic closure; discrete Regge Bianchi P21 link", "future_destination": "atlas/ANA-200-SR-GR"},
-    {"result": "Trace repair, half-density transport & Lemma 2.2", "existing_owner": "atlas/ANA-013-CODA", "existing_claim_id": "CODA-17", "new_contribution": "obstruction_is_coboundary; FHP 1993 attribution fix; quotient-free Lemma 2.2 prompt", "lean_declaration": "obstruction_is_coboundary", "executable_witness": "presentation_check.py#L23-L49", "outstanding_obligation": "Execute two_ships_walks_iv/prompt.md; Lemma 2.3 Lambda(q,p)", "future_destination": "atlas/ANA-013-CODA + atlas/ANA-021-PROJ-OBS"},
-    {"result": "Virasoro D=26 vs 3D gravity trace-symmetry break", "existing_owner": "atlas/000-APEIRON", "existing_claim_id": "new candidate", "new_contribution": "Refutes naive left-ideal torsion-free criterion for infinite algebras", "lean_declaration": "none", "executable_witness": "presentation_check.py#L50-L56", "outstanding_obligation": "3D gravity regulator and matter anomaly cancellation", "future_destination": "atlas/000-APEIRON"},
-    {"result": "Alpha operational identities (unresolved value)", "existing_owner": "atlas/ANA-200-SR-GR", "existing_claim_id": "TS-C-12", "new_contribution": "Counterexample H_g = g/r showing algebraic axioms admit arbitrary alpha_g", "lean_declaration": "none", "executable_witness": "mixed_check.py#L105-L112 (float)", "outstanding_obligation": "Determine whether external empirical input is permanently required", "future_destination": "atlas/ANA-200-SR-GR"}
+    {
+      "result": "D1 finite leg-split clock comparison",
+      "existing_owner": "atlas/ANA-200-SR-GR",
+      "existing_claim_id": "TRC-S09 (open general: TRC-S08)",
+      "new_contribution": "Core-only Lean 10-theorem package including no_one_bit_factorization and equal_split_determines",
+      "lean_declaration": "TwoShipsD1.*",
+      "executable_witness": "check_d1.py (12/12)",
+      "outstanding_obligation": "General D1 (TRC-S08)",
+      "future_destination": "atlas/ANA-200-SR-GR §14 + fm/lean/Aleph"
+    },
+    {
+      "result": "OP-07 bearing separation & separable 4D passive-report witness",
+      "existing_owner": "atlas/ANA-200-SR-GR",
+      "existing_claim_id": "OP-07, TRC-S03",
+      "new_contribution": "Separates parameter limits from report maps; downgrades 4D reciprocal witness to separable coupled loss",
+      "lean_declaration": "none",
+      "executable_witness": "inline scripts in two_ship_qmgr.md",
+      "outstanding_obligation": "Nonclassical joint witness",
+      "future_destination": "atlas/ANA-200-SR-GR + atlas/ANA-021-PROJ-OBS"
+    },
+    {
+      "result": "OP-10 transport + phase & flat-rival fences",
+      "existing_owner": "atlas/ANA-200-SR-GR",
+      "existing_claim_id": "OP-10, TS-V-10, TS-C-07",
+      "new_contribution": "Index-oracle and 2-body BCH refutation of naive multi-species circuit defeat",
+      "lean_declaration": "none",
+      "executable_witness": "inline U(16, Q(i)) scripts",
+      "outstanding_obligation": "Price adjustable flat transport",
+      "future_destination": "atlas/ANA-200-SR-GR"
+    },
+    {
+      "result": "Interventional future-observation closure O_B^+",
+      "existing_owner": "atlas/ANA-000-ALEPH",
+      "existing_claim_id": "ANM-087",
+      "new_contribution": "Commutant invisibility criterion and terminating Q-rank closure",
+      "lean_declaration": "none",
+      "executable_witness": "inline Model II Q-rank script",
+      "outstanding_obligation": "Models I & III execution; Lean mechanization",
+      "future_destination": "atlas/ANA-000-ALEPH + atlas/ANA-003-WOLAND"
+    },
+    {
+      "result": "OneConstant & subsystem-free composition",
+      "existing_owner": "atlas/ANA-300-TFQM",
+      "existing_claim_id": "TFQM-09, TFQM-12",
+      "new_contribution": "Subsystem-free NoComposition, Mixed/tilt_defect, FiniteResponse, no_finite_pair",
+      "lean_declaration": "OneConstant.lean (48 theorems) / OneConstantResponse.lean",
+      "executable_witness": "convergence_check.py (23/23), gravity_check.py (17/17), mixed_check.py (19/19)",
+      "outstanding_obligation": "Diff against OneConstantResponse.lean; Jordan-preserving mixed countermodel test",
+      "future_destination": "atlas/ANA-300-TFQM"
+    },
+    {
+      "result": "Quartic associator reconstruction & Jordan-Lie sieve",
+      "existing_owner": "atlas/000-ANOMALON",
+      "existing_claim_id": "new candidate",
+      "new_contribution": "Non-central G(a,b) repair, associative_summand_frozen, dim (2,3,7) countermodels",
+      "lean_declaration": "inline Lean prose snippets in two_ship_qmgr.md",
+      "executable_witness": "inline SymPy checks",
+      "outstanding_obligation": "Standalone Lean extraction & build",
+      "future_destination": "atlas/000-ANOMALON + atlas/ANA-300-TFQM"
+    },
+    {
+      "result": "Action Bridge & Schwinger-Keldysh Delta S",
+      "existing_owner": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION",
+      "existing_claim_id": "CAW-06, CAW-12, TS-C-08, TS-C-09",
+      "new_contribution": "Keldysh contour derivative repair; apparatus-ghost & double-counting controls",
+      "lean_declaration": "none",
+      "executable_witness": "inline SymPy scripts",
+      "outstanding_obligation": "O(G^2) diffeomorphism-invariant branch identification",
+      "future_destination": "atlas/ANA-301-QM-FROM-CLASSICAL-ACTION + atlas/ANA-200-SR-GR"
+    },
+    {
+      "result": "Universal coupling exchange-rank",
+      "existing_owner": "atlas/ANA-200-SR-GR",
+      "existing_claim_id": "TS-C-12",
+      "new_contribution": "Exact iff rank criterion ker R = span{1} iff rank R = n - 1",
+      "lean_declaration": "one_strength, one_strength_iff",
+      "executable_witness": "presentation_check.py#L43-L45",
+      "outstanding_obligation": "Nonlinear regime without R*kappa = 0",
+      "future_destination": "atlas/ANA-200-SR-GR"
+    },
+    {
+      "result": "Classical ADM closure (C != 0) & Moyal ordering",
+      "existing_owner": "atlas/ANA-200-SR-GR",
+      "existing_claim_id": "A-30, P21",
+      "new_contribution": "Explicit C != 0 nondegeneracy; momentum-quadratic vs quartic Moyal lambda test",
+      "lean_declaration": "none",
+      "executable_witness": "self_coupling_check.py (6/6)",
+      "outstanding_obligation": "Curved metric symbolic closure; discrete Regge Bianchi P21 link",
+      "future_destination": "atlas/ANA-200-SR-GR"
+    },
+    {
+      "result": "Trace repair, half-density transport & Lemma 2.2",
+      "existing_owner": "atlas/ANA-013-CODA",
+      "existing_claim_id": "CODA-17",
+      "new_contribution": "obstruction_is_coboundary; FHP 1993 attribution fix; quotient-free Lemma 2.2 prompt",
+      "lean_declaration": "obstruction_is_coboundary",
+      "executable_witness": "presentation_check.py#L23-L49",
+      "outstanding_obligation": "Execute two_ships_walks_iv/prompt.md; Lemma 2.3 Lambda(q,p)",
+      "future_destination": "atlas/ANA-013-CODA + atlas/ANA-021-PROJ-OBS"
+    },
+    {
+      "result": "Virasoro D=26 vs 3D gravity trace-symmetry break",
+      "existing_owner": "atlas/000-APEIRON",
+      "existing_claim_id": "new candidate",
+      "new_contribution": "Refutes naive left-ideal torsion-free criterion for infinite algebras",
+      "lean_declaration": "none",
+      "executable_witness": "presentation_check.py#L50-L56",
+      "outstanding_obligation": "3D gravity regulator and matter anomaly cancellation",
+      "future_destination": "atlas/000-APEIRON"
+    },
+    {
+      "result": "Alpha operational identities (unresolved value)",
+      "existing_owner": "atlas/ANA-200-SR-GR",
+      "existing_claim_id": "TS-C-12",
+      "new_contribution": "Counterexample H_g = g/r showing algebraic axioms admit arbitrary alpha_g",
+      "lean_declaration": "none",
+      "executable_witness": "mixed_check.py#L105-L112 (float)",
+      "outstanding_obligation": "Determine whether external empirical input is permanently required",
+      "future_destination": "atlas/ANA-200-SR-GR"
+    }
   ],
   "cross_atlas_extractions": {
-    "000-ANOMALON": ["two_ship_qmgr.md#L2341-L2353 (S0->S4 hierarchy)", "two_ship_qmgr.md#L3917-L3976 (4-layer synthesis)", "two_ship_qmgr.md#L4435-L4451 (common operational nucleus)", "two_ship_qmgr.md#L4647-L4682 (Contextual Quotient Effect-Trace Nucleus)", "two_ship_qmgr.md#L4960-L4982 (Repair Quotient->Party->Dressing->Action-Bell)", "two_ship_qmgr.md#L5428-L5456", "two_ship_qmgr.md#L5982-L6010 (quartic reconstruction)", "two_ship_qmgr.md#L6420-L6470", "two_ship_qmgr.md#L6565-L6578"],
-    "000-APEIRON": ["OneConstant.lean#L551-L561 (no_finite_pair trace obstruction)", "two_ship_qmgr.md#L367-L380 (bounded vs unbounded clocks)", "two_ship_qmgr.md#L2875-L2901 (finite stabilization bound)", "two_ship_qmgr.md#L6959-L6973 (non-compact FiniteResponse failure x=kappa*exp(p))", "two_ship_qmgr_2.md#L261-L282 (infinite-dim trace-of-product symmetry breaking)"],
-    "000-ATLAS-DAG": ["two_ship_qmgr.md#L3507-L3550 (branching capability partial order vs linear tower)", "two_ship_qmgr.md#L4532-L4575 (non-linear lift graph)", "two_ship_qmgr.md#L4825-L4858 (minimal nucleus dependency cone)"],
-    "ANA-000-ALEPH": ["two_ship_qmgr.md#L1195-L1278 (arithmetic POVM incompatibility)", "two_ship_qmgr.md#L1477-L1546 (d not dividing 24*Delta_tau)", "two_ship_qmgr.md#L1598-L1628 (minimal refinement dims)", "two_ship_qmgr.md#L1867-L1885", "two_ship_qmgr.md#L1968-L2037 (source-distribution obstruction)", "two_ship_qmgr.md#L2441-L2467 (O_B^+ closure)", "two_ship_qmgr.md#L2855-L2901", "two_ship_qmgr.md#L3292-L3338", "two_ship_qmgr.md#L4299-L4371 (Behavioral Quotient Theorem)", "two_ship_qmgr.md#L4374-L4397 (separable 4D passive-report witness)", "two_ship_qmgr.md#L4472-L4500"],
-    "ANA-001-OEOS": ["two_ship_qmgr.md#L422-L435 (5-way taxonomy: projection/limit/approximation/intervention/presentation)", "two_ship_qmgr.md#L3939-L3950 (separation of math transforms from certification/refusal)", "two_ship_qmgr.md#L4089-L4103", "two_ship_qmgr.md#L4511-L4514"],
-    "ANA-002-MOSCOW": ["two_ship_qmgr.md#L3817-L3848 (anti-basin convergence & parallel attack)", "two_ship_qmgr.md#L4119-L4128", "two_ship_qmgr.md#L4155-L4180 (stopping conditions rejecting circuit refinement basins)"],
-    "ANA-003-WOLAND": ["two_ship_qmgr.md#L2875-L2901 (terminating obstruction-exhaustion algorithm)", "two_ship_qmgr.md#L3245-L3249", "two_ship_qmgr.md#L3832-L3846 (multi-model convergence dispatch)", "two_ship_qmgr.md#L4506-L4509", "two_ship_qmgr.md#L5102-L5116", "two_ship_qmgr.md#L6984-L6995"],
-    "ANA-004-SYMBOLGAME": ["two_ship_qmgr.md#L376-L399 (finite clock countermodels)", "two_ship_qmgr.md#L1457-L1471 (static->interventional->admissible distinction hierarchy)", "two_ship_qmgr.md#L6473-L6545 (call-and-response error elimination)", "two_ship_qmgr.md#L6519-L6533 (shrinking countermodels (4,4,8)->(2,3,7))", "two_ship_qmgr.md#L6946-L6976"],
-    "ANA-005-OPERADS": ["two_ship_qmgr.md#L1142-L1152 (Resp_dress, Fam_EP)", "two_ship_qmgr.md#L1755-L1757 (Caus_cons)", "two_ship_qmgr.md#L2790-L2793 (DynProp, OpComp)", "two_ship_qmgr.md#L3760-L3761 (TraceCont)", "two_ship_qmgr.md#L5396-L5398 (4-History Influence-Cocycle Pair)", "two_ship_qmgr.md#L6565-L6578 (QUARTIC-RECONSTRUCTION, ASSOCIATIVITY-DETECTOR, JORDAN-LIE-LIFT)"],
-    "ANA-006-EIS": ["two_ship_qmgr.md#L1154-L1161 (A_CP, A_PL)", "two_ship_qmgr.md#L1758-L1760 (A_oracle)", "two_ship_qmgr.md#L2794-L2797 (A_delay, A_ctrl/C)", "two_ship_qmgr.md#L3234-L3244 (AB-DELAY-SPACE, AB-GLOBAL-TICK, AB-CARRIER-PRIVILEGE, AB-RESOURCE-NECESSITY, AB-FUTURE-EXHAUSTION, AB-CLASSICAL-OVERREACH, AB-FINITE-UNIVERSALITY)", "two_ship_qmgr.md#L3762-L3765 (A_sched, A_tower)", "two_ship_qmgr.md#L5399-L5405 (A_DC, A_ghost, A_1way)", "two_ship_qmgr.md#L6565-L6578 (RESPONSE-SCALE-AMBIGUITY, NONCENTRAL-GRAM-CORRECTION, CLASSICAL-RESPONSE-OBSTRUCTION, MINIMALITY-REQUIRES-PROOF, GENERATOR-IMPORT-AUDIT)"],
-    "ANA-007-PCIV": ["two_ship_qmgr.md#L3817-L3848 (adversarial convergence protocol)", "two_ship_qmgr.md#L4426-L4434 (rejecting unexecuted TS-R005 tables)", "two_ship_qmgr.md#L5124-L5129 (rejecting GC I 4D energy bug)"],
-    "ANA-008-DDC": ["two_ship_qmgr.md#L752-L928 (inline exact rational scripts)", "two_ship_qmgr.md#L1765-L1856", "two_ship_qmgr.md#L2690-L2788", "two_ship_qmgr.md#L3615-L3757", "two_ship_qmgr.md#L4730-L4798", "two_ship_qmgr.md#L5309-L5359", "two_ship_qmgr.md#L5700-L5747", "two_ship_qmgr.md#L6270-L6393", "two_ship_qmgr.md#L6902-L6945"],
-    "ANA-009-PRIME-ALGOS": ["two_ship_qmgr.md#L1195-L1246 (gcd(d,6)=1 ring-theoretic threshold)", "two_ship_qmgr.md#L1514-L1546 (exponent-2 unit groups (Z/dZ)*, fenced from spacetime dim)"],
-    "ANA-010-NORMAL-FORMS": ["two_ship_qmgr.md#L3340-L3366 (Mazurkiewicz trace normal forms)", "two_ship_qmgr.md#L4341-L4371 (minimal future-faithful quotient)", "two_ship_qmgr.md#L4658-L4682", "two_ship_qmgr_2.md#L102-L128 (canonical constraint presentation)", "two_ship_qmgr_2.md#L226-L250 (trace-repaired normal form)"],
-    "ANA-011-COGOPS": ["two_ship_qmgr.md#L1548-L1560 (6-way separation: operator/compressed noncommutativity, joint measurability, instrument incompatibility, disturbance, distinction loss)", "two_ship_qmgr.md#L1705-L1717 (event order vs propagation count vs operational distance vs metric)"],
-    "ANA-012-LGGR": ["two_ship_qmgr.md#L1882-L1885 (lossy harmonic compression vs reversible presentation)", "two_ship_qmgr.md#L2060-L2069 (joint passive-report failure)", "two_ship_qmgr.md#L2354-L2366", "two_ship_qmgr.md#L4374-L4397 (separable witness tagged as Aleph/LGGR result)"],
-    "ANA-013-CODA": ["OneConstant.lean#L619-L645 (obstruction_is_coboundary)", "two_ship_qmgr.md#L5140-L5170 (4-history action cocycle)", "two_ship_qmgr.md#L5440-L5456", "two_ship_qmgr_2.md#L131-L160 (quantum left-ideal hbar-torsion)", "two_ship_qmgr_2.md#L161-L185 (exchange-rank universality)", "two_ship_qmgr_2.md#L219-L260 (trace repair & half-density transport)"],
-    "ANA-020-FIN-OBS-CALC": ["OneConstant.lean#L551-L561 (no_finite_pair)", "two_ship_qmgr.md#L3507-L3550 (branching capability order: L1 vs Boxworld vs R-L2 vs C-L2)", "two_ship_qmgr.md#L4545-L4575", "two_ship_qmgr.md#L4647-L4682 (finite effect cones + trace closures)"],
-    "ANA-021-PROJ-OBS": ["two_ship_qmgr.md#L79-L115 (O(p,d) = ker(p)\\ker(d))", "two_ship_qmgr.md#L5440-L5456 (repair-quotient sequence)", "two_ship_qmgr_2.md#L1-L160 (presentation-transport failure)", "two_ship_qmgr_2.md#L202-L209"],
-    "ANA-669-CHALMERS": ["two_ship_qmgr.md#L40-L53 (no external viewer / observer-relative comparison)", "two_ship_qmgr.md#L6996-L7015 (kinematic grammar vs dynamic law)", "two_ship_qmgr.md#L7024-L7042 (relational constraints C=0 & Tomita-Takesaki modular flow)"],
-    "ANA-670-MARK-TO-COMPUTATION": ["two_ship_qmgr.md#L2372-L2410 (internal memory vs spatial propagation nonidentifiability)", "two_ship_qmgr.md#L2525-L2539", "two_ship_qmgr.md#L2962-L2980 (fan-in vs depth vs ancillas)", "two_ship_qmgr.md#L3275-L3284", "two_ship_qmgr.md#L3340-L3366", "two_ship_qmgr.md#L4627-L4682 (witnessed irreflexive diff to event-trace computation)"]
-  }
+    "000-ANOMALON": [
+      "two_ship_qmgr.md#L2341-L2353 (S0->S4 hierarchy)",
+      "two_ship_qmgr.md#L3917-L3976 (4-layer synthesis)",
+      "two_ship_qmgr.md#L4435-L4451 (common operational nucleus)",
+      "two_ship_qmgr.md#L4647-L4682 (Contextual Quotient Effect-Trace Nucleus)",
+      "two_ship_qmgr.md#L4960-L4982 (Repair Quotient->Party->Dressing->Action-Bell)",
+      "two_ship_qmgr.md#L5428-L5456",
+      "two_ship_qmgr.md#L5982-L6010 (quartic reconstruction)",
+      "two_ship_qmgr.md#L6420-L6470",
+      "two_ship_qmgr.md#L6565-L6578"
+    ],
+    "000-APEIRON": [
+      "OneConstant.lean#L551-L561 (no_finite_pair trace obstruction)",
+      "two_ship_qmgr.md#L367-L380 (bounded vs unbounded clocks)",
+      "two_ship_qmgr.md#L2875-L2901 (finite stabilization bound)",
+      "two_ship_qmgr.md#L6959-L6973 (non-compact FiniteResponse failure x=kappa*exp(p))",
+      "two_ship_qmgr_2.md#L261-L282 (infinite-dim trace-of-product symmetry breaking)"
+    ],
+    "000-ATLAS-DAG": [
+      "two_ship_qmgr.md#L3507-L3550 (branching capability partial order vs linear tower)",
+      "two_ship_qmgr.md#L4532-L4575 (non-linear lift graph)",
+      "two_ship_qmgr.md#L4825-L4858 (minimal nucleus dependency cone)"
+    ],
+    "ANA-000-ALEPH": [
+      "two_ship_qmgr.md#L1195-L1278 (arithmetic POVM incompatibility)",
+      "two_ship_qmgr.md#L1477-L1546 (d not dividing 24*Delta_tau)",
+      "two_ship_qmgr.md#L1598-L1628 (minimal refinement dims)",
+      "two_ship_qmgr.md#L1867-L1885",
+      "two_ship_qmgr.md#L1968-L2037 (source-distribution obstruction)",
+      "two_ship_qmgr.md#L2441-L2467 (O_B^+ closure)",
+      "two_ship_qmgr.md#L2855-L2901",
+      "two_ship_qmgr.md#L3292-L3338",
+      "two_ship_qmgr.md#L4299-L4371 (Behavioral Quotient Theorem)",
+      "two_ship_qmgr.md#L4374-L4397 (separable 4D passive-report witness)",
+      "two_ship_qmgr.md#L4472-L4500"
+    ],
+    "ANA-001-OEOS": [
+      "two_ship_qmgr.md#L422-L435 (5-way taxonomy: projection/limit/approximation/intervention/presentation)",
+      "two_ship_qmgr.md#L3939-L3950 (separation of math transforms from certification/refusal)",
+      "two_ship_qmgr.md#L4089-L4103",
+      "two_ship_qmgr.md#L4511-L4514"
+    ],
+    "ANA-002-MOSCOW": [
+      "two_ship_qmgr.md#L3817-L3848 (anti-basin convergence & parallel attack)",
+      "two_ship_qmgr.md#L4119-L4128",
+      "two_ship_qmgr.md#L4155-L4180 (stopping conditions rejecting circuit refinement basins)"
+    ],
+    "ANA-003-WOLAND": [
+      "two_ship_qmgr.md#L2875-L2901 (terminating obstruction-exhaustion algorithm)",
+      "two_ship_qmgr.md#L3245-L3249",
+      "two_ship_qmgr.md#L3832-L3846 (multi-model convergence dispatch)",
+      "two_ship_qmgr.md#L4506-L4509",
+      "two_ship_qmgr.md#L5102-L5116",
+      "two_ship_qmgr.md#L6984-L6995"
+    ],
+    "ANA-004-SYMBOLGAME": [
+      "two_ship_qmgr.md#L376-L399 (finite clock countermodels)",
+      "two_ship_qmgr.md#L1457-L1471 (static->interventional->admissible distinction hierarchy)",
+      "two_ship_qmgr.md#L6473-L6545 (call-and-response error elimination)",
+      "two_ship_qmgr.md#L6519-L6533 (shrinking countermodels (4,4,8)->(2,3,7))",
+      "two_ship_qmgr.md#L6946-L6976"
+    ],
+    "ANA-005-OPERADS": [
+      "two_ship_qmgr.md#L1142-L1152 (Resp_dress, Fam_EP)",
+      "two_ship_qmgr.md#L1755-L1757 (Caus_cons)",
+      "two_ship_qmgr.md#L2790-L2793 (DynProp, OpComp)",
+      "two_ship_qmgr.md#L3760-L3761 (TraceCont)",
+      "two_ship_qmgr.md#L5396-L5398 (4-History Influence-Cocycle Pair)",
+      "two_ship_qmgr.md#L6565-L6578 (QUARTIC-RECONSTRUCTION, ASSOCIATIVITY-DETECTOR, JORDAN-LIE-LIFT)"
+    ],
+    "ANA-006-EIS": [
+      "two_ship_qmgr.md#L1154-L1161 (A_CP, A_PL)",
+      "two_ship_qmgr.md#L1758-L1760 (A_oracle)",
+      "two_ship_qmgr.md#L2794-L2797 (A_delay, A_ctrl/C)",
+      "two_ship_qmgr.md#L3234-L3244 (AB-DELAY-SPACE, AB-GLOBAL-TICK, AB-CARRIER-PRIVILEGE, AB-RESOURCE-NECESSITY, AB-FUTURE-EXHAUSTION, AB-CLASSICAL-OVERREACH, AB-FINITE-UNIVERSALITY)",
+      "two_ship_qmgr.md#L3762-L3765 (A_sched, A_tower)",
+      "two_ship_qmgr.md#L5399-L5405 (A_DC, A_ghost, A_1way)",
+      "two_ship_qmgr.md#L6565-L6578 (RESPONSE-SCALE-AMBIGUITY, NONCENTRAL-GRAM-CORRECTION, CLASSICAL-RESPONSE-OBSTRUCTION, MINIMALITY-REQUIRES-PROOF, GENERATOR-IMPORT-AUDIT)"
+    ],
+    "ANA-007-PCIV": [
+      "two_ship_qmgr.md#L3817-L3848 (adversarial convergence protocol)",
+      "two_ship_qmgr.md#L4426-L4434 (rejecting unexecuted TS-R005 tables)",
+      "two_ship_qmgr.md#L5124-L5129 (rejecting GC I 4D energy bug)"
+    ],
+    "ANA-008-DDC": [
+      "two_ship_qmgr.md#L752-L928 (inline exact rational scripts)",
+      "two_ship_qmgr.md#L1765-L1856",
+      "two_ship_qmgr.md#L2690-L2788",
+      "two_ship_qmgr.md#L3615-L3757",
+      "two_ship_qmgr.md#L4730-L4798",
+      "two_ship_qmgr.md#L5309-L5359",
+      "two_ship_qmgr.md#L5700-L5747",
+      "two_ship_qmgr.md#L6270-L6393",
+      "two_ship_qmgr.md#L6902-L6945"
+    ],
+    "ANA-009-PRIME-ALGOS": [
+      "two_ship_qmgr.md#L1195-L1246 (gcd(d,6)=1 ring-theoretic threshold)",
+      "two_ship_qmgr.md#L1514-L1546 (exponent-2 unit groups (Z/dZ)*, fenced from spacetime dim)"
+    ],
+    "ANA-010-NORMAL-FORMS": [
+      "two_ship_qmgr.md#L3340-L3366 (Mazurkiewicz trace normal forms)",
+      "two_ship_qmgr.md#L4341-L4371 (minimal future-faithful quotient)",
+      "two_ship_qmgr.md#L4658-L4682",
+      "two_ship_qmgr_2.md#L102-L128 (canonical constraint presentation)",
+      "two_ship_qmgr_2.md#L226-L250 (trace-repaired normal form)"
+    ],
+    "ANA-011-COGOPS": [
+      "two_ship_qmgr.md#L1548-L1560 (6-way separation: operator/compressed noncommutativity, joint measurability, instrument incompatibility, disturbance, distinction loss)",
+      "two_ship_qmgr.md#L1705-L1717 (event order vs propagation count vs operational distance vs metric)"
+    ],
+    "ANA-012-LGGR": [
+      "two_ship_qmgr.md#L1882-L1885 (lossy harmonic compression vs reversible presentation)",
+      "two_ship_qmgr.md#L2060-L2069 (joint passive-report failure)",
+      "two_ship_qmgr.md#L2354-L2366",
+      "two_ship_qmgr.md#L4374-L4397 (separable witness tagged as Aleph/LGGR result)"
+    ],
+    "ANA-013-CODA": [
+      "OneConstant.lean#L619-L645 (obstruction_is_coboundary)",
+      "two_ship_qmgr.md#L5140-L5170 (4-history action cocycle)",
+      "two_ship_qmgr.md#L5440-L5456",
+      "two_ship_qmgr_2.md#L131-L160 (quantum left-ideal hbar-torsion)",
+      "two_ship_qmgr_2.md#L161-L185 (exchange-rank universality)",
+      "two_ship_qmgr_2.md#L219-L260 (trace repair & half-density transport)"
+    ],
+    "ANA-020-FIN-OBS-CALC": [
+      "OneConstant.lean#L551-L561 (no_finite_pair)",
+      "two_ship_qmgr.md#L3507-L3550 (branching capability order: L1 vs Boxworld vs R-L2 vs C-L2)",
+      "two_ship_qmgr.md#L4545-L4575",
+      "two_ship_qmgr.md#L4647-L4682 (finite effect cones + trace closures)"
+    ],
+    "ANA-021-PROJ-OBS": [
+      "two_ship_qmgr.md#L79-L115 (O(p,d) = ker(p)\\ker(d))",
+      "two_ship_qmgr.md#L5440-L5456 (repair-quotient sequence)",
+      "two_ship_qmgr_2.md#L1-L160 (presentation-transport failure)",
+      "two_ship_qmgr_2.md#L202-L209"
+    ],
+    "ANA-669-CHALMERS": [
+      "two_ship_qmgr.md#L40-L53 (no external viewer / observer-relative comparison)",
+      "two_ship_qmgr.md#L6996-L7015 (kinematic grammar vs dynamic law)",
+      "two_ship_qmgr.md#L7024-L7042 (relational constraints C=0 & Tomita-Takesaki modular flow)"
+    ],
+    "ANA-670-MARK-TO-COMPUTATION": [
+      "two_ship_qmgr.md#L2372-L2410 (internal memory vs spatial propagation nonidentifiability)",
+      "two_ship_qmgr.md#L2525-L2539",
+      "two_ship_qmgr.md#L2962-L2980 (fan-in vs depth vs ancillas)",
+      "two_ship_qmgr.md#L3275-L3284",
+      "two_ship_qmgr.md#L3340-L3366",
+      "two_ship_qmgr.md#L4627-L4682 (witnessed irreflexive diff to event-trace computation)"
+    ]
+  },
+  "claim_state_protocol": "pr2015-compatible-v1",
+  "claim_state_note": "Coordinates with PR #2015 cumulative claim custody: every claim carries claim_version, lifecycle_state in {active, challenged, superseded, repaired, unresolved, refuted_control}, supersedes, and superseded_by. Superseded or unresolved claims cannot authorize downstream promotion."
 }

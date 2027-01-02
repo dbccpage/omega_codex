@@ -6,6 +6,7 @@ authoritative_source_of_truth: true
 companion_markdown: 003_next_50.md
 generator_script: validate_and_render_next_50.py
 base_origin_main_sha: bb57ce990d13198a747097c7842af6e44b833442
+merged_origin_main_sha: 7c5829a8a6cbe4fce4378850efc224f5f38ca7fe
 mission: Anomalon-wide 50-step research expedition using Two Ships as an experimental demand to test primitive difference,
   presentation, comparison, continuation, obstruction, structural lifting, memory, local/global compatibility, geometry,
   quantum mechanics, computation, operational knowledge, and the Omega Engine itself.
@@ -78,6 +79,9 @@ milestone_audit_contract:
     discharging or sharply bounding a parent demand.
 woland_seat_policy:
   canonical_roster_source: omega_engine_woland/the_master_and_margarita/wolands_retinue.yaml
+  canonical_roster_sha256: 982a632c0f39dc3fe8fed4c8e4fdf8c65d276fc104dec8953dc68baa5038c709
+  canonical_roster_git_blob: 2c62fe9ad936f9e2100bce9754e229c89d2e580b
+  canonical_roster_git_revision: fcec9031ba854c28d342f7b9176915f282ab5d14
   canonical_22_seats:
   - Hella
   - Azazello
