@@ -2,7 +2,7 @@
 
 import hashlib
 
-from omega_engine_governance.infrastructure.swarm_control import (
+from omega_engine.moscow.govt.infrastructure.swarm_control import (
     swarm_bootstrap_document_control as control,
 )
 

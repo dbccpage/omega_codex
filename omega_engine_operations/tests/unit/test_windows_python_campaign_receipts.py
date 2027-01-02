@@ -63,7 +63,7 @@ BATCHES = {
     "python_foundations_001": BatchExpectation(
         56,
         (
-            "omega_engine_governance/unit/"
+            "omega_engine/moscow/govt/unit/"
             "test_canonical_contract_foundations.py",
             "omega_engine/_tests_unit/test_contract_core.py",
             "omega_engine/_tests_unit/test_validate.py",
@@ -72,10 +72,10 @@ BATCHES = {
     "python_boundaries_001": BatchExpectation(
         169,
         (
-            "omega_engine_governance/tests/unit/"
+            "omega_engine/moscow/govt/tests/unit/"
             "test_retired_contract_foundation_imports.py",
-            "omega_engine_governance/tests/unit/test_contract_import_boundary.py",
-            "omega_engine_governance/tests/integration/"
+            "omega_engine/moscow/govt/tests/unit/test_contract_import_boundary.py",
+            "omega_engine/moscow/govt/tests/integration/"
             "test_contract_import_boundary_integration.py",
         ),
     ),
@@ -84,13 +84,13 @@ BATCHES = {
         (
             "omega_engine/_tests_unit/test_code_change_proposal_packets.py",
             "omega_engine/_tests_unit/test_llm_turn_packets.py",
-            "omega_engine_pfp/tests/test_research_replay_authority.py",
+            "omega_engine/moscow/symbol_game/tests/test_research_replay_authority.py",
         ),
     ),
     "python_corpus_001": BatchExpectation(
         56,
         (
-            "omega_engine_governance/tests/unit/test_contract_corpus_dispatch.py",
+            "omega_engine/moscow/govt/tests/unit/test_contract_corpus_dispatch.py",
             "omega_engine/_tests_unit/test_omega_contracts_mirror.py",
             "omega_engine_operations/tests/unit/"
             "test_windows_python_campaign_batch.py",
@@ -123,7 +123,7 @@ BATCHES = {
     "python_woland_001": BatchExpectation(
         24,
         (
-            "omega_engine_woland/stage/tests/test_live_run_probe.py",
+            "omega_engine/moscow/woland/stage/tests/test_live_run_probe.py",
             "omega_engine/_tests_unit/test_omega_contracts_converted.py",
             "omega_engine/_tests_unit/"
             "test_c2s1_parity_classification_smoke.py",

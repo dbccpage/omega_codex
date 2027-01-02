@@ -20,7 +20,7 @@ services:
     buildFilter:
       paths:
         - omega_engine_pfp/engine_rs/**
-        - omega_engine_applications/prompt_workbench/**
+        - apps/prompt_workbench/**
         - omega_engine/crates_rs/**
     envVars:
       - key: OPENROUTER_API_KEY

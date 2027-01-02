@@ -52,7 +52,7 @@ def test_current_docs_and_owners_trigger_hook(checkout, hooks, hook_id, path):
 @pytest.mark.parametrize("hook_id", HOOK_IDS)
 @pytest.mark.parametrize("path", (
     "scratch/retired/lesson.md",
-    "omega_engine_woland/domain/providers/ports.py",
+    "omega_engine/moscow/woland/domain/providers/ports.py",
     "omega_engine_education/documentation/2_genesis/levels/old.md",
     "omega_engine_education/documentation/4_genesis_ongoing/README.md",
 ))

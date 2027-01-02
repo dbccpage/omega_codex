@@ -147,7 +147,7 @@ When approved:
 3b. **PR create failure / dual-block:** if `gh pr create` / `POST .../pulls` returns HTTP 500, load `/github` (full dual-block procedure). Do not invent open PRs. Status page green ≠ create works.
 
 3. **Canonical write, deterministic mirror:** edit only `.agents/skills/<name>`.
-   Run `omega_engine_operations/use_cases/sync_cross_host_skills.py --skills
+   Run `omega_engine_operations/use_cases/packaging/sync_cross_host_skills.py --skills
    <name>`, then its `--check` mode. Never ask a model to reproduce mirror bytes.
 4. **Meta isolation:** land only the explicitly reviewed packages and receipts.
    Never sweep concurrent paper, code, or research work into the change.

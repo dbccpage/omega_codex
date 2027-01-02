@@ -8,14 +8,14 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+from omega_engine.os.adapters.intelligence_custody.ic_migration import (
     IcMigration,
     IcMigrationRefusal,
 )
-from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+from omega_engine.os.adapters.intelligence_custody.ic_routing import (
     intelligence_path,
 )
-from omega_engine_operating_system.infrastructure.checkout_lease import CheckoutLeaseManager
+from omega_engine.os.infrastructure.checkout_lease import CheckoutLeaseManager
 
 
 def checkout(tmp_path: Path):
@@ -172,10 +172,10 @@ def test_source_growth_destination_extras_and_live_sqlite_refused(tmp_path):
 def test_inventory_identity_paths_and_case_collisions(tmp_path):
     from dataclasses import replace
 
-    from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+    from omega_engine.os.adapters.intelligence_custody.ic_migration import (
         InventoryFile,
     )
-    from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+    from omega_engine.os.adapters.intelligence_custody.ic_routing import (
         ic_relative_path,
     )
 
@@ -225,7 +225,7 @@ def test_corrupt_activation_never_silently_falls_back(tmp_path):
 
 
 def test_migration_uses_real_canonical_lock_before_copying(tmp_path):
-    from omega_engine_operating_system.application import CheckoutLeaseRefusal
+    from omega_engine.os.application import CheckoutLeaseRefusal
 
     repo, head = checkout(tmp_path)
     engine = migrator(repo)
@@ -256,7 +256,7 @@ def test_baseline_mutation_cannot_be_silently_accepted(tmp_path):
 
 
 def test_historical_directory_identity_and_missing_source_reader(tmp_path):
-    from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+    from omega_engine.os.adapters.intelligence_custody.ic_routing import (
         intelligence_source_locator,
         resolve_source_directory,
     )
@@ -312,7 +312,7 @@ def test_real_destination_junction_refused_before_outside_write(tmp_path):
 
 
 def test_matching_digest_does_not_activate_malformed_inventory(tmp_path):
-    from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+    from omega_engine.os.adapters.intelligence_custody.ic_routing import (
         CONTROL,
         json_bytes,
     )
@@ -356,8 +356,8 @@ def test_hard_process_termination_partial_cannot_activate_and_resumes(tmp_path):
     child = """
 import os, shutil, sys
 from pathlib import Path
-from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import IcMigration, MigrationInventory
-from omega_engine_operating_system.infrastructure.checkout_lease import CheckoutLeaseManager
+from omega_engine.os.adapters.intelligence_custody.ic_migration import IcMigration, MigrationInventory
+from omega_engine.os.infrastructure.checkout_lease import CheckoutLeaseManager
 repo=Path(sys.argv[1]); inv=MigrationInventory.from_bytes(Path(sys.argv[2]).read_bytes())
 def terminate(incoming, outgoing):
     outgoing.write(incoming.read(2)); outgoing.flush(); os.fsync(outgoing.fileno())
@@ -423,7 +423,7 @@ def test_activation_is_final_publication_without_fallible_journal_after(tmp_path
 
 
 def test_inventory_sizes_share_native_signed_filesystem_bound():
-    from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+    from omega_engine.os.adapters.intelligence_custody.ic_migration import (
         InventoryFile,
     )
 

@@ -44,7 +44,7 @@ class RustGateEvaluator:
 
     def _resolved_host(self) -> Any:
         if self._host is None:
-            from omega_engine_operating_system.adapters.rust_host.ffi import (
+            from omega_engine.os.adapters.rust_host.ffi import (
                 RustSymbolGameHost,
             )
 

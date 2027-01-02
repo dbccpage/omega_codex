@@ -370,7 +370,7 @@ def owner_for_case(case_id: str) -> str:
     if case_id.startswith("RT-NET"):
         return "omega_engine_operations/internal-api"
     if case_id.startswith("RT-OEWAS"):
-        return "omega_engine_operads/OEWAS"
+        return "omega_engine/moscow/operads/OEWAS"
     if case_id.startswith("RT-WOLAND"):
         return "omega_engine_woland"
     if case_id.startswith("RT-INTEGRATION"):

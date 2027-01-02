@@ -7,8 +7,8 @@ description = "Exact finite quantum physics: states, operators, channels, measur
 license.workspace = true
 
 [dependencies]
-omega_policy = { path = "../../../../omega_engine/crates_rs/omega_policy" }
-omega_certifiers = { path = "../../../../omega_engine/crates_rs/omega_certifiers" }
+omega_policy = { path = "../omega_policy" }
+omega_certifiers = { path = "../omega_certifiers" }
 omega_holonomy = { path = "../omega_holonomy" }
 linear_algebra = { path = "../omega_linear_algebra" }
 omega_homology = { path = "../omega_homology" }
@@ -17,7 +17,7 @@ omega_solvers = { path = "../omega_solvers" }
 omega_number_theory = { path = "../omega_number_theory" }
 omega_finite_probability = { path = "../omega_finite_probability" }
 omega_fusion_categories = { path = "../omega_fusion_categories" }
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 # Combined from src/physics/quantum_physics on 2027-01-01: the source crate's
 # general-relativity dependency, used by regge_walk / simplicial_grav.
 omega_general_relativity = { path = "../../../physics/relativity/general_relativity" }
@@ -28,7 +28,7 @@ algebraic_fields = { path = "../omega_algebraic_fields" }
 omega_combinatorics = { path = "../omega_combinatorics" }
 omega_category_theory = { path = "../omega_category_theory" }
 omega_lie_theory = { path = "../omega_lie_theory" }
-constants = { path = "../../../../omega_engine/crates_rs/constants" }
+constants = { path = "../constants" }
 num-rational = { version = "0.4", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -58,230 +58,230 @@ path = "src/bin/finite_cli.rs"
 
 [[test]]
 name = "qddc"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/qddc.rs"
+path = "tests/qddc.rs"
 
 # Shared integration-test targets. Sources and fixtures live in `../tests/omega_quantum_physics`.
 
 [[test]]
 name = "adversarial_challenge_m4"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/adversarial_challenge_m4.rs"
+path = "tests/adversarial_challenge_m4.rs"
 
 [[test]]
 name = "adversarial_challenge_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/adversarial_challenge_tests.rs"
+path = "tests/adversarial_challenge_tests.rs"
 
 [[test]]
 name = "ancilla_capacity"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/ancilla_capacity.rs"
+path = "tests/ancilla_capacity.rs"
 
 [[test]]
 name = "authority_boundary"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/authority_boundary.rs"
+path = "tests/authority_boundary.rs"
 
 [[test]]
 name = "bench_packed_vs_cmatrix"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/bench_packed_vs_cmatrix.rs"
+path = "tests/bench_packed_vs_cmatrix.rs"
 
 [[test]]
 name = "carrier_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/carrier_tests.rs"
+path = "tests/carrier_tests.rs"
 
 [[test]]
 name = "challenger_2_adversarial_suite"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/challenger_2_adversarial_suite.rs"
+path = "tests/challenger_2_adversarial_suite.rs"
 
 [[test]]
 name = "classical_storage"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/classical_storage.rs"
+path = "tests/classical_storage.rs"
 
 [[test]]
 name = "complex_tensor_realification"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/complex_tensor_realification.rs"
+path = "tests/complex_tensor_realification.rs"
 
 [[test]]
 name = "composition_quantum_bound"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/composition_quantum_bound.rs"
+path = "tests/composition_quantum_bound.rs"
 
 [[test]]
 name = "dynamics_completion"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/dynamics_completion.rs"
+path = "tests/dynamics_completion.rs"
 
 [[test]]
 name = "exact_channel_admission"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/exact_channel_admission.rs"
+path = "tests/exact_channel_admission.rs"
 
 [[test]]
 name = "exact_instrument_finite"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/exact_instrument_finite.rs"
+path = "tests/exact_instrument_finite.rs"
 
 [[test]]
 name = "fidelity_diagonal_agreement"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/fidelity_diagonal_agreement.rs"
+path = "tests/fidelity_diagonal_agreement.rs"
 
 [[test]]
 name = "finite_bell_extension"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/finite_bell_extension.rs"
+path = "tests/finite_bell_extension.rs"
 
 [[test]]
 name = "finite_bell_preparation"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/finite_bell_preparation.rs"
+path = "tests/finite_bell_preparation.rs"
 
 [[test]]
 name = "genesis_realification_bridge"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/genesis_realification_bridge.rs"
+path = "tests/genesis_realification_bridge.rs"
 
 [[test]]
 name = "gleason_finite_context"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/gleason_finite_context.rs"
+path = "tests/gleason_finite_context.rs"
 
 [[test]]
 name = "groups_completion"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/groups_completion.rs"
+path = "tests/groups_completion.rs"
 
 [[test]]
 name = "instrument_repeatability"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/instrument_repeatability.rs"
+path = "tests/instrument_repeatability.rs"
 
 [[test]]
 name = "measurement_exact_laws"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/measurement_exact_laws.rs"
+path = "tests/measurement_exact_laws.rs"
 
 [[test]]
 name = "meron_analytic_response"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/meron_analytic_response.rs"
+path = "tests/meron_analytic_response.rs"
 
 [[test]]
 name = "meron_source_field"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/meron_source_field.rs"
+path = "tests/meron_source_field.rs"
 
 [[test]]
 name = "meron_spatial_source"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/meron_spatial_source.rs"
+path = "tests/meron_spatial_source.rs"
 
 [[test]]
 name = "meron_spin_and_observable"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/meron_spin_and_observable.rs"
+path = "tests/meron_spin_and_observable.rs"
 
 [[test]]
 name = "meron_time_refinement"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/meron_time_refinement.rs"
+path = "tests/meron_time_refinement.rs"
 
 [[test]]
 name = "mub6_non_cyclic_falser"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/mub6_non_cyclic_falser.rs"
+path = "tests/mub6_non_cyclic_falser.rs"
 
 [[test]]
 name = "mub_certificate_boundaries"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/mub_certificate_boundaries.rs"
+path = "tests/mub_certificate_boundaries.rs"
 
 [[test]]
 name = "mutation_kill_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/mutation_kill_tests.rs"
+path = "tests/mutation_kill_tests.rs"
 
 [[test]]
 name = "no_signalling_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/no_signalling_tests.rs"
+path = "tests/no_signalling_tests.rs"
 
 [[test]]
 name = "packed_hermitian_contract_and_blas_suite"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs"
+path = "tests/packed_hermitian_contract_and_blas_suite.rs"
 
 [[test]]
 name = "pauli_phase"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/pauli_phase.rs"
+path = "tests/pauli_phase.rs"
 
 [[test]]
 name = "phase_readout_nonselection"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/phase_readout_nonselection.rs"
+path = "tests/phase_readout_nonselection.rs"
 
 [[test]]
 name = "po000_projection_retraction_born_conformance"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/po000_projection_retraction_born_conformance.rs"
+path = "tests/po000_projection_retraction_born_conformance.rs"
 
 [[test]]
 name = "projective_history_mub6"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/projective_history_mub6.rs"
+path = "tests/projective_history_mub6.rs"
 
 [[test]]
 name = "projective_preservers"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/projective_preservers.rs"
+path = "tests/projective_preservers.rs"
 
 [[test]]
 name = "qm_020_hilbert_lift_derivation_conformance"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs"
+path = "tests/qm_020_hilbert_lift_derivation_conformance.rs"
 
 [[test]]
 name = "qm_certification_regressions"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/qm_certification_regressions.rs"
+path = "tests/qm_certification_regressions.rs"
 
 [[test]]
 name = "review_numeric_boundaries"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/review_numeric_boundaries.rs"
+path = "tests/review_numeric_boundaries.rs"
 
 [[test]]
 name = "signed_sampling_extension"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/signed_sampling_extension.rs"
+path = "tests/signed_sampling_extension.rs"
 
 [[test]]
 name = "states_channels_exact_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/states_channels_exact_tests.rs"
+path = "tests/states_channels_exact_tests.rs"
 
 [[test]]
 name = "test_adaptive_cluster_fusion"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/test_adaptive_cluster_fusion.rs"
+path = "tests/test_adaptive_cluster_fusion.rs"
 
 [[test]]
 name = "test_general_order_bound"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/test_general_order_bound.rs"
+path = "tests/test_general_order_bound.rs"
 
 [[test]]
 name = "test_jordan_lie"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/test_jordan_lie.rs"
+path = "tests/test_jordan_lie.rs"
 
 [[test]]
 name = "test_operator_2cell_closure"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/test_operator_2cell_closure.rs"
+path = "tests/test_operator_2cell_closure.rs"
 
 [[test]]
 name = "trace_observer_source"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/trace_observer_source.rs"
+path = "tests/trace_observer_source.rs"
 
 [[test]]
 name = "boundary"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/boundary/main.rs"
+path = "tests/boundary/main.rs"
 
 [[test]]
 name = "channels"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/channels/main.rs"
+path = "tests/channels/main.rs"
 
 [[test]]
 name = "dynamics"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/dynamics/main.rs"
+path = "tests/dynamics/main.rs"
 
 [[test]]
 name = "entanglement"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/entanglement/main.rs"
+path = "tests/entanglement/main.rs"
 
 [[test]]
 name = "foundations"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/foundations/main.rs"
+path = "tests/foundations/main.rs"
 
 [[test]]
 name = "interpretations"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/interpretations/main.rs"
+path = "tests/interpretations/main.rs"
 
 [[test]]
 name = "repair_and_gravity"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/repair_and_gravity/main.rs"
+path = "tests/repair_and_gravity/main.rs"
 
 [[test]]
 name = "representation"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/representation/main.rs"
+path = "tests/representation/main.rs"
 
 [[test]]
 name = "superposition"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/superposition/main.rs"
+path = "tests/superposition/main.rs"
 
 [[test]]
 name = "synthesis"
-path = "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/synthesis/main.rs"
+path = "tests/synthesis/main.rs"

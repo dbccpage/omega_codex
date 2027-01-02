@@ -65,7 +65,7 @@ from omega_engine_operations.domain.cicd.disk_binding import (
 
 #: The canonical host. The mirrors replicate it.
 CANONICAL_HOST = ".agents"
-CANONICAL_OPERAD_ROOT = "omega_engine_operads/skill_operad"
+CANONICAL_OPERAD_ROOT = "omega_engine/moscow/operads/skill_operad"
 MIRROR_HOSTS: tuple[str, ...] = (".claude", ".codex")
 COMPOSITION_MATRIX = "json/composition_matrix.json"
 

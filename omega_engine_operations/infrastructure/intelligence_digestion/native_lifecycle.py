@@ -9,7 +9,7 @@ from __future__ import annotations
 from collections.abc import Mapping
 from typing import Any
 
-from omega_engine_operating_system.adapters.rust_host.ffi import RustSymbolGameHost
+from omega_engine.os.adapters.rust_host.ffi import RustSymbolGameHost
 from omega_engine_operations.domain.rop.result import Err
 
 

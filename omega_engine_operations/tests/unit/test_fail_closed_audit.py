@@ -55,17 +55,17 @@ GATE_MARKERS = (
 #: This is the prioritised work list, pinned so the list cannot grow unmonitored.
 KNOWN_SOFT_GATES = frozenset(
     {
-        "omega_engine_governance/contracts/dual_home_import_auditor.py",
-        "omega_engine_governance/tests/contexts/swarm_control/test_pass4_p3_00_baseline.py",
-        "omega_engine_governance/tests/unit/test_contract_estate_conformance.py",
+        "omega_engine/moscow/govt/contracts/dual_home_import_auditor.py",
+        "omega_engine/moscow/govt/tests/contexts/swarm_control/test_pass4_p3_00_baseline.py",
+        "omega_engine/moscow/govt/tests/unit/test_contract_estate_conformance.py",
         "omega_engine_operations/domain/cicd/stale_census_audit.py",
         "omega_engine_operations/domain/cicd/workflow_graph_audit.py",
         "omega_engine_operations/tests/cicd/test_verify_merge.py",
         "omega_engine_operations/use_cases/cicd/rust_module_coverage.py",
         "omega_engine_operations/use_cases/packaging/host_root_parity.py",
         "omega_engine_operations/use_cases/verification/verify_repo_utf8_bom.py",
-        "omega_engine_woland/infrastructure/research_swarm/source_audit.py",
-        "omega_engine_woland/tests/test_legacy_rip_manifest_absence_gate.py",
+        "omega_engine/moscow/woland/infrastructure/research_swarm/source_audit.py",
+        "omega_engine/moscow/woland/tests/test_legacy_rip_manifest_absence_gate.py",
     }
 )
 

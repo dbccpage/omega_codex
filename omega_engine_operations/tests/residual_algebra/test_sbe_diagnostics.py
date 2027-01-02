@@ -11,15 +11,15 @@ import math
 from pathlib import Path
 import pytest
 
-from omega_engine_pfp.domain.bridge.sbe import (
+from omega_engine.moscow.symbol_game.domain.bridge.sbe import (
     SBE_DIMENSION,
     SBEAnalyzer,
     SBEDensityReport,
 )
-from omega_engine_pfp.domain.bridge.unified_oe_trace import (
+from omega_engine.moscow.symbol_game.domain.bridge.unified_oe_trace import (
     UnifiedOETraceStore,
 )
-from omega_engine_pfp.controllers.symbol_game_controller import (
+from omega_engine.moscow.symbol_game.controllers.symbol_game_controller import (
     SymbolGameController,
 )
 
@@ -73,7 +73,7 @@ def test_sbe_dialogue_ensemble_mixture():
 
 def test_sbe_end_to_end_in_symbol_game_and_uts(tmp_path):
     """Verify Symbol Game legacy specimen refuses without Rust functional adapter."""
-    from omega_engine_pfp.functional_boundary import RustFunctionalRequired
+    from omega_engine.moscow.symbol_game.functional_boundary import RustFunctionalRequired
     controller = SymbolGameController(target_dir=tmp_path)
     with pytest.raises(RustFunctionalRequired):
         controller.run_live_ast_refactoring_specimen()

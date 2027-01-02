@@ -17,7 +17,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from omega_engine_operating_system.adapters.kernel_retirement import kernel_retired
+from omega_engine.os.adapters.kernel_retirement import kernel_retired
 from omega_engine_operations.domain.rop.result import Refusal, Result
 
 

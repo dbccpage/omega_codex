@@ -124,7 +124,7 @@ def test_empty_diff_is_empty():
 
 def test_audit_reports_no_defects_for_a_clean_multi_file_diff():
     """End to end: the exact shape that produced three phantom findings."""
-    from omega_engine_pfp.domain.ast_cochain.ast_source_parser import (
+    from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_source_parser import (
         PythonSourceParser,
     )
 

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import pytest
 
-from omega_engine_pfp.functional_boundary import (
+from omega_engine.moscow.symbol_game.functional_boundary import (
     FUNCTIONAL_OWNER,
     REFUSAL_CODE,
     RustFunctionalRequired,

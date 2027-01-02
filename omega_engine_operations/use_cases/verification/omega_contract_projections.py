@@ -25,9 +25,9 @@ from omega_engine_operations.use_cases.verification.omega_contract_reconciliatio
 )
 
 SCHEMA = "omega.contract-projections.v1"
-MANIFEST = "omega_engine_governance/contracts/documentation/omega_contracts.v1.json"
-GOVERNANCE = "omega_engine_governance/contracts/"
-PROJECTIONS = "omega_engine_governance/contracts/contract_canonical_definitions/"
+MANIFEST = "omega_engine/moscow/govt/contracts/documentation/omega_contracts.v1.json"
+GOVERNANCE = "omega_engine/moscow/govt/contracts/"
+PROJECTIONS = "omega_engine/moscow/govt/contracts/contract_canonical_definitions/"
 MAX_BYTES = 4 * 1024 * 1024
 SUPPORTED = {"omega.contract.v1", "omega.file_contract.v1", "omega.contract.v2"}
 HEX64 = re.compile(r"[0-9a-f]{64}\Z")

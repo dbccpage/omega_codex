@@ -17,13 +17,13 @@ from omega_engine_epistemic_immune_system.infrastructure.pharmacy_writer import 
     filesystem_byte_writer,
     filesystem_catalog_bytes,
 )
-from omega_engine_pfp.domain.bridge.unified_oe_trace import (
+from omega_engine.moscow.symbol_game.domain.bridge.unified_oe_trace import (
     UnifiedOETraceStore,
 )
-from omega_engine_pfp.infrastructure.persistence.run_artifact_sink import (
+from omega_engine.moscow.symbol_game.infrastructure.persistence.run_artifact_sink import (
     FilesystemRunArtifactSink,
 )
-from omega_engine_pfp.controllers.symbol_game_controller import (
+from omega_engine.moscow.symbol_game.controllers.symbol_game_controller import (
     SymbolGameController,
 )
 
@@ -111,7 +111,7 @@ def test_pharmacy_seeder_antibody_mining(tmp_path):
 
 def test_symbol_game_automatic_uts_and_antibody_farming(tmp_path):
     """Verify that running Symbol Game legacy specimen refuses without Rust functional adapter."""
-    from omega_engine_pfp.functional_boundary import RustFunctionalRequired
+    from omega_engine.moscow.symbol_game.functional_boundary import RustFunctionalRequired
     controller = SymbolGameController(target_dir=tmp_path)
     with pytest.raises(RustFunctionalRequired):
         controller.run_live_ast_refactoring_specimen()

@@ -4,13 +4,13 @@ import json
 
 import pytest
 
-from omega_engine_woland.controllers.woland_bout_controller import (
+from omega_engine.moscow.woland.controllers.woland_bout_controller import (
     WolandBoutController,
 )
-from omega_engine_woland.entrypoints.woland_retinue_cli import (
+from omega_engine.moscow.woland.entrypoints.woland_retinue_cli import (
     build_parser,
 )
-from omega_engine_woland.entrypoints.woland_retinue_cli import (
+from omega_engine.moscow.woland.entrypoints.woland_retinue_cli import (
     main as woland_cli_main,
 )
 
@@ -40,7 +40,7 @@ from omega_engine_woland.entrypoints.woland_retinue_cli import (
 #   - Class 2: Negative control matrix (invalid scene ID, missing file input, negative steps).
 #   - Class 3: Exact URN, JSON structure, and exit code pinning.
 # ==============================================================================
-from omega_engine_pfp.controllers.symbol_game_controller import (
+from omega_engine.moscow.symbol_game.controllers.symbol_game_controller import (
     SymbolGameController,
 )
 

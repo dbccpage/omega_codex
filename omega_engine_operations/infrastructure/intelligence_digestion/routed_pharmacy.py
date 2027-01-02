@@ -7,7 +7,7 @@ from omega_engine_epistemic_immune_system.infrastructure.pharmacy_writer import 
     filesystem_byte_writer,
     filesystem_catalog_bytes,
 )
-from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import intelligence_path
+from omega_engine.os.adapters.intelligence_custody.ic_routing import intelligence_path
 
 
 def routed_catalog_path(repo_root: Path) -> Path:

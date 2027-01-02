@@ -16,10 +16,10 @@ from types import SimpleNamespace
 
 import pytest
 
-from omega_engine_woland.infrastructure.providers import credential_source
+from omega_engine.moscow.woland.infrastructure.providers import credential_source
 
 COORDINATORS = ("run_mub6_coordinator", "run_quantum_rsi_coordinator")
-DEMO_PATH = "omega_engine_pfp/entrypoints/cli/demo_commands.py"
+DEMO_PATH = "omega_engine/moscow/symbol_game/entrypoints/cli/demo_commands.py"
 
 
 def source_root():
@@ -203,9 +203,9 @@ class RecordingTransport:
 @pytest.fixture
 def demo(owned_roots, monkeypatch):
     """cmd_run calls the real execution.run; only the transport is fake."""
-    from omega_engine_pfp.infrastructure.demos import execution as execution_module
-    from omega_engine_pfp.infrastructure.estimated_gateway import create_accounted_openrouter_gateway
-    import omega_engine_pfp.infrastructure.estimated_gateway as estimated_gateway
+    from omega_engine.moscow.symbol_game.infrastructure.demos import execution as execution_module
+    from omega_engine.moscow.symbol_game.infrastructure.estimated_gateway import create_accounted_openrouter_gateway
+    import omega_engine.moscow.symbol_game.infrastructure.estimated_gateway as estimated_gateway
 
     name, module = load_module(source_root() / DEMO_PATH)
     transport = RecordingTransport()
@@ -246,11 +246,11 @@ def _receipt(demo):
 
 
 def test_demo_discovery_off_ignores_checkout_env(demo, owned_roots, no_sdk_imports):
-    from omega_engine_pfp.infrastructure.demos.execution import run
+    from omega_engine.moscow.symbol_game.infrastructure.demos.execution import run
 
     write_keys(owned_roots.linked / ".env")
     assert run is demo.execution.run
-    assert sys.modules["omega_engine_pfp.infrastructure.demos.execution"].run is run
+    assert sys.modules["omega_engine.moscow.symbol_game.infrastructure.demos.execution"].run is run
     assert demo.module.cmd_run(demo.args) == 1
     receipt = _receipt(demo)
     assert receipt["result"]["status"] == "TYPED_REFUSAL"

@@ -1196,7 +1196,7 @@ def test_trusted_baseline_binds_exact_names_paths_blob_oids_and_content_sha256(
         ),
         (
             "contracts_import_boundary_v1",
-            "omega_engine_governance/frontend/cli/import_boundary_cli.py",
+            "omega_engine/moscow/govt/frontend/cli/import_boundary_cli.py",
         ),
         (
             "dda_tape_native_v1",

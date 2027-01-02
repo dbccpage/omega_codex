@@ -10,9 +10,9 @@ this census pins, per tracked ``*.py`` file, every use that could open a
 direct provider channel, so a new one fails at review unless Jeremy widens the
 pin. It is repository-wide, tests included (D-wo_004-3 option A). The two
 older gates scoped to ``omega_engine_woland`` stay as they are:
-``omega_engine_pfp/infrastructure/architecture_fitness.py``
+``omega_engine/moscow/symbol_game/infrastructure/architecture_fitness.py``
 (``woland_pfp_route_violations``) and
-``omega_engine_woland/tests/spine/test_llm_mediation.py``.
+``omega_engine/moscow/woland/tests/spine/test_llm_mediation.py``.
 
 Kinds, counted with ``ast`` (a comment or a bare word is not a use):
 
@@ -87,7 +87,7 @@ def _openrouter_hostname() -> str:
     """Read the canonical endpoint without importing a live provider adapter."""
     owner = (
         Path(__file__).resolve().parents[3]
-        / "omega_engine_woland/infrastructure/providers/openai_compat.py"
+        / "omega_engine/moscow/woland/infrastructure/providers/openai_compat.py"
     )
     module = ast.parse(owner.read_bytes(), filename=str(owner))
     endpoints = [

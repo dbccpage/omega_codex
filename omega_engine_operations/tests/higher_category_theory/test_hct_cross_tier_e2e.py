@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[3]
-CONTRACTS = ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/higher_category_theory"
+CONTRACTS = ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/mathematics/higher_category_theory"
 PACKAGE = ROOT / "lean4/research_programs/higher_category_theory"
 
 

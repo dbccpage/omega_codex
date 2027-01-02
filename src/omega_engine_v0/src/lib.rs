@@ -18,6 +18,7 @@ pub mod domain;
 mod experiments;
 pub mod finite;
 pub mod kan;
+pub mod ops;
 pub mod symbol_wire;
 mod measure;
 mod signed;

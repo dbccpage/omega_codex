@@ -14,7 +14,7 @@ That is sprint 028's finding in a different package: hermetic machinery proves
 the mechanism; only a run over the shipped estate proves the estate. This module
 is the caller.
 
-What it measures, over `omega_engine_operads/skills/`:
+What it measures, over `omega_engine/moscow/operads/skills/`:
 
 * every skill document round trips byte-for-byte;
 * every skill declares the four required `operad_*` fields, correctly typed;
@@ -45,7 +45,7 @@ from typing import Any, Callable
 from omega_engine_operations.domain.cicd.disk_binding import require_byte_reader
 
 #: Authored source; interactive host roots are generated views.
-CANONICAL_SKILLS_ROOT = "omega_engine_operads/skills"
+CANONICAL_SKILLS_ROOT = "omega_engine/moscow/operads/skills"
 
 #: Fields every skill must declare, with the type each must hold.
 REQUIRED_OPERAD_FIELDS: tuple[str, ...] = (

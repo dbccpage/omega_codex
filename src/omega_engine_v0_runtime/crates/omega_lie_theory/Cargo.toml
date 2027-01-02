@@ -23,68 +23,68 @@ thiserror = "2"
 
 [[test]]
 name = "boost_composition_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/boost_composition_tests.rs"
+path = "tests/boost_composition_tests.rs"
 
 [[test]]
 name = "cayley"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/cayley.rs"
+path = "tests/cayley.rs"
 
 [[test]]
 name = "clifford_regression"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/clifford_regression.rs"
+path = "tests/clifford_regression.rs"
 
 [[test]]
 name = "finite_group"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/finite_group.rs"
+path = "tests/finite_group.rs"
 
 [[test]]
 name = "finite_groupoid_algebra"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/finite_groupoid_algebra.rs"
+path = "tests/finite_groupoid_algebra.rs"
 
 [[test]]
 name = "finite_path_algebra"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/finite_path_algebra.rs"
+path = "tests/finite_path_algebra.rs"
 
 [[test]]
 name = "heisenberg"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/heisenberg.rs"
+path = "tests/heisenberg.rs"
 
 [[test]]
 name = "lie_algebra"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/lie_algebra.rs"
+path = "tests/lie_algebra.rs"
 
 [[test]]
 name = "lorentz"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/lorentz.rs"
+path = "tests/lorentz.rs"
 
 [[test]]
 name = "lorentz_boost_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/lorentz_boost_tests.rs"
+path = "tests/lorentz_boost_tests.rs"
 
 [[test]]
 name = "rotation"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/rotation.rs"
+path = "tests/rotation.rs"
 
 [[test]]
 name = "rotation_groups_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/rotation_groups_tests.rs"
+path = "tests/rotation_groups_tests.rs"
 
 [[test]]
 name = "su2"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/su2.rs"
+path = "tests/su2.rs"
 
 [[test]]
 name = "su_n"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/su_n.rs"
+path = "tests/su_n.rs"
 
 [[test]]
 name = "twisted_abelian_algebra"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/twisted_abelian_algebra.rs"
+path = "tests/twisted_abelian_algebra.rs"
 
 [[test]]
 name = "unitary_generator_admission"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/unitary_generator_admission.rs"
+path = "tests/unitary_generator_admission.rs"
 
 [[test]]
 name = "weyl_intertwiner"
-path = "../../../../omega_engine/crates_rs/tests/omega_lie_theory/weyl_intertwiner.rs"
+path = "tests/weyl_intertwiner.rs"

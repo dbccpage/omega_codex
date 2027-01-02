@@ -42,9 +42,9 @@ MANIFEST_SEMANTICS = (
     "approval, or omega.contract.v2-to-v1 conversion."
 )
 
-GOVERNANCE_PREFIX = "omega_engine_governance/contracts"
+GOVERNANCE_PREFIX = "omega_engine/moscow/govt/contracts"
 RUST_LOCAL_PREFIX = (
-    "omega_engine_governance/contracts/contract_canonical_definitions"
+    "omega_engine/moscow/govt/contracts/contract_canonical_definitions"
 )
 CORPORA: tuple[tuple[str, str], ...] = (
     ("governance", GOVERNANCE_PREFIX),

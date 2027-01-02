@@ -432,7 +432,7 @@ def test_retired_agents_cannot_reappear_on_one_mirror(tmp_path):
 
 
 def test_missing_owner_directory_does_not_let_equal_host_trees_look_clean(tmp_path):
-    # No omega_engine_operads/ at all, yet every host carries an equal file.
+    # No omega_engine/moscow/operads/ at all, yet every host carries an equal file.
     for host in parity.ALL_HOSTS:
         target = tmp_path / host / "rules/example.md"
         target.parent.mkdir(parents=True)

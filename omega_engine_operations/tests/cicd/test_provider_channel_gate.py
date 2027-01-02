@@ -10,7 +10,7 @@ import pytest
 
 from omega_engine_operations.use_cases.cicd import pr_fast_gate
 from omega_engine_operations.use_cases.cicd import provider_channel_gate as gate
-from omega_engine_woland.tests.providers import test_single_openrouter_call_site as call_site
+from omega_engine.moscow.woland.tests.providers import test_single_openrouter_call_site as call_site
 
 
 def _git(root: Path, *args: str) -> None:

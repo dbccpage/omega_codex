@@ -9,9 +9,9 @@ from omega_engine_operations.use_cases.oears import (
 
 
 def test_panel_runner_reports_the_bout_terminal_not_a_pass(tmp_path: Path):
-    from omega_engine_woland.domain.estate_ports import ROUTING_TERMINAL_BY_BOUT_STATUS
-    from omega_engine_woland.runtime import build_woland_swarm
-    from omega_engine_woland.use_cases.base_swarm.specializations import (
+    from omega_engine.moscow.woland.domain.estate_ports import ROUTING_TERMINAL_BY_BOUT_STATUS
+    from omega_engine.moscow.woland.runtime import build_woland_swarm
+    from omega_engine.moscow.woland.use_cases.base_swarm.specializations import (
         OmegaEnginePaperReviewSwarm,
     )
 
@@ -26,10 +26,10 @@ def test_panel_runner_reports_the_bout_terminal_not_a_pass(tmp_path: Path):
 def test_panel_runner_refuses_a_swarm_of_another_specialisation(tmp_path: Path):
     import pytest
 
-    from omega_engine_woland.domain.specialization import SpecializationError
-    from omega_engine_woland.runtime import build_woland_swarm
-    from omega_engine_woland.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
-    from omega_engine_woland.use_cases.base_swarm.woland_swarm import OmegaEngineWolandSwarm
+    from omega_engine.moscow.woland.domain.specialization import SpecializationError
+    from omega_engine.moscow.woland.runtime import build_woland_swarm
+    from omega_engine.moscow.woland.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
+    from omega_engine.moscow.woland.use_cases.base_swarm.woland_swarm import OmegaEngineWolandSwarm
 
     with pytest.raises(SpecializationError) as raised:
         PanelRunnerUseCase(

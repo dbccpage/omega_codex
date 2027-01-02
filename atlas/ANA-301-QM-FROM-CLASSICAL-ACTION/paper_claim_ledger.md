@@ -57,3 +57,17 @@ The reviewer’s 27 exact checks reproduce both Newton-flow coefficients in CAW-
 The multidimensional extension (§3.3, CAW-17–CAW-23) carries its own receipts: the `lean4/` package builds under Lean 4.35.0 (`lake build` in `lean4/`, 4 jobs) with axioms audited to $\{propext, Classical.choice, Quot.sound\}$ and no `sorryAx` — `MultidimObstruction.lean` for the finite core and `MultidimRigidity.lean` for the recurrence and the rigidity theorems of CAW-20, CAW-21, CAW-23; `python3 code/verify_multidim_obstruction.py` exits 0 with all eleven check groups passing in exact rational arithmetic (validation by explicit failure, not `assert`, so `python3 -O` cannot disable it; group 9 is the polarization antibody A6, added by the 2027-01-01 corrective pass, which also re-ran the Lean build and the full `#print axioms` audit over all 26 theorems of `MultidimObstruction.lean` — every one within $\{propext, Classical.choice, Quot.sound\}$). The analytic derivations are written proofs; the two-dimensional classification rests on two independent written derivations (CAW-22A), the sixth-order elimination remains reported (CAW-22B), and $d\ge3$ local rigidity is open (CAW-22C).
 
 The [Rust replay receipt](../../../../dag/derivations/integration/tfqm/classical_action_wave_boundary_replay.json) records 103 passing tests. The [DAG evidence record](../../../../dag/derivations/integration/tfqm/classical_action_wave_boundary_examples.md) locates the earlier Lean checks of 91 declarations for DER-11514, four for DER-15101 and 32 for DER-336. The [full-edition replay](code/replay_paper.py) checks 15 symbolic quantities. The classification and continuum operator results are manuscript proofs. [Reproduction instructions](TEST_READY.md)
+
+## Dependency audit — Lemma 2.2 / Two Ships Walk IV (2027-01-01)
+
+**Result: NO DEPENDENCY.** This paper and both of its ledgers (this
+Markdown ledger and `paper_claim_ledger.yaml`) were searched for
+Lemma 2.2, half-density transport, and smooth frame-change
+(`Lambda(q)`) dependence, in connection with the Walk IV consolidation
+at ANA-200-SR-GR §TS-IV (claims `TS-IV-01`–`TS-IV-10`). No claim here
+states, assumes, or uses the frame-transport law; CAW-01–CAW-22C are
+unaffected, and no CAW evidence class changes. The classical-action
+obstruction coefficients of §3.3 are a separate obstruction family
+(potential Taylor coefficients on a fixed chart), not the
+frame-comparison obstruction `O_a = R_a - J_a` of ANA-200 §TS-IV.
+**AuthorityEffect: None.**

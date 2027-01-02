@@ -22,7 +22,7 @@ from typing import Any
 
 import pytest
 
-from omega_engine_operating_system.adapters.rust_host.ffi import (
+from omega_engine.os.adapters.rust_host.ffi import (
     CANONICALIZATION_PROFILE,
     MAX_REQUEST_BYTES,
     RUNTIME_MAX_REQUEST_BYTES,

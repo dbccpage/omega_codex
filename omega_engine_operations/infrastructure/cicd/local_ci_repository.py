@@ -66,7 +66,7 @@ _TRUSTED_EVALUATOR_PATH_PAIRS: Final = (
     ),
     (
         "contracts_import_boundary_v1",
-        "omega_engine_governance/frontend/cli/import_boundary_cli.py",
+        "omega_engine/moscow/govt/frontend/cli/import_boundary_cli.py",
     ),
     ("dda_tape_native_v1", "omega_engine_operations/use_cases/cicd/ddc_tape_native.py"),
     ("functional_ownership_v1", "tools/check_functional_ownership.py"),

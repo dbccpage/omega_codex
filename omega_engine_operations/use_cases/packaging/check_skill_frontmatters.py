@@ -71,7 +71,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--skills-dir",
         type=Path,
         default=default_dir,
-        help="Path to skills directory (default: repo omega_engine_operads/skills)",
+        help="Path to skills directory (default: repo omega_engine/moscow/operads/skills)",
     )
     args = parser.parse_args(argv)
 

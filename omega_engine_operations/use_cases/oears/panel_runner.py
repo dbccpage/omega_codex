@@ -14,9 +14,9 @@ from __future__ import annotations
 from typing import Any, ClassVar
 
 from omega_engine_operations.domain.rop.result import Err, Ok, Refusal, Result
-from omega_engine_woland.domain.specialization import SwarmSpecializationV1
-from omega_engine_woland.use_cases.base_swarm.specializations import OmegaEnginePaperReviewSwarm
-from omega_engine_woland.use_cases.base_swarm.woland_swarm import (
+from omega_engine.moscow.woland.domain.specialization import SwarmSpecializationV1
+from omega_engine.moscow.woland.use_cases.base_swarm.specializations import OmegaEnginePaperReviewSwarm
+from omega_engine.moscow.woland.use_cases.base_swarm.woland_swarm import (
     OmegaEngineWolandSwarm,
     bind_woland,
 )

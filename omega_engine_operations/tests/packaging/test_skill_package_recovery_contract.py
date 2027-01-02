@@ -34,7 +34,7 @@ def _expected_digest(files: dict[str, bytes]) -> str:
 
 def _four_hosts(root: Path, skill_name: str = "demo") -> sync.FourHostSkillMirror:
     mirror = sync.FourHostSkillMirror(root)
-    assert mirror.source_host == "omega_engine_operads/skills"
+    assert mirror.source_host == "omega_engine/moscow/operads/skills"
     assert mirror.source_host not in mirror.hosts
     for host in (mirror.source_host, *mirror.hosts):
         for name, data in _PACKAGE.items():

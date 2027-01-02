@@ -1,7 +1,7 @@
 """Port for QA receipt construction. Protocol only: no woland types.
 
 omega_engine_woland production already imports omega_engine_operations, so
-operations must not import omega_engine_woland.domain.qa_evidence. The concrete
+operations must not import omega_engine.moscow.woland.domain.qa_evidence. The concrete
 SoftwareQaReceiptV1 stays in that package. A composition root outside both
 inward layers injects an adapter that satisfies this Protocol.
 

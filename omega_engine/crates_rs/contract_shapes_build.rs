@@ -136,7 +136,7 @@ pub fn enforce_packet_contracts(crate_name: &str) {
 /// which is how `omega_symbol_game` holds the former epics modules.
 pub fn enforce_packet_contracts_grouped(parts: &[(&str, &str)]) {
     println!("cargo::rerun-if-changed=build.rs");
-    println!("cargo::rerun-if-changed=../contract_shapes_build.rs");
+    println!("cargo::rerun-if-changed=../../../../omega_engine/crates_rs/contract_shapes_build.rs");
     let mut shapes_body = String::new();
     let mut tests_body = String::new();
     let mut enforced = 0usize;
@@ -437,7 +437,7 @@ fn render_contract_entry(
 
 fn render_packet_contracts(crate_name: &str, module_prefix: &str) -> RenderedContracts {
     println!("cargo::rerun-if-changed=build.rs");
-    println!("cargo::rerun-if-changed=../contract_shapes_build.rs");
+    println!("cargo::rerun-if-changed=../../../../omega_engine/crates_rs/contract_shapes_build.rs");
 
     let dir = match contracts_dir() {
         Some(dir) => dir,

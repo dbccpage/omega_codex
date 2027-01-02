@@ -14,7 +14,7 @@ omega_number_theory = { path = "../omega_number_theory" }
 # linear solves and use them rather than a private elimination.
 linear_algebra = { path = "../omega_linear_algebra" }
 # Tier 0: the exact rational `Interval` returned by certified enclosures.
-omega_kernel = { path = "../../../../omega_engine/crates_rs/omega_kernel" }
+omega_kernel = { path = "../omega_kernel" }
 num-rational = "0.4"
 num-bigint = "0.4"
 num-traits = "0.2"
@@ -26,24 +26,24 @@ serde = { version = "1.0", features = ["derive"] }
 
 [[test]]
 name = "entropy_form_laws"
-path = "../../../../omega_engine/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs"
+path = "tests/entropy_form_laws.rs"
 
 [[test]]
 name = "finite_local_vertices"
-path = "../../../../omega_engine/crates_rs/tests/omega_finite_probability/finite_local_vertices.rs"
+path = "tests/finite_local_vertices.rs"
 
 [[test]]
 name = "finite_valuation"
-path = "../../../../omega_engine/crates_rs/tests/omega_finite_probability/finite_valuation.rs"
+path = "tests/finite_valuation.rs"
 
 [[test]]
 name = "markov_chain_laws"
-path = "../../../../omega_engine/crates_rs/tests/omega_finite_probability/markov_chain_laws.rs"
+path = "tests/markov_chain_laws.rs"
 
 [[test]]
 name = "signed_representation_classification"
-path = "../../../../omega_engine/crates_rs/tests/omega_finite_probability/signed_representation_classification.rs"
+path = "tests/signed_representation_classification.rs"
 
 [[test]]
 name = "exact_mcnemar_test"
-path = "../../../../omega_engine/crates_rs/tests/omega_finite_probability/exact_mcnemar_test.rs"
+path = "tests/exact_mcnemar_test.rs"

@@ -41,7 +41,7 @@ DEFERRED_TO_ANOM_INT_054 = frozenset(
         "omega_engine_operations/use_cases/cicd/pr_fast_gate.py",
         "omega_engine_operations/tests/unit/test_lazy_estate_exports.py",
         "omega_engine_operations/use_cases/cicd/provider_channel_contract.json",
-        "omega_engine_woland/tests/providers/openrouter_call_site_debt.json",
+        "omega_engine/moscow/woland/tests/providers/openrouter_call_site_debt.json",
         "omega_engine_operations/tests/unit/test_alpha_harness_ledger_resolves.py",
         "omega_engine_operations/tests/unit/test_alpha_receipt_twin.py",
         "omega_engine_operations/tests/packaging/test_paper_foundational_axiom_policy.py",

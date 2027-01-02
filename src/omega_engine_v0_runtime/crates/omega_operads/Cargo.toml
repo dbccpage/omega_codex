@@ -22,48 +22,48 @@ hex = "0.4"
 
 [[test]]
 name = "estate_composition_contract"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/estate_composition_contract.rs"
+path = "tests/estate_composition_contract.rs"
 
 [[test]]
 name = "estate_lifecycle_contract"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/estate_lifecycle_contract.rs"
+path = "tests/estate_lifecycle_contract.rs"
 
 [[test]]
 name = "immune_guards_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/immune_guards_parity.rs"
+path = "tests/immune_guards_parity.rs"
 
 [[test]]
 name = "planar_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/planar_parity.rs"
+path = "tests/planar_parity.rs"
 
 [[test]]
 name = "policy_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/policy_parity.rs"
+path = "tests/policy_parity.rs"
 
 [[test]]
 name = "skill_garden_cull"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/skill_garden_cull.rs"
+path = "tests/skill_garden_cull.rs"
 
 [[test]]
 name = "workflow_graph"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/workflow_graph.rs"
+path = "tests/workflow_graph.rs"
 
 [[test]]
 name = "workflow_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/workflow_parity.rs"
+path = "tests/workflow_parity.rs"
 
 [[test]]
 name = "workflow_step_contract"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/workflow_step_contract.rs"
+path = "tests/workflow_step_contract.rs"
 
 [[test]]
 name = "compose_goldens"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/compose_goldens.rs"
+path = "tests/compose_goldens.rs"
 
 [[test]]
 name = "op_inventory_goldens"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/op_inventory_goldens.rs"
+path = "tests/op_inventory_goldens.rs"
 
 [[test]]
 name = "workflow_quotient"
-path = "../../../../omega_engine/crates_rs/tests/omega_operads/workflow_quotient.rs"
+path = "tests/workflow_quotient.rs"

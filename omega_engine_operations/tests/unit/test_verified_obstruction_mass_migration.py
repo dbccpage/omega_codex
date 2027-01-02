@@ -26,7 +26,7 @@ def test_native_mass_migration_binds_each_changed_native_source_and_contract():
     assert migration["wire_schema"] == "omega.verified-obstruction-mass.v1"
     assert migration["compatibility"] == "BREAKING_REPLACEMENT_OF_UNVERSIONED_UNCHECKED_SCALAR_API"
     assert len(migration["reviewed_bindings"]) == 3
-    bindings = json.loads((ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
+    bindings = json.loads((ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
     for row in migration["reviewed_bindings"]:
         assert row in bindings and row["owner"] == "omega_functional"
         assert sha((ROOT / row["source"]).read_bytes()) == row["source_sha256"]
@@ -70,7 +70,7 @@ def test_file_contracts_name_real_tests_without_claiming_execution():
 
 def test_math_binding_migration_preserves_identity_and_open_lifecycle():
     migration = read()
-    path = "omega_engine_governance/contracts/contract_canonical_definitions/math/phi1_obstruction_mass.contract.yaml"
+    path = "omega_engine/moscow/govt/contracts/contract_canonical_definitions/math/phi1_obstruction_mass.contract.yaml"
     original = subprocess.check_output(["git", "cat-file", "blob", migration["source_commit_before_changes"] + ":" + path], cwd=ROOT)
     before = _document(original, path)
     raw = (ROOT / path).read_bytes()
@@ -79,7 +79,7 @@ def test_math_binding_migration_preserves_identity_and_open_lifecycle():
     assert before["contract_id"] == after["contract_id"]
     assert before["descriptor"] == after["descriptor"]
     assert after["descriptor"]["authority_effect"] == "none"
-    manifest = json.loads((ROOT / "omega_engine_governance/contracts/documentation/omega_contracts.v1.json").read_bytes())
+    manifest = json.loads((ROOT / "omega_engine/moscow/govt/contracts/documentation/omega_contracts.v1.json").read_bytes())
     row = next(r for r in manifest["unreconciled"] if r["projection"] == path)
     assert row["disposition"] == "RECONCILIATION_REQUIRED" and row["sha256"] == sha(raw)
     mass = (ROOT / "omega_engine/crates_rs/omega_functional/src/obstruction_mass.rs").read_text(encoding="utf-8")

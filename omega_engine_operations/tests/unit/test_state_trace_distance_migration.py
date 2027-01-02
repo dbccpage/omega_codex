@@ -10,7 +10,7 @@ from omega_engine_operations.use_cases.verification.omega_contract_projections i
 
 ROOT = Path(__file__).resolve().parents[3]
 MIGRATION = ROOT / "omega_engine_operations/receipts/historical_evidence_20261011/omega_campaign/state_trace_distance_migration_001/migration.json"
-BINDINGS = ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
+BINDINGS = ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
 
 
 def read():
@@ -63,7 +63,7 @@ def test_historical_identity_and_doctrine_change_only_by_declared_spectral_depen
     assert doc["contract_id"] == "urn:omega:math:distinguishability_functional:v1.0.0"
     assert doc["descriptor"]["evidence_ceiling"] == "ShapeOnly"
     assert doc["descriptor"]["authority_effect"] == "none" and doc["descriptor"]["runtime_enforcement"] is False
-    manifest = json.loads((ROOT / "omega_engine_governance/contracts/documentation/omega_contracts.v1.json").read_bytes())
+    manifest = json.loads((ROOT / "omega_engine/moscow/govt/contracts/documentation/omega_contracts.v1.json").read_bytes())
     entries = [e for e in manifest["entries"] if e["projection"] == math["projection"]]
     assert len(entries) == 1 and entries[0]["source"] == math["source"]
     assert entries[0]["review"]["decision"] == "GOVERNANCE_ADDS_DEPENDENCIES"

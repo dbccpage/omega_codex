@@ -483,9 +483,82 @@ fn main() {
                 std::process::exit(1);
             }
         }
+        "ops" => {
+            // Operational engine: demands -> AlephIR/store retrieval ->
+            // Woland gate -> existing executable mathematics ->
+            // independent verification -> digest-bound receipts -> reuse.
+            // No model calls are made by this subcommand.
+            let demands_path = arg_val(&args, "--demands").map(PathBuf::from);
+            let store_dir = arg_val(&args, "--store")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| crate_dir().join("runs").join("ops_engine"));
+            let bridge = arg_val(&args, "--bridge")
+                .map(PathBuf::from)
+                .or_else(|| {
+                    let p = crate_dir().join("ops_bridge.py");
+                    p.exists().then_some(p)
+                });
+            let aleph_ir_bin = arg_val(&args, "--aleph-ir-bin").map(PathBuf::from).or_else(|| {
+                let rel = repo_root().join("src/alephir/target/release/aleph-ir");
+                if rel.exists() {
+                    return Some(rel);
+                }
+                let dbg = repo_root().join("src/alephir/target/debug/aleph-ir");
+                dbg.exists().then_some(dbg)
+            });
+            let max_ops: u64 = arg_val(&args, "--max-ops")
+                .and_then(|v| v.parse().ok())
+                .unwrap_or(10_000);
+            let Some(demands_path) = demands_path else {
+                eprintln!("error: ops requires --demands FILE");
+                std::process::exit(1);
+            };
+            let demands_text = match std::fs::read_to_string(&demands_path) {
+                Ok(t) => t,
+                Err(e) => {
+                    eprintln!("error: read demands {}: {e}", demands_path.display());
+                    std::process::exit(1);
+                }
+            };
+            let cfg = _v0::ops::OpsConfig {
+                store_dir: store_dir.clone(),
+                bridge,
+                aleph_ir_bin,
+                repo_root: repo_root(),
+                max_ops,
+            };
+            let receipts = _v0::ops::run_demands(&cfg, &demands_text);
+            let mut log = String::new();
+            for r in &receipts {
+                println!("{}", r.to_json());
+                log.push_str(&format!(
+                    "- {} [{}] {} — verification: {} | woland: {} ({}) | llm_calls={} tokens={} cost_microusd={} elapsed_ms={}\n",
+                    r.id,
+                    r.kind,
+                    r.disposition.label(),
+                    r.verification,
+                    r.woland_terminal,
+                    r.woland_reason,
+                    r.llm_calls,
+                    r.tokens,
+                    r.cost_microusd,
+                    r.elapsed_ms,
+                ));
+            }
+            let log_path = store_dir.join("ops_log.md");
+            let mut prior = std::fs::read_to_string(&log_path).unwrap_or_default();
+            if !prior.is_empty() && !prior.ends_with('\n') {
+                prior.push('\n');
+            }
+            prior.push_str(&log);
+            if let Err(e) = std::fs::write(&log_path, prior) {
+                eprintln!("error: write ops log: {e}");
+                std::process::exit(1);
+            }
+        }
         _ => {
             println!(
-                "omega-v0 roster | quip-pilot | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]"
+                "omega-v0 roster | quip-pilot | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000] | ops --demands FILE [--store DIR] [--bridge PATH] [--aleph-ir-bin PATH] [--max-ops N]"
             );
         }
     }

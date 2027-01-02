@@ -27,7 +27,7 @@ from omega_engine_operations.tests.e2e.e2e_contracts import (
     verify_structurebench_receipt,
     verify_utf8_bom_clean,
 )
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
 
 
 # ==============================================================================
@@ -87,8 +87,8 @@ class TestFeatureF11DialecticRestructuring:
 
     def test_live_woland_service_executes_in_fixture_mode(self, tmp_path: Path) -> None:
         """Verify the production Woland service directly; missing imports fail collection."""
-        from omega_engine_woland.domain.models import WolandBoutRequestV1
-        from omega_engine_woland.runtime import build_woland_service
+        from omega_engine.moscow.woland.domain.models import WolandBoutRequestV1
+        from omega_engine.moscow.woland.runtime import build_woland_service
 
         service = build_woland_service(repo_root=tmp_path)
         req = WolandBoutRequestV1(
@@ -222,11 +222,11 @@ class TestFeatureF12StructureBenchPersistence:
 # F1.3: the city Generic Purity
 # ==============================================================================
 class TestFeatureF13WolandGenericPurity:
-    """F1.3: Decouple omega_engine_woland.stage generic runtime from hardcoded Woland paths."""
+    """F1.3: Decouple omega_engine.moscow.woland.stage generic runtime from hardcoded Woland paths."""
 
     def test_woland_domain_imports_contain_zero_woland_lore(self) -> None:
-        """omega_engine_woland.stage domain models have zero Woland character lore."""
-        from omega_engine_woland.domain.stage_contracts import WorkPacketV1
+        """omega_engine.moscow.woland.stage domain models have zero Woland character lore."""
+        from omega_engine.moscow.woland.domain.stage_contracts import WorkPacketV1
 
         wp = WorkPacketV1(
             task_key="generic_task",
@@ -244,12 +244,12 @@ class TestFeatureF13WolandGenericPurity:
 
     def test_persistence_refuses_to_overwrite_existing_run_folder(self, tmp_path: Path) -> None:
         """Atomically persisting to an already populated folder returns RUN_FOLDER_EXISTS."""
-        from omega_engine_woland.domain.stage_contracts import (
+        from omega_engine.moscow.woland.domain.stage_contracts import (
             SceneVisitV1,
             SwarmRunReceiptV1,
             SwarmRunStateV1,
         )
-        from omega_engine_woland.use_cases.persistence import persist_bout_run_folder
+        from omega_engine.moscow.woland.use_cases.persistence import persist_bout_run_folder
 
         state = SwarmRunStateV1(
             run_key="task_unique_run",

@@ -40,7 +40,7 @@ def test_ruff_nonzero_without_output_still_fails(monkeypatch: pytest.MonkeyPatch
         ".claude/AGENTS.md",
         "AGENTS.md",
         "GEMINI.md",
-        "omega_engine_operads/skill_operad/yaml/rules_registry.yaml",
+        "omega_engine/moscow/operads/skill_operad/yaml/rules_registry.yaml",
         "omega_engine/moscow/operads/skill_operad/skill_compiler/rule_scope.py",
     ],
 )
@@ -52,7 +52,7 @@ def test_rule_files_trigger_the_gate(path: str) -> None:
     "path",
     [
         ".agents/skills/woland/SKILL.md",
-        "omega_engine_operads/skill_operad/yaml/other.yaml",
+        "omega_engine/moscow/operads/skill_operad/yaml/other.yaml",
         "docs/AGENTS.md.bak",
         "README.md",
     ],
@@ -82,11 +82,11 @@ def test_rule_gate_fails_on_a_root_without_the_register(tmp_path: Path) -> None:
 @pytest.mark.parametrize(
     ("path", "fires"),
     [
-        ("omega_engine_operads/skill_operad/yaml/op_inventory.yaml", True),
-        ("omega_engine_operads/skill_operad/json/operad_signature.json", True),
+        ("omega_engine/moscow/operads/skill_operad/yaml/op_inventory.yaml", True),
+        ("omega_engine/moscow/operads/skill_operad/json/operad_signature.json", True),
         ("omega_engine/moscow/operads/skill_operad/skill_compiler/op_inventory.py", True),
         ("omega_engine/moscow/operads/skill_operad/domain/planar.py", True),
-        ("omega_engine_operads/skill_operad/yaml/rules_registry.yaml", False),
+        ("omega_engine/moscow/operads/skill_operad/yaml/rules_registry.yaml", False),
         ("README.md", False),
     ],
 )
@@ -96,14 +96,14 @@ def test_op_inventory_trigger(path: str, fires: bool) -> None:
 
 def test_op_inventory_passes_on_the_tree() -> None:
     result = pr_fast_gate.check_op_inventory(
-        REPO_ROOT, ["omega_engine_operads/skill_operad/yaml/op_inventory.yaml"]
+        REPO_ROOT, ["omega_engine/moscow/operads/skill_operad/yaml/op_inventory.yaml"]
     )
     assert result.status == "PASS", result.details
 
 
 def test_op_inventory_fails_on_a_root_without_the_inventory(tmp_path: Path) -> None:
     result = pr_fast_gate.check_op_inventory(
-        tmp_path, ["omega_engine_operads/skill_operad/yaml/op_inventory.yaml"]
+        tmp_path, ["omega_engine/moscow/operads/skill_operad/yaml/op_inventory.yaml"]
     )
     assert result.status == "FAIL"
     assert any("OI1_SCHEMA" in line for line in result.details), result.details
@@ -114,8 +114,8 @@ def test_op_inventory_fails_on_a_root_without_the_inventory(tmp_path: Path) -> N
     [
         (".agents/skills/woland/SKILL.md", True),
         (".claude/skills/research/SKILL.md", True),
-        ("omega_engine_operads/skill_operad/json/capability_catalog.v1.json", True),
-        ("omega_engine_operads/skill_operad/json/operad_signature.json", True),
+        ("omega_engine/moscow/operads/skill_operad/json/capability_catalog.v1.json", True),
+        ("omega_engine/moscow/operads/skill_operad/json/operad_signature.json", True),
         ("omega_engine/moscow/operads/skill_operad/skill_compiler/skill_listing.py", True),
         ("omega_engine/moscow/operads/infrastructure/capability_catalog_compiler.py", True),
         (".agents/skills/woland/scripts/run.py", False),
@@ -217,10 +217,10 @@ def test_prompt_civilization_native_consumers_request_host(monkeypatch, tmp_path
 
 
 def test_provider_tests_have_one_integration_owner(monkeypatch, tmp_path):
-    provider = "omega_engine_woland/tests/providers/test_budget.py"
+    provider = "omega_engine/moscow/woland/tests/providers/test_budget.py"
     consumer = pr_fast_gate.PROVIDER_CONSUMER_TESTS[0]
-    other = "omega_engine_woland/tests/test_another_host_consumer.py"
-    plan = _plan(monkeypatch, tmp_path, ["omega_engine_woland/domain/providers/budget.py"], [provider, consumer, other])
+    other = "omega_engine/moscow/woland/tests/test_another_host_consumer.py"
+    plan = _plan(monkeypatch, tmp_path, ["omega_engine/moscow/woland/domain/providers/budget.py"], [provider, consumer, other])
     assert plan["providers"] and plan["build_host"] and plan["integration"]
     assert plan["delegated_tests"] == [provider, consumer]
     assert plan["integration_tests"] == [other]

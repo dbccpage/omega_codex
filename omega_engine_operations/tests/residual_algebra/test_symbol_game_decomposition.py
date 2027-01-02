@@ -5,19 +5,19 @@ from fractions import Fraction
 from pathlib import Path
 import numpy as np
 
-from omega_engine_pfp.domain.ast_cochain.ast_source_parser import PythonSourceParser
-from omega_engine_pfp.domain.ast_cochain.ast_dependency_complex import DependencyComplexBuilder
-from omega_engine_pfp.infrastructure.adapters.rust_pfp_math import RustPfpMathAdapter
+from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_source_parser import PythonSourceParser
+from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_dependency_complex import DependencyComplexBuilder
+from omega_engine.moscow.symbol_game.infrastructure.adapters.rust_pfp_math import RustPfpMathAdapter
 from omega_engine_epistemic_immune_system.domain.pharmacy_seeder import PharmacySeeder
 from omega_engine_epistemic_immune_system.infrastructure.pharmacy_writer import (
     filesystem_byte_writer,
     filesystem_catalog_bytes,
 )
 from omega_engine_epistemic_immune_system.domain.pharmacy_templates import ANTIBODY_TEMPLATES as CANONICAL_ANTIBODY_TEMPLATES
-from omega_engine_pfp.domain.bridge.sbe import TextStateProjector
-from omega_engine_pfp.domain.bridge.trace_policy import PromptPerceptionClassifier, TraceVerdictPolicy
-from omega_engine_pfp.domain.bridge.symbol_game_packets import SymbolGamePacketCompiler
-from omega_engine_pfp.domain.models import ObstructionScore
+from omega_engine.moscow.symbol_game.domain.bridge.sbe import TextStateProjector
+from omega_engine.moscow.symbol_game.domain.bridge.trace_policy import PromptPerceptionClassifier, TraceVerdictPolicy
+from omega_engine.moscow.symbol_game.domain.bridge.symbol_game_packets import SymbolGamePacketCompiler
+from omega_engine.moscow.symbol_game.domain.models import ObstructionScore
 
 
 def test_ast_parser_and_dependency_defects():

@@ -27,7 +27,7 @@ def test_contract_packet_and_woland_topology_summaries_are_decisive(tmp_path):
         report / "baseline" / "contract_obligations.jsonl",
         [
             {
-                "path": "omega_engine_governance/contracts/a.yaml",
+                "path": "omega_engine/moscow/govt/contracts/a.yaml",
                 "status": "ENFORCEMENT_REVIEW_REQUIRED",
             },
             {
@@ -42,25 +42,25 @@ def test_contract_packet_and_woland_topology_summaries_are_decisive(tmp_path):
             {"record_type": "header", "source_commit": "fixture"},
             {
                 "record_type": "file",
-                "path": "omega_engine_woland/runtime.py",
+                "path": "omega_engine/moscow/woland/runtime.py",
                 "blob_oid": "1" * 40,
                 "sha256": "a" * 64,
             },
             {
                 "record_type": "file",
-                "path": "omega_engine_woland/facade.py",
+                "path": "omega_engine/moscow/woland/facade.py",
                 "blob_oid": "2" * 40,
                 "sha256": "b" * 64,
             },
             {
                 "record_type": "file",
-                "path": "omega_engine_woland/profile/topology.py",
+                "path": "omega_engine/moscow/woland/profile/topology.py",
                 "blob_oid": "3" * 40,
                 "sha256": "c" * 64,
             },
             {
                 "record_type": "file",
-                "path": "omega_engine_woland/profile/profile_loader.py",
+                "path": "omega_engine/moscow/woland/profile/profile_loader.py",
                 "blob_oid": "4" * 40,
                 "sha256": "d" * 64,
             },
