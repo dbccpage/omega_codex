@@ -5,8 +5,8 @@
  "gate_status": "LEGACY_UNATTESTED",
  "is_deductive": true,
  "kind": "derives",
- "note": "On edge {1,2} of the path, the signed Y(x)X expansion coefficient is +sin(2Jt); the nonnegative optimal coefficient is its absolute value |sin(2Jt)|, the value supplied by DER-45002.",
- "note_sha256": "1d2d1f245c18d02797af49687533353db13ea99354d0c7a75ac8642a8b64f22f",
+ "note": "On edge {1,2} of the path, the signed Y(x)X expansion coefficient is +sin(2Jt); the nonnegative optimal coefficient is its absolute value |sin(2Jt)|, the value supplied by DER-45002. This edge records a documented derivation dependency; it does not by itself establish standalone logical implication.",
+ "note_sha256": "bc33a11c94920c18496660b0619a15907fc527e4ee13605185b3947daa661b11",
  "schema_version": "2.0.0",
  "terms_applied": [],
  "to_id": "DER-45004"

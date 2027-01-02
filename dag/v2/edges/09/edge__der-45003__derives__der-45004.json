@@ -5,8 +5,8 @@
  "gate_status": "LEGACY_UNATTESTED",
  "is_deductive": true,
  "kind": "derives",
- "note": "Section 6.1.1 extends the saturation equality of DER-45003 to the two-edge path: the resulting integral again equals the error on the same window.",
- "note_sha256": "fada8605cc30036b0030a944b5c5215b23561edadeca63fe4933b91a78c50a5a",
+ "note": "Section 6.1.1 extends the saturation equality of DER-45003 to the two-edge path: the resulting integral again equals the error on the same window. This edge records a documented derivation dependency; it does not by itself establish standalone logical implication.",
+ "note_sha256": "533e991ad3078d24072c6af07157ca544e726b844d34b87d465d4af493902d82",
  "schema_version": "2.0.0",
  "terms_applied": [],
  "to_id": "DER-45004"

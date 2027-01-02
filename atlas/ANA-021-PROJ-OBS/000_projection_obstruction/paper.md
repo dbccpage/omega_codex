@@ -2373,7 +2373,7 @@ $$
 q_{12}(\tau_{t}(Z\otimes I))=\lvert\sin(2Jt)\rvert.
 $$
 <!-- claim: Q-SAT sha256=85369be2afc1b366568f18a7414a5b666f8ebe540fac26bd3f91829d3ae999c0 -->
-<!-- bind: Q-SAT DER-45003 sha256=26f1be914667832800516b76356b139f6a0753f9c25235a9c8cbd05b6e2362f6 rev=2 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py -->
+<!-- bind: Q-SAT DER-45003 sha256=6f5e64fea61f0ad00f934c1eb29700f375f0468269f6d3bd1b2e263680012cc3 rev=3 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py -->
 The exact expectation is $\langle Z\otimes I\rangle=\cos(2Jt)$, while the product trajectory predicts $1$. For $0\le 2\lvert J\rvert t\le\pi/2$,
 $$
 1-\cos(2Jt)=\int_0^t 2\lvert J\rvert\,\lvert\sin(2J\tau)\rvert\,d\tau.
