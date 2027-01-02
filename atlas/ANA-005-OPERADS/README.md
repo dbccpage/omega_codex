@@ -17,21 +17,22 @@ firewall from the government contracts is adopted as this package's naming law.
 
 | File | What it is |
 |---|---|
-| `paper.md` | The paper: definition landscape with conflicts presented, the §3 convention ruling, per-source contributions, gaps as obligations |
-| `paper_claim_ledger.md` | Every paper claim (`ANA054-C01`…`ANA054-C36`) mapped to evidence with its evidence class and a does-not-establish line |
-| `paper_change_log.md` | Change log, ANA-057 model |
-| `CROSSWALK.md` | Per-source disposition of every file/file-group: absorbed / already-owned / cited-in-paper-only / held |
+| `paper.md` | Consolidated foundational paper (v0.2.0): 3-role calculus, 6 concepts + `Anti-Rule` dissolution, EIS/Operad/Woland/AlephIR integration, 10 real acceptance examples, Rust/Python V0 correspondence |
+| `paper_claim_ledger.md` | Preserved historical claims `ANA054-C01`…`ANA054-C36` plus `ANA005-C37`…`ANA005-C49` mapped to witnesses and evidence limits |
+| `paper_lean_reference_map.yaml` | Machine-readable mapping from `ANA005-*` claims to `Ana054Operads` and `OmegaEngine.Moscow.Operads` Lean modules |
+| `paper_rust_reference_map.yaml` | Machine-readable mapping from audited source pins `A`–`I` and live Rust/Python owners to V0 concepts |
+| `paper_change_log.md` | Change log through v0.2.0 |
+| `lean/` | Lean 4 kernel glue & foundations (`Crosswalk.lean`, `PlanarGraftSystem.lean`, `SymmetricOperadSpec.lean`, `Foundations.lean`, `AxiomAudit.lean`) verified via `lake build Ana054Operads` |
+| `CROSSWALK.md` | Per-source disposition of audited source trees |
 | `crosswalk_appendix_tree1.md` | Per-file disposition for all 4,066 Tree 1 files (bytes + full blob SHA at base) |
 | `crosswalk_appendix_trees23_code.md` | Per-file disposition for Trees 2–3 (198 files) and `code/rust/omega_engine/` (7 files) |
-| `DELETION_LEDGER.md` | Deletion ledger for Trees 1–3 + `code/rust/omega_engine/`: **0 entries this pass**; held sections with reasons and counts; custody scan recorded |
+| `DELETION_LEDGER.md` | Deletion ledger for Trees 1–3 + `code/rust/omega_engine/`: **0 entries this pass**; held sections with reasons and counts |
 | `code/` | Integrated `omega_moscow_operads` Rust crate (`Cargo.toml`, `src/{lib,parity,woland_swarm_operad}.rs`, `tests/{parity_vectors,woland_swarm_operad}.rs`) moved from `code/rust/omega_engine/moscow/operads/` (2026-12-28); `subcolours` re-exported from `rust/` (`ana054_operads`) |
 | `rust/` | Staged `ana054_operads` crate (`Cargo.toml`, `NOTICE.md`, `src/`, `tests/canon.rs`, `data/operad_canon.json`) |
 
-## Status (v0.1.0)
+## Status (v0.2.0)
 
-- Base commit for all censuses: `9b3d51bf65e3898bcbc21edf6162d2fdccd7a4d6`.
-- Tree 4 (`src/math/operad_theory`) survives untouched and is out of deletion scope.
-- **PENDING:** the D1 Rust and D2 Lean workers' crosswalks were not received at
-  finalization; the sections depending on them are marked PENDING in the paper,
-  crosswalk, and ledger, and no staged code coverage is claimed for them.
+- Base commit for historical consolidation: `origin/main` (`254c11bdd0`); pins `A`–`I` verified zero byte divergence against `origin/main`.
+- Lean formalization `Ana054Operads` (`Crosswalk`, `PlanarGraftSystem`, `SymmetricOperadSpec`, `Foundations`, `AxiomAudit`) builds cleanly under `leanprover/lean4:v4.35.0` (`lake build Ana054Operads`, 14 jobs, axiom footprint `⊆ {propext, Quot.sound}`).
+- Local inspection closes prior HTTP-429 retrieval gaps on `omega_engine/crates_rs/pfp_operads`, `omega_operad_canon`, `omega_operad_theory`, `omega_epistemic_immune_system`, `omega_operads`, and `omega_symbol_game_runtime`.
 - Nothing in this package mints, promotes, or certifies authority.

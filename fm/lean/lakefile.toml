@@ -1273,3 +1273,8 @@ roots = ["PhaseKernels.QiMatrixCayley"]
 name = "SpineNumberReplays"
 srcDir = "Math/NumberTheory"
 roots = ["ThreeIsNotARationalNorm"]
+
+[[lean_lib]]
+name = "Ana054Operads"
+srcDir = "../../atlas/ANA-005-OPERADS/lean"
+roots = ["Crosswalk", "PlanarGraftSystem", "SymmetricOperadSpec", "Foundations", "AxiomAudit"]

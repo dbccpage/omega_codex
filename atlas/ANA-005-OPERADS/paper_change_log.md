@@ -15,3 +15,11 @@
 
 - Integrated the remaining 5 files from `code/rust/omega_engine/moscow/operads/` (`src/lib.rs`, `src/parity.rs`, `src/woland_swarm_operad.rs`, `tests/parity_vectors.rs`, `tests/woland_swarm_operad.rs`) into `atlas/ANA-005-OPERADS/code/` with `code/Cargo.toml` (`omega_moscow_operads`, `PolyForm-Noncommercial-1.0.0`), re-exporting `subcolours` from `atlas/ANA-005-OPERADS/rust/` (`ana054_operads`).
 - Updated `CROSSWALK.md`, `crosswalk_appendix_trees23_code.md`, `DELETION_LEDGER.md`, and `README.md`, and deleted `code/rust/omega_engine/`.
+
+## v0.2.0 — foundational reconciliation, Lean formalization, and V0 correspondence
+
+- Reconciled `Skill`, `Rule`, `Pattern`, `Anti-Skill`, `Anti-Rule`, `Anti-Pattern`, `Antibody`, and `Operad` under three positive mathematical roles (`Transformation`, `Constraint`, `Recognition`) plus a witnessed-failure / EIS calculus (`paper.md` §§1–12).
+- Resolved `Anti-Rule` explicitly: no eighth irreducible primitive is required (`rule_violation_vs_refutation_distinct`, separating `RuleViolation` and `ClaimRefutation` while routing prohibitions and defeaters into `ScopedRule`).
+- Added `atlas/ANA-005-OPERADS/lean/Foundations.lean`, wired `Ana054Operads` in `fm/lean/lakefile.toml`, updated `AxiomAudit.lean` (`24` new `#print axioms` checks, all `⊆ {propext, Quot.sound}`), and verified with `lake build Ana054Operads` (14 jobs, exit 0, zero `sorry`).
+- Audited all 9 pinned source trees (`A`–`I`) against `origin/main` (`254c11bdd0`), closing the prior Tree 2–3 retrieval gap (`pfp_operads`, `omega_operad_canon`) and populating `paper_lean_reference_map.yaml`, `paper_rust_reference_map.yaml`, and `paper_claim_ledger.md` (`ANA005-C37`…`ANA005-C49`, preserving `ANA054-C01`…`ANA054-C36`).
+- Added the 10 real-artifact acceptance examples and the Rust/Python V0 implementation correspondence table with prioritized backlog (`paper.md` §§10–12).
