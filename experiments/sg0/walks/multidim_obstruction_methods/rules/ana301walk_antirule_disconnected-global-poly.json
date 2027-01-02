@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "ANTIRULE-DISCONNECTED-GLOBAL-POLY",
+  "kind": "antirule",
+  "dual": "ana301walk_rule_connected-domain-for-global-poly.json",
+  "scope": "Negative-constraint dual (AuthorityEffect: None): flags any local-to-global polynomiality claim over an open set U lacking a connectedness hypothesis. Returns a typed Witness (pairs with AB-CONN).",
+  "evidence": "Witness: U=B_1(0) union B_1(10e_1) in R^2 with V=0 on B_1(0) and V=x_1^2-x_2^2 on B_1(10e_1) gives globally polynomial Q=Delta V=0 and R[V]=0.",
+  "open_obligations": "Add connectedness guard to any future theorem-statement linter."
+}

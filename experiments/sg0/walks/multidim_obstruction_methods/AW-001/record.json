@@ -1,0 +1,55 @@
+{
+  "authority_effect": "None",
+  "round": "AW-001",
+  "step": 1,
+  "status": "answered",
+  "basin": "obstruction_exhaustion",
+  "prompt_file": "AW-001/prompt.yaml",
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "response_file": "AW-001/response.md",
+  "response_sha256": "538622f43c09e9e6de5a94db02a06f3459637a34880269ca4a4465a671af431f",
+  "witnesses_file": "AW-001/witnesses.py",
+  "witnesses_sha256": "9504f8001822b39e437122254d445775b5d9a475f8e3c3bac833a688d4a509c2",
+  "antibodies": [
+    "ana301walk_antibody_a1-kernel-dimension-trap.json",
+    "ana301walk_antibody_a2-false-positivity-transfer.json",
+    "ana301walk_antibody_a3-fixed-endpoint-neglect.json",
+    "ana301walk_antibody_a4-symmetry-ray-blindness.json",
+    "ana301walk_antibody_a5-poly-to-entire-leakage.json",
+    "ana301walk_antibody_a8-domain-dependent-closure.json",
+    "ana301walk_antibody_a9-finite-instance-not-proof.json",
+    "ana301walk_antibody_ab-conn-local-global-poly.json",
+    "ana301walk_antibody_ab-diff-spatial-temporal.json",
+    "ana301walk_antibody_ab-exh-nec-exhaustion-failure.json",
+    "ana301walk_antibody_ab-finset-cardinality-unisolvence.json",
+    "ana301walk_antibody_ab-goursat-top-multiply-connected.json",
+    "ana301walk_antibody_ab-pol-false-polarization.json",
+    "ana301walk_antibody_ab-sig-recurrence-positivity.json"
+  ],
+  "operads": [
+    "ana301walk_operad_op-exh-unipotent-cone-exhaustion.json",
+    "ana301walk_operad_op-int-divergence-euler-positivity.json",
+    "ana301walk_operad_op-pol-holomorphic-polarization.json",
+    "ana301walk_operad_op1-elliptic-isotropy-mode-cascade.json",
+    "ana301walk_operad_op2-ball-integration-positivity.json",
+    "ana301walk_operad_op3-two-route-coefficient-discipline.json",
+    "ana301walk_operad_op4-differential-exhaustion.json",
+    "ana301walk_operad_op5-finite-parameter-descent.json",
+    "ana301walk_operad_op6-signature-capacity.json",
+    "ana301walk_operad_op7-closure-and-extraction-depth.json"
+  ],
+  "verification": {
+    "status": "checked",
+    "sympy_exact_checks": true,
+    "repaired_E_2_1": "-1/8",
+    "repaired_fischer_norm": "||D^r f||^2 = r! <f,f>_F",
+    "repaired_quartic_crossterm": "lambda^2 = -c/(4b); R_{-5/2,1,1/8}[P4] cross-term = -288 Re(conj(alpha)*beta*z^2)",
+    "lean_compiled": false,
+    "unverified_items": [
+      "Homogeneous rigidity at k=2,3,4 (degrees 5,6,7) for (-5/2,1,1/8) in d=2",
+      "O_6 derivation and evaluation on Families 1 and 2 (CAW-22B)",
+      "d>=3 local classification (CAW-22C)"
+    ]
+  },
+  "statement": "Consolidated analysis of ANA-301 remaining obligations: parametric differential exhaustion R_{a,b,c}, sharp Fischer-norm bound E(d,k;a,b,c), Abstract Cone-Exhaustion Theorem (OP-EXH), nu/tau depth separation, holomorphic polarization radical bound, and 2D local/global classification into Family 1 (mu=-5) and Family 2 (|mu+4|^2=5/3)."
+}

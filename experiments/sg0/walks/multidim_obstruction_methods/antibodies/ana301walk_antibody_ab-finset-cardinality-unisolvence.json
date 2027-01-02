@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "AB-FINSET",
+  "scope": "Reject inferring identical vanishing of degree-bounded polynomial obstructions from vanishing on a large finite or even infinite point set S without algebraic unisolvence for degree max(N-4,2N-6).",
+  "evidence": "Biharmonic quartic V_circ=(x^4-y^4)-(35/4)(x^2-y^2) satisfies R[V_circ]=20160(x^2+y^2-1), vanishing identically on the unit circle S^1 and hence on arbitrarily large finite subsets of S^1.",
+  "open_obligations": "Require explicit unisolvence (e.g., (2N-5)^d Cartesian grid) whenever replacing open-set vanishing by finite sampling."
+}

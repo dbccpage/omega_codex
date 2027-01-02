@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "A1-KERNEL-DIMENSION-TRAP",
+  "scope": "Reject transferring d=1 finite-dimensionality of ker(d^4/dx^4) to d>=2, where ker(Delta^2) is infinite-dimensional.",
+  "evidence": "In d=1, O_2=0 forces V^{(4)}=0 leaving a polynomial of degree <=3; in d>=2, Delta^2V=0 admits infinitely many nonpolynomial biharmonic functions, including local solutions on punctured domains.",
+  "open_obligations": "Use infinite-dimensional analysis, elliptic regularity, or finite-jet signature bounds (OP-POL/OP-5/OP-6) rather than polynomial reduction when d>=2."
+}

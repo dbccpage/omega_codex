@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "DifferentialExhaustion",
+  "scope": "Iterate Delta on biharmonic contraction combinations (T_r, U_r, W_r) via Delta T_r=2T_{r+1}+W_r, Delta U_r=2U_{r+1}+2T_r, Delta W_r=2W_{r+1} until mixed T-terms vanish by degree of Delta V.",
+  "evidence": "Mechanized for fixed (24,6,17) in MultidimRigidity.lean under formal coefficient hypotheses (CAW-20/21/23) and extended parametrically to R_{a,b,c} with sharp Fischer bound E(d,k;a,b,c) in the consolidated response.",
+  "open_obligations": "Generalize Lean 4 formalization to symbolic (a,b,c) in ParametricExhaustion.lean; bridge from open-set analytic vanishing to formal coefficientwise vanishing remains outside Lean 4 core."
+}

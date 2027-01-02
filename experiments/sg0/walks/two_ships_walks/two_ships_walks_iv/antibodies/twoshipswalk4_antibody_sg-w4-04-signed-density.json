@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "8e6c8b720c0683bc7d786cf003c627746ef265c8d7397d53af97d36480d6086d",
+  "prompt_file": "twoshipswalk4_prompt_tr-007.yaml",
+  "fk_basis": "extracted from TR-007 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-007",
+  "source": "atlas/ANA-200-SR-GR/code/python/frame_transport_check.py",
+  "name": "SG-W4-04-AB-SIGNED-DENSITY",
+  "scope": "Reject replacing |det Lambda|^{-1/2} with signed (det Lambda)^{-1/2} in the real half-density factor without justification.",
+  "evidence": "Mutation 1 fails on reflection Lambda_minus=diag(-1,1) (det=-1: |det|^{-1/2}=1 vs signed (-1)^{-1/2}=-i, squared test 1 vs -1) while det>0 control Lambda_plus=diag(4,1) yields 1/2 in both.",
+  "open_obligations": "Promotion/dedup against ANA-000 FAB register."
+}

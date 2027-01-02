@@ -1,0 +1,48 @@
+// L070: Computational Complexity
+// Domain: Computer Science — Complexity classes, time/space bounds, circuit complexity
+// Dependency: L051 (Formal Languages), L033 (Logic)
+//
+// Mapping:
+//   category ComplexityClasses   -> P, NP, PSPACE, EXPTIME, BQP hierarchy
+//   operator time_complexity     -> T(n): input size -> step count upper bound
+//   morphism reduction           -> A ≤_p B: polynomial-time many-one reduction
+//   operator circuit_complexity  -> size/depth of Boolean circuit families
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Complexity Classes
+// ////////////////////////////////////////////////////////////////////////////
+category ComplexityClasses where
+  object P
+  object NP
+  object PSPACE
+  object EXPTIME
+  proof containment : forall classes, P_subset_NP_subset_PSPACE_subset_EXPTIME
+  proof cook_levin : forall SAT, SAT_is_NP_complete
+  proof space_hierarchy : forall f g, f_o_g_implies_SPACE_f_strict_subset_SPACE_g
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Time Complexity — Resource Bounds
+// ////////////////////////////////////////////////////////////////////////////
+operator time_complexity : Real -> Real where
+  time_complexity(M, n) = T_n
+  proof time_hierarchy : forall f g, f_o_g_implies_DTIME_f_strict_subset_DTIME_g
+  proof speedup : forall M epsilon, exists M_prime, T_prime_leq_epsilon_T
+  proof padding : forall L in_EXPTIME, L_padded_in_P
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Reduction — Problem Equivalence
+// ////////////////////////////////////////////////////////////////////////////
+morphism reduction : ComplexityClasses -> ComplexityClasses where
+  reduction(A, B) = polynomial_reduction
+  proof transitivity : forall A B C, A_leq_p_B_and_B_leq_p_C_implies_A_leq_p_C
+  proof completeness : forall L NP_hard L_in_NP, L_is_NP_complete
+  proof self_reducibility : forall SAT, search_reduces_to_decision
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Circuit Complexity
+// ////////////////////////////////////////////////////////////////////////////
+operator circuit_complexity : Real -> Real where
+  circuit_complexity(f, n) = size_C_n
+  proof nc1 : forall f in_NC1, computable_by_log_depth_poly_size_circuits
+  proof shannon : forall most_functions_n_bits, require_circuits_size_2_pow_n_over_n
+  proof p_poly : forall L in_P, uniform_polynomial_size_circuit_family_exists

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "AB-SIG",
+  "scope": "Reject inferring rigidity from an algebraic or differential exhaustion recurrence L^k(R)=beta_k U_{k+3}+gamma_k W_{k+1}=0 with beta_k,gamma_k>0 when the ambient contraction form is indefinite (non-pointed cone), curved, or noncommuting.",
+  "evidence": "Lorentzian R^{1,1} with eta=diag(-1,1) and V=(t+x)^4 satisfies Box V=0 and U_r=0 identically for all r>=1 while D^4V=24!=0; curved S^2 shows Bochner gap +2W_1 and Heisenberg sub-Laplacian shows gap (16/3)x^4 breaking the recurrence itself.",
+  "open_obligations": "Verify pointedness of the target cone independently whenever instantiating OP-EXH in new signatures, manifolds, or noncommuting frames."
+}

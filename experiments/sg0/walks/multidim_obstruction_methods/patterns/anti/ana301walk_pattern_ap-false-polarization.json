@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "AP-FALSE-POLARIZATION",
+  "kind": "pattern_anti",
+  "dual": "ana301walk_pattern_hp-holomorphic-polarization.json",
+  "scope": "Anti-pattern morphism (Code/Claim -> Witness): detects cross-point isotropy u(w)^H M u(z)=0 inferred from diagonal vanishing u(z)^H M u(z)=0 without complex holomorphicity on a connected open U in C and fixed M.",
+  "evidence": "Counterexamples: real polynomial curve M=diag(1,1,-1), u(t)=(1-t^2,2t,1+t^2) (cross term -2(s-t)^2); real-analytic u(x+iy)=(cos x, sin x, 1) on C; disconnected U; variable M(z).",
+  "open_obligations": "Keep paired with AB-POL/A6 and formalize counterexample in PolarizationAndGoursat.lean (AW-002)."
+}

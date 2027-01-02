@@ -1,0 +1,46 @@
+// L027: Lie Theory
+// Domain: Algebra / Geometry — Lie groups, exponential map, structure constants
+// Dependency: L026 (Representation Theory), L022 (Differential Geometry)
+//
+// Mapping:
+//   manifold LieGroup          -> smooth group (differentiable manifold + group operations)
+//   operator exponential_map   -> exp: g → G, Lie algebra to Lie group
+//   morphism lie_bracket       -> [X, Y] from the algebra g
+//   category LieGroupClassification -> compact, semisimple, solvable
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Lie Group — Smooth Group
+// ////////////////////////////////////////////////////////////////////////////
+manifold LieGroup : Dim(100) where
+  section identity_element : LieGroup
+  section tangent_at_identity : LieGroup
+  proof smooth_multiplication : forall G, mu_G_times_G_to_G_is_smooth
+  proof smooth_inversion : forall G, inv_G_to_G_is_smooth
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Exponential Map — Algebra to Group
+// ////////////////////////////////////////////////////////////////////////////
+operator exponential_map : LieGroup -> LieGroup where
+  exponential_map(X) = exp_X
+  proof local_diffeomorphism : forall g, exp_is_diffeomorphism_near_0
+  proof one_parameter_subgroup : forall X, t_to_exp_tX_is_group_homomorphism_R_to_G
+  proof baker_campbell_hausdorff : forall X Y, exp_X_exp_Y_eq_exp_X_plus_Y_plus_half_bracket_XY_plus_dots
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Lie Bracket — Algebra Structure
+// ////////////////////////////////////////////////////////////////////////////
+morphism lie_bracket : LieGroup -> LieGroup where
+  lie_bracket(X, Y) = bracket_X_Y
+  proof antisymmetry : forall X Y, bracket_X_Y_eq_neg_bracket_Y_X
+  proof jacobi : forall X Y Z, bracket_X_bracket_YZ_plus_cyclic_eq_0
+  proof structure_constants : forall basis_e_i, bracket_e_i_e_j_eq_c_ijk_e_k
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Lie Group Classification
+// ////////////////////////////////////////////////////////////////////////////
+category LieGroupClassification where
+  object CompactLieGroup
+  object SemisimpleLieGroup
+  object SolvableLieGroup
+  proof cartan_decomposition : forall semisimple_G, g_eq_k_oplus_p
+  proof maximal_torus : forall compact_G, exists_maximal_abelian_subgroup

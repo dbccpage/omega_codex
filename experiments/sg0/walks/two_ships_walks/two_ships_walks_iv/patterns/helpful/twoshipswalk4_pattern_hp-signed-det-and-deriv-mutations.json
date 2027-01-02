@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "d7b6a34289bcfdf12086b853c3911f2b33c69f81227ae2952c648425dce7c47b",
+  "prompt_file": "twoshipswalk4_prompt_tr-008.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-008",
+  "source": "atlas/ANA-200-SR-GR/code/python/frame_transport_check.py",
+  "name": "HP-SIGNED-DET-AND-DERIV-MUTATIONS",
+  "kind": "pattern_helpful",
+  "dual": "twoshipswalk4_pattern_ap-weak-mutation-or-signed-det.json",
+  "scope": "Helpful pattern morphism: pair every positive control (det>0, constant Lambda) with targeted mutation tests on det<0 and nonconstant off-diagonal Lambda(q).",
+  "evidence": "Verified in frame_transport_check.py: both Mutation 1 (reflection) and Mutation 2 (dropped frame-derivative) fail explicitly while positive controls pass.",
+  "open_obligations": "Preserve as standard pattern for differential-frame test suites."
+}

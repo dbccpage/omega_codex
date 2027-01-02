@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "158b03b1943da5130a8d87810201710322745d09d7b237c250eb3e35fa4ceaed",
+  "prompt_file": "twoshipswalk4_prompt_tr-005.yaml",
+  "fk_basis": "extracted from TR-005 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-005",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-02-AB-FRAME-AS-JACOBIAN",
+  "scope": "Reject assuming every smooth invertible matrix field Lambda(q) is a coordinate Jacobian.",
+  "evidence": "Diagonal field Lambda=diag(1, 1+xy) has mixed-partial mismatch partial_x(Lambda_2^2) - partial_y(Lambda_2^1) = y != 0 wherever y != 0; verified in TR-005 and frame_transport_check.py.",
+  "open_obligations": "Promotion/dedup against ANA-000 FAB register."
+}

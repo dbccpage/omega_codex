@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "DivergenceEulerIntegralPositivity",
+  "scope": "Homogeneous top-degree polynomial P_N of degree N>=3 on R^d smooth across the unit ball B_1, solving Delta^2 P_N=0 and an indefinite homogeneous obstruction R[P_N]=0.",
+  "evidence": "Formalizes Walk 001 OP-2: divergence theorem and Euler homogeneity convert <D^2P_N,D^2Q_N> into ((N-3)(N-2)(2N+d-4)/2) int_{B_1} Q_N^2 dx >= 0, yielding single-step tau=1 positivity certificate int_{B_1} ||D^3P_N||^2 dx <= 0. Checked in SymPy for d=2,3 at N=4.",
+  "open_obligations": "Requires global polynomiality and absence of interior singularities (fails on V_G1); not formalized in Lean 4 core."
+}

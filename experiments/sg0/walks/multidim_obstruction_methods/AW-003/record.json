@@ -1,0 +1,20 @@
+{
+  "authority_effect": "None",
+  "round": "AW-003",
+  "step": 3,
+  "status": "not_run",
+  "basin": "next_breakthrough",
+  "prompt_file": "AW-003/prompt.yaml",
+  "prompt_sha256": "e077b467c230bd945aa3f56bd0dce5c409ab7bac3b88785bcadfc45197038ef0",
+  "response_file": null,
+  "response_sha256": null,
+  "targets": [
+    "CAW-22B: independent O_6 derivation and exact evaluation on Families 1 and 2",
+    "CAW-22C: d=3 non-cylindrical local search/prolongation",
+    "Negative-dip pocket k=2,3,4 at (-5/2,1,1/8) in d=2 and Zeno-obstruction detector for OP-EXH"
+  ],
+  "verification": {
+    "status": "not_run"
+  },
+  "statement": "Self-contained prompt targeting the next breakthrough of ANA-301 and Research Walk 001."
+}

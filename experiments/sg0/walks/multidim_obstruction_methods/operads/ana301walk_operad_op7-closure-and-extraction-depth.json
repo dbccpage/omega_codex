@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "ClosureAndExtractionDepth",
+  "scope": "Track obstruction hierarchies using two distinct invariants: minimal closure depth nu(d,U,V;O) (observations needed to characterize Q) and parameterized extraction depth tau(V;O_{<=n},T,C_{dec}) (transformation steps needed to extract a decisive certificate).",
+  "evidence": "Walk 001 records nu(1,U,harmonic)=1, nu(d>=2,U,harmonic)=2, nu(d,R^d,poly)=2, nu(2,R^2,C^4)=2, nu(2,U subsetneq R^2,C^4)=3 reported; Task F constructs all five nu/tau separation regimes and demonstrates language-dependence of tau.",
+  "open_obligations": "Formalize DepthSeparation.lean in Lean 4 core and bind (nu, tau) bookkeeping into Aleph IR / Woland obstruction-removal loops."
+}

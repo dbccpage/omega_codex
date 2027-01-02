@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "A2-FALSE-POSITIVITY-TRANSFER",
+  "scope": "Reject assuming O_4 stays nonnegative on ker(Delta^2) in d>=2 by analogy with d=1.",
+  "evidence": "In d=1, V^{(4)}=0 eliminates the mixed term leaving (V''')^2>=0; in d>=2, <D^2V,D^2(Delta V)> survives and G2=x^4-y^4-(35/4)(x^2-y^2) changes sign across x^2+y^2=1.",
+  "open_obligations": "Apply exhaustion (OP-EXH/OP-4) or restricted-class integration (OP-INT/OP-2) rather than assuming pointwise sign."
+}

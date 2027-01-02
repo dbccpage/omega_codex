@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "BallIntegrationPositivity",
+  "scope": "Restricted-class positivity certificate integrating a pointwise-indefinite homogeneous obstruction over the unit ball B_1 using divergence identities and Euler homogeneity for biharmonic homogeneous P of degree N>=3.",
+  "evidence": "Yields int_{B_1} P_{ij}Q_{ij} = ((N-3)(N-2)(2N+d-4)/2) int_{B_1} Q^2 dx >= 0, establishing polynomial rigidity in every d>=1; checked on quartic instances in d=2 and d=3.",
+  "open_obligations": "Cannot replace local differential exhaustion on nonpolynomial potentials with polynomial Q or on singular homogeneous potentials such as V_G1."
+}

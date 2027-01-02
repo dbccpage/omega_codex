@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "TwoRouteCoefficientDiscipline",
+  "scope": "Require every obstruction coefficient to be derived by two structurally distinct routes (Hamilton-Jacobi/Van Vleck vs variational flow) with exact rational agreement and recovery of lower-dimensional coefficients (23/4032 at d=1).",
+  "evidence": "Exact rational agreement for O_4 coefficients (-1/168, +1/168, +1/672, +17/4032) and 1D collapse recorded in MultidimObstruction.lean and verify_multidim_obstruction.py.",
+  "open_obligations": "Agreement of supplied expressions does not establish tensor-contraction basis completeness or analytic remainder estimates; apply the same discipline independently to O_6."
+}

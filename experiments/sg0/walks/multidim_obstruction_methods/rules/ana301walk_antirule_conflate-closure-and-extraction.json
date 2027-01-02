@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "ANTIRULE-CONFLATE-CLOSURE-AND-EXTRACTION",
+  "kind": "antirule",
+  "dual": "ana301walk_rule_separate-nu-and-tau.json",
+  "scope": "Negative-constraint dual (AuthorityEffect: None): flags any claim that an unbounded obstruction-removal loop implies observational insufficiency, or that finite closure depth implies cheap certificate extraction. Returns a typed Witness.",
+  "evidence": "Biharmonic polynomials of degree <=100 have nu=2 while V=|x|^2 Re(z^98) requires tau=97 under T_Delta; V_G1 has tau=infinity under T_Delta while local 2D classification is finite-parameter.",
+  "open_obligations": "Implement Zeno-obstruction detector in AW-003 (Breakthrough C)."
+}

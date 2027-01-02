@@ -1,0 +1,15 @@
+{
+  "round": "AW-001",
+  "provider": null,
+  "model_requested": null,
+  "model_served": null,
+  "generation_id": null,
+  "prompt_tokens": null,
+  "completion_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "latency_s": null,
+  "finish": "stop",
+  "record_parsed": true,
+  "metadata_note": "Null means not preserved by this consolidated handoff; not zero, stop, or a verified provider identity."
+}

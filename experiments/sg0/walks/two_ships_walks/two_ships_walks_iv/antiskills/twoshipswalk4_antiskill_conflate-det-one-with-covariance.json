@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "81034c182ed7bfe84d175965bfd554d321b7f22a58623b34e19e6daa3376184e",
+  "prompt_file": "twoshipswalk4_prompt_tr-003.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-003",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "ANTISKILL-CONFLATE-DET-ONE-WITH-COVARIANCE",
+  "kind": "antiskill",
+  "dual": "twoshipswalk4_operad_sg-w4-op-01-frame-defect.json",
+  "scope": "Proposed candidate (inert, AuthorityEffect: None): detects inferring operator covariance under the ordinary half-density lift from det Lambda = 1 or invertibility of Lambda.",
+  "evidence": "Shear Lambda=[[1,y],[0,1]] has det=1 yet O_1=1; nonintegrable diag(1,1+xy) is invertible yet fails Jacobian integrability.",
+  "open_obligations": "Requires strict omega.antiskill.candidate.v1 conversion and human admission before any runtime loading."
+}

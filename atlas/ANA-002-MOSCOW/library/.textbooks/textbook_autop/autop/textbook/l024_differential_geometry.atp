@@ -1,0 +1,39 @@
+// L024: Differential Geometry
+// Domain: Topology & Geometry — Manifolds, Metrics, Curvature, Tensors
+// Dependency: L011, L022
+//
+// Mapping:
+//   manifold SmoothManifold      -> locally Euclidean topological spaces
+//   bundle TangentBundle         -> vector field domain
+//   operator covariant_deriv     -> directional derivative for vector fields (Levi-Civita)
+//   morphism riemann_curvature   -> obstructs flat connections
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Smooth Manifold
+// ////////////////////////////////////////////////////////////////////////////
+manifold SmoothManifold : Dim(4) where
+  section atlas : SmoothManifold
+  section chart : SmoothManifold
+  proof transition_maps : forall chart1 chart2, smoothly_compatible
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Tangent Bundle
+// ////////////////////////////////////////////////////////////////////////////
+bundle TangentBundle : SmoothManifold -> VectorSpace where
+  section vector_field : SmoothManifold
+  proof local_triviality : forall U, locally_isomorphic_to_product
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Covariant Derivative Operator
+// ////////////////////////////////////////////////////////////////////////////
+operator covariant_deriv : TangentBundle -> TangentBundle where
+  covariant_deriv(X) = nabla_X
+  proof metric_compatibility : forall X Y Z, X_g_Y_Z_equals_g_nabla_X_Y_Z_plus_g_Y_nabla_X_Z
+  proof torsion_free : forall X Y, nabla_X_Y_minus_nabla_Y_X_equals_Lie_bracket
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Riemann Curvature Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism riemann_curvature : TangentBundle -> TangentBundle where
+  riemann_curvature(X) = R_X_Y_Z
+  proof bianchi_identity : forall X Y Z, cyclic_sum_R_is_zero

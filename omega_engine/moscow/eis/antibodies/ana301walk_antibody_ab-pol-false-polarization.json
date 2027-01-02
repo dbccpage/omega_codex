@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "AB-POL",
+  "scope": "Extends Walk 001 A6: reject inferring bilinear cross-point vanishing u(w)^H M u(z)=0 from diagonal vanishing u(z)^H M u(z)=0 without complex holomorphicity of u on a connected open subset U of C and a constant Hermitian matrix M.",
+  "evidence": "Exact SymPy counterexamples: real curve M=diag(1,1,-1), u(t)=(1-t^2,2t,1+t^2) gives cross term -2(s-t)^2; real-analytic u(x+iy)=(cos x, sin x, 1) on C gives u(0)^H M u(pi)=-2; disconnected U and variable M(z) also fail.",
+  "open_obligations": "Formalize the exact counterexample in Lean 4 core (PolarizationAndGoursat.lean) and the holomorphic identity-theorem polarization in a Mathlib-backed target if needed."
+}

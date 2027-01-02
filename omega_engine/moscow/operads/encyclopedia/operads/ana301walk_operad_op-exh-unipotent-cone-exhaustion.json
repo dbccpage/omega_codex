@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "UnipotentConeExhaustion",
+  "scope": "Real vector space A with pointed convex cone C, linear operator L:A->A, observable sequence X_r(V) partitioned into cone indices P and indefinite indices I, satisfying L(X_r)=A X_{r+1}, initial c^T X_0=0, finite mixed-term exhaustion at k*(V), and terminal cone domination.",
+  "evidence": "Generalizes Walk 001 OP-4: iterates L to transport c^T X_0=0 to ((A^T)^{k*}c)^T X_{k*}=0 where pointedness of C forces decisive cone terms to vanish. Instantiated in C^infinity(U) (R_{a,b,c}, L=(1/2)Delta) and in finite Sym_4(R) with PSD_4 (L(X)=S^T X S, checked by SymPy).",
+  "open_obligations": "Formalize OP-EXH in Lean 4 core (ConeExhaustion.lean) and design a Zeno-obstruction detector / hybrid mode-splitting upgrade for cases with k*=infinity (V_G1) or E(d,k)<0."
+}

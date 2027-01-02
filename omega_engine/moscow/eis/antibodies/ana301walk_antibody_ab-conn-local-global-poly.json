@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "AB-CONN",
+  "scope": "Reject inferring global single-polynomial equality on an open set U from D^rV=0 or polynomial-Laplacian rigidity without verifying that U is connected.",
+  "evidence": "On disconnected U=B_1(0) union B_1(10e_1) in R^2, defining V=0 on B_1(0) and V=x_1^2-x_2^2 on B_1(10e_1) gives globally polynomial Q=Delta V=0 and R[V]=0 while V is only locally quadratic per component.",
+  "open_obligations": "Keep connectedness as an explicit hypothesis in all local-to-global Taylor gluing steps."
+}

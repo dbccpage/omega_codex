@@ -143,11 +143,21 @@ instance instDecidableIsGreedoid (L : Finset (Finset U)) :
 
 instance instDecidableStrongExchange [Fintype U] (L : Finset (Finset U)) :
     Decidable (StrongExchange L) := by
-  unfold StrongExchange; infer_instance
+  unfold StrongExchange
+  haveI : Decidable (∀ X ∈ L, IsLocallyMaximal L X → IsComplete L X) := inferInstance
+  haveI : Decidable (∀ B₁ ∈ L, ∀ B₂ ∈ L, IsComplete L B₁ → IsComplete L B₂ → B₁.card = B₂.card) :=
+    inferInstance
+  haveI : Decidable (∀ A ∈ L, ∀ B ∈ L, IsComplete L B → A ⊆ B → ∀ x : U, x ∉ B → insert x A ∈ L →
+      ∃ y ∈ B \ A, insert y A ∈ L ∧ insert x (B.erase y) ∈ L) := inferInstance
+  infer_instance
 
 instance instDecidableBottleneckAugmentation [Fintype U] (L : Finset (Finset U)) :
     Decidable (BottleneckAugmentation L) := by
-  unfold BottleneckAugmentation; infer_instance
+  unfold BottleneckAugmentation
+  haveI : Decidable (∀ X ∈ L, IsLocallyMaximal L X → IsComplete L X) := inferInstance
+  haveI : Decidable (∀ A ∈ L, ¬ IsComplete L A → ∀ B ∈ L, IsComplete L B →
+      ∃ x ∈ B \ A, insert x A ∈ L) := inferInstance
+  infer_instance
 
 end CoreDefinitions
 
@@ -158,7 +168,7 @@ variable {U : Type*} [DecidableEq U]
 private lemma card_insert_eq {s : Finset U} {a : U} (ha : a ∉ s) :
     (insert a s).card = s.card + 1 := by
   have h := Finset.card_erase_add_one (s := insert a s) (a := a) (Finset.mem_insert_self a s)
-  simpa [Finset.erase_insert ha] using h
+  simpa [Finset.erase_insert ha] using h.symm
 
 private lemma sum_eq_add_sum_erase (f : U → ℚ) {s : Finset U} {a : U} (ha : a ∈ s) :
     ∑ x ∈ s, f x = f a + ∑ x ∈ s.erase a, f x := by
@@ -223,7 +233,7 @@ private lemma totalWeight_indicator_zero_one (Z A : Finset U) :
   have hunion : (Z ∩ A) ∪ (Z \ A) = Z := by
     ext x
     by_cases hx : x ∈ A <;> simp [hx]
-  rw [← hunion, Finset.sum_union hdisj]
+  conv_lhs => rw [← hunion, Finset.sum_union hdisj]
   have h1 : ∑ x ∈ Z ∩ A, (if x ∈ A then (0 : ℚ) else 1) = 0 := by
     apply Finset.sum_eq_zero
     intro x hx
@@ -237,7 +247,7 @@ private lemma totalWeight_indicator_zero_one (Z A : Finset U) :
               simp [(Finset.mem_sdiff.mp hx).2]
       _ = ((Z \ A).card : ℚ) := by
               rw [Finset.sum_const, nsmul_eq_mul, mul_one]
-  linarith
+  rw [h1, h2, zero_add]
 
 private lemma totalWeight_three_level {B S G : Finset U} {x : U}
     (hSB : S ⊆ B) (hxB : x ∉ B) :
@@ -259,8 +269,9 @@ private lemma totalWeight_three_level {B S G : Finset U} {x : U}
     have hu_not := (Finset.mem_sdiff.mp hu3).2
     rcases Finset.mem_union.mp hu12 with hu1 | hu2
     · exact hu_not (Finset.mem_insert_of_mem (Finset.mem_sdiff.mp (Finset.mem_inter.mp hu1).2).1)
-    · rcases Finset.mem_insert.mp (Finset.mem_inter.mp hu2).2 with rfl | huS
-      · exact hu_not (Finset.mem_insert_self x B)
+    · rcases Finset.mem_insert.mp (Finset.mem_inter.mp hu2).2 with hux | huS
+      · rw [hux] at hu_not
+        exact hu_not (Finset.mem_insert_self x B)
       · exact hu_not (Finset.mem_insert_of_mem (hSB huS))
   have hunion : ((G ∩ (B \ S)) ∪ (G ∩ insert x S)) ∪ (G \ insert x B) = G := by
     ext u
@@ -281,11 +292,12 @@ private lemma totalWeight_three_level {B S G : Finset U} {x : U}
   have hsum : totalWeight w G =
       ((G ∩ insert x S).card : ℚ) + 2 * ((G \ insert x B).card : ℚ) := by
     unfold totalWeight
-    rw [← hunion, Finset.sum_union hdisj12_3, Finset.sum_union hdisj12]
+    conv_lhs => rw [← hunion, Finset.sum_union hdisj12_3, Finset.sum_union hdisj12]
     have hs1 : ∑ u ∈ G ∩ (B \ S), w u = 0 := by
       apply Finset.sum_eq_zero
       intro u hu
-      simp [w, (Finset.mem_inter.mp hu).2]
+      dsimp only [w]
+      rw [if_pos (Finset.mem_inter.mp hu).2]
     have hs2 : ∑ u ∈ G ∩ insert x S, w u = ((G ∩ insert x S).card : ℚ) := by
       calc
         ∑ u ∈ G ∩ insert x S, w u = ∑ _u ∈ G ∩ insert x S, (1 : ℚ) := by
@@ -297,7 +309,8 @@ private lemma totalWeight_three_level {B S G : Finset U} {x : U}
             rcases Finset.mem_insert.mp huXS with rfl | huS
             · exact hxB (Finset.mem_sdiff.mp hBS).1
             · exact (Finset.mem_sdiff.mp hBS).2 huS
-          simp [w, hu_not_BS, huXS]
+          dsimp only [w]
+          rw [if_neg hu_not_BS, if_pos huXS]
         _ = ((G ∩ insert x S).card : ℚ) := by
           rw [Finset.sum_const, nsmul_eq_mul, mul_one]
     have hs3 : ∑ u ∈ G \ insert x B, w u = 2 * ((G \ insert x B).card : ℚ) := by
@@ -310,14 +323,16 @@ private lemma totalWeight_three_level {B S G : Finset U} {x : U}
             hu_not (Finset.mem_insert_of_mem (Finset.mem_sdiff.mp hBS).1)
           have hu_not_XS : u ∉ insert x S := by
             intro hXS
-            rcases Finset.mem_insert.mp hXS with rfl | huS
-            · exact hu_not (Finset.mem_insert_self x B)
+            rcases Finset.mem_insert.mp hXS with hux | huS
+            · rw [hux] at hu_not
+              exact hu_not (Finset.mem_insert_self x B)
             · exact hu_not (Finset.mem_insert_of_mem (hSB huS))
-          simp [w, hu_not_BS, hu_not_XS]
+          dsimp only [w]
+          rw [if_neg hu_not_BS, if_neg hu_not_XS]
         _ = 2 * ((G \ insert x B).card : ℚ) := by
           rw [Finset.sum_const, nsmul_eq_mul]
           ring
-    linarith
+    rw [hs1, hs2, hs3, zero_add]
   have hcard_q :
       ((G ∩ (B \ S)).card : ℚ) + ((G ∩ insert x S).card : ℚ) + ((G \ insert x B).card : ℚ) =
         (G.card : ℚ) := by
@@ -350,8 +365,9 @@ private lemma exists_erase_eq_of_subset_insert {G B : Finset U} {x : U}
   refine ⟨y, hyB, ?_⟩
   have hsub' : G ⊆ insert x (B.erase y) := by
     intro u huG
-    rcases Finset.mem_insert.mp (hsub huG) with rfl | huB
-    · exact Finset.mem_insert_self x _
+    rcases Finset.mem_insert.mp (hsub huG) with hux | huB
+    · rw [hux]
+      exact Finset.mem_insert_self x _
     · apply Finset.mem_insert_of_mem
       exact Finset.mem_erase.mpr ⟨fun huy => hyG (huy ▸ huG), huB⟩
   have hx_not : x ∉ B.erase y := fun h => hxB (Finset.mem_of_mem_erase h)
@@ -535,10 +551,10 @@ lemma accessible_chain {L : Finset (Finset U)} (hacc : IsAccessible L) :
         simp only [hm1, hm2, ↓reduceIte]
         exact hgstep m (by omega)
       · have hmeq : m = n := by omega
-        subst hmeq
+        subst m
         have h1 : n ≤ n := le_rfl
         have h2 : ¬ n + 1 ≤ n := by omega
-        simp only [h1, h2, ↓reduceIte, ← hcard_er, hgn]
+        simp only [h1, h2, ↓reduceIte, hgn]
         exact ⟨x, by simp, (Finset.insert_erase hx).symm⟩
 
 end BasicHelpers
@@ -581,8 +597,9 @@ theorem strongExchange_imp_greedyOptimal {L : Finset (Finset U)}
           rwa [hCeq]
         have hsub : insert x X ⊆ B'' := by
           intro u hu
-          rcases Finset.mem_insert.mp hu with rfl | huX
-          · exact Finset.mem_insert_self x _
+          rcases Finset.mem_insert.mp hu with hux | huX
+          · rw [hux]
+            exact Finset.mem_insert_self x _
           · exact Finset.mem_insert_of_mem
               (Finset.mem_erase.mpr ⟨fun huy => hyX (huy ▸ huX), hXB' huX⟩)
         have hwxy : w x ≤ w y := hmin y hyX hy_ins
@@ -640,9 +657,9 @@ theorem accessible_greedyOptimal01_imp_strongExchange {L : Finset (Finset U)}
     exact (Finset.mem_filter.mp huS).2.1 huA
   have hpref1_A : GreedyPrefix L w₁ A :=
     accessible_greedyPrefix_of_global_min h0 hacc hA (fun u huA v => by
-      have : w₁ u = 0 := by simp [w₁, hAS huA]
+      have : w₁ u = 0 := by dsimp only [w₁]; rw [if_pos (hAS huA)]
       rw [this]
-      dsimp [w₁]; split_ifs <;> norm_num)
+      dsimp only [w₁]; split_ifs <;> norm_num)
   have hxA : x ∉ A := fun h => hxB (hAB h)
   have hpref1_xA : GreedyPrefix L w₁ (insert x A) := by
     apply GreedyPrefix.step hpref1_A hxA hxA_mem
@@ -653,16 +670,17 @@ theorem accessible_greedyOptimal01_imp_strongExchange {L : Finset (Finset U)}
       have hyS : y ∈ S := Finset.mem_filter.mpr ⟨hyB, hyA, hy_mem⟩
       exact (Finset.mem_sdiff.mp hyBS).2 hyS
     have hx_not_BS : x ∉ B \ S := fun hxBS => hxB (Finset.mem_sdiff.mp hxBS).1
-    simp [w₁, hx_not_BS, hy_not_BS]
+    dsimp only [w₁]
+    rw [if_neg hx_not_BS, if_neg hy_not_BS]
   have hpref2_xA : GreedyPrefix L w₂ (insert x A) :=
     accessible_greedyPrefix_of_global_min h0 hacc hxA_mem (fun u hu v => by
       have hu_in : u ∈ insert x B := by
-        rcases Finset.mem_insert.mp hu with rfl | huA
-        · exact Finset.mem_insert_self x B
+        rcases Finset.mem_insert.mp hu with hux | huA
+        · rw [hux]; exact Finset.mem_insert_self x B
         · exact Finset.mem_insert_of_mem (hAB huA)
-      have : w₂ u = 0 := by simp [w₂, hu_in]
+      have : w₂ u = 0 := by dsimp only [w₂]; rw [if_pos hu_in]
       rw [this]
-      dsimp [w₂]; split_ifs <;> norm_num)
+      dsimp only [w₂]; split_ifs <;> norm_num)
   have hloc_contra : ∀ X : Finset U,
       GreedyPrefix L w₁ X → IsLocallyMaximal L X →
       insert x A ⊆ X → X ⊆ insert x B → False := by
@@ -686,7 +704,11 @@ theorem accessible_greedyOptimal01_imp_strongExchange {L : Finset (Finset U)}
     obtain ⟨y, hyB, hXeq⟩ := exists_erase_eq_of_subset_insert hXcard
       (hsub1 (Finset.mem_insert_self x A)) hxB hsub2
     have hy_not_X : y ∉ X := by
-      rw [hXeq]; simp [hxB]
+      rw [hXeq]
+      intro hy_in
+      rcases Finset.mem_insert.mp hy_in with hyx | hy_er
+      · exact hxB (hyx ▸ hyB)
+      · exact (Finset.mem_erase.mp hy_er).1 rfl
     have hyS : y ∈ S := by
       by_contra hyS'
       exact hy_not_X (hBS_sub (Finset.mem_sdiff.mpr ⟨hyB, hyS'⟩))
@@ -732,7 +754,7 @@ theorem accessible_greedyOptimal01_imp_strongExchange {L : Finset (Finset U)}
               GreedyPrefix.step hX1 huX hu_mem (fun v hvX hv_mem => by
                 have hv_not_BS : v ∉ B \ S := fun hvBS => hBS_ext v hvBS hvX hv_mem
                 have hu_not_BS : u ∉ B \ S := fun huBS => hBS_ext u huBS huX hu_mem
-                simp [w₁, hu_not_BS, hv_not_BS])
+                dsimp only [w₁]; rw [if_neg hu_not_BS, if_neg hv_not_BS])
             have hX2' : GreedyPrefix L w₂ (insert u X) :=
               GreedyPrefix.step hX2 huX hu_mem (fun v _ _ => by
                 simp only [w₂, huBx, ↓reduceIte]; split_ifs <;> norm_num)
@@ -751,7 +773,7 @@ theorem accessible_greedyOptimal01_imp_strongExchange {L : Finset (Finset U)}
             have hX2' : GreedyPrefix L w₂ (insert z X) :=
               GreedyPrefix.step hX2 hzX hz_mem (fun v hvX hv_mem => by
                 have hv_not_Bx : v ∉ insert x B := fun hvBx => hBx_ext v hvBx hvX hv_mem
-                simp [w₂, hz_not_Bx, hv_not_Bx])
+                dsimp only [w₂]; rw [if_neg hz_not_Bx, if_neg hv_not_Bx])
             obtain ⟨G, hGrun, hzG_sub⟩ := greedyPrefix_extend_to_run hX2'
             have hGw := (h01 w₂ hw₂01 G hGrun).2 B hB
             have hBw : totalWeight w₂ B = 0 := by
@@ -761,7 +783,9 @@ theorem accessible_greedyOptimal01_imp_strongExchange {L : Finset (Finset U)}
             have hGz : (1 : ℚ) ≤ totalWeight w₂ G := by
               have hnonneg : ∀ u, 0 ≤ w₂ u := fun u => by dsimp [w₂]; split_ifs <;> norm_num
               have h1 := single_le_totalWeight hnonneg (hzG_sub (Finset.mem_insert_self z X))
-              simpa [w₂, hz_not_Bx] using h1
+              dsimp only [w₂] at h1
+              rw [if_neg hz_not_Bx] at h1
+              exact h1
             linarith
   exact hwalk (Fintype.card U - (insert x A).card) (insert x A) hpref1_xA hpref2_xA
     (Finset.Subset.refl _) (Finset.insert_subset (Finset.mem_insert_self x B)
@@ -955,8 +979,8 @@ theorem accessible_greedyBottleneckOptimal01_imp_bottleneckAugmentation {L : Fin
   have hw01 : ∀ u, w u = 0 ∨ w u = 1 := fun u => by dsimp [w]; split_ifs <;> simp
   have hprefA : GreedyPrefix L w A :=
     accessible_greedyPrefix_of_global_min h0 hacc hA (fun u huA v => by
-      have : w u = 0 := by simp [w, huA]
-      rw [this]; dsimp [w]; split_ifs <;> norm_num)
+      have : w u = 0 := by dsimp only [w]; rw [if_pos (Finset.mem_union_left B huA)]
+      rw [this]; dsimp only [w]; split_ifs <;> norm_num)
   have hnotloc : ¬ IsLocallyMaximal L A := fun hAloc => hnc (hloc A hA hAloc)
   have hex : ∃ z, z ∉ A ∧ insert z A ∈ L := by
     by_contra hall
@@ -975,11 +999,11 @@ theorem accessible_greedyBottleneckOptimal01_imp_bottleneckAugmentation {L : Fin
         rcases Finset.mem_union.mp hyAB with hyA' | hyB
         · exact hyA hyA'
         · exact hno y (Finset.mem_sdiff.mpr ⟨hyB, hyA⟩) hy_mem
-      simp [w, hz_not_AB, hy_not_AB])
+      dsimp only [w]; rw [if_neg hz_not_AB, if_neg hy_not_AB])
   obtain ⟨G, hGrun, hzG⟩ := greedyPrefix_extend_to_run hprefz
   have hle := (h01 w hw01 G hGrun).2 B hB
   have h1 : ((1 : ℚ) : WithBot ℚ) ≤ maxWeight w G := by
-    have hzw : w z = 1 := by simp [w, hz_not_AB]
+    have hzw : w z = 1 := by dsimp only [w]; rw [if_neg hz_not_AB]
     rw [← hzw]
     exact Finset.le_sup (f := fun u => (w u : WithBot ℚ)) (hzG (Finset.mem_insert_self z A))
   have h2 : maxWeight w B ≤ ((0 : ℚ) : WithBot ℚ) := by
@@ -1077,8 +1101,8 @@ theorem bottleneckAugmentation_equal_card {L : Finset (Finset U)}
             intro u hu
             rcases Finset.mem_union.mp (hsub2 hu) with huf | huD
             · rw [hfsucc] at huf
-              rcases Finset.mem_insert.mp huf with rfl | hufm
-              · exact Finset.mem_insert_self d D
+              rcases Finset.mem_insert.mp huf with hud | hufm
+              · rw [hud]; exact Finset.mem_insert_self d D
               · exact Finset.mem_insert_of_mem (hfmD hufm)
             · exact Finset.mem_insert_of_mem huD
           have hne_ins : D' ≠ insert d D := by
@@ -1106,8 +1130,8 @@ theorem strongExchange_imp_bottleneckAugmentation {L : Finset (Finset U)}
   let w : U → ℚ := fun u => if u ∈ A ∪ B then 0 else 1
   have hprefA : GreedyPrefix L w A :=
     accessible_greedyPrefix_of_global_min h0 hacc hA (fun u huA v => by
-      have : w u = 0 := by simp [w, huA]
-      rw [this]; dsimp [w]; split_ifs <;> norm_num)
+      have : w u = 0 := by dsimp only [w]; rw [if_pos (Finset.mem_union_left B huA)]
+      rw [this]; dsimp only [w]; split_ifs <;> norm_num)
   have hnotloc : ¬ IsLocallyMaximal L A := fun hAloc => hnc (hse.1 A hA hAloc)
   have hex : ∃ z, z ∉ A ∧ insert z A ∈ L := by
     by_contra hall
@@ -1126,7 +1150,7 @@ theorem strongExchange_imp_bottleneckAugmentation {L : Finset (Finset U)}
         rcases Finset.mem_union.mp hyAB with hyA' | hyB
         · exact hyA hyA'
         · exact hno y (Finset.mem_sdiff.mpr ⟨hyB, hyA⟩) hy_mem
-      simp [w, hz_not_AB, hy_not_AB])
+      dsimp only [w]; rw [if_neg hz_not_AB, if_neg hy_not_AB])
   obtain ⟨G, hGrun, hzG⟩ := greedyPrefix_extend_to_run hprefz
   have hGw := (hopt w G hGrun).2 B hB
   have hBw : totalWeight w B = 0 := by
@@ -1136,7 +1160,9 @@ theorem strongExchange_imp_bottleneckAugmentation {L : Finset (Finset U)}
   have hGz : (1 : ℚ) ≤ totalWeight w G := by
     have hnonneg : ∀ u, 0 ≤ w u := fun u => by dsimp [w]; split_ifs <;> norm_num
     have h1 := single_le_totalWeight hnonneg (hzG (Finset.mem_insert_self z A))
-    simpa [w, hz_not_AB] using h1
+    dsimp only [w] at h1
+    rw [if_neg hz_not_AB] at h1
+    exact h1
   linarith
 
 /-- Class collapse for hereditary families: when `L` is hereditary, bottleneck
@@ -1179,7 +1205,7 @@ theorem hereditary_bottleneckAugmentation_iff_matroidExchange {L : Finset (Finse
           by_contra huB
           have : 0 < (C \ B).card := Finset.card_pos.mpr ⟨u, Finset.mem_sdiff.mpr ⟨hu, huB⟩⟩
           omega
-        have hCB_eq := Finset.eq_of_subset_of_card_le hCB (by rw [hcard_eq C hC B hBcomp])
+        have hCB_eq := Finset.eq_of_subset_of_card_le hCB (by rw [hcard_eq C B hC hBcomp])
         have hYX_ne : (Y \ X).Nonempty := by
           have h1 := card_sdiff_add_card_inter_eq Y X
           have h2 : (Y ∩ X).card ≤ X.card := Finset.card_le_card Finset.inter_subset_right
@@ -1201,7 +1227,7 @@ theorem hereditary_bottleneckAugmentation_iff_matroidExchange {L : Finset (Finse
             have h1 := Finset.card_le_card hsub_BY
             have h2 := card_sdiff_add_eq hXC
             have h3 := card_sdiff_add_eq hYB
-            have h4 := hcard_eq C hC B hBcomp
+            have h4 := hcard_eq C B hC hBcomp
             omega
           obtain ⟨y, hyCX, hy_not_BY⟩ := Finset.not_subset.mp hCX_not_sub
           have hyC : y ∈ C := (Finset.mem_sdiff.mp hyCX).1
@@ -1223,9 +1249,11 @@ theorem hereditary_bottleneckAugmentation_iff_matroidExchange {L : Finset (Finse
             rw [card_insert_eq hw_not_er, Finset.card_erase_add_one hzC]
           have hC'comp : IsComplete L C' := by
             obtain ⟨D, hD, hC'D⟩ := exists_complete_superset hswap_mem
-            have hDcard := hcard_eq D hD C hC
-            have hEq := Finset.eq_of_subset_of_card_le hC'D (by omega)
-            rwa [hEq]
+            have hDcard := hcard_eq D C hD hC
+            have hle : D.card ≤ C'.card := by rw [hDcard, hC'card]
+            have hEq := Finset.eq_of_subset_of_card_le hC'D hle
+            rw [← hEq] at hD
+            exact hD
           have hXC' : X ⊆ C' := by
             intro u huX
             exact Finset.mem_insert_of_mem
@@ -1545,6 +1573,7 @@ theorem matroidExchange_indepOfObstructions_iff_obstructionElimination
     push_neg at hno
     let Z := (C₁ ∪ C₂).erase e
     have hZ_mem : Z ∈ L := by
+      dsimp only [L]
       rw [indepOfObstructions, Finset.mem_filter]
       exact ⟨Finset.mem_univ Z, hno⟩
     have hI0_sub : C₁ ∩ C₂ ⊂ C₁ := by
@@ -1556,12 +1585,13 @@ theorem matroidExchange_indepOfObstructions_iff_obstructionElimination
         exact (Finset.mem_inter.mp hu).2
       exact hO.2 C₁ hC₁ C₂ hC₂ h12
     have hI0_mem : C₁ ∩ C₂ ∈ L := by
+      dsimp only [L]
       rw [indepOfObstructions, Finset.mem_filter]
       refine ⟨Finset.mem_univ _, fun C hC hsub => ?_⟩
       have hC_sub_C₁ : C ⊆ C₁ := Finset.Subset.trans hsub Finset.inter_subset_left
       have hCC₁ : C = C₁ := hO.2 C hC C₁ hC₁ hC_sub_C₁
-      subst hCC₁
-      exact hI0_sub.2 (Finset.Subset.antisymm Finset.inter_subset_left hsub)
+      rw [hCC₁] at hsub
+      exact hI0_sub.2 hsub
     have hext : ∀ k : ℕ, ∀ I ∈ L, C₁ ∩ C₂ ⊆ I → I ⊆ C₁ ∪ C₂ →
         (C₁ ∪ C₂).card - I.card ≤ k →
         ∃ M ∈ L, C₁ ∩ C₂ ⊆ M ∧ M ⊆ C₁ ∪ C₂ ∧
@@ -1598,6 +1628,7 @@ theorem matroidExchange_indepOfObstructions_iff_obstructionElimination
       exact hMmax u (Finset.mem_sdiff.mpr ⟨Finset.mem_of_mem_erase huZ, huM⟩) hu_mem
     have hM_ne_U : M ≠ C₁ ∪ C₂ := by
       intro heq
+      dsimp only [L] at hM
       rw [indepOfObstructions, Finset.mem_filter] at hM
       exact hM.2 C₁ hC₁ (heq.symm ▸ Finset.subset_union_left)
     have hMcard_lt : M.card < (C₁ ∪ C₂).card := by
@@ -1615,6 +1646,7 @@ theorem matroidExchange_indepOfObstructions_iff_obstructionElimination
       have hcard_er := Finset.card_erase_add_one hhU
       exact Finset.eq_of_subset_of_card_le hsub (by omega)
     have hh_not_inter : h ∉ C₁ ∩ C₂ := fun hhi => hhM (hIM hhi)
+    dsimp only [L] at hM
     rw [indepOfObstructions, Finset.mem_filter] at hM
     by_cases hh1 : h ∈ C₁
     · have hh2 : h ∉ C₂ := fun hh2' => hh_not_inter (Finset.mem_inter.mpr ⟨hh1, hh2'⟩)
@@ -2003,12 +2035,15 @@ theorem greedy_approx_ratio_bound {L : Finset (Finset U)}
           have hB''comp : IsComplete L B'' := by
             obtain ⟨C, hCcomp, hB''C⟩ := exists_complete_superset hswap_mem
             have hcard_eq := bottleneckAugmentation_equal_card hacc hba hCcomp hB'comp
-            have hCeq := Finset.eq_of_subset_of_card_le hB''C (by omega)
-            rwa [hCeq]
+            have hle : C.card ≤ B''.card := by rw [hcard_eq, hB''card]
+            have hCeq := Finset.eq_of_subset_of_card_le hB''C hle
+            rw [← hCeq] at hCcomp
+            exact hCcomp
           have hsub : insert x X ⊆ B'' := by
             intro u hu
-            rcases Finset.mem_insert.mp hu with rfl | huX
-            · exact Finset.mem_insert_self x _
+            rcases Finset.mem_insert.mp hu with hux | huX
+            · rw [hux]
+              exact Finset.mem_insert_self x _
             · exact Finset.mem_insert_of_mem
                 (Finset.mem_erase.mpr ⟨fun huy => hyX (huy ▸ huX), hXB' huX⟩)
           have hwxy : w x ≤ w y := hmin y hyX hy_ins
@@ -2027,8 +2062,9 @@ theorem greedy_approx_ratio_bound {L : Finset (Finset U)}
           have hB''sub : B'' ⊆ insert x B' := by
             intro u hu
             rcases Finset.mem_union.mp (hsub2 hu) with hu1 | hu2
-            · rcases Finset.mem_insert.mp hu1 with rfl | huX
-              · exact Finset.mem_insert_self x B'
+            · rcases Finset.mem_insert.mp hu1 with hux | huX
+              · rw [hux]
+                exact Finset.mem_insert_self x B'
               · exact Finset.mem_insert_of_mem (hXB' huX)
             · exact Finset.mem_insert_of_mem hu2
           have hw_le1 : totalWeight w B'' ≤ w x + totalWeight w B' := by
@@ -2076,7 +2112,8 @@ theorem not_bottleneckAugmentation_unbounded_ratio {L : Finset (Finset U)}
     exact ⟨hloc, fun A hA hnc B hBmem hB => by
       by_contra hno
       push_neg at hno
-      exact hall A hA hnc B hBmem hB hno⟩
+      obtain ⟨x, hx, hxmem⟩ := hall A hA hnc B hBmem hB
+      exact hno x hx hxmem⟩
   obtain ⟨A, hA, hnc, B, _, hB, hno⟩ := hex_fail
   intro C
   let M : ℚ := max C 1
@@ -2101,8 +2138,8 @@ theorem not_bottleneckAugmentation_unbounded_ratio {L : Finset (Finset U)}
     · norm_num
   have hprefA : GreedyPrefix L w A :=
     accessible_greedyPrefix_of_global_min h0 hacc hA (fun u huA v => by
-      have : w u = ε := by simp [w, huA]
-      rw [this]; dsimp [w]; split_ifs <;> linarith)
+      have : w u = ε := by dsimp only [w]; rw [if_pos (Finset.mem_union_left B huA)]
+      rw [this]; dsimp only [w]; split_ifs <;> linarith)
   have hnotloc : ¬ IsLocallyMaximal L A := fun hAloc => hnc (hloc A hA hAloc)
   have hex : ∃ z, z ∉ A ∧ insert z A ∈ L := by
     by_contra hall
@@ -2121,20 +2158,22 @@ theorem not_bottleneckAugmentation_unbounded_ratio {L : Finset (Finset U)}
         rcases Finset.mem_union.mp hyAB with hyA' | hyB
         · exact hyA hyA'
         · exact hno y (Finset.mem_sdiff.mpr ⟨hyB, hyA⟩) hy_mem
-      simp [w, hz_not_AB, hy_not_AB])
+      dsimp only [w]; rw [if_neg hz_not_AB, if_neg hy_not_AB])
   obtain ⟨G, hGrun, hzG⟩ := greedyPrefix_extend_to_run hprefz
   refine ⟨w, G, B, hw_pos, hGrun, hB, ?_⟩
   have hGw_ge : (1 : ℚ) ≤ totalWeight w G := by
     have h1 := single_le_totalWeight (fun u => le_of_lt (hw_pos u))
       (hzG (Finset.mem_insert_self z A))
-    simpa [w, hz_not_AB] using h1
+    dsimp only [w] at h1
+    rw [if_neg hz_not_AB] at h1
+    exact h1
   have hBw_eq : totalWeight w B = (B.card : ℚ) * ε := by
     unfold totalWeight
     calc
       ∑ u ∈ B, w u = ∑ _u ∈ B, ε := by
         apply Finset.sum_congr rfl
         intro u hu
-        simp [w, hu]
+        dsimp only [w]; rw [if_pos (Finset.mem_union_right A hu)]
       _ = (B.card : ℚ) * ε := by rw [Finset.sum_const, nsmul_eq_mul]
   have hCB_lt : C * totalWeight w B < 1 := by
     rw [hBw_eq]
@@ -2354,9 +2393,10 @@ theorem findCounterexampleWeight_eq_none_iff_strongExchange
   have hcheck1 :
       Llist.any (fun X => isLocallyMaxBool elems L X && !isCompleteBool Llist L X) = false ↔
         ∀ X ∈ L, IsLocallyMaximal L X → IsComplete L X := by
-    rw [Bool.eq_false_iff]
+    rw [Bool.eq_false_iff, ne_eq]
+    dsimp only [L]
     simp only [List.any_eq_true, Bool.and_eq_true, Bool.not_eq_true',
-      isLocallyMaxBool_eq_true_iff helems, Bool.eq_false_iff, isCompleteBool_eq_true_iff]
+      isLocallyMaxBool_eq_true_iff helems, Bool.eq_false_iff, ne_eq, isCompleteBool_eq_true_iff]
     constructor
     · intro h X hX hXloc
       by_contra hnc
@@ -2366,8 +2406,9 @@ theorem findCounterexampleWeight_eq_none_iff_strongExchange
   have hcheck2 :
       comps.any (fun B₁ => comps.any (fun B₂ => decide (B₁.card ≠ B₂.card))) = false ↔
         ∀ B₁ ∈ L, ∀ B₂ ∈ L, IsComplete L B₁ → IsComplete L B₂ → B₁.card = B₂.card := by
-    rw [Bool.eq_false_iff]
-    simp only [List.any_eq_true, decide_eq_true_eq, comps, List.mem_filter,
+    rw [Bool.eq_false_iff, ne_eq]
+    dsimp only [L, comps]
+    simp only [List.any_eq_true, decide_eq_true_eq, List.mem_filter,
       isCompleteBool_eq_true_iff]
     constructor
     · intro h B₁ hB₁m B₂ hB₂m hB₁ hB₂
@@ -2384,9 +2425,9 @@ theorem findCounterexampleWeight_eq_none_iff_strongExchange
       rw [hf] at hc1; cases hc1
   · have hc1f : Llist.any (fun X => isLocallyMaxBool elems L X && !isCompleteBool Llist L X) = false :=
       Bool.eq_false_iff.mpr hc1
-    simp only [hc1f, Bool.false_eq_true, ↓reduceIte]
+    simp only [L, hc1f, Bool.false_eq_true, ↓reduceIte]
     by_cases hc2 : comps.any (fun B₁ => comps.any (fun B₂ => decide (B₁.card ≠ B₂.card))) = true
-    · simp only [hc2, ↓reduceIte]
+    · simp only [comps, L, hc2, ↓reduceIte]
       constructor
       · intro h; cases h
       · intro hse
@@ -2394,17 +2435,18 @@ theorem findCounterexampleWeight_eq_none_iff_strongExchange
         rw [hf] at hc2; cases hc2
     · have hc2f : comps.any (fun B₁ => comps.any (fun B₂ => decide (B₁.card ≠ B₂.card))) = false :=
         Bool.eq_false_iff.mpr hc2
-      simp only [hc2f, Bool.false_eq_true, ↓reduceIte]
+      simp only [comps, L, hc2f, Bool.false_eq_true, ↓reduceIte]
       cases hbt : findBadTriple elems Llist with
       | none =>
         simp only [true_iff]
         exact ⟨hcheck1.mp hc1f, hcheck2.mp hc2f, (findBadTriple_eq_none_iff helems Llist).mp hbt⟩
       | some t =>
         rcases t with ⟨A, B, x⟩
-        simp only [false_iff]
-        intro hse
-        have hnone := (findBadTriple_eq_none_iff helems Llist).mpr hse.2.2
-        rw [hnone] at hbt; cases hbt
+        constructor
+        · intro h; cases h
+        · intro hse
+          have hnone := (findBadTriple_eq_none_iff helems Llist).mpr hse.2.2
+          rw [hnone] at hbt; cases hbt
 
 /-- Soundness of `findCounterexampleWeight`: returning `none` guarantees greedy
 optimality for all weights. -/
@@ -2431,7 +2473,8 @@ theorem findCounterexampleWeight_counterexample [Fintype U]
     subst h
     rw [List.any_eq_true] at hc1
     obtain ⟨X, hXm, hcond⟩ := hc1
-    simp only [Bool.and_eq_true, Bool.not_eq_true', Bool.eq_false_iff,
+    dsimp only [L] at hcond
+    simp only [Bool.and_eq_true, Bool.not_eq_true', Bool.eq_false_iff, ne_eq,
       isLocallyMaxBool_eq_true_iff helems, isCompleteBool_eq_true_iff] at hcond
     rcases hcond with ⟨hXloc, hXnc⟩
     intro hopt
@@ -2440,9 +2483,9 @@ theorem findCounterexampleWeight_counterexample [Fintype U]
     exact hXnc (hopt X ⟨hpref, hXloc⟩).1
   · have hc1f : Llist.any (fun X => isLocallyMaxBool elems L X && !isCompleteBool Llist L X) = false :=
       Bool.eq_false_iff.mpr hc1
-    simp only [hc1f, Bool.false_eq_true, ↓reduceIte] at h
+    simp only [L, hc1f, Bool.false_eq_true, ↓reduceIte] at h
     by_cases hc2 : comps.any (fun B₁ => comps.any (fun B₂ => decide (B₁.card ≠ B₂.card))) = true
-    · simp only [hc2, ↓reduceIte, Option.some.injEq] at h
+    · simp only [comps, L, hc2, ↓reduceIte, Option.some.injEq] at h
       subst h
       rw [List.any_eq_true] at hc2
       obtain ⟨B₁, hB₁f, hinner⟩ := hc2
@@ -2465,7 +2508,7 @@ theorem findCounterexampleWeight_counterexample [Fintype U]
       exact hne (by exact_mod_cast hq)
     · have hc2f : comps.any (fun B₁ => comps.any (fun B₂ => decide (B₁.card ≠ B₂.card))) = false :=
         Bool.eq_false_iff.mpr hc2
-      simp only [hc2f, Bool.false_eq_true, ↓reduceIte] at h
+      simp only [comps, L, hc2f, Bool.false_eq_true, ↓reduceIte] at h
       have hcard_eq : ∀ B₁ B₂, IsComplete L B₁ → IsComplete L B₂ → B₁.card = B₂.card := by
         intro B₁ B₂ hB₁ hB₂
         by_contra hne
@@ -2495,8 +2538,8 @@ theorem findCounterexampleWeight_counterexample [Fintype U]
           exact (Finset.mem_filter.mp huS).2.1 huA
         have hprefA : GreedyPrefix L w A :=
           accessible_greedyPrefix_of_global_min h0 hacc hA (fun u huA v => by
-            have : w u = 0 := by simp [w, hAS huA]
-            rw [this]; dsimp [w]; split_ifs <;> norm_num)
+            have : w u = 0 := by dsimp only [w]; rw [if_pos (hAS huA)]
+            rw [this]; dsimp only [w]; split_ifs <;> norm_num)
         have hxA : x ∉ A := fun hxA' => hxB (hAB hxA')
         have hx_not_BS : x ∉ B \ S := fun hxBS => hxB (Finset.mem_sdiff.mp hxBS).1
         have hpref_xA : GreedyPrefix L w (insert x A) := by
@@ -2506,10 +2549,12 @@ theorem findCounterexampleWeight_counterexample [Fintype U]
             intro hyBS
             have hyS : y ∈ S := Finset.mem_filter.mpr ⟨(Finset.mem_sdiff.mp hyBS).1, hyA, hy_mem⟩
             exact (Finset.mem_sdiff.mp hyBS).2 hyS
-          have hwx : w x = 1 := by simp [w, hx_not_BS]
+          have hwx : w x = 1 := by
+            dsimp only [w]
+            rw [if_neg hx_not_BS, if_pos (Finset.mem_insert_self x S)]
           rw [hwx]
-          dsimp [w]
-          simp only [hy_not_BS, ↓reduceIte]
+          dsimp only [w]
+          rw [if_neg hy_not_BS]
           split_ifs <;> norm_num
         obtain ⟨G, hGrun, hxG⟩ := greedyPrefix_extend_to_run hpref_xA
         intro hopt
@@ -2534,7 +2579,8 @@ theorem findCounterexampleWeight_counterexample [Fintype U]
         have heq_inter : (G ∩ (B \ S)).card = (B \ S).card := by exact_mod_cast heq_inter_q
         have heq_sdiff : (G \ insert x B).card = 0 := by exact_mod_cast heq_sdiff_q
         have hBS_sub : B \ S ⊆ G := by
-          have hEq := Finset.eq_of_subset_of_card_le Finset.inter_subset_right (by omega)
+          have hle_inter' : (B \ S).card ≤ (G ∩ (B \ S)).card := by rw [heq_inter]
+          have hEq := Finset.eq_of_subset_of_card_le Finset.inter_subset_right hle_inter'
           intro u hu
           have : u ∈ G ∩ (B \ S) := hEq.symm ▸ hu
           exact (Finset.mem_inter.mp this).1
@@ -2545,7 +2591,12 @@ theorem findCounterexampleWeight_counterexample [Fintype U]
           omega
         obtain ⟨y, hyB, hGeq⟩ := exists_erase_eq_of_subset_insert hGB_card
           (hxG (Finset.mem_insert_self x A)) hxB hG_sub
-        have hy_not_G : y ∉ G := by rw [hGeq]; simp [hxB]
+        have hy_not_G : y ∉ G := by
+          rw [hGeq]
+          intro hy_in
+          rcases Finset.mem_insert.mp hy_in with hyx | hy_er
+          · exact hxB (hyx ▸ hyB)
+          · exact (Finset.mem_erase.mp hy_er).1 rfl
         have hyS : y ∈ S := by
           by_contra hyS'
           exact hy_not_G (hBS_sub (Finset.mem_sdiff.mpr ⟨hyB, hyS'⟩))
@@ -2763,16 +2814,16 @@ theorem countermodel_bottleneck_not_sum :
       have := GreedyPrefix.step hp0 (by simp : Cap3.b ∉ (∅ : Finset Cap3)) (by decide)
         (fun y _ hy => by
           cases y
-          · norm_num [w_fail_cap3]
-          · norm_num [w_fail_cap3]
+          · dsimp [w_fail_cap3]; norm_num
+          · dsimp [w_fail_cap3]; norm_num
           · exact absurd hy (by decide))
       simpa using this
     have hp2 : GreedyPrefix L_bottleneck_not_sum w_fail_cap3 {Cap3.a, Cap3.b} := by
       have := GreedyPrefix.step hp1 (by decide : Cap3.a ∉ ({Cap3.b} : Finset Cap3)) (by decide)
         (fun y hy hy_mem => by
           cases y
-          · norm_num [w_fail_cap3]
-          · exact absurd (by simp) hy
+          · dsimp [w_fail_cap3]; norm_num
+          · exact absurd (Finset.mem_singleton_self _) hy
           · exact absurd hy_mem (by decide))
       simpa using this
     have hloc : IsLocallyMaximal L_bottleneck_not_sum {Cap3.a, Cap3.b} := by decide
@@ -2781,7 +2832,7 @@ theorem countermodel_bottleneck_not_sum :
     have hsum1 : totalWeight w_fail_cap3 {Cap3.a, Cap3.b} = 3 := by
       simp [totalWeight, w_fail_cap3]; norm_num
     have hsum2 : totalWeight w_fail_cap3 {Cap3.a, Cap3.c} = 2 := by
-      simp [totalWeight, w_fail_cap3]; norm_num
+      simp [totalWeight, w_fail_cap3]
     linarith
   exact ⟨h0, hacc, hcard, hba, hbopt, hnot_se, hfail_w, fun h => hfail_w (h w_fail_cap3)⟩
 

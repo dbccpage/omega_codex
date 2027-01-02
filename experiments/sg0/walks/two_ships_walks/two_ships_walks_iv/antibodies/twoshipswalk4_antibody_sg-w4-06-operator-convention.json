@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "eb33f378132b76fe83b9ce3cd5416df66aee71767584725ae8fb65d93b5cfae5",
+  "prompt_file": "twoshipswalk4_prompt_tr-006.yaml",
+  "fk_basis": "extracted from TR-006 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-006",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-06-AB-OPERATOR-CONVENTION",
+  "scope": "Reject mid-proof changes of the operator definition when evaluating a covariance lemma.",
+  "evidence": "Walk IV rounds used three incompatible readings of D_a: ordinary lift v_a+(1/2)div(v_a), TR-006's v_a+t_a (residual -2 at (1,0) with t=t'=0), and prompt.md's defined v_a+(1/2)(div v_a+t_a) (repaired at t'_1=2).",
+  "open_obligations": "Promotion/dedup against ANA-000 FAB register."
+}

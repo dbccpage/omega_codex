@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/ana301_remaining_obligations_response.md",
+  "name": "HolomorphicHermitianPolarization",
+  "scope": "Connected nonempty open U in C, complex-holomorphic jet map u:U->C^n, fixed Hermitian matrix M of signature (p,q) and radical dimension r_0=n-p-q, with u(z)^H M u(z)=0 identically on U.",
+  "evidence": "Unifies OP-1 stage 2, OP-5, and OP-6: Wirtinger series expansion and two applications of the identity theorem yield u(w)^H M u(z)=0 and dim_C span u(U) <= r_0+min(p,q). Applied to 2D biharmonic R=2 u^H M_5 u (sig (3,2), dim<=2) yielding f''=(az+b)f'''.",
+  "open_obligations": "Lean 4 core can check exact M_5 congruence and AB-POL counterexample; analytic identity-theorem polarization requires a Mathlib-backed complex-analysis formalization."
+}

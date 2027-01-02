@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "46efb320a9e69eb83247db0d974d4bbf8a22fc9efbcb5c84915216982efe966b",
+  "prompt_file": "twoshipswalk4_prompt_tr-009.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-009",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "ANTISKILL-RELY-ON-UNEXECUTED-JSON-PAYLOADS",
+  "kind": "antiskill",
+  "dual": "twoshipswalk4_skill_first-principles-sympy-frame-replay.json",
+  "scope": "Proposed candidate (inert, AuthorityEffect: None): detects treating walk record.json check payloads or malformed HY4 summaries as executed verification receipts without an independent runnable checker.",
+  "evidence": "Walk IV produced zero runnable checker files and 3 malformed rounds (TR-009 plus both HY4 rounds); independent replay in frame_transport_check.py was required to establish 49/49 checks.",
+  "open_obligations": "Requires strict omega.antiskill.candidate.v1 conversion and human admission before any runtime loading."
+}

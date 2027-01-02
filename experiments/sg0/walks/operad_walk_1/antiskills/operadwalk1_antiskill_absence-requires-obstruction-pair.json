@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "3987775d4a20f512f1ed62f0464f7ee34426e5103d09d4bfc798d63158b59298",
+  "prompt_file": "operadwalk1_prompt_tr-010.yaml",
+  "fk_basis": "consolidated from TR-010, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-010",
+  "source": "experiments/sg0/walks/operad_walk_1/corrected_synthesis_tr025.md",
+  "name": "ANTISKILL-ABSENCE-REQUIRES-OBSTRUCTION-PAIR",
+  "kind": "antiskill",
+  "dual": "operadwalk1_skill_ledger-correction-dedup.json",
+  "scope": "Proposed candidate (inert, AuthorityEffect: None): detects requiring a retained obstruction witness pair (x,y) with d(x)!=d(y) as a precondition for AbsenceCertificate.",
+  "evidence": "Matches AB-OBS-002 (TR-010, TR-012, TR-025): when O_{p,d} is empty, no such pair exists.",
+  "open_obligations": "Requires strict omega.antiskill.candidate.v1 conversion and human admission before runtime loading."
+}

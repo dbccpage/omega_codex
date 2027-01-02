@@ -1,0 +1,41 @@
+// L004: Alternating Series
+// Domain: Series Analysis — alternating signs, conditional convergence, error bounds
+// Dependency: L002 (Integral Test) - for general bounded series behavior
+//
+// Mapping:
+//   sheaf AlternatingSequence  -> sequence with alternating signs and monotonically decreasing magnitude
+//   morphism leibniz_test      -> implies convergence
+//   category ConvergenceType   -> distinguishes absolute vs conditional convergence
+//   bundle ErrorBound          -> fibered over N to determine approximation errors
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Alternating Sequence Sheaf
+// ////////////////////////////////////////////////////////////////////////////
+manifold AlternatingSequence : Dim(1) where
+  section term_magnitude : AlternatingSequence
+  section sign_alternator : AlternatingSequence
+  proof sign_flip : forall n, sign(a_{n}) = (-1)^n or (-1)^(n+1)
+  proof decreasing_limit0 : forall n, |a_{n+1}| <= |a_n| and lim(|a_n|) = 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Leibniz Test Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism leibniz_test : AlternatingSequence -> Real where
+  leibniz_test(seq) = sum(seq)
+  proof convergence_guaranteed : forall seq, converges(sum(seq))
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Error Bound Bundle
+// ////////////////////////////////////////////////////////////////////////////
+// The error of the N-th partial sum is bounded by the magnitude of the (N+1)-th term.
+bundle ErrorBound : AlternatingSequence -> Integer where
+  section partial_sum_error : AlternatingSequence
+  proof bound_thm : forall N, |S - S_N| <= |a_{N+1}|
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Convergence Type Category
+// ////////////////////////////////////////////////////////////////////////////
+category ConvergenceType where
+  object AbsolutelyConvergent
+  object ConditionallyConvergent
+  proof riemann_rearrangement : forall seq in ConditionallyConvergent, exists perm, sum(perm(seq)) = any_real

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "a4320a7d67e860b9f1d51866986feca6072fcee84c880aafb3fde7cee1c594e5",
+  "prompt_file": "twoshipswalk4_prompt_tr-002.yaml",
+  "fk_basis": "extracted from TR-002 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-002",
+  "source": "atlas/ANA-200-SR-GR/code/python/frame_transport_check.py",
+  "name": "SG-W4-OP-01-OP-FRAME-DEFECT",
+  "scope": "Position-dependent smooth invertible frame change Lambda(q) acting on smooth frame {v_a}: compute the frame-transport defect O_a = R_a - J_a where R_a = sum_b v_b(Lambda_a^b) and J_a = v'_a(ln|det Lambda|).",
+  "evidence": "Checked in SymPy (49/49 checks pass in frame_transport_check.py) across constant, shear, off-diagonal det>0/det<0, reflection, diagonal diag(1,1+xy), and successive noncommuting frames.",
+  "open_obligations": "Promotion/dedup against ANA-000 FOP register."
+}

@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "ANTISKILL-FLOATING-POINT-OR-UNMUTATED-CHECK",
+  "kind": "antiskill",
+  "dual": "ana301walk_skill_exact-arithmetic-witness-audit.json",
+  "scope": "Proposed candidate (inert, AuthorityEffect: None): detects accepting floating-point approximations, python assert-only checks (disabled under -O), or mutation-free scripts as exact verification receipts.",
+  "evidence": "AW-001/witnesses.py uses exact Q/Q[s]/(s^2-6) arithmetic, raise RuntimeError guards, and 3 explicit mutation checks.",
+  "open_obligations": "Requires strict omega.antiskill.candidate.v1 conversion and human admission before any runtime loading."
+}

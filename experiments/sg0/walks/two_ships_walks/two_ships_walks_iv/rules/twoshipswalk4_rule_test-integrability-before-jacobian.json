@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "158b03b1943da5130a8d87810201710322745d09d7b237c250eb3e35fa4ceaed",
+  "prompt_file": "twoshipswalk4_prompt_tr-005.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-005",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "RULE-TEST-INTEGRABILITY-BEFORE-JACOBIAN",
+  "kind": "rule",
+  "dual": "twoshipswalk4_antirule_frame-implies-jacobian.json",
+  "scope": "Check mixed-partial integrability before interpreting an invertible matrix field Lambda(q) or unit-determinant frame change as a coordinate Jacobian.",
+  "evidence": "Lambda=diag(1, 1+xy) is invertible on a neighborhood of (0,0) yet fails mixed-partial integrability with mismatch y != 0 (TR-005 and frame_transport_check.py).",
+  "open_obligations": "Pair with SG-W4-OP-05 and SG-W4-02."
+}

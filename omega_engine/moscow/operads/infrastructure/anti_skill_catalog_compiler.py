@@ -27,8 +27,8 @@ from omega_engine.moscow.operads.domain.operad.colours import ADMITTED_FINITE_CO
 
 SCHEMA = "omega.oewas.anti_skill_catalog.v1"
 #: New patterns go in the first root. The second holds the earlier estate.
-PATTERN_ROOTS = (Path("omega_engine/moscow/operads/patterns"), Path("omega_engine_operads/patterns"))
-OUTPUT = Path("omega_engine/moscow/operads/patterns/anti_skill_catalog.v1.json")
+PATTERN_ROOTS = (Path("omega_engine/moscow/operads/encyclopedia/patterns"), Path("omega_engine_operads/patterns"))
+OUTPUT = Path("omega_engine/moscow/operads/encyclopedia/patterns/anti_skill_catalog.v1.json")
 FRONTMATTER = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
 COLOURS = frozenset(ADMITTED_FINITE_COLOURS)
 #: The pattern estate types anti-patterns Code -> Witness; a witness is a finding.

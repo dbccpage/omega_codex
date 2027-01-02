@@ -10,6 +10,7 @@ from .engine import NanoEngine, RunConfig, replay
 from .ledger import canonical, sha256_text
 from .prompts import build_prompt_package, load_plan, load_plan_metadata
 from .providers import OpenRouterProvider, RelayProvider, ScriptedProvider, openrouter_endpoints
+from .walk_bundle import build_bundle_from_ledger
 
 DEFAULT_PLAN = Path(__file__).resolve().parents[2] / "the_two_rules" / "plan.md"
 DEFAULT_QUESTION = "Can Aleph and Aperion survive a replacement of witnessed difference and a two-rule world?"
@@ -41,6 +42,10 @@ def main() -> None:
     parser.add_argument("--max-output-tokens", type=int, help="optional completion ceiling")
     parser.add_argument("--max-context-chars", type=int, default=None)
     parser.add_argument("--steps", type=int, default=1, help="number of upcoming steps to attempt")
+    parser.add_argument("--bundle-dir", type=Path, default=None, help="optional directory to emit walk bundle (ddc.jsonl, uts.jsonl, uns.md, category folders, lean4/)")
+    parser.add_argument("--bundle-prefix", default="nanowalk", help="filename prefix for --bundle-dir artifacts")
+    parser.add_argument("--lean-package", default="NanoWalkObligations", help="Lean package/namespace name for --bundle-dir scaffold")
+    parser.add_argument("--no-lean-scaffold", action="store_true", help="skip generating lean4/ obligation scaffold in --bundle-dir")
     args = parser.parse_args()
     if args.max_output_tokens is not None and args.max_output_tokens < 1:
         parser.error("--max-output-tokens must be positive")
@@ -59,6 +64,15 @@ def main() -> None:
                 verification = (settlement or {}).get("verification") or {}
                 print(json.dumps({"step": reservation["step"], "basin": reservation["basin"],
                                   "status": status, "host_check": verification.get("status")}))
+            if args.bundle_dir is not None:
+                summary = build_bundle_from_ledger(
+                    args.ledger,
+                    args.bundle_dir,
+                    prefix=args.bundle_prefix,
+                    with_lean=not args.no_lean_scaffold,
+                    lean_package=args.lean_package,
+                )
+                print(canonical({"mode": "walk_bundle", **summary}))
             return
         metadata = load_plan_metadata(args.plan)
         question = args.question or metadata.get("question") or DEFAULT_QUESTION
@@ -143,6 +157,15 @@ def main() -> None:
             print(canonical(receipt.as_json()))
             if receipt.status in {"cost_overrun", "model_mismatch", "output_overrun"}:
                 raise ValueError(f"relay contract breached at step {step.number}")
+        if args.bundle_dir is not None:
+            summary = build_bundle_from_ledger(
+                args.ledger,
+                args.bundle_dir,
+                prefix=args.bundle_prefix,
+                with_lean=not args.no_lean_scaffold,
+                lean_package=args.lean_package,
+            )
+            print(canonical({"mode": "walk_bundle", **summary}))
     except (ValueError, OSError) as error:
         parser.exit(1, f"{error}\n")
 

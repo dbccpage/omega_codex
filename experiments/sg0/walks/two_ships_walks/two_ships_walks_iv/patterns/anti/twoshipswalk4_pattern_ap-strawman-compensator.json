@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "a4320a7d67e860b9f1d51866986feca6072fcee84c880aafb3fde7cee1c594e5",
+  "prompt_file": "twoshipswalk4_prompt_tr-002.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-002",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "AP-STRAWMAN-COMPENSATOR",
+  "kind": "pattern_anti",
+  "dual": "twoshipswalk4_pattern_hp-replay-from-first-definitions.json",
+  "scope": "Anti-pattern morphism: detects refutations that silently replace a defined frame-dependent quantity (t'_a = sum_c f'^c_{ac}) with a fixed constant (t'=0) and attribute the resulting discrepancy to the target lemma.",
+  "evidence": "TR-002, TR-003, TR-004, TR-006, TR-010, and both HY4 rounds repeated imposed-t' counterexamples while TR-001 already held the positive contraction t'_1=2.",
+  "open_obligations": "Pair with SG-W4-03 for cross-walk prompt auditing."
+}

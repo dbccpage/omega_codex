@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "RULE-SEPARATE-NU-AND-TAU",
+  "kind": "rule",
+  "dual": "ana301walk_antirule_conflate-closure-and-extraction.json",
+  "scope": "Report minimal closure depth nu(d,U,V;O) separately from parameterized extraction depth tau(V;O_{<=n},T,C_{dec}) and from per-step computational cost.",
+  "evidence": "Task F constructs all five separation regimes: language-dependence of tau (T_Delta gives N-3 vs T_ball gives 1), small nu with unbounded tau, finite tau with expensive step, and two distinct nu=infinity cases.",
+  "open_obligations": "Formalize DepthSeparation.lean (AW-002) and wire (nu, tau) tags into Woland/Aleph IR schemas."
+}

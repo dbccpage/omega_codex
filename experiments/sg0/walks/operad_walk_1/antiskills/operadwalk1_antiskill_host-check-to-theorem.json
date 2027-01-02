@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "069cb67afcfc501c5df46166c55744c1d9c5145cd3596f918aa40e96bba3d9a6",
+  "prompt_file": "operadwalk1_prompt_tr-001.yaml",
+  "fk_basis": "consolidated from TR-001, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-001",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "ANTISKILL-HOST-CHECK-TO-THEOREM",
+  "kind": "antiskill",
+  "dual": "operadwalk1_skill_discriminating-refusal-control.json",
+  "scope": "Proposed candidate (inert, AuthorityEffect: None): detects promoting a bounded host fixture status ('checked' on nano-checker/1.0) to a general mathematical theorem.",
+  "evidence": "Matches AB-EIS-002 (TR-001, TR-002, TR-025): 15 checked host fixtures carry is_general_proof=false.",
+  "open_obligations": "Requires strict omega.antiskill.candidate.v1 conversion and human admission before runtime loading."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "5a4e87a13e0dcabd63e9c95b6369c1bdd84dea71e7aadd18acf6543847b21250",
+  "prompt_file": "operadwalk1_prompt_tr-022.yaml",
+  "fk_basis": "extracted from TR-022 and research_report.md / corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-022",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "OP-COHERENCE-PARENTHESIZATION-CHECK",
+  "scope": "Evaluate both parenthesizations of three composable operations on identical records under unchanged demand d and acceptance terms, retaining either the original witness + associator receipt or an exhaustive rejection certificate.",
+  "evidence": "OP-R07 (TR-021, TR-022): declaring an associator operation alone does not establish coherence when report refinement drops d.",
+  "open_obligations": "Construct a finite 3-operation composable triple and test both parenthesizations (research_report.md obligation 2)."
+}

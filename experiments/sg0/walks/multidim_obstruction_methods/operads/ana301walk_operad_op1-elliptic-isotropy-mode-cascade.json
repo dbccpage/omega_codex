@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "EllipticIsotropyModeCascade",
+  "scope": "Four-stage composable pipeline for obstruction hierarchies with indefinite second invariant: (1) leading elliptic filter (four-step analyticity fence), (2) bilinear holomorphic polarization and signature bound, (3) character-independence splitting, (4) optional global singularity filter.",
+  "evidence": "Stages 1 (potential analyticity), 2 (M_5 congruence exact, Goursat verified symbolically, 2D families cross-checked), and 4 (singularity exclusion on R^2) are documented in ANA-301 section 3.3 and CAW-22A.",
+  "open_obligations": "Stage 1 short-time observable analyticity and all-order vanishing remain separate obligations; Stage 3 (O_6 derivation and evaluation on Families 1 and 2) is unverified (CAW-22B)."
+}

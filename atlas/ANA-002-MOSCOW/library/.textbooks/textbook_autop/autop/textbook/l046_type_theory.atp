@@ -1,0 +1,46 @@
+// L046: Type Theory
+// Domain: Logic / Computation — Simple types, Curry-Howard, type inference
+// Dependency: L020 (Category Basics / Logic), L000 (Composition)
+//
+// Mapping:
+//   category TypedSystems      -> simply typed lambda calculus
+//   operator type_inference    -> reconstructs types from terms
+//   morphism curry_howard      -> types ↔ propositions, terms ↔ proofs
+//   manifold TypeSpace         -> space of well-typed terms
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Typed Systems — Simply Typed Lambda Calculus
+// ////////////////////////////////////////////////////////////////////////////
+category TypedSystems where
+  object BaseType
+  object FunctionType
+  object TypeContext
+  proof type_safety : forall well_typed_t, evaluation_preserves_type
+  proof strong_normalization : forall simply_typed_t, all_reduction_sequences_terminate
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Type Inference — Reconstruction
+// ////////////////////////////////////////////////////////////////////////////
+operator type_inference : TypeSpace -> TypeSpace where
+  type_inference(term) = inferred_type
+  proof soundness : forall term, if_inferred_then_well_typed
+  proof decidability : forall term, type_inference_is_decidable
+  proof principal_type : forall typeable_term, exists_most_general_type
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Curry-Howard Correspondence
+// ////////////////////////////////////////////////////////////////////////////
+morphism curry_howard : TypedSystems -> TypedSystems where
+  curry_howard(type) = proposition
+  proof implication_is_function : forall A B, A_implies_B_corresponds_to_A_arrow_B
+  proof modus_ponens_is_application : forall f a, applying_proof_f_to_a_gives_proof_of_B
+  proof composition_is_transitivity : forall f_A_B g_B_C, g_compose_f_proves_A_implies_C
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Type Space — Well-Typed Terms
+// ////////////////////////////////////////////////////////////////////////////
+manifold TypeSpace : Dim(100) where
+  section lambda_term : TypeSpace
+  section application : TypeSpace
+  proof substitution_lemma : forall Gamma x A t s, typing_preserved_under_substitution
+  proof weakening : forall Gamma x A t, adding_unused_variable_preserves_typing

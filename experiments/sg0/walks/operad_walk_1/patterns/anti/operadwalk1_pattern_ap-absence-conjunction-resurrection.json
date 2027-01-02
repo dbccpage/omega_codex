@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "e4db47a76bc0a6be79b84918c578cd9dcb9c618f855b2e4ed63c27c564a836d8",
+  "prompt_file": "operadwalk1_prompt_tr-025.yaml",
+  "fk_basis": "consolidated from TR-025, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-025",
+  "source": "experiments/sg0/walks/operad_walk_1/corrected_synthesis_tr025.md",
+  "name": "AP-ABSENCE-CONJUNCTION-RESURRECTION",
+  "kind": "pattern_anti",
+  "dual": "operadwalk1_pattern_hp-alternative-evidence-constructors.json",
+  "scope": "Anti-pattern morphism: detects narrative syntheses that resurrect a superseded requirement (demanding a retained obstruction pair (x,y) with d(x)!=d(y) as a precondition for AbsenceCertificate).",
+  "evidence": "TR-025's final sentence resurrected TR-010 after TR-012 had already refuted it; corrected in corrected_synthesis_tr025.md.",
+  "open_obligations": "Pair with AB-OBS-002 and AB-EIS-001."
+}

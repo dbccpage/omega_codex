@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "5c47a8f6a1fc8d7a5b40d21069aedd9275b3559eb73fd54264e79161dfa45bb6",
+  "prompt_file": "operadwalk1_prompt_tr-016.yaml",
+  "fk_basis": "extracted from TR-016 and research_report.md / corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-016",
+  "source": "experiments/sg0/walks/operad_walk_1/corrected_synthesis_tr025.md",
+  "name": "OP-EPISTEMIC-ACTION-SELECTOR",
+  "scope": "Select between the two primitive transformations (RemoveObstruction on Witness, BuildStructure on AbsenceCertificate) via the epistemic Investigate step on Unknown without introducing a third primitive transformation law.",
+  "evidence": "OP-R04 (TR-004, TR-016, TR-018, corrected_synthesis_tr025.md): resolves the 'otherwise build structure' fork cleanly by separating Witness/Exhausted/Unknown.",
+  "open_obligations": "Formalize epistemic admission preconditions for RemoveObstruction and BuildStructure."
+}

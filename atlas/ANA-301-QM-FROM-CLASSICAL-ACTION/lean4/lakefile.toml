@@ -1,8 +1,22 @@
 name = "ANA301"
 version = "0.1.0"
-defaultTargets = ["MultidimObstruction", "MultidimRigidity"]
+defaultTargets = [
+  "MultidimObstruction",
+  "MultidimRigidity",
+  "ConeExhaustion",
+  "ParametricExhaustion",
+  "DepthSeparation",
+  "PolarizationAndGoursat",
+]
 
 [[lean_lib]]
 name = "MultidimObstruction"
 srcDir = "."
-roots = ["MultidimObstruction", "MultidimRigidity"]
+roots = [
+  "MultidimObstruction",
+  "MultidimRigidity",
+  "ConeExhaustion",
+  "ParametricExhaustion",
+  "DepthSeparation",
+  "PolarizationAndGoursat",
+]

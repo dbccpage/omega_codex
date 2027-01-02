@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "integrated from Research Walk 001 README into the consolidated response to this prompt",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/README.md",
+  "name": "A3-FIXED-ENDPOINT-NEGLECT",
+  "scope": "Reject evaluating Delta_x a/a at the fixed endpoint x=y instead of along the moving central ray x=X(t,y,0).",
+  "evidence": "Evaluating at x=y drops the central-ray shift -(1/120) grad V . grad(Delta^2 V), changing the I_15 coefficient from -1/168 to +1/420 (exact rational check in MultidimObstruction.lean).",
+  "open_obligations": "Audit the moving-ray evaluation locus through order O(t^4) before deriving O_6 at order O(t^6)."
+}

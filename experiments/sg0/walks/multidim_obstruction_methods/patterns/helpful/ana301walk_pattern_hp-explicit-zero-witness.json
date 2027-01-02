@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "ccd9d7cb340934aab0ac2cb499eb06e7e2614096f04a93db57dd4ce5f60bc9e8",
+  "prompt_file": "ana301walk_prompt_remaining-obligations.yaml",
+  "fk_basis": "reported in the consolidated response to this prompt (AW-001)",
+  "step": "ANA-301-remaining-obligations",
+  "source": "experiments/multidim_obstruction_methods/AW-001/response.md",
+  "name": "HP-EXPLICIT-ZERO-WITNESS",
+  "kind": "pattern_helpful",
+  "dual": "ana301walk_pattern_ap-exhaustion-failure-as-counterexample.json",
+  "scope": "Helpful pattern morphism: separate necessity for a specific proof method from necessity for the theorem; assert non-rigidity only with an explicit nonzero counterexample checked in exact arithmetic.",
+  "evidence": "All non-rigidity regions in Task D carry explicit exact witnesses: b=0 (x^3-3xy^2), c=-3/4 (|x|^2 x), (-2,1,0) (x^4-y^4), (-2,1,-1/4) ((x^4-y^4)+(1/4)(x^4-6x^2y^2+y^4)).",
+  "open_obligations": "Formalize these witnesses in ParametricExhaustion.lean (AW-002)."
+}

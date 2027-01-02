@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "4ef78c5786165bea699c2a9592bc18c072d27d5e4cf6a8b5a2d9cfe994dacbe7",
+  "prompt_file": "twoshipswalk4_prompt_tr-001.yaml",
+  "fk_basis": "extracted from TR-001 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-001",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-03-AB-HIDDEN-COMPENSATOR",
+  "scope": "Reject both directions of compensator error: (a) defining a compensating term does not show it was already present; (b) declaring a term 'hidden additional structure' without checking the stated definition. Before accepting a counterexample, verify instantiated definitions, hypotheses, and operators match the target proposition.",
+  "evidence": "In Walk IV, prompt.md defined t_a := sum_c f_{ac}^c in both frames (giving t'_1=2 in TR-001); later refuting rounds (TR-002, TR-003, TR-004, TR-006, TR-010, HY4) imposed t'=0 or t'=Lambda t instead.",
+  "open_obligations": "Priority for promotion/dedup vs FAB-11 (demand substitution)."
+}

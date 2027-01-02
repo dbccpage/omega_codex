@@ -1,0 +1,47 @@
+// L074: Quantum Error Correction
+// Domain: Quantum Computing — Stabilizer codes, syndrome measurement, toric code
+// Dependency: L058 (Quantum Mechanics), L044 (Tensor Products)
+//
+// Mapping:
+//   operator stabilizer_code    -> [[n,k,d]] code with stabilizer group S
+//   morphism syndrome_measure   -> maps error to syndrome bits
+//   operator error_correction   -> applies recovery operator from syndrome
+//   category QECCodes           -> phase-flip, Steane, toric, surface codes
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Stabilizer Code — [[n,k,d]]
+// ////////////////////////////////////////////////////////////////////////////
+operator stabilizer_code : HilbertSpace -> HilbertSpace where
+  stabilizer_code(n, k, d) = code_space
+  proof code_space : forall S, codespace_eq_intersection_plus_1_eigenspaces
+  proof distance : forall E weight_lt_d, E_not_in_normalizer_minus_S
+  proof hamming_bound : forall n k d, 2_pow_n_minus_k_geq_sum_binom_n_j
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Syndrome Measurement — Error Detection
+// ////////////////////////////////////////////////////////////////////////////
+morphism syndrome_measure : HilbertSpace -> HilbertSpace where
+  syndrome_measure(rho_errored) = syndrome_bits
+  proof deterministic : forall single_error, syndrome_uniquely_identifies_qubit
+  proof phase_flip_code : forall Z_error_on_qubit_i, syndrome_table_identifies_i
+  proof nondestructive : forall measurement, preserves_logical_information
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Error Correction — Recovery
+// ////////////////////////////////////////////////////////////////////////////
+operator error_correction : HilbertSpace -> HilbertSpace where
+  error_correction(rho_errored, syndrome) = rho_corrected
+  proof idempotent : forall corrected_rho, correction_of_corrected_eq_corrected
+  proof threshold_theorem : forall p_lt_p_threshold, arbitrarily_low_logical_error_achievable
+  proof z_squared_identity : forall Z_correction, Z_sq_eq_I_so_reapply_corrects
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. QEC Codes
+// ////////////////////////////////////////////////////////////////////////////
+category QECCodes where
+  object PhaseFlipCode
+  object SteaneCode
+  object ToricCode
+  object SurfaceCode
+  proof transversality : forall clifford_gate, can_be_applied_bitwise_on_code
+  proof magic_state_distillation : forall non_clifford_gate, requires_ancilla_factory
