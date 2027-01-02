@@ -13,7 +13,7 @@ Per-file list (path / bytes / full blob SHA at base / disposition): `crosswalk_a
 Group counts below are from `git ls-tree -r -l` at base (they reconcile to 4,066; the census §2 subtree table differs by one file in the small root-level groups — ls-tree at base governs).
 
 | Group | Files | Bytes | Disposition |
-|---|---:|---:|---|
+| --- | ---: | ---: | --- |
 | `receipts/` | 1,576 | 21,075,220 | **held** — run history (verdict JSONs, stdout/stderr logs, `.snapshot` source copies, predecessor-tree copies); not mathematics; not covered by absorption (DELETION_LEDGER §H1) |
 | `skills/` | 627 | 2,826,406 | cited-in-paper-only (paper §6.4, group level); **held** — content estate, not absorbed |
 | `domain/` | 473 | 750,587 | cited-in-paper-only (paper §§2.3, 6; `domain/operad/law_audit.py` cited by name, ANA054-C19); **held** — Python declarations have no staged declaration-level owner |
@@ -46,7 +46,7 @@ Root files named in census §9 as content-unfetched (5 files: two `patterns/help
 Per-file list: `crosswalk_appendix_trees23_code.md`. Full inventory (path/bytes/blob SHA) is in census tree2_3, Tree 2 table; identical at pin and base.
 
 | Group | Files | Disposition |
-|---|---:|---|
+| --- | ---: | --- |
 | Core-named modules (`canon.rs`, `compose.rs`, `graph.rs`, `planar.rs`, `subcolour.rs`, `types.rs`, `operad_canon.rs`, `operads_lib.rs`, `lib.rs`) | 9 | **held** — content NOT ESTABLISHED (census tree2_3); three competing roots among them; no declaration-level coverage. D1 may supersede — PENDING |
 | `mergedrust.rs` (240,881 B) | 1 | **held** — content NOT ESTABLISHED; declaration-level duplication vs split modules NOT ESTABLISHED |
 | Runtime/inventory (`operad_runtime.rs`, `op_inventory.rs`, `operad_canon.json`) | 3 | **held** — content NOT ESTABLISHED |
@@ -57,7 +57,7 @@ Per-file list: `crosswalk_appendix_trees23_code.md`. Full inventory (path/bytes/
 Per-file list: `crosswalk_appendix_trees23_code.md`. Group counts from census tree2_3, Tree 3.
 
 | Group | Files | Disposition |
-|---|---:|---|
+| --- | ---: | --- |
 | `mergedrust.rs` (1,917,294 B) | 1 | **held** — content NOT ESTABLISHED |
 | `wf06…wf51` workflow-numbered files (incl. `_1` variants) | 81 | **held** — content NOT ESTABLISHED |
 | Other `_1`/`_2` divergent duplicates (non-`wf`) | (included across groups; 74 suffixed files total in tree) | **held** — content NOT ESTABLISHED; no authority marker between variants |
@@ -78,7 +78,7 @@ Group rows follow the census's own grouping, whose categories overlap (a `wf` fi
 Review-only; outside deletion scope. All 11: **cited-in-paper-only** (paper §§2.5, 9.1).
 
 | File | Cited for |
-|---|---|
+| --- | --- |
 | `generator.yaml` | `OP-GENERATOR-NO-OPERAD-CLAIM`; `composition_and_operad_firewall`; GEN-L0…L5 (all "needed") |
 | `meta.yaml` | `composition_firewall`; META-L0…L13 (all "needed"), incl. META-L5 |
 | `constructor.yaml` | CON-L0…L3 (all "needed"); "not Operators in the strict admitted-input sense" naming note |
@@ -97,7 +97,7 @@ Review-only; outside deletion scope. All 11: **cited-in-paper-only** (paper §§
 Review-only; outside deletion scope. Full per-file census (path/size/blob/role/coverage) is census tree7's own table; dispositions here are by family.
 
 | Family | Files | Disposition |
-|---|---:|---|
+| --- | ---: | --- |
 | `omega_operads_*` contract pairs (planar, operad_runtime, estate, graph, lib, workflow, policy, immune_guards, immune_ports, skill_garden) | 20 | **cited-in-paper-only** — existing `omega_operads` Rust crate's contracts; substitution delegated to that owner (paper §§3, 9.2). **already-owned-by** crate `omega_operads` in substance: ANA-054 builds nothing here |
 | Operad/composition-matched packets (`omega_types_operad`, `omega_types_monoidal_types`, `omega_types_category{,_base,_errors}`, `omega_types_coherence_*`, `omega_types_morphism_id`, `omega_types_operator_signature`, `omega_types_mcts_scheduler`) | 22 (census selection §2) | **cited-in-paper-only**; `omega_types::operad` recorded as a second, unreconciled owner (ANA054-C33) |
 | Symbol Game composition packets (`simplicial_composition_record`, `simplicial_boundary_report`, `skill_operand`) | 6 (3 pairs) | **cited-in-paper-only** — ∂² = 0 packet pair (ANA054-C32, supplied) and operand colour-gate |
@@ -110,7 +110,7 @@ Review-only; outside deletion scope. Full per-file census (path/size/blob/role/c
 Per-file list: `crosswalk_appendix_trees23_code.md`.
 
 | Group | Files | Disposition |
-|---|---:|---|
+| --- | ---: | --- |
 | `moscow/operads/Cargo.toml`, `src/subcolours.rs` | 2 | **absorbed-into** `rust/` (`ana054_operads`); deleted in PR #1771 (`DELETION_EXECUTION.md`) |
 | `moscow/operads/src/lib.rs`, `src/parity.rs`, `src/woland_swarm_operad.rs`, `tests/parity_vectors.rs`, `tests/woland_swarm_operad.rs` | 5 | **absorbed-into** `code/` (`omega_moscow_operads` crate, re-exporting `ana054_operads::subcolours`); `code/rust/omega_engine/` deleted (2026-12-28) |
 
@@ -123,7 +123,7 @@ Per-file list: `crosswalk_appendix_trees23_code.md`.
 ## 10. Summary counts
 
 | Tree | Files | Absorbed | Already-owned | Cited-only | Held | Deleted-ledgered |
-|---|---:|---:|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 `omega_engine_operads/` | 4,066 | 0 | 0 | (groups, §1) | 4,066 | 0 |
 | 2 `operad_canon/` | 23 | 0 | 0 | 0 | 23 | 0 |
 | 3 `pfp_operads/` | 175 | 0 | 0 | 0 | 175 | 0 |

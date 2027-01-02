@@ -1,16 +1,13 @@
 # When does classical action give an exact quantum wave?
 
-**Jeremy H. Carroll**
-
-*Point-source transport, a one-dimensional classification, and two boundary problems*
-
-Research manuscript · Version 0.3 · 20 November 2026
+**Author:** Jeremy H. Carroll
+**Subtitle:** Point-source transport, a one-dimensional classification, and two boundary problems
+**Version:** v0.3 0.3
+**Date:** 2027-01-01
 
 ## Abstract
 
 Consider a particle on a line with constant mass and a real, time-independent potential. Launch classical trajectories from a point, transport a locally uniform density in initial momentum, and multiply its square root by the exponential of the classical action. I prove that this direct branch solves the Schrödinger equation locally for every source at short times if and only if the potential is at most quadratic. Testing only the ray with zero initial momentum at each source suffices. The first amplitude-curvature coefficient detects the fourth derivative of the potential. When that derivative vanishes throughout the interval, a second coefficient detects the square of the third derivative. For a quartic potential the defect on the central ray is exact for every time on its regular branch and cannot be eliminated over a time interval by any fixed smooth positive central weight. The argument permits position-dependent branch amplitudes. Its conclusion concerns a single branch in the original physical coordinates. A Gaussian state, a Dirichlet interval and a finite potential step illustrate how preparation, boundary conditions and branch summation change the question.
-
-<a id="the-claim-under-examination"></a>
 
 ## 1. Introduction
 
@@ -27,8 +24,6 @@ Madelung obtained the phase and density equations by writing the wave in polar f
 Semiz and Düztaş begin with a propagator of the form $f(t-t_0)e^{iS_{\rm cl}/\hbar}$ and derive a potential at most quadratic in position, with coefficients that may depend on time. Their prefactor has zero spatial curvature by construction. In Theorem 3.1 the potential is stationary, but classical transport determines the prefactor $J^{-1/2}$, which may vary with the arrival position. Even a nonconstant affine amplitude is harmonic on a one-dimensional patch. The theorem derives the restriction on the potential from the following local test. At each source one checks the endpoint reached from rest for all sufficiently short times. The curvature at that endpoint uses neighbouring trajectories. [Semiz and Düztaş, eq. (4)](https://arxiv.org/pdf/quant-ph/0608211)
 
 Short-time expansions themselves have a longer history. Makri and Miller give terms through order $t^3$ in the short-time action, and de Gosson and Hiley obtain an $O(t^2)$ estimate for the quantum potential of a point-source propagator. The contribution here is the converse for the specified transported branch. Its $t^2$ curvature coefficient first forces $V^{(4)}$ to vanish on the interval. Only then does the $t^4$ coefficient exclude a genuine cubic. Priority for this precise one-ray-per-source statement remains open. [Makri and Miller](https://doi.org/10.1016/0009-2614(88)80058-7) · [De Gosson and Hiley, eq. (26)](https://arxiv.org/pdf/1304.4771)
-
-<a id="what-one-branch-supplies"></a>
 
 ## 2. What one branch supplies
 
@@ -72,8 +67,6 @@ $$
 \tag{2}
 $$
 At the origin the ratio is $-\hbar^2/(4m\sigma^2)$. This refutes the broad normalized-density interpretation of the printed lemma. A position delta source is a different preparation, which we analyze next.
-
-<a id="point-source-classification"></a>
 
 ## 3. A classification for direct point-source branches
 
@@ -154,8 +147,6 @@ For the pure cubic $V(x)=Bx^3/6$ launched at $y=p=0$, $X=0$ is an equilibrium. I
 
 The quantifier over sources is also necessary. For $V(x)=\lambda x^6$ with $\lambda>0$, the derivatives of orders two through four vanish on the equilibrium ray released from $y=0$. There (6) gives $J=t/m$ and $W=Z=0$, so the local residual at its endpoint is zero for every $t>0$. At any source $y\ne0$, (8) instead gives $a_{xx}/a=9\lambda y^2t^2/m+o(t^2)$. A test confined to that one equilibrium would accept a nonquadratic potential.
 
-<a id="a-point-source-in-a-quartic-potential"></a>
-
 ## 4. A point source in a quartic potential
 
 **Proposition 4.1 (an exact central-ray defect).** Take $V(x)=\lambda x^4$, $\lambda>0$, and launch at $y=0$. On the regular central ray $p=0$, for flat weight,
@@ -176,8 +167,6 @@ The flat case gives (10). To have equality to zero on an interval would require 
 
 A smooth weight constant near zero can be cut off away from the central ray and normalized in $L^2(dp)$. Its transported *position density* tends weakly to $\delta_0$ as $t\downarrow0$, since $X(t,0,p)\to0$ on its compact momentum support. This is a genuine classical point-source preparation. The delta initial value of a *wave kernel* is an operator identity with a prescribed source measure. Proposition 4.1 makes no choice about other rays reaching the endpoint, or their relative phases.
 
-<a id="from-a-branch-to-an-evolution-operator"></a>
-
 ## 5. From a branch to an evolution operator
 
 For finitely many branches in the same potential, $\mathcal S(\sum_j\psi_j)=\sum_j\mathcal S\psi_j$. Exactness of every summand is sufficient. The necessary and sufficient condition is that the residuals sum to zero. For example, on the line take zero phases and potential and let $a_1=2+\cos x$, $a_2=2-\cos x$. The densities are positive and stationary. The individual residuals are nonzero functions with opposite signs, and their sum is zero. The resulting constant wave is a local solution. This example and Theorem 3.1 can both hold because they quantify over different objects. [Finite-sum derivation DER-15101](../../../../dag/derivations/integration/tfqm/classical_action_wave.md)
@@ -191,8 +180,6 @@ $$
 \tag{12}
 $$
 **Proof.** Differentiating $U(-s)w(s)$ gives $U(-s)r(s)/(i\hbar)$. Integrate from zero to $t$, multiply by $U(t)$, and use its norm preservation and the triangle inequality. This standard variation-of-constants estimate gives an upper bound for a specified state. A pointwise branch residual alone gives no lower bound for the error of a sum in this norm.
-
-<a id="gaussian-error"></a>
 
 ### 5.1 A Gaussian benchmark with a sharp initial rate
 
@@ -220,11 +207,37 @@ d_{\rm ray}^2(t)=\min_{\alpha\in\mathbb R}\|U(t)f-e^{i\alpha}f\|_2^2
 $$
 At small positive $\theta$, the phase-minimized distance has slope $1/\sqrt2$, while the fixed-phase distance in (14) has slope $\sqrt3/2$. Multiplying a wave by a constant phase leaves its position density unchanged.
 
-![Panel A compares an ensemble with every initial momentum zero to the spreading free Gaussian at dimensionless time one. Panel B plots the fixed-phase wave distance and its residual bound.](docs/figures/gaussian_transport.png)
+**A. Classical transport, $p = 0$** — Dimensionless position density $\sigma|\psi|^2$ on $x/\sigma \in [-6, 6]$:
+
+| Position $x/\sigma$ | Classical density ($\frac{1}{\sqrt{2\pi}}e^{-x^2/(2\sigma^2)}$) | Free Schrödinger, $\theta = 1$ ($\frac{1}{\sqrt{10\pi}}e^{-x^2/(10\sigma^2)}$) |
+| ---: | ---: | ---: |
+| $-6$ | $0.0000$ | $0.0049$ |
+| $-4$ | $0.0001$ | $0.0360$ |
+| $-2$ | $0.0540$ | $0.1196$ |
+| $-1$ | $0.2420$ | $0.1614$ |
+| $0$ | $0.3989$ | $0.1784$ |
+| $+1$ | $0.2420$ | $0.1614$ |
+| $+2$ | $0.0540$ | $0.1196$ |
+| $+4$ | $0.0001$ | $0.0360$ |
+| $+6$ | $0.0000$ | $0.0049$ |
+
+**B. Fixed-phase wave error** — $L^2$ distance on $\theta = \hbar t / (4m\sigma^2) \in [0, 2]$:
+
+| Time $\theta$ | Residual bound ($\frac{\sqrt{3}}{2}\theta$) | Fixed-phase distance ($\sqrt{2 - 2\operatorname{Re}(1 + i\theta)^{-1/2}}$) |
+| ---: | ---: | ---: |
+| $0.00$ | $0.0000$ | $0.0000$ |
+| $0.20$ | $0.1732$ | $0.1707$ |
+| $0.40$ | $0.3464$ | $0.3281$ |
+| $0.60$ | $0.5196$ | $0.4639$ |
+| $0.80$ | $0.6928$ | $0.5764$ |
+| $1.00$ | $0.8660$ | $0.6680$ |
+| $1.20$ | $1.0392$ | $0.7422$ |
+| $1.40$ | $1.2124$ | $0.8026$ |
+| $1.60$ | $1.3856$ | $0.8524$ |
+| $1.80$ | $1.5588$ | $0.8937$ |
+| $2.00$ | $1.7321$ | $0.9286$ |
 
 *Figure 1.* Panel A starts both predictions with the same Gaussian density and assigns $p=0$ to every classical trajectory. At $\theta=1$ the classical and quantum widths are $\sigma$ and $\sqrt5\,\sigma$. Panel B fixes the phase by the common initial wave and the stated Hamiltonian. It plots (14) and its upper bound (13), which have the same initial slope. Equation (14a) gives the distance when a relative global phase is free. [Figure source](code/plot_gaussian.py)
-
-<a id="the-box-as-a-propagator"></a>
 
 ## 6. The box as a propagator
 
@@ -250,8 +263,6 @@ K_z(x,y)
 \tag{15}
 $$
 For $\epsilon>0$ the Gaussian tails and the damped sine coefficients give absolute convergence. In the sine basis the limit multiplies each coefficient by $e^{-iE_nt/\hbar}$, $E_n=\hbar^2(n\pi/L)^2/(2m)$. Completeness, Parseval and dominated convergence on the squared coefficients give the strong limit for every input. The factors have unit modulus, equal one at zero and multiply under addition of times. Differentiating the expansion on the stated domain gives the strong solution. Conversely each coefficient of a strong solution solves the same scalar initial-value problem, giving uniqueness. The initial kernel is $\delta(x-y)$ as a distribution. Real-time pointwise convergence of the undamped image series is unnecessary for this argument. [Image construction and its propagator checks](https://arxiv.org/abs/1302.1906)
-
-<a id="a-common-energy-at-the-potential-step"></a>
 
 ## 7. A common energy at the potential step
 
@@ -279,8 +290,6 @@ r=\frac{1-q}{1+q},\qquad \tau=\frac{2}{1+q}.
 $$
 Substitution of (17) into the current $j=(\hbar/m)\operatorname{Im}(\overline\psi\,\partial_x\psi)$ gives the independent check $|r|^2+q|\tau|^2=1$. For the momenta above, $r=1/4$ and $\tau=5/4$. The factor $q$ explains how a transmitted amplitude greater than one can conserve current. These statements use $0<q<1$ and an outgoing propagating wave on the right.
 
-<a id="what-restores-exactness-for-a-general-positive-density"></a>
-
 ## 8. What restores exactness for a general positive density?
 
 Equation (1) gives a conditional positive reconstruction. Define $Q=-\hbar^2\Delta a/(2ma)$. If $C=0$ and $H+Q=0$, then $\mathcal S\psi=0$. Conversely a smooth nonzero exact wave with a local real phase satisfies these two real equations. Patches containing nodes or nontrivial phase circulation require additional global terms.
@@ -296,15 +305,11 @@ Varying $\phi$ gives $-C$ after integration by parts. With $a=\sqrt\rho$, the la
 
 The finite comparison is informative on its own terms. On a periodic ring of at least three sites, set $G=\sum_j(a_{j+1}-a_j)^2$ and $L_j=a_{j-1}-2a_j+a_{j+1}$. Changing one entry by $e$ gives $\Delta G=-2L_je+2e^2$ and $\Delta(a_j^2)=2a_je+e^2$. At $a_j>0$ the linear coefficient ratio is $-L_j/a_j$. A continuum dynamics would additionally require a lattice scaling, convergence of variations and the physical coefficient. [Finite Fisher variation, DER-336](../../../../dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md)
 
-<a id="conclusion"></a>
-
 ## 9. Discussion and conclusion
 
 For a stationary scalar potential on a line the classical flow gives a decisive local test. Launch from every source with locally uniform momentum weight and evaluate the transported branch near the ray released from rest. Vanishing of the second-order curvature coefficient forces a cubic or lower potential. Vanishing of the fourth-order coefficient within that class forces a quadratic or lower potential. For a quadratic potential the force is at most linear in position. Its affine endpoint map explains the converse directly.
 
 The Gaussian puts a Hilbert-space size on a failed state prediction. The box and step illustrate two ways a construction can succeed after its boundary terms are fixed. The open implication for the broader reconstruction is whether a specified sum of all relevant branches, or a specified fixed-energy transformation with its measure and operator domain, yields the same evolutions for all initial states. Theorem 3.1 settles the direct, flat-weight, original-coordinate question in one dimension. The hypotheses of that theorem do not cover time-dependent potentials, general weights, caustics, other spatial dimensions or a change of independent variable. The relativistic and measurement claims in the source article lie outside this analysis.
-
-<a id="endpoint-check"></a>
 
 ## Appendix A. An independent calculation from the endpoint action
 
