@@ -1,0 +1,950 @@
+{
+ "claims": [
+  {
+   "binding_integrity": "VALIDATED",
+   "claim": "Q-DUAL",
+   "evidence_integrity": "VERIFIED",
+   "evidence_reference": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md",
+   "invalid_reasons": [],
+   "mathematical_verification": "WRITTEN_PROOF",
+   "mechanized_authority": "NONE",
+   "node": "DER-45001",
+   "route_validity": "NO_ROUTE",
+   "semantic_correspondence": "REVIEWED"
+  },
+  {
+   "binding_integrity": "VALIDATED",
+   "claim": "Q-PATH",
+   "evidence_integrity": "VERIFIED",
+   "evidence_reference": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py",
+   "invalid_reasons": [],
+   "mathematical_verification": "NUMERICAL_CHECK",
+   "mechanized_authority": "NONE",
+   "node": "DER-45004",
+   "route_validity": "UNATTESTED",
+   "semantic_correspondence": "REVIEWED"
+  },
+  {
+   "binding_integrity": "VALIDATED",
+   "claim": "Q-SAT",
+   "evidence_integrity": "VERIFIED",
+   "evidence_reference": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py",
+   "invalid_reasons": [],
+   "mathematical_verification": "NUMERICAL_CHECK",
+   "mechanized_authority": "NONE",
+   "node": "DER-45003",
+   "route_validity": "UNATTESTED",
+   "semantic_correspondence": "REVIEWED"
+  },
+  {
+   "binding_integrity": "VALIDATED",
+   "claim": "Q-WITNESS",
+   "evidence_integrity": "VERIFIED",
+   "evidence_reference": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py",
+   "invalid_reasons": [],
+   "mathematical_verification": "NUMERICAL_CHECK",
+   "mechanized_authority": "NONE",
+   "node": "DER-45002",
+   "route_validity": "UNATTESTED",
+   "semantic_correspondence": "REVIEWED"
+  }
+ ],
+ "dag_files": [
+  "dag/v2/nodes/36/der-45001.json",
+  "dag/v2/nodes/8d/der-45002.json",
+  "dag/v2/nodes/f2/der-45003.json",
+  "dag/v2/nodes/39/der-45004.json",
+  "dag/v2/edges/2c/edge__der-45001__derives__der-45002.json",
+  "dag/v2/edges/fc/edge__der-45002__derives__der-45003.json",
+  "dag/v2/edges/4d/edge__der-45002__derives__der-45004.json",
+  "dag/v2/edges/09/edge__der-45003__derives__der-45004.json"
+ ],
+ "dag_pin": "dd11a4608644d10bb5129b2f03b934afa435d4451480e4c85f7a34950851813e",
+ "generator_sha256": "7addf6c9c2e6411227235802fbda78c1425e419e7b528f2b617a623fe6bc50ce",
+ "legacy_parity": [
+  {
+   "claim": "A1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "A2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "A3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "A4",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "A5",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "A6",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "A7",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "B1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "B2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "B3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "B4",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4a",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4b",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4c",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4d",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4e",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4f",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4g",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4h",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4i",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4j",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4k",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "C4l",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D4",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D5",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D6",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D7",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D8",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "D8a",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E-LIMITS",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E3-general",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E4",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E4-commutator",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E4-general",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E4-second",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E5",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E6",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E7",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E8",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "E9",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "EP-ALG",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "EP-DEFER",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "EP-LINDBLAD",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "EP-LOC",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "EP-MIN",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "EP-ROW",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "EP-XX",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "F1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "F2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "F3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "G1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "G2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "G3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "G4",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H2",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H3",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H4",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H5",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H6",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H7",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H8",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "H9",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "NUM1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "yaml"
+   ]
+  },
+  {
+   "claim": "P001-D1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "P001-DP1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "P001-G1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "P001-L1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "P001-R1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "P001-S1",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "P4-7",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "PO-000",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Q-CYCLE",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Q-DUAL",
+   "disposition": "PROJECTED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Q-K23",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Q-LEAN",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Q-PATH",
+   "disposition": "PROJECTED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Q-SAT",
+   "disposition": "PROJECTED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Q-WITNESS",
+   "disposition": "PROJECTED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "Requirement",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md"
+   ]
+  },
+  {
+   "claim": "V65-CUMULANT",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-DENSITY",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-EXTENSION",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-METRIC",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-OBSERVABILITY",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-PHASE",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-PREDICTION",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-PURE",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V65-SUPPORT",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V66-APPLICATIONS",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V66-ONSET",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V68-CANCELLATION",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V68-LOCAL-ZERO",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V68-PHYSICAL",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V69-JORDAN",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V69-SELECTOR",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V6914-CENTER",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V6914-TRACE",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V6924-SCALED-CLIFFORD-LGGR",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V6925-COSINE-TAYLOR-WINDOW",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V6925-CUT-ENTROPY",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V6926-EXACT-RING-CONTROLS",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  },
+  {
+   "claim": "V6926-SIGNED-CYCLE-ONSET",
+   "disposition": "CARRIED_UNRESOLVED",
+   "in_ledgers": [
+    "md",
+    "yaml"
+   ]
+  }
+ ],
+ "paper": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
+ "paper_sha256": "091b13386f2565014451dfcf6d6c4807338790f096447316ab8ace467adf643e",
+ "spec_version": "006-v3.2/1"
+}
