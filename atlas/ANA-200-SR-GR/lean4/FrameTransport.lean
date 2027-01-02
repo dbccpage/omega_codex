@@ -11,7 +11,7 @@ the core `grind`/`decide` tactics, as in ANA-301's
 the package lakefile.  Compile it module-by-module before citing any
 declaration here as Lean-checked; until then the evidence class of
 these results is "written proof + exact SymPy checker"
-(`code/python/frame_transport_check.py`, 48/48), not "Derived [Lean 4]".
+(`code/python/frame_transport_check.py`, 49/49), not "Derived [Lean 4]".
 
 Content.  The analytic content of Lemma 2.2 (structure functions,
 divergences, Jacobi's formula) is discharged in the paper and the SymPy
@@ -32,7 +32,7 @@ and the affine repair `T_Lambda t = Lambda * t - O (Lambda)` composes:
 `T_M (T_Lambda t) = T_{M * Lambda} t`.  In the analytic setting the two
 hypotheses are proved in ANA-200 section TS-IV and checked exactly by
 the Python checker.  No covariance statement is assumed anywhere.
-Concrete rational instances (shear, TR-001) are `decide`-checked.
+Concrete rational instances (shear, TR-001) are drafted `decide` proofs; compilation owed.
 -/
 
 namespace FrameTransport
@@ -130,7 +130,7 @@ theorem repair_comp (Lam M : Mat2) (DL DM DML : DerivData) (t : Vec2)
   simp [repair, obstruction, vsub, vadd, Mat2.apply, Mat2.mul] at hO ⊢
   constructor <;> grind
 
-/-! ## Concrete rational instances (decide-checked arithmetic) -/
+/-! ## Concrete rational instances (drafted decide proofs; compilation owed) -/
 
 /-- Shear counterexample data: `R = (1, 0)`, `J = (0, 0)`, so
 `O = (1, 0)` and the ordinary-lift defect at `psi = 1` is `O_1 / 2`. -/

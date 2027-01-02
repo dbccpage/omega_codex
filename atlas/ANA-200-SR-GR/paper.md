@@ -1522,9 +1522,13 @@ What the walk's counterexamples actually test is a *different* primed
 operator: every refuting round imposes \(t' = 0\) (or \(t' = \Lambda t\))
 in the primed frame, contradicting the definition — for the shear,
 the defined value is \(t'_1 = -1\), not \(0\). The consolidation
-therefore **reinstates Lemma 2.2 as stated**, with one clarifying
-hypothesis made explicit wherever it is cited: *\(t\) is the
-structure-function trace in both frames.* The review verdict
+therefore **reinstates Lemma 2.2 as stated**, with the frame
+hypotheses made explicit wherever it is cited: *the frame is smooth,
+pointwise linearly independent and involutive, with uniquely defined
+structure functions, and \(t\) is the structure-function trace in
+both frames* (see the Scope paragraph of TS-IV.2, including the
+non-extension to redundant generators and non-involutive
+distributions). The review verdict
 "the proposed identity is not established by its stated hypotheses"
 is **refuted for the lemma as stated in `prompt.md`**; it is correct
 only for the ordinary lift (TS-IV.3), which is not the lemma's
@@ -1549,8 +1553,8 @@ Frame-change brackets (all derivative-of-\(\Lambda\) terms displayed):
 \[
 f'_{ab}{}^c = \sum_{d,e,g} \Lambda_a{}^d \Lambda_b{}^e f_{de}{}^g
 (\Lambda^{-1})_g{}^c
-+ \sum_{g,d} (\Lambda^{-1})_g{}^c\, v'_a(\Lambda_b{}^g)
-- \sum_{g,e} (\Lambda^{-1})_g{}^c\, v'_b(\Lambda_a{}^g),
++ \sum_g (\Lambda^{-1})_g{}^c\, v'_a(\Lambda_b{}^g)
+- \sum_g (\Lambda^{-1})_g{}^c\, v'_b(\Lambda_a{}^g),
 \]
 
 and \(\operatorname{div} v'_a = \sum_b \Lambda_a{}^b
@@ -1571,8 +1575,14 @@ D'_a\bigl(|\det\Lambda|^{-1/2}\psi\bigr)
 \quad\text{for every smooth } \psi.
 \]
 
-Scope: one coordinate chart; \(\Lambda = \Lambda(q)\) smooth and
-invertible; Schrödinger / half-density presentation; \(|\det\Lambda|\)
+Scope: one coordinate chart; the frame \(v_a\) is smooth,
+pointwise linearly independent and **involutive** (closed under the
+Lie bracket), so its structure functions \(f_{ab}{}^c\) are uniquely
+defined; \(\Lambda = \Lambda(q)\) smooth and invertible;
+Schrödinger / half-density presentation; the result does **not**
+automatically extend to redundant constraint generators or to
+non-involutive distributions, where structure functions of this form
+need not exist or be unique; \(|\det\Lambda|\)
 (the signed factor \((\det\Lambda)^{-1/2}\) is not a real half-density
 when \(\det\Lambda < 0\) — Mutation 1, TS-IV.6). **Not** claimed:
 \(\Lambda(q,p)\) or general star products (that is Lemma 2.3, OPEN);
@@ -1653,7 +1663,7 @@ is antibody `SG-W4-02`.
 
 - **Checker (delivered, run):** `code/python/frame_transport_check.py`
   — exact SymPy only, no floats; generic \(\psi\) as an unspecified
-  symbolic function. **48/48 checks pass, exit 0**, Python 3.12.3,
+  symbolic function. **49/49 checks pass, exit 0**, Python 3.12.3,
   SymPy 1.12. Coverage: constant / shear (det 1) / off-diagonal
   (det \(>0\) and det \(<0\)) / diagonal regression / reflection
   (det \(-1\)) frame changes on a noncommuting base frame; the shear
@@ -1663,8 +1673,13 @@ is antibody `SG-W4-02`.
   TR-006 numbers replay (imposed-\(t'\) residual \(-2\) at \((1,0)\)
   confirmed, and repaired by the defined \(t'_1 = 2\)); composition
   and affine-repair composition; the nonintegrable diagonal;
-  Mutation 1 (signed determinant, caught by the squared test of
-  TR-007) and Mutation 2 (dropped frame-derivative term, caught).
+  Mutation 1 (signed determinant: the reciprocal test of TR-007,
+  plus a direct test of the half-density factor itself — at
+  \(\det\Lambda = -1\), \(|\det\Lambda|^{-1/2} = 1\) against the
+  signed \((\det\Lambda)^{-1/2} = -i\) under the principal complex
+  square root; this asserts the real half-density convention, not a
+  universal ban on complex factors) and Mutation 2 (dropped
+  frame-derivative term, caught).
 - **Walk's own checkers:** none were delivered as runnable files.
   The walk's host checks were JSON payload evaluations recorded in
   the rounds' `record.json` files (6 checked, 2 refused, 1 unverified,

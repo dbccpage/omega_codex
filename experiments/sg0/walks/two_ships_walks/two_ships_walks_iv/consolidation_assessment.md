@@ -70,7 +70,7 @@ Delivered: `atlas/ANA-200-SR-GR/code/python/frame_transport_check.py`.
 Exact SymPy only (no floats), generic `ψ` as an unspecified symbolic
 function, everything computed from first definitions (frame brackets,
 structure functions extracted by frame inversion, chart divergence).
-**48/48 checks pass, exit 0. Python 3.12.3, SymPy 1.12** (the walk
+**49/49 checks pass, exit 0. Python 3.12.3, SymPy 1.12** (the walk
 itself recorded no interpreter/SymPy versions — it produced no
 runnable checker — so there is no version difference to report
 against the walk; the estate's neighbouring checker
@@ -84,9 +84,26 @@ successive noncommuting frames (composition + affine repair);
 TR-001 witness replay (t₁ = 1, defined t′₁ = 2, ordinary defect
 −½ at (0,0)); TR-006 replay (imposed-t′ residual −2 at (1,0)
 confirmed; defined t′₁ = 2 repairs it); nonintegrable diagonal
-(mixed-partial mismatch `y`); Mutation 1 (signed determinant, caught);
-Mutation 2 (dropped frame-derivative term, caught); arbitrary
-prescribed `t̃'` residual formula.
+(mixed-partial mismatch `y`); Mutation 1 (signed determinant, caught — reciprocal test plus a
+direct half-density-factor test at `det Λ = −1`: `|det Λ|^{-1/2} = 1`
+vs signed `(det Λ)^{-1/2} = −i`, principal complex square root; the
+real half-density convention, not a universal ban on complex
+factors); Mutation 2 (dropped frame-derivative term, caught);
+arbitrary prescribed `t̃'` residual formula.
+
+**For the operational (Omega Engine) integration effort:** the
+checker is the executable receipt for everything in this assessment.
+Repo path: `atlas/ANA-200-SR-GR/code/python/frame_transport_check.py`.
+It computes, from first definitions, the frame-transport obstruction
+`O_a = R_a − J_a`, the defined `t′` law, both Lemma 2.2 identities,
+the ordinary-lift and prescribed-compensator residuals, and the
+composition law, over the frame classes listed above, and asserts
+both mutations are caught. Run it with
+`python3 code/python/frame_transport_check.py` from
+`atlas/ANA-200-SR-GR/`; exit 0 iff all checks pass (currently
+49/49, Python 3.12.3 / SymPy 1.12). No separate execution framework
+exists or is needed to find it: it is registered at ANA-200 ledger
+`TS-IV-01`–`TS-IV-10` and cross-referenced at ANA-300 `TFQM-93`.
 
 ## 4. Evidence classes, separated
 
@@ -100,8 +117,11 @@ prescribed `t̃'` residual formula.
 - **REFUTED**: the review's headline as applied to the lemma as
   stated; "det-one ⇒ ordinary covariance"; "frame field ⇒ Jacobian".
 - **ASSUMED**: nothing beyond the lemma's stated hypotheses (one
-  chart, smooth invertible Λ(q), fixed local volume form, frame
-  closed under bracket).
+  chart; the frame smooth, pointwise linearly independent and
+  involutive, with uniquely defined structure functions; smooth
+  invertible Λ(q); fixed local volume form). No extension to
+  redundant constraint generators or non-involutive distributions
+  is assumed or claimed.
 - **OPEN**: Lemma 2.3 (Λ(q,p), star products); the Lean build of
   `FrameTransport.lean` (drafted, core-only, no sorry/axiom/admit —
   **not run** on this route, no receipt claimed); the PO-000

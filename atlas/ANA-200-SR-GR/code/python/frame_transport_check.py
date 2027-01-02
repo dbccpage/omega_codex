@@ -254,6 +254,16 @@ def main():
     det_refl = LAM_REFL.det()
     check("mutation 1 (signed det): (det)^-1 = -1 != |det|^-1 = 1 at diag(-1,1); caught",
           det_refl == -1 and sp.simplify(1 / det_refl) == -1)
+    # Direct test of the half-density factor itself at det = -1 (the real
+    # half-density convention): |det|^(-1/2) = 1, while the signed
+    # expression (det)^(-1/2) = -i under the principal complex square
+    # root.  This asserts the real convention only; it does not claim
+    # complex-valued factors are universally forbidden.
+    s_abs = sp.Abs(det_refl) ** sp.Rational(-1, 2)
+    s_signed = det_refl ** sp.Rational(-1, 2)
+    check("mutation 1 (signed det, direct factor): |det|^(-1/2) = 1 != (det)^(-1/2) = -i at det = -1; caught",
+          det_refl == -1 and sp.simplify(s_abs) == 1
+          and sp.simplify(s_signed) == -sp.I and s_abs != s_signed)
     check("mutation 1 control: diag(4,1) gives factor 1/2 in both forms",
           sp.diag(4, 1).det() == 4 and sp.Rational(1, 2) == sp.sqrt(sp.Rational(1, 4)))
 
