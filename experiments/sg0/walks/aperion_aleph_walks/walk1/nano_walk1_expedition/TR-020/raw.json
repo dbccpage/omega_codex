@@ -1,0 +1,215 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"AuthorityEffect=None: no witness, status label, or finite check authorizes changing the demand or treating an unavailable search as a proof.\",\n    \"Fix X, B, report p:X->B, and demand d:X->C. A witnessed obstruction is w=(x,y) with p(x)=p(y) and d(x)!=d(y).\",\n    \"A refinement p' satisfies p'(u)=p'(v) => p(u)=p(v). 'proved_absent' means no obstruction pair exists anywhere in X; it is not the same as unavailable, unsearched, or removed_witness for one pair.\",\n    \"R1 consumes p,d,B,w and may output only a refinement separating x,y while retaining the original p,d,B,w as records and reporting removed_witness. R2 builds f:B->C only after proved_absent and with an explicit sigma:B\\\\range(p)->C.\",\n    \"An element y_B in B\\\\range(p) is a missing-image witness only while it remains outside range(p); using y_B in a refinement changes that status.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"rel\": {\n        \"B\": [[0], [1], [2]]\n      },\n      \"map\": {\n        \"p\": [0, 0, 1, 1],\n        \"d\": [0, 1, 0, 1],\n        \"q\": [0, 2, 1, 3]\n      },\n      \"hold\": [\n        \"ex x. ex y. p(x)=p(y) and d(x)!=d(y)\",\n        \"ex b. B(b) and all x. p(x)!=b\",\n        \"ex x. ex y. ex z. ex w. p(x)=p(y) and d(x)!=d(y) and p(z)=p(w) and d(z)!=d(w) and p(x)!=p(z)\",\n        \"all x. all y. (q(x)=q(y) -> x=y)\",\n        \"ex x. not B(q(x))\"\n      ],\n      \"fail\": [\n        \"all x. B(q(x))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: on X={0,1,2,3}, B={0,1,2} marked by B, p=(0,0,1,1), d=(0,1,0,1), the pairs (0,1) and (2,3) are witnessed obstructions and y_B=2 is outside range(p). Renaming the four points and three B-labels preserves this profile, so neutral isomorphism does not remove it. Mathematical inference: any refinement separating both pairs while preserving the old p-distinction must use four distinct report values, but B has only three. The spare value y_B can split at most one obstruction; doing so consumes y_B and leaves the other obstruction present. The all-distinct split q has q(3)=3 outside B, so it is not an admissible fixed-B refinement. Proposed action: outputting removed_witness for (0,1) is not proved_absent; R2 cannot license a total factor while (2,3) remains, and if y_B is consumed by a split then any freedom sigma(y_B) is gone because the new preimage fixes the value. Reversing order also fails because R2 refuses while any obstruction exists. Changing d to collapse each pair, or dropping one pair, makes the obstruction vanish but solves a different demand or loses a witness; unavailable is not proof. Composition therefore has no order that keeps all of p,d,B,w,y_B and the build status unchanged. Spared nearby case: with one obstruction only, or with proved_absent plus explicit sigma and y_B still missing, R1 or R2 respectively can proceed; with |B|>=4 the two-obstruction split fits B.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which primitive records both the codomain-capacity invariant and the provenance of y_B so that a single removed_witness is never promoted to proved_absent, while the one-obstruction and supplied-sigma cases are still allowed?\",\n  \"statement\": \"Scope: finite fixed-B profiles with a report p, a fixed demand d, a witnessed obstruction w, and a missing-image point y_B. In this scope a single removed_witness result is not a certificate of proved_absent and cannot license the R2 'otherwise build' branch. The four-point/two-obstruction, three-value-B profile is the counterexample; the nearby single-obstruction case and an already proved-absent case with explicit sigma are spared.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880668,
+    "id": "gen-1798880668-zoDLBOBzjpmkeRTqbRAJ",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 15289,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 14287
+      },
+      "cost": 0.00164253,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0015289,
+        "upstream_inference_cost": 0.00164253,
+        "upstream_inference_prompt_cost": 0.00011363
+      },
+      "is_byok": false,
+      "prompt_tokens": 1033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 16322
+    }
+  },
+  "reservation": {
+    "basin": "antibody",
+    "call": 20,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 39,
+    "hold_usd": "0.094958540000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "99582ed9c4aca9bf01ad5307336daad789f2403f861c040629c7d107d63f9232",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094958540000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5334,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-020 | Rules vs tasks | ATTACK] Test neutral isomorphism, forget, composition, new demand, certification and refusal against them; one actual typed counterexample beats many verbal labels. (Source cards: RULES, TRC, AP-FOUND, SG-STEP, ALEPH-TRC)\",\"basin\":\"antibody\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-020 (ATTACK) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=3\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Which primitive, if any, preserves the original collision witness (x,y) as a labeled observation when p is refined, retains the missing-image witness y_B, and explicitly marks the \",\"statement\":\"On this fixed-B finite instance, 'remove obstruction; otherwise build' is not a closed typed operation preserving the original input: obstruction removal cannot simultaneously keep the original p, d, B, both witness coordinates, and the obstruction status, while a no-obstruction branch does not determine the factor on a missing-image point without an explicit selection rule.\",\"status\":\"answered\",\"step\":18},{\"host_check\":\"{\\\"status\\\":\\\"unverified\\\"}\",\"next_attack\":\"Which primitive can carry a fixed B, the R1 witness w=(x,y), the R2 missing-image witness y_B\\u2208B\\\\range(p), and \\u03c3 together, so that no rule can turn removed_witness or unavailable in\",\"statement\":\"Use two independent contracts: R1 consumes a source Move M, immutable d, fixed X/B, report p, and labeled obstruction w=(x,y), and may output only a refinement p' that separates x,y while retaining M,d,B,w and reporting removed_witness; R2 may build a total factor f:B\\u2192C only when status is proved_absent for all pairs in X under fixed B and an explicit \\u03c3:B\\\\range(p)\\u2192C is supplied. The two meanings of 'otherwise' must b\",\"status\":\"answered\",\"step\":19}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Azazello: produce a reusable failure signature with an explicit scope and a nearby case it should spare.\",\"step\":20,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "43b3aa8c62b1b1ab51074b3038aa301070fa04f26e0942aa5c3021e29f7f9a5a",
+    "sha256": "e79e93c7878fe488b8917b8db81de512a4412bc4d8918ac897c4f3d44d924767",
+    "step": 20,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 20,
+    "cost_usd": "0.00164253",
+    "event": 40,
+    "input_tokens": 1033,
+    "output_tokens": 15289,
+    "parent": "e79e93c7878fe488b8917b8db81de512a4412bc4d8918ac897c4f3d44d924767",
+    "proposal": {
+      "assumptions": [
+        "AuthorityEffect=None: no witness, status label, or finite check authorizes changing the demand or treating an unavailable search as a proof.",
+        "Fix X, B, report p:X->B, and demand d:X->C. A witnessed obstruction is w=(x,y) with p(x)=p(y) and d(x)!=d(y).",
+        "A refinement p' satisfies p'(u)=p'(v) => p(u)=p(v). 'proved_absent' means no obstruction pair exists anywhere in X; it is not the same as unavailable, unsearched, or removed_witness for one pair.",
+        "R1 consumes p,d,B,w and may output only a refinement separating x,y while retaining the original p,d,B,w as records and reporting removed_witness. R2 builds f:B->C only after proved_absent and with an explicit sigma:B\\range(p)->C.",
+        "An element y_B in B\\range(p) is a missing-image witness only while it remains outside range(p); using y_B in a refinement changes that status."
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "all x. B(q(x))"
+          ],
+          "hold": [
+            "ex x. ex y. p(x)=p(y) and d(x)!=d(y)",
+            "ex b. B(b) and all x. p(x)!=b",
+            "ex x. ex y. ex z. ex w. p(x)=p(y) and d(x)!=d(y) and p(z)=p(w) and d(z)!=d(w) and p(x)!=p(z)",
+            "all x. all y. (q(x)=q(y) -> x=y)",
+            "ex x. not B(q(x))"
+          ],
+          "map": {
+            "d": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "p": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "q": [
+              0,
+              2,
+              1,
+              3
+            ]
+          },
+          "n": 4,
+          "rel": {
+            "B": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "Finite observation: on X={0,1,2,3}, B={0,1,2} marked by B, p=(0,0,1,1), d=(0,1,0,1), the pairs (0,1) and (2,3) are witnessed obstructions and y_B=2 is outside range(p). Renaming the four points and three B-labels preserves this profile, so neutral isomorphism does not remove it. Mathematical inference: any refinement separating both pairs while preserving the old p-distinction must use four distinct report values, but B has only three. The spare value y_B can split at most one obstruction; doing so consumes y_B and leaves the other obstruction present. The all-distinct split q has q(3)=3 outside B, so it is not an admissible fixed-B refinement. Proposed action: outputting removed_witness for (0,1) is not proved_absent; R2 cannot license a total factor while (2,3) remains, and if y_B is consumed by a split then any freedom sigma(y_B) is gone because the new preimage fixes the value. Reversing order also fails because R2 refuses while any obstruction exists. Changing d to collapse each pair, or dropping one pair, makes the obstruction vanish but solves a different demand or loses a witness; unavailable is not proof. Composition therefore has no order that keeps all of p,d,B,w,y_B and the build status unchanged. Spared nearby case: with one obstruction only, or with proved_absent plus explicit sigma and y_B still missing, R1 or R2 respectively can proceed; with |B|>=4 the two-obstruction split fits B.",
+      "kind": "counterexample",
+      "next_attack": "Which primitive records both the codomain-capacity invariant and the provenance of y_B so that a single removed_witness is never promoted to proved_absent, while the one-obstruction and supplied-sigma cases are still allowed?",
+      "statement": "Scope: finite fixed-B profiles with a report p, a fixed demand d, a witnessed obstruction w, and a missing-image point y_B. In this scope a single removed_witness result is not a certificate of proved_absent and cannot license the R2 'otherwise build' branch. The four-point/two-obstruction, three-value-B profile is the counterexample; the nearby single-obstruction case and an already proved-absent case with explicit sigma are spared."
+    },
+    "provider_receipt": {
+      "latency_s": 59.40599999995902,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"AuthorityEffect=None: no witness, status label, or finite check authorizes changing the demand or treating an unavailable search as a proof.\",\n    \"Fix X, B, report p:X->B, and demand d:X->C. A witnessed obstruction is w=(x,y) with p(x)=p(y) and d(x)!=d(y).\",\n    \"A refinement p' satisfies p'(u)=p'(v) => p(u)=p(v). 'proved_absent' means no obstruction pair exists anywhere in X; it is not the same as unavailable, unsearched, or removed_witness for one pair.\",\n    \"R1 consumes p,d,B,w and may output only a refinement separating x,y while retaining the original p,d,B,w as records and reporting removed_witness. R2 builds f:B->C only after proved_absent and with an explicit sigma:B\\\\range(p)->C.\",\n    \"An element y_B in B\\\\range(p) is a missing-image witness only while it remains outside range(p); using y_B in a refinement changes that status.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"rel\": {\n        \"B\": [[0], [1], [2]]\n      },\n      \"map\": {\n        \"p\": [0, 0, 1, 1],\n        \"d\": [0, 1, 0, 1],\n        \"q\": [0, 2, 1, 3]\n      },\n      \"hold\": [\n        \"ex x. ex y. p(x)=p(y) and d(x)!=d(y)\",\n        \"ex b. B(b) and all x. p(x)!=b\",\n        \"ex x. ex y. ex z. ex w. p(x)=p(y) and d(x)!=d(y) and p(z)=p(w) and d(z)!=d(w) and p(x)!=p(z)\",\n        \"all x. all y. (q(x)=q(y) -> x=y)\",\n        \"ex x. not B(q(x))\"\n      ],\n      \"fail\": [\n        \"all x. B(q(x))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: on X={0,1,2,3}, B={0,1,2} marked by B, p=(0,0,1,1), d=(0,1,0,1), the pairs (0,1) and (2,3) are witnessed obstructions and y_B=2 is outside range(p). Renaming the four points and three B-labels preserves this profile, so neutral isomorphism does not remove it. Mathematical inference: any refinement separating both pairs while preserving the old p-distinction must use four distinct report values, but B has only three. The spare value y_B can split at most one obstruction; doing so consumes y_B and leaves the other obstruction present. The all-distinct split q has q(3)=3 outside B, so it is not an admissible fixed-B refinement. Proposed action: outputting removed_witness for (0,1) is not proved_absent; R2 cannot license a total factor while (2,3) remains, and if y_B is consumed by a split then any freedom sigma(y_B) is gone because the new preimage fixes the value. Reversing order also fails because R2 refuses while any obstruction exists. Changing d to collapse each pair, or dropping one pair, makes the obstruction vanish but solves a different demand or loses a witness; unavailable is not proof. Composition therefore has no order that keeps all of p,d,B,w,y_B and the build status unchanged. Spared nearby case: with one obstruction only, or with proved_absent plus explicit sigma and y_B still missing, R1 or R2 respectively can proceed; with |B|>=4 the two-obstruction split fits B.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which primitive records both the codomain-capacity invariant and the provenance of y_B so that a single removed_witness is never promoted to proved_absent, while the one-obstruction and supplied-sigma cases are still allowed?\",\n  \"statement\": \"Scope: finite fixed-B profiles with a report p, a fixed demand d, a witnessed obstruction w, and a missing-image point y_B. In this scope a single removed_witness result is not a certificate of proved_absent and cannot license the R2 'otherwise build' branch. The four-point/two-obstruction, three-value-B profile is the counterexample; the nearby single-obstruction case and an already proved-absent case with explicit sigma are spared.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880668,
+        "id": "gen-1798880668-zoDLBOBzjpmkeRTqbRAJ",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 15289,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 14287
+          },
+          "cost": 0.00164253,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0015289,
+            "upstream_inference_cost": 0.00164253,
+            "upstream_inference_prompt_cost": 0.00011363
+          },
+          "is_byok": false,
+          "prompt_tokens": 1033,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 16322
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"AuthorityEffect=None: no witness, status label, or finite check authorizes changing the demand or treating an unavailable search as a proof.\",\n    \"Fix X, B, report p:X->B, and demand d:X->C. A witnessed obstruction is w=(x,y) with p(x)=p(y) and d(x)!=d(y).\",\n    \"A refinement p' satisfies p'(u)=p'(v) => p(u)=p(v). 'proved_absent' means no obstruction pair exists anywhere in X; it is not the same as unavailable, unsearched, or removed_witness for one pair.\",\n    \"R1 consumes p,d,B,w and may output only a refinement separating x,y while retaining the original p,d,B,w as records and reporting removed_witness. R2 builds f:B->C only after proved_absent and with an explicit sigma:B\\\\range(p)->C.\",\n    \"An element y_B in B\\\\range(p) is a missing-image witness only while it remains outside range(p); using y_B in a refinement changes that status.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"rel\": {\n        \"B\": [[0], [1], [2]]\n      },\n      \"map\": {\n        \"p\": [0, 0, 1, 1],\n        \"d\": [0, 1, 0, 1],\n        \"q\": [0, 2, 1, 3]\n      },\n      \"hold\": [\n        \"ex x. ex y. p(x)=p(y) and d(x)!=d(y)\",\n        \"ex b. B(b) and all x. p(x)!=b\",\n        \"ex x. ex y. ex z. ex w. p(x)=p(y) and d(x)!=d(y) and p(z)=p(w) and d(z)!=d(w) and p(x)!=p(z)\",\n        \"all x. all y. (q(x)=q(y) -> x=y)\",\n        \"ex x. not B(q(x))\"\n      ],\n      \"fail\": [\n        \"all x. B(q(x))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: on X={0,1,2,3}, B={0,1,2} marked by B, p=(0,0,1,1), d=(0,1,0,1), the pairs (0,1) and (2,3) are witnessed obstructions and y_B=2 is outside range(p). Renaming the four points and three B-labels preserves this profile, so neutral isomorphism does not remove it. Mathematical inference: any refinement separating both pairs while preserving the old p-distinction must use four distinct report values, but B has only three. The spare value y_B can split at most one obstruction; doing so consumes y_B and leaves the other obstruction present. The all-distinct split q has q(3)=3 outside B, so it is not an admissible fixed-B refinement. Proposed action: outputting removed_witness for (0,1) is not proved_absent; R2 cannot license a total factor while (2,3) remains, and if y_B is consumed by a split then any freedom sigma(y_B) is gone because the new preimage fixes the value. Reversing order also fails because R2 refuses while any obstruction exists. Changing d to collapse each pair, or dropping one pair, makes the obstruction vanish but solves a different demand or loses a witness; unavailable is not proof. Composition therefore has no order that keeps all of p,d,B,w,y_B and the build status unchanged. Spared nearby case: with one obstruction only, or with proved_absent plus explicit sigma and y_B still missing, R1 or R2 respectively can proceed; with |B|>=4 the two-obstruction split fits B.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which primitive records both the codomain-capacity invariant and the provenance of y_B so that a single removed_witness is never promoted to proved_absent, while the one-obstruction and supplied-sigma cases are still allowed?\",\n  \"statement\": \"Scope: finite fixed-B profiles with a report p, a fixed demand d, a witnessed obstruction w, and a missing-image point y_B. In this scope a single removed_witness result is not a certificate of proved_absent and cannot license the R2 'otherwise build' branch. The four-point/two-obstruction, three-value-B profile is the counterexample; the nearby single-obstruction case and an already proved-absent case with explicit sigma are spared.\"\n}",
+    "response_sha256": "53ac571c5777b4ac16346c8623cefe3ce9eeb304d2d1ddbfcea5304ad2e270e6",
+    "sha256": "410102801ed04bb674ccd3c4c30f288afb3f146c684cf9f2c513d220538a8e12",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "detail": "malformed structure: not enough values to unpack (expected 2, got 1)",
+      "status": "refused"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"Fix a comparison domain X, a report p:X->P, and a demand d:X->D; equality on P and on D is part of the stated setup, not hidden.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X x X with p(x)=p(y) and d(x)!=d(y).\",\n    \"Witness unavailability is not demonstrated absence of obstruction: a failed search is not a proof over X.\",\n    \"Report refinement, case removal, demand change, and acceptance weakening are presentation/action changes; none may count as solving the original p,d unless the original witness and domain are audited.\",\n    \"Host machinery priced: X, p, d, codomains P,D, equality/inequality judgments, pairing/witness existence, distinguishability of unavailable vs absent witness, and an audit record retaining old/new p,d,X and acceptance terms.\",\n    \"A factor map q:P->D would force p(x)=p(y) => d(x)=q(p(x))=q(p(y))=d(y), so the displayed witness blocks factorization.\"\n  ],\n  \"check\": {\n    \"kind\": \"factorization\",\n    \"payload\": {\n      \"reports\": {\n        \"x\": \"0\",\n        \"y\": \"0\"\n      },\n      \"readouts\": {\n        \"x\": \"0\",\n        \"y\": \"1\"\n      }\n    }\n  },\n  \"evidence\": \"Finite observation: the checker tables give p(x)=p(y)=0 while d(x)=0 and d(y)=1, so (x,y) is an exact witnessed obstruction. Mathematical inference: any q:P->D with d=q composed with p would imply d(x)=d(y), contradicting the witness; therefore the finite readout does not factor through the finite report. But this shows only this witness, not obstruction-free X; proving absence requires exhaustiveness over X or a general argument, not failure to find a pair. Proposed action: if a repair refines p to separate x,y, removes x or y from X, changes d so d(x)=d(y), or weakens acceptance to ignore d(x)!=d(y), the failure can vanish while the original p,d,X obstruction remains. That is presentation change or changed demand, not elimination, unless an explicit audit preserves the original witness and states the new acceptance terms. Strongest falsifier to the two-rule slogan: one report refinement can both build structure and repair a factorization failure; conversely a case-removal/demand-change can make the failure vanish without solving anything. Thus 'remove obstruction; otherwise build structure' is not two primitive rules without the witness-preservation audit and an explicit unavailable-vs-demonstrated-absent distinction. First usable difference: d(x)!=d(y). First comparison: the p-identical pair p(x)=p(y) against that demand difference.\",\n  \"kind\": \"conjecture\",\n  \"next_attack\": \"When you claim a refinement or removal eliminated this obstruction, what exact audit record shows that the original pair (x,y), original p, original d, and original X were not silently discarded or weakened? If you have no such record, produce a countermodel where the failure vanishes under the new presentation while the original obstruction remains.\",\n  \"statement\": \"Below the current root antichain, take as primitive the witnessed obstruction pair (x,y) on fixed X,p,d with p(x)=p(y) and d(x)!=d(y). The first usable difference is d(x)!=d(y); the first comparison is p(x)=p(y) versus d(x)!=d(y). Any refinement, case removal, demand change, or acceptance weakening that makes this pair vanish is a presentation change unless it is audited against the original witness and terms; unavailability of a witness is not demonstrated absence of obstruction.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798879867,
+    "id": "gen-1798879867-ViVYtrF0bJZZTel7ZHWE",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 5829,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 5027
+      },
+      "cost": 0.00065693,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0005829,
+        "upstream_inference_cost": 0.00065693,
+        "upstream_inference_prompt_cost": 7.403e-05
+      },
+      "is_byok": false,
+      "prompt_tokens": 673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 6502
+    }
+  },
+  "reservation": {
+    "basin": "symbol_game",
+    "call": 1,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 1,
+    "hold_usd": "0.094791450000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": null,
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094791450000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 3815,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-001 | Bottom assault | CONSTRUCT] Offer a candidate primitive below the current root antichain; derive a first usable difference and a first comparison, explicitly pricing all host machinery. (Source cards: MARK, MINUS, CORE, ALEPH-FOUND, AP-FOUND, DAG)\",\"basin\":\"symbol_game\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-001 (CONSTRUCT) respecting AuthorityEffect=None.\",\"findings\":[],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Hella and Koroviev: examine the wire, protected readout, and exact witness.\",\"step\":1,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "a6543f7893b26bcea650e3fe084ce76e84cda26107ae61c456b22e619fa30e4a",
+    "sha256": "e2f03140d9950dde713eab57143aa3b7efd272ea27e584773e34c0c54d5d4020",
+    "step": 1,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 1,
+    "cost_usd": "0.00065693",
+    "event": 2,
+    "input_tokens": 673,
+    "output_tokens": 5829,
+    "parent": "e2f03140d9950dde713eab57143aa3b7efd272ea27e584773e34c0c54d5d4020",
+    "proposal": {
+      "assumptions": [
+        "Fix a comparison domain X, a report p:X->P, and a demand d:X->D; equality on P and on D is part of the stated setup, not hidden.",
+        "A witnessed obstruction is an ordered pair (x,y) in X x X with p(x)=p(y) and d(x)!=d(y).",
+        "Witness unavailability is not demonstrated absence of obstruction: a failed search is not a proof over X.",
+        "Report refinement, case removal, demand change, and acceptance weakening are presentation/action changes; none may count as solving the original p,d unless the original witness and domain are audited.",
+        "Host machinery priced: X, p, d, codomains P,D, equality/inequality judgments, pairing/witness existence, distinguishability of unavailable vs absent witness, and an audit record retaining old/new p,d,X and acceptance terms.",
+        "A factor map q:P->D would force p(x)=p(y) => d(x)=q(p(x))=q(p(y))=d(y), so the displayed witness blocks factorization."
+      ],
+      "check": {
+        "kind": "factorization",
+        "payload": {
+          "readouts": {
+            "x": "0",
+            "y": "1"
+          },
+          "reports": {
+            "x": "0",
+            "y": "0"
+          }
+        }
+      },
+      "evidence": "Finite observation: the checker tables give p(x)=p(y)=0 while d(x)=0 and d(y)=1, so (x,y) is an exact witnessed obstruction. Mathematical inference: any q:P->D with d=q composed with p would imply d(x)=d(y), contradicting the witness; therefore the finite readout does not factor through the finite report. But this shows only this witness, not obstruction-free X; proving absence requires exhaustiveness over X or a general argument, not failure to find a pair. Proposed action: if a repair refines p to separate x,y, removes x or y from X, changes d so d(x)=d(y), or weakens acceptance to ignore d(x)!=d(y), the failure can vanish while the original p,d,X obstruction remains. That is presentation change or changed demand, not elimination, unless an explicit audit preserves the original witness and states the new acceptance terms. Strongest falsifier to the two-rule slogan: one report refinement can both build structure and repair a factorization failure; conversely a case-removal/demand-change can make the failure vanish without solving anything. Thus 'remove obstruction; otherwise build structure' is not two primitive rules without the witness-preservation audit and an explicit unavailable-vs-demonstrated-absent distinction. First usable difference: d(x)!=d(y). First comparison: the p-identical pair p(x)=p(y) against that demand difference.",
+      "kind": "conjecture",
+      "next_attack": "When you claim a refinement or removal eliminated this obstruction, what exact audit record shows that the original pair (x,y), original p, original d, and original X were not silently discarded or weakened? If you have no such record, produce a countermodel where the failure vanishes under the new presentation while the original obstruction remains.",
+      "statement": "Below the current root antichain, take as primitive the witnessed obstruction pair (x,y) on fixed X,p,d with p(x)=p(y) and d(x)!=d(y). The first usable difference is d(x)!=d(y); the first comparison is p(x)=p(y) versus d(x)!=d(y). Any refinement, case removal, demand change, or acceptance weakening that makes this pair vanish is a presentation change unless it is audited against the original witness and terms; unavailability of a witness is not demonstrated absence of obstruction."
+    },
+    "provider_receipt": {
+      "latency_s": 23.983999999938533,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"Fix a comparison domain X, a report p:X->P, and a demand d:X->D; equality on P and on D is part of the stated setup, not hidden.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X x X with p(x)=p(y) and d(x)!=d(y).\",\n    \"Witness unavailability is not demonstrated absence of obstruction: a failed search is not a proof over X.\",\n    \"Report refinement, case removal, demand change, and acceptance weakening are presentation/action changes; none may count as solving the original p,d unless the original witness and domain are audited.\",\n    \"Host machinery priced: X, p, d, codomains P,D, equality/inequality judgments, pairing/witness existence, distinguishability of unavailable vs absent witness, and an audit record retaining old/new p,d,X and acceptance terms.\",\n    \"A factor map q:P->D would force p(x)=p(y) => d(x)=q(p(x))=q(p(y))=d(y), so the displayed witness blocks factorization.\"\n  ],\n  \"check\": {\n    \"kind\": \"factorization\",\n    \"payload\": {\n      \"reports\": {\n        \"x\": \"0\",\n        \"y\": \"0\"\n      },\n      \"readouts\": {\n        \"x\": \"0\",\n        \"y\": \"1\"\n      }\n    }\n  },\n  \"evidence\": \"Finite observation: the checker tables give p(x)=p(y)=0 while d(x)=0 and d(y)=1, so (x,y) is an exact witnessed obstruction. Mathematical inference: any q:P->D with d=q composed with p would imply d(x)=d(y), contradicting the witness; therefore the finite readout does not factor through the finite report. But this shows only this witness, not obstruction-free X; proving absence requires exhaustiveness over X or a general argument, not failure to find a pair. Proposed action: if a repair refines p to separate x,y, removes x or y from X, changes d so d(x)=d(y), or weakens acceptance to ignore d(x)!=d(y), the failure can vanish while the original p,d,X obstruction remains. That is presentation change or changed demand, not elimination, unless an explicit audit preserves the original witness and states the new acceptance terms. Strongest falsifier to the two-rule slogan: one report refinement can both build structure and repair a factorization failure; conversely a case-removal/demand-change can make the failure vanish without solving anything. Thus 'remove obstruction; otherwise build structure' is not two primitive rules without the witness-preservation audit and an explicit unavailable-vs-demonstrated-absent distinction. First usable difference: d(x)!=d(y). First comparison: the p-identical pair p(x)=p(y) against that demand difference.\",\n  \"kind\": \"conjecture\",\n  \"next_attack\": \"When you claim a refinement or removal eliminated this obstruction, what exact audit record shows that the original pair (x,y), original p, original d, and original X were not silently discarded or weakened? If you have no such record, produce a countermodel where the failure vanishes under the new presentation while the original obstruction remains.\",\n  \"statement\": \"Below the current root antichain, take as primitive the witnessed obstruction pair (x,y) on fixed X,p,d with p(x)=p(y) and d(x)!=d(y). The first usable difference is d(x)!=d(y); the first comparison is p(x)=p(y) versus d(x)!=d(y). Any refinement, case removal, demand change, or acceptance weakening that makes this pair vanish is a presentation change unless it is audited against the original witness and terms; unavailability of a witness is not demonstrated absence of obstruction.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798879867,
+        "id": "gen-1798879867-ViVYtrF0bJZZTel7ZHWE",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 5829,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 5027
+          },
+          "cost": 0.00065693,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0005829,
+            "upstream_inference_cost": 0.00065693,
+            "upstream_inference_prompt_cost": 7.403e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 673,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 6502
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"Fix a comparison domain X, a report p:X->P, and a demand d:X->D; equality on P and on D is part of the stated setup, not hidden.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X x X with p(x)=p(y) and d(x)!=d(y).\",\n    \"Witness unavailability is not demonstrated absence of obstruction: a failed search is not a proof over X.\",\n    \"Report refinement, case removal, demand change, and acceptance weakening are presentation/action changes; none may count as solving the original p,d unless the original witness and domain are audited.\",\n    \"Host machinery priced: X, p, d, codomains P,D, equality/inequality judgments, pairing/witness existence, distinguishability of unavailable vs absent witness, and an audit record retaining old/new p,d,X and acceptance terms.\",\n    \"A factor map q:P->D would force p(x)=p(y) => d(x)=q(p(x))=q(p(y))=d(y), so the displayed witness blocks factorization.\"\n  ],\n  \"check\": {\n    \"kind\": \"factorization\",\n    \"payload\": {\n      \"reports\": {\n        \"x\": \"0\",\n        \"y\": \"0\"\n      },\n      \"readouts\": {\n        \"x\": \"0\",\n        \"y\": \"1\"\n      }\n    }\n  },\n  \"evidence\": \"Finite observation: the checker tables give p(x)=p(y)=0 while d(x)=0 and d(y)=1, so (x,y) is an exact witnessed obstruction. Mathematical inference: any q:P->D with d=q composed with p would imply d(x)=d(y), contradicting the witness; therefore the finite readout does not factor through the finite report. But this shows only this witness, not obstruction-free X; proving absence requires exhaustiveness over X or a general argument, not failure to find a pair. Proposed action: if a repair refines p to separate x,y, removes x or y from X, changes d so d(x)=d(y), or weakens acceptance to ignore d(x)!=d(y), the failure can vanish while the original p,d,X obstruction remains. That is presentation change or changed demand, not elimination, unless an explicit audit preserves the original witness and states the new acceptance terms. Strongest falsifier to the two-rule slogan: one report refinement can both build structure and repair a factorization failure; conversely a case-removal/demand-change can make the failure vanish without solving anything. Thus 'remove obstruction; otherwise build structure' is not two primitive rules without the witness-preservation audit and an explicit unavailable-vs-demonstrated-absent distinction. First usable difference: d(x)!=d(y). First comparison: the p-identical pair p(x)=p(y) against that demand difference.\",\n  \"kind\": \"conjecture\",\n  \"next_attack\": \"When you claim a refinement or removal eliminated this obstruction, what exact audit record shows that the original pair (x,y), original p, original d, and original X were not silently discarded or weakened? If you have no such record, produce a countermodel where the failure vanishes under the new presentation while the original obstruction remains.\",\n  \"statement\": \"Below the current root antichain, take as primitive the witnessed obstruction pair (x,y) on fixed X,p,d with p(x)=p(y) and d(x)!=d(y). The first usable difference is d(x)!=d(y); the first comparison is p(x)=p(y) versus d(x)!=d(y). Any refinement, case removal, demand change, or acceptance weakening that makes this pair vanish is a presentation change unless it is audited against the original witness and terms; unavailability of a witness is not demonstrated absence of obstruction.\"\n}",
+    "response_sha256": "162c828baf7d2cb4c1b1f11c4ecd99e9f665e10c6d087bfa0d47c281dc628ab6",
+    "sha256": "880d4dc65a1acc5d3aeb07fce9d218a93a7babf8ea05bbe2ff387df515906738",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "collision": {
+        "left": "x",
+        "left_readout": "0",
+        "report": "0",
+        "right": "y",
+        "right_readout": "1"
+      },
+      "factors": false,
+      "scope": "finite table on realized reports",
+      "status": "checked",
+      "two_rule_branch_on_this_table": "R1"
+    }
+  }
+}

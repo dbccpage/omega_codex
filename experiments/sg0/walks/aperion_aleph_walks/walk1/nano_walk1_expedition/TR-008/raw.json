@@ -1,0 +1,241 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"finite comparison domain of four elements (scope limited to finite presentations; n=4)\",\n    \"report p and demand d are total maps on the domain; witnessed obstruction is a pair (x,y) with p(x)=p(y) and d(x)!=d(y)\",\n    \"h is an element-level presentation change unless explicitly restricted to a report-level refinement\",\n    \"acceptance-criterion version c is held fixed between compared histories\",\n    \"twin witnesses are distinct obstruction pairs with the same p,d readout\",\n    \"R denotes retracted or version-invalidated witness, N denotes demonstrated finite absence, U denotes indeterminate; R and U are not N\",\n    \"nearby spared case: only one obstruction pair, or an extra observable label distinguishes the twins\",\n    \"proposed action: emit U unless an explicit matching witness or exhaustive set-valued audit removes the ambiguity\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"a\": 0,\n        \"b\": 1,\n        \"c\": 2,\n        \"d\": 3\n      },\n      \"map\": {\n        \"p\": [0, 0, 0, 0],\n        \"d\": [0, 1, 0, 1],\n        \"p2\": [0, 1, 0, 0],\n        \"d2\": [0, 1, 0, 1],\n        \"h1\": [0, 1, 2, 3],\n        \"h2\": [2, 3, 0, 1]\n      },\n      \"hold\": [\n        \"a!=b\",\n        \"c!=d\",\n        \"p(a)=p(b)\",\n        \"d(a)!=d(b)\",\n        \"p(c)=p(d)\",\n        \"d(c)!=d(d)\",\n        \"all x. p(x)=p(a)\",\n        \"h1(a)=a\",\n        \"h1(b)=b\",\n        \"h2(a)=c\",\n        \"h2(b)=d\",\n        \"p2(h1(a))!=p2(h1(b))\",\n        \"p2(h2(a))=p2(h2(b))\",\n        \"d2(h2(a))!=d2(h2(b))\",\n        \"all x. d(x)=d2(h1(x))\",\n        \"all x. d(x)=d2(h2(x))\"\n      ],\n      \"fail\": [\n        \"p2(h1(a))=p2(h1(b))\",\n        \"p2(h2(a))!=p2(h2(b))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: p is constant and d=[0,1,0,1], so (a,b) and (c,d) are twin witnessed obstructions. The maps h1 and h2 are both demand-preserving bijections (all x. d(x)=d2(h1(x)) and d(x)=d2(h2(x))), yet h1 sends (a,b) to a p2-separated image while h2 sends it to the still-obstructed twin (c,d), where p2 agrees and d2 differs. Mathematical inference: keeping c fixed does not select between h1 and h2; any pair-only record over (p,d,h,c,x,y) without an independently identified element-level matching can therefore flip the tracked witness between R and a current obstruction, while the global obstruction count remains one. Proposed action: the bridge must carry both twin witnesses and the chosen matching witness, or return U; calling the h1 image N ignores the current c,d obstruction, and choosing h1 because it resolves the tracked pair is a hidden outcome-selection rule. Changed demands are excluded because d2=d; the lost witness is the swapped twin; the nearby case with a single pair or a distinguishing label does not trigger this failure.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"If the audit is made set-valued, what exact observable witness state forces a mandatory element-level matching so that an independent renaming cannot flip which twin is R and which remains a current obstruction?\",\n  \"statement\": \"Within finite presentations with at least two twin witnessed obstructions and fixed acceptance version c, any pair-only bridge over (p,d,h,c,x,y) that does not carry an independently identified element-level matching is underdetermined: demand-preserving independent renamings h1 and h2 leave all report/demand readouts unchanged but send the same tracked pair to a resolved image under h1 and to a still-obstructed twin under h2, so a determinate R-or-obstruction answer is unsound and cannot be reported as N absent an exhaustive set-valued audit.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880121,
+    "id": "gen-1798880121-mn3Ag6f8rKoZblEL2cTg",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 18486,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 17477
+      },
+      "cost": 0.0019586,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0018486,
+        "upstream_inference_cost": 0.0019586,
+        "upstream_inference_prompt_cost": 0.00011
+      },
+      "is_byok": false,
+      "prompt_tokens": 1000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 19486
+    }
+  },
+  "reservation": {
+    "basin": "antibody",
+    "call": 8,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 15,
+    "hold_usd": "0.094952380000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "1221b68c13a85b2f34763d55d4f03573e33d2f8df919d2eb9e1eacee88378c10",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094952380000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5278,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-008 | Presentation and recognition | ATTACK] Challenge all arrows by independent renaming, twin witnesses and an unobservable matching. (Source cards: HOST, ALIGN, ENCOUNTER, JOINT)\",\"basin\":\"antibody\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-008 (ATTACK) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"detail\\\":\\\"formula: expected (, found ')'\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"If a report refinement h keeps the pair (x,y) but changes p so the old equality p(x)=p(y) fails, must the bridge carry the old p-version as R rather than record N, and what exact f\",\"statement\":\"Within finite presentations, the smallest sufficient bridge is not a pair-only rule or a bare status label but a status-versioned audit record over (p,d,h,x,y) whose transition rule keeps a retracted or version-invalidated witness R distinct from finite exhaustive absence N; any root-presentation equivalence that omits those fields or maps both zero-current outputs to the same class is false.\",\"status\":\"answered\",\"step\":6},{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=2\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Does the bridge carry an acceptance-criterion version and an element-level correspondence from old to new presentation, or can the same (p,d,h,x,y) produce both genuine N and weake\",\"statement\":\"The proposed status-versioned audit record over (p,d,h,x,y) is not the smallest sufficient bridge: with p, d, h, x and y unchanged, a weakened acceptance criterion can suppress the only admitted pair and manufacture the same zero-current output, so without carrying the acceptance version the record cannot soundly separate demonstrated absence N from a merely hidden or inadmissible obstruction.\",\"status\":\"answered\",\"step\":7}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Azazello: produce a reusable failure signature with an explicit scope and a nearby case it should spare.\",\"step\":8,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "e6723d7f8cf0f1a628839060c9f6bdc6e8734ad8add2ec37e2fcb5f72e3ff229",
+    "sha256": "8c1eb5637af6b7ca9bf41236ddb11aefb169aa478af2da3655b9361dc728277c",
+    "step": 8,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 8,
+    "cost_usd": "0.0019586",
+    "event": 16,
+    "input_tokens": 1000,
+    "output_tokens": 18486,
+    "parent": "8c1eb5637af6b7ca9bf41236ddb11aefb169aa478af2da3655b9361dc728277c",
+    "proposal": {
+      "assumptions": [
+        "finite comparison domain of four elements (scope limited to finite presentations; n=4)",
+        "report p and demand d are total maps on the domain; witnessed obstruction is a pair (x,y) with p(x)=p(y) and d(x)!=d(y)",
+        "h is an element-level presentation change unless explicitly restricted to a report-level refinement",
+        "acceptance-criterion version c is held fixed between compared histories",
+        "twin witnesses are distinct obstruction pairs with the same p,d readout",
+        "R denotes retracted or version-invalidated witness, N denotes demonstrated finite absence, U denotes indeterminate; R and U are not N",
+        "nearby spared case: only one obstruction pair, or an extra observable label distinguishes the twins",
+        "proposed action: emit U unless an explicit matching witness or exhaustive set-valued audit removes the ambiguity"
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "const": {
+            "a": 0,
+            "b": 1,
+            "c": 2,
+            "d": 3
+          },
+          "fail": [
+            "p2(h1(a))=p2(h1(b))",
+            "p2(h2(a))!=p2(h2(b))"
+          ],
+          "hold": [
+            "a!=b",
+            "c!=d",
+            "p(a)=p(b)",
+            "d(a)!=d(b)",
+            "p(c)=p(d)",
+            "d(c)!=d(d)",
+            "all x. p(x)=p(a)",
+            "h1(a)=a",
+            "h1(b)=b",
+            "h2(a)=c",
+            "h2(b)=d",
+            "p2(h1(a))!=p2(h1(b))",
+            "p2(h2(a))=p2(h2(b))",
+            "d2(h2(a))!=d2(h2(b))",
+            "all x. d(x)=d2(h1(x))",
+            "all x. d(x)=d2(h2(x))"
+          ],
+          "map": {
+            "d": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "d2": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "h1": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "h2": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "p": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "p2": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "n": 4
+        }
+      },
+      "evidence": "Finite observation: p is constant and d=[0,1,0,1], so (a,b) and (c,d) are twin witnessed obstructions. The maps h1 and h2 are both demand-preserving bijections (all x. d(x)=d2(h1(x)) and d(x)=d2(h2(x))), yet h1 sends (a,b) to a p2-separated image while h2 sends it to the still-obstructed twin (c,d), where p2 agrees and d2 differs. Mathematical inference: keeping c fixed does not select between h1 and h2; any pair-only record over (p,d,h,c,x,y) without an independently identified element-level matching can therefore flip the tracked witness between R and a current obstruction, while the global obstruction count remains one. Proposed action: the bridge must carry both twin witnesses and the chosen matching witness, or return U; calling the h1 image N ignores the current c,d obstruction, and choosing h1 because it resolves the tracked pair is a hidden outcome-selection rule. Changed demands are excluded because d2=d; the lost witness is the swapped twin; the nearby case with a single pair or a distinguishing label does not trigger this failure.",
+      "kind": "counterexample",
+      "next_attack": "If the audit is made set-valued, what exact observable witness state forces a mandatory element-level matching so that an independent renaming cannot flip which twin is R and which remains a current obstruction?",
+      "statement": "Within finite presentations with at least two twin witnessed obstructions and fixed acceptance version c, any pair-only bridge over (p,d,h,c,x,y) that does not carry an independently identified element-level matching is underdetermined: demand-preserving independent renamings h1 and h2 leave all report/demand readouts unchanged but send the same tracked pair to a resolved image under h1 and to a still-obstructed twin under h2, so a determinate R-or-obstruction answer is unsound and cannot be reported as N absent an exhaustive set-valued audit."
+    },
+    "provider_receipt": {
+      "latency_s": 68.14100000006147,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"finite comparison domain of four elements (scope limited to finite presentations; n=4)\",\n    \"report p and demand d are total maps on the domain; witnessed obstruction is a pair (x,y) with p(x)=p(y) and d(x)!=d(y)\",\n    \"h is an element-level presentation change unless explicitly restricted to a report-level refinement\",\n    \"acceptance-criterion version c is held fixed between compared histories\",\n    \"twin witnesses are distinct obstruction pairs with the same p,d readout\",\n    \"R denotes retracted or version-invalidated witness, N denotes demonstrated finite absence, U denotes indeterminate; R and U are not N\",\n    \"nearby spared case: only one obstruction pair, or an extra observable label distinguishes the twins\",\n    \"proposed action: emit U unless an explicit matching witness or exhaustive set-valued audit removes the ambiguity\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"a\": 0,\n        \"b\": 1,\n        \"c\": 2,\n        \"d\": 3\n      },\n      \"map\": {\n        \"p\": [0, 0, 0, 0],\n        \"d\": [0, 1, 0, 1],\n        \"p2\": [0, 1, 0, 0],\n        \"d2\": [0, 1, 0, 1],\n        \"h1\": [0, 1, 2, 3],\n        \"h2\": [2, 3, 0, 1]\n      },\n      \"hold\": [\n        \"a!=b\",\n        \"c!=d\",\n        \"p(a)=p(b)\",\n        \"d(a)!=d(b)\",\n        \"p(c)=p(d)\",\n        \"d(c)!=d(d)\",\n        \"all x. p(x)=p(a)\",\n        \"h1(a)=a\",\n        \"h1(b)=b\",\n        \"h2(a)=c\",\n        \"h2(b)=d\",\n        \"p2(h1(a))!=p2(h1(b))\",\n        \"p2(h2(a))=p2(h2(b))\",\n        \"d2(h2(a))!=d2(h2(b))\",\n        \"all x. d(x)=d2(h1(x))\",\n        \"all x. d(x)=d2(h2(x))\"\n      ],\n      \"fail\": [\n        \"p2(h1(a))=p2(h1(b))\",\n        \"p2(h2(a))!=p2(h2(b))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: p is constant and d=[0,1,0,1], so (a,b) and (c,d) are twin witnessed obstructions. The maps h1 and h2 are both demand-preserving bijections (all x. d(x)=d2(h1(x)) and d(x)=d2(h2(x))), yet h1 sends (a,b) to a p2-separated image while h2 sends it to the still-obstructed twin (c,d), where p2 agrees and d2 differs. Mathematical inference: keeping c fixed does not select between h1 and h2; any pair-only record over (p,d,h,c,x,y) without an independently identified element-level matching can therefore flip the tracked witness between R and a current obstruction, while the global obstruction count remains one. Proposed action: the bridge must carry both twin witnesses and the chosen matching witness, or return U; calling the h1 image N ignores the current c,d obstruction, and choosing h1 because it resolves the tracked pair is a hidden outcome-selection rule. Changed demands are excluded because d2=d; the lost witness is the swapped twin; the nearby case with a single pair or a distinguishing label does not trigger this failure.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"If the audit is made set-valued, what exact observable witness state forces a mandatory element-level matching so that an independent renaming cannot flip which twin is R and which remains a current obstruction?\",\n  \"statement\": \"Within finite presentations with at least two twin witnessed obstructions and fixed acceptance version c, any pair-only bridge over (p,d,h,c,x,y) that does not carry an independently identified element-level matching is underdetermined: demand-preserving independent renamings h1 and h2 leave all report/demand readouts unchanged but send the same tracked pair to a resolved image under h1 and to a still-obstructed twin under h2, so a determinate R-or-obstruction answer is unsound and cannot be reported as N absent an exhaustive set-valued audit.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880121,
+        "id": "gen-1798880121-mn3Ag6f8rKoZblEL2cTg",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 18486,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 17477
+          },
+          "cost": 0.0019586,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0018486,
+            "upstream_inference_cost": 0.0019586,
+            "upstream_inference_prompt_cost": 0.00011
+          },
+          "is_byok": false,
+          "prompt_tokens": 1000,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 19486
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"finite comparison domain of four elements (scope limited to finite presentations; n=4)\",\n    \"report p and demand d are total maps on the domain; witnessed obstruction is a pair (x,y) with p(x)=p(y) and d(x)!=d(y)\",\n    \"h is an element-level presentation change unless explicitly restricted to a report-level refinement\",\n    \"acceptance-criterion version c is held fixed between compared histories\",\n    \"twin witnesses are distinct obstruction pairs with the same p,d readout\",\n    \"R denotes retracted or version-invalidated witness, N denotes demonstrated finite absence, U denotes indeterminate; R and U are not N\",\n    \"nearby spared case: only one obstruction pair, or an extra observable label distinguishes the twins\",\n    \"proposed action: emit U unless an explicit matching witness or exhaustive set-valued audit removes the ambiguity\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 4,\n      \"const\": {\n        \"a\": 0,\n        \"b\": 1,\n        \"c\": 2,\n        \"d\": 3\n      },\n      \"map\": {\n        \"p\": [0, 0, 0, 0],\n        \"d\": [0, 1, 0, 1],\n        \"p2\": [0, 1, 0, 0],\n        \"d2\": [0, 1, 0, 1],\n        \"h1\": [0, 1, 2, 3],\n        \"h2\": [2, 3, 0, 1]\n      },\n      \"hold\": [\n        \"a!=b\",\n        \"c!=d\",\n        \"p(a)=p(b)\",\n        \"d(a)!=d(b)\",\n        \"p(c)=p(d)\",\n        \"d(c)!=d(d)\",\n        \"all x. p(x)=p(a)\",\n        \"h1(a)=a\",\n        \"h1(b)=b\",\n        \"h2(a)=c\",\n        \"h2(b)=d\",\n        \"p2(h1(a))!=p2(h1(b))\",\n        \"p2(h2(a))=p2(h2(b))\",\n        \"d2(h2(a))!=d2(h2(b))\",\n        \"all x. d(x)=d2(h1(x))\",\n        \"all x. d(x)=d2(h2(x))\"\n      ],\n      \"fail\": [\n        \"p2(h1(a))=p2(h1(b))\",\n        \"p2(h2(a))!=p2(h2(b))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: p is constant and d=[0,1,0,1], so (a,b) and (c,d) are twin witnessed obstructions. The maps h1 and h2 are both demand-preserving bijections (all x. d(x)=d2(h1(x)) and d(x)=d2(h2(x))), yet h1 sends (a,b) to a p2-separated image while h2 sends it to the still-obstructed twin (c,d), where p2 agrees and d2 differs. Mathematical inference: keeping c fixed does not select between h1 and h2; any pair-only record over (p,d,h,c,x,y) without an independently identified element-level matching can therefore flip the tracked witness between R and a current obstruction, while the global obstruction count remains one. Proposed action: the bridge must carry both twin witnesses and the chosen matching witness, or return U; calling the h1 image N ignores the current c,d obstruction, and choosing h1 because it resolves the tracked pair is a hidden outcome-selection rule. Changed demands are excluded because d2=d; the lost witness is the swapped twin; the nearby case with a single pair or a distinguishing label does not trigger this failure.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"If the audit is made set-valued, what exact observable witness state forces a mandatory element-level matching so that an independent renaming cannot flip which twin is R and which remains a current obstruction?\",\n  \"statement\": \"Within finite presentations with at least two twin witnessed obstructions and fixed acceptance version c, any pair-only bridge over (p,d,h,c,x,y) that does not carry an independently identified element-level matching is underdetermined: demand-preserving independent renamings h1 and h2 leave all report/demand readouts unchanged but send the same tracked pair to a resolved image under h1 and to a still-obstructed twin under h2, so a determinate R-or-obstruction answer is unsound and cannot be reported as N absent an exhaustive set-valued audit.\"\n}",
+    "response_sha256": "990b6e2bfeadfa1d7143cfcda3ae0cc38916ca2f9ddfd5a3ecf246801e1909da",
+    "sha256": "8b64353b27a2d379383e9c02fd6fdc01e8df3488477929bd6a13bdcbdd035f42",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "detail": "formula lists hold at most 12 entries",
+      "status": "refused"
+    }
+  }
+}

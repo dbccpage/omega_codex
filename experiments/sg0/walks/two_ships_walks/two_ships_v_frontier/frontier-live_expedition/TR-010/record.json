@@ -1,0 +1,189 @@
+{
+  "authority_effect": "None",
+  "basin": "symbol_game",
+  "campaign_record": {
+    "antibody_candidate": {
+      "candidate": true,
+      "counterexample": "\u03c711=\u03c0 under G_full keeps all cycle holonomies and PSD but shifts L_s/\u03a6_s by \u03c0; \u03a6_a=\u03c0 makes square holonomy 2\u03a6_a\u22610 while triangle holonomies are \u03c0 and d3=-4, F=-16 for pure moduli, so K is not PSD.",
+      "scope": "Finite four-history local-rephasing kernel; refutes the overclaim, not the summit.",
+      "trigger": "Claim that a single four-cycle congruence, \u0394S, or a common dimensionless phase selects a presentation-independent mediator/dynamics, or that square holonomy zero implies pure-phase action reduction."
+    },
+    "anticipated_lifts": [
+      "L11 ATTACK, anticipated: change rephasing group to G_full, set \u03a6_a=\u03c0 for square-only congruence, move to \u0393_AB\u22600, zero moduli or decohered/twisted refinement, and test the bounded U(1)-oracle rival.",
+      "L12 ASCEND, anticipated: move to a stronger operational demand or representation such as material-clock/rod/gauge-dressing transport, a diffeo-invariant integrated functional, or a family-level dual PSD certificate for arbitrary \u0393_AB.",
+      "L13-L15, anticipated: reproduce conserved-source weak-field two-contour spin-2 action/response with apparatus, retarded/radiative asymmetry, source conservation and local rephasings quotiented out; proof debt: no checked continuum benchmark.",
+      "L16-L18, anticipated: compute first O(G^2) branch-dependent causal/metric response coefficient with declared expansion scheme, counterterms, regulator and EFT-vs-UV distinction.",
+      "L19+, anticipated: construct constraint/observable algebra with ordering, structure functions, gauge transformations and regulator, then attack dynamical selection and Fisher-repair selection/failure; proof debt: all privileged physical debts above."
+    ],
+    "basin_break": null,
+    "bindings_missing": [
+      "Actual Phi_1/Gamma_2/Xi definitions remain UNBOUND; obstruction functional vector not bound.",
+      "Relational branch transport between histories with different metrics or diffeo-invariant anchors remains unbound.",
+      "Conserved-source weak-field spin-2 response, radiation and causal-asymmetry data remain unbound.",
+      "O(G^2) expansion scheme, counterterms, regulator and EFT-versus-UV-completion distinction remain unbound.",
+      "Constraint/observable algebra domains, ordering terms, structure functions, gauge transformations and regulator remain unbound."
+    ],
+    "check": null,
+    "claim": {
+      "evidence": "Hand proof by root gauge fixing: G_full has effective dimension 3 on six edge phases, leaving three independent holonomies; G_arm has effective dimension 2, leaving those three plus L_s. Explicit canonical gauge shows the converse. PSD is proved by the Hermitian all-principal-minors criterion: all 1x1 and 2x2 minors are nonnegative under x,y in [0,1], all four 3x3 principal minors equal d3, and det K equals F; hence d3\u22650 and F\u22650 are necessary and sufficient in the declared family. No Lean compilation, Nano/host check or code execution; check=null.",
+      "scope": "Finite labeled K4 influence/Gram kernel with declared U(1) local transports; exact phase congruences; \u0393_AB=0 for the principal-minor PSD theorem; rank-one pure-phase case for refinement equivalence. Not a theorem about physical clocks, metrics, diffeo-invariant transport, quantum dynamics, gravitation, radiation, O(G^2) back-reaction, regulators or UV completion.",
+      "statement": "On the finite four-history local-rephasing complex, the phase quotient is completely classified by fundamental cycle holonomies plus, only under G_arm, the cross-difference invariant. For the card-K reduced kernel, \u03a6_a is the full-gauge cycle curvature and \u03a6_s is a pure coboundary under G_full but equals the G_arm-invariant action cross-difference \u0394S/\u0127. With \u0393_AB=0, the exact normalized Gram/PSD conditions are d3\u22650 and F\u22650 below; pure-phase action reduction requires \u03a6_a\u22610 mod 2\u03c0 and then K=vv\u2020, \u03c1=K/4 rank one. Restriction and rank-one refinement preserve the declared records. No continuum gravitational, nonlinear, constraint-algebra or dynamical-selection summit obligation is discharged.",
+      "status": "PROVED"
+    },
+    "countermodel_or_test": "Minimal full-gauge witness: \u03c711=\u03c0, other \u03c7_i=0. Then K' = D_\u03c7 K D_\u03c7\u2020 has the same full-gauge holonomies H012,H013,H023, the same moduli and PSD status, but L_s and any representative \u03a6_s shift by \u03c0; \u0394S is therefore not presentation-independent under G_full. Minimal square-only failure: \u03a6_a=\u03c0 mod 2\u03c0 gives q=-1 and square holonomy 2\u03a6_a\u22610, yet H012=H013=\u03c0 and H023=-\u03c0; at \u0393_A=\u0393_B=0, d3=-4 and F=-16, so K is not PSD. This is an exact certificate that one square congruence is insufficient. Attack tests left open: \u0393_AB\u22600, zero edge moduli, decohered/twisted positive refinement, and a bounded U(1)-connection oracle matching the same finite records.",
+    "discharged_lifts": [
+      "L10-REPHASE-QUOTIENT: declared G_arm and G_full, their transport action D_chi, and the exact hypothesis under which \u0394S/\u0127 is invariant.",
+      "L10-HOLONOMY: proved complete invariant classification by H012,H013,H023 and optional L_s, including the reported four-cycle obstruction 2\u03a6_a=\u03a6_AB-\u03a6_BA.",
+      "L10-EXACT-CONGRUENCES: replaced real phase equality by U(1) congruences and showed full-kernel reduction needs all fundamental cycles, not one square.",
+      "L10-PSD-GAB0: proved normalized Gram PSD iff d3\u22650 and F\u22650 for \u0393_AB=0, with all principal minors computed.",
+      "L10-PUREPHASE: proved pure-phase action reduction iff \u03a6_a\u22610 mod 2\u03c0, yielding K=vv\u2020 and \u03c1=K/4 rank one.",
+      "L10-SCOPE-EQUIV: stated equivalence of records for local rephasing, restriction and rank-one refinement interventions in scope; bounded the U(1)-oracle rival by declared resources."
+    ],
+    "domain_candidate": {
+      "owner": "Frontier A local records, with D/C consequences",
+      "result": "Finite U(1)^4/G_arm phase connection on four labeled histories plus \u0393_AB=0 Hermitian Gram family, classified by cycle holonomies, L_s and principal minors.",
+      "status": "PROVED as a finite local comparison domain; not a physical, gravitational or quantum-dynamical summit domain."
+    },
+    "frontier": "A",
+    "lfir_signature": {
+      "required_bindings": [
+        "h_ab to preparation/apparatus/recombination relational data",
+        "G_arm versus G_full and D_chi transport",
+        "K_ij phase/modulus and declared normalization",
+        "\u03a6_s, \u03a6_a, \u0393_A, \u0393_B, \u0393_AB",
+        "Gram/PSD declaration or alternative positivity notion",
+        "continuum weak-field, regulator, nonlinear and constraint-algebra bindings not yet supplied"
+      ],
+      "shape": "finite graph K4 -> antisymmetric U(1) edge phases \u03b8_ij and positive moduli m_ij -> local rephasing quotient by G_arm/G_full -> Hermitian Gram/influence kernel K -> invariants (H012,H013,H023,L_s) plus principal-minor PSD certificate",
+      "types_hash_pending": true
+    },
+    "method_candidate": {
+      "candidate": true,
+      "failure_witness": "\u0393_AB\u22600, zero edge modulus, changed rephasing group, infinite/continuum complex, or a positive-extension/composition demand not supplied by the finite quotient.",
+      "input": "Finite K4 Hermitian kernel K with K_ii=1, nonzero edge moduli, declared G_arm or G_full, candidate \u03b8_ij, and \u0393_AB=0 for the Gram theorem.",
+      "name": "Root gauge-fix plus Hermitian principal-minor certificate",
+      "output": "Complete invariant list H012,H013,H023,L_s and exact PSD inequalities d3\u22650, F\u22650; pure-phase rank-one Gram representative when \u03a6_a\u22610.",
+      "preconditions": [
+        "Finite declared comparison complex and label-preserving transports",
+        "Exact U(1) congruences modulo 2\u03c0",
+        "Normalized diagonal and Hermitian K",
+        "\u0393_A,\u0393_B\u22650, \u0393_AB=0, x=e^{-\u0393_A}, y=e^{-\u0393_B}",
+        "No zero off-diagonal moduli when phase holonomies are declared"
+      ]
+    },
+    "mode": "CONSTRUCT",
+    "next_step": {
+      "chosen": "Attack with \u03c711=\u03c0 under G_full, \u03a6_a=\u03c0 square-only congruence, and \u0393_AB\u22600/twisted refinement tests; keep the oracle-resource test as a secondary witness.",
+      "context_cards": [
+        "K",
+        "R",
+        "A",
+        "prior:TS-FRONTIER-010"
+      ],
+      "demand": "Step 11 ATTACK: try to destroy the finite four-history quotient/PSD construction by changing the rephasing group, using square-only congruence, moving to \u0393_AB\u22600 or zero moduli, demanding decohered/twisted positive refinement, and testing the bounded U(1)-connection oracle rival.",
+      "next_triplet": null,
+      "options": [
+        "Attack with \u03c711=\u03c0 under G_full, \u03a6_a=\u03c0 square-only congruence, and the resulting PSD/principal-minor failure.",
+        "Attack by setting \u0393_AB\u22600 or a zero edge modulus and demanding a positive refinement/composition extension.",
+        "Attack the bounded U(1)-connection oracle by adding the next declared intervention or resource and checking exactly which invariant records separate it from the proposed interpretation."
+      ],
+      "reason": "The construction's weakest declared premises are the rephasing group, exact all-cycle congruences, \u0393_AB=0 PSD scope and rank-one-only refinement; attacking those separates a genuine local theorem from an overclaimed presentation-independent dynamics before the mandatory ASCEND step."
+    },
+    "obstruction_after": [
+      "Discharged locally: explicit G_arm versus G_full rephasing groups and diagonal unitary transport on the finite labeled K4 complex.",
+      "Discharged locally: complete phase-holonomy classification with exact modulo-2\u03c0 congruences and G_arm-only cross-difference L_s; \u03a6_s is not full-gauge invariant.",
+      "Discharged locally: \u0393_AB=0 normalized Gram/PSD iff d3\u22650 and F\u22650; pure-phase action reduction iff \u03a6_a\u22610 mod 2\u03c0, giving rank-one \u03c1=K/4.",
+      "Discharged locally: record equivalence for restriction and rank-one pure-phase refinement; PSD of decohered/twisted refinement and general composition are not discharged.",
+      "Still blocked: presentation-independent relational branch transport between different metrics, material clocks/rods/radar or diffeo/gauge dressings; only finite labeled graph transport is supplied.",
+      "Still blocked: conserved-source weak-field spin-2 action/response benchmark with apparatus, radiation, causal asymmetry, retarded commutator, light-cone condition, Ward/Bianchi identity and local rephasings quotiented out in the physical model.",
+      "Still blocked: O(G^2) nonlinear branch-dependent metric/causal response coefficient; regulator, counterterms, renormalization and EFT-versus-UV-completion distinction.",
+      "Still blocked: exact cycle positivity, composition/refinement and restriction theorem for general nonlinear kernels, especially \u0393_AB\u22600, zero moduli, infinite domains and positive extensions.",
+      "Still blocked: constraint/observable algebra with ordering terms, structure functions, gauge transformations and regulator for shared nonlinear histories.",
+      "Still blocked: ANA-301 scope, continuum Fisher variation, higher-dimensional rigidity, and selection or failure criteria for a Fisher-type repair.",
+      "Still blocked: bounded rival elimination and actual dynamical selection; a finite U(1)-connection oracle can match the declared four-history phase records but is bounded by resources/locality/interventions and has no metric, causal, source, radiation or nonlinear response content.",
+      "Obstruction functional vector remains UNBOUND: Phi_1/Gamma_2/Xi actual definitions not bound."
+    ],
+    "obstruction_before": [
+      "A blocked: no physical relational quotient, transport equivalence or checked four-history K.",
+      "B blocked: no unique or failure-certified Fisher repair; Phi_1/Gamma_2/Xi UNBOUND.",
+      "C blocked: no constraint/observable algebra with ordering, structure functions, gauge transformations and regulator.",
+      "D blocked: no checked weak-field conserved-source spin-2 action/response benchmark with radiation and causal asymmetry.",
+      "E blocked: no O(G^2) branch-dependent metric/causal coefficient and no regulator-independent UV-completion distinction.",
+      "F blocked: no bounded rival elimination selecting dynamics, Hamiltonian, mediator or repair under the required interventions.",
+      "M partially advanced: finite-dimensional linear closure only; nonlinear, infinite-dimensional and physical transport uncovered.",
+      "Privileged debts from TS-FRONTIER-009 remained transport, composition/refinement+positivity, weak-field benchmark, nonlinear shared response, regulator-controlled constraint algebra, and ANA-301/Fisher selection-or-failure criteria."
+    ],
+    "parent_demand": "Construct, or prove impossible under precisely stated premises, a presentation-independent dynamical comparison calculus whose representations recover relational clock/causal/gravitational self-coupling, quantum interference and noncommuting comparison-response, classical action plus quantum repair, compatible quantum/relativistic predictions for the same nonlinear shared histories, and the forced/free/empirical/incompatibility distinction.",
+    "premises": [
+      "Finite declared comparison complex H={h_ab: a,b in {0,1}} with vertices labeled by preparation, apparatus-history and recombination data; no coordinate identification across metric branches is assumed.",
+      "Import cost paid: finite complete graph K4, complex U(1) phases, positive edge moduli, Hermitian 4x4 record kernel K with K_ii=1, diagonal unitary transports D_chi, and the Hermitian principal-minor PSD criterion. No Born rule, background metric, clock, continuum regulator, canonical generator or empirical coupling is imported as an ontological fact; the Gram interpretation is a separate declared PSD test.",
+      "Two local-rephasing groups are distinguished: G_full=U(1)^4 acting by K_ij -> e^{i(\u03c7_i-\u03c7_j)}K_ij, and G_arm={\u03c7_ab=c+\u03b1 a+\u03b2 b mod 2\u03c0, equivalently \u03c700+\u03c711=\u03c701+\u03c710}; global c acts trivially on K. The action cross-difference \u0394S is G_arm-invariant but not G_full-invariant.",
+      "Candidate reduced phase from card K: \u03b8_{ij}=(p_i-p_j)\u03a6_s+(a_j b_i-a_i b_j)\u03a6_a for i=(a,b), j=(a',b'), p=ab, with K_ij=e^{i\u03b8_ij}e^{-\u0393_ij}; congruences are modulo 2\u03c0, not literal real equalities.",
+      "For the explicit PSD theorem: \u0393_AB=0, \u0393_A,\u0393_B\u22650, x=e^{-\u0393_A}, y=e^{-\u0393_B}, q=e^{i\u03a6_a}, c\u03c6=cos \u03a6_a; \u03a6_s is removable by a diagonal unitary and does not affect PSD.",
+      "Interventions in scope are local rephasings, restriction to induced subcomplexes, and rank-one pure-phase edge subdivision with an explicit U(1) transport; no physical diffeo, nonlinear back-reaction, continuum refinement or unrestricted oracle is in scope.",
+      "Source card K and the Lean excerpt are REPORTED context; no Lean compilation, Nano/host check, or independent code replay was executed in this step."
+    ],
+    "presentation_map": {
+      "forgets": [
+        "\u03a6_s under G_full",
+        "Absolute coordinate identifications across metric branches",
+        "Mediator, Hamiltonian, metric, causal order, source conservation and radiation data",
+        "Retarded commutator, light-cone and Ward/Bianchi structure",
+        "Nonlinear back-reaction, regulator, counterterms and UV-completion data"
+      ],
+      "kind": "Explicitly declared gauge quotient on a finite labeled comparison complex; invertible re-presentations inside a fiber are label-preserving graph isomorphisms plus diagonal unitary transports. Restriction is a separate declared intervention; this is not a parameter limit, approximation, projection-as-physical-identification, or physical diffeo transport.",
+      "preserves": [
+        "Preparation/apparatus/recombination labels on H",
+        "Normalized diagonal and Hermitian conjugation covariance",
+        "PSD under diagonal unitary congruence",
+        "Cycle holonomies modulo 2\u03c0",
+        "Edge moduli |K_ij|",
+        "L_s under G_arm only",
+        "All principal minors and PSD status in the \u0393_AB=0 family",
+        "Declared holonomy records under restriction and rank-one refinement"
+      ],
+      "source": "Finite four-history presentation (H={h_ab}, edge phases \u03b8_ij, positive moduli m_ij=|K_ij|, declared G_arm or G_full transports D_chi, and \u0393_AB=0 when the Gram PSD theorem is used).",
+      "target": "Quotient record complex [K] carrying normalized diagonal, moduli, full-gauge fundamental holonomies H012,H013,H023 modulo 2\u03c0, optional G_arm-invariant L_s, and the d3/F principal-minor PSD certificate."
+    },
+    "proof_debt": [
+      "No Nano/host computation executed; check=null; no Lean compilation or independent code replay; source-card material is REPORTED/contextual.",
+      "No formal comparison complex with bound d0,d1,w,norm; Xi remains UNBOUND and Phi_1/Gamma_2 are not independently reproduced; naive weighted-l1 Phi_1/Gamma_2 are not U-invariant without declared norm and transport.",
+      "No greatest quotient/coarsest bisimulation theorem for infinite move families or measurable/topological/operator-domain settings; Cantor-shift infinite refinement obstruction and restricted fixed-mixture affine-span rival remain valid.",
+      "No physical q for relational histories, gauge orbits, diffeo-invariant transport, material clocks/rods/radar, or branch-dependent metrics; finite labeled graph transport is not a physical diffeo transport.",
+      "No checked weak-field spin-2 radiation/causal-asymmetry derivation with apparatus; no retarded commutator, light-cone condition, source conservation, Ward/Bianchi identity, continuum domain, irreversible decoherence or gravitational self-coupling present in the local kernel.",
+      "No exact cycle positivity, composition/refinement and restriction theorem for the nonlinear kernel; only phase holonomy, \u0393_AB=0 Gram PSD and rank-one refinement are proved.",
+      "No PSD, positive-extension or composition theorem for \u0393_AB\u22600, zero edge moduli, general \u03a6_a with decoherence, arbitrary refinement, nonlinear post-processing or infinite-dimensional domains.",
+      "No O(G^2) nonlinear branch-dependent metric/causal response coefficient.",
+      "No regulator, counterterm, renormalization or EFT-versus-UV-completion distinction supplied.",
+      "No derivation selecting Fisher-type repair uniquely; ANA-301 continuum variation and higher-dimensional local/biharmonic rigidity remain unresolved.",
+      "No constraint/observable algebra with ordering terms, structure functions, gauge transformations and regulator for shared nonlinear histories.",
+      "Bounded rival classification remains incomplete; an unrestricted oracle is outside scope only by explicit resource, locality, intervention and composition declarations, not by renaming.",
+      "A common observable algebra does not select a Hamiltonian and a common dimensionless phase does not select a mediator; static phase/algebra records do not select dynamics.",
+      "No compatible quantum/relativistic prediction for the same nonlinear shared histories under back-reaction; no full forced/free/empirical/incompatibility separation under physical interventions.",
+      "Finite-dimensional linear-record closure from TS-FRONTIER-009 still does not cover nonlinear response, infinite-dimensional domains or physical transport; privilege classification is dependency-graph audit, not an absolute implication theorem."
+    ],
+    "source_cards_used": [
+      "K",
+      "R",
+      "A",
+      "prior:TS-FRONTIER-009"
+    ],
+    "step": "TS-FRONTIER-010",
+    "verdict": "advance",
+    "witness_or_certificate": "Let vertices be 0=00,1=01,2=10,3=11 and \u03b8_ji=-\u03b8_ij. Under D_\u03c7, \u03b8_ij -> \u03b8_ij+\u03c7_i-\u03c7_j. Full-gauge invariants are H012=\u03b801+\u03b812+\u03b820, H013=\u03b801+\u03b813+\u03b830, H023=\u03b802+\u03b823+\u03b830. Under G_arm add L_s=\u03b830+\u03b801+\u03b802, invariant because \u03c73-\u03c70=(\u03c71-\u03c70)+(\u03c72-\u03c70) for separable branch rephasings. Root gauge \u03c71=\u03b801, \u03c72=\u03b802 gives \u03b8'01=\u03b8'02=0, \u03b8'30=L_s, \u03b8'12=H012, \u03b8'13=H013-L_s, \u03b8'23=H023-L_s, so the invariant list is complete. For card K: \u03b801=\u03b802=0, \u03b803=-\u03a6_s, \u03b812=\u03a6_a, \u03b813=-\u03a6_s+\u03a6_a, \u03b823=-\u03a6_s-\u03a6_a; hence H012=H013=-H023=\u03a6_a mod 2\u03c0, L_s=\u03a6_s mod 2\u03c0, and the Lean square holonomy is H013-H023=2\u03a6_a=\u03a6_AB-\u03a6_BA. The \u03a6_s part is \u03c7_i=p_i\u03a6_s and is a G_full coboundary. For \u0393_AB=0, x=e^{-\u0393_A}, y=e^{-\u0393_B}, q=e^{i\u03a6_a}, c\u03c6=cos \u03a6_a: all 3x3 principal minors are d3=1-y\u00b2-x\u00b2-x\u00b2y\u00b2+2x\u00b2y\u00b2 c\u03c6; det K=F=(1-y\u00b2)\u00b2(1+x\u2074)-2x\u00b2(1+y\u2074)+4x\u00b2y\u00b2(2c\u03c6-c\u03c6\u00b2). Thus K PSD iff x,y in [0,1], d3\u22650 and F\u22650; \u03c1=K/4 has diagonal 1/4 and trace 1. Pure-phase action reduction with x=y=1 requires c\u03c6=1, i.e. \u03a6_a\u22610 mod 2\u03c0; then K_ij=e^{i(\u03c7_i-\u03c7_j)} with \u03c7_ab=ab\u03a6_s, K=vv\u2020 for v_ab=e^{iab\u03a6_s}, and \u03c1=K/4 is a normalized rank-one Gram state. Restriction takes principal submatrices and preserves PSD and all cycles wholly in the subcomplex; rank-one subdivision with \u03b8_ik+\u03b8_kj=\u03b8_ij and unit moduli preserves holonomies and Gram rank one."
+  },
+  "parse_diagnostic": null,
+  "proposal": null,
+  "rejected_response_json": null,
+  "request_sha256": "70d2fd630ca249c2e18abd9ace7a47413b7d6cfa9c748087e11b5645e44aa947",
+  "reservation_sha256": "cd4b123409ec44c9389a7e96a35e95829ddf4da39c1f1525553f83cb05426528",
+  "response_sha256": "780e1349b14cdca07e68566721fe46cd9d95f690ada69de7b3eabf0f9914a2cb",
+  "round": "TR-010",
+  "scheduled_step": 10,
+  "settlement_sha256": "5bb7d59c9e4f763d8559bad5500fcd3b6f58deeb1afc2cff9352fa68f048562a",
+  "status": "answered",
+  "step": 10,
+  "verification": {
+    "status": "unverified"
+  }
+}

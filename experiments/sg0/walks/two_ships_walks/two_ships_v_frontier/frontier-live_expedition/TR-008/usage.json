@@ -1,0 +1,15 @@
+{
+  "completion_tokens": 15946,
+  "cost_usd": "0.00236736",
+  "finish": "stop",
+  "generation_id": "gen-1798879726-ti3r69MvWP2070tLkekm",
+  "latency_s": 92.17200000002049,
+  "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+  "model_requested": "upstage/solar-mini-4-5",
+  "model_served": "upstage/solar-mini-4-5",
+  "prompt_tokens": 15128,
+  "provider": "openrouter",
+  "reasoning_tokens": 13657,
+  "record_parsed": true,
+  "round": "TR-008"
+}

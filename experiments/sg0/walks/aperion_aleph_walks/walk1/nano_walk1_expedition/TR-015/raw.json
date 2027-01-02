@@ -1,0 +1,212 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"AuthorityEffect=None\",\n    \"X is a comparison domain; p:X\u2192P is a report map and d:X\u2192D is a demand map\",\n    \"R(x,y) := (p(x)=p(y)); D(x,y) := (d(x)=d(y)); witnessed obstruction O(x,y) := R(x,y) \u2227 \u00acD(x,y)\",\n    \"finite-model witness: X={0,1}, p constant so R is universal, d separates 0 and 1 so D is diagonal\",\n    \"proposed action 'remove obstruction; otherwise build structure' is not typed until it specifies whether the output is a restricted X, a refined p, or a changed d\",\n    \"shared middle terms: report-equality class [x]_p and demand-equality class [x]_d; a lost observation is the pair (0,1)\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 2,\n      \"rel\": {\n        \"R\": [[0,0],[0,1],[1,0],[1,1]],\n        \"D\": [[0,0],[1,1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. R(x,y) and not D(x,y)\"\n      ],\n      \"fail\": [\n        \"all x. all y. R(x,y) -> D(x,y)\"\n      ]\n    }\n  },\n  \"evidence\": \"In the two-point model, (0,1) is a witnessed obstruction: p(0)=p(1) and d(0)\u2260d(1). A finite observation restricted to {0} after deleting 1 contains no obstruction; refining p to separate 0 and 1 also removes it. These are different typed outputs: one deletes an observed case and the original witness, the other changes the report. Both satisfy the bare 'no obstruction' test, so that test cannot distinguish a repair of the original task from a weakened or altered task. The mathematical no-obstruction claim 'all x,y R(x,y)\u2192D(x,y)' fails here; its failure is an existential witness, not a license to infer the 'otherwise' branch from an unobserved absence. The hidden rule is a domain change or report refinement disguised as removal; the lost middle term is the witness pair (0,1) and its report/demand classes.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Does the action require retaining the witness pair (x,y) and its [x]_p and [x]_d classes along the continuation, and which primitive quantifier separates an exhausted no-obstruction check from an unobserved witness under a selected matching?\",\n  \"statement\": \"The rule 'remove obstruction; otherwise build structure' is not thereby a two-rule primitive calculus: for fixed p and d, a refinement or case deletion can make the same no-obstruction predicate true while changing the comparison domain or report, so the predicate licenses the 'otherwise build' branch only after an explicit domain, selection quantifier, and witness-retention condition are fixed.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880474,
+    "id": "gen-1798880474-UTK21jdKNhWZUG2IpLjG",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 6571,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 5917
+      },
+      "cost": 0.00075797,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0006571,
+        "upstream_inference_cost": 0.00075797,
+        "upstream_inference_prompt_cost": 0.00010087
+      },
+      "is_byok": false,
+      "prompt_tokens": 917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 7488
+    }
+  },
+  "reservation": {
+    "basin": "operad",
+    "call": 15,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 29,
+    "hold_usd": "0.094932910000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "5965bef5df1f139300e8c3dab0a38865d5166999d644705aacb8d87ccafecddf",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094932910000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5101,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-015 | Co-arising without a universal container | ASCEND] Jump to three presentations: compute a gluing obstruction and a sufficient additional witness, separating compatibility from ontology. (Source cards: ALIGN, ENCOUNTER, JOINT, LOCALGLOBAL)\",\"basin\":\"operad\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-015 (ASCEND) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"status\\\":\\\"unverified\\\"}\",\"next_attack\":\"Which quantifier and selection reading of p and d is licensed for the joint comparison\\u2014single-valued functions, universal over all selections, or witnessed obstruction by some sele\",\"statement\":\"A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence.\",\"status\":\"answered\",\"step\":13},{\"host_check\":\"{\\\"detail\\\":\\\"formula lists hold at most 12 entries\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"Does the calculus require obstruction to hold for every admissible matching or only for one selected matching, and if the latter, which primitive rule selects it without retroactiv\",\"statement\":\"With shared names, a global carrier, and implicit correspondence removed, two equally admissible bijections between the same local presentations can yield unequal obstruction verdicts, so 'remove obstruction; otherwise build structure' is under-specified until matching selection and verdict status are made primitive.\",\"status\":\"answered\",\"step\":14}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Koroviev: demand typed inputs, outputs, and shared middle terms. Exhibit a failed graft or lost observation.\",\"step\":15,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "76b9f3ff52aa73922a32a7a96026d0008b5b83bf2453072995a454c187e51911",
+    "sha256": "5e6ae5f52aaded1daadeffc815729432460a1f2501f15913e0be48a5f8474cf3",
+    "step": 15,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 15,
+    "cost_usd": "0.00075797",
+    "event": 30,
+    "input_tokens": 917,
+    "output_tokens": 6571,
+    "parent": "5e6ae5f52aaded1daadeffc815729432460a1f2501f15913e0be48a5f8474cf3",
+    "proposal": {
+      "assumptions": [
+        "AuthorityEffect=None",
+        "X is a comparison domain; p:X\u2192P is a report map and d:X\u2192D is a demand map",
+        "R(x,y) := (p(x)=p(y)); D(x,y) := (d(x)=d(y)); witnessed obstruction O(x,y) := R(x,y) \u2227 \u00acD(x,y)",
+        "finite-model witness: X={0,1}, p constant so R is universal, d separates 0 and 1 so D is diagonal",
+        "proposed action 'remove obstruction; otherwise build structure' is not typed until it specifies whether the output is a restricted X, a refined p, or a changed d",
+        "shared middle terms: report-equality class [x]_p and demand-equality class [x]_d; a lost observation is the pair (0,1)"
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "all x. all y. R(x,y) -> D(x,y)"
+          ],
+          "hold": [
+            "ex x. ex y. R(x,y) and not D(x,y)"
+          ],
+          "n": 2,
+          "rel": {
+            "D": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "R": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "In the two-point model, (0,1) is a witnessed obstruction: p(0)=p(1) and d(0)\u2260d(1). A finite observation restricted to {0} after deleting 1 contains no obstruction; refining p to separate 0 and 1 also removes it. These are different typed outputs: one deletes an observed case and the original witness, the other changes the report. Both satisfy the bare 'no obstruction' test, so that test cannot distinguish a repair of the original task from a weakened or altered task. The mathematical no-obstruction claim 'all x,y R(x,y)\u2192D(x,y)' fails here; its failure is an existential witness, not a license to infer the 'otherwise' branch from an unobserved absence. The hidden rule is a domain change or report refinement disguised as removal; the lost middle term is the witness pair (0,1) and its report/demand classes.",
+      "kind": "counterexample",
+      "next_attack": "Does the action require retaining the witness pair (x,y) and its [x]_p and [x]_d classes along the continuation, and which primitive quantifier separates an exhausted no-obstruction check from an unobserved witness under a selected matching?",
+      "statement": "The rule 'remove obstruction; otherwise build structure' is not thereby a two-rule primitive calculus: for fixed p and d, a refinement or case deletion can make the same no-obstruction predicate true while changing the comparison domain or report, so the predicate licenses the 'otherwise build' branch only after an explicit domain, selection quantifier, and witness-retention condition are fixed."
+    },
+    "provider_receipt": {
+      "latency_s": 25.234000000171363,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"AuthorityEffect=None\",\n    \"X is a comparison domain; p:X\u2192P is a report map and d:X\u2192D is a demand map\",\n    \"R(x,y) := (p(x)=p(y)); D(x,y) := (d(x)=d(y)); witnessed obstruction O(x,y) := R(x,y) \u2227 \u00acD(x,y)\",\n    \"finite-model witness: X={0,1}, p constant so R is universal, d separates 0 and 1 so D is diagonal\",\n    \"proposed action 'remove obstruction; otherwise build structure' is not typed until it specifies whether the output is a restricted X, a refined p, or a changed d\",\n    \"shared middle terms: report-equality class [x]_p and demand-equality class [x]_d; a lost observation is the pair (0,1)\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 2,\n      \"rel\": {\n        \"R\": [[0,0],[0,1],[1,0],[1,1]],\n        \"D\": [[0,0],[1,1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. R(x,y) and not D(x,y)\"\n      ],\n      \"fail\": [\n        \"all x. all y. R(x,y) -> D(x,y)\"\n      ]\n    }\n  },\n  \"evidence\": \"In the two-point model, (0,1) is a witnessed obstruction: p(0)=p(1) and d(0)\u2260d(1). A finite observation restricted to {0} after deleting 1 contains no obstruction; refining p to separate 0 and 1 also removes it. These are different typed outputs: one deletes an observed case and the original witness, the other changes the report. Both satisfy the bare 'no obstruction' test, so that test cannot distinguish a repair of the original task from a weakened or altered task. The mathematical no-obstruction claim 'all x,y R(x,y)\u2192D(x,y)' fails here; its failure is an existential witness, not a license to infer the 'otherwise' branch from an unobserved absence. The hidden rule is a domain change or report refinement disguised as removal; the lost middle term is the witness pair (0,1) and its report/demand classes.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Does the action require retaining the witness pair (x,y) and its [x]_p and [x]_d classes along the continuation, and which primitive quantifier separates an exhausted no-obstruction check from an unobserved witness under a selected matching?\",\n  \"statement\": \"The rule 'remove obstruction; otherwise build structure' is not thereby a two-rule primitive calculus: for fixed p and d, a refinement or case deletion can make the same no-obstruction predicate true while changing the comparison domain or report, so the predicate licenses the 'otherwise build' branch only after an explicit domain, selection quantifier, and witness-retention condition are fixed.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880474,
+        "id": "gen-1798880474-UTK21jdKNhWZUG2IpLjG",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 6571,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 5917
+          },
+          "cost": 0.00075797,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0006571,
+            "upstream_inference_cost": 0.00075797,
+            "upstream_inference_prompt_cost": 0.00010087
+          },
+          "is_byok": false,
+          "prompt_tokens": 917,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 7488
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"AuthorityEffect=None\",\n    \"X is a comparison domain; p:X\u2192P is a report map and d:X\u2192D is a demand map\",\n    \"R(x,y) := (p(x)=p(y)); D(x,y) := (d(x)=d(y)); witnessed obstruction O(x,y) := R(x,y) \u2227 \u00acD(x,y)\",\n    \"finite-model witness: X={0,1}, p constant so R is universal, d separates 0 and 1 so D is diagonal\",\n    \"proposed action 'remove obstruction; otherwise build structure' is not typed until it specifies whether the output is a restricted X, a refined p, or a changed d\",\n    \"shared middle terms: report-equality class [x]_p and demand-equality class [x]_d; a lost observation is the pair (0,1)\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 2,\n      \"rel\": {\n        \"R\": [[0,0],[0,1],[1,0],[1,1]],\n        \"D\": [[0,0],[1,1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. R(x,y) and not D(x,y)\"\n      ],\n      \"fail\": [\n        \"all x. all y. R(x,y) -> D(x,y)\"\n      ]\n    }\n  },\n  \"evidence\": \"In the two-point model, (0,1) is a witnessed obstruction: p(0)=p(1) and d(0)\u2260d(1). A finite observation restricted to {0} after deleting 1 contains no obstruction; refining p to separate 0 and 1 also removes it. These are different typed outputs: one deletes an observed case and the original witness, the other changes the report. Both satisfy the bare 'no obstruction' test, so that test cannot distinguish a repair of the original task from a weakened or altered task. The mathematical no-obstruction claim 'all x,y R(x,y)\u2192D(x,y)' fails here; its failure is an existential witness, not a license to infer the 'otherwise' branch from an unobserved absence. The hidden rule is a domain change or report refinement disguised as removal; the lost middle term is the witness pair (0,1) and its report/demand classes.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Does the action require retaining the witness pair (x,y) and its [x]_p and [x]_d classes along the continuation, and which primitive quantifier separates an exhausted no-obstruction check from an unobserved witness under a selected matching?\",\n  \"statement\": \"The rule 'remove obstruction; otherwise build structure' is not thereby a two-rule primitive calculus: for fixed p and d, a refinement or case deletion can make the same no-obstruction predicate true while changing the comparison domain or report, so the predicate licenses the 'otherwise build' branch only after an explicit domain, selection quantifier, and witness-retention condition are fixed.\"\n}",
+    "response_sha256": "1d226c4f056b315b13129fbde1ee8e857eaf675fcfff76bbd93acadfce5c662e",
+    "sha256": "81464fba0fbb7ffa72c6deefa5fc1830f3df9e2ed288c4e749894902216edc08",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=2",
+      "status": "checked"
+    }
+  }
+}

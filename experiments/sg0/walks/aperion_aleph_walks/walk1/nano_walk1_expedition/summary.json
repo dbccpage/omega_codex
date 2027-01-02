@@ -1,0 +1,298 @@
+{
+  "authority_effect": "None",
+  "calls": 25,
+  "host_statuses": {
+    "checked": 16,
+    "not_run": 1,
+    "refused": 6,
+    "unverified": 2
+  },
+  "known_completion_tokens": 286981,
+  "known_cost_usd": "0.03145965",
+  "known_prompt_tokens": 25105,
+  "limitations": [],
+  "missing_cost_records": 0,
+  "rounds": [
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 5829,
+      "host_status": "checked",
+      "known_cost_usd": "0.00065693",
+      "prompt_tokens": 673,
+      "response_sha256": "162c828baf7d2cb4c1b1f11c4ecd99e9f665e10c6d087bfa0d47c281dc628ab6",
+      "round": "TR-001",
+      "statement": "Below the current root antichain, take as primitive the witnessed obstruction pair (x,y) on fixed X,p,d with p(x)=p(y) and d(x)!=d(y). The first usable difference is d(x)!=d(y); the first comparison is p(x)=p(y) versus d(x)!=d(y). Any refinement, case removal, demand change, or acceptance weakening that makes this pair vanish is a presentation change unless it is audited against the original witness and terms; unavailability of a witness is not demonstrated absence of obstruction.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 11306,
+      "host_status": "checked",
+      "known_cost_usd": "0.00123125",
+      "prompt_tokens": 915,
+      "response_sha256": "4176b02287d9a689b48881fa29f6035d56d9a9510432e2c81711a67fdd4ba252",
+      "round": "TR-002",
+      "statement": "The witnessed pair alone is not a sufficient primitive calculus: the no-carrier/no-evaluator finite model has zero witnessed pairs, so the same formal output is produced by unavailability and by witnessed nullity; without an explicit status and audit record, the candidate cannot decide the branch.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 5521,
+      "host_status": "checked",
+      "known_cost_usd": "0.00067145",
+      "prompt_tokens": 1085,
+      "response_sha256": "1b69a18336755dbc6f6dc4da6874399e8521b728385e0e5590473c17bdaf76a6",
+      "round": "TR-003",
+      "statement": "The two-rule branch 'remove obstruction; otherwise, build structure' is not a sufficient primitive calculus: its zero-pair case merges witness unavailable with genuine no obstruction, and its otherwise-action is not status-indexed against presentation change.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 11004,
+      "host_status": "refused",
+      "known_cost_usd": "0.00120589",
+      "prompt_tokens": 959,
+      "response_sha256": "056e713f6eb794eced22351211850c538847e24f2d0812e724166651eb6c6ce9",
+      "round": "TR-004",
+      "statement": "The claimed minimal equivalence of Mark/PreMark, MinusOne and witnessed irreflexivity is false at the interface level: a pair-only or zero-pair output cannot distinguish demonstrated no obstruction from an unavailable witness, and the 'remove obstruction; otherwise build structure' rule hides a status change that neither MinusOne nor witnessed irreflexivity is entitled to make.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 12404,
+      "host_status": "checked",
+      "known_cost_usd": "0.00134754",
+      "prompt_tokens": 974,
+      "response_sha256": "7fc3c6a26747c9c6b0c778236454879687c3ca67f834836bfbe7dc91b181d4ec",
+      "round": "TR-005",
+      "statement": "Scope: finite presentations whose status is inferred only from a pair witness or a zero-pair output. The claim that `remove obstruction; otherwise build structure` supplies a sufficient primitive calculus is false: two finite presentations can have identical zero-pair output while one has demonstrated absence of obstruction and the other has an unavailable witness after a presentation change. Nearby case to spare: an unchanged finite domain with a retained witness, or a verified absence under unchanged p,d with an explicit status-indexed audit record; there zero-pair is not ambiguous and the `otherwise` branch is not this failure.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 9238,
+      "host_status": "refused",
+      "known_cost_usd": "0.00103402",
+      "prompt_tokens": 1002,
+      "response_sha256": "bbf8ce760eb6e3b19db0f4dc6554215e6e9aee75c43a9436aba6abdaa110bad6",
+      "round": "TR-006",
+      "statement": "Within finite presentations, the smallest sufficient bridge is not a pair-only rule or a bare status label but a status-versioned audit record over (p,d,h,x,y) whose transition rule keeps a retracted or version-invalidated witness R distinct from finite exhaustive absence N; any root-presentation equivalence that omits those fields or maps both zero-current outputs to the same class is false.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 11782,
+      "host_status": "checked",
+      "known_cost_usd": "0.00128666",
+      "prompt_tokens": 986,
+      "response_sha256": "ed6fab7f9ee9de922143b602c37453cdc6ddb0a3a0279378447748a5b33197b5",
+      "round": "TR-007",
+      "statement": "The proposed status-versioned audit record over (p,d,h,x,y) is not the smallest sufficient bridge: with p, d, h, x and y unchanged, a weakened acceptance criterion can suppress the only admitted pair and manufacture the same zero-current output, so without carrying the acceptance version the record cannot soundly separate demonstrated absence N from a merely hidden or inadmissible obstruction.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 18486,
+      "host_status": "refused",
+      "known_cost_usd": "0.0019586",
+      "prompt_tokens": 1000,
+      "response_sha256": "990b6e2bfeadfa1d7143cfcda3ae0cc38916ca2f9ddfd5a3ecf246801e1909da",
+      "round": "TR-008",
+      "statement": "Within finite presentations with at least two twin witnessed obstructions and fixed acceptance version c, any pair-only bridge over (p,d,h,c,x,y) that does not carry an independently identified element-level matching is underdetermined: demand-preserving independent renamings h1 and h2 leave all report/demand readouts unchanged but send the same tracked pair to a resolved image under h1 and to a still-obstructed twin under h2, so a determinate R-or-obstruction answer is unsound and cannot be reported as N absent an exhaustive set-valued audit.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 16419,
+      "host_status": "checked",
+      "known_cost_usd": "0.0017519",
+      "prompt_tokens": 1000,
+      "response_sha256": "3ca3e4fcb6f51f9314f6c8137d5b2c5f891d611cf2cbacac5c490e46cdda0326",
+      "round": "TR-009",
+      "statement": "The minimal sufficient paid record is (c, {x,y}, h(x), h(y), sigma) with sigma three-valued and h required only on the tracked witness points; a demand-preserving twin flip is impossible, while demanding a whole-domain element matching overpays and does not repair a hidden change of demand or acceptance version.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 9877,
+      "host_status": "refused",
+      "known_cost_usd": "0.00109627",
+      "prompt_tokens": 987,
+      "response_sha256": "6f974b989423821b1b4886f45f724866b69b3392dc97659f842a1ef7a0d840e4",
+      "round": "TR-010",
+      "statement": "Within the finite scope of a presentation (D,c,p,d,W), the slogan 'remove obstruction; otherwise, build structure' is not a total two-rule calculus. Confrontation must first mark a witnessed pair {x,y} in W and carry the image marks h(x),h(y). Evaluation is then the three-valued sigma_W: 1 iff (x,y) in W, p(x)=p(y), and d(x)!=d(y); 0 iff (x,y) in W and either p(x)!=p(y) or d(x)=d(y); ? otherwise. On W, with decidable p,d equality and W-membership, this is total and decidable; a global no-obstruction claim is licensed only by full coverage W=D x D or an equivalent certificate with c,p,d unchanged. An unmarked pair-only bridge h is underdetermined against twin flip, and a witness that disappears after h is ?, not 0. Thus removal is allowed only for sigma=1, the 'otherwise' branch is only 'no witnessed obstruction in W', and 'build structure' is a separate priced continuation rather than a primitive alternative; refinement may both repair and build.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 18377,
+      "host_status": "checked",
+      "known_cost_usd": "0.00195276",
+      "prompt_tokens": 1046,
+      "response_sha256": "87e340936946169d94a8e5e80f0c737f79b155a50faa5394a747a4902ec507ac",
+      "round": "TR-011",
+      "statement": "Step 10's sigma is total and single-valued only under the unstated premise that p and d are total single-valued functions with classical equality and that W has definite orientation or symmetry; in the finite two-point nondeterministic model with W={(0,1)} and both report/demand relations allowing {0,1} at each point, the same record satisfies both obstruction and non-obstruction clauses under natural selection readings, so the stated terms do not determine one status.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 12287,
+      "host_status": "checked",
+      "known_cost_usd": "0.00134541",
+      "prompt_tokens": 1061,
+      "response_sha256": "d361c41838b8a66e4801f735fba89e14cfb88c3b0465faa6126304b9f1b53328",
+      "round": "TR-012",
+      "statement": "Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make the selection tuple part of W, not to assign both 0 and 1 to one witness-free pair. Ternary status {witnessed obstruction, demonstrated absence, unavailable witness} suffices for that typed input; a fourth value is forced only if a positive non-obstruction witness is also retained as a primitive observation.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 5464,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00065937",
+      "prompt_tokens": 1027,
+      "response_sha256": "b7c1ff73459e758a9af537cdfbf9f609e5bac3f1ffeecad2dee55c165ed813b3",
+      "round": "TR-013",
+      "statement": "A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 12257,
+      "host_status": "refused",
+      "known_cost_usd": "0.00133218",
+      "prompt_tokens": 968,
+      "response_sha256": "ef5ff8cea8b2a43ab759f2812f534f334599d61a38682b165b9add2242a18f12",
+      "round": "TR-014",
+      "statement": "With shared names, a global carrier, and implicit correspondence removed, two equally admissible bijections between the same local presentations can yield unequal obstruction verdicts, so 'remove obstruction; otherwise build structure' is under-specified until matching selection and verdict status are made primitive.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 6571,
+      "host_status": "checked",
+      "known_cost_usd": "0.00075797",
+      "prompt_tokens": 917,
+      "response_sha256": "1d226c4f056b315b13129fbde1ee8e857eaf675fcfff76bbd93acadfce5c662e",
+      "round": "TR-015",
+      "statement": "The rule 'remove obstruction; otherwise build structure' is not thereby a two-rule primitive calculus: for fixed p and d, a refinement or case deletion can make the same no-obstruction predicate true while changing the comparison domain or report, so the predicate licenses the 'otherwise build' branch only after an explicit domain, selection quantifier, and witness-retention condition are fixed.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 9713,
+      "host_status": "checked",
+      "known_cost_usd": "0.00107745",
+      "prompt_tokens": 965,
+      "response_sha256": "2add21bda1b89fdbd595631c3cc176135c629aa8416fa32bdd7fbee3f0b58922",
+      "round": "TR-016",
+      "statement": "Fix a total report p:A\u2192B and demand d:A\u2192C on a stated comparison domain. A fiber collision is a witnessed pair (x,y) with p(x)=p(y) and d(x)\u2260d(y); a missing-image point is an element y\u2208B with \u00ac\u2203x\u2208A (p(x)=y). These are separate statuses. The scoped diagonal result for a chosen p yields only a missing-image point, or non-surjectivity of that p, not a collision witness; absence of a collision licenses only unique factorization on im(p), not a total map on B unless B=im(p) or image-exterior values are separately supplied.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 14718,
+      "host_status": "checked",
+      "known_cost_usd": "0.00158917",
+      "prompt_tokens": 1067,
+      "response_sha256": "acfc733262044be6c3ac83406816f370ac8fec2903af7308bfc4ce6d1ac4bfb4",
+      "round": "TR-017",
+      "statement": "Under the stated finite setup, a no-obstruction observation does not determine diagonal behavior unless B is fixed independently of range(p): the same assignment table with no witnessed obstruction can be presented as exhaustive over range(p) or as having a missing-image point. Therefore 'otherwise build' may be executed only under the retained-witness and fixed-B condition; when B=range(p), or when |C|=1 for the uniqueness question, the failure signature does not apply.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 13001,
+      "host_status": "checked",
+      "known_cost_usd": "0.00142396",
+      "prompt_tokens": 1126,
+      "response_sha256": "c21ba93a7e1622f389f6492953baae81a961eec0edc2f57e04f5b4fe507730a0",
+      "round": "TR-018",
+      "statement": "On this fixed-B finite instance, 'remove obstruction; otherwise build' is not a closed typed operation preserving the original input: obstruction removal cannot simultaneously keep the original p, d, B, both witness coordinates, and the obstruction status, while a no-obstruction branch does not determine the factor on a missing-image point without an explicit selection rule.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 6843,
+      "host_status": "unverified",
+      "known_cost_usd": "0.00080123",
+      "prompt_tokens": 1063,
+      "response_sha256": "40af0a22af269c3eb179353c658647122a2c079f776225396761e20639489192",
+      "round": "TR-019",
+      "statement": "Use two independent contracts: R1 consumes a source Move M, immutable d, fixed X/B, report p, and labeled obstruction w=(x,y), and may output only a refinement p' that separates x,y while retaining M,d,B,w and reporting removed_witness; R2 may build a total factor f:B\u2192C only when status is proved_absent for all pairs in X under fixed B and an explicit \u03c3:B\\range(p)\u2192C is supplied. The two meanings of 'otherwise' must be separated: (i) no witness was found in the finite observation (unavailable, no build license) and (ii) obstruction is proved absent over X (or, separately, one named witness was removed); neither licenses treating B as range(p).",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 15289,
+      "host_status": "refused",
+      "known_cost_usd": "0.00164253",
+      "prompt_tokens": 1033,
+      "response_sha256": "53ac571c5777b4ac16346c8623cefe3ce9eeb304d2d1ddbfcea5304ad2e270e6",
+      "round": "TR-020",
+      "statement": "Scope: finite fixed-B profiles with a report p, a fixed demand d, a witnessed obstruction w, and a missing-image point y_B. In this scope a single removed_witness result is not a certificate of proved_absent and cannot license the R2 'otherwise build' branch. The four-point/two-obstruction, three-value-B profile is the counterexample; the nearby single-obstruction case and an already proved-absent case with explicit sigma are spared.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 10897,
+      "host_status": "checked",
+      "known_cost_usd": "0.00120531",
+      "prompt_tokens": 1051,
+      "response_sha256": "1b3294e4a82bb5b497dfbdc32a443ea54872dae96acfa33f902c8f3e62456278",
+      "round": "TR-021",
+      "statement": "R1 and R2 as stated are not an exhaustive two-primitive basis for 'remove obstruction; otherwise build': removed_witness is not equivalent to proved_absent, and a total factor under R2 additionally requires a \u03c3 carrying missing B-values; in a fixed-X/B profile one removal can leave a surviving obstruction, so firing R2 on the second 'otherwise' either changes the obligation or imports an unstated exhaustion/absence primitive.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 9384,
+      "host_status": "checked",
+      "known_cost_usd": "0.00105346",
+      "prompt_tokens": 1046,
+      "response_sha256": "cf88175ae1c553753f22817ed4d0dc435533bff1faf49247e13cb60233f8b033",
+      "round": "TR-022",
+      "statement": "Under bounded extension capacity, lexicographic termination guarantees only that every valid Ext-chain is finite and ends at a non-extendable state; it does not guarantee an obstruction-free endpoint, a global proved_absent certificate, or entitlement to R2 'otherwise build'. A capacity-full state may still contain a surviving witnessed obstruction, and removed_witness remains distinct from proved_absent.",
+      "status": "answered"
+    },
+    {
+      "basin": "antibody",
+      "completion_tokens": 13603,
+      "host_status": "checked",
+      "known_cost_usd": "0.00147657",
+      "prompt_tokens": 1057,
+      "response_sha256": "05ca1ff9e7fef30a017be93b0ea277223f2f2e3ee8f7a4e8dcf6c7f6b36a2e33",
+      "round": "TR-023",
+      "statement": "Scope: procedures that allow an unpriced continuation U between R1/R2 steps. With R1='remove a witnessed obstruction' and R2='otherwise build', a strict R-decrease is not a termination proof for the combined process: the finite model below has an R-stratified graph, a dead-end branch, branching nonconfluence, a surviving obstruction (1,2), and a reversible U-cycle 1<->2 at constant rank. Therefore R2 cannot be used as a terminal 'otherwise build' action unless it carries both a proved_absent certificate for the current P/D profile and a well-founded measure over R union U; no such object appears in the stated R1/R2 terms. This spares a nearby procedure that forbids U inside the refutation trajectory or supplies a certificate covering every allowed transition.",
+      "status": "answered"
+    },
+    {
+      "basin": "operad",
+      "completion_tokens": 12118,
+      "host_status": "checked",
+      "known_cost_usd": "0.00132829",
+      "prompt_tokens": 1059,
+      "response_sha256": "cda953cb831ea719032ed9709823d0a618aaccf4b5a61f1c2486eaf35b5f685d",
+      "round": "TR-024",
+      "statement": "A bare closure/exhaustion witness (no Ext successor) is insufficient to license R2 'otherwise build' because it is compatible with a surviving witnessed obstruction W, so the least sufficient primitive must keep W, A, and U distinct and permit R2 only from proved A-status on the unchanged domain, report, and demand.",
+      "status": "answered"
+    },
+    {
+      "basin": "symbol_game",
+      "completion_tokens": 14593,
+      "host_status": null,
+      "known_cost_usd": "0.00157348",
+      "prompt_tokens": 1038,
+      "response_sha256": "066e10b9a6f5cc5ef8e550c09a61b6644210dde57d17af044024f75bd1e33953",
+      "round": "TR-025",
+      "statement": null,
+      "status": "malformed"
+    }
+  ],
+  "settled_calls": 25,
+  "source_ledger_sha256": "79aa8a3849bf476f949c324fff25045e8eac938b0216ff3aebbdebfc307c462a",
+  "statuses": {
+    "answered": 24,
+    "malformed": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "authority_effect": "None",
+  "basin": "symbol_game",
+  "parse_diagnostic": null,
+  "proposal": {
+    "assumptions": [
+      "A source Move M is carried through both rules; neither rule may replace it with an inferred or reconstructed Move.",
+      "X is the stated comparison domain; B is the target codomain fixed independently of range(p); C is the codomain of the immutable demand d:X\u2192C.",
+      "p:X\u2192B is the report; a refinement p':X\u2192B must retain X and B and must not alter d.",
+      "w=(x,y) is a witnessed obstruction when x,y\u2208X, p(x)=p(y), and d(x)\u2260d(y).",
+      "Statuses are distinct: unavailable (no witness in the finite observation), proved_absent (\u2200x,y\u2208X, p(x)=p(y)\u21d2d(x)=d(y)), and removed_witness (a specific w was separated by a refinement).",
+      "\u03c3 is an explicit selection rule \u03c3:B\\range(p)\u2192C; B\\range(p) must be witnessed as a set of missing-image points, not silently deleted by replacing B with range(p)."
+    ],
+    "check": null,
+    "evidence": "Countermodel to treating 'otherwise build' as one primitive action: let X={0,1}, B={0,1}, C={0,1}, p(0)=p(1)=0, d(0)=d(1)=0, with M arbitrary. The finite table exhibits no witnessed obstruction, so it yields only status unavailable and at most proves absence on X. But no obstruction on X does not determine a total factor f:B\u2192C: f(0)=0 is forced, while f(1) may be 0 or 1. If one silently takes B=range(p)={0}, the same table appears to determine f uniquely; if B={0,1} is fixed, it does not. Thus the same no-witness observation supports two different 'otherwise' actions unless B is fixed and a missing-image selection \u03c3(1) is supplied. R1 must also retain the labeled w=(x,y) and mark status removed_witness after separating x,y by p', not relabel the result proved_absent. R1 and R2 are therefore independent: R1 requires an explicit witness and cannot license R2 merely by firing; R2 requires a separate proved_absent status over the fixed domain plus \u03c3 on B\\range(p). Treating no observed witness as demonstrated absence, changing d, or collapsing B to range(p) makes the failure vanish without satisfying the original demand.",
+    "kind": "repair",
+    "next_attack": "Which primitive can carry a fixed B, the R1 witness w=(x,y), the R2 missing-image witness y_B\u2208B\\range(p), and \u03c3 together, so that no rule can turn removed_witness or unavailable into proved_absent?",
+    "statement": "Use two independent contracts: R1 consumes a source Move M, immutable d, fixed X/B, report p, and labeled obstruction w=(x,y), and may output only a refinement p' that separates x,y while retaining M,d,B,w and reporting removed_witness; R2 may build a total factor f:B\u2192C only when status is proved_absent for all pairs in X under fixed B and an explicit \u03c3:B\\range(p)\u2192C is supplied. The two meanings of 'otherwise' must be separated: (i) no witness was found in the finite observation (unavailable, no build license) and (ii) obstruction is proved absent over X (or, separately, one named witness was removed); neither licenses treating B as range(p)."
+  },
+  "rejected_response_json": null,
+  "request_sha256": "de5197530352e40d0b55714178899bc745d2b1ae2d12a529dd1cc0818008547a",
+  "reservation_sha256": "c06ce74b068b4fb8e06120bd24c4a73dc5953b9984d785bd32f7fe205eb9e400",
+  "response_sha256": "40af0a22af269c3eb179353c658647122a2c079f776225396761e20639489192",
+  "round": "TR-019",
+  "settlement_sha256": "99582ed9c4aca9bf01ad5307336daad789f2403f861c040629c7d107d63f9232",
+  "status": "answered",
+  "step": 19,
+  "verification": {
+    "status": "unverified"
+  }
+}

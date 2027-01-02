@@ -1,0 +1,153 @@
+{
+  "authority_effect": "None",
+  "basin": "cross_examination",
+  "campaign_record": {
+    "antibody_candidate": {
+      "candidate": true,
+      "counterexample": "The exact two-level Gram has nonzero four-cycle discrepancy phi-2theta approximately -2g^4 and unequal B-shift moduli while consisting solely of pure unitarily prepared vectors.",
+      "scope": "Exact Card-K and quadratic-Gamma representations of four-history Gram data; does not exclude general non-Card-K kernels, Keldysh functionals, or models with a declared environment.",
+      "trigger": "Claiming an exact or family-level K-card realization from an O(g\u00b2) match, or interpreting ray-overlap deficits as physical decoherence without a tracing prescription."
+    },
+    "anticipated_lifts": [
+      "Derive a family-level dual inequality or classification for normalized rank-2 PSD four-point Gram matrices relating cycle phase to unavoidable modulus loss; this would eliminate many mediator refinements at once.",
+      "Move to a two-contour/Keldysh influence-functional presentation with explicitly distinct forward and backward legs, then recover the conserved-source retarded scalar or spin-2 kernel and identify which invariant corresponds to radiation or causal asymmetry.",
+      "Couple the mediator to a nonlinear field model and compute the first O(g\u00b2) branch-dependent response, checking positivity, Ward/constraint identities, and counterterm dependence.",
+      "Construct a relational clock/rod or radar observable for the four histories and test whether any Card-K cycle invariant is presentation-independent under nonlinear branch transport."
+    ],
+    "basin_break": {
+      "new": "Separating exact cycle compatibility from low-order matching, and demanding a family-level invariant or a genuinely causal representation before accepting the finite model as structural evidence.",
+      "old": "Matching a finite two-level Gram to the Card-K ansatz order by order through O(g\u00b2).",
+      "reason": "The exact toy already reveals an O(g\u2074) loop and modulus mismatch and supplies no spacetime causality; further same-order expansion would refine the basin without resolving these structural failures."
+    },
+    "bindings_missing": [
+      "Live repository bindings for Phi_1/Gamma_2/Xi were not fetched and are not needed for this finite algebraic obstruction.",
+      "The D1 checker was not replayed; this test operates directly on the full Gram kernel rather than a compressed record."
+    ],
+    "check": null,
+    "claim": {
+      "evidence": "Direct evaluation of the four vectors, their Gram entries, closed-cycle products and moduli given in witness_or_certificate; the equality phi=2theta reduces to sin\u00b2g=0.",
+      "scope": "Exact finite four-history two-level model with no environment or spacetime; exact rejection of Card-K beyond O(g\u00b2). It neither refutes the O(g\u00b2) approximation nor tests any gravitational, continuum, or O(G\u00b2) model.",
+      "statement": "The exact finite two-level Gram kernel is not an exact instance of the Card-K form. The first failure is at O(g\u2074): the Card-K four-cycle compatibility condition requires phi=2theta, while the exact toy has phi-2theta = -2 g^4 + O(g^6); its B-shift moduli also differ at O(g\u2074). Thus only the O(g\u00b2) truncation agrees. The Gram data also do not establish retarded causality or environmental decoherence.",
+      "status": "PROVED"
+    },
+    "countermodel_or_test": "Test 1 is the exact cycle and modulus comparison above, which rules out every exact Card-K choice of Phi_s,Phi_a,Gamma, not merely the displayed small-g values. Test 2 shows why sequence order matters in this restricted model: if the two control unitaries commuted and v_ab=U^a V^b|0>, then K_10,11=<U0|UV0>=<0|V0>=c, whereas the toy gives c(1+2 i s^2); so no commuting additive factorization in the same Hilbert space exists. This excludes commuting product controls as a rival to the noncommutative toy, but it does not turn intervention order into retarded causal propagation: no time, light cone, metric, or spatially separated response operator exists here. Test 3 attacks the decoherence language: all deficits |K_hh'|<1 occur among pure unitarily prepared vectors in C\u00b2. They are ray-overlap losses under a closed unitary construction, not trace-induced or irreversible decoherence. A dilation or a different operational record could change that interpretation unless an environment/tracing prescription is supplied.",
+    "discharged_lifts": [
+      "Proved that the exact two-level Gram cannot be written in Card-K form for any nonzero g, with failure first at O(g\u2074).",
+      "Verified that the prior O(g\u00b2) coefficient match survives unchanged and recorded the next nonzero invariant.",
+      "Excluded commuting additive control unitaries in the same two-level presentation as a rival reproducing the asymmetric K_10,11 entry."
+    ],
+    "domain_candidate": {
+      "owner": "Finite-history Gram models constrained to the Card-K form",
+      "result": "Exact Card-K compatibility is impossible for the two-level four-history toy; agreement holds only to O(g\u00b2).",
+      "status": "PROVED"
+    },
+    "frontier": "D",
+    "lfir_signature": {
+      "required_bindings": [
+        "Card-K pair-phase formula",
+        "exact two-level history vectors",
+        "cycle invariant convention",
+        "Gamma modulus convention"
+      ],
+      "shape": "Finite_history_Gram -> local_U1_quotient -> closed_cycle_phase_and_moduli -> compatibility_obstruction",
+      "types_hash_pending": true
+    },
+    "method_candidate": {
+      "candidate": true,
+      "failure_witness": "The two-level model with v_ab above gives phi-2theta=-2g^4+O(g^6) and |K_10,11| != |K_00,01| for g\u22600, whereas Card-K requires equality.",
+      "input": "Four normalized history vectors v_ab, their Gram matrix K, and closed-cycle products modulo local U(1) rephasing.",
+      "name": "Four-cycle and modulus compatibility test for a four-history kernel",
+      "output": "Cycle phase invariants and modulus comparisons that reject or constrain a proposed Card-K or quadratic-Gamma representation.",
+      "preconditions": [
+        "Known history indexing a,b in {0,1}",
+        "Normalized positive-semidefinite Gram matrix",
+        "Declared local history rephasing quotient",
+        "Declared Card-K ansatz if that ansatz is being tested"
+      ]
+    },
+    "mode": "ATTACK",
+    "next_step": {
+      "chosen": "Derive the family-level Gram invariant bound first, because it can eliminate an entire class of mediator models at once and decides whether the O(g\u00b2) Card-K fit has any rigidity before introducing field-theoretic structure.",
+      "context_cards": [
+        "K",
+        "R"
+      ],
+      "demand": "Perform the mandatory ASCEND move after the exact O(g\u2074) counterexample, without further refining the same O(g\u00b2) expansion.",
+      "next_triplet": null,
+      "options": [
+        "Derive a family-level dual certificate for normalized rank-2 four-point Gram matrices bounding modulus loss versus cycle phase, testing whether the O(g\u00b2) Card-K behavior is forced or accidental.",
+        "Change representation to a two-contour/Keldysh influence functional with explicit retarded source response and conserved source, then identify the exact invariant corresponding to the Card-K loop.",
+        "Work backward from the weak-field conserved-source benchmark and relational clock/radar data to determine which four-history cycle, if any, is an operational observable independent of gauge and branch coordinate choices."
+      ],
+      "reason": "The exact finite counterexample is a boundary test, not a gravitational result. A family-level invariant can determine whether single-mediator refinements are all forced to fail and can guide which representation is worth importing next."
+    },
+    "obstruction_after": [
+      "Exact Card-K realization is impossible in this toy: phi-2theta=-2g^4+O(g^6), and the B-shift moduli differ at O(g^4). The O(g\u00b2) match cannot be promoted to an exact or composition-closed finite realization.",
+      "The same Gram cycle also shows that an extra orientation/loop invariant or a larger kernel presentation is needed beyond Card-K's single loop parameter, unless one restricts to truncated perturbation theory.",
+      "Pure-state ray overlap is not irreversible decoherence, and sequential noncommutativity is not yet retarded causal response.",
+      "No gravitational self-coupling, stress-tensor conservation, Ward/Bianchi identity, regulator, counterterm, continuum domain, or relational clock/radar map has been supplied."
+    ],
+    "obstruction_before": [
+      "The O(g\u00b2) match with Card-K did not test exact closure of the four-history family at higher order.",
+      "The finite model has rank at most 2 and therefore cannot represent four independent history states.",
+      "The pure-phase obstruction already excluded unit-modulus off-diagonals with a nonzero loop, but did not quantify the next-order Card-K mismatch.",
+      "The previous model had no metric, retarded response, conserved source, or relational branch transport."
+    ],
+    "parent_demand": "Construct a presentation-independent joint history kernel for four relational histories that remains positive and causal through first nonlinear back-reaction order O(G\u00b2), or isolate the narrowest obstruction.",
+    "premises": [
+      "Use the two-level mediator with sequential controls U_ab = exp(-i b g Y) exp(-i a g X), Pauli X,Y, real g, c=cos g, s=sin g, and small nonzero g.",
+      "The four history vectors are v_ab = U_ab |0>, with K_{h,h'}=<v_h|v_{h'}>; hence K is normalized, Hermitian, and positive semidefinite.",
+      "Compare with the Card-K form K[ab,a'b'] = exp(i[(ab-a'b')Phi_s + (a'b-ab')Phi_a] - Gamma), where Gamma is real.",
+      "Local history rephasings are quotiented out; only closed-cycle products of K and moduli are used for the obstruction.",
+      "The O(g\u00b2) match recorded in TS-FRONTIER-001 is taken as the prior result and is not being challenged beyond its declared order."
+    ],
+    "presentation_map": {
+      "forgets": [
+        "individual history phases",
+        "choice of orthonormal mediator basis",
+        "the intervention-order interpretation",
+        "all metric, clock, spatial and causal data, which are absent"
+      ],
+      "kind": "Finite Gram presentation followed by local phase quotient. Truncation to O(g\u00b2) is an approximation, not a presentation map.",
+      "preserves": [
+        "Hermiticity",
+        "positive semidefiniteness",
+        "diagonal normalization",
+        "pairwise moduli",
+        "closed-cycle phase products"
+      ],
+      "source": "Selected amplitudes v_ab in the two-level mediator space and intervention words U_ab.",
+      "target": "The Gram kernel K, its local-U(1) rephasing orbit, its moduli, and its closed-cycle phase products."
+    },
+    "proof_debt": [
+      "The O(g\u2074) mismatch has not been connected to a gravitational counterterm, physical observable, or regulator-independent quantity.",
+      "No proof yet excludes a higher-rank or environment-assisted model that reproduces the same O(g\u00b2) loop with smaller modulus loss.",
+      "The status of Gamma as physical decoherence requires a declared tracing/intervention map and a purity invariant.",
+      "No retarded commutator, source conservation, radiation, or light-cone condition is present in the toy.",
+      "No nonlinear gravitational or O(G\u00b2) coefficient has been derived; the two-level model is only a finite checkpoint.",
+      "No relation to the D1 projection controls or actual Phi_1/Gamma_2/Xi obstruction functional has been bound or used.",
+      "Exact composition beyond first order remains unproved; the test diagnoses failure rather than constructing the minimal replacement family."
+    ],
+    "source_cards_used": [
+      "K",
+      "R"
+    ],
+    "step": "TS-FRONTIER-002",
+    "verdict": "advance",
+    "witness_or_certificate": "Let c=cos g, s=sin g and u=s^2. Direct Pauli exponentials give v_00=(1,0), v_10=(c,-i s), v_01=(c,s), v_11=(c^2+i s^2, c s(1-i)). Hence K_00,10=K_00,01=K_01,11=c, K_00,11=K_10,01=c^2+i s^2=(1-u)+i u, and K_10,11=c(1+2 i u). Define theta=arg((1-u)+i u) and phi=arg(1+2 i u). For the cycles C1=K_00,10 K_10,01 K_01,00, C2=K_00,10 K_10,11 K_11,00, C3=K_00,01 K_01,11 K_11,00, their phases are theta, phi-theta and -theta. Card-K forces C1 and C2 to have equal phase, so phi=2theta modulo 2pi. For small nonzero g, tan(theta)=u/(1-u) and tan(phi)=2u; equality gives (1-u)/(1-2u)=1, hence u=0, contradiction. Equivalently phi-2theta=-2 g^4+O(g^6). Independently, Card-K requires the same Gamma_B for the B-only pairs (00,01) and (10,11), but |K_00,01|=c while |K_10,11|=c sqrt(1+4u^2), unequal for u>0. At first order, theta=g^2+2/3 g^4+O(g^6), phi=2g^2-2/3 g^4+O(g^6), Phi_s=Phi_a=-theta=-g^2+O(g^4), Gamma_A=Gamma_B=g^2/2+O(g^4), Gamma_AB=O(g^4). Thus the prior O(g\u00b2) agreement is confirmed, while exact compatibility fails first at O(g\u2074)."
+  },
+  "parse_diagnostic": null,
+  "proposal": null,
+  "rejected_response_json": null,
+  "request_sha256": "09003cae3de90af1f87c25a443ba1b27864fcd76abbb51790e3396a46e142cdb",
+  "reservation_sha256": "07f951e3167e9f3d95579270be183a85f19bd339ed5b8d4542d453306ae45b8a",
+  "response_sha256": "d1a049e24520850789fc8190188f9b5d171b3f3d3305dbef3370122428f15ae0",
+  "round": "TR-002",
+  "scheduled_step": 2,
+  "settlement_sha256": "d86548b49e9bebe7b66ef1a418ae2f05dc94ff8421112b75fedb1a3e95ea6cb8",
+  "status": "answered",
+  "step": 2,
+  "verification": {
+    "status": "unverified"
+  }
+}

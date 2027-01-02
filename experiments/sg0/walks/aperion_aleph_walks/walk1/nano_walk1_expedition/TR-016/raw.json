@@ -1,0 +1,210 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"kind\": \"repair\",\n  \"statement\": \"Fix a total report p:A\u2192B and demand d:A\u2192C on a stated comparison domain. A fiber collision is a witnessed pair (x,y) with p(x)=p(y) and d(x)\u2260d(y); a missing-image point is an element y\u2208B with \u00ac\u2203x\u2208A (p(x)=y). These are separate statuses. The scoped diagonal result for a chosen p yields only a missing-image point, or non-surjectivity of that p, not a collision witness; absence of a collision licenses only unique factorization on im(p), not a total map on B unless B=im(p) or image-exterior values are separately supplied.\",\n  \"assumptions\": [\n    \"report p\",\n    \"demand d\",\n    \"stated comparison domain\",\n    \"witnessed obstruction: pair (x,y) with p(x)=p(y) and d(x)\u2260d(y)\",\n    \"missing-image witness: y\u2208B with no x\u2208A with p(x)=y\",\n    \"fiber collision\",\n    \"scoped diagonal result\",\n    \"im(p)\",\n    \"finite observation is not mathematical inference\",\n    \"AuthorityEffect=None\"\n  ],\n  \"evidence\": \"The only general inference here is the factorization lemma: if no pair (x,y) has p(x)=p(y) and d(x)\u2260d(y), then for each y\u2208im(p) there is a unique preimage x\u2208A up to p-fiber and d(x) is independent of that choice; setting q(y)=d(x) gives q\u2218p=d on im(p). This is mathematical inference, not a finite observation. A collision pair (x,y) rules out such a q on im(p); therefore 'no obstruction' requires a demonstrated absence of the pair, not mere failure to find one. A missing-image point y produces no pair x,y and cannot be reported as a collision witness. The finite check below is only a finite observation: n=5, A={0,1}, B={2,3,4}, p(0)=2, p(1)=3; it has missing-image point 4 and no fiber collision. It does not establish the general theorem. The diagonal result must be scoped to the displayed p and diagonal predicate: it yields a missing-image point for that p, not a collision pair, and it does not quantify over every admissible matching. Hidden rule exposed: 'remove obstruction; otherwise build structure' silently changes the demand from factorization on im(p) to a total factor on B if missing-image points are treated as obstructions. Lost witness: citing only a missing-image point loses the collision pair (x,y); citing only 'no collision' loses the point y. Unavailability of a witness is not a demonstrated absence of obstruction.\",\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 5,\n      \"pred\": {\n        \"A\": [0, 1],\n        \"B\": [2, 3, 4]\n      },\n      \"rel\": {\n        \"P\": [[0, 2], [1, 3]]\n      },\n      \"hold\": [\n        \"ex y. B(y) and not ex x. A(x) and P(x,y)\",\n        \"not ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)\"\n      ],\n      \"fail\": [\n        \"ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)\"\n      ]\n    }\n  },\n  \"next_attack\": \"Which primitive rule selects the matching when more than one is admissible, and does it retain both the collision pair (x,y) and the missing-image witness y through a refinement or domain change, or may it silently replace a demonstrated absence of collision by mere unavailability?\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880499,
+    "id": "gen-1798880499-tYzEvtFt1svQtEnwMqBx",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 9713,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 8883
+      },
+      "cost": 0.00107745,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0009713,
+        "upstream_inference_cost": 0.00107745,
+        "upstream_inference_prompt_cost": 0.00010615
+      },
+      "is_byok": false,
+      "prompt_tokens": 965,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 10678
+    }
+  },
+  "reservation": {
+    "basin": "symbol_game",
+    "call": 16,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 31,
+    "hold_usd": "0.094941820000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "81464fba0fbb7ffa72c6deefa5fc1830f3df9e2ed288c4e749894902216edc08",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094941820000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5182,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-016 | Diagonal boundary | CONSTRUCT] Reconstruct missing-image vs fiber collision and the scoped diagonal result. (Source cards: SG-DIAG, SG-ESCAPE, SG-ORACLE, LIFT, FUTURE)\",\"basin\":\"symbol_game\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-016 (CONSTRUCT) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"detail\\\":\\\"formula lists hold at most 12 entries\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"Does the calculus require obstruction to hold for every admissible matching or only for one selected matching, and if the latter, which primitive rule selects it without retroactiv\",\"statement\":\"With shared names, a global carrier, and implicit correspondence removed, two equally admissible bijections between the same local presentations can yield unequal obstruction verdicts, so 'remove obstruction; otherwise build structure' is under-specified until matching selection and verdict status are made primitive.\",\"status\":\"answered\",\"step\":14},{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=2\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Does the action require retaining the witness pair (x,y) and its [x]_p and [x]_d classes along the continuation, and which primitive quantifier separates an exhausted no-obstructio\",\"statement\":\"The rule 'remove obstruction; otherwise build structure' is not thereby a two-rule primitive calculus: for fixed p and d, a refinement or case deletion can make the same no-obstruction predicate true while changing the comparison domain or report, so the predicate licenses the 'otherwise build' branch only after an explicit domain, selection quantifier, and witness-retention condition are fixed.\",\"status\":\"answered\",\"step\":15}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Hella and Koroviev: examine the wire, protected readout, and exact witness.\",\"step\":16,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "c7b00a2e71f38335abfa50579e106bd128378552556989f0926bb4edb1806cd1",
+    "sha256": "0e1c8ecc156cca35a2a870a16152a8db218ac97fe76a72741a8be1b755e7ce98",
+    "step": 16,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 16,
+    "cost_usd": "0.00107745",
+    "event": 32,
+    "input_tokens": 965,
+    "output_tokens": 9713,
+    "parent": "0e1c8ecc156cca35a2a870a16152a8db218ac97fe76a72741a8be1b755e7ce98",
+    "proposal": {
+      "assumptions": [
+        "report p",
+        "demand d",
+        "stated comparison domain",
+        "witnessed obstruction: pair (x,y) with p(x)=p(y) and d(x)\u2260d(y)",
+        "missing-image witness: y\u2208B with no x\u2208A with p(x)=y",
+        "fiber collision",
+        "scoped diagonal result",
+        "im(p)",
+        "finite observation is not mathematical inference",
+        "AuthorityEffect=None"
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)"
+          ],
+          "hold": [
+            "ex y. B(y) and not ex x. A(x) and P(x,y)",
+            "not ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)"
+          ],
+          "n": 5,
+          "pred": {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              2,
+              3,
+              4
+            ]
+          },
+          "rel": {
+            "P": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "The only general inference here is the factorization lemma: if no pair (x,y) has p(x)=p(y) and d(x)\u2260d(y), then for each y\u2208im(p) there is a unique preimage x\u2208A up to p-fiber and d(x) is independent of that choice; setting q(y)=d(x) gives q\u2218p=d on im(p). This is mathematical inference, not a finite observation. A collision pair (x,y) rules out such a q on im(p); therefore 'no obstruction' requires a demonstrated absence of the pair, not mere failure to find one. A missing-image point y produces no pair x,y and cannot be reported as a collision witness. The finite check below is only a finite observation: n=5, A={0,1}, B={2,3,4}, p(0)=2, p(1)=3; it has missing-image point 4 and no fiber collision. It does not establish the general theorem. The diagonal result must be scoped to the displayed p and diagonal predicate: it yields a missing-image point for that p, not a collision pair, and it does not quantify over every admissible matching. Hidden rule exposed: 'remove obstruction; otherwise build structure' silently changes the demand from factorization on im(p) to a total factor on B if missing-image points are treated as obstructions. Lost witness: citing only a missing-image point loses the collision pair (x,y); citing only 'no collision' loses the point y. Unavailability of a witness is not a demonstrated absence of obstruction.",
+      "kind": "repair",
+      "next_attack": "Which primitive rule selects the matching when more than one is admissible, and does it retain both the collision pair (x,y) and the missing-image witness y through a refinement or domain change, or may it silently replace a demonstrated absence of collision by mere unavailability?",
+      "statement": "Fix a total report p:A\u2192B and demand d:A\u2192C on a stated comparison domain. A fiber collision is a witnessed pair (x,y) with p(x)=p(y) and d(x)\u2260d(y); a missing-image point is an element y\u2208B with \u00ac\u2203x\u2208A (p(x)=y). These are separate statuses. The scoped diagonal result for a chosen p yields only a missing-image point, or non-surjectivity of that p, not a collision witness; absence of a collision licenses only unique factorization on im(p), not a total map on B unless B=im(p) or image-exterior values are separately supplied."
+    },
+    "provider_receipt": {
+      "latency_s": 34.10899999993853,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"kind\": \"repair\",\n  \"statement\": \"Fix a total report p:A\u2192B and demand d:A\u2192C on a stated comparison domain. A fiber collision is a witnessed pair (x,y) with p(x)=p(y) and d(x)\u2260d(y); a missing-image point is an element y\u2208B with \u00ac\u2203x\u2208A (p(x)=y). These are separate statuses. The scoped diagonal result for a chosen p yields only a missing-image point, or non-surjectivity of that p, not a collision witness; absence of a collision licenses only unique factorization on im(p), not a total map on B unless B=im(p) or image-exterior values are separately supplied.\",\n  \"assumptions\": [\n    \"report p\",\n    \"demand d\",\n    \"stated comparison domain\",\n    \"witnessed obstruction: pair (x,y) with p(x)=p(y) and d(x)\u2260d(y)\",\n    \"missing-image witness: y\u2208B with no x\u2208A with p(x)=y\",\n    \"fiber collision\",\n    \"scoped diagonal result\",\n    \"im(p)\",\n    \"finite observation is not mathematical inference\",\n    \"AuthorityEffect=None\"\n  ],\n  \"evidence\": \"The only general inference here is the factorization lemma: if no pair (x,y) has p(x)=p(y) and d(x)\u2260d(y), then for each y\u2208im(p) there is a unique preimage x\u2208A up to p-fiber and d(x) is independent of that choice; setting q(y)=d(x) gives q\u2218p=d on im(p). This is mathematical inference, not a finite observation. A collision pair (x,y) rules out such a q on im(p); therefore 'no obstruction' requires a demonstrated absence of the pair, not mere failure to find one. A missing-image point y produces no pair x,y and cannot be reported as a collision witness. The finite check below is only a finite observation: n=5, A={0,1}, B={2,3,4}, p(0)=2, p(1)=3; it has missing-image point 4 and no fiber collision. It does not establish the general theorem. The diagonal result must be scoped to the displayed p and diagonal predicate: it yields a missing-image point for that p, not a collision pair, and it does not quantify over every admissible matching. Hidden rule exposed: 'remove obstruction; otherwise build structure' silently changes the demand from factorization on im(p) to a total factor on B if missing-image points are treated as obstructions. Lost witness: citing only a missing-image point loses the collision pair (x,y); citing only 'no collision' loses the point y. Unavailability of a witness is not a demonstrated absence of obstruction.\",\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 5,\n      \"pred\": {\n        \"A\": [0, 1],\n        \"B\": [2, 3, 4]\n      },\n      \"rel\": {\n        \"P\": [[0, 2], [1, 3]]\n      },\n      \"hold\": [\n        \"ex y. B(y) and not ex x. A(x) and P(x,y)\",\n        \"not ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)\"\n      ],\n      \"fail\": [\n        \"ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)\"\n      ]\n    }\n  },\n  \"next_attack\": \"Which primitive rule selects the matching when more than one is admissible, and does it retain both the collision pair (x,y) and the missing-image witness y through a refinement or domain change, or may it silently replace a demonstrated absence of collision by mere unavailability?\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880499,
+        "id": "gen-1798880499-tYzEvtFt1svQtEnwMqBx",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 9713,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 8883
+          },
+          "cost": 0.00107745,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0009713,
+            "upstream_inference_cost": 0.00107745,
+            "upstream_inference_prompt_cost": 0.00010615
+          },
+          "is_byok": false,
+          "prompt_tokens": 965,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 10678
+        }
+      }
+    },
+    "response": "{\n  \"kind\": \"repair\",\n  \"statement\": \"Fix a total report p:A\u2192B and demand d:A\u2192C on a stated comparison domain. A fiber collision is a witnessed pair (x,y) with p(x)=p(y) and d(x)\u2260d(y); a missing-image point is an element y\u2208B with \u00ac\u2203x\u2208A (p(x)=y). These are separate statuses. The scoped diagonal result for a chosen p yields only a missing-image point, or non-surjectivity of that p, not a collision witness; absence of a collision licenses only unique factorization on im(p), not a total map on B unless B=im(p) or image-exterior values are separately supplied.\",\n  \"assumptions\": [\n    \"report p\",\n    \"demand d\",\n    \"stated comparison domain\",\n    \"witnessed obstruction: pair (x,y) with p(x)=p(y) and d(x)\u2260d(y)\",\n    \"missing-image witness: y\u2208B with no x\u2208A with p(x)=y\",\n    \"fiber collision\",\n    \"scoped diagonal result\",\n    \"im(p)\",\n    \"finite observation is not mathematical inference\",\n    \"AuthorityEffect=None\"\n  ],\n  \"evidence\": \"The only general inference here is the factorization lemma: if no pair (x,y) has p(x)=p(y) and d(x)\u2260d(y), then for each y\u2208im(p) there is a unique preimage x\u2208A up to p-fiber and d(x) is independent of that choice; setting q(y)=d(x) gives q\u2218p=d on im(p). This is mathematical inference, not a finite observation. A collision pair (x,y) rules out such a q on im(p); therefore 'no obstruction' requires a demonstrated absence of the pair, not mere failure to find one. A missing-image point y produces no pair x,y and cannot be reported as a collision witness. The finite check below is only a finite observation: n=5, A={0,1}, B={2,3,4}, p(0)=2, p(1)=3; it has missing-image point 4 and no fiber collision. It does not establish the general theorem. The diagonal result must be scoped to the displayed p and diagonal predicate: it yields a missing-image point for that p, not a collision pair, and it does not quantify over every admissible matching. Hidden rule exposed: 'remove obstruction; otherwise build structure' silently changes the demand from factorization on im(p) to a total factor on B if missing-image points are treated as obstructions. Lost witness: citing only a missing-image point loses the collision pair (x,y); citing only 'no collision' loses the point y. Unavailability of a witness is not a demonstrated absence of obstruction.\",\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 5,\n      \"pred\": {\n        \"A\": [0, 1],\n        \"B\": [2, 3, 4]\n      },\n      \"rel\": {\n        \"P\": [[0, 2], [1, 3]]\n      },\n      \"hold\": [\n        \"ex y. B(y) and not ex x. A(x) and P(x,y)\",\n        \"not ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)\"\n      ],\n      \"fail\": [\n        \"ex x. ex y. ex z. A(x) and A(y) and x != y and P(x,z) and P(y,z)\"\n      ]\n    }\n  },\n  \"next_attack\": \"Which primitive rule selects the matching when more than one is admissible, and does it retain both the collision pair (x,y) and the missing-image witness y through a refinement or domain change, or may it silently replace a demonstrated absence of collision by mere unavailability?\"\n}",
+    "response_sha256": "2add21bda1b89fdbd595631c3cc176135c629aa8416fa32bdd7fbee3f0b58922",
+    "sha256": "0d774321fa64fb926fda5457c6fe3c8c4d1dc57c7607eb02cdb814e906a2f893",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=5",
+      "status": "checked"
+    }
+  }
+}

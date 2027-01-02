@@ -1,0 +1,241 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"Local presentations A and B have no shared names or universal carrier: P is the report p on A and Q is the demand d on B; A and B are only indices in a finite observation.\",\n    \"A bijection from A to B is admissible when no cross-local preservation rule has been declared; assuming P must correspond to Q would be an implicit correspondence.\",\n    \"Relative to a matching M, a witnessed obstruction is a pair x,y in the comparison domain with p(x)=p(y) and d(M(x))!=d(M(y)).\",\n    \"Demonstrated absence is universal over all pairs for a fixed matching; unavailability is failure to produce a witness under an unspecified or unfixed matching; they are different statuses.\",\n    \"Changing the matching is a presentation change; it is not a report refinement and does not prove that an obstruction was removed from the demand.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 6,\n      \"pred\": {\n        \"A\": [0, 1, 2],\n        \"B\": [3, 4, 5],\n        \"P\": [0, 1],\n        \"Q\": [5]\n      },\n      \"rel\": {\n        \"R\": [[0, 3], [1, 4], [2, 5]],\n        \"S\": [[0, 3], [1, 5], [2, 4]]\n      },\n      \"hold\": [\n        \"all x. A(x) or B(x)\",\n        \"all x. not (A(x) and B(x))\",\n        \"all x. A(x) -> ex y. R(x,y)\",\n        \"all x. A(x) -> ex y. S(x,y)\",\n        \"all y. B(y) -> ex x. R(x,y)\",\n        \"all y. B(y) -> ex x. S(x,y)\",\n        \"all x. all y. (R(x,y) -> (A(x) and B(y)))\",\n        \"all x. all y. (S(x,y) -> (A(x) and B(y)))\",\n        \"all x. all y. all z. (R(x,y) and R(x,z) -> y=z)\",\n        \"all x. all y. all z. (S(x,y) and S(x,z) -> y=z)\",\n        \"all x. all y. all z. (R(x,y) and R(z,y) -> x=z)\",\n        \"all x. all y. all z. (S(x,y) and S(z,y) -> x=z)\",\n        \"ex x. ex y. ex z. (R(x,y) and S(x,z) and y != z)\",\n        \"all x. all y. all u. all v. (A(x) and A(y) and R(x,u) and R(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))\",\n        \"ex x. ex y. ex u. ex v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) and not (Q(u) <-> Q(v)))\"\n      ],\n      \"fail\": [\n        \"all x. all y. all u. all v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: the six-point structure contains two local presentations A={0,1,2} and B={3,4,5}. Report P groups 0 and 1 together; demand Q is false at 3,4 and true at 5. R and S are both bijections A->B and both are admissible under the declared criterion, which contains no shared names, global identity, or cross-sort preservation rule. Under R, 0 and 1 go to 3 and 4, so equal report values receive equal demand values across every pair: no obstruction. Under S, 0 and 1 go to 3 and 5, so the pair witnesses p(0)=p(1) while d(S(0))!=d(S(1)): a witnessed obstruction. R and S differ only at the matching, and the extension of Q did not change. Mathematical inference: without a selection rule, the verdict is not invariant. R erases the witness by presentation change rather than by report refinement, removal of a case, or changed demand; calling its result demonstrated absence silently quantifies over R alone, while treating S's witness as global silently chooses S. If neither matching is selected, the correct status is unavailability/undetermined, not absence. Proposed action: do not apply 'remove obstruction; otherwise build structure' to these presentations until a matching policy is declared; record the R-relative and S-relative verdicts separately. Hidden rules exposed are canonical choice of one bijection, identification of P with Q, or weakening acceptance so that absence under one matching counts as global absence. Scope: equal-cardinality local presentations with no declared correspondence where admissible matchings send one equal-report class both to a uniform demand class and to a mixed demand class. Nearby case spared: if correspondence is explicitly declared, or every admissible matching gives the same demand value on each report class, the obstruction verdict is invariant and this counterexample does not apply.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Does the calculus require obstruction to hold for every admissible matching or only for one selected matching, and if the latter, which primitive rule selects it without retroactively turning R's lost witness into demonstrated absence?\",\n  \"statement\": \"With shared names, a global carrier, and implicit correspondence removed, two equally admissible bijections between the same local presentations can yield unequal obstruction verdicts, so 'remove obstruction; otherwise build structure' is under-specified until matching selection and verdict status are made primitive.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880429,
+    "id": "gen-1798880429-CBEArx3Iz4WZrotd5X92",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 12257,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 10974
+      },
+      "cost": 0.00133218,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0012257,
+        "upstream_inference_cost": 0.00133218,
+        "upstream_inference_prompt_cost": 0.00010648
+      },
+      "is_byok": false,
+      "prompt_tokens": 968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 13225
+    }
+  },
+  "reservation": {
+    "basin": "antibody",
+    "call": 14,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 27,
+    "hold_usd": "0.094949740000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "bf766f8ac86b52225828b4a99eb22ab8dd3ad8c60445bab5cda8192b30193e50",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094949740000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5254,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-014 | Co-arising without a universal container | ATTACK] Remove shared names, global carriers and implicit correspondence. Exhibit a case with equally valid matchings but unequal results. (Source cards: ALIGN, ENCOUNTER, JOINT, LOCALGLOBAL)\",\"basin\":\"antibody\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-014 (ATTACK) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"counterexample\\\":true,\\\"detail\\\":\\\"all formulas as stated\\\",\\\"pass\\\":true,\\\"scope\\\":\\\"this structure, n=2\\\",\\\"status\\\":\\\"checked\\\"}\",\"next_attack\":\"Is 'no obstruction' the universal negation of a witnessed obstruction, or a separate positive non-obstruction witness; if the latter, give its typed tuple and prove that retaining \",\"statement\":\"Step 11's two-point record does not refute Step 10's three-valued sigma. It becomes a supposed countermodel only by changing 0 from 'demonstrated absence over all selections' to 'there exists a non-obstruction selection'; under set-valued functions it yields sigma=0, and under witness semantics it yields a witnessed obstruction while universal absence is false. The minimal repair for relation-valued p,d is to make th\",\"status\":\"answered\",\"step\":12},{\"host_check\":\"{\\\"status\\\":\\\"unverified\\\"}\",\"next_attack\":\"Which quantifier and selection reading of p and d is licensed for the joint comparison\\u2014single-valued functions, universal over all selections, or witnessed obstruction by some sele\",\"statement\":\"A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence.\",\"status\":\"answered\",\"step\":13}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Azazello: produce a reusable failure signature with an explicit scope and a nearby case it should spare.\",\"step\":14,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "b6f974c82cbd4ee6a870de02dc4c9195c6e4d712ce6bb11ac647902964451bca",
+    "sha256": "051cc0e00e0dc5b07b3fa7c19deb4126eb17f241c5239462d28bf0e24dde7673",
+    "step": 14,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 14,
+    "cost_usd": "0.00133218",
+    "event": 28,
+    "input_tokens": 968,
+    "output_tokens": 12257,
+    "parent": "051cc0e00e0dc5b07b3fa7c19deb4126eb17f241c5239462d28bf0e24dde7673",
+    "proposal": {
+      "assumptions": [
+        "Local presentations A and B have no shared names or universal carrier: P is the report p on A and Q is the demand d on B; A and B are only indices in a finite observation.",
+        "A bijection from A to B is admissible when no cross-local preservation rule has been declared; assuming P must correspond to Q would be an implicit correspondence.",
+        "Relative to a matching M, a witnessed obstruction is a pair x,y in the comparison domain with p(x)=p(y) and d(M(x))!=d(M(y)).",
+        "Demonstrated absence is universal over all pairs for a fixed matching; unavailability is failure to produce a witness under an unspecified or unfixed matching; they are different statuses.",
+        "Changing the matching is a presentation change; it is not a report refinement and does not prove that an obstruction was removed from the demand."
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "all x. all y. all u. all v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))"
+          ],
+          "hold": [
+            "all x. A(x) or B(x)",
+            "all x. not (A(x) and B(x))",
+            "all x. A(x) -> ex y. R(x,y)",
+            "all x. A(x) -> ex y. S(x,y)",
+            "all y. B(y) -> ex x. R(x,y)",
+            "all y. B(y) -> ex x. S(x,y)",
+            "all x. all y. (R(x,y) -> (A(x) and B(y)))",
+            "all x. all y. (S(x,y) -> (A(x) and B(y)))",
+            "all x. all y. all z. (R(x,y) and R(x,z) -> y=z)",
+            "all x. all y. all z. (S(x,y) and S(x,z) -> y=z)",
+            "all x. all y. all z. (R(x,y) and R(z,y) -> x=z)",
+            "all x. all y. all z. (S(x,y) and S(z,y) -> x=z)",
+            "ex x. ex y. ex z. (R(x,y) and S(x,z) and y != z)",
+            "all x. all y. all u. all v. (A(x) and A(y) and R(x,u) and R(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))",
+            "ex x. ex y. ex u. ex v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) and not (Q(u) <-> Q(v)))"
+          ],
+          "n": 6,
+          "pred": {
+            "A": [
+              0,
+              1,
+              2
+            ],
+            "B": [
+              3,
+              4,
+              5
+            ],
+            "P": [
+              0,
+              1
+            ],
+            "Q": [
+              5
+            ]
+          },
+          "rel": {
+            "R": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            "S": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "Finite observation: the six-point structure contains two local presentations A={0,1,2} and B={3,4,5}. Report P groups 0 and 1 together; demand Q is false at 3,4 and true at 5. R and S are both bijections A->B and both are admissible under the declared criterion, which contains no shared names, global identity, or cross-sort preservation rule. Under R, 0 and 1 go to 3 and 4, so equal report values receive equal demand values across every pair: no obstruction. Under S, 0 and 1 go to 3 and 5, so the pair witnesses p(0)=p(1) while d(S(0))!=d(S(1)): a witnessed obstruction. R and S differ only at the matching, and the extension of Q did not change. Mathematical inference: without a selection rule, the verdict is not invariant. R erases the witness by presentation change rather than by report refinement, removal of a case, or changed demand; calling its result demonstrated absence silently quantifies over R alone, while treating S's witness as global silently chooses S. If neither matching is selected, the correct status is unavailability/undetermined, not absence. Proposed action: do not apply 'remove obstruction; otherwise build structure' to these presentations until a matching policy is declared; record the R-relative and S-relative verdicts separately. Hidden rules exposed are canonical choice of one bijection, identification of P with Q, or weakening acceptance so that absence under one matching counts as global absence. Scope: equal-cardinality local presentations with no declared correspondence where admissible matchings send one equal-report class both to a uniform demand class and to a mixed demand class. Nearby case spared: if correspondence is explicitly declared, or every admissible matching gives the same demand value on each report class, the obstruction verdict is invariant and this counterexample does not apply.",
+      "kind": "counterexample",
+      "next_attack": "Does the calculus require obstruction to hold for every admissible matching or only for one selected matching, and if the latter, which primitive rule selects it without retroactively turning R's lost witness into demonstrated absence?",
+      "statement": "With shared names, a global carrier, and implicit correspondence removed, two equally admissible bijections between the same local presentations can yield unequal obstruction verdicts, so 'remove obstruction; otherwise build structure' is under-specified until matching selection and verdict status are made primitive."
+    },
+    "provider_receipt": {
+      "latency_s": 45.45399999991059,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"Local presentations A and B have no shared names or universal carrier: P is the report p on A and Q is the demand d on B; A and B are only indices in a finite observation.\",\n    \"A bijection from A to B is admissible when no cross-local preservation rule has been declared; assuming P must correspond to Q would be an implicit correspondence.\",\n    \"Relative to a matching M, a witnessed obstruction is a pair x,y in the comparison domain with p(x)=p(y) and d(M(x))!=d(M(y)).\",\n    \"Demonstrated absence is universal over all pairs for a fixed matching; unavailability is failure to produce a witness under an unspecified or unfixed matching; they are different statuses.\",\n    \"Changing the matching is a presentation change; it is not a report refinement and does not prove that an obstruction was removed from the demand.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 6,\n      \"pred\": {\n        \"A\": [0, 1, 2],\n        \"B\": [3, 4, 5],\n        \"P\": [0, 1],\n        \"Q\": [5]\n      },\n      \"rel\": {\n        \"R\": [[0, 3], [1, 4], [2, 5]],\n        \"S\": [[0, 3], [1, 5], [2, 4]]\n      },\n      \"hold\": [\n        \"all x. A(x) or B(x)\",\n        \"all x. not (A(x) and B(x))\",\n        \"all x. A(x) -> ex y. R(x,y)\",\n        \"all x. A(x) -> ex y. S(x,y)\",\n        \"all y. B(y) -> ex x. R(x,y)\",\n        \"all y. B(y) -> ex x. S(x,y)\",\n        \"all x. all y. (R(x,y) -> (A(x) and B(y)))\",\n        \"all x. all y. (S(x,y) -> (A(x) and B(y)))\",\n        \"all x. all y. all z. (R(x,y) and R(x,z) -> y=z)\",\n        \"all x. all y. all z. (S(x,y) and S(x,z) -> y=z)\",\n        \"all x. all y. all z. (R(x,y) and R(z,y) -> x=z)\",\n        \"all x. all y. all z. (S(x,y) and S(z,y) -> x=z)\",\n        \"ex x. ex y. ex z. (R(x,y) and S(x,z) and y != z)\",\n        \"all x. all y. all u. all v. (A(x) and A(y) and R(x,u) and R(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))\",\n        \"ex x. ex y. ex u. ex v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) and not (Q(u) <-> Q(v)))\"\n      ],\n      \"fail\": [\n        \"all x. all y. all u. all v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: the six-point structure contains two local presentations A={0,1,2} and B={3,4,5}. Report P groups 0 and 1 together; demand Q is false at 3,4 and true at 5. R and S are both bijections A->B and both are admissible under the declared criterion, which contains no shared names, global identity, or cross-sort preservation rule. Under R, 0 and 1 go to 3 and 4, so equal report values receive equal demand values across every pair: no obstruction. Under S, 0 and 1 go to 3 and 5, so the pair witnesses p(0)=p(1) while d(S(0))!=d(S(1)): a witnessed obstruction. R and S differ only at the matching, and the extension of Q did not change. Mathematical inference: without a selection rule, the verdict is not invariant. R erases the witness by presentation change rather than by report refinement, removal of a case, or changed demand; calling its result demonstrated absence silently quantifies over R alone, while treating S's witness as global silently chooses S. If neither matching is selected, the correct status is unavailability/undetermined, not absence. Proposed action: do not apply 'remove obstruction; otherwise build structure' to these presentations until a matching policy is declared; record the R-relative and S-relative verdicts separately. Hidden rules exposed are canonical choice of one bijection, identification of P with Q, or weakening acceptance so that absence under one matching counts as global absence. Scope: equal-cardinality local presentations with no declared correspondence where admissible matchings send one equal-report class both to a uniform demand class and to a mixed demand class. Nearby case spared: if correspondence is explicitly declared, or every admissible matching gives the same demand value on each report class, the obstruction verdict is invariant and this counterexample does not apply.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Does the calculus require obstruction to hold for every admissible matching or only for one selected matching, and if the latter, which primitive rule selects it without retroactively turning R's lost witness into demonstrated absence?\",\n  \"statement\": \"With shared names, a global carrier, and implicit correspondence removed, two equally admissible bijections between the same local presentations can yield unequal obstruction verdicts, so 'remove obstruction; otherwise build structure' is under-specified until matching selection and verdict status are made primitive.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880429,
+        "id": "gen-1798880429-CBEArx3Iz4WZrotd5X92",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 12257,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 10974
+          },
+          "cost": 0.00133218,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0012257,
+            "upstream_inference_cost": 0.00133218,
+            "upstream_inference_prompt_cost": 0.00010648
+          },
+          "is_byok": false,
+          "prompt_tokens": 968,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 13225
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"Local presentations A and B have no shared names or universal carrier: P is the report p on A and Q is the demand d on B; A and B are only indices in a finite observation.\",\n    \"A bijection from A to B is admissible when no cross-local preservation rule has been declared; assuming P must correspond to Q would be an implicit correspondence.\",\n    \"Relative to a matching M, a witnessed obstruction is a pair x,y in the comparison domain with p(x)=p(y) and d(M(x))!=d(M(y)).\",\n    \"Demonstrated absence is universal over all pairs for a fixed matching; unavailability is failure to produce a witness under an unspecified or unfixed matching; they are different statuses.\",\n    \"Changing the matching is a presentation change; it is not a report refinement and does not prove that an obstruction was removed from the demand.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 6,\n      \"pred\": {\n        \"A\": [0, 1, 2],\n        \"B\": [3, 4, 5],\n        \"P\": [0, 1],\n        \"Q\": [5]\n      },\n      \"rel\": {\n        \"R\": [[0, 3], [1, 4], [2, 5]],\n        \"S\": [[0, 3], [1, 5], [2, 4]]\n      },\n      \"hold\": [\n        \"all x. A(x) or B(x)\",\n        \"all x. not (A(x) and B(x))\",\n        \"all x. A(x) -> ex y. R(x,y)\",\n        \"all x. A(x) -> ex y. S(x,y)\",\n        \"all y. B(y) -> ex x. R(x,y)\",\n        \"all y. B(y) -> ex x. S(x,y)\",\n        \"all x. all y. (R(x,y) -> (A(x) and B(y)))\",\n        \"all x. all y. (S(x,y) -> (A(x) and B(y)))\",\n        \"all x. all y. all z. (R(x,y) and R(x,z) -> y=z)\",\n        \"all x. all y. all z. (S(x,y) and S(x,z) -> y=z)\",\n        \"all x. all y. all z. (R(x,y) and R(z,y) -> x=z)\",\n        \"all x. all y. all z. (S(x,y) and S(z,y) -> x=z)\",\n        \"ex x. ex y. ex z. (R(x,y) and S(x,z) and y != z)\",\n        \"all x. all y. all u. all v. (A(x) and A(y) and R(x,u) and R(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))\",\n        \"ex x. ex y. ex u. ex v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) and not (Q(u) <-> Q(v)))\"\n      ],\n      \"fail\": [\n        \"all x. all y. all u. all v. (A(x) and A(y) and S(x,u) and S(y,v) and (P(x) <-> P(y)) -> (Q(u) <-> Q(v)))\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: the six-point structure contains two local presentations A={0,1,2} and B={3,4,5}. Report P groups 0 and 1 together; demand Q is false at 3,4 and true at 5. R and S are both bijections A->B and both are admissible under the declared criterion, which contains no shared names, global identity, or cross-sort preservation rule. Under R, 0 and 1 go to 3 and 4, so equal report values receive equal demand values across every pair: no obstruction. Under S, 0 and 1 go to 3 and 5, so the pair witnesses p(0)=p(1) while d(S(0))!=d(S(1)): a witnessed obstruction. R and S differ only at the matching, and the extension of Q did not change. Mathematical inference: without a selection rule, the verdict is not invariant. R erases the witness by presentation change rather than by report refinement, removal of a case, or changed demand; calling its result demonstrated absence silently quantifies over R alone, while treating S's witness as global silently chooses S. If neither matching is selected, the correct status is unavailability/undetermined, not absence. Proposed action: do not apply 'remove obstruction; otherwise build structure' to these presentations until a matching policy is declared; record the R-relative and S-relative verdicts separately. Hidden rules exposed are canonical choice of one bijection, identification of P with Q, or weakening acceptance so that absence under one matching counts as global absence. Scope: equal-cardinality local presentations with no declared correspondence where admissible matchings send one equal-report class both to a uniform demand class and to a mixed demand class. Nearby case spared: if correspondence is explicitly declared, or every admissible matching gives the same demand value on each report class, the obstruction verdict is invariant and this counterexample does not apply.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Does the calculus require obstruction to hold for every admissible matching or only for one selected matching, and if the latter, which primitive rule selects it without retroactively turning R's lost witness into demonstrated absence?\",\n  \"statement\": \"With shared names, a global carrier, and implicit correspondence removed, two equally admissible bijections between the same local presentations can yield unequal obstruction verdicts, so 'remove obstruction; otherwise build structure' is under-specified until matching selection and verdict status are made primitive.\"\n}",
+    "response_sha256": "ef5ff8cea8b2a43ab759f2812f534f334599d61a38682b165b9add2242a18f12",
+    "sha256": "5965bef5df1f139300e8c3dab0a38865d5166999d644705aacb8d87ccafecddf",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "detail": "formula lists hold at most 12 entries",
+      "status": "refused"
+    }
+  }
+}

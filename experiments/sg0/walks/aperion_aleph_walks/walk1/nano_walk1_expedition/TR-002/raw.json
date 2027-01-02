@@ -1,0 +1,191 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"Fix a carrier set X and, where present, total maps p: X -> reports and d: X -> demands.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X^2 with p(x)=p(y) and d(x)!=d(y).\",\n    \"no-carrier: X is empty.\",\n    \"no-evaluator: p or d is undefined.\",\n    \"renaming: a bijective relabeling of presentation names; a contraction or identification is not a renaming.\",\n    \"presentation change: any change to names, cases, demand d, or acceptance terms.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 1,\n      \"pred\": {\n        \"C\": [],\n        \"E\": [],\n        \"W\": []\n      },\n      \"hold\": [\n        \"all x. not C(x)\",\n        \"all x. not E(x)\",\n        \"all x. not W(x)\"\n      ],\n      \"fail\": [\n        \"ex x. C(x)\",\n        \"ex x. E(x)\",\n        \"ex x. W(x)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: this finite model has empty C, E, and W, so there is no carrier element, no evaluator element, and no witness object; it is not a table row witnessing p(x)=p(y) and d(x)!=d(y). Mathematical inference: from no witness pair one cannot infer witnessed nullity. Under no-carrier, existential witness statements are empty; under no-evaluator, d(x)!=d(y) is not evaluable at all. A changed demand d' with d'(x)=d'(y), or a lost witness from removing the carrier/evaluator, also makes the pair vanish without solving the original task. Renaming: a bijective renaming preserves the empty model and, for a genuine pair, preserves the obstruction; a non-bijective contraction that merges x and y can erase the pair, but that is presentation contraction, not renaming invariance. Action: do not branch to 'no obstruction' or 'build structure' from the witnessless table; mark status as unavailable/no-evaluator and require an audit record retaining original X, p, d, x, y, and the presentation map. Nearby case to spare: a nonempty carrier with total p,d and an explicit pair x,y satisfying p(x)=p(y), d(x)!=d(y) is a genuine obstruction and is not attacked here.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"When the audit record says the pair disappeared, does it retain the original X, p, d, both witnesses x,y, and the exact renaming/contraction map, and does it mark the status unavailable rather than null?\",\n  \"statement\": \"The witnessed pair alone is not a sufficient primitive calculus: the no-carrier/no-evaluator finite model has zero witnessed pairs, so the same formal output is produced by unavailability and by witnessed nullity; without an explicit status and audit record, the candidate cannot decide the branch.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798879891,
+    "id": "gen-1798879891-Jaz9qOQ1ucM79SMpxR3m",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 11306,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 10643
+      },
+      "cost": 0.00123125,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0011306,
+        "upstream_inference_cost": 0.00123125,
+        "upstream_inference_prompt_cost": 0.00010065
+      },
+      "is_byok": false,
+      "prompt_tokens": 915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 12221
+    }
+  },
+  "reservation": {
+    "basin": "antibody",
+    "call": 2,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 3,
+    "hold_usd": "0.094891770000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "880d4dc65a1acc5d3aeb07fce9d218a93a7babf8ea05bbe2ff387df515906738",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094891770000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 4727,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-002 | Bottom assault | ATTACK] Attack the candidate with no-carrier, no-evaluator and renaming countermodels. Distinguish lack of witness from witnessed nullity. (Source cards: MARK, MINUS, CORE, ALEPH-FOUND, AP-FOUND, DAG)\",\"basin\":\"antibody\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-002 (ATTACK) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"collision\\\":{\\\"left\\\":\\\"x\\\",\\\"left_readout\\\":\\\"0\\\",\\\"report\\\":\\\"0\\\",\\\"right\\\":\\\"y\\\",\\\"right_readout\\\":\\\"1\\\"},\\\"factors\\\":false,\\\"scope\\\":\\\"finite table on realized reports\\\",\\\"status\\\":\\\"checked\\\",\\\"two_rule_branch_on_this_table\\\":\\\"R1\\\"}\",\"next_attack\":\"When you claim a refinement or removal eliminated this obstruction, what exact audit record shows that the original pair (x,y), original p, original d, and original X were not sile\",\"statement\":\"Below the current root antichain, take as primitive the witnessed obstruction pair (x,y) on fixed X,p,d with p(x)=p(y) and d(x)!=d(y). The first usable difference is d(x)!=d(y); the first comparison is p(x)=p(y) versus d(x)!=d(y). Any refinement, case removal, demand change, or acceptance weakening that makes this pair vanish is a presentation change unless it is audited against the original witness and terms; unavai\",\"status\":\"answered\",\"step\":1}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Azazello: produce a reusable failure signature with an explicit scope and a nearby case it should spare.\",\"step\":2,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "82a22ef6b6cc4a61b5d4e25fa2f57394ac3e6d7d03eca6c86a18530afb00d080",
+    "sha256": "23b486819370c1b880245db3b95c50667762583abdcba1a28072d0c298623964",
+    "step": 2,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 2,
+    "cost_usd": "0.00123125",
+    "event": 4,
+    "input_tokens": 915,
+    "output_tokens": 11306,
+    "parent": "23b486819370c1b880245db3b95c50667762583abdcba1a28072d0c298623964",
+    "proposal": {
+      "assumptions": [
+        "Fix a carrier set X and, where present, total maps p: X -> reports and d: X -> demands.",
+        "A witnessed obstruction is an ordered pair (x,y) in X^2 with p(x)=p(y) and d(x)!=d(y).",
+        "no-carrier: X is empty.",
+        "no-evaluator: p or d is undefined.",
+        "renaming: a bijective relabeling of presentation names; a contraction or identification is not a renaming.",
+        "presentation change: any change to names, cases, demand d, or acceptance terms."
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "ex x. C(x)",
+            "ex x. E(x)",
+            "ex x. W(x)"
+          ],
+          "hold": [
+            "all x. not C(x)",
+            "all x. not E(x)",
+            "all x. not W(x)"
+          ],
+          "n": 1,
+          "pred": {
+            "C": [],
+            "E": [],
+            "W": []
+          }
+        }
+      },
+      "evidence": "Finite observation: this finite model has empty C, E, and W, so there is no carrier element, no evaluator element, and no witness object; it is not a table row witnessing p(x)=p(y) and d(x)!=d(y). Mathematical inference: from no witness pair one cannot infer witnessed nullity. Under no-carrier, existential witness statements are empty; under no-evaluator, d(x)!=d(y) is not evaluable at all. A changed demand d' with d'(x)=d'(y), or a lost witness from removing the carrier/evaluator, also makes the pair vanish without solving the original task. Renaming: a bijective renaming preserves the empty model and, for a genuine pair, preserves the obstruction; a non-bijective contraction that merges x and y can erase the pair, but that is presentation contraction, not renaming invariance. Action: do not branch to 'no obstruction' or 'build structure' from the witnessless table; mark status as unavailable/no-evaluator and require an audit record retaining original X, p, d, x, y, and the presentation map. Nearby case to spare: a nonempty carrier with total p,d and an explicit pair x,y satisfying p(x)=p(y), d(x)!=d(y) is a genuine obstruction and is not attacked here.",
+      "kind": "counterexample",
+      "next_attack": "When the audit record says the pair disappeared, does it retain the original X, p, d, both witnesses x,y, and the exact renaming/contraction map, and does it mark the status unavailable rather than null?",
+      "statement": "The witnessed pair alone is not a sufficient primitive calculus: the no-carrier/no-evaluator finite model has zero witnessed pairs, so the same formal output is produced by unavailability and by witnessed nullity; without an explicit status and audit record, the candidate cannot decide the branch."
+    },
+    "provider_receipt": {
+      "latency_s": 42.563000000081956,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"Fix a carrier set X and, where present, total maps p: X -> reports and d: X -> demands.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X^2 with p(x)=p(y) and d(x)!=d(y).\",\n    \"no-carrier: X is empty.\",\n    \"no-evaluator: p or d is undefined.\",\n    \"renaming: a bijective relabeling of presentation names; a contraction or identification is not a renaming.\",\n    \"presentation change: any change to names, cases, demand d, or acceptance terms.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 1,\n      \"pred\": {\n        \"C\": [],\n        \"E\": [],\n        \"W\": []\n      },\n      \"hold\": [\n        \"all x. not C(x)\",\n        \"all x. not E(x)\",\n        \"all x. not W(x)\"\n      ],\n      \"fail\": [\n        \"ex x. C(x)\",\n        \"ex x. E(x)\",\n        \"ex x. W(x)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: this finite model has empty C, E, and W, so there is no carrier element, no evaluator element, and no witness object; it is not a table row witnessing p(x)=p(y) and d(x)!=d(y). Mathematical inference: from no witness pair one cannot infer witnessed nullity. Under no-carrier, existential witness statements are empty; under no-evaluator, d(x)!=d(y) is not evaluable at all. A changed demand d' with d'(x)=d'(y), or a lost witness from removing the carrier/evaluator, also makes the pair vanish without solving the original task. Renaming: a bijective renaming preserves the empty model and, for a genuine pair, preserves the obstruction; a non-bijective contraction that merges x and y can erase the pair, but that is presentation contraction, not renaming invariance. Action: do not branch to 'no obstruction' or 'build structure' from the witnessless table; mark status as unavailable/no-evaluator and require an audit record retaining original X, p, d, x, y, and the presentation map. Nearby case to spare: a nonempty carrier with total p,d and an explicit pair x,y satisfying p(x)=p(y), d(x)!=d(y) is a genuine obstruction and is not attacked here.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"When the audit record says the pair disappeared, does it retain the original X, p, d, both witnesses x,y, and the exact renaming/contraction map, and does it mark the status unavailable rather than null?\",\n  \"statement\": \"The witnessed pair alone is not a sufficient primitive calculus: the no-carrier/no-evaluator finite model has zero witnessed pairs, so the same formal output is produced by unavailability and by witnessed nullity; without an explicit status and audit record, the candidate cannot decide the branch.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798879891,
+        "id": "gen-1798879891-Jaz9qOQ1ucM79SMpxR3m",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 11306,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 10643
+          },
+          "cost": 0.00123125,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0011306,
+            "upstream_inference_cost": 0.00123125,
+            "upstream_inference_prompt_cost": 0.00010065
+          },
+          "is_byok": false,
+          "prompt_tokens": 915,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 12221
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"Fix a carrier set X and, where present, total maps p: X -> reports and d: X -> demands.\",\n    \"A witnessed obstruction is an ordered pair (x,y) in X^2 with p(x)=p(y) and d(x)!=d(y).\",\n    \"no-carrier: X is empty.\",\n    \"no-evaluator: p or d is undefined.\",\n    \"renaming: a bijective relabeling of presentation names; a contraction or identification is not a renaming.\",\n    \"presentation change: any change to names, cases, demand d, or acceptance terms.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 1,\n      \"pred\": {\n        \"C\": [],\n        \"E\": [],\n        \"W\": []\n      },\n      \"hold\": [\n        \"all x. not C(x)\",\n        \"all x. not E(x)\",\n        \"all x. not W(x)\"\n      ],\n      \"fail\": [\n        \"ex x. C(x)\",\n        \"ex x. E(x)\",\n        \"ex x. W(x)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: this finite model has empty C, E, and W, so there is no carrier element, no evaluator element, and no witness object; it is not a table row witnessing p(x)=p(y) and d(x)!=d(y). Mathematical inference: from no witness pair one cannot infer witnessed nullity. Under no-carrier, existential witness statements are empty; under no-evaluator, d(x)!=d(y) is not evaluable at all. A changed demand d' with d'(x)=d'(y), or a lost witness from removing the carrier/evaluator, also makes the pair vanish without solving the original task. Renaming: a bijective renaming preserves the empty model and, for a genuine pair, preserves the obstruction; a non-bijective contraction that merges x and y can erase the pair, but that is presentation contraction, not renaming invariance. Action: do not branch to 'no obstruction' or 'build structure' from the witnessless table; mark status as unavailable/no-evaluator and require an audit record retaining original X, p, d, x, y, and the presentation map. Nearby case to spare: a nonempty carrier with total p,d and an explicit pair x,y satisfying p(x)=p(y), d(x)!=d(y) is a genuine obstruction and is not attacked here.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"When the audit record says the pair disappeared, does it retain the original X, p, d, both witnesses x,y, and the exact renaming/contraction map, and does it mark the status unavailable rather than null?\",\n  \"statement\": \"The witnessed pair alone is not a sufficient primitive calculus: the no-carrier/no-evaluator finite model has zero witnessed pairs, so the same formal output is produced by unavailability and by witnessed nullity; without an explicit status and audit record, the candidate cannot decide the branch.\"\n}",
+    "response_sha256": "4176b02287d9a689b48881fa29f6035d56d9a9510432e2c81711a67fdd4ba252",
+    "sha256": "156689645585c38f2022de4653f536d3ad19e169a7fc0cbfb5e2ff167fb2a5d0",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=1",
+      "status": "checked"
+    }
+  }
+}

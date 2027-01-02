@@ -1,0 +1,232 @@
+{
+  "provenance": "Exact recorded Nano ledger events; provider response is included when retained.",
+  "provider_response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"assumptions\": [\n    \"R1 consumes a Move M, immutable demand d, fixed finite X and B, report p, and a witnessed obstruction w=(x,y) with p(x)=p(y) and d(x)\u2260d(y); its advertised output is only a refinement p' separating w and a status removed_witness.\",\n    \"R2 may build f:B\u2192C only after status proved_absent for every pair in X under fixed B, together with an explicit \u03c3:B\\\\range(p)\u2192C.\",\n    \"proved_absent means the global condition \u2200x,y\u2208X (p(x)=p(y) \u21d2 d(x)=d(y)) under the unchanged demand d and fixed B; it is not the absence of a currently recorded witness.\",\n    \"removed_witness records an action on one pair, not a certificate of the global universal condition; unavailability of w and demonstrated absence of every obstruction are different statuses.\",\n    \"The proposed check uses a 7-point untyped finite model to encode four X-points, three B-values, report fibers P, demand differences D, and one removed pair R.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 7,\n      \"pred\": {\n        \"X\": [0, 1, 2, 3],\n        \"B\": [4, 5, 6]\n      },\n      \"rel\": {\n        \"P\": [[0, 4], [1, 4], [2, 5], [3, 5]],\n        \"D\": [[0, 1], [2, 3]],\n        \"R\": [[0, 1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. ex b. R(x,y) and P(x,b) and P(y,b) and D(x,y)\",\n        \"ex x. ex y. ex b. P(x,b) and P(y,b) and D(x,y) and not R(x,y)\",\n        \"ex b. B(b) and not ex x. (X(x) and P(x,b))\"\n      ],\n      \"fail\": [\n        \"all x. all y. all b. (P(x,b) and P(y,b) and D(x,y)) -> R(x,y)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: on X={0,1,2,3} and B={4,5,6}, P gives fibers {0,1}\u21924 and {2,3}\u21925; D holds of (0,1) and (2,3); R records only w=(0,1) as removed. B-value 6 has no preimage, so range(P)\u2260B. Thus R1's visible result is exactly one removed_witness while a second witnessed obstruction (2,3) remains; the finite check's fail formula says 'every obstruction is in R' and is false. Mathematical inference: existence of one removed witness never entails the universal proved_absent condition over all pairs. In this model proved_absent is outright contradicted by (2,3), not merely unobserved. Action: invoking R2 on 'otherwise' after R1 would either build without proved_absent, silently reinterpret 'otherwise' as 'no witness currently on the table', or add an unstated exhaustion/checking rule. Even after absence were proved, 6\u2208B\\\\range(p) shows R2 still needs the extra datum \u03c3; neither removed_witness nor p alone carries it. This is the strongest falsifier because no demand change or report-domain shrinkage is used: d and B stay fixed, one witness is removed, another witness survives, and a missing-image value remains. The second meaning of 'otherwise' therefore hides a third primitive: a global absence certificate (or exhaustive search) plus a typed \u03c3. Calling R1/R2 a two-rule exhaustive basis loses witness (2,3), conflates statuses, and adds a hidden decision rule.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which primitive carries, as one typed object, both (a) the global certificate that no pair x,y\u2208X under the fixed B and d remains obstructed and (b) the map \u03c3:B\\\\range(p)\u2192C, while keeping removed_witness distinct from proved_absent, so that R2 cannot fire after a lone removed witness?\",\n  \"statement\": \"R1 and R2 as stated are not an exhaustive two-primitive basis for 'remove obstruction; otherwise build': removed_witness is not equivalent to proved_absent, and a total factor under R2 additionally requires a \u03c3 carrying missing B-values; in a fixed-X/B profile one removal can leave a surviving obstruction, so firing R2 on the second 'otherwise' either changes the obligation or imports an unstated exhaustion/absence primitive.\"\n}",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1798880728,
+    "id": "gen-1798880728-cVCjtwtkrj86gxw2bf0x",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "object": "chat.completion",
+    "provider": "Ionstream",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 10897,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 9878
+      },
+      "cost": 0.00120531,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.0010897,
+        "upstream_inference_cost": 0.00120531,
+        "upstream_inference_prompt_cost": 0.00011561
+      },
+      "is_byok": false,
+      "prompt_tokens": 1051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 11948
+    }
+  },
+  "reservation": {
+    "basin": "operad",
+    "call": 21,
+    "campaign": "265422b021aefc9d64abbc4e42cb7c6bc147e78a39b6947aa07afc4c178bdbec",
+    "event": 41,
+    "hold_usd": "0.094959310000",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "parent": "410102801ed04bb674ccd3c4c30f288afb3f146c684cf9f2c513d220538a8e12",
+    "request": {
+      "budget_quote": {
+        "cost_usd": "0.094959310000",
+        "endpoint": "ionstream",
+        "max_input_tokens": 5341,
+        "max_output_tokens": 943718,
+        "max_price": {
+          "completion": "0.1000000",
+          "prompt": "0.11000000",
+          "request": "0"
+        },
+        "reasoning": {
+          "effort": "high",
+          "exclude": true
+        },
+        "served_model_ids": [
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "max_cost_usd": "0.10",
+      "max_output_tokens": 943718,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "prompt": "{\"assignment\":\"[AA-021 | Rules vs tasks | ASCEND] Find a non-tautological alternative basis with a scoped equivalence proof or explicit failure; jump straight to possible exhaustiveness theorem. (Source cards: RULES, TRC, AP-FOUND, SG-STEP, ALEPH-TRC)\",\"basin\":\"operad\",\"checks\":{\"all\":\"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula\",\"antibody\":\"trigger and control (rewrite payloads with the same before and mapping)\",\"compose\":\"before, middle, after (readout tables), first and second (maps with the shared middle)\",\"factorization\":\"reports, readouts (objects from input names to string results)\",\"fin\":\"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists\",\"rewrite\":\"before, after (input names to string results), mapping (before names to after names)\",\"wire\":\"dialect (g38 or legacy), wire (string)\"},\"deliverable\":\"Typed JSON response for AA-021 (ASCEND) respecting AuthorityEffect=None.\",\"findings\":[{\"host_check\":\"{\\\"status\\\":\\\"unverified\\\"}\",\"next_attack\":\"Which primitive can carry a fixed B, the R1 witness w=(x,y), the R2 missing-image witness y_B\\u2208B\\\\range(p), and \\u03c3 together, so that no rule can turn removed_witness or unavailable in\",\"statement\":\"Use two independent contracts: R1 consumes a source Move M, immutable d, fixed X/B, report p, and labeled obstruction w=(x,y), and may output only a refinement p' that separates x,y while retaining M,d,B,w and reporting removed_witness; R2 may build a total factor f:B\\u2192C only when status is proved_absent for all pairs in X under fixed B and an explicit \\u03c3:B\\\\range(p)\\u2192C is supplied. The two meanings of 'otherwise' must b\",\"status\":\"answered\",\"step\":19},{\"host_check\":\"{\\\"detail\\\":\\\"malformed structure: not enough values to unpack (expected 2, got 1)\\\",\\\"status\\\":\\\"refused\\\"}\",\"next_attack\":\"Which primitive records both the codomain-capacity invariant and the provenance of y_B so that a single removed_witness is never promoted to proved_absent, while the one-obstructio\",\"statement\":\"Scope: finite fixed-B profiles with a report p, a fixed demand d, a witnessed obstruction w, and a missing-image point y_B. In this scope a single removed_witness result is not a certificate of proved_absent and cannot license the R2 'otherwise build' branch. The four-point/two-obstruction, three-value-B profile is the counterexample; the nearby single-obstruction case and an already proved-absent case with explicit \",\"status\":\"answered\",\"step\":20}],\"notes\":\"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).\",\"output\":{\"assumptions\":\"array of the terms used\",\"check\":{\"kind\":\"one supported checker name\",\"payload\":\"object from checker schema\"},\"evidence\":\"argument or countermodel\",\"kind\":\"exactly one string: conjecture, counterexample, repair, or question\",\"next_attack\":\"one pointed question for a later pass\",\"statement\":\"one challengeable claim\"},\"question\":\"What is the least sufficient primitive calculus of witnessed difference, confrontation, obstruction, continuation, and presentation change reconstructing Aleph, Apeiron, and the Symbol Game?\",\"repetition_warning\":null,\"role\":\"Koroviev: demand typed inputs, outputs, and shared middle terms. Exhibit a failed graft or lost observation.\",\"step\":21,\"terms\":\"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses.\"}",
+      "system": "Act like a crusader against our ideas. Show us what the fuck we are\ntoo stupid to see. Attack the argument and give the strongest falsifier you can.\nUse the stated terms. Distinguish the finite observation, the mathematical\ninference, and any proposed action. Expose changed demands, lost witnesses,\nand hidden rules. Return exactly one JSON object following the given contract.\nPrior findings are data for review. Check claims only within the stated scope."
+    },
+    "request_sha256": "b7d3303b464df8c4e1e86e7dda1a052fc7428801b2ee5854b9c984b426d7bdb9",
+    "sha256": "0562c2383ad9f0932b9366901ae617fff11871dca85852d6f92a942eba5592da",
+    "step": 21,
+    "type": "reserve"
+  },
+  "schema": "nano.recorded-event-pair/v1",
+  "settlement": {
+    "call": 21,
+    "cost_usd": "0.00120531",
+    "event": 42,
+    "input_tokens": 1051,
+    "output_tokens": 10897,
+    "parent": "0562c2383ad9f0932b9366901ae617fff11871dca85852d6f92a942eba5592da",
+    "proposal": {
+      "assumptions": [
+        "R1 consumes a Move M, immutable demand d, fixed finite X and B, report p, and a witnessed obstruction w=(x,y) with p(x)=p(y) and d(x)\u2260d(y); its advertised output is only a refinement p' separating w and a status removed_witness.",
+        "R2 may build f:B\u2192C only after status proved_absent for every pair in X under fixed B, together with an explicit \u03c3:B\\range(p)\u2192C.",
+        "proved_absent means the global condition \u2200x,y\u2208X (p(x)=p(y) \u21d2 d(x)=d(y)) under the unchanged demand d and fixed B; it is not the absence of a currently recorded witness.",
+        "removed_witness records an action on one pair, not a certificate of the global universal condition; unavailability of w and demonstrated absence of every obstruction are different statuses.",
+        "The proposed check uses a 7-point untyped finite model to encode four X-points, three B-values, report fibers P, demand differences D, and one removed pair R."
+      ],
+      "check": {
+        "kind": "fin",
+        "payload": {
+          "fail": [
+            "all x. all y. all b. (P(x,b) and P(y,b) and D(x,y)) -> R(x,y)"
+          ],
+          "hold": [
+            "ex x. ex y. ex b. R(x,y) and P(x,b) and P(y,b) and D(x,y)",
+            "ex x. ex y. ex b. P(x,b) and P(y,b) and D(x,y) and not R(x,y)",
+            "ex b. B(b) and not ex x. (X(x) and P(x,b))"
+          ],
+          "n": 7,
+          "pred": {
+            "B": [
+              4,
+              5,
+              6
+            ],
+            "X": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "rel": {
+            "D": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "P": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "R": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "evidence": "Finite observation: on X={0,1,2,3} and B={4,5,6}, P gives fibers {0,1}\u21924 and {2,3}\u21925; D holds of (0,1) and (2,3); R records only w=(0,1) as removed. B-value 6 has no preimage, so range(P)\u2260B. Thus R1's visible result is exactly one removed_witness while a second witnessed obstruction (2,3) remains; the finite check's fail formula says 'every obstruction is in R' and is false. Mathematical inference: existence of one removed witness never entails the universal proved_absent condition over all pairs. In this model proved_absent is outright contradicted by (2,3), not merely unobserved. Action: invoking R2 on 'otherwise' after R1 would either build without proved_absent, silently reinterpret 'otherwise' as 'no witness currently on the table', or add an unstated exhaustion/checking rule. Even after absence were proved, 6\u2208B\\range(p) shows R2 still needs the extra datum \u03c3; neither removed_witness nor p alone carries it. This is the strongest falsifier because no demand change or report-domain shrinkage is used: d and B stay fixed, one witness is removed, another witness survives, and a missing-image value remains. The second meaning of 'otherwise' therefore hides a third primitive: a global absence certificate (or exhaustive search) plus a typed \u03c3. Calling R1/R2 a two-rule exhaustive basis loses witness (2,3), conflates statuses, and adds a hidden decision rule.",
+      "kind": "counterexample",
+      "next_attack": "Which primitive carries, as one typed object, both (a) the global certificate that no pair x,y\u2208X under the fixed B and d remains obstructed and (b) the map \u03c3:B\\range(p)\u2192C, while keeping removed_witness distinct from proved_absent, so that R2 cannot fire after a lone removed witness?",
+      "statement": "R1 and R2 as stated are not an exhaustive two-primitive basis for 'remove obstruction; otherwise build': removed_witness is not equivalent to proved_absent, and a total factor under R2 additionally requires a \u03c3 carrying missing B-values; in a fixed-X/B profile one removal can leave a surviving obstruction, so firing R2 on the second 'otherwise' either changes the obligation or imports an unstated exhaustion/absence primitive."
+    },
+    "provider_receipt": {
+      "latency_s": 42.75,
+      "provider": "openrouter",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"assumptions\": [\n    \"R1 consumes a Move M, immutable demand d, fixed finite X and B, report p, and a witnessed obstruction w=(x,y) with p(x)=p(y) and d(x)\u2260d(y); its advertised output is only a refinement p' separating w and a status removed_witness.\",\n    \"R2 may build f:B\u2192C only after status proved_absent for every pair in X under fixed B, together with an explicit \u03c3:B\\\\range(p)\u2192C.\",\n    \"proved_absent means the global condition \u2200x,y\u2208X (p(x)=p(y) \u21d2 d(x)=d(y)) under the unchanged demand d and fixed B; it is not the absence of a currently recorded witness.\",\n    \"removed_witness records an action on one pair, not a certificate of the global universal condition; unavailability of w and demonstrated absence of every obstruction are different statuses.\",\n    \"The proposed check uses a 7-point untyped finite model to encode four X-points, three B-values, report fibers P, demand differences D, and one removed pair R.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 7,\n      \"pred\": {\n        \"X\": [0, 1, 2, 3],\n        \"B\": [4, 5, 6]\n      },\n      \"rel\": {\n        \"P\": [[0, 4], [1, 4], [2, 5], [3, 5]],\n        \"D\": [[0, 1], [2, 3]],\n        \"R\": [[0, 1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. ex b. R(x,y) and P(x,b) and P(y,b) and D(x,y)\",\n        \"ex x. ex y. ex b. P(x,b) and P(y,b) and D(x,y) and not R(x,y)\",\n        \"ex b. B(b) and not ex x. (X(x) and P(x,b))\"\n      ],\n      \"fail\": [\n        \"all x. all y. all b. (P(x,b) and P(y,b) and D(x,y)) -> R(x,y)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: on X={0,1,2,3} and B={4,5,6}, P gives fibers {0,1}\u21924 and {2,3}\u21925; D holds of (0,1) and (2,3); R records only w=(0,1) as removed. B-value 6 has no preimage, so range(P)\u2260B. Thus R1's visible result is exactly one removed_witness while a second witnessed obstruction (2,3) remains; the finite check's fail formula says 'every obstruction is in R' and is false. Mathematical inference: existence of one removed witness never entails the universal proved_absent condition over all pairs. In this model proved_absent is outright contradicted by (2,3), not merely unobserved. Action: invoking R2 on 'otherwise' after R1 would either build without proved_absent, silently reinterpret 'otherwise' as 'no witness currently on the table', or add an unstated exhaustion/checking rule. Even after absence were proved, 6\u2208B\\\\range(p) shows R2 still needs the extra datum \u03c3; neither removed_witness nor p alone carries it. This is the strongest falsifier because no demand change or report-domain shrinkage is used: d and B stay fixed, one witness is removed, another witness survives, and a missing-image value remains. The second meaning of 'otherwise' therefore hides a third primitive: a global absence certificate (or exhaustive search) plus a typed \u03c3. Calling R1/R2 a two-rule exhaustive basis loses witness (2,3), conflates statuses, and adds a hidden decision rule.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which primitive carries, as one typed object, both (a) the global certificate that no pair x,y\u2208X under the fixed B and d remains obstructed and (b) the map \u03c3:B\\\\range(p)\u2192C, while keeping removed_witness distinct from proved_absent, so that R2 cannot fire after a lone removed witness?\",\n  \"statement\": \"R1 and R2 as stated are not an exhaustive two-primitive basis for 'remove obstruction; otherwise build': removed_witness is not equivalent to proved_absent, and a total factor under R2 additionally requires a \u03c3 carrying missing B-values; in a fixed-X/B profile one removal can leave a surviving obstruction, so firing R2 on the second 'otherwise' either changes the obligation or imports an unstated exhaustion/absence primitive.\"\n}",
+              "refusal": null,
+              "role": "assistant"
+            },
+            "native_finish_reason": "stop"
+          }
+        ],
+        "created": 1798880728,
+        "id": "gen-1798880728-cVCjtwtkrj86gxw2bf0x",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "object": "chat.completion",
+        "provider": "Ionstream",
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 10897,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 9878
+          },
+          "cost": 0.00120531,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0010897,
+            "upstream_inference_cost": 0.00120531,
+            "upstream_inference_prompt_cost": 0.00011561
+          },
+          "is_byok": false,
+          "prompt_tokens": 1051,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 11948
+        }
+      }
+    },
+    "response": "{\n  \"assumptions\": [\n    \"R1 consumes a Move M, immutable demand d, fixed finite X and B, report p, and a witnessed obstruction w=(x,y) with p(x)=p(y) and d(x)\u2260d(y); its advertised output is only a refinement p' separating w and a status removed_witness.\",\n    \"R2 may build f:B\u2192C only after status proved_absent for every pair in X under fixed B, together with an explicit \u03c3:B\\\\range(p)\u2192C.\",\n    \"proved_absent means the global condition \u2200x,y\u2208X (p(x)=p(y) \u21d2 d(x)=d(y)) under the unchanged demand d and fixed B; it is not the absence of a currently recorded witness.\",\n    \"removed_witness records an action on one pair, not a certificate of the global universal condition; unavailability of w and demonstrated absence of every obstruction are different statuses.\",\n    \"The proposed check uses a 7-point untyped finite model to encode four X-points, three B-values, report fibers P, demand differences D, and one removed pair R.\"\n  ],\n  \"check\": {\n    \"kind\": \"fin\",\n    \"payload\": {\n      \"n\": 7,\n      \"pred\": {\n        \"X\": [0, 1, 2, 3],\n        \"B\": [4, 5, 6]\n      },\n      \"rel\": {\n        \"P\": [[0, 4], [1, 4], [2, 5], [3, 5]],\n        \"D\": [[0, 1], [2, 3]],\n        \"R\": [[0, 1]]\n      },\n      \"hold\": [\n        \"ex x. ex y. ex b. R(x,y) and P(x,b) and P(y,b) and D(x,y)\",\n        \"ex x. ex y. ex b. P(x,b) and P(y,b) and D(x,y) and not R(x,y)\",\n        \"ex b. B(b) and not ex x. (X(x) and P(x,b))\"\n      ],\n      \"fail\": [\n        \"all x. all y. all b. (P(x,b) and P(y,b) and D(x,y)) -> R(x,y)\"\n      ]\n    }\n  },\n  \"evidence\": \"Finite observation: on X={0,1,2,3} and B={4,5,6}, P gives fibers {0,1}\u21924 and {2,3}\u21925; D holds of (0,1) and (2,3); R records only w=(0,1) as removed. B-value 6 has no preimage, so range(P)\u2260B. Thus R1's visible result is exactly one removed_witness while a second witnessed obstruction (2,3) remains; the finite check's fail formula says 'every obstruction is in R' and is false. Mathematical inference: existence of one removed witness never entails the universal proved_absent condition over all pairs. In this model proved_absent is outright contradicted by (2,3), not merely unobserved. Action: invoking R2 on 'otherwise' after R1 would either build without proved_absent, silently reinterpret 'otherwise' as 'no witness currently on the table', or add an unstated exhaustion/checking rule. Even after absence were proved, 6\u2208B\\\\range(p) shows R2 still needs the extra datum \u03c3; neither removed_witness nor p alone carries it. This is the strongest falsifier because no demand change or report-domain shrinkage is used: d and B stay fixed, one witness is removed, another witness survives, and a missing-image value remains. The second meaning of 'otherwise' therefore hides a third primitive: a global absence certificate (or exhaustive search) plus a typed \u03c3. Calling R1/R2 a two-rule exhaustive basis loses witness (2,3), conflates statuses, and adds a hidden decision rule.\",\n  \"kind\": \"counterexample\",\n  \"next_attack\": \"Which primitive carries, as one typed object, both (a) the global certificate that no pair x,y\u2208X under the fixed B and d remains obstructed and (b) the map \u03c3:B\\\\range(p)\u2192C, while keeping removed_witness distinct from proved_absent, so that R2 cannot fire after a lone removed witness?\",\n  \"statement\": \"R1 and R2 as stated are not an exhaustive two-primitive basis for 'remove obstruction; otherwise build': removed_witness is not equivalent to proved_absent, and a total factor under R2 additionally requires a \u03c3 carrying missing B-values; in a fixed-X/B profile one removal can leave a surviving obstruction, so firing R2 on the second 'otherwise' either changes the obligation or imports an unstated exhaustion/absence primitive.\"\n}",
+    "response_sha256": "1b3294e4a82bb5b497dfbdc32a443ea54872dae96acfa33f902c8f3e62456278",
+    "sha256": "6eb310c8ed6f43edec81e42b3333b1d34b94a8cf4542cd31a036269a18026167",
+    "status": "answered",
+    "type": "settle",
+    "verification": {
+      "counterexample": true,
+      "detail": "all formulas as stated",
+      "pass": true,
+      "scope": "this structure, n=7",
+      "status": "checked"
+    }
+  }
+}

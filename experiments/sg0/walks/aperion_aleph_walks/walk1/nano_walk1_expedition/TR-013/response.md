@@ -1,0 +1,15 @@
+{
+  "assumptions": [
+    "A local presentation is a typed tuple (X,p_X,d_X); p_X and d_X are local readouts and no cross-presentation equality or identity map is assumed.",
+    "A witnessed obstruction is an ordered pair (x,y) in X×X with p_X(x)=p_X(y) and d_X(x)≠d_X(y).",
+    "Unavailability of a witness and demonstrated absence of obstruction are distinct statuses; demonstrated absence requires exhaustive closure over a declared finite comparison domain.",
+    "Report refinement changes p and may both build and repair; it is a presentation change that must be declared, not a free repair.",
+    "Removing a case, changing d, or weakening acceptance changes the task and cannot count as solving the original task.",
+    "AuthorityEffect=None."
+  ],
+  "check": null,
+  "evidence": "Finite observation: Presentation A has A_dom={a0,a1}, p_A(a0)=p_A(a1)=0, d_A(a0)=0, d_A(a1)=1; the exact witness is (a0,a1), so A has a demonstrated obstruction. Presentation B has B_dom={b0,b1}, p_B(b0)=p_B(b1)=0, d_B(b0)=d_B(b1)=0; because B_dom is finite and exhaustively checked, no ordered pair has equal p and unequal d, so B has demonstrated absence, not mere unavailability. A and B are disjoint and no alignment map A→B is supplied. Mathematical inference: writing p_A(x)=p_B(y), or treating local label 0 as a common object, is a hidden identity/translation rule; the cross pair (a0,b0) is not a typed witness pair. Without an explicit comparison domain C⊆A×B or common typed domain with maps φ_A,φ_B, only the two local statuses can be reported separately. A joint comparison must declare that domain/alignment, the compatibility conditions on p and d, whether the required quantifier is existential or universal over aligned pairs, and whether A-witnesses must map to B-witnesses. Proposed action: first fix the selection semantics for set-valued p,d, then supply the comparison tuple; do not report a global absence by changing d, removing the failing pair, refining p without declaring the change, or treating one failed selection as universal non-obstruction. Prior Step 10/11 two-point record cannot be promoted to a joint cross-local countermodel until the witness selection and alignment are fixed; Step 10's sigma=0 requires demonstrated universal absence over selections, while a witnessed obstruction is a positive pair and is not its negation.",
+  "kind": "counterexample",
+  "next_attack": "Which quantifier and selection reading of p and d is licensed for the joint comparison—single-valued functions, universal over all selections, or witnessed obstruction by some selection—and can you provide the exact comparison-domain tuple or retract the joint 'no obstruction' verdict?",
+  "statement": "A joint obstruction verdict across two local presentations is well-defined only relative to a declared comparison domain and explicit alignment of report and demand; without that alignment, 'no obstruction' cannot be exported from one local presentation to the other, and absence of a witness is not a demonstrated absence."
+}
