@@ -24,6 +24,9 @@ class Fixture:
                       progress="STALLED", delta="fixture")
         record["state"]["protected_demand"] = "test"
         n = data["assignment"]["step"]
+        record["state"]["next_test"] = f"test substitution under {n} nested binders"
+        record["continuation"] = dict(mode="BREAK", source_ids=["CONTEXT"],
+                                      expected="free variable preserved", falsifier="capture")
         record.update(operads=[], antibodies=[], uses=[])
         if n in (1, 3):
             record["operads"] = [dict(name="pair", inputs="p,d", output="q",
@@ -83,17 +86,37 @@ class RestartTests(unittest.TestCase):
         self.steps, self.cards = walk.load_inputs()
 
     def test_bindings(self):
-        systems = set()
-        for step in self.steps:
-            _, request = walk.package(step, self.cards, {})
-            systems.add(request["system"])
-            data = json.loads(request["prompt"])
-            self.assertEqual(set(data["source_excerpts"]), set(step["source_cards"]))
-            for key, source in data["source_excerpts"].items():
-                self.assertEqual(source["segments"], self.cards[key]["segments"])
-        self.assertEqual(len(systems), 4)
+        from omega_engine_nano.code.prompts import build_prompt
+        task, req = walk.package(self.steps[0], self.cards, {})
+        with self.assertRaisesRegex(ValueError, "Legacy prompt disabled"):
+            build_prompt("q", walk.Step(6, task.basin, "[AA-006 | ASCEND]", "q"), [], 10000)
+        with self.assertRaisesRegex(ValueError, "preceding receipt"):
+            walk.package(self.steps[5], self.cards, {})
+        self.assertNotIn("crusader", req["system"])
+        self.assertIn("eta", json.loads(req["prompt"])["assignment"]["demand"])
         with self.assertRaises(KeyError):
             walk.package(self.steps[0], {}, {})
+
+    def test_counterfactual(self):
+        step = self.steps[0]
+        _, req = walk.package(step, self.cards, {})
+        record = json.loads(Fixture().complete(req).text)
+        children = []
+        for mode in ("BREAK", "MEASURE"):
+            history = {}
+            r = deepcopy(record)
+            r["progress"] = "ADVANCE"
+            r["continuation"]["mode"] = mode
+            r["state"]["next_test"] = mode + " the eta certificate"
+            walk.accept(step, dict(status="answered", record=r, response=json.dumps(r)), history, req)
+            _, child = walk.package(self.steps[1], self.cards, history)
+            assignment = json.loads(child["prompt"])["assignment"]
+            self.assertEqual(assignment["demand"], r["state"]["next_test"])
+            self.assertEqual(assignment["mode"], mode)
+            self.assertEqual(assignment["parent_prompt"], walk.prompt_hash(req))
+            children.append(child)
+        self.assertNotEqual(children[0]["system"], children[1]["system"])
+        self.assertNotEqual(children[0]["prompt"], children[1]["prompt"])
 
     def test_resume_and_stop(self):
         with tempfile.TemporaryDirectory() as tmp:
