@@ -1260,7 +1260,7 @@ $$
 for every Hermitian $n$ on the edge. Then $A_e(\tau)$ is the expectation of $\tau_\tau(O)$ in that spectator state. Both partial traces of $n_e(s)$ vanish, so every $B\otimes I+I\otimes C$ drops out of the pairing.
 
 <!-- claim: Q-DUAL sha256=39040574e105bf2fa23d540b1568ca4a79c73428613b8c8b82c7d66ce190aee8 -->
-<!-- bind: Q-DUAL DER-45001 sha256=6023135ee3cdd3e4ab6215c60632e498c308ccf353c6aa044e9cd81d4c0caf98 rev=1 role=direct evidence=dag/documentation/010_dag_sprint4_s43_completion.md -->
+<!-- bind: Q-DUAL DER-45001 sha256=c3f5efbeee8d4b310bdb28833ca084ab862b054e738c8b03b81fcc2e9243887c rev=2 role=direct evidence=dag/documentation/010_dag_sprint4_s43_completion.md -->
 **Theorem 5.10.C (Optimal coefficient).** Let $\mathcal H_u$ and $\mathcal H_w$ be finite-dimensional complex Hilbert spaces, and let $A$ be Hermitian on their tensor product. Define
 $$
 q_{uw}(A)=\inf\bigl\{\lVert A-B\otimes I_w-I_u\otimes C\rVert_\infty:B=B^\dagger,\ C=C^\dagger\bigr\}.
@@ -2373,7 +2373,7 @@ $$
 q_{12}(\tau_{t}(Z\otimes I))=\lvert\sin(2Jt)\rvert.
 $$
 <!-- claim: Q-SAT sha256=85369be2afc1b366568f18a7414a5b666f8ebe540fac26bd3f91829d3ae999c0 -->
-<!-- bind: Q-SAT DER-45003 sha256=352607e953e957bf8ff5279294458fa46d0a2a821a30dbd2d44ddeeb66b7b9f5 rev=1 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py -->
+<!-- bind: Q-SAT DER-45003 sha256=26f1be914667832800516b76356b139f6a0753f9c25235a9c8cbd05b6e2362f6 rev=2 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py -->
 The exact expectation is $\langle Z\otimes I\rangle=\cos(2Jt)$, while the product trajectory predicts $1$. For $0\le 2\lvert J\rvert t\le\pi/2$,
 $$
 1-\cos(2Jt)=\int_0^t 2\lvert J\rvert\,\lvert\sin(2J\tau)\rvert\,d\tau.

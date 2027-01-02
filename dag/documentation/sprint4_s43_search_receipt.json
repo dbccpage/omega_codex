@@ -98,5 +98,6 @@
    "reason": "Taylor remainder envelope bound mentioning partial traces. A bound with different hypotheses and conclusion."
   }
  ],
- "conclusion": "No v2 node states Q-DUAL, Q-WITNESS, Q-SAT or Q-PATH. Four nodes were therefore created in the S4.3 completion (DER-45001..45004) from the paper and its ledger, and the claims bound to them. Scope: this receipt covers the pilot cluster only; it does not establish absence of alignment elsewhere in the estate."
+ "conclusion": "No v2 node states Q-DUAL, Q-WITNESS, Q-SAT or Q-PATH. Four nodes were therefore created in the S4.3 completion (DER-45001..45004) from the paper and its ledger, and the claims bound to them. Scope: this receipt covers the pilot cluster only; it does not establish absence of alignment elsewhere in the estate.",
+ "nature": "Documented negative search: the queries and examined candidates below are the complete record of the search as performed. This is not an exhaustive semantic absence certificate over all 4,802 nodes; correspondence for unexamined keyword matches was not individually adjudicated."
 }

@@ -1,7 +1,7 @@
 {
  "artifacts": [
   {
-   "content_sha256": "f2fbeb5c13f62bd2514d993dba570ff00c6be0956df2ae3225b2b97c3c493292",
+   "content_sha256": "854dc67ec12ab0dfda751156d71b8526e04abcd3968719e7ef0b40fd6dcd9872",
    "kind": "local_disk",
    "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
    "role": "document_reference"
@@ -42,15 +42,15 @@
   "EDGE::DER-45003::derives::DER-45004"
  ],
  "research_map_refs": [],
- "revision": 1,
+ "revision": 2,
  "schema_version": "2.0.0",
- "statement": "For H = J X(x)X, the initial state |00> and the observable Z(x)I: the product state is fixed by the dynamics, the residual leakage rate is 2|J|, the optimal coefficient is |sin(2Jt)| (DER-45002), and 1 - cos(2Jt) = integral_0^t 2|J| |sin(2J tau)| d tau on the window 0 <= 2|J| t <= pi/2, while the coefficient-one comparison bound is 2|J| t. At J = 1, t = pi the absolute integral is 4 and the error is 0, so the equality is window-bound and is not a general saturation theorem. Checked by the PO-000 package test code/tests/test_optimal_observable.py; the check is numerical.",
- "statement_sha256": "352607e953e957bf8ff5279294458fa46d0a2a821a30dbd2d44ddeeb66b7b9f5",
+ "statement": "For H = J X(x)X, the initial state |00> and the observable Z(x)I: the projected product trajectory is stationary - the product state |00> is unchanged under the projected dynamics, although the exact Hamiltonian evolution gives cos(Jt)|00> - i sin(Jt)|11>, which is not a product state - and the residual leakage rate of the projected trajectory is 2|J|, the optimal coefficient is |sin(2Jt)| (DER-45002), and 1 - cos(2Jt) = integral_0^t 2|J| |sin(2J tau)| d tau on the window 0 <= 2|J| t <= pi/2, while the coefficient-one comparison bound is 2|J| t. At J = 1, t = pi the absolute integral is 4 and the error is 0, so the equality is window-bound and is not a general saturation theorem. Checked by the PO-000 package test code/tests/test_optimal_observable.py; the check is numerical.",
+ "statement_sha256": "26f1be914667832800516b76356b139f6a0753f9c25235a9c8cbd05b6e2362f6",
  "status_detail": "PYTHON_CHECKED",
  "subjects": [],
  "taxonomy_review": {
   "rationale": "Registered from the PO-000 paper claim ledger in the S4.3 pilot completion; statement is the ledger claim with hypotheses made explicit. Subjects are left empty pending taxonomy review.",
-  "reviewed_statement_sha256": "352607e953e957bf8ff5279294458fa46d0a2a821a30dbd2d44ddeeb66b7b9f5",
+  "reviewed_statement_sha256": "26f1be914667832800516b76356b139f6a0753f9c25235a9c8cbd05b6e2362f6",
   "slug": "po000-observable-integral-saturation",
   "status": "CURRENT"
  },

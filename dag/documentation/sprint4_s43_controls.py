@@ -32,7 +32,8 @@ def build(root):
     stmt_hash = nodes['DER-45001']['statement_sha256']
     span = ['The optimal coefficient equals the duality maximum.', '']
     decl = f'<!-- claim: Q-DUAL sha256={canonical_span(span)} -->'
-    bind = (f'<!-- bind: Q-DUAL DER-45001 sha256={stmt_hash} rev=1 '
+    rev = nodes['DER-45001']['revision']
+    bind = (f'<!-- bind: Q-DUAL DER-45001 sha256={stmt_hash} rev={rev} '
             f'role=direct evidence=receipts/q-dual.json -->')
     return tmp, nodes, decl, bind, span, stmt_hash
 
@@ -51,7 +52,7 @@ def main():
     results['baseline_valid'] = c == 'BOUND_VALIDATED'
     c, _ = verdict(tmp, nodes, base[:-1] + [bind.replace('DER-45001', 'DER-45099')])
     results['wrong_node_identity_rejected'] = c == 'BOUND_INVALID'
-    c, _ = verdict(tmp, nodes, base[:-1] + [bind.replace('rev=1', 'rev=2')])
+    c, _ = verdict(tmp, nodes, base[:-1] + [bind.replace(f"rev={nodes['DER-45001']['revision']}", f"rev={nodes['DER-45001']['revision'] + 97}")])
     results['stale_revision_rejected'] = c == 'BOUND_INVALID'
     c, _ = verdict(tmp, nodes, ['# Fixture', '', decl, 'The optimal coefficient equals something else.', '', bind])
     results['modified_claim_statement_rejected'] = c == 'BOUND_INVALID'

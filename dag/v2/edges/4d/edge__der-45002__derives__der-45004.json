@@ -5,8 +5,8 @@
  "gate_status": "LEGACY_UNATTESTED",
  "is_deductive": true,
  "kind": "derives",
- "note": "On edge {1,2} of the path, the optimal coefficient is the two-qubit witness value +sin(2Jt) of DER-45002.",
- "note_sha256": "3952a17f38f00a60cae83cbce9854458b31d3cd159ba7e1907d299ff2c5b92bc",
+ "note": "On edge {1,2} of the path, the signed Y(x)X expansion coefficient is +sin(2Jt); the nonnegative optimal coefficient is its absolute value |sin(2Jt)|, the value supplied by DER-45002.",
+ "note_sha256": "1d2d1f245c18d02797af49687533353db13ea99354d0c7a75ac8642a8b64f22f",
  "schema_version": "2.0.0",
  "terms_applied": [],
  "to_id": "DER-45004"
