@@ -402,6 +402,62 @@ woland_swarm_operad}.rs`). The D1 worker's Rust crosswalk
 these files are dispositioned PENDING in the crosswalk, held in the deletion
 ledger, and no coverage is claimed for them here.
 
+### 10.1 Empirical workflow skeletons (`docs/operads_workflows/`)
+
+A 20-folder review of the assembled workflow run sets (full census and
+fences in `docs/operads_workflows_skeleton_digest.md`) extracted two
+process skeletons actually run. **Census fence:** the assembled folder
+lives in Jeremy's Windows workspace and is not on GitHub main; this
+census was run over the canonical source trees the folders were
+assembled from (`experiments/omega_engine/operads/` for Track A, 166
+files; `omega_engine_operads/receipts/` for Track B), and the assembled
+folder's stated total of 465 files was not directly recounted.
+
+- **Track A — Pilot / Host-Checked Loop** (`observed` / `finite check`).
+  `request -> response -> host_check -> sqlite ledger -> run.json +
+  run.sha256`, over 23 `run.json` records. The terminal status is a
+  typed outcome: `completed` ×15, `representation_refused` ×3,
+  `artifact_validation_failure` ×3, `certificate_refused` ×1,
+  `admission_failure` ×1; every record's `accuracy_status` is
+  `unscored_no_evaluator_feedback`. Refusals are recorded, hashed runs,
+  distinct from each other, from absence, and from completion; the
+  checked arms are where the refusals occur, against ungated/direct
+  control arms that completed.
+- **Track B — Mutation-Gated Contract Loop** (`observed` / `finite
+  check`). `Red -> Minimal Green -> Guard / Mutation Kill -> Restored
+  Green -> Final Green`. The guards with a recorded mutation kill are:
+  `nonzero_slot_shift`, `inventory_type_guard`, `step_guard`,
+  `unguarded_operation_lookup`, `body_byte_binding_guard`,
+  `external_digest_guard`, `nested_colour_key_equality`,
+  `array_recursion`, `duplicate_guard`, `single_hit_bound`,
+  `task_subject_guard` (and further kills listed in the digest). Each
+  kill record carries the mutated span, the selector test, the expected
+  failure, and the restored bytes.
+- **Lean formalization** (`lean/WorkflowSkeleton.lean`, new). Track A
+  is formalized as a fail-closed outcome algebra (`RefusalKind`,
+  `WorkflowOutcome.seq`, with `seq_refused_left`, `seq_refused_right`,
+  `seq_never_promotes_unknown_to_absence`, `seq_assoc`); Track B as a
+  guarded graft over `PlanarGraftSystem` (`guardedGraft`,
+  `guardedGraft_none_of_guard_false`, `guardedGraft_output`,
+  instantiated on `moscowPlanarGraftSystem`). Verification, stated
+  exactly: the four Track A theorems were checked in isolation in this
+  model on Lean 4.35.0 (exit 0; `#print axioms` = `[propext]` for each,
+  on a copy of the file without the `PlanarGraftSystem` import and
+  without Track B). The delivered file as a whole, including Track B,
+  was **not** kernel-checked: `Ana054Operads.PlanarGraftSystem` is not
+  on this environment's `LEAN_PATH` and no olean for its Moscow closure
+  exists here, so no `kernel-checked Lean` claim is made for
+  `WorkflowSkeleton.lean` as delivered.
+
+**Does not establish:** observed logs do not show general operad
+soundness or correctness of any workflow system beyond the recorded
+runs; a recorded mutation kill shows one named test went red under one
+named mutation on the recorded bytes, not that a guard is correct or
+complete; finite guards do not replace full semantic proofs; Track A
+host checks certify only what their checkers check (the charpoly host
+check itself records `final_answer_certified: false` on the refused
+run). These are ledger claims `ANA054-C37`–`ANA054-C40`.
+
 ## 11. Open obligations and gaps (not claims)
 
 From owners census Gaps 1–12 and Trees 5–6, carried as obligations, none
@@ -412,7 +468,12 @@ named classical examples in Lean (G6); cooperads/Koszul/bar–cobar in Lean
 (G7); Rust canonical-owner ruling (G8 — Jeremy's); Lean↔Rust parity/receipt
 binding (G9); ∞-operad fence (G11); declaration-count hygiene (G12 — the 332
 convention is used throughout); and the 24 `needed` Lean obligations of
-Trees 5–6 (CON-L0…L3, GEN-L0…L5, META-L0…L13).
+Trees 5–6 (CON-L0…L3, GEN-L0…L5, META-L0…L13). Added by the
+`operads_workflows` review (§10.1): a full kernel check of
+`lean/WorkflowSkeleton.lean` as delivered, including Track B (ledger
+`ANA054-C40`), a census of the assembled `docs/operads_workflows/`
+folder on Jeremy's box against its stated 465-file total, and the
+deferred Lean candidates D1–D7 in the skeleton digest §4.
 
 ## 12. Provenance and credit, in the sources' own terms
 

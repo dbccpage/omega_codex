@@ -3,6 +3,7 @@ import OmegaEngine.Moscow.Operads
 import Ana054Operads.Crosswalk
 import Ana054Operads.PlanarGraftSystem
 import Ana054Operads.SymmetricOperadSpec
+import Ana054Operads.WorkflowSkeleton
 
 /-!
 # ANA-054-OPERADS — axiom audit for the staged Lean glue
@@ -55,6 +56,20 @@ open Ana054Operads
 
 -- The instantiated planar graft system.
 #print axioms moscowPlanarGraftSystem
+
+-- Workflow skeletons (operads_workflows review; see
+-- `docs/operads_workflows_skeleton_digest.md`). Track A was verified in
+-- isolation on this VM (Lean 4.35.0, exit 0, axioms `[propext]` for all
+-- four theorems, in a copy of the file without the PlanarGraftSystem
+-- import and without Track B); the full file, including Track B, was
+-- NOT kernel-checked here — `Ana054Operads.PlanarGraftSystem` is not on
+-- this VM's `LEAN_PATH`. Do not read these lines as a completed audit.
+#print axioms WorkflowOutcome.seq_refused_left
+#print axioms WorkflowOutcome.seq_refused_right
+#print axioms WorkflowOutcome.seq_never_promotes_unknown_to_absence
+#print axioms WorkflowOutcome.seq_assoc
+#print axioms guardedGraft_none_of_guard_false
+#print axioms guardedGraft_output
 
 -- Owner theorems underneath (reference; also censused by the owners' own
 -- `OmegaEngine.Moscow.Operads.AxiomAudit`, 148 `#print axioms` commands).

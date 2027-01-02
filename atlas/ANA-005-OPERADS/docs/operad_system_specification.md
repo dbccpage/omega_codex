@@ -145,6 +145,41 @@ discipline (every kind hard-codes `admission: "Unadmitted"`,
 - Costs are exact: budgets in micro-USD integers in records; any future
   exact check uses integers/rationals only.
 
+#### Empirical workflow skeletons (from `docs/operads_workflows/`)
+
+The 20-folder workflow review (full census, skeletons, and fences in
+[`operads_workflows_skeleton_digest.md`](operads_workflows_skeleton_digest.md))
+found exactly two process shapes actually run, and this specification
+adopts both as the empirical reference for the receipt behaviour above:
+
+- **Track A — Pilot / Host-Checked Loop** (`observed`): `request ->
+  response -> host_check (matrix / charpoly / artifact validation) ->
+  sqlite ledger -> run.json + run.sha256`. The terminal status is a
+  typed outcome — `completed`, `certificate_refused`,
+  `representation_refused`, `admission_failure`,
+  `artifact_validation_failure` — and a refusal is a recorded, hashed
+  run, never an absence and never a completion. Checked and ungated
+  arms run side by side as controls. All 23 Track A `run.json` records
+  carry `accuracy_status: unscored_no_evaluator_feedback`.
+- **Track B — Mutation-Gated Contract Loop** (`observed` / finite
+  check): `Red -> Minimal Green -> Guard / Mutation Kill -> Restored
+  Green -> Final Green`, every stage a named, SHA-pinned log, and every
+  mutation record closing with the original bytes restored.
+
+The guards with a recorded mutation kill in those run sets — the
+concrete list behind the "every guard must ship with a mutation
+control" rule above — are: `nonzero_slot_shift`, `inventory_type_guard`,
+`step_guard`, `unguarded_operation_lookup`, `body_byte_binding_guard`,
+`external_digest_guard`, `nested_colour_key_equality`,
+`array_recursion`, `duplicate_guard`, `single_hit_bound`,
+`task_subject_guard` (plus `object_recursion`, `persona_detection`,
+`raw_digest`, `schema_digest`, `executor_digest`,
+`wire_unknown_field_guard`, `suppress_actual_finding`, and the
+typed-workflow entry-boundary / negative-verdict / source-pin
+controls). A guard with no kill record is an untested claim. These are
+observed run records and finite checks on the recorded bytes; they do
+not establish general operad soundness.
+
 ## Project layers (where different rules belong)
 
 **Omega Engine layer.** Colours V3/E3/EdgeData/Potential/Candidate/Verdict.
