@@ -1,0 +1,21 @@
+{
+  "name": "antirule_golden",
+  "artifact_id": "govt.antirule.golden_v0",
+  "kind": "antirule",
+  "owner": "govt",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "dual_kind": "rule",
+  "dual_ref": "govt.rule.golden_v0",
+  "constraint": "Negative forbidden-inference dual of a rule. Detects when a prohibited inference or boundary violation occurs and returns a typed Witness.",
+  "output_type": "Witness",
+  "scope": {
+    "requires": ["inspectable_inference_or_transition"],
+    "preserves": ["fail_closed_detection"],
+    "exclusions": ["no_autonomous_veto_without_gate_code"]
+  },
+  "implementation_ref": null,
+  "verification_refs": []
+}
+

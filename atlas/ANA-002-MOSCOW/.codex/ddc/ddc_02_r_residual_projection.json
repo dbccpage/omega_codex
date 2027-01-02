@@ -1,0 +1,37 @@
+{
+  "artifact_id": "ddc.letter.r_residual_projection",
+  "kind": "ddc_letter",
+  "owner": "ddc",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "spine_index": 2,
+  "letter": "R",
+  "variant": "ResidualProjection",
+  "aliases": [],
+  "subspace_or_mapping": "H^1(K; Q) ~= ker(d1) / im(d0); x = x_E + x_R (b_1 = |E| - |V| + c cycle coordinates)",
+  "precondition": "Adequate (non-blind) detector",
+  "postcondition": "Phi_1(R(x)) = Phi_1(x), Gamma_2(R(x)) = Gamma_2(x), diagnostic class preserved, carrier K' = K unchanged",
+  "governing_laws": [
+    "Mass Invariance (Phi_1)",
+    "Closure Invariance (Gamma_2)",
+    "Xi Secondary Tie-Break Only Under Primary Tie",
+    "Idempotence"
+  ],
+  "refusals": [
+    "FixedCarrierOpChangedCarrier",
+    "ResidualProjectionChangedMass",
+    "ResidualProjectionChangedClosure",
+    "BlindDetector"
+  ],
+  "lean_theorems": [
+    "Ddc.R_gauge_move_is_lawful",
+    "Ddc.R_keeps_diagnostics",
+    "Ddc.R_keeps_class",
+    "Ddc.R_preserves_gamma2"
+  ],
+  "alternate_simplicial_reading": "Refinement (barycentric or stellar subdivision preserving Euler characteristic) in levels/03 — recorded nomenclature drift, distinct from DdcOp::ResidualProjection.",
+  "level_doc_ref": "../../../ANA-008-DDC/paper.md",
+  "diagram_ref": "../../../ANA-008-DDC/images/ddc_02_r_residual_projection.svg",
+  "story_ref": "ddc_story.md"
+}

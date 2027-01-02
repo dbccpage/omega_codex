@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ddc.letter.t_terminalize",
+  "kind": "ddc_letter",
+  "owner": "ddc",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "spine_index": 8,
+  "letter": "T",
+  "variant": "Terminalize",
+  "aliases": [],
+  "subspace_or_mapping": "Immutable absorption sink: control -> Terminalized, state unchanged, AuthorityEffect = None",
+  "precondition": "Gamma_2 = 0 (Exact or ClosedSurvivor), adequate detector; Open residual (Gamma_2 > 0) forbidden",
+  "postcondition": "Trace sealed; no further operations admitted; CanContinue_n 9-way conjunct evaluated",
+  "governing_laws": [
+    "Law 2 (Terminal Absorption)",
+    "Trichotomy Terminal Firewall",
+    "Sovereign Non-Authority Invariant"
+  ],
+  "refusals": [
+    "InertOpMutatedState",
+    "TerminalizedOpenResidual",
+    "BlindDetector",
+    "TerminalAbsorbing"
+  ],
+  "lean_theorems": [
+    "Ddc.T_seals",
+    "Ddc.T_never_seals_open",
+    "Ddc.T_routing",
+    "Ddc.terminal_absorbing",
+    "Ddc.lawful_T_is_last",
+    "Ddc.authority_effect_none"
+  ],
+  "alternate_simplicial_reading": "Transport (parallel transport along discrete connections) in levels/03 — recorded nomenclature drift, distinct from DdcOp::Terminalize.",
+  "level_doc_ref": "../../../ANA-008-DDC/paper.md",
+  "diagram_ref": "../../../ANA-008-DDC/images/ddc_08_t_terminalization.svg",
+  "story_ref": "ddc_story.md"
+}

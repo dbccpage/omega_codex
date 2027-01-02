@@ -8,9 +8,9 @@ obligation scaffolds (without proving or compiling them), and emits:
 - `ddc.jsonl` — DDC operational tape grounded in `atlas/ANA-008-DDC`
   (alphabet `E, R, C, I, Λ, D, M, T` and `DdcTapeStepWire` fields `letter`, `after`, `witness`).
 - `uts.jsonl` — Unified Trace System JSONL grounded in
-  `atlas/ANA-002-MOSCOW/universal_trace/unified_trace_system_v0.md`.
+  `atlas/ANA-002-MOSCOW/.codex/trace/historical/unified_trace_system_v0.md`.
 - `uns.md` — 7-Act Unified Narrative System Markdown grounded in
-  `atlas/ANA-002-MOSCOW/universal_narrative/unified_narrative_system_v0.md`.
+  `atlas/ANA-002-MOSCOW/.codex/uns/historical/unified_narrative_system_v0.md`.
 
 AuthorityEffect: None. Does not fabricate perception/SBE metrics, provider receipts,
 or Lean proofs.

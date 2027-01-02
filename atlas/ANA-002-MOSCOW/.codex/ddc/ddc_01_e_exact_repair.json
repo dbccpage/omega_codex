@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ddc.letter.e_exact_repair",
+  "kind": "ddc_letter",
+  "owner": "ddc",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "spine_index": 1,
+  "letter": "E",
+  "variant": "ExactRepair",
+  "aliases": [],
+  "subspace_or_mapping": "im(d0) subset C^1(K; Q); x |-> x - d0(phi) = 0",
+  "precondition": "Phi_1(x) = 0 and Gamma_2(x) = 0 (Exact), adequate detector",
+  "postcondition": "Discharged (x' = 0), Phi_1 = 0, Gamma_2 = 0, carrier K' = K unchanged",
+  "governing_laws": [
+    "Law 7 (Exact Repair Discharges)",
+    "Carrier Invariance",
+    "Idempotence"
+  ],
+  "refusals": [
+    "FixedCarrierOpChangedCarrier",
+    "ExactRepairFromNonExactClass",
+    "ExactRepairLeftResidual",
+    "ExactRepairLeftDefect",
+    "BlindDetector"
+  ],
+  "lean_theorems": [
+    "Ddc.E_gauge_repair_discharges",
+    "Ddc.E_gauge_preserves_closure",
+    "Ddc.E_gauge_preserves_exactness",
+    "Ddc.E_triangle_open_not_exact",
+    "Ddc.E_repair_idempotent"
+  ],
+  "alternate_simplicial_reading": "Extension (adjunction of cells along declared boundaries) in levels/03 — recorded nomenclature drift, distinct from DdcOp::ExactRepair.",
+  "level_doc_ref": "../../../ANA-008-DDC/paper.md",
+  "diagram_ref": "../../../ANA-008-DDC/images/ddc_01_e_exact_repair.svg",
+  "story_ref": "ddc_story.md"
+}

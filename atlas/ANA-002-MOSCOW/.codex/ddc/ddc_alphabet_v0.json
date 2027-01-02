@@ -1,0 +1,35 @@
+{
+  "name": "ddc_alphabet",
+  "artifact_id": "ddc.alphabet.v0",
+  "kind": "ddc_alphabet",
+  "owner": "ddc",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "canonical_owner_rust": "omega_types::ddc_op::DdcOp",
+  "python_source": "../../../ANA-008-DDC/code/ddc/alphabet.py",
+  "spine_order": ["E", "R", "C", "I", "Λ", "D", "M", "T"],
+  "variants": [
+    { "spine_index": 1, "letter": "E", "variant": "ExactRepair", "file": "ddc_01_e_exact_repair.json" },
+    { "spine_index": 2, "letter": "R", "variant": "ResidualProjection", "file": "ddc_02_r_residual_projection.json" },
+    { "spine_index": 3, "letter": "C", "variant": "ContextExposure", "file": "ddc_03_c_context_exposure.json" },
+    { "spine_index": 4, "letter": "I", "variant": "Integration", "file": "ddc_04_i_integration.json" },
+    { "spine_index": 5, "letter": "Λ", "variant": "Lift", "file": "ddc_05_lambda_lift.json" },
+    { "spine_index": 6, "letter": "D", "variant": "Descent", "file": "ddc_06_d_descent.json" },
+    { "spine_index": 7, "letter": "M", "variant": "Refusal", "file": "ddc_07_m_refusal.json" },
+    { "spine_index": 8, "letter": "T", "variant": "Terminalize", "file": "ddc_08_t_terminalize.json" }
+  ],
+  "lift_aliases": {
+    "\\Lambda": "Lift",
+    "Lambda": "Lift",
+    "Meta": "Lift"
+  },
+  "legacy_parse_aliases": {
+    "L": "Lift"
+  },
+  "strict_refusals": ["L", "P", "CP", "e", ""],
+  "v1_agent_workflow_active_ops": ["E", "R", "I", "M", "T"],
+  "v1_agent_workflow_unlicensed_ops": ["C", "D", "Λ"],
+  "story_ref": "ddc_story.md",
+  "note": "Exact match in from_letter and canonical_letter_strict refuses trimming/case-folding and unknown symbols with UnknownLetter. Legacy 'L' -> 'Λ' exists only in parse_legacy (recorded drift)."
+}

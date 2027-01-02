@@ -1,0 +1,34 @@
+{
+  "artifact_id": "ddc.letter.i_integration",
+  "kind": "ddc_letter",
+  "owner": "ddc",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "spine_index": 4,
+  "letter": "I",
+  "variant": "Integration",
+  "aliases": [],
+  "subspace_or_mapping": "Append-only SHA-256 hash-chained RFC 8785 JSON tape: h_{t+1} = SHA256(t : h_t : alpha : json(r_t))",
+  "precondition": "Explicit cryptographically verifiable step receipt witness",
+  "postcondition": "Cochain state strictly unchanged (inert ledger append); rolling tape head extended monotonically",
+  "governing_laws": [
+    "Law 1 (Receipt Determinism)",
+    "Law 5 (Integration Requires Receipt)",
+    "State Immobility"
+  ],
+  "refusals": [
+    "InertOpMutatedState",
+    "MissingReceipt"
+  ],
+  "lean_theorems": [
+    "Ddc.I_needs_receipt",
+    "Ddc.I_commit_prefix",
+    "Ddc.I_receipts_prefix",
+    "Ddc.I_preserves_state"
+  ],
+  "alternate_simplicial_reading": "Inclusion (subcomplex embedding) in levels/03 — recorded nomenclature drift, distinct from DdcOp::Integration.",
+  "level_doc_ref": "../../../ANA-008-DDC/paper.md",
+  "diagram_ref": "../../../ANA-008-DDC/images/ddc_04_i_integration.svg",
+  "story_ref": "ddc_story.md"
+}

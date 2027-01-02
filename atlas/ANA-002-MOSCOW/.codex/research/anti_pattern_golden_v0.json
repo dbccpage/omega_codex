@@ -1,0 +1,16 @@
+{
+  "name": "anti_pattern_golden",
+  "artifact_id": "research.anti_pattern.golden_v0",
+  "kind": "pattern_anti",
+  "owner": "research",
+  "revision": 1,
+  "lifecycle_status": "observed",
+  "authority_effect": "None",
+  "dual_kind": "pattern_helpful",
+  "dual_ref": "research.helpful_pattern.golden_v0",
+  "pattern_summary": "Reusable failure pattern distilled from observed errors or failed comparisons.",
+  "example_id": "research.ap.strawman_compensator",
+  "occurrence_refs": [],
+  "open_obligations": "Promote to EIS antibody/antiskill only after held-out evaluation and explicit admission."
+}
+

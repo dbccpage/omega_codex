@@ -1,7 +1,7 @@
 # SG0 Walk Ideas — Omega Engine OS (`ANA-001-OEOS`)
 
 **AuthorityEffect:** `None` (`certified_implies_authorized: false`)  
-**Source:** Deduplicated extraction from retired `experiments/sg0/walks/` files (`plan_and_results.md`, `live-{ledger,replay,run}.jsonl`, `run_two_ships_walk.py`, `regge_walk_expedition_i/ii`, `two_rules_walks_i`). Normalized Two Rules trace rows live in [`atlas/ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl`](../../ANA-002-MOSCOW/universal_trace/sg0_walks_trace.jsonl).
+**Source:** Deduplicated extraction from retired `experiments/sg0/walks/` files (`plan_and_results.md`, `live-{ledger,replay,run}.jsonl`, `run_two_ships_walk.py`, `regge_walk_expedition_i/ii`, `two_rules_walks_i`). Normalized Two Rules trace rows live in [`atlas/ANA-002-MOSCOW/.codex/trace/historical/sg0_walks_trace.jsonl`](../../ANA-002-MOSCOW/.codex/trace/historical/sg0_walks_trace.jsonl).
 
 ## Retained Operating Ideas
 

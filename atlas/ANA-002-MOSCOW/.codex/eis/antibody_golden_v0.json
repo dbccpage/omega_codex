@@ -1,0 +1,31 @@
+{
+  "name": "antibody_golden_ref",
+  "artifact_id": "eis.antibody.golden_set_v0",
+  "kind": "antibody",
+  "owner": "eis",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "canonical_source": null,
+  "note": "Golden antibody v0 template for ANA-006-EIS. Origin prompt hashes remain provenance relationships, not artifact identity. (Historical 27-entry antibody_golden_v0.json previously at parent path is not present in the current directory layout.)",
+  "schema_template": {
+    "artifact_id": "eis.<slug>",
+    "kind": "antibody",
+    "revision": 1,
+    "revision_digest": "sha256:<64-hex>",
+    "signature": {
+      "inputs": ["claim"],
+      "output": "audit"
+    },
+    "scope": {
+      "requires": [],
+      "preserves": [],
+      "exclusions": []
+    },
+    "trigger": "<reproducible failure signature>",
+    "counterexample": "<minimal witness or null>",
+    "implementation_ref": null,
+    "verification_refs": []
+  }
+}
+

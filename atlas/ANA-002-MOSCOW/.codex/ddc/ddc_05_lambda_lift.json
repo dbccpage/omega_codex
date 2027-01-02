@@ -1,0 +1,42 @@
+{
+  "artifact_id": "ddc.letter.lambda_lift",
+  "kind": "ddc_letter",
+  "owner": "ddc",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "spine_index": 5,
+  "letter": "Λ",
+  "variant": "Lift",
+  "aliases": [
+    "\\Lambda",
+    "Lambda",
+    "Meta"
+  ],
+  "legacy_aliases": [
+    "L"
+  ],
+  "subspace_or_mapping": "Zero-padding canonical inclusion iota : Q^n -> Q^{n+k}, ||Lambda(v)||_1 = ||v||_1",
+  "precondition": "Carrier changes (K' != K), explicit lift_licence, AND Law 4 trigger (ClosedResidual or inadequate detector); not licensed in v1 agent workflow (routes to OracleNeeded)",
+  "postcondition": "State embedded in expanded carrier with invariant l1 norm; cannot exactify a non-exact residual",
+  "governing_laws": [
+    "Law 4 (Lift Trigger Law)",
+    "Carrier Restructure Mandate",
+    "Three-Witness Triad (Obstruction, Preservation, Non-Destruction)"
+  ],
+  "refusals": [
+    "CarrierUnchangedUnderRestructure",
+    "UnlicensedLift",
+    "LiftWithoutTrigger"
+  ],
+  "lean_theorems": [
+    "Ddc.L_pad_preserves_l1",
+    "Ddc.L_needs_licence_and_trigger",
+    "Ddc.L_cannot_exactify",
+    "Ddc.Lambda_norm_invariant"
+  ],
+  "alternate_simplicial_reading": "Gauge Shift (coordinate reparameterization preserving cohomology) in levels/03 — recorded nomenclature drift, distinct from DdcOp::Lift.",
+  "level_doc_ref": "../../../ANA-008-DDC/paper.md",
+  "diagram_ref": "../../../ANA-008-DDC/images/ddc_05_lambda_structural_lift.svg",
+  "story_ref": "ddc_story.md"
+}

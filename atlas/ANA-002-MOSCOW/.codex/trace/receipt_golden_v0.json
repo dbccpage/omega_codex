@@ -1,0 +1,28 @@
+{
+  "name": "receipt_golden",
+  "artifact_id": "trace.receipt.golden_v0",
+  "kind": "receipt",
+  "owner": "trace",
+  "revision": 1,
+  "authority_effect": "None",
+  "event": "artifact_discovered",
+  "subject": {
+    "artifact_id": "operad.sg.frame_defect",
+    "revision_digest": "sha256:<64-hex>"
+  },
+  "origin": {
+    "walk": "<walk_id>",
+    "round": "<round_id>",
+    "prompt_hash": "sha256:<64-hex>",
+    "response_hash": "sha256:<64-hex>"
+  },
+  "execution": {
+    "command": "<exact command executed>",
+    "tool_version": "<tool version>",
+    "working_directory": ".",
+    "exit_status": 0,
+    "independently_reproduced": false
+  },
+  "note": "Records what was actually checked or executed. A digest establishes byte identity relative to encoded content, not mathematical truth."
+}
+

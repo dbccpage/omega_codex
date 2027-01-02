@@ -1,0 +1,20 @@
+{
+  "name": "lineage_golden",
+  "artifact_id": "pciv.lineage.golden_v0",
+  "kind": "lineage",
+  "owner": "pciv",
+  "revision": 1,
+  "authority_effect": "None",
+  "purpose": "Tracks evolution and prompt genealogy across revisions and occurrences without turning birthplace into capability identity or domain jurisdiction.",
+  "artifact_id_tracked": "operad.sg.frame_defect",
+  "occurrences": [
+    {
+      "walk": "<walk_id>",
+      "round": "<round_id>",
+      "prompt_hash": "sha256:<64-hex>",
+      "relation": "discovered | reused | challenged | refined"
+    }
+  ],
+  "dedup_note": "Byte-identical copies share revision_digest (deduplication). Differently expressed equivalent math is an Aleph IR equivalence link, not a hash match."
+}
+

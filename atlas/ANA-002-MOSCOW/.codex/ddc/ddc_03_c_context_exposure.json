@@ -1,0 +1,34 @@
+{
+  "artifact_id": "ddc.letter.c_context_exposure",
+  "kind": "ddc_letter",
+  "owner": "ddc",
+  "revision": 1,
+  "lifecycle_status": "candidate",
+  "authority_effect": "None",
+  "spine_index": 3,
+  "letter": "C",
+  "variant": "ContextExposure",
+  "aliases": [],
+  "subspace_or_mapping": "Carrier restriction/declaration E = E_W sqcup d_E W sqcup E_ext (read-only on ambient cochain)",
+  "precondition": "Carrier changes (K' != K); not licensed in v1 agent workflow (routes to OracleNeeded)",
+  "postcondition": "Phi_1(after) >= Phi_1(before), Gamma_2(after) >= Gamma_2(before); internal edits leave boundary invariant",
+  "governing_laws": [
+    "Law 8 (Context Exposure Is Not Repair / Anti-Scope-Laundering)",
+    "Read-Only Context Immobility",
+    "Carrier Restructure Mandate"
+  ],
+  "refusals": [
+    "CarrierUnchangedUnderRestructure",
+    "ContextExposureLoweredObstruction"
+  ],
+  "lean_theorems": [
+    "Ddc.C_changes_carrier",
+    "Ddc.C_is_not_repair",
+    "Ddc.C_boundary_of_intersection",
+    "Ddc.C_monotonicity"
+  ],
+  "alternate_simplicial_reading": "Contraction (homotopy retraction) in levels/03 — recorded nomenclature drift, distinct from DdcOp::ContextExposure.",
+  "level_doc_ref": "../../../ANA-008-DDC/paper.md",
+  "diagram_ref": "../../../ANA-008-DDC/images/ddc_03_c_context_exposure.svg",
+  "story_ref": "ddc_story.md"
+}
