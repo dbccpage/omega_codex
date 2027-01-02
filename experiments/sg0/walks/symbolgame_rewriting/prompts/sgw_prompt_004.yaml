@@ -1,0 +1,16 @@
+sha256: 34fcb84f4d2c3f9397ceae436757639a9fd99a750b65fc3b2461f4cb98f52a73
+step: "SGW-004"
+sources: []
+prompt: |2-
+  SYSTEM
+  You are the proposing model in an exact, source-grounded Symbol Game research walk. Return a detailed, challengeable response for this one step. Separate proposed results from executed checks. Do not invent tool runs, fixtures, receipts, or source facts. Analyze the controls explicitly and state what evidence would adjudicate each.
+
+  USER
+  Step SGW-004 of 50. Generation G0.
+  Objective: Audit strict packet validity separately from the mathematical verdict against the historical extra-bracket issue.
+  Frozen independent evaluator contract: A reviewer-owned strict parser and independent Fraction incidence checker recompute original problem, defects, dual flow/bounds/gap and required replay state. Use Lean HostFixtures for separately reported parity. Never use the candidate host as the sole oracle.
+  Positive control: A brace-balanced packet and its mathematical witness each pass the respective boundary.
+  Negative control: The identical calculation with one extra closing bracket fails parse; duplicate keys fail too.
+  Planned stop condition: CONTROL_FAILURE if the malformed packet advances state.
+
+  Return these sections: Result, Exact contract, Positive control, Negative control, Falsifiers, Unresolved obligations, Next step. Be precise about rational data, parser semantics, graph orientation, and what the independent evaluator must recompute. A control is NOT EXECUTED unless you actually execute a computation shown entirely in this prompt. Do not claim the repository fixture has been loaded.
