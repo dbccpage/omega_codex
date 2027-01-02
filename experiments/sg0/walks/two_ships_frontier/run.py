@@ -34,6 +34,7 @@ STOP_STATUSES = {"cost_overrun", "model_mismatch", "input_overrun", "output_over
 FRONTIERS = "ABCDEFM"
 SCORING_VERSION = "frontier-review/1"
 REASONING_EFFORT = "high"
+PRIOR_RUNNER_SHA = "0f143d126cf065a6de595b5f488f6c15faf1db545f14c1748ba25aaa70670565"
 RIGIDITY_CONTROLS = (
     "From the companion ANA-301 Walk 002 brief: compare differential compatibility, "
     "pointwise or integral tensor positivity, polarization and null directions, and direct "
@@ -95,12 +96,14 @@ class Frontier:
             max_tokens_per_call=max_output, max_context_chars=64000,
             carried_cost_usd=carry["cost_usd"] if carry else "0",
         )
-        self.digest = sha256_text(canonical({
+        fingerprint = {
             "runner": sha256_text(Path(__file__).read_text(encoding="utf-8")),
             "prompt": sha256_text(prompt), "cards": sha256_text(raw_cards), "atlas": self.sources,
             "config": vars(self.config), "routes": ROUTES, "checker": CHECKER_VERSION, "scores": SCORING_VERSION,
             "reasoning": REASONING_EFFORT, "carried_ledger": carry,
-        }))
+        }
+        self.digest = sha256_text(canonical(fingerprint))
+        self.prior_digest = sha256_text(canonical({**fingerprint, "runner": PRIOR_RUNNER_SHA}))
 
     def load_itinerary(self, prompt: str) -> dict[int, Move]:
         moves = {}
@@ -125,8 +128,9 @@ class Frontier:
             raise ValueError("expected 33 complete triplets and synthesis")
         return moves
 
-    def campaign_id(self, offline: bool) -> str:
-        return sha256_text(canonical([self.digest, "offline" if offline else "openrouter"]))
+    def campaign_id(self, offline: bool, *, prior: bool = False) -> str:
+        digest = self.prior_digest if prior else self.digest
+        return sha256_text(canonical([digest, "offline" if offline else "openrouter"]))
 
     def next_move(self, calls: list) -> Move:
         if not calls:
@@ -168,6 +172,19 @@ class Frontier:
                 "step": dropped["step"], "receipt": dropped["receipt"],
             })
             prompt = json.dumps(phase, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+        for item in phase["prior_records"]:
+            if len(self.system) + len(prompt) <= self.config.max_context_chars:
+                break
+            record = item["record"]
+            if record:
+                item["record"] = {
+                    "frontier": record["frontier"],
+                    "parent_demand": record["parent_demand"][:500],
+                    "proof_debt_excerpt": canonical(record["proof_debt"])[:1800],
+                    "full_record": "Use the exact ledger receipt for omitted terms, witnesses and proof debt.",
+                }
+                item["host_check"] = None
+                prompt = json.dumps(phase, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
         if len(self.system) + len(prompt) > self.config.max_context_chars:
             raise ValueError(f"selected sources and proof debts exceed the context cap for {key}")
         choices = {
@@ -348,6 +365,8 @@ def main() -> None:
             return
         offline = args.action == "offline"
         identity = campaign.campaign_id(offline)
+        if calls and calls[0][0]["campaign"] == campaign.campaign_id(offline, prior=True):
+            identity = calls[0][0]["campaign"]
         if any(row["campaign"] != identity for row, _ in calls):
             raise ValueError("ledger belongs to another frozen campaign configuration")
         key = live_credential(args.env_file) if not offline and len(calls) < 100 else None
