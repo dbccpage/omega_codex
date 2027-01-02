@@ -228,6 +228,8 @@ def build_prompt_package(
     are retained on ``PromptPackage.required_steps`` for provenance, but no prior
     findings or repetition warnings are injected into the prompt.
     """
+    if re.match(r"^\s*\[(?:AA|AC)-\d+", step.assignment):
+        raise ValueError("Apeiron requires walks/aperion_aleph_walks/walk1/restart.py. Legacy prompt disabled.")
     if step.blind:
         selected = []
         omitted_optional: list[int] = []
