@@ -34,7 +34,7 @@ omega_replay = { path = "../omega_replay" }
 omega_sandbox = { path = "../omega_sandbox" }
 omega_woland = { path = "../omega_woland" }
 omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system" }
-omega_operads = { path = "../omega_operads" }
+omega_operads = { path = "../../../src/omega_engine_v0_runtime/crates/omega_operads" }
 omega_lifts = { path = "../omega_lifts" }
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 num-bigint = "0.4"
