@@ -1,0 +1,50 @@
+{
+ "artifacts": [
+  {
+   "content_sha256": "80e7765632468d39f69cfab9b93a8f138ab75c00c4b113416b39e64e681a85e0",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper.md",
+   "role": "document_reference"
+  },
+  {
+   "content_sha256": "ab7acae6ef09531df22afe0522d0ae0f8aeb5f42e13ac3822d71a15c87a6fc33",
+   "kind": "local_disk",
+   "path": "atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md",
+   "role": "document_reference"
+  }
+ ],
+ "bucket": "DERIVED",
+ "claim_role": "theorem",
+ "code": "PO000-OPTIMAL-COEFFICIENT-DUALITY",
+ "defines_terms": [],
+ "gate_status": "LEGACY_UNATTESTED",
+ "holds_on": [
+  "S0_lean_core_host"
+ ],
+ "id": "DER-45001",
+ "incoming_edge_ids": [],
+ "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+ "legacy_source_record": {
+  "paper_claim_id": "Q-DUAL",
+  "paper_section": "5.10.5",
+  "paper_status": "PROVED",
+  "source": "PO-000 paper and paper_claim_ledger.md; node created in Sprint 4 S4.3 completion (010) as the first paper-to-DAG registration for this claim."
+ },
+ "outgoing_edge_ids": [
+  "EDGE::DER-45001::derives::DER-45002"
+ ],
+ "research_map_refs": [],
+ "revision": 2,
+ "schema_version": "2.0.0",
+ "statement": "For finite-dimensional complex Hilbert spaces H_u and H_w and a Hermitian operator A on their tensor product, q_uw(A) = inf{ ||A - B(x)I - I(x)C||_inf : B, C Hermitian } equals max{ |Tr(A n)| : n Hermitian, Tr_u n = 0, Tr_w n = 0, ||n||_1 <= 1 }; both the infimum and the maximum are attained. The cluster form replaces the subtracted space by the sum of the one-site embeddings and requires the reduction of n onto each individual site to vanish: Tr_{V\\{i\\}}(n) = 0 for every site i in the cluster (tracing out all sites except i leaves the zero operator). This is Theorem 5.10.C of the PO-000 paper, proved by a written argument in section 5.10.5; it is not mechanized, and mechanization is an outstanding obligation.",
+ "statement_sha256": "c3f5efbeee8d4b310bdb28833ca084ab862b054e738c8b03b81fcc2e9243887c",
+ "status_detail": "WRITTEN_PROOF_UNMECHANIZED",
+ "subjects": [],
+ "taxonomy_review": {
+  "rationale": "Registered from the PO-000 paper claim ledger in the S4.3 pilot completion; statement is the ledger claim with hypotheses made explicit. Subjects are left empty pending taxonomy review.",
+  "reviewed_statement_sha256": "c3f5efbeee8d4b310bdb28833ca084ab862b054e738c8b03b81fcc2e9243887c",
+  "slug": "po000-optimal-coefficient-duality",
+  "status": "CURRENT"
+ },
+ "title": "Optimal two-site coefficient equals the trace-norm duality maximum (Theorem 5.10.C)"
+}

@@ -248,7 +248,9 @@
             "UNFREEZING_CHOICE",
             "ARCHIVED_UNREPLAYED_PAPER",
             "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW",
-            "QUARANTINED_CANDIDATE"
+            "QUARANTINED_CANDIDATE",
+            "WRITTEN_PROOF_UNMECHANIZED",
+            "PYTHON_CHECKED"
           ]
         },
         "layer": { "type": "string", "minLength": 1 },

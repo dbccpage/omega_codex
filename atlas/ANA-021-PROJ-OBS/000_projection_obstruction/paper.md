@@ -1260,6 +1260,7 @@ $$
 for every Hermitian $n$ on the edge. Then $A_e(\tau)$ is the expectation of $\tau_\tau(O)$ in that spectator state. Both partial traces of $n_e(s)$ vanish, so every $B\otimes I+I\otimes C$ drops out of the pairing.
 
 <!-- claim: Q-DUAL sha256=39040574e105bf2fa23d540b1568ca4a79c73428613b8c8b82c7d66ce190aee8 -->
+<!-- bind: Q-DUAL DER-45001 sha256=c3f5efbeee8d4b310bdb28833ca084ab862b054e738c8b03b81fcc2e9243887c rev=2 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/paper_claim_ledger.md -->
 **Theorem 5.10.C (Optimal coefficient).** Let $\mathcal H_u$ and $\mathcal H_w$ be finite-dimensional complex Hilbert spaces, and let $A$ be Hermitian on their tensor product. Define
 $$
 q_{uw}(A)=\inf\bigl\{\lVert A-B\otimes I_w-I_u\otimes C\rVert_\infty:B=B^\dagger,\ C=C^\dagger\bigr\}.
@@ -2358,6 +2359,7 @@ for theta in (np.pi / 8, -np.pi / 8):  # Jt > 0 and Jt < 0
 The defect is positive and computed in closed form, witnessing non-product structure that the marginal retraction cannot represent.
 
 <!-- claim: Q-WITNESS sha256=927f4d4ce5a2126aa166d57a9a197613e9f413ddc9a9bbc8f2332c066c117a3d -->
+<!-- bind: Q-WITNESS DER-45002 sha256=7fee3e1e7ef3a2793b8d5a507f894694611ebf05be6aa2003889ee1e14291bfc rev=1 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py -->
 The same Hamiltonian, with $\hbar=1$, fixes the product trajectory and saturates the observable form of Theorem 5.10.C for one named measurement. The initial state $\lvert 00\rangle$ is an eigenstate of neither factor of $X\otimes X$, but
 $$
 -i[J X\otimes X,\lvert 00\rangle\langle 00\rvert]
@@ -2371,6 +2373,7 @@ $$
 q_{12}(\tau_{t}(Z\otimes I))=\lvert\sin(2Jt)\rvert.
 $$
 <!-- claim: Q-SAT sha256=85369be2afc1b366568f18a7414a5b666f8ebe540fac26bd3f91829d3ae999c0 -->
+<!-- bind: Q-SAT DER-45003 sha256=6f5e64fea61f0ad00f934c1eb29700f375f0468269f6d3bd1b2e263680012cc3 rev=3 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py -->
 The exact expectation is $\langle Z\otimes I\rangle=\cos(2Jt)$, while the product trajectory predicts $1$. For $0\le 2\lvert J\rvert t\le\pi/2$,
 $$
 1-\cos(2Jt)=\int_0^t 2\lvert J\rvert\,\lvert\sin(2J\tau)\rvert\,d\tau.
@@ -2380,6 +2383,7 @@ On that window $\lvert\sin(2J\tau)\rvert=\sin(2\lvert J\rvert\tau)$. The checked
 #### 6.1.1 Two edges of the same bond
 
 <!-- claim: Q-PATH sha256=c586af70093e89bb605bebaf0c0fd4f25a34c8ae3fb497195ae258654b205ceb -->
+<!-- bind: Q-PATH DER-45004 sha256=49ebf145a2f46033bfca1632b1a853e237a476c88b603874a40d2fb95770743d rev=1 role=direct evidence=atlas/ANA-021-PROJ-OBS/000_projection_obstruction/code/tests/test_optimal_observable.py -->
 Keep the same bond, the same initial state, and the measured observable $Z_1$, and add one edge:
 $$
 H=J(X_1X_2+X_2X_3),\qquad \rho(0)=\lvert 000\rangle\langle 000\rvert,\qquad \hbar=1.
