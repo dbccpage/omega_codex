@@ -12,7 +12,7 @@ omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_polic
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_homotopy_type_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homotopy_type_theory" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
-omega_wdp = { path = "../omega_wdp" }
+omega_wdp = { path = "../../../src/omega_engine_v0_runtime/crates/omega_wdp" }
 omega_certifiers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_certifiers" }
 omega_epk = { path = "../../../src/omega_engine_v0_runtime/crates/omega_local_green_global_red_lggr" }
 serde = { version = "1.0", features = ["derive"] }

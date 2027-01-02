@@ -16,7 +16,7 @@ name = "record_demo"
 path = "src/bin/record_demo.rs"
 
 [dependencies]
-omega_symbol_game_runtime = { path = "../../../../omega_engine/crates_rs/omega_symbol_game_runtime" }
+omega_symbol_game_runtime = { path = "../omega_symbol_game_runtime" }
 omega_prompt_civilization = { path = "../omega_prompt_civilization" }
 omega_types = { path = "../omega_types" }
 serde = { version = "1", features = ["derive"] }

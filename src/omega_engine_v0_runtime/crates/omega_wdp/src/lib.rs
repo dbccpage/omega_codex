@@ -428,6 +428,6 @@ pub mod genesis_translation;
 #[cfg(test)]
 extern crate self as omega_wdp;
 #[cfg(test)]
-#[path = "../../tests/omega_wdp/derivation_controls/mod.rs"]
+#[path = "../tests/derivation_controls/mod.rs"]
 mod paper_derivation_controls;
 pub mod application_kernel;

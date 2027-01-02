@@ -974,7 +974,7 @@ fn empty_carrier() -> Result<ParsedCarrier, Refusal> {
 // Computational-Profile: Numerical (floating-point convergence and error tolerance bound monitored)
 
 #[cfg(test)]
-#[path = "../../tests/omega_woland/support/carrier_integer_cases.rs"]
+#[path = "../tests/support/carrier_integer_cases.rs"]
 mod integer_cases;
 
 // Origin: omega_engine/crates_rs/omega_woland/src/carrier.rs

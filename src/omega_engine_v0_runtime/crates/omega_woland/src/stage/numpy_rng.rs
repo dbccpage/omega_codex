@@ -113,7 +113,7 @@ impl NumpyPcg64 {
 // Computational-Profile: Numerical (floating-point convergence and error tolerance bound monitored)
 
 #[cfg(test)]
-#[path = "../../../tests/omega_woland/stage/support/numpy_stream_cases.rs"]
+#[path = "../../tests/stage/support/numpy_stream_cases.rs"]
 mod stream_cases;
 
 // Origin: omega_engine/crates_rs/omega_woland/src/stage/numpy_rng.rs

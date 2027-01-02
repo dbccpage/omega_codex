@@ -13,7 +13,7 @@ eis = ["dep:omega_epistemic_immune_system"]
 
 [dependencies]
 omega_types = { path = "../omega_types" }
-omega_epistemic_immune_system = { path = "../../../../omega_engine/crates_rs/omega_epistemic_immune_system", optional = true }
+omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system", optional = true }
 regex = "1.10"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = { version = "1.0", features = ["arbitrary_precision"] }

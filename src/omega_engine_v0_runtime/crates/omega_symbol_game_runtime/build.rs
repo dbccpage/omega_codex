@@ -16,7 +16,7 @@
 //!
 //! AuthorityEffect: None.
 
-include!("../contract_shapes_build.rs");
+include!("../../../../omega_engine/crates_rs/contract_shapes_build.rs");
 
 fn main() {
     if let Err(error) = census_runtime_contracts("omega_symbol_game_runtime") {

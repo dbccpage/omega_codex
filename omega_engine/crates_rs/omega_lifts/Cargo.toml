@@ -13,7 +13,7 @@ omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_f
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_solvers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_solvers" }
-omega_wdp = { path = "../omega_wdp" }
+omega_wdp = { path = "../../../src/omega_engine_v0_runtime/crates/omega_wdp" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"

@@ -11,11 +11,11 @@ license.workspace = true
 # names, never linked.
 [dependencies]
 omega_contracts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_contracts" }
-omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system" }
+omega_epistemic_immune_system = { path = "../../../src/omega_engine_v0_runtime/crates/omega_epistemic_immune_system" }
 omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
 omega_replay = { path = "../../../src/omega_engine_v0_runtime/crates/omega_replay" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
-omega_wdp = { path = "../omega_wdp" }
+omega_wdp = { path = "../../../src/omega_engine_v0_runtime/crates/omega_wdp" }
 ed25519-dalek = "=3.0.0"
 hex = "0.4"
 serde = { version = "1", features = ["derive"] }

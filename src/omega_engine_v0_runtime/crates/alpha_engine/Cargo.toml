@@ -40,8 +40,8 @@ path = "src/bin/alpha.rs"
 # Integration tests live in the shared tree, `../tests/alpha_engine`.
 [[test]]
 name = "crosscheck"
-path = "../tests/alpha_engine/crosscheck.rs"
+path = "tests/crosscheck.rs"
 
 [[test]]
 name = "driver_a"
-path = "../tests/alpha_engine/driver_a.rs"
+path = "tests/driver_a.rs"
