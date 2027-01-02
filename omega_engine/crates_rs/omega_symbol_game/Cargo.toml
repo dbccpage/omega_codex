@@ -18,24 +18,24 @@ omega_wdp = { path = "../../../src/omega_engine_v0_runtime/crates/omega_wdp" }
 omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
 omega_quantum_physics = { path = "../../../src/omega_engine_v0_runtime/crates/omega_quantum_physics" }
 omega_category_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_category_theory" }
-omega_pipelines = { path = "../omega_pipelines" }
+omega_pipelines = { path = "../../../src/omega_engine_v0_runtime/crates/omega_pipelines" }
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_epk = { path = "../../../src/omega_engine_v0_runtime/crates/omega_local_green_global_red_lggr" }
 linear_algebra = { path = "../../../src/omega_engine_v0_runtime/crates/omega_linear_algebra" }
 omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homology" }
 omega_holonomy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_holonomy" }
-omega_intelligence = { path = "../omega_intelligence" }
+omega_intelligence = { path = "../../../src/omega_engine_v0_runtime/crates/omega_intelligence" }
 omega_number_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_number_theory" }
 omega_symbol_game_runtime = { path = "../../../src/omega_engine_v0_runtime/crates/omega_symbol_game_runtime" }
 omega_task_harness = { path = "../omega_task_harness" }
 omega_prompt_civilization = { path = "../../../src/omega_engine_v0_runtime/crates/omega_prompt_civilization" }
 omega_certifiers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_certifiers" }
 omega_replay = { path = "../../../src/omega_engine_v0_runtime/crates/omega_replay" }
-omega_sandbox = { path = "../omega_sandbox" }
+omega_sandbox = { path = "../../../src/omega_engine_v0_runtime/crates/omega_sandbox" }
 omega_woland = { path = "../../../src/omega_engine_v0_runtime/crates/omega_woland" }
 omega_epistemic_immune_system = { path = "../../../src/omega_engine_v0_runtime/crates/omega_epistemic_immune_system" }
 omega_operads = { path = "../../../src/omega_engine_v0_runtime/crates/omega_operads" }
-omega_lifts = { path = "../omega_lifts" }
+omega_lifts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_lifts" }
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 num-bigint = "0.4"
 num-rational = "0.4"
@@ -58,8 +58,8 @@ path = "src/main.rs"
 
 [dev-dependencies]
 ed25519-dalek = "=3.0.0"
-omega_context_verify = { path = "../omega_context_verify" }
-omega_mcp_client = { path = "../omega_mcp_client" }
+omega_context_verify = { path = "../../../src/omega_engine_v0_runtime/crates/omega_context_verify" }
+omega_mcp_client = { path = "../../../src/omega_engine_v0_runtime/crates/omega_mcp_client" }
 hmac = "0.12"
 
 [[test]]

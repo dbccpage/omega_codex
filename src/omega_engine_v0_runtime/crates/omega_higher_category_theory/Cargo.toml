@@ -10,7 +10,7 @@ license.workspace = true
 path = "src/lib.rs"
 
 [dependencies]
-constants = { path = "../../../../omega_engine/crates_rs/constants" }
+constants = { path = "../constants" }
 omega_category_theory = { path = "../omega_category_theory" }
 omega_kernel = { path = "../omega_kernel" }
 serde = { version = "1.0", features = ["derive"] }

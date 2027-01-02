@@ -13,7 +13,7 @@ omega_homology = { path = "../../../src/omega_engine_v0_runtime/crates/omega_hom
 omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
 omega_contracts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_contracts" }
 omega_wdp = { path = "../../../src/omega_engine_v0_runtime/crates/omega_wdp" }
-omega_lifts = { path = "../omega_lifts" }
+omega_lifts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_lifts" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
 sha2 = "0.10"

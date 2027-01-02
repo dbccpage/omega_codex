@@ -10,12 +10,12 @@ license.workspace = true
 # Not on omega_symbol_game: the implementation is run as the binary a record
 # names, never linked.
 [dependencies]
-omega_contracts = { path = "../../../src/omega_engine_v0_runtime/crates/omega_contracts" }
-omega_epistemic_immune_system = { path = "../../../src/omega_engine_v0_runtime/crates/omega_epistemic_immune_system" }
-omega_kernel = { path = "../../../src/omega_engine_v0_runtime/crates/omega_kernel" }
-omega_replay = { path = "../../../src/omega_engine_v0_runtime/crates/omega_replay" }
-omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
-omega_wdp = { path = "../../../src/omega_engine_v0_runtime/crates/omega_wdp" }
+omega_contracts = { path = "../omega_contracts" }
+omega_epistemic_immune_system = { path = "../omega_epistemic_immune_system" }
+omega_kernel = { path = "../omega_kernel" }
+omega_replay = { path = "../omega_replay" }
+omega_types = { path = "../omega_types" }
+omega_wdp = { path = "../omega_wdp" }
 ed25519-dalek = "=3.0.0"
 hex = "0.4"
 serde = { version = "1", features = ["derive"] }
@@ -28,8 +28,8 @@ path = "src/bin/omega_context_verify.rs"
 
 [[test]]
 name = "context_verify_offline"
-path = "../tests/omega_context_verify/offline.rs"
+path = "tests/offline.rs"
 
 [[test]]
 name = "offline_bundle"
-path = "../tests/omega_context_verify/offline_bundle.rs"
+path = "tests/offline_bundle.rs"

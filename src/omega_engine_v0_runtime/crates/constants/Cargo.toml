@@ -9,5 +9,5 @@ edition = "2021"
 
 [[test]]
 name = "scale_integration"
-path = "../tests/constants/scale_integration.rs"
+path = "tests/scale_integration.rs"
 

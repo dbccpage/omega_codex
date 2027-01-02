@@ -25,8 +25,8 @@ hex = "0.4"
 
 [[test]]
 name = "hostile_scripts"
-path = "../tests/omega_sandbox/hostile_scripts.rs"
+path = "tests/hostile_scripts.rs"
 
 [[test]]
 name = "windows_capture"
-path = "../tests/omega_sandbox/windows_capture.rs"
+path = "tests/windows_capture.rs"

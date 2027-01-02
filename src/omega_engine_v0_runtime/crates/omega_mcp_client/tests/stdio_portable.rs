@@ -1,5 +1,5 @@
 //! Portable MCP transport acceptance checks. AuthorityEffect: None.
-#[path = "../common/process_fixture.rs"]
+#[path = "../../../../../../omega_engine/crates_rs/tests/common/process_fixture.rs"]
 mod process_fixture;
 use omega_mcp_client::StdioServer;
 use std::time::Duration;

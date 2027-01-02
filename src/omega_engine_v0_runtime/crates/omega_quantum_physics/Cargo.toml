@@ -28,7 +28,7 @@ algebraic_fields = { path = "../omega_algebraic_fields" }
 omega_combinatorics = { path = "../omega_combinatorics" }
 omega_category_theory = { path = "../omega_category_theory" }
 omega_lie_theory = { path = "../omega_lie_theory" }
-constants = { path = "../../../../omega_engine/crates_rs/constants" }
+constants = { path = "../constants" }
 num-rational = { version = "0.4", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"

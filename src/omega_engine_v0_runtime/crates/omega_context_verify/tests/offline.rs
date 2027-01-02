@@ -5,7 +5,7 @@ use omega_context_verify::{verify, Bundle, Ed25519RecordKey, Mode, Request};
 use std::path::Path;
 use std::time::Duration;
 
-#[path = "../common/process_fixture.rs"]
+#[path = "../../../../../../omega_engine/crates_rs/tests/common/process_fixture.rs"]
 mod process_fixture;
 
 fn record_key() -> Ed25519RecordKey {

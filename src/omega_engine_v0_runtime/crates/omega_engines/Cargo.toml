@@ -20,7 +20,7 @@ strict_invariants = []
 
 [dependencies]
 omega_functional = { path = "../omega_functional" }
-constants = { path = "../../../../omega_engine/crates_rs/constants" }
+constants = { path = "../constants" }
 linear_algebra = { path = "../omega_linear_algebra" }
 omega_types = { path = "../omega_types", features = ["linalg"] }
 omega_homology = { path = "../omega_homology" }

@@ -8,13 +8,13 @@ authors = ["Anomalon Contributors"]
 license.workspace = true
 
 [dependencies]
-omega_policy = { path = "../../../src/omega_engine_v0_runtime/crates/omega_policy" }
-omega_types = { path = "../../../src/omega_engine_v0_runtime/crates/omega_types" }
-omega_homotopy_type_theory = { path = "../../../src/omega_engine_v0_runtime/crates/omega_homotopy_type_theory" }
-omega_functional = { path = "../../../src/omega_engine_v0_runtime/crates/omega_functional" }
-omega_wdp = { path = "../../../src/omega_engine_v0_runtime/crates/omega_wdp" }
-omega_certifiers = { path = "../../../src/omega_engine_v0_runtime/crates/omega_certifiers" }
-omega_epk = { path = "../../../src/omega_engine_v0_runtime/crates/omega_local_green_global_red_lggr" }
+omega_policy = { path = "../omega_policy" }
+omega_types = { path = "../omega_types" }
+omega_homotopy_type_theory = { path = "../omega_homotopy_type_theory" }
+omega_functional = { path = "../omega_functional" }
+omega_wdp = { path = "../omega_wdp" }
+omega_certifiers = { path = "../omega_certifiers" }
+omega_epk = { path = "../omega_local_green_global_red_lggr" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 num-rational = "0.4"
@@ -31,20 +31,20 @@ proptest = "1.5"
 
 [[test]]
 name = "coda_gtlanf_parity"
-path = "../tests/omega_pipelines/coda_gtlanf_parity.rs"
+path = "tests/coda_gtlanf_parity.rs"
 
 [[test]]
 name = "exact_rewrite_scheduler"
-path = "../tests/omega_pipelines/exact_rewrite_scheduler.rs"
+path = "tests/exact_rewrite_scheduler.rs"
 
 [[test]]
 name = "finite_lambda_adapter"
-path = "../tests/omega_pipelines/finite_lambda_adapter.rs"
+path = "tests/finite_lambda_adapter.rs"
 
 [[test]]
 name = "loop_step_terminalize"
-path = "../tests/omega_pipelines/loop_step_terminalize.rs"
+path = "tests/loop_step_terminalize.rs"
 
 [[test]]
 name = "omega_runtime"
-path = "../tests/omega_pipelines/omega_runtime.rs"
+path = "tests/omega_runtime.rs"
