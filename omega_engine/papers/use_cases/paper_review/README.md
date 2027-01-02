@@ -77,7 +77,7 @@ of findings.
 ## Focused regression check
 
 ```powershell
-python -m pytest -q papers/tests/paper_review/test_republication_gate.py
+python -m pytest -q omega_engine/papers/tests/paper_review/test_republication_gate.py
 ```
 
 The regressions include clean-preflight false passes, changed and missing
@@ -101,7 +101,7 @@ WDP, PO-000 or FinQM. From the repository root, using a fresh output path:
 
 ```bash
 python -m omega_engine_research_papers.use_cases.paper_review.adversarial_cli replay \
-  --manifest papers/use_cases/paper_review/fixtures/adversarial_loop/campaign.json \
+  --manifest omega_engine/papers/use_cases/paper_review/fixtures/adversarial_loop/campaign.json \
   --repo-root . --output /tmp/adversarial-loop-receipt.json \
   --database /tmp/adversarial-loop.sqlite --run-id fixture-round-1
 ```
@@ -170,6 +170,6 @@ Focused controls:
 
 ```bash
 python -m pytest -q \
-  papers/tests/paper_review/test_adversarial_review.py \
-  papers/tests/paper_review/test_adversarial_review_sqlite.py
+  omega_engine/papers/tests/paper_review/test_adversarial_review.py \
+  omega_engine/papers/tests/paper_review/test_adversarial_review_sqlite.py
 ```

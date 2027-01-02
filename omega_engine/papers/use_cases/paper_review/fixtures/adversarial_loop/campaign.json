@@ -14,7 +14,7 @@
         "P.core"
       ],
       "source_paths": [
-        "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
+        "omega_engine/papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
       ],
       "review_scope": "Composition metadata",
       "unreviewed_scope": []
@@ -27,7 +27,7 @@
       ],
       "child_ids": [],
       "source_paths": [
-        "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
+        "omega_engine/papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
       ],
       "review_scope": "Conditional implication",
       "unreviewed_scope": []
@@ -35,7 +35,7 @@
   ],
   "sources": [
     {
-      "path": "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md",
+      "path": "omega_engine/papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md",
       "sha256": "51bee47e48f2b4a72a8e8c19d8f295f85d87caf1de78adb9cd2a3b18a0692bad"
     }
   ],
@@ -50,7 +50,7 @@
       "scope": "Written conditional implication only",
       "evidence_grade": "written_argument",
       "source_paths": [
-        "papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
+        "omega_engine/papers/use_cases/paper_review/fixtures/adversarial_loop/paper.md"
       ],
       "dependency_ids": []
     }
@@ -64,10 +64,10 @@
       "grade": "written_argument",
       "status": "pass",
       "scope": "Independent written argument review",
-      "snapshot_sha256": "a0aedcf0129618d26d61a72336f336ef0e4735f79f2d08ace175020873174bf7",
+      "snapshot_sha256": "76e933ddf1fdc952335621d93a246a3c91d38dc97cc8305c234212164be8b5c5",
       "artifacts": [
         {
-          "path": "papers/use_cases/paper_review/fixtures/adversarial_loop/argument.md",
+          "path": "omega_engine/papers/use_cases/paper_review/fixtures/adversarial_loop/argument.md",
           "sha256": "47015b0d5ecf4f03c7ed9b7aa040199aa8cdb174ff5a8f10afbba98b0b21abab"
         }
       ],
@@ -81,7 +81,7 @@
       "challenge_id": "A1",
       "claim_id": "C1",
       "attacker_id": "critic",
-      "snapshot_sha256": "a0aedcf0129618d26d61a72336f336ef0e4735f79f2d08ace175020873174bf7",
+      "snapshot_sha256": "76e933ddf1fdc952335621d93a246a3c91d38dc97cc8305c234212164be8b5c5",
       "statement": "Is premise P required?",
       "blocking": true,
       "evidence_ids": [
@@ -94,7 +94,7 @@
       "response_id": "R1",
       "challenge_id": "A1",
       "responder_id": "author",
-      "snapshot_sha256": "a0aedcf0129618d26d61a72336f336ef0e4735f79f2d08ace175020873174bf7",
+      "snapshot_sha256": "76e933ddf1fdc952335621d93a246a3c91d38dc97cc8305c234212164be8b5c5",
       "disposition": "rebut",
       "rationale": "P is explicitly retained.",
       "evidence_ids": [
@@ -107,7 +107,7 @@
       "recheck_id": "V1",
       "response_id": "R1",
       "reviewer_id": "reviewer",
-      "snapshot_sha256": "a0aedcf0129618d26d61a72336f336ef0e4735f79f2d08ace175020873174bf7",
+      "snapshot_sha256": "76e933ddf1fdc952335621d93a246a3c91d38dc97cc8305c234212164be8b5c5",
       "verdict": "resolved",
       "rationale": "The conditional scope retains P.",
       "evidence_ids": [
@@ -119,7 +119,7 @@
     {
       "paper_id": "P",
       "reviewer_id": "reviewer",
-      "snapshot_sha256": "a0aedcf0129618d26d61a72336f336ef0e4735f79f2d08ace175020873174bf7",
+      "snapshot_sha256": "76e933ddf1fdc952335621d93a246a3c91d38dc97cc8305c234212164be8b5c5",
       "claim_ids": [],
       "scope": "Composition metadata",
       "evidence_ids": [
@@ -129,7 +129,7 @@
     {
       "paper_id": "P.core",
       "reviewer_id": "reviewer",
-      "snapshot_sha256": "a0aedcf0129618d26d61a72336f336ef0e4735f79f2d08ace175020873174bf7",
+      "snapshot_sha256": "76e933ddf1fdc952335621d93a246a3c91d38dc97cc8305c234212164be8b5c5",
       "claim_ids": [
         "C1"
       ],

@@ -78,10 +78,10 @@ The implemented planning check is `py -3.12 -m omega_engine_product_planning_off
 | 2: adversarial control | Return a proof for a different source span, omit an assumption, or report a numeric diagnostic as a theorem; the return must remain refused/unproved. | Enforce the actual missing predicate at the owning seam. Keep the valid control green and preserve the typed refusal. |
 | 3: replay and recovery | Recompile changed text as a new obligation and rerun the checker; previous proof bytes remain associated with the previous span. | Restore the original implementation after mutation, rerun the same controls, then refactor without changing the oracle, input bytes or claimed scope. |
 
-**Proposed test file:** `papers/tests/test_prior_art_proof_assumptions.py`. It is a future acceptance target, not an existing suite or a recorded pass. Invoke one slice/test at a time before extending this file; keep batches to at most three files/crates and Rust compilation at `-j 1`.
+**Proposed test file:** `omega_engine/papers/tests/test_prior_art_proof_assumptions.py`. It is a future acceptance target, not an existing suite or a recorded pass. Invoke one slice/test at a time before extending this file; keep batches to at most three files/crates and Rust compilation at `-j 1`.
 
 ```powershell
-py -3.12 -m pytest papers/tests/test_prior_art_proof_assumptions.py -q
+py -3.12 -m pytest omega_engine/papers/tests/test_prior_art_proof_assumptions.py -q
 ```
 
 **Decisive mutation target:** the linked existing seam is the integration target; select and record the exact predicate/function at implementation time. The mutation must remove the adversarial check above and make its behavior test fail. Source presence is verified here; execution of that mutation and RED/GREEN recovery is not claimed. A missing semantic layer remains a blocking dependency, not a passing mock substitute.

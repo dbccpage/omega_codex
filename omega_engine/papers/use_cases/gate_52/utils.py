@@ -27,7 +27,7 @@ CACHES: Set[str] = {
 }
 MAX_FILE_BYTES: int = 64 * 1024 * 1024
 MAX_PAYLOAD_BYTES: int = 256 * 1024 * 1024
-SOURCE_REF: str = "papers/domain/models/republication_checklist.yaml"
+SOURCE_REF: str = "omega_engine/papers/domain/models/republication_checklist.yaml"
 
 
 def _digest(data: bytes) -> str:

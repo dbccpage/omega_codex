@@ -184,3 +184,48 @@ After PR #2038 (Side Quest). This branch touches
 and no file in `omega_engine_operations` — but main and the open OE
 branches are moving quickly, so re-pin and re-check the changed-file list
 before merging.
+
+## Corrective pass, 2027-01-02 (AMBER review of PR #2040)
+
+Main was merged into this branch at `defab361a` (includes the #2038 squash
+`3519fd959` and #2041) with **zero conflicts** — the not-mergeable state
+came from #2038's `omega_engine_applications` -> `apps/` move and
+`.agents` deletions, neither of which overlaps this branch's files.
+(Note: the `codex_papers` residual above now lives at
+`apps/omega_codex_apps/codex_papers/`.)
+
+The review's central caution was sustained: several first-pass repairs
+used `papers/` where the consuming code resolves from the repository
+root. Each consumer's root was inspected; corrections and confirmations:
+
+| Consumer | Root evidence | Disposition |
+|---|---|---|
+| `use_cases/paper_review/stages/stages_0_to_3.py` preflight locator | `repo_root` is the `.git` ancestor (true repo root); its fallback branch is `repo_root / "omega_engine_operations"` | **Fixed:** `repo_root / "omega_engine" / "papers" / ...` |
+| `fixtures/adversarial_loop/campaign.json` (5 paths) and `use_cases/paper_review/README.md` commands | README's own contract: "From the repository root", "Each source uses a canonical repository-relative path" | **Fixed:** `omega_engine/papers/...` throughout |
+| ANA-005-OPERADS epic docs (proposed test file + pytest lines) | Documents address the tree repository-relatively (seam links are `../../../../omega_engine/...`) | **Fixed:** `omega_engine/papers/tests/...` |
+| `republication_checklist.py` `DEFAULT_SOURCE`, `gate_52/utils.py` `SOURCE_REF` | Reference strings (catalog source metadata; audit `source` field), never opened as paths | **Set to canonical repository-relative:** `omega_engine/papers/domain/models/republication_checklist.yaml` |
+| `republication_checklist.py` candidate path; `infrastructure/workbench/repository_root.py` probe; `use_cases/workbench/catalog.py` `REFERENCE_SOURCES` | Root is `omega_engine/` by construction: `this_dir.parents[2]`, and `locate_repository_root` returns the ancestor containing `papers/infrastructure/workbench/reference_sources` | `papers/...` form **correct as first written**, unchanged |
+| Tests' `Path(__file__).resolve().parents[3]` (`test_gate_truth.py`, `test_ddc_engine_counterparts.py`, `test_checklist_yaml_catalog.py`) | Resolves to `omega_engine/` both before and after the rename (the folder depth did not change) | Segments **correct**, unchanged |
+
+**Campaign snapshot digest (review P1, sustained and repaired).** The
+digest contract was checked, not assumed: `ReviewBundle.snapshot_sha256`
+hashes the canonical JSON of `{schema_version, root_paper_ids, papers,
+sources, claims}` — path strings are digest inputs. Recomputing with the
+model's own code over the pre-rename fixture reproduces its stored digest
+`a0aedcf0...` exactly; over the first-pass `papers/` edit it does not
+(`ae7e3109...`), so that edit had staled the fixture. After the
+repository-relative correction the digest was recomputed
+(`76e933ddf1fdc952335621d93a246a3c91d38dc97cc8305c234212164be8b5c5`) and
+all six `snapshot_sha256` bindings in the fixture (evidence, challenge,
+response, recheck, coverage records) were updated to it, following the
+fixture's own documented repair procedure. The source content digests
+are unchanged and re-verified (`paper.md` `51bee47e...`, `argument.md`
+`47015b0d...`), and the corrected fixture re-validates through
+`ReviewBundle.from_dict`. No test hardcodes the old digest.
+
+**Gate targets re-verified against the merged tree:** 14 of 17 file
+paths named in `gate_truth.yaml` exist; the 3 absent are the severed
+`omega_engine/lean4` pair (listed above) and
+`omega_engine_university/omega_research/programs/omega_engine_auto_allo_p.md`,
+which appears only as a line-505 citation inside dated gate notes —
+a provenance citation, not a locator, left as written.
