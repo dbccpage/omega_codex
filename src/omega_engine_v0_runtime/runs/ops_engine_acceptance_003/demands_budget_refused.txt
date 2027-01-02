@@ -1,0 +1,8 @@
+# Budget controls — both demands run under --max-ops 0 against
+# store_budget. POLICY (declared): every executable branch, including
+# tamper_check, reserves one global budget unit BEFORE executing;
+# with zero units available both demands are refused before any
+# execution. The tamper check in particular must come back STALLED
+# (refused), NOT TAMPER_REJECTED — the check itself never ran.
+B-1 | identity | stmt=(x+1)**3 == x**3 + 3*x**2 + 3*x + 1
+B-2 | tamper_check | receipt_id=B-0 | field=verification | value=forged-pass

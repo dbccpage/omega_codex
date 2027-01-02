@@ -1,0 +1,6 @@
+# Ineligible-prior control, invocation 2 of 2 — the identical demand
+# repeated against the same store. The prior receipt is REJECTED, so
+# nothing may be reused: the demand must RE-EXECUTE and be rejected
+# again on its own merits (checker Fail + counterexample), with no
+# cache/certificate reuse recorded.
+IN-2 | corpus_identity | name=corpus_diff_cubes | stmt=(x-y)*(x**2 + x*y + y**2) == x**3 + y**3
