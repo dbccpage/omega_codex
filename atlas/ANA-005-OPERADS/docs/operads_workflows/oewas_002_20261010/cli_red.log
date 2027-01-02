@@ -1,0 +1,17 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___________ test_cli_emits_example_bound_to_current_typed_contracts ___________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x00000150F8018440>
+
+    def test_cli_emits_example_bound_to_current_typed_contracts(capsys) -> None:
+        from omega_engine_workflows_agents_skills.contracts.typed_workflow_v1 import (
+            parse_typed_workflow,
+        )
+>       from omega_engine_workflows_agents_skills.infrastructure.typed_workflow_compiler import main
+E       ModuleNotFoundError: No module named 'omega_engine_workflows_agents_skills.infrastructure.typed_workflow_compiler'
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_cli.py:13: ModuleNotFoundError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_cli.py::test_cli_emits_example_bound_to_current_typed_contracts
+1 failed in 0.36s

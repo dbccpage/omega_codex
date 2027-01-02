@@ -1,0 +1,57 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___ test_nested_nonzero_slots_use_i_plus_j_and_the_literal_ordered_boundary ___
+
+    def test_nested_nonzero_slots_use_i_plus_j_and_the_literal_ordered_boundary() -> None:
+        theta = OperadOperation("theta", ("Paper", "Code", "Audit"), "Receipt")
+        phi = OperadOperation("phi", ("Code", "Code"), "Code")
+        psi = OperadOperation("psi", ("Proof", "Ledger"), "Code")
+    
+>       witness = associativity_witness(theta, 1, phi, 1, psi)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_planar_nested_contract.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+theta = OperadOperation(name='theta', source_colours=('Paper', 'Code', 'Audit'), target_colour='Receipt')
+i = 1
+phi = OperadOperation(name='phi', source_colours=('Code', 'Code'), target_colour='Code')
+j = 1
+psi = OperadOperation(name='psi', source_colours=('Proof', 'Ledger'), target_colour='Code')
+
+    def associativity_witness(
+        theta: OperadOperation,
+        i: int,
+        phi: OperadOperation,
+        j: int,
+        psi: OperadOperation,
+    ) -> OperadOperation:
+        """Witness that nesting order does not matter, or refuse.
+    
+        The operad axiom: substituting `psi` into `phi`'s slot `j` and the result
+        into `theta`'s slot `i` must equal substituting `phi` into `theta` first and
+        then `psi` into the slot `phi` now occupies -- which has shifted to
+        ``i + j``, because `phi`'s inputs were spliced in ahead of it.
+    
+        The witness is the composite itself. Returning it rather than a boolean means
+        a caller that wants the proof gets the object, and a caller that wants the
+        verdict can still ask.
+        """
+        inner = substitute(phi, j, psi)
+        left = substitute(theta, i, inner)
+    
+        outer = substitute(theta, i, phi)
+        right = substitute(outer, j, psi)
+    
+        if left.source_colours != right.source_colours:
+>           raise SubstitutionError(
+                "ASSOCIATIVITY_VIOLATED",
+                f"nesting order changed the composite's inputs: "
+                f"{left.source_colours} vs {right.source_colours}",
+            )
+E           omega_engine_workflows_agents_skills.domain.planar_substitution.SubstitutionError: ASSOCIATIVITY_VIOLATED: nesting order changed the composite's inputs: ('Paper', 'Code', 'Proof', 'Ledger', 'Audit') vs ('Paper', 'Proof', 'Ledger', 'Code', 'Audit')
+
+omega_engine_workflows_agents_skills\domain\planar_substitution.py:178: SubstitutionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_planar_nested_contract.py::test_nested_nonzero_slots_use_i_plus_j_and_the_literal_ordered_boundary
+1 failed in 0.15s

@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______ test_public_dictionary_loader_rejects_pair_list_as_agency_mapping ______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-red-5ef29f563dda4496ac3c391dfe0867bf/test_public_dictionary_loader_0')
+
+    def test_public_dictionary_loader_rejects_pair_list_as_agency_mapping(tmp_path):
+        path = write_canon(tmp_path, {"intelligence_community": list(map(list, canon().items()))})
+>       with pytest.raises(ValueError, match="Malformed intelligence community YAML"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:29: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_rejects_pair_list_as_agency_mapping
+1 failed in 1.90s

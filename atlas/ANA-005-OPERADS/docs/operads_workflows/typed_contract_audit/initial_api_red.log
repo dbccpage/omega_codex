@@ -1,0 +1,16 @@
+
+=================================== ERRORS ====================================
+_ ERROR collecting omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py _
+ImportError while importing test module 'C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py:7: in <module>
+    from omega_engine_workflows_agents_skills.application.typed_contract_audit import (
+E   ModuleNotFoundError: No module named 'omega_engine_workflows_agents_skills.application.typed_contract_audit'
+=========================== short test summary info ===========================
+ERROR omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.63s

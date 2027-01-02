@@ -1,0 +1,20 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______________ test_relative_repository_root_cli_write_and_check ______________
+
+estate = WindowsPath('C:/Users/a343o/AppData/Local/Temp/typed-contract-cli-relative_root_red/test_relative_repository_root_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000021EF24E7E10>
+
+    def test_relative_repository_root_cli_write_and_check(estate: Path, monkeypatch) -> None:
+        monkeypatch.chdir(estate)
+        package = compile_typed_contracts(estate)
+        code, stdout, stderr = _main(Path("."), "--write")
+>       assert code == 0, stderr
+E       AssertionError: TYPED_CONTRACT_REFUSED: HOST_PROJECTION_INVALID_REQUEST: absolute Path required
+E         
+E       assert 1 == 0
+
+C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_cli.py:422: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_cli.py::test_relative_repository_root_cli_write_and_check
+1 failed, 50 deselected in 0.48s

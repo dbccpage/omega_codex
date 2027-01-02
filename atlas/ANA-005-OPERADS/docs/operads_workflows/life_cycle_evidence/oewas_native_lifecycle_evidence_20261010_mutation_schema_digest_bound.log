@@ -1,0 +1,24 @@
+   Compiling omega_workflows_agents_skills v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_workflows_agents_skills)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.19s
+     Running tests\estate_lifecycle_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\estate_lifecycle_contract-9c508a559fb992b0.exe)
+
+running 1 test
+test canonical_zero_schema_evidence_is_not_executable ... FAILED
+
+failures:
+
+---- canonical_zero_schema_evidence_is_not_executable stdout ----
+
+thread 'canonical_zero_schema_evidence_is_not_executable' (24120) panicked at omega_workflows_agents_skills\tests\estate_lifecycle_contract.rs:30:5:
+assertion `left == right` failed
+  left: Bool(true)
+ right: Bool(false)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    canonical_zero_schema_evidence_is_not_executable
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p omega_workflows_agents_skills --test estate_lifecycle_contract`

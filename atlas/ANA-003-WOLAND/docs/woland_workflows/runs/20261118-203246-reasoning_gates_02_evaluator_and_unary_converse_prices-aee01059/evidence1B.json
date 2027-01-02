@@ -1,0 +1,35 @@
+{
+    "candidate_sha":  "100407a0f23d4d95df56d3c194629be5af57b511883ccfdcd16882f4947fa184",
+    "claim_sha":  "d189e01fab06442778af1a93d7940f2b565b04ed89f0fa3d7c8e5ada2693106b",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "RG2.eqvSame_iff_closureEval",
+                                       "RG2.consistent_factors_cls",
+                                       "RG2.consistent_cls_of_consistent",
+                                       "RG2.fixes_implies_closureEval_acquires",
+                                       "RG2.acquires_implies_fixes",
+                                       "RG2.fixes_iff_closureEval_acquires",
+                                       "RG2.fixes_iff_exists_sharp_eval",
+                                       "RG2.chain_fixture",
+                                       "RG2.bridge_fixture",
+                                       "RG2.wfCtx_arity_one_slots",
+                                       "RG2.plugCtx_arity_one",
+                                       "RG2.unarySeparatedBool_iff_separable_of_arity_one",
+                                       "RG2.not_unarySeparatedBool_iff_collapsed_of_arity_one",
+                                       "RG2.binary_fixture",
+                                       "RG2.malformed_fixture",
+                                       "RG2.any_missed_pair",
+                                       "RG2.first_scan"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "ac7a4e3c5cf0b867ab9db6304ea5b8e1ce9e7efbe963f57f2a69cc4f0d5c6276",
+    "lean_sha":  "e7227d36648dcfabb7214bba5c7d0b99078d3833c707cb3aa2e299c08bb2a941",
+    "lean_audit_sha":  "30ca3d1617d3f275692686fd5d3570c371388be685e7a2db94eed1612972de7c"
+}

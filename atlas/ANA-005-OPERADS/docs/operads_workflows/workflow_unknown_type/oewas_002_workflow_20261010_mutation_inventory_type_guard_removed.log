@@ -1,0 +1,122 @@
+..FFF..F                                                                 [100%]
+================================== FAILURES ===================================
+______ test_non_string_operation_is_unknown_without_raw_type_error[True] ______
+
+name = True
+
+    @pytest.mark.parametrize("name", [None, False, True, 7, 1.5, [], {}, ["identity"]])
+    def test_non_string_operation_is_unknown_without_raw_type_error(name: object) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        report = validate_workflow(
+            _workflow([{"operation": name, "slot": 0}]), {"identity": identity}
+        )
+    
+        assert [(finding.code, finding.step_index) for finding in report.findings] == [
+            ("UNKNOWN_OPERATION", 0)
+        ]
+        assert report.findings[0].operation == name
+        assert report.composed is None
+        assert report.is_valid is False
+>       assert unknown_operations((report,)) == ()
+E       assert (True,) == ()
+E         
+E         Left contains one more item: True
+E         Use -v to get more diff
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:52: AssertionError
+_______ test_non_string_operation_is_unknown_without_raw_type_error[7] ________
+
+name = 7
+
+    @pytest.mark.parametrize("name", [None, False, True, 7, 1.5, [], {}, ["identity"]])
+    def test_non_string_operation_is_unknown_without_raw_type_error(name: object) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        report = validate_workflow(
+            _workflow([{"operation": name, "slot": 0}]), {"identity": identity}
+        )
+    
+        assert [(finding.code, finding.step_index) for finding in report.findings] == [
+            ("UNKNOWN_OPERATION", 0)
+        ]
+        assert report.findings[0].operation == name
+        assert report.composed is None
+        assert report.is_valid is False
+>       assert unknown_operations((report,)) == ()
+E       assert (7,) == ()
+E         
+E         Left contains one more item: 7
+E         Use -v to get more diff
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:52: AssertionError
+______ test_non_string_operation_is_unknown_without_raw_type_error[1.5] _______
+
+name = 1.5
+
+    @pytest.mark.parametrize("name", [None, False, True, 7, 1.5, [], {}, ["identity"]])
+    def test_non_string_operation_is_unknown_without_raw_type_error(name: object) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        report = validate_workflow(
+            _workflow([{"operation": name, "slot": 0}]), {"identity": identity}
+        )
+    
+        assert [(finding.code, finding.step_index) for finding in report.findings] == [
+            ("UNKNOWN_OPERATION", 0)
+        ]
+        assert report.findings[0].operation == name
+        assert report.composed is None
+        assert report.is_valid is False
+>       assert unknown_operations((report,)) == ()
+E       assert (1.5,) == ()
+E         
+E         Left contains one more item: 1.5
+E         Use -v to get more diff
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:52: AssertionError
+_____ test_non_string_operation_is_unknown_without_raw_type_error[name7] ______
+
+name = ['identity']
+
+    @pytest.mark.parametrize("name", [None, False, True, 7, 1.5, [], {}, ["identity"]])
+    def test_non_string_operation_is_unknown_without_raw_type_error(name: object) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        report = validate_workflow(
+            _workflow([{"operation": name, "slot": 0}]), {"identity": identity}
+        )
+    
+        assert [(finding.code, finding.step_index) for finding in report.findings] == [
+            ("UNKNOWN_OPERATION", 0)
+        ]
+        assert report.findings[0].operation == name
+        assert report.composed is None
+        assert report.is_valid is False
+>       assert unknown_operations((report,)) == ()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reports = (WorkflowReport(workflow_id='wf', declared=OperadOperation(name='wf', source_colours=('State',), target_colour='State'...ode='UNKNOWN_OPERATION', detail="['identity'] is not a skill in the garden", step_index=0, operation=['identity']),)),)
+
+    def unknown_operations(reports: tuple[WorkflowReport, ...]) -> tuple[str, ...]:
+        """Every operation named by a workflow that is not a skill."""
+        return tuple(
+            sorted(
+                {
+>                   finding.operation
+                    for report in reports
+                    for finding in report.findings
+                    if finding.code == "UNKNOWN_OPERATION"
+                    and True
+                    and finding.operation
+                }
+            )
+        )
+E       TypeError: unhashable type: 'list'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:265: TypeError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_string_operation_is_unknown_without_raw_type_error[True]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_string_operation_is_unknown_without_raw_type_error[7]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_string_operation_is_unknown_without_raw_type_error[1.5]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_string_operation_is_unknown_without_raw_type_error[name7]
+4 failed, 4 passed in 0.19s

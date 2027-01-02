@@ -1,0 +1,19 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___________ test_injected_path_must_still_be_contained_regular_file ___________
+
+portable_source = (WindowsPath('C:/Users/a343o/AppData/Local/Temp/historical_mutation_output_escape-cdc0c924ca894030abd51a1def553a4a/tes...cape-cdc0c924ca894030abd51a1def553a4a/test_injected_path_must_still_0/new-checkout/_ic/odni/migrations/oewas007'), ...)
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/historical_mutation_output_escape-cdc0c924ca894030abd51a1def553a4a/test_injected_path_must_still_0')
+
+    def test_injected_path_must_still_be_contained_regular_file(portable_source, tmp_path):
+        root, origin, *_ = portable_source
+        outside = tmp_path / "outside.pdf"
+        outside.write_bytes(b"outside bytes")
+>       with pytest.raises(ValueError, match="escapes repository or is not a file"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_product_planning_office\tests\test_prior_art_historical_sources.py:172: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_prior_art_historical_sources.py::test_injected_path_must_still_be_contained_regular_file
+1 failed in 0.29s

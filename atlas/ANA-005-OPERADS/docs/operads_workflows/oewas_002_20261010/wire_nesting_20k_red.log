@@ -1,0 +1,50 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______ test_deeply_nested_bounded_json_has_a_normal_validation_refusal _______
+
+    def test_deeply_nested_bounded_json_has_a_normal_validation_refusal() -> None:
+        from omega_engine_workflows_agents_skills.contracts.typed_workflow_v1 import (
+            parse_typed_workflow,
+        )
+    
+        raw = b"[" * 20000 + b"0" + b"]" * 20000
+        with pytest.raises(ValueError):
+>           parse_typed_workflow(raw)
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_wire.py:132: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_workflows_agents_skills\contracts\typed_workflow_v1.py:85: in parse_typed_workflow
+    value = loads_strict_json(raw.decode("utf-8"))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+omega_engine_workflows_agents_skills\domain\anti_skills\json_wire.py:29: in loads_strict_json
+    return json.loads(
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\json\__init__.py:365: in loads
+    return cls(**kw).decode(s)
+           ^^^^^^^^^^^^^^^^^^^
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\json\decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <json.decoder.JSONDecoder object at 0x00000236A4AE1450>
+s = '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[...]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]'
+idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           RecursionError: maximum recursion depth exceeded while decoding a JSON array from a unicode string
+
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\json\decoder.py:361: RecursionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_wire.py::test_deeply_nested_bounded_json_has_a_normal_validation_refusal
+1 failed in 0.55s

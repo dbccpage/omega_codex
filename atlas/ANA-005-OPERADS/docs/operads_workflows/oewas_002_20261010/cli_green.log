@@ -1,0 +1,33 @@
+..F                                                                      [100%]
+================================== FAILURES ===================================
+_________ test_cli_malformed_workflow_refuses_before_native_dispatch __________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas002-cli-green/test_cli_malformed_workflow_re0')
+capsys = <_pytest.capture.CaptureFixture object at 0x000002765194AFD0>
+
+    def test_cli_malformed_workflow_refuses_before_native_dispatch(tmp_path, capsys) -> None:
+        from omega_engine_workflows_agents_skills.infrastructure.typed_workflow_compiler import main
+    
+        workflow = tmp_path / "bad.json"
+        workflow.write_bytes(b'{"nodes":[],"nodes":[]}')
+>       assert main(["--repo-root", ".", "--workflow", str(workflow)]) == 1
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_cli.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_workflows_agents_skills\infrastructure\typed_workflow_compiler.py:87: in main
+    raw = canonical_bytes(_compile_receipt(root, args.workflow))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-typed-contracts/the_symbol_game')
+workflow_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas002-cli-green/test_cli_malformed_workflow_re0/bad.json')
+
+    def _compile_receipt(root: Path, workflow_path: Path) -> dict:
+>       from ..application.typed_workflow_compiler import compile_typed_workflow
+E       ModuleNotFoundError: No module named 'omega_engine_workflows_agents_skills.application.typed_workflow_compiler'
+
+omega_engine_workflows_agents_skills\infrastructure\typed_workflow_compiler.py:49: ModuleNotFoundError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_cli.py::test_cli_malformed_workflow_refuses_before_native_dispatch
+1 failed, 2 passed in 1.46s

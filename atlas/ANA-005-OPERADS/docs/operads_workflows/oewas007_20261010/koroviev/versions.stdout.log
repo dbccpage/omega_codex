@@ -1,0 +1,4 @@
+3.13.11 (main, Dec 17 2025, 21:09:15) [MSC v.1944 64 bit (AMD64)]
+pytest 9.1.1
+PyYAML 6.0.3
+pydantic 2.13.5

@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___________ test_wire_roundtrip_retains_pins_and_ordered_open_ports ___________
+
+    def test_wire_roundtrip_retains_pins_and_ordered_open_ports() -> None:
+>       from omega_engine_workflows_agents_skills.contracts.typed_workflow_v1 import (
+            TypedWorkflowWireV1,
+            canonical_workflow_bytes,
+            parse_typed_workflow,
+        )
+E       ModuleNotFoundError: No module named 'omega_engine_workflows_agents_skills.contracts.typed_workflow_v1'
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_wire.py:37: ModuleNotFoundError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_wire.py::test_wire_roundtrip_retains_pins_and_ordered_open_ports
+1 failed in 0.13s

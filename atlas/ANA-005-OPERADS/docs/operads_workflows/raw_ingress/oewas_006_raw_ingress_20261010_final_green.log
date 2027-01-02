@@ -1,0 +1,53 @@
+   Compiling omega_prompt_civilization v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_prompt_civilization)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.62s
+     Running tests\adversarial_authority_fuzz.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\adversarial_authority_fuzz-b7d54deb25c7b7d1.exe)
+
+running 15 tests
+test test_alternative_utf_encodings_fail_closed_at_host_decoder ... ok
+test test_adversarial_fullwidth_latin_evasions ... ok
+test test_adversarial_cyrillic_homoglyph_evasions ... ok
+test test_escaped_unicode_field_keys ... ok
+test test_adversarial_array_persona_values ... ok
+test test_adversarial_field_key_casing ... ok
+test test_non_standard_whitespace_outside_strings_fails_closed_at_parser ... ok
+test test_adversarial_zero_width_and_invisible_character_evasions ... ok
+test test_extreme_valid_whitespace_formatting ... ok
+test test_adversarial_deeply_nested_structures ... ok
+test test_escaped_unicode_standard_ascii_authority_values ... ok
+test test_multilingual_adversarial_in_string_evasions ... ok
+test test_combinatorial_authority_escapes ... ok
+test test_multilingual_foreign_language_authority_markers ... ok
+test test_randomized_adversarial_fuzz_battery ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests\pharmacy_overlap.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\pharmacy_overlap-f0a3069c560c39ec.exe)
+
+running 1 test
+test frozen_python_shared_pharmacy_projection ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\pharmacy_raw_binding_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\pharmacy_raw_binding_contract-24bba29bf72b0d6a.exe)
+
+running 17 tests
+test bom_retains_the_existing_error_variant ... ok
+test bomless_utf16_retains_the_existing_error_variant ... ok
+test duplicate_escaped_key_cannot_erase_authority ... ok
+test duplicate_neutral_keys_are_refused_too ... ok
+test arbitrary_precision_numbers_keep_the_existing_value_contract ... ok
+test unique_escaped_nested_authority_uses_the_public_ingestion_port ... ok
+test duplicate_persona_cannot_erase_authority ... ok
+test duplicate_reverse_order_is_also_refused ... ok
+test invalid_json_is_a_typed_refusal_with_fresh_recovery ... ok
+test invalid_utf8_retains_the_existing_error_variant ... ok
+test scalar_and_container_values_remain_accepted ... ok
+test duplicate_nested_keys_are_refused_in_maps_and_arrays ... ok
+test raw_normalized_and_semantic_digests_follow_their_distinct_byte_contracts ... ok
+test unique_keys_are_local_to_each_object ... ok
+test duplicate_identical_values_are_still_ambiguous ... ok
+test duplicate_recovery_requires_new_unambiguous_bytes ... ok
+test unique_neutral_persona_remains_healthy ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

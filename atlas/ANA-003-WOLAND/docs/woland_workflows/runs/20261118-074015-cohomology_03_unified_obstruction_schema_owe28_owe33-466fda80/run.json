@@ -1,0 +1,387 @@
+{
+    "run_id":  "20261118-074015-cohomology_03_unified_obstruction_schema_owe28_owe33-466fda80",
+    "schema":  "omega.swarm3.run.v2",
+    "claim_v1_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+    "system_sha":  "52e3944fc5cdd66dd72bad178243ecb17e506b197fa7b294be656922b4a7e978",
+    "contract_sha":  "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+    "family":  "cohomology",
+    "family_sha":  "5cb7c546eaf1e3b7a8ec0fbf3c4ed8bcfd75769280b2871e8b08c69a66832b02",
+    "harness_sha":  "eca5a97b16abbfd066eaf94f8f63d80688f19e681c12a54deb94b36ced111429",
+    "expected_lean_version":  "4.33.0",
+    "models":  {
+                   "effort":  "high",
+                   "sol":  "gpt-6.2-sol",
+                   "falsifier_effort":  "medium",
+                   "astra":  "gpt-6.2-astra"
+               },
+    "execute_candidates":  false,
+    "isolation":  "NOT_PROVIDED_BY_THIS_HARNESS",
+    "started_utc":  "2026-11-18T12:40:15.4591837Z",
+    "max_launches":  8,
+    "requested_rounds":  1,
+    "minutes":  120,
+    "deadline_utc":  "2026-11-18T14:40:15.4591837Z",
+    "process_seconds":  120,
+    "max_output_tokens":  32000,
+    "launches":  6,
+    "tokens_in":  55804,
+    "tokens_cached":  0,
+    "tokens_out":  45907,
+    "calls":  [
+                  {
+                      "tag":  "P1-SOL",
+                      "request_sha":  "dc3c49c776a3f462706c2ba214a2e88c78b9bb307b2abd210cc6dfe3f5102e85",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "99410b9215c6e9254ca85e96b49065e5576a203e0f52b8f1bbb40b305b18464a",
+                      "response_status":  "completed",
+                      "tokens_in":  4065,
+                      "tokens_out":  17053,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "P2-ASTRA",
+                      "request_sha":  "e72cf547ad128d52f26ee3ed739ffded8220975507306dbabb21ce588fe26c70",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "815bb30b24f29bb763355d2438f3eed62790f6ac65e4936aafd4b880adcced39",
+                      "response_status":  "completed",
+                      "tokens_in":  4066,
+                      "tokens_out":  11701,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "F1A-SOL",
+                      "request_sha":  "198ce36d7147e11c7776673584c7c96a3758782fcc61f8c8166530317a7c2b92",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "18b55930be0778c2ee064b862b2fcfddda06fa62dbd0dd84d45bf3d710162107",
+                      "response_status":  "completed",
+                      "tokens_in":  10930,
+                      "tokens_out":  1269,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "F1B-SOL",
+                      "request_sha":  "700e27d5227f808cf31e2ccdf53d074b8c69be1f74397d5097dbf00ede3941db",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "e43089835764af92867ab877b7e4da84ff521b8e866631646f5efb367091e3d6",
+                      "response_status":  "completed",
+                      "tokens_in":  8600,
+                      "tokens_out":  912,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "X1-ASTRA",
+                      "request_sha":  "abd0bf46e52718044d570a79c9777424f131b02501e1c77e3503770e1d986e60",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "0e68369e7ec13046ee405d5c849cfaf9ab0161b98afb4bb9fe40233d664272af",
+                      "response_status":  "completed",
+                      "tokens_in":  16941,
+                      "tokens_out":  13840,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "FfinalX1-SOL",
+                      "request_sha":  "f4136ce3786ed0b022dab1f7be8a22e68056a2acf8dafd50acf436ab60952a2a",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "c0c94c9eea9d1fddb0782a86a3256c3d690cc27accb0d4073d53d547aa2d39da",
+                      "response_status":  "completed",
+                      "tokens_in":  11202,
+                      "tokens_out":  1132,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  }
+              ],
+    "rounds":  [
+                   {
+                       "round":  "1",
+                       "candidates":  [
+                                          {
+                                              "name":  "A",
+                                              "candidate_sha":  "616ccca50e33597156770600c1fac97d95a7cf88a4aa794e2638d832671c8438",
+                                              "evidence":  {
+                                                               "candidate_sha":  "616ccca50e33597156770600c1fac97d95a7cf88a4aa794e2638d832671c8438",
+                                                               "claim_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "DER14502Finite.chain3_wlem",
+                                                                                                  "DER14502Finite.chain4_wlem",
+                                                                                                  "DER14502Finite.diamond4_wlem",
+                                                                                                  "DER14502Finite.fork5_wlem_fails",
+                                                                                                  "DER14502Sign.pairOf_first",
+                                                                                                  "DER14502Sign.natural_walk",
+                                                                                                  "DER14502Sign.loop_transport",
+                                                                                                  "DER14502Sign.signPropFamily_localLoopPairs",
+                                                                                                  "DER14502Sign.unrestrictedGluing_on_signFamilies_iff_wlem",
+                                                                                                  "DER14502Sign.sign_loop_obstruction_absurd",
+                                                                                                  "DER14502Sign.sign_loop_completeness_implies_wlem"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "b061f56fcac3824ab9e9541f0b30ef4cad55c122cc11f3b30e3998eab688acc9",
+                                                               "lean_sha":  "5808f6be18946eba0b9a8a8b89ed582c6ef83fc268ccab1c32170221f11ab476",
+                                                               "lean_audit_sha":  "15ad85f58a81e366160906832ac0e04dd3bc684b87b87740128d84dcb1778e87"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "The frozen finite census requires a WLEM failure in the three-element Heyting chain or a four-element Heyting truth lattice. Every eligible lattice validates WLEM. The sign-family equivalence is proved separately in Bool pair coordinates.",
+                                                             "counterexample":  "The entire prescribed rival class is ruled out: the three-element chain, four-element chain, and four-element Boolean diamond all give WLEM value 1 at every input. A five-element fork gives WLEM value {l,t} below the top {r,l,t}, but is outside the frozen census.",
+                                                             "lean_theorems":  [
+                                                                                   "DER14502Finite.chain3_wlem",
+                                                                                   "DER14502Finite.chain4_wlem",
+                                                                                   "DER14502Finite.diamond4_wlem",
+                                                                                   "DER14502Finite.fork5_wlem_fails",
+                                                                                   "DER14502Sign.pairOf_first",
+                                                                                   "DER14502Sign.natural_walk",
+                                                                                   "DER14502Sign.loop_transport",
+                                                                                   "DER14502Sign.signPropFamily_localLoopPairs",
+                                                                                   "DER14502Sign.unrestrictedGluing_on_signFamilies_iff_wlem",
+                                                                                   "DER14502Sign.sign_loop_obstruction_absurd",
+                                                                                   "DER14502Sign.sign_loop_completeness_implies_wlem"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "Heyting pseudocomplement with the specified finite cardinalities",
+                                                                           "Identity and negation on the two ordered apart Bool pairs",
+                                                                           "Sound closure transport, with comparison of witness inhabitation rather than walk presentations",
+                                                                           "Routed transport with supplied component routes and loop-fixed root pairs"
+                                                                       ],
+                                                             "blockers":  [
+                                                                              "The frozen small-lattice countermodel requirement is false.",
+                                                                              "Rust and Lean replay were not executed in this run.",
+                                                                              "Repository declaration matching and OWE-33 retirement were not audited."
+                                                                          ],
+                                                             "statement500":  "Every three- or four-element Heyting algebra validates WLEM, so the required finite countermodels do not exist. The five-element fork refutes WLEM and exhibits the sign gluing failure. Constructively, unrouted gluing on the two-object sign families is equivalent to WLEM; transport along supplied component routes uses no WLEM."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "616ccca50e33597156770600c1fac97d95a7cf88a4aa794e2638d832671c8438",
+                                              "falsifier_sha":  "45c575d694a6138955d22727e331e84e5d6d01b632d1f723b1ea156b4b09fbe5",
+                                              "falsifier_file":  "r1-FA.md",
+                                              "findings":  "1. **FATAL — The frozen finite census requires a countermodel that cannot exist.** Every three-element Heyting algebra is a chain; every four-element Heyting algebra is a chain or the Boolean diamond. On a chain, \\(\\neg p=1\\) for \\(p=0\\), and \\(\\neg p=0\\) otherwise. The diamond validates WLEM by Boolean complementation. Thus none of the prescribed lattices can falsify WLEM. The candidate’s five-element fork is outside `claim_v1`. This finding concerns the finite-census requirement, not the sign-family equivalence or the closure theorem.\n\n2. **FATAL — If Part 1 requires completeness for arbitrary `D` with the single-loop witness type, that witness is too weak.** Consider a one-object permutation system with an equality observable on six points in three two-point blocks. One loop generator swaps within blocks 1 and 3; another swaps within blocks 2 and 3. Every composite is the identity or swaps within exactly two blocks, so every loop fixes an ordered apart pair in an untouched block. But no point is fixed by both generators, hence there is no natural section of ordered apart pairs. This is a mathematical counterexample to that unrestricted reading, not a checked host instantiation. The candidate’s conditional implication to WLEM does not capture this stronger issue. A routed generator-mismatch witness is a different option in the frozen text; the example does not refute that option.\n\n3. **FATAL — PROOF_GAP: the selected Lean declarations do not establish Parts 1 or 2.** The file contains neither the unified schema nor its three host instances and named examples. It also contains no `owe33_closure_obstruction_iff`: the prose sketches transport and quotient elimination but does not prove them against the host definitions. In particular, transporting *inhabitation* of obstruction types does not establish an equivalence of the witness types themselves. If inhabitation is the intended comparison, it still needs a checked theorem. No `DISCHARGED_BY` confirmation is supported.\n\n4. **FIXABLE — PROOF_GAP: the sign theorem is stated over a surrogate, and its price has a limited scope.** The Lean block defines its own `HSec`, `HIsNatural`, `Walk`, and `LocalLoopPairs`; it does not define the required public `SignPropFamily : Prop → HFamily` or connect the coordinate definitions to the host ones. It also does not formalize gluing from supplied `ComponentRoutes D`. The candidate correctly limits its mathematical price to sign families: even a checked equivalence there would not establish WLEM sufficiency for arbitrary `HFamily` gluing.\n\n5. **FIXABLE — The Rust tests are relevant bounded diagnostics, not a replay of all frozen comparisons.** The report tests use synthetic Boolean readouts, and their `local()` checks table shape before returning `true`; it does not test the specified local-section predicate. The parity masks and right-hand sides are not tied to the named host instances. `glue_routes()` finds roots and reachability internally, rather than taking explicit route data, and the truth-table test checks ordinary finite graphs world by world, not coherent route data across worlds. These tests cannot certify the routed theorem, closure invariance, or arbitrary-input completeness. The candidate acknowledges some of these limits in prose, but `narrowing: null` does not record the surrogate scope of the replay artifacts.\n\n6. **FIXABLE — Replay and axiom status remain unverified.** The local record reports zero Rust tests run, no Lean execution, unverified claim correspondence, and `selected_axioms_ok=False`. It supplies neither a passing axiom audit nor evidence that a forbidden axiom was found. The proposed `REFUTED` verdict is supported by the direct small-lattice argument only as a negative on the frozen conjunction; it does not turn the missing Lean proofs into counterexamples.\n\nThese findings are advisory; they do not establish or retire either host obligation."
+                                          },
+                                          {
+                                              "name":  "B",
+                                              "candidate_sha":  "5ba01b067c1549a40fc7442b0c410d0b3fb245a6606967fa293ec20abd8b3f61",
+                                              "evidence":  {
+                                                               "candidate_sha":  "5ba01b067c1549a40fc7442b0c410d0b3fb245a6606967fa293ec20abd8b3f61",
+                                                               "claim_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "DER14502Census.TruthTerms",
+                                                                                                  "DER14502Census.small_wlem"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "85ba5c47a8dae7f50063a64d429f5a72031f3b233eb97e2f84ea348d03ec145a",
+                                                               "lean_sha":  "bc93e1bc9cf45ded73be3aaed11eab7237d223c9b60d06a1c93c5a0acca60136",
+                                                               "lean_audit_sha":  "ad8a44ccbfefa751a452171453eec7f9ad7378fb266a32657daf193af4a12428"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "Frozen CH3 including its required finite Heyting countermodel census; the negative concerns that necessary clause, not either Lean gluing or closure equivalence in isolation.",
+                                                             "counterexample":  "On the required 3-chain the WLEM column is (1,1,1). Every four-element alternative is either a chain or the Boolean diamond and also has constant-top WLEM. This rules out the entire stated countermodel class.",
+                                                             "lean_theorems":  [
+                                                                                   "DER14502Census.TruthTerms",
+                                                                                   "DER14502Census.small_wlem"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "The size bound counts truth values, not worlds.",
+                                                                           "Negation is Heyting pseudocomplement, disjunction is join, and failure means value different from top.",
+                                                                           "The five-value fork-upset test is a sharpness control only."
+                                                                       ],
+                                                             "blockers":  [
+                                                                              "The frozen census requires an impossible WLEM failure, so the requested retirements cannot be confirmed by claim_v1."
+                                                                          ],
+                                                             "statement500":  "Every Heyting truth lattice with at most four elements validates WLEM. Failure at p requires five distinct values: 0, ¬p, ¬¬p, their join, and 1. The upsets of a root with two tips attain five. Thus the required three- or four-value countermodel does not exist, regardless of the closure and gluing equivalences."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "5ba01b067c1549a40fc7442b0c410d0b3fb245a6606967fa293ec20abd8b3f61",
+                                              "falsifier_sha":  "9d800128b23e8c9904933d54cc956e446c7c3701d3b43ee4d1ead46481c6f0b4",
+                                              "falsifier_file":  "r1-FB.md",
+                                              "findings":  "1. **FATAL — The frozen census requires an impossible witness.** On the literal reading that three and four count *truth values*, the candidate’s mathematical argument rules out the entire allowed class: if \\(a=\\neg p\\), \\(b=\\neg\\neg p\\), and \\(a\\vee b\\ne 1\\), then \\(0,a,b,a\\vee b,1\\) are distinct. This is a proof of nonexistence, not a failed search. The three-world fork has five truth values and is outside the frozen class; counting worlds instead would change the claim. This finding concerns the census and hence the conjunction, not either Lean equivalence in isolation.\n\n2. **FIXABLE — PROOF_GAP in machine verification.** The supplied `small_wlem` term states an abstract lattice theorem under an explicit carrier-cover hypothesis. It does not itself instantiate that hypothesis for the frozen census class or name a theorem denying the requested countermodel. The prose supplies the mathematical connection, but no Lean execution or axiom audit is confirmed, and Rust ran zero tests. The JSON declaration list does not verify any of those items.\n\n3. **FIXABLE — The finite tests cover surrogates, not the named instances or the full gluing comparison.** The report test uses one binary report rather than the named `r12` examples; the parity test uses an empty system, one-row systems, and a triangle rather than Mermin–Peres, GHZ, and Specker. The routed test checks at most two parallel Bool links and makes local fineness true by construction; it does not independently check `LocalLoopPairs` or compare closure constructions. The separate truth-table test compares the sign-orientation formula with WLEM but does not interpret routed gluing in the same model. These are useful bounded controls if replayed, not evidence for the omitted statements. The candidate generally labels their limited scope accurately.\n\n4. **FIXABLE — PROOF_GAP in the positive clauses; check the hidden terms of gauge completeness.** The candidate supplies neither the three schema instantiations nor the closure and sign-family theorems, and correctly withholds both retirements. In particular, if `gaugeHolonomyInstance D` is intended to be *complete* for arbitrary unrouted `D` using fixed-point-free loop witnesses, then `LocalLoopPairs D` rules out such a witness, and completeness would yield a global section. On the sign families, the claimed reverse implication would then yield WLEM. A positive proof would need to account for that dependency and state any route restriction explicitly. This is a proof obligation, not a counterexample to the closure equivalence or the sign-family result."
+                                          }
+                                      ]
+                   },
+                   {
+                       "round":  "final",
+                       "candidates":  [
+                                          {
+                                              "name":  "X1",
+                                              "candidate_sha":  "576e2922a3bf6f57f91e7aac997d68086501b98edc24942d2f2fac10c52c721f",
+                                              "evidence":  {
+                                                               "candidate_sha":  "576e2922a3bf6f57f91e7aac997d68086501b98edc24942d2f2fac10c52c721f",
+                                                               "claim_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "DER14502.LocalGlobalSystem",
+                                                                                                  "DER14502.LocalFine",
+                                                                                                  "DER14502.GlobalExists",
+                                                                                                  "DER14502.CompleteLocalGlobalSystem",
+                                                                                                  "DER14502.no_global_of_obstruction",
+                                                                                                  "DER14502.global_iff_obstruction_empty",
+                                                                                                  "DER14502.TruthTerms",
+                                                                                                  "DER14502.collision4",
+                                                                                                  "DER14502.small_wlem",
+                                                                                                  "DER14502.no_frozen_countermodel"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "7ea17d602c2238fbd40a6e0a09b4f3da30536b47ebc5c6282747c253f3cc3f06",
+                                                               "lean_sha":  "f5ecc0f0e26e88d5a2fc3ab2d177143d2f2b2e27da836beeb2944dd168ec9ae3",
+                                                               "lean_audit_sha":  "ed48acdc9a5873ee209f256e3d5b75d324a4536823f503a09a139980aa49df47"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "Frozen CH3 as a conjunction, including the required WLEM failure on the three-element Heyting chain or a four-element Heyting truth lattice. The finite negative is independent of the host closure and sign-family equivalences.",
+                                                             "counterexample":  "Nonexistence certificate for the required existential: the three-chain, four-chain and four-element Boolean diamond all have constant-top WLEM. More generally a non-top WLEM value requires five distinct elements. The three-world fork has five truth values and is not used as an in-class witness.",
+                                                             "lean_theorems":  [
+                                                                                   "DER14502.LocalGlobalSystem",
+                                                                                   "DER14502.LocalFine",
+                                                                                   "DER14502.GlobalExists",
+                                                                                   "DER14502.CompleteLocalGlobalSystem",
+                                                                                   "DER14502.no_global_of_obstruction",
+                                                                                   "DER14502.global_iff_obstruction_empty",
+                                                                                   "DER14502.TruthTerms",
+                                                                                   "DER14502.collision4",
+                                                                                   "DER14502.small_wlem",
+                                                                                   "DER14502.no_frozen_countermodel"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "Count truth values, not Kripke worlds; failure means a value different from top.",
+                                                                           "Use Heyting pseudocomplement and lattice join.",
+                                                                           "Distinguish a single fixed-point-free loop from failure of simultaneous fixedness.",
+                                                                           "Distinguish supplied persistent routes and root values from unrouted sign-family gluing."
+                                                                       ],
+                                                             "blockers":  [
+                                                                              "The prescribed finite countermodel cannot exist.",
+                                                                              "Arbitrary gauge completeness with the single-loop witness also fails in the six-point permutation model; this does not address the alternative routed witness.",
+                                                                              "No execution or selected-declaration axiom audit for the revised files.",
+                                                                              "Host instance matching, the host closure and sign-family proofs, and both retirement records are unconfirmed."
+                                                                          ],
+                                                             "statement500":  "If WLEM fails at p, then 0, ¬p, ¬¬p, their join, and 1 are five distinct truth values. Thus neither the three-chain nor any four-element Heyting lattice supplies the required countermodel. A three-world fork attains the bound with five upsets. This refutes the frozen conjunction without refuting either host equivalence in isolation."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "576e2922a3bf6f57f91e7aac997d68086501b98edc24942d2f2fac10c52c721f",
+                                              "falsifier_sha":  "8105d2e6bb9954d9bb1c4a188396053f152dbe20ea05baed728d86e60fb37114",
+                                              "falsifier_file":  "rfinal-FX1.md",
+                                              "findings":  "1. **FATAL — The frozen finite census requires an impossible countermodel.** The required witness is a Heyting algebra \\(H\\) with three or four truth values and an element \\(p\\) such that \\(\\neg p\\vee\\neg\\neg p\\ne 1\\). If that join is not top, \\(\\neg p\\) and \\(\\neg\\neg p\\) are nonzero and have meet zero, so they are incomparable. They, their join, bottom, and top are therefore five distinct values. The candidate’s paper argument applies to the exact frozen class; it is not an extrapolation from the Rust tables. The three-world fork has five truth values and is outside that class. This finding concerns the census conjunct, not either host equivalence.\n\n2. **FATAL — A single fixed-point-free loop cannot give completeness for arbitrary gauge families.** In the candidate’s six-point permutation model, every loop transport fixes an entire two-point block, but no point is fixed by both generating transports. Thus the single-loop obstruction type is empty while there is no natural section. This defeats that witness choice if used for arbitrary `gaugeHolonomyInstance D`. It does not defeat the frozen routed generator-mismatch alternative, and the supplied evidence does not verify the example against the host definitions.\n\n3. **FIXABLE — PROOF_GAP: the selected Lean declarations do not establish the host claims.** `global_iff_obstruction_empty` assumes the completeness field; it does not supply completeness or the named examples for any of the three domains. The closure and sign-family arguments are prose, not proofs against `freeClosure`, `relatedClosure`, `LocalLoopPairs`, or `HIsNatural`. In particular, transferring *inhabitation* of loop witnesses would not by itself give an equivalence of witness-data types. The routed argument also needs to account for how loop-fixed root values are obtained: supplied routes and supplied root values are different terms. Neither retirement is verified. The candidate labels these omissions, so they are not an unlabelled narrowing or counterexamples to the host theorems.\n\n4. **FIXABLE — The Rust checks have narrower correspondence than the host claims.** The report harness checks single-record satisfiability and binary readouts; its `fine` check is automatic for well-formed keys because the decoder can be chosen afresh for each record. The parity and transport tests use bounded masks, not verified identifications with the named host instances. In `truth`, section bits and route plans are checked for persistence, but `d.iter().all(Signs::loop_pairs)` checks loop pairs world by world. The restricted sign model can justify persistent loop fixedness separately, since opposite signs cannot coexist and either orientation works, but the assertion itself does not check that persistence. None of these tests checks closure invariance or supports an all-family gluing conclusion.\n\n5. **FIXABLE — No replay or axiom audit is verified.** The supplied evidence records no executed Rust tests, no Lean run, and no successful selected-declaration axiom audit. The JSON theorem list and proposed verdict are candidate metadata, not checker results. That leaves machine verification open; it does not turn the finite-size argument into a failed search."
+                                          }
+                                      ]
+                   }
+               ],
+    "pending":  [
+
+                ],
+    "final":  {
+                  "name":  "X1",
+                  "candidate_sha":  "576e2922a3bf6f57f91e7aac997d68086501b98edc24942d2f2fac10c52c721f",
+                  "evidence":  {
+                                   "candidate_sha":  "576e2922a3bf6f57f91e7aac997d68086501b98edc24942d2f2fac10c52c721f",
+                                   "claim_sha":  "9d6f526ea8a6e6cf8a22b0d725145d3ebb65978d69577d77c8db61f63631661e",
+                                   "claim_correspondence":  "UNVERIFIED",
+                                   "rust":  "not_run_execution_disabled",
+                                   "rust_tests":  0,
+                                   "lean":  "not_run_execution_disabled",
+                                   "lean_axioms_ok":  false,
+                                   "selected_lean_declarations":  [
+                                                                      "DER14502.LocalGlobalSystem",
+                                                                      "DER14502.LocalFine",
+                                                                      "DER14502.GlobalExists",
+                                                                      "DER14502.CompleteLocalGlobalSystem",
+                                                                      "DER14502.no_global_of_obstruction",
+                                                                      "DER14502.global_iff_obstruction_empty",
+                                                                      "DER14502.TruthTerms",
+                                                                      "DER14502.collision4",
+                                                                      "DER14502.small_wlem",
+                                                                      "DER14502.no_frozen_countermodel"
+                                                                  ],
+                                   "processes":  [
+
+                                                 ],
+                                   "log":  "",
+                                   "rust_sha":  "7ea17d602c2238fbd40a6e0a09b4f3da30536b47ebc5c6282747c253f3cc3f06",
+                                   "lean_sha":  "f5ecc0f0e26e88d5a2fc3ab2d177143d2f2b2e27da836beeb2944dd168ec9ae3",
+                                   "lean_audit_sha":  "ed48acdc9a5873ee209f256e3d5b75d324a4536823f503a09a139980aa49df47"
+                               },
+                  "record":  {
+                                 "verdict":  "REFUTED",
+                                 "claim_version":  "v1",
+                                 "narrowing":  null,
+                                 "scope":  "Frozen CH3 as a conjunction, including the required WLEM failure on the three-element Heyting chain or a four-element Heyting truth lattice. The finite negative is independent of the host closure and sign-family equivalences.",
+                                 "counterexample":  "Nonexistence certificate for the required existential: the three-chain, four-chain and four-element Boolean diamond all have constant-top WLEM. More generally a non-top WLEM value requires five distinct elements. The three-world fork has five truth values and is not used as an in-class witness.",
+                                 "lean_theorems":  [
+                                                       "DER14502.LocalGlobalSystem",
+                                                       "DER14502.LocalFine",
+                                                       "DER14502.GlobalExists",
+                                                       "DER14502.CompleteLocalGlobalSystem",
+                                                       "DER14502.no_global_of_obstruction",
+                                                       "DER14502.global_iff_obstruction_empty",
+                                                       "DER14502.TruthTerms",
+                                                       "DER14502.collision4",
+                                                       "DER14502.small_wlem",
+                                                       "DER14502.no_frozen_countermodel"
+                                                   ],
+                                 "terms":  [
+                                               "Count truth values, not Kripke worlds; failure means a value different from top.",
+                                               "Use Heyting pseudocomplement and lattice join.",
+                                               "Distinguish a single fixed-point-free loop from failure of simultaneous fixedness.",
+                                               "Distinguish supplied persistent routes and root values from unrouted sign-family gluing."
+                                           ],
+                                 "blockers":  [
+                                                  "The prescribed finite countermodel cannot exist.",
+                                                  "Arbitrary gauge completeness with the single-loop witness also fails in the six-point permutation model; this does not address the alternative routed witness.",
+                                                  "No execution or selected-declaration axiom audit for the revised files.",
+                                                  "Host instance matching, the host closure and sign-family proofs, and both retirement records are unconfirmed."
+                                              ],
+                                 "statement500":  "If WLEM fails at p, then 0, ¬p, ¬¬p, their join, and 1 are five distinct truth values. Thus neither the three-chain nor any four-element Heyting lattice supplies the required countermodel. A three-world fork attains the bound with five upsets. This refutes the frozen conjunction without refuting either host equivalence in isolation."
+                             },
+                  "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                  "falsifier_status":  "completed_advisory",
+                  "falsifier_candidate_sha":  "576e2922a3bf6f57f91e7aac997d68086501b98edc24942d2f2fac10c52c721f",
+                  "falsifier_sha":  "8105d2e6bb9954d9bb1c4a188396053f152dbe20ea05baed728d86e60fb37114",
+                  "falsifier_file":  "rfinal-FX1.md",
+                  "findings":  "1. **FATAL — The frozen finite census requires an impossible countermodel.** The required witness is a Heyting algebra \\(H\\) with three or four truth values and an element \\(p\\) such that \\(\\neg p\\vee\\neg\\neg p\\ne 1\\). If that join is not top, \\(\\neg p\\) and \\(\\neg\\neg p\\) are nonzero and have meet zero, so they are incomparable. They, their join, bottom, and top are therefore five distinct values. The candidate’s paper argument applies to the exact frozen class; it is not an extrapolation from the Rust tables. The three-world fork has five truth values and is outside that class. This finding concerns the census conjunct, not either host equivalence.\n\n2. **FATAL — A single fixed-point-free loop cannot give completeness for arbitrary gauge families.** In the candidate’s six-point permutation model, every loop transport fixes an entire two-point block, but no point is fixed by both generating transports. Thus the single-loop obstruction type is empty while there is no natural section. This defeats that witness choice if used for arbitrary `gaugeHolonomyInstance D`. It does not defeat the frozen routed generator-mismatch alternative, and the supplied evidence does not verify the example against the host definitions.\n\n3. **FIXABLE — PROOF_GAP: the selected Lean declarations do not establish the host claims.** `global_iff_obstruction_empty` assumes the completeness field; it does not supply completeness or the named examples for any of the three domains. The closure and sign-family arguments are prose, not proofs against `freeClosure`, `relatedClosure`, `LocalLoopPairs`, or `HIsNatural`. In particular, transferring *inhabitation* of loop witnesses would not by itself give an equivalence of witness-data types. The routed argument also needs to account for how loop-fixed root values are obtained: supplied routes and supplied root values are different terms. Neither retirement is verified. The candidate labels these omissions, so they are not an unlabelled narrowing or counterexamples to the host theorems.\n\n4. **FIXABLE — The Rust checks have narrower correspondence than the host claims.** The report harness checks single-record satisfiability and binary readouts; its `fine` check is automatic for well-formed keys because the decoder can be chosen afresh for each record. The parity and transport tests use bounded masks, not verified identifications with the named host instances. In `truth`, section bits and route plans are checked for persistence, but `d.iter().all(Signs::loop_pairs)` checks loop pairs world by world. The restricted sign model can justify persistent loop fixedness separately, since opposite signs cannot coexist and either orientation works, but the assertion itself does not check that persistence. None of these tests checks closure invariance or supports an all-family gluing conclusion.\n\n5. **FIXABLE — No replay or axiom audit is verified.** The supplied evidence records no executed Rust tests, no Lean run, and no successful selected-declaration axiom audit. The JSON theorem list and proposed verdict are candidate metadata, not checker results. That leaves machine verification open; it does not turn the finite-size argument into a failed search."
+              },
+    "stop":  "ROUND_LIMIT"
+}

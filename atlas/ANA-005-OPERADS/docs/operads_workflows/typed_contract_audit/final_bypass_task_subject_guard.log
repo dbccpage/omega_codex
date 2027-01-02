@@ -1,0 +1,25 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____ test_signed_instruction_refuses_subject_transplant_and_actual_finding ____
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-500/test_signed_instruction_refuse0')
+
+    def test_signed_instruction_refuses_subject_transplant_and_actual_finding(tmp_path: Path) -> None:
+        from omega_engine_workflows_agents_skills.application.typed_contract_audit import (
+            verify_typed_contract_admission,
+        )
+    
+        subject, _package, _selected, _clone_root, arguments = _signed_fixture(tmp_path)
+        other = replace(subject, producer_identity="another.producer", subject_id="")
+        transplanted = verify_typed_contract_admission(other, **arguments)
+        assert isinstance(transplanted, Err), transplanted
+>       assert transplanted.error.code == "TYPED_CONTRACT_TASK_BINDING_MISMATCH"
+E       AssertionError: assert 'REQUEST_MISMATCH' == 'TYPED_CONTRA...DING_MISMATCH'
+E         
+E         - TYPED_CONTRACT_TASK_BINDING_MISMATCH
+E         + REQUEST_MISMATCH
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py:399: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py::test_signed_instruction_refuses_subject_transplant_and_actual_finding
+1 failed in 0.72s

@@ -1,0 +1,21 @@
+   Compiling omega_workflows_agents_skills v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_workflows_agents_skills)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.05s
+     Running tests\estate_lifecycle_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\estate_lifecycle_contract-9c508a559fb992b0.exe)
+
+running 13 tests
+test authority_ceiling_refusal_remains_separate ... ok
+test nonzero_evidence_is_metadata_eligible_without_authenticity_claims ... ok
+test both_canonical_zero_digests_are_not_executable ... ok
+test real_empty_content_sha256_remains_metadata_eligible ... ok
+test canonical_zero_schema_evidence_is_not_executable ... ok
+test canonical_zero_executor_evidence_is_not_executable ... ok
+test unknown_fields_and_facets_keep_the_existing_typed_refusal ... ok
+test normalized_canonical_sha256_zero_is_not_executable ... ok
+test missing_or_null_evidence_remains_not_executable ... ok
+test replacing_zero_metadata_recovers_eligibility ... ok
+test alias_and_custom_zero_labels_retain_the_exact_python_contract ... ok
+test malformed_digests_keep_the_existing_typed_refusal ... ok
+test every_other_lifecycle_facet_still_blocks_metadata_eligibility ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

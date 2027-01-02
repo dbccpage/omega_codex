@@ -1,0 +1,44 @@
+   Compiling omega_prompt_civilization v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_prompt_civilization)
+warning: unused variable: `key_lower`
+   --> omega_prompt_civilization\src\pharmacy.rs:603:13
+    |
+603 |         let key_lower = key.to_ascii_lowercase();
+    |             ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_key_lower`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `PERSONA_FIELD_KEYS` is never used
+   --> omega_prompt_civilization\src\pharmacy.rs:237:7
+    |
+237 | const PERSONA_FIELD_KEYS: [&str; 4] = ["persona", "role", "actor", "persona_id"];
+    |       ^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_prompt_civilization` (lib) generated 2 warnings (run `cargo fix --lib -p omega_prompt_civilization` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.82s
+     Running tests\pharmacy_raw_binding_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\pharmacy_raw_binding_contract-24bba29bf72b0d6a.exe)
+
+running 1 test
+test unique_escaped_nested_authority_uses_the_public_ingestion_port ... FAILED
+
+failures:
+
+---- unique_escaped_nested_authority_uses_the_public_ingestion_port stdout ----
+
+thread 'unique_escaped_nested_authority_uses_the_public_ingestion_port' (19208) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:67:5:
+assertion failed: report.findings.iter().any(|finding|
+        {
+            finding.class == FailureClass::PersonaAuthorityLeak &&
+                    finding.disposition == Disposition::Refuse &&
+                finding.locus == "/envelope/items/0/persona"
+        })
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    unique_escaped_nested_authority_uses_the_public_ingestion_port
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p omega_prompt_civilization --test pharmacy_raw_binding_contract`

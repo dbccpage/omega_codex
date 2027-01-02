@@ -1,0 +1,107 @@
+{
+  "schema": "nano.candidate-antibodies/v1",
+  "authority_effect": "None",
+  "source_ledger_sha256": "801525d732dac7d0340a783d4a5b0e38dedada89cc891adae4f672d465b216f9",
+  "antibodies": [
+    {
+      "id": "AB-OP-001",
+      "name": "Middle-Port Witness Erasure",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-003", "TR-005", "TR-014", "TR-015", "TR-023"],
+      "trigger": "Composition admitted solely through shared middle-port name agreement",
+      "failing_case": {"kind": "middle_port_erasure", "domain": ["x", "y"], "reports": {"x": "m", "y": "m"}, "demands": {"x": "0", "y": "1"}, "admitted_by_name_only": true},
+      "admissible_case": {"kind": "middle_port_erasure", "domain": ["x", "y"], "reports": {"x": "m0", "y": "m1"}, "demands": {"x": "0", "y": "1"}, "admitted_by_name_only": true}
+    },
+    {
+      "id": "AB-OP-002",
+      "name": "Syntactic-to-Semantic Promotion",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-002", "TR-003", "TR-015"],
+      "trigger": "Syntactic graft or name-only typing promoted to semantic validity without demand check",
+      "failing_case": {"kind": "syntactic_promotion", "well_typed": true, "demand_checked": false, "claimed_semantic_valid": true},
+      "admissible_case": {"kind": "syntactic_promotion", "well_typed": true, "demand_checked": true, "claimed_semantic_valid": true}
+    },
+    {
+      "id": "AB-IR-001",
+      "name": "Schema Proliferation Without Expressivity Proof",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-011"],
+      "trigger": "Schema declared insufficient solely from field count without checking encoding/observation/enforcement",
+      "failing_case": {"kind": "schema_proliferation", "field_count_argument_only": true, "expressivity_proof": false, "action": "add_field"},
+      "admissible_case": {"kind": "schema_proliferation", "field_count_argument_only": false, "expressivity_proof": true, "action": "add_field"}
+    },
+    {
+      "id": "AB-OBS-001",
+      "name": "Absence Without Exhaustion",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-006", "TR-017", "TR-018"],
+      "trigger": "No obstruction observed promoted to demonstrated absence without exhaustion or symbolic certificate",
+      "failing_case": {"kind": "absence_claim", "obstruction_observed": false, "exhaustion_certificate": false, "claimed_status": "absent"},
+      "admissible_case": {"kind": "absence_claim", "obstruction_observed": false, "exhaustion_certificate": true, "claimed_status": "absent"}
+    },
+    {
+      "id": "AB-OBS-002",
+      "name": "Absence Incorrectly Requiring a Witness",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-010", "TR-012", "TR-025"],
+      "trigger": "Absence certificate rejected because no obstruction witness pair (x,y) is retained",
+      "failing_case": {"kind": "absence_requires_witness", "evidence_kind": "absence_certificate", "requires_obstruction_pair": true},
+      "admissible_case": {"kind": "absence_requires_witness", "evidence_kind": "absence_certificate", "requires_obstruction_pair": false}
+    },
+    {
+      "id": "AB-RES-001",
+      "name": "Local Budget Overspend",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-013", "TR-020"],
+      "trigger": "Two locally admissible operations composed without checking accumulated cost against global budget",
+      "failing_case": {"kind": "budget_compose", "cost_first": 6, "cost_second": 6, "budget": 10, "global_checked": false},
+      "admissible_case": {"kind": "budget_compose", "cost_first": 4, "cost_second": 5, "budget": 10, "global_checked": true}
+    },
+    {
+      "id": "AB-COH-001",
+      "name": "Associator-to-Coherence Promotion",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-021", "TR-022"],
+      "trigger": "Declaration of an associator operation promoted to coherence without typing and demand-preserving parenthesization check",
+      "failing_case": {"kind": "coherence_claim", "associator_declared": true, "parenthesizations_checked": false, "demand_preserved": false},
+      "admissible_case": {"kind": "coherence_claim", "associator_declared": true, "parenthesizations_checked": true, "demand_preserved": true}
+    },
+    {
+      "id": "AB-EIS-001",
+      "name": "Superseded-Claim Resurrection",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-010", "TR-012", "TR-025"],
+      "trigger": "Synthesis re-asserts a previously superseded claim without explicit new justification",
+      "failing_case": {"kind": "claim_resurrection", "superseded": true, "new_justification": false, "reasserted": true},
+      "admissible_case": {"kind": "claim_resurrection", "superseded": true, "new_justification": true, "reasserted": true}
+    },
+    {
+      "id": "AB-EIS-002",
+      "name": "Host-Check-to-Theorem Promotion",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-001", "TR-002", "TR-025"],
+      "trigger": "Finite host fixture status 'checked' promoted to general theorem validity",
+      "failing_case": {"kind": "host_check_promotion", "host_status": "checked", "evidence_class": "finite_fixture_check", "claimed_general_proof": true},
+      "admissible_case": {"kind": "host_check_promotion", "host_status": "checked", "evidence_class": "finite_fixture_check", "claimed_general_proof": false}
+    },
+    {
+      "id": "AB-EIS-003",
+      "name": "Refusal Without Discriminating Negative Control",
+      "status": "candidate",
+      "admitted": false,
+      "source_rounds": ["TR-024"],
+      "trigger": "Refusal verdict emitted without a nearby admissible case that the rule spares",
+      "failing_case": {"kind": "refusal_control", "has_target_failure": true, "has_admissible_control": false},
+      "admissible_case": {"kind": "refusal_control", "has_target_failure": true, "has_admissible_control": true}
+    }
+  ]
+}

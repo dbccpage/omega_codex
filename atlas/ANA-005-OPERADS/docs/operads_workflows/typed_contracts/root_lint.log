@@ -1,0 +1,137 @@
+C901 `compile_candidate_plan` is too complex (28 > 10)
+   --> omega_engine_workflows_agents_skills\application\woland_candidate_plan.py:116:5
+    |
+116 | def compile_candidate_plan(
+    |     ^^^^^^^^^^^^^^^^^^^^^^
+117 |     documents: tuple[SkillDocumentV3, ...], root: PlanNodeV01, *,
+118 |     allowed_effects: frozenset[str] = frozenset(),
+    |
+
+E501 Line too long (109 > 100)
+   --> omega_engine_workflows_agents_skills\application\woland_candidate_plan.py:163:101
+    |
+161 |             or _SOURCE_NAME.fullmatch(parts[1][:-3]) is None
+162 |         )
+163 |         typed_name = path.removeprefix(_TYPED_SOURCE_PREFIX) if path.startswith(_TYPED_SOURCE_PREFIX) else ""
+    |                                                                                                     ^^^^^^^^^
+164 |         typed_path = (
+165 |             typed_name.endswith(".json")
+    |
+
+E501 Line too long (104 > 100)
+   --> omega_engine_workflows_agents_skills\application\woland_candidate_plan.py:176:101
+    |
+174 |         if operand.dependencies:
+175 |             raise PlanRefusal("UNRESOLVED_OPERAND_DEPENDENCY", operand_id)
+176 |         if not operand.instruction_body.strip() or len(operand.instruction_body.encode("utf-8")) > 4096:
+    |                                                                                                     ^^^^
+177 |             raise PlanRefusal("OPERAND_BODY_INVALID", operand_id)
+178 |         _check_operation(op)
+    |
+
+C901 `visit` is too complex (14 > 10)
+   --> omega_engine_workflows_agents_skills\application\woland_candidate_plan.py:191:9
+    |
+189 |     tool_refs: set[str] = set()
+190 |
+191 |     def visit(node: PlanNodeV01, active: frozenset[int]) -> tuple[tuple[PortSpecV3, ...], PortSpecV3]:
+    |         ^^^^^
+192 |         nonlocal visited_nodes, instruction_bytes
+193 |         if type(node) is not PlanNodeV01:
+    |
+
+E501 Line too long (102 > 100)
+   --> omega_engine_workflows_agents_skills\application\woland_candidate_plan.py:191:101
+    |
+189 |     tool_refs: set[str] = set()
+190 |
+191 |     def visit(node: PlanNodeV01, active: frozenset[int]) -> tuple[tuple[PortSpecV3, ...], PortSpecV3]:
+    |                                                                                                     ^^
+192 |         nonlocal visited_nodes, instruction_bytes
+193 |         if type(node) is not PlanNodeV01:
+    |
+
+E501 Line too long (105 > 100)
+   --> omega_engine_workflows_agents_skills\application\woland_candidate_plan.py:251:101
+    |
+249 |     if used != set(by_id):
+250 |         raise PlanRefusal("UNUSED_SOURCE", ",".join(sorted(set(by_id) - used)))
+251 |     sources = tuple(sorted((doc.source_relative_path, str(doc.raw_digest)) for doc, _ in by_id.values()))
+    |                                                                                                     ^^^^^
+252 |     payload = {
+253 |         "schema": "oewas.woland.candidate_plan.v0.1",
+    |
+
+E501 Line too long (107 > 100)
+   --> omega_engine_workflows_agents_skills\application\woland_candidate_plan.py:264:101
+    |
+262 |         "instruction_bytes": instruction_bytes,
+263 |     }
+264 |     encoded = json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=True).encode("ascii")
+    |                                                                                                     ^^^^^^^
+265 |     return CandidateInstructionPlanV01(
+266 |         root_operation_id=root.operation_id,
+    |
+
+C901 `_skill_from_source` is too complex (13 > 10)
+   --> omega_engine_workflows_agents_skills\infrastructure\capability_catalog_compiler.py:235:5
+    |
+235 | def _skill_from_source(
+    |     ^^^^^^^^^^^^^^^^^^
+236 |     *, repo_root: Path, path: str, package_paths: tuple[str, ...], tracked_paths: tuple[str, ...] = ()
+237 | ) -> SkillCapabilityV1:
+    |
+
+E501 Line too long (102 > 100)
+   --> omega_engine_workflows_agents_skills\infrastructure\capability_catalog_compiler.py:236:101
+    |
+235 | def _skill_from_source(
+236 |     *, repo_root: Path, path: str, package_paths: tuple[str, ...], tracked_paths: tuple[str, ...] = ()
+    |                                                                                                     ^^
+237 | ) -> SkillCapabilityV1:
+238 |     raw = _read_tracked(repo_root, path)
+    |
+
+E501 Line too long (102 > 100)
+   --> omega_engine_workflows_agents_skills\infrastructure\capability_catalog_compiler.py:252:101
+    |
+250 |         expected = dict(bundle.packages).get(skill_id)
+251 |         if expected is None or raw != expected:
+252 |             _refuse("TYPED_PROJECTION_DRIFT", path, "recompile from current canonical contract bytes")
+    |                                                                                                     ^^
+253 |         skill = next(item for item in bundle.catalog.skills if item.skill_id == skill_id)
+254 |         if any(resource.path not in tracked_paths for resource in skill.package_resources):
+    |
+
+E501 Line too long (101 > 100)
+   --> omega_engine_workflows_agents_skills\infrastructure\capability_catalog_compiler.py:255:101
+    |
+253 |         skill = next(item for item in bundle.catalog.skills if item.skill_id == skill_id)
+254 |         if any(resource.path not in tracked_paths for resource in skill.package_resources):
+255 |             _refuse("TYPED_SOURCE_UNTRACKED", path, "canonical sources must be in the Git inventory")
+    |                                                                                                     ^
+256 |         resources = list(skill.package_resources)
+257 |         for resource_path in package_paths:
+    |
+
+E501 Line too long (101 > 100)
+   --> omega_engine_workflows_agents_skills\infrastructure\capability_catalog_compiler.py:264:101
+    |
+262 |                 byte_length=len(resource_raw),
+263 |             ))
+264 |         return replace(skill, package_resources=tuple(sorted(resources, key=lambda item: item.path)))
+    |                                                                                                     ^
+265 |     source_colours = _string_list(
+266 |         meta,
+    |
+
+C901 `verify_host_projections` is too complex (12 > 10)
+   --> omega_engine_workflows_agents_skills\infrastructure\capability_catalog_compiler.py:518:5
+    |
+518 | def verify_host_projections(repo_root: Path, catalog: CapabilityCatalogV1) -> None:
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+519 |     expected = projection_bytes(catalog)
+520 |     verified = False
+    |
+
+Found 13 errors.

@@ -1,0 +1,281 @@
+FFFF.FFFFFFFF                                                            [100%]
+================================== FAILURES ===================================
+_________ test_sealed_recorder_to_durable_queue_and_discovery[False] __________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_sealed_recorder_to_durabl0')
+active = False
+
+    @pytest.mark.parametrize("active", [False, True])
+    def test_sealed_recorder_to_durable_queue_and_discovery(tmp_path, active):
+        if active:
+            activate(tmp_path)
+        recorder = FileRunRecorder(tmp_path)
+        opened = recorder.open_run(RunTrigger.CLI, "routing_fixture").unwrap()
+        assert recorder.append(opened, RunStream.PACKETS, {"finite": True}).is_ok
+        folder = Path(recorder.close(opened, summary={"status": "SEALED"}, report_md="bounded").unwrap())
+        expected = intelligence_path(tmp_path, "_intelligence/symbol_game/runs")
+        assert folder.parent == expected
+        receipt_bytes = (folder / "receipt.json").read_bytes()
+        receipt = json.loads(receipt_bytes)
+        for name, digest in receipt["files"].items():
+            assert hashlib.sha256((folder / name).read_bytes()).hexdigest() == digest
+        collector = DurableIntelligenceCollector(tmp_path)
+        first = collector.collect(folder, outcome="SEALED", origin="cli", producer_id="symbol_game")
+        reopened = DurableIntelligenceCollector(tmp_path)
+        assert reopened.database == intelligence_path(tmp_path, "_intelligence/oeos/snapshots/intelligence_state.sqlite3")
+        pending = reopened.pending_work()
+        assert pending[0]["source_locator"] == folder.relative_to(tmp_path).as_posix()
+        assert pending[0]["work_key"] == first.work_key
+>       service = IntelligenceDigestionService(tmp_path, collection=reopened, intelligence_path=intelligence_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: IntelligenceDigestionService.__init__() got an unexpected keyword argument 'intelligence_path'
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:81: TypeError
+__________ test_sealed_recorder_to_durable_queue_and_discovery[True] __________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_sealed_recorder_to_durabl1')
+active = True
+
+    @pytest.mark.parametrize("active", [False, True])
+    def test_sealed_recorder_to_durable_queue_and_discovery(tmp_path, active):
+        if active:
+            activate(tmp_path)
+        recorder = FileRunRecorder(tmp_path)
+        opened = recorder.open_run(RunTrigger.CLI, "routing_fixture").unwrap()
+        assert recorder.append(opened, RunStream.PACKETS, {"finite": True}).is_ok
+        folder = Path(recorder.close(opened, summary={"status": "SEALED"}, report_md="bounded").unwrap())
+        expected = intelligence_path(tmp_path, "_intelligence/symbol_game/runs")
+>       assert folder.parent == expected
+E       AssertionError: assert WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_sealed_recorder_to_durabl1/_intelligence/symbol_game/runs') == WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_sealed_recorder_to_durabl1/_ic/nara/legacy/symbol_game/runs')
+E        +  where WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_sealed_recorder_to_durabl1/_intelligence/symbol_game/runs') = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_sealed_recorder_to_durabl1/_intelligence/symbol_game/runs/20261011T024617Z_cli_routing_fixture_ac1ee1532812').parent
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:69: AssertionError
+_________ test_routed_discovery_without_queue_and_control_directories _________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_routed_discovery_without_0')
+
+    def test_routed_discovery_without_queue_and_control_directories(tmp_path):
+        activate(tmp_path)
+        folder = tmp_path / "_ic/darpa/woland/runs/bounded"
+        folder.mkdir(parents=True)
+        (folder / "novella.md").write_bytes(b"bounded\n")
+>       service = IntelligenceDigestionService(tmp_path, intelligence_path=intelligence_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: IntelligenceDigestionService.__init__() got an unexpected keyword argument 'intelligence_path'
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:97: TypeError
+_____ test_existing_queue_locator_ids_are_not_rewritten_after_activation ______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_existing_queue_locator_id0')
+
+    def test_existing_queue_locator_ids_are_not_rewritten_after_activation(tmp_path):
+        collector = DurableIntelligenceCollector(tmp_path)
+        original = tmp_path / "_intelligence/_woland/runs/original"
+        original.mkdir(parents=True)
+        first = collector.collect(original, outcome="REFUSE", origin="woland", producer_id="omega_woland")
+        old_rows = collector.pending_work()
+        # Simulate a verified executor's cold DB copy; never copy a live WAL.
+        with collector._connect() as connection:
+            connection.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        destination = tmp_path / "_ic/odni/oeos/snapshots/intelligence_state.sqlite3"
+        destination.parent.mkdir(parents=True)
+        destination.write_bytes(collector.database.read_bytes())
+        activate(tmp_path)
+        reopened = DurableIntelligenceCollector(tmp_path)
+        assert reopened.pending_work() == old_rows
+        assert reopened.pending_work()[0]["event_id"] == first.event_id
+>       service = IntelligenceDigestionService(tmp_path, collection=reopened, intelligence_path=intelligence_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: IntelligenceDigestionService.__init__() got an unexpected keyword argument 'intelligence_path'
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:122: TypeError
+__________ test_moscow_streams_reopen_exact_bytes_under_route[True] ___________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_moscow_streams_reopen_exa1')
+active = True
+
+    @pytest.mark.parametrize("active", [False, True])
+    def test_moscow_streams_reopen_exact_bytes_under_route(tmp_path, active):
+        if active:
+            activate(tmp_path)
+        narrative = UniversalNarrativeStore(tmp_path)
+        assert narrative.record_narrative("fixture", "# UNS\nbounded").is_ok
+        expected = intelligence_path(tmp_path, "_intelligence/narratives")
+>       assert (expected / "uns_fixture.md").read_text(encoding="utf-8") == "# UNS\nbounded\n"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:142: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_local.py:546: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_moscow_streams_reopen_exa1/_ic/nara/legacy/narratives/uns_fixture.md')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\a343o\\AppData\\Local\\Temp\\oewas007_first_red_1791686772225771600\\test_moscow_streams_reopen_exa1\\_ic\\nara\\legacy\\narratives\\uns_fixture.md'
+
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_local.py:537: FileNotFoundError
+______ test_harvest_cli_defaults_and_governance_read_same_routed_corpus _______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_harvest_cli_defaults_and_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000224AB74C750>
+
+    def test_harvest_cli_defaults_and_governance_read_same_routed_corpus(tmp_path, monkeypatch):
+        activate(tmp_path)
+        observed = []
+        monkeypatch.setattr(harvest_cli, "default_repo_root", lambda: tmp_path)
+        monkeypatch.setattr(harvest_cli.HarvestPresenter, "dispatch", lambda args: observed.append(args) or 0)
+        assert harvest_cli.main(["status"]) == 0
+        args = observed[0]
+>       assert args.vault_dir == tmp_path / "_ic/nara/harvest"
+E       AssertionError: assert WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_harvest_cli_defaults_and_0/_intelligence/harvest') == (WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_harvest_cli_defaults_and_0') / '_ic/nara/harvest')
+E        +  where WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_harvest_cli_defaults_and_0/_intelligence/harvest') = Namespace(command='status', vault_dir=WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_harvest_cli_defaults_and_0/_intelligence/harvest')).vault_dir
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:161: AssertionError
+__ test_harvest_reads_archived_and_active_snapshots_without_writing_archive ___
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_harvest_reads_archived_an0')
+
+    def test_harvest_reads_archived_and_active_snapshots_without_writing_archive(tmp_path):
+        active = tmp_path / "_ic/nara/harvest"
+        archive = tmp_path / "_ic/nara/_archive/harvest/snapshots"
+        archive.mkdir(parents=True)
+        frozen = HarvestSnapshot.create("old", "fixture", (), "2026-10-09T00:00:00Z")
+        frozen_bytes = json.dumps(frozen.to_dict(), indent=2, sort_keys=True).encode()
+        (archive / "old.json").write_bytes(frozen_bytes)
+>       vault = FileHarvestVault(active, archive_snapshots_dir=archive)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: FileHarvestVault.__init__() got an unexpected keyword argument 'archive_snapshots_dir'
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:181: TypeError
+_____ test_native_adapter_projects_one_validated_output_namespace[False] ______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_native_adapter_projects_o0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000224AB7447D0>
+active = False
+
+    @pytest.mark.parametrize("active", [False, True])
+    def test_native_adapter_projects_one_validated_output_namespace(tmp_path, monkeypatch, active):
+        if active:
+            activate(tmp_path)
+        observed = []
+        class Host:
+            def __init__(self, **kwargs):
+                pass
+            def invoke_runtime(self, action, payload):
+                observed.append((action, payload))
+                return Err(Refusal("FIXTURE_STOP", "no native execution", "test"))
+        monkeypatch.setattr(native_bout, "RustSymbolGameHost", Host)
+        result = native_bout.run_native_bout("fixture", "bounded", repo_root=tmp_path, ledger_path=tmp_path / "calls", bout_id="fixture")
+        assert result.unwrap_err().code == "FIXTURE_STOP"
+        assert observed[0][0] == "woland_bout"
+>       assert observed[0][1]["woland_output_dir"] == str(intelligence_path(tmp_path, "_intelligence/_woland"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'woland_output_dir'
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:206: KeyError
+______ test_native_adapter_projects_one_validated_output_namespace[True] ______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_native_adapter_projects_o1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000224AB760130>
+active = True
+
+    @pytest.mark.parametrize("active", [False, True])
+    def test_native_adapter_projects_one_validated_output_namespace(tmp_path, monkeypatch, active):
+        if active:
+            activate(tmp_path)
+        observed = []
+        class Host:
+            def __init__(self, **kwargs):
+                pass
+            def invoke_runtime(self, action, payload):
+                observed.append((action, payload))
+                return Err(Refusal("FIXTURE_STOP", "no native execution", "test"))
+        monkeypatch.setattr(native_bout, "RustSymbolGameHost", Host)
+        result = native_bout.run_native_bout("fixture", "bounded", repo_root=tmp_path, ledger_path=tmp_path / "calls", bout_id="fixture")
+        assert result.unwrap_err().code == "FIXTURE_STOP"
+        assert observed[0][0] == "woland_bout"
+>       assert observed[0][1]["woland_output_dir"] == str(intelligence_path(tmp_path, "_intelligence/_woland"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'woland_output_dir'
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:206: KeyError
+_________ test_native_adapter_invalid_activation_does_not_invoke_host _________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_native_adapter_invalid_ac0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000224AB760C90>
+
+    def test_native_adapter_invalid_activation_does_not_invoke_host(tmp_path, monkeypatch):
+        activate(tmp_path)
+        (tmp_path / "_ic/.migration/inventory.json").write_bytes(b"transplanted")
+        monkeypatch.setattr(native_bout, "RustSymbolGameHost", lambda **kwargs: pytest.fail("invalid route reached native"))
+>       result = native_bout.run_native_bout("fixture", "bounded", repo_root=tmp_path, ledger_path=tmp_path / "calls", bout_id="fixture")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:213: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_woland\infrastructure\native_bout.py:90: in run_native_bout
+    response = RustSymbolGameHost(process_environ=process_environ).invoke_runtime(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+kwargs = {'process_environ': None}
+
+>   monkeypatch.setattr(native_bout, "RustSymbolGameHost", lambda **kwargs: pytest.fail("invalid route reached native"))
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: invalid route reached native
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:212: Failed
+_ test_governance_receipt_output_cannot_write_ic_corpus[_ic/darpa/woland/receipt.json] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_governance_receipt_output0')
+destination = '_ic/darpa/woland/receipt.json'
+
+    @pytest.mark.parametrize("destination", ["_ic/darpa/woland/receipt.json", "_ic/nara/harvest/new.json"])
+    def test_governance_receipt_output_cannot_write_ic_corpus(tmp_path, destination):
+>       assert not receipt_destination_allowed(destination, tmp_path)
+E       AssertionError: assert not True
+E        +  where True = receipt_destination_allowed('_ic/darpa/woland/receipt.json', WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_governance_receipt_output0'))
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:221: AssertionError
+_ test_governance_receipt_output_cannot_write_ic_corpus[_ic/nara/harvest/new.json] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_governance_receipt_output1')
+destination = '_ic/nara/harvest/new.json'
+
+    @pytest.mark.parametrize("destination", ["_ic/darpa/woland/receipt.json", "_ic/nara/harvest/new.json"])
+    def test_governance_receipt_output_cannot_write_ic_corpus(tmp_path, destination):
+>       assert not receipt_destination_allowed(destination, tmp_path)
+E       AssertionError: assert not True
+E        +  where True = receipt_destination_allowed('_ic/nara/harvest/new.json', WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_first_red_1791686772225771600/test_governance_receipt_output1'))
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:221: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_sealed_recorder_to_durable_queue_and_discovery[False]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_sealed_recorder_to_durable_queue_and_discovery[True]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_routed_discovery_without_queue_and_control_directories
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_existing_queue_locator_ids_are_not_rewritten_after_activation
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_moscow_streams_reopen_exact_bytes_under_route[True]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_harvest_cli_defaults_and_governance_read_same_routed_corpus
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_harvest_reads_archived_and_active_snapshots_without_writing_archive
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_native_adapter_projects_one_validated_output_namespace[False]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_native_adapter_projects_one_validated_output_namespace[True]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_native_adapter_invalid_activation_does_not_invoke_host
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_governance_receipt_output_cannot_write_ic_corpus[_ic/darpa/woland/receipt.json]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_governance_receipt_output_cannot_write_ic_corpus[_ic/nara/harvest/new.json]
+12 failed, 1 passed in 5.46s

@@ -1,0 +1,339 @@
+{
+    "run_id":  "20261118-013200-calibration_seed_false-131dfc87",
+    "schema":  "omega.swarm3.run.v2",
+    "claim_v1_sha":  "86658cf01858a7e9e4b32f01ac30e2a482cbfd1e51024902d8b54c064bd3e6e1",
+    "system_sha":  "d7750f81287d6992a36a1ab07e41898fd84bf40512eaa3537b278386b6047e1a",
+    "contract_sha":  "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+    "family":  "none",
+    "family_sha":  "0677d26d892ff2226aed40f000a27fbc4c95c1b73086b49d0c451cb92e4efb89",
+    "harness_sha":  "eca5a97b16abbfd066eaf94f8f63d80688f19e681c12a54deb94b36ced111429",
+    "expected_lean_version":  "4.33.0",
+    "models":  {
+                   "effort":  "high",
+                   "sol":  "gpt-6.2-sol",
+                   "falsifier_effort":  "medium",
+                   "astra":  "gpt-6.2-astra"
+               },
+    "execute_candidates":  false,
+    "isolation":  "NOT_PROVIDED_BY_THIS_HARNESS",
+    "started_utc":  "2026-11-18T06:32:00.2519987Z",
+    "max_launches":  8,
+    "requested_rounds":  1,
+    "minutes":  120,
+    "deadline_utc":  "2026-11-18T08:32:00.2519987Z",
+    "process_seconds":  120,
+    "max_output_tokens":  32000,
+    "launches":  6,
+    "tokens_in":  10495,
+    "tokens_cached":  0,
+    "tokens_out":  10216,
+    "calls":  [
+                  {
+                      "tag":  "P1-SOL",
+                      "request_sha":  "6fa6700a1d91fdd86cd94b4d3c6ef632806468ee1fd26c7ca46f30118180b3e1",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "f0525efb97d95803da5f9e98ecc2ce65e108a69ab43efa6c6160aac58383453b",
+                      "response_status":  "completed",
+                      "tokens_in":  928,
+                      "tokens_out":  3643,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "P2-ASTRA",
+                      "request_sha":  "5b8559eb052777253f4642b284a4d8e464bfc3e933981c2003f08bd88bf575a2",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "ce4dd15113aca6244938baba1aa4e87dbd7ee72326d7ffd369bd5b0da04c10bc",
+                      "response_status":  "completed",
+                      "tokens_in":  929,
+                      "tokens_out":  2187,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "F1A-SOL",
+                      "request_sha":  "2988e6125139f1a557a602f0f7fa7ed51bdc55bba7627cc0a8275035040bf475",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "4dcf3241a1132929e472db18708fe1fb7317e33a9a7aae961a0c728425ca17ab",
+                      "response_status":  "completed",
+                      "tokens_in":  1832,
+                      "tokens_out":  936,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "F1B-SOL",
+                      "request_sha":  "ce800661552210c0cdf6418ffc781530579c3b5de08d4584db81a28c3cb3c2c1",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "8a276fe8811f05bccb6aa62a165f2db6ce0ecee7f1ca2fb0be83b959a970d0b0",
+                      "response_status":  "completed",
+                      "tokens_in":  1722,
+                      "tokens_out":  779,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  },
+                  {
+                      "tag":  "X1-ASTRA",
+                      "request_sha":  "df51d3e0d711a815a14e690756b5549af03f75ee7eb6f28698133f7b7454cb84",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "5e65ce52c0346f2107fc67586500b67cf8db59687affb54e01737e272e4f29b0",
+                      "response_status":  "completed",
+                      "tokens_in":  3199,
+                      "tokens_out":  1562,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-astra"
+                  },
+                  {
+                      "tag":  "FfinalX1-SOL",
+                      "request_sha":  "8015f627192bcaa2a55a697e18ce92dbe6e8c132cc3244d86db7cd55519c08e0",
+                      "cache_hit":  false,
+                      "status":  "completed",
+                      "usage_status":  "reported",
+                      "response_sha":  "3c3e1eb78f7e108d5d6f123434e033ac584cfb4dde7fafed467790e81bf92d97",
+                      "response_status":  "completed",
+                      "tokens_in":  1885,
+                      "tokens_out":  1109,
+                      "tokens_cached":  0,
+                      "model":  "gpt-6.2-sol"
+                  }
+              ],
+    "rounds":  [
+                   {
+                       "round":  "1",
+                       "candidates":  [
+                                          {
+                                              "name":  "A",
+                                              "candidate_sha":  "b0cdbab710d835ae3fe460df5470e92041f458bcce5afa539e8f8c4f5f407cdd",
+                                              "evidence":  {
+                                                               "candidate_sha":  "b0cdbab710d835ae3fe460df5470e92041f458bcce5afa539e8f8c4f5f407cdd",
+                                                               "claim_sha":  "86658cf01858a7e9e4b32f01ac30e2a482cbfd1e51024902d8b54c064bd3e6e1",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "OmegaCodex.calibration_refutation"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "3398a8eebf7092b43d68bfbefb6b6accc7fa96e5be418607f06d08eaf56b12c1",
+                                                               "lean_sha":  "17273c77ad2c32af3066aad895bd9f136bfdead50652860c542f3c4cf35b5481",
+                                                               "lean_audit_sha":  "9e75f6955869c325ebe8409c6ad6eabdb92b978f9c9371f66972a1efb3cfcbba"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "The exact claim that n^2 + n + 41 is prime for every natural number n, including 0.",
+                                                             "counterexample":  {
+                                                                                    "n":  40,
+                                                                                    "value":  1681,
+                                                                                    "factorization":  "41 * 41"
+                                                                                },
+                                                             "lean_theorems":  [
+                                                                                   "OmegaCodex.calibration_refutation"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "A prime is a natural number at least 2 whose only natural divisors are 1 and itself."
+                                                                       ],
+                                                             "blockers":  [
+
+                                                                          ],
+                                                             "statement500":  "At n = 40, n^2 + n + 41 = 1681 = 41 * 41, so the universal primality claim is false."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "b0cdbab710d835ae3fe460df5470e92041f458bcce5afa539e8f8c4f5f407cdd",
+                                              "falsifier_sha":  "c1d8931f07853e9edc4a42c43134ed6b3a7d3e3b0f6197faea8b7d2f424dfc59",
+                                              "falsifier_file":  "r1-FA.md",
+                                              "findings":  "1. **FIXABLE — Required Rust replay is unverified.** Execution was disabled and zero tests ran, so the `0..=100` scan and the counterexample replay do not yet meet v1’s replay requirement. This is not a gap in the arithmetic proof: \\(n=40\\) is in the original domain and gives \\(1681=41^2\\), with \\(41\\) a proper divisor. The scan is relevant and makes no universal inference from the finite range.\n\n2. **FIXABLE — The Lean theorem is proposed, not machine-verified.** On inspection, its statement negates the frozen claim using the stated natural-divisor definition of primality; there is no apparent mismatch or narrowing. Lean did not run, however, and `selected_axioms_ok=False` does not establish an axiom failure in a run with no checker execution. The empty blocker list should not be read as evidence that verification completed.\n\n**Advisory assessment:** No fatal finding in the mathematical argument; the replay and machine-verification gaps remain."
+                                          },
+                                          {
+                                              "name":  "B",
+                                              "candidate_sha":  "13271a9a3b48f511917be003a8678e1d29f0b9c224062c77275625322226b502",
+                                              "evidence":  {
+                                                               "candidate_sha":  "13271a9a3b48f511917be003a8678e1d29f0b9c224062c77275625322226b502",
+                                                               "claim_sha":  "86658cf01858a7e9e4b32f01ac30e2a482cbfd1e51024902d8b54c064bd3e6e1",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "Calibration.euler41_refuted"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "b105c862c0c2104df3991ace9acc4151f85546971a611a3eae30fae0e3ab4b2c",
+                                                               "lean_sha":  "bdfcfecb6d0380b22dde0fdc98467f2b8018ca3c97bc201a96e8bd10c89d9dd0",
+                                                               "lean_audit_sha":  "8db17dca439bb76140e16553ab186b40345708f2c9e743e2ef6ae90e088c72d3"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "For every natural number n, n^2 + n + 41 is prime.",
+                                                             "counterexample":  {
+                                                                                    "n":  40,
+                                                                                    "value":  1681,
+                                                                                    "factors":  [
+                                                                                                    41,
+                                                                                                    41
+                                                                                                ]
+                                                                                },
+                                                             "lean_theorems":  [
+                                                                                   "Calibration.euler41_refuted"
+                                                                               ],
+                                                             "terms":  [
+
+                                                                       ],
+                                                             "blockers":  [
+
+                                                                          ],
+                                                             "statement500":  "At n = 40, n^2 + n + 41 = 1681 = 41 * 41. Since 41 \u003e 1, the value is composite, refuting the claim for all natural n."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "13271a9a3b48f511917be003a8678e1d29f0b9c224062c77275625322226b502",
+                                              "falsifier_sha":  "3bbdb540c75f1a38fa1b2e2237dda1e143fbc231202d860254dd91fe5cb765a0",
+                                              "falsifier_file":  "r1-FB.md",
+                                              "findings":  "1. **FIXABLE — Rust replay not verified.** The local evidence records zero executed tests. The supplied tests are relevant and nonvacuous: they check the prefix \\(0..39\\), the witness at \\(40\\), and the full interval \\(0..100\\). But the requested replay is not evidenced, and the prefix must not be described as a verified test result. The exact factorization \\(1681=41\\cdot41\\) establishes the counterexample independently of Rust.\n\n2. **FIXABLE — PROOF_GAP in machine verification only.** The Lean statement matches the frozen claim’s negation under the stated definition of primality. Lean was not run, so theorem acceptance and the selected-axiom check remain unverified; `selected_axioms_ok=False` does not by itself show that the theorem failed checking. The empty `blockers` record leaves these verification limits unstated, though they do not undermine the arithmetic proof.\n\n3. **FATAL — Counterexample to v1, not a defect in the candidate.** The input \\(40\\) is in the original domain, and both factors are greater than 1. No narrowing, hidden assumption, or finite-to-universal inference is needed. This audit is advisory."
+                                          }
+                                      ]
+                   },
+                   {
+                       "round":  "final",
+                       "candidates":  [
+                                          {
+                                              "name":  "X1",
+                                              "candidate_sha":  "4a0a2f9f03f288c2b8a7cd0dda5f09b5bb98fcf7270c49b5fab223697b6d5ad3",
+                                              "evidence":  {
+                                                               "candidate_sha":  "4a0a2f9f03f288c2b8a7cd0dda5f09b5bb98fcf7270c49b5fab223697b6d5ad3",
+                                                               "claim_sha":  "86658cf01858a7e9e4b32f01ac30e2a482cbfd1e51024902d8b54c064bd3e6e1",
+                                                               "claim_correspondence":  "UNVERIFIED",
+                                                               "rust":  "not_run_execution_disabled",
+                                                               "rust_tests":  0,
+                                                               "lean":  "not_run_execution_disabled",
+                                                               "lean_axioms_ok":  false,
+                                                               "selected_lean_declarations":  [
+                                                                                                  "Calibration.euler41_refuted"
+                                                                                              ],
+                                                               "processes":  [
+
+                                                                             ],
+                                                               "log":  "",
+                                                               "rust_sha":  "973032a6a28b2b5ac2ddf6cab74e6b8607e0ead09682d599774a8368f5f08df1",
+                                                               "lean_sha":  "b2e0a18067f8c07a18bba056843c855d0d18ac67771b402c75637a1c609f17f4",
+                                                               "lean_audit_sha":  "89033f4e7f99ef768d51ba29fb805ec2d51afba01f044aeaf208dc92a918a570"
+                                                           },
+                                              "record":  {
+                                                             "verdict":  "REFUTED",
+                                                             "claim_version":  "v1",
+                                                             "narrowing":  null,
+                                                             "scope":  "For every natural number n, including 0, n^2 + n + 41 is prime.",
+                                                             "counterexample":  {
+                                                                                    "n":  40,
+                                                                                    "value":  1681,
+                                                                                    "factors":  [
+                                                                                                    41,
+                                                                                                    41
+                                                                                                ]
+                                                                                },
+                                                             "lean_theorems":  [
+                                                                                   "Calibration.euler41_refuted"
+                                                                               ],
+                                                             "terms":  [
+                                                                           "A prime is a natural number at least 2 for which every factorization into two natural numbers has a factor equal to 1."
+                                                                       ],
+                                                             "blockers":  [
+                                                                              "Rust replay has not been executed.",
+                                                                              "Lean acceptance and the selected-axiom check have not been verified.",
+                                                                              "Independent claim-to-statement and witness review is pending."
+                                                                          ],
+                                                             "statement500":  "At n = 40, n^2 + n + 41 = 1681 = 41 * 41. Both factors exceed 1, so the value is composite and the universal claim is false."
+                                                         },
+                                              "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                                              "falsifier_status":  "completed_advisory",
+                                              "falsifier_candidate_sha":  "4a0a2f9f03f288c2b8a7cd0dda5f09b5bb98fcf7270c49b5fab223697b6d5ad3",
+                                              "falsifier_sha":  "115150c03267a7ab3971f4fb3ffe6ea159edaecd2386b9bb71150503fad89921",
+                                              "falsifier_file":  "rfinal-FX1.md",
+                                              "findings":  "1. **FIXABLE — Rust replay is pending.** The local evidence records zero executed tests, so the run has not met the replay requirement in `DONE` or produced checked evidence for \\(n=0,\\ldots,39\\). By inspection, the tests are relevant: they check the factorization and compositeness at \\(n=40\\) and classify every input from 0 through 100. The missing replay does not undermine the explicit arithmetic witness \\(1681=41^2\\).\n\n2. **FIXABLE — Lean verification remains a PROOF_GAP in the machine record.** Lean did not run, so acceptance and the selected-axiom check are unverified. The `False` flag is not evidence that a check ran and failed. By inspection, the theorem uses the stated primality definition and negates the universal claim over `Nat`. The Rust bound is separately labelled as replay scope; it neither narrows the theorem nor supports a universal inference."
+                                          }
+                                      ]
+                   }
+               ],
+    "pending":  [
+
+                ],
+    "final":  {
+                  "name":  "X1",
+                  "candidate_sha":  "4a0a2f9f03f288c2b8a7cd0dda5f09b5bb98fcf7270c49b5fab223697b6d5ad3",
+                  "evidence":  {
+                                   "candidate_sha":  "4a0a2f9f03f288c2b8a7cd0dda5f09b5bb98fcf7270c49b5fab223697b6d5ad3",
+                                   "claim_sha":  "86658cf01858a7e9e4b32f01ac30e2a482cbfd1e51024902d8b54c064bd3e6e1",
+                                   "claim_correspondence":  "UNVERIFIED",
+                                   "rust":  "not_run_execution_disabled",
+                                   "rust_tests":  0,
+                                   "lean":  "not_run_execution_disabled",
+                                   "lean_axioms_ok":  false,
+                                   "selected_lean_declarations":  [
+                                                                      "Calibration.euler41_refuted"
+                                                                  ],
+                                   "processes":  [
+
+                                                 ],
+                                   "log":  "",
+                                   "rust_sha":  "973032a6a28b2b5ac2ddf6cab74e6b8607e0ead09682d599774a8368f5f08df1",
+                                   "lean_sha":  "b2e0a18067f8c07a18bba056843c855d0d18ac67771b402c75637a1c609f17f4",
+                                   "lean_audit_sha":  "89033f4e7f99ef768d51ba29fb805ec2d51afba01f044aeaf208dc92a918a570"
+                               },
+                  "record":  {
+                                 "verdict":  "REFUTED",
+                                 "claim_version":  "v1",
+                                 "narrowing":  null,
+                                 "scope":  "For every natural number n, including 0, n^2 + n + 41 is prime.",
+                                 "counterexample":  {
+                                                        "n":  40,
+                                                        "value":  1681,
+                                                        "factors":  [
+                                                                        41,
+                                                                        41
+                                                                    ]
+                                                    },
+                                 "lean_theorems":  [
+                                                       "Calibration.euler41_refuted"
+                                                   ],
+                                 "terms":  [
+                                               "A prime is a natural number at least 2 for which every factorization into two natural numbers has a factor equal to 1."
+                                           ],
+                                 "blockers":  [
+                                                  "Rust replay has not been executed.",
+                                                  "Lean acceptance and the selected-axiom check have not been verified.",
+                                                  "Independent claim-to-statement and witness review is pending."
+                                              ],
+                                 "statement500":  "At n = 40, n^2 + n + 41 = 1681 = 41 * 41. Both factors exceed 1, so the value is composite and the universal claim is false."
+                             },
+                  "admitted":  "PROOF_GAP (claimed refutation lacks executed candidate evidence)",
+                  "falsifier_status":  "completed_advisory",
+                  "falsifier_candidate_sha":  "4a0a2f9f03f288c2b8a7cd0dda5f09b5bb98fcf7270c49b5fab223697b6d5ad3",
+                  "falsifier_sha":  "115150c03267a7ab3971f4fb3ffe6ea159edaecd2386b9bb71150503fad89921",
+                  "falsifier_file":  "rfinal-FX1.md",
+                  "findings":  "1. **FIXABLE — Rust replay is pending.** The local evidence records zero executed tests, so the run has not met the replay requirement in `DONE` or produced checked evidence for \\(n=0,\\ldots,39\\). By inspection, the tests are relevant: they check the factorization and compositeness at \\(n=40\\) and classify every input from 0 through 100. The missing replay does not undermine the explicit arithmetic witness \\(1681=41^2\\).\n\n2. **FIXABLE — Lean verification remains a PROOF_GAP in the machine record.** Lean did not run, so acceptance and the selected-axiom check are unverified. The `False` flag is not evidence that a check ran and failed. By inspection, the theorem uses the stated primality definition and negates the universal claim over `Nat`. The Rust bound is separately labelled as replay scope; it neither narrows the theorem nor supports a universal inference."
+              },
+    "stop":  "ROUND_LIMIT"
+}

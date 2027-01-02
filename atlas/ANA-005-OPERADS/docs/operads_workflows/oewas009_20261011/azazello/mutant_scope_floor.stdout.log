@@ -1,0 +1,20 @@
+
+running 1 test
+test native_anti_skill_uncovered_scope_never_clears ... FAILED
+
+failures:
+
+---- native_anti_skill_uncovered_scope_never_clears stdout ----
+
+thread 'native_anti_skill_uncovered_scope_never_clears' (27428) panicked at omega_symbol_game\tests\anti_skill_host.rs:173:9:
+assertion `left == right` failed
+  left: String("CLEAR")
+ right: "HOLD"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    native_anti_skill_uncovered_scope_never_clears
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.01s
+

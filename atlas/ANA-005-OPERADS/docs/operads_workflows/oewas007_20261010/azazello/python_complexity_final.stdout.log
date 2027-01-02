@@ -1,0 +1,553 @@
+[
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 22,
+      "row": 740
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_moscow\\infrastructure\\default_adapters.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 740
+    },
+    "message": "`_load_entries` is too complex (20 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 740,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 28,
+      "row": 220
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_symbol_game\\entrypoints\\cli\\swarm_developer.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 220
+    },
+    "message": "`execute_fireproof_audit` is too complex (16 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 220,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 24,
+      "row": 637
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_symbol_game\\entrypoints\\cli\\swarm_developer.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 637
+    },
+    "message": "`cmd_fireproof_audit` is too complex (11 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 637,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 18,
+      "row": 689
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_symbol_game\\entrypoints\\cli\\swarm_developer.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 689
+    },
+    "message": "`cmd_run_swarm` is too complex (23 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 689,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 9,
+      "row": 43
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\entrypoints\\intake_omc_dags.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 43
+    },
+    "message": "`main` is too complex (13 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 43,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 25,
+      "row": 250
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\runtime.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 250
+    },
+    "message": "`build_woland_service` is too complex (16 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 250,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 23,
+      "row": 466
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\runtime.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 466
+    },
+    "message": "`build_woland_swarm` is too complex (11 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 466,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 21,
+      "row": 618
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\runtime.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 618
+    },
+    "message": "`replay_graph_run` is too complex (14 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 618,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 29,
+      "row": 241
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\bout_service.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 241
+    },
+    "message": "`execute_7act_woland_bout` is too complex (14 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 241,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 14,
+      "row": 504
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\bout_service.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 504
+    },
+    "message": "`_run_acts` is too complex (26 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 504,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 21,
+      "row": 1173
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\bout_service.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 1173
+    },
+    "message": "`execute_bout` is too complex (42 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 1173,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 29,
+      "row": 67
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\cemetery_regression.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 67
+    },
+    "message": "`screen_known_regressions` is too complex (23 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 67,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 32,
+      "row": 168
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\corpora_scraper.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 168
+    },
+    "message": "`scrape_teamwork_session` is too complex (13 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 168,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 36,
+      "row": 294
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\corpora_scraper.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 294
+    },
+    "message": "`execute_mining_and_archival` is too complex (11 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 294,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 39,
+      "row": 520
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\digestion_service.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 520
+    },
+    "message": "`_extract_research_run_findings` is too complex (13 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 520,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 30,
+      "row": 647
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\digestion_service.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 647
+    },
+    "message": "`_extract_run_findings` is too complex (20 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 647,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 31,
+      "row": 968
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\digestion_service.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 968
+    },
+    "message": "`mine_harvest_snapshots` is too complex (29 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 968,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 27,
+      "row": 1142
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\digestion_service.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 1142
+    },
+    "message": "`digest_and_archive` is too complex (17 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 1142,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 27,
+      "row": 119
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\omc_dag_miner.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 119
+    },
+    "message": "`devour_and_archive` is too complex (14 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 119,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 34,
+      "row": 63
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\paper_review_miner.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 63
+    },
+    "message": "`scrape_swarm_receipt_file` is too complex (13 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 63,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 36,
+      "row": 175
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\paper_review_miner.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 175
+    },
+    "message": "`scrape_markdown_review_file` is too complex (12 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 175,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 34,
+      "row": 269
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\paper_review_miner.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 269
+    },
+    "message": "`scrape_paper_subdirectory` is too complex (25 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 269,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 29,
+      "row": 448
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\paper_review_miner.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 448
+    },
+    "message": "`scrape_run_directory` is too complex (15 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 448,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 30,
+      "row": 656
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\intelligence_digestion\\paper_review_miner.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 656
+    },
+    "message": "`ingest_single_receipt` is too complex (21 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 656,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 23,
+      "row": 137
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\nomos_compliance_use_case.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 137
+    },
+    "message": "`scan_contracts` is too complex (11 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 137,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 20,
+      "row": 128
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\omc_dag_intake.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 128
+    },
+    "message": "`intake_file` is too complex (14 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 128,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 21,
+      "row": 64
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_workflows_agents_skills\\application\\governance_digest\\digest_corpus.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 64
+    },
+    "message": "`pair_defect_rows` is too complex (12 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 64,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 18,
+      "row": 255
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_workflows_agents_skills\\application\\governance_digest\\digest_corpus.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 255
+    },
+    "message": "`digest_corpus` is too complex (45 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 255,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  },
+  {
+    "cell": null,
+    "code": "C901",
+    "end_location": {
+      "column": 17,
+      "row": 21
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_workflows_agents_skills\\frontend\\presenters\\harvest_presenter.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 21
+    },
+    "message": "`dispatch` is too complex (14 > 10)",
+    "name": "complex-structure",
+    "noqa_row": 21,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/complex-structure"
+  }
+]

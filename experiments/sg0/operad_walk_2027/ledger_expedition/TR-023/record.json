@@ -1,0 +1,65 @@
+{
+  "authority_effect": "None",
+  "basin": "operad",
+  "parse_diagnostic": null,
+  "proposal": {
+    "assumptions": [
+      "fixed report p and demand d on a stated comparison domain",
+      "witnessed obstruction: x,y with p(x)=p(y) and d(x)!=d(y)",
+      "report refinement can build and repair",
+      "coloured planar operad with operation records as colours",
+      "admission as composition guard",
+      "shared middle object m"
+    ],
+    "check": {
+      "kind": "compose",
+      "payload": {
+        "after": {
+          "z": "p=red"
+        },
+        "before": {
+          "x": "p=red",
+          "y": "p=red"
+        },
+        "first": {
+          "x": "m",
+          "y": "m"
+        },
+        "middle": {
+          "m": "p=red"
+        },
+        "second": {
+          "m": "z"
+        }
+      }
+    },
+    "evidence": "Finite observation: on comparison domain {x,y}, p(x)=p(y)='red' and d(x)=0, d(y)=1. The compose payload records only p='red' in before, middle, and after, and admits the graft x->m<-y followed by m->z. Mathematical inference: an admission guard reading only those readout strings has the same input under (i) a legitimate renaming with d constant and (ii) this witness-destroying graft with d(x)!=d(y); therefore shared-middle equality of p cannot certify preservation of d or retention of the original pair. Treating m's receipt as 'obstruction removed' is a changed demand plus a lost witness, not a solution on fixed (p,d). Proposed action: make d and witness/original-pair status typed fields of the operation record colour, and make composition reject a many-to-one graft when d differs unless it carries an explicit receipt retaining x,y or an exhaustive rejection certificate.",
+    "kind": "counterexample",
+    "next_attack": "For this exact compose payload and the recorded table d(x)=0,d(y)=1, which field does the proposed self-hosting admission guard read at m to reject the graft, and what is its recorded value?",
+    "statement": "A coloured planar operad whose operation-record colours expose only readout strings and whose composition guard checks only a shared middle name cannot unify Omega Engine, Woland, and Symbol Game on the stated terms: it passes the graft x,y->m when p(x)=p(y) and d(x)!=d(y), so it cannot distinguish legitimate renaming from destruction of the witnessed obstruction unless d, witness status, and original-pair status are typed, guard-visible fields."
+  },
+  "rejected_response_json": null,
+  "request_sha256": "b4a30c16586fe52005c3f64b8d1f5e153dd175c8e67038a9ebcdbff506e18c40",
+  "reservation_sha256": "79f3488f00d035e042b314fbe3f666f3986048b92972be20a2fb75ed2f207d47",
+  "response_sha256": "618e3419e9b37ab2463e420a7a9d46cbbb655f8bc37ccfee182bd14ea0115827",
+  "round": "TR-023",
+  "settlement_sha256": "869f33075bb53667a1cd448d08d94b599a8cb7c7a41556fac8e9b30799cfbdca",
+  "status": "answered",
+  "step": 23,
+  "verification": {
+    "composite": {
+      "failed_input": null,
+      "preserves": true
+    },
+    "first": {
+      "failed_input": null,
+      "preserves": true
+    },
+    "scope": "two finite rewrites and their composite",
+    "second": {
+      "failed_input": null,
+      "preserves": true
+    },
+    "status": "checked"
+  }
+}

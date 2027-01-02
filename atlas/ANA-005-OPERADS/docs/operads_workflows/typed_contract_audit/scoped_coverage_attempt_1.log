@@ -1,0 +1,12 @@
+Installed 20 packages in 2.69s
+...............................................                          [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.13.11-final-0 _______________
+
+Name                                                                       Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------------------------------------
+omega_engine_workflows_agents_skills\application\typed_contract_audit.py     135     12    91%   77, 82, 84, 92, 96, 100, 102, 129, 259, 285, 319-320
+--------------------------------------------------------------------------------------------------------
+TOTAL                                                                        135     12    91%
+Coverage JSON written to file C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/typed_contract_audit_coverage.json
+47 passed in 3.77s

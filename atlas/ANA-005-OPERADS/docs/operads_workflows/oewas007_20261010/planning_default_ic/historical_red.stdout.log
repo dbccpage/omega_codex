@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______ test_missing_legacy_registry_source_uses_bound_canonical_bytes ________
+
+portable_source = (WindowsPath('C:/Users/a343o/AppData/Local/Temp/ppo-historical-red-99988c6e91c84848975c107c3bc97985/test_missing_legac...-red-99988c6e91c84848975c107c3bc97985/test_missing_legacy_registry_s0/new-checkout/_ic/odni/migrations/oewas007'), ...)
+
+    def test_missing_legacy_registry_source_uses_bound_canonical_bytes(portable_source):
+        root, origin, raw, canonical, *_ = portable_source
+>       selected = _path(root, origin, historical_source_resolver=resolve_historical_path)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: _path() got an unexpected keyword argument 'historical_source_resolver'
+
+omega_engine_product_planning_office\tests\test_prior_art_historical_sources.py:45: TypeError
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_prior_art_historical_sources.py::test_missing_legacy_registry_source_uses_bound_canonical_bytes
+1 failed in 0.56s

@@ -1,0 +1,35 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___________ test_cli_emits_example_bound_to_current_typed_contracts ___________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x000001A9669E8440>
+
+    def test_cli_emits_example_bound_to_current_typed_contracts(capsys) -> None:
+        from omega_engine_workflows_agents_skills.contracts.typed_workflow_v1 import (
+            parse_typed_workflow,
+        )
+        from omega_engine_workflows_agents_skills.infrastructure.typed_workflow_compiler import main
+    
+        root = Path(__file__).resolve().parents[3]
+        assert main(["--repo-root", str(root), "--emit-example"]) == 0
+        output = capsys.readouterr().out
+        workflow = parse_typed_workflow(output.encode("utf-8")).to_domain()
+        assert workflow.root_node_id == "audit"
+        assert tuple(node.operation_id for node in workflow.nodes) == (
+            "woland-claim-audit",
+            "woland-scope-falsifier",
+        )
+        assert workflow.bindings[0].target_slot == 0
+        assert workflow.inputs[0].node_id == "falsifier"
+>       assert tuple((port.node_id, port.slot) for port in workflow.inputs) == (
+            ("falsifier", 0), ("audit", 1),
+        )
+E       AssertionError: assert (('falsifier', 0),) == (('falsifier'... ('audit', 1))
+E         
+E         Right contains one more item: ('audit', 1)
+E         Use -v to get more diff
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_cli.py:26: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_cli.py::test_cli_emits_example_bound_to_current_typed_contracts
+1 failed in 0.79s

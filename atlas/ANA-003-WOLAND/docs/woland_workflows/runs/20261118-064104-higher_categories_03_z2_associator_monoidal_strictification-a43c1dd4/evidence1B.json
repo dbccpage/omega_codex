@@ -1,0 +1,22 @@
+{
+    "candidate_sha":  "e186e8dbb833ea969dcb53c9ec488b54827de1746b1098661736e6cf79c9c773",
+    "claim_sha":  "40e63fc285daa99eba76d8ff70ff44a771c0dc8c7b04547847865c8b29fb7058",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "HC3Audit.pack_unpack",
+                                       "HC3Audit.unpack_pack",
+                                       "HC3Audit.triangle_census",
+                                       "HC3Audit.pentagon_shape"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "6709a4001cc6662c53e418927cbcb6233fb614e1940494a571df81ff376ff4a5",
+    "lean_sha":  "59a124200aa07de2367c1e39e40c062f90e75848d6f30e20477a4a71476fedca",
+    "lean_audit_sha":  "15b080a14a42c9bc7be58a0d95dd9803375373826f666cc236bfaaeb2982346f"
+}

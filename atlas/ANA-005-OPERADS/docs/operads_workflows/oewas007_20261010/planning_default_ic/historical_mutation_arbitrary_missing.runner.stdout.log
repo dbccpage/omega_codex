@@ -1,0 +1,32 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_ordinary_missing_or_escaping_paths_do_not_invoke_history[missing.pdf] __
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/historical_mutation_arbitrary_missing-2ae1cb2a9c5e4091bc48f432d1ee0ea3/test_ordinary_missing_or_escap0')
+relative = 'missing.pdf'
+
+    @pytest.mark.parametrize("relative", ["missing.pdf", "../escaped.pdf"])
+    def test_ordinary_missing_or_escaping_paths_do_not_invoke_history(tmp_path, relative):
+        def forbidden(*_):
+            pytest.fail("Only missing contained _intelligence sources may invoke history")
+    
+        with pytest.raises(ValueError):
+>           _path(tmp_path, relative, historical_source_resolver=forbidden)
+
+omega_engine_product_planning_office\tests\test_prior_art_historical_sources.py:165: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:37: in _path
+    selected = historical_source_resolver(root.resolve(), origin).resolve(strict=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+_ = (WindowsPath('C:/Users/a343o/AppData/Local/Temp/historical_mutation_arbitrary_missing-2ae1cb2a9c5e4091bc48f432d1ee0ea3/test_ordinary_missing_or_escap0'), 'missing.pdf')
+
+    def forbidden(*_):
+>       pytest.fail("Only missing contained _intelligence sources may invoke history")
+E       Failed: Only missing contained _intelligence sources may invoke history
+
+omega_engine_product_planning_office\tests\test_prior_art_historical_sources.py:162: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_prior_art_historical_sources.py::test_ordinary_missing_or_escaping_paths_do_not_invoke_history[missing.pdf]
+1 failed in 0.27s

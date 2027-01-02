@@ -1,0 +1,80 @@
+.F....F...                                                               [100%]
+================================== FAILURES ===================================
+_ test_bound_instruction_encoding_errors_are_typed_refusals[Invalid UTF-8: \xff\n] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-489/test_bound_instruction_encodin0')
+raw_body = b'Invalid UTF-8: \xff\n'
+
+    @pytest.mark.parametrize("raw_body", [b"Invalid UTF-8: \xff\n", b"Unexpected CRLF.\r\n"])
+    def test_bound_instruction_encoding_errors_are_typed_refusals(tmp_path: Path, raw_body: bytes) -> None:
+        root, _tracked = _generated_estate(tmp_path)
+        source = root / CONTRACT_ROOT / "woland_claim_audit.json"
+        value = json.loads(source.read_bytes())
+        body = root / value["instruction"]["path"]
+        body.write_bytes(raw_body)
+        value["instruction"].update(sha256=hashlib.sha256(raw_body).hexdigest(), byte_length=len(raw_body))
+        source.write_bytes(canonical_bytes(value))
+    
+        with pytest.raises(TypedContractCompileRefusal):
+>           compile_typed_contracts(root)
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_review.py:83: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_workflows_agents_skills\infrastructure\typed_contract_compiler.py:188: in compile_typed_contracts
+    bodies = tuple(_resource(root, wire.instruction).decode("utf-8") for wire in wires)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+.0 = <tuple_iterator object at 0x000001A262E280D0>
+
+>   bodies = tuple(_resource(root, wire.instruction).decode("utf-8") for wire in wires)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 15: invalid start byte
+
+omega_engine_workflows_agents_skills\infrastructure\typed_contract_compiler.py:188: UnicodeDecodeError
+_ test_scope_subset_binding_obeys_independent_membership_oracle[claim2-evidence2-False] _
+
+claim = (), evidence = ('code',), expected = False
+
+    @pytest.mark.parametrize(("claim", "evidence", "expected"), [
+        (("code",), ("code", "paper"), False),
+        (("code", "paper"), ("code", "paper"), False),
+        ((), ("code",), False),
+        (("code", "paper"), ("code",), True),
+    ])
+    def test_scope_subset_binding_obeys_independent_membership_oracle(claim, evidence, expected) -> None:
+        package = compile_typed_contracts(ROOT)
+>       subject = AntiSkillSubjectV1(
+            claim_scope=claim, evidence_scope=evidence,
+            producer_identity="independent.producer", verifier_identity="independent.verifier",
+            claim_mode="PROPOSAL", requested_effect="NONE",
+        )
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_review.py:101: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+<string>:14: in __init__
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = AntiSkillSubjectV1(claim_scope=(), evidence_scope=('code',), producer_identity='independent.producer', verifier_identi...proval_reference='', nonclaims=(), authority_effect='None', schema_version='omega.antiskill.subject.v1', subject_id='')
+
+    def __post_init__(self) -> None:
+        object.__setattr__(
+            self,
+            "claim_scope",
+            _string_tuple(self.claim_scope, "claim_scope", identifiers=True),
+        )
+        object.__setattr__(
+            self,
+            "evidence_scope",
+            _string_tuple(self.evidence_scope, "evidence_scope", identifiers=True),
+        )
+        if not self.claim_scope:
+>           raise ValueError("claim_scope must not be empty")
+E           ValueError: claim_scope must not be empty
+
+omega_engine_workflows_agents_skills\domain\anti_skills\anti_skill_v2.py:201: ValueError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_review.py::test_bound_instruction_encoding_errors_are_typed_refusals[Invalid UTF-8: \xff\n]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_review.py::test_scope_subset_binding_obeys_independent_membership_oracle[claim2-evidence2-False]
+2 failed, 8 passed in 1.67s

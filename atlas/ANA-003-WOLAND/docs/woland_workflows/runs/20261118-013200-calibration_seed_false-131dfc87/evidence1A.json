@@ -1,0 +1,19 @@
+{
+    "candidate_sha":  "b0cdbab710d835ae3fe460df5470e92041f458bcce5afa539e8f8c4f5f407cdd",
+    "claim_sha":  "86658cf01858a7e9e4b32f01ac30e2a482cbfd1e51024902d8b54c064bd3e6e1",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "OmegaCodex.calibration_refutation"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "3398a8eebf7092b43d68bfbefb6b6accc7fa96e5be418607f06d08eaf56b12c1",
+    "lean_sha":  "17273c77ad2c32af3066aad895bd9f136bfdead50652860c542f3c4cf35b5481",
+    "lean_audit_sha":  "9e75f6955869c325ebe8409c6ad6eabdb92b978f9c9371f66972a1efb3cfcbba"
+}

@@ -1,0 +1,3 @@
+<frozen runpy>:128: RuntimeWarning: 'omega_engine_product_planning_office.use_cases.epic_manifest_audit' found in sys.modules after import of package 'omega_engine_product_planning_office.use_cases', but prior to execution of 'omega_engine_product_planning_office.use_cases.epic_manifest_audit'; this may result in unpredictable behaviour
+EPIC_MANIFEST_WRITTEN epics=61 path=omega_engine_product_planning_office/plans/epics/epic_manifest.json
+EPIC_MANIFEST_OK manifest=omega_engine_product_planning_office/plans/epics/epic_manifest.json epics=61 source_snapshots=0 content_set_sha256=4fc63caf38a04790aa3377d65db5f931d342e16255c7561f288fbd1639d06c1d AuthorityEffect=None

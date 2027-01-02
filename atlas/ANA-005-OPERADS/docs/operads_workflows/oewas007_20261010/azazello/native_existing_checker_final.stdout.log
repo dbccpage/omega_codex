@@ -1,0 +1,14 @@
+
+running 9 tests
+test woland_host::checker_tests::raw_invalid_utf8_and_oversized_candidate_are_byte_bound_rejections ... ok
+test woland_host::checker_tests::invalid_c011_request_refuses_before_routing_or_storage ... ok
+test woland_host::checker_tests::checker_emission_resolves_to_actual_audit_dossier_without_persona_verification ... ok
+test woland_host::checker_tests::exact_c011_full_bout_binds_bytes_and_remains_fixture_only ... ok
+test woland_host::checker_tests::native_c011_request_selects_checker_and_retains_rejected_fixture_bytes ... ok
+test woland_host::checker_tests::null_checker_malformed_critique_and_live_flag_keep_existing_fences ... ok
+test woland_host::checker_tests::weighted_nonzero_certificate_is_checked_without_claiming_repair_or_authority ... ok
+test woland_host::checker_tests::changed_case_rechecks_same_candidate_and_recovery_gets_new_run_receipt ... ok
+test woland_host::checker_tests::c011_wrong_primal_gap_and_wire_shapes_cannot_survive_terminal_gate ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 397 filtered out; finished in 6.92s
+

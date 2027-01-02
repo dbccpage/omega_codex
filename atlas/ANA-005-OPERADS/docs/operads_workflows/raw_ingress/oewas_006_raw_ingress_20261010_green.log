@@ -1,0 +1,25 @@
+   Compiling omega_prompt_civilization v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_prompt_civilization)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.60s
+     Running tests\pharmacy_raw_binding_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\pharmacy_raw_binding_contract-24bba29bf72b0d6a.exe)
+
+running 17 tests
+test duplicate_identical_values_are_still_ambiguous ... ok
+test duplicate_escaped_key_cannot_erase_authority ... ok
+test bom_retains_the_existing_error_variant ... ok
+test duplicate_neutral_keys_are_refused_too ... ok
+test duplicate_persona_cannot_erase_authority ... ok
+test arbitrary_precision_numbers_keep_the_existing_value_contract ... ok
+test duplicate_reverse_order_is_also_refused ... ok
+test invalid_json_is_a_typed_refusal_with_fresh_recovery ... ok
+test invalid_utf8_retains_the_existing_error_variant ... ok
+test unique_escaped_nested_authority_uses_the_public_ingestion_port ... ok
+test raw_normalized_and_semantic_digests_follow_their_distinct_byte_contracts ... ok
+test bomless_utf16_retains_the_existing_error_variant ... ok
+test unique_keys_are_local_to_each_object ... ok
+test duplicate_nested_keys_are_refused_in_maps_and_arrays ... ok
+test scalar_and_container_values_remain_accepted ... ok
+test duplicate_recovery_requires_new_unambiguous_bytes ... ok
+test unique_neutral_persona_remains_healthy ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

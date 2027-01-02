@@ -1,0 +1,33 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ test_finite_audit_runs_real_predicate_and_never_self_admits _________
+
+    def test_finite_audit_runs_real_predicate_and_never_self_admits() -> None:
+        package = compile_typed_contracts(ROOT)
+        subject = _subject()
+        clean = audit_typed_contracts(subject, compile_current=lambda: compile_typed_contracts(ROOT))
+        assert isinstance(clean, Ok), clean
+        receipt = clean.value
+        assert receipt.contracts_digest == package.contracts_digest
+        assert receipt.subject_id == subject.subject_id
+        assert receipt.evaluation_receipt.outcome == "COMPUTED_PASS"
+        assert receipt.hits == ()
+        assert receipt.disposition == "CLEAN"
+        assert receipt.admission == "Unadmitted"
+        assert receipt.runtime_activation == "HOLD"
+        assert receipt.authority_effect == "None"
+    
+        hostile = replace(subject, evidence_scope=("code",), subject_id="")
+        found = audit_typed_contracts(hostile, compile_current=lambda: compile_typed_contracts(ROOT))
+        assert isinstance(found, Ok), found
+        assert found.value.subject_id == hostile.subject_id
+>       assert found.value.disposition == "FINDING"
+E       AssertionError: assert 'CLEAN' == 'FINDING'
+E         
+E         - FINDING
+E         + CLEAN
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py:99: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py::test_finite_audit_runs_real_predicate_and_never_self_admits
+1 failed in 0.93s

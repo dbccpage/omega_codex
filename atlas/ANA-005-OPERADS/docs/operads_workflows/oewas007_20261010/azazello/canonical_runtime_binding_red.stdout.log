@@ -1,0 +1,19 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_ test_explicit_canonical_runtime_root_refuses_invalid_existing_custody_binding _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_runtime_binding_red_1791689598318139100/test_explicit_canonical_runtim0')
+
+    def test_explicit_canonical_runtime_root_refuses_invalid_existing_custody_binding(tmp_path):
+        from omega_engine_woland.runtime import build_woland_runtime
+        control = tmp_path / "_ic/odni/migration"
+        control.mkdir(parents=True)
+        (control / "activation.json").write_bytes(b"{corrupt")
+>       with pytest.raises(ValueError, match="METADATA_INVALID"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:125: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_explicit_canonical_runtime_root_refuses_invalid_existing_custody_binding
+1 failed, 1 passed in 3.64s

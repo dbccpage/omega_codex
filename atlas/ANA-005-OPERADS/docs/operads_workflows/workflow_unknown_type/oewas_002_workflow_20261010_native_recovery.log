@@ -1,0 +1,28 @@
+   Compiling omega_workflows_agents_skills v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_workflows_agents_skills)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.54s
+     Running tests\planar_parity.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\planar_parity-68511ce0063bf5bd.exe)
+
+running 2 tests
+test operation_ingress_rejects_caller_authored_arity_and_authority ... ok
+test frozen_python_planar_domain_and_sovereign_kernel_overlap ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\workflow_parity.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\workflow_parity-0d3b4bed956ab47e.exe)
+
+running 2 tests
+test workflow_ingress_turns_untyped_python_failures_into_refusals ... ok
+test frozen_python_workflow_findings_and_repeated_steps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\workflow_step_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\workflow_step_contract-9b02a1e7e65040a6.exe)
+
+running 4 tests
+test nonzero_nested_slot_and_reordered_witness_match_literal_boundaries ... ok
+test non_string_operation_names_are_unknown_not_inventory_entries ... ok
+test repeated_unary_control_and_second_step_mismatch_recover ... ok
+test non_object_steps_preserve_indexed_bad_step_refusal ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

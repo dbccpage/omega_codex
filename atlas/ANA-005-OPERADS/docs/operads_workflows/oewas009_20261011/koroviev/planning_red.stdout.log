@@ -1,0 +1,85 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+________________ test_shipped_walk_covers_every_reviewed_epic _________________
+
+    def test_shipped_walk_covers_every_reviewed_epic():
+        from pathlib import Path
+    
+        root = Path(__file__).resolve().parents[2]
+>       report = audit(root)
+                 ^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_epic_tdd_plan_audit.py:76: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:36: in audit
+    _check_plan(root, row)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_symbol_game')
+row = {'path': 'omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_009_cross_engine_ingress_parity_oewas_o...38ab925d490c92c5391921166d70d64aaee618bf6b779b813e', 'epic_id': 'EPIC-OE-OEWAS-009', 'lifecycle': 'RESEARCH_HOLD', ...}
+
+    def _check_plan(root: Path, row: dict) -> None:
+        path = _path(root, row["path"])
+        raw = path.read_bytes()
+        if raw.startswith(b"\xef\xbb\xbf") or hashlib.sha256(raw).hexdigest() != row["sha256"]:
+>           raise ValueError(f"Epic digest or encoding mismatch: {path}")
+E           ValueError: Epic digest or encoding mismatch: C:\Users\a343o\.codex\worktrees\oewas-007-intelligence-migration\the_symbol_game\omega_engine_product_planning_office\plans\epics\oewas\epic_oe_oewas_009_cross_engine_ingress_parity_oewas_oeeis_oewoland_plan.md
+
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:46: ValueError
+_______________ test_current_map_resolves_all_declared_systems ________________
+
+    def test_current_map_resolves_all_declared_systems():
+>       result = audit(root(), historical_source_resolver=IcHistoricalSourceResolver())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_prior_art_epic_audit.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:145: in audit
+    _check_inventory(root, mapping, historical_source_resolver)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_symbol_game')
+mapping = {'schema': 'omega.product_planning.prior-art-epic-map.v1', 'authority_effect': 'None', 'base_revision': '6c44a0ddd330d827d989eaefad4215d03a88ed9a', 'original_inventory_base_revision': 'ee4823c0d0a6523a80f9159424dbfdab24a926ac', ...}
+historical_source_resolver = <omega_engine_product_planning_office.infrastructure.prior_art_sources.IcHistoricalSourceResolver object at 0x00000246FBF7C590>
+
+    def _check_inventory(
+        root: Path, mapping: dict, historical_source_resolver: HistoricalSourceResolver | None = None
+    ) -> None:
+        inventory = mapping["prior_epic_inventory"]
+        if not inventory or len({row["path"] for row in inventory}) != len(inventory):
+            raise ValueError("Missing or duplicate prior-epic inventory")
+        for row in inventory:
+            if _digest(_path(root, row["path"], historical_source_resolver)) != row["sha256"]:
+>               raise ValueError(f"Prior epic digest mismatch: {row['path']}")
+E               ValueError: Prior epic digest mismatch: omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_009_cross_engine_ingress_parity_oewas_oeeis_oewoland_plan.md
+
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:81: ValueError
+___________________ test_the_shipped_manifest_audits_clean ____________________
+
+    def test_the_shipped_manifest_audits_clean() -> None:
+        """The check whose absence let a drift reach `origin/main`."""
+>       report = audit.audit_epic_manifest(REPO_ROOT)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_epic_manifest_audit.py:783: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\epic_manifest_audit.py:277: in audit_epic_manifest
+    data = _read_and_verify_entry(repo_root, entry, source=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+omega_engine_product_planning_office\use_cases\epic_manifest_audit.py:145: in _read_and_verify_entry
+    fail(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+code = 'BYTE_COUNT_MISMATCH'
+detail = 'omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_009_cross_engine_ingress_parity_oewas_oeeis_oewoland_plan.md: manifest=9391, observed=14749'
+
+    def fail(code: str, detail: str) -> NoReturn:
+>       raise EpicManifestError(code, detail)
+E       omega_engine_product_planning_office.domain.manifest_models.EpicManifestError: EPIC_MANIFEST_ERROR[BYTE_COUNT_MISMATCH]: omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_009_cross_engine_ingress_parity_oewas_oeeis_oewoland_plan.md: manifest=9391, observed=14749
+
+omega_engine_product_planning_office\domain\manifest_models.py:82: EpicManifestError
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_epic_tdd_plan_audit.py::test_shipped_walk_covers_every_reviewed_epic
+FAILED omega_engine_product_planning_office/tests/test_prior_art_epic_audit.py::test_current_map_resolves_all_declared_systems
+FAILED omega_engine_product_planning_office/tests/test_epic_manifest_audit.py::test_the_shipped_manifest_audits_clean
+3 failed in 8.21s

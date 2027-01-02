@@ -1,0 +1,53 @@
+............................F.F                                          [100%]
+================================== FAILURES ===================================
+__ test_native_gate_and_candidate_readback_share_exact_task_run_and_ic_root ___
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas009-native_composition_green-qf57sneu/test_native_gate_and_candidate0')
+
+    def test_native_gate_and_candidate_readback_share_exact_task_run_and_ic_root(tmp_path):
+        swarm, gate, calls = _swarm(tmp_path)
+        result = swarm.run_bout(
+            "Finite cross-engine ingress control", "parity-009", fixture_mode=False
+        ).unwrap()
+        assert len(calls) == 1
+        assert result.dispatch_decision.disposition == "CLEAR"
+        assert result.seal_decision.disposition == "CLEAR"
+        assert (
+            result.dispatch_decision.registry_id
+            == result.seal_decision.registry_id
+            == gate.snapshot.registry_id
+        )
+>       assert result.outcome.status == "FIXTURE_ONLY"
+E       AssertionError: assert 'NOT_MEASURED' == 'FIXTURE_ONLY'
+E         
+E         - FIXTURE_ONLY
+E         + NOT_MEASURED
+
+omega_engine_woland\tests\spine\test_native_cross_engine_pipeline.py:60: AssertionError
+__ test_candidate_storage_failure_is_residual_and_keeps_native_bout_verdict ___
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas009-native_composition_green-qf57sneu/test_candidate_storage_failure0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001F9659218D0>
+
+    def test_candidate_storage_failure_is_residual_and_keeps_native_bout_verdict(tmp_path, monkeypatch):
+        swarm, gate, calls = _swarm(tmp_path)
+    
+        def disk_failure(self, antibody):
+            raise OSError("controlled candidate disk failure")
+    
+        monkeypatch.setattr(PharmacyCatalogRepository, "save_antibody", disk_failure)
+        result = swarm.run_bout(
+            "Finite storage failure control", "parity-store-fail", fixture_mode=False
+        ).unwrap()
+        assert len(calls) == 1
+>       assert result.outcome.status == "FIXTURE_ONLY"
+E       AssertionError: assert 'NOT_MEASURED' == 'FIXTURE_ONLY'
+E         
+E         - FIXTURE_ONLY
+E         + NOT_MEASURED
+
+omega_engine_woland\tests\spine\test_native_cross_engine_pipeline.py:108: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_native_cross_engine_pipeline.py::test_native_gate_and_candidate_readback_share_exact_task_run_and_ic_root
+FAILED omega_engine_woland/tests/spine/test_native_cross_engine_pipeline.py::test_candidate_storage_failure_is_residual_and_keeps_native_bout_verdict
+2 failed, 29 passed in 10.40s

@@ -1,0 +1,71 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ test_finite_audit_runs_real_predicate_and_never_self_admits _________
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-typed-contracts/the_symbol_game')
+relative = 'omega_engine_workflows_agents_skills/catalog/contracts/v1/woland_claim_audit.json'
+
+    def _read(root: Path, relative: str) -> bytes:
+        path = root / relative
+        for component in (path, *path.parents):
+            if component == root.parent:
+                break
+            try:
+>               info = component.lstat()
+                       ^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\infrastructure\typed_contract_compiler.py:59: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_abc.py:437: in lstat
+    return self.stat(follow_symlinks=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-typed-contracts/the_symbol_game/omega_engine_workflows_agents_skills/catalog/contracts/v1/woland_claim_audit.json')
+follow_symlinks = False
+
+    def stat(self, *, follow_symlinks=True):
+        """
+        Return the result of the stat() system call on this path, like
+        os.stat() does.
+        """
+>       return os.stat(self, follow_symlinks=follow_symlinks)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [WinError 2] The system cannot find the file specified: 'C:\\Users\\a343o\\.codex\\worktrees\\oewas-typed-contracts\\the_symbol_game\\omega_engine_workflows_agents_skills\\catalog\\contracts\\v1\\woland_claim_audit.json'
+
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_local.py:515: FileNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_finite_audit_runs_real_predicate_and_never_self_admits() -> None:
+>       package = compile_typed_contracts(ROOT)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_workflows_agents_skills\infrastructure\typed_contract_compiler.py:109: in compile_typed_contracts
+    source_rows = tuple((ROOT + "/" + name, _read(root, ROOT + "/" + name)) for name in CONTRACT_FILES)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+omega_engine_workflows_agents_skills\infrastructure\typed_contract_compiler.py:109: in <genexpr>
+    source_rows = tuple((ROOT + "/" + name, _read(root, ROOT + "/" + name)) for name in CONTRACT_FILES)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-typed-contracts/the_symbol_game')
+relative = 'omega_engine_workflows_agents_skills/catalog/contracts/v1/woland_claim_audit.json'
+
+    def _read(root: Path, relative: str) -> bytes:
+        path = root / relative
+        for component in (path, *path.parents):
+            if component == root.parent:
+                break
+            try:
+                info = component.lstat()
+            except OSError as exc:
+>               raise TypedContractCompileRefusal("SOURCE_UNAVAILABLE", relative) from exc
+E               omega_engine_workflows_agents_skills.infrastructure.typed_contract_compiler.TypedContractCompileRefusal: SOURCE_UNAVAILABLE: omega_engine_workflows_agents_skills/catalog/contracts/v1/woland_claim_audit.json
+
+omega_engine_workflows_agents_skills\infrastructure\typed_contract_compiler.py:61: TypedContractCompileRefusal
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py::test_finite_audit_runs_real_predicate_and_never_self_admits
+1 failed in 0.74s

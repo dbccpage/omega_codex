@@ -1,0 +1,32 @@
+{
+    "candidate_sha":  "8ad59154f053620e503cdb0b3cdd4880f84cc7da85e3ec4f024a373d231d50db",
+    "claim_sha":  "9947d3728cc8724111898780230a77a00ee8012588caab56f8d1eecc0916c6c2",
+    "claim_correspondence":  "UNVERIFIED",
+    "rust":  "not_run_execution_disabled",
+    "rust_tests":  0,
+    "lean":  "not_run_execution_disabled",
+    "lean_axioms_ok":  false,
+    "selected_lean_declarations":  [
+                                       "DER14701.walkBij_append",
+                                       "DER14701.walkBij_reverse",
+                                       "DER14701.walkBij_gauge_covariant",
+                                       "DER14701.flat_iff_closed_loops_id",
+                                       "DER14701.abelianShadow_vanishes_on_commutator",
+                                       "DER14701.abelianShadowMod2_vanishes_on_commutator",
+                                       "DER14701.commutator_plaquette_zero_tally",
+                                       "DER14701.commutator_plaquette_class_map",
+                                       "DER14701.swap01_not_affine",
+                                       "DER14701.z5Witness_not_affine",
+                                       "DER14701.commutator_cycle",
+                                       "DER14701.coord_commutator_moves",
+                                       "DER14701.independent_end_relabel_trivializes_z5Witness",
+                                       "DER14701.shared_mixed_obstruction"
+                                   ],
+    "processes":  [
+
+                  ],
+    "log":  "",
+    "rust_sha":  "22ec2fdd6f480b84bcdbab017907ec373ba96e99eb673af8d1611e68234b3b13",
+    "lean_sha":  "2764e31afd419e92533d217f5a34014b94feca5e3ed4b2d1862f0fa5ac434dc4",
+    "lean_audit_sha":  "2b6175333b4d410ecb17de71cd352b276a0401fe174f607967d63b84673945cd"
+}

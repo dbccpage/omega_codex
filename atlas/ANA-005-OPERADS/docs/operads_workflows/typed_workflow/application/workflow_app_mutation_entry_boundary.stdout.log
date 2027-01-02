@@ -1,0 +1,132 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+_ test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries0] _
+
+entries = (WorkflowInputV1(node_id='audit', slot=1), WorkflowInputV1(node_id='guard', slot=0))
+
+    @pytest.mark.parametrize(
+        "entries",
+        [
+            (WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0),),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 0)),
+        ],
+    )
+    def test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse(entries):
+        docs, workflow = _example()
+>       _refuses("ENTRY_BOUNDARY_MISMATCH", docs, replace(workflow, inputs=entries))
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:216: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+code = 'ENTRY_BOUNDARY_MISMATCH'
+docs = (SkillDocumentV3(document_id=DocumentId(value='woland-claim-audit'), skill_id=SkillId(value='woland-claim-audit'), sou...nite executable predicate and benign controls.'),), compositions=(), residual_spans=(), proven_root_operation_id=None))
+workflow = TypedWorkflowV1(workflow_id='woland-review', root_node_id='audit', nodes=(WorkflowNodeV1(node_id='audit', operation_id...'audit', target_slot=0),), inputs=(WorkflowInputV1(node_id='audit', slot=1), WorkflowInputV1(node_id='guard', slot=0)))
+kwargs = {}
+
+    def _refuses(code, docs, workflow, **kwargs):
+>       with pytest.raises(WorkflowCompileRefusal) as raised:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE WorkflowCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:121: Failed
+_ test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries1] _
+
+entries = (WorkflowInputV1(node_id='guard', slot=0),)
+
+    @pytest.mark.parametrize(
+        "entries",
+        [
+            (WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0),),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 0)),
+        ],
+    )
+    def test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse(entries):
+        docs, workflow = _example()
+>       _refuses("ENTRY_BOUNDARY_MISMATCH", docs, replace(workflow, inputs=entries))
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:216: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+code = 'ENTRY_BOUNDARY_MISMATCH'
+docs = (SkillDocumentV3(document_id=DocumentId(value='woland-claim-audit'), skill_id=SkillId(value='woland-claim-audit'), sou...nite executable predicate and benign controls.'),), compositions=(), residual_spans=(), proven_root_operation_id=None))
+workflow = TypedWorkflowV1(workflow_id='woland-review', root_node_id='audit', nodes=(WorkflowNodeV1(node_id='audit', operation_id...1(source_node_id='guard', target_node_id='audit', target_slot=0),), inputs=(WorkflowInputV1(node_id='guard', slot=0),))
+kwargs = {}
+
+    def _refuses(code, docs, workflow, **kwargs):
+>       with pytest.raises(WorkflowCompileRefusal) as raised:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE WorkflowCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:121: Failed
+_ test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries2] _
+
+entries = (WorkflowInputV1(node_id='guard', slot=0), WorkflowInputV1(node_id='audit', slot=1), WorkflowInputV1(node_id='guard', slot=0))
+
+    @pytest.mark.parametrize(
+        "entries",
+        [
+            (WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0),),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 0)),
+        ],
+    )
+    def test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse(entries):
+        docs, workflow = _example()
+>       _refuses("ENTRY_BOUNDARY_MISMATCH", docs, replace(workflow, inputs=entries))
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:216: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+code = 'ENTRY_BOUNDARY_MISMATCH'
+docs = (SkillDocumentV3(document_id=DocumentId(value='woland-claim-audit'), skill_id=SkillId(value='woland-claim-audit'), sou...nite executable predicate and benign controls.'),), compositions=(), residual_spans=(), proven_root_operation_id=None))
+workflow = TypedWorkflowV1(workflow_id='woland-review', root_node_id='audit', nodes=(WorkflowNodeV1(node_id='audit', operation_id...wInputV1(node_id='guard', slot=0), WorkflowInputV1(node_id='audit', slot=1), WorkflowInputV1(node_id='guard', slot=0)))
+kwargs = {}
+
+    def _refuses(code, docs, workflow, **kwargs):
+>       with pytest.raises(WorkflowCompileRefusal) as raised:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE WorkflowCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:121: Failed
+_ test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries3] _
+
+entries = (WorkflowInputV1(node_id='guard', slot=0), WorkflowInputV1(node_id='audit', slot=0))
+
+    @pytest.mark.parametrize(
+        "entries",
+        [
+            (WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0),),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 1), WorkflowInputV1("guard", 0)),
+            (WorkflowInputV1("guard", 0), WorkflowInputV1("audit", 0)),
+        ],
+    )
+    def test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse(entries):
+        docs, workflow = _example()
+>       _refuses("ENTRY_BOUNDARY_MISMATCH", docs, replace(workflow, inputs=entries))
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:216: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+code = 'ENTRY_BOUNDARY_MISMATCH'
+docs = (SkillDocumentV3(document_id=DocumentId(value='woland-claim-audit'), skill_id=SkillId(value='woland-claim-audit'), sou...nite executable predicate and benign controls.'),), compositions=(), residual_spans=(), proven_root_operation_id=None))
+workflow = TypedWorkflowV1(workflow_id='woland-review', root_node_id='audit', nodes=(WorkflowNodeV1(node_id='audit', operation_id...'audit', target_slot=0),), inputs=(WorkflowInputV1(node_id='guard', slot=0), WorkflowInputV1(node_id='audit', slot=0)))
+kwargs = {}
+
+    def _refuses(code, docs, workflow, **kwargs):
+>       with pytest.raises(WorkflowCompileRefusal) as raised:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE WorkflowCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:121: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_compiler.py::test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries0]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_compiler.py::test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries1]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_compiler.py::test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries2]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_compiler.py::test_equal_colour_entry_reordering_missing_extra_and_bound_slots_refuse[entries3]
+4 failed, 60 deselected in 1.46s

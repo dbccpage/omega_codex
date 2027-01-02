@@ -1,0 +1,28 @@
+{
+  "command": [
+    "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "--tb=short",
+    "-p",
+    "no:cacheprovider",
+    "omega_engine_operads/tests/unit/test_claim_hygiene_family.py",
+    "omega_engine_operads/tests/unit/test_workflow_planning.py",
+    "omega_engine_operads/tests/unit/test_claim_hygiene_execution.py",
+    "omega_engine_operads/tests/unit/test_workflow_comparison_budget.py",
+    "omega_engine_operads/tests/unit/test_planning_cli.py",
+    "omega_engine_operads/tests/unit/test_typed_workflow_compiler.py",
+    "omega_engine_operads/tests/unit/test_planar_nested_contract.py",
+    "omega_engine_operads/skill_operad/tests/test_operad_laws_on_values.py",
+    "--basetemp",
+    "C:\\Users\\a343o\\AppData\\Local\\Temp\\oeop-final-2899551f8573463f84bcd7828e496e36",
+    "--junitxml",
+    "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\23\\01a16779-c515-7f93-afae-d489c63427e3\\oeop-upgrade\\focused-tests.xml"
+  ],
+  "cwd": "C:\\Users\\a343o\\.codex\\worktrees\\oeop-typed-planning\\the_symbol_game",
+  "started_at": "2026-10-23T07:36:54.607851+00:00",
+  "exit_code": 0,
+  "log_sha256": "a46eb30c04d42ca29a98567e4aa0e70a918233650df8731d41bc9a027f04cb93"
+}

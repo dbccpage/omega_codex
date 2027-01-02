@@ -1,0 +1,24 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____ test_duplicate_inputs_refuse_before_compiler_persistence_and_recover _____
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-478/test_duplicate_inputs_refuse_b0')
+
+    def test_duplicate_inputs_refuse_before_compiler_persistence_and_recover(tmp_path: Path) -> None:
+        content = _write(tmp_path, _declaration("operation_id: unique:audit\ninputs: Code\ninputs: []"))
+        db = tmp_path / "catalog.sqlite3"
+        with SqliteUnitOfWork(str(db)) as uow:
+            handler = CompileCatalogHandler(
+                FsEstateSourceAdapter(tmp_path), LosslessMarkdownParserAdapter(),
+                LegacyCatalogReaderAdapter(tmp_path), uow, SystemClock(), UuidIdGenerator(),
+            )
+            refused = handler.handle(_command())
+>           assert refused.is_err, "Repeated inputs must not silently select a nullary operation"
+E           AssertionError: Repeated inputs must not silently select a nullary operation
+E           assert False
+E            +  where False = Ok(value=CompileCatalogResultDTO(catalog_id='cat_5d8d8f00bc12', estate_ref='unique-yaml', epoch=1, total_skills=1, total_operations=1, catalog_digest='sha256:7107999a525b29469a58e9899b87e84828ad2a19675eb1588d3e632b2871f422')).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:71: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_duplicate_inputs_refuse_before_compiler_persistence_and_recover
+1 failed in 0.53s

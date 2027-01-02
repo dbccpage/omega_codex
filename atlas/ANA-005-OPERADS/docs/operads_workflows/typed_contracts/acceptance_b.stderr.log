@@ -1,0 +1,2 @@
+C:\Users\a343o\source\repos\.uv\archive-v0\69J6iOI6h0OX_dPd9hGjo\Lib\site-packages\coverage\inorout.py:558: CoverageWarning: Module omega_engine_operations.use_cases.packaging.project_typed_contracts was never imported. (module-not-imported); see https://coverage.readthedocs.io/en/7.16.2/messages.html#warning-module-not-imported
+  self.warn(f"Module {pkg} was never imported.", slug="module-not-imported")

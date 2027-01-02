@@ -1,0 +1,15 @@
+.........................                                                [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.13.11-final-0 _______________
+
+Name                                                                             Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------------------------------------------------------------
+omega_engine_operations\use_cases\packaging\project_typed_contracts.py             136      5     56      3    96%   115, 149, 157-158, 169
+omega_engine_workflows_agents_skills\application\typed_contract_audit.py           137      2     48      0    99%   322-323
+omega_engine_workflows_agents_skills\contracts\typed_capabilities_v1.py            101      0     16      0   100%
+omega_engine_workflows_agents_skills\domain\entities\typed_contract_package.py      15      0      0      0   100%
+omega_engine_workflows_agents_skills\infrastructure\typed_contract_compiler.py     154      1     38      2    98%   74->83, 388
+----------------------------------------------------------------------------------------------------------------------------
+TOTAL                                                                              543      8    158      5    98%
+Coverage JSON written to file C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine_workflows_agents_skills\receipts\typed_contracts_20261010\coverage_final.json
+25 passed in 6.00s

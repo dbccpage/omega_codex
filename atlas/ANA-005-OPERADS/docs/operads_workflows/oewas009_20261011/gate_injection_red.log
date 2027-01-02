@@ -1,0 +1,18 @@
+....F                                                                    [100%]
+================================== FAILURES ===================================
+______________ test_composition_accepts_one_shared_explicit_gate ______________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas009-gate_injection_red-_upcmua9/test_composition_accepts_one_s0')
+
+    def test_composition_accepts_one_shared_explicit_gate(tmp_path):
+        from omega_engine_woland.infrastructure.estates.oewas_anti_skill import OewasAntiSkillAdapter
+        from omega_engine_woland.runtime import build_woland_spine
+        gate = OewasAntiSkillAdapter()
+>       spine = build_woland_spine(tmp_path, anti_skill_gate=gate)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: build_woland_spine() got an unexpected keyword argument 'anti_skill_gate'. Did you mean 'anti_skill_runtime'?
+
+omega_engine_woland\tests\spine\test_cross_engine_task_binding.py:72: TypeError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_cross_engine_task_binding.py::test_composition_accepts_one_shared_explicit_gate
+1 failed, 4 passed in 1.23s

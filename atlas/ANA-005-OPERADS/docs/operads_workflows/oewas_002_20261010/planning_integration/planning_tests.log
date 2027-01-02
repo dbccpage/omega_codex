@@ -1,0 +1,58 @@
+................................................................F.....F. [ 72%]
+...........................                                              [100%]
+================================== FAILURES ===================================
+________________ test_shipped_walk_covers_every_reviewed_epic _________________
+
+    def test_shipped_walk_covers_every_reviewed_epic():
+        from pathlib import Path
+    
+        root = Path(__file__).resolve().parents[2]
+>       report = audit(root)
+                 ^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_epic_tdd_plan_audit.py:76: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:36: in audit
+    _check_plan(root, row)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-typed-contracts/the_symbol_game')
+row = {'path': 'omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_002_planar_tree_substitution_and_workfl...5fcc5f777a9485bb0cbab0a1790a9cc28ab261806504a8e77d', 'epic_id': 'EPIC-OE-OEWAS-002', 'lifecycle': 'RESEARCH_HOLD', ...}
+
+    def _check_plan(root: Path, row: dict) -> None:
+        path = _path(root, row["path"])
+        raw = path.read_bytes()
+        if raw.startswith(b"\xef\xbb\xbf") or hashlib.sha256(raw).hexdigest() != row["sha256"]:
+>           raise ValueError(f"Epic digest or encoding mismatch: {path}")
+E           ValueError: Epic digest or encoding mismatch: C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine_product_planning_office\plans\epics\oewas\epic_oe_oewas_002_planar_tree_substitution_and_workflow_dag_plan.md
+
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:46: ValueError
+_______________ test_current_map_resolves_all_declared_systems ________________
+
+    def test_current_map_resolves_all_declared_systems():
+>       result = audit(root())
+                 ^^^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_prior_art_epic_audit.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:110: in audit
+    _check_inventory(root, mapping)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-typed-contracts/the_symbol_game')
+mapping = {'schema': 'omega.product_planning.prior-art-epic-map.v1', 'authority_effect': 'None', 'base_revision': '6c44a0ddd330d827d989eaefad4215d03a88ed9a', 'original_inventory_base_revision': 'ee4823c0d0a6523a80f9159424dbfdab24a926ac', ...}
+
+    def _check_inventory(root: Path, mapping: dict) -> None:
+        inventory = mapping["prior_epic_inventory"]
+        if not inventory or len({row["path"] for row in inventory}) != len(inventory):
+            raise ValueError("Missing or duplicate prior-epic inventory")
+        for row in inventory:
+            if _digest(_path(root, row["path"])) != row["sha256"]:
+>               raise ValueError(f"Prior epic digest mismatch: {row['path']}")
+E               ValueError: Prior epic digest mismatch: omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_002_planar_tree_substitution_and_workflow_dag_plan.md
+
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:57: ValueError
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_epic_tdd_plan_audit.py::test_shipped_walk_covers_every_reviewed_epic
+FAILED omega_engine_product_planning_office/tests/test_prior_art_epic_audit.py::test_current_map_resolves_all_declared_systems
+2 failed, 97 passed in 11.36s

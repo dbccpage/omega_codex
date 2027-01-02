@@ -1,0 +1,18 @@
+
+running 1 test
+test ic_routing_historical_checkout_lock_payload_is_preserved ... FAILED
+
+failures:
+
+---- ic_routing_historical_checkout_lock_payload_is_preserved stdout ----
+
+thread 'ic_routing_historical_checkout_lock_payload_is_preserved' (6684) panicked at omega_symbol_game\tests\woland_ic_routing.rs:420:5:
+{"input_digest":"69b8ed761f796bfc5930f597b924f624ebf4c8529ab01e172f7993389453045b","outcome":null,"refusal":{"code":"WOLAND_OUTPUT_ROUTING_INVALID","details":{},"locus":"","message":"inventory file row invalid or duplicated"}}
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    ic_routing_historical_checkout_lock_payload_is_preserved
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.06s
+

@@ -1,0 +1,20 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ test_pharmacy_explicit_storage_ports_keep_admitted_records __________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_pharmacy_red_1791687701437101800/test_pharmacy_explicit_storage0')
+
+    def test_pharmacy_explicit_storage_ports_keep_admitted_records(tmp_path):
+        from omega_engine_epistemic_immune_system.domain.pharmacy_catalog import PharmacyCatalogRepository
+        from omega_engine_epistemic_immune_system.domain.pharmacy_seeder import PharmacySeeder
+        activate(tmp_path)
+        catalog = tmp_path / ".agents/antibodies/pharmacy_catalog.json"
+        telemetry = intelligence_path(tmp_path, "_intelligence/archive/telemetry/antibodies")
+>       repository = PharmacyCatalogRepository(tmp_path, catalog_file=catalog, telemetry_dir=telemetry)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: PharmacyCatalogRepository.__init__() got an unexpected keyword argument 'catalog_file'
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:303: TypeError
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_pharmacy_explicit_storage_ports_keep_admitted_records
+1 failed in 3.87s

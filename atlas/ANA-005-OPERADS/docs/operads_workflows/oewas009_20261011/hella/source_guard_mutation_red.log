@@ -1,0 +1,85 @@
+............FFF.....                                                     [100%]
+================================== FAILURES ===================================
+_ test_consistent_files_cannot_hide_wrong_producer_correlation[source_run_id] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_source_guard_mutation_red/test_consistent_files_cannot_h0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000018D1D38D850>
+field = 'source_run_id'
+
+    @pytest.mark.parametrize("field", ["source_run_id", "source_task_id", "evidence_sha256"])
+    def test_consistent_files_cannot_hide_wrong_producer_correlation(tmp_path, monkeypatch, field):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_with_wrong_source(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            wrong = replace(farmed[0], **{field: "wrong-evidence"})
+            self.repository.save_antibody(wrong)
+            self.repository.update_catalog([wrong], run_id=run_id, task_id=task_id)
+            return [wrong]
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_with_wrong_source)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_df5422d3',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:201: AssertionError
+_ test_consistent_files_cannot_hide_wrong_producer_correlation[source_task_id] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_source_guard_mutation_red/test_consistent_files_cannot_h1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000018D7A495E50>
+field = 'source_task_id'
+
+    @pytest.mark.parametrize("field", ["source_run_id", "source_task_id", "evidence_sha256"])
+    def test_consistent_files_cannot_hide_wrong_producer_correlation(tmp_path, monkeypatch, field):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_with_wrong_source(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            wrong = replace(farmed[0], **{field: "wrong-evidence"})
+            self.repository.save_antibody(wrong)
+            self.repository.update_catalog([wrong], run_id=run_id, task_id=task_id)
+            return [wrong]
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_with_wrong_source)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_df5422d3',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:201: AssertionError
+_ test_consistent_files_cannot_hide_wrong_producer_correlation[evidence_sha256] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_source_guard_mutation_red/test_consistent_files_cannot_h2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000018D1D353800>
+field = 'evidence_sha256'
+
+    @pytest.mark.parametrize("field", ["source_run_id", "source_task_id", "evidence_sha256"])
+    def test_consistent_files_cannot_hide_wrong_producer_correlation(tmp_path, monkeypatch, field):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_with_wrong_source(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            wrong = replace(farmed[0], **{field: "wrong-evidence"})
+            self.repository.save_antibody(wrong)
+            self.repository.update_catalog([wrong], run_id=run_id, task_id=task_id)
+            return [wrong]
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_with_wrong_source)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_df5422d3',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:201: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_consistent_files_cannot_hide_wrong_producer_correlation[source_run_id]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_consistent_files_cannot_hide_wrong_producer_correlation[source_task_id]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_consistent_files_cannot_hide_wrong_producer_correlation[evidence_sha256]
+3 failed, 17 passed in 1.31s

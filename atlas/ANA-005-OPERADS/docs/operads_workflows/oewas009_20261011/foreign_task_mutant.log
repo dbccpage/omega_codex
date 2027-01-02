@@ -1,0 +1,67 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______________ test_foreign_task_is_refused_before_estate_writes ______________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas009-foreign_task_mutant-fbpq7fe0/test_foreign_task_is_refused_b0')
+
+    def test_foreign_task_is_refused_before_estate_writes(tmp_path):
+        from omega_engine_operations.domain.rop.result import Ok
+        from omega_engine_woland.domain.estate_ports import AntiSkillDecisionV1
+        from omega_engine_woland.runtime import build_woland_swarm
+        from omega_engine_woland.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
+        from omega_engine_woland.use_cases.base_swarm.woland_swarm import OmegaEngineWolandSwarm
+    
+        class Gate:
+            def evaluate(self, stage, subject):
+                return Ok(
+                    AntiSkillDecisionV1(
+                        stage=stage,
+                        subject_id=subject["subject_id"],
+                        disposition="CLEAR",
+                        registry_id="sha256:" + "1" * 64,
+                        hit_ids=(),
+                        receipt_id="sha256:" + "2" * 64,
+                        activation_profile_digest="sha256:" + "3" * 64,
+                    )
+                )
+    
+        class OtherTaskBout:
+            def execute_bout(self, request):
+                return Ok(_outcome("task_a"))
+    
+        class NoWrites:
+            def __getattr__(self, name):
+                raise AssertionError(f"foreign outcome reached {name}")
+    
+        built = build_woland_swarm(
+            OmegaEngineWolandSwarm, repo_root=tmp_path, specialization=RESEARCH_PROFILE_V01
+        )
+        built.spine = replace(
+            built.spine,
+            bout=OtherTaskBout(),
+            anti_skill=Gate(),
+            immune=NoWrites(),
+            sgt=NoWrites(),
+            genealogy=NoWrites(),
+        )
+>       result = built.run_bout("objective", "task_b", fixture_mode=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_woland\tests\spine\test_cross_engine_task_binding.py:91: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_woland\use_cases\base_swarm\woland_swarm.py:365: in run_bout
+    emitted = self.spine.sgt.record_turn(task_key, turn)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_cross_engine_task_binding.test_foreign_task_is_refused_before_estate_writes.<locals>.NoWrites object at 0x00000246B6889E50>
+name = 'record_turn'
+
+    def __getattr__(self, name):
+>       raise AssertionError(f"foreign outcome reached {name}")
+E       AssertionError: foreign outcome reached record_turn
+
+omega_engine_woland\tests\spine\test_cross_engine_task_binding.py:78: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_cross_engine_task_binding.py::test_foreign_task_is_refused_before_estate_writes
+1 failed in 3.32s

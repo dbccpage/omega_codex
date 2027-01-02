@@ -1,0 +1,45 @@
+
+running 12 tests
+test ic_routing_required_output_field_refuses_before_any_writes ... ok
+test ic_routing_canonical_bouts_before_and_after_activation_keep_one_five_file_bundle ... FAILED
+test ic_routing_missing_inventory_is_not_unactivated ... ok
+test ic_routing_native_refuses_stale_legacy_path_after_activation ... ok
+test ic_routing_corrupt_activation_never_falls_back_to_legacy ... ok
+test ic_routing_duplicate_json_key_and_noncanonical_inventory_refuse ... ok
+test ic_routing_windows_junction_in_output_parent_refuses ... ok
+test ic_routing_activation_identity_malformed_and_transplant_controls ... ok
+test ic_routing_inventory_raw_bytes_and_identity_are_bound ... ok
+test ic_routing_inventory_shape_and_row_controls_refuse_with_matching_raw_digest ... ok
+test ic_routing_native_rejects_caller_selected_namespace_without_activation ... FAILED
+test ic_routing_shared_unicode_casefold_and_size_agency_controls ... FAILED
+
+failures:
+
+---- ic_routing_canonical_bouts_before_and_after_activation_keep_one_five_file_bundle stdout ----
+
+thread 'ic_routing_canonical_bouts_before_and_after_activation_keep_one_five_file_bundle' (5620) panicked at omega_symbol_game\tests\woland_ic_routing.rs:78:9:
+{"input_digest":"a095c9ce6a36c7465b057cde9aac909b80f2bd7cdb1d80b02060a46e5ddcccd2","outcome":null,"refusal":{"code":"WOLAND_OUTPUT_ROUTING_INVALID","details":{},"locus":"","message":"requested Woland output differs from active custody namespace"}}
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- ic_routing_native_rejects_caller_selected_namespace_without_activation stdout ----
+
+thread 'ic_routing_native_rejects_caller_selected_namespace_without_activation' (18720) panicked at omega_symbol_game\tests\woland_ic_routing.rs:54:5:
+assertion `left == right` failed: {"input_digest":"49e544dc468b3d070245c64dacbf8bd663c5421b3c53521e8db54d5050ab1935","outcome":{"authority_effect":"None","authorization_blockers":["CHECKER_NOT_MEASURED","FIXTURE_SEATS"],"authorization_evidence":null,"checker_receipt_sha256":null,"checker_verdict":"NOT_MEASURED","consecration_state":"COMPOSTED_WITH_REENTRY_GUIDANCE","dda_actions_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpFMsxD7\\_intelligence\\_woland\\runs\\ic_routing_fixture\\dda_actions.jsonl","defect_count":0,"disposition":"SELECT","gamma2":null,"is_authorized":false,"journal_residuals":[],"measurement_status":"NOT_MEASURED","novella_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpFMsxD7\\_intelligence\\_woland\\runs\\ic_routing_fixture\\novella.md","phi1":null,"receipt_id":"sha256:11b9c1f951882dea857522dee52aac800c249c5e32cf964e9cffafad69052122","receipt_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpFMsxD7\\_intelligence\\_woland\\runs\\ic_routing_fixture\\receipt.json","recovery_residuals":null,"residual_declared":false,"schema_version":"omega.woland.bout-outcome.v1","selected_candidate_id":"sha256:67217c35d030bd228bdb160fcd913542bf57a03a62e5251b603e565b0cf57b5a","status":"NOT_MEASURED","summary_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpFMsxD7\\_intelligence\\_woland\\runs\\ic_routing_fixture\\summary.json","task_key":"ic_routing_fixture","terminal_verdict":"COMPOSTED"},"refusal":null}
+  left: Null
+ right: "WOLAND_OUTPUT_ROUTING_INVALID"
+
+---- ic_routing_shared_unicode_casefold_and_size_agency_controls stdout ----
+
+thread 'ic_routing_shared_unicode_casefold_and_size_agency_controls' (18608) panicked at omega_symbol_game\tests\woland_ic_routing.rs:54:5:
+assertion `left == right` failed: {"input_digest":"19dddff45873cc5a0190499ca67d92dab0defb8bded2bf182d11fa074a246bb6","outcome":{"authority_effect":"None","authorization_blockers":["CHECKER_NOT_MEASURED","FIXTURE_SEATS"],"authorization_evidence":null,"checker_receipt_sha256":null,"checker_verdict":"NOT_MEASURED","consecration_state":"COMPOSTED_WITH_REENTRY_GUIDANCE","dda_actions_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpqH30Oh\\_ic\\darpa\\woland\\runs\\ic_routing_fixture\\dda_actions.jsonl","defect_count":0,"disposition":"SELECT","gamma2":null,"is_authorized":false,"journal_residuals":[],"measurement_status":"NOT_MEASURED","novella_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpqH30Oh\\_ic\\darpa\\woland\\runs\\ic_routing_fixture\\novella.md","phi1":null,"receipt_id":"sha256:11b9c1f951882dea857522dee52aac800c249c5e32cf964e9cffafad69052122","receipt_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpqH30Oh\\_ic\\darpa\\woland\\runs\\ic_routing_fixture\\receipt.json","recovery_residuals":null,"residual_declared":false,"schema_version":"omega.woland.bout-outcome.v1","selected_candidate_id":"sha256:67217c35d030bd228bdb160fcd913542bf57a03a62e5251b603e565b0cf57b5a","status":"NOT_MEASURED","summary_path":"C:\\Users\\a343o\\AppData\\Local\\Temp\\.tmpqH30Oh\\_ic\\darpa\\woland\\runs\\ic_routing_fixture\\summary.json","task_key":"ic_routing_fixture","terminal_verdict":"COMPOSTED"},"refusal":null}
+  left: Null
+ right: "WOLAND_OUTPUT_ROUTING_INVALID"
+
+
+failures:
+    ic_routing_canonical_bouts_before_and_after_activation_keep_one_five_file_bundle
+    ic_routing_native_rejects_caller_selected_namespace_without_activation
+    ic_routing_shared_unicode_casefold_and_size_agency_controls
+
+test result: FAILED. 9 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s
+

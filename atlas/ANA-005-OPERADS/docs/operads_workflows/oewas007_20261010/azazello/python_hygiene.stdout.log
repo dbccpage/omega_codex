@@ -1,0 +1,1588 @@
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\intake_omc_dags.py:115:11
+    |
+113 |     print(f"Domain Scope     : {args.domain}")
+114 |     print(f"Total Records    : {harvest.total_records}")
+115 |     print(f"Domain Breakdown :")
+    |           ^^^^^^^^^^^^^^^^^^^^^
+116 |     for dom, count in harvest.records_by_domain.items():
+117 |         print(f"  - {dom:<12}: {count} records")
+    |
+help: Remove extraneous `f` prefix
+    |
+114 |     print(f"Total Records    : {harvest.total_records}")
+    -     print(f"Domain Breakdown :")
+115 +     print("Domain Breakdown :")
+116 |     for dom, count in harvest.records_by_domain.items():
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\intake_omc_dags.py:156:15
+    |
+154 |         run_folder = persist_res.unwrap()
+155 |         print(f"[+] Woland Run Persisted Successfully: {run_folder}")
+156 |         print(f"    - novella.md")
+    |               ^^^^^^^^^^^^^^^^^^^
+157 |         print(f"    - dda_actions.jsonl (DDC letter tape)")
+158 |         print(f"    - summary.json")
+    |
+help: Remove extraneous `f` prefix
+    |
+155 |         print(f"[+] Woland Run Persisted Successfully: {run_folder}")
+    -         print(f"    - novella.md")
+156 +         print("    - novella.md")
+157 |         print(f"    - dda_actions.jsonl (DDC letter tape)")
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\intake_omc_dags.py:157:15
+    |
+155 |         print(f"[+] Woland Run Persisted Successfully: {run_folder}")
+156 |         print(f"    - novella.md")
+157 |         print(f"    - dda_actions.jsonl (DDC letter tape)")
+    |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+158 |         print(f"    - summary.json")
+159 |         print(f"    - receipt.json (Verdict: OPEN_RESIDUAL)")
+    |
+help: Remove extraneous `f` prefix
+    |
+156 |         print(f"    - novella.md")
+    -         print(f"    - dda_actions.jsonl (DDC letter tape)")
+157 +         print("    - dda_actions.jsonl (DDC letter tape)")
+158 |         print(f"    - summary.json")
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\intake_omc_dags.py:158:15
+    |
+156 |         print(f"    - novella.md")
+157 |         print(f"    - dda_actions.jsonl (DDC letter tape)")
+158 |         print(f"    - summary.json")
+    |               ^^^^^^^^^^^^^^^^^^^^^
+159 |         print(f"    - receipt.json (Verdict: OPEN_RESIDUAL)")
+    |
+help: Remove extraneous `f` prefix
+    |
+157 |         print(f"    - dda_actions.jsonl (DDC letter tape)")
+    -         print(f"    - summary.json")
+158 +         print("    - summary.json")
+159 |         print(f"    - receipt.json (Verdict: OPEN_RESIDUAL)")
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\intake_omc_dags.py:159:15
+    |
+157 |         print(f"    - dda_actions.jsonl (DDC letter tape)")
+158 |         print(f"    - summary.json")
+159 |         print(f"    - receipt.json (Verdict: OPEN_RESIDUAL)")
+    |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+160 |
+161 |     # Write full JSON report if requested
+    |
+help: Remove extraneous `f` prefix
+    |
+158 |         print(f"    - summary.json")
+    -         print(f"    - receipt.json (Verdict: OPEN_RESIDUAL)")
+159 +         print("    - receipt.json (Verdict: OPEN_RESIDUAL)")
+160 |
+    |
+
+F541 [*] f-string without any placeholders
+  --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:38:11
+   |
+36 |     out = Path(output_dir) if output_dir else intelligence_path(root, "_intelligence/_woland")
+37 |
+38 |     print(f"================================================================================")
+   |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+39 |     print(f"  WOLAND BASE SWARM -> DDC TAPE -> OEWAS OPERAD ENGINE")
+40 |     print(f"================================================================================")
+   |
+help: Remove extraneous `f` prefix
+   |
+37 |
+   -     print(f"================================================================================")
+38 +     print("================================================================================")
+39 |     print(f"  WOLAND BASE SWARM -> DDC TAPE -> OEWAS OPERAD ENGINE")
+   |
+
+F541 [*] f-string without any placeholders
+  --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:39:11
+   |
+38 |     print(f"================================================================================")
+39 |     print(f"  WOLAND BASE SWARM -> DDC TAPE -> OEWAS OPERAD ENGINE")
+   |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+40 |     print(f"================================================================================")
+41 |     print(f"Objective : {objective}")
+   |
+help: Remove extraneous `f` prefix
+   |
+38 |     print(f"================================================================================")
+   -     print(f"  WOLAND BASE SWARM -> DDC TAPE -> OEWAS OPERAD ENGINE")
+39 +     print("  WOLAND BASE SWARM -> DDC TAPE -> OEWAS OPERAD ENGINE")
+40 |     print(f"================================================================================")
+   |
+
+F541 [*] f-string without any placeholders
+  --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:40:11
+   |
+38 |     print(f"================================================================================")
+39 |     print(f"  WOLAND BASE SWARM -> DDC TAPE -> OEWAS OPERAD ENGINE")
+40 |     print(f"================================================================================")
+   |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+41 |     print(f"Objective : {objective}")
+42 |     print(f"Task Key  : {task_key}")
+   |
+help: Remove extraneous `f` prefix
+   |
+39 |     print(f"  WOLAND BASE SWARM -> DDC TAPE -> OEWAS OPERAD ENGINE")
+   -     print(f"================================================================================")
+40 +     print("================================================================================")
+41 |     print(f"Objective : {objective}")
+   |
+
+F541 [*] f-string without any placeholders
+  --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:45:11
+   |
+43 |     print(f"Repo Root : {root}")
+44 |     print(f"Output Dir: {out}")
+45 |     print(f"--------------------------------------------------------------------------------")
+   |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+46 |
+47 |     # 1. Initialize Woland service
+   |
+help: Remove extraneous `f` prefix
+   |
+44 |     print(f"Output Dir: {out}")
+   -     print(f"--------------------------------------------------------------------------------")
+45 +     print("--------------------------------------------------------------------------------")
+46 |
+   |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:102:11
+    |
+101 |     receipt = parser_res.unwrap()
+102 |     print(f"[+] DDC Tape Parsed Successfully:")
+    |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+103 |     print(f"    Tape Sequence   : {receipt.tape_str}")
+104 |     print(f"    Step Count      : {receipt.step_count}")
+    |
+help: Remove extraneous `f` prefix
+    |
+101 |     receipt = parser_res.unwrap()
+    -     print(f"[+] DDC Tape Parsed Successfully:")
+102 +     print("[+] DDC Tape Parsed Successfully:")
+103 |     print(f"    Tape Sequence   : {receipt.tape_str}")
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:120:11
+    |
+118 |     print(f"[+] Operad Colours: {list(operad.colours.keys())}")
+119 |
+120 |     print(f"--------------------------------------------------------------------------------")
+    |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+121 |     print(f"SUCCESS: End-to-end execution of Woland -> DDC -> Operad verified.")
+122 |     print(f"================================================================================")
+    |
+help: Remove extraneous `f` prefix
+    |
+119 |
+    -     print(f"--------------------------------------------------------------------------------")
+120 +     print("--------------------------------------------------------------------------------")
+121 |     print(f"SUCCESS: End-to-end execution of Woland -> DDC -> Operad verified.")
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:121:11
+    |
+120 |     print(f"--------------------------------------------------------------------------------")
+121 |     print(f"SUCCESS: End-to-end execution of Woland -> DDC -> Operad verified.")
+    |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+122 |     print(f"================================================================================")
+123 |     return 0
+    |
+help: Remove extraneous `f` prefix
+    |
+120 |     print(f"--------------------------------------------------------------------------------")
+    -     print(f"SUCCESS: End-to-end execution of Woland -> DDC -> Operad verified.")
+121 +     print("SUCCESS: End-to-end execution of Woland -> DDC -> Operad verified.")
+122 |     print(f"================================================================================")
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\entrypoints\run_ddc_operad_bout.py:122:11
+    |
+120 |     print(f"--------------------------------------------------------------------------------")
+121 |     print(f"SUCCESS: End-to-end execution of Woland -> DDC -> Operad verified.")
+122 |     print(f"================================================================================")
+    |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+123 |     return 0
+    |
+help: Remove extraneous `f` prefix
+    |
+121 |     print(f"SUCCESS: End-to-end execution of Woland -> DDC -> Operad verified.")
+    -     print(f"================================================================================")
+122 +     print("================================================================================")
+123 |     return 0
+    |
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:22:1
+   |
+20 |     sys.path.insert(0, str(PROJECT_ROOT))
+21 |
+22 | from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+23 | from omega_engine_woland.use_cases.persistence import (
+24 |     content_addressed_receipt_id,
+   |
+help: Move module level imports to top of file
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:23:1
+   |
+22 |   from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+23 | / from omega_engine_woland.use_cases.persistence import (
+24 | |     content_addressed_receipt_id,
+25 | |     persist_bout_run_folder,
+26 | |     recompute_receipt_id,
+27 | | )
+   | |_^
+28 |
+29 |   FORBIDDEN_WORDS = [
+   |
+help: Move module level imports to top of file
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:341:34
+    |
+339 |     return f"""# Woland Reality Gatekeeper Execution Novella: HCT Dendroidal Set Pilot
+340 |
+341 | **Run Key**: `hct_dendroidal_set`  
+    |                                  ^^
+342 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+343 | **AuthorityEffect**: None.  
+    |
+help: Remove trailing whitespace
+    |
+340 |
+    - **Run Key**: `hct_dendroidal_set`  
+341 + **Run Key**: `hct_dendroidal_set`
+342 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:342:44
+    |
+341 | **Run Key**: `hct_dendroidal_set`  
+342 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    |                                            ^^
+343 | **AuthorityEffect**: None.  
+344 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+help: Remove trailing whitespace
+    |
+341 | **Run Key**: `hct_dendroidal_set`  
+    - **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+342 + **Candidate ID**: `{SELECTED_CANDIDATE_ID}`
+343 | **AuthorityEffect**: None.  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:343:27
+    |
+341 | **Run Key**: `hct_dendroidal_set`  
+342 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+343 | **AuthorityEffect**: None.  
+    |                           ^^
+344 | **Terminal Verdict**: `PASS_TO_MASTER`  
+345 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+342 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    - **AuthorityEffect**: None.  
+343 + **AuthorityEffect**: None.
+344 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:344:39
+    |
+342 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+343 | **AuthorityEffect**: None.  
+344 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |                                       ^^
+345 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+343 | **AuthorityEffect**: None.  
+    - **Terminal Verdict**: `PASS_TO_MASTER`  
+344 + **Terminal Verdict**: `PASS_TO_MASTER`
+345 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:345:45
+    |
+343 | **AuthorityEffect**: None.  
+344 | **Terminal Verdict**: `PASS_TO_MASTER`  
+345 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |                                             ^^
+346 |
+347 | ---
+    |
+help: Remove trailing whitespace
+    |
+344 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    - **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+345 + **Master Lean 4 Proof Hash**: `{lean4_hash}`
+346 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:394:27
+    |
+392 |     return f"""# HCT Dendroidal Set Pilot Verification Report
+393 |
+394 | **AuthorityEffect**: None.  
+    |                           ^^
+395 | **Terminal Verdict**: `PASS_TO_MASTER`  
+396 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+393 |
+    - **AuthorityEffect**: None.  
+394 + **AuthorityEffect**: None.
+395 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:395:39
+    |
+394 | **AuthorityEffect**: None.  
+395 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |                                       ^^
+396 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+394 | **AuthorityEffect**: None.  
+    - **Terminal Verdict**: `PASS_TO_MASTER`  
+395 + **Terminal Verdict**: `PASS_TO_MASTER`
+396 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_dendroidal_set_run.py:396:38
+    |
+394 | **AuthorityEffect**: None.  
+395 | **Terminal Verdict**: `PASS_TO_MASTER`  
+396 | **Master Proof Hash**: `{lean4_hash}`  
+    |                                      ^^
+397 |
+398 | ## Summary of Accomplishments
+    |
+help: Remove trailing whitespace
+    |
+395 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    - **Master Proof Hash**: `{lean4_hash}`  
+396 + **Master Proof Hash**: `{lean4_hash}`
+397 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:22:1
+   |
+20 |     sys.path.insert(0, str(PROJECT_ROOT))
+21 |
+22 | from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+23 | from omega_engine_woland.use_cases.persistence import (
+24 |     content_addressed_receipt_id,
+   |
+help: Move module level imports to top of file
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:23:1
+   |
+22 |   from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+23 | / from omega_engine_woland.use_cases.persistence import (
+24 | |     content_addressed_receipt_id,
+25 | |     persist_bout_run_folder,
+26 | |     recompute_receipt_id,
+27 | | )
+   | |_^
+28 |
+29 |   FORBIDDEN_WORDS = [
+   |
+help: Move module level imports to top of file
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:338:34
+    |
+336 |     return f"""# Woland Reality Gatekeeper Execution Novella: HCT Operadic Nerve
+337 |
+338 | **Run Key**: `hct_operadic_nerve`  
+    |                                  ^^
+339 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+340 | **AuthorityEffect**: None.  
+    |
+help: Remove trailing whitespace
+    |
+337 |
+    - **Run Key**: `hct_operadic_nerve`  
+338 + **Run Key**: `hct_operadic_nerve`
+339 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:339:44
+    |
+338 | **Run Key**: `hct_operadic_nerve`  
+339 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    |                                            ^^
+340 | **AuthorityEffect**: None.  
+341 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+help: Remove trailing whitespace
+    |
+338 | **Run Key**: `hct_operadic_nerve`  
+    - **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+339 + **Candidate ID**: `{SELECTED_CANDIDATE_ID}`
+340 | **AuthorityEffect**: None.  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:340:27
+    |
+338 | **Run Key**: `hct_operadic_nerve`  
+339 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+340 | **AuthorityEffect**: None.  
+    |                           ^^
+341 | **Terminal Verdict**: `PASS_TO_MASTER`  
+342 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+339 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    - **AuthorityEffect**: None.  
+340 + **AuthorityEffect**: None.
+341 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:341:39
+    |
+339 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+340 | **AuthorityEffect**: None.  
+341 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |                                       ^^
+342 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+340 | **AuthorityEffect**: None.  
+    - **Terminal Verdict**: `PASS_TO_MASTER`  
+341 + **Terminal Verdict**: `PASS_TO_MASTER`
+342 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:342:45
+    |
+340 | **AuthorityEffect**: None.  
+341 | **Terminal Verdict**: `PASS_TO_MASTER`  
+342 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |                                             ^^
+343 |
+344 | ---
+    |
+help: Remove trailing whitespace
+    |
+341 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    - **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+342 + **Master Lean 4 Proof Hash**: `{lean4_hash}`
+343 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:391:27
+    |
+389 |     return f"""# HCT Operadic Nerve Verification Report
+390 |
+391 | **AuthorityEffect**: None.  
+    |                           ^^
+392 | **Terminal Verdict**: `PASS_TO_MASTER`  
+393 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+390 |
+    - **AuthorityEffect**: None.  
+391 + **AuthorityEffect**: None.
+392 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:392:39
+    |
+391 | **AuthorityEffect**: None.  
+392 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |                                       ^^
+393 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+391 | **AuthorityEffect**: None.  
+    - **Terminal Verdict**: `PASS_TO_MASTER`  
+392 + **Terminal Verdict**: `PASS_TO_MASTER`
+393 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_operadic_nerve_run.py:393:38
+    |
+391 | **AuthorityEffect**: None.  
+392 | **Terminal Verdict**: `PASS_TO_MASTER`  
+393 | **Master Proof Hash**: `{lean4_hash}`  
+    |                                      ^^
+394 |
+395 | ## Summary of Accomplishments
+    |
+help: Remove trailing whitespace
+    |
+392 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    - **Master Proof Hash**: `{lean4_hash}`  
+393 + **Master Proof Hash**: `{lean4_hash}`
+394 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_swarm_phase2_run.py:22:1
+   |
+20 |     sys.path.insert(0, str(PROJECT_ROOT))
+21 |
+22 | from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+23 | from omega_engine_woland.use_cases.persistence import (
+24 |     content_addressed_receipt_id,
+   |
+help: Move module level imports to top of file
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_swarm_phase2_run.py:23:1
+   |
+22 |   from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+23 | / from omega_engine_woland.use_cases.persistence import (
+24 | |     content_addressed_receipt_id,
+25 | |     persist_bout_run_folder,
+26 | |     recompute_receipt_id,
+27 | | )
+   | |_^
+28 |
+29 |   FORBIDDEN_WORDS = [
+   |
+help: Move module level imports to top of file
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:22:1
+   |
+20 |     sys.path.insert(0, str(PROJECT_ROOT))
+21 |
+22 | from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+23 | from omega_engine_woland.use_cases.persistence import (
+24 |     content_addressed_receipt_id,
+   |
+help: Move module level imports to top of file
+
+E402 Module level import not at top of file
+  --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:23:1
+   |
+22 |   from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
+23 | / from omega_engine_woland.use_cases.persistence import (
+24 | |     content_addressed_receipt_id,
+25 | |     persist_bout_run_folder,
+26 | |     recompute_receipt_id,
+27 | | )
+   | |_^
+28 |
+29 |   FORBIDDEN_WORDS = [
+   |
+help: Move module level imports to top of file
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:375:32
+    |
+373 |     return f"""# Woland Reality Gatekeeper Execution Novella: HCT Swarm Phase 3
+374 |
+375 | **Run Key**: `hct_swarm_phase3`  
+    |                                ^^
+376 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+377 | **AuthorityEffect**: None.  
+    |
+help: Remove trailing whitespace
+    |
+374 |
+    - **Run Key**: `hct_swarm_phase3`  
+375 + **Run Key**: `hct_swarm_phase3`
+376 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:376:44
+    |
+375 | **Run Key**: `hct_swarm_phase3`  
+376 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    |                                            ^^
+377 | **AuthorityEffect**: None.  
+378 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+help: Remove trailing whitespace
+    |
+375 | **Run Key**: `hct_swarm_phase3`  
+    - **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+376 + **Candidate ID**: `{SELECTED_CANDIDATE_ID}`
+377 | **AuthorityEffect**: None.  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:377:27
+    |
+375 | **Run Key**: `hct_swarm_phase3`  
+376 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+377 | **AuthorityEffect**: None.  
+    |                           ^^
+378 | **Terminal Verdict**: `PASS_TO_MASTER`  
+379 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+376 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+    - **AuthorityEffect**: None.  
+377 + **AuthorityEffect**: None.
+378 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:378:39
+    |
+376 | **Candidate ID**: `{SELECTED_CANDIDATE_ID}`  
+377 | **AuthorityEffect**: None.  
+378 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |                                       ^^
+379 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+377 | **AuthorityEffect**: None.  
+    - **Terminal Verdict**: `PASS_TO_MASTER`  
+378 + **Terminal Verdict**: `PASS_TO_MASTER`
+379 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:379:45
+    |
+377 | **AuthorityEffect**: None.  
+378 | **Terminal Verdict**: `PASS_TO_MASTER`  
+379 | **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+    |                                             ^^
+380 |
+381 | ---
+    |
+help: Remove trailing whitespace
+    |
+378 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    - **Master Lean 4 Proof Hash**: `{lean4_hash}`  
+379 + **Master Lean 4 Proof Hash**: `{lean4_hash}`
+380 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:429:27
+    |
+427 |     return f"""# HCT Swarm Phase 3 Verification Report
+428 |
+429 | **AuthorityEffect**: None.  
+    |                           ^^
+430 | **Terminal Verdict**: `PASS_TO_MASTER`  
+431 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+428 |
+    - **AuthorityEffect**: None.  
+429 + **AuthorityEffect**: None.
+430 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:430:39
+    |
+429 | **AuthorityEffect**: None.  
+430 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    |                                       ^^
+431 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+help: Remove trailing whitespace
+    |
+429 | **AuthorityEffect**: None.  
+    - **Terminal Verdict**: `PASS_TO_MASTER`  
+430 + **Terminal Verdict**: `PASS_TO_MASTER`
+431 | **Master Proof Hash**: `{lean4_hash}`  
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+W291 Trailing whitespace
+   --> omega_engine_woland\use_cases\hct_swarm_phase3_run.py:431:38
+    |
+429 | **AuthorityEffect**: None.  
+430 | **Terminal Verdict**: `PASS_TO_MASTER`  
+431 | **Master Proof Hash**: `{lean4_hash}`  
+    |                                      ^^
+432 |
+433 | ## Summary of Accomplishments
+    |
+help: Remove trailing whitespace
+    |
+430 | **Terminal Verdict**: `PASS_TO_MASTER`  
+    - **Master Proof Hash**: `{lean4_hash}`  
+431 + **Master Proof Hash**: `{lean4_hash}`
+432 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:374:13
+    |
+372 |     ) -> str:
+373 |         lines = [
+374 |             f"# The Woland Inquest: Ingestion and Obstruction Farming of the OMC Entrails",
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+375 |             f"",
+376 |             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+    |
+help: Remove extraneous `f` prefix
+    |
+373 |         lines = [
+    -             f"# The Woland Inquest: Ingestion and Obstruction Farming of the OMC Entrails",
+374 +             "# The Woland Inquest: Ingestion and Obstruction Farming of the OMC Entrails",
+375 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:375:13
+    |
+373 |         lines = [
+374 |             f"# The Woland Inquest: Ingestion and Obstruction Farming of the OMC Entrails",
+375 |             f"",
+    |             ^^^
+376 |             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+377 |             f"> — Воланд, Заседание в Квартире № 50 на Садовой",
+    |
+help: Remove extraneous `f` prefix
+    |
+374 |             f"# The Woland Inquest: Ingestion and Obstruction Farming of the OMC Entrails",
+    -             f"",
+375 +             "",
+376 |             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:376:13
+    |
+374 |             f"# The Woland Inquest: Ingestion and Obstruction Farming of the OMC Entrails",
+375 |             f"",
+376 |             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+377 |             f"> — Воланд, Заседание в Квартире № 50 на Садовой",
+378 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+375 |             f"",
+    -             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+376 +             "> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+377 |             f"> — Воланд, Заседание в Квартире № 50 на Садовой",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:377:13
+    |
+375 |             f"",
+376 |             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+377 |             f"> — Воланд, Заседание в Квартире № 50 на Садовой",
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+378 |             f"",
+379 |             f"- **Run Key:** `{task_key}`",
+    |
+help: Remove extraneous `f` prefix
+    |
+376 |             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+    -             f"> — Воланд, Заседание в Квартире № 50 на Садовой",
+377 +             "> — Воланд, Заседание в Квартире № 50 на Садовой",
+378 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:378:13
+    |
+376 |             f"> *«Рукописи не горят, но всякий недоказанный нуль сгорает синим пламенем.»*",
+377 |             f"> — Воланд, Заседание в Квартире № 50 на Садовой",
+378 |             f"",
+    |             ^^^
+379 |             f"- **Run Key:** `{task_key}`",
+380 |             f"- **Timestamp UTC:** `{now_utc}`",
+    |
+help: Remove extraneous `f` prefix
+    |
+377 |             f"> — Воланд, Заседание в Квартире № 50 на Садовой",
+    -             f"",
+378 +             "",
+379 |             f"- **Run Key:** `{task_key}`",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:382:13
+    |
+380 |             f"- **Timestamp UTC:** `{now_utc}`",
+381 |             f"- **Domain Filter:** `{domain_filter or 'ALL'}`",
+382 |             f"- **AuthorityEffect:** `None`",
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+383 |             f"",
+384 |             f"---",
+    |
+help: Remove extraneous `f` prefix
+    |
+381 |             f"- **Domain Filter:** `{domain_filter or 'ALL'}`",
+    -             f"- **AuthorityEffect:** `None`",
+382 +             "- **AuthorityEffect:** `None`",
+383 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:383:13
+    |
+381 |             f"- **Domain Filter:** `{domain_filter or 'ALL'}`",
+382 |             f"- **AuthorityEffect:** `None`",
+383 |             f"",
+    |             ^^^
+384 |             f"---",
+385 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+382 |             f"- **AuthorityEffect:** `None`",
+    -             f"",
+383 +             "",
+384 |             f"---",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:384:13
+    |
+382 |             f"- **AuthorityEffect:** `None`",
+383 |             f"",
+384 |             f"---",
+    |             ^^^^^^
+385 |             f"",
+386 |             f"## Act I. The Gathering at Sadovaya 50",
+    |
+help: Remove extraneous `f` prefix
+    |
+383 |             f"",
+    -             f"---",
+384 +             "---",
+385 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:385:13
+    |
+383 |             f"",
+384 |             f"---",
+385 |             f"",
+    |             ^^^
+386 |             f"## Act I. The Gathering at Sadovaya 50",
+387 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+384 |             f"---",
+    -             f"",
+385 +             "",
+386 |             f"## Act I. The Gathering at Sadovaya 50",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:386:13
+    |
+384 | …     f"---",
+385 | …     f"",
+386 | …     f"## Act I. The Gathering at Sadovaya 50",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+387 | …     f"",
+388 | …     f"In the dim light of Apartment 50 on Sadovaya Street, Woland sat with his chessboard, cane in hand. Beside him, Koroviev sifte…
+    |
+help: Remove extraneous `f` prefix
+    |
+385 |             f"",
+    -             f"## Act I. The Gathering at Sadovaya 50",
+386 +             "## Act I. The Gathering at Sadovaya 50",
+387 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:387:13
+    |
+385 | …     f"",
+386 | …     f"## Act I. The Gathering at Sadovaya 50",
+387 | …     f"",
+    |       ^^^
+388 | …     f"In the dim light of Apartment 50 on Sadovaya Street, Woland sat with his chessboard, cane in hand. Beside him, Koroviev sifte…
+389 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+386 |             f"## Act I. The Gathering at Sadovaya 50",
+    -             f"",
+387 +             "",
+388 |             f"In the dim light of Apartment 50 on Sadovaya Street, Woland sat with his chessboard, cane in hand. Beside him, Koroviev sifted through the intake stack of {harvest.total_records} Operad Morphism Calculus (OMC) and Old Man Red Team audit receipts from `_intelligence/omc_dags/`.",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:389:13
+    |
+387 | …     f"",
+388 | …     f"In the dim light of Apartment 50 on Sadovaya Street, Woland sat with his chessboard, cane in hand. Beside him, Koroviev sifte…
+389 | …     f"",
+    |       ^^^
+390 | …     f"«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the…
+391 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+388 |             f"In the dim light of Apartment 50 on Sadovaya Street, Woland sat with his chessboard, cane in hand. Beside him, Koroviev sifted through the intake stack of {harvest.total_records} Operad Morphism Calculus (OMC) and Old Man Red Team audit receipts from `_intelligence/omc_dags/`.",
+    -             f"",
+389 +             "",
+390 |             f"«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the department. The Old Man has struck without mercy, stripping away every markdown illusion and emitting purely immutable lines of JSONL.»",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:390:13
+    |
+388 | …     f"In the dim light of Apartment 50 on Sadovaya Street, Woland sat with his chessboard, cane in hand. Beside him, Koroviev sifted through the intake stack of {harvest.total_records} Operad Morphism Calculus (OMC) and Old Man Red Team audit receipts from `_intelligence/o…
+389 | …     f"",
+390 | …     f"«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the department. The Old Man has struck without mercy, stripping away every markdown illusion and emitting purely immutable lines of JSONL.»",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+391 | …     f"",
+392 | …     f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the estate: DDC, OEWAS, OEEIS, and OEPRMPTCIV.»",
+    |
+help: Remove extraneous `f` prefix
+    |
+389 |             f"",
+    -             f"«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the department. The Old Man has struck without mercy, stripping away every markdown illusion and emitting purely immutable lines of JSONL.»",
+390 +             "«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the department. The Old Man has struck without mercy, stripping away every markdown illusion and emitting purely immutable lines of JSONL.»",
+391 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:391:13
+    |
+389 | …     f"",
+390 | …     f"«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the…
+391 | …     f"",
+    |       ^^^
+392 | …     f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the es…
+393 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+390 |             f"«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the department. The Old Man has struck without mercy, stripping away every markdown illusion and emitting purely immutable lines of JSONL.»",
+    -             f"",
+391 +             "",
+392 |             f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the estate: DDC, OEWAS, OEEIS, and OEPRMPTCIV.»",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:392:13
+    |
+390 | …     f"«Messire,» Koroviev bowed with a theatrical grin, twirling his broken pince-nez. «We have gathered the entire entrails of the department. The Old Man has struck without mer…
+391 | …     f"",
+392 | …     f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the estate: DDC, OEWAS, OEEIS, and OEPRMPTCIV.»",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+393 | …     f"",
+394 | …     f"---",
+    |
+help: Remove extraneous `f` prefix
+    |
+391 |             f"",
+    -             f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the estate: DDC, OEWAS, OEEIS, and OEPRMPTCIV.»",
+392 +             "Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the estate: DDC, OEWAS, OEEIS, and OEPRMPTCIV.»",
+393 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:393:13
+    |
+391 | …     f"",
+392 | …     f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the es…
+393 | …     f"",
+    |       ^^^
+394 | …     f"---",
+395 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+392 |             f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the estate: DDC, OEWAS, OEEIS, and OEPRMPTCIV.»",
+    -             f"",
+393 +             "",
+394 |             f"---",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:394:13
+    |
+392 | …     f"Woland glanced at the records. «Good. Markdown is presentation; JSON lines are evidence. Tabulate the four quarters of the es…
+393 | …     f"",
+394 | …     f"---",
+    |       ^^^^^^
+395 | …     f"",
+396 | …     f"## Act II. The Four Domains Partition",
+    |
+help: Remove extraneous `f` prefix
+    |
+393 |             f"",
+    -             f"---",
+394 +             "---",
+395 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:395:13
+    |
+393 |             f"",
+394 |             f"---",
+395 |             f"",
+    |             ^^^
+396 |             f"## Act II. The Four Domains Partition",
+397 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+394 |             f"---",
+    -             f"",
+395 +             "",
+396 |             f"## Act II. The Four Domains Partition",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:396:13
+    |
+394 |             f"---",
+395 |             f"",
+396 |             f"## Act II. The Four Domains Partition",
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+397 |             f"",
+398 |             f"Koroviev laid out the census:",
+    |
+help: Remove extraneous `f` prefix
+    |
+395 |             f"",
+    -             f"## Act II. The Four Domains Partition",
+396 +             "## Act II. The Four Domains Partition",
+397 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:397:13
+    |
+395 |             f"",
+396 |             f"## Act II. The Four Domains Partition",
+397 |             f"",
+    |             ^^^
+398 |             f"Koroviev laid out the census:",
+399 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+396 |             f"## Act II. The Four Domains Partition",
+    -             f"",
+397 +             "",
+398 |             f"Koroviev laid out the census:",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:398:13
+    |
+396 |             f"## Act II. The Four Domains Partition",
+397 |             f"",
+398 |             f"Koroviev laid out the census:",
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+399 |             f"",
+400 |             f"- **DDC (Discrete Deformation Calculus):** `{harvest.records_by_domain.get('DDC', 0)}` records",
+    |
+help: Remove extraneous `f` prefix
+    |
+397 |             f"",
+    -             f"Koroviev laid out the census:",
+398 +             "Koroviev laid out the census:",
+399 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:399:13
+    |
+397 |             f"",
+398 |             f"Koroviev laid out the census:",
+399 |             f"",
+    |             ^^^
+400 |             f"- **DDC (Discrete Deformation Calculus):** `{harvest.records_by_domain.get('DDC', 0)}` records",
+401 |             f"- **OEWAS (Omega Engine Workflows, Agents & Skills):** `{harvest.records_by_domain.get('OEWAS', 0)}` records",
+    |
+help: Remove extraneous `f` prefix
+    |
+398 |             f"Koroviev laid out the census:",
+    -             f"",
+399 +             "",
+400 |             f"- **DDC (Discrete Deformation Calculus):** `{harvest.records_by_domain.get('DDC', 0)}` records",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:404:13
+    |
+402 | …     f"- **OEEIS (Omega Engine Epistemic Immune System):** `{harvest.records_by_domain.get('OEEIS', 0)}` records",
+403 | …     f"- **OEPRMPTCIV (Prompt Civilization):** `{harvest.records_by_domain.get('OEPRMPTCIV', 0)}` records",
+404 | …     f"",
+    |       ^^^
+405 | …     f"«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witnes…
+406 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+403 |             f"- **OEPRMPTCIV (Prompt Civilization):** `{harvest.records_by_domain.get('OEPRMPTCIV', 0)}` records",
+    -             f"",
+404 +             "",
+405 |             f"«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witness was omitted, the claim collapsed into a mere proposal.»",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:405:13
+    |
+403 | …     f"- **OEPRMPTCIV (Prompt Civilization):** `{harvest.records_by_domain.get('OEPRMPTCIV', 0)}` records",
+404 | …     f"",
+405 | …     f"«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witness was omitted, the claim collapsed into a mere proposal.»",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+406 | …     f"",
+407 | …     f"---",
+    |
+help: Remove extraneous `f` prefix
+    |
+404 |             f"",
+    -             f"«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witness was omitted, the claim collapsed into a mere proposal.»",
+405 +             "«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witness was omitted, the claim collapsed into a mere proposal.»",
+406 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:406:13
+    |
+404 | …     f"",
+405 | …     f"«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witnes…
+406 | …     f"",
+    |       ^^^
+407 | …     f"---",
+408 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+405 |             f"«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witness was omitted, the claim collapsed into a mere proposal.»",
+    -             f"",
+406 +             "",
+407 |             f"---",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:407:13
+    |
+405 | …     f"«Look closely, Azazello,» Woland murmured. «Where the carrier boundaries hold, the algebra stands firm. Where the dual witnes…
+406 | …     f"",
+407 | …     f"---",
+    |       ^^^^^^
+408 | …     f"",
+409 | …     f"## Act III. The Obstruction Cemetery & Farmed Antibodies",
+    |
+help: Remove extraneous `f` prefix
+    |
+406 |             f"",
+    -             f"---",
+407 +             "---",
+408 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:408:13
+    |
+406 |             f"",
+407 |             f"---",
+408 |             f"",
+    |             ^^^
+409 |             f"## Act III. The Obstruction Cemetery & Farmed Antibodies",
+410 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+407 |             f"---",
+    -             f"",
+408 +             "",
+409 |             f"## Act III. The Obstruction Cemetery & Farmed Antibodies",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:409:13
+    |
+407 | …     f"---",
+408 | …     f"",
+409 | …     f"## Act III. The Obstruction Cemetery & Farmed Antibodies",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+410 | …     f"",
+411 | …     f"Across the ingested corpus, Woland's retinue identified **{len(harvest.obstructions)} distinct obstructions** requiring antib…
+    |
+help: Remove extraneous `f` prefix
+    |
+408 |             f"",
+    -             f"## Act III. The Obstruction Cemetery & Farmed Antibodies",
+409 +             "## Act III. The Obstruction Cemetery & Farmed Antibodies",
+410 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:410:13
+    |
+408 | …     f"",
+409 | …     f"## Act III. The Obstruction Cemetery & Farmed Antibodies",
+410 | …     f"",
+    |       ^^^
+411 | …     f"Across the ingested corpus, Woland's retinue identified **{len(harvest.obstructions)} distinct obstructions** requiring antib…
+412 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+409 |             f"## Act III. The Obstruction Cemetery & Farmed Antibodies",
+    -             f"",
+410 +             "",
+411 |             f"Across the ingested corpus, Woland's retinue identified **{len(harvest.obstructions)} distinct obstructions** requiring antibody formation:",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:412:13
+    |
+410 | …         f"",
+411 | …         f"Across the ingested corpus, Woland's retinue identified **{len(harvest.obstructions)} distinct obstructions** requiring a…
+412 | …         f"",
+    |           ^^^
+413 | …     ]
+    |
+help: Remove extraneous `f` prefix
+    |
+411 |             f"Across the ingested corpus, Woland's retinue identified **{len(harvest.obstructions)} distinct obstructions** requiring antibody formation:",
+    -             f"",
+412 +             "",
+413 |         ]
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:427:13
+    |
+426 |         lines.extend([
+427 |             f"",
+    |             ^^^
+428 |             f"---",
+429 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+426 |         lines.extend([
+    -             f"",
+427 +             "",
+428 |             f"---",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:428:13
+    |
+426 |         lines.extend([
+427 |             f"",
+428 |             f"---",
+    |             ^^^^^^
+429 |             f"",
+430 |             f"## Act IV. The Living Estate: Surviving Invariants",
+    |
+help: Remove extraneous `f` prefix
+    |
+427 |             f"",
+    -             f"---",
+428 +             "---",
+429 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:429:13
+    |
+427 |             f"",
+428 |             f"---",
+429 |             f"",
+    |             ^^^
+430 |             f"## Act IV. The Living Estate: Surviving Invariants",
+431 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+428 |             f"---",
+    -             f"",
+429 +             "",
+430 |             f"## Act IV. The Living Estate: Surviving Invariants",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:430:13
+    |
+428 |             f"---",
+429 |             f"",
+430 |             f"## Act IV. The Living Estate: Surviving Invariants",
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+431 |             f"",
+432 |             f"Begemot blew on his primus stove and displayed the surviving invariants ({len(harvest.surviving_skills)} records):",
+    |
+help: Remove extraneous `f` prefix
+    |
+429 |             f"",
+    -             f"## Act IV. The Living Estate: Surviving Invariants",
+430 +             "## Act IV. The Living Estate: Surviving Invariants",
+431 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:431:13
+    |
+429 |             f"",
+430 |             f"## Act IV. The Living Estate: Surviving Invariants",
+431 |             f"",
+    |             ^^^
+432 |             f"Begemot blew on his primus stove and displayed the surviving invariants ({len(harvest.surviving_skills)} records):",
+433 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+430 |             f"## Act IV. The Living Estate: Surviving Invariants",
+    -             f"",
+431 +             "",
+432 |             f"Begemot blew on his primus stove and displayed the surviving invariants ({len(harvest.surviving_skills)} records):",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:433:13
+    |
+431 |             f"",
+432 |             f"Begemot blew on his primus stove and displayed the surviving invariants ({len(harvest.surviving_skills)} records):",
+433 |             f"",
+    |             ^^^
+434 |         ])
+    |
+help: Remove extraneous `f` prefix
+    |
+432 |             f"Begemot blew on his primus stove and displayed the surviving invariants ({len(harvest.surviving_skills)} records):",
+    -             f"",
+433 +             "",
+434 |         ])
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:446:13
+    |
+445 |         lines.extend([
+446 |             f"",
+    |             ^^^
+447 |             f"---",
+448 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+445 |         lines.extend([
+    -             f"",
+446 +             "",
+447 |             f"---",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:447:13
+    |
+445 |         lines.extend([
+446 |             f"",
+447 |             f"---",
+    |             ^^^^^^
+448 |             f"",
+449 |             f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+    |
+help: Remove extraneous `f` prefix
+    |
+446 |             f"",
+    -             f"---",
+447 +             "---",
+448 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:448:13
+    |
+446 |             f"",
+447 |             f"---",
+448 |             f"",
+    |             ^^^
+449 |             f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+450 |             f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+447 |             f"---",
+    -             f"",
+448 +             "",
+449 |             f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:449:13
+    |
+447 | …     f"---",
+448 | …     f"",
+449 | …     f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+450 | …     f"",
+451 | …     f"«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`. We…
+    |
+help: Remove extraneous `f` prefix
+    |
+448 |             f"",
+    -             f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+449 +             "## Act V. Terminal Verdict: OPEN_RESIDUAL",
+450 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:450:13
+    |
+448 | …     f"",
+449 | …     f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+450 | …     f"",
+    |       ^^^
+451 | …     f"«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`. We…
+452 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+449 |             f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+    -             f"",
+450 +             "",
+451 |             f"«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`. We shall run these entrails through our Retinue Swarm as many times as necessary, farming every last obstruction into a typed antibody and every surviving proof into an immutable skill.»",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:451:13
+    |
+449 | …     f"## Act V. Terminal Verdict: OPEN_RESIDUAL",
+450 | …     f"",
+451 | …     f"«Until every obstruction is resolved and p…y surviving proof into an immutable skill.»",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+452 | …     f"",
+453 | …     f"> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+    |
+help: Remove extraneous `f` prefix
+    |
+450 |             f"",
+    -             f"«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`. We shall run these entrails through our Retinue Swarm as many times as necessary, farming every last obstruction into a typed antibody and every surviving proof into an immutable skill.»",
+451 +             "«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`. We shall run these entrails through our Retinue Swarm as many times as necessary, farming every last obstruction into a typed antibody and every surviving proof into an immutable skill.»",
+452 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:452:13
+    |
+450 | …     f"",
+451 | …     f"«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`. We…
+452 | …     f"",
+    |       ^^^
+453 | …     f"> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+454 | …     f"",
+    |
+help: Remove extraneous `f` prefix
+    |
+451 |             f"«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`. We shall run these entrails through our Retinue Swarm as many times as necessary, farming every last obstruction into a typed antibody and every surviving proof into an immutable skill.»",
+    -             f"",
+452 +             "",
+453 |             f"> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:453:13
+    |
+451 | …         f"«Until every obstruction is resolved and paired with its dual certificate,» Woland announced, «we declare `OPEN_RESIDUAL`…
+452 | …         f"",
+453 | …         f"> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+    |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+454 | …         f"",
+455 | …     ])
+    |
+help: Remove extraneous `f` prefix
+    |
+452 |             f"",
+    -             f"> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+453 +             "> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+454 |             f"",
+    |
+
+F541 [*] f-string without any placeholders
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:454:13
+    |
+452 |             f"",
+453 |             f"> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+454 |             f"",
+    |             ^^^
+455 |         ])
+    |
+help: Remove extraneous `f` prefix
+    |
+453 |             f"> *«Свежесть бывает только одна — первая, она же и последняя.»*",
+    -             f"",
+454 +             "",
+455 |         ])
+    |
+
+Found 90 errors.
+[*] 58 fixable with `--fix` (24 unsafe fixes available with `--fix --unsafe-fixes`).

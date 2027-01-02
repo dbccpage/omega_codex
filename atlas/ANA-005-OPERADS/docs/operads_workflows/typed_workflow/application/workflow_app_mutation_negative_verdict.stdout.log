@@ -1,0 +1,45 @@
+F....                                                                    [100%]
+================================== FAILURES ===================================
+___ test_well_shaped_native_negative_report_never_promotes[is_valid-False] ____
+
+field = 'is_valid', value = False
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("is_valid", False),
+            ("cycles", (("guard", "audit"),)),
+            ("colour_mismatches", ("mismatch",)),
+            ("orphaned_edges", ("orphan",)),
+            ("duplicate_node_ids", ("guard",)),
+        ],
+    )
+    def test_well_shaped_native_negative_report_never_promotes(field, value):
+        docs, workflow = _example()
+        report = WorkflowValidationResultDTO(
+            True, 2, 1, topological_order=("guard", "audit"), execution_stages=(("guard",), ("audit",))
+        )
+>       _refuses(
+            "GRAPH_INVALID",
+            docs,
+            workflow,
+            validate_graph=lambda query: Ok(replace(report, **{field: value})),
+        )
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:340: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+code = 'GRAPH_INVALID'
+docs = (SkillDocumentV3(document_id=DocumentId(value='woland-claim-audit'), skill_id=SkillId(value='woland-claim-audit'), sou...nite executable predicate and benign controls.'),), compositions=(), residual_spans=(), proven_root_operation_id=None))
+workflow = TypedWorkflowV1(workflow_id='woland-review', root_node_id='audit', nodes=(WorkflowNodeV1(node_id='audit', operation_id...'audit', target_slot=0),), inputs=(WorkflowInputV1(node_id='guard', slot=0), WorkflowInputV1(node_id='audit', slot=1)))
+kwargs = {'validate_graph': <function test_well_shaped_native_negative_report_never_promotes.<locals>.<lambda> at 0x0000022E1DFBB380>}
+
+    def _refuses(code, docs, workflow, **kwargs):
+>       with pytest.raises(WorkflowCompileRefusal) as raised:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE WorkflowCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:121: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_compiler.py::test_well_shaped_native_negative_report_never_promotes[is_valid-False]
+1 failed, 4 passed, 59 deselected in 1.40s

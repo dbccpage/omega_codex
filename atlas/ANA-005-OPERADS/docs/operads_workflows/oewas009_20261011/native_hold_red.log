@@ -1,0 +1,21 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+________ test_actual_native_bounded_evidence_overclaim_keeps_hold_hit _________
+
+    def test_actual_native_bounded_evidence_overclaim_keeps_hold_hit():
+>       detected = _gate().evaluate("PRE_SEAL", _subject(claim_mode="UNRESTRICTED").to_dict()).unwrap()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = Err(error=Refusal(code='NATIVE_ANTI_SKILL_BINDING_INVALID', message='native disposition contradicts detector evidence', locus='omega_engine_woland.infrastructure.estates.oewas_native_anti_skill', details=()))
+
+    def unwrap(self) -> NoReturn:
+>       raise ValueError(f"cannot unwrap Err: {self.error}")
+E       ValueError: cannot unwrap Err: Refusal(code='NATIVE_ANTI_SKILL_BINDING_INVALID', message='native disposition contradicts detector evidence', locus='omega_engine_woland.infrastructure.estates.oewas_native_anti_skill', details=())
+
+omega_engine_operations\domain\rop\result.py:115: ValueError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_bounded_evidence_overclaim_keeps_hold_hit
+1 failed in 7.63s

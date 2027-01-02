@@ -1,0 +1,79 @@
+.......................FF......                                          [100%]
+================================== FAILURES ===================================
+_ CleanArchitectureBoundaryTests.test_domain_layer_imports_no_other_bounded_context _
+
+self = <omega_engine_workflows_agents_skills.tests.architecture.test_clean_architecture_ast_boundaries.CleanArchitectureBoundaryTests testMethod=test_domain_layer_imports_no_other_bounded_context>
+
+    def test_domain_layer_imports_no_other_bounded_context(self) -> None:
+        """The OEWAS domain reaches other contexts only through application ports.
+    
+        No allowlist: a domain module importing another context's domain is the
+        coupling this rule exists to remove, not an exception to it.
+        """
+        others = _discover_other_contexts()
+        for named in NAMED_OTHER_CONTEXTS:
+            self.assertIn(named, others)
+        violations = []
+        for p in self._layer_files("domain"):
+            violations += _violations(
+                p.relative_to(ROOT).as_posix(), self._extract_imports(p), others
+            )
+>       self.assertEqual(
+            violations, [], f"Domain layer imports other bounded contexts: {violations}"
+        )
+E       AssertionError: Lists differ: [('domain/prompt_hierarchy/evaluator.py', [454 chars]lt')] != []
+E       
+E       First list contains 5 additional elements.
+E       First extra element 0:
+E       ('domain/prompt_hierarchy/evaluator.py', 'omega_engine_epistemic_immune_system.use_cases.admitted_antibody_query')
+E       
+E       + []
+E       - [('domain/prompt_hierarchy/evaluator.py',
+E       -   'omega_engine_epistemic_immune_system.use_cases.admitted_antibody_query'),
+E       -  ('domain/prompt_hierarchy/evaluator.py',
+E       -   'omega_engine_epistemic_immune_system.use_cases.admitted_antibody_query.admitted_antibodies'),
+E       -  ('domain/skill_garden/cull.py', 'omega_engine_operations.domain.rop.result'),
+E       -  ('domain/skill_garden/cull.py',
+E       -   'omega_engine_operations.domain.rop.result.Refusal'),
+E       -  ('domain/skill_garden/cull.py',
+E       -   'omega_engine_operations.domain.rop.result.Result')] : Domain layer imports other bounded contexts: [('domain/prompt_hierarchy/evaluator.py', 'omega_engine_epistemic_immune_system.use_cases.admitted_antibody_query'), ('domain/prompt_hierarchy/evaluator.py', 'omega_engine_epistemic_immune_system.use_cases.admitted_antibody_query.admitted_antibodies'), ('domain/skill_garden/cull.py', 'omega_engine_operations.domain.rop.result'), ('domain/skill_garden/cull.py', 'omega_engine_operations.domain.rop.result.Refusal'), ('domain/skill_garden/cull.py', 'omega_engine_operations.domain.rop.result.Result')]
+
+omega_engine_workflows_agents_skills\tests\architecture\test_clean_architecture_ast_boundaries.py:192: AssertionError
+_ CleanArchitectureBoundaryTests.test_domain_layer_never_imports_outer_layers _
+
+self = <omega_engine_workflows_agents_skills.tests.architecture.test_clean_architecture_ast_boundaries.CleanArchitectureBoundaryTests testMethod=test_domain_layer_never_imports_outer_layers>
+
+    def test_domain_layer_never_imports_outer_layers(self) -> None:
+        forbidden = [
+            f"{PACKAGE}.application",
+            f"{PACKAGE}.infrastructure",
+            f"{PACKAGE}.controllers",
+            f"{PACKAGE}.frontend",
+            "fastapi",
+            "pydantic",
+            "sqlite3",
+            "yaml",
+            "pathlib",
+        ]
+        violations = []
+        for p in self._layer_files("domain"):
+            violations += _violations(
+                p.relative_to(ROOT).as_posix(), self._extract_imports(p), forbidden
+            )
+>       self.assertEqual(violations, [], f"Domain layer violations: {violations}")
+E       AssertionError: Lists differ: [('domain/prompt_hierarchy/parser.py', 'pa[105 chars]ml')] != []
+E       
+E       First list contains 3 additional elements.
+E       First extra element 0:
+E       ('domain/prompt_hierarchy/parser.py', 'pathlib')
+E       
+E       + []
+E       - [('domain/prompt_hierarchy/parser.py', 'pathlib'),
+E       -  ('domain/prompt_hierarchy/parser.py', 'pathlib.Path'),
+E       -  ('domain/prompt_hierarchy/parser.py', 'yaml')] : Domain layer violations: [('domain/prompt_hierarchy/parser.py', 'pathlib'), ('domain/prompt_hierarchy/parser.py', 'pathlib.Path'), ('domain/prompt_hierarchy/parser.py', 'yaml')]
+
+omega_engine_workflows_agents_skills\tests\architecture\test_clean_architecture_ast_boundaries.py:143: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/architecture/test_clean_architecture_ast_boundaries.py::CleanArchitectureBoundaryTests::test_domain_layer_imports_no_other_bounded_context
+FAILED omega_engine_workflows_agents_skills/tests/architecture/test_clean_architecture_ast_boundaries.py::CleanArchitectureBoundaryTests::test_domain_layer_never_imports_outer_layers
+2 failed, 29 passed in 1.17s

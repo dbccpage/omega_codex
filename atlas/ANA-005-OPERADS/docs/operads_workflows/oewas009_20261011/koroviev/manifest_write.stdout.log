@@ -1,0 +1,2 @@
+EPIC_MANIFEST_WRITTEN epics=61 path=omega_engine_product_planning_office/plans/epics/epic_manifest.json
+EPIC_MANIFEST_OK manifest=omega_engine_product_planning_office/plans/epics/epic_manifest.json epics=61 source_snapshots=0 content_set_sha256=7bb3380729e303cd1cd380e1eedc5b97fabead7af1c4e15c332e8095d4be5985 AuthorityEffect=None
