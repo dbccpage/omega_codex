@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "81034c182ed7bfe84d175965bfd554d321b7f22a58623b34e19e6daa3376184e",
+  "prompt_file": "twoshipswalk4_prompt_tr-003.yaml",
+  "fk_basis": "extracted from TR-003 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-003",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-01-AB-DET-ONE-COVARIANCE",
+  "scope": "Reject inferring half-density operator covariance from unit determinant (det Lambda = 1) alone.",
+  "evidence": "Shear Lambda=[[1,y],[0,1]] with v_1=partial_x, v_2=partial_y at q=(0,0) has det Lambda=1 and O_1=1; ordinary half-density lift produces residual +1/2 psi (or -1/2 in reverse subtraction), verified in TR-003 and frame_transport_check.py.",
+  "open_obligations": "Promotion/dedup against ANA-000 FAB register."
+}

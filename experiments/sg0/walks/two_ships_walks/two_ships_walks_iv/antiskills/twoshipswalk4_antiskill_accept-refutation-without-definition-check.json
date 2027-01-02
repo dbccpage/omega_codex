@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "a4320a7d67e860b9f1d51866986feca6072fcee84c880aafb3fde7cee1c594e5",
+  "prompt_file": "twoshipswalk4_prompt_tr-002.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-002",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "ANTISKILL-ACCEPT-REFUTATION-WITHOUT-DEFINITION-CHECK",
+  "kind": "antiskill",
+  "dual": "twoshipswalk4_skill_definition-audit-on-expedition-ledgers.json",
+  "scope": "Proposed candidate (inert, AuthorityEffect: None): detects accepting a counterexample or 'hidden hypothesis' verdict when the attacking round changed a defined quantity (t'=0 instead of structure trace) or operator convention.",
+  "evidence": "TR-002, TR-003, TR-004, TR-006, TR-010, and HY4-001/002 spent 86.5% of combined expedition spend ($0.1716 of $0.1984 in HY4 alone) without checking TR-001's positive definition trace.",
+  "open_obligations": "Admission to eis/antiskills/admitted/ requires omega.antiskill.candidate.v1 conversion, negative control, COMPUTED_PASS receipt, and human review."
+}

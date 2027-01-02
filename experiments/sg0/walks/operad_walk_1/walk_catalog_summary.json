@@ -1,0 +1,118 @@
+{
+  "authority_effect": "None",
+  "walk": "operad_walk_1",
+  "source_expedition_preserved": "ledger_expedition",
+  "source_ledger_sha256": "801525d732dac7d0340a783d4a5b0e38dedada89cc891adae4f672d465b216f9",
+  "counts": {
+    "prompts": 25,
+    "responses": 26,
+    "antibodies": 10,
+    "operads": 5,
+    "rules_and_antirules": 6,
+    "patterns": 4,
+    "skills": 2,
+    "antiskills": 3
+  },
+  "prompt_sha256s": {
+    "TR-001": {
+      "file": "operadwalk1_prompt_tr-001.yaml",
+      "sha256": "069cb67afcfc501c5df46166c55744c1d9c5145cd3596f918aa40e96bba3d9a6"
+    },
+    "TR-002": {
+      "file": "operadwalk1_prompt_tr-002.yaml",
+      "sha256": "0c7184420f67a77338d491e71200a2af4de6c3b8ddccfd35ef09ffcb09eff8ac"
+    },
+    "TR-003": {
+      "file": "operadwalk1_prompt_tr-003.yaml",
+      "sha256": "5d3125548d9afe7d9c6038053b0f21df31ce24bf3504eb41b35df0db16d33d37"
+    },
+    "TR-004": {
+      "file": "operadwalk1_prompt_tr-004.yaml",
+      "sha256": "32ff5a8f65dbeeaad8f1364c3f7602d512f0895f27c8ca2fc03a2888db79b590"
+    },
+    "TR-005": {
+      "file": "operadwalk1_prompt_tr-005.yaml",
+      "sha256": "8b134aa86267c88f080208338c0b852135a96b1358d1b804b7910d90ab19ec28"
+    },
+    "TR-006": {
+      "file": "operadwalk1_prompt_tr-006.yaml",
+      "sha256": "55f03f1729c432709c9b4103212af78a8a8edda3bfce20b80466b70fa782c86f"
+    },
+    "TR-007": {
+      "file": "operadwalk1_prompt_tr-007.yaml",
+      "sha256": "0f9120daeb769e7c00459f017341a89c842d95a28b37ffaf0c8fbdb4b9865b50"
+    },
+    "TR-008": {
+      "file": "operadwalk1_prompt_tr-008.yaml",
+      "sha256": "c71deee765909e252c9b149252e79b44c0299ce59dfdf6d5f41c376c116c8bd8"
+    },
+    "TR-009": {
+      "file": "operadwalk1_prompt_tr-009.yaml",
+      "sha256": "d67d245c2237f696059072ce8f789a0e61e096fb0eb84526c5e4e2c68a2b370d"
+    },
+    "TR-010": {
+      "file": "operadwalk1_prompt_tr-010.yaml",
+      "sha256": "3987775d4a20f512f1ed62f0464f7ee34426e5103d09d4bfc798d63158b59298"
+    },
+    "TR-011": {
+      "file": "operadwalk1_prompt_tr-011.yaml",
+      "sha256": "eaf53993e30b07818020974f269f94c1e16ea04b9550d6daadf5fe8d9519aee7"
+    },
+    "TR-012": {
+      "file": "operadwalk1_prompt_tr-012.yaml",
+      "sha256": "2f580ab9b48034a7c164bf453b4d3b0292571026426d74d8aa3f15d377502c05"
+    },
+    "TR-013": {
+      "file": "operadwalk1_prompt_tr-013.yaml",
+      "sha256": "cf8c8e7c8e98e61db6aa5fcb15c4a73dddbcf028e2cb319fd821de8d41ce1a3e"
+    },
+    "TR-014": {
+      "file": "operadwalk1_prompt_tr-014.yaml",
+      "sha256": "f94eb9662cb0c7fb391d580d64a7e65a7d8c45fb6e52d5994be4a81b46cc38ab"
+    },
+    "TR-015": {
+      "file": "operadwalk1_prompt_tr-015.yaml",
+      "sha256": "38ad656640c50d2f77f39093d2f488cfc73504a99f3f381865f79ab88628935f"
+    },
+    "TR-016": {
+      "file": "operadwalk1_prompt_tr-016.yaml",
+      "sha256": "5c47a8f6a1fc8d7a5b40d21069aedd9275b3559eb73fd54264e79161dfa45bb6"
+    },
+    "TR-017": {
+      "file": "operadwalk1_prompt_tr-017.yaml",
+      "sha256": "df0bfb51bb33fcc3d71579dc86af2e44c4100a5618137505f421f364cb0e020c"
+    },
+    "TR-018": {
+      "file": "operadwalk1_prompt_tr-018.yaml",
+      "sha256": "70b4270e4b55b2a7fc768aaec0f6913f6358faedd9443c24aa27544fbb8e8f55"
+    },
+    "TR-019": {
+      "file": "operadwalk1_prompt_tr-019.yaml",
+      "sha256": "36048b360e9bd377bc838e7fbc1d213565d985b66c3d01e4739191df3524a077"
+    },
+    "TR-020": {
+      "file": "operadwalk1_prompt_tr-020.yaml",
+      "sha256": "0b97cf8965c872be3f843213ce7ab37b4875717ce72c35fa3dd17271f5765626"
+    },
+    "TR-021": {
+      "file": "operadwalk1_prompt_tr-021.yaml",
+      "sha256": "e6aca33f69322a7fe2112de425f56e088fd59f4873d00c7f88ba43a3eeb438e6"
+    },
+    "TR-022": {
+      "file": "operadwalk1_prompt_tr-022.yaml",
+      "sha256": "5a4e87a13e0dcabd63e9c95b6369c1bdd84dea71e7aadd18acf6543847b21250"
+    },
+    "TR-023": {
+      "file": "operadwalk1_prompt_tr-023.yaml",
+      "sha256": "0dbba4021298a042898f28a95351ce22ec0388b9bbb11912ba3779bbf2a2053d"
+    },
+    "TR-024": {
+      "file": "operadwalk1_prompt_tr-024.yaml",
+      "sha256": "11d3a859056f86091684a808fcffefde6b54c8f76658548c64e4ea8055d7ea0e"
+    },
+    "TR-025": {
+      "file": "operadwalk1_prompt_tr-025.yaml",
+      "sha256": "e4db47a76bc0a6be79b84918c578cd9dcb9c618f855b2e4ed63c27c564a836d8"
+    }
+  }
+}

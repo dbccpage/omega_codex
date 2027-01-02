@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "81034c182ed7bfe84d175965bfd554d321b7f22a58623b34e19e6daa3376184e",
+  "prompt_file": "twoshipswalk4_prompt_tr-003.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-003",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "ANTIRULE-FRAME-IMPLIES-JACOBIAN",
+  "kind": "antirule",
+  "dual": "twoshipswalk4_rule_test-integrability-before-jacobian.json",
+  "scope": "Negative-constraint dual (AuthorityEffect: None): flags inferences from det Lambda = 1 or invertibility of Lambda(q) to ordinary-lift covariance or coordinate-chart change. Returns a typed Witness (pairs with SG-W4-01 and SG-W4-02).",
+  "evidence": "Shear [[1,y],[0,1]] has det=1 and O_1=1; diagonal diag(1, 1+xy) is nonintegrable as a Jacobian wherever y != 0.",
+  "open_obligations": "Keep separated from coordinate-change lemmas in ANA-200."
+}

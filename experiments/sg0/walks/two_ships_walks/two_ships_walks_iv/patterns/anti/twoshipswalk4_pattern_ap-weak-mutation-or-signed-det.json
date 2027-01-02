@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "8e6c8b720c0683bc7d786cf003c627746ef265c8d7397d53af97d36480d6086d",
+  "prompt_file": "twoshipswalk4_prompt_tr-007.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-007",
+  "source": "atlas/ANA-200-SR-GR/code/python/frame_transport_check.py",
+  "name": "AP-WEAK-MUTATION-OR-SIGNED-DET",
+  "kind": "pattern_anti",
+  "dual": "twoshipswalk4_pattern_hp-signed-det-and-deriv-mutations.json",
+  "scope": "Anti-pattern morphism: detects checker suites that omit negative-determinant frames (allowing (det Lambda)^{-1/2} to impersonate |det Lambda|^{-1/2}) or omit position-dependent Lambda(q) (allowing dropped partial Lambda terms).",
+  "evidence": "TR-007 Mutation 1 escapes det>0 controls like diag(4,1) and is caught only at det<0 (diag(-1,1)); TR-008 Mutation 2 escapes constant-Lambda controls.",
+  "open_obligations": "Retain both negative controls in frame_transport_check.py."
+}

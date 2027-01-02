@@ -1591,7 +1591,7 @@ theorem matroidExchange_indepOfObstructions_iff_obstructionElimination
       have hC_sub_C₁ : C ⊆ C₁ := Finset.Subset.trans hsub Finset.inter_subset_left
       have hCC₁ : C = C₁ := hO.2 C hC C₁ hC₁ hC_sub_C₁
       rw [hCC₁] at hsub
-      exact hI0_sub.2 (Finset.Subset.antisymm (Finset.inter_subset_left : C₁ ∩ C₂ ⊆ C₁) hsub)
+      exact hI0_sub.2 hsub
     have hext : ∀ k : ℕ, ∀ I ∈ L, C₁ ∩ C₂ ⊆ I → I ⊆ C₁ ∪ C₂ →
         (C₁ ∪ C₂).card - I.card ≤ k →
         ∃ M ∈ L, C₁ ∩ C₂ ⊆ M ∧ M ⊆ C₁ ∪ C₂ ∧
@@ -2830,7 +2830,7 @@ theorem countermodel_bottleneck_not_sum :
     have hcomp_ac : IsComplete L_bottleneck_not_sum {Cap3.a, Cap3.c} := by decide
     have hle := (hopt {Cap3.a, Cap3.b} ⟨hp2, hloc⟩).2 {Cap3.a, Cap3.c} hcomp_ac
     have hsum1 : totalWeight w_fail_cap3 {Cap3.a, Cap3.b} = 3 := by
-      simp [totalWeight, w_fail_cap3]
+      simp [totalWeight, w_fail_cap3]; norm_num
     have hsum2 : totalWeight w_fail_cap3 {Cap3.a, Cap3.c} = 2 := by
       simp [totalWeight, w_fail_cap3]
     linarith

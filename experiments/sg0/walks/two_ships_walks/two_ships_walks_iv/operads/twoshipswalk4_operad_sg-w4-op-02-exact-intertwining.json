@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "4ef78c5786165bea699c2a9592bc18c072d27d5e4cf6a8b5a2d9cfe994dacbe7",
+  "prompt_file": "twoshipswalk4_prompt_tr-001.yaml",
+  "fk_basis": "extracted from TR-001 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-001",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-OP-02-OP-EXACT-INTERTWINING",
+  "scope": "Express half-density operator covariance failure explicitly as the multiplication residual (s/2) O_a psi (ordinary lift) or (s/2)[O_a + t~'_a - (Lambda t)_a] psi (prescribed compensator t~').",
+  "evidence": "Derived in ANA-200 section TS-IV.3 and verified in frame_transport_check.py for generic symbolic psi; reproduces TR-001 witness (-1/2 at (0,0)) and TR-006 residual.",
+  "open_obligations": "Promotion/dedup against ANA-000 FOP register."
+}

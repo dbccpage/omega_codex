@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "4ef78c5786165bea699c2a9592bc18c072d27d5e4cf6a8b5a2d9cfe994dacbe7",
+  "prompt_file": "twoshipswalk4_prompt_tr-001.yaml",
+  "fk_basis": "extracted from TR-001 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-001",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-OP-03-OP-AFFINE-REPAIR",
+  "scope": "Adjoin or derive the compensating affine transform T_Lambda(t) = Lambda t - O(Lambda; v); when t_a := sum_c f_{ac}^c in both frames, this law follows identically from bracket contraction.",
+  "evidence": "Derived in ANA-200 section TS-IV.2, matches TR-001 structure-trace contraction (t_1=1, t'_1=2), and passes all checks in frame_transport_check.py.",
+  "open_obligations": "Promotion/dedup against ANA-000 FOP register."
+}

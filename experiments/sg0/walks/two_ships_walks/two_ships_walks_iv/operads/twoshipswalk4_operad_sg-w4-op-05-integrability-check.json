@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "158b03b1943da5130a8d87810201710322745d09d7b237c250eb3e35fa4ceaed",
+  "prompt_file": "twoshipswalk4_prompt_tr-005.yaml",
+  "fk_basis": "extracted from TR-005 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-005",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-OP-05-OP-INTEGRABILITY-CHECK",
+  "scope": "Test whether a smooth invertible matrix field Lambda(q) satisfies the mixed-partial integrability condition before treating frame transport as a coordinate Jacobian change.",
+  "evidence": "Derived in ANA-200 section TS-IV.5 and verified in SymPy on diag(1,1+xy) (nonintegrable mismatch y) vs true Jacobians.",
+  "open_obligations": "Promotion/dedup against ANA-000 FOP register."
+}

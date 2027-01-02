@@ -1,0 +1,25 @@
+sha256: 38a2087fe5fad1b983fab1af1e51548eaf2967b78363f6abea6487c5a672b20a
+prompt_sha256: "7753fa8c7902c047b35af4d7158b6313721556cefa2a29bfbeae7bce723c9c6f"
+prompt_file: "twoshipswalk4_prompt_tr-004.yaml"
+step: "TS-IV-TR-004"
+role: "operad"
+source: "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/live-ledger_expedition/TR-004/response.md"
+finish: "stop"
+checks: {"round_status": "answered", "host_status": "unverified", "basin": "operad", "verification": {"status": "unverified"}, "summary_response_sha256_matches": true}
+response: |2-
+  {
+    "assumptions": [
+      "One fixed smooth coordinate chart with coordinate divergence; no quotient-manifold structure is assumed.",
+      "Λ is an arbitrary smooth GL(m,R)-valued matrix, not assumed constant, Jacobian, symmetric, or orthogonal.",
+      "v'_a = Σ_b Λ_a^b v_b with the displayed row-index convention.",
+      "t_a and t'_a are unrestricted smooth scalar coefficients; the baseline falsifier takes t_a = t'_a = 0.",
+      "Step 4 does not specify D_a; both the ordinary lift D_a = v_a + (1/2)div(v_a) and the hidden lift D_a = v_a + (1/2)(div(v_a)+t_a) are tested.",
+      "The universal domain includes m = 2, q = (0,0), Λ = [[1,y],[0,1]], v_1 = ∂_x, v_2 = ∂_y, and ψ = 1.",
+      "No available checker formalizes smooth differential identities, so check is null."
+    ],
+    "check": null,
+    "evidence": "Finite observation: In one chart (x,y), take Λ(q) = [[1,y],[0,1]], which is smooth, invertible, and has detΛ ≡ 1; take v_1 = ∂_x, v_2 = ∂_y, v'_a = Σ_b Λ_a^b v_b, t_a = t'_a = 0, ψ = 1, and evaluate at q = (0,0). Then v'_1 = ∂_x + y∂_y and v'_2 = ∂_y; div(v_1) = div(v_2) = 0, div(v'_1) = 1, div(v'_2) = 0, and ln|detΛ| ≡ 0. For a = 1 the claimed divergence identity gives LHS = 1 + 0 = 1 and RHS = 1·0 + y·0 + 0 = 0. The off-diagonal derivative term ∂_y(Λ_1^2) = 1 survives; v'_1(ln|detΛ|) = 0 cannot cancel it. For the half-density identity, with either ordinary D_a = v_a + (1/2)div(v_a) or hidden D_a = v_a + (1/2)(div(v_a)+t_a), D'_1(|detΛ|^{-1/2}ψ) = 1/2 while |detΛ|^{-1/2}Σ_b Λ_1^b D_bψ = 0. Mathematical inference: Because the demand quantifies over arbitrary smooth invertible Λ, this single local observation refutes the universal identity. The first identity is equivalent to t'_a = Σ_b Λ_a^b t_b + v'_a(ln|detΛ|) − Σ_b v_b(Λ_a^b). Thus t' can be defined as the absorber of the off-diagonal derivative terms, but that makes the identity tautological and supplies an unstated rule rather than an explicit cancellation; D-intertwining then depends on the hidden D definition. Witnessed obstruction: let p be the coarse report (detΛ(q)=1, t(q)=t'(q)=0) on configurations with v_1, v_2, and ψ fixed; let x be constant Λ=I and y be the shear above. Then p(x)=p(y), while demand d = 'the Step 4 divergence identity holds at q' has d(x)=true and d(y)=false. This is a witnessed obstruction, not merely an unavailable witness. Restricting Λ to constants, allowing a freely tuned t', or accepting the det-only control removes the failing case without proving the original arbitrary-Λ claim; refining the report to expose ∂_yΛ_1^2 both detects the failure and identifies the extra t'-law that would have to be imposed. Proposed action: state the t-to-t' transformation law and the exact D_a definition explicitly and rerun the shear witness, or withdraw/restrict the universal Step 4 claim.",
+    "kind": "counterexample",
+    "next_attack": "Will you state an explicit transformation law for t'_a in terms of Λ, v, and t plus the exact definition of D_a, and then rerun Λ=[[1,y],[0,1]], v_1=∂_x, v_2=∂_y, ψ=1 at q=(0,0) with t=t'=0, or withdraw the arbitrary-Λ Step 4 identities?",
+    "statement": "As stated, Step 4 is false: for arbitrary smooth invertible Λ, the off-diagonal derivative term Σ_b v_b(Λ_a^b) need not cancel against v'_a(ln|detΛ|). At q=(0,0) with Λ=[[1,y],[0,1]], v_1=∂_x, v_2=∂_y, and t=t'=0, div(v'_1)+t'_1=1 while Σ_b Λ_1^b(div(v_b)+t_b)+v'_1(ln|detΛ|)=0, and the half-density identity gives 1/2 versus 0. A proof requires an unstated t-to-t' rule and D definition, or restriction of Λ; defining t' to absorb the discrepancy is not explicit cancellation."
+  }

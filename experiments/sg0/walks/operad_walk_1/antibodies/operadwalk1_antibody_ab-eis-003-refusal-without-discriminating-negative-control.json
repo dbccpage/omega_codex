@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "11d3a859056f86091684a808fcffefde6b54c8f76658548c64e4ea8055d7ea0e",
+  "prompt_file": "operadwalk1_prompt_tr-024.yaml",
+  "fk_basis": "extracted from TR-024 in candidate_antibodies.json",
+  "step": "OPW1-TR-024",
+  "source": "experiments/sg0/walks/operad_walk_1/candidate_antibodies.json",
+  "name": "AB-EIS-003-REFUSAL-WITHOUT-DISCRIMINATING-NEGATIVE-CONTROL",
+  "scope": "Refusal verdict emitted without a nearby admissible case that the rule spares. Source rounds: TR-024.",
+  "evidence": "Failing case: {\"kind\": \"refusal_control\", \"has_target_failure\": true, \"has_admissible_control\": false}; Admissible case: {\"kind\": \"refusal_control\", \"has_target_failure\": true, \"has_admissible_control\": true}.",
+  "open_obligations": "Status is candidate (admitted=false); requires strict omega.antiskill.candidate.v1 conversion, replay receipt, and human review for admission."
+}

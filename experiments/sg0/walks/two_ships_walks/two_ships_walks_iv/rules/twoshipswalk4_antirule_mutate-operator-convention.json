@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "eb33f378132b76fe83b9ce3cd5416df66aee71767584725ae8fb65d93b5cfae5",
+  "prompt_file": "twoshipswalk4_prompt_tr-006.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-006",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "ANTIRULE-MUTATE-OPERATOR-CONVENTION",
+  "kind": "antirule",
+  "dual": "twoshipswalk4_rule_preserve-operator-convention.json",
+  "scope": "Negative-constraint dual (AuthorityEffect: None): flags any counterexample or proof step that substitutes a different operator reading mid-argument without declaring a changed demand. Returns a typed Witness.",
+  "evidence": "Three distinct operator conventions appeared across Walk IV rounds; frame_transport_check.py explicitly separates ordinary lift, defined t'-lift, and imposed-t' residual.",
+  "open_obligations": "Require explicit operator signature binding in cross-examination prompts."
+}

@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "cf8c8e7c8e98e61db6aa5fcb15c4a73dddbcf028e2cb319fd821de8d41ce1a3e",
+  "prompt_file": "operadwalk1_prompt_tr-013.yaml",
+  "fk_basis": "consolidated from TR-013, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-013",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "ANTISKILL-SEAT-NAME-TO-RESOURCE-SEMANTICS",
+  "kind": "antiskill",
+  "dual": "operadwalk1_operad_op-additive-budget-grading.json",
+  "scope": "Proposed candidate (inert, AuthorityEffect: None): detects attributing resource budgets or semantic invariants to named seats (e.g., Woland vs Koroviev) without explicit resource ports.",
+  "evidence": "OP-R09 (TR-013): swapping Woland and Koroviev preserves every readout string and witness status.",
+  "open_obligations": "Requires strict omega.antiskill.candidate.v1 conversion and human admission before runtime loading."
+}

@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "8b134aa86267c88f080208338c0b852135a96b1358d1b804b7910d90ab19ec28",
+  "prompt_file": "operadwalk1_prompt_tr-005.yaml",
+  "fk_basis": "consolidated from TR-005, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-005",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "RULE-PRESERVE-WITNESS-AT-MIDDLE-PORT",
+  "kind": "rule",
+  "dual": "operadwalk1_antirule_name-only-graft-admission.json",
+  "scope": "Carry typed witness status, demand d-value, and original-pair identity across shared middle ports during operation composition.",
+  "evidence": "TR-003, TR-005, TR-014, TR-015, TR-023 show name-only middle agreement erases d(x)!=d(y) obstructions.",
+  "open_obligations": "Formalize demand-preserving graft typing in ANA-005-OPERADS."
+}

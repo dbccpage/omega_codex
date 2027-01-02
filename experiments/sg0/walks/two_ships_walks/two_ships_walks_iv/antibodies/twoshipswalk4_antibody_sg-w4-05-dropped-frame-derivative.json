@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "d7b6a34289bcfdf12086b853c3911f2b33c69f81227ae2952c648425dce7c47b",
+  "prompt_file": "twoshipswalk4_prompt_tr-008.yaml",
+  "fk_basis": "extracted from TR-008 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-008",
+  "source": "atlas/ANA-200-SR-GR/code/python/frame_transport_check.py",
+  "name": "SG-W4-05-AB-DROPPED-FRAME-DERIVATIVE",
+  "scope": "Reject proofs or checks that drop derivatives of position-dependent frame transformation coefficients Lambda(q).",
+  "evidence": "Mutation 2 drops C^c_{ab}=sum_r (partial_a Lambda^c_r)(Lambda^{-1})^r_b from Step 1's f'^c_{ab}; detected wherever C != 0 while constant-Lambda controls pass unchanged.",
+  "open_obligations": "Promotion/dedup against ANA-000 FAB register."
+}

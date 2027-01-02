@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "2f580ab9b48034a7c164bf453b4d3b0292571026426d74d8aa3f15d377502c05",
+  "prompt_file": "operadwalk1_prompt_tr-012.yaml",
+  "fk_basis": "extracted from TR-012 and research_report.md / corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-012",
+  "source": "experiments/sg0/walks/operad_walk_1/corrected_synthesis_tr025.md",
+  "name": "OP-THREE-STATE-EVIDENCE",
+  "scope": "Classify obstruction evidence over (X, p, d) using three disjoint constructors: Witness(x,y,h) | AbsenceCertificate(pi) | Unknown. Witness and AbsenceCertificate are alternatives, not conjunctive.",
+  "evidence": "OP-R03 (TR-006, TR-012, TR-017, TR-018, corrected_synthesis_tr025.md): supersedes TR-010/TR-025 contradiction where absence was misstated to require a retained obstruction pair.",
+  "open_obligations": "Formalize Evidence(p, d) in CODA / Projection Obstruction and supply finite exhaustion decision procedures."
+}

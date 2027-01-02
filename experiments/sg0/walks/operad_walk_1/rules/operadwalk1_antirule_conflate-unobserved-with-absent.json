@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "55f03f1729c432709c9b4103212af78a8a8edda3bfce20b80466b70fa782c86f",
+  "prompt_file": "operadwalk1_prompt_tr-006.yaml",
+  "fk_basis": "consolidated from TR-006, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-006",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "ANTIRULE-CONFLATE-UNOBSERVED-WITH-ABSENT",
+  "kind": "antirule",
+  "dual": "operadwalk1_rule_distinguish-absence-from-unknown.json",
+  "scope": "Negative-constraint dual (AuthorityEffect: None): flags promoting |curl|=0 at finite probes or 'no obstruction observed' directly to demonstrated absence without an exhaustion certificate. Returns a typed Witness (pairs with AB-OBS-001).",
+  "evidence": "TR-006, TR-017, TR-018 show zero scalar residual on finite probes certifies at most unavailability of a witness.",
+  "open_obligations": "Bind to absence-claim validation in prompt/response review."
+}

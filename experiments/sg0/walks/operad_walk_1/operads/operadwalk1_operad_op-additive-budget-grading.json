@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "0b97cf8965c872be3f843213ce7ab37b4875717ce72c35fa3dd17271f5765626",
+  "prompt_file": "operadwalk1_prompt_tr-020.yaml",
+  "fk_basis": "extracted from TR-020 and research_report.md / corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-020",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "OP-ADDITIVE-BUDGET-GRADING",
+  "scope": "Track compositional resource usage over (N_0, +, 0, <=) paired with an external global admission predicate before invoking enriched or partial operad machinery.",
+  "evidence": "OP-R05 & OP-R06 (TR-013, TR-019, TR-020): local costs c(f)=6<=10 and c(g)=6<=10 compose to c(g o f)=12>10; seat relabeling (Woland <-> Koroviev) refutes name-only budget assignment.",
+  "open_obligations": "Test whether ordinary (N_0, +, 0, <=) grading + external admission suffices for Omega Engine V0 budgets."
+}

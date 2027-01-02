@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "5d3125548d9afe7d9c6038053b0f21df31ce24bf3504eb41b35df0db16d33d37",
+  "prompt_file": "operadwalk1_prompt_tr-003.yaml",
+  "fk_basis": "consolidated from TR-003, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-003",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "ANTIRULE-NAME-ONLY-GRAFT-ADMISSION",
+  "kind": "antirule",
+  "dual": "operadwalk1_rule_preserve-witness-at-middle-port.json",
+  "scope": "Negative-constraint dual (AuthorityEffect: None): flags admitting operation composition or colour merging solely from shared readout/port name strings while ignoring demand d. Returns a typed Witness (pairs with AB-OP-001 and AB-OP-002).",
+  "evidence": "Graft x->m<-y with p(x)=p(y)=m and d(x)=0, d(y)=1 passes name-only checks while erasing the witnessed distinction.",
+  "open_obligations": "Encode check in compose guard prototypes."
+}

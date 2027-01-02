@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "e4db47a76bc0a6be79b84918c578cd9dcb9c618f855b2e4ed63c27c564a836d8",
+  "prompt_file": "operadwalk1_prompt_tr-025.yaml",
+  "fk_basis": "consolidated from TR-025, research_report.md, and corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-025-corrected",
+  "source": "experiments/sg0/walks/operad_walk_1/corrected_synthesis_tr025.md",
+  "name": "SKILL-LEDGER-CORRECTION-DEDUP",
+  "kind": "skill",
+  "dual": "operadwalk1_antiskill_absence-requires-obstruction-pair.json",
+  "scope": "Cross-check end-of-walk synthesis claims against earlier supersession records (e.g. TR-010 -> TR-012) so corrected contradictions are not re-introduced in the final summary.",
+  "evidence": "Caught TR-025 resurrecting TR-010's contradictory conjunctive requirement and produced corrected_synthesis_tr025.md.",
+  "open_obligations": "Keep paired with claims.py / AB-EIS-001."
+}

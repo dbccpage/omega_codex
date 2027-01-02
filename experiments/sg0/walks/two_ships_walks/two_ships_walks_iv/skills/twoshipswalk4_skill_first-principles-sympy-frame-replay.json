@@ -1,0 +1,13 @@
+{
+  "prompt_sha256": "8e6c8b720c0683bc7d786cf003c627746ef265c8d7397d53af97d36480d6086d",
+  "prompt_file": "twoshipswalk4_prompt_tr-007.yaml",
+  "fk_basis": "consolidated from Two Ships Walk IV records and consolidation_assessment.md",
+  "step": "TS-IV-TR-007",
+  "source": "atlas/ANA-200-SR-GR/code/python/frame_transport_check.py",
+  "name": "SKILL-FIRST-PRINCIPLES-SYMPY-FRAME-REPLAY",
+  "kind": "skill",
+  "dual": "twoshipswalk4_antiskill_rely-on-unexecuted-json-payloads.json",
+  "scope": "Replace unexecuted JSON check payloads with a standalone exact-SymPy checker over generic symbolic functions that tests constant, shear, reflection, diagonal, nonintegrable, composed, and mutated frames.",
+  "evidence": "49/49 checks pass (Python 3.12.3, SymPy 1.12) in atlas/ANA-200-SR-GR/code/python/frame_transport_check.py.",
+  "open_obligations": "Keep coupled to ANA-200 TS-IV-01..TS-IV-10 and ANA-300 TFQM-93."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "5d3125548d9afe7d9c6038053b0f21df31ce24bf3504eb41b35df0db16d33d37",
+  "prompt_file": "operadwalk1_prompt_tr-003.yaml",
+  "fk_basis": "extracted from TR-003 and research_report.md / corrected_synthesis_tr025.md",
+  "step": "OPW1-TR-003",
+  "source": "experiments/sg0/walks/operad_walk_1/research_report.md",
+  "name": "OP-DEMAND-PRESERVING-GRAFT",
+  "scope": "Operation composition over a fixed comparison domain X, report p, and demand d: require typed witness status, d-value, and original-pair preservation at shared middle ports rather than readout-name equality alone.",
+  "evidence": "OP-R01 (TR-003, TR-005, TR-014, TR-015, TR-023): name-only middle graft x->m<-y with p(x)=p(y) and d(x)!=d(y) passes shared-middle name checks while destroying the witness.",
+  "open_obligations": "Formalize semantic/demand-preserving grafting over X, p, d in ANA-005-OPERADS and Lean 4."
+}

@@ -1,0 +1,11 @@
+{
+  "prompt_sha256": "158b03b1943da5130a8d87810201710322745d09d7b237c250eb3e35fa4ceaed",
+  "prompt_file": "twoshipswalk4_prompt_tr-005.yaml",
+  "fk_basis": "extracted from TR-005 and consolidated in consolidation_assessment.md",
+  "step": "TS-IV-TR-005",
+  "source": "experiments/sg0/walks/two_ships_walks/two_ships_walks_iv/consolidation_assessment.md",
+  "name": "SG-W4-OP-04-OP-DEFECT-COMPOSE",
+  "scope": "Compose successive frame-transport obstruction receipts via the cocycle law O(M Lambda; v) = O(M; Lambda v) + M O(Lambda; v), inducing repair composition T_M o T_Lambda = T_{M Lambda}.",
+  "evidence": "Derived in ANA-200 section TS-IV.4 and verified in SymPy (frame_transport_check.py); Lean 4 core draft exists in atlas/ANA-200-SR-GR/lean4/FrameTransport.lean (build owed).",
+  "open_obligations": "Compile FrameTransport.lean and promote/dedup against ANA-000 FOP register."
+}
