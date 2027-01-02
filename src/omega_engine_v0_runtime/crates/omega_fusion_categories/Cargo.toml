@@ -22,12 +22,12 @@ thiserror = "2"
 
 [[test]]
 name = "anyon_models"
-path = "../../../../omega_engine/crates_rs/tests/omega_fusion_categories/anyon_models.rs"
+path = "tests/anyon_models.rs"
 
 [[test]]
 name = "canonical_matrix_regressions"
-path = "../../../../omega_engine/crates_rs/tests/omega_fusion_categories/canonical_matrix_regressions.rs"
+path = "tests/canonical_matrix_regressions.rs"
 
 [[test]]
 name = "ising"
-path = "../../../../omega_engine/crates_rs/tests/omega_fusion_categories/ising.rs"
+path = "tests/ising.rs"

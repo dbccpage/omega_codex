@@ -28,53 +28,53 @@ num-traits = "0.2"
 
 [[test]]
 name = "adversarial_authority_fuzz"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/adversarial_authority_fuzz.rs"
+path = "tests/adversarial_authority_fuzz.rs"
 
 [[test]]
 name = "allosteric_quorum"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/allosteric_quorum.rs"
+path = "tests/allosteric_quorum.rs"
 
 [[test]]
 name = "antimorphism_detectors"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/antimorphism_detectors.rs"
+path = "tests/antimorphism_detectors.rs"
 
 [[test]]
 name = "learning_signals"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/learning_signals.rs"
+path = "tests/learning_signals.rs"
 
 [[test]]
 name = "metabolism"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/metabolism.rs"
+path = "tests/metabolism.rs"
 
 [[test]]
 name = "oeeis_kernel"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/oeeis_kernel.rs"
+path = "tests/oeeis_kernel.rs"
 
 [[test]]
 name = "pharmacy_overlap"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/pharmacy_overlap.rs"
+path = "tests/pharmacy_overlap.rs"
 
 [[test]]
 name = "pharmacy_raw_binding_contract"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/pharmacy_raw_binding_contract.rs"
+path = "tests/pharmacy_raw_binding_contract.rs"
 
 [[test]]
 name = "prompt_ecology"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/prompt_ecology.rs"
+path = "tests/prompt_ecology.rs"
 
 [[test]]
 name = "prompt_family_parity"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/prompt_family_parity.rs"
+path = "tests/prompt_family_parity.rs"
 
 [[test]]
 name = "rank_port"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/rank_port.rs"
+path = "tests/rank_port.rs"
 
 [[test]]
 name = "rational_solvers_falsification"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/rational_solvers_falsification.rs"
+path = "tests/rational_solvers_falsification.rs"
 
 
 [[test]]
 name = "prompt_node_v2"
-path = "../../../../omega_engine/crates_rs/tests/omega_prompt_civilization/prompt_node_v2.rs"
+path = "tests/prompt_node_v2.rs"

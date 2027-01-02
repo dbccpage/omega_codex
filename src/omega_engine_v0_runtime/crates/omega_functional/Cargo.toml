@@ -45,28 +45,28 @@ quote = "1"
 
 [[test]]
 name = "circle_piecewise_linear"
-path = "../../../../omega_engine/crates_rs/tests/omega_functional/circle_piecewise_linear.rs"
+path = "tests/circle_piecewise_linear.rs"
 
 [[test]]
 name = "dependency_boundary"
-path = "../../../../omega_engine/crates_rs/tests/omega_functional/dependency_boundary.rs"
+path = "tests/dependency_boundary.rs"
 
 [[test]]
 name = "loss_curvature"
-path = "../../../../omega_engine/crates_rs/tests/omega_functional/loss_curvature.rs"
+path = "tests/loss_curvature.rs"
 
 [[test]]
 name = "mub_feasibility_wall_evidence_api"
-path = "../../../../omega_engine/crates_rs/tests/omega_functional/mub_feasibility_wall_evidence_api.rs"
+path = "tests/mub_feasibility_wall_evidence_api.rs"
 
 [[test]]
 name = "observer_transport"
-path = "../../../../omega_engine/crates_rs/tests/omega_functional/observer_transport.rs"
+path = "tests/observer_transport.rs"
 
 [[test]]
 name = "ownership_boundary"
-path = "../../../../omega_engine/crates_rs/tests/omega_functional/ownership_boundary.rs"
+path = "tests/ownership_boundary.rs"
 
 [[test]]
 name = "projection_leakage"
-path = "../../../../omega_engine/crates_rs/tests/omega_functional/projection_leakage.rs"
+path = "tests/projection_leakage.rs"

@@ -29,48 +29,48 @@ serde_json = "1.0"
 
 [[test]]
 name = "certified_angles"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/certified_angles.rs"
+path = "tests/certified_angles.rs"
 
 [[test]]
 name = "cyclotomic24_identities"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/cyclotomic24_identities.rs"
+path = "tests/cyclotomic24_identities.rs"
 
 [[test]]
 name = "cyclotomic_ring_admission"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/cyclotomic_ring_admission.rs"
+path = "tests/cyclotomic_ring_admission.rs"
 
 [[test]]
 name = "cyclotomic_scalar_laws"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/cyclotomic_scalar_laws.rs"
+path = "tests/cyclotomic_scalar_laws.rs"
 
 [[test]]
 name = "dyadic_presentation"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/dyadic_presentation.rs"
+path = "tests/dyadic_presentation.rs"
 
 [[test]]
 name = "factorization_residue"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/factorization_residue.rs"
+path = "tests/factorization_residue.rs"
 
 [[test]]
 name = "finite_field_character_sums"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/finite_field_character_sums.rs"
+path = "tests/finite_field_character_sums.rs"
 
 [[test]]
 name = "gaussian_regular"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/gaussian_regular.rs"
+path = "tests/gaussian_regular.rs"
 
 [[test]]
 name = "gf2_tests"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/gf2_tests.rs"
+path = "tests/gf2_tests.rs"
 
 [[test]]
 name = "involution_hermitian_laws"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/involution_hermitian_laws.rs"
+path = "tests/involution_hermitian_laws.rs"
 
 [[test]]
 name = "polynomial_map"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/polynomial_map.rs"
+path = "tests/polynomial_map.rs"
 
 [[test]]
 name = "rational_turn_character"
-path = "../../../../omega_engine/crates_rs/tests/omega_number_theory/rational_turn_character.rs"
+path = "tests/rational_turn_character.rs"

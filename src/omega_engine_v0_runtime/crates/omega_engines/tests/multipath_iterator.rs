@@ -1,4 +1,4 @@
-#[path = "../../omega_engines/src/examples/replays/cases.rs"]
+#[path = "../src/examples/replays/cases.rs"]
 mod cases;
 
 use cases::{
