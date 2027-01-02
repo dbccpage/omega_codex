@@ -31,7 +31,7 @@
 ## 2. Source Inventory and Status Reconciliation
 
 | Source | Pinned Revision | Original Status | Consolidated Outcome |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Source A:** `two_ships_walks_0` (8 files) | `89f9f6c38b98ca916277d96fecaf85ec70a24984` | Completed overnight call-and-response walk (`two_ship_qmgr.md`, `two_ship_qmgr_2.md`, `OneConstant.lean`, 5 Python checkers) | All 8 files moved byte-identically to flat canonical root (`HISTORICAL_RECORD_RETAINED` / `MOVED`). Subdirectory removed. |
 | **Source B:** `two_ships_walks_ii` (4 files) | `837c094e1a6eee4fd7281cf5da86831c1e2b6632` | `NOT_RUN`, 0 model calls, `$0` spent (`LIVE_TRANSPORT_UNAVAILABLE`; PR #1966 build-only commission) | Planning demands (`TS-001`–`TS-030`), standing fences, and outcome trichotomy consolidated into this record and `004_next_50.yaml`. Scaffold files removed (archived by SHA-256 + Git rev `837c094e`). |
 | **Source C:** `two_ships_walks_iii` (4 files) | `837c094e1a6eee4fd7281cf5da86831c1e2b6632` | Checked finite D1 experiment (`D1Separation.lean`, `check_d1.py`, `spec.md`, `receipt.md`) | All 4 files moved byte-identically (`spec.md` → `d1_spec.md`, `receipt.md` → `d1_receipt.md` unmodified). Subdirectory removed. |
@@ -48,7 +48,7 @@
 ### 3.1 Python Checker Replay (No Model Calls, No Paid Spend)
 
 | Script (flat canonical path) | Command | Runtime | Exit | Result | Arithmetic Profile |
-|---|---|---|---:|---|---|
+| --- | --- | --- | ---: | --- | --- |
 | [`convergence_check.py`](convergence_check.py) | `py -3.12 -I .../convergence_check.py` | Python 3.12.10 | `0` | **23/23 PASS** | Exact `Fraction` / Gaussian rational `Q(i)`, formal `lambda` |
 | [`gravity_check.py`](gravity_check.py) | `py -3.12 -I .../gravity_check.py` | Python 3.12.10 | `0` | **17/17 PASS** | Exact `Fraction`, formal `lambda` |
 | [`mixed_check.py`](mixed_check.py) | `py -3.12 -I .../mixed_check.py` | Python 3.12.10 | `0` | **19/19 PASS** | 17 exact `Fraction`/`Q(i)` + 2 floating-point CODATA 2022 `alpha` checks |
@@ -75,7 +75,7 @@
 Full machine-readable hypotheses, `holds_on` terms, citations, and obligations live in [`002_claim_ledger.json`](002_claim_ledger.json).
 
 | ID | Acquisition | Status | Key Correction / Limit Recovered | Debt |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | `TS-ACQ-01` | D1 (foundational): witnessed irreflexive difference | `PROVED_IN_PROSE` | Stripped of continuum framing; requires positive non-triviality witnesses | `B` |
 | `TS-ACQ-02` | OP-07: bearing separation & `O(p,d) = ker(p)\ker(d)` | `PYTHON_EXACT_CHECKED` | Parameter limits (`hbar->0`, `G->0`) refuted as presentation maps; 4D witness is separable | `B, F` |
 | `TS-ACQ-03` | OP-10: repair quotient & faithful transport | `PROVED_IN_PROSE` | Separated projection, limit, approximation, intervention, presentation; adjustable flat transport unexcluded | `E, F` |
@@ -101,7 +101,7 @@ Full machine-readable hypotheses, `holds_on` terms, citations, and obligations l
 | `TS-ACQ-23` | Removable defects vs intrinsic anomalies | `PYTHON_EXACT_CHECKED` | Naive torsion-free left-ideal criterion refuted by 1D Virasoro (`D=26, a=1`); 3D gravity open | `A, G, I` |
 | `TS-ACQ-24` | Unresolved dynamical laws & `alpha` | `UNRESOLVED` | `H_g = g/r` yields arbitrary `alpha_g` preserving all algebraic axioms | `C, J` |
 | `TS-ACQ-25` | D1 finite experiment (`Nat^4` leg splits) | `FINITE_EXPERIMENT` | `1` bit separates one pair, fails on the class (`z=(5,5,3,5)`); equal-split control removes obstruction | `A, B` |
-| `TS-ACQ-26` | Lemma 2.2 (`two_ships_walks_iv/prompt.md`) | `UNEXECUTED_PROMPT` | Direct local proof for general off-diagonal `Lambda(q)` in `GL(m,R)` with `|det Lambda|^{-1/2}` | `A, H` |
+| `TS-ACQ-26` | Lemma 2.2 (`two_ships_walks_iv/prompt.md`) | `UNEXECUTED_PROMPT` | Direct local proof for general off-diagonal `Lambda(q)` in `GL(m,R)` with ` | det Lambda | ^{-1/2}` | `A, H` |
 
 ---
 
@@ -145,7 +145,7 @@ These line-span citations point directly into the retained flat transcripts ([`t
 ## 7. Atlas Integration Crosswalk
 
 | Result | Existing Owner | Existing Claim ID | New Contribution | Lean / Witness | Outstanding Obligation |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | D1 finite leg-split clock comparison | `atlas/ANA-200-SR-GR` | `TRC-S09` (open: `TRC-S08`) | 10 core-only Lean theorems incl. `no_one_bit_factorization` | `TwoShipsD1.*` / `check_d1.py` (12/12) | General D1 (`TRC-S08`) |
 | OP-07 & separable 4D witness | `atlas/ANA-200-SR-GR` | `OP-07`, `TRC-S03` | Parameter-limit refutation; separable downgrade | inline scripts | Nonclassical joint witness |
 | OP-10 & flat-rival fences | `atlas/ANA-200-SR-GR` | `OP-10`, `TS-V-10`, `TS-C-07` | Index-oracle & 2-body BCH refutation | inline `U(16,Q(i))` | Price adjustable flat transport |
@@ -174,7 +174,7 @@ These line-span citations point directly into the retained flat transcripts ([`t
 ## 9. Remaining Research Obligations by Debt Type (`A`–`J`)
 
 | Code | Debt Type | Primary Open Items in Two Ships | Appropriate Solver / Evidence Class |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `A` | Missing mathematical proof | General D1 (`TRC-S08`), Lemma 2.2 (`two_ships_walks_iv/prompt.md`), Lemma 2.3 (`Lambda(q,p)`), Jordan-preserving mixed-compatibility countermodel, curved ADM closure, `O(G^2)` Action Bridge | Lean 4 / symbolic proof / mathematical audit |
 | `B` | Missing operational distinction | Joint witness beyond separable passive-report loss; observational trace quotient under controlled phases; clock-independent drift rates | Explicit operational protocol + countermodel pair |
 | `C` | Missing physical observation | Empirical separation against flat/circuit/refractive/gauge rivals; numerical value of `alpha` | Physical experiment (cannot be derived by theorem alone) |

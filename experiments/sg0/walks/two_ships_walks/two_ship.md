@@ -2,17 +2,18 @@
 
 ## Discussion To Start
 
-When the very same physical comparison—comparing two clocks, two intervals, two phases, or the order of two events—simultaneously exhibits quantum and gravitational behavior, 
-presenting it through two separate mathematical systems (typically Hilbert-space operator theory on a fixed background alongside classical differential geometry) 
+When the very same physical comparison—comparing two clocks, two intervals, two phases, or the order of two events—simultaneously exhibits quantum and gravitational behavior,
+presenting it through two separate mathematical systems (typically Hilbert-space operator theory on a fixed background alongside classical differential geometry)
 acts like projecting a single coupled structure onto two separate axes.
 
-At bottom, what is lost is **the alignment between mathematical distinctions and operational ones**—specifically, the distinction between 
-**what belongs to the coupled physical comparison itself** and **what is merely an artifact of splitting it across two incompatible formalisms**. 
+At bottom, what is lost is **the alignment between mathematical distinctions and operational ones**—specifically, the distinction between
+**what belongs to the coupled physical comparison itself** and **what is merely an artifact of splitting it across two incompatible formalisms**.
 That loss breaks down into four concrete, closely related distinctions that vanish at the seam between the two systems:
 
 ---
 
 ### 1. Coherent joint coupling vs. classicalized mixtures or fixed backgrounds
+
 Each formalism preserves distinctions *within* its own domain—quantum theory distinguishes coherent superpositions from statistical mixtures on a fixed stage; general relativity distinguishes curved, dynamically back-reacting geometries from flat ones for classical matter. What collapses in the gap between them are **cross-sector distinctions**:
 
 * **Superposed geometry vs. classical averaging:** If matter lives in a quantum formalism while spacetime stays in classical general relativity (e.g., via semiclassical coupling $G_{\mu\nu} \propto \langle \hat{T}_{\mu\nu} \rangle$), two operationally different situations—a mass in a coherent spatial superposition versus a classical statistical mixture of those same positions—produce the exact same expectation value (when the branches have disjoint support) and thus collapse into the same classical geometry.
@@ -23,9 +24,11 @@ In weak-field settings—such as quantum clock interferometry, where gravitation
 ---
 
 ### 2. Intrinsic physical limits vs. formal translation artifacts
+
 When the two mathematical systems are forced to describe the same comparison, severe tensions appear: fixed external time versus diffeomorphism invariance (the problem of time), sharp causal light cones versus quantum indeterminacy of intervals, and local tensor-product subsystems versus background independence.
 
 Because the comparison is split across two mismatched axiomatic systems, **you lose the distinction between genuine physical obstructions and representational ones**:
+
 * Is the inability to localize a comparison arbitrarily sharply a **physical constraint of nature** (because concentrating energy to resolve a comparison curves spacetime and alters the very interval being measured)?
 * Or is it a **formal clash** arising solely from trying to define Hilbert-space operators on a smooth manifold whose metric is not supposed to be fixed?
 
@@ -34,6 +37,7 @@ Inside two separate formalisms, real physical complementarity and inter-formalis
 ---
 
 ### 3. Invariant relational content vs. frame- or cut-dependent convention
+
 Both theories rely on drawing a sharp line between what is physically invariant and what is mere bookkeeping—but each system draws that line by holding fixed precisely what the other renders dynamical or indeterminate:
 
 * **Standard quantum mechanics** isolates basis-independent probabilities and operator spectra by anchoring them to a fixed external spacetime—using definite equal-time slices, sharp spacelike separation (for microcausality), and classical reference frames to define subsystems and unitary evolution.
@@ -44,23 +48,26 @@ When the *same* physical comparison is performed using a finite, gravitating qua
 ---
 
 ### 4. One relational structure vs. two independent effects merely co-occurring
+
 At their core, both theories describe how physical comparisons fail to be globally trivial:
+
 * General relativity encodes how comparing durations, lengths, and directions becomes **path-dependent** (curvature/holonomy) and **dynamically coupled** to energy-momentum.
 * Quantum theory encodes how comparing observables and histories becomes **order- and context-dependent** (non-commutativity, complementarity, and phase interference).
 
-Presenting them through two separate mathematical systems loses the distinction between **two genuinely autonomous mechanisms happening to act on the same apparatus** 
-versus 
-**two limiting expressions of a single relational structure**—much as presenting electricity and magnetism as separate vector fields before relativistic electrodynamics 
-obscured the distinction between frame-dependent projections ($\mathbf{E}$ and $\mathbf{B}$) and 
-invariant field structure ($F_{\mu\nu}$), 
+Presenting them through two separate mathematical systems loses the distinction between **two genuinely autonomous mechanisms happening to act on the same apparatus**
+versus
+**two limiting expressions of a single relational structure**—much as presenting electricity and magnetism as separate vector fields before relativistic electrodynamics
+obscured the distinction between frame-dependent projections ($\mathbf{E}$ and $\mathbf{B}$) and
+invariant field structure ($F_{\mu\nu}$),
 or separating inertial geometry from gravitational force before general relativity obscured the distinction between coordinate acceleration and intrinsic tidal curvature.
 
 ---
 
 ### In short
-A physical comparison *is* an act of making a distinction. 
-When the same comparison exhibits both quantum and gravitational behavior, forcing it through two separate mathematical systems breaks that correspondence 
-in both directions: it **erases real distinctions** that live in the coupling between quantum coherence and dynamical spacetime, 
+
+A physical comparison *is* an act of making a distinction.
+When the same comparison exhibits both quantum and gravitational behavior, forcing it through two separate mathematical systems breaks that correspondence
+in both directions: it **erases real distinctions** that live in the coupling between quantum coherence and dynamical spacetime,
 while **blurring the distinction** between physical laws of nature and artifacts of the formal split itself.
 
 To genuinely complete the investigation, diagnosing the structural requirements and surveying candidate programs is not enough: we should **construct an explicit, solvable, non-trivial instance** $\mathcal C_{\mathrm{rel}}$ of the span
@@ -101,6 +108,7 @@ For any comparison functional $M$ evaluated after an intervention $\mathcal I$, 
 \Delta_Q(M; \mathcal I, \rho) \;:=\; M_{\mathcal C}\big(\mathcal I(\rho)\big) - M_{\mathcal Q}\!\big(F_Q(\mathcal I)(F_Q(\rho))\big).
 \]
 A non-trivial $\mathcal C$ must satisfy three quantitative conditions simultaneously:
+
 1. **Classical fidelity:** $\Delta_G = 0$ on the classical/decohered sector $\mathcal C_{\mathrm{cl}} \subset \mathcal C$ ($\hbar \to 0$).
 2. **Quantum fidelity:** $\Delta_Q = 0$ on the non-gravitating/fixed-background sector $\mathcal C_{\mathrm{test}} \subset \mathcal C$ ($G \to 0$).
 3. **Genuine joint predictions & non-trivial fibers:** There exist states and interventions in $\mathcal C$ where **both $\Delta_G \neq 0$ and $\Delta_Q \neq 0$**, and distinct physical states in $\mathcal C$ sharing the same images under $F_G$ and $F_Q$ that separate operationally under joint comparisons.
@@ -112,6 +120,7 @@ A non-trivial $\mathcal C$ must satisfy three quantitative conditions simultaneo
 To keep every calculation exact while genuinely coupling quantum coherence, gravitational redshift back-reaction, and constraint-preserving interventions, consider two spatially separated gravitating clocks $A$ and $B$ (at separation $d_{AB}$) together with an asymptotic reference clock $R$.
 
 #### A. Kinematical space and relational gravitational constraint
+
 Let $\mathcal H_{\mathrm{kin}} = \mathcal H_R \otimes \mathcal H_A \otimes \mathcal H_B$, with canonical clock/energy pairs $[\hat T_i, \hat H_i] = i\hbar$ ($i \in \{R, A, B\}$) and all cross-sector pairs commuting. In the weak-field ADM / mass–energy equivalence regime, clock $A$'s energy $\hat H_A$ gravitationally redshifts clock $B$'s proper time rate by $-\frac{G\hat H_A}{c^4 d_{AB}}$ and symmetrically for $B$ on $A$. This yields the single **relational Hamiltonian constraint**:
 \[
 \hat C \;=\; \hat H_R + \hat H_A + \hat H_B - \kappa\,\hat H_A \hat H_B \;=\; 0, \qquad \kappa \;:=\; \frac{G}{c^4 d_{AB}}.
@@ -119,6 +128,7 @@ Let $\mathcal H_{\mathrm{kin}} = \mathcal H_R \otimes \mathcal H_A \otimes \math
 Physical states $\rho \in \mathcal S(\mathcal H_{\mathrm{phys}})$ satisfy $\hat C \rho = \rho \hat C = 0$ (rigorously implemented via group averaging / Page–Wootters conditioning on $\hat T_R$).
 
 #### B. Comparisons: exact Dirac observable algebra $\mathcal A_{\mathrm{phys}}$
+
 A physical comparison must commute with the constraint $\hat C$. The relational proper times of clocks $A$ and $B$ conditioned on the reference clock reading $T_R = t_1$ and $T_R = t_2$ are:
 \[
 \mathcal O_A(t_1) \;:=\; \hat T_A + (1 - \kappa \hat H_B)(t_1 - \hat T_R),
@@ -134,6 +144,7 @@ Crucially, their mutual commutator does **not** vanish:
 \big[\mathcal O_A(t_1),\, \mathcal O_B(t_2)\big] \;=\; i\,\hbar\kappa\,(t_1 - t_2) \;=\; i\,\frac{\hbar G}{c^4 d_{AB}}\,(t_1 - t_2) \;=\; i\,\frac{t_P^2}{t_{\mathrm{light}}}\,(t_1 - t_2),
 \]
 where $t_P = \sqrt{\hbar G / c^5}$ is the Planck time and $t_{\mathrm{light}} = d_{AB}/c$. Notice that this single algebraic bracket carries **both** $\hbar$ and $G$:
+
 * In the classical limit, $\lim_{\hbar\to 0} \frac{1}{i\hbar}[\mathcal O_A(t_1), \mathcal O_B(t_2)] = \{\mathcal O_A(t_1), \mathcal O_B(t_2)\}_P = \frac{G}{c^4 d_{AB}}(t_1 - t_2)$ reproduces the exact classical Peierls gravitational redshift response.
 * In the non-gravitating limit $G \to 0$, $[\mathcal O_A(t_1), \mathcal O_B(t_2)] \to 0$: spatially separated clocks commute at all times.
 * At finite $\hbar$ and $G$, the same two proper-time comparisons satisfy an irreducible Robertson–Schrödinger joint bound:
@@ -142,6 +153,7 @@ where $t_P = \sqrt{\hbar G / c^5}$ is the Planck time and $t_{\mathrm{light}} = 
 \]
 
 #### C. Interventions: constraint-preserving instruments
+
 Because $[\mathcal O_A(t_1), \hat C] = 0$, **any** operator constructed from $\mathcal O_A(t_1)$ strictly preserves the constraint subspace $\mathcal H_{\mathrm{phys}}$—avoiding the Bianchi/conservation inconsistency of semiclassical gravity *even under selective post-selection*. Consider two canonical interventions at $t_1$:
 
 1. **Dressed energy-shift unitary intervention:**
@@ -177,17 +189,18 @@ Because $[\mathcal O_A(t_1), \hat C] = 0$, **any** operator constructed from $\m
 ### 3. Explicit Presentation Maps $F_G, F_Q$ and Exact Interventional Tests
 
 Now define the two presentation maps explicitly on $\mathcal C_{\mathrm{rel}}$:
+
 * **$F_G : \mathcal C_{\mathrm{rel}} \to \mathcal G$ ($\hbar \to 0$ / classical limit):** Sends $\rho$ to classical phase-space data $(E_A, E_B, T_A(t), T_B(t))$ on $C=0$, replaces $\frac{1}{i\hbar}[\cdot,\cdot]$ with the Poisson/Peierls bracket $\{\cdot,\cdot\}_P$, maps $\mathcal U_A(\epsilon; t_1)$ to the classical symplectic shift $E_A \mapsto E_A + \epsilon$, and maps $\mathcal K_A(\tau_0; t_1)$ to passive classical conditioning (zero back-action disturbance).
 * **$F_Q : \mathcal C_{\mathrm{rel}} \to \mathcal Q$ ($G \to 0$ / $\kappa \to 0$ fixed-background limit):** Decouples $\hat C \to \hat H_R + \hat H_A + \hat H_B$, maps $\mathcal O_i(t) \to \hat T_i + (t - \hat T_R)$ (commuting clocks on a fixed external time parameter $t$), and maps $\mathcal U_A, \mathcal K_A$ to standard local quantum instruments acting solely on $\mathcal H_A$.
 
 Testing the interventional defects $\Delta_G$ and $\Delta_Q$ across four comparisons shows the entire span in action:
 
 | Test | Intervention $\mathcal I$ | Comparison $M$ | Exact $\mathcal C_{\mathrm{rel}}$ result | $\Delta_G$ ($\mathcal G$ defect) | $\Delta_Q$ ($\mathcal Q$ defect) |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | **1. Classical redshift response** | $\mathcal U_A(\epsilon; t_1)$ | $\delta\langle\mathcal O_B(t_2)\rangle$ | $-\dfrac{G\epsilon}{c^4 d_{AB}}(t_2-t_1)$ | **$0$** (preserved) | $-\dfrac{G\epsilon}{c^4 d_{AB}}(t_2-t_1)$ |
 | **2. Local quantum back-action** | $\mathcal E_{A, t_1}$ (width $\sigma_A$) | $\delta\,\mathrm{Var}(\hat H_A)$ | $+\dfrac{\hbar^2}{4\sigma_A^2}$ | $+\dfrac{\hbar^2}{4\sigma_A^2}$ | **$0$** (preserved) |
 | **3. Joint timing back-action** | $\mathcal E_{A, t_1}$ (width $\sigma_A$) | $\delta\,\mathrm{Var}(\mathcal O_B(t_2))$ | $+\left(\dfrac{t_P^2\,(t_2-t_1)}{2\,t_{\mathrm{light}}\,\sigma_A}\right)^2$ | **Non-zero** ($\mathcal G$ gives $0$) | **Non-zero** ($\mathcal Q$ gives $0$) |
-| **4. Dual-clock entanglement** | Prepare $\Delta E_A, \Delta E_B$ superpositions, evolve $t$ | Concurrence $C(t)$ & single-clock visibility $V_A(t)$ | $C(t) = \left|\sin\frac{\Phi}{2}\right|$, $V_A(t) = \left|\cos\frac{\Phi}{2}\right|$ | **Non-zero** ($\mathcal G$ gives $C=0$) | **Non-zero** ($\mathcal Q$ gives $C=0, V_A=1$) |
+| **4. Dual-clock entanglement** | Prepare $\Delta E_A, \Delta E_B$ superpositions, evolve $t$ | Concurrence $C(t)$ & single-clock visibility $V_A(t)$ | $C(t) = \left | \sin\frac{\Phi}{2}\right | $, $V_A(t) = \left | \cos\frac{\Phi}{2}\right | $ | **Non-zero** ($\mathcal G$ gives $C=0$) | **Non-zero** ($\mathcal Q$ gives $C=0, V_A=1$) |
 
 where in Test 4, for two clocks prepared in $|\psi_A\rangle \otimes |\psi_B\rangle = \frac{1}{2}(|E_A\rangle + |E_A + \Delta E_A\rangle)\otimes(|E_B\rangle + |E_B + \Delta E_B\rangle)$, the cross-entangling phase is:
 \[
@@ -195,7 +208,9 @@ where in Test 4, for two clocks prepared in $|\psi_A\rangle \otimes |\psi_B\rang
 \]
 
 #### Explicit verification of the non-trivial fiber of $(F_G, F_Q)$
+
 Compare the exact coupled state $\rho_{\mathrm{ent}}(t) \in \mathcal C_{\mathrm{rel}}$ from Test 4 against the semiclassical mean-field evolution $\rho_{\mathrm{sc}}(t)$ generated by $\hat H_{\mathrm{sc}} = (1 - \kappa\langle\hat H_B\rangle)\hat H_A + (1 - \kappa\langle\hat H_A\rangle)\hat H_B$:
+
 * Under $F_G$, **both** have identical mean energies $\langle\hat H_A\rangle, \langle\hat H_B\rangle$ and identical mean proper times $\langle\mathcal O_A(t)\rangle = \langle\hat T_A(0)\rangle + (1 - \kappa\langle\hat H_B\rangle)t$ and $\langle\mathcal O_B(t)\rangle = \langle\hat T_B(0)\rangle + (1 - \kappa\langle\hat H_A\rangle)t$.
 * Under $F_Q$ ($G \to 0$), **both** reduce to the identical uncoupled product evolution.
 * Yet inside $\mathcal C_{\mathrm{rel}}$, $\rho_{\mathrm{ent}}(t)$ periodically becomes maximally entangled ($C(t) = 1$ at $\Phi = \pi$) while collapsing each individual clock's coherence visibility to $V_A(t) = 2|\langle 0|\rho_A(t)|1\rangle| = |\cos(\Phi/2)| = 0$, whereas $\rho_{\mathrm{sc}}(t)$ maintains $C(t) \equiv 0$ and $V_A(t) \equiv 1$ forever.
@@ -211,6 +226,7 @@ Thus $\rho_{\mathrm{ent}}(t)$ and $\rho_{\mathrm{sc}}(t)$ explicitly exhibit the
 $\mathcal C_{\mathrm{rel}}$ proves constructively that the span exists non-trivially in the weak-field, asymptotic-clock regime. To complete the theoretical question—*does a full, background-independent, non-perturbative $\mathcal C$ exist?*—we can now state the exact mathematical axioms required to lift $\mathcal C_{\mathrm{rel}}$, together with the three precise obstructions that remain open.
 
 #### Minimal Axioms for a Full Common Structure $\mathcal C$
+
 1. **Relational Constraint Algebra ($\mathcal A_{\mathrm{phys}}$):** Physical comparisons form a gauge-invariant operator algebra constructed relationally from matter–geometry fields and physical reference frames (generalizing the crossed product $(\mathcal A \otimes \mathcal R)^G$) without assuming an external fixed spacetime background.
 2. **Unified Causal–Interventional Bracket:** Dynamics and compatibility are governed by a single deformed Peierls–Kubo response structure encoding both causal propagation and non-commutativity, reducing to the classical Peierls bracket $\{\cdot,\cdot\}_P$ under $F_G$ and to $\frac{1}{i\hbar}[\cdot,\cdot]$ under $F_Q$.
 3. **Constraint-Preserving Higher-Order Instruments ($\mathsf{Inst}(\mathcal C)$):** Interventions form a class of completely positive maps acting within $\mathcal A_{\mathrm{phys}}$ (preserving the constraints even under selective post-selection) and composable via a higher-order causal supermap that does not require a globally fixed causal partial order.
@@ -218,6 +234,7 @@ $\mathcal C_{\mathrm{rel}}$ proves constructively that the span exists non-trivi
 5. **Entropic / Algebraic Regularity:** Coupling quantum modular flow to gravitational constraints regularizes local subregion algebras (as in the Type $\mathrm{III}_1 \to \mathrm{II}$ transition), making generalized entropy $S_{\mathrm{gen}}$ well-defined and monotonic under admissible interventions.
 
 #### The Three Mathematical Obstructions Still Open
+
 Why we have $\mathcal C_{\mathrm{rel}}$, perturbative BV–pAQFT, crossed-product horizon algebras, operational process matrices, and asymptotically AdS holography—**but not yet a complete finite-$G_N$, closed-spacetime $\mathcal C$**—comes down to three sharp obstructions where the exact mechanics of $\mathcal C_{\mathrm{rel}}$ break down when promoted to full nonlinear gravity:
 
 1. **Localized Selective CP Instruments vs. Nonlinear Diffeomorphism Constraints:**  
@@ -232,7 +249,7 @@ Why we have $\mathcal C_{\mathrm{rel}}$, perturbative BV–pAQFT, crossed-produc
 ### Final Verdict
 
 * **Does a non-trivial $\mathcal C$ exist?** **Constructively, yes** in the weak-field relational regime ($\mathcal C_{\mathrm{rel}}$ above), in perturbative/large-$N$ horizon algebras (Type $\mathrm{II}$ crossed products), in kinematical indefinite-causal-order frameworks, and non-perturbatively in asymptotically AdS spacetimes (via holography). **Not yet** as a complete, UV-finite, background-independent 4D structure valid for arbitrary finite-region interventions.
-* **What the construction establishes:** The separate presentations $\mathcal G$ and $\mathcal Q$ are not independent ontologies that merely need to be multiplied together; they are **lossy reductions of a single interventional algebra** whose shared core is the Peierls–Kubo response structure, non-abelian transport, and constraint/modular relationality. Where the two presentation defects $\Delta_G$ and $\Delta_Q$ are simultaneously non-zero—as in gravitationally mediated quantum timing back-action $\delta\,\mathrm{Var}(\mathcal O_B) \propto (t_P^2/\sigma_A)^2$, gravitating clock entanglement $C(t) = |\sin(\frac{G\Delta E_A\Delta E_B t}{2\hbar c^4 d_{AB}})|$, gravitational indefinite causal order, and observer-dependent generalized entropy—the richer structure $\mathcal C$ 
+* **What the construction establishes:** The separate presentations $\mathcal G$ and $\mathcal Q$ are not independent ontologies that merely need to be multiplied together; they are **lossy reductions of a single interventional algebra** whose shared core is the Peierls–Kubo response structure, non-abelian transport, and constraint/modular relationality. Where the two presentation defects $\Delta_G$ and $\Delta_Q$ are simultaneously non-zero—as in gravitationally mediated quantum timing back-action $\delta\,\mathrm{Var}(\mathcal O_B) \propto (t_P^2/\sigma_A)^2$, gravitating clock entanglement $C(t) = |\sin(\frac{G\Delta E_A\Delta E_B t}{2\hbar c^4 d_{AB}})|$, gravitational indefinite causal order, and observer-dependent generalized entropy—the richer structure $\mathcal C$
 already produces concrete joint comparisons that neither presentation can supply alone.
 
 ## Response and Prompt
@@ -259,6 +276,7 @@ the proposed relational clock observables yield
 \boxed{
 [O_A(t_1),O_B(t_2)]
 =
+
 i\hbar\kappa(t_1-t_2)
 }
 \]
@@ -300,6 +318,7 @@ Under the supplied canonical relations, and formally on a domain where \(v_A\) i
 \[
 D_{B|A}(\tau)
 =
+
 T_B+\frac12\{f,\tau-T_A\}_+.
 \]
 
@@ -320,6 +339,7 @@ I obtain
 \[
 [K,f]
 =
+
 2i\hbar\kappa\frac{v_B}{v_A^2}.
 \]
 
@@ -329,6 +349,7 @@ Therefore,
 \boxed{
 [D_{B|A}(\tau_1),D_{B|A}(\tau_2)]
 =
+
 2i\hbar\kappa(\tau_2-\tau_1)
 \frac{1-\kappa H_A}{(1-\kappa H_B)^2}
 }
@@ -392,6 +413,7 @@ and therefore
 \boxed{
 [X_A,U^\dagger X_B U]
 =
+
 -2iY_A X_B\neq0.
 }
 \]
@@ -427,7 +449,7 @@ Likewise, taking a classical limit is not necessarily equivalent to compressing 
 We need to distinguish:
 
 | Operation | What it does |
-|---|---|
+| --- | --- |
 | Projection | Forgets distinctions within a fixed model. |
 | Limit | Changes a parameter or family of models. |
 | Approximation | Discards sufficiently small contributions. |
@@ -638,15 +660,16 @@ Something of the form
 \[
 \mathcal R_{AB}(I,M)
 =
+
 M_B(I_A(s))-M_B(s).
 \]
 
 Then we can ask:
 
-- When does this response descend to classical geometry?
-- When does it descend to quantum operator theory?
-- When does neither descent retain the response?
-- What distinguishes a physical limitation from a limitation of the presentation?
+* When does this response descend to classical geometry?
+* When does it descend to quantum operator theory?
+* When does neither descent retain the response?
+* What distinguishes a physical limitation from a limitation of the presentation?
 
 This looks potentially much closer to Anomalon's primitive comparison calculus than starting with a manifold and trying to quantize it afterward.
 
@@ -671,16 +694,17 @@ C = H_R + H_A + H_B - \kappa H_A H_B, \qquad [T_i, H_j] = i\hbar\delta_{ij} \;\;
 \]
 with $v_A = 1 - \kappa H_B$, $v_B = 1 - \kappa H_A$, $f = v_B/v_A$, and
 \[
-D_{B|A}(\tau) = T_B + \frac{1}{2}\{f, \tau - T_A\}_+ = K + \tau f, \qquad K := T_B - \frac{1}{2}\{f, T_A\}_+.
+D_{B|A}(\tau) = T_B + \frac{1}{2}\{f, \tau - T_A\}*+ = K + \tau f, \qquad K := T_B - \frac{1}{2}\{f, T_A\}*+.
 \]
 
 ### 1.1 Independent Verification of Both Commutators
+
 Working faithfully in the energy representation $H_i = h_i$, $T_i = i\hbar\partial_{h_i}$:
 
 1. **`[D_{B|A}(\tau), C] = 0`** — **`PROVED` & `CHECKED`**.  
    Indeed, writing $C = H_R + C_{\mathrm{no\text{-}R}}$ with $C_{\mathrm{no\text{-}R}} := H_A + H_B - \kappa H_A H_B$, we have $[D_{B|A}(\tau), H_R] = 0$ trivially, and
    \[
-   [T_B, C_{\mathrm{no\text{-}R}}] = i\hbar v_B, \qquad -\frac{1}{2}\big[\{f, T_A\}_+, C_{\mathrm{no\text{-}R}}\big] = -f\,[T_A, C_{\mathrm{no\text{-}R}}] = -f\,(i\hbar v_A) = -i\hbar v_B,
+   [T_B, C_{\mathrm{no\text{-}R}}] = i\hbar v_B, \qquad -\frac{1}{2}\big[\{f, T_A\}*+, C*{\mathrm{no\text{-}R}}\big] = -f\,[T_A, C_{\mathrm{no\text{-}R}}] = -f\,(i\hbar v_A) = -i\hbar v_B,
    \]
    so $[D_{B|A}(\tau), C_{\mathrm{no\text{-}R}}] = 0$ and hence $[D_{B|A}(\tau), C] = 0$ identically.
 2. **`[D_{B|A}(\tau_1), D_{B|A}(\tau_2)] = 2i\hbar\kappa(\tau_2 - \tau_1)\dfrac{v_B}{v_A^2}`** — **`PROVED` & `CHECKED`**.  
@@ -692,7 +716,9 @@ Working faithfully in the energy representation $H_i = h_i$, $T_i = i\hbar\parti
    giving $[K, f] = 2i\hbar\kappa\,v_B/v_A^2$ and therefore $[K + \tau_1 f, K + \tau_2 f] = (\tau_2 - \tau_1)[K, f] = 2i\hbar\kappa(\tau_2 - \tau_1)\,v_B/v_A^2$.
 
 ### 1.2 Necessary Operator-Domain and Invertibility Terms (`PROVED` & `CHECKED`)
+
 The derivation requires all of the following domain conditions:
+
 1. **Horizon excision (invertibility of $v_A$):** The spectrum of $H_B$ must exclude the singular hyperplane $h_B = 1/\kappa$ (i.e. $G E_B / (c^4 d_{AB}) = 1$), so $v_A^{-1} = (1 - \kappa H_B)^{-1}$ exists as a densely defined multiplication operator.
 2. **Invariant dense core:** On $L^2(\mathbb R^3, dh_R\,dh_A\,dh_B)$, the commutator identities hold strictly on the dense invariant core $\mathcal D_0 = C_c^\infty\big(\mathbb R \times \mathbb R \times (\mathbb R \setminus \{1/\kappa\})\big)$ (smooth compactly supported wavefunctions vanishing in a neighborhood of $h_B = 1/\kappa$).
 3. **Failure of self-adjointness on physical half-lines (new domain obstruction — `PROVED` & `CHECKED`):** Changing coordinates to $(u, w) = (h_A, C_{\mathrm{no\text{-}R}})$ eliminates $\partial_w$ from $D_{B|A}(\tau)$ completely; on any fixed slice $C_{\mathrm{no\text{-}R}} = E_{\mathrm{tot}}$ (with $1 - \kappa E_{\mathrm{tot}} > 0$), $v_A v_B = 1 - \kappa E_{\mathrm{tot}}$, $f_E(u) = (1 - \kappa u)^2/(1 - \kappa E_{\mathrm{tot}})$, and
@@ -702,6 +728,7 @@ The derivation requires all of the following domain conditions:
    Straightening the vector field via $s(u) = \int \frac{du}{f_E(u)} = \frac{1 - \kappa E_{\mathrm{tot}}}{\kappa(1 - \kappa u)}$ maps the sub-Schwarzschild branch $u \in (-\infty, 1/\kappa)$ onto the **half-line** $s \in (0, +\infty)$ (and positive energies $u \in [0, 1/\kappa)$ onto $s \in [s_0, +\infty)$ with $s_0 = \frac{1}{\kappa} - E_{\mathrm{tot}}$). On $L^2((s_0, +\infty), ds)$, $D_E(0) = -i\hbar\frac{d}{ds}$ has deficiency indices $(0, 1)$ (or $(1,0)$) and **admits no self-adjoint extension**. Thus on the physical sub-Schwarzschild domain, $D_{B|A}(\tau)$ is symmetric on $C_c^\infty$, not self-adjoint, and induces at most a POVM rather than a sharp projective spectral measure.
 
 ### 1.3 Can $R$ Be Eliminated Physically, Not Just Notationally?
+
 **Claim that $R$ can be physically eliminated without altering the comparison domain or legal interventions: `REFUTED` (`PROVED` & `CHECKED`).**
 
 The exact algebraic identity
@@ -730,6 +757,7 @@ separates what survives from what collapses when $R$ is truly removed ($H_R \equ
 ## 2. Eliminating the Ideal Clock (Exact Finite Replacements — Zero Continuum Limit)
 
 Because $\operatorname{tr}[T, H] = 0 \neq i\hbar d$ in every finite dimension $d$, the additive Heisenberg relation $[T, H] = i\hbar I$ is **strictly impossible** (`PROVED`). To eliminate the ideal clock without taking a continuum limit, we replace the additive Heisenberg pair by the **finite Weyl–Schwinger cyclic clock pair** on $\mathbb C^d$ ($\omega = e^{2\pi i/d}$):
+
 * Energy basis $|e\rangle$ ($e \in \mathbb Z_d$), discrete tick basis $|\tau\rangle = d^{-1/2}\sum_{e\in\mathbb Z_d} \omega^{-e\tau}|e\rangle$ ($\tau \in \mathbb Z_d$).
 * Free tick-advance unitary $V_{\mathrm{step}} = \sum_e \omega^{-e}|e\rangle\langle e|$ ($V_{\mathrm{step}}|\tau\rangle = |\tau+1\bmod d\rangle$) and unitary clock-phase observable $X = \sum_\tau \omega^\tau|\tau\rangle\langle\tau|$ ($X|e\rangle = |e+1\bmod d\rangle$).
 * **Exact multiplicative escape (`PROVED` & `CHECKED`):** While $\operatorname{tr}[T, H] = 0$ forbids $[T, H] = cI$ ($c\neq 0$), the determinant identity $\det(V X V^\dagger X^\dagger) = 1$ allows scalar group commutators whenever $\lambda^d = 1$. Here:
@@ -746,7 +774,9 @@ Clock $A$'s discrete tick rate conditioned on energy $e_B$ is $v_A(e_B) = (1 - g
 ### Two Minimal Exact Finite Constructions (With vs. Without Finite Clock $R$)
 
 #### Model 2A: Minimal Directional Exact $\mathbb Q(i)$ System *With* Finite Clock $R$ ($d = 4, g = 1$)
+
 Choose $d = 4$ ($\omega = i \in \mathbb Q(i)$, $\sqrt{4} = 2 \in \mathbb Q$): every matrix lives **exactly in $M_n(\mathbb Q(i))$** with zero irrationals, and $V_{\mathrm{step}} \neq V_{\mathrm{step}}^\dagger$ preserves time directionality (unlike $d = 2$).
+
 * **Exact finite Weyl mixed commutator (`PROVED` & `CHECKED`):** For Heisenberg-evolved clock-phase observables $X_A(t_1) = (U_{\mathrm{step}}^\dagger)^{t_1}(X\otimes I)U_{\mathrm{step}}^{t_1}$ and $X_B(t_2) = (U_{\mathrm{step}}^\dagger)^{t_2}(I\otimes X)U_{\mathrm{step}}^{t_2}$,
   \[
   \boxed{\; X_A(t_1)\,X_B(t_2) \;=\; i^{g(t_2 - t_1)}\,X_B(t_2)\,X_A(t_1) \qquad \forall\, t_1, t_2 \in \mathbb Z_4. \;}
@@ -758,11 +788,13 @@ Choose $d = 4$ ($\omega = i \in \mathbb Q(i)$, $\sqrt{4} = 2 \in \mathbb Q$): ev
   3. *Unsharp exact-rational $(4/5, 3/5)$ clock-$A$ reading* ($M_0 = \frac{4}{5}(P_0+P_1) + \frac{3}{5}(P_2+P_3)$, $M_1 = \frac{3}{5}(P_0+P_1) + \frac{4}{5}(P_2+P_3)$, $M_0^2 + M_1^2 = I_{16}$) on $|\psi_E\rangle = |e_A=0\rangle \otimes |\tau_B=0\rangle$: shifts Ship $B$'s exact tick distribution at $t = 1$ from $(0, 1, 0, 0)$ to $\big(\frac{1}{100},\, \frac{49}{50},\, \frac{1}{100},\, 0\big)$ and $\langle X_B(1)\rangle$ from $i$ to $\frac{49}{50}i$.
 
 #### Model 2B: Minimal System Eliminating *Both* $R$ and the Ideal Clock ($d = 5, g = 1$, `PROVED` & `CHECKED`)
+
 Remove $R$ completely by projecting onto the static two-ship constraint subspace $\mathcal H_{\mathrm{phys}}(E_{\mathrm{tot}}) = \ker\big(U_{\mathrm{step}} - \omega^{-E_{\mathrm{tot}}} I_{d^2}\big)$ with projector $\Pi_{\mathrm{phys}}$, and define the direct ship-to-ship relational comparison of Ship $B$ conditioned on Ship $A$ reading $\tau$:
 \[
-M_{B|A}(\tau) \;:=\; \Pi_{\mathrm{phys}}\,\big(|\tau\rangle\langle\tau|_A \otimes X_B\big)\,\Pi_{\mathrm{phys}}, \qquad N_A(\tau) \;:=\; \Pi_{\mathrm{phys}}\,\big(|\tau\rangle\langle\tau|_A \otimes I_B\big)\,\Pi_{\mathrm{phys}}.
+M_{B|A}(\tau) \;:=\; \Pi_{\mathrm{phys}}\,\big(|\tau\rangle\langle\tau|*A \otimes X_B\big)\,\Pi*{\mathrm{phys}}, \qquad N_A(\tau) \;:=\; \Pi_{\mathrm{phys}}\,\big(|\tau\rangle\langle\tau|*A \otimes I_B\big)\,\Pi*{\mathrm{phys}}.
 \]
 **Exact Number-Theoretic Finite Obstruction (`PROVED` & `CHECKED`):** On the horizon-free $E_{\mathrm{tot}} = 0$ curve $(1 - e_A)(1 - e_B) \equiv 1 \pmod d$ (where every rate $v_A, v_B \in (\mathbb Z/d\mathbb Z)^\times$ is invertible), the relative tick rate is $f = v_B/v_A \equiv v_B^2 \pmod d$.
+
 * For every $d \in \{2, 3, 4, 6, 8\}$, every unit in $(\mathbb Z/d\mathbb Z)^\times$ satisfies $v_B^2 \equiv 1 \pmod d$ (only **one** square); consequently $f \equiv 1$ is constant and $[M_{B|A}(\tau_1), M_{B|A}(\tau_2)] = 0$ identically! (In $d = 4$, non-zero no-$R$ commutators appear only in $E_{\mathrm{tot}} \in \{1, 3\}$, which contain the finite horizon $e = 1$ or zero-divisor $e = 3$ and break uniform clock normalization $N_A(\tau) \propto I$.)
 * **$d = 5$ is the unique minimum integer modulus** with $\ge 2$ distinct unit squares ($\{1, 4\} \pmod 5$). For $d = 5, g = 1, E_{\mathrm{tot}} = 0$, $\mathcal H_{\mathrm{phys}}$ is the **4-dimensional** subspace spanned by $\{s_0=(0,0),\, s_1=(2,2),\, s_2=(3,4),\, s_3=(4,3)\}$. Every $e_A$ and $e_B$ is distinct, so $N_A(\tau) = \frac{1}{5} I_4$ is an **exact uniform POVM** for all $\tau \in \mathbb Z_5$, yet over $\mathbb Q(\zeta_5)$:
   \[
@@ -771,6 +803,7 @@ M_{B|A}(\tau) \;:=\; \Pi_{\mathrm{phys}}\,\big(|\tau\rangle\langle\tau|_A \otime
   whereas for $g = 0$ on the exact same $d = 5, E_{\mathrm{tot}} = 0$ surface, $[M_{B|A}(\tau_1), M_{B|A}(\tau_2)] = 0$ identically for all pairs $(\tau_1, \tau_2)$!
 
 ### Exact Finite Inventory (Answering Section 2's Five Questions — `PROVED` & `CHECKED`)
+
 * **Comparisons that survive:** Unitary Weyl clock-phase comparisons $X_A(t_1), X_B(t_2)$; discrete redshift shifts; sharp and unsharp rational interventional timing back-action; dual-clock entanglement; and (for $d \ge 5$ without $R$) projected ship-to-ship relational comparisons $M_{B|A}(\tau)$ on a uniform POVM clock.
 * **Comparisons that disappear:** Constant-scalar additive commutators $[T_A(t_1), T_B(t_2)] = c I$ ($c\neq 0$); monotonic unbounded proper-time ordering (replaced by cyclic $\mathbb Z_d$ wrap-around); sharp self-adjoint unitary ship-to-ship shifts without $R$ (excising the horizon state $e_B = 1$ severs the $\mathbb Z_5$ energy circle into a 4-point chain $2 \to 3 \to 4 \to 0$, making $M_{B|A}(\tau)$ strictly nilpotent with $M^4 = 0$—the exact finite counterpart of the Section 1.2 half-line deficiency-index obstruction!).
 * **Comparisons requiring additional records:** Multi-period elapsed time (requires a wrap-around winding counter), independent positive-energy preparations and local single-ship energy shifts (require an explicit energy-absorbing record/reservoir $R$), and non-Markovian causal-delay verification (requires a separate spatial-distance / signal-arrival record).
@@ -778,6 +811,7 @@ M_{B|A}(\tau) \;:=\; \Pi_{\mathrm{phys}}\,\big(|\tau\rangle\langle\tau|_A \otime
 * **Exact finite obstructions to reproducing the ideal-clock result:** (i) **Trace obstruction** $\operatorname{tr}[T, H] = 0$ kills scalar additive commutators; (ii) **Modular horizon / zero-divisor excision** ($1 - g e_B \equiv 0$ or $\gcd(1-ge_B, d) > 1$) makes $v_A$ non-invertible on finite energy levels and forces projected ship-to-ship shifts to be nilpotent; (iii) **Quadratic-residue collapse** kills horizon-free no-$R$ rate variation whenever every element of $(\mathbb Z/d\mathbb Z)^\times$ has order $\le 2$ ($d \in \{2, 3, 4, 6, 8\}$).
 
 ### Executable Exact-Arithmetic Python Verification (Pure Stdlib, Zero Floats)
+
 ```python
 """
 TS-R002 Exact Finite Verification Suite over Q(i) and Q(zeta_5) (Zero Floats).
@@ -945,6 +979,7 @@ print("ALL EXACT Q(i) & Q(zeta_5) CHECKS PASSED.")
 ## 3. Eliminating the False Gravitational Witness
 
 ### 3.1 Strongest Fixed-Background Quantum Rival ($\mathcal M_{\mathrm{rival}}$)
+
 On the **exact same** finite Hilbert space $\mathcal H_A \otimes \mathcal H_B = \mathbb Q(i)^{16}$ (and optional record clock $\mathcal H_R = \mathbb Q(i)^4$), with the **exact same** preparations, local interventions ($\mathcal U_A, \mathcal E_A, M_0, M_1, V_A$), event correspondences, and acceptance terms, define the fixed-background quantum controlled-phase circuit (physically realizable by a non-gravitational cross-Kerr or dipole–dipole controlled-phase gate on flat Minkowski spacetime):
 \[
 U_{\mathrm{rival}} \;:=\; \big(V_{\mathrm{step}} \otimes V_{\mathrm{step}}\big)\,C\Phi_{AB}(+g),
@@ -952,6 +987,7 @@ U_{\mathrm{rival}} \;:=\; \big(V_{\mathrm{step}} \otimes V_{\mathrm{step}}\big)\
 \]
 
 ### 3.2 Exact Simulation No-Go Theorem and Its Scope (`PROVED` & `CHECKED`)
+
 **Theorem (Single-Instance Circuit Simulation):** On any single fixed two-ship experiment (fixed species $A, B$, fixed separation $d_{AB}$, fixed coupling $g$),
 \[
 U_{\mathrm{rival}} \;=\; U_{\mathrm{step}} \qquad \text{entry-by-entry in } U(16, \mathbb Q(i)).
@@ -962,7 +998,9 @@ More generally, for **any** finite-dimensional bipartite unitary interaction $U 
 * **Exact Scope of the Simulation Theorem (`PROVED`):** The rival wins on any **unindexed single-instance** finite comparison domain. It can be defeated **without changing the rules or banning admissible operations** *only* when the comparison record is promoted to a **structured family of records indexed by physical control variables that both models must face under the same acceptance terms**.
 
 ### 3.3 What the Comparison Records Must Contain to Distinguish the Mechanisms
+
 To separate gravitational mediation from a fixed-background non-gravitational circuit (and even from an instantaneous Newtonian universal interaction), the comparison records must span three indexed dimensions:
+
 1. **Species- and charge-indexed family (Equivalence Principle Universality — `PROVED` for discriminating EM/Kerr rivals):** Vary the internal clock/energy mechanism across distinct physical species $\alpha$ (e.g., charge-flipped $q \mapsto -q$, electrically/magnetically neutral nuclear vs. optical transitions, different binding energies) at equal $\Delta E$. A fixed-background gauge/Kerr gate flips sign under $q \to -q$ or vanishes on neutral orthogonal species; gravitational mediation requires a **strictly species-independent, sign-fixed fractional shift** $\Delta v_B / \Delta E_A = -G/(c^4 d_{AB})$. *(Caveat — `PROVED`: an abstract fixed-background oracle programmed by fiat to implement $U = \exp(+i\frac{Gt}{\hbar c^4 d}\hat H_A^{\mathrm{tot}} \otimes \hat H_B^{\mathrm{tot}})$ for every species IS linearized instantaneous gravity in circuit notation; defeating even that universal instantaneous rival requires Records 2 and 3.)*
 2. **Spacetime- and retardation-indexed family (Causal Metricity — `PROVED` for discriminating instantaneous Hamiltonians):** Vary separation $d_{AB}$ and delay $\Delta t = t_2 - t_1$ across the light cone $\Delta t < d_{AB}/c$ vs. $\Delta t > d_{AB}/c$, alongside a third neutral test clock $C$. Any instantaneous fixed-background Hamiltonian (including our own quasistatic $\mathcal C_{\mathrm{rel}}$!) yields non-zero $\mathcal R_{AB}$ at spacelike delay $0 < \Delta t < d_{AB}/c$; relativistic gravitational mediation requires $\mathcal R_{AB}(\Delta t) = 0$ for $\Delta t < d_{AB}/c$, retarded onset at $d_{AB}/c$, $1/d_{AB}$ scaling, and simultaneous spin-2 metric consistency across all third-party clocks $C$.
 3. **Three-body nonlinear record (Self-Gravitation — `PROVED` for discriminating all bilinear circuits):** Every pairwise controlled-phase circuit has purely bilinear phase $\sum_{i<j} g_{ij} E_i E_j$. Gravitational binding energy itself gravitates, producing an irreducible **three-body** phase/redshift term at $O(G^2)$ ($\propto G^2 E_A E_B E_C / (c^6 d^2)$) that no bilinear controlled-phase rival can reproduce across three-ship comparisons.
@@ -972,12 +1010,16 @@ To separate gravitational mediation from a fixed-background non-gravitational ci
 ## 4. Eliminating the False Presentation Maps
 
 ### 4.1 Refutation of Parameter Limits as Presentation Maps (`REFUTED`)
+
 Treating $F_G : \hbar \to 0$ and $F_Q : G \to 0$ as "presentation maps" of the same comparison was **invalid (`REFUTED`)**:
+
 * Sending $G \to 0$ or $\hbar \to 0$ performs a **parameter limit across a family of different dynamical models**, changing the governing physics.
 * A genuine presentation/report map must **forget distinctions on one fixed comparison domain at fixed non-zero parameters** (here, fixed $d = 4$, fixed $g = 1$, fixed unitary phase unit $i$, with fixed dynamics $U_{\mathrm{step}}$).
 
 ### 4.2 Genuine Finite Report Maps $p_G, p_Q$ at Fixed $(d = 4, g = 1)$ (`PROVED` & `CHECKED`)
+
 Fix the single comparison domain $\mathcal D(\mathbb Q(i)^{16})$ evolving under the **fixed** dynamics $\rho(k) = U_{\mathrm{step}}^k \rho_0 (U_{\mathrm{step}}^\dagger)^k$ ($k \in \mathbb Z_4$, $g = 1$ fixed throughout). Define two actual finite report maps:
+
 * **Geometric / Classical-Timing Report $p_G(h)$:** Retains all joint energy probabilities $P_k(e_A, e_B)$ **and** all joint clock-tick coincidence probabilities $P_k(\tau_A, \tau_B)$ at every step $k \in \{0, 1, 2, 3\}$.
 * **Single-Ship Quantum Report $p_Q(h)$:** Retains the **complete** reduced density matrices $\rho_A(k) = \operatorname{Tr}_B\rho(k)$ and $\rho_B(k) = \operatorname{Tr}_A\rho(k)$ of both ships individually at every step $k \in \{0, 1, 2, 3\}$ (preserving all local quantum coherences and single-ship interferometry).
 
@@ -993,6 +1035,7 @@ Define two admissible, **exact stationary** histories $s$ and $t$ (both satisfy 
 \]
 
 **Exact Verification (`PROVED` & `CHECKED` in Python above):**
+
 1. **$p_G(s) = p_G(t)$** at all four steps $k \in \{0, 1, 2, 3\}$ (exact match in **both** the joint energy basis and the mutually unbiased joint clock-tick basis!).
 2. **$p_Q(s) = p_Q(t)$** at all four steps $k \in \{0, 1, 2, 3\}$ (exact match of complete local tomography on both Ship $A$ and Ship $B$!).
 3. **Distinguishing interventional comparison $d_J(h) := \mathcal R_{AB}(V_A, M_B; h) = M_B(V_A(h)) - M_B(h)$:** Apply the **local** unitary intervention $V_A = F\,\mathrm{diag}(1, 1, 1, i) \in U(4, \mathbb Q(i))$ to Ship $A$ alone at $k = 0$, evolve one step under fixed $U_{\mathrm{step}}$ ($g = 1$), and read **Ship $B$'s local clock-tick distribution** $P(\tau_B)$ and clock phase $\langle X_B(1)\rangle$:
@@ -1002,6 +1045,7 @@ Define two admissible, **exact stationary** histories $s$ and $t$ (both satisfy 
    * Decoupled control ($g = 0$): $\mathcal R_{AB}(V_A, X_B; s)\big|_{g=0} = \mathbf{0}$ identically (quantum no-signaling).
 
 ### 4.3 Why the Bell Control (and Even Our Stronger $(s, t)$) Does Not Prove a Uniquely Gravitational Obstruction
+
 * **The Bell-state vs. dephased-mixture control (`PROVED`):** Establishes pure **static information loss** (local marginals plus one computational basis discard off-diagonal $X\otimes X$ coherence). It uses zero dynamics, zero interventions, and zero gravitational structure.
 * **How $(s, t)$ advances beyond the Bell control (`PROVED` & `CHECKED`):** $p_G$ preserves **two mutually unbiased joint bases** across all dynamical steps, $p_Q$ preserves full local quantum states across all steps, and $d_J$ is not a static correlator but a **causal cross-ship interventional response** $\mathcal R_{AB}(V_A, P_{\tau_B})$ in which a local intervention on Ship $A$ alters a **classical single-ship clock-tick probability** on Ship $B$ one step later solely via the non-zero dynamical coupling $g = 1$.
 * **Exact boundary of what $(s, t)$ still does NOT prove (`PROVED` via Section 3):** Because $U_{\mathrm{rival}} = U_{\mathrm{step}}$ reproduces $(s, t, p_G, p_Q, \mathcal R_{AB})$ identically, $(s, t)$ proves **coupled-dynamics interventional information loss** at fixed parameters, **NOT a uniquely gravitational obstruction**. Establishing a *gravitational* obstruction requires lifting $(p_G, p_Q, \mathcal R_{AB})$ to the species-universal, retarded, nonlinear families of Section 3.3.
@@ -1011,7 +1055,7 @@ Define two admissible, **exact stationary** histories $s$ and $t$ (both satisfy 
 ## 5. What Is Owed (Obligations A–E)
 
 | Obligation | Current Status | Classification | Exact Accounting |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **A. Common representation of joint records** | **Discharged** for finite cyclic clocks (`PROVED` & `CHECKED` in $\mathcal C_{\mathrm{fin}}$ over $\mathbb Q(i)$ and $\mathbb Q(\zeta_5)$) | Discharged (finite domain); Lift needed for multi-geometry simplicial families | $\mathcal C_{\mathrm{fin}}$ represents joint energy, tick, local quantum, and interventional records in one exact algebra. |
 | **B. Faithful interventional dynamics** | **Partially discharged** (`CHECKED` with finite clock $R$; `UNRESOLVED` for closed local energy-conserving probes without $R$) | Requires **mathematical lift** | With $R$, dressed CP instruments strictly preserve constraints. Without $R$ (or under strict local Birkhoff/Gauss conservation + relativistic retardation), localized causal back-reacting CP instruments remain unresolved. |
 | **C. Discriminating physical comparison** | **Unresolved experimentally**; **structurally specified** (`PROVED` no-go for single instance; criteria given in §3.3) | Requires **new physical observation** (and multi-family lift) | No single fixed-instance circuit separates gravity from $U_{\mathrm{rival}}$. Discrimination requires empirical multi-species/charge-universal, retarded, or 3-body quantum-coherent gravitational data. |
@@ -1026,11 +1070,13 @@ Define two admissible, **exact stationary** histories $s$ and $t$ (both satisfy 
 Using strictly the **audited DAG statuses and errata** of `input_file_0.md` (not its historical body claims):
 
 ### Where DFM Genuinely Assists (`PROVED` & `CHECKED`)
+
 1. **Exact Finite Relational Clock Dressing (`DFM-P3.5-INTERTWINER`, audited `PROVED_PROSE`):** The Page–Wootters intertwiner $D = \sum_{t=0}^{N-1} |t\rangle\langle t| \otimes U_S^t$ with $D^\dagger W D = S_C \otimes I_S$ (noting Erratum `DFM-CLOCK-IDENTITY`, TFQ-1116) directly gives our exact 64D $\mathbb Q(i)$ static-history embedding of Model 2A, eliminating continuum ideal clocks $[T, H] = i\hbar I$ without continuum limits.
 2. **Exact Anatomy of Eliminating $R$ vs. Changing the Anchor (`DFM-GENERAL-GRAPH-DRESSING` `PROVED_LEAN`, `DFM-TREE-CHANGE` `PROVED_LEAN`, Erratum `DFM-ROOT-CONJUGATION` TFQ-0399):** Spanning-tree dressing rooted at $v_0$ removes local vertex gauge redundancy cleanly while leaving a residual global root conjugation $g(v_0)\,U^{\mathrm{dress}}\,g(v_0)^{-1}$ (explicitly verified in Python with $2\times 2$ matrices, confirming TFQ-0399 against the body's inverted sign). On a 3-vertex comparison triangle $(R, A, B)$, shifting anchor from $R$ to $A$ (tree $T_R = \{e_{RA}, e_{RB}\} \to T_A = \{e_{RA}, e_{AB}\}$) transforms the dressed cycle holonomy by a field-dependent **residual ambiguity of the second kind**: $c_{T_A} = U_{RA}\,c_{T_R}^{-1}\,U_{RA}^{-1}$ (`CHECKED`). This directly explains why removing $R$ from notation differs from eliminating the global boundary/energy sector, and suggests how ship-to-ship frame changes act as finite DFM tree changes.
 3. **Discrete Frame Dressing Carrier for Multi-Clock Metricity (`DFM-P3.9-BOOST` `PROVED_LEAN`, `DFM-P3.9-TRANSPORT` `PROVED_PROSE`):** Dressing discrete spin connections by local tetrads $\Gamma_{\sigma\sigma'} = e_\sigma^{-1}\Omega_{\sigma\sigma'} e_{\sigma'}$ separates artificial frame rotations from substantial hinge holonomy while preserving metric compatibility $\Gamma^T g_\sigma \Gamma = g_{\sigma'}$—supplying a finite rational carrier for the multi-clock geometric consistency needed in Section 3.3.
 
 ### Where DFM Does *Not* Assist (Audited Boundaries)
+
 * DFM is a **kinematical/cohomological symmetry-reduction tool**, not a dynamical generator of gravity or quantum mechanics (`PROVED`).
 * It **does not defeat the controlled-phase rival** ($U_{\mathrm{rival}}$ can be Page–Wootters dressed by the exact same $D$!), does not supply universal energy coupling or causal retardation, and every physical continuum/gravity bridge in `input_file_0.md` remains audited **`OPEN`** (`DFM-RELATIONAL-TIME-FENCE` TFQ-1117, `DFM-REGGE-GRAVITY-FENCE` TFQ-1137, `DFM-CONTINUUM-INTERFACE` TFQ-0401).
 
@@ -1039,6 +1085,7 @@ Using strictly the **audited DAG statuses and errata** of `input_file_0.md` (not
 ## 7. Required Final Result
 
 ### 1. Strongest Exact Result Surviving Elimination of the Ideal Reference Clock (`PROVED` & `CHECKED`)
+
 * **With finite cyclic reference clock $R$ ($d = 4, g = 1$, exact over $\mathbb Q(i)^{64}$):** Under Ravera's Page–Wootters clock dressing $D^\dagger W D = S_R \otimes I_{16}$, the dressed relational clock-phase observables satisfy the exact multiplicative Weyl mixed commutator
   \[
   \widetilde{X_A(t_1)}\,\widetilde{X_B(t_2)} \;=\; i^{g(t_2 - t_1)}\,\widetilde{X_B(t_2)}\,\widetilde{X_A(t_1)} \qquad \forall\,t_1, t_2 \in \mathbb Z_4.
@@ -1050,26 +1097,31 @@ Using strictly the **audited DAG statuses and errata** of `input_file_0.md` (not
   vanishing identically at $g = 0$, and impossible for every modulus $d \in \{2, 3, 4, 6, 8\}$ where $(\mathbb Z/d\mathbb Z)^\times$ has only one square.
 
 ### 2. One Finite Executable Model (`CHECKED`)
+
 The $d = 4, g = 1$ cyclic gravitating-clock algebra over $\mathbb Q(i)^{16}$ (with 64D Ravera Page–Wootters dressing $D^\dagger W D = S_R \otimes I_{16}$) and its $d = 5$ no-$R$ counterpart over $\mathbb Q(\zeta_5)$—executed and verified with zero floats in the Python script in Section 2.
 
 ### 3. One Competing Model (`PROVED` & `CHECKED`)
+
 The fixed-background controlled-phase quantum circuit $U_{\mathrm{rival}} = (V_{\mathrm{step}} \otimes V_{\mathrm{step}})\,C\Phi_{AB}(+g)$ on $\mathbb Q(i)^{16}$, identical entry-by-entry to $U_{\mathrm{step}}$ on any single fixed two-ship experiment.
 
 ### 4. One Exact Distinguishing Comparison and Its Scope (`PROVED` & `UNRESOLVED` empirically)
+
 * **On a single fixed instance:** **None exists** (`PROVED` / `REFUTED` by $U_{\mathrm{rival}} = U_{\mathrm{step}}$).
 * **On an indexed comparison family:** The **Tri-Axis Interventional Response Record** $\mathcal R_{AB}\big(\mathcal I_A^{(\alpha)}, M_B^{(\beta)};\, d_{AB}, \Delta t\big)$ evaluated across: (i) species/charge swap $\alpha \mapsto \bar\alpha$ (testing $\mathcal R/\Delta E_A = -G/(c^4 d_{AB})$ independent of species/charge), (ii) causal-cone scan $\Delta t \lessgtr d_{AB}/c$ (testing retarded onset at $d_{AB}/c$ and $1/d_{AB}$ scaling with third-clock metricity), and (iii) three-ship energy modulation (testing $O(G^2)$ nonlinear self-gravitation absent from every bilinear controlled-phase circuit).
 
 ### 5. Proof / Counterexample Concerning Presentation Maps (`PROVED` & `CHECKED`)
+
 * **Refutation (`REFUTED`):** Parameter limits $G \to 0, \hbar \to 0$ change the model family and are not forgetful presentation maps of a fixed comparison.
 * **Constructive fixed-parameter proof (`PROVED` & `CHECKED`):** At fixed $d = 4, g = 1$, the stationary histories $\rho_s, \rho_t$ of Section 4.2 satisfy $p_G(s) = p_G(t)$ (all joint energy and joint tick-coincidence probabilities at all $k\in\mathbb Z_4$) and $p_Q(s) = p_Q(t)$ (full single-ship reduced states at all $k\in\mathbb Z_4$), while $d_J = \mathcal R_{AB}(V_A, P_{\tau_B})$ shifts Ship $B$'s classical tick distribution from $(\frac{1}{4},\frac{1}{4},\frac{1}{4},\frac{1}{4})$ to $(\frac{1}{8},\frac{1}{8},\frac{3}{8},\frac{3}{8})$ on $s$ ($\Delta\langle X_B(1)\rangle = -\frac{1}{4}-\frac{1}{4}i$) versus $0$ on $t$. By Section 3, this certifies **coupled interventional information loss**, not yet a uniquely gravitational obstruction.
 
 ### 6. Smallest Genuinely Unresolved Obstruction (`UNRESOLVED`)
+
 **Finite Causal-Retarded, Locally Energy-Conserving Interventional Back-Reaction Without an External Sink $R$:** In our exact finite models, either (a) an external reference reservoir $R$ absorbs energy shifts $\Delta H_A$ instantaneously (violating relativistic retardation and strict closed-system localization), or (b) removing $R$ enforces a global constraint that locks $H_B$ to $H_A$ instantaneously and severs the clock cycle at the horizon (nilpotency $M^4 = 0$). Constructing a **finite**, exact algebra of localized interventions on a multi-node causal graph where an energy-conserving local intervention at $A$ (including its probe/radiation channel) induces a **retarded** causal response at $B$ for $\Delta t \ge d_{AB}/c$, vanishes strictly for $\Delta t < d_{AB}/c$, preserves positive energy, and couples universally to total local energy remains **`UNRESOLVED`**.
 
 ### 7. Three Candidate Lifts, With Their Terms and Costs
 
 | Candidate Lift | Mathematical Terms | What It Discharges | Exact Cost / Risk |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Lift 1: Retarded Causal-Graph Interventional Mediator ($\mathbb Q(i)$ Lattice Edge Register)** | Add finite mediator registers on edges $(A, B)$ of a finite causal lattice (discrete speed-$c$ SWAP/shift propagation + local energy-conserving probe-clock-mediator coupling at vertices). | Restores strict light-cone retardation ($\mathcal R_{AB} = 0$ for $\Delta t < d_{AB}/c$), local energy conservation (no hidden $R$ sink needed for radiation), and $1/d$ graph-Green scaling. | Hilbert-space dimension scales exponentially with path length $d_{AB}$; coupling universality and spin-2 polarization must still be imposed (`ASSUMED`), not derived. |
 | **Lift 2: Multi-Species / Three-Body Indexed Response Family ($\mathsf{Fam}_{\mathrm{EP}}$)** | Replace single-instance $(A, B)$ by a finite indexed family of 3-ship, 2-species models over $\mathbb Q(\zeta_d)$ including an $O(g^2)$ trilinear binding-energy phase term $\propto g^2 E_A E_B E_C$. | Breaks the Section 3 simulation no-go theorem against every non-universal and every bilinear controlled-phase circuit rival in exact finite arithmetic. | Remains a **comparative specification / acceptance test** rather than a first-principles derivation of the $O(G^2)$ coefficient from local diffeomorphism symmetry. |
 | **Lift 3: Coupled Finite Cartan–Regge Tetrad + Clock Dressing (closing `TFQ-1137` partially)** | Combine `input_file_0.md` §3.9 rational boost/tetrad edge transport $\Gamma_{\sigma\sigma'} = e_\sigma^{-1}\Omega_{\sigma\sigma'} e_{\sigma'}$ with §3.5 finite cyclic clocks placed on 4-simplices, letting clock energy bias hinge deficit angles. | Unifies Ravera's frame dressing with finite relational clock interventions and tests multi-clock metricity on a discrete 4D simplicial complex. | High algebraic complexity: enforcing the non-Abelian simplicial Bianchi identity *simultaneously* with quantum superposition of deficit angles and selective CP interventions is currently `UNRESOLVED`. |
@@ -1077,6 +1129,7 @@ The fixed-background controlled-phase quantum circuit $U_{\mathrm{rival}} = (V_{
 ### 8. New Operads (2) and New Antibodies (2)
 
 #### Operads
+
 1. **The Dressed Interventional Response Operad ($\mathsf{Resp}_{\mathrm{dress}}$):**
    * *Operations:* Constraint-preserving instruments $\mathcal I$ indexed by finite clock/locus labels, composed by sequential/causal substitution; evaluation maps return interventional response tensors $\mathcal R_{AB}(\mathcal I_A, M_B; s) = M_B(\mathcal I_A(s)) - M_B(s)$.
    * *Symmetry action:* Changing the anchoring clock ($R \leftrightarrow A \leftrightarrow B$) acts by DFM residual spanning-tree change automorphisms (conjugation + inversion on dressed comparison cycles).
@@ -1085,6 +1138,7 @@ The fixed-background controlled-phase quantum circuit $U_{\mathrm{rival}} = (V_{
    * *Structural equations:* Enforces species/charge equivariance (equivalence principle), light-cone vanishing ($\mathcal R = 0$ for $\Delta t < d/c$), and $n$-body non-factorizability (rejecting purely bilinear factorizations at $O(G^2)$).
 
 #### Antibodies
+
 1. **Controlled-Phase Circuit Antibody ($\mathcal A_{\mathrm{CP}}$):**
    * *Target false claim:* "A non-zero mixed commutator, Weyl phase, clock back-action, or single-instance entanglement witness proves gravitational mediation."
    * *Refutation test:* Attempt to match all single-instance preparations, interventions, and measurements with a fixed-background controlled unitary $U_{\mathrm{rival}} \in U(\mathcal H_A \otimes \mathcal H_B)$. If matched bit-for-bit (as proved in Section 3.2), **reject** the gravitational witness claim and demand an indexed family in $\mathsf{Fam}_{\mathrm{EP}}$.
@@ -1133,7 +1187,7 @@ The general result for its **first-harmonic projected clock operator** is:
 **CHECKED:** I independently tested all moduli \(2\le d\le60\), across all 1,770 nonzero time differences, using exact modular exponents.
 
 | Modulus | Mixed commutator possible? |
-|---:|:---:|
+| ---: | :---: |
 | 2 | No |
 | 3 | No |
 | 4 | No |
@@ -1167,6 +1221,7 @@ The second finite difference of the associated energy labels is
 \[
 a(b+2)-2a(b+1)+a(b)
 =
+
 \frac{-2}{(1-b)(-b)(-1-b)}
 \pmod d.
 \]
@@ -1188,6 +1243,7 @@ I independently constructed the full conditional clock POVM at \(d=3\). On its t
 \[
 E_{\tau,\beta}
 =
+
 \frac13
 \begin{pmatrix}
 1&\zeta_3^{2(\tau+\beta)}\\
@@ -1200,6 +1256,7 @@ Two of these effects have the nonzero commutator
 \[
 [E_{0,0},E_{1,0}]
 =
+
 \frac{i\sqrt3}{9}
 \begin{pmatrix}
 1&0\\
@@ -1217,9 +1274,9 @@ E_{\tau,\beta}=E_{0,\beta+\tau}.
 
 Therefore:
 
-- Noncommuting operators do not necessarily establish incompatible instruments.
-- The vanishing commutator of one harmonic does not establish that the complete measurement algebra is commutative.
-- A number-theoretic obstruction may belong to the chosen presentation rather than to the underlying operational comparison.
+* Noncommuting operators do not necessarily establish incompatible instruments.
+* The vanishing commutator of one harmonic does not establish that the complete measurement algebra is commutative.
+* A number-theoretic obstruction may belong to the chosen presentation rather than to the underlying operational comparison.
 
 This is remarkably close to the original question we were pursuing.
 
@@ -1229,15 +1286,15 @@ I independently verified its two stationary histories, \(s\) and \(t\), under th
 
 They agree on:
 
-- All joint energy probabilities.
-- All joint tick-coincidence probabilities.
-- Both complete local reduced quantum states.
-- All four unperturbed evolution steps.
+* All joint energy probabilities.
+* All joint tick-coincidence probabilities.
+* Both complete local reduced quantum states.
+* All four unperturbed evolution steps.
 
 But after a permitted intervention on ship A:
 
 | Ship B's tick | History \(s\) | History \(t\) |
-|---|---:|---:|
+| --- | ---: | ---: |
 | 0 | \(1/8\) | \(1/4\) |
 | 1 | \(1/8\) | \(1/4\) |
 | 2 | \(3/8\) | \(1/4\) |
@@ -1290,6 +1347,7 @@ For a finite indexed family of experiments, a controlled circuit can implement
 \[
 U_{\mathrm{family}}
 =
+
 \sum_j |j\rangle\langle j|\otimes U_j.
 \]
 
@@ -1539,14 +1597,17 @@ Every claim below is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `UNRES
 ## 1. Generalizing (and Auditing) the Finite Arithmetic Result
 
 ### 1.1 Verification of the First-Harmonic Theorem
+
 On the no-$R$ constraint $(1 - a)(1 - b) \equiv 1 \pmod d$ ($g = 1, E_{\mathrm{tot}} = 0$), with $a(b) \equiv 1 - (1 - b)^{-1} \pmod d$ for $1 - b \in (\mathbb Z/d\mathbb Z)^\times$, the first-harmonic projected clock operator $M^{(1)}(\tau) := \Pi_{\mathrm{phys}}(|\tau\rangle\langle\tau|_A \otimes X_B)\Pi_{\mathrm{phys}}$ satisfies:
 \[
 \boxed{\; \big[M^{(1)}(\tau_1), M^{(1)}(\tau_2)\big] \neq 0 \;\Longleftrightarrow\; \gcd(d, 6) = 1 \;\land\; \tau_1 \not\equiv \tau_2 \pmod d. \;}
 \]
+
 * **Status:** **`PROVED` & `CHECKED`** (independently verified across all $2 \le d \le 60$ and all $1{,}770$ nonzero $\Delta\tau = \tau_1 - \tau_2$). My previous TS-R002 remark asserting noncommutativity for all $d \ge 5$ is **`REFUTED`** (it fails at $d = 6, 8, 9, 10, 12, \dots$).
 * **Proof check:** Setting $u = 1 - b$, a nonzero two-step entry requires three consecutive units $u, u-1, u-2 \in (\mathbb Z/d\mathbb Z)^\times$, which exist iff $2 \nmid d$ and $3 \nmid d$, i.e. $\gcd(d, 6) = 1$. When $\gcd(d, 6) = 1$, the second finite difference is $a(b+2) - 2a(b+1) + a(b) \equiv \frac{-2}{u(u-1)(u-2)} \pmod d$, which at $b = 2$ ($u = -1$) equals $3^{-1} \bmod d$ — a **unit** modulo $d$, so multiplying by any nonzero $\Delta\tau \pmod d$ stays nonzero.
 
 ### 1.2 Exact Dependence Anatomy (What Depends on What — `PROVED` & `CHECKED`)
+
 Checking higher harmonics $M^{(k)}(\tau) := \Pi_{\mathrm{phys}}(|\tau\rangle\langle\tau|_A \otimes X_B^k)\Pi_{\mathrm{phys}}$, mixed harmonics $[M^{(k_1)}(\tau_1), M^{(k_2)}(\tau_2)]$, and the full conditional clock POVM separates each ingredient cleanly:
 
 1. **Dependence on the chosen harmonic ($k = 1$):** The condition $\gcd(d, 6) = 1$ is **strictly a first-harmonic artifact (`PROVED` & `CHECKED`)**.
@@ -1562,11 +1623,12 @@ Checking higher harmonics $M^{(k)}(\tau) := \Pi_{\mathrm{phys}}(|\tau\rangle\lan
 ## 2. Attacking the Measurement Presentation: The Presentation-Invariant Theorem
 
 ### 2.1 Full Conditional Clock POVM Incompatibility (`PROVED` & `CHECKED`)
+
 On $\mathcal H_{\mathrm{phys}}(E_{\mathrm{tot}} = 0)$ of dimension $\phi(d)$ (indexed by units $u = 1 - b \in (\mathbb Z/d\mathbb Z)^\times$), normalizing by $N_A(\tau) = \frac{1}{d}I_{\phi(d)}$ gives the exact conditional clock POVM $\mathsf E_\tau = \{E_{\tau, \beta}\}_{\beta \in \mathbb Z_d}$:
 \[
-E_{\tau, \beta} \;:=\; d\,\Pi_{\mathrm{phys}}\big(|\tau\rangle\langle\tau|_A \otimes |\beta\rangle\langle\beta|_B\big)\Pi_{\mathrm{phys}} \;=\; \frac{1}{d}\,|v(\tau,\beta)\rangle\langle v(\tau,\beta)|,
+E_{\tau, \beta} \;:=\; d\,\Pi_{\mathrm{phys}}\big(|\tau\rangle\langle\tau|*A \otimes |\beta\rangle\langle\beta|*B\big)\Pi*{\mathrm{phys}} \;=\; \frac{1}{d}\,|v(\tau,\beta)\rangle\langle v(\tau,\beta)|,
 \qquad
-\big(E_{\tau,\beta}\big)_{jk} = \frac{1}{d}\,\zeta_d^{(a_k - a_j)\tau + (b_k - b_j)\beta}.
+\big(E*{\tau,\beta}\big)_{jk} = \frac{1}{d}\,\zeta_d^{(a_k - a_j)\tau + (b_k - b_j)\beta}.
 \]
 At $d = 3$ ($\{(0,0),(2,2)\}$), this reproduces $E_{\tau,\beta} = \frac{1}{3}\begin{pmatrix} 1 & \zeta_3^{2(\tau+\beta)} \\ \zeta_3^{-2(\tau+\beta)} & 1 \end{pmatrix}$ and $[E_{0,0}, E_{1,0}] = \frac{i\sqrt 3}{9}\sigma_z$, while $E_{\tau,\beta} = E_{0,\beta+\tau}$ (`CHECKED`).
 
@@ -1575,6 +1637,7 @@ At $d = 3$ ($\{(0,0),(2,2)\}$), this reproduces $E_{\tau,\beta} = \frac{1}{3}\be
 \boxed{\; \mathsf E_{\tau_1} \text{ and } \mathsf E_{\tau_2} \text{ are incompatible (not jointly measurable)} \;\Longleftrightarrow\; d \nmid 24\,(\tau_2 - \tau_1). \;}
 \]
 *Proof:*
+
 1. Every effect $E_{\tau, \beta}$ is **rank-1** with identical trace $\phi(d)/d$. If a joint POVM $\{G_{\beta_1,\beta_2} \ge 0\}$ satisfies $\sum_{\beta_2} G_{\beta_1,\beta_2} = E_{\tau_1,\beta_1}$ and $\sum_{\beta_1} G_{\beta_1,\beta_2} = E_{\tau_2,\beta_2}$, then $0 \le G_{\beta_1,\beta_2} \le E_{\tau_1,\beta_1}, E_{\tau_2,\beta_2}$ forces $G_{\beta_1,\beta_2} = 0$ unless $E_{\tau_1,\beta_1}$ and $E_{\tau_2,\beta_2}$ share the same 1D range (hence are equal). Thus $\mathsf E_{\tau_1}, \mathsf E_{\tau_2}$ are jointly measurable **iff** $\mathsf E_{\tau_2}$ is an outcome relabeling of $\mathsf E_{\tau_1}$.
 2. Collinearity $|v(\tau_1, \beta_1)\rangle \propto |v(\tau_2, \beta_2)\rangle$ with $\Delta\tau = \tau_2 - \tau_1$ and $\Delta\beta = \beta_2 - \beta_1$ holds iff $(1 - u^{-1})\Delta\tau + (1 - u)\Delta\beta \equiv 0 \pmod d$, i.e. $(u - 1)(\Delta\tau - u\,\Delta\beta) \equiv 0 \pmod d$ for all $u \in (\mathbb Z/d\mathbb Z)^\times$.
 3. By the Chinese Remainder Theorem on prime powers $p^k \parallel d$: for odd $p \ge 3$, setting $u = -1$ gives $\Delta\beta \equiv -\Delta\tau \pmod{p^k}$, reducing the condition to $(u^2 - 1)\Delta\tau \equiv 0 \pmod{p^k}$ for all units $u$; for $p = 2, k \ge 4$, $u = -1$ forces $\Delta\beta \equiv -\Delta\tau + m 2^{k-1}$ and then $u = 3$ forces $8\Delta\tau \equiv 0 \pmod{2^k}$ (while for $k \le 3$, $2^k \mid 24$ holds automatically). Since $\gcd(\{d\} \cup \{u^2 - 1 : u \in (\mathbb Z/d\mathbb Z)^\times\}) = \gcd(d, 24)$ for every $d \ge 2$ (as $2^2-1=3$, $3^2-1=8$), the condition holds iff $d \mid 24\,\Delta\tau$. $\square$
@@ -1584,7 +1647,7 @@ At $d = 3$ ($\{(0,0),(2,2)\}$), this reproduces $E_{\tau,\beta} = \frac{1}{3}\be
 ### 2.2 Six Distinct Operational Concepts Separated (`PROVED` & `CHECKED`)
 
 | Concept | Definition | Exact Witness in Our Models |
-|---|---|---|
+| --- | --- | --- |
 | **1. Operator noncommutativity** | $[E_i, F_j] \neq 0$ for individual effects. | Holds at $d = 3, 6, 12, 24$ even though $\mathsf E_{\tau_1}, \mathsf E_{\tau_2}$ are pure relabelings. Not sufficient for incompatibility. |
 | **2. Compressed-observable noncommutativity** | $[M^{(k)}(\tau_1), M^{(k)}(\tau_2)] \neq 0$ for one harmonic. | Vanishes for $k = 1$ at $d = 9, 10, 14, 15, 16, 18, 20$ even though $\mathsf E_0, \mathsf E_1$ are genuinely incompatible. Neither necessary nor sufficient. |
 | **3. Failure of joint measurability** | No joint POVM $\{G_{\beta_1,\beta_2} \ge 0\}$ reproduces both marginals $\mathsf E_{\tau_1}, \mathsf E_{\tau_2}$. | Holds iff $d \nmid 24(\tau_2 - \tau_1)$. **Strictly presentation-invariant** under relabelings, harmonic choices, and unitary basis changes. |
@@ -1593,7 +1656,9 @@ At $d = 3$ ($\{(0,0),(2,2)\}$), this reproduces $E_{\tau,\beta} = \frac{1}{3}\be
 | **6. Loss of accessible distinction** | $p(s) = p(t)$ while $d_J(s) \neq d_J(t)$ for states/histories $s, t$. | Property of a state pair + report map (Section 4), independent of whether two measurements on one state are jointly measurable. |
 
 ### 2.3 What Is Genuinely Invariant Under Change of Clock Presentation (`PROVED`)
+
 **Operational comparison (not merely algebra):** Fix $(\tau_1, \tau_2)$ and challenge any single-shot measurement device to take an unknown state $\rho \in \mathcal D(\mathcal H_{\mathrm{phys}})$ and output a joint pair $(\beta_1, \beta_2)$ whose marginal distributions reproduce $\operatorname{Tr}(\rho E_{\tau_1,\beta_1})$ and $\operatorname{Tr}(\rho E_{\tau_2,\beta_2})$ for every $\rho$.
+
 * If $d \mid 24(\tau_2 - \tau_1)$ (e.g. $d = 3$, or $d = 16, \Delta\tau = 2$), a single-shot device succeeds with **100% fidelity** via classical post-processing (relabeling $\beta_2 = \beta_1 - \Delta\tau \bmod d$).
 * If $d \nmid 24(\tau_2 - \tau_1)$ (e.g. $d = 5, 9, 10, 15, 16$ with $\Delta\tau = 1$), **no** single-shot joint instrument can reproduce both marginals; any approximate joint simulation incurs a strictly positive minimum visibility penalty ($\eta_{\max} < 1$). This joint-measurability boundary (and its associated visibility/steering polytope) is **invariant under every relabeling, harmonic compression, or unitary change of clock presentation**.
 
@@ -1604,6 +1669,7 @@ At $d = 3$ ($\{(0,0),(2,2)\}$), this reproduces $E_{\tau,\beta} = \frac{1}{3}\be
 My TS-R002 half-line deficiency-index claim $(0, 1)$ is **`REFUTED`** on the actual both-nonnegative-energy physical domain.
 
 ### 3.1 Exact Finite-Interval Reduction (`PROVED` & `CHECKED`)
+
 On the fixed subcritical slice $H_A + H_B - \kappa H_A H_B = E_{\mathrm{tot}}$ with $0 < E_{\mathrm{tot}} < 1/\kappa$, requiring **both** $H_A \ge 0$ and $H_B = \frac{E_{\mathrm{tot}} - H_A}{1 - \kappa H_A} \ge 0$ restricts $u := H_A$ to the **compact interval** $0 \le u \le E_{\mathrm{tot}}$. With $f_E(u) = \frac{(1 - \kappa u)^2}{1 - \kappa E_{\mathrm{tot}}}$, the straightening coordinate
 \[
 s(u) \;=\; \int_0^u \frac{du'}{f_E(u')} \;=\; \frac{u(1 - \kappa E_{\mathrm{tot}})}{1 - \kappa u}
@@ -1617,6 +1683,7 @@ maps $[0, E_{\mathrm{tot}}]$ bijectively onto the **finite interval** $[0, L]$ o
   \]
 
 ### 3.2 Mathematical Extensions vs. Physically Admissible Boundary Conditions (`PROVED` & `CHECKED`)
+
 1. **Unphysical endpoint gluing:** Every mathematical extension $\mathcal D_\theta$ identifies the boundary configuration $(H_A = 0, H_B = E_{\mathrm{tot}})$ directly with the opposite configuration $(H_A = E_{\mathrm{tot}}, H_B = 0)$ up to an arbitrary phase $e^{i\theta}$ and redshift factor $(1 - \kappa E_{\mathrm{tot}})$. The generated unitary group $e^{-i\alpha D_E(0)/\hbar}$ wraps amplitude discontinuously from all-energy-on-$A$ straight to all-energy-on-$B$.
 2. **Domain incompatibility across $\tau_1 \neq \tau_2$ whenever $\kappa E_{\mathrm{tot}} \neq 0$ (`PROVED` & `CHECKED`):** At the two endpoints,
    \[
@@ -1635,18 +1702,21 @@ On the fixed $d = 4, g = 1$ comparison domain $\mathcal D(\mathbb Q(i)^{16})$, l
 where the Heisenberg pullback functional is $O_{I, M} := (I_A^* \otimes \mathrm{id}_B - \mathrm{id}_{AB})\big(U_{\mathrm{step}}^\dagger(I_A \otimes M_B)U_{\mathrm{step}}\big) \in \mathrm{Herm}(\mathbb Q(i)^{16})$.
 
 ### 4.1 Relation to Future-Faithful Compression and Contextual Congruence (`PROVED` & `CHECKED`)
+
 Fix a declared finite family of Ship-$A$ interventions $\mathcal F_A$ and Ship-$B$ readouts $\mathcal M_B$. No new quotient calculus is needed: the standard **contextual congruence** (minimal future-faithful equivalence) refining $p$ is simply
 \[
 s \equiv_{p;\, \mathcal F_A, \mathcal M_B} t \;\;:\Longleftrightarrow\;\; p(s) = p(t) \;\land\; \forall\,(I, M) \in \mathcal F_A \times \mathcal M_B,\;\; \mathcal R_{AB}(I, M; s) = \mathcal R_{AB}(I, M; t).
 \]
 Our verified stationary histories $(s, t)$ establish $\ker(p) = \ker(p_G) \cap \ker(p_Q) \not\subseteq \ker(\mathcal R_{AB})$: $p$ is **not future-faithful** for $(\mathcal F_A, \mathcal M_B)$. Because every test $\mathcal R_{AB}(I, M; \cdot)$ is linear on $\mathrm{Herm}(\mathbb C^{16})$, the **exact smallest sufficient refinement** $p'$ of $p$ for $(\mathcal F_A, \mathcal M_B)$ adjoins precisely a basis of the linear quotient
 \[
-\mathcal W_{\mathrm{ref}}(\mathcal F_A, \mathcal M_B) \;=\; \frac{\mathrm{span}_{\mathbb R}\{O_{I, M} : I \in \mathcal F_A, M \in \mathcal M_B\} + V_p}{V_p},
+\mathcal W_{\mathrm{ref}}(\mathcal F_A, \mathcal M_B) \;=\; \frac{\mathrm{span}*{\mathbb R}\{O*{I, M} : I \in \mathcal F_A, M \in \mathcal M_B\} + V_p}{V_p},
 \]
 where $V_p \subset \mathrm{Herm}(\mathbb C^{16})$ is the subspace determined by $p$.
 
 ### 4.2 Exact Minimal Refinement Dimensions on $d = 4, g = 1$ (`CHECKED`)
+
 Out of $256$ real Hermitian dimensions, $\dim V_p = 130$ ($\dim\ker(p) = 126$):
+
 1. **Single intervention $V_A = F\,\mathrm{diag}(1,1,1,i)$ + single binary readout $P_2 + P_3$** (sufficient to separate $s$ and $t$): smallest refinement adds **$1$ real coordinate** ($130 \to 131$).
 2. **Single intervention $V_A$ + all 4 Ship-$B$ clock ticks $\{P_{\tau_B}\}$**: adds **$3$ real coordinates** ($130 \to 133$).
 3. **Single intervention $V_A$ + full Ship-$B$ tomography**: adds **$12$ real coordinates** ($130 \to 142$).
@@ -1658,16 +1728,18 @@ Out of $256$ real Hermitian dimensions, $\dim V_p = 130$ ($\dim\ker(p) = 126$):
 ## 5. Defeating the Unrestricted-Rival Argument Honestly
 
 ### 5.1 Undecidability of the Unrestricted Comparison (`PROVED`)
+
 The TS-R003 objection is completely decisive: for **any** finite indexed family of experiments $\{U_j\}_{j=1}^K$, an unrestricted fixed-background rival with access to the classical index $j$ and sufficient circuit resources implements $U_{\mathrm{ctrl}} = \sum_j |j\rangle\langle j| \otimes U_j$ and matches **every** statistical record identically. Moreover, noncommuting 2-body gates generate effective 3-body terms via Baker–Campbell–Hausdorff commutators, so a nonzero 3-body residual alone excludes only *commuting/bilinear* phase-gate rivals, not all 2-body circuits.
 
 **Verdict (`PROVED`):** Under unrestricted circuit access and index visibility, distinguishing physical mechanisms from an indexed fixed-background circuit is **strictly undecidable**.
 
 ### 5.2 Exact Additional Terms Required for Observational Discrimination (`PROVED`)
+
 Discrimination becomes operationally possible **only** when both competing models are subjected identically to the following six admissibility constraints:
 
 | Constraint Axis | What It Rules Out | What Remains Testable |
-|---|---|---|
-| **1. Accessible intervention information (No-Oracle)** | Denies the rival a classical side-channel carrying the experiment index $j$ (species, charge, internal Hamiltonian). Forces interaction strictly through the physical degrees of freedom present at the node. | Defeats $U_{\mathrm{ctrl}} = \sum_j |j\rangle\langle j|\otimes U_j$ lookup tables. |
+| --- | --- | --- |
+| **1. Accessible intervention information (No-Oracle)** | Denies the rival a classical side-channel carrying the experiment index $j$ (species, charge, internal Hamiltonian). Forces interaction strictly through the physical degrees of freedom present at the node. | Defeats $U_{\mathrm{ctrl}} = \sum_j | j\rangle\langle j | \otimes U_j$ lookup tables. |
 | **2. Dynamical locality** | Restricts each tick to bounded-fan-in local couplings on the witnessed comparison graph (no unmediated direct $A$–$B$ bypass wire). | Defeats instantaneous $U_{AB}$ and non-local multi-body lookups. |
 | **3. Energy transfer and conservation** | Every local intervention exchanges energy explicitly with a local apparatus $P_A$; edge couplings conserve local/total energy. | Defeats hidden energy sinks and uncharged external classical switches. |
 | **4. Shared parameters & out-of-sample calibration** | Parameters fixed on calibration set $\mathcal C_{\mathrm{cal}}$ (e.g. one species, one separation) must predict unseen species, charge inversions, separations, and 3-body combinations with **zero per-index retuning**. | Defeats per-instance overfitting; tests specific calibrated 3-body coefficients against noncommuting 2-body BCH residuals. |
@@ -1679,18 +1751,22 @@ Discrimination becomes operationally possible **only** when both competing model
 ## 6. Closed, Retarded Comparison Dynamics (Exact 16D $\mathbb Q(i)$ Construction)
 
 ### 6.1 Finite Comparison Graph and Why a Mediator Register Is Forced (`PROVED`)
+
 Begin with a finite path graph $G = (V, E)$ with four vertices $V = \{P_A, A, M, B\}$ and three edges $E = \{(P_A, A), (A, M), (M, B)\}$ — **no manifold, no coordinate metric, no external clock $R$**:
+
 * $P_A$: local apparatus/battery at Ship $A$.
 * $A$: Ship $A$'s active mass-energy / emitter record.
 * $M$: intermediate mediator register.
 * $B$: Ship $B$'s clock-phase record.
 
 **Obstruction forcing a mediator register (`PROVED`):** On a time-homogeneous local update rule without an external step counter (Requirement **D**):
+
 * If $A$ and $B$ share no edge in $U_{\mathrm{tick}}$, then $\mathcal R_{AB}(n) = 0$ for all $n \ge 0$ (violating **F**).
 * If $A$ and $B$ interact directly via a single edge in $U_{\mathrm{tick}}$, then either $\mathcal R_{AB}(1) \neq 0$ immediately with zero intermediate signal (violating **E**), or delaying interaction until step $n = 2$ requires a hidden external step counter telling $A$ and $B$ when $n = 2$ arrives (violating **D**).  
 Hence satisfying **D + E + F** jointly requires at least one intermediate mediator node $M$ (minimum chain length $L = 1$).
 
 ### 6.2 Exact 16-Dimensional Model Over $\mathbb Q(i)$ (`PROVED` & `CHECKED`)
+
 Assign each vertex $X \in \{P_A, A, M, B\}$ a qubit $\mathbb Q(i)^2$ with **strictly positive** local energy $H_X = \mathrm{diag}(1, 2) > 0$. Total energy is $H_{\mathrm{tot}} = H_{P_A} + H_A + H_M + H_B$ (spectrum $\{4, 5, 6, 7, 8\} > 0$). Every gate is exact in $U(16, \mathbb Q(i))$ and strictly commutes with $H_{\mathrm{tot}}$:
 
 1. **Local energy-conserving intervention at Ship $A$** (on $P_A \otimes A$ alone, $[U_{\mathrm{int}}, H_{P_A} + H_A] = 0$):
@@ -1706,7 +1782,7 @@ Initialize in the separable product state $|\Psi(0^-)\rangle = |1\rangle_{P_A}|0
 ### 6.3 Exact Step-by-Step Verification of Requirements A–F (`CHECKED`)
 
 | Step $n$ | Energy Ledger $(\langle H_{P_A}\rangle, \langle H_A\rangle, \langle H_M\rangle, \langle H_B\rangle)$ | Sum | $\rho_B(\text{int}) = \rho_B(\text{base})$? | $\mathcal R_{AB}(U_{\mathrm{int}}, X_B)$ | Witness $\operatorname{Tr}(W_{\mathrm{ent}}\rho_{P_A A, B})$ |
-|---:|---|---:|:---:|---:|---:|
+| ---: | --- | ---: | :---: | ---: | ---: |
 | **$0^-$** (pre) | $(2,\; 1,\; 1,\; \tfrac{3}{2})$ | $\tfrac{11}{2}$ | Yes | $0$ | $+\tfrac{1}{2}$ (sep) |
 | **$0^+$** (post $U_{\mathrm{int}}$) | $(\tfrac{34}{25},\; \tfrac{41}{25},\; 1,\; \tfrac{3}{2})$ | $\tfrac{11}{2}$ | **Yes** | **$0$** | $+\tfrac{1}{2}$ (sep) |
 | **$1$** (signal on $M$) | $(\tfrac{34}{25},\; 1,\; \tfrac{41}{25},\; \tfrac{3}{2})$ | $\tfrac{11}{2}$ | **Yes** (exact!) | **$0$** | $+\tfrac{41}{100}$ (sep) |
@@ -1717,6 +1793,7 @@ Initialize in the separable product state $|\Psi(0^-)\rangle = |1\rangle_{P_A}|0
 * **F satisfied:** At $n = 2$, $M$ decouples cleanly back to vacuum $|0\rangle_M$, Ship $B$'s clock shifts from $\langle X_B\rangle = -1$ to $+\frac{7}{25}$ ($\mathcal R_{AB} = +\frac{32}{25}$), and the exact rational entanglement witness $W_{\mathrm{ent}} = \frac{1}{2}I_8 - |\Phi_*\rangle\langle\Phi_*|$ (nonnegative on all separable states across $(P_A, A) \mid B$) evaluates to $-\frac{12}{25} < 0$.
 
 ### 6.4 Four Distinct Causal-Geometric Notions Separated (`PROVED`)
+
 1. **Event order:** The partial order on local interaction events induced by the directed dependency of local gates: $(U_{\mathrm{int}} \text{ at } (P_A,A)) \prec (U_{AM} \text{ at } n=1) \prec (U_{MB} \text{ at } n=2)$.
 2. **Propagation count:** The discrete graph hop / tick lag $n_{\mathrm{arr}} = 2$ (for a chain of $L$ mediators, $n_{\mathrm{arr}} = L + 1$), counted by the minimum iteration index at which $\mathcal R_{AB}(n) \neq 0$.
 3. **Operational distance:** The minimal intervention-to-response lag calibrated against a local clock's undisturbed tick count ($d_{\mathrm{op}}(A \to B) := \min\{n : \exists\,I_A, M_B,\; \mathcal R_{AB}(I_A, M_B; n) \neq 0\} = 2$ ticks of $B$'s undisturbed clock), defined **without** importing a background manifold.
@@ -1725,7 +1802,7 @@ Initialize in the separable product state $|\Psi(0^-)\rangle = |1\rangle_{P_A}|0
 ### 6.5 Comparison Against the Four Competing Rivals (`PROVED` & `CHECKED`)
 
 | Competing Realization | Excluded? | Exact Reason |
-|---|---|---|
+| --- | --- | --- |
 | **1. Independent evolution ($U_{P_A A} \otimes U_B$)** | **EXCLUDED** (`PROVED`) | Predicts $\mathcal R_{AB}(n) = 0$ for all $n$, refuted by $\mathcal R_{AB}(2) = \frac{32}{25}$. |
 | **2. Classical communication mechanism (LOCC via $M$)** | **EXCLUDED** (`PROVED` & `CHECKED`) | Initial state is separable across $(P_A, A)\mid B$; any LOCC channel preserves separability ($\operatorname{Tr}(W_{\mathrm{ent}}\rho) \ge 0$), refuted by $\operatorname{Tr}(W_{\mathrm{ent}}\rho_{P_A A, B}(2)) = -\frac{12}{25} < 0$. |
 | **3. Instantaneous controlled-phase interaction** | **EXCLUDED** (`PROVED` & `CHECKED`) | Produces non-zero response at $B$ immediately at step $n = 1$, refuted by $\rho_B(1;\text{int}) = \rho_B(1;\text{base})$ and witnessed intermediate occupancy $P(E_M = 2) = \frac{16}{25}$ at $n = 1$. |
@@ -1867,6 +1944,7 @@ for idx in range(16):
 assert mul(U_mono, U_int) == mul(U_int, U_mono)
 print("ALL TS-R003 EXACT ARITHMETIC CHECKS PASSED.")
 ```
+
 ---
 
 ## P
@@ -1894,12 +1972,12 @@ d\nmid24(\tau_2-\tau_1)
 }
 \]
 
-This replaces the earlier first-harmonic criterion involving \(\gcd(d,6)\). The proof uses rank-one positive operators and the arithmetic of units modulo \(d\). 
+This replaces the earlier first-harmonic criterion involving \(\gcd(d,6)\). The proof uses rank-one positive operators and the arithmetic of units modulo \(d\).
 
 The distinction is important:
 
 | Mathematical presentation | Obstruction |
-|---|---|
+| --- | --- |
 | First harmonic | \(\gcd(d,6)=1\) and distinct readings |
 | Complete conditional POVM | \(d\nmid24\Delta\tau\) |
 | Individual operator effects | Noncommutativity alone |
@@ -1927,10 +2005,10 @@ P_A\longleftrightarrow A
 
 Here:
 
-- \(P_A\) is the local energy apparatus.
-- \(A\) is the active source.
-- \(M\) is the intermediate register.
-- \(B\) is the receiving clock.
+* \(P_A\) is the local energy apparatus.
+* \(A\) is the active source.
+* \(M\) is the intermediate register.
+* \(B\) is the receiving clock.
 
 Every register has a positive local Hamiltonian,
 
@@ -1947,7 +2025,7 @@ and every supplied gate conserves total energy.
 Its reported exact results are:
 
 | Comparison | Before intervention | First update | Second update |
-|---|---:|---:|---:|
+| --- | ---: | ---: | ---: |
 | Total energy | \(11/2\) | \(11/2\) | \(11/2\) |
 | Mediator energy | \(1\) | \(41/25\) | \(1\) |
 | Response at B | \(0\) | \(0\) | \(32/25\) |
@@ -1960,7 +2038,7 @@ But it is still a quantum circuit on a supplied graph.
 ### What has not been eliminated
 
 | Supplied structure | Status |
-|---|---|
+| --- | --- |
 | Hilbert-space factorization | Assumed |
 | Local interaction graph | Assumed |
 | Update ordering | Assumed |
@@ -2029,6 +2107,7 @@ Now suppose the receiving system interacts with the source exclusively through i
 \[
 H_{\mathrm{int}}
 =
+
 H_{\mathcal A}\otimes K_B.
 \]
 
@@ -2155,7 +2234,7 @@ The critical question is whether \(L'\) is physically distinguishable from \(L\)
 This is where we should attack the problem from both directions.
 
 | Direction | Research demand |
-|---|---|
+| --- | --- |
 | Quantum mechanics | Can coherent source distinctions produce distinguishable propagation relations? |
 | General relativity | Can energy redistribution alter relational clock and transport comparisons? |
 | Aleph | Which report maps forget those distinctions? |
@@ -2208,10 +2287,10 @@ Compare this construction with your explicit mediator model.
 
 Determine which observations distinguish:
 
-- Internal memory.
-- Intermediate propagation.
-- Delayed interaction.
-- A change in the presentation of the same dynamics.
+* Internal memory.
+* Intermediate propagation.
+* Delayed interaction.
+* A change in the presentation of the same dynamics.
 
 Do not infer spatial structure from delay alone.
 
@@ -2299,11 +2378,11 @@ under the same intervention and measurement protocol.
 
 Distinguish:
 
-- A changed propagation relation.
-- A changed local processing delay.
-- A changed clock calibration.
-- A changed physical interaction.
-- A changed mathematical presentation.
+* A changed propagation relation.
+* A changed local processing delay.
+* A changed clock calibration.
+* A changed physical interaction.
+* A changed mathematical presentation.
 
 Find the additional comparison needed to separate these explanations.
 
@@ -2327,9 +2406,9 @@ against:
 
 Construct an operational demand that distinguishes them while preserving:
 
-- The same source energy distribution.
-- The same passive classical report.
-- The same declared local comparison statistics wherever possible.
+* The same source energy distribution.
+* The same passive classical report.
+* The same declared local comparison statistics wherever possible.
 
 Determine whether the distinction is accessible through a joint source-receiver comparison.
 
@@ -2374,12 +2453,12 @@ Do not grant Hilbert space privileged status.
 
 Identify which results require:
 
-- Additive probabilities.
-- Complex amplitudes.
-- Coherent composition.
-- Positive operators.
-- Tensor-product factorization.
-- Unitary evolution.
+* Additive probabilities.
+* Complex amplitudes.
+* Coherent composition.
+* Positive operators.
+* Tensor-product factorization.
+* Unitary evolution.
 
 Can the same finite comparisons be expressed in a weaker operational calculus?
 
@@ -2480,41 +2559,49 @@ Every claim is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `UNRESOLVED`
 My TS-R003 claim that $\mathcal R_{AB}(0) = \mathcal R_{AB}(1) = 0, \mathcal R_{AB}(2) \neq 0$ under a time-homogeneous closed unitary without an external step counter requires an intermediate mediator register $M$ is **`REFUTED`**.
 
 ### 2.1 Exact 6-Dimensional Two-System Internal-Memory Countermodel (`PROVED` & `CHECKED`)
+
 Take **two systems only**, $\mathcal H_A \otimes \mathcal H_B = \mathbb Q(i)^3 \otimes \mathbb Q(i)^2$ (zero mediator $M$, zero external step counter), with strictly positive local energies $H_A = 3 I_3$ (representing three internal states of Ship $A$ plus its apparatus in the energy-$3$ sector: $|0\rangle_A = \text{ready}$, $|1\rangle_A = \text{staged}$, $|2\rangle_A = \text{armed}$) and $H_B = \mathrm{diag}(1, 2) > 0$.
+
 * **Local intervention at $A$ ($n=0$):** $U_{\mathrm{int}}^{(A)} = \begin{pmatrix} \frac{3}{5} & \frac{4}{5}i & 0 \\ \frac{4}{5}i & \frac{3}{5} & 0 \\ 0 & 0 & 1 \end{pmatrix} \otimes I_B$ ($[U_{\mathrm{int}}^{(A)}, H_{\mathrm{tot}}] = 0$).
 * **Time-homogeneous direct two-system tick unitary:** $U_{\mathrm{tick}} = U_{\mathrm{swap12}}^{(A)}\,U_{\mathrm{ctrl}}^{(AB)}$, where:
   * $U_{\mathrm{ctrl}}^{(AB)} = (|0\rangle\langle 0| + |1\rangle\langle 1|)_A \otimes \mathrm{diag}(1, i)_B + |2\rangle\langle 2|_A \otimes \mathrm{diag}(1, -i)_B$ (direct $A$–$B$ coupling active only when $A$'s internal control is in $|2\rangle_A$),
   * $U_{\mathrm{swap12}}^{(A)} = (|0\rangle\langle 0| + i|2\rangle\langle 1| + i|1\rangle\langle 2|)_A \otimes I_B$ (internal staging swap inside $A$).
 
 Initialized in $|0\rangle_A|+\rangle_B$, exact $\mathbb Q(i)$ verification gives:
+
 * $\mathcal R_{AB}(0) = 0$ and $\mathcal R_{AB}(1) = 0$ ($\rho_B(1;\text{int}) = \rho_B(1;\text{base})$ identically!),
 * $\mathcal R_{AB}(U_{\mathrm{int}}, X_B; 2) = +\frac{32}{25} \neq 0$, with entanglement witness $\operatorname{Tr}(W_6\,\rho(2)) = -\frac{12}{25} < 0$.
 
 Indeed, via the isometry $|0\rangle_A \leftrightarrow |1,0,0\rangle_{P_A A M}$, $|1\rangle_A \leftrightarrow |0,1,0\rangle_{P_A A M}$, $|2\rangle_A \leftrightarrow |0,0,1\rangle_{P_A A M}$, this 6D two-system model reproduces **100%** of the $(A_{\mathrm{in}}, B)$ statistics of our 16D explicit-mediator model (`PROVED` & `CHECKED`).
 
 ### 2.2 Observations Separating the Four Mechanisms (`PROVED` & `CHECKED`)
+
 Delay alone ($\mathcal R_{AB}(0)=\mathcal R_{AB}(1)=0, \mathcal R_{AB}(2)\neq 0$) **cannot** infer spatial structure:
 
 | Mechanism | Distinguishing Operational Observation | Exact Status |
-|---|---|---|
+| --- | --- | --- |
 | **Internal memory (6D model)** | **Local $A$-abort test at $n = 1$:** Applying local unitary $U_{\mathrm{swap12}}^{(A)}$ on $A$ at $n = 1$ **aborts** the $n = 2$ arrival completely ($\rho_B(2) = \rho_B^{\mathrm{base}}(2)$, `CHECKED`). No external locus outside $A$ intercepts the signal. | Separated from propagation by $n=1$ $A$-abort + external-probe tests. |
 | **Intermediate propagation (16D model)** | **Unabortable at $A$, interceptable at $M$ at $n = 1$:** Because the excitation sits on $M$ at $n = 1$, **no** local $(P_A, A)$-intervention at $n = 1$ alters $\rho_B(2)$ (`PROVED`), whereas a third-locus intervention on $M$ (commuting with both $A$ and $B$ interventions at $n = 1$) intercepts/modifies it. | Requires independent third-locus intervention access $\mathcal F_M$ commuting with $\mathcal F_A, \mathcal F_B$. |
 | **Delayed direct interaction** | Neither abortable at $A$ nor interceptable at any intervening locus $M$; requires either a non-Markovian memory kernel or an external step clock (violating closed time-homogeneous Markovianity). | Separated from both above by testing Markovian time-homogeneity + absence of any $n=1$ interceptable register. |
-| **Change of presentation of the same dynamics** | Moving $|2\rangle_A$ across a tensor-factor boundary without altering the global unitary $U$. Completely indistinguishable from $(A_{\mathrm{in}}, B)$ records alone; separated **only** once the legal local intervention algebras $(\mathcal F_A, \mathcal F_M, \mathcal F_B)$ are independently anchored. | Operationally identical until $\mathcal F_A, \mathcal F_M$ are operationally declared. |
+| **Change of presentation of the same dynamics** | Moving $ | 2\rangle_A$ across a tensor-factor boundary without altering the global unitary $U$. Completely indistinguishable from $(A_{\mathrm{in}}, B)$ records alone; separated **only** once the legal local intervention algebras $(\mathcal F_A, \mathcal F_M, \mathcal F_B)$ are independently anchored. | Operationally identical until $\mathcal F_A, \mathcal F_M$ are operationally declared. |
 
 ---
 
 ## 3. Repairing the Closed-Region Monopole Obstruction
 
 ### 3.1 Counterexample to Single-Coupling Commutation (`PROVED` & `CHECKED`)
+
 Let $H_{\mathrm{region}} = H_{\mathrm{apparatus}} + H_{\mathrm{source}}$, $[U_I, H_{\mathrm{region}}] = 0$, and suppose $[U_I, U_{\mathrm{couple}}] = 0$. This does **not** force $\mathcal R_{AB}(I, M; n) = 0$ for all $n$:
+
 * *Exact 6D counterexample (`CHECKED`):* Take degenerate energy-$3$ region states $\{|0\rangle, |1\rangle, |2\rangle\}$, intervention $U_I = \mathrm{SWAP}_{01} \otimes I_B$, coupling $U_{\mathrm{couple}} = U_{\mathrm{ctrl}}^{(AB)}$ acting only on $|2\rangle$ (so $[U_I, H_{\mathrm{region}}] = 0$ **and** $[U_I, U_{\mathrm{couple}}] = 0$!), and energy-conserving internal region dynamics $U_{\mathrm{int\text{-}dyn}}$ cycling $|0\rangle \to |1\rangle \to |2\rangle \to |0\rangle$. With $U_{\mathrm{step}} = U_{\mathrm{int\text{-}dyn}}\,U_{\mathrm{couple}}$ on $|0\rangle|+\rangle_B$, $\mathcal R_{AB}(1) = 0$, yet $\mathcal R_{AB}(U_I, X_B; 2) = +2 \neq 0$!
 
 ### 3.2 Exact Conditions for $\mathcal R_{AB}(I, M; n) = 0$ for All $M, n$ (`PROVED`)
+
 Using future-faithful compression on $\mathcal H_R \otimes \mathcal H_{\mathrm{ext}}$ ($R = \text{closed region}$, $\mathrm{ext} = \text{rest including } B$), define the Heisenberg future-observation subspace generated by the admissible receiving comparisons $\mathcal M_B$ under global dynamics $U$:
 \[
 \mathcal O_B^+ \;:=\; \mathrm{span}\big\{(U^\dagger)^n(I_R \otimes M)U^n \;:\; M \in \mathcal M_B,\; n \ge 0\big\}.
 \]
+
 1. **Exact state-dependent necessary & sufficient condition (`PROVED`):** $\mathcal R_{AB}(\mathcal I, M; n; \rho) = 0$ for all $M \in \mathcal M_B, n \ge 0$ **iff** $\mathcal I(\rho) - \rho \in (\mathcal O_B^+)^\perp$ (exact kernel of the future-faithful compression onto $\mathcal O_B^+$).
 2. **Exact universal (all-state) necessary & sufficient condition (`PROVED`):** For unitary $\mathcal I = U_I \otimes I_{\mathrm{ext}}$, $\mathcal R_{AB}(U_I, M; n; \rho) = 0$ for all $\rho, M, n$ **iff** $U_I \otimes I_{\mathrm{ext}}$ lies in the commutant $(\mathcal O_B^+)'$.
 3. **Clean structural sufficient conditions (`PROVED`):** Let $\{P_q^{(R)}\}$ be orthogonal charge/energy projectors on $R$ (e.g., spectral projectors of $H_{\mathrm{region}}$). If:
@@ -2529,6 +2616,7 @@ Using future-faithful compression on $\mathcal H_R \otimes \mathcal H_{\mathrm{e
 ## 4. Smallest Source-Distribution Obstruction & Structural Escalation Ladder
 
 ### 4.1 Closed 2-Sub-Locus Source Configuration (`PROVED` & `CHECKED`)
+
 Let the closed source region $S = (S_1, S_2)$ include the apparatus ($S_1 = \text{apparatus/battery}$, $S_2 = \text{emitter}$), with $H_{S_1} = H_{S_2} = \mathrm{diag}(1, 2) > 0$ and zero external charge $Q_{\mathrm{ext}} = 0$. Define:
 \[
 s_1 = |2\rangle_{S_1}|1\rangle_{S_2}, \qquad s_2 = |1\rangle_{S_1}|2\rangle_{S_2}.
@@ -2540,7 +2628,7 @@ Both share **equal total energy** $H_{\mathrm{region}}(s_1) = H_{\mathrm{region}
 ### 4.2 Insufficiency Ladder Across Structures A–E (`PROVED` & `CHECKED`)
 
 | Candidate Structure | Needed for 1-Receiver $(s_1, s_2)$? | Competing Realization *Without* It | Minimal Comparison Demand That Forces It (Establishing Insufficiency of Prior Level) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **A. Additional source labels** | **YES** (minimum sufficient) | Impossible without distinguishing $S_1 \neq S_2$ (otherwise coupling is symmetric in $(e_1, e_2)$, violating (S1) break). | Single receiver $B$ separating $s_1=(2,1)$ from $s_2=(1,2)$ via distinct coupling labels $\alpha(S_1)=1 \neq 2=\alpha(S_2)$. |
 | **B. Ordered comparison relations** | **NO** (`REFUTED` for 1 receiver) | Unordered integer labels $\alpha_1=1, \alpha_2=2$ reproduce 1-receiver discrimination completely. | **Two opposing receivers $B, B'$** where $s_1 \to s_2$ flips the sign of response oppositely on $B$ ($\alpha=(1,2)$) vs $B'$ ($\alpha'=(2,1)$): pure unordered labels cannot express why $B$ and $B'$ reverse preference. Relative proximity order ($S_2 \prec_B S_1$, $S_1 \prec_{B'} S_2$) is the exact comparison data defining a **1D dipole orientation** without Euclidean embedding. |
 | **E. Structure weaker than a metric (quantitative response-weight pre-metric $w(S_i, B_j)$)** | **NO** (not needed for 2-state dipole) | Pure order $S_2 \prec_B S_1$ suffices for qualitative opposing-receiver dipole sign flips. | **3-sub-locus zero-dipole quadrupole (`CHECKED`):** $S=(S_L, S_C, S_R)$ with $s_{\mathrm{center}}=(1,3,1)$ vs $s_{\mathrm{split}}=(2,1,2)$ share equal total energy ($5$) **and** equal linear dipole moment ($1\cdot 1+2\cdot 3+3\cdot 1 = 10 = 1\cdot 2+2\cdot 1+3\cdot 2$), yet separate ($11$ vs $12$) under a nonlinear convex weight $(1, 2, 4)$. Pure ordinal order cannot determine affine vs. convex weights; requires quantitative non-affine response weights $w(S_i, B_j)$ (still no symmetry or triangle inequality!). |
@@ -2552,21 +2640,25 @@ Both share **equal total energy** $H_{\mathrm{region}}(s_1) = H_{\mathrm{region}
 ## 5. Dynamical Propagation Relations ($L_s \neq L_t$ at Equal $H_{\mathrm{region}}$)
 
 ### 5.1 Operational Definition of $L_s(X, Y)$
+
 Without assuming any metric, define in source configuration $s$:
 \[
-L_s(X, Y) \;:=\; \Big(\, n_{\mathrm{arr}}^{(s)}(X \to Y),\;\; \big\{\mathcal R_{XY}^{(s)}(I_X, M_Y; n)\big\}_{n=0}^N,\;\; \omega_{\mathrm{clk}}^{(s)}(Y) \,\Big),
+L_s(X, Y) \;:=\; \Big(\, n_{\mathrm{arr}}^{(s)}(X \to Y),\;\; \big\{\mathcal R_{XY}^{(s)}(I_X, M_Y; n)\big\}*{n=0}^N,\;\; \omega*{\mathrm{clk}}^{(s)}(Y) \,\Big),
 \]
 where $n_{\mathrm{arr}}^{(s)}(X \to Y) := \min\{n \ge 0 : \exists\,I_X, M_Y,\; \mathcal R_{XY}^{(s)}(I_X, M_Y; n) \neq 0\}$ is the witnessed arrival count and $\omega_{\mathrm{clk}}^{(s)}(Y)$ is receiver $Y$'s undisturbed baseline clock evolution.
 
 ### 5.2 Exact 32-Dimensional Finite Dynamical Propagation Model Over $\mathbb Q(i)$ (`PROVED` & `CHECKED`)
+
 Registers: closed source $S$ in the energy-$3$ subspace $\{|s\rangle = |2,1\rangle_{S_1 S_2},\; |t\rangle = |1,2\rangle_{S_1 S_2}\}$ ($H_{\mathrm{region}}(s) = H_{\mathrm{region}}(t) = 3$), signal sender $X$, two mediator registers $M_1, M_2$, and receiver $Y$, each qubit carrying strictly positive local energy $H = \mathrm{diag}(1, 2) > 0$. (Appending a local battery $P_X$ for $I_X$ preserves total energy identically without changing the propagation matrices.)
 
 Define the block-diagonal, energy-conserving, time-homogeneous tick unitary $U_{\mathrm{dyn}} = |s\rangle\langle s|\otimes U_s + |t\rangle\langle t|\otimes U_t$ (`[U_dyn, H_tot] = 0`):
+
 * **Branch $s$ (2-hop path $X \to M_1 \to Y$):** $U_s = \mathrm{SWAP}_{X M_1}\,U_{M_1 Y}^{\mathrm{sig}}$.
 * **Branch $t$ (3-hop detour $X \to M_1 \to M_2 \to Y$):** $U_t = \mathrm{SWAP}_{X M_1}\,\mathrm{SWAP}_{M_1 M_2}\,U_{M_2 Y}^{\mathrm{sig}}$,  
 where $U_{M_k Y}^{\mathrm{sig}} = |0\rangle\langle 0|_{M_k}\otimes\mathrm{diag}(1,i)_Y + |1\rangle\langle 1|_{M_k}\otimes\mathrm{diag}(1,-i)_Y$.
 
 **Exact Checked Results (`CHECKED`):**
+
 * **Equal total source energy:** $H_{\mathrm{region}}(s) = H_{\mathrm{region}}(t) = 3$.
 * **Identical undisturbed receiver clock rate:** $\rho_Y^{\mathrm{base}}(n; s) = \rho_Y^{\mathrm{base}}(n; t)$ for all $n = 0 \dots 6$ ($\omega_{\mathrm{clk}}^{(s)}(Y) = \omega_{\mathrm{clk}}^{(t)}(Y)$).
 * **Distinct propagation lag ($L_s(X, Y) \neq L_t(X, Y)$):**
@@ -2574,7 +2666,9 @@ where $U_{M_k Y}^{\mathrm{sig}} = |0\rangle\langle 0|_{M_k}\otimes\mathrm{diag}(
   * In branch **$t$**: $\mathcal R_{XY}^{(t)}(0) = \mathcal R_{XY}^{(t)}(1) = \mathcal R_{XY}^{(t)}(2) = 0$; first nonzero response at **$n_{\mathrm{arr}}^{(t)}(X \to Y) = 3$** ($\Delta\langle Y_Y(3)\rangle = +2$).
 
 ### 5.3 Five-Way Separation and Exact Nonidentifiability Theorem (`PROVED`)
+
 From $(X, Y)$-only comparison records $L_s(X, Y)$ and $L_t(X, Y)$:
+
 1. **Changed clock calibration** is **excluded** by verifying $\omega_{\mathrm{clk}}^{(s)}(Y) = \omega_{\mathrm{clk}}^{(t)}(Y)$ against an unperturbed reference bypass channel $X \to M_{\mathrm{ref}} \to Y$ (which still arrives at $n = 2$ in both $s$ and $t$).
 2. **Nonidentifiability Theorem (`PROVED`):** Within the $(X, Y)$-only observation class, **(i) changed propagation relation** ($M_1 \to M_2 \to Y$), **(ii) changed local processing delay** (holding the packet inside $X$ or $Y$ for 1 extra tick in branch $t$), and **(iii) changed mathematical presentation** (unitarily reassigning $M_2$ into internal $X$/$Y$ memory) are **strictly nonidentifiable** (exact isometry from Section 2).
 3. **Additional comparison separating (i) from (ii) (`PROVED`):** An independent third-locus probe on $M_2$ at $n = 2$ combined with an $n = 2$ local abort test at $X$: under (i), $X$ cannot abort branch $t$ at $n = 2$, $M_2$ carries $P(E_{M_2}=2) = 1$ in branch $t$ ($0$ in branch $s$), and an intervention at $M_2$ blocks only branch $t$.
@@ -2586,33 +2680,38 @@ From $(X, Y)$-only comparison records $L_s(X, Y)$ and $L_t(X, Y)$:
 
 In the exact 32D dynamical propagation model of Section 5, compare:
 \[
-\rho_{\mathrm{coh}} = |\psi\rangle\langle\psi|_S \otimes \rho_{\mathrm{sig}}, \quad |\psi\rangle_S = \frac{|s\rangle + |t\rangle}{\sqrt 2}
+\rho_{\mathrm{coh}} = |\psi\rangle\langle\psi|*S \otimes \rho*{\mathrm{sig}}, \quad |\psi\rangle_S = \frac{|s\rangle + |t\rangle}{\sqrt 2}
 \qquad\text{vs.}\qquad
 \rho_{\mathrm{mix}} = \frac{|s\rangle\langle s| + |t\rangle\langle t|}{2} \otimes \rho_{\mathrm{sig}}.
 \]
 
 ### 6.1 What Remains Strictly Identical (`PROVED` & `CHECKED`)
+
 Across **all** steps $n = 0, 1, 2, 3, 4, 5, 6$:
+
 1. **Identical source energy distribution:** $H_{\mathrm{region}} = 3$ sharply on both, with $P(s) = P(t) = \frac{1}{2}$.
 2. **Identical passive classical report:** Every diagonal entry of $\rho_{\mathrm{coh}}(n)$ and $\rho_{\mathrm{mix}}(n)$ agrees identically.
 3. **Identical full $(X, M_1, M_2, Y)$ reduced state:** $\operatorname{Tr}_S\rho_{\mathrm{coh}}(n) = \operatorname{Tr}_S\rho_{\mathrm{mix}}(n)$ at every $n = 0 \dots 6$. Consequently, **no receiver-only or mediator-only comparison (even adaptive) can ever distinguish $\rho_{\mathrm{coh}}$ from $\rho_{\mathrm{mix}}$ (`PROVED`)**.
 
 ### 6.2 Joint Source–Receiver Operational Separation (`PROVED` & `CHECKED`)
+
 Because branch $s$ has signal period $2$ and branch $t$ has signal period $3$, at step **$n = 6 = \mathrm{lcm}(2, 3)$** both branches return $(X, M_1, M_2)$ **identically to $|1, 0, 0\rangle$** (completely disentangling the sender and both mediators!), while receiver $Y$ lands in $|+\rangle_Y$ in branch $s$ and $|-\rangle_Y$ in branch $t$:
 \[
 \rho_{SY}^{\mathrm{coh}}(6) = |\Phi_{SY}\rangle\langle\Phi_{SY}|, \quad |\Phi_{SY}\rangle = \frac{|s\rangle|+\rangle_Y + |t\rangle|-\rangle_Y}{\sqrt 2},
 \qquad
-\rho_{SY}^{\mathrm{mix}}(6) = \frac{1}{2}|s\rangle\langle s|\otimes|+\rangle\langle +|_Y + \frac{1}{2}|t\rangle\langle t|\otimes|-\rangle\langle -|_Y.
+\rho_{SY}^{\mathrm{mix}}(6) = \frac{1}{2}|s\rangle\langle s|\otimes|+\rangle\langle +|*Y + \frac{1}{2}|t\rangle\langle t|\otimes|-\rangle\langle -|*Y.
 \]
 The purely 2-party **joint source–receiver comparison** $X_S \otimes Z_Y$ (without touching $X, M_1, M_2$) yields:
 \[
-\operatorname{Tr}\!\big((X_S \otimes Z_Y)\,\rho_{SY}^{\mathrm{coh}}(6)\big) \;=\; \mathbf{+1},
+\operatorname{Tr}\!\big((X_S \otimes Z_Y)\,\rho*{SY}^{\mathrm{coh}}(6)\big) \;=\; \mathbf{+1},
 \qquad
-\operatorname{Tr}\!\big((X_S \otimes Z_Y)\,\rho_{SY}^{\mathrm{mix}}(6)\big) \;=\; \mathbf{0}.
+\operatorname{Tr}\!\big((X_S \otimes Z_Y)\,\rho*{SY}^{\mathrm{mix}}(6)\big) \;=\; \mathbf{0}.
 \]
 
 ### 6.3 Negative-Control Discipline: What Would Justify a Geometric Interpretation? (`PROVED` / `CONJECTURE`)
+
 Calling $\rho_{\mathrm{coh}}$ a "superposition of geometries" based on this model alone is **`REFUTED`**. This construction is explicitly a **negative control**: a frozen quantum control qubit $S$ routing a signal through two quantum circuits $U_s, U_t$. Interpreting such a coherent distinction **geometrically** rather than as ordinary controlled quantum dynamics would require at least three additional operational demands not satisfied here:
+
 1. **Blind multi-species universality:** Every independent probe/clock species simultaneously experiences the identical branch-dependent arrival lags $(n_{\mathrm{arr}}^{(s)}, n_{\mathrm{arr}}^{(t)})$ with zero species-label oracle.
 2. **Species-universal indefinite causal order:** Independent interventions at two receivers $Y_1, Y_2$ invert their causal order ($Y_1 \prec Y_2$ in branch $s$, $Y_2 \prec Y_1$ in branch $t$) uniformly for all probe species, violating a causal witness on $(S, Y_1, Y_2)$.
 3. **Reciprocal dynamical back-reaction onto $S$:** Interventions on $X, Y$ must back-react dynamically on $S$'s own coherence and energy distribution via the same universal law that governs $S$'s action on $(X, Y)$ — eliminating the frozen control-register asymmetry.
@@ -2622,14 +2721,17 @@ Calling $\rho_{\mathrm{coh}}$ a "superposition of geometries" based on this mode
 ## 7. Eliminating the Geometric Carrier: Competing Models A, B, and C
 
 Define three explicit descriptions of our Section 5–6 finite records:
+
 * **MODEL A (Fixed comparison graph + internal states):** Static union graph $G_{\mathrm{fix}} = \big(V,\, E(s) \cup E(t)\big)$ with fixed edges $\{(X, M_1), (M_1, M_2), (M_1, Y), (M_2, Y)\}$ plus static control wiring from $S$ to edges $(M_1, M_2)$, $(M_1, Y)$, $(M_2, Y)$; unitary $U_{\mathrm{dyn}}$ acts as a switchboard multiplexer on $G_{\mathrm{fix}}$.
 * **MODEL B (Dynamical comparison graph):** State-dependent active edge set $G(s) = \{(X,M_1), (M_1,Y)\}$ vs. $G(t) = \{(X,M_1), (M_1,M_2), (M_2,Y)\}$, where only active edges carry local 2-body gates in each configuration/branch.
 * **MODEL C (Purely relational description):** No graph or manifold carrier; contains only local node record algebras $\{\mathcal A_v\}$, witnessed cross-node correspondences, legal interventions $\mathcal F$, and response tensors $\{\mathcal R_{XY}(I, M; n)\}$ (including joint source–receiver responses).
 
 ### 7.1 Operational Equivalence and Encoding Costs (`PROVED` & `CHECKED`)
+
 **Theorem (Finite Equivalence of A, B, C — `PROVED`):** Under the complete declared finite intervention family $\mathcal F$ on fixed vertex set $V$, **Models A, B, and C are operationally equivalent** (every preparation, intervention, and response probability matches identically).
 
 **Multiplexer encoding $\mathrm{Enc}_{B \to A}$ and its exact costs (`PROVED`):** Any finite dynamical graph $G(s) = (V, E(s))$ encodes faithfully into the fixed union graph $G_{\mathrm{fix}} = (V, \bigcup_s E(s))$ by replacing every conditional edge gate $U_e$ with $|s\rangle\langle s|\otimes U_e + (I - |s\rangle\langle s|)\otimes I$, at three concrete costs:
+
 1. **Static edge bloat:** $G_{\mathrm{fix}}$ must pre-allocate every edge that could ever become active (up to $\binom{|V|}{2}$ permanent static edges).
 2. **Gate fan-in inflation:** Local 2-body edge gates in Model B inflate into $(2 + |S|)$-body non-local controlled gates wired to $S$ in Model A.
 3. **Redundant presentation data:** Inactive edges persist as "switched-off" static scaffolding in Model A.
@@ -2637,7 +2739,7 @@ Define three explicit descriptions of our Section 5–6 finite records:
 ### 7.2 Translation Audit Table (`PROVED`)
 
 | Translation | Preserved | Forgotten | Supplied | Cannot Descend | Requires Additional Observations |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | **$B \to A$ (Multiplexer)** | All $\mathcal R_{XY}$, energy ledger, $W_{\mathrm{ent}}$, $\langle X_S \otimes Z_Y\rangle$. | Distinction between "absent edge" and "switched-off static edge." | Static union graph $G_{\mathrm{fix}}$ + control wires from $S$. | Strict 2-body edge locality / bounded fan-in. | Physical fan-in / wiring-cost measurements or node-creation interventions. |
 | **$A \to B$ (Support extraction)** | All $\mathcal R_{XY}$ and active-branch causal paths. | Switched-off static edges of $G_{\mathrm{fix}}$. | Explicit state-indexed graph family $G(s)$. | Coherent superpositions across edges unless promoted to superposed graph states. | Third-locus $M_2$ interception verifying which edges are active in each branch. |
 | **$A, B \to C$ (Relational descent)** | All operational records, legal interventions $\mathcal F$, and response tensors $\mathcal R$. | Both fixed-graph scaffolding ($A$) and edge-set ontology ($B$). | None (strictly forgetful quotient to observable records). | Unobserved wiring / graph conventions inside $\ker(\mathcal R)$. | Any hidden distinction outside $\mathcal F$ requires expanding $\mathcal F$ (e.g. adding $M_2$ probes). |
@@ -2652,7 +2754,7 @@ Define three explicit descriptions of our Section 5–6 finite records:
 Testing our exact TS-R003/TS-R004 demands against weaker operational calculi separates **required mathematical capability** from **familiar $\mathbb C$-Hilbert representation**:
 
 | Quantum Feature | Actually Required By Which Demand? | Does a Weaker Operational Calculus Suffice? |
-|---|---|---|
+| --- | --- | --- |
 | **Additive probabilities** | All statistical response ratios ($\frac{1}{100}, \frac{49}{50}, \frac{32}{25}$). | Needed for probabilistic frequencies (though deterministic subset suffices for pure lag $n_{\mathrm{arr}} = 2$ vs $3$). |
 | **Non-simplicial state space (beyond classical $L^1$)** | **FIRST DEMANDS FAILING IN $L^1$ (`PROVED`):** (1) Section 2 POVM incompatibility ($d \nmid 24\Delta\tau$); (2) Section 6 retarded entanglement witness $\operatorname{Tr}(W_{\mathrm{ent}}\rho) = -\frac{12}{25} < 0$. | **NO classical $L^1$ simplex suffices (`PROVED`):** every $L^1$ theory makes all observables jointly measurable and restricts local retarded channels on separable inputs to $\operatorname{Tr}(W_{\mathrm{ent}}\rho) \ge 0$. |
 | **Complex amplitudes ($\mathbb C$)** | **NOT FORCED BY ANY CURRENT DEMAND (`REFUTED` & `CHECKED`)!** | **Purely REAL $\mathbb Q^{16}$ quantum mechanics ($\mathbb R$-$L^2$, zero $i$!)** reproduces exact retarded arrival ($\mathcal R_{AB}(0)=\mathcal R_{AB}(1)=0, \mathcal R_{AB}(2)=-\frac{32}{25}$) **and** exact entanglement witness $-\frac{12}{25} < 0$ (`CHECKED` in Python below!). |
@@ -2814,7 +2916,7 @@ assert tr(mul(sub(scale(half, eye(8)), outer(phiR)), ptrPAB16(rRi[2]))) == Qi(Fr
 print("ALL TS-R004 EXACT VERIFICATIONS PASSED.")
 ```
 
-10. **New Operads (2) and New Antibodies (2):**
+ 1. **New Operads (2) and New Antibodies (2):**
     * **Operad 1 — Fan-In-Graded Dynamical Propagation Operad ($\mathsf{DynProp}$):** Composes source-conditioned propagation kernels and response tuples $L_s(X, Y)$ while explicitly tracking edge fan-in and control-wire degree, separating sparse dynamical-graph realizations (Model B) from high-fan-in union-graph switchboards (Model A) under resource bounds.
     * **Operad 2 — Cone-Parameterized Operational Comparison Operad ($\mathsf{OpComp}$):** Composes preparations, local interventions, and effects over arbitrary finite operational state cones (classical $L^1$, real $\mathbb R$-$L^2$, complex $\mathbb C$-$L^2$, general GPTs) so every empirical demand is pinned to the weakest operational layer that supports it.
     * **Antibody 1 — Delay-to-Space / Internal-Memory Antibody ($\mathcal A_{\mathrm{delay}}$):** Rejects any inference of intermediate spatial propagation or spatial distance from delayed arrival ($\mathcal R_{AB}(0)=\mathcal R_{AB}(1)=0, \mathcal R_{AB}(2)\neq 0$) alone; mandates testing local $A$-abortability during the delay window and commuting third-locus interception.
@@ -2830,11 +2932,11 @@ print("ALL TS-R004 EXACT VERIFICATIONS PASSED.")
 
 The most important result is not the 32-dimensional quantum circuit. It is the operational equivalence between three ostensibly different descriptions:
 
-- **A:** Fixed geometry with changing internal states.
-- **B:** Changing geometry with state-dependent propagation relations.
-- **C:** Relational comparisons without an explicit geometric carrier.
+* **A:** Fixed geometry with changing internal states.
+* **B:** Changing geometry with state-dependent propagation relations.
+* **C:** Relational comparisons without an explicit geometric carrier.
 
-Gemini has constructed a finite setting in which these descriptions cannot be distinguished by the declared observations. 
+Gemini has constructed a finite setting in which these descriptions cannot be distinguished by the declared observations.
 
 This directly addresses our original concern about the presentation problem.
 
@@ -2845,7 +2947,7 @@ However, we now need to apply the same scrutiny to the quantum carrier, the inte
 ## 1. Claim ledger
 
 | Result | Assessment |
-|---|---|
+| --- | --- |
 | Reversible presentation changes preserve POVM compatibility | **PROVED** |
 | Arbitrary compression preserves incompatibility | **REFUTED** |
 | Delayed response requires a spatial mediator | **REFUTED** |
@@ -2870,6 +2972,7 @@ Define
 \[
 \mathcal O_B^+
 =
+
 \operatorname{span}
 \left\{
 (U^\dagger)^n(I\otimes M)U^n:
@@ -2896,7 +2999,7 @@ U_I\otimes I\in(\mathcal O_B^+)'
 }
 \]
 
-This is a precise characterization of when an internal distinction cannot become externally observable through the declared future dynamics. 
+This is a precise characterization of when an internal distinction cannot become externally observable through the declared future dynamics.
 
 ### A useful additional finite theorem
 
@@ -2958,9 +3061,9 @@ At preparation,
 
 \[
 \rho_{\mathrm{coh}}=
-|+\rangle\langle+|_S,
+|+\rangle\langle+|*S,
 \qquad
-\rho_{\mathrm{mix}}=\frac12I_S.
+\rho*{\mathrm{mix}}=\frac12I_S.
 \]
 
 Therefore,
@@ -2977,7 +3080,7 @@ while
 
 The distinction is invisible to **diagonal source reports**, not all source observations.
 
-At the specified final entangled state, the source marginals do coincide. Gemini must distinguish the initial, intermediate and final observation classes. Its joint source-receiver witness remains useful. 
+At the specified final entangled state, the source marginals do coincide. Gemini must distinguish the initial, intermediate and final observation classes. Its joint source-receiver witness remains useful.
 
 ## 3.2 The \(L^1\) claim remains too broad
 
@@ -2986,7 +3089,7 @@ Gemini concludes that POVM incompatibility and entanglement force a departure fr
 We must distinguish:
 
 | Classical representation | Excluded? |
-|---|---|
+| --- | --- |
 | Fixed simplex with unrestricted classical effects | By the specified incompatibility requirement |
 | Local hidden-variable model satisfying Bell terms | By a suitable Bell violation |
 | Classical contextual model | Not generally |
@@ -3049,7 +3152,7 @@ The two-ship experiment began with local clocks and witnessed comparisons, not a
 We have encountered several different presentation ambiguities.
 
 | Witnessed record | Competing explanations |
-|---|---|
+| --- | --- |
 | Delayed arrival | Spatial propagation or internal memory |
 | Clock-rate change | Geometry or local dynamics |
 | Changed propagation | Dynamical graph or switched interaction |
@@ -3099,13 +3202,13 @@ Declare the terms imposed on the classical competitor.
 
 Distinguish:
 
-- Additive probability.
-- Noncontextuality.
-- Locality.
-- Measurement restrictions.
-- Communication.
-- Independent composition.
-- Hidden-state access.
+* Additive probability.
+* Noncontextuality.
+* Locality.
+* Measurement restrictions.
+* Communication.
+* Independent composition.
+* Hidden-state access.
 
 Identify the exact combination that fails.
 
@@ -3149,8 +3252,8 @@ Determine the least observation space closed under the declared future compariso
 
 Distinguish:
 
-- Exhaustion of a fixed demand family.
-- Exhaustion of all possible future demands.
+* Exhaustion of a fixed demand family.
+* Exhaustion of all possible future demands.
 
 The latter is not established.
 
@@ -3160,10 +3263,10 @@ Return to the original two ships.
 
 Each ship has:
 
-- Its own local clock records.
-- Local intervention records.
-- Sent and received records.
-- Witnessed correspondences with the other ship.
+* Its own local clock records.
+* Local intervention records.
+* Sent and received records.
+* Witnessed correspondences with the other ship.
 
 No global iteration index is initially supplied.
 
@@ -3199,12 +3302,12 @@ The second response must be physically meaningful within the supplied model, not
 
 Require:
 
-- Explicit energy accounting.
-- No hidden external energy reservoir.
-- No external experiment-index oracle.
-- Declared local intervention algebras.
-- Time-homogeneous local transformation laws.
-- Exact forward and reciprocal response receipts.
+* Explicit energy accounting.
+* No hidden external energy reservoir.
+* No external experiment-index oracle.
+* Declared local intervention algebras.
+* Time-homogeneous local transformation laws.
+* Exact forward and reciprocal response receipts.
 
 Separate reciprocal coherence disturbance from actual energy redistribution.
 
@@ -3286,11 +3389,11 @@ Then attack the interpretation.
 
 Does this witness demonstrate:
 
-- Missing correlation information?
-- Missing dynamical information?
-- An insufficient choice of local intervention algebra?
-- An incompatible composition law?
-- A genuine obstruction to combining the supplied theories?
+* Missing correlation information?
+* Missing dynamical information?
+* An insufficient choice of local intervention algebra?
+* An incompatible composition law?
+* A genuine obstruction to combining the supplied theories?
 
 Do not confuse these possibilities.
 
@@ -3304,14 +3407,14 @@ Add capabilities only when an explicit demand fails.
 
 Investigate:
 
-- Context-independent effects.
-- Independent composition.
-- Reversible transformations.
-- Incompatible measurements.
-- Interference.
-- Coherent composition.
-- Local tomography.
-- Reciprocal comparison dynamics.
+* Context-independent effects.
+* Independent composition.
+* Reversible transformations.
+* Incompatible measurements.
+* Interference.
+* Coherent composition.
+* Local tomography.
+* Reciprocal comparison dynamics.
 
 Identify the first obstruction for each competing calculus.
 
@@ -3370,7 +3473,7 @@ No simulated observations presented as physical experiments.
 The following candidate antibodies are now particularly valuable.
 
 | Antibody | Rejects |
-|---|---|
+| --- | --- |
 | **AB-DELAY-SPACE** | Inferring spatial separation from delay alone |
 | **AB-GLOBAL-TICK** | Claiming temporal relationality while supplying global iteration |
 | **AB-CARRIER-PRIVILEGE** | Treating a successful representation as uniquely necessary |
@@ -3401,10 +3504,10 @@ Every claim is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `UNRESOLVED`
 ## 1. Corrected TS-R004 Claim Ledger
 
 | TS-R004 Claim | Correction & Exact Scoped Statement | Status |
-|---|---|---|
+| --- | --- | --- |
 | **1A. Source coherence ($\rho_{\mathrm{coh}}$ vs $\rho_{\mathrm{mix}}$)** | Retract loose claim of unconditional preparation-time indistinguishability. At $n = 0$ and $n = 1$, local source measurement $X_S$ immediately distinguishes them ($\langle X_S\rangle = +1$ vs. $0$). **Exact indistinguishability scope:** (i) for all $n \in \{0,\dots,6\}$, indistinguishable under **all** $(X, M_1, M_2, Y)$-only observables ($\operatorname{Tr}_S\rho_{\mathrm{coh}}(n) = \operatorname{Tr}_S\rho_{\mathrm{mix}}(n)$) and under all source-configuration-diagonal observables $\mathcal A_{\mathrm{diag}, S} \otimes \mathrm{End}(\mathcal H_{X M_1 M_2 Y})$; (ii) **for $n \in \{2, 3, 4, 5, 6\}$**, the full source reduced state itself agrees ($\rho_S^{\mathrm{coh}}(n) = \rho_S^{\mathrm{mix}}(n) = \frac{1}{2}I_S$, $\langle X_S\rangle = 0$ on both), so across $n \in \{2,\dots,6\}$ they are distinguishable strictly by joint source–receiver/mediator comparisons. | `REFUTED` (loose scope) / `PROVED` & `CHECKED` (exact scope) |
-| **1B. Classical $L^1$ exclusion** | Retract blanket claim that incompatibility or entanglement rules out *every* classical probabilistic representation. Explicitly separate 7 properties: **(1) additive probability** ($\mu \ge 0, \sum\mu=1$), **(2) noncontextuality** (operationally equivalent effects/preparations map to identical ontic indicators/distributions), **(3) locality** (factorized response functions $\xi(a,b|M_A,M_B,\lambda)=\xi_A\xi_B$), **(4) measurement restrictions** (epistemic restrictions on accessible classical observables), **(5) communication** (classical signaling between subsystems), **(6) independent composition** ($\Lambda_{AB}=\Lambda_A\times\Lambda_B$ with separable preparations/channels), **(7) hidden-state access** (adversarial conditioning on $\lambda$). **Exact failing conjunctions:** (i) POVM incompatibility ($d\nmid 24\Delta\tau$) refutes **(1) $\land$ (2) $\land$ no-(4)** (unrestricted ontic indicators make all observables jointly measurable; epistemic restrictions (4) can mimic incompatibility unless noncontextuality (2) is enforced); (ii) retarded entanglement/Bell-CHSH generation from separable inputs via mediator $M$ refutes **(1) $\land$ (3) $\land$ (6) $\land$ no-(5) at readout $\land$ no-(7) (measurement independence)**. Dropping any conjunct rescues a classical $L^1$ model. | `REFUTED` (blanket claim) / `PROVED` (exact conjunctions) |
-| **1C. High fan-in in fixed-graph encoding** | Retract claim that Model B $\to$ Model A *requires* $(2+|S|)$-body high-fan-in gates. Any $(2+|S|)$-body gate decomposes into **2-body (fan-in 2)** nearest-neighbor gates by trading fan-in for **depth** (control-relay ticks) and/or **routing ancillas**. **Exact scoped lower bound:** holding logical tick depth strictly $= 1$ *and* forbidding routing ancillas forces fan-in $\ge 2 + k$ for any edge conditioned on $k$ source bits; allowing ancillas and bounded fan-in $2$ forces tick-depth overhead $D \ge \mathrm{dist}_{G_{\mathrm{fix}}}(S, e)$ to relay control from $S$ to switched edge $e$. | `REFUTED` (unconditional necessity) / `PROVED` (scoped tradeoff) |
+| **1B. Classical $L^1$ exclusion** | Retract blanket claim that incompatibility or entanglement rules out *every* classical probabilistic representation. Explicitly separate 7 properties: **(1) additive probability** ($\mu \ge 0, \sum\mu=1$), **(2) noncontextuality** (operationally equivalent effects/preparations map to identical ontic indicators/distributions), **(3) locality** (factorized response functions $\xi(a,b | M_A,M_B,\lambda)=\xi_A\xi_B$), **(4) measurement restrictions** (epistemic restrictions on accessible classical observables), **(5) communication** (classical signaling between subsystems), **(6) independent composition** ($\Lambda_{AB}=\Lambda_A\times\Lambda_B$ with separable preparations/channels), **(7) hidden-state access** (adversarial conditioning on $\lambda$). **Exact failing conjunctions:** (i) POVM incompatibility ($d\nmid 24\Delta\tau$) refutes **(1) $\land$ (2) $\land$ no-(4)** (unrestricted ontic indicators make all observables jointly measurable; epistemic restrictions (4) can mimic incompatibility unless noncontextuality (2) is enforced); (ii) retarded entanglement/Bell-CHSH generation from separable inputs via mediator $M$ refutes **(1) $\land$ (3) $\land$ (6) $\land$ no-(5) at readout $\land$ no-(7) (measurement independence)**. Dropping any conjunct rescues a classical $L^1$ model. | `REFUTED` (blanket claim) / `PROVED` (exact conjunctions) |
+| **1C. High fan-in in fixed-graph encoding** | Retract claim that Model B $\to$ Model A *requires* $(2+ | S | )$-body high-fan-in gates. Any $(2+ | S | )$-body gate decomposes into **2-body (fan-in 2)** nearest-neighbor gates by trading fan-in for **depth** (control-relay ticks) and/or **routing ancillas**. **Exact scoped lower bound:** holding logical tick depth strictly $= 1$ *and* forbidding routing ancillas forces fan-in $\ge 2 + k$ for any edge conditioned on $k$ source bits; allowing ancillas and bounded fan-in $2$ forces tick-depth overhead $D \ge \mathrm{dist}*{G*{\mathrm{fix}}}(S, e)$ to relay control from $S$ to switched edge $e$. | `REFUTED` (unconditional necessity) / `PROVED` (scoped tradeoff) |
 | **1D. Global update parameter $n$** | Retract describing time-homogeneous $U_{\mathrm{tick}}^n$ as temporally relational. Global synchronous $n$ secretly participated in: (i) lockstep application of $U_{\mathrm{tick}}^n$ across all nodes, (ii) defining arrival lags $\mathcal R_{AB}(n)$ and $n_{\mathrm{arr}}$, (iii) synchronizing intervention times ($n=0$ inject, $n=1$ abort, $n=2$ intercept, $n=6$ joint readout), and (iv) evaluating passive reports $p_G, p_Q$ at equal $n$. True elimination of $n$ is performed in Section 3. | `REFUTED` (relational claim) / `PROVED` (audit) |
 
 ---
@@ -3414,14 +3517,16 @@ Every claim is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `UNRESOLVED`
 Let $\mathcal A = \mathrm{Herm}(\mathbb C^D)$ ($\dim_{\mathbb R}\mathcal A = D^2$), $V(0) = V_0 \subseteq \mathcal A$, and $V(k+1) = V(k) + \sum_{j \in J} T_j(V(k))$ for linear Heisenberg pullbacks $T_j(O) = U_j^\dagger O U_j$.
 
 ### 2.1 Finite Stabilization Theorem (`PROVED`)
+
 Since $V(0) \subseteq V(1) \subseteq \dots \subseteq \mathcal A$ is an ascending chain in a finite-dimensional space:
+
 1. If $V(k^* + 1) = V(k^*)$, then $T_j(V(k^*)) \subseteq V(k^*)$ for all $j \in J$, so $V(m) = V(k^*)$ for all $m \ge k^*$ — making $V(k^*)$ the **unique least subspace** containing $V_0$ and closed under all declared transformations $\{T_j\}$.
 2. Strict dimension growth before stabilization enforces finite depth **$k^* \le D^2 - \dim V_0$** (and for a single unitary $U$ with $U^m = I$, $k^* \le m - 1$).
 
 ### 2.2 Exact Closure Depths and Final Dimensions Across Three Two-Ship Models (`CHECKED`)
 
 | Model ($\dim\mathcal A = D^2$) | Initial Space $V_0$ ($\dim$) | Transformation Family $\{T_j\}$ | Depth $k^*$ | Exact Dimension Sequence $[\dim V(0), \dots, \dim V(k^*)]$ | Final $\dim / D^2$ |
-|---|---|---|---:|---|---:|
+| --- | --- | --- | ---: | --- | ---: |
 | **I. $d=4, g=1$ Cyclic Clocks** ($256$) | Ship-$B$ ticks ($4$) | $\{U_{\mathrm{step}}\}$ | $3$ | $[4, 7, 9, 11]$ | $11 / 256$ |
 | **I. $d=4, g=1$ Cyclic Clocks** ($256$) | Full Ship-$B$ ($16$) | $\{U_{\mathrm{step}}\}$ | $3$ | $[16, 28, 36, 44]$ | $44 / 256$ |
 | **I. $d=4, g=1$ Cyclic Clocks** ($256$) | Ship-$B$ ticks ($4$) | $\{U_{\mathrm{step}}, V_{A1}\}$ | $8$ | $[4, 7, 12, 22, 39, 73, 132, 163, 164]$ | $164 / 256$ |
@@ -3435,6 +3540,7 @@ Since $V(0) \subseteq V(1) \subseteq \dots \subseteq \mathcal A$ is an ascending
 | **III. 16D Closed Mediator** ($256$) | Full Ship-$B$ ($4$) | $\{U_{\mathrm{tick16}}, U_{\mathrm{int16}}, Z_M\}$ | $7$ | $[4, 6, 8, 12, 18, 28, 38, 42]$ | $42 / 256$ |
 
 **Exact algebraic explanation of limits (`PROVED`):**
+
 * In Model I, $196 = 4 + 12 \times 16$: the $4$ diagonal $H_B$-projectors are invariant under $U_{\mathrm{step}}$ and all $A$-interventions, leaving $60$ dimensions permanently outside the closure.
 * In Model II, $20 = 2 + 2 \times 9$ (all $9$ Hermitian ops on $\mathbb C^3_A$ coupled to $\{X_B, Y_B\}$, plus $2$ invariant diagonal $H_B$-projectors).
 * In Model III, $42 = 2 + 2 \times (1^2 + 3^2 + 3^2 + 1^2)$ (block-diagonal energy sectors of $(P_A, A, M)$ coupled to $\{X_B, Y_B\}$).
@@ -3446,7 +3552,9 @@ Since $V(0) \subseteq V(1) \subseteq \dots \subseteq \mathcal A$ is an ascending
 ## 3. Eliminating the Global Tick: Local Event Records and Schedule Comparison
 
 ### 3.1 Smallest Finite Local-Event System Without a Global Clock (`PROVED` & `CHECKED`)
+
 Discard the global iteration index $n$ completely. Specify four local events on $(P_A, A, M, B) = \mathbb Q(i)^{16}$ solely through per-ship local sequences and one witnessed message correspondence:
+
 * **Ship $A$'s local record ($a_0 \prec_A a_1$):** $a_0 = U_{\mathrm{int}}$ on $(P_A, A)$ (energy $-\frac{16}{25}$ transferred $P_A \to A$), followed by $a_1 = U_{\mathrm{emit}} = i\mathrm{SWAP}_{AM}$ writing Ship $A$'s excitation onto outgoing message register $M$.
 * **Ship $B$'s local record ($b_0 \prec_B b_1$):** $b_0 = \mathrm{diag}(1, i)_B$ (Ship $B$'s first undisturbed local clock tick, no incoming message), followed by $b_1 = U_{MB}$ (Ship $B$'s reception/clock event interacting with incoming message register $M$).
 * **Witnessed cross-ship correspondence:** $a_1 \prec_{\mathrm{msg}} b_1$ (the message emitted at $a_1$ arrives at $b_1$).
@@ -3454,6 +3562,7 @@ Discard the global iteration index $n$ completely. Specify four local events on 
 Note that $b_0$ is **incomparable** (concurrent) with $a_0$ and $a_1$; no global clock orders them.
 
 ### 3.2 Two Distinct Global Schedules Consistent With Local Records (`PROVED` & `CHECKED`)
+
 * **A. Identical comparisons across distinct schedules:** Consistent with the full event poset ($a_0 \prec a_1 \prec b_1$ and $b_0 \prec b_1$), compare global schedule $\sigma_1 : b_0 \to a_0 \to a_1 \to b_1$ against $\sigma_2 : a_0 \to a_1 \to b_0 \to b_1$. Because $U_{b_0}$ has support disjoint from $(P_A, A, M)$, $[U_{b_0}, U_{a_0}] = [U_{b_0}, U_{a_1}] = 0$, yielding **exact operator equality** $U_{\sigma_1} = U_{\sigma_2}$. Every comparison at $b_0$ ($\mathcal R_{AB} = 0$) and $b_1$ ($\mathcal R_{AB} = +\frac{32}{25}$, $W_{\mathrm{ent}} = -\frac{12}{25}$) is identical across both schedules.
 * **B. Distinguishable comparisons across distinct schedules:** Retain the exact same per-ship local records ($a_0 \prec_A a_1$ and $b_0 \prec_B b_1$) while omitting the cross-ship correspondence between $a_1$ and $b_1$. Compare schedule $\sigma_{\mathrm{pre}} : a_0 \to b_0 \to a_1 \to b_1$ ($a_1$ precedes $b_1$) against $\sigma_{\mathrm{post}} : a_0 \to b_0 \to b_1 \to a_1$ ($b_1$ precedes $a_1$). Because $[U_{a_1}, U_{b_1}] \neq 0$ on the shared register $M$, exact evaluation yields $\mathcal R_{AB}(\sigma_{\mathrm{pre}}) = +\frac{32}{25}$ vs. $\mathcal R_{AB}(\sigma_{\mathrm{post}}) = 0$.
 * **C. Minimal structure required (`PROVED`):** The distinction does **not** require a global clock (`REFUTED` — Case A proves total linear ordering contains pure schedule redundancy). It requires strictly less than a global clock and even less than a full event partial order: it requires **a Mazurkiewicz trace / dependence partial order solely on pairs of noncommuting local transformations** (a composition law modulo commutation of independent/commuting events).
@@ -3483,18 +3592,23 @@ Remove the frozen control register completely. Take two symmetric 2-sub-locus re
 ## 5. Blind Two-Species Universality Test and Its Strongest Non-Gravitational Rival
 
 ### 5.1 Blind Two-Species Test (`PROVED` & `CHECKED`)
+
 Keep the dynamical routing source $S \in \{s, t\}$ ($H_{\mathrm{region}} = 3$) and path $\{X, M_1, M_2, Y\}$. Introduce two structurally different probe species transported by species-blind site-swap and energy-only phase gates (the source reads **zero** classical species label):
+
 * **Species $\alpha$ ($\dim = 2$):** Internal energy $H_\alpha = \mathrm{diag}(1, 2)$, prepared in $|E=2\rangle$.
 * **Species $\beta$ ($\dim = 4$, degenerate spectrum):** Internal energy $H_\beta = \mathrm{diag}(1, 2, 2, 3)$, prepared in the coherent superposition $\frac{3}{5}|2_a\rangle + \frac{4}{5}i|2_b\rangle$ across the degenerate $E = 2$ subspace.
 
 **Checked result (`CHECKED`):** Both Species $\alpha$ and Species $\beta$ exhibit the **exact same** arrival-lag shift $(n_{\mathrm{arr}}^{(s)}, n_{\mathrm{arr}}^{(t)}) = (2, 3)$ under $s \to t$.
 
 ### 5.2 Retained Ordinary Non-Gravitational Rivals and What Excludes Them (`PROVED`)
+
 Agreement across two species **does not** establish gravitational universality (`REFUTED` if claimed). Two ordinary non-gravitational competitors pass this exact finite 2-species test without an index oracle:
+
 1. **Dispersionless refractive medium ($n(s)$ vs $n(t)$):** Two probe species of different internal polarization/multiplet structure propagating through the same material medium experience identical delay shift $2 \to 3$ without any species label.
 2. **Gauge coupling at matched charge-to-energy ratio ($q_\alpha/\Delta E_\alpha = q_\beta/\Delta E_\beta$):** Two structurally distinct charged multiplets sharing the same $q/\Delta E$ experience identical potential/phase shifts.
 
 **Additional demands excluding both rivals (`PROVED`):**
+
 * *To exclude matched-$q/\Delta E$ gauge rivals:* Introduce a **third blind probe** with inverted charge ($q \mapsto -q$) or zero gauge charge ($q = 0$, e.g. neutral internal binding-energy clock) at identical $\Delta E$ — gauge coupling flips sign or vanishes, whereas universal energy coupling retains identical sign and magnitude.
 * *To exclude refractive-medium rivals:* Demand **vacuum/unshieldable propagation** across decoupled interaction sectors (e.g. neutral vs. charged probes inside an evacuated/shielded region) **plus reciprocal stress-energy sourcing** matching the same coupling constant $G$ on the source.
 
@@ -3503,14 +3617,15 @@ Agreement across two species **does not** establish gravitational universality (
 ## 6. Composition-Preserving Translation Audit (Models A, B, C, D)
 
 For the reciprocal two-species system, compare four presentations under **arbitrary composed legal continuations** $\mathcal I_k \circ \dots \circ \mathcal I_1$ from the declared intervention family $\mathcal F$:
+
 * **Model A:** Fixed union carrier $G_{\mathrm{fix}}$ with internal dynamical states (and bounded-fan-in relay ancillas if fan-in $\le 2$ is enforced).
 * **Model B:** Dynamical comparison graph $G(s) = (V, E(s))$ with changing 2-body propagation relations.
 * **Model C:** Pure local event records, Mazurkiewicz trace composition law, and witnessed correspondences (no fixed graph, no global tick).
 * **Model D:** Weaker operational calculus without supplied $\mathbb C$-Hilbert space — tested specifically in two subcases: **D1** (classical $L^1$ simplex under local separable composition) and **D2** (purely real $\mathbb R$-$L^2$ operational cone over $\mathbb Q$).
 
 | Translation | Preserved Comparisons | Forgotten Distinctions | Supplied Terms | Intervention & Composition Correspondence | Resource Costs | Shortest Distinguishing Continuation (if any) | Unresolved Obligations |
-|---|---|---|---|---|---|---|---|
-| **$B \leftrightarrow A$ (unbounded fan-in)** | All $\mathcal R_{XY}$ under **all** composed $\mathcal F$-continuations (`PROVED`). | Absent edge vs. switched-off edge ($B\to A$). | Union graph $G_{\mathrm{fix}}$ + control wires ($B\to A$). | Exact isomorphism of legal continuations on $V$. | Edge bloat $O(|V|^2)$; fan-in $2+k$ at depth $1$. | **None** within declared $\mathcal F$-continuations (distinction disappears!). | Distinguish under node-creation continuations. |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **$B \leftrightarrow A$ (unbounded fan-in)** | All $\mathcal R_{XY}$ under **all** composed $\mathcal F$-continuations (`PROVED`). | Absent edge vs. switched-off edge ($B\to A$). | Union graph $G_{\mathrm{fix}}$ + control wires ($B\to A$). | Exact isomorphism of legal continuations on $V$. | Edge bloat $O( | V | ^2)$; fan-in $2+k$ at depth $1$. | **None** within declared $\mathcal F$-continuations (distinction disappears!). | Distinguish under node-creation continuations. |
 | **$B \to A_{\text{fan-in }2}$ (relay)** | Endpoint statistics at logical ticks. | Single-step locality of edge switch. | Relay ancillas + extra sub-ticks $D \ge \mathrm{dist}(S,e)$. | Composes via sub-tick coarse-graining. | Depth $\times D$ + routing registers. | **Length-2 continuation:** intermediate sub-tick probe reading the relay ancilla bit. | Bounded-depth exact simulation impossible (`PROVED`). |
 | **$A, B \to C$ (relational)** | All local records, noncommuting order effects, and all $\mathcal F$-continuations (`PROVED`). | Global synchronous tick $n$; redundant commuting schedules; graph ontology. | None (strict quotient to Mazurkiewicz traces). | Exact functor on composed legal continuations. | Minimal operational representation. | **None** within declared $\mathcal F$; $C \to A/B$ non-unique without extra probe loci. | Reconstructing multi-node metric from trace lags. |
 | **$A/B/C \to D1$ (local $L^1$)** | Single-trajectory arrival lags $n_{\mathrm{arr}}$ & classical energy ledgers. | Off-diagonal coherence, entanglement, POVM incompatibility. | Ontic simplex $\Lambda$. | Breaks under entangling coherent composition. | Polynomial simplex only for non-entangling sector. | **Length-2 continuation:** separable prep $\xrightarrow{I_A}$ retarded propagation $\xrightarrow{W_{\mathrm{ent}}}$ ($-\frac{12}{25} < 0$). | Cannot recover $W_{\mathrm{ent}} < 0$ under local separable $L^1$. |
@@ -3527,10 +3642,12 @@ Inside our 16D closed reciprocal model of Section 4 (restricted to the exact $H_
 \rho_t \;=\; \frac{1}{4}I_4.
 \]
 Define passive reports over unperturbed steps $k \in \{0, 1\}$:
+
 * $p_G$: all joint energy distributions of $(S_1, S_2, R_1, R_2)$ at $k = 0, 1$;
 * $p_Q$: complete single-party reduced quantum states $\rho_S(k)$ and $\rho_R(k)$ at $k = 0, 1$ (in fact matching even at $k = 2$!).
 
 **Exact Witness Verification (`PROVED` & `CHECKED`):**
+
 1. $p_G(s) = p_G(t)$ across $k \in \{0, 1\}$ (all 4 joint energy outcomes equal $\frac{1}{4}$).
 2. $p_Q(s) = p_Q(t)$ across $k \in \{0, 1, 2\}$ ($\rho_S(k) = \rho_R(k) = \frac{1}{2}I_2$).
 3. **Joint reciprocal comparison $d_{\mathrm{joint}}$:** Receiver applies local energy-conserving intervention $I_R = U_{\mathrm{hop}}^{(R)}$ at $k = 0$, followed by one reciprocal step $U_{\mathrm{rec}}$, and Source reads its **own local energy** $\langle H_{S_1}(1)\rangle$:
@@ -3542,7 +3659,9 @@ Define passive reports over unperturbed steps $k \in \{0, 1\}$:
    (with $\Delta\langle H_{S_2}(1)\rangle = -\frac{288}{625}$, strictly conserving $H_S = 3$; note also that unperturbed $p_G(2)$ splits by $\pm\frac{144}{625}$ at $k = 2$, so the stated passive equivalence holds strictly on $k \in \{0, 1\}$).
 
 ### Adversarial Attack on the Interpretation (`PROVED`)
+
 Testing all five diagnostic hypotheses cleanly separates what this witness **does** and **does not** prove:
+
 1. **Missing correlation information?** **YES (`PROVED`)** — $\rho_s - \rho_t$ is purely an off-diagonal cross-party coherence term erased by passive reports.
 2. **Missing dynamical information?** **YES (`PROVED`)** — static reports $(p_G, p_Q)$ on $k \in \{0, 1\}$ omit the future-faithful pullback $O_{I_R, H_{S_1}}$ of the reciprocal coupling.
 3. **Insufficient local intervention algebra?** **NO (`REFUTED`)** — $I_R$ is strictly local and energy-conserving on $R$, and $H_{S_1}$ is strictly local on $S$.
@@ -3579,6 +3698,7 @@ Testing explicit finite demands across competing operational calculi proves that
 ```
 
 ### Proof of Non-Linearity (Incomparable Branches — `PROVED` & `CHECKED`)
+
 * **Boxworld GPT vs. Real QM ($\mathbb R$-$L^2$):**
   * **Boxworld** satisfies **Local Tomography** (YES) and **Incompatible Measurements** (YES), but **FAILS Reversible Entangling Coherent Composition** (bipartite Boxworld has only local + swap reversible symmetries, so it cannot reversibly generate entanglement from a separable product state via a local mediator).
   * **Real QM ($\mathbb R$-$L^2$)** satisfies **Reversible Entangling Coherent Composition** (YES — verified over pure $\mathbb Q^{16}$ with $W_{\mathrm{ent}} = -\frac{12}{25} < 0$) and **Incompatible Measurements** (YES), but **FAILS Local Tomography** (verified by exact $\mathbb Q$-rank: symmetric 2-rebit matrices have dimension **$10$**, while tensor products of single-rebit symmetric observables $\{I, X, Z\}^{\otimes 2}$ span only dimension **$9$**, missing the real symmetric observable $Y \otimes Y$!).
@@ -3807,9 +3927,10 @@ assert exact_rank_Q(prod_rows) == 9 and exact_rank_Q(prod_rows + [hvec_Q(YY_real
 print("ALL TS-R005 EXACT VERIFICATIONS PASSED.")
 ```
 
-10. **Least justified next lift:** Claiming a unique unification of GR and QM (or forcing complex Hilbert space or continuum spacetime) before testing **three-species blind charge-flip/neutrality universality** together with **local-tomography / multi-source network continuations** on a reciprocal event-trace system.
+ 1. **Least justified next lift:** Claiming a unique unification of GR and QM (or forcing complex Hilbert space or continuum spacetime) before testing **three-species blind charge-flip/neutrality universality** together with **local-tomography / multi-source network continuations** on a reciprocal event-trace system.
 
 ### New Operads (1) and New Antibodies (2)
+
 * **Operad 1 — Trace-Graded Local Continuation Operad ($\mathsf{TraceCont}$):** Reuses CODA/Aleph finite posets to compose local interventions solely via a **Mazurkiewicz dependence relation** (commuting disjoint/independent events collapse into one equivalence class without a global tick $n$), pairing each continuation with its exact future-observation closure $V(k^*)$.
 * **Antibody 1 — Global-Schedule / Reciprocity-Inflation Antibody ($\mathcal A_{\mathrm{sched}}$):** Rejects calling any globally synchronized iteration $U^n$ "temporally relational" until schedule invariance across incomparable events is explicitly checked; and rejects calling reciprocal phase kickback or reciprocal energy hopping "gravitational back-reaction" without blind neutral/charge-flipped universality and vacuum isolation.
 * **Antibody 2 — Linear-Tower / Overbroad-$L^1$ Antibody ($\mathcal A_{\mathrm{tower}}$):** Rejects claiming "classical $L^1$ fails" without listing the exact failing conjunction of `(noncontextuality, locality, independent composition, no-communication, no hidden-state access)`, and rejects any linear-tower inference from "$L^1$ fails" directly to "complex Hilbert space is forced" without passing the incomparable Boxworld vs. $\mathbb R$-$L^2$ branching check.
@@ -3829,7 +3950,7 @@ Carroll geometry arises from the ultra-relativistic contraction of Lorentzian ge
 There are several relevant mathematical directions:
 
 | Research direction | Relevance to our program |
-|---|---|
+| --- | --- |
 | Carroll geometry | Degenerate geometry and causal structure |
 | Newton–Cartan geometry | Alternative organization of temporal and spatial comparisons |
 | Carroll supergravity | Supersymmetric extensions of Carrollian gravitational theories |
@@ -3867,7 +3988,7 @@ And even after repairing this obstruction, the resulting presentation must remai
 That gives us three levels:
 
 | Level | Requirement |
-|---|---|
+| --- | --- |
 | Static adequacy | Preserve the current demand |
 | Compositional adequacy | Preserve legal compositions |
 | Dynamical adequacy | Preserve distinctions exposed by future interventions |
@@ -3883,7 +4004,7 @@ That is a candidate common mathematical nucleus. Whether it is sufficient to rec
 I would run three independent long-horizon investigations using the same compressed evidence packet.
 
 | Investigation | Objective |
-|---|---|
+| --- | --- |
 | **Reconstruction** | Find the weakest common algebra supporting the established comparisons. |
 | **Impossibility** | Prove that the proposed common algebra cannot reconstruct the required physical distinctions. |
 | **Equivalence** | Determine whether existing mathematics already supplies the common structure. |
@@ -3896,9 +4017,9 @@ This is a much better use of Woland's retinue than sequentially refining one mod
 
 Given the models you have been using, I would allocate resources as follows:
 
-- **Fugu Max v2:** One long-horizon reconstruction attempt.
-- **Gemini Neon Extra High:** Independent equivalence and mathematical identification attempt.
-- **DeepSeek Flash:** Inexpensive counterexample search and finite verification.
+* **Fugu Max v2:** One long-horizon reconstruction attempt.
+* **Gemini Neon Extra High:** Independent equivalence and mathematical identification attempt.
+* **DeepSeek Flash:** Inexpensive counterexample search and finite verification.
 
 I would reserve Muse for consolidating the surviving mathematics into Lean and the existing papers.
 
@@ -3988,17 +4109,17 @@ Generalize only where justified.
 
 Preserve and exploit the following acquisitions:
 
-- Unequal elapsed clock counts do not uniquely determine curvature.
-- Delayed response does not uniquely determine spatial propagation.
-- Scalar transport records do not determine oriented holonomy.
-- Fixed-background quantum circuits can reproduce certain purported gravitational quantum signatures.
-- Finite dynamical graphs can be encoded into fixed union graphs with internal controls.
-- Coherent control of propagation does not establish a superposition of geometries.
-- Noncommuting effects do not automatically establish incompatible instruments.
-- Nonclassical correlations do not uniquely force complex Hilbert space.
-- Time-homogeneous dynamics do not eliminate a supplied global iteration parameter.
-- Equal total source energy does not establish equality of future receiving comparisons.
-- A finite family of successful comparisons does not establish universal physical coupling.
+* Unequal elapsed clock counts do not uniquely determine curvature.
+* Delayed response does not uniquely determine spatial propagation.
+* Scalar transport records do not determine oriented holonomy.
+* Fixed-background quantum circuits can reproduce certain purported gravitational quantum signatures.
+* Finite dynamical graphs can be encoded into fixed union graphs with internal controls.
+* Coherent control of propagation does not establish a superposition of geometries.
+* Noncommuting effects do not automatically establish incompatible instruments.
+* Nonclassical correlations do not uniquely force complex Hilbert space.
+* Time-homogeneous dynamics do not eliminate a supplied global iteration parameter.
+* Equal total source energy does not establish equality of future receiving comparisons.
+* A finite family of successful comparisons does not establish universal physical coupling.
 
 Do not rediscover these results unless needed to expose a flaw.
 
@@ -4032,15 +4153,15 @@ Do not assume that each capability requires a distinct mathematical carrier.
 
 Consider, as competing realizations rather than predetermined answers:
 
-- Relational and operational quantum mechanics.
-- Generalized probabilistic theories.
-- Observable and operator algebras.
-- Process matrices and quantum combs.
-- Causal and event structures.
-- Groupoids and higher composition structures.
-- Discrete differential geometry and Regge calculus.
-- Lorentzian, Newton–Cartan and Carroll geometry.
-- Quantum reference-frame transformations.
+* Relational and operational quantum mechanics.
+* Generalized probabilistic theories.
+* Observable and operator algebras.
+* Process matrices and quantum combs.
+* Causal and event structures.
+* Groupoids and higher composition structures.
+* Discrete differential geometry and Regge calculus.
+* Lorentzian, Newton–Cartan and Carroll geometry.
+* Quantum reference-frame transformations.
 
 Investigate whether one of these already supplies the required common structure.
 
@@ -4082,21 +4203,21 @@ These must preserve explicitly declared comparisons and legal compositions.
 
 Distinguish:
 
-- Exact descent.
-- Approximation.
-- Parameter limit.
-- Representation change.
-- Added physical law.
+* Exact descent.
+* Approximation.
+* Parameter limit.
+* Representation change.
+* Added physical law.
 
 Determine whether the reconstruction recovers any genuinely characteristic result of each theory.
 
 At minimum, address:
 
-- Bell-type local-to-global obstruction.
-- Interference or coherent composition.
-- Relational clock comparisons.
-- Ordered closed-loop transport.
-- Reciprocal source-receiver response.
+* Bell-type local-to-global obstruction.
+* Interference or coherent composition.
+* Relational clock comparisons.
+* Ordered closed-loop transport.
+* Reciprocal source-receiver response.
 
 A construction that simply stores all these structures independently is not a successful reconstruction.
 
@@ -4108,10 +4229,10 @@ Try to eliminate every primitive you introduced.
 
 For every allegedly necessary structure, either:
 
-- Prove necessity over a declared comparison class.
-- Produce a separating witness.
-- Exhibit an equivalent weaker realization.
-- Mark necessity unresolved.
+* Prove necessity over a declared comparison class.
+* Produce a separating witness.
+* Exhibit an equivalent weaker realization.
+* Mark necessity unresolved.
 
 Do not infer physical necessity from mathematical convenience.
 
@@ -4163,7 +4284,7 @@ The goal is closure, not fluent continuation.
 I would establish these stopping conditions before running the models.
 
 | Outcome | Accept as a successful sprint? |
-|---|---|
+| --- | --- |
 | A common algebra with faithful reconstruction maps | Yes |
 | Identification of an existing algebra that already does the job | Yes |
 | A rigorous incompatibility theorem | Yes |
@@ -4198,7 +4319,7 @@ This is Gemini's response to the reciprocal-comparison investigation, not the Gr
 ## 1. What we should retain
 
 | Result | Assessment | Research value |
-|---|---|---|
+| --- | --- | --- |
 | Finite future-observation closure | **PROVED** | Very high |
 | Elimination of redundant global schedules | **PROVED — scoped** | Very high |
 | Reciprocal energy redistribution | Valid finite construction | High |
@@ -4209,7 +4330,7 @@ This is Gemini's response to the reciprocal-comparison investigation, not the Gr
 | Necessity of a particular common algebra | Not established | Open |
 | Gravitational reconstruction | Not established | Open |
 
-Gemini has correctly retracted several earlier overclaims and now explicitly acknowledges that its joint obstruction does not establish a fundamental contradiction between GR and QM. 
+Gemini has correctly retracted several earlier overclaims and now explicitly acknowledges that its joint obstruction does not establish a fundamental contradiction between GR and QM.
 
 ## 2. The most important acquisition for Anomalon
 
@@ -4233,7 +4354,7 @@ uv\sim vu
 
 whenever exchanging the two operations preserves the relevant comparisons.
 
-Gemini demonstrates that different global schedules can produce exactly the same operator, while removing a necessary message-order relation permits distinguishable outcomes. 
+Gemini demonstrates that different global schedules can produce exactly the same operator, while removing a necessary message-order relation permits distinguishable outcomes.
 
 This gives us a mathematical reason not to retain a universal ordering of events when it contributes no observable distinction.
 
@@ -4248,7 +4369,7 @@ s\sim_{\mathcal D,\mathcal F}t
 
 Two states remain indistinguishable under every declared legal continuation.
 
-Gemini's finite observation-space calculations give us a terminating way to investigate this equivalence in finite-dimensional quantum systems. 
+Gemini's finite observation-space calculations give us a terminating way to investigate this equivalence in finite-dimensional quantum systems.
 
 These three objects are not independent discoveries. They appear to be different aspects of the same demand-relative equivalence calculus we have been developing in Aleph.
 
@@ -4298,10 +4419,10 @@ Q=S/{\equiv}
 
 is the coarsest quotient preserving:
 
-- Every declared comparison.
-- Every legal continuation.
-- Enabledness of partial transformations.
-- Every comparison following a legal continuation.
+* Every declared comparison.
+* Every legal continuation.
+* Enabledness of partial transformations.
+* Every comparison following a legal continuation.
 
 The proof is short. If two states have identical response profiles, applying the same enabled transformation to both leaves their remaining response profiles identical. Conversely, any quotient preserving comparisons and legal transformations must preserve every finite continuation by induction.
 
@@ -4333,7 +4454,7 @@ A local intervention at the receiver followed by reciprocal evolution reportedly
 \Delta E=\frac{288}{625}.
 \]
 
-The witness is particularly useful because the distinguishing observation is a local energy measurement at the source. 
+The witness is particularly useful because the distinguishing observation is a local energy measurement at the source.
 
 However, the underlying distinction is already present in the joint quantum state. Indeed,
 
@@ -4393,7 +4514,7 @@ for two rebits and their product-observation span.
 
 That excludes standard real quantum composition under a local-tomography requirement.
 
-It does not establish that complex quantum mechanics is the unique remaining operational theory. Other generalized probabilistic theories must still be considered. 
+It does not establish that complex quantum mechanics is the unique remaining operational theory. Other generalized probabilistic theories must still be considered.
 
 ### C. Additional species do not necessarily identify gravity
 
@@ -4420,7 +4541,7 @@ There is a candidate worth investigating, although its novelty is completely une
 I would provisionally describe its components as follows:
 
 | Component | Mathematical role |
-|---|---|
+| --- | --- |
 | Difference | Witnessed distinction |
 | Comparison | Accessible observation |
 | Transformation | Legal modification |
@@ -4434,11 +4555,11 @@ I would provisionally describe its components as follows:
 
 Notice what is absent from this list:
 
-- A fundamental metric.
-- A fundamental wavefunction.
-- A fundamental global time.
-- A fundamental spatial dimension.
-- A fundamental complex scalar field.
+* A fundamental metric.
+* A fundamental wavefunction.
+* A fundamental global time.
+* A fundamental spatial dimension.
+* A fundamental complex scalar field.
 
 Those might emerge as representations of particular capabilities. Alternatively, some may prove independently necessary.
 
@@ -4449,7 +4570,7 @@ This candidate nucleus is close enough to existing operational, algebraic and be
 ## 7. Where I would stop the walk
 
 | Investigation | Status |
-|---|---|
+| --- | --- |
 | TS-R001–R005 | Freeze and consolidate |
 | Cyclic clock arithmetic | Sufficient for current purposes |
 | Fixed/dynamical graph equivalence | Retain |
@@ -4520,9 +4641,8 @@ That is considerably narrower than where we began.
 
 It is also sufficiently concrete to justify a few powerful, independent, long-horizon model calls rather than six months of sequential prompting.
 
-**Verification boundary:** I reviewed the full TS-R005 response and its mathematical constructions. Independent numerical execution was unsuccessful, so I am not certifying its reported numerical receipts. The decision to freeze the walk and prioritize behavioral equivalence is my research recommendation, not an established necessity theorem. No repository changes have been made.
+**Verification boundary:** I reviewed the full TS-R005 response and its mathematical constructions. Independent numerical execution was unsuccessful, so I am not certifying its reported numerical receipts. The decision to freeze the walk and prioritize behavioral equivalence is my research recommendation, not an established necessity theorem. No repository changes have been made
 ---
-
 
 ## R
 
@@ -4560,7 +4680,9 @@ Before selecting the strongest nucleus, three materially distinct architectures 
 ## 2. Capability Dependencies and Attack on Existing Mathematics
 
 ### 2.1 Capability Dependency Structure (`PROVED` & `CHECKED`)
+
 Capabilities **A–H** form a **branching partial order, not a linear tower**:
+
 * **Minimal spine:** $\mathbf A \to \mathbf B \to \mathbf C$, with $\mathbf D \to \mathbf E \to \mathbf H$ branching from $\mathbf C$.
 * **Incomparable branches above $(\mathbf A, \mathbf B, \mathbf C, \mathbf D, \mathbf E)$:**
   * *Classical Geometric Branch* ($\mathbf G + \mathbf H$ without $\mathbf F$): Simplicial $L^1$ cone + non-abelian groupoid holonomy + classical reciprocal updates (zero interference, zero Bell violation).
@@ -4570,7 +4692,7 @@ Capabilities **A–H** form a **branching partial order, not a linear tower**:
 ### 2.2 Audit of the Nine Existing Mathematical Traditions (`PROVED`)
 
 | Mathematical Tradition | What It Already Supplies to $\mathcal K$ | Remaining Obstruction / Excess Assumption |
-|---|---|---|
+| --- | --- | --- |
 | **Relational & operational QM** | Capabilities **A–F, H** and state-update instruments. | Supplies $\mathbb C$-Hilbert space & tensor products upfront; no intrinsic causal geometry. |
 | **Generalized probabilistic theories (GPTs)** | **Exact state-cone / effect-space half of $\mathcal K$** without assuming Hilbert space. | Supplies no intrinsic non-abelian transport geometry or gravitational dynamics. |
 | **Observable & operator algebras** | Heisenberg pullback $T^*(O)$, commutant characterization $(\mathcal O^+)'$, finite closure $V(k^*)$. | Assumes associative $*$-algebra structure stronger than a bare GPT effect space. |
@@ -4604,7 +4726,7 @@ Capabilities **A–H** form a **branching partial order, not a linear tower**:
 ## 4. Attacking Our Own Strongest Candidate ($\mathcal K$): Primitive Elimination Audit (`PROVED` & `CHECKED`)
 
 | Primitive in $\mathcal K(\mathcal D)$ | Elimination Attempt & Exact Verdict | Status |
-|---|---|---|
+| --- | --- | --- |
 | **Witnessed irreflexive difference ($\neq$)** | Cannot be eliminated: without at least two distinguishable outcomes, every demand is trivial ($\ker(d) = S \times S$). | **Necessary (`PROVED`)** |
 | **Effect-space linear closure $V^*$** | Cannot be eliminated for finite statistical demands: any presentation $p$ through which all $\mathcal M_0$ and $\mathbb M(\Sigma, I)$ descend must satisfy $\ker(p) \subseteq (V^*)^\perp$ (universal property). | **Necessary (`PROVED`)** |
 | **Mazurkiewicz trace monoid $\mathbb M(\Sigma, I)$** | Global clock $n$ **eliminated** (TS-R005 §3 Case A); total event partial order **weakened** to dependence only on noncommuting pairs (Case B: $[U_{a_1}, U_{b_1}]\neq 0$). Cannot eliminate order on noncommuting pairs. | **Minimal (`PROVED`)** |
@@ -4617,6 +4739,7 @@ Capabilities **A–H** form a **branching partial order, not a linear tower**:
 ## 5. Required Final Deliverable (Items 1–10)
 
 ### 1. The Strongest Common Mathematical Nucleus
+
 The **Contextual Quotient Effect-Trace Nucleus**
 \[
 \mathcal K(\mathcal D) \;=\; \Big(\,\bar{\mathcal C} \subset (V^*)^*,\;\; \bar{\mathbb M} = \mathbb M(\Sigma, I)/{\sim_{V^*}},\;\; V^* = V(k^*)\,\Big),
@@ -4624,21 +4747,27 @@ The **Contextual Quotient Effect-Trace Nucleus**
 where $V(0) = \mathrm{span}_{\mathbb R}(\mathcal M_0)$, $V(k+1) = V(k) + \sum_{T \in \Sigma} T^*(V(k))$, stabilization occurs at finite depth $k^* \le \dim\mathcal E - \dim V(0)$, $\bar{\mathcal C} = \pi_{V^*}(\mathrm{conv}(S))$ is the quotient operational state cone, and $\bar{\mathbb M}$ is the quotient Mazurkiewicz trace monoid acting faithfully on $V^*$ (`PROVED`).
 
 ### 2. Minimal Supplied Terms
+
 Four finite operational inputs — **no manifold, no global clock, no Hilbert space, no probability measure assumed a priori** (`PROVED`):
+
 1. A set of preparations $S$ and finite declared comparison functionals $\mathcal M_0$ witnessing irreflexive differences ($M(s) \neq M(t)$) inside a finite-dimensional real effect space $\mathcal E$.
 2. A finite alphabet of legal local interventions $\Sigma = \{T_j\}$ acting by linear pullback $T_j^* : \mathcal E \to \mathcal E$.
 3. A symmetric independence/commutation relation $I \subseteq \Sigma \times \Sigma$ ($T_i^* T_j^* = T_j^* T_i^*$ on $V^*$ for $(T_i, T_j) \in I$).
 4. Explicit local energy/charge conservation functionals (when testing closed reciprocal dynamics) and explicitly declared admissibility terms for competing realizations (no-oracle condition, bounded fan-in, locality).
 
 ### 3. Relationship to Existing Mathematics
+
 **No new algebra is introduced (`PROVED`).** $\mathcal K(\mathcal D)$ is the exact overlap of:
+
 * **Generalized Probabilistic Theories** (convex state cone $\bar{\mathcal C}$ and dual effect space $V^*$),
 * **Mazurkiewicz Trace Theory / Event Structures** (composition modulo commutation $\mathbb M(\Sigma, I)$ without a global clock),
 * **Myhill–Nerode / Future-Faithful Behavioral Quotients** ($\ker(\pi_{V^*}) = (V^*)^\perp$ as the unique coarsest contextual congruence).
 
 ### 4. Strongest Exact Reconstruction Theorem Available (`PROVED` & `CHECKED`)
+
 **Theorem (Anomalon Convergence & Reconstruction Bounds):**  
 Let $\mathcal D = (S, \mathcal M_0, \Sigma, I)$ be any finite operational comparison system with $\dim\mathcal E = N < \infty$.
+
 1. *(Exact Universal Descent):* $V(k)$ stabilizes at finite depth $k^* \le N - \dim V(0)$ to $V^*$, and a presentation $p : S \to Y$ supports every declared comparison in $\mathcal M_0$ and every composed continuation $w \in \mathbb M(\Sigma, I)$ **if and only if** $\ker(p) \subseteq \ker(\pi_{V^*}) = (V^*)^\perp$ (equivalently, $p$ factors uniquely through $\mathcal K(\mathcal D)$).
 2. *(Exact Classification of the Three Target Maps from $\mathcal K$):*
    * **$\mathcal K \to \text{Classical Probability}$:** **Exact descent** iff $\bar{\mathcal C}$ is a simplex; otherwise requires a **lossy dephasing projection** or **parameter limit** ($\hbar \to 0$).
@@ -4647,19 +4776,25 @@ Let $\mathcal D = (S, \mathcal M_0, \Sigma, I)$ be any finite operational compar
 3. *(Joint Finite Realizability — Non-Product Witness):* All five reconstruction targets (Bell-CHSH $= \frac{14}{5} > 2$ from a separable state, coherent interference contrast $\frac{24}{25}$, relational clock desynchronization, non-abelian closed-loop holonomy $[\Gamma_A, \Gamma_B] \neq 0$ flat at $g = 0$, and reciprocal energy redistribution $\Delta\langle H_{S_1}\rangle = +\frac{24}{25}$ with joint passive-report obstruction $+\frac{288}{625}$) are simultaneously realized inside **one single 4-dimensional coupled nucleus $\mathcal K_{\mathrm{wit}}$** (`CHECKED`).
 
 ### 5. Strongest Countermodel Against Extension (`PROVED` & `CHECKED`)
+
 A **dual countermodel** blocks any over-extension of the reconstruction theorem in both directions:
+
 1. **Against unique $\mathbb C$-Hilbert space ($\mathbb Q^4$ Real Countermodel $O_{\mathrm{rec}}$):** Replacing $U_{\mathrm{hop}}$ with the strictly real orthogonal rotation $O_{\mathrm{hop}} = \begin{pmatrix} 3/5 & -4/5 \\ 4/5 & 3/5 \end{pmatrix}$ and $I_S$ with $J_S = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \otimes I_2$ over **pure $\mathbb Q^4$ (zero complex numbers!)** reproduces **every single signature** of $\mathcal K_{\mathrm{wit}}$: CHSH $= \frac{14}{5} > 2$, interference & reciprocal energy shift $\frac{24}{25}$, non-abelian holonomy $[\Gamma_{A,\mathbb R}, \Gamma_{B,\mathbb R}] \neq 0$ (flat at $g = 0$), and full 10D real closure $k^* = 4, [3, 4, 5, 8, 10]$ — while failing 2-rebit local tomography ($9 < 10$, missing $Y \otimes Y$).
 2. **Against unique gravitational geometry (Fixed-Background Non-Gravitational Circuit + Non-Gravitational Universal Rivals):** The exact same 4D matrix $U_{\mathrm{rec}}$ is a flat-space 2-qubit controlled-Z optical/spin circuit; and even blind 2-species propagation lag shifts $(2 \to 3)$ are reproduced by a dispersionless refractive medium or a matched-$q/\Delta E$ gauge coupling without any spacetime curvature.
 
 ### 6. Exact Obstruction Preventing Further Reconstruction (`UNRESOLVED`)
+
 Two sharp, non-notational obstructions halt further reconstruction at $\mathcal K(\mathcal D)$:
+
 1. **The Physical-Law / Universality Obstruction:** No purely kinematical or operational composition law on a finite comparison nucleus $\mathcal K$ can distinguish **universal spin-2 gravitational mediation** from a tuned local quantum circuit, refractive medium, or matched-$q/\Delta E$ gauge interaction without **empirical input** (blind charge-flipped/neutral multi-species universality + unshieldable vacuum propagation + calibrated reciprocal stress-energy coupling).
 2. **The Closed-Region Local-Conservation vs. Dynamical-Frame Obstruction:** Reconciling **strict local energy conservation** (no hidden external reservoir $R$ and no frozen source control), **finite-resolution gravitating reference clocks** (no ideal unbounded $[T, H] = i\hbar I$), **selective CP instruments**, and **universal multipole coupling to local energy-momentum** inside a single closed finite trace system without violating causality or freezing dynamics via charge factorization (TS-R004 §3) remains **`UNRESOLVED`**.
 
 ### 7. Shortest Justified Next Lift (Single Concrete Stop-Condition Test)
+
 **If and only if** the investigation is ever resumed beyond this closure: construct **one** finite closed trace system with **three blind probe species** ($+q$, $-q$, and neutral $q = 0$ at equal $\Delta E$), **two extended 2-node gravitating regions** (passing the TS-R004 §3 charge-factorization check via internal multipole redistribution), and **2-rebit local-tomography / multi-source network continuations**, and test whether any finite bounded-fan-in local realization exists with reciprocal coupling. Do **not** lift to continuum manifolds or field equations before this single finite test is settled.
 
 ### 8. Finite Executable Witness for the Principal Result (`CHECKED`, Pure Stdlib, Zero Floats)
+
 ```python
 """ANOMALON GRAND CONVERGENCE — Exact 4D Nucleus Witness & Pure-Real Countermodel (Zero Floats)."""
 from fractions import Fraction
@@ -4796,6 +4931,7 @@ print("ANOMALON GRAND CONVERGENCE WITNESS & COUNTERMODEL: 100% PASSED.")
 ```
 
 ### 9. Concise Lean 4 Formalization Target (`UNRESOLVED` mechanically; ready for Mathlib4)
+
 ```lean
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.LinearAlgebra.Matrix.Trace
@@ -4856,6 +4992,7 @@ end Anomalon.GrandConvergence
 > **2. Joint Realizability & Map Classification [`PROVED` & `CHECKED`].** Capabilities A–H form a **branching partial order**, not a linear tower (e.g., Boxworld satisfies local tomography but lacks reversible entangling composition; real quantum mechanics $\mathbb R$-$L^2$ satisfies reversible entangling composition but fails 2-rebit local tomography, $9 < 10$). Inside a single 4-dimensional coupled energy-conserving nucleus $\mathcal K_{\mathrm{wit}}$ over $\mathbb Q(i)$, **all five** reconstruction targets coexist without contradiction: Bell–CHSH violation ($14/5 > 2$ from a separable state), coherent interference (contrast $24/25$ vs. $0$ dephased), relational clock desynchronization, ordered non-abelian closed-loop holonomy ($[\Gamma_A, \Gamma_B] \neq 0$, flat at $g = 0$), and reciprocal source–receiver energy redistribution ($\Delta\langle H_{S_1}\rangle = 24/25$, with passive-report obstruction $p_G(s)=p_G(t), p_Q(s)=p_Q(t), d_{\mathrm{joint}}(s)-d_{\mathrm{joint}}(t) = 288/625$). From $\mathcal K$, classical probability is an exact descent iff $\bar{\mathcal C}$ is simplicial (otherwise a lossy projection or $\hbar \to 0$ limit); discrete causal order, clock comparisons, and loop holonomy descend exactly via $\bar{\mathbb M}$, while Lorentzian metric dynamics and Einstein equations require added physical laws.
 >
 > **3. Scoped Nonidentifiability & Countermodels [`PROVED` & `CHECKED`].** No unification of physical GR and QM is established, and no unique carrier is owed by current finite demands:
+>
 > * *(Quantum-carrier nonidentifiability):* A strictly real $\mathbb Q^4$ orthogonal model $O_{\mathrm{rec}}$ (zero complex numbers) reproduces all five signatures of $\mathcal K_{\mathrm{wit}}$ identically (CHSH $= 14/5$, shift $24/25$, $[\Gamma_{A,\mathbb R}, \Gamma_{B,\mathbb R}] \neq 0$, closure $[3,4,5,8,10]$); selecting $\mathbb C$-$L^2$ requires added local-tomography or independent-source network demands.
 > * *(Geometric-carrier nonidentifiability):* Fixed union graphs with internal controls (Model A), dynamical propagation graphs (Model B), and purely relational trace records (Model C) admit exact composition-preserving translations on fixed finite vertex sets unless bounded fan-in/depth or node creation is enforced; and internal memory vs. intermediate propagation is nonidentifiable from delay alone without abort/interception tests.
 > * *(Gravitational nonidentifiability):* $U_{\mathrm{rec}}$ is indistinguishable from a flat-space controlled-Z circuit, and blind 2-species lag universality is matched by dispersionless media and matched-$q/\Delta E$ gauge rivals.
@@ -4872,8 +5009,8 @@ More importantly, it connects directly to your original idea concerning the \(L^
 
 Opus reduces the problem to two operations:
 
-- **Comparison:** \(a\circ b\)
-- **Response:** \(\{a,b\}\)
+* **Comparison:** \(a\circ b\)
+* **Response:** \(\{a,b\}\)
 
 Their relationship is:
 
@@ -4881,12 +5018,13 @@ Their relationship is:
 \boxed{
 c\circ(a\circ x)-a\circ(c\circ x)
 =
+
 -\lambda\{\{c,a\},x\}
 }
 \]
 
 | Regime | Constant | Structure |
-|---|---:|---|
+| --- | ---: | --- |
 | Classical mechanics | \(\lambda=0\) | Poisson algebra with associative comparison |
 | Quantum mechanics | \(\lambda=\hbar^2/4\) | Jordan–Lie algebra |
 | Third algebraic possibility | \(\lambda<0\) | Excluded under the supplied finite-dimensional positivity assumptions |
@@ -4902,7 +5040,7 @@ Kapustin's 2013 work independently supports this direction: complex numbers and 
 I executed Opus's Python locally.
 
 | Check | Result |
-|---|---|
+| --- | --- |
 | All 23 supplied tests | **PASS** |
 | 1,000 polynomial triples testing Leibniz, Jacobi and compatibility | **PASS** |
 | Classical–quantum composition contradictions | **144/729** |
@@ -5098,7 +5236,7 @@ Push this as far as possible in one response.
 They are attacking the same problem from materially different directions:
 
 | Gemini | Opus |
-|---|---|
+| --- | --- |
 | Action differences | Observable algebra |
 | Proper time and phase | Comparison and response |
 | Gravitational interaction histories | Compatibility of composition |
@@ -5118,6 +5256,7 @@ If those two residuals turn out to be related through a physically meaningful co
 Every principal claim is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, or `UNRESOLVED`.
 
 ### Audit Absorption
+
 The independent audit of the Grand Convergence I 4D toy model is accepted in full: on the 4D logical sector, the partial sub-energies $H_{S_1} + H_{R_1}$ were not conserved by $U_{\mathrm{rec}}$ ($4 \mapsto 68/25$ on $|00\rangle$, since $U_{\mathrm{hop}}$ conserved $H_{S_1}+H_{S_2}$ rather than $H_{S_1}$ alone), the toy clock did not realize genuine relativistic differential aging, and the CHSH violation occurred after entangling $|++\rangle$. That finite-circuit basin is retired completely.
 
 ---
@@ -5138,7 +5277,7 @@ Let two relationally defined systems $A$ and $B$ (each including its local prepa
 2. **Exact Schwinger–Keldysh Decomposition & 4-Cycle Phase Cohomology Obstruction (`PROVED` & `CHECKED`):**  
    Tracing out the quantized gravitational field gives the exact reduced $4 \times 4$ matter density matrix
    \[
-   \big(\rho_{AB}\big)_{ab,\,a'b'} \;=\; \frac{1}{4}\exp\!\Big(i\,\Phi_{\mathrm{SK}}(ab; a'b') - \Gamma_{\mathrm{rad}}(ab; a'b')\Big),
+   \big(\rho_{AB}\big)*{ab,\,a'b'} \;=\; \frac{1}{4}\exp\!\Big(i\,\Phi*{\mathrm{SK}}(ab; a'b') - \Gamma_{\mathrm{rad}}(ab; a'b')\Big),
    \]
    where $\Gamma_{\mathrm{rad}}(ab; a'b') = (a-a')^2\Gamma_A + (b-b')^2\Gamma_B + (a-a')(b-b')\Gamma_{AB}$ is the on-shell transverse-traceless (TT) gravitational bremsstrahlung decoherence ($\Gamma_A, \Gamma_B \ge 0$ strictly **only** when $k_\mu T^{\mu\nu} = 0$ includes the apparatus!), and the causal phase decomposes canonically into a **symmetric pure-action part** and an **antisymmetric causal-asymmetry part**:
    \[
@@ -5178,7 +5317,9 @@ Let two relationally defined systems $A$ and $B$ (each including its local prepa
 ## 2. Explicit Derivation From All Three Physical Directions (Demands 1, 2, 3, 5, 6)
 
 ### 2.1 Direction A: Relativistic Proper-Time & Einstein–Hilbert Action (No Double Counting) — `PROVED` & `CHECKED`
+
 With signature $(-,+,+,+)$, $g_{00} = -(1 + 2\Phi/c^2)$ ($h_{00} = -2\Phi/c^2$), and total Newtonian potential $\Phi = \Phi_A + \Phi_B$ ($\Phi_A(\mathbf x_B) = -Gm_A/r$, $\Phi_B(\mathbf x_A) = -Gm_B/r$):
+
 1. **Matter proper-time action alone:** $S_m = -mc^2\int d\tau = -mc^2\int\sqrt{-g_{\mu\nu}\dot x^\mu\dot x^\nu/c^2}\,dt \approx \int (-mc^2 - m\Phi)\,dt$. Summing *both* particles' proper-time interaction terms over duration $T$ gives
    \[
    S_{m,A}^{\mathrm{cross}} + S_{m,B}^{\mathrm{cross}} \;=\; (-m_A\Phi_B - m_B\Phi_A)\,T \;=\; +\frac{2Gm_A m_B}{r}\,T,
@@ -5196,13 +5337,16 @@ With signature $(-,+,+,+)$, $g_{00} = -(1 + 2\Phi/c^2)$ ($h_{00} = -2\Phi/c^2$),
    Because $m_A\delta\tau_A = m_B\delta\tau_B$ in the static symmetric limit, evaluating *one* particle's proper-time shift $-m_A c^2\delta\tau_A$ (the Christodoulou–Rovelli probe expression) numerically matches $S_{\mathrm{tot}}^{\mathrm{cross}}$, whereas summing both proper-time actions without $S_{\mathrm{EH}}$ fails by $2\times$.
 
 ### 2.2 Direction B: Quantum Mechanical Interference, Cocycle Invariance & Clock Comparison — `PROVED` & `CHECKED`
+
 In the adiabatic path-integral/stationary-phase regime ($\Gamma_{\mathrm{rad}} \to 0$, $\Phi_{\mathrm{asym}} = 0$), the four recombined branches acquire phases $e^{iS_{ab}/\hbar}$, yielding $|\Psi\rangle = \frac{1}{2}\sum_{a,b} e^{iS_{ab}/\hbar}|a\rangle_A|b\rangle_B$.
+
 * **Elimination of arbitrary local phases (Demand 2):** Under arbitrary independent single-branch rephasings/local potentials $S_{ab} \mapsto S_{ab} + \alpha_a + \beta_b$ (corresponding to local diagonal unitaries $U_A \otimes U_B$), $\Delta S = S_{00}+S_{11}-S_{01}-S_{10}$ is **strictly invariant** (`CHECKED`).
 * **What $\Delta S$ preserves vs. forgets:**
   * *Preserves:* Pure-state concurrence $C = |\sin(\Delta S / 2\hbar)|$, single-arm interferometric visibility $V_A = V_B = |\cos(\Delta S / 2\hbar)|$ (complete collapse of local interference at $\Delta S = \pi\hbar$), and the mixed relativistic proper-time difference $\Delta\tau_{A,\mathrm{mixed}} := (\tau_{00} + \tau_{11} - \tau_{01} - \tau_{10})_A = -\Delta S / (m_A c^2)$ (which equals $\sim t_P$ when $m_A \sim m_P = \sqrt{\hbar c/G}$ and $\Delta S/\hbar \sim 1$).
   * *Forgets:* Local single-branch phases $(\alpha_a, \beta_b)$, absolute clock offsets, causal asymmetry $\Phi_{\mathrm{asym}}$ (whether $A$ acted before $B$ or mutually), and radiation/field entanglement $\Gamma_{\mathrm{rad}}$.
 
 ### 2.3 Direction C: Linearized Quantum Gravity, Apparatus Conservation & First Relativistic ($1\mathrm{PN}$ + Retarded) Corrections — `PROVED` & `CHECKED`
+
 Integrating out $h_{\mu\nu}$ in de Donder gauge ($\partial^\nu \bar h_{\mu\nu} = 0$) yields the Feynman–Vernon influence functional $\langle 0|U^\dagger[T']U[T]|0\rangle = \exp(i\Phi_{\mathrm{SK}} - \Gamma_{\mathrm{rad}})$ with:
 \[
 \Phi_{\mathrm{SK}}[T, T'] = \frac{4\pi G}{\hbar c^4}\iint d^4x\,d^4y\;(T - T')^{\mu\nu}(x)\,P_{\mu\nu\rho\sigma}\,G_{\mathrm{ret}}(x-y)\,(T + T')^{\rho\sigma}(y),
@@ -5210,9 +5354,10 @@ Integrating out $h_{\mu\nu}$ in de Donder gauge ($\partial^\nu \bar h_{\mu\nu} =
 \[
 \Gamma_{\mathrm{rad}}[T - T'] = \frac{4\pi G}{\hbar c^4}\int\frac{d^3k}{(2\pi)^3 2|\mathbf k|}\;\big(\widetilde T - \widetilde T'\big)^{*\mu\nu}(k)\,P_{\mu\nu\rho\sigma}\,\big(\widetilde T - \widetilde T'\big)^{\rho\sigma}(k).
 \]
+
 1. **Exact Apparatus Conservation Requirement (Demand 5 & 6 — `PROVED` & `CHECKED`):** Linearized gauge invariance $h_{\mu\nu} \to h_{\mu\nu} + \partial_\mu\xi_\nu + \partial_\nu\xi_\mu$ requires $\partial_\mu T^{\mu\nu} = 0$, which forces $T^{\mu\nu}_{A,a}$ to include the splitting/recombination apparatus recoil and stress. On the light cone $k^\mu = (\omega, 0, 0, \omega)$, $k_\mu T^{\mu\nu} = 0$ imposes $T^{3\nu} = T^{0\nu}$ and reduces the contraction **identically** to the positive-definite spin-2 TT quadrupole sum:
    \[
-   T^{*\mu\nu} P_{\mu\nu\rho\sigma} T^{\rho\sigma}\Big|_{k^2=0,\,k_\mu T^{\mu\nu}=0} \;=\; \frac{1}{2}\big|T^{xx} - T^{yy}\big|^2 + 2\big|T^{xy}\big|^2 \;\ge\; 0.
+   T^{*\mu\nu} P_{\mu\nu\rho\sigma} T^{\rho\sigma}\Big|*{k^2=0,\,k*\mu T^{\mu\nu}=0} \;=\; \frac{1}{2}\big|T^{xx} - T^{yy}\big|^2 + 2\big|T^{xy}\big|^2 \;\ge\; 0.
    \]
    *Failure if apparatus conservation is dropped (`CHECKED`):* (i) Dropping energy conservation (pure $T^{00}$, $T^{03}=T^{33}=0$) yields spurious monopole radiation $+\frac{1}{2}|T^{00}|^2$; (ii) keeping energy conservation ($T^{03} = T^{00}$) while dropping apparatus recoil stress ($T^{33} = 0$) yields **$-\frac{3}{2}|T^{00}|^2 < 0$** — a **negative-norm conformal ghost** producing $\Gamma_{\mathrm{rad}} < 0$ and violating quantum unitarity!
 2. **First Relativistic $O(G/c^2)$ Correction — Exact Einstein–Infeld–Hoffmann $1\mathrm{PN}$ Action (`PROVED` & `CHECKED`):** For conserved moving histories $u_A^\mu = \gamma_A(c, \mathbf v_A)$, $u_B^\mu = \gamma_B(c, \mathbf v_B)$, expanding the spin-2 kinematic contraction $\frac{2}{c^4\gamma_A\gamma_B}[(u_A\cdot u_B)^2 - \frac{1}{2}c^4] = 1 + \frac{3}{2}\frac{v_A^2+v_B^2}{c^2} - 4\frac{\mathbf v_A\cdot\mathbf v_B}{c^2} + O(c^{-4})$ together with the retarded-time expansion of $\bar G(t, r) = \frac{1}{8\pi r}[\delta(t - r/c) + \delta(t + r/c)]$ (integrating by parts to obtain the Darwin term $+\frac{1}{2c^2}[\mathbf v_A\cdot\mathbf v_B - (\mathbf v_A\cdot\mathbf n)(\mathbf v_B\cdot\mathbf n)]$, verified in 3D Cartesian coordinates) yields the exact $O(G/c^2)$ EIH interaction Lagrangian:
@@ -5228,17 +5373,18 @@ Integrating out $h_{\mu\nu}$ in de Donder gauge ($\partial^\nu \bar h_{\mu\nu} =
 ## 3. Four-Way Distinction & Nonidentifiability Counterexample (Demand 4)
 
 | Model Class | $\Delta S$ | Entanglement ($\rho_{AB}^{\mathrm{PT}} \not\ge 0$) | Separable From Coherent Geometries By... |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **1. Fixed classical geometry** | $\equiv 0$ identically | Strictly $0$ | Any nonzero $\Delta S \not\equiv 0 \pmod{2\pi\hbar}$ below the radiation threshold (`PROVED`). |
 | **2. Classical stochastic / LOCC geometry** | Fluctuating classical phases; dephasing $\Gamma > 0$ | Strictly $0$ (under subsystem independence & commuting classical mediator) | Any bipartite entanglement witness $\det\rho_{AB}^{\mathrm{PT}} < 0$ (`PROVED` under explicit LOCC/independence assumptions). Cannot be separated by single-particle visibility loss alone! |
 | **3. Coherent alternative geometries (linearized QG)** | $\frac{8\pi G}{c^4}\iint\Delta T_A P \bar G \Delta T_B$ | Iff $\sinh\Gamma_A\sinh\Gamma_B < \sin^2(\Delta S/2\hbar)$ (at $\Gamma_{AB}=0$) | — |
-| **4. Direct non-gravitational quantum interaction** | Identical static $\Delta S = \lambda T / r$ when $\lambda = Gm_Am_B$ | Identical static $C = |\sin(\Delta S/2\hbar)|$ | **NONIDENTIFIABLE** in any single static $\Delta S$ record (`PROVED`)! Separated ONLY by **$O(1/c^2)$ velocity/Darwin structure + radiation multipole + charge/species universality** below. |
+| **4. Direct non-gravitational quantum interaction** | Identical static $\Delta S = \lambda T / r$ when $\lambda = Gm_Am_B$ | Identical static $C = | \sin(\Delta S/2\hbar) | $ | **NONIDENTIFIABLE** in any single static $\Delta S$ record (`PROVED`)! Separated ONLY by **$O(1/c^2)$ velocity/Darwin structure + radiation multipole + charge/species universality** below. |
 
 ### Exact $O(1/c^2)$ Spin-0 vs. Spin-1 vs. Spin-2 Separating Table (`PROVED` & `CHECKED`)
+
 All three relativistic exchanges reproduce the **exact same static $\Delta S = \lambda T/r$** and satisfy the exact Lorentz-boost invariants $1 - v^2/(2c^2)$ ($\mathbf v \perp \mathbf n$) and $1 - v^2/c^2$ ($\mathbf v \parallel \mathbf n$), yet split cleanly at $O(1/c^2)$ and on-shell radiation:
 
 | Mediating Interaction | $O(1/c^2)$ Coefficient of $\frac{\lambda}{r}$ in $L_{\mathrm{int}}^{(1\mathrm{PN})}$ | Leading Radiation Multipole | Charge Flip / Photon Coupling |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Direct instantaneous $V(r)$** | $1$ (no $O(1/c^2)$ retardation) | None ($\Gamma_{\mathrm{rad}} \equiv 0$; acausal if fast) | Arbitrary |
 | **Spin-0 attractive scalar** | $1 - \frac{v_A^2+v_B^2}{2c^2} + \frac{\mathbf v_A\cdot\mathbf v_B}{2c^2} - \frac{(\mathbf v_A\cdot\mathbf n)(\mathbf v_B\cdot\mathbf n)}{2c^2}$ | Monopole ($l=0$) | Zero coupling to light ($T^\mu{}_\mu = 0$) |
 | **Spin-1 attractive EM (Darwin)** | $1 - \frac{\mathbf v_A\cdot\mathbf v_B}{2c^2} - \frac{(\mathbf v_A\cdot\mathbf n)(\mathbf v_B\cdot\mathbf n)}{2c^2}$ | Dipole ($l=1$) | Flips sign under $q \mapsto -q$; zero for neutral mass |
@@ -5249,15 +5395,19 @@ All three relativistic exchanges reproduce the **exact same static $\Delta S = \
 ## 4. Eliminating Metric & Hilbert Space (Demand 7) and The First Genuine Obstruction (Demand 8)
 
 ### 4.1 What Remains When Metric $g_{\mu\nu}$ and Hilbert Space $\mathcal H$ Are Eliminated (`PROVED`)
+
 Stripping both $g_{\mu\nu}$ and $\mathcal H$ from the Theorem leaves only **five dimensionless operational parameters** on the four-history product $\{H_{00}, H_{01}, H_{10}, H_{11}\}$:
 \[
 \Big(\,\Phi_{\mathrm{sym}} = \frac{\Delta S}{\hbar} \in \mathbb R/2\pi\mathbb Z,\;\; \Phi_{\mathrm{asym}} = \frac{\mathcal C_\square}{2},\;\; \Gamma_A \ge 0,\;\; \Gamma_B \ge 0,\;\; \Gamma_{AB}\,\Big),
 \]
 subject to the positivity–entanglement duality inequalities.
+
 * **Sufficiency verdict (`PROVED`):** These primitive data reconstruct **NEITHER full General Relativity NOR full Quantum Mechanics**. They cannot determine spacetime dimension $D=4$, spin-2 polarization, or Einstein's equations (the exact same 5-tuple arises from Spin-0 or Spin-1 exchange), nor do they derive the Born exponential $S \mapsto e^{iS/\hbar}$ or complex Hilbert space. What they **do** establish is that in the adiabatic weak-field sector, **relativistic action and quantum interferometric phase collapse to a single shared dimensionless cocycle $\Delta S/\hbar$**.
 
 ### 4.2 The First Genuine Obstruction Where Relativistic & Quantum Descriptions Cease to Be Equivalent (Demand 8 — `PROVED` / `UNRESOLVED`)
+
 Tracing the equivalence upward without manufacturing artificial obstructions reveals **two distinct thresholds**:
+
 1. **Threshold 1 (Still inside $O(G)$ linearized QG — breakdown of *naive* 4-branch action $S_{ab}$ only):** Whenever $\Gamma_{\mathrm{rad}} > 0$ or $\Phi_{A\to B} \neq \Phi_{B\to A}$, the 4-cycle obstruction $\mathcal C_\square = \Phi_{A\to B} - \Phi_{B\to A} \neq 0$ breaks the pure-phase four-branch action picture $e^{iS_{ab}/\hbar}$, **yet** conserved linearized Schwinger–Keldysh quantum gravity remains completely consistent and exact.
 2. **FIRST GENUINE OBSTRUCTION (Beyond $O(G)$ fixed-background linearization — `PROVED` / `UNRESOLVED`):**  
    The relativistic and quantum descriptions genuinely cease to be equivalent at the **first nonlinear/background-independent threshold** ($O(G^2)$ or strong back-reaction onto the causal light cones themselves):
@@ -5390,20 +5540,22 @@ end Anomalon.ActionBridge
 ## 7. Minimal Necessary Assumptions, Discovered Operads & Antibodies, and First Remaining Obstruction
 
 ### Minimal Necessary Assumptions (`ASSUMED`)
+
 1. **Linearized weak-field expansion** $g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}$ around a fixed Minkowski background $\eta_{\mu\nu}$ with $G m / (c^2 r) \ll 1$.
 2. **Covariant conservation of closed branch sources** $\partial_\mu T^{\mu\nu}_{A,a} = \partial_\mu T^{\mu\nu}_{B,b} = 0$, explicitly incorporating splitting/recombination apparatus stresses.
 3. **Linearized spin-2 Einstein–Hilbert action** $S_{\mathrm{EH}}^{(2)}[h]$ plus matter action $S_m$ and **linear Gaussian quantization** of $h_{\mu\nu}$ initially in vacuum $|0\rangle_h$.
 4. **Subsystem tensor factorization** $\mathcal H_A \otimes \mathcal H_B \otimes \mathcal H_h$ and standard Born/path-integral phase assignment $e^{iS/\hbar}$.
 
 ### Operads & Antibodies Genuinely Discovered
+
 * **Operadic structure (reusing existing cohomology/influence-functional calculus — no invented algebra name):** The **4-History Influence-Cocycle Pair** $(\Phi_{\mathrm{SK}}, \Gamma_{\mathrm{rad}})$ under branch composition, where symmetric action differences $\Delta S/\hbar$ form $2$-cocycles modulo local coboundaries $\alpha_a + \beta_b$ while causal asymmetry $\mathcal C_\square = \Phi_{A\to B} - \Phi_{B\to A}$ measures the exact obstruction to pure-phase factorizability.
 * **Antibody 1 — Double-Counting Antibody ($\mathcal A_{\mathrm{DC}}$):** Rejects any derivation of two-body gravitational phase that sums *both* particle proper-time shifts $-m_A c^2\delta\tau_A - m_B c^2\delta\tau_B$ without subtracting $S_{\mathrm{EH}}^{(2)}[h_{\mathrm{cl}}] = -\frac{1}{2}S_{\mathrm{int}}$ (catches the exact $2\times$ error).
 * **Antibody 2 — Non-Conserved Apparatus-Ghost Antibody ($\mathcal A_{\mathrm{ghost}}$):** Rejects any linearized gravitational entanglement or radiation calculation that prescribes accelerating test-mass trajectories without the balancing apparatus stress-energy tensor ($\partial_\mu T^{\mu\nu} = 0$); explicitly triggers on negative on-shell norm $T^* P T = -\frac{3}{2}|T^{00}|^2 < 0$ (momentum violation) or spurious monopole radiation $+\frac{1}{2}|T^{00}|^2$ (energy violation).
 * **Antibody 3 — One-Way Classical-Source Entanglement Antibody ($\mathcal A_{1\mathrm{way}}$):** Rejects any claim that strictly one-way retarded coupling ($\Phi_{B\to A} = 0$) of branch-labeled classical currents $D(\beta_b)$ entangles $A$ and $B$ after tracing out the field — refuted identically by $(I_A \otimes X_B)\rho_{AB}^{\mathrm{PT}}(I_A \otimes X_B) = \rho_{AB} \ge 0$.
 
 ### First Remaining Obstruction (`UNRESOLVED`)
-**Diffeomorphism-Invariant Branch Identification Beyond Fixed Background $\eta_{\mu\nu}$ (at $O(G^2)$ / Dynamically Back-Reacting Light Cones):** The entire Action Bridge above — $\Delta S$, the EIH $1\mathrm{PN}$ action, the TT positivity check $k_\mu T^{\mu\nu} = 0$, and the exact positivity–entanglement duality $\sin^2(\Phi_{\mathrm{asym}}/2) \le \sinh\Gamma_A\sinh\Gamma_B < \sin^2(\Delta S/2\hbar)$ — works seamlessly and **without contradiction** inside linearized quantum gravity on a fixed background $\eta_{\mu\nu}$. The **first** point where relativistic geometry and quantum field theory genuinely cease to be equivalent is the moment branch metrics $g_{ab}$ differ enough to bend their causal light cones relative to one another (or at $O(G^2)$ quantum loops), destroying any gauge-invariant pointwise identification $x \in H_{00} \leftrightarrow x \in H_{11}$ needed to form $\Delta T^{\mu\nu}(x)$ and $G_{\mathrm{ret}}(x - y)$, while simultaneously triggering non-renormalizable gravitational UV divergences.
 
+**Diffeomorphism-Invariant Branch Identification Beyond Fixed Background $\eta_{\mu\nu}$ (at $O(G^2)$ / Dynamically Back-Reacting Light Cones):** The entire Action Bridge above — $\Delta S$, the EIH $1\mathrm{PN}$ action, the TT positivity check $k_\mu T^{\mu\nu} = 0$, and the exact positivity–entanglement duality $\sin^2(\Phi_{\mathrm{asym}}/2) \le \sinh\Gamma_A\sinh\Gamma_B < \sin^2(\Delta S/2\hbar)$ — works seamlessly and **without contradiction** inside linearized quantum gravity on a fixed background $\eta_{\mu\nu}$. The **first** point where relativistic geometry and quantum field theory genuinely cease to be equivalent is the moment branch metrics $g_{ab}$ differ enough to bend their causal light cones relative to one another (or at $O(G^2)$ quantum loops), destroying any gauge-invariant pointwise identification $x \in H_{00} \leftrightarrow x \in H_{11}$ needed to form $\Delta T^{\mu\nu}(x)$ and $G_{\mathrm{ret}}(x - y)$, while simultaneously triggering non-renormalizable gravitational UV divergences.
 
 # Unified General Solution: Constrained Comparison–Response Algebras, the Action Bridge, and Exact Obstruction Boundaries
 
@@ -5434,7 +5586,9 @@ Rather than inventing a new speculative algebra, this synthesis uses **exact quo
 ## 2. How Each Pillar Unifies Inside the Architecture
 
 ### 2.1 Layer 0 — Witnessed Difference, Repair Quotients, and Dressing (`PROVED` & `CHECKED`)
+
 Every sector of the corpus starts with the same obstruction-quotient spine (`input_file_2.md` §§2–4, Behavioral Quotient $\Phi$):
+
 * **Repair quotient:** Given linear/gauge moves $D : U \to V$ and closure test $E$ ($ED = 0$), residuals live in $Q_D = V/\operatorname{im}D$, organized by the exact sequence $0 \to H^{k+1} \to Q_D \xrightarrow{\overline E} \operatorname{im}E \to 0$ (`P05`), certified by exact primal–dual witnesses (`P03`), transported faithfully iff $F^{-1}(\operatorname{im}D') = \operatorname{im}D$ (`P10`), and factored through a report $r$ iff constant on fibres (`P13`).
 * **Three concrete instances of this exact same quotient:**
   1. *Clock-origin & discrete gauge dressing (`input_file_0.md` §3.1, `input_file_2.md` P04, P07):* Spanning-tree dressing $u_T$ separates artificial vertex coboundaries $B^1(G)$ from substantial cycle holonomies $H^1(G)$.
@@ -5442,9 +5596,11 @@ Every sector of the corpus starts with the same obstruction-quotient spine (`inp
   3. *Four-history action cocycle (Grand Convergence II):* Modulo independent local branch shifts $S_{ab} \mapsto S_{ab} + \alpha_a + \beta_b$ (the coboundaries $D$), the unique gauge-invariant mutual content is $\Delta S = S_{00}+S_{11}-S_{01}-S_{10}$, while the 4-cycle Schwinger–Keldysh defect $\mathcal C_\square(\Phi_{\mathrm{SK}}) = \Phi_{A\to B} - \Phi_{B\to A}$ measures exact failure of closure ($E \neq 0$) to a pure four-branch phase!
 
 ### 2.2 Layer 1 — Unifying QM, Special Relativity, and Bell via One Constant $\lambda$ (`PROVED` & `CHECKED`)
+
 Equip the quotient observable space with a **Party** $(A, \circ, \{\cdot,\cdot\})$: commutative comparison product $\circ$, antisymmetric response bracket $\{\cdot,\cdot\}$, and Leibniz $\{a, b\circ c\} = \{a, b\}\circ c + b\circ \{a, c\}$ (assuming *neither* associativity, *nor* Jacobi, *nor* $\mathbb C$, *nor* Hilbert space, *nor* $\lambda$).
 
 By Opus's `OneConstant.lean` (`PROVED`, 0 `sorry`; 23/23 `CHECKED` in `input_file_1.py`):
+
 * **QM & Classicality:** Faithful composition forces one unique constant $\lambda \in k$ across all responsive, square-zero-free parties:
   \[
   \mathrm{loop}(c, a, x) := c\circ(a\circ x) - a\circ(c\circ x) \;=\; -\lambda\,\{\{c, a\}, x\}.
@@ -5470,11 +5626,13 @@ By Opus's `OneConstant.lean` (`PROVED`, 0 `sorry`; 23/23 `CHECKED` in `input_fil
 This is the critical gravitational test: in linearized gravity coupled to matter (Donnelly–Giddings `arXiv:1607.01025`, `arXiv:1805.11095`), physical gauge-invariant observables must be gravitationally dressed to commute with the constraints $C_\alpha = 0$, breaking ordinary subsystem factorization.
 
 ### 3.1 Exactly Which Assumptions of `Joint` Break Under Gravitational Dressing (`PROVED` & `CHECKED`)
+
 Consider our linearized gravitational Gauss constraint on matter pairs $(q_A, p_A), (q_B, p_B)$, constrained Coulomb metric $(h_C, \pi_C)$, and free TT graviton radiation mode $(h_T, \pi_T)$:
 \[
 C_{\mathrm{Gauss}} \;=\; \pi_C + \kappa\Big(p_A + p_B + \tfrac{1}{2}(h_T^2 + \pi_T^2)\Big) \;=\; 0 \qquad \Big(\kappa \sim \tfrac{G}{c^4 d}\Big).
 \]
 The gauge-invariant dressed matter observables are $q_A^{\mathrm{d}} = q_A - \kappa h_C$, $q_B^{\mathrm{d}} = q_B - \kappa h_C$ ($\{q_A^{\mathrm{d}}, C_{\mathrm{Gauss}}\} = \{q_B^{\mathrm{d}}, C_{\mathrm{Gauss}}\} = 0$). Exact Moyal verification proves **two** axioms of `OneConstant.lean`'s `Joint` fail generically on dressed observables:
+
 1. **`indep` fails at $O(G)$ (`CHECKED`):** $\{q_A^{\mathrm{d}}, \pi_C\} = -\kappa \neq 0$, and with a non-central metric observable $\pi_C \circ h_T$: $\{q_A^{\mathrm{d}}, \pi_C \circ h_T\} = -\kappa h_T \neq 0$. Similarly, in the Two-Ships Dirac algebra $C = H_R + H_A + H_B - \kappa H_A H_B = 0$, unequal-time clocks satisfy $\{O_A(t_1), O_B(t_2)\} = \kappa(t_1 - t_2) \neq 0$.
 2. **`cmpA` and `cmpB` fail at $O(\lambda G)$ (`PROVED` & `CHECKED`):** Even a constant central dressing $\{q_A, q_B\} = \kappa$ breaks `cmpA` on quadratic observables:
    \[
@@ -5482,19 +5640,23 @@ The gauge-invariant dressed matter observables are $q_A^{\mathrm{d}} = q_A - \ka
    \]
 
 ### 3.2 Principal Theorem (Constrained Survival of `OneConstant` via `WeakJoint`) — `PROVED` & `CHECKED`
+
 **Theorem:** *Global `Joint` (`indep`, `cmpA`, `cmpB` for all of $A \times B$) is NOT necessary for the One-Constant Theorem. Suppose two responsive, square-zero-free physical sub-parties $P$ (on $A$) and $Q$ (on $B$) embed into an ambient `Party` $R$ (on $C$), with arbitrary non-zero Donnelly–Giddings dressing brackets $\{i_A(a), i_B(b)\}_R = \Delta(a, b) \neq 0$ across generic dressed observables. If $A$ contains **one** responsive square-zero-free sub-party $A_0 \subseteq A$ forming a `Joint` with $B$, and $B$ contains **one** responsive square-zero-free sub-party $B_0 \subseteq B$ forming a `Joint` with $A$ (`WeakJoint`), then there exists a **unique** $\lambda \in k$ such that $\mathrm{loop} = -\lambda\{\{\cdot,\cdot\},\cdot\}$ on **all** of $A$ and **all** of $B$.*
 
 *Proof (`PROVED` — 3 lines reusing `OneConstant.one_constant`):*
+
 1. Apply `one_constant` to `Joint P Q_0 R` ($Q_0 = Q|_{B_0}$) $\implies$ unique $\lambda_1$ governing **all of $A$** and $B_0$.
 2. Apply `one_constant` to `Joint P_0 Q R` ($P_0 = P|_{A_0}$) $\implies$ unique $\lambda_2$ governing $A_0$ and **all of $B$**.
 3. Since $A_0 \subseteq A$ is responsive and square-zero-free, `exists_double` yields $(c_0, a_0, x_0) \in A_0^3$ with $\{\{c_0, a_0\}, x_0\} \neq 0$; comparing $-\lambda_1\{\{c_0,a_0\},x_0\} = \mathrm{loop}_{P_0}(c_0,a_0,x_0) = -\lambda_2\{\{c_0,a_0\},x_0\}$ forces **$\lambda_1 = \lambda_2$**. $\square$
 
 **Three Concrete Physical Realizations in Constrained Linearized Gravity (`PROVED` & `CHECKED`):**
+
 1. **Zero-tail neutral matter $\times$ dressed TT gravitons (`CHECKED`):** In $C_{\mathrm{Gauss}} = 0$ above, the relative neutral matter subalgebra $(q_{\mathrm{rel}} = q_A^{\mathrm{d}} - q_B^{\mathrm{d}} = q_A - q_B,\; p_{\mathrm{rel}} = \frac{1}{2}(p_A - p_B))$ is **strictly gauge-invariant** ($\{\cdot, C_{\mathrm{Gauss}}\} = 0$), **responsive** ($\{q_{\mathrm{rel}}, p_{\mathrm{rel}}\} = 1$), has **zero asymptotic gravitational tail**, and **strictly commutes** with both $\pi_C$ and the dressed TT gravitons $(h_T^{\mathrm{d}}, \pi_T^{\mathrm{d}})$ to all orders in $\kappa$ — realizing `WeakJoint` directly and locking $\lambda_{\mathrm{grav}} = \lambda_{\mathrm{matter}}$! (In full linearized GR, spacelike TT graviton wavepackets disjoint from an asymptotic gravitational Wilson line play the symmetric role of $B_0$.)
 2. **Equal-time Two-Ships Dirac slice (`CHECKED`):** On any fixed relational slice $t_1 = t_2 = t$, the dressed Two-Ships clocks $(O_A(t), H_A)$ and $(O_B(t), H_B)$ satisfy **exact `Joint`** ($\{O_A(t), O_B(t)\} = \{O_A(t), H_B\} = \{H_A, O_B(t)\} = \{H_A, H_B\} = 0$).
 3. **Perturbative $O(G^0)$ obstruction against classical gravity + quantum matter (`PROVED`):** Even without an exact commuting witness, every Donnelly–Giddings dressing residual $\Delta(a, b) = O(\kappa)$ and `cmpA`/`cmpB` defect $O(\lambda\kappa)$ vanishes at $O(\kappa^0)$. Consequently, an $O(G)$ gravitational dressing residual **cannot cancel** an $O(G^0)$ constant mismatch $\lambda_M - \lambda_G = \hbar^2/4 > 0$: **reversible Leibniz classical responsive gravity ($\lambda_G = 0$) + quantum matter ($\lambda_M > 0$) remains strictly excluded** (matching Galley–Giacomini–Selby `arXiv:2301.10261`). The only surviving classical–quantum escape hatch is **irreversible / decohering** coupling (`input_file_1.py` §7), which breaks Leibniz and generates zero gravitational entanglement.
 
 ### 3.3 Physical Gravitating-Clock Counterpart of the $-\frac{3\lambda}{4}$ Second-Moment Invariant (`PROVED` & `CHECKED`)
+
 In `input_file_1.py` §6, Opus proved that our linear Two-Ships clock bracket $\{O_A(t_1), O_B(t_2)\} = \kappa(t_1 - t_2)$ is **$\lambda$-blind**. Applying the exact same second-moment quadratic construction to the unequal-time relational gravitating clocks $(O_A(t_1), O_B(t_2))$ eliminates $\lambda$-blindness completely (`CHECKED`):
 \[
 \boxed{\;
@@ -5528,10 +5690,10 @@ Once `WeakJoint` locks $\lambda_{\mathrm{grav}} = \lambda_{\mathrm{matter}} = \l
    (`CHECKED` in exact $\mathbb Q(i)$ rationals: $0 \le 2$ at $\Delta S = 0$; $S = \frac{12}{5} = 2.4 > 2$ at $\Delta S = \pi\sqrt\lambda$; $S = \frac{14}{5} = 2.8 > 2$ at $\Delta S = 2\pi\sqrt\lambda$, with exact radiation threshold $\det(4\rho^{\mathrm{PT}}) = -\frac{175}{256} < 0$ at $L = \frac{1}{2}$ vs. $+\frac{2800}{6561} > 0$ at $L = \frac{1}{3}$).
 
 | Limit of $(\lambda, G)$ | Surviving Structure Inside the Common Solution |
-|---|---|
-| **$\lambda = 0,\; G = 0$** | Classical SR / associative Poisson mechanics; $|S_{\mathrm{Bell}}| \le 2$; Lorentz Casimir $= 0$. |
-| **$\lambda = 0,\; G > 0$** | Classical linearized / $1\mathrm{PN}$ GR + SR; associative $\circ$; $\Delta S$ classical action; $\mathcal I_{\mathrm{clock}} = 0$; $|S_{\mathrm{Bell}}| \le 2$. |
-| **$\lambda > 0,\; G = 0$** | Special-relativistic QM + Bell; Jordan–Lie $\lambda = \hbar^2/4$; Lorentz Casimir $-\frac{3\lambda}{4}$; $|S_{\mathrm{Bell}}| \le 2\sqrt 2$; $\Delta S_{\mathrm{grav}} = 0$. |
+| --- | --- |
+| **$\lambda = 0,\; G = 0$** | Classical SR / associative Poisson mechanics; $ | S_{\mathrm{Bell}} | \le 2$; Lorentz Casimir $= 0$. |
+| **$\lambda = 0,\; G > 0$** | Classical linearized / $1\mathrm{PN}$ GR + SR; associative $\circ$; $\Delta S$ classical action; $\mathcal I_{\mathrm{clock}} = 0$; $ | S_{\mathrm{Bell}} | \le 2$. |
+| **$\lambda > 0,\; G = 0$** | Special-relativistic QM + Bell; Jordan–Lie $\lambda = \hbar^2/4$; Lorentz Casimir $-\frac{3\lambda}{4}$; $ | S_{\mathrm{Bell}} | \le 2\sqrt 2$; $\Delta S_{\mathrm{grav}} = 0$. |
 | **$\lambda > 0,\; G > 0$** (`WeakJoint` forces one shared $\lambda$!) | Constrained linearized Quantum Gravity + SR + QM + Bell: nonzero clock Casimir $-\frac{3\lambda}{4}\kappa^2(t_1-t_2)^2$, exact $1\mathrm{PN}$ EIH spin-2 $\Delta S$, TT quadrupole radiation positivity, reciprocity-forced entanglement, and gravitationally generated CHSH $> 2$. |
 
 ---
@@ -5596,6 +5758,7 @@ theorem one_constant_under_dressing (h2 : (2 : k) ≠ 0)
     have : l = l1 := by linarith
     rw [this]; exact (one_constant h2 W.jointRight hPs hQ0s hPr hQ0r).choose_spec.1.2 e b y⟩
 ```
+
 *(Note: the final uniqueness clause simplifies even further directly from `hPl` and `hP1` on `(W.inclA c0, W.inclA a0, W.inclA x0)` without touching `huniq1` at all: `l = l1` in 4 lines!)*
 
 ---
@@ -5747,11 +5910,12 @@ Theorem (one conjugate pair). Let n and m obey λ. If λ ≠ 0, assume Jacobi. T
 W_\lambda(x,d)\,(\{n,m\}\circ v)=0
 In particular, if {n, m} = 1, every element of the party obeys λ. PROVED in Lean.
 Proof.
-1.  Leibniz for the generator c∘d, applied to v∘x, gives an exchange identity inside any party. It has no subsystems in it, and it also holds with W in place of Λ:
+
+1. Leibniz for the generator c∘d, applied to v∘x, gives an exchange identity inside any party. It has no subsystems in it, and it also holds with W in place of Λ:
 \Lambda(x,d)\{c,v\}+\Lambda(x,c)\{d,v\}=\Lambda(d,v)\{c,x\}+\Lambda(c,v)\{d,x\}
-2.  Put c = n. Two terms vanish because n obeys λ. So W(x,d){n,v} is cyclic in x, d, v. It is also antisymmetric in x and d, so it changes sign when d and v are swapped.
-3.  Because m obeys λ, it passes through: W(x,d)(m∘y) = m∘W(x,d)y and W(x, m∘v)y = m∘W(x,v)y.
-4.  Put m∘v in the last slot of step 2. Leibniz gives W(x,d)({n,m}∘v) + m∘W(x,d){n,v}. The swap gives −m∘W(x,v){n,d} = m∘W(x,d){n,v}. The two extra terms cancel. ∎
+2. Put c = n. Two terms vanish because n obeys λ. So W(x,d){n,v} is cyclic in x, d, v. It is also antisymmetric in x and d, so it changes sign when d and v are swapped.
+3. Because m obeys λ, it passes through: W(x,d)(m∘y) = m∘W(x,d)y and W(x, m∘v)y = m∘W(x,v)y.
+4. Put m∘v in the last slot of step 2. Leibniz gives W(x,d)({n,m}∘v) + m∘W(x,d){n,v}. The swap gives −m∘W(x,v){n,d} = m∘W(x,d){n,v}. The two extra terms cancel. ∎
 No unit, positivity, faithfulness, independence or division is used. The proof works over any commutative ring, so it holds order by order in κ.
 Corollary 1 (two constants). If one conjugate pair obeys λ and another obeys λ′, with both brackets equal to 1, then (λ − λ′){{a,b},c} = 0 for all a, b, c. PROVED in Lean.
 Corollary 2 (reversible evolution without a bracket). A reversible map that respects comparing sends classical elements to classical elements. PROVED in Lean.
@@ -5761,12 +5925,12 @@ C_0=k^2(h_{xx}+h_{yy})-\kappa(w_AH_A+w_BH_B),\qquad C_i=2k\,\pi_{iz}
 The pair h₊ = (h_xx − h_yy)/2 and π₊ = π_xx − π_yy commutes with all four constraints and has bracket 1. So the theorem applies. CHECKED.
 A dressed clock reading is T̂ = T − κwX + κ(a h₊ + b π₊). Here X is the gauge variable conjugate to C₀. The numbers a and b say how much radiative field the dressing carries.
 What survives in OneConstant.lean
-Assumption	On gauge-invariant observables	Residual
-Commutative comparing, antisymmetric response, Leibniz	Survive	0
-Local response (rspA, rspB)	Survives in the model: {T̂_A, H_A} = 1	0
-Independence (indep)	Fails for radiative dressings	{T̂_A, T̂_B} = κ²(a_A b_B − b_A a_B)
-Local comparing acts locally (cmpA, cmpB)	Fails with it	a∘(a′∘b) − (a∘a′)∘b = −λ{{a,b},a′}
-Faithful tensor product (j)	Not available for regions in general	No longer needed
+Assumption On gauge-invariant observables Residual
+Commutative comparing, antisymmetric response, Leibniz Survive 0
+Local response (rspA, rspB) Survives in the model: {T̂_A, H_A} = 1 0
+Independence (indep) Fails for radiative dressings {T̂_A, T̂_B} = κ²(a_A b_B − b_A a_B)
+Local comparing acts locally (cmpA, cmpB) Fails with it a∘(a′∘b) − (a∘a′)∘b = −λ{{a,b},a′}
+Faithful tensor product (j) Not available for regions in general No longer needed
 κ² is proportional to G. With the plain dressing (a = b = 0) the two clocks stay independent.
 Destroyed, modified or preserved?
 Preserved (answer C). The exchange identity holds exactly inside the physical algebra. It had zero residual on 625 dressed index choices. What dressing changes is the factorized form, by the residuals in the table. PROVED for the identity, CHECKED for the model.
@@ -5789,12 +5953,12 @@ CHECKED. This is a physical counterpart in four respects:
 Three limits apply. Any bilinear coupling gives the same form, so it does not single out gravity. It assumes ideal clocks with energy unbounded in both directions. It is also far too small to measure: for 1 m and 1 s it is about −6 × 10⁻¹⁵⁷ s⁴.
 Smallest surviving composition structure
 Faithful tensor composition is replaced by one party that contains one conjugate pair obeying λ against everything. Each premise was attacked:
-Premise removed	What happens	Status
-The bracket {n, m} reaches everything	Either/or storage of a classical and a quantum block. The bracket is then the unit of one block only.	Countermodel, PROVED
-A partner m for n	Fixed classical background with quantum matter	Countermodel, PROVED
-Leibniz	Hybrid bracket, with the residual above	Countermodel, CHECKED
-Reversibility	A classical field reads the source and erases its coherence	Countermodel, CHECKED earlier
-The pair obeys λ against everything, not only within gravity	With a faithful tensor product, the first theorem covers it. Without one, it is open.	UNRESOLVED
+Premise removed What happens Status
+The bracket {n, m} reaches everything Either/or storage of a classical and a quantum block. The bracket is then the unit of one block only. Countermodel, PROVED
+A partner m for n Fixed classical background with quantum matter Countermodel, PROVED
+Leibniz Hybrid bracket, with the residual above Countermodel, CHECKED
+Reversibility A classical field reads the source and erases its coherence Countermodel, CHECKED earlier
+The pair obeys λ against everything, not only within gravity With a faithful tensor product, the first theorem covers it. Without one, it is open. UNRESOLVED
 It is therefore the smallest structure found, not one proved smallest.
 The Newtonian Two Ships model has no graviton pair. Its gravity is only a coupling between clocks, so it has no constant of its own to compare.
 Adversarial controls
@@ -5954,7 +6118,7 @@ can take any positive value.
 For example:
 
 | Interaction coefficient | Resulting \(\alpha\) |
-|---|---:|
+| --- | ---: |
 | \(2c\sqrt\lambda/100\) | \(1/100\) |
 | \(2c\sqrt\lambda/137\) | \(1/137\) |
 | \(2c\sqrt\lambda/200\) | \(1/200\) |
@@ -5966,7 +6130,6 @@ The experimental target is
 \[
 \alpha^{-1}=137.035999177(21).
 \] [physics.nist.gov](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf?utm_source=chatgpt.com#page=45)
-
 
 ## 5. The missing mathematical object
 
@@ -6019,6 +6182,7 @@ That is where I would concentrate the mathematics.
 Every principal claim is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `UNRESOLVED`, or `REFUTED`.
 
 ### Acceptance of Review Corrections
+
 1. **No-common-parent overclaim (`REFUTED`):** Pairwise logical independence of $(O_1, O_2, O_3)$ does not imply nonexistence of a common generating functional (repaired in §4).
 2. **Invalid hybrid counterexample inside `Party` (`REFUTED`):** The hybrid model in `input_file_6.py` violates Leibniz and therefore cannot serve as a counterexample inside the Leibniz-obeying `Party` class.
 3. **Minor sign fix (`CHECKED`):** Under standard Pauli conventions at $\Phi_+ = \pi, \Phi_- = 0$, $T_{YY} = +L^2\cosh(\Gamma_{AB})$ (positive, not negative; singular values and CHSH values $1.4142, 1.9799, 2.1897$ are unchanged).
@@ -6029,6 +6193,7 @@ Every principal claim is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `U
 ## 1. Adversarial Verification of Polarization Reconstruction (Task 1)
 
 ### 1.1 Exact Reconstruction Theorem (`PROVED` & `CHECKED`)
+
 Let $(A, \circ, \mathbf 1)$ be a **unital commutative bilinear algebra** over a commutative ring $k$ in which $2$ and $3$ are invertible (no associativity, no Jordan identity, no power-associativity, no bracket, no states assumed). Define:
 \[
 \Lambda(a, b)c := a\circ(b\circ c) - b\circ(a\circ c), \qquad G(a, b) := (a\circ a)\circ(b\circ b) - (a\circ b)\circ(a\circ b),
@@ -6040,6 +6205,7 @@ Then **for every $a, b, c \in A$**:
 \[
 \boxed{\; F(a, b) = \Lambda(a, b)b, \qquad \Lambda(a, b)c = \frac{P(a; b, c) - P(b; c, a)}{3}, \qquad G \equiv 0 \iff \Lambda \equiv 0. \;}
 \]
+
 * **Verification on non-Moyal, non-Jordan algebras (`CHECKED`):** Passed 25/25 exact rational triples across each of 3 independently seeded random 4D unital commutative algebras over $\mathbb Q$ that explicitly fail both the Jordan identity $\Lambda(a, a^2, b) = 0$ and the Lie triple system derivation identity.
 * **Weakest assumptions — every hypothesis is strictly necessary (`PROVED` & `CHECKED`):**
   1. **Unitality ($\mathbf 1 \circ x = x$) is necessary:** On the 4D non-unital 4-nilpotent commutative algebra over $\mathbb Q$ ($x\circ y = z,\; x\circ z = w$, all other basis products $0$), every 4-fold product vanishes so $G \equiv 0$ identically, yet $\Lambda(x, y, x) = w \neq 0$.
@@ -6047,6 +6213,7 @@ Then **for every $a, b, c \in A$**:
   3. **Invertibility of $3$ is necessary:** On the 8D unital commutative algebra over $\mathbb F_3$ (basis $1, x, y, z, u_1, u_2, u_3, w$ with $x\circ y = u_1, y\circ z = u_2, z\circ x = u_3, x\circ u_2 = w, y\circ u_3 = 2w$, all other products in $I$ zero), every 4-fold product in $I$ vanishes and $\Lambda(a, b)b \equiv 0$ so $G \equiv 0$ identically, yet $\Lambda(x, y, z) = 2w \neq 0$.
 
 ### 1.2 Complete Zero-`sorry` Lean 4 Proofs (Task 1 + Completed `gramResidual_of_obeys`)
+
 ```lean
 import Mathlib.Algebra.Module.Basic
 import Mathlib.Tactic
@@ -6208,14 +6375,15 @@ Given **only** $(A, +, \cdot, \mathbf 1, G)$ (with $2, 3$ invertible), Task 1 re
    * **Complex Quantum Mechanics ($H_n(\mathbb C)$) — EXISTENCE (`PROVED` & `CHECKED`):** By Alfsen–Shultz's theorem, among simple finite-dimensional Euclidean Jordan algebras, **only complex Hermitian matrix algebras $H_n(\mathbb C)$** admit an internal Leibniz dynamical correspondence (multiplication by $i$ identifies $\mathfrak g_0 = \mathfrak{su}(n)$ with traceless observables $H_n^0(\mathbb C) \subset \mathfrak g_1$). Explicitly on $H_2(\mathbb C)$, the linear solver yields **dimension $1$**: $\{u, w\} = \alpha(u \times w)$ with $\lambda = \alpha^{-2}$!
 
 ### 2.2 Complete Classification of Uniqueness & Ambiguities (`PROVED` & `CHECKED`)
+
 Whenever an internal bracket $(\{\cdot,\cdot\}, \lambda)$ *does* exist, $(A, \mathbf 1, G)$ determines $\Lambda$ uniquely, leaving **five exact structural ambiguities**:
 
 | Ambiguity | Transformation Preserving $\Lambda(a, b)c = -\lambda\{\{a, b\}, c\}$ | Killed by Leibniz? | Physical Meaning |
-|---|---|---|---|
-| **1. Scale ambiguity** | $(\{\cdot,\cdot\}, \lambda) \mapsto (\alpha\{\cdot,\cdot\},\; \alpha^{-2}\lambda)$, $\alpha \in k^\times$ | **NO** | Leaves $|\hbar| = 2\sqrt\lambda$ and energy/time calibration unfixed; over $\mathbb R$, fixes $\mathrm{sgn}(\lambda)$ only. |
+| --- | --- | --- | --- |
+| **1. Scale ambiguity** | $(\{\cdot,\cdot\}, \lambda) \mapsto (\alpha\{\cdot,\cdot\},\; \alpha^{-2}\lambda)$, $\alpha \in k^\times$ | **NO** | Leaves $ | \hbar | = 2\sqrt\lambda$ and energy/time calibration unfixed; over $\mathbb R$, fixes $\mathrm{sgn}(\lambda)$ only. |
 | **2. Orientation ambiguity** | $\alpha = -1$: $\{\cdot,\cdot\} \mapsto -\{\cdot,\cdot\}$, $\lambda$ unchanged | **NO** | Complex conjugation $i \mapsto -i$ / time-reversal orientation. On $r$ simple blocks $\bigoplus_{j=1}^r H_{n_j}(\mathbb C)$, gives **$2^r$ inequivalent orientations** (`CHECKED`: $\dim = 2$ on $H_2(\mathbb C)\oplus H_2(\mathbb C)$). |
 | **3. Scalar central shift** | $\{a, b\} \mapsto \{a, b\} + \omega(a, b)\mathbf 1$ ($\omega$ antisymmetric) | **YES (`PROVED` & `CHECKED`)!** | Survives without Leibniz; Leibniz on $(X, Y, Y)$ forces $2\omega(X, Y)Y = 0 \implies \omega \equiv 0$ on $H_n(\mathbb C)$. |
-| **4. Classical center freedom** | Any Poisson bracket on an associative direct summand $Z$ ($\Lambda|_Z = 0$) | **NO** | On $H_n(\mathbb C) \oplus C^\infty(M)$, $G$ and $\Lambda$ are 100% blind to all classical dynamics on $M$. |
+| **4. Classical center freedom** | Any Poisson bracket on an associative direct summand $Z$ ($\Lambda | _Z = 0$) | **NO** | On $H_n(\mathbb C) \oplus C^\infty(M)$, $G$ and $\Lambda$ are 100% blind to all classical dynamics on $M$. |
 | **5. Total classical blindness** | When $G \equiv 0$ ($\Lambda \equiv 0$), *every* associative product $\circ$ and *every* Poisson bracket with $\lambda = 0$ agrees | **NO** | Classical response cannot be reconstructed from comparisons $G$ at all! |
 
 ---
@@ -6415,7 +6583,7 @@ print("ALL GRAND CONVERGENCE VI EXACT CHECKS PASSED.")
    * *If $G \equiv 0$:* All classical dynamics (every Poisson bracket and every associative multiplication $\circ$).
    * *If $G \neq 0$ on real/non-complex Jordan algebras:* Dynamical generators live strictly outside $A$ in $\mathrm{InnDer}(A)$.
    * *Even on complex quantum $H_n(\mathbb C)$ (and direct sums $\bigoplus_j H_{n_j}(\mathbb C) \oplus Z$):* **(i)** the absolute scale $|\lambda|$ (hence $\hbar$), **(ii)** the global and per-block orientation $\pm 1$ (complex conjugation / arrow of time), and **(iii)** any classical Poisson bracket on an associative central summand $Z$ — none of which is determined by $G$ alone. We stop here.
-   
+
    Gemini has produced a substantive mathematical result here. **Grand Convergence VI is worth retaining, but I found several errors that prevent accepting its conclusions in full.**
 
 I extracted and ran Gemini's Python checker. **All of its exact checks passed.** I then ran additional adversarial checks of my own, which produced counterexamples to some of its claims.
@@ -6526,7 +6694,7 @@ Take the Pauli matrices \(A=X,\ B=Y\), with
 My exact checker returns
 
 | Expression | Result |
-|---|---:|
+| --- | ---: |
 | Actual \(G(X,Y)\) | \(I\) |
 | Gemini's claimed formula | \(-3I\) |
 
@@ -6586,7 +6754,7 @@ This strengthens Opus's one-constant investigation considerably.
 I constructed and checked smaller examples.
 
 | Removed assumption | Gemini's example | My example |
-|---|---:|---:|
+| --- | ---: | ---: |
 | Unitality over \(\mathbb Q\) | 4 dimensions | 2 dimensions |
 | Invertibility of 2 | 4 dimensions | 3 dimensions |
 | Invertibility of 3 | 8 dimensions | 7 dimensions |
@@ -6647,7 +6815,7 @@ We need an additional structural demand that fixes the relative normalization of
 ## 5. What I would retain for the Omega Engine
 
 | Candidate operad or antibody | Status |
-|---|---|
+| --- | --- |
 | QUARTIC-RECONSTRUCTION | PROVED |
 | ASSOCIATIVITY-DETECTOR | PROVED |
 | JORDAN-LIE-LIFT | PROVED under stated assumptions |
@@ -6686,6 +6854,7 @@ Every principal claim is marked `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `U
 Every audit correction is accepted and independently verified in exact arithmetic:
 
 ### A. Non-Central General Quartic Identity (`NONCENTRAL-GRAM-CORRECTION` — `PROVED` & `CHECKED`)
+
 My GC VI §4 statement $G(A, B) = -3\lambda\{A, B\}^2$ holds **only** when $C := \{A, B\}$ is central (`REFUTED` in general by Pauli $X, Y$: $G(X, Y) = +I$, whereas $-3\lambda C^2 = -3I$).  
 Substituting $\Lambda(x, y)z = -\lambda\{\{x, y\}, z\}$ directly into our universal identity $G(A, B) = \Lambda(A^2, B)B - B\circ\Lambda(A, B)A + \Lambda(B, A\circ B)A$ and applying Leibniz proves the exact general identity in **every** `Party` with $W_\lambda \equiv 0$ and $2$ invertible (no associativity, no Jacobi, no Hilbert space):
 \[
@@ -6694,7 +6863,9 @@ Substituting $\Lambda(x, y)z = -\lambda\{\{x, y\}, z\}$ directly into our univer
 Independently `CHECKED` on Pauli $(X, Y)$ ($+I$), $20$ random non-central pairs in $H_3(\mathbb Q(i))$, and non-central degree-2 Moyal polynomials ($A = q^2+p,\, B = p^2+q$, formal $\lambda$).
 
 ### B. Classical Center Freezing (`CLASSICAL-RESPONSE-OBSTRUCTION` — `PROVED` & `CHECKED`)
+
 My GC VI claim that an associative direct summand $Z$ can carry a freely chosen classical Poisson bracket at the same nonzero global $\lambda \neq 0$ is **`REFUTED`**:
+
 * On any associative subalgebra $Z$ ($\Lambda|_Z \equiv 0$) inside a `Party` with global $W_\lambda \equiv 0$ and $\lambda \neq 0$, compatibility forces $\{\{a, b\}, c\} = 0$ for all $a, b, c \in Z$. By Leibniz,
   \[
   0 \;=\; \{\{a^2, b\}, b\} \;=\; 2\{a, b\}^2 + 2a\circ\{\{a, b\}, b\} \;=\; 2\{a, b\}^2.
@@ -6703,13 +6874,16 @@ My GC VI claim that an associative direct summand $Z$ can carry a freely chosen 
 * *Exact sharpness of `NoSquareZero` (`PROVED`):* On the nilpotent associative algebra $Z = \mathbb Q[x, y, z]/(x, y, z)^2$, setting $\{x, y\} = z \neq 0$ and $\{z, \cdot\} = 0$ satisfies Leibniz, has $\{x, y\}^2 = z^2 = 0$, and gives $\{\{a, b\}, c\} \equiv 0$, so $W_\lambda \equiv 0$ holds for every $\lambda \neq 0$. Thus `NoSquareZero` is strictly required.
 
 ### C. Sharper Minimal Countermodels (`MINIMALITY-REQUIRES-PROOF` — `PROVED` & `CHECKED`)
+
 All three tighter counterexamples are independently `CHECKED`:
+
 1. **No unit over $\mathbb Q$:** **dim $2$** ($x^2 = y^2 = 0, x\circ y = x \implies G \equiv 0, \Lambda(x, y)y = -x \neq 0$). Since every 1D algebra is associative, **dim $2$ is provably exact minimum** (`PROVED`).
 2. **Characteristic $2$ ($\mathbb F_2$):** **dim $3$** (basis $1, x, y$ with $x^2 = y^2 = 0, x\circ y = x \implies G \equiv 0$ on all $64$ pairs, $\Lambda(x, y)y = x \neq 0$). Since every 2D unital algebra over a field is associative, **dim $3$ is provably exact minimum** (`PROVED`).
 3. **Characteristic $3$ ($\mathbb F_3$):** **dim $7$** (dropping unused $u_1$ from my 8D example: basis $1, x, y, z, u_2, u_3, w$ with $y\circ z = u_2, z\circ x = u_3, x\circ u_2 = w, y\circ u_3 = 2w \implies G \equiv 0, \Lambda(x, y)z = 2w \neq 0$, `CHECKED`).
 4. My proposed measurement grid $\mathcal E_{\min}$ in GC VI §3 is retained strictly as **sufficient**, not minimal.
 
 ### D. Exact Keldysh Contour Derivatives (`GENERATOR-IMPORT-AUDIT` — `PROVED` & `CHECKED`)
+
 An ordinary antisymmetric second variation of a scalar functional vanishes (`REFUTED` loose phrasing). In the Closed-Time-Path influence functional $\Psi_{\mathrm{SK}}[J_c, J_\Delta] = (J_{\Delta,B}\Phi_{A\to B}J_{c,A} + J_{\Delta,A}\Phi_{B\to A}J_{c,B}) + i(J_{\Delta,A}^2\Gamma_A + J_{\Delta,B}^2\Gamma_B + J_{\Delta,A}J_{\Delta,B}\Gamma_{AB})$, the two distinct source fields are the average $J_c = \frac{1}{2}(J_+ + J_-)$ and branch-difference $J_\Delta = J_+ - J_-$. The **distinct mixed contour derivatives** give:
 \[
 \frac{\partial^2 \operatorname{Re}\Psi_{\mathrm{SK}}}{\partial J_{\Delta,B}\,\partial J_{c,A}} = \Phi_{A\to B},
@@ -6809,13 +6983,14 @@ end Anomalon.AuditRepairs
 This separates into three distinct, progressively harder obstructions — **the first is solved algebraically (`PROVED`), the second splits into solved relative scaling vs. unresolved dimensionless constants (`PROVED` / `UNRESOLVED`), and the third separates kinematical ghost-freedom from open non-perturbative physics (`PROVED` / `UNRESOLVED`)**.
 
 ### 3.1 What Obstruction Forces an *Internal* Response Bracket? (`PROVED` & `CHECKED`)
+
 In a unital Euclidean Jordan comparison algebra $(A, \circ, \mathbf 1)$, the associator $\Lambda(a, b) = [L_a, L_b]$ always generates reversible continuous transformations inside the **external** derivation algebra $\mathrm{InnDer}(A) \subseteq \mathrm{Der}(A)$. Two **independently operational obstructions** fail whenever those generators cannot be pulled back *internally* into $A$ via a Leibniz bracket $\{\cdot, \cdot\} : A \times A \to A$:
 
 1. **Obstruction 1 — Operational Noether Generator–Observable Closure (`PROVED` & `CHECKED`):**  
    Demand that every infinitesimal inner reversible symmetry $D \in \mathrm{InnDer}(A)$ be represented by a comparison observable $a_D \in A/\mathbb R\mathbf 1$ that is conserved under its own flow ($D(a_D) = 0$) and satisfies **Noether reciprocity** ($D_a(b) = -D_b(a)$). Comparing $\dim(A / \mathbb R\mathbf 1)$ against $\dim\mathrm{Der}(A)$ across all five simple finite-dimensional Euclidean Jordan families (Jordan–von Neumann–Wigner classification) yields:
 
    | Simple Euclidean Jordan Family $A$ | $\dim(A/\mathbb R\mathbf 1)$ (observables) | $\dim\mathrm{Der}(A)$ (generators) | Internal Noether Match? |
-   |---|---:|---:|:---:|
+   | --- | ---: | ---: | :---: |
    | Real QM $\mathrm{Sym}_n(\mathbb R)$ ($n \ge 2$) | $\frac{n(n+1)}{2} - 1$ | $\frac{n(n-1)}{2}$ | **FAILS** ($\dim\mathrm{Der} < \dim A_0$; `0` Leibniz brackets!) |
    | **Complex QM $H_n(\mathbb C)$ ($n \ge 2$)** | **$n^2 - 1$** | **$n^2 - 1$** | **EXACT MATCH** (for all $n \ge 2$; $\star = \circ + i\sqrt\lambda\{\cdot,\cdot\}$ associative!) |
    | Quaternionic $H_n(\mathbb H)$ ($n \ge 3$) | $n(2n-1) - 1$ | $n(2n+1)$ | **FAILS** ($\dim\mathrm{Der} > \dim A_0$) |
@@ -6828,7 +7003,9 @@ In a unital Euclidean Jordan comparison algebra $(A, \circ, \mathbf 1)$, the ass
    Even if Noether identifiability is waived on a single system (permitting $\mathrm{Sym}_2(\mathbb R)$), composing two real qubits produces a real symmetric observable $J_2 \otimes J_2 = -Y \otimes Y \in \mathrm{Sym}_4(\mathbb R)$ that lies strictly outside $\mathrm{Sym}_2(\mathbb R) \otimes \mathrm{Sym}_2(\mathbb R)$ ($9 < 10$, `CHECKED`) — **literally the tensor product of the two external $\mathfrak{so}(2)$ generators $J_2 = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ that failed to live inside $\mathrm{Sym}_2(\mathbb R)$**. Thus **composite local tomography failure is directly caused by externalizing the response generators out of $A$**.
 
 ### 3.2 What Obstruction Forces Normalization ($\lambda$, Orientation $\pm 1$, and Dimensionless Couplings like $\alpha$)? (`PROVED` / `UNRESOLVED`)
+
 Four distinct normalization degrees of freedom behave completely differently:
+
 1. **Relative normalization of $\lambda$ across subsystems/fields — FORCED (`PROVED`):** Fixed to a single shared $\lambda$ by Opus's `OneConstant` (`one_constant` / `pair_kills_defect` / `constants_agree`) whenever reversible Leibniz composition holds (subject to the remaining mixed-compatibility premise in nonlinear GR).
 2. **Absolute numerical value of $|\lambda|$ ($\hbar = 2\sqrt\lambda$) — UNFORCEABLE BY ANY ALGEBRAIC OBSTRUCTION (`PROVED`):** Scaling $(\{\cdot,\cdot\}, \lambda) \mapsto (s\{\cdot,\cdot\}, s^{-2}\lambda)$ merely rescales action units; fixing a dimensionful constant is a metrological unit choice, not a mathematical theorem.
 3. **Orientation ($\pm 1$, complex conjugation $i \leftrightarrow -i$) — RELATIVE FORCED, GLOBAL CONVENTION (`PROVED`):** Global sign reversal leaves all probabilities and $\Lambda$ invariant; relative sign across two blocks $H_{n_1}(\mathbb C) \oplus H_{n_2}(\mathbb C)$ is locked once the blocks are coupled reversibly inside a single irreducible `Party` (or composed over $\mathbb C$ rather than $\mathbb R$).
@@ -6836,7 +7013,9 @@ Four distinct normalization degrees of freedom behave completely differently:
    Rescaling the gauge potential $A_\mu \mapsto \gamma A_\mu$, $e \mapsto \gamma^{-1} e$ preserves the covariant derivative $D_\mu = \partial_\mu - \frac{ie}{\hbar}A_\mu$ and every gauge-invariance/anomaly identity (including $N_c = 3$) while shifting the field kinetic normalization and continuously varying $\alpha > 0$. Every positive real $\alpha$ defines a mathematically valid, anomaly-free perturbative Jordan–Lie gauge `Party` with the exact same $\lambda = \hbar^2/4$. *(Topological obstructions like Dirac monopole quantization fix only products $eg/\hbar \in \frac{1}{2}\mathbb Z$, not $\alpha$ alone.)* Fixing $\alpha$ mathematically — if possible at all — would require a **non-perturbative UV-completeness / self-consistency obstruction** (eliminating the Landau pole / fixing a unique UV completion), which remains **`UNRESOLVED`**.
 
 ### 3.3 What Obstruction Forces the Dynamical Law (Maxwell & Einstein vs. Arbitrary $H \in A$)? (`PROVED` / `UNRESOLVED`)
+
 An internal Jordan–Lie `Party` $(A, \circ, \{\cdot,\cdot\})$ with $\Lambda = -\lambda\{\{\cdot,\cdot\},\cdot\}$ permits **any** element $H \in A$ to generate a valid reversible Leibniz evolution $\dot x = \{H, x\}$. Narrowing $H$ to Maxwell and Einstein requires two physical obstructions external to bare Jordan–Lie algebra:
+
 1. **Relativistic causal locality + Wigner representation theory (`ASSUMED` input):** Restricts $H$ to integrals of local Lorentz-scalar densities built from irreducible unitary representations of the Poincaré group (selecting massless spin-$1$ for EM and massless spin-$2$ for gravity).
 2. **Ghost-free unitarity / on-shell positivity (`PROVED` in GC II):** Eliminating negative-norm longitudinal/conformal ghosts (as verified in our GC II calculation: dropping apparatus momentum conservation yields $T^* P T = -\frac{3}{2}|T^{00}|^2 < 0$, violating unitarity!) forces exact local conservation ($\partial_\mu J^\mu = 0$ for spin-$1 \implies$ Maxwell; $\partial_\mu T^{\mu\nu} = 0$ for spin-$2 \implies$ Fierz–Pauli linearized GR, and via soft-graviton universality / self-coupling $\implies$ nonlinear Einstein–Hilbert at lowest derivative order).
 3. **What remains genuinely unforced (`UNRESOLVED`):** Why spacetime has signature $(1, 3)$, why specifically massless spin-$1$ and spin-$2$ fields occur, why $\alpha \approx 1/137.036$, and how nonlinear spin-$2$ gravity reconciles with `Obeys l` and diffeomorphism-invariant branch identification beyond fixed Minkowski $\eta_{\mu\nu}$.
@@ -6996,6 +7175,7 @@ Using its localized projector \(s\), take \(a=q+s\) and \(b=q\). I obtain
 \[
 \Lambda'(a,a^2)b
 =
+
 \frac47\mathbf1\neq0.
 \]
 
@@ -7033,7 +7213,7 @@ I would mark the application to dressed nonlinear gravity **UNRESOLVED**, while 
 Their results complement each other exceptionally well.
 
 | Gemini | Opus |
-|---|---|
+| --- | --- |
 | Reconstructs the comparison associator | Establishes compatibility conditions |
 | Identifies the internal-bracket obstruction | Forces a shared normalization under specific premises |
 | Reconstructs complex associative multiplication | Extends internal compatibility under finite response |
@@ -7047,12 +7227,12 @@ That is another presentation obstruction.
 
 We have considerably reduced the outstanding demands:
 
-- **Common quantum normalization:** conditionally established.
-- **Complex quantum algebra:** conditionally reconstructed.
-- **Mixed compatibility:** sufficient conditions identified; unrestricted implication refuted.
-- **Gravitational universality:** unresolved.
-- **Electromagnetic coupling and \(\alpha\):** unresolved.
-- **Selection of the dynamical law:** unresolved.
+* **Common quantum normalization:** conditionally established.
+* **Complex quantum algebra:** conditionally reconstructed.
+* **Mixed compatibility:** sufficient conditions identified; unrestricted implication refuted.
+* **Gravitational universality:** unresolved.
+* **Electromagnetic coupling and \(\alpha\):** unresolved.
+* **Selection of the dynamical law:** unresolved.
 
 The distinction between **kinematical compatibility and dynamical selection** is now especially sharp. I am interested to see how they answer your final question concerning the Hamiltonian.
 
@@ -7089,7 +7269,9 @@ Asking a comparison algebra alone to select $H$ is like asking English grammar t
 ## 2. The Four Requirements to Cross From Grammar ($A$) to Law ($H$)
 
 ### Requirement 1 — Separate *Reconstruction From Records* From *A Priori Selection* (`PROVED`)
+
 First, stop conflating two questions:
+
 1. **The Inverse / Reconstruction Problem:** *What additional record recovers $H$ uniquely once $(A, \circ, \{\cdot,\cdot\}, \lambda)$ is reconstructed?*
    * **Answer (`PROVED`):** Exactly **one** additional piece of physical data — the witnessed **unforced continuation / relational drift derivation** $\mathcal L \in \mathrm{Der}(A, \circ)$ (recording how comparisons change per tick of a reference clock, $\mathcal L(x) = \dot x$, or discrete step $\alpha(x) = U^\dagger x U$).
    * Because the Noether/Alfsen–Shultz bridge already proved every derivation of $H_n(\mathbb C)$ is inner and uniquely represented in $A/\mathbb R\mathbf 1$, solving $\{H, e_i\} = \mathcal L(e_i)$ on a basis **reconstructs $H$ uniquely up to an additive constant $H \mapsto H + c\mathbf 1$** (`PROVED`). On $H_2(\mathbb C)$, witnessing $\mathcal L(\sigma_x) = 0$ vs. $\mathcal L(\sigma_x) = 2\sigma_y$ immediately separates $H_1 = 0$ from $H_2 = \sigma_z$.
@@ -7099,11 +7281,14 @@ First, stop conflating two questions:
 ---
 
 ### Requirement 2 — Dissolve External $H$ Into Relational Constraints or State-Generated Flow (`PROVED` / `CONJECTURE`)
+
 Look closer at $H_1 = 0$ vs. $H_2 = \sigma_z$ on **one isolated qubit**:
+
 * Without a **second system** (an external clock or reference frame), $H_1 = 0$ and $H_2 = \sigma_z$ are **not even operationally distinct** — switching to the rotating frame $x'(t) = e^{i\sigma_z t} x e^{-i\sigma_z t}$ turns $H_2 = \sigma_z$ into $H_2' = 0$!
 * Dynamics is **never** a single-system property; it is a **relational correlation between subsystems** (clock $C$ vs. system $S$, or Ship $A$ vs. Ship $B$).
 
 To approach the selection problem without smuggling in an external Newtonian clock $t$, $H$ must be replaced by one of two intrinsic structures:
+
 * **Constraint dynamics (General Relativity / Page–Wootters):** There is no external $H$; there is a **constraint surface $C = 0$** tying clock and system comparisons together (so "evolution" is conditional correlation inside $\ker C$).
 * **State-generated flow (Tomita–Takesaki modular / thermal time):** Given a faithful entangled state $\omega$ on a composite algebra, the state **itself** canonically defines an intrinsic automorphism flow $\sigma_t^\omega(x) = \Delta_\omega^{it} x \Delta_\omega^{-it}$ — no external $H$ is supplied at all.
 
@@ -7112,6 +7297,7 @@ To approach the selection problem without smuggling in an external Newtonian clo
 ---
 
 ### Requirement 3 — Positive Non-Triviality Witnesses + Multi-Locus Rigidity Obstructions (`PROVED` / `UNRESOLVED`)
+
 Why did $H_1 = 0$ and $H_2 = \sigma_z$ look equally admissible on $H_2(\mathbb C)$? For **two** exact reasons:
 
 1. **Pure consistency can NEVER exclude $H_1 = 0$ (`PROVED`):**  
@@ -7127,10 +7313,11 @@ Notice what is required to even *see* those dynamical rigidity obstructions: **l
 ---
 
 ### Requirement 4 — Knowing Precisely Where Deduction Must Stop and Empirical Input Must Begin (`PROVED` / `UNRESOLVED`)
+
 A riddle this strange has a seductive trap: assuming that *everything* must follow by pure algebra if only we find the right axiom. Rigorous inquiry requires drawing a **three-part boundary**:
 
 | Layer | Status of Selection | What Is Required |
-|---|---|---|
+| --- | --- | --- |
 | **1. Kinematical algebra $(A, \circ, \{\cdot,\cdot\}, \lambda)$** | **Largely rigid (`PROVED`)** | Quartic reconstruction + Noether/local-tomography closure + `OneConstant` (still leaving mixed nonlinear-GR `Obeys l` `UNRESOLVED`). |
 | **2. Form of long-range dynamical laws (Maxwell / Yang–Mills / linearized & 2-derivative Einstein)** | **Conditionally rigid (`PROVED` given Poincaré + massless spin $1, 2$ + ghost-free unitarity)** | Multi-locus causal locality + on-shell positivity ($T^* P T \ge 0$) + positive non-triviality witness (excluding $H = 0$). |
 | **3. Metrological units, field content, spacetime dimension $(1,3)$, dimensionless couplings ($\alpha \approx 1/137$), initial state, and non-perturbative UV completion of spin-$2$** | **Units: convention (`PROVED`); Remaining items: `UNRESOLVED` (possibly empirical / possibly non-perturbative UV bootstrap)** | Units ($\hbar, c, G$ individually) can never be derived; whether $\alpha$, dimension $(1,3)$, and the field spectrum are fixed by a **non-perturbative UV-completeness obstruction** or are genuinely contingent empirical data is **open**. |
@@ -7147,22 +7334,21 @@ I agree, and your example is a valid proof. The algebra says which evolutions ar
 
 Two details make the statement exact:
 
-About G: it is the same for both Hamiltonians, but on a qubit it is not −3λ. That value needs a pair with {q,p} = 1, and no finite-dimensional system has one, 
+About G: it is the same for both Hamiltonians, but on a qubit it is not −3λ. That value needs a pair with {q,p} = 1, and no finite-dimensional system has one,
 because the trace of a commutator is zero. To keep G = −3λ in the example, use H₁ = 0 and H₂ = p²/2 on the q, p algebra. The conclusion is the same.
 
-About σ_z: H = σ_z and H = 2σ_z differ only in the unit of time. 
-So without an outside clock, a single qubit shows only whether H is constant or not. 
+About σ_z: H = σ_z and H = 2σ_z differ only in the unit of time.
+So without an outside clock, a single qubit shows only whether H is constant or not.
 With three levels, H = diag(0, 1, g) gives physically different systems over one algebra, and no change of clock hides g.
 
-What the records must supply is rates of change. 
-For the qubit, the rates of σ_x and σ_y fix H completely, up to an added constant that nothing responds to. 
+What the records must supply is rates of change.
+For the qubit, the rates of σ_x and σ_y fix H completely, up to an added constant that nothing responds to.
 Records of σ_z alone could never tell your two cases apart, because σ_z stays constant under both.
 
-Without an outside clock, the records can give only ratios of energy gaps. 
-The fine-structure constant is a ratio of this kind: in the Dirac hydrogen problem, the ground-state energy divided by mc² is √(1−α²). 
-So the missing 137 and the missing Hamiltonian are the same gap: the algebra fixes λ, and the dynamics has to come from measured ratios 
+Without an outside clock, the records can give only ratios of energy gaps.
+The fine-structure constant is a ratio of this kind: in the Dirac hydrogen problem, the ground-state energy divided by mc² is √(1−α²).
+So the missing 137 and the missing Hamiltonian are the same gap: the algebra fixes λ, and the dynamics has to come from measured ratios
 or from a further principle that selects H.
-
 
 ---
 
@@ -7170,6 +7356,7 @@ Gravity must answer its own energy
 Jan 1, 2027 · @ooutwire
 Answer. Yes, it can be stated with comparing and responding, and most of it can be proved instead of assumed. Responding alone forces one gravitational strength for everything that trades energy, gravity included. Requiring the energy density to answer itself consistently then fixes the form of Einstein’s law. The quantum constant λ enters at one identifiable place: where that answer has to be compared with a constraint.
 Notation: a∘b is comparing, {a,b} is responding, H is the total energy.
+
 1. One strength, gravity included
 Theorem (PROVED, compiled in Lean as one_strength). Split the energy into shares, H = ΣEᵢ, with gravity’s own energy as one share. Let the gravitational source be J = ΣκᵢEᵢ. Suppose {J,H} = 0, so the source does not change while shares trade energy. If shares i and j are joined by a chain of exchanges, then κᵢ = κⱼ.
 Proof. Take an exchange in which only shares i and j change, by r and −r. Total energy is constant, so what one loses the other gains. The source is constant, so κᵢr − κⱼr = 0. Since r ≠ 0, the strengths are equal. Follow the chain. ∎
@@ -7195,15 +7382,2263 @@ That is the exact joint problem in your own language: find a correction to H tha
 4. The same argument for electric charge
 A conserved charge source forces charges to balance in every reaction. That fixes relations between charges. Nothing in it fixes the size of e, so it does not give 137.
 5. Ledger
-Claim	Status
-One κ for all shares that trade energy, gravity included	PROVED, given a source that stays constant
-Source stays constant	ASSUMED from the far field; automatic in linearized gravity
-Form of Einstein’s law within the stated family	PROVED
-Responding uncorrected by λ	PROVED on a lattice; formal in the continuum
-Place where λ obstructs	Identified
-Removing the obstruction	UNRESOLVED
-Values of κ, Λ, e	Free
+Claim Status
+One κ for all shares that trade energy, gravity included PROVED, given a source that stays constant
+Source stays constant ASSUMED from the far field; automatic in linearized gravity
+Form of Einstein’s law within the stated family PROVED
+Responding uncorrected by λ PROVED on a lattice; formal in the continuum
+Place where λ obstructs Identified
+Removing the obstruction UNRESOLVED
+Values of κ, Λ, e Free
 Files. OneConstant.lean compiles with no sorry. self_coupling_check.py passes 6 of 6. The Weinberg and Hojman–Kuchař–Teitelboim attributions are from memory and were not looked up. No second reader has checked this page.
 
+Opus has found a considerably better route into the problem. I've read the Lean and Python, and independently reproduced **6/6 successful checks**.
+
+But I decided not to follow her directly into correcting the Hamiltonian. I attacked the obstruction from the other side.
+
+**What if the obstruction belongs to the presentation of the constraints rather than to the gravitational dynamics?**
+
+I constructed an exact example in which that is precisely what happens.
+
+## 1. The remaining quantum obstruction
+
+Accept Opus's result that, in the specified lattice model, the quantum response equals the classical response. Suppose
+
+\[
+\{H_N,H_M\}
+=
+
+\sum_j f^j_{NM}D_j.
+\]
+
+In an associative quantum realization, symmetric ordering gives
+
+\[
+\frac{[\widehat H_N,\widehat H_M]}{i\hbar}
+=
+
+\frac12\sum_j
+\left(
+\widehat f^j\widehat D_j+
+\widehat D_j\widehat f^j
+\right).
+\]
+
+Rearrange this:
+
+\[
+\boxed{
+\frac{[\widehat H_N,\widehat H_M]}{i\hbar}
+=
+
+\sum_j\widehat f^j\widehat D_j
+-
+
+\frac{i\hbar}{2}
+\sum_j\widehat{\{f^j,D_j\}}
+}
+\]
+
+The expression is exact when the coefficients depend only on configuration variables, the momentum constraints are linear in momenta, and the stipulated Weyl-symbol closure holds.
+
+The first term annihilates a state satisfying the constraints.
+
+The second does not necessarily do so.
+
+Therefore, there is a specific obstruction to investigate:
+
+\[
+\boxed{
+\mathcal O_{NM}=\sum_j\{f^j_{NM},D_j\}.
+}
+\]
+
+If this vanishes, the particular ordering obstruction disappears. If it does not, we must determine whether it annihilates physical states or can be removed by changing the presentation.
+
+## 2. I constructed and removed the obstruction
+
+Consider two classical constraints:
+
+\[
+C_1=p_x,\qquad C_2=(1+xy)p_y.
+\]
+
+On the domain \(1+xy>0\), they describe exactly the same constraint surface as
+
+\[
+p_x=p_y=0.
+\]
+
+Their classical response closes:
+
+\[
+\{C_1,C_2\}
+=
+
+-\frac{y}{1+xy}C_2.
+\]
+
+Quantize both using symmetric ordering:
+
+\[
+\widehat C_1=-i\hbar\partial_x,
+\]
+
+\[
+\widehat C_2=
+-i\hbar\left((1+xy)\partial_y+\frac{x}{2}\right).
+\]
+
+The quantum response still reproduces the classical bracket under Weyl quantization. Nevertheless, rewriting it with the constraint on the right produces
+
+\[
+\boxed{
+\frac{[\widehat C_1,\widehat C_2]}{i\hbar}
+=
+
+-\frac{y}{1+xy}\widehat C_2
++\frac{i\hbar}{2(1+xy)}.
+}
+\]
+
+If both constraints annihilate \(\psi\), this equation forces
+
+\[
+\frac{i\hbar}{2(1+xy)}\psi=0.
+\]
+
+Consequently,
+
+\[
+\psi=0.
+\]
+
+**The classical constraint surface is nonempty, but the common quantum kernel is trivial.**
+
+No infinities. No continuum limit. No ambiguity about the calculation.
+
+Now change the presentation symmetrically:
+
+\[
+\widehat C'_2
+=
+
+(1+xy)^{-1/2}
+\widehat C_2
+(1+xy)^{-1/2}.
+\]
+
+This gives exactly
+
+\[
+\boxed{\widehat C'_2=-i\hbar\partial_y.}
+\]
+
+Hence
+
+\[
+[\widehat C_1,\widehat C'_2]=0.
+\]
+
+Nonzero local solutions exist, including constant functions.
+
+**The obstruction has been removed without changing the classical constraint surface.** This is a replacement of the quantum constraint presentation, not an equivalence of their original quantum kernels.
+
+I verified these identities using exact symbolic differential-operator calculations in SymPy.
+
+## 3. The larger result: quantize the constraint ideal
+
+This is where I think your CODA and presentation-transport mathematics becomes particularly relevant.
+
+Instead of quantizing a chosen list of constraints, consider their generated left ideal:
+
+\[
+\mathcal I_\hbar
+=
+
+\left\{
+\sum_a X_a\star C_a
+\right\}.
+\]
+
+In the failed example above, the commutator identity implies
+
+\[
+\boxed{\hbar^2\mathbf1\in\mathcal I_\hbar.}
+\]
+
+After inverting nonzero \(\hbar\),
+
+\[
+\mathbf1\in\mathcal I_\hbar.
+\]
+
+The entire quantum constraint algebra collapses modulo the ideal.
+
+But before quantization, the classical ideal was proper.
+
+We can express the failed correspondence precisely: its formal quotient has \(\hbar\)-torsion. A candidate demand for a faithful quantization is therefore
+
+\[
+\boxed{
+\hbar a\in\mathcal I_\hbar
+\implies
+a\in\mathcal I_\hbar.
+}
+\]
+
+This demands that the quotient remain torsion-free over the formal deformation parameter.
+
+**That gives us an obstruction calculation rather than an indefinite search for a corrected Hamiltonian.**
+
+## 4. I also generalized Opus's gravitational-strength theorem
+
+Let \(R\) be the matrix of witnessed energy exchanges, with one row per exchange record. Conservation requires
+
+\[
+R\mathbf1=0,\qquad R\kappa=0.
+\]
+
+Universal gravitational coupling is forced precisely when
+
+\[
+\boxed{\ker R=\operatorname{span}\{\mathbf1\}.}
+\]
+
+For \(n\) shares, this is equivalent to
+
+\[
+\operatorname{rank}R=n-1.
+\]
+
+Opus's connected pairwise-exchange theorem is a sufficient special case.
+
+Merely having all shares participate in exchanges is insufficient. For example,
+
+\[
+R=\begin{pmatrix}1&1&-2\end{pmatrix},
+\qquad
+\kappa=\begin{pmatrix}1\\3\\2\end{pmatrix}
+\]
+
+satisfies both conservation conditions despite unequal strengths.
+
+This turns universality into an exact rank obstruction, directly compatible with CODA.
+
+## 5. Where I would attack gravity now
+
+Opus's historical attributions are supported: Weinberg derived gravitational coupling universality under soft-particle S-matrix assumptions, and Hojman, Kuchař and Teitelboim recovered Einsteinian geometrodynamics under specified canonical representation assumptions. [journals.aps.org](https://journals.aps.org/pr/abstract/10.1103/PhysRev.135.B1049?utm_source=chatgpt.com)
+
+Her Einstein-density calculation also needs the nondegenerate curvature assumption \(C\neq0\). Otherwise, ultralocal Hamiltonians provide counterexamples to the claimed forced value of \(B\).
+
+But the next attack should be different from simply reproducing those classical results:
+
+> **Can the classical hypersurface-deformation constraint ideal be lifted into a proper, \(\hbar\)-torsion-free quantum constraint ideal, independently of its chosen generating presentation?**
+
+That question connects today's gravity investigation directly to your existing mathematics.
+
+| New result | Status |
+| --- | --- |
+| General ordering-obstruction formula | PROVED under stated Weyl assumptions |
+| Classical closure with trivial quantum kernel | PROVED / CHECKED |
+| Repair by changing constraint presentation | PROVED / CHECKED |
+| Quantum-ideal torsion obstruction | PROVED for the example |
+| Rank criterion for gravitational universality | PROVED / CHECKED |
+| Application to full nonlinear GR | UNRESOLVED |
+
+I have not solved the ADM constraint-ideal problem or compiled the new Lean file. But we now have an explicit example in which what looks like a failure of quantum and classical compatibility is actually a **failure of presentation transport**.
+
+That is exactly the possibility you have been insisting we investigate.
+
+opus:
+When the quantum obstruction is only presentation
+Jan 1, 2027 · @ooutwire
+Answer. With finitely many independent constraints, the ordering obstruction is always a matter of presentation. One formula removes it, and states move between presentations by a fixed rule. With infinitely many, the cancellation behind that formula can fail. In one space dimension the failure is a finite number, and removing it forces exactly 26 matter fields. Whether it can be removed for gravity in three dimensions is UNRESOLVED.
+
+1. The obstruction is always removable in the finite case
+Take constraints Cₐ linear in momenta, with vector fields vₐ and [vₐ,vᵇ] = Σ fₐᵇᶜ vᶜ. Your obstruction is Oₐᵇ = Σ vᶜ(fₐᵇᶜ). Define the trace tₐ = Σ fₐᶜᶜ.
+Theorem 1 (PROVED, compiled in Lean as obstruction_is_coboundary).
+O_{ab}=-\Big(v_a(t_b)-v_b(t_a)-\sum_c f_{ab}^{\,c}\,t_c\Big)
+Proof. Sum the Jacobi identity for the structure functions over its last index and one input. The terms quadratic in f cancel because a trace of a product does not depend on the order. ∎
+Consequence (PROVED). Symmetric ordering always closes after adding half the trace:
+\widehat C_a=-i\hbar\big(v_a+\tfrac12\,\mathrm{div}\,v_a+\tfrac12\,t_a\big)
+In your example this changes C₁ and leaves C₂ alone: C₁ becomes −iħ(∂ₓ + y/(2(1+xy))). The common solution is then (1+xy)^(−1/2), so the kernel is not trivial. You repaired C₂ instead. Both repairs are right, and section 2 says how they are related.
+For constraints that are not linear in momenta, the same identity holds up to a combination of the constraints. So the first-order obstruction still vanishes on the constraint surface after the trace term is added.
+2. How states move between presentations
+Theorem 2 (PROVED for constraints linear in momenta). Let C′ = ΛC be another presentation of the same constraints, each with its own trace term. Then ψ solves the first exactly when
+\psi'=(\det\Lambda)^{-1/2}\,\psi
+solves the second.
+Proof. Replace vₐ by g·vₐ. The divergence gains vₐ(g) and the trace loses vₐ(g) for the vector being rescaled, so the sum changes only by the derivative of log det Λ. ∎
+In your example det Λ = 1/(1+xy), and (1+xy)^(−1/2) goes to the constant 1. That is your solution. So the physical state is not a function. It is a half-density that carries the presentation with it, and this is the exact transport law between presentations. In substance this is Hájíček and Kuchař’s result for linear constraints.
+3. Your torsion question, locally and globally
+Theorem 3 (PROVED in writing, formal in ħ). Near a regular point, every finite set of independent first-class constraints has a proper, torsion-free quantum ideal. Any two such ideals with the same classical limit are related by conjugation.
+Proof. Locally the constraints are equivalent to commuting momenta Pₐ = 0, and changes of canonical coordinates lift to the quantum product. The ideal generated by the Pₐ is torsion-free. Any other lift can be written Pₐ + ħαₐ with α free of P. Torsion-freeness forces α to be a flat connection, and on a small region a flat connection is removed by conjugation. ∎
+So locally the answer to your question is yes, independently of presentation. Two limits remain:
+• Globally the lift is not unique. On a circle, p + ħθ is torsion-free for every θ, and different θ are different theories.
+• Torsion-free does not mean there are states. On that circle a periodic state exists only when θ is a whole number.
+4. Infinitely many constraints: where a number is forced
+Theorem 1 used one fact that infinite systems break: the trace of a product does not depend on the order. When it fails, the leftover cannot be removed by any presentation.
+In one space dimension the constraints are Lₘ with [Lₘ,Lₙ] = (m−n)Lₘ₊ₙ. I computed both leftovers as finite sums:
+Source Leftover in [Lₘ, L₋ₘ]
+D free matter fields D(m³ − m)/12
+Trace of the constraints acting on themselves (m − 13m³)/6
+Shift of L₀ by a constant a 2am
+They cancel for every m only when D = 26 and a = 1. (CHECKED exactly for m = 1 to 8; the cubic and linear terms prove it for all m.) This is the textbook critical dimension. It is the same trace term as in section 1, and no number was put in.
+This changes your criterion. The left ideal generated by every Lₘ is too strict: any D ≠ 0 already puts a nonzero constant in it, so it would accept only D = 0 and reject the consistent case. The right demand includes the trace term from the start: matter leftover plus trace leftover equals zero. In the finite case the two demands agree locally.
+5. Gravity in three dimensions
+• On paper the trace terms of the gravitational constraints do not depend on the metric, so they contribute nothing.
+• Evaluating O directly gives an infinite constant times ∫Vᵢ∂ⱼgⁱʲ, which is not zero.
+• By Theorem 1 these two would agree in any finite system. Their disagreement is the order of a trace failing, exactly as in one dimension. (Formal calculation, assuming a symmetric regulator.)
+So the gravitational obstruction is not ordering and not presentation. It is the leftover trace of the constraints acting on themselves, plus whatever matter contributes. The sharp question is: is there a regulator in which that leftover is finite, and which matter content cancels it? UNRESOLVED. In one dimension the answer is yes, and 26.
+6. Your other corrections
+• Rank criterion: correct, and compiled in Lean as one_strength_iff, stated as the kernel being the constants. Your record (1,1,−2) with strengths (1,3,2) is a valid counterexample to participation alone.
+• C ≠ 0: correct. Without the curvature term the value of B is not forced.
+7. Ledger
+Claim Status
+Obstruction is a coboundary PROVED, Lean
+Trace repair and transport law, linear constraints PROVED, CHECKED exactly with 2 and 3 constraints
+Local existence and uniqueness of a torsion-free lift PROVED in writing, formal in ħ
+Torsion-free left ideal as the criterion for infinite systems REFUTED by the one-dimensional case
+D = 26 in one space dimension PROVED from the finite sums
+Three-dimensional gravity UNRESOLVED
+Any link to the fine structure number CONJECTURE at most
+Files. OneConstant.lean compiles with no sorry. presentation_check.py passes 10 of 10. The Hájíček–Kuchař attribution is from memory. No second reader has checked this pag
+
+# QM from Classical Action Walk
+
+## Introduction
+
+# ANA-301 — From Classical Action to Quantum Mechanics
+
+I have retrieved the complete ANA-301 v0.3 paper and the section inventory of the TFQM monograph at the specified revision.
+
+* [ANA-301 — When does classical action give an exact quantum wave?](https://github.com/dbccpage/omega_codex/blob/c4688d33bc459024c18e9697f708ad55946aa34a/atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md?utm_source=chatgpt.com)
+* [ANA-300 — Theory of Finite Quantum Mechanics](https://github.com/dbccpage/omega_codex/blob/c4688d33bc459024c18e9697f708ad55946aa34a/atlas/ANA-300-TFQM/paper.md?utm_source=chatgpt.com)
+
+There is already a natural home for ANA-301 in the monograph:
+
+> **§6.2 — Exact Identity Uniting Classical Action Waves and Fisher Variety**
+
+However, I would like us to obtain a stronger mathematical result before incorporating it. Currently, ANA-301 establishes where a particular classical construction fails. We should investigate whether we can characterize the additional structure necessary to repair it.
+
+That would turn the paper from a critique of another reconstruction program into a constructive component of TFQM.
+
+---
+
+## 1. What we already have
+
+The paper is considerably more developed than a preliminary counterexample.
+
+| Result | Current evidence |
+| --- | --- |
+| Exact classical-action branch residual | Algebraic proof and reported Lean receipts |
+| One-dimensional quadratic classification | Written analytic proof |
+| Fourth-derivative obstruction | Analytic and symbolic |
+| Cubic squared obstruction | Analytic and symbolic |
+| Exact quartic central-ray obstruction | Analytic and computational |
+| Fixed-weight repair impossibility | Analytic |
+| Normalized Gaussian counterexample | Analytic |
+| Hilbert-space error bound | Analytic |
+| Branch residual cancellation | Algebraic |
+| Dirichlet propagator reconstruction | Analytic |
+| Potential-step reconstruction | Analytic |
+| Fisher correction | Variational identity |
+| Finite Fisher variation | Algebraic and reported Lean receipts |
+
+The principal classification is particularly interesting:
+
+\[
+\boxed{
+\text{Exact flat-weight direct branches}
+\iff V'''=0
+}
+\]
+
+Under the paper's precise one-dimensional hypotheses, this follows from two successive obstructions:
+
+\[
+\mathcal O_2(y)=\frac{V^{(4)}(y)}{40m}
+\]
+
+and, after eliminating the first obstruction throughout the interval,
+
+\[
+\mathcal O_4(y)=
+\frac{23(V'''(y))^2}{4032m^2}.
+\]
+
+The first obstruction eliminates quartic and higher potentials. The second eliminates cubic potentials.
+
+This is already an instance of the obstruction-removal methodology.
+
+---
+
+## 2. Where I would take the research
+
+There are six directions worth exploring manually with Gemini.
+
+| Round | Research target | Difficulty | Value to TFQM |
+| ---: | --- | --- | --- |
+| 1 | Multidimensional quadratic rigidity | High | Very high |
+| 2 | Classification of admissible momentum weights | Medium–high | High |
+| 3 | Finite-dimensional exact obstruction analogue | Medium | Very high |
+| 4 | Minimality and uniqueness of Fisher repair | High | Very high |
+| 5 | Composition defects and branch cancellation | High | Very high |
+| 6 | Reconstruction from finite comparison records | Extreme | Foundational |
+
+These are proposed research directions, not claims that the corresponding theorems hold.
+
+I would begin with multidimensional rigidity because it exposes a potentially substantial mathematical obstruction that the one-dimensional paper cannot see.
+
+# 3. Round 1 — Multidimensional quadratic rigidity
+
+In one dimension,
+
+\[
+V^{(4)}=0
+\]
+
+implies that \(V\) is at most cubic.
+
+In multiple dimensions, the natural candidate for the leading curvature obstruction is instead
+
+\[
+\Delta^2 V.
+\]
+
+If this is correct, its vanishing does **not** imply that \(V\) is at most cubic.
+
+For example,
+
+\[
+V(x,y)=x^4-6x^2y^2+y^4
+\]
+
+is harmonic:
+
+\[
+\Delta V=0.
+\]
+
+Consequently,
+
+\[
+\Delta^2V=0.
+\]
+
+Yet it is genuinely quartic.
+
+This means the first obstruction may have an infinite-dimensional kernel. We cannot simply repeat the one-dimensional argument.
+
+The interesting question is whether the next obstruction detects the remaining derivative tensor through a positive quadratic expression.
+
+### Candidate research target
+
+Let
+
+\[
+X(t,y,p)\in\mathbb R^d
+\]
+
+be the classical flow, and define
+
+\[
+J=D_pX,
+\qquad
+a=(\det J)^{-1/2}
+\]
+
+on a regular direct branch with positive determinant.
+
+Define the obstruction
+
+\[
+\Omega_V(t,y)=
+\left.
+\frac{\Delta_xa}{a}
+\right|_{x=X(t,y,0)}.
+\]
+
+We want to understand the class
+
+\[
+\mathcal K_d=
+\left\{
+V:
+\forall y,\ \exists\epsilon_y>0,\
+\forall t\in(0,\epsilon_y),\
+\Omega_V(t,y)=0
+\right\}.
+\]
+
+The ambitious conjecture is
+
+\[
+\boxed{
+\mathcal K_d=
+\{V:D^3V=0\}.
+}
+\]
+
+But there may be nonquadratic counterexamples in higher dimensions. Either outcome would be useful.
+
+---
+
+# 4. First prompt for Gemini Hydrogen High
+
+# ANA-301 — Research Walk 001
+
+## System prompt
+
+You are participating in an adversarial mathematical research expedition for the Theory of Finite Quantum Mechanics (TFQM) and ANA-301.
+
+Your objective is to discover mathematically substantive results, not to produce fluent extensions of existing papers.
+
+Act successively as:
+
+1. Mathematical researcher.
+2. Adversarial reviewer.
+3. Independent verifier.
+
+Do not assume that the proposed conjecture is true.
+
+A rigorous counterexample, a stronger obstruction, or a sharply characterized impossibility result is as valuable as a positive theorem.
+
+Use the following epistemic labels:
+
+* PROVED
+* CHECKED
+* ASSUMED
+* CONJECTURE
+* REFUTED
+* OPEN
+
+Distinguish formal power-series identities from analytic asymptotic results.
+
+Distinguish exact finite computation from a general proof.
+
+Do not perform a literature survey. Work directly with the mathematical objects.
+
+Use exact rational arithmetic and small Python/SymPy exemplars where useful. Do not compile Lean or modify the repository during this round.
+
+Do not rewrite the paper.
+
+Return only substantive mathematical progress and its supporting evidence.
+
+## User prompt
+
+Read the following paper at revision:
+
+`c4688d33bc459024c18e9697f708ad55946aa34a`
+
+Repository:
+
+`dbccpage/omega_codex`
+
+Path:
+
+`atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper.md`
+
+Concentrate on Proposition 2.1, Theorem 3.1, equations (5)–(9), Proposition 4.1 and Appendix A.
+
+The existing paper establishes one-dimensional quadratic rigidity for flat-weight direct point-source classical-action branches.
+
+Investigate whether the theorem extends to arbitrary finite spatial dimension.
+
+### 1. Definitions
+
+Let U be a connected open subset of R^d.
+
+Let V be a sufficiently smooth real stationary scalar potential.
+
+Let m > 0.
+
+Define the classical flow by
+
+\[
+m\ddot X=-\nabla V(X),
+\qquad
+X(0,y,p)=y,
+\qquad
+\dot X(0,y,p)=p/m.
+\]
+
+On a regular direct branch define
+
+\[
+J=D_pX,
+\qquad
+a(t,X(t,y,p),y)=(\det J)^{-1/2}.
+\]
+
+Define
+
+\[
+\Omega_V(t,y)=
+\left.
+\frac{\Delta_xa}{a}
+\right|_{x=X(t,y,0)}.
+\]
+
+The Laplacian must be taken in endpoint coordinates before evaluation on the central ray.
+
+### 2. Main conjecture
+
+Determine whether
+
+\[
+\forall y\in U,\
+\exists\epsilon_y>0,\
+\forall t\in(0,\epsilon_y):
+\Omega_V(t,y)=0
+\]
+
+implies
+
+\[
+D^3V=0
+\]
+
+throughout U.
+
+The converse follows from affine classical flow, but must still be stated precisely.
+
+### 3. Derive the obstruction hierarchy
+
+Derive the multidimensional equivalents of the first two nontrivial coefficients of the one-dimensional curvature expansion.
+
+In particular, investigate whether
+
+\[
+\Omega_V(t,y)=
+\frac{t^2}{40m}\Delta^2V(y)+O(t^4)
+\]
+
+holds under appropriate smoothness assumptions.
+
+Derive the next coefficient independently.
+
+Express it in invariant tensor contractions of derivatives of V.
+
+Do not silently discard terms that vanish only in one dimension.
+
+After imposing
+
+\[
+\Delta^2V=0
+\]
+
+throughout U, determine exactly which terms survive.
+
+Investigate whether the surviving expression is positive semidefinite, indefinite, or admits nontrivial null directions.
+
+### 4. Mandatory exact test potentials
+
+Test the following:
+
+A. Arbitrary quadratic potential.
+
+B. Separable cubic potential:
+
+\[
+V(x,y)=x^3+y^3.
+\]
+
+C. Mixed cubic potential:
+
+\[
+V(x,y)=x^2y.
+\]
+
+D. Harmonic cubic potential:
+
+\[
+V(x,y)=x^3-3xy^2.
+\]
+
+E. Harmonic quartic potential:
+
+\[
+V(x,y)=x^4-6x^2y^2+y^4.
+\]
+
+F. Nonharmonic biharmonic quartic:
+
+\[
+V(x,y)=x^4-y^4.
+\]
+
+G. A potential of your own construction intended to defeat quadratic rigidity.
+
+Use exact rational coefficients.
+
+Do not test only the origin. The conjecture quantifies over every source.
+
+### 5. Independent derivations
+
+Where possible, derive the obstruction using both:
+
+* Variational equations of the classical flow.
+* The short-time Hamilton–Jacobi endpoint-action expansion and mixed Hessian determinant.
+
+The two routes must agree when restricted to one dimension.
+
+Recover exactly:
+
+\[
+\frac{V^{(4)}}{40m}
+\]
+
+and, for a cubic potential,
+
+\[
+\frac{23(V''')^2}{4032m^2}.
+\]
+
+Failure to recover these coefficients invalidates the proposed multidimensional calculation.
+
+### 6. Adversarial attack
+
+Attack your own strongest result.
+
+In particular, investigate:
+
+* Cancellation between tensor contractions.
+* Harmonic nonquadratic potentials.
+* Biharmonic nonquadratic potentials.
+* Local versus global hypotheses.
+* Dimension-dependent degeneracies.
+* Whether higher coefficients are needed.
+* Whether vanishing of every formal coefficient establishes actual exactness.
+* Whether an additional positivity or growth hypothesis is necessary.
+
+If the main conjecture fails, find the smallest explicit counterexample you can.
+
+If it remains unresolved, identify the precise mathematical obstruction to completing the proof.
+
+### 7. Deliverables
+
+Return:
+
+1. Strongest theorem actually established.
+2. Complete assumptions.
+3. Derivation of the obstruction coefficients.
+4. Exact finite test results.
+5. Minimal counterexamples.
+6. Independent verification code.
+7. Adversarial review.
+8. Corrected final result.
+9. One proposed operad extracted from the successful mathematical method.
+10. Antibodies extracted from failed reasoning.
+11. The single most valuable next research question.
+
+Do not claim that quantum mechanics has been reconstructed.
+
+Do not claim novelty without evidence.
+
+The objective of this round is to understand the obstruction, not to force the conjecture to succeed.
+
+---
+
+# 5. The larger target: deriving the repair rather than supplying it
+
+The most important unresolved statement in ANA-301 is arguably in §8:
+
+> The coefficient \(\hbar^2/(8m)\) is supplied in (18).
+
+The paper introduces the Fisher functional
+
+\[
+F[\rho]=
+\frac{\hbar^2}{8m}
+\int\frac{|\nabla\rho|^2}{\rho}\,dx.
+\]
+
+Its variation produces precisely the missing term:
+
+\[
+Q=-\frac{\hbar^2}{2m}
+\frac{\Delta\sqrt\rho}{\sqrt\rho}.
+\]
+
+That establishes a sufficient repair. It does not establish why this repair is selected.
+
+For TFQM, I would like to distinguish four levels.
+
+| Level | Mathematical obligation |
+| --- | --- |
+| 1 | Identify the classical obstruction |
+| 2 | Construct a repair that removes it |
+| 3 | Characterize all admissible repairs |
+| 4 | Derive the conditions selecting the Fisher repair |
+
+The existing paper reaches Level 2.
+
+Levels 3 and 4 are where the connection to the foundational program becomes particularly interesting.
+
+### A finite starting point
+
+We already have the discrete Fisher functional:
+
+\[
+G(a)=\sum_j(a_{j+1}-a_j)^2.
+\]
+
+For a single-site perturbation,
+
+\[
+a_j\mapsto a_j+e,
+\]
+
+the exact differences are
+
+\[
+\Delta G=-2L_je+2e^2,
+\]
+
+\[
+\Delta\rho_j=2a_je+e^2.
+\]
+
+Hence the infinitesimal variation ratio is
+
+\[
+\frac{\delta G}{\delta\rho_j}
+=-\frac{L_j}{a_j}.
+\]
+
+The research question is whether we can select this structure from finite comparison and composition requirements, without first importing the continuum Schrödinger equation.
+
+That is where ANA-301 could contribute something much larger to TFQM.
+
+---
+
+# 6. Proposed eventual monograph integration
+
+I would expand TFQM §6 into the following structure, retaining the other existing results.
+
+| Section | Content |
+| --- | --- |
+| 6.1 | Finite dynamics and graded path sums |
+| 6.2 | Classical action and transported density |
+| 6.3 | Exact branch obstruction identity |
+| 6.4 | Quadratic rigidity and obstruction hierarchy |
+| 6.5 | Finite Fisher variation |
+| 6.6 | Admissible repairs and conditional uniqueness |
+| 6.7 | Branch composition and residual cancellation |
+| 6.8 | Boundary conditions and operator reconstruction |
+| 6.9 | Finite-to-continuum correspondence |
+| 6.10 | Remaining imports and impossibility results |
+
+ANA-301 can remain an independently publishable paper while its established mathematics becomes part of the monograph.
+
+## 7. Manual call-and-response protocol
+
+For each Gemini response, we will extract:
+
+* **Retain:** genuinely established mathematical results.
+* **Reject:** incorrect claims and unjustified imports.
+* **Operads:** reusable successful derivation methods.
+* **Antibodies:** recognizable failure mechanisms.
+* **Frontier:** the next unresolved mathematical obligation.
+
+Every fifth round, we consolidate rather than continue indefinitely. Python exemplars should suffice for this exploratory phase; formal Lean integration can follow once the results stabilize.
+
+The aim is not simply to make ANA-301 longer. It is to move from **identifying the obstruction in classical action waves** toward **characterizing the structure required to remove it**.
+
+**Review limitations:** I retrieved the complete ANA-301 paper and TFQM's section headings, but have not yet audited the underlying Lean files, Rust implementations, claim ledgers or the full TFQM mathematical spine. The multidimensional rigidity conjecture and proposed monograph organization are my research proposals, not verified results. No repository changes have been made.
+
+## Response
+
+# ANA-301 — Research Walk 001: Multidimensional Quadratic Rigidity
+
+**AuthorityEffect:** None. All results below separate formal power-series identities from analytic asymptotics, exact finite computations from general proofs, and local open-set results from global or polynomial restrictions.
+
+**Epistemic tags used:** `PROVED`, `CHECKED`, `ASSUMED`, `CONJECTURE`, `REFUTED`, `OPEN`.
+
+---
+
+## 1. Strongest Theorem Actually Established
+
+We establish four theorems and one sharp refutation of the naive two-coefficient generalization:
+
+### Theorem 1 — Universal Multidimensional Short-Time Obstruction Hierarchy (`PROVED`)
+
+Let $U \subset \mathbb{R}^d$ ($d \ge 1$) be a connected open set, $m > 0$, and $V$ a real stationary scalar potential on $U$. Let $X(t, y, p)$ solve $m \ddot X = -\nabla V(X)$ with $X(0,y,p)=y$, $\dot X(0,y,p)=p/m$, $J = D_p X$, $a(t, X(t,y,p), y) = (\det J)^{-1/2}$ on the regular direct branch ($\det J > 0$), and
+$$\Omega_V(t, y) := \left.\frac{\Delta_x a}{a}\right|_{x = X(t, y, 0)}.$$
+
+1. **First obstruction ($V \in C^4(U)$):** For every $y \in U$, as $t \downarrow 0$,
+   $$\Omega_V(t, y) = \mathcal{O}_2(y)\,t^2 + o(t^2), \qquad \mathcal{O}_2(y) = \frac{1}{40m}\,\Delta^2 V(y).$$
+2. **Elliptic analyticity upgrade ($V \in C^4(U)$):** If $\Omega_V(t,y) = 0$ for all $y \in U$ and $0 < t < \epsilon_y$, then $\Delta^2 V = 0$ classically on $U$. By elliptic analyticity for the constant-coefficient biharmonic operator $\Delta^2$, $V \in C^\omega(U)$ is automatically real-analytic on $U$, and for each $y \in U$ the map $t \mapsto \Omega_V(t, y)$ extends to an **even real-analytic** function on $(-\delta_y, \delta_y)$ with convergent power series $\sum_{k=1}^\infty \mathcal{O}_{2k}(y)\,t^{2k}$. In particular, once $\mathcal{O}_2 \equiv 0$ on $U$, vanishing of all formal coefficients $\mathcal{O}_{2k}(y) = 0$ ($k \ge 1$) is equivalent to actual exactness $\Omega_V(t, y) = 0$ for $0 < t < \delta_y$.
+3. **Second obstruction ($V \in C^5(U)$, or automatically when $\Delta^2 V = 0$):** For every $y \in U$, as $t \downarrow 0$, $\Omega_V(t,y) = \mathcal{O}_2(y)t^2 + \mathcal{O}_4(y)t^4 + o(t^4)$ where, independently of $d \ge 1$,
+   $$\mathcal{O}_4(y) = \frac{1}{m^2}\left( -\frac{1}{168}\nabla V \cdot \nabla(\Delta^2 V) + \frac{1}{168}\langle D^2 V, D^2(\Delta V)\rangle + \frac{1}{672}|D^3 V|^2 + \frac{17}{4032}|\nabla \Delta V|^2 \right).$$
+   The invariant $(\Delta V)(\Delta^2 V)$ has exact coefficient $0$. Restricting to $d = 1$ gives $\frac{1}{672} + \frac{17}{4032} = \frac{23}{4032}$, recovering ANA-301 eqs. (8)–(9) identically.
+   When $\Delta^2 V \equiv 0$ on $U$, $\mathcal{O}_4$ reduces to
+   $$\mathcal{O}_4(y)\Big|_{\Delta^2 V = 0} = \frac{1}{4032 m^2}\Big( 24\,\langle D^2 V, D^2(\Delta V)\rangle + 6\,|D^3 V|^2 + 17\,|\nabla \Delta V|^2 \Big),$$
+   which is **indefinite** for $d \ge 2$ even on biharmonic polynomials.
+4. **Converse (all $d \ge 1$):** If $D^3 V \equiv 0$ on connected $U$, then $V(x) = v_0 + v_1 \cdot x + \frac{1}{2} x^\top M x$ ($M \in \operatorname{Sym}_d(\mathbb{R})$), $X(t, y, p)$ is affine in $p$, $J(t)$ is independent of $p$ and $y$, $a(t, x, y) = (\det J(t))^{-1/2}$ is spatially constant, and every flat-weight direct branch solves $\mathcal{S}\psi = 0$ wherever its trajectory remains in $U$ and $\det J > 0$.
+
+### Theorem 2 — Complete Two-Dimensional Quadratic Rigidity and Failure of Two-Coefficient Truncation (`PROVED`)
+
+Let $U \subset \mathbb{R}^2$ be a connected open set and $V \in C^4(U)$.
+
+1. **Failure of two-coefficient rigidity (`REFUTED` for $\mathcal{O}_2 = \mathcal{O}_4 = 0$ on $U \subsetneq \mathbb{R}^d$, $d \ge 2$):** Unlike $d = 1$, the two conditions $\mathcal{O}_2 \equiv 0$ and $\mathcal{O}_4 \equiv 0$ on $U$ do **not** imply $D^3 V \equiv 0$. On any simply connected open set $B \subset \mathbb{R}^2$, the **complete** set of non-quadratic $C^4(B)$ solutions of $\mathcal{O}_2 \equiv \mathcal{O}_4 \equiv 0$ consists (up to translation $w = z - z_0$, adding an isotropic quadratic + affine function $b_1 |w|^2 + \operatorname{Re}(\bar a w) + c_0$ with $b_1, c_0 \in \mathbb{R}$, $a \in \mathbb{C}$, and restricting to a branch-cut-free disk $B' \subset B \setminus \{z_0\}$) of exactly two real-analytic families:
+   * **Family 1 (complex-exponent circle):** $V(w, \bar w) = \operatorname{Re}(B\,\bar w\,w^{k-1})$ with $B \in \mathbb{C}^\times$ and $k = k_r + i k_i$ on the circle
+     $$(k_r + 1)^2 + k_i^2 = \frac{5}{3} \qquad (3 k_r^2 + 6 k_r + 3 k_i^2 - 2 = 0).$$
+   * **Family 2 (globally single-valued rational family on $\mathbb{R}^2 \setminus \{z_0\}$):** $k = -2$ ($\mu = -5$),
+     $$V(w, \bar w) = \operatorname{Re}\!\left(\frac{A\,\bar w}{12\,w^3} - \frac{p\,A}{24\,w^2}\right), \qquad A \in \mathbb{C}^\times,\quad |p|^2 = \frac{2}{3}.$$
+   By trivial cylindrical extension $(x_1, x_2, \dots, x_d) \mapsto V(x_1, x_2)$, both families yield smooth real-analytic non-quadratic solutions to $\mathcal{O}_2 \equiv \mathcal{O}_4 \equiv 0$ on open subsets $U \subsetneq \mathbb{R}^d$ in **every** dimension $d \ge 2$.
+2. **Global two-coefficient rigidity on $\mathbb{R}^2$ (`PROVED`):** If $U = \mathbb{R}^2$ and $V \in C^4(\mathbb{R}^2)$ satisfies $\mathcal{O}_2 \equiv \mathcal{O}_4 \equiv 0$ on all of $\mathbb{R}^2$, then $D^3 V \equiv 0$, because every non-quadratic solution in Families 1 and 2 has a singularity at $w = 0$ ($\operatorname{Re}(k) \le -1 + \sqrt{5/3} < 0.3$, so $D^3 V$ blows up as $|w|^{\operatorname{Re}(k)-3}$).
+3. **Complete local rigidity in $d = 2$ via $\mathcal{O}_6$ (`PROVED`):** Every non-quadratic solution in Family 1 or Family 2 has $\mathcal{O}_6 \not\equiv 0$ on every nonempty open subset $B' \subset U$. Hence for any connected open $U \subset \mathbb{R}^2$ and $V \in C^4(U)$:
+   $$\mathcal{K}_2 = \{V \in C^4(U) : D^3 V \equiv 0\},$$
+   and **three** coefficients ($\mathcal{O}_2 = \mathcal{O}_4 = \mathcal{O}_6 = 0$) are both necessary and sufficient.
+
+### Theorem 3 — Arbitrary-Dimension ($d \ge 1$) Rigidity for Harmonic and Polynomial Potentials (`PROVED`)
+
+Let $U \subset \mathbb{R}^d$ ($d \ge 1$) be a connected open set.
+
+1. **Harmonic potentials:** If $V \in C^4(U)$ satisfies $\Delta V \equiv 0$ and $\mathcal{O}_4 \equiv 0$ on $U$, then $\mathcal{O}_4 = \frac{1}{672 m^2} |D^3 V|^2 = 0$, hence $D^3 V \equiv 0$ on $U$.
+2. **Polynomial potentials:** If $V : \mathbb{R}^d \to \mathbb{R}$ is any polynomial satisfying $\mathcal{O}_2 \equiv \mathcal{O}_4 \equiv 0$ on any nonempty open subset $U \subset \mathbb{R}^d$, then $\deg V \le 2$ ($D^3 V \equiv 0$).
+
+### Status of General Local Conjecture for $d \ge 3$ (`OPEN`)
+
+For $d \ge 3$, general local rigidity $\mathcal{K}_d = \{V \in C^4(U) : D^3 V \equiv 0\}$ on arbitrary connected open $U \subset \mathbb{R}^d$ (as well as global non-polynomial entire $C^4(\mathbb{R}^d)$ rigidity from $\mathcal{O}_2 = \mathcal{O}_4 = 0$) remains `OPEN`.
+
+---
+
+## 2. Complete Assumptions (`ASSUMED`)
+
+* $d \in \mathbb{N}_{\ge 1}$, $U \subset \mathbb{R}^d$ is a connected open set, and $m, \hbar > 0$ are real constants.
+* $V : U \to \mathbb{R}$ is stationary and real-valued. Regularity required:
+  * $V \in C^4(U)$ for $\Omega_V(t, y) = \mathcal{O}_2(y) t^2 + o(t^2)$ and for all rigidity theorems (since $\Delta^2 V = 0$ upgrades $C^4(U)$ to $C^\omega(U)$ via elliptic analyticity).
+  * $V \in C^5(U)$ for the general non-biharmonic two-term asymptotic $\Omega_V(t, y) = \mathcal{O}_2(y) t^2 + \mathcal{O}_4(y) t^4 + o(t^4)$.
+* Flat launch-momentum weight ($b_y(p) > 0$ locally constant in $p$ near $p = 0$) and regular direct branch ($\det D_p X > 0$ continuously from $t \downarrow 0$).
+* Endpoint Laplacian $\Delta_x a$ is computed in arrival coordinates $x$ before evaluating on the moving central ray $x = X(t, y, 0)$.
+* Standard analytic facts used: local ODE existence/smoothness ($C^k$ vector field $\implies C^k$ flow), real-analyticity of constant-coefficient elliptic solutions ($\Delta^2 V = 0 \implies V \in C^\omega(U)$) and of ODE flows with real-analytic vector fields, unique continuation of real-analytic functions on connected open sets, and divergence theorem on $B_1 \subset \mathbb{R}^d$.
+
+---
+
+## 3. Derivation of the Obstruction Coefficients
+
+We derive $\mathcal{O}_2$ and $\mathcal{O}_4$ in arbitrary dimension $d \ge 1$ by two completely independent routes and prove Theorem 2 and Theorem 3.
+
+### 3.1 Route 1 — Hamilton–Jacobi Endpoint-Action & Van Vleck Determinant (`PROVED` formal expansion, `CHECKED` in $d = 1, 2, 3$)
+
+Let $r = x - y$. On the direct branch, $-S_{y^i} = p_i$ gives the Van Vleck matrix $D_{ij} = -\partial_{y^i}\partial_{x^j} S = (J^{-1})^i{}_j$, so $a(t, x, y) = (\det D)^{1/2}$. Writing $x = y + r$, we have $\partial_{x^i}|_y = \partial_{r_i}$ and $\partial_{y^i}|_x = \partial_{y_i} - \partial_{r_i}$, hence $D_{ij} = (\partial_{r_i} - \partial_{y_i})\partial_{r_j} S$.
+
+Expand $S(t, y+r, y) = \frac{m|r|^2}{2t} + t S_1(r, y) + t^3 S_3(r, y) + O(t^5)$ in $\partial_t S + \frac{1}{2m}|\nabla_r S|^2 + V(y+r) = 0$:
+$$(1 + r\cdot\nabla_r) S_1 = -V(y+r) \implies S_1(r, y) = -\int_0^1 V(y + s r)\,ds,$$
+$$(3 + r\cdot\nabla_r) S_3 = -\frac{1}{2m}|\nabla_r S_1|^2 \implies S_3(r, y) = -\frac{1}{2m}\int_0^1\!\!\int_0^1\!\!\int_0^1 u^2 s_1 s_2\, V_a(y+\alpha r) V_a(y+\beta r)\,ds_1\,ds_2\,du,$$
+where $\alpha = s_1 u$, $\beta = s_2 u$, and repeated indices are summed over $1,\dots,d$.
+
+Factoring $D = \frac{m}{t}(I + \frac{t^2}{m} D_1 + \frac{t^4}{m} D_3 + \dots)$, put $L = \frac{1}{2}\operatorname{tr}\log(I + \frac{t^2}{m}D_1 + \frac{t^4}{m}D_3 + \dots) = t^2 L_2 + t^4 L_4 + O(t^6)$, where
+$$L_2 = \frac{1}{2m}\operatorname{tr}(D_1), \qquad L_4 = \frac{1}{2m}\operatorname{tr}(D_3) - \frac{1}{4m^2}\operatorname{tr}(D_1^2).$$
+Since $a = (m/t)^{d/2} e^L$, we have identically
+$$\frac{\Delta_x a}{a} = \Delta_r L + |\nabla_r L|^2 = t^2 \Omega_2(r, y) + t^4 \Omega_4(r, y) + O(t^6),$$
+with $\Omega_2 = \Delta_r L_2$ and $\Omega_4 = \Delta_r L_4 + |\nabla_r L_2|^2$. Along the moving central ray $r(t) = X(t, y, 0) - y = -\frac{t^2}{2m}\nabla V(y) + O(t^4)$:
+$$\mathcal{O}_2(y) = \Omega_2(0, y), \qquad \mathcal{O}_4(y) = \Omega_4(0, y) - \frac{1}{2m}\nabla_r \Omega_2(0, y) \cdot \nabla V(y).$$
+
+1. **$(D_1)_{ij}$ and $\mathcal{O}_2$:** Applying $(\partial_{r_i} - \partial_{y_i})\partial_{r_j}$ to $S_1$ yields the exact integral representation
+   $$(D_1)_{ij}(r, y) = \int_0^1 s(1-s)\,V_{ij}(y + s r)\,ds.$$
+   Hence $L_2(r, y) = \frac{1}{2m}\int_0^1 s(1-s)\,\Delta V(y+sr)\,ds$, and
+   $$\Omega_2(r, y) = \frac{1}{2m}\int_0^1 s^3(1-s)\,\Delta^2 V(y+sr)\,ds.$$
+   At $r = 0$, $\int_0^1 s^3(1-s)\,ds = \frac{1}{20}$, giving $\mathcal{O}_2(y) = \frac{1}{40m}\Delta^2 V(y)$. Also $\partial_{r_k}\Omega_2(0, y) = \frac{1}{2m}\int_0^1 s^4(1-s)\,ds\,(\Delta^2 V)_k = \frac{1}{60m}(\Delta^2 V)_k$, so the **central-ray shift** contributes $-\frac{1}{120m^2} I_{15}$, where $I_{15} := \nabla V \cdot \nabla(\Delta^2 V)$.
+
+2. **Quadratic $D_1$ terms:** With $c_k = \int_0^1 s^{k+1}(1-s)\,ds = \frac{1}{(k+2)(k+3)}$ ($c_0 = \frac{1}{6}, c_1 = \frac{1}{12}, c_2 = \frac{1}{20}$):
+   * $|\nabla_r L_2(0, y)|^2 = \left(\frac{c_1}{2m}\right)^2 |\nabla\Delta V|^2 = \frac{1}{576 m^2} I_{33b}$ ($I_{33b} := |\nabla \Delta V|^2$).
+   * $-\frac{1}{4m^2}\Delta_r(D_{1,ij} D_{1,ij})\big|_{r=0} = -\frac{1}{4m^2}\big(2 c_0 c_2 V_{ij}V_{ijkk} + 2 c_1^2 V_{ijk}V_{ijk}\big) = -\frac{1}{240 m^2} I_{24b} - \frac{1}{288 m^2} I_{33a}$, where $I_{24b} := \langle D^2 V, D^2(\Delta V)\rangle$ and $I_{33a} := |D^3 V|^2$.
+
+3. **$\frac{1}{2m}\Delta_r\operatorname{tr}(D_3)\big|_{r=0}$:** Applying $(\partial_{r_i}-\partial_{y_i})\partial_{r_i}$ to $V_a(y+\alpha r) V_a(y+\beta r)$, then $\Delta_r$ at $r=0$, and using $\alpha \leftrightarrow \beta$ symmetry gives $-\frac{1}{4m^2}\iiint_{[0,1]^3} u^2 s_1 s_2 (\cdots)\,ds_1\,ds_2\,du$ acting on:
+   * $I_{15}$: $2\alpha^3(\alpha - 1) \implies +\frac{1}{420 m^2} I_{15}$,
+   * $I_{24b}$: $4\alpha^2\beta(\alpha - 1) + (2\alpha\beta - \alpha - \beta)(\alpha^2 + \beta^2) \implies +\frac{17}{1680 m^2} I_{24b}$,
+   * $I_{33a}$: $2\alpha\beta(2\alpha\beta - \alpha - \beta) \implies +\frac{5}{1008 m^2} I_{33a}$,
+   * $I_{33b}$: $2\alpha(\alpha - 1)\beta^2 \implies +\frac{5}{2016 m^2} I_{33b}$,
+   * $(\Delta V)(\Delta^2 V)$: structurally absent (exact coefficient $0$).
+
+Summing all pieces:
+* $I_{15}$: $\frac{1}{420} - \frac{1}{120} = -\frac{1}{168}$,
+* $I_{24b}$: $\frac{17}{1680} - \frac{1}{240} = +\frac{1}{168}$,
+* $I_{33a}$: $\frac{5}{1008} - \frac{1}{288} = +\frac{1}{672}$,
+* $I_{33b}$: $\frac{5}{2016} + \frac{1}{576} = +\frac{17}{4032}$.
+
+### 3.2 Route 2 — Multidimensional Newton Variational Flow (`PROVED` for $C^4$/$C^5$ asymptotics, `CHECKED` in $d = 1, 2, 3$)
+
+Let $J^i{}_a = \partial_{p_a} X^i$, $W^i{}_{ab} = \partial_{p_a}\partial_{p_b} X^i$, $Z^i{}_{abc} = \partial_{p_a}\partial_{p_b}\partial_{p_c} X^i$, $K = J^{-1}$ ($K^a{}_i = \partial p_a/\partial x^i$), and $G^{ac} = \sum_i K^a{}_i K^c{}_i$. Writing $L = -\frac{1}{2}\log\det J$ gives $L_a := \partial_{p_a} L = -\frac{1}{2} K^b{}_j W^j{}_{ba}$. Applying $\partial_{x^i} = K^a{}_i \partial_{p_a}$ twice and using $\partial_{p_c} K^a{}_i = -K^a{}_k W^k{}_{bc} K^b{}_i$ gives the **exact multidimensional curvature identity** generalizing ANA-301 eq. (5):
+$$\frac{\Delta_x a}{a} = -\frac{1}{2} G^{ac} K^b{}_j Z^j{}_{bac} + \frac{1}{2} G^{bc}(K^a{}_k W^k{}_{bc})(K^d{}_j W^j{}_{da}) + \frac{1}{2} G^{ac}(K^b{}_k W^k{}_{dc})(K^d{}_j W^j{}_{ba}) + \frac{1}{4} G^{ac}(K^b{}_j W^j{}_{ba})(K^d{}_k W^k{}_{dc}).$$
+Notice that the single 1D term $+\frac{5 W^2}{4 J^4}$ splits in $d \ge 2$ into three distinct tensor contractions ($\frac{1}{2} + \frac{1}{2} + \frac{1}{4} = \frac{5}{4}$ in $d = 1$).
+
+Along the central ray $X_0(t) = X(t, y, 0) = y - \frac{t^2}{2m}\nabla V(y) + O(t^4)$, differentiating $m \ddot X = -\nabla V(X)$ in $p$ gives the variational ODEs:
+$$\begin{aligned}
+m \ddot J^i{}_a &= -V_{ij}(X_0) J^j{}_a, & J(0)=0,\ \dot J(0)=\tfrac{1}{m}I,\\
+m \ddot W^i{}_{ab} &= -V_{ij}(X_0) W^j{}_{ab} - V_{ijk}(X_0) J^j{}_a J^k{}_b, & W(0)=\dot W(0)=0,\\
+m \ddot Z^i{}_{abc} &= -V_{ij}(X_0) Z^j{}_{abc} - V_{ijk}(X_0)\big(J^j{}_a W^k{}_{bc} + \text{2 cyc.}\big) - V_{ijkl}(X_0) J^j{}_a J^k{}_b J^l{}_c, & Z(0)=\dot Z(0)=0.
+\end{aligned}$$
+Under $V \in C^4(U)$, Volterra integral supremum absorption ($Y(t) = \int_0^t (t-s)f(s)\,ds$) yields $J = \frac{t}{m}I + O(t^3)$, $W = -\frac{t^4}{12m^3} D^3 V(y) + o(t^4)$, and $Z = -\frac{t^5}{20m^4} D^4 V(y) + o(t^5)$, giving $\Omega_V(t, y) = \frac{\Delta^2 V(y)}{40m} t^2 + o(t^2)$.
+
+Under $V \in C^5(U)$, expanding to next order gives:
+- $K = \frac{m}{t}\big(I + \frac{t^2}{6m} D^2 V + O(t^4)\big)$, $G = \frac{m^2}{t^2}\big(I + \frac{t^2}{3m} D^2 V + O(t^4)\big)$.
+- $Z_7^i{}_{abc} = \frac{t^7}{42 m^5}\Big[\frac{1}{20}V_{ij}V_{jabc} + \frac{1}{12}(V_{iak}V_{kbc} + V_{ibk}V_{kca} + V_{ick}V_{kab}) + \frac{1}{6}(V_{ijbc}V_{ja} + V_{ijca}V_{jb} + V_{ijab}V_{jc}) + \frac{1}{2}V_{iabcr}V_r\Big]$.
+
+Contracting in the curvature identity at order $t^4/m^2$:
+- From $(GK)_2 Z_5$: $+\frac{1}{40}\big(\frac{1}{6} + \frac{1}{3}\big) I_{24b} = +\frac{1}{80} I_{24b}$.
+- From $-\frac{1}{2}(GK)_0 Z_7$: $-\frac{1}{84}\big(\frac{1}{2}I_{15} + (\frac{1}{20}+\frac{1}{2})I_{24b} + \frac{1}{6}I_{33a} + \frac{1}{12}I_{33b}\big)$.
+- From the three $W^2$ terms (overall factor $\frac{1}{144}$): $+\frac{1}{288} I_{33b} + \frac{1}{288} I_{33a} + \frac{1}{576} I_{33b}$.
+
+Totaling gives the exact same rational coefficients:
+- $I_{15}$: $-\frac{1}{168}$,
+- $I_{24b}$: $\frac{1}{80} - \frac{11}{1680} = +\frac{1}{168}$,
+- $I_{33a}$: $\frac{1}{288} - \frac{1}{504} = +\frac{1}{672}$,
+- $I_{33b}$: $\frac{1}{288} + \frac{1}{576} - \frac{1}{1008} = +\frac{17}{4032}$.
+
+### 3.3 Proof of Theorem 3 (Arbitrary-$d$ Polynomial Rigidity via Ball Integration) (`PROVED`)
+Suppose $V$ is a polynomial of degree $N \ge 3$ on $\mathbb{R}^d$ with $\mathcal{O}_2 \equiv \mathcal{O}_4 \equiv 0$ on a nonempty open $U \subset \mathbb{R}^d$. Since $\mathcal{O}_2, \mathcal{O}_4$ are polynomials, they vanish on all of $\mathbb{R}^d$. Let $P \not\equiv 0$ be the top-degree homogeneous part of $V$ (degree $N \ge 3$), and $Q = \Delta P$ (harmonic, homogeneous of degree $N-2$). Then $\Delta Q = 0$, and the top homogeneous part (degree $2N - 6$) of $4032 m^2 \mathcal{O}_4$ satisfies
+$$24 P_{ij} Q_{ij} + 6 |D^3 P|^2 + 17 |\nabla Q|^2 \equiv 0 \quad \text{on } \mathbb{R}^d.$$
+Using the pointwise divergence identity $P_{ij} Q_{ij} = \partial_j(P_{ij} Q_i) - |\nabla Q|^2$ (since $\partial_j P_{ij} = Q_i$), integrating over the unit ball $B_1 \subset \mathbb{R}^d$, and applying Euler's homogeneity identity $x_j P_{ij} = (N - 1) P_i$ on $S^{d-1}$:
+$$\int_{B_1} P_{ij} Q_{ij}\,dx = (N - 1)\int_{S^{d-1}} \nabla P \cdot \nabla Q\,d\sigma - \int_{B_1} |\nabla Q|^2\,dx.$$
+Now integrate $\operatorname{div}(P\nabla Q) = \nabla P\cdot\nabla Q$ and $\operatorname{div}(Q\nabla P) = \nabla P\cdot\nabla Q + Q^2$ over $B_1$:
+$$\int_{B_1} \nabla P \cdot \nabla Q\,dx = (N-2)\int_{S^{d-1}} PQ\,d\sigma, \qquad \int_{B_1} \nabla P \cdot \nabla Q\,dx + \int_{B_1} Q^2\,dx = N\int_{S^{d-1}} PQ\,d\sigma.$$
+Subtracting gives $\int_{S^{d-1}} PQ\,d\sigma = \frac{1}{2}\int_{B_1} Q^2\,dx$, hence $\int_{B_1} \nabla P\cdot\nabla Q\,dx = \frac{N-2}{2}\int_{B_1} Q^2\,dx$. By homogeneity of degree $2N - 4$ (so $\int_{S^{d-1}} F = (2N + d - 4)\int_{B_1} F$) and $\int_{B_1} |\nabla Q|^2\,dx = (N-2)\int_{S^{d-1}} Q^2\,d\sigma = (N-2)(2N+d-4)\int_{B_1} Q^2\,dx$:
+$$\int_{B_1} P_{ij} Q_{ij}\,dx = \frac{(N-3)(N-2)(2N+d-4)}{2}\int_{B_1} Q^2\,dx \ge 0 \qquad (\forall N \ge 3,\ d \ge 1).$$
+Therefore
+$$0 = \int_{B_1}\big(24 P_{ij} Q_{ij} + 6|D^3 P|^2 + 17|\nabla Q|^2\big)\,dx = 6\int_{B_1}|D^3 P|^2\,dx + (N-2)(2N+d-4)(12N - 19)\int_{B_1} Q^2\,dx.$$
+For $N \ge 3$ and $d \ge 1$, every factor $(N-2) \ge 1$, $(2N+d-4) \ge 3$, $(12N - 19) \ge 17$ is strictly positive. Hence $D^3 P \equiv 0$, contradicting $\deg P = N \ge 3$. $\square$
+
+### 3.4 Proof of Theorem 2 (Complete $d = 2$ Classification via Goursat & $M_5$ Isotropy) (`PROVED`)
+On any open disk $B \subset U \subset \mathbb{R}^2$, $\Delta^2 V = 0$ yields $V \in C^\omega(U)$ and Goursat's representation $V(z, \bar z) = \operatorname{Re}(\bar z f(z) + g(z))$ with $f, g$ holomorphic on $B$. Writing $W = \Delta V = 2(f' + \bar f')$ and computing $I_{24b}, I_{33a}, I_{33b}$ in $(z, \bar z)$ yields the exact identity:
+$$504 m^2 \mathcal{O}_4 = 3|\bar z f''' + g'''|^2 + 43|f''|^2 + 12(\bar z f'' + g'')\overline{f'''} + 12(z \overline{f''} + \overline{g''}) f''' = \mathbf{u}(z)^\dagger M_5 \mathbf{u}(z),$$
+where $\mathbf{u}(z) = (z f'''(z),\ f''(z),\ f'''(z),\ z g'''(z) + 4 g''(z),\ g'''(z))^\top$ and
+$$M_5 = \begin{pmatrix} 3 & 12 & 0 & 0 & 0 \\ 12 & 43 & 0 & 0 & 0 \\ 0 & 0 & 0 & 3 & 0 \\ 0 & 0 & 3 & 0 & 0 \\ 0 & 0 & 0 & 0 & 3 \end{pmatrix} = P \operatorname{diag}\!\left(3,\ -5,\ \tfrac{3}{2},\ -\tfrac{3}{2},\ 3\right) P^\top,$$
+so $M_5$ has **exact signature $(3, 2)$**. Since $\mathbf{u}(z)$ is holomorphic on $B$ and $\mathbf{u}(z)^\dagger M_5 \mathbf{u}(z) \equiv 0$, power-series polarization ($\partial_{\bar z}^m \partial_z^n$ at any $z_0 \in B$) gives $\mathbf{u}(w)^\dagger M_5 \mathbf{u}(z) = 0$ for all $z, w \in B$. Thus $W = \operatorname{span}_{\mathbb{C}}\{\mathbf{u}(z) : z \in B\}$ is totally isotropic for $M_5$, forcing $\dim_{\mathbb{C}} W \le \min(3, 2) = 2$.
+
+- **Case 0 ($f''' \equiv 0$):** $\mathbf{u}^\dagger M_5 \mathbf{u} = 43|f''|^2 + 3|g'''|^2 \equiv 0 \implies f'' \equiv 0, g''' \equiv 0 \implies D^3 V \equiv 0$ on $B$, hence on connected $U$ by real-analyticity.
+- **Case 1 ($f''' \not\equiv 0$):** Because $z f'''(z)$ and $f'''(z)$ are $\mathbb{C}$-linearly independent on $B$, coordinates $(1, 3)$ already span $\mathbb{C}^2$, so $\dim_{\mathbb{C}} W = 2$ and coordinates $2, 4, 5$ are $\mathbb{C}$-linear combinations of $z f'''$ and $f'''$: $f'' = (\alpha z + \beta) f'''$, $g''' = (\gamma_1 z + \gamma_2) f'''$.
+  - *Subcase $\alpha = 0$:* $f'' = A e^{\lambda z}$ ($\lambda, A \ne 0$). Expanding $\mathbf{u}(z)$ in the independent basis $\{1, e^{\lambda z}, z e^{\lambda z}, z^2 e^{\lambda z}\}$ gives coefficient vector $v_2 = (\lambda A, 0, 0, p + 4q/\lambda, q)^\top$ of $z e^{\lambda z}$ with $v_2^\dagger M_5 v_2 = 3(|\lambda A|^2 + |q|^2) > 0$, impossible.
+  - *Subcase $\alpha \ne 0$:* Translate $w = z + \beta/\alpha$ (absorbing $-\bar z_0 f$ into $g$) and shrink to a disk $B' \subset B \setminus \{w = 0\}$. Solving $w f''' = \mu f''$ gives $f''(w) = A w^\mu$ ($\mu = 1/\alpha \in \mathbb{C}^\times$, $A \ne 0$) and $g'''(w) = (p w^\mu + q w^{\mu-1})A$.
+    - $\mu = 1$: $v_w^\dagger M_5 v_w = |A|^2(3|p|^2 + 70) > 0$, impossible.
+    - $\mu = -1$: $v_{w^{-1}}^\dagger M_5 v_{w^{-1}} = |A|^2(3|p|^2 + 22) > 0$, impossible.
+    - $\mu \notin \{0, 1, -1\}$: expanding in $\{1, w^{\mu-1}, w^\mu, w^{\mu+1}\}$ yields $\langle v_1, v_{w^{\mu-1}}\rangle = 12 \bar c_2 \mu A = 0 \implies c_2 = 0$; $\langle v_{w^{\mu-1}}, v_{w^{\mu-1}}\rangle = 3|qA|^2 = 0 \implies q = 0$; $\langle v_{w^{\mu-1}}, v_{w^{\mu+1}}\rangle = 3\bar\mu \bar A p A \frac{\mu+5}{\mu+1} = 0 \implies p = 0$ or $\mu = -5$; and $\langle v_{w^\mu}, v_{w^\mu}\rangle = |A|^2(3|\mu+4|^2 - 5 + 3|p|^2) = 0$.
+      This leaves **only** Family 1 ($p = 0$, $|\mu+4|^2 = 5/3$, $k = \mu + 3$, $\operatorname{Re}(\mu) \in [-5.291, -2.709]$ so $\mu \notin \{-1, -2\}$) and Family 2 ($\mu = -5$, $k = -2$, $|p|^2 = 2/3$), each up to adding $b_1 |w|^2 + \operatorname{Re}(\bar a w) + c_0$.
+
+- **Elimination at order $t^6$:** Under similarity $w = w_0(1+u)$ with $w_0 = r e^{i\theta}$, $\mathcal{O}_{2j}[V](w_0) = r^{-(2j+2)}\mathcal{O}_{2j}[\tilde V](1)$.
+  - *Family 1:* Exact evaluation of all 35 cubic monomials in $(B_r, B_i, b_1, a_1, a_2)$ modulo $3k_r^2 + 6k_r + 3k_i^2 - 2 = 0$ at $w_0 = 1$ gives
+    $$\mathcal{O}_6 = \frac{|B|^2 (9k_r - 7)(12k_r - 5)}{656100\,m^3}\Big[ C_{\mathrm{re}} B_r + C_{\mathrm{im}} B_i + (99k_r + 90)a_1 + 117 k_i a_2 - 18(k_r + 4)b_1 \Big],$$
+    with $C_{\mathrm{re}} = 2160 k_r^2 + 3453 k_r - 496$, $C_{\mathrm{im}} = k_i(2160 k_r + 1251)$, and $(9k_r - 7)(12k_r - 5) > 0$ on the entire circle ($k_r \le -1 + \sqrt{5/3} < 0.291 < 5/12$). On any polar rectangle $(r_1, r_2)\times(\theta_1, \theta_2) \subset B'$, the radial factors $r^{k_r \pm i k_i}$, $r$, $r^2$ are distinct characters of $\mathbb{R}_{>0}$ (since $k_r < 0.291 < 1 < 2$), forcing the $B$-term to vanish identically; as $\theta$ varies, $k_r - 2 \ne 0$ rotates $B_{\mathrm{eff}}(r,\theta)$, forcing $C_{\mathrm{re}} = C_{\mathrm{im}} = 0$. Exact arithmetic rules this out: $\operatorname{Res}_{k_r}(C_{\mathrm{re}}, 3k_r^2+6k_r-2) = 18{,}242{,}154 \ne 0$ (for $k_i = 0$) and $C_{\mathrm{re}}(-139/240) = -70{,}853/40 \ne 0$ (for $k_i \ne 0$).
+  - *Family 2:* Exact evaluation modulo $|p|^2 = 2/3$ yields a trigonometric polynomial $\sum_{n=-4}^4 c_n(r) e^{in\theta}$ whose $e^{\pm 4i\theta}$ coefficients are $\frac{|A_{\mathrm{eff}}|^2}{12960\,m^3 r^8}\cdot \frac{6 A}{r^2}$ and its conjugate—strictly nonzero for $A \ne 0$ on every open arc of $\theta$.
+  Hence neither family can satisfy $\mathcal{O}_6 \equiv 0$ on $B'$. $\square$
+
+---
+
+## 4. Exact Finite Test Results (`CHECKED` by both HJ and Newton Flow)
+
+All potentials below were evaluated symbolically at general $(y_1, y_2) \in \mathbb{R}^2$ and cross-checked independently by both Route 1 (Hamilton–Jacobi jet solver) and Route 2 (Newton variational ODE solver) at generic non-axis points such as $(1, 2)$ and $(2, 1)$:
+
+| Potential $V(x, y)$ | $\Delta V$ | $\Delta^2 V$ | $\mathcal{O}_2(y_1, y_2)$ | $\mathcal{O}_4(y_1, y_2)$ | $\mathcal{O}_6(y_1, y_2)$ | Verdict |
+|---|---|---|---|---|---|---|
+| **A.** Arbitrary quadratic | $2(b_{11}+b_{22})$ | $0$ | $0$ | $0$ | $0$ | Exact (all $t$) |
+| **B.** $x^3 + y^3$ | $6(x+y)$ | $0$ | $0$ | $\dfrac{23}{56 m^2}$ | $\dfrac{7(y_1+y_2)}{16 m^3}$ | Fails at $t^4$ |
+| **C.** $x^2 y$ | $2y$ | $0$ | $0$ | $\dfrac{5}{144 m^2}$ | $\dfrac{13 y_2}{810 m^3}$ | Fails at $t^4$ |
+| **D.** $x^3 - 3xy^2$ (harmonic cubic) | $0$ | $0$ | $0$ | $\dfrac{3}{14 m^2}$ | $0$ | Fails at $t^4$ |
+| **E.** $x^4 - 6x^2y^2 + y^4$ (harmonic quartic) | $0$ | $0$ | $0$ | $\dfrac{24(y_1^2+y_2^2)}{7 m^2}$ | $-\dfrac{16(y_1^4 - 6y_1^2 y_2^2 + y_2^4)}{15 m^3}$ | Fails at $t^4$ ($y \ne 0$) |
+| **F.** $x^4 - y^4$ (biharmonic nonharmonic) | $12(x^2-y^2)$ | $0$ | $0$ | $\dfrac{5(y_1^2+y_2^2)}{m^2}$ | $\dfrac{248(y_1^4 - y_2^4)}{25 m^3}$ | Fails at $t^4$ ($y \ne 0$) |
+| **G1.** $\dfrac{(6-\sqrt{6})x^4 - 36x^2y^2 + (6+\sqrt{6})y^4}{72(x^2+y^2)^3}$ (Family 2, $\mathbb{R}^2\setminus\{0\}$) | $-\dfrac{x^4-6x^2y^2+y^4}{(x^2+y^2)^4}$ | $0$ | $0$ | **$0$ (everywhere!)** | At $(2,1)$: $\dfrac{416-275\sqrt{6}}{25312500000\,m^3} \ne 0$ | **Defeats $\mathcal{O}_2=\mathcal{O}_4=0$; fails at $t^6$** |
+| **G1b.** $\operatorname{Re}(\bar z z^{k-1})$, $k = -1 + \frac{\sqrt{15}}{3}$ (Family 1, $x>0$) | $\ne 0$ | $0$ | $0$ | **$0$ (everywhere!)** | At $(1,0)$: $\dfrac{1317097 - 338893\sqrt{15}}{656100\,m^3} \ne 0$ | **Defeats $\mathcal{O}_2=\mathcal{O}_4=0$; fails at $t^6$** |
+| **G2.** $x^4 - y^4 - \alpha(x^2 - y^2)$ ($\alpha > 0$) | $12(x^2-y^2)$ | $0$ | $0$ | $\dfrac{35(y_1^2+y_2^2) - 4\alpha}{7 m^2}$ | Nonzero | **Indefinite $\mathcal{O}_4$ on biharmonic polynomial** |
+
+Also `CHECKED` in $d = 3$ on the generic degree-5 polynomial $V_3(x_1, x_2, x_3)$ at both $(0,0,0)$ and $(1,-2,1)$: Route 1 and Route 2 match identically, giving $\mathcal{O}_2(0) = \frac{8}{5m}$ and $\mathcal{O}_4(0) = \frac{157}{126 m^2}$.
+
+---
+
+## 5. Minimal Counterexamples (`CHECKED` / `PROVED`)
+
+1. **Counterexample to 2-coefficient multidimensional rigidity ($\mathcal{O}_2 = \mathcal{O}_4 = 0 \not\Rightarrow D^3 V = 0$ on $U \subsetneq \mathbb{R}^d$, $d \ge 2$):**
+   **G1** (scaled by $72$):
+   $$V_{\mathrm{G1}}(x, y) = \frac{(6-\sqrt{6})x^4 - 36x^2 y^2 + (6+\sqrt{6})y^4}{(x^2 + y^2)^3} \quad \text{on } \mathbb{R}^2 \setminus \{(0,0)\}$$
+   (and trivially extended to $(\mathbb{R}^2 \setminus \{0\}) \times \mathbb{R}^{d-2}$ for all $d \ge 2$). It is smooth, real-analytic, globally single-valued on $\mathbb{R}^2 \setminus \{0\}$, decays as $O(r^{-2})$ at infinity, has $D^3 V \not\equiv 0$, yet satisfies $\mathcal{O}_2 \equiv 0$ and $\mathcal{O}_4 \equiv 0$ identically everywhere. Explicitly, at every $(x, y) \ne (0, 0)$:
+   $$24 I_{24b} + 6 I_{33a} + 17 I_{33b} = \frac{13824}{(x^2+y^2)^6}\Big[\big((-360+30\sqrt{6})+(258-30\sqrt{6})+102\big)x^2 + \big((-360-30\sqrt{6})+(258+30\sqrt{6})+102\big)y^2\Big] \equiv 0.$$
+2. **Counterexample to positive semidefiniteness of $\mathcal{O}_4$ on biharmonic polynomials:**
+   **G2** with $\alpha = 35/4$: $V(x, y) = x^4 - y^4 - \frac{35}{4}(x^2 - y^2)$ satisfies $\Delta^2 V \equiv 0$ and $\mathcal{O}_4(x, y) = \frac{5}{m^2}(x^2 + y^2 - 1)$, which is strictly negative on the open unit disk, zero on the entire unit circle $S^1$, and positive outside.
+3. **Counterexample to radial sign-definiteness of $\mathcal{O}_4$ in higher dimensions ($d \in \{5, 6, 7\}$):**
+   For the radial biharmonic fundamental potential $V(x) = |x|^{4-d}$ on $\mathbb{R}^d \setminus \{0\}$, exact evaluation gives
+   $$4032 m^2 \mathcal{O}_4 = 2(d-4)^2(d-2)^2(3 d^2 - 33 d + 76)\,|x|^{-2d+2},$$
+   which is strictly **negative** everywhere on $\mathbb{R}^d \setminus \{0\}$ for $d = 5, 6, 7$ ($3d^2 - 33d + 76 = -14, -14, -8$).
+4. **Counterexample to single-ray testing at order $t^6$:**
+   In Family 2 with $A = i, p = \sqrt{2/3}$, $\mathcal{O}_2 = \mathcal{O}_4 = \mathcal{O}_6 = 0$ along the entire positive $x$-axis ($y = 0, x > 0$), yet $\mathcal{O}_6 \ne 0$ off the axis.
+5. **Counterexample to naive single-radius $B_R$ positive-definiteness for entire biharmonic series in $d \ge 2$:**
+   The $2 \times 2$ $O(d)$-invariant Schur block $Q_N(R)$ of $\int_{B_R} (24 V_{ij}W_{ij} + 6|D^3 V|^2 + 17|\nabla W|^2)\,dx$ on $V = a H_N + b r^2 H_N$ ($H_N$ harmonic of degree $N$) has $\det Q_N < 0$ for every $N \ge 2$ and $d \ge 2$ (e.g., at $d=3, N=3$: $q_{11} = 1260, q_{12} = 11340, q_{22} = 49248$, $\det = -66{,}543{,}120 < 0$), blocking a one-radius coercivity proof for infinite entire series in $d \ge 3$.
+
+---
+
+## 6. Independent Verification Code (`CHECKED`)
+
+The following standalone Python/SymPy script uses exact rational/algebraic arithmetic (zero floating-point tolerances) and verifies Routes 1 & 2, the $M_5$ signature congruence, Family 1's resultant/nonvanishing, and G1/G2 identically (executed and passed with all assertions green):
+
+```python
+import sympy as sp
+
+def run_all_verifications():
+    m = sp.Symbol('m', positive=True)
+    x1, x2 = sp.symbols('x1 x2', real=True)
+
+    # 1. Route 1 (Hamilton-Jacobi) analytic triple integrals (arbitrary d >= 1)
+    u, s1, s2 = sp.symbols('u s1 s2')
+    al, be = s1 * u, s2 * u
+    def tri(e):
+        return sp.integrate(sp.integrate(sp.integrate(
+            u**2 * s1 * s2 * e, (s1, 0, 1)), (s2, 0, 1)), (u, 0, 1))
+
+    c15_hj  = -sp.Rational(1, 4) * tri(2*al*(al - 1)*al**2) - sp.Rational(1, 120)
+    c24b_hj = -sp.Rational(1, 4) * tri(
+        2*al*(al - 1)*(2*al*be) + (2*al*be - al - be)*(al**2 + be**2)
+    ) - sp.Rational(1, 240)
+    c33a_hj = -sp.Rational(1, 4) * tri((2*al*be - al - be)*(2*al*be)) - sp.Rational(1, 288)
+    c33b_hj = -sp.Rational(1, 4) * tri(2*al*(al - 1)*be**2) + sp.Rational(1, 576)
+
+    # 2. Route 2 (Newton variational ODE) contractions (arbitrary d >= 1)
+    c15_nw  = -sp.Rational(1, 84) * sp.Rational(1, 2)
+    c24b_nw = (sp.Rational(1, 40)*(sp.Rational(1, 6) + sp.Rational(1, 3))
+               - sp.Rational(1, 84)*(sp.Rational(1, 20) + sp.Rational(1, 2)))
+    c33a_nw = -sp.Rational(1, 84)*sp.Rational(1, 6) + sp.Rational(1, 288)
+    c33b_nw = -sp.Rational(1, 84)*sp.Rational(1, 12) + sp.Rational(1, 288) + sp.Rational(1, 576)
+
+    assert (c15_hj, c24b_hj, c33a_hj, c33b_hj) == (c15_nw, c24b_nw, c33a_nw, c33b_nw)
+    assert (c15_hj, c24b_hj, c33a_hj, c33b_hj) == (
+        -sp.Rational(1, 168), sp.Rational(1, 168), sp.Rational(1, 672), sp.Rational(17, 4032)
+    )
+    assert c33a_hj + c33b_hj == sp.Rational(23, 4032)
+
+    # 3. Exact rational congruence for Goursat matrix M5 (signature (3, 2))
+    M5 = sp.Matrix([
+        [3, 12, 0, 0, 0],
+        [12, 43, 0, 0, 0],
+        [0, 0, 0, 3, 0],
+        [0, 0, 3, 0, 0],
+        [0, 0, 0, 0, 3],
+    ])
+    P = sp.diag(sp.Matrix([[1, 0], [4, 1]]), sp.Matrix([[1, 1], [1, -1]]), sp.Matrix([[1]]))
+    D = sp.diag(3, -5, sp.Rational(3, 2), -sp.Rational(3, 2), 3)
+    assert P * D * P.T == M5
+
+    # 4. Exact nonvanishing of Family 1 O_6 on 3*kr^2 + 6*kr + 3*ki^2 - 2 = 0
+    kr = sp.Symbol('kr', real=True)
+    C_re = 2160*kr**2 + 3453*kr - 496
+    assert sp.resultant(C_re, 3*kr**2 + 6*kr - 2, kr) == 18242154
+    assert C_re.subs(kr, sp.Rational(-139, 240)) == sp.Rational(-70853, 40)
+
+    # 5. Exact symbolic verification of G1 (rational biharmonic on R^2 \ {0})
+    s6 = sp.sqrt(6)
+    V_G1 = ((6 - s6)*x1**4 - 36*x1**2*x2**2 + (6 + s6)*x2**4) / (x1**2 + x2**2)**3
+    W_G1 = sp.simplify(sp.diff(V_G1, x1, 2) + sp.diff(V_G1, x2, 2))
+    assert sp.simplify(sp.diff(W_G1, x1, 2) + sp.diff(W_G1, x2, 2)) == 0
+    I24b = sp.simplify(sum(sp.diff(V_G1, a, b)*sp.diff(W_G1, a, b)
+                           for a in (x1, x2) for b in (x1, x2)))
+    I33a = sp.simplify(sum(sp.diff(V_G1, a, b, c)**2
+                           for a in (x1, x2) for b in (x1, x2) for c in (x1, x2)))
+    I33b = sp.simplify(sum(sp.diff(W_G1, a)**2 for a in (x1, x2)))
+    assert sp.simplify(24*I24b + 6*I33a + 17*I33b) == 0
+
+    # 6. Exact symbolic verification of G2 (indefinite polynomial O_4)
+    alpha = sp.Symbol('alpha', positive=True)
+    V_G2 = x1**4 - x2**4 - alpha*(x1**2 - x2**2)
+    W_G2 = sp.diff(V_G2, x1, 2) + sp.diff(V_G2, x2, 2)
+    assert sp.diff(W_G2, x1, 2) + sp.diff(W_G2, x2, 2) == 0
+    O4_G2 = sp.factor((
+        24*sum(sp.diff(V_G2, a, b)*sp.diff(W_G2, a, b) for a in (x1, x2) for b in (x1, x2))
+        + 6*sum(sp.diff(V_G2, a, b, c)**2 for a in (x1, x2) for b in (x1, x2) for c in (x1, x2))
+        + 17*sum(sp.diff(W_G2, a)**2 for a in (x1, x2))
+    ) / (4032 * m**2))
+    assert sp.simplify(O4_G2 - (35*(x1**2 + x2**2) - 4*alpha)/(7*m**2)) == 0
+
+run_all_verifications()
+```
+
+---
+
+## 7. Adversarial Review
+
+1. **Where the $d = 2$ proof stops at $d = 3$:**
+   Goursat's holomorphic representation $V = \operatorname{Re}(\bar z f(z) + g(z))$ is strictly two-dimensional. In $d \ge 3$, biharmonic functions have the Almansi decomposition $V = H + |x|^2 G$ with $H, G$ harmonic, which does not split into holomorphic $\times$ antiholomorphic bilinear rank-$5$ form. Consequently, our classification of $\mathcal{O}_2 = \mathcal{O}_4 = 0$ does **not** yet cover genuinely non-cylindrical local biharmonic potentials in $d \ge 3$.
+2. **Why polynomial rigidity in $d \ge 3$ does not automatically imply global entire rigidity in $d \ge 3$:**
+   For a polynomial of degree $D \ge 3$, the highest power $R^{2D - 6 + d}$ in $\int_{B_R} \mathcal{O}_4\,dx$ has no cross-term $q_{12}(D-1)\langle H_{D-1}, G_{D-1}\rangle$ because $G_{D-1} = 0$. For an infinite entire Almansi series $V = \sum_{N=0}^\infty (H_N + r^2 G_N)$ on $\mathbb{R}^d$ ($d \ge 3$), every finite degree $M$ has a potentially negative cross-term $2 q_{12}(M-1)\langle H_{M-1}, G_{M-1}\rangle$ (since $\det Q_N < 0$). Closing global entire rigidity in $d \ge 3$ requires either an asymptotic growth/Cauchy-estimate contradiction on that recurrence or pointwise PDE/$\mathcal{O}_6$ analysis.
+3. **Formal vs. analytic vanishing subtlety:**
+   Without quantifying over an open set $U$, formal vanishing at a single point $y_0$ does **not** imply quadraticity (e.g. $V(x) = e^{-1/|x|^2}$ at $y_0 = 0$ is $C^\infty$, non-quadratic, has all $\mathcal{O}_{2k}(0) = 0$ and even $\Omega_V(t, 0) \equiv 0$). Quantifying over all $y \in U$ is essential: it forces $\Delta^2 V \equiv 0$ on $U$, which triggers elliptic analyticity $V \in C^\omega(U)$, which in turn makes $t \mapsto \Omega_V(t, y)$ real-analytic near $t = 0$ so formal and actual vanishing coincide.
+4. **Hidden danger in the central-ray shift:**
+   Evaluating $\frac{\Delta_x a}{a}$ at the fixed source $x = y$ instead of the moving central ray $x = X(t, y, 0)$ gives $+\frac{1}{420} I_{15}$ instead of $-\frac{1}{168} I_{15}$. While this drops out once $\Delta^2 V \equiv 0$ on $U$, any local test at a single point where $\Delta^2 V$ vanishes only to first order (not identically) would get the wrong $t^4$ coefficient without the $-\frac{1}{120} I_{15}$ shift term.
+5. **Single-point and single-ray blind spots at order $t^6$:**
+   Family 2 with $A = i, p = \sqrt{2/3}$ shows $\mathcal{O}_2 = \mathcal{O}_4 = \mathcal{O}_6 = 0$ along an entire ray $\theta = 0$, proving that even the $t^6$ obstruction requires an open set (at least an open angular arc), not a single trajectory or symmetry axis.
+
+---
+
+## 8. Corrected Final Result
+
+| Dimension & Class | $\mathcal{O}_2 = \mathcal{O}_4 = 0$ forces $D^3 V = 0$? | $\mathcal{O}_2 = \mathcal{O}_4 = \mathcal{O}_6 = 0$ forces $D^3 V = 0$? | Full $\mathcal{K}_d = \{D^3 V = 0\}$? | Status |
+|---|---|---|---|---|
+| $d = 1$, local $C^4(U)$ | **Yes** (ANA-301 Thm 3.1) | **Yes** | **Yes** | `PROVED` |
+| $d \ge 1$, harmonic $C^4(U)$ | **Yes** ($\mathcal{O}_4 = \frac{1}{672m^2}|D^3 V|^2$) | **Yes** | **Yes** | `PROVED` |
+| $d \ge 1$, polynomial on $\mathbb{R}^d$ | **Yes** (ball IBP, $N \ge 3$) | **Yes** | **Yes** | `PROVED` |
+| $d = 2$, global $C^4(\mathbb{R}^2)$ | **Yes** (Families 1 & 2 singular) | **Yes** | **Yes** | `PROVED` |
+| $d = 2$, local $C^4(U)$ ($U \subsetneq \mathbb{R}^2$) | **No** (`REFUTED` by G1, G1b) | **Yes** (Thm 2) | **Yes** | `PROVED` |
+| $d \ge 3$, local $C^4(U)$ ($U \subsetneq \mathbb{R}^d$) | **No** (`REFUTED` by cylindrical G1, G1b) | `OPEN` | `OPEN` | `CONJECTURE` / `OPEN` |
+| $d \ge 3$, global $C^4(\mathbb{R}^d)$ (non-poly) | `OPEN` | `OPEN` | `OPEN` | `CONJECTURE` / `OPEN` |
+
+---
+
+## 9. Proposed Operad Extracted from the Successful Method
+
+**Operad: `Elliptic-Isotropy-Mode Cascade` ($\mathsf{EIMC}$)**
+
+A 4-stage composable obstruction-elimination pipeline for nonlinear PDEs with an indefinite second invariant:
+
+1. **Leading Elliptic Filter** ($\mathcal{O}_2 = 0 \implies L V = 0$ for constant-coefficient elliptic $L$): Converts low regularity ($C^k$) into real-analyticity ($C^\omega$) and reduces the ambient function space to $\ker L$, turning formal power-series vanishing into actual short-time vanishing.
+2. **Bilinear Polarization & Signature Bound** ($\mathcal{O}_4 = \mathbf{u}^\dagger M \mathbf{u} = 0$): Embeds the indefinite quadratic differential invariant into a finite-dimensional Hermitian form $M$ of signature $(p, q)$ on a jet vector $\mathbf{u}$, forcing the span of $\mathbf{u}$ to be totally isotropic of dimension $\le \min(p, q)$ and collapsing an infinite-dimensional kernel into explicit finite-parameter ODE families.
+3. **Homogeneity / Character-Independence Splitting** ($\mathcal{O}_6 = 0$): Evaluates the next invariant on the surviving finite-parameter families and decomposes it into distinct radial/angular characters ($r^{\alpha_j} e^{i n_j \theta}$), eliminating every residual non-trivial branch by exact resultant/rational checks.
+4. **Global Singularity Filter** (optional shortcut when $U = \mathbb{R}^d$): Any finite-parameter family whose every nontrivial member carries an interior singularity is eliminated at Stage 2 without computing Stage 3.
+
+---
+
+## 10. Antibodies Extracted from Failed Reasoning
+
+1. **Antibody A1 (`Kernel-Dimension Trap`):** In $d = 1$, $\ker(d^4/dx^4)$ is finite-dimensional (cubics), so eliminating $\mathcal{O}_2$ collapses the problem to a single scalar constant $V'''$. In $d \ge 2$, $\ker(\Delta^2)$ is infinite-dimensional, so $\mathcal{O}_2 = 0$ never reduces the problem to polynomials.
+2. **Antibody A2 (`False Positivity Transfer`):** In $d = 1$, $V^{(4)} = 0$ kills the $(2,4)$ term $V'' V^{(4)}$, leaving $\mathcal{O}_4 \propto (V''')^2 \ge 0$. In $d \ge 2$, $\Delta^2 V = 0$ does **not** kill $\langle D^2 V, D^2 \Delta V\rangle$, making $\mathcal{O}_4$ genuinely indefinite ($+24 I_{24b}$ can overwhelm $6 I_{33a} + 17 I_{33b}$).
+3. **Antibody A3 (`Fixed-Endpoint Neglect`):** Evaluating $\Delta_x a / a$ at $x = y$ instead of the moving ray $x = X(t, y, 0)$ omits $-\frac{1}{120m^2}\nabla V \cdot \nabla(\Delta^2 V)$, giving the wrong general $t^4$ coefficient ($+\frac{1}{420}$ instead of $-\frac{1}{168}$).
+4. **Antibody A4 (`Symmetry-Ray Blindness`):** Evaluating at $y = 0$ (where odd derivatives vanish) or along a single ray $\theta = 0$ (where Family 2 with $A = i, p = \sqrt{2/3}$ has $\mathcal{O}_2 = \mathcal{O}_4 = \mathcal{O}_6 = 0$) produces false positives; open-set variation in both $r$ and $\theta$ is load-bearing.
+5. **Antibody A5 (`Polynomial-to-Entire Leakage`):** Proving strict positivity of $\int_{B_1}\mathcal{O}_4\,dx$ on homogeneous biharmonic polynomials of degree $N \ge 3$ proves **polynomial** rigidity, not **entire** rigidity in $d \ge 3$, because cross-degree coupling $2 q_{12}(M-1)\langle H_{M-1}, G_{M-1}\rangle$ is indefinite ($\det Q_N < 0$).
+
+---
+
+## 11. Single Most Valuable Next Research Question
+
+**For $d = 3$ (the physically relevant spatial dimension), derive the complete $O(d)$-invariant tensor formula for $\mathcal{O}_6(y)$ on $\ker(\Delta^2)$ and determine whether any genuinely three-dimensional (non-cylindrical) local biharmonic potential $V \in C^\omega(U)$ ($U \subset \mathbb{R}^3$) satisfies $\mathcal{O}_2 = \mathcal{O}_4 = 0$—and if so, whether $\mathcal{O}_6$ eliminates it, or whether a non-quadratic 3D counterexample survives to all orders.**
+
+*(Specifically, test the 3D Almansi ansatz $V = r^2 H + G$ and spherical-harmonic combinations $r^{1-\ell} Y_\ell + c\, r^{-1-\ell} Y_{\ell+2}$, alongside checking whether the Cauchy-growth inequality on the coupled $Q_N$ recurrence already closes **global** entire $C^4(\mathbb{R}^3)$ rigidity from $\mathcal{O}_2 = \mathcal{O}_4 = 0$ alone.)*
+
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.LinearAlgebra.TensorProduct.Basic
+import Mathlib.LinearAlgebra.FreeModule.Basic
+import Mathlib.LinearAlgebra.Trace
+import Mathlib.RingTheory.Derivation.Basic
+import Mathlib.Data.Matrix.Mul
+import Mathlib.Tactic
+
+/-!
+# One constant ties comparison to response
+
+A party has a commutative comparison product `cmp` and an antisymmetric response
+bracket `rsp` that acts by Leibniz. Jacobi, associativity, complex numbers, states
+and the constant itself are not assumed.
+
+`one_constant`: if two responsive parties without square-zero comparisons have a
+faithful joint party, there is exactly one `l` such that in BOTH parties the
+order-dependence of comparing is `-l` times the double response.
+
+`pair_kills_defect`, `whole_party_obeys`, `constants_agree`: the same conclusion with no
+tensor product and no independent subsystems, from one conjugate pair. This is the form
+that applies to gauge-invariant observables of a constrained system.
+
+Section `Mixed` removes the premise that a pair obeys `l` against the other system:
+`internal_constants_agree` (pairs that do not answer each other), `FiniteResponse.constant`
+(any cross brackets, as long as answering the first pair stops after finitely many steps),
+and `tilt_defect` (why full mixed compatibility does not follow).
+-/
+
+open TensorProduct
+
+namespace OneConstant
+
+structure Party (k A : Type*) [CommRing k] [AddCommGroup A] [Module k A] where
+  cmp : A →ₗ[k] A →ₗ[k] A
+  rsp : A →ₗ[k] A →ₗ[k] A
+  cmp_comm : ∀ a b, cmp a b = cmp b a
+  rsp_anti : ∀ a b, rsp a b = -rsp b a
+  leibniz : ∀ a b c, rsp a (cmp b c) = cmp (rsp a b) c + cmp b (rsp a c)
+
+namespace Party
+
+variable {k A : Type*} [CommRing k] [AddCommGroup A] [Module k A]
+
+/-- Order-dependence of comparing: compare with `a` then `c`, minus `c` then `a`. -/
+def loop (P : Party k A) (c a x : A) : A := P.cmp c (P.cmp a x) - P.cmp a (P.cmp c x)
+
+end Party
+
+section NoComposition
+
+/-! ## No composition at all: one conjugate pair fixes the constant
+
+Nothing below uses a tensor product, independent subsystems, a unit, absence of
+square-zero comparisons, or division. `k` is any commutative ring, so the results
+also hold order by order in a coupling constant. -/
+
+namespace Party
+
+variable {k C : Type*} [CommRing k] [AddCommGroup C] [Module k C] (P : Party k C)
+
+/-- How far the pair `x, d` is from obeying the constant `l`, tested on `y`. -/
+def defect (l : k) (x d y : C) : C := P.loop x d y + l • P.rsp (P.rsp x d) y
+
+/-- `z` obeys the constant `l` against every comparison of the whole party.
+For `l = 0` this says that comparing with `z` is order-free: `z` is classical. -/
+def Obeys (l : k) (z : C) : Prop := ∀ x y, P.defect l z x y = 0
+
+/-- Jacobi, weighted by `l`, so that it is no condition at all when `l = 0`. -/
+def JacobiAt (l : k) : Prop := ∀ a b c,
+  l • (P.rsp (P.rsp a b) c + P.rsp (P.rsp b c) a + P.rsp (P.rsp c a) b) = 0
+
+theorem rsp_cmp (c d y : C) :
+    P.rsp (P.cmp c d) y = P.cmp d (P.rsp c y) + P.cmp c (P.rsp d y) := by
+  rw [P.rsp_anti, P.leibniz, P.rsp_anti y c, P.rsp_anti y d, map_neg, map_neg,
+    LinearMap.neg_apply, P.cmp_comm (P.rsp c y) d]
+  abel
+
+/-- The exchange identity inside ANY party. No subsystems occur in it. -/
+theorem exchange_internal (c d v x : C) :
+    P.loop x d (P.rsp c v) + P.loop x c (P.rsp d v)
+      = P.loop d v (P.rsp c x) + P.loop c v (P.rsp d x) := by
+  have h := P.leibniz (P.cmp c d) v x
+  rw [P.rsp_cmp, P.rsp_cmp, P.rsp_cmp, P.leibniz, P.leibniz] at h
+  simp only [map_add, LinearMap.add_apply] at h
+  rw [P.cmp_comm (P.rsp c v) x, P.cmp_comm (P.rsp d v) x,
+    P.cmp_comm (P.cmp d (P.rsp c v)) x, P.cmp_comm (P.cmp c (P.rsp d v)) x] at h
+  simp only [loop]
+  rw [← sub_eq_zero] at h ⊢
+  rw [← neg_eq_zero, ← h]
+  abel
+
+theorem defect_anti (l : k) (x d y : C) : P.defect l x d y = -P.defect l d x y := by
+  simp only [defect, loop]
+  rw [P.rsp_anti x d, map_neg, LinearMap.neg_apply, smul_neg]
+  abel
+
+theorem aux_exchange {M : Type*} [AddCommGroup M] (a b c d p q : M) (h : a + b = c + d) :
+    a + p + (b + q) = c + q + (d + p) := by
+  rw [add_add_add_comm, h]; abel
+
+/-- The exchange identity survives subtraction of any constant. -/
+theorem exchange_defect (l : k) (c d v x : C) :
+    P.defect l x d (P.rsp c v) + P.defect l x c (P.rsp d v)
+      = P.defect l d v (P.rsp c x) + P.defect l c v (P.rsp d x) := by
+  have h := P.exchange_internal c d v x
+  have h1 : P.rsp (P.rsp c v) (P.rsp d x) = P.rsp (P.rsp x d) (P.rsp c v) := by
+    rw [P.rsp_anti (P.rsp c v) (P.rsp d x), P.rsp_anti d x, map_neg, LinearMap.neg_apply,
+      neg_neg]
+  have h2 : P.rsp (P.rsp d v) (P.rsp c x) = P.rsp (P.rsp x c) (P.rsp d v) := by
+    rw [P.rsp_anti (P.rsp d v) (P.rsp c x), P.rsp_anti c x, map_neg, LinearMap.neg_apply,
+      neg_neg]
+  unfold defect
+  rw [h1, h2]
+  exact aux_exchange _ _ _ _ _ _ h
+
+/-- The response generated by an obeying element is cyclic in the three slots. -/
+theorem cyclic {l : k} {z : C} (hz : P.Obeys l z) (x d v : C) :
+    P.defect l x d (P.rsp z v) = P.defect l d v (P.rsp z x) := by
+  have h := P.exchange_defect l z d v x
+  rw [P.defect_anti l x z, hz, hz, neg_zero, add_zero, add_zero] at h
+  exact h
+
+theorem swap {l : k} {z : C} (hz : P.Obeys l z) (x d v : C) :
+    P.defect l x d (P.rsp z v) = -P.defect l x v (P.rsp z d) := by
+  rw [P.cyclic hz x d v, P.cyclic hz d v x, P.defect_anti l v x]
+
+/-- Moving an obeying element through a comparison. -/
+theorem through {l : k} {m : C} (hm : P.Obeys l m) (x y : C) :
+    P.cmp x (P.cmp m y) = P.cmp m (P.cmp x y) + l • P.rsp (P.rsp m x) y := by
+  have h := hm x y
+  unfold defect loop at h
+  rw [sub_add_eq_add_sub, sub_eq_zero] at h
+  exact h.symm
+
+/-- Comparing with an obeying element commutes with every defect. -/
+theorem defect_cmp {l : k} (hJ : P.JacobiAt l) {m : C} (hm : P.Obeys l m) (x d y : C) :
+    P.defect l x d (P.cmp m y) = P.cmp m (P.defect l x d y) := by
+  have j : l • P.cmp (P.rsp (P.rsp m x) d) y + l • P.cmp (P.rsp (P.rsp x d) m) y
+      + l • P.cmp (P.rsp (P.rsp d m) x) y = 0 := by
+    have h := congrArg (fun t => P.cmp t y) (hJ m x d)
+    simpa only [map_smul, map_add, LinearMap.smul_apply, LinearMap.add_apply, smul_add,
+      map_zero, LinearMap.zero_apply] using h
+  have e : P.rsp (P.rsp m d) x = -P.rsp (P.rsp d m) x := by
+    rw [P.rsp_anti m d, map_neg, LinearMap.neg_apply]
+  unfold defect loop
+  rw [P.through hm d y, P.through hm x y, map_add, map_add, P.through hm x (P.cmp d y),
+    P.through hm d (P.cmp x y), P.leibniz, P.leibniz, P.leibniz (P.rsp x d), e]
+  simp only [map_add, map_sub, map_smul, smul_add, map_neg, LinearMap.neg_apply, smul_neg]
+  revert j
+  generalize l • P.cmp (P.rsp (P.rsp m x) d) y = p
+  generalize l • P.cmp (P.rsp (P.rsp x d) m) y = w
+  generalize l • P.cmp (P.rsp (P.rsp d m) x) y = u
+  generalize l • P.cmp d (P.rsp (P.rsp m x) y) = q
+  generalize l • P.cmp x (P.rsp (P.rsp m d) y) = r
+  generalize l • P.cmp m (P.rsp (P.rsp x d) y) = t
+  generalize P.cmp m (P.cmp x (P.cmp d y)) = a
+  generalize P.cmp m (P.cmp d (P.cmp x y)) = b
+  intro j
+  have hw : w = -p - u := by rw [← sub_eq_zero, ← j]; abel
+  rw [hw]; abel
+
+/-- An obeying factor comes out of a defect. -/
+theorem defect_mul {l : k} {m : C} (hm : P.Obeys l m) (x v y : C) :
+    P.defect l x (P.cmp m v) y = P.cmp m (P.defect l x v y) := by
+  have o : ∀ t, P.cmp (P.cmp m v) t = P.cmp m (P.cmp v t) + l • P.rsp (P.rsp m t) v := by
+    intro t
+    rw [P.cmp_comm (P.cmp m v) t, P.through hm t v, P.cmp_comm t v]
+  have e1 : P.rsp (P.rsp x m) y = -P.rsp (P.rsp m x) y := by
+    rw [P.rsp_anti x m, map_neg, LinearMap.neg_apply]
+  have e2 : P.cmp (P.rsp x m) (P.rsp v y) = P.cmp (P.rsp m x) (P.rsp y v) := by
+    rw [P.rsp_anti x m, P.rsp_anti v y, map_neg, map_neg, LinearMap.neg_apply, neg_neg]
+  unfold defect loop
+  rw [o y, o (P.cmp x y), map_add, P.through hm x (P.cmp v y), P.leibniz (P.rsp m x) v y,
+    P.leibniz m x y, P.leibniz x m v, map_add, map_add, LinearMap.add_apply,
+    LinearMap.add_apply, P.rsp_cmp, P.rsp_cmp, P.rsp_cmp, P.rsp_cmp, e1, e2,
+    P.cmp_comm (P.rsp x v) (P.rsp m y), P.cmp_comm y (P.rsp (P.rsp m x) v)]
+  simp only [map_add, map_sub, map_smul, smul_add, map_neg, smul_neg]
+  generalize l • P.cmp (P.rsp (P.rsp m x) v) y = p
+  generalize l • P.cmp v (P.rsp (P.rsp m x) y) = q
+  generalize l • P.cmp x (P.rsp (P.rsp m y) v) = r
+  generalize l • P.cmp (P.rsp m x) (P.rsp y v) = s
+  generalize l • P.cmp (P.rsp m y) (P.rsp x v) = t
+  generalize l • P.cmp m (P.rsp (P.rsp x v) y) = u
+  generalize P.cmp m (P.cmp x (P.cmp v y)) = a
+  generalize P.cmp m (P.cmp v (P.cmp x y)) = b
+  abel
+
+/-- **One conjugate pair fixes the constant.** If `n` and `m` obey `l` against everything,
+then `{n, m}` annihilates the defect of every other pair. No subsystems are assumed. -/
+theorem pair_kills_defect {l : k} (hJ : P.JacobiAt l) {n m : C} (hn : P.Obeys l n)
+    (hm : P.Obeys l m) (x d v : C) : P.defect l x d (P.cmp (P.rsp n m) v) = 0 := by
+  have add : ∀ s t, P.defect l x d (s + t) = P.defect l x d s + P.defect l x d t := by
+    intro s t
+    unfold defect loop
+    simp only [map_add, smul_add]
+    abel
+  have h := P.swap hn x d (P.cmp m v)
+  rw [P.leibniz, add, P.defect_cmp hJ hm, P.defect_mul hm, P.swap hn x d v, map_neg] at h
+  exact (add_eq_right (b := -P.cmp m (P.defect l x v (P.rsp n d)))).mp h
+
+/-- If every comparison is a multiple of the bracket `{n, m}` (for instance `{n, m} = 1`),
+the whole party obeys the one constant `l`. -/
+theorem whole_party_obeys {l : k} (hJ : P.JacobiAt l) {n m : C} (hn : P.Obeys l n)
+    (hm : P.Obeys l m) (hs : ∀ y, ∃ v, P.cmp (P.rsp n m) v = y) (z : C) : P.Obeys l z := by
+  intro x y
+  obtain ⟨v, rfl⟩ := hs y
+  exact P.pair_kills_defect hJ hn hm z x v
+
+/-- Classical case, with no Jacobi premise: one classical conjugate pair makes comparing
+order-free for everything in the same party. -/
+theorem classical_pair_makes_all_classical {n m : C} (hn : ∀ x y, P.loop n x y = 0)
+    (hm : ∀ x y, P.loop m x y = 0) (hs : ∀ y, ∃ v, P.cmp (P.rsp n m) v = y) (z x y : C) :
+    P.loop z x y = 0 := by
+  have o : ∀ {w}, (∀ x y, P.loop w x y = 0) → P.Obeys (0 : k) w := fun h x y => by
+    unfold defect; rw [h, zero_smul, add_zero]
+  have h := P.whole_party_obeys (l := (0 : k)) (fun a b c => zero_smul _ _) (o hn) (o hm) hs z x y
+  unfold defect at h
+  rwa [zero_smul, add_zero] at h
+
+/-- Two constants in one party: if one pair obeys `l` and another obeys `l'`, and both have
+a bracket that reaches everything, the difference kills every double response. -/
+theorem constants_agree {l l' : k} (hJ : P.JacobiAt l) (hJ' : P.JacobiAt l') {n m n' m' : C}
+    (hn : P.Obeys l n) (hm : P.Obeys l m) (hs : ∀ y, ∃ v, P.cmp (P.rsp n m) v = y)
+    (hn' : P.Obeys l' n') (hm' : P.Obeys l' m') (hs' : ∀ y, ∃ v, P.cmp (P.rsp n' m') v = y)
+    (a b c : C) : (l - l') • P.rsp (P.rsp a b) c = 0 := by
+  have h := P.whole_party_obeys hJ hn hm hs a b c
+  have h' := P.whole_party_obeys hJ' hn' hm' hs' a b c
+  unfold defect at h h'
+  rw [sub_smul, ← add_sub_add_left_eq_sub _ _ (P.loop a b c), h, h', sub_zero]
+
+/-- Reversible evolution, with no bracket at all: a bijection that respects comparing sends
+classical comparisons to classical comparisons. -/
+theorem reversible_preserves_classical (f : C ≃ₗ[k] C)
+    (hf : ∀ a b, f (P.cmp a b) = P.cmp (f a) (f b)) {z : C} (hz : ∀ x y, P.loop z x y = 0)
+    (x y : C) : P.loop (f z) x y = 0 := by
+  obtain ⟨x, rfl⟩ := f.surjective x
+  obtain ⟨y, rfl⟩ := f.surjective y
+  have h := congrArg f (hz x y)
+  unfold loop at h ⊢
+  rwa [map_sub, hf, hf, hf, hf, map_zero] at h
+
+end Party
+
+end NoComposition
+
+section Mixed
+
+/-! ## Obeying a constant internally is enough for the constant, not for compatibility
+
+Below, `u` is the unit of comparing. Nothing assumes that an observable of one system obeys
+a constant when tested against the other system. -/
+
+namespace Party
+
+variable {k C : Type*} [CommRing k] [AddCommGroup C] [Module k C] (P : Party k C)
+
+/-- The second moment of a pair with a constant bracket, in ANY party. It reads the defect at
+three places only, all built from the pair itself. -/
+theorem second_moment (l c : k) {u a b : C} (hu : ∀ x, P.cmp u x = x)
+    (hu0 : ∀ x, P.rsp u x = 0) (haa : P.rsp a a = 0) (hab : P.rsp a b = c • u) :
+    P.cmp (P.cmp a a) (P.cmp b b) - P.cmp (P.cmp a b) (P.cmp a b) + (3 * l * c ^ 2) • u
+      = P.cmp a (P.defect l a b b) + P.defect l a (P.cmp a b) b
+        - P.defect l a (P.cmp b b) a := by
+  have hxu : ∀ x, P.cmp x u = x := fun x => by rw [P.cmp_comm, hu]
+  have hba : P.rsp b a = -(c • u) := by rw [P.rsp_anti, hab]
+  have e1 : P.rsp (P.rsp a b) b = 0 := by
+    rw [hab, map_smul, LinearMap.smul_apply, hu0, smul_zero]
+  have e2 : P.rsp (P.rsp a (P.cmp b b)) a = -((2 * c ^ 2) • u) := by
+    rw [P.leibniz, hab, map_smul, map_smul, LinearMap.smul_apply, hu, hxu, map_add, map_smul,
+      LinearMap.add_apply, LinearMap.smul_apply, hba]
+    module
+  have e3 : P.rsp (P.rsp a (P.cmp a b)) b = (c ^ 2) • u := by
+    rw [P.leibniz, haa, map_zero, LinearMap.zero_apply, zero_add, hab, map_smul, hxu, map_smul,
+      LinearMap.smul_apply, hab]
+    module
+  unfold defect loop
+  rw [e1, e2, e3, P.cmp_comm (P.cmp a b) b, P.cmp_comm (P.cmp b b) a, map_add, map_sub,
+    P.cmp_comm (P.cmp b b) (P.cmp a a), smul_zero, map_zero]
+  module
+
+/-- An observable that does not answer `a` can be exchanged with `a` on every response to `a`. -/
+theorem silent_pair (h2 : ∀ x : C, (2 : k) • x = 0 → x = 0) {a n : C} (h : P.rsp a n = 0)
+    (v : C) : P.loop n a (P.rsp a v) = 0 := by
+  have e := P.exchange_internal a a v n
+  rw [h] at e
+  apply h2
+  rw [two_smul, e]
+  simp [loop]
+
+/-- One side of the count. -/
+theorem half_count (h2 : ∀ x : C, (2 : k) • x = 0 → x = 0) {l : k} {u q p Q S : C}
+    (hu : ∀ x, P.cmp u x = x) (hqp : P.rsp q p = u) (hQS : P.rsp Q S = u)
+    (c2 : P.rsp q S = 0) (c3 : P.rsp p Q = 0) (c4 : P.rsp p S = 0)
+    (hq : P.defect l (P.cmp q q) p p = 0) :
+    P.cmp (P.cmp q Q) (P.cmp p S) = P.cmp Q (P.cmp q (P.cmp p S)) - l • u := by
+  have hxu : ∀ x, P.cmp x u = x := fun x => by rw [P.cmp_comm, hu]
+  have hpq : P.rsp p q = -u := by rw [P.rsp_anti, hqp]
+  have hQp : P.rsp Q p = 0 := by rw [P.rsp_anti, c3, neg_zero]
+  -- `Q` and `p` may be exchanged on `q ∘ S`
+  have x1 : P.loop Q p (P.cmp q S) = 0 := by
+    have h := P.silent_pair h2 c3 (P.cmp (P.cmp q q) S)
+    rw [P.leibniz, c4, map_zero, add_zero, P.leibniz, hpq, map_neg, map_neg,
+      LinearMap.neg_apply, hu, hxu, ← neg_add, ← two_smul k, map_neg, map_smul,
+      LinearMap.neg_apply, LinearMap.smul_apply] at h
+    have h' : (2 : k) • P.loop Q p (P.cmp q S) = 0 := by
+      rw [← neg_eq_zero, ← h]; unfold loop; simp only [map_neg, map_smul, smul_sub]; abel
+    exact h2 _ h'
+  have x2 : P.loop (P.cmp q q) p p = -((2 * l) • u) := by
+    unfold defect at hq
+    rw [P.rsp_cmp, hqp, hxu, map_add, LinearMap.add_apply, hqp] at hq
+    rw [eq_neg_of_add_eq_zero_left hq]; module
+  have h := P.leibniz (P.cmp Q (P.cmp q q)) p (P.cmp p S)
+  simp only [P.rsp_cmp, P.leibniz, hqp, hQS, hQp, c2, hu, hxu, map_zero, zero_add,
+    add_zero, LinearMap.zero_apply, map_add, LinearMap.add_apply] at h
+  -- `q` and `p` may be exchanged on `S`
+  have x3 : P.cmp q (P.cmp p S) = P.cmp p (P.cmp q S) := by
+    have e1 := P.silent_pair h2 c2 (P.cmp p p)
+    rw [P.leibniz, hqp, hu, hxu, ← two_smul k] at e1
+    have e2 := P.silent_pair h2 c4 (P.cmp q q)
+    rw [P.leibniz, hpq, map_neg, map_neg, LinearMap.neg_apply, hu, hxu, ← neg_add,
+      ← two_smul k] at e2
+    have e1' : P.loop S q p = 0 := h2 _ (by
+      rw [← e1]; unfold loop; simp only [map_smul, smul_sub])
+    have e2' : P.loop S p q = 0 := h2 _ (by
+      rw [← neg_eq_zero, ← e2]; unfold loop; simp only [map_neg, map_smul, smul_sub]; abel)
+    rw [P.cmp_comm p S, P.cmp_comm q S, ← sub_eq_zero.mp e1', ← sub_eq_zero.mp e2',
+      P.cmp_comm p q]
+  unfold loop at x1 x2
+  have x1' := sub_eq_zero.mp x1
+  have x2' : P.cmp (P.cmp q q) (P.cmp p p) = P.cmp p (P.cmp (P.cmp q q) p) - (2 * l) • u := by
+    rw [sub_eq_iff_eq_add] at x2; rw [x2]; abel
+  rw [← x1', ← x3, x2'] at h
+  rw [P.cmp_comm q Q, ← sub_eq_zero]
+  apply h2
+  rw [← sub_eq_zero, ← neg_eq_zero] at h
+  rw [← h]
+  module
+
+/-- **Two pairs that do not answer each other share one constant.** Each pair is tested only
+against itself, at one place. No Jacobi, no tensor product, no mixed compatibility. The proof
+counts `(q ∘ Q) ∘ (p ∘ S)` from both sides. -/
+theorem internal_constants_agree (h2 : ∀ x : C, (2 : k) • x = 0 → x = 0) {l l' : k}
+    {u q p Q S : C} (hu : ∀ x, P.cmp u x = x)
+    (hqp : P.rsp q p = u) (hQS : P.rsp Q S = u)
+    (c1 : P.rsp q Q = 0) (c2 : P.rsp q S = 0) (c3 : P.rsp p Q = 0) (c4 : P.rsp p S = 0)
+    (hq : P.defect l (P.cmp q q) p p = 0) (hQ : P.defect l' (P.cmp Q Q) S S = 0) :
+    (l - l') • u = 0 := by
+  have hxu : ∀ x, P.cmp x u = x := fun x => by rw [P.cmp_comm, hu]
+  have z : ∀ {a b}, P.rsp a b = 0 → P.rsp b a = 0 := fun h => by rw [P.rsp_anti, h, neg_zero]
+  have h := P.half_count h2 hu hqp hQS c2 c3 c4 hq
+  have h' := P.half_count h2 hu hQS hqp (z c3) (z c2) (z c4) hQ
+  have x : P.loop Q q (P.cmp p S) = 0 := by
+    have e := P.silent_pair h2 c1 (P.cmp (P.cmp p p) S)
+    rw [P.leibniz, c2, map_zero, add_zero, P.leibniz, hqp, hu, hxu, ← two_smul k, map_smul,
+      LinearMap.smul_apply] at e
+    apply h2
+    rw [← e]; unfold loop; simp only [map_smul, smul_sub]
+  rw [P.cmp_comm Q q, P.cmp_comm S p, h, sub_eq_zero.mp x] at h'
+  rw [sub_smul, sub_eq_zero]
+  exact (sub_right_inj.mp h')
+
+/-- Add `τ a * τ b` copies of the unit to every comparison `a ∘ b`. If `τ` vanishes on every
+response, the result is a party with the SAME bracket. -/
+def tilt (u : C) (τ : C →ₗ[k] k) (hτ : ∀ a b, τ (P.rsp a b) = 0) (hu0 : ∀ a, P.rsp a u = 0) :
+    Party k C where
+  cmp := P.cmp + (τ.smulRight (τ.smulRight u))
+  rsp := P.rsp
+  cmp_comm a b := by
+    simp only [LinearMap.add_apply, LinearMap.smulRight_apply, LinearMap.smul_apply]
+    rw [P.cmp_comm a b, smul_comm]
+  rsp_anti := P.rsp_anti
+  leibniz a b c := by
+    simp only [LinearMap.add_apply, LinearMap.smulRight_apply, LinearMap.smul_apply, map_add,
+      map_smul, P.leibniz, hτ, hu0, smul_zero, zero_smul, add_zero]
+
+/-- Comparisons between observables that `τ` does not see are unchanged. So two subsystems on
+which `τ` vanishes keep every internal identity they had. -/
+theorem tilt_cmp_of_zero (u : C) (τ : C →ₗ[k] k) (hτ hu0) {a : C} (ha : τ a = 0) (b : C) :
+    (P.tilt u τ hτ hu0).cmp a b = P.cmp a b := by
+  simp [tilt, ha]
+
+/-- **Mixed compatibility does not follow.** If `q` obeys `l` against everything before the
+change, then afterwards its defect on `s, t` is `τ s • (τ t • q - τ (q ∘ t) • u)`. -/
+theorem tilt_defect {l : k} {u : C} (hu : ∀ x, P.cmp u x = x) (τ : C →ₗ[k] k) (hτ hu0)
+    {q : C} (hq : P.Obeys l q) (hq0 : τ q = 0) (s t : C) :
+    (P.tilt u τ hτ hu0).defect l q s t = τ s • (τ t • q - τ (P.cmp q t) • u) := by
+  have h := hq s t
+  unfold defect loop at h ⊢
+  have hr : (P.tilt u τ hτ hu0).rsp = P.rsp := rfl
+  rw [P.tilt_cmp_of_zero u τ hτ hu0 hq0, P.tilt_cmp_of_zero u τ hτ hu0 hq0, hr]
+  have hc : ∀ a b, (P.tilt u τ hτ hu0).cmp a b = P.cmp a b + τ a • τ b • u := fun a b => by
+    simp [tilt]
+  rw [hc, hc, map_add, map_smul, map_smul, P.cmp_comm q u, hu, smul_sub]
+  calc _ = (P.cmp q (P.cmp s t) - P.cmp s (P.cmp q t) + l • P.rsp (P.rsp q s) t)
+        + (τ s • τ t • q - τ s • τ (P.cmp q t) • u) := by abel
+    _ = _ := by rw [h, zero_add]
+
+section FiniteResponse
+
+variable {P}
+variable {A K : Set C} {l : k} {q p u : C}
+
+/-- What is assumed about ONE system `A`, and about the observables `K` that do not answer it.
+`surj` and `span` hold when every observable stops answering `q` and `p` after finitely many
+steps; no observable outside `A` is assumed to obey `l`. -/
+structure FiniteResponse (P : Party k C) (A K : Set C) (l : k) (q p u : C) : Prop where
+  two : ∀ x : C, (2 : k) • x = 0 → x = 0
+  unit : ∀ x, P.cmp u x = x
+  hq : q ∈ A
+  hp : p ∈ A
+  pair : P.rsp q p = u
+  rsp_mem : ∀ a ∈ A, ∀ b ∈ A, P.rsp a b ∈ A
+  inside : ∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, P.defect l a b c = 0
+  prim : ∀ a ∈ A, ∃ c ∈ A, P.rsp c p = a
+  silent : ∀ a ∈ A, ∀ n ∈ K, P.rsp a n = 0
+  surj : ∀ x, ∃ y, P.rsp q y = x
+  span : Submodule.span k {x | ∃ n ∈ K, ∃ a ∈ A, x = P.cmp n a} = ⊤
+
+theorem FiniteResponse.silent_comm (H : FiniteResponse P A K l q p u) {a n : C} (ha : a ∈ A)
+    (hn : n ∈ K) (x : C) : P.cmp n (P.cmp a x) = P.cmp a (P.cmp n x) := by
+  have key : ∀ b ∈ A, ∀ v, P.loop n b (P.rsp q v) + P.loop n q (P.rsp b v) = 0 := by
+    intro b hb v
+    have h := P.exchange_internal q b v n
+    rw [H.silent q H.hq n hn, H.silent b hb n hn] at h
+    simpa [loop] using h
+  have hq0 : ∀ v, P.loop n q v = 0 := by
+    intro v
+    obtain ⟨w, rfl⟩ := H.surj v
+    have h := key q H.hq w
+    rw [← two_smul k] at h
+    exact H.two _ h
+  obtain ⟨w, rfl⟩ := H.surj x
+  have h := key a ha w
+  rw [hq0, add_zero] at h
+  exact sub_eq_zero.mp h
+
+theorem defect_add (l : k) (x d s t : C) :
+    P.defect l x d (s + t) = P.defect l x d s + P.defect l x d t := by
+  unfold defect loop; simp only [map_add, smul_add]; abel
+
+theorem defect_smul (l r : k) (x d s : C) :
+    P.defect l x d (r • s) = r • P.defect l x d s := by
+  unfold defect loop; simp only [map_smul, smul_add, smul_sub, smul_comm l r]
+
+theorem defect_add_mid (l : k) (x s t y : C) :
+    P.defect l x (s + t) y = P.defect l x s y + P.defect l x t y := by
+  unfold defect loop; simp only [map_add, LinearMap.add_apply, smul_add]; abel
+
+theorem defect_smul_mid (l r : k) (x s y : C) :
+    P.defect l x (r • s) y = r • P.defect l x s y := by
+  unfold defect loop
+  simp only [map_smul, LinearMap.smul_apply, smul_add, smul_sub, smul_comm l r]
+
+/-- Two observables of `A` obey `l` against EVERYTHING. This is derived, not assumed. -/
+theorem FiniteResponse.reach (H : FiniteResponse P A K l q p u) {a b : C} (ha : a ∈ A)
+    (hb : b ∈ A) (x : C) : P.defect l a b x = 0 := by
+  have hx : x ∈ Submodule.span k {x | ∃ n ∈ K, ∃ a ∈ A, x = P.cmp n a} := by
+    rw [H.span]; trivial
+  induction hx using Submodule.span_induction with
+  | mem x h =>
+    obtain ⟨n, hn, c, hc, rfl⟩ := h
+    have h0 := congrArg (P.cmp n) (H.inside a ha b hb c hc)
+    unfold defect loop at h0 ⊢
+    rw [← H.silent_comm hb hn, ← H.silent_comm ha hn, ← H.silent_comm ha hn,
+      ← H.silent_comm hb hn, P.leibniz, H.silent _ (H.rsp_mem a ha b hb) n hn, map_zero,
+      LinearMap.zero_apply, zero_add]
+    rw [map_add, map_sub, map_smul, map_zero] at h0
+    exact h0
+  | zero => unfold defect loop; simp
+  | add x y _ _ hx hy => rw [defect_add, hx, hy, add_zero]
+  | smul r x _ hx => rw [defect_smul, hx, smul_zero]
+
+/-- Comparing with a product `n ∘ a` is fixed by comparing with each factor. -/
+theorem FiniteResponse.product (H : FiniteResponse P A K l q p u) {a n : C} (ha : a ∈ A)
+    (hn : n ∈ K) (y : C) :
+    P.cmp (P.cmp n a) y = P.cmp n (P.cmp a y) - l • P.rsp a (P.rsp n y) := by
+  obtain ⟨c, hc, rfl⟩ := H.prim a ha
+  have h := P.leibniz (P.cmp n c) p y
+  have hnp : P.rsp n p = 0 := by rw [P.rsp_anti, H.silent p H.hp n hn, neg_zero]
+  have hd := H.reach hc H.hp (P.rsp n y)
+  unfold defect loop at hd
+  rw [P.rsp_cmp, P.rsp_cmp, P.rsp_cmp, hnp, map_zero, zero_add, P.leibniz n, P.leibniz c, hnp,
+    map_zero, LinearMap.zero_apply, zero_add, map_add, map_add, H.silent_comm H.hp hn] at h
+  have h' : P.cmp (P.cmp n (P.rsp c p)) y = P.cmp n (P.cmp (P.rsp c p) y)
+      + (P.cmp c (P.cmp p (P.rsp n y)) - P.cmp p (P.cmp c (P.rsp n y))) := by
+    rw [← sub_eq_zero] at h ⊢
+    rw [← neg_eq_zero, ← h]; abel
+  rw [h', eq_neg_of_add_eq_zero_left hd, sub_eq_add_neg]
+
+/-- **Every observable of `A` obeys `l` against the whole party.** -/
+theorem FiniteResponse.obeys (H : FiniteResponse P A K l q p u) {m : C} (hm : m ∈ A) :
+    P.Obeys l m := by
+  intro x y
+  have hx : x ∈ Submodule.span k {x | ∃ n ∈ K, ∃ a ∈ A, x = P.cmp n a} := by
+    rw [H.span]; trivial
+  induction hx using Submodule.span_induction with
+  | mem x h =>
+    obtain ⟨n, hn, a, ha, rfl⟩ := h
+    have h0 := congrArg (P.cmp n) (H.reach hm ha y)
+    have hnm : P.rsp n m = 0 := by rw [P.rsp_anti, H.silent m hm n hn, neg_zero]
+    have e : P.rsp a m = -P.rsp m a := P.rsp_anti a m
+    unfold defect loop at h0 ⊢
+    rw [H.product ha hn, H.product ha hn, P.leibniz m n a, H.silent m hm n hn, map_zero,
+      LinearMap.zero_apply, zero_add, P.rsp_cmp, P.leibniz n m y, hnm, map_zero,
+      LinearMap.zero_apply, zero_add, P.leibniz a m, e, map_sub, map_smul,
+      ← H.silent_comm hm hn]
+    rw [map_add, map_sub, map_smul, map_zero] at h0
+    simp only [map_neg, LinearMap.neg_apply, smul_add, smul_neg]
+    rw [← h0]; abel
+  | zero => unfold defect loop; simp
+  | add x y _ _ hx hy => rw [defect_add_mid, hx, hy, add_zero]
+  | smul r x _ hx => rw [defect_smul_mid, hx, smul_zero]
+
+/-- **One internally consistent pair fixes the constant of everything that answers it finitely.**
+With Jacobi, the whole party obeys `l`. -/
+theorem FiniteResponse.whole (H : FiniteResponse P A K l q p u) (hJ : P.JacobiAt l) (z : C) :
+    P.Obeys l z :=
+  P.whole_party_obeys hJ (H.obeys H.hq) (H.obeys H.hp)
+    (fun y => ⟨y, by rw [H.pair, H.unit]⟩) z
+
+/-- So any other pair, tested only against itself, has the same constant, whatever its brackets
+with `q` and `p` are. -/
+theorem FiniteResponse.constant (H : FiniteResponse P A K l q p u) (hJ : P.JacobiAt l) {l' : k}
+    {Q S : C} (hQS : P.rsp Q S = u)
+    (hQ : P.defect l' (P.cmp Q Q) S S = 0) : (l - l') • u = 0 := by
+  have h := H.whole hJ (P.cmp Q Q) S S
+  have hb : P.rsp (P.rsp (P.cmp Q Q) S) S = (2 : k) • u := by
+    have hQu : P.cmp Q u = Q := by rw [P.cmp_comm, H.unit]
+    rw [P.rsp_cmp, hQS, hQu, map_add, LinearMap.add_apply, hQS, two_smul]
+  apply H.two
+  unfold defect at h hQ
+  rw [hb] at h hQ
+  have h3 := sub_eq_zero.mpr (h.trans hQ.symm)
+  rw [add_sub_add_left_eq_sub, ← sub_smul, smul_comm] at h3
+  exact h3
+
+end FiniteResponse
+
+end Party
+
+end Mixed
+
+section FiniteDimension
+
+namespace Party
+
+/-- **No exact conjugate pair in finite dimension.** In a nonzero finite-dimensional party over
+a field of characteristic zero, no bracket `{q, p}` is the unit of comparing. Only Leibniz is
+used: `[{q, ·}, p ∘ ·]` is the identity, and its trace would be the dimension. -/
+theorem no_finite_pair {k C : Type*} [Field k] [CharZero k] [AddCommGroup C] [Module k C]
+    [FiniteDimensional k C] [Nontrivial C] (P : Party k C) {u : C}
+    (hu : ∀ x, P.cmp u x = x) (q p : C) : P.rsp q p ≠ u := by
+  intro h
+  have e : P.rsp q * P.cmp p - P.cmp p * P.rsp q = 1 := by
+    ext x
+    simp only [LinearMap.sub_apply, Module.End.mul_apply, Module.End.one_apply]
+    rw [P.leibniz, h, hu, add_sub_cancel_right]
+  have t := congrArg (LinearMap.trace k C) e
+  rw [map_sub, LinearMap.trace_mul_comm, sub_self, LinearMap.trace_one] at t
+  exact (Nat.cast_ne_zero.mpr (Module.finrank_pos (R := k) (M := C)).ne') t.symm
+
+end Party
+
+end FiniteDimension
+
+section Universality
+
+open Finset
+
+/-- **One strength for everything that trades energy.** The energy `∑ E i` splits into shares;
+the field is sourced by `∑ κ i • E i`. If the source does not change while the shares trade
+energy, two shares joined by a chain of exchanges have the same `κ`. An exchange between `i`
+and `j` is a record `φ` in which only those two shares change. Only the bracket is used. -/
+theorem one_strength {k C ι : Type*} [Field k] [AddCommGroup C] [Module k C] [Fintype ι]
+    [DecidableEq ι] (P : Party k C) (E : ι → C) (κ : ι → k)
+    (hH : P.rsp (∑ i, E i) (∑ i, E i) = 0)
+    (hJ : P.rsp (∑ i, κ i • E i) (∑ i, E i) = 0) {i j : ι}
+    (h : Relation.EqvGen (fun a b => a ≠ b ∧ ∃ φ : C →ₗ[k] k, φ (P.rsp (E a) (∑ i, E i)) ≠ 0 ∧
+      ∀ c, c ≠ a → c ≠ b → φ (P.rsp (E c) (∑ i, E i)) = 0) i j) : κ i = κ j := by
+  induction h with
+  | refl => rfl
+  | symm _ _ _ ih => exact ih.symm
+  | trans _ _ _ _ _ ih ih' => exact ih.trans ih'
+  | rel a b hab =>
+    obtain ⟨hne, φ, ha, hc⟩ := hab
+    have pick : ∀ f : ι → k, (∀ c, c ≠ a → c ≠ b → f c = 0) → ∑ c, f c = f a + f b := by
+      intro f hf
+      rw [← Finset.sum_pair hne]
+      symm
+      apply Finset.sum_subset (Finset.subset_univ _)
+      intro c _ hc'
+      simp only [Finset.mem_insert, Finset.mem_singleton, not_or] at hc'
+      exact hf c hc'.1 hc'.2
+    have e1 : ∑ c, φ (P.rsp (E c) (∑ i, E i)) = 0 := by
+      rw [← map_sum, ← LinearMap.sum_apply, ← map_sum, hH, map_zero]
+    have e2 : ∑ c, κ c * φ (P.rsp (E c) (∑ i, E i)) = 0 := by
+      have := congrArg φ hJ
+      generalize (∑ i, E i) = T at this ⊢
+      simpa only [map_sum, map_smul, LinearMap.sum_apply, LinearMap.smul_apply, smul_eq_mul,
+        map_zero] using this
+    rw [pick _ hc] at e1
+    rw [pick _ (fun c h1 h2 => by rw [hc c h1 h2, mul_zero])] at e2
+    rw [eq_neg_of_add_eq_zero_right e1] at e2
+    have : (κ a - κ b) * φ (P.rsp (E a) (∑ i, E i)) = 0 := by rw [← e2]; ring
+    exact sub_eq_zero.mp ((mul_eq_zero.mp this).resolve_right ha)
+
+end Universality
+
+section Presentation
+
+open Finset
+
+/-- **The ordering obstruction is always a coboundary.** Constraints act by derivations `v a`
+with `[v a, v b] = ∑ c, f a b c • v c`. `s` is the failure of the strong Jacobi identity for the
+structure functions; it is zero for independent constraints linear in momenta, and a combination
+of the constraints in general. Then `∑ c, v c (f a b c)` is minus the coboundary of the trace
+`t a = ∑ c, f a c c`, up to the trace of `s`. -/
+theorem obstruction_is_coboundary {k R ι : Type*} [CommRing k] [CommRing R] [Algebra k R]
+    [Fintype ι] (v : ι → Derivation k R R) (f : ι → ι → ι → R) (s : ι → ι → ι → ι → R)
+    (anti : ∀ a b c, f a b c = -f b a c)
+    (jac : ∀ a b c d, v a (f b c d) + v b (f c a d) + v c (f a b d)
+      + ∑ e, (f b c e * f a e d + f c a e * f b e d + f a b e * f c e d) = s a b c d)
+    (a b : ι) :
+    ∑ c, v c (f a b c) = -(v a (∑ c, f b c c) - v b (∑ c, f a c c)
+      - ∑ e, f a b e * ∑ c, f e c c) + ∑ c, s a b c c := by
+  have h : ∑ c, s a b c c = ∑ c, (v a (f b c c) + v b (f c a c) + v c (f a b c)
+      + ∑ e, (f b c e * f a e c + f c a e * f b e c + f a b e * f c e c)) :=
+    Finset.sum_congr rfl fun c _ => (jac a b c c).symm
+  have h1 : ∑ c, v b (f c a c) = -∑ c, v b (f a c c) := by
+    rw [← Finset.sum_neg_distrib]
+    exact Finset.sum_congr rfl fun c _ => by rw [anti c a, map_neg]
+  have h2 : ∑ c, ∑ e, f c a e * f b e c = -∑ c, ∑ e, f b c e * f a e c := by
+    rw [Finset.sum_comm, ← Finset.sum_neg_distrib]
+    refine Finset.sum_congr rfl fun c _ => ?_
+    rw [← Finset.sum_neg_distrib]
+    exact Finset.sum_congr rfl fun e _ => by rw [anti e a]; ring
+  have h3 : ∑ c, ∑ e, f a b e * f c e c = -∑ e, f a b e * ∑ c, f e c c := by
+    rw [Finset.sum_comm, ← Finset.sum_neg_distrib]
+    refine Finset.sum_congr rfl fun e _ => ?_
+    rw [Finset.mul_sum, ← Finset.sum_neg_distrib]
+    exact Finset.sum_congr rfl fun c _ => by rw [anti c e]; ring
+  simp only [Finset.sum_add_distrib] at h
+  rw [h, h1, h2, h3, map_sum, map_sum]
+  ring
+
+/-- **Exact criterion for one strength.** Given exchange records `R` that conserve energy, the
+strengths are forced equal exactly when the only strengths compatible with every record are the
+constant ones. -/
+theorem one_strength_iff {k ι ρ : Type*} [Field k] [Fintype ι] (R : Matrix ρ ι k) :
+    (∀ κ : ι → k, R.mulVec κ = 0 → ∀ i j, κ i = κ j) ↔
+      ∀ κ : ι → k, R.mulVec κ = 0 → κ ∈ Submodule.span k {(1 : ι → k)} := by
+  constructor
+  · intro h κ hκ
+    rcases isEmpty_or_nonempty ι with hι | ⟨⟨i⟩⟩
+    · rw [Subsingleton.elim κ 0]; exact Submodule.zero_mem _
+    · exact Submodule.mem_span_singleton.mpr ⟨κ i, by ext j; simp [h κ hκ i j]⟩
+  · intro h κ hκ i j
+    obtain ⟨c, rfl⟩ := Submodule.mem_span_singleton.mp (h κ hκ)
+    simp
+
+end Presentation
 
 
+/-! ## Two subsystems with a faithful tensor product -/
+
+variable {k A B C : Type*} [Field k]
+  [AddCommGroup A] [Module k A] [AddCommGroup B] [Module k B] [AddCommGroup C] [Module k C]
+
+namespace Party
+
+def NoSquareZero (P : Party k A) : Prop := ∀ a, P.cmp a a = 0 → a = 0
+def Responsive (P : Party k A) : Prop := ∃ a b, P.rsp a b ≠ 0
+
+/-- A responsive party without square-zero comparisons has a nonzero double response. -/
+theorem exists_double (P : Party k A) (h2 : (2 : k) ≠ 0) (hs : P.NoSquareZero)
+    (hr : P.Responsive) : ∃ c a x, P.rsp (P.rsp c a) x ≠ 0 := by
+  by_contra h
+  push Not at h
+  obtain ⟨y, z, hyz⟩ := hr
+  have h' : ∀ x u v, P.rsp x (P.rsp u v) = 0 := fun x u v => by
+    rw [P.rsp_anti, h, neg_zero]
+  have e := h' y y (P.cmp z z)
+  rw [P.leibniz, map_add, P.leibniz, P.leibniz, h' y y z] at e
+  simp only [map_zero, LinearMap.zero_apply, zero_add, add_zero] at e
+  rw [← two_smul k] at e
+  exact hyz (hs _ ((smul_eq_zero.mp e).resolve_left h2))
+
+/-- Jacobi is a consequence, not a premise, once the constant is nonzero. -/
+theorem jacobi_of_constant (P : Party k A) {l : k} (hl : l ≠ 0)
+    (h : ∀ c a x, P.loop c a x = -l • P.rsp (P.rsp c a) x) (a b c : A) :
+    P.rsp (P.rsp a b) c + P.rsp (P.rsp b c) a + P.rsp (P.rsp c a) b = 0 := by
+  have e : P.loop a b c + P.loop b c a + P.loop c a b = 0 := by
+    simp only [loop]
+    rw [P.cmp_comm b a, P.cmp_comm c b, P.cmp_comm a c]
+    abel
+  rw [h, h, h, ← smul_add, ← smul_add] at e
+  exact (smul_eq_zero.mp e).resolve_left (neg_ne_zero.mpr hl)
+
+end Party
+
+/-- A faithful joint party. `unitA`, `unitB` are the trivial comparisons. Nothing is
+assumed about the product or bracket of two genuinely joint comparisons. -/
+structure Joint (P : Party k A) (Q : Party k B) (R : Party k C) where
+  unitA : A
+  unitB : B
+  unitA_cmp : ∀ a, P.cmp a unitA = a
+  unitB_cmp : ∀ b, Q.cmp b unitB = b
+  j : A ⊗[k] B →ₗ[k] C
+  faithful : Function.Injective j
+  cmpA : ∀ a a' b, R.cmp (j (a ⊗ₜ unitB)) (j (a' ⊗ₜ b)) = j (P.cmp a a' ⊗ₜ b)
+  cmpB : ∀ b a b', R.cmp (j (unitA ⊗ₜ b)) (j (a ⊗ₜ b')) = j (a ⊗ₜ Q.cmp b b')
+  rspA : ∀ a a', R.rsp (j (a ⊗ₜ unitB)) (j (a' ⊗ₜ unitB)) = j (P.rsp a a' ⊗ₜ unitB)
+  rspB : ∀ b b', R.rsp (j (unitA ⊗ₜ b)) (j (unitA ⊗ₜ b')) = j (unitA ⊗ₜ Q.rsp b b')
+  indep : ∀ a b, R.rsp (j (a ⊗ₜ unitB)) (j (unitA ⊗ₜ b)) = 0
+
+namespace Joint
+
+variable {P : Party k A} {Q : Party k B} {R : Party k C} (J : Joint P Q R)
+include J
+
+theorem split (a : A) (b : B) :
+    J.j (a ⊗ₜ b) = R.cmp (J.j (a ⊗ₜ J.unitB)) (J.j (J.unitA ⊗ₜ b)) := by
+  rw [J.cmpA, J.unitA_cmp]
+
+theorem rsp_local_left (c a : A) (d : B) :
+    R.rsp (J.j (c ⊗ₜ d)) (J.j (a ⊗ₜ J.unitB)) = J.j (P.rsp c a ⊗ₜ d) := by
+  rw [R.rsp_anti, J.split c d, R.leibniz, J.rspA, J.indep, map_zero, add_zero,
+    J.cmpA, J.unitA_cmp, ← map_neg, ← neg_tmul, ← P.rsp_anti]
+
+theorem rsp_local_right (c : A) (d b : B) :
+    R.rsp (J.j (c ⊗ₜ d)) (J.j (J.unitA ⊗ₜ b)) = J.j (c ⊗ₜ Q.rsp d b) := by
+  have h0 : R.rsp (J.j (J.unitA ⊗ₜ b)) (J.j (c ⊗ₜ J.unitB)) = 0 := by
+    rw [R.rsp_anti, J.indep, neg_zero]
+  rw [R.rsp_anti, J.split c d, R.leibniz, h0, map_zero, LinearMap.zero_apply, zero_add,
+    J.rspB, J.cmpA, J.unitA_cmp, ← map_neg, ← tmul_neg, ← Q.rsp_anti]
+
+/-- The bracket of joint comparisons is forced. -/
+theorem rsp_joint (c a : A) (d b : B) :
+    R.rsp (J.j (c ⊗ₜ d)) (J.j (a ⊗ₜ b))
+      = J.j (P.rsp c a ⊗ₜ Q.cmp d b) + J.j (P.cmp c a ⊗ₜ Q.rsp d b) := by
+  rw [J.split a b, R.leibniz, J.rsp_local_left, J.rsp_local_right, R.cmp_comm, J.cmpB,
+    J.cmpA, Q.cmp_comm b d, P.cmp_comm a c]
+
+/-- The joint product, computed from party A. -/
+theorem forced_from_left (c a a' : A) (d b' : B) :
+    R.cmp (J.j (P.rsp c a ⊗ₜ d)) (J.j (a' ⊗ₜ b'))
+      = J.j (P.cmp (P.rsp c a) a' ⊗ₜ Q.cmp d b') + J.j (P.loop c a a' ⊗ₜ Q.rsp d b') := by
+  have h := R.leibniz (J.j (c ⊗ₜ d)) (J.j (a ⊗ₜ J.unitB)) (J.j (a' ⊗ₜ b'))
+  rw [J.cmpA, J.rsp_joint, J.rsp_local_left, J.rsp_joint, map_add, J.cmpA, J.cmpA,
+    P.leibniz, add_tmul, map_add] at h
+  rw [Party.loop, sub_tmul, map_sub]
+  rw [← sub_eq_zero] at h ⊢
+  rw [← neg_eq_zero, ← h]
+  abel
+
+/-- The same joint product, computed from party B. -/
+theorem forced_from_right (x a' : A) (e b b' : B) :
+    R.cmp (J.j (x ⊗ₜ Q.rsp e b)) (J.j (a' ⊗ₜ b'))
+      = J.j (P.cmp x a' ⊗ₜ Q.cmp (Q.rsp e b) b') + J.j (P.rsp x a' ⊗ₜ Q.loop e b b') := by
+  have h := R.leibniz (J.j (x ⊗ₜ e)) (J.j (J.unitA ⊗ₜ b)) (J.j (a' ⊗ₜ b'))
+  rw [J.cmpB, J.rsp_joint, J.rsp_local_right, J.rsp_joint, map_add, J.cmpB, J.cmpB,
+    Q.leibniz, tmul_add, map_add] at h
+  rw [Party.loop, tmul_sub, map_sub]
+  rw [← sub_eq_zero] at h ⊢
+  rw [← neg_eq_zero, ← h]
+  abel
+
+/-- The exchange identity. -/
+theorem exchange (c a a' : A) (e b b' : B) :
+    P.loop c a a' ⊗ₜ[k] Q.rsp (Q.rsp e b) b' = P.rsp (P.rsp c a) a' ⊗ₜ[k] Q.loop e b b' := by
+  have h := (J.forced_from_left c a a' (Q.rsp e b) b').symm.trans
+    (J.forced_from_right (P.rsp c a) a' e b b')
+  exact J.faithful (add_left_cancel h)
+
+/-- A party with no response of its own is not moved by anything in the represented tensor
+product, i.e. in the range of `j`. An element of `R` outside that range may still move it. -/
+theorem background_frozen (hP : ¬ P.Responsive) (a : A) (t : A ⊗[k] B) :
+    R.rsp (J.j t) (J.j (a ⊗ₜ J.unitB)) = 0 := by
+  induction t with
+  | add s t hs ht => rw [map_add, map_add, LinearMap.add_apply, hs, ht, add_zero]
+  | tmul c d =>
+    have h : P.rsp c a = 0 := by
+      by_contra h; exact hP ⟨c, a, h⟩
+    rw [J.rsp_local_left, h, zero_tmul, map_zero]
+
+end Joint
+
+theorem exists_functional {V : Type*} [AddCommGroup V] [Module k V] {v : V} (hv : v ≠ 0) :
+    ∃ f : Module.Dual k V, f v = 1 := by
+  have : ∃ f : Module.Dual k V, f v ≠ 0 := by
+    by_contra h; push Not at h
+    exact hv ((Module.forall_dual_apply_eq_zero_iff k v).mp h)
+  obtain ⟨f, hf⟩ := this
+  exact ⟨(f v)⁻¹ • f, by simp [hf]⟩
+
+/-- **One constant.** -/
+theorem one_constant (h2 : (2 : k) ≠ 0) {P : Party k A} {Q : Party k B} {R : Party k C}
+    (J : Joint P Q R) (hPs : P.NoSquareZero) (hQs : Q.NoSquareZero)
+    (hPr : P.Responsive) (hQr : Q.Responsive) :
+    ∃! l : k, (∀ c a x, P.loop c a x = -l • P.rsp (P.rsp c a) x) ∧
+      (∀ e b y, Q.loop e b y = -l • Q.rsp (Q.rsp e b) y) := by
+  obtain ⟨c₀, a₀, x₀, hA⟩ := P.exists_double h2 hPs hPr
+  obtain ⟨e₀, b₀, y₀, hB⟩ := Q.exists_double h2 hQs hQr
+  obtain ⟨g, hg⟩ := exists_functional (k := k) hB
+  obtain ⟨f, hf⟩ := exists_functional (k := k) hA
+  have hP : ∀ c a x, P.loop c a x = g (Q.loop e₀ b₀ y₀) • P.rsp (P.rsp c a) x := by
+    intro c a x
+    have h := congrArg (fun t => TensorProduct.rid k A (LinearMap.lTensor A g t))
+      (J.exchange c a x e₀ b₀ y₀)
+    simpa [hg] using h
+  have hQ : ∀ e b y, Q.loop e b y = g (Q.loop e₀ b₀ y₀) • Q.rsp (Q.rsp e b) y := by
+    intro e b y
+    have h := congrArg (fun t => TensorProduct.lid k B (LinearMap.rTensor B f t))
+      (J.exchange c₀ a₀ x₀ e b y)
+    simp only [hP c₀ a₀ x₀, LinearMap.rTensor_tmul, map_smul, TensorProduct.lid_tmul, hf,
+      smul_eq_mul, mul_one, one_smul] at h
+    exact h.symm
+  refine ⟨-g (Q.loop e₀ b₀ y₀), ⟨fun c a x => by rw [neg_neg, hP], fun e b y => by
+    rw [neg_neg, hQ]⟩, ?_⟩
+  rintro l ⟨hl, -⟩
+  have h := (hl c₀ a₀ x₀).symm.trans (hP c₀ a₀ x₀)
+  have := congrArg f h
+  simp only [map_smul, hf, smul_eq_mul, mul_one] at this
+  rw [← this, neg_neg]
+
+/-- Classical party (comparing is order-free) with a party whose comparing is not:
+the classical party has no response, hence by `background_frozen` nothing moves it. -/
+theorem classical_party_is_background (h2 : (2 : k) ≠ 0) {P : Party k A} {Q : Party k B}
+    {R : Party k C} (J : Joint P Q R) (hPs : P.NoSquareZero) (hQs : Q.NoSquareZero)
+    (hQr : Q.Responsive) (hP : ∀ c a x, P.loop c a x = 0) (hQ : ∃ e b y, Q.loop e b y ≠ 0) :
+    ¬ P.Responsive := by
+  intro hPr
+  obtain ⟨l, ⟨hl, hl'⟩, -⟩ := one_constant h2 J hPs hQs hPr hQr
+  obtain ⟨c, a, x, hne⟩ := P.exists_double h2 hPs hPr
+  have h0 : -l • P.rsp (P.rsp c a) x = 0 := by rw [← hl, hP]
+  have hl0 : -l = 0 := (smul_eq_zero.mp h0).resolve_right hne
+  obtain ⟨e, b, y, hy⟩ := hQ
+  exact hy (by rw [hl', hl0, zero_smul])
+
+end OneConstant
+
+#print axioms OneConstant.one_constant
+#print axioms OneConstant.classical_party_is_background
+#print axioms OneConstant.Joint.background_frozen
+#print axioms OneConstant.Party.jacobi_of_constant
+#print axioms OneConstant.Party.pair_kills_defect
+#print axioms OneConstant.Party.whole_party_obeys
+#print axioms OneConstant.Party.constants_agree
+#print axioms OneConstant.Party.classical_pair_makes_all_classical
+#print axioms OneConstant.Party.reversible_preserves_classical
+#print axioms OneConstant.Party.second_moment
+#print axioms OneConstant.Party.internal_constants_agree
+#print axioms OneConstant.Party.tilt_defect
+#print axioms OneConstant.Party.FiniteResponse.obeys
+#print axioms OneConstant.Party.FiniteResponse.constant
+#print axioms OneConstant.one_constant
+#print axioms OneConstant.Party.no_finite_pair
+#print axioms OneConstant.one_strength
+#print axioms OneConstant.obstruction_is_coboundary
+#print axioms OneConstant.one_strength_iff
+
+/-
+# Two Ships D1: totals and reunion do not determine the intermediate comparison
+
+Self-contained finite separation experiment (experiments/sg0/two_ships_d1).
+Lean 4 core only, `import Init`, no sorry / admit / custom axioms, no Mathlib.
+
+Declared terms (see spec.md in this directory):
+- A voyage with a common departure event D, a common reunion event R, and
+  one pair of intermediate events linked by an explicitly witnessed
+  correspondence E. The model uses that correspondence as a declared term.
+- A reconstruction is a leg-split tick count `(a1, a2, b1, b2) : Nat^4`:
+  ship A reads `a1` ticks on leg D->E and `a2` on leg E->R; ship B likewise.
+  The declared class is ALL such splits (no constant-rate term).
+- Report `p = (a1+a2, b1+b2, (a1+a2)-(b1+b2) : Nat x Nat x Int)`:
+  the two totals and the reunion difference.
+- Demand `d = delta1 = (a1 : Int) - b1`: which clock was ahead at E, and by
+  how much.
+
+Pattern: this extends to D1 (event correspondence + scalar clock transport)
+the checked finite separation pattern already established in ANA-200 at D2 by
+OP-07 (one bearing separates inertial from twirled at equal scalar record;
+ledger section 14.2, CLOSED ON FINITE WITNESS) and at the joint
+transport-and-phase level by OP-10 (one-loop joint record separates metric
+from fixed flat and flat+drift, not from adjustable flat transport; CLOSED ON
+DISCRETE KINEMATIC MODEL). No novelty is claimed over OP-07 / OP-10.
+
+The definitions `Obstructed` / `FactorsThrough` are stated locally in the
+style of the Aleph obstruction calculus. The experiment is standalone.
+Integration with the consolidation from PR #1979 and registration in the
+ANA-200 ledger are follow-up work.
+
+What this file establishes is underdetermination inside the declared class
+only. It establishes nothing about curvature, GR, QM, or nature.
+AuthorityEffect: None.
+-/
+
+namespace TwoShipsD1
+
+/-- A reconstruction: leg-split tick counts for the two ships. -/
+structure Split where
+  a1 : Nat
+  a2 : Nat
+  b1 : Nat
+  b2 : Nat
+deriving DecidableEq, Repr
+
+/-- Total ticks read by ship A over the whole voyage. -/
+def totA (s : Split) : Nat := s.a1 + s.a2
+
+/-- Total ticks read by ship B over the whole voyage. -/
+def totB (s : Split) : Nat := s.b1 + s.b2
+
+/-- The report: both totals and the reunion difference. -/
+def report (s : Split) : Nat × Nat × Int :=
+  (totA s, totB s, (totA s : Int) - (totB s : Int))
+
+/-- The demand: the leg-1 clock difference at the intermediate event E. -/
+def demand (s : Split) : Int := (s.a1 : Int) - (s.b1 : Int)
+
+/-- The refined report adds the leg-1 difference. The two counts at E
+suffice to compute this difference. -/
+def refined (s : Split) : (Nat × Nat × Int) × Int := (report s, demand s)
+
+/-- Sign of an integer, as -1 / 0 / +1. -/
+def sign (n : Int) : Int := if 0 < n then 1 else if n < 0 then -1 else 0
+
+/-- `d` is obstructed at report `p`: two reconstructions agree on the
+report and disagree on the demand. -/
+def Obstructed {α β : Type} (p : Split → α) (d : Split → β) : Prop :=
+  ∃ x y, p x = p y ∧ d x ≠ d y
+
+/-- `d` factors through `p`: some function of the report returns the demand
+on every reconstruction. -/
+def FactorsThrough {α β : Type} (p : Split → α) (d : Split → β) : Prop :=
+  ∃ f : α → β, ∀ z, d z = f (p z)
+
+/-- First witness: leg profiles (6,4) against (3,5). -/
+def witX : Split := ⟨6, 4, 3, 5⟩
+
+/-- Second witness: leg profiles (4,6) against (5,3). -/
+def witY : Split := ⟨4, 6, 5, 3⟩
+
+/-- Third split, used in the sign and one-bit insufficiency proofs:
+same totals as `witX`, same sign of the leg-1 difference, different value. -/
+def witZ : Split := ⟨5, 5, 3, 5⟩
+
+/-- The two witnesses have identical reports: totals (10, 8), reunion +2. -/
+theorem pair_report_eq : report witX = report witY := by decide
+
+/-- Their leg-1 differences disagree: +3 against -1. -/
+theorem pair_demand_ne : demand witX ≠ demand witY := by decide
+
+/-- The obstruction, witnessed: totals and reunion difference do not
+determine the intermediate comparison at E. -/
+theorem obstructed : Obstructed report demand :=
+  ⟨witX, witY, pair_report_eq, pair_demand_ne⟩
+
+/-- General theorem (not just the pair): the demand does not factor through
+the report on the declared class. -/
+theorem no_factorization : ¬ FactorsThrough report demand := by
+  rintro ⟨f, hf⟩
+  apply pair_demand_ne
+  rw [hf witX, hf witY, pair_report_eq]
+
+/-- The separating lift works: the demand descends through the refined
+report, because it is a projection of it. -/
+theorem refined_descent : FactorsThrough refined demand :=
+  ⟨fun r => r.2, fun _ => rfl⟩
+
+/-- The sign of the leg-1 difference distinguishes the two witnesses. -/
+theorem sign_separates_pair : sign (demand witX) ≠ sign (demand witY) := by
+  decide
+
+/-- The Boolean test for a positive difference distinguishes this pair. -/
+theorem positive_bit_separates_pair :
+    decide (0 < demand witX) ≠ decide (0 < demand witY) := by
+  decide
+
+/-- The three-valued sign fails to determine the demand:
+`witX` and `witZ` share the report and the sign (+1) yet their leg-1
+differences are +3 and +2. -/
+theorem sign_does_not_determine_demand :
+    ∃ u v, report u = report v ∧ sign (demand u) = sign (demand v) ∧
+      demand u ≠ demand v :=
+  ⟨witX, witZ, by decide, by decide, by decide⟩
+
+/-- No Boolean supplement lets the report recover the demand on all splits.
+Three splits share a report and have pairwise distinct demands. -/
+theorem no_one_bit_factorization (bit : Split → Bool) :
+    ¬ FactorsThrough (fun s => (report s, bit s)) demand := by
+  rintro ⟨decode, h⟩
+  have separates (u v : Split) (same_report : report u = report v)
+      (different_demand : demand u ≠ demand v) : bit u ≠ bit v := by
+    intro same_bit
+    apply different_demand
+    rw [h u, h v]
+    change decode (report u, bit u) = decode (report v, bit v)
+    rw [same_report, same_bit]
+  have xy := separates witX witY pair_report_eq pair_demand_ne
+  have xz := separates witX witZ (by decide) (by decide)
+  have yz := separates witY witZ (by decide) (by decide)
+  cases hx : bit witX <;> cases hy : bit witY <;> cases hz : bit witZ <;>
+    first
+    | exact xy (hx.trans hy.symm)
+    | exact xz (hx.trans hz.symm)
+    | exact yz (hy.trans hz.symm)
+
+/-- Negative control, in theorem form: under the equal-split restriction
+(each ship splits its own total equally between the two legs), the leg-1
+difference IS determined by the report -- indeed by the reunion difference
+alone, via `2 * delta1 = totA - totB`. The obstruction above therefore
+depends on the declared class being unrestricted; it is not an artifact
+that survives every restriction. -/
+theorem equal_split_determines (s : Split) (hA : s.a2 = s.a1) (hB : s.b2 = s.b1) :
+    2 * demand s = (totA s : Int) - (totB s : Int) := by
+  unfold demand totA totB
+  omega
+
+end TwoShipsD1
+
+-- Axiom audit (output recorded in receipt.md)
+#print axioms TwoShipsD1.obstructed
+#print axioms TwoShipsD1.no_factorization
+#print axioms TwoShipsD1.refined_descent
+#print axioms TwoShipsD1.sign_separates_pair
+#print axioms TwoShipsD1.positive_bit_separates_pair
+#print axioms TwoShipsD1.sign_does_not_determine_demand
+#print axioms TwoShipsD1.no_one_bit_factorization
+#print axioms TwoShipsD1.equal_split_determines
