@@ -35,7 +35,7 @@ Every v2 DAG node (4,802) classified under the Plan v3.2 §8 classes, with the c
 | Derivation folders: total / cited / orphaned | 45 / 22 / **23** |
 | Paper claim ledgers / matching table-row occurrences | 42 files / **1,223 table-row occurrences** (a preliminary count of matching Markdown table rows only — bullet, YAML and variant-format claims are not counted; the complete migration denominator is established by reconciliation in S4.3/S4.7) |
 
-The DERIVED-unreferenced 857, grouped: by layer, `5_INTERNAL_METATHEORY` holds 636 and `6_OWED_BRIDGES` 151 — the unbound mass is concentrated in the internal-metatheory layer, not scattered. By spine, 815 of the 857 are UNADDRESSED (no spine assignment), which is the Sprint 2 P1 gap seen from the census side: the nodes papers don't mention are also the nodes the classification doesn't reach.
+The DERIVED-unreferenced 857, grouped: by layer, `5_INTERNAL_METATHEORY` holds 636 and `6_OWED_BRIDGES` 151 — the unreferenced mass is concentrated in the internal-metatheory layer, not scattered. By spine, 815 of the 857 are UNADDRESSED (no spine assignment), which is the Sprint 2 P1 gap seen from the census side: the nodes papers don't mention are also the nodes the classification doesn't reach.
 
 ## 3. The orphaned folders (evidence with no node citing it)
 
@@ -45,7 +45,7 @@ The DERIVED-unreferenced 857, grouped: by layer, `5_INTERNAL_METATHEORY` holds 6
 
 **Established:** the estate-wide reference figures that Plan v3.2 left UNVERIFIED are now measured — 857 DERIVED nodes are mentioned by no paper at all. 1,223 matching table-row claim occurrences across 42 ledgers are counted as the preliminary migration denominator. Binding status is explicitly **not** established by this census (`UNVERIFIED_PENDING_S4_2`; preliminary marker scan found 0 declaration and 0 bind markers). The discovery problem the owner named — mathematics existing in the derivations that nobody can survey — has a map now: the census JSON's `derived_unreferenced_ids`, grouped above, is its first edition.
 
-**Not established:** that any referenced node is *bound* (binding is unmeasured here, pending S4.2), that any unbound node is unimportant (the census measures citation, not value), or that the orphaned folders are dead (several are another DAG generation's home). Identifier mentions in generated atlas documents count as references under the stated rule; a stricter authored-prose-only variant is a one-line rule change in the instrument when a later stage wants it.
+**Not established:** that any referenced node is *bound* (binding is unmeasured here, pending S4.2), that any unreferenced node is unimportant (the census measures citation, not value), or that the orphaned folders are dead (several are another DAG generation's home). Identifier mentions in generated atlas documents count as references under the stated rule; a stricter authored-prose-only variant is a one-line rule change in the instrument when a later stage wants it.
 
 ## 5. Next stages (authorized order)
 
