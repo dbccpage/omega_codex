@@ -1,0 +1,15 @@
+{
+  "completion_tokens": 26527,
+  "cost_usd": "0.0391713925",
+  "finish": "stop",
+  "generation_id": "gen-1798882022-Ca34SPrsHpiHun1pEOGb",
+  "latency_s": 790.2189999998081,
+  "metadata_note": "Null means not preserved by this run; not zero, stop, or a verified provider identity.",
+  "model_requested": "tencent/hy4",
+  "model_served": "tencent/hy4",
+  "prompt_tokens": 14387,
+  "provider": "openrouter",
+  "reasoning_tokens": 21893,
+  "record_parsed": true,
+  "round": "TR-020"
+}

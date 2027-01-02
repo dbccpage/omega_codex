@@ -1,0 +1,177 @@
+{
+  "authority_effect": "None",
+  "basin": "operad",
+  "campaign_record": {
+    "antibody_candidate": {
+      "candidate": true,
+      "counterexample": "For endomorphisms D_q,L_p of M_N(C), tr_super([D_q,L_p])=0 but tr_super(kappa Id)=kappa N^2; the same trace blocks exact invariant-subspace identity",
+      "scope": "finite-dimensional characteristic-zero matrix presentations; does not by itself rule out infinite domain Weyl models or approximate leakage-controlled finite operational records",
+      "trigger": "Claim that a finite-dimensional characteristic-zero Party supplies an exact central comparison-unit CCR or an exact finite common invariant local CCR with nonzero response scale"
+    },
+    "anticipated_lifts": [
+      "L22 CONSTRUCT: test response reachability without factorization, with exact local conditions and explicit leakage policy.",
+      "L25 CONSTRUCT: reconstruct allowable complex product and probability grammar only after probe/composition conditions hold.",
+      "L28/L34 AUDIT: later audit ANA-301 O2/O4 moving-rest-ray formulas and finite graph Fisher repair conditions; not discharged here.",
+      "L46/L52: only after operational composition is priced, attempt conserved-source weak-field action and O(G^2) nonlinear branch-dependent back-reaction."
+    ],
+    "basin_break": {
+      "new": "A-frontier finite operational replacement: normed M_N(C) truncated-oscillator noncentral witnesses acting as CCR on declared probe supports with explicit rank-one boundary error, plus a no-invariant-subspace trace certificate.",
+      "old": "Step20 C-frontier basin: finite exact special Jordan Party normalization, central-unit trace obstruction, noncentral pair-surjectivity, and lambda kappa^2=-1/4 under fixed response scale.",
+      "reason": "Further exact identity refinements cannot remove the finite central-unit obstruction. Exact missing bridge: from commutator-only closure on top-row/column-free probes to leakage-controlled sequential composition, then to operational relational clocks and ultimately physical quantum/gravitational records."
+    },
+    "bindings_missing": [
+      "norm-conditioned presentation map",
+      "operational probe preparation and rejection policy",
+      "leakage-controlled composition for finite witness domains",
+      "relational clock/causal interpretation",
+      "quantum kernel positivity and probability grammar",
+      "weak-field conserved-source action and nonlinear back-reaction",
+      "regulator/UV completion",
+      "Phi_1/Gamma_2/Xi"
+    ],
+    "check": null,
+    "claim": {
+      "evidence": "Hand-exact computation from a_N,a_Ndagger commutator [a,a\u2020]=I-NP_top, algebraic identity [R_kappa(q,.),C(p,.)]=C(R_kappa(q,p),.), eigenvalue calculation for C(I-NP_top,.), and finite superoperator trace. No Nano host check, Python/SymPy replay, or Lean compilation was executed; check=null.",
+      "scope": "Exact finite-dimensional complex matrix proofs for the special Jordan Party family; local commutator-only probe closure, not global exact CCR, not invariant finite record composition, not continuum or physical clock realization.",
+      "statement": "Finite operational replacement for the impossible exact central CCR. For every N>=3, kappa in C^\u00d7, and shifted rank-one boundary projector P_r, the truncated oscillator gives noncentral witnesses q_{N,r},p_{N,r} in M_N(C) with [q_{N,r},p_{N,r}]=I-NP_r. In the Party C(a,b)=(ab+ba)/2, R_kappa(a,b)=kappa(ab-ba), writing D_q=R_kappa(q,.) and L_p=C(p,.), [D_q,L_p]x-kappa x = -kappa(N/2)(P_r x+xP_r). Thus exact CCR action holds on every probe x with zero r-th row and column, and relative error is at most |kappa|N delta_{P_r}(x)/(2||x||). The same finite-dimensional trace obstruction forbids exact global CCR action and forbids any nonzero finite common invariant subspace on which [D,L]=kappa Id. For N>=3, C(R_kappa(q,p),.) is invertible, so these are noncentral pair-surjective witnesses, not an exact central comparison unit.",
+      "status": "PROVED"
+    },
+    "countermodel_or_test": "Global epsilon=0 replacement is refuted by trace: D_q and L_p are endomorphisms of the finite space M_N(C), so tr_super([D_q,L_p])=0, whereas tr_super(kappa Id)=kappa N^2 !=0. Exact R(q,p)=u with C(u,x)=x is also impossible because tr(kappa[q,p])=0 but tr(I)=N. Stronger finite common-invariant exact CCR is refuted: if a nonzero subspace S of M_N(C) were invariant under both D_q and L_p and [D,L]|S=kappa Id_S, then 0=tr([D|S,L|S])=kappa dim S, contradiction over C. The boundary-free subspace gives commutator closure only; separate D and L steps can leak outside it. Response scale kappa and boundary projector P_r remain free/empirical design data; zero-error local records do not select kappa or a mediator.",
+    "discharged_lifts": [
+      "L21-FINITE-OPERATIONAL-CCR-WITNESS: proved q,p truncated oscillator witnesses in M_N(C) with [q,p]=I-NP_top and shifted rank-one boundary family.",
+      "L21-QUANTITATIVE-BOUNDARY-ERROR: proved ||[D_q,L_p]x-kappa x|| <= |kappa|N(||P_r x||+||xP_r||)/2, with exact zero error on zero r-row/column probes.",
+      "L21-NONCENTRAL-PAIR-SURJ: proved C(R_kappa(q,p),.) invertible for N>=3 while no exact central unit exists.",
+      "L21-NO-INVARIANT-FINITE-EXACT-CCR: proved the trace obstruction for any finite common invariant subspace with exact kappa Id commutator."
+    ],
+    "domain_candidate": {
+      "owner": "Finite normed special Jordan Party M_N(C) with truncated oscillator witnesses",
+      "result": "Local operational CCR replacement with explicit boundary error and finite trace no-go certificates",
+      "status": "PROVED under finite normed matrix presentation; not global, invariant-compositional, continuous, or physical"
+    },
+    "frontier": "A",
+    "lfir_signature": {
+      "required_bindings": [
+        "finite operator norm",
+        "boundary projector P_r",
+        "probe leakage delta",
+        "response scale kappa",
+        "norm-conditioned presentation map",
+        "leakage policy for sequential composition"
+      ],
+      "shape": "Normed finite matrix Party with rank-one boundary defect, truncated oscillator noncentral witnesses, and probe-support error bound",
+      "types_hash_pending": true
+    },
+    "method_candidate": {
+      "candidate": true,
+      "failure_witness": "Trace obstruction blocks exact global CCR and exact finite common invariant subspace CCR; N=2 loses pair-surjectivity; non-isometric re-presentations alter quantitative error by condition number",
+      "input": "Dimension N>=3, response scale kappa in C^\u00d7, boundary rank-one projector P_r, finite operator norm, probe leakage bound",
+      "name": "Truncated-oscillator rank-one boundary defect family",
+      "output": "Noncentral q_{N,r},p_{N,r}, commutator [q,p]=I-NP_r, exact CCR action on zero r-row/column probes, quantitative relative-error bound",
+      "preconditions": [
+        "finite complex matrix presentation",
+        "Party C=(ab+ba)/2 and R_kappa=kappa(ab-ba)",
+        "declared operator norm or equivalent seminorm",
+        "commutator-only probe closure without invariant sequential composition"
+      ]
+    },
+    "mode": "ASCEND",
+    "next_step": {
+      "chosen": "L22 CONSTRUCT (ID 22): response reachability without factorization and with exact local conditions",
+      "context_cards": [
+        "J",
+        "R",
+        "prior:TS-FRONTIER-019",
+        "prior:TS-FRONTIER-020",
+        "itinerary:22"
+      ],
+      "demand": "L22 CONSTRUCT: test response reachability without factorization, with exact local conditions; determine whether the finite operational CCR witness family requires rho:V->Der_C(V) or can be recovered from bounded finite probe records plus explicit leakage inequalities.",
+      "next_triplet": "22",
+      "options": [
+        "L22 CONSTRUCT (ID 22): response reachability without factorization and with exact local conditions",
+        "L25 CONSTRUCT: reconstruct allowable complex product and probability grammar for finite noncentral witnesses without importing Born",
+        "B/M ASCEND: convert the no-invariant-subspace trace certificate into a family-level obstruction separating exact CCR from approximate operational clocks under bounded composition"
+      ],
+      "reason": "The constructed finite witnesses close only under the commutator, while separate comparison/response steps leak outside the probe support; the next bottleneck is exact local reachability and composition under minimal factorization assumptions."
+    },
+    "obstruction_after": [
+      "Finite local CCR action is proved on zero-boundary-row/column probes with explicit O(N delta) boundary error.",
+      "Exact global finite CCR and finite common invariant exact CCR are blocked by superoperator trace certificates.",
+      "The operational construction is commutator-closed on probes but not closed under separate D_q and L_p steps.",
+      "Quantitative error is norm-dependent and presentation-independent only up to norm conditioning.",
+      "kappa and P_r remain free or empirical; no mediator, physical clock, Hilbert/Born kernel, or spacetime transport is selected.",
+      "Phi_1 and Gamma_2 remain REPORTED but norm/transport-UNBOUND; Xi remains UNBOUND."
+    ],
+    "obstruction_before": [
+      "Exact central unit bracket R(q,p)=u is impossible in finite-dimensional characteristic zero.",
+      "Noncentral finite Jordan pair-surjectivity survives, but no finite operational replacement for exact CCR with quantitative error was specified.",
+      "Common dimensionless zero-defect condition lambda kappa^2=-1/4 does not select kappa, Hamiltonian, mediator, or interpretation.",
+      "Probe domains, leakage under separate comparison/response steps, and norm-conditioned presentation maps were absent."
+    ],
+    "parent_demand": "Construct, or prove impossible under precisely stated premises, a presentation-independent dynamical comparison calculus recovering relational clocks, causal/gravitational response with self-coupling, quantum interference and noncommuting comparison/response with compositional assumptions paid, classical action plus quantum repair including ANA-301 scope and Fisher-type repair conditions, compatible quantum and relativistic predictions for the same nonlinear histories, and the forced/free/empirical/incompatibility distinction.",
+    "premises": [
+      "Finite-dimensional complex matrix presentation M_N(C), imported as mathematical representation aid with an auxiliary operator norm; no physical Hilbert space, Born rule, metric, gauge, or ambient spacetime is asserted.",
+      "Party operations are C(a,b)=(ab+ba)/2 and R_kappa(a,b)=kappa(ab-ba), with kappa in C^\u00d7.",
+      "N>=2 for the local truncated-oscillator witness and N>=3 for noncentral pair-surjectivity under C(R_kappa(q,p),.)",
+      "Probe error is measured in the finite matrix operator norm with boundary leakage delta_P(x)=||Px||+||xP|| for a rank-one boundary projector P.",
+      "Source-reported declarations from card J are not independently Lean-replayed; all new claims below are hand-exact finite matrix calculations."
+    ],
+    "presentation_map": {
+      "forgets": [
+        "exact central comparison unit",
+        "exact global CCR action",
+        "finite common invariant sequential composition",
+        "norm-independent quantitative bounds under arbitrary non-isometric linear re-presentations",
+        "physical relational clock meaning, quantum probabilities, gravity, regulator, and UV completion"
+      ],
+      "kind": "Operational representation change and local-error relaxation; not a parameter limit, approximation-as-identification, projection-as-identification, intervention, or invertible physical re-presentation.",
+      "preserves": [
+        "Party symmetry, antisymmetry, and Leibniz",
+        "special Jordan identity of C",
+        "finite trace obstruction to exact global CCR",
+        "noncentral pair-surjectivity for N>=3",
+        "zero-defect invariant lambda kappa^2=-1/4 under full Obeys",
+        "algebraic identities under unital matrix algebra isomorphisms"
+      ],
+      "source": "Step20 finite special Jordan Party basin with exact central-unit trace obstruction and noncentral pair-surjectivity under fixed response scale kappa.",
+      "target": "Normed finite matrix Party with truncated-oscillator noncentral witnesses, rank-one boundary defect I-NP_r, and probe-support error bound."
+    },
+    "proof_debt": [
+      "No host/Nano finite check, Python/SymPy execution, Lean compilation, or independent source proof replay was performed; check=null; all calculations are hand exact.",
+      "Card J source proof bodies, global W=0 predicate, circle convention, G normalization, and exact OneConstant hypotheses remain REPORTED or UNBOUND.",
+      "Finite matrix operator norm is an imported mathematical presentation; its operational preparation cost and norm-conditioned transport under general re-presentations remain unproved.",
+      "The operational origin of action-reaction antisymmetry, existence/uniqueness/refinement of source-linear rho, and stationary gauge anchoring remain unresolved.",
+      "Probe composition under separate comparison/response steps is not closed; only the commutator closes on the declared zero-boundary subspace.",
+      "kappa and boundary projector P_r are free or empirical; zero-defect local records do not select lambda alone, kappa alone, a Hamiltonian, or a mediator.",
+      "No physical relational histories, gauge/diffeomorphism transport, material clocks/rods/radar, physical states, or branch identification are supplied.",
+      "No Hilbert/Born/probability kernel positivity, compositional quantum assumptions, or local tomography is established.",
+      "No conserved-source weak-field spin-2 action/radiation/causal-asymmetry benchmark, retarded commutator, Ward/Bianchi identity, or light-cone derivation is reached.",
+      "No O(G^2) nonlinear branch-dependent metric/causal-response coefficient, regulator-controlled constraint algebra, ordering/structure/regulator terms, or EFT-versus-UV-completion distinction is obtained.",
+      "Infinite-dimensional, positive-characteristic, nonunital, and global/continuum closures remain unclassified; finite trace certificates here are not global guarantees.",
+      "Phi_1/Gamma_2 remain REPORTED but norm/transport-UNBOUND; Xi remains UNBOUND.",
+      "Unrestricted-oracle, signed phase-space, and context-dependent-J rivals are not eliminated beyond the finite normed matrix witness scope."
+    ],
+    "source_cards_used": [
+      "J",
+      "R",
+      "prior:TS-FRONTIER-019",
+      "prior:TS-FRONTIER-020"
+    ],
+    "step": "TS-FRONTIER-021",
+    "verdict": "advance",
+    "witness_or_certificate": "In basis e_0,...,e_{N-1}, set a e_j=sqrt(j)e_{j-1} with a e_0=0 and a\u2020 e_j=sqrt(j+1)e_{j+1} with a\u2020 e_{N-1}=0; let q=(a+a\u2020)/sqrt(2), p=(a\u2020-a)/sqrt(2), P_top=P_{N-1}. Then [a,a\u2020]=I-NP_top and [q,p]=I-NP_top. Shift by any unitary rank-one relabeling to place the defect at P_r. Since R_kappa(q,p)=kappa(I-NP_r), [D_q,L_p]=C(R_kappa(q,p),.)=kappa Id-(kappa N/2)(L_{P_r}+R_{P_r}), giving the displayed error bound. For x with P_r x=0=xP_r, [D_q,L_p]x=kappa x. For N>=3, B=I-NP_r has eigenvalues 1 and 1-N, so C(B,.) on matrix units E_ij has eigenvalues (b_i+b_j)/2 equal to 1, -(N-2)/2, and -(N-1), all nonzero; hence C(R_kappa(q,p),.) is surjective. In the same full matrix Party, defect_lambda(z,x,y)=(1/4+lambda kappa^2)[[z,x],y] and JacobiAt(lambda) holds for every lambda, so global Obeys holds at lambda kappa^2=-1/4."
+  },
+  "parse_diagnostic": null,
+  "proposal": null,
+  "rejected_response_json": null,
+  "request_sha256": "a11107c6fa7e1ecafb02d2f6eac56690ef8d771d536fd136785b018baeb10fc9",
+  "reservation_sha256": "0e32f031f5fdbeb119d7001a3c1817d834935baf7ca50cdbeef2807bb7d17fd5",
+  "response_sha256": "f10681e76bbb727d49241a8d195b536a8c6eb8e3a220ef2d83d057469e1846d2",
+  "round": "TR-021",
+  "scheduled_step": 21,
+  "settlement_sha256": "5df3c05360b9f5754f35d3f37a5afa88b0387180bbf1c3f4ba499d5b94576611",
+  "status": "answered",
+  "step": 21,
+  "verification": {
+    "status": "unverified"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "authority_effect": "None",
+  "basin": "symbol_game",
+  "campaign_record": {
+    "antibody_candidate": {
+      "candidate": true,
+      "counterexample": "If R(q,p)=u and C(u,x)=x, then [R(q,\u00b7),C(p,\u00b7)]=Id; taking traces in finite dimension gives 0=dim_k V, impossible for nonzero V. This reproduces and specializes the source no_finite_pair obstruction.",
+      "scope": "Any finite-dimensional nonzero characteristic-zero Party with C symmetry and the Leibniz law, whether or not R is represented as \u03c1(a)b. Does not rule out infinite-dimensional or positive-characteristic models.",
+      "trigger": "Using internal_constants_agree or an exact comparison unit R(q,p)=u in a finite-dimensional characteristic-zero finite comparison presentation."
+    },
+    "anticipated_lifts": [
+      "L20 ATTACK: seek a model satisfying two-pair surjectivity while W=0, or show surjectivity forces W\u22600; test dropping JacobiAt, bilinearity, antisymmetry, and field assumptions.",
+      "L21 ASCEND: reformulate W via cyclic comparison probes or restricted noncentral-clock records rather than an algebraic span, while preserving the finite trace obstruction.",
+      "L22 CONSTRUCT: if the attack leaves a stable scope, characterize the radical Ann_R(W) and weaken surjectivity to a single nondegeneracy or cyclic-witness condition.",
+      "L46/L52: attempt physical weak-field or nonlinear back-reaction only after relational states, gauge transport, normalization, and regulator imports are explicitly priced."
+    ],
+    "basin_break": {
+      "new": "Comparing two exact scalar witnesses and isolating the presentation-invariant obstruction space W together with the finite-dimensional trace exclusion of the unit branch.",
+      "old": "Refining intrinsic response existence and finite exact-unit obstructions one identity at a time.",
+      "reason": "This converts the common-\u03bb question into a sharp algebraic dichotomy: nonvanishing W forces equality; vanishing W is genuinely underdetermined as witnessed by the R=0 model. It also prevents repeated use of an exact unit bracket that finite char-0 models cannot supply."
+    },
+    "bindings_missing": [
+      "Full proof bodies of the OneConstant declarations in card J were not supplied; only declaration statements are available.",
+      "No current repository path/revision or Lean compilation receipt was independently checked.",
+      "Card J's quartic W predicate, circle product, and G normalization remain unbound, although they are not used in this step.",
+      "No physical state space, relational clock, gauge orbit, regulator, metric, or coupling is bound."
+    ],
+    "check": null,
+    "claim": {
+      "evidence": "Hand-exact deduction from the declared hypotheses and card J's reported exact statements. No host/Nano computation, Lean compilation, or independent source replay was performed; check=null.",
+      "scope": "Exact bifurcated comparison-algebra result, conditional on the source-reported whole_party_obeys/constants_agree/internal_constants_agree declarations. The two-pair conclusion holds over any field for bilinear C,R satisfying Party and the listed hypotheses; the trace exclusion of the exact-unit branch requires finite-dimensional nonzero V over characteristic zero. It does not assert existence of a witness pair, derivation of \u03bb or JacobiAt from records, physical realization, quantum positivity, or continuum closure.",
+      "statement": "Exact common-scalar theorem in comparison-algebra scope. Suppose two parameter witnesses (\u03bb,n,m) and (\u03bb',n',m') satisfy the source-reported exact OneConstant hypotheses, including JacobiAt and the two indicated surjectivities. Then, conditional on the reported constants_agree declaration, (\u03bb\u2212\u03bb')\u00b7R(R(a,b),c)=0 for all a,b,c. Hence if W := span_k{R(R(a,b),c) : a,b,c\u2208V} is nonzero, then \u03bb=\u03bb', and any two exact witness pairs satisfying these hypotheses have the same parameter. Nonvanishing of W is invariant under stationary comparison-response isomorphisms. The alternative exact-unit branch gives (\u03bb\u2212\u03bb')u=0 and hence \u03bb=\u03bb' when V\u22600, but in finite-dimensional characteristic zero that branch is empty: R(q,p)=u with C(u,x)=x implies [R(q,\u00b7),C(p,\u00b7)]=Id, contradicting trace cyclicity. Without surjectivity/W\u22600, uniqueness fails: the commutative product presentation with R=0 obeys every scalar \u03bb.",
+      "status": "PROVED"
+    },
+    "countermodel_or_test": "Necessity test for W\u22600 and surjectivity: take any nonzero k-vector space V with an associative commutative product C and set R=0. This satisfies Party symmetry, antisymmetry, and Leibniz. Every element obeys every \u03bb because defect_\u03bb = 0 + \u03bbR(R(z,x),y)=0, and JacobiAt(\u03bb) holds for every \u03bb. No pair R(n,m) is nonzero, so neither surjectivity nor W\u22600 holds; \u03bb is completely undetermined. This shows the witness conditions cannot be dropped. The finite char-0 trace argument also shows that the exact-unit branch cannot rescue finite-dimensional uniqueness independently of the surjectivity branch. It does not classify infinite-dimensional characteristic-zero models or characteristic-p models for the exact-unit branch.",
+    "discharged_lifts": [
+      "L19-EXACT-TWO-PAIR-COMMON-SCALAR: derived (\u03bb\u2212\u03bb')R(R(a,b),c)=0 and scalar uniqueness when W\u22600 from the exact source hypotheses.",
+      "L19-W-IS-PRESENTATION-INVARIANT: proved stationary comparison-response maps carry W to W and therefore preserve the uniqueness test.",
+      "L19-EXACT-UNIT-BRANCH-AUDIT: paired internal_constants_agree with the trace obstruction; the unit branch decides \u03bb if it exists but is empty in finite-dimensional char 0."
+    ],
+    "domain_candidate": {
+      "owner": "TS-FRONTIER-019 exact two-witness scalar comparison",
+      "result": "Common \u03bb holds under the exact two-pair source hypotheses iff the response-triple span W is nonzero, with the exact-unit alternative separately decided by (\u03bb\u2212\u03bb')u=0 and trace-excluded in finite-dimensional char 0.",
+      "status": "PROVED conditional on source-reported one-constant declarations; finite-dimensional exact-unit exclusion hand-proved"
+    },
+    "frontier": "C",
+    "lfir_signature": {
+      "required_bindings": [
+        "OneConstant.constants_agree",
+        "OneConstant.internal_constants_agree",
+        "OneConstant.no_finite_pair",
+        "finite characteristic-zero trace cyclicity",
+        "witness pair existence conditions"
+      ],
+      "shape": "Field scalar annihilation on a presentation-invariant response-triple span; exact comparison-unit relative scalar annihilation with a finite trace obstruction.",
+      "types_hash_pending": true
+    },
+    "method_candidate": {
+      "candidate": true,
+      "failure_witness": "Commutative V with R=0: every \u03bb obeys, JacobiAt is automatic, W=0, and no surjective pair exists, so no scalar is selected.",
+      "input": "Two witnesses satisfying Obeys and JacobiAt with surjective C(R(\u2212,\u2212),\u00b7) pairings, or an exact comparison unit with the internal cross-response hypotheses.",
+      "name": "Exact two-witness scalar comparison via the response-triple span",
+      "output": "Either scalar uniqueness \u03bb=\u03bb' on W\u22600, or a certified zero scalar-annihilation conclusion in W=0 worth no scalar selection, or the relative-unit test (\u03bb\u2212\u03bb')u=0.",
+      "preconditions": [
+        "Party symmetry, bilinearity, antisymmetry, and Leibniz law.",
+        "Reported exact OneConstant declarations.",
+        "For uniqueness via W: W\u22600.",
+        "For internal branch: 2-torsion-freeness and all four cross-response zeros plus local defects."
+      ]
+    },
+    "mode": "CONSTRUCT",
+    "next_step": {
+      "chosen": "L20 ATTACK: the result is conditional precisely at W\u22600 and on source-reported declarations; the next required work is to test whether these hypotheses are sharp or automatically forced.",
+      "context_cards": [
+        "J",
+        "R",
+        "prior:TS-FRONTIER-018"
+      ],
+      "demand": "ATTACK the two-pair common-\u03bb theorem and exact-unit branch by changing assumptions, seeking a surjective-pair presentation with W=0, testing the necessity of JacobiAt and antisymmetry, and probing the radical/zero-W boundary.",
+      "next_triplet": null,
+      "options": [
+        "L20 ATTACK: test whether the two surjectivity hypotheses force W\u22600 and attempt explicit finite/infinite party countermodels when JacobiAt, antisymmetry, or surjectivity is weakened.",
+        "L20 ATTACK then ASCEND: if uniqueness survives, recast W through cyclic probes or restricted noncentral clocks without importing an exact unit.",
+        "L20 CONSTRUCT alternative: characterize the annihilator of W and all admissible \u03bb differences directly, without assuming W\u22600."
+      ],
+      "reason": "The commutative R=0 model shows that parameter nonuniqueness is real when W vanishes or surjectivity fails. Before building further lifts, the walk must test whether two-pair surjectivity itself implies a nonzero response triple or whether genuinely new hypotheses are needed."
+    },
+    "obstruction_after": [
+      "Exact two-pair comparison yields a common scalar precisely on the nonvanishing response-triple space W; if W=0 the scalar is undetermined, as shown by the commutative R=0 model.",
+      "Existence and construction of Obeys/JacobiAt/surjective witness pairs remains unproved; the theorem is conditional on those inputs.",
+      "The exact-unit branch is excluded in finite-dimensional characteristic zero, but infinite-dimensional and positive-characteristic versions remain unclassified.",
+      "No physical relational transport, weak-field action, nonlinear back-reaction, regulator, or quantum positivity is reached.",
+      "The source proof bodies were not independently replayed, so the theorem inherits the declaration-level dependency on card J."
+    ],
+    "obstruction_before": [
+      "Step 18 derived intrinsic derivation-valued response but did not compare two scalar witnesses or derive a common parameter.",
+      "Finite-dimensional coefficient-zero Party theory excludes an exact unit bracket, leaving the role of internal_constants_agree unclear.",
+      "No presentation-independent criterion distinguished a forced common parameter from an undetermined scalar."
+    ],
+    "parent_demand": "Construct, or prove impossible under explicitly stated premises, a presentation-independent dynamical comparison calculus recovering relational clocks, causal/gravitational response with self-coupling, quantum interference and noncommuting comparison/response, classical action and quantum repair, compatible nonlinear back-reaction, and the forced/free/empirical/incompatibility distinction.",
+    "premises": [
+      "k is a field and V is a k-module; no finite-dimensionality is assumed for the two-pair theorem.",
+      "C : V \u00d7 V \u2192 V is symmetric k-bilinear and R : V \u00d7 V \u2192 V is k-bilinear and antisymmetric, with the comparison Leibniz identity R(a,C(b,c)) = C(R(a,b),c) + C(b,R(a,c)).",
+      "For the intrinsic-source specialization, Step 18 supplies \u03c1 : V \u2192 Der_C(V) and R(a,b) = \u03c1(a)b; antisymmetry R(a,b)+R(b,a)=0 is an explicit additional law.",
+      "The source-reported exact declarations pair_kills_defect, whole_party_obeys, constants_agree, internal_constants_agree, and no_finite_pair from card J are used with their stated hypotheses; their proof bodies were not replayed.",
+      "For two-pair uniqueness: JacobiAt(\u03bb), JacobiAt(\u03bb'), Obeys(\u03bb,n), Obeys(\u03bb,m), Obeys(\u03bb',n'), Obeys(\u03bb',m'), together with surjectivity of C(R(n,m),\u00b7) and C(R(n',m'),\u00b7).",
+      "For the exact-unit branch: 2-torsion-freeness, a comparison unit u satisfying C(u,x)=x, R(q,p)=R(Q,S)=u, the four cross-response vanishing conditions, and the two local defect equations listed in internal_constants_agree.",
+      "No physical spacetime, Hilbert space, Born rule, gravitational action, or empirical coupling is imported."
+    ],
+    "presentation_map": {
+      "forgets": [
+        "Any primitive R that is not equipped with a source-linear derivation representation \u03c1.",
+        "The quartic circle/W normalization and Pauli normalization issues, which are outside this step.",
+        "Any claim that an exact pair exists, that JacobiAt is automatic, or that \u03bb is physically selected."
+      ],
+      "kind": "Algebraic representation change and exact hypothesis extraction, not a limit, approximation, projection-as-identification, physical branch transport, or invertible physical re-presentation.",
+      "preserves": [
+        "Symmetric comparison C and its Leibniz derivation law for each R(a,\u00b7).",
+        "Antisymmetry of R when explicitly supplied.",
+        "Obeys, JacobiAt, and the source conclusion (\u03bb\u2212\u03bb')\u00b7R(R(a,b),c)=0.",
+        "Nonvanishing of W under stationary comparison-response isomorphisms."
+      ],
+      "source": "Primitive Party presentation (C,R) with a candidate pair of scalar witnesses and source-reported exact constants_agree/internal_constants_agree declarations.",
+      "target": "Intrinsic Step-18 derivation-sourced presentation R(a,b)=\u03c1(a)b with explicit antisymmetry, plus the invariant response-triple span W=span{R(R(a,b),c)} and a decidable nonzero-witness test."
+    },
+    "proof_debt": [
+      "No host/Nano execution, Lean compilation, or independent code replay; check=null; all new deductions are hand-exact.",
+      "The source-reported constants_agree/whole_party_obeys/internal_constants_agree proof bodies were not independently checked.",
+      "No proof that any physical or algebraic record family supplies the required Obeys, JacobiAt, and surjective witness pairs.",
+      "The radical/zero-W case is not classified beyond the explicit R=0 counterexample.",
+      "Nonzero W is a sufficient uniqueness condition, but no argument is given that it is necessary in every nondegenerate presentation.",
+      "The exact-unit branch is classified only by the finite-dimensional characteristic-zero trace obstruction; infinite-dimensional and positive-characteristic cases remain open.",
+      "No derivation selects \u03bb, the response source \u03c1, or a physical mediator; no capability arrow to weak-field gravity or quantum composition is established.",
+      "All prior physical proof debts remain: relational states/transport, quantum positivity, conserved-source weak-field response, O(G^2) nonlinear back-reaction, regulator/UV completion, and bounded-rival selection."
+    ],
+    "source_cards_used": [
+      "J",
+      "R",
+      "prior:TS-FRONTIER-018"
+    ],
+    "step": "TS-FRONTIER-019",
+    "verdict": "advance",
+    "witness_or_certificate": "1) Two-pair certificate: constants_agree gives (\u03bb\u2212\u03bb')\u00b7R(R(a,b),c)=0 for every a,b,c. If W\u22600, choose nonzero w\u2208W; then (\u03bb\u2212\u03bb')w=0 over a field forces \u03bb\u2212\u03bb'=0. Conversely W=0 makes the scalar-annihilation conclusion vacuous as a selection of \u03bb. 2) Presentation certificate: if T is a linear bijection preserving C and R, then T(R(R(a,b),c))=R'(R'(Ta,Tb),Tc), so W'=T(W); W\u22600 and W=0 are presentation-independent. 3) Exact-unit certificate: if C(u,x)=x and R(q,p)=u, then for L_p(x)=C(p,x) and D=R(q,\u00b7), (D L_p\u2212L_p D)(x)=C(R(q,p),x)=C(u,x)=x, so [D,L_p]=Id; in finite dimension over char 0, trace gives 0=dim_k V, impossible for nonzero V. 4) Exact-unit scalar conclusion from internal_constants_agree: (\u03bb\u2212\u03bb')u=0; if V\u22600 then u\u22600 because u=0 would force every x=C(u,x)=0, so \u03bb=\u03bb'."
+  },
+  "parse_diagnostic": null,
+  "proposal": null,
+  "rejected_response_json": null,
+  "request_sha256": "cbf654356032894757a80812a3893a286b31bebecaacd49c9bf46f62ba6714ce",
+  "reservation_sha256": "bca7cb46a6a8a743ec1362f4ae82aa60a465dc7f7ea579a9c8cfa55c04e29a54",
+  "response_sha256": "73be7c9b108304e0b812487a97e9c101d36fb244e5cd779ae905ae5f5ed1f6ce",
+  "round": "TR-019",
+  "scheduled_step": 19,
+  "settlement_sha256": "a577593526442038cc4eac61028292f4909146decb7e3cdd8ab463aa0e428374",
+  "status": "answered",
+  "step": 19,
+  "verification": {
+    "status": "unverified"
+  }
+}
