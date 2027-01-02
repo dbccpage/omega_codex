@@ -1,0 +1,2111 @@
+{
+  "schema_version": "1.0.0",
+  "authority_effect": "None",
+  "hash_basis": "raw_git_blob_bytes (LF-normalized for text objects in git cat-file)",
+  "pinned_revisions": {
+    "source_a": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+    "source_b": "b25aee13799603923b25694b3aef32afb823c2ed",
+    "verified_head": "37e439654bdcbc2c61858304ebaa00ebc583a092"
+  },
+  "totals": {
+    "source_a_files": 45,
+    "source_a_bytes": 3972466,
+    "source_a_lines": 46102,
+    "source_b_files": 47,
+    "source_b_bytes": 15514558,
+    "source_b_lines": 23975,
+    "total_source_files": 92,
+    "total_deleted": 88,
+    "total_retained_blocker_exceptions": 4
+  },
+  "preserved_destination_artifacts": [
+    "atlas/ANA-003-WOLAND/docs/energy_fitness.jsonl",
+    "atlas/ANA-003-WOLAND/docs/.gitkeep",
+    "atlas/ANA-003-WOLAND/code/check_retinue_run.py",
+    "atlas/ANA-003-WOLAND/evaluation_ledger.md",
+    "atlas/ANA-003-WOLAND/paper_foundation.md",
+    "atlas/ANA-003-WOLAND/integration_plan.md",
+    "atlas/ANA-003-WOLAND/retinue_plan.md",
+    "atlas/ANA-003-WOLAND/paper_lean_reference_map.yaml",
+    "atlas/ANA-003-WOLAND/paper_rust_reference_map.yaml"
+  ],
+  "entries": [
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/_woland_v0000_file_summary.json",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "876499692c7718d6419d4425821ccd261ad20e34",
+      "sha256_git_blob": "b1e1d87fb27f54583f9f0a518c1f913c8eff9ddaded6398cc0d6b9e7db51341a",
+      "bytes": 227106,
+      "lines": 3574,
+      "is_text": true,
+      "retained_contributions": [
+        "Provenance census index (893 historical Woland v0000 entries and classification counts)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Superseded inventory index of legacy Woland v0000 archive files; superseded by canonical repository layout and this consolidation ledger.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/contracts_woland_v0001.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "c70bad1df32cc1f8d3d2836dc94559ae7a9dfc44",
+      "sha256_git_blob": "6576ea354a509a40cf4f54247605d3579c89cda782c1c29d18d0246b3e6118d2",
+      "bytes": 31353,
+      "lines": 832,
+      "is_text": true,
+      "retained_contributions": [
+        "SplitPhaseBudgetLedger, WOL_DEC_01/02 scalar-vs-witness separation concepts",
+        "SwarmSpecializationV1 narrowing contract (11 PortName, 7 RoutingTerminal)",
+        "SchedulerIntergateEnvelopeV1 hysteresis band ([4/5, 6/5], [3/20, 7/2])"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "src/omega_engine_v0/src/domain/budget.rs"
+      ],
+      "superseded_material_and_reason": "Legacy standalone Python Wave-1 contract prototype; superseded by sovereign Rust types in src/omega_engine_v0 and omega_engine/crates_rs/omega_woland.",
+      "unresolved_obligations": [
+        "Preserve SwarmSpecializationV1 narrowing discipline across future V0 stage routing (P0-4)"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/merged_final.md",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "dff9394c71680825b830b646add1ea1dc40fd43d",
+      "sha256_git_blob": "c92eb9bc1829bdeef532f030cb5cf030d1baa3f0938ea761071b58ec77f3aad3",
+      "bytes": 3515501,
+      "lines": 36526,
+      "is_text": true,
+      "retained_contributions": [
+        "Woland General Obstruction Solver (WIR -> REPAIR -> STRUCTURE + 8-letter DDC tape {E,R,C,I,Lambda,D,M,T})",
+        "Research Committee Report (2026-11-05): non-reduction of human care, compassion, cooperation, forgiveness",
+        "Wave 0 spine definitions (Phi_1, Gamma_2, chi, Hodge, SBE, Godel loop, AutoP, Pilate, Abadonna)",
+        "Woland v001 5-seat blind design, 7-stage flow, and two-step EIS antibody screening",
+        "D-wo_005-1 architectural convergence onto sovereign Rust crates",
+        "Negative controls WF52 (0/24), WF53 (zero delta), and L3 audit flag lessons (36 demotions to UNRESOLVED)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/paper.md"
+      ],
+      "superseded_material_and_reason": "Historical 36,526-line merged dump (Moscow TSV file inventories L1478-18066, duplicate Lean/Rust derivation transcripts L20403-36282 owned by fm/lean and atlas/, Woland v001 Python scaffolding, and unindexed cogwar scenario variants); canonical Rust owners live in src/omega_engine_v0 and omega_engine/crates_rs.",
+      "unresolved_obligations": [
+        "Wire omega_solvers dual certificates into src/omega_engine_v0/src/app/forge.rs (P0-1, P0-2)",
+        "Ad-hoc unindexed heuristic symbols inside brainstorm logs remain UNRESOLVED without inventing definitions"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_matryoshka_distill_v12.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "e31921c45de991fbe768823d54397012dd5d164b",
+      "sha256_git_blob": "b7580e18a5d83eb54cabc061805a7bf3f53520aaec859603fafc3ab1e8dab4f1",
+      "bytes": 45457,
+      "lines": 925,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_phase2_e10_e19_rows.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "d88f581a4d608c556628540b20903367c6796aab",
+      "sha256_git_blob": "d20880c61a80c5fa1bef089597cedeb47f88007bdb9ab34673b89c76a844f7da",
+      "bytes": 7283,
+      "lines": 209,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_phase2_e20_e23.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "602d54dd52fbd9b396fd351c0dff5ea141458497",
+      "sha256_git_blob": "f680dc80519fa46a4a9f4fb9eac084c85536783540cca07ae59a9b1d47888233",
+      "bytes": 12817,
+      "lines": 321,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_phase2_family_owners.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "b005c0066acb3d101ce203bc8646b5915d81afb1",
+      "sha256_git_blob": "3e414ff1fe3717f44fdbf16e8172d6279749b6d6ab6f387fcf6a9d8a64c4ea37",
+      "bytes": 9863,
+      "lines": 277,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_w_run_runner_kinds.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "e7f05fdac7a0ebf1cb262f01c063243600be1863",
+      "sha256_git_blob": "143bea656ce2ce23aefb350a69f2f2a1a4471b42d8380bb1f9e4fb05fceff0f1",
+      "bytes": 9271,
+      "lines": 226,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_wave0_spine_and_transport.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "75b5d4e63e9fc998127105c25d89799701aa64bf",
+      "sha256_git_blob": "ac407707e9824c834f32a5c0bfa2d09023c18840bc4f9cfa5785cf33adc46161",
+      "bytes": 9487,
+      "lines": 255,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_wave2_c1_gluing_and_negative_controls.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "63f3baf04a9ea3266cb271851a2e9320557635bf",
+      "sha256_git_blob": "7326d3fdf9546b4d11138b6be2e2ba6af709196429a6f1f682ee330ab7576c56",
+      "bytes": 10616,
+      "lines": 283,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_antibodies_eis_domain.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "bafa304ad868e16cbdabc327ef464e7bf1e8d20a",
+      "sha256_git_blob": "52d8820b04d31fe2c02e4d46e7f8d14971e2e3d08d116d7597bee4172d41fc38",
+      "bytes": 2009,
+      "lines": 62,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_councils_govt_domain.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "9a2a150beca82d51efd1b2080732360fac3a6ce7",
+      "sha256_git_blob": "40ffb04705f0f5ec93a09c5247ef1ad06ff9007bdfe65c4495625cb7d5285c85",
+      "bytes": 8488,
+      "lines": 234,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_live_suite_offline.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "419b5898eb47c31f3adcd2aff1e3f541d9f7a6f9",
+      "sha256_git_blob": "441aa786fa8d7cc8502506e939e5f9208309a2d90c05d7b0b0b6017469fad2f8",
+      "bytes": 4782,
+      "lines": 119,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_operads_domain.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "6edcac029910ef6cefae0d046908926cd56781a0",
+      "sha256_git_blob": "f80f01b666a832f8774d86217c3bbb1a4b2bd7d01d2e20afe51b111606be9583",
+      "bytes": 4709,
+      "lines": 135,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_pciv_cogops_domain.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "4646c7ebf4197a1ff79eba9070fd90fe1d4f6ac0",
+      "sha256_git_blob": "49a30deb8f2fbf7716c3fbaa29efd47aad7f0d411098ce94168673eb586caa45",
+      "bytes": 6556,
+      "lines": 178,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_retinue_gates_e2e.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "75fa01223274269142a28a06545abce0ba7395a0",
+      "sha256_git_blob": "7260885217a14834b8ca10cd02a87ff3e5b106a2ead3ab6cd9ece2a4f3e3d1cc",
+      "bytes": 10817,
+      "lines": 293,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_rewriting_domain.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "5479802f7acbf692aedfd04980247df0bf56bc08",
+      "sha256_git_blob": "0d672a85755c58650399c25f320c7a57696c11dabe31a6f4c18ebcabb4c5e82b",
+      "bytes": 7767,
+      "lines": 191,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_trace_and_archive_domain.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "79ca2877d48ed18032c846c2a7bb432b436fbdd3",
+      "sha256_git_blob": "5e8623f80ec64cc02cc333d585b7b2d30cd0ecf5b3ffeee4a21f79d7424b2532",
+      "bytes": 9894,
+      "lines": 252,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v001.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "3796b941479ff199a31bff64a810162deeda7b1b",
+      "sha256_git_blob": "3bf4a5dbe87df8f8d06b816695a55442fd61a64db77bd78c900beefcfe535b6b",
+      "bytes": 591,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v002.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "3461a339ddcab742a2ff3cbfeefb71a3a8284d71",
+      "sha256_git_blob": "f976112434b15a22fc11c3a7dfaa1c864dc788626c3216d77affe8867bb71345",
+      "bytes": 570,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v003.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "17bdcafa6c0f55302eb74dda0d266aedeb205412",
+      "sha256_git_blob": "bee2ab9f74f4b899169089ad8399df1e1b3d3f9f5dc542109d66e5e0e107c06d",
+      "bytes": 580,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v004.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "846e12c165c8315af2dfd75a2d19142e070d7786",
+      "sha256_git_blob": "de5c2918a05c67b23d80e20402cfeba78d24f8c011235b497c454f873998577c",
+      "bytes": 583,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v005.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "ccbaf9e3987349319725e0fb2894c104b562e6d3",
+      "sha256_git_blob": "e10c8a1c80d1164b5e9f26b538366fd95134dd5ba5da8a8b1c1925d4bfabcdc5",
+      "bytes": 583,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v006.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "d1d956f86c197651f99aa7453b8ddf633d8d62e7",
+      "sha256_git_blob": "1371a5c7f93271843a0e974f292d20568d33a8702c9fe1e4117fdfdf90e8bf86",
+      "bytes": 583,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v007.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "523a42aa752fcc5a2ffd8d48431cc9d77ac3cd21",
+      "sha256_git_blob": "77be349b3b8c0aa0a8d956f585998719d2b08f45d1e51c359a6283e8e69f311d",
+      "bytes": 582,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v008.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "1d5824ee2a1fd6ba4359353b23f2348135e8f144",
+      "sha256_git_blob": "52fb3689a38f8b05af0137aa6861dc66b25b58d99c26f7cbdcfed8ef1f9f41aa",
+      "bytes": 582,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v009.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "88e1483097a30a73172d71db15489ad2bac03044",
+      "sha256_git_blob": "63433a576911b3e39c794c16966838cdc42499b5733c76904d8b157ce3eca316",
+      "bytes": 581,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v010.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "a959a07f0124ed05938ec4fa34613ee250e1753f",
+      "sha256_git_blob": "f2352b27f48216ed4d5825809712e8e50cce8e867852239d7429c7a87ee6aebe",
+      "bytes": 584,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v011.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "abb627e75ff5bb72825bffb1dca5e0afa63aef3b",
+      "sha256_git_blob": "d03ad4ee66501ebed003276012b1c9c6fec33503133c90b4ebe0d3f3542fd20d",
+      "bytes": 588,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v012.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "427f588e5e0e8ca16bb1049f2883579c649c7eea",
+      "sha256_git_blob": "541fb96d1725e333a7bc4154977b875cd12e98ff13dad72748d76edbf6d7eefd",
+      "bytes": 583,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v013.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "cb0e24af782c7a12ee1c8899de1a68b8ac46c752",
+      "sha256_git_blob": "5b572c361cb90a16e0b441907c22d6d95df12683c6f3ee5717213c7fc63f2e9d",
+      "bytes": 586,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_v013_compat.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "a3d562596492a05c42c83c040725ae8a7105dcb8",
+      "sha256_git_blob": "1bbfcf393df292ed111d43075593c88499dd0e12b6556b1f0016b880d5164255",
+      "bytes": 597,
+      "lines": 20,
+      "is_text": true,
+      "retained_contributions": [
+        "Version progression sanity fixture pattern (v001..v013 compat roadmap checks)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "20-line retired prototype test for historical woland v001..v013 modules; no active runtime code depends on it.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/test_woland_versions_roadmap.py",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "e6d08e1e3aa1827f497a8649d9e3e339e5b19699",
+      "sha256_git_blob": "ec8de8ad421fa05be36fa287f296a6cee10d0a868fa5cc3ba7b1c54de211bb89",
+      "bytes": 4544,
+      "lines": 122,
+      "is_text": true,
+      "retained_contributions": [
+        "W-RUN closure regression patterns (E10-E23 row invariants, spine/transport, C1 gluing negative controls, offline live-suite fence)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/paper.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical offline test scripts for merged_final.md / experiments W-RUN staging; W-RUN evidence summarized in paper.md and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/Cargo.lock",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "ef29e975d9baa6c75cc039da433728052394211a",
+      "sha256_git_blob": "95d91a29539f927cc5afee7d3aee85198118a7ccf32e993b171cea6ee1187f6b",
+      "bytes": 13173,
+      "lines": 520,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/Cargo.toml",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "bc03e3f7a1de75e5ce764e7354c936fb5368aaad",
+      "sha256_git_blob": "370021eb16daec4e2727da62cea549851f94a1c4c87a9b7212b2411e15018582",
+      "bytes": 79,
+      "lines": 3,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/eis_slice/Cargo.toml",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "07d41633026daf7e6e582a42700dc6bbbb7a71d7",
+      "sha256_git_blob": "e48ddb3998d46465f36003ce4a00d8ba4bbe5930d26c5d854cdbb0431f16c944",
+      "bytes": 487,
+      "lines": 15,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/eis_slice/src/lib.rs",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "277efeae5e985ed300b2267c78a9d0cb6d3cc57b",
+      "sha256_git_blob": "bed2cc8b2de5cc88577856401eea6a2473ecc7720f5a83a9b8d0daf1f24d8e6c",
+      "bytes": 949,
+      "lines": 27,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/gate_eval/Cargo.toml",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "b7dd169479fc4df23d660bbe6290286429ebfd7e",
+      "sha256_git_blob": "048c2b09f3bc3d66ba84069140af07a83971091db31eec8b45202084fdf4b27a",
+      "bytes": 716,
+      "lines": 22,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/gate_eval/src/bin/w017_project.rs",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "3eaf32e4a96083f654d8adff823231245f9a9c72",
+      "sha256_git_blob": "9b5ecd234380ec3673cb99e38aba053cca84bec398163cba48206c71654a6351",
+      "bytes": 863,
+      "lines": 26,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/gate_eval/src/lib.rs",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "ddb171ab2d13ce5324731aed556f3a1dd97eba8e",
+      "sha256_git_blob": "1b1ee5b5faba943ae674c42039d8caf4e4bab7f34e85a8e496e38ca053f1a3ff",
+      "bytes": 2606,
+      "lines": 72,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/gate_eval/src/main.rs",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "a077e20c78c11869d5736e35ef0da4bc7ef523a6",
+      "sha256_git_blob": "35a66eca2dc6d4ccd8c108f46a88313083f61f89a1c5fb566d3d08e97ec7e532",
+      "bytes": 914,
+      "lines": 26,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/types_slice/Cargo.toml",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "3c8653a61b35780c41833ae786e0e55e9d37d9aa",
+      "sha256_git_blob": "426f64951723320fa1849b94b5f15a76011031f56dd5e8551d3a7b61dc9896ac",
+      "bytes": 362,
+      "lines": 11,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/tests/w015_intergate_harness/types_slice/src/lib.rs",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "ddce0173eb5f7aa2af91236636c5d592ea920f71",
+      "sha256_git_blob": "5a39bba89e4d0126c9fcb0f88509d8aa75f5897451974bed12a323922234b229",
+      "bytes": 792,
+      "lines": 16,
+      "is_text": true,
+      "retained_contributions": [
+        "Early Rust intergate harness slice pattern demonstrating zero-dependency gate_eval/types_slice/eis_slice boundaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "omega_engine/crates_rs/omega_woland"
+      ],
+      "superseded_material_and_reason": "Obsolete experimental Cargo harness superseded by omega_engine/crates_rs/omega_woland and src/omega_engine_v0.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/woland_acceptance.json",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "506884e62b35323ff5ff6e04c47c25412d3e54f9",
+      "sha256_git_blob": "577c9ea146870f7e8e266ddeef54c25f7600966530a2fa965624cab353fdfd48",
+      "bytes": 1093,
+      "lines": 12,
+      "is_text": true,
+      "retained_contributions": [
+        "Six historical acceptance check definitions (ACT-05, RESERVE-11, COUNCIL-REPLAY, L2-MUTANT-GATE, FEED-PROVENANCE, LIVE-PANEL-FLIPS-BY-MODEL)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/paper.md"
+      ],
+      "superseded_material_and_reason": "Experimental harness acceptance JSON for retired Python prototype; offline test checks are superseded by src/omega_engine_v0 domain tests and runtime receipts.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_a",
+      "path": "experiments/omega_engine/woland/woland_binding.md",
+      "source_revision": "4ed9922a9da2aaba041a45a4a8230a1b9bd660c0",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "4b05bdf280477340ea599e6d7cd2182105e0caac",
+      "sha256_git_blob": "023f9d92c78fb170cbdd19411fccd4b3b84c2f98a8e80997db11d68425f89d70",
+      "bytes": 3939,
+      "lines": 58,
+      "is_text": true,
+      "retained_contributions": [
+        "Action-set binding pattern with strict defensive-only epistemic boundary (no offensive persuasion framing)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md"
+      ],
+      "superseded_material_and_reason": "Legacy cognitive-warfare scenario binding note; retained strictly as defensive boundary rule and quarantined from V0 action primitives.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/absorbed_swarm_experiments.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "25f816510fe1a684795780712f71b8f7cb65507a",
+      "sha256_git_blob": "36062734cbf7ec1e02453c1f7e0c84409d8f553ef573448dd7209f644ed17dc2",
+      "bytes": 3296,
+      "lines": 55,
+      "is_text": true,
+      "retained_contributions": [
+        "Record of absorbed early swarm experiment outcomes and retirement disposition"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Historical absorption log; provenance preserved in git history and this ledger.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/checked_task_reuse.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "3844e826f63d26ad5531e422895f7e53e302fc50",
+      "sha256_git_blob": "2dbb4f5af9d59550e796ffaba64f84a8bce790555827966e921fc1376584b24a",
+      "bytes": 8149,
+      "lines": 131,
+      "is_text": true,
+      "retained_contributions": [
+        "Checked-task reuse architecture connecting Woland sub-demand decomposition to Aleph IR with zero-LLM replay and strict Terms equality"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "omega_engine_woland/infrastructure/checked_ddc_reuse.py"
+      ],
+      "superseded_material_and_reason": "Documentation prose consolidated into 002_operating_calculus.md and P0-3; active Python reuse logic stays in checked_ddc_reuse.py.",
+      "unresolved_obligations": [
+        "P0-3 Wire Aleph IR checked-task lookup into V0 entryway.rs"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/formal_operad_contract.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "dfdd550e6c64b0676ca5551229162a20e4b2d7d1",
+      "sha256_git_blob": "0ba3071e431274266ad066573b36e6b0e3797df5cb750090e944cd394fae4200",
+      "bytes": 51345,
+      "lines": 795,
+      "is_text": true,
+      "retained_contributions": [
+        "TypedWolandOperad contract, InvocationSnapshot pre-dispatch freezing, NativeGateOccurrenceChecker checked-occurrence boundaries (02/06/10/14)",
+        "Explicit formal limits of ConcreteHintDPO.lean (no unrestricted DPO confluence, no general Rust/JSON/Python interpreter theorem, no HoTT deliverable)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/paper.md"
+      ],
+      "superseded_material_and_reason": "Historical formal contract milestone narrative; core runtime rules superseded for new runs by native_model_correspondence.md and consolidated into 002_operating_calculus.md and P3 obligations.",
+      "unresolved_obligations": [
+        "P3-2 Graph-changing cochain BQNF / unrestricted DPO confluence",
+        "P3-3 General Rust/JSON/Python serialization correspondence"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/.gitattributes",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "4ffd5d5def5ac4473b6d77dadbc05c8bf3b048cb",
+      "sha256_git_blob": "a92e11317f11be893141b20aa5b944c4ebeec3fe71d0b7a8735fe1d0ed6a5b69",
+      "bytes": 69,
+      "lines": 3,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/README.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "cc4e4aab9093ab49036419638e504b7904750a5d",
+      "sha256_git_blob": "ac5d5c576a0462c2c4b88ee064e50fab086e5474f0ee9d28a25ef0e7ea2d3652",
+      "bytes": 8165,
+      "lines": 54,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/REPORT.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "b337aab409730b1154f67b66cc01b293657875bd",
+      "sha256_git_blob": "86b01621cf15852e8efa1e8a0ca21034ab82d23051b2b38b6bbca08eb77eae5c",
+      "bytes": 5722,
+      "lines": 70,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/budget-accounting.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "f2775f1553925a53f0e5624a28ddcd58c0fbdcd2",
+      "sha256_git_blob": "751e34c19bf8095eb3ae7719f9db74f8a86e8eafb6d6bad9a7eebe79b60c3e12",
+      "bytes": 374,
+      "lines": 12,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/energy-profiles.png",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "47e7270488821b19efc9d30a3fafd1ab94058b20",
+      "sha256_git_blob": "205299f0805c3d23d97b90d099ba77a9734e89e35fbba85e3b46bb561368f822",
+      "bytes": 69779,
+      "lines": 0,
+      "is_text": false,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/kcsa-binding-pilot-evidence.zip",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "c19bec5986c43c590ddf6feb993d11c600ea6e6b",
+      "sha256_git_blob": "9ada3302a7a3810a440cc26d489741f6e74add8f950cf7511c7b475b4bd089ec",
+      "bytes": 13436093,
+      "lines": 0,
+      "is_text": false,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/numerical-coverage.png",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "c42546556a9ba88948b06d95974ec890d4ade60e",
+      "sha256_git_blob": "5bce93ec72248e59020db59b291fa2e4a3518e5a4d4faa6eb638ce44fd9cfd2c",
+      "bytes": 80461,
+      "lines": 0,
+      "is_text": false,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/package-receipt.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "44aa926c487c550edf521523a3d8387bb4745254",
+      "sha256_git_blob": "85bf305afad8806f62de2af9300ff2726fc4efeccd86586fcbd37cfebddadbc7",
+      "bytes": 465,
+      "lines": 11,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/package-replay.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "0d6dd537b1c8cfc2c508da5440c6d9eb7717317a",
+      "sha256_git_blob": "ee4d5bec257fd3881f45743594cbcacc81de0153f5511639f11171a71723cdb7",
+      "bytes": 377,
+      "lines": 10,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/delivery/search-comparison.png",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "758f86bab0f53f1c52072c8c74d5c950ee3a2595",
+      "sha256_git_blob": "e7477c34c2d14124111d13c307b62b5d54e30fbea6770ccbb7d8967dea3e8854",
+      "bytes": 70107,
+      "lines": 0,
+      "is_text": false,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/requirements.txt",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "5f676acd0344aa3820fcdc632cc198dc5e4cdb18",
+      "sha256_git_blob": "470dca4fa41d1a010cea8e68acf083e8c5215116595ac45324d63d39226547a5",
+      "bytes": 87,
+      "lines": 6,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/sources/1K4C.cif",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "60eac6ac2a3f45f325deaba8cf7240c25e829d85",
+      "sha256_git_blob": "da8a06fa1d2a514b106fbbf43ec63c88450027a427ba751b2a61da0f02a38763",
+      "bytes": 570033,
+      "lines": 8948,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/sources/1K4D.cif",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "001b6ddb5491d330cfd3f43e1a235e252969a6e5",
+      "sha256_git_blob": "9f3c7f7867da7acc0acb78187199da9325bce5a2098a116999b7760015e628ad",
+      "bytes": 523003,
+      "lines": 8275,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/cargo-test.txt",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "1f418b20f4d550aab52188e9b50bcb66e9db4ead",
+      "sha256_git_blob": "df7f5e946c41d11d3e2b186485f910be2e4abd01c066732c5960123be951fb84",
+      "bytes": 4901,
+      "lines": 107,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/delivery-validation.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "02adbd1c4629dc932a4d83db14a1d108528f4299",
+      "sha256_git_blob": "1cae207085ae8df3f26a8991718ad7d5e2c49bb3d9e2fefd6932de8500730c93",
+      "bytes": 4711,
+      "lines": 1,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/prior-claim-hygiene-hashes.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "f5daea954c4c86a5bab5b1cc4f38e747b1687077",
+      "sha256_git_blob": "bba1d962da095b915dfd3022f2daf185538d518e6decfeaed5b88b7ebd440e94",
+      "bytes": 59997,
+      "lines": 417,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/python-tests-final.xml",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "970fb1e6d5b970ceb0409865cac7d0a7f256b443",
+      "sha256_git_blob": "95760b862865a4b73ee8c10305eca92c9fe95dc3588dea276e9d9146ef6c9206",
+      "bytes": 3287,
+      "lines": 1,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/python-tests.xml",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "4f16a756be311f5c3f186fb5dee5f3bc46ceb071",
+      "sha256_git_blob": "994a4480369f7fdc4f2ac82ded74038bc0b588015790f5203976bdb3fab06877",
+      "bytes": 2812,
+      "lines": 1,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/repository-checks.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "4c4c28c9316349f8ff09964883f41e2361de0165",
+      "sha256_git_blob": "68d0a8fc109406b240103fb7f974dd7c605eda2874f3aee649dd458d51f4db1d",
+      "bytes": 906,
+      "lines": 28,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/rust-kernel-tests.txt",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "c1de2429459db3773187fc2e4d8e146dc90273be",
+      "sha256_git_blob": "77b9cf2944104c984c5c5c1621179de7434d3db326a1c2fb09bbbada72bc320f",
+      "bytes": 427,
+      "lines": 10,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/kcsa_binding_v1/validation/scoring-isolation-test.xml",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "8fe14c5d2e3a01736f1eb327147eb7f38b8438a0",
+      "sha256_git_blob": "a050d89351044428142545e137d0fff8269b55784fdb1d3cf9fec452a297e712",
+      "bytes": 409,
+      "lines": 1,
+      "is_text": true,
+      "retained_contributions": [
+        "Historical KcsA protein-binding pilot artifact bundle demonstrating budgeted search, PDB CIF ingestion (1K4C/1K4D), and claim-hygiene verification hashes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Self-contained legacy biomolecular domain pilot archive stored under woland documentation (14.9 MB raw/binary bundle); intellectual resource-accounting/isolation lessons retained, large raw evidence archived in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/live_cli.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "fbf8763b9aa9c0c5baf122d8934d988e90d72c06",
+      "sha256_git_blob": "01a22ba0adbdaacc216222a669146d8b3c5748c9a916be219ea9784f26cc2f2b",
+      "bytes": 16116,
+      "lines": 281,
+      "is_text": true,
+      "retained_contributions": [
+        "Signed exact-task packet discipline and zero-silent-spend preflight (`--plan` vs live dispatch)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "src/omega_engine_v0_runtime/src/main.rs"
+      ],
+      "superseded_material_and_reason": "Legacy Python CLI manual; V0 CLI runs via src/omega_engine_v0_runtime.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/native_model_correspondence.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "35b69f0ad94a8fb8ae57fddb0c833e152e208c38",
+      "sha256_git_blob": "076a5c7eb178aa33238f1a413cb84034a5f8802fa85d7ba6f7b461d041775097",
+      "bytes": 28438,
+      "lines": 411,
+      "is_text": true,
+      "retained_contributions": [
+        "Primary-owner classification across all 22 seats, action-bound consumption of actual host observations, NativeModelBridge.lean concrete JSON decoder"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md"
+      ],
+      "superseded_material_and_reason": "Milestone integration note consolidated into 002_operating_calculus.md and P1-2 / P3-3 backlog items.",
+      "unresolved_obligations": [
+        "P1-2 Port NativeGateOccurrenceChecker operand freezing into V0 runtime boundaries"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/native_report_operation.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "e79dc460cc589c6dba85d2e633ac414164f65aac",
+      "sha256_git_blob": "9174b7e891961dd71a3c5d9e9fcc8da346c12d2e03f3cf6e51afa19d35b68645",
+      "bytes": 6931,
+      "lines": 124,
+      "is_text": true,
+      "retained_contributions": [
+        "Result exposure boundary (ResultExposure, RN-014) requiring explicit negative findings and non-inflated report summaries"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "src/omega_engine_v0/src/domain/verification.rs"
+      ],
+      "superseded_material_and_reason": "Native report operation spec now implemented in src/omega_engine_v0/src/domain/verification.rs and documented in 002_operating_calculus.md.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/native_transfer_custody.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "2606cdcdc626dcb7dec9644df60b8066d6e8608c",
+      "sha256_git_blob": "60acd6408aa14bbdd24584a88a374346f3e458ad9741863d2d2d2de25687ced2",
+      "bytes": 7788,
+      "lines": 138,
+      "is_text": true,
+      "retained_contributions": [
+        "Exact byte/hash transfer custody invariant across native/Python handoffs (superseded into PFP-14 Natasha + pool v2)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Early custody design note absorbed into formal_operad_contract.md / native_model_correspondence.md and 002_operating_calculus.md.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/omega_swarm_charter.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "c44dc08c3df3d78fc99fdb5c8a3d20dfe933d95c",
+      "sha256_git_blob": "c7af118048df3778c0d4b31781d1ede902bf69e704cdb4753b540252c8608c88",
+      "bytes": 64529,
+      "lines": 887,
+      "is_text": true,
+      "retained_contributions": [
+        "Non-sequential Retinue governance posture and closed 22-seat roster invariants",
+        "Zero-authority rule (AuthorityEffect: None) across swarm verdicts"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "atlas/ANA-003-WOLAND/paper.md"
+      ],
+      "superseded_material_and_reason": "Legacy Python swarm charter prose; conceptual laws consolidated into 001_retinue.md while implementation lives in src/omega_engine_v0/src/domain/retinue.rs.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/preregistration_sign_gauge_v1.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "e521f5681e20c8d1c282df4063b0f945ca4a850d",
+      "sha256_git_blob": "aa1caf5b8842f53bc7564574d1f0d309f4e9e1a7a7d427321653f8f0fa52c87c",
+      "bytes": 3676,
+      "lines": 106,
+      "is_text": true,
+      "retained_contributions": [
+        "Preregistered sign-gauge endpoint specification verified by Rust integration tests"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json",
+        "omega_engine/crates_rs/tests/omega_woland/sign_gauge_endpoints.rs"
+      ],
+      "superseded_material_and_reason": "Referenced at compile time via Rust include_bytes! macro; cannot be deleted until test path is relocated (P1-3).",
+      "unresolved_obligations": [
+        "P1-3 Relocate embedded preregistration fixture before deletion"
+      ],
+      "deletion_status": "retained_blocker_exception",
+      "deletion_blocker": {
+        "blocker_type": "rust_include_bytes",
+        "callers": [
+          "omega_engine/crates_rs/tests/omega_woland/sign_gauge_endpoints.rs:4"
+        ]
+      }
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/prompt_geometry.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "7f837da6c03faa49f18391def0cfabf628a25e3c",
+      "sha256_git_blob": "7c84d4f7b0fcea0ff111115b53da8798c1490d3b3e6c17a305dceffcb4f6c72b",
+      "bytes": 22091,
+      "lines": 344,
+      "is_text": true,
+      "retained_contributions": [
+        "ordered-sha256-density-v1 diagnostic invariant and epistemic separation of Measured vs Heuristic vs Unmeasured features",
+        "COPP-v2-COMPACT 14.30x lexical regression trap finding"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "src/omega_engine_v0/src/domain/prompt_geometry_v2.rs"
+      ],
+      "superseded_material_and_reason": "Legacy Python geometry runbook; algorithmic core already lives in src/omega_engine_v0/src/domain/prompt_geometry_v2.rs and white_barn/prompt_geometry.rs.",
+      "unresolved_obligations": [
+        "P2-3 Empirical measurement of compact symbolic packing vs lexical trap threshold"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/provider_review_repair_20261010/README.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "c5dc40f3accb666f2e1b67f4ba90f5e8a9f9d04d",
+      "sha256_git_blob": "682c85ebe5d70d5d78272c08758bf82b22c657affd735aed9fb42b3e0fadbf43",
+      "bytes": 1985,
+      "lines": 38,
+      "is_text": true,
+      "retained_contributions": [
+        "2026-10-10 mutation testing and contract-repair receipt pattern for provider layer hardening"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Point-in-time October 2026 provider mutation run snapshot and coverage XML; superseded by current Rust provider routes and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/provider_review_repair_20261010/coverage.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "7358fd4bbf181447822ca7857142eff968cc3429",
+      "sha256_git_blob": "ce5a6a1de4fdca5a51247859bd4eca879876c9cd0ba045e05053996246c72a4d",
+      "bytes": 200142,
+      "lines": 1,
+      "is_text": true,
+      "retained_contributions": [
+        "2026-10-10 mutation testing and contract-repair receipt pattern for provider layer hardening"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Point-in-time October 2026 provider mutation run snapshot and coverage XML; superseded by current Rust provider routes and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/provider_review_repair_20261010/coverage.txt",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "4d9f1a98ae2362a246a0f9df16f5859104ef7fb0",
+      "sha256_git_blob": "a2dc566c2ada56086245bf4aae845f7963ef4dd00397767c7c0dcb59e7a7fcbc",
+      "bytes": 4544,
+      "lines": 35,
+      "is_text": true,
+      "retained_contributions": [
+        "2026-10-10 mutation testing and contract-repair receipt pattern for provider layer hardening"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Point-in-time October 2026 provider mutation run snapshot and coverage XML; superseded by current Rust provider routes and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/provider_review_repair_20261010/mutations.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "800911a0bff2cdb03a9395b3215ab8ab5a75f180",
+      "sha256_git_blob": "7931ae9023e1eb2b7a2a8e0cd16a47eca69b02ba4eea35d2765567a153243649",
+      "bytes": 2161,
+      "lines": 51,
+      "is_text": true,
+      "retained_contributions": [
+        "2026-10-10 mutation testing and contract-repair receipt pattern for provider layer hardening"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Point-in-time October 2026 provider mutation run snapshot and coverage XML; superseded by current Rust provider routes and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/provider_review_repair_20261010/python-contracts.xml",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "e63a1bc66f78b4ef75a16190f2280b488c930253",
+      "sha256_git_blob": "1c91c73ce06a9ba0321a44a6bad273e785408235e365c9f7cb3a74d71420bb42",
+      "bytes": 81805,
+      "lines": 1,
+      "is_text": true,
+      "retained_contributions": [
+        "2026-10-10 mutation testing and contract-repair receipt pattern for provider layer hardening"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Point-in-time October 2026 provider mutation run snapshot and coverage XML; superseded by current Rust provider routes and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/provider_review_repair_20261010/receipt.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "7376536762a341fdf528ae1dc5402cc818156bf1",
+      "sha256_git_blob": "691421849b4b38350c5e53707ec4a7de52809a809a28a346d3059d636b847552",
+      "bytes": 14482,
+      "lines": 213,
+      "is_text": true,
+      "retained_contributions": [
+        "2026-10-10 mutation testing and contract-repair receipt pattern for provider layer hardening"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Point-in-time October 2026 provider mutation run snapshot and coverage XML; superseded by current Rust provider routes and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/provider_review_repair_20261010/run_mutations.py",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "91143dfbfc72b2d3dec7ae504eff151ae29880bd",
+      "sha256_git_blob": "6d2d7aa500b1484b9713404dd6e8a71889975ca3f34a1afcacd343691bf665fe",
+      "bytes": 3639,
+      "lines": 45,
+      "is_text": true,
+      "retained_contributions": [
+        "2026-10-10 mutation testing and contract-repair receipt pattern for provider layer hardening"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Point-in-time October 2026 provider mutation run snapshot and coverage XML; superseded by current Rust provider routes and preserved in git history.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/providers_repair_notes.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "fa68f96b8a3081648d02846ad7483ebf1fb16323",
+      "sha256_git_blob": "72ec3117e3760c151584af93bdfdf45e0e83a31f08d244b6da5637f5ccf3c2c1",
+      "bytes": 5351,
+      "lines": 90,
+      "is_text": true,
+      "retained_contributions": [
+        "Provider route provenance discipline (explicit primary/alternative routes; actual responding slug logged per turn)"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "src/omega_engine_v0/src/domain/retinue.rs"
+      ],
+      "superseded_material_and_reason": "Operational repair note now implemented in src/omega_engine_v0/src/domain/retinue.rs and roster.rs.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/recursive_digestion_source_notes.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "0f3e330b7d395a2516b9d318bd85d42a3ae0b7e6",
+      "sha256_git_blob": "856a8927ea557ef4546fe03f0098d72382b976397b9aa5dc1a323a9128141428",
+      "bytes": 10326,
+      "lines": 112,
+      "is_text": true,
+      "retained_contributions": [
+        "Recursive digestion principles: mine checked historical receipts and mineable ideas before re-discovering them with fresh LLM passes"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Transition digest note for historical root cleanup; digested lessons preserved in 002_operating_calculus.md.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/resource_observation.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "4db7f9ece2fa0e4e12c86f773024833c21dbb766",
+      "sha256_git_blob": "9c08672c8318fc01c814dba63538a0deed9df581f94a1fcaa9a5b1c85cd187a9",
+      "bytes": 5081,
+      "lines": 98,
+      "is_text": true,
+      "retained_contributions": [
+        "Three-axis pre-call resource accounting (calls, tokens, USD/cost) and fail-closed HOLD on unknown usage"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "src/omega_engine_v0/src/domain/budget.rs"
+      ],
+      "superseded_material_and_reason": "Prose superseded by implemented BudgetAccountant in src/omega_engine_v0/src/domain/budget.rs and 002_operating_calculus.md \u00a74.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/retinue_gate_integration.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "be619e849590e75fbe694de72947c028289fa859",
+      "sha256_git_blob": "1c40bccfc7d566b772205374314cb642c3fab1e43d870a77dc60c606e5cc5616",
+      "bytes": 28616,
+      "lines": 331,
+      "is_text": true,
+      "retained_contributions": [
+        "22 primary + 10 intergate + 3 empirical gate map (EMP001 token amortization, EMP002 SQLite injection containment, EMP003 Egglog 14.0.0 50-case preservation)",
+        "Explicit R2-R4 prompt vs host ablation (-0.001 vs +0.268 LGGR delta) and missing != PASS invariant"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "omega_engine_woland/the_master_and_margarita/gates/gate_register.yaml"
+      ],
+      "superseded_material_and_reason": "Historical CLI integration guide for legacy Python runner; gate manifest lives in gate_register.yaml and Rust predicates in omega_engine/crates_rs/omega_woland.",
+      "unresolved_obligations": [
+        "P1-1 Expose 22+10+3 gate diagnostics cleanly in V0 runtime"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/seat_cover_correspondence.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "3ffd1253401a1930aebe1f2e15ef53aa43aeee44",
+      "sha256_git_blob": "d518ed24a8ed1345c9803c798a2338475f3ce781f66fe34af844400b417fd120",
+      "bytes": 13288,
+      "lines": 127,
+      "is_text": true,
+      "retained_contributions": [
+        "WSC-01..18 seat-cover gluing correspondence (gauge_glues_iff_overlap_coboundary, separator_forbids_seat_glue)",
+        "RN-018 tree vs cyclic cover obstruction and WSC-17 open runtime-to-model correspondence"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "atlas/ANA-003-WOLAND/docs/003_research_and_implementation_backlog.md",
+        "atlas/ANA-003-WOLAND/paper.md"
+      ],
+      "superseded_material_and_reason": "Intellectual content consolidated, but physical file CANNOT be deleted yet because live pytest suites pin its exact repository path and headings.",
+      "unresolved_obligations": [
+        "P1-3 Re-home fixture path and update pytest callers before deleting file",
+        "P3-1 WSC-17 formal runtime-to-model correspondence"
+      ],
+      "deletion_status": "retained_blocker_exception",
+      "deletion_blocker": {
+        "blocker_type": "test_fixture_path",
+        "callers": [
+          "omega_engine_woland/tests/swarm/test_seat_cover_inventory.py:12",
+          "omega_engine_woland/tests/test_seat_cover_correspondence.py:6"
+        ]
+      }
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/shared_teamwork.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "227c7974b1eeb23db525f8e6e4a088653287c8d3",
+      "sha256_git_blob": "5f011a72a02016d32cf90024f22dd3e91377eba7067e0abe9537a9d830b1f22a",
+      "bytes": 61249,
+      "lines": 975,
+      "is_text": true,
+      "retained_contributions": [
+        "Nonlinear shared teamwork workflow, brief-first delegation, blind vs chain reviewer views, and repair_cohort: always_and_finders mechanics"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/001_retinue.md",
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml"
+      ],
+      "superseded_material_and_reason": "Historical Python swarm operator manual; operational runbook replaced by consolidated V0 specs and active YAML schedules (note mirrored skills under omega_engine_operads/skills/woland/ retain repo links until P1 cleanup).",
+      "unresolved_obligations": [
+        "Validate blind vs chain defect-yield yardstick in V0 (P2-1)"
+      ],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/swarm_rc_scope.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "34b5deeda43d4146bddfec8a009952810cae2998",
+      "sha256_git_blob": "7f96676b2b747ca5201992cceb04dd56c7b8d0062e713cd3fd87a59ca4bf7d9e",
+      "bytes": 12268,
+      "lines": 344,
+      "is_text": true,
+      "retained_contributions": [
+        "Closed swarm RC scope manifest defining covered gates and fixtures"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/004_source_consolidation_ledger.json"
+      ],
+      "superseded_material_and_reason": "Pinned directly by live pytest fixtures; retained as deletion blocker until test suite migrates (P1-3).",
+      "unresolved_obligations": [
+        "P1-3 Relocate scope manifest or retire legacy swarm tests"
+      ],
+      "deletion_status": "retained_blocker_exception",
+      "deletion_blocker": {
+        "blocker_type": "test_fixture_path",
+        "callers": [
+          "omega_engine_woland/tests/swarm/conftest.py:28",
+          "omega_engine_woland/tests/swarm/test_seat_cover_inventory.py:13,220"
+        ]
+      }
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/teamwork_upgrade_source_notes.md",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "246d9c72bba4f6c326fecd0a722b62b4239806fb",
+      "sha256_git_blob": "255be9847d2c939dec55022fc253ea2fbd042abee6c251ebf88d5bee03a2491e",
+      "bytes": 7712,
+      "lines": 87,
+      "is_text": true,
+      "retained_contributions": [
+        "Upgrade boundary criteria separating structural schema checks from rhetorical PASS labels and RFC-numbered canonical JSON lessons"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md"
+      ],
+      "superseded_material_and_reason": "Historical upgrade working notes consolidated into 001/002.",
+      "unresolved_obligations": [],
+      "deletion_status": "deleted",
+      "deletion_blocker": null
+    },
+    {
+      "source_tree": "source_b",
+      "path": "omega_engine_woland/documentation/wire_pair_contracts.v1.json",
+      "source_revision": "b25aee13799603923b25694b3aef32afb823c2ed",
+      "verified_unchanged_at_head": "37e439654bdcbc2c61858304ebaa00ebc583a092",
+      "git_blob": "20e8748f29d2297c3daf97e5805d69cbf34a4789",
+      "sha256_git_blob": "161586c569e7ec8d48ccecd7c8c529533bb1c7cc33d6503198bdf215a9490660",
+      "bytes": 7365,
+      "lines": 200,
+      "is_text": true,
+      "retained_contributions": [
+        "Canonical wire-pair schema manifest consumed by wire_contracts.py"
+      ],
+      "destination_refs": [
+        "atlas/ANA-003-WOLAND/docs/002_operating_calculus.md",
+        "omega_engine_woland/infrastructure/wire_contracts.py"
+      ],
+      "superseded_material_and_reason": "Loaded at runtime by MANIFEST_PATH in omega_engine_woland/infrastructure/wire_contracts.py:29; retained as hard runtime blocker (P1-3).",
+      "unresolved_obligations": [
+        "P1-3 Move wire_pair_contracts.v1.json into omega_engine_woland/infrastructure/ or contracts/ before removal"
+      ],
+      "deletion_status": "retained_blocker_exception",
+      "deletion_blocker": {
+        "blocker_type": "runtime_manifest_path",
+        "callers": [
+          "omega_engine_woland/infrastructure/wire_contracts.py:29",
+          "omega_engine_woland/tests/swarm/test_wire_contracts.py"
+        ]
+      }
+    }
+  ]
+}

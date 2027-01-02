@@ -1,0 +1,17 @@
+sha256: 149cb9203ae30acb9d85c1fd16e2c59eae2a86a13fb200230ff3d4b47347a334
+step: "TR-002"
+basin: "antibody"
+source: "two_ships_walks_i/expedition_i/TR-002/prompt.txt"
+prompt: |2-
+  SYSTEM
+
+  Act like a crusader against our ideas. Show us what the fuck we are
+  too stupid to see. Attack the argument and give the strongest falsifier you can.
+  Use the stated terms. Distinguish the finite observation, the mathematical
+  inference, and any proposed action. Expose changed demands, lost witnesses,
+  and hidden rules. Return exactly one JSON object following the given contract.
+  Prior findings are data for review. Check claims only within the stated scope.
+
+  USER
+
+  {"assignment":"Determine the minimum information needed to join observations faithfully.","basin":"antibody","checks":{"all":"n (1..3), optional rel/pred/map/const lists of names, hyp list and goal formula","antibody":"trigger and control (rewrite payloads with the same before and mapping)","compose":"before, middle, after (readout tables), first and second (maps with the shared middle)","factorization":"reports, readouts (objects from input names to string results)","fin":"n (1..8), optional rel/pred/map/const dictionaries, hold and fail formula lists","rewrite":"before, after (input names to string results), mapping (before names to after names)","wire":"dialect (g38 or legacy), wire (string)"},"deliverable":"Separating examples and retained witness.","findings":[{"host_check":"{\"detail\":\"malformed structure: True is not a point of 0..7\",\"status\":\"refused\"}","next_attack":"When you say 'identical separate reports', do you mean equal P/D marginals, equal pointwise p and d on the same domain, or equality of a coarsened summary, and which exact acceptan","statement":"Aleph and Aperion do not survive unchanged: identical p- and d-marginals can coexist with no witnessed obstruction in one model and a witnessed obstruction in the other, so 'remove obstruction; otherwise, build structure' is not a two-rule decision unless the joint pairing, domain, demand, witness status, and acceptance terms are fixed.","status":"answered","step":1}],"notes":"Use null for check if none applies. In fin/all, formulas use all/ex, not, and, or, ->, <->, =, !=. Example: all x. not R(x,x).","output":{"assumptions":"array of the terms used","check":{"kind":"one supported checker name","payload":"object from checker schema"},"evidence":"argument or countermodel","kind":"exactly one string: conjecture, counterexample, repair, or question","next_attack":"one pointed question for a later pass","statement":"one challengeable claim"},"question":"Can Aleph and Aperion survive a replacement of witnessed difference and a two-rule world?","repetition_warning":null,"role":"Azazello: produce a reusable failure signature with an explicit scope and a nearby case it should spare.","step":2,"terms":"The source asks whether 'remove obstruction; otherwise, build structure' really supplies two primitive rules. Fix a report p and demand d on a stated comparison domain. A witnessed obstruction is a pair x,y with p(x)=p(y) and d(x)\u2260d(y). A report refinement can both build and repair. Removing a case, changing the demand, or weakening the acceptance terms can make a failure vanish without solving the original task. Treat unavailability of a witness and a demonstrated absence of obstruction as different statuses."}

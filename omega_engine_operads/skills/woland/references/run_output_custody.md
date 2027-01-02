@@ -108,7 +108,7 @@ arguments. Ordinary host work does not enter this path automatically.
 /woland run-live --template /operator/deployment/live_config.json --objective "Check the supplied finite case" --task-key fresh_task_001 --max-cost-microusd 500000 --max-output-tokens 8192 --native-host-sha256 <reviewed-sha256> --signing-key /operator/existing_key --reviewer operator --scene-plan omega_engine_woland/config/scene_plan_example.json
 ```
 
-The [operator guide](../../../../omega_engine_woland/documentation/live_cli.md) describes
+The [operator guide](../../../../atlas/ANA-003-WOLAND/docs/002_operating_calculus.md) describes
 the configured roles, case, routing, native pin and external signature. `run-live`
 prepares and signs a fresh request; `--prepare-only` signs without dispatch.
 An already prepared request can use `run-bout --live --live-config <path>

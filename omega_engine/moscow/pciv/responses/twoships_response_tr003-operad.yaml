@@ -1,0 +1,11 @@
+sha256: 376bde7986cc2f8fd182f04e745c607933760bea7c306ea6e8e992b7f70be25a
+prompt_sha256: "93114b001918f37cc4cd7ecd69a10c660b5b498aa077a68ca22d321b5e8089f3"
+prompt_file: "twoships_prompt_tr003-operad.yaml"
+step: "TR-003"
+basin: "operad"
+status: "malformed"
+source: "two_ships_walks_i/expedition_i/TR-003/response.md"
+finish: "stop"
+verification: null
+response: |2-
+  {"type":"json_object"}
