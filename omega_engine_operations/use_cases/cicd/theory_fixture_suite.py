@@ -23,7 +23,7 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from omega_engine_operating_system.adapters.rust_host.ffi import (
+from omega_engine.os.adapters.rust_host.ffi import (
     RustSymbolGameHost,
 )
 
@@ -38,7 +38,7 @@ def run_gate11_self() -> tuple[bool, str]:
     cmd = [
         sys.executable,
         "-m",
-        "omega_engine_pfp.entrypoints.cli.symbol_game",
+        "omega_engine.moscow.symbol_game.entrypoints.cli.symbol_game",
         "gate11-self",
     ]
     proc = subprocess.run(

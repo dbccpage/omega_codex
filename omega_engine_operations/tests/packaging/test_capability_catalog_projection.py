@@ -102,7 +102,7 @@ def test_four_host_outputs_are_exact_catalog_projections() -> None:
         assert (REPO_ROOT / ".agents/skill_operads" / filename).read_bytes() == payload
         assert (
             REPO_ROOT
-            / "omega_engine_operads/skill_operad/json"
+            / "omega_engine/moscow/operads/skill_operad/json"
             / filename
         ).read_bytes() == payload
     signature = json.loads(expected["operad_signature.json"])
@@ -128,7 +128,7 @@ def test_four_host_projection_entrypoints_are_byte_identical() -> None:
     for filename, source in sources.items():
         target = (
             REPO_ROOT
-            / "omega_engine_operads/skill_operad/scripts"
+            / "omega_engine/moscow/operads/skill_operad/scripts"
             / filename
         )
         assert target.read_bytes() == source.read_bytes()

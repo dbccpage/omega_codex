@@ -40,7 +40,7 @@ def snapshot(root):
 def seed(root):
     root.mkdir()
     (root / "pyproject.toml").write_text("[project]\nname='fixture'\nversion='0'\n", encoding="utf-8")
-    contracts = root / "omega_engine_governance/contracts"
+    contracts = root / "omega_engine/moscow/govt/contracts"
     contracts.mkdir(parents=True)
     (contracts / "sample.yaml").write_text("contract_id: urn:omega:sample\nkind: math\n", encoding="utf-8")
     regime = root / "omega_engine_governance" / "_law"
@@ -175,7 +175,7 @@ def test_cli_default_uses_script_root_from_sibling_cwd(estates, owner, form):
 @pytest.mark.parametrize("owner", OWNERS)
 def test_reparse_write_area_refused_before_writes(estates, monkeypatch, owner):
     own, sibling, modules = estates
-    target = own / "omega_engine_governance/_law"
+    target = own / "omega_engine/moscow/govt/_law"
     original = Path.lstat
 
     def flagged(path, *args, **kwargs):
@@ -202,14 +202,14 @@ def test_rust_binding_parent_escape_refused(estates):
 def test_existing_classification_and_slug_routes(estates):
     own, _sibling, modules = estates
     module = modules[0]
-    source = own / "omega_engine_governance/contracts/sample.yaml"
+    source = own / "omega_engine/moscow/govt/contracts/sample.yaml"
     assert module.normalize_slug("urn:omega:Some contract") == "urn_omega_some_contract"
-    assert module.classify_asi_destination(source, {"kind": "math", "contract_id": "quantum"}) == own / "omega_engine_governance/_law/10_math/quantum"
+    assert module.classify_asi_destination(source, {"kind": "math", "contract_id": "quantum"}) == own / "omega_engine/moscow/govt/_law/10_math/quantum"
 
 
 def test_inheritance_preserves_existing_parent_order_and_base_skip(estates):
     own, sibling, modules = estates
-    regime = own / "omega_engine_governance/_law"
+    regime = own / "omega_engine/moscow/govt/_law"
     source = regime / "one.contract.yaml"
     source.write_text("contract_id: urn:omega:one\nrelationships:\n  extends: urn:omega:parent\n", encoding="utf-8")
     base = regime / "base.contract.yaml"
@@ -224,7 +224,7 @@ def test_inheritance_preserves_existing_parent_order_and_base_skip(estates):
 
 def test_invalid_yaml_archives_only_local_source(estates):
     own, sibling, modules = estates
-    source = own / "omega_engine_governance/contracts/broken.yaml"
+    source = own / "omega_engine/moscow/govt/contracts/broken.yaml"
     source.write_text("[", encoding="utf-8")
     before_sibling = snapshot(sibling)
     result = invoke(modules, OWNERS[0], apply=True)
@@ -236,7 +236,7 @@ def test_invalid_yaml_archives_only_local_source(estates):
 
 def test_twin_is_not_written_for_a_contract_that_needs_no_change(estates):
     own, _sibling, modules = estates
-    regime = own / "omega_engine_governance/_law"
+    regime = own / "omega_engine/moscow/govt/_law"
     second = regime / "two.contract.yaml"
     second.write_text("contract_id: urn:omega:two\nrelationships:\n  extends: [urn:omega:governance:base_contract:v1.0.0]\n", encoding="utf-8")
     result = invoke(modules, OWNERS[1], apply=True)
@@ -260,7 +260,7 @@ def test_concrete_plan_destinations_match_application(estates, owner):
 
 def test_plan_exposes_existing_destination_conflicts_without_writes(estates):
     own, sibling, modules = estates
-    destination = own / "omega_engine_governance/_law/10_math/general/sample.contract.yaml"
+    destination = own / "omega_engine/moscow/govt/_law/10_math/general/sample.contract.yaml"
     destination.parent.mkdir(parents=True)
     destination.write_text("prior bytes", encoding="utf-8")
     before = snapshot(own), snapshot(sibling)
@@ -273,7 +273,7 @@ def test_plan_exposes_existing_destination_conflicts_without_writes(estates):
 @pytest.mark.parametrize("apply", (False, True))
 def test_directory_at_file_move_destination_refused(estates, apply):
     own, sibling, modules = estates
-    source = own / "omega_engine_governance/contracts/000_broken.yaml"
+    source = own / "omega_engine/moscow/govt/contracts/000_broken.yaml"
     source.write_text(
         "contract_id: urn:omega:broken\nkind: rust_file_contract\n", encoding="utf-8"
     )

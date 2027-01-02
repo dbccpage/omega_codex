@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_woland.use_cases.intelligence_digestion.corpora_scraper import (
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.corpora_scraper import (
     ANTI_PATTERNS_REGISTRY_SCHEMA,
     CORPORA_MANIFEST_SCHEMA,
     TEAMWORK_INDEX_SCHEMA,

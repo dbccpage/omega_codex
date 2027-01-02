@@ -320,7 +320,7 @@ def attack_findings(attacks: dict[str, Any], node: dict[str, Any]) -> list[dict[
             "RT-WOLAND-001",
             "high",
             "Woland Act V selects the first survivor even when a blocking countermodel exists.",
-            "omega_engine_woland/use_cases/act_helpers.py:323; omega_engine_woland/use_cases/act_helpers.py:426; omega_engine_woland/use_cases/act_helpers.py:446",
+            "omega_engine/moscow/woland/use_cases/act_helpers.py:323; omega_engine/moscow/woland/use_cases/act_helpers.py:426; omega_engine/moscow/woland/use_cases/act_helpers.py:446",
             "truthful selection",
             "Route Act V through the declared selection policy and refuse blocking countermodels.",
             "Bad-first/good-second candidates selected the bad first candidate despite a blocking critique.",
@@ -330,7 +330,7 @@ def attack_findings(attacks: dict[str, Any], node: dict[str, Any]) -> list[dict[
             "RT-INTEGRATION-001",
             "high",
             "Woland/OEWAS/Symbol Game native vertical slice is not wired in operational code.",
-            "omega_engine_woland/**; omega_engine_operads/**; omega_engine_operating_system/adapters/rust_host/ffi.py; omega_engine_pfp/ffi.py",
+            "omega_engine/moscow/woland/**; omega_engine/moscow/operads/**; omega_engine/os/adapters/rust_host/ffi.py; omega_engine/moscow/symbol_game/ffi.py",
             "missing integration",
             "Implement the narrow Bulgakov adapter and route fixture provider output through Woland, native Symbol Game/OEOS, OEWAS measurement, persistence, and replay.",
             "The operational-path scan found no omega_engine_bulgakov package, no native-host operational imports in Woland/OEWAS paths, and no reverse-list or period(c6) operational path outside tests/verification helpers.",
@@ -370,7 +370,7 @@ def owner_for_case(case_id: str) -> str:
     if case_id.startswith("RT-NET"):
         return "omega_engine_operations/internal-api"
     if case_id.startswith("RT-OEWAS"):
-        return "omega_engine_operads/OEWAS"
+        return "omega_engine/moscow/operads/OEWAS"
     if case_id.startswith("RT-WOLAND"):
         return "omega_engine_woland"
     if case_id.startswith("RT-INTEGRATION"):
@@ -390,7 +390,7 @@ def source_binding_findings(receipt: dict[str, Any]) -> list[dict[str, Any]]:
             "category": "missing enforcement",
             "severity": "high",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine/crates_rs/**; omega_engine_governance/contracts/**; all tracked external .rs files",
+            "affected_source_anchors": "omega_engine/crates_rs/**; omega_engine/moscow/govt/contracts/**; all tracked external .rs files",
             "attack_prerequisites": "Static Git-object census plus native binding audit command against pinned Windows main.",
             "violated_obligation": "Every governed Rust source must bind to an applicable operational contract with enforceable source and document identities.",
             "expected_behavior": "No unbound Rust source, unbound operational document, unsupported operational schema, duplicate identity, or invalid owner/path finding remains.",
@@ -410,7 +410,7 @@ def source_binding_findings(receipt: dict[str, Any]) -> list[dict[str, Any]]:
                 "input_sha256": receipt.get("input_sha256"),
             },
             "proposed_repair": "Complete the source-binding inventory, reconcile unsupported schemas, and enforce both source-to-contract and binding-to-existing-source coverage.",
-            "owning_component": "omega_engine_governance/omega_engine.crates_rs",
+            "owning_component": "omega_engine/moscow/govt/omega_engine.crates_rs",
             "regression_acceptance": "The same audit command exits zero with no binding, schema, identity, owner, path, or document findings.",
             "authority_effect": AUTHORITY_EFFECT,
         }

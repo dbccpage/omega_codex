@@ -14,7 +14,7 @@ from omega_engine_operations.use_cases.verification.system_red_team.publish impo
 
 
 def _contract_packet_surface(path: str) -> str:
-    if path.startswith("omega_engine_governance/"):
+    if path.startswith("omega_engine/moscow/govt/"):
         return "governance"
     if path.startswith(".agents/"):
         return ".agents"
@@ -85,7 +85,7 @@ def contract_packet_findings(summary: dict[str, Any]) -> list[dict[str, Any]]:
             "category": "contract and packet enforcement",
             "severity": "high",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_governance/**; omega_engine/crates_rs/**; .agents/.codex/.claude contract and workflow packets",
+            "affected_source_anchors": "omega_engine/moscow/govt/**; omega_engine/crates_rs/**; .agents/.codex/.claude contract and workflow packets",
             "attack_prerequisites": "Pinned Git-object contract/packet census; no live provider or external service.",
             "violated_obligation": "Every operational contract or packet needs producer, consumer, enforcement point, positive fixture, decisive negative fixture, and execution evidence.",
             "expected_behavior": "Each contract/packet row is either fully enforced or explicitly classified as reference/historical/non-operational with parse diagnostics.",
@@ -99,7 +99,7 @@ def contract_packet_findings(summary: dict[str, Any]) -> list[dict[str, Any]]:
             "recovery_outcome": "UNVERIFIED",
             "evidence": summary,
             "proposed_repair": "Classify every parse-refused document and wire every operational contract/packet to concrete producer/consumer/enforcement/fixture/test evidence.",
-            "owning_component": "omega_engine_governance/contracts-and-packets",
+            "owning_component": "omega_engine/moscow/govt/contracts-and-packets",
             "regression_acceptance": "The summary has zero unexplained parse refusals and every operational row has complete enforcement evidence or an explicit accepted non-operational disposition.",
             "authority_effect": AUTHORITY_EFFECT,
         }
@@ -138,10 +138,10 @@ def _external_woland_reference_hits(
     token: str,
 ) -> list[dict[str, Any]]:
     excluded = {
-        "omega_engine_woland/__init__.py",
-        "omega_engine_woland/facade.py",
-        "omega_engine_woland/profile/__init__.py",
-        "omega_engine_woland/profile/topology.py",
+        "omega_engine/moscow/woland/__init__.py",
+        "omega_engine/moscow/woland/facade.py",
+        "omega_engine/moscow/woland/profile/__init__.py",
+        "omega_engine/moscow/woland/profile/topology.py",
     }
     hits: list[dict[str, Any]] = []
     for row in rows:
@@ -163,13 +163,13 @@ def _external_woland_reference_hits(
 def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, Any]:
     rows = inventory_file_rows(report_root)
     paths = [str(row.get("path") or "") for row in rows]
-    topology = _read_tracked_text(source_root, "omega_engine_woland/profile/topology.py")
+    topology = _read_tracked_text(source_root, "omega_engine/moscow/woland/profile/topology.py")
     profile_loader = _read_tracked_text(
-        source_root, "omega_engine_woland/profile/profile_loader.py"
+        source_root, "omega_engine/moscow/woland/profile/profile_loader.py"
     )
-    runtime = _read_tracked_text(source_root, "omega_engine_woland/runtime.py")
+    runtime = _read_tracked_text(source_root, "omega_engine/moscow/woland/runtime.py")
     bout_service = _read_tracked_text(
-        source_root, "omega_engine_woland/use_cases/bout_service.py"
+        source_root, "omega_engine/moscow/woland/use_cases/bout_service.py"
     )
     facade_hits = _external_woland_reference_hits(
         source_root, rows, "validate_woland_facade_request"
@@ -184,7 +184,7 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
         "schema": "omega.system-red-team.woland-topology-summary.v1",
         "authority_effect": AUTHORITY_EFFECT,
         "tracked_canonical_woland_files": sum(
-            1 for path in paths if path.startswith("omega_engine_woland/")
+            1 for path in paths if path.startswith("omega_engine/moscow/woland/")
         ),
         "tracked_legacy_agentic_woland_files": sum(
             1 for path in paths if path.startswith("omega_engine_agentic_woland_swarm/")
@@ -195,8 +195,8 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
             "bout_service_declares_seven_scene_steps": "scene_steps=7" in bout_service
             or "scene_steps = 7" in bout_service,
             "source_paths": [
-                "omega_engine_woland/runtime.py",
-                "omega_engine_woland/use_cases/bout_service.py",
+                "omega_engine/moscow/woland/runtime.py",
+                "omega_engine/moscow/woland/use_cases/bout_service.py",
             ],
         },
         "council_profile_loader": {
@@ -207,7 +207,7 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
             if 'entry_scene_id="act1_perception"' in profile_loader
             or 'entry_scene_id = "act1_perception"' in profile_loader
             else "UNVERIFIED",
-            "source_path": "omega_engine_woland/profile/profile_loader.py",
+            "source_path": "omega_engine/moscow/woland/profile/profile_loader.py",
         },
         "engineering_scene_graph": {
             "scene_spec_occurrences": topology.count("SceneSpecV1("),
@@ -216,7 +216,7 @@ def woland_topology_summary(source_root: Path, report_root: Path) -> dict[str, A
             if 'entry_scene_id="patriarchs-ponds"' in topology
             or 'entry_scene_id = "patriarchs-ponds"' in topology
             else "UNVERIFIED",
-            "source_path": "omega_engine_woland/profile/topology.py",
+            "source_path": "omega_engine/moscow/woland/profile/topology.py",
         },
         "external_production_callers": {
             "validate_woland_facade_request": facade_hits,
@@ -247,7 +247,7 @@ def woland_topology_findings(summary: dict[str, Any]) -> list[dict[str, Any]]:
             "category": "integration topology",
             "severity": "medium",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_woland/runtime.py; omega_engine_woland/use_cases/bout_service.py; omega_engine_woland/facade.py; omega_engine_woland/profile/topology.py",
+            "affected_source_anchors": "omega_engine/moscow/woland/runtime.py; omega_engine/moscow/woland/use_cases/bout_service.py; omega_engine/moscow/woland/facade.py; omega_engine/moscow/woland/profile/topology.py",
             "attack_prerequisites": "Pinned tracked-file topology scan; no live provider or external service.",
             "violated_obligation": "Woland topology claims must distinguish default execution from disconnected validation/facade surfaces before integration or internet exposure.",
             "expected_behavior": "The default runtime/API path either uses the governed engineering scene graph or explicitly routes it as non-default diagnostic-only behavior with acceptance evidence.",
@@ -336,7 +336,7 @@ def python_baseline_findings(python_summary: dict[str, Any]) -> list[dict[str, A
             "category": "contract corpus integrity",
             "severity": "high",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_governance/tests/test_contract_corpus_divergence.py:69; omega_engine_governance/tests/unit/test_contract_estate_conformance.py:419",
+            "affected_source_anchors": "omega_engine/moscow/govt/tests/test_contract_corpus_divergence.py:69; omega_engine/moscow/govt/tests/unit/test_contract_estate_conformance.py:419",
             "actual_behavior": "The Python baseline reported 733 canonical files where the gate expected 728, and 767 eight-vault YAML files where the Act I census expected 762.",
             "proposed_repair": "Regenerate or reconcile the contract corpus counts from Git-object inventory and require denominator changes to carry explicit migration receipts.",
         },
@@ -347,8 +347,8 @@ def python_baseline_findings(python_summary: dict[str, Any]) -> list[dict[str, A
             "category": "missing test injection",
             "severity": "high",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_pfp/tests/test_mutation_catalogue.py:92",
-            "actual_behavior": "The default mutation selection omits omega_engine_pfp/tests/test_research_replay_authority.py, so a mutant can escape that test file.",
+            "affected_source_anchors": "omega_engine/moscow/symbol_game/tests/test_mutation_catalogue.py:92",
+            "actual_behavior": "The default mutation selection omits omega_engine/moscow/symbol_game/tests/test_research_replay_authority.py, so a mutant can escape that test file.",
             "proposed_repair": "Add the missing test to the default mutation selection or document an explicit non-behavioral exemption.",
         },
         {
@@ -358,7 +358,7 @@ def python_baseline_findings(python_summary: dict[str, Any]) -> list[dict[str, A
             "category": "workflow evidence integrity",
             "severity": "high",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_pfp/tests/test_symbol_game_pr_workflow.py:33",
+            "affected_source_anchors": "omega_engine/moscow/symbol_game/tests/test_symbol_game_pr_workflow.py:33",
             "actual_behavior": "test_symbol_game_pr_builds_native_host_before_full_python_suite raised ValueError: list.index(x): x not in list.",
             "proposed_repair": "Repair the workflow-order oracle so it fails closed with a named missing step instead of a setup-style exception.",
         },
@@ -391,7 +391,7 @@ def python_baseline_findings(python_summary: dict[str, Any]) -> list[dict[str, A
             "category": "evidence integrity",
             "severity": "high",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_governance/tests/test_receipt_ledger.py",
+            "affected_source_anchors": "omega_engine/moscow/govt/tests/test_receipt_ledger.py",
             "actual_behavior": "The pytest batch reported an import-time collection error and a JUnit session count mismatch for the receipt-ledger suite.",
             "proposed_repair": "Repair the receipt-ledger import path or dependency setup so receipt custody is executable evidence, not an unavailable gate.",
         },
@@ -467,13 +467,13 @@ def test_failure_rows(python_summary: dict[str, Any], cargo_summaries: list[dict
 
 def _python_failure_component(selection: list[str]) -> str:
     joined = "\n".join(selection)
-    if "omega_engine_governance/" in joined:
+    if "omega_engine/moscow/govt/" in joined:
         return "governance"
-    if "omega_engine_pfp/" in joined:
+    if "omega_engine/moscow/symbol_game/" in joined:
         return "symbol-game"
-    if "omega_engine_operads/" in joined:
+    if "omega_engine/moscow/operads/" in joined:
         return "oewas-workflows-skills"
-    if "omega_engine_woland/" in joined:
+    if "omega_engine/moscow/woland/" in joined:
         return "woland"
     if "omega_engine_operations/" in joined:
         return "operations"

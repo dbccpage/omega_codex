@@ -55,8 +55,8 @@ from omega_engine_operations.tests.e2e.e2e_contracts import (
 from omega_engine_operations.use_cases.benchmarks.woland_adapter import (
     WolandBenchmarkAdapter,
 )
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
-from omega_engine_woland.use_cases.persistence import persist_bout_run_folder
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.use_cases.persistence import persist_bout_run_folder
 
 
 def _make_outcome(axis: Optional[AblationAxis] = None, status: str = "REFUSED") -> AblationAxisOutcome:

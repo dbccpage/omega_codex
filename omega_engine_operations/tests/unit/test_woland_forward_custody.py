@@ -29,7 +29,7 @@ from omega_engine_operations.use_cases.verification import (
 )
 
 BEFORE = (
-    b'"""\r\nfile_location: omega_engine_woland/domain/research\r\n"""\r\nVALUE = 1\r\n'
+    b'"""\r\nfile_location: omega_engine/moscow/woland/domain/research\r\n"""\r\nVALUE = 1\r\n'
 )
 AFTER = BEFORE.replace(b"/domain/research", b"/use_cases/research", 1)
 

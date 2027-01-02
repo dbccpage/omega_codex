@@ -25,7 +25,7 @@ def test_documented_cli_boots_without_an_alias_bootstrap():
             sys.executable,
             "-B",
             "-m",
-            "omega_engine_woland.entrypoints.research.plan_cli",
+            "omega_engine.moscow.woland.entrypoints.research.plan_cli",
             "programs",
         ],
         cwd=gate.REPO_ROOT,
@@ -53,9 +53,9 @@ def test_documented_cli_boots_without_an_alias_bootstrap():
         "from omega_engine import omega_engine_agentic_research_swarm",
         "from omega_engine import omega_engine_agentic_woland_swarm",
         "import omega_engine.omega_engine_agentic_woland_swarm",
-        "from omega_engine_woland.domain.research import live_residual",
-        "from omega_engine_woland.domain.research.live_residual import LiveResidualDriver",
-        "importlib.import_module('omega_engine_woland.domain.research.live_residual')",
+        "from omega_engine.moscow.woland.domain.research import live_residual",
+        "from omega_engine.moscow.woland.domain.research.live_residual import LiveResidualDriver",
+        "importlib.import_module('omega_engine.moscow.woland.domain.research.live_residual')",
     ],
 )
 def test_actual_legacy_import_syntax_is_rejected(statement):
@@ -66,8 +66,8 @@ def test_actual_legacy_import_syntax_is_rejected(statement):
 
 def test_historical_names_are_not_blanket_banned():
     source = """
-from omega_engine_woland.domain.research.job import JobState
-from omega_engine_woland.domain.providers.types import Provider
+from omega_engine.moscow.woland.domain.research.job import JobState
+from omega_engine.moscow.woland.domain.providers.types import Provider
 historical_scope = "omega_engine_agentic_research_swarm"
 """
     assert gate.legacy_imports(source, "consumer.py") == []

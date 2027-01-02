@@ -52,7 +52,7 @@ def test_native_lp_values_match_independent_high_precision_decimal_oracles():
 
 def test_norm_file_binding_does_not_promote_approximation_to_exact_evidence():
     migration = read()
-    bindings = json.loads((ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
+    bindings = json.loads((ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
     rows = [row for row in bindings if row["source"] == migration["source"]]
     assert len(rows) == 1
     row = rows[0]

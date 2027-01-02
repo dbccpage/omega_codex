@@ -43,7 +43,7 @@ def snapshot(root):
 def seed(root):
     root.mkdir()
     (root / "pyproject.toml").write_text("[project]\nname='fixture'\nversion='0'\n", encoding="utf-8")
-    contracts = root / "omega_engine_governance/contracts"
+    contracts = root / "omega_engine/moscow/govt/contracts"
     archive = contracts / "_archive/nested"
     archive.mkdir(parents=True)
     (archive / "history.txt").write_text("retained fixture", encoding="utf-8")
@@ -136,7 +136,7 @@ def committed_estate(tmp_path):
     template = tmp_path / "empty-git-template"
     template.mkdir()
     fixture_git(root, ["init", "--quiet", "--template=" + str(template)])
-    relative = "omega_engine_governance/contracts/_archive/nested/history.txt"
+    relative = "omega_engine/moscow/govt/contracts/_archive/nested/history.txt"
     fixture_git(root, ["add", "--", relative])
     fixture_git(root, ["-c", "user.name=Migration fixture", "-c", "user.email=fixture@example.invalid",
                        "-c", "commit.gpgsign=false", "commit", "--quiet", "-m", "Fixture custody"])
@@ -146,7 +146,7 @@ def committed_estate(tmp_path):
     sys.modules[name] = module
     spec.loader.exec_module(module)
     try:
-        yield SimpleNamespace(root=root, archive=root / "omega_engine_governance/contracts/_archive",
+        yield SimpleNamespace(root=root, archive=root / "omega_engine/moscow/govt/contracts/_archive",
                               relative=relative, module=module, template=template)
     finally:
         del sys.modules[name]
@@ -187,7 +187,7 @@ def test_git_directory_override_cannot_hide_tracked_deletion(committed_estate, t
 
 def test_untracked_tree_is_admitted_by_real_head_and_index(committed_estate):
     estate = committed_estate
-    untracked = estate.root / "omega_engine_governance/contracts/untracked"
+    untracked = estate.root / "omega_engine/moscow/govt/contracts/untracked"
     untracked.mkdir()
     payload = untracked / "retained.txt"
     payload.write_text("untracked fixture bytes", encoding="utf-8")
@@ -211,7 +211,7 @@ def test_git_repo_index_and_config_overrides_are_filtered(estates, monkeypatch):
         return original(*args, **kwargs)
 
     monkeypatch.setattr(subprocess, "run", capture)
-    archive = estates.own / "omega_engine_governance/contracts/_archive"
+    archive = estates.own / "omega_engine/moscow/govt/contracts/_archive"
     estates.modules[OWNERS[0]].validate_deletions(estates.own, [archive])
     assert environments
     for environment in environments:
@@ -247,7 +247,7 @@ def test_apply_only_selected_checkout(estates, owner):
 @pytest.mark.parametrize("owner", OWNERS, ids=OWNER_IDS)
 def test_tracked_deletion_refuses_before_any_write(estates, owner):
     tracked = "contracts_prompts/message.contract.yaml" if owner == OWNERS[2] else "_archive/nested/history.txt"
-    estates.tracked.append("omega_engine_governance/contracts/" + tracked)
+    estates.tracked.append("omega_engine/moscow/govt/contracts/" + tracked)
     before = snapshot(estates.own), snapshot(estates.sibling)
     with pytest.raises(ValueError, match="TRACKED_DELETE_REFUSED"):
         invoke(estates, owner, apply=True)
@@ -289,7 +289,7 @@ def test_unknown_git_inventory_refuses_before_writes(estates, owner, monkeypatch
 
 @pytest.mark.parametrize("owner", OWNERS, ids=OWNER_IDS)
 def test_nested_reparse_refuses_before_writes(estates, owner, monkeypatch):
-    target = estates.own / "omega_engine_governance/contracts/_archive/nested"
+    target = estates.own / "omega_engine/moscow/govt/contracts/_archive/nested"
     original = Path.lstat
 
     def flagged(path, *args, **kwargs):

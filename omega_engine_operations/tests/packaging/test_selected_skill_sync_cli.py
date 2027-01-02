@@ -19,7 +19,7 @@ PACKAGE = {
 
 @pytest.fixture
 def estate(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
-    assert sync.CANONICAL_SKILL_ROOT == "omega_engine_operads/skills"
+    assert sync.CANONICAL_SKILL_ROOT == "omega_engine/moscow/operads/skills"
     assert sync.CANONICAL_SKILL_ROOT not in sync.HOST_SKILL_ROOTS
     for host in (sync.CANONICAL_SKILL_ROOT, *sync.HOST_SKILL_ROOTS):
         for name, raw in PACKAGE.items():

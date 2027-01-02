@@ -5,12 +5,12 @@ import shutil
 
 import pytest
 
-from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+from omega_engine.os.adapters.intelligence_custody.ic_migration import (
     IcMigration,
     InventoryFile,
     MigrationInventory,
 )
-from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+from omega_engine.os.adapters.intelligence_custody.ic_routing import (
     HISTORY,
     IcMigrationRefusal,
     _bound_inventory,
@@ -39,7 +39,7 @@ def test_pinned_unicode_fold_and_scalar_paths():
 
 
 def test_missing_or_corrupt_casefold_resource_refuses(monkeypatch):
-    import omega_engine_operating_system.adapters.intelligence_custody.ic_routing as routing
+    import omega_engine.os.adapters.intelligence_custody.ic_routing as routing
 
     class Resource:
         def joinpath(self, _):

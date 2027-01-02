@@ -10,11 +10,11 @@ from omega_engine_operations.use_cases.benchmarks.woland_adapter import WolandBe
 from omega_engine_operations.use_cases.symbol_game_runner.symbol_game_runner_use_case import (
     SymbolGameRunnerUseCase,
 )
-from omega_engine_pfp.domain.ast_cochain.ast_cochain_extractor import ASTCochainExtractor
-from omega_engine_pfp.domain.ast_cochain.ast_metrics_evaluator import gamma2, solve_phi
-from omega_engine_pfp.functional_boundary import RustFunctionalRequired
-from omega_engine_woland.domain.residual_algebra.licensing_boundary import ObstructionValuator
-from omega_engine_woland.domain.residual_algebra.residual_sorts import Residual1Cochain
+from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_cochain_extractor import ASTCochainExtractor
+from omega_engine.moscow.symbol_game.domain.ast_cochain.ast_metrics_evaluator import gamma2, solve_phi
+from omega_engine.moscow.symbol_game.functional_boundary import RustFunctionalRequired
+from omega_engine.moscow.woland.domain.residual_algebra.licensing_boundary import ObstructionValuator
+from omega_engine.moscow.woland.domain.residual_algebra.residual_sorts import Residual1Cochain
 
 
 @pytest.mark.parametrize("cochains", [(), (Residual1Cochain("test", 2.0),)])

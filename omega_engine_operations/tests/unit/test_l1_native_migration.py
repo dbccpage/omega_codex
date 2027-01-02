@@ -58,7 +58,7 @@ def test_axis_quotient_values_have_independent_exact_primal_and_dual_bounds():
 
 def test_l1_source_binding_requires_real_tests_and_does_not_own_authority():
     migration = read()
-    bindings = json.loads((ROOT / "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
+    bindings = json.loads((ROOT / "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json").read_bytes())
     rows = [r for r in bindings if r["source"] == migration["source"]]
     assert len(rows) == 1 and rows[0]["document"] == migration["file_contract"]
     row = rows[0]

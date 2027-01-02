@@ -15,7 +15,7 @@ Supported (found and followed):
 - static ``import``/``export ... from``/``import("lit")``/``require("lit")``
   with a relative or ``@/`` specifier, followed transitively through external
   files (``lib/local-runner.ts`` reaching
-  ``omega_engine_woland/infrastructure/providers/`` is the case in point);
+  ``omega_engine/moscow/woland/infrastructure/providers/`` is the case in point);
 - CSS ``@import`` and ``url()`` with a relative path;
 - a filesystem read (``readFileSync``, ``readdirSync``, ``existsSync`` and
   the like) whose arguments contain a string literal starting ``../``;

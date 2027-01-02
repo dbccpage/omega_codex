@@ -16,7 +16,7 @@ from omega_engine_operations.tests.e2e.e2e_contracts import (
     WolandDialecticReasoner,
     verify_exact_rational_witness,
 )
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
 
 
 # ==============================================================================
@@ -220,12 +220,12 @@ class TestStructureBenchPersistenceCrossEstateIsolation:
 
     def test_quad_persistence_in_isolated_run_folders(self, tmp_path: Path) -> None:
         """Two concurrent runs with distinct task keys generate non-interfering run directories."""
-        from omega_engine_woland.domain.stage_contracts import (
+        from omega_engine.moscow.woland.domain.stage_contracts import (
             SceneVisitV1,
             SwarmRunReceiptV1,
             SwarmRunStateV1,
         )
-        from omega_engine_woland.use_cases.persistence import persist_bout_run_folder
+        from omega_engine.moscow.woland.use_cases.persistence import persist_bout_run_folder
 
         for run_idx in [1, 2]:
             task_key = f"task_isolated_{run_idx}"

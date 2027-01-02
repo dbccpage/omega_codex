@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_woland.domain.intelligence_digestion.omc_dag_models import (
+from omega_engine.moscow.woland.domain.intelligence_digestion.omc_dag_models import (
     CodeCompliance,
     NaturalScienceGates,
     OMCMonographAuditRecord,
@@ -22,7 +22,7 @@ from omega_engine_woland.domain.intelligence_digestion.omc_dag_models import (
     parse_omc_line,
     parse_omc_markdown,
 )
-from omega_engine_woland.use_cases.intelligence_digestion.omc_dag_miner import (
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.omc_dag_miner import (
     CORPORA_MANIFEST_SCHEMA,
     OMC_ARCHIVE_RECEIPT_SCHEMA,
     OMCDagMiner,

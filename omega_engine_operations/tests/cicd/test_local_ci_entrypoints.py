@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_governance.infrastructure.cicd_process_flow import review_pr as reviewer
+from omega_engine.moscow.govt.infrastructure.cicd_process_flow import review_pr as reviewer
 from omega_engine_operations.domain import cicd as protocol
 from omega_engine_operations.infrastructure.cicd import local_ci_host as host
 from omega_engine_operations.use_cases.cicd.gate_resolution import (
@@ -172,7 +172,7 @@ def test_contract_import_boundary_gate_is_present_and_required() -> None:
     assert gate.disposition is protocol.GateDisposition.REQUIRED
     assert gate.route.runner_kind == "PYTHON"
     assert (ROOT / gate.route.entrypoint).is_file()
-    assert gate.route.argv[1] == "omega_engine_governance.frontend.cli.import_boundary_cli"
+    assert gate.route.argv[1] == "omega_engine.moscow.govt.frontend.cli.import_boundary_cli"
 
 
 def test_catalog_has_exactly_fifteen_required_four_advisory_and_eighteen_quarantined() -> (

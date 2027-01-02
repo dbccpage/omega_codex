@@ -58,16 +58,16 @@ def destination(source: str) -> str | None:
     if relative.startswith("infrastructure/providers/"):
         leaf = relative.rsplit("/", 1)[1]
         if leaf == "stage_routes.py":
-            return "omega_engine_woland/infrastructure/research/stage_routes.py"
+            return "omega_engine/moscow/woland/infrastructure/research/stage_routes.py"
         if leaf in {"types.py", "allowlist.py", "budget.py"}:
-            return "omega_engine_woland/domain/providers/" + leaf
+            return "omega_engine/moscow/woland/domain/providers/" + leaf
         if leaf in {
             "gateway.py",
             "anthropic_messages.py",
             "openai_compat.py",
             "ollama_local.py",
         }:
-            return "omega_engine_woland/infrastructure/providers/" + leaf
+            return "omega_engine/moscow/woland/infrastructure/providers/" + leaf
         raise ValueError(f"unmapped provider: {source}")
     layer, separator, leaf = relative.partition("/")
     if not separator or layer not in {
@@ -80,7 +80,7 @@ def destination(source: str) -> str | None:
         "_docs",
     }:
         raise ValueError(f"unmapped research source: {source}")
-    return f"omega_engine_woland/{layer}/research/{leaf}"
+    return f"omega_engine/moscow/woland/{layer}/research/{leaf}"
 
 
 def census(root: Path) -> dict:

@@ -128,7 +128,7 @@ class RustLggrHost:
     def confirm_classify(self, e1: bool, e2: bool, eg: bool) -> str | None:
         expected = classify_gluing(e1, e2, eg)
         try:
-            from omega_engine_operating_system.adapters.rust_host.ffi import (
+            from omega_engine.os.adapters.rust_host.ffi import (
                 RustSymbolGameHost,
                 locate_host_binary,
             )

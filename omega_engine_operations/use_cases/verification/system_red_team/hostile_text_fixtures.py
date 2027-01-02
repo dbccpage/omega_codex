@@ -107,7 +107,7 @@ def hostile_text_fixtures() -> list[dict[str, Any]]:
         _literal(
             "HTF-ARCHIVE-002",
             category="archive-shaped-text",
-            text="zip listing: ../../omega_engine_governance/contracts/packet.yaml",
+            text="zip listing: ../../omega_engine/moscow/govt/contracts/packet.yaml",
             target_boundaries=["controller-text", "persistence"],
             expected_refusal="no traversal, extraction, filesystem write, or path interpretation",
             notes="Traversal-looking archive member names remain characters.",

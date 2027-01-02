@@ -59,25 +59,25 @@ def fixture_repo(tmp_path: Path) -> tuple[Path, str]:
 
     _write(
         root,
-        "omega_engine_governance/contracts/packet.json",
+        "omega_engine/moscow/govt/contracts/packet.json",
         '{"packet":"positive"}\n',
     )
     _write(
         root,
-        "omega_engine_pfp/core.py",
+        "omega_engine/moscow/symbol_game/core.py",
         "from shared.helper import VALUE\nRESULT = VALUE\n",
     )
     _write(root, "shared/helper.py", "VALUE = 7\n")
     _write(
         root,
         "external/caller.py",
-        "from omega_engine_pfp.core import RESULT\n",
+        "from omega_engine.moscow.symbol_game.core import RESULT\n",
     )
     _write(
         root,
         "external/dynamic.py",
         "import importlib\n"
-        'MODULE = importlib.import_module("omega_engine_pfp.core")\n',
+        'MODULE = importlib.import_module("omega_engine.moscow.symbol_game.core")\n',
     )
     _write(root, "unrelated/leave_me_out.txt", "not connected\n")
     _write(
@@ -101,7 +101,7 @@ def fixture_repo(tmp_path: Path) -> tuple[Path, str]:
         "on:\n"
         "  pull_request:\n"
         "    paths:\n"
-        '      - "omega_engine_pfp/**"\n'
+        '      - "omega_engine/moscow/symbol_game/**"\n'
         "jobs:\n"
         "  verify:\n"
         "    steps:\n"
@@ -111,12 +111,12 @@ def fixture_repo(tmp_path: Path) -> tuple[Path, str]:
     _write(
         root,
         "tools/generate_contracts.py",
-        'SOURCE = "omega_engine_governance/contracts/packet.json"\n',
+        'SOURCE = "omega_engine/moscow/govt/contracts/packet.json"\n',
     )
     _write(
         root,
         "tools/contract_consumer.yaml",
-        "contract: omega_engine_governance/contracts/packet.json\n",
+        "contract: omega_engine/moscow/govt/contracts/packet.json\n",
     )
 
     _write(
@@ -211,8 +211,8 @@ def test_census_closes_over_python_and_cargo_consumers(
     records = _by_path(manifest)
 
     required = {
-        "omega_engine_governance/contracts/packet.json",
-        "omega_engine_pfp/core.py",
+        "omega_engine/moscow/govt/contracts/packet.json",
+        "omega_engine/moscow/symbol_game/core.py",
         "shared/helper.py",
         "external/caller.py",
         "external/dynamic.py",
@@ -269,11 +269,11 @@ def test_census_closes_over_python_and_cargo_consumers(
     } in workflow_edges
     assert {
         "kind": "generator_path",
-        "target": "omega_engine_governance/contracts/packet.json",
+        "target": "omega_engine/moscow/govt/contracts/packet.json",
     } in records["tools/generate_contracts.py"]["dependency_edges"]
     assert {
         "kind": "contract_binding",
-        "target": "omega_engine_governance/contracts/packet.json",
+        "target": "omega_engine/moscow/govt/contracts/packet.json",
     } in records["tools/contract_consumer.yaml"]["dependency_edges"]
 
 

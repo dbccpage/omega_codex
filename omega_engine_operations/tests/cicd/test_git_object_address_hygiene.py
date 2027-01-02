@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from omega_engine_governance.domain.swarm_control.git_object_address import (
+from omega_engine.moscow.govt.domain.swarm_control.git_object_address import (
     UnsafeGitAddress,
     parse_blob_spec,
     safe_blob_read,

@@ -11,12 +11,12 @@ from types import SimpleNamespace
 
 import pytest
 
-from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
-from omega_engine_woland.use_cases.intelligence_digestion import transfer_custody
-from omega_engine_woland.use_cases.intelligence_digestion.digestion_service import (
+from omega_engine.moscow.woland.infrastructure.native import DefaultNativeOperationPort
+from omega_engine.moscow.woland.use_cases.intelligence_digestion import transfer_custody
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.digestion_service import (
     IntelligenceDigestionService,
 )
-from omega_engine_woland.use_cases.intelligence_digestion.transfer_custody import (
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.transfer_custody import (
     TransferCustodyError,
     validate_candidate_revision,
 )

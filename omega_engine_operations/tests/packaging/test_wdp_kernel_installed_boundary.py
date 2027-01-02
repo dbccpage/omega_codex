@@ -49,14 +49,14 @@ def projected_wheel(tmp_path_factory):
     files += [root / name for name in (
         "omega_engine/__init__.py", CHECKER_MEMBER,
         "omega_engine_applications/__init__.py", "omega_engine_operations/__init__.py",
-        "omega_engine_operations/domain/__init__.py", "omega_engine_operating_system/__init__.py",
-        "omega_engine_operating_system/adapters/__init__.py",
-        "omega_engine_operating_system/adapters/fixtures.py",
+        "omega_engine_operations/domain/__init__.py", "omega_engine/os/__init__.py",
+        "omega_engine/os/adapters/__init__.py",
+        "omega_engine/os/adapters/fixtures.py",
     )]
     for relative in (
         "omega_engine_applications/wdp_products", "omega_engine_operations/domain/cicd",
-        "omega_engine_operations/domain/rop", "omega_engine_operating_system/domain",
-        "omega_engine_operating_system/application", "omega_engine_operating_system/adapters/rust_host",
+        "omega_engine_operations/domain/rop", "omega_engine/os/domain",
+        "omega_engine/os/application", "omega_engine/os/adapters/rust_host",
     ):
         files.extend(path for path in (root / relative).rglob("*")
                      if path.is_file() and path.suffix in {".py", ".yaml"})

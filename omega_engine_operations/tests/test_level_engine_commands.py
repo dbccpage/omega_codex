@@ -5,11 +5,11 @@ import hashlib
 import json
 from pathlib import Path
 import pytest
-from omega_engine_pfp.entrypoints.cli.level_engine_commands import configure_parser, main
-from omega_engine_pfp.infrastructure.reach.resources import registry, reach_root
-from omega_engine_pfp.infrastructure.reach.stage_registry import build_bytes
-from omega_engine_pfp.infrastructure.adapters.mssn_research.loader import resource
-from omega_engine_pfp.infrastructure.reach import resources
+from omega_engine.moscow.symbol_game.entrypoints.cli.level_engine_commands import configure_parser, main
+from omega_engine.moscow.symbol_game.infrastructure.reach.resources import registry, reach_root
+from omega_engine.moscow.symbol_game.infrastructure.reach.stage_registry import build_bytes
+from omega_engine.moscow.symbol_game.infrastructure.adapters.mssn_research.loader import resource
+from omega_engine.moscow.symbol_game.infrastructure.reach import resources
 
 
 def parse(arguments):

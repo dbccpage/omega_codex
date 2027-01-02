@@ -12,7 +12,7 @@ import tomllib
 ROUTE_SOURCE_FILES = (
     "server.ts",
     "api/routes/solver.py",
-    "omega_engine_operating_system/entrypoints/api.py",
+    "omega_engine/os/entrypoints/api.py",
     "omega_engine/moscow/operads/controllers/router.py",
     "omega_engine/moscow/operads/frontend/api/app.py",
 )
@@ -129,7 +129,7 @@ def _node_route_entries(
 def _route_surface(path: str) -> str:
     if path.startswith("omega_engine_operations/frontend/api/"):
         return "operations-internal-fastapi"
-    if path.startswith("omega_engine_operads/"):
+    if path.startswith("omega_engine/moscow/operads/"):
         return "oewas-fastapi"
     if path.startswith("api/routes/"):
         return "solver-fastapi"
@@ -353,7 +353,7 @@ def recovery_findings(summary: dict[str, Any]) -> list[dict[str, Any]]:
             "recovery_outcome": oewas_case.get("recovery_status", "UNVERIFIED"),
             "evidence": oewas_case,
             "proposed_repair": "Add a checked-in licensed fixture actor/operation witness and prove success, forged refusal, revoked-license refusal, and post-refusal recovery through the same runtime boundary.",
-            "owning_component": "omega_engine_operads/OEWAS-runtime-licensing",
+            "owning_component": "omega_engine/moscow/operads/OEWAS-runtime-licensing",
             "regression_acceptance": "RT-OEWAS-002 reports positive_control=PASS and recovery_status=PASS while forged/revoked actors still refuse with stable codes.",
             "authority_effect": AUTHORITY_EFFECT,
         }

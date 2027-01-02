@@ -4,7 +4,7 @@
 AuthorityEffect: None. The gate reports findings; it grants no standing.
 
 Rule (PFP Prove-Then-Move Plan 2026-11-17, Step S7):
-Ported files from PFP are tracked in ``omega_engine_pfp/workflows/SOURCE.json``
+Ported files from PFP are tracked in ``omega_engine/moscow/symbol_game/workflows/SOURCE.json``
 with their source and ported LF-normalized SHA-256 digests. Ported files must
 not be silently modified in anomalon: any edit must originate in PFP and be
 brought in through ``port_from_pfp.py``.
@@ -14,7 +14,7 @@ Findings (each fails the gate):
   PORTED_FILE_MODIFIED <target>  the file's LF-normalized SHA-256 differs from SOURCE.json.
   PORTED_FILE_MISSING <target>   the file listed in SOURCE.json does not exist.
   SILENT_PORTED_EDIT <target>    the file was modified in anomalon without updating SOURCE.json.
-  SOURCE_MANIFEST_MISSING       omega_engine_pfp/workflows/SOURCE.json not found.
+  SOURCE_MANIFEST_MISSING       omega_engine/moscow/symbol_game/workflows/SOURCE.json not found.
   SOURCE_MANIFEST_CORRUPT       the manifest has an invalid shape, pin or file entry.
   PORTED_FILE_UNREADABLE        the target cannot be resolved safely and read.
   SOURCE_DIFF_UNAVAILABLE       the specified comparison could not be read.
@@ -36,7 +36,7 @@ from collections.abc import Sequence
 from pathlib import Path
 from typing import TypeGuard
 
-SOURCE_MANIFEST_REL = "omega_engine_pfp/workflows/SOURCE.json"
+SOURCE_MANIFEST_REL = "omega_engine/moscow/symbol_game/workflows/SOURCE.json"
 
 
 def _git(root: Path, *args: str) -> str:

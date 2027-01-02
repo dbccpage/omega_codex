@@ -198,7 +198,7 @@ def python_scan(path: str, raw: bytes, modules: set[str]) -> tuple[list, list]:
 
 
 def contract_row(path: str, raw: bytes, digest: str, edges: list) -> dict:
-    from omega_engine_governance.contracts.contract_corpus import corpus_item_from_bytes
+    from omega_engine.moscow.govt.contracts.contract_corpus import corpus_item_from_bytes
 
     item = corpus_item_from_bytes(Path(path), raw, display_root=Path("."))
     parsed = item.parsed or {}

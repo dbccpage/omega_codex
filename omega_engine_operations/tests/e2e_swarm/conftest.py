@@ -2,9 +2,9 @@
 
 import pytest
 
-from omega_engine_pfp.ffi import get_default_host
-from omega_engine_woland.domain.providers import ports
-from omega_engine_woland.infrastructure.providers.rust_budget import RustBudgetRuntime
+from omega_engine.moscow.symbol_game.ffi import get_default_host
+from omega_engine.moscow.woland.domain.providers import ports
+from omega_engine.moscow.woland.infrastructure.providers.rust_budget import RustBudgetRuntime
 
 
 @pytest.fixture(autouse=True)

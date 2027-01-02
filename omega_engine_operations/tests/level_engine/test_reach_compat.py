@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_pfp.infrastructure.reach import cli
+from omega_engine.moscow.symbol_game.infrastructure.reach import cli
 
 
 def test_registry_alias_checks_without_rewriting(tmp_path: Path, monkeypatch):

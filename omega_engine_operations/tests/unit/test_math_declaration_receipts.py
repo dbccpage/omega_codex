@@ -124,6 +124,6 @@ def test_complete_input_audit_keeps_all_unbound_sources_visible():
     assert sha(raw) == receipt["stdout_sha256"]
     native = json.loads(raw)
     assert native["static_bindings_complete"] is False
-    bindings = json.loads(blob("omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"))
+    bindings = json.loads(blob("omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"))
     reviewed = {b["source"] for b in bindings} | {b["document"] for b in bindings}
     assert not [f for f in native["audit"]["findings"] if f["path"] in reviewed]

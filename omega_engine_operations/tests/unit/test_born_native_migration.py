@@ -40,7 +40,7 @@ def test_born_port_pins_its_native_file_contracts_and_executable_witness_names()
     # Current bindings are checked separately below and by the native audit.
     receipt = json.loads((ROOT / "omega_engine_operations/receipts/historical_evidence_20261011/omega_campaign/born_native_001/index.json").read_bytes())
     source = receipt["source_commit"]
-    binding_path = "omega_engine_governance/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
+    binding_path = "omega_engine/moscow/govt/contracts/contracts_omega_engine_crates/omega_contracts/reviewed_source_bindings.v1.json"
     bindings = json.loads(blob(binding_path, source))
     current = json.loads((ROOT / binding_path).read_bytes())
     assert source == "a477befecafdd9b3588f3573342f9e651439420c"

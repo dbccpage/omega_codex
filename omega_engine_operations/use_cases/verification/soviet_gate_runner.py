@@ -638,7 +638,7 @@ class SovietGateRunner:
         # 1. Pre-flight static analysis
         target_scopes = (
             "omega_engine_operations/domain/ports/witness_port.py",
-            "omega_engine_woland/domain/qa_evidence/qa_receipt.py",
+            "omega_engine/moscow/woland/domain/qa_evidence/qa_receipt.py",
             "omega_engine_operations/tests/benchmarks/test_landau_m5_gap_coverage.py",
         )
         target_files = [self.repo_root / relative_path for relative_path in target_scopes]
@@ -821,8 +821,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     del args
     print(
         "REFUSED: SovietGateRunner requires a QaReceiptPort. "
-        "SoftwareQaReceiptV1 stays in omega_engine_woland.domain.qa_evidence. "
-        "Run python -m omega_engine_woland.entrypoints.soviet_gate_cli.",
+        "SoftwareQaReceiptV1 stays in omega_engine.moscow.woland.domain.qa_evidence. "
+        "Run python -m omega_engine.moscow.woland.entrypoints.soviet_gate_cli.",
         file=sys.stderr,
     )
     return 1

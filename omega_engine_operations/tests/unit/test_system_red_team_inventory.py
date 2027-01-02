@@ -85,7 +85,7 @@ def test_parse_failure_is_not_empty_clean_result():
 
 
 def test_contract_python_retains_code_role():
-    assert "code" in inv.roles("omega_engine_governance/contracts/schema.py", "contract_or_packet")
+    assert "code" in inv.roles("omega_engine/moscow/govt/contracts/schema.py", "contract_or_packet")
 
 
 def test_literal_http_routes_are_observations_not_exploit_claims():

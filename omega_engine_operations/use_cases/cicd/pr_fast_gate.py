@@ -103,21 +103,21 @@ TEST_TIMEOUT_SECONDS = 300
 DEFAULT_MAX_TEST_FILES = 40
 DEFAULT_WORKERS = 2 if sys.platform == "win32" else 4
 PROVIDER_CONSUMER_TESTS = (
-    "omega_engine_woland/tests/research/test_provider_ingress.py",
-    "omega_engine_woland/tests/research/test_provider_json_ingress.py",
-    "omega_engine_woland/tests/research/test_oears_host_s2_providers.py",
-    "omega_engine_woland/tests/research/test_stage_route_binding.py",
-    "omega_engine_woland/tests/research/test_module_identity.py",
-    "omega_engine_woland/tests/test_graph_boundaries.py",
-    "omega_engine_pfp/tests/test_provider_dispatch_durability.py",
+    "omega_engine/moscow/woland/tests/research/test_provider_ingress.py",
+    "omega_engine/moscow/woland/tests/research/test_provider_json_ingress.py",
+    "omega_engine/moscow/woland/tests/research/test_oears_host_s2_providers.py",
+    "omega_engine/moscow/woland/tests/research/test_stage_route_binding.py",
+    "omega_engine/moscow/woland/tests/research/test_module_identity.py",
+    "omega_engine/moscow/woland/tests/test_graph_boundaries.py",
+    "omega_engine/moscow/symbol_game/tests/test_provider_dispatch_durability.py",
 )
 
 
 PROVIDER_TREE_PREFIXES = (
-    "omega_engine_woland/domain/providers/",
-    "omega_engine_woland/infrastructure/providers/",
-    "omega_engine_woland/use_cases/providers/",
-    "omega_engine_woland/tests/providers/",
+    "omega_engine/moscow/woland/domain/providers/",
+    "omega_engine/moscow/woland/infrastructure/providers/",
+    "omega_engine/moscow/woland/use_cases/providers/",
+    "omega_engine/moscow/woland/tests/providers/",
     "omega_engine/crates_rs/omega_providers/",
 )
 
@@ -126,16 +126,16 @@ def provider_contract_change(files: Sequence[str]) -> bool:
     return any(p.startswith(PROVIDER_TREE_PREFIXES + (
                              "omega_engine/crates_rs/omega_woland/src/providers/",
                              "omega_engine/crates_rs/tests/omega_woland/providers/",
-                             "omega_engine_governance/domain/ingress/",
+                             "omega_engine/moscow/govt/domain/ingress/",
                              "omega_engine_operations/domain/rop/",
-                             "omega_engine_operating_system/adapters/rust_host/",
-                             "omega_engine_pfp/infrastructure/trace/"))
+                             "omega_engine/os/adapters/rust_host/",
+                             "omega_engine/moscow/symbol_game/infrastructure/trace/"))
                or p == "omega_engine/crates_rs/omega_symbol_game/src/port_host.rs"
                or p in PROVIDER_CONSUMER_TESTS for p in files)
 RULE_GATE_MODULE = "omega_engine.moscow.operads.skill_operad.skill_compiler.rule_gate"
 RULE_GATE_TRIGGER = re.compile(
     r"^(\.(agents|claude|codex)/(rules/|registry/|AGENTS\.md$)|AGENTS\.md$|GEMINI\.md$"
-    r"|omega_engine_operads/skill_operad/yaml/rules_registry\.yaml$"
+    r"|omega_engine/moscow/operads/skill_operad/yaml/rules_registry\.yaml$"
     r"|omega_engine/moscow/operads/skill_operad/skill_compiler/rule_(gate|scope)\.py$)"
 )
 OP_INVENTORY_MODULE = (
@@ -143,7 +143,7 @@ OP_INVENTORY_MODULE = (
 )
 OP_INVENTORY_TRIGGER = re.compile(
     r"^(\.agents/skill_operads/operad_signature\.json$"
-    r"|omega_engine_operads/skill_operad/(yaml/op_inventory\.yaml|json/operad_signature\.json)$"
+    r"|omega_engine/moscow/operads/skill_operad/(yaml/op_inventory\.yaml|json/operad_signature\.json)$"
     r"|omega_engine/moscow/operads/skill_operad/(skill_compiler/op_inventory\.py|domain/planar\.py)$)"
 )
 SKILL_LISTING_MODULE = (
@@ -152,7 +152,7 @@ SKILL_LISTING_MODULE = (
 SKILL_LISTING_TRIGGER = re.compile(
     r"^(\.(agents|claude|codex)/skills/[^/]+/SKILL\.md$"
     r"|\.agents/skill_operads/(operad_signature|capability_catalog\.v1)\.json$"
-    r"|omega_engine_operads/skill_operad/json/(operad_signature|capability_catalog\.v1)\.json$"
+    r"|omega_engine/moscow/operads/skill_operad/json/(operad_signature|capability_catalog\.v1)\.json$"
     r"|omega_engine/moscow/operads/(skill_operad/skill_compiler/skill_listing\.py"
     r"|infrastructure/capability_catalog_compiler\.py)$)"
 )
@@ -445,7 +445,7 @@ def select_tests(
     ]
     matched = {p for p in tracked if (Path(p).parts[0], Path(p).name) in wanted}
     if provider_contract_change(files):
-        matched.update(p for p in tracked if p.startswith("omega_engine_woland/tests/providers/") and is_test_file(p))
+        matched.update(p for p in tracked if p.startswith("omega_engine/moscow/woland/tests/providers/") and is_test_file(p))
         matched.update(PROVIDER_CONSUMER_TESTS)
     selected = sorted(changed_tests) + sorted(matched - changed_tests)
     return selected, changed_tests
@@ -457,14 +457,14 @@ WDP_TESTS = (
     "omega_engine_applications/tests/wdp_kernel/test_kernel_kill_availability.py",
 )
 NATIVE_TEST_PREFIXES = (
-    "omega_engine_woland/", "omega_engine_pfp/",
-    "omega_engine_operating_system/", "omega_engine_applications/",
+    "omega_engine/moscow/woland/", "omega_engine/moscow/symbol_game/",
+    "omega_engine/os/", "omega_engine_applications/",
     "omega_engine_prompt_civilization/",
 )
 
 
 def provider_owned_test(path: str) -> bool:
-    return path.startswith("omega_engine_woland/tests/providers/") or path in PROVIDER_CONSUMER_TESTS
+    return path.startswith("omega_engine/moscow/woland/tests/providers/") or path in PROVIDER_CONSUMER_TESTS
 
 
 def wdp_owned_test(path: str) -> bool:

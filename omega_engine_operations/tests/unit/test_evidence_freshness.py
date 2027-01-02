@@ -1,7 +1,7 @@
 """The freshness gate, and the shipped evidence it judges.
 
 Built in response to seed defect 10 of the adversarial campaign
-(`omega_engine_pfp/documentation/atlas/13_adversarial_attack_and_evidence_plan.md`),
+(`omega_engine/moscow/symbol_game/documentation/atlas/13_adversarial_attack_and_evidence_plan.md`),
 which observed that the shipped mutation receipt names a head that is not the
 current one and concluded its rows "cannot establish present mutation coverage".
 

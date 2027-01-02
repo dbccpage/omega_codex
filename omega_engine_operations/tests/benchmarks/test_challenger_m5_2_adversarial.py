@@ -39,7 +39,7 @@ from omega_engine_operations.use_cases.verification.soviet_gate_runner import (
     ProductionMutationTarget,
     SovietGateRunner as _SovietGateRunner,
 )
-from omega_engine_woland.domain.qa_evidence import (
+from omega_engine.moscow.woland.domain.qa_evidence import (
     LandauTestRecord,
     MutationEvidenceRecord,
     MutationJournalError,

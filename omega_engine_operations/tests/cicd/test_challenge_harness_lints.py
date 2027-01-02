@@ -174,8 +174,8 @@ def test_provider_path_flags_raw_host_dotenv_and_backend_outside_providers(tmp_p
 
 
 def test_provider_path_accepts_the_same_code_inside_providers(tmp_path: Path) -> None:
-    _write(tmp_path, "omega_engine_woland/infrastructure/providers/adapters/openrouter.py", f'URL = "https://{OPENROUTER_HOST}"\n')
-    _write(tmp_path, f"{PKG}/run_c999_matrix.py", "from omega_engine_woland.infrastructure.providers.adapters import gateway\n")
+    _write(tmp_path, "omega_engine/moscow/woland/infrastructure/providers/adapters/openrouter.py", f'URL = "https://{OPENROUTER_HOST}"\n')
+    _write(tmp_path, f"{PKG}/run_c999_matrix.py", "from omega_engine.moscow.woland.infrastructure.providers.adapters import gateway\n")
     assert _keys(tmp_path, "provider_path") == []
 
 
@@ -183,8 +183,8 @@ def test_provider_path_accepts_the_same_code_inside_providers(tmp_path: Path) ->
     "relative",
     [
         "omega_engine_providers/adapters/openrouter.py",
-        "omega_engine_woland/infrastructure/providers_shadow/openrouter.py",
-        "omega_engine_woland/use_cases/openrouter.py",
+        "omega_engine/moscow/woland/infrastructure/providers_shadow/openrouter.py",
+        "omega_engine/moscow/woland/use_cases/openrouter.py",
     ],
 )
 def test_provider_owner_move_does_not_exempt_retired_or_sibling_namespaces(tmp_path, relative):
@@ -264,7 +264,7 @@ def test_run_roots_accepts_resolver_and_ignores_tests(tmp_path: Path) -> None:
         tmp_path,
         f"{PKG}/commit_reveal_c999.py",
         "from pathlib import Path\n"
-        "from omega_engine_operating_system.adapters.intelligence_custody.intelligence_root import resolve_intelligence_repo_root\n"
+        "from omega_engine.os.adapters.intelligence_custody.intelligence_root import resolve_intelligence_repo_root\n"
         "PKG_DIR = Path(__file__).resolve().parents[1]\n"
         "RUNS = resolve_intelligence_repo_root() / '_intelligence' / '_woland' / 'runs'\n",
     )

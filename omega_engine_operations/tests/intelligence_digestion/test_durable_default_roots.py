@@ -8,14 +8,14 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_governance.domain.intelligence_community import canonical_intelligence_route
-from omega_engine_operating_system.adapters.intelligence_custody.intelligence_root import (
+from omega_engine.moscow.govt.domain.intelligence_community import canonical_intelligence_route
+from omega_engine.os.adapters.intelligence_custody.intelligence_root import (
     IntelligenceRootUnresolvedError,
     resolve_intelligence_repo_root,
 )
 from omega_engine_operations.use_cases.cicd import challenge_harness_lints as lints
-from omega_engine_woland.use_cases.intelligence_digestion.corpora_scraper import CorporaScraper
-from omega_engine_woland.use_cases.intelligence_digestion.paper_review_miner import PaperReviewMiner
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.corpora_scraper import CorporaScraper
+from omega_engine.moscow.woland.use_cases.intelligence_digestion.paper_review_miner import PaperReviewMiner
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").is_file())
 HCT_NAMES = ("hct_dendroidal_set", "hct_operadic_nerve", "hct_swarm_phase2", "hct_swarm_phase3")
@@ -49,7 +49,7 @@ def test_miner_refuses_an_unresolved_default(tmp_path, monkeypatch, factory):
 def test_hct_main_destination_expression_uses_durable_resolver(name, tmp_path, monkeypatch):
     """Evaluate only the real destination expression, never launch the native research campaign."""
     monkeypatch.setenv("OMEGA_INTELLIGENCE_ROOT", str(tmp_path))
-    relative = f"omega_engine_woland/use_cases/{name}_run.py"
+    relative = f"omega_engine/moscow/woland/use_cases/{name}_run.py"
     tree = ast.parse((ROOT / relative).read_text(encoding="utf-8"))
     assignment = next(
         node

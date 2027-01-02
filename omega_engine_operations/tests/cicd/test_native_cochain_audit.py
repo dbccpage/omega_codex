@@ -9,8 +9,8 @@ from omega_engine_operations.use_cases.symbol_game_runner.pr_cochain_audit impor
 from omega_engine_operations.use_cases.symbol_game_runner.symbol_game_runner_use_case import (
     SymbolGameRunnerUseCase,
 )
-from omega_engine_pfp.domain.value_objects.functional_receipt import FunctionalReceipt
-from omega_engine_pfp.functional_boundary import RustFunctionalRequired
+from omega_engine.moscow.symbol_game.domain.value_objects.functional_receipt import FunctionalReceipt
+from omega_engine.moscow.symbol_game.functional_boundary import RustFunctionalRequired
 
 
 class RecordingPort:
